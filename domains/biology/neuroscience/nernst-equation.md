@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Nernst equation predicts the equilibrium potential for a single ion: V = (RT/zF) × ln([out]/[in]). It quantifies the voltage at which that ion has no net electrochemical drive.
 
+## How It's Best Learned
+Start with the body-temperature shortcut E = (61.5 mV / z) × log₁₀([out]/[in]) and note that each tenfold gradient is worth about 61.5 mV for a monovalent ion. Then compute three cases: K⁺ (5 mM out, 140 mM in) gives about −89 mV, and Cl⁻ (110 mM out, 10 mM in, z = −1) gives about −64 mV. A Ca²⁺ gradient of 10,000-fold with z = 2 gives about +123 mV, showing how charge halves the voltage per tenfold step.
+
+## Common Misconceptions
+- At the equilibrium potential, the ion stops moving across the membrane. (Ions keep crossing in both directions. At E_ion the inward and outward fluxes are equal, so the net flux is zero.)
+- To build up E_K, a large share of the cell's K⁺ has to leak out. (Only a tiny number of ions must cross to charge the membrane capacitance. The bulk concentrations inside and outside barely change.)
+- The ion's equilibrium potential is positive whenever the ion is more concentrated outside. (The sign also depends on the ion's charge. Cl⁻ is more concentrated outside, yet E_Cl is negative because z = −1.)
+
 ## Questions
 
 ```yaml

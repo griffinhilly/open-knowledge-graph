@@ -1,0 +1,77 @@
+domains/biology/neuroscience/absolute-refractory-period.md	how	3	0	ok
+domains/biology/neuroscience/absolute-refractory-period.md	mis	8	0	ok
+domains/biology/neuroscience/action-potential-depolarization-repolarization.md	how	4	0	ok
+domains/biology/neuroscience/action-potential-depolarization-repolarization.md	mis	8	0	ok
+domains/biology/neuroscience/action-potential-initiation.md	how	4	0	ok
+domains/biology/neuroscience/action-potential-initiation.md	mis	8	0	ok	old (not fixed): Explainer calls the axon initial segment "the axon hillock region"; the two are adjacent but distinct
+domains/biology/neuroscience/action-potential-initiation.md	old:ex	1	1	fixed	Explainer said passive decay of graded potentials with distance is "predicted by the Goldman equation"; that is a cable property, not GHK. Removed the attribution
+domains/biology/neuroscience/action-potential-repolarization.md	how	3	0	ok
+domains/biology/neuroscience/action-potential-repolarization.md	mis	6	0	ok	old (not fixed): q:3 explanation says reversing inactivation "requires hyperpolarization"; repolarization suffices
+domains/biology/neuroscience/amygdala-emotion.md	how	2	0	ok
+domains/biology/neuroscience/amygdala-emotion.md	mis	6	0	ok
+domains/biology/neuroscience/astrocytes.md	how	4	0	ok
+domains/biology/neuroscience/astrocytes.md	mis	8	0	ok	old (not fixed): q:3 explanation says astrocyte processes envelop "most synapses"; the fraction varies by region
+domains/biology/neuroscience/auditory-system-cochlea-cortex.md	how	3	0	ok
+domains/biology/neuroscience/auditory-system-cochlea-cortex.md	mis	6	0	ok
+domains/biology/neuroscience/auditory-transduction.md	how	5	0	ok
+domains/biology/neuroscience/auditory-transduction.md	mis	8	0	ok
+domains/biology/neuroscience/autonomic-nervous-system.md	how	4	0	ok
+domains/biology/neuroscience/autonomic-nervous-system.md	mis	8	0	ok
+domains/biology/neuroscience/autonomic-nervous-system.md	old:ex	1	1	fixed	Explainer said parasympathetic muscarinic action "relax[es] airways"; it constricts them (bronchoconstriction). Changed to "constrict airways"
+domains/biology/neuroscience/autonomic-sympathetic-parasympathetic.md	how	4	0	ok
+domains/biology/neuroscience/autonomic-sympathetic-parasympathetic.md	mis	8	0	ok
+domains/biology/neuroscience/basal-ganglia-motor-selection.md	how	5	0	ok	sign products checked: direct +, indirect -
+domains/biology/neuroscience/basal-ganglia-motor-selection.md	mis	8	0	ok
+domains/biology/neuroscience/basal-ganglia-motor-selection.md	old:q:4:explanation	1	1	fixed	Listed "D2 antagonists" as a Parkinson's treatment; D2 antagonists worsen parkinsonism. Changed to "D2 agonists"
+domains/biology/neuroscience/basal-ganglia.md	how	6	0	ok
+domains/biology/neuroscience/basal-ganglia.md	mis	8	0	ok
+domains/biology/neuroscience/cerebellum-motor-coordination.md	how	4	0	ok
+domains/biology/neuroscience/cerebellum-motor-coordination.md	mis	8	0	ok
+domains/biology/neuroscience/cerebellum.md	how	4	0	ok
+domains/biology/neuroscience/cerebellum.md	mis	6	0	ok
+domains/biology/neuroscience/color-vision-perception.md	how	5	0	ok
+domains/biology/neuroscience/color-vision-perception.md	mis	6	0	ok
+domains/biology/neuroscience/color-vision-perception.md	old:q:4	3	3	fixed	Question, answer and explanation claimed RGB screens reproduce the "full range" of colors and that three primaries "reach any point" in cone space; real primaries have a limited gamut. Softened to "wide range" / "most natural colors" / gamut caveat
+domains/biology/neuroscience/color-vision-perception.md	old:ex	1	1	fixed	Same gamut overclaim ("full spectrum of perceived colors") changed to "a wide range of perceived colors"
+domains/biology/neuroscience/critical-developmental-periods.md	how	3	0	ok
+domains/biology/neuroscience/critical-developmental-periods.md	mis	8	0	ok
+domains/biology/neuroscience/critical-developmental-periods.md	old:ex	1	1	fixed	Gave benzodiazepines as an example of reducing GABAergic inhibition; they enhance it. Replaced with drugs that block GABA synthesis or GABA_A receptors
+domains/biology/neuroscience/descending-motor-pathways.md	how	4	0	ok
+domains/biology/neuroscience/descending-motor-pathways.md	mis	6	0	ok
+domains/biology/neuroscience/descending-motor-pathways.md	old:ex	1	1	fixed	Said the corticospinal tract is "essentially absent" in rodents; rodents have a CST (they lack most direct cortico-motoneuronal synapses). Rewrote clause to the primate direct-connection point and dropped the rodent claim
+domains/biology/neuroscience/dopamine-reward-system.md	how	6	0	ok
+domains/biology/neuroscience/dopamine-reward-system.md	mis	6	0	ok
+domains/biology/neuroscience/gaba-systems.md	how	5	0	ok	shunting arithmetic checked: 10 mV -> 5 mV
+domains/biology/neuroscience/gaba-systems.md	mis	8	0	ok
+domains/biology/neuroscience/gabaergic-inhibition.md	how	5	0	ok	lateral-inhibition arithmetic checked: middle three 0, 5, 0
+domains/biology/neuroscience/gabaergic-inhibition.md	mis	6	0	ok
+domains/biology/neuroscience/glutamate-systems.md	how	3	0	ok
+domains/biology/neuroscience/glutamate-systems.md	mis	8	0	ok
+domains/biology/neuroscience/glutamatergic-excitation.md	how	6	0	ok
+domains/biology/neuroscience/glutamatergic-excitation.md	mis	6	0	ok
+domains/biology/neuroscience/goldman-equation.md	how	6	0	ok	GHK numbers recomputed: -74.5, +45.8, -62.3 mV
+domains/biology/neuroscience/goldman-equation.md	mis	8	0	ok	old (not fixed): q:0 explanation and q:4 answer say GHK "weights each ion's equilibrium potential by its permeability" (that is the chord-conductance form; new bullet 3 states the correct view); q:0 correct option says "a few millivolts" from E_K while the explanation gives ~20 mV
+domains/biology/neuroscience/hippocampus-memory-consolidation.md	how	3	0	ok
+domains/biology/neuroscience/hippocampus-memory-consolidation.md	mis	8	0	ok
+domains/biology/neuroscience/hippocampus-memory-consolidation.md	old:q:0:question	1	1	fixed	"had both hippocampi surgically removed": resection took large parts of both hippocampi plus nearby MTL tissue; posterior hippocampus remained. Softened
+domains/biology/neuroscience/hippocampus-memory-consolidation.md	old:ex	1	1	fixed	Same H.M. resection wording softened
+domains/biology/neuroscience/hippocampus-memory.md	how	4	0	ok
+domains/biology/neuroscience/hippocampus-memory.md	mis	8	0	ok
+domains/biology/neuroscience/hippocampus-memory.md	old:core	1	1	fixed	"Consolidates working memory to long-term storage": consolidation acts on newly encoded declarative memories, not working memory. Changed to "newly encoded memories into long-term cortical storage"
+domains/biology/neuroscience/hippocampus-memory.md	old:q:0:question	1	1	fixed	"had his hippocampus removed bilaterally" softened to large parts of both hippocampi plus nearby MTL tissue
+domains/biology/neuroscience/hippocampus-memory.md	old:ex	1	1	fixed	"bilateral hippocampal removal" softened the same way
+domains/biology/neuroscience/ionotropic-vs-metabotropic-receptors.md	how	3	0	ok
+domains/biology/neuroscience/ionotropic-vs-metabotropic-receptors.md	mis	8	0	ok	old (not fixed): Core Idea still gives metabotropic speed as "(s-min)"
+domains/biology/neuroscience/ionotropic-vs-metabotropic-receptors.md	old:q:3:explanation	1	1	fixed	Deleted "All psychiatric drugs targeting these systems rely on metabotropic signaling" (false absolute: SSRIs act on transporters; 5-HT3 is ionotropic)
+domains/biology/neuroscience/ionotropic-vs-metabotropic-receptors.md	old:q:2:explanation	1	1	fixed	Metabotropic cascade "takes seconds to minutes": GABA_B/GIRK and cardiac muscarinic responses develop in tens to hundreds of ms. Changed to "from tens of milliseconds to minutes" (matches gaba-systems)
+domains/biology/neuroscience/ionotropic-vs-metabotropic-receptors.md	old:ex	1	1	fixed	Same timescale fix in Explainer
+domains/biology/neuroscience/long-term-depression.md	how	5	0	ok
+domains/biology/neuroscience/long-term-depression.md	mis	8	0	ok	old (not fixed): q:0, q:2 and Explainer call the calcium-level threshold model "BCM"; BCM is a sliding-threshold activity rule and the calcium-control hypothesis is a later related model. q:2 and Explainer say both LTP and LTD need NMDA Ca2+ entry, true only for NMDA-dependent forms (Explainer itself cites mGluR-dependent cerebellar LTD)
+domains/biology/neuroscience/long-term-depression.md	old:q:3:explanation	1	1	fixed	"canonical NMDA-dependent cerebellar ... LTD": cerebellar PF-Purkinje LTD is mGluR1-dependent. Changed to "canonical forms of cerebellar and hippocampal LTD are postsynaptic"
+domains/biology/neuroscience/long-term-potentiation.md	how	5	0	ok
+domains/biology/neuroscience/long-term-potentiation.md	mis	8	0	ok
+domains/biology/neuroscience/motor-cortex.md	how	4	0	ok	population vector checked: (20,20)=45 deg; (30,20)=33.7 deg
+domains/biology/neuroscience/motor-cortex.md	mis	6	0	ok
+domains/biology/neuroscience/myelinated-axon-saltatory-conduction.md	how	5	0	ok	1 m at 50 m/s = 20 ms checked
+domains/biology/neuroscience/myelinated-axon-saltatory-conduction.md	mis	8	0	ok
+domains/biology/neuroscience/myelinated-axon-saltatory-conduction.md	old:core	1	1	fixed	"~50x faster than unmyelinated (~50 m/s)" read as if unmyelinated were 50 m/s. Changed to "(~50 m/s vs ~1 m/s)", matching the Explainer

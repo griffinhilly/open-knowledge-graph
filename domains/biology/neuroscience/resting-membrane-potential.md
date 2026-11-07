@@ -33,6 +33,14 @@ status: validated
 ## Core Idea
 Steady-state voltage (~−70 mV) maintained by Na+/K+ ATPase gradients and differential permeability. At rest, K+ conductance dominates.
 
+## How It's Best Learned
+Treat the resting potential as a conductance-weighted average: V = (g_K·E_K + g_Na·E_Na) / (g_K + g_Na). With E_K = −90 mV, E_Na = +60 mV and g_K:g_Na = 9:1, V = (−810 + 60) / 10 = −75 mV. Change the ratio to 4:1 and V = (−360 + 60) / 5 = −60 mV. Raising Na+ conductance from one-ninth to one-quarter of K+ conductance depolarizes the cell by 15 mV.
+
+## Common Misconceptions
+- At rest, ions stop crossing the membrane. (Rest is a steady state, not an equilibrium. K+ leaks out and Na+ leaks in all the time, and the pump balances these leaks.)
+- The negative resting potential means the whole cytoplasm carries a negative charge. (The excess charge sits in a thin layer next to the membrane. The bulk cytoplasm stays almost electrically neutral.)
+- Raising extracellular K+ has little effect, since most K+ is inside the cell. (Higher outside K+ makes E_K less negative. Because K+ conductance dominates at rest, the cell depolarizes.)
+
 ## Questions
 
 ```yaml

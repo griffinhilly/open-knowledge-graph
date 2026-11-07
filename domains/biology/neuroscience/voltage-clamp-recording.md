@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The voltage clamp uses feedback amplification to hold membrane potential constant at a chosen level while measuring the current required to maintain that potential. This isolates and reveals ionic currents (Na+, K+, Ca2+) that would normally sum together, allowing direct measurement of channel properties as functions of voltage and time.
 
+## How It's Best Learned
+Take a clamp step from −70 mV to −20 mV and sketch the ionic current: a brief inward dip, then a slower outward current that lasts through the step. Redraw it with tetrodotoxin, leaving only the outward part, and with tetraethylammonium, leaving only the inward dip. Under each trace, draw the current the amplifier injected: the same size, opposite sign.
+
+## Common Misconceptions
+- The clamp stops ions from crossing the membrane so the channels can be studied. (Channels still open and carry current. The amplifier holds the voltage by injecting current that offsets the ionic current, and that injected current is what gets measured.)
+- The current recorded at one voltage comes from a single kind of channel. (It is the sum of every ionic current flowing at that voltage, plus a brief capacitive current at the moment of the step. Blockers such as tetrodotoxin and tetraethylammonium separate the parts.)
+- The amplifier's current has the same sign as the ionic current. (It is equal in size and opposite in sign. An inward Na⁺ current is matched by outward current from the amplifier.)
+
 ## Questions
 
 ```yaml
@@ -31,11 +39,11 @@ The voltage clamp uses feedback amplification to hold membrane potential constan
   type: multiple-choice
   options:
     - "The ionic currents sum to +2 nA inward"
-    - "The ionic currents sum to −2 nA (2 nA net outward), because the amplifier injects equal and opposite current to maintain the clamp"
+    - "The ionic currents sum to −2 nA (2 nA net inward), because the amplifier injects equal and opposite current to maintain the clamp"
     - "There is exactly 2 nA of sodium current, because sodium drives depolarization toward −20 mV"
     - "There are no ionic currents — the voltage clamp prevents channel opening"
   answer: 1
-  explanation: "The voltage clamp logic: if channels carry net outward ionic current (e.g., K⁺ leaving), the membrane potential would rise, so the amplifier injects inward current to counteract it. If +2 nA outward is being injected, the ionic current must be −2 nA (2 nA inward) — the amplifier is compensating for inward ionic current (e.g., Na⁺ entering). The measured amplifier current is equal in magnitude but opposite in sign to the ionic current. This is the key: measuring the injected current is equivalent to measuring the ionic current it is exactly canceling."
+  explanation: "The voltage clamp logic: if channels carry net outward ionic current (e.g., K⁺ leaving), the membrane potential would fall, so the amplifier injects inward current to counteract it. If +2 nA outward is being injected, the ionic current must be −2 nA (2 nA inward) — the amplifier is compensating for inward ionic current (e.g., Na⁺ entering). The measured amplifier current is equal in magnitude but opposite in sign to the ionic current. This is the key: measuring the injected current is equivalent to measuring the ionic current it is exactly canceling."
 
 - question: "Hodgkin and Huxley applied tetrodotoxin (which blocks Na⁺ channels) to a voltage-clamped axon and observed that the fast inward current disappeared while a slow outward current remained. What does this demonstrate?"
   type: multiple-choice

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Myelinated axons achieve conduction velocities 50–100 times faster than unmyelinated axons through saltatory conduction: action potentials regenerate at nodes of Ranvier where ion channels are clustered, while insulating myelin prevents current leakage along internodes. This arrangement provides both rapid signaling and energy efficiency.
 
+## How It's Best Learned
+Compare one meter of axon both ways. At 1 m/s, an unmyelinated fiber needs 1 s; at 100 m/s, a myelinated fiber needs 10 ms. With nodes about 1 mm apart, the myelinated signal regenerates at roughly 1,000 sites. Then sketch voltage decaying with distance from an active node, once for a bare membrane and once for myelin. Mark threshold at the next node.
+
+## Common Misconceptions
+- Only one node is active at any moment, as the signal hops along. (A spike lasts about a millisecond, and at 100 m/s it covers about 10 cm in that time. Many nodes are firing at once along that stretch.)
+- Longer internodes would always make conduction faster. (Past some length, passive current decays below threshold before reaching the next node, and conduction fails. Internode length is matched to fiber diameter.)
+- Each node receives just barely enough current to reach threshold. (Normally the current arriving at a node is several times what is needed. This margin is why partial demyelination often slows conduction before it blocks it.)
+
 ## Questions
 
 ```yaml

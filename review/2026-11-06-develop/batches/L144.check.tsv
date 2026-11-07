@@ -1,0 +1,63 @@
+domains/biology/neuroscience/nernst-equation.md	how	6	0	ok	K -89, Cl -64 and Ca +123 mV all recomputed and correct. Style only: says "three cases" but the second sentence lists two, with Ca in a third sentence.
+domains/biology/neuroscience/nernst-equation.md	mis	6	0	ok
+domains/biology/neuroscience/neurogenesis-adult.md	how	4	0	ok
+domains/biology/neuroscience/neurogenesis-adult.md	mis	6	0	ok
+domains/biology/neuroscience/neuronal-compartments.md	how	3	0	ok
+domains/biology/neuroscience/neuronal-compartments.md	mis	6	0	ok
+domains/biology/neuroscience/neurotransmitter-synthesis-storage.md	how	4	0	ok
+domains/biology/neuroscience/neurotransmitter-synthesis-storage.md	mis	6	0	ok
+domains/biology/neuroscience/nmda-receptor-calcium.md	how	4	0	ok
+domains/biology/neuroscience/nmda-receptor-calcium.md	mis	6	0	ok
+domains/biology/neuroscience/noradrenaline-systems.md	how	4	0	ok
+domains/biology/neuroscience/noradrenaline-systems.md	mis	6	0	ok
+domains/biology/neuroscience/olfactory-system.md	how	4	0	ok
+domains/biology/neuroscience/olfactory-system.md	mis	6	0	ok
+domains/biology/neuroscience/oligodendrocytes.md	how	4	0	ok
+domains/biology/neuroscience/oligodendrocytes.md	mis	6	0	ok
+domains/biology/neuroscience/oligodendrocytes.md	old:explainer	1	1	fixed	Said myelin is rich in lipid, "particularly" MBP and PLP, which made the two proteins sound like lipids. Reworded so MBP and PLP are named as its main proteins.
+domains/biology/neuroscience/pain-nociception-processing.md	how	5	0	ok	A-delta 1 m / 20 m/s = 0.05 s and C 1 m / 1 m/s = 1 s both check.
+domains/biology/neuroscience/pain-nociception-processing.md	mis	6	0	ok
+domains/biology/neuroscience/photoreceptors-phototransduction.md	how	4	0	ok
+domains/biology/neuroscience/photoreceptors-phototransduction.md	mis	6	0	ok
+domains/biology/neuroscience/postsynaptic-currents-epsc-ipsc.md	how	5	0	ok	-70 pA, +5 pA and +25 pA all recomputed and correct.
+domains/biology/neuroscience/postsynaptic-currents-epsc-ipsc.md	mis	6	0	ok
+domains/biology/neuroscience/postsynaptic-currents-epsc-ipsc.md	old:q:3:answer	1	1	fixed	Wrong answer key. The statement is about mature neurons, and its own explanation began "This is only true for mature neurons", yet the key was false. Changed it to true and the opening to "This is true for most mature neurons." Not fixed (not certain): the claim that benzodiazepines can "worsen" neonatal seizures may overstate what is documented, which is reduced efficacy.
+domains/biology/neuroscience/primary-motor-cortex.md	how	4	0	ok	Population vector (6, 6) = 45 degrees checks.
+domains/biology/neuroscience/primary-motor-cortex.md	mis	6	0	ok
+domains/biology/neuroscience/resting-membrane-potential.md	how	4	0	ok	-75 and -60 mV both check.
+domains/biology/neuroscience/resting-membrane-potential.md	mis	6	0	ok
+domains/biology/neuroscience/saltatory-conduction.md	how	5	0	ok
+domains/biology/neuroscience/saltatory-conduction.md	mis	6	0	ok
+domains/biology/neuroscience/serotonin-emotion-regulation.md	how	4	0	ok
+domains/biology/neuroscience/serotonin-emotion-regulation.md	mis	6	0	ok
+domains/biology/neuroscience/serotonin-emotion-regulation.md	old:q:3:explanation	0	0	noted	Not changed. It says flatly that low serotonergic tone leaves the amygdala hyperactive and underlies both disorders. That is stronger than the new misconception bullet, which calls the serotonin-deficit idea debated.
+domains/biology/neuroscience/short-term-plasticity-presynaptic.md	how	5	0	ok	Paired-pulse ratios 0.5 and 1.8 both check.
+domains/biology/neuroscience/short-term-plasticity-presynaptic.md	mis	6	0	ok
+domains/biology/neuroscience/short-term-plasticity-presynaptic.md	old:core-idea	0	0	noted	Writer flag confirmed but not changed. The Core Idea and Q2 give "100 ms to seconds", while the Explainer gives "tens of ms to minutes". These describe different subprocesses (facilitation versus augmentation and PTP), so neither is clearly wrong.
+domains/biology/neuroscience/sodium-potassium-atpase.md	how	4	0	ok
+domains/biology/neuroscience/sodium-potassium-atpase.md	mis	8	0	ok
+domains/biology/neuroscience/sodium-potassium-atpase.md	old:q:0	0	0	noted	Writer flag confirmed but not changed. Q0 and Q4 say the neuron can fire "for many minutes" after ouabain, while the Explainer says gradients "collapse within minutes". It is a tension rather than a clear error, because the timescale depends on cell size.
+domains/biology/neuroscience/somatosensory-system.md	how	4	0	ok
+domains/biology/neuroscience/somatosensory-system.md	mis	6	0	ok
+domains/biology/neuroscience/somatosensory-touch-perception.md	how	4	0	ok
+domains/biology/neuroscience/somatosensory-touch-perception.md	mis	6	0	ok
+domains/biology/neuroscience/somatosensory-touch-perception.md	old:explainer	1	1	fixed	Said Meissner's corpuscles "primarily" encode the fine spatial pattern of texture. The standard account gives spatial pattern to Merkel (SA1), and the file's own Q0 and Q2 say the same. Replaced it with the slip-detection role that Q4 already gives Meissner's.
+domains/biology/neuroscience/spinal-reflex-circuits.md	how	4	0	ok
+domains/biology/neuroscience/spinal-reflex-circuits.md	mis	6	0	ok
+domains/biology/neuroscience/spinal-reflex-circuits.md	old:q:2:explanation	1	1	fixed	Called NMDA a neuromodulator. Now reads "neuromodulators like serotonin or dopamine, or with the glutamate-receptor agonist NMDA".
+domains/biology/neuroscience/synaptic-vesicle-release-exocytosis.md	how	5	0	ok	0.8^10 = 0.107 and a mean of 2 vesicles both check.
+domains/biology/neuroscience/synaptic-vesicle-release-exocytosis.md	mis	6	0	ok
+domains/biology/neuroscience/unmyelinated-axon-conduction.md	how	4	0	ok	sqrt(1000) = 31.6, and 25/32 is under 1 m/s.
+domains/biology/neuroscience/unmyelinated-axon-conduction.md	mis	6	0	ok
+domains/biology/neuroscience/visual-system-retina-cortex.md	how	4	0	ok
+domains/biology/neuroscience/visual-system-retina-cortex.md	mis	6	0	ok
+domains/biology/neuroscience/voltage-clamp-recording.md	how	4	0	ok
+domains/biology/neuroscience/voltage-clamp-recording.md	mis	6	0	ok
+domains/biology/neuroscience/voltage-clamp-recording.md	old:q:0:option1	1	1	fixed	The keyed option said "-2 nA (2 nA net outward)". By convention negative current is inward, and the explanation says inward. Changed to "net inward".
+domains/biology/neuroscience/voltage-clamp-recording.md	old:q:0:explanation	1	1	fixed	Said net outward ionic current would make the potential "rise". Outward current hyperpolarizes the membrane, so changed "rise" to "fall".
+domains/biology/neuroscience/voltage-gated-potassium-channels.md	how	4	0	ok
+domains/biology/neuroscience/voltage-gated-potassium-channels.md	mis	6	0	ok
+domains/biology/neuroscience/voltage-gated-potassium-channels.md	old:q:1:explanation	1	1	fixed	Said K+ channels "lack fast inactivation entirely" as a defining feature. A-type K+ channels (Shaker, Kv4) inactivate fast. Narrowed to delayed-rectifier K+ channels. Not changed: the Core Idea's "Lack fast inactivation" (the file is about delayed rectifiers) and the "ball and chain" label for Na+ inactivation in Q3 and the Explainer. Armstrong and Bezanilla first proposed that model for Na+ channels, so the label is loose but not clearly wrong.
+domains/biology/neuroscience/voltage-gated-sodium-channels.md	how	4	0	ok
+domains/biology/neuroscience/voltage-gated-sodium-channels.md	mis	6	0	ok
+domains/biology/neuroscience/voltage-gated-sodium-channels.md	old:core-idea	1	1	fixed	Said the inactivation gate is "faster" than the activation gate. It is slower, as the file's own Explainer says. Changed to "slower".

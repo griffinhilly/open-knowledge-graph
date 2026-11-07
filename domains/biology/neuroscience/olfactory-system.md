@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Odor molecules bind olfactory GPCRs on sensory neurons, activating cAMP signaling. Neurons project to olfactory bulb glomeruli; mitral cells decode odor pattern and project to piriform cortex and amygdala.
 
+## How It's Best Learned
+Make a small grid with five receptor types as columns, each standing for one glomerulus, and three odorants as rows. Mark which receptors each odorant activates, letting odorants share some receptors. Check that every row still forms a unique pattern. Then raise one odorant's concentration and add a weaker-binding receptor to its row, to see how the code changes with intensity.
+
+## Common Misconceptions
+- A stronger smell activates the same glomeruli, only harder. (Higher concentrations also recruit lower-affinity receptors, so the set of active glomeruli changes. Some odorants smell different at high concentration.)
+- Olfactory sensory neurons, like most neurons, last a lifetime. (They are exposed to the outside air and are replaced throughout life from stem cells in the olfactory epithelium.)
+- Binding of the odorant opens the depolarizing channel directly. (The receptor acts through Golf, adenylyl cyclase and cAMP, which opens cyclic nucleotide-gated channels. This cascade amplifies the signal.)
+
 ## Questions
 
 ```yaml

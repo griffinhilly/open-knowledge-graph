@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Synthesized from precursors via enzymatic pathways in presynaptic terminal. Rapidly packaged into vesicles via transporters, protecting from degradation and enabling precise release.
 
+## How It's Best Learned
+Sketch a presynaptic terminal and draw the dopamine route through it: tyrosine to L-DOPA by tyrosine hydroxylase, L-DOPA to dopamine by DOPA decarboxylase, then VMAT2 moving dopamine into an acidic vesicle. Block one step at a time and predict the result. With VMAT2 blocked, dopamine stays in the cytoplasm, where MAO breaks it down.
+
+## Common Misconceptions
+- Transmitter drifts into vesicles by diffusion. (Vesicles hold transmitter at far higher concentration than the cytoplasm. Vesicular transporters pump it in uphill, powered by the proton gradient that a vesicular proton pump builds.)
+- Every neurotransmitter is made from an amino acid. (Acetylcholine is made from choline and acetyl-CoA by choline acetyltransferase.)
+- Neuropeptides are made at the terminal, like small-molecule transmitters. (Neuropeptides are made on ribosomes in the cell body, packed into dense-core vesicles, and shipped down the axon. The terminal cannot make more on its own.)
+
 ## Questions
 
 ```yaml

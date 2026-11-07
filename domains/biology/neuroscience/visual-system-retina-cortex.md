@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Light activates photoreceptors → bipolar cells → ganglion cells → optic nerve → LGN → V1. Ganglion cells have center-surround fields. V1 neurons tuned to orientation, direction, spatial frequency.
 
+## How It's Best Learned
+Draw both eyes, the optic chiasm, both optic tracts and both V1s. Shade the left visual field and follow it to the right hemisphere: through the nasal retina of the left eye, which crosses, and the temporal retina of the right eye, which does not. Then cut the chiasm at the midline and predict the loss: the outer (temporal) half of the field in each eye.
+
+## Common Misconceptions
+- Each eye sends its signals to the opposite hemisphere. (Fibers sort by visual field, not by eye. Each hemisphere receives the opposite half of the visual field from both eyes.)
+- A ganglion cell fires most when light floods its whole receptive field. (Light on the surround cancels part of the center response. A spot that fills only the center drives an ON-center cell best.)
+- V1 holds a picture of the scene, like a screen the brain looks at. (V1 neurons each report local features, such as edge orientation and spatial frequency, at one place in the field. Recognizing objects depends on later visual areas.)
+
 ## Questions
 
 ```yaml

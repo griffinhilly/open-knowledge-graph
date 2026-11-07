@@ -22,7 +22,15 @@ status: validated
 # Voltage-Gated Sodium Channels
 
 ## Core Idea
-Open at depolarization (~−55 mV), allowing rapid Na+ influx. Have activation gate (fast) and inactivation gate (faster), producing transient inward current.
+Open at depolarization (~−55 mV), allowing rapid Na+ influx. Have activation gate (fast) and inactivation gate (slower), producing transient inward current.
+
+## How It's Best Learned
+Draw a three-state diagram: closed, open and inactivated. In each state, show the position of the m gate and the h gate, and label each arrow with the voltage change that drives it. Then walk one channel through a spike: closed at −70 mV, open on the upstroke, inactivated near the peak, and closed again only after repolarization. Use the diagram to explain why a strong stimulus fails during the absolute refractory period.
+
+## Common Misconceptions
+- An inactivated channel is the same as a closed one. (A closed channel can open when the membrane depolarizes. An inactivated channel cannot open until the membrane repolarizes and it recovers.)
+- During a spike, Na⁺ pours in until the concentrations inside and outside are equal. (Only a tiny number of ions cross, and inactivation ends the influx within about a millisecond. The bulk concentrations barely change.)
+- At threshold, every Na⁺ channel opens at once. (The chance of opening rises steeply with depolarization. At threshold, enough channels open that the inward Na⁺ current outruns the outward currents, and depolarization feeds on itself.)
 
 ## Questions
 

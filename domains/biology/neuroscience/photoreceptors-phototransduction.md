@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Photoreceptor cells contain light-sensitive opsins that, when activated by photons, trigger G-protein cascades that close cGMP-gated ion channels, hyperpolarizing the photoreceptor and reducing glutamate release. This unusual inverted design—light causes decreased neurotransmitter release—is optimized for single-photon detection and fast temporal dynamics.
 
+## How It's Best Learned
+Make a two-column table, dark versus light, with one row per step: retinal shape, transducin, PDE, cGMP level, channel state, membrane potential and glutamate release. Fill in the dark column first, since it is the active state. Then test the chain with a prediction. A drug that blocks PDE keeps cGMP high, so the channels stay open and the light response shrinks.
+
+## Common Misconceptions
+- Light opens ion channels in a photoreceptor, the way a stimulus excites most sensory cells. (Light closes the cGMP-gated channels. The cell hyperpolarizes and releases less glutamate.)
+- Rods and cones fire action potentials to report light. (They signal with graded changes in membrane potential that set a continuous rate of glutamate release.)
+- A drop in photoreceptor glutamate affects every bipolar cell the same way. (ON bipolar cells depolarize when glutamate falls, while OFF bipolar cells hyperpolarize. One photoreceptor signal splits into two opposite channels.)
+
 ## Questions
 
 ```yaml

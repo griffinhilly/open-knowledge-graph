@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Different mechanoreceptors in skin (Meissner's, Pacinian, Merkel, and Ruffini corpuscles) have distinct morphologies and adaptation properties that encode different tactile features: light touch, vibration, sustained pressure, and skin stretch. The population response across these receptors is decoded by somatosensory cortex to create a unified tactile percept.
 
+## How It's Best Learned
+Fill in a 2×2 grid: small or large receptive field against rapid or slow adaptation. Meissner (small, rapid), Merkel (small, slow), Pacinian (large, rapid) and Ruffini (large, slow) each take one cell. Sketch each type's firing during a press held for a second. Then assign tasks to cells: reading Braille, feeling a phone buzz, catching a glass as it slips, and sensing finger posture.
+
+## Common Misconceptions
+- Touch receptors keep firing for as long as something presses on the skin. (Merkel cells and Ruffini endings do. Meissner and Pacinian corpuscles fire mainly when contact starts or ends.)
+- A receptor with a bigger receptive field gives finer spatial detail, because it covers more skin. (A large field blurs where the stimulus is. Small fields, as in Merkel cells and Meissner corpuscles, give the fingertip its spatial resolution.)
+- A Pacinian corpuscle adapts quickly because its nerve ending tires out. (Much of the fast adaptation comes from the layered capsule, which passes rapid changes to the ending and filters out sustained pressure.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +71,7 @@ Different mechanoreceptors in skin (Meissner's, Pacinian, Merkel, and Ruffini co
 
 When you pick up a coffee mug, your hand instantly registers its weight, temperature, surface texture, and the amount of grip force needed — all from a sheet of skin less than a few millimeters thick. This remarkable feat depends on four types of **mechanoreceptors** embedded at different depths in the skin, each tuned to a different aspect of mechanical stimulation. Understanding how they differ — in location, receptive field size, and adaptation rate — is the key to understanding how touch works.
 
-The four receptor types divide neatly along two dimensions. **Meissner's corpuscles** sit in the superficial dermis, just beneath the epidermis, and have small receptive fields (a few millimeters across). They are **rapidly adapting** — they fire when a stimulus first contacts the skin and when it lifts off, but fall silent during sustained contact. This makes them ideal detectors of light touch, slip, and low-frequency flutter (around 10–50 Hz). When you run your fingertip across a textured surface, it is primarily Meissner's corpuscles that encode the fine spatial pattern. **Merkel cells** also sit superficially with small receptive fields, but they are **slowly adapting** — they fire continuously as long as pressure is applied. This sustained response encodes the shape and edges of objects pressed against the skin, giving you the ability to read Braille or feel the raised lettering on a coin.
+The four receptor types divide neatly along two dimensions. **Meissner's corpuscles** sit in the superficial dermis, just beneath the epidermis, and have small receptive fields (a few millimeters across). They are **rapidly adapting** — they fire when a stimulus first contacts the skin and when it lifts off, but fall silent during sustained contact. This makes them ideal detectors of light touch, slip, and low-frequency flutter (around 10–50 Hz). When an object starts to slip in your grip, Meissner's corpuscles are among the first receptors to signal it. **Merkel cells** also sit superficially with small receptive fields, but they are **slowly adapting** — they fire continuously as long as pressure is applied. This sustained response encodes the shape and edges of objects pressed against the skin, giving you the ability to read Braille or feel the raised lettering on a coin.
 
 Deeper in the skin, **Pacinian corpuscles** have large receptive fields (covering an entire finger or more) and are rapidly adapting — exquisitely so, responding best to high-frequency vibration (100–300 Hz). Their onion-like layered capsule mechanically filters out slow, sustained pressure, passing only rapid changes to the sensory nerve ending at the core. When you feel the vibration of a phone in your pocket or the texture of fabric through a tool handle, Pacinian corpuscles are doing the work. **Ruffini endings**, also deep with large receptive fields, are slowly adapting and respond to skin stretch. They are thought to contribute to the perception of hand shape and finger position by detecting the lateral stretching of skin that occurs during joint movement and grip.
 

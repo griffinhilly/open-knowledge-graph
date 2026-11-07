@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Neurons are functionally divided into three main compartments: the soma (cell body) containing the nucleus where integration occurs, dendrites that receive signals from other neurons, and the axon that transmits signals to downstream targets. Each compartment has specialized molecular machinery suited to its electrical and signaling properties. The distinct morphology of each compartment reflects its computational role in neuronal function.
 
+## How It's Best Learned
+Build a table with one column each for soma, dendrites and axon. Use rows for role (input, integration, output), key channels, protein synthesis, microtubule orientation, and what happens to a voltage signal there. Then trace one input from a distal dendritic spine to a synaptic bouton, naming the row that matters at each step.
+
+## Common Misconceptions
+- An action potential starts wherever the synaptic input arrives. (Inputs make graded potentials in the dendrites and soma. The spike is normally triggered at the axon hillock and initial segment, where sodium channels are densest.)
+- Every protein a dendrite uses has to be made in the soma and shipped out. (Dendrites carry ribosomes and mRNAs, so some proteins are made locally near synapses.)
+- Membrane proteins drift freely over the whole neuron, so the compartments differ only in shape. (Targeted transport and a diffusion barrier at the axon initial segment keep each compartment's set of membrane proteins distinct.)
+
 ## Questions
 
 ```yaml

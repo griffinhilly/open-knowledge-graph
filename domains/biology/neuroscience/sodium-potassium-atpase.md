@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The Na+/K+-ATPase pumps three Na+ ions out and two K+ ions into the cell using ATP hydrolysis, maintaining the steep concentration gradients essential for neuronal excitability. Although the pump generates a small electrogenic (outward) current, its primary role is establishing chemical driving forces that ion channels subsequently exploit for electrical signaling.
 
+## How It's Best Learned
+Draw the pump cycle as four boxes: inward-facing with 3 Na⁺ bound, phosphorylated and outward-facing as Na⁺ leaves, binding 2 K⁺ outside, then dephosphorylated as K⁺ is released inside. Tally the charge for one cycle: one net positive charge leaves per ATP. Then sketch a timeline after ouabain block, marking what changes within seconds and what changes over minutes.
+
+## Common Misconceptions
+- The pump swaps sodium for potassium one for one. (It moves 3 Na⁺ out for every 2 K⁺ in, so each cycle carries one net positive charge outward. This makes the pump electrogenic.)
+- The pump has to reset the ions after each action potential before the neuron can fire again. (K⁺ channels repolarize the membrane, and each spike changes the bulk concentrations very little. The pump restores the gradients on a slower timescale.)
+- ATP opens the pump like a gate, and the ions then flow down their gradients. (The pump moves both ions against their gradients. Phosphorylation by ATP drives the shape change that carries them across.)
+- The pump's current produces most of the resting potential. (Its direct current adds only a few millivolts. Most of the resting potential comes from K⁺ leaking out through K⁺ channels, down the gradient the pump maintains.)
+
 ## Questions
 
 ```yaml

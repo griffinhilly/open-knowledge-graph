@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Serotonin (5-HT) released from raphe nuclei modulates mood, anxiety, aggression, and sleep through widespread cortical and limbic projections. Reduced serotonergic function is associated with depression and anxiety; selective serotonin reuptake inhibitors increase synaptic serotonin by blocking reuptake transporters.
 
+## How It's Best Learned
+Draw the raphe nuclei with arrows to prefrontal cortex, amygdala, hippocampus and hypothalamus, labeling each with a function it modulates. Then lay out an SSRI timeline. In the first hours, SERT is blocked and synaptic serotonin rises. Over weeks, slower changes follow, such as receptor desensitization and plasticity. Keep the timeline in view when judging any "low serotonin" explanation.
+
+## Common Misconceptions
+- Depression is caused by a simple shortage of serotonin. (Direct evidence for a serotonin deficit in depressed patients is inconsistent, and the question is still debated. The weeks-long delay of SSRI effects also points to slower downstream changes.)
+- Serotonin made in the gut acts on mood in the brain. (Serotonin does not readily cross the blood–brain barrier. Brain serotonin is made by raphe neurons from tryptophan, which can cross.)
+- All serotonin receptors have the same effect on the neurons that carry them. (5-HT1A receptors usually inhibit neurons, 5-HT2A receptors usually excite them, and 5-HT3 is a fast ion channel. The response depends on which receptor a cell expresses.)
+
 ## Questions
 
 ```yaml

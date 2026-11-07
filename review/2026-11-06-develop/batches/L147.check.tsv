@@ -1,0 +1,68 @@
+domains/computer-science/artificial-intelligence/model-interpretability.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/model-interpretability.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/monte-carlo-methods-rl.md	how	3	0	ok	Verified mean of +1, -1, +1 = 1/3. Note (old q:2 question, not fixed): "require mainly partial episodes" is garbled; statement stays false.
+domains/computer-science/artificial-intelligence/monte-carlo-methods-rl.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/monte-carlo-tree-search.md	how	3	0	ok	Verified UCB1 with ln 10 and C = sqrt 2: 2.017 and 1.384.
+domains/computer-science/artificial-intelligence/monte-carlo-tree-search.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/multi-task-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/multi-task-learning.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/multi-task-learning.md	old:q:3:question	1	1	fixed	"usually improves the performance of most task" was ungrammatical and made the false key debatable; restored "always improves the performance of every task", which the explanation refutes.
+domains/computer-science/artificial-intelligence/multilayer-perceptrons.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/naive-bayes-classifier.md	mis	8	1	fixed	Bullet 4 ("naive" means ignoring Bayes' theorem or priors) was a strawman; cut, 3 bullets remain.
+domains/computer-science/artificial-intelligence/naive-bayes-classifier.md	old:q:1:explanation	1	1	fixed	Typo in factorization: Pₙ(Xₙ|C) -> P(Xₙ|C). Note (not fixed): q:4 answer says 0.00003 where q:0 uses 0.000003.
+domains/computer-science/artificial-intelligence/named-entity-recognition.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/neural-networks-intro.md	how	4	0	ok	Verified ReLU XOR network: outputs 0, 1, 1, 0.
+domains/computer-science/artificial-intelligence/neural-networks-intro.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/neural-networks-intro.md	old:q:1:question	1	1	fixed	"mainly linear activation functions" made the false key wrong (some nonlinearity allows approximation); changed to "only linear", matching the explanation.
+domains/computer-science/artificial-intelligence/nlp-language-models.md	how	4	0	ok	Verified bigrams: P(cat|the) = 2/3, P(sat|cat) = 1/2. Note (old q:3, not fixed): "single training objective" ignores instruction tuning and RLHF used by modern LLMs.
+domains/computer-science/artificial-intelligence/nlp-language-models.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/object-detection-networks.md	mis	8	1	fixed	Bullet 1 said every detector produces many candidates for NMS; NMS-free detectors such as DETR exist. Softened to "Most detectors".
+domains/computer-science/artificial-intelligence/object-detection-networks.md	old:q:2:explanation	1	1	fixed	Credited shared features as Faster R-CNN's innovation over Fast R-CNN; Fast R-CNN already computed the feature map once. Restated: the RPN is the innovation.
+domains/computer-science/artificial-intelligence/optimization-algorithms.md	how	4	0	ok	Verified Adam first step: m-hat = g, v-hat = g^2, step about alpha * sign(g).
+domains/computer-science/artificial-intelligence/optimization-algorithms.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/overfitting-underfitting.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/overfitting-underfitting.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/policy-gradient-methods.md	how	4	0	ok	Verified softmax gradient (0.5, -0.5) and new probability 0.731.
+domains/computer-science/artificial-intelligence/policy-gradient-methods.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/policy-networks-neural.md	mis	8	1	fixed	Bullet 1 said a policy network outputs a distribution; deterministic policy networks (DDPG, TD3) exist. Softened to "usually outputs".
+domains/computer-science/artificial-intelligence/policy-networks-neural.md	old:q:1:explanation	1	1	fixed	Baseline derivation was wrong (moved gradient outside E[log pi] and said log-probabilities sum to zero). Replaced with sum over a of grad pi = grad 1 = 0.
+domains/computer-science/artificial-intelligence/principal-component-analysis.md	how	3	0	ok	Verified eigenvalues 3 and 1, ratio 3/4.
+domains/computer-science/artificial-intelligence/principal-component-analysis.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/probabilistic-graphical-models.md	how	4	0	ok	Verified 6 vs 7 parameters and at most 160 vs 2^20 - 1.
+domains/computer-science/artificial-intelligence/probabilistic-graphical-models.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/probabilistic-graphical-models.md	old:q:1:explanation	1	1	fixed	Called diagnostic (effect-to-cause) inference "explaining away"; explaining away is the collider pattern. Removed the mislabel.
+domains/computer-science/artificial-intelligence/recommendation-systems.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/recommendation-systems.md	mis	8	0	ok	Note (old q:1 explanation, not fixed): calls filter bubbles a content-based problem only; collaborative filtering has them too.
+domains/computer-science/artificial-intelligence/recurrent-neural-networks.md	how	4	0	ok	Verified 0.5^10 = 0.00098 and 1.5^10 = 57.7.
+domains/computer-science/artificial-intelligence/recurrent-neural-networks.md	mis	8	0	ok	Note (old q:2, not fixed): statement says "theoretically" while the explanation concedes the theory and refutes only the practice.
+domains/computer-science/artificial-intelligence/regularization-techniques.md	how	5	0	ok	Verified L2 minimizers 1.5 and 0.2; L1 soft-threshold gives 2.5 and 0.
+domains/computer-science/artificial-intelligence/regularization-techniques.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/reinforcement-learning-intro.md	how	4	0	ok	Verified returns 8.1 and 2.5.
+domains/computer-science/artificial-intelligence/reinforcement-learning-intro.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/representation-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/representation-learning.md	mis	8	0	ok	Note (old q:0 and q:1 explanations, not fixed): claim the bottleneck filters out noise and that representations generalize "far beyond their training distribution"; both overstated and in tension with new bullets 1 and 3.
+domains/computer-science/artificial-intelligence/roc-auc.md	how	4	0	ok	Verified points (0,0.5), (0.5,0.5), (0.5,1), (1,1); AUC 0.75 = 3 of 4 pairs.
+domains/computer-science/artificial-intelligence/roc-auc.md	mis	8	0	ok	Note (old Core Idea, not fixed): "ideal for imbalanced problems" conflicts with the Explainer's precision-recall caveat.
+domains/computer-science/artificial-intelligence/self-attention.md	how	5	0	ok	Verified scores 1.41/0, softmax 0.80/0.20.
+domains/computer-science/artificial-intelligence/self-attention.md	mis	8	1	fixed	Bullet 4 said order comes "only from the positional encodings added to the inputs"; RoPE and ALiBi act inside attention, and causal masks leak order. Softened to "supplied separately, usually by positional encodings".
+domains/computer-science/artificial-intelligence/self-attention.md	old:ex	2	2	fixed	Per-head size "dₖ/h" -> "d_model/h" (dₖ is already the per-head size). "permutation-invariant" -> "permutation-equivariant".
+domains/computer-science/artificial-intelligence/self-attention.md	old:q:0:explanation	1	1	fixed	Called the property invariance while describing equivariance; now says equivariant, and that pooling for classification makes the result order-blind.
+domains/computer-science/artificial-intelligence/self-supervised-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/self-supervised-learning.md	mis	8	0	ok	Note (old Explainer, not fixed): "dominant paradigm in self-supervised vision" for contrastive learning is dated.
+domains/computer-science/artificial-intelligence/self-supervised-learning.md	old:q:0:explanation	1	1	fixed	"High pretext accuracy is necessary" contradicted q:2's explanation; now "not sufficient".
+domains/computer-science/artificial-intelligence/semantic-networks.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/semantic-networks.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/semantic-networks.md	old:q:4:answer	1	1	fixed	Credited first-order logic with negation-as-failure, which belongs to logic programming. Now "explicit exception conditions". Note (not fixed): "handles this cleanly" is still strong, since FOL is monotonic and conflicting rules give a contradiction.
+domains/computer-science/artificial-intelligence/semantic-networks.md	old:q:4:explanation	1	1	fixed	Said description logics/OWL handle exceptions; standard DLs are monotonic and have no defaults. Removed "exceptions".
+domains/computer-science/artificial-intelligence/semantic-segmentation.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/semi-supervised-learning.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/semi-supervised-learning.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/semi-supervised-learning.md	old:q:3:question	1	1	fixed	"will typically improve or at least not harm" made the false key debatable (SSL often helps); restored "will always", which the explanation refutes.
+domains/computer-science/artificial-intelligence/sentiment-analysis-nlp.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/sequence-labeling.md	how	4	0	ok	Verified scores 1/4/0/1 and P(NV) = e^4/(2e + e^4 + 1) = 0.894.
+domains/computer-science/artificial-intelligence/sequence-labeling.md	mis	6	0	ok
+domains/computer-science/artificial-intelligence/sequence-labeling.md	old:q:2:explanation	1	1	fixed	Said the forward algorithm computes a partition function in HMMs; HMMs are locally normalized, and forward gives P(x). Restated for each model.
+domains/computer-science/artificial-intelligence/sequence-labeling.md	old:ex	1	1	fixed	"consistently outperform HMMs" -> "typically", matching the Core Idea.
+domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md	how	4	0	ok	Verified greedy 0.24 vs beam 0.36.
+domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md	mis	8	1	fixed	Bullet 2 said output length is "independent of" input length; they are correlated. Changed to "not tied to".
+domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md	old:q:1	2	2	fixed	Keyed option and explanation claimed beam search is at least as good as greedy decoding; not guaranteed, since the greedy path can drop out of the beam. Reworded stem, option 1 and explanation; key unchanged.

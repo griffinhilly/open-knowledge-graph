@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 NMDA-type glutamate receptors are voltage-dependent and require both glutamate binding and postsynaptic depolarization to open, allowing substantial Ca2+ influx. This coincidence-detection property makes NMDA receptors ideal sensors for Hebbian learning: they signal when presynaptic (glutamate) and postsynaptic (depolarization) events occur together, triggering LTP and other plastic changes.
 
+## How It's Best Learned
+Fill in a 2×2 table: glutamate present or absent, and the postsynaptic membrane at rest or depolarized. For each cell, predict whether the NMDA receptor passes Ca²⁺. Then sketch the NMDA current against voltage with and without Mg²⁺. Without Mg²⁺ the curve is nearly a straight line. With Mg²⁺, inward current is tiny at −80 mV and grows as depolarization removes the block.
+
+## Common Misconceptions
+- The Mg²⁺ block snaps off at one exact voltage, such as −40 mV. (Relief is graded. The more depolarized the membrane, the larger the share of receptors that are unblocked at any moment.)
+- Glutamate is the only molecule that has to bind for the NMDA receptor to open. (The receptor also needs a co-agonist, glycine or D-serine, bound at a separate site.)
+- Any rise in Ca²⁺ through NMDA receptors leads to LTP. (At many synapses, a large and fast Ca²⁺ rise favors LTP, while a smaller, prolonged rise tends to produce long-term depression.)
+
 ## Questions
 
 ```yaml

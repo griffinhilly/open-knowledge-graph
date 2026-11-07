@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Contrary to classical dogma, neural stem cells in the adult hippocampus (and olfactory bulb) generate new neurons throughout life. These newborn neurons integrate into existing circuits and contribute to learning and memory; disrupting neurogenesis impairs cognitive performance. Activity, enrichment, and learning promote neurogenesis, while aging and stress suppress it.
 
+## How It's Best Learned
+Draw a timeline for one newborn granule cell: division in the subgranular zone, dendrite growth, an axon reaching CA3, then the hyperexcitable window at about 4–6 weeks. Mark where exercise, learning and stress act on it. Then read an ablation experiment as a contrast: which task fails (telling two similar contexts apart) and which survives (recognizing a distinct one).
+
+## Common Misconceptions
+- Adult neurogenesis happens all over the brain. (It is well established in two niches, the hippocampal subgranular zone and the subventricular zone that feeds the olfactory bulb. Claims for other regions remain debated.)
+- Every neuron born in the adult brain becomes a lasting part of a circuit. (Many newborn cells die within their first weeks. Learning and activity during that period raise the share that survive.)
+- Rodent results tell us exactly how much neurogenesis continues in adult humans. (The extent in adult humans is debated, and studies of human brain tissue have reached conflicting conclusions.)
+
 ## Questions
 
 ```yaml

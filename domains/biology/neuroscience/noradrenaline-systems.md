@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Synthesized in locus coeruleus. Enhances arousal, attention, stress responsiveness. Locus coeruleus fires phasically to novel/salient stimuli, releasing noradrenaline to improve detection and learning.
 
+## How It's Best Learned
+Draw two firing traces for one locus coeruleus neuron: steady tonic firing, then a brief phasic burst after a sudden noise. Under each trace, write the behavioral state it goes with. Then draw an inverted-U curve of performance against noradrenaline level. Place drowsy, focused and panicked on it, and label where α₂ receptors (moderate levels) and α₁ receptors (high levels) dominate.
+
+## Common Misconceptions
+- Noradrenaline is made in the cytoplasm, the same way dopamine is. (Dopamine β-hydroxylase works inside vesicles. Dopamine is loaded into the vesicle first and converted to noradrenaline there.)
+- The noradrenaline acting in the brain comes from the adrenal glands during stress. (The adrenal medulla releases mostly adrenaline into the blood. Noradrenaline in the brain is made by brainstem neurons, chiefly in the locus coeruleus.)
+- More noradrenaline always sharpens attention. (Performance follows an inverted U. Past a moderate level, extra noradrenaline impairs prefrontal function.)
+
 ## Questions
 
 ```yaml

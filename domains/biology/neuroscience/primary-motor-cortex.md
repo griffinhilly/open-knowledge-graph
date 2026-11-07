@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Primary motor cortex (M1) contains a motor map (homunculus) where different body parts are represented and controllable by electrical stimulation. M1 neurons encode movement parameters (direction, force, velocity), and their coordinated activity drives voluntary movement through descending projections to spinal circuits. Learning new motor skills involves plastic reorganization of this map.
 
+## How It's Best Learned
+Compute a population vector by hand. Give four neurons preferred directions of 0°, 90°, 180° and 270°, firing 8, 8, 2 and 2 spikes/s above baseline. Summing each neuron's preferred direction weighted by its rate gives x = 8 − 2 = 6 and y = 8 − 2 = 6, a reach toward 45°. Then change one rate and watch the predicted direction move.
+
+## Common Misconceptions
+- The left motor cortex moves the left side of the body. (Most corticospinal fibers cross in the medulla, so each M1 mainly controls the opposite side.)
+- M1 is the only cortical area that sends commands to the spinal cord. (Premotor, supplementary motor and somatosensory areas also send corticospinal axons, and planning draws on premotor and parietal cortex.)
+- The homunculus has sharp borders, with one patch per body part. (Representations overlap and intermix, so one finger is represented at many sites. The borders shift with use.)
+
 ## Questions
 
 ```yaml

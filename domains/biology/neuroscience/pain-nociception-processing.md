@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Nociceptors detect noxious stimuli and initiate both reflex withdrawal and conscious pain perception through thalamic and cortical pathways. Pain is multidimensional, combining sensory (location, intensity) and emotional (suffering, fear) components. Descending pathways from brainstem can suppress nociceptive transmission, allowing pain suppression during stress or with opioid drugs.
 
+## How It's Best Learned
+Work out the two waves of pain for a hand 1 m from the spinal cord. An A-delta fiber at 20 m/s delivers its signal in 0.05 s, while a C fiber at 1 m/s takes 1 s. Then draw the pathway from skin to cortex and mark three control points: the touch "gate" in the dorsal horn, descending PAG inhibition, and the split between S1 and the cingulate and insula.
+
+## Common Misconceptions
+- Nociceptor firing is the same thing as pain. (Nociceptor firing is a signal. Pain is the experience the brain builds from it, and pain can occur without nociceptor input, as in phantom limb pain.)
+- You pull your hand off a hot stove because you feel the pain. (The withdrawal reflex runs through spinal circuits and can begin before the signal reaches the cortex.)
+- Descending pathways from the brainstem can only turn pain down. (The same brainstem regions can also facilitate nociceptive transmission, which may contribute to some chronic pain states.)
+
 ## Questions
 
 ```yaml

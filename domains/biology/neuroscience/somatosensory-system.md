@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Mechanoreceptors, thermoreceptors, nociceptors transduce touch, temperature, pain. Via dorsal horn to spinothalamic tract (pain) or dorsal columns (touch) to S1. S1 contains somatotopic body map.
 
+## How It's Best Learned
+Draw both ascending pathways from each leg on one spinal cord sketch, in two colors. Dorsal column fibers stay on their own side until the medulla. Spinothalamic fibers synapse in the dorsal horn and cross within a segment or two. Place a lesion on the left half of the thoracic cord and read off the losses below it: fine touch on the left, pain and temperature on the right.
+
+## Common Misconceptions
+- Pain and touch travel to the brain along the same tract. (Fine touch and proprioception use the dorsal column-medial lemniscal pathway, while pain and temperature use the spinothalamic tract. The two cross the midline at different levels.)
+- Sensory signals go straight from the spinal cord to the cortex. (Both pathways relay in the thalamus before reaching S1.)
+- Each body part gets cortical space in proportion to its size. (S1 territory follows receptor density and acuity. The hands, lips and tongue get large areas, and the back gets a small one.)
+
 ## Questions
 
 ```yaml

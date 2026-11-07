@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Action potentials propagate continuously along entire membrane. Depolarized region passively depolarizes adjacent regions through local current, triggering new action potentials. Slow (~1 m/s), depends on diameter.
 
+## How It's Best Learned
+Use the rule that conduction velocity in unmyelinated axons scales roughly with the square root of diameter. Scale down from the squid giant axon (about 1 mm, about 25 m/s) to a 1 μm C fiber. Diameter falls 1,000-fold, so velocity falls about 32-fold, to under 1 m/s. Then sketch voltage decaying ahead of an active patch in a thin and a thick axon.
+
+## Common Misconceptions
+- The action potential gets weaker as it travels along an unmyelinated axon. (Each patch regenerates a full action potential, so in a uniform axon the spike keeps about the same size from start to end.)
+- Conduction is slow because ions drift slowly down the cytoplasm from one end to the other. (Each ion moves only a short distance. The delay comes from charging each patch of membrane to threshold and regenerating the spike there, over and over.)
+- Doubling an axon's diameter doubles its conduction speed. (Velocity grows roughly with the square root of diameter, so doubling it gives about 1.4 times the speed.)
+
 ## Questions
 
 ```yaml

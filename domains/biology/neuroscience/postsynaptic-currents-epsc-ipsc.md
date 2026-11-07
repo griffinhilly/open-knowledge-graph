@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 EPSCs: Na+/Ca2+ inward current through glutamate receptors, depolarizes. IPSCs: Cl− inward through GABA_A, hyperpolarizes. Sum determines firing.
 
+## How It's Best Learned
+Compute currents with I = g × (V_m − E_rev), taking g = 1 nS for each synapse. At −70 mV, an AMPA synapse (E_rev ≈ 0 mV) gives −70 pA, a large inward current. A GABA_A synapse (E_rev ≈ −75 mV) gives only +5 pA outward. Repeat at −50 mV: the GABA_A current grows to +25 pA, showing why inhibition pushes back harder as the cell nears threshold.
+
+## Common Misconceptions
+- Chloride ions flow in during an IPSC, so the IPSC is an inward current. (Current direction is defined by positive charge. Negative ions entering the cell count as an outward current.)
+- An EPSC is carried only by Na⁺ entering the cell. (AMPA channels pass both Na⁺ and K⁺, which is why their current reverses near 0 mV. At rest the net current is inward because the Na⁺ driving force is much larger.)
+- An EPSC and an EPSP are the same event. (The EPSC is the current through the synaptic channels. The EPSP is the voltage change it causes, which lasts longer because the membrane charges and discharges slowly.)
+
 ## Questions
 
 ```yaml
@@ -52,8 +60,8 @@ EPSCs: Na+/Ca2+ inward current through glutamate receptors, depolarizes. IPSCs: 
 
 - question: "In mature adult neurons, GABA_A receptor activation generally produces inhibition by driving the membrane potential toward a hyperpolarized chloride reversal potential."
   type: true-false
-  answer: false
-  explanation: "This is only true for mature neurons. In immature developing neurons (and in some adult neurons), the chloride transporter NKCC1 predominates over KCC2, maintaining high intracellular chloride concentrations. As a result, the chloride reversal potential is more depolarized than the resting potential, and GABA_A activation causes chloride to flow OUT of the cell — producing depolarization rather than hyperpolarization. GABA is therefore excitatory early in development. This developmental switch (from KCC2 maturation progressively shifting the chloride equilibrium) is why neonatal seizures can be paradoxically worsened by benzodiazepines that potentiate GABA_A, an important clinical consideration."
+  answer: true
+  explanation: "This is true for most mature neurons. In immature developing neurons (and in some adult neurons), the chloride transporter NKCC1 predominates over KCC2, maintaining high intracellular chloride concentrations. As a result, the chloride reversal potential is more depolarized than the resting potential, and GABA_A activation causes chloride to flow OUT of the cell — producing depolarization rather than hyperpolarization. GABA is therefore excitatory early in development. This developmental switch (from KCC2 maturation progressively shifting the chloride equilibrium) is why neonatal seizures can be paradoxically worsened by benzodiazepines that potentiate GABA_A, an important clinical consideration."
 
 - question: "Why does the TIMING of an IPSC relative to incoming EPSCs matter for whether excitation succeeds in triggering an action potential? Explain with reference to the neuron's integration process."
   type: short-answer

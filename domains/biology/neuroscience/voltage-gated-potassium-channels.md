@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Open more slowly than Na+ channels during depolarization, allowing K+ efflux that repolarizes membrane. Lack fast inactivation, determining action potential duration.
 
+## How It's Best Learned
+Sketch Na⁺ and K⁺ conductance during a 10 ms clamp step to 0 mV. The Na⁺ conductance rises and falls within a millisecond or two, while the K⁺ conductance rises slowly and stays up for the rest of the step. Then overlay an action potential, and mark where K⁺ conductance is still high after the voltage passes −70 mV. Predict how the spike changes when these channels are blocked.
+
+## Common Misconceptions
+- K⁺ flows into the cell during repolarization. (K⁺ flows out, down its electrochemical gradient. The loss of positive charge makes the inside more negative.)
+- Voltage-gated K⁺ channels set the resting potential. (They are mostly closed at rest. The resting potential depends mainly on K⁺ leak channels.)
+- The Na⁺/K⁺ pump repolarizes the membrane after each spike. (Repolarization comes from K⁺ leaving through voltage-gated K⁺ channels. The pump is far too slow to do it and works on the gradients over a longer timescale.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Open more slowly than Na+ channels during depolarization, allowing K+ efflux tha
     - "K⁺ rushes inward at negative voltages, hyperpolarizing the cell below its equilibrium potential"
     - "Na⁺ channels reopen at voltages below -70 mV, producing an inward current that causes undershoot"
   answer: 0
-  explanation: "Voltage-gated K⁺ channels lack the fast inactivation gate that Na⁺ channels possess. They stay open as long as the membrane is depolarized. As repolarization proceeds and the membrane voltage drops back through -70 mV toward the K⁺ equilibrium potential (~-90 mV), the channels are still open and still conducting K⁺ outward, continuing to pull the voltage more negative. Only once the membrane is sufficiently negative do the channels slowly close, allowing the resting potential to be re-established. Option B is wrong because K⁺ channels lack fast inactivation entirely — this is a defining feature distinguishing them from Na⁺ channels."
+  explanation: "Voltage-gated K⁺ channels lack the fast inactivation gate that Na⁺ channels possess. They stay open as long as the membrane is depolarized. As repolarization proceeds and the membrane voltage drops back through -70 mV toward the K⁺ equilibrium potential (~-90 mV), the channels are still open and still conducting K⁺ outward, continuing to pull the voltage more negative. Only once the membrane is sufficiently negative do the channels slowly close, allowing the resting potential to be re-established. Option B is wrong because delayed-rectifier K⁺ channels lack fast inactivation — this distinguishes them from Na⁺ channels."
 
 - question: "The delay in voltage-gated K⁺ channel opening relative to Na⁺ channel opening is essential for the action potential to reach its positive peak before repolarization begins."
   type: true-false

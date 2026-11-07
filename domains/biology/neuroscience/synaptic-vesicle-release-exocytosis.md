@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Action potentials open voltage-gated Ca2+ channels; Ca2+ influx triggers SNARE-mediated vesicle fusion. One quantum (~5,000 molecules) released per vesicle; probabilistic, depends on Ca2+ level.
 
+## How It's Best Learned
+Treat each docked vesicle as a coin flip. With 10 docked vesicles and a release probability of 0.2, one action potential releases 2 vesicles on average. About 11% of spikes release none, since 0.8¹⁰ ≈ 0.11. Then order the steps on a timeline: the spike arrives, Ca²⁺ channels open, Ca²⁺ binds synaptotagmin, and the SNARE complex finishes zippering to fuse the membranes.
+
+## Common Misconceptions
+- Depolarization of the terminal is what makes vesicles fuse. (Ca²⁺ entry is the trigger. If Ca²⁺ channels are blocked, action potentials still arrive but release stops.)
+- More Ca²⁺ entry makes each vesicle release more transmitter. (Ca²⁺ changes how likely each vesicle is to fuse, and so how many vesicles fuse. The content released by one vesicle does not depend on Ca²⁺ entry.)
+- A vesicle that has fused is used up, and new ones must be shipped from the cell body. (The vesicle membrane is retrieved by endocytosis at the terminal, refilled with transmitter, and docked again.)
+
 ## Questions
 
 ```yaml

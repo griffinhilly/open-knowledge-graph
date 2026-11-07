@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Short-term plasticity operates on timescales of 100 ms to seconds through presynaptic (residual Ca2+, release probability changes) and postsynaptic (receptor desensitization) mechanisms. Synaptic facilitation increases transmission during high-frequency activity, while depression decreases it, allowing neurons to encode temporal patterns of input.
 
+## How It's Best Learned
+Model a synapse as a vesicle pool of size 1.0 with release probability p, and compute paired-pulse ratios. At p = 0.5 with no refilling, spike one releases 0.5 and spike two releases 0.5 × 0.5 = 0.25, a ratio of 0.5. At p = 0.1, rising to 0.2 from residual Ca²⁺, spike two releases 0.2 × 0.9 = 0.18, a ratio of 1.8. Then lengthen the interval and let p and the pool recover.
+
+## Common Misconceptions
+- The second response in a pair is bigger because the postsynaptic cell has become more sensitive. (Paired-pulse facilitation is mainly presynaptic. Residual Ca²⁺ from the first spike raises release probability for the second.)
+- A synapse with a high release probability should facilitate the most. (High initial release probability tends to cause depression, because it empties the readily releasable pool quickly. Low-probability synapses are the ones that tend to facilitate.)
+- Depression means the terminal has run out of neurotransmitter. (Depression mainly reflects depletion of the small readily releasable pool of vesicles, while other vesicles remain. Postsynaptic receptor desensitization can add to it.)
+
 ## Questions
 
 ```yaml

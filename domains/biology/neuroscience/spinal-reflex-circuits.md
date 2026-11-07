@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Monosynaptic stretch reflex provides stability. Polysynaptic reflexes coordinate muscles. Central pattern generators produce rhythmic locomotor patterns with minimal descending input.
 
+## How It's Best Learned
+Draw the knee-jerk loop on a spinal cord cross-section: spindle, Ia afferent, one synapse onto the quadriceps motor neuron. Add a branch to an inhibitory interneuron that silences the hamstring motor neurons. On a second sketch, draw withdrawal with crossed extension. Mark + or − on flexors and extensors of both legs, and count the synapses in each path.
+
+## Common Misconceptions
+- The stretch reflex acts only on the muscle that was stretched. (Ia afferents also excite inhibitory interneurons that relax the opposing muscle. This two-synapse path is called reciprocal inhibition.)
+- Spinal reflexes are fixed and the brain cannot change them. (Descending pathways tune reflex strength. After damage to descending motor pathways, stretch reflexes often become exaggerated.)
+- Walking needs the brain to send a command for every step. (Central pattern generators in the spinal cord produce the stepping rhythm. Descending signals start, stop and adjust it.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Monosynaptic stretch reflex provides stability. Polysynaptic reflexes coordinate
 - question: "Central pattern generators can produce coordinated rhythmic motor patterns even in isolated spinal cord preparations with all descending input from the brain removed."
   type: true-false
   answer: true
-  explanation: "This has been demonstrated experimentally in cats, lampreys, and other animals: an isolated spinal cord (or even a section of it) bath-applied with neuromodulators like dopamine or NMDA can produce rhythmic, alternating patterns of motor activity resembling locomotion, with no input from supraspinal structures. The CPG rhythm is intrinsic to the spinal interneuron network. This finding fundamentally changed the understanding of locomotion: the brain initiates and modulates walking, but the basic stepping pattern is generated locally."
+  explanation: "This has been demonstrated experimentally in cats, lampreys, and other animals: an isolated spinal cord (or even a section of it) bath-applied with neuromodulators like serotonin or dopamine, or with the glutamate-receptor agonist NMDA, can produce rhythmic, alternating patterns of motor activity resembling locomotion, with no input from supraspinal structures. The CPG rhythm is intrinsic to the spinal interneuron network. This finding fundamentally changed the understanding of locomotion: the brain initiates and modulates walking, but the basic stepping pattern is generated locally."
 
 - question: "The knee-jerk reflex (patellar tendon reflex) is a polysynaptic reflex because it involves rapid coordination of multiple muscles."
   type: true-false
