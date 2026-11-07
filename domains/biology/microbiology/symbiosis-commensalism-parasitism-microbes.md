@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Microbes form mutualisms (e.g., nitrogen-fixing bacteria with plants), commensalisms (e.g., skin commensals), and parasitic relationships (e.g., pathogens). These interactions shape host fitness, evolution, and ecology. The human microbiome exemplifies how resident microbes provide benefits (vitamin synthesis, immune priming) while avoiding harm.
 
+## How It's Best Learned
+Score each relationship with a sign pair for the effect on microbe and host: (+,+) mutualism, (+,0) commensalism, (+,−) parasitism. Score Rhizobium in a legume nodule, Staphylococcus epidermidis on skin, and E. coli in the gut. Then change one condition for each, such as S. epidermidis on an implanted catheter or E. coli in the bladder, and score it again. Watching the signs change shows that the labels depend on context.
+
+## Common Misconceptions
+- "Pathogen" and "commensal" are fixed types of microbe. (The same species can be harmless in one site or host and cause disease in another, so the label describes the interaction.)
+- A commensal does nothing for the host. (Many residents compete with pathogens for space and nutrients or shape immune responses, which can tip the relationship toward mutualism.)
+- Parasites always evolve to become harmless over time. (Evolutionary models link virulence to transmission, so the level that is favored depends on how the parasite spreads; it can rise or fall.)
+- Mutualistic partners cooperate perfectly. (Partners can cheat; for example, some rhizobial strains fix little nitrogen while still drawing carbon from the plant.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Microbes drive planetary biogeochemical cycles: nitrifying bacteria oxidize ammonia to nitrate; denitrifiers return nitrogen to the atmosphere; sulfur-oxidizing and sulfate-reducing bacteria cycle sulfur; methanogenic archaea produce methane from organic matter. Photosynthetic microbes (cyanobacteria, algae) fix CO₂ and produce O₂; heterotrophic bacteria mineralize dead organic matter, releasing nutrients. Disruption of microbial communities by pollution or overuse of antimicrobials impairs ecosystem nutrient cycling.
 
+## How It's Best Learned
+Draw the nitrogen cycle as a redox ladder by oxidation state of N: NH₄⁺ at −3, N₂ at 0, NO₂⁻ at +3, NO₃⁻ at +5. Label each arrow with the process, whether it is an oxidation or a reduction, and whether it needs oxygen. Then build the same ladder for sulfur. Last, predict which arrows speed up when a field floods.
+
+## Common Misconceptions
+- Plants can take nitrogen straight from the air. (Plants lack nitrogenase and take up nitrogen mainly as ammonium or nitrate, which microbes produce.)
+- Nitrification and denitrification are two names for one process. (Nitrification oxidizes ammonia to nitrate, usually with oxygen; denitrification reduces nitrate to N₂ gas, usually without oxygen.)
+- Methane from wetlands goes straight into the air. (Methanotrophs in oxygenated layers can oxidize much of the methane to CO₂ before it escapes.)
+- Nitrification is carried out by bacteria alone. (Ammonia-oxidizing archaea also perform the first step, and some bacteria can oxidize ammonia all the way to nitrate.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Microbes drive planetary biogeochemical cycles: nitrifying bacteria oxidize ammo
     - "Fertility would increase because fewer bacteria would compete with plants for soil nitrogen"
     - "Fertility would decline only in legume crops, which are uniquely dependent on root-nodule nitrogen fixation; other crops would be unaffected"
   answer: 1
-  explanation: "Atmospheric N₂ constitutes about 78% of Earth's atmosphere but is biologically inert — the triple bond can only be broken by nitrogenase, an enzyme found exclusively in certain prokaryotes (rhizobia, cyanobacteria, free-living soil bacteria). Without nitrogen fixation, the only inputs to the biological nitrogen cycle would be lightning-fixed nitrogen (a minor, weather-dependent source) and synthetic fertilizer production (which industrially mimics the Haber-Bosch process). Losses from denitrification, leaching, and crop removal would progressively deplete available nitrogen. Option D is incorrect — all crops require nitrogen, and the atmospheric reservoir is useless without microbial fixation."
+  explanation: "Atmospheric N₂ constitutes about 78% of Earth's atmosphere but is biologically inert — the triple bond can only be broken by nitrogenase, an enzyme found exclusively in certain prokaryotes (rhizobia, cyanobacteria, free-living soil bacteria). Without nitrogen fixation, the only inputs to the biological nitrogen cycle would be lightning-fixed nitrogen (a minor, weather-dependent source) and synthetic fertilizer production (the industrial Haber-Bosch process, which mimics biological fixation). Losses from denitrification, leaching, and crop removal would progressively deplete available nitrogen. Option D is incorrect — all crops require nitrogen, and the atmospheric reservoir is useless without microbial fixation."
 
 - question: "Ancient cyanobacteria were responsible for the Great Oxidation Event approximately 2.4 billion years ago, fundamentally transforming Earth's atmosphere from anoxic to oxygen-rich."
   type: true-false

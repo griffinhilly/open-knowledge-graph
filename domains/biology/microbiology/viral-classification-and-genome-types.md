@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Viruses are classified by genome type (dsDNA, ssDNA, dsRNA, ssRNA), polarity (positive or negative sense), and structure (enveloped or non-enveloped). The Baltimore classification groups viruses by replication strategy. Viral genomes range from <4 kb (satellite RNAs) to >1 Mb (giant viruses), determining replication complexity and host interactions.
 
+## How It's Best Learned
+Make a grid with Baltimore group as rows and envelope (yes or no) as columns. Place poliovirus and SARS-CoV-2 (both Group IV, one without and one with an envelope), adenovirus and herpesvirus (both Group I), influenza (Group V, enveloped) and rotavirus (Group III, non-enveloped). The filled grid shows that genome type and structure are separate axes. Then ask why the largest RNA genomes stay far smaller than the largest DNA genomes.
+
+## Common Misconceptions
+- Viruses with the same shape belong to the same Baltimore group. (Baltimore groups depend on genome type and the route to mRNA, and several groups contain both enveloped and non-enveloped viruses.)
+- Only negative-sense RNA viruses bring an enzyme into the cell. (Double-stranded RNA viruses also package their own RNA polymerase, and retroviruses package reverse transcriptase.)
+- A bigger capsid would let an RNA virus carry a much bigger genome. (Error-prone RNA copying limits genome size, since large genomes would pile up harmful mutations.)
+- A viral genome is always one continuous molecule. (Some genomes are segmented; influenza A, for example, carries eight RNA segments.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Viruses are classified by genome type (dsDNA, ssDNA, dsRNA, ssRNA), polarity (po
     - "Host cells recognize and degrade negative-sense RNA before it can reach the ribosome"
     - "Negative-sense RNA is chemically unstable outside the viral capsid and must be immediately copied"
   answer: 1
-  explanation: "Host ribosomes translate positive-sense RNA (5'→3' directionality matching mRNA). Negative-sense RNA is the complementary strand — it cannot be translated directly. The virus must therefore transcribe it into positive-sense mRNA before protein synthesis can begin. But the host cell has no RNA-dependent RNA polymerase (it doesn't need one — its own transcription uses DNA templates). So the virus must carry its own RdRp into the cell inside the virion. This is why negative-sense RNA viruses are unique in requiring a packaged polymerase as a structural component."
+  explanation: "Host ribosomes translate positive-sense RNA (5'→3' directionality matching mRNA). Negative-sense RNA is the complementary strand — it cannot be translated directly. The virus must therefore transcribe it into positive-sense mRNA before protein synthesis can begin. But the host cell has no RNA-dependent RNA polymerase (it doesn't need one — its own transcription uses DNA templates). So the virus must carry its own RdRp into the cell inside the virion. This is why negative-sense RNA viruses, like dsRNA viruses, require a packaged polymerase as a structural component."
 
 - question: "A student classifying a newly discovered virus notes its icosahedral capsid and lack of envelope, and concludes it belongs to the same Baltimore group as influenza. What is wrong with this reasoning?"
   type: multiple-choice

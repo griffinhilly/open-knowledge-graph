@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Retroviruses and related elements use reverse transcriptase to convert their RNA genome into DNA, which is integrated into the host genome. The enzyme synthesizes a cDNA strand complementary to viral RNA, degrades the RNA template, and synthesizes the second DNA strand. This allows long-term viral persistence but is error-prone, driving rapid evolution and drug resistance.
 
+## How It's Best Learned
+Draw the process as three stacked strands with 5'→3' arrows: viral RNA, the minus-strand cDNA primed by a tRNA, and the plus-strand DNA. Shade the RNA as RNase H removes it. Then do the error arithmetic: a genome of about 10,000 nucleotides copied at about one error per 10,000 nucleotides gives roughly one new mutation per genome copy. Use that number to explain why single-drug therapy fails.
+
+## Common Misconceptions
+- Reverse transcriptase turns protein information back into nucleic acid. (It copies RNA into DNA; no known enzyme copies protein sequence into nucleic acid.)
+- Reverse transcription is found only in retroviruses. (Retrotransposons, hepatitis B virus and the telomerase enzyme also use reverse transcription.)
+- RNase H corrects copying errors. (RNase H degrades the RNA strand of RNA:DNA hybrids; reverse transcriptase has no proofreading exonuclease.)
+- A high error rate makes the virus weak. (Most new mutations are harmful, but the large number of variants lets resistant and immune-escape mutants appear quickly.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +65,7 @@ Retroviruses and related elements use reverse transcriptase to convert their RNA
 
 - question: "Why does the error-prone nature of reverse transcriptase make combination antiretroviral therapy (rather than a single drug) necessary for HIV treatment?"
   type: short-answer
-  answer: "With ~1 error per 10,000 nucleotides and ~10,000 new virions produced per day in an untreated patient, the viral population generates enormous genetic diversity. For any single antiretroviral drug, a resistant mutant — one or two substitutions away from the wild type — is almost certainly already present in the viral population before treatment begins. A single drug eliminates drug-sensitive viruses but leaves resistant variants to proliferate, producing rapid treatment failure. Combination therapy (typically three or more drugs targeting different viral processes) requires the virus to simultaneously acquire multiple independent resistance mutations in the same genome, which is far less likely to occur by chance. The probability of resistance to all three drugs simultaneously is the product of the individual probabilities — essentially negligible."
+  answer: "With ~1 error per 10,000 nucleotides and ~10¹⁰ new virions produced per day in an untreated patient, the viral population generates enormous genetic diversity. For any single antiretroviral drug, a resistant mutant — one or two substitutions away from the wild type — is almost certainly already present in the viral population before treatment begins. A single drug eliminates drug-sensitive viruses but leaves resistant variants to proliferate, producing rapid treatment failure. Combination therapy (typically three or more drugs targeting different viral processes) requires the virus to simultaneously acquire multiple independent resistance mutations in the same genome, which is far less likely to occur by chance. The probability of resistance to all three drugs simultaneously is the product of the individual probabilities — essentially negligible."
   explanation: "This is the direct clinical application of understanding RT's error rate. The rapid generation of viral diversity means evolutionary space is densely sampled each replication cycle. Any single target can be 'escaped' by a single mutation; requiring simultaneous escape from three targets creates an evolutionary bottleneck that the error-prone RT cannot overcome fast enough. This principle — high mutation rate → pre-existing diversity → single-drug resistance → need for combination therapy — applies broadly to other rapidly evolving pathogens."
 ```
 

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Viral attachment proteins (e.g., spike proteins, gp120) recognize and bind specific host cell receptors, determining tissue tropism and host range. Receptor binding is highly specific and can be blocked by host immune responses; mutations in attachment proteins are a major mechanism of viral immune escape and emergence of new viral strains.
 
+## How It's Best Learned
+Sketch one influenza hemagglutinin head with its sialic-acid-binding pocket in the center and antibody epitopes around the rim. Place two mutations: one on the rim, which blocks an antibody but keeps binding, and one inside the pocket, which weakens receptor binding. Then compare avian-adapted HA, which prefers α2,3-linked sialic acid, with human-adapted HA, which prefers α2,6 linkages, and connect the shift to spillover risk.
+
+## Common Misconceptions
+- Host receptors exist so that viruses can get in. (Receptors such as CD4 and ACE2 have normal jobs in the body; viruses exploit them.)
+- Only enveloped viruses have attachment proteins. (Non-enveloped viruses bind receptors through parts of their capsid, such as surface loops or fiber proteins.)
+- Any mutation in an attachment protein helps the virus escape. (Many mutations reduce receptor binding or folding; escape variants are those that change antibody sites while keeping binding.)
+- Neutralizing antibodies kill the virus inside infected cells. (They act mainly outside cells by coating the attachment protein and blocking receptor binding or entry.)
+
 ## Questions
 
 ```yaml

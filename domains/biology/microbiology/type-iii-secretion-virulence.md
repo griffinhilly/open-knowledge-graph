@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Type III secretion systems (T3SS) are needle-like molecular machines that span both membranes of gram-negative pathogens and inject virulence proteins directly into host cells. This system is essential for pathogens like Salmonella and Shigella, allowing them to manipulate host cell signaling and create conditions favorable for invasion and survival.
 
+## How It's Best Learned
+Draw a gram-negative envelope beside a host cell and trace one effector protein: chaperone in the bacterial cytoplasm, basal body through both membranes, hollow needle, pore in the host membrane, host cytoplasm. Then predict the phenotype of three mutants: no needle, no host-membrane pore, and one missing effector. Compare the T3SS path with a toxin released into the medium.
+
+## Common Misconceptions
+- T3SS effectors are toxins released into the space around the bacterium. (They are delivered through the needle straight into the host cytoplasm, where outside defenses such as antibodies cannot reach them.)
+- Effectors pass through the needle fully folded. (The channel is too narrow for most folded proteins, so effectors travel at least partly unfolded, helped by chaperones.)
+- The needle is built and firing all the time. (Assembly and secretion are regulated by host-related cues, and secretion is often triggered by contact with a host cell.)
+- Each pathogen has a single T3SS. (Salmonella, for example, has two T3SSs encoded on different pathogenicity islands, used at different stages of infection.)
+
 ## Questions
 
 ```yaml

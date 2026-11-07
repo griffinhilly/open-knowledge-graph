@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Plasmids are small, circular, self-replicating DNA molecules carrying genes for antibiotic resistance, virulence factors, and metabolic capabilities. Horizontal gene transfer occurs through conjugation (direct transfer via pili), transformation (uptake of naked DNA), and transduction (transfer via bacteriophages). These mechanisms allow rapid spread of adaptive traits across species barriers, especially under antibiotic selection.
 
+## How It's Best Learned
+Make a table with conjugation, transformation and transduction as rows. Use these columns: is a living donor needed, is cell contact needed, is the transfer blocked by DNase, and what carries the DNA. Then apply it to a U-tube setup, where a filter separates two strains so cells cannot touch but DNA and phage can pass. Predict which mechanisms still work with the filter in place, and which work once DNase is added.
+
+## Common Misconceptions
+- Every plasmid can move itself to another cell. (Conjugative plasmids carry transfer genes; others are only mobilizable with help from a conjugative element, and some cannot transfer at all.)
+- Plasmids carry genes the cell needs to live. (Plasmid genes usually help under particular conditions, such as antibiotic exposure, and cells can often lose a plasmid and survive.)
+- Any two plasmids can share a cell indefinitely. (Plasmids of the same incompatibility group share replication control, so one tends to be lost over generations.)
+- All plasmids are small circles. (Plasmids range widely in size, and some bacteria, such as Borrelia and Streptomyces, carry linear plasmids.)
+
 ## Questions
 
 ```yaml

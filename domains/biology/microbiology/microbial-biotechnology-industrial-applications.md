@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Microbes are engineered factories producing insulin, antibiotics, enzymes, and biofuels via recombinant DNA technology. Fermentation scales microbial growth in bioreactors to industrial volumes. CRISPR and metabolic engineering optimize microbial metabolism for desired products. Bioremediation uses specialized microbes to degrade pollutants; probiotics restore beneficial microbiota. These applications generate billions in revenue and address energy, medical, and environmental challenges.
 
+## How It's Best Learned
+Work a host-choice table. List products in rows (insulin, a full monoclonal antibody, a detergent protease, fuel ethanol) and hosts in columns (E. coli, yeast, CHO cells, a filamentous fungus). For each product, ask whether it needs glycosylation, whether it must be secreted, and how cheap it must be. Then explain why the cheapest workable host wins in each row.
+
+## Common Misconceptions
+- E. coli can make any human protein if you give it the right gene. (Bacteria lack the ER and Golgi machinery for human-type glycosylation, so many glycoproteins need eukaryotic hosts.)
+- Inserting the product gene is enough to get high yield. (The host's own pathways compete for precursors and cofactors, so yield usually needs further pathway engineering.)
+- Feeding cells more sugar at the start makes more product. (Excess glucose can drive overflow metabolism to acetate or ethanol, which is why fed-batch feeding is common.)
+- Bioremediation needs engineered microbes. (Many cleanups rely on the pollutant-degrading abilities of naturally occurring microbes, sometimes helped by adding nutrients or oxygen.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Microbes are engineered factories producing insulin, antibiotics, enzymes, and b
 - question: "Bioremediation is primarily a theoretical application of microbial biotechnology with few proven real-world deployments at industrial or environmental scale."
   type: true-false
   answer: false
-  explanation: "Bioremediation is actively deployed at industrial and environmental scale. Pseudomonas and related bacteria are used to degrade petroleum hydrocarbons at oil spill sites; constructed wetland systems use microbial consortia to remove nitrogen and phosphorus from municipal wastewater; bioreactors with specialized microbial communities treat industrial effluents. The 2010 Deepwater Horizon spill, for example, involved large-scale application of hydrocarbon-degrading bacteria. While engineering challenges remain (especially for recalcitrant pollutants like chlorinated compounds), bioremediation is an established practice, not just a research prospect."
+  explanation: "Bioremediation is actively deployed at industrial and environmental scale. Pseudomonas and related bacteria are used to degrade petroleum hydrocarbons at oil spill sites; constructed wetland systems use microbial consortia to remove nitrogen and phosphorus from municipal wastewater; bioreactors with specialized microbial communities treat industrial effluents. After the 2010 Deepwater Horizon spill, for example, naturally occurring hydrocarbon-degrading bacteria broke down a large share of the oil. While engineering challenges remain (especially for recalcitrant pollutants like chlorinated compounds), bioremediation is an established practice, not just a research prospect."
 
 - question: "What does metabolic engineering mean in the context of industrial microbiology, and why is it more effective than simply inserting the gene for a target product into a host organism?"
   type: short-answer

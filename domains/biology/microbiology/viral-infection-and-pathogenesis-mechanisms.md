@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Viral pathogenesis involves attachment to host receptors, entry (fusion, endocytosis, or injection), gene expression, replication, and egress. Virulence is determined by viral gene products (toxins, immune evasion), host factors (innate immunity, age), and epidemiological context. Cytopathic effects (cell lysis, syncytia, inclusion bodies) are hallmarks of viral infection.
 
+## How It's Best Learned
+Take influenza through a five-row table: attachment, entry, replication, assembly, egress. For each step, write what the virus does, a host defense that acts there, and a viral countermeasure or drug that acts there. One example is neuraminidase inhibitors, which act at egress. Then redo the table for herpes simplex and mark where latency lets it leave the acute pattern.
+
+## Common Misconceptions
+- The symptoms of a viral illness come only from the virus killing cells. (In many infections, much of the illness comes from the host's own immune and inflammatory response.)
+- Two people infected by the same virus will get equally sick. (Age, immune status, prior exposure and genetic variation in the host all shape the outcome.)
+- Every virus kills the cells it infects. (Some viruses persist in living cells or stay latent for years, as herpes simplex does in neurons.)
+- Syncytia form when virus particles glue cells together. (Viral fusion proteins displayed on an infected cell's surface fuse its membrane with neighboring cells.)
+
 ## Questions
 
 ```yaml

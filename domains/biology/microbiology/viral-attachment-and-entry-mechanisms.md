@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Viral attachment is mediated by spike proteins or surface glycoproteins that recognize specific cellular receptors (proteins, carbohydrates, or lipids), determining viral host range and tissue tropism. Entry mechanisms include receptor-mediated endocytosis (influenza, HIV), membrane fusion triggered by receptor binding (measles, Ebola), and direct genome injection (bacteriophages). The specificity of these interactions explains why viruses productively infect particular cell types and species.
 
+## How It's Best Learned
+Fill in a four-row table for influenza, HIV, adenovirus and a tailed phage. Use these columns: enveloped or not, attachment protein, receptor, where the genome gets in, and what triggers entry (receptor binding, low pH, or tail contraction). Then predict what a drug that blocks endosome acidification would do to each virus, and explain the rows it would not affect.
+
+## Common Misconceptions
+- Viruses seek out the cells they infect. (Virions move passively and bind whatever cells display a matching receptor; tropism comes from that molecular match.)
+- A cell with the receptor will always be productively infected. (Many viruses also need co-receptors, such as CCR5 or CXCR4 for HIV, and suitable host factors inside the cell to replicate.)
+- All viruses enter by fusing with a membrane. (Only enveloped viruses fuse; non-enveloped viruses disrupt or form pores in a membrane, and phages inject their genome.)
+- Viruses that fuse inside endosomes have taken a wrong turn. (Endocytosis is a normal route for many viruses, and the endosome's falling pH can be the signal that triggers fusion.)
+
 ## Questions
 
 ```yaml

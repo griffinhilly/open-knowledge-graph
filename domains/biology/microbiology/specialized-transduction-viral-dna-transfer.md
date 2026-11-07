@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Phages mediate bacterial DNA transfer via generalized transduction (random DNA packaging during lytic cycle) and specialized transduction (excision of integrated prophage carrying adjacent chromosomal genes). Transduction is a major mechanism of horizontal gene transfer and has disseminated virulence factors like Shiga toxin across bacterial species.
 
+## How It's Best Learned
+Fill in a side-by-side table for the two kinds: when the error happens (packaging during lytic growth, or excision of a prophage), what the particle carries, and which genes can move. Then interpret a data set: a lysate from induced lambda lysogens moves gal⁺ into a recipient but not leu⁺, while a P1 lysate moves both. Explain each result from the mechanism.
+
+## Common Misconceptions
+- Both kinds of transduction can move any gene. (Only generalized transduction can carry any chromosomal region; specialized transduction is limited to DNA next to the prophage's integration site.)
+- A generalized transducing particle carries phage genes plus a bacterial gene. (It is filled with bacterial DNA in place of the phage genome, so it cannot start an infection.)
+- Imprecise excision is random, so the genes it captures are random too. (The error is rare and unpredictable, but the captured DNA always comes from beside the fixed att site.)
+- Transduced DNA is kept in the recipient whatever happens. (Donor fragments from generalized transduction must recombine into the chromosome by homologous recombination, or they are lost.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Fungi reproduce asexually via spores (conidia, chlamydospores) produced by mitosis, enabling rapid colonization. Sexual reproduction produces ascospores (Ascomycetes) or basidiospores (Basidiomycetes) from meiosis, increasing genetic diversity. Many clinical pathogens are primarily asexual (Candida, Aspergillus); others require sexual stages (Histoplasma). Mating types and pheromone signaling control sexual development; some fungi exhibit alternation of generations.
 
+## How It's Best Learned
+Draw one life-cycle wheel per group and mark the ploidy of every stage (n, n+n, 2n). For an ascomycete and a basidiomycete, put plasmogamy, karyogamy and meiosis on the wheel and measure the gap between the first two. Then add the asexual loop for conidia as a short side circuit that skips meiosis entirely.
+
+## Common Misconceptions
+- Fungal spores are all sexual, like seeds. (Conidia, blastospores and sporangiospores come from mitosis and are clones of the parent; only spores such as ascospores and basidiospores follow meiosis.)
+- When two compatible hyphae fuse, their nuclei fuse at the same moment. (Plasmogamy and karyogamy can be separated in time; in basidiomycetes the two nuclei can share cells as a dikaryon for a long period.)
+- Fungi mate as males and females. (Compatibility is set by mating-type loci, and some species have many mating types instead of two sexes.)
+- An asexual fungus cannot change genetically. (Mutation still occurs in clonal lines, and parasexual or cryptic sexual cycles can add recombination.)
+
 ## Questions
 
 ```yaml

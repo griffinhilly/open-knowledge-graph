@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Some bacteria develop natural competence—the ability to take up naked DNA from their environment and incorporate it into their genome through homologous recombination. Competence is often induced by nutrient stress and requires expression of specialized proteins that form DNA uptake channels and facilitate strand exchange with chromosomal DNA.
 
+## How It's Best Learned
+Follow one donor fragment carrying a resistance allele through a competent cell in five drawings: double-stranded DNA bound at the surface, one strand degraded during uptake, the single strand coated by RecA, a heteroduplex region in the chromosome, and two daughter cells after replication. Only one daughter carries the new allele. Then compare this path with heat-shock transformation of E. coli in the lab.
+
+## Common Misconceptions
+- Any bacterium will take up DNA if enough is around. (Natural competence is a regulated program found in some species, and many common strains lack it.)
+- The whole double-stranded fragment enters the cell. (DNA is bound as a double strand, but typically one strand is degraded and a single strand enters the cytoplasm.)
+- Any DNA that gets in becomes part of the chromosome. (Integration by homologous recombination needs sequence similarity, so DNA from distant sources usually fails to integrate.)
+- Lab transformation by heat shock is the same process as natural competence. (Heat shock and electroporation are artificial methods that bypass the cell's own uptake machinery.)
+
 ## Questions
 
 ```yaml

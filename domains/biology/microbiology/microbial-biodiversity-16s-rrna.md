@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The 16S ribosomal RNA gene is a molecular chronometer used to infer microbial phylogeny and classify organisms into species and higher taxa. Sequence comparisons reveal evolutionary distances and reveal that the vast majority of microbes are unculturable, fundamentally changing our understanding of microbial diversity and ecology through metagenomics approaches.
 
+## How It's Best Learned
+Draw the 16S gene as a bar with conserved blocks and variable regions, and mark where universal primers bind. Then do one identity calculation: two aligned sequences of 100 bases with 2 mismatches are 98% identical. That pair passes a 97% cutoff but falls below 98.7%, which shows that the species call depends on the threshold chosen.
+
+## Common Misconceptions
+- Bacteria that look the same under the microscope are close relatives. (Similar shape says little about ancestry; sequence comparison can show that look-alike cells are distant relatives.)
+- A 97% identity cutoff is a natural boundary between species. (It is a working convention, and stricter cutoffs or whole-genome comparisons are often used instead.)
+- A 16S survey tells you what the microbes in a sample are doing. (It identifies who is present; function needs other genes, such as those read by shotgun metagenomics.)
+- Each bacterium has exactly one 16S sequence. (Many genomes carry several rRNA operons, and their copies can differ slightly.)
+
 ## Questions
 
 ```yaml

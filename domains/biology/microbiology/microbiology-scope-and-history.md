@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Microbiology is the study of organisms too small to see with the naked eye—bacteria, viruses, fungi, and protists. From Pasteur's germ theory to modern genomics, microbiology has transformed our understanding of disease, ecology, and biotechnology. This field bridges biochemistry, genetics, ecology, and medicine.
 
+## How It's Best Learned
+Build a timeline where each entry is paired with the question it answered: Leeuwenhoek (do tiny living things exist?), Pasteur (where do they come from?), Koch (does this microbe cause this disease?), 16S surveys (how many kinds are there?). Then redesign the swan-neck experiment with one flaw, such as a straight open neck, and predict what the broth would do.
+
+## Common Misconceptions
+- Once microbes were seen, people knew they caused disease. (Leeuwenhoek described microbes without linking them to illness; germ theory came about two centuries later.)
+- Koch's postulates can prove the cause of any infectious disease. (Some pathogens cannot be grown in pure culture, and some infected people never show symptoms, so the postulates have been modified for modern use.)
+- Microbiology is mostly the study of germs that make people sick. (Most microbes are not pathogens, and the field also covers nutrient cycles, symbiosis and industrial production.)
+- Viruses are just very small bacteria. (Viruses are not cells; they need a host cell's machinery to replicate.)
+
 ## Questions
 
 ```yaml

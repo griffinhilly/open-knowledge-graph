@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Lysogenic conversion occurs when prophage-encoded genes confer new phenotypes on the host bacterium, particularly virulence factors like toxins (cholera toxin, Shiga toxin) or adhesins. These phage genes are often maintained because they benefit both phage (expansion of host niche) and bacterium (increased virulence and transmission), creating stable symbiotic relationships that shape pathogen evolution.
 
+## How It's Best Learned
+Build a three-column table: pathogen, toxin, carrier phage (V. cholerae with CTXφ, E. coli O157:H7 with Shiga toxin phages, C. diphtheriae with β-phage). Then draw one bacterium before and after the prophage integrates, and ask which tests would separate a toxigenic strain from a nontoxigenic strain of the same species. Close by tracing how toxin-driven spread also spreads the prophage.
+
+## Common Misconceptions
+- Toxin genes are part of the bacterium's own core genome. (For cholera, diphtheria and Shiga toxins of E. coli, the genes are carried by prophages and were acquired horizontally.)
+- Knowing the species tells you whether a strain causes disease. (Strains of one species can differ in virulence depending on which prophages they carry.)
+- A phage gains nothing from carrying a toxin gene. (The prophage is copied with the host, so traits that help the host spread also spread the phage genome.)
+- Lysogenic conversion only means toxins. (Prophage genes can also change other host traits, such as surface antigens or resistance to infection by related phages.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Fungi produce asexual conidia by budding or fragmentation and sexual ascospores via meiosis within asci. Spore dormancy and rapid germination allow fungi to persist through unfavorable conditions and colonize new environments. Spore morphology and size are key diagnostic features for fungal identification and epidemiological tracking.
 
+## How It's Best Learned
+Draw an ascus and a conidiophore side by side. In the ascus, count nuclei step by step: one diploid nucleus after karyogamy, four haploid nuclei after meiosis, eight after one mitosis. On the conidiophore, show spores budding off one after another with no change in ploidy. Then compare microscope images of Aspergillus and Penicillium conidiophores to see how shape aids identification.
+
+## Common Misconceptions
+- Conidia and ascospores are the same kind of spore in different shapes. (Conidia form by mitosis and are clones; ascospores form after karyogamy and meiosis and carry recombined genomes.)
+- Every ascus holds exactly eight ascospores. (Eight is common because meiosis is often followed by one mitosis, but the number varies among species.)
+- Spores are mainly for reproduction, so they are fragile and short-lived. (Many spores are dormant, wall-protected cells that can survive drying and other stresses until conditions favor germination.)
+
 ## Questions
 
 ```yaml

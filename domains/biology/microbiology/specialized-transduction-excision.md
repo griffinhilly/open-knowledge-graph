@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Temperate phages integrate at specific chromosomal attachment (att) sites. Inaccurate excision of a prophage from the chromosome can transfer adjacent bacterial genes while leaving behind phage genes, creating defective phages that carry bacterial DNA. This specialized transduction is limited to genes near the att site but can efficiently move these genes between cells.
 
+## How It's Best Learned
+Draw the E. coli chromosome near the lambda prophage as a line: gal, attL, prophage, attR, bio. Show normal excision as a loop closed exactly at attL and attR. Then draw two faulty loops, one that takes some gal DNA and one that takes some bio DNA, and mark which phage genes each one leaves behind. Ask what a recipient cell can gain from each particle.
+
+## Common Misconceptions
+- Specialized transduction can move any gene, only less often for distant ones. (Only DNA flanking the integration site can be picked up during faulty excision; distant genes are not available.)
+- A transducing particle from faulty excision is a complete phage plus extra genes. (It gains bacterial DNA but leaves some of its own genes behind, so it is usually defective.)
+- Specialized and generalized transduction come from the same packaging mistake. (Generalized transduction comes from packaging random fragments during lytic growth; specialized transduction comes from faulty excision of an integrated prophage.)
+- Prophage excision usually goes wrong. (Normal excision is precise, and faulty excision is a rare event.)
+
 ## Questions
 
 ```yaml

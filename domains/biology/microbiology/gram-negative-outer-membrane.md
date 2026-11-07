@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The gram-negative outer membrane is an asymmetric bilayer with lipopolysaccharide (LPS) on the outer leaflet and phospholipids on the inner leaflet, creating a barrier that restricts hydrophobic molecule penetration. Porins form channels for small molecule diffusion, while a periplasmic space between inner and outer membranes houses enzymes and proteins critical for envelope biogenesis.
 
+## How It's Best Learned
+Draw the gram-negative envelope in cross-section, from outside to cytoplasm: LPS leaflet, phospholipid leaflet, periplasm with thin peptidoglycan, inner membrane. Then trace two drugs through it. A small hydrophilic β-lactam goes through a porin and meets periplasmic β-lactamase. A large hydrophobic drug meets the packed LPS leaflet and is mostly kept out. Compare the same two paths in a gram-positive cell.
+
+## Common Misconceptions
+- The outer membrane is a second copy of the inner membrane. (It is asymmetric: the inner leaflet is phospholipid, and the outer leaflet is mostly LPS.)
+- Hydrophobic molecules cross any lipid membrane easily, so they should cross the outer membrane too. (The tightly packed LPS leaflet, bridged by divalent cations, slows the entry of many hydrophobic molecules.)
+- Porins let anything through. (They are water-filled channels that admit small hydrophilic molecules, and some porins are selective for particular substrates.)
+- The periplasm is empty space between two membranes. (It holds peptidoglycan, binding proteins, chaperones and enzymes such as β-lactamases.)
+
 ## Questions
 
 ```yaml

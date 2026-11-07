@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Viruses are classified by genome type (dsDNA, ssDNA, dsRNA, or ssRNA), presence of an envelope, morphology (icosahedral, helical, or complex), and host range. Genome sizes range from 3.6 kb (smallest viruses) to over 1.2 Mb. The Baltimore classification system organizes viruses into seven groups based on genomic organization and replication strategy, providing a framework for understanding viral evolution and predicting replication mechanisms.
 
+## How It's Best Learned
+Draw the Baltimore scheme with positive-sense mRNA in the center and one arrow path from each of the seven genome types. Label every arrow with the enzyme it needs and whether the host or the virus supplies it. Then place known viruses on the chart: poliovirus (IV), influenza (V), rotavirus (III), HIV (VI), hepatitis B (VII). For each, say what the virion must carry in with it.
+
+## Common Misconceptions
+- Retroviruses are just another positive-sense RNA virus. (Their genome is positive-sense, but it is copied into DNA by reverse transcriptase and integrated, so they form a separate group.)
+- A negative-sense RNA genome can be read by ribosomes once it is inside the cell. (It is the complement of mRNA, so a polymerase carried in the virion must first copy it into positive-sense mRNA.)
+- Enveloped viruses are tougher than non-enveloped ones because they have an extra layer. (The lipid envelope is easily damaged by detergents and drying, so non-enveloped viruses tend to survive longer in the environment.)
+- Viruses are grouped mainly by the disease they cause. (Baltimore groups are based on genome type and the route from genome to mRNA, and unrelated viruses can cause similar diseases.)
+
 ## Questions
 
 ```yaml

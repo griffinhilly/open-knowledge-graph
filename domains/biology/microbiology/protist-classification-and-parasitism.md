@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Protists are diverse eukaryotic microorganisms classified by locomotion (flagellates, ciliates, amoeboids) or photosynthetic ability; many are free-living, but important pathogens include Plasmodium (malaria), Leishmania (leishmaniasis), Trypanosoma (sleeping sickness), Entamoeba, and Giardia. Parasitic protists exhibit complex life cycles, often with arthropod vectors, and employ antigenic variation to evade immunity. Their eukaryotic complexity enables sophisticated pathogenic strategies unavailable to bacteria.
 
+## How It's Best Learned
+Draw the Plasmodium life cycle as a loop between two hosts and label each stage with its host and location: sporozoite, liver stage, red-cell stages, gametocyte, then gamete fusion and oocyst in the mosquito. Mark where the parasite reproduces asexually and where gametes fuse. Then make a table for Trypanosoma, Leishmania, Giardia and Entamoeba with vector, site in the body, and main survival trick.
+
+## Common Misconceptions
+- Protists are one natural group, like animals or fungi. (The group is defined by exclusion, and its members fall on many separate branches of the eukaryotic tree.)
+- Organisms that move the same way are close relatives. (Locomotion is a convenient label, but molecular phylogenies often split flagellates and amoeboids into unrelated lineages.)
+- Plasmodium reproduces sexually inside the human. (Gametocytes form in human blood, but gametes fuse in the mosquito gut.)
+- Antigenic variation is a trick only protists use. (Some bacteria, such as Neisseria and Borrelia, also switch surface proteins to escape antibodies.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +81,4 @@ The medically important protists are almost exclusively parasitic heterotrophs, 
 
 **Antigenic variation** is the strategy that makes parasitic protists especially difficult to defeat. Trypanosoma brucei, which causes African sleeping sickness, coats itself in a single type of **variant surface glycoprotein (VSG)**. The parasite's genome contains over a thousand different VSG genes, and it periodically switches which one it expresses. Just as the host immune system mounts an antibody response against one coat, a subpopulation wearing a different VSG escapes and expands. The result is waves of parasitemia — peaks and troughs of parasite numbers in the blood — that can persist for years without treatment.
 
-Other parasitic protists use different but equally effective strategies. **Giardia lamblia** attaches to the intestinal lining with a ventral adhesive disc and toggles between two surface proteins. **Entamoeba histolytica** secretes proteases that destroy the gut epithelium, causing amoebic dysentery. **Leishmania** species are transmitted by sandflies and, remarkably, survive inside the very macrophages that are supposed to destroy them — they inhibit the phagolysosome from acidifying properly. In each case, the parasite's eukaryotic complexity — organelles, cytoskeleton, regulated gene expression — enables pathogenic strategies that bacteria, with their simpler cellular architecture, cannot easily replicate.
+Other parasitic protists use different but equally effective strategies. **Giardia lamblia** attaches to the intestinal lining with a ventral adhesive disc and switches among a large family of variant-specific surface proteins. **Entamoeba histolytica** secretes proteases that destroy the gut epithelium, causing amoebic dysentery. **Leishmania** species are transmitted by sandflies and, remarkably, survive inside the very macrophages that are supposed to destroy them — they inhibit the phagolysosome from acidifying properly. In each case, the parasite's eukaryotic complexity — organelles, cytoskeleton, regulated gene expression — enables pathogenic strategies that bacteria, with their simpler cellular architecture, cannot easily replicate.

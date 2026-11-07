@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Many viruses acquire a lipid bilayer envelope by budding through host cell membranes, retaining host lipids while inserting viral glycoproteins that mediate cell attachment and entry. The envelope is fragile and sensitive to detergents and drying, which is why enveloped viruses are more sensitive to environmental stress than naked viruses.
 
+## How It's Best Learned
+Trace one viral glycoprotein through an infected cell: made on ribosomes at the rough ER, given sugar chains in the ER and Golgi, carried to a membrane, then picked up when the nucleocapsid buds through that patch. Color the lipids host-colored and the glycoproteins virus-colored throughout. Then predict which parts of the finished virion soap disrupts and which parts antibodies recognize.
+
+## Common Misconceptions
+- An envelope is an extra layer of armor, so enveloped viruses are tougher. (The lipid bilayer is easily disrupted by detergents and drying, so enveloped viruses are usually less stable outside a host.)
+- Viruses make their own membrane lipids. (The lipids come from a host membrane during budding; the virus supplies the glycoproteins.)
+- Every enveloped virus buds from the plasma membrane. (Depending on the virus, the envelope can come from the plasma membrane, the ER, the Golgi or the nuclear membrane.)
+- The envelope is an exact copy of the average host membrane. (Viruses often bud from particular membrane regions, so envelope lipid makeup can differ from the membrane as a whole.)
+
 ## Questions
 
 ```yaml

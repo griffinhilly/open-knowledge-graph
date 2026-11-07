@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Microbial populations exhibit four distinct growth phases: lag phase (adaptation to new conditions, minimal growth), exponential/log phase (constant doubling rate), stationary phase (growth halts due to nutrient limitation or waste accumulation), and death phase (cell lysis and loss of viability). Doubling time varies with temperature, nutrient availability, and pH; faster-growing competitors eventually dominate batch cultures. Population dynamics follow logistic growth models with carrying capacity determined by limiting resources.
 
+## How It's Best Learned
+Plot one made-up growth curve twice, once on a linear axis and once on a log axis, and label the four phases on both. Then work a number: 1,000 cells with a 20-minute doubling time grow for 2 hours, which is 6 doublings, giving 1,000 × 2⁶ = 64,000 cells. Read μ off the log plot and check it against μ = ln 2 / g.
+
+## Common Misconceptions
+- Cells in lag phase are dormant. (They are making the enzymes, ribosomes and transporters they need for the new medium, so cell number barely changes while metabolism is busy.)
+- A species has one fixed doubling time. (Doubling time changes with temperature, nutrients, pH and other conditions.)
+- The slope of the log-phase line is the doubling time. (The slope on a natural-log plot is the specific growth rate μ; doubling time is ln 2 divided by μ.)
+- Turbidity readings show when cells die. (Dead cells can still scatter light, so viable counts are needed to follow the death phase.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ Microbial populations exhibit four distinct growth phases: lag phase (adaptation
   answer: true
   explanation: "The lag phase is a period of intense metabolic activity, not dormancy. Cells are upregulating gene expression to produce the molecular machinery (transport proteins, metabolic enzymes, additional ribosomes) required for the new nutrient conditions. Cell numbers barely change because the cells are not yet dividing at their full rate, but their internal composition is changing dramatically. This is why the lag phase length correlates with how different the new environment is from the previous one — more preparation is needed when conditions differ more."
 
-- question: "In a batch culture, the stationary phase occurs when bacterial cells have largely stopped dividing due to nutrient depletion."
+- question: "In a batch culture, the stationary phase occurs when bacterial cells have completely stopped dividing due to nutrient depletion."
   type: true-false
   answer: false
   explanation: "Stationary phase is a dynamic equilibrium, not a halt to division. Both growth (new cell divisions) and death continue, but at approximately equal rates — so the net viable cell count stabilizes. Nutrient depletion and waste accumulation slow growth rates, but division doesn't stop entirely until the death phase. During stationary phase, cells also activate stress-response programs and undergo physiological changes (cell shrinkage, thickened walls). The phrase 'completely stopped dividing' overstates what happens."

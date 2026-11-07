@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Temperate phages like lambda have the option to undergo either lytic replication or lysogenic integration where the phage DNA becomes a prophage in the host chromosome. Integration is controlled by a genetic switch involving competing repressor and lytic transcription factors; the prophage is stably maintained through chromosomal replication and passively transmitted to daughter cells.
 
+## How It's Best Learned
+Draw the lambda right operator as three boxes, OR3, OR2 and OR1, between the promoters PRM and PR. Show CI filling OR1 and OR2, which blocks PR and keeps PRM on. Then show Cro filling OR3 first, which blocks PRM. Finish by adding UV damage: RecA becomes active, CI cleaves itself, PR turns on, and the prophage is induced.
+
+## Common Misconceptions
+- A prophage is silent DNA that makes no phage products. (The prophage keeps making CI repressor, which holds lytic genes off.)
+- Every new infection goes lytic first because CI is not there yet. (The decision is made early in infection, as CI and Cro levels rise, and conditions such as multiplicity of infection tip it.)
+- Once integrated, the prophage stays forever. (Host DNA damage can trigger RecA-dependent cleavage of CI, leading to excision and lytic growth.)
+- A lysogen can be infected again by the same phage. (CI made by the prophage also represses incoming genomes of the same phage, so lysogens are immune to superinfection by it.)
+
 ## Questions
 
 ```yaml

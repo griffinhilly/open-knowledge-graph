@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 During lytic phage replication, packaging machinery occasionally encapsidates random fragments of bacterial chromosome instead of phage DNA. When such phage particles infect a recipient cell, the bacterial DNA is injected and can recombine into the recipient genome, transferring any bacterial genes—a process called generalized transduction.
 
+## How It's Best Learned
+Draw a lytic infection as a timeline and mark the moment the host chromosome is broken into fragments. Then sketch a row of capsids being filled by headfuls, with one capsid holding a bacterial fragment. Follow that one particle into a recipient and draw two endings: homologous recombination, or a fragment that is not integrated. Finish with a co-transduction exercise: genes close together on the chromosome often travel in the same headful.
+
+## Common Misconceptions
+- A transducing particle starts a new infection in the recipient. (It carries bacterial DNA and lacks the phage genome, so it cannot start a lytic or lysogenic cycle.)
+- Injected donor DNA becomes part of the recipient once it enters the cell. (It must recombine with a homologous region of the recipient chromosome; otherwise it is lost or degraded.)
+- "Generalized" means the phage can infect many species. (The word refers to which genes can be moved, since any chromosome region can be packaged by mistake.)
+- Generalized and specialized transduction differ only in how often they happen. (Generalized transduction comes from packaging errors during lytic growth; specialized transduction comes from faulty excision of a prophage and moves only genes next to its integration site.)
+
 ## Questions
 
 ```yaml
