@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Kirchhoff's voltage law (KVL): sum of potential changes around a closed loop is zero, ΣV = 0. Kirchhoff's current law (KCL): sum of currents into a node equals sum leaving, ΣI_in = ΣI_out. Both follow from energy conservation and charge conservation.
 
+## How It's Best Learned
+Solve one two-loop circuit end to end. Put three branches between two nodes: 12 V with 2 Ω, a 4 Ω resistor alone, and 6 V with 2 Ω, both batteries with + toward the top node. Assume all battery-branch currents flow upward. KCL plus two loop equations give 2.4 A in the 12 V branch, 1.8 A down through the 4 Ω, and −0.6 A in the 6 V branch. The minus sign means the 6 V battery is being charged.
+
+## Common Misconceptions
+- A battery always pushes current out of its + terminal. (In a multi-loop circuit a stronger source can drive current backward through a weaker battery, as when one battery charges another.)
+- Every loop you can draw gives a new equation. (A circuit with B branches and N nodes has B − (N − 1) independent loop equations. Extra loops repeat information.)
+- Current gets smaller after passing through each resistor. (By KCL the current in a single branch is the same at every point along it. Potential drops across a resistor, current does not.)
+- A wrong guess for a current direction ruins the solution. (The algebra returns a negative value, and the magnitude is still correct.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ Kirchhoff's voltage law (KVL): sum of potential changes around a closed loop is 
   answer: true
   explanation: "KCL is not an arbitrary circuit rule — it is conservation of charge applied locally to each node. In steady state, if more charge flowed in than out, charge would accumulate at the node, creating an increasing electric field that would alter currents until equilibrium. KCL states that equilibrium condition. Similarly, KVL is conservation of energy per unit charge: the work done on a charge going around any closed loop must be zero."
 
-- question: "If you assume the wrong direction for a current when setting up KCL/KVL equations, the solution is invalid and you is expected to restart with the correct assumed direction."
+- question: "If you assume the wrong direction for a current when setting up KCL/KVL equations, the solution is invalid and you are expected to restart with the correct assumed direction."
   type: true-false
   answer: false
   explanation: "Choosing the 'wrong' direction is not an error — it is part of the method. If your assumed direction is incorrect, the algebra will yield a negative value for that current. The negative sign tells you the actual current flows opposite to your assumption; the magnitudes and all other quantities are still correct. KCL/KVL is systematic precisely because you don't need to know directions in advance: the algebra discovers them."

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The Edict of Nantes (1598) granted limited religious toleration to Protestant Huguenots in Catholic France, ending decades of civil war and establishing a legal principle that religious minorities could worship without persecution. Though it did not guarantee true equality and was revoked in 1685, its initial promise influenced later Enlightenment arguments for religious freedom and the separation of religious and political authority.
 
+## How It's Best Learned
+Read a selection of the Edict's articles and sort each into three piles: rights granted, limits imposed, and security guarantees. Then place the Edict on a timeline from the first war in 1562, through the St. Bartholomew's Day Massacre (1572) and the siege of La Rochelle (1627–1628), to the revocation in 1685. Ask at each point who had the power to enforce or undo the settlement.
+
+## Common Misconceptions
+- Henry IV issued the Edict as a Protestant king protecting his own faith. (Henry had converted to Catholicism in 1593 and ruled as a Catholic. He issued the Edict to end the wars.)
+- The Edict ended religious conflict in France for good. (Huguenot revolts broke out again in the 1620s, and the Peace of Alès in 1629 stripped the Huguenots of their fortified towns.)
+- The revocation in 1685 wiped out French Protestantism. (Many Huguenots stayed and worshipped in secret, and some rose in the Camisard revolt that began in 1702. Legal toleration returned with the Edict of Versailles in 1787.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ The Edict of Nantes (1598) granted limited religious toleration to Protestant Hu
 - question: "The revocation of the Edict of Nantes by Louis XIV in 1685 inadvertently strengthened Enlightenment arguments for religious toleration by demonstrating that forced confessional uniformity was politically catastrophic."
   type: true-false
   answer: true
-  explanation: "True. The Revocation triggered the emigration of several hundred thousand Huguenots — skilled craftsmen, merchants, and soldiers — to Protestant nations, a demographic and economic catastrophe for France. Enlightenment thinkers pointed to this outcome as evidence that cuius regio, eius religio (rulers determine their subjects' religion) was both morally untenable and practically ruinous. Pierre Bayle, himself a Huguenot refugee, argued from this experience that toleration was not weakness but prudence; Locke's Letter Concerning Toleration (1689) appeared the same year. The Edict's failure created the intellectual problem that Enlightenment toleration theory solved."
+  explanation: "True. The Revocation triggered the emigration of several hundred thousand Huguenots — skilled craftsmen, merchants, and soldiers — to Protestant nations, a demographic and economic catastrophe for France. Enlightenment thinkers pointed to this outcome as evidence that cuius regio, eius religio (rulers determine their subjects' religion) was both morally untenable and practically ruinous. Pierre Bayle, himself a Huguenot refugee, argued from this experience that toleration was not weakness but prudence; Locke wrote his Letter Concerning Toleration in Dutch exile in 1685–86 and published it in 1689. The Edict's failure created the intellectual problem that Enlightenment toleration theory solved."
 
 - question: "Why do historians describe the Edict of Nantes as a 'pragmatic political settlement' rather than a principled declaration of religious freedom, and what does this distinction reveal about early modern concepts of toleration?"
   type: short-answer

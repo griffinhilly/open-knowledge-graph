@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A charge q moving with velocity v⃗ in a magnetic field B⃗ experiences force F⃗ = q(v⃗ × B⃗). This force is perpendicular to both v⃗ and B⃗, so it does no work and cannot change particle speed—only direction. Particles move in circles perpendicular to B⃗ with radius r = mv/(qB), demonstrating the non-conservative nature of magnetic forces.
 
+## How It's Best Learned
+Follow ions through a mass spectrometer. First a velocity selector with crossed fields E = 1.0 × 10⁴ V/m and B = 0.10 T passes only ions with qE = qvB, so v = E/B = 1.0 × 10⁵ m/s. In a 0.10 T field after that, a proton's radius is mv/(qB) ≈ 1.0 cm. A deuteron, with twice the mass and the same charge, curves at about 2.1 cm.
+
+## Common Misconceptions
+- Any charge moving through a magnetic field feels a force. (Only the velocity component perpendicular to B counts. A charge moving along the field feels none.)
+- A faster particle curves more tightly because the force on it is larger. (The force grows with v, but so does the needed centripetal force, and r = mv/(qB) grows with speed.)
+- The right-hand rule gives the force direction for every charge. (It gives the direction for a positive charge. For a negative charge the force points the opposite way.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 A current loop has magnetic dipole moment μ = IA, where I is current and A is the area vector. The magnetic dipole plays the same role in magnetism as electric dipole does in electrostatics. A dipole experiences torque τ = μ × B in an external field and has potential energy U = -μ·B. The dipole moment can arise from circulating currents, spinning particles, or intrinsic spin.
 
+## How It's Best Learned
+Check τ = μ × B against the forces on a square loop. Take a 0.1 m loop with 2 A in a 0.5 T field, with B in the loop's plane. Two sides each feel ILB = 0.1 N at lever arm 0.05 m, giving 0.01 N·m. The formula gives μ = IA = 0.02 A·m² and μB = 0.01 N·m. Then show that a charge in a circular orbit has μ/L = q/(2m).
+
+## Common Misconceptions
+- The dipole moment points along the direction the current flows. (It points perpendicular to the plane of the loop, set by the right-hand rule around the current.)
+- The torque is largest when μ lines up with B. (The torque μB sin θ is zero there. It is largest at 90°.)
+- A flat loop's dipole moment depends on its shape. (For a planar loop μ = IA, so a circle and a square of equal area with equal current have the same moment.)
+- An orbiting electron's magnetic moment points along its angular momentum. (The electron's charge is negative, so its orbital μ points opposite to L.)
+
 ## Questions
 
 ```yaml
@@ -66,6 +75,6 @@ You already know that moving charges create magnetic fields, and that a magnetic
 
 The analogy to the electric dipole is precise and useful. An electric dipole p⃗ = q d⃗ (two equal and opposite charges separated by a distance d) experiences torque τ⃗ = p⃗ × E⃗ in an electric field and has energy U = −p⃗·E⃗. The magnetic dipole obeys exactly the same equations: τ⃗ = μ⃗ × B⃗ and U = −μ⃗·B⃗. The torque tries to align the dipole with the external field (minimum energy when μ⃗ and B⃗ are parallel). This is why a compass needle — a small magnetic dipole — aligns with Earth's magnetic field: the torque rotates it until μ⃗ points along B⃗.
 
-From circular-motion dynamics, you know that a particle moving in a circle has angular momentum L⃗ proportional to its mass, speed, and radius. A charged particle in circular motion also constitutes a current loop, so it has both angular momentum and magnetic dipole moment. The ratio μ/L is the **gyromagnetic ratio**, and it connects mechanical angular momentum to magnetic response. For an electron in a classical circular orbit, this ratio is e/2m_e. In quantum mechanics the same ratio governs how angular momentum quantum numbers relate to magnetic moments, and the anomalous gyromagnetic ratio of the electron (approximately 2, not 1) was one of the first puzzles that quantum field theory had to explain.
+From circular-motion dynamics, you know that a particle moving in a circle has angular momentum L⃗ proportional to its mass, speed, and radius. A charged particle in circular motion also constitutes a current loop, so it has both angular momentum and magnetic dipole moment. The ratio μ/L is the **gyromagnetic ratio**, and it connects mechanical angular momentum to magnetic response. For an electron in a classical circular orbit, this ratio is e/2m_e. In quantum mechanics the same ratio governs how angular momentum quantum numbers relate to magnetic moments, and the electron's spin g-factor (approximately 2, not 1) was explained by Dirac's relativistic equation, while its small deviation from 2 was an early success of quantum field theory.
 
 The magnetic dipole concept scales from the microscopic to the macroscopic. A single current loop in a lab, an electron orbiting a nucleus, a spinning proton, the coil in an electric motor, and the magnetized domain in a piece of iron are all magnetic dipoles at different scales. The dipole moment characterizes how strongly each responds to and contributes to magnetic fields. Understanding the torque and energy equations here is the direct prerequisite for understanding how MRI machines manipulate nuclear dipole moments, how electric motors convert electrical energy to rotational mechanical energy, and how ferromagnetism arises from the alignment of atomic dipoles.

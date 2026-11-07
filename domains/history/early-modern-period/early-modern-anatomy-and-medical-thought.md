@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Early modern anatomists like Vesalius and Harvey challenged medieval medical authority by directly observing and dissecting human bodies, establishing anatomy as an empirical science, while William Harvey's discovery of blood circulation overturned Galenic theory and demonstrated the power of observation and experimentation. Medical reform paralleled the Scientific Revolution, moving from inherited authority toward empirical investigation as the basis for knowledge.
 
+## How It's Best Learned
+Redo Harvey's arithmetic with modern round numbers. If each beat pushes out about 70 mL and the heart beats about 70 times a minute, that is about 4.9 L a minute, or close to 300 L an hour. An adult has about 5 L of blood, so the liver could not make that much fresh blood. Then compare the title page of Vesalius's *Fabrica* with an older woodcut of a lecture where a physician reads while a barber cuts.
+
+## Common Misconceptions
+- The medieval Church banned human dissection. (There was no general ban. Public dissections were held at Italian universities from around 1300, and Mondino de' Luzzi wrote a dissection manual at Bologna in 1316.)
+- Vesalius ended Galenic medicine. (He corrected Galen's anatomy, but Galenic ideas about the humors and treatments such as bloodletting stayed in use for a long time afterward.)
+- Harvey's theory of circulation was accepted at once. (It met strong opposition from leading physicians and won acceptance gradually over the following decades.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ Early modern anatomists like Vesalius and Harvey challenged medieval medical aut
 
 To understand what early modern anatomists accomplished, you need to appreciate how completely medieval medicine was organized around ancient authority. **Galen** (c. 129–216 CE) had written exhaustive treatises on human anatomy, and for over a thousand years his texts were treated as essentially final. Medieval university medical training meant reading Galen, not cutting bodies. When dissections did occur — rarely, and under strict conditions — they were performed by a surgeon-barber following instructions while a physician read aloud from Galen and a demonstrator pointed at the relevant organ. The assumption was that if what you saw didn't match Galen, you had dissected incorrectly. Your knowledge of medieval monasticism and institutional knowledge transmission explains why: authoritative texts were preserved and transmitted by institutions whose identity was built around that transmission.
 
-**Andreas Vesalius** (1514–1564) broke this logic by doing the dissection himself and recording what he actually observed. His *De Humani Corporis Fabrica* (1543) contained meticulous engravings based on direct observation — and it identified over two hundred errors in Galen. Crucially, Vesalius published the year Copernicus published his heliocentric model, and the coincidence was not accidental: both represented the same epistemological shift. Authority was no longer self-validating. The question "what does the text say?" was being replaced by "what does the evidence show?"
+**Andreas Vesalius** (1514–1564) broke this logic by doing the dissection himself and recording what he actually observed. His *De Humani Corporis Fabrica* (1543) contained meticulous engravings based on direct observation — and it identified over two hundred errors in Galen. Vesalius published in the same year as Copernicus's heliocentric model, a coincidence of dates often noted because both works represented the same epistemological shift. Authority was no longer self-validating. The question "what does the text say?" was being replaced by "what does the evidence show?"
 
 **William Harvey's** discovery of the **circulation of blood** (published 1628) carried this logic further. Galen had believed that blood was continuously produced by the liver and consumed by the body, seeping through pores in the heart's septum. Harvey calculated that the heart pumps far too much blood per hour for this model to work — the body would need to produce its own weight in blood daily. The only explanation consistent with the quantities was that blood circulates in a closed loop. This was a quantitative argument, not just an observational one: Harvey used measurement to refute a framework no one could refute by anatomy alone. He also demonstrated the function of the one-way valves in veins, showing mechanically why blood could only flow toward the heart in venous vessels.
 

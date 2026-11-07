@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The English enclosure movement privatized common lands that had been shared by peasant communities for centuries, consolidating them into private estates and transforming agrarian social relations. Enclosure allowed agricultural improvement and more efficient farming but displaced peasants from customary rights, contributing to vagrancy and urban migration. The process involved both legal and sometimes violent dispossession, uprooting rural communities and contributing to the emergence of a landless laboring class. Enclosure represented the transition from feudal to capitalist land relations and contributed to the social disruptions that characterized early modern England.
 
+## How It's Best Learned
+Compare a parish map before and after a parliamentary enclosure award: scattered strips in two or three great fields become compact, hedged farms. Then take one cottager household with a few strips and the right to graze a cow on the common, and list what it loses and what it receives in the award. Laxton in Nottinghamshire, which still farms open fields, gives a living example of the older system.
+
+## Common Misconceptions
+- Enclosure happened all at once in the eighteenth century. (It ran over centuries. Tudor enclosure for sheep pasture drew protest in the 1500s, and parliamentary enclosure peaked roughly between 1750 and 1820.)
+- The commons were open to anyone who wanted to use them. (Common rights usually belonged to particular holders of land or cottages and were regulated by manor courts and village custom.)
+- Enclosure drove most displaced villagers straight into factories. (The link is debated. Many historians argue that population growth supplied most new industrial workers, and some enclosed farms needed more hired labor, not less.)
+
 ## Questions
 
 ```yaml

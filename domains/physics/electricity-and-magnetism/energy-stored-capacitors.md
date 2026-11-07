@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Energy stored in a capacitor is U = (1/2)QV = (1/2)CV² = (1/2)Q²/C. This energy is distributed in the electric field with density u = (ε₀/2)κᵣE². Forces between plates arise from energy changes with separation: F = −∂U/∂d. Dielectrics are attracted into capacitors because they lower the total stored energy.
 
+## How It's Best Learned
+Work the plate force for an isolated parallel-plate capacitor. With fixed Q, U = Q²d/(2ε₀A), so F = −dU/dd = −Q²/(2ε₀A), an attraction. Compare this with QE, where E = Q/(ε₀A): the force is half of QE, because each plate feels only the field of the other plate. Then repeat the bookkeeping at fixed V, including the battery's work.
+
+## Common Misconceptions
+- The force on a capacitor plate is QE, with E the full field between the plates. (Each plate feels only the field of the other plate, E/2, so the force is QE/2.)
+- F = −∂U/∂d works the same way whether the capacitor is isolated or connected to a battery. (That form holds at fixed Q. At fixed V the battery also does work, and the force works out to +∂(½CV²)/∂d.)
+- The stored energy is QV because charge Q crossed potential difference V. (The voltage rises from zero during charging, so the work is ∫(q/C)dq = ½QV.)
+
 ## Questions
 
 ```yaml

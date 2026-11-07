@@ -43,6 +43,15 @@ status: validated
 ## Core Idea
 Electric potential V is the work per unit charge to bring a test charge from infinity to a point. Potential relates to electric field by E = -∇V. The scalar potential often simplifies calculations compared to working directly with fields.
 
+## How It's Best Learned
+Start from the gravity analogy: V plays the role of height and U = qV plays the role of mgh. Then compute V on the axis of two equal point charges by adding kQ/r terms, and find E there by differentiating. Comparing this with direct vector addition of the two fields shows why the scalar route saves work.
+
+## Common Misconceptions
+- Potential and potential energy are the same thing. (V is energy per unit charge and belongs to the point in space; U = qV also depends on the charge placed there.)
+- A positive charge is pushed toward higher potential. (The field points toward decreasing V, so a positive charge is pushed toward lower potential and a negative charge toward higher potential.)
+- Where V is zero, E must be zero. (E depends on how V changes with position. Midway between equal and opposite charges V = 0, but E is not zero.)
+- The value of V at a point has absolute meaning. (Only differences in V are physical; the zero is a choice, often set at infinity.)
+
 ## Questions
 
 ```yaml

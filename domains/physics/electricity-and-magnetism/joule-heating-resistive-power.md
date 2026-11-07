@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Power dissipated as heat in a resistor is P = I²R = V²/R = VI. Microscopically, P = ∫ J·E dV with power density p = J·E = σE². Joule heating arises from moving charges losing energy through collisions. The rate of energy loss equals work done by the electric field on charge carriers, converted to heat.
 
+## How It's Best Learned
+First link the two levels for a uniform wire of length ℓ and area A: J = I/A and E = V/ℓ, so J·E times the volume Aℓ gives IV. Then put 2 Ω and 4 Ω resistors on 12 V. In series the current is 2 A, so they dissipate 8 W and 16 W. In parallel they dissipate 72 W and 36 W. The comparison shows which formula fits which constraint.
+
+## Common Misconceptions
+- A larger resistor always gets hotter. (In series, with the same current, the larger R dissipates more. In parallel, with the same voltage, the smaller R dissipates more.)
+- Current is used up as it passes through a resistor. (The same current leaves as enters. What the resistor converts to heat is energy, at the rate IV.)
+- P = I²R and P = V²/R make opposite predictions, so one must be wrong. (They are the same quantity. They seem to disagree only when the variable held fixed is left unstated.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ Power dissipated as heat in a resistor is P = I²R = V²/R = VI. Microscopically
 - question: "Explain microscopically why electrical energy is converted to heat in a resistor, rather than accumulating as kinetic energy of the charge carriers."
   type: short-answer
   answer: "The electric field accelerates charge carriers (electrons in a metal), increasing their kinetic energy. However, those carriers almost immediately collide with vibrating lattice atoms, transferring their kinetic energy to the lattice as increased thermal vibration — heat. This collision process happens so frequently (governed by the mean free time τ) that carriers reach a steady average drift speed rather than accelerating indefinitely. The field continuously replenishes the kinetic energy lost in each collision, so the net effect is a steady conversion: electrical potential energy → carrier kinetic energy → lattice heat. In a resistor, no energy accumulates as kinetic energy; it is all dissipated to heat."
-  explanation: "The mean free time τ between collisions is the key parameter. Higher τ means charges travel further before colliding — higher conductivity σ and less heating per unit field. Lower τ (as at higher temperatures, where lattice vibrations increase) means more frequent collisions — lower conductivity and more Joule heating per unit current. This temperature dependence is why resistors can enter a self-reinforcing failure mode: more current → more heat → higher resistance → even more power dissipated → potential thermal runaway."
+  explanation: "The mean free time τ between collisions is the key parameter. Higher τ means charges travel further before colliding — higher conductivity σ and less heating for a given current. Lower τ (as at higher temperatures, where lattice vibrations increase) means more frequent collisions — lower conductivity and more Joule heating per unit current. This temperature dependence is why resistors can enter a self-reinforcing failure mode: more current → more heat → higher resistance → even more power dissipated → potential thermal runaway."
 ```
 
 ## Explainer
@@ -68,6 +76,6 @@ From your study of electric power, you know that power is the rate of energy del
 
 The microscopic picture, which your study of current density prepares you for, is more revealing. A current density J flows because the electric field E accelerates charge carriers. The work done by E per unit volume per unit time is the **Joule heating power density** p = J·E. In an ohmic material where J = σE (σ is the conductivity), this becomes p = σE² = J²/σ. Integrating over a volume gives total power, recovering P = I²R for a uniform resistor. The product J·E is the local rate at which the field does work on charges — and in a resistor, that work immediately goes into thermal motion (heat) rather than kinetic energy, because the charges are in constant collision with the lattice.
 
-This collision picture explains *why* resistors heat up. Carriers accelerated by E quickly scatter off vibrating lattice atoms, transferring their kinetic energy to the lattice as heat. The **mean free time** τ between collisions sets the scale: longer τ means higher conductivity σ and less Joule heating per unit field. Raising the temperature increases lattice vibrations, shortening τ and raising resistance — which in turn increases Joule heating for the same current, creating a self-reinforcing effect. This is why resistors can overheat and fail if operated beyond their rated current.
+This collision picture explains *why* resistors heat up. Carriers accelerated by E quickly scatter off vibrating lattice atoms, transferring their kinetic energy to the lattice as heat. The **mean free time** τ between collisions sets the scale: longer τ means higher conductivity σ and less Joule heating for a given current density. Raising the temperature increases lattice vibrations, shortening τ and raising resistance — which in turn increases Joule heating for the same current, creating a self-reinforcing effect. This is why resistors can overheat and fail if operated beyond their rated current.
 
 The practical importance of Joule heating is enormous. Every transmission line, every circuit trace, every motor winding dissipates power as I²R loss. Engineers minimize this by using high-conductivity materials (copper, aluminum), maximizing conductor cross-section to reduce current density, and transmitting power at high voltage (which reduces I for the same power P = IV). At the same time, Joule heating is *useful* in resistive heaters, incandescent bulbs, and fuses — which are designed to fail (melt) at a precise current, protecting the rest of the circuit.

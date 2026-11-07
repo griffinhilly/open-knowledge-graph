@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Lenz's law states that induced currents flow in a direction to oppose the change in magnetic flux that caused them. If flux into a loop increases, induced current creates a field out; if flux decreases, induced field points in. This minimizes energy change.
 
+## How It's Best Learned
+Fill in a four-row table: north pole approaching, north pole receding, south pole approaching, south pole receding. For each row record the flux direction, whether it grows or shrinks, the direction of the induced field, the current direction seen from the magnet's side, and whether the loop repels or attracts the magnet. The pattern that emerges is that approach is resisted and retreat is resisted. A magnet dropped through a copper pipe shows the braking directly.
+
+## Common Misconceptions
+- The induced field always points opposite to the magnet's field. (It opposes the change in flux. When the flux is decreasing, the induced field points the same way as the original field.)
+- Lenz's law means the induced current cancels the change completely. (It opposes the change but in a loop with resistance it only partly offsets it.)
+- A magnet falls slowly through a copper pipe because copper is attracted to magnets. (Copper is not ferromagnetic. The braking comes from eddy currents induced in the pipe walls by the moving magnet.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ Lenz's law states that induced currents flow in a direction to oppose the change
 - question: "A conducting ring is dropped from rest and falls through a region of uniform, horizontal magnetic field (entering from above, exiting below). Describe how the induced current and the ring's acceleration change as it enters, passes fully through, and exits the field region."
   type: short-answer
   answer: "Entering: flux through the ring increases, so an induced current flows to oppose the increase. This creates an upward magnetic braking force, so the ring accelerates more slowly than free fall. Fully inside: the flux is constant (uniform field, ring fully enclosed), so no current is induced and no braking force acts — the ring accelerates at g. Exiting: flux decreases, inducing a current that tries to maintain the flux, again producing an upward braking force and slowing the acceleration below g."
-  explanation: "The key is tracking what is changing. Only the rate of change of flux matters, not the flux itself. When the ring is partially in or out of the field, flux changes and braking occurs. When fully inside a uniform field, flux is constant and the ring is in free fall. This three-phase behavior is a direct application of Lenz's law and explains why a superconducting ring would fall at constant velocity (infinite resistance → perfect Lenz braking) or no braking at all depending on the scenario."
+  explanation: "The key is tracking what is changing. Only the rate of change of flux matters, not the flux itself. When the ring is partially in or out of the field, flux changes and braking occurs. When fully inside a uniform field, flux is constant and the ring is in free fall. This three-phase behavior is a direct application of Lenz's law."
 ```
 
 ## Explainer

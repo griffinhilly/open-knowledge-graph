@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 René Descartes developed methodological doubt—systematically questioning all beliefs to find indubitable foundations—as a method for philosophical and scientific inquiry. His famous 'Cogito, ergo sum' placed rational thought as the foundation for knowledge, establishing rationalism as a major epistemological approach in the Scientific Revolution.
 
+## How It's Best Learned
+Read the four rules of method in Part II of the *Discourse on Method* and apply them to a small problem from Descartes's own analytic geometry. To find where the lines y = 2x + 1 and y = −x + 7 cross, set the expressions equal: 3x = 6, so x = 2 and y = 5. Then name which rule each step used: accept only what is clear, divide, go from simple to complex, check nothing is left out.
+
+## Common Misconceptions
+- Rationalism means the senses are worthless. (Descartes treated the senses as fallible, not useless. He used observation in his work on optics and the body, while holding that certain knowledge must rest on reason.)
+- The self that the cogito proves is the body. (The cogito proves only that a thinking thing exists. Descartes went on to argue that the mind is a substance distinct from the body.)
+- The words "I think, therefore I am" come from the *Meditations*. (The French form appears in the *Discourse on Method*, 1637, and the Latin in the *Principles of Philosophy*, 1644. The *Meditations* phrase it as "I am, I exist.")
+
 ## Questions
 
 ```yaml

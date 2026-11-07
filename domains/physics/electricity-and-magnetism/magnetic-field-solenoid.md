@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A solenoid with N turns, length ℓ, and cross-sectional area A produces a uniform field B = μ₀nI = μ₀NI/ℓ inside, and essentially zero outside (ideal solenoid). A toroid has field B = μ₀NI/(2πr) at radius r in the toroidal cross-section, zero outside. These geometries confine magnetic fields efficiently and are fundamental to transformers, electromagnets, and inductors.
 
+## How It's Best Learned
+Draw the Amperian loop for each geometry before using a formula, then put in numbers. A solenoid with 1000 turns per meter at 2 A has B = μ₀nI ≈ 2.5 mT. A toroid with 500 turns at 2 A, inner radius 0.10 m and outer radius 0.12 m, has about 2.0 mT at the inner edge and 1.7 mT at the outer edge. The difference shows the 1/r dependence.
+
+## Common Misconceptions
+- A solenoid's field depends on the total number of turns, however long it is. (It depends on turns per unit length. Stretching a coil with the same N over a longer length lowers B.)
+- A wider solenoid has a weaker field inside. (For a long solenoid B = μ₀nI does not depend on the radius.)
+- The field at the end of a solenoid equals the field in the middle. (On the axis at the end of a long solenoid the field is about half of μ₀nI.)
+
 ## Questions
 
 ```yaml

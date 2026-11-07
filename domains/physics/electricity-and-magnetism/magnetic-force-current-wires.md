@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Force on a wire segment carrying current I in field B is dF = I(dL × B). For straight wire of length L: F = IL × B. Parallel currents attract; antiparallel currents repel. Force per unit length between parallel wires defines ampere.
 
+## How It's Best Learned
+Place a square loop of side 0.1 m carrying 2 A beside a long wire carrying 10 A. Its near side is 0.05 m away and parallel to the wire, with current in the same direction. The near side is attracted with 8.0 × 10⁻⁶ N and the far side, at 0.15 m, is repelled with about 2.7 × 10⁻⁶ N. The two perpendicular sides cancel, so the net pull toward the wire is about 5.3 × 10⁻⁶ N.
+
+## Common Misconceptions
+- A closed loop never feels a net magnetic force. (That holds in a uniform field. Near a wire the field is stronger on the near side, so the forces on opposite sides do not cancel.)
+- A wire is pushed by its own magnetic field. (A straight wire feels no net force from its own field. The force between two wires comes from each one sitting in the other's field.)
+- Where the fields of two wires cancel, the wires feel no force. (Each wire responds to the other wire's field at its own location, which is not zero.)
+
 ## Questions
 
 ```yaml

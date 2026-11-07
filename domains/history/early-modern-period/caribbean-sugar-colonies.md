@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Caribbean sugar colonies became the wealthiest and most brutal colonies in the Atlantic world between 1650-1800, built entirely on enslaved African labor and generating enormous profits for European investors. Sugar production was extraordinarily profitable but deadly for enslaved people due to disease, harsh working conditions, and deliberate violence, making the sugar economy central to European wealth accumulation and the expansion of the Atlantic slave trade.
 
+## How It's Best Learned
+Follow the cane from field to ship: planting and cutting, the mill, the boiling house, the curing house, the barrels on the dock. At each step, note the time pressure and the danger to workers. Then compare a Jamaican sugar estate with a Chesapeake tobacco farm. Ask why one population of enslaved people shrank without new arrivals while the other grew.
+
+## Common Misconceptions
+- A sugar plantation was a large farm. (Cane had to be processed on site within a short time, so estates ran mills and boiling houses on factory-like schedules.)
+- Enslaved populations in the Caribbean grew over time, as they did in mainland North America. (On sugar islands, deaths often exceeded births, so planters relied on constant new purchases from Africa. In the mainland colonies, especially the Chesapeake, the enslaved population came to grow mainly by natural increase during the eighteenth century.)
+- Spain led the Caribbean sugar boom. (Between 1650 and 1800 the leading sugar colonies were mostly British and French, such as Barbados, Jamaica and Saint-Domingue. Spanish Cuba became a major producer later.)
+
 ## Questions
 
 ```yaml

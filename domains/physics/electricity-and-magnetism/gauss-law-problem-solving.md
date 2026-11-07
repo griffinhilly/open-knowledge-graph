@@ -26,6 +26,12 @@ Gauss's law is most powerful when charge distributions have high symmetry (spher
 ## How It's Best Learned
 Solve problems in sequence: sphere, cylinder, plane. Sketch symmetry and identify where E is constant before setting up the integral.
 
+## Common Misconceptions
+- Q_enc is the total charge of the object. (It is only the charge inside the Gaussian surface. Inside a uniform solid sphere it is Q(r/R)³.)
+- A short charged rod or a small disk can be solved with a cylinder or pillbox, just like the infinite cases. (Near the ends or edges the field is not uniform on the surface, so the infinite-symmetry result is only an approximation close to the middle.)
+- The field of an infinite charged plane weakens with distance. (The pillbox gives E = σ/(2ε₀) at every distance from the plane.)
+- The Gaussian surface has to match a real surface of the object. (It is an imaginary surface, chosen to pass through the point where E is wanted.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +75,7 @@ Solve problems in sequence: sphere, cylinder, plane. Sketch symmetry and identif
 
 Gauss's law in integral form — ∮ E⃗ · dA⃗ = Q_enc/ε₀ — is always true, but it is only *useful* as a calculation tool when you can pull E outside the integral. This requires the electric field to be constant in magnitude and either parallel or perpendicular to the surface element everywhere on your chosen surface. The art of Gauss's law problems is choosing a **Gaussian surface** — an imaginary closed surface — that matches the symmetry of the charge distribution so perfectly that the dot product E⃗ · dA⃗ simplifies. The divergence theorem you've studied provides the mathematical underpinning: it connects the total flux through a closed surface to the source strength inside.
 
-The three canonical symmetries each demand a different Gaussian surface. For **spherical symmetry** (a point charge, uniformly charged sphere, or spherically symmetric shell), use a concentric sphere. By symmetry, E must point radially and have the same magnitude at every point on the sphere — the integral becomes simply E(4πr²) = Q_enc/ε₀. For **cylindrical symmetry** (an infinite line charge or long cylindrical conductor), use a coaxial cylinder capped with flat ends. The field is radially outward through the curved surface but perpendicular to the flat end-caps, contributing nothing there. The curved surface gives E(2πrL) = Q_enc/ε₀. For **planar symmetry** (an infinite plane of charge), use a pillbox — a cylinder whose axis is perpendicular to the plane. Flux only passes through the two flat faces (parallel to E), giving 2EA = σA/ε₀, so E = σ/(2ε₀).
+The three canonical symmetries each demand a different Gaussian surface. For **spherical symmetry** (a point charge, uniformly charged sphere, or spherically symmetric shell), use a concentric sphere. By symmetry, E must point radially and have the same magnitude at every point on the sphere — the integral becomes simply E(4πr²) = Q_enc/ε₀. For **cylindrical symmetry** (an infinite line charge or long cylindrical conductor), use a coaxial cylinder capped with flat ends. The field is radially outward through the curved surface but parallel to the flat end-caps, contributing nothing there. The curved surface gives E(2πrL) = Q_enc/ε₀. For **planar symmetry** (an infinite plane of charge), use a pillbox — a cylinder whose axis is perpendicular to the plane. Flux only passes through the two flat faces (whose normals are parallel to E), giving 2EA = σA/ε₀, so E = σ/(2ε₀).
 
 The step that trips students up most is correctly computing Q_enc — the charge actually *inside* the Gaussian surface, not the total charge of the object. For a solid sphere with uniform volume charge density ρ, a Gaussian sphere of radius r < R encloses only a fraction (r/R)³ of the total charge. For a conducting sphere, all charge sits on the surface, so a Gaussian surface inside the conductor encloses zero charge and E = 0 inside. Drawing the Gaussian surface first, then thinking carefully about what charge sits inside it, prevents most errors.
 

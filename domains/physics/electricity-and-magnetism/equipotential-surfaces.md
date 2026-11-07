@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 An equipotential surface is a set of points at the same potential; no work is required to move a charge along it. Electric field lines are perpendicular to equipotential surfaces and point in direction of decreasing potential.
 
+## How It's Best Learned
+Draw equipotentials for a point charge at equal steps of V. With kQ = 10 V·m, the 10, 8, 6, 4 and 2 V surfaces sit at radii 1, 1.25, 1.67, 2.5 and 5 m. The widening gaps show the field weakening with distance. A conducting-paper lab, where a voltmeter probe traces lines of equal reading, builds the same map by hand.
+
+## Common Misconceptions
+- On an equipotential surface the electric field is zero. (V is constant along the surface, but E can be large across it. Only the component of E along the surface is zero.)
+- Equipotentials around a point charge are evenly spaced. (Since V = kQ/r, surfaces at equal steps of V spread farther apart as r grows.)
+- Field lines can cross equipotentials at any angle. (In electrostatics E is the negative gradient of V, so it meets every equipotential at a right angle.)
+- Two different equipotential surfaces can touch or cross. (A point has one value of V, so surfaces with different values cannot share a point.)
+
 ## Questions
 
 ```yaml

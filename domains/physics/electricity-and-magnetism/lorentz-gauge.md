@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Gauge conditions select specific potentials to simplify calculations. The Lorentz gauge (∇·A + (1/c²)∂φ/∂t = 0) decouples the potential equations and manifests Lorentz covariance. The Coulomb gauge (∇·A = 0) simplifies static problems. Each gauge has advantages for different applications.
 
+## How It's Best Learned
+Substitute E = −∇φ − ∂A/∂t into Gauss's law to get −∇²φ − ∂(∇·A)/∂t = ρ/ε₀, then impose each gauge side by side. With ∇·A = 0 it becomes Poisson's equation. With the Lorentz condition it becomes □²φ = −ρ/ε₀. Then show any (φ, A) can be moved into Lorentz gauge by a λ with □²λ = −(∇·A + (1/c²)∂φ/∂t).
+
+## Common Misconceptions
+- Once a gauge condition is imposed, the potentials are unique. (Both conditions leave residual freedom. In Lorentz gauge any λ with □²λ = 0 keeps the condition.)
+- The Coulomb gauge can be used only for static problems. (It is valid for time-dependent fields too. It is often used in radiation and quantum optics work, where A carries the transverse field.)
+- The instantaneous φ of the Coulomb gauge means signals travel faster than light. (φ alone is not observable. The fields E and B built from φ and A propagate causally.)
+
 ## Questions
 
 ```yaml

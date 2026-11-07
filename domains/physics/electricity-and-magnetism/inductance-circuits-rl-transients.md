@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Self-inductance L relates induced EMF to changing current: ε = −L dI/dt. RL circuit: I(t) = (ε/R)(1 − e^(−t/τ)) for charging, τ = L/R. Energy stored in inductor: U = ½LI². Inductance arises from magnetic flux linkage.
 
+## How It's Best Learned
+Write the loop equation ε − IR − L dI/dt = 0 and solve it, then put in numbers. With R = 100 Ω, L = 0.2 H and ε = 12 V, τ = 2 ms and the final current is 120 mA. At t = τ, 2τ and 3τ the current is about 76, 104 and 114 mA, while the inductor voltage falls from 12 V to about 4.4, 1.6 and 0.6 V. Sketch both curves on one time axis.
+
+## Common Misconceptions
+- Just after the switch closes, the inductor acts like a plain wire. (The current starts at zero, so at that instant the inductor acts like an open switch and takes the full EMF.)
+- At steady state the inductor still drops some of the battery voltage. (An ideal inductor has zero voltage once dI/dt = 0, so the full EMF appears across R.)
+- The current reaches ε/R after one time constant. (After one τ it has reached about 63% of ε/R. The approach is exponential and never quite finishes.)
+- Larger resistance makes the current take longer to settle. (τ = L/R, so larger R gives a shorter time constant and a smaller final current.)
+
 ## Questions
 
 ```yaml

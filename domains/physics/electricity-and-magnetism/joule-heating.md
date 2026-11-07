@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Power dissipated in a resistor is P = IV = I²R = V²/R. Microscopically, the electric field does work on charge carriers at rate p = J⃗·E⃗ = σE², which is converted to heat through collisions. Energy dissipated over time t is E = Pt. This is the principle behind resistive heating and energy loss in conductors.
 
+## How It's Best Learned
+Follow one appliance through. A heater rated 1200 W at 120 V draws 10 A, so its element is 12 Ω. If its cord has 0.1 Ω, the cord dissipates about (10 A)² × 0.1 Ω = 10 W while the element dissipates about 1200 W. Both carry the same current, so the heat goes mostly to the larger resistance. Running it for 10 minutes uses 720 kJ, or 0.2 kWh.
+
+## Common Misconceptions
+- Running a heater at half its rated voltage gives half the power. (With R roughly fixed, P = V²/R, so the power drops to about a quarter.)
+- Power and energy are the same thing. (Power is a rate in watts. Energy is power times time, in joules or kilowatt-hours.)
+- Joule heating happens only in resistors, not in connecting wires. (Any conductor with resistance dissipates I²R. Wires are made with small R so that their share is small.)
+
 ## Questions
 
 ```yaml

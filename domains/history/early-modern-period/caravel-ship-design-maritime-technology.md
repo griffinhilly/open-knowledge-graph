@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The caravel—a small, maneuverable sailing ship with triangular sails and adapted rudder design—enabled Portuguese and Spanish explorers to navigate the Atlantic and Indian Oceans. The caravel exemplifies how technological innovation in hull design and sail configuration made long-distance transoceanic exploration feasible.
 
+## How It's Best Learned
+Draw a wind diagram: a wind arrow, a square-rigged ship that sails best with the wind behind it and cannot point far into it, and a lateen-rigged ship making a zigzag of tacks upwind. Then take a map of the eastern Atlantic, mark the northeast trade winds off West Africa and the westerlies farther north, and plot how a ship could get home to Lisbon from the Guinea coast.
+
+## Common Misconceptions
+- Caravels carried only triangular lateen sails. (Many later caravels mixed square and lateen sails for open-ocean runs. Columbus had the *Niña* re-rigged with square sails in the Canary Islands in 1492.)
+- Portuguese ships returned from West Africa by sailing straight back up the coast. (Headwinds made that hard, so captains often swung far out into the Atlantic to reach westerly winds that carried them home, a route called the *volta do mar*.)
+- The caravel was invented from nothing by Portuguese shipbuilders. (It combined existing elements, including the lateen sail from Mediterranean and Arab seafaring, and was refined over generations.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ The caravel—a small, maneuverable sailing ship with triangular sails and adapt
     - "The lateen sail generates aerodynamic lift, allowing the ship to sail at a sharp angle into the wind rather than only downwind"
     - "The lateen sail was lighter, reducing hull weight and allowing a shallower draft"
   answer: 2
-  explanation: "The lateen sail's crucial advantage was its ability to sail close-hauled — at a sharp angle toward the direction the wind is blowing from. Like an aircraft wing generating lift, the triangular lateen sail lets the vessel make progress against the wind by tacking. The square sail, by contrast, requires wind from behind and cannot beat upwind effectively. For Atlantic exploration, where prevailing winds on the return voyage blow from the west, a ship that could not sail into the wind was a ship that could not come home."
+  explanation: "The lateen sail's crucial advantage was its ability to sail close-hauled — at a sharp angle toward the direction the wind is blowing from. Like an aircraft wing generating lift, the triangular lateen sail lets the vessel make progress against the wind by tacking. The square sail, by contrast, requires wind from behind and cannot beat upwind effectively. For Atlantic exploration, where the northeast trade winds off West Africa blow against a ship heading home, a ship that could not sail into the wind was a ship that could not come home."
 
 - question: "The caravel was chosen for long oceanic voyages primarily because it was the largest and most capacious ship of the 15th century, able to carry the most provisions."
   type: true-false
@@ -54,7 +62,7 @@ The caravel—a small, maneuverable sailing ship with triangular sails and adapt
 - question: "The caravel's lateen sail was critical not just for reaching new destinations but for enabling explorers to return home against prevailing winds."
   type: true-false
   answer: true
-  explanation: "This is the underappreciated half of the caravel's innovation. Atlantic winds in the northern hemisphere blow eastward across the Atlantic at mid-latitudes on the return route, meaning homeward-bound ships faced headwinds. A ship that could only sail downwind was effectively a one-way vessel — useful for reaching new places but unable to guarantee return. The lateen sail's ability to beat into the wind made round-trip ocean voyaging reliably possible, which is what turned exploration from a gamble into a sustainable enterprise."
+  explanation: "This is the underappreciated half of the caravel's innovation. Off West Africa the northeast trade winds blow toward the south and west, so ships heading home up the coast faced headwinds. A ship that could only sail downwind was effectively a one-way vessel — useful for reaching new places but unable to guarantee return. The lateen sail's ability to beat into the wind made round-trip ocean voyaging reliably possible, which is what turned exploration from a gamble into a sustainable enterprise."
 
 - question: "What does the caravel's role in enabling Atlantic exploration illustrate about the relationship between ideas and material technology in historical change?"
   type: short-answer

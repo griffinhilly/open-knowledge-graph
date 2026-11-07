@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Catholic and Protestant missionaries accompanied explorers and colonizers, attempting to convert indigenous peoples in the Americas, Africa, and Asia as part of religious calling and colonial project, disrupting indigenous cultures and religions while sometimes providing protection from enslavement. Missionary work created complicated legacies of cultural change, resistance, coexistence, and hybridization that shaped colonial societies.
 
+## How It's Best Learned
+Compare three mission fields in a table: Ricci and the Jesuits in Ming China, Franciscans in central Mexico, and the Jesuit reducciones in Paraguay. For each, ask whether a European colonial state stood behind the missionaries, which local forms they adopted, and how local people reshaped what they received. Ricci's 1602 Chinese world map, which put China near the center, makes a good opening source.
+
+## Common Misconceptions
+- Counts of baptisms show how many people truly became Christian. (Baptism records measured rites performed. Many converts blended Christian practice with older beliefs, and some accepted baptism under pressure.)
+- Missionaries always worked hand in hand with colonial officials. (Many relied on colonial power, but some clashed with settlers and officials over the treatment of Indigenous people, as Las Casas did. In Japan and most of China, missionaries worked outside any European colonial rule.)
+- Protestants ran missions on the same scale as Catholics in this period. (Catholic orders such as the Jesuits, Franciscans and Dominicans did most early modern mission work. Large Protestant missions mostly began in the eighteenth century or later.)
+
 ## Questions
 
 ```yaml

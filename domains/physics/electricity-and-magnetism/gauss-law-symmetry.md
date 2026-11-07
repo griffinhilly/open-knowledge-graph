@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Gauss's law states ∮ E⃗·dA⃗ = Q_enc/ε₀. For charge distributions with high symmetry, choosing a Gaussian surface aligned with that symmetry makes the flux integral trivial, enabling rapid field calculation without explicit integration. This is a powerful computational tool that embodies the fundamental relationship between charge and field.
 
+## How It's Best Learned
+Solve the infinite line charge twice: once by integrating Coulomb's law along the line, once with a coaxial cylinder. Both give λ/(2πε₀r), and the contrast shows what symmetry saves. Then try a non-uniform sphere with ρ = ρ₀r. Q_enc = πρ₀r⁴, so E·4πr² = πρ₀r⁴/ε₀ and E = ρ₀r²/(4ε₀). Each time, state why E must be radial before using it.
+
+## Common Misconceptions
+- E equals total flux divided by surface area for any Gaussian surface. (That works only where symmetry makes E constant and normal to the surface. Elsewhere it gives an average flux density, not E at a point.)
+- The field inside a charged spherical shell is zero because the shell's charge lies outside the Gaussian surface. (Zero enclosed charge gives zero net flux. The field itself is zero only because symmetry makes E the same at every point of the sphere.)
+- A distribution whose density varies is not symmetric enough for Gauss's law. (If ρ depends only on r, the distribution is still spherically symmetric.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ Gauss's law states ∮ E⃗·dA⃗ = Q_enc/ε₀. For charge distributions with 
     - "The total enclosed charge λL is independent of the choice of Gaussian surface length L"
     - "The flux through each end cap equals the flux through the curved surface, doubling the signal"
   answer: 1
-  explanation: "Symmetry does two things simultaneously: it ensures E is constant in magnitude across the curved surface (so E factors out of the integral), and it ensures E is perpendicular to the end caps (so they contribute zero flux). This makes ∮ E⃗·dA⃗ = E × 2πrL = λL/ε₀, solved instantly for E = λ/(2πε₀r). Without symmetry, neither condition holds and the integral cannot be simplified."
+  explanation: "Symmetry does two things simultaneously: it ensures E is constant in magnitude across the curved surface (so E factors out of the integral), and it ensures E is parallel to the end caps (so they contribute zero flux). This makes ∮ E⃗·dA⃗ = E × 2πrL = λL/ε₀, solved instantly for E = λ/(2πε₀r). Without symmetry, neither condition holds and the integral cannot be simplified."
 
 - question: "Gauss's law holds exactly for any closed surface, regardless of whether the charge distribution has symmetry."
   type: true-false

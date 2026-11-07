@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The British East India Company (founded 1600) epitomized early modern commercial colonialism, establishing trading posts and then political control across Asia, particularly India, combining merchant capitalism with military power to govern millions without direct state authority. The EIC pioneered the joint-stock company as a vehicle for colonial expansion and wealth extraction, creating a model replicated throughout the colonial world.
 
+## How It's Best Learned
+Build a timeline with three phases: coastal trading posts, the move into tax collection after Plassey (1757) and the grant of Bengal's revenue rights (1765), and the transfer to Crown rule in 1858. For each phase, list which state powers the Company held: trade, war, tax, courts. Mark where Parliament stepped in along the way.
+
+## Common Misconceptions
+- The British government conquered India from the start. (For about a century of expansion, the conquering power was a chartered private company with its own army and treasury.)
+- The Company's army was made up mostly of British soldiers. (Most of its troops were Indian soldiers, called sepoys, led by British officers.)
+- The Company ruled India alone from 1757 onward. (It expanded step by step, often through alliances and treaties with Indian rulers. In Bengal it first collected revenue formally as the Mughal emperor's agent.)
+- Parliament had no say over the Company until 1857. (Parliament passed acts to regulate the Company in 1773 and 1784, though the Company kept its government in India until 1858.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Nicolaus Copernicus proposed that the sun, not Earth, occupied the center of the cosmos, placing planets in heliocentric orbits. Though heretical to both Church and many scientists, the heliocentric model provided simpler mathematical explanations for celestial motion and initiated the Scientific Revolution.
 
+## How It's Best Learned
+Draw two circles around a sun: an inner one for Earth and an outer one for Mars. Mark positions at equal time steps, with Earth moving about twice as fast. Draw a line from each Earth position through Mars to a distant "star wall" and number the points where each line lands. While Earth is passing Mars, the points on the wall move backward for a few steps: retrograde motion appears with no epicycle.
+
+## Common Misconceptions
+- Copernicus was the first person to put the sun at the center. (Aristarchus of Samos proposed a sun-centered cosmos in the third century BCE. Copernicus was the first to work it out as a full mathematical system.)
+- Copernicus was persecuted by the Church for his book. (He died in 1543, the year it was published. The Church suspended the book pending corrections in 1616, decades later.)
+- The Copernican system used far fewer circles than Ptolemy's. (Because Copernicus kept uniform circular motion, his system still needed many circles, including small epicycles. Its gains were in explaining retrograde motion and fixing the order and relative distances of the planets.)
+
 ## Questions
 
 ```yaml

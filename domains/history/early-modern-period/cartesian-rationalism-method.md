@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 René Descartes developed a systematic philosophical method of radical doubt, rejecting received authorities and sensory experience as unreliable sources of certain knowledge. His famous proposition "Cogito, ergo sum" (I think, therefore I am) established thinking itself as the unquestionable ground of knowledge and the reality of the self as thinking substance. Descartes's method—apply mathematical reasoning to natural philosophy, doubt everything until proven certain, and ground knowledge in clear and distinct ideas—became influential across early modern intellectual culture. The Cartesian approach represented the rationalist alternative to empiricism in early modern epistemology.
 
+## How It's Best Learned
+Work through the First Meditation as an exercise. Write down three things you believe, such as "I am sitting at a desk" or "2 + 3 = 5", and test each against Descartes's three doubts: the senses sometimes deceive, I might be dreaming, a deceiver might be misleading me. Note which belief survives each doubt. Then trace how he rebuilds: the self, then God, then the outside world.
+
+## Common Misconceptions
+- Descartes ended up a skeptic who thought nothing could be known. (Doubt was his tool for finding a certain starting point. He then argued his way back to knowledge of God and the physical world.)
+- Rationalists like Descartes rejected experiment and observation. (Descartes did work in optics and anatomy, including dissections. He held that reason supplies the foundations, but experience helps decide between possible explanations.)
+- The cogito is an argument with a hidden premise, such as "everything that thinks exists." (Descartes said the cogito is grasped directly by the mind, not deduced from a general rule.)
+- Cartesian doubt was an attack on religion. (Descartes used his method to argue for God's existence, and he relied on God's goodness to guarantee clear and distinct ideas.)
+
 ## Questions
 
 ```yaml

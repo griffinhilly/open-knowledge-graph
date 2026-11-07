@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Faraday's law: ε = −dΦ_B/dt relates induced EMF to the rate of change of magnetic flux. In integral form: ∮ E⃗·d⃗ℓ = −dΦ_B/dt. A changing magnetic flux induces a non-conservative electric field that drives current in a closed loop. This is fundamental to generators, transformers, and induction; the induced field opposes the flux change (Lenz's law).
 
+## How It's Best Learned
+List the three ways to change Φ_B = BA cos θ: change B, change A, or change θ. Work one case of each. For example, a 0.02 m² loop in a field rising from 0 to 0.5 T in 0.1 s has ε = (0.02)(0.5)/0.1 = 0.1 V. A bench demo with a magnet, a coil and a galvanometer shows that the needle moves only while something changes.
+
+## Common Misconceptions
+- A strong magnetic field through a loop induces a large EMF. (EMF depends on the rate of change of flux. A steady field of any strength through a fixed loop induces none.)
+- The loop must sit in a region of nonzero B to have an induced EMF. (What matters is the flux through the surface the loop bounds. A loop around a long solenoid, where B outside is nearly zero, still has an EMF when the solenoid current changes.)
+- Without a closed wire there is no induced electric field. (The changing flux produces the circulating E field regardless. A closed conducting path is needed only for a current to flow.)
+
 ## Questions
 
 ```yaml

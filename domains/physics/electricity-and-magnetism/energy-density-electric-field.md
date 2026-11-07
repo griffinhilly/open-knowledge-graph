@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Energy density in an electric field is u = ½ε₀εᵣE². Total energy stored in a capacitor is U = ½CV² = ½QV = Q²/(2C), which can be recovered as field energy integrated over volume.
 
+## How It's Best Learned
+Check the field-energy picture on two geometries. For a parallel-plate capacitor, ½ε₀E² times the volume Ad gives ½CV². For an isolated conducting sphere of radius R, integrate ½ε₀E² over spherical shells from R to infinity. The result, Q²/(8πε₀R), equals Q²/(2C) with C = 4πε₀R. Then compare fixed-Q and fixed-V cases when the plates are pulled apart.
+
+## Common Misconceptions
+- The energy of a capacitor sits on the charged plates. (In the field picture it is spread through the space where E is nonzero, at density ½ε₀E² in vacuum.)
+- Energy density grows in proportion to the field strength. (It grows with E², so doubling the field quadruples the energy per unit volume.)
+- The three capacitor energy formulas give different answers. (½CV², ½QV and Q²/(2C) are the same quantity written with different variables. Choose the one whose variables are known or held fixed.)
+- Pulling apart the plates of an isolated capacitor cannot change its energy because Q stays fixed. (C falls, so Q²/(2C) rises. The extra energy comes from the work done pulling the attracting plates apart.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +47,7 @@ Energy density in an electric field is u = ½ε₀εᵣE². Total energy stored 
     - "It halves, because the electric field E = Q/(ε₀A) weakens as the plates move further apart"
     - "It stays the same because U = ½CV² and V doesn't change after disconnection"
   answer: 1
-  explanation: "When disconnected, Q is fixed (no path for charge to flow). The right formula is U = Q²/(2C). Pulling the plates apart doubles d, which halves C = ε₀A/d. With Q fixed and C halved, U = Q²/(2C) doubles. Note: option A is wrong because conserved charge does not mean conserved energy — work is done by the electric field as the plates separate. Option D is wrong because V = Q/C does change when C changes and Q is fixed — disconnecting fixes Q, not V."
+  explanation: "When disconnected, Q is fixed (no path for charge to flow). The right formula is U = Q²/(2C). Pulling the plates apart doubles d, which halves C = ε₀A/d. With Q fixed and C halved, U = Q²/(2C) doubles. Note: option A is wrong because conserved charge does not mean conserved energy — work is done against the electric field as the plates separate. Option D is wrong because V = Q/C does change when C changes and Q is fixed — disconnecting fixes Q, not V."
 
 - question: "Where is the energy of a charged capacitor physically stored?"
   type: multiple-choice

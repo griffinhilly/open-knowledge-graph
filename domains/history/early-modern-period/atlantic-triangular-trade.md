@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The triangular trade system linked Europe, Africa, and the Americas: European manufactures went to Africa for enslaved people, who were transported to Caribbean and American plantations to produce sugar and commodities, which returned to Europe generating enormous merchant profits. This system enriched European merchants and states, devastated African societies through the slave trade, and created the wealth foundation for European industrial development.
 
+## How It's Best Learned
+Draw the triangle on a blank Atlantic map, and label each leg with its cargo and the port at each corner, such as Liverpool, the Bight of Benin and Jamaica. Next to each leg, write who gained and who lost. Then add the routes that did not fit the triangle, such as direct voyages between Brazil and Angola, to see where the model simplifies.
+
+## Common Misconceptions
+- Every slave ship sailed all three legs in order. (The triangle is a model. Many voyages ran two-way routes, such as Brazil to Africa and back, and some ships returned to Europe with little cargo.)
+- The profits came only from selling enslaved people. (Merchants could profit on each leg, and plantation goods like sugar were the main reason the system existed.)
+- The triangular trade linked only Britain, West Africa and the Caribbean. (Portuguese, French, Dutch and other merchants ran similar circuits, and the Americas end included Brazil and the North American mainland.)
+
 ## Questions
 
 ```yaml

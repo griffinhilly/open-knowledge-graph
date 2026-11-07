@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Early modern Europe witnessed significant shifts in family structure, marriage practices, and gender roles, with changing economic systems affecting women's labor and household management, the Reformation reshaping family morality, and colonialism introducing new gender dynamics. Despite important variations, patriarchal authority remained dominant and often intensified as states consolidated power.
 
+## How It's Best Learned
+Map one household: a craftsman's workshop with the master, his wife, children, apprentices and servants. For each person, list the work they did and the legal rights they held. Then compare two lives on either side of the Reformation, such as Katharina von Bora as a nun and later as Luther's wife running a large household. Ask what she gained and what she lost.
+
+## Common Misconceptions
+- Early modern women's work was limited to running the home. (Most women worked in farming, textiles, markets and service, though often for lower pay and with fewer legal rights than men.)
+- Most early modern Europeans lived in large extended-family households. (In much of northwestern Europe, couples married fairly late and set up their own nuclear households, often with servants.)
+- Parents arranged nearly all marriages, and couples had no say. (Arranged matches were common among elites. Among ordinary people in much of western Europe, couples often chose each other, though parents, property and neighbors still weighed heavily.)
+
 ## Questions
 
 ```yaml

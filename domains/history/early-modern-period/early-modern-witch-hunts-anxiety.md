@@ -25,6 +25,12 @@ The persecution of witches in early modern Europe and North America (roughly 158
 ## How It's Best Learned
 Compare regional variations in witch-hunt intensity to understand what social conditions made regions more vulnerable. Examine trial records to see what accusations reveal about gender anxieties.
 
+## Common Misconceptions
+- Millions of women were burned as witches. (Most historians estimate roughly 40,000 to 60,000 executions across Europe, with many more people accused and tried.)
+- The witch hunts belong to the Middle Ages. (The great majority of trials and executions took place between the late fifteenth and late seventeenth centuries.)
+- The Inquisition did most of the killing. (Most witch trials were held in secular and local courts. The Spanish and Roman Inquisitions executed relatively few witches and often demanded stricter evidence.)
+- Every accused witch was a woman. (Women were about three quarters of those executed in most estimates, but men were the majority in some places, such as Iceland and Normandy.)
+
 ## Questions
 
 ```yaml

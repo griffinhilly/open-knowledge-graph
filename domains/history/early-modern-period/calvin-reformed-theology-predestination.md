@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 John Calvin developed a reformed theology emphasizing God's absolute sovereignty and predestination—the doctrine that God has predetermined which souls will achieve salvation. Calvinist theology spread rapidly across Northern Europe and influenced political thought by locating authority in communities of the elect.
 
+## How It's Best Learned
+Draw two causal chains side by side. The late medieval Catholic view: grace and sacraments, then good works, then merit, then salvation. The Reformed view: God's decree, then election, then faith, then changed conduct. Use the arrows to answer the puzzle of why discipline mattered if election was fixed. Then read a short passage from Book III of Calvin's *Institutes* on election and place each claim on the chain.
+
+## Common Misconceptions
+- Calvin invented the doctrine of predestination. (Augustine had taught it centuries earlier, and Luther also affirmed it. Calvin gave it a sharper and more systematic form.)
+- If salvation is fixed in advance, Calvinists had no reason to care how they behaved. (Reformed teaching held that grace produces changed conduct, so communities treated disciplined living as a sign of election and enforced it closely.)
+- Calvinists believed good works could help a person become one of the elect. (Election came first and depended on God alone. Works were seen as fruits of election, not causes of it.)
+
 ## Questions
 
 ```yaml

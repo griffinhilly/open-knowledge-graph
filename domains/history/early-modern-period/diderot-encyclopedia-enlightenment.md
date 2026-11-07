@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Denis Diderot's Encyclopédie (1751–1772) attempted to compile all human knowledge in a single work, promoting reason, empiricism, and critique of superstition and tyranny. The Encyclopedia embodied Enlightenment confidence in rational knowledge and became a tool for spreading subversive ideas despite censorship.
 
+## How It's Best Learned
+Start with the "tree of knowledge" chart printed at the front of the *Encyclopédie* and find where theology sits among memory, reason and imagination. Then follow one set of cross-references yourself; a well-known example sends readers from the entry on cannibals ("Anthropophages") to the entries on the Eucharist and communion. Finish with the engraved plates for a craft, such as pin-making, and ask why a learned work gave them so much space.
+
+## Common Misconceptions
+- Diderot wrote the *Encyclopédie* himself. (He edited it, first with d'Alembert, and well over a hundred contributors wrote articles. One of them, the Chevalier de Jaucourt, wrote thousands.)
+- The articles were grouped by subject like chapters in a textbook. (The articles ran in alphabetical order. The tree of knowledge and the cross-references supplied the rational structure that tied them together.)
+- Censorship stopped the project. (The royal permission was withdrawn in 1759, but the remaining volumes were printed quietly and released in the 1760s, helped by officials who tolerated the work.)
+
 ## Questions
 
 ```yaml

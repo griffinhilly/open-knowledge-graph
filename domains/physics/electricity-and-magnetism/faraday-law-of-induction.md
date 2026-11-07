@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Faraday's law states that a changing magnetic flux induces an electric field: ∮ E·dl = -dΦ_B/dt or ∇ × E = -∂B/∂t. This fundamental asymmetry reveals that time-varying B creates E, anticipating Maxwell's symmetrization.
 
+## How It's Best Learned
+Check the differential form on a concrete field. For a uniform field B(t) along z, try E = −½(dB/dt)(−y, x, 0). The curl of (−y, x, 0) is (0, 0, 2), so ∇×E = −(dB/dt) ẑ as required. Then integrate this E around a circle of radius r and confirm it gives −πr² dB/dt. This links the point form and the loop form through Stokes' theorem.
+
+## Common Misconceptions
+- ∇×E = −∂B/∂t explains every induced EMF, including a rod sliding through a steady field. (In a steady field ∂B/∂t = 0. The EMF of a moving conductor then comes from the magnetic force qv×B on its charges, which the flux rule also captures.)
+- The curl equation alone fixes the induced field. (Adding any curl-free field leaves ∇×E unchanged. Symmetry or boundary conditions are needed to pin down E.)
+- The induced E exists only where B is changing. (Outside a long solenoid B is nearly zero, yet a changing solenoid current produces a circulating E there.)
+
 ## Questions
 
 ```yaml

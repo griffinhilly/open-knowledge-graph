@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Electromotive force (EMF) ε is the work per unit charge a battery (or other source) does; EMF creates and maintains potential difference. Real batteries have internal resistance r; terminal voltage V = ε − Ir decreases with current.
 
+## How It's Best Learned
+Take a battery with ε = 9 V and r = 1 Ω and connect loads of 8 Ω, 2 Ω and 0.5 Ω. The currents are 1 A, 3 A and 6 A, and the terminal voltages are 8 V, 6 V and 3 V. Plot V against I: the points fall on a straight line with intercept ε and slope −r. A lab with a real cell and a few resistors gives the same kind of graph.
+
+## Common Misconceptions
+- EMF is a force that pushes charges. (EMF is work per unit charge, measured in volts. The name is historical.)
+- A battery's terminal voltage is fixed at its rated value. (Terminal voltage is ε − Ir, so it drops as the current drawn rises.)
+- A battery stores charge and runs out of charge when it dies. (A battery stores chemical energy. The charge that flows out one terminal flows back in the other, so the battery does not lose net charge.)
+- A voltmeter reading near the rated value means the battery is healthy. (With almost no current drawn, the reading is close to ε even when r is large. The weakness shows only under load.)
+
 ## Questions
 
 ```yaml

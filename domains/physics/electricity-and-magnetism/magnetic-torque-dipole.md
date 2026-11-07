@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A current loop with magnetic moment μ = IA (A is area vector) in field B experiences torque τ = μ × B. Torque tends to align the dipole with the field. Potential energy is U = −μ⋅B.
 
+## How It's Best Learned
+Plot torque against angle for a motor coil over a full turn. A coil of 50 turns, 0.5 A and area 0.01 m² has μ = NIA = 0.25 A·m². In a 0.2 T field the torque peaks at 0.05 N·m. Past θ = 180° the torque changes sign, which shows why a DC motor needs a commutator to reverse the current each half turn. Check that rotating from 90° to 0° releases μB = 0.05 J.
+
+## Common Misconceptions
+- A loop with steady DC current in a field keeps turning on its own. (The torque reverses after it passes alignment, so without a commutator the loop swings about the aligned position and stops there once damped.)
+- Torque is largest when the dipole points against the field. (At 180° the torque is zero. That is an unstable equilibrium, and the largest torque is at 90°.)
+- Adding turns to a coil of the same size does not change the torque. (Each turn adds its own moment, so μ = NIA and the torque grow in proportion to N.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ A current loop with magnetic moment μ = IA (A is area vector) in field B experi
     - "U = 0; antiparallel orientation is neutral since the dot product is undefined at 180°"
     - "U = −μB; the system is in unstable equilibrium because torque is at maximum"
   answer: 1
-  explanation: "U = −μ·B = −μB cos θ. At θ = 180°, cos 180° = −1, so U = −μB(−1) = +μB — the maximum energy state. This is an unstable equilibrium: torque is zero (cos θ appears in τ = μB sin θ, and sin 180° = 0), so there's no torque at this exact orientation, but any small perturbation creates a torque that drives the dipole all the way to θ = 0 (the stable, minimum energy state at U = −μB). Option A has the right formula but wrong value. Option D gets the energy right but wrong about torque — torque at 180° is also zero."
+  explanation: "U = −μ·B = −μB cos θ. At θ = 180°, cos 180° = −1, so U = −μB(−1) = +μB — the maximum energy state. This is an unstable equilibrium: torque is zero (τ = μB sin θ, and sin 180° = 0), so there's no torque at this exact orientation, but any small perturbation creates a torque that drives the dipole all the way to θ = 0 (the stable, minimum energy state at U = −μB). Option A has the right formula but wrong value. Option D has the wrong energy and is wrong about torque — torque at 180° is zero."
 
 - question: "A current loop in a uniform magnetic field experiences a net translational force that pushes it toward the region of strongest field."
   type: true-false

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Gauss's law states ∮E⋅dA = Q_enclosed/ε₀ for any closed surface. This elegantly encodes the inverse-square nature of Coulomb's law and shows how enclosed charge alone determines flux, independent of external charges.
 
+## How It's Best Learned
+Find fluxes using symmetry, with no integrals. A charge Q at the center of a cube sends Q/(6ε₀) through each face. With Q at one corner of the cube, eight such cubes would enclose it, so this cube carries Q/(8ε₀). The three faces that meet at that corner carry no flux, because the field runs along them. Then confirm that a sphere of any radius around Q gives Q/ε₀.
+
+## Common Misconceptions
+- Zero net flux through a surface means the field is zero on the surface. (Flux can enter in one place and leave in another. A surface near an outside charge has a nonzero field and zero net flux.)
+- Outside charges do not affect the field on the Gaussian surface. (They change E at points on the surface. They add no net flux, so only the total flux is unaffected.)
+- A bigger Gaussian surface around the same charge has more flux. (The 1/r² fall-off of E cancels the r² growth of area, so the flux stays Q_enclosed/ε₀.)
+
 ## Questions
 
 ```yaml

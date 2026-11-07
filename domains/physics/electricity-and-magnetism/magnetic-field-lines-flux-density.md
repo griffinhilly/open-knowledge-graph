@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Magnetic field lines form closed loops because there are no magnetic monopoles. The density of field lines is proportional to flux density B. Magnetic flux through a surface is Φ_B = ∫ B·dA. Unlike electric field lines, magnetic field lines never begin or end.
 
+## How It's Best Learned
+Map a bar magnet with a small compass or iron filings, then continue the lines through the magnet's body so each one closes. Next compute flux for a 0.2 m by 0.1 m loop in a uniform 0.4 T field. With the normal at 0°, 60° and 90° to B, the flux is 0.008, 0.004 and 0 Wb. Finally, draw a closed box around one pole and count lines going in and out.
+
+## Common Misconceptions
+- Inside a magnet the field runs from north to south, as it does outside. (Inside, the lines run from the south pole to the north pole, which closes the loops.)
+- Flux and flux density are the same quantity. (B is in tesla and describes the field at a point. Flux is B integrated over an area, in webers.)
+- The field exists only along the lines that are drawn. (The lines are a picture of a field that fills the space between them. How many lines to draw is a choice.)
+- A loop lying flat along the field lines has the most flux. (Flux is BA cos θ with θ measured from the loop's normal, so that orientation gives zero.)
+
 ## Questions
 
 ```yaml

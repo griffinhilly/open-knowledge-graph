@@ -24,7 +24,15 @@ status: validated
 # Force on Current-Carrying Conductors in Magnetic Fields
 
 ## Core Idea
-A current-carrying conductor in a magnetic field experiences force F = I L × B, where L is the length vector. For arbitrary shapes, F = ∫ I (d l × B). This force arises from the Lorentz force on the moving charge carriers. A uniform field exerts net force only on non-planar loops or loops not entirely within the field.
+A current-carrying conductor in a magnetic field experiences force F = I L × B, where L is the length vector. For arbitrary shapes, F = ∫ I (d l × B). This force arises from the Lorentz force on the moving charge carriers. A uniform field exerts zero net force on any closed loop lying entirely within it.
+
+## How It's Best Learned
+Work a curved wire in a uniform field. Take a semicircle of radius R in the xy-plane from (R, 0) to (−R, 0), with B = B ẑ. Since B is constant, F = I(∫dl) × B, and ∫dl is the straight vector from start to end, −2R x̂. The force is 2IRB along +ŷ, the same as for a straight wire joining the ends. Closing the path makes ∫dl zero.
+
+## Common Misconceptions
+- Electrons drift opposite to the conventional current, so the force on the wire points the other way. (The negative charge and the reversed velocity flip the sign twice, so IL × B gives the correct direction.)
+- At the same current, a metal with more charge carriers feels a larger force. (I = nqv_dA already combines carrier density and drift speed. The force depends only on I, L and B.)
+- A curved wire feels a force that depends on its exact shape, even in a uniform field. (In a uniform field only the straight-line vector from one end to the other matters.)
 
 ## Questions
 

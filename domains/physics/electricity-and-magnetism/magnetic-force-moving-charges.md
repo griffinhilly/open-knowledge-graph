@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A charge q moving with velocity v in magnetic field B experiences force F = q(v × B). Force is perpendicular to both v and B; magnitude is F = qvB sin(θ). Stationary charges experience no magnetic force; motion is essential.
 
+## How It's Best Learned
+Compute one force two ways. Take q = +2 μC, v = (3000, 0, 4000) m/s and B = 0.5 T along z. By components, v × B = (0, −1500, 0), so F = (0, −3.0 × 10⁻³, 0) N. By magnitude, |v| = 5000 m/s and sin θ = 3/5, so qvB sin θ = 3.0 × 10⁻³ N. The z-component of v adds nothing. Then redo it for an electron and flip the sign.
+
+## Common Misconceptions
+- In F = qvB sin θ, θ is the angle between the force and the field. (θ is the angle between v and B. The force itself is always at 90° to both.)
+- Every part of the velocity contributes to the magnetic force. (The component of v along B gives zero cross product. Only the perpendicular component matters.)
+- A charge in a uniform magnetic field always moves in a circle. (It moves in a circle only if v is perpendicular to B. In general it follows a helix, and along B it moves in a straight line.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Francis Bacon advocated for inductive empiricism—systematic observation and experimentation leading to generalizations—as the method for natural philosophy, rejecting scholastic deduction from abstract principles. Bacon's methodological empiricism became foundational to modern scientific practice and challenged appeals to ancient authority.
 
+## How It's Best Learned
+Run a small version of Bacon's own procedure from *Novum Organum*, using his example of heat. Make three lists: cases where heat is present (fire, sunlight, friction), similar cases where it is absent (moonlight), and cases where it varies in degree. Then cross out explanations the lists rule out. Compare the result with a scholastic answer that starts from Aristotle's definition of fire.
+
+## Common Misconceptions
+- Bacon's induction means counting up examples until a rule seems safe. (Bacon criticized simple enumeration. His method used comparison and exclusion, testing a cause against cases where it is absent as well as present.)
+- Bacon invented the scientific method as scientists use it today. (Modern practice also relies on hypotheses and mathematics, which Bacon gave less weight. Figures like Galileo and Descartes shaped scientific method as well.)
+- Bacon was a leading experimenter who made major discoveries. (His influence came from his writings on method and on the organization of research, not from findings of his own.)
+
 ## Questions
 
 ```yaml

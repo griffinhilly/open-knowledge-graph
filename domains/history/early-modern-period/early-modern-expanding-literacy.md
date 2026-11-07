@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Printing dramatically expanded literacy from roughly 15% to 50% of the European population between 1500-1800, with schools and universities proliferating and cheaper printed books making knowledge more accessible. Expanding literacy enabled the Reformation, Scientific Revolution, and Enlightenment by creating a larger reading public capable of engaging with challenging new ideas and by decentralizing knowledge away from institutional gatekeepers.
 
+## How It's Best Learned
+Work with the evidence historians use. Look at a page of a parish marriage register and count how many people signed their names and how many made a mark. Then ask what that count measures and what it misses, such as people who could read but not write. Compare the result with a cheap printed item of the period, like a ballad or a woodcut pamphlet, made for buyers with modest reading skills.
+
+## Common Misconceptions
+- Anyone who could read could also write. (Reading was often taught first and on its own. Many people could read print but could not write, so signature counts can understate reading ability.)
+- Literacy rose at the same pace everywhere. (Rates varied widely by region, sex, class and town or country. They tended to be higher in cities, among men, and in parts of Protestant northwestern Europe.)
+- Latin disappeared from learned life once vernacular books spread. (Latin stayed in use for much scholarship into the eighteenth century. Newton published the *Principia* in Latin in 1687.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A wire of length L carrying current I in a magnetic field B⃗ experiences force F⃗ = I(L⃗ × B⃗), where L⃗ is in the direction of current. For an arbitrary path: F⃗ = I ∫ d⃗ℓ × B⃗. In a uniform field, F = BIL sin(θ), where θ is the angle between wire and field. This is the net result of Lorentz forces on all moving charge carriers.
 
+## How It's Best Learned
+Work a balance problem. A horizontal rod 0.20 m long with mass 10 g sits in a horizontal 0.50 T field perpendicular to it. Holding it up needs BIL = mg, so I = (0.010)(9.8)/((0.50)(0.20)) ≈ 0.98 A. Turn the field so it makes 30° with the rod and the needed current doubles to about 1.96 A, since sin 30° = 0.5. Use the right-hand rule to find which way the current must flow.
+
+## Common Misconceptions
+- The force on the wire points along the magnetic field. (It points perpendicular to both the wire and the field.)
+- The force points along the wire, in the direction of the current. (L × B is perpendicular to L, so the force has no component along the wire.)
+- Reversing both the current and the field reverses the force. (Each reversal flips the sign once, so reversing both leaves the force unchanged.)
+
 ## Questions
 
 ```yaml

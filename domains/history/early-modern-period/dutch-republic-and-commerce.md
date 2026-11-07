@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The Dutch Republic (established 1581) became a 17th-century commercial superpower despite being small and flat, dominating global trade routes from the Baltic to Asia through merchant networks and the Dutch East India Company, creating enormous wealth through trade rather than conquest or natural resources. Dutch commercial dominance demonstrated that merchant capitalism and efficient administration could rival traditional agrarian kingdoms in power and influence.
 
+## How It's Best Learned
+Draw Amsterdam as a hub and add a spoke for each trade it handled: Baltic grain, North Sea herring, Asian spices and textiles, Brazilian sugar. Then compare two investors. One funds a single voyage; the other holds a VOC share in a whole fleet. Work out what each loses if one ship in five sinks. The second investor's steadier outcome shows why the company form mattered.
+
+## Common Misconceptions
+- Dutch traders grew rich by peaceful commerce alone. (Trade came first, but the VOC also used force to win monopolies, such as its conquest of the Banda Islands in 1621, and Dutch merchants took part in the Atlantic slave trade.)
+- The Dutch Republic was a single state run from Amsterdam. (It was a federation of seven provinces with wide local powers, led by merchant oligarchies in the towns and by the stadtholder office often held by the House of Orange.)
+- Dutch wealth came mostly from the Asian spice trade. (The Baltic grain trade and the herring fisheries were older and very large parts of the economy, and contemporaries called the Baltic trade the "mother trade.")
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ The Dutch Republic (established 1581) became a 17th-century commercial superpowe
 - question: "The world's first modern stock exchange, where shares could be freely bought and sold, was established in Amsterdam in 1602, the same year the VOC was founded."
   type: true-false
   answer: true
-  explanation: "The Amsterdam Stock Exchange (Beurs van Hendrick de Keyser) opened in 1602 specifically to facilitate trading in VOC shares. What made it 'modern' was the continuous secondary market for shares — investors could buy and sell their stakes to other investors rather than waiting for the company to dissolve and distribute profits. This created liquidity, price discovery, and the ability to diversify across investments. The Amsterdam exchange became a model for the London Stock Exchange and subsequently all modern equity markets."
+  explanation: "Trading in VOC shares began in Amsterdam in 1602, and the exchange building designed by Hendrick de Keyser opened in 1611. What made it 'modern' was the continuous secondary market for shares — investors could buy and sell their stakes to other investors rather than waiting for the company to dissolve and distribute profits. This created liquidity, price discovery, and the ability to diversify across investments. The Amsterdam exchange became a model for the London Stock Exchange and subsequently all modern equity markets."
 
 - question: "Why was the Dutch model of commercial empire historically significant as a challenge to mercantilist theory, and what financial innovations made it possible?"
   type: short-answer

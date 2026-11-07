@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 The transatlantic slave trade integrated Africa, Europe, and the Americas into a commercial system organized around the coerced labor of enslaved Africans, generating enormous wealth while devastating African societies. Portuguese, Spanish, Dutch, English, and French merchants created commercial circuits purchasing enslaved people in Africa, transporting them across the Atlantic, and selling them to colonial planters in the Americas. The trade depended on African participation, European capital and ships, and American labor demand, creating a global commodity chain. The Atlantic slave trade represented the largest forced migration in history and accumulated capital essential to early modern European and American development.
 
+## How It's Best Learned
+Follow one voyage as a commodity chain: who financed the ship, what goods it carried to the African coast, who supplied captives, where survivors were sold, and what cargo or credit went home. Draw each link with the actor who profited from it. Then use the online Trans-Atlantic Slave Trade Database to compare embarkation and arrival numbers for a single region.
+
+## Common Misconceptions
+- Europeans captured most enslaved Africans themselves. (Most captives were taken inland through war, raids and tribute by African states and traders, then sold to Europeans on the coast.)
+- African participation means the trade was a fair exchange between equal partners. (Some African rulers profited, but the people sold had no say, and many African regions suffered population loss and violence.)
+- The trade was a side business with little effect on the wider economy. (Plantation commodities, shipping, insurance and credit tied the trade into the core of Atlantic commerce, though historians still debate how much it contributed to industrialization.)
+
 ## Questions
 
 ```yaml

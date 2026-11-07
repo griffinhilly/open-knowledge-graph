@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The theory of absolute monarchy, elaborated by thinkers like Jean Bodin and Thomas Hobbes, held that sovereign power must be concentrated in a single ruler, typically justified through divine right doctrine—that the monarch ruled by God's authorization and answered to no earthly authority. Divine right theory presented the monarch as God's representative on Earth, often invoking patriarchal analogies (the state as family, the king as father) to justify absolute obedience. This theory defended against both feudal nobles and emerging parliamentary claims by concentrating power in the crown. Absolute monarchy became the dominant political form in seventeenth-century Europe, exemplified by France under Louis XIV.
 
+## How It's Best Learned
+Start from the problem: list who could block a medieval king (great nobles, the pope, assemblies) and then match each one to the divine-right answer that disarmed it. Next, read a short passage from Filmer's *Patriarcha* beside one from Locke's *Second Treatise* and mark where each locates the source of authority. Finish with Versailles as a case of the theory put into practice.
+
+## Common Misconceptions
+- Absolute monarchs had unlimited power and could do whatever they wished. (Absolutism was a claim to undivided sovereignty. In practice, kings still depended on nobles, officials, tax collectors and local custom to govern.)
+- Every theorist of absolute sovereignty argued from divine right. (Hobbes defended absolute sovereignty through a social contract made by subjects, which is a different foundation from divine right.)
+- Divine right meant the king was treated as a god. (The claim was that God authorized the king and that the king answered to God, so he remained a mortal under divine judgment.)
+
 ## Questions
 
 ```yaml

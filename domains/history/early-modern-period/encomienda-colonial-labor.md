@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Spanish encomienda was a colonial labor system granting conquistadors and settlers control over the labor of indigenous peoples in exchange for (theoretically) providing Christian instruction and protection. In practice, encomenderos worked indigenous people to death in mines and plantations, resulting in catastrophic population decline and prompting papal and royal efforts at reform. The encomienda system integrated indigenous labor into European colonial economies while destroying indigenous societies, becoming the foundational institution of Spanish American colonialism. The system exemplified how colonialism translated indigenous peoples into exploitable resources within European economic systems.
 
+## How It's Best Learned
+Follow a single encomienda as a ledger. On one side, list what the Indigenous town owed: tribute in maize, cloth or coin, plus labor service. On the other, list what the encomendero owed: instruction in the faith and protection. Then compare a tribute page from the Codex Mendoza, which records tribute to the Aztec state, to see how Spanish grants built on existing tribute systems.
+
+## Common Misconceptions
+- An encomienda was a grant of land. (It granted the right to tribute and labor from a group of people. Land was granted separately, and large landed estates grew later.)
+- The encomienda stayed the same throughout colonial rule. (The Crown limited inheritance of grants and restricted labor service, and labor drafts run by royal officials grew in importance from the later sixteenth century.)
+- Las Casas opposed all forced labor from the start. (Early on he proposed bringing enslaved Africans to spare Indigenous people, a view he later regretted and condemned.)
+
 ## Questions
 
 ```yaml

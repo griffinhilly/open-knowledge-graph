@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Spanish conquistadors—soldiers and adventurers like Cortés and Pizarro—conquered vast Aztec and Inca empires using superior weaponry, disease, and indigenous alliances. Conquest established Spanish colonial rule in the Americas and initiated catastrophic demographic collapse for indigenous populations.
 
+## How It's Best Learned
+Trace Cortés's route on a map from the Gulf coast through Tlaxcala to Tenochtitlan, marking where Indigenous allies joined and where smallpox struck. Then read a short passage from Bernal Díaz del Castillo's account beside the Nahua account in Book 12 of the Florentine Codex, and list what each side stresses. Repeat the map exercise for Pizarro and the Inca civil war.
+
+## Common Misconceptions
+- A few hundred Spaniards conquered the Aztec Empire on their own. (Tens of thousands of Indigenous allies, above all Tlaxcalans, did most of the fighting in the siege of Tenochtitlan.)
+- The Mexica believed Cortés was the returning god Quetzalcoatl. (Many historians now regard this as a story that took shape after the conquest. There is little evidence that people believed it in 1519.)
+- Conquest ended with the fall of the Aztec and Inca capitals. (Spanish control spread over decades. An Inca state held out at Vilcabamba until 1572, and the last independent Maya kingdom fell in 1697.)
+
 ## Questions
 
 ```yaml

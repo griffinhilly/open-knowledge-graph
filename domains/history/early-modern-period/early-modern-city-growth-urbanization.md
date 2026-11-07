@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Early modern Europe experienced significant urban growth as trade expanded and rural people migrated to cities seeking work and opportunity, with major cities growing from 50,000 to 500,000+ inhabitants and creating new social problems (disease, poverty, crime) and structures (wage labor, urban governance). Early modern urbanization fundamentally reshaped social life, family structures, and the nature of work as populations concentrated in commercial centers.
 
+## How It's Best Learned
+Compare two maps of London: the "Agas" map of about 1561 and John Rocque's map of 1746. Mark where new streets, docks and suburbs appeared. Then read one weekly London Bill of Mortality from 1665 and note the causes of death. Finish by building a push-and-pull table for one imagined migrant, such as a young woman leaving a village to enter domestic service.
+
+## Common Misconceptions
+- Cities grew because more people were born in them than died. (In many early modern cities, deaths often outnumbered births. Steady migration from the countryside kept them growing.)
+- Factories drove early modern city growth. (Factory industry came later. Cities in this period grew through trade, ports, royal courts, government and services such as domestic work.)
+- Most Europeans had moved to cities by 1800. (Most people still lived in the countryside. Growth was concentrated in capitals and major ports, while many smaller towns grew little.)
+
 ## Questions
 
 ```yaml

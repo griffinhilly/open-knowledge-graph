@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The force on a moving charged particle in a magnetic field is F = q(v × B), perpendicular to both velocity and field. This force does no work, changing only direction, not speed. The magnitude is F = qvB sin θ. This is the fundamental mechanism by which magnetic fields deflect moving charges.
 
+## How It's Best Learned
+Put numbers into a circular orbit. A proton at 1.0 × 10⁶ m/s in a 0.5 T field has r = mv/(qB) ≈ 2.1 cm and period 2πm/(qB) ≈ 1.3 × 10⁻⁷ s. Double the speed: the radius doubles but the period does not change. Then give the proton a velocity component along B as well, and sketch the helix that results.
+
+## Common Misconceptions
+- The magnetic force on a charge points along the field lines, as the electric force does. (It points perpendicular to both v and B.)
+- An electron is deflected the same way as a proton with the same velocity. (The force is proportional to q, so the electron's force points the opposite way.)
+- A faster particle in the same field goes around its circle in less time. (The radius grows in proportion to v, so the period 2πm/(qB) does not depend on speed at non-relativistic speeds.)
+- A charge with any velocity in a uniform field moves in a circle. (Only the velocity component perpendicular to B is turned. A component along B is unchanged, so the general path is a helix.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ The force on a moving charged particle in a magnetic field is F = q(v × B), per
 - question: "Doubling the strength of a magnetic field causes a charged particle moving in a circular orbit to speed up, because the particle experiences a stronger force."
   type: true-false
   answer: false
-  explanation: "The magnetic force never changes a particle's speed — it can only change direction. Even though a stronger field exerts a larger force and curves the path more tightly (smaller radius), the force remains perpendicular to velocity at every instant and does zero work. The particle moves faster around a tighter circle in the same amount of time — specifically, the orbital period T = 2πm/(qB) decreases with stronger field, but the speed v = qBr/m stays determined by initial conditions, not field strength."
+  explanation: "The magnetic force never changes a particle's speed — it can only change direction. Even though a stronger field exerts a larger force and curves the path more tightly (smaller radius), the force remains perpendicular to velocity at every instant and does zero work. The particle moves at the same speed around a tighter circle, so each orbit takes less time — specifically, the orbital period T = 2πm/(qB) decreases with stronger field, but the speed v = qBr/m stays determined by initial conditions, not field strength."
 
 - question: "Why does the magnetic force F = q(v × B) do no work on a moving charge, and what consequence does this have for how the charge moves?"
   type: short-answer

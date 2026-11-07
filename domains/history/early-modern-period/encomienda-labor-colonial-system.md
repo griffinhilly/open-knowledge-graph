@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The encomienda granted Spanish colonists the right to demand labor and tribute from indigenous populations, creating a feudal-like system of coerced labor justified by claims of Christian conversion. Encomienda exemplifies how early-modern colonialism institutionalized indigenous servitude and extraction.
 
+## How It's Best Learned
+Read three short texts side by side: the requerimiento, which conquistadors read aloud in Spanish to people who could not understand it; the New Laws of 1542; and a passage from Las Casas's *Short Account of the Destruction of the Indies* (1552). For each, ask who wrote it, for whom, and what it allowed or forbade. Then build a chain from conquest to grant, labor, population collapse, reform and settler revolt.
+
+## Common Misconceptions
+- In Spanish law, encomienda workers were slaves. (In law they remained free vassals of the Crown. The New Laws of 1542 also banned the enslavement of Indigenous people, though exceptions and abuses continued.)
+- Every Spanish settler received an encomienda. (Grants went to a minority, mostly conquistadors and favored early settlers. Many later Spaniards held none.)
+- The mita was a Spanish invention. (It adapted the Inca *mit'a*, a rotating labor obligation. Viceroy Francisco de Toledo reorganized it in the 1570s to supply workers for the Potosí silver mines.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ The encomienda granted Spanish colonists the right to demand labor and tribute f
 - question: "Spanish colonists justified the encomienda system partly on the grounds that it provided indigenous workers with Christian instruction and the opportunity for salvation."
   type: true-false
   answer: true
-  explanation: "The religious justification was integral to how the Spanish Crown conceptualized its colonial project as morally legitimate and papally authorized. The Pope's grant (via the Treaty of Tordesillas) was premised on Spain spreading Christianity to non-Christian peoples. This gave the encomienda a spiritual rationale that colonists genuinely invoked — whether sincerely believed or instrumentally deployed, the religious framing shaped colonial law, the Valladolid debates about indigenous rights, and the political legitimacy of the entire colonial enterprise."
+  explanation: "The religious justification was integral to how the Spanish Crown conceptualized its colonial project as morally legitimate and papally authorized. The Pope's grant (in the papal bulls of 1493) was premised on Spain spreading Christianity to non-Christian peoples. This gave the encomienda a spiritual rationale that colonists genuinely invoked — whether sincerely believed or instrumentally deployed, the religious framing shaped colonial law, the Valladolid debates about indigenous rights, and the political legitimacy of the entire colonial enterprise."
 
 - question: "The New Laws of 1542 successfully ended the encomienda system and freed indigenous laborers from coerced tribute and labor obligations."
   type: true-false
