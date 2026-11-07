@@ -26,6 +26,12 @@ Salons—informal gatherings in private homes where intellectuals, writers, and 
 ## How It's Best Learned
 Read accounts of specific salons (Madame de Staël's, Madame d'Épinay's, Madame du Deffand's) to understand their intellectual scope and social dynamics. Consider what intellectual work occurred in salons that could not occur in universities.
 
+## Common Misconceptions
+- The salonnière was a hostess who served refreshments while the men did the thinking. (Salonnières chose guests and topics, steered conversation and judged which arguments deserved attention, which gave them real intellectual influence.)
+- Salons were open to anyone who wanted to discuss ideas. (Entry depended on invitation, so a salon mixed ranks only within the circle its host chose to admit.)
+- Salons began with the Enlightenment. (Paris salons already flourished in the seventeenth century; the Enlightenment adapted an existing form to new purposes.)
+- Because salons left few written records, their influence was small. (Their work happened through conversation, which leaves less trace in sources than print, so historians have to reconstruct it from letters and memoirs.)
+
 ## Questions
 
 ```yaml

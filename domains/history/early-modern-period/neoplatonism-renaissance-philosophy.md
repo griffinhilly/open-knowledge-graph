@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Renaissance humanists drew on Neoplatonic philosophy through new translations of Plato and reinterpretations of medieval Neoplatonism to emphasize the unity of knowledge and spirituality, seeking to reconcile Christian theology with ancient philosophy and argue for human dignity and reason. Neoplatonic ideas influenced art, literature, and scientific thought throughout the period, providing an intellectual framework for reconciling faith and reason.
 
+## How It's Best Learned
+Draw Plotinus's scheme as a vertical ladder: the One at the top, then Intellect, Soul and matter. Overlay Ficino's ladder of love climbing from a beautiful person to divine Beauty. Then add Pico's human figure, who can move up or down. Finally, view Botticelli's *Birth of Venus* and test the Neoplatonic reading against the picture, treating it as one interpretation among several.
+
+## Common Misconceptions
+- Neoplatonism is the same thing as Plato's own philosophy. (It was developed by Plotinus some six centuries after Plato and added ideas such as emanation from the One; Renaissance readers often read Plato through it.)
+- Neoplatonists saw the material world as evil. (They treated matter as the lowest level of reality, still reflecting the One, so physical beauty could lead upward.)
+- "Platonic love" in Ficino meant a friendship without attraction. (For Ficino it named love that begins with attraction to a beautiful person and rises toward love of God; the modern everyday sense is narrower.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Martin Luther's 1517 thesis disputing papal indulgences sparked theological debate that fractured Western Christendom. Luther's challenge to papal authority and assertion that Scripture alone (sola scriptura) could determine doctrine launched the Protestant Reformation and fundamentally altered European religious and political structures.
 
+## How It's Best Learned
+Read a few theses in translation, such as Thesis 1 on lifelong repentance and Thesis 86, which asks why the pope does not build St. Peter's with his own money. Then build a timeline from 1517 through the Leipzig Debate in 1519 to the Diet of Worms in 1521. At each point, label Luther's position as reform within the Church or rejection of its authority.
+
+## Common Misconceptions
+- The 95 Theses were a declaration that Luther was leaving the Catholic Church. (They were a Latin proposal for academic debate about indulgences; the break with papal authority came later.)
+- Indulgences were sold as permission to commit sins. (Official teaching held that they reduced punishment for sins already forgiven, although crude preaching blurred that line for buyers.)
+- We know for certain that Luther nailed the theses to the church door in a dramatic public act. (The nailing story comes from later accounts, and some historians doubt it; church doors also served as ordinary notice boards for university debates.)
+
 ## Questions
 
 ```yaml

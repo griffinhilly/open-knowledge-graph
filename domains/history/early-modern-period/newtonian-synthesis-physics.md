@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Isaac Newton synthesized the mathematical achievements of Descartes and the observational methods of Galileo into a comprehensive system of natural philosophy grounded in his three laws of motion and law of universal gravitation. Newton's Principia Mathematica (1687) showed how all terrestrial and celestial phenomena—from falling apples to planetary orbits—could be derived from a single elegant mathematical framework. The success of Newtonian mechanics made mathematical physics the model for all future natural science and established deterministic mechanism as the fundamental paradigm. Newton's synthesis represented the culmination of the Scientific Revolution and the foundation for classical physics.
 
+## How It's Best Learned
+Work through Newton's cannon thought experiment: a cannon on a high mountain fires faster and faster until the ball falls around the Earth and never lands. That links Galileo's falling bodies to the Moon's orbit. Then build a three-column table for Descartes's vortices, Kepler's laws and Newton's gravity, recording what each explains, what it predicts and what it leaves unexplained.
+
+## Common Misconceptions
+- Newton showed that Kepler's laws are exactly true. (His theory explained why they hold and also showed they are approximations, because planets pull on each other as well as on the Sun.)
+- Natural philosophers everywhere accepted Newton's system as soon as it appeared. (Many on the Continent, especially followers of Descartes, objected to force acting at a distance, and wider acceptance came only in the following century.)
+- Newton saw the universe as a clock that ran with no need for God. (Newton held that God sustained the world and might correct irregularities in planetary motion; the fully self-running picture owes more to later thinkers.)
+
 ## Questions
 
 ```yaml

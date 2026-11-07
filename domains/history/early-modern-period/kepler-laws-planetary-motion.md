@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Johannes Kepler formulated three laws describing planetary orbits as ellipses and relating orbital speed to distance from the sun. Kepler's mathematical laws unified empirical observation with theoretical explanation and provided the foundation for Newton's gravitational mechanics.
 
+## How It's Best Learned
+Draw an ellipse with two pins and a loop of string, then mark the Sun at one pin, not the center. Next test the Third Law with years and astronomical units: Mars at 1.52 AU gives 1.52³ ≈ 3.51, and √3.51 ≈ 1.87 years, close to its observed 1.88. Jupiter at 5.2 AU gives about 11.9 years.
+
+## Common Misconceptions
+- Planetary orbits are long, stretched ovals. (Most planetary orbits are close to circles; Mars's departs from a circle only slightly, which is why the error took Kepler years to pin down.)
+- The Sun sits at the center of each ellipse. (It sits at one of the two foci, so a planet's distance from the Sun changes over its orbit.)
+- Planets move around their orbits at a steady speed. (By the Second Law they move faster near the Sun and slower far from it.)
+- Kepler made the observations that his laws were built on. (He worked mainly from Tycho Brahe's decades of naked-eye records.)
+
 ## Questions
 
 ```yaml

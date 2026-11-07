@@ -25,10 +25,16 @@ status: validated
 # Galileo and the Method of Observation and Experimentation
 
 ## Core Idea
-Galileo Galilei advanced the Scientific Revolution by insisting on direct empirical observation and mathematical analysis rather than reliance on classical authorities and syllogistic logic. His telescopic observations of Jupiter's moons, Saturn's rings, and lunar features provided concrete evidence that not all celestial objects orbited Earth and that the heavens were subject to change. Galileo's methodological innovation—combining observation with mathematical description and controlled experimentation—established a model of natural philosophy that became foundational to modern science. His conflict with the Catholic Church symbolized the tension between traditional authority and new scientific methods.
+Galileo Galilei advanced the Scientific Revolution by insisting on direct empirical observation and mathematical analysis rather than reliance on classical authorities and syllogistic logic. His telescopic observations of Jupiter's moons, the odd shape of Saturn, and lunar features provided concrete evidence that not all celestial objects orbited Earth and that the heavens were subject to change. Galileo's methodological innovation—combining observation with mathematical description and controlled experimentation—established a model of natural philosophy that became foundational to modern science. His conflict with the Catholic Church symbolized the tension between traditional authority and new scientific methods.
 
 ## How It's Best Learned
 Read Galileo's Dialogue Concerning the Two Chief World Systems to understand his rhetorical methods and evidence. Consider what made his observational evidence compelling despite existing theoretical commitments.
+
+## Common Misconceptions
+- Galileo invented the telescope. (Telescopes were first made in the Netherlands around 1608; Galileo built improved versions and was among the first to use one systematically on the sky.)
+- Galileo's telescope observations proved that the Earth moves around the Sun. (They refuted parts of Aristotelian and Ptolemaic cosmology, but the phases of Venus also fit Tycho Brahe's system, in which the Sun circles the Earth.)
+- Galileo's method was to watch nature and record what he saw. (He paired observation with mathematics, idealized cases such as motion without friction, and thought experiments.)
+- Galileo proved falling bodies fall together by dropping balls from the Leaning Tower of Pisa. (That story comes from a later biographer and may not have happened; his recorded work used inclined planes and reasoning.)
 
 ## Questions
 

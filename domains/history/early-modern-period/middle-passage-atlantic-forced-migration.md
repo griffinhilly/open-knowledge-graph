@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The Middle Passage—the horrific transatlantic voyage transporting enslaved Africans to the Americas—killed millions through disease, malnutrition, and violence while creating diaspora communities whose labor built colonial wealth. The Middle Passage exemplifies the brutal mechanics of early-modern racial slavery and Atlantic commerce.
 
+## How It's Best Learned
+Move between scales. Look up a single voyage in the Trans-Atlantic Slave Trade Database (slavevoyages.org) and compute its death rate: 400 embarked and 340 landed means 60 deaths, or 15 percent. Then read a survivor's account, such as Olaudah Equiano's narrative, beside the 1788 deck plan of the slave ship *Brookes*, and ask what each source shows that the other cannot.
+
+## Common Misconceptions
+- Most enslaved Africans were carried to what became the United States. (Only a small share, under 5 percent, landed in mainland North America; most went to Brazil and the Caribbean.)
+- European crews captured most of their captives in raids deep inside Africa. (Most captives were enslaved by African states and traders through war, kidnapping or judicial process and sold to Europeans at the coast.)
+- Captives on slave ships did not resist. (Historians have documented hundreds of shipboard uprisings, and captains organized ship routines around the threat of revolt.)
+- The Middle Passage erased African cultures entirely. (Captives carried memories, languages and practices that they adapted and recombined in the Americas.)
+
 ## Questions
 
 ```yaml

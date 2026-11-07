@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The mechanical philosophy conceptualized nature as a vast machine operating through material particles and efficient causation (force and collision) rather than the Aristotelian framework of matter, form, and final causes (purposes). This view, developed by Descartes, Boyle, and Newton, eliminated reference to purpose, meaning, or divine intention in physical explanation. The mechanical philosophy proved enormously fertile for science because it asked only "how" (mechanism) rather than "why" (purpose). This worldview represented a profound shift from medieval natural philosophy and made possible modern physics and chemistry.
 
+## How It's Best Learned
+Explain three events two ways: a stone falling, a clock striking the hour and a heart pumping blood. For each, write Aristotle's four causes in one column and a mechanical account in the other, using only matter, motion and contact. Then apply the same contact-only test to Newton's gravity and see why critics such as Leibniz called it suspect.
+
+## Common Misconceptions
+- The mechanical philosophers were atheists who removed God from nature. (Many, including Descartes and Boyle, were Christians who saw the world-machine as God's work; they explained how nature works through matter and motion without removing God from the world.)
+- All mechanical philosophers agreed about what matter is. (Descartes denied empty space and indivisible atoms, while Gassendi defended both atoms and the void.)
+- Newton's gravity fit the mechanical picture without difficulty. (Gravity acted at a distance without contact, which strict mechanists saw as a return to occult qualities.)
+
 ## Questions
 
 ```yaml

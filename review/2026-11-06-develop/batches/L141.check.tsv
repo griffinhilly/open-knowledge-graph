@@ -1,0 +1,79 @@
+domains/biology/microbiology/fungal-sexual-and-asexual-reproduction.md	how	3	0	ok
+domains/biology/microbiology/fungal-sexual-and-asexual-reproduction.md	mis	8	0	ok
+domains/biology/microbiology/fungal-sexual-and-asexual-reproduction.md	old:core	0	0	ok	note only: Core Idea says Histoplasma "requires sexual stages"; infection is by asexual microconidia. Not changed.
+domains/biology/microbiology/fungal-spore-conidia-ascospores.md	how	4	0	ok
+domains/biology/microbiology/fungal-spore-conidia-ascospores.md	mis	6	1	fixed	Bullet 1 said ascospores "differ genetically from each other"; sister spores from the post-meiotic mitosis are identical. Now "carry recombined genomes".
+domains/biology/microbiology/fungal-spore-conidia-ascospores.md	old:ex	0	0	ok	note only: Explainer and Q1/Q2 explanations say "each ascospore is genetically unique" (same overstatement as above). Not changed.
+domains/biology/microbiology/generalized-transduction-phage.md	how	4	0	ok
+domains/biology/microbiology/generalized-transduction-phage.md	mis	8	0	ok
+domains/biology/microbiology/gram-negative-outer-membrane.md	how	4	0	ok
+domains/biology/microbiology/gram-negative-outer-membrane.md	mis	8	0	ok
+domains/biology/microbiology/gram-staining-and-cell-wall-classification.md	q:4:explanation	1	0	ok
+domains/biology/microbiology/gram-staining-and-cell-wall-classification.md	old:mis	0	0	ok	note only (writer flag confirmed): Common Misconceptions is two prose sentences, not "- belief. (correction)" bullets. Not rewritten.
+domains/biology/microbiology/gram-staining-and-cell-wall-classification.md	old:ex	0	0	ok	note only: Explainer paragraph 4 opens with banned phrase "It is worth noting". Not changed (older text).
+domains/biology/microbiology/industrial-fermentation-and-production-microbiology.md	how	3	0	ok
+domains/biology/microbiology/industrial-fermentation-and-production-microbiology.md	mis	8	0	ok
+domains/biology/microbiology/industrial-fermentation-and-production-microbiology.md	old:ex	1	1	fixed	Explainer said yeast/E. coli were engineered to produce artemisinin; engineered yeast makes artemisinic acid, which is converted chemically. Now says artemisinic acid.
+domains/biology/microbiology/lysogenic-conversion-virulence-factors.md	how	3	0	ok
+domains/biology/microbiology/lysogenic-conversion-virulence-factors.md	mis	8	0	ok
+domains/biology/microbiology/microbial-biodiversity-16s-rrna.md	how	3	0	ok
+domains/biology/microbiology/microbial-biodiversity-16s-rrna.md	mis	8	0	ok
+domains/biology/microbiology/microbial-biotechnology-industrial-applications.md	how	3	0	ok
+domains/biology/microbiology/microbial-biotechnology-industrial-applications.md	mis	8	0	ok
+domains/biology/microbiology/microbial-biotechnology-industrial-applications.md	old:q:3:explanation	1	1	fixed	Said Deepwater Horizon "involved large-scale application of hydrocarbon-degrading bacteria"; no bioaugmentation was used, oil was degraded by native bacteria. Reworded to that.
+domains/biology/microbiology/microbial-ecology-biogeochemical-cycling.md	how	3	0	ok
+domains/biology/microbiology/microbial-ecology-biogeochemical-cycling.md	mis	8	0	ok
+domains/biology/microbiology/microbial-ecology-biogeochemical-cycling.md	old:q:1:explanation	1	1	fixed	Said synthetic fertilizer production "industrially mimics the Haber-Bosch process"; it is the Haber-Bosch process. Fixed.
+domains/biology/microbiology/microbial-growth-kinetics-and-population-dynamics.md	how	3	0	ok
+domains/biology/microbiology/microbial-growth-kinetics-and-population-dynamics.md	mis	8	0	ok
+domains/biology/microbiology/microbial-growth-kinetics-and-population-dynamics.md	old:q:3:question	1	1	fixed	T/F stem said cells have "largely" stopped dividing (keyed false), but the explanation rebuts "completely stopped dividing". "Largely" made the false key wrong. Restored "completely".
+domains/biology/microbiology/microbial-substrate-utilization-and-enzyme-induction.md	how	2	0	ok
+domains/biology/microbiology/microbial-substrate-utilization-and-enzyme-induction.md	mis	8	0	ok
+domains/biology/microbiology/microbial-substrate-utilization-and-enzyme-induction.md	old:ex	1	1	fixed	Explainer called induction "coarser but faster" than allosteric control; it is slower (Q2 says so too). Changed to "slower". Note: Q3 stem typo "most their" left alone.
+domains/biology/microbiology/microbiology-scope-and-history.md	how	4	0	ok
+domains/biology/microbiology/microbiology-scope-and-history.md	mis	8	0	ok
+domains/biology/microbiology/natural-competence-and-transformation.md	how	3	0	ok
+domains/biology/microbiology/natural-competence-and-transformation.md	mis	8	0	ok
+domains/biology/microbiology/photosynthesis-in-bacteria-and-cyanobacteria.md	how	4	0	ok
+domains/biology/microbiology/photosynthesis-in-bacteria-and-cyanobacteria.md	mis	8	1	fixed	Bullet 3 said bacteriochlorophyll wavelengths suit "light that reaches deeper water"; water absorbs infrared strongly. The real advantage is using light that passes through overlying algae and cyanobacteria. Fixed.
+domains/biology/microbiology/photosynthesis-in-bacteria-and-cyanobacteria.md	old:ex	2	2	fixed	(a) Same "penetrate deeper into water" error in Explainer paragraph 2, fixed the same way. (b) Prochlorococcus+Synechococcus are about 25% of ocean NPP (Flombaum 2013), not global NPP. Changed "global" to "ocean".
+domains/biology/microbiology/plasmids-and-horizontal-gene-transfer.md	how	3	0	ok
+domains/biology/microbiology/plasmids-and-horizontal-gene-transfer.md	mis	8	0	ok
+domains/biology/microbiology/plasmids-and-horizontal-gene-transfer.md	old:q:0	1	1	ok	note only, needs a rewrite: Q0 premise calls mecA "plasmid-borne" and keys conjugation of a plasmid as the MRSA route. mecA sits on the chromosomal SCCmec cassette, and hospital MRSA is mostly acquired by clonal transmission. A minimal edit cannot fix it; needs a new scenario (e.g., a plasmid-borne carbapenemase in Enterobacterales).
+domains/biology/microbiology/protist-classification-and-parasitism.md	how	3	0	ok
+domains/biology/microbiology/protist-classification-and-parasitism.md	mis	8	0	ok
+domains/biology/microbiology/protist-classification-and-parasitism.md	old:ex	1	1	fixed	Explainer said Giardia "toggles between two surface proteins"; it switches among a large family (about 200) of variant-specific surface proteins. Fixed.
+domains/biology/microbiology/protist-classification-and-parasitism.md	old:q:3	1	1	ok	note only: Q3 (true) and Explainer say Leishmania survives by blocking phagolysosome acidification. Amastigotes live and replicate in acidic phagolysosome-like vacuoles; promastigote LPG only delays maturation for a while. Needs a rewrite. Not changed.
+domains/biology/microbiology/reverse-transcription-mechanism.md	how	3	0	ok
+domains/biology/microbiology/reverse-transcription-mechanism.md	mis	8	0	ok
+domains/biology/microbiology/reverse-transcription-mechanism.md	old:q:4:answer	1	1	fixed	Said "~10,000 new virions produced per day" in untreated HIV infection; the standard estimate is ~10^10 per day (Perelson 1996). Fixed.
+domains/biology/microbiology/specialized-transduction-excision.md	how	3	0	ok
+domains/biology/microbiology/specialized-transduction-excision.md	mis	8	0	ok
+domains/biology/microbiology/specialized-transduction-viral-dna-transfer.md	how	3	0	ok
+domains/biology/microbiology/specialized-transduction-viral-dna-transfer.md	mis	8	0	ok
+domains/biology/microbiology/specialized-transduction-viral-dna-transfer.md	old:ex	0	0	ok	note only: Explainer paragraph 4 says stx prophages convert E. coli by "excising imprecisely and transducing neighboring genes"; stx genes sit inside the phage genome, so the conversion is lysogenic conversion, not specialized transduction. Not changed.
+domains/biology/microbiology/symbiosis-commensalism-parasitism-microbes.md	how	3	0	ok
+domains/biology/microbiology/symbiosis-commensalism-parasitism-microbes.md	mis	8	0	ok
+domains/biology/microbiology/temperate-phage-lysogeny.md	how	4	0	ok
+domains/biology/microbiology/temperate-phage-lysogeny.md	mis	8	0	ok
+domains/biology/microbiology/type-iii-secretion-virulence.md	how	2	0	ok
+domains/biology/microbiology/type-iii-secretion-virulence.md	mis	8	0	ok
+domains/biology/microbiology/viral-attachment-and-entry-mechanisms.md	how	2	0	ok
+domains/biology/microbiology/viral-attachment-and-entry-mechanisms.md	mis	8	0	ok
+domains/biology/microbiology/viral-attachment-and-entry-mechanisms.md	old:core	0	0	ok	note only: Core Idea lists HIV under receptor-mediated endocytosis, but the Explainer here and the pathogenesis page say HIV fuses at the plasma membrane. Not changed.
+domains/biology/microbiology/viral-attachment-glycoproteins.md	how	3	0	ok
+domains/biology/microbiology/viral-attachment-glycoproteins.md	mis	8	0	ok
+domains/biology/microbiology/viral-capsid-structure.md	how	4	0	ok
+domains/biology/microbiology/viral-capsid-structure.md	mis	8	0	ok
+domains/biology/microbiology/viral-capsid-structure.md	old:ex	2	2	fixed	Writer flags 1 and 2 confirmed. (1) Two "## Explainer" sections: merged into one by keeping the first and adding the second's correct points (phage/herpes scaffolding, protease inhibitors, closing sentence). Dropped its wrong "subunits called capsomeres" wording. (2) Adenovirus "T=25 from 1,500 copies" is wrong: pseudo-T=25 with 240 hexon trimers plus 12 penton-base pentamers. The merged Explainer now says that.
+domains/biology/microbiology/viral-capsid-structure.md	old:q:4:answer	1	1	fixed	Writer flag 2: "T=25 capsid from 1,500 copies of the same protein" changed to "pseudo-T=25 capsid mostly from one protein (240 hexon trimers, plus 12 penton-base pentamers at the vertices)".
+domains/biology/microbiology/viral-classification-and-genome-organization.md	how	3	0	ok
+domains/biology/microbiology/viral-classification-and-genome-organization.md	mis	8	0	ok
+domains/biology/microbiology/viral-classification-and-genome-organization.md	old:core	0	0	ok	note only: Core Idea gives smallest genome as 3.6 kb; Explainer gives satellites at ~1.7 kb (circoviruses are ~1.7-2 kb). Inconsistent. Not changed.
+domains/biology/microbiology/viral-classification-and-genome-types.md	how	3	0	ok
+domains/biology/microbiology/viral-classification-and-genome-types.md	mis	8	1	fixed	Bullet 1 said "each group contains both enveloped and non-enveloped viruses"; this fails for groups such as retroviruses (VI). Changed to "several groups".
+domains/biology/microbiology/viral-classification-and-genome-types.md	old:q:0:explanation	1	1	fixed	Said negative-sense RNA viruses are "unique" in needing a packaged polymerase; dsRNA viruses also need one (the new bullet 2 says so). Changed to "like dsRNA viruses".
+domains/biology/microbiology/viral-envelope-lipids-glycoproteins.md	how	3	0	ok
+domains/biology/microbiology/viral-envelope-lipids-glycoproteins.md	mis	8	0	ok
+domains/biology/microbiology/viral-infection-and-pathogenesis-mechanisms.md	how	3	0	ok
+domains/biology/microbiology/viral-infection-and-pathogenesis-mechanisms.md	mis	8	0	ok

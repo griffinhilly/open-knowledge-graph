@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Renaissance artistic innovation depended fundamentally on patronage systems in which wealthy merchants, princes, and the Church commissioned artworks, funding not only paintings and sculptures but also architectural and intellectual projects that enhanced patron prestige and demonstrated power. Understanding Renaissance achievement requires understanding how patronage relationships shaped what artists could create and how knowledge production was organized around wealth concentration.
 
+## How It's Best Learned
+Read a surviving altarpiece contract, such as Ghirlandaio's for the *Adoration of the Magi* at Florence's foundling hospital. List what the patron fixed (subject, deadline, pigments, price) and what was left to the painter. Then study images of a family chapel and find the patron's coat of arms and portraits, asking what each detail told a fifteenth-century churchgoer about the family.
+
+## Common Misconceptions
+- A famous master painted every part of his works himself. (Most painting came out of workshops with assistants, which is why contracts sometimes required the master's own hand for key figures.)
+- The artist's fame set the price of a painting. (Contracts often priced costly materials such as gold leaf and ultramarine blue in detail, and these could be a large share of the cost.)
+- Patronage meant the Church and a few rich families. (Guilds, confraternities and city governments also commissioned major works, such as the guild statues on the outside of Florence's Orsanmichele.)
+
 ## Questions
 
 ```yaml
@@ -60,12 +68,12 @@ Renaissance artistic innovation depended fundamentally on patronage systems in w
 - question: "How did commissioning art serve as a political tool for wealthy merchant families in Renaissance city-states? What were they trying to achieve, and why was art an effective means of achieving it?"
   type: short-answer
   answer: "Wealthy families needed to justify their political authority in city-states where legitimacy came from civic reputation rather than hereditary title. Commissioning art served this by demonstrating piety (chapels and altarpieces signaled religious devotion), civic generosity (public buildings showed investment in the community), and cultural refinement (humanist and classical subjects signaled intellectual prestige). Because art was public and permanent, it created a lasting visual record of the family's virtue that outlived any specific political moment — the city's beauty became associated with the family's generosity, making their presence seem essential to the city's greatness."
-  explanation: "This transforms how we read Renaissance art: a Medici-commissioned painting is not simply a beautiful object — it is a political document. The saints depicted, the chapel location, the scale and cost of the work all communicated specific messages to specific audiences. Piety, taste, generosity, and permanence were the currencies being spent. The more magnificent the commission, the more those qualities attached to the patron's name. Art was the most durable and publicly visible form of self-presentation available in a pre-print, pre-mass-media world."
+  explanation: "This transforms how we read Renaissance art: a Medici-commissioned painting is not simply a beautiful object — it is a political document. The saints depicted, the chapel location, the scale and cost of the work all communicated specific messages to specific audiences. Piety, taste, generosity, and permanence were the currencies being spent. The more magnificent the commission, the more those qualities attached to the patron's name. Art was the most durable and publicly visible form of self-presentation available in a pre-mass-media world."
 ```
 
 ## Explainer
 
-When you look at a painting by Botticelli or a chapel by Michelangelo, you are looking at a commissioned product. No Renaissance masterwork appeared because an artist felt like making it. Every major work was produced in response to a contract — specifying subject, size, materials, and sometimes even the number of figures — paid for by a patron who had specific reasons for wanting it made. Understanding **patronage** means understanding that Renaissance art was fundamentally a social transaction, not a spontaneous outpouring of creative genius.
+When you look at a painting by Botticelli or a chapel by Michelangelo, you are looking at a commissioned product. Few Renaissance masterworks appeared simply because an artist felt like making them. Most major works were produced in response to a contract — specifying subject, size, materials, and sometimes even the number of figures — paid for by a patron who had specific reasons for wanting it made. Understanding **patronage** means understanding that Renaissance art was fundamentally a social transaction, not a spontaneous outpouring of creative genius.
 
 The Italian city-states you studied gave rise to a new class of wealthy merchants whose fortunes in banking and trade exceeded those of traditional nobility. Families like the Medici in Florence were not merely rich; they were politically powerful in a system where civic leadership required broad popular support rather than hereditary title alone. Commissioning art was one of the primary mechanisms by which such families **converted wealth into legitimacy**. A chapel endowed with a magnificent altarpiece announced the family's piety, taste, and permanence. A civic building funded by a merchant family made the city's beauty inseparable from that family's generosity. Art was political infrastructure.
 

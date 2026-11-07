@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The philosophes—intellectuals including Voltaire, Diderot, and Rousseau—systematically challenged religious orthodoxy, political absolutism, and traditional knowledge through reason and empirical evidence. The philosophes' critique of established authority created intellectual conditions for revolution and shaped 18th-century political thought.
 
+## How It's Best Learned
+Read the Lisbon earthquake chapters of *Candide* and state the "best of all possible worlds" claim that Voltaire is mocking. Then look at an *Encyclopédie* plate showing a trade such as pin-making, and note the entries that sit beside a religious article in alphabetical order. Finish by comparing what Voltaire, Diderot and Rousseau each wanted changed, and where they disagreed.
+
+## Common Misconceptions
+- The philosophes were atheists. (Several, including Voltaire, were deists who believed in a creator, though a few, such as Diderot and d'Holbach, moved toward atheism.)
+- The philosophes called for revolution and an end to monarchy. (Many hoped reform would come through enlightened rulers, and Voltaire and Diderot both corresponded with monarchs.)
+- The philosophes formed a united school with one program. (They were a loose network who quarreled often; Rousseau broke bitterly with Voltaire and Diderot.)
+- A philosophe was a university professor of philosophy. (Most were men of letters who wrote plays, satire, essays and reference works for a broad reading public.)
+
 ## Questions
 
 ```yaml

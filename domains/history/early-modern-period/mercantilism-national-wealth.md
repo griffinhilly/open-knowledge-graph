@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Mercantilism was the dominant economic doctrine of the early modern period, holding that national wealth consisted primarily of gold and precious metals, and that prosperity required favorable trade balances, monopoly control of colonial markets, and restrictions on imports. Mercantilist theory justified colonial expansion as necessary to secure raw materials, captive markets, and trade advantages against other nations viewed as economic rivals. The economic system promoted by mercantilism led to commercial warfare, competition for colonies, and integration of colonialism into state power. Mercantilist policies shaped international relations and colonialism until displaced by free-trade theories in the nineteenth century.
 
+## How It's Best Learned
+Keep a simple national ledger: England sells £100,000 of cloth abroad and buys £80,000 of wine and silk, so £20,000 in silver flows in. Then run Hume's objection on the same ledger: more silver raises English prices, cloth sells less abroad, imports look cheaper and the surplus shrinks. Finally, trace one colonial loop under the Navigation Acts, with tobacco shipped to England and cloth shipped back.
+
+## Common Misconceptions
+- Mercantilists wanted to hoard gold and avoid trade. (They wanted active trade in which exports exceeded imports, and many writers stressed manufacturing and employment as well as coin.)
+- Mercantilism was a single theory whose writers called themselves mercantilists. (The label came mainly from later critics such as Smith; the writers grouped under it shared broad aims but differed on many points.)
+- The rise of free-trade ideas ended colonial exploitation. (Free trade changed the justification for empire but did not end colonial extraction.)
+
 ## Questions
 
 ```yaml

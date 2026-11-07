@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 John Locke rejected innate ideas, arguing that all knowledge derives from sensory experience—the mind begins as a 'blank slate' (tabula rasa) that sensation and reflection inscribe. Locke's empiricism grounded knowledge in observable experience rather than innate principles, providing philosophical foundations for both scientific empiricism and liberal political thought.
 
+## How It's Best Learned
+Take a complex idea such as "gold" and break it into its parts: yellow, heavy, hard, able to be melted. Label each part as coming from sensation or from reflection. Repeat with "unicorn" and then "infinity," which needs the operation of adding without end. Finally, try to name an idea that cannot be traced this way and test it against Locke's account.
+
+## Common Misconceptions
+- For Locke, every idea comes through the five senses. (He named two sources: sensation of the outside world and reflection, the mind's notice of its own operations such as doubting and willing.)
+- A blank slate means the mind has no abilities at birth. (Locke gave the mind powers to combine, compare and abstract; what it lacks at birth is content.)
+- Grounding ideas in experience means Locke thought nothing can be known with certainty. (He held that some knowledge, such as mathematics, is certain because it rests on intuition and demonstration, even though its ideas come from experience.)
+
 ## Questions
 
 ```yaml
@@ -40,11 +48,11 @@ John Locke rejected innate ideas, arguing that all knowledge derives from sensor
   type: multiple-choice
   options:
     - "Mathematical truths can be derived purely from logic, proving sensation is unreliable as a foundation for knowledge"
-    - "Infants and young children lack many concepts that adults possess, suggesting ideas develop through experience"
+    - "Anatomical studies showed that the newborn brain has no structures able to store ideas"
     - "The diversity of beliefs across different cultures and peoples shows no universal ideas are shared by all humans from birth"
     - "Dreams contain ideas never directly experienced, proving the mind generates content independently of sensation"
   answer: 2
-  explanation: "Locke's core argument against innateness is cross-cultural diversity. If ideas were truly innate — wired into the human mind at birth — all humans everywhere would share them. But moral principles, religious concepts, and even logical axioms are not universally held across all cultures and historical periods. This diversity is direct evidence that the mind arrives empty and ideas are acquired through experience. The counter-claim that people simply fail to 'recognize' their innate ideas struck Locke as an unfalsifiable rescue of an unjustified theory."
+  explanation: "A central argument of Locke's against innateness is cross-cultural diversity. If ideas were truly innate — wired into the human mind at birth — all humans everywhere would share them. But moral principles, religious concepts, and even logical axioms are not universally held across all cultures and historical periods. This diversity is direct evidence that the mind arrives empty and ideas are acquired through experience. The counter-claim that people simply fail to 'recognize' their innate ideas struck Locke as an unfalsifiable rescue of an unjustified theory."
 
 - question: "Locke argued that complex ideas like 'infinity' or 'God' are innate because they can seldom be constructed from simple sensory experiences."
   type: true-false

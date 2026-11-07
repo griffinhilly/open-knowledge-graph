@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Renaissance artists like Brunelleschi and Masaccio applied mathematical principles—especially geometric perspective—to create realistic representations of three-dimensional space on flat surfaces. This innovation represents the convergence of artistic practice with mathematical reasoning and became foundational to Western art.
 
+## How It's Best Learned
+Construct a one-point drawing of a tiled floor: draw a horizon line, fix a vanishing point on it, and run lines from the front edge of the floor to that point. Then take a reproduction of Masaccio's *Trinity*, extend the lines of the vault with a ruler, and find where they meet. Compare the result with a medieval panel that scales figures by importance.
+
+## Common Misconceptions
+- Medieval painters did not know that distant things look smaller. (They used symbolic scale on purpose, because the image was meant to show importance rather than optical space.)
+- In one-point perspective every line runs to the vanishing point. (Only lines receding straight into depth converge there; lines parallel to the picture surface stay parallel.)
+- Linear perspective copies exactly what our eyes see. (It models the view of a single fixed eye, whereas people see with two eyes that move.)
+- Brunelleschi wrote down the rules of perspective. (His demonstrations are known from later accounts; the first written theory came from Leon Battista Alberti's treatise on painting in the 1430s.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 John Locke's *Two Treatises of Government* (1689) countered Hobbes by arguing that natural rights to life, liberty, and property precede government, and that legitimate rulers must protect these rights or be overthrown. Locke's framework justified limited government and individual liberty, directly influencing the American and French Revolutions and becoming foundational to liberal democracy.
 
+## How It's Best Learned
+Read Hobbes's "solitary, poor, nasty, brutish, and short" passage beside Locke's chapter on the state of nature, and fill a table: condition before government, reason for forming one, limit on rulers, remedy for abuse. Then follow the labor argument with a plain case, such as gathering fruit from unowned trees. Ask what the "enough and as good" proviso implies once all land is taken.
+
+## Common Misconceptions
+- Locke argued for democracy with a vote for every adult. (He grounded government in consent and gave a central place to the legislature, but he did not call for universal suffrage.)
+- For Locke, people may overthrow any government they dislike. (Resistance is justified when rulers systematically violate the rights they were trusted to protect, not over ordinary policy disputes.)
+- When Locke speaks of "property," he means only land and goods. (He often used the word broadly to cover people's lives, liberties and estates together.)
+- Locke and Hobbes disagreed because only Locke used a social contract. (Both used the social contract; they disagreed about the state of nature and so about how much power the sovereign should hold.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ John Locke's *Two Treatises of Government* (1689) countered Hobbes by arguing th
     - "When a rival sovereign proves stronger in military conflict"
     - "When the government is no longer popular, regardless of whether it protects rights"
   answer: 1
-  explanation: "For Locke, the entire purpose of government is to protect pre-existing natural rights. The social contract grants rulers authority specifically for this purpose. If rulers instead violate those rights — by seizing property, imprisoning citizens without cause, or ruling arbitrarily — they have broken the contract and forfeited their authority. This is not merely permitted; it is the justified response to governmental tyranny. Locke was writing to justify the Glorious Revolution of 1688, where Parliament removed James II for exactly these reasons."
+  explanation: "For Locke, the entire purpose of government is to protect pre-existing natural rights. The social contract grants rulers authority specifically for this purpose. If rulers instead violate those rights — by seizing property, imprisoning citizens without cause, or ruling arbitrarily — they have broken the contract and forfeited their authority. This is not merely permitted; it is the justified response to governmental tyranny. Locke published the Two Treatises in 1689 as a defense of the Glorious Revolution of 1688, where Parliament removed James II for exactly these reasons."
 
 - question: "According to Locke, governments create and grant rights to their citizens."
   type: true-false
@@ -69,7 +78,7 @@ John Locke's *Two Treatises of Government* (1689) countered Hobbes by arguing th
 
 From your study of social contract theory, you know that the central move is imagining a "state of nature" before government and asking what would motivate rational people to form political societies. Hobbes had made this move and arrived at a pessimistic conclusion: natural life was "solitary, poor, nasty, brutish, and short," so people rationally surrender their freedom to a sovereign who guarantees order. Locke used the same conceptual framework and arrived at a radically different destination — and that difference explains why Locke, not Hobbes, became foundational to liberal democracy.
 
-Locke's **state of nature** was not a war of all against all. It was governed by natural law — a moral order discoverable by reason, in which all people have equal standing and natural rights to **life, liberty, and property**. People already have rights before government exists. Government doesn't create rights; it protects them. This is the crucial reversal from Hobbes. For Hobbes, rights are what the sovereign grants; for Locke, rights are what the sovereign must not violate. The political implications are enormous. If government fails to protect natural rights — or worse, systematically violates them — citizens are not merely permitted to resist. They are justified in doing so. Locke was writing in the immediate aftermath of the Glorious Revolution of 1688, when Parliament had removed James II and invited William and Mary to take the throne. The *Two Treatises* provided the philosophical rationale for that act.
+Locke's **state of nature** was not a war of all against all. It was governed by natural law — a moral order discoverable by reason, in which all people have equal standing and natural rights to **life, liberty, and property**. People already have rights before government exists. Government doesn't create rights; it protects them. This is the crucial reversal from Hobbes. For Hobbes, rights are what the sovereign grants; for Locke, rights are what the sovereign must not violate. The political implications are enormous. If government fails to protect natural rights — or worse, systematically violates them — citizens are not merely permitted to resist. They are justified in doing so. Locke published the *Two Treatises* in 1689, just after the Glorious Revolution of 1688, when Parliament had removed James II and invited William and Mary to take the throne. He had drafted most of the work earlier, in the early 1680s, but presented it as the philosophical rationale for that act.
 
 Locke's **theory of property** deserves special attention because it became enormously influential and controversial. He argued that labor creates property: when a person mixes their labor with unowned natural resources, they acquire legitimate ownership. This "labor theory of property" justified accumulation and commerce but also had limits — Locke insisted one could only acquire as much as one could use without waste, and as much as left "enough and as good" for others. Later thinkers (including critics of capitalism) returned repeatedly to these provisos. The inclusion of property alongside life and liberty as a natural right shaped Anglo-American legal and political culture in ways that still echo in constitutional debates.
 

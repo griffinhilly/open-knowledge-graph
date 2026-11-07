@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Isaac Newton synthesized Galilean mechanics and Keplerian astronomy into a unified mathematical system with three laws of motion and a law of universal gravitation. Newtonian physics explained both terrestrial and celestial phenomena through mathematical laws, becoming the model for scientific explanation and establishing the authority of mathematics in natural philosophy.
 
+## How It's Best Learned
+Redo Newton's Moon test with modern figures. The Moon is about 60 Earth radii away, so the inverse-square law predicts gravity there of 9.8 ÷ 3,600 ≈ 0.0027 m/s². Now compute the Moon's actual inward acceleration: 4π² × 3.84 × 10⁸ m ÷ (2.36 × 10⁶ s)² ≈ 0.0027 m/s². The two numbers agree, so one force explains the apple and the Moon.
+
+## Common Misconceptions
+- Newton discovered that things fall. (Falling was obvious long before him; his new claim was that one inverse-square force acts on every mass, from apples to planets.)
+- Newton explained what gravity is and how it acts across empty space. (He described how gravity behaves mathematically but declined to state its cause, writing that he framed no hypotheses about it.)
+- A moving object needs a force to keep it moving. (By the first law, a body keeps moving in a straight line at constant speed unless a net force acts; forces change motion rather than sustain it.)
+
 ## Questions
 
 ```yaml

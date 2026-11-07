@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Ferdinand Magellan's expedition (1519–1522), completed by Juan del Cano, circumnavigated the globe for the first time, proving Earth's scale and demonstrating that transoceanic sailing routes connected distant continents. The voyage transformed geographic understanding and enabled sustained European global commerce.
 
+## How It's Best Learned
+Trace the route on a globe with dates: Spain in 1519, the strait at the tip of South America in late 1520, the long Pacific crossing, Magellan's death in the Philippines in 1521, the Spice Islands, Africa's southern cape and Spain in 1522. Beside it, track the fleet shrinking from five ships to one. Then compare the Pacific's real width with the small ocean Columbus expected.
+
+## Common Misconceptions
+- Magellan sailed all the way around the world. (He was killed in the Philippines in 1521; Elcano brought the last ship home in 1522.)
+- The voyage proved that the Earth is round. (Educated Europeans already accepted a round Earth; the voyage showed how large it is.)
+- The voyage gave Spain a profitable western route to the spice trade. (The route was too long and costly, and the Portuguese route around Africa stayed more practical.)
+- Magellan was a Spaniard. (He was born in Portugal and sailed in the service of the Spanish crown.)
+
 ## Questions
 
 ```yaml

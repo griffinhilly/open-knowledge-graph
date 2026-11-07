@@ -20,10 +20,15 @@ status: validated
 # Humanist Education and the Studia Humanitatis
 
 ## Core Idea
-The humanist educational program (studia humanitatis) organized learning around grammar, rhetoric, dialectic, poetry, and history, in contrast to medieval scholasticism's focus on theology and logic. This curriculum aimed at developing cultivated moral agents capable of effective speech and action in civic life. Humanist education spread from Italian city-states throughout Europe, becoming the model for elite education. The emphasis on classical languages and rhetoric gave humanist-educated elites distinctive cultural authority in early modern states.
+The humanist educational program (studia humanitatis) organized learning around grammar, rhetoric, poetry, history, and moral philosophy, in contrast to medieval scholasticism's focus on theology and logic. This curriculum aimed at developing cultivated moral agents capable of effective speech and action in civic life. Humanist education spread from Italian city-states throughout Europe, becoming the model for elite education. The emphasis on classical languages and rhetoric gave humanist-educated elites distinctive cultural authority in early modern states.
 
 ## How It's Best Learned
 Examine actual humanist educational curricula and compare them with medieval scholastic curricula to understand the practical differences. Read humanist pedagogical treatises like Vergerio's De ingenuis moribus.
+
+## Common Misconceptions
+- Humanism meant turning away from God toward a secular, human-centered worldview. (The word comes from the studia humanitatis, a set of literary subjects, and many leading humanists such as Erasmus and More were devout Christians.)
+- Humanist schools opened classical learning to ordinary people. (The program trained mostly boys from elite and well-off families for public careers, and most of the population never received it.)
+- Humanists studied ancient texts out of antiquarian curiosity. (They read Cicero and the historians as practical models for speaking, writing and acting well in civic life.)
 
 ## Questions
 

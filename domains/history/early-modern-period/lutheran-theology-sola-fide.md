@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Martin Luther's doctrine of sola fide (salvation by faith alone) fundamentally departed from Catholic theology by insisting that believers were justified before God through faith in Christ's redemptive sacrifice rather than through sacraments or works. This undermined the medieval penitential system and the priest's mediating role in salvation. Luther emphasized grace as divine gift rather than something earned through human effort, reshaping Christian anthropology. The doctrine became foundational to Protestant identity and separated Protestant from Catholic Christendom.
 
+## How It's Best Learned
+Draw the medieval penitential path as a flow chart: sin, confession, absolution, penance, purgatory, indulgence. Then mark each step that sola fide removes as a condition of being justified. Next read Romans 1:17 and write out two meanings of "the righteousness of God": a standard God demands, and a gift God gives. Ask which reading Luther's chart follows.
+
+## Common Misconceptions
+- Faith alone means good works do not matter. (Luther taught that good works follow from faith as its fruit, though they do not earn justification.)
+- Medieval Catholics believed people could earn salvation by their own effort without God's grace. (Catholic theology held grace to be necessary; the dispute concerned how grace is received and what part human merit plays.)
+- Luther did away with all sacraments and priests. (He rejected most of the seven sacraments but kept baptism and the Lord's Supper, and Lutheran churches kept ordained pastors.)
+
 ## Questions
 
 ```yaml

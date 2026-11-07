@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Galileo's use of the telescope revealed Jupiter's moons, sunspots, and lunar topography—celestial phenomena that contradicted medieval cosmology and supported heliocentrism. Galileo's observations established empirical observation as a method for testing cosmological theories and challenged the authority of classical texts.
 
+## How It's Best Learned
+Work from Galileo's own nightly sketches of Jupiter in *Sidereus Nuncius*: plot the small "stars" beside the planet night by night and see that they shift from side to side, which points to bodies circling Jupiter. If possible, look at Jupiter through steady binoculars. Then sort each discovery by which old claim it challenged: heavenly perfection or Earth as the single center.
+
+## Common Misconceptions
+- Galileo invented the telescope. (The instrument appeared in the Netherlands around 1608; Galileo built stronger versions and turned them on the sky.)
+- Jupiter's moons proved that the Earth goes around the Sun. (They showed that not everything orbits the Earth, but they did not by themselves show that the Earth moves.)
+- Once people looked through the telescope, everyone accepted what Galileo saw. (Some refused to look, and others questioned whether the lens showed real objects or optical tricks.)
+- Lunar mountains and sunspots were evidence against geocentrism. (They attacked the idea of perfect, unchanging heavens; whether the Earth sits at the center was a separate question.)
+
 ## Questions
 
 ```yaml

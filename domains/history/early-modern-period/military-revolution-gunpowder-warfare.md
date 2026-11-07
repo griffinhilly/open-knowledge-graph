@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The transition from medieval to early modern warfare centered on adoption of gunpowder weapons, which made medieval fortifications obsolete and required new military technologies, trained professionals, and larger standing armies funded by centralized states. The military revolution reinforced early modern state formation and imperial expansion by creating military advantages for well-resourced kingdoms and requiring massive financial resources that only centralized states could mobilize.
 
+## How It's Best Learned
+Compare two plans from above: a medieval castle with tall walls and round towers, and a star-shaped fortress such as Palmanova in Italy. Ask why the bastions are low and angled, and how each angle lets defenders cover the next wall with fire. Then follow the cost chain on paper: bastions, then garrisons, then soldiers' pay, then taxes and credit, then the officials who collect them.
+
+## Common Misconceptions
+- Artillery made fortifications useless. (It made high medieval walls vulnerable, but new low, angled bastion fortresses could hold out against cannon for long periods.)
+- Gunpowder was a European advantage that other powers lacked. (Gunpowder was first developed in China, and states such as the Ottoman Empire and Mughal India fielded strong artillery.)
+- Firearms replaced pikes and cavalry almost at once. (Pikemen fought alongside musketeers for well over a century, and cavalry stayed important on the battlefield.)
+- Historians agree that a single military revolution took place. (The idea is debated; some historians see a longer and more gradual series of changes.)
+
 ## Questions
 
 ```yaml

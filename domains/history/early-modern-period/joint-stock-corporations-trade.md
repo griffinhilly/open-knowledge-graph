@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The joint-stock company—a corporation formed by investors pooling capital to charter merchants and monopolize trade in specific regions—represented a revolutionary organizational innovation that enabled large-scale, long-distance commerce and colonization. Companies like the Dutch East India Company (VOC), the English East India Company, and the Hudson's Bay Company received monopoly grants from states, combining governmental authority with private profit motive. These corporations accumulated vast wealth, commanded military forces, and governed territories, blurring the line between commercial and state power. The joint-stock corporation represented an early form of the modern corporation and exemplified how early modern commerce was entangled with state power and colonialism.
 
+## How It's Best Learned
+Start with a numbers case: a voyage costs 10,000 guilders and the ship sinks. One merchant who paid it all loses 10,000; each of 100 shareholders who paid 100 loses only 100. Then sort a list of East India Company activities (buying pepper, building forts, signing treaties, collecting taxes) into "merchant" and "state" columns, and notice how many land in both.
+
+## Common Misconceptions
+- These companies won their monopolies by beating competitors in the market. (Monopolies were legal privileges granted by state charters, which barred other merchants of the same nation from the trade.)
+- Early joint-stock companies worked like modern corporations that anyone could set up. (Each needed a special charter from the state; incorporation by simple registration and general limited liability came much later, in the nineteenth century.)
+- Trading companies only traded and left governing to their home states. (The VOC and the English East India Company kept armed forces, made treaties and governed territory.)
+
 ## Questions
 
 ```yaml
