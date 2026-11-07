@@ -23,10 +23,16 @@ status: validated
 # CYK Algorithm and Membership Testing
 
 ## Core Idea
-The Cocke-Younger-Kasami algorithm tests whether a string belongs to a CFL in O(n³) time, assuming grammar in CNF. It builds a table: entry [i,j] lists non-terminals deriving substring i..j. CYK is polynomial—optimal for arbitrary CFGs without compilation overhead—making it crucial for parsing without grammar restrictions.
+The Cocke-Younger-Kasami algorithm tests whether a string belongs to a CFL in O(n³) time, assuming grammar in CNF. It builds a table: entry [i,j] lists non-terminals deriving substring i..j. CYK is polynomial and works for arbitrary CFGs without compilation overhead, making it crucial for parsing without grammar restrictions.
 
 ## How It's Best Learned
 Trace CYK on a small example (e.g., balanced parentheses grammar). Fill the table bottom-up, checking which rules produce needed sub-derives.
+
+## Common Misconceptions
+- Each cell T[i,j] holds the one nonterminal that derives the substring. (A cell holds a set. Several nonterminals can derive the same substring, and each one may be needed when longer substrings are combined.)
+- CYK fails on ambiguous grammars. (It handles them without change. A string with several parse trees still puts S in T[1,n], and a counting version of the table can report how many trees there are.)
+- The O(n³) bound means the grammar's size does not affect the running time. (The work also grows with the number of rules in the CNF grammar, and converting a grammar to CNF can make it larger.)
+- The empty string is tested like any other input. (The table has no cell for a length-zero substring. Whether ε is in the language is checked separately, through a rule S → ε.)
 
 ## Questions
 
@@ -64,7 +70,7 @@ Trace CYK on a small example (e.g., balanced parentheses grammar). Fill the tabl
 - question: "Where does CYK's O(n³) time complexity come from? Describe the three nested loops and what each iterates over."
   type: short-answer
   answer: "The three loops are: (1) substring length l, iterating from 1 to n — you must fill cells for every possible substring length before using them; (2) starting position i, iterating from 1 to n−l+1 — you must fill every substring of each length; (3) split point k, iterating from i to i+l−2 — for each cell T[i,j], you try every way to split the substring into two non-empty parts and check all applicable grammar rules. Each loop runs O(n) times, giving O(n³) total cell computations (multiplied by the constant grammar size)."
-  explanation: "This cubic complexity is unavoidable for general CFGs without additional structure. It makes CYK unsuitable for production parsers handling large inputs, but it remains important as the theoretically optimal algorithm for arbitrary CFGs and as the foundation for probabilistic parsing (where you replace set membership with probability maximization in the same table structure)."
+  explanation: "This cubic complexity is the standard bound for general CFGs without additional structure; Valiant's algorithm is asymptotically faster by using fast matrix multiplication, but it is impractical. The cubic cost makes CYK unsuitable for production parsers handling large inputs, but it remains important as a general algorithm for arbitrary CFGs and as the foundation for probabilistic parsing (where you replace set membership with probability maximization in the same table structure)."
 ```
 
 ## Explainer

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A problem is PSPACE-complete if it is in PSPACE and every PSPACE problem polynomial-time reduces to it. The canonical example is TQBF: given a fully quantified Boolean formula with alternating ∃∀ quantifiers, determine if it evaluates to true. Other PSPACE-complete problems include game-position evaluation (can the current player force a win?) and certain pattern-matching with counting. PSPACE-completeness indicates inherent intractability that polynomial space cannot overcome.
 
+## How It's Best Learned
+Evaluate two small formulas by recursion: ∀x ∃y ((x ∨ y) ∧ (¬x ∨ ¬y)) is true, since y = ¬x works for each x. Swap the quantifiers, ∃y ∀x, and it becomes false. Note that the recursion stack holds one bit per variable, which is why polynomial space suffices. Then play generalized geography on a five-node graph and write "player 1 wins" as an ∃∀∃ sentence.
+
+## Common Misconceptions
+- A PSPACE-complete problem is proven to have no polynomial-time algorithm. (That follows only if P ≠ PSPACE, which is unproven. If P = PSPACE, every PSPACE-complete problem would have a polynomial-time algorithm.)
+- To show a new problem is PSPACE-complete, reduce it to TQBF. (Reducing to TQBF only places the problem in PSPACE. Hardness needs the other direction: reduce TQBF, or another PSPACE-complete problem, to the new one.)
+- The order of quantifiers in a TQBF instance does not change its truth. (Order matters: ∀x ∃y (x ≠ y) is true over Booleans, but ∃y ∀x (x ≠ y) is false.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +40,7 @@ A problem is PSPACE-complete if it is in PSPACE and every PSPACE problem polynom
     - "TQBF can only be solved by exhaustive search, while SAT has efficient heuristics like DPLL"
     - "TQBF is in a higher complexity class than PSPACE, placing it beyond the reach of polynomial-space algorithms"
   answer: 1
-  explanation: "SAT is an existential question: find one assignment that works. A lucky guess can be verified in polynomial time (NP). TQBF adds universal quantifiers: for every assignment to some variables, there must exist an assignment to others that satisfies the formula. You cannot just 'find a witness' — you must reason about all possible adversarial choices, which cannot be verified by a single assignment. This ∃∀ alternation is what places TQBF in PSPACE-complete rather than NP-complete. TQBF is still solvable in polynomial space (Savitch's theorem), not beyond PSPACE."
+  explanation: "SAT is an existential question: find one assignment that works. A lucky guess can be verified in polynomial time (NP). TQBF adds universal quantifiers: for every assignment to some variables, there must exist an assignment to others that satisfies the formula. You cannot just 'find a witness' — you must reason about all possible adversarial choices, which cannot be verified by a single assignment. This ∃∀ alternation is what places TQBF in PSPACE-complete rather than NP-complete. TQBF is still solvable in polynomial space (by recursive evaluation), not beyond PSPACE."
 
 - question: "A researcher claims that determining 'Can Player A force a win from this board position in generalized chess on an n×n board?' is naturally PSPACE-complete. Which feature of the problem makes this the case?"
   type: multiple-choice
@@ -64,7 +72,7 @@ A problem is PSPACE-complete if it is in PSPACE and every PSPACE problem polynom
 
 You already understand NP-completeness — the idea that certain problems are the hardest in NP because every NP problem reduces to them in polynomial time. PSPACE-completeness applies the same logic one level up in the complexity hierarchy. A problem is **PSPACE-complete** if it lives in PSPACE (solvable with polynomial space) and is at least as hard as every other PSPACE problem, meaning any PSPACE problem can be polynomial-time reduced to it. Since NP ⊆ PSPACE, PSPACE-complete problems are at least as hard as NP-complete problems and are widely believed to be strictly harder.
 
-The canonical PSPACE-complete problem is **TQBF** (True Quantified Boolean Formula). While SAT asks "does there exist an assignment making this formula true?", TQBF asks something more demanding: "is this formula true when some variables are existentially quantified (∃) and others are universally quantified (∀)?" For example, ∃x ∀y (x ∨ y) asks whether there exists an x such that for every y, the formula holds. The alternation of quantifiers is what makes TQBF harder than SAT — you cannot just guess a single satisfying assignment, because you must account for an adversary choosing the universally quantified variables. Savitch's theorem shows TQBF is solvable in polynomial space by recursively evaluating quantifier blocks, and the completeness proof demonstrates that every polynomial-space computation can be encoded as a TQBF instance.
+The canonical PSPACE-complete problem is **TQBF** (True Quantified Boolean Formula). While SAT asks "does there exist an assignment making this formula true?", TQBF asks something more demanding: "is this formula true when some variables are existentially quantified (∃) and others are universally quantified (∀)?" For example, ∃x ∀y (x ∨ y) asks whether there exists an x such that for every y, the formula holds. The alternation of quantifiers is what makes TQBF harder than SAT — you cannot just guess a single satisfying assignment, because you must account for an adversary choosing the universally quantified variables. TQBF is solvable in polynomial space by recursively evaluating one quantifier at a time, and the completeness proof demonstrates that every polynomial-space computation can be encoded as a TQBF instance.
 
 The connection to games makes PSPACE-completeness intuitive. Two-player games with perfect information — like generalized versions of chess, checkers, or Go played on n×n boards — are naturally PSPACE-complete. The reason is structural: "can Player 1 force a win?" is equivalent to asking ∃(move₁) ∀(move₂) ∃(move₃) ∀(move₄)... leading to a winning position. The alternation between "I choose" and "my opponent chooses" maps directly to the ∃∀ alternation in TQBF. This is why game-solving feels fundamentally harder than optimization: you are not searching for one good solution but reasoning about all possible counter-strategies.
 

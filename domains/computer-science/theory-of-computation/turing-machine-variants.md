@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Variants of Turing machines include multi-tape machines, non-deterministic machines, and machines with different tape configurations. Despite their differences, all these variants recognize exactly the same class of languages, demonstrating the robustness of the model and supporting the Church-Turing thesis.
 
+## How It's Best Learned
+Simulate a 2-tape machine on one tape by hand. Write both tapes as #0̇1#1̇#, where a dot marks each virtual head. Perform one move that writes on tape 2 and moves head 1 right, then redraw the combined tape. Next, draw an NTM's computation tree with two choices per step and list node addresses in breadth-first order: ε, 1, 2, 11, 12, 21, 22.
+
+## Common Misconceptions
+- A deterministic machine can simulate an NTM by following each branch depth-first. (Depth-first search can follow an infinite branch forever and never reach an accepting branch elsewhere. Breadth-first order reaches every accepting path of finite length.)
+- Equivalent variants are equally fast. (A single-tape machine can take quadratic time to simulate a multi-tape machine, and the known deterministic simulation of an NTM takes exponential time.)
+- Any change to the Turing machine model leaves its power unchanged. (Restrictions can lower it. A machine that never writes on its tape, or never moves left, recognizes only regular languages.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Vertex cover asks: given a graph and integer k, does a set of k vertices exist such that every edge touches at least one? Clique asks: does the graph contain a complete subgraph of size k? Both are NP-complete. Clique and independent set are complementary: finding a clique in G equals finding an independent set in the complement graph. These problems exemplify how different-seeming combinatorial problems connect via polynomial reductions, sharing fundamental hardness despite surface dissimilarity.
 
+## How It's Best Learned
+Use one small graph for all three problems: a triangle a, b, c plus the edge c–d. Find the clique {a, b, c} in G. Draw the complement, which has only the edges a–d and b–d, and check that {a, b, c} is independent there. The leftover vertex d touches both complement edges, so {d} is a vertex cover of size n − k = 1.
+
+## Common Misconceptions
+- A clique of size k in G matches a vertex cover of size k in the complement. (It matches a vertex cover of size n − k in the complement, made of the vertices outside the clique.)
+- Repeatedly taking the highest-degree vertex gives the 2-approximation for vertex cover. (That rule can be off by a factor that grows with the graph size. The 2-approximation takes both endpoints of an uncovered edge; those edges share no endpoints, and any cover needs one endpoint of each.)
+- Clique is in P because checking every set of k vertices takes polynomial time. (That holds only when k is a fixed constant. In the Clique problem k is part of the input, and for k near n/2 the number of subsets grows exponentially.)
+
 ## Questions
 
 ```yaml

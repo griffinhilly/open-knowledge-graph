@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The class P contains languages decided by deterministic TMs in polynomial time. P represents problems solvable efficiently in theory (sorting, shortest paths, primality testing). P is robust: all standard polynomial-time models (RAM, circuits, multi-tape TMs) agree on P due to polynomial equivalence. P is widely believed tractable; whether P = NP is the central open problem in CS.
 
+## How It's Best Learned
+Bound one problem's running time on two models. Deciding whether a binary string is a palindrome takes about n steps with random access, while a single-tape Turing machine shuttles back and forth for about n² steps. Both bounds are polynomial, so the problem is in P either way. Then tabulate n³ and 2ⁿ for n = 10, 20, 40 to see where the polynomial line falls.
+
+## Common Misconceptions
+- Any problem in P can be solved quickly in practice. (P requires some polynomial bound, of any degree. An n¹⁰⁰ algorithm puts a problem in P but is useless on real inputs.)
+- If the best known algorithm for a problem is exponential, the problem is not in P. (Membership depends on whether a polynomial-time algorithm exists, known or not. Primality testing was shown to be in P in 2002, by the AKS algorithm.)
+- Running time is measured against the numeric value of the input. (It is measured against the length of the input's encoding. Trial division on a number N takes about √N steps, which is exponential in the number of digits of N.)
+
 ## Questions
 
 ```yaml

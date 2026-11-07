@@ -27,6 +27,9 @@ status: validated
 ## Core Idea
 Context-free languages are closed under union, concatenation, and Kleene star, but notably NOT under intersection or complement. The union of two CFLs is proved CFL by combining their grammars with a new start variable; concatenation and star are similar. The failure of closure under intersection is shown by the counterexample {aⁿbⁿcⁿ} = {aⁿbⁿc* } ∩ {a*bⁿcⁿ}, each of which is CFL. However, the intersection of a CFL with a regular language is always CFL (proved by a product construction of PDA and DFA).
 
+## How It's Best Learned
+Keep a two-column table, closed and not closed, and attach one construction or counterexample to each entry. Then practice using closure as a proof tool. To show that strings over {a, b, c} with equal numbers of each letter are not context-free, intersect that language with the regular language a*b*c*. The result is {aⁿbⁿcⁿ}, which is not context-free, so the original cannot be either.
+
 ## Common Misconceptions
 - Assuming CFLs are closed under complement just because regular languages are — CFLs are not.
 - Forgetting the useful CFL ∩ Regular = CFL result, which is often more applicable than the general intersection non-closure.

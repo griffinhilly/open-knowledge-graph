@@ -33,6 +33,11 @@ The halting problem—determining whether a Turing machine halts on a given inpu
 ## How It's Best Learned
 Follow the diagonal construction proof carefully. Understand why the self-reference ('a machine that halts iff it loops') creates a logical contradiction. Work through small examples of the argument.
 
+## Common Misconceptions
+- Undecidability means nobody can tell whether a particular program halts. (Many specific programs can be shown to halt or to loop. The theorem says no single algorithm answers correctly for every machine and input.)
+- Running the program long enough would eventually show whether it halts. (Simulation confirms halting when it happens, but no finite wait proves that a machine will never halt. This is why the halting problem is recognizable but not decidable.)
+- The proof is a self-reference trick, so questions without self-reference are safe. (Reductions carry undecidability to questions with no visible self-reference, such as whether a program ever prints "hello.")
+
 ## Questions
 
 ```yaml

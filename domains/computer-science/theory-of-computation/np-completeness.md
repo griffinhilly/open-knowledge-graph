@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A language is NP-complete if it is in NP and every language in NP reduces to it in polynomial time. The Cook-Levin theorem proves that boolean satisfiability (SAT) is NP-complete. NP-complete problems are presumed intractable; a polynomial-time algorithm for any NP-complete problem would imply P = NP.
 
+## How It's Best Learned
+Prove one NP-completeness result end to end, keeping the two parts separate. For VERTEX-COVER, first write the verifier: check that the chosen set has at most k vertices and touches every edge. Then reduce from INDEPENDENT-SET: G has an independent set of size k exactly when it has a vertex cover of size n − k, because the complement of an independent set is a cover. Check this on a triangle.
+
+## Common Misconceptions
+- NP-hard and NP-complete mean the same thing. (NP-complete also requires membership in NP. The halting problem is NP-hard but not NP-complete, since it is not even decidable.)
+- Reducing X to a known NP-complete problem shows that X is NP-complete. (That shows X is no harder than that problem. Hardness needs a reduction from a known NP-complete problem to X.)
+- Every problem in NP that is not in P must be NP-complete. (Ladner's theorem shows that if P ≠ NP, some NP problems are neither in P nor NP-complete. Factoring and graph isomorphism are candidates.)
+
 ## Questions
 
 ```yaml

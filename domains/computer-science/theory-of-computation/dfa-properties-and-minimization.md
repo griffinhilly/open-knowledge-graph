@@ -20,7 +20,15 @@ status: validated
 # DFA Properties and Minimization Algorithms
 
 ## Core Idea
-A minimal DFA has the fewest states among all DFAs recognizing the same language. The Hopcroft-Karp algorithm minimizes a DFA in O(n log n) time by repeatedly refining partitions of states based on their distinguishability. Minimization is unique up to isomorphism, making it useful for comparing DFAs.
+A minimal DFA has the fewest states among all DFAs recognizing the same language. Hopcroft's algorithm minimizes a DFA in O(n log n) time by repeatedly refining partitions of states based on their distinguishability. Minimization is unique up to isomorphism, making it useful for comparing DFAs.
+
+## How It's Best Learned
+Minimize one small machine both ways. Take a four-state DFA over {a, b} for strings ending in a: states 0 to 3, start 0, accepting 1 and 3, where a sends 0, 1, 2, 3 to 1, 3, 1, 3 and b sends them to 2, 2, 0, 0. Fill the pair table, then run partition refinement from {0, 2} and {1, 3}. Both methods merge it to two states.
+
+## Common Misconceptions
+- Two accepting states can be merged because they give the same answer. (They give the same answer on the empty string. They are equivalent only if no longer string leads one to accept and the other to reject.)
+- Merging equivalent states is enough to reach the minimal DFA. (Unreachable states must also be removed. Partition refinement merges equivalent states but does not detect states that no input reaches.)
+- NFAs can be minimized the same way, with a unique result. (Minimal NFAs need not be unique, and NFA minimization is PSPACE-complete in general.)
 
 ## Questions
 

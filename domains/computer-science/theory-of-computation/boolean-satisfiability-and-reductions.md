@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 SAT (Boolean satisfiability) asks if a CNF formula has a satisfying assignment. Cook-Levin theorem proves SAT is NP-complete by showing every NP language reduces to SAT—establishing SAT as canonical. 3-SAT (3 literals per clause) is NP-complete. Reductions from SAT prove other problems NP-complete: map satisfying assignments to solutions of the target problem.
 
+## How It's Best Learned
+Carry one reduction through on a tiny instance. Take (x₁ ∨ x₂ ∨ ¬x₃) ∧ (¬x₁ ∨ x₂ ∨ x₃), make one vertex per literal, and join vertices from different clauses unless they are complementary. Find a 2-clique, read off the assignment it implies (x₂ = true works), and then argue both directions of the "if and only if" for this instance.
+
+## Common Misconceptions
+- To show a new problem X is NP-hard, you reduce X to SAT. (That direction only shows X is no harder than SAT. Hardness needs a reduction from a known NP-complete problem to X.)
+- A reduction has to turn each solution of one problem into exactly one solution of the other. (A many-one reduction only has to send yes-instances to yes-instances and no-instances to no-instances. The number of solutions can change.)
+- The Cook-Levin theorem proves SAT needs exponential time. (It proves every NP problem reduces to SAT. No superpolynomial lower bound for SAT is known, since that would settle P versus NP.)
+
 ## Questions
 
 ```yaml

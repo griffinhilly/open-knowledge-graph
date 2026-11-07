@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 3-SAT restricts SAT to formulas where each clause has exactly three literals; k-SAT generalizes to k literals per clause. Remarkably, 3-SAT remains NP-complete despite the restriction—restricting clause size doesn't reduce hardness beyond 3 literals. 2-SAT is solvable in polynomial time via implication graphs; k-SAT for k ≥ 3 is NP-complete. The phase transition phenomenon—random k-SAT formulas become hardest near the satisfiability threshold—is a major topic in complexity physics.
 
+## How It's Best Learned
+Do the SAT-to-3-SAT clause split by hand. Replace (x₁ ∨ x₂ ∨ x₃ ∨ x₄) with (x₁ ∨ x₂ ∨ y) ∧ (¬y ∨ x₃ ∨ x₄) and check both directions: any satisfying assignment of the original extends by choosing y, and if all four xᵢ are false, no y works. Then draw the implication graph for (x ∨ y) ∧ (¬x ∨ y) ∧ (x ∨ ¬y) ∧ (¬x ∨ ¬y) and find the cycle through x and ¬x that proves it unsatisfiable.
+
+## Common Misconceptions
+- Because 3-SAT is NP-complete, every 3-SAT instance is hard to solve. (NP-completeness is a worst-case statement. Many instances, including random ones far from the threshold, are solved quickly by practical solvers.)
+- The reduction from SAT to 3-SAT must produce a logically equivalent formula. (It only needs an equisatisfiable one. The fresh variables change the formula's meaning, but satisfiability is preserved and the size grows only linearly.)
+- Since 2-SAT is in P, any problem about 2-literal clauses is easy. (MAX-2-SAT, which asks for the most clauses satisfiable at once, is NP-hard.)
+- 4-SAT is harder than 3-SAT because the clauses are longer. (Both are NP-complete, so each reduces to the other in polynomial time.)
+
 ## Questions
 
 ```yaml

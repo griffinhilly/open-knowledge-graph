@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Mealy and Moore machines extend finite automata with output. Moore machines output from states (output = f(state)); Mealy machines output from transitions (output = g(state, input)). Both recognize the same input languages but differ in output timing: Moore machines are synchronous, Mealy machines asynchronous. Both are equivalent in power and widely model digital sequential circuits, protocol controllers, and stateful transducers where input and output are intertwined.
 
+## How It's Best Learned
+Build one transducer both ways: over {0, 1}, output 1 when the current bit equals the previous bit, and 0 otherwise. The Mealy version needs three states: start, last bit 0, last bit 1. The Moore version needs five, because each last-bit state splits by the output it shows. Run both on 0011. Mealy gives 0101, and Moore gives 00101, with one extra initial output.
+
+## Common Misconceptions
+- A Mealy machine and an equivalent Moore machine give output strings of the same length. (A Moore machine shows an output in its start state before reading any input, so its output is one symbol longer. Equivalence is usually stated ignoring that first symbol.)
+- Converting a Mealy machine to a Moore machine keeps the number of states. (A Mealy state whose incoming transitions carry different outputs must be split, so the Moore machine can need up to about |Q| times the number of output symbols.)
+- In a Moore machine the output cannot depend on the input at all. (It depends on the input history through the state reached. What it cannot do is react to the current symbol before the transition happens.)
+
 ## Questions
 
 ```yaml

@@ -20,7 +20,15 @@ status: validated
 # EXPTIME and EXPSPACE Complexity Classes
 
 ## Core Idea
-EXPTIME is the class of languages decidable in time 2^(p(n)) for polynomial p; EXPTIME strictly contains PSPACE by hierarchy theorems. EXPSPACE similarly bounds space exponentially. These classes represent problems solvable by explicit enumeration or exhaustive search but intractable for realistic instance sizes. Problems complete for EXPTIME include two-player game winner determination and deciding provability in certain formal systems—scenarios where checking all possibilities becomes unavoidable.
+EXPTIME is the class of languages decidable in time 2^(p(n)) for polynomial p; EXPTIME contains PSPACE, and it strictly contains P by the time hierarchy theorem. EXPSPACE similarly bounds space exponentially. These classes represent problems solvable by explicit enumeration or exhaustive search but intractable for realistic instance sizes. Problems complete for EXPTIME include two-player game winner determination and deciding provability in certain formal systems—scenarios where checking all possibilities becomes unavoidable.
+
+## How It's Best Learned
+Draw the chain P ⊆ NP ⊆ PSPACE ⊆ EXPTIME ⊆ EXPSPACE and mark the two separations the hierarchy theorems give: P ≠ EXPTIME and PSPACE ≠ EXPSPACE. Then count configurations. A machine using p(n) cells has at most |Q| · p(n) · |Γ|^p(n) of them, which is 2^O(p(n)). A halting decider never repeats a configuration, so its run fits in exponential time.
+
+## Common Misconceptions
+- A problem in EXPTIME cannot be solved efficiently. (EXPTIME contains all of P. Membership is an upper bound. EXPTIME-hard problems are the ones proven to lie outside P.)
+- Exponential space is about the same as exponential time. (A machine with exponential space can have about 2 to the power 2^p(n) configurations and can run that long. EXPTIME ⊆ EXPSPACE is known, and whether they are equal is open.)
+- Any problem with an exponential-time algorithm is EXPTIME-complete. (Completeness needs every EXPTIME problem to reduce to it. SAT has an exponential-time algorithm, but no one knows how to reduce every EXPTIME problem to SAT.)
 
 ## Questions
 

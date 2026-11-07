@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A polynomial many-one reduction from L₁ to L₂ is a polynomial-time computable function f where x ∈ L₁ ⟺ f(x) ∈ L₂, formalizing 'problem L₁ is no harder than L₂.' If L₂ is polynomial-solvable and L₁ reduces to L₂, then L₁ is solvable in polynomial time. NP-completeness is defined via such reductions: a problem is NP-complete if in NP and all NP problems reduce to it. Reductions form the backbone of complexity theory, transferring difficulty between problems.
 
+## How It's Best Learned
+Start with a short reduction: INDEPENDENT SET to CLIQUE by complementing the graph. On the path a–b–c, {a, c} is an independent set of size 2, and the complement graph has the single edge a–c, a clique of size 2. For each reduction, check three items: f runs in polynomial time, yes maps to yes, and a yes-image comes only from a yes-instance.
+
+## Common Misconceptions
+- To prove my problem B is NP-hard, I reduce B to SAT. (That shows only that B is no harder than SAT. Hardness needs a reduction from a known NP-hard problem to B.)
+- The reduction only has to send yes-instances to yes-instances. (It must also send no-instances to no-instances. A map that sends every input to one fixed yes-instance meets the first half and proves nothing.)
+- A many-one reduction may call a solver for B several times and combine the answers. (It outputs one instance of B and uses that answer as is. Several adaptive calls give a Turing (Cook) reduction, a more general notion.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ A polynomial many-one reduction from L₁ to L₂ is a polynomial-time computabl
 - question: "The 'many-one' in polynomial many-one reduction means the reduction function f should map different instances of A to different instances of B (i.e., f should be injective)."
   type: true-false
   answer: false
-  explanation: "'Many-one' means the opposite: multiple different inputs to A can map to the same input for B — f need not be injective, and often isn't. The 'many-to-one' mapping is what gives the name. The only requirements are that f is polynomial-time computable and that x ∈ A ⟺ f(x) ∈ B. The function can collapse many distinct A-instances to the same B-instance. Bijectivity (one-to-one and onto) would be a Turing reduction or an isomorphism, which is a strictly stronger notion than many-one reduction."
+  explanation: "'Many-one' means the opposite: multiple different inputs to A can map to the same input for B — f need not be injective, and often isn't. The 'many-to-one' mapping is what gives the name. The only requirements are that f is polynomial-time computable and that x ∈ A ⟺ f(x) ∈ B. The function can collapse many distinct A-instances to the same B-instance. Requiring f to be a bijection with a polynomial-time inverse would give a polynomial-time isomorphism, a much stronger notion than a many-one reduction."
 
 - question: "Explain why it matters that the reduction function f in a polynomial many-one reduction runs in polynomial time."
   type: short-answer

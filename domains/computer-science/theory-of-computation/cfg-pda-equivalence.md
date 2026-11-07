@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A language is context-free if and only if it is recognized by some pushdown automaton. This equivalence is established by converting CFGs to PDAs and PDAs to CFGs. It demonstrates that context-free grammars and pushdown automata are equally expressive computational models.
 
+## How It's Best Learned
+Run the CFG-to-PDA construction on S → aSb | ε with input aabb, writing the stack after every move. The stack goes S, aSb, Sb, aSbb, Sbb, bb, b, then empty, with each terminal popped as it matches the input. Once that trace feels mechanical, read the A_pq construction for the reverse direction and check it on a two-state PDA for {aⁿbⁿ}.
+
+## Common Misconceptions
+- The equivalence also holds for deterministic PDAs. (Deterministic PDAs recognize a strict subset of the context-free languages. Even-length palindromes {wwᴿ} need nondeterminism.)
+- The PDA built from a grammar can serve directly as a practical parser. (The construction guesses which production to apply, so it relies on nondeterminism. Practical parsers restrict the grammar, as in LL or LR parsing, or use algorithms such as CYK.)
+- Because CFGs and PDAs are equivalent, you can test whether two given grammars generate the same language. (The theorem is about the class of languages. Deciding whether two specific CFGs generate the same language is undecidable.)
+
 ## Questions
 
 ```yaml

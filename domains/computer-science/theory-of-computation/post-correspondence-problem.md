@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Post Correspondence Problem (PCP) asks: given domino pairs (u₁, v₁), ..., (uₙ, vₙ) of strings, can you arrange them to form identical strings? PCP is undecidable without direct reference to TMs—undecidability arises from combinatorial structure. PCP reductions elegantly prove undecidability of grammar problems (CFG equivalence, ambiguity of unrestricted grammars).
 
+## How It's Best Learned
+Solve a small instance by hand first: dominoes b/ca, a/ab, ca/a, abc/c. Track the overhang, the part of one row not yet matched by the other. The sequence a/ab, b/ca, ca/a, a/ab, abc/c gives abcaaabc on both rows. Then try a set where every top is longer than its bottom, and see why no match is possible. Only then study how dominoes copy one TM configuration into the next.
+
+## Common Misconceptions
+- PCP is undecidable because a match cannot be found even when one exists. (If a match exists, listing all sequences in order of length will find it, so PCP is recognizable. The hard case is "no match," since no computable bound limits the length of a match.)
+- Each domino can be used at most once. (A solution may use any domino any number of times, in any order, as long as the sequence is nonempty.)
+- Every version of PCP is undecidable. (Over a one-letter alphabet only string lengths matter, and the problem becomes decidable. A fixed bound on sequence length also makes it decidable.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ The Post Correspondence Problem (PCP) asks: given domino pairs (u₁, v₁), ...
 
 From your work on reduction techniques, you know that proving a problem undecidable typically involves showing that a known undecidable problem (like the halting problem) can be reduced to it. The **Post Correspondence Problem (PCP)** is valuable because it provides an undecidable problem that looks nothing like Turing machines — it is purely about string manipulation — yet carries the same computational power, making it an ideal intermediate step for proving other problems undecidable.
 
-Here is the setup. You are given a finite collection of **dominoes**, each with a string on top and a string on bottom. For example: domino 1 has "ab" on top and "a" on bottom; domino 2 has "b" on top and "ba" on bottom; domino 3 has "a" on top and "ab" on bottom. You may use any domino as many times as you like, in any order. The question is: can you arrange a sequence of dominoes so that the concatenation of all the top strings exactly equals the concatenation of all the bottom strings? In this example, choosing dominoes 1, 2, 3 gives top = "ab" + "b" + "a" = "abba" and bottom = "a" + "ba" + "ab" = "abba" — a match. Finding such a sequence, or determining that none exists, is the PCP.
+Here is the setup. You are given a finite collection of **dominoes**, each with a string on top and a string on bottom. For example: domino 1 has "ab" on top and "a" on bottom; domino 2 has "b" on top and "ba" on bottom; domino 3 has "a" on top and "ab" on bottom. You may use any domino as many times as you like, in any order. The question is: can you arrange a sequence of dominoes so that the concatenation of all the top strings exactly equals the concatenation of all the bottom strings? In this example, choosing dominoes 1, 2, 3 gives top = "ab" + "b" + "a" = "abba" and bottom = "a" + "ba" + "ab" = "abaab" — not a match. Finding such a sequence, or determining that none exists, is the PCP.
 
 The undecidability of PCP is established by reducing the acceptance problem for Turing machines to it. The construction encodes a TM's computation history — its sequence of configurations — into domino pairs, so that a matching sequence of dominoes exists if and only if the TM accepts its input. The top strings always "lag behind" the bottom strings by one configuration step, and the dominoes are designed so the only way to close this gap and achieve a match is if the TM reaches an accepting state. This encoding is intricate but the key insight is that the combinatorial freedom of choosing and repeating dominoes can simulate arbitrary computation.
 

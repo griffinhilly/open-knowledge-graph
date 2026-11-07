@@ -22,7 +22,15 @@ status: validated
 # Church-Turing Thesis and Computability
 
 ## Core Idea
-The Church-Turing thesis states that the informal notion of 'computable by an algorithm' is equivalent to 'recognizable by a Turing machine'. Though unprovable, it is supported by the equivalence of multiple independent models (λ-calculus, recursive functions, Turing machines) and is widely accepted as true.
+The Church-Turing thesis states that the informal notion of 'computable by an algorithm' is equivalent to 'computable by a Turing machine'. Though unprovable, it is supported by the equivalence of multiple independent models (λ-calculus, recursive functions, Turing machines) and is widely accepted as true.
+
+## How It's Best Learned
+Pick a short program you know, such as binary addition, and sketch how a Turing machine would carry out each step with finite rules and a tape. Then sort a list of proposed challengers into two groups: models that compute the same functions with different speed (multi-tape TMs, nondeterministic TMs, quantum computers) and idealized ones that would compute more (a halting oracle, infinitely many steps in finite time).
+
+## Common Misconceptions
+- Quantum computers could disprove the Church-Turing thesis. (A Turing machine can simulate a quantum computer, so both compute the same functions. Quantum machines may only change how fast some problems can be solved.)
+- The thesis says a Turing machine can run any algorithm about as fast as a real computer. (The thesis concerns what is computable, not how efficiently. Claims about efficiency belong to a separate, stronger "extended" thesis.)
+- The thesis shows that the human mind or the physical universe is a Turing machine. (The thesis is about step-by-step procedures carried out mechanically. Claims about minds or physics are separate extensions, and they are debated.)
 
 ## Questions
 

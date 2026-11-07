@@ -19,7 +19,15 @@ status: validated
 # Two-Way Finite Automata
 
 ## Core Idea
-A two-way finite automaton (2DFA) can move its read head left or right on the input (unlike standard DFA/NFA, restricted to rightward movement). Remarkably, 2DFA and 2NFA recognize exactly the regular languages—bidirectional movement alone doesn't increase expressiveness. However, 2DFAs may require exponentially more states than equivalent standard DFAs. This separation shows movement power differs from computational power; state complexity, not directionality, determines expressiveness.
+A two-way finite automaton (2DFA) can move its read head left or right on the input (unlike standard DFA/NFA, restricted to rightward movement). Remarkably, 2DFA and 2NFA recognize exactly the regular languages—bidirectional movement alone doesn't increase expressiveness. However, standard DFAs may require exponentially more states than equivalent 2DFAs. This separation shows movement power differs from computational power; state complexity, not directionality, determines expressiveness.
+
+## How It's Best Learned
+Build a 2DFA for "the third symbol from the end is a": move right to ⊣, step left three times, and read that symbol. It needs about six states, while the minimal one-way DFA needs 8. Replace three with n to see the gap grow: about n + 3 states against 2ⁿ. Then trace the 2DFA on ⊢aab⊣ and write down the states at each boundary crossing.
+
+## Common Misconceptions
+- A 2DFA always halts, because its input is finite. (A 2DFA can move back and forth forever. If it is at the same position in the same state twice, it loops.)
+- Since 2DFAs and DFAs recognize the same languages, converting between them costs nothing. (Converting a 2DFA to a one-way DFA can multiply the number of states exponentially, as the n-th-symbol-from-the-end family shows.)
+- Letting the head move both ways is the same as giving the machine a work tape. (The input stays read-only. If the head may also overwrite input cells, the model becomes a linear bounded automaton, which can recognize {aⁿbⁿ}.)
 
 ## Questions
 
@@ -42,7 +50,7 @@ A two-way finite automaton (2DFA) can move its read head left or right on the in
     - "Potentially exponentially more than 8 states — converting a 2DFA to a 1DFA can cause an exponential state blowup"
     - "Exactly 2⁸ = 256 states — the crossing-sequence construction always produces 2ⁿ states"
   answer: 2
-  explanation: "The simulation of a 2DFA by a 1DFA works via crossing sequences — the sequence of states in which the head crosses each input position. These sequences can be up to exponential in length, so the resulting 1DFA may have exponentially many states. This is the key complexity separation: 2DFAs and 1DFAs recognize the same languages (equal expressive power) but 2DFAs can be exponentially more succinct. More states doesn't mean more computational power here — it just means the 1DFA needs more 'memory encoded in structure' to simulate the 2DFA's back-and-forth traversal."
+  explanation: "The simulation of a 2DFA by a 1DFA works via crossing sequences — the sequence of states in which the head crosses each input position. The number of possible crossing sequences is exponential in the number of 2DFA states, so the resulting 1DFA may have exponentially many states. This is the key complexity separation: 2DFAs and 1DFAs recognize the same languages (equal expressive power) but 2DFAs can be exponentially more succinct. More states doesn't mean more computational power here — it just means the 1DFA needs more 'memory encoded in structure' to simulate the 2DFA's back-and-forth traversal."
 
 - question: "A two-way finite automaton is strictly more powerful than a standard DFA because it can re-read its input."
   type: true-false
@@ -66,6 +74,6 @@ A standard DFA reads its input tape strictly left to right — once a symbol is 
 
 At first glance, this seems like it should be more powerful than a one-way DFA. After all, the machine can revisit earlier parts of the input, potentially gathering information that a one-way machine would have "forgotten." But the key constraint remains: the machine has only a finite number of states and no writable memory. Every time the head crosses a particular position, the machine's behavior depends only on its current state and the symbol at that position. Since there are finitely many states, the head's behavior at any position can only cycle through finitely many patterns. If the head visits the same position in the same state twice, it is in a loop and will never halt from that path.
 
-The proof that 2DFAs recognize exactly the regular languages relies on a clever simulation. For each position in the input, you can characterize the 2DFA's behavior by a **crossing sequence** — the sequence of states the machine is in each time the head crosses between that position and its neighbor. Since the machine must halt (assuming it always halts), these crossing sequences are finite and bounded by the number of states. A one-way DFA can be constructed that tracks these crossing sequences as its own states. The resulting DFA may have exponentially many states (since crossing sequences can be up to exponential in length), but it is still finite and recognizes the same language.
+The proof that 2DFAs recognize exactly the regular languages relies on a clever simulation. For each position in the input, you can characterize the 2DFA's behavior by a **crossing sequence** — the sequence of states the machine is in each time the head crosses between that position and its neighbor. Since the machine must halt (assuming it always halts), these crossing sequences are finite and bounded by the number of states. A one-way DFA can be constructed that tracks these crossing sequences as its own states. The resulting DFA may have exponentially many states (since the number of possible crossing sequences is exponential in the number of 2DFA states), but it is still finite and recognizes the same language.
 
 This result is theoretically illuminating because it separates two intuitions about computational power. Allowing the read head to move freely feels like adding significant capability — and in the context of Turing machines, bidirectional access to a writable tape is essential for universal computation. But for finite automata, where there is no writable tape, bidirectional movement over a read-only input buys nothing in terms of language recognition. The lesson is precise: it is writable memory, not head movement, that separates the regular languages from more complex language classes. The 2DFA model helps clarify exactly what finite-state computation can and cannot do.

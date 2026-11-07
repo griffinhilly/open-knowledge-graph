@@ -24,7 +24,15 @@ status: validated
 # PSPACE Complexity Class
 
 ## Core Idea
-PSPACE is the class of decision problems solvable by a deterministic Turing machine in polynomial space. A key result (Savitch's theorem) shows PSPACE = NPSPACE, contrasting sharply with the P vs NP question. PSPACE strictly contains NP and is believed strictly larger than P, though both containments are unproven. PSPACE-complete problems include TQBF (true quantified Boolean formulas) and game-position evaluation, representing problems intractable by polynomial time but feasible with polynomial space.
+PSPACE is the class of decision problems solvable by a deterministic Turing machine in polynomial space. A key result (Savitch's theorem) shows PSPACE = NPSPACE, contrasting sharply with the P vs NP question. PSPACE contains NP and is believed strictly larger than both NP and P, though neither strict containment is proven. PSPACE-complete problems include TQBF (true quantified Boolean formulas) and game-position evaluation, representing problems intractable by polynomial time but feasible with polynomial space.
+
+## How It's Best Learned
+Draw the chain P ⊆ NP ⊆ PSPACE ⊆ EXPTIME and mark the one proven gap, P ≠ EXPTIME. Next, write a recursive TQBF evaluator and count its memory: one bit per variable on the stack. Then trace Savitch's midpoint test, CANYIELD(c₁, c₂, t): guess no path, but try each midpoint c and check both halves with t/2 steps. This shows why the recursion depth is about log t.
+
+## Common Misconceptions
+- A problem that needs little memory must also run fast. (A machine with polynomial space can run for exponentially many steps. A binary counter on n bits uses n cells and takes 2ⁿ steps to count up.)
+- Savitch's theorem says nondeterminism adds nothing to space. (The simulation squares the space bound, from f(n) to f(n)². For polynomial bounds the square is still polynomial, so PSPACE = NPSPACE.)
+- The hierarchy theorems already prove P ≠ PSPACE. (They prove P ≠ EXPTIME, so some containment in the chain is strict. Whether P equals PSPACE is still open.)
 
 ## Questions
 

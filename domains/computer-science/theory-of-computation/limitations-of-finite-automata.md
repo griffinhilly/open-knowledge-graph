@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Finite automata cannot recognize languages requiring unbounded memory, such as balanced parentheses or the set {aⁿbⁿ}. These limitations motivate more powerful models like pushdown automata and context-free grammars, establishing the hierarchy of language classes.
 
+## How It's Best Learned
+Argue from distinguishable prefixes. For {aⁿbⁿ}, take the prefixes a, aa, aaa, and so on, and show that aⁱ and aʲ with i ≠ j are told apart by the suffix bⁱ. Infinitely many pairwise distinguishable prefixes mean no finite automaton can work. Compare "even number of a's", where every prefix falls into one of two classes, so two states suffice.
+
+## Common Misconceptions
+- An infinite language cannot be regular, since the machine would need unbounded memory. (Many infinite languages are regular, such as a*. Long inputs are fine. What breaks a finite automaton is having to remember an unbounded amount of information.)
+- A language that contains all the strings aⁿbⁿ must be non-regular. (a*b* contains every aⁿbⁿ and is regular. Containing a non-regular subset tells you nothing about whether the larger language is regular.)
+- No finite automaton recognizes {aⁿbⁿ : n ≤ 1000}. (Every finite language is regular. The automaton needs many states, but a fixed number of them suffices.)
+
 ## Questions
 
 ```yaml

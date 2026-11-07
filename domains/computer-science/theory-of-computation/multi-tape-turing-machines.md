@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Multi-tape TMs have multiple tapes and heads, enabling parallel processing. Despite this apparent enhancement, they recognize no more languages than single-tape TMs. A single-tape TM can simulate multi-tape in quadratic time by encoding all tapes on one tape. This shows that language class is model-independent, though time complexity depends on efficiency of simulation.
 
+## How It's Best Learned
+Trace the two-tape palindrome check on abba: copy the input to tape 2, return head 1 to the start, then move the heads in opposite directions and compare. Count the steps and confirm they grow linearly. Then write both tapes on one tape as #abba#abba#, marking the symbol under each virtual head, and simulate a single two-tape move to see why it costs a full sweep.
+
+## Common Misconceptions
+- The extra tapes run in parallel, like k separate computers. (One finite control makes one move per step. It reads all heads at once, but there is no independent processing.)
+- The single-tape simulation is slower by a constant factor of k. (Each simulated step sweeps the used part of the tape, which can grow with t. That is why the slowdown is quadratic, O(t²), rather than constant.)
+- Since one tape can simulate many, the number of tapes does not matter at all. (It matters for running time. Recognizing palindromes needs on the order of n² steps on one tape but O(n) steps on two.)
+
 ## Questions
 
 ```yaml

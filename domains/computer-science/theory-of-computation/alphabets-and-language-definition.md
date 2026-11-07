@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 An alphabet Σ is a finite, non-empty set of symbols. A string (or word) is a finite sequence of symbols from Σ, and the empty string ε is the string of length zero. A formal language over Σ is any subset of Σ*, the set of all finite strings over Σ.
 
+## How It's Best Learned
+Take Σ = {a, b} and list Σ* by length: ε, then a, b, then aa, ab, ba, bb. Count the strings of each length (1, 2, 4, then 2ⁿ) to see why the set never ends while each string stays finite. Then write out three small languages side by side, ∅, {ε}, and {a, ab}, and state how many strings each contains.
+
+## Common Misconceptions
+- ε is one of the symbols in the alphabet. (ε is a string of length zero. It belongs to Σ* for every alphabet, but it is not a member of Σ.)
+- Since Σ* is infinite, it must contain infinitely long strings. (Every member of Σ* has finite length. The set is infinite because there is no upper bound on that length.)
+- The empty language ∅ and the language {ε} are the same thing. (∅ contains no strings. {ε} contains exactly one string, the empty one.)
+- A language has to follow some rule or pattern. (Any subset of Σ* is a language. There are uncountably many languages over a fixed alphabet but only countably many finite descriptions, so most languages have no description at all.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ An alphabet Σ is a finite, non-empty set of symbols. A string (or word) is a fi
   answer: 1
   explanation: "This distinction is crucial and commonly confused. ε is a string — specifically, the unique string of length zero. It is a valid member of Σ* for any alphabet. The language {ε} contains exactly one string (the empty string) and is therefore not empty. The language ∅ contains no strings at all — it is genuinely empty. The analogy to arithmetic: ε is like zero (a legitimate value), while ∅ is like an empty container. {ε} is a container holding the value zero."
 
-- question: "Because Σ (an alphabet) is defined as a finite set, Σ* (the set of most finite strings over Σ) is also finite."
+- question: "Because Σ (an alphabet) is defined as a finite set, Σ* (the set of all finite strings over Σ) is also finite."
   type: true-false
   answer: false
   explanation: "A finite alphabet generates infinitely many strings. Σ* contains strings of every possible finite length — and there is no maximum length. For Σ = {0, 1}, Σ* includes ε, 0, 1, 00, 01, 10, 11, 000, 001, ..., and so on without end. The finiteness constraint on Σ means only that you cannot have infinitely many distinct symbols — it places no restriction on how long strings can be."

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Turing completeness means a computational model can simulate any Turing machine and thus compute any effectively computable function. The Church-Turing thesis asserts all intuitive notions of 'computable' coincide with Turing computability. Remarkably, many superficially weak systems—cellular automata, lambda calculus, Post systems, even some game of life configurations—are Turing-complete, showing completeness is an intrinsic property of sufficient complexity rather than requiring explicit components.
 
+## How It's Best Learned
+Write a short Turing machine simulator in a language you know: a dictionary for the tape, an integer for the head, and a transition table. Run a small machine such as binary increment on it. Then ask what breaks if the dictionary is capped at 1,000 entries. Finally, compare a language whose only loop is "repeat n times," with n fixed on entry: every program halts, so it cannot be Turing-complete.
+
+## Common Misconceptions
+- A Turing-complete system can compute any function at all. (It can compute any computable function. Functions such as the halting function stay out of reach for every Turing-complete system.)
+- My laptop is Turing-complete in the strict sense. (A physical computer has finite memory, so strictly it is a very large finite-state machine. Calling it Turing-complete assumes memory can be extended as needed.)
+- Two Turing-complete systems solve the same problems in about the same time. (Completeness concerns what can be computed, not how fast. Simulating one system in another can be much slower.)
+
 ## Questions
 
 ```yaml

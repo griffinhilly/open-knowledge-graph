@@ -20,7 +20,15 @@ status: validated
 # Reduction Techniques for Proving Undecidability
 
 ## Core Idea
-A many-one reduction from A to B is a computable function f where x ∈ A ⟺ f(x) ∈ B. If B is undecidable, so is A. Reduction is the primary technique for proving undecidability: map the halting problem to your problem, showing it's hard. Reductions also apply to NP-completeness in complexity theory, making them a fundamental proof technique across CS.
+A many-one reduction from A to B is a computable function f where x ∈ A ⟺ f(x) ∈ B. If A is undecidable, so is B. Reduction is the primary technique for proving undecidability: map the halting problem to your problem, showing it's hard. Reductions also apply to NP-completeness in complexity theory, making them a fundamental proof technique across CS.
+
+## How It's Best Learned
+Write one reduction in full as a program that outputs program text. Given ⟨M, w⟩, output M' = "on input x: if x ≠ ε, reject; else run M on w and accept if M accepts." Then check both directions: M accepts w exactly when M' accepts ε. Finally, label which machine runs what: f only writes M', and M' does the simulation.
+
+## Common Misconceptions
+- Proving L ≤_m A_TM shows that L is undecidable. (That shows only that L is no harder than A_TM. To prove L undecidable, reduce A_TM, or another undecidable problem, to L.)
+- The function f must run M on w to decide how to build M'. (f only writes a description of M', which is always finite work. M' runs M on w when M' itself is executed.)
+- Every "a decider for L would decide A_TM" argument is a many-one reduction. (Some proofs call the decider and flip its answer, as in the usual proof for E_TM. That is a Turing reduction. It still proves undecidability, but it does not carry recognizability across the way a many-one reduction does.)
 
 ## Questions
 

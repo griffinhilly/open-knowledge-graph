@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Theory of computation formalizes what problems can be computed, how efficiently, and which are fundamentally unsolvable. It provides mathematical frameworks—automata, grammars, Turing machines—to classify computational problems and languages. Understanding computation theory is essential for compiler design, algorithm complexity analysis, and recognizing the limits of computing.
 
+## How It's Best Learned
+Fill in a table with four problems as rows: binary numbers divisible by 3, balanced parentheses, SAT, and the halting problem. Use four columns: DFA? PDA? Decidable? Known polynomial-time algorithm? Each problem first succeeds in a different column, and the halting problem never does. Keep the table and add rows as the course introduces new models and classes.
+
+## Common Misconceptions
+- Theory of computation is about how real computers or particular programming languages work. (Its models leave out hardware details, so its results apply to any system a Turing machine can simulate.)
+- An undecidable problem is one that takes too long to solve. (Undecidable means no algorithm answers correctly on every input, given any amount of time. Problems that are solvable but slow belong to complexity theory.)
+- Formal languages are only about text, so most problems fall outside the framework. (A problem about graphs or numbers can be encoded as a set of strings, such as the set of encodings of connected graphs.)
+
 ## Questions
 
 ```yaml

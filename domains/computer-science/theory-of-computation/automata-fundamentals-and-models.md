@@ -29,6 +29,11 @@ Automata are abstract computational machines with a finite control and limited m
 ## How It's Best Learned
 Start with concrete finite automata examples (pattern matching, protocol verification). Understand state diagrams before formal notation. Build simple automata for small language specifications.
 
+## Common Misconceptions
+- A finite automaton cannot count at all. (It can count up to a fixed bound or modulo a fixed number, such as tracking parity. What it cannot do is count without bound.)
+- Giving a finite automaton more states eventually makes it powerful enough for any language. (No number of states lets a finite automaton recognize a nonregular language such as {aⁿbⁿ}. Extra power comes from a new kind of memory, such as a stack or a tape.)
+- Every automaton finishes by accepting or rejecting once it has read its input. (A finite automaton stops when the input ends, but a Turing machine can run forever. That is why recognizing a language differs from deciding it.)
+
 ## Questions
 
 ```yaml

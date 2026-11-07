@@ -21,7 +21,15 @@ status: validated
 # Time Hierarchy Theorem
 
 ## Core Idea
-The time hierarchy theorem states that for time-constructible f(n) > n log n, DTIME(f(n)) ⊂ DTIME(f(n) log f(n))—more time strictly enables computing harder problems. Using diagonal arguments with universal Turing machines, the theorem guarantees languages exist computable in quadratic but not linear time, providing rare provable separations in complexity theory. The log factor stems from the overhead of simulating one machine by another while verifying time bounds.
+The time hierarchy theorem states that for time-constructible t(n), if f(n) = o(t(n)/log t(n)), then DTIME(f(n)) ⊊ DTIME(t(n))—more time strictly enables computing harder problems. Using diagonal arguments with universal Turing machines, the theorem guarantees languages exist computable in quadratic but not linear time, providing rare provable separations in complexity theory. The log factor stems from the overhead of simulating one machine by another while verifying time bounds.
+
+## How It's Best Learned
+Draw a 3×3 table: rows are machines M₁, M₂, M₃, columns are their encodings as inputs, and each cell records accept or reject within the time budget. D's language is the flipped diagonal, so it differs from each row in at least one cell. Then check one separation by arithmetic: for f(n) = n the simulation costs about n log n, and n² grows faster, so DTIME(n) ⊊ DTIME(n²).
+
+## Common Misconceptions
+- The time hierarchy theorem can settle P versus NP. (It compares deterministic time classes with each other. It proves P ⊊ EXP but says nothing direct about nondeterministic classes such as NP.)
+- Because DTIME(n) ⊊ DTIME(n²), a problem with a known O(n²) algorithm must need quadratic time. (The theorem shows that some language, the diagonal one, needs more than linear time. It gives no lower bound for a particular natural problem.)
+- The diagonal machine runs every machine on every input. (On input x it runs only M_x on x, and only up to the time bound. That single bounded simulation is what keeps D inside the larger class.)
 
 ## Questions
 

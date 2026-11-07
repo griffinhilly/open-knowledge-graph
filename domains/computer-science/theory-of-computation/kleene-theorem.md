@@ -29,6 +29,9 @@ status: validated
 ## Core Idea
 Kleene's Theorem states that the three models — DFAs, NFAs, and regular expressions — all define exactly the same class of languages (the regular languages). The theorem is proved constructively: Thompson's construction converts any regular expression to an NFA, subset construction converts NFAs to DFAs, and state elimination converts DFAs back to regular expressions. This equivalence justifies treating these three formalisms as interchangeable descriptions of regular languages.
 
+## How It's Best Learned
+Run the whole cycle on one small language. Start with the two-state DFA for strings over {a, b} with an even number of a's. Eliminate the odd state to get the expression (b | ab*a)*. Apply Thompson's construction to that expression, then the subset construction to the NFA. Minimize the resulting DFA and check that it is the two-state machine you started with.
+
 ## Common Misconceptions
 - Assuming that because regular expressions look more expressive they must accept more languages.
 - Missing that state elimination for DFA→regex can produce exponentially large expressions.
@@ -62,7 +65,7 @@ Kleene's Theorem states that the three models — DFAs, NFAs, and regular expres
   answer: true
   explanation: "This is an important nuance: Kleene's theorem guarantees equivalence in expressive power (what languages can be described), not in representation size or efficiency. Subset construction creates DFA states corresponding to subsets of NFA states — for an NFA with n states, the DFA may have up to 2^n states. This exponential blowup is real and matters for implementation. But the language accepted is unchanged: for every string the NFA accepts, the DFA accepts it, and vice versa. The theorem is about language equivalence, not about compact representation."
 
-- question: "Because DFAs, NFAs, and regular expressions most define the same class of languages, converting between them rarely significantly changes the size of the representation."
+- question: "Because DFAs, NFAs, and regular expressions define the same class of languages, converting between them rarely significantly changes the size of the representation."
   type: true-false
   answer: false
   explanation: "Kleene's theorem says nothing about size preservation — only about language equivalence. The conversions can produce dramatically different representation sizes. NFA → DFA (subset construction) can cause exponential blowup in states. DFA → regular expression (state elimination) can produce exponentially larger expressions. Regular expression → NFA (Thompson's construction) is relatively efficient (linear in expression size), but NFAs can be exponentially more concise than equivalent DFAs. These size differences matter enormously in practice, even though the languages represented are identical."

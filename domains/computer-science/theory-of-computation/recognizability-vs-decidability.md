@@ -25,6 +25,9 @@ status: validated
 ## Core Idea
 A language is decidable if and only if both it and its complement are Turing-recognizable. This gives a useful test: if a language is recognizable but its complement is not, it cannot be decidable. The class of Turing-recognizable languages (RE) and the class of co-RE languages (complements of RE) overlap exactly at the decidable languages. HALT_TM is in RE but not co-RE (its complement is not recognizable), confirming its undecidability. Understanding this landscape is essential for classifying computational problems.
 
+## How It's Best Learned
+Draw a 2×2 grid with rows "in RE?" and columns "in co-RE?". Place A_DFA (both), HALT_TM (RE only), E_TM (co-RE only), and EQ_TM (neither), and justify each with a recognizer or a reduction. Then write the parallel decider as alternating single steps of the two recognizers. Explain why running the first recognizer to completion before starting the second fails.
+
 ## Common Misconceptions
 - Thinking every recognizable language is decidable — recognizability is strictly weaker.
 - Confusing the complement of a language with the complement of a complexity class — co-RE is not the same as 'not RE'.

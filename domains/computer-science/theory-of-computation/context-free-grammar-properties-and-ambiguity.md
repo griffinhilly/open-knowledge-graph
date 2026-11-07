@@ -25,6 +25,9 @@ status: validated
 ## Core Idea
 A grammar is ambiguous if some string has multiple parse trees (different derivations). Left recursion (A → Aα | β) complicates top-down parsing. These properties affect compiler construction: ambiguous grammars must be disambiguated via precedence rules; left-recursive grammars require transformation for LL parsing. Analyzing and fixing these properties is essential for language design.
 
+## How It's Best Learned
+Draw both parse trees for id + id * id under E → E + E | E * E | id, then evaluate each with the ids set to 2, 3 and 4. One tree gives 20 and the other 14. Rewrite the grammar as E → E + T | T, T → T * F | F, F → id and confirm one tree remains. Then remove the left recursion from the E rules, giving E → T E′ and E′ → + T E′ | ε.
+
 ## Common Misconceptions
 - All unambiguous grammars are equally suitable for parsing; actually, LL and LR grammars have specific structural requirements.
 

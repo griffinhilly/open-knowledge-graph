@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Rice's theorem states that any non-trivial property of the language recognized by a Turing machine is undecidable. Non-trivial means the property holds for some languages but not others. This powerful result implies that properties like 'Is the language empty?', 'Is it finite?', or 'Is it regular?' are all undecidable.
 
+## How It's Best Learned
+Sort four questions about a machine M: "M has more than 100 states," "M halts on ε within 100 steps," "L(M) contains 0110," and "L(M) is finite." Only the last two depend on L(M) alone, so only they fall under Rice. Then write the reduction for "L(M) is infinite": given ⟨M, w⟩, build M' that runs M on w and, if M accepts, accepts its own input. L(M') is Σ\* or ∅.
+
+## Common Misconceptions
+- Rice's theorem makes every question about a machine's running behavior undecidable. ("Does M halt on ε within 100 steps?" is decidable by simulating 100 steps. Rice covers properties that depend only on the language L(M).)
+- Rice's theorem shows these properties are not even recognizable. (It gives undecidability only. Some such properties are recognizable: "L(M) is nonempty" can be recognized by running M on all strings in parallel.)
+- The question "Is L(M₀) empty?" is undecidable for a particular fixed machine M₀. (For one fixed machine the answer is a fixed yes or no, so a machine that prints that answer decides it. Rice's theorem concerns deciding the property for every machine given as input.)
+
 ## Questions
 
 ```yaml

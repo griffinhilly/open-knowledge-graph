@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Hardness of approximation studies which optimization problems resist good approximations unless P=NP. Using the PCP (probabilistically checkable proofs) theorem, one proves problems cannot be approximated better than specific thresholds: vertex cover cannot be approximated better than 1.36, max clique not better than n^ε for any ε > 0. This shows approximation hardness is orthogonal to decision hardness—some NP-hard problems have arbitrary approximations, others have tight inapproximability barriers.
 
+## How It's Best Learned
+Work one gap reduction by hand. From a graph G with n vertices, build a complete weighted graph: edges of G cost 1, and non-edges cost αn + 1. If G has a Hamiltonian cycle, the best tour costs n. Otherwise every tour uses a non-edge and costs more than αn. So an α-approximation for general TSP would decide Hamiltonian cycle. Then check which weights break the triangle inequality.
+
+## Common Misconceptions
+- A vertex cover bound of 1.36 means no algorithm beats a ratio of 1.36 on any instance. (The bound is a worst-case statement about guarantees over all inputs. Many individual instances are solved exactly or nearly so.)
+- Inapproximability results are unconditional. (Most assume P ≠ NP, and some assume stronger conjectures such as the Unique Games Conjecture. If P = NP, these problems could be solved exactly in polynomial time.)
+- The PCP theorem says a verifier reading a few bits of a proof is certain to be right. (The verifier reads a constant number of randomly chosen bits. Correct proofs of true claims are accepted, and for false claims every proof is rejected with probability at least one half.)
+
 ## Questions
 
 ```yaml

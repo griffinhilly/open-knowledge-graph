@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The space hierarchy theorem states that for space-constructible f(n) ≥ log n, DSPACE(f(n)) ⊂ DSPACE(f(n) log f(n)). Unlike time (which requires quadratic growth), space only needs logarithmic growth because space is 'reusable'—the machine can overwrite previous values. The theorem shows space classes strictly increase even with tighter bounds than time, but the proof technique differs fundamentally: verifying space usage requires tracking maximum usage, not cumulative cost.
 
+## How It's Best Learned
+Write out the diagonal machine D step by step. On input w, read w as ⟨M⟩ followed by padding, mark off the larger space budget, and simulate M on w inside that region. Reject if M tries to leave the region or runs longer than it has configurations there; otherwise flip M's answer. Then explain why padding matters: on long enough inputs, M's space need fits inside D's region.
+
+## Common Misconceptions
+- Any extra space gives new power, so DSPACE(n) is strictly smaller than DSPACE(2n). (Constant factors do not count. A machine can pack several cells into one by enlarging its tape alphabet, so DSPACE(n) = DSPACE(2n).)
+- The space hierarchy theorem settles L versus P, or P versus PSPACE. (It separates space classes from each other, giving results such as NL ⊊ PSPACE. It says nothing direct about time classes, so those questions stay open.)
+- The theorem holds for any growth function f. (The diagonal machine must mark off its space budget before simulating, which is why the theorem requires f to be space-constructible.)
+
 ## Questions
 
 ```yaml

@@ -20,7 +20,15 @@ status: validated
 # RP and coRP Complexity Classes
 
 ## Core Idea
-RP (randomized polynomial time) allows one-sided error: if x ∈ L, accept with probability ≥ 1/2; if x ∉ L, always reject (no false negatives, possibly false positives). coRP is the complement. Both are contained in BPP. RP is the probabilistic analog of NP; coRP to coNP. These classes model practical algorithms where false answers only occur in one direction and are amplifiable via repetition. RP and coRP provide finer granularity than BPP for understanding randomized algorithm error structures.
+RP (randomized polynomial time) allows one-sided error: if x ∈ L, accept with probability ≥ 1/2; if x ∉ L, always reject (no false positives, possibly false negatives). coRP is the complement. Both are contained in BPP. RP is the probabilistic analog of NP; coRP to coNP. These classes model practical algorithms where false answers only occur in one direction and are amplifiable via repetition. RP and coRP provide finer granularity than BPP for understanding randomized algorithm error structures.
+
+## How It's Best Learned
+Draw a 2×2 grid with rows "true answer yes / no" and columns "output accept / reject." Shade the cells where each class may err: RP errs only in (yes, reject), coRP only in (no, accept), BPP in both. Place Miller-Rabin in the grid for PRIMES. Then compute amplification: if each run accepts a yes-instance with probability at least 1/2, ten runs all reject with probability at most 1/1024.
+
+## Common Misconceptions
+- When an RP algorithm says "no," that answer is certain. (The certain answer is "yes," since no-instances are never accepted. A "no" may be a false negative on a yes-instance.)
+- RP is amplified with a majority vote, the same way as BPP. (A yes-instance may be accepted on only half the runs, so a majority vote can fail. Because any acceptance is correct, accept if any run accepts; k runs leave error at most (1/2)^k.)
+- coRP is the set of languages that are not in RP. (coRP is the class of complements of RP languages. A language can be in both, and whether RP equals coRP is open.)
 
 ## Questions
 
@@ -29,11 +37,11 @@ RP (randomized polynomial time) allows one-sided error: if x ∈ L, accept with 
   type: multiple-choice
   options:
     - "RP — the algorithm allows false positives (claiming prime when composite) but never false negatives"
-    - "coRP — the algorithm has no false negatives (composite → always says composite) but allows false positives"
+    - "coRP — the algorithm has no false negatives (prime → always says prime) but allows false positives"
     - "BPP — the algorithm has two-sided error with error probability below 1/2"
     - "P — primality testing is known to run in deterministic polynomial time"
   answer: 1
-  explanation: "The Miller-Rabin test is a coRP algorithm. coRP requires: if the true answer is 'yes' (the number is prime), always output 'yes' — no false negatives. But if the true answer is 'no' (the number is composite), you might incorrectly output 'yes' — false positives allowed. Miller-Rabin satisfies exactly this: it never calls a composite number prime (no false negatives), but it might rarely call a composite number prime (false positives possible). This makes it coRP, not RP (which is the mirror: no false positives, possible false negatives)."
+  explanation: "The Miller-Rabin test is a coRP algorithm. coRP requires: if the true answer is 'yes' (the number is prime), always output 'yes' — no false negatives. But if the true answer is 'no' (the number is composite), you might incorrectly output 'yes' — false positives allowed. Miller-Rabin satisfies exactly this: it never calls a prime number composite (no false negatives), but it might rarely call a composite number prime (false positives possible). This makes it coRP, not RP (which is the mirror: no false positives, possible false negatives)."
 
 - question: "An RP algorithm runs on input x and outputs 'yes'. What can you conclude with certainty?"
   type: multiple-choice

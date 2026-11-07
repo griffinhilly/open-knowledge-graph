@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 The polynomial hierarchy (PH) generalizes P and NP by permitting multiple alternations of existential (∃) and universal (∀) quantifiers in polynomial time. Σ₁^P = NP (∃-quantified), Π₁^P = coNP (∀-quantified), Σ₂^P adds ∃∀ conditions. The hierarchy is believed infinite and contained in PSPACE. If any level collapses (Σᵢ^P = Πᵢ^P), the entire hierarchy collapses to that level. PH captures all polynomial-time problems expressible with bounded quantifier depth.
 
+## How It's Best Learned
+Build a three-row table: SAT for Σ₁^P (∃x R), tautology for Π₁^P (∀x R), and minimum equivalent formula for Σ₂^P (∃F' ∀x F'(x) = F(x)). Write each as a quantified sentence over a polynomial-time check R. Then negate the Σ₂^P sentence to get its Π₂^P form. Finally, show how an NP machine guesses F' and asks an NP oracle for a counterexample x.
+
+## Common Misconceptions
+- Σ₂^P is just NP with a longer certificate. (The ∀ part requires checking a condition for every y, and no short certificate is known for that, so Σ₂^P is believed to be strictly larger than NP.)
+- An NP oracle and a coNP oracle give different classes. (An oracle answers yes or no, so the machine learns membership in the complement too; NP^coNP equals NP^NP, which equals Σ₂^P.)
+- PH and PSPACE are the same thing, because both use alternating quantifiers. (Each level of PH has a fixed number of alternations, while PSPACE allows polynomially many, as in TQBF. PH ⊆ PSPACE is known, and equality is open.)
+- A collapse of PH would mean P = NP. (A collapse can occur at a higher level. If NP = coNP, PH collapses to NP, which still could differ from P.)
+
 ## Questions
 
 ```yaml

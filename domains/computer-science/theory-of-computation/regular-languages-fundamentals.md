@@ -33,6 +33,14 @@ status: validated
 ## Core Idea
 A language is regular if and only if it is recognized by some finite automaton (equivalently, expressible as a regular expression, or describable by a right-linear grammar). Regular languages form the simplest class in the Chomsky hierarchy and are fundamental to pattern matching and lexical analysis.
 
+## How It's Best Learned
+Describe one language, "strings over {a, b} that contain ab," in three forms: the regular expression (a|b)\*ab(a|b)\*, a 3-state DFA, and the grammar S → aS | bS | aA, A → bB, B → aB | bB | ε. Trace bab through each form. Then try to draw a DFA for {aⁿbⁿ} and notice that each count of a's seems to need its own state.
+
+## Common Misconceptions
+- An infinite language cannot be regular, because a finite automaton has finite memory. (Many infinite languages are regular, such as a\* or all strings containing ab. The limit is on what the machine must remember, not on how many strings the language has.)
+- Any language that sits inside a regular language is regular. (Σ\* is regular, yet it contains {aⁿbⁿ}, which is not. A subset of a regular language can fall outside the class.)
+- The regex syntax in programming languages describes exactly the regular languages. (Features such as backreferences can match patterns like a repeated word, which no finite automaton can recognize. Formal regular expressions use only union, concatenation and Kleene star.)
+
 ## Questions
 
 ```yaml

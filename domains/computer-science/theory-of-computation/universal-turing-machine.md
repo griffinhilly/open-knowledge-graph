@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A universal Turing machine is a machine that can simulate any other Turing machine given an encoding of that machine and its input. This demonstrates that a single machine can perform any computation, a foundational concept in theoretical computer science and the basis for the Church-Turing thesis.
 
+## How It's Best Learned
+Encode a machine with one working state that flips bits as tuples: (q0,0 → q0,1,R), (q0,1 → q0,0,R), (q0,blank → accept). Put the encoding and the input 01 on paper. Then act as the UTM for three steps: read the current state and symbol, scan the encoding for the matching tuple, and apply its write, move and new state. The tape ends as 10. Notice that your own procedure never changed.
+
+## Common Misconceptions
+- A UTM needs more states to simulate a machine with more states. (The UTM's state set is fixed. It stores M's current state as a string on its tape, so M's size affects only tape use and running time.)
+- A UTM can notice when the simulated machine is looping and report it. (It reproduces M's behavior, so if M loops, the UTM loops too. A loop detector that worked for every machine would decide the halting problem.)
+- The universal Turing machine proves the Church-Turing thesis. (The thesis links an informal idea of "computable" to Turing machines, so no theorem can prove it. The UTM shows that one Turing machine can run every other.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The diagonal argument proves there are uncomputable languages: list all TMs and strings; construct a language differing from the i-th TM's language on the i-th string. This language cannot be recognized by any TM. Diagonalization, adapted from Cantor's set theory, establishes fundamental limits: computation is countable but languages are uncountable.
 
+## How It's Best Learned
+Build the table yourself for four made-up machines and four strings: rows M₁ to M₄, columns s₁ to s₄, filled with 0s and 1s. Flip the diagonal to get the first four bits of D, then check row by row where D disagrees with each machine. Next, run the same steps on a list of decimal expansions, the textbook form of Cantor's argument for the reals, to see that only the domain changes.
+
+## Common Misconceptions
+- A cleverer machine, not yet on the list, could recognize D. (The list already contains every Turing machine. Any machine for D would be some Mᵢ, and D differs from the language of Mᵢ on sᵢ.)
+- D is unrecognizable because it is too complicated to describe. (D has a short, exact definition. It escapes every machine because of how it was built against the list, not because it is hard to state.)
+- The diagonal argument shows that a given practical problem is uncomputable. (It exhibits one language and shows that unrecognizable languages exist. A specific problem needs its own proof, often a reduction from a known undecidable problem.)
+
 ## Questions
 
 ```yaml

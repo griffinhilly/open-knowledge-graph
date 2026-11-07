@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A derivation is a sequence of rule applications producing a string from the start symbol. A parse tree is a hierarchical representation of this derivation. A grammar is ambiguous if some string has multiple distinct parse trees (or leftmost derivations), which complicates parsing and semantics.
 
+## How It's Best Learned
+Use the grammar S → SS | a and the string aaa. Draw both parse trees, then write the leftmost derivation for each: S ⇒ SS ⇒ SSS ⇒ aSS ⇒ aaS ⇒ aaa, and S ⇒ SS ⇒ aS ⇒ aSS ⇒ aaS ⇒ aaa. Two leftmost derivations match two trees. Then write a rightmost derivation for the first tree and see that it gives the same tree in a different order.
+
+## Common Misconceptions
+- Two different derivations of a string show that the grammar is ambiguous. (Many derivations can share one parse tree and differ only in the order of expansion. Ambiguity needs two distinct parse trees, or two distinct leftmost derivations.)
+- Any ambiguous grammar can be fixed by rewriting it with precedence levels. (Some context-free languages are inherently ambiguous, so every grammar for them is ambiguous. {aⁱbʲcᵏ : i = j or j = k} is a standard example.)
+- A program could check any given CFG for ambiguity. (Whether a context-free grammar is ambiguous is undecidable in general.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ A derivation is a sequence of rule applications producing a string from the star
     - "The grammar is ambiguous — the same string has more than one valid structural interpretation"
     - "This is expected and harmless because both parse trees produce the same evaluated result"
   answer: 2
-  explanation: "When a single string has two or more distinct parse trees under the same grammar, the grammar is ambiguous. The two trees for 'a + a × a' correspond to (a + a) × a and a + (a × a) — different structures that assign different meanings to the same token sequence. Option D is the critical misconception: the two trees do NOT produce the same result. (1 + 1) × 1 = 2, while 1 + (1 × 1) = 2 here by coincidence, but structurally they represent different computations. In a compiler, ambiguity means the program has multiple possible meanings, which is unacceptable."
+  explanation: "When a single string has two or more distinct parse trees under the same grammar, the grammar is ambiguous. The two trees for 'a + a × a' correspond to (a + a) × a and a + (a × a) — different structures that assign different meanings to the same token sequence. Option D is the critical misconception: the two trees do NOT produce the same result. With a = 2, (2 + 2) × 2 = 8, while 2 + (2 × 2) = 6, so the two structures represent different computations. In a compiler, ambiguity means the program has multiple possible meanings, which is unacceptable."
 
 - question: "What is the key difference between 'an ambiguous grammar' and 'an inherently ambiguous language'?"
   type: multiple-choice

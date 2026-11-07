@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 BPP is the class of languages decided by a probabilistic PTM in polynomial time with two-sided error at most 1/3 (amplifiable to any ε > 0 via repetition). BPP trivially contains P. It is widely believed (but unproven) that BPP ⊆ NP and BPP ⊆ P with high probability, though NP ⊆ BPP would cause PH to collapse, suggesting BPP is 'small' relative to NP. BPP captures practical randomized algorithms where error probability is controllable and output distribution matters.
 
+## How It's Best Learned
+Compute amplification by hand. With error 1/3 per run, a majority of 3 runs is wrong with probability 3·(1/3)²·(2/3) + (1/3)³ = 7/27, already below 1/3. Five runs give 51/243, about 0.21. Then redo the 3-run case with error exactly 1/2 and see that the majority vote stays at 1/2, which is why BPP needs a gap below 1/2.
+
+## Common Misconceptions
+- A BPP algorithm may answer wrongly on some inputs as long as it is right on most inputs. (The error bound must hold for every input. The probability is over the machine's coin flips, not over a choice of inputs.)
+- Any error below 1/2 can be amplified with a modest number of runs. (The gap from 1/2 must be at least an inverse polynomial in the input size. An error of 1/2 − 2⁻ⁿ would need exponentially many repetitions.)
+- The proof that primality testing is in P settled that BPP equals P. (It removed the need for randomness in one problem. Whether BPP equals P is still open.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ BPP is the class of languages decided by a probabilistic PTM in polynomial time 
   type: multiple-choice
   options:
     - "Every known BPP algorithm has eventually been converted to an equivalent deterministic polynomial algorithm"
-    - "Under plausible circuit complexity assumptions (specifically, that strong one-way functions exist), pseudorandom generators can simulate BPP algorithms deterministically in polynomial time"
+    - "Under plausible circuit complexity assumptions (specifically, that some problem in exponential time requires exponential-size circuits), pseudorandom generators can simulate BPP algorithms deterministically in polynomial time"
     - "The polynomial hierarchy would collapse if BPP ≠ P, which is a known impossibility"
     - "No problem has ever been proven to require randomness — all BPP algorithms are already deterministic in disguise"
   answer: 1

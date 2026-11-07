@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The class of regular languages is closed under union, intersection, complement, concatenation, Kleene star, reversal, and homomorphism. These closure properties mean that operations on regular languages always yield regular languages, which is crucial for language composition and algorithm design.
 
+## How It's Best Learned
+Build one product DFA by hand: "even number of a's" (two states) times "ends in b" (two states) over {a, b}, giving four states. Then change only the accepting set to get the union, the intersection, and the difference from that same machine. Next, use closure in reverse: intersect "equal numbers of a's and b's" with a*b* to get {aⁿbⁿ}, which shows the first language is not regular.
+
+## Common Misconceptions
+- Any subset of a regular language is regular. ({aⁿbⁿ} is a subset of the regular language a*b*, but it is not regular.)
+- If L₁ ∪ L₂ is regular, then L₁ and L₂ must be regular. (Closure only works in one direction. A nonregular language and its complement have the union Σ*, which is regular.)
+- Regular languages are closed under union, so a union of infinitely many regular languages is regular. (Closure covers finitely many operations. {aⁿbⁿ} is the union of the infinitely many one-string languages {aⁿbⁿ} for each n, and it is not regular.)
+
 ## Questions
 
 ```yaml

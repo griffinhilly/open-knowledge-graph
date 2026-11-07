@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 DFA membership testing is O(n) time: simulate the DFA on input, following transitions. NFA simulation requires tracking active states (subset construction on-the-fly) or precompiling to DFA. These algorithms are foundational for regex engines, lexical analysis in compilers, and pattern matching in text processing.
 
+## How It's Best Learned
+Use the 4-state NFA for "third symbol from the end is a" and simulate it on aabb in a table, one row per symbol. The active sets are {q0}, {q0,q1}, {q0,q1,q2}, {q0,q2,q3}, {q0,q3}, so the string is accepted. Then run the full subset construction on the same NFA and count its 8 reachable DFA states. Compare the per-symbol work of each method.
+
+## Common Misconceptions
+- A DFA with more states takes longer to process each symbol. (Each symbol costs one transition lookup, whatever the number of states. The state count affects memory and construction time.)
+- Converting an NFA to a DFA first is the faster choice in every case. (The subset construction can produce up to 2ˢ states. For an NFA run once on a short input, tracking the active set directly can cost less.)
+- A backtracking regex engine runs in linear time because its patterns describe regular languages. (Backtracking follows one path at a time and can take exponential time on some patterns and inputs. Tracking the set of active states, as in Thompson's method, keeps the time linear in the input length for a fixed pattern.)
+
 ## Questions
 
 ```yaml

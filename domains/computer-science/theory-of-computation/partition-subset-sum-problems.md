@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Partition asks: can a set of integers be divided into two subsets with equal sum? Subset sum asks: given a set and target, does a subset sum to the target? Both are NP-complete but admit pseudo-polynomial algorithms via dynamic programming in O(n·S) time where S is the sum. This illustrates how NP-complete problems vary: partition has no PTAS (polynomial-time approximation scheme), but knapsack does. These problems show hardness is nuanced—NP-completeness is not the end of analysis.
 
+## How It's Best Learned
+Fill the subset-sum table by hand for {3, 1, 4, 2} with target 5, tracking the reachable sums up to 5 after each item: {0, 3}, then {0, 1, 3, 4}, then {0, 1, 3, 4, 5}, then {0, 1, 2, 3, 4, 5}. The total is 10, so this also solves Partition: {1, 4} against {3, 2}. Then multiply every number by 1000. The table grows 1000-fold while each number gains about ten bits.
+
+## Common Misconceptions
+- The O(n·S) algorithm puts Subset Sum in P. (Running time is measured against input length, and S takes only about log₂ S bits to write. The algorithm is exponential in that length.)
+- Partition is easier than Subset Sum because the target is fixed. (Subset Sum reduces to Partition by adding padding elements, so Partition is NP-complete too.)
+- Placing the numbers in decreasing order, each on the lighter side, finds an equal split when one exists. (For {3, 3, 2, 2, 2} this gives 7 against 5, though {3, 3} and {2, 2, 2} split evenly.)
+- Every NP-complete problem about numbers has a pseudo-polynomial algorithm. (Strongly NP-complete problems such as 3-PARTITION stay NP-hard when the numbers are small, so they have none unless P = NP.)
+
 ## Questions
 
 ```yaml

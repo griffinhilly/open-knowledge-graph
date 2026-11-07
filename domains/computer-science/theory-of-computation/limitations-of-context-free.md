@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Context-free languages cannot recognize dependencies across three or more independently nested groups (e.g., {aⁿbⁿcⁿ}). The pumping lemma for CFLs establishes non-context-free languages. These limitations motivate even more powerful models like Turing machines.
 
+## How It's Best Learned
+Work one pumping proof through every case. For aᵖbᵖcᵖ, list where vxy can sit given |vxy| ≤ p: inside one block, or across the a–b or b–c boundary. With i = 2, each case either puts symbols out of order or raises at most two of the three counts. Then reach the same result by closure: intersect "equal numbers of a, b and c" with a*b*c*.
+
+## Common Misconceptions
+- Any language with three matched groups of symbols is not context-free. ({aⁿbⁿcᵐ} and {aⁿbᵐcᵐ} are context-free. The trouble comes when all three counts must match, or when dependencies cross, as in {aⁿbᵐcⁿdᵐ}.)
+- In a pumping proof, you choose how the string splits into uvxyz. (The split is the adversary's choice. You must show that every split with |vxy| ≤ p and |vy| ≥ 1 fails for some i.)
+- If a language satisfies the pumping lemma, it is context-free. (The lemma gives a necessary condition, not a sufficient one. Some non-context-free languages satisfy it, and Ogden's lemma or closure arguments are then needed.)
+
 ## Questions
 
 ```yaml

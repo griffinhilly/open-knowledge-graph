@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A linear bounded automaton (LBA) is a Turing machine whose read-write head cannot move beyond O(n) cells, bounding working memory linearly in input size. LBAs recognize exactly context-sensitive languages. Unlike Turing machines, it is unknown whether deterministic and nondeterministic LBAs recognize the same classes—a fundamental open problem. This contrasts with finite automata (where DFA = NFA) and suggests LBAs occupy an intermediate level of computational universality.
 
+## How It's Best Learned
+Design an LBA for {ww} that uses only the input cells. First find the middle by marking one symbol at the left end, then one at the right end, and repeating, rejecting if the length is odd. Then compare the two halves symbol by symbol, crossing off matches. Finally, count configurations for an input of length n: at most |Q| · n · |Γ|ⁿ.
+
+## Common Misconceptions
+- An LBA can only read its input, not write on it. (It reads, writes and moves both ways. The limit is how many cells it may use, not what it may do with them.)
+- Allowing c · n cells gives more power than allowing exactly n. (A larger tape alphabet can pack c cells into one, so any constant factor gives the same class of languages.)
+- Since DLBA versus NLBA is open, it is also unknown whether context-sensitive languages are closed under complement. (That question is settled: the Immerman–Szelepcsényi theorem shows NSPACE(n) is closed under complement. The deterministic-versus-nondeterministic question remains open.)
+
 ## Questions
 
 ```yaml
@@ -46,10 +54,10 @@ A linear bounded automaton (LBA) is a Turing machine whose read-write head canno
   answer: 1
   explanation: "An LBA has full Turing machine capabilities within its bounded region: it can read, write, and move in both directions freely. The constraint is purely spatial — the head cannot move beyond the O(n) cells delimited by the input's endmarkers. The 'linear bounded' refers to tape space, not time. The LBA is not read-only and is not restricted to unidirectional movement. This space restriction is what gives the LBA its intermediate position: less powerful than an unrestricted TM but more powerful than a pushdown automaton."
 
-- question: "An LBA is guaranteed to halt on every input, unlike a general Turing machine which may loop forever."
+- question: "Every LBA can be converted into an equivalent LBA that halts on every input, unlike a general Turing machine which may loop forever."
   type: true-false
   answer: true
-  explanation: "An LBA operates on a tape of size O(n). Because both the tape cells (finite, bounded by n) and the state set (finite) are finite, the total number of distinct LBA configurations is finite. If the LBA ever revisits an identical configuration (same state, same tape contents, same head position), it is in a detectable infinite loop. Since there are only finitely many configurations, any computation that hasn't halted within that count must be looping. This guaranteed termination makes the membership problem for context-sensitive languages decidable — unlike the undecidable membership problem for recursively enumerable languages."
+  explanation: "An LBA operates on a tape of size O(n). Because both the tape cells (finite, bounded by n) and the state set (finite) are finite, the total number of distinct LBA configurations is finite. If the LBA ever revisits an identical configuration (same state, same tape contents, same head position), it is in a detectable infinite loop. Since there are only finitely many configurations, any computation that hasn't halted within that count must be looping, so the LBA can count its steps and reject once the count is exceeded. This conversion to an always-halting machine makes the membership problem for context-sensitive languages decidable — unlike the undecidable membership problem for recursively enumerable languages."
 
 - question: "The language {ww | w ∈ {a,b}*} — strings consisting of a word followed by its exact copy — is context-free and can be recognized by a nondeterministic pushdown automaton."
   type: true-false
@@ -70,4 +78,4 @@ This memory restriction has a precise correspondence in the Chomsky hierarchy: L
 
 What makes LBAs theoretically fascinating is an open question that has resisted resolution for decades: **does nondeterminism help?** For finite automata, the answer is no — every NFA can be converted to a DFA recognizing the same language. For Turing machines, the answer is also no — a deterministic TM can simulate any nondeterministic TM (though possibly with exponential slowdown). But for LBAs, it is unknown whether deterministic LBAs (DLBAs) recognize the same class of languages as nondeterministic LBAs (NLBAs). This is the **LBA problem**, and its resolution would have profound implications for complexity theory, particularly the relationship between DSPACE(n) and NSPACE(n).
 
-The LBA occupies a unique position in the computational hierarchy. It is powerful enough to decide properties that context-free languages cannot express — like whether a string has the form ww (a word repeated twice), or whether three numbers encoded in a string satisfy a × b = c. Yet its bounded memory means every LBA computation is guaranteed to halt, unlike a general Turing machine that might loop forever. This guaranteed termination makes the membership problem for context-sensitive languages decidable — in contrast to the undecidable membership problem for recursively enumerable languages. LBAs thus represent a sweet spot: substantially more expressive than pushdown automata, yet tame enough that fundamental questions about their languages remain answerable.
+The LBA occupies a unique position in the computational hierarchy. It is powerful enough to decide properties that context-free languages cannot express — like whether a string has the form ww (a word repeated twice), or whether three numbers encoded in a string satisfy a × b = c. Yet its bounded memory means every LBA can be made to halt on all inputs, by counting steps up to the number of possible configurations, unlike a general Turing machine that might loop forever. This makes the membership problem for context-sensitive languages decidable — in contrast to the undecidable membership problem for recursively enumerable languages. LBAs thus represent a sweet spot: substantially more expressive than pushdown automata, yet tame enough that fundamental questions about their languages remain answerable.

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 NP contains languages decided by nondeterministic TMs in polynomial time. Equivalently, NP is languages where yes-instances admit polynomial-size certificates verifiable in polynomial time. Many practical hard problems (SAT, clique, TSP decision version) are NP. The P vs NP question asks: is guessing-and-checking as fast as deterministic solving? Most believe P ≠ NP, but it remains open.
 
+## How It's Best Learned
+Write verifiers. For SUBSET-SUM with numbers {3, 5, 9, 14} and target 17, the certificate {3, 14} is checked by one addition. Write the verifier in pseudocode, note its running time, and then do the same for CLIQUE and SAT. Finally, try to state what a short certificate for a "no" answer would look like, which shows why NP is defined by yes-instances only.
+
+## Common Misconceptions
+- A problem is in NP only if both yes and no answers have short certificates. (Only yes-instances need certificates. Languages whose no-instances have short certificates form co-NP.)
+- A nondeterministic machine works by guessing randomly or by running all branches on parallel hardware. (Nondeterminism is an acceptance rule: the machine accepts if some branch accepts. It involves no randomness and no physical parallelism.)
+- "Find the shortest tour" is an NP problem. (NP contains decision problems. The decision version, "is there a tour of length at most k?", is in NP, and the optimization version is studied through it.)
+- Every hard problem is in NP. (The halting problem is undecidable and so lies outside NP. NP is contained in PSPACE, and harder classes exist.)
+
 ## Questions
 
 ```yaml

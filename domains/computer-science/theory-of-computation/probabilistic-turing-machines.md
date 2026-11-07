@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A probabilistic Turing machine (PTM) is a nondeterministic TM where each branch is taken with specified probability. Unlike NTM (existential: accept if any branch succeeds), PTM explores branches stochastically. A PTM decides a language L with error probability ε if for x ∈ L it accepts with probability ≥ 1-ε and for x ∉ L it rejects with probability ≥ 1-ε. PTMs formalize randomized algorithms and enable analysis of error probability via amplification.
 
+## How It's Best Learned
+Draw a computation tree with three coin flips, label each of the 8 leaves accept or reject, and read it twice. As an NTM, it accepts if any leaf accepts. As a PTM, it accepts with probability equal to the fraction of accepting leaves. Then compute amplification by hand: with error 1/3, a majority of 3 runs is wrong with probability 7/27, and a majority of 5 with probability 51/243.
+
+## Common Misconceptions
+- A PTM can decide languages that no deterministic TM can. (A deterministic TM can try every coin sequence and compute the exact acceptance probability, so randomness does not extend what is decidable. The open questions concern running time.)
+- Any rule based on probability works, such as "accept with probability above 1/2." (With no fixed gap away from 1/2, the acceptance probability can sit barely above 1/2 and majority voting gains almost nothing. That rule defines the class PP, which contains NP and is believed much larger than BPP.)
+- A PTM is an NTM that happens to guess the right branch. (An NTM accepts if even one branch out of exponentially many accepts. For a PTM, one accepting branch has tiny weight, and only the fraction of accepting branches counts.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,11 @@ The pumping lemma states: if a language L is regular, then there exists a consta
 ## How It's Best Learned
 Work through proofs for standard non-regular languages (e.g., {aⁿbⁿ}). Understand the adversarial game: the pumping lemma chooses p, we choose z, the adversary chooses u, v, w.
 
+## Common Misconceptions
+- Showing that one split of z fails proves L is not regular. (The adversary chooses the split. You must show that every split with |uv| ≤ p and |v| > 0 fails for some i.)
+- I can pick a convenient value for p, such as p = 5. (The pumping length is unknown to you. Your string must be defined for an arbitrary p, as in z = aᵖbᵖ.)
+- The contradiction always comes from pumping up with i = 2. (Sometimes only pumping down works. For {aⁱbʲ : i > j} with z = aᵖ⁺¹bᵖ, pumping up stays in L, but i = 0 leaves at most p a's, so the string leaves L.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +42,7 @@ Work through proofs for standard non-regular languages (e.g., {aⁿbⁿ}). Under
     - "Nothing about regularity — the pumping lemma can only prove non-regularity, not regularity"
     - "L may or may not be regular, and a different proof technique is needed to decide"
   answer: 2
-  explanation: "The pumping lemma is a necessary but not sufficient condition for regularity. Passing it does not prove a language is regular — some non-regular languages happen to satisfy the conditions. To prove regularity, you must construct a DFA, NFA, or regular expression. The pumping lemma is a one-directional tool: it can only establish non-regularity by finding a string that cannot be pumped while remaining in L. (Note: options 2 and 3 are both essentially correct — option 3 is the most precise statement.)"
+  explanation: "The pumping lemma is a necessary but not sufficient condition for regularity. Passing it does not prove a language is regular — some non-regular languages happen to satisfy the conditions. To prove regularity, you must construct a DFA, NFA, or regular expression. The pumping lemma is a one-directional tool: it can only establish non-regularity by finding a string that cannot be pumped while remaining in L."
 
 - question: "To prove L = {aⁿbⁿ | n ≥ 0} is not regular, you choose z = aᵖbᵖ. Given the constraint |uv| ≤ p, why must the substring v consist entirely of a's?"
   type: multiple-choice
