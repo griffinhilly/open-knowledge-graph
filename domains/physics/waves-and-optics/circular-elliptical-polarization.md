@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Polarization describes the orientation of the electric field oscillation. Linear polarization confines the field to a single direction. Circular polarization occurs when two perpendicular components have equal amplitude and 90° phase difference; the field vector rotates as the wave travels. Elliptical polarization is the general case with unequal amplitudes or non-90° phase differences. Malus's law governs transmission through polarizers.
 
+## How It's Best Learned
+Plot the field tip by hand from Eₓ = A cos ωt and E_y = B cos(ωt + φ), taking ωt every 45°. Do four cases: A = B with φ = 90° (circle), φ = 0° (line at 45°), A = 2B with φ = 90° (ellipse along x), and A = B with φ = 45° (tilted ellipse). Then check Malus's law at θ = 60°, which gives I₀/4.
+
+## Common Misconceptions
+- Equal amplitudes are enough for circular polarization. (The components also need a 90° phase difference; equal amplitudes at other phases give an ellipse, or a line at 0° or 180°.)
+- In circular polarization the field strength pulses up and down. (The field magnitude stays constant; only its direction rotates.)
+- A single polarizer can tell circular light from unpolarized light. (Both pass half their intensity at every polarizer angle; a quarter-wave plate is needed to separate them.)
+- Malus's law gives the transmission of unpolarized light through a polarizer. (Unpolarized light passes at half intensity whatever the angle; the cos²θ rule applies to light that is already linearly polarized.)
+
 ## Questions
 
 ```yaml

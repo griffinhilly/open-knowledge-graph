@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Acoustic impedance Z = ρv (product of density and wave speed) determines how strongly a medium resists wave motion. Impedance mismatch at boundaries creates partial reflection; impedance matching minimizes reflection losses.
 
+## How It's Best Learned
+Compute Z = ρv for air, water and steel in a small table, then use the normal-incidence intensity reflection R = ((Z₂ − Z₁)/(Z₂ + Z₁))² on a few pairs. Start with Z₂ = 3Z₁: the amplitude ratio is 2/4 = 0.5, so R = 0.25 and 75% transmits. Then swap Z₁ and Z₂ to see that R stays the same.
+
+## Common Misconceptions
+- A wave reflects only when it goes into a denser medium. (Reflection depends on the mismatch in Z = ρv, so two media of very different density but matched impedance reflect little.)
+- Going from low to high impedance lets the wave through more easily. (At normal incidence the reflected energy fraction is the same in either direction across a given boundary.)
+- A large impedance mismatch absorbs the wave at the boundary. (The energy that does not transmit reflects back into the first medium; it is not lost at the interface.)
+
 ## Questions
 
 ```yaml

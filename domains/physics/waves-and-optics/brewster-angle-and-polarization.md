@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 At Brewster's angle θB = arctan(n₂/n₁), light reflected from a dielectric interface is completely polarized perpendicular to the plane of incidence (s-polarized). Light in the plane of incidence (p-polarized) is fully transmitted, with no reflection. This effect is exploited to eliminate reflections using polarizers at Brewster's angle.
 
+## How It's Best Learned
+Derive tan θB = n₂/n₁ yourself from Snell's law plus the condition that the reflected and refracted rays are 90° apart. Check it with glass (n = 1.5): θB ≈ 56.3°, the refraction angle is ≈ 33.7°, and the two sum to 90°. Then look at glare on a glossy table through polarized sunglasses and rotate them 90° to watch it dim and return.
+
+## Common Misconceptions
+- At Brewster's angle nothing reflects. (Only the p-polarized reflection drops to zero; s-polarized light still reflects, which is why the reflected beam is fully polarized.)
+- The transmitted beam at Brewster's angle is fully polarized too. (It carries all of the p light plus most of the s light, so it is only partly polarized.)
+- Brewster's angle is the same for every surface. (It depends on the index ratio: about 56° for air to glass and about 53° for air to water.)
+- Brewster's angle is another name for the critical angle. (The critical angle exists only going into a lower-index medium and gives total reflection; Brewster's angle exists in both directions and removes only p reflection.)
+
 ## Questions
 
 ```yaml

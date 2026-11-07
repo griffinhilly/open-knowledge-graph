@@ -1,0 +1,95 @@
+domains/physics/waves-and-optics/acoustic-impedance-mechanical.md	how	4	0	ok
+domains/physics/waves-and-optics/acoustic-impedance-mechanical.md	mis	6	0	ok
+domains/physics/waves-and-optics/acoustic-impedance-mechanical.md	old:ex	1	0	ok	NOTE (unfixed): "For mechanical and acoustic waves, ρv is always the formula" holds for plane waves (characteristic impedance); mildly overstated
+domains/physics/waves-and-optics/acoustic-pressure-and-amplitude.md	how	4	0	ok
+domains/physics/waves-and-optics/acoustic-pressure-and-amplitude.md	mis	8	0	ok
+domains/physics/waves-and-optics/acoustic-resonance-pipes.md	how	5	0	ok
+domains/physics/waves-and-optics/acoustic-resonance-pipes.md	mis	8	0	ok
+domains/physics/waves-and-optics/acoustic-resonance-strings.md	how	5	0	ok
+domains/physics/waves-and-optics/acoustic-resonance-strings.md	mis	6	0	ok
+domains/physics/waves-and-optics/acoustic-wave-speed-properties.md	how	4	0	ok
+domains/physics/waves-and-optics/acoustic-wave-speed-properties.md	mis	8	0	ok
+domains/physics/waves-and-optics/acoustic-wave-speed-properties.md	old:ex	1	1	fixed	train sentence was self-contradictory ("hear the train before you feel the rails"); now: an ear to the rail picks up the train before the sound arrives through the air
+domains/physics/waves-and-optics/birefringence-optical-crystals.md	how	4	0	ok
+domains/physics/waves-and-optics/birefringence-optical-crystals.md	mis	8	0	ok
+domains/physics/waves-and-optics/brewster-angle-and-polarization.md	how	5	1	fixed	overstated absolute: glare does not generally "vanish" when sunglasses are rotated (only near Brewster's angle); changed to "dim"
+domains/physics/waves-and-optics/brewster-angle-and-polarization.md	mis	8	0	ok
+domains/physics/waves-and-optics/bright-fringes-dark-fringes-spacing.md	how	4	0	ok
+domains/physics/waves-and-optics/bright-fringes-dark-fringes-spacing.md	mis	8	0	ok
+domains/physics/waves-and-optics/circular-elliptical-polarization.md	how	6	0	ok
+domains/physics/waves-and-optics/circular-elliptical-polarization.md	mis	8	0	ok
+domains/physics/waves-and-optics/circular-polarization-production.md	how	5	0	ok
+domains/physics/waves-and-optics/circular-polarization-production.md	mis	8	0	ok
+domains/physics/waves-and-optics/circular-polarization-production.md	old:ex	1	1	fixed	handedness "typically defined as counterclockwise looking toward the source" matches IEEE only; traditional optics texts use the opposite; now states both conventions
+domains/physics/waves-and-optics/compound-optical-systems.md	how	6	0	ok
+domains/physics/waves-and-optics/compound-optical-systems.md	mis	8	0	ok
+domains/physics/waves-and-optics/compound-optical-systems.md	old:ex	1	1	fixed	"increasing d from zero reduces the effective focal length" is backwards (power drops, f_eff grows); telescope clause rewritten to the afocal d = f1 + f2 case
+domains/physics/waves-and-optics/compound-optical-systems.md	old:q:2:explanation	1	1	fixed	deleted "If the intermediate image were virtual, the eyepiece could not form a final real image" (microscope final image is normally virtual; reasoning was wrong)
+domains/physics/waves-and-optics/constructive-destructive-interference.md	how	5	0	ok
+domains/physics/waves-and-optics/constructive-destructive-interference.md	mis	8	0	ok
+domains/physics/waves-and-optics/constructive-destructive-interference.md	old:q:3:explanation	1	0	ok	NOTE (unfixed): "noise-cancelling headphones ... cancelled sound energy is dissipated elsewhere" is loose physics
+domains/physics/waves-and-optics/critical-angle-derivation.md	how	6	0	ok
+domains/physics/waves-and-optics/critical-angle-derivation.md	mis	8	0	ok
+domains/physics/waves-and-optics/critical-angle-derivation.md	old:q:3:answer	1	1	fixed	"critical angle is the minimum angle of incidence at which TIR occurs" was keyed false while its explanation argued true; key set to true, explanation's first sentence aligned
+domains/physics/waves-and-optics/critical-angle-derivation.md	old:q:0:explanation	1	1	fixed	"steeper angle" for a larger critical angle; now "larger angle from the normal (closer to grazing)"
+domains/physics/waves-and-optics/critical-angle-derivation.md	old:ex	2	2	fixed	"every bend maintains the critical angle condition" (tight bends leak) -> gentle bends; "pool bottom looks silvery" -> underside of the water surface looks silvery
+domains/physics/waves-and-optics/critical-angle-total-internal-reflection-optical.md	how	5	0	ok
+domains/physics/waves-and-optics/critical-angle-total-internal-reflection-optical.md	mis	8	0	ok
+domains/physics/waves-and-optics/critical-angle-total-internal-reflection-optical.md	old:q:1:explanation	1	1	fixed	"TIR begins strictly above θc ... zero intensity in the normal direction" was muddled and contradicted Core Idea; now: grazing ray carries no power at θc, which is where total reflection sets in
+domains/physics/waves-and-optics/diffraction-and-huygen-principle.md	how	4	0	ok
+domains/physics/waves-and-optics/diffraction-and-huygen-principle.md	mis	8	0	ok
+domains/physics/waves-and-optics/diffraction-gratings-applications.md	how	5	0	ok
+domains/physics/waves-and-optics/diffraction-gratings-applications.md	mis	8	0	ok
+domains/physics/waves-and-optics/diffraction-gratings-applications.md	old:q:0:explanation	1	1	fixed	"from 500N to 1000N" -> "from 500m to 1000m"
+domains/physics/waves-and-optics/diffraction-gratings-applications.md	old:ex	1	1	fixed	higher-order intensity drop attributed to "energy spread across more maxima"; now the single-slit envelope
+domains/physics/waves-and-optics/diffraction-gratings-applications.md	old:q:2:explanation	1	0	ok	NOTE (unfixed): still lists "energy distributed across more maxima" alongside the envelope; envelope is the main cause
+domains/physics/waves-and-optics/diffraction-resolution-angular-separation.md	how	4	0	ok
+domains/physics/waves-and-optics/diffraction-resolution-angular-separation.md	mis	8	0	ok
+domains/physics/waves-and-optics/diffraction-resolution-angular-separation.md	old:q:1:answer	1	1	fixed	radio telescope key off by 100: 21 cm / 500 nm = 420,000, so D = 10 cm x 420,000 = 42 km; keyed option text and explanation corrected (was 4,200x and 420 m)
+domains/physics/waves-and-optics/dispersion-wavelength-dependent-refraction.md	how	5	0	ok
+domains/physics/waves-and-optics/dispersion-wavelength-dependent-refraction.md	mis	8	0	ok
+domains/physics/waves-and-optics/doppler-applications-astronomy.md	how	5	0	ok
+domains/physics/waves-and-optics/doppler-applications-astronomy.md	mis	8	0	ok
+domains/physics/waves-and-optics/doppler-applications-astronomy.md	old:q:2:explanation	1	0	ok	NOTE (unfixed): 0.5% at 0.1c and 13% at 0.5c are both correct if measured relative to the relativistic wavelength ratio (1.732 vs 1.5); 15% relative to classical; left as is
+domains/physics/waves-and-optics/doppler-applications-astronomy.md	old:ex	1	0	ok	NOTE (unfixed): says z > 6 quasars "require the relativistic [Doppler] treatment" while the next paragraph (correctly) says cosmological redshift is not Doppler; Q2's premise repeats this; needs a rewrite, not a minimal edit. Also "stars millions of light-years away" (individual stellar spectra are mostly Milky Way stars)
+domains/physics/waves-and-optics/doppler-effect-comprehensive.md	how	5	0	ok
+domains/physics/waves-and-optics/doppler-effect-comprehensive.md	mis	8	0	ok
+domains/physics/waves-and-optics/doppler-effect-comprehensive.md	old:q:2:question	1	1	fixed	typo "Dopinator" -> "denominator"
+domains/physics/waves-and-optics/doppler-shift-observer-motion.md	how	5	0	ok
+domains/physics/waves-and-optics/doppler-shift-observer-motion.md	mis	6	0	ok
+domains/physics/waves-and-optics/doppler-shift-observer-motion.md	old:core	1	1	fixed	"requires adding both effects" -> "multiplies the two Doppler factors"
+domains/physics/waves-and-optics/doppler-shift-observer-motion.md	old:ex	1	1	fixed	"This additive structure" contradicted "the total shift is the product"; -> "This combined structure"
+domains/physics/waves-and-optics/energy-flow-rate-intensity.md	how	5	0	ok
+domains/physics/waves-and-optics/energy-flow-rate-intensity.md	mis	8	0	ok
+domains/physics/waves-and-optics/energy-flow-rate-intensity.md	old:ex	1	1	fixed	"sound seems four times quieter when you double your distance" (perceived loudness does not fall 4x); now intensity drops to a quarter, about 6 dB
+domains/physics/waves-and-optics/far-field-diffraction-approximation.md	how	5	0	ok
+domains/physics/waves-and-optics/far-field-diffraction-approximation.md	mis	6	0	ok
+domains/physics/waves-and-optics/far-field-diffraction-approximation.md	old:core	1	1	fixed	far-field condition "aperture size / wavelength" -> "aperture size² / wavelength"
+domains/physics/waves-and-optics/far-field-diffraction-approximation.md	old:ex	2	2	fixed	1 mm slit: "far field beyond about 1 meter" -> a²/λ about 2 m, far field several meters away (matches Q3); removed "more widely separated" orders (more slits sharpen, do not move orders)
+domains/physics/waves-and-optics/far-field-diffraction-approximation.md	old:ex	1	0	ok	NOTE (unfixed): telescopes/microscopes meet the Fraunhofer condition because the lens forms the far-field pattern in its focal plane, not because "the aperture is small relative to image distances"; Core Idea's "applies for microscopy, telescopes" leans on the same reasoning
+domains/physics/waves-and-optics/fiber-optics-and-waveguides.md	how	5	0	ok
+domains/physics/waves-and-optics/fiber-optics-and-waveguides.md	mis	8	0	ok
+domains/physics/waves-and-optics/fiber-optics-and-waveguides.md	old:ex	2	2	fixed	guided rays hit the boundary "below the critical angle" -> beyond; "steeper than the critical angle" -> greater (from the normal); "lower-density material" -> lower-index material
+domains/physics/waves-and-optics/fiber-optics-and-waveguides.md	old:q:1:explanation	1	1	fixed	"lower-density material" -> "lower-index material"
+domains/physics/waves-and-optics/fraunhofer-diffraction-patterns.md	how	5	0	ok
+domains/physics/waves-and-optics/fraunhofer-diffraction-patterns.md	mis	8	0	ok
+domains/physics/waves-and-optics/fresnel-diffraction-near-field.md	how	5	0	ok
+domains/physics/waves-and-optics/fresnel-diffraction-near-field.md	mis	6	0	ok
+domains/physics/waves-and-optics/fresnel-diffraction-near-field.md	old:ex	1	1	fixed	straight edge: intensity at the geometric shadow line is 1/4 (not 1/2) of unobstructed; fringes lie on the lit side and intensity falls smoothly into the shadow
+domains/physics/waves-and-optics/fresnel-reflection-transmission.md	how	6	0	ok
+domains/physics/waves-and-optics/fresnel-reflection-transmission.md	mis	6	0	ok
+domains/physics/waves-and-optics/fresnel-reflection-transmission.md	old:q:1:explanation	2	2	fixed	"transmission amplitude goes to zero" -> transmitted power is zero (evanescent field remains); "glass-air interface" of fibers -> core-cladding interface. NOTE (unfixed): "Fresnel equations contain Snell's law as a special case" is loose
+domains/physics/waves-and-optics/fresnel-reflection-transmission.md	old:ex	2	2	fixed	fibers guide at the core-cladding boundary, not glass-air; "amplitude coefficients go to zero" -> zero transmitted power
+domains/physics/waves-and-optics/fresnel-zones-wavefront.md	how	5	0	ok
+domains/physics/waves-and-optics/fresnel-zones-wavefront.md	mis	6	0	ok
+domains/physics/waves-and-optics/fresnel-zones-wavefront.md	old:q:0:answer	1	1	fixed	zone plate does not "approximately double" the amplitude; each open odd zone adds about zone 1's amplitude, so it grows with the number of open zones (doubling applies to zone 1 alone); keyed option text and explanation corrected
+domains/physics/waves-and-optics/fresnel-zones-wavefront.md	old:q:4:answer	1	1	fixed	same "approximately doubling" error -> "raising the amplitude far above the unobstructed value"
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	how	5	0	ok
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	mis	6	0	ok
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	old:q:4:answer	1	1	fixed	even harmonics have a node (not an antinode) at the midpoint; contradicted the item's own explanation
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	old:q:1:explanation	1	1	fixed	closed end is a displacement node (pressure antinode), not a "pressure node"
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	old:ex	1	1	fixed	"the string is called a harmonic oscillator" -> the modes form the harmonic series. NOTE (unfixed): "Each harmonic has an additional node in the middle of the string" is ambiguous (odd harmonics have no midpoint node); "plucking near the bridge emphasizes them [even harmonics]" should be higher harmonics generally
+domains/physics/waves-and-optics/fundamental-frequency-and-overtones.md	old:core	1	1	fixed	"Overtones are integer multiples of the fundamental" overgeneralized (marimba bars, drums); now scoped to ideal strings and pipes
+domains/physics/waves-and-optics/geometric-optics-ray-approximation.md	how	5	0	ok
+domains/physics/waves-and-optics/geometric-optics-ray-approximation.md	mis	8	0	ok
+domains/physics/waves-and-optics/geometric-optics-ray-approximation.md	old:q:2:explanation	1	0	ok	NOTE (unfixed): fog coronas come from droplets around 10 μm, not "near the wavelength of light"

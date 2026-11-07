@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 When light travels from a denser to less dense medium, total internal reflection occurs when the incident angle exceeds the critical angle θc = arcsin(n₂/n₁). At this angle, the refracted ray would be 90°; beyond it, all light reflects. This phenomenon is essential for fiber optics and optical waveguides.
 
+## How It's Best Learned
+Build a table of θ₂ from sin θ₂ = 1.5 sin θ₁ for glass to air. θ₁ = 20° gives about 31°, 30° gives about 49°, 40° gives about 75°, and 41.8° gives 90°. At 45° the sine would be 1.06, so no refracted ray exists. Then aim a ray box into a semicircular acrylic block and watch the refracted ray flatten and vanish.
+
+## Common Misconceptions
+- Total internal reflection can happen going from air into glass at steep enough angles. (It needs travel toward a lower index; going into glass the ray bends toward the normal and always refracts.)
+- Below the critical angle all of the light passes through. (Some light reflects at every angle, and the reflected fraction rises sharply as θ₁ approaches θc.)
+- The critical angle is measured from the surface. (Like every angle in Snell's law, it is measured from the normal.)
+- The critical angle depends only on the material the light starts in. (It depends on the ratio n₂/n₁, so glass in water has a larger critical angle than glass in air.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ When light travels from a denser to less dense medium, total internal reflection
     - "The same — the critical angle depends only on the core index, not the cladding"
     - "Undefined — TIR cannot occur between glass and water"
   answer: 1
-  explanation: "The critical angle is θc = arcsin(n₂/n₁). With air cladding: arcsin(1.0/1.5) ≈ 41.8°. With water cladding: arcsin(1.33/1.5) ≈ 62.5°. A larger critical angle means light must hit the interface at a steeper angle to achieve TIR, making it harder to confine. The index *contrast* (n₁ − n₂) determines how tightly light is trapped — lower contrast means a larger critical angle and a narrower acceptance cone for the fiber."
+  explanation: "The critical angle is θc = arcsin(n₂/n₁). With air cladding: arcsin(1.0/1.5) ≈ 41.8°. With water cladding: arcsin(1.33/1.5) ≈ 62.5°. A larger critical angle means light must hit the interface at a larger angle from the normal (closer to grazing) to achieve TIR, making it harder to confine. The index *contrast* (n₁ − n₂) determines how tightly light is trapped — lower contrast means a larger critical angle and a narrower acceptance cone for the fiber."
 
 - question: "A diver shines a flashlight upward from underwater toward the surface. As the diver tilts the beam from straight-up toward horizontal, what happens at the critical angle?"
   type: multiple-choice
@@ -52,8 +61,8 @@ When light travels from a denser to less dense medium, total internal reflection
 
 - question: "The critical angle is the minimum angle of incidence at which total internal reflection occurs."
   type: true-false
-  answer: false
-  explanation: "The critical angle is the *minimum* angle at which TIR occurs only in the sense that TIR happens at angles *equal to or greater than* θc. Below the critical angle, light partially refracts and partially reflects. At the critical angle and above, all light reflects internally. So the critical angle is a lower threshold — TIR occurs for all angles ≥ θc, not just at the critical angle itself."
+  answer: true
+  explanation: "The critical angle is the *minimum* angle at which TIR occurs: TIR happens at angles *equal to or greater than* θc. Below the critical angle, light partially refracts and partially reflects. At the critical angle and above, all light reflects internally. So the critical angle is a lower threshold — TIR occurs for all angles ≥ θc, not just at the critical angle itself."
 
 - question: "Why does Snell's law 'have no solution' for the refracted angle when the incident angle exceeds the critical angle? What does this mean physically?"
   type: short-answer
@@ -69,4 +78,4 @@ At θ₂ = 90°, the refracted ray would travel exactly along the interface — 
 
 The key intuition is that total internal reflection is not a special phenomenon — it is simply what happens when refraction becomes geometrically impossible. The math doesn't give you a valid θ₂ above θc because sin θ₂ would need to exceed 1, which has no physical solution. Nature's response is to reflect all the light instead. Think of it as the boundary refusing to let light through.
 
-The practical consequence is striking: light trapped inside a glass fiber by total internal reflection can travel enormous distances with almost no loss, because it never escapes the sides of the fiber. Every bend in a fiber-optic cable maintains the critical angle condition, keeping the light bouncing internally from wall to wall. The same principle explains why a swimming pool bottom looks silvery when you look at it from a shallow angle underwater, and why diamonds are cut at angles that maximize total internal reflection — trapping light inside until it exits through the top face.
+The practical consequence is striking: light trapped inside a glass fiber by total internal reflection can travel enormous distances with almost no loss, because it never escapes the sides of the fiber. Gentle bends in a fiber-optic cable preserve the critical angle condition, keeping the light bouncing internally from wall to wall; tight bends break it and let light leak out. The same principle explains why the underside of a pool's water surface looks silvery when you look up at it at a shallow angle from underwater, and why diamonds are cut at angles that maximize total internal reflection — trapping light inside until it exits through the top face.

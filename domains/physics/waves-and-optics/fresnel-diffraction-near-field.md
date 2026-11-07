@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Fresnel diffraction occurs when source or observation point is near the diffracting aperture, requiring consideration of wavefront curvature. More complex than Fraunhofer diffraction, it involves Fresnel zones and Cornu spirals. Important for understanding diffraction near edges and apertures.
 
+## How It's Best Learned
+Count exposed zones with N = a²/(λz), where a is the aperture radius. For a = 1 mm and λ = 500 nm, N = 2/z with z in meters. At z = 2 m one zone is open and the center is bright; at z = 1 m two zones are open and the center is nearly dark. Then move a screen behind a laser-lit pinhole and watch the center flip.
+
+## Common Misconceptions
+- A near-field pattern is a blurred copy of the far-field one. (Its shape changes with distance, and the center behind a round hole can switch between bright and dark as the screen moves.)
+- A bigger round hole always gives a brighter center spot. (On axis, the center alternates as more zones open: an odd count tends toward bright, an even count toward dark.)
+- Fresnel and Fraunhofer diffraction follow different physics. (Both come from the same wave theory; the Fraunhofer pattern is the Fresnel result in the limit of large distance.)
+
 ## Questions
 
 ```yaml
@@ -67,5 +75,5 @@ The central bookkeeping tool is the **Fresnel zone** construction. Imagine drawi
 
 One striking consequence is the **Poisson bright spot** (also called the Arago spot): a circular obstacle should, by geometric reasoning, cast a dark shadow. But diffraction theory predicts — and experiments confirm — that a bright spot appears at the geometric center of the shadow, because all the wavelet paths around the edge of the obstacle are nearly equal in length and interfere constructively. This was a famous historical test of wave optics in the early nineteenth century, and it remains a vivid demonstration that near-field diffraction can produce intensity maxima exactly where shadows are geometrically expected.
 
-The **Cornu spiral** is the graphical tool for computing Fresnel diffraction amplitudes when dealing with straight edges rather than circular apertures. As you sweep the integration variable along the aperture, the amplitude vector traces a spiral in the complex plane (phasor space). The intensity at any observation point corresponds to the squared length of the chord connecting two points on the spiral. Near a sharp edge, the spiral's curling tail explains why the intensity doesn't simply snap from bright to dark — it oscillates with diminishing amplitude into the geometric shadow before settling to half the unobstructed intensity exactly at the edge. These oscillations (the bright and dark fringes near an edge) are the signature of Fresnel diffraction in everyday settings like the bright-dark fringe you can observe at the silhouette of a razor blade in coherent light.
+The **Cornu spiral** is the graphical tool for computing Fresnel diffraction amplitudes when dealing with straight edges rather than circular apertures. As you sweep the integration variable along the aperture, the amplitude vector traces a spiral in the complex plane (phasor space). The intensity at any observation point corresponds to the squared length of the chord connecting two points on the spiral. Near a sharp edge, the spiral's curling tail explains why the intensity doesn't simply snap from bright to dark — exactly at the geometric edge it is one quarter of the unobstructed intensity, it falls off smoothly into the shadow, and on the lit side it oscillates with diminishing amplitude. These oscillations (the bright and dark fringes near an edge) are the signature of Fresnel diffraction in everyday settings like the bright-dark fringe you can observe at the silhouette of a razor blade in coherent light.
 

@@ -22,7 +22,15 @@ status: validated
 # Doppler Effect for Moving Observers
 
 ## Core Idea
-When an observer moves toward a source at speed v_o, the observed frequency increases: f' = f(v_wave + v_o)/v_wave. Moving away decreases the frequency. The formula differs from source motion because the observer is moving relative to the wavefront spacing, not the wave itself. Combined source and observer motion requires adding both effects.
+When an observer moves toward a source at speed v_o, the observed frequency increases: f' = f(v_wave + v_o)/v_wave. Moving away decreases the frequency. The formula differs from source motion because the observer is moving relative to the wavefront spacing, not the wave itself. Combined source and observer motion multiplies the two Doppler factors.
+
+## How It's Best Learned
+Count crests. A 500 Hz source in air at 340 m/s lays down λ = 0.68 m. Run toward it at 34 m/s and you meet crests at 374/0.68 = 550 Hz; run away and you get 306/0.68 = 450 Hz. Then let the source move at 34 m/s instead. It gives about 556 Hz and 455 Hz, so the shifts differ.
+
+## Common Misconceptions
+- Moving toward the source shortens the wavelength you hear. (The wavelength in the air is unchanged; you meet the crests more often.)
+- An observer moving at the speed of sound runs into a breakdown like a sonic boom. (Observer speed sits in the numerator: moving away at v_wave gives f′ = 0 because no crests catch up, and moving toward at v_wave gives 2f.)
+- Any motion of the observer shifts the frequency. (Only the part of the velocity along the line to the source counts; moving sideways past at close range gives little shift at that moment.)
 
 ## Questions
 
@@ -71,4 +79,4 @@ Think of the crests as equally spaced mile markers on a highway. If you stand st
 
 The important conceptual distinction is between observer motion and source motion. When the source moves, it compresses the wavefronts ahead of it and stretches them behind, changing the wavelength itself. When the observer moves, the wavelength is unchanged — the observer simply sweeps through crests at a different rate. Both scenarios change the observed frequency, but through different physical mechanisms, so their formulas have different structure. For source motion: f' = f · v_wave / (v_wave ∓ v_s). For observer motion: f' = f · (v_wave ± v_o) / v_wave. The formulas look similar but are not symmetric — substituting equal speeds for source versus observer gives slightly different observed frequencies.
 
-When both source and observer move simultaneously, combine both effects: f' = f · (v_wave ± v_o) / (v_wave ∓ v_s). The sign rule is always the same: use the upper sign when motion closes the gap (observer toward source, or source toward observer) and the lower sign when motion opens it. This additive structure makes physical sense — both effects independently shift how many crests per second reach the observer, so the total shift is the product of the two factors.
+When both source and observer move simultaneously, combine both effects: f' = f · (v_wave ± v_o) / (v_wave ∓ v_s). The sign rule is always the same: use the upper sign when motion closes the gap (observer toward source, or source toward observer) and the lower sign when motion opens it. This combined structure makes physical sense — both effects independently shift how many crests per second reach the observer, so the total shift is the product of the two factors.

@@ -24,7 +24,15 @@ status: validated
 # Fundamental Frequency and Overtones
 
 ## Core Idea
-The fundamental frequency is the lowest resonant frequency of an object. Overtones (harmonics) are integer multiples of the fundamental. The presence and relative amplitudes of overtones determine the timbre or tone quality of an instrument: a pure tone has only the fundamental, while musical instruments produce many overtones simultaneously.
+The fundamental frequency is the lowest resonant frequency of an object. For ideal strings and pipes, overtones (harmonics) are integer multiples of the fundamental. The presence and relative amplitudes of overtones determine the timbre or tone quality of an instrument: a pure tone has only the fundamental, while musical instruments produce many overtones simultaneously.
+
+## How It's Best Learned
+List the resonances for a 110 Hz fundamental: a string gives 110, 220, 330, 440 Hz, and a closed pipe gives 110, 330, 550 Hz. Name the first overtone in each case. Then pluck a guitar string while touching its midpoint lightly; the note jumps an octave to 2f₁. A phone spectrum app shows the peaks of a sung note against a tuning fork's single peak.
+
+## Common Misconceptions
+- The first overtone and the first harmonic are the same thing. (The first harmonic is the fundamental; the first overtone is the next resonance, which is the second harmonic on a string and the third in a closed pipe.)
+- A plucked string vibrates in one harmonic at a time. (It vibrates in many modes at once, and its shape at any moment is the sum of them.)
+- The loudest frequency in a sound sets its pitch. (Perceived pitch usually tracks the fundamental even when an overtone is louder, and listeners still hear that pitch when the fundamental is filtered out.)
 
 ## Questions
 
@@ -47,7 +55,7 @@ The fundamental frequency is the lowest resonant frequency of an object. Overton
     - "Only even-numbered harmonics: 2f₁, 4f₁, 6f₁ ..."
     - "Only the fundamental frequency f₁, with no overtones"
   answer: 1
-  explanation: "A closed-open pipe must have a pressure node at the closed end and an antinode at the open end. This boundary condition is satisfied only when the pipe length equals an odd number of quarter-wavelengths (L = λ/4, 3λ/4, 5λ/4, ...), corresponding to f₁, 3f₁, 5f₁ — odd harmonics only. Open pipes and strings support all integer harmonics (L = nλ/2). This is why the clarinet sounds distinctly different from the flute: its overtone spectrum contains only the odd-harmonic ladder, producing its characteristic hollow, woody timbre."
+  explanation: "A closed-open pipe must have a displacement node at the closed end and a displacement antinode at the open end. This boundary condition is satisfied only when the pipe length equals an odd number of quarter-wavelengths (L = λ/4, 3λ/4, 5λ/4, ...), corresponding to f₁, 3f₁, 5f₁ — odd harmonics only. Open pipes and strings support all integer harmonics (L = nλ/2). This is why the clarinet sounds distinctly different from the flute: its overtone spectrum contains only the odd-harmonic ladder, producing its characteristic hollow, woody timbre."
 
 - question: "The fundamental frequency of a vibrating object determines its perceived pitch, while the relative amplitudes of its overtones determine its timbre."
   type: true-false
@@ -61,7 +69,7 @@ The fundamental frequency is the lowest resonant frequency of an object. Overton
 
 - question: "Why does plucking a guitar string near the bridge produce a brighter, harsher sound than plucking near the midpoint of the string?"
   type: short-answer
-  answer: "Plucking near the bridge excites higher harmonics at greater amplitude, adding high-frequency overtone content that the ear perceives as brightness. Plucking near the midpoint suppresses even harmonics — those harmonics require an antinode at the midpoint, and exciting the string there interferes with them — favoring the fundamental and odd harmonics and producing a darker, more hollow tone with less high-frequency content."
+  answer: "Plucking near the bridge excites higher harmonics at greater amplitude, adding high-frequency overtone content that the ear perceives as brightness. Plucking near the midpoint suppresses even harmonics — those harmonics have a node at the midpoint, so a pluck there cannot drive them — favoring the fundamental and odd harmonics and producing a darker, more hollow tone with less high-frequency content."
   explanation: "The pluck location determines which harmonics are driven most efficiently. Harmonics that have a node at the pluck point are not efficiently excited. The midpoint of the string is a node for the 2nd harmonic (and all even harmonics with nodes there), so mid-plucking suppresses them. Near the bridge, the pluck point is close to the endpoint (a node for all harmonics), so all harmonics are driven with roughly proportional efficiency, producing a full, bright spectrum. Guitarists and violinists continuously vary plucking/bowing position to alter tone color."
 ```
 
@@ -69,7 +77,7 @@ The fundamental frequency is the lowest resonant frequency of an object. Overton
 
 From your study of acoustic resonance in strings and pipes, you know that a standing wave forms when the boundary conditions force nodes at specific points — the ends of a string, the closed end of a pipe, or the open ends of a flute. Each valid standing wave pattern corresponds to a resonant frequency, and the string or air column will naturally oscillate at any of these frequencies. The lowest one — the longest wavelength that fits the geometry — is the **fundamental frequency** (f₁). It sets the perceived pitch of the note.
 
-The higher resonant frequencies are called **overtones** or **harmonics**. For an ideal stretched string fixed at both ends, these occur at exactly 2f₁, 3f₁, 4f₁, and so on — they are **integer multiples** of the fundamental, which is why the string is called a **harmonic oscillator**. The second harmonic (2f₁) fits exactly two half-wavelengths into the string's length; the third harmonic (3f₁) fits three. Each harmonic has an additional node in the middle of the string. Open cylindrical pipes (like a flute) follow the same integer-multiple pattern; closed pipes (like a clarinet) support only odd harmonics (f₁, 3f₁, 5f₁, ...) because the closed end forces a node while the open end forces an antinode.
+The higher resonant frequencies are called **overtones** or **harmonics**. For an ideal stretched string fixed at both ends, these occur at exactly 2f₁, 3f₁, 4f₁, and so on — they are **integer multiples** of the fundamental, which is why they form what is called the **harmonic series**. The second harmonic (2f₁) fits exactly two half-wavelengths into the string's length; the third harmonic (3f₁) fits three. Each harmonic has an additional node in the middle of the string. Open cylindrical pipes (like a flute) follow the same integer-multiple pattern; closed pipes (like a clarinet) support only odd harmonics (f₁, 3f₁, 5f₁, ...) because the closed end forces a node while the open end forces an antinode.
 
 When you pluck a guitar string or bow a violin, you don't excite just one frequency — you excite many harmonics simultaneously. The string vibrates at f₁ and 2f₁ and 3f₁ all at once, with different amplitudes for each. This mixture is what the ear hears as a single complex tone. The recipe of which harmonics are present and how loud each one is determines the **timbre** — the characteristic sound quality that makes a violin sound different from a flute even when both play the same note at the same volume. A pure sine wave at 440 Hz sounds clinical and electronic; an oboe playing A4 sounds rich and reedy because it adds a dense stack of overtones on top of the fundamental.
 

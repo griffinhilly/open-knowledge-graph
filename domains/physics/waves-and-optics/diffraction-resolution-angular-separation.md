@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 The Rayleigh criterion states that two point sources are just resolvable if the central diffraction maximum of one coincides with the first dark fringe of the other. For a circular aperture of diameter D, the minimum resolvable angular separation is θ ≈ 1.22 λ/D. This fundamental limit applies to all optical instruments.
 
+## How It's Best Learned
+Plot two Airy or single-slit intensity curves, offset them by the Rayleigh angle, and add them to see the small dip that remains. Then work one case: a 5 mm pupil at λ = 550 nm gives θ ≈ 1.22 × 550 × 10⁻⁹ / 0.005 ≈ 1.3 × 10⁻⁴ rad. Headlights 1.5 m apart merge into one beyond about 11 km.
+
+## Common Misconceptions
+- More magnification shows finer detail. (Magnifying enlarges the overlapping Airy disks too, so past the diffraction limit it adds no new detail.)
+- A bigger telescope resolves better only because it gathers more light. (Light gathering and resolution are separate gains; resolution improves because θ shrinks as 1/D.)
+- At the Rayleigh separation two points suddenly turn into one. (The criterion is a convention; the dip between peaks fades gradually as the sources move closer.)
+- Large ground-based telescopes routinely reach their diffraction limit. (Atmospheric turbulence usually blurs images more than diffraction does, unless adaptive optics corrects it.)
+
 ## Questions
 
 ```yaml
@@ -38,10 +47,10 @@ The Rayleigh criterion states that two point sources are just resolvable if the 
   options:
     - "About 10 cm — resolution depends only on aperture, not wavelength"
     - "About 420 cm — wavelength ratio times the optical aperture"
-    - "About 42,000 cm (420 m) — because radio wavelengths are ~4,200× longer"
+    - "About 42 km — because radio wavelengths are ~420,000× longer"
     - "About 21 m — because radio wavelengths are about 210× the optical aperture"
   answer: 2
-  explanation: "The Rayleigh criterion θ ≈ 1.22 λ/D shows resolution depends on the ratio λ/D. To achieve the same θ, if λ increases by a factor of 4,200 (from 500 nm to 21 cm), D must increase by the same factor: 10 cm × 4,200 = 42,000 cm = 420 m. This is why real radio telescopes are enormous — it is not a matter of poor design, but of compensating for wavelengths thousands of times longer than visible light."
+  explanation: "The Rayleigh criterion θ ≈ 1.22 λ/D shows resolution depends on the ratio λ/D. To achieve the same θ, if λ increases by a factor of 420,000 (from 500 nm to 21 cm), D must increase by the same factor: 10 cm × 420,000 = 42 km. This is why real radio telescopes are enormous, and why radio astronomers combine widely separated dishes to synthesize apertures that large — it is not a matter of poor design, but of compensating for wavelengths hundreds of thousands of times longer than visible light."
 
 - question: "A perfectly crafted, aberration-free lens will eventually beat the Rayleigh criterion if the optical quality is high enough."
   type: true-false

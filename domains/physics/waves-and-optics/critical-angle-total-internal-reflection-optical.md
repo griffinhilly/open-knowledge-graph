@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 When light travels from a denser medium (higher n) to a less dense medium (lower n), total internal reflection occurs if the incident angle exceeds the critical angle θc = arcsin(n₂/n₁). At and beyond the critical angle, light is completely reflected back into the original medium with no refracted ray. This principle enables fiber optics and prism-based optical devices.
 
+## How It's Best Learned
+Compute θc into air for three materials: water (n = 1.33) gives about 48.8°, glass (n = 1.5) about 41.8°, diamond (n = 2.42) about 24.4°. Then check a 45°-45°-90° glass prism: light entering a short face straight on meets the long face at 45°, past 41.8°, so it reflects totally. Look up at a water surface through the side of a glass to see the mirror.
+
+## Common Misconceptions
+- Light going from glass into air always reflects totally. (Only rays beyond the critical angle do; at smaller angles most of the light refracts out.)
+- A higher refractive index makes total internal reflection harder. (A larger n₁ gives a smaller critical angle, so more rays are trapped, which is why diamond sparkles.)
+- "Denser medium" means the material with more mass per volume. (In optics it means the higher refractive index, which does not have to match mass density.)
+- During total internal reflection the wave stops exactly at the surface. (A weak evanescent field reaches a fraction of a wavelength past the boundary but carries no net energy unless another medium comes very close.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ When light travels from a denser medium (higher n) to a less dense medium (lower
     - "There is no refracted ray — total internal reflection occurs at exactly θc"
     - "The refracted ray returns through the glass along the incident path"
   answer: 1
-  explanation: "The critical angle is defined as the incident angle at which the refracted angle reaches exactly 90°. At θc = arcsin(n₂/n₁) = arcsin(1/1.5) ≈ 41.8°, Snell's law gives n₁ sin θc = n₂ sin 90° = n₂. The refracted ray runs along the interface — it grazes the surface. For angles just below θc, refraction still occurs (with large refracted angles close to 90°). TIR begins strictly above θc, not at it. At exactly θc, there is technically a refracted ray, but it has zero intensity in the normal direction."
+  explanation: "The critical angle is defined as the incident angle at which the refracted angle reaches exactly 90°. At θc = arcsin(n₂/n₁) = arcsin(1/1.5) ≈ 41.8°, Snell's law gives n₁ sin θc = n₂ sin 90° = n₂. The refracted ray runs along the interface — it grazes the surface. For angles just below θc, refraction still occurs (with large refracted angles close to 90°). At exactly θc the grazing refracted ray carries no power, so θc is the boundary at which total reflection sets in."
 
 - question: "Total internal reflection is only possible when light travels from a medium with a higher refractive index into a medium with a lower refractive index."
   type: true-false

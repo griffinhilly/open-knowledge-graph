@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Pipes open at both ends resonate at f_n = nv/(2L), producing antinodes at both ends. Pipes closed at one end resonate at odd harmonics only: f_n = (2n-1)v/(4L), producing a node at the closed end and antinode at the open end. These boundary condition differences explain why closed pipes have a different tone quality despite having the same length as open pipes.
 
+## How It's Best Learned
+Draw the first three displacement patterns for each pipe type, marking N and A at the ends, and count quarter-wavelengths in L. Then work one case: a 0.50 m pipe with v = 343 m/s gives 343 Hz open-open, but 171.5 Hz closed-open, with the next closed-pipe resonance at 514.5 Hz (3×). Blowing across a test tube as you add water lets you hear the pitch rise as the air column shortens.
+
+## Common Misconceptions
+- The second resonance of a closed-open pipe is twice its fundamental. (Only odd numbers of quarter-wavelengths fit, so the next resonance is three times the fundamental.)
+- A closed end is where the air moves most, because the wave hits the wall there. (The wall stops the air, so the closed end is a displacement node; it is a pressure antinode.)
+- Nodes and antinodes are the same for pressure and displacement. (They swap: a displacement node is a pressure antinode, and an open end, a displacement antinode, is close to a pressure node.)
+- The displacement antinode at an open end sits exactly at the rim. (It lies slightly beyond the opening, so the effective length is a little longer than L; this is the end correction.)
+
 ## Questions
 
 ```yaml

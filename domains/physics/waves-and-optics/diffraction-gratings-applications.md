@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Diffraction gratings have many slits (hundreds to thousands per mm), producing narrow, sharp maxima when path difference equals integer wavelengths: d sin θ = mλ. They disperse light by wavelength, making them essential for spectroscopy. Higher orders give better wavelength resolution but lower intensity.
 
+## How It's Best Learned
+Take a 600 lines/mm grating, so d ≈ 1.67 μm. For 500 nm light, sin θ = mλ/d gives about 17.5° (m = 1), 36.9° (m = 2) and 64.2° (m = 3); m = 4 would need sin θ = 1.2, so it is absent. Then ask what resolves the sodium lines at 589.0 and 589.6 nm: λ/Δλ ≈ 980, so about 1,000 illuminated lines in first order.
+
+## Common Misconceptions
+- More lines per millimeter and more total lines do the same thing. (Lines per millimeter set d and so the angles; the total number of illuminated lines N sets peak sharpness and resolving power.)
+- A grating spreads colors in the same order as a prism. (A grating sends longer wavelengths to larger angles, so red is deviated most; a prism deviates violet most.)
+- A grating shows as many orders as you like. (Orders stop where mλ/d would exceed 1.)
+- Spectra from different orders stay separate. (With white light, the second and third orders overlap: 600 nm in second order lands at the same angle as 400 nm in third.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ Diffraction gratings have many slits (hundreds to thousands per mm), producing n
     - "The grating equation changes, so the bright maxima shift to new angles"
     - "The pattern becomes dimmer overall because more slits divide the light into more beams"
   answer: 1
-  explanation: "The positions of bright maxima are determined by d sin θ = mλ. Since d and λ are unchanged, the angles of the maxima don't change. What changes is the sharpness: with more slits, destructive interference from the many slit pairs eliminates intensity almost immediately on either side of each maximum, producing much narrower peaks. The resolving power R = mN also doubles (from 500N to 1000N for order m), meaning the grating can now separate wavelengths twice as close together. More slits = sharper peaks at the same locations, not new peaks."
+  explanation: "The positions of bright maxima are determined by d sin θ = mλ. Since d and λ are unchanged, the angles of the maxima don't change. What changes is the sharpness: with more slits, destructive interference from the many slit pairs eliminates intensity almost immediately on either side of each maximum, producing much narrower peaks. The resolving power R = mN also doubles (from 500m to 1000m for order m), meaning the grating can now separate wavelengths twice as close together. More slits = sharper peaks at the same locations, not new peaks."
 
 - question: "A diffraction grating with N = 800 slits is used in the third diffraction order. What is its resolving power?"
   type: multiple-choice
@@ -68,4 +77,4 @@ The **grating equation** d sin θ = mλ is identical in form to the two-slit con
 
 The real power of gratings for spectroscopy comes from the wavelength-dependence of θ. Because different wavelengths satisfy d sin θ = mλ at different angles, a grating physically separates white light into its component wavelengths — it disperses the spectrum. This is exactly what a prism does via refraction, but a grating does it by interference and can achieve far higher **angular dispersion** and **resolving power**. The resolving power R = mN tells you how finely a grating can separate two nearby wavelengths: m is the order and N is the total number of illuminated slits. A grating with 1000 slits used in second order can resolve wavelengths differing by as little as 1 part in 2000.
 
-The trade-off in choosing diffraction order is important for practical spectroscopy. Higher orders (larger m) give more angular separation between wavelengths, making them easier to distinguish — but the intensity falls off in higher orders because energy is spread across more maxima. First-order is usually the most intense; many spectrometers use it exclusively. When you see the iridescent colors on a CD or the spectral bands from a diffraction grating card, you are seeing first-order diffraction: each wavelength of white light scattered to a slightly different angle, your eye interpreting the angular spread as a rainbow of colors.
+The trade-off in choosing diffraction order is important for practical spectroscopy. Higher orders (larger m) give more angular separation between wavelengths, making them easier to distinguish — but the intensity falls off in higher orders because the single-slit diffraction envelope weakens at larger angles. First-order is usually the most intense; many spectrometers use it exclusively. When you see the iridescent colors on a CD or the spectral bands from a diffraction grating card, you are seeing first-order diffraction: each wavelength of white light scattered to a slightly different angle, your eye interpreting the angular spread as a rainbow of colors.

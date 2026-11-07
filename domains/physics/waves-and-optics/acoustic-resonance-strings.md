@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A string fixed at both ends resonates at discrete frequencies where standing waves fit: f_n = n v/(2L) = n/(2L) √(T/μ), where n = 1, 2, 3, ... (harmonics), v is wave speed, T is tension, L is length, and μ is linear mass density. The fundamental (n=1) has the longest wavelength; higher harmonics have progressively shorter wavelengths and higher frequencies.
 
+## How It's Best Learned
+Work one string through the whole chain: T = 100 N and μ = 0.010 kg/m give v = √(T/μ) = 100 m/s, so a 0.50 m string has f₁ = 100/(2 × 0.50) = 100 Hz. Then change one variable at a time. Halving L gives 200 Hz, but doubling T gives only about 141 Hz; it takes four times the tension to reach 200 Hz.
+
+## Common Misconceptions
+- Doubling the tension doubles the pitch. (Frequency goes as √T, so doubling tension raises it by a factor of about 1.41; you need four times the tension to double it.)
+- The wave on the string travels at the speed of sound in air. (The string wave speed is √(T/μ); the sound in the air has the same frequency as the string but a different speed and wavelength.)
+- Higher harmonics travel faster along the string, which is why their frequencies are higher. (On an ideal string every harmonic has the same speed; higher harmonics have shorter wavelengths.)
+
 ## Questions
 
 ```yaml

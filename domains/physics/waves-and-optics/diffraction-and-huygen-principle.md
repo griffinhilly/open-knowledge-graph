@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Huygens' principle states that each point on a wavefront acts as a source of secondary wavelets that propagate in the forward direction. Diffraction occurs when waves bend around obstacles or through openings, which Huygens' principle explains through the interference of secondary wavelets. Diffraction becomes significant when obstacle size is comparable to wavelength.
 
+## How It's Best Learned
+Do the construction by hand: draw a straight wavefront, mark six points on it, draw equal-radius arcs from each with a compass, and draw the tangent line. Repeat with a barrier that leaves only two points open; the tangent curves at the ends. Then watch a ripple tank or simulation while narrowing a gap toward one wavelength.
+
+## Common Misconceptions
+- The edges of an opening pull or deflect the wave around the corner. (No force acts at the edge; the unblocked part of the wavefront spreads because nothing is left to cancel its sideways wavelets.)
+- Light does not diffract. (It does, but the spreading is tiny for openings far wider than its wavelength; narrow slits make it visible.)
+- A narrower opening lets less wave through, so it spreads less. (A narrower opening spreads the wave more, because the spreading grows as λ/d grows.)
+- Diffraction and interference are unrelated effects. (A diffraction pattern is interference among wavelets from different parts of the same wavefront.)
+
 ## Questions
 
 ```yaml

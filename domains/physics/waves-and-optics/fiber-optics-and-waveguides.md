@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Optical fibers guide light over long distances through total internal reflection at the core-cladding interface. A step-index fiber has a sharp index discontinuity; a graded-index fiber has continuously varying refractive index. Single-mode fibers support only one propagation mode and maintain coherence over long distances, while multimode fibers support many modes and are used for shorter distances. Fiber optics form the backbone of modern telecommunications.
 
+## How It's Best Learned
+Work out which rays a fiber accepts. With core n = 1.48 and cladding n = 1.46, the critical angle is arcsin(1.46/1.48) ≈ 80.6°, so guided rays stay within about 9.4° of the axis. Snell's law at the end face then gives an acceptance half-angle in air of about 14°, matching √(1.48² − 1.46²) ≈ 0.24. A laser aimed down a water stream shows the same trapping.
+
+## Common Misconceptions
+- The cladding is a protective coating. (Its lower refractive index is what makes total internal reflection happen; the outer plastic jacket does the protecting.)
+- Any light that enters the end of a fiber gets guided. (Only rays inside the acceptance cone meet the wall beyond the critical angle; steeper rays leak into the cladding.)
+- A fiber can bend as tightly as you like with no loss. (A tight bend makes rays strike the wall below the critical angle, so light escapes.)
+- Single-mode fiber has no pulse spreading at all. (It removes modal dispersion, but chromatic dispersion still spreads pulses because different wavelengths travel at different speeds.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Optical fibers guide light over long distances through total internal reflection
     - "The sharp core-cladding boundary causes partial reflections that create time-delayed ghost signals"
     - "Impurities in the silica core scatter light into random directions, creating multiple arrival times"
   answer: 1
-  explanation: "In a step-index fiber, total internal reflection preserves all ray angles — rays entering at steeper angles bounce more frequently and travel longer zigzag paths than rays traveling near the axis. These different paths (modes) arrive at the far end at slightly different times, broadening the pulse. Graded-index fiber compensates by varying the refractive index so off-axis rays pass through lower-density material and travel faster, nearly equalizing arrival times."
+  explanation: "In a step-index fiber, total internal reflection preserves all ray angles — rays entering at steeper angles bounce more frequently and travel longer zigzag paths than rays traveling near the axis. These different paths (modes) arrive at the far end at slightly different times, broadening the pulse. Graded-index fiber compensates by varying the refractive index so off-axis rays pass through lower-index material and travel faster, nearly equalizing arrival times."
 
 - question: "In an optical fiber, the cladding should have a higher refractive index than the core to ensure total internal reflection occurs at the boundary."
   type: true-false
@@ -64,9 +73,9 @@ Optical fibers guide light over long distances through total internal reflection
 
 ## Explainer
 
-You already know that total internal reflection (TIR) occurs when light traveling in a dense medium hits a boundary with a less-dense medium at an angle steeper than the **critical angle**. At that point, no light crosses the boundary — it reflects back completely with zero loss. Optical fiber engineering exploits this: by making the fiber's inner **core** slightly denser (higher refractive index) than the surrounding **cladding**, any light ray that enters the fiber at a shallow enough angle will keep hitting the core-cladding boundary below the critical angle and bounce along indefinitely. The light is trapped inside and guided around bends, even over kilometers.
+You already know that total internal reflection (TIR) occurs when light traveling in a dense medium hits a boundary with a less-dense medium at an angle (from the normal) greater than the **critical angle**. At that point, no light crosses the boundary — it reflects back completely with zero loss. Optical fiber engineering exploits this: by making the fiber's inner **core** slightly denser (higher refractive index) than the surrounding **cladding**, any light ray that enters the fiber at a shallow enough angle will keep hitting the core-cladding boundary beyond the critical angle and bounce along indefinitely. The light is trapped inside and guided around bends, even over kilometers.
 
-The difference between step-index and graded-index fibers is about how abruptly the refractive index changes at the boundary. In a **step-index** fiber, the index jumps sharply from core to cladding. Light rays at different angles take different-length zigzag paths and arrive at the far end at slightly different times — this spreading of a pulse is called **modal dispersion**. In a **graded-index** fiber, the refractive index varies smoothly from the center outward. Rays traveling near the edge travel through lower-density material where they move faster, compensating for their longer path. The result is that all rays arrive at nearly the same time, greatly reducing pulse spreading and allowing data to travel farther without distortion.
+The difference between step-index and graded-index fibers is about how abruptly the refractive index changes at the boundary. In a **step-index** fiber, the index jumps sharply from core to cladding. Light rays at different angles take different-length zigzag paths and arrive at the far end at slightly different times — this spreading of a pulse is called **modal dispersion**. In a **graded-index** fiber, the refractive index varies smoothly from the center outward. Rays traveling near the edge travel through lower-index material where they move faster, compensating for their longer path. The result is that all rays arrive at nearly the same time, greatly reducing pulse spreading and allowing data to travel farther without distortion.
 
 **Single-mode** fibers take the solution further: by making the core extremely narrow (around 8–10 micrometers, comparable to the wavelength of light), only one propagation path — one "mode" — fits. There is no modal dispersion at all. These fibers are used for long-haul telecommunications (undersea cables, intercontinental links) where signal integrity over thousands of kilometers is essential. **Multimode** fibers have larger cores (50–62.5 micrometers) that allow many paths, making them cheaper and easier to connect but limited to shorter runs — typically within buildings or campuses.
 

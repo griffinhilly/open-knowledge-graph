@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Circular polarization occurs when two orthogonal linear polarization components of equal amplitude differ in phase by 90°, producing an electric field vector that rotates uniformly. Elliptical polarization is the general case with unequal amplitudes or arbitrary phase differences. Quarter-wave plates convert linear to circular polarization.
 
+## How It's Best Learned
+Track the field through a quarter-wave plate with its fast axis along x and input at 45°. The output is Eₓ = (A/√2) cos ωt and E_y = (A/√2) sin ωt. At ωt = 0°, 90°, 180° and 270° the tip sits on +x, +y, −x and −y: a circle. Repeat at 30° input, where amplitudes 0.87A and 0.5A give an ellipse.
+
+## Common Misconceptions
+- A quarter-wave plate makes circular light at any orientation. (Only input at 45° to the plate's axes splits into equal amplitudes; other angles give elliptical light, and input along an axis stays linear.)
+- The plate alone fixes the handedness of the output. (Turning the input from +45° to −45° relative to the fast axis reverses the direction of rotation.)
+- Sending circular light through another quarter-wave plate keeps it circular. (The extra 90° brings the phase difference to 0° or 180°, so the output is linearly polarized.)
+- A simple quarter-wave plate works the same at every wavelength. (Its phase delay is 90° only at its design wavelength; at other wavelengths a 45° input comes out elliptical.)
+
 ## Questions
 
 ```yaml
@@ -66,4 +75,4 @@ What does it look like to add two equal-amplitude, 90°-out-of-phase oscillation
 
 **Elliptical polarization** is the general case that brackets all polarization states. If the two components have unequal amplitudes, the field tip traces an ellipse rather than a circle — spending more time in the direction of the larger component. If the phase difference is something other than 90° (but still not 0° or 180°, which give linear polarization), the ellipse is tilted relative to the axes. Circular polarization and linear polarization are special cases of elliptical: circular is the equal-amplitude, 90°-phase case, and linear is the zero-phase-difference limit where the ellipse degenerates into a line.
 
-The handedness of circular polarization — left-circular vs right-circular — depends on which component leads in phase. Right-circular polarization is typically defined as the field rotating counterclockwise when viewed looking toward the source. This distinction matters in optics because many biological molecules interact differently with left- and right-circular light (circular dichroism spectroscopy), and in antenna engineering because satellite signals are often circularly polarized to remain unaffected by antenna orientation during rotation.
+The handedness of circular polarization — left-circular vs right-circular — depends on which component leads in phase. The labels depend on convention: in the IEEE convention, right-circular polarization rotates counterclockwise when viewed looking toward the source, and many optics texts use the opposite labeling. This distinction matters in optics because many biological molecules interact differently with left- and right-circular light (circular dichroism spectroscopy), and in antenna engineering because satellite signals are often circularly polarized to remain unaffected by antenna orientation during rotation.

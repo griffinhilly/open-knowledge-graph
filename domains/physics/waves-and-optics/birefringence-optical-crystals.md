@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Birefringent materials have direction-dependent refractive indices, with different values along different crystal axes. Ordinary rays experience refractive index nₒ; extraordinary rays experience nₑ. This anisotropy causes double refraction and enables wave plate construction for polarization control.
 
+## How It's Best Learned
+Set a calcite crystal on printed text and rotate a polarizer above it: one image fades as the other brightens, so the two beams have perpendicular polarizations. Then size a wave plate from Δφ = 2π|nₑ − nₒ|d/λ. With |nₑ − nₒ| = 0.01 and λ = 600 nm, a quarter-wave plate needs d = λ/(4 × 0.01) = 15 μm.
+
+## Common Misconceptions
+- Any beam entering a birefringent crystal splits in two. (In a uniaxial crystal, light travelling along the optic axis sees the same index for both polarizations and does not split.)
+- The two images through calcite are the same light seen twice. (They are two beams with perpendicular polarizations, which is why a polarizer can dim one and leave the other.)
+- A wave plate works by blocking one polarization. (It transmits both components and changes only their relative phase; blocking one component is what a polarizer does.)
+- A quarter-wave plate turns any linearly polarized beam into circular light. (The output is circular only when the input is at 45° to the plate's axes; at other angles it is elliptical, and along an axis it stays linear.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Sound waves create oscillating pressure variations in the medium: P = Pamplitude × sin(kx - ωt). Acoustic pressure amplitude is related to particle velocity amplitude by P = ρvvₚ. Higher pressure amplitudes correspond to louder sounds and higher acoustic intensity.
 
+## How It's Best Learned
+Plug numbers into P = ρv·vₚ for air (ρ ≈ 1.2 kg/m³, v ≈ 343 m/s, so ρv ≈ 412 kg/(m²·s)). A 1 Pa pressure amplitude gives vₚ = 1/412 ≈ 2.4 mm/s, far below the 343 m/s wave speed. Then sketch pressure and particle displacement against x on the same axes to see the compressions and rarefactions.
+
+## Common Misconceptions
+- Acoustic pressure is the total air pressure at a point. (It is the small deviation above or below the ambient pressure, which stays near 101 kPa while the wave passes.)
+- The particle velocity in a sound wave is the speed of sound. (The wave speed is how fast the disturbance travels; particle velocity is how fast each bit of air oscillates, and it is usually millimeters per second or less.)
+- Air molecules travel with the sound from the source to the listener. (Each parcel of air oscillates back and forth about its rest position; energy moves along, but the air does not flow with it.)
+- A larger pressure amplitude raises the pitch. (Amplitude sets loudness and intensity; pitch is set by frequency.)
+
 ## Questions
 
 ```yaml

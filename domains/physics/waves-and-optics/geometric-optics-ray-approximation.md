@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Geometric optics approximates light as rays perpendicular to wavefronts, valid when wavelength is much smaller than optical element size. Rays follow straight paths through uniform media and obey the laws of reflection and refraction at interfaces. Geometric optics successfully describes lenses, mirrors, and optical instruments but cannot explain diffraction or interference.
 
+## How It's Best Learned
+Make a table of feature size divided by wavelength at 500 nm. A 5 cm lens gives 100,000, a 0.1 mm slit gives 200, and a CD track spacing of 1.6 μm gives about 3. Rays work well for the first and fail for the last. Then shrink the hole of a pinhole camera: the image sharpens at first, then blurs again as diffraction takes over.
+
+## Common Misconceptions
+- A ray is a real, very thin beam of light. (A ray is a line showing the direction of travel; narrowing a real beam toward the wavelength makes it spread by diffraction.)
+- A smaller pinhole always gives a sharper image. (Past a certain size, diffraction spreads the light more than the smaller hole helps.)
+- Light rays always travel in straight lines. (They are straight only in uniform media; where the index changes gradually, as in air over a hot road, rays curve.)
+- Geometric optics is a wrong theory that wave optics replaced. (It is the limit of wave optics when features are much larger than the wavelength, and in that limit it is very accurate.)
+
 ## Questions
 
 ```yaml

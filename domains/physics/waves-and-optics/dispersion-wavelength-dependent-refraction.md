@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Dispersion is the wavelength-dependent variation of refractive index in a material: shorter wavelengths (blue light) have higher refractive indices than longer wavelengths (red light) in normal dispersion. This causes white light to separate into its component colors when passing through a prism. Dispersion is the origin of rainbows and explains why different colors refract at different angles.
 
+## How It's Best Learned
+Use a model glass with n = 1.50 + 0.0042/λ² (λ in μm): red at 0.70 μm gives n ≈ 1.509, and blue at 0.40 μm gives n ≈ 1.526. Refract both from air at 45°. Red goes to about 27.95° and blue to about 27.60°. One surface spreads them only about 0.35°, which is why a prism uses two surfaces and a screen far away.
+
+## Common Misconceptions
+- A prism adds color to white light. (The colors are already present in white light; the prism separates them, and a second, inverted prism can recombine them.)
+- Light changes frequency inside glass, and that is what shifts its color. (Frequency stays the same across a boundary; speed and wavelength change.)
+- Every type of glass spreads colors by the same amount. (Dispersion varies between glasses, which lets lens designers pair two glasses to cancel chromatic aberration.)
+- Refractive index always rises toward shorter wavelengths. (That is normal dispersion; near a material's absorption bands the index can fall with frequency, which is called anomalous dispersion.)
+
 ## Questions
 
 ```yaml

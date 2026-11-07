@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Intensity is the average power per unit area carried by a wave (I ∝ A² f²), proportional to the square of amplitude and frequency. Energy flows at the group velocity in dispersive media. The Poynting vector describes energy flow direction and magnitude in electromagnetic waves.
 
+## How It's Best Learned
+Find the source power before using the inverse square law. If I = 0.04 W/m² at 3 m, then P = I × 4πr² = 0.04 × 4π × 9 ≈ 4.5 W. At 9 m, I = 4.5/(4π × 81) ≈ 0.0044 W/m². Sketch a cone from the source: a 1 m² patch at r becomes 4 m² at 2r, so each square meter gets a quarter.
+
+## Common Misconceptions
+- Doubling the amplitude doubles the intensity. (Intensity goes as amplitude squared, so it quadruples.)
+- Intensity falls with distance because the medium soaks up energy. (The inverse square law holds with no absorption at all; the same power spreads over a larger area.)
+- Every wave follows the inverse square law. (It describes a point source spreading in three dimensions; a narrow laser beam or sound in a pipe spreads little, so its intensity falls far more slowly.)
+- The medium's particles carry the energy along with them. (The particles oscillate about fixed positions while the energy moves forward through the medium.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +77,7 @@ Intensity is the average power per unit area carried by a wave (I ∝ A² f²), 
 
 You already know from oscillating motion that the energy stored in a vibrating particle scales with the square of its amplitude — a particle displaced twice as far has four times the potential energy. Waves carry energy by passing that oscillation from particle to particle, so it follows directly that **wave intensity** — the rate at which energy passes through a unit area — also scales with amplitude squared: I ∝ A². Double the amplitude and you quadruple the power delivered to any surface the wave passes through. Frequency matters too: higher frequency means more oscillation cycles per second, each carrying energy, giving the I ∝ f² dependence.
 
-From your work on power and work rate, you know power is energy per unit time. Intensity simply divides that further by the area over which the power is spread. Think of a speaker: it radiates sound power outward in all directions. As you move away, that same total power is spread over an ever-larger spherical surface (area = 4πr²). Since the power is conserved but the area grows as r², intensity falls as 1/r² — the **inverse square law** for point sources. This is why sound seems four times quieter when you double your distance from a loudspeaker.
+From your work on power and work rate, you know power is energy per unit time. Intensity simply divides that further by the area over which the power is spread. Think of a speaker: it radiates sound power outward in all directions. As you move away, that same total power is spread over an ever-larger spherical surface (area = 4πr²). Since the power is conserved but the area grows as r², intensity falls as 1/r² — the **inverse square law** for point sources. This is why the sound intensity drops to a quarter (about 6 dB lower) when you double your distance from a loudspeaker.
 
 For electromagnetic waves, the concept needs a vector treatment. The **Poynting vector** S = E × B / μ₀ points in the direction the wave is traveling and has magnitude equal to the instantaneous intensity. The cross product of the electric and magnetic fields gives the direction of energy flow — always perpendicular to both fields — which is exactly the direction of wave propagation. For a plane wave traveling in one direction, the time-averaged Poynting vector magnitude gives the average intensity that you'd measure with a light meter or power sensor.
 

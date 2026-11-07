@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Fresnel equations describe the amplitude reflection and transmission coefficients for electromagnetic waves at a dielectric interface, accounting for polarization. They explain why reflection depends on angle of incidence, polarization direction, and the refractive index ratio between media.
 
+## How It's Best Learned
+Start at normal incidence with R = ((n₁ − n₂)/(n₁ + n₂))². Air to glass (1.5) gives 4%, air to water (1.33) about 2%, and air to diamond (2.42) about 17%. Then sketch R_s and R_p against angle for air to glass. R_s climbs from 4% to 100%, while R_p falls to zero near 56° before rising. Compare a window's reflection head-on and at a grazing angle.
+
+## Common Misconceptions
+- Clear glass reflects almost nothing. (Each uncoated air-glass surface reflects about 4% at normal incidence, so a pane with two surfaces reflects close to 8%.)
+- Both polarizations reflect equally at any angle. (They match at normal and grazing incidence; in between, s-polarized light reflects more than p-polarized light.)
+- A transmission amplitude coefficient above 1 means energy is created. (Transmitted intensity also depends on the index and the beam's angle, so reflected plus transmitted power still equals the incident power.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Fresnel equations describe the amplitude reflection and transmission coefficient
     - "The transmitted beam has the same intensity but a different polarization state"
     - "Snell's law determines whether reflection occurs; the Fresnel equations only describe partial reflection below the critical angle"
   answer: 1
-  explanation: "Total internal reflection is the condition where the Fresnel transmission amplitude goes to zero: beyond the critical angle, no energy propagates into the second medium. The Fresnel equations provide the complete quantitative picture — they predict partial reflection below the critical angle and complete reflection above it. This is the physical basis of fiber optics: the glass-air interface is designed so that light hits it beyond the critical angle, and the Fresnel amplitude for transmission vanishes, confining light within the fiber. Option D is wrong: the Fresnel equations are fully general and contain Snell's law as a special case."
+  explanation: "Total internal reflection is the condition where the transmitted power goes to zero: beyond the critical angle, only a non-propagating evanescent field exists in the second medium, and no energy propagates into it. The Fresnel equations provide the complete quantitative picture — they predict partial reflection below the critical angle and complete reflection above it. This is the physical basis of fiber optics: light hits the core-cladding interface beyond the critical angle, so no power is transmitted, confining light within the fiber. Option D is wrong: the Fresnel equations are fully general and contain Snell's law as a special case."
 
 - question: "For s-polarized light, the reflectance increases smoothly from its normal-incidence value toward 100% as the angle of incidence approaches 90°."
   type: true-false
@@ -72,4 +80,4 @@ Polarization refers to the direction in which the electric field of the light wa
 
 This special angle where p-polarized reflectance goes to zero is **Brewster's angle** (θ_B = arctan(n₂/n₁)). At this angle, the reflected and refracted rays are exactly 90° apart, and the geometry of how oscillating dipoles radiate means p-polarized light cannot reflect. This is why polarizing sunglasses reduce glare: sunlight reflected off a flat road or water surface is preferentially s-polarized near Brewster's angle, and the glasses' vertical polarizer blocks it. The phenomenon has a clean geometric explanation, but the Fresnel equations predict it with mathematical precision.
 
-The Fresnel equations also explain why anti-reflection coatings on glasses and camera lenses work: thin films create destructive interference between reflections from two surfaces, canceling the ~4% reflective loss at each glass boundary. The same physics underlies fiber optics — cables are designed so that light hits the glass-air boundary beyond the critical angle (total internal reflection), and the Fresnel amplitude coefficients go to zero for transmitted light. Starting from Snell's law and the wave behavior of electromagnetic fields, the Fresnel equations are the complete quantitative description of what happens at every optical interface.
+The Fresnel equations also explain why anti-reflection coatings on glasses and camera lenses work: thin films create destructive interference between reflections from two surfaces, canceling the ~4% reflective loss at each glass boundary. The same physics underlies fiber optics — fibers are designed so that light hits the core-cladding boundary beyond the critical angle (total internal reflection), and the Fresnel equations then give zero transmitted power. Starting from Snell's law and the wave behavior of electromagnetic fields, the Fresnel equations are the complete quantitative description of what happens at every optical interface.

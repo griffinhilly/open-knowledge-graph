@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The observed frequency when source and observer move is f' = f(v ± vₒ)/(v ∓ vₛ), where v is wave speed, vₒ observer velocity, vₛ source velocity, and signs depend on relative motion directions. This general formula unifies all Doppler shift scenarios including astrophysical and medical applications.
 
+## How It's Best Learned
+Build each answer in two steps: first the wavelength the source lays down, then the rate at which the observer crosses it. An ambulance at 500 Hz drives away from you at 20 m/s; you follow at 10 m/s, with v = 340 m/s. Behind it, λ = 360/500 = 0.72 m, so f′ = 350/0.72 ≈ 486 Hz. If both move at 20 m/s, f′ = 360/0.72 = 500 Hz.
+
+## Common Misconceptions
+- For sound, only the relative speed of source and observer matters. (Each speed counts relative to the air, so the same closing speed gives different shifts depending on who moves.)
+- The pitch keeps rising as the source gets closer. (The shift depends on speed, not distance; a source heading straight at you at constant velocity gives a steady pitch that falls as it passes.)
+- A steady wind blowing from source to observer raises the frequency they hear. (With both at rest, every crest still arrives at the rate it was sent; wind changes the wavelength and speed, not the received frequency.)
+- The signs come from which direction you call positive. (In this form each sign comes from whether that motion is toward or away from the other party.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ The observed frequency when source and observer move is f' = f(v ± vₒ)/(v ∓
   answer: 1
   explanation: "The asymmetry is real and physical. A moving source compresses wavefronts ahead of it — the wavelength in the medium changes. A moving observer just intercepts those existing wavefronts faster, without altering the wavelength. For a source moving at vₛ: f' = fv/(v − vₛ). For an observer moving at the same speed vₒ = vₛ: f' = f(v + vₒ)/v = f(v + vₛ)/v. These are different numbers. Equal approach speeds do not produce equal frequency shifts."
 
-- question: "Source velocity appears in the Dopinator of the Doppler formula because a moving source physically changes the wavelength of waves in the medium."
+- question: "Source velocity appears in the denominator of the Doppler formula because a moving source physically changes the wavelength of waves in the medium."
   type: true-false
   answer: true
   explanation: "As the source moves toward the observer, each successive wavefront is emitted from a position slightly closer to the observer than the last, compressing the wavelength to λ' = (v − vₛ)/f. This physically altered wavelength is what the observer detects. The denominator v − vₛ in f' = fv/(v − vₛ) encodes this compressed wavelength. Observer motion, by contrast, changes how fast the observer sweeps through the unaltered wavefronts — a numerator effect."

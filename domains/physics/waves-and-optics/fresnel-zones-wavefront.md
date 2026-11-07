@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Fresnel zones divide a wavefront into annular regions of equal path-length difference (λ/2 between consecutive zones). Each zone contributes a phasor to the total amplitude; adjacent zones tend to cancel. Fresnel zone analysis provides intuition for diffraction and explains why full wavefronts are often not needed—a single zone plate can focus waves like a lens.
 
+## How It's Best Learned
+Compute zone radii for a plane wave from r_n ≈ √(nλL). With λ = 500 nm and L = 1 m, r₁ ≈ 0.71 mm, r₂ = 1.00 mm and r₃ ≈ 1.22 mm. The rings thin out but keep equal areas. Then draw each zone as a short chain of phasor arrows and add zones one at a time; the running total spirals inward toward half of zone 1.
+
+## Common Misconceptions
+- Outer zones contribute little because they are thin rings with less area. (Each zone has nearly the same area; their net effect is small because neighboring zones cancel.)
+- Fresnel zones are fixed rings drawn on the aperture. (They depend on where the observation point is, so moving the point changes the zone radii.)
+- A zone plate focuses every color at the same point. (Its focal length goes as r₁²/λ, so longer wavelengths focus closer to the plate.)
+
 ## Questions
 
 ```yaml
@@ -28,11 +36,11 @@ Fresnel zones divide a wavefront into annular regions of equal path-length diffe
   type: multiple-choice
   options:
     - "Amplitude drops by about half, because blocking half the wavefront removes half the contributing area"
-    - "Amplitude approximately doubles, because the canceling contributions from even zones have been removed"
+    - "Amplitude rises far above the unobstructed value, because the canceling contributions from even zones have been removed"
     - "Amplitude is unchanged, because the even zones were already canceling themselves and contributed nothing net"
     - "Amplitude drops to nearly zero, because coherent addition requires all zones to be present"
   answer: 1
-  explanation: "The key insight is that adjacent Fresnel zones tend to cancel each other. The full, unobstructed wavefront produces an amplitude roughly equal to *half* of zone 1's contribution alone, because even and odd zones cancel in pairs. A zone plate that removes the even zones eliminates the canceling contributions, leaving only in-phase (odd) zones to add constructively — approximately doubling the amplitude relative to the unobstructed case. Option A is the intuitive but wrong answer, applying the logic of blocking incoherent sources to a coherent wave system."
+  explanation: "The key insight is that adjacent Fresnel zones tend to cancel each other. The full, unobstructed wavefront produces an amplitude roughly equal to *half* of zone 1's contribution alone, because even and odd zones cancel in pairs. A zone plate that removes the even zones eliminates the canceling contributions, leaving only in-phase (odd) zones to add constructively. Each open odd zone contributes about as much as zone 1, so the amplitude grows roughly in proportion to the number of open zones, many times the unobstructed value. Option A is the intuitive but wrong answer, applying the logic of blocking incoherent sources to a coherent wave system."
 
 - question: "A wireless antenna link has a clear line-of-sight path. A building under construction will begin to obstruct part of the path between transmitter and receiver. When does signal degradation first become significant?"
   type: multiple-choice
@@ -56,7 +64,7 @@ Fresnel zones divide a wavefront into annular regions of equal path-length diffe
 
 - question: "Why does blocking alternate Fresnel zones increase the amplitude at a point rather than decreasing it, as you might naively expect when you remove half the wavefront?"
   type: short-answer
-  answer: "Because adjacent Fresnel zones arrive about half a wavelength out of phase with each other and tend to cancel. In a full, unobstructed wavefront, most zones cancel in pairs, leaving a net amplitude only about half that of the first zone alone. A zone plate removes the even-numbered (canceling) zones, so only in-phase contributions remain — they all add constructively, approximately doubling the amplitude. The naive expectation assumes incoherent addition; the real system is coherent and phase relationships determine the outcome."
+  answer: "Because adjacent Fresnel zones arrive about half a wavelength out of phase with each other and tend to cancel. In a full, unobstructed wavefront, most zones cancel in pairs, leaving a net amplitude only about half that of the first zone alone. A zone plate removes the even-numbered (canceling) zones, so only in-phase contributions remain — they all add constructively, raising the amplitude far above the unobstructed value. The naive expectation assumes incoherent addition; the real system is coherent and phase relationships determine the outcome."
   explanation: "The distinction between coherent (phase-sensitive) and incoherent (intensity-only) addition is the heart of wave optics. Removing half a coherent wavefront can increase amplitude if the removed half was destructively interfering with the other half. Fresnel zone analysis makes this concrete: the zones are defined precisely by path-length differences of λ/2, guaranteeing alternating constructive and destructive relationships."
 ```
 

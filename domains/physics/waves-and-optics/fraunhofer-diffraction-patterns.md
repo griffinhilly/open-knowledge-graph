@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Fraunhofer diffraction occurs when the source and observation screen are far from the diffracting aperture (parallel incident light), producing diffraction patterns determined by Fourier transform of the aperture. Slit width a produces minima at angles where sin θ = nλ/a (n ≠ 0).
 
+## How It's Best Learned
+Work one pattern: 633 nm light, a 0.10 mm slit and a screen 2.0 m away give sin θ₁ = 6.33 × 10⁻³. The first minimum is about 12.7 mm from center, so the central maximum is about 25 mm wide. Halve the slit and it doubles. Then sketch sinc² with minima marked to see the central peak twice as wide as the others.
+
+## Common Misconceptions
+- The secondary maxima are nearly as bright as the central one. (They are much dimmer; the first secondary maximum is under 5% of the central peak.)
+- sin θ = nλ/a gives bright fringes, as d sin θ = mλ does for two slits. (For a single slit this formula gives the dark fringes.)
+- Setting n = 0 gives the first dark fringe. (θ = 0 is the bright center; the minima start at n = 1.)
+- Fraunhofer patterns need a screen many meters away. (A converging lens forms the far-field pattern in its focal plane, so the screen can sit close.)
+
 ## Questions
 
 ```yaml

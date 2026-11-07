@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The separation between adjacent bright fringes (fringe spacing Δy = λD/d) depends on wavelength, distance to screen (D), and source separation (d). Longer wavelengths and greater distances produce wider fringes; closer sources also widen fringes. This relationship quantifies the diffraction-like spreading of interference patterns.
 
+## How It's Best Learned
+Start from a worked case: λ = 600 nm, D = 2.0 m and d = 0.40 mm give Δy = (600 × 10⁻⁹ × 2.0)/(0.40 × 10⁻³) = 3.0 mm. Then change one variable at a time; doubling d gives 1.5 mm. With a laser and a double slit, measure across ten fringes and divide by ten to cut the measurement error.
+
+## Common Misconceptions
+- Moving the slits farther apart spreads the fringes out. (d is in the denominator, so a larger slit separation packs the fringes closer together.)
+- Outer fringes are spaced farther apart than central ones. (For small angles the spacing is uniform; it grows only at larger angles, where y/D no longer approximates sin θ.)
+- Dark fringes follow a different spacing from bright fringes. (Adjacent dark fringes are also λD/d apart, and each dark fringe sits halfway between two bright ones.)
+- Δy = λD/d works at any angle. (It relies on the small-angle approximation, so it needs y much smaller than D.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Constructive interference occurs when two coherent waves of equal frequency combine in phase, resulting in amplitude addition. Destructive interference occurs when waves combine out of phase, resulting in amplitude cancellation. The outcome depends on path difference and wavelength.
 
+## How It's Best Learned
+Draw two identical sine waves, shift one by 0, λ/4, λ/2 and λ, and add them point by point. Then work a speaker case: two in-phase speakers at 343 Hz in air give λ = 1.00 m. A listener 3.0 m from one and 3.5 m from the other has Δ = λ/2, a quiet spot. At 3.0 m and 4.0 m, Δ = λ and the sound is loud.
+
+## Common Misconceptions
+- Any odd multiple of the wavelength gives destructive interference. (Odd multiples of λ/2 do; a path difference of 3λ is an integer number of wavelengths and gives constructive interference.)
+- Destructive interference always produces complete silence or darkness. (Full cancellation needs equal amplitudes; unequal waves leave a smaller but nonzero amplitude.)
+- Path difference alone decides the result. (The rule Δ = nλ assumes in-phase sources; a source phase offset or a phase flip on reflection must be added in.)
+- Energy vanishes where waves cancel. (It is redistributed, so the extra energy at the bright or loud spots balances the shortfall at the dark or quiet ones.)
+
 ## Questions
 
 ```yaml
