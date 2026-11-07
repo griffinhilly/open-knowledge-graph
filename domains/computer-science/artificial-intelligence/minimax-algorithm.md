@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Minimax is a recursive algorithm for two-player zero-sum games where one player maximizes utility and the other minimizes it. Values propagate from leaves: max nodes return the maximum child value, min nodes return the minimum. The algorithm assumes both players play optimally.
 
+## How It's Best Learned
+Evaluate a two-level tree by hand. The Max root has three Min children with leaves (3, 12, 8), (2, 4, 6) and (14, 5, 2). The Min nodes return 3, 2 and 2, so Max picks the first move for a value of 3. Then code minimax for tic-tac-toe and check that the empty board scores 0, a draw.
+
+## Common Misconceptions
+- Minimax picks the move that leads to the highest leaf. (It picks the move with the best guaranteed value. A branch holding a leaf of 14 is worth only 2 if Min can steer play to a 2.)
+- Minimax's result no longer holds if the opponent plays badly. (In a zero-sum game the minimax value is a floor. A weaker opponent can only give Max the same or a better result, though minimax will not set traps to exploit known mistakes.)
+- Depth-limited minimax still finds the true value of a position. (At the depth cutoff it uses an evaluation function, so its values are estimates. Errors in that function can lead to wrong moves.)
+- Alpha-beta pruning trades accuracy for speed. (It returns the same root value as full minimax. It skips only branches that cannot change the result.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +79,4 @@ The key insight is that the two players have **opposing objectives**. One player
 
 This is where the "zero-sum" assumption matters: whatever Max gains, Min loses. There is no cooperation, no mutual benefit — the game is purely adversarial. The algorithm assumes **optimal play from both sides**, which means it finds the strategy that guarantees the best worst-case outcome. In tic-tac-toe, minimax proves that perfect play by both sides always ends in a draw. In more complex games, it establishes the theoretical value of positions even if the full tree is too large to search exhaustively.
 
-The practical challenge is that game trees grow exponentially. Chess has roughly 10^40 legal positions, making full minimax search impossible. This is why minimax is typically combined with **depth-limited search** and an **evaluation function** that estimates the value of non-terminal positions, along with pruning strategies like **alpha-beta pruning** that skip branches guaranteed to be irrelevant. But the foundational logic remains the same: alternate between maximizing and minimizing at each level, assume your opponent plays as well as possible, and choose the move that leads to the best guaranteed outcome. Understanding minimax gives you the conceptual backbone for all adversarial search algorithms in AI.
+The practical challenge is that game trees grow exponentially. Chess has roughly 10^44 legal positions, making full minimax search impossible. This is why minimax is typically combined with **depth-limited search** and an **evaluation function** that estimates the value of non-terminal positions, along with pruning strategies like **alpha-beta pruning** that skip branches guaranteed to be irrelevant. But the foundational logic remains the same: alternate between maximizing and minimizing at each level, assume your opponent plays as well as possible, and choose the move that leads to the best guaranteed outcome. Understanding minimax gives you the conceptual backbone for all adversarial search algorithms in AI.

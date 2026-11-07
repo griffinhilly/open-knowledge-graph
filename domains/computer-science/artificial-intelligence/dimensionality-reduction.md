@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Dimensionality reduction compresses high-dimensional data preserving structure. Linear methods (PCA, ICA) are interpretable; non-linear methods (t-SNE, UMAP) capture complex structure but are non-invertible. Autoencoders learn representations via neural networks.
 
+## How It's Best Learned
+Generate a 3D Swiss roll and color each point by its position along the roll. Project it to 2D with PCA and see distant layers overlap. Then run t-SNE at perplexities 5, 30 and 100 and compare the pictures. Finish by reconstructing points from PCA's top two components and checking the explained-variance ratios, which t-SNE has no counterpart for.
+
+## Common Misconceptions
+- Cluster sizes and the gaps between clusters in a t-SNE plot reflect real distances. (t-SNE tends to even out cluster sizes, and gaps between clusters often carry little meaning. Changing the perplexity can change both.)
+- Clumps in a t-SNE plot prove the data has clusters. (t-SNE can show apparent clumps in data with no real cluster structure, especially at low perplexity.)
+- PCA picks out the most important original features. (Each component mixes all the original features. PCA ranks directions by variance, and a low-variance direction can still hold the signal a classifier needs.)
+- PCA gives the same result whatever units the features use. (PCA follows variance, so a feature measured in larger units dominates. Standardize the features unless their scales are already comparable.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Dimensionality reduction compresses high-dimensional data preserving structure. 
     - "t-SNE preserves too much global structure, making it unsuitable for classification tasks"
     - "10 dimensions is too many for t-SNE, which only works for 2D or 3D output"
   answer: 1
-  explanation: "t-SNE (and UMAP) are non-parametric methods — they produce an embedding of the training data but there is no learned function that can map new data points into the same space. This makes them unsuitable for feature engineering before supervised learning. PCA, by contrast, learns a linear projection that can be applied to any new data. The 2D/3D output restriction (option D) is a practical norm, not a hard limit, and option C has it backwards — t-SNE actually preserves local structure well but sacrifices global structure."
+  explanation: "t-SNE is a non-parametric method — it produces an embedding of the training data but there is no learned function that can map new data points into the same space. This makes it unsuitable for feature engineering before supervised learning. PCA, by contrast, learns a linear projection that can be applied to any new data. The 2D/3D output restriction (option D) is a practical norm, not a hard limit, and option C has it backwards — t-SNE actually preserves local structure well but sacrifices global structure."
 
 - question: "You have high-dimensional data that you suspect lies on a curved, Swiss-roll-shaped manifold. You want to understand the cluster structure for a research presentation. Which method is most appropriate?"
   type: multiple-choice
@@ -48,10 +57,10 @@ Dimensionality reduction compresses high-dimensional data preserving structure. 
   answer: 2
   explanation: "PCA and ICA are linear methods — they project onto flat hyperplanes and will distort the intrinsic geometry of a curved manifold like a Swiss roll. t-SNE and UMAP are nonlinear methods specifically designed to reveal cluster structure in high-dimensional data for visualization. An autoencoder (option D) could learn the manifold but requires substantial training and is harder to interpret visually. For a research presentation aimed at understanding cluster structure, t-SNE or UMAP is the right tool."
 
-- question: "Unlike t-SNE and UMAP, a trained autoencoder encoder network can project new, unseen data points into the latent space."
+- question: "Unlike standard t-SNE, a trained autoencoder encoder network can project new, unseen data points into the latent space."
   type: true-false
   answer: true
-  explanation: "This is the critical distinction between parametric and non-parametric methods. t-SNE and UMAP are non-parametric: they produce coordinates for the training data only, with no learned function applicable to new data. An autoencoder encoder is a trained neural network — a parametric function — that can accept any input and map it to the latent representation. This makes autoencoders usable for feature engineering and downstream tasks, while t-SNE and UMAP are visualization tools only."
+  explanation: "This is the critical distinction between parametric and non-parametric methods. Standard t-SNE is non-parametric: it produces coordinates for the training data only, with no learned function applicable to new data. An autoencoder encoder is a trained neural network — a parametric function — that can accept any input and map it to the latent representation. This makes autoencoders usable for feature engineering and downstream tasks, while standard t-SNE is mainly a visualization tool."
 
 - question: "PCA is generally the best dimensionality reduction method for revealing complex cluster structure in high-dimensional biological data, because it is fast, interpretable, and widely used."
   type: true-false
@@ -70,7 +79,7 @@ From your study of PCA, you already understand the foundational idea: high-dimen
 
 **Linear methods** like PCA and **Independent Component Analysis (ICA)** find lower-dimensional representations through matrix operations. PCA maximizes variance along each successive component, making it ideal when the signal lives in directions of high spread. ICA instead seeks components that are statistically independent (not just uncorrelated), which is useful for separating mixed signals — the classic cocktail party problem where multiple speakers are recorded by multiple microphones. Both methods are fast, interpretable (each component is a linear combination of original features), and invertible (you can reconstruct an approximation of the original data). Their limitation is that they can only capture linear relationships: if the data lies on a curved manifold — imagine points arranged on a Swiss roll in 3D — linear projections will distort the intrinsic structure.
 
-**t-SNE** and **UMAP** are **nonlinear methods** designed specifically for visualization of high-dimensional data in 2D or 3D. t-SNE converts pairwise distances in the original space into probabilities (nearby points get high probability, distant points get low), then finds a low-dimensional arrangement that preserves those probabilities as well as possible. It excels at revealing cluster structure — groups of similar points form tight, well-separated clusters in the embedding. UMAP works on similar principles but is faster, better preserves global structure, and produces more interpretable distances between clusters. Both methods are non-parametric (they produce an embedding of the training data but can't directly project new points) and non-invertible (you can't reconstruct the original data from the 2D embedding). They are visualization tools, not feature engineering tools — the coordinates in the embedding have no intrinsic meaning.
+**t-SNE** and **UMAP** are **nonlinear methods** designed specifically for visualization of high-dimensional data in 2D or 3D. t-SNE converts pairwise distances in the original space into probabilities (nearby points get high probability, distant points get low), then finds a low-dimensional arrangement that preserves those probabilities as well as possible. It excels at revealing cluster structure — groups of similar points form tight, well-separated clusters in the embedding. UMAP works on similar principles but is faster, better preserves global structure, and produces more interpretable distances between clusters. Both methods are non-parametric. Standard t-SNE produces an embedding of the training data but can't directly project new points, while the reference UMAP implementation can place new points approximately. Neither gives an exact way to reconstruct the original data from the 2D embedding. They are mainly visualization tools, not feature engineering tools — the coordinates in the embedding have no intrinsic meaning.
 
 **Autoencoders** use neural networks to learn nonlinear dimensionality reduction. An encoder network compresses the input to a low-dimensional **bottleneck** (the latent representation), and a decoder network reconstructs the original input from this bottleneck. Training minimizes reconstruction error, forcing the bottleneck to capture the most important features. Unlike t-SNE and UMAP, autoencoders are parametric (the encoder can project new data) and the latent dimensions can be used as features for downstream tasks. Variational autoencoders (VAEs) add a probabilistic structure to the latent space, making it smooth and continuous, which enables generation of new data by sampling from the latent space.
 

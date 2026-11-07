@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Interpretive community theory argues that meaning is constructed through shared interpretive practices and conventions within historically situated communities. Literary interpretation is never purely individual but shaped by a community's expectations, strategies, and assumptions—making interpretation social and institutional rather than subjective.
 
+## How It's Best Learned
+Begin with the anecdote behind Fish's title: a student asks "Is there a text in this class?" and the teacher hears a question about the reading list instead of about theory. Ask what setting made each meaning obvious. Then run Fish's classroom experiment: present a list of names on the board as a religious poem, let the group interpret it, and trace which shared conventions produced their readings.
+
+## Common Misconceptions
+- If meaning comes from readers, each person can make a text mean whatever they want. (Fish argues the reverse: readers are never free agents, because the strategies they use come from communities they belong to. Those strategies limit what a reader can see.)
+- An interpretive community is a group of people who meet in one place. (It is a set of shared assumptions and strategies. One reader can belong to several communities at once and move between them.)
+- Without a fixed text, no reading can be judged wrong. (Within a community, readings are judged against shared standards of evidence and relevance. Fish rejects relativism; he denies only that those judgments rest on a text outside all frameworks.)
+
 ## Questions
 
 ```yaml

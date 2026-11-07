@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Postcolonial theory analyzes how colonized subjects negotiate identity between domination and agency. Hybridity describes the mixing of colonial and indigenous forms, and mimicry—a colonized subject's strategic repetition with difference—can be a form of subversion. Literature by postcolonial authors enacts these negotiations between cultural sameness and difference.
 
+## How It's Best Learned
+Start with the passage Bhabha quotes from Macaulay's 1835 Minute on Indian Education, which calls for a class "Indian in blood and colour, but English in taste." Ask what the colonizer wants from such a class and what it fears. Then read Caliban's "You taught me language, and my profit on't / Is, I know how to curse" as the same tool turned around.
+
+## Common Misconceptions
+- Hybridity is an even blend of two cultures that were pure before contact. (Bhabha denies that either culture was pure to begin with. The third space produces forms that cannot be reduced to either source.)
+- Mimicry subverts colonial rule only when the colonized person means to mock the colonizer. (It can be used on purpose, as Caliban uses Prospero's language. In Bhabha's account, though, mimicry begins as a colonial demand, and the gap in "not quite" unsettles authority with or without the mimic's intent.)
+- Stressing hybridity implies colonial power was mild or evenly shared. (Hybridity theory describes negotiation under domination. It does not deny the violence or inequality of colonial rule.)
+
 ## Questions
 
 ```yaml

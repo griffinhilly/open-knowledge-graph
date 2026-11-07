@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Graph neural networks extend deep learning to graph-structured data by propagating information across edges. GNNs learn node representations by iteratively aggregating neighbor information. Variants include GCNs (convolutional), GraphSAGE (sampling), and GATs (attention). Applications span social networks, molecules, knowledge graphs, and recommendations.
 
+## How It's Best Learned
+Run message passing by hand on a path graph A–B–C–D with scalar features 1, 0, 0, 0. Each layer replaces a node's value with the mean of itself and its neighbors, with no weights. C first becomes nonzero after two layers and D after three, which shows the k-hop receptive field. Then add a weight matrix and nonlinearity and train it on a small citation dataset.
+
+## Common Misconceptions
+- Stacking more GNN layers always helps. (Repeated averaging can make node representations nearly identical, called over-smoothing. Many GNNs work best with only a few layers.)
+- A GNN's output depends on how the nodes are numbered. (Message passing is permutation-equivariant. Relabeling the nodes relabels the outputs and changes nothing else.)
+- A GNN can only run on the graph it was trained on. (The same weights are shared across all nodes, so the model can be applied to new graphs of different sizes, such as new molecules.)
+- A GCN learns how much each neighbor matters. (A GCN weights neighbors by a fixed degree-based normalization. Learned per-neighbor weights are what GATs add.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Baudrillard argues that in late capitalism, simulacra (copies without originals) have replaced reality; we inhabit hyperreality where mediated representations precede and constitute experience. Literature in the postmodern era reflects and participates in this collapse of the distinction between simulation and reality, raising questions about authenticity, reference, and the real.
 
+## How It's Best Learned
+Read Borges's one-paragraph "On Exactitude in Science," about a map as large as the empire, then see how Baudrillard reverses it: now the map precedes the territory. Next read the "most photographed barn in America" scene in DeLillo's *White Noise*. Ask what the tourists see when nobody looks at the barn itself, only at its fame and at one another taking pictures.
+
+## Common Misconceptions
+- Hyperreality means nothing real happens, so Baudrillard denied that people died in the Gulf War. (He did not deny the violence. He claimed the media spectacle became the event most people knew and acted on.)
+- A simulacrum is a fake copy of something real. (In Baudrillard's final stage, the simulacrum has no original. It refers to other signs instead of to a prior reality.)
+- Exposing a simulation lets us get back to the real thing behind it. (Baudrillard argues that obvious fakes such as Disneyland make their surroundings seem real by contrast. Exposing one simulation can hide how far simulation extends.)
+
 ## Questions
 
 ```yaml

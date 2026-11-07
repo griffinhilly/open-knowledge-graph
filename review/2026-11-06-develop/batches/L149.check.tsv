@@ -1,0 +1,74 @@
+domains/computer-science/theory-of-computation/3sat-satisfiability-variant.md	how	4	0	ok	clause split and 2-SAT implication cycle verified
+domains/computer-science/theory-of-computation/3sat-satisfiability-variant.md	mis	8	0	ok
+domains/computer-science/theory-of-computation/alphabets-and-language-definition.md	how	3	0	ok
+domains/computer-science/theory-of-computation/alphabets-and-language-definition.md	mis	8	0	ok
+domains/computer-science/theory-of-computation/alphabets-and-language-definition.md	old:q:2:question	1	1	fixed	"the set of most finite strings" changed to "all finite strings"
+domains/computer-science/theory-of-computation/alternating-turing-machines.md	how	3	0	ok	formula trace verified: only x = true survives both y
+domains/computer-science/theory-of-computation/alternating-turing-machines.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/alternating-turing-machines.md	old:ex	2	2	fixed	"Sigma_k^P ... alternate k times" changed to k - 1 (contradicted same paragraph); "ATIME(f(n)) = DSPACE(f(n))" changed to APTIME = PSPACE (actual result is ATIME(f) in DSPACE(f) in ATIME(f^2), not equality)
+domains/computer-science/theory-of-computation/alternating-turing-machines.md	old:q:1:explanation	1	1	fixed	"alternating k times" changed to k - 1 (explanation itself puts one alternation at Pi_2^P)
+domains/computer-science/theory-of-computation/alternating-turing-machines.md	old:q:4	1	1	ok	NOT fixed, note only: question and answer state ATIME(f(n)) = DSPACE(f(n)) as a theorem; only APTIME = PSPACE and ATIME(f) in DSPACE(f) in ATIME(f^2) hold; needs a rewrite. Core Idea "one level of alternation matches nondeterministic TM power" is also unclear
+domains/computer-science/theory-of-computation/automata-fundamentals-and-models.md	mis	6	0	ok	note (old q:3 explanation): "non-recursively-enumerable languages (which no algorithm can decide)" blurs recognize vs decide; true but misleading, left as is
+domains/computer-science/theory-of-computation/boolean-satisfiability-and-reductions.md	how	3	0	ok	2-clique via x2 verified
+domains/computer-science/theory-of-computation/boolean-satisfiability-and-reductions.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/bpp-complexity-class.md	how	4	0	ok	7/27, 51/243 and the 1/2 case recomputed
+domains/computer-science/theory-of-computation/bpp-complexity-class.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/bpp-complexity-class.md	old:q:1:options	1	1	fixed	correct option said derandomization assumes "strong one-way functions exist"; Impagliazzo-Wigderson assumes exponential circuit lower bounds for E (one-way functions give only subexponential simulation). Note: Core Idea sentence "BPP subset NP and BPP subset P with high probability" is garbled, left as is
+domains/computer-science/theory-of-computation/cfg-pda-equivalence.md	how	3	0	ok	stack trace for aabb verified
+domains/computer-science/theory-of-computation/cfg-pda-equivalence.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/church-turing-thesis.md	how	3	0	ok
+domains/computer-science/theory-of-computation/church-turing-thesis.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/church-turing-thesis.md	old:core	1	1	fixed	"recognizable by a Turing machine" changed to "computable by a Turing machine" (matches Explainer). Note: q:3 (physical computer) relies on the physical form of the thesis, left as is
+domains/computer-science/theory-of-computation/closure-properties-cfl.md	how	3	0	ok	note: existing misconceptions are in old format (no parenthetical correction), not in scope
+domains/computer-science/theory-of-computation/closure-properties-regular-languages.md	how	4	0	ok	product DFA and a*b* intersection verified
+domains/computer-science/theory-of-computation/closure-properties-regular-languages.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/complexity-class-np-definition.md	how	3	0	ok	3 + 14 = 17 verified
+domains/computer-science/theory-of-computation/complexity-class-np-definition.md	mis	8	0	ok	note (old q:4 answer): "instantly collapsing ... virtually all public-key cryptography" overstates (a nonconstructive or high-degree P = NP proof breaks nothing at once), left as is
+domains/computer-science/theory-of-computation/complexity-class-p-definition.md	how	3	0	ok
+domains/computer-science/theory-of-computation/complexity-class-p-definition.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/context-free-grammar-properties-and-ambiguity.md	how	4	0	ok	20 vs 14 verified; note: existing misconception is in old format, not in scope
+domains/computer-science/theory-of-computation/context-sensitive-languages.md	how	4	0	ok	aabbcc derivation verified step by step; max length 6
+domains/computer-science/theory-of-computation/context-sensitive-languages.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/cyk-algorithm-membership-testing.md	mis	8	0	ok
+domains/computer-science/theory-of-computation/cyk-algorithm-membership-testing.md	old:core	1	1	fixed	"optimal for arbitrary CFGs" removed; Valiant's matrix-multiplication algorithm is asymptotically faster than O(n^3)
+domains/computer-science/theory-of-computation/cyk-algorithm-membership-testing.md	old:q:4:explanation	2	2	fixed	"cubic complexity is unavoidable" and "theoretically optimal algorithm" replaced with standard bound plus mention of Valiant's faster but impractical algorithm
+domains/computer-science/theory-of-computation/dfa-properties-and-minimization.md	how	3	0	ok	4-state DFA and partition {0,2},{1,3} verified stable
+domains/computer-science/theory-of-computation/dfa-properties-and-minimization.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/dfa-properties-and-minimization.md	old:core	1	1	fixed	"Hopcroft-Karp algorithm" (bipartite matching) changed to "Hopcroft's algorithm"
+domains/computer-science/theory-of-computation/diagonalization-and-uncomputability.md	how	3	1	fixed	"decimal expansions, as Cantor did": Cantor's 1891 diagonal proof used two-symbol sequences, not decimals; reworded to "the textbook form of Cantor's argument for the reals". Old q:2 explanation and Explainer make the same historical slip, left as is
+domains/computer-science/theory-of-computation/diagonalization-and-uncomputability.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/exptime-expspace-classes.md	how	4	0	ok	configuration bound verified
+domains/computer-science/theory-of-computation/exptime-expspace-classes.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/exptime-expspace-classes.md	old:core	1	1	fixed	"EXPTIME strictly contains PSPACE by hierarchy theorems" (open problem) changed to "EXPTIME contains PSPACE, and it strictly contains P by the time hierarchy theorem"
+domains/computer-science/theory-of-computation/hamiltonian-path-cycle.md	how	4	0	ok	3x3 grid: 5/4 coloring, four degree-3 vertices verified
+domains/computer-science/theory-of-computation/hamiltonian-path-cycle.md	mis	6	1	fixed	bullet 1: the added-universal-vertex reduction turns path into cycle, which shows cycle is at least as hard as path, the wrong direction to refute "path is easier"; replaced with the cycle-to-path reduction (copy a vertex, attach a pendant vertex to it and to its copy)
+domains/computer-science/theory-of-computation/hamiltonian-path-cycle.md	old:core	1	1	fixed	shortest-cycle detection "by DFS" changed to "by BFS"
+domains/computer-science/theory-of-computation/hamiltonian-path-cycle.md	old:ex	1	1	fixed	Karp 1972 "via reduction from the satisfiability problem" changed to "via a chain of reductions from the satisfiability problem through vertex cover"
+domains/computer-science/theory-of-computation/hardness-of-approximation.md	how	4	0	ok	TSP gap: n vs more than alpha*n verified
+domains/computer-science/theory-of-computation/hardness-of-approximation.md	mis	6	0	ok	note (old Core Idea): "max clique not better than n^epsilon" is weaker than and inconsistent with the n^(1-epsilon) in q:0 and Explainer, left as is
+domains/computer-science/theory-of-computation/kleene-theorem.md	how	3	0	ok	(b | ab*a)* verified by state elimination
+domains/computer-science/theory-of-computation/kleene-theorem.md	old:q:3:question	1	1	fixed	"most define the same class" changed to "define the same class" (all three define it). Note: existing misconceptions are in old format, not in scope
+domains/computer-science/theory-of-computation/limitations-of-context-free.md	how	3	0	ok
+domains/computer-science/theory-of-computation/limitations-of-context-free.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/limitations-of-finite-automata.md	how	3	0	ok
+domains/computer-science/theory-of-computation/limitations-of-finite-automata.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/linear-bounded-automata.md	how	4	0	ok
+domains/computer-science/theory-of-computation/linear-bounded-automata.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/linear-bounded-automata.md	old:q:2	1	1	fixed	"An LBA is guaranteed to halt on every input" (false; LBAs can loop) reworded to "Every LBA can be converted into an equivalent LBA that halts on every input" (answer true kept); explanation now says the machine counts steps and rejects past the configuration count
+domains/computer-science/theory-of-computation/linear-bounded-automata.md	old:ex	1	1	fixed	"every LBA computation is guaranteed to halt" changed to "every LBA can be made to halt on all inputs, by counting steps up to the number of possible configurations"
+domains/computer-science/theory-of-computation/mealy-moore-machines.md	how	4	0	ok	0011 gives Mealy 0101, Moore 00101; 3 and 5 states verified
+domains/computer-science/theory-of-computation/mealy-moore-machines.md	mis	6	0	ok	note (old Core Idea): "Both recognize the same input languages" (transducers do not accept) and synchronous/asynchronous wording are misleading, left as is
+domains/computer-science/theory-of-computation/multi-tape-turing-machines.md	how	3	0	ok
+domains/computer-science/theory-of-computation/multi-tape-turing-machines.md	mis	6	0	ok	note (old q:4 answer): "if we defined polynomial time differently on single-tape TMs, some P problems might fall outside" is confused and contradicts the next sentence, left as is
+domains/computer-science/theory-of-computation/np-completeness.md	how	4	0	ok	triangle check: IS 1, VC 2
+domains/computer-science/theory-of-computation/np-completeness.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/oracle-turing-machines.md	how	3	0	ok
+domains/computer-science/theory-of-computation/oracle-turing-machines.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/oracle-turing-machines.md	old:ex	1	1	fixed	"Give a Sigma_2^P machine an NP oracle, and you get Sigma_3^P" changed to "Give an NP machine a Sigma_2^P oracle"
+domains/computer-science/theory-of-computation/oracle-turing-machines.md	old:core	1	1	fixed	"relativistic methods" changed to "relativizing methods"
+domains/computer-science/theory-of-computation/parse-trees-ambiguity-and-derivation.md	how	3	0	ok	both leftmost derivations of aaa verified
+domains/computer-science/theory-of-computation/parse-trees-ambiguity-and-derivation.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/parse-trees-ambiguity-and-derivation.md	old:q:0:explanation	1	1	fixed	a = 1 example gave equal results (2 and 2), undercutting the point; replaced with a = 2 (8 vs 6)
+domains/computer-science/theory-of-computation/partition-subset-sum-problems.md	how	4	1	fixed	"reachable sums after each item" listed three sets for four items, implying the final set is {0,1,3,4,5}; added the fourth set {0,1,2,3,4,5}
+domains/computer-science/theory-of-computation/partition-subset-sum-problems.md	mis	8	0	ok	greedy 7 vs 5 on {3,3,2,2,2} verified
+domains/computer-science/theory-of-computation/partition-subset-sum-problems.md	old:core,q:3,ex	3	3	ok	NOT fixed, note only: "Partition has no PTAS unless P = NP" is false for the usual optimization version (minimize the larger part, which has an FPTAS); true only for difference-style objectives. Needs a definition or rewrite, too large for a minimal edit

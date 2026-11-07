@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Mixture models represent data as weighted combinations of K component distributions. Gaussian Mixture Models (GMM) use Gaussian components fit via EM. GMMs provide soft assignments (membership probabilities) unlike k-means' hard assignments. GMMs enable principled model selection via likelihood and provide density estimation.
 
+## How It's Best Learned
+Compute responsibilities by hand in 1D. With equal weights, unit variances and means 0 and 4, the point x = 2 splits 0.5 and 0.5. Widen the second component to variance 4, and the same point goes about 0.69 to it even though it sits midway. Then fit GMMs with K = 1 to 6 on 2D data and choose K by BIC.
+
+## Common Misconceptions
+- Adding components always gives a better mixture model. (Training likelihood keeps rising as K grows, so it rewards overfitting. BIC or held-out likelihood penalize the extra components.)
+- Mixture models must use Gaussian components. (Components can be any distribution, such as Bernoulli for binary data or Poisson for counts. A GMM is the Gaussian case.)
+- The maximum-likelihood GMM is always a sensible fit. (Likelihood can grow without bound if one component collapses onto a single point and its variance shrinks toward zero. A variance floor or a prior prevents this.)
+- A mixing weight is the fraction of points hard-assigned to that component. (It is the prior probability of the component. EM estimates it as the average responsibility, which counts fractional memberships.)
+
 ## Questions
 
 ```yaml

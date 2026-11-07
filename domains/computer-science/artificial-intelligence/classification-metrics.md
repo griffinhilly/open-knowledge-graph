@@ -22,7 +22,16 @@ status: validated
 # Classification Metrics and Evaluation
 
 ## Core Idea
-Classification metrics quantify performance beyond accuracy. Precision measures false positive rate; recall measures false negatives. F1 balances both. Macro-averaging treats all classes equally; weighted-averaging accounts for class frequency. Metric choice depends on problem costs: precision matters when false positives are expensive, recall when false negatives are costly.
+Classification metrics quantify performance beyond accuracy. Precision penalizes false positives; recall penalizes false negatives. F1 balances both. Macro-averaging treats all classes equally; weighted-averaging accounts for class frequency. Metric choice depends on problem costs: precision matters when false positives are expensive, recall when false negatives are costly.
+
+## How It's Best Learned
+Start from one confusion matrix with TP = 40, FP = 10, FN = 40 and TN = 910. Accuracy is 95%, yet precision is 0.80, recall 0.50 and F1 about 0.62. Then move the threshold, recompute the four cells and plot each precision-recall pair. Finish with a three-class table where a rare class is always missed, and compare its macro and weighted recall.
+
+## Common Misconceptions
+- A model has one precision and one recall. (Both depend on the decision threshold. Raising the threshold usually raises precision and lowers recall.)
+- Precision measured on a test set will carry over to data with a different class balance. (Precision depends on how common positives are. With the same recall and false positive rate, precision drops when positives become rarer.)
+- Macro and weighted averages tell the same story. (Weighted averaging is dominated by the large classes, so poor results on a rare class can hide. Macro averaging gives that class equal say.)
+- A high F1 score means the model fits the task. (F1 weights precision and recall equally and ignores true negatives. When one error type costs more, an Fβ score or a cost-based threshold fits better.)
 
 ## Questions
 

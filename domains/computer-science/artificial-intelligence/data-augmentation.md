@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Data augmentation generates synthetic training examples through domain-appropriate transformations (image rotations, text paraphrasing) without collecting new labels. This increases effective dataset size and improves robustness. Domain knowledge is critical: augmentations must preserve label semantics to avoid introducing noise.
 
+## How It's Best Learned
+Train one small image classifier on a 1,000-image subset with and without flips, crops and color jitter, and compare the gaps between training and validation accuracy. Then audit each transform: apply it to ten examples and ask whether every label still holds. Run the horizontal flip on digit images and on animal photos to see one transform pass in one task and fail in the other.
+
+## Common Misconceptions
+- Ten augmented copies of an image are worth ten new images. (The copies are strongly correlated with the original, so they carry much less new information than fresh samples.)
+- The validation and test sets should get the same random augmentations as training. (Evaluation data should look like real inputs. Test-time augmentation, which averages predictions over several transformed copies, is a separate and deliberate choice.)
+- Stronger augmentation is better. (Transforms that are too strong push inputs away from real data and can erase label information. Their strength is a hyperparameter to tune.)
+- It is fine to augment the dataset first and split it afterward. (Copies of one original can then land in both training and test sets, which leaks information and inflates the test score.)
+
 ## Questions
 
 ```yaml

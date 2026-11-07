@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Few-shot learning enables models to learn new classes from very few examples (1-shot, 5-shot) by leveraging prior knowledge. Metric learning approaches learn similarity functions; model-agnostic meta-learning discovers good initializations. Prototypical networks classify based on distances to learned class prototypes in embedding space.
 
+## How It's Best Learned
+Classify one query with a prototypical network by hand in a 2D embedding. Class A has support points (0,0) and (2,0), so its prototype is (1,0). Class B has (4,4) and (4,6), so its prototype is (4,5). The query (2,1) has squared distance 2 to A and 20 to B, so it goes to A. Then write the episode sampler that builds such N-way K-shot tasks from disjoint classes.
+
+## Common Misconceptions
+- Few-shot models are trained on very little data. (They usually need a large base dataset with many classes. "Few" means the number of labeled examples per new class at test time.)
+- A prototype is a weight vector stored for each class during training. (It is the mean embedding of the support examples, computed at test time. Only the embedding network is trained, which is why unseen classes work.)
+- MAML's learned initialization should already perform well on each task. (It is a starting point chosen so that a few gradient steps on the support set work well. Before those steps it may do poorly.)
+- Fine-tuning a pretrained network on five examples is the same as few-shot learning. (Plain fine-tuning on so little data tends to overfit. Few-shot methods train specifically for adapting from small support sets.)
+
 ## Questions
 
 ```yaml

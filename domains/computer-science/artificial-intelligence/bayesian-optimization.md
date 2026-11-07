@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bayesian optimization efficiently searches hyperparameter spaces by modeling the objective as a Gaussian process and using acquisition functions to guide exploration. It balances exploration (trying unknown regions) and exploitation (refining good regions). This dramatically reduces function evaluations compared to grid or random search.
 
+## How It's Best Learned
+Run it on a one-dimensional function you can plot, such as f(x) = x·sin(x) on [0, 10], which has a small peak near x = 2 and a larger one near x = 8. Start from three points. After each new evaluation, plot the GP mean, its uncertainty band and the Expected Improvement curve. Watch EI shift between refining a peak and probing wide gaps.
+
+## Common Misconceptions
+- The acquisition function picks the point with the best predicted value. (That would be pure exploitation. Functions like Expected Improvement also reward high uncertainty, so the next point can have a mediocre predicted mean.)
+- A Gaussian process surrogate only works if the objective values follow a bell curve. (The GP is a prior over functions. Its kernel encodes how smooth the function is assumed to be, and choosing that kernel matters far more than the shape of any value histogram.)
+- Bayesian optimization is guaranteed to find the global optimum. (With a poor kernel or a small budget it can settle near a local optimum. Its strength is making good use of few evaluations.)
+- Bayesian optimization beats random search on every problem. (When evaluations are cheap, the space has many dimensions, or many trials run in parallel, random search can be just as good for less overhead.)
+
 ## Questions
 
 ```yaml

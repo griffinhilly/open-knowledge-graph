@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The subaltern refers to colonized, marginalized subjects excluded from dominant representation and voice (Spivak). Postcolonial literature attempts to represent subaltern experience and agency while theory remains attentive to the problems and politics of representation. Literary texts become sites where subaltern subjectivity is asserted, imagined, and analyzed as a political claim.
 
+## How It's Best Learned
+Read Mahasweta Devi's story "Draupadi," which Spivak translated. For each passage about Dopdi, note who describes her (the officer Senanayak, the narrator, the official record) and in whose terms. Then mark the moments when she acts outside those terms, above all the ending, when she refuses to cover herself. Finish by asking who is representing her, from what position, and for which readers.
+
+## Common Misconceptions
+- A writer from a formerly colonized country automatically speaks as the subaltern. (Origin does not settle the question. Class, language, publisher and audience still shape whose experience gets told and how.)
+- An accurate depiction of subaltern life solves the problem of representation. (Accuracy of content leaves the frame in place. Who tells the story, for whom and through which institutions still matters.)
+- Because representation is compromised, postcolonial assertions of voice have no value. (Such assertions remain politically important. Criticism holds their value and their limits in view together.)
+
 ## Questions
 
 ```yaml

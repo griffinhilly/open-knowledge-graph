@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Gradient boosting fits weak learners sequentially to residuals, focusing on remaining errors. Each learner reduces previous prediction errors. XGBoost and LightGBM are efficient implementations with regularization. Works with any differentiable loss function.
 
+## How It's Best Learned
+Do two boosting rounds by hand with squared error. Take x = 1, 2, 3 with y = 2, 4, 9. Start at the mean, 5, so residuals are −3, −1, 4. A stump splitting x ≤ 2 predicts −2 and 4. With learning rate 0.5, predictions become 4, 4, 7, and the sum of squared errors drops from 26 to 8. Then rerun it with absolute error and fit the signs of the errors.
+
+## Common Misconceptions
+- Each tree is trained on the original target values. (After the first prediction, each tree fits the current pseudo-residuals, the negative gradient of the loss at the current predictions.)
+- Gradient boosting always fits plain residuals. (That holds for squared error. For other losses, such as log-loss or absolute error, the targets are the negative gradients, which differ from y − ŷ.)
+- A smaller learning rate makes the model worse because each tree adds less. (With more trees to compensate, a smaller rate often generalizes better. The cost is longer training.)
+- Adding more trees keeps improving test accuracy. (Past some point the ensemble fits noise. The number of trees is usually set by early stopping on validation data.)
+
 ## Questions
 
 ```yaml

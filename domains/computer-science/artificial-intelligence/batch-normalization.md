@@ -29,6 +29,12 @@ Batch normalization normalizes layer inputs to have zero mean and unit variance 
 ## How It's Best Learned
 Train deep networks with and without batch normalization and observe differences in training speed, final accuracy, and insensitivity to initialization.
 
+## Common Misconceptions
+- After batch normalization, every layer's output has zero mean and unit variance. (The learned γ and β rescale and shift the normalized values, so the output can have any mean and spread the network finds useful.)
+- Batch normalization works the same at any batch size. (With very small batches the batch mean and variance are noisy estimates. Layer normalization and group normalization avoid depending on the batch.)
+- It is proven that batch normalization helps by removing internal covariate shift. (That was the original explanation. Later work questioned it and pointed to smoother optimization instead, and the mechanism is still debated.)
+- The layer just before batch normalization needs its own bias term. (Subtracting the batch mean cancels any constant bias, and β already supplies a learned shift. The bias is redundant there.)
+
 ## Questions
 
 ```yaml

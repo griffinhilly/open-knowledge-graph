@@ -17,7 +17,16 @@ status: validated
 # Fairness in Machine Learning
 
 ## Core Idea
-Fairness addresses systematic bias that discriminates against protected groups. Fairness definitions include demographic parity (equal prediction rates), equalized odds (equal error rates across groups), and calibration (equal accuracy per group). Achieving fairness requires measuring bias, selecting appropriate fairness metrics, and retraining or post-processing models.
+Fairness addresses systematic bias that discriminates against protected groups. Fairness definitions include demographic parity (equal prediction rates), equalized odds (equal error rates across groups), and calibration (predicted probabilities match observed outcome rates within each group). Achieving fairness requires measuring bias, selecting appropriate fairness metrics, and retraining or post-processing models.
+
+## How It's Best Learned
+Take one scored dataset with two groups whose base rates differ. Build a separate confusion matrix per group and compute selection rate, true positive rate, false positive rate and positive predictive value for each. Then move one group's decision threshold and recompute. Watching one metric close while another opens makes the tradeoffs among definitions concrete.
+
+## Common Misconceptions
+- Dropping the protected attribute from the inputs makes a model fair. (Other features, such as zip code, can act as proxies, so group disparities can remain.)
+- Equal overall accuracy across groups means the model treats them equally. (Equal accuracy can hide different error types, such as more false positives for one group and more false negatives for another.)
+- There is one correct fairness metric that every system should meet. (The definitions encode different values and can conflict. When base rates differ, a non-perfect classifier cannot satisfy calibration and equal error rates at once.)
+- Demographic parity guarantees that predictions are correct for each group. (It equalizes only the rate of positive predictions and says nothing about whether those predictions are right.)
 
 ## Questions
 

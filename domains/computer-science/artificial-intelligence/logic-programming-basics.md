@@ -25,6 +25,12 @@ Logic programming (Prolog) uses first-order logic clauses and backward chaining 
 ## How It's Best Learned
 Write Prolog programs for relational problems (family relations, graph traversal) and understand how backtracking explores the proof space.
 
+## Common Misconceptions
+- `\+ G` in Prolog means G is false. (It means G could not be proved from the program, which is negation as failure. That matches logical negation only under a closed-world assumption.)
+- `X = 2 + 3` sets X to 5. (`=` unifies, so X is bound to the term 2+3. Evaluating arithmetic needs `X is 2 + 3`.)
+- Because Prolog is based on logic, the order of clauses and goals does not matter. (Prolog tries them in the order written, depth-first. A reordering can change the order of answers or turn a working program into an infinite loop.)
+- Prolog's unification is the same as unification in logic. (Most Prolog systems skip the occurs check by default, so `X = f(X)` succeeds instead of failing.)
+
 ## Questions
 
 ```yaml
@@ -42,11 +48,11 @@ Write Prolog programs for relational problems (family relations, graph traversal
   type: multiple-choice
   options:
     - "A compile-time error is raised identifying the unknown predicate"
-    - "A runtime type error is thrown when the predicate is first evaluated"
+    - "A runtime existence error is raised when the undefined predicate is first called"
     - "The query silently fails — Prolog returns 'false' with no error message"
     - "Prolog prompts the user to define the missing predicate interactively"
-  answer: 2
-  explanation: "Prolog has no type system and no compile-time predicate checking. A misspelled predicate name simply has no matching clauses in the database, so unification fails and the query returns false (or 'no'). There is no error message unless you have explicitly enabled the 'unknown' flag. This silent failure is a notorious source of debugging difficulty in Prolog: a typo masquerades as a genuine negative answer. This is one of the practical limitations that makes Prolog error-prone for large programs."
+  answer: 1
+  explanation: "Prolog has no type system and no compile-time predicate checking, so the typo is not caught when the program loads. In ISO Prolog, and in SWI-Prolog by default, calling a predicate that has no clauses and was never declared raises an existence_error at runtime (for example, 'Unknown procedure: grandparnet/2'). The query fails silently only if the 'unknown' flag is set to fail or the predicate is declared dynamic. In that setting a typo can masquerade as a genuine negative answer, which is a known source of debugging difficulty in large programs."
 
 - question: "In Prolog, when a sub-goal fails during query resolution, the interpreter backtracks by undoing the most recent variable binding and attempting alternative clause matches."
   type: true-false
@@ -72,4 +78,4 @@ A Prolog program consists of **facts** and **rules**. A fact like `parent(alice,
 
 The engine that makes this work is **unification**. When Prolog tries to match a goal against a rule head, it finds a substitution of variables that makes them identical. For `grandparent(alice, W)`, it unifies with the rule head `grandparent(X, Z)` by binding X to alice and Z to W, then attempts to prove `parent(alice, Y)` and `parent(Y, W)`. If the first sub-goal succeeds with Y = bob, it then tries `parent(bob, W)`. If that succeeds with W = charlie, the query returns `W = charlie`. If at any point a sub-goal fails, Prolog **backtracks** — it undoes the most recent variable binding and tries alternative matches. This systematic exploration of the proof space is what gives Prolog its power for search and constraint problems.
 
-The elegance of logic programming comes with practical tradeoffs. Because Prolog searches depth-first by default, the order of clauses matters: a poorly ordered recursive rule can send the interpreter into an infinite loop. There is no type system catching errors at compile time, so a misspelled predicate name simply fails silently rather than raising an error. And while Prolog excels at relational reasoning, graph traversal, and symbolic AI tasks like natural language parsing, it struggles with numerical computation and problems that require fine-grained control over execution order. Understanding these strengths and limitations helps you recognize when logic programming is the right tool — typically when your problem is naturally expressed as relationships and constraints rather than sequential transformations.
+The elegance of logic programming comes with practical tradeoffs. Because Prolog searches depth-first by default, the order of clauses matters: a poorly ordered recursive rule can send the interpreter into an infinite loop. There is no type system catching errors at compile time, so a misspelled predicate name is caught only at runtime, when the call raises an existence error (or fails silently if the `unknown` flag is set to fail). And while Prolog excels at relational reasoning, graph traversal, and symbolic AI tasks like natural language parsing, it struggles with numerical computation and problems that require fine-grained control over execution order. Understanding these strengths and limitations helps you recognize when logic programming is the right tool — typically when your problem is naturally expressed as relationships and constraints rather than sequential transformations.

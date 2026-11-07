@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Haraway's cyborg is a hybrid figure that disrupts boundaries between nature and culture, organism and machine, physical and virtual. Rather than mourning these transgressions, she celebrates the cyborg as capable of resisting domination and forging coalitions across difference. Literary and cultural representations of cyborgs, androids, and technologically-mediated humans reveal how identity and embodiment are always already technologically constituted, challenging humanist assumptions.
 
+## How It's Best Learned
+Start with the opening pages of "A Cyborg Manifesto" and list the boundary breakdowns Haraway names, such as human/animal and organism/machine. Then take one cyborg text, such as the replicants of *Blade Runner*, and make a table: for each boundary, does the text dissolve it or police it, and who benefits? Close by asking what Haraway means when she says she would rather be a cyborg than a goddess.
+
+## Common Misconceptions
+- Haraway's cyborg is a cheerful celebration of technology. (She calls cyborgs the illegitimate offspring of militarism and patriarchal capitalism. Her hope is that such offspring can be unfaithful to their origins, which is a political wager rather than techno-optimism.)
+- The cyborg only refers to people with literal machine parts. (Haraway presents the cyborg as an ironic political myth. It names any hybrid that crosses boundaries such as human/animal or physical/non-physical, including ordinary life shaped by medicine and communication technology.)
+- Giving up natural identity means giving up feminist politics. (Haraway writes as a socialist feminist. She replaces coalition by shared essence with coalition by affinity, so the politics remains while its foundation changes.)
+
 ## Questions
 
 ```yaml

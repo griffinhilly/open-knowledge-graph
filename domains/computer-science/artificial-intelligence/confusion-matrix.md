@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A confusion matrix tabulates true positives, false positives, true negatives, and false negatives for binary classification (generalizes to multi-class). It enables computing precision, recall, specificity, and F1-score. Visualizing confusion matrices reveals which classes are confused, guiding targeted model improvements.
 
+## How It's Best Learned
+Tally a confusion matrix by hand from about 20 predictions and their true labels, and write down which axis is actual and which is predicted. Compute precision, recall and specificity from the four cells. Then take a 3 × 3 table with actual classes in rows. Divide each row by its total to get per-class recall, and each column by its total for per-class precision.
+
+## Common Misconceptions
+- The rows of a confusion matrix are the predicted classes. (Layouts differ between sources. scikit-learn puts actual classes in rows, while some texts put predictions there, so read the axis labels first.)
+- It does not matter which class is called positive. (Precision and recall are computed for the positive class. Swap the labels and the numbers change, and recall for the negative class equals specificity.)
+- If class A is often mistaken for class B, then B is often mistaken for A. (Entries (A, B) and (B, A) are counted separately and can differ a lot. A digit recognizer may often read a 7 as a 1 but rarely read a 1 as a 7.)
+- The matrix tells you which error is worse. (It counts errors without weighing them. How much a false positive costs compared with a false negative comes from the application.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ A confusion matrix tabulates true positives, false positives, true negatives, an
   answer: 1
   explanation: "Recall = TP / (TP + FN) = 600 / (600 + 200) = 600 / 800 = 0.75. Recall answers: 'Of all actual spam, what fraction did the filter catch?' Option A is precision (TP/(TP+FP) = 600/1000 = 0.60), which answers 'Of everything flagged as spam, how much really was?' Option C is overall accuracy = 8600/9200 ≈ 0.93. Notice that precision (0.60) and recall (0.75) diverge — making the filter more aggressive would increase recall but lower precision, illustrating the inherent tradeoff."
 
-- question: "A classifier with 99% accuracy is necessarily better than one with 95% accuracy for a fraud detection task where primarily 1% of transactions are fraudulent."
+- question: "A classifier with 99% accuracy is necessarily better than one with 95% accuracy for a fraud detection task where 1% of transactions are fraudulent."
   type: true-false
   answer: false
   explanation: "A model that labels every transaction as 'not fraud' achieves 99% accuracy — but catches zero fraud cases (0% recall). For a fraud detection system, the relevant metrics are precision and recall for the fraud class. A model with 95% overall accuracy that catches 80% of actual fraud has far greater practical value, despite lower aggregate accuracy. This is the core lesson of the confusion matrix: class-level metrics replace overall accuracy whenever class distributions are imbalanced or error costs are asymmetric."
@@ -57,7 +66,7 @@ A confusion matrix tabulates true positives, false positives, true negatives, an
 
 - question: "Explain why 'accuracy' is a misleading metric for a fraud detection system where 99% of transactions are legitimate, and identify two metrics that would be more informative."
   type: short-answer
-  answer: "Accuracy measures the fraction of all predictions that are correct, but when 99% of cases are legitimate, a model that always predicts 'legitimate' achieves 99% accuracy while catching zero fraud. More informative metrics are precision (of transactions flagged as fraud, what fraction are actually fraudulent — measuring the false alarm rate) and recall (of all actual fraud cases, what fraction was detected — measuring detection capability). These class-specific metrics expose what accuracy hides: whether the model actually works for its purpose."
+  answer: "Accuracy measures the fraction of all predictions that are correct, but when 99% of cases are legitimate, a model that always predicts 'legitimate' achieves 99% accuracy while catching zero fraud. More informative metrics are precision (of transactions flagged as fraud, what fraction are actually fraudulent — showing how many alarms are false) and recall (of all actual fraud cases, what fraction was detected — measuring detection capability). These class-specific metrics expose what accuracy hides: whether the model actually works for its purpose."
   explanation: "The confusion matrix was designed for exactly this situation: when the cost of different error types differs. Missing fraud (false negative) costs far more than a false alarm (false positive), yet accuracy weights both errors equally. In imbalanced settings, F1-score (harmonic mean of precision and recall) is also more meaningful than accuracy. The general principle: choose metrics based on which errors matter most in the application context, not on which metric is easiest to compute."
 ```
 

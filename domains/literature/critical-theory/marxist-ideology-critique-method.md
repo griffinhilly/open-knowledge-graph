@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Marxist critics examine how literature naturalizes material conditions and class relations through ideology. Literature does not simply reflect reality; it actively mystifies or reproduces economic structures by making them appear inevitable. Critique demystifies these ideological operations, revealing the material labor and economic relations obscured by cultural artifacts.
 
+## How It's Best Learned
+Take a passage describing a comfortable interior or a fine meal and list every object in it. Beside each, write who made it and whether the text shows that labor. Then apply the same question to a whole novel: in *Mansfield Park*, the Bertrams' wealth depends on an Antigua plantation that the narrative mentions only briefly. Ask what the story needs that estate to stay offstage for.
+
+## Common Misconceptions
+- Ideology means lies that authors tell on purpose. (In this method ideology is lived common sense. Authors and readers usually hold it without noticing, which is why critique looks at presuppositions instead of intentions.)
+- A Marxist reading exists to condemn a text as bourgeois. (Critique can value a text highly. Engels praised Balzac's novels for showing the decline of the aristocracy despite Balzac's own royalist sympathies.)
+- The economy mechanically determines what a novel says. (Later Marxist critics reject simple reflection. They treat literature as conditioned by material relations while also helping to reproduce them.)
+
 ## Questions
 
 ```yaml

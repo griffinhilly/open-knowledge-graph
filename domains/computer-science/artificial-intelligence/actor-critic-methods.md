@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Actor-critic combines policy gradient (actor) with value function (critic). Actor updates via policy gradients; critic provides TD targets reducing variance. Critic uses bootstrapping for sample efficiency. A3C extends to parallel workers.
 
+## How It's Best Learned
+Work one update by hand first. Take V(s) = 2, reward r = 1, γ = 0.9 and V(s') = 3. The TD advantage is 1 + 0.9 × 3 − 2 = 1.7, so the actor raises the probability of that action and the critic moves V(s) toward 3.7. Then train REINFORCE and one-step actor-critic on the same small task and compare how noisy their learning curves are.
+
+## Common Misconceptions
+- The critic chooses the actions. (The actor chooses actions. The critic only scores states or state-action pairs to produce the signal that updates the actor.)
+- Adding a critic lowers variance at no cost. (Bootstrapping from an imperfect critic adds bias to the advantage estimate. Actor-critic trades some bias for lower variance.)
+- A positive advantage means the agent got a positive reward. (The advantage compares the outcome with the critic's expectation. A negative reward still gives a positive advantage if the critic expected worse.)
+- The actor and the critic must be two separate networks. (Many implementations share one network body with a policy head and a value head.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +65,7 @@ Actor-critic combines policy gradient (actor) with value function (critic). Acto
 
 - question: "What does the 'advantage' signal measure in actor-critic, and why is it used instead of the raw reward to update the actor?"
   type: short-answer
-  answer: "The advantage A(s,a) = r + γV(s') - V(s) measures how much better (or worse) taking action a in state s turned out to be compared to what the critic expected. A positive advantage means the action exceeded expectations; a negative advantage means it underperformed. The raw reward is used instead of raw reward because the reward alone doesn't account for how good the state was to begin with — an action that yields reward 5 is excellent from a bad state but mediocre from a good state. The advantage centers this comparison around the critic's learned expectation."
+  answer: "The advantage A(s,a) = r + γV(s') - V(s) measures how much better (or worse) taking action a in state s turned out to be compared to what the critic expected. A positive advantage means the action exceeded expectations; a negative advantage means it underperformed. The advantage is used instead of raw reward because the reward alone doesn't account for how good the state was to begin with — an action that yields reward 5 is excellent from a bad state but mediocre from a good state. The advantage centers this comparison around the critic's learned expectation."
   explanation: "Using the advantage rather than raw reward is a variance reduction technique that also provides better credit assignment. If you update the actor using raw reward, actions in naturally high-reward states always get positive updates and actions in low-reward states always get negative updates — regardless of whether those actions were actually good or bad relative to alternatives. The advantage removes this baseline bias: it asks 'was this action better than average for this state?' rather than 'was the reward positive?' This makes gradient estimates more informative and less noisy."
 ```
 

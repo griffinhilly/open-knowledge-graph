@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The kernel trick enables non-linear learning in linear algorithms by implicitly mapping data to high-dimensional spaces without explicit computation. A kernel function k(x, y) computes dot products in the mapped space. Common kernels include RBF (Gaussian), polynomial, and sigmoid. This makes SVMs and ridge regression applicable to non-linear problems efficiently.
 
+## How It's Best Learned
+Check the kernel trick on numbers. Take x = (1, 2) and y = (3, 1), so (x·y + 1)² = (5 + 1)² = 36. Map both with φ(a, b) = (a², b², √2·ab, √2·a, √2·b, 1) and take the six-term dot product: 9 + 4 + 12 + 6 + 4 + 1 = 36. Then fit an RBF SVM to two concentric rings at three γ values and plot each boundary.
+
+## Common Misconceptions
+- The kernel trick is a fast way to compute the feature mapping φ. (It never computes φ. It computes only the inner product φ(x)·φ(y), using the original coordinates.)
+- Any similarity function can be used as a kernel. (A valid kernel must give a symmetric positive semidefinite Gram matrix for any set of points, which is Mercer's condition. Otherwise it is not a dot product in any feature space.)
+- Mapping into an infinite-dimensional space must cause overfitting. (The SVM's margin and its parameter C limit complexity. Overfitting depends on settings such as γ and C rather than on the dimension alone.)
+- Kernel methods scale easily to large datasets because they avoid high-dimensional vectors. (The kernel matrix has one entry per pair of training points, so memory grows with the square of the dataset size. Large datasets often need approximations.)
+
 ## Questions
 
 ```yaml

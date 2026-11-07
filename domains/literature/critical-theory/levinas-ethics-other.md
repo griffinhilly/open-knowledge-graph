@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Levinas argues that ethics precedes ontology—our responsibility to the Other is primary and infinite, exceeding what can be known or rationalized. The face of the Other commands 'Thou shalt not kill' before any philosophical calculation. Literature's power lies in how it presents encounters with alterity and otherness that cannot be reduced to sameness or understanding. Literary representations can provoke the ethical response Levinas identifies with human subjectivity itself.
 
+## How It's Best Learned
+Read a scene where one character tries to know another completely, such as the magistrate studying the scarred girl in Coetzee's *Waiting for the Barbarians*. Mark each moment where he treats her as a puzzle to solve and each moment where she stays beyond his grasp. Then ask whether the novel lets the reader "know" her, or keeps her as Other.
+
+## Common Misconceptions
+- The face is the physical face, so the ethics depends on seeing someone. (Levinas uses "face" for the other person's exposure and claim on me. It is not a visual feature, and he remarks that the best way to meet the Other is not even to notice the color of their eyes.)
+- Responsibility to the Other is a fair exchange between equals. (Levinas makes it asymmetric. My obligation does not depend on whether the Other owes me anything in return.)
+- Levinas himself presented literature as the model of the ethical encounter. (In his early essay "Reality and Its Shadow" he was suspicious of art as a turning away from responsibility. Literary critics later adapted his ethics to reading.)
+
 ## Questions
 
 ```yaml

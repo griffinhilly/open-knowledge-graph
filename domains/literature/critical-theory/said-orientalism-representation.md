@@ -29,6 +29,11 @@ Said's Orientalism demonstrates how Western knowledge of the Orient constructs t
 ## How It's Best Learned
 Analyze how Western literature represents non-Western cultures or spaces. Identify the tropes, stereotypes, and epistemological assumptions through which the 'other' is made knowable and available for consumption by Western readers.
 
+## Common Misconceptions
+- Orientalism is a set of negative stereotypes, so positive portrayals solve the problem. (Said's concern is the structure of who represents and who is represented. An admiring portrait can still make the East an object for the Western gaze.)
+- Said claims the societies of Asia and the Middle East are not real. (He grants that these peoples and places exist. What Orientalism constructs is "the Orient" as a single, unchanging entity defined by Western knowledge.)
+- Said argues that only people from a culture may write about it. (His target is a system of knowledge tied to power, not the writer's origin. He also rejected nativist answers that would replace one essentialized identity with another.)
+
 ## Questions
 
 ```yaml

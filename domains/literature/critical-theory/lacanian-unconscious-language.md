@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Lacan reformulates Freud through structural linguistics, arguing that the unconscious is structured like a language, operating through displacement and condensation analogous to metaphor and metonymy. The subject is always split and fundamentally lacking, separated from full presence by the gap between the symbolic order (language, culture, law) and the real. Desire circulates through linguistic systems, and literary language reveals the operations of desire and the symbolic structures that constitute subjectivity.
 
+## How It's Best Learned
+Make a two-column chart pairing Freud's condensation and displacement with metaphor and metonymy, with one dream image and one sentence as examples in each row. Then read Poe's "The Purloined Letter" alongside Lacan's seminar on it. Track who holds the letter in each scene and how each holder's behavior changes. Note that the story never reveals what the letter says.
+
+## Common Misconceptions
+- "Structured like a language" means the unconscious thinks in words and sentences. (The claim concerns structure. The unconscious works through the same relations of substitution and combination that govern signifiers, whatever material it uses.)
+- A Lacanian reading decodes symbols into fixed meanings, as in a dream dictionary. (Lacan stresses chains of signifiers that slide and refer to other signifiers. The critic traces those chains in a specific text instead of assigning set meanings to images.)
+- The split subject is a disorder that therapy can heal into a unified self. (For Lacan the split comes with being a speaking subject. Analysis can change a person's relation to lack but does not restore wholeness.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,12 @@ DBSCAN groups points that are density-connected, identifying clusters of arbitra
 ## How It's Best Learned
 Apply DBSCAN to datasets with non-convex clusters and compare results with k-means, then vary eps to observe how it affects cluster structure.
 
+## Common Misconceptions
+- DBSCAN has no parameters to tune because it does not need k. (It still needs eps and min_pts, and small changes to eps can merge clusters or turn most points into noise.)
+- A noise point is one that sits far from every other point. (A point is noise when it is neither core nor within eps of a core point. A small, sparse group whose points all have fewer than min_pts neighbors comes out entirely as noise.)
+- Every point gets the same label however the data is ordered. (Core and noise labels do not depend on order, but a border point near two clusters joins whichever cluster reaches it first.)
+- DBSCAN gives the same clusters whatever the feature units are. (It uses one radius in every direction, so a feature on a larger scale dominates the distance. Standardize the features or pick a metric that suits them.)
+
 ## Questions
 
 ```yaml

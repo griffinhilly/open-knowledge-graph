@@ -24,6 +24,12 @@ A decision boundary separates the feature space into regions for different class
 ## How It's Best Learned
 Visualize decision boundaries in 2D for different classifiers (logistic regression, k-NN, decision trees, SVMs) to understand how they partition the space differently.
 
+## Common Misconceptions
+- A linear classifier can only draw a straight line in the original features. (It is linear in the features it is given. Add x², y² and xy as features, and logistic regression can draw a circle in the original plane.)
+- The decision boundary is fixed once the model is trained. (Changing the classification threshold moves it. For logistic regression, each threshold gives a line parallel to the 50% line.)
+- The boundary shows how confident the model is. (It only marks where the predicted class changes. Two models can share a boundary yet give very different probabilities away from it.)
+- A k-NN boundary gets more jagged as k grows. (Larger k averages over more neighbors and smooths the boundary. k = 1 gives the most jagged one.)
+
 ## Questions
 
 ```yaml

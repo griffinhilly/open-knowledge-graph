@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Phenomenological criticism (influenced by Heidegger and Gadamer) examines how texts present lived experience and how interpretation is a hermeneutic circle where understanding always involves our historical, embodied situation. Rather than claiming objectivity, this approach foregrounds the reader's engagement with textual meaning as an act of understanding rooted in temporality and being.
 
+## How It's Best Learned
+Walk the hermeneutic circle on paper. Read a short poem's title and first stanza, write a one-sentence guess about the whole, and revise that sentence after each later stanza. Then reread the first stanza and note how it reads differently. For horizon fusion, take an old text such as *Antigone* and list the questions it raises for you today beside the questions it addresses in its own world.
+
+## Common Misconceptions
+- If every reader brings prejudices, then any reading is as good as another. (Gadamer separates productive prejudices, which open a text up, from ones that lead to misunderstanding. Pre-understandings get tested and revised against the text as reading goes on.)
+- Horizon fusion means the reader's present views absorb the text. (The fusion depends on keeping the tension between the text's world and the reader's in view. The result is an understanding neither side held alone.)
+- Hermeneutics is a set of rules that guarantees the correct reading if applied carefully. (Gadamer describes understanding as an event that happens in dialogue with a text. He doubts that method alone can secure truth in the humanities.)
+
 ## Questions
 
 ```yaml

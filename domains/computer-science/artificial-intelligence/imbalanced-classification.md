@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 In imbalanced datasets, one class vastly outnumbers others, causing models to bias toward the majority and perform poorly on minorities. Solutions include class weighting (penalizing majority errors more), oversampling minorities, undersampling majorities, and threshold adjustment. Choice depends on problem costs and data constraints.
 
+## How It's Best Learned
+Start from a confusion matrix on 1,000 cases with 10 positives. Predicting all negative scores 99% accuracy with recall 0. A model that flags 30 cases and catches 8 scores 97.6% accuracy, but recall is 0.8 and precision 8/30, about 0.27. Then train a real model with and without minority class weights and sweep the threshold along a precision-recall curve.
+
+## Common Misconceptions
+- It is fine to oversample the whole dataset before splitting into train and test. (Copies or SMOTE points derived from one minority example then land on both sides, inflating test scores. Resample only the training data, inside each fold.)
+- After class weighting or resampling, the model's probabilities still match real-world frequencies. (These methods push predicted probabilities toward the minority class. Recalibrate if you need true probabilities.)
+- 0.5 is the right decision threshold. (The best threshold depends on the cost of each error type. On imbalanced data it is often much lower.)
+- A high ROC AUC shows the model handles the minority class well. (With many negatives, the false positive rate stays small even when false alarms far outnumber true hits. Precision-recall curves expose this.)
+
 ## Questions
 
 ```yaml

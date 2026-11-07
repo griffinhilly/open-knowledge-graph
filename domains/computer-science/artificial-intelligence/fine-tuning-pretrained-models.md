@@ -29,6 +29,12 @@ Fine-tuning adapts a pretrained model to a new task by continuing training on ta
 ## How It's Best Learned
 Compare different fine-tuning strategies: frozen base layers only, unfrozen with low learning rate, and layer-wise varying learning rates, measuring final accuracy and computational cost.
 
+## Common Misconceptions
+- Pretrained weights are a good start, so the usual training learning rate is fine. (A large rate can overwrite useful pretrained features before the model adapts. Fine-tuning usually uses a much smaller rate.)
+- Unfreezing more layers gives better results. (Each unfrozen layer adds parameters to fit. With little data, that can cause overfitting, so the right number depends on dataset size and domain similarity.)
+- Early layers need the most change because the new task differs from the old one. (Early layers hold general features such as edges and textures. Later layers are more task-specific, so they usually get larger learning rates.)
+- A new random head can be trained together with the full network from the first step. (Large gradients from the untrained head can disturb the pretrained layers. Training the head first, then unfreezing, avoids this.)
+
 ## Questions
 
 ```yaml

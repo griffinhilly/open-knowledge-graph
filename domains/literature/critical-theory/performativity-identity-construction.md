@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Drawing on speech act theory and Butler's theory of gender performativity, this approach analyzes how literary identities are constituted through repeated performative acts rather than expressing pre-existing essences. Identity emerges as an iterated performance within textual and social conventions.
 
+## How It's Best Learned
+Begin with Austin's contrast between "it is raining" and "I now pronounce you married," and list what makes the second utterance work: the right speaker, the right setting, a recognized formula. Then read a disguise plot, such as Viola as Cesario in *Twelfth Night*. Note each gesture and phrase that keeps the disguise legible, and each slip that threatens to expose it.
+
+## Common Misconceptions
+- Performativity means gender is a role someone freely picks, like a costume. (Butler means compulsory, mostly unconscious repetition of norms. The self who seems to choose is formed by those prior repetitions.)
+- If gender is performative, it is fake or has no real effects. (Constructed norms carry material consequences. People who perform gender "wrongly" can face social punishment, which shows how real the norms are.)
+- Because norms precede us, Butler leaves no room for change. (Butler locates agency in the repetition itself. A repetition that varies, fails or parodies the norm, as in drag, can expose it as contingent.)
+
 ## Questions
 
 ```yaml
@@ -63,6 +71,7 @@ Drawing on speech act theory and Butler's theory of gender performativity, this 
 - question: "How does Judith Butler's theory of gender performativity differ from the common view that gender is a role people consciously choose to play?"
   type: short-answer
   answer: "The 'conscious role' view assumes a pre-existing, pre-gendered subject who then chooses how to perform gender — like an actor selecting a costume. Butler's theory reverses this picture: there is no neutral self prior to the performances. The subject who seems to perform gender is itself constituted through accumulated, compulsory, mostly unconscious repetitions of gendered acts, gestures, speech patterns, and bodily habits. These repetitions do not express a pre-existing inner self; they produce the illusion of one. Crucially, the repetitions are not freely chosen — they are constrained by norms that precede the individual and are enforced through social sanction. Agency is possible within this framework, but it operates within, not above, the constraining field of norms. Identity is not what you express; it is what you are compelled to do, over and over."
+  explanation: "The answer captures Butler's central reversal: the self who seems to choose a role is an effect of repeated acts, not their source. It also keeps the element the costume view leaves out, which is constraint. Norms that precede the individual and are enforced through sanction make the repetitions compulsory, so agency appears as variation within repetition rather than as free choice from outside it."
 ```
 
 ## Explainer

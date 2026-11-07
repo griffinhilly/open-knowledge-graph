@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Reader-response and reception theory (Iser, Jauss, Fish) argue that meaning is not inherent in texts but produced through the encounter between text and reader, shaped by historical context and interpretive communities. Readers are active agents who complete textual meaning; the same text is understood differently in different times and contexts by different audiences.
 
+## How It's Best Learned
+Test Iser's gaps with Hemingway's "Hills Like White Elephants," which never names the operation the couple discusses. Have each reader write what they think is happening and list the clues they used, then compare lists. For Jauss, set the 1857 obscenity trial over *Madame Bovary* beside the way the novel is taught today. Name what changed in readers' horizon of expectations.
+
+## Common Misconceptions
+- If readers make meaning, every reading is equally valid. (Iser's gaps are shaped by the text's structure, and Fish's communities judge readings by shared standards. The theories move the grounds of authority without removing them.)
+- Iser, Jauss and Fish make the same argument. (They place meaning-making in different sites: Iser in each reader's gap-filling, Jauss in historical horizons, Fish in the conventions of interpretive communities.)
+- Reception theory measures a book's popularity. (Jauss values works that break and reorganize their audience's expectations. A book that pleases its first readers completely can rank low on his scale.)
+
 ## Questions
 
 ```yaml

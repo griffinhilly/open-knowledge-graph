@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Jouissance, a Lacanian concept, describes excessive, transgressive pleasure or enjoyment that exceeds rational meaning and threatens identity stability. In literary criticism, jouissance refers to the reader's encounter with textual excess—moments of obscenity, violence, or incomprehensibility that resist domestication into meaning.
 
+## How It's Best Learned
+Pair two short passages, one that fits Barthes's "text of pleasure" (a neat realist ending) and one that disturbs, such as a page of Beckett's *The Unnamable*. Write a one-paragraph thematic reading of each. Then mark what each reading leaves out. The leftover from the Beckett passage, the repetition and the voice that will not stop, is where to look for jouissance.
+
+## Common Misconceptions
+- Jouissance is a stronger dose of ordinary pleasure. (It differs in kind. It is excessive, mixed with pain, and threatens the stability of the self, while ordinary pleasure stays regulated and comfortable.)
+- Textual jouissance comes from shocking content such as sex or violence. (Content can contribute, but critics often locate it in the writing itself: broken syntax, compulsive repetition or language that will not settle into sense.)
+- A passage that resists interpretation shows the reader has failed to understand it. (In this framework the resistance is the effect to study. The critic describes what exceeds meaning instead of forcing it into a theme.)
+
 ## Questions
 
 ```yaml

@@ -31,6 +31,11 @@ Symptomal reading interprets a text not just for its manifest content but for wh
 ## How It's Best Learned
 Identify what a text refuses to say, its silences and gaps. What ideological work do these repressions accomplish? What would the text need to exclude for its apparent meanings to hold?
 
+## Common Misconceptions
+- Symptomal reading exposes what the author secretly believed. (It is non-intentionalist. It reads contradictions and gaps as effects of the ideological conditions the text was produced under, whatever the author meant.)
+- Anything a text fails to mention counts as a symptom. (A symptom is a conspicuous absence or strain that the text's own logic depends on. Topics a text has no reason to address are not evidence.)
+- Symptomal reading is psychoanalysis of the characters. (It borrows the idea of the symptom from psychoanalysis. The object is the text's relation to ideology, not any character's or author's psyche.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,12 @@ Genetic algorithms maintain a population of candidate solutions and apply crosso
 ## How It's Best Learned
 Implement a genetic algorithm for a symbolic regression or function optimization problem, experimenting with population size, crossover, and mutation rates to understand their effects.
 
+## Common Misconceptions
+- Run long enough, a GA will find the global optimum. (A GA is a heuristic. It can settle on a local optimum and gives no practical guarantee of finding the best solution.)
+- When the population stops changing, the GA has found the answer. (A uniform population means diversity is gone. It may be stuck on a local optimum that more diversity would have escaped.)
+- Standard crossover works on any encoding. (For permutation problems such as routing, one-point crossover can produce invalid offspring with repeated or missing cities. Such problems need operators built for permutations.)
+- Roulette-wheel selection gives the same pressure no matter how fitness is scaled. (Its probabilities depend on raw fitness values, so shifting or rescaling fitness changes the pressure. Tournament selection depends only on rank order.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,12 @@ Local search maintains a single current state and iteratively moves to neighbori
 ## How It's Best Learned
 Implement hill climbing on a landscape with multiple local optima to understand the problem, then compare with simulated annealing to see how probabilistic moves help escape local optima.
 
+## Common Misconceptions
+- Hill climbing reaches the best solution if it runs long enough. (It stops at the first state with no better neighbor. Once there, more time does not help.)
+- Hill climbing gets stuck only at local maxima. (It can also stall on a plateau, where neighbors are equally good, or on a ridge, where every single available move goes down.)
+- Simulated annealing accepts worse moves at random, so it is close to random search. (The chance of accepting a worse move shrinks as the move gets worse and as the temperature falls. Late in the run it behaves much like hill climbing.)
+- The neighborhood is fixed by the problem. (The designer chooses it, for example swapping two cities or reversing a segment of a tour. That choice decides which states count as local optima.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +56,7 @@ Implement hill climbing on a landscape with multiple local optima to understand 
     - "Simulated annealing occasionally accepts moves to worse states, allowing escape from local optima"
     - "Simulated annealing uses gradient information about the landscape to navigate toward the global optimum"
   answer: 2
-  explanation: "The key innovation of simulated annealing over hill climbing is probabilistic acceptance of worse moves. At high 'temperature,' the algorithm accepts downhill moves frequently, allowing it to escape local optima basins and explore the landscape broadly. As temperature decreases, acceptance probability falls and the algorithm becomes increasingly greedy, settling into the best region found. Option B describes tabu search. Option D describes gradient-based methods, which are neither local search nor applicable to discrete combinatorial problems. Pure hill climbing never accepts worse moves, which is why it traps in local optima."
+  explanation: "The key innovation of simulated annealing over hill climbing is probabilistic acceptance of worse moves. At high 'temperature,' the algorithm accepts downhill moves frequently, allowing it to escape local optima basins and explore the landscape broadly. As temperature decreases, acceptance probability falls and the algorithm becomes increasingly greedy, settling into the best region found. Option B describes tabu search. Option D describes gradient-based methods, which need a differentiable objective and do not apply directly to discrete combinatorial problems. Pure hill climbing never accepts worse moves, which is why it traps in local optima."
 
 - question: "Local search algorithms like hill climbing are incomplete: they may fail to find a solution even when one exists, because they can become trapped in states from which no better neighbor is reachable."
   type: true-false

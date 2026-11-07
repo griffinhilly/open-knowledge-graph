@@ -18,6 +18,15 @@ status: validated
 ## Core Idea
 Anomaly detection identifies rare or abnormal patterns. Methods include statistical (z-score, isolation forests), density-based (Local Outlier Factor), and reconstruction-based (autoencoders). Threshold selection trades precision for recall depending on application.
 
+## How It's Best Learned
+Build a 2D dataset with one dense cluster, one sparse cluster and a few planted outliers. Put one outlier just outside the dense cluster, at a distance that would be normal inside the sparse one. Score every point with per-feature z-scores, an isolation forest and LOF, then see which methods catch that point. Finish by plotting precision and recall as the threshold moves.
+
+## Common Misconceptions
+- High accuracy means the detector works. (If 1% of points are anomalies, flagging nothing scores 99% accuracy. Precision, recall and precision-recall curves give a truer picture.)
+- Every outlier is a data error that should be deleted. (Some anomalies are exactly what you want to find, such as fraud or a failing machine. Telling errors from real events takes domain knowledge.)
+- A reconstruction-based detector still works if the training data holds many anomalies. (If anomalies are common in training, the autoencoder can learn to reconstruct them, and their error stays low.)
+- The 3-standard-deviation rule suits any feature. (It assumes a roughly normal, single-peaked distribution. On skewed or multi-peaked data it misfires, and extreme outliers inflate the mean and standard deviation it relies on.)
+
 ## Questions
 
 ```yaml

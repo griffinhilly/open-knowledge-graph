@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Intersectionality (Crenshaw, Black feminist theory) argues that social categories like race, gender, sexuality, and class do not operate independently but intersect and mutually constitute one another. Literary texts represent these intersections; characters' experiences are always shaped by simultaneous, interlocking systems of oppression and privilege.
 
+## How It's Best Learned
+Start with the *DeGraffenreid* case and draw it as two separate checks (race, then gender) that both pass, with Black women falling between them. Then read one pair of characters three ways. In *Jane Eyre*, compare Jane and Bertha Mason by class alone, then by gender alone, then together with Bertha's colonial origin, and note what only the combined reading reveals.
+
+## Common Misconceptions
+- Intersectionality means adding up a person's disadvantages. (It rejects the additive model. Categories shape each other, so the combination can produce an experience that neither category alone predicts.)
+- Intersectionality only applies to oppressed groups. (It also explains how privilege works in combination, for example how whiteness shapes which women a text treats as ideal subjects of sympathy.)
+- An intersectional reading lists every identity label a character has. (The analysis asks how categories interact in specific situations in the text. A list of labels does not show where or how the intersection changes what happens.)
+
 ## Questions
 
 ```yaml

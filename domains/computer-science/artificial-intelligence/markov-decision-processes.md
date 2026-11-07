@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 MDPs extend Markov chains with actions and rewards, modeling sequential decision-making under uncertainty. States, actions, transition probabilities, and reward functions define an MDP. Value iteration and policy iteration compute optimal policies maximizing expected cumulative reward.
 
+## How It's Best Learned
+Run value iteration by hand on two states. In A, "stay" earns 1 and remains in A, while "go" earns 0 and moves to B. In B, the only action earns 2 and remains in B. With γ = 0.9, values converge to V(B) = 20 and V(A) = 18, so A should go. Redo it with γ = 0.3 and A should stay.
+
+## Common Misconceptions
+- The optimal action is the one with the highest immediate reward. (It is the one with the best immediate reward plus discounted future value. An action that pays nothing now can be optimal if it leads to a valuable state.)
+- The Markov property means the past does not matter. (It means the current state holds all the information about the past that affects what happens next. Many problems become Markov once the state is defined to include that information.)
+- Each state has one value. (Values depend on the policy being followed, so V^π differs from policy to policy. V* is the value under an optimal policy.)
+- Optimal behavior in an MDP needs randomized choices. (A finite, fully observed, discounted MDP always has a deterministic optimal policy. Randomization matters more in games and partially observed problems.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ A Markov chain describes a system that hops between states according to fixed tr
 
 The MDP is defined by four objects: a set of states S, a set of actions A, a transition function T(s, a, s') giving the probability of reaching s' when taking action a in state s, and a reward function R(s, a) giving the immediate payoff. The Markov property — that T depends only on the current state and action, not on history — is what makes this tractable. Without it, an agent would need to track the entire sequence of past states to plan optimally.
 
-To find the best behavior, we define a *value function* V(s): the maximum expected cumulative reward achievable from state s. The Bellman optimality equation expresses V(s) recursively — the value of a state is the best immediate reward plus the discounted value of the best next state. Value iteration repeatedly applies this equation until V converges, then extracts the optimal policy by choosing, in each state, the action that achieves that maximum. Policy iteration takes a different route: start with any policy, evaluate it (compute its value function), improve it greedily, and repeat — provably converging to the optimal policy in finite steps.
+To find the best behavior, we define a *value function* V(s): the maximum expected cumulative reward achievable from state s. The Bellman optimality equation expresses V(s) recursively — the value of a state is the maximum, over actions, of the immediate reward plus the discounted expected value of the next state: V(s) = max_a [R(s, a) + γ Σ_{s'} T(s, a, s') V(s')]. Value iteration repeatedly applies this equation until V converges, then extracts the optimal policy by choosing, in each state, the action that achieves that maximum. Policy iteration takes a different route: start with any policy, evaluate it (compute its value function), improve it greedily, and repeat — provably converging to the optimal policy in finite steps.
 
 The discount factor γ ∈ [0, 1) controls how much the agent values future rewards relative to immediate ones. γ close to 1 means the agent is patient and plans far ahead; γ close to 0 means it is myopic. Mathematically, γ < 1 also guarantees that the infinite sum of rewards converges to a finite number, and it makes the Bellman operator a contraction — the property that makes value iteration converge.
 

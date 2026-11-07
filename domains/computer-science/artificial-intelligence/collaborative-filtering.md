@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Collaborative filtering predicts preferences by finding patterns in user-item interaction matrices. User-based approaches find similar users; item-based find similar items. Matrix factorization decomposes the interaction matrix into latent user and item factors. The core assumption is that similar users like similar items.
 
+## How It's Best Learned
+Build a 4 × 5 ratings table with a few blanks. Predict one blank twice: user-based, from the users most similar on co-rated movies, and item-based, from the movies most similar to the target one. Then fit a rank-2 factorization to the same table and compare its fill-in. Finally add a movie nobody has rated and watch every method fail on it.
+
+## Common Misconceptions
+- A blank cell means the user dislikes the item. (Most blanks mean the user never saw it. Treating blanks as low ratings biases the model, which matters most with implicit data such as clicks or plays.)
+- Two users are similar if they rated the same items. (Similarity depends on how they rated those items. Two users who rated the same films in opposite ways have a negative Pearson correlation.)
+- Each latent factor stands for a named trait such as genre. (The factors are learned only to fit the ratings. Some line up loosely with traits people recognize, and many have no clean meaning.)
+- Collaborative filtering spreads its recommendations evenly across the catalog. (Popular items have more interactions, so they tend to be recommended more often and niche items can be underexposed. This is popularity bias.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Posthumanist criticism questions the centrality and stability of the human subject that traditionally anchors literary criticism. This approach examines how literature challenges humanist assumptions, exploring distributed agency, non-human consciousness, and the decentering of anthropocentric perspectives in narrative and form.
 
+## How It's Best Learned
+Take one chapter of *Frankenstein* and rewrite its events as a list of causes in which a nonhuman thing is the grammatical subject, such as "the ice traps Walton's ship." See how the story's shape changes. Then test a nonhuman narrator, such as the horse who narrates *Black Beauty*, by asking whether it questions human centrality or mainly delivers a lesson about human conduct.
+
+## Common Misconceptions
+- Posthumanism is anti-human and indifferent to human suffering. (It questions the human as the automatic center of value and the line drawn between human and nonhuman. Many posthumanist critics care about justice for humans and nonhumans alike.)
+- Posthumanism means the same thing as transhumanism, the project of upgrading humans with technology. (Transhumanism keeps the human at the center and seeks to enhance it. Critical posthumanism questions that center.)
+- Any story told by an animal or a machine is posthumanist. (A nonhuman narrator can serve a human-centered moral. The test is whether the text unsettles assumptions about who can have experience and agency.)
+
 ## Questions
 
 ```yaml

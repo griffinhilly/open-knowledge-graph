@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Phenomenological criticism emphasizes the reader's lived experience and embodied encounter with a text, treating reading as a temporal unfolding rather than static analysis. This approach examines how meaning emerges through moment-by-moment consciousness—hesitations, surprises, and shifts in understanding as the reader progresses through a text.
 
+## How It's Best Learned
+On a first reading of a story with a late reveal, such as Faulkner's "A Rose for Emily," mark the margin as you go: "?" for confusion, "!" for surprise and an arrow for each expectation you form. After finishing, compare those marks with your retrospective reading. For Ingarden, have two readers list details a description leaves unstated, such as a room's colors, and compare how each filled them in.
+
+## Common Misconceptions
+- Once I have figured a text out, my earlier confusion was a mistake to forget. (Phenomenological criticism keeps those moments as evidence. They show what the text led the reader to expect and when it changed course.)
+- Because readers concretize a work differently, the text places no limits on how it is read. (In Ingarden's account the schematic structure specifies some features and leaves others open. Readers fill the gaps within directions the text supplies.)
+- This approach studies the reader's mind and can ignore the words on the page. (It ties each experience to a precise point in the language, such as a word that causes a hesitation or prose that slows the reader down.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Contrastive learning learns representations by contrasting similar (positive) and dissimilar (negative) pairs. Methods like SimCLR and MoCo maximize agreement between augmented views of the same instance. The key insight is that semantically similar data should have similar representations. This is powerful for self-supervised pretraining without labels.
 
+## How It's Best Learned
+Compute the InfoNCE loss for one anchor by hand. Its positive has cosine similarity 0.9, three negatives have 0.1, and the temperature is 0.5. The positive gets a softmax weight of about 0.62, for a loss near 0.47. Raise one negative to 0.85 and the loss climbs to about 0.84. That shows why hard negatives drive learning, and why the augmentations that make positives matter.
+
+## Common Misconceptions
+- The output the loss is computed on is the representation used downstream. (In SimCLR the loss acts on the projection head's output. The layer before the head is kept for downstream tasks and usually transfers better.)
+- Negatives are images from other classes. (Without labels, negatives are just the other images in the batch or queue. Some share the anchor's class, so the loss pushes apart images that belong together.)
+- Adding any augmentation makes the representation better. (Each augmentation tells the model what to ignore. If it removes information a downstream task needs, such as color when telling some flower species apart, the representation loses it.)
+- The temperature is a minor scaling constant. (It controls how sharply the softmax focuses on the hardest negatives, and results can be quite sensitive to it.)
+
 ## Questions
 
 ```yaml

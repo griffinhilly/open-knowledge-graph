@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Meta-learning trains models to learn quickly from few examples by optimizing for rapid task adaptation. Algorithms like MAML (Model-Agnostic Meta-Learning) discover initializations amenable to fine-tuning on new tasks with minimal gradient steps. This mimics human learning by leveraging prior knowledge for generalization.
 
+## How It's Best Learned
+Use sine-wave regression, where each task is a sine curve with its own amplitude and phase. Write the inner loop (a few gradient steps on 5–10 support points) and the outer loop (query loss after those steps). Compare a MAML initialization with a model pretrained on all tasks pooled, after one and five steps on a new curve. If phases span a full cycle, the pooled model tends toward a flat line, since the phases average out.
+
+## Common Misconceptions
+- Meta-learning means MAML. (MAML is one family. Metric-based methods and black-box methods that adapt in a forward pass are also meta-learning.)
+- Meta-training needs many examples but not many tasks. (The meta-learner generalizes across tasks, so it needs many distinct training tasks. With few tasks it can overfit to those tasks.)
+- Support and query sets are the train and test split of one dataset. (They are splits inside each task. The tasks are also split, so the tasks used at meta-test time are not seen during meta-training.)
+- A meta-learned model adapts quickly to any task at all. (It adapts quickly to tasks like the ones it was meta-trained on. Tasks from a very different distribution may gain little.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Meta-learning trains models to learn quickly from few examples by optimizing for
   answer: false
   explanation: "False. MAML finds an initialization that is positioned in weight space to adapt quickly, not one that already solves new tasks. Before adaptation, a MAML model's accuracy on an unseen task is typically no better than a randomly initialized network's on that task. The value of the MAML initialization is revealed only after a small number of gradient steps on the support set, which rapidly closes the gap to strong performance."
 
-- question: "In meta-learning, both the inner loop and the outer loop are evaluated on data that the model has never seen during meta-training — this is what makes generalization possible."
+- question: "In MAML meta-training, each task's outer-loop loss is computed on its query set, which is held out from the inner-loop adaptation on the support set, and meta-test tasks are kept out of meta-training entirely."
   type: true-false
   answer: true
   explanation: "True. The outer loop evaluates performance on each task's *query set* — data held out from the inner-loop adaptation — so the meta-learner is penalized if it only memorizes the support set rather than genuinely adapting. At test time, the meta-learner encounters entirely new tasks from the same distribution, relying on the learned adaptation strategy rather than any memorized patterns. This two-level held-out evaluation is what makes the generalization claim meaningful."

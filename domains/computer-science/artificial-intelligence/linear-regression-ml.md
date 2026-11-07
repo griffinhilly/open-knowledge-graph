@@ -36,6 +36,15 @@ status: validated
 ## Core Idea
 Linear regression models continuous outputs as linear combinations of input features. Least squares minimizes squared error; solutions are computed analytically via normal equations or iteratively via gradient descent. Extensions include regularization and polynomial features.
 
+## How It's Best Learned
+Fit the points (0, 1), (1, 1), (2, 3), (3, 3) two ways. With the normal equations, XᵀX = [[4, 6], [6, 14]] and Xᵀy = (8, 16), which give intercept 0.8 and slope 0.8. Then run gradient descent from β = (0, 0) with a small learning rate and watch it approach the same values. Finally, add an x² column and refit.
+
+## Common Misconceptions
+- A high R² on the training data means the model will predict new data well. (Training R² does not fall when features are added, so it can reward overfitting. Check error on held-out data.)
+- The feature with the largest coefficient matters most. (Coefficient size depends on each feature's units, and correlated features can split or trade weight. Standardize features before comparing coefficients.)
+- Least squares only works if the features or the target are normally distributed. (The least-squares fit is defined for any data. Normal errors matter for some confidence intervals and tests, not for computing the fit.)
+- Gradient descent and the normal equations find different solutions. (When XᵀX is invertible, both reach the same unique minimum. Gradient descent gets close to it, within its stopping tolerance.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 New Historicism insists that literary texts are products of specific historical moments shaped by contingent forces—not universal human nature or timeless truths. Meanings depend on archival, cultural, and material contexts that made them possible. Literature both reflects and shapes its historical moment; understanding requires dense attention to what was knowable, sayable, and possible.
 
+## How It's Best Learned
+Study one model essay first: Greenblatt's "Invisible Bullets" sets Thomas Harriot's report on colonial Virginia beside Prince Hal's scenes in the *Henry IV* plays. Then try the move yourself. Choose a non-literary document from a play's decade, such as a sermon or royal proclamation. Write one paragraph showing a concern the two texts share, without claiming the author read the document.
+
+## Common Misconceptions
+- Context is background reading you finish before the real interpretation starts. (In this method the non-literary documents are read as part of the same circulation of meaning as the literary text. They are evidence in the argument, not a preface to it.)
+- Placing a document beside a play claims the playwright was influenced by it. (The pairing claims the two texts drew on shared cultural assumptions. No direct contact between them is required.)
+- Contingency means events in the past were random. (It means they were not inevitable. Specific conflicts and interests produced them, and those forces can be studied and explained.)
+
 ## Questions
 
 ```yaml

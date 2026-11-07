@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 CNNs exploit spatial structure with convolutional layers learning local filters. Pooling reduces dimensionality preserving features. Shared weights reduce parameters and improve translation equivariance. CNNs dominate computer vision tasks.
 
+## How It's Best Learned
+Take a 6 × 6 image whose left two columns are 1 and the rest 0. Slide a 3 × 3 filter with every row [1, 0, −1] across it, unflipped as deep-learning libraries do. Each row of the 4 × 4 feature map reads 3, 3, 0, 0. Move the edge one column right and it reads 0, 3, 3, 0. Then count parameters: a 3 × 3 layer from 3 to 64 channels has 1,792, biases included.
+
+## Common Misconceptions
+- A 3 × 3 filter on a color image has 9 weights. (A filter spans every input channel, so on a 3-channel image it has 27 weights plus a bias.)
+- A neuron in a deep layer still sees only a 3 × 3 patch of the image. (Stacking layers and pooling grow the receptive field. Two stacked 3 × 3 layers with stride 1 already see a 5 × 5 region of the input.)
+- CNNs are built to ignore shifts, rotations and changes of scale. (Convolution handles translation and pooling adds some shift tolerance. Rotation and scale are not built in and are usually learned from augmented data.)
+- The filters are designed by hand to detect edges. (The filters are learned by backpropagation. Edge-like filters in early layers come out of training.)
+
 ## Questions
 
 ```yaml

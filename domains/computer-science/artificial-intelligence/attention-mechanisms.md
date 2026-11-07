@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Attention computes weighted combinations of values based on query-key similarity, focusing on relevant input parts. Scaled dot-product attention computes Q·K^T/√d_k before softmax weighting. Multi-head attention applies attention in parallel with different representations.
 
+## How It's Best Learned
+Compute one attention step by hand. Use query q = [1, 0] and keys [1, 0], [0, 1] and [−1, 0], with d_k = 2. The scaled scores are about 0.71, 0 and −0.71, and softmax turns them into weights near 0.58, 0.28 and 0.14. Then multiply q by 10 and watch the weights collapse to nearly one-hot. That shows what the √d_k scaling guards against.
+
+## Common Misconceptions
+- Self-attention knows the order of the words on its own. (Without positional encodings, shuffling the input positions just shuffles the outputs the same way. Order information has to be added.)
+- Queries, keys and values come from different words or different inputs. (In self-attention all three come from the same positions, through three different learned projections.)
+- Because attention runs in parallel, it is cheap for long sequences. (Every pair of positions gets a score, so time and memory grow with the square of the sequence length.)
+- The attention weights show why the model made its prediction. (They show how one head in one layer mixed the values. Many layers and heads interact afterward, so the weights are at best a partial explanation.)
+
 ## Questions
 
 ```yaml

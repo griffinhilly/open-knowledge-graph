@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Althusser argues that ideology 'interpellates' individuals as subjects through hailing or address (e.g., religious ideology interpellates believers). We become subjects through recognition and misrecognition in ideological systems. Literature participates in this process by positioning readers in particular subject positions relative to characters, narratives, and meanings.
 
+## How It's Best Learned
+Act out Althusser's street scene, then hunt for the same hail in print. Start with the first sentence of *Pride and Prejudice*, "It is a truth universally acknowledged," and ask who must already agree for the sentence to work. Mark every direct address or assumed shared belief in a few chapters. For each, write one line on who the text takes you to be.
+
+## Common Misconceptions
+- Interpellation works by threat, as when people obey the police out of fear. (Ideological apparatuses work mainly through recognition. Althusser notes that every apparatus uses some mix of force and ideology, but he places interpellation on the side of ideology.)
+- The hail is a one-time event that turns a non-subject into a subject. (Althusser calls the street scene a simplified illustration. He adds that individuals are "always-already" subjects, named and expected by the family before birth, and hailed again throughout life.)
+- Feeling recognized by a novel shows it captures a universal truth. (In this framework the feeling of recognition is the ideological effect. It shows the reader has taken up the position the text built.)
+
 ## Questions
 
 ```yaml

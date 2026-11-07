@@ -27,6 +27,12 @@ First-order logic (FOL) extends propositional logic with predicates, quantifiers
 ## How It's Best Learned
 Practice translating English statements into FOL formulas, then use a theorem prover (e.g., Prolog or DPLL-based solvers) to prove simple theorems.
 
+## Common Misconceptions
+- "Every student passes" is written ∀x (Student(x) ∧ Passes(x)). (That says everything in the domain is a student who passes. The correct form is ∀x (Student(x) → Passes(x)).)
+- "Some student passes" is written ∃x (Student(x) → Passes(x)). (That is true as soon as any object is not a student. The correct form is ∃x (Student(x) ∧ Passes(x)).)
+- The order of quantifiers does not matter. (∀x ∃y Loves(x, y) says everyone loves someone. ∃y ∀x Loves(x, y) says one person is loved by everyone.)
+- If a theorem prover runs for a long time, the query must not follow from the knowledge base. (Semi-decidability gives no general signal for failure. A proof may still be found later, or the search may never end.)
+
 ## Questions
 
 ```yaml
@@ -44,16 +50,16 @@ Practice translating English statements into FOL formulas, then use a theorem pr
   type: multiple-choice
   options:
     - "Horn clauses are more expressive than full FOL, allowing richer knowledge representation"
-    - "Horn clauses are decidable and support efficient resolution-based inference, trading expressiveness for guaranteed termination"
+    - "Horn clauses support efficient, goal-directed resolution-based inference, trading expressiveness for practical speed"
     - "Full FOL cannot represent universal quantification, which Horn clauses handle natively"
     - "Horn clauses avoid the need for a knowledge base, making systems easier to deploy"
   answer: 1
-  explanation: "Full FOL is semi-decidable and computationally intractable in general. Horn clauses restrict logical statements to a form (head :- body, with at most one positive literal) that makes inference decidable and practically efficient via SLD resolution. You lose some expressive power — disjunctive conclusions are not directly representable — but you gain the guarantee that queries either return an answer or terminate with failure. This expressiveness-tractability tradeoff is the central design decision in FOL-based AI systems."
+  explanation: "Full FOL is semi-decidable and computationally intractable in general. Horn clauses restrict logical statements to a form (head :- body, with at most one positive literal) that makes inference practically efficient via SLD resolution. You lose some expressive power — disjunctive conclusions are not directly representable — but you gain a simple, fast proof procedure. First-order Horn clauses with function symbols are still only semi-decidable, so a Prolog query can loop forever; termination is guaranteed only in further restricted cases such as propositional Horn clauses or Datalog (no function symbols). This expressiveness-tractability tradeoff is the central design decision in FOL-based AI systems."
 
 - question: "First-order logic is decidable — given any FOL formula and a set of axioms, an algorithm can typically determine in finite time whether the formula follows from the axioms."
   type: true-false
   answer: false
-  explanation: "FOL is only semi-decidable: if a formula follows from the axioms, a complete theorem prover will eventually find a proof. But if it does not follow, the algorithm may loop forever without halting. Decidability — the guarantee that the algorithm always terminates with a correct yes/no answer — holds for propositional logic and certain restricted fragments of FOL (such as Horn clauses), but not for full FOL. This is a proven mathematical result, not a limitation of current technology."
+  explanation: "FOL is only semi-decidable: if a formula follows from the axioms, a complete theorem prover will eventually find a proof. But if it does not follow, the algorithm may loop forever without halting. Decidability — the guarantee that the algorithm always terminates with a correct yes/no answer — holds for propositional logic and certain restricted fragments of FOL (such as Datalog and many description logics), but not for full FOL. This is a proven mathematical result, not a limitation of current technology."
 
 - question: "Universal instantiation allows an inference engine to derive specific conclusions from universally quantified statements — for example, deriving 'Tweety flies' from '∀x (Bird(x) ∧ ¬Penguin(x) → Flies(x))' combined with 'Bird(tweety) ∧ ¬Penguin(tweety)'."
   type: true-false
@@ -62,7 +68,7 @@ Practice translating English statements into FOL formulas, then use a theorem pr
 
 - question: "What is the fundamental tradeoff between expressiveness and tractability in FOL-based AI, and how do restricted fragments like Horn clauses address it?"
   type: short-answer
-  answer: "Full FOL can represent predicates, quantifiers, variables, and complex relationships — but its inference problem is semi-decidable and intractable in general, meaning a theorem prover may never halt for some queries. Restricted fragments trade expressiveness for computational guarantees. Horn clauses limit each formula to at most one positive literal, enabling efficient SLD resolution and making inference decidable. Description logics make similar tradeoffs, gaining decidability while preserving enough expressiveness for ontological reasoning. The cost in both cases is the inability to directly represent certain kinds of knowledge, such as disjunctive conclusions."
+  answer: "Full FOL can represent predicates, quantifiers, variables, and complex relationships — but its inference problem is semi-decidable and intractable in general, meaning a theorem prover may never halt for some queries. Restricted fragments trade expressiveness for computational guarantees. Horn clauses limit each formula to at most one positive literal, enabling efficient SLD resolution (inference becomes decidable when function symbols are excluded, as in Datalog). Description logics make similar tradeoffs, gaining decidability while preserving enough expressiveness for ontological reasoning. The cost in both cases is the inability to directly represent certain kinds of knowledge, such as disjunctive conclusions."
   explanation: "The tradeoff determines which domains FOL is practical for. Where expressiveness and provable correctness matter most — formal verification, safety-critical planning — the full power of FOL is worth the computational cost. Where scale and speed matter — large knowledge graphs, real-time systems — restricted decidable fragments are essential."
 ```
 
@@ -74,6 +80,6 @@ FOL introduces three key elements. **Predicates** are functions that return true
 
 In AI, FOL serves as the foundation for **knowledge representation and reasoning**. A knowledge base is a set of FOL sentences describing what is known about a domain. An inference engine applies rules of deduction — **modus ponens** (from P and P → Q, conclude Q), **universal instantiation** (from ∀x P(x), conclude P(alice) for any specific alice), and **resolution** (a general-purpose rule that combines clauses to derive new conclusions) — to answer queries. For example, given the knowledge base {∀x (Bird(x) ∧ ¬Penguin(x) → Flies(x)), Bird(tweety), ¬Penguin(tweety)}, the inference engine can derive Flies(tweety). This is the basis for logic programming languages like Prolog, expert systems, and semantic web technologies.
 
-The computational cost of FOL reasoning is the central practical challenge. While propositional logic is decidable (you can always determine if a formula is satisfiable, though it may take exponential time), FOL is only **semi-decidable**: if a conclusion follows from the premises, an algorithm will eventually find the proof, but if it does not follow, the algorithm may run forever without halting. This is not a theoretical curiosity — it is a fundamental limit proved by Church and Turing. In practice, this means FOL theorem provers can handle moderately sized knowledge bases but struggle with the scale of real-world knowledge. Restricted fragments of FOL — such as **Horn clauses** (the basis of Prolog) or **description logics** (the basis of OWL and the semantic web) — trade expressiveness for decidability, giving guaranteed termination at the cost of being unable to represent certain kinds of knowledge.
+The computational cost of FOL reasoning is the central practical challenge. While propositional logic is decidable (you can always determine if a formula is satisfiable, though it may take exponential time), FOL is only **semi-decidable**: if a conclusion follows from the premises, an algorithm will eventually find the proof, but if it does not follow, the algorithm may run forever without halting. This is not a theoretical curiosity — it is a fundamental limit proved by Church and Turing. In practice, this means FOL theorem provers can handle moderately sized knowledge bases but struggle with the scale of real-world knowledge. Restricted fragments of FOL trade expressiveness for tractability. **Horn clauses** (the basis of Prolog) allow fast goal-directed inference, and they become decidable when function symbols are excluded (Datalog). **Description logics** (the basis of OWL and the semantic web) are designed to be decidable, giving guaranteed termination at the cost of being unable to represent certain kinds of knowledge.
 
 Despite competition from statistical and neural approaches, FOL remains essential in AI for domains requiring provably correct reasoning: formal verification of software, planning systems that must guarantee safety properties, legal and regulatory reasoning, and knowledge graph construction. Its value lies not in processing noisy, uncertain data (where machine learning excels) but in maintaining logical consistency and supporting explanations — if the system concludes something, it can show you the chain of deductive steps that led there.

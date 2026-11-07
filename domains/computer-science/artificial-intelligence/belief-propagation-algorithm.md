@@ -25,6 +25,12 @@ Belief propagation iteratively passes messages between variables and factors in 
 ## How It's Best Learned
 Implement sum-product belief propagation on a factor graph and trace message updates to understand how beliefs propagate through the network.
 
+## Common Misconceptions
+- Each message is a probability distribution that must sum to one. (Messages are unnormalized functions over the receiving variable's states. Normalizing them helps numerical stability but does not change the final beliefs.)
+- On a tree, messages must be updated over many rounds until they settle. (With a leaves-to-root pass followed by a root-to-leaves pass, each message is computed once and the beliefs are exact.)
+- Taking each variable's most likely state from its sum-product marginal gives the most probable joint configuration. (Those separate choices can combine into an unlikely or even impossible joint assignment. Max-product targets the jointly most probable configuration.)
+- If loopy belief propagation converges, its marginals are correct. (Convergence only means the messages stopped changing. On a graph with cycles the resulting marginals are generally approximate.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,12 @@ Hyperparameter optimization finds model hyperparameters (learning rate, regulari
 ## How It's Best Learned
 Implement grid search and Bayesian optimization for hyperparameter tuning on a classification problem and compare efficiency in finding good hyperparameters.
 
+## Common Misconceptions
+- The best validation score from tuning is a fair estimate of performance on new data. (The maximum of many noisy scores is biased upward. Estimate final performance on an untouched test set or with nested cross-validation.)
+- A learning rate range like 0.00001 to 0.1 should be sampled uniformly. (Uniform sampling puts about 90% of draws above 0.01. Ranges that span orders of magnitude are usually sampled on a log scale.)
+- Hyperparameters can be tuned one at a time. (Many interact, such as learning rate with batch size. Tuning each separately can miss good combinations.)
+- Bayesian optimization is the best choice for every tuning problem. (Its overhead pays off when each run is expensive. For cheap models, many random trials can be simpler and nearly as good.)
+
 ## Questions
 
 ```yaml

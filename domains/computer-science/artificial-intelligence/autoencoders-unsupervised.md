@@ -29,6 +29,12 @@ Autoencoders are neural networks trained to reconstruct their input through a bo
 ## How It's Best Learned
 Implement a denoising autoencoder on image data and visualize the learned representations and reconstructions to understand what features the bottleneck captures.
 
+## Common Misconceptions
+- An autoencoder with linear layers learns something richer than PCA. (A linear autoencoder trained with squared error learns the same subspace that PCA finds. The nonlinear activations are what let it capture curved structure.)
+- You can sample random points in a plain autoencoder's latent space to make new data. (Nothing forces the codes to fill the space evenly, so many points decode to nonsense. Variational autoencoders add the structure that makes sampling work.)
+- Low reconstruction error proves the code holds useful features. (A large enough network can reconstruct well with codes that are tangled or useless for downstream tasks. Copying the input is the extreme case.)
+- An autoencoder can only learn something if its code is narrower than the input. (Sparse and denoising autoencoders can use a code as wide as the input or wider, because the penalty or the corruption stops them from copying.)
+
 ## Questions
 
 ```yaml

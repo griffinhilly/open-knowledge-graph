@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The symbolic order is the realm of language, culture, and law that structures human reality. Following Saussure and Lacan, meaning is relational and arbitrary—signs gain meaning through difference and context, not through fixed reference to objects. Literary language exemplifies this instability; poetic language especially reveals the multiplicity and undecidability of signification.
 
+## How It's Best Learned
+Start with Saussure's own example: French *mouton* covers both the animal and the meat, while English splits them into "sheep" and "mutton." Chart how the presence of "mutton" narrows what "sheep" can mean. Then trace a signifying chain in a dictionary: look up a word, then a word in its definition, and keep going. Notice that the chain only ever reaches more words.
+
+## Common Misconceptions
+- An arbitrary sign means anyone can make a word mean whatever they like. (The link has no natural basis, but it is fixed by social convention. A single speaker cannot change it alone.)
+- The symbolic order means the symbols in a text, such as a rose standing for love. (Lacan's term names the whole system of language, law and social convention that a subject is born into. It is far broader than literary symbolism.)
+- If meaning is never final, no reading can be better supported than another. (Instability rules out a last word, not argument. Readings are still judged by how well they account for the text's actual signifiers and their relations.)
+
 ## Questions
 
 ```yaml

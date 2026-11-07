@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Activation functions introduce nonlinearity into neural networks, enabling them to learn complex patterns beyond linear transformations. ReLU dominates modern networks for hidden layers due to computational efficiency and reduced vanishing gradient. Sigmoid and tanh are historically important. Output layer activation depends on task: softmax for multi-class, sigmoid for binary.
 
+## How It's Best Learned
+Plot sigmoid, tanh and ReLU next to their derivatives on the same axes from x = −6 to 6. Sigmoid's derivative peaks at 0.25, so across ten sigmoid layers the derivative factors alone multiply a gradient by at most 0.25^10, about one in a million. Then show on paper that W₂(W₁x) = (W₂W₁)x, and train a tiny network on XOR with and without a nonlinearity.
+
+## Common Misconceptions
+- ReLU is just a straight line, so it cannot add nonlinearity. (ReLU is piecewise linear with a kink at zero. That kink makes it nonlinear, and sums of shifted ReLUs can approximate curved functions.)
+- ReLU has no gradient problems. (Its gradient is zero for negative inputs, so a unit whose input stays negative stops learning. This is the dying ReLU problem.)
+- The same activation works fine in the hidden layers and the output layer. (The output activation must match the target: softmax for multi-class probabilities, sigmoid for binary, identity for unbounded regression.)
+- Softmax squashes each output score on its own. (Softmax normalizes across the whole vector, so each output probability depends on every score.)
+
 ## Questions
 
 ```yaml

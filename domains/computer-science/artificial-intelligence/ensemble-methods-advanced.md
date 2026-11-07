@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Ensemble methods combine multiple learners reducing variance, bias, or both. Bagging reduces variance; boosting reduces bias by sequentially correcting errors. Stacking uses meta-learners combining base learners. Diversity among learners is critical for performance.
 
+## How It's Best Learned
+On one noisy dataset, fit a single deep tree, a bagged set of deep trees, and a boosted set of shallow trees. Plot training and test error against the number of models for both ensembles. Bagging's test error levels off, while boosting's keeps falling on training data and can turn back up on test data. Then stack the models using out-of-fold predictions and compare.
+
+## Common Misconceptions
+- Adding more models to an ensemble keeps improving it. (Gains come from models that make different errors. Copies of the same model, or highly correlated ones, add little.)
+- Boosting and bagging fix the same problem. (Bagging mainly lowers variance by averaging unstable models. Boosting mainly lowers bias by fitting what the current ensemble gets wrong.)
+- A stacking meta-learner can be trained on the base models' predictions for their own training data. (Those in-sample predictions favor whichever base model overfits most. The meta-learner needs out-of-fold predictions.)
+- Because boosting corrects errors step by step, it cannot overfit. (With enough rounds on noisy data it fits the noise. Shrinkage and early stopping limit this.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +64,7 @@ Ensemble methods combine multiple learners reducing variance, bias, or both. Bag
 
 - question: "Why is diversity among base learners the fundamental requirement for ensemble methods to work? What happens when diversity is absent?"
   type: short-answer
-  answer: "The theoretical result formalizes this directly: for regression with averaging, ensemble error equals the average individual error minus the average pairwise diversity (error correlation) among models. If all models make perfectly correlated errors — meaning diversity is zero — the ensemble error equals the single-model error: combining identical predictions gives the same wrong answer. Only when model errors are uncorrelated (or negatively correlated) do they cancel in the average, and the ensemble outperforms any individual. This is why bagging uses resampling, random forests add feature randomization, boosting reweights examples, and stacking uses different model families — each mechanism exists to produce diverse, uncorrelated error patterns."
+  answer: "The theoretical result formalizes this directly: for regression with averaging, ensemble error equals the average individual error minus the average pairwise diversity (how far the members' predictions spread around the ensemble average) among models. If all models make perfectly correlated errors — meaning diversity is zero — the ensemble error equals the single-model error: combining identical predictions gives the same wrong answer. Only when model errors are uncorrelated (or negatively correlated) do they cancel in the average, and the ensemble outperforms any individual. This is why bagging uses resampling, random forests add feature randomization, boosting reweights examples, and stacking uses different model families — each mechanism exists to produce diverse, uncorrelated error patterns."
   explanation: "Students often think combining more models always helps. The key insight is that 'more' is irrelevant without 'different.' Even mediocre models, if they err independently, can combine into a strong ensemble. Conversely, highly accurate models that err in the same direction on the same examples provide no benefit when combined."
 ```
 

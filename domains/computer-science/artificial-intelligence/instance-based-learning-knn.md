@@ -27,6 +27,12 @@ k-nearest neighbors classifies instances by finding the k most similar neighbors
 ## How It's Best Learned
 Implement k-NN and experiment with k values and distance metrics (Euclidean, Manhattan, cosine) on datasets with different geometry.
 
+## Common Misconceptions
+- k-NN has no training phase, so there is nothing to tune. (The value of k, the distance metric and the feature scaling all change predictions. They are usually chosen by cross-validation.)
+- A larger k gives better accuracy. (Larger k smooths the boundary and raises bias. If k equals the training set size, every query gets the majority class.)
+- k-NN makes no assumptions, so feature scaling does not matter. (Distances use raw feature values, so a feature with a larger numeric range dominates unless the features are scaled.)
+- Adding more features gives k-NN more information to work with. (Irrelevant features add noise to every distance. In high dimensions, distances also become more uniform, so the nearest neighbors carry less meaning.)
+
 ## Questions
 
 ```yaml

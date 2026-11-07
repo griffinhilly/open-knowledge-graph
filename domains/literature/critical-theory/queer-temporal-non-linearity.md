@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Queer temporality refuses the linear, reproductive time of heteronormativity. Queer time might be cyclical, arrested, or radically open to contingency. Literature exploring non-normative sexuality often enacts alternative temporalities through structure—rejecting tidy narrative arc, playing with anachronism, or dwelling in moments of undoing. Queerness as temporal refusal offers critical tools for analyzing form.
 
+## How It's Best Learned
+Draw the normative life script as a line: childhood, adolescence, marriage, children, old age. Then plot two texts against it, such as a conventional coming-out novel and Woolf's *Orlando*, whose hero lives for centuries while barely aging and changes sex midway. Mark where each text follows the line, skips, loops or stops. Finish by setting Edelman's refusal of the future beside Muñoz's hope for one.
+
+## Common Misconceptions
+- Any novel with queer characters enacts queer time. (The theory reads form as well as content. A coming-out story can follow the same developmental arc it seems to escape.)
+- Queer temporality means queer theorists reject the future. (The field disagrees on this. Edelman refuses reproductive futurism, while Muñoz describes queerness as a utopian horizon still to come.)
+- Every flashback or fragmented chronology counts as queer time. (Disordered time is common across genres. The question is whether a text's handling of time unsettles the normative life script.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Factor graphs decompose joint distributions into factors (functions over subsets of variables), creating a bipartite graph with variable and factor nodes. This representation unifies Bayesian networks and Markov random fields and makes inference algorithms like sum-product and max-product rules more explicit and modular.
 
+## How It's Best Learned
+Convert a three-node Bayesian network A → B → C into a factor graph by hand: one factor per conditional table, P(A), P(B|A) and P(C|B). Pick small tables for binary variables. Pass sum-product messages from A toward C, then check that C's marginal matches a brute-force sum over all eight joint assignments. Then add a factor linking A and C to create a loop.
+
+## Common Misconceptions
+- A factor graph is just an MRF drawn differently. (It adds explicit factor nodes, so f(a,b,c) and f₁(a,b)·f₂(b,c)·f₃(a,c) get different graphs even though their MRFs look the same.)
+- Sum-product gives exact marginals on any graph. (It is exact on trees. On graphs with cycles, loopy belief propagation is approximate and may fail to converge.)
+- Loopy belief propagation is too unreliable to use. (It has no general guarantee, but it often works well in practice, for example in decoding LDPC and turbo codes.)
+- Max-product returns the marginal of each variable. (It replaces sums with maxima and finds the most probable joint assignment instead.)
+
 ## Questions
 
 ```yaml

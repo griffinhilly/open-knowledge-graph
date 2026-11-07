@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 This approach examines how narrative structure itself encodes and naturalizes ideology, analyzing how point of view, temporal organization, focalization, and narrative progression shape what can be represented and how readers understand causation, agency, and social relations.
 
+## How It's Best Learned
+Do an attention audit on one chapter: tally which characters get inner thoughts, which events get full scenes and which get a summary sentence. Then compare a novel with a rewrite told from a marginal figure's view, such as *Jane Eyre* and Jean Rhys's *Wide Sargasso Sea*. List what becomes visible once the focalization shifts to the woman in the attic.
+
+## Common Misconceptions
+- Narrative form is a neutral container, and only the content carries politics. (Choices about focalization, pacing and plot resolution decide whose experience counts as real and what causes what. Those choices carry meaning before any character states a view.)
+- A novel's politics are the views its narrator or hero states. (Stated views and formal logic can conflict. A plot that rewards one exceptional person can undercut a message about structural injustice.)
+- Finding ideology in a text's form proves the author was biased or insincere. (Many formal habits come from genre conventions that writers and readers inherit. The analysis reads the text as a social artifact, not as evidence against the author.)
+
 ## Questions
 
 ```yaml

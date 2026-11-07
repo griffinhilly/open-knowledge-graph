@@ -35,6 +35,12 @@ Cross-validation partitions data into train/test folds to estimate generalizatio
 ## How It's Best Learned
 Implement k-fold cross-validation and observe how error estimates vary with fold size and how folds affect hyperparameter selection.
 
+## Common Misconceptions
+- Scaling or feature selection can be fitted on the whole dataset before the folds are made. (That leaks information from each validation fold into training and makes the estimate optimistic. Fit those steps inside each training fold.)
+- Random k-fold is fine as long as each row is a separate record. (If several rows come from the same patient or user, they can land on both sides of a split. Group k-fold keeps each group in one fold.)
+- Shuffled k-fold works for time-ordered data. (Random folds let the model train on later data and test on earlier data. Forward-chaining splits train only on the past.)
+- Cross-validation produces the final model. (It trains k models only to estimate performance. The usual final step refits one model on all the data with the chosen settings.)
+
 ## Questions
 
 ```yaml
@@ -71,14 +77,14 @@ Implement k-fold cross-validation and observe how error estimates vary with fold
 - question: "Why does k-fold cross-validation produce a more reliable generalization error estimate than a single random train/test split?"
   type: short-answer
   answer: "A single split depends on the particular random partition — a lucky or unlucky split can make the model look much better or worse than it truly is. k-fold averages k separate error estimates, each from a different test fold, which reduces the variance of the overall estimate. Every data point appears in exactly one test fold, so all the data contributes to evaluation rather than just a held-out subset. This averaging over multiple evaluations smooths out the noise from any single split."
-  explanation: "The key is that a single split gives you one sample from the distribution of possible train/test splits; k-fold gives you k samples and averages them. Variance decreases roughly as 1/k relative to the single-split case. This matters especially in small datasets where a single test set may be too small to give a reliable error estimate — random fluctuations in which examples end up in the test set dominate the error estimate."
+  explanation: "The key is that a single split gives you one sample from the distribution of possible train/test splits; k-fold gives you k samples and averages them. Variance decreases relative to the single-split case, though usually by less than a factor of k, because the fold estimates are correlated. This matters especially in small datasets where a single test set may be too small to give a reliable error estimate — random fluctuations in which examples end up in the test set dominate the error estimate."
 ```
 
 ## Explainer
 
 From your study of the bias-variance tradeoff, you know that a model's performance on training data is an optimistic estimate of how it will perform on unseen data. The naive solution is to hold out a separate test set, but this wastes precious data — in a dataset of 500 examples, reserving 100 for testing means training on only 400, which may yield a worse model. **Cross-validation** addresses this by systematically rotating which data serves as the test set, so every example is used for both training and evaluation.
 
-In **k-fold cross-validation**, you partition the data into k equally sized subsets (folds). You train the model k times, each time holding out one fold as the test set and training on the remaining k−1 folds. The k test-set error estimates are then averaged to produce a single performance metric. With k = 5, for example, each model trains on 80% of the data and tests on 20%, and every data point appears in exactly one test fold. This gives you a much more reliable error estimate than a single random split, because the variance of the estimate decreases — you are averaging over k independent evaluations rather than depending on the luck of one particular partition.
+In **k-fold cross-validation**, you partition the data into k equally sized subsets (folds). You train the model k times, each time holding out one fold as the test set and training on the remaining k−1 folds. The k test-set error estimates are then averaged to produce a single performance metric. With k = 5, for example, each model trains on 80% of the data and tests on 20%, and every data point appears in exactly one test fold. This gives you a much more reliable error estimate than a single random split, because the variance of the estimate decreases — you are averaging over k evaluations rather than depending on the luck of one particular partition.
 
 The choice of k involves its own bias-variance tradeoff. Large k (approaching leave-one-out, where k = n) uses nearly all data for training, reducing bias in the error estimate, but the k training sets overlap heavily, making the individual estimates highly correlated and increasing variance. Small k (like k = 2) produces more independent estimates but trains on less data, introducing bias. **k = 5 or k = 10** has emerged as a practical default because it balances these concerns well. **Stratified** k-fold ensures each fold preserves the class distribution of the full dataset, which is important when classes are imbalanced — without stratification, a fold might accidentally contain no examples of a rare class. For time-series data, standard k-fold violates temporal ordering (training on future data to predict the past), so **time-series splits** use expanding or sliding windows that always train on past data and test on future data.
 

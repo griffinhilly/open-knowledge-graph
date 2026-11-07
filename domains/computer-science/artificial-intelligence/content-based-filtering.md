@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Content-based filtering recommends items similar to those a user previously liked, using rich item features (genre, actors, keywords). User profiles aggregate interaction history; recommendations match profiles to item features using similarity metrics. This approach handles new items well but requires detailed metadata and can lead to narrow recommendations.
 
+## How It's Best Learned
+Describe six movies as 0/1 vectors over [action, comedy, drama, documentary]. Build a user profile as the rating-weighted average of the vectors for movies the user rated, then rank the unrated movies by cosine similarity to it. Add a new movie with metadata but no ratings and see it ranked at once. Then check the profile: any genre the user never rated has zero weight.
+
+## Common Misconceptions
+- Content-based filtering needs no data about the user. (It builds the profile from the user's own history. A brand-new user with no history is still a cold-start case.)
+- Adding more item features makes recommendations better. (Noisy or irrelevant features dilute similarity, so items can look alike for reasons the user does not care about. Choosing and weighting features matters.)
+- Content-based and collaborative filtering differ only in the similarity formula. (They use different data. Content-based filtering compares item features with one user's profile, while collaborative filtering uses the ratings of other users.)
+- The most similar item is the best recommendation. (A near-duplicate of something the user already has, such as another edition of the same book, adds little. Pure similarity ranking is what drives over-specialization.)
+
 ## Questions
 
 ```yaml

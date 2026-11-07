@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Structuralism proposes that literary meaning emerges from underlying systematic relationships, not from individual authorial intention. Literary works operate like languages, where meaning depends on how elements relate to and differ from each other. By mapping these structural relationships, critics expose the deep grammars that organize narrative, character, and symbolism.
 
+## How It's Best Learned
+Fill Greimas's six actant slots for two stories with very different surfaces. In *Star Wars* (1977), Luke is Subject, Obi-Wan is both Sender and Helper, and Vader is Opponent. In "Jack and the Beanstalk," Jack is Subject, the giant's wife is Helper and the giant is Opponent. Compare the two filled grids, and note that one character can fill two slots.
+
+## Common Misconceptions
+- Actants are stock character types, such as "the wise mentor." (They are narrative functions. One character can fill several, and an object or abstract force can fill one.)
+- A deep structure is a hidden message the author built into the story. (Structuralists compare it to grammar. Storytellers reproduce it without being aware of it, the way speakers follow rules they cannot state.)
+- Once the deep structure is mapped, the analysis is complete. (Mapping brackets history, style and ideology. Later critics, including poststructuralists, argued that those omissions matter.)
+
 ## Questions
 
 ```yaml

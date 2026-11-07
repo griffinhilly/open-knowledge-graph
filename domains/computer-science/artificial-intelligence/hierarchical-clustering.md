@@ -27,6 +27,12 @@ Hierarchical clustering builds a tree (dendrogram) of nested clusters using aggl
 ## How It's Best Learned
 Perform hierarchical clustering on a dataset and visualize the dendrogram, then experiment with different linkage criteria to understand how they produce different clustering structures.
 
+## Common Misconceptions
+- Hierarchical clustering finds the right number of clusters by itself. (It builds the full tree, but someone still chooses where to cut it. Different cuts give different numbers of clusters.)
+- Leaves that sit next to each other in a dendrogram are the most similar points. (The left-right order is partly arbitrary, since each merge can be drawn either way round. Similarity is read from the height where two points first join.)
+- A poor early merge gets corrected later in the process. (Agglomerative merges are greedy and final. A bad merge stays in every level above it.)
+- The linkage choice only changes small details. (Single linkage can chain distant groups together through a line of nearby points, while complete linkage and Ward favor compact groups. The trees can differ a lot.)
+
 ## Questions
 
 ```yaml

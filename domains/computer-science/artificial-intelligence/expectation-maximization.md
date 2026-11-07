@@ -37,6 +37,15 @@ status: validated
 ## Core Idea
 The EM algorithm iteratively estimates parameters of models with latent (unobserved) variables. The E-step computes expected latent values given current parameters; the M-step optimizes parameters given expected latents. EM guarantees monotonic likelihood improvement and is widely used for clustering, mixture models, and HMM training.
 
+## How It's Best Learned
+Run one EM iteration by hand on a tiny 1D mixture: points 1, 2, 8, 9, two Gaussians with variance fixed at 1, starting means 0 and 10. The E-step gives responsibilities near 1 for the closer mean, and the M-step moves the means to about 1.5 and 8.5. Then code the loop, print the log-likelihood each iteration, and confirm it never drops.
+
+## Common Misconceptions
+- EM finds the best possible parameters. (It only guarantees the likelihood does not decrease. It can stop at a local maximum or saddle point, so results depend on the starting values.)
+- The E-step assigns each point to a single cluster. (It computes a posterior over the latent variable, so each point is shared among components in proportion to its responsibilities. Hard assignment gives a k-means-like variant.)
+- EM is a method only for clustering. (It applies to many latent-variable problems, including HMM training, factor analysis and missing data.)
+- A large rise in log-likelihood means the model is better. (Likelihood can grow without bound if one Gaussian component collapses onto a single point, which is a degenerate fit.)
+
 ## Questions
 
 ```yaml

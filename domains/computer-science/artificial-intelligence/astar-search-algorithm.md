@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A* combines actual path cost with heuristic estimates of remaining cost to find optimal paths efficiently. It uses f(n) = g(n) + h(n), where g(n) is the cost to reach node n and h(n) estimates cost to goal. A* is complete and optimal when h(n) is admissible.
 
+## How It's Best Learned
+Trace A* by hand on a four-node graph: S–A costs 1, A–G costs 3, S–B costs 2, B–G costs 3. With h(A) = h(B) = 3, A* returns S-A-G at cost 4. Change h(A) to 10, an overestimate, and A* pops G through B first, returning cost 5. Keep a table of g, h, f and the open list at each step.
+
+## Common Misconceptions
+- A* can stop as soon as the goal is added to the open list. (It must wait until the goal is removed from the queue for expansion. A cheaper path to the goal may still be waiting in the queue.)
+- Manhattan distance is a safe heuristic on any grid. (It is admissible when moves are only in four directions. If diagonal moves are allowed, it can overestimate, and a diagonal-aware distance is needed.)
+- Any admissible heuristic guarantees an optimal path, however closed nodes are handled. (If the search never reopens closed nodes, an admissible but inconsistent heuristic can return a suboptimal path. A consistent heuristic, or reopening nodes, fixes this.)
+- A* with a heuristic will expand far fewer nodes than Dijkstra's algorithm. (The saving depends on how close h is to the true cost. With a weak heuristic, A* expands nearly as many nodes and also pays to compute h.)
+
 ## Questions
 
 ```yaml

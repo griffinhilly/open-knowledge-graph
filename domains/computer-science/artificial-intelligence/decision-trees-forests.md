@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Decision trees partition feature space recursively using splitting criteria like information gain. Random forests reduce overfitting by averaging predictions from trees trained on random data/feature subsets, creating decorrelated learners robust to variance.
 
+## How It's Best Learned
+Score two candidate splits of a node with 5 positives and 5 negatives by Gini impurity. Splitting into (4+, 1−) and (1+, 4−) gives a weighted Gini of 0.32, while (5+, 3−) and (0+, 2−) gives about 0.375, so the first split wins. Then fit one deep tree and a 100-tree forest on five bootstrap resamples, and compare how much their test predictions vary.
+
+## Common Misconceptions
+- Choosing the best split at each node produces the best tree. (Each split is chosen greedily. On XOR-shaped data no single first split reduces impurity, yet two levels of splits classify every point correctly.)
+- Features must be scaled before training a tree. (Each split compares one feature with a threshold. Rescaling a feature or applying any order-preserving transform leaves the tree's partition unchanged.)
+- Impurity-based feature importance gives a reliable ranking. (It favors features with many possible split points, such as continuous or high-cardinality ones, and it is measured on training data. Permutation importance on held-out data is a common check.)
+- A random forest needs a separate validation set to estimate its error. (Each bootstrap sample leaves out about 37% of the rows. Predicting each row with the trees that did not see it gives an out-of-bag error estimate.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ Decision trees partition feature space recursively using splitting criteria like
 - question: "Adding more trees to a random forest will eventually cause it to overfit the training data, just as a single deep tree does."
   type: true-false
   answer: false
-  explanation: "False. This is a common misapplication of the intuition that 'more complexity = more overfitting.' In a random forest, each additional tree is an independent high-variance estimator, and averaging them reduces variance monotonically — adding trees cannot increase variance (and thus cannot cause overfitting). The training accuracy may stay high, but test accuracy plateaus rather than declining. This is in sharp contrast to a single tree, where more depth directly increases complexity and overfitting. The practical consequence is that the 'number of trees' hyperparameter is safe to set large; you never need to worry about 'too many.'"
+  explanation: "False. This is a common misapplication of the intuition that 'more complexity = more overfitting.' In a random forest, each additional tree is another randomized high-variance estimator, and averaging them reduces variance monotonically — adding trees cannot increase variance (and thus cannot cause overfitting). The training accuracy may stay high, but test accuracy plateaus rather than declining. This is in sharp contrast to a single tree, where more depth directly increases complexity and overfitting. The practical consequence is that the 'number of trees' hyperparameter is safe to set large; you never need to worry about 'too many.'"
 
 - question: "Random forests preserve interpretability because you can inspect the individual trees and trace the decision path for any prediction."
   type: true-false

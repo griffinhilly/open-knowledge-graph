@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Phenomenological approaches study how reading unfolds as temporal, embodied experience. Meaning emerges through the reader's act of consciousness encountering the text moment by moment. Literature shapes experience through pacing, sentence structure, and imagery, so that reading IS the experience the text describes. This approach privileges how literature feels and transforms the reader.
 
+## How It's Best Learned
+Read one long, clause-heavy sentence aloud slowly and mark where you hold your breath and where you release it. Then keep a two-column log on a first reading of a short passage. On the left, note each bodily response as it happens; on the right, name the formal feature that produced it, such as clause length or a run of hard consonants. Cross out any response you can trace only to a private memory.
+
+## Common Misconceptions
+- Phenomenological reading means reporting how a text made me feel. (It requires tracing each effect back to a specific formal choice. It also requires separating effects the text produces from those that come from the reader's own history.)
+- Bodily reactions while reading belong to psychology, not to criticism. (Critics influenced by Merleau-Ponty treat the reader as a body-subject. On that view, somatic responses are part of how the text means.)
+- Meaning sits in the text waiting to be extracted, so the order of the words does not matter. (This approach treats meaning as an event in time. The same content in a different sequence or rhythm produces a different reading experience.)
+
 ## Questions
 
 ```yaml

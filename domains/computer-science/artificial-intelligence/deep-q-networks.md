@@ -27,6 +27,12 @@ Deep Q-Networks use neural networks to approximate Q-value functions in high-dim
 ## How It's Best Learned
 Implement DQN with experience replay and train it on an Atari game or simple environment to understand how the algorithm handles high-dimensional states and long-term credit assignment.
 
+## Common Misconceptions
+- The target network is a second network trained on its own. (It is a copy of the main Q-network, refreshed by copying weights at intervals. It gets no gradient updates of its own.)
+- The replay buffer keeps the best transitions for training. (Standard DQN samples uniformly from recent transitions, good and bad alike. Prioritized experience replay is a later variant that favors transitions with large TD error.)
+- DQN can control a robot arm with continuous joint angles directly. (DQN outputs one Q-value per discrete action and takes a max over them. Continuous actions need other methods, such as actor-critic algorithms.)
+- The max in the target r + γ max Q(s', a') gives unbiased values. (A max over noisy estimates tends to overestimate. Double DQN reduces this by picking the action with the main network and scoring it with the target network.)
+
 ## Questions
 
 ```yaml

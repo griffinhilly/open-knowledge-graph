@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Object-oriented ontology and thing theory challenge anthropocentrism by granting objects and nonhuman entities their own reality and agency independent of human use or interpretation. Applied to literature, this analyzes how texts represent material objects as active forces and explores non-human perspectives.
 
+## How It's Best Learned
+Start with Heidegger's broken hammer, the model for Brown's shift from object to thing, and find a literary moment where an object stops working or refuses to fit, so that it suddenly gets noticed. Then pick one object in a story and fill three columns: what it means to a character, what it does in the scene, and what about it the text leaves unexplained. The third column is the closest a reader gets to Harman's "withdrawal."
+
+## Common Misconceptions
+- An OOO reading means imagining what an object thinks or feels, like a talking teapot. (That is anthropomorphism, which gives the object a human-style inner life. OOO stresses that an object's reality exceeds any human-like perspective on it.)
+- Thing theory and object-oriented ontology are the same theory. (Brown's thing theory studies how objects become noticeable "things" within human culture and use. Harman's OOO is a metaphysical claim that every object withdraws from all of its relations.)
+- If objects always withdraw, interpretation is pointless. (The claim limits interpretation without ending it. Readings stay possible, but no single reading exhausts the text, so opaque passages become something to study.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ Object-oriented ontology and thing theory challenge anthropocentrism by granting
   answer: 1
   explanation: "Brown's distinction turns on the moment of resistance: objects in smooth function are transparent to use — a working hammer is just a hammer, invisible as a physical thing. When it breaks or resists, it suddenly has weight, grain, and material properties that were invisible before. The broken hammer becomes a 'thing.' Brown draws on Heidegger's ready-to-hand / present-at-hand distinction. Option D would make the object/thing distinction depend on human interpretation, which reverses Brown's point — things demand attention before or despite interpretation."
 
-- question: "In OOO, objects are fully understood once most their relations to other objects — including their relations to human observers — are specified."
+- question: "In OOO, objects are fully understood once all their relations to other objects — including their relations to human observers — are specified."
   type: true-false
   answer: false
   explanation: "This is precisely what OOO denies. Graham Harman's central claim is that objects 'withdraw' from any relation — they always have more to them than what appears in any relation they enter. No matter how many relations we catalog, the object's full reality is never exhausted. This is a rejection of what Harman calls 'relational ontology.' The implication for literary study is significant: texts, as objects, may have dimensions that exceed any reading, however thorough. Their object-nature cannot be fully captured by interpretive frameworks."

@@ -25,6 +25,12 @@ Feature engineering creates new features from raw data to improve model performa
 ## How It's Best Learned
 Compare models before and after feature engineering on a real dataset, then use embedded methods (e.g., Lasso) to identify important features.
 
+## Common Misconceptions
+- More features can only help, since the model will ignore the useless ones. (Irrelevant features add noise the model can fit, especially with limited data. Pruning them often improves generalization.)
+- Selecting features on the full dataset before splitting is harmless. (The test set then influences which features are kept, so the test score is optimistic. Fit selection on training data only.)
+- A feature with near-zero correlation with the target is useless. (Filter scores judge features one at a time. A feature can matter only in combination with another, or through a nonlinear relationship that correlation misses.)
+- When Lasso drops one of two correlated features, the dropped one is unimportant. (Lasso tends to keep one feature from a correlated group somewhat arbitrarily. The dropped feature may carry the same signal.)
+
 ## Questions
 
 ```yaml

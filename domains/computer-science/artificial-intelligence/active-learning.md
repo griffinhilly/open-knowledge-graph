@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Active learning reduces labeling costs by strategically selecting which examples to label. Uncertainty sampling labels examples the model is uncertain about; diversity sampling selects representative examples. This approach is critical when annotation is expensive, enabling efficient data collection by focusing labeling effort on high-impact examples.
 
+## How It's Best Learned
+Run the loop by hand on a 2D toy dataset. Start with two labeled points per class, then make 20 queries by uncertainty sampling and 20 by random choice, and plot accuracy against labels used. Next add a third cluster far from the seed points and watch uncertainty sampling ignore it. That failure shows why diversity sampling matters.
+
+## Common Misconceptions
+- Active learning is guaranteed to beat random sampling. (It can do worse, for example when the seed model is poor or queries pile up in a noisy region. Random sampling is the baseline it must be tested against.)
+- The most uncertain example is the most useful one to label. (A highly uncertain point may be an outlier or a mislabeled case, and labeling it can teach the model little about the dense regions that matter.)
+- Taking the top-k most uncertain examples makes a good batch. (Those examples often sit close together on the same stretch of boundary and carry overlapping information. Batch methods add a diversity term to avoid this.)
+- The labeled set built by active learning is a fair sample of the data. (It is skewed toward boundary regions by design, so class proportions or accuracy measured on it can mislead.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +64,7 @@ Active learning reduces labeling costs by strategically selecting which examples
 - question: "Explain why pure uncertainty sampling can fail in practice and what additional criterion addresses this limitation."
   type: short-answer
   answer: "Uncertainty sampling queries examples near the current decision boundary — examples the model finds confusing. If the unlabeled data contains clusters far from any labeled example (perhaps an entirely unseen class), the model will confidently misclassify those examples and never query them, because they don't look uncertain. The strategy gets stuck obsessively sampling a locally confusing region while ignoring large swaths of the data distribution. Diversity sampling addresses this by selecting examples far from any already-labeled point, ensuring coverage of underrepresented regions. Combined strategies — selecting examples that are both uncertain and diverse — produce faster learning curves and more robust models than either criterion alone."
-  explanation: "The failure mode is sometimes called 'query by committee bias' or 'boundary obsession.' A well-designed active learning system treats uncertainty and diversity as complementary objectives: uncertainty ensures the labels are maximally informative given what the model already knows; diversity ensures the model builds a complete picture of the data distribution rather than perfecting a small decision region."
+  explanation: "The failure mode is a form of sampling bias. A well-designed active learning system treats uncertainty and diversity as complementary objectives: uncertainty ensures the labels are maximally informative given what the model already knows; diversity ensures the model builds a complete picture of the data distribution rather than perfecting a small decision region."
 ```
 
 ## Explainer

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bayesian networks encode conditional independence as directed acyclic graphs, with nodes representing variables and edges indicating dependencies. Inference computes posterior probabilities of unknown variables given observations. Exact inference uses message passing; approximate methods use sampling.
 
+## How It's Best Learned
+Work explaining away by hand on a three-node network. Rain (P = 0.2) and Sprinkler (P = 0.1) are independent, and Wet Grass is true whenever either one is. Enumerating the joint gives P(Rain | Wet) = 0.2 / 0.28 ≈ 0.71, but P(Rain | Wet, Sprinkler) = 0.2. Then get the same numbers with variable elimination to see what it saves.
+
+## Common Misconceptions
+- Each arrow means one variable causes the other. (An arrow records a dependence used to factor the joint distribution. Networks with some arrows reversed can represent the same distribution, though the causal direction often gives a sparser graph.)
+- Two variables with no edge between them are independent. (They can still depend on each other through other paths. Independence is read off the graph with d-separation.)
+- Observing a shared effect leaves its causes independent. (Observing a common effect can make its causes dependent. In the usual case, learning that one cause is present lowers the probability of the other, which is explaining away.)
+- Exact inference is cheap in any Bayesian network. (Exact inference is NP-hard in general. It stays tractable when the graph is close to a tree, which is why sampling methods are used on dense networks.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ Bayesian networks encode conditional independence as directed acyclic graphs, wi
 
 - question: "Observing evidence about one variable in a Bayesian network can change the probability of variables not directly connected to it in the graph. Explain why, using a concrete example."
   type: short-answer
-  answer: "Evidence propagates through the network via shared connections. In a structure where Flu and Allergies both cause Cough (a common-cause structure), Flu and Allergies are marginally independent — knowing someone has flu tells you nothing about whether they have allergies. But if you observe Cough=true, the two causes become negatively correlated: learning the patient has allergies reduces the probability that flu explains their cough (explaining away). This dependency travels through the Cough node even though there is no direct edge between Flu and Allergies. More generally, evidence can propagate in any direction through the network — up to parents, down to descendants, or laterally through shared effects — governed by d-separation rules."
+  answer: "Evidence propagates through the network via shared connections. In a structure where Flu and Allergies both cause Cough (a common-effect structure), Flu and Allergies are marginally independent — knowing someone has flu tells you nothing about whether they have allergies. But if you observe Cough=true, the two causes become negatively correlated: learning the patient has allergies reduces the probability that flu explains their cough (explaining away). This dependency travels through the Cough node even though there is no direct edge between Flu and Allergies. More generally, evidence can propagate in any direction through the network — up to parents, down to descendants, or laterally through shared effects — governed by d-separation rules."
   explanation: "This is one of the most counterintuitive aspects of probabilistic graphical models. Dependencies are not just structural (from edges) but also evidential (from observations). Observing a node can 'activate' dependencies between its parents that were previously blocked, and can block dependencies between nodes that were previously connected. The d-separation framework formalizes exactly when observing a set of variables blocks or activates an information path between two other variables, allowing you to read off conditional independence relationships directly from the graph structure."
 ```
 

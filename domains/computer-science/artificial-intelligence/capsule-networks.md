@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Capsule networks replace scalar neurons with vector-valued capsules encoding domain-specific properties (position, rotation). Routing-by-agreement algorithms dynamically route information based on capsule predictions. CapsNets improve viewpoint equivariance and reduce data requirements compared to CNNs, though computation is higher.
 
+## How It's Best Learned
+Start with the squash function, v = (|s|² / (1 + |s|²)) · s/|s|. For s = [3, 4] the output length is 25/26 ≈ 0.96, and for s = [0.3, 0.4] it is 0.2, so length works as presence. Then run one routing step by hand with three part predictions, two pointing the same way and one opposite, and see which couplings grow.
+
+## Common Misconceptions
+- Equivariance means the capsule output stays the same when the object moves. (That is invariance. Equivariance means the output changes in a matching, predictable way, so the pose is tracked rather than thrown away.)
+- Presence and pose are stored in separate neurons of a capsule. (Both live in one vector. Its length gives presence and its direction gives pose, and squashing changes only the length.)
+- The routing coefficients are learned by backpropagation like ordinary weights. (In dynamic routing, the coupling coefficients are recomputed by an iterative loop on every forward pass. Backpropagation learns the transformation matrices that produce the predictions.)
+- Capsule networks have replaced CNNs in computer vision. (They remain mostly a research topic, held back by computational cost and trouble scaling to large images.)
+
 ## Questions
 
 ```yaml

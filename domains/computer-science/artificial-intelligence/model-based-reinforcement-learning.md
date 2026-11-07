@@ -26,6 +26,12 @@ Model-based RL learns a model of the environment's dynamics (state transitions a
 ## How It's Best Learned
 Implement Dyna-Q which interleaves model learning and planning, comparing sample efficiency with pure model-free Q-learning.
 
+## Common Misconceptions
+- A model that predicts one step accurately will give accurate long rollouts. (Small one-step errors compound, so long imagined trajectories can drift far from reality. Many methods keep imagined rollouts short for this reason.)
+- Model-based RL ends with a better policy than model-free RL. (It often needs fewer real samples, but model error can limit final performance. Well-tuned model-free methods sometimes reach higher performance given enough data.)
+- Model-based means the agent is given the rules of the environment. (Some planners use a known model, such as the rules of chess. In the setting described here, the model is learned from experience.)
+- Dyna-Q needs a neural network as its world model. (In tabular Dyna-Q the model can be a table that stores the observed next state and reward for each state-action pair.)
+
 ## Questions
 
 ```yaml

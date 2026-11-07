@@ -28,6 +28,12 @@ Knowledge graphs represent facts as triples (subject, relation, object) forming 
 ## How It's Best Learned
 Work with a knowledge graph library (RDF/SPARQL) to store and query facts, then implement basic inference rules to derive new facts.
 
+## Common Misconceptions
+- A knowledge graph knows every fact its triples imply. (A query returns the stored triples. Derived facts need a reasoner or explicit rules, such as RDFS or OWL entailment.)
+- If a triple is missing, the fact is false. (Most knowledge graphs follow an open-world assumption, so a missing triple means unknown. This is why link prediction is useful.)
+- Nodes with different names are different entities. (Sources often name the same entity in different ways, and one name can refer to several entities. Entity resolution sorts these out.)
+- A high link-prediction score shows that a triple is true. (An embedding score is a statistical estimate learned from patterns in the graph. Predicted triples can be wrong and need checking.)
+
 ## Questions
 
 ```yaml
@@ -65,11 +71,7 @@ Work with a knowledge graph library (RDF/SPARQL) to store and query facts, then 
   type: short-answer
   answer: "Different sources use different names for the same real-world entity — 'Albert Einstein,' 'A. Einstein,' and 'Einstein' may all refer to the same person. Without entity resolution, the graph treats these as distinct nodes, fragmenting knowledge about the same entity across multiple disconnected representations. Queries about Einstein would miss facts stored under alternate names, and inference rules would fail to connect related facts. Entity resolution maps these surface-level variants to a single canonical identifier, ensuring the graph's connectivity reflects real-world relationships rather than naming accidents."
   explanation: "This problem scales dramatically with graph size. Wikidata and Google's Knowledge Graph invest enormous engineering effort in entity resolution, including techniques from string matching to machine learning classifiers trained on contextual evidence. Without it, the knowledge graph's usefulness for question answering and semantic search degrades substantially."
-```
 
-## Questions
-
-```yaml
 - question: "A knowledge graph contains (Einstein, bornIn, Ulm) and (Ulm, locatedIn, Germany). Without any inference rules configured, what does a SPARQL query for 'Where was Einstein born?' return?"
   type: multiple-choice
   options:
@@ -90,20 +92,10 @@ Work with a knowledge graph library (RDF/SPARQL) to store and query facts, then 
   answer: 1
   explanation: "The power of the graph representation is multi-hop traversal: follow one type of edge, then follow another. This is natural in a graph (two hops along typed edges) but requires explicit JOINs in a relational model. Option A describes the relational approach; in a knowledge graph, the structure itself enables this pattern without schema-defined join tables. This is why graph queries can express relationship chains that would require multiple JOINs in SQL."
 
-- question: "Knowledge graph embeddings represent entities and relations as continuous vectors, enabling prediction of relationships that were never explicitly stored as triples."
-  type: true-false
-  answer: true
-  explanation: "Embedding methods (TransE, DistMult, ComplEx, etc.) learn vector representations such that the geometric relationship between entity and relation vectors encodes semantic relationships. A trained model can score candidate triples and predict likely missing links — for example, inferring that two drugs probably share a molecular target even if that fact isn't in the graph. This is how knowledge graphs bridge symbolic reasoning with statistical machine learning."
-
 - question: "A knowledge graph and a relational database are equivalent in what they can represent: both use tables of facts and support the same query operations."
   type: true-false
   answer: false
   explanation: "While both can technically encode the same facts, knowledge graphs differ in key ways. The triple store's flexible schema allows adding new relation types without altering a table schema. More importantly, graph queries natively express arbitrary-depth path traversal (multi-hop relationships) without predefined joins, and ontologies (RDF Schema, OWL) enable symbolic inference over class hierarchies and property constraints. These capabilities make knowledge graphs especially suited to heterogeneous, evolving knowledge where relationships are themselves first-class objects."
-
-- question: "What role does entity resolution play in a knowledge graph, and why is it necessary when building large-scale graphs from multiple sources?"
-  type: short-answer
-  answer: "Entity resolution (also called entity linking or deduplication) is the process of identifying when different names, identifiers, or descriptions in different data sources refer to the same real-world entity. For example, 'Albert Einstein,' 'A. Einstein,' and 'Einstein, Albert' in three different datasets must be recognized as the same node. Without entity resolution, the graph contains duplicate nodes for the same entity, breaking traversal and inference — a query about Einstein's publications would miss results from sources that used a different string. Large KGs like Wikidata solve this by assigning canonical entity IDs and maintaining aliases."
-  explanation: "This tests whether students understand the practical engineering challenges of building a knowledge graph, not just its abstract structure. The key insight is that the power of a KG depends on the graph being connected correctly — duplicate nodes for the same entity sever the chains that enable multi-hop queries and inference. Entity resolution is what transforms a collection of independent triples into a coherent semantic network."
 ```
 
 ## Explainer

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 New materialism contests the anthropocentrism of humanistic criticism by arguing that non-human things and materials possess their own forms of agency and vitality. Objects, substances, and environments are not merely passive contexts but active participants in the world. Literary texts reveal how things and materials shape human experience and how recognizing non-human agency transforms ethical and political imagination.
 
+## How It's Best Learned
+Take the fog paragraph that opens *Bleak House* and read it twice. On the first pass, write what the fog means. On the second, list only what the fog does: every verb where it acts on eyes, lungs, streets or movement. Compare the two lists. Then read Bennett's account of the 2003 blackout and map which human and non-human parts produced the outcome together.
+
+## Common Misconceptions
+- New materialism claims that objects have minds or intentions. (Bennett separates agency from intention. Here agency means the capacity to produce effects, usually in assemblages that include humans.)
+- A new materialist reading has to throw out symbolism. (It adds a second question about what a thing does. A critic can still discuss what the fog means while also tracing its material effects.)
+- If things share agency, humans are no longer responsible for outcomes. (Distributed agency changes how responsibility is assigned. It asks people to attend to the assemblages they act within instead of erasing their part.)
+
 ## Questions
 
 ```yaml

@@ -10,7 +10,7 @@ domains/computer-science/theory-of-computation/pspace-complete-problems.md	how	5
 domains/computer-science/theory-of-computation/pspace-complete-problems.md	mis	6	0	ok
 domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:Explainer	1	1	fixed	TQBF in PSPACE was credited to Savitch's theorem; now credited to recursive evaluation
 domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:q:0:explanation	1	1	fixed	same Savitch misattribution; now "(by recursive evaluation)"
-domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:Core Idea	1	0	ok	note only: "intractability that polynomial space cannot overcome" is muddled (the problems are in PSPACE); Q4 explanation "recursive Savitch-style computation" is loose; left
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:Core Idea	1	0	ok	note only: "intractability that polynomial space cannot overcome" is muddled (the problems are in PSPACE); q:4 explanation "recursive Savitch-style computation" is loose; left
 domains/computer-science/theory-of-computation/pspace-complexity-class.md	how	5	0	ok
 domains/computer-science/theory-of-computation/pspace-complexity-class.md	mis	6	0	ok
 domains/computer-science/theory-of-computation/pspace-complexity-class.md	old:Core Idea	1	1	fixed	"strictly contains NP ... though both containments are unproven" contradicted itself; now "contains NP and is believed strictly larger than both NP and P, though neither strict containment is proven"

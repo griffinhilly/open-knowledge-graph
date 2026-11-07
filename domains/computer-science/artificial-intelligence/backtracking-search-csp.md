@@ -30,6 +30,12 @@ Backtracking search systematically explores the solution space by assigning vari
 ## How It's Best Learned
 Implement backtracking with and without the MRV heuristic on map coloring or N-queens to observe performance differences.
 
+## Common Misconceptions
+- MRV and LCV contradict each other, since one picks the most constrained choice and the other the least constraining. (They answer different questions. MRV picks which variable to assign so failures show up early. LCV picks which value to try first so the search is more likely to succeed.)
+- When a conflict appears, backtracking returns to the variable that caused it. (Plain chronological backtracking returns to the most recently assigned variable, even if an earlier one caused the conflict. Conflict-directed backjumping is the fix.)
+- Value ordering speeds up the search for every kind of goal. (If you need all solutions, or must prove none exist, every value gets tried anyway. LCV then helps little, though variable ordering still does.)
+- Backtracking checks the constraints once all variables have values. (It checks each new assignment against the ones already made. That early check is what lets it prune whole subtrees.)
+
 ## Questions
 
 ```yaml

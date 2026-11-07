@@ -31,6 +31,12 @@ Adversarial examples are inputs crafted to fool neural networks, sometimes by ad
 ## How It's Best Learned
 Generate adversarial examples using FGSM and PGD attacks on an image classifier, then implement adversarial training and observe robustness improvements and accuracy tradeoffs.
 
+## Common Misconceptions
+- An adversarial perturbation is just small random noise, so any noise of that size would fool the model. (Random noise of the same size rarely changes the prediction. Adversarial perturbations work because they are aligned with the gradient of the loss.)
+- A defense that stops FGSM makes the model robust. (Many defenses that block a single-step attack fail against iterative attacks such as PGD or attacks tailored to the defense. Robustness has to be tested against strong, adaptive attacks.)
+- An attacker needs the model's weights to build an adversarial example. (Adversarial examples often transfer between models trained for the same task, so an attacker can craft them on a substitute model and use them on a black-box target.)
+- Adversarial examples are a quirk of image classifiers. (They also exist for text, audio and other input types, though "imperceptible" is harder to define for discrete inputs like words.)
+
 ## Questions
 
 ```yaml

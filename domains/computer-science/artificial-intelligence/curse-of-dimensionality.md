@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 As feature count increases, the feature space volume grows exponentially, making data increasingly sparse and distances between points less meaningful. This phenomenon, known as the curse of dimensionality, requires more data to maintain model performance. Dimensionality reduction and feature selection are critical mitigation strategies.
 
+## How It's Best Learned
+Sample 1,000 points uniformly in the unit cube for d = 2, 10, 100 and 1,000. For one query point, plot the ratio of its nearest to farthest distance and watch it climb toward 1. Then compute the share of the cube within 0.05 of a face, 1 − 0.9^d. It is 19% at d = 2 and over 99.99% at d = 100.
+
+## Common Misconceptions
+- Most of a high-dimensional cube's volume sits near its center. (Most of it lies near the boundary. Within 0.05 of a face of the unit cube lies 1 − 0.9^d of the volume, which nears 1 as d grows.)
+- The curse of dimensionality is a problem of running time. (The main problem is statistical. The data needed to cover the space grows exponentially, and distances lose their contrast.)
+- Any dataset with many features is doomed. (Real data often lies near a lower-dimensional structure, so its effective dimension can be far below the feature count. That is why PCA and many models still work on it.)
+- A feature that carries real signal can only help. (Each feature also adds noise and room for chance fits. With a small dataset, a weak but real feature can still lower test accuracy.)
+
 ## Questions
 
 ```yaml

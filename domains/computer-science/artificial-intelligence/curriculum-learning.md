@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Curriculum learning trains models on examples in meaningful difficulty progression, starting with easy instances and gradually introducing harder ones. This mirrors human learning and improves convergence speed and generalization. Difficulty can be based on training loss, distance to decision boundary, or domain expertise.
 
+## How It's Best Learned
+Build a 2D dataset with a few flipped labels near the class boundary. Train a model briefly, then score each point's difficulty by its loss under that model. Train one fresh copy easy-to-hard in three stages and another on shuffled data, and plot both learning curves. Then try a pacing that adds the hard points much later, and compare all three.
+
+## Common Misconceptions
+- Curriculum learning trains only on the easy examples. (Harder examples are added step by step, and by the end the model usually trains on the full dataset.)
+- Difficulty is a fixed property of each example. (Difficulty depends on the model and its current state. Loss-based and self-paced methods re-score examples as training goes on.)
+- The pacing schedule is a minor detail. (How fast harder examples are added has a large effect. Too slow wastes training time on easy data, and too fast loses the benefit.)
+- A curriculum raises the best accuracy the model can reach. (Its main benefit is guiding early optimization, which can speed convergence. Gains vary by task and are not guaranteed.)
+
 ## Questions
 
 ```yaml

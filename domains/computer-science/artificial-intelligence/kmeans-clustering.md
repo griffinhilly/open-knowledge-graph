@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 K-Means partitions data into k clusters by iteratively assigning points to nearest centroids and updating centroids. Fast and scalable but sensitive to initialization and assumes spherical clusters. Selecting k requires elbow method or silhouette scores.
 
+## How It's Best Learned
+Cluster the 1D points 1, 2, 3, 10, 11, 12 by hand with k = 2, starting from centroids 1 and 2. The first update moves the centroids to 1 and 7.6. The second moves them to 2 and 11, and then the assignments stop changing. Next, run k-means on two interleaved crescents and plot the result to see where the spherical assumption fails.
+
+## Common Misconceptions
+- K-means finds the best clustering for the chosen k. (It converges to a local minimum of the inertia, and which one depends on the starting centroids. Several restarts or k-means++ initialization reduce this problem.)
+- The k with the lowest inertia is the right k. (Inertia keeps falling as k grows and reaches zero when every point is its own cluster. Compare values of k with the elbow method or silhouette scores.)
+- K-means can be run on raw features in any units. (It uses Euclidean distance, so a feature with a large numeric range dominates. Features are usually standardized first.)
+- If k-means returns clusters, the data has cluster structure. (It returns k groups for any data, including data spread uniformly with no real clusters.)
+
 ## Questions
 
 ```yaml
