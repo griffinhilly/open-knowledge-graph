@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Capacitors in series experience the same charge Q but different voltages; total voltage: V_total = Q(1/C₁ + 1/C₂ + ...). Capacitors in parallel have the same voltage but different charges; total charge: Q_total = V(C₁ + C₂ + ...). For series: 1/C_eq = 1/C₁ + 1/C₂ + .... For parallel: C_eq = C₁ + C₂ + ....
 
+## How It's Best Learned
+Take 3 μF and 6 μF on a 9 V battery and wire them both ways, tabulating Q, V and U for each capacitor. In series each holds 18 μC, the 3 μF stores 54 μJ and the 6 μF stores 27 μJ. Check that the total, 81 μJ, equals ½C_eqV². Repeat in parallel and note which capacitor now stores more.
+
+## Common Misconceptions
+- The larger capacitor in a network always stores more energy. (In series both hold the same Q, so U = Q²/2C is larger for the smaller capacitor; in parallel the larger one stores more.)
+- Any two capacitors drawn next to each other on a diagram are in series. (They are in series only if no other branch connects at the node between them.)
+- The equivalent capacitor stores a different energy than the original network. (½C_eqV² equals the sum of the individual energies, which is why the replacement is valid for energy calculations.)
+
 ## Questions
 
 ```yaml

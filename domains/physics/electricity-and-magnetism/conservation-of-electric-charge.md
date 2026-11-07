@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Electric charge is conserved in all interactions within an isolated system. Charge cannot be created or destroyed, only transferred between objects or separated. This fundamental conservation principle is encoded in the continuity equation ∂ρ/∂t + ∇·J⃗ = 0, which relates charge density to current density.
 
+## How It's Best Learned
+Keep a charge ledger for several processes: rubbing glass with silk, beta decay, pair production, charging a capacitor. Write the total before and after each. Then do a box version of the continuity equation: 3 A flows in through one face and 1 A out through another, so the charge inside rises at 2 C/s.
+
+## Common Misconceptions
+- Rubbing or charging an object creates charge on it. (It moves existing charge, usually electrons, from one object to another.)
+- A battery is a store of charge that a circuit gradually uses up. (A battery pushes charges that are already in the circuit; the same charge returns to it, and what runs down is its chemical energy.)
+- Charge conservation means the number of charged particles never changes. (Charged particles can be created or destroyed in opposite-charge pairs, as in pair production; the net charge is what stays fixed.)
+
 ## Questions
 
 ```yaml

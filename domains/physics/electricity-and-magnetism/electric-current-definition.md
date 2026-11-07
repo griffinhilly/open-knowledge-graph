@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Electric current I is the charge per unit time flowing through a cross-section: I = dQ/dt, measured in amperes (A). Current density J = I/A is current per unit area; via continuity equation ∂ρ/∂t + ∇⋅J = 0.
 
+## How It's Best Learned
+Recover I from a nonuniform J. Take J(r) = J₀(1 − r²/R²) across a wire of radius R and integrate over rings of area 2πr dr. The result is I = πJ₀R²/2, so the average density is J₀/2. Then cut the same wire with a slanted surface and show that J·dA still gives the same I.
+
+## Common Misconceptions
+- Current is a vector, since it flows in a direction along the wire. (I is a scalar with a sign; the arrow on a wire marks the convention, while J is the vector.)
+- A slanted cut through a wire carries more current because it has more area. (Only the component of J normal to the surface counts, so every surface that cuts the wire carries the same I.)
+- A positive current means positive charges are moving. (Negative carriers moving the other way give the same current; in metals the carriers are electrons, and in electrolytes ions of both signs move.)
+
 ## Questions
 
 ```yaml

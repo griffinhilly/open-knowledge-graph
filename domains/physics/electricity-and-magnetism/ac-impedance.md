@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 For sinusoidal AC signals at frequency ω, impedance Z relates voltage to current. For a resistor: Z = R; capacitor: Z = 1/(iωC); inductor: Z = iωL. Complex impedances combine like resistances: series adds Z, parallel adds 1/Z. Impedance captures both magnitude and phase relationship between voltage and current. AC power includes real (P = IV cos φ) and reactive components.
 
+## How It's Best Learned
+Work one series RC circuit by hand: R = 100 Ω and C = 10 µF at ω = 1000 rad/s give Z_C = −100i Ω, so Z = 100 − 100i Ω, |Z| ≈ 141 Ω, and voltage lags current by 45°. Draw Z as an arrow in the complex plane. Then swap in an inductor and watch the arrow flip above the real axis.
+
+## Common Misconceptions
+- In series, the impedance magnitudes just add, so 100 Ω of resistance plus 100 Ω of capacitive reactance gives 200 Ω. (Impedances add as complex numbers; 100 − 100i has magnitude about 141 Ω.)
+- The imaginary part of impedance describes something unphysical. (The measured voltage and current are real; the factor i records a 90° phase shift between them.)
+- Adding an inductor and a capacitor in series always increases the total impedance. (iωL and −i/(ωC) have opposite signs, so their reactances partly cancel and can cancel fully at one frequency.)
+
 ## Questions
 
 ```yaml

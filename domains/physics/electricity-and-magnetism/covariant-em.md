@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In special relativity, E and B unify into the electromagnetic field tensor F^μν (rank-2 4-tensor). Lorentz transformations show E and B fields mix: what is purely electric to one observer appears electric plus magnetic to a moving observer. Maxwell's equations take covariant form ∂_μF^μν = J^ν, manifesting relativistic consistency and deep spacetime structure.
 
+## How It's Best Learned
+Write F^μν as an explicit 4×4 matrix, then apply a boost along x as ΛFΛᵀ. Read off E′_y = γ(E_y − vB_z) and B′_z = γ(B_z − vE_y/c²), and note that E_x and B_x do not change. Then expand E′_y² − c²B′_z² and confirm it equals E_y² − c²B_z², your first Lorentz invariant.
+
+## Common Misconceptions
+- With the right choice of frame, you can always make the magnetic field vanish. (The invariants E² − c²B² and E·B are the same in every frame, so B can be removed only when E·B = 0 and E² > c²B².)
+- A boost changes every field component. (Components parallel to the boost direction are unchanged; only the perpendicular components mix.)
+- F^μν transforms like the four-potential A^μ. (It is a rank-2 tensor, so it picks up one Lorentz matrix for each index.)
+
 ## Questions
 
 ```yaml

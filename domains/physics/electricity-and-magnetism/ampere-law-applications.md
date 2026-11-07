@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Ampere's law states ∮B⋅dL = μ₀I_enclosed. Like Gauss's law for magnetism, it is most powerful with symmetry (long wire, solenoid, toroid). Field circulates around current, with right-hand rule determining direction.
 
+## How It's Best Learned
+After the thin wire, solve a solid wire of radius R carrying uniform current I. For r < R the loop encloses I r²/R², so B = μ₀Ir/(2πR²); for r > R, B = μ₀I/(2πr). Sketch B against r and check the two pieces meet at r = R. Then repeat the loop-choice reasoning for the solenoid and toroid.
+
+## Common Misconceptions
+- The field on an Amperian loop comes only from the current the loop encloses. (Outside currents also add field at points on the loop; their contributions just integrate to zero around it.)
+- If no current is enclosed, B is zero everywhere on the loop. (Only the line integral is zero; a small loop beside a wire has nonzero B at every point but zero net circulation.)
+- A circular loop gives the field of a short wire segment the same way it does for an infinite wire. (A segment by itself is not a closed steady current, so Ampère's law cannot be applied to it alone; Biot-Savart gives a weaker field that depends on the angles the segment's ends subtend.)
+
 ## Questions
 
 ```yaml

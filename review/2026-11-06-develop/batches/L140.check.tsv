@@ -1,0 +1,66 @@
+domains/biology/microbiology/aminoglycoside-ribosome-inhibition.md	how	3	0	ok
+domains/biology/microbiology/aminoglycoside-ribosome-inhibition.md	mis	6	0	ok
+domains/biology/microbiology/antibiotic-resistance-mechanisms-and-evolution.md	how	3	0	ok
+domains/biology/microbiology/antibiotic-resistance-mechanisms-and-evolution.md	mis	8	0	ok
+domains/biology/microbiology/antibiotic-resistance-mutations-downregulation.md	how	3	0	ok
+domains/biology/microbiology/antibiotic-resistance-mutations-downregulation.md	mis	6	0	ok
+domains/biology/microbiology/antibiotic-targets-and-resistance-development.md	how	3	0	ok
+domains/biology/microbiology/antibiotic-targets-and-resistance-development.md	mis	8	0	ok
+domains/biology/microbiology/antimicrobial-agents-and-mechanisms-of-action.md	how	3	0	ok
+domains/biology/microbiology/antimicrobial-agents-and-mechanisms-of-action.md	mis	8	0	ok
+domains/biology/microbiology/antimicrobial-peptides-and-lysozyme.md	how	3	0	ok
+domains/biology/microbiology/antimicrobial-peptides-and-lysozyme.md	mis	8	0	ok
+domains/biology/microbiology/antimicrobial-resistance-epidemiology-and-spread.md	how	3	0	ok
+domains/biology/microbiology/antimicrobial-resistance-epidemiology-and-spread.md	mis	8	0	ok	surveillance bullet is a weak but plausible misconception; kept
+domains/biology/microbiology/antimicrobial-susceptibility-testing.md	how	3	0	ok	MIC arithmetic checked (growth at 0.5 and 0.25 only gives MIC 1)
+domains/biology/microbiology/antimicrobial-susceptibility-testing.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-aerobic-respiration-electron-transport.md	how	3	0	ok
+domains/biology/microbiology/bacterial-aerobic-respiration-electron-transport.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-chromosome-nucleoid-dna-organization.md	how	3	0	ok	1.5 mm / 2 um = 750 checked
+domains/biology/microbiology/bacterial-chromosome-nucleoid-dna-organization.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md	how	3	0	ok
+domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md	how	3	0	ok
+domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md	old:q:0:explanation	1	1	fixed	first "Option 3" referred to the option about newly converted cells, which is index 2; changed to "Option 2"
+domains/biology/microbiology/bacterial-flagella-and-chemotaxis.md	how	3	0	ok
+domains/biology/microbiology/bacterial-flagella-and-chemotaxis.md	mis	8	1	fixed	flagellum bullet said motor is powered by proton flow; overstated since Vibrio (cited in the Explainer) uses sodium ions; now "ion flow (protons in E. coli, sodium ions in Vibrio)"
+domains/biology/microbiology/bacterial-flagella-and-chemotaxis.md	old:core	1	1	fixed	Core Idea had rotation directions reversed (tumble = CCW, run = CW); swapped to tumble = clockwise, run = counterclockwise, matching Explainer
+domains/biology/microbiology/bacterial-flagella-pili-motility-adhesion.md	how	3	0	ok
+domains/biology/microbiology/bacterial-flagella-pili-motility-adhesion.md	mis	8	2	fixed	ATP bullet overstated "proton flow" as universal; now "ion flow ... in E. coli this is proton flow". Cut the "fimbriae invade tissue" bullet: FimH binding does trigger UPEC invasion of bladder cells, so the belief is partly true and the correction misleads. 3 bullets remain
+domains/biology/microbiology/bacterial-flagella-pili-motility-adhesion.md	old:q:0:options	1	1	fixed	answer option claimed blocking ATP synthase would collapse the PMF; in a respiring cell it does not (motility persists). Reworded option 1 (answer index unchanged)
+domains/biology/microbiology/bacterial-flagella-pili-motility-adhesion.md	old:q:0:explanation	2	2	fixed	same PMF error as the option; also "up to 1,000 rpm" (Explainer says rev/s; E. coli is ~300 rev/s); now "hundreds of revolutions per second"
+domains/biology/microbiology/bacterial-pili-fimbriae-types.md	how	3	0	ok
+domains/biology/microbiology/bacterial-pili-fimbriae-types.md	mis	8	0	ok	not fixed: old q:2 explanation says DNA never passes through the F pilus lumen; transfer through extended pili has been reported (Babic 2008), so it is overstated
+domains/biology/microbiology/bacterial-protein-secretion-pathways.md	how	3	0	ok
+domains/biology/microbiology/bacterial-protein-secretion-pathways.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-quorum-sensing-and-gene-regulation.md	how	3	0	ok
+domains/biology/microbiology/bacterial-quorum-sensing-and-gene-regulation.md	mis	8	0	ok
+domains/biology/microbiology/bacterial-ribosomes-and-translation-prokaryotes.md	how	3	0	ok
+domains/biology/microbiology/bacterial-ribosomes-and-translation-prokaryotes.md	mis	8	0	ok	not fixed: old text calls mitochondrial ribosomes 70S (mammalian ones are 55S); common textbook simplification
+domains/biology/microbiology/bacterial-transcription-and-operon-regulation.md	how	3	0	ok
+domains/biology/microbiology/bacterial-transcription-and-operon-regulation.md	mis	8	0	ok
+domains/biology/microbiology/bacteriophage-and-lysogenic-cycles.md	how	3	0	ok
+domains/biology/microbiology/bacteriophage-and-lysogenic-cycles.md	mis	8	0	ok
+domains/biology/microbiology/beta-lactam-inhibition-transpeptidase.md	how	3	0	ok
+domains/biology/microbiology/beta-lactam-inhibition-transpeptidase.md	mis	8	0	ok
+domains/biology/microbiology/chemotaxis-signaling-phosphorylation.md	how	3	0	ok
+domains/biology/microbiology/chemotaxis-signaling-phosphorylation.md	mis	8	0	ok
+domains/biology/microbiology/fermentation-pathways-and-end-products.md	how	4	0	ok	NADH ledger checked
+domains/biology/microbiology/fermentation-pathways-and-end-products.md	mis	8	0	ok
+domains/biology/microbiology/fermentation-pathways-and-end-products.md	old:core	1	1	fixed	Core Idea listed butyrate and methane as mixed-acid fermentation products; methane is made by methanogenic archaea, not mixed-acid fermentation. Now "acetate, formate, succinate, ethanol"
+domains/biology/microbiology/flagellar-motor-rotation.md	how	3	0	ok
+domains/biology/microbiology/flagellar-motor-rotation.md	mis	8	0	ok
+domains/biology/microbiology/flagellar-motor-rotation.md	old:core	1	1	fixed	Core Idea had rotor and stator swapped (FliG/FliM/FliN are rotor C-ring proteins); now rotor = FliG/FliM/FliN, stator = membrane MotA/MotB, matching Explainer
+domains/biology/microbiology/fluoroquinolone-topoisomerase-inhibition.md	how	3	0	ok
+domains/biology/microbiology/fluoroquinolone-topoisomerase-inhibition.md	mis	8	0	ok
+domains/biology/microbiology/fungal-cell-wall-polysaccharides.md	how	3	0	ok
+domains/biology/microbiology/fungal-cell-wall-polysaccharides.md	mis	8	0	ok
+domains/biology/microbiology/fungal-dimorphism-morphology.md	how	3	0	ok
+domains/biology/microbiology/fungal-dimorphism-morphology.md	mis	8	0	ok
+domains/biology/microbiology/fungal-nutrition-osmotrophy-degradation.md	how	3	0	ok
+domains/biology/microbiology/fungal-nutrition-osmotrophy-degradation.md	mis	8	0	ok
+domains/biology/microbiology/fungal-pathogenesis-and-mycosis.md	how	3	0	ok
+domains/biology/microbiology/fungal-pathogenesis-and-mycosis.md	mis	8	0	ok
+domains/biology/microbiology/fungal-reproduction-and-life-cycles.md	how	3	0	ok
+domains/biology/microbiology/fungal-reproduction-and-life-cycles.md	mis	8	0	ok

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 An electric dipole consists of charges +q and −q separated by distance d, with dipole moment p⃗ = qd⃗. In a uniform external field, a dipole experiences torque τ⃗ = p⃗ × E⃗ and has potential energy U = −p⃗·E⃗. Far from a dipole, the potential falls as V ∝ cos(θ)/r², defining the dipole field pattern.
 
+## How It's Best Learned
+Derive the far-field potential from the two charges: write V = kq(1/r₊ − 1/r₋) with r± ≈ r ∓ (d/2)cos θ, and keep the leading term. Then test the approximation on the axis at r = 10d. The exact sum gives about 0.01003 kq/d against 0.01 kq/d from p/r², an error near 0.25%.
+
+## Common Misconceptions
+- The dipole moment points from the positive charge to the negative one, like the field between them. (p⃗ points from −q to +q; the field between the charges points the opposite way.)
+- The dipole's field falls off as 1/r², the same as its potential. (The field is the gradient of the potential, so it falls off as 1/r³.)
+- V = kp cos θ/r² gives the dipole potential at any distance. (It is a far-field approximation valid for r much larger than d; close in, you need the exact two-charge sum.)
+
 ## Questions
 
 ```yaml

@@ -1,0 +1,58 @@
+domains/physics/electricity-and-magnetism/ac-impedance.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/ac-impedance.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/ampere-law-applications.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/ampere-law-applications.md	mis	6	1	fixed	Bullet 3 correction claimed a finite segment lacks the symmetry for constant B on a circle; its Biot-Savart field is azimuthal and constant on a coaxial circle. The real issue is that an isolated segment is not a closed steady current. Rewrote the correction.
+domains/physics/electricity-and-magnetism/ampere-law-field.md	how	4	0	ok	Note (not edited): old Question 0 uses the same 'lacks symmetry' rationale for a finite wire; physically the issue is that a segment is not a closed steady current.
+domains/physics/electricity-and-magnetism/ampere-law-field.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/biot-savart-field.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/biot-savart-field.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/biot-savart-law-applications.md	how	5	0	ok	Note (not edited): old Question 0 explanation also gives the 'finite wire breaks symmetry' rationale.
+domains/physics/electricity-and-magnetism/biot-savart-law-applications.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/boundary-conditions-em-fields.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/boundary-conditions-em-fields.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/capacitor-circuits-series-parallel.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/capacitor-geometry.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/capacitor-geometry.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/capacitor-networks.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/capacitor-networks.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/circuit-topology-and-elements.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/circuit-topology-and-elements.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/conductors-electrostatic-behavior.md	how	4	0	ok	File has no Questions section (pre-existing).
+domains/physics/electricity-and-magnetism/conductors-electrostatic-behavior.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/conservation-laws-em.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/conservation-laws-em.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/conservation-of-electric-charge.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/conservation-of-electric-charge.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/coulomb-force-superposition.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/coulomb-force-superposition.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/coulomb-law-point-interactions.md	how	3	0	fixed	Style only: 'reproduce the file's hydrogen figure' referred to the page as a file; reworded. Figures (ratio ~2e39, 8.2e-8 N) verified.
+domains/physics/electricity-and-magnetism/coulomb-law-point-interactions.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/covariant-em.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/covariant-em.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/current-and-continuity.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/current-and-continuity.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/dc-circuit-analysis.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/dc-circuit-analysis.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/dielectric-materials-polarization.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/dielectric-materials-polarization.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/dielectric-polarization.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/dielectric-polarization.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/dielectric-susceptibility-constant.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/displacement-current-and-maxwell.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/displacement-current-and-maxwell.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-current-definition.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-current-definition.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-dipole-moment.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-dipole-moment.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-field-continuous-distributions.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-field-continuous-distributions.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-field-from-distributions.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-field-from-distributions.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-field-lines.md	q:4:explanation	1	0	ok
+domains/physics/electricity-and-magnetism/electric-field-lines.md	old:q:2	1	1	fixed	Answer key said a positive charge released from rest moves along a field line (true); false for curved lines since the force sets acceleration, not velocity. Set answer to false and rewrote explanation.
+domains/physics/electricity-and-magnetism/electric-field-lines.md	old:mis	1	1	fixed	Bullet 1 correction said charges move perpendicular to field lines (false) and was not in the bullet format; rewrote the correction.
+domains/physics/electricity-and-magnetism/electric-field-point-charges.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-field-superposition-principle.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-field-superposition-principle.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-flux-and-divergence.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-flux-and-divergence.md	mis	6	0	ok

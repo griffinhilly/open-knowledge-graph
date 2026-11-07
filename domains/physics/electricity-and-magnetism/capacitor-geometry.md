@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A capacitor stores charge by maintaining a potential difference between conductors. Capacitance is C = Q/V. For a parallel-plate capacitor: C = ε₀κᵣA/d. For spherical and cylindrical geometries: C_sphere = 4πε₀κᵣab/(b−a) and C_cylinder = 2πε₀κᵣℓ/ln(b/a). Capacitance depends only on geometry and material properties, independent of Q and V.
 
+## How It's Best Learned
+Derive all three formulas with one routine: Gauss's law for E, integrate for V, divide Q by V. Then check that the curved cases reduce to the flat one. Set b = a + d with d ≪ a: the sphere gives 4πε₀a²/d and the cylinder gives 2πε₀aℓ/d, both equal to ε₀A/d for their surface areas.
+
+## Common Misconceptions
+- A charged capacitor holds a net charge Q. (One conductor holds +Q and the other −Q, so the net charge is zero; Q names the magnitude on each.)
+- Making a cylindrical capacitor's radii larger always raises its capacitance. (For a fixed length, C depends only on the ratio b/a, so scaling both radii together leaves C unchanged.)
+- A single isolated sphere cannot have a capacitance, since a capacitor needs two conductors. (Its capacitance 4πε₀a is defined relative to a second conductor taken out to infinity.)
+
 ## Questions
 
 ```yaml

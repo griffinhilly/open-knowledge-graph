@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A circuit is a closed path for current flow containing sources and elements. Series connections have identical current; parallel connections have identical voltage. Ideal elements are characterized by simple voltage-current relationships: V = IR for resistors, Q = CV for capacitors, V = L(dI/dt) for inductors.
 
+## How It's Best Learned
+Color each node on a schematic: every stretch of wire joined without passing through an element gets one color. Two elements are in parallel if they touch the same two colors. They are in series if they share a node that nothing else touches. Redraw a tangled diagram this way and compare it with the original.
+
+## Common Misconceptions
+- Elements drawn side by side on a diagram are in parallel. (What matters is which nodes they connect to, not how the drawing places them.)
+- Each resistor uses up some current, so less current flows out of it than in. (Charge is conserved, so the current leaving a resistor equals the current entering; the resistor converts energy, not charge.)
+- Every pair of elements is either in series or in parallel. (Many networks, such as a bridge circuit, contain elements that are neither, and these need Kirchhoff's laws.)
+
 ## Questions
 
 ```yaml

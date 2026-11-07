@@ -29,6 +29,11 @@ The electric field E at position r due to a point charge q is E = kq/r² r̂, wh
 ## How It's Best Learned
 Plot field lines for single charges, then for multiple charges using superposition. Use field visualization software to develop intuition before calculations.
 
+## Common Misconceptions
+- A bigger test charge measures a bigger field. (The force grows in proportion to q₀, so E = F/q₀ stays the same; the field depends only on the source charges.)
+- A negative charge placed in a field is pushed along the field direction. (The force on a negative charge is −|q|E, opposite to the field.)
+- For two charges of opposite sign, the point of zero field lies somewhere between them. (Between opposite charges both fields point the same way; for unequal magnitudes the zero lies outside the pair, beyond the smaller charge.)
+
 ## Questions
 
 ```yaml

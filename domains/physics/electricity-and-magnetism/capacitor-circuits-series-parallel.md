@@ -24,6 +24,11 @@ Capacitors in parallel have same voltage; equivalent capacitance is C_eq = ΣC_i
 ## How It's Best Learned
 Draw circuits with parallel and series configurations, identify equivalent capacitances step-by-step, then verify with limiting cases.
 
+## Common Misconceptions
+- Capacitors in series split the battery voltage equally. (They carry equal charge, so V = Q/C gives the smaller capacitor the larger share of the voltage.)
+- The charge a battery delivers to a series chain is the sum of the charges on each capacitor. (The battery moves Q once; the inner plates only separate charge by induction, so the total delivered is Q.)
+- Capacitors in parallel each hold the same charge. (They share the same voltage, so the larger capacitor holds more charge.)
+
 ## Questions
 
 ```yaml

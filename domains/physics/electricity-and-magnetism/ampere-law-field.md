@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Ampere's law states ∮ B⃗·d⃗ℓ = μ₀I_enc. For high-symmetry current distributions, choosing an Amperian loop aligned with that symmetry makes the circulation integral trivial. For a solenoid: B = μ₀nI inside, 0 outside. For a toroid: B = μ₀NI/(2πr) inside, 0 outside. Ampere's law is a direct consequence of the Biot-Savart law.
 
+## How It's Best Learned
+Link the integral and differential forms with one check. For a solid wire of radius R carrying uniform current I, Ampere's law gives B_φ = μ₀Ir/(2πR²) inside. Compute the curl in cylindrical coordinates, (1/r) d(rB_φ)/dr, and confirm it equals μ₀I/(πR²) = μ₀J. Outside, rB_φ is constant, so the curl is zero.
+
+## Common Misconceptions
+- Where the current density is zero, the magnetic field must be zero too. (Zero curl does not mean zero field; outside a wire J = 0, yet B = μ₀I/(2πr).)
+- The field inside a toroid is uniform, just like a solenoid's. (B = μ₀NI/(2πr) falls off with radius across the core.)
+- The field outside any real solenoid is exactly zero. (That holds for an ideal, infinitely long solenoid; a finite coil has a weak return field outside its windings.)
+
 ## Questions
 
 ```yaml

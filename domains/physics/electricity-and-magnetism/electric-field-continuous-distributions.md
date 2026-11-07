@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 For continuous charge distributions, divide the region into infinitesimal elements dq and integrate: E = ∫(k dq/r²) r̂. Charge density (linear λ, surface σ, or volume ρ) parameterizes the distribution.
 
+## How It's Best Learned
+Build the disk from rings. Take the on-axis ring field kqz/(z² + a²)^(3/2), set dq = σ·2πa da, and integrate a from 0 to R. You get E = 2πkσ[1 − z/√(z² + R²)]. Check both limits: R → ∞ gives the sheet value σ/(2ε₀), and z ≫ R gives kQ/z², a point charge.
+
+## Common Misconceptions
+- In k dq/r², r is the distance from the center of the object to the field point. (It runs from each element dq to the field point and changes as you integrate.)
+- The field of a uniformly charged sheet weakens with distance, like every other field. (For an infinite sheet it is uniform, σ/(2ε₀), at any distance; a finite sheet only looks this way close to its middle.)
+- The x-components from a finite rod cancel at any point beside it. (They cancel only on the rod's perpendicular bisector; at other points both components survive.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Electric flux through a surface is Φ = ∫E⋅dA. The divergence theorem relates flux through a closed surface to charge enclosed: ∮E⋅dA = Q_enclosed/ε₀, fundamental for Gauss's law.
 
+## How It's Best Learned
+Find flux by symmetry without integrating. A charge at a cube's center sends q/(6ε₀) through each face. Moved to a corner, it sends q/(8ε₀) into the cube; the three faces touching it get none, so each far face gets q/(24ε₀). Then verify the divergence theorem for E = c·r on a sphere: both sides give 4πcR³.
+
+## Common Misconceptions
+- Zero net flux through a closed surface means the field is zero on that surface. (Field can enter through one part and leave through another, as for a closed surface beside a charge.)
+- The flux through any surface depends only on the charge it encloses. (That holds for closed surfaces; flux through an open surface depends on its shape, size and orientation.)
+- Charges outside a closed surface have no effect on the field at the surface. (They change E at every point of the surface; only their net flux through it is zero.)
+
 ## Questions
 
 ```yaml

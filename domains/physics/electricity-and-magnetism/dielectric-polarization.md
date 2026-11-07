@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Dielectric materials contain bound charges that polarize in response to applied electric fields. The polarization P⃗ (dipole moment per unit volume) reduces the net field inside. The relative permittivity κᵣ (dielectric constant) relates the field inside the dielectric to the applied field: E_inside = E_free/κᵣ. The macroscopic field satisfies ∇·(ε₀κᵣE⃗) = ρ_free.
 
+## How It's Best Learned
+Compare a gap fully filled with a κᵣ = 4 slab to one only half filled. With the plate charge fixed, the field is σ/ε₀ in the air and σ/(4ε₀) in the slab. Add the two voltage drops to get C = 1.6C₀ for the half-filled gap, then confirm it by treating the two layers as capacitors in series.
+
+## Common Misconceptions
+- The field inside any piece of dielectric is the applied field divided by κᵣ. (That holds for a slab whose faces are perpendicular to the field; a dielectric sphere in a uniform field has an inside field of 3E₀/(κᵣ + 2).)
+- Bound charge only ever appears on a dielectric's surfaces. (Where polarization is nonuniform, a bound volume charge ρ_b = −∇·P also appears.)
+- Every insulator can be described by a single dielectric constant. (The equation with κᵣ assumes linear response; nonlinear materials such as ferroelectrics have no single κᵣ.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Coulomb's law states that the electrostatic force between two point charges q₁ and q₂ separated by distance r is F = k|q₁q₂|/r², where k ≈ 8.99×10⁹ N⋅m²/C². The force is attractive if charges have opposite signs, repulsive if same sign, and acts along the line joining them.
 
+## How It's Best Learned
+Set Coulomb's law beside Newton's gravitation and compare a proton and electron directly. Both forces scale as 1/r², so their ratio ke²/(Gm_p m_e) does not depend on distance; it comes out near 2 × 10³⁹. Then compute the hydrogen-atom force at 0.053 nm and check that it comes to about 8.2 × 10⁻⁸ N.
+
+## Common Misconceptions
+- A coulomb is an everyday amount of charge. (Two 1 C charges 1 m apart would push with about 9 × 10⁹ N; typical static charges are many orders of magnitude smaller.)
+- Since the electric force is so much stronger than gravity, it should dominate at every scale. (Large objects are nearly neutral, so their electric forces mostly cancel, while gravity has no opposite sign to cancel it.)
+- An inverse-square force reaches out to some distance and then stops. (It weakens steadily with distance but never drops to exactly zero at any finite separation.)
+
 ## Questions
 
 ```yaml

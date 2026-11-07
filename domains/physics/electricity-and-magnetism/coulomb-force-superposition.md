@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Coulomb's law describes the electrostatic force between two point charges as F = kq₁q₂/r², directed along the line connecting them. For multiple charges, the net force is the vector sum of pairwise forces—the superposition principle. This linear property of Coulomb's law is fundamental to all electromagnetic phenomena.
 
+## How It's Best Learned
+Work the equilateral-triangle case with numbers in mind: three equal positive charges q on a triangle of side a. Draw the two forces on one charge, each kq²/a², with 60° between them. Add components to get √3·kq²/a², pointing straight away from the opposite side. Then flip one charge's sign and redo it.
+
+## Common Misconceptions
+- The larger charge pushes harder on the smaller one than the smaller one pushes back. (The two forces are equal in magnitude and opposite in direction, as Newton's third law requires.)
+- The sign of kq₁q₂/r² gives the force's direction along the x-axis. (The sign only says attraction or repulsion; the direction comes from the line joining the two charges.)
+- Coulomb's law gives the force between any two charged objects using their center-to-center distance. (It holds for point charges and spherically symmetric distributions; for nearby extended objects, especially conductors, the charge redistributes and the simple formula fails.)
+
 ## Questions
 
 ```yaml

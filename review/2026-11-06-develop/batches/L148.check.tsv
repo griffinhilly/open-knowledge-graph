@@ -1,0 +1,31 @@
+domains/computer-science/artificial-intelligence/shap-lime.md	how	4	0	ok	Verified Shapley arithmetic: x1=3.5, x2=1.5, sum 5.
+domains/computer-science/artificial-intelligence/shap-lime.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/shap-lime.md	old:q:0:explanation	1	1	fixed	Said SHAP is deterministic across runs; true only for exact methods like TreeSHAP, not KernelSHAP. Contradicted the new misconception bullet. Old Explainer also uses "crucial" and "essential" (left).
+domains/computer-science/artificial-intelligence/stochastic-gradient-descent.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/stochastic-gradient-descent.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/supervised-learning-intro.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/supervised-learning-intro.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/support-vector-machines.md	how	4	0	ok	Verified XOR with x1*x2 feature.
+domains/computer-science/artificial-intelligence/support-vector-machines.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/support-vector-regression.md	how	4	0	ok	Verified epsilon-insensitive and squared losses.
+domains/computer-science/artificial-intelligence/support-vector-regression.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/temporal-difference-learning.md	mis	8	0	ok	Note (old Explainer, not fixed): eligibility traces decay by gamma*lambda per step, not lambda alone.
+domains/computer-science/artificial-intelligence/text-classification.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/text-classification.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/time-series-forecasting.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/time-series-forecasting.md	mis	8	1	fixed	Bullet 4 "seasonality and trend are the same thing" was a strawman; replaced with the real confusion of seasonal vs. irregular cycles.
+domains/computer-science/artificial-intelligence/topic-modeling.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/topic-modeling.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/transfer-learning-neural.md	mis	8	0	ok	Note (old Explainer, not fixed): calls medical images "natural images" and claims 500 fine-tuned examples "routinely" beat 5,000 from scratch; both overstated.
+domains/computer-science/artificial-intelligence/transformer-architecture.md	how	4	0	ok	Verified scores 0.71/0/0.71 and softmax 0.40/0.20/0.40.
+domains/computer-science/artificial-intelligence/transformer-architecture.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/vanishing-gradient-problem.md	mis	8	0	ok	Note (old q:4 answer, not fixed): "each layer shrinks the gradient by at least 75%" ignores the weight factors.
+domains/computer-science/artificial-intelligence/variational-autoencoders.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/viterbi-algorithm.md	how	4	0	ok	Verified trellis: best path S,R,R with probability 0.01344.
+domains/computer-science/artificial-intelligence/viterbi-algorithm.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/word-embeddings.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/word-embeddings.md	mis	8	0	ok	Note (old q:4 explanation, not fixed): calls Skip-gram "next-word prediction"; it predicts context words.
+domains/computer-science/artificial-intelligence/zero-shot-learning.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/zero-shot-learning.md	mis	8	1	fixed	Bullet 2 said similar classes "will be confused"; softened to "are likely to be".
+domains/computer-science/artificial-intelligence/zero-shot-learning.md	old:q:2:question	1	1	fixed	Typo "without any training at most" -> "at all".
+domains/computer-science/artificial-intelligence/zero-shot-learning.md	old:q:3:question	1	1	fixed	Claimed a model that always predicts seen classes would outperform; it scores zero on unseen classes. Restated as the seen-class bias the explanation describes; answer true unchanged.

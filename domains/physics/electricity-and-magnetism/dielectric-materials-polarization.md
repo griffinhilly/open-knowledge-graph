@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Dielectrics are insulators; applied fields polarize atoms/molecules, creating induced dipoles aligned with the field. Polarization creates an induced electric field that opposes the external field, reducing the total field inside the material.
 
+## How It's Best Learned
+Draw a filled parallel-plate capacitor as four charge layers: free charge ±σ on the plates and bound charge on each face of a κ = 4 slab. The field drops from σ/ε₀ to σ/(4ε₀), so the bound layers must carry ∓3σ/4. Check this against σ_b = P = ε₀(κ − 1)E. Then explain why a conductor in the gap would cancel the field entirely.
+
+## Common Misconceptions
+- A dielectric cancels the field inside it, as a conductor does. (It only reduces the field by the factor κ; its bound charge is smaller than the free charge on the plates.)
+- Bound surface charge can be drained off a dielectric like ordinary charge. (Bound charges stay attached to their molecules; they shift slightly but cannot be conducted away.)
+- Only materials with polar molecules can be polarized. (Non-polar atoms and molecules also polarize, because the field distorts their electron clouds into induced dipoles.)
+
 ## Questions
 
 ```yaml

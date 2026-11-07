@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The Biot-Savart law gives magnetic field from a current element: dB⃗ = (μ₀/4π) I (d⃗ℓ × r̂) / r². Total field: B⃗ = (μ₀/4π) I ∫ (d⃗ℓ × r̂) / r². For an infinite straight wire: B = μ₀I/(2πr). For a circular loop on axis: B = μ₀IR²/[2(R² + z²)^(3/2)]. This fundamental law applies to all current distributions.
 
+## How It's Best Learned
+Start with the center of a circular loop, where every dℓ is perpendicular to r̂ and r = R, so B = μ₀I/(2R) with no real integral. Check it against the on-axis formula at z = 0. Then do a finite straight segment, drawing dℓ, r⃗ and their cross product before integrating, and let the segment grow to recover μ₀I/(2πr).
+
+## Common Misconceptions
+- Every current element contributes some field at every point. (An element whose dℓ is parallel to r̂ contributes nothing, so a point on the straight-line extension of a wire gets no field from it.)
+- The r in Biot-Savart is a fixed distance, such as from the wire to the field point. (It is the separation from each source element to the field point and changes as you integrate along the wire.)
+- B = μ₀I/(2πr) gives the field near any straight wire. (It holds for an infinitely long wire; a finite segment produces a weaker field that depends on the angles its ends subtend.)
+
 ## Questions
 
 ```yaml

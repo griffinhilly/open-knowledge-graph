@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The continuity equation ∂ρ/∂t + ∇·J = 0 expresses charge conservation. Energy conservation emerges from the Poynting theorem. Momentum conservation relates to the Maxwell stress tensor. These conservation laws are implicit in Maxwell's equations and reflect fundamental symmetries.
 
+## How It's Best Learned
+Derive the continuity equation once by hand, then test the Poynting theorem on a resistive wire of radius a and length L carrying current I. At the surface, E = V/L along the wire and B = μ₀I/(2πa) around it, so S points radially inward. Multiplying |S| by the area 2πaL gives VI, the Joule heating.
+
+## Common Misconceptions
+- The energy that heats a resistor travels inside the wire along with the current. (The Poynting analysis shows it flows in through the wire's surface from the surrounding fields.)
+- The continuity equation means charge density cannot change at a point. (It can change whenever current flows in or out; the equation forbids local creation or destruction of charge.)
+- A nonzero Poynting vector means some region is gaining or losing energy. (A charge at rest beside a bar magnet has nonzero S, but ∇·S = 0 there, so no region's energy changes.)
+
 ## Questions
 
 ```yaml

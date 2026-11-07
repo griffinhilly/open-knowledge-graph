@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Kirchhoff's current law (KCL): sum of currents at a node is zero, ∑ I_in = ∑ I_out. Kirchhoff's voltage law (KVL): sum of voltages around a closed loop is zero, ∮ V = 0. These laws follow from charge conservation and the conservative nature of the electrostatic field. Combined with Ohm's law, they enable systematic analysis of complex circuits through node voltage or mesh current methods.
 
+## How It's Best Learned
+Solve one two-source circuit both ways. Three branches join node A to ground: 12 V behind 2 Ω, a plain 4 Ω, and 6 V behind 2 Ω. KCL gives (V − 12)/2 + V/4 + (V − 6)/2 = 0, so V = 7.2 V. Then 2.4 A enters from the 12 V branch, splitting into 1.8 A and 0.6 A. Repeat with mesh currents and match the results.
+
+## Common Misconceptions
+- If you guess a current's direction wrong, the analysis fails. (Keep the guess; a negative answer just means the current flows the other way.)
+- Current always flows out of a battery's positive terminal. (In a circuit with several sources, a battery can be driven backward and charged, as the 6 V source is in the example above.)
+- Writing KVL for every loop you can find gives more information. (Only independent loops add equations; for a planar circuit the meshes are enough, and extra loops are redundant.)
+
 ## Questions
 
 ```yaml

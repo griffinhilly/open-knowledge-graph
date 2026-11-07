@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Boundary conditions encode field behavior at interfaces. At perfect conductors: normal E is discontinuous (= σ/ε₀), tangential E = 0; normal B continuous, tangential B discontinuous (= μ₀K). At dielectric interfaces: normal D continuous, tangential E continuous. Essential for solving realistic problems with boundaries.
 
+## How It's Best Learned
+Derive each condition from its own sketch: a pillbox for the normal parts, a thin loop for the tangential parts. Then apply them to a flat vacuum-dielectric interface with κ = 4 and a vacuum field at 45° to the normal. Tangential E carries over, normal E drops by a factor of 4, so tan θ = 4 and the field sits about 76° from the normal inside.
+
+## Common Misconceptions
+- Normal E can only jump at a boundary that carries free charge. (Bound polarization charge at a dielectric interface also makes normal E jump; normal D is what stays continuous when no free charge is present.)
+- Field lines bend toward the normal on entering a higher-permittivity material, the way light bends entering glass. (Since tan θ₂/tan θ₁ = ε₂/ε₁, the lines bend away from the normal in the higher-ε region.)
+- The thin-loop argument for tangential E only works for static fields. (As the loop's height shrinks, the flux it encloses goes to zero for any finite ∂B/∂t, so tangential E stays continuous for time-varying fields too.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Maxwell added the displacement current term ε₀∂E/∂t to Ampère's law, creating beautiful symmetry where changing E produces B just as changing B produces E. This correction was essential for predicting electromagnetic waves and ensuring current continuity.
 
+## How It's Best Learned
+Compute B between the circular plates (radius R) of a capacitor charging with current I. The field is E = Q/(ε₀πR²), so the displacement current through a disk of radius r < R is Ir²/R². That gives B = μ₀Ir/(2πR²), the same form as inside a solid wire. Then check that a loop outside the plates gives μ₀I/(2πr) for either surface.
+
+## Common Misconceptions
+- Displacement current exists only between capacitor plates. (Any changing electric field contributes, including the fields of a light wave in empty space.)
+- Without Maxwell's term, Ampère's law gives wrong answers even for steady currents. (For steady currents ∂E/∂t = 0 and the original law is correct; the correction matters when fields change.)
+- The displacement term is too small to matter outside special cases. (In ordinary circuits it is often tiny, but it is the term that lets electromagnetic waves propagate through vacuum.)
+
 ## Questions
 
 ```yaml

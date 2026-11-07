@@ -1,0 +1,56 @@
+domains/physics/electricity-and-magnetism/maxwells-equations-differential-form.md	how	3	0	ok	verified div(kr r-hat)=3k, rho=3k eps0
+domains/physics/electricity-and-magnetism/maxwells-equations-differential-form.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/maxwells-equations-integral-form.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/maxwells-equations-integral-form.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/motional-emf.md	how	5	0	ok	verified 0.4 V, 0.2 A, 0.02 N, 0.08 W both ways
+domains/physics/electricity-and-magnetism/motional-emf.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/motional-emf.md	old:ex	1	1	fixed	v right x B out of page gives force on + carrier DOWN the rod (x cross z = -y); text said upward with + at top; swapped
+domains/physics/electricity-and-magnetism/motional-emf.md	old:ex+q:3:explanation	1	1	fixed	"every power plant on Earth" uses motional EMF / produces AC is false (solar PV, fuel cells); softened to most power plants / rotating generators
+domains/physics/electricity-and-magnetism/mutual-inductance-coupled-coils.md	how	4	0	ok	verified M=mu0 n1 N2 A ~ 63 uH, 6.3 mV
+domains/physics/electricity-and-magnetism/mutual-inductance-coupled-coils.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/network-circuit-analysis-methods.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/ohms-law-circuits.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/ohms-law-circuits.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/ohms-law-microscopic.md	how	4	0	ok	verified tau ~2.5e-14 s, drift ~0.074 mm/s
+domains/physics/electricity-and-magnetism/ohms-law-microscopic.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/ohms-law-microscopic.md	old:q:4:answer	1	1	fixed	said metals' conduction band is full (a full band would not conduct); replaced with "high, fixed density of free electrons"
+domains/physics/electricity-and-magnetism/parallel-circuits-conductance-current.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/parallel-circuits-conductance-current.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/parallel-plate-capacitor-formula.md	how	5	0	ok	verified 88.5 pF, 8.85 nC, 1e5 V/m
+domains/physics/electricity-and-magnetism/parallel-plate-capacitor-formula.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/parallel-plate-capacitor.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/parallel-plate-capacitor.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/potential-energy-systems.md	how	4	0	ok	verified triangle q,q,-q gives -kq^2/a both ways
+domains/physics/electricity-and-magnetism/potential-energy-systems.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/potential-energy-systems.md	old:q:4:answer	1	1	fixed	index error: pair i-j appears in qiVi and qjVj, text said qiVj and qjVi
+domains/physics/electricity-and-magnetism/rc-transient-response.md	how	4	0	ok	verified table 5.69/7.78/8.55 V and 0.90/0.33/0.12/0.045 mA
+domains/physics/electricity-and-magnetism/rc-transient-response.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/relationship-e-field-potential.md	how	4	0	ok	verified E=(-6x,2)
+domains/physics/electricity-and-magnetism/relationship-e-field-potential.md	mis	6	0	ok	verified V=4kq/d at midpoint
+domains/physics/electricity-and-magnetism/resistance-resistivity-temperature.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/resistance-resistivity-temperature.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/resistivity-and-conductivity.md	how	4	0	ok	verified L ~588 m, sigma ~5.9e7 S/m
+domains/physics/electricity-and-magnetism/resistivity-and-conductivity.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/resistivity-and-conductivity.md	old:q:0:explanation+q:2	1	1	fixed	copper vs silicon (640 ohm m) resistivity ratio is ~4e10, not ~1e20 (1e20 is copper vs glass); changed 10^20 to 10^10 in q0 explanation, q2 question and q2 explanation
+domains/physics/electricity-and-magnetism/resistor-combinations.md	how	5	0	ok	verified 9 ohm, 2 A, 24+6+2+4=36 W
+domains/physics/electricity-and-magnetism/resistor-combinations.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/rl-transient-response.md	how	5	0	ok	verified 1.90 A, 7.59 V, 4.41 V
+domains/physics/electricity-and-magnetism/rl-transient-response.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/rlc-resonance.md	how	5	0	ok	verified w0=1e4, Q=10, 6.65 mA at 2e4 rad/s, 10 V on L and C
+domains/physics/electricity-and-magnetism/rlc-resonance.md	mis	8	0	ok	note (not fixed): old q:4 answer and Explainer define Q as stored/dissipated per cycle, missing the 2 pi factor
+domains/physics/electricity-and-magnetism/self-inductance.md	how	5	0	ok	verified L=1.26 mH, 2.5 mJ, B=5.0 mT, u~10 J/m3
+domains/physics/electricity-and-magnetism/self-inductance.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/series-circuits-resistance-voltage.md	how	5	0	ok	verified loaded divider 4.5 V
+domains/physics/electricity-and-magnetism/series-circuits-resistance-voltage.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/solenoid-magnetic-field-properties.md	how	4	0	ok	verified 5.0 mT
+domains/physics/electricity-and-magnetism/solenoid-magnetic-field-properties.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/solenoid-magnetic-field-properties.md	old:q:1:explanation	1	1	fixed	same nI from "few dense turns ... many loose turns" was backwards; now few loosely spaced turns at high current or many densely packed turns at low current
+domains/physics/electricity-and-magnetism/superposition-principle-electrostatics.md	how	4	0	ok	verified 2kqy/(a^2+y^2)^(3/2) and dipole case
+domains/physics/electricity-and-magnetism/superposition-principle-electrostatics.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/superposition-principle-electrostatics.md	old:q:2:explanation	1	1	fixed	ring: components perpendicular to the axis cancel, text said components along the axis cancel (self-contradictory)
+domains/physics/electricity-and-magnetism/toroid-magnetic-field-calculation.md	how	4	0	ok	verified 0.80 mT and 0.57 mT
+domains/physics/electricity-and-magnetism/toroid-magnetic-field-calculation.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/toroid-magnetic-field-calculation.md	old:q:3:question	1	1	fixed	true-false "field outside a toroid is exactly zero" contradicts new real-toroid bullet; added "ideal"
+domains/physics/electricity-and-magnetism/transient-response-rc-circuits-electricity-and-magnetism.md	how	4	0	ok	verified separation of variables
+domains/physics/electricity-and-magnetism/transient-response-rc-circuits-electricity-and-magnetism.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/transient-response-rc-circuits-electricity-and-magnetism.md	old:q:2:question	1	1	fixed	true-false item was phrased as an open question ("what percentage remains?"); restated as "half of the initial charge remains" so answer false and explanation fit. Note (not fixed): old q:1 explanation is muddled (admits both halves of the statement are true)

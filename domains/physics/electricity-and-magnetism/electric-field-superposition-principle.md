@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The total electric field or force from multiple charges is the vector sum of fields or forces from each charge individually. This linearity allows solving complex configurations by breaking them into simple pieces and combining results.
 
+## How It's Best Learned
+Use superposition to add and subtract. Put +q on three corners of a square of side a and find the field at the center. Four equal charges would give zero there, so the missing charge acts like adding −q at the empty corner. The answer is 2kq/a² pointing toward that corner. Confirm it by adding the three fields directly.
+
+## Common Misconceptions
+- Superposition applies to forces and fields, so potentials from several charges need a different method. (Potentials add too, as signed scalars, which is often the easier sum.)
+- Since fields add, the energy stored in two overlapping fields is the sum of their separate energies. (Field energy depends on E², so the combined energy includes a cross term from the two fields.)
+- Bringing a charge near a metal object just adds that charge's own field to the scene. (The charge induces charge on the metal, and the field of that induced charge must be added as well.)
+
 ## Questions
 
 ```yaml

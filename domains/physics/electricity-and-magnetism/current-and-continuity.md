@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Electric current I = dQ/dt is charge flow rate. Current density is J⃗ = nqv⃗_d where n is carrier density and v⃗_d is drift velocity. The continuity equation, ∂ρ/∂t + ∇·J⃗ = 0, expresses charge conservation: charge density decreases at points where current diverges. In steady state, ∇·J⃗ = 0, so current is conserved at circuit junctions (Kirchhoff's current law).
 
+## How It's Best Learned
+Compute a drift velocity from J = nqv_d. For 1 A in a copper wire of 1 mm² cross-section, with n ≈ 8.5 × 10²⁸ m⁻³, v_d comes out near 7 × 10⁻⁵ m/s. Then ask why a lamp lights at once when the switch closes. Finally, apply ∇·J = 0 to a box around a junction to recover Kirchhoff's current law.
+
+## Common Misconceptions
+- Electrons race through a wire at high speed, which is why a switch acts instantly. (Drift speeds are typically fractions of a millimeter per second; the signal is fast because the field is set up quickly along the whole circuit.)
+- Current and current density are two names for the same thing. (J is a local vector field; I is its flux through a surface, I = ∫J·dA.)
+- Kirchhoff's current law applies to a single capacitor plate while it charges. (Charge piles up on the plate, so ∂ρ/∂t ≠ 0 there and the current into it is not matched by conduction current out.)
+
 ## Questions
 
 ```yaml

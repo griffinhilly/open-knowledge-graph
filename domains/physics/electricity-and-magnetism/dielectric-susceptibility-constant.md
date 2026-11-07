@@ -24,6 +24,11 @@ Polarization is P = ε₀χₑE, where χₑ is electric susceptibility. The rel
 ## How It's Best Learned
 Compare capacitance with and without dielectric. Measure field reduction and relate to susceptibility values in reference tables.
 
+## Common Misconceptions
+- A material with εᵣ = 2 polarizes twice as strongly as vacuum. (Vacuum does not polarize at all; the response is χₑ = εᵣ − 1, so εᵣ = 2 means χₑ = 1.)
+- A material's dielectric constant is one fixed number. (χₑ depends on temperature and on the field's frequency; water's large value comes from slow dipole reorientation, and at visible-light frequencies its εᵣ is only about 1.8.)
+- Inserting a higher-εᵣ dielectric always increases a capacitor's stored energy. (At fixed voltage the energy ½CV² rises by εᵣ, but at fixed charge the energy Q²/2C falls by εᵣ.)
+
 ## Questions
 
 ```yaml

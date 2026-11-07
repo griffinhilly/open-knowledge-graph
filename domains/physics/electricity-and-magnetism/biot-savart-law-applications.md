@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Biot-Savart law gives magnetic field from current elements: dB = (μ₀/4π) I(dL × r̂)/r². Integrating over a current distribution yields total field. For complex geometries, this approach is systematic but often computationally intensive.
 
+## How It's Best Learned
+Derive the on-axis loop field step by step. Each element sits at distance √(R² + z²); pair it with the element opposite so the sideways parts cancel. Keep only the axial fraction R/√(R² + z²), then integrate dL around 2πR. Finally, stack loops with n per unit length and confirm the field deep inside a long solenoid approaches μ₀nI.
+
+## Common Misconceptions
+- You can add up the magnitudes |dB| from each element to get the total field. (Each dB points a different way, so integrate components; symmetry often cancels some of them.)
+- The on-axis loop formula gives the field at any point the same distance from the loop. (It holds only on the axis; off the axis the integral has no elementary closed form.)
+- The unit vector r̂ points from the field point back to the current element. (It points from the source element to the field point; reversing it flips the sign of B.)
+
 ## Questions
 
 ```yaml

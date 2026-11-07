@@ -30,7 +30,7 @@ Electric field lines are curves whose tangent at any point is parallel to the el
 Sketch field line patterns for simple distributions (point charge, dipole, parallel plates) and verify tangents match expected field direction. Use computational tools to visualize patterns for complex distributions.
 
 ## Common Misconceptions
-- Field lines represent paths charges travel (charges move perpendicular to field lines).
+- Field lines represent paths charges travel. (A field line gives the direction of the force, and so of the acceleration; a charge's inertia can carry it off a curved line.)
 - Field lines are physical objects that can be 'cut' (they are mathematical constructs).
 - The drawn number of field lines corresponds to actual field magnitude (number drawn is arbitrary; density matters).
 
@@ -59,8 +59,8 @@ Sketch field line patterns for simple distributions (point charge, dipole, paral
 
 - question: "A positive charge released from rest in a static electric field will move along an electric field line."
   type: true-false
-  answer: true
-  explanation: "If a positive charge starts from rest, the only force on it is F = qE, which is directed along the local electric field — that is, tangent to the field line. As the charge accelerates, the force at each subsequent point is again tangent to the local field line passing through that point. This means the trajectory of a charge starting from rest exactly traces a field line. (A charge with an initial velocity that is not along the field will follow a curved path that is NOT a field line, since its velocity carries it off the line.)"
+  answer: false
+  explanation: "At the first instant the force F = qE is tangent to the field line, so the charge starts off along it. Once it moves, the force sets its acceleration, not its velocity. Where the line curves, the charge's momentum carries it outside the curve, so its path leaves the line. The charge traces a field line exactly only where the line is straight, as in a uniform field or on a radial line from a lone point charge."
 
 - question: "In electrostatics, electric field lines can form closed loops under certain charge distributions."
   type: true-false
@@ -70,6 +70,7 @@ Sketch field line patterns for simple distributions (point charge, dipole, paral
 - question: "State the three strict rules governing valid electric field-line diagrams and identify the physical principle that underlies each rule."
   type: short-answer
   answer: "(1) Field lines never cross — if they did, the electric field would have two directions at a single point, contradicting the fact that the field is a single-valued vector. (2) Field lines never form closed loops in electrostatics — a closed-loop field would allow net work to be extracted by moving a charge around the loop, violating energy conservation; the electrostatic field is conservative (zero curl). (3) The number of lines originating on or terminating at a charge is proportional to the charge's magnitude — this encodes Gauss's law: the total electric flux through any closed surface is proportional to the enclosed charge, and the count of field lines crossing the surface represents that flux."
+  explanation: "Each rule is a picture of one property of the electrostatic field. Because E has a single value at each point, lines cannot cross. Because the electrostatic field has zero curl, so that ∮E·dl = 0 around any loop, lines cannot close on themselves. Because Gauss's law ties flux to enclosed charge, the number of lines starting or ending on a charge must scale with its magnitude. A diagram that breaks any rule shows a field that cannot exist in electrostatics."
 ```
 
 ## Explainer

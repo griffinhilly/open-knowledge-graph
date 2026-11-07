@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 For extended charge distributions with linear, surface, or volume charge densities (λ, σ, ρ), the electric field is found by integrating Coulomb contributions: E⃗(r⃗) = (1/4πε₀) ∫ (ρ(r⃗′)/|r⃗−r⃗′|²) r̂ dV′. Symmetric configurations (spheres, cylinders, planes) yield closed-form results or simplify via Gauss's law.
 
+## How It's Best Learned
+Slice a uniformly charged spherical shell into rings and add their on-axis fields. Changing variables to the distance s from each ring to the field point makes the integral elementary. It gives kQ/z² outside the shell and zero inside. Then repeat for a solid sphere by stacking shells, and compare the work with the Gauss's-law route you will meet next.
+
+## Common Misconceptions
+- The field inside any charged sphere is zero. (That holds for a thin shell or a conductor; inside a uniformly charged solid sphere the field grows linearly, E = kQr/R³.)
+- At a point inside a volume of charge, the field must be infinite because some dq sits at r = 0. (For a volume density the integral stays finite, since the volume element grows as r² dr and cancels the 1/r².)
+- Every volume distribution calls for a full vector triple integral. (Symmetry often reduces it to one variable, and computing the scalar potential first, then E = −∇V, is often easier.)
+
 ## Questions
 
 ```yaml
