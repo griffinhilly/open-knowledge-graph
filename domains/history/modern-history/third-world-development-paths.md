@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 During the Cold War, 'Third World' nations pursued diverse development strategies: some followed Soviet-style central planning, others embraced market capitalism with state guidance, and still others attempted mixed economies. Modernization theorists assumed poor nations could replicate Western industrial development through capital investment and technology transfer. However, global inequality, unequal trade terms, foreign debt, and internal corruption often hindered development. The debate over development paths revealed fundamental disagreements about capitalism, socialism, imperialism, and the possibility of catching up to wealthy nations—conflicts that continue shaping global politics.
 
+## How It's Best Learned
+Build a table with five rows: India, Egypt, South Korea, Tanzania and Cuba. Use columns for development strategy, main foreign patron, role of the state, and results by about 1990. Then test the two theories against the table. Mark which rows modernization theory explains well, which ones dependency theory explains, and which ones neither handles.
+
+## Common Misconceptions
+- "Third World" was only ever a label for poor countries. (Alfred Sauvy, who coined it in 1952, also set it in Cold War terms: the nations outside the Western and Soviet blocs, compared to France's Third Estate.)
+- South Korea and Taiwan succeeded through free markets with little government role. (Both states directed credit, protected industries and set export targets alongside market competition.)
+- Developing economies stagnated throughout the 1950s to 1970s. (Many grew quickly in these decades, including Brazil and Mexico under import substitution. Severe crises came later, with the debt problems of the 1980s.)
+
 ## Questions
 
 ```yaml

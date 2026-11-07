@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The shift from craft production to machine-based factory manufacturing fundamentally reorganized labor, production speed, and skill requirements. Factories centralized workers, capital, and mechanized processes in ways that maximized output but eliminated artisanal autonomy. This system required new forms of discipline, time-consciousness, and capital investment that reshaped both economic structures and human experience.
 
+## How It's Best Learned
+Build a two-column comparison of one weaver's working day under the putting-out system and in a mill. Rows: who owns the loom, who supplies the yarn, who sets the hours, how pace is set, and how mistakes are punished. Then read a set of factory rules with fines and ask what problem each rule was meant to solve.
+
+## Common Misconceptions
+- Factories won because the machines made better goods. (Many artisans judged machine goods inferior. The factory's advantages were speed, scale, lower cost and control over labor.)
+- The factory was a building that housed new machines. (It was also a new way of organizing work, with central supervision, fixed hours and workers who owned no tools or product.)
+- Workers adapted to clock time on their own once they saw it was efficient. (Punctuality and steady pace were enforced through fines, bells and overseers, and workers resisted them.)
+
 ## Questions
 
 ```yaml

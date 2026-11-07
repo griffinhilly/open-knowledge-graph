@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 German, Italian, and Japanese fascist regimes pursued territorial expansion in the 1930s, testing the limits of the League of Nations and the resolve of democratic powers. Hitler's remilitarization, conquest of Austria and Czechoslovakia, and invasion of Poland triggered World War II. Axis aggression was enabled by economic recovery, nationalist fervor, ideological commitment to expansion, and the failure of the post-1919 international order to constrain dictators.
 
+## How It's Best Learned
+Draw a timeline from 1931 to 1939 with separate lanes for Japan, Italy and Germany, plus a lane for the response of the League and the democracies. Place Manchuria (1931), Ethiopia (1935), the Rhineland (1936), the Anschluss and Munich (1938), Prague and Poland (1939). At each event, ask what response came and what the aggressor learned from it.
+
+## Common Misconceptions
+- World War II began everywhere in September 1939. (The European war began with the invasion of Poland, but Japan had been fighting a full-scale war in China since 1937.)
+- Italy and Japan only followed Hitler's lead. (Japan seized Manchuria in 1931 and Italy invaded Ethiopia in 1935, before Germany's major moves. Each pursued its own imperial aims.)
+- Appeasement was a fringe policy that the public opposed. (The Munich Agreement was widely welcomed in Britain and France at first, by people who remembered the losses of World War I and hoped to avoid another war.)
+- The Axis was a tightly coordinated military alliance. (The pacts linking Germany, Italy and Japan were loose. Each power fought its own war in its own theater, sometimes at cross-purposes.)
+
 ## Questions
 
 ```yaml

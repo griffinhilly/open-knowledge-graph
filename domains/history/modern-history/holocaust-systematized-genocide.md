@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The Holocaust was the Nazi state's systematic genocide of six million Jews and millions of others (Roma, disabled persons, political prisoners, LGBTQ individuals) deemed racially or socially 'unfit.' Using industrial methods—concentration camps, gas chambers, and meticulous bureaucratic organization—the Nazis industrialized mass murder on unprecedented scale. The Holocaust represented the ultimate extreme of totalitarian ideology merged with modern technology and state power. It profoundly shaped postwar human rights law, international justice, and collective memory of atrocity.
 
+## How It's Best Learned
+Follow one Jewish community through the stages of escalation on a two-track timeline: laws and orders on one track, what happened to people on the other. Then read the minutes of the Wannsee Conference and list every ministry and agency named in them. Counting the offices involved shows how genocide drew on an ordinary state bureaucracy, which is the point Arendt's phrase tries to capture.
+
+## Common Misconceptions
+- The death camps were in Germany. (The extermination camps were built in occupied Poland. Camps inside Germany, such as Dachau, were concentration camps, where many prisoners also died.)
+- Concentration camps and extermination camps were the same thing. (Concentration camps held prisoners for forced labor and abuse, and many died there. Extermination camps such as Treblinka existed mainly to kill people on arrival. Auschwitz combined both functions.)
+- Nearly all victims died in gas chambers. (Huge numbers of Jews were shot near their homes in eastern Europe or died of starvation and disease in ghettos and camps.)
+- Jews went to their deaths without resisting. (Jews resisted in many ways, including the Warsaw Ghetto uprising and the revolts at Treblinka and Sobibór in 1943, partisan fighting, hiding, and smuggling food and people.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ The Holocaust was the Nazi state's systematic genocide of six million Jews and m
     - "A response to international pressure to concentrate rather than disperse Jewish populations"
     - "The beginning of Nazi racial ideology, which had not previously been implemented as policy"
   answer: 1
-  explanation: "By January 1942, the mobile killing units (Einsatzgruppen) had already murdered over 1.5 million Jews following the invasion of the Soviet Union. The Wannsee Conference was not the decision to kill, but the decision about how to scale and systematize what was already happening. The participants — senior bureaucrats and SS officials — were solving a logistics and efficiency problem: mobile shootings were psychologically costly to perpetrators and geographically limited. Extermination camps using gas chambers could kill thousands per day with greater 'efficiency' and less direct contact. This framing as a managerial problem is central to understanding how ordinary bureaucrats could implement genocide through institutional compliance."
+  explanation: "By January 1942, the mobile killing units (Einsatzgruppen) had already murdered hundreds of thousands of Jews following the invasion of the Soviet Union. The Wannsee Conference was not the decision to kill, but the decision about how to scale and systematize what was already happening. The participants — senior bureaucrats and SS officials — were solving a logistics and efficiency problem: mobile shootings were psychologically costly to perpetrators and geographically limited. Extermination camps using gas chambers could kill thousands per day with greater 'efficiency' and less direct contact. This framing as a managerial problem is central to understanding how ordinary bureaucrats could implement genocide through institutional compliance."
 
 - question: "Hannah Arendt's concept of the 'banality of evil,' developed from observing Nazi war crimes trials, refers to:"
   type: multiple-choice

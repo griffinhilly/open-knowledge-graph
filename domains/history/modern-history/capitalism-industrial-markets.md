@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Industrial capitalism emerged from the Industrial Revolution, creating a system where private owners controlled production, invested capital, and pursued profit through wage labor and competitive markets. Capitalists argued markets efficiently allocated resources; critics charged capitalism generated inequality, exploitation, and cyclical crises. Industrial capitalism became the dominant economic system of the modern world, shaping global trade and development.
 
+## How It's Best Learned
+Follow one bolt of cotton cloth from an 1840s Manchester mill. Ask who owns the mill and machines, who lends the capital, who works and for what wage, where the raw cotton comes from, and where the profit goes. Then do the same for a guild weaver's workshop. Placing the two chains side by side shows what changed in ownership and labor, beyond the machines.
+
+## Common Misconceptions
+- Capitalism invented markets and trade. (Markets and long-distance trade are far older. The new feature was the spread of wage labor and of investment in production for profit.)
+- Adam Smith wanted the government to stay out of the economy entirely. (Smith gave the state roles in defense, justice and some public works and education, and he warned that merchants often combine against the public interest.)
+- Industrial capitalism made workers steadily poorer. (Historians still debate living standards in the early decades of British industrialization. Many economic historians find that real wages rose substantially in the later 1800s, even as conditions stayed harsh and inequality stayed high.)
+- Industrial capitalism took the same form in every country. (Britain, the United States, Germany and Japan industrialized with very different roles for the state, banks and large firms.)
+
 ## Questions
 
 ```yaml

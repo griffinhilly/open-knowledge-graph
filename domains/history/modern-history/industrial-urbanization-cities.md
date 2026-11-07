@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Rapid industrialization drove unprecedented urban migration as workers sought factory employment, transforming small towns into sprawling industrial cities. These new urban centers faced crises of housing, sanitation, disease, and overcrowding that exposed the need for public health, planning, and social reform. Urbanization created both the concentration of capital and labor, and the density of human experience that made modern social movements possible.
 
+## How It's Best Learned
+Start with John Snow's 1854 map of cholera deaths around the Broad Street pump and ask why the deaths cluster. Then take the same crowded district and list what density made easier: spreading disease, but also calling a meeting, sharing a newspaper, or holding a strike. Ending with one list of harms and one of capacities shows that density cut both ways.
+
+## Common Misconceptions
+- Industrial cities grew mainly because city families had many children. (Early industrial cities had high death rates, and much of their growth came from migration out of the countryside.)
+- Once the cause of cholera was known, cities fixed their water and sewers quickly. (Large sewer and clean-water systems took decades to build and met resistance over cost and local control.)
+- Urbanization was purely a disaster for workers. (Cities brought crowding and disease, but the same density made unions, reform movements and public health campaigns possible.)
+
 ## Questions
 
 ```yaml

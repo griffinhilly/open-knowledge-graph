@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 From the 1970s onward, economic deregulation, transport improvements, telecommunications, and computing created unprecedented global economic integration and cultural exchange. Multinational corporations, international finance, and global supply chains deepened interdependence while concentrating power in wealthy economies. Late twentieth-century globalization promised universal prosperity but produced uneven development, environmental strain, and cultural anxieties about modernity's pace and direction.
 
+## How It's Best Learned
+Trace one 1990s product, such as a pair of sneakers or a personal computer, from design to store shelf. For each step, note where it happened and what made it possible: container shipping, a tariff cut, cheap long-distance calls or the internet. Then add a column naming who gained and who lost at that step.
+
+## Common Misconceptions
+- Globalization started in the 1990s. (Trade and capital flows were already high before 1914, and the late-twentieth-century wave built on postwar institutions and on policy changes of the 1970s and 1980s.)
+- Technology alone drove globalization. (Cheaper shipping and communication lowered costs, but government choices to cut tariffs, lift capital controls and sign trade agreements shaped how fast and where integration happened.)
+- Globalization raised incomes everywhere at about the same rate. (Growth was uneven: parts of East Asia grew fast, while some regions and some industrial towns in rich countries fell behind.)
+
 ## Questions
 
 ```yaml

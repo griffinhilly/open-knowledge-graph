@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The principle of national self-determination—that peoples should govern themselves and form independent nation-states—emerged from Enlightenment thought and became central to 19th- and 20th-century politics. Woodrow Wilson championed it at Versailles; it became the moral basis for decolonization movements. Yet realizing self-determination proved complex, raising questions of borders, minorities, and competing ethnic claims.
 
+## How It's Best Learned
+Take an ethnolinguistic map of Austria-Hungary around 1910 and try to draw borders that give each group its own state. Note which groups end up as minorities wherever the lines go. Then compare your attempt with the actual 1919 borders and mark the places where the victors' interests overrode the principle, such as South Tyrol going to Italy.
+
+## Common Misconceptions
+- Self-determination was Wilson's invention. (Nationalist thinkers had argued for it in the nineteenth century, and Lenin also promoted it. Wilson made it prominent in Western diplomacy in 1918–19.)
+- The peace settlement applied the principle evenly in Europe. (Defeated powers bore the costs: German-speaking Austria was barred from joining Germany, and German-speaking South Tyrol went to Italy.)
+- Decolonization redrew borders around ethnic groups. (Most new states kept the borders drawn by colonial powers, so many of them contained several peoples.)
+
 ## Questions
 
 ```yaml

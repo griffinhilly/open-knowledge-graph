@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Fascism emerged as a totalitarian ideology combining ultranationalism, militarism, hierarchy, and leader worship, appealing to middle classes destabilized by economic crisis and war trauma. Mussolini and Hitler used fascism to mobilize mass support, dismantle liberal democracy, and pursue aggressive territorial expansion. Fascism represented a rival modernity to both liberal democracy and communism, using modern technologies and organizational techniques for authoritarian ends.
 
+## How It's Best Learned
+Put Italy in 1919–1922 beside Germany in 1928–1933. For each, record the crisis, the movement's street power and vote share, the role of conservative elites in appointing the leader, and the steps from appointment to dictatorship. Then test the definition: check each trait in the Core Idea against a traditional military or royal dictatorship of the same years, and note which traits it lacks.
+
+## Common Misconceptions
+- Fascism was a product of the Great Depression. (Mussolini took power in 1922, years before the Depression. The Depression mattered most for the Nazis' rise in Germany after 1929.)
+- Hitler came to power by winning a majority of the vote. (The Nazis' best result in a fully free election was about 37 percent, in July 1932. Hitler became chancellor in January 1933 through a deal with conservative elites who expected to control him.)
+- Every interwar dictatorship was fascist. (Many regimes of the period were authoritarian without fascism's mass party, mobilized followers and revolutionary nationalism. Some of them suppressed their own fascist movements.)
+
 ## Questions
 
 ```yaml

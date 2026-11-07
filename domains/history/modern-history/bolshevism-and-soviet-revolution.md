@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The Bolsheviks, led by Lenin, seized power in the October Revolution and transformed Russia into a communist state based on Marxist theory adapted to Russian conditions. They created a centralized party-state, withdrew from World War I, and fought a civil war against internal and foreign opponents. Bolshevism represented an alternative modernity to capitalism, inspiring communist movements globally while terrifying capitalist powers.
 
+## How It's Best Learned
+Work through a timeline from February 1917 to Lenin's death in 1924: the tsar's abdication, the October seizure, the dissolution of the Constituent Assembly, Brest-Litovsk, the civil war, the Kronstadt revolt and the NEP, and the founding of the USSR. At each point, ask whether Bolshevik rule widened or narrowed who could take part in politics. The pattern explains the one-party state Stalin inherited.
+
+## Common Misconceptions
+- The Bolsheviks overthrew the tsar. (Nicholas II abdicated in the February Revolution of 1917. The Bolsheviks overthrew the Provisional Government that replaced him, in October.)
+- The Bolsheviks had majority support across Russia in 1917. (They were strong among urban workers and soldiers, but the peasant-based Socialist Revolutionaries won the most votes in the Constituent Assembly election. The Bolsheviks dissolved the Assembly in January 1918.)
+- "Soviet" just means communist. (A soviet was a council of workers' or soldiers' deputies. In 1917 the soviets held members of several socialist parties before the Bolsheviks came to dominate them.)
+- The NEP showed that Lenin had given up on communism. (The NEP allowed small private trade and peasant sales while the state kept large industry, banking and foreign trade. Lenin presented it as a temporary retreat.)
+
 ## Questions
 
 ```yaml

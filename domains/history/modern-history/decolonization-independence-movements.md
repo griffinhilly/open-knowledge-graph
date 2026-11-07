@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 After WWII, colonized peoples across Asia and Africa launched independence movements that systematically dismantled European empires between 1945 and the 1970s. These movements combined anticolonial nationalism with appeals to self-determination and anti-imperialism. Decolonization redrew the world map, creating dozens of new nation-states and fundamentally shifting power away from European imperial centers toward the United States and Soviet Union. It marked the emergence of the 'Global South' as a political force and achieved one of history's largest transfers of sovereignty—though new nations often inherited colonial borders and economic structures.
 
+## How It's Best Learned
+Color a world map by decade of independence, from the 1940s to the 1970s, with a separate mark for each former empire. Patterns by region and by empire appear quickly. Then compare a negotiated case, Ghana in 1957, with a fought case, Algeria in 1954–62. For each, note the settler population, the strength of the nationalist party, the colonial power's resources and the Cold War stakes.
+
+## Common Misconceptions
+- Decolonization happened all at once and at the same pace everywhere. (Much of South and Southeast Asia became independent in the late 1940s, most of Africa around 1960, and Portugal's African colonies only in the mid-1970s.)
+- The United States consistently backed independence movements. (U.S. leaders spoke for self-determination but often sided with European allies or opposed left-leaning movements, as when the United States paid much of the cost of France's war in Indochina.)
+- Independence brought democracy with it. (Many new states became one-party states or military regimes within a few years of independence.)
+
 ## Questions
 
 ```yaml

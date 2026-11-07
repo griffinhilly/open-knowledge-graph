@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 From the 1970s onward, capital, goods, labor, and information flowed increasingly across national borders, creating a globally integrated economy. Multinational corporations outsourced production to low-wage countries; trade agreements reduced tariffs; financial markets linked economies globally; supply chains spanned continents. Globalization promised efficiency and prosperity but created winners and losers: wealthy nations and corporations gained from global production networks, while deindustrialization devastated some Western communities and created exploitative labor conditions elsewhere. Globalization also enabled spread of ideas, technologies, and cultural forms, reshaping societies and identities worldwide.
 
+## How It's Best Learned
+Pick one product, such as a smartphone or a pair of running shoes, and map its supply chain: where it is designed, where its parts are made, where it is assembled and where it is sold. Beside each step, note what drew it there, such as wages, skills, tariffs or shipping costs. Then change one cost, for example cheaper container freight or a new tariff, and ask which steps would move.
+
+## Common Misconceptions
+- Globalization began in the late twentieth century. (Trade and capital flows were already large before 1914. By some measures, world trade as a share of output did not regain its pre-1914 level until decades after World War II.)
+- Offshoring explains nearly all lost factory jobs in rich countries. (Many economists attribute a large share of the decline to automation and rising productivity. Trade, such as import competition from China, hit particular regions especially hard.)
+- Globalization stripped national governments of their power. (States still set tariffs, regulate banks and capital, and negotiate trade rules. In 2008, national governments and central banks ran the rescues.)
+
 ## Questions
 
 ```yaml

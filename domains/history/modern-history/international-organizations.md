@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 After WWI, the League of Nations attempted to prevent future wars through international law and collective security, though it failed to prevent WWII. The United Nations, founded in 1945, created a more robust framework for international cooperation, peacekeeping, human rights, and development. International organizations represented a new form of multilateral governance and the aspiration for world order.
 
+## How It's Best Learned
+Build a side-by-side table of the League and the UN with rows for great-power membership, voting rules, enforcement and specialized agencies. Then run two cases through it: Manchuria in 1931 under the League, and Korea in 1950, when a Soviet boycott of the Security Council let a resolution pass. Ask which design feature decided each outcome.
+
+## Common Misconceptions
+- The UN is a world government that can pass laws for countries. (General Assembly resolutions are mostly recommendations. Security Council decisions can bind members, but enforcement still depends on member states.)
+- The UN has its own army. (Peacekeeping forces are troops contributed by member states for each mission.)
+- The Security Council veto was a design flaw the founders overlooked. (It was a deliberate bargain to keep the great powers inside the system, accepted at the cost of paralysis when they disagree.)
+- The League of Nations achieved nothing. (It failed at stopping great-power aggression, but bodies it created, such as the International Labour Organization, outlived it and served as models.)
+
 ## Questions
 
 ```yaml

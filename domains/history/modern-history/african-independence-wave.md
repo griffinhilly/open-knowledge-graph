@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Between 1960 and the early 1970s, virtually all sub-Saharan Africa gained independence from European colonial rule, with 1960 alone seeing 17 African nations achieve sovereignty. Nationalist movements—often led by educated elites—negotiated or fought for independence, creating dozens of new nation-states. The 1960s saw Africa as a field of Cold War competition, with the U.S. and Soviet Union supporting rival factions. African independence movements celebrated Pan-Africanism and self-determination but inherited colonial borders that grouped diverse populations together, creating lasting governance and conflict challenges.
 
+## How It's Best Learned
+Color a blank map of Africa by independence year: before 1960, 1960 itself, 1961–1969, and later. Mark which cases came through negotiation and which through armed struggle. Then compare Ghana's negotiated path with the Congo Crisis, asking how colonial preparation, settler populations and Cold War involvement shaped each outcome.
+
+## Common Misconceptions
+- Most of Africa became independent in a single year, 1960. (1960 was the peak year, with 17 new states, but others came before or after it, such as Ghana in 1957, Kenya in 1963, and Portugal's colonies in 1974–75.)
+- African independence was mostly won on the battlefield. (Many British and French colonies gained independence through negotiation and elections. Long wars were fought mainly where settlers or the colonial power resisted hard, as in Algeria and Portugal's colonies.)
+- Independence meant a clean break from the former colonial power. (Many new states kept close economic, military and monetary ties with the former ruler. Several former French colonies kept the CFA franc and defense agreements with France.)
+- New states could have redrawn their borders to fit ethnic groups once they were free. (The Organization of African Unity chose to keep colonial borders, because redrawing them risked endless territorial disputes.)
+
 ## Questions
 
 ```yaml

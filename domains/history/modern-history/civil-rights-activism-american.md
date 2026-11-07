@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The American Civil Rights Movement (1950s-1960s) used nonviolent protest, legal action, and political organizing to dismantle Jim Crow segregation and win legal equality for African Americans. Led by figures like Martin Luther King Jr., the movement launched sit-ins, marches, and voter registration campaigns that challenged white supremacy institutionally and culturally. Civil rights victories—the 1964 Civil Rights Act and 1965 Voting Rights Act—transformed American law and society, though structural racism persisted. The movement's success inspired global struggles against racial and colonial oppression.
 
+## How It's Best Learned
+Compare two campaigns. In Albany, Georgia (1961–62), the police chief made mass arrests while avoiding violence in front of cameras, and the campaign won little. In Birmingham (1963), Bull Connor turned dogs and fire hoses on young marchers, and the images helped push a civil rights bill to Congress. Ask what differed between the two, and what that shows about how nonviolent direct action gained its force.
+
+## Common Misconceptions
+- Rosa Parks was a tired seamstress who acted on impulse. (Parks was an experienced NAACP activist, and the Montgomery bus boycott grew from years of local organizing.)
+- The movement was run by a few national leaders such as King. (Much of the work came from local organizers, students, churches and women such as Ella Baker and Fannie Lou Hamer.)
+- Civil rights activism was a Southern story. (Activists also fought segregated housing, schools and jobs in Northern and Western cities, as in King's 1966 campaign in Chicago.)
+- Most Americans supported the protests at the time. (Polls in the early 1960s found that many white Americans disapproved of sit-ins, freedom rides and marches, even as support for some civil rights laws grew.)
+
 ## Questions
 
 ```yaml

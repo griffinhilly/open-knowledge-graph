@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Industrial production created a new class of workers dependent on wages, concentrated in factories and cities, with shared grievances around conditions and pay. From this shared position emerged labor movements, unions, and political consciousness aimed at collective power and reform. The working class became both a structural reality and a political actor whose mobilization would shape modern history.
 
+## How It's Best Learned
+Read three short sources in order: worker testimony to Britain's Sadler Committee on child labor (1832), the rules of a trade union, and the German Social Democrats' Erfurt Program (1891). For each, note who is speaking, what they ask for, and whether they speak as individuals or as a class. The shift from personal hardship to collective demands traces how the working class became a political actor.
+
+## Common Misconceptions
+- Most workers moved straight into big factories. (For much of the 1800s, more British workers labored in farming, domestic service and small workshops than in large factories.)
+- The working class was one group with one set of interests. (Skilled and unskilled workers, men and women, and native and migrant workers often wanted different things, and many early unions excluded women and the unskilled.)
+- Workers won their gains mainly through revolution. (In Britain and Germany, many gains came through unions, elections and laws, such as a wider vote and factory legislation.)
+
 ## Questions
 
 ```yaml

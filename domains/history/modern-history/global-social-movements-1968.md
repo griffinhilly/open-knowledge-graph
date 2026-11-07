@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 In 1968, student and youth movements erupted simultaneously across the world—in Paris, Prague, Mexico City, and many other cities—challenging authority, opposing the Vietnam War, and demanding social transformation. The uprisings combined antiwar sentiment, rejection of Cold War orthodoxy, generational rebellion against established parties and institutions, and utopian visions of society. Though most 1968 movements were suppressed or faded, they shifted cultural attitudes, reshaped left-wing politics globally, and demonstrated a worldwide generation's desire for fundamental change. The 1968 upheaval symbolized deep contestation over modernity, power, and justice.
 
+## How It's Best Learned
+Pin the year's events on a world map with dates: the Tet Offensive (January), Dubček taking office (January), King's assassination (April), Paris (May), the invasion of Czechoslovakia (August), the Chicago Democratic convention (August) and Tlatelolco (October). For each, note who protested, against whom, and how it ended. Then ask which shared conditions, rather than direct contact between movements, best explain the clustering.
+
+## Common Misconceptions
+- The 1968 movements were coordinated across borders by a central organization. (They had no shared leadership. Their timing reflected similar conditions and shared media images far more than joint planning.)
+- 1968 was a student revolt in Western countries. (Upheaval also struck Eastern Europe, Mexico, Japan and elsewhere, and in France millions of workers went on strike alongside the students.)
+- Students and workers in Paris marched as one movement. (The French Communist Party and its union kept their distance from student radicals, and many strikers pressed for wages and conditions rather than revolution.)
+- The Prague Spring aimed to leave the Soviet bloc. (Dubček's leadership sought a reformed socialism and said Czechoslovakia would stay in the Warsaw Pact.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 British imperial expansion in Asia focused on China, using the opium trade and military force to extract concessions and open markets despite Chinese resistance. The Opium Wars (1839-1842, 1856-1860) demonstrated overwhelming European military superiority and imposed unequal treaties that gave foreign powers privileged economic and legal status in China. This pattern of imperial extraction, indigenous subordination, and asymmetric power relations characterized Asian imperialism and created resentments that fueled nationalist and revolutionary movements.
 
+## How It's Best Learned
+Draw the trade triangle as arrows between Britain, India and China: tea from China to Britain, opium from India to China, and silver moving between them. Then redraw it for the 1830s with the silver arrow reversed. Next, sort the terms of the Opium War treaties into four bins: territory, trade, law and indemnity. Ask which bin did the most lasting harm to Chinese sovereignty.
+
+## Common Misconceptions
+- Britain made China a colony after the Opium Wars. (Britain took Hong Kong and won privileges in the treaty ports, but China remained formally independent under the Qing dynasty.)
+- Hong Kong was leased to Britain for 99 years in 1842. (Hong Kong Island was ceded outright in 1842. The 99-year lease, signed in 1898, covered the New Territories, which is why 1997 became the handover date.)
+- Qing China was a stagnant, closed economy. (Qing China had a large, commercial economy and traded heavily with foreigners through Canton. Its weaknesses lay in naval and military technology, fiscal strain and internal rebellion.)
+- The Opium Wars were fought by Britain alone. (France fought beside Britain in the second war, and Russia and the United States also gained treaty rights from the settlements.)
+
 ## Questions
 
 ```yaml

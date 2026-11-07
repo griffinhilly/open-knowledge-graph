@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The Soviet Union dissolved in 1991 after decades of economic stagnation, military overextension (especially in Afghanistan), and failed reforms by leader Mikhail Gorbachev. The communist system, which had seemed a permanent superpower rival, collapsed remarkably quickly as republics declared independence and hardliners' 1991 coup attempt failed. The Soviet collapse ended Cold War bipolarity, left the U.S. as the sole superpower, and created economic chaos and ethnic conflicts in former Soviet territories. The transition complicated hopes for post-Cold War liberal democracy and peaceful international order.
 
+## How It's Best Learned
+Build a timeline from 1985 to December 1991 with three lanes: Gorbachev's reforms, events in Eastern Europe and the Soviet republics, and the state of the economy. Draw arrows wherever an event in one lane pushed another, such as glasnost opening space for Baltic protests. End with the August 1991 coup and the December dissolution to see how fast the final stage moved.
+
+## Common Misconceptions
+- Gorbachev set out to end communism and break up the Soviet Union. (He aimed to reform and save both, and he tried to negotiate a new union treaty to hold the republics together.)
+- The fall of communism in Eastern Europe and the Soviet collapse were one event. (The Eastern European regimes fell in 1989. The Soviet Union itself dissolved two years later, in December 1991.)
+- American military spending alone brought the Soviet Union down. (Historians debate the weight of outside pressure, and most give large roles to economic stagnation, Gorbachev's choices and nationalism in the republics.)
+
 ## Questions
 
 ```yaml

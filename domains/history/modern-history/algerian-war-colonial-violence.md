@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 France's war against Algerian independence (1954-1962) was one of the most brutal decolonization conflicts, with an estimated one million Algerian deaths, widespread French use of torture, and revolutionary terrorism by the FLN (National Liberation Front). The war divided French society, destabilized the Fourth Republic, and raised international questions about colonial violence and counterinsurgency ethics. Algeria's hard-won independence demonstrated that European powers would not willingly relinquish valuable colonies and that anticolonial movements might resort to revolutionary violence. The conflict profoundly shaped French politics and postcolonial consciousness.
 
+## How It's Best Learned
+Start with Algeria's legal status as French departments and its large settler population. Then follow four dates: the FLN attacks of November 1954, the Battle of Algiers in 1956–57, the May 1958 crisis, and the Évian Accords of 1962. At each step, ask what pushed France toward or away from negotiation. Comparing Algeria with Ghana's negotiated exit shows what settlers and legal integration changed.
+
+## Common Misconceptions
+- Algeria was one French colony among many, so leaving it was a routine withdrawal. (Algeria was legally organized as French departments and held about a million European settlers, which turned independence into a domestic political crisis for France.)
+- Because the army broke the FLN in Algiers, France was winning the war. (French forces won major military engagements, but the political cost at home and abroad kept rising, and France still negotiated independence in 1962.)
+- The war was a two-sided fight between "the French" and "the Algerians." (Algerians were divided: the FLN fought rival nationalists, and many Algerians, the harkis, served with French forces. The French side also split, as the OAS turned its violence against the French government's own policy.)
+
 ## Questions
 
 ```yaml

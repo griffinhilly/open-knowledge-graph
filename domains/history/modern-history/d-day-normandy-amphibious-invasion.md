@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 On June 6, 1944, Allied forces launched Operation Overlord—the invasion of Nazi-occupied France at Normandy. The largest amphibious invasion ever, it involved over 150,000 troops, unprecedented naval and air coordination, and months of logistical preparation. After breakthrough battles, the Allies established a beachhead, liberated Paris by August, and began driving eastward toward Germany. D-Day represented a turning point in the Western war, opened the long-promised second front, and initiated the liberation of Western Europe—critical to the ultimate defeat of Nazi Germany.
 
+## How It's Best Learned
+Start with a map of the Channel coast that shows the five Normandy beaches, the airborne drop zones on each flank, and the Pas-de-Calais to the northeast. Have learners choose a landing site and date under real constraints: tides, moonlight, the range of fighter cover from England, beach defenses, and the need to capture a port. Then compare their plan with Overlord and with what Fortitude made the Germans expect.
+
+## Common Misconceptions
+- D-Day was mainly an American operation. (British and Canadian troops landed on three of the five beaches, Gold, Juno and Sword, and British forces supplied much of the naval and air effort.)
+- D-Day was the main front of the war against Germany. (By mid-1944 most of the German army was fighting the Soviet Union in the East, where Germany suffered most of its military losses.)
+- "D-Day" is a name that refers only to June 6, 1944. (D-Day was a general military term for the start day of any planned operation. Normandy made it famous.)
+- The battle was won on the beaches on June 6. (The Allies stayed penned in Normandy for weeks of hard fighting. The breakout came only in late July, followed by the German collapse at Falaise in August.)
+
 ## Questions
 
 ```yaml

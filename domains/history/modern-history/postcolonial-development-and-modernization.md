@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Newly independent nations faced challenges of state-building, economic development, and modernization while navigating Cold War rivalries, colonial legacies, and limited resources. Different postcolonial states pursued varying paths: some aligned with the Soviet Union or West, others attempted non-alignment; some pursued state-led industrialization while others opened to global markets. Postcolonial nation-building revealed the difficulty of creating coherent states from colonial territories and the persistence of colonial economic structures.
 
+## How It's Best Learned
+Compare two former colonies across the 1950s to the 1980s, such as India with its protected home industries and South Korea with its push into exports. For each, list what it inherited at independence, the strategy it chose, the outside aid it received, and how it fared. Then ask what modernization theory and dependency theory would each stress in explaining the difference.
+
+## Common Misconceptions
+- All postcolonial states followed the same development path. (Strategies varied widely, from import substitution in India and much of Latin America to export-led growth in South Korea and Taiwan.)
+- Independence ended economic dependence on the former colonial power. (Many new states still relied on exporting a few raw materials and on trade, aid and investment ties to former rulers.)
+- Dependency theory is the settled explanation for underdevelopment. (It is one of several contested frameworks, and critics often point to the export success of some East Asian economies against its stronger claims.)
+
 ## Questions
 
 ```yaml

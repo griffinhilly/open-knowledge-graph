@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 In 1947, British India gained independence under Mohandas Gandhi's leadership but was simultaneously partitioned into secular India and Islamic Pakistan, creating one of history's largest forced migrations with over a million deaths in communal violence. The partition reflected disagreements between Hindu and Muslim nationalist visions and left lasting territorial and religious divisions. India emerged as a multiethnic, multi-religious democratic state; Pakistan as an Islamic republic. The partition illustrated both anticolonial nationalism's success and its dangers when religious identity became paramount in nation-building.
 
+## How It's Best Learned
+Lay a map of Punjab and Bengal showing each district's religious majority beside the final Radcliffe Line. Pick a mixed district and decide which state should get it, then ask what happens to its minority either way. Finish with the compressed 1947 timeline: the partition plan announced on June 3, independence on August 14–15, and the boundary award published on August 17.
+
+## Common Misconceptions
+- Partition was planned carefully over several years. (The British announced partition in June 1947, power passed in mid-August, and the boundary was drawn in about five weeks and published only after independence.)
+- Partition separated Hindus and Muslims cleanly. (Millions of Muslims stayed in India, Sikh communities were split across Punjab, and Pakistan began as two wings, East and West, separated by Indian territory.)
+- Gandhi became the head of independent India's government. (Gandhi held no government office. Jawaharlal Nehru became prime minister, and Gandhi spent his last months trying to stop communal violence.)
+- Partition was the inevitable result of ancient Hindu–Muslim hatred. (Hindus and Muslims had lived side by side for centuries. Historians point to twentieth-century causes, such as separate electorates, failed Congress–League bargaining and British haste.)
+
 ## Questions
 
 ```yaml
@@ -73,4 +82,4 @@ The British had governed a subcontinent of extraordinary religious and ethnic di
 
 The partition that resulted was catastrophic in its implementation. When the British transferred power in August 1947, the new borders cut through Punjab and Bengal, dividing communities, families, and infrastructure integrated for centuries. Approximately 14–17 million people were displaced — one of the largest forced migrations in history. In the violence that accompanied the transfer, somewhere between 200,000 and 2 million people were killed in communal massacres, with Hindus, Muslims, and Sikhs perpetrating and suffering atrocities. Gandhi, who had spent the summer walking between villages in Bengal trying to stop the killing, was assassinated in January 1948 by a Hindu nationalist who blamed him for Pakistan's creation.
 
-The legacy is still live. India and Pakistan have fought four wars over **Kashmir**, a majority-Muslim princely state whose Hindu ruler acceded to India in 1947 — a decision neither Pakistan nor the Kashmiri independence movement accepted. The partition structured both countries' national identities in relation to each other: India defined itself partly as secular and plural in contrast to Pakistan's Islamic identity; Pakistan defined itself as the guardian of South Asian Muslim political interests. The boundary drawn hastily by British barrister Cyril Radcliffe in a matter of weeks remains one of the world's most contested and militarized borders.
+The legacy is still live. India and Pakistan have fought repeated wars, most of them over **Kashmir**, a majority-Muslim princely state whose Hindu ruler acceded to India in 1947 — a decision neither Pakistan nor the Kashmiri independence movement accepted. The partition structured both countries' national identities in relation to each other: India defined itself partly as secular and plural in contrast to Pakistan's Islamic identity; Pakistan defined itself as the guardian of South Asian Muslim political interests. The boundary drawn hastily by British barrister Cyril Radcliffe in a matter of weeks remains one of the world's most contested and militarized borders.

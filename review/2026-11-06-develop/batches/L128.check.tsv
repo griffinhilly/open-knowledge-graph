@@ -1,0 +1,72 @@
+domains/history/early-modern-period/absolute-monarchy-divine-right.md	how	3	0	ok
+domains/history/early-modern-period/absolute-monarchy-divine-right.md	mis	6	0	ok
+domains/history/early-modern-period/age-of-exploration-motivations.md	how	3	0	ok
+domains/history/early-modern-period/age-of-exploration-motivations.md	mis	6	0	ok
+domains/history/early-modern-period/age-of-exploration-motivations.md	old:ex	1	1	fixed	Explainer called Tordesillas a "papal" treaty; it was a Spain-Portugal treaty revising Alexander VI's 1493 line. Q1 answer/explanation still frames it as papal arbitration (left; noted only).
+domains/history/early-modern-period/atlantic-racialized-slavery.md	how	3	0	ok
+domains/history/early-modern-period/atlantic-racialized-slavery.md	mis	8	0	ok
+domains/history/early-modern-period/atlantic-racialized-slavery.md	old:ex	1	1	fixed	One-drop rule codification dated to the 19th century only; main statutes are early 20th century (e.g. Virginia 1924). Changed to "19th and early 20th centuries".
+domains/history/early-modern-period/atlantic-slave-trade-commerce.md	how	3	0	ok
+domains/history/early-modern-period/atlantic-slave-trade-commerce.md	mis	6	0	ok
+domains/history/early-modern-period/atlantic-triangular-trade.md	how	3	0	ok
+domains/history/early-modern-period/atlantic-triangular-trade.md	mis	6	0	ok
+domains/history/early-modern-period/bacon-induction-empirical-method.md	how	4	0	ok
+domains/history/early-modern-period/bacon-induction-empirical-method.md	mis	6	0	ok
+domains/history/early-modern-period/baroque-art-and-culture.md	how	3	0	ok
+domains/history/early-modern-period/baroque-art-and-culture.md	mis	6	0	ok
+domains/history/early-modern-period/baroque-art-and-culture.md	old:ex	1	1	fixed	Explainer implied Bernini designed St. Peter's Basilica; he designed the piazza and colonnades.
+domains/history/early-modern-period/baroque-sensuality-theology.md	how	5	0	ok
+domains/history/early-modern-period/baroque-sensuality-theology.md	mis	6	0	ok
+domains/history/early-modern-period/baroque-sensuality-theology.md	old:ex	1	1	fixed	Explainer said Baroque "did not spread to" England or the Dutch Republic (false: English Baroque, Dutch Baroque painting). Narrowed to the Catholic church-decoration program. Q1 premise "not significantly" left as is; it conflicts with baroque-art-and-culture.md.
+domains/history/early-modern-period/british-east-india-company-colonialism.md	how	4	0	ok
+domains/history/early-modern-period/british-east-india-company-colonialism.md	mis	8	0	ok
+domains/history/early-modern-period/calvin-reformed-theology-predestination.md	how	4	0	ok
+domains/history/early-modern-period/calvin-reformed-theology-predestination.md	mis	6	0	ok
+domains/history/early-modern-period/caravel-ship-design-maritime-technology.md	how	3	1	fixed	Said a square-rigged ship "can only run roughly downwind"; overstated (square riggers could sail across the wind). Reworded.
+domains/history/early-modern-period/caravel-ship-design-maritime-technology.md	mis	6	0	ok
+domains/history/early-modern-period/caravel-ship-design-maritime-technology.md	old:q:1:explanation	1	1	fixed	Said return-voyage winds blow "from the west" and block the way home; westerlies carry ships home to Iberia (the volta do mar). Headwinds were the NE trades off West Africa.
+domains/history/early-modern-period/caravel-ship-design-maritime-technology.md	old:q:3:explanation	1	1	fixed	Same wind error: eastward-blowing mid-latitude westerlies are tailwinds for the homeward route. Replaced with NE trade winds off West Africa.
+domains/history/early-modern-period/caribbean-sugar-colonies.md	how	3	0	ok
+domains/history/early-modern-period/caribbean-sugar-colonies.md	mis	6	1	fixed	"By the eighteenth century" the mainland enslaved population grew by natural increase: overstated (Chesapeake reached it during the 18th c.; Carolina relied on imports longer). Reworded.
+domains/history/early-modern-period/cartesian-rationalism-method.md	how	4	0	ok
+domains/history/early-modern-period/cartesian-rationalism-method.md	mis	8	0	ok
+domains/history/early-modern-period/columbian-exchange-ecology.md	how	3	0	ok
+domains/history/early-modern-period/columbian-exchange-ecology.md	mis	8	0	ok
+domains/history/early-modern-period/columbian-exchange-ecology.md	old:q:0:explanation	1	1	fixed	"Smallpox reached Tenochtitlan before Cortés did": Cortés entered in 1519; smallpox arrived in 1520, before the 1521 siege.
+domains/history/early-modern-period/columbian-exchange-ecology.md	old:ex	1	1	fixed	Same error ("Smallpox preceded Cortés into the Aztec capital"). Corrected to 1520, between the Spanish expulsion and the siege.
+domains/history/early-modern-period/conquistador-conquest-colonization.md	how	4	0	ok
+domains/history/early-modern-period/conquistador-conquest-colonization.md	mis	6	0	ok
+domains/history/early-modern-period/copernican-heliocentric-universe.md	how	3	0	ok
+domains/history/early-modern-period/copernican-heliocentric-universe.md	mis	6	0	ok	Note: older Explainer repeats the "epicycles on epicycles / dozens of corrections" story that the new circle-count bullet undercuts; left.
+domains/history/early-modern-period/descartes-rationalism-method.md	how	4	0	ok	Checked arithmetic: lines cross at (2, 5).
+domains/history/early-modern-period/descartes-rationalism-method.md	mis	6	0	fixed	Format only: nested parentheses inside the correction (dates) replaced with commas.
+domains/history/early-modern-period/diderot-encyclopedia-enlightenment.md	how	4	0	ok
+domains/history/early-modern-period/diderot-encyclopedia-enlightenment.md	mis	6	0	ok
+domains/history/early-modern-period/dutch-republic-and-commerce.md	how	3	0	ok
+domains/history/early-modern-period/dutch-republic-and-commerce.md	mis	6	0	ok
+domains/history/early-modern-period/dutch-republic-and-commerce.md	old:q:3:explanation	1	1	fixed	Said Hendrick de Keyser's Beurs opened in 1602; share trading began 1602, the building opened 1611.
+domains/history/early-modern-period/early-modern-anatomy-and-medical-thought.md	how	5	0	ok	Checked arithmetic: 70 mL x 70/min = 4.9 L/min, about 294 L/h.
+domains/history/early-modern-period/early-modern-anatomy-and-medical-thought.md	mis	6	0	ok
+domains/history/early-modern-period/early-modern-anatomy-and-medical-thought.md	old:ex	1	1	fixed	Claimed the shared 1543 publication year of Vesalius and Copernicus "was not accidental"; it was a coincidence. Reworded (also removed "Crucially").
+domains/history/early-modern-period/early-modern-city-growth-urbanization.md	how	4	0	ok
+domains/history/early-modern-period/early-modern-city-growth-urbanization.md	mis	6	0	ok
+domains/history/early-modern-period/early-modern-expanding-literacy.md	how	3	0	ok
+domains/history/early-modern-period/early-modern-expanding-literacy.md	mis	6	0	ok
+domains/history/early-modern-period/early-modern-gender-and-family-relations.md	how	3	0	ok
+domains/history/early-modern-period/early-modern-gender-and-family-relations.md	mis	6	0	ok
+domains/history/early-modern-period/early-modern-missionary-activity.md	how	3	0	ok
+domains/history/early-modern-period/early-modern-missionary-activity.md	mis	6	1	fixed	"In China and Japan, missionaries worked with no European colonial state behind them": overstated (Portuguese padroado and Macau backed the China Jesuits). Changed to "outside any European colonial rule", Japan and most of China.
+domains/history/early-modern-period/early-modern-navigation-and-cartography.md	how	4	0	ok	Checked arithmetic: 24 nm/day error, 720 nm over 30 days.
+domains/history/early-modern-period/early-modern-navigation-and-cartography.md	mis	6	0	ok
+domains/history/early-modern-period/early-modern-navigation-and-cartography.md	old:ex	1	1	fixed	Removed the "school of Sagres" claim (historians regard a Sagres navigation school as legend); kept crown institutionalization.
+domains/history/early-modern-period/early-modern-witch-hunts-anxiety.md	mis	8	0	ok	Older How section (not in scope) is generic.
+domains/history/early-modern-period/edict-of-nantes.md	how	3	0	ok
+domains/history/early-modern-period/edict-of-nantes.md	mis	6	0	fixed	Wording only: "Camisard revolt after 1702" changed to "that began in 1702".
+domains/history/early-modern-period/edict-of-nantes.md	old:q:3:explanation	1	1	fixed	Said Locke's Letter (1689) "appeared the same year" as the 1685 revocation. Now: written in Dutch exile 1685-86, published 1689.
+domains/history/early-modern-period/encomienda-colonial-labor.md	how	4	0	ok
+domains/history/early-modern-period/encomienda-colonial-labor.md	mis	6	0	ok	Note: older Explainer ties Potosí to encomienda labor; Potosí ran mainly on the mita (left).
+domains/history/early-modern-period/encomienda-labor-colonial-system.md	how	4	0	ok
+domains/history/early-modern-period/encomienda-labor-colonial-system.md	mis	6	0	ok
+domains/history/early-modern-period/encomienda-labor-colonial-system.md	old:q:2:explanation	1	1	fixed	Papal grant attributed to the Treaty of Tordesillas; it was the 1493 papal bulls.
+domains/history/early-modern-period/english-enclosure-agricultural-change.md	how	4	0	ok
+domains/history/early-modern-period/english-enclosure-agricultural-change.md	mis	6	0	ok	Note: the accurate "debated" factory bullet sits in tension with the older Explainer and Q3, which state the enclosure-to-factory link firmly (left).

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 After WWII, the Soviet Union consolidated communist control over Eastern Europe (Poland, Czechoslovakia, Hungary, Romania, Bulgaria, East Germany), creating an ideological and geopolitical divide between communist and capitalist worlds. This division—famously described by Churchill as an 'Iron Curtain'—hardened into military, political, and economic separation. Soviet-dominated Eastern Europe became a security buffer for the USSR; the West viewed Soviet expansion as threatening. The Iron Curtain became the physical and symbolic center of Cold War confrontation, exemplified by the Berlin Wall and the threat of European thermonuclear war.
 
+## How It's Best Learned
+On a blank map of 1946 Europe, draw Churchill's line from Stettin to Trieste. Mark each country to its east with the year communists took full control and the method used, such as rigged elections or a coup. Then mark Berlin as an open gap until 1961. The map shows the curtain closing in stages.
+
+## Common Misconceptions
+- The Iron Curtain and the Berlin Wall are the same thing. (Churchill used the phrase in 1946 for a divide running across the whole continent. The Wall came in 1961 and closed one gap in it.)
+- Eastern Europeans chose communist governments in free elections. (Communist parties had real support in some countries, but control was secured through Soviet military presence, rigged votes, arrests and the squeezing out of rival parties.)
+- The division was sealed from the moment the war ended. (It hardened over several years, and people could still cross to the West through Berlin until the Wall went up.)
+- Every communist state east of the line took orders from Moscow. (Yugoslavia broke with Stalin in 1948 and stayed outside the Soviet bloc.)
+
 ## Questions
 
 ```yaml

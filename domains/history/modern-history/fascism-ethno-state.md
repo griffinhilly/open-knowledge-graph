@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Fascism combined ultra-nationalism, authoritarian leadership, militarism, and ethnic or racial hierarchy into a revolutionary ideology. Mussolini and Hitler mobilized mass movements by offering national rebirth, order, and ethnic supremacy. Fascism explicitly rejected both liberal democracy and communist internationalism, positioning itself as a Third Way appealing to middle classes threatened by modernity.
 
+## How It's Best Learned
+Trace how a fascist state redrew the boundary of the nation step by step. In Nazi Germany, follow the 1933 law purging Jews from the civil service, the 1935 Nuremberg Laws and the 1938 November pogrom, asking at each step who lost membership in the *Volk* and what rights went with it. Then compare Mussolini's Italy before and after its 1938 racial laws.
+
+## Common Misconceptions
+- Fascism is just an extreme form of conservatism. (Fascists sought a mass, revolutionary remaking of the nation, while traditional conservatives defended inherited institutions such as monarchy and church. Conservatives often allied with fascists but also distrusted their radicalism.)
+- Italian fascism was antisemitic from the start. (Mussolini's movement had Jewish members in its early years. Italy's racial laws against Jews came only in 1938, as the regime drew closer to Nazi Germany.)
+- The Nazis were socialists because "socialist" was in the party's name. (The Nazis dissolved the independent trade unions in 1933 and banned the Social Democrats and Communists. Most firms stayed in private hands, though under heavy state direction.)
+- Fascist racial policy targeted Jews alone. (Nazi policy also persecuted Roma, disabled people, Slavs and others, and Fascist Italy imposed harsh racial rule in its African colonies.)
+
 ## Questions
 
 ```yaml

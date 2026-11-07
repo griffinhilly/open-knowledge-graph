@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 When communist North Korea invaded South Korea in 1950, the U.S. intervened militarily, treating it as a test of containment policy and the credibility of global commitments against communism. Chinese communist forces later entered the war, extending the conflict. The Korean War (1950-1953) became the first major 'limited war' of the Cold War era—fought without nuclear weapons, without direct Soviet-U.S. combat, and with the goal of stalemate rather than total victory. It established the template for Cold War proxy conflicts and demonstrated that superpowers would fight regional wars rather than confront each other directly.
 
+## How It's Best Learned
+Work through four front-line maps in order: the June 1950 invasion, the Pusan perimeter, the UN advance toward the Chinese border, and the 1951–53 line near the 38th parallel. At each map, ask what Washington decided and which limit it kept, such as no nuclear use or no attacks on China. MacArthur's firing then reads as a fight over those limits.
+
+## Common Misconceptions
+- The front stayed near the 38th parallel for the whole war. (The lines swung hundreds of miles in the first year, south to the Pusan perimeter and north toward the Chinese border, before settling into stalemate near the parallel.)
+- The United States fought the war alone. (It fought under a UN Security Council mandate alongside troops from many other countries, though American forces were the largest foreign contingent.)
+- Stalin started the war by pushing a reluctant North Korea into it. (Kim Il Sung pressed for the attack for months and won Stalin's approval and Mao's backing before launching it. Soviet advisers helped draft the invasion plan.)
+
 ## Questions
 
 ```yaml

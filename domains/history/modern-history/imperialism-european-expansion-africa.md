@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 From the mid-nineteenth century onward, European nations pursued imperial expansion driven by economic competition, nationalist ambitions, and ideologies of civilizational superiority. Africa, with its vast resources and relatively decentralized political structures, became the primary target of European imperial competition. This expansion systematically extracted resources, reshaped societies, and created colonial administrations that lasted into the twentieth century.
 
+## How It's Best Learned
+Compare a political map of Africa in 1880, when most European holdings hugged the coast, with one from 1914, when only Ethiopia and Liberia were independent. For each large change, ask which factors made it possible: quinine, new rifles and machine guns, steamboats, rivalry between European states, or industrial demand. Then study one case of conquest beside the one major case of successful resistance, Ethiopia's victory at Adwa in 1896.
+
+## Common Misconceptions
+- Africa had no states or political history before Europeans arrived. (Africa held large states and empires, such as Asante, the Sokoto Caliphate and Ethiopia, with their own armies, laws and trade networks.)
+- Africans did not resist conquest. (Resistance was widespread, from long wars in West Africa to revolts in the south and east. Ethiopia defeated an Italian army at Adwa and kept its independence.)
+- Colonies made every European state richer. (Some colonies cost their governments more than they returned, while profits went to particular companies and investors. Historians still debate the overall balance.)
+- Colonial rule worked the same way everywhere. (Britain often ruled through local chiefs, while France leaned toward more direct administration, and practice varied widely within each empire.)
+
 ## Questions
 
 ```yaml

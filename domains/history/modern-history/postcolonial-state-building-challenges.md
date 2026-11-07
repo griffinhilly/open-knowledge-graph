@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Newly independent nations faced enormous challenges in building viable states and economies: creating functioning bureaucracies, managing ethnic and religious diversity, establishing legitimate governments, and achieving economic development. Colonial borders often grouped diverse populations and separated related ones, creating territorial and ethnic conflicts. Cold War superpowers competed for influence by offering aid and military support, drawing postcolonial states into ideological conflicts. Many postcolonial states struggled with authoritarianism, corruption, economic dependency, and internal violence—creating a distinct 'postcolonial condition' that shaped the later twentieth-century Global South.
 
+## How It's Best Learned
+Use Nigeria as a worked case. Map its main regions and peoples, then list what British rule left behind: regions run under different systems, railways running to the coast, and a small trained elite. Trace how each inheritance fed the competition that led to the 1967–70 civil war. Then set Botswana beside it and ask which inherited conditions differed.
+
+## Common Misconceptions
+- The Berlin Conference of 1884–85 drew Africa's borders. (It set rules for claiming territory. Most borders were fixed later in treaties between colonial powers.)
+- Ethnic conflict in new states came from ancient hatreds. (Many conflicts were shaped by colonial policies that ranked or separately ruled groups, and by competition to control the new state.)
+- Colonial history fixed each country's outcome in advance. (Inherited conditions raised the difficulty, but outcomes varied widely, as the contrast between Botswana and Zimbabwe shows.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Newly independent nations faced enormous challenges in building viable states an
 - question: "Colonial borders in Africa and Asia were primarily drawn to reflect European powers' spheres of influence rather than to create ethnically or politically coherent units."
   type: true-false
   answer: true
-  explanation: "The Berlin Conference of 1884–85 produced African borders determined by European diplomatic bargaining over coastlines, rivers, and trade routes. African political units, ethnic communities, and ecological regions were largely irrelevant to these decisions. The result was borders that cut through ethnic communities — grouping incompatible populations under single governments and separating related ones. When democratic competition means 'who governs?' is also 'which ethnic group dominates?', political contest becomes existential, generating structural incentives for conflict."
+  explanation: "After the Berlin Conference of 1884–85 set rules for claiming territory, treaties among European powers fixed African borders through diplomatic bargaining over coastlines, rivers, and trade routes. African political units, ethnic communities, and ecological regions were largely irrelevant to these decisions. The result was borders that cut through ethnic communities — grouping incompatible populations under single governments and separating related ones. When democratic competition means 'who governs?' is also 'which ethnic group dominates?', political contest becomes existential, generating structural incentives for conflict."
 
 - question: "Colonial administrations invested heavily in building factories, universities, and democratic institutions to prepare their colonies for eventual independence."
   type: true-false

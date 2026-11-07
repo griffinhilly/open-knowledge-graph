@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 After 1945, the United States and Soviet Union emerged as competing superpowers divided by conflicting ideologies (capitalism vs. communism), nuclear arsenals, and spheres of influence. The Cold War was not a military conflict but a sustained ideological, political, and proxy-war rivalry lasting until the Soviet Union's collapse in 1991. Cold War competition shaped decolonization, Third World politics, nuclear strategy, and international institutions.
 
+## How It's Best Learned
+Draw a "tension line" across a timeline from 1945 to 1991 and mark the rises and falls: Berlin in 1948, Korea in 1950, Cuba in 1962, détente in the 1970s, Afghanistan in 1979, Gorbachev in 1985, and the end in 1989–91. Beside it, color a world map by alignment in a chosen year, including the non-aligned states. Ask what drove each turn in the line.
+
+## Common Misconceptions
+- The world split neatly into two blocs. (Many states joined the Non-Aligned Movement, founded in 1961, and the communist world itself divided when China broke with the Soviet Union.)
+- The Cold War stayed equally tense from start to finish. (Sharp crises such as Berlin and Cuba alternated with periods of easing, such as détente in the 1970s.)
+- "Cold" means the conflict was bloodless. (The wars in Korea, Vietnam, Afghanistan and elsewhere killed millions of people, most of them in the countries where the fighting took place.)
+- Each superpower controlled its allies and clients. (Clients pursued their own aims and sometimes drew their patrons into conflict, as when Kim Il-sung pressed Stalin to approve the 1950 invasion of South Korea.)
+
 ## Questions
 
 ```yaml

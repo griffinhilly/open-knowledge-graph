@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Blitzkrieg ('lightning war') was a revolutionary military doctrine combining rapid tank movements, coordinated air support, and motorized infantry to achieve quick decisive victories. German officers developed it in the 1930s as a response to WWI's costly stalemate, perfecting it in Poland (1939) and France (1940). Blitzkrieg relied on surprise, concentrated firepower, and psychological shock—fundamentally different from WWI's static attrition. However, its dependence on fuel, spare parts, and continuous supply lines made it vulnerable in vast theaters like the Soviet Union, where it eventually failed.
 
+## How It's Best Learned
+Set two maps side by side: the Western Front of 1916, with its fixed trench line, and the May 1940 campaign, with the armored thrust through the Ardennes and across the Meuse at Sedan to the Channel coast. Trace how that corridor cut off the Allied armies in Belgium. Then lay a map of the 1941 invasion of the Soviet Union at the same scale to see the distances supply had to cover.
+
+## Common Misconceptions
+- The German army of 1940 was fully mechanized. (Only a minority of German divisions were armored or motorized. Most infantry marched on foot, and much of the army's transport was horse-drawn.)
+- Germany won in 1940 because it had more and better tanks. (France and Britain together fielded more tanks, and some French models were better armored. The German edge lay in concentration, radio coordination and air support.)
+- The Germans broke through the Maginot Line. (The main German thrust bypassed the Maginot Line by going through the Ardennes forest, which the French had judged hard for large armored forces to cross.)
+- "Blitzkrieg" was the German army's official name for its doctrine. (The term was used mainly by the press and propaganda. German officers usually described their methods in other terms, drawing on older German ideas of mobile warfare.)
+
 ## Questions
 
 ```yaml

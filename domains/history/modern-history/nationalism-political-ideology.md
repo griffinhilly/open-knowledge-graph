@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Nationalism emerged as a political ideology asserting that peoples bound by shared culture, language, or history should form independent sovereign states. Unlike earlier dynastic or religious loyalties, nationalism appealed to common identity and popular sovereignty, making it a powerful mobilizing force. Nationalism reshaped politics, empire, and conflict for the next two centuries, driving both liberation movements and imperial expansion.
 
+## How It's Best Learned
+Start with one person in 1700 and list her loyalties: faith, lord, king, village, dialect. Then list the tools nineteenth-century states used to build a nation: schools in a standard language, conscription, flags, anthems, newspapers. For each tool, ask how it shifts loyalty from a ruler to fellow nationals. Finish by placing France, Germany and Ireland on a line from civic to ethnic.
+
+## Common Misconceptions
+- Nations are ancient and natural, and nationalism just woke them up. (Many historians argue that national identities were largely built in the modern era through schools, standard languages, symbols and state policy.)
+- Nationalism belongs to the political right. (It drove liberal revolutions in 1848 and anticolonial movements as well as fascist ones.)
+- Civic nationalism welcomes all cultures equally. (Civic nations also pressed people toward cultural sameness, as when French governments worked to replace regional languages with French.)
+
 ## Questions
 
 ```yaml

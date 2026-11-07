@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 By the early twentieth century, European great powers pursued military expansion and arms races while organizing into competing alliance blocs (Triple Alliance and Triple Entente) designed to balance power and deter aggression. This militarism elevated military thinking in political decisions and created entangling commitments that meant local conflicts could trigger wider wars. When crisis came in 1914, the alliance system transformed a regional conflict into a continental and eventually global war.
 
+## How It's Best Learned
+Draw the July 1914 crisis as a flowchart. Each box is one decision: Austria-Hungary's ultimatum to Serbia, Russian mobilization, Germany's declarations of war, the invasion of Belgium, Britain's entry. Label each arrow with the alliance tie or war plan behind it. Then mark the boxes where a leader could still have chosen otherwise.
+
+## Common Misconceptions
+- The alliances forced every member into war automatically. (Italy, a Triple Alliance member, stayed neutral in 1914 and joined the other side in 1915. Britain's Entente ties were not a formal military alliance.)
+- The assassination of Franz Ferdinand caused the war by itself. (It was the trigger. Alliance commitments, rigid mobilization plans and choices made in several capitals turned it into a general war.)
+- Every leader in 1914 expected the war to be over by Christmas. (Many planners did count on a short war won by fast offensives, but some, such as Moltke and Kitchener, warned it could last years.)
+
 ## Questions
 
 ```yaml

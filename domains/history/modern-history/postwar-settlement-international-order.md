@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The Paris Peace Conference and Treaty of Versailles (1919-1920) reshaped Europe by dissolving empires, redrawing borders around nationalist principles, imposing punitive terms on Germany, and creating the League of Nations. The settlement tried to prevent future wars through international institutions and deterrence but embedded tensions—war guilt clauses, harsh reparations, and unresolved nationalist aspirations—that destabilized the post-war order. Competing visions of the new international system (Wilson's idealism vs. European realism) remained unresolved.
 
+## How It's Best Learned
+Write the top three goals of Wilson, Clemenceau and Lloyd George on separate cards. Then go through the main terms of the treaty and tick off whose goal each term served. Finish with maps of Europe in 1914 and 1923, listing each new state and its largest minority. The ticks and the minority list together show why the settlement satisfied no one fully.
+
+## Common Misconceptions
+- The Treaty of Versailles was the whole peace settlement. (Separate treaties dealt with Austria, Hungary, Bulgaria and the Ottoman Empire, and they redrew much of central and eastern Europe and the Middle East.)
+- Wilson got the peace he wanted. (Many of his Fourteen Points were diluted or dropped, and French and British aims shaped reparations and security terms.)
+- The settlement made the Second World War inevitable. (It left real grievances, but the Depression, choices made in the 1930s and Hitler's own aims also mattered, and historians debate how much weight the treaty deserves.)
+
 ## Questions
 
 ```yaml

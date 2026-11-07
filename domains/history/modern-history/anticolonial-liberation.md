@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Colonized peoples across Asia, Africa, and the Americas organized liberation movements that combined nationalism, socialism, and direct action to achieve independence. Leaders like Gandhi, Ho Chi Minh, and Mandela mobilized mass movements, deployed guerrilla warfare, and negotiated independence from imperial powers. Decolonization fundamentally reshaped the global political map in the mid-20th century.
 
+## How It's Best Learned
+Fill a comparison grid for India, Vietnam and Algeria with rows for colonial power, settler presence, main ideology, main strategy and outcome. Then ask which row best predicts the strategy each movement chose. Finish with one country after independence: list what changed and what stayed the same, such as borders, export crops and foreign debt, to make the neocolonialism critique concrete.
+
+## Common Misconceptions
+- Liberation movements rejected Western political ideas as colonial ideology. (Many leaders adapted European ideas such as nationalism, socialism and self-determination, then turned them against the empires that denied them to colonized peoples.)
+- Nonviolence works wherever it is tried, so armed struggle showed a lack of discipline. (Strategy depended on context. Where large settler populations blocked negotiation, as in Algeria, movements had fewer openings for peaceful pressure.)
+- Each liberation movement was a united national front. (Movements often held rival factions split by ideology, religion, region or class, and some of these factions fought each other as well as the colonial power.)
+- Once the flag changed, colonial influence was over. (Many new states kept colonial borders, export economies built for the old metropole, and debts to foreign lenders. Critics called this continued dependence neocolonialism.)
+
 ## Questions
 
 ```yaml

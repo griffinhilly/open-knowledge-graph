@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Socialism emerged in response to industrial capitalism, advocating collective or state ownership of production means and equitable distribution of resources. Early utopian socialists envisioned harmonious communities; scientific socialists grounded their theories in historical materialism. Socialism shaped labor movements, revolutionary politics, and alternative economic systems worldwide.
 
+## How It's Best Learned
+Take one textile mill around 1840 and redesign it three times: as Owen would, as a parliamentary socialist would, and as a revolutionary would. For each version, answer three questions: who owns the mill, who makes decisions on the floor, and how the change comes about. The table makes the utopian, democratic and revolutionary strands easy to tell apart.
+
+## Common Misconceptions
+- Socialism and communism mean the same thing. (Communism is one revolutionary branch of socialism. Many socialists sought change through elections and reform.)
+- Marx invented socialism. (Owen, Fourier and Saint-Simon developed socialist ideas before him, and Marx defined his approach partly against theirs.)
+- State ownership and worker control are the same arrangement. (Some socialists wanted the state to run industry, while others wanted workers' councils or cooperatives to run each workplace directly.)
+- The Scandinavian social democracies abolished private industry. (They kept mostly private market economies and used taxes, welfare programs and strong unions to spread the gains.)
+
 ## Questions
 
 ```yaml

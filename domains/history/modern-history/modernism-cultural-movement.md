@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Modernism represented a radical break with tradition in art, literature, music, and philosophy, embracing experimentation, fragmentation, and abstract forms. Modernists like Picasso, Joyce, and Schoenberg rejected realism and narrative linearity, reflecting anxiety about rapid technological change and trauma of world war. Modernism challenged conventional aesthetics and meaning itself.
 
+## How It's Best Learned
+Work in before-and-after pairs: a nineteenth-century realist portrait next to a Cubist one, and a page of Dickens next to a page of *Mrs. Dalloway*. For each pair, list what the older work takes for granted, such as one viewpoint or ordered time, and what the modernist work breaks. Then place each work on a timeline marked with 1914.
+
+## Common Misconceptions
+- Modernism began as a reaction to the First World War. (Cubism, Schoenberg's first atonal works and Stravinsky's *Rite of Spring* all came before 1914. The war deepened a break that was already under way.)
+- Modernists threw out all tradition. (Many reworked older or outside sources: Joyce built *Ulysses* on Homer's *Odyssey*, and Picasso drew on African and Iberian sculpture.)
+- Modernist art is random, so anyone could make it. (Techniques like Cubist multiple viewpoints and stream of consciousness were deliberate methods that artists developed and refined.)
+
 ## Questions
 
 ```yaml

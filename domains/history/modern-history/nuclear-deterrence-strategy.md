@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The development of nuclear weapons transformed warfare and international relations. Strategists theorized Mutually Assured Destruction (MAD)—that nuclear powers could not fight directly without annihilation—creating a precarious stability. Nuclear deterrence became the foundation of Cold War tension, proxy wars, and the ever-present threat of extinction, fundamentally reshaping modern consciousness.
 
+## How It's Best Learned
+Fill in a simple two-side grid where each side can strike first or wait. Do it twice. In case one, a first strike destroys the other side's missiles; in case two, the other side's submarines survive and retaliate. Waiting is the safe choice only in case two. Then add a missile shield for one side and ask which case the other side now fears it is in.
+
+## Common Misconceptions
+- Nuclear deterrence is a bluff, since no one means to use the weapons. (Deterrence works only if the other side believes retaliation would really come, so states built war plans, alert systems and survivable forces to make the threat credible.)
+- Missile defense makes a country safer. (Under deterrence logic, a working shield can threaten the other side's ability to retaliate and push it to build more weapons or strike first in a crisis.)
+- Mutual deterrence removed the risk of nuclear war. (Crises such as 1962 and false alarms such as the 1983 Soviet warning show that war could still have come through accident or misjudgment.)
+
 ## Questions
 
 ```yaml

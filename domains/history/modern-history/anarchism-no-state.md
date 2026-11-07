@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Anarchism rejected the state entirely, proposing decentralized, voluntary association based on mutual aid and direct democracy. Anarchists like Bakunin and Kropotkin diverged from Marxists over whether the working class needed a revolutionary state or could achieve communism without hierarchical institutions. Anarchist ideas influenced labor movements, revolutionary cells, and utopian communities.
 
+## How It's Best Learned
+Build a two-column chart comparing Marxism and anarchism on four rows: final goal, view of the state, means of revolution, and model of organization. The shared goal and the split over means become visible at once. Then test both positions against one case, the anarchist collectives of Catalonia and Aragon in the Spanish Civil War, and ask how each side would explain their rise and suppression.
+
+## Common Misconceptions
+- Anarchism means chaos and the absence of organization. (Anarchists opposed coercive, hierarchical organization. They proposed dense networks of voluntary federations, unions and communes in place of the state.)
+- Anarchists and Marxists wanted completely different kinds of society. (Bakunin and Marx both aimed at a classless society without a state in the long run. They split mainly over means, above all whether workers should first seize state power.)
+- Anarchism was mostly lone assassins throwing bombs. (Some anarchists in the late 1800s practiced "propaganda of the deed," including assassinations. Much of the movement worked through unions, schools, newspapers and cooperatives, and many anarchists rejected such attacks.)
+- All anarchists shared one program. (Anarchism held distinct traditions, such as Bakunin's collectivism, Kropotkin's anarchist communism and the anarcho-syndicalism of Spanish unions. They differed on how goods should be shared and on how to organize.)
+
 ## Questions
 
 ```yaml

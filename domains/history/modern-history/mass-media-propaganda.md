@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The rise of mass literacy, newspapers, cinema, radio, and television created unprecedented opportunities for centralized messaging and state propaganda. Totalitarian regimes mastered propaganda techniques to mobilize support and suppress dissent. Democratic societies grappled with managing public opinion and resisting manipulation, raising enduring questions about media, truth, and democratic deliberation.
 
+## How It's Best Learned
+Set three items side by side: a First World War recruiting poster, a 1920s advertisement, and a short scene from *Triumph of the Will*. For each, write down the emotion it targets, what it repeats, and what it leaves out. Then ask which techniques carry over between a democracy and a dictatorship, and which depend on state control of every channel.
+
+## Common Misconceptions
+- Propaganda means telling lies. (Propaganda can use true facts, selective framing, images and repetition. What marks it is the organized aim to shape attitudes and behavior.)
+- Only dictatorships ran propaganda. (Democracies did too, for example the United States Committee on Public Information in the First World War.)
+- Anyone exposed to propaganda ends up believing it. (Audiences often ignored, mocked or reinterpreted official messages, which is one reason regimes paired propaganda with censorship and repression.)
+
 ## Questions
 
 ```yaml

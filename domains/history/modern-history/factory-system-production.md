@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The factory system centralized production under one roof, replacing craft workshops and cottage industries with machines operated by wage laborers. Factories achieved unprecedented output through division of labor and mechanization, but also created grueling working conditions, child labor, and urban overcrowding. The factory system became the defining economic institution of the modern era.
 
+## How It's Best Learned
+Trace one batch of cotton through a putting-out household and through an early mill. For each, ask who owns the materials and tools, where each step happens, who sets the pace, and how quality is checked. Then do Smith's pin arithmetic: ten specialized workers making 48,000 pins a day is 4,800 per worker, against fewer than 20 for one person doing every step alone.
+
+## Common Misconceptions
+- The first factories ran on steam. (Many early textile mills, such as Richard Arkwright's mill at Cromford in the 1770s, ran on water power. Steam became the main power source only gradually over the following decades.)
+- Factories wiped out home production almost at once. (Hand trades and the putting-out system coexisted with factories for decades. Handloom weaving at home stayed widespread in Britain into the 1830s even as power looms spread.)
+- Factories invented child labor. (Children had long worked on farms and in household industry. Factories made their work more regimented, visible and dangerous, which helped spur laws such as Britain's Factory Act of 1833.)
+
 ## Questions
 
 ```yaml

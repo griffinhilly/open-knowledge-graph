@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Militarism elevated military power and values in civilian society, and industrialized nations engaged in competitive arms buildups, convinced that military strength ensured national survival and influence. Pre-WWI militarism fueled alliance systems and war preparation; Cold War nuclear arms races created deterrence dynamics where capability to annihilate became paradoxically stabilizing.
 
+## How It's Best Learned
+Run a short paired exercise. Each side starts with ten battleships, sees only the other's total, and secretly decides how many to build each round. After four rounds, both sides reveal their intentions and compare fleets. Then change one rule for the nuclear case: once both have a survivable second strike, extra builds change nothing. Compare the two outcomes.
+
+## Common Misconceptions
+- Militarism just means having a large army. (It means military values and priorities shaping politics and civilian life, such as the status of officers and the weight of generals in policy.)
+- An arms race needs at least one side bent on attack. (Two states that each fear the other can spiral upward, because neither can reliably tell defensive weapons from offensive ones.)
+- Arms races lead to war. (Some did, but the Cold War nuclear race ended without direct war between the superpowers and was partly restrained by arms control treaties.)
+
 ## Questions
 
 ```yaml

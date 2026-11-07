@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Stalin consolidated Soviet power through centralization, rapid industrialization, and collectivization, creating a totalitarian system where the state controlled economy, culture, and ideology through terror and propaganda. The Great Purge and collectivization caused millions of deaths but transformed the Soviet Union into an industrial power. Stalinism demonstrated how modern technologies and bureaucratic organization could be harnessed for unprecedented state control and violence.
 
+## How It's Best Learned
+Follow one imagined Ukrainian village from 1928 to 1938 on a timeline: joining the collective farm, grain quotas, the famine of 1932–33, and the arrests of 1937. At each step, ask what a villager could safely say aloud and to whom. Then set a Socialist Realist painting beside a 1920s Soviet avant-garde poster to see the state's control reach into art.
+
+## Common Misconceptions
+- Terror and one-party rule began with Stalin. (Lenin had already banned rival parties and used the Cheka secret police for terror. Stalin expanded both to a far larger scale.)
+- The Great Purge targeted only real political opponents. (Most victims were ordinary citizens swept up in arrest quotas during the mass operations of 1937–38.)
+- The famine of 1932–33 was a natural disaster. (Harvests were poor in places, but forced collectivization, grain requisitioning and limits on peasants leaving starving areas turned shortage into mass death.)
+
 ## Questions
 
 ```yaml

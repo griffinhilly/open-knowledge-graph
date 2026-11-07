@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Détente (1969-1979) was a period when the U.S. and Soviet Union reduced Cold War tensions through diplomatic engagement, arms control agreements, and cultural exchange. Initiated by President Richard Nixon and National Security Advisor Henry Kissinger, détente acknowledged mutual vulnerability to nuclear destruction and sought to manage superpower competition peacefully. Key agreements included the Strategic Arms Limitation Talks (SALT I) and the Helsinki Accords. Détente coexisted with continued proxy conflicts, but it demonstrated that even antagonistic superpowers could negotiate and establish rules for confrontation. Soviet expansion in Afghanistan and U.S. military buildup ended détente in the late 1970s.
 
+## How It's Best Learned
+Keep a two-column ledger for 1969–1979. On one side, list agreements and contacts: Nixon in Beijing and Moscow and the SALT I and ABM treaties (1972), and the Helsinki Accords (1975). On the other, list continued rivalry: Angola (1975), the Horn of Africa (1977–78), and Afghanistan (1979). Then judge whether détente worked, once against "continued escalation" and once against "a harder line."
+
+## Common Misconceptions
+- Détente was purely a U.S.–Soviet affair. (European initiatives also eased East–West tension in these years, above all West German Chancellor Willy Brandt's Ostpolitik toward the Soviet bloc.)
+- SALT I cut the number of nuclear weapons. (SALT I capped missile launchers but did not reduce arsenals. It did not limit warheads per missile, so warhead totals kept rising as both sides added multiple-warhead missiles.)
+- Détente meant the superpowers stopped competing. (Both sides kept backing rival forces in the Middle East, Africa and Asia throughout the 1970s.)
+- Détente collapsed suddenly in 1979. (Support was eroding well before Afghanistan. In 1974, for example, Congress tied U.S. trade benefits to Soviet emigration policy through the Jackson–Vanik amendment.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 A second wave of industrialization (ca. 1870-1914) harnessed electricity, chemical processes, and steel production at scale, amplifying industrial capacity and enabling new industries like petrochemicals and electrical power. This wave intensified competition for resources and markets among industrializing nations, creating economic pressures that fueled imperial expansion. Technological acceleration also increased military capability, contributing to arms races and the conditions for global conflict.
 
+## How It's Best Learned
+Compare two factory floor plans: one from the 1850s, where a single steam engine drives every machine through overhead shafts and belts, and one from the 1920s, where each machine has its own electric motor. List what changes in layout, location and work. Then trace ammonia from the Haber-Bosch process into both fertilizer and wartime explosives to see one technology serve peace and war.
+
+## Common Misconceptions
+- Electric motors replaced steam in factories as soon as they appeared. (Adoption took decades, and the largest gains came only when factories were redesigned around separate motors for each machine.)
+- Edison invented the electric light by himself. (Several inventors built incandescent lamps. Edison's team made a practical long-lasting bulb and a whole system to generate and deliver power.)
+- Bessemer invented steel. (Steel had been made for centuries. The Bessemer converter made it cheap enough to produce in bulk.)
+
 ## Questions
 
 ```yaml
@@ -72,7 +80,7 @@ A second wave of industrialization (ca. 1870-1914) harnessed electricity, chemic
 
 From your study of the first Industrial Revolution, you know that Britain's industrialization (ca. 1760–1840) was driven primarily by **steam, coal, and textiles**: a new energy source (steam power) applied to mechanized production concentrated in factories. The Second Industrial Revolution that followed from roughly 1870 to 1914 was different in kind, not just scale. Its key technologies — electricity, synthetic chemistry, and Bessemer steel — enabled entirely new industries rather than simply speeding up existing ones, and it spread across multiple nations simultaneously rather than originating in one country.
 
-**Electricity** was the central technology. Edison's direct current and Tesla/Westinghouse's alternating current infrastructure made it possible to transmit energy over distance — separating the point of power generation from the point of use for the first time. This was revolutionary: a factory no longer had to be built next to a river or coal mine. Electric motors replaced steam in factories; electric light extended the working day and transformed urban life; the telegraph and telephone accelerated communications across imperial networks. The electrical industry itself created new corporate forms — the large research-and-development laboratory (Bell Labs, GE's Menlo Park) — institutionalizing innovation as a process rather than leaving it to individual inventors.
+**Electricity** was the central technology. Edison's direct current and Tesla/Westinghouse's alternating current infrastructure made it possible to transmit energy over distance — separating the point of power generation from the point of use for the first time. This was revolutionary: a factory no longer had to be built next to a river or coal mine. Electric motors replaced steam in factories; electric light extended the working day and transformed urban life; the telegraph and telephone accelerated communications across imperial networks. The electrical industry itself created new corporate forms — the large research-and-development laboratory (Edison's Menlo Park, later GE's laboratory and Bell Labs) — institutionalizing innovation as a process rather than leaving it to individual inventors.
 
 **Steel and synthetic chemistry** completed the picture. The Bessemer converter made high-quality steel cheap enough to build railways, bridges, and warships at scale previously impossible. **Synthetic dye and fertilizer chemistry**, pioneered largely in Germany, created the modern chemical industry and — critically — the **Haber-Bosch process** for fixing atmospheric nitrogen, which would eventually enable industrial-scale food production. Germany's dominance in chemistry and electrical manufacturing gave it a structural economic advantage that alarmed Britain, which had led the first industrial wave but was now being overtaken in cutting-edge sectors.
 

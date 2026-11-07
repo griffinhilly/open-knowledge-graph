@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 At Potsdam (July 1945), Allied leaders finalized occupation of defeated Germany, with Truman replacing the deceased Roosevelt. They confirmed the four-power occupation zones, agreed on demilitarization and denazification, set reparations policies, and confirmed Poland's westward shift. The Potsdam Conference established the framework for post-war German division and European order, though Soviet-Western disagreements over reparations, Polish borders, and Eastern European influence already foreshadowed Cold War conflict. The conference ended in ambiguity, with fundamentally incompatible visions of the postwar world left unresolved.
 
+## How It's Best Learned
+Read the Potsdam reparations clause first and predict what it will do to the four zones. Then fill in a grid with one row per zone and columns for 1945, 1948 and 1949, tracking reparations taken, currency and political parties. Comparing the rows shows administrative lines turning into a border. A separate map of Poland's westward shift ties the expulsions to the new frontier.
+
+## Common Misconceptions
+- France helped decide the Potsdam terms. (France was not at the conference, though it had been given an occupation zone and a seat on the Control Council.)
+- Potsdam split Germany into two states. (It set up four zones under joint control and called for treating Germany as one economic unit. Two separate German states appeared only in 1949.)
+- Potsdam settled Poland's western border for good. (The Oder-Neisse line was left pending a final peace settlement, and a united Germany confirmed it by treaty only in 1990.)
+
 ## Questions
 
 ```yaml

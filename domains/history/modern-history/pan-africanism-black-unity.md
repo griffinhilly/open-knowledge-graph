@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Pan-Africanism united Africans and the African diaspora around shared race, history, and struggle against colonialism and racism. Leaders like Garvey, Nkrumah, and Du Bois envisioned African solidarity, cultural pride, and political independence. Pan-Africanism shaped decolonization movements, civil rights organizing, and Afrocentric intellectual traditions.
 
+## How It's Best Learned
+Build a timeline that moves between the diaspora and the continent: the 1900 Pan-African Conference in London, Garvey's movement in the 1920s, the 1945 Manchester Congress, Ghana's independence in 1957, and the OAU in 1963. For each event, note where it met, who led it and what it demanded. The shift from equal rights demands to independence and union shows up in the demands column.
+
+## Common Misconceptions
+- Pan-Africanism started in Africa and spread outward. (Much early organizing took place in the diaspora, in places such as London, the Caribbean and the United States, before independence movements carried it into African politics.)
+- Pan-Africanism had one agreed program. (Leaders disagreed sharply, from Du Bois against Garvey in the 1920s to the split among new African states over fast political union versus loose cooperation.)
+- Pan-Africanism ended once African countries became independent. (It continued in the OAU, its successor the African Union, and diaspora cultural and political movements.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The atomic bombings of Hiroshima and Nagasaki demonstrated unprecedented destructive power and introduced nuclear weapons as a permanent feature of international relations. The development of nuclear arsenals by the Soviet Union and other powers created a new strategic logic based on deterrence through mutual vulnerability. Nuclear weapons transformed military strategy, international relations, and perceptions of existential risk, becoming a defining feature of Cold War competition.
 
+## How It's Best Learned
+Build a timeline from 1945 to 1962 with four markers: Hiroshima, the first Soviet test in 1949, hydrogen bombs and long-range missiles in the 1950s, and the Cuban Missile Crisis. At each marker, write what each superpower could do to the other and what that left as a sensible strategy. The shift from winning a war to preventing one becomes visible step by step.
+
+## Common Misconceptions
+- An atomic bomb is a much bigger conventional bomb. (Besides blast and fire, nuclear weapons cause radiation sickness and fallout that harm people long after the explosion.)
+- The United States held a nuclear monopoly for a long time. (The Soviet Union tested its first atomic bomb in 1949, four years after Hiroshima.)
+- Nuclear deterrence stopped nuclear powers from fighting wars. (It discouraged direct war between them, but nuclear powers still fought in Korea, Vietnam and other conflicts.)
+
 ## Questions
 
 ```yaml

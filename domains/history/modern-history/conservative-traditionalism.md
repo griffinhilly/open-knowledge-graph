@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Conservatism arose as a reaction to Enlightenment rationalism and revolutionary upheaval, valuing tradition, hierarchy, and organic social development. Conservatives like Burke argued that institutions evolved gradually and that rapid change risked instability. Modern conservatism balanced tradition with adaptation, opposing both radical revolution and radical innovation.
 
+## How It's Best Learned
+Read a short passage from Burke's *Reflections* beside one from Thomas Paine's *Rights of Man*, which was written as a reply. List what each writer says about inherited institutions, rights and the power of reason. Then sort a few real changes, such as Britain's Reform Act of 1832 and France's abolition of the monarchy in 1792, into "reform" or "revolution" as Burke would judge them, and explain each choice.
+
+## Common Misconceptions
+- Conservatives oppose all change. (Burke accepted gradual reform and wrote that "a state without the means of some change is without the means of its conservation." His target was wholesale redesign from abstract principles.)
+- All conservatives wanted to restore the world before 1789. (Reactionaries such as Joseph de Maistre sought to undo the Revolution's legacy, while Burkean conservatives aimed to preserve and adjust existing institutions.)
+- Conservatism has always meant free-market economics. (Many early conservatives distrusted commerce and industry that broke up traditional communities. The alliance between conservatism and free-market economics formed later and differs from country to country.)
+
 ## Questions
 
 ```yaml
