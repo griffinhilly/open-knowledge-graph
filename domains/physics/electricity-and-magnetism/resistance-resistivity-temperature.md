@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Resistance R = ρL/A, where ρ is resistivity (material property), L is length, A is cross-sectional area. Resistivity depends on temperature: ρ(T) ≈ ρ₀(1 + α(T − T₀)). Resistance converts electrical energy to heat (Joule heating).
 
+## How It's Best Learned
+Do two short calculations with copper (ρ ≈ 1.7×10⁻⁸ Ω·m, α ≈ 0.0039 per °C). A 1 m wire of 1 mm² cross-section has R = ρL/A ≈ 0.017 Ω. A copper coil of 10.0 Ω at 20 °C, warmed to 70 °C, has R ≈ 10.0 × (1 + 0.0039 × 50) ≈ 12.0 Ω. Then compare with an NTC thermistor, a semiconductor part whose resistance falls as it warms.
+
+## Common Misconceptions
+- A thicker wire has more resistance because it contains more material. (A larger cross-section gives the current more parallel paths, so R = ρL/A falls as A grows.)
+- Two wires of the same metal have the same resistance. (They share the same resistivity. Their resistances differ if their lengths or cross-sections differ.)
+- The formula ρ₀(1 + α(T − T₀)) works at any temperature. (It is a linear approximation that works over modest ranges. Over large ranges, and at very low temperatures, the resistivity of metals departs from a straight line.)
+
 ## Questions
 
 ```yaml

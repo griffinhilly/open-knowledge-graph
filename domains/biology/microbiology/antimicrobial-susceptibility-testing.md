@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Antimicrobial susceptibility testing (AST) determines the minimum inhibitory concentration (MIC) of drugs against bacterial isolates using agar diffusion (Kirby-Bauer), broth microdilution, or automated systems. Results guide clinical treatment and surveillance. Resistance patterns inform epidemiology and public health responses.
 
+## How It's Best Learned
+Read a mock dilution row first: wells at 16, 8, 4, 2, 1, 0.5 and 0.25 μg/mL, with growth only in the 0.5 and 0.25 wells, give an MIC of 1 μg/mL. Compare that value with a made-up breakpoint to call the isolate susceptible or resistant. Then draw a disk on a plate with its falling concentration gradient to see why the zone edge sits where the concentration drops below the MIC.
+
+## Common Misconceptions
+- A large zone of inhibition means the bacterium is resistant. (A large zone means growth stopped far from the disk, at low drug concentration, which points to susceptibility.)
+- A low MIC number means the drug is weak. (A low MIC means less drug is needed to stop growth, so the isolate is more susceptible to that drug.)
+- An MIC value means the same thing for every drug and every infection site. (The MIC is read against the breakpoint for that drug and organism, which reflects the concentrations safe dosing can reach.)
+- Zone diameters from different antibiotics can be ranked directly against each other. (Drugs diffuse through agar at different rates, so each zone is read against that drug's own interpretive chart.)
+
 ## Questions
 
 ```yaml

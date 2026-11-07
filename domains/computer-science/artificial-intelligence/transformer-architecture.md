@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Transformers replace RNNs with self-attention and feedforward layers, enabling parallel sequence processing. Positional encodings inject order information. Encoder-decoder structure processes inputs and generates outputs autoregressively without recurrence.
 
+## How It's Best Learned
+Compute one self-attention step by hand for three tokens with 2D vectors a = (1, 0), b = (0, 1), c = (1, 1), using each vector as its own query, key and value. For token a, the scaled scores are 0.71, 0 and 0.71, giving softmax weights of about 0.40, 0.20 and 0.40. Then reorder the tokens and recompute to see that a's output does not change until positional encodings are added.
+
+## Common Misconceptions
+- Transformers generate all output tokens at once because they have no recurrence. (Training runs over all positions in parallel, but generation is still autoregressive: each new token is produced after the ones before it.)
+- Self-attention knows word order on its own. (Without positional information, permuting the input tokens only permutes the outputs. Order has to be injected through positional encodings.)
+- Every transformer has both an encoder and a decoder. (The original design did, but many models use only one part, such as BERT with an encoder only and GPT with a decoder only.)
+- The attention layers do all the work and the feedforward layers are minor. (The position-wise feedforward layers hold a large share of the parameters and apply a nonlinear transform to each token after attention mixes them.)
+
 ## Questions
 
 ```yaml

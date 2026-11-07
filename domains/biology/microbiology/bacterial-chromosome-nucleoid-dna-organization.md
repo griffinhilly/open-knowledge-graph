@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bacterial chromosomes are typically single, circular DNA molecules supercoiled and organized into domains by histone-like proteins. The nucleoid region occupies 10–20% of cell volume but contains densely packed DNA. Unlike eukaryotes, bacteria lack histones and nuclear membranes, allowing rapid transcription and translation.
 
+## How It's Best Learned
+Begin with the size problem: divide 1.5 mm of DNA by a 2 μm cell to get about 750-fold. Then twist a closed loop of rubber tubing until it coils on itself to see supercoiling, and pinch it into sections to model topological domains. Cutting one section relaxes only that loop, which shows why domains protect the rest of the chromosome.
+
+## Common Misconceptions
+- The bacterial chromosome floats loose in the cytoplasm as a tangle. (It is compacted into an organized nucleoid by supercoiling, domain barriers and nucleoid-associated proteins.)
+- No nuclear membrane means the nucleoid has no structure. (The nucleoid is a defined region with domains, though no membrane surrounds it.)
+- Bacterial nucleoid proteins are a simpler kind of histone. (Proteins such as HU, H-NS and Fis do a similar job, but they are unrelated in structure and bend or bridge DNA instead of forming histone spools.)
+- Supercoiling only serves to pack DNA. (Negative supercoiling also makes it easier to separate the strands for replication and transcription.)
+
 ## Questions
 
 ```yaml

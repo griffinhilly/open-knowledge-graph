@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 World literature scholarship grapples with how texts travel, translate, and get canonized across linguistic and cultural boundaries. Translation is never transparent—it involves gains and losses, choices that privilege certain meanings. Ethical engagement with world literature requires attention to what translation excludes, how power shapes circulation, and how to read responsibly across difference.
 
+## How It's Best Learned
+Take one short poem with several published English versions, such as Li Bai's "Quiet Night Thoughts", which turns on the moon. Line the versions up and mark each place they diverge: what was kept, explained, or replaced. Then read each edition's introduction and cover and note what it tells the reader to expect from the source culture. The exercise ties word-level choices to the framing around them.
+
+## Common Misconceptions
+- A translation that changes the source as little as possible is neutral. (Every choice, including leaving an allusion unexplained, rests on assumptions about the text and the reader. Minimal change still shapes what the reader can see.)
+- The translated books that reach a global readership are the ones most valued at home. (Circulation depends on publishers' expectations, markets, and the supply of translators. Widely translated texts may not be the ones most read or prized in their home culture.)
+- Because translation loses so much, a responsible reader should avoid reading in translation. (The field asks readers to stay aware of mediation while they read. That awareness is a tool for reading more honestly.)
+- Covers, introductions, and other paratexts sit outside the work and do not affect interpretation. (They set expectations before reading begins, and they often frame the source culture for the target audience.)
+
 ## Questions
 
 ```yaml

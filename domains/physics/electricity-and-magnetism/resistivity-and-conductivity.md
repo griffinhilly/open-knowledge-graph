@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Resistivity ρ quantifies how strongly a material opposes current flow. Conductivity σ = 1/ρ. The resistance of a uniform conductor is R = ρL/A where L is length and A is area. Resistivity depends on temperature, composition, and can be nonlinear at high fields. It is a fundamental material property independent of shape.
 
+## How It's Best Learned
+Place copper, silicon and glass on one logarithmic resistivity axis, then mark the metal, semiconductor and insulator ranges. Then size a part: a 10 Ω resistor made from 1 mm² copper wire needs L = RA/ρ = (10 × 10⁻⁶)/(1.7×10⁻⁸) ≈ 590 m. Copper's conductivity is σ = 1/ρ ≈ 5.9×10⁷ S/m. The long length shows why most resistors are made from materials with much higher resistivity.
+
+## Common Misconceptions
+- Resistivity is measured in ohms per meter. (Rearranging R = ρL/A gives ρ = RA/L, so the unit is the ohm-meter, Ω·m.)
+- Conductivity and conductance are the same quantity. (Conductivity σ, in S/m, belongs to the material. Conductance G = 1/R, in siemens, belongs to a particular object and depends on its shape.)
+- A material's resistivity is a fixed number. (Resistivity changes with temperature, impurities and, in semiconductors, doping. A handbook value applies to stated conditions.)
+- Cooling any metal far enough drives its resistance to zero. (Many metals, including copper, keep a small residual resistivity from impurities and defects. Zero resistance appears in superconductors below their critical temperature.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Resistivity ρ quantifies how strongly a material opposes current flow. Conducti
     - "The student should compare conductance, not resistance, when evaluating material quality"
     - "Resistivity only differs between metals and non-metals, not within the same category"
   answer: 1
-  explanation: "R = ρL/A separates material properties (ρ) from geometry (L/A). A tiny copper wire and a massive silicon block can have the same resistance if their L/A ratios compensate for the ~10²⁰ difference in resistivity. Same resistance tells you about the circuit element as a whole; resistivity tells you something intrinsic about the material regardless of shape. This is why engineers select materials based on resistivity, not resistance — a material spec is geometry-independent."
+  explanation: "R = ρL/A separates material properties (ρ) from geometry (L/A). A tiny copper wire and a massive silicon block can have the same resistance if their L/A ratios compensate for the ~10¹⁰ difference in resistivity. Same resistance tells you about the circuit element as a whole; resistivity tells you something intrinsic about the material regardless of shape. This is why engineers select materials based on resistivity, not resistance — a material spec is geometry-independent."
 
 - question: "A copper wire of length L and cross-sectional area A has resistance R. It is replaced by a copper wire of length 2L and cross-sectional area A/2. What is the new resistance?"
   type: multiple-choice
@@ -48,10 +57,10 @@ Resistivity ρ quantifies how strongly a material opposes current flow. Conducti
   answer: 2
   explanation: "From R = ρL/A, resistance is proportional to L and inversely proportional to A. Doubling L doubles R (longer path, more resistance). Halving A also doubles R (narrower cross-section, less room for current). Both changes increase resistance, so they compound: new R = ρ(2L)/(A/2) = 4ρL/A = 4R. A common error is thinking the changes 'cancel' because one increases length and one decreases area — but both changes increase resistance, they don't oppose each other."
 
-- question: "A piece of copper wire and a silicon semiconductor can have the same measured resistance even though their resistivities differ by a factor of roughly 10²⁰."
+- question: "A piece of copper wire and a silicon semiconductor can have the same measured resistance even though their resistivities differ by a factor of roughly 10¹⁰."
   type: true-false
   answer: true
-  explanation: "Yes — because R = ρL/A, the geometry (the ratio L/A) can compensate for any difference in ρ. To match the resistance of a 1 cm copper wire, a silicon sample would need an L/A ratio about 10²⁰ times smaller (much shorter or much thicker). While impractical at extremes, the principle is sound: resistance is a property of the specific physical object, while resistivity is a property of the material. Two objects with the same R can be made of completely different materials."
+  explanation: "Yes — because R = ρL/A, the geometry (the ratio L/A) can compensate for any difference in ρ. To match the resistance of a 1 cm copper wire, a silicon sample would need an L/A ratio about 10¹⁰ times smaller (much shorter or much thicker). While impractical at extremes, the principle is sound: resistance is a property of the specific physical object, while resistivity is a property of the material. Two objects with the same R can be made of completely different materials."
 
 - question: "When temperature rises, both metals and semiconductors become better conductors, because higher temperatures increase the kinetic energy of electrons and allow them to move more freely."
   type: true-false

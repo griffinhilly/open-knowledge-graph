@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Resistors in series carry the same current; voltages add: V_total = IR₁ + IR₂ + ... and R_eq = R₁ + R₂ + .... Resistors in parallel have the same voltage; currents add: I_total = V/R₁ + V/R₂ + ... and 1/R_eq = 1/R₁ + 1/R₂ + .... Complex networks are simplified by repeatedly combining series and parallel sections or using Kirchhoff's laws.
 
+## How It's Best Learned
+Reduce one network step by step, redrawing it after each step. Take 6 Ω in series with a group made of 6 Ω in parallel with (2 Ω + 4 Ω). The 2 Ω and 4 Ω make 6 Ω, the two 6 Ω branches make 3 Ω, and the total is 9 Ω. On 18 V the current is 2 A, and the powers 24 + 6 + 2 + 4 W add to 36 W.
+
+## Common Misconceptions
+- Resistors drawn next to each other are in parallel, and resistors drawn in a line are in series. (Series means the same current with no junction between them. Parallel means both ends share the same two nodes. The layout on the page does not decide it.)
+- Current gets used up along a series chain, so the last resistor gets less. (The same current flows through every element in series. The voltage drops add along the chain.)
+- Two equal resistors in parallel give their average. (They give half of either one. Two 4 Ω resistors in parallel make 2 Ω.)
+- A resistor with a plain wire connected across it still carries some current. (An ideal wire holds both ends at the same potential, so the resistor has zero voltage across it and carries no current.)
+
 ## Questions
 
 ```yaml

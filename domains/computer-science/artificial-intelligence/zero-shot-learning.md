@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Zero-shot learning classifies unseen classes by leveraging semantic embeddings or attribute descriptions shared across seen and unseen classes. A model trained on seen classes transfers knowledge to unseen classes through semantic space. This enables generalization beyond training classes without task-specific fine-tuning.
 
+## How It's Best Learned
+Work a two-attribute example on paper. Describe each class by (has hooves, has stripes): horse (1, 0), tiger (0, 1), and the unseen class zebra (1, 1). Imagine attribute detectors trained only on horse and tiger images. A zebra photo should trigger both detectors, giving (1, 1), which matches zebra. Then ask what happens to an unseen class whose attribute vector duplicates a seen class.
+
+## Common Misconceptions
+- Zero-shot means the model was never trained. (The model is trained on seen classes and on a semantic space. "Zero" refers to having no examples of the classes tested at prediction time.)
+- A zero-shot model can recognize any class you can name. (It works only as well as the class descriptions or embeddings separate the unseen classes. Two classes with similar descriptions are likely to be confused.)
+- Accuracy on unseen classes alone tells you how well it will work in practice. (In real use, inputs come from both seen and unseen classes, and models tend to favor seen classes. Generalized zero-shot evaluation measures both together.)
+- Zero-shot learning and few-shot learning are the same idea. (Few-shot learning gives the model a small number of labeled examples of each new class. Zero-shot learning gives it none, only a description.)
+
 ## Questions
 
 ```yaml
@@ -44,12 +53,12 @@ Zero-shot learning classifies unseen classes by leveraging semantic embeddings o
   answer: 1
   explanation: "A conventional classifier's output layer has a fixed number of neurons — one per training class. There is no mechanism for predicting a class not present during training. Zero-shot classifiers replace fixed output slots with a semantic space: any class that has a semantic embedding (word vector, attribute vector) can be queried at test time, regardless of whether examples of that class were in the training set. This architectural difference is what enables generalization to unseen classes."
 
-- question: "Zero-shot learning means the model receives zero training examples in total — it performs classification without any training at most."
+- question: "Zero-shot learning means the model receives zero training examples in total — it performs classification without any training at all."
   type: true-false
   answer: false
   explanation: "This is the most common misconception about zero-shot learning. The 'zero shots' refers specifically to zero examples of the *unseen* classes — the model is heavily trained on *seen* classes and on the semantic embedding space. The model learns from seen-class examples how to project inputs into semantic space; zero-shot generalization is then possible because unseen classes already have semantic embeddings that position them meaningfully in that space. Zero-shot learning requires substantial training; what it avoids is training on the specific classes encountered at test time."
 
-- question: "In generalized zero-shot learning, a model that always predicts seen classes is likely to outperform a model that treats seen and unseen classes equally, because seen classes have richer learned representations."
+- question: "In generalized zero-shot learning, models tend to be biased toward predicting seen classes, even for inputs that come from unseen classes, because seen classes have richer learned representations."
   type: true-false
   answer: true
   explanation: "This is precisely why generalized zero-shot learning is harder than standard zero-shot learning. When test examples can come from either seen or unseen classes, the model's projection function — optimized on seen-class examples — creates richer, more confident representations for seen classes. Unseen class embeddings, derived purely from semantic descriptions without any training signal, may be less precisely positioned. The result is a strong bias toward predicting seen classes, even for inputs from unseen classes. Calibration techniques and transductive methods are needed to correct this bias."

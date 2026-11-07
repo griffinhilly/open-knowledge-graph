@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Trauma theory examines how catastrophic experience resists narrative representation. Trauma survivors cannot tell coherent stories; memory is fragmented, repetitive, intrusive. Literature addressing trauma must grapple with these impossibilities—failing to represent the event, circling around it, letting readers witness without fully knowing. Ethical criticism attends to gaps between what happened and what can be said.
 
+## How It's Best Learned
+Track the infanticide in Morrison's *Beloved* across the novel. Each time the event comes up, log who is telling it, how much is said, and what is left out. Then compare a short account that tells the same event once, in order, from start to finish. The contrast shows what repetition and gaps do. Finish by writing a paragraph that reads one silence in the novel as evidence rather than as a flaw.
+
+## Common Misconceptions
+- Fragmented form in trauma writing is a stylistic experiment. (Trauma theory reads repetition, gaps, and broken chronology as the form registering how traumatic memory returns. The form carries part of the meaning.)
+- A good reader of testimony should aim to understand and feel exactly what the survivor felt. (The witnessing model asks the reader to hold testimony without claiming full knowledge or equal suffering. Respecting that gap is part of the ethical stance.)
+- Only survivors can write trauma literature. (The theory's critique targets form, such as false closure, rather than the author's identity. *Beloved*, written long after slavery ended, is a central text in the field.)
+- Literary trauma theory is the same as clinical psychology of trauma. (The Caruth tradition draws on psychoanalysis and psychiatry, but it is a model for reading texts. Its claims about memory are debated, including by critics within literary studies.)
+
 ## Questions
 
 ```yaml

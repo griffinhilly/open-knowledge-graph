@@ -24,7 +24,16 @@ status: validated
 # Bacterial Flagellar Motor and Rotation Mechanics
 
 ## Core Idea
-The bacterial flagellar motor is powered by the proton-motive force across the cell membrane, rotating the flagellar filament at speeds up to 100,000 rpm. The motor consists of a rotor (membrane-embedded proteins) and stator (FliG, FliM, FliN proteins) that interact with the potential across the membrane, converting electrochemical energy into mechanical rotation.
+The bacterial flagellar motor is powered by the proton-motive force across the cell membrane, rotating the flagellar filament at speeds up to 100,000 rpm. The motor consists of a rotor (including the FliG, FliM, FliN proteins) and stator (membrane-embedded MotA/MotB proteins) that interact with the potential across the membrane, converting electrochemical energy into mechanical rotation.
+
+## How It's Best Learned
+Draw the motor in cross-section through the envelope, from the cytoplasmic C ring up through the membrane and peptidoglycan to the hook and filament. Mark the parts that turn and the parts anchored to the cell wall, then trace a proton's path from outside to inside through a stator channel. Compare it side by side with kinesin stepping along a microtubule: rotation versus walking, ion flow versus ATP.
+
+## Common Misconceptions
+- The filament itself is the motor. (The filament is a passive propeller; torque is made at the base, in the motor embedded in the envelope, and passed through the hook.)
+- The motor burns ATP like myosin or kinesin. (It is driven by ions flowing down their gradient, usually protons and in some species sodium ions.)
+- When the motor reverses, the bacterium backs up. (In E. coli, clockwise rotation breaks up the flagellar bundle and the cell tumbles in place before setting off in a new direction.)
+- The motor always runs at a fixed torque. (It can add or release stator units to change torque as the load on the filament changes.)
 
 ## Questions
 

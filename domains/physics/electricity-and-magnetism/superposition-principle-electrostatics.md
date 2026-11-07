@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The electric field due to multiple charges is the vector sum of the fields due to each individual charge. This fundamental principle enables calculation of fields for arbitrary charge distributions by integrating contributions of infinitesimal charge elements. It reflects the linearity of Maxwell's equations and is one of the most powerful tools in electrostatics.
 
+## How It's Best Learned
+Put +q at (−a, 0) and +q at (a, 0), and find E at (0, y) by components. The x-parts cancel and the y-parts add, giving E_y = 2kqy/(a² + y²)^(3/2). Check the limits: zero at y = 0, and 2kq/y² far away. Then make the right charge −q, and see the y-parts cancel while the x-parts add.
+
+## Common Misconceptions
+- Adding a new charge changes the fields that the other charges produce. (For charges held fixed in place, each one's field stays the same. Only the total field changes, by the new charge's contribution.)
+- Potentials from several charges must be combined as vectors, like fields. (Potential is a scalar. The total is the algebraic sum of the kq/r terms, with their signs.)
+- Field energies superpose in the same way that fields do. (Energy density depends on E², so the energy of the combined field includes cross terms. It is generally not the sum of the separate energies.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ The electric field due to multiple charges is the vector sum of the fields due t
 - question: "When calculating the electric field from a continuous charge distribution, the contributions from different infinitesimal charge elements dq are added as vectors."
   type: true-false
   answer: true
-  explanation: "True. Each infinitesimal element dq contributes a tiny field dE in a specific direction determined by the geometry. The total field E = ∫ dE is a vector integral — you must integrate each component separately. The payoff is that symmetry often kills whole components: in a uniformly charged ring, the components along the ring's axis from opposite sides cancel, leaving only the axial component to integrate. If you integrated magnitudes, you'd lose this cancellation and get the wrong answer."
+  explanation: "True. Each infinitesimal element dq contributes a tiny field dE in a specific direction determined by the geometry. The total field E = ∫ dE is a vector integral — you must integrate each component separately. The payoff is that symmetry often kills whole components: in a uniformly charged ring, the components perpendicular to the ring's axis from opposite sides cancel, leaving only the axial component to integrate. If you integrated magnitudes, you'd lose this cancellation and get the wrong answer."
 
 - question: "The total electric field at a point due to two charges equals the scalar (arithmetic) sum of the magnitudes of the two individual fields at that point."
   type: true-false

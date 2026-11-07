@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Text classification assigns documents to predefined categories (spam, sentiment, topic, intent). Approaches range from TF-IDF with logistic regression to RNNs and Transformers. Class imbalance, large vocabularies, and variable document lengths are common challenges. Transfer learning from pretrained language models (BERT, GPT) dramatically improves performance.
 
+## How It's Best Learned
+Build a TF-IDF plus logistic regression baseline on a small labeled set, such as product reviews, before trying a neural model. Print the highest-weighted words for each class and read a few misclassified examples. Feed it pairs like "good" and "not good" to see where word order matters. Then fine-tune a pretrained model on the same split and compare per-class precision and recall.
+
+## Common Misconceptions
+- Bag-of-words models are obsolete, so I should start with a Transformer. (A TF-IDF linear model is fast, easy to inspect, and often strong on topic or spam tasks. It gives a baseline that tells you whether a larger model is worth its cost.)
+- High accuracy means the classifier works. (On imbalanced data, a model can score high accuracy by predicting the majority class. Per-class precision and recall show whether it finds the rare class.)
+- A fine-tuned language model understands the categories the way a person does. (It learns patterns that predict the labels in its training data. It can rely on surface cues and fail when the wording or domain shifts.)
+- Each document gets exactly one label. (Many tasks are multi-label, such as tagging a news story with several topics. These are usually handled with a separate yes-or-no decision per label.)
+
 ## Questions
 
 ```yaml

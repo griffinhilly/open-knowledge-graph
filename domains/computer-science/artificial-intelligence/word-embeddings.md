@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Word embeddings map words to dense vectors capturing semantic relationships. Word2Vec (Skip-gram, CBOW) learns via context prediction; GloVe combines local and global statistics. Embeddings enable arithmetic operations and transfer to downstream tasks.
 
+## How It's Best Learned
+Start by comparing one-hot vectors with dense ones: compute the cosine similarity of "cat" and "kitten" in each and see that one-hot gives zero. Then load a set of pretrained vectors and list the nearest neighbors of a few words, including an ambiguous one like "bank" and an adjective like "hot". Finish by running analogy queries and checking which ones fail.
+
+## Common Misconceptions
+- Words with close vectors mean the same thing. (Closeness reflects similar contexts. Antonyms such as "hot" and "cold" appear in similar contexts and often sit close together.)
+- Each meaning of a word gets its own vector. (Word2Vec and GloVe give one vector per word form, so "bank" mixes its river and money senses. Contextual models produce a different vector for each use.)
+- Vector arithmetic solves analogies reliably. (Many analogy queries fail, and standard evaluations exclude the input words from the candidate answers, since the nearest vector is often one of them.)
+- The individual dimensions of an embedding stand for features like "gender" or "size". (Single coordinates usually have no clear meaning. Relationships tend to show up as directions spread across many dimensions.)
+
 ## Questions
 
 ```yaml

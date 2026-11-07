@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Ohm's law states V = IR, relating voltage across a resistor to current through it and resistance R. Resistors dissipate power P = I²R = V²/R. Ideal wires have R = 0; ideal insulators have R → ∞.
 
+## How It's Best Learned
+Measure current against voltage for a fixed resistor and for a small filament bulb, then plot both. The resistor gives a straight line through the origin, and the bulb's curve bends as the filament heats. Then check one case three ways: 12 V across 60 Ω gives I = 0.2 A, and IV, I²R and V²/R all give 2.4 W.
+
+## Common Misconceptions
+- Every element obeys Ohm's law, because R = V/I. (You can compute V/I for any element. Ohm's law holds when that ratio stays constant as the voltage changes, which is false for bulbs and diodes.)
+- A resistor uses up current, so less current leaves than enters. (The same current enters and leaves. The resistor converts electrical energy into heat.)
+- A larger resistance always dissipates more power. (At fixed voltage, P = V²/R, so a larger R dissipates less. At fixed current, P = I²R, so a larger R dissipates more.)
+
 ## Questions
 
 ```yaml

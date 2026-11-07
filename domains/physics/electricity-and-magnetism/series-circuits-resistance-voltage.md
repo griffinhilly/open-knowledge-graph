@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In series circuits, the same current flows through all elements. Total resistance is R_total = R₁ + R₂ + .... Voltage divides among resistors proportionally: V_i = I·R_i. Series circuits are useful for current control and voltage distribution across multiple elements.
 
+## How It's Best Learned
+Build 1 kΩ, 2 kΩ and 6 kΩ in series on 9 V and measure around the loop. The current is 1 mA at every point, and the drops of 1, 2 and 6 V add to 9 V. Then test a divider under load: 1 kΩ and 2 kΩ on 9 V give 6 V, but a 2 kΩ load across the 2 kΩ resistor pulls the output down to 4.5 V.
+
+## Common Misconceptions
+- The resistor nearest the battery's positive terminal gets the largest share of the voltage. (The order of series resistors does not matter. Each drop depends only on that resistor's value and the shared current.)
+- The largest resistor in a series chain dissipates the least power because it resists the current most. (Every resistor carries the same current, so P = I²R makes the largest resistor dissipate the most power.)
+- A voltage divider keeps its output voltage when you connect a load to it. (The load sits in parallel with the resistor it is connected across and lowers the combined resistance, so the output falls. The output stays close to its unloaded value when the load resistance is much larger than the divider resistors.)
+
 ## Questions
 
 ```yaml

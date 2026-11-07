@@ -35,6 +35,12 @@ Transfer learning reuses features learned on large source tasks (e.g., ImageNet)
 ## How It's Best Learned
 Use a pretrained ImageNet model and fine-tune it on a small target dataset, comparing final accuracy with training from scratch to see transfer learning benefits.
 
+## Common Misconceptions
+- Transfer learning only works when the new task uses the same classes as the original one. (The final classification layer is replaced for the new task. What carries over is the learned feature hierarchy.)
+- Fine-tuning means training the pretrained network again with the usual learning rate. (A high learning rate can wipe out the pretrained features. Fine-tuning usually uses a smaller rate, and often freezes some layers.)
+- Pretrained features help equally on any target domain. (The benefit shrinks as the target data looks less like the source data. Distant domains need more layers retrained and more target data.)
+- Freezing more layers is always safer. (Freezing too much can leave the model unable to adapt to the target task, which causes underfitting. The right amount depends on data size and domain similarity.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 RC charging: Q(t) = Q₀(1 − e^(−t/RC)), with time constant τ = RC. RC discharging: Q(t) = Q₀e^(−t/RC). Voltage and current similarly decay exponentially. Time constant determines how quickly the circuit reaches steady state.
 
+## How It's Best Learned
+Derive the charging solution yourself. KVL gives ε − R dQ/dt − Q/C = 0, which separates into dQ/(Cε − Q) = dt/(RC). Integrating with Q(0) = 0 gives Q = Cε(1 − e^(−t/RC)). Then read τ off a measured curve: the tangent at t = 0 reaches the final value at t = τ, and a discharge curve falls to about 37% at t = τ.
+
+## Common Misconceptions
+- A discharging capacitor loses the same amount of charge every second. (It loses the same fraction per unit time. In each interval of length τ, the charge falls to about 37% of its value at the start of that interval.)
+- During discharge, the current is I = dQ/dt. (If I is the current leaving the positive plate, then I = −dQ/dt. Dropping the minus sign gives a solution that grows instead of decaying.)
+- The time constant depends on the starting charge or the battery voltage. (τ = RC depends only on the resistance and capacitance. The starting charge or source voltage sets the scale of the curve, not its timing.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ RC charging: Q(t) = Q₀(1 − e^(−t/RC)), with time constant τ = RC. RC disc
   answer: false
   explanation: "Doubling R does double the time constant τ = RC — the circuit now charges more slowly. But the initial charging current I₀ = V/R is halved by doubling R. The statement says this 'halves' the current, which is actually true numerically, but the claim combines two separate effects as if they follow the same logic. More importantly, a common confusion is thinking τ increasing means the circuit reaches steady state faster. The opposite is true: τ doubling means the circuit takes twice as long to reach any given fraction of its final charge."
 
-- question: "At t = τ (one time constant) during RC discharge, what percentage of the initial charge remains on the capacitor?"
+- question: "At t = τ (one time constant) during RC discharge, half of the initial charge remains on the capacitor."
   type: true-false
   answer: false
   explanation: "At t = τ, Q(τ) = Q₀e^(−1) ≈ 0.368 Q₀, meaning about 37% of the initial charge remains — not 50%. A common misconception is that τ is the 'half-life.' The half-life of an RC discharge is t₁/₂ = τ ln(2) ≈ 0.693τ. The statement is false; after one time constant, roughly 63% has discharged, not 50%."

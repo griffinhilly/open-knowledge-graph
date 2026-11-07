@@ -28,7 +28,16 @@ status: validated
 # Fermentation Pathways and Metabolic End-Products
 
 ## Core Idea
-Fermentation regenerates NAD+ from NADH under anaerobic conditions, enabling continued ATP production despite oxygen absence. Lactic acid fermentation (Lactobacillus) produces lactate; ethanol fermentation (yeast) produces ethanol and CO₂. Mixed-acid fermentation produces diverse end-products (acetate, butyrate, methane) depending on organism and substrate. End-products are diagnostic markers and determine industrial applications (yogurt, cheese, brewing, biofuel production).
+Fermentation regenerates NAD+ from NADH under anaerobic conditions, enabling continued ATP production despite oxygen absence. Lactic acid fermentation (Lactobacillus) produces lactate; ethanol fermentation (yeast) produces ethanol and CO₂. Mixed-acid fermentation produces diverse end-products (acetate, formate, succinate, ethanol) depending on organism and substrate. End-products are diagnostic markers and determine industrial applications (yogurt, cheese, brewing, biofuel production).
+
+## How It's Best Learned
+Keep an NADH ledger for one glucose. Glycolysis makes 2 pyruvate, 2 ATP and 2 NADH. Lactate fermentation spends both NADH reducing 2 pyruvate to 2 lactate, and ethanol fermentation spends both reducing 2 acetaldehyde after releasing 2 CO₂. In each case the ledger returns to zero NADH, which shows that the end step exists to balance electrons.
+
+## Common Misconceptions
+- Fermentation is the same thing as anaerobic respiration. (Anaerobic respiration uses an electron transport chain with an outside acceptor such as nitrate; fermentation passes electrons to an organic molecule made in the pathway.)
+- The lactate or ethanol step is where fermentation makes its ATP. (In these two pathways the ATP comes from glycolysis; the final step regenerates NAD+.)
+- Fermentation happens only when oxygen is completely absent. (Some organisms ferment with oxygen present; lactic acid bacteria, for example, ferment whether or not oxygen is around.)
+- Ethanol and lactate are made as fuel for later. (They are waste products of NAD+ recycling, though some other organisms can use them as food.)
 
 ## Questions
 

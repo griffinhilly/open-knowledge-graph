@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Each antibiotic class targets specific bacterial molecules: cell wall transpeptidases (β-lactams), ribosomal rRNA/proteins (aminoglycosides, tetracyclines), DNA gyrase (fluoroquinolones). Bacteria develop resistance through target mutation, enzymatic inactivation (β-lactamase), efflux pump upregulation, or permeability reduction. New antibiotic strategies include modified drugs overcoming existing resistance, novel chemical classes, combination therapy, and immunotherapy targeting pathogens rather than growth inhibition.
 
+## How It's Best Learned
+Build a four-column table: target, drug class, why the drug spares human cells, and the resistance route seen most often for that target. Fill it for β-lactams, aminoglycosides, fluoroquinolones and sulfonamides. Then add a fifth column for the countermeasure, such as a β-lactamase inhibitor or a modified side chain, so each strategy links to the resistance it answers.
+
+## Common Misconceptions
+- Selective toxicity requires a target that human cells lack. (A target can also be one humans have in a different form, such as the 70S ribosome or bacterial topoisomerases.)
+- Clavulanate is an antibiotic that kills bacteria by itself. (Its job in the combination is to block β-lactamase so the partner β-lactam can reach its transpeptidase target.)
+- Two antibiotics together always work better than one. (Combinations reduce the odds of resistance when the drugs hit different targets, but some pairs interfere with each other's killing.)
+- A drug that works on gram-positive bacteria will work on gram-negative bacteria too. (The gram-negative outer membrane and its porins can keep some drugs from reaching their targets.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 SGD updates parameters using single examples or small batches instead of full datasets, enabling online learning and large-scale training. Mini-batch SGD balances gradient quality and efficiency. Momentum, Adam, and adaptive methods adjust learning rates per parameter.
 
+## How It's Best Learned
+Fit a one-variable linear regression on a few hundred points three ways: full-batch gradient descent, SGD with batch size 1, and mini-batches of 32. Plot the loss after each update and the path of the two parameters on a contour plot of the loss. Then add momentum on an elongated bowl such as f(x, y) = x² + 25y² and watch the zigzag shrink.
+
+## Common Misconceptions
+- A mini-batch gradient points in the wrong direction, so SGD is a rough approximation that only works by luck. (The mini-batch gradient is an unbiased estimate of the full gradient when examples are sampled at random. Its noise averages out over many updates.)
+- Adam has adaptive learning rates, so I do not need to tune the learning rate. (Adam still uses a global step size that scales every update. A poor choice can still make training slow or unstable.)
+- Bigger batches are always better because the gradient is more accurate. (Larger batches cost more per update and give fewer updates per epoch. Past some size, they can also hurt generalization.)
+- Momentum just makes the steps bigger. (Momentum averages recent gradients, so it grows steps in consistent directions and cancels oscillation in directions where the gradient keeps flipping sign.)
+
 ## Questions
 
 ```yaml

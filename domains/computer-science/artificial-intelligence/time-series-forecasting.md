@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Time series forecasting predicts future values based on historical patterns in sequentially-dependent data (stocks, weather, demand). RNNs, LSTMs, and Transformers capture temporal dependencies. Challenges include trend, seasonality, external variables, and non-stationarity. Evaluation requires careful temporal splitting to prevent data leakage.
 
+## How It's Best Learned
+Take a few years of a monthly series with a clear trend and yearly cycle, such as retail sales. Plot it, then decompose it into trend, seasonal and residual parts. Before fitting any model, score two baselines with walk-forward validation: last value, and same month last year. Then fit an LSTM or ARIMA model and keep it only if it beats both on the same folds.
+
+## Common Misconceptions
+- I can shuffle the rows and use ordinary k-fold cross-validation like any other dataset. (Shuffling lets the model train on observations that come after the ones it is tested on. Splits must keep training data earlier than test data.)
+- A deep model will beat simple methods because it can learn more complex patterns. (On short or well-behaved series, naive baselines and classical models are often hard to beat. A complex model has to earn its place against them.)
+- A good one-step-ahead forecast means the model forecasts well further out. (Errors compound as the horizon grows, so accuracy at a few steps out can be much worse. Evaluate at the horizon you will use.)
+- Any rise-and-fall pattern in the series counts as seasonality. (Seasonality repeats at a fixed, known period, such as each week or each year. Rises and falls of varying length, such as business cycles, are not seasonal.)
+
 ## Questions
 
 ```yaml

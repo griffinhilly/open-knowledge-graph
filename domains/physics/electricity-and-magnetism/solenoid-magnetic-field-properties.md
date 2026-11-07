@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A solenoid (helical coil) produces a magnetic field when current flows through it. Inside an ideal solenoid, the field is uniform: B = μ₀nI, where n is turns per unit length. Outside, the field is negligible. A finite solenoid produces a field similar to a bar magnet. Field energy is proportional to B². Solenoids are essential in electromagnets, relays, and inductors.
 
+## How It's Best Learned
+Compute B for a lab coil: 1000 turns on 0.5 m gives n = 2000 per meter, and 2 A gives B = μ₀nI ≈ 5.0 mT. Then map the field along the axis with a Hall probe or a phone magnetometer. The reading is flat through the middle and drops to about half at each end, which matches the theory for a long solenoid.
+
+## Common Misconceptions
+- The field inside is strongest next to the windings and weakest on the axis. (Inside a long solenoid, away from the ends, the field is nearly uniform across the whole cross-section.)
+- The total number of turns sets the field, whatever the coil's length. (The field depends on turns per unit length, n = N/ℓ. Stretching the same coil to twice the length halves n and halves B.)
+- The field at the end of a long solenoid equals the field in the middle. (On the axis at an end, the field is about half the central value, because only one side of the coil contributes.)
+- Field lines begin at the north end and stop at the south end. (Magnetic field lines form closed loops. They leave the north end, curve around outside, and return through the inside of the coil.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ A solenoid (helical coil) produces a magnetic field when current flows through i
     - "The field is unchanged — B = μ₀nI, and (n/2)(2I) = nI, so the product nI is unchanged"
     - "The field changes in a way that depends on the solenoid's total length"
   answer: 2
-  explanation: "B = μ₀nI depends only on the product nI. If n is halved and I is doubled, nI → (n/2)(2I) = nI — unchanged. The field is the same. What matters physically is the current-per-unit-length (sometimes written as the surface current density K = nI): the total ampere-turns packed into each unit of length. The same field can be achieved with few dense turns carrying high current, or many loose turns carrying low current, as long as the product nI is equal."
+  explanation: "B = μ₀nI depends only on the product nI. If n is halved and I is doubled, nI → (n/2)(2I) = nI — unchanged. The field is the same. What matters physically is the current-per-unit-length (sometimes written as the surface current density K = nI): the total ampere-turns packed into each unit of length. The same field can be achieved with few loosely spaced turns carrying high current, or many densely packed turns carrying low current, as long as the product nI is equal."
 
 - question: "For an ideal (infinitely long) solenoid, the magnetic field outside is exactly zero — all magnetic flux is confined to the interior."
   type: true-false

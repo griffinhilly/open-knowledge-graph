@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Mutual inductance M relates current in one coil to flux in another: Φ₂₁ = MI₁. The mutual-induced EMF is ε₂ = -M(dI₁/dt). Mutual inductance is symmetric: M₁₂ = M₂₁. The coupling coefficient k = M/√(L₁L₂) ranges from 0 (no coupling) to 1 (perfect coupling). Mutual inductance is the principle behind transformers and wireless power transfer.
 
+## How It's Best Learned
+Compute M for a short coil of N₂ turns wound tightly over a long solenoid. The solenoid's field B = μ₀n₁I₁ fills area A, so M = μ₀n₁N₂A. With n₁ = 1000 turns/m, N₂ = 50 and A = 10⁻³ m², M ≈ 63 μH, and dI₁/dt = 100 A/s gives about 6.3 mV. Then note how hard the reverse calculation would be, which shows why M₁₂ = M₂₁ helps.
+
+## Common Misconceptions
+- A steady current in coil 1 induces an EMF in coil 2. (The induced EMF is −M dI₁/dt, so it needs a changing current. A steady DC current links flux to coil 2 but induces no EMF there.)
+- A larger current in coil 1 means a larger mutual inductance. (M depends on the geometry of the coils. More current gives more flux through coil 2, but the ratio Φ₂₁/I₁ stays the same.)
+- Two coils close together are strongly coupled whatever their orientation. (Orientation matters. Two concentric coils with perpendicular axes share no net flux, so M is zero.)
+- A larger coil has a larger effect on a small coil than the small coil has on it. (Mutual inductance is symmetric. The flux the small coil sends through the large coil per ampere equals the reverse.)
+
 ## Questions
 
 ```yaml

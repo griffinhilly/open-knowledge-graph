@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Some pathogenic fungi like Histoplasma and Blastomyces are thermal dimorphs, shifting from mold (filamentous) form in soil to yeast (single-cell) form at body temperature (37°C). This morphological switch correlates with virulence and is controlled by temperature-sensing transcription factors and signaling pathways, allowing survival in diverse environmental niches.
 
+## How It's Best Learned
+Follow Histoplasma through one infection as a timeline: mold in bird- or bat-enriched soil at about 25°C, airborne conidia, inhalation, the shift to yeast at 37°C, and survival inside a macrophage. At each step, note the form, the temperature and what the fungus needs to survive there. Then predict what happens to a mutant that cannot make the switch, and check it against the mold-locked result.
+
+## Common Misconceptions
+- Dimorphism is only a change of shape. (The switch reprograms gene expression, the cell wall and virulence factors, so the two forms behave very differently.)
+- A person catches these infections from another infected person. (People usually inhale conidia from the soil-dwelling mold form, and transmission between people is rare.)
+- The yeast form grows in the soil and the mold form in the body. (For Histoplasma and Blastomyces the rule is mold in the cold and yeast in the heat: molds in soil, yeasts in the warm host.)
+- Dimorphic pathogens occur anywhere in the world. (Each is endemic to regions whose soils support its mold phase, so travel and residence history matter for diagnosis.)
+
 ## Questions
 
 ```yaml

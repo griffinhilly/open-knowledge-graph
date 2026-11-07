@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Fluoroquinolones inhibit bacterial DNA gyrase and topoisomerase IV, enzymes that manage DNA supercoiling during replication and transcription. By stabilizing the enzyme-DNA cleavage complex, fluoroquinolones prevent DNA relaxation, causing DNA breaks and cell death. Their broad spectrum and excellent bioavailability make them widely used despite rapid resistance development.
 
+## How It's Best Learned
+Draw the gyrase cycle as four frames: bind DNA, cut both strands, pass a segment through, reseal. Put the drug between frames two and three and freeze the strip there, with the enzyme still bound to the cut ends. Then add a replication fork running into that frozen complex to show where the double-strand break comes from. A twisted rubber band helps for the supercoiling that gyrase normally relieves.
+
+## Common Misconceptions
+- Fluoroquinolones stop gyrase from cutting DNA. (They let the enzyme cut and then trap it before it reseals, leaving breaks held by the enzyme.)
+- Fluoroquinolones kill by stalling replication, like a pause button. (The trapped complexes turn into double-strand breaks, and the damage is lasting, which is why the drugs are bactericidal.)
+- Gyrase and topoisomerase IV do the same job. (Gyrase adds negative supercoils to offset overwinding, while topoisomerase IV mainly unlinks daughter chromosomes after replication.)
+- One mutation makes a bacterium fully resistant. (A single QRDR mutation usually gives partial resistance; high-level resistance often needs mutations in both target enzymes.)
+
 ## Questions
 
 ```yaml

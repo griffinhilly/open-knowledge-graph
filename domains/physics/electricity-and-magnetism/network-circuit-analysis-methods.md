@@ -24,6 +24,12 @@ Systematic methods for analyzing circuits include node voltage analysis (applyin
 ## How It's Best Learned
 Solve the same circuit using multiple methods. Verify answers using different techniques (superposition, Thévenin, mesh analysis).
 
+## Common Misconceptions
+- A negative node voltage or mesh current means I made a mistake. (A negative result means the true polarity or direction is opposite to the one you assumed. The magnitude is still correct.)
+- Choosing a different reference node changes the currents in the circuit. (A new reference shifts every node voltage by the same constant. Voltage differences and branch currents stay the same.)
+- To find Rth, a current source is replaced by a short circuit. (An ideal current source is zeroed by replacing it with an open circuit. An ideal voltage source is zeroed by replacing it with a short circuit.)
+- Mesh analysis works on any circuit in the same way as node analysis. (Mesh analysis in its usual form needs a planar circuit, one you can draw with no crossing wires. Node analysis has no such limit.)
+
 ## Questions
 
 ```yaml

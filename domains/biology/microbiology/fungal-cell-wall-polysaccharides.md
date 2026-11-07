@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Fungal cell walls contain chitin (a linear polymer of N-acetylglucosamine) as a structural backbone, unlike bacterial peptidoglycan or plant cellulose. Additional polysaccharides like β-glucans and mannans provide strength and flexibility. Cell wall composition varies by fungal species and growth phase, affecting immune recognition and antifungal drug susceptibility.
 
+## How It's Best Learned
+Draw the wall as layers from the plasma membrane outward: chitin, then β-glucan, then the mannan and mannoprotein coat. Beside each layer, write its monomer and linkage, one drug or enzyme that acts on it, and the immune receptor that detects it. Then set a strip of bacterial peptidoglycan next to the chitin layer and mark what the two share and where they differ.
+
+## Common Misconceptions
+- Fungal cell walls are made of cellulose like plant walls. (The main components are chitin, β-glucans and mannoproteins; cellulose is rare in fungi.)
+- Chitin is the same polymer as peptidoglycan because both contain N-acetylglucosamine. (Chitin is GlcNAc alone, while peptidoglycan alternates GlcNAc with N-acetylmuramic acid and has peptide cross-links.)
+- Penicillin should work on fungi because it attacks cell walls. (Penicillin targets peptidoglycan cross-linking enzymes, which fungi do not have.)
+- Every fungus has the same wall at every stage. (Wall composition changes between species and between growth forms, such as Candida yeast cells and hyphae.)
+
 ## Questions
 
 ```yaml

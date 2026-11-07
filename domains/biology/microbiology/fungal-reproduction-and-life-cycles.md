@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Fungi reproduce asexually via conidia and spores, or sexually via meiosis (producing ascospores in ascomycetes, basidiospores in basidiomycetes). Many undergo pleomorphic life cycles with morphological transitions. Spores are adapted for dispersal and survival; their structure and dispersal mechanisms are key to fungal ecology and infection.
 
+## How It's Best Learned
+Draw a mushroom life cycle as a ring and label the nuclear state at every stage: haploid (n) spores and mycelium, dikaryotic (n+n) mycelium after plasmogamy, a brief diploid (2n) nucleus after karyogamy in the basidium, and haploid basidiospores after meiosis. Draw an ascomycete ring next to it, ending in an ascus of eight spores. Then add a short asexual loop of conidia to each ring and mark which loop makes clones.
+
+## Common Misconceptions
+- The mushroom is the whole fungus. (The mushroom is a short-lived fruiting body; most of the organism is the mycelium spreading through soil or wood.)
+- Plasmogamy and karyogamy happen at the same moment, as in animal fertilization. (In many fungi the two nuclei share a cell for a long dikaryotic phase before they fuse.)
+- Every fungal spore comes from sex. (Conidia, sporangiospores and budding cells come from mitosis and are clones of the parent.)
+- Fungi spend most of their life as diploids, like animals. (In many fungi the diploid stage is brief, lasting from karyogamy until meiosis.)
+
 ## Questions
 
 ```yaml

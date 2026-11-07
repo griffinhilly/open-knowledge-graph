@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 In an RC circuit, capacitor charge evolves as Q(t) = Q₀(1 − e^(−t/τ)) during charging and Q(t) = Q₀e^(−t/τ) during discharging, where τ = RC is the time constant. Current decays exponentially: I(t) = (V/R)e^(−t/τ). The time constant characterizes the speed of charge redistribution; larger R or C gives slower response.
 
+## How It's Best Learned
+Build a table for one circuit: 9 V, 10 kΩ and 100 μF, so τ = 1 s. At t = 0, 1, 2 and 3 s, V_C is 0, 5.69, 7.78 and 8.55 V, and I is 0.90, 0.33, 0.12 and 0.045 mA. Check that V_C + IR = 9 V on every row. Then watch the same curve on a meter or circuit simulator.
+
+## Common Misconceptions
+- The capacitor voltage jumps the moment the switch closes. (The capacitor's voltage changes continuously, because charge takes time to flow through R. The current is what jumps, from zero to V/R.)
+- One time constant is the time to charge the capacitor fully. (After one τ the capacitor reaches about 63% of its final charge. It approaches full charge gradually and is within 1% after about 5τ.)
+- A bigger battery makes the capacitor take longer to charge. (τ = RC does not depend on the source voltage. A larger V gives a larger final charge, but each fraction of it is reached at the same time.)
+- Current flows the same way through the capacitor's leads during discharge as during charge. (During discharge the current reverses, flowing out of the plate that was charged positive.)
+
 ## Questions
 
 ```yaml

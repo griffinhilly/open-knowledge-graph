@@ -1,0 +1,74 @@
+domains/physics/electricity-and-magnetism/electric-potential-and-potential-energy.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/electric-potential-and-potential-energy.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/electric-potential-field.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/electric-potential-field.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/electric-potential-field.md	old:order	1	1	fixed	Questions sat after Explainer; moved Questions block before Explainer
+domains/physics/electricity-and-magnetism/electromotive-force-batteries.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/electromotive-force-batteries.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/energy-density-electric-field.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/energy-density-electric-field.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/energy-density-electric-field.md	old:q:0:explanation	1	1	fixed	said work is done BY the field as plates separate; changed to AGAINST the field
+domains/physics/electricity-and-magnetism/energy-stored-capacitors.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/energy-stored-capacitors.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/equipotential-surfaces.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/equipotential-surfaces.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/faraday-induced-emf.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/faraday-induced-emf.md	mis	6	1	fixed	"a steady field of any strength induces none" overstated (a moving or rotating loop in a steady field has EMF); added "through a fixed loop"
+domains/physics/electricity-and-magnetism/faraday-law-electromagnetic-induction.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/faraday-law-electromagnetic-induction.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/faraday-law-electromagnetic-induction.md	old:ex	1	1	fixed	rotating-coil generator was given as the changing-area case; moved it to the changing-angle case
+domains/physics/electricity-and-magnetism/faraday-law-of-induction.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/faraday-law-of-induction.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/force-between-parallel-current-wires.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/force-between-parallel-current-wires.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/force-between-parallel-current-wires.md	old:q:4:answer	2	2	fixed	field of wire 1 at +x is +y not -y, and z x (-y) = +x points away from wire 1; two cancelling sign errors corrected (now agrees with new How section)
+domains/physics/electricity-and-magnetism/force-between-parallel-current-wires.md	old:ex	2	2	fixed	same sign errors as q:4 plus "into the page if looking along z"; stated wire 2 on +x side, field +y, force -x
+domains/physics/electricity-and-magnetism/force-on-current-carrying-conductor.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/force-on-current-carrying-conductor.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/force-on-current-carrying-conductor.md	old:core	1	1	fixed	claimed uniform field exerts net force on non-planar loops; any closed loop has zero net force (contradicted own Explainer). Also noted, not fixed: q:1 options B and C are both correct for a rectangle and explanation admits it
+domains/physics/electricity-and-magnetism/gauss-law-integral-form.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/gauss-law-integral-form.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/gauss-law-problem-solving.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/gauss-law-problem-solving.md	old:ex	2	1	fixed	said E is perpendicular to cylinder end caps (it is parallel); clarified pillbox faces as "whose normals are parallel to E"
+domains/physics/electricity-and-magnetism/gauss-law-symmetry.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/gauss-law-symmetry.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/gauss-law-symmetry.md	old:q:1:explanation	1	1	fixed	said E is perpendicular to the end caps; changed to parallel
+domains/physics/electricity-and-magnetism/inductance-circuits-rl-transients.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/inductance-circuits-rl-transients.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/joule-heating-resistive-power.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/joule-heating-resistive-power.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/joule-heating-resistive-power.md	old:q:4:explanation	1	1	fixed	higher sigma gives MORE heating per unit field (p = sigma E^2); changed to less heating for a given current
+domains/physics/electricity-and-magnetism/joule-heating-resistive-power.md	old:ex	1	1	fixed	same per-unit-field error; changed to for a given current density
+domains/physics/electricity-and-magnetism/joule-heating.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/joule-heating.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/kirchhoff-circuit-laws-rules.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/kirchhoff-circuit-laws-rules.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/kirchhoff-circuit-laws-rules.md	old:q:3:question	1	0	fixed	grammar glitch "you is expected" -> "you are expected" (style only)
+domains/physics/electricity-and-magnetism/lenz-law-induced-currents.md	how	3	0	ok
+domains/physics/electricity-and-magnetism/lenz-law-induced-currents.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/lenz-law-induced-currents.md	old:q:4:explanation	1	1	fixed	claimed superconducting ring has "infinite resistance" and falls at constant velocity; deleted the clause
+domains/physics/electricity-and-magnetism/lorentz-force-complete-em.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/lorentz-force-complete-em.md	old:order	1	1	fixed	Questions sat after Explainer; moved Questions block before Explainer. Old How section is generic (not in scope)
+domains/physics/electricity-and-magnetism/lorentz-force-on-moving-charge.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/lorentz-force-on-moving-charge.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/lorentz-force-on-moving-charge.md	old:q:3:explanation	1	1	fixed	said particle "moves faster around a tighter circle in the same amount of time"; speed is unchanged and the period shrinks
+domains/physics/electricity-and-magnetism/lorentz-gauge.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/lorentz-gauge.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-dipole-moment.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/magnetic-dipole-moment.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/magnetic-dipole-moment.md	old:ex	1	1	fixed	called g~2 the "anomalous" ratio that QFT had to explain; g=2 comes from Dirac, QFT explains the small deviation
+domains/physics/electricity-and-magnetism/magnetic-field-lines-flux-density.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/magnetic-field-lines-flux-density.md	mis	8	0	ok
+domains/physics/electricity-and-magnetism/magnetic-field-solenoid.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/magnetic-field-solenoid.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-conductors.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-conductors.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-current-wires.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-current-wires.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-lorentz.md	how	4	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-lorentz.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-moving-charges.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/magnetic-force-moving-charges.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-torque-dipole.md	how	5	0	ok
+domains/physics/electricity-and-magnetism/magnetic-torque-dipole.md	mis	6	0	ok
+domains/physics/electricity-and-magnetism/magnetic-torque-dipole.md	old:q:1:explanation	2	2	fixed	garbled "cos theta appears in tau = muB sin theta"; claimed option D "gets the energy right" though D gives U = -muB

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Beta-lactam antibiotics (penicillins, cephalosporins, carbapenems) inhibit penicillin-binding proteins (PBPs) that catalyze peptidoglycan cross-linking, blocking cell wall synthesis. The beta-lactam ring is structurally similar to the D-Ala-D-Ala end of peptidoglycan precursors, causing irreversible PBP inhibition and cell wall lysis, particularly in rapidly dividing cells.
 
+## How It's Best Learned
+Draw the normal transpeptidase reaction in two steps: the PBP serine attacks D-Ala–D-Ala to form an acyl-enzyme, then a neighboring strand's amino group takes the acyl group to make the cross-link. Redraw step one with a β-lactam in place of the substrate and stop there, since step two never happens. Then add autolysins to the picture to see why growing cells burst.
+
+## Common Misconceptions
+- Penicillin dissolves the existing cell wall. (It blocks new cross-links; the wall weakens because autolysins keep cutting while the PBPs can no longer rebuild.)
+- β-lactams bind PBPs loosely and wash off. (They form a covalent acyl-enzyme complex that the PBP cannot resolve, which inactivates the enzyme.)
+- β-lactams kill dormant cells as well as growing ones. (Cells that are not building new wall have little transpeptidation going on, so they are far less vulnerable.)
+- Every β-lactam resistance comes from β-lactamase. (Bacteria can also resist through altered PBPs with low drug affinity, as in MRSA, or through reduced entry and efflux.)
+
 ## Questions
 
 ```yaml

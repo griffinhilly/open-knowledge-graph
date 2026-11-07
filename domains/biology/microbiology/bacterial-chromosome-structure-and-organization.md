@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Bacterial chromosomes are typically circular, double-stranded DNA molecules supercoiled to fit within the nucleoid region without nucleohistones. Unlike eukaryotic chromosomes, they are organized into supercoiled topologically independent domains. Genes are densely packed with minimal intergenic sequence, and many genes are organized into operons for coordinated regulation of related functions.
 
+## How It's Best Learned
+Lay out a short stretch of a bacterial genome map next to a same-length stretch of human DNA and shade the coding regions; the contrast in gene density is plain at a glance. Then trace the lac operon as one promoter driving one mRNA that carries three genes. Finish by modeling gyrase and topoisomerase I as two opposing knobs that set the level of supercoiling.
+
+## Common Misconceptions
+- Each bacterial gene has its own promoter and its own mRNA. (Many genes sit in operons, where one promoter drives a single mRNA that codes for several proteins.)
+- Gyrase and topoisomerase I do the same job. (Gyrase adds negative supercoils and topoisomerase I relaxes them; the balance between them sets the supercoiling level.)
+- Bacterial genomes are full of non-coding DNA, like human genomes. (Most bacterial DNA codes for proteins or structural RNAs, with short gaps between genes.)
+- Every gene on the chromosome has the same copy number at all times. (In fast-growing cells, new rounds of replication start before old ones finish, so genes near oriC can have more copies than genes near the terminus.)
+
 ## Questions
 
 ```yaml

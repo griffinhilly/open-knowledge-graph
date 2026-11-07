@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Antimicrobial peptides (defensins, cathelicidins, histatins) and lysozyme are innate immune molecules that kill or inhibit bacteria and fungi. These molecules disrupt membranes, inhibit cell-wall synthesis, or target nucleic acids. Resistance to these defenses drives bacterial pathogenesis and biofilm formation.
 
+## How It's Best Learned
+Sketch three cell surfaces side by side: a gram-positive wall, a gram-negative envelope, and a mammalian plasma membrane, marking where negative charge sits on each. Place lysozyme and a cationic defensin next to each surface and predict where each one acts. Then add one bacterial countermeasure, such as adding positive charge to lipid A, and redo the prediction.
+
+## Common Misconceptions
+- Lysozyme and defensins kill bacteria the same way. (Lysozyme is an enzyme that cuts peptidoglycan; defensins are cationic peptides that mostly act by disrupting membranes.)
+- Gram-negative bacteria resist lysozyme because their peptidoglycan is thicker. (Their peptidoglycan is thinner; the outer membrane is what keeps lysozyme away from it.)
+- Antimicrobial peptides attack any membrane they touch. (They are drawn to the negatively charged outer surface of bacterial membranes, while the mostly neutral outer leaflet of host cells attracts them far less.)
+- Bacteria cannot become resistant to antimicrobial peptides. (Resistance is harder to evolve than for many antibiotics, but pathogens change surface charge, secrete proteases, or form biofilms to evade them.)
+
 ## Questions
 
 ```yaml

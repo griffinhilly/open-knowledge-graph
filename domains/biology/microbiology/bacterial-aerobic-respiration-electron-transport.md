@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Many bacteria oxidize organic substrates (or inorganic compounds) and couple electron transport to ATP synthesis via an electron transport chain and chemiosmotic gradient. Bacterial electron transport chains are often more diverse than eukaryotic ones and may use alternate electron donors, acceptors, and carriers adapted to specific niches.
 
+## How It's Best Learned
+Start from the mitochondrial chain you know and redraw it in the bacterial plasma membrane, with protons pumped out to the periplasm. Then build E. coli's version as interchangeable parts: two NADH dehydrogenases, the quinone pool, and the bo₃ and bd oxidases. Predict which parts the cell uses at high oxygen and at low oxygen, and which choice moves more protons per electron pair.
+
+## Common Misconceptions
+- Bacteria cannot carry out oxidative phosphorylation because they have no mitochondria. (They run electron transport and ATP synthase in the plasma membrane, using the same chemiosmotic principle.)
+- Every bacterial chain has the same complexes as the mitochondrial chain. (Bacterial chains vary; E. coli, for example, has no cytochrome bc1 complex and passes electrons from quinol directly to its terminal oxidases.)
+- Every step in the chain pumps protons. (Some components pass electrons without pumping, such as E. coli's NDH-II, so the ATP yield depends on which parts are active.)
+- When oxygen runs low, bacteria switch straight to fermentation. (Many first switch to a high-affinity oxidase such as cytochrome bd and keep respiring at low oxygen.)
+
 ## Questions
 
 ```yaml

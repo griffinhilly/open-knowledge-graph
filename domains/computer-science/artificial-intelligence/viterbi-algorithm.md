@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Viterbi finds the most likely hidden state sequence in an HMM given observations using dynamic programming. It maintains the maximum probability path to each state at each time step, eliminating suboptimal paths with O(T × N²) complexity.
 
+## How It's Best Learned
+Fill a trellis by hand for a two-state weather HMM: Rainy and Sunny, start probabilities 0.6 and 0.4, transitions R→R 0.7, R→S 0.3, S→R 0.4, S→S 0.6. Emissions are walk/shop/clean with probabilities 0.1/0.4/0.5 when Rainy and 0.6/0.3/0.1 when Sunny. For the observations walk, shop, clean, keep backpointers in each cell. The best path is Sunny, Rainy, Rainy, with probability 0.01344.
+
+## Common Misconceptions
+- Viterbi picks the most likely state at each time step and strings them together. (It finds the most likely whole sequence. The state that is most probable at one step on its own can differ from the state on the best path.)
+- Viterbi is a greedy shortcut that might miss the best path. (Because of optimal substructure, keeping the best partial path into each state loses nothing. The result is exactly the most likely sequence.)
+- The Viterbi and Forward algorithms compute the same thing. (Viterbi takes a max over predecessors to find the best path. Forward sums over predecessors to get the total probability of the observations.)
+- Multiplying the probabilities directly is fine for long sequences. (Products of many small numbers underflow to zero in floating point. Practical versions add log probabilities instead.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The electric field is the negative gradient of potential: E = −∇V. In one dimension, E_x = −dV/dx, showing field points toward lower potential and has magnitude equal to steepness of V.
 
+## How It's Best Learned
+Start from a contour map of V and draw field arrows by hand: each arrow crosses the contours at right angles, points downhill, and is longer where contours crowd together. Then differentiate known potentials. V = kq/r gives E = kq/r², which is Coulomb's law. V = 3x² − 2y gives E = (−6x, 2), so E = (−6, 2) V/m at (1, 0).
+
+## Common Misconceptions
+- Zero potential at a point means zero field there. (The field depends on how fast V changes with position. Midway between charges +q and −q, V = 0 but E points toward −q.)
+- Zero field at a point means zero potential there. (Midway between two equal positive charges a distance d apart, E = 0, but V = 4kq/d is positive.)
+- A region at high potential must have a strong field. (A conductor held at 1000 V has the same potential everywhere inside, so the field inside is zero.)
+
 ## Questions
 
 ```yaml

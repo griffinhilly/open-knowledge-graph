@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Conjugation is a direct contact-dependent mechanism of bacterial DNA transfer mediated by F (fertility) plasmids that encode F pili and conjugation apparatus proteins. The donor cell forms a mating pair with a recipient via pilus, and the plasmid DNA is replicated and transferred while maintaining a copy in the donor, enabling rapid spread of genes including antibiotic resistance.
 
+## How It's Best Learned
+Draw conjugation as a four-panel strip: pilus contact, retraction into a mating pair, nicking at oriT with one strand moving across, and both cells finishing a double-stranded plasmid. Use two colors for old and new strands so the rolling-circle copy is visible. Then compare an F+ donor with an Hfr donor and predict what the recipient receives in each case.
+
+## Common Misconceptions
+- The donor gives away its plasmid and becomes F− after mating. (The donor keeps a copy, because it rebuilds the transferred strand by rolling-circle replication.)
+- The pilus is a permanent tube that carries double-stranded DNA. (The pilus pulls the cells together; a single strand crosses a mating bridge, and each cell makes the partner strand.)
+- Conjugation is a form of bacterial reproduction. (It moves genes between existing cells and does not make a new cell.)
+- An Hfr cross turns the recipient into a donor. (An Hfr donor transfers chromosomal genes first, and the mating usually breaks before the full F sequence crosses, so the recipient usually stays F−.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ Conjugation is a direct contact-dependent mechanism of bacterial DNA transfer me
     - "Only cells that directly contacted the original donor become F+; newly converted cells cannot yet conjugate"
     - "The original donor loses its F plasmid after the first transfer and becomes F−"
   answer: 1
-  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option 3 reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option 3 also misunderstands rolling circle replication."
+  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option 2 reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option 3 also misunderstands rolling circle replication."
 
 - question: "After a successful conjugation event, what happens to the F plasmid in the original donor cell?"
   type: multiple-choice

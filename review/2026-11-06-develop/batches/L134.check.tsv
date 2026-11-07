@@ -1,0 +1,68 @@
+domains/history/modern-history/african-independence-wave.md	how	4	0	ok
+domains/history/modern-history/african-independence-wave.md	mis	8	0	ok
+domains/history/modern-history/algerian-war-colonial-violence.md	how	4	0	ok
+domains/history/modern-history/algerian-war-colonial-violence.md	mis	6	0	ok
+domains/history/modern-history/anarchism-no-state.md	how	3	0	ok
+domains/history/modern-history/anarchism-no-state.md	mis	8	1	fixed	Bullet 4 said anarchist communism and anarcho-syndicalism "differed on property"; the property/distribution split is collectivism (Bakunin) vs communism (Kropotkin), and the CNT itself adopted libertarian communism. Added Bakunin's collectivism and reworded to "how goods should be shared and how to organize".
+domains/history/modern-history/anticolonial-liberation.md	how	3	0	ok
+domains/history/modern-history/anticolonial-liberation.md	mis	8	0	ok
+domains/history/modern-history/axis-expansion-world-war-ii.md	how	3	0	ok
+domains/history/modern-history/axis-expansion-world-war-ii.md	mis	8	0	ok
+domains/history/modern-history/berlin-blockade-crisis.md	how	3	0	ok
+domains/history/modern-history/berlin-blockade-crisis.md	mis	8	0	ok
+domains/history/modern-history/berlin-blockade-crisis.md	old:ex	1	1	fixed	Explainer said the airlift flew "around 200,000 flights"; the total was about 277,000. Changed to "more than 200,000".
+domains/history/modern-history/blitzkrieg-lightning-war-tactic.md	how	3	0	ok
+domains/history/modern-history/blitzkrieg-lightning-war-tactic.md	mis	8	0	ok
+domains/history/modern-history/bolshevism-and-soviet-revolution.md	how	3	0	ok
+domains/history/modern-history/bolshevism-and-soviet-revolution.md	mis	8	0	ok
+domains/history/modern-history/capitalism-industrial-markets.md	how	3	0	ok
+domains/history/modern-history/capitalism-industrial-markets.md	mis	8	0	ok
+domains/history/modern-history/chinese-communist-revolution.md	how	3	0	ok
+domains/history/modern-history/chinese-communist-revolution.md	mis	8	0	ok
+domains/history/modern-history/chinese-communist-revolution.md	old:ex	1	1	fixed	Explainer called 1949 China "a nuclear-armed state" (first test 1964) with 600 million people (~540M in 1949). Changed to "more than 500 million people and a future nuclear power".
+domains/history/modern-history/civil-rights-activism-american.md	how	4	0	ok
+domains/history/modern-history/civil-rights-activism-american.md	mis	8	0	ok
+domains/history/modern-history/cold-war-bipolar-conflict.md	how	3	0	ok
+domains/history/modern-history/cold-war-bipolar-conflict.md	mis	8	0	ok
+domains/history/modern-history/communist-state-dictatorship.md	how	3	0	ok
+domains/history/modern-history/communist-state-dictatorship.md	mis	8	0	ok
+domains/history/modern-history/communist-state-dictatorship.md	old:ex	1	1	fixed	Explainer said collectivization forced peasants "onto state farms"; it forced them mainly into collective farms (kolkhozy). Changed to "collective farms".
+domains/history/modern-history/conservative-traditionalism.md	how	3	0	ok
+domains/history/modern-history/conservative-traditionalism.md	mis	6	0	ok
+domains/history/modern-history/cuban-missile-crisis.md	how	4	0	ok
+domains/history/modern-history/cuban-missile-crisis.md	mis	8	0	ok
+domains/history/modern-history/cuban-missile-crisis.md	old:ex	1	1	fixed	Explainer said Cuban missiles "would restore a rough parity"; the US lead was far too large for that (and the new misconception bullet correctly says reduced, not reversed). Changed to "would narrow that gap".
+domains/history/modern-history/d-day-normandy-amphibious-invasion.md	how	3	0	ok
+domains/history/modern-history/d-day-normandy-amphibious-invasion.md	mis	8	0	ok
+domains/history/modern-history/decolonization-independence-movements.md	how	3	0	ok
+domains/history/modern-history/decolonization-independence-movements.md	mis	6	0	ok
+domains/history/modern-history/detente-cold-war-easing.md	how	3	0	ok
+domains/history/modern-history/detente-cold-war-easing.md	mis	8	0	ok
+domains/history/modern-history/economic-imperialism.md	how	4	0	ok	Arithmetic checked: 1000/100 = 10 tons; 1200/80 = 15 tons.
+domains/history/modern-history/economic-imperialism.md	mis	8	0	ok
+domains/history/modern-history/economic-imperialism.md	old:ex	1	1	fixed	Explainer said Nkrumah "coined" neo-colonialism in 1965; the term was in use earlier (Sartre 1956, All-African Peoples' Conference 1961). Changed to "popularized ... in his 1965 book".
+domains/history/modern-history/environmental-movement.md	how	3	0	ok
+domains/history/modern-history/environmental-movement.md	mis	8	0	ok
+domains/history/modern-history/environmental-movement.md	old:ex	1	1	fixed	Explainer called 1968 "the first photographs of Earth from space"; earlier ones exist (1946 rocket, 1966 Lunar Orbiter). Changed to "the Earthrise photograph taken from lunar orbit (1968)".
+domains/history/modern-history/factory-system-production.md	how	3	0	ok	Pin arithmetic checked: 48,000/10 = 4,800; Smith says one worker "certainly could not make twenty".
+domains/history/modern-history/factory-system-production.md	mis	6	0	ok
+domains/history/modern-history/fascism-and-authoritarianism-rise.md	how	3	0	ok
+domains/history/modern-history/fascism-and-authoritarianism-rise.md	mis	6	0	ok
+domains/history/modern-history/fascism-ethno-state.md	how	3	0	ok
+domains/history/modern-history/fascism-ethno-state.md	mis	8	0	ok
+domains/history/modern-history/global-social-movements-1968.md	how	3	0	ok
+domains/history/modern-history/global-social-movements-1968.md	mis	8	0	ok
+domains/history/modern-history/globalization-economic-integration.md	how	3	0	ok
+domains/history/modern-history/globalization-economic-integration.md	mis	6	0	ok
+domains/history/modern-history/holocaust-systematized-genocide.md	how	3	0	ok
+domains/history/modern-history/holocaust-systematized-genocide.md	mis	8	0	ok
+domains/history/modern-history/holocaust-systematized-genocide.md	old:q:0:explanation	1	1	fixed	Said Einsatzgruppen had murdered "over 1.5 million Jews" by January 1942; that figure fits the whole war, not early 1942. Changed to "hundreds of thousands". Unfixed note: Explainer implies all camps used Zyklon B; Operation Reinhard camps used carbon monoxide.
+domains/history/modern-history/imperialism-asia-opium-wars.md	how	3	0	ok
+domains/history/modern-history/imperialism-asia-opium-wars.md	mis	8	0	ok	Unfixed note: Explainer credits the "Century of Humiliation" framing to Mao; the phrase predates him (Republican era).
+domains/history/modern-history/imperialism-european-expansion-africa.md	how	4	0	ok	Unfixed note: Explainer and Q2 say borders were "drawn at the Berlin Conference"; the conference set rules, and most borders came from later bilateral treaties. Same myth appears in african-independence-wave and decolonization-independence-movements.
+domains/history/modern-history/imperialism-european-expansion-africa.md	mis	8	0	ok
+domains/history/modern-history/indian-partition-independence.md	how	3	0	ok
+domains/history/modern-history/indian-partition-independence.md	mis	8	0	ok
+domains/history/modern-history/indian-partition-independence.md	old:ex	1	1	fixed	Explainer said India and Pakistan "fought four wars over Kashmir"; the 1971 war was over East Pakistan/Bangladesh. Changed to "repeated wars, most of them over Kashmir".
+domains/history/modern-history/industrial-labor-and-working-class.md	how	3	0	ok
+domains/history/modern-history/industrial-labor-and-working-class.md	mis	6	0	ok

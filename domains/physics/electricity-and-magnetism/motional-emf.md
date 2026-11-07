@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 When a conductor moves through a magnetic field, charge carriers experience Lorentz force F⃗ = q(v⃗ × B⃗), separating charges and creating EMF. For a straight conductor of length L moving perpendicular to field B at speed v: ε = BLv. This can be understood as Faraday's law applied to the changing loop area: ε = −dΦ/dt = BLv. Motional EMF is the basis for electromagnetic generators.
 
+## How It's Best Learned
+Start with the rod sliding on rails and follow the energy through one example. Take B = 0.5 T, L = 0.2 m, v = 4 m/s and R = 2 Ω. Then ε = 0.4 V, I = 0.2 A, and the retarding force ILB = 0.02 N. Pushing at 4 m/s takes 0.08 W, which equals the I²R heating of 0.08 W.
+
+## Common Misconceptions
+- Any conductor moving through a magnetic field has an EMF across it. (The v × B force must have a component along the conductor. A rod moving parallel to B, or sliding along its own length, has no motional EMF.)
+- The magnetic field does the work that drives the current. (The magnetic force on a charge is perpendicular to its velocity and does no net work. The energy comes from whatever pushes the rod against the retarding force ILB.)
+- Once the rod is moving, it keeps its speed while current flows. (The induced current feels a force ILB that opposes the motion, as Lenz's law requires. Without an applied force, the rod slows down.)
+- Motional EMF needs a closed circuit. (An isolated moving rod still separates charge and has a potential difference BLv between its ends. A closed circuit is needed only for current to flow.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ When a conductor moves through a magnetic field, charge carriers experience Lore
 - question: "In an electromagnetic generator, the coil produces a constant (DC) voltage because the magnetic field is uniform and steady throughout the rotation."
   type: true-false
   answer: false
-  explanation: "Even in a uniform steady magnetic field, a rotating coil produces sinusoidal AC voltage. The flux through the coil is Φ = BA cos(ωt) — it varies sinusoidally because the angle between the field and the area vector changes continuously as the coil rotates. By Faraday's law, ε = −dΦ/dt = BAω sin(ωt), which is AC. The field being uniform and steady does not prevent AC generation; the rotation itself creates the sinusoidally changing flux. Every power plant on Earth produces AC for this reason."
+  explanation: "Even in a uniform steady magnetic field, a rotating coil produces sinusoidal AC voltage. The flux through the coil is Φ = BA cos(ωt) — it varies sinusoidally because the angle between the field and the area vector changes continuously as the coil rotates. By Faraday's law, ε = −dΦ/dt = BAω sin(ωt), which is AC. The field being uniform and steady does not prevent AC generation; the rotation itself creates the sinusoidally changing flux. Rotating generators in power plants produce AC for this reason."
 
 - question: "Two students disagree about the origin of motional EMF. One says it comes from changing magnetic flux (Faraday's law). The other says it comes from the Lorentz force on moving charges. Who is right?"
   type: short-answer
@@ -64,8 +73,8 @@ When a conductor moves through a magnetic field, charge carriers experience Lore
 
 From Faraday's law, you know that a changing magnetic flux through a loop induces an EMF. But flux can change in two ways: either the magnetic field strength changes, or the area of the loop changes. **Motional EMF** is the second case — the flux changes because part of the loop is physically moving, sweeping out new area in the field.
 
-The most instructive starting point is not the loop, but a single conducting rod of length L sliding along rails in a uniform magnetic field B⃗ pointing out of the page. The rod moves to the right at speed v. Each free electron in the rod is a charge carrier moving with the rod, so it has velocity v⃗ to the right. The Lorentz force on a positive carrier is F⃗ = qv⃗ × B⃗, which by the right-hand rule points upward along the rod. Positive charges accumulate at the top, negative at the bottom, until the electric field from the separated charges exactly balances the magnetic force. The resulting potential difference — the **EMF** — is ε = BLv, found by integrating the force per unit charge along the rod length.
+The most instructive starting point is not the loop, but a single conducting rod of length L sliding along rails in a uniform magnetic field B⃗ pointing out of the page. The rod moves to the right at speed v. Each free electron in the rod is a charge carrier moving with the rod, so it has velocity v⃗ to the right. The Lorentz force on a positive carrier is F⃗ = qv⃗ × B⃗, which by the right-hand rule points downward along the rod. Positive charges accumulate at the bottom, negative at the top, until the electric field from the separated charges exactly balances the magnetic force. The resulting potential difference — the **EMF** — is ε = BLv, found by integrating the force per unit charge along the rod length.
 
 Now zoom out and see the same situation through Faraday's law. The rod and its two rails form a rectangular loop. As the rod moves rightward by dx in time dt, the loop area increases by dA = L·dx. The rate of change of flux is dΦ/dt = B · dA/dt = B · L · v. Faraday's law gives ε = dΦ/dt = BLv — the same answer. This agreement is not a coincidence: the two perspectives are equivalent descriptions of the same physics. The Lorentz force on moving charges is what Faraday's law "knows" when the conductor is moving.
 
-This principle is the foundation of **electromagnetic generators**. In a real generator, a rectangular coil rotates in a magnetic field. As it rotates, the angle between B⃗ and the area vector changes sinusoidally, so Φ = BA cos(ωt) and ε = BAω sin(ωt) — a sinusoidal AC voltage. Every power plant on Earth, regardless of whether the input energy comes from steam turbines, water, or wind, converts that energy into electricity by using this same motional EMF: mechanical rotation sweeps conducting loops through magnetic fields, turning kinetic energy into an electrical potential difference.
+This principle is the foundation of **electromagnetic generators**. In a real generator, a rectangular coil rotates in a magnetic field. As it rotates, the angle between B⃗ and the area vector changes sinusoidally, so Φ = BA cos(ωt) and ε = BAω sin(ωt) — a sinusoidal AC voltage. Most power plants, whether the input energy comes from steam turbines, water, or wind, converts that energy into electricity by using this same motional EMF: mechanical rotation sweeps conducting loops through magnetic fields, turning kinetic energy into an electrical potential difference.

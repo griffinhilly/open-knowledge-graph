@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 SHAP (SHapley Additive exPlanations) and LIME (Local Interpretable Model-agnostic Explanations) explain individual predictions model-agnostically. SHAP uses game-theoretic Shapley values assigning feature contributions; LIME fits local linear approximations. SHAP enables both local explanations and global summaries across predictions.
 
+## How It's Best Learned
+Compute exact Shapley values by hand for a toy model with two features, f(x1, x2) = 2·x1 + x1·x2, at the point (1, 3), setting absent features to 0. List both feature orderings, record each feature's marginal contribution, and average them (x1 gets 3.5, x2 gets 1.5). Check that the values sum to f(1, 3) − f(0, 0) = 5. Then run LIME on the same point several times and compare its coefficients.
+
+## Common Misconceptions
+- A SHAP value tells me how the prediction would change if I removed that feature from the model. (A SHAP value is an average contribution relative to a baseline, computed by treating "absent" features in a specific way. It does not equal the effect of retraining the model without that feature.)
+- If SHAP or LIME says a feature matters, that feature causes the outcome. (Both methods explain the model's behavior. A feature can drive the model's prediction because it is correlated with the true cause.)
+- LIME's linear coefficients describe how the model behaves everywhere. (They describe a fit in a small neighborhood around one input. A different input can get a very different explanation.)
+- SHAP results never vary between runs. (Exact methods such as TreeSHAP are deterministic, but KernelSHAP uses sampling, so its estimates can shift from run to run.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ SHAP (SHapley Additive exPlanations) and LIME (Local Interpretable Model-agnosti
     - "SHAP was accidentally used instead; SHAP produces variable results between runs"
     - "The model changed between runs, producing different predictions"
   answer: 1
-  explanation: "LIME works by randomly perturbing the input, feeding perturbations through the black-box model, and fitting a local linear model weighted by proximity. Because perturbations are sampled randomly, different runs yield different datasets and thus slightly different linear fits — a known limitation. SHAP, by contrast, has a unique deterministic solution grounded in Shapley values, making its attributions consistent across runs."
+  explanation: "LIME works by randomly perturbing the input, feeding perturbations through the black-box model, and fitting a local linear model weighted by proximity. Because perturbations are sampled randomly, different runs yield different datasets and thus slightly different linear fits — a known limitation. SHAP, by contrast, targets the Shapley values, which are unique, and exact methods such as TreeSHAP return the same attributions on every run (sampling-based KernelSHAP can still vary slightly)."
 
 - question: "A credit scoring model uses 50 features. SHAP's feature attributions for a given prediction will always sum to the model's prediction minus the average prediction across all training examples."
   type: true-false

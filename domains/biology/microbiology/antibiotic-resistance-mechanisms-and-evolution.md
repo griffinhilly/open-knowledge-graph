@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Antibiotic resistance evolves through spontaneous mutations selected under antibiotic pressure, and spreads via horizontal transfer of resistance plasmids and transposons. Mechanisms include enzymatic inactivation (β-lactamases), target modification (ribosomal methylation), efflux pump upregulation, and permeability reduction. Widespread antibiotic use in medicine and agriculture accelerates resistance evolution, creating multidrug-resistant pathogens and the threat of a post-antibiotic era.
 
+## How It's Best Learned
+Model one infection as a population: start with a billion susceptible cells and a few resistant mutants, apply a drug that kills only susceptible cells, and redraw the population after each doubling. Then add a second route, a plasmid passing from a resistant donor to a susceptible neighbor. Comparing the two routes shows why horizontal transfer spreads resistance faster across strains and species.
+
+## Common Misconceptions
+- The patient's body becomes resistant to the antibiotic. (Resistance is a property of the bacteria; a resistant strain can infect a person who has never taken the drug.)
+- Bacteria become resistant because the drug teaches them to fight it. (In most cases the drug selects resistant variants that were already in the population; it does not design a defense for them.)
+- Resistance can only pass from a parent cell to its offspring. (Plasmids, transposons and integrons move resistance genes between unrelated cells, sometimes across species.)
+- Antibiotic use in livestock has no effect on resistance in human infections. (Antibiotic use in animals selects for resistant bacteria in their gut flora, and those bacteria or their resistance genes can reach people through food, water and contact.)
+
 ## Questions
 
 ```yaml

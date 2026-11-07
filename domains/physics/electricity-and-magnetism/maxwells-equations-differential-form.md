@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Maxwell's four equations in differential form are: ∇·E = ρ/ε₀, ∇·B = 0, ∇×E = -∂B/∂t, and ∇×B = μ₀J + μ₀ε₀∂E/∂t. These are the fundamental equations governing all classical electromagnetic phenomena.
 
+## How It's Best Learned
+Pair each equation with a field sketch: a point charge for ∇·E, a bar magnet's closed loops for ∇·B, a growing solenoid flux for ∇×E, and a charging capacitor for ∇×B. Then test the equations on a known field. For E = kr r̂ inside a uniformly charged ball, compute ∇·E = 3k and read off ρ = 3kε₀. Finish by deriving the vacuum wave equation yourself.
+
+## Common Misconceptions
+- ∇·E = ρ/ε₀ means E is zero wherever there is no charge. (Zero divergence at a point means no field lines start or end there. The field itself can be large, as it is in the empty space around a point charge.)
+- A zero curl of E means there is no electric field. (In electrostatics ∇×E = 0 everywhere, yet E can be large. Zero curl only means the field has no circulation and can be written as the gradient of a potential.)
+- The displacement current is a real flow of charge through the gap of a capacitor. (The term μ₀ε₀∂E/∂t comes from a changing electric field. No charge crosses the gap, but the term produces a magnetic field just as a current would.)
+- The differential equations describe different physics from the integral versions. (They carry the same content. The divergence theorem and Stokes' theorem convert one form into the other.)
+
 ## Questions
 
 ```yaml

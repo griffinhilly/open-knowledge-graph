@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Bacteria use multiple secretion pathways (Sec, Tat, ABC transporters, and specialized secretion systems) to move proteins across membranes. Each pathway recognizes specific signal sequences and is adapted for particular cargo: the Sec pathway handles most general proteins, the Tat pathway moves fully folded proteins, while specialized systems deliver virulence factors or polysaccharides to the cell surface or into host cells.
 
+## How It's Best Learned
+Use a decision tree for one protein at a time. First ask whether it must fold in the cytoplasm, which points to Tat over Sec. Then ask where it must end up: the periplasm, outside the cell, or inside a host or rival cell, which brings in the specialized systems. Run three cases through the tree: a periplasmic enzyme, a cofactor-bound redox protein, and a Salmonella effector.
+
+## Common Misconceptions
+- The Sec pathway can move any protein out of the cytoplasm. (Sec threads unfolded chains, so proteins that must fold first in the cytoplasm need Tat.)
+- Crossing the inner membrane means the protein has left the cell. (In gram-negative bacteria, a protein that crosses the inner membrane lands in the periplasm and still faces the outer membrane.)
+- Every secretion system sends proteins into host cells. (Sec and Tat move proteins across the inner membrane, and Type VI systems often target rival bacteria rather than host cells.)
+- Signal peptides stay on the finished protein. (In the Sec pathway, signal peptidase cuts the signal peptide off after the protein crosses the membrane.)
+
 ## Questions
 
 ```yaml

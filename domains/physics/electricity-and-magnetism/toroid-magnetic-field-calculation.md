@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A toroid is a solenoid bent into a ring with current through a wrapped coil. The magnetic field is contained inside: B(r) = μ₀NI/(2πr), varying with radius. The field outside is zero. A toroid confines the magnetic field completely, useful for inductors and transformers where containment is desired. The field magnitude decreases as 1/r with radius.
 
+## How It's Best Learned
+Draw three coaxial Amperian circles: one in the central hole, one inside the core and one outside. Count the enclosed current for each: zero, NI and zero. Then put in numbers: N = 200, I = 1 A, inner radius 5 cm and outer radius 7 cm give B = 0.80 mT at the inner edge and about 0.57 mT at the outer edge.
+
+## Common Misconceptions
+- The central hole of a toroid has a strong field, like the center of a current loop. (For an ideal toroid, a circle in the hole encloses no net current, and the field there is zero.)
+- The field inside depends on the shape of the core's cross-section. (For an ideal winding, B = μ₀NI/(2πr) at radius r whether the cross-section is round or rectangular. The shape changes the total flux and the inductance.)
+- Because B varies as 1/r, a toroid can never be treated like a solenoid. (When the core is thin compared with its radius R, B varies little across it, and B ≈ μ₀nI with n = N/(2πR).)
+- A real toroid has exactly zero field outside. (A helical winding also advances once around the ring, so it acts like one extra current loop. A small external field remains, plus leakage from uneven winding.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ A toroid is a solenoid bent into a ring with current through a wrapped coil. The
   answer: false
   explanation: "This is false. While a solenoid has an approximately uniform field B = μ₀nI throughout its interior, the toroid's field varies inversely with radius: B(r) = μ₀NI/(2πr). Points closer to the inner radius see a stronger field than points near the outer radius. The curvature introduced by bending the solenoid into a ring changes the Amperian loop lengths, breaking the uniformity that a straight solenoid provides."
 
-- question: "The magnetic field outside a toroid is exactly zero everywhere, with no external flux leakage."
+- question: "The magnetic field outside an ideal toroid is exactly zero everywhere, with no external flux leakage."
   type: true-false
   answer: true
   explanation: "True. For any Amperian loop drawn entirely outside the toroid, the full winding passes through it in both directions, making the net enclosed current zero. By Ampere's law, B = 0. This is the fundamental advantage of a toroidal geometry: complete field containment, with no electromagnetic coupling to neighboring circuit elements. This is why toroids are preferred in power electronics and audio circuits where interference between components must be minimized."

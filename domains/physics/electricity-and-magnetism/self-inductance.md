@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Self-inductance L is defined by Φ = LI. When current changes, induced EMF is ε = −L dI/dt, opposing the change (Lenz's law). Energy stored in the magnetic field is U = (1/2)LI². For a solenoid: L = μ₀N²A/ℓ. Inductance depends on geometry but not on current. Inductors resist current changes and are essential in AC circuits and transient analysis.
 
+## How It's Best Learned
+Derive L for a solenoid from B = μ₀NI/ℓ and the flux linkage NBA, then check the energy two ways. Take N = 500, A = 10⁻³ m², ℓ = 0.25 m and I = 2 A. Then L ≈ 1.26 mH and ½LI² ≈ 2.5 mJ. The field B ≈ 5.0 mT gives B²/(2μ₀) ≈ 10 J/m³, and times the volume Aℓ that is also 2.5 mJ.
+
+## Common Misconceptions
+- The back-EMF always pushes against the current. (It opposes the change in current. When the current is falling, the induced EMF acts in the direction of the current and tries to keep it flowing.)
+- The energy of an inductor is stored in its wire. (The energy is stored in the magnetic field, with density B²/(2μ₀), mostly inside the coil.)
+- A coil's inductance rises when you send more current through it. (For an air-core coil, L is set by geometry, so more current means more flux but the same L. Iron-core coils near saturation are an exception, and there L falls.)
+
 ## Questions
 
 ```yaml

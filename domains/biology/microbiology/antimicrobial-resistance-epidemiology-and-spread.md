@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Antibiotic resistance spreads through clinical overuse (incomplete treatment, prophylactic overuse), agricultural application (growth promotion in livestock), and environmental release. Multidrug-resistant pathogens (MRSA, MDR-TB, carbapenem-resistant Enterobacteriaceae) pose severe threats. Resistance genes spread via conjugative plasmids and mobile genetic elements, crossing species and ecological barriers. Global surveillance networks track resistance epidemiology; interventions include stewardship programs, infection prevention, novel antimicrobial development, and alternatives like bacteriophage therapy.
 
+## How It's Best Learned
+Draw one resistance gene's route as a network: livestock gut, manure, soil and water, food, human gut flora, a pathogen, and then patient-to-patient spread in a hospital. Label each link as selection, horizontal transfer, or transmission of a resistant organism. Then attach one intervention to each link, such as stewardship, hand hygiene or limits on growth promoters, and ask which links each intervention can cut.
+
+## Common Misconceptions
+- Resistance only matters in the patient who took the antibiotic. (Resistant bacteria and their genes spread between people, animals and the environment, so one person's exposure can affect others.)
+- Resistant infections come only from hospitals. (Hospitals concentrate resistant organisms, but resistance also spreads in the community, through food and through environmental water and soil.)
+- New antibiotics will solve the problem on their own. (Resistance to new drugs can emerge after they come into use, which is why stewardship and infection control remain part of the response.)
+- Surveillance only counts cases. (Surveillance also tracks which resistance genes and strains are spreading, which can reveal transfer between species and regions.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A parallel plate capacitor with plate area A and separation d has capacitance C = ε₀A/d. The field between plates is uniform E = V/d, making this geometry ideal for theoretical analysis and practical applications.
 
+## How It's Best Learned
+Sketch the field of each charged sheet separately, then add them to see the field double between the plates and cancel outside. Then put numbers in: plates 10 cm on a side, 1 mm apart, give C = ε₀A/d ≈ 89 pF. At 100 V, Q ≈ 8.9 nC and E = 10⁵ V/m. The small result shows why many practical capacitors use very thin dielectric layers and large rolled or stacked plates.
+
+## Common Misconceptions
+- Pulling the plates apart at fixed charge weakens the field between them. (With Q fixed, E = Q/(ε₀A) does not depend on d. The voltage V = Ed rises instead, so C falls.)
+- Capacitance depends on how much charge is on the plates. (C is set by A, d and the material in the gap. Adding charge raises Q and V together and leaves their ratio unchanged.)
+- C = ε₀A/d holds for any plate spacing. (The formula assumes d is small compared with the plate size. At larger spacing the fringing field at the edges becomes significant and the formula is only approximate.)
+
 ## Questions
 
 ```yaml

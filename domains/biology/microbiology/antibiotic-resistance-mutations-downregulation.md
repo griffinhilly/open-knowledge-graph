@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Antibiotic resistance arises through spontaneous mutations in genes encoding drug targets (e.g., ribosomal proteins, topoisomerases) or regulatory mutations that downregulate target expression or upregulate efflux pump expression. Strong selection pressure from antibiotic use drives rapid fixation of resistance alleles in populations, particularly when conjugative plasmids and horizontal gene transfer amplify resistance spread.
 
+## How It's Best Learned
+Follow one drug molecule from outside the cell to its target, and mark three points where a mutation can stop it: entry through a porin, removal by an efflux pump, and binding at the target. Then sort example mutations onto that path, such as a gyrase point mutation, a repressor mutation that raises pump expression, and a porin promoter mutation. Ask which ones change the target and which change only the amount of a protein.
+
+## Common Misconceptions
+- A resistance mutation has to change the drug's target. (Regulatory mutations can leave the target untouched and still give resistance, by raising efflux pump expression or lowering porin expression.)
+- One resistance mutation protects against one drug. (A mutation that raises efflux or reduces porins can lower susceptibility to several drug classes at once.)
+- A target mutation that blocks the drug also wrecks the target's normal job. (Selected mutations usually keep enough target function for the cell to grow, though some carry a fitness cost when the drug is absent.)
+
 ## Questions
 
 ```yaml

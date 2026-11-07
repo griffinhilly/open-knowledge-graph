@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A parallel plate capacitor consists of two parallel conducting plates separated by distance d with uniform field E = σ/ε₀ between them. The capacitance is C = ε₀A/d, proportional to plate area and inversely proportional to separation. The parallel plate geometry produces a uniform field (neglecting edge effects), making it the simplest capacitor to analyze.
 
+## How It's Best Learned
+Plot E(x) and V(x) along a line that crosses both plates, including the regions outside. E is a flat step inside and zero outside, and V is a straight ramp across the gap. Then compare two ways to double the gap: with the plates isolated, Q and E stay fixed while V doubles. With a battery attached, V stays fixed while E and Q halve.
+
+## Common Misconceptions
+- The field is strongest next to each plate and weaker in the middle of the gap. (For plates much larger than the gap, the field is uniform between them, away from the edges. A test charge feels the same force anywhere in that region.)
+- Each plate makes a field σ/ε₀, so the total between them is 2σ/ε₀. (One sheet alone makes σ/(2ε₀). The two sheets together make σ/ε₀ between the plates.)
+- The field outside the plates is zero because the conductors block it. (It is zero because the fields of the +σ and −σ sheets cancel there. Near the edges of real plates, some fringing field leaks outside.)
+
 ## Questions
 
 ```yaml

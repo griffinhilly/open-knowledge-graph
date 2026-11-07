@@ -18,6 +18,15 @@ status: validated
 ## Core Idea
 Supervised learning learns mappings from inputs to outputs using labeled data. Classification predicts discrete labels; regression predicts continuous values. Loss functions quantify prediction errors. The goal is minimizing training error while generalizing to unseen data, requiring careful bias-variance balancing.
 
+## How It's Best Learned
+Take 20 noisy points drawn from a curve and fit polynomials of degree 1, 3 and 15. Hold out a few points before fitting. Make a table of training error and held-out error for each degree. The degree-15 fit will hug the training points but miss the held-out ones, which makes the split between fitting and generalizing concrete.
+
+## Common Misconceptions
+- The goal is to get training error as low as possible. (The goal is low error on new data. Training error can fall while error on unseen data rises.)
+- Classification and regression need completely different learning procedures. (Both follow the same recipe: pick a model family, define a loss, and adjust parameters to minimize it. The output type and the loss differ.)
+- I can check my final model against the test set as many times as I like. (Each time you adjust the model after looking at test results, the test set stops being an honest estimate. Tune on a validation set instead.)
+- More features always help the model. (Extra features that carry no signal give the model more ways to fit noise, which can raise error on new data.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Bacterial pili are long protein filaments extending from the cell surface; fimbriae are shorter and more numerous. Common pili aid in adhesion and biofilm formation, sex pili (F pili) mediate conjugative DNA transfer, and type IV pili enable twitching motility and DNA uptake during natural competence.
 
+## How It's Best Learned
+Sort the three main types by one question: what does the pilus grab, and what happens next? Type I fimbriae grab host sugars and hold on, F pili grab a recipient cell and pull it close, and Type IV pili grab a surface or DNA and retract. Then work the FimH case: predict what blocking the adhesin does to a bladder infection, and explain why it does not kill the bacteria.
+
+## Common Misconceptions
+- Pili and fimbriae are two names for the same thing. (The terms overlap in use, but fimbriae usually refers to the shorter, more numerous adhesion filaments, and pili to the longer, fewer ones.)
+- Every pilus is an adhesion structure for sticking to host cells. (Sex pili connect bacteria for conjugation, and Type IV pili also drive twitching motility and DNA uptake.)
+- Blocking adhesion kills the bacteria. (Anti-adhesion approaches stop attachment so the bacteria get washed away; the cells themselves survive.)
+- All pili are fixed rods that cannot change length. (Type IV pili are built and taken apart dynamically, and an ATPase motor retracts them with large force.)
+
 ## Questions
 
 ```yaml

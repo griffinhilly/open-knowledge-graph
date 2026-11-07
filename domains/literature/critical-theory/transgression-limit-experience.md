@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Drawing on theorists like Bataille and Foucault, this approach examines transgression in literature as the crossing of fundamental boundaries and entry into limit-experiences of excess, violence, or forbidden knowledge. Literature becomes a space where transgressive imagination tests and challenges social and semantic limits.
 
+## How It's Best Learned
+Work from a paired comparison. Take a crime-novel scene that reports a taboo act in clear, stable prose, and a passage from Bataille or Blanchot where the syntax and the narrating voice begin to break down. For each, ask what limit is in play and whether the text makes that limit visible or only steps past it. Then mark the sentences where form, rather than content, does the crossing.
+
+## Common Misconceptions
+- Any shocking or taboo content counts as transgression in this theory. (For Bataille and Foucault, transgression is a crossing that makes the limit itself visible. Graphic content told from a safe, stable narrative distance can leave the limit untouched.)
+- Transgression tries to abolish the limit it crosses. (Limit and transgression depend on each other. The crossing needs the limit, and it exposes the limit's force as much as it challenges it.)
+- Bataille's "eroticism" just means sexuality. (Bataille describes physical, emotional and religious eroticism. Each breaks down the isolated, bounded self, and he ties all of them to violence and death.)
+- Transgression is the opposite of the sacred. (For Bataille the sacred is bound up with transgression. Festival and sacrifice are sanctioned crossings of everyday prohibitions.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Quorum sensing allows bacteria to monitor population density through secretion and sensing of small diffusible molecules (autoinducers) like acyl-homoserine lactones or autoinducer-2. When cell density exceeds a threshold, autoinducer accumulation activates coordinated expression of virulence genes, biofilm formation, or metabolic pathways. This population-wide synchronization allows bacteria to undertake energetically expensive or risky behaviors only when sufficient numbers increase success probability.
 
+## How It's Best Learned
+Trace the Vibrio fischeri lux circuit as a loop diagram: LuxI makes AHL, AHL builds up outside, AHL binds LuxR, and LuxR-AHL turns on the lux genes and luxI. Then compare two settings with the same number of cells, one in open seawater and one in the squid light organ. Predict where the signal crosses threshold, and see that confinement matters as much as cell number.
+
+## Common Misconceptions
+- Bacteria start making autoinducer only once the population is dense. (Cells make it at a low rate all along; density changes how much builds up around them.)
+- Quorum sensing counts the cells directly. (The cells sense signal concentration, which depends on cell number and also on how fast the signal diffuses or washes away.)
+- Each cell decides on its own when to switch, so the population turns on gradually. (Positive feedback through autoinducer synthase makes the switch sharp, so many cells change state together.)
+- Quorum sensing is only about virulence. (It also controls bioluminescence, biofilm formation and metabolic behaviors in many non-pathogenic bacteria.)
+
 ## Questions
 
 ```yaml

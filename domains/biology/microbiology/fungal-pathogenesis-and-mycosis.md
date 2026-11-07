@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Fungal pathogenesis depends on virulence factors: thermal dimorphism (switching morphology to evade immunity), production of melanin-like compounds that resist phagocytosis, and secretion of proteases and lipases. Opportunistic fungi (Candida, Cryptococcus) exploit immunocompromise; endemic fungi (Histoplasma, Coccidioides) cause primary infections in immunocompetent hosts. Chitin-β-glucan cell walls trigger distinct innate immune recognition patterns compared to bacteria.
 
+## How It's Best Learned
+Sort the named fungi into a two-column table, opportunistic versus endemic. For each, record where exposure happens, which host defect or region matters, and one virulence factor. Then work two short cases: a healthy traveler home from the San Joaquin Valley with pneumonia, and a patient with very low CD4 counts with meningitis. Explain which column each case points to and why.
+
+## Common Misconceptions
+- Fungal infections only happen to people with weak immune systems. (Endemic fungi such as Histoplasma and Coccidioides can cause disease in healthy people who inhale their spores.)
+- Antibacterial antibiotics will treat a fungal infection. (Fungi are eukaryotes without the bacterial targets those drugs hit, so they need antifungals aimed at ergosterol or β-glucan synthesis.)
+- Being swallowed by a macrophage means the fungus is finished. (Histoplasma yeasts survive and multiply inside macrophages by keeping the phagosome from acidifying.)
+- Candida infections come from outside the body. (Candida is often part of a person's own flora and causes disease when antibiotics, immune defects or other changes let it overgrow.)
+
 ## Questions
 
 ```yaml

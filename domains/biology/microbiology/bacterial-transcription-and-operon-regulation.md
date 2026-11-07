@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Bacterial RNA polymerase recognizes promoters via sigma factors and transcribes operons—coordinately regulated clusters of functionally related genes. Negative control (e.g., lac repressor) and positive control (e.g., CAP-cAMP) allow rapid adaptation to nutrient availability. This organization contrasts sharply with eukaryotic gene regulation.
 
+## How It's Best Learned
+Build a four-row truth table for the lac operon: glucose present or absent, crossed with lactose present or absent. For each row, mark whether the repressor is on the operator and whether CAP-cAMP is bound, then predict the output. Only the row with lactose present and glucose absent gives high expression, and working all four rows makes the AND logic stick.
+
+## Common Misconceptions
+- Glucose binds the lac operon and switches it off. (Glucose acts indirectly: it keeps cAMP low, so CAP cannot activate the promoter.)
+- Lactose itself binds the lac repressor. (The inducer is allolactose, a form of lactose made by β-galactosidase, which changes the repressor's shape so it leaves the operator.)
+- Removing the repressor alone gives full expression. (Without CAP-cAMP, transcription stays low even when the repressor is off.)
+- Sigma factor is a permanent part of RNA polymerase. (Sigma joins the core enzyme to find a promoter and can be swapped for an alternative sigma that directs it to a different gene set.)
+
 ## Questions
 
 ```yaml

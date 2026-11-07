@@ -33,6 +33,12 @@ Variational autoencoders add probabilistic structure by encoding inputs into lat
 ## How It's Best Learned
 Implement VAE on image data and observe how the latent space enables interpolation between examples and how the KL term affects representation quality and generativeness.
 
+## Common Misconceptions
+- The KL term should push every encoding all the way to N(0, 1). (If every q(z|x) matched the prior exactly, z would carry no information about x and reconstructions would fail. The loss balances reconstruction against the KL penalty.)
+- The reparameterization trick changes what distribution z is drawn from. (z = μ + σ·ε with ε ~ N(0, 1) has the same distribution as sampling N(μ, σ²) directly. The trick only moves the randomness so gradients can reach μ and σ.)
+- A VAE generates by encoding a real input and decoding it. (To generate new data, you sample z from the prior and pass it through the decoder alone. The encoder is used during training and for encoding existing inputs.)
+- Blurry VAE outputs mean the model is undertrained. (Blur is a typical result of a pixel-wise reconstruction loss averaging over plausible outputs. More training often does not remove it.)
+
 ## Questions
 
 ```yaml

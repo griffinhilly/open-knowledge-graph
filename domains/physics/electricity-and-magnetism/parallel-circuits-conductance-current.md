@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 In parallel circuits, the same voltage is across all elements. Total conductance G_total = G₁ + G₂ + ... where G = 1/R. Equivalently, 1/R_total = 1/R₁ + 1/R₂ + .... Current divides inversely with resistance: I_i = V/R_i. Parallel circuits are useful for voltage control and current distribution among branches.
 
+## How It's Best Learned
+Work one circuit in conductance form: 2 Ω, 3 Ω and 6 Ω in parallel across 12 V. The conductances 0.5 S, 1/3 S and 1/6 S add to 1 S, so R_total = 1 Ω and I_total = 12 A. The branch currents are 6 A, 4 A and 2 A, and they sum to 12 A. Then add a fourth branch to the ideal source and see that the first three currents stay the same.
+
+## Common Misconceptions
+- Current goes only through the branch with the least resistance. (Each branch carries its own current V/R_i. The lowest-resistance branch carries the largest share, but the other branches still carry current.)
+- Adding a branch splits the same current more ways, so each old branch gets less. (With an ideal voltage source, each old branch keeps the same voltage and the same current. The source supplies more total current.)
+- The equivalent resistance of a parallel group lies between the branch resistances, like an average. (It is less than the smallest branch resistance, because every branch adds conductance.)
+- Adding a very large resistor in parallel raises the total resistance. (Any added branch adds positive conductance, so the total resistance falls, even if only slightly.)
+
 ## Questions
 
 ```yaml

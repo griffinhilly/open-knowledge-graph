@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 SVMs find hyperplanes maximizing the margin between classes. Soft-margin SVMs tolerate misclassification via slack variables. Kernels map to high-dimensional spaces enabling non-linear classification without explicit computation.
 
+## How It's Best Learned
+Start on graph paper with two small, separable clusters in 2D. Draw several separating lines, then find the one with the widest gap and circle the points that touch the gap's edges. Next, take the XOR points (1, 1) and (−1, −1) in one class and (1, −1) and (−1, 1) in the other. Add the feature x1·x2 and see that a single threshold at zero now separates them.
+
+## Common Misconceptions
+- Every training point helps shape the SVM boundary. (Only the support vectors determine it. Points outside the margin on the correct side can be removed without changing the solution.)
+- A larger C gives a better model because it makes fewer training mistakes. (A large C forces a narrower margin to fit the training data, which can overfit. C is a tradeoff to tune on validation data.)
+- The kernel trick means the SVM computes coordinates in a huge feature space. (The kernel returns inner products in that space directly from the original inputs. The high-dimensional coordinates are never built.)
+- SVMs output calibrated probabilities like logistic regression. (A standard SVM outputs a signed distance to the boundary. Probabilities need an extra calibration step fitted on top.)
+
 ## Questions
 
 ```yaml

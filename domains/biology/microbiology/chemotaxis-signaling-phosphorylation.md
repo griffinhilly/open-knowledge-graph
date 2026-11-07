@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bacteria detect chemical gradients through transmembrane receptor proteins that activate a two-component regulatory system: a histidine kinase sensor (CheA) phosphorylates a response regulator (CheY), which diffuses to the flagellar motor to control rotation direction. Rapid adaptation allows sustained response to changing conditions.
 
+## How It's Best Learned
+Sketch a time course after a sudden step up in attractant, with three stacked plots sharing one time axis: CheA activity, CheY-P level, and receptor methylation. CheA and CheY-P drop at once, methylation rises slowly, and CheA climbs back to baseline. Then predict the same plots for a step down, and for a cell lacking CheR, which cannot adapt.
+
+## Common Misconceptions
+- Attractant binding turns CheA on. (Attractant binding inhibits CheA; active CheA is the state that leads to tumbling.)
+- CheY-P promotes runs. (CheY-P binds the motor switch and promotes clockwise rotation, which causes tumbles.)
+- Once a cell is in high attractant, it stops tumbling for good. (Methylation restores CheA activity within seconds, and tumbling returns to its baseline rate.)
+- CheB and CheY do the same job because CheA phosphorylates both. (CheY-P acts on the motor, while phospho-CheB removes methyl groups from the receptors to reset them.)
+
 ## Questions
 
 ```yaml

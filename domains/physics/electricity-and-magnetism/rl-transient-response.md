@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In an RL circuit, current grows as I(t) = (V/R)(1 − e^(−t/τ)) when voltage is applied, where τ = L/R is the time constant. Inductance opposes current changes, so initial current is zero and voltage across the inductor is V_L = L dI/dt. At large times, current approaches V/R as inductance effects become negligible. Time constant scales with inductance and inversely with resistance.
 
+## How It's Best Learned
+Work one circuit and set it beside the RC case. Take 12 V, 4 Ω and 2 H, so τ = 0.5 s and the final current is 3 A. At t = 0.5 s, I ≈ 1.90 A, V_R ≈ 7.59 V and V_L ≈ 4.41 V, which sum to 12 V. Note the parallel rule: capacitor voltage cannot jump, and inductor current cannot jump.
+
+## Common Misconceptions
+- The inductor voltage is zero at t = 0 because no current flows yet. (V_L = L dI/dt depends on how fast the current changes. At t = 0 the current rises fastest, so V_L equals the full source voltage.)
+- An inductor in a DC circuit acts like an open circuit. (It acts that way only at the first instant. The current then grows, and at steady state the inductor acts like a plain wire.)
+- Opening the switch stops the current at once with no side effects. (The inductor resists the sudden drop and can produce a large voltage spike, which can cause a spark across the switch. A flyback diode gives the current a safe path.)
+
 ## Questions
 
 ```yaml

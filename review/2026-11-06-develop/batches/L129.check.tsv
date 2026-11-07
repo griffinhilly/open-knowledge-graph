@@ -1,0 +1,77 @@
+domains/history/early-modern-period/english-enclosure-movement.md	how	3	0	ok
+domains/history/early-modern-period/english-enclosure-movement.md	mis	8	0	ok
+domains/history/early-modern-period/enlightenment-natural-rights-theory.md	how	3	0	ok
+domains/history/early-modern-period/enlightenment-natural-rights-theory.md	mis	8	1	fixed	bullet 3 said the first governments "excluded women from political rights" outright; New Jersey let propertied women vote 1776-1807, so changed to "largely excluded"
+domains/history/early-modern-period/enlightenment-natural-rights-theory.md	old:ex	2	2	fixed	said Locke wrote the Two Treatises to justify 1688 (most were drafted c. 1679-83; published 1689 and presented as a defense of 1688); "echo Locke almost verbatim" contradicted the paraphrase point and the new bullet, changed to "closely"
+domains/history/early-modern-period/enlightenment-natural-rights-theory.md	old:q:1:explanation	1	1	fixed	same Two Treatises dating error; reworded to published 1689 and read as a justification
+domains/history/early-modern-period/enlightenment-salon-sociability.md	mis	8	0	ok
+domains/history/early-modern-period/galilean-observation-experimentation.md	mis	8	0	ok
+domains/history/early-modern-period/galilean-observation-experimentation.md	old:core	1	1	fixed	Core Idea credited Galileo with seeing "Saturn's rings"; he saw Saturn's odd shape, and Huygens identified the ring in 1655
+domains/history/early-modern-period/galileo-telescope-observations.md	how	4	0	ok
+domains/history/early-modern-period/galileo-telescope-observations.md	mis	8	0	ok	note only: old Explainer calls Copernicus "a priest"; he was a cathedral canon and his ordination is uncertain; left as is
+domains/history/early-modern-period/humanist-education-studia-humanitatis.md	mis	6	0	ok
+domains/history/early-modern-period/humanist-education-studia-humanitatis.md	old:core	1	1	fixed	Core Idea listed "dialectic" among the studia humanitatis; the standard five (and the file's own Explainer, Q1, Q5) are grammar, rhetoric, poetry, history, moral philosophy
+domains/history/early-modern-period/jesuit-missionary-education.md	how	3	0	ok
+domains/history/early-modern-period/jesuit-missionary-education.md	mis	8	0	ok
+domains/history/early-modern-period/jesuit-missionary-education.md	old:ex	1	1	fixed	garbled sentence "In Japan, Matteo Ricci in China, and José de Acosta..." named no one for Japan; supplied Alessandro Valignano. Note only: "essentially invented the multinational religious institution" overstates (mendicant orders were already international)
+domains/history/early-modern-period/jesuit-missionary-education.md	old:q:4:explanation	1	1	fixed	claimed colleges were built where Protestant competition was strongest "not where Catholic populations were most secure"; Jesuit colleges were also everywhere in Italy, Spain and Portugal; narrowed to "many colleges in contested regions"
+domains/history/early-modern-period/john-locke-liberal-political-thought.md	how	3	0	ok
+domains/history/early-modern-period/john-locke-liberal-political-thought.md	mis	8	0	ok
+domains/history/early-modern-period/john-locke-liberal-political-thought.md	old:ex	1	1	fixed	"Locke was writing in the immediate aftermath of the Glorious Revolution"; most of the Treatises were drafted c. 1679-83 and published in 1689
+domains/history/early-modern-period/john-locke-liberal-political-thought.md	old:q:1:explanation	1	1	fixed	same dating error ("Locke was writing to justify the Glorious Revolution")
+domains/history/early-modern-period/joint-stock-corporations-trade.md	how	3	0	ok
+domains/history/early-modern-period/joint-stock-corporations-trade.md	mis	6	0	ok
+domains/history/early-modern-period/kepler-laws-planetary-motion.md	how	4	0	ok	Mars 1.52^3=3.51, sqrt=1.87; Jupiter 5.2^1.5=11.9 checked
+domains/history/early-modern-period/kepler-laws-planetary-motion.md	mis	8	0	ok
+domains/history/early-modern-period/linear-perspective-mathematics-art.md	how	3	0	ok
+domains/history/early-modern-period/linear-perspective-mathematics-art.md	mis	8	0	ok	note only: old Explainer's mirror description ("held up against a mirror... continuous with the actual building behind it") is loose; left as is
+domains/history/early-modern-period/locke-epistemology-sensation-ideas.md	how	4	0	ok
+domains/history/early-modern-period/locke-epistemology-sensation-ideas.md	mis	6	0	ok
+domains/history/early-modern-period/locke-epistemology-sensation-ideas.md	old:q:1	1	1	fixed	option B (children lack the supposed innate ideas) is Locke's own best-known argument ("children and idiots"), so the item had two defensible answers; replaced B with a non-Lockean distractor and softened "core argument" to "a central argument"
+domains/history/early-modern-period/lutheran-theology-sola-fide.md	how	3	0	ok
+domains/history/early-modern-period/lutheran-theology-sola-fide.md	mis	6	0	ok	note only: old Core Idea/Q1 explanation/Explainer overstate that sacraments and priests became unnecessary; the new bullet 3 corrects this, older text left
+domains/history/early-modern-period/machiavelli-political-realism.md	how	3	0	ok
+domains/history/early-modern-period/machiavelli-political-realism.md	mis	8	0	ok
+domains/history/early-modern-period/machiavelli-political-realism.md	old:ex	1	1	fixed	"The Prince opens with" the things-as-they-are claim; that passage is in chapter 15 (as the new How section says). Note only: "il principe virtuoso" looks like a coined term, left
+domains/history/early-modern-period/magellan-voyage-circumnavigation.md	how	5	0	ok
+domains/history/early-modern-period/magellan-voyage-circumnavigation.md	mis	8	0	ok
+domains/history/early-modern-period/martin-luther-95-theses-reformation.md	how	4	0	ok	Thesis 1 and Thesis 86 checked
+domains/history/early-modern-period/martin-luther-95-theses-reformation.md	mis	6	0	ok
+domains/history/early-modern-period/mechanical-philosophy-causation.md	how	3	0	ok
+domains/history/early-modern-period/mechanical-philosophy-causation.md	mis	6	1	fixed	bullet 1 said Descartes and Boyle "removed purposes from physical explanation"; Boyle defended final causes (Disquisition about Final Causes, 1688); reworded to explaining nature's workings by matter and motion
+domains/history/early-modern-period/mercantilism-national-wealth.md	how	4	0	ok
+domains/history/early-modern-period/mercantilism-national-wealth.md	mis	6	0	ok	note only: old Explainer "Smith coined the term mercantile system" is doubtful (Mirabeau's systeme mercantile is earlier); left
+domains/history/early-modern-period/middle-passage-atlantic-forced-migration.md	how	4	0	ok	15% death-rate arithmetic checked
+domains/history/early-modern-period/middle-passage-atlantic-forced-migration.md	mis	8	0	ok	note only: old Explainer presents the tight-packing/mortality link as settled; left
+domains/history/early-modern-period/military-revolution-gunpowder-warfare.md	how	3	0	ok
+domains/history/early-modern-period/military-revolution-gunpowder-warfare.md	mis	8	0	ok
+domains/history/early-modern-period/montesquieu-separation-governmental-powers.md	how	3	0	ok
+domains/history/early-modern-period/montesquieu-separation-governmental-powers.md	mis	6	0	ok
+domains/history/early-modern-period/montesquieu-separation-governmental-powers.md	old:ex	1	1	fixed	"The legislative could impeach the executive"; Montesquieu (XI.6) says the legislature may examine how laws are executed and punish the executive's ministers, but not judge the executive's person
+domains/history/early-modern-period/neoplatonism-renaissance-philosophy.md	how	4	0	ok
+domains/history/early-modern-period/neoplatonism-renaissance-philosophy.md	mis	6	0	ok	note only: old Q2/Explainer tie Cosimo's patronage of Ficino to 1453 (usually traced to the Council of Florence and Plethon), call Pico Ficino's "student", and state the Botticelli Neoplatonic reading as fact; left
+domains/history/early-modern-period/newton-laws-motion-gravity.md	how	3	0	ok	Moon test 9.8/3600 and 4pi^2 r/T^2 both about 0.0027 m/s^2 checked
+domains/history/early-modern-period/newton-laws-motion-gravity.md	mis	6	0	ok
+domains/history/early-modern-period/newtonian-synthesis-physics.md	how	3	0	ok
+domains/history/early-modern-period/newtonian-synthesis-physics.md	mis	6	0	ok	note only: bullets 1 and 3 are correct but sit uneasily with old Q1 distractor A (Kepler's laws as approximations) and with the Core Idea/Explainer framing of Newton's universe as deterministic mechanism; left
+domains/history/early-modern-period/peace-of-augsburg.md	how	3	0	ok
+domains/history/early-modern-period/peace-of-augsburg.md	mis	6	0	ok
+domains/history/early-modern-period/peace-of-augsburg.md	old:ex	1	1	fixed	Ecclesiastical Reservation misdescribed as "Church lands converting to Lutheranism after 1552 must return" and "never enforced"; it required a converting ecclesiastical prince to give up office and lands, Protestants never accepted it, and it was enforced by force in the Cologne War (1583-88)
+domains/history/early-modern-period/peace-of-augsburg.md	old:q:3	2	2	fixed	same misdescription in stem ("never enforced") and explanation; reworded stem and explanation, answer (true) unchanged
+domains/history/early-modern-period/philosophes-enlightenment-movement.md	how	3	0	ok
+domains/history/early-modern-period/philosophes-enlightenment-movement.md	mis	8	0	ok
+domains/history/early-modern-period/religious-toleration-theory-practice.md	how	3	0	ok
+domains/history/early-modern-period/religious-toleration-theory-practice.md	mis	8	0	ok
+domains/history/early-modern-period/religious-toleration-theory-practice.md	old:ex	1	1	fixed	"their own law courts"; the Edict created bipartisan chambers within the parlements (as Q3 already says)
+domains/history/early-modern-period/religious-toleration-theory-practice.md	old:q:0:explanation	1	1	fixed	"separate law courts"; same correction
+domains/history/early-modern-period/renaissance-artistic-patronage.md	how	3	0	ok
+domains/history/early-modern-period/renaissance-artistic-patronage.md	mis	6	0	ok
+domains/history/early-modern-period/renaissance-artistic-patronage.md	old:ex	2	2	fixed	absolutes "No Renaissance masterwork appeared because an artist felt like making it" and "Every major work was produced in response to a contract" (counterexample: Michelangelo's late uncommissioned Pietas); changed to "Few"/"Most"
+domains/history/early-modern-period/renaissance-artistic-patronage.md	old:q:4:explanation	1	1	fixed	called the period a "pre-print" world; printing spread across Italy from the 1460s-70s; changed to "pre-mass-media"
+domains/history/early-modern-period/renaissance-banking-finance-medici.md	how	3	0	ok
+domains/history/early-modern-period/renaissance-banking-finance-medici.md	mis	6	0	ok
+domains/history/early-modern-period/renaissance-banking-finance-medici.md	old:core	1	1	fixed	Core Idea said the Medici "developed" double-entry bookkeeping, contradicting the file's own Q4 and Explainer; changed to "used"
+domains/history/early-modern-period/renaissance-banking-finance-medici.md	old:ex	1	1	fixed	"letter of credit (lettera di cambio)"; the lettera di cambio is a bill of exchange; renamed (also in Q1 option/explanation and Q5 answer for consistency)
+domains/history/early-modern-period/renaissance-classical-literature-revival.md	how	3	0	ok
+domains/history/early-modern-period/renaissance-classical-literature-revival.md	mis	6	0	ok
+domains/history/early-modern-period/renaissance-classical-literature-revival.md	old:ex	2	2	fixed	said "most of Aristotle's works" were preserved only outside the West (most were in Latin by the 13th century; changed to "Aristotle in the original Greek"); had Petrarch and Boccaccio (d. 1374/75) meeting 15th-century Greek refugees, changed to their successors

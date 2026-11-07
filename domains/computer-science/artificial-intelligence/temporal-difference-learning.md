@@ -35,6 +35,12 @@ Temporal difference learning updates value estimates using the difference betwee
 ## How It's Best Learned
 Implement TD(0) and TD(1) on a simple domain and observe convergence differences; then implement TD(λ) with eligibility traces to understand the spectrum between TD(0) and Monte Carlo.
 
+## Common Misconceptions
+- TD learning needs a model of the environment because it looks ahead to the next state. (TD uses the next state that was actually observed and its current value estimate. It needs no transition probabilities.)
+- The TD error is the difference between the prediction and the true value. (The target r + γV(s') is itself built from an estimate. The TD error compares two predictions, one made a step later than the other.)
+- TD(0) is unbiased because it updates after every real step. (Its target depends on V(s'), which can be wrong, so TD(0) is biased. In exchange, its updates usually have lower variance than Monte Carlo returns.)
+- A larger λ is always better because it gets closer to the true return. (Larger λ lowers bias but raises variance. The best value depends on the problem and is often somewhere in between.)
+
 ## Questions
 
 ```yaml

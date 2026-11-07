@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Aminoglycosides (streptomycin, gentamicin, tobramycin) bind the bacterial 30S ribosomal subunit and inhibit protein synthesis by causing mRNA misreading and translation termination. They are bactericidal due to production of truncated, non-functional proteins. Uptake requires an energy-dependent active transport process, explaining their ineffectiveness against anaerobic bacteria.
 
+## How It's Best Learned
+Draw the 30S decoding center twice: once with a correct tRNA, where A1492 and A1493 flip out to check the match, and once with an aminoglycoside holding them flipped out. Then trace the kill as a loop diagram: drug entry, misreading, faulty membrane proteins, more drug entry. Finish by asking what breaks the loop in an obligate anaerobe.
+
+## Common Misconceptions
+- Aminoglycosides kill bacteria by stopping the ribosome. (The main effect is misreading: the ribosome keeps translating but accepts wrong tRNAs, and the faulty proteins damage the membrane.)
+- Anaerobes resist aminoglycosides because their ribosomes do not bind the drug. (The target can be susceptible; the problem is uptake, which depends on the proton motive force that aerobic respiration supplies.)
+- All drugs that bind the bacterial ribosome act the same way. (Ribosome-targeting classes differ; many are bacteriostatic, while aminoglycosides are bactericidal because of the misreading and membrane-damage loop.)
+
 ## Questions
 
 ```yaml

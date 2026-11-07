@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bacteriophages undergo either lytic cycles (rapid replication, host cell lysis, phage release) or lysogenic cycles (integration into the bacterial chromosome as prophages). In lysogeny, prophage DNA replicates along with host DNA and is inherited by daughter cells until induction (stress or specific signals) triggers excision and the lytic cycle. Temperate phages can alternate between cycles; lysogenic conversion allows phages to transfer virulence genes, antibiotic resistance, and metabolic capabilities.
 
+## How It's Best Learned
+Draw the two cycles as a fork that starts at one infected cell. One branch goes through replication, assembly and lysis; the other goes through integration, cell division with the prophage, and a return to the lytic branch when stress destroys CI repressor. Then follow a single toxin gene through the lysogenic branch to see how lysogenic conversion turns a harmless strain into a pathogen.
+
+## Common Misconceptions
+- Every phage can choose between lytic and lysogenic growth. (Virulent phages such as T4 can only go lytic; only temperate phages such as lambda can form prophages.)
+- A prophage is a dead or broken phage. (It is a complete phage genome held silent by repressor, and induction can send it back into the lytic cycle.)
+- The whole phage particle enters the bacterium. (In phages such as T4 and lambda, the capsid stays outside and only the genome is injected.)
+- A lysogen is a sick cell waiting to die. (Lysogens can grow normally for many generations and may gain new traits, such as toxin genes, from the prophage.)
+
 ## Questions
 
 ```yaml

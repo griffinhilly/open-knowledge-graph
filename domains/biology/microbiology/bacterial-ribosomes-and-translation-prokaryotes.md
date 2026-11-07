@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bacterial ribosomes are 70S (smaller than eukaryotic 80S) and consist of 30S and 50S subunits. This structural difference allows selective inhibition by antibiotics like tetracycline and streptomycin, which bind prokaryotic but not eukaryotic ribosomes. Bacteria couple transcription and translation, allowing rapid protein synthesis.
 
+## How It's Best Learned
+Draw the 70S ribosome with its 30S and 50S subunits, then mark where each drug class binds: aminoglycosides and tetracyclines on the 30S, macrolides and chloramphenicol on the 50S. For each, write which step of translation it blocks. Then sketch one gene with RNA polymerase still moving and ribosomes already on the growing mRNA, to make coupling visible.
+
+## Common Misconceptions
+- A 30S and a 50S subunit should add up to an 80S ribosome. (Svedberg units measure sedimentation rate, which depends on shape as well as mass, so 30S plus 50S gives 70S.)
+- Bacterial ribosomes do different chemistry from human ribosomes. (Both read codons and form peptide bonds the same way; the differences are in rRNA, proteins and drug-binding pockets.)
+- Every antibiotic that targets the ribosome binds the same spot. (Different classes bind different sites on the 30S or 50S subunit and block different steps.)
+- Ribosome-targeting antibiotics cannot affect human cells at all. (Mitochondrial ribosomes resemble bacterial ones, so some of these drugs cause side effects through them.)
+
 ## Questions
 
 ```yaml

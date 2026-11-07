@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Fungi are osmotrophs that absorb nutrients by secreting extracellular enzymes (cellulases, proteases, amylases) and importing breakdown products. Many are saprotrophs that decompose dead organic matter; others are parasites or mutualists. Fungal enzymatic capacity is extraordinary and underlies their ecological role in nutrient cycling and biotechnology.
 
+## How It's Best Learned
+Grow a mold on a starch agar plate, then flood it with iodine. The clear halo around the colony, where starch no longer stains, shows enzymes working outside the hyphae and ahead of them. Then match each major substrate to its enzyme, such as cellulose to cellulases and lignin to peroxidases and laccases. Finish by comparing feeding styles: saprotroph, parasite and mycorrhizal partner.
+
+## Common Misconceptions
+- Osmotrophy means taking up food by osmosis. (Osmosis moves water; osmotrophy means digesting food outside the cell with secreted enzymes, then importing the small products through transporters.)
+- Fungi eat by engulfing food particles, as animals and amoebae do. (Fungal walls rule out engulfing; digestion happens in the substrate before uptake.)
+- All fungi are decomposers of dead matter. (Many are parasites of living hosts or mutualists such as mycorrhizal fungi that trade nutrients with plants.)
+- Mold spreads over bread by moving around. (The colony extends by hyphal tip growth, secreting enzymes into new substrate as it advances.)
+
 ## Questions
 
 ```yaml

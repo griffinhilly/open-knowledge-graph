@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Support Vector Regression extends SVMs to regression by fitting a hyperplane while constraining prediction errors within a margin. SVR handles non-linearity via kernels and is robust to outliers. The epsilon parameter controls the trade-off between model complexity and allowable error, providing intuitive control over generalization.
 
+## How It's Best Learned
+Compare loss functions on the same residuals before fitting anything. With ε = 0.5, residuals of 0.2, −0.8 and 1.5 give epsilon-insensitive losses of 0, 0.3 and 1.0, while squared loss gives 0.04, 0.64 and 2.25. Then fit SVR to noisy 1D data, shade the tube, and vary ε and C one at a time while counting support vectors.
+
+## Common Misconceptions
+- The ε tube plays the same role as the margin in SVM classification, so SVR tries to make the tube as wide as possible. (You set ε yourself. The optimizer minimizes the size of the weights, which keeps the function flat, plus C times the slack for points outside the tube.)
+- Points inside the tube are thrown out of the training data. (They take part in the optimization, but at the solution their dual coefficients are zero, so they do not appear in the final prediction formula.)
+- ε and C do the same job, so tuning one is enough. (ε sets how large an error is ignored. C sets how heavily errors beyond ε are penalized. They interact and are usually tuned together.)
+- Because SVR is robust to outliers, feature scaling does not matter. (Kernels such as RBF depend on distances between inputs, so features on large scales can dominate unless the inputs are standardized.)
+
 ## Questions
 
 ```yaml

@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 In a series RLC circuit, resonance occurs at ω₀ = 1/√(LC), where reactive impedances cancel and Z = R is minimum. Current is maximum: I₀ = V₀/R. Sharpness of resonance is characterized by quality factor Q = ω₀L/R = 1/(ω₀RC). Resonance is crucial in tuning, filtering, power transmission, and forms the bridge from circuits to electromagnetic waves.
 
+## How It's Best Learned
+Compute a resonance curve by hand for L = 10 mH, C = 1 μF, R = 10 Ω and a 1 V source. Then ω₀ = 10⁴ rad/s, Q = 10 and the peak current is 0.1 A. At ω = 2×10⁴ rad/s, X_L − X_C = 150 Ω and the current falls to about 6.7 mA. At resonance, the inductor and the capacitor each have a 10 V amplitude across them, ten times the source.
+
+## Common Misconceptions
+- The voltage across the inductor or capacitor cannot exceed the source voltage. (At resonance each can reach Q times the source amplitude. The two voltages are opposite in phase, so they cancel in the loop sum.)
+- At resonance the inductor and capacitor drop out of the circuit. (Their reactances cancel in the total impedance, but each still stores energy and passes it back and forth with the other.)
+- A parallel RLC circuit also has its minimum impedance at resonance. (For the ideal parallel circuit, the impedance is largest at resonance, and the current drawn from the source is smallest.)
+- After a sudden kick, the circuit rings at exactly ω₀. (A damped circuit rings at √(ω₀² − (R/2L)²), slightly below ω₀. The difference is small when Q is high.)
+
 ## Questions
 
 ```yaml

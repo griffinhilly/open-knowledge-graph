@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The integral forms relate fluxes and circulations to their sources: Gauss's law (flux = enclosed charge), Ampère-Maxwell law (circulation = enclosed current plus displacement current). These forms apply the divergence and Stokes theorems and often simplify problems with high symmetry.
 
+## How It's Best Learned
+Derive each integral law from its differential partner, writing the divergence or Stokes step explicitly. Then work three symmetric cases side by side: a charged sphere with a spherical surface, a long line charge with a coaxial cylinder, and a long wire with a circular Amperian loop. Last, redo the charging-capacitor puzzle with a flat surface and a bulging one.
+
+## Common Misconceptions
+- Gauss's law only holds for surfaces that match the symmetry of the charge. (The law holds for every closed surface. Symmetry only decides whether you can pull E out of the integral and solve for it.)
+- Zero net flux through a closed surface means E is zero everywhere on it. (Zero flux means the enclosed charge is zero. Field can enter through one part of the surface and leave through another.)
+- Charges outside the Gaussian surface do not affect the field on it. (Outside charges change E on the surface. Their flux in and out cancels, so they do not change the total flux.)
+- The circulation of B around a loop depends on which surface you span it with. (With the displacement current included, every surface bounded by the same loop gives the same total current.)
+
 ## Questions
 
 ```yaml

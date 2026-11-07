@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Antimicrobial agents exploit microbial-specific processes: antibiotics inhibit cell wall synthesis (β-lactams, glycopeptides), protein synthesis (aminoglycosides, macrolides), nucleic acid synthesis (fluoroquinolones), or metabolism (trimethoprim, sulfonamides). Selectivity depends on structural differences between prokaryotic and eukaryotic targets. Antifungals target ergosterol in fungal membranes; antivirals exploit viral-specific enzymes like protease or reverse transcriptase.
 
+## How It's Best Learned
+Draw a single bacterial cell and place each drug class on the structure it hits: the wall, the 30S and 50S subunits, gyrase, RNA polymerase, and the folate pathway. Beside each label, write the host difference that makes the drug selective. Then compare β-lactams and vancomycin step by step, since both block cross-linking but bind different molecules.
+
+## Common Misconceptions
+- Antibiotics work against viruses and fungi too. (Antibacterial drugs hit bacterial structures; fungi and viruses need agents aimed at their own targets, such as ergosterol synthesis or viral enzymes.)
+- All protein synthesis inhibitors act the same way. (They bind different sites and steps: aminoglycosides cause misreading at the 30S subunit, while macrolides and chloramphenicol act on the 50S subunit.)
+- β-lactams and vancomycin share a target, so resistance to one gives resistance to the other. (β-lactams bind the PBP enzyme and vancomycin binds the D-Ala-D-Ala substrate, so altered PBPs do not protect against vancomycin.)
+- Bactericidal drugs are better than bacteriostatic drugs for every infection. (Bacteriostatic drugs treat many infections well when the immune system can clear the halted bacteria; the choice depends on the patient and the site.)
+
 ## Questions
 
 ```yaml

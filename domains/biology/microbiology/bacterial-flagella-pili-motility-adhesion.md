@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Flagella are helical, rotating appendages that propel bacteria through liquids, driven by proton gradients across the membrane. Pili (fimbriae) are hair-like structures that mediate adhesion to surfaces and host cells. Type IV pili enable twitching motility. These structures are essential for pathogenesis and environmental survival.
 
+## How It's Best Learned
+Make a three-row table for the flagellum, the Type I pilus and the Type IV pilus. For each, record what it is built from, what powers or drives it, what it does, and where that matters, such as swimming in liquid, binding the bladder wall through FimH, or twitching across a surface. Then predict the phenotype of a mutant missing each structure, one at a time.
+
+## Common Misconceptions
+- Pili are short flagella that also move the cell. (Most pili are for attachment; Type IV pili move cells only by extending and retracting, and none of them spin like flagella.)
+- The flagellar motor runs on ATP. (It runs on ion flow through the stator proteins; in E. coli this is proton flow, the same proton motive force that drives ATP synthase.)
+- Twitching motility is a kind of swimming. (Twitching happens on solid surfaces, as the cell pulls itself forward by retracting attached pili.)
+
 ## Questions
 
 ```yaml
@@ -30,11 +38,11 @@ Flagella are helical, rotating appendages that propel bacteria through liquids, 
   type: multiple-choice
   options:
     - "Correct — ATP is the direct fuel for flagellar rotation via the stator proteins"
-    - "Incorrect — the flagellar motor is powered by proton flow through the stator proteins (the proton motive force), not by ATP hydrolysis; blocking ATP synthase would collapse the PMF and stop the motor, but not because ATP was removed"
+    - "Incorrect — the flagellar motor is powered by proton flow through the stator proteins (the proton motive force), not by ATP hydrolysis; in a respiring cell, blocking ATP synthase leaves the PMF in place and the motor keeps turning"
     - "Incorrect — the flagellar motor uses GTP, not ATP or PMF"
     - "Correct — ATP powers the MotA/MotB stator proteins that rotate the basal body"
   answer: 1
-  explanation: "The bacterial flagellar motor is powered by the proton motive force: protons flow down their electrochemical gradient through the stator proteins (MotA/MotB), driving rotation of the rotor at up to 1,000 rpm. ATP is not the direct energy source. ATP synthase uses PMF to make ATP — so blocking ATP synthase collapses PMF (and thus would stop the motor), but the mechanism is indirect and the reasoning in the hypothesis is wrong. The flagellar motor and ATP synthase are two different consumers of the same PMF currency."
+  explanation: "The bacterial flagellar motor is powered by the proton motive force: protons flow down their electrochemical gradient through the stator proteins (MotA/MotB), driving rotation of the rotor at hundreds of revolutions per second. ATP is not the direct energy source. ATP synthase uses PMF to make ATP, so blocking it does not remove the motor's power supply; in a respiring cell, electron transport keeps the PMF up and the motor keeps turning. The flagellar motor and ATP synthase are two different consumers of the same PMF currency."
 
 - question: "A bacterium possesses Type IV pili but no flagella. Which phenotype would you predict?"
   type: multiple-choice

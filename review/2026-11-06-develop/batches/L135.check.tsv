@@ -1,0 +1,72 @@
+domains/history/modern-history/industrial-mechanization-factories.md	how	3	0	ok
+domains/history/modern-history/industrial-mechanization-factories.md	mis	6	0	ok
+domains/history/modern-history/industrial-urbanization-cities.md	how	3	0	ok
+domains/history/modern-history/industrial-urbanization-cities.md	mis	6	0	ok
+domains/history/modern-history/international-organizations.md	how	3	0	ok
+domains/history/modern-history/international-organizations.md	mis	8	0	ok
+domains/history/modern-history/iron-curtain-cold-war-divide.md	how	4	0	ok
+domains/history/modern-history/iron-curtain-cold-war-divide.md	mis	8	0	ok
+domains/history/modern-history/korean-war-proxy-conflict.md	how	4	0	ok
+domains/history/modern-history/korean-war-proxy-conflict.md	mis	6	1	fixed	Bullet 3 labeled "the Soviet Union planned the invasion" a misconception, but Soviet advisers did help draft the attack plan; reworded belief to Stalin pushing a reluctant North Korea and added the Soviet planning role to the correction
+domains/history/modern-history/late-twentieth-century-globalization.md	how	3	0	ok
+domains/history/modern-history/late-twentieth-century-globalization.md	mis	6	0	ok
+domains/history/modern-history/mass-media-propaganda.md	how	3	0	ok
+domains/history/modern-history/mass-media-propaganda.md	mis	6	0	ok
+domains/history/modern-history/militarism-alliance-system-prewar.md	how	3	0	ok
+domains/history/modern-history/militarism-alliance-system-prewar.md	mis	6	1	fixed	Bullet 3 belief ("generals expected the long trench war") was a strawman few learners hold; replaced with the real over-generalization (everyone expected a short war) and corrected with Moltke and Kitchener's warnings of a long war
+domains/history/modern-history/militarism-arms-race.md	how	3	0	ok
+domains/history/modern-history/militarism-arms-race.md	mis	6	1	fixed	Bullet 2 correction overstated an absolute ("neither can tell defensive from offensive weapons"); softened to "cannot reliably tell"
+domains/history/modern-history/modernism-cultural-movement.md	how	3	0	ok
+domains/history/modern-history/modernism-cultural-movement.md	mis	6	0	ok
+domains/history/modern-history/nation-state-consolidation-19th-century.md	how	4	0	ok
+domains/history/modern-history/nation-state-consolidation-19th-century.md	mis	6	0	ok
+domains/history/modern-history/national-self-determination.md	how	3	0	ok
+domains/history/modern-history/national-self-determination.md	mis	6	0	ok
+domains/history/modern-history/national-self-determination.md	old:ex	1	0	ok	Noted, not changed: Explainer says Wilson championed self-determination "as one of his Fourteen Points"; the phrase itself is not in the Fourteen Points (it appears in his February 1918 address), though several Points apply the idea
+domains/history/modern-history/nationalism-political-ideology.md	how	3	0	ok
+domains/history/modern-history/nationalism-political-ideology.md	mis	6	0	ok
+domains/history/modern-history/nuclear-deterrence-strategy.md	how	4	0	ok
+domains/history/modern-history/nuclear-deterrence-strategy.md	mis	6	0	ok
+domains/history/modern-history/nuclear-weapons-and-deterrence.md	how	3	0	ok
+domains/history/modern-history/nuclear-weapons-and-deterrence.md	mis	6	0	ok
+domains/history/modern-history/operation-barbarossa-eastern-struggle.md	how	4	1	fixed	Said the Commissar Order shows why occupied people had little reason to collaborate; that order targeted Soviet political officers, so added the Barbarossa jurisdiction decree that exempted German soldiers from prosecution for crimes against Soviet civilians
+domains/history/modern-history/operation-barbarossa-eastern-struggle.md	mis	6	0	ok
+domains/history/modern-history/operation-barbarossa-eastern-struggle.md	old:ex	1	1	fixed	Explainer called 27 million Soviet dead "the vast majority of WWII's dead" (total was roughly 70+ million); changed to "the largest death toll of any country in WWII"
+domains/history/modern-history/pan-africanism-black-unity.md	how	4	0	ok
+domains/history/modern-history/pan-africanism-black-unity.md	mis	6	0	ok
+domains/history/modern-history/postcolonial-development-and-modernization.md	how	3	0	ok
+domains/history/modern-history/postcolonial-development-and-modernization.md	mis	6	0	ok
+domains/history/modern-history/postcolonial-state-building-challenges.md	how	4	0	ok
+domains/history/modern-history/postcolonial-state-building-challenges.md	mis	6	0	ok
+domains/history/modern-history/postcolonial-state-building-challenges.md	old:q:2:explanation	1	1	fixed	Old explanation said the Berlin Conference "produced African borders", contradicting the new (correct) misconception bullet; reworded to rules at Berlin and later treaties fixing borders
+domains/history/modern-history/postwar-settlement-international-order.md	how	3	0	ok
+domains/history/modern-history/postwar-settlement-international-order.md	mis	6	0	ok
+domains/history/modern-history/postwar-settlement-international-order.md	old:ex	1	0	ok	Noted, not changed: Explainer's "Reparations were set at 132 billion gold marks (the final figure came later)" is muddled; the treaty set no sum and the 132 billion figure was fixed in 1921
+domains/history/modern-history/potsdam-occupation-germany-reparations.md	how	4	0	ok
+domains/history/modern-history/potsdam-occupation-germany-reparations.md	mis	6	0	ok
+domains/history/modern-history/racial-genocide-holocaust-context.md	how	4	1	fixed	"Hilberg's three stages" is wrong; Hilberg's destruction process is usually summarized as definition, expropriation, concentration, annihilation (ghettoization, which the exercise asks to place, is the concentration stage); named the four stages
+domains/history/modern-history/racial-genocide-holocaust-context.md	mis	6	0	ok
+domains/history/modern-history/racial-genocide-holocaust-context.md	old:ex	1	1	fixed	Explainer said Hilberg identified "three stages" and omitted concentration; added concentration (ghettos and camps)
+domains/history/modern-history/romantic-nationalism-ethnic-identity.md	how	3	0	ok
+domains/history/modern-history/romantic-nationalism-ethnic-identity.md	mis	6	0	ok
+domains/history/modern-history/scramble-africa.md	how	3	0	ok
+domains/history/modern-history/scramble-africa.md	mis	6	0	ok
+domains/history/modern-history/scramble-africa.md	old:q:2:explanation	1	1	fixed	Said diplomats "drew lines on maps in Berlin" (Berlin Conference did not draw borders); changed to "in European capitals"
+domains/history/modern-history/scramble-africa.md	old:q:4:answer	1	1	fixed	"choices made in Berlin in 1885" changed to "choices made in European capitals" for the same reason
+domains/history/modern-history/scramble-africa.md	old:ex	1	1	fixed	Explainer "drew lines on maps in Berlin" changed to "in European capitals" (the Explainer's own Berlin Conference paragraph correctly says the conference set claiming rules)
+domains/history/modern-history/second-industrial-revolution-electricity.md	how	3	0	ok
+domains/history/modern-history/second-industrial-revolution-electricity.md	mis	6	0	ok
+domains/history/modern-history/second-industrial-revolution-electricity.md	old:ex	1	1	fixed	"GE's Menlo Park" is wrong; Menlo Park was Edison's lab (GE's lab was in Schenectady); changed to "Edison's Menlo Park, later GE's laboratory and Bell Labs"
+domains/history/modern-history/socialism-worker-state.md	how	3	0	ok
+domains/history/modern-history/socialism-worker-state.md	mis	8	0	ok
+domains/history/modern-history/soviet-union-collapse-communism.md	how	3	0	ok
+domains/history/modern-history/soviet-union-collapse-communism.md	mis	6	0	ok
+domains/history/modern-history/spanish-civil-war-ideological-preview.md	how	3	0	ok
+domains/history/modern-history/spanish-civil-war-ideological-preview.md	mis	6	0	ok
+domains/history/modern-history/spanish-civil-war-ideological-preview.md	old:q:0:options	1	1	fixed	Keyed answer called Guernica "the first deliberate aerial bombardment of a civilian population center in modern warfare" (false: WWI raids, Madrid 1936, Durango March 1937 came earlier); reworded to "the most notorious aerial bombardment of a civilian town up to that time"; answer index unchanged
+domains/history/modern-history/spanish-civil-war-ideological-preview.md	old:q:2:explanation	1	1	fixed	Listed Orwell and Hemingway among International Brigades volunteers; Orwell fought with the POUM militia and Hemingway was a correspondent; replaced with Orwell serving in the POUM militia outside the Brigades
+domains/history/modern-history/spanish-civil-war-ideological-preview.md	old:ex	2	2	fixed	Same two errors in the Explainer (Guernica "first" claim; Orwell and Hemingway as Brigade volunteers); fixed the same way. Also noted, not changed: "Republic, elected in 1931, was a coalition of ... anarchists" (anarchists were not in the 1931 government)
+domains/history/modern-history/stalinism-totalitarian-state.md	how	3	0	ok
+domains/history/modern-history/stalinism-totalitarian-state.md	mis	6	0	ok
+domains/history/modern-history/third-world-development-paths.md	how	3	0	ok
+domains/history/modern-history/third-world-development-paths.md	mis	6	1	fixed	Bullet 1 said the link to poverty "came later"; Sauvy's 1952 coinage already meant poor nations ignored by both blocs (the Third Estate analogy). Rewrote as "only ever a label for poor countries", corrected with the Cold War meaning Sauvy also gave it

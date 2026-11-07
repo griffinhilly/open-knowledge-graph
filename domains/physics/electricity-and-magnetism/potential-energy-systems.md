@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Potential energy U = qV for a charge q at potential V. For systems of multiple charges, U = ½Σᵢ qᵢVᵢ (factor of ½ avoids double counting). Energy is required to assemble charges against the field.
 
+## How It's Best Learned
+Compute one system two ways. Put q, q and −q at the corners of an equilateral triangle of side a. Summing pairs gives kq²/a − 2kq²/a = −kq²/a. With ½ΣqᵢVᵢ, the potential at each +q is zero and at −q it is 2kq/a, so U = ½(−2kq²/a) = −kq²/a. Then assemble the charges in a different order and get the same total.
+
+## Common Misconceptions
+- Potential energy belongs to each charge separately. (Electric potential energy belongs to the system of interacting charges. The energy kq₁q₂/r is shared by the pair, which is why counting it at each charge doubles it.)
+- Negative potential energy means the system has no energy or is impossible. (Negative U means the configuration is bound. You must add energy to pull the charges apart to infinity.)
+- The order in which you bring the charges in changes the total energy. (The electrostatic force is conservative, so the total depends only on the final positions.)
+- Potential and potential energy are the same thing. (Potential V is energy per unit charge. A negative charge at a positive potential has negative potential energy U = qV.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Potential energy U = qV for a charge q at potential V. For systems of multiple c
 
 - question: "Explain why the formula for total potential energy of a system of charges is U = ½ΣᵢqᵢVᵢ rather than ΣᵢqᵢVᵢ, and identify at least one other formula in electrostatics that contains a ½ for the same reason."
   type: short-answer
-  answer: "The raw sum ΣᵢqᵢVᵢ counts each pairwise interaction twice: the interaction between charges i and j appears in both qᵢVⱼ and qⱼVᵢ. Dividing by 2 corrects for this. The same factor appears in the capacitor energy U = ½CV² = ½QV: as charge builds up on a capacitor, each increment dq is transferred at voltage q/C, and integrating gives the ½. The factor also appears in the energy density of the electric field, u = ½ε₀E², for the same underlying reason — all three formulas count the self-consistent assembly of a charge distribution."
+  answer: "The raw sum ΣᵢqᵢVᵢ counts each pairwise interaction twice: the interaction between charges i and j appears in both qᵢVᵢ and qⱼVⱼ. Dividing by 2 corrects for this. The same factor appears in the capacitor energy U = ½CV² = ½QV: as charge builds up on a capacitor, each increment dq is transferred at voltage q/C, and integrating gives the ½. The factor also appears in the energy density of the electric field, u = ½ε₀E², for the same underlying reason — all three formulas count the self-consistent assembly of a charge distribution."
   explanation: "A useful mnemonic: whenever you sum over all charges or fields in a self-consistent system (where each element contributes to the field felt by every other), a factor of ½ appears to avoid double-counting. It shows up throughout both electrostatics and magnetostatics (magnetic energy density u = B²/(2μ₀), inductor energy U = ½LI²)."
 ```
 

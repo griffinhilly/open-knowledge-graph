@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Ohm's law in microscopic form: J⃗ = σE⃗, where σ = nq²τ/m is conductivity. In macroscopic form: V = IR, where R = ρL/A is resistance (ρ = 1/σ is resistivity). Resistance depends on material (ρ) and geometry (L/A). Ohm's law emerges from drift motion of charge carriers colliding with the lattice; it is a material property that holds for linear response.
 
+## How It's Best Learned
+Derive V = IR from J = σE for a uniform wire, then put in numbers for copper. With n ≈ 8.5×10²⁸ m⁻³ and ρ ≈ 1.7×10⁻⁸ Ω·m, τ = m/(nq²ρ) ≈ 2.5×10⁻¹⁴ s. A 1 A current in a 1 mm² copper wire gives a drift speed of about 0.07 mm/s. That number shows how slowly the carriers themselves move.
+
+## Common Misconceptions
+- Electrons in a wire move at nearly the speed of light. (Their drift speed in ordinary wires is a small fraction of a millimeter per second. The signal travels fast because the field spreads along the wire quickly.)
+- A constant field gives each electron a constant velocity, the way a push keeps a cart moving. (A field alone would make the electron accelerate. The average drift is steady because collisions keep resetting the velocity, about once every τ.)
+- Resistance and resistivity are the same quantity. (Resistivity ρ belongs to the material. Resistance R = ρL/A also depends on the length and cross-section of the sample.)
+- Heating raises the resistance of every conductor. (Heating raises the resistance of metals by shortening τ. In semiconductors, heating creates more carriers and the resistance falls.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Ohm's law in microscopic form: J⃗ = σE⃗, where σ = nq²τ/m is conductivit
 
 - question: "Explain why a semiconductor's resistance decreases as temperature increases, while a metal's resistance increases — despite both obeying J = σE with σ = nq²τ/m."
   type: short-answer
-  answer: "The conductivity formula contains two temperature-sensitive quantities: carrier density n and scattering time τ. In metals, n is approximately constant (the conduction band is full), so temperature only affects τ — more lattice vibrations cause more frequent collisions, reducing τ, decreasing σ, and increasing resistance. In semiconductors, the conduction band is mostly empty at low temperatures; increasing temperature promotes electrons across the band gap, dramatically increasing n. This increase in n dominates over the decrease in τ, so σ increases and resistance falls."
+  answer: "The conductivity formula contains two temperature-sensitive quantities: carrier density n and scattering time τ. In metals, n is approximately constant (metals already have a high, fixed density of free electrons), so temperature only affects τ — more lattice vibrations cause more frequent collisions, reducing τ, decreasing σ, and increasing resistance. In semiconductors, the conduction band is mostly empty at low temperatures; increasing temperature promotes electrons across the band gap, dramatically increasing n. This increase in n dominates over the decrease in τ, so σ increases and resistance falls."
   explanation: "Both behaviors follow from the same formula, with different dominant mechanisms. In metals τ is the controlling variable; in semiconductors n is. Temperature coefficient of resistance is positive for metals and negative for semiconductors — a direct consequence. This has practical implications: superconducting metals and cooling improve metallic conductivity, while semiconductor devices conduct better when heated."
 ```
 

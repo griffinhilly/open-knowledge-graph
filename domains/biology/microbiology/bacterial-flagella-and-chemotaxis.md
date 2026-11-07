@@ -23,7 +23,16 @@ status: validated
 # Bacterial Flagella, Motility, and Chemotaxis
 
 ## Core Idea
-Bacterial flagella are rigid, helical protein filaments composed of flagellin that rotate at speeds up to 100,000 rpm, powered by a proton gradient across the cell membrane. This flagellar motor enables bacterial movement up to 60 μm/s. Chemotaxis allows bacteria to navigate chemical gradients by modulating rotation direction: tumbling (counterclockwise rotation) for random reorientation and smooth runs (clockwise) toward attractants.
+Bacterial flagella are rigid, helical protein filaments composed of flagellin that rotate at speeds up to 100,000 rpm, powered by a proton gradient across the cell membrane. This flagellar motor enables bacterial movement up to 60 μm/s. Chemotaxis allows bacteria to navigate chemical gradients by modulating rotation direction: tumbling (clockwise rotation) for random reorientation and smooth runs (counterclockwise) toward attractants.
+
+## How It's Best Learned
+Simulate the biased random walk on paper: a dot moves in straight runs and picks a new random heading at each tumble. Make tumbles less likely whenever the last run went up a drawn gradient, and the dot drifts toward the source within a few dozen steps. Then map each rule of the game onto a protein: receptor, CheA, CheY, and the CheR and CheB pair that resets the baseline.
+
+## Common Misconceptions
+- Bacteria steer toward food by turning toward it. (They cannot steer; they lengthen runs that happen to head up the gradient and tumble more often when things get worse.)
+- A bacterium compares the concentration at its front and back. (The cell is too small for that difference to be detectable, so it compares the concentration now with a few seconds ago.)
+- Attractant binding switches the signaling pathway on. (Attractant binding inhibits CheA, so less phospho-CheY reaches the motor and the cell tumbles less.)
+- Bacterial flagella whip back and forth like sperm tails. (Bacterial flagella are rigid helices spun by a rotary motor powered by ion flow (protons in E. coli, sodium ions in Vibrio), unlike the bending eukaryotic flagellum.)
 
 ## Questions
 

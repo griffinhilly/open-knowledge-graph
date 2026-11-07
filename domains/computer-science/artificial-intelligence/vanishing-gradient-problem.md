@@ -30,6 +30,12 @@ During backpropagation, gradients multiply across layers; with saturating activa
 ## How It's Best Learned
 Train deep networks with sigmoid activations and observe layer-wise gradient magnitudes, then compare with ReLU networks to see how activation choice affects gradient flow.
 
+## Common Misconceptions
+- Vanishing gradients mean the network has reached a minimum and is done learning. (The gradient is small because it shrank on its way back through the layers. The early layers can still be far from good weights.)
+- The activation function alone decides whether gradients vanish. (The backward pass also multiplies by the weight matrices, so initialization scale matters too. Large weights can make gradients explode even with sigmoid.)
+- Switching to ReLU removes the problem completely. (ReLU passes gradients through active units unchanged, but units with negative input pass zero gradient. Very deep plain networks can still train poorly without good initialization or skip connections.)
+- A higher learning rate will fix it. (The early layers' gradients can be many orders of magnitude smaller than the later layers'. A rate large enough to move them would make the later layers unstable.)
+
 ## Questions
 
 ```yaml

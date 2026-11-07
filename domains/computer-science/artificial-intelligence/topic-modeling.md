@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Topic modeling discovers abstract topics in document collections. Latent Dirichlet Allocation (LDA) models each document as a topic mixture and each topic as a word mixture. Topics are latent variables inferred via EM or Gibbs sampling. LDA enables document representations, theme discovery, and corpus organization.
 
+## How It's Best Learned
+Run the generative story forward first. Invent two topics as word distributions, such as a sports topic and a cooking topic, sample a few hundred short documents from them, then fit LDA with k = 2 and check whether it recovers your topics. After that, fit a real corpus at several values of k and compare the top words and a few documents' topic proportions.
+
+## Common Misconceptions
+- LDA tells me what each topic is called. (LDA outputs word distributions with numbered topics. A person reads the top words and decides what, if anything, the topic means.)
+- Each document belongs to one topic, like a cluster. (Each document gets a mixture of topics with proportions that sum to one. A single article can be part sports and part business.)
+- LDA reads word order and meaning. (LDA treats each document as a bag of words, so it uses only which words appear together and how often.)
+- If I rerun LDA I will get the same topics. (Inference starts from random values, so topics can come out in a different order or with different words unless the random seed is fixed.)
+
 ## Questions
 
 ```yaml
