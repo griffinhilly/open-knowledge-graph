@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Deconstruction shows how texts contain internal contradictions where logic breaks down (aporia). These are not flaws but inevitable outcomes of how language and signs work—meaning is always deferred, never fully present. Rather than resolving contradiction, deconstructive reading stays with undecidability to expose how texts produce meaning through what they cannot decide.
 
+## How It's Best Learned
+Start with Derrida's reading of Rousseau. Track each use of "supplement" and mark whether it adds to something complete or fills a lack. Then take a short passage that praises nature over artifice, or speech over writing. Find the sentence where the lesser term becomes necessary to the greater one. Write one paragraph on what the text must exclude to keep its hierarchy.
+
+## Common Misconceptions
+- An aporia is a mistake the author should have caught and revised. (For Derrida it follows from how signs work, so revising the argument would move the impasse elsewhere rather than remove it.)
+- Undecidability means a text can mean anything a reader likes. (Undecidability is located at specific points where a text's own opposition breaks down, and showing it requires close reading of the text's terms.)
+- Deconstruction flips the hierarchy so the lower term wins. (The reading does not settle on either term; it examines how the opposition was built and what it suppresses.)
+
 ## Questions
 
 ```yaml

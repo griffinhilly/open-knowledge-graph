@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Agamben extends Foucault's biopolitics—the regulation of life itself as a political problem—and introduces the concept of bare life, the life excluded from political protections and rights. Literature represents both normalized biopolitical subjects and those reduced to bare life; texts can expose how political power operates at the threshold between biological and political life.
 
+## How It's Best Learned
+Make a table with two rows: Foucault's prison or school, and Agamben's camp. In the columns, note what power does to the person, the person's legal standing, and what the institution produces. Then read a scene of indefinite detention in a novel or play and decide which row it fits. Explain which details decide it.
+
+## Common Misconceptions
+- Agamben's camp is Foucault's disciplinary institution under a new name. (Discipline trains useful, normalized subjects; the camp strips people of legal standing and produces bare life.)
+- Bare life sits outside the reach of power. (Bare life is included through exclusion: it lacks legal protection but remains fully exposed to sovereign power.)
+- For Agamben, the state of exception is a rare, temporary emergency. (He treats the exception as the foundation of sovereignty and argues that it increasingly becomes the norm.)
+
 ## Questions
 
 ```yaml

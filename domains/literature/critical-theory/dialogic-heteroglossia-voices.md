@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Bakhtin's heteroglossia describes how novels contain multiple languages—not just speech styles but social perspectives, class dialects, and ideological positions in dialogue. Rather than a unified authorial voice, texts are polyphonic, with different 'voices' occupying the same space, often ironizing or contradicting each other. This multiplicity represents social complexity.
 
+## How It's Best Learned
+Take one page of a Dickens novel, a source Bakhtin himself analyzed, and highlight each phrase by whose language it borrows: legal, commercial, sentimental, a servant's idiom, the narrator's own. Watch for narration that slips into a character's idiom mid-sentence. At each switch, decide whether the borrowed language is endorsed, parodied, or set against another. Then try the same exercise on a short lyric poem and compare.
+
+## Common Misconceptions
+- Heteroglossia means a novel uses several national languages. (It covers the social layering inside one language too: dialects, professional jargons, class registers, and the speech of generations.)
+- Heteroglossia and polyphony are two names for the same thing. (Heteroglossia is the social diversity of speech types; polyphony names a novel whose characters keep ideological autonomy, which Bakhtin found in Dostoevsky.)
+- The narrator's voice is neutral and stands outside the clash of voices. (Narration often absorbs and ironizes other social languages, so it takes part in the dialogue.)
+
 ## Questions
 
 ```yaml

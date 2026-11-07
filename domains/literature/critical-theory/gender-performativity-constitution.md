@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Butler argues that gender is not an inner essence but a performative achievement—we become gendered through repeated, iterative performances of gender norms. Literary characters embody and sometimes subvert these performances; textual analysis can examine how narratives naturalize gender performances or reveal their constructed, contingent status.
 
+## How It's Best Learned
+Find a passage that calls a character "naturally" maternal or graceful, and underline every concrete act it describes. Then reverse the arrow: rewrite the claim so the repeated acts produce the look of a nature. Next, track a character who fails the norm and list what the plot does to that character. Woolf's Orlando, whose hero changes sex midway, makes a useful test case.
+
+## Common Misconceptions
+- Performativity means people pick their gender the way an actor picks a role. (Butler stresses that performances happen under social compulsion, and that the subject is formed through them rather than choosing them from outside.)
+- If gender is constructed, it is fake or easy to change. (Constructed norms are sustained by repetition and enforced by sanctions, so they have real and durable effects.)
+- Drag is subversive by definition. (Butler argues that drag can expose the constructedness of gender, but it can also reinforce the norms it cites.)
+
 ## Questions
 
 ```yaml

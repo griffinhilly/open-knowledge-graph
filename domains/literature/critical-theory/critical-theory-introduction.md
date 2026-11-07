@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Critical theory examines how literature reflects, contests, and produces meaning within power structures, ideologies, and social systems. It moves beyond analyzing what texts say to investigating how they work ideologically and culturally. The field encompasses Marxist, psychoanalytic, feminist, postcolonial, and post-structuralist approaches to understanding literary texts as sites of cultural struggle.
 
+## How It's Best Learned
+Take a story everyone knows, such as "Cinderella," and read it three times with a different question each time. First ask what it says about class and upward mobility. Next ask how it defines a woman's worth and her rivals. Last ask what the usual question "what is the moral?" assumes about the story. Then compare what each pass made visible that the others missed.
+
+## Common Misconceptions
+- Critical theory means criticizing or condemning the text. ("Critical" refers to examining the assumptions and systems behind texts and reading practices; a critical reading can admire a text while showing how it works ideologically.)
+- A feminist or Marxist reading means pointing out the women or the class content in the plot. (These readings ask how the text constructs and naturalizes gender or class relations, and what it leaves invisible, which goes beyond noting that the topics appear.)
+- Theory replaces close attention to form and language with politics. (The strongest critical readings attend closely to textual detail and show how it connects to ideological structure.)
+
 ## Questions
 
 ```yaml

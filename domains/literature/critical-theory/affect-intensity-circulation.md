@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Affect theory distinguishes affective intensity from conscious emotion. Affects move through texts, readers, and publics in ways that exceed intentionality. Literature generates affective atmospheres and intensities; reading involves being affected, not just decoding. Critical attention to affect reveals how literary works produce embodied responses, mobilize publics, and circulate politically.
 
+## How It's Best Learned
+Trace one figure, such as "the stranger" or "the immigrant," across three texts from different media: a news story, a novel passage, and a film scene. For each, note the feeling the figure arrives with before anything happens. Then ask what earlier texts supplied that charge. This makes circulation visible as an accumulation across texts.
+
+## Common Misconceptions
+- Affect is a private feeling that each reader brings to a text alone. (Affect theorists such as Ahmed argue that affects move between texts, readers, and publics, and gather on objects and figures through repeated circulation.)
+- A "sticky" figure gets its charge from the single text in front of you. (On Ahmed's account, the charge has built up across many prior texts, so even a neutral new representation arrives already loaded.)
+- Studying affect is apolitical because it concerns moods rather than arguments. (Because affect gathers on some bodies and groups and not others, its distribution is a question of power.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Genealogical method rejects teleological history. It traces contingent emergence—how current forms, categories, or practices arose through specific, unrepeatable forces. Applied to literature, genealogy asks: how did the novel form emerge? How were genres naturalized? This method reveals that literary history had no predetermined direction; different outcomes were always possible.
 
+## How It's Best Learned
+Draw two timelines of the English novel. On the first, draw the progress story as arrows from romance to Richardson and Fielding to realism. On the second, replace each arrow with a force: print markets, reading publics, patronage, moral panic about reading. For each force, write one way it could have gone otherwise. Then repeat the exercise for the split between "literary" and "genre" fiction.
+
+## Common Misconceptions
+- Contingent means random or arbitrary. (Contingent outcomes have real causes; the claim is that those causes were not necessary and might not have lined up.)
+- Genealogy looks for the true origin of a form. (Foucault's genealogy rejects the search for a single pure origin and traces emergence from many scattered forces.)
+- Showing that a category has a history proves it is worthless. (Genealogy shows that the category is open to challenge, which is a different claim from saying it has no value.)
+
 ## Questions
 
 ```yaml

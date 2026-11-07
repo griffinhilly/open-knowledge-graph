@@ -29,6 +29,11 @@ Russian Formalists developed ostranenie (defamiliarization or making strange) as
 ## How It's Best Learned
 Identify techniques in a text that make the familiar strange: unusual word order, unexpected metaphors, formal constraints. What is estranged, and what is the effect of that estrangement on the reader's perception?
 
+## Common Misconceptions
+- A device is a decorative flourish laid over the content. (For the Formalists, the device is the means by which the text produces its effect, so removing it changes what the text does.)
+- Once a device is invented, it keeps defamiliarizing for every later reader. (Devices become habitual through repetition, so later writers must find new ways to make things strange.)
+- Only word-level features such as syntax and metaphor count as devices. (Shifts in point of view or narrative distance count too, as in Tolstoy's story narrated by a horse.)
+
 ## Questions
 
 ```yaml
@@ -72,7 +77,7 @@ Identify techniques in a text that make the familiar strange: unusual word order
 
 From your prerequisite work in Russian Formalist theory, you already know the central distinction between *fabula* (story-stuff, the events in chronological order) and *syuzhet* (the artistic construction of those events into a text). You also know that the Formalists insisted on studying literature *as literature* — analyzing the formal devices that make literary language distinct from ordinary communicative language. Ostranenie is the concept that explains why those formal devices matter: they exist to defeat habituation.
 
-**Habituation** is the cognitive process by which repeated exposure makes perception automatic. The first time you take a new route to work, you notice everything — the storefronts, the turns, the textures. After a hundred repetitions, you arrive without having seen anything. Language works the same way: the word "chair" was once a vivid metaphor (it comes from a French word for a bishop's seat of authority) but now it activates nothing in us — we process it and move on without perceiving. Shklovsky's argument was that art, and especially literature, exists to restore perception. It makes the chair strange again. It slows down the reading process, makes language resist automatic processing, and forces us to actually see what we had stopped seeing.
+**Habituation** is the cognitive process by which repeated exposure makes perception automatic. The first time you take a new route to work, you notice everything — the storefronts, the turns, the textures. After a hundred repetitions, you arrive without having seen anything. Language works the same way: an everyday word such as "chair" activates nothing in us — we process it and move on without perceiving. Shklovsky's argument was that art, and especially literature, exists to restore perception. It makes the chair strange again. It slows down the reading process, makes language resist automatic processing, and forces us to actually see what we had stopped seeing.
 
 **The literary device** (*priem*) is the unit by which defamiliarization is accomplished. Devices include unusual syntax that slows parsing, unexpected metaphors that refuse easy visualization, formal constraints (meter, rhyme, repetition) that foreground language's sound and pattern rather than letting it disappear into transparent meaning, and changes in narrative distance or point of view that make familiar situations suddenly alien. Tolstoy was the Formalists' favorite example: in "Kholstomer" (told from a horse's perspective) or in the scene in *War and Peace* where Natasha watches an opera and keeps noticing how absurd it all looks, the familiar is rendered suddenly, productively strange. The device does not add decoration to a pre-existing content; it *is* the content, insofar as the renewed perception is itself what the text produces.
 

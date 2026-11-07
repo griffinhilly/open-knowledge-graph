@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Aesthetic autonomy theory proposes that art possesses intrinsic value independent of social, political, or functional purposes. This approach examines how formalism defines and defends aesthetic value through concepts of complexity, self-reflexivity, and formal coherence, while also interrogating autonomy as itself an ideological concept.
 
+## How It's Best Learned
+Build a three-column table for Kant, the New Critics, and Adorno. For each, record where value lives and what art is free from. Then take one short ironic lyric and read it twice. First list the tensions it holds without resolving. Then ask whose training makes those tensions count as the mark of quality.
+
+## Common Misconceptions
+- Aesthetic autonomy means art has nothing to do with society. (Adorno treats autonomy as a social stance: art's refusal to be used as entertainment, propaganda, or commodity is itself a form of critique.)
+- Kant's "disinterested" judgment means the viewer is indifferent or bored. (Disinterested means having no stake in the object's usefulness, moral effect, or personal gratification; the viewer can still be fully absorbed in its form.)
+- If autonomy is an ideological claim, formal analysis is worthless. (The critique targets the claim that formal criteria are neutral and universal; a critic can still analyze form while asking whose standards define value.)
+
 ## Questions
 
 ```yaml

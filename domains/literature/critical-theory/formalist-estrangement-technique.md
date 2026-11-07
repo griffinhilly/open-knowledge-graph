@@ -25,18 +25,26 @@ status: validated
 ## Core Idea
 Russian Formalists argued that literature works by making the familiar strange—by using technique (sound, rhythm, syntax) to disable automatic perception. Defamiliarization forces readers to attend to form itself rather than consuming content automatically. This method reveals how literary devices create meaning through deviation from ordinary language and perception.
 
+## How It's Best Learned
+Write one plain sentence about an object you use daily, such as your front door key. Rewrite it three times, adding one device each time: inverted word order, an unexpected comparison, a line break in an odd place. After each version, note what you now notice that the plain sentence let you skip. Then read a Dickinson poem aloud and mark where its syntax forces a re-read.
+
+## Common Misconceptions
+- Defamiliarization makes the object unrecognizable. (The reader still recognizes what is described; the device adds renewed perception to recognition.)
+- Any odd or experimental writing counts as defamiliarization. (Strangeness counts when it renews perception, and a device repeated often enough becomes habitual itself, so it stops estranging.)
+- Defamiliarization applies only to the sound and syntax of poetry. (Shklovsky also drew examples from prose, including Tolstoy's narratives, where point of view and description do the estranging.)
+
 ## Questions
 
 ```yaml
-- question: "A student reads Tolstoy's scene describing a horse-flogging from the horse's literal perspective and concludes that Tolstoy chose this device because it is the most persuasive way to argue against animal cruelty. What would a Russian Formalist say is missing from this interpretation?"
+- question: "A student reads Tolstoy's description of a flogging, which never names the act and instead spells out its physical steps, and concludes that Tolstoy chose this device because it is the most persuasive way to argue against corporal punishment. What would a Russian Formalist say is missing from this interpretation?"
   type: multiple-choice
   options:
-    - "It ignores that Tolstoy had no political views on animal cruelty"
+    - "It ignores that Tolstoy had no political views on corporal punishment"
     - "It focuses on the message (content) rather than on how the technique forces readers to perceive the cruelty as if for the first time, breaking habitual recognition of it"
     - "Defamiliarization requires that the subject become completely unrecognizable to the reader"
     - "Only first-person perspective can produce defamiliarization in narrative prose"
   answer: 1
-  explanation: "The Formalist framework redirects attention from *what* a text means to *how* it produces its effect. The horse's perspective is not primarily a rhetorical strategy for persuasion — it is a device that estranges a familiar scene of cruelty, forcing genuine perception instead of automatic recognition and moral bypass. Identifying the 'argument' mistakes the vehicle for the destination."
+  explanation: "The Formalist framework redirects attention from *what* a text means to *how* it produces its effect. The step-by-step description is not primarily a rhetorical strategy for persuasion — it is a device that estranges a familiar practice of cruelty, forcing genuine perception instead of automatic recognition and moral bypass. Identifying the 'argument' mistakes the vehicle for the destination."
 
 - question: "According to Russian Formalism, why does a poem's unusual word order or inverted syntax matter?"
   type: multiple-choice
@@ -51,7 +59,7 @@ Russian Formalists argued that literature works by making the familiar strange�
 - question: "Defamiliarization works by making objects or experiences so strange that readers cannot identify what is being described."
   type: true-false
   answer: false
-  explanation: "Defamiliarization does not eliminate recognition — it restores genuine perception alongside recognition. Tolstoy's horse scene is still recognizable as a scene of cruelty; the unusual perspective makes readers actually *see* it rather than automatically classifying and moving on. The goal is to break automatization (habitual processing), not to obscure meaning."
+  explanation: "Defamiliarization does not eliminate recognition — it restores genuine perception alongside recognition. Tolstoy's flogging passage is still recognizable as a description of flogging; the refusal to name it makes readers actually *see* it rather than automatically classifying and moving on. The goal is to break automatization (habitual processing), not to obscure meaning."
 
 - question: "For a Russian Formalist critic, the fact that a passage does something stylistically odd — an unexpected metaphor, a disrupted sound pattern — is meaningful evidence that technique is at work, not a sign of error or affectation."
   type: true-false
@@ -70,6 +78,6 @@ Your training in close reading gives you the tools to attend carefully to a text
 
 Literature, Shklovsky argues, exists to break automatization. The Russian Formalist term is **ostranenie** — usually translated as **defamiliarization** or **estrangement**. Literary technique forces readers to perceive rather than merely recognize, to slow down and actually experience the object, the sensation, or the idea as if for the first time. This is why poetry distorts syntax, why metaphor describes the familiar in unexpected terms, why rhythm and meter impose a different temporal experience than prose. Each of these devices creates a kind of friction — a resistance to automatic processing — that restores the sensation of experience rather than bypassing it.
 
-The practical implication for close reading is this: when a text does something odd — an unusual word order, an unexpected comparison, a sound pattern that calls attention to itself — that oddity is doing work. It is slowing you down, forcing you to process the passage rather than skim it. Tolstoy famously describes a horse being flogged from the horse's literal perspective, making the familiar cruelty of it suddenly visible. Dickinson inverts syntax in ways that force grammatical re-reading. Cummings eliminates capitalization to estrange visual recognition of words. In each case, the device creates a gap between automatic recognition and genuine perception, and meaning emerges in that gap.
+The practical implication for close reading is this: when a text does something odd — an unusual word order, an unexpected comparison, a sound pattern that calls attention to itself — that oddity is doing work. It is slowing you down, forcing you to process the passage rather than skim it. In his essay "Shame," Tolstoy describes a flogging without naming it, spelling out its physical steps, which makes the familiar cruelty of it suddenly visible. Dickinson inverts syntax in ways that force grammatical re-reading. Cummings eliminates capitalization to estrange visual recognition of words. In each case, the device creates a gap between automatic recognition and genuine perception, and meaning emerges in that gap.
 
-The Formalist framework also reorients what literary analysis is looking for. Under a purely content-focused reading, you ask: *what does this story mean?* Under a Formalist lens, you ask: *what is the form doing, and how does the technique create the effect?* This shifts attention from message (what the author wanted to say) to mechanism (how the text produces its experience in a reader). That shift is the foundation of later structuralist and New Critical approaches. Even if you move beyond pure Formalism, the habit of asking "what is the device doing here?" — rather than reaching immediately for thematic interpretation — is one of the most productive tools of literary analysis.
+The Formalist framework also reorients what literary analysis is looking for. Under a purely content-focused reading, you ask: *what does this story mean?* Under a Formalist lens, you ask: *what is the form doing, and how does the technique create the effect?* This shifts attention from message (what the author wanted to say) to mechanism (how the text produces its experience in a reader). That shift fed directly into later structuralist approaches, and the Anglo-American New Critics, working independently, made a similar turn. Even if you move beyond pure Formalism, the habit of asking "what is the device doing here?" — rather than reaching immediately for thematic interpretation — is one of the most productive tools of literary analysis.

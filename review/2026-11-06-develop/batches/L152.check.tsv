@@ -1,0 +1,63 @@
+domains/literature/critical-theory/haraway-cyborg-boundary.md	how	4	0	ok
+domains/literature/critical-theory/haraway-cyborg-boundary.md	mis	6	0	ok
+domains/literature/critical-theory/interpretive-community-theory.md	how	3	0	ok
+domains/literature/critical-theory/interpretive-community-theory.md	mis	6	0	ok
+domains/literature/critical-theory/intersectionality-multiple-difference.md	how	3	0	ok
+domains/literature/critical-theory/intersectionality-multiple-difference.md	mis	6	0	ok
+domains/literature/critical-theory/jouissance-excess-psychoanalytic.md	how	3	0	ok
+domains/literature/critical-theory/jouissance-excess-psychoanalytic.md	mis	6	0	ok
+domains/literature/critical-theory/lacanian-unconscious-language.md	how	4	0	ok
+domains/literature/critical-theory/lacanian-unconscious-language.md	mis	6	0	ok
+domains/literature/critical-theory/levinas-ethics-other.md	how	3	0	ok
+domains/literature/critical-theory/levinas-ethics-other.md	mis	6	0	ok
+domains/literature/critical-theory/marxist-ideology-critique-method.md	how	3	0	ok
+domains/literature/critical-theory/marxist-ideology-critique-method.md	mis	6	0	ok
+domains/literature/critical-theory/narrative-ideology-representation.md	how	3	0	ok
+domains/literature/critical-theory/narrative-ideology-representation.md	mis	6	0	ok
+domains/literature/critical-theory/new-historicist-context-specificity.md	how	3	0	ok
+domains/literature/critical-theory/new-historicist-context-specificity.md	mis	6	0	ok
+domains/literature/critical-theory/new-materialism-agency-things.md	how	3	0	ok
+domains/literature/critical-theory/new-materialism-agency-things.md	mis	6	0	ok
+domains/literature/critical-theory/object-oriented-ontology-literature.md	how	3	1	fixed	"Brown's broken hammer": the broken hammer is Heidegger's tool-analysis example (Brown's own examples are the drill, car, dirty window); reattributed to Heidegger as the model for Brown's object/thing shift
+domains/literature/critical-theory/object-oriented-ontology-literature.md	mis	6	0	ok
+domains/literature/critical-theory/object-oriented-ontology-literature.md	old:q:2:question	1	1	fixed	garbled "once most their relations" changed to "once all their relations" (answer false still holds)
+domains/literature/critical-theory/performativity-identity-construction.md	how	3	0	ok
+domains/literature/critical-theory/performativity-identity-construction.md	mis	6	0	ok
+domains/literature/critical-theory/performativity-identity-construction.md	q:4:explanation	1	0	ok
+domains/literature/critical-theory/phenomenological-hermeneutics.md	how	3	0	ok
+domains/literature/critical-theory/phenomenological-hermeneutics.md	mis	6	0	ok	note only, not changed: Explainer calls "fore-structure" Gadamer's term (it is Heidegger's Vorstruktur, which Gadamer adopts) and the hermeneutic circle "Gadamer's key concept" (it predates him); loose rather than certainly false
+domains/literature/critical-theory/phenomenological-reading-embodied.md	how	3	0	ok
+domains/literature/critical-theory/phenomenological-reading-embodied.md	mis	6	0	ok
+domains/literature/critical-theory/phenomenology-literary-reading.md	how	3	0	ok
+domains/literature/critical-theory/phenomenology-literary-reading.md	mis	6	0	ok
+domains/literature/critical-theory/postcolonial-difference-hybridity.md	how	3	0	ok
+domains/literature/critical-theory/postcolonial-difference-hybridity.md	mis	6	1	fixed	bullet 2 "Writers can use it on purpose, as Caliban does" treated a character as a writer; now "It can be used on purpose, as Caliban uses Prospero's language". Note only: Core Idea's "strategic repetition" and Caliban-as-Bhabha-mimicry in Q1/Explainer are loose readings of Bhabha, left as is
+domains/literature/critical-theory/posthumanist-criticism.md	how	3	0	ok
+domains/literature/critical-theory/posthumanist-criticism.md	mis	6	0	ok
+domains/literature/critical-theory/psychoanalytic-symptom-defense.md	how	3	0	ok
+domains/literature/critical-theory/psychoanalytic-symptom-defense.md	mis	6	0	ok
+domains/literature/critical-theory/psychoanalytic-symptom-defense.md	old:ex	1	1	fixed	condensation was listed among defense mechanisms; it is a dream-work mechanism. Removed from the defenses list and glossed as dream-work where it is used
+domains/literature/critical-theory/psychoanalytic-symptom-defense.md	old:q:2:explanation	1	1	fixed	same error: condensation called a defense mechanism and listed with displacement/projection/reaction formation; now described as a dream-work mechanism and dropped from the list
+domains/literature/critical-theory/queer-temporal-non-linearity.md	how	3	0	ok
+domains/literature/critical-theory/queer-temporal-non-linearity.md	mis	6	0	ok
+domains/literature/critical-theory/reader-and-reception-audience-theory.md	how	4	0	ok
+domains/literature/critical-theory/reader-and-reception-audience-theory.md	mis	6	0	ok
+domains/literature/critical-theory/said-orientalism-representation.md	mis	6	0	ok
+domains/literature/critical-theory/simulacra-hyperreality-baudrillard.md	how	3	0	ok
+domains/literature/critical-theory/simulacra-hyperreality-baudrillard.md	mis	6	0	ok
+domains/literature/critical-theory/spectrality-hauntology.md	how	3	0	ok	file has Explainer before Questions; order left for the commit script
+domains/literature/critical-theory/spectrality-hauntology.md	mis	6	0	ok
+domains/literature/critical-theory/spivak-subaltern-voice.md	mis	6	0	ok
+domains/literature/critical-theory/spivak-subaltern-voice.md	old:q:2:question	1	1	fixed	garbled "refrain from representing subaltern subjects mostly" changed to "entirely" (answer false still holds)
+domains/literature/critical-theory/structuralism-relational-systems.md	how	3	0	ok
+domains/literature/critical-theory/structuralism-relational-systems.md	mis	6	0	ok
+domains/literature/critical-theory/structuralism-relational-systems.md	old:ex	1	1	fixed	Propp's functions said to "appear in variable sequences"; Propp's thesis is a fixed sequence (some functions may be absent). Corrected; now agrees with structuralist-deep-structure. Note only: Oedipus gloss of sexual reproduction as "culture, kinship rules" is loose, left as is
+domains/literature/critical-theory/structuralist-deep-structure.md	how	3	0	ok
+domains/literature/critical-theory/structuralist-deep-structure.md	mis	6	0	ok
+domains/literature/critical-theory/subaltern-postcolonial-voice.md	how	3	0	ok
+domains/literature/critical-theory/subaltern-postcolonial-voice.md	mis	6	0	ok	note only, not changed: Explainer says the subaltern is "specifically the colonized subject who cannot access the metropolitan discourse" (too broad; elites were colonized but not subaltern) and lists Wide Sargasso Sea as asserting subaltern voice
+domains/literature/critical-theory/subject-and-interpellation.md	how	3	0	ok
+domains/literature/critical-theory/subject-and-interpellation.md	mis	6	0	ok
+domains/literature/critical-theory/symbolic-order-language-meaning.md	how	3	0	ok
+domains/literature/critical-theory/symbolic-order-language-meaning.md	mis	6	0	ok
+domains/literature/critical-theory/symptomal-reading-ideology.md	mis	6	0	ok

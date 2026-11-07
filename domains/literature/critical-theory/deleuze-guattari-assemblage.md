@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Deleuze and Guattari develop assemblage theory as an alternative to hierarchical structures—assemblages are heterogeneous collections of human and nonhuman elements that function through connections and intensities. Becoming describes continuous transformation and variation, producing difference rather than reproducing identity. Literary texts can be read as assemblages with lines of flight—trajectories of escape from dominant structures and fixed meanings.
 
+## How It's Best Learned
+Map the heterogeneous elements (characters, objects, institutions, forces) that compose a literary work. How do they connect and function together? What transformations or becomings do they undergo?
+
+## Common Misconceptions
+- An assemblage is a fixed structure in which each part has its assigned place. (An assemblage is held together by connections among heterogeneous elements, and forces of territorialization and deterritorialization keep reshaping it.)
+- A line of flight is a happy escape or a character's literal getaway. (It is a trajectory along which an assemblage comes apart; Deleuze and Guattari warn that it can be recaptured or can turn destructive.)
+- Gregor's becoming-insect means he imitates an insect or ends up with a new fixed identity. (Becoming is a process of variation; it is neither imitation nor arrival at a settled state.)
+
 ## Questions
 
 ```yaml
@@ -71,9 +79,6 @@ The core concept is the **assemblage** (*agencement* in French — more accurate
 
 Contrast this with the **tree** model of thought, which Deleuze and Guattari explicitly reject. Tree thinking is hierarchical: a central trunk generates branches, which generate sub-branches. The structure flows from a single root, and every element has a defined place in the hierarchy. Most Western philosophy, linguistics, and literary theory has operated on tree logic — tracing everything back to an origin (the author's intention, the foundational sign, the primary meaning). Against this they propose the **rhizome**: a horizontal, rootless, decentered network where connections can be made between any two points without passing through a center. A rhizome has no beginning and no end, only middles, propagation, and laterality.
 
-**Lines of flight** (*lignes de fuite*) are the most important concept for literary analysis. Every assemblage is organized by forces that stabilize and repeat it — **territorialization** — and by forces that destabilize, transform, or escape it — **deterritorialization**. A line of flight is a trajectory of escape from an existing assemblage: what happens when elements of the system connect in ways that cannot be recaptured by the dominant organization. In Kafka's *The Metamorphosis*, Gregor Samsa's transformation is not best understood as symbolism (what does the bug represent?) but as a line of flight — his body escapes the family-workplace-debt assemblage that has organized his entire existence, producing something that cannot be recuperated into that system. The becoming-insect is not the destination; the point is the process of deterritorialization itself.
+**Lines of flight** (*lignes de fuite*) are the most important concept for literary analysis. Every assemblage is organized by forces that stabilize and repeat it — **territorialization** — and by forces that destabilize, transform, or escape it — **deterritorialization**. A line of flight is a trajectory of escape from an existing assemblage: what happens when elements of the system connect in ways that cannot be recaptured by the dominant organization. In Kafka's *The Metamorphosis*, Gregor Samsa's transformation is not best understood as symbolism (what does the bug represent?) but as a line of flight — his body breaks from the family-workplace-debt assemblage that has organized his entire existence. In *Kafka: Toward a Minor Literature*, Deleuze and Guattari also stress that this line of flight fails: the family recaptures and reterritorializes Gregor, and he dies. The becoming-insect is not the destination; the point is the process of deterritorialization itself.
 
 For reading texts, this means asking different questions than interpretation usually asks. Instead of "what does this mean?", ask: What are the elements of this assemblage? How do they connect? Where are the lines of flight — the moments of transformation, escape, or becoming-other? What does this text enable or prevent in its readers? Assemblage reading maps intensities and connections rather than decoding symbols, tracing how literary machines produce certain effects rather than what meanings they contain.
-
-## How It's Best Learned
-Map the heterogeneous elements (characters, objects, institutions, forces) that compose a literary work. How do they connect and function together? What transformations or becomings do they undergo?

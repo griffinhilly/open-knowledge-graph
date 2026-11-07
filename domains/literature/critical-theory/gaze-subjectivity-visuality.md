@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Lacan's concept of the gaze explains how we become subjects through being looked at and through fantasies of looking. Theoretical work on visual culture (Mulvey, Silverman, others) examines how looking relations structure power, especially regarding gender and race. Literary texts operate through visual imagery and create imaginary visual scenarios that position readers as viewers or as objects of a gaze.
 
+## How It's Best Learned
+Take a ball scene from a nineteenth-century novel and label each sentence: who looks, who is looked at, and whose eyes the reader borrows. Then watch a short film scene with the sound off and track whose sight line the camera adopts. Finally, rewrite the ball passage from the observed woman's point of view and list what the original had left out.
+
+## Common Misconceptions
+- The male gaze means male characters staring at women in the story. (Mulvey's argument concerns how camera, editing and narrative position the spectator, whatever the actual viewer's sex.)
+- Lacan's gaze is just another person looking at you. (It is the structural condition of being visible from positions you cannot locate or master.)
+- Adding a strong female lead removes the male gaze. (If the camera and narrative still align the viewer with a male look, the gendered viewing position remains.)
+- Gaze analysis applies only to film and painting. (Literary description, including ekphrasis and scenes of watching, constructs looking relations that place the reader too.)
+
 ## Questions
 
 ```yaml

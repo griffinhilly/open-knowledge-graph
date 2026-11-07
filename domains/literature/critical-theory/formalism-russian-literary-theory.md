@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Russian formalism emphasizes the autonomous properties of literary form and the concept of defamiliarization (ostranenie)—the capacity of literary devices to disrupt habitual perception and make the familiar strange. Formalists prioritize analysis of how form works to generate meaning, rejecting biographical, historical, and intentionalist approaches.
 
+## How It's Best Learned
+Write out a fairy tale's fabula in strict time order, then retell it as a sjuzhet that opens near the end and withholds one key fact. Compare what each version makes you notice. Next, describe an everyday act, such as paying at a café, as if you had never seen money, without naming the objects. Note which details habit had hidden.
+
+## Common Misconceptions
+- Defamiliarization means using rare or difficult words. (It means renewing perception of something familiar, and plain words can do this when they block habitual recognition.)
+- Sjuzhet is another word for a plot summary. (A summary in time order is closer to the fabula; the sjuzhet is the actual arrangement of events in the telling.)
+- Russian Formalism is an early version of New Criticism. (The two developed independently; the Formalists sought a general theory of literariness and devices, while the New Critics centered on close reading of single works.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ Russian formalism emphasizes the autonomous properties of literary form and the 
 
 From your study of New Criticism and Anglo-American formalism, you already know that close attention to the text itself — rather than to the author's biography or historical context — can reveal how literary meaning is made through structure, imagery, irony, and tension. Russian Formalism, which emerged independently in Moscow and St. Petersburg in the 1910s and 1920s, arrives at a similar insistence on the text but from a different direction, with sharper theoretical claims and a distinct vocabulary. Understanding Russian Formalism means grasping two foundational concepts: **literariness** and **defamiliarization**.
 
-The Formalists asked a deceptively simple question: what makes literary language *literary* rather than ordinary? Their answer was that literary language deviates systematically from practical language. Practical language is automated — we use it to communicate efficiently, passing through it to the thing meant. Literary language resists automatic processing; it foregrounds itself as language, making the reader slow down and *feel* form as such. Viktor Shklovsky called this quality **ostranenie** — defamiliarization or "making strange." A description of a horse race narrated from the horse's perspective (as in Tolstoy's "Kholstomer") makes familiar social customs appear alien and inexplicable. The technique works by removing the protective coating of habitual perception and forcing renewed attention to what we thought we already knew.
+The Formalists asked a deceptively simple question: what makes literary language *literary* rather than ordinary? Their answer was that literary language deviates systematically from practical language. Practical language is automated — we use it to communicate efficiently, passing through it to the thing meant. Literary language resists automatic processing; it foregrounds itself as language, making the reader slow down and *feel* form as such. Viktor Shklovsky called this quality **ostranenie** — defamiliarization or "making strange." A story narrated by a horse who cannot grasp what people mean by "my horse" (Tolstoy's "Kholstomer," which Shklovsky cites) makes familiar social customs such as private property appear alien and inexplicable. The technique works by removing the protective coating of habitual perception and forcing renewed attention to what we thought we already knew.
 
 This connects to a broader claim about the purpose of art. Shklovsky argues that habituation is the enemy of experience: we stop seeing things we encounter routinely; they become mere signs pointing through to function. Art's job is to restore sensation — to make the stone *stony* again. This is not decoration or emotional communication (as expression theories claimed) but a specific cognitive operation: the prolongation of perception, making perception itself an end rather than a means. Literary devices are instruments of this prolongation — meter creates rhythmic expectation that makes each word take longer to process; metaphor forces a detour through comparison before meaning resolves.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Biopolitical criticism examines how literature represents and negotiates power relations centered on the management of life—population, health, sexuality, death, and bodily control. Drawing on Foucault's concept, this approach analyzes how texts engage with modern power that operates not through repression but through optimization of life itself.
 
+## How It's Best Learned
+Compare two scenes of power over bodies: a public execution and a city quarantine. For each, ask who acts, on what target (one person or a population), and with what tools (the scaffold, or registries and statistics). Then take a passage from a novel about an epidemic or colonial health policy. Sort its details into the two columns.
+
+## Common Misconceptions
+- Biopower works mainly by forbidding and punishing. (Foucault describes biopower as investing in life: measuring, classifying, and improving populations through institutions like public health and the census.)
+- Biopolitics is only about medicine. (It also covers schooling, immigration control, the management of sexuality and reproduction, and racial classification.)
+- In Foucault's account, biopower replaces sovereign power entirely. (He describes the new power as penetrating and transforming the old right of the sovereign, so both persist together.)
+
 ## Questions
 
 ```yaml

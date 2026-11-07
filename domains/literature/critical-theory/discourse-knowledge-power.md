@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Foucault argues that discourse—systems of knowledge and representation—are inseparable from power relations. What we 'know' about sexuality, madness, criminality, race, or gender is produced through discursive practices, not discovered as natural truth. Literary texts are discursive formations that construct and circulate knowledge about the world.
 
+## How It's Best Learned
+Start from Foucault's own contrast: an older law that punishes sodomy as an act, and a late nineteenth-century medical case that describes "the homosexual" as a type of person. Note what changed. Then take a Victorian passage about criminals and fill three lists: what the passage makes visible, who is authorized to speak, and which explanations it leaves unthinkable.
+
+## Common Misconceptions
+- Discourse is another word for talk or language. (For Foucault a discourse is a historically specific set of rules for what counts as a legitimate statement, who may speak, and what can be known.)
+- Power/knowledge means that knowledge is false propaganda serving the powerful. (Foucault treats such knowledge as real and effective; the point is that it is produced through power relations.)
+- Power is something a ruling group holds and uses to repress. (Foucault describes power as productive and spread through practices and institutions, generating subjects and truths.)
+
 ## Questions
 
 ```yaml

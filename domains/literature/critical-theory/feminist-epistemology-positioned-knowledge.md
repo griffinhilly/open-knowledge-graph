@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Feminist epistemology rejects the idea of neutral, objective knowledge. All interpretation is situated—shaped by the reader's position within social hierarchies of gender, race, class, and sexuality. Rather than a limitation, marginalized positions can offer critical epistemic advantages, revealing what dominant perspectives cannot see.
 
+## How It's Best Learned
+Take one Thornfield scene from Jane Eyre and make two lists. In the first, note what reads as plain background to someone at ease in Rochester's household. In the second, note what stands out to someone thinking about a governess's wages and dependence. Then turn the exercise on yourself: name one detail you took as background in your last reading and ask why.
+
+## Common Misconceptions
+- Situated knowledge means every perspective is equally valid. (Standpoint theory rejects relativism; it claims that different positions give different access, so some positions see certain things more clearly.)
+- A reader from a marginalized group automatically produces the correct reading. (The claimed advantage is specific to visibility into power, and marginalization can also distort or limit what a person sees.)
+- Stating your own position makes your analysis less objective. (For Haraway, rigorous knowledge states its location, while the "view from nowhere" hides a particular position behind a claim of neutrality.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Feminist epistemology rejects the idea of neutral, objective knowledge. All inte
   answer: 1
   explanation: "Feminist epistemology doesn't disqualify critics by position — it claims that position shapes what is visible. Features normalized by dominant social structures may be harder to notice as requiring explanation from positions that benefit from those structures. The claim is about differential salience and epistemic access, not about disqualifying entire readers."
 
-- question: "Feminist standpoint epistemology holds that being in a marginalized social position automatically and usually produces better knowledge than perspectives from dominant positions."
+- question: "Feminist standpoint epistemology holds that being in a marginalized social position automatically produces better knowledge than perspectives from dominant positions."
   type: true-false
   answer: false
   explanation: "The claim is more specific: structural marginalization often produces critical visibility into mechanisms of power, precisely because those mechanisms bear directly on you. But marginalization can also distort, limit, or traumatize. The advantage is specific to visibility into power structures — it is not a general epistemic superiority. As the Explainer notes: 'A fish doesn't need a theory of water.'"
@@ -69,7 +77,7 @@ Feminist epistemology rejects the idea of neutral, objective knowledge. All inte
 
 From feminist literary criticism, you've seen how gender shapes what gets written, how it gets read, and who gets canonized. Feminist epistemology takes that analysis a step further and asks a philosophical question: not just what have women been excluded from, but what does that exclusion reveal about how knowledge itself is constructed? The answer challenges one of the deepest assumptions in Western intellectual tradition — the idea that good knowledge is **view-from-nowhere** knowledge, knowledge produced by a disembodied, neutral observer standing outside history and social position.
 
-**Standpoint epistemology**, developed by philosophers like Sandra Harding and Donna Haraway, argues that all knowledge is produced from somewhere — from a particular social location, shaped by the knower's position within structures of power. This is not relativism. Saying that knowledge is situated does not mean all perspectives are equally valid or that truth doesn't exist. It means that different positions within social hierarchies give different kinds of epistemic access. Someone who has experienced structural discrimination sees things about how discrimination operates that someone who hasn't experienced it may simply not notice — because those mechanisms are invisible precisely when they work smoothly. Haraway's concept of **situated knowledge** reframes this as an epistemological resource: rather than pretending to a false objectivity that conceals its perspective, rigorous knowledge-making means being explicit about where you're speaking from.
+**Standpoint epistemology**, developed by thinkers like Nancy Hartsock and Sandra Harding, argues that all knowledge is produced from somewhere — from a particular social location, shaped by the knower's position within structures of power. This is not relativism. Saying that knowledge is situated does not mean all perspectives are equally valid or that truth doesn't exist. It means that different positions within social hierarchies give different kinds of epistemic access. Someone who has experienced structural discrimination sees things about how discrimination operates that someone who hasn't experienced it may simply not notice — because those mechanisms are invisible precisely when they work smoothly. Haraway's concept of **situated knowledge** reframes this as an epistemological resource: rather than pretending to a false objectivity that conceals its perspective, rigorous knowledge-making means being explicit about where you're speaking from.
 
 The literary-critical application is direct. If you read *Jane Eyre* as a nineteenth-century British man of the educated middle class, certain features of the text will be visible to you and others will be structurally harder to see. The constraints on Bertha Mason, the economics of governessing, the social meaning of Rochester's paternalism — these are not hidden in the text, but your social position may make them easy to take for granted as background rather than foreground. A reader positioned differently within gender and class hierarchies may find those features immediately salient. This is not a claim that the second reader is simply "right" and the first "wrong" — it's a claim that **epistemic advantage** is unevenly distributed, and that readings from marginalized positions often surface what dominant readings normalize.
 

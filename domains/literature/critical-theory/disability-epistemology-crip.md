@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Crip theory uses disability as an epistemological framework that challenges ableist norms. Rather than treating disability as tragedy or inspiration, it reveals what disability exposes about interdependence, alternative ways of being, and the constructed nature of 'normalcy.' Literary analysis through crip perspective examines how disability is represented and what it reveals about power and access.
 
+## How It's Best Learned
+List the three conventions the Explainer names: the pitiable figure, the overcoming story, and the villain marked by physical difference. Match each to a familiar text, such as Tiny Tim in A Christmas Carol or Shakespeare's Richard III. Then pick one novel and list what it treats as a normal body, mind, and life path. Retell one scene from the vantage of access and dependence.
+
+## Common Misconceptions
+- Crip theory mainly checks whether disabled characters are portrayed positively. (Representational critique is one direction; the other asks how texts construct normalcy itself.)
+- An inspiring story of overcoming disability is good representation. (Crip theory reads it as ableist, because the character earns value only by transcending disability.)
+- Calling the field "crip" repeats a slur. (Disability scholars and activists reclaimed the term to signal critique of the norm rather than a request for acceptance by it.)
+- Crip theory treats disability as a pure social construct with no bodily reality. (It draws on embodied knowledge, including knowledge of pain, dependency and bodily variation.)
+
 ## Questions
 
 ```yaml

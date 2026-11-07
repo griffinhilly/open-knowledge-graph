@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Agamben argues that sovereignty rests on the ability to declare a state of exception—a suspension of law. The excluded subject (homo sacer) is both outside and inside the political order, stripped of legal protection. Literature represents this liminal condition through characters left in legal nonexistence or bare life. Analyzing these representations illuminates how sovereignty operates through exception.
 
+## How It's Best Learned
+Start from Kafka's parable "Before the Law," which runs about a page. Mark each moment where the law is present but closed to the man from the country. Then draw the boundary the text implies: who is protected, who is exposed, and who decides. Finally, describe the same situation once as Schmitt would and once as Agamben would.
+
+## Common Misconceptions
+- Homo sacer is simply outside the political order. (Agamben calls this an inclusive exclusion: the order captures homo sacer through the very act of withdrawing protection.)
+- The state of exception is a short emergency, after which normal law returns unchanged. (Agamben argues the exception reveals how sovereignty works all along, and that in modern politics it tends to become the rule.)
+- Bare life is just biological life. (Bare life is life that sovereign exclusion has stripped of political protection and exposed to violence; it is produced by power.)
+- Agamben shares Schmitt's view of the exception. (He accepts Schmitt's formal definition of the sovereign but reads the exception as revealing sovereign violence, where Schmitt sees proof of sovereign vitality.)
+
 ## Questions
 
 ```yaml

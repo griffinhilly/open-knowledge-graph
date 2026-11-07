@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Eco argues that interpretation is a process of unlimited semiosis—every interpretive act produces new signs that themselves require interpretation, creating an endless chain rather than a closed system. Meaning-making cannot reach a stable conclusion. Yet unlimited semiosis does not mean interpretive anarchy; textual features, intertextual references, and intentionality set boundaries on what interpretations are plausible.
 
+## How It's Best Learned
+Follow one word through a dictionary for five definitions to feel the chain of interpretants. Then apply the brake. Eco's own test case is Wordsworth's line "A poet could not but be gay," where the word's modern sense would be an overinterpretation. Propose three readings of a short poem, and sort each as invited, allowed, or resisted, citing the words that decide it.
+
+## Common Misconceptions
+- Unlimited semiosis means any reading is as good as any other. (Eco holds that the process of meaning stays open, but the text's structure and codes still rule some readings out as overinterpretation.)
+- The limit on interpretation is what the author meant. (Eco places the limit in the intentio operis, what the text itself makes available, rather than in the author's biography.)
+- An open text has no structure guiding its readers. (An open text is built to invite several completions, so its openness is a designed feature of its structure.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Anzaldúa theorizes mestiza consciousness as the experience of living in borderlands between multiple cultures, languages, and identities without synthesis or resolution. Rather than mourning hybridity, she celebrates it as a generative consciousness capable of holding contradictions and creating new understanding. Borderlands literature becomes a space where complex, non-assimilationist identity can be articulated.
 
+## How It's Best Learned
+Read "How to Tame a Wild Tongue" from *Borderlands/La Frontera* and log each language switch: which language, what work it does, and how you reacted. Then compare the mestiza with the tragic mulatta figure from nineteenth-century American fiction. Ask what the in-between position costs or gives in each case. The log turns the theory into something you experience on the page.
+
+## Common Misconceptions
+- Mestiza consciousness aims at a final blend of cultures into one stable identity. (Anzaldúa defines it by the capacity to hold contradictions without forcing synthesis.)
+- The borderlands means only the US-Mexico border. (The physical border is her starting point; she extends the term to any site where cultures, languages, or identities meet and refuse to resolve.)
+- The untranslated Spanish is a lapse in accessibility. (The code-switching enacts the argument: a reader who stumbles meets the border from outside.)
+- Mestiza consciousness is another name for Bhabha's hybridity. (Bhabha focuses on how hybridity unsettles colonial authority; Anzaldúa focuses on what the borderlands person gains as a way of knowing.)
+
 ## Questions
 
 ```yaml

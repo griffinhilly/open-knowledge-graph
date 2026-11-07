@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Derrida's différance (combining difference and deferral) reveals that meaning cannot be fully present or self-identical—every sign contains traces of what it excludes, and meaning is generated through endless chains of difference. The trace marks the always-already absence of a transcendental signified. This principle grounds deconstruction's strategy of showing how texts undermine their apparent meanings and resist stable interpretation.
 
+## How It's Best Learned
+Write "différence" and "différance" side by side and note that French speech does not distinguish them; only writing does. Next, look up a word in a dictionary, then a word in its definition, for five steps, and notice that you never leave language. Then take a passage that ranks speech over writing and mark where writing's trace appears inside the praise of speech.
+
+## Common Misconceptions
+- Différance is a misspelling or a fancy synonym for difference. (The "a" is deliberate: it adds the sense of deferral, and the change shows only in writing, which unsettles the priority of speech.)
+- Derrida is saying texts mean nothing. (Texts do mean, and readers do interpret; the claim is that meaning is never fully present or controlled by the text.)
+- The trace is a hidden true meaning that the critic digs up. (The trace is the mark of an absence, so it cannot be turned into a second meaning that is fully present.)
+
 ## Questions
 
 ```yaml

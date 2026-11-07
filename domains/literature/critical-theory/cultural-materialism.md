@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Cultural materialism analyzes culture as inseparable from material production, economic systems, and historical conditions. Rather than treating literature as autonomous aesthetic objects, this approach examines how texts are shaped by and participate in material social relations, class systems, and power structures.
 
+## How It's Best Learned
+Take one scene from a Shakespeare history play and write two short readings of it. In the first, treat it as a timeless reflection on power. In the second, ask who staged it, who watched it, and what Elizabethan debates about succession it entered. Then compare the second reading with a New Historicist one and mark where cultural materialism commits to naming resistance.
+
+## Common Misconceptions
+- Cultural materialism says the economy decides everything in a text. (It grants culture relative autonomy: a text can intensify, defuse, or displace class struggle rather than mirror it.)
+- "Material" here means the physical book and the history of printing. (Print history is one part, but material refers to culture as a real social practice with labor, institutions and effects on how people act.)
+- Residual culture is harmless nostalgia with no present function. (Residual values can be absorbed into the dominant order or can work against it, as Williams's framework allows.)
+
 ## Questions
 
 ```yaml

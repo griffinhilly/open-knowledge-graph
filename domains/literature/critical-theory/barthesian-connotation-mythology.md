@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Barthes showed that signs function on multiple levels. Denotation is literal meaning; connotation is cultural meaning—the associations and ideologies attached to a sign. Myth is naturalized connotation: ideological meanings that appear to be natural facts. Literary analysis reveals how texts exploit connotative meanings and how myths naturalize power relations as inevitable.
 
+## How It's Best Learned
+Work Barthes's saluting-soldier photograph through three rows first: denotation (a man saluting), connotation (patriotism, imperial unity), myth (empire presented as natural and beyond argument). Then fill the same three rows for a current advertisement. Finally, do it for one novel passage. Reusing the same rows makes the jump from connotation to myth easier to see.
+
+## Common Misconceptions
+- Connotation and myth are the same thing. (Myth is connotation that has been naturalized, so that a cultural association looks like a plain fact.)
+- In Barthes, a myth is a false story or an ancient legend. (Barthes uses myth for a way of signifying that turns historical, cultural meaning into apparent nature.)
+- A sign works as myth only if its maker means it to. (Myth is a structural effect of how signs circulate in a culture, whatever the producer intended.)
+
 ## Questions
 
 ```yaml

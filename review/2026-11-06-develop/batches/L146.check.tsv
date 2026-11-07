@@ -1,0 +1,70 @@
+domains/computer-science/artificial-intelligence/ensemble-methods-advanced.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/ensemble-methods-advanced.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/ensemble-methods-advanced.md	old:q:4:answer	1	1	fixed	Writer flag 10. Diversity term glossed as "(error correlation)", which is backwards (more correlation means less diversity). Changed to the spread of member predictions around the ensemble average (ambiguity decomposition). "Average pairwise diversity" kept: the ambiguity term equals half the mean pairwise squared difference. Also noted, not edited: "Only when errors are uncorrelated (or negatively correlated) do they cancel" overstates; partly correlated errors also partly cancel.
+domains/computer-science/artificial-intelligence/expectation-maximization.md	how	3	0	ok	Checked: points 1,2,8,9 with means 0,10 and variance 1 give responsibilities ~1 and new means 1.5, 8.5.
+domains/computer-science/artificial-intelligence/expectation-maximization.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/exploration-exploitation-tradeoff.md	how	2	0	ok
+domains/computer-science/artificial-intelligence/exploration-exploitation-tradeoff.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/factor-graphs-inference.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/factor-graphs-inference.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/fairness-machine-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/fairness-machine-learning.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/fairness-machine-learning.md	old:core	1	1	fixed	Core Idea defined calibration as "equal accuracy per group". Changed to "predicted probabilities match observed outcome rates within each group", which matches the file's Explainer.
+domains/computer-science/artificial-intelligence/feature-engineering-selection.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/few-shot-learning.md	how	6	0	ok	Checked: prototypes (1,0) and (4,5); squared distances 2 and 20.
+domains/computer-science/artificial-intelligence/few-shot-learning.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/fine-tuning-pretrained-models.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/fine-tuning-pretrained-models.md	old:q:1:explanation	1	0	noted	Writer flag 11. "Early layers ... receive the smallest gradients naturally" is not true in general for networks with normalization and residual connections. Not edited.
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	old:q:1	1	1	fixed	Writer flag 2. Keyed option and explanation called Horn clauses "decidable" with "guaranteed termination". First-order Horn clauses with function symbols are only semi-decidable (Prolog can loop). Option reworded to efficient goal-directed resolution for practical speed; explanation now says termination holds only for propositional Horn clauses or Datalog. Answer index unchanged.
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	old:q:2:explanation	1	1	fixed	Listed Horn clauses as a decidable fragment. Replaced with Datalog and many description logics.
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	old:q:4:answer	1	1	fixed	Said Horn clauses make inference decidable. Now: decidable when function symbols are excluded, as in Datalog.
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	old:ex	1	1	fixed	Said Horn clauses give decidability and guaranteed termination. Split: Horn clauses give fast inference and are decidable without function symbols (Datalog); description logics are designed to be decidable.
+domains/computer-science/artificial-intelligence/first-order-logic-ai.md	old:how	1	0	noted	Older How cites "DPLL-based solvers" as FOL theorem provers; DPLL decides propositional SAT, not FOL. Also q:0 explanation says non-halting is "the expected behavior" when no proof exists, which overstates (a prover may still halt). Not edited.
+domains/computer-science/artificial-intelligence/genetic-algorithms.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/gradient-boosting.md	how	6	0	ok	Checked: mean 5, residuals -3,-1,4, stump -2/4, predictions 4,4,7, SSE 26 -> 8. Text says "two boosting rounds" but walks one stump after the initial constant; left as is.
+domains/computer-science/artificial-intelligence/gradient-boosting.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/graph-neural-networks.md	how	3	0	ok	Checked: with self-plus-neighbor mean, C is 0, 1/9 after layers 1, 2; D first nonzero at layer 3.
+domains/computer-science/artificial-intelligence/graph-neural-networks.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/gru-networks.md	how	4	0	ok	Checked: h = 1 - 2z gives 0.5 and -0.8; parameter blocks 3 vs 4.
+domains/computer-science/artificial-intelligence/gru-networks.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/gru-networks.md	old:core	1	1	fixed	Writer flag 1. "GRUs have 3 gates vs. LSTMs' 4" changed to 2 vs 3. The file's Explainer already says the GRU has two gates.
+domains/computer-science/artificial-intelligence/gru-networks.md	old:ex	1	1	fixed	Explainer said z near 1 keeps the old state, but its own equation h_t = (1-z)h_{t-1} + z h~ (also used by the new How) means z near 1 adopts the candidate. Swapped the two cases and tied them to the equation used below.
+domains/computer-science/artificial-intelligence/hierarchical-clustering.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/hyperparameter-optimization.md	mis	8	0	ok	Checked: uniform on [1e-5, 0.1] puts ~90% of draws above 0.01.
+domains/computer-science/artificial-intelligence/imbalanced-classification.md	how	5	0	ok	Checked: TP 8, FP 22, TN 968 gives 97.6% accuracy, recall 0.8, precision 0.27.
+domains/computer-science/artificial-intelligence/imbalanced-classification.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/instance-based-learning-knn.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/kernel-methods.md	how	3	0	ok	Checked: both sides equal 36.
+domains/computer-science/artificial-intelligence/kernel-methods.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/kmeans-clustering.md	how	4	0	ok	Checked: centroids 1,2 -> 1,7.6 -> 2,11, then stable.
+domains/computer-science/artificial-intelligence/kmeans-clustering.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/knowledge-distillation.md	how	3	0	ok	Checked: T=1 gives 0.867, 0.117, 0.016; T=4 gives 0.506, 0.307, 0.186.
+domains/computer-science/artificial-intelligence/knowledge-distillation.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/knowledge-distillation.md	old:ex	1	1	fixed	Writer flag 4. "probabilities are sharpened by a temperature parameter" changed to "softened"; the same paragraph and the questions say T > 1 flattens the distribution.
+domains/computer-science/artificial-intelligence/knowledge-distillation.md	old:core	1	0	noted	Unsourced figures: Core Idea "orders of magnitude fewer parameters" and Explainer "10x fewer parameters ... recovers 95% or more" overstate as general claims. Not edited.
+domains/computer-science/artificial-intelligence/knowledge-graphs.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/knowledge-graphs.md	old:questions	1	1	fixed	Writer flag 5. Two ## Questions blocks merged into one. First block's 5 items kept in place (indices 0-4); second block's distinct items appended (SPARQL without inference returns Ulm; Nobel colleagues traversal; KG vs relational DB true-false). Dropped 2 duplicates from the second block: the embeddings true-false (same claim as item 3) and the entity-resolution short answer (same question as item 4). Now 8 items.
+domains/computer-science/artificial-intelligence/linear-regression-ml.md	how	4	0	ok	Checked: XtX [[4,6],[6,14]], Xty (8,16), solution 0.8, 0.8.
+domains/computer-science/artificial-intelligence/linear-regression-ml.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/local-search-optimization.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/local-search-optimization.md	old:q:1:explanation	1	1	fixed	Writer flag 12. Said gradient methods are "neither local search nor applicable to discrete combinatorial problems"; gradient ascent is standard local search in continuous spaces. Now: they need a differentiable objective and do not apply directly to discrete combinatorial problems.
+domains/computer-science/artificial-intelligence/logic-programming-basics.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/logic-programming-basics.md	old:q:1	1	1	fixed	Writer flag 3. Key said a misspelled predicate "silently fails". In ISO Prolog and SWI-Prolog by default it raises existence_error at runtime. Option 1 reworded from "runtime type error" to "runtime existence error ... when first called"; answer 2 -> 1; explanation rewritten (silent failure only with unknown=fail or a dynamic declaration).
+domains/computer-science/artificial-intelligence/logic-programming-basics.md	old:ex	1	1	fixed	Same error in Explainer ("simply fails silently"). Now: caught only at runtime as an existence error, or fails silently if the unknown flag is set to fail.
+domains/computer-science/artificial-intelligence/markov-decision-processes.md	how	4	0	ok	Checked: gamma 0.9 gives V(B) 20, V(A) max(10, 18) = 18 so go; gamma 0.3 gives stay 1.43 vs go 0.86 so stay.
+domains/computer-science/artificial-intelligence/markov-decision-processes.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/markov-decision-processes.md	old:ex	1	1	fixed	Writer flag 8. Bellman optimality described as "best immediate reward plus discounted value of the best next state". Replaced with max over actions of R(s,a) + gamma * sum_s' T(s,a,s') V(s'), using the file's own notation.
+domains/computer-science/artificial-intelligence/markov-random-fields.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/markov-random-fields.md	old:ex	1	1	fixed	Writer flag 6. Hammersley-Clifford stated for "any distribution"; added "strictly positive".
+domains/computer-science/artificial-intelligence/markov-random-fields.md	old:q:2:explanation	1	1	fixed	Same missing positivity condition in the Hammersley-Clifford sentence; added "for strictly positive distributions".
+domains/computer-science/artificial-intelligence/meta-learning.md	how	4	1	fixed	"The pooled model tends toward a flat line, since random phases average out" holds only if phases span a full cycle. In the standard MAML sine benchmark (phase in [0, pi]) the pooled mean is a nonzero cosine. Added "If phases span a full cycle".
+domains/computer-science/artificial-intelligence/meta-learning.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/meta-learning.md	old:q:3:question	1	1	fixed	Writer flag 7. True-false stem said "both the inner loop and the outer loop are evaluated on data that the model has never seen during meta-training"; the inner loop trains on the support set and query sets of training tasks are part of meta-training, so keyed "true" was wrong as written. Stem rewritten to match the explanation (outer loss on held-out query set; meta-test tasks kept out of meta-training); answer stays true.
+domains/computer-science/artificial-intelligence/meta-learning.md	old:q:2:explanation	1	0	noted	Writer flag 7. "Before adaptation, accuracy is typically no better than a randomly initialized network's" is roughly true for N-way classification with shuffled labels but not as a general claim. Not edited.
+domains/computer-science/artificial-intelligence/minimax-algorithm.md	how	3	0	ok	Checked: Min values 3, 2, 2; root 3.
+domains/computer-science/artificial-intelligence/minimax-algorithm.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/minimax-algorithm.md	old:ex	1	1	fixed	Writer flag 9. "Chess has roughly 10^40 legal positions" changed to 10^44 (Tromp's count is about 4.8 x 10^44).
+domains/computer-science/artificial-intelligence/mixture-models.md	how	3	0	ok	Checked: N(2;0,1) = 0.054, N(2;4,var 4) = 0.121, responsibility 0.69.
+domains/computer-science/artificial-intelligence/mixture-models.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/model-based-reinforcement-learning.md	mis	8	0	ok

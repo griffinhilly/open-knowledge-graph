@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Rather than treating the author as a unified, intentional consciousness, this theory examines authorship as a discursive construct shaped by historical, institutional, and textual forces. The author becomes a function that authorizes and stabilizes texts within power systems, rather than an origin of meaning.
 
+## How It's Best Learned
+Pick one book and list every job its author's name does: legal ownership, limits on interpretation, credibility, links to the author's other works, and place in institutions. Then imagine it published anonymously or under an unknown name, and go down the list. Mark which jobs change. The ghost-written CEO memoir is a good second case, since writer and name come apart.
+
+## Common Misconceptions
+- Foucault's author-function repeats Barthes's "Death of the Author." (Barthes argues that intention should not limit reading; Foucault asks what the author's name does in institutions and how that role changes across history.)
+- The author-function means real writers do not exist or do not matter. (Foucault does not deny that people write; he analyzes the role a name plays in organizing and authorizing discourse.)
+- Every text with a writer has an author-function. (Foucault notes that a private letter has a signer but not an author, so the function attaches only to certain kinds of discourse.)
+
 ## Questions
 
 ```yaml

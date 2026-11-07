@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Affect theory shifts from conscious emotions to pre-personal intensities and forces that move through bodies and texts. This approach examines how literary form generates affective responses—moods, sensations, flows of energy—that exceed and sometimes resist narrative meaning, offering tools for analyzing literature's visceral impact.
 
+## How It's Best Learned
+Rewrite one tense passage from a novel twice: once as short staccato sentences, once as a single long periodic sentence, keeping the events the same. Read both aloud and note what changes in your breath and attention. Then name the formal features that caused the difference. This separates what a passage says from what it does.
+
+## Common Misconceptions
+- Affect is just the academic word for emotion. (In this framework, affect is pre-personal bodily intensity that comes before naming; emotion is affect that has been named and socially qualified, such as grief or fear.)
+- Spare, flat prose produces no affect. (Minimalist flatness can produce its own charge, such as pressure building beneath a deflated surface.)
+- Affect theory is psychoanalysis under another name. (Psychoanalytic criticism looks for latent meaning behind manifest content; affect theory attends to surfaces, rhythms, and forces acting on the reader's body.)
+
 ## Questions
 
 ```yaml

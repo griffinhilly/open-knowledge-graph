@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Althusser extends Marxist theory by arguing that ideology operates through state apparatuses (schools, media, literature, law) that interpellate subjects—hailing them into ideological positions through recognition. Literature is an ideological apparatus that shapes how readers understand themselves and the social order. Understanding literature requires analyzing how texts recruit readers into accepting particular ideological formations as natural or inevitable.
 
+## How It's Best Learned
+Make a two-column list for a school you attended. On the left, write its routine practices: bells, grades, seating, uniforms, assemblies. On the right, write what each practice trains a student to accept. Then do the same for a novel you know, listing what it trains its reader to find normal. Doing both lists side by side shows ideology working through practice rather than stated belief.
+
+## Common Misconceptions
+- Ideology is a set of false beliefs that the right facts will correct. (For Althusser, ideology lives in material practices and rituals, so revealing the truth does not dissolve it.)
+- An Ideological State Apparatus must be run by the government. (Althusser counts families, churches, and private media as ISAs; "state" names their role in reproducing the social order, not who owns them.)
+- Repressive and Ideological State Apparatuses are cleanly separate. (Althusser says every apparatus uses both force and ideology; what differs is which one predominates.)
+- On this theory, literature can only reproduce the dominant ideology. (Through relative autonomy, a literary work can expose the seams of its own ideology and create critical distance.)
+
 ## Questions
 
 ```yaml

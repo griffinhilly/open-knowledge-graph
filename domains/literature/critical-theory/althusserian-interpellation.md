@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Althusser theorized that ideology 'hails' individuals, interpellating them into subject positions through institutions. Literature participates in this process—it addresses readers, positions them, and recruits them into ideological positions. Understanding how texts hail readers means examining who they assume, who they flatter, and what subject positions they demand we inhabit.
 
+## How It's Best Learned
+Take the first page of a nineteenth-century novel and underline every place it assumes something about its reader: a "we," an "of course," a joke that needs shared values. Then rewrite one underlined sentence for a reader who does not share those values, and note what breaks. The friction you meet shows where the text was hailing someone.
+
+## Common Misconceptions
+- A text hails readers only if its author meant to recruit them. (Interpellation is structural; it works through a text's forms and assumptions whatever the author consciously intended.)
+- People are complete subjects first, and ideology reaches them later. (Althusser argues the subject is produced through interpellation; he calls individuals "always-already" subjects, and the street scene's sequence is a teaching device.)
+- A reader who is successfully hailed feels manipulated. (The hailed reader experiences the position as natural and freely chosen; readers outside it are the ones most likely to notice the address.)
+
 ## Questions
 
 ```yaml

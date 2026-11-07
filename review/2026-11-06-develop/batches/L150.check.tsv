@@ -1,0 +1,68 @@
+domains/computer-science/theory-of-computation/polynomial-hierarchy.md	how	5	0	ok
+domains/computer-science/theory-of-computation/polynomial-hierarchy.md	mis	8	0	ok
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	how	4	0	ok	abcaaabc match on both rows re-checked
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	old:Explainer	1	1	fixed	bottom of dominoes 1,2,3 is "abaab", not "abba"; changed to "abaab" and "not a match" (agrees with Q2)
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	old:Core Idea	1	0	ok	note only: "ambiguity of unrestricted grammars" is true but misleading; the classic PCP result is ambiguity of CFGs (Explainer says so)
+domains/computer-science/theory-of-computation/probabilistic-turing-machines.md	how	5	0	ok	7/27 and 51/243 re-checked
+domains/computer-science/theory-of-computation/probabilistic-turing-machines.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	how	5	0	ok
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:Explainer	1	1	fixed	TQBF in PSPACE was credited to Savitch's theorem; now credited to recursive evaluation
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:q:0:explanation	1	1	fixed	same Savitch misattribution; now "(by recursive evaluation)"
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	old:Core Idea	1	0	ok	note only: "intractability that polynomial space cannot overcome" is muddled (the problems are in PSPACE); Q4 explanation "recursive Savitch-style computation" is loose; left
+domains/computer-science/theory-of-computation/pspace-complexity-class.md	how	5	0	ok
+domains/computer-science/theory-of-computation/pspace-complexity-class.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/pspace-complexity-class.md	old:Core Idea	1	1	fixed	"strictly contains NP ... though both containments are unproven" contradicted itself; now "contains NP and is believed strictly larger than both NP and P, though neither strict containment is proven"
+domains/computer-science/theory-of-computation/pspace-complexity-class.md	old:q:2:explanation	1	0	ok	note only: "at most 2^p(n) configurations" should be 2^O(p(n)); "but not vice versa" can be read as claiming EXPTIME is not in PSPACE (open); left
+domains/computer-science/theory-of-computation/pumping-lemma-for-regular-languages.md	mis	6	0	ok	{a^i b^j : i > j} pump-down example re-checked
+domains/computer-science/theory-of-computation/pumping-lemma-for-regular-languages.md	old:q:0:explanation	1	1	fixed	removed leftover chatter "(Note: options 2 and 3 are both essentially correct — option 3 is the most precise statement.)", which contradicted the answer key
+domains/computer-science/theory-of-computation/recognizability-vs-decidability.md	how	6	0	ok	E_TM co-RE only and EQ_TM neither re-checked
+domains/computer-science/theory-of-computation/recognizability-vs-decidability.md	old:Common Misconceptions	2	0	ok	note only: bullets not in "belief. (correction)" form; section not in scope
+domains/computer-science/theory-of-computation/reduction-many-one-polynomial.md	how	5	0	ok	complement of path a-b-c re-checked
+domains/computer-science/theory-of-computation/reduction-many-one-polynomial.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/reduction-many-one-polynomial.md	old:q:3:explanation	1	1	fixed	"Bijectivity would be a Turing reduction" was false; now "a bijection with a polynomial-time inverse would give a polynomial-time isomorphism, a much stronger notion"
+domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md	how	4	0	ok
+domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md	old:Core Idea	1	1	fixed	direction reversed: for A ≤m B, "If B is undecidable, so is A" changed to "If A is undecidable, so is B" (not flagged by writer)
+domains/computer-science/theory-of-computation/regular-language-recognition-algorithms.md	how	4	0	ok	NFA active sets on aabb and 8 DFA states re-checked
+domains/computer-science/theory-of-computation/regular-language-recognition-algorithms.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/regular-languages-fundamentals.md	how	5	0	ok	grammar derivation of bab re-checked
+domains/computer-science/theory-of-computation/regular-languages-fundamentals.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/rice-theorem.md	how	4	0	ok
+domains/computer-science/theory-of-computation/rice-theorem.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/rice-theorem.md	old:Explainer	1	0	ok	note only: proof sketch skips the standard WLOG step that the empty language lacks P; left
+domains/computer-science/theory-of-computation/rp-corp-classes.md	how	5	0	ok	1/1024 re-checked
+domains/computer-science/theory-of-computation/rp-corp-classes.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/rp-corp-classes.md	old:Core Idea	1	1	fixed	reversed: RP has no false positives, possibly false negatives
+domains/computer-science/theory-of-computation/rp-corp-classes.md	old:q:0:explanation	1	1	fixed	"never calls a composite number prime (no false negatives)" changed to "never calls a prime number composite"
+domains/computer-science/theory-of-computation/rp-corp-classes.md	old:q:0:options	1	1	fixed	correct option 1 said "(composite → always says composite)"; Miller-Rabin can call a composite prime; changed to "(prime → always says prime)"
+domains/computer-science/theory-of-computation/rp-corp-classes.md	old:q:3:explanation	1	0	ok	note only: last sentence on RP ∩ coRP is muddled (it is ZPP, zero-error); q:4 explanation primality example also muddled; left
+domains/computer-science/theory-of-computation/savitch-theorem-and-implications.md	how	5	0	ok	stack depth 3 on 5-node path re-checked
+domains/computer-science/theory-of-computation/savitch-theorem-and-implications.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/savitch-theorem-and-implications.md	old:Explainer	2	2	fixed	"C_mid reach C_mid" changed to "C_mid reach C₂"; "guessing a midpoint" changed to "trying every possible midpoint" (old text contradicted new mis bullet 1)
+domains/computer-science/theory-of-computation/savitch-theorem-and-implications.md	old:q:4:answer	1	1	fixed	"guessing a midpoint" changed to "trying every possible midpoint"
+domains/computer-science/theory-of-computation/space-hierarchy-theorem.md	how	4	0	ok
+domains/computer-science/theory-of-computation/space-hierarchy-theorem.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/space-hierarchy-theorem.md	old:Core Idea+Explainer+q:0-4	6	6	ok	NOT FIXED, needs rewrite: file states DSPACE(f) ⊊ DSPACE(f log f) with a counter-based log factor and says time needs quadratic growth. Standard theorem: DSPACE(o(f)) ⊊ DSPACE(f) for space-constructible f, no log factor; time needs about a log factor. q:0 answer key still correct among its options; q:0, q:1 and q:3 explanations, the q:1 premise, the q:4 answer and the Explainer's middle paragraphs are wrong. Too large for a minimal edit
+domains/computer-science/theory-of-computation/theory-of-computation-overview.md	how	4	0	ok
+domains/computer-science/theory-of-computation/theory-of-computation-overview.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/time-hierarchy-theorem.md	how	4	0	ok
+domains/computer-science/theory-of-computation/time-hierarchy-theorem.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/time-hierarchy-theorem.md	old:Core Idea	1	1	fixed	"DTIME(f) ⊂ DTIME(f log f)" is not the theorem; now "for time-constructible t(n), if f(n) = o(t(n)/log t(n)), then DTIME(f(n)) ⊊ DTIME(t(n))" (matches the q:1 premise)
+domains/computer-science/theory-of-computation/time-hierarchy-theorem.md	old:Explainer+q:3+q:4	1	0	ok	note only: still says D's language is in DTIME(f log f) but not DTIME(f) (the loose form); "faster machines really do solve strictly fewer problems" reads backwards; left for a rewrite
+domains/computer-science/theory-of-computation/turing-machine-completeness.md	how	4	0	ok
+domains/computer-science/theory-of-computation/turing-machine-completeness.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/turing-machine-variants.md	how	3	0	ok
+domains/computer-science/theory-of-computation/turing-machine-variants.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/two-way-finite-automata.md	how	5	0	ok
+domains/computer-science/theory-of-computation/two-way-finite-automata.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/two-way-finite-automata.md	old:Core Idea	1	1	fixed	reversed: one-way DFAs may need exponentially more states than 2DFAs (old text contradicted new how and mis bullet 2)
+domains/computer-science/theory-of-computation/two-way-finite-automata.md	old:Explainer	1	1	fixed	"crossing sequences can be up to exponential in length" changed to "the number of possible crossing sequences is exponential in the number of 2DFA states" (length is bounded by the state count, as the same paragraph says)
+domains/computer-science/theory-of-computation/two-way-finite-automata.md	old:q:1:explanation	1	1	fixed	same crossing-sequence length error; same fix
+domains/computer-science/theory-of-computation/undecidable-problems.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/universal-turing-machine.md	how	4	0	ok	bit-flip trace 01 -> 10 re-checked
+domains/computer-science/theory-of-computation/universal-turing-machine.md	mis	6	0	ok
+domains/computer-science/theory-of-computation/universal-turing-machine.md	old:Explainer	1	0	ok	note only: "the Church-Turing thesis ... flow[s] from the existence of the UTM" sits uneasily with new mis bullet 3 (the UTM does not prove the thesis); left
+domains/computer-science/theory-of-computation/vertex-cover-clique-problems.md	how	4	0	ok	complement edges a-d, b-d re-checked
+domains/computer-science/theory-of-computation/vertex-cover-clique-problems.md	mis	6	0	ok
