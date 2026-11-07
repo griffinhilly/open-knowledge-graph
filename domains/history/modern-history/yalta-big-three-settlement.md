@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 In February 1945, U.S. President Franklin Roosevelt, Soviet leader Joseph Stalin, and British Prime Minister Winston Churchill met at Yalta to plan the postwar world. They agreed on zones of occupation in Germany, Soviet entry into the Pacific war in exchange for territorial concessions, Poland's westward territorial shift, and principles for the United Nations. The conference shaped the postwar order that would define the Cold War: Soviet dominance in Eastern Europe, Western commitment to democracy in Western Europe, and the division of Germany. Yalta demonstrated both superpower cooperation against Nazism and emerging tensions over postwar arrangements.
 
+## How It's Best Learned
+Lay a map of the front lines in February 1945 beside a list of the Yalta agreements. Sort each agreement into one of two groups: it confirmed what armies already held, or it depended on future cooperation. For the second group, note which promises were kept and which were broken. Then compare the Declaration on Liberated Europe with what happened in Poland over the next two years.
+
+## Common Misconceptions
+- The Yalta Conference divided Europe into East and West. (Yalta agreed on occupation zones for Germany and on principles for liberated countries; the wider split grew from where Soviet and Western armies stood at the war's end and from later events.)
+- The United Nations was founded at Yalta. (The leaders settled points such as Security Council voting and called a founding conference; the UN Charter was signed later, at San Francisco in June 1945.)
+- France took part in the Yalta talks as a fourth power. (De Gaulle was not invited, but the Big Three agreed to give France an occupation zone in Germany.)
+- Churchill held out against Soviet control of Eastern Europe while Roosevelt gave in. (In October 1944 Churchill had reached an informal "percentages" understanding with Stalin that accepted Soviet predominance in Romania and Bulgaria.)
+
 ## Questions
 
 ```yaml

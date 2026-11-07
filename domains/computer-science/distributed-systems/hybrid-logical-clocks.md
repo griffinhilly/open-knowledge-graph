@@ -22,7 +22,16 @@ status: validated
 # Hybrid Logical Clocks
 
 ## Core Idea
-Hybrid Logical Clocks (HLC) combine physical time and logical clocks: they advance with physical time (like NTP clocks) but increment logically when events are causally dependent, ensuring that if event A happens before event B in physical time, A's HLC is less than B's. This bounds the clock skew error while preserving causal ordering.
+Hybrid Logical Clocks (HLC) combine physical time and logical clocks: they advance with physical time (like NTP clocks) but increment logically when events are causally dependent, ensuring that if event A causally happens before event B, A's HLC is less than B's. This bounds the clock skew error while preserving causal ordering.
+
+## How It's Best Learned
+Work the update rules on two nodes, with B's wall clock about 10 ms behind A's. A sends a message stamped (100, 0). B receives it when its wall clock reads 91 and moves to (100, 1); a local event at 92 gives (100, 2). Only when B's wall clock passes 100 does the timestamp become (101, 0) with the counter reset.
+
+## Common Misconceptions
+- HLC orders all events by real time. (It respects causal order; two unrelated events on nodes with skewed clocks can get timestamps in the opposite order from real time.)
+- The physical part records when the event happened. (It records the largest wall-clock value seen along the event's causal history, which can be ahead of the local clock.)
+- HLC removes the need for clock synchronization. (How close HLC stays to real time depends on clock sync; a node whose clock runs far ahead pulls other nodes' timestamps forward.)
+- A smaller HLC timestamp proves the event caused the larger one. (HLC(A) < HLC(B) is also possible when A and B are concurrent; vector clocks, which track full causal history, can show concurrency.)
 
 ## Questions
 

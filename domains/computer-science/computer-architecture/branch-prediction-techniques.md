@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Branch prediction guesses the outcome of conditional branches and speculatively fetches the predicted path, minimizing pipeline stalls from control hazards. Prediction tables track branch history; incorrect predictions require rollback and re-execution.
 
+## How It's Best Learned
+Run predictors by hand on a short loop branch with the outcome pattern T T T N, repeated three times. Start a 1-bit predictor at T and a 2-bit counter at "strongly taken." After the first pass, the 1-bit predictor misses twice per pass (the exit and the re-entry), while the 2-bit counter misses only once. Then multiply misses by a flush cost in cycles to see the penalty.
+
+## Common Misconceptions
+- Branch prediction decides which way the branch goes. (The branch's real outcome is computed as usual; the predictor only guesses early so fetch can continue, and a wrong guess is corrected.)
+- A misprediction corrupts the program's results. (Wrong-path instructions are squashed before their results become architectural state, so a misprediction costs time, not correctness.)
+- A 2-bit counter is a predictor that remembers the last two outcomes. (It is a saturating counter with four states; from a "strong" state, the prediction flips only after two mispredictions in a row.)
+- A few percent of extra accuracy makes little difference. (In a deep pipeline each miss can waste many cycles, so a small drop in miss rate can give a noticeable speedup.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Overload resolution selects the best-matching function among multiple declarations with the same name. It uses specificity rules (int matches int better than Object), type compatibility (subtype matches supertype), and tie-breaking by definition order, enabling elegant APIs where operations feel unified despite different implementations.
 
+## How It's Best Learned
+Predict, then compile. In Java, declare `f(long)`, `f(Integer)`, `f(Object)` and `f(int...)`, and call `f(5)`. Write down your prediction, check it, then delete overloads one at a time. Java picks `f(long)` first because widening is tried before boxing, then `f(Integer)`, then `f(Object)`, and varargs last. Record which phase and which specificity rule decided each case.
+
+## Common Misconceptions
+- The most general overload wins because it accepts anything. (The compiler picks the most specific applicable candidate. `f(int)` beats `f(Object)` for `f(42)`.)
+- The overload is chosen from the argument's runtime type. (In Java, C# and C++, resolution uses static types at compile time. With `Object o = "hi"`, the call `f(o)` selects `f(Object)` even if `f(String)` exists.)
+- An "ambiguous call" error means nothing matched. (It means two or more candidates matched and none was more specific in every parameter.)
+- The return type helps pick the overload. (In Java, C# and C++, resolution looks at argument types, and two methods cannot differ only in return type.)
+
 ## Questions
 
 ```yaml

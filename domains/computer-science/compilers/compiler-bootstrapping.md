@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 A bootstrap compiler is a compiler written in its own language. Building one requires an initial compiler in another language to compile the bootstrapping version; the bootstrapped compiler then compiles itself, enabling improvements with each iteration and providing a reference implementation.
 
+## How It's Best Learned
+Use T-diagrams, which show each compiler as a T labeled with its source language, target language and implementation language. Draw the chain: a compiler for X written in Y, run on the machine, compiles the compiler for X written in X. Label every binary with the compiler that produced it. Then add a new language feature and work out the order of steps before the compiler's own source can use it.
+
+## Common Misconceptions
+- A self-hosting compiler needs no other compiler at all. (Building it from source still requires an existing binary of some earlier version, or a chain back to a compiler written in another language.)
+- The first compiler in the chain must be a full, fast implementation of the language. (It only needs to compile the subset of X that the X-written compiler uses. It can be slow and be thrown away afterward.)
+- The compiler's source can use a new feature as soon as the feature is implemented. (The source must still compile with the previous binary. The feature can appear in the compiler's own code only after a binary that supports it has been built.)
+- If the compiler's source code is clean, the binary built from it is clean. (Ken Thompson's lecture "Reflections on Trusting Trust" showed that a compromised compiler binary can insert hidden code each time it compiles the compiler, with no trace in the source.)
+
 ## Questions
 
 ```yaml
@@ -34,15 +43,15 @@ A bootstrap compiler is a compiler written in its own language. Building one req
   answer: 1
   explanation: "The stage-1 compiler need not be fast, complete, or elegant — it only needs to compile enough of language X to process the source code of the X-written compiler. This produces the first binary that can compile X source. That binary then compiles itself, producing a self-hosting compiler whose lineage traces back to the Y-written stage-1 tool. Without this intermediate step, there is no way to turn the X-written compiler source into an executable — you cannot run source code without a compiler, and you cannot have a compiler without being able to run it."
 
-- question: "A compiler team compiles their compiler source with version N to produce binary N+1, then compiles the same source with binary N+1 to produce binary N+2. What property do they expect to hold, and what does a violation indicate?"
+- question: "A compiler team compiles their compiler source with version N to produce binary N+1, compiles the same source with binary N+1 to produce binary N+2, and then compiles it once more with N+2 to produce binary N+3. What property do they expect to hold, and what does a violation indicate?"
   type: multiple-choice
   options:
     - "Binary N+2 should be larger than N+1, indicating the compiler is generating more optimized code"
-    - "Binaries N+1 and N+2 should be identical (fixed-point reproducibility); a difference indicates a compiler bug or nondeterminism"
+    - "Binaries N+2 and N+3 should be identical (fixed-point reproducibility); a difference indicates a compiler bug or nondeterminism"
     - "Binary N+2 should be faster at runtime than N+1, since it was compiled by a better compiler"
     - "The source code should change between compilations as the compiler auto-optimizes itself"
   answer: 1
-  explanation: "Fixed-point reproducibility: if the compiler correctly implements the language, compiling the same source with itself should produce an identical binary regardless of which previous version did the compiling. Differences between N+1 and N+2 mean the compiler behaves differently depending on what compiled it — a sign of a latent bug. This technique was used to validate early C compilers and remains a standard correctness check. It is elegant precisely because the compiler is its own test case."
+  explanation: "Fixed-point reproducibility: N+2 and N+3 were both produced by compilers built from the same source, so if the compiler is correct and deterministic they should be identical. N+1 can legitimately differ, because the older compiler N generated its code. Differences between N+2 and N+3 mean the compiler behaves differently depending on what compiled it — a sign of a latent bug. This technique was used to validate early C compilers and remains a standard correctness check. It is elegant precisely because the compiler is its own test case."
 
 - question: "A self-hosting compiler is one that can compile its own source code, meaning the language it is written in and the language it compiles are the same."
   type: true-false
@@ -68,4 +77,4 @@ The classic solution involves three stages, sometimes called a **bootstrap chain
 
 The process can be repeated iteratively. Each time you improve the compiler's source code (adding optimizations, fixing bugs, supporting new language features), you compile the new source with the previous version of the compiler. The improvements compound: a compiler that generates better code will, when used to compile itself, produce a faster compiler binary, which in turn compiles the next version faster. This **iterative self-improvement** is one of the elegant properties of bootstrapping. In practice, compiler developers often maintain a "known good" binary of the previous compiler version specifically for this purpose.
 
-Bootstrapping also provides a powerful **correctness check**. If you compile the compiler source with version N to produce binary N+1, and then compile the same source with binary N+1 to produce binary N+2, then binaries N+1 and N+2 should be identical — a property called **fixed-point reproducibility**. If they differ, something is wrong: either the compiler has a bug that manifests differently depending on which binary compiled it, or there is nondeterminism in the compilation process. This technique was used historically to validate early C compilers and remains a standard practice. Real-world examples include GCC (originally bootstrapped from a Pastel compiler), Rust (bootstrapped from an OCaml implementation), and Go (which was rewritten from C to Go and bootstrapped through a translation tool).
+Bootstrapping also provides a powerful **correctness check**. If you compile the compiler source with version N to produce binary N+1, then compile the same source with binary N+1 to produce binary N+2, and compile it once more with N+2 to produce N+3, then binaries N+2 and N+3 should be identical — a property called **fixed-point reproducibility**. (N+1 can differ, because the older compiler N generated its code.) If they differ, something is wrong: either the compiler has a bug that manifests differently depending on which binary compiled it, or there is nondeterminism in the compilation process. This technique was used historically to validate early C compilers and remains a standard practice. Real-world examples include GCC (originally bootstrapped from a Pastel compiler), Rust (bootstrapped from an OCaml implementation), and Go (which was rewritten from C to Go and bootstrapped through a translation tool).

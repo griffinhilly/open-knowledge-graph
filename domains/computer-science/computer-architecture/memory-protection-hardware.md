@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 MMUs (memory management units) enforce access control: each page has protection bits (read, write, execute) and a privilege level. The processor's current privilege level (user, supervisor, kernel) is checked; privilege violations cause exceptions. Memory protection prevents user programs from accessing other processes' memory and kernel memory.
 
+## How It's Best Learned
+Write four page table entries with read, write, execute and user/kernel bits: a code page (R, X, user), a stack page (R, W, user), a read-only data page (R, user) and a kernel page (R, W, kernel only). Then run a list of user-mode accesses against them. Examples: fetch from the code page, write to the code page, fetch from the stack, read the kernel page. Predict each outcome and name the bit that allows or blocks it.
+
+## Common Misconceptions
+- The operating system checks each memory access in software. (The MMU checks the protection bits in hardware on every access; the OS is involved only when a fault occurs or when it sets up the tables.)
+- A user program could raise its own access by editing its page table. (The page tables sit in kernel-only memory, so the edit itself faults, and the instructions that change translation or privilege are privileged.)
+- Protection bits are what keep one process out of another's memory. (Mainly, each process has its own page table, so other processes' frames are not mapped at all; the user/kernel bit protects kernel pages mapped in every process.)
+- If a page is readable, the processor will also run code from it. (On processors with a no-execute bit, execute is a separate permission; with W^X, a writable stack page is not executable, so jumping to code there faults.)
+
 ## Questions
 
 ```yaml

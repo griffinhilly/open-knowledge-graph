@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Address decoding selects the correct memory location from an n-bit address using decoders. 2D decoding (row/column) reduces complexity; partial and hierarchical decoding further optimize large memories.
 
+## How It's Best Learned
+Draw a memory map for a 16-bit address space holding four 8 KB chips. Each chip uses address bits 12 to 0; full decoding sends bits 15 to 13 into a 3-to-8 decoder, placing the chips at 0x0000 to 0x7FFF. Then decode only bits 14 and 13 with a 2-to-4 decoder. Chip 0 now answers at both 0x0000 and 0x8000, which shows aliasing directly.
+
+## Common Misconceptions
+- 2D decoding halves the number of decoder outputs. (It replaces 2^n outputs with 2 × 2^(n/2), so a 12-bit address needs 128 lines instead of 4,096.)
+- Activating a row selects a single cell. (The row line selects every cell in that row; the column bits then pick which cell or bits are used.)
+- Partial decoding makes some memory unreachable. (All locations stay reachable; each one also answers at extra addresses because some address bits are ignored.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Code optimization improves program performance (speed, memory, energy) without changing observable behavior (correctness). Optimizations are enabled by dataflow analysis: reaching definitions, liveness, availability. Machine-independent optimizations (constant propagation, CSE) are applied to IR; machine-dependent optimizations (instruction scheduling, register allocation) target specific architectures.
 
+## How It's Best Learned
+Optimize a short fragment by hand and name the analysis behind each step: `x = 4; y = x * 2; if (y > 10) z = 1; else z = 2; return z;`. Constant propagation and folding give `y = 8`, the test `8 > 10` folds to false, the dead branch goes, and liveness then shows `x` and `y` are unused. The result is `return 2`. Then compare `-O0` and `-O2` assembly for the same function.
+
+## Common Misconceptions
+- An optimizing compiler produces the best possible code. (Finding optimal code is undecidable in general. Optimizers apply transformations that usually help, and some can make a given program slower.)
+- An optimization may change output a little if it makes the program much faster. (Optimizations must preserve observable behavior as the language defines it. Changes in output usually point to a compiler bug, undefined behavior in the program, or an opt-in flag such as fast floating-point math that relaxes the rules.)
+- Each optimization pass works on its own, so their order does not matter. (Passes create and destroy chances for each other. Constant propagation can expose dead code, and running passes in a different order can give different code.)
+- Machine-independent optimizations make every target faster by the same amount. (They are applied without reference to a target, but their benefit depends on the hardware. For example, removing a multiplication saves more on a processor where multiplication is slow.)
+
 ## Questions
 
 ```yaml

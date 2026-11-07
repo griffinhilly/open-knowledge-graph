@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 State machine replication replicates a deterministic service by using consensus to agree on a command sequence. All replicas execute identical commands in identical order, producing identical outputs. If f replicas fail, the system survives using consensus for f < n/2. SMR achieves linearizability by having consensus order all operations.
 
+## How It's Best Learned
+Run three key-value replicas on paper from the log `SET x=1`, `INCR x`, `SET x=2`; each ends with x=2. Now let one replica apply the last two commands swapped. It ends with x=3, which shows why order matters. Then add a command that stores the local clock time. Each replica gets a different value until the leader picks the time and writes it into the log entry.
+
+## Common Misconceptions
+- Once replicas agree on the order of commands, they are sure to stay identical. (They also need deterministic execution. A command that reads the local clock or a random number can give different results on each replica even in the same order.)
+- Any replica can answer reads and the system stays linearizable. (A lagging replica, or a leader that has been replaced without knowing it, can return a stale value. Linearizable reads go through the log or confirm leadership first.)
+- With 2f + 1 replicas, SMR survives f replicas that behave arbitrarily. (That count covers crash failures. Tolerating Byzantine replicas needs a Byzantine fault-tolerant protocol and at least 3f + 1 replicas.)
+- A recovering replica has to replay the whole log from the first command. (Real systems take snapshots of state and discard older log entries. A replica can load a recent snapshot and replay only the entries after it.)
+
 ## Questions
 
 ```yaml

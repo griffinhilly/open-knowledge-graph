@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Read-after-write (RaW) consistency, also called session consistency, guarantees that if a client writes data, all its subsequent reads will reflect that write. This is weaker than linearizability but captures a natural expectation: 'I just wrote my profile, I should see it when I reload.' It is often sufficient for user-facing applications.
 
+## How It's Best Learned
+Sketch a primary and one replica that lags by two seconds. Have a client write to the primary and read from the replica one second later, and note the stale result. Then apply each fix in turn: route to the primary for a window, carry a version token, pin to one replica. For each fix, ask what happens when the user switches to a second device.
+
+## Common Misconceptions
+- Read-after-write consistency means every client sees my write right away. (The guarantee covers only the writer's own later reads. Other clients may still see the old value until replication catches up.)
+- Sticky sessions give read-after-write consistency in every case. (If the pinned replica fails, or the user moves to another device or session, the client can land on a replica that lacks the write.)
+- Sending reads to the primary for a fixed time after a write is always safe. (It works only while replication lag stays shorter than the window. A lag spike lets the client fall back to a replica that has not applied the write.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,11 @@ Loop unrolling duplicates the loop body multiple times per iteration, reducing b
 ## How It's Best Learned
 Manually unroll a simple loop (e.g., summing an array), measure branch counts, and observe how unrolling factors affect the instruction mix.
 
+## Common Misconceptions
+- Unrolling by 4 makes a loop four times faster. (Unrolling cuts loop overhead, such as the compare, increment and branch, and can expose more instruction-level parallelism. The work in the body is the same, so the speedup is usually far smaller.)
+- After unrolling a sum loop, the four additions can run in parallel. (If all four add into one accumulator, each depends on the previous one. Separate partial sums break the chain, but for floating point this reorders additions and can change the result, so compilers usually need permission such as a fast-math flag.)
+- Unrolling helps every loop. (Larger code can strain the instruction cache and raise register pressure, and loops with short trip counts spend much of their time in remainder code.)
+
 ## Questions
 
 ```yaml

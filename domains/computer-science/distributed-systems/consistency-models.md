@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Consistency models define what values a read can return after a write in a replicated system. Strong models (linearizability, sequential consistency) provide intuitive semantics but require coordination overhead. Weaker models (eventual consistency, causal consistency) improve availability and latency by tolerating temporary disagreement and concurrent write conflicts.
 
+## How It's Best Learned
+Draw operations as intervals on a timeline and ask which models allow each history. Start with this one: client A's write x=1 finishes, and afterward client B's read of x returns 0. Linearizability forbids it, because the read began after the write completed. Sequential consistency allows it, by ordering B's read first. Eventual consistency allows it too.
+
+## Common Misconceptions
+- Consistency here means the same as the C in ACID. (ACID consistency is about transactions keeping application invariants; consistency models describe which values reads may return across replicas.)
+- Sequential consistency keeps operations in real-time order. (It needs one agreed order that respects each client's own program order, but that order may differ from wall-clock time.)
+- Eventual consistency means reads become correct after a short, fixed delay. (The model gives no bound on when replicas converge.)
+- A weaker model is a broken model. (Each model is a contract, and a program is correct under it if the program handles every behavior the contract allows.)
+
 ## Questions
 
 ```yaml

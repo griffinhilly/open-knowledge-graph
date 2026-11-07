@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Dataflow analysis problems are solved by iterating transfer functions until a fixpoint (no change in values) is reached. Values form a lattice-like structure with a partial order; transfer functions must be monotonic for convergence. Different iteration orders (forward, backward, worklist) affect convergence speed. Widening operators ensure termination on infinite lattices.
 
+## How It's Best Learned
+Try interval analysis on `i = 0; while (c) i = i + 1;` by hand. At the loop header the interval for `i` grows from [0, 0] to [0, 1], then [0, 2], and never settles, because the lattice of intervals has infinite height. Now apply widening at the header: when the upper bound keeps rising, jump it to +∞. The iteration then stops at [0, +∞].
+
+## Common Misconceptions
+- A monotone transfer function makes every value larger. (Monotone means that if x ≤ y then f(x) ≤ f(y). A monotone function can still map a value to something smaller than itself, as a kill set does.)
+- The dataflow equations have one solution, and iteration finds it. (They can have several fixpoints. A may-analysis wants the least one and a must-analysis the greatest one, and the starting values decide which one the iteration reaches.)
+- Widening makes the analysis wrong. (Widening gives up precision by over-approximating, but a correctly designed widening keeps the result sound.)
+
 ## Questions
 
 ```yaml

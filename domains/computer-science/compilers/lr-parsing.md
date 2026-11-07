@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 LR parsing is bottom-up, deterministic parsing that constructs a parse tree by reducing input tokens to the start symbol. An LR parser maintains a stack of states and a lookahead token; each state encodes all possible actions (shift or reduce). LR parsers handle a much larger grammar class than LL, including left-recursive grammars, making them suitable for real programming languages.
 
+## How It's Best Learned
+Trace a parse in a three-column table: stack, remaining input, action. Use E → E + T | T, T → T * id | id and the input `id + id * id`. The key row comes when the stack holds `E + T` and the lookahead is `*`. The parser shifts instead of reducing, which is how precedence emerges. Then compare the result with the parse tree you would draw by hand.
+
+## Common Misconceptions
+- The "R" in LR means the input is read right to left. (L means a left-to-right scan. R means the parser builds a rightmost derivation, in reverse.)
+- An LR parser reduces as soon as the top of the stack matches a right-hand side. (A match is not enough. With `E + T` on the stack and `*` next, the parser shifts. The state and lookahead decide.)
+- LR parsers can handle any context-free grammar. (Ambiguous grammars produce shift-reduce or reduce-reduce conflicts. Tools then rely on precedence declarations or default rules to pick one action.)
+- The LR stack holds only input tokens. (It holds parser states, each summarizing the grammar items still in progress, and the nonterminals produced by reductions sit on it too.)
+
 ## Questions
 
 ```yaml

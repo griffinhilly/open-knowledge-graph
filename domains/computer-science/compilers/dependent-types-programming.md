@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 In dependent type systems, types can depend on values—not just other types. This enables properties like 'list of length n' or 'vector indexed from 1 to n' to be encoded in types, allowing type-checking to verify invariants that traditional type systems cannot, eliminating entire classes of runtime errors.
 
+## How It's Best Learned
+In Agda or Idris, define a length-indexed vector with two constructors: an empty vector of length zero, and a cons that adds one to the length. Write `append : Vec a m → Vec a n → Vec a (m + n)` by recursion on the first vector. Then break it on purpose, for example by dropping the head in the cons case, and read the type error. Finally, change the result type to `Vec a (n + m)` and see why the checker now asks for a proof.
+
+## Common Misconceptions
+- If two length expressions are equal as numbers, the checker treats them as the same type. (The checker compares types by evaluating them. With `+` defined by recursion on its first argument, `m + n` and `n + m` do not reduce to the same form when `m` and `n` are variables, so you must supply a proof that they are equal.)
+- A well-typed dependent program has no bugs. (The type checks only the properties the type states. A sort function typed to return a vector of the same length can still return the elements out of order.)
+- Type checking a dependently typed program means running it. (The checker evaluates only the expressions that appear in types, often on symbolic variables. It does not run the program on real inputs.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ In dependent type systems, types can depend on values—not just other types. Th
 
 In the type systems you have studied so far, types and values inhabit separate worlds. You can have a type `List<Int>` that describes "a list of integers," but the type says nothing about *how many* integers. The function `head` that returns the first element of a list can be given the type `List<T> → T`, but this is a lie — it crashes on an empty list. The type system cannot distinguish an empty list from a non-empty one because list length is a *value*, and values are invisible to types. **Dependent types** break down this wall: they allow types to contain and be parameterized by values, so `Vec<T, n>` means "a list of exactly n elements of type T," where n is a natural number known at compile time.
 
-This idea connects to lambda calculus in a precise way. In the simply-typed lambda calculus, you have terms that depend on terms (ordinary functions), and types that depend on types (generic/parametric polymorphism). Dependent types add a third axis: **types that depend on terms**. The type `Vec<Int, 3>` depends on the value `3`. A function `append : Vec<T, m> → Vec<T, n> → Vec<T, m+n>` states in its type signature that appending a vector of length m to one of length n produces a vector of length m+n. The compiler *proves* this at type-checking time — if your implementation does not maintain this invariant, it will not compile. This is not testing; it is mathematical proof carried out by the type checker.
+This idea connects to lambda calculus in a precise way. In the simply-typed lambda calculus, you have terms that depend on terms (ordinary functions). Extensions add terms that depend on types (parametric polymorphism) and types that depend on types (type operators such as `List<T>`). Dependent types add another axis: **types that depend on terms**. The type `Vec<Int, 3>` depends on the value `3`. A function `append : Vec<T, m> → Vec<T, n> → Vec<T, m+n>` states in its type signature that appending a vector of length m to one of length n produces a vector of length m+n. The compiler *proves* this at type-checking time — if your implementation does not maintain this invariant, it will not compile. This is not testing; it is mathematical proof carried out by the type checker.
 
 Consider what this buys you. A matrix multiplication function can have the type `Matrix<m, k> → Matrix<k, n> → Matrix<m, n>`, and the compiler will reject any attempt to multiply matrices with incompatible dimensions — not at runtime with an error message, but at compile time with a type error. An array index operation can require a proof that the index is within bounds, eliminating out-of-bounds errors entirely. A network protocol parser can encode the expected message format in the type, so a well-typed parser is guaranteed to handle all valid messages correctly.
 

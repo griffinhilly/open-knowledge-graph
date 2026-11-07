@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Synchronous systems guarantee bounded communication rounds and clock rates, enabling deterministic algorithms. Asynchronous systems provide no timing guarantees, reflecting real networks with unbounded delays. Synchrony simplifies reasoning but is unrealistic; asynchrony is realistic but makes some problems provably unsolvable.
 
+## How It's Best Learned
+Take one scenario: A sends B a request and hears nothing for 3 seconds. Replay it under three models. In a synchronous model with a known 2-second round-trip bound, A may conclude B crashed. Under asynchrony, A can conclude nothing. Under partial synchrony, A may suspect B but must stay safe if B is alive. Write down which timeout rule is safe in each.
+
+## Common Misconceptions
+- A synchronous system is one where messages arrive quickly. (The model requires known upper bounds on delay and step time. The bounds can be large; what matters is that a timeout based on them is trustworthy.)
+- Synchronous means every node's clock shows the same time. (The model bounds message delay, step time, and clock drift rate. Clocks can still differ, and protocols reason with those bounds.)
+- In the asynchronous model, messages can be lost. (The standard asynchronous model delivers every message eventually and only removes timing bounds. Message loss is a separate failure assumption.)
+- FLP means real systems cannot reach consensus. (FLP rules out a deterministic protocol that is sure to terminate in every asynchronous run when even one process may crash. Real protocols keep safety at all times and reach decisions when the network behaves well, or use randomization.)
+
 ## Questions
 
 ```yaml

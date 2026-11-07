@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Gradual typing blends static and dynamic typing, allowing programmers to omit type annotations where inference fails or dynamic behavior is needed. The compiler inserts runtime type checks where static types transition to 'any' or 'dynamic', enabling flexible development without abandoning static safety entirely.
 
+## How It's Best Learned
+Check consistency by hand for a few pairs of function types. `int → any` and `any → string` are consistent, while `int → int` and `string → any` are not. Then note that `int` ~ `any` and `any` ~ `string` hold but `int` ~ `string` does not, so consistency is not transitive. Finally, pass a string into a function with a numeric parameter from loosely typed code: in TypeScript through an `any` variable, and in Typed Racket from an untyped module. Compare where, and whether, each one fails.
+
+## Common Misconceptions
+- Every language with an `any` type checks values at runtime when they enter typed code. (TypeScript and Python checked by mypy erase types before running and insert no such checks, so a wrong value can flow into typed code unnoticed. Sound gradual systems such as Typed Racket do insert the checks.)
+- Consistency is transitive, like subtyping. (`int` is consistent with `any`, and `any` with `string`, but `int` is not consistent with `string`. If consistency were transitive, every type would be consistent with every other.)
+- Adding more annotations always makes a gradually typed program faster. (In systems that check at boundaries, every crossing between typed and untyped code costs a check, and wrapped functions add more. Measurements of Typed Racket programs have found partly typed versions that run much slower than the untyped one.)
+- Using `any` once switches off type checking for the whole program. (Only uses of that value lose static checking. Code whose types are fully specified is still checked as usual.)
+
 ## Questions
 
 ```yaml

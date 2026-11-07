@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Replica placement determines where copies of data are stored in the system. Strategies include: geographic distribution to minimize latency and enable survivability across datacenters, rack-awareness to tolerate correlated failures, and load-aware placement to avoid hot nodes. Placement decisions affect availability guarantees, network usage, and read latency.
 
+## How It's Best Learned
+Make a table with candidate placements of three replicas as rows: one rack, three racks, two regions split 2+1, three regions. Use failures as columns: disk, node, rack switch, whole region. In each cell, mark whether a write quorum of 2 survives. Then add a column for the slowest link a quorum write must cross.
+
+## Common Misconceptions
+- Replicas on different machines fail independently. (Machines that share a rack, power feed, or network switch can fail together, so replicas need to be spread across those shared fault domains.)
+- With two replicas in the home region and one remote, the system stays writable if the home region goes down. (Only one replica survives, which is short of a write quorum of 2, so writes stall until the system is reconfigured. The surviving remote replica may also lack recent writes, because the two home replicas could form every quorum without it.)
+- Placing replicas for load balance and placing them for fault tolerance are separate decisions. (A placer that picks the least-loaded nodes can put several replicas in one rack. Fault-domain rules set the limits, and load balancing chooses within them.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ Replica placement determines where copies of data are stored in the system. Stra
   answer: 2
   explanation: "Placing replicas on different machines within the same rack tolerates individual machine failures — each machine holds an independent copy. However, the top-of-rack switch is a shared single point of failure for all machines in that rack. A switch failure, a power distribution unit failure, or a cooling failure affecting the rack will take out all machines simultaneously, losing all replicas at once. Rack-aware placement spreads replicas across different racks so that any single rack failure leaves at least one replica accessible."
 
-- question: "A team needs a quorum of 2 out of 3 replicas to acknowledge each write and wants to minimize write latency. Which placement strategy best achieves their goal?"
+- question: "A team needs a quorum of 2 out of 3 replicas to acknowledge each write and wants to minimize write latency while keeping one copy outside the local region for disaster recovery. Which placement strategy best achieves their goal?"
   type: multiple-choice
   options:
     - "Place all 3 replicas in geographically distant regions (US, EU, Asia) to maximize fault tolerance"
@@ -42,9 +50,9 @@ Replica placement determines where copies of data are stored in the system. Stra
     - "Place all 3 replicas in the same datacenter on different racks for minimum latency"
     - "Place 1 replica per region — any region can serve reads, reducing global write coordination"
   answer: 1
-  explanation: "A quorum of 2 out of 3 requires waiting for the 2 fastest replicas to acknowledge. If 2 replicas are in the same local region, quorum writes complete with local round-trip latency — only the local replicas need to respond. The third replica in a distant region provides disaster recovery but is not in the critical path for achieving quorum. If all 3 replicas are on different continents, every write must wait for at least 2 cross-region round trips, adding hundreds of milliseconds. Placement directly controls whether quorum operations are fast or slow."
+  explanation: "A quorum of 2 out of 3 requires waiting for the 2 fastest replicas to acknowledge. If 2 replicas are in the same local region, quorum writes complete with local round-trip latency — only the local replicas need to respond. The third replica in a distant region provides disaster recovery but is not in the critical path for achieving quorum. If all 3 replicas are on different continents, every write must wait for at least one cross-region round trip, adding hundreds of milliseconds. Placement directly controls whether quorum operations are fast or slow."
 
-- question: "Geographic distribution of replicas across multiple datacenters typically reduces read latency, because clients can typically read from the nearest replica."
+- question: "Geographic distribution of replicas across multiple datacenters reduces both read and write latency, because clients can read from and write to the nearest replica."
   type: true-false
   answer: false
   explanation: "Geographic distribution can reduce read latency for clients near a replica, but it increases write latency — cross-region acknowledgments add round-trip delays measured in hundreds of milliseconds. Furthermore, if the replication protocol requires a quorum for reads (not just writes), geographic distribution may increase read latency if the quorum must span regions. The tradeoff is explicit: geographic distribution improves disaster recovery and regional read latency but worsens write latency and cross-region consistency operations. No single placement strategy optimizes all dimensions simultaneously."

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 SSA form ensures each variable is assigned exactly once. Use-def chains are explicit: each use links to a unique definition. Phi (φ) functions merge definitions at control flow joins. SSA simplifies dataflow analysis, enables sophisticated optimizations, and makes dependencies explicit. Most modern compilers (LLVM, GCC, Java JIT) use SSA as their primary IR.
 
+## How It's Best Learned
+Convert one loop by hand. Take `i = 0; s = 0; while (i < n) { s = s + i; i = i + 1 } return s`. The loop header needs `i1 = φ(i0, i2)` and `s1 = φ(s0, s2)`, the body becomes `s2 = s1 + i1; i2 = i1 + 1`, and the return uses `s1`. Check that every use names one definition. Then remove the φs by inserting copies at the ends of the predecessors.
+
+## Common Misconceptions
+- In SSA, a variable's value never changes while the program runs. (Single assignment is static: one assignment site in the program text. Inside a loop, `i2 = i1 + 1` runs on every iteration and produces a new value each time.)
+- A φ goes wherever a variable is used. (φs go at join points where different definitions of a variable meet, which are found through dominance frontiers. Pruned SSA also omits φs for variables that are dead at the join.)
+- The φs at the top of a block take effect one after another. (They read their inputs at the same time, as a group. Translating them to sequential copies needs care, for example when two φs swap values around a loop.)
+
 ## Questions
 
 ```yaml

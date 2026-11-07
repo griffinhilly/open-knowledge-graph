@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Microinstructions define the control signals (ALU operation, register writes, memory access) executed during each clock cycle. Hardwired control derives these directly from the instruction; microprogrammed control stores microcode in ROM.
 
+## How It's Best Learned
+Pick a toy datapath and list its control signals, then write the fetch step and an ADD as rows of 1s and 0s, one row per cycle. Next, size the format. Take 10 independent signals plus an ALU with 8 operations, one of which is always selected. A fully horizontal word needs 18 bits; encoding the ALU field gives 10 + 3 = 13 bits, at the cost of a 3-to-8 decoder.
+
+## Common Misconceptions
+- One machine instruction equals one microinstruction. (A machine instruction usually runs as a sequence of microinstructions, one per clock cycle.)
+- A microinstruction is a smaller machine instruction that the programmer can write. (It is internal to the control unit; it holds control signal values for one cycle and is not part of the instruction set.)
+- Encoding control signals into fields always loses control options. (If only mutually exclusive signals, such as ALU operations, share a field, every allowed combination can still be expressed and the cost is decode time; only packing signals that could act together into one field loses parallelism.)
+- Microprogrammed control is faster because the control store is fast memory. (Reading the control store each cycle adds delay that hardwired logic avoids; microprogramming gains flexibility, not speed.)
+
 ## Questions
 
 ```yaml

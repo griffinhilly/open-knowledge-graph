@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Subtyping introduces a type ordering where subtypes are usable wherever supertypes are expected (Liskov substitution). Type bounds on generics (e.g., 'T extends Comparable') restrict which types can instantiate parameters, enabling safe polymorphic operations while maintaining type safety.
 
+## How It's Best Learned
+Compare Java arrays and generics side by side. `Object[] objs = new String[1]; objs[0] = 1;` compiles but throws `ArrayStoreException` at run time. `List<Object> l = new ArrayList<String>();` is rejected at compile time. Then try reading from and adding to a `List<? extends Number>`, and explain each result from the variance rules.
+
+## Common Misconceptions
+- Java arrays are covariant, so covariance must be type-safe. (Java checks every array store at run time and throws `ArrayStoreException` on a bad one. Generics are invariant so that this check is not needed.)
+- Subtyping and inheritance are the same thing. (Inheritance reuses implementation, while subtyping is about safe substitution. Structural types give subtyping without inheritance, and C++ private inheritance gives inheritance without public subtyping.)
+- A narrower return type in an override is as unsafe as a narrower parameter type. (Returns are covariant: a caller expecting an `Animal` is fine receiving a `Dog`. Java allows an overriding method to return a subtype of the original return type.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Subtyping introduces a type ordering where subtypes are usable wherever supertyp
     - "It restricts T to exactly the Comparable type, removing the benefit of generics"
     - "It forces callers to provide explicit type annotations rather than relying on inference"
   answer: 1
-  explanation: "An upper bound tells the type checker: 'T must be a subtype of Comparable<T>.' By the Liskov Substitution Principle, anything T can do, Comparable<T> can do — so the compiler knows values of type T have a compareTo method. This enables writing generic algorithms (sorting, priority queues) that work with any comparable type while remaining fully type-safe. Without the bound, T is completely opaque: you cannot call any methods on it. The bound adds capability knowledge, not restriction — it's what makes the generic useful."
+  explanation: "An upper bound tells the type checker: 'T must be a subtype of Comparable<T>.' By the Liskov Substitution Principle, anything Comparable<T> can do, T can do — so the compiler knows values of type T have a compareTo method. This enables writing generic algorithms (sorting, priority queues) that work with any comparable type while remaining fully type-safe. Without the bound, T is completely opaque: you cannot call any methods on it. The bound adds capability knowledge, not restriction — it's what makes the generic useful."
 
 - question: "If `Dog` is a subclass of `Animal`, then `List<Dog>` is a subtype of `List<Animal>` in a type-safe generic system."
   type: true-false

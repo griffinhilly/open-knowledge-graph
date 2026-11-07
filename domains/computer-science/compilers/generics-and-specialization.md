@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Generic types and functions are parameterized by type variables and must be monomorphized (specialized) to concrete types for execution. Template instantiation generates type-specific code for each use; monomorphization creates multiple copies, increasing code size but enabling optimization. Languages like C++ use templates; languages like Java use erasure (runtime type information is discarded).
 
+## How It's Best Learned
+Write the same generic "largest element" function in Rust and in Java. Call the Rust version with `i32` and `f64` and look at the compiled output, for example in Compiler Explorer, to find two separate functions. Compile the Java version, declared with `<T extends Comparable<T>>`, and run `javap -c` on it. You will find one method that works on `Comparable`, plus a cast at each call site.
+
+## Common Misconceptions
+- Erasure always turns a type parameter into `Object`. (Java erases a type parameter to its leftmost bound. With `T extends Comparable<T>`, the erased code works on `Comparable`.)
+- Monomorphized code is always faster. (Each copy is easier to optimize, but many copies enlarge the binary and can cause instruction-cache misses. They also add compile time.)
+- C++ templates and Java generics are the same feature with different syntax. (C++ instantiates a separate copy of the template for each set of type arguments, and checks each copy. Java checks the generic code once against its bounds and compiles one shared body.)
+- Every language picks either full monomorphization or erasure. (.NET keeps generic type information at runtime, shares one copy of the code across reference types and creates separate copies for value types. Haskell implementations commonly pass dictionaries of operations.)
+
 ## Questions
 
 ```yaml

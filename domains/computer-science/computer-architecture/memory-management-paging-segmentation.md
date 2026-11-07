@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Paging divides virtual address space into fixed-size pages mapped to physical frames via a page table; segmentation divides address space into variable-size logical segments. Both separate logical and physical memory, enabling isolation and larger address spaces.
 
+## How It's Best Learned
+Translate one address by hand under each scheme. Paging with 4 KB pages: virtual 0x3A7C is page 3, offset 0xA7C; if page 3 maps to frame 9, the physical address is 0x9A7C. Segmentation: a segment with base 0x5000 and limit 0x800 turns offset 0x300 into 0x5300, while offset 0x900 fails the limit check. Then draw memory after several segments are freed to see the holes.
+
+## Common Misconceptions
+- Paging removes all fragmentation. (It removes external fragmentation, but the last page of each region is usually only partly used, which is internal fragmentation.)
+- A process's pages must sit next to each other in physical memory. (Any page can go in any free frame; the page table hides the scattering and the virtual space still looks contiguous.)
+- Segmentation has no fragmentation because each segment is the exact size needed. (Exact sizing avoids internal waste, but freeing and allocating segments of different sizes leaves gaps between them.)
+- Paging and segmentation translate addresses the same way. (Paging replaces the page number with a frame number and keeps the offset; segmentation checks the offset against a limit and adds it to a base.)
+
 ## Questions
 
 ```yaml

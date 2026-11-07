@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 CRDTs are data structures that converge automatically without coordination: replicas update independently and the merge operation is commutative and idempotent, guaranteeing convergence to the same state. Examples include counters, sets, and sequences. CRDTs enable offline-first applications and peer-to-peer systems where strong consistency is infeasible.
 
+## How It's Best Learned
+Run a G-Counter by hand with three replicas. A increments twice to [2,0,0] and B once to [0,1,0]. Replica C merges A then B, and a copy of C merges B then A; both reach [2,1,0], total 3. Merge A's state in again and nothing changes. Then repeat with element-wise sum as the merge and watch the count inflate.
+
+## Common Misconceptions
+- A G-Counter merges by adding the counts. (It merges by element-wise maximum; adding would count the same increments more than once.)
+- Replicas using a CRDT are identical at every moment. (Replicas can differ while updates are in transit; they converge once each has received the same updates.)
+- A CRDT always produces the outcome users intended. (It guarantees that replicas agree, but the merge rule picks the result; for example, a standard OR-Set keeps an element when an add and a remove of it are concurrent.)
+- Any application rule can be built as a CRDT. (Rules such as global uniqueness need replicas to check each other before accepting a write, which CRDTs avoid by design.)
+
 ## Questions
 
 ```yaml

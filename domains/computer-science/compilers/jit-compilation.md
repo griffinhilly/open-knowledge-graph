@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Just-in-time compilation compiles code at runtime during program execution, enabling adaptive optimization. A JIT monitors runtime behavior (hot paths, type information) and generates specialized code based on observed patterns. JIT can outperform ahead-of-time compilation by exploiting runtime information and code specialization, though with compilation overhead. Languages like Java and JavaScript use JIT extensively.
 
+## How It's Best Learned
+Watch a real JIT make decisions. Write a small JavaScript function such as `add(a, b)`, call it many times in a loop with integers, then call it with a string. Run it under `node --trace-opt --trace-deopt` and match each log line to a stage: profiling, optimized compile, guard failure, deoptimization. Then sketch by hand the guarded integer version the JIT likely produced.
+
+## Common Misconceptions
+- A JIT compiles the whole program when it starts. (Most JITs compile selectively, focusing optimization effort on functions and loops that profiling shows are hot. Cold code may stay interpreted or lightly compiled.)
+- Specialized JIT code breaks if the types change later. (The JIT inserts guards that check its assumptions. When a guard fails, execution falls back to generic code or the function is recompiled.)
+- JIT code is faster than ahead-of-time code in every case. (JIT adds profiling and compile time at runtime and needs warmup. It can win on specific workloads where runtime information enables specialization, and lose on short runs.)
+- A JIT is the same as an AOT compiler run later. (The difference is information. A JIT sees actual types and hot paths, which lets it speculate in ways that would be unsound without runtime checks.)
+
 ## Questions
 
 ```yaml

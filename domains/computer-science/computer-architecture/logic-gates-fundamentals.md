@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Logic gates implement basic Boolean operations: AND (true when all inputs are true), OR (true when any input is true), and NOT (inverts input). These three gates form the foundation for all digital circuits.
 
+## How It's Best Learned
+Start with switches and a lamp: two switches in series behave as AND, two in parallel as OR. Then, in a logic simulator or on paper, build XOR from the basic gates as (A·B') + (A'·B) and check all four rows of its truth table. Finish by building NOT, AND and OR from NAND gates alone and checking each against its table.
+
+## Common Misconceptions
+- OR means one input or the other but not both. (A logic OR outputs 1 when both inputs are 1 too; "one but not both" is XOR.)
+- A three-input AND outputs 1 when most of its inputs are 1. (It outputs 1 only when every input is 1.)
+- NAND and NOR are less basic than AND and OR, so they matter less. (Each of them alone can build any Boolean function, which AND or OR alone cannot.)
+- Logic 1 is always the high voltage. (That is the usual convention, but active-low signals use the low voltage to mean "asserted.")
+
 ## Questions
 
 ```yaml

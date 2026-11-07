@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Causal consistency is stronger than eventual consistency but weaker than strong consistency: it respects causal dependencies (if write A happened-before write B, all processes see A before B), but concurrent writes can be observed in different orders. This model avoids anomalies like receiving replies before questions while maintaining good availability.
 
+## How It's Best Learned
+Draw three replicas on a timeline. Alice writes a question at replica 1, Bob reads it at replica 2 and writes a reply, and the reply reaches replica 3 first. Tag each write with its dependencies and show replica 3 holding the reply until the question arrives. Then add an unrelated write and show that it may be applied in either order.
+
+## Common Misconceptions
+- Causal order is the same as wall-clock order. (Causal order comes from reads and process order; two writes can be minutes apart in real time and still be concurrent.)
+- A dependency only exists when one message explicitly replies to another. (A write depends on every write its process had read or made earlier, whether or not the content refers to it.)
+- Causal consistency makes replicas agree on concurrent writes to the same key. (It allows concurrent writes to be seen in different orders; a separate conflict rule is needed for replicas to converge on one value.)
+- Lamport timestamps are enough to tell which writes are concurrent. (Lamport timestamps respect causality but cannot show that two events are concurrent; vector clocks or explicit dependency lists can.)
+
 ## Questions
 
 ```yaml

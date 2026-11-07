@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A symbol table is a data structure mapping identifiers to their properties (type, storage location, scope). Scoping rules determine which declaration a name reference refers to. Block scoping creates nested symbol tables; a name lookup searches the current scope, then outer scopes (the scope chain). Proper scope handling prevents name collisions and enables separate compilation of modules.
 
+## How It's Best Learned
+Draw the scope stack beside the code, line by line. Use this C: `int x = 1; void f(int y) { int x = y; { int z = x; int x = 2; print(x + z); } print(x); }`. For each use, mark which declaration it binds to. The `x` in `int z = x` binds to f's `x`, because in C a name's scope starts at its declaration. Then note what each pop restores.
+
+## Common Misconceptions
+- An inner declaration overwrites the outer one in the table. (The inner entry goes in a new table on top of the stack. The outer entry is untouched and becomes visible again when the inner scope is popped.)
+- A name refers to whichever binding was made most recently at run time. (That is dynamic scoping, found in some older Lisps. With lexical scoping, the compiler resolves names from the nesting of the program text before it runs.)
+- A variable's scope and its lifetime are the same thing. (Scope is where the name is visible in the text. Lifetime is when its storage exists. A C `static` local is visible only in its function but lasts for the whole run.)
+
 ## Questions
 
 ```yaml

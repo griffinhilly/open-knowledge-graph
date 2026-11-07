@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Garbage collection automatically reclaims memory of unreachable objects, freeing programmers from manual deallocation. Reachability is determined from root references (stack, globals). Common algorithms include mark-and-sweep (mark reachable objects, sweep unreachable), generational (younger objects collected more often), and copying (move live objects to a new space). GC adds overhead but prevents memory leaks.
 
+## How It's Best Learned
+Draw a small heap of about eight objects with two roots, and include a two-object cycle that no root reaches. Run mark-and-sweep on it by hand and count how many objects each phase touches. Then run a copying collection on the same heap, keeping a scan pointer and a free pointer in tospace. Compare the work: copying touches only the survivors, while the sweep visits every object.
+
+## Common Misconceptions
+- Setting a reference to null frees the object right away. (A tracing collector reclaims the object only at a later collection that finds it unreachable. Until then its memory stays in use.)
+- The collector frees every object the program will never use again. (It frees objects that are unreachable from the roots. An object still referenced from a live list or map stays alive even if the program never reads it again.)
+- The cost of mark-and-sweep depends only on the live objects. (Marking is proportional to the live objects, but the sweep visits the whole heap, including the dead objects.)
+- Tracing collectors cannot handle reference cycles. (Cycles are a problem for plain reference counting. A tracing collector starts from the roots, so a cycle that no root reaches is never marked and is reclaimed.)
+
 ## Questions
 
 ```yaml

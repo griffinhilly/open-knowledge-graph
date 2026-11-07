@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Eventual consistency guarantees that if no new writes occur, all replicas will converge to the same state. Writes succeed on any replica without waiting for others, providing high availability and partition tolerance. Applications must tolerate temporary divergence and resolve concurrent writes (conflict resolution), used widely in systems like Dynamo and Cassandra.
 
+## How It's Best Learned
+Simulate two replicas through a partition. Write x=1 on R1 and x=2 on R2, then read from each and get different answers. Heal the partition and resolve twice. With last-writer-wins, give R2's clock a lag so the earlier write survives. With version vectors, keep both values as siblings for the application to merge.
+
+## Common Misconceptions
+- "Eventually" means within a few seconds. (The model gives no time bound; convergence time depends on how the system propagates and reconciles updates.)
+- Replicas will settle on the value written last in real time. (The result depends on the conflict rule; last-writer-wins with skewed clocks can keep an earlier write.)
+- Eventual consistency lets me read my own writes. (Plain eventual consistency does not; a client can write to one replica and then read an older value from another unless session guarantees are added.)
+- Eventual consistency means no guarantee at all. (It does promise convergence once writes stop; it leaves open when that happens and what reads return before then.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Eventual consistency guarantees that if no new writes occur, all replicas will c
   answer: 2
   explanation: "Clock synchronization is a hard problem in distributed systems — network delays, clock drift, and hardware variation mean different nodes' clocks can disagree by milliseconds or more. A write that is causally later (a user edited a record after seeing a previous version) might have a slightly earlier timestamp than a concurrent write on another replica. LWW would then discard the causally later update — silently, with no error. Vector clocks avoid this by tracking causal ordering explicitly rather than depending on synchronized time. LWW is simple and fast, but the silent data loss is a serious risk in domains where every write is important."
 
-- question: "An eventually consistent system guarantees that once a network partition heals, most replicas immediately return the same value for most key."
+- question: "An eventually consistent system guarantees that once a network partition heals, most replicas immediately return the same value for most keys."
   type: true-false
   answer: false
   explanation: "The 'eventual' in eventual consistency is not instantaneous. The guarantee is that if writes stop and the system is allowed to propagate updates, replicas will converge. But healing a network partition does not instantly synchronize all replicas — the system must still exchange updates, detect conflicts, and apply resolution strategies, which takes time. During that window after healing, different replicas may still return different values. Applications built on eventual consistency must tolerate stale reads, not just during partitions but during the convergence period after them."
@@ -57,7 +66,7 @@ Eventual consistency guarantees that if no new writes occur, all replicas will c
 - question: "Why must eventually consistent systems implement a conflict resolution strategy, and what are the key tradeoffs between last-writer-wins and vector clocks?"
   type: short-answer
   answer: "Eventual consistency allows independent writes on different replicas during partitions, creating the possibility of concurrent conflicting writes to the same key. When the partition heals, the system cannot simply keep both — it must reconcile them into a single state. Last-writer-wins (LWW) uses timestamps to pick the most recent write: it's simple and requires no extra metadata, but it silently discards the 'older' write and depends on clock synchronization. If clocks disagree, causally later writes can be discarded. Vector clocks track causal history per-key, detecting which writes are causally ordered (one happened before the other) and which are truly concurrent (neither caused the other). Concurrent writes are surfaced as genuine conflicts for the application or user to resolve. Vector clocks preserve data but add metadata overhead and application-level complexity."
-  explanation: "CRDTs (conflict-free replicated data types) represent a third approach: data structures designed so that all possible merge orders produce identical results, eliminating conflicts by construction. They work for sets, counters, and some other structures but cannot be generalized to arbitrary data. The tradeoff space is fundamentally: simplicity (LWW) vs. data preservation (vector clocks) vs. structural constraints (CRDTs). Real systems like Amazon DynamoDB offer configurable conflict resolution and expose vector clock information to applications, recognizing that no single strategy fits all use cases."
+  explanation: "CRDTs (conflict-free replicated data types) represent a third approach: data structures designed so that all possible merge orders produce identical results, eliminating conflicts by construction. They work for sets, counters, and some other structures but cannot be generalized to arbitrary data. The tradeoff space is fundamentally: simplicity (LWW) vs. data preservation (vector clocks) vs. structural constraints (CRDTs). Real systems like Riak, which follows Amazon's Dynamo design, offer configurable conflict resolution and expose vector clock information to applications, recognizing that no single strategy fits all use cases."
 ```
 
 ## Explainer

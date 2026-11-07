@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Alias analysis determines whether two memory references can refer to the same location. This enables safe reordering of memory operations, strength reduction, and is essential for optimizing code with pointers and arrays, though function calls and pointer arithmetic create challenges requiring conservative analysis.
 
+## How It's Best Learned
+Start from `int f(int *p, int *q) { *p = 1; *q = 2; return *p; }` and ask whether the compiler may replace `return *p` with `return 1`. It may not, because a call like `f(&x, &x)` returns 2. Add `restrict` to both parameters and compare the optimized assembly. Then compute points-to sets by hand for a five-line program with `p = &a; q = p;` to see where may-alias facts come from.
+
+## Common Misconceptions
+- If the programmer knows two pointers never overlap, the compiler can use that fact. (The compiler acts only on what it can prove or what the language guarantees, such as `restrict` or strict aliasing rules. Knowledge in the programmer's head does not reach the optimizer.)
+- "May-alias" means the pointers probably point to the same place. (It means the analysis could not rule it out. The pointers may never overlap in any real run.)
+- Alias analysis matters only for pointers. (Array accesses like `a[i]` and `a[j]`, reference parameters, and fields reached through objects raise the same question of whether two accesses touch one location.)
+- Casting an `int*` to a `float*` and reading through it is a safe way to reinterpret bits in C. (It violates strict aliasing and is undefined behavior. Type-based alias analysis may then reorder the accesses. Use `memcpy` for type punning.)
+
 ## Questions
 
 ```yaml

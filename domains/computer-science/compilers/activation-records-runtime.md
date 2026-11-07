@@ -26,6 +26,12 @@ An activation record (or stack frame) stores a function's return address, parame
 ## How It's Best Learned
 Examine assembly code for a simple recursive function, trace stack frame construction, and verify that parameters and locals are accessible at known offsets from the frame pointer.
 
+## Common Misconceptions
+- A recursive function shares one set of local variables across all its calls. (Each call gets its own activation record, so each level of recursion has its own copies of parameters and locals.)
+- Local variables are found by name at runtime. (The compiler assigns each local a fixed offset in the frame, so an access compiles to a load or store at a known address relative to the frame or stack pointer.)
+- Every parameter and local lives in the stack frame. (Calling conventions pass many arguments in registers, and the register allocator may keep a local in a register for its whole life. Such values get a stack slot only when they must be spilled or saved.)
+- Popping a frame erases its contents. (Returning just moves the stack pointer. The old bytes stay until a later call overwrites them, which is why a dangling pointer to a local can appear to work for a while.)
+
 ## Questions
 
 ```yaml

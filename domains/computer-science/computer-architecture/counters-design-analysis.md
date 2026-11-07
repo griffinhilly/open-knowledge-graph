@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Binary counters increment (or decrement) on each clock pulse. Asynchronous counters use flip-flop output rippling as a carry chain; synchronous counters use combinational logic to set all bits simultaneously, avoiding propagation delays.
 
+## How It's Best Learned
+Draw a timing diagram for a 4-bit ripple counter going from 0111 to 1000, with one flip-flop delay between each bit change. Read off the brief values 0110, 0100 and 0000 before 1000 appears. Then write the toggle condition for each bit of a synchronous counter (T0 = 1, T1 = Q0, T2 = Q0·Q1, T3 = Q0·Q1·Q2) and redraw the same step with all bits changing together.
+
+## Common Misconceptions
+- In a ripple counter all flip-flops change at the clock edge. (Only bit 0 sees the system clock; each later bit is clocked by the bit below it, so changes arrive one delay after another.)
+- In a synchronous counter, bit n toggles whenever bit n−1 is 1. (It toggles only when all lower bits 0 through n−1 are 1, which an AND gate detects.)
+- Ripple counters give wrong final counts. (The final value is correct; the problem is the brief wrong values during settling, which other logic may sample.)
+- A counter is a special circuit unrelated to registers. (A counter is a register whose next value is its current value plus or minus one, often with logic for load or reset.)
+
 ## Questions
 
 ```yaml

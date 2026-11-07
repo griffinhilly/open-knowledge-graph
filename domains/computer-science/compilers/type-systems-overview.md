@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A type system assigns types to expressions and enforces type compatibility. Static type systems check types at compile-time, preventing type errors before runtime. Strongly-typed languages reject invalid operations; weakly-typed languages attempt coercions. Type systems vary in expressiveness: simple (int, float, bool), composite (structs, classes), and advanced (generics, dependent types).
 
+## How It's Best Learned
+Run one expression in several languages and record when and how each responds. Try `1 + "2"` in Python, JavaScript, Java and OCaml. Python raises a TypeError at run time, JavaScript returns "12", Java compiles and concatenates to "12", and OCaml rejects it at compile time. Place each language on both axes, static or dynamic and strict or coercing, and explain where Java's result comes from.
+
+## Common Misconceptions
+- Static typing means writing a type on every variable. (Many static languages infer types. OCaml and Haskell infer most of them, and Java's `var` and C++'s `auto` let the compiler fill in local types.)
+- A program that type-checks is correct. (Types rule out one class of errors. A well-typed program can still compute the wrong answer, such as subtracting where it should add.)
+- Dynamically typed languages skip type checking. (They check types when each operation runs, as when Python raises a TypeError for `1 + "hello"`.)
+
 ## Questions
 
 ```yaml

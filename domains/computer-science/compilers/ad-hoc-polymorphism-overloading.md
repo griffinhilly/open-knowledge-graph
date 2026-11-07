@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Ad hoc polymorphism (overloading) allows functions with the same name to behave differently for different argument types. Unlike parametric polymorphism which uses a single implementation, ad hoc polymorphism provides distinct code per type, selected at compile-time during overload resolution.
 
+## How It's Best Learned
+Write a small set of C++-style overloads, such as `f(int)`, `f(double)` and `f(long)`, and predict which one each call picks: `f(1)`, `f(1.0f)`, `f('a')`. Check your predictions against a compiler. Then write `foo(int, double)` and `foo(double, int)` and call `foo(1, 2)` to see the ambiguity error. Finally, compare a Haskell type class instance with the same overload written in C++.
+
+## Common Misconceptions
+- Overloading and generics are the same feature. (A generic function has one body that works the same way for every type. An overloaded name has a separate body for each type, and the compiler picks one.)
+- Overloading is the same as virtual method dispatch. (Overload resolution uses the static types at the call site. Virtual dispatch picks the method from the object's runtime type.)
+- If several overloads could accept the arguments, the compiler picks the first one declared. (Resolution ranks candidates by how well each argument matches. When no candidate beats all the others, matching at least as well on every argument and better on at least one, the call is an ambiguity error, not a first-wins choice.)
+- Overloading can select on the return type alone. (In C++ and Java, two functions that differ only in return type cannot overload each other, because resolution looks at the arguments. Haskell type classes are different, since an instance can be chosen from the expected result type.)
+
 ## Questions
 
 ```yaml

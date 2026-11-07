@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Syntax analysis (parsing) determines whether a token stream is valid according to a grammar and builds a parse tree or AST. The problem is: given a CFG and input tokens, construct a derivation tree. Not all grammars admit efficient parsing; ambiguous grammars have multiple derivations. Practical parsers require restrictive grammar classes (LL, LR) or disambiguating rules.
 
+## How It's Best Learned
+Draw two parse trees for `1 + 2 * 3` under the ambiguous grammar E → E + E | E * E | num. Evaluate both: one gives 7, the other 9. Then rewrite the grammar as E → E + T | T, T → T * F | F, F → num, and confirm that only the tree giving 7 remains. Finally, collapse that parse tree into an AST and compare their sizes.
+
+## Common Misconceptions
+- Ambiguity is a property of the language. (It is usually a property of the grammar. The same expression language has both ambiguous and unambiguous grammars. Inherently ambiguous languages exist, but they are rare in practice.)
+- A parse tree and an AST are the same thing. (A parse tree records every grammar symbol used, including chain nonterminals and parentheses. An AST keeps only the structure later phases need.)
+- A grammar that is not LL or LR cannot be parsed. (General algorithms such as CYK and Earley handle any context-free grammar in at most cubic time. LL and LR restrictions buy deterministic linear-time parsing.)
+- The parser checks that variables are declared and types match. (Parsing checks only the grammar's structure. Declaration and type checks belong to semantic analysis.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ Syntax analysis (parsing) determines whether a token stream is valid according t
   answer: true
   explanation: "This is exactly why grammar design is not arbitrary — the tree structure encodes semantic relationships like precedence and associativity. A grammar that allows '3 + 4 * 5' to produce a tree with addition at the root and multiplication as a leaf correctly captures that * has higher precedence than +. An ambiguous grammar might produce a second tree with the operators at the same level or reversed, yielding a different computed value. The grammar must encode precedence by structuring its production rules so that higher-precedence operators appear deeper in the derivation."
 
-- question: "An ambiguous grammar can usually be converted into an equivalent unambiguous grammar — one that accepts exactly the same strings — by rewriting its production rules."
+- question: "An ambiguous grammar can always be converted into an equivalent unambiguous grammar — one that accepts exactly the same strings — by rewriting its production rules."
   type: true-false
   answer: false
   explanation: "Some context-free languages are inherently ambiguous: every CFG that generates them is ambiguous. For these languages, there is no unambiguous grammar. The dangling-else case can usually be resolved by rewriting, but not all ambiguities can be. In practice, compiler designers often keep an ambiguous grammar for readability and resolve ambiguities through explicit precedence and associativity declarations (as in yacc/bison), rather than restructuring the grammar. The claim that rewriting always works is a common misconception — it conflates 'disambiguation is always possible' with 'every ambiguous grammar has an equivalent unambiguous one.'"

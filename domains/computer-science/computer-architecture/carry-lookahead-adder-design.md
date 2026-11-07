@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Carry lookahead logic reduces addition delay by computing carry signals in parallel. Instead of waiting for carries to ripple through all stages, lookahead generates carry signals based on generate (G) and propagate (P) signals from lower bit positions. This trades additional logic gates for faster arithmetic operations.
 
+## How It's Best Learned
+Work one 4-bit sum completely through the lookahead equations. For A = 1011, B = 0110 and C_0 = 0, the bits give G = 0010 and P = 1101 (bit 3 to bit 0). The equations then give C_1 = 0 and C_2 = C_3 = C_4 = 1, and S = P XOR C gives 0001 with carry out, which is 17. Then expand C_4 and count its gate inputs to see why wide flat designs fail.
+
+## Common Misconceptions
+- The lookahead circuit still passes the carry from bit to bit, only faster. (Each carry is computed directly from G, P and C_0 in a fixed number of gate levels; no carry waits for another.)
+- A flat lookahead adder of any width stays at two gate delays in practice. (The AND and OR gates need more inputs as width grows, and large fan-in gates are slow or impractical, so real designs group bits into levels.)
+- Generate means the bit position produces a 1 in its sum. (Generate means it produces a carry out no matter what comes in, which happens when both input bits are 1.)
+- Propagate must be defined as XOR. (For the carry equations, A OR B also works, because the case where both bits are 1 is already covered by generate; XOR is used when P is reused for the sum.)
+
 ## Questions
 
 ```yaml

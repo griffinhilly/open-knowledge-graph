@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A full adder adds three bits (two operand bits plus carry-in) and produces a sum and carry-out. Cascading full adders creates a ripple-carry adder that adds multi-bit numbers, but the carry propagation delay grows linearly with bit width, creating a performance bottleneck in high-speed arithmetic.
 
+## How It's Best Learned
+Write the eight-row truth table and check two forms of carry-out against it: the majority form AB + A·Cin + B·Cin, and the two-half-adder form AB + Cin·(A XOR B). Both match on every row. Then chain four full adders, add 1111 + 0001, and count how many stages the carry must pass before the top sum bit is final.
+
+## Common Misconceptions
+- A full adder is two inputs and two outputs. (That is a half adder; the full adder adds a third input, carry-in, so stages can be chained.)
+- Carry-out is 1 only when all three inputs are 1. (It is 1 when at least two inputs are 1; all three gives sum 1 and carry 1.)
+- When two half adders build a full adder, their carries must be combined with XOR. (An OR is enough, because the two carries can never both be 1 at once.)
+- Since many input pairs produce short carry chains, a ripple adder can be clocked for the typical case. (Some inputs, such as 1111 + 0001, carry across every stage, so the clock period must allow for that worst case.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ A full adder adds three bits (two operand bits plus carry-in) and produces a sum
     - "The second addition is slower, because adding to a number with a 1 in the MSB is harder"
     - "Neither produces a carry, so both complete in a single gate delay"
   answer: 1
-  explanation: "In 11111111 + 00000001, the carry generated at bit 0 must ripple through all 8 positions — each full adder must wait for the carry-out of the previous stage before it can finalize its sum and carry-out. This is the worst case for a ripple-carry adder. In 10000000 + 00000001, the carry is generated at bit 0 but bits 1–6 are 0 (in the first operand), so the carry stops propagating quickly — the delay is much shorter. This illustrates why ripple-carry delay is O(N) in the worst case but can be much less for some inputs."
+  explanation: "In 11111111 + 00000001, the carry generated at bit 0 must ripple through all 8 positions — each full adder must wait for the carry-out of the previous stage before it can finalize its sum and carry-out. This is the worst case for a ripple-carry adder. In 10000000 + 00000001, bit 0 adds 0 + 1 with no carry out, so no carry propagates at all — the delay is much shorter. This illustrates why ripple-carry delay is O(N) in the worst case but can be much less for some inputs."
 
 - question: "A student describes a full adder as 'a circuit with two inputs (A and B) and two outputs (Sum and Carry-out).' What critical component is missing from this description?"
   type: multiple-choice

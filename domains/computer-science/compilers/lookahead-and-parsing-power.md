@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Different parsers require different lookahead: LL(1) uses 1-token lookahead and is limited to certain grammar classes; LR(1) implicitly encodes more context in parse tables. Understanding lookahead determines parsing algorithm selection and reveals whether a grammar is parseable without backtracking.
 
+## How It's Best Learned
+Run one grammar through both parsers side by side. For E → E + id | id, fill the LL(1) table and see that cell [E, id] gets two entries. Then trace an LR parse of `id + id`: shift id, reduce E → id, shift +, shift id, reduce E → E + id, accept. Ask at each LR step what the stack told the parser that the LL parser lacked.
+
+## Common Misconceptions
+- LR(1) looks further ahead than LL(1). (Both see one token. LR(1) is stronger because its state records the left context already parsed, and it delays choosing a production until the right-hand side is on the stack.)
+- An LL(1) conflict means the grammar is ambiguous. (Unambiguous grammars often fail LL(1) because of a common prefix or left recursion. E → E + id | id is unambiguous but not LL(1).)
+- Any grammar becomes LL(k) if k is large enough. (A left-recursive grammar is not LL(k) for any k, and an ambiguous grammar is neither LL(k) nor LR(k).)
+- If a parser generator builds a parser without errors, the conflicts were resolved correctly. (Tools like Yacc resolve conflicts with default rules such as preferring shift and report them only as warnings, so the parser can use a different grouping than intended.)
+
 ## Questions
 
 ```yaml

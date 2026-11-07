@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A distributed snapshot captures the state of every process and all in-flight messages at a single logical instant across the system. Without a global clock, achieving consistency is non-trivial: a snapshot must be mutually consistent such that replaying the captured state and messages allows the system to continue correctly. Snapshots are used for recovery, monitoring, and debugging.
 
+## How It's Best Learned
+Draw a space-time diagram for two bank processes, P1 with $1,000 and P2 with $500. P1 sends $100 and then records $900; P2 records $500 before the money arrives. Add the channel's $100 to reach $1,500. Then draw a cut where P2 records after receiving but P1 records before sending, and see money appear from nowhere.
+
+## Common Misconceptions
+- A snapshot shows the system at one real-time instant. (It shows a state the system could have passed through, which may never have existed all at once.)
+- Recording each process's local state is enough. (Messages still in transit must be recorded as channel state, or conserved totals come out wrong.)
+- Taking a snapshot means pausing the whole system. (Marker-based algorithms record state while processes keep running and sending messages.)
+- Any set of local recordings forms a valid snapshot. (A cut that shows a message received but not yet sent is inconsistent and cannot be a real state.)
+
 ## Questions
 
 ```yaml

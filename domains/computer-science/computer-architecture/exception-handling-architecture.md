@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Exceptions (page faults, divide-by-zero, illegal instructions) and interrupts (I/O devices, timers) divert control to exception handlers. The processor saves the current instruction pointer and processor state, jumps to a handler address (from an interrupt vector table), and restores state upon return. Nested exceptions and priority schemes handle multiple simultaneous events.
 
+## How It's Best Learned
+Draw a 5-stage pipeline with a load faulting in the MEM stage. Mark which instructions are squashed (the three younger ones in EX, ID and IF) and which one completes (the older one in WB). Then fill a table for a page fault, a system call, a timer interrupt and an illegal instruction. For each, record whether it is synchronous and which PC is saved for the return.
+
+## Common Misconceptions
+- Exceptions and interrupts are the same event. (Exceptions are caused by the running instruction, such as a page fault; interrupts come from outside the instruction stream, such as a device or timer.)
+- After any handler, execution continues at the next instruction. (A fault like a page fault returns to re-run the faulting instruction; a trap like a system call returns to the instruction after it.)
+- A precise exception only needs the saved PC to be right. (All older instructions must have finished and no younger instruction may have changed registers or memory.)
+- An interrupt stops the processor in the middle of an instruction. (Processors usually take interrupts between instructions, so the saved state points to a clean instruction boundary.)
+
 ## Questions
 
 ```yaml

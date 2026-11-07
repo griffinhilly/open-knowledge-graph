@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Register allocation assigns variables to CPU registers and memory locations. A variable can use a register if its live ranges don't overlap with other variables' (no two live variables can share a register). This is modeled as a graph coloring problem: variables are nodes, edges connect interfering variables, and colors are registers. Spilling (moving to memory) is required when coloring exceeds available registers.
 
+## How It's Best Learned
+Do the full pipeline on six lines: `a = 1; b = 2; c = a + b; d = c * a; e = d + b; return e`. Compute live sets backward, draw the interference graph (a triangle a–b–c, plus b–d, with e alone), then run simplify and select. With k = 3 every node gets a color. With k = 2 the a–b–c triangle blocks simplification, so you must choose a spill.
+
+## Common Misconceptions
+- The simplify-and-select heuristic finds the best possible allocation. (Optimal coloring is NP-complete. A four-node cycle can be colored with 2 registers, yet every node has 2 neighbors, so simplification with k = 2 gets stuck.)
+- A spilled variable no longer needs a register at all. (Spill code loads it into a register just before each use and stores it after each definition. Those short ranges still need registers, so allocation is usually rerun after spilling.)
+- All registers are interchangeable. (Calling conventions make some registers caller-saved and clobbered by calls, and some instructions need specific registers. Allocators model these as precolored nodes or extra constraints.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Register allocation assigns variables to CPU registers and memory locations. A v
   answer: true
   explanation: "Spilling inserts a store before the variable's definition and a load before each of its uses, replacing register access with memory access. If the variable is inside a loop that executes N times, these loads and stores execute N times per loop iteration — potentially millions of times at runtime. A variable used once outside any loop incurs the memory access cost only once. Good allocators use loop depth and use frequency as part of their spill cost heuristic to minimize the runtime penalty of spilling."
 
-- question: "Two variables that are seldom simultaneously live can still interfere and is expected to be given different registers if they are both used in the same basic block."
+- question: "Two variables that are never simultaneously live can still interfere and must be given different registers if they are both used in the same basic block."
   type: true-false
   answer: false
   explanation: "Interference is defined entirely by live range overlap — two variables interfere if and only if they are simultaneously live at some program point. Being in the same basic block is irrelevant; what matters is whether both are alive at the same time. If x's live range ends before y's begins (even within the same block), they have no edge in the interference graph and can share a register. This is precisely why live variable analysis must be computed before building the interference graph."

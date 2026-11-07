@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Tokenization is the process of converting a source code string into a sequence of tokens (lexemes). Each token represents the smallest meaningful unit of a program: keywords, identifiers, operators, literals. Regular expressions define patterns for each token type, and the lexer matches input against these patterns to classify characters into tokens.
 
+## How It's Best Learned
+Tokenize a tricky line by hand, applying longest match first and priority second. For `iffy = x---y; if (iffy <= 10)`, you should get IDENT(iffy), ASSIGN, IDENT(x), DECR, MINUS, IDENT(y), SEMI, then KEYWORD(if), LPAREN, IDENT(iffy), LE, INT(10), RPAREN. For each token, write which rule decided it. Then write the regex for each token type and check that it gives the same split.
+
+## Common Misconceptions
+- Keyword priority makes `iffy` lex as the keyword `if` followed by `fy`. (Longest match comes first, and the identifier pattern matches all four characters. Priority only breaks ties between matches of equal length.)
+- Maximal munch always splits text the way the programmer meant. (In C, `x---y` lexes as `x -- - y`. Before C++11, `vector<vector<int>>` failed because `>>` lexed as a shift operator.)
+- The lexer checks that parentheses are balanced. (Regular patterns cannot track nesting depth. The lexer emits each parenthesis as a separate token, and the parser checks the balance.)
+
 ## Questions
 
 ```yaml
@@ -58,6 +66,7 @@ Tokenization is the process of converting a source code string into a sequence o
 - question: "Explain the difference between a lexeme and a token, and give a concrete example showing why the distinction matters."
   type: short-answer
   answer: "A lexeme is the actual substring of source code that was matched by the tokenizer — the raw text. A token is the lexeme paired with its category label (token type). For example, the identifiers `count`, `totalItems`, and `x` are three different lexemes, but all produce tokens of type IDENTIFIER. Conversely, `+` and `-` are two different lexemes that produce tokens of different types (PLUS and MINUS). The distinction matters because the parser works with token types (not raw text) to recognize grammatical structure, while error messages and source maps need the original lexeme text to point back to specific locations in source code. A lexeme with no type would be meaningless; a type with no lexeme would lose source location information."
+  explanation: "This answer separates the two roles a token plays. The parser needs only the category to apply grammar rules, so many lexemes can share one type. Later phases still need the exact text. The symbol table looks up `count` and `x` by their lexemes, and a literal's value comes from its lexeme, so discarding the text after classification would lose information the compiler needs."
 ```
 
 ## Explainer

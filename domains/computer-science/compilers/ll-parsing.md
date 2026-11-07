@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 LL(k) parsing is top-down, deterministic parsing using k lookahead tokens. An LL(1) parser uses a single lookahead token to predict which production rule to apply. It can be implemented as a recursive descent parser (function per nonterminal) or via a table-driven parser. LL grammars must be non-left-recursive and free of ambiguity, limiting expressiveness but enabling simple implementation.
 
+## How It's Best Learned
+Build one LL(1) table by hand and run it. Take E → T E', E' → + T E' | ε, T → id | ( E ). Compute FIRST and FOLLOW sets, fill the table, then trace `id + id` with an explicit stack, writing the stack, remaining input and action on each row. Finally, write the same grammar as three recursive functions and compare.
+
+## Common Misconceptions
+- More lookahead will fix a left-recursive grammar. (Left recursion makes the parser expand the same nonterminal without consuming input, so no value of k helps. The grammar must be rewritten.)
+- A grammar with an ε-production cannot be LL(1). (ε-productions are allowed. The parser chooses the ε alternative when the lookahead is in the FOLLOW set, and the grammar stays LL(1) if no table cell gets two entries.)
+- Removing left recursion leaves the parse tree unchanged. (The language is the same, but the rewritten grammar yields right-leaning trees, so semantic actions must restore left associativity.)
+- Recursive descent and table-driven LL parsers recognize different languages. (For the same LL(1) grammar they make the same predictions. One uses the call stack, the other an explicit stack.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ LL(k) parsing is top-down, deterministic parsing using k lookahead tokens. An LL
   answer: true
   explanation: "This is the key insight that makes recursive descent elegant. Each nonterminal becomes a function: the function for Statement might call the function for Expression, which calls the function for Term, and so on. The program's call stack tracks the nesting of these function calls, exactly mirroring the depth of the parse tree being built. When a function returns, it 'pops' a node from the implicit stack. A table-driven LL parser does the same thing but uses an explicit stack data structure and a parsing table, making the process less natural to write by hand but easier to generate automatically."
 
-- question: "An LL(2) parser can handle left-recursive grammars that LL(1) can seldom, because it can 'look ahead' past the recursive call to see how the rule eventually terminates."
+- question: "An LL(2) parser can handle left-recursive grammars that LL(1) cannot, because it can 'look ahead' past the recursive call to see how the rule eventually terminates."
   type: true-false
   answer: false
   explanation: "No amount of additional lookahead fixes left recursion in an LL parser. Left recursion causes an infinite loop not because the parser lacks information about what comes later, but because parsing the nonterminal immediately requires parsing the same nonterminal again — an infinite descent that never consumes a token. Even LL(k) for arbitrarily large k cannot resolve this structural problem. The only solution is to rewrite the grammar to eliminate left recursion. LL(2) is strictly more powerful than LL(1) for grammars that are non-left-recursive but have overlapping FIRST sets resolvable with two tokens of lookahead — but left recursion is a different kind of problem entirely."

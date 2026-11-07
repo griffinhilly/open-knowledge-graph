@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Constant propagation identifies variables assigned constant values and replaces their uses with the constant. Constant folding evaluates constant expressions at compile-time. For example, `x = 5; y = x + 3` becomes `y = 8`. This simple optimization enables further simplifications and can expose dead code.
 
+## How It's Best Learned
+Run the lattice by hand on a diamond where both branches set `x = 5`, then where one sets 5 and the other 7. Then try a loop: `x = 1; while (c) { if (x != 1) x = 2; }`. Treating every branch as reachable makes `x` "not a constant" at the loop header. Treating `x = 2` as unreachable until proven otherwise, as conditional constant propagation does, keeps `x = 1`.
+
+## Common Misconceptions
+- "Undefined" and "not a constant" in the lattice mean the same thing. (They are opposite ends. "Undefined" means no value has reached the point yet, so any constant may still be possible. "Not a constant" means the analysis has seen conflicting or unknown values.)
+- Only variables assigned a literal can be propagated. (Folding turns `y = x + 3` into `y = 8` when `x` is 5, and `y` can then be propagated in turn.)
+- Folding can use any arithmetic that gives the mathematically right answer. (The folded result must match what the target would compute at runtime, including integer wraparound and floating-point rounding.)
+- If a variable equals the same constant on most paths, the compiler can treat it as that constant. (Every path that can reach the use must agree. One such path with a different value makes the variable not a constant at that point.)
+
 ## Questions
 
 ```yaml

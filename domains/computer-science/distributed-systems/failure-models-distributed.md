@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Distributed systems must account for different failure classes: crash failures (nodes stop), omission failures (lost messages), timing failures (delays exceed bounds), and Byzantine failures (nodes act arbitrarily). More severe failure models require stronger algorithms; Byzantine systems are hardest since even faulty nodes appear responsive.
 
+## How It's Best Learned
+Classify a list of real incidents into the four classes: a power loss, a network card that drops some outgoing packets, a 5-second garbage-collection pause past a 2-second timeout, a disk that returns wrong bytes, and a node run by a cheating party. Then draw the nested hierarchy and mark which protocols, such as Raft or PBFT, assume which class.
+
+## Common Misconceptions
+- A timeout can always tell me a node has crashed. (That works only with known time bounds; in an asynchronous system a slow node looks the same as a crashed one.)
+- An omission failure means the node is down. (The node keeps running but drops some messages it should send or receive.)
+- A correct reply that arrives late is not a failure. (In a synchronous system, a reply after the bound is a timing failure, and the algorithm may already have treated the node as crashed.)
+- Crash-tolerant protocols cope with a node that sends wrong data. (They assume faulty nodes go silent; a node that sends false messages can break them.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Quorum-based replication requires writes to be acknowledged by a quorum (majority) of replicas and reads to contact a quorum, ensuring read and write quorums always overlap. This decentralizes replication without a single primary and tolerates minority failures. Trade-off: reads and writes are slower since they must contact multiple replicas.
 
+## How It's Best Learned
+List every quorum for N = 3 with W = 2 and R = 2: the sets are {1,2}, {1,3}, and {2,3}, and any write set shares a member with any read set. Drop W to 1, write only to replica 3, and read from {1,2} to see the overlap fail. Then read {2,3} with replica 2 stale and use version numbers to pick replica 3's value.
+
+## Common Misconceptions
+- A quorum has to be a majority. (Any sizes with W + R > N give overlap; W = 1 with R = N works even though each write reaches only one replica.)
+- The first replica to answer has the newest value. (A stale replica can answer first, so the reader compares version numbers across all R replies.)
+- W + R > N makes the system linearizable. (Overlap makes the latest completed write reachable, but reads during an unfinished write can see new then old values unless the protocol adds steps such as writing back before returning.)
+- More replicas always means more failures tolerated. (With N = 4 a majority is 3, so only one failure is tolerated, the same as with N = 3.)
+
 ## Questions
 
 ```yaml

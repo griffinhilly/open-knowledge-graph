@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Partial evaluation specializes a program by pre-computing it with known inputs, eliminating branches and loops whose conditions are statically determinable. The result is more efficient code tailored to those inputs, useful for generating fast versions of generic code.
 
+## How It's Best Learned
+Specialize by hand with a static/dynamic pen. Write `r = 1; for i in 1..n: r = r * base; return r`, mark n and i static, base and r dynamic, then fix n = 3. Executing the static parts and keeping the dynamic ones leaves `r = 1; r = r * base; r = r * base; r = r * base; return r`. Next, specialize a ten-line stack-machine interpreter to a two-instruction program.
+
+## Common Misconceptions
+- A variable is static if it starts as a constant. (Static means its value depends only on inputs known at specialization time. In `pow`, `r` starts at 1 but mixes in `base`, so it is dynamic.)
+- Partial evaluation is the same as memoization. (Memoization caches results for full inputs seen at run time. Partial evaluation produces new code for a subset of inputs before the rest are known.)
+- Specializing a program always makes it smaller. (Unrolling static loops and copying code for each distinct static input can make the residual program much larger than the original.)
+
 ## Questions
 
 ```yaml

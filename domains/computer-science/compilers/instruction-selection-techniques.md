@@ -28,6 +28,11 @@ Instruction selection translates intermediate code into target machine instructi
 ## How It's Best Learned
 Implement pattern-based instruction selection for a real ISA subset. Write patterns as tree rules and test on realistic code.
 
+## Common Misconceptions
+- Greedy "maximal munch", which takes the largest matching pattern at each node from the top down, always finds the cheapest tiling. (It finds a tiling in which no two neighboring tiles could merge into a cheaper one, but the total can still be higher than the best. Dynamic programming finds the lowest-cost tiling of a tree.)
+- The most complex instruction that matches is always the best choice. (A combined instruction can be slower than two simple ones on some processors. The choice should follow the cost model, not the size of the pattern.)
+- Two IR trees that compute the same value always produce the same machine code. (Patterns match tree shapes. If a pattern expects the load as the right child of an add, a tree with the load on the left will not match unless the selector also has the commuted pattern.)
+
 ## Questions
 
 ```yaml

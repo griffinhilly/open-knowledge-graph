@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Context-free grammars formally describe the syntax of programming languages. Each grammar rule specifies how nonterminals can be rewritten into terminals and nonterminals. A parse tree derives a sentence by applying rules recursively; the tree structure encodes the program's grammatical composition. CFGs are expressive enough for most language constructs but leave semantics to later compilation phases.
 
+## How It's Best Learned
+Using the `Expr`/`Term`/`Factor` grammar with a subtraction rule `Expr → Expr - Term` added, draw the parse trees for `2 + 3 * 4` and `a - b - c` by hand. Then rewrite the subtraction rule as right-recursive, `Expr → Term - Expr`, and redraw `a - b - c`: the tree now groups as `a - (b - c)`. Finally, write the flat grammar `E → E + E | E * E | id` and find two different trees for `a + b * c`.
+
+## Common Misconceptions
+- If a grammar accepts exactly the right programs, it is good enough for a compiler. (Two grammars can accept the same strings but build different trees. An ambiguous grammar gives some strings more than one tree, which leaves precedence or meaning unsettled.)
+- The grammar can check that every variable is declared before it is used. (That rule depends on context that a context-free grammar cannot track. Compilers check it during semantic analysis with a symbol table.)
+- Removing left recursion changes the language the grammar accepts. (The rewritten grammar accepts the same strings. It changes the shape of the parse tree, so the parser must rebuild left-associative grouping when it builds the AST.)
+- Precedence must be declared in a separate table. (A layered grammar encodes it through which nonterminal handles which operator. Some parser generators offer precedence declarations as a shortcut, but the grammar alone can carry it.)
+
 ## Questions
 
 ```yaml

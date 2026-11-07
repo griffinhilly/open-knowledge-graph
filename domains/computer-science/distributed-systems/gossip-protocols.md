@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Gossip protocols spread information through a network by having each node periodically contact random peers and exchange state. Information propagates exponentially with logarithmic delay, and the protocol is robust to failures: if some nodes fail, information still reaches all healthy nodes. Gossip is used for failure detection, membership management, and database replication (Cassandra).
 
+## How It's Best Learned
+Simulate push gossip by hand with 16 nodes and a die or random-number table. Each round, every informed node picks one random peer, and you record the informed count. The count grows fast in the middle rounds and then slows, because late contacts mostly hit nodes that already know. Plotting the count against rounds shows both the logarithmic speed and the probabilistic tail.
+
+## Common Misconceptions
+- The informed count doubles every round until everyone knows. (Near the end most contacts land on informed nodes, so the last few nodes take extra rounds.)
+- Gossip guarantees that every node has the update by a fixed round. (Coverage is probabilistic; by chance a node can miss an update for several rounds.)
+- Gossip delivers updates in the same order everywhere. (Nodes can receive updates in different orders, so they rely on version numbers or timestamps to keep the newest value.)
+- Contacting more peers per round is free speed. (Each extra peer adds messages, so a larger fanout trades bandwidth for faster spread.)
+
 ## Questions
 
 ```yaml

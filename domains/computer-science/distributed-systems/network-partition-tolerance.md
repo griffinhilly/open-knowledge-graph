@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Network partition tolerance describes how a distributed system behaves when the network splits into isolated components that cannot communicate. A partition-tolerant system continues operating on both sides, but this can lead to split-brain: multiple components may make conflicting decisions. The CAP theorem states you cannot have consistency, availability, and partition tolerance together.
 
+## How It's Best Learned
+Split a five-node cluster into groups of 3 and 2, and play out a write on each side twice. A majority-quorum (CP) system accepts it on the 3-node side and rejects it on the 2-node side. An AP system accepts both and must merge on heal. Then split the nodes 2, 2, and 1, and see that the CP system has no majority anywhere.
+
+## Common Misconceptions
+- A system can choose not to be partition-tolerant. (Any system spread across a network can be partitioned, so the real choice is how it behaves when that happens.)
+- A node on the other side of a partition looks different from a crashed node. (From inside one group the two cases look the same, so the system often cannot tell which happened.)
+- A quorum system always has a working majority side. (An even split or a three-way split can leave no group with a majority, and then no side accepts writes.)
+- When the partition heals, the problem is over. (An AP system must still reconcile the writes each side accepted, and some conflicts need application rules to resolve.)
+
 ## Questions
 
 ```yaml

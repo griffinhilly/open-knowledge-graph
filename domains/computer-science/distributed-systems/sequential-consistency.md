@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Sequential consistency guarantees that there exists a total order on all operations that respects the program order of each individual process. Unlike linearizability, this total order does not have to correspond to real time—operations can appear to execute in any order as long as each process's sequence is preserved. This weaker model can be more efficient to implement.
 
+## How It's Best Learned
+Work the classic two-process test by hand. P1 runs `x = 1; read y`, and P2 runs `y = 1; read x`, with both variables starting at 0. List every interleaving that keeps each process's order, and record the pair of values read. The outcome (0, 0) never appears, because it would need a cycle in the order.
+
+## Common Misconceptions
+- Sequential consistency means a read returns the latest completed write. (The single total order only has to respect each process's program order. A read that starts after another process's write finished may still be placed before that write.)
+- A sequentially consistent system may reorder a single process's own operations to go faster. (Program order within each process must be kept. The freedom is in how operations from different processes are interleaved.)
+- If every object in a system is sequentially consistent, the system as a whole is too. (Sequential consistency does not compose. Two registers that are each sequentially consistent can together produce a history that no single total order explains, while linearizability does compose.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ Sequential consistency guarantees that there exists a total order on all operati
 
 - question: "Explain why sequential consistency is weaker than linearizability, and why this relaxation makes it easier to implement efficiently in distributed systems."
   type: short-answer
-  answer: "Linearizability requires the total order of operations to respect real-time: if one operation's effect is visible (it 'completed') before another begins, the first must appear earlier in the total order. Sequential consistency drops this requirement — the total order only needs to preserve each process's own program order, with no constraints on cross-process real-time ordering. In a distributed system, enforcing real-time ordering requires tight coordination: nodes must communicate to agree on whether one operation 'completed' before another 'began,' typically requiring synchronization protocols with communication overhead proportional to latency. Sequential consistency allows nodes to operate independently, batching and reordering across nodes freely, as long as they report a consistent program-order-preserving sequence to each client — achievable with cheaper coordination mechanisms like causal ordering or vector clocks."
+  answer: "Linearizability requires the total order of operations to respect real-time: if one operation's effect is visible (it 'completed') before another begins, the first must appear earlier in the total order. Sequential consistency drops this requirement — the total order only needs to preserve each process's own program order, with no constraints on cross-process real-time ordering. In a distributed system, enforcing real-time ordering requires tight coordination: nodes must communicate to agree on whether one operation 'completed' before another 'began,' typically requiring synchronization protocols with communication overhead proportional to latency. Sequential consistency allows nodes to operate independently, batching and reordering across nodes freely, as long as they report a consistent program-order-preserving sequence to each client — achievable with cheaper coordination than linearizability needs."
   explanation: "The real-time constraint in linearizability is what makes it expensive: to guarantee that a completed write is visible to subsequent reads from any process, the system must synchronize across all replicas before acknowledging the write. Sequential consistency allows writes to propagate asynchronously as long as the ordering seen by each individual client is consistent with program order. For many applications (feeds, timelines, document viewing) this weaker guarantee is sufficient and comes at significantly lower latency cost."
 ```
 

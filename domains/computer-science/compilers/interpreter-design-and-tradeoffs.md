@@ -24,6 +24,12 @@ Interpreters execute code directly without generating machine code, enabling por
 ## How It's Best Learned
 Implement a tree-walking interpreter for a simple language, add bytecode, then measure performance differences between them.
 
+## Common Misconceptions
+- A tree-walking interpreter re-parses the source text each time a loop runs. (The source is parsed once into an AST. The slowdown comes from re-traversing the same tree nodes and dispatching on node types on every iteration.)
+- Compiling to bytecode first must make a bytecode interpreter slower than a tree-walker. (The compile step is done once, and its cost is spread over the whole run. Faster per-instruction dispatch usually repays it many times over.)
+- A JIT makes every program run faster. (Many JITs interpret code until they find hot paths, so short programs can finish before compilation pays off, and compilation itself costs time and memory.)
+- An interpreted language and a compiled language are different kinds of languages. (Interpretation and compilation are properties of an implementation. The same language can have a tree-walker, a bytecode VM and a JIT.)
+
 ## Questions
 
 ```yaml

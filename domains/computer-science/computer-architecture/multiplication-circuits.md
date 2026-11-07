@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Binary multiplication uses shift-and-add: each multiplier bit masks partial products (via AND), which are accumulated and shifted. Booth's algorithm and other optimizations reduce partial products and improve speed.
 
+## How It's Best Learned
+Do one product longhand in binary, then map each row to hardware. For 1011 × 1101 (11 × 13), the partial products are 1011, 0000, 101100 and 1011000. Each is the multiplicand ANDed with one multiplier bit, then shifted. They sum to 10001111, which is 143. Then recode the multiplier 01110 (14) as 16 − 2 to see Booth replace three additions with one subtraction and one addition.
+
+## Common Misconceptions
+- The product of two n-bit numbers fits in n bits. (It can need 2n bits; 1111 × 1111 is 225, which is 11100001 in eight bits.)
+- Booth's algorithm reduces the work for every multiplier. (Basic radix-2 Booth helps on runs of 1s, but an alternating pattern such as 0101 gives an add or subtract at nearly every bit.)
+- Each partial product needs its own multiplier circuit. (Multiplying by one bit is a row of AND gates; the real cost lies in adding the partial products.)
+- Unsigned shift-and-add works unchanged on two's complement numbers. (Applied directly to negative operands it gives the wrong 2n-bit product; signed multiplication needs sign extension or Booth recoding.)
+
 ## Questions
 
 ```yaml
@@ -30,7 +39,7 @@ Binary multiplication uses shift-and-add: each multiplier bit masks partial prod
     - "It converts the operands to two's complement before multiplication"
     - "It generates partial products in parallel rather than sequentially"
   answer: 1
-  explanation: "A run of 1s like 01110 represents 8 − 2 = 6. Instead of generating three separate additions (one per 1-bit), Booth's algorithm subtracts the partial product at the run's start and adds it at the run's end — two operations instead of three. The key insight is that consecutive 1s in binary can always be expressed as a difference of two powers of 2, reducing the addition count. Option A describes why multiplication by 0-bits is cheap (trivially true, but not Booth's contribution); options C and D describe unrelated techniques."
+  explanation: "A run of 1s like 01110 represents 16 − 2 = 14. Instead of generating three separate additions (one per 1-bit), Booth's algorithm subtracts the partial product at the run's start and adds it at the run's end — two operations instead of three. The key insight is that consecutive 1s in binary can always be expressed as a difference of two powers of 2, reducing the addition count. Option A describes why multiplication by 0-bits is cheap (trivially true, but not Booth's contribution); options C and D describe unrelated techniques."
 
 - question: "In the shift-and-add multiplication algorithm, what hardware element performs the 'multiply the multiplicand by a single multiplier bit' step?"
   type: multiple-choice
@@ -64,6 +73,6 @@ If you can build a full adder, you already have the core component needed for mu
 
 The **shift-and-add** method implements this directly in hardware. For an n-bit multiplication, you generate n **partial products** — each one is the multiplicand ANDed with one bit of the multiplier, shifted left by that bit's position. Then you add all the partial products together using the adder circuits you already know how to build. A simple implementation uses a single adder and a shift register, processing one multiplier bit per clock cycle: check the lowest multiplier bit, conditionally add the multiplicand to a running accumulator, then shift. After n cycles, the accumulator holds the product. This is slow but uses minimal hardware.
 
-The speed problem is clear: an n-bit multiply takes n addition steps. **Booth's algorithm** is an optimization that reduces the number of additions by looking at pairs of adjacent multiplier bits. When the multiplier contains runs of consecutive 1s (like 01110), Booth's encoding replaces the four separate additions with a subtraction at the start of the run and an addition at the end — turning four operations into two. The key insight is that a string of 1s like 0111...10 equals 1000...00 minus 0000...10, so you can subtract the partial product at the run's start and add at the run's end.
+The speed problem is clear: an n-bit multiply takes n addition steps. **Booth's algorithm** is an optimization that reduces the number of additions by looking at pairs of adjacent multiplier bits. When the multiplier contains runs of consecutive 1s (like 01110), Booth's encoding replaces the three separate additions with a subtraction at the start of the run and an addition at the end — turning three operations into two. The key insight is that a string of 1s like 0111...10 equals 1000...00 minus 0000...10, so you can subtract the partial product at the run's start and add at the run's end.
 
 For high-performance processors, even Booth's algorithm isn't fast enough when multiplication must complete in a single cycle. Hardware multipliers use **array multipliers** or **Wallace trees** that generate and sum all partial products simultaneously using massive parallel adder networks. A Wallace tree arranges carry-save adders in a tree structure that reduces n partial products to just two numbers in logarithmic time, then a single fast adder produces the final result. These designs trade enormous chip area for speed — a tradeoff that makes sense inside a modern CPU where multiplication is one of the most performance-critical operations.

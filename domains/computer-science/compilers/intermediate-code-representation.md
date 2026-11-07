@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Intermediate representation (IR) is an abstraction between source and target languages. Common forms include three-address code (TAC), register-transfer language (RTL), and bytecode. IR simplifies optimization and retargeting: optimize once on IR, then generate code for multiple targets. IR abstracts away source-language details and target-machine specifics, enabling machine-independent transformations.
 
+## How It's Best Learned
+Lower a short fragment to three-address code by hand: `x = a + b * c - d; if (x > 0) y = x; else y = -x;`. Name each temporary, and turn the `if` into a conditional jump, labels and a `goto`. Then compile the same code as a C function with `clang -S -emit-llvm -O0` and match each line of your version to the LLVM IR. Finally, rerun with `-O2` and note which instructions disappeared.
+
+## Common Misconceptions
+- A compiler has one IR. (Many compilers lower through several. GCC, for example, moves from GENERIC to GIMPLE to RTL, each closer to the machine.)
+- IR temporaries are machine registers. (They are unlimited virtual names. Register allocation later maps them to the real registers or to stack slots.)
+- A machine-independent IR carries no target information. (Real IRs often record some. LLVM IR modules carry a target triple and data layout, and a C front end must know the target's type sizes to produce correct IR.)
+
 ## Questions
 
 ```yaml

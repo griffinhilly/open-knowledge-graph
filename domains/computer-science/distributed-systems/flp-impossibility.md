@@ -23,7 +23,16 @@ status: validated
 # FLP Impossibility Theorem
 
 ## Core Idea
-The FLP impossibility theorem proves that in asynchronous systems with even one crash failure, no algorithm can guarantee both safety (never violate agreement) and liveness (all processes terminate) for consensus. This foundational result shows that real systems must assume synchrony, use randomization, or sacrifice liveness (e.g., timeouts) to solve consensus.
+The FLP impossibility theorem proves that in asynchronous systems with even one crash failure, no deterministic algorithm can guarantee both safety (never violate agreement) and liveness (all processes terminate) for consensus. This foundational result shows that real systems must assume synchrony, use randomization, or sacrifice liveness (e.g., timeouts) to solve consensus.
+
+## How It's Best Learned
+Rebuild the first step of the proof with three processes. List input vectors from 000 to 111, changing one input at a time: 000, 001, 011, 111. Suppose every vector is univalent, with its outcome already fixed. Validity forces 000 to decide 0 and 111 to decide 1, so some adjacent pair decides differently. If the one process whose input differs stays silent, the others cannot tell the two apart, so one of them must be bivalent.
+
+## Common Misconceptions
+- FLP shows consensus cannot be built in real systems. (It applies to deterministic algorithms in a fully asynchronous model; real protocols add timing assumptions or randomization and work in practice.)
+- FLP forces systems to give up safety. (Protocols like Paxos keep agreement in every execution and give up only guaranteed termination when timing is bad.)
+- The bad execution needs many failures. (The result holds when just one process may crash, and the stalling run in the proof works by delaying messages.)
+- Raft escapes FLP because it has a leader. (Having a leader is not enough; Raft makes progress only when its election timeouts eventually work, which is a timing assumption.)
 
 ## Questions
 

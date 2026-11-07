@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Write-through writes to both cache and main memory immediately; it guarantees memory consistency but is slow. Write-back writes only to the cache, marking the block dirty; the block is written back when evicted. Write-back is faster but requires careful coherence protocols in multi-core systems. Most modern systems use write-back with a write-combine buffer.
 
+## How It's Best Learned
+Trace one short sequence under both policies with a table of cache state, dirty bit and memory writes. Use: store to A three times, then load B, where B maps to A's line. Write-through sends three writes to memory; write-back sends one, when loading B evicts the dirty line. Then repeat with A starting as a miss to see where write-allocate matters.
+
+## Common Misconceptions
+- Write-back never writes to main memory. (It does, but only when a dirty line is evicted or flushed, so many stores to one line become one memory write.)
+- Write-through is faster because evictions need no extra work. (Every store goes to memory, so write traffic is far higher; a write buffer hides some of the delay but can fill up.)
+- The dirty bit marks a line as invalid or out of date. (It marks the cached copy as newer than memory; the stale copy is the one in memory.)
+- Write-back and write-allocate are the same thing. (Write-back is about when data reaches memory; write-allocate is about whether a write miss brings the line into the cache.)
+
 ## Questions
 
 ```yaml

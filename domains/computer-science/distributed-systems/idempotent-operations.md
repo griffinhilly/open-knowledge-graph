@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 An operation is idempotent if applying it multiple times has the same effect as applying it once. In distributed systems, idempotency enables safe retry mechanisms: if a request fails or times out, the client can safely retry without risking duplication or corruption. Making operations idempotent often requires careful design with request deduplication.
 
+## How It's Best Learned
+List a few operations and ask of each, "what happens if this runs twice?" Then rewrite each unsafe one into a safe form. "Add $100" becomes "apply transfer T123 unless T123 is already recorded." "Insert order" becomes an insert keyed on a client-generated order ID with a uniqueness constraint. "Send email" becomes "send unless this message ID is in the sent log," which still resends if a crash falls between sending and logging.
+
+## Common Misconceptions
+- An idempotent operation returns the same response every time. (It leaves the same state; a second DELETE may return 404 where the first returned 200.)
+- Using HTTP PUT makes an endpoint idempotent. (The method states the intended contract; a PUT handler that adds to a balance still double-applies on retry.)
+- Retrying "set balance to $600" is safe no matter what else happens. (A delayed retry can overwrite a newer write from another client; idempotency covers repeats of one request, not interleaving with others.)
+- A request that returned an error did not change anything. (The server may have completed the work before the response was lost, so the client cannot assume nothing happened.)
+
 ## Questions
 
 ```yaml

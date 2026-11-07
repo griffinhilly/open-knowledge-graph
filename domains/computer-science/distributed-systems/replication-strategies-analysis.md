@@ -30,6 +30,11 @@ Replication strategies (primary-backup, multi-leader, leaderless, active-passive
 ## How It's Best Learned
 Create a matrix: each strategy as a row, each property (write latency, consistency, failure recovery) as a column. Mark which are strong, weak, or medium. Understand why stronger consistency often means lower availability.
 
+## Common Misconceptions
+- Primary-backup replication gives every read the latest value. (Only reads served by the primary are guaranteed current. Reads from asynchronous backups can be stale, and failing over to a lagging backup can lose writes the old primary had acknowledged.)
+- Setting W + R > N makes a leaderless system linearizable. (Overlap means a read reaches at least one node holding the latest acknowledged write. Concurrent writes, sloppy quorums, and writes that fail partway can still produce stale or out-of-order reads.)
+- Last-writer-wins resolves multi-leader conflicts without losing anything. (It keeps one of the concurrent writes and silently discards the other. Which one "wins" also depends on timestamps from clocks that may not agree.)
+
 ## Questions
 
 ```yaml

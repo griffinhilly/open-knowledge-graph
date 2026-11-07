@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Raft is a consensus algorithm prioritizing understandability over Paxos through a strong leader approach. A leader is elected via randomized timeouts, appends log entries to followers, and waits for quorum acknowledgment before committing. Followers accept entries only from the current leader and reject stale proposals, ensuring a consistent log order.
 
+## How It's Best Learned
+Draw five columns on paper, one per node, each showing its current term, its vote, and its log as (term, index) pairs. Step through a leader crash, the election that follows, and a follower that missed entries while disconnected. At each step, check which entries sit on a majority and which candidate could legally win.
+
+## Common Misconceptions
+- An entry is committed as soon as the leader writes it to its own log. (An entry is committed only once it is stored on a majority of nodes. A leader also does not commit entries from earlier terms by counting their replicas; those become committed when an entry from its own term commits after them.)
+- The candidate with the longest log wins the election. (Voters compare the term of the last log entry first, and index only when those terms are equal. A shorter log ending in a newer term counts as more up-to-date than a longer log ending in an older term.)
+- Raft keeps working under any failure. (Raft assumes nodes fail by crashing, not by lying, so it does not tolerate Byzantine faults. It also needs a majority of nodes up and able to talk to each other to make progress.)
+- Randomized timeouts are what keep Raft safe. (Safety comes from majority voting and the log comparison rule, which hold under any timing. The randomized timeouts only help an election finish quickly, which is a liveness concern.)
+
 ## Questions
 
 ```yaml
@@ -47,12 +56,12 @@ Raft is a consensus algorithm prioritizing understandability over Paxos through 
     - "A candidate can only win an election if its log is at least as up-to-date as a majority of nodes, and committed entries are by definition on a majority of logs"
     - "Followers reject any leader whose log does not contain all previously committed entries"
   answer: 2
-  explanation: "An entry is committed only after a majority of nodes have written it. Raft's election safety property requires a candidate to have a log at least as up-to-date as a majority of voters to win — meaning any elected leader must have all committed entries. Option A is too strong: Raft requires majority acknowledgment, not all-node acknowledgment. Option D is close but incorrect: followers accept leadership based on the log-currency comparison in the vote request, not by independently checking a list of committed entries."
+  explanation: "An entry is committed only after a majority of nodes have written it. Raft's election restriction requires a candidate to have a log at least as up-to-date as a majority of voters to win — meaning any elected leader must have all committed entries. Option A is too strong: Raft requires majority acknowledgment, not all-node acknowledgment. Option D is close but incorrect: followers accept leadership based on the log-currency comparison in the vote request, not by independently checking a list of committed entries."
 
 - question: "In Raft, a candidate can only win an election if its log is at least as up-to-date as the logs of a majority of nodes in the cluster."
   type: true-false
   answer: true
-  explanation: "This is Raft's election safety condition. When a candidate requests votes, each voter compares the candidate's last log entry (term and index) against its own. A node only votes for a candidate whose log is at least as current. Because any committed entry is on a majority of logs, and any winning candidate must receive votes from a majority, the winning candidate is guaranteed to have all committed entries — ensuring no committed entry is ever lost across leader changes."
+  explanation: "This is Raft's election restriction. When a candidate requests votes, each voter compares the candidate's last log entry (term and index) against its own. A node only votes for a candidate whose log is at least as current. Because any committed entry is on a majority of logs, and any winning candidate must receive votes from a majority, the winning candidate is guaranteed to have all committed entries — ensuring no committed entry is ever lost across leader changes."
 
 - question: "In Raft, any node can accept client write requests and replicate them to the rest of the cluster."
   type: true-false

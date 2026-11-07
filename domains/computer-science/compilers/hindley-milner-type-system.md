@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The Hindley-Milner (HM) type system is a polymorphic type system with implicit type inference. It assigns each expression a principal type (most general type satisfying constraints). Polymorphic functions are given rank-1 types: type variables are universally quantified at the top level. HM is used in languages like ML and Haskell; it balances expressiveness with decidable type inference.
 
+## How It's Best Learned
+Run Algorithm W by hand on two short programs. First take `let id = fun x -> x in (id 5, id "hello")`, then `fun f -> (f 5, f "hello")`. The first succeeds because `id` is generalized at the `let`. The second fails when unification meets `int` against `string`. Then infer the principal type of `fun f g x -> f (g x)` and check that you get `(β → γ) → (α → β) → α → γ`.
+
+## Common Misconceptions
+- The principal type is the only type an expression can have. (It is the most general one. Every other valid type is an instance of it, so `fun x -> x` can also be used at `int → int`.)
+- A function parameter can be used at two different types inside the function body. (In HM, lambda-bound variables are monomorphic. Only `let`-bound names are generalized, which is why `fun f -> (f 5, f "hello")` is rejected.)
+- Every `let` binding can be generalized. (With mutable references, generalizing `let r = ref []` would let one cell hold an `int` list and a `string` list. ML languages therefore restrict generalization, for example with the value restriction.)
+- A polymorphic function is compiled into a separate copy for each type it is used at. (HM is a typing discipline, not a compilation strategy. OCaml, for example, compiles one copy that works on a uniform value representation.)
+
 ## Questions
 
 ```yaml
@@ -61,6 +70,7 @@ The Hindley-Milner (HM) type system is a polymorphic type system with implicit t
 - question: "Explain why the `let` binding plays a special role in HM generalization, and what would go wrong if HM tried to generalize type variables inside every lambda abstraction instead."
   type: short-answer
   answer: "The let binding is HM's designated generalization point: only here are type variables universally quantified to form a polymorphic type scheme. If HM attempted to generalize inside lambda arguments — allowing a single function parameter to be used at multiple types within one function body — it would require the parameter's type to be a higher-rank polymorphic type (e.g., a function expecting an argument that works at both int and string simultaneously). Inference for such types is undecidable. By restricting generalization to let bindings and keeping quantifiers at the top level (rank 1), HM guarantees that every well-typed program has a unique principal type that Algorithm W can find."
+  explanation: "At a let binding, the bound expression is fully known before the body uses it, so its type can be inferred first and then quantified over the variables that do not appear in the surrounding environment. A lambda parameter is different: its value comes from a caller the function cannot see, so HM gives it a single monotype. In `fun f -> (f 5, f \"hello\")`, unification forces f's argument type to be int and then string, which fails. Accepting that function would need a rank-2 type such as (∀α. α → α) → int × string, and type inference with quantifiers nested at arbitrary rank is undecidable. Generalizing only at let keeps every quantifier at the top level, where Algorithm W can find the principal type."
 ```
 
 ## Explainer

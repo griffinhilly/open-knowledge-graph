@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Data sharding partitions data across multiple nodes to enable horizontal scaling beyond a single machine's capacity. Range sharding assigns contiguous key ranges to nodes; hash sharding distributes based on hash(key) mod num_nodes; consistent hashing minimizes rebalancing when nodes join or leave. Each strategy involves tradeoffs in rebalancing cost, hot spot risk, and query efficiency.
 
+## How It's Best Learned
+Take an orders table on four shards and count shards touched per query. Shard by hash of user_id: one user's orders hit one shard, but "orders from last week" hits all four. Shard by order-date range: last week hits one or two shards, but every new order lands on the newest range. The table of counts makes the tradeoff concrete.
+
+## Common Misconceptions
+- Hashing the shard key removes every hot spot. (Hashing spreads keys evenly, but one very popular key, such as a celebrity account, still lives on a single shard.)
+- Sharding and replication are the same thing. (Sharding splits data so each node holds a part; replication copies the same data to several nodes, and many systems do both.)
+- Range sharding on a timestamp spreads writes evenly. (New writes carry the newest timestamps, so they all go to the shard that owns the latest range.)
+- More shards always means better performance. (Queries that span shards cost more as shards multiply, and a poor shard key can make a sharded system slower than an unsharded one.)
+
 ## Questions
 
 ```yaml

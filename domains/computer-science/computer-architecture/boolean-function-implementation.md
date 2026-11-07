@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Any Boolean function defined by a truth table can be converted into a circuit by selecting and connecting appropriate gates. Standard forms (SOP, POS) provide systematic ways to derive these circuits.
 
+## How It's Best Learned
+Take one 3-input truth table that is 1 for ABC = 101, 110 and 111, and derive both standard forms. The SOP has three minterms and the POS has five maxterms, yet both simplify to A·(B + C). Draw each two-level circuit, then check one input row through every circuit to confirm they agree.
+
+## Common Misconceptions
+- A minterm includes only the variables that are 1 in its row. (Every variable appears in every minterm; variables that are 0 in that row appear complemented.)
+- POS is built from the rows where the output is 1. (POS uses the rows where the output is 0, writing one OR term that is 0 for exactly that row.)
+- The SOP circuit read off a truth table is the final design. (It is correct but often not minimal; algebra or a Karnaugh map can remove gates and inputs.)
+- You need several gate types to build an arbitrary function. (NAND alone, or NOR alone, can implement any Boolean function.)
+
 ## Questions
 
 ```yaml
@@ -40,10 +49,10 @@ Any Boolean function defined by a truth table can be converted into a circuit by
   options:
     - "{AND, OR} only"
     - "{NAND} alone"
-    - "{OR, NOT} only"
+    - "{XOR} alone"
     - "{AND, XOR} only"
   answer: 1
-  explanation: "NAND alone is functionally complete: NOT A = A NAND A; A AND B = (A NAND B) NAND (A NAND B); A OR B = (A NAND A) NAND (B NAND B). This means any circuit — regardless of complexity — can be built using only NAND gates. {AND, OR} without NOT is NOT functionally complete (cannot express NOT). {OR, NOT} can express AND via De Morgan's law, so it is complete. {AND, XOR} cannot express OR without NOT. In real chip design, NAND-only implementations simplify manufacturing."
+  explanation: "NAND alone is functionally complete: NOT A = A NAND A; A AND B = (A NAND B) NAND (A NAND B); A OR B = (A NAND A) NAND (B NAND B). This means any circuit — regardless of complexity — can be built using only NAND gates. {AND, OR} without NOT is NOT functionally complete (cannot express NOT). {XOR} alone can only build parity functions, so it cannot express AND. {AND, XOR} cannot express OR without NOT. In real chip design, NAND-only implementations simplify manufacturing."
 
 - question: "Any Boolean function can be implemented using only AND, OR, and NOT gates."
   type: true-false

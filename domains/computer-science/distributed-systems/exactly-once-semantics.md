@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Exactly-once semantics guarantee that a message is delivered and processed exactly one time, neither zero nor multiple. This is the strongest correctness guarantee but requires deduplication state and coordination. It is essential for operations with side effects (charging a payment, updating a counter) where duplicates would cause data corruption.
 
+## How It's Best Learned
+Trace the lost-acknowledgment payment against a receiver that checks a table of processed IDs. Then break it in two ways: crash the receiver after charging but before recording the ID, and deliver two copies at once so both pass the check. Fix both by writing the ID, under a unique key, and the charge in one transaction. Seeing each gap makes "atomic check-and-process" concrete.
+
+## Common Misconceptions
+- Exactly-once means the network delivers each message once. (Duplicates can still arrive; the guarantee is that their effect is applied once.)
+- Check the ID, process, then record the ID is safe. (A crash between processing and recording, or two copies checked at the same time, lets a duplicate through; the effect and the record must commit together.)
+- Deduplication IDs can live in memory. (If the receiver restarts and loses the table, redelivered messages look new, so the state must be durable for as long as duplicates can arrive.)
+- A broker's exactly-once setting covers every side effect. (Kafka's transactional guarantees cover reads and writes inside Kafka; effects in outside systems, such as a payment API call, need their own deduplication.)
+
 ## Questions
 
 ```yaml

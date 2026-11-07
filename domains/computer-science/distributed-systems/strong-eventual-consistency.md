@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Strong eventual consistency (SEC) strengthens eventual consistency by requiring that if all nodes have received the same set of updates (regardless of order), they converge to an identical state. This prevents pathological cases where nodes permanently diverge. SEC is achieved through deterministic conflict resolution (CRDTs) or commutative operations.
 
+## How It's Best Learned
+Build a grow-only counter for three replicas on paper. Each replica keeps a vector with one slot per replica. Merge takes the larger value in each slot, and the counter's value is the sum. Starting from [2,0,0], [0,3,0] and [0,0,1], merge in several orders, deliver one state twice, and confirm every replica reads 6. Then try merging by adding plain totals, and watch the duplicate inflate the count.
+
+## Common Misconceptions
+- Strong eventual consistency means all replicas show the same state at every moment. (The promise covers replicas that have received the same set of updates. A replica still missing some updates can show an older state until they arrive.)
+- Strong eventual consistency is a kind of strong consistency. (It is a stronger form of eventual consistency. Replicas accept writes without coordinating, so reads can be stale and two replicas can briefly disagree.)
+- If a system has strong eventual consistency, no user's update is lost. (SEC guarantees that replicas agree on the result, not that the result keeps every intent. A last-writer-wins register converges by discarding one of two concurrent writes.)
+
 ## Questions
 
 ```yaml
@@ -30,7 +38,7 @@ Strong eventual consistency (SEC) strengthens eventual consistency by requiring 
   type: multiple-choice
   options:
     - "Both replicas will converge to the same state, because they received the same updates"
-    - "The replicas may converge to different states depending on how order-dependent the operations are"
+    - "The replicas may be in different states after applying the same updates, depending on how order-dependent the operations are"
     - "Replica 1's state is authoritative because it received A first"
     - "The system will detect the conflict and roll back one of the updates"
   answer: 1
@@ -44,7 +52,7 @@ Strong eventual consistency (SEC) strengthens eventual consistency by requiring 
     - "CRDTs timestamp every operation and use last-write-wins conflict resolution"
     - "CRDTs prevent concurrent writes from being accepted during network partitions"
   answer: 0
-  explanation: "These three algebraic properties together guarantee that the final merged state depends only on *which* updates were received, not the order, grouping, or how many times they arrived. A grow-only counter is the clearest example: incrementing by 1 then by 2 gives the same result as incrementing by 2 then by 1 (commutative), and incrementing twice by the same operation gives the same result as once (idempotent). These properties make convergence a mathematical certainty rather than an operational hope. Options B and D contradict the high-availability premise of SEC; option C describes one CRDT type (LWW register) but not the general mathematical foundation."
+  explanation: "These three algebraic properties together guarantee that the final merged state depends only on *which* updates were received, not the order, grouping, or how many times they arrived. A grow-only counter is the clearest example: incrementing by 1 then by 2 gives the same result as incrementing by 2 then by 1 (commutative), and merging the same replica state twice gives the same result as merging it once (idempotent). These properties make convergence a mathematical certainty rather than an operational hope. Options B and D contradict the high-availability premise of SEC; option C describes one CRDT type (LWW register) but not the general mathematical foundation."
 
 - question: "Under strong eventual consistency, two replicas that have received the same set of updates will converge to identical states even if those updates arrived in different orders."
   type: true-false
@@ -68,6 +76,6 @@ You already understand eventual consistency: if updates stop arriving, all repli
 
 The key insight is that SEC is not about *when* replicas converge but about *whether* they converge deterministically. Consider two replicas of a shared document. User A inserts "hello" at position 5, while User B simultaneously inserts "world" at position 5. Replica 1 sees A's edit first, then B's. Replica 2 sees them in the opposite order. Under eventual consistency, these replicas might end up with "helloworld" and "worldhello" respectively — technically they received the same updates, but the result depends on ordering. SEC requires that both replicas reach the *same* final state, which means the system must have a deterministic rule for resolving this conflict that produces the same answer regardless of which order the operations arrive.
 
-This is where **conflict-free replicated data types** (CRDTs) enter the picture. CRDTs are data structures whose operations are designed to be commutative (order doesn't matter), associative (grouping doesn't matter), and idempotent (applying the same update twice has no additional effect). A simple example is a **grow-only counter**: each node maintains its own counter, and the merged state is the sum of all counters. No matter what order you receive the individual increments, the sum is the same. More sophisticated CRDTs handle sets (add/remove), registers (last-writer-wins with timestamps), and even text editing (using techniques from the operational transformation family). The mathematical properties of these data structures *guarantee* convergence, removing the need for consensus protocols or central coordination.
+This is where **conflict-free replicated data types** (CRDTs) enter the picture. CRDTs are data structures whose operations are designed to be commutative (order doesn't matter), associative (grouping doesn't matter), and idempotent (applying the same update twice has no additional effect). A simple example is a **grow-only counter**: each node maintains its own counter, and the merged state is the sum of all counters. No matter what order you receive the individual increments, the sum is the same. More sophisticated CRDTs handle sets (add/remove), registers (last-writer-wins with timestamps), and even text editing (using sequence CRDTs such as RGA). The mathematical properties of these data structures *guarantee* convergence, removing the need for consensus protocols or central coordination.
 
 The practical significance of SEC is that it enables systems that are both highly available and convergent. Under the CAP theorem, you learned that during a network partition you must choose between consistency and availability. SEC-based systems choose availability — every replica can accept writes during a partition — while still guaranteeing that once the partition heals and updates propagate, all replicas will automatically converge to an identical state without human intervention. This makes SEC the foundation for collaborative editing tools, distributed caches, and eventually consistent databases that need stronger guarantees than "it'll probably work out."

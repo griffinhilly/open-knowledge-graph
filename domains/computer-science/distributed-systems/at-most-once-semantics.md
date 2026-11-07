@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 At-most-once semantics guarantee zero or one delivery, never more. This is the weakest guarantee: senders do not retry, so messages may be lost. Implementation is simple and low-overhead. This semantic is acceptable for fire-and-forget operations like metrics or logs where occasional loss does not compromise correctness.
 
+## How It's Best Learned
+Build a small table of operations, such as a CPU reading, a log line, a heartbeat, a payment, and an inventory decrement. For each, write the cost of losing one message and the cost of processing it twice. At-most-once fits the rows where loss is cheap and a duplicate is costly or annoying. Then compare against the same table for at-least-once.
+
+## Common Misconceptions
+- At-most-once means each message is delivered once. (It means zero or one time; a lost message is not delivered at all.)
+- At-most-once gives no guarantee at all. (It does guarantee something: the receiver will not process the same message twice.)
+- The sender learns when a message is lost and can log it. (A fire-and-forget sender keeps no acknowledgment state, so it has no way to know which messages failed.)
+- Loss under at-most-once is rare enough to ignore for any workload. (Loss rates depend on network and receiver conditions, and even rare loss is unacceptable for operations like payments.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Type inference algorithms automatically determine types of expressions without explicit annotations. Constraint-based inference generates type equations from the program, then solves them. The unification algorithm finds a most general solution to these constraints. Modern languages use type inference to reduce annotation burden while retaining compile-time type safety.
 
+## How It's Best Learned
+Infer a type on paper in two passes. For `fun f -> fun x -> f (f x)`, give f type α and x type β, then write one equation per application: α = β → γ and α = γ → δ. Unifying gives β = γ = δ, so the type is (β → β) → β → β. Then try `fun x -> x x` and watch α = α → β fail the occurs check.
+
+## Common Misconceptions
+- A type error is reported where the mistake is. (Unification fails where contradictory constraints meet. An earlier wrong use can push a type through many constraints, so the reported location can be far from the real mistake.)
+- The order in which constraints are solved changes the inferred type. (The most general unifier is unique up to renaming of type variables. Order can change which error is reported first, but not the successful result.)
+- Any type system can have full inference without annotations. (Inference is decidable for Hindley-Milner style systems. For richer systems such as System F it is undecidable, so those languages ask for annotations in some places.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Type inference algorithms automatically determine types of expressions without e
   answer: 1
   explanation: "For a function application `f(a)`, the compiler generates a constraint that the type of `f` must be a function from the type of `a` to some result type. Since the result type is unknown, it is represented as a fresh type variable — a placeholder to be filled in later by unification. This constraint, combined with others, will determine whether `f` is applied correctly and what result type the application has."
 
-- question: "Type inference eliminates compile-time type safety, because without explicit annotations the compiler can seldom fully verify that types are used correctly."
+- question: "Type inference eliminates compile-time type safety, because without explicit annotations the compiler cannot fully verify that types are used correctly."
   type: true-false
   answer: false
   explanation: "Type inference maintains full compile-time type safety — it does not skip type checking, it performs it automatically. The constraint-generation and unification process produces the same type information that explicit annotations would provide. If a type mismatch exists (e.g., passing a string to a function expecting an integer), unification finds contradictory constraints and the compiler reports a type error. Inference reduces programmer burden without weakening the type-safety guarantee."

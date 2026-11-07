@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 An abstract syntax tree (AST) is a condensed parse tree that retains syntactic structure but omits punctuation and formatting. Internal nodes represent language constructs (expressions, statements, declarations); leaves are tokens. ASTs are easier to traverse and analyze than full parse trees. Compilers typically convert parse trees to ASTs before semantic analysis and code generation.
 
+## How It's Best Learned
+Draw the parse tree and the AST for `(a + b) * c` side by side, using a small expression grammar with `expr`, `term` and `factor` rules. Cross out every node the AST drops: the parenthesis leaves and the single-child chains like `expr -> term -> factor`. Then define AST node classes for a toy language and write one recursive function over them, such as an evaluator or a pretty-printer.
+
+## Common Misconceptions
+- The AST is the same thing as the parse tree, just drawn smaller. (The parse tree has a node for every grammar rule applied and a leaf for every token. The AST keeps only the constructs later phases need, so its shape follows the language's meaning rather than the grammar's rules.)
+- Dropping the parentheses loses information about grouping. (Grouping is encoded by which node is a child of which. In `(a + b) * c` the addition node is a child of the multiplication node, and that nesting carries the grouping.)
+- A program has one correct AST. (AST design is a choice made by the compiler writer. Two compilers for the same language can use different node types and fields for the same source.)
+- The AST is built once and never changes. (Later phases commonly annotate it with types and symbol references, and some passes rewrite or desugar parts of it.)
+
 ## Questions
 
 ```yaml

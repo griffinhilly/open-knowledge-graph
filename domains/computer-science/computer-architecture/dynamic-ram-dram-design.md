@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A DRAM cell stores charge on a capacitor; a transistor gate controls access. DRAM is dense and cheap but must be refreshed (rewritten) periodically before charge leaks. Access is slower than SRAM and requires address multiplexing (row and column addresses on the same pins). Main memory uses DRAM; refresh cycles reduce available bandwidth.
 
+## How It's Best Learned
+Draw one bank as a grid with a row of sense amplifiers underneath, then step through two reads. A second read in the open row needs only a column address; a read in another row needs the open row closed, a new row activated, then a column read. Finish with refresh arithmetic: 8,192 rows in 64 ms means one row refresh about every 7.8 µs.
+
+## Common Misconceptions
+- Reading a DRAM cell leaves its charge in place. (Activating a row drains the cells onto the bit lines; the sense amplifiers latch the values and write them back.)
+- Every DRAM access takes the same time. (An access to the row already held in the sense amplifiers is faster than one that must open a new row.)
+- Refresh happens only when memory is idle. (Rows must be refreshed within a fixed window whether or not the memory is busy, so refresh can delay normal requests.)
+- DRAM is denser than SRAM because its cell is more advanced. (Its cell is simpler, one transistor and one capacitor against six transistors, so more bits fit in the same area.)
+
 ## Questions
 
 ```yaml

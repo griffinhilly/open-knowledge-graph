@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Consensus requires all non-faulty processes to decide on a single value, even when some processes fail or propose conflicting values. Consensus must satisfy: agreement (all non-faulty processes decide identically), validity (a decided value was proposed), and termination (all non-faulty processes eventually decide). This foundational problem subsumes many practical coordination challenges.
 
+## How It's Best Learned
+Test three broken algorithms against the three properties. "Always decide 0" breaks validity. "Each process decides its own proposal" breaks agreement. "Wait until every process has reported, then take the minimum" breaks termination once one process crashes. Seeing each property rule out one cheat makes the definition stick before you study FLP and Paxos.
+
+## Common Misconceptions
+- If everyone agrees, the problem is solved. (Agreement alone allows a fixed answer that ignores the inputs; validity and termination are also required.)
+- FLP means consensus cannot be done in practice. (FLP rules out guaranteed termination for deterministic algorithms in a fully asynchronous system; practical protocols stay safe and terminate under timing assumptions or randomization.)
+- Consensus is just a majority vote. (A single vote count does not handle voters that crash mid-protocol or messages that arrive late; a consensus protocol must make sure no two processes ever decide differently under those conditions.)
+
 ## Questions
 
 ```yaml

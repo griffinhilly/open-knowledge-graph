@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A tree-walking interpreter executes a program by recursively traversing its AST, evaluating each node according to language semantics. Evaluation of an expression node typically involves evaluating its children and applying an operation. Tree-walking is simple to implement but slower than compiled execution. It's useful for prototyping languages and understanding semantics.
 
+## How It's Best Learned
+Write `eval(node, env)` for numbers, `+`, `*`, variables, `let` and `if`, then trace `let x = 2 in x * (x + 3)` as a tree of calls that returns 10. Next add functions and test scoping with `let a = 1 in let f = fun y -> y + a in let a = 100 in f 1`. Lexical scoping gives 2. If you get 101, your calls are using the caller's environment.
+
+## Common Misconceptions
+- A function call's environment should extend the caller's environment. (Under lexical scoping, its parent is the environment where the function was defined, saved in the closure. Extending the caller's gives dynamic scoping.)
+- A `return` statement just makes `eval` return a value. (Returning from `eval` exits only the current node. A `return` must unwind through the enclosing blocks and loops to the call, so interpreters often use an exception or a special signal value.)
+- The order in which `eval` visits children does not matter. (With side effects it does. In `f() + g()`, visiting the left child first means `f` runs first, so the interpreter fixes the language's evaluation order.)
+
 ## Questions
 
 ```yaml

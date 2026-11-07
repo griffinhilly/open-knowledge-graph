@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Semantics defines what a program means—its runtime behavior. Formal semantics uses denotational (functions mapping programs to meanings), operational (step-by-step execution rules), or axiomatic (assertions about properties) approaches. These frameworks allow compilers to reason about correctness and optimization validity.
 
+## How It's Best Learned
+Give one tiny program all three treatments. For `x := x + 1; x := x * 2` starting at x = 3, write the small-step trace ending in state x = 8. Then write its denotation as two composed state functions. Finally, compute the weakest precondition of `x = 8` backward: first x = 4, then x = 3. Seeing the same answer three ways shows what each style emphasizes.
+
+## Common Misconceptions
+- A Hoare triple guarantees the program finishes. ({P} S {Q} states partial correctness: if S terminates, Q holds. Total correctness also requires a termination proof.)
+- Big-step and small-step semantics say the same thing about looping programs. (A diverging program has no big-step derivation, so big-step cannot tell looping from getting stuck. Small-step shows an infinite sequence of steps.)
+- The three styles give competing meanings to a program. (They describe one language from different angles. For a given language they are meant to agree, and theorems can show that they do.)
+- Whatever the compiler does is what the program means. (A formal semantics is independent of any implementation. It is the standard a compiler's output is checked against.)
+
 ## Questions
 
 ```yaml

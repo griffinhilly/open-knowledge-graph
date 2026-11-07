@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Functional programming treats computation as the evaluation of mathematical functions, avoiding mutable state and side effects. Programs are built from pure functions that always return the same output for the same input. Immutability simplifies reasoning and enables optimizations like memoization and parallel execution. Languages like Haskell, Lisp, and Scheme are primarily functional.
 
+## How It's Best Learned
+Take an imperative loop that sums the squares of the even numbers in a list and rewrite it as `foldr (+) 0 (map (^2) (filter even xs))`. Then evaluate it by hand on `[1, 2, 3, 4]` by substitution: the filter gives `[2, 4]`, the map gives `[4, 16]`, and the fold gives 20. Next, draw what happens in memory when you prepend `0` to a list, and note that the new list shares the old one as its tail.
+
+## Common Misconceptions
+- Functional programs cannot do I/O or other side effects. (They do I/O, but they keep effects separate from pure code. Haskell, for example, marks effectful code with the `IO` type.)
+- Immutability means every change copies the whole data structure. (Persistent structures share the parts that did not change. Updating one element of a balanced tree copies only the nodes on the path from the root to that element.)
+- Using `map` and `filter` makes code functional. (If the function passed to `map` mutates state or prints, the code still has side effects. Purity depends on the functions, not on which loop helpers you use.)
+- Recursion uses more stack than a loop. (That is true of non-tail recursion, but a tail call can be compiled into a jump that reuses the current frame. Scheme requires implementations to do this, so tail-recursive loops run in constant stack space.)
+
 ## Questions
 
 ```yaml

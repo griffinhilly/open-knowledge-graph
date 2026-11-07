@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Cache mapping strategy determines where a memory address can reside in the cache. Direct-mapped: each address maps to one cache location (fast but prone to conflicts). Fully associative: any address can be stored in any location (flexible but slow to search). N-way set-associative: intermediate approach, dividing the cache into sets and allowing N locations per set. Associativity increases hit rate but complexity.
 
+## How It's Best Learned
+Fix one cache, say 1 KB with 16-byte blocks and 32-bit addresses, and split the address three ways. Direct-mapped gives 4 offset, 6 index and 22 tag bits; 4-way gives 4, 4 and 24; fully associative gives 4, 0 and 28. Then alternate accesses to 0x000 and 0x400: they thrash in the direct-mapped cache but share a set peacefully at 2-way or more.
+
+## Common Misconceptions
+- A conflict miss means the cache is full. (A direct-mapped cache can take conflict misses while most lines are empty, because two blocks compete for one fixed line.)
+- Higher associativity makes the cache larger. (At fixed capacity, more ways means fewer sets; index bits move into the tag, and the total data stored stays the same.)
+- Each doubling of associativity gives the same gain. (The first step from direct-mapped to 2-way often helps most, and gains usually shrink beyond 4 or 8 ways while lookup cost keeps rising.)
+- In a set-associative cache, a block can go in any line. (It must go in the one set chosen by its index bits; only the way within that set is free.)
+
 ## Questions
 
 ```yaml

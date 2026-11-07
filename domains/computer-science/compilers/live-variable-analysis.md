@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Live variable analysis determines which variables may be used in the future from a given program point. A variable is live if its value is reachable from the program point and may be used before being overwritten. Live variables guide register allocation (live variables cannot share a register) and dead-code elimination (assignments to non-live variables are removable).
 
+## How It's Best Learned
+Compute live sets by hand, bottom to top, writing live-in = (live-out − def) ∪ use beside each line. For `a = b + c; d = a * 2; a = d - 1; return a + c`, you should get {a, c}, {c, d}, {a, c}, {b, c} working upward from the return. Then wrap the code in a loop and iterate until the sets stop changing.
+
+## Common Misconceptions
+- A variable that will be overwritten later is dead now. (It is live if some path reads its current value before the overwrite, as in `x = 5; y = x + 1; x = 10`.)
+- Liveness can be computed in a single forward pass like reaching definitions. (Liveness depends on future uses, so information flows backward from uses, and loops require iterating to a fixed point.)
+- Variables defined at different places cannot interfere. (Interference depends on being live at the same point, which can happen however far apart the definitions are.)
+- Live means the variable will definitely be used. (Live means it may be used on some path. The analysis is conservative, so a live variable might go unread on the path actually taken.)
+
 ## Questions
 
 ```yaml

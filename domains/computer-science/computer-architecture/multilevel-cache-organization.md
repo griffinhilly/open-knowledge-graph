@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Modern processors use multiple cache levels: L1 (small, fast, on-core), L2 (larger, slower), L3 (shared, slowest). Each level acts as a victim cache for the next. Inclusion and coherence policies define relationships: an inclusive cache holds a superset of lower levels; an exclusive cache holds data not in lower levels. Proper coordination minimizes memory latency.
 
+## How It's Best Learned
+Compute average memory access time (AMAT) level by level. With an L1 hit time of 1 cycle and 10% L1 miss rate, an L2 hit time of 10 cycles and 20% local L2 miss rate, and 100 cycles to memory: AMAT = 1 + 0.1 × (10 + 0.2 × 100) = 4 cycles. Without L2 it is 1 + 0.1 × 100 = 11. Then add an L3 term and draw where a line lives under inclusive and exclusive policies.
+
+## Common Misconceptions
+- A 20% L2 miss rate means L2 is doing badly. (That is a local rate on accesses L1 already missed, which are the hard ones; here only 2% of all accesses miss in both levels.)
+- An inclusive hierarchy holds the most unique data. (Inclusion duplicates upper-level lines in lower levels; an exclusive hierarchy stores each line once, so it holds more unique data in the same space.)
+- A bigger L3 speeds up every program. (A program whose working set fits in L2 rarely reaches L3, so a larger L3 changes little for it.)
+- Each level is just a slower copy of the same design. (Levels are tuned differently: L1 for low latency, often split into instruction and data caches; lower levels for capacity, and often shared between cores.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Common subexpression elimination detects and removes redundant computations. If the same expression is computed multiple times with unchanged operands, compute it once and reuse the result. CSE requires tracking when expressions are available (all operands have definitions reaching the current point) and when they are not killed (operands not reassigned).
 
+## How It's Best Learned
+Draw a diamond-shaped control flow graph. Block B1 computes `t1 = a + b` and branches to B2 and B3. B2 does nothing to `a` or `b`, and B3 sets `a = 0`. B4, where they join, computes `t2 = a + b`. Fill in the gen, kill, in and out sets for each block and confirm that `a + b` is not available at B4. Then delete the assignment in B3 and watch the expression become available.
+
+## Common Misconceptions
+- Two expressions are common only if they are written the same way. (`a + b` and `b + a` compute the same value. Many compilers normalize commutative operations or use value numbering so that such pairs match.)
+- Any repeated call like `f(x)` can be computed once and reused. (Reuse is safe only if `f` has no side effects and its result depends only on its arguments. A call that reads or changes memory can return different results each time.)
+- Eliminating a common subexpression always speeds up the code. (The saved result must stay alive until its last reuse, which ties up a register. If that forces a spill, the reuse can cost more than recomputing.)
+- A load like `*p` stays available as long as `p` is not reassigned. (A store through another pointer that may alias `p` can change the value at `*p`, so such stores kill the load.)
+
 ## Questions
 
 ```yaml

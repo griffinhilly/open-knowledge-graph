@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Processors use finite state machines to orchestrate instruction execution. The FSM state represents the current execution phase (fetch, decode, execute, etc.), and transitions are triggered by clock edges and conditions (branch taken, hazard detected). The FSM generates control signals that steer data and instruction flow.
 
+## How It's Best Learned
+Draw the state diagram for a small multi-cycle machine with load, store, R-type and branch instructions. Label each state with the control signals it asserts. Then trace each instruction type through the diagram and count its cycles: load takes 5 states, store and R-type take 4, branch takes 3. The counts show how a multi-cycle design lets shorter instructions finish in fewer cycles, which is how it can beat a single-cycle one.
+
+## Common Misconceptions
+- Every instruction passes through all five phases. (After decode, paths split; a store skips write-back and a branch finishes after its compare, so different instructions take different numbers of cycles.)
+- The control signals depend only on the instruction. (They depend on the current state as well; the same load asserts different signals in fetch, address compute and memory read.)
+- The FSM states are pipeline stages with several instructions in flight. (In a multi-cycle design one instruction occupies the datapath at a time, and the FSM steps that one instruction through its phases.)
+- A hardwired FSM and microprogrammed control are different ideas. (Both step through control states; microprogramming stores each state's signals as a word in a control memory instead of in gate logic.)
+
 ## Questions
 
 ```yaml

@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Distributed tracing tracks requests as they propagate through multiple services and systems. A trace is a tree of spans, each representing a unit of work (RPC, database query, cache lookup). Spans are linked via trace IDs and parent-child relationships. Tracing enables root-cause analysis of latency, error diagnosis, and understanding of service dependencies.
 
+## How It's Best Learned
+Draw a waterfall by hand for one 3,000 ms request. Auth runs 0–100 ms, catalog 100–400 and inventory 100–300 in parallel, and payment 400–2,900. The child spans total 3,100 ms, more than the parent, because two of them overlap. Then mark payment as the bottleneck and trace which header carried the parent span ID into each call.
+
+## Common Misconceptions
+- A span's duration is time spent in that service's own code. (It includes time waiting on its child calls; the service's own time is what remains after removing the child spans.)
+- Child span durations add up to the parent's duration. (Calls that run in parallel overlap, so the children can total more than the parent.)
+- Installing a tracing library in each service gives connected traces. (The trace context must pass through every boundary; a proxy or queue that drops the headers splits the trace into pieces.)
+- Span timestamps from different machines line up exactly. (Each machine has its own clock, so skew can shift spans, sometimes making a child appear to start before its parent.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A half adder adds two single bits, producing sum (via XOR) and carry (via AND). It lacks a carry-in input, limiting use to the least significant bit of multi-bit addition.
 
+## How It's Best Learned
+Write the four-row table for A + B as a two-bit result, then match the sum column to XOR and the carry column to AND. Next, rebuild the same circuit from NAND gates only: N = NAND(A, B), Sum = NAND(NAND(A, N), NAND(B, N)), Carry = NAND(N, N). Check all four rows. Finally, wire two half adders and an OR into a full adder and test 1 + 1 + 1.
+
+## Common Misconceptions
+- The sum bit is A OR B. (OR gives 1 for 1 + 1, but the sum bit there is 0 with a carry of 1, which is why XOR is used.)
+- XOR makes the carry and AND makes the sum. (It is the reverse: XOR gives the sum bit and AND gives the carry bit.)
+- A half adder can serve any bit position if carries are rare. (Any position above bit 0 may receive a carry, and a half adder has no input for it, so the result would be wrong.)
+
 ## Questions
 
 ```yaml

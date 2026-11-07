@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Multi-stage programming separates computation into stages: stage 1 generates code as data structures, stage 2 executes the generated code. Used for compiler generators, template instantiation, and partial evaluation, it brings code-generation capabilities into the language itself.
 
+## How It's Best Learned
+Stage one small function and read the code it generates. Write an ordinary `power n x`, then a staged version in MetaOCaml: `let rec spower n x = if n = 0 then .<1>. else .<.~x * .~(spower (n-1) x)>.`. Building `.<fun x -> .~(spower 3 .<x>.)>.` should yield code equivalent to `fun x -> x * (x * (x * 1))`. Then splice in a string and read the type error.
+
+## Common Misconceptions
+- Brackets delay type checking along with evaluation. (Brackets delay only evaluation. The code inside is type-checked when the generating program is checked.)
+- An escape `.~e` runs during the later stage. (The escape runs `e` while the code is being built, and splices the resulting code fragment into the bracket.)
+- Staged code generation is the same as building source strings and calling eval. (Code values are typed syntax, and staged languages like MetaOCaml keep variable binding as written, so generated code does not suffer accidental name capture.)
+- Staging only happens at compile time. (In MetaOCaml, a running program can build code values from runtime inputs and then run them, so generation can depend on data unknown when the program was compiled.)
+
 ## Questions
 
 ```yaml

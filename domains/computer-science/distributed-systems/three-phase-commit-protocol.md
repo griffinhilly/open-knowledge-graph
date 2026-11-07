@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Three-phase commit (3PC) adds a pre-commit phase between prepare and commit: if all participants can commit, the coordinator tells them to pre-commit (releasing read locks but keeping write locks), then commit. If the coordinator fails after pre-commit, participants can safely commit themselves, avoiding indefinite blocking.
 
+## How It's Best Learned
+Draw one participant's states: initial, waiting (voted yes), pre-committed, committed, aborted. Check that no state leads directly to both commit and abort, which is the property 2PC lacks. Then crash the coordinator at three points: before any preCommit, after some, after all. Apply the rule "commit if any survivor is pre-committed, else abort" and confirm each outcome is consistent.
+
+## Common Misconceptions
+- 3PC makes distributed commit safe under any failure. (It is safe when nodes fail by crashing and the network does not partition. A partition can leave pre-committed participants committing while waiting ones abort.)
+- The preCommit phase is a second round of voting. (Participants cast no new vote in it. Its purpose is to tell every participant that all votes were yes before anyone commits.)
+- A participant that times out in 3PC aborts. (The action depends on its state. A participant still waiting for preCommit can abort, but one that has received preCommit knows everyone voted yes and moves toward commit.)
+- Since 3PC removes 2PC's blocking, production systems have switched to it. (Few systems use it, because it adds a round trip and still fails under partitions. Many instead use 2PC and make the coordinator's decision fault-tolerant by replicating it.)
+
 ## Questions
 
 ```yaml

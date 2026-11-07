@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Consistent hashing maps both keys and nodes to a ring; a key is assigned to the nearest node clockwise. When a node joins or leaves, only keys in a contiguous range need reassignment, minimizing data movement. This enables dynamic scaling without disrupting unaffected keys and is used in caches (Memcached), CDNs, and DHTs.
 
+## How It's Best Learned
+Work a small ring by hand. Use positions 0–99, nodes at 10, 40, and 75, and keys at 5, 20, 50, 80, and 95. Walking clockwise, key 5 goes to 10, 20 to 40, 50 to 75, and 80 and 95 wrap to 10. Add a node at 60: only key 50 moves. Then compare with `key % 3` changing to `key % 4`.
+
+## Common Misconceptions
+- "Consistent" means the replicas hold consistent data. (The name refers to a key-to-node mapping that stays stable as nodes change; it says nothing about replica consistency.)
+- Placing nodes on a ring gives each node an equal share of keys. (With few positions per node the arcs can be very uneven; virtual nodes are the usual fix.)
+- Adding a node reshuffles keys across the whole cluster. (Only keys in the arc the new node takes over move, and they all move to the new node.)
+- When a node fails, its keys spread out evenly. (Without virtual nodes, all of its keys land on its single clockwise successor.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +81,4 @@ You already know how hash tables work: hash the key, compute an index with modul
 
 The naive version has a practical problem: with only a few nodes, the arcs between them can be very uneven, leading to severe **load imbalance** — one node might own 60% of the key space while another owns 5%. The standard fix is **virtual nodes** (vnodes): instead of placing each physical node at one point on the ring, you place it at many points (say, 100-200) by hashing variations of its identifier (e.g., "nodeA-1", "nodeA-2", ...). This spreads each node's responsibility across many small arcs, and the law of large numbers smooths out the distribution. When a physical node leaves, its load is distributed across many other nodes rather than dumped onto a single successor.
 
-Consistent hashing is foundational infrastructure in distributed systems. Amazon's Dynamo uses it to partition data across storage nodes. Memcached and Redis Cluster use it to distribute cache keys. CDNs use it to route requests to edge servers. The core insight is simple but profound: by decoupling the hash space from the number of nodes, you make the system **elastic** — nodes can come and go with minimal disruption, which is exactly the property you need in systems designed to scale horizontally and tolerate failures.
+Consistent hashing is foundational infrastructure in distributed systems. Amazon's Dynamo uses it to partition data across storage nodes. Memcached client libraries use it to distribute cache keys. CDNs use it to route requests to edge servers. The core insight is simple but profound: by decoupling the hash space from the number of nodes, you make the system **elastic** — nodes can come and go with minimal disruption, which is exactly the property you need in systems designed to scale horizontally and tolerate failures.

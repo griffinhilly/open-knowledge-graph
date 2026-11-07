@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Reaching definitions analysis determines which variable assignments (definitions) can reach a given program point without being overwritten. A definition 'd' reaches point p if there exists a path from d's block to p where the variable is not reassigned. Results enable constant propagation, copy propagation, and other optimizations.
 
+## How It's Best Learned
+Fill an iteration table for one loop. Use B1: `d1: i = 0; d2: s = 0`, B2: `if i < n goto B3 else B4`, B3: `d3: s = s + i; d4: i = i + 1; goto B2`, B4: `return s`. Write gen and kill for each block, then update IN and OUT row by row until a pass changes nothing. It settles on the third pass, with d1 through d4 all reaching B4.
+
+## Common Misconceptions
+- A reaching definition is one that will execute before the use. (The analysis asks whether some CFG path carries the definition there, ignoring branch conditions. It can report definitions that reach only along paths the program never takes.)
+- Only plain assignments to a variable count as definitions. (Stores through pointers, array writes and calls can also change a variable. A sound analysis treats these as possible definitions, which usually do not kill earlier ones.)
+- If one definition reaches a use, the variable must hold that value there. (A path from the procedure entry with no assignment at all may also reach the use. Many compilers add an "undefined" entry definition for each variable to expose this case.)
+
 ## Questions
 
 ```yaml

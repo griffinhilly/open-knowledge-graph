@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Bytecode is a compact, machine-independent intermediate representation executed by a virtual machine. The compiler targets bytecode for portability, and the VM interprets it (slow but flexible) or JIT-compiles it to native code (fast). Trade-off between deployment simplicity and runtime performance.
 
+## How It's Best Learned
+Translate `a = b + c * d` into stack bytecode (`push b; push c; push d; mul; add; store a`, six instructions) and into register bytecode (`mul t, c, d; add a, b, t`, two instructions). Compare the counts and the operand bits each needs. Then run Python's `dis.dis` on a small function to read real stack bytecode. Finally, write a switch-loop interpreter for five opcodes.
+
+## Common Misconceptions
+- Bytecode runs directly on the processor. (The CPU cannot execute bytecode. A virtual machine interprets it or JIT-compiles it to native instructions first.)
+- Stack-based VMs are slower because the stack lives in memory. (Stack VMs usually execute more instructions per operation, which costs dispatch overhead. A JIT can map stack slots to machine registers, so the stack form need not survive into native code.)
+- Bytecode is the same as machine code for a made-up processor and is only about portability. (Many bytecode formats carry high-level information such as types, method references and object operations. VMs use this for verification, garbage collection and optimization.)
+- A JIT compiles the whole program before it starts. (Many JIT VMs, including the JVM and V8, begin by interpreting and compile only functions or loops that profiling marks as hot.)
+
 ## Questions
 
 ```yaml

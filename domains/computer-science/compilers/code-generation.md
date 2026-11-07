@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Code generation transforms optimized IR into executable machine code. For each IR instruction, emit corresponding assembly or bytecode. This involves instruction selection (choosing target instructions), operand allocation (assigning registers/memory), and instruction scheduling (reordering for performance). Modern code generators use pattern matching, templates, or dynamic programming to select instructions.
 
+## How It's Best Learned
+Take one small IR fragment, such as `t1 = a * b; t2 = t1 + c; x = t2`, and carry it through all three steps by hand for a simple RISC target. First emit one instruction per IR operation. Then check whether a fused multiply-add covers two nodes at once. Then assign registers with only two available, and try to reorder loads to fill stall slots. You will find that hoisting the load of `c` above the multiply needs a third register. Compare your output with a real compiler's assembly for the same expression.
+
+## Common Misconceptions
+- Code generation translates each IR instruction into exactly one machine instruction. (One IR operation can need several machine instructions, and one machine instruction, such as a fused multiply-add or an addressing mode, can cover several IR operations.)
+- Registers are assigned during instruction selection. (In most compilers, selection uses unlimited virtual registers. A later register allocation pass maps them to physical registers and inserts spill code.)
+- Out-of-order processors make compiler scheduling pointless. (Hardware reordering works within a limited window of instructions. Static scheduling still helps, especially on in-order cores and for long-latency loads.)
+- Porting a compiler to a new processor means rewriting the whole compiler. (The back end is the part that is target-specific. The front end and most of the IR optimizer can stay the same.)
+
 ## Questions
 
 ```yaml

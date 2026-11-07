@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Addressing modes specify how to locate an instruction's operands: immediate (literal value), register (from register), direct (from memory at given address), indirect (from memory at address in a register), and indexed (address modified by an index). Instruction format encodes opcode and addressing mode in fixed or variable-length fields.
 
+## How It's Best Learned
+Write one short C fragment that uses a constant, a local variable, a global, a pointer dereference and an array element. Then translate each access into a single instruction and label its mode. Next, take a 32-bit fixed format and allot bits to opcode, two register fields and an immediate, and see how large a constant still fits.
+
+## Common Misconceptions
+- Register indirect mode uses the value in the register as the operand. (The register holds an address; the operand is the value stored in memory at that address.)
+- Immediate mode can load any constant the program needs. (The constant must fit in the instruction's immediate field, so large values need extra instructions or a load from memory.)
+- Indexed and scaled modes add new abilities that simpler modes cannot reproduce. (They save instructions; the same address can be computed with separate shift, add and indirect-load instructions.)
+- Variable-length instructions are faster because the code is smaller. (Smaller code can help the instruction cache, but finding instruction boundaries makes decode more complex and harder to pipeline.)
+
 ## Questions
 
 ```yaml

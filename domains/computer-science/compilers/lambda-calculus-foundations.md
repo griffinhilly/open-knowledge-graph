@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Lambda calculus is a formal model of computation based on function abstraction and application. It provides the theoretical foundation for functional programming languages and demonstrates that all computable functions can be expressed using only variables, function definitions (λ), and function calls. Every program in lambda calculus is a reduction sequence that simplifies expressions to normal forms.
 
+## How It's Best Learned
+Reduce terms by hand on paper, one beta step per line. Start with the Church numeral 2 = λf.λx.f (f x) applied to g and a, which reduces to g (g a). Then define AND = λp.λq.p q p and reduce AND TRUE FALSE to TRUE FALSE TRUE, then to FALSE. Finally, try a substitution that needs renaming, such as (λx.λy.x) y.
+
+## Common Misconceptions
+- Beta reduction is plain find-and-replace of the parameter. (Substitution must not capture free variables. In (λx.λy.x) y, the bound y must be renamed first, giving λz.y rather than λy.y.)
+- Lambda calculus needs built-in numbers and booleans to do anything useful. (Numbers, booleans and pairs can all be encoded as functions, such as Church numerals and TRUE = λx.λy.x.)
+- The order in which you reduce redexes can change the final answer. (By the Church–Rosser property, any two reduction sequences that reach a normal form reach the same one, up to renaming of bound variables.)
+- λx.x and λy.y are two different functions. (They differ only in the name of the bound variable, so they are alpha-equivalent and treated as the same term.)
+
 ## Questions
 
 ```yaml

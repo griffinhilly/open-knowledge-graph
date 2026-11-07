@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Without synchronized physical clocks, distributed systems need logical mechanisms to order events. Logical clocks assign monotonically increasing values to events based on message passing and local execution, capturing causal relationships and enabling detection of whether one event could have influenced another.
 
+## How It's Best Learned
+Draw a space-time diagram for three processes and stamp each event using the rules. P1 has a local event (1) and then sends (2). P2 has a local event (1) and receives P1's message (3). P3 never communicates and has three local events (1, 2, 3). P1's first event is stamped 1 and P3's third is stamped 3, yet no path links them, so they are concurrent.
+
+## Common Misconceptions
+- A smaller timestamp means the event caused the later one. (Happened-before implies a smaller timestamp, but a smaller timestamp can also belong to a concurrent event.)
+- The gap between timestamps measures elapsed time. (Lamport clocks count events and message hops; a gap of 5 says nothing about seconds.)
+- On receive, a process copies the sender's timestamp. (It takes the larger of its own value and the received value, then adds one, so the receive is stamped after the send.)
+- Equal timestamps mean the events happened at the same moment. (Equal values only show that neither event happened-before the other; they say nothing about real time.)
+
 ## Questions
 
 ```yaml
@@ -30,7 +39,7 @@ Without synchronized physical clocks, distributed systems need logical mechanism
   type: multiple-choice
   options:
     - "4 — B just increments from 3."
-    - "6 — B sets its clock to max(3, 5) = 5, then increments to 6 after the receive, then increments again to 7... wait, the question asks after the local event following receive."
+    - "6 — B sets its clock to max(3, 5) = 5 on receive, then increments to 6 on the next local event."
     - "7 — B sets clock to max(3, 5) + 1 = 6 on receive, then increments to 7 on the next local event."
     - "5 — B adopts the sender's timestamp to stay synchronized."
   answer: 2

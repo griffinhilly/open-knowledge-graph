@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 DMA controllers transfer data between I/O devices and memory without CPU intervention, freeing the CPU for other tasks. The CPU programs the DMA controller with source, destination, and transfer count; the controller then manages the memory bus. After completion, it raises an interrupt. DMA is essential for high-bandwidth I/O (disk, network) and real-time constraints.
 
+## How It's Best Learned
+Count CPU events for one 4 KB disk read done two ways. With 4-byte words, interrupt-driven I/O needs about 1,024 interrupts, each with a handler. DMA needs a few register writes (address, count, direction, start) and one completion interrupt. Then sketch a bus timeline for burst mode and cycle stealing to see where the CPU waits.
+
+## Common Misconceptions
+- DMA makes the transfer cost the CPU nothing. (The CPU still sets up the transfer and handles the completion interrupt, and it may stall when it needs the bus the DMA controller is using.)
+- With DMA, interrupts are no longer needed. (DMA usually ends with one completion interrupt; it replaces many per-word interrupts with one per block.)
+- The data DMA writes is immediately visible to the CPU's cache. (On systems without hardware-coherent DMA, software must flush or invalidate cache lines around the transfer, or the CPU may read stale data.)
+- Burst mode is always best because it is fastest. (Burst mode gives the quickest transfer but blocks the CPU from the bus for the whole block, which can hurt latency-sensitive work.)
+
 ## Questions
 
 ```yaml

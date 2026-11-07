@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Escape analysis determines whether objects escape a function's scope. Objects that don't escape can be stack-allocated instead of heap-allocated, or scalarized (fields separated and stored directly), improving memory performance by reducing allocation and garbage collection pressure.
 
+## How It's Best Learned
+Go's compiler prints its escape decisions, which makes it a good lab. Write three small functions: one that builds a struct and returns a field, one that returns a pointer to a local struct, and one that stores that pointer in a global. Build with `go build -gcflags=-m` and read which values the compiler reports as moved to the heap. Then predict the result for a fourth function before you check it.
+
+## Common Misconceptions
+- Taking the address of a local variable forces it onto the heap. (Only if the pointer escapes. A pointer that is used only inside the function lets the value stay on the stack.)
+- Escape is a property of a type or class. (It is decided per allocation site. The same class can be non-escaping where it is used as a temporary and escaping where it is stored in a field.)
+- Escape analysis looks at each function in isolation. (Inlining enlarges the region being analyzed. An object passed to a small method may stop escaping once that method is inlined into the caller.)
+- A non-escaping object is always placed on the stack. (Non-escape makes stack allocation legal, but the compiler may still use the heap, for example when the object's size is not known at compile time. Some JITs, such as HotSpot, use scalar replacement instead of stack allocation.)
+
 ## Questions
 
 ```yaml

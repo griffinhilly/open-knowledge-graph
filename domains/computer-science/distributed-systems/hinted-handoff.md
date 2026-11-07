@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Hinted handoff is a technique used when a replica is temporarily unavailable: another node accepts the write and stores a 'hint' indicating the intended replica. When the failed node recovers, the hinting node forwards the write. This improves write availability but introduces complexity in hint management and requires that the original replica can accept delayed writes.
 
+## How It's Best Learned
+Trace one key on a hash ring with three replicas, A, B, and C. B is down, so the write goes to A, C, and a neighbor D that stores a hint naming B. Bring B back and read from it before D replays: the read is stale. Then crash D before replay, and ask which repair step would fix B.
+
+## Common Misconceptions
+- A successful write means every intended replica has the data. (The write may still sit as a hint on another node, so a read from the intended replica can be stale.)
+- Hints are kept until they are delivered. (Systems drop hints after a retention window, so a long outage leaves gaps.)
+- Hinted handoff makes separate repair unnecessary. (Hints can expire or be lost if the hint holder crashes, so anti-entropy or read repair is still needed.)
+
 ## Questions
 
 ```yaml

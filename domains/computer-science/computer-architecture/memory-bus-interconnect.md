@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Memory buses connect CPU, cache, memory, and I/O; they must coordinate address, data, and control signals with proper timing. Bus arbitration resolves conflicts; protocols (like AXI) standardize handshaking and flow control.
 
+## How It's Best Learned
+Compute bandwidth for a 64-bit bus at 100 MHz where each transaction needs one address cycle. The peak is 800 MB/s. Single-word transfers take 2 cycles per 8 bytes (400 MB/s); bursts of four words take 5 cycles per 32 bytes (640 MB/s). Then draw a valid/ready handshake timing diagram and mark the cycles where a transfer actually happens.
+
+## Common Misconceptions
+- A wider bus runs at a higher clock rate. (Width and clock are separate; a wider bus moves more bytes per cycle at the same frequency.)
+- The peak bandwidth figure is what programs receive. (Address cycles, arbitration, wait states and turnarounds take cycles, so sustained bandwidth is lower than the peak.)
+- Only the CPU needs to win arbitration. (Any device that can start a transfer, such as a DMA controller, must be granted the bus before driving it.)
+- In a valid/ready handshake, data moves as soon as the sender asserts valid. (A transfer happens only on a cycle where valid and ready are both asserted.)
+
 ## Questions
 
 ```yaml

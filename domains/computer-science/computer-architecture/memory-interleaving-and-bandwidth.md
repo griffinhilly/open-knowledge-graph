@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Interleaving distributes consecutive addresses across multiple memory banks so that successive accesses can proceed in parallel. N-way interleaving achieves N× bandwidth improvement if successive addresses are accessed. Low-order address bits select the bank; higher bits select the address within that bank. Interleaving is essential for maintaining throughput in pipelined systems.
 
+## How It's Best Learned
+Use four banks where each access keeps a bank busy for 4 cycles, and bank = address mod 4. Schedule eight reads at stride 1: they start in cycles 0 to 7 and finish by cycle 11. Schedule eight reads at stride 4: all hit bank 0 and finish at cycle 32. Then try stride 3 (banks 0, 3, 2, 1) and stride 2 (banks 0 and 2 only) to see which strides spread out.
+
+## Common Misconceptions
+- Interleaving makes each memory access faster. (Each bank takes as long as before; interleaving overlaps several accesses, which raises throughput, not single-access speed.)
+- N banks always give N times the bandwidth. (That is the best case; it needs successive accesses to fall in different banks.)
+- Any stride other than 1 causes bank conflicts. (A stride with no common factor with the number of banks, such as 3 with four banks, still visits every bank in turn; strides that share a factor use only some banks.)
+- High-order interleaving speeds up sequential access. (It keeps large contiguous blocks in one bank, so a sequential stream stays in one bank and gets no overlap.)
+
 ## Questions
 
 ```yaml

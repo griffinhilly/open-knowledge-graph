@@ -24,6 +24,12 @@ Inlining replaces function calls with function bodies, eliminating call overhead
 ## How It's Best Learned
 Examine compiler inlining decisions via -fopt-info in GCC or llvm-opt-report; compare code size and performance with and without inlining enabled.
 
+## Common Misconceptions
+- Inlining always makes the code bigger. (If the function body is smaller than the call sequence it replaces, inlining shrinks the code. If every call site is inlined and the function is not visible outside, the original copy can be deleted too.)
+- The main gain from inlining is saving the call and return. (Often the larger gain comes afterward. Constants and known types from the call site flow into the body, so later passes can fold, simplify and delete code.)
+- The C++ `inline` keyword forces the compiler to inline a function. (Its main effect is on linkage: it lets the same definition appear in several translation units. Compilers treat it at most as a hint.)
+- A recursive function cannot be inlined. (It cannot be inlined completely, but a compiler can inline a recursive call a bounded number of times, much like unrolling a loop.)
+
 ## Questions
 
 ```yaml

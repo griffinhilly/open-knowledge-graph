@@ -19,10 +19,19 @@ status: validated
 ## Core Idea
 NTP is a protocol for synchronizing clocks across a network to within milliseconds. It uses a hierarchical stratum of time sources, starting with atomic clocks. By measuring round-trip latencies and correcting for clock drift and network delays, NTP enables distributed systems to maintain coordinated time. Clock synchronization is essential for ordering events and debugging.
 
+## How It's Best Learned
+Work the four-timestamp formulas with numbers. The client sends at t1 = 100 ms, the server receives at t2 = 150 and replies at t3 = 152, and the client receives at t4 = 110. Delay = (t4 − t1) − (t3 − t2) = 8 ms. Offset = ((t2 − t1) + (t3 − t4)) / 2 = 46 ms. Redo it with the true offset still 46 but a 6 ms outbound leg and a 2 ms return: the estimate becomes 48, off by half the asymmetry.
+
+## Common Misconceptions
+- Stratum number tells you accuracy in milliseconds. (It counts hops from a reference clock; actual accuracy also depends on network delay and jitter.)
+- With NTP running, timestamps from different machines order events correctly. (Clocks still differ by the sync error, so events closer together than that cannot be ordered by timestamp.)
+- Under NTP the system clock never goes backward. (A step correction can move it backward, so code that measures intervals should use a monotonic clock.)
+- Averaging many samples removes the asymmetry error. (Averaging reduces random jitter, but a fixed path asymmetry biases every sample the same way.)
+
 ## Questions
 
 ```yaml
-- question: "An NTP client discovers its clock is 500 milliseconds behind the server. Why does NTP gradually adjust the clock rate rather than immediately jumping the clock 500ms forward?"
+- question: "An NTP client discovers its clock is 50 milliseconds behind the server. Why does NTP gradually adjust the clock rate rather than immediately jumping the clock 50ms forward?"
   type: multiple-choice
   options:
     - "NTP cannot correct offsets larger than 100ms and defers those to manual intervention"

@@ -18,6 +18,15 @@ status: validated
 ## Core Idea
 BCD represents each decimal digit (0–9) as a separate 4-bit binary code. Used in systems requiring direct decimal interfacing, though less efficient than pure binary for computation.
 
+## How It's Best Learned
+Encode the same number both ways side by side, for example 47 as 101111 in binary and 0100 0111 in BCD. Then add BCD digits by hand. Do 3 + 4 (no correction), 7 + 8 (sum 1111, add 0110), and 9 + 9 (sum 1 0010 with a carry out, add 0110 to get 0001 1000). The second and third cases show the two triggers for the +6 correction: a digit above 1001, and a carry out of the 4 bits.
+
+## Common Misconceptions
+- BCD is the same as converting the whole number to binary. (BCD converts each decimal digit separately into 4 bits, so 93 is 1001 0011, while pure binary gives 1011101.)
+- Any 4-bit pattern is a valid BCD digit. (Only 0000 through 1001 are valid; the six patterns 1010 through 1111 never appear in correct BCD.)
+- The +6 correction is needed only when the 4-bit result is above 1001. (It is also needed when adding the digits produces a carry out of the 4 bits, as in 9 + 9.)
+- BCD saves space because it skips the conversion to binary. (BCD uses more bits than pure binary for the same range; one byte holds 0 to 99 in BCD but 0 to 255 in binary.)
+
 ## Questions
 
 ```yaml

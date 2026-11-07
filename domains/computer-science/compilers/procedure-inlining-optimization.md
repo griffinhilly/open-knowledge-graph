@@ -27,6 +27,11 @@ Procedure inlining replaces a function call with a copy of the function body, el
 ## How It's Best Learned
 Implement function inlining with a simple heuristic (inline if function is small). Measure code size and speed impacts.
 
+## Common Misconceptions
+- Inlining means pasting the callee's text where the call was. (Arguments must still be evaluated once, in the original order, and bound to fresh locals. Pasting `square(f())` as `f() * f()` would call `f` twice.)
+- Marking a function `inline` in C++ forces the compiler to inline it. (The keyword mainly allows the definition to appear in several translation units. Compilers treat it as a hint at most, and they inline unmarked functions too.)
+- A virtual or indirect call can be inlined like any direct call. (The compiler must first know the target, through devirtualization, type analysis, or a speculative inline protected by a runtime check.)
+
 ## Questions
 
 ```yaml

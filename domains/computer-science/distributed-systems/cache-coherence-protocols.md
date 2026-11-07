@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Cache coherence protocols maintain consistency between multiple caches in a system. MESI (Modified, Exclusive, Shared, Invalid) is a common protocol that tracks cache line states and coordinates through snooping or directory-based schemes. Correct coherence is essential to prevent processes from seeing inconsistent data when multiple CPUs or nodes have copies of the same memory location.
 
+## How It's Best Learned
+Keep a two-column table, one column per core, and track a single cache line through a short sequence: A reads, B reads, A writes, B reads. The states should go A=E; then both S; then A=M, B=I; then both S again after A supplies the data. Then repeat with two variables on one line to see false sharing appear.
+
+## Common Misconceptions
+- When one core writes, MESI pushes the new value into the other caches. (MESI invalidates the other copies; they fetch the new value only when they next access the line.)
+- Coherence is tracked per variable. (It is tracked per cache line, so writes to unrelated variables on the same line still invalidate each other.)
+- Coherent caches mean I need no memory barriers or atomics. (Coherence covers one location at a time; the ordering of writes to different locations depends on the memory consistency model.)
+- Modified means the line matches main memory. (Modified means this cache holds the only up-to-date copy and main memory is stale.)
+
 ## Questions
 
 ```yaml
@@ -60,11 +69,7 @@ Cache coherence protocols maintain consistency between multiple caches in a syst
   type: short-answer
   answer: "Locks prevent concurrent access to shared data by ensuring only one thread holds the lock at a time — but they don't guarantee that a thread sees the most recent value of the data after acquiring the lock. Without cache coherence, a thread could acquire a lock and then read a stale value from its local cache that was updated by another processor while that processor held the lock. Coherence ensures that when a thread reads an address, it sees the most recent write by any processor, making the lock's critical section actually operate on current data. Synchronization and coherence are complementary: synchronization controls when threads can access shared data; coherence ensures the data they see is consistent."
   explanation: "This distinction between safety (locks) and visibility (coherence) is subtle but important. A lock without coherence is like a traffic light without mirrors — you know you have the right of way, but you can't see if something from a different direction is already in the intersection. Modern hardware provides coherence automatically, but in distributed systems (multi-machine), the programmer is responsible for both."
-```
 
-## Questions
-
-```yaml
 - question: "Under the MESI protocol, Processor A writes a new value to a cache line currently in the Shared state (held by both A and B). What state does Processor B's copy transition to?"
   type: multiple-choice
   options:

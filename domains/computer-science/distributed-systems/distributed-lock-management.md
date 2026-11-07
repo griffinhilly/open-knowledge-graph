@@ -26,6 +26,12 @@ Distributed locks coordinate access to shared resources across processes that ca
 ## How It's Best Learned
 Implement a simple lease-based lock manager: clients request locks with an expiration time and renew before expiration. Then add failure handling: what happens if a client crashes and never renews? Understand why leases eliminate indefinite blocking.
 
+## Common Misconceptions
+- A lease guarantees that only one client acts on the resource at a time. (If the holder pauses or runs past expiry, a second client can get the lease while the first is still writing; fencing tokens help the storage reject the stale writer.)
+- A lock server built on consensus makes the lock safe end to end. (Consensus keeps the lock state consistent among servers, but a client that is paused or partitioned can still act on a lock it no longer holds.)
+- The lock manager can tell a crashed client from a slow one. (Over an unreliable network it cannot tell them apart, which is why leases use timeouts instead of failure detection.)
+- Distributed deadlock is easy to spot because a lock server sees everything. (Locks can be spread over many nodes, so no single node may see the full wait-for graph.)
+
 ## Questions
 
 ```yaml

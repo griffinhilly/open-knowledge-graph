@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Byzantine fault tolerance (BFT) handles nodes that fail arbitrarily, including lying to different nodes. Consensus among n nodes tolerating f Byzantine failures requires n > 3f. Practical BFT (PBFT) uses a primary and backups, with request phases (pre-prepare, prepare, commit) coordinated by the primary; backups ensure agreement before committing.
 
+## How It's Best Learned
+Start with the smallest case, n = 4 and f = 1. Draw the four nodes and trace one request through pre-prepare, prepare, and commit, counting until each honest node holds 2f + 1 = 3 matching messages. Then make one backup lie and check that the three honest nodes still agree. Repeat with n = 3 and see that a quorum of 3 needs the faulty node's vote.
+
+## Common Misconceptions
+- A Byzantine node is just a node that crashed. (A crashed node stops; a Byzantine node can keep running and send false or conflicting messages to different peers.)
+- A simple majority of honest nodes is enough to outvote liars. (In the setting PBFT targets, tolerating f Byzantine nodes needs n > 3f, a stricter bound than the n > 2f used for crash faults.)
+- Byzantine faults only come from attackers. (The model covers any arbitrary behavior, including software bugs and corrupted state, as well as deliberate cheating.)
+- Adding more nodes to a PBFT cluster is free extra safety. (PBFT's message count grows roughly with n² per round, so each added node raises the cost of every decision.)
+
 ## Questions
 
 ```yaml

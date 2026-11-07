@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Semantic analysis checks the AST for semantic correctness beyond syntax. It verifies that identifiers are declared before use, types are compatible, function calls have correct arities, and other language rules are obeyed. This phase builds symbol tables, resolves names, and annotates the AST with type information. Errors here (undefined variables, type mismatches) are caught before code generation.
 
+## How It's Best Learned
+Check a small program by hand with a scope stack. Use `{ int a = 1; { bool a = true; b = a + 1; } break; }`. Draw its AST, then walk it in post-order, pushing a scope at each brace and writing a type beside each expression node. You should find three errors: `b` is undeclared, the inner `a` is bool so `a + 1` fails, and `break` sits outside any loop.
+
+## Common Misconceptions
+- Semantic analysis is the same thing as type checking. (Type checking is the largest part, but the phase also resolves names, checks call arity, and enforces rules such as `break` appearing inside a loop.)
+- "Declared before use" means textually earlier in every language. (Rules vary. C requires a declaration before use, while a Java method can call another method declared later in the same class.)
+- A cleverer grammar could catch these errors during parsing. (Rules like matching each use to a declaration depend on context that a context-free grammar cannot express in general, so they are checked on the AST.)
+
 ## Questions
 
 ```yaml

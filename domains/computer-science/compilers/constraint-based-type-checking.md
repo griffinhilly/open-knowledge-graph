@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Constraint-based type checking generates constraints between type variables instead of checking types directly. A solver finds an assignment satisfying all constraints, enabling more flexible type systems (optional types, refinement types) and clearer error messages from constraint violations.
 
+## How It's Best Learned
+Write out the constraints for `let twice f x = f (f x)` on paper. Give `f` type α and `x` type β. The inner call gives α = β → γ and the outer call gives α = γ → δ. Unify the two and you get `twice : (β → β) → β → β`. Then try `let g x = if x then x + 1 else 0` and solve the constraints in two different orders. Note where each order reports the conflict.
+
+## Common Misconceptions
+- The solver reports the error at the place the programmer made the mistake. (It reports the constraint where unification first failed. That depends on solving order and can be far from the real mistake, which is why inference errors can be hard to read.)
+- Generating constraints means the checker has already decided the types. (Generation only records relationships between type variables. No type is fixed until the solver runs.)
+- A type variable left unsolved at the end means the program has a type error. (An unconstrained variable means the code works for any type. In a language with let-polymorphism it can be generalized, so `let id x = x` gets type α → α.)
+- Unification can solve any kind of type constraint. (Unification solves equality constraints. Subtyping, type class bounds and refinement predicates need extra solving machinery.)
+
 ## Questions
 
 ```yaml

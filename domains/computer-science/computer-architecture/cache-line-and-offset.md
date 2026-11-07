@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Cache lines (typically 32–128 bytes) are the unit of cache allocation. Addresses split into tag (identifies line), index (line location within set), and offset (byte within line), exploiting spatial locality.
 
+## How It's Best Learned
+Write addresses in binary and draw the field boundaries on them. With a 16 KB direct-mapped cache and 64-byte lines, split 0x1A3C (offset 60, index 104), 0x1A40 (offset 0, index 105, the next line) and 0x5A3C (offset 60, index 104, different tag). The second address falls in the next line, and the third shares the first's index with a different tag, so the two conflict.
+
+## Common Misconceptions
+- On a miss the cache fetches only the requested byte or word. (It fetches the whole line that contains the address, which is why nearby accesses then hit.)
+- The offset bits pick the cache set. (The offset picks the byte inside a line; the index bits pick the set, and the tag confirms which block is there.)
+- Two variables on one cache line are independent if different threads write them. (Coherence works on whole lines, so writes from two cores to one line make it bounce between them; this is false sharing.)
+- Larger lines always reduce misses. (Larger lines help sequential access, but with a fixed cache size they mean fewer lines, and data that is never used still takes up line space.)
+
 ## Questions
 
 ```yaml

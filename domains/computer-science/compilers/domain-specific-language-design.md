@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A domain-specific language targets one problem domain with constructs that make common tasks concise and safe. Designing a DSL involves defining its grammar, semantics, and tooling; leveraging domain knowledge to provide abstractions that feel natural to users in that domain.
 
+## How It's Best Learned
+Pick a small domain, such as a three-state traffic-light machine, and write it three ways. First use plain code in a general-purpose language. Then build an embedded DSL as a builder API in that language. Then write an external DSL with a ten-line grammar and a small checker. Misspell one state name in each version, and compare when the mistake is caught and what the error message says.
+
+## Common Misconceptions
+- A DSL needs its own syntax and parser. (Embedded DSLs reuse the host language's syntax and tools. A library of well-named functions or combinators can serve as a DSL.)
+- Adding general-purpose features makes a DSL more useful. (General features make the language harder to analyze and can weaken the domain checks it enforces. When users need general computation, embedding the DSL in a host language is often the better fix.)
+- DSLs are only for non-programmers. (Many widely used DSLs, such as regular expressions, SQL and build-file languages, are used mostly by programmers.)
+- Writing the parser is most of the work in an external DSL. (The parser is often the smaller part. Clear domain-level error messages, editor support and documentation can take more effort than parsing.)
+
 ## Questions
 
 ```yaml

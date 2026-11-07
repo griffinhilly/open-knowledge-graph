@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A barrel shifter performs multi-position shifts or rotations in a single clock cycle using cascaded multiplexers. Unlike a serial shifter that requires multiple cycles, a barrel shifter can shift by any amount (even 0) in parallel. Rotations are used in cryptographic algorithms and bit manipulation.
 
+## How It's Best Learned
+Trace one 8-bit value through the three stages by hand. For example, shift 10110011 left by 5 (binary 101): the 4-stage gives 00110000, the 2-stage passes it, and the 1-stage gives 01100000. Then draw one column of 2-to-1 muxes per stage and repeat the trace as a rotate, so the dropped bits wrap around.
+
+## Common Misconceptions
+- A larger shift amount takes longer in a barrel shifter. (Every shift passes through the same log₂(n) mux stages, so the delay is the same for a shift of 1 or 7.)
+- A barrel shifter needs a separate stage for every possible shift amount. (It needs one stage per bit of the shift amount, and each stage shifts by a fixed power of two or passes the data through.)
+- Shifts and rotations need separate circuits. (The same mux network serves both; only the value fed into the vacated positions changes: zeros, the sign bit, or the bits shifted out.)
+- An arithmetic right shift fills the vacated bits with zeros. (It copies the sign bit into them, so a negative two's complement value stays negative.)
+
 ## Questions
 
 ```yaml

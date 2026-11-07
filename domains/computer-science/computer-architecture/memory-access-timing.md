@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Memory access time includes address decoding delay, data retrieval, and output stabilization. Cycle time (time between successive accesses) is larger. These delays dominate system performance and guide cache design.
 
+## How It's Best Learned
+Draw a timeline for a memory with 50 ns access time and 100 ns cycle time. Four back-to-back reads to one bank start at 0, 100, 200 and 300 ns, so the last data arrives at 350 ns. Now split the reads across two banks that alternate. They can start every 50 ns, so the last data arrives at 200 ns. Latency per read is unchanged while throughput doubles.
+
+## Common Misconceptions
+- Access time and cycle time are the same number. (Access time runs from request to valid data; cycle time is the minimum gap between the starts of two accesses, and in DRAM it is longer.)
+- Lower latency and higher bandwidth are the same improvement. (Latency is how long one access takes; bandwidth is how many accesses finish per second, and interleaving can raise bandwidth without changing latency.)
+- A faster processor makes a memory-bound program run proportionally faster. (If the processor spends most of its time waiting on memory, a faster clock only makes it wait for more cycles.)
+- A cache makes DRAM itself faster. (DRAM timing stays the same; a cache avoids many DRAM accesses by serving them from faster SRAM.)
+
 ## Questions
 
 ```yaml

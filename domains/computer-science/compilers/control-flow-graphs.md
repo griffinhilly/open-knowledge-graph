@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A control flow graph (CFG) represents a program's control structure as a directed graph where nodes are basic blocks (straight-line code with one entry/exit) and edges represent jumps. CFGs are the foundation for program analysis: dominance, loops, and dataflow properties are computed on CFGs. Building and analyzing CFGs is essential for optimization and verification.
 
+## How It's Best Learned
+Lower a small loop to three-address code: `i = 0; L1: if i >= n goto L2; s = s + i; i = i + 1; goto L1; L2: return s`. Mark the leaders, cut the code into four blocks, and draw the edges. You should find the back edge from the loop body to the `if` block. Then write the same loop as a `while` and as a `do-while` and compare the two graphs.
+
+## Common Misconceptions
+- A CFG node is one instruction. (Nodes are usually basic blocks. Some tools use one node per instruction, but block-level graphs are smaller and are the common choice in compilers.)
+- A back edge is any edge that jumps to an earlier address in the code. (A back edge goes from a block to a block that dominates it. Code layout does not matter, and a backward jump in the listing need not form a loop.)
+- The CFG shows the order the program will run in. (It shows every path that could run. Which path a given execution takes depends on runtime values.)
+- Function calls end a basic block. (In most intraprocedural CFGs a call is treated as an ordinary instruction that returns to the next one. Calls that can throw or never return may need extra edges.)
+
 ## Questions
 
 ```yaml

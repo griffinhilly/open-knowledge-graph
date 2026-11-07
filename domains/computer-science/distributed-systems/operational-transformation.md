@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Operational transformation (OT) enables real-time collaborative editing by transforming concurrent edits to commute, ensuring all replicas converge. When edits arrive out of order, OT 'rewrites' them relative to other concurrent operations. This requires defining transformation functions for all operation pairs and carefully handling causality and intention preservation.
 
+## How It's Best Learned
+Work the "abc" example from both sites with 0-based positions. At A, apply insert(1, "X") to get "aXbc", then the transformed delete(3) to get "aXb". At B, apply delete(2) to get "ab", then A's insert(1, "X"), unchanged because 1 comes before 2, to get "aXb". Both sites match. Then try two inserts at the same position and see why a tiebreaker is needed.
+
+## Common Misconceptions
+- Transforming an operation always means shifting its index by one. (Some pairs need other rules; two concurrent deletes of the same character must turn one into a no-op, or a second character is removed.)
+- Two inserts at the same position sort themselves out. (Without a fixed tiebreaker, such as site ID, replicas can place the two characters in different orders.)
+- If every replica ends with the same text, OT has done its job. (Replicas can agree on a text that drops or misplaces an edit; OT also aims to keep each user's intended change.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ Operational transformation (OT) enables real-time collaborative editing by trans
 
 - question: "Using the 'abc' example from the topic, explain how OT's transformation function preserves both users' intentions when concurrent edits would otherwise corrupt the document."
   type: short-answer
-  answer: "User A inserts 'X' at position 1 (intending 'aXbc'); concurrently, User B deletes position 2 (intending to remove 'b' from 'abc', producing 'ac'). When B's delete arrives at A's replica, A has already applied the insertion. Position 2 now refers to 'X' rather than 'b' — applying the delete naively would remove the wrong character. OT transforms B's operation: because A inserted at position 1 (before position 2), everything shifted right by one, so B's delete index must be incremented to position 3. The transformed delete applied to 'aXbc' correctly removes 'b', producing 'aXc'. Both users' intentions — insert 'X' and delete 'b' — are preserved."
+  answer: "Using 0-based positions, User A inserts 'X' at position 1 (intending 'aXbc'); concurrently, User B deletes position 2 (intending to remove 'c' from 'abc', producing 'ab'). When B's delete arrives at A's replica, A has already applied the insertion. Position 2 now refers to 'b' rather than 'c' — applying the delete naively would remove the wrong character. OT transforms B's operation: because A inserted at position 1 (before position 2), everything from position 1 onward shifted right by one, so B's delete index must be incremented to position 3. The transformed delete applied to 'aXbc' correctly removes 'c', producing 'aXb'. Both users' intentions — insert 'X' and delete 'c' — are preserved."
   explanation: "This example illustrates the fundamental problem OT solves: concurrent edits encode intentions about a document state that may no longer exist when the operations arrive. The transformation function 'interprets' each arriving operation in light of what has already happened, adjusting indices to make the operation target its intended content rather than whatever character now happens to occupy the original index."
 ```
 

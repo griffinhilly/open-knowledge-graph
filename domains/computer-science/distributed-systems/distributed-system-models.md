@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Distributed computation models formalize assumptions about timing, communication, and failures. Synchronous models assume bounded message delays and clock synchronization; asynchronous models make no timing guarantees. The choice of model fundamentally affects which problems are solvable and determines which algorithms can guarantee correctness.
 
+## How It's Best Learned
+Take one scenario and read it under each model: A pings B and hears nothing for 10 seconds. With a known 2-second bound, B has crashed. In the asynchronous model, A can conclude nothing. Under partial synchrony, A can suspect B but may be wrong until timing settles. Then label real incidents, such as a long garbage-collection pause, by which assumption they break.
+
+## Common Misconceptions
+- The asynchronous model means messages get lost. (It means delays have no upper bound; whether channels lose messages is a separate assumption.)
+- A model describes how a real system behaves. (A model is a simplification used to prove what is possible; real systems fit a model only approximately.)
+- Networks are usually fast, so assuming the synchronous model is safe. (Rare long delays break the assumed bound, and an algorithm that trusts it can then make wrong decisions.)
+- A problem proven impossible in one model is impossible in every model. (Deterministic consensus is impossible in the fully asynchronous model with one crash, but solvable in the synchronous model and under partial synchrony.)
+
 ## Questions
 
 ```yaml

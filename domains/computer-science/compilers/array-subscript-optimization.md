@@ -31,6 +31,12 @@ Array subscript expressions often involve expensive multiplication and addition 
 ## How It's Best Learned
 Implement strength reduction for induction variables in loops. Manually optimize nested loop array accesses.
 
+## Common Misconceptions
+- Strength reduction changes which array elements the loop touches. (It computes the same addresses in the same order. Only the arithmetic used to reach each address changes.)
+- Any subscript that grows each iteration can be strength-reduced. (The subscript must be a linear function of an induction variable with a stride that is fixed for the loop, such as `a[2*i + 1]`. An indirect subscript like `a[b[i]]` depends on data in `b` and has no fixed stride.)
+- The stride has to be a compile-time constant. (It has to be loop-invariant. In `a[i*n + j]` the stride `n` can be a runtime value, as long as it does not change inside the loop.)
+- Replacing the multiply with an add is free. (The new pointer variable needs its own register across the loop, which can raise register pressure. In some loops the original index is still needed too, for example for the exit test.)
+
 ## Questions
 
 ```yaml

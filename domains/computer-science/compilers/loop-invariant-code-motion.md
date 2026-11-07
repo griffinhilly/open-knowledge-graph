@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Loop invariant code motion hoists expressions that do not depend on loop iterations outside the loop. If an expression's operands are not modified in the loop, it computes the same value in each iteration and can be moved before the loop. This reduces redundant computation. Safety requires ensuring the expression is always executed before the loop's first iteration.
 
+## How It's Best Learned
+Hand-optimize one loop and justify each move. Take `for (i = 0; i < n; i++) { t = x * y; a[i] = t + i; if (d != 0) b[i] = c / d; }`. Mark each operation invariant or not, then check whether its block dominates the loop exits. Hoist `x * y`, and explain why `c / d` must stay guarded. Then ask what changes when `n` is 0: no body block dominates the exit taken on that path, so hoisting `x * y` is safe only because it cannot fault and has no side effects.
+
+## Common Misconceptions
+- If an expression's operands are not assigned in the loop, it can be hoisted. (Invariance is necessary but not sufficient. The expression must also execute on every path through the loop, or be proven unable to fault and free of side effects.)
+- A load like `*p` is invariant whenever `p` does not change. (A store through another pointer that may alias `p`, or a function call, can change the value in memory, so the compiler needs alias information first.)
+- Hoisting an invariant always makes the loop faster. (A hoisted value stays live across the whole loop, which raises register pressure and can cause spills. If the loop runs zero times, the hoisted work is wasted.)
+
 ## Questions
 
 ```yaml

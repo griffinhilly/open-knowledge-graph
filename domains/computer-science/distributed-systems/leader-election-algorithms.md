@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Leader election allows a group of processes to select one coordinator. Classic algorithms include Bully (highest ID wins via comparison messages), Ring (messages circulate), and randomized (Raft uses randomized timeouts). All algorithms must ensure at most one leader is elected, handle leader failures, and elect a new leader when needed.
 
+## How It's Best Learned
+Run the Bully algorithm by hand with nodes 1–5 after leader 5 crashes and node 2 notices. Node 2 messages 3, 4, and 5; nodes 3 and 4 answer and start their own elections; node 4 hears nothing from 5 and announces itself. Count the messages. Then run the same failure on a ring and compare message count and number of steps.
+
+## Common Misconceptions
+- The node with the highest ID always becomes leader. (In Bully and Ring, the highest ID among the nodes that respond wins, and a crashed or unreachable higher node is skipped; Raft does not pick the leader by ID at all.)
+- A missed heartbeat proves the leader is dead. (A slow or partitioned leader can still be running, so protocols need terms or quorums to stop the old leader from acting.)
+- In Raft, only one node believes it is leader at any instant. (Raft allows at most one leader per term; a cut-off old leader may still think it leads, but it cannot commit entries without a majority.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Exceptions are compiled into stack unwinding mechanisms. The compiler generates exception dispatch tables indexed by program counter ranges, inserts runtime checks that invoke the unwinder when exceptions occur, and generates finally-block code to execute during unwinding, ensuring cleanup happens correctly.
 
+## How It's Best Learned
+Write a C++ function that creates a local object with a destructor and then calls a function that may throw. Compile it with `g++ -O2 -S` and read the assembly. Trace the normal path and check that it has no extra instructions for the exception. Then find the landing pad that runs the destructor, and the `.gcc_except_table` section that maps code ranges to it. Add a `try`/`catch` and see what changes.
+
+## Common Misconceptions
+- "Zero-cost" exceptions cost nothing. (The name refers to the path where nothing is thrown. A throw is slow, the tables enlarge the binary, and possible throw points can limit how the optimizer moves code.)
+- A `throw` jumps straight to the matching `catch`. (The runtime searches the stack frame by frame. Along the way it runs cleanup code, such as destructors and `finally` blocks, for each frame it leaves.)
+- Unwinding a frame means finishing the rest of that function. (The unwinder runs only that frame's cleanup code, then moves to the caller. The rest of the function body does not execute.)
+- If no handler is found, all destructors still run before the program stops. (In C++ it is implementation-defined whether the stack is unwound before `std::terminate` is called. With two-phase unwinding, the search can fail and terminate the program without running any cleanup.)
+
 ## Questions
 
 ```yaml

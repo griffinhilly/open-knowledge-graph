@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 When signals cross between clock domains running at different speeds, metastability—where a flip-flop output is neither 0 nor 1—can occur. Synchronizers using cascaded flip-flops (or special synchronization circuits) reduce metastability probability to acceptable levels. This is critical in multi-core and peripheral integration.
 
+## How It's Best Learned
+Draw two unrelated clocks on one timing diagram and mark a data edge landing inside the receiver's setup/hold window. Then compare a 3-bit pointer moving from 3 to 4. In binary, 011 to 100 changes three bits, so a bit-by-bit synchronizer could deliver 111 or 000. In Gray code, 010 to 110 changes one bit, so the receiver sees either 3 or 4.
+
+## Common Misconceptions
+- Clock domain crossing is a problem only when the two clocks have different frequencies. (Two clocks at the same nominal frequency from different sources still drift in phase, so the receiver can still sample during a transition.)
+- A two-flip-flop synchronizer removes metastability. (It gives the first flip-flop a clock period to settle, which makes failure very rare, but the probability never reaches zero.)
+- Each bit of a bus can get its own synchronizer and the bus will arrive intact. (Bits can settle on different cycles, so the receiver may see a mix of old and new bits; use a handshake or a FIFO with Gray-coded pointers.)
+- A metastable flip-flop just outputs the wrong bit. (Its output can sit between valid levels for an unpredictable time, and downstream gates may read it differently from each other.)
+
 ## Questions
 
 ```yaml

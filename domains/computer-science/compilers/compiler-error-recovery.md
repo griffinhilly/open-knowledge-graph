@@ -26,6 +26,12 @@ Production compilers continue parsing after syntax errors to report multiple err
 ## How It's Best Learned
 Add error recovery to a hand-written recursive-descent parser: insert panic-mode recovery after encountering an unexpected token, then verify it finds subsequent errors.
 
+## Common Misconceptions
+- The more errors a compiler reports, the better its recovery. (A poor repair can produce dozens of spurious messages from one real mistake. Good recovery reports each real error once and suppresses the cascade.)
+- Panic mode fixes the program and then keeps parsing. (Panic mode repairs nothing. It discards tokens until it reaches a synchronizing token, such as a semicolon or closing brace, and resumes there.)
+- Error recovery is only a parser concern. (Type checking and name resolution need recovery too. An error type that is compatible with every type keeps one bad expression from causing a chain of mismatch errors.)
+- The fix the compiler suggests is the fix the programmer should make. (The repair is a guess that lets parsing continue. The real mistake can be earlier in the file, such as an unclosed brace several lines above the reported error.)
+
 ## Questions
 
 ```yaml

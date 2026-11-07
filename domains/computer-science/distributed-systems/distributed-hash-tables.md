@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Distributed hash tables (DHTs) extend hash tables across many machines using consistent hashing: keys hash to positions on a ring, each node stores a range, and lookups route toward the responsible node. DHTs enable decentralized storage (Chord, Kademlia) with logarithmic lookup time and automatic load balancing as nodes join and leave.
 
+## How It's Best Learned
+Build a 16-position Chord ring with nodes 1, 4, 7, 9, 12, and 15. Node 1's fingers point to the successors of 2, 3, 5, and 9, which are nodes 4, 4, 7, and 9. Look up key 14 from node 1: forward to 9, then to 12, whose successor 15 owns the key. Count the hops and compare with walking the ring.
+
+## Common Misconceptions
+- Every node knows where every key lives. (In Chord and Kademlia each node keeps only O(log n) routing entries and reaches other keys through several hops.)
+- A DHT lookup costs O(1), like a local hash table. (A lookup takes O(log n) network hops, and each hop is a round trip.)
+- Consistent hashing keeps data safe when a node fails. (It only decides ownership; surviving failures needs replicas on other nodes.)
+- Every DHT measures distance clockwise around a ring. (Kademlia measures distance between IDs with bitwise XOR.)
+
 ## Questions
 
 ```yaml
@@ -39,8 +48,8 @@ Distributed hash tables (DHTs) extend hash tables across many machines using con
 - question: "A new node joins a Chord DHT by picking a random ID on the ring. After the join is complete, which node transfers keys to the new node?"
   type: multiple-choice
   options:
-    - "The successor of the new node transfers all its keys so the new node can replicate them for fault tolerance"
-    - "The predecessor of the new node transfers the keys in the range that now falls under the new node's responsibility"
+    - "The predecessor of the new node transfers all its keys so the new node can replicate them for fault tolerance"
+    - "The successor of the new node transfers the keys in the range that now falls under the new node's responsibility"
     - "Keys are recomputed using a new hash function and redistributed across all nodes to maintain uniform load"
     - "Keys remain with their current nodes until the next periodic rebalancing cycle"
   answer: 1
@@ -70,4 +79,4 @@ The naive approach is for every node to maintain a complete membership list and 
 
 **Kademlia**, used in BitTorrent and IPFS, takes a different approach using **XOR distance**: the distance between two node IDs is their bitwise XOR, which forms a valid metric (symmetric, satisfies the triangle inequality). Each node maintains **k-buckets** — lists of known nodes at each XOR distance range. Lookups are iterative: the querying node contacts the α closest nodes it knows, asks them for nodes closer to the target, and repeats until it converges. Kademlia's advantage is that every lookup naturally refreshes routing information, and its XOR metric means the routing table fills unevenly — many entries for nearby nodes, few for distant ones — which is exactly the distribution you want for efficient routing.
 
-When nodes join or leave, the DHT must rebalance. A joining node picks a random ID, looks up its position on the ring, and takes responsibility for the keys in its range — the predecessor transfers those keys. When a node fails, its keys become temporarily unavailable unless the system maintains **replicas** on successor nodes (most production DHTs replicate each key to k successors). The combination of consistent hashing for assignment, logarithmic routing for lookup, and replication for fault tolerance gives DHTs their characteristic properties: decentralized, scalable, and self-healing. These properties made DHTs the backbone of peer-to-peer file sharing and continue to underpin modern decentralized storage systems.
+When nodes join or leave, the DHT must rebalance. A joining node picks a random ID, looks up its position on the ring, and takes responsibility for the keys in its range — its successor, which owned them before, transfers those keys. When a node fails, its keys become temporarily unavailable unless the system maintains **replicas** on successor nodes (most production DHTs replicate each key to k successors). The combination of consistent hashing for assignment, logarithmic routing for lookup, and replication for fault tolerance gives DHTs their characteristic properties: decentralized, scalable, and self-healing. These properties made DHTs the backbone of peer-to-peer file sharing and continue to underpin modern decentralized storage systems.

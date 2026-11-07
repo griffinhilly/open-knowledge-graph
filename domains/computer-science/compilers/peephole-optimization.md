@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Peephole optimization examines small windows of code to replace inefficient instruction sequences with faster equivalents. For example, a load-then-store becomes a move, and consecutive jumps are collapsed. It's language and platform independent, making it a final polish pass in code generation.
 
+## How It's Best Learned
+Run a two-instruction window over naive code by hand. Start with `STORE R1, [x]; LOAD R2, [x]; MOV R1, R2`. One rule replaces the load with `MOV R2, R1`. That makes `MOV R1, R2` redundant, so a second rule deletes it. Write three or four such rules, repeat until nothing changes, and record which rewrite enabled which.
+
+## Common Misconceptions
+- If `x * 2` can become `x << 1`, then `x / 2` can become `x >> 1`. (For signed integers, C-style division rounds toward zero but an arithmetic right shift rounds down. `-3 / 2` is -1, while `-3 >> 1` is -2, so compilers add a correction.)
+- Two sequences that leave the same value in the register are interchangeable. (Side effects count too. On x86, `XOR R, R` zeroes a register like `MOV R, 0` but also changes the flags, so it is safe only if no later instruction reads the old flags.)
+- The window can slide freely across labels. (An instruction after a label can be reached from other jumps, so merging or deleting across it can break those paths. Windows usually stay inside a basic block.)
+
 ## Questions
 
 ```yaml

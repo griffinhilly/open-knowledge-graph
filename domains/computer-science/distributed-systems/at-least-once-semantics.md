@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 At-least-once semantics guarantee delivery one or more times through retries until acknowledgment. This prevents message loss but allows duplication. It sits between at-most-once and exactly-once. Applications must either be idempotent or handle duplicates explicitly. It is simpler than exactly-once but stronger than at-most-once.
 
+## How It's Best Learned
+Draw a sequence diagram with a sender, a receiver, and a timeout. Trace two runs side by side: one where the message is lost and one where only the acknowledgment is lost. The sender sees the same thing in both. Then run each trace against two handlers, `balance = 500` and `balance += 100`, and record the final balance.
+
+## Common Misconceptions
+- A retry only happens when the message was lost, so the receiver sees each message once. (The sender also retries when the acknowledgment is lost, so the receiver can get a message it already processed.)
+- At-least-once means the message is delivered at most a few times. (The guarantee puts no upper bound on the count; repeated timeouts can produce many copies.)
+- The queue or transport removes the duplicates for me. (Under plain at-least-once delivery, handling duplicates is the receiver's job, through idempotent handlers or tracking of message IDs.)
+- Duplicates arrive right after the original, so a short window catches them. (A redelivery can arrive much later, after a long timeout or after other messages, so deduplication state must last long enough to cover that.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Unification finds a substitution that makes two terms syntactically identical. In type inference, it solves type constraints by finding variable substitutions. The algorithm recursively decomposes terms and detects occurs-check violations (a variable cannot appear in a term it must equal). Unification is fundamental to type systems and logic programming.
 
+## How It's Best Learned
+Unify by hand with a worklist of equations, applying each new binding to everything left. Unifying `α → List<β>` with `Int → α` gives α = Int and List<β> = α. Substituting turns the second equation into List<β> = Int, which fails. Unifying `α → List<α>` with `β → γ` succeeds with {α ↦ β, γ ↦ List<β>}. Finally, try α = List<α> and apply the occurs check.
+
+## Common Misconceptions
+- Unification is the same as pattern matching. (Pattern matching binds variables on one side only. In unification both sides can contain variables, and each side can constrain the other.)
+- Once a variable is bound, the remaining equations can be left as they are. (Each binding must be applied to the remaining equations and earlier bindings. Otherwise conflicts such as List<β> = Int go unnoticed.)
+- Only one substitution can unify two terms. (Many can. {α ↦ Int, β ↦ Int} unifies α and β, but so does the more general {α ↦ β}. The most general unifier is unique up to renaming of variables.)
+
 ## Questions
 
 ```yaml

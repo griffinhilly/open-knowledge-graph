@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Timeout and retry strategies determine how systems respond to transient failures. Immediate retries can amplify load during congestion; exponential backoff with jitter reduces cascading failures. Adaptive timeouts adjust based on measured latencies. Choosing timeouts is critical: too short causes false timeouts, too long degrades latency. Timeouts must be paired with idempotent operations for safe retries.
 
+## How It's Best Learned
+In a spreadsheet, let 100 clients fail at the same instant against a server that handles 20 requests per second. Compare three retry policies: immediate retry, backoff of 5, 10, then 20 seconds, and the same backoff with a random wait anywhere up to each delay. Count retries landing in each one-second bucket and compare the peaks with the server's capacity.
+
+## Common Misconceptions
+- Exponential backoff by itself stops clients from retrying in sync. (Clients that failed together and follow the same schedule stay in lockstep at each step. Jitter is what spreads them apart.)
+- A timeout means the request did not happen. (The server may have finished the work and only the reply was lost or slow. This is why a retried operation must be safe to apply twice.)
+- More retry attempts make a system more reliable. (Each retry adds load to a service that may already be struggling. When every layer of a call chain retries, attempts multiply: three layers making three attempts each can send 27 requests to the bottom service.)
+
 ## Questions
 
 ```yaml

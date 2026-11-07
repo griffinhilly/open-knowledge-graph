@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Karnaugh maps simplify Boolean expressions visually by grouping adjacent 1s. Larger groups yield simpler expressions, reducing gate count and improving circuit efficiency.
 
+## How It's Best Learned
+Label a blank 4-variable map in Gray order (00, 01, 11, 10) on both axes, then plot F = Σm(0, 2, 8, 10). The four 1s sit in the four corners. Through wrap-around they form one group of four, and A and C vary within it, so F = B'D'. Confirm the result by checking the four minterms algebraically, then try a map with don't-cares.
+
+## Common Misconceptions
+- The rows and columns are labeled in normal binary order, 00, 01, 10, 11. (They use Gray order, 00, 01, 11, 10, so that each neighbouring cell differs in one variable.)
+- Groups can have any size, such as three or six cells. (Groups must be rectangles whose size is a power of two.)
+- Each 1 may belong to only one group. (Groups may overlap, and using a 1 twice is often what allows a larger group.)
+- Every don't-care must be covered. (A don't-care is used only when it makes a group larger; otherwise it is treated as 0 and left out.)
+
 ## Questions
 
 ```yaml

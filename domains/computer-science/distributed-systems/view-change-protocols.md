@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 View change protocols coordinate the transition when a leader fails: they elect a new leader, ensure the new leader learns all prior committed operations, and prevent split-brain (two leaders). Correctness requires all non-faulty replicas to move to the new view in a coordinated manner.
 
+## How It's Best Learned
+Lay out five replicas, R1 to R5, with R1 as leader. Operation X sits in slot 7 on R1, R2 and R3, so a majority holds it. Crash R1. List every three-replica quorum the new leader could gather from R2 to R5, and check that each one includes R2 or R3. Then trace how the new leader carries X forward before taking new requests.
+
+## Common Misconceptions
+- After a view change, only one node believes it is the leader. (The old leader may still think it leads, for example if it was only partitioned. Safety holds because replicas in the higher view reject its messages, so it cannot gather a quorum.)
+- View changes happen only when the leader crashes. (They start when replicas suspect the leader, usually after a timeout. A slow or cut-off leader that is still running can be replaced, so the protocol has to stay safe while it keeps acting.)
+- The new leader must hear from every surviving replica before it can take over. (A quorum is enough. In crash-tolerant protocols, every committed operation is stored on a majority, and any two majorities share at least one replica, so a majority quorum is sure to include a copy.)
+
 ## Questions
 
 ```yaml

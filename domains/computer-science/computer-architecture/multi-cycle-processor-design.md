@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A multi-cycle processor breaks instruction execution into multiple states (fetch, decode, execute, memory, writeback), with each state occupying one clock cycle. Different instruction types require different numbers of cycles. This allows a faster clock but requires explicit state management and introduces latency between instructions.
 
+## How It's Best Learned
+Compare the two designs with numbers. Let the phases take 200, 100, 200, 200 and 100 ps, so a single-cycle clock is 800 ps and a multi-cycle clock is 200 ps. Use a mix of 25% loads (5 cycles), 10% stores (4), 50% R-type (4) and 15% branches (3). CPI is 4.1, giving 820 ps per instruction, slightly slower than 800. Uneven phases can erase the gain.
+
+## Common Misconceptions
+- A multi-cycle processor always beats a single-cycle one. (It wins only if the shorter clock outweighs the extra cycles; with uneven phase lengths and a load-heavy mix it can lose.)
+- Multi-cycle is already a pipeline. (Only one instruction is in the datapath at a time; pipelining begins when a new instruction starts before the previous one finishes.)
+- Every instruction still takes five cycles. (Each instruction uses only the states it needs, so R-type, store and branch instructions finish in fewer cycles than a load.)
+- Intermediate registers are there to speed things up. (They hold results across clock edges so later states can use them; without them those values would be lost.)
+
 ## Questions
 
 ```yaml

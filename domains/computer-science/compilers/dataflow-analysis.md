@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Dataflow analysis computes information about how data flows through a program. It solves systems of constraints on basic blocks, iterating until a fixpoint is reached. Forward analyses (reaching definitions) track properties forward through the CFG; backward analyses (live variables) track them backward. Dataflow results enable optimizations like constant propagation and dead-code elimination.
 
+## How It's Best Learned
+Run liveness by hand on a four-block loop, with a table of in and out sets for each pass. Use B1: `a = 1; b = 2`, B2: `c = a + b; if c > 10 goto B4`, B3: `a = c; goto B2`, B4: `return a`. Start every set empty and update the blocks in the order B4, B3, B2, B1. The second pass makes `b` live on entry to B3, though B3 never mentions `b`. A third pass changes nothing.
+
+## Common Misconceptions
+- A dataflow fact describes what happens when the program runs. (It describes every path in the CFG, including paths no real input takes. The results are safe approximations, not exact runtime facts.)
+- The meet operator is always union. (May-analyses such as reaching definitions and liveness use union. Must-analyses such as available expressions use intersection, and constant propagation uses a lattice meet.)
+- Any starting values will give the same answer once the iteration settles. (The initial values matter. Starting a must-analysis with empty sets instead of the full set can settle on a smaller, overly cautious solution.)
+- The order in which blocks are visited affects the result. (For monotone frameworks it affects how many passes are needed, not the final fixpoint. Reverse postorder suits forward analyses and postorder suits backward ones.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Multi-master replication allows writes to be accepted at any replica. All replicas must synchronize through consensus (Paxos, Raft) or eventual consistency with conflict resolution. This enables high availability and low-latency writes in geographically distributed systems but complicates consistency guarantees and conflict handling.
 
+## How It's Best Learned
+Trace one conflict through each resolution strategy. A user's record is edited in Tokyo and London within the same second. Under last-writer-wins one edit vanishes. Under a merge function, both edits to different fields survive. For a set of tags stored as a CRDT, both additions survive. Then compare write latency: a local write versus waiting for a Tokyo–London round trip.
+
+## Common Misconceptions
+- Conflicts only happen under heavy load. (They happen whenever two replicas accept writes to the same item before seeing each other's write, which one slow link or partition can cause.)
+- Last-writer-wins keeps the write that truly happened last. (It keeps the write with the later timestamp, and clock skew can make that the earlier write.)
+- Adding masters multiplies write capacity. (With full replication every write must still be applied at every replica, so each replica's write load does not shrink.)
+
 ## Questions
 
 ```yaml

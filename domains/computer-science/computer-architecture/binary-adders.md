@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Half-adders add two bits without carry-in; full-adders add three bits (two operands plus carry-in). Cascading full-adders creates ripple-carry adders for multi-bit addition, the basis of arithmetic in processors.
 
+## How It's Best Learned
+Start from the eight-row truth table for A, B and Cin and read off Sum and Cout. Then build a 4-bit ripple-carry adder on paper or in a logic simulator and add 0111 + 0001. Watch the carry move through all four stages to give 1000, and compare with 0101 + 0010, where no carry moves at all.
+
+## Common Misconceptions
+- The sum bit of a half-adder is A OR B. (It is A XOR B; when both inputs are 1 the sum bit is 0 and the 1 goes to the carry.)
+- Every column of a multi-bit adder can use a half-adder. (Only the least significant column has no carry-in; every other column needs a full-adder to accept the carry from its right.)
+- A ripple-carry adder is slow because each full-adder is slow. (Each stage is fast; the delay comes from the chain, because the top bit must wait for the carry to pass through every stage below it.)
+- The carry-out of a full-adder is 1 only when all three inputs are 1. (It is 1 when two or more of the inputs are 1.)
+
 ## Questions
 
 ```yaml
