@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Neural networks compose non-linear functions (neurons) across layers. Each neuron computes a weighted sum plus bias through an activation function. Universal approximation theorem states sufficiently wide networks approximate any continuous function.
 
+## How It's Best Learned
+Compute a tiny network by hand. Use two ReLU hidden units h₁ = max(0, x₁ + x₂) and h₂ = max(0, x₁ + x₂ − 1), with output y = h₁ − 2h₂. Check all four binary inputs: y gives 0, 1, 1, 0, which is XOR. Then remove the ReLUs and confirm that no choice of weights reproduces it.
+
+## Common Misconceptions
+- Each artificial neuron works like a biological neuron. (It is a weighted sum followed by a fixed function, a loose inspiration that leaves out most of what real neurons do.)
+- More layers always make a network more powerful, even with linear activations. (Without nonlinear activations any stack of layers collapses to one linear map.)
+- The universal approximation theorem means any network will learn any function from data. (It says suitable weights exist for a wide enough network; it does not say training will find them or that the result will generalize.)
+
 ## Questions
 
 ```yaml
@@ -40,7 +48,7 @@ Neural networks compose non-linear functions (neurons) across layers. Each neuro
   answer: 1
   explanation: "Without a non-linear activation function, stacking multiple layers of neurons produces only a linear transformation — equivalent to a single linear layer regardless of depth. The activation function (e.g., ReLU, sigmoid, tanh) breaks this linearity, enabling the network to represent and learn complex, non-linear mappings from inputs to outputs."
 
-- question: "A deep neural network with many layers but mainly linear activation functions can approximate any continuous function, given enough neurons."
+- question: "A deep neural network with many layers but only linear activation functions can approximate any continuous function, given enough neurons."
   type: true-false
   answer: false
   explanation: "The composition of any number of linear functions is itself a linear function. No matter how many layers you stack, a purely linear network collapses to a single matrix multiplication (and bias addition). The universal approximation theorem requires non-linear activations. Depth without non-linearity adds no representational power."

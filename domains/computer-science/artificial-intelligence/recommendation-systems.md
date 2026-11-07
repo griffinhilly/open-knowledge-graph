@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Recommendation systems predict user preferences to suggest relevant items. Core challenges include data sparsity (few user-item interactions), cold-start (new users/items with no history), and scalability. Systems range from popularity-based baselines to collaborative filtering, content-based approaches, and neural architectures.
 
+## How It's Best Learned
+Fill a small ratings table by hand. Users A and B both rate items X, Y and Z as 5, 4 and 1, while user C rates them 1, 2 and 5. A rated W a 5 and B has not seen W. B's tastes match A's, so predict a high rating for W. Then add a new item nobody has rated and see that this method has nothing to go on.
+
+## Common Misconceptions
+- A missing rating means the user dislikes the item. (Most items are unrated because the user never saw them, so missing entries are mostly unknown, not negative.)
+- Lower rating-prediction error means better recommendations. (Users see a short ranked list, so ranking metrics such as precision@k or NDCG track quality more directly than RMSE.)
+- Collaborative filtering needs to know what each item is about. (It works from interaction patterns alone, which is also why it cannot score an item no one has interacted with.)
+- Recommending the most popular items is a poor baseline that any model beats easily. (Popularity is often a strong baseline, and personalized models should be checked against it.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,11 @@ Semantic segmentation assigns class labels to every pixel in an image, treating 
 ## How It's Best Learned
 Implement semantic segmentation on a dataset and visualize segmentation masks, then study how architectural choices (skip connections, dilation) affect boundary quality.
 
+## Common Misconceptions
+- Semantic segmentation separates individual objects. (It labels pixels by class only, so two touching cars get the same label; telling them apart is instance segmentation.)
+- High pixel accuracy means a good segmentation. (Large classes such as road or sky dominate the pixel count, so a model can score well while missing small objects; mean IoU across classes is the usual metric.)
+- Upsampling the coarse output with interpolation recovers the lost detail. (Interpolation only smooths the coarse map; sharp boundaries need high-resolution features, such as those carried by skip connections.)
+
 ## Questions
 
 ```yaml

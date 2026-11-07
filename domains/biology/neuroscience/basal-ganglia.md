@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Direct pathway (facilitates action) and indirect pathway (inhibits action) to motor thalamus. Dopamine strengthens direct (D1) and weakens indirect (D2), enabling movement initiation.
 
+## How It's Best Learned
+Draw the circuit once, then make three copies and damage each one differently. In the first, remove the SNc dopamine input. In the second, delete the indirect-pathway striatal neurons. In the third, lesion the STN. For each copy, trace whether GPi output rises or falls and whether movement should be reduced or excessive. Compare your answers with Parkinson's disease, Huntington's chorea, and hemiballismus.
+
+## Common Misconceptions
+- The direct pathway starts with inhibitory neurons, so it must suppress movement. (Its striatal neurons inhibit GPi/SNr, which are themselves inhibitory. Inhibiting the inhibitor releases the thalamus and facilitates movement.)
+- Because dopamine excites one pathway and inhibits the other, its effects cancel out. (Both effects push the same way. Dopamine strengthens "go" and weakens "stop.")
+- Parkinson's and Huntington's disease damage unrelated systems. (They disturb the same circuit in opposite directions, too much inhibition of the thalamus in one and too little in the other.)
+- The basal ganglia deal only with movement. (Parallel loops through the basal ganglia also connect with prefrontal and limbic cortex and contribute to habits, motivation, and cognitive selection.)
+
 ## Questions
 
 ```yaml

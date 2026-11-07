@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Dopamine is released from midbrain neurons (ventral tegmental area, substantia nigra) in patterns that encode reward prediction error: increased firing to rewarding stimuli or reward-predictive cues, decreased firing when expected reward is absent. Dopaminergic projections to striatum regulate motor selection, while those to prefrontal cortex modulate cognition and motivation.
 
+## How It's Best Learned
+Draw one trial as a timeline (cue, delay, juice) and sketch dopamine firing above it at three stages. Before learning, the burst comes at the juice. After learning, it comes at the cue, and firing stays at baseline when the juice arrives. After learning with the juice withheld, firing dips at the time the juice was due. At juice time, compute received minus expected: +1, 0, and −1.
+
+## Common Misconceptions
+- Dopamine is the brain's pleasure chemical. (Dopamine neurons signal reward prediction error, the gap between what happened and what was expected. Evidence suggests that the pleasure of a reward depends more on other systems, including opioid circuits.)
+- A fully expected reward still produces a large dopamine burst. (Once a reward is predicted, its arrival leaves firing near baseline. The burst moves to the earliest cue that predicts it.)
+- All dopamine pathways do the same job. (The nigrostriatal pathway mainly supports action selection. The mesolimbic and mesocortical pathways mainly support motivation, valuation, and cognition.)
+
 ## Questions
 
 ```yaml

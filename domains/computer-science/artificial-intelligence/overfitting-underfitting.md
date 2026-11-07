@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Overfitting occurs when a model memorizes training data and fails to generalize; underfitting means the model is too simple to capture patterns. Model capacity—determined by parameters and architecture—must match problem complexity. Detecting overfitting requires separate validation data and monitoring the train-validation gap.
 
+## How It's Best Learned
+Generate about 20 noisy points from a sine curve and fit polynomials of degree 1, 3, and 15. Plot each curve over the data, then plot training and validation error against degree. The straight line misses both sets, degree 3 tracks the curve, and degree 15 bends through the noise. Repeat with 200 points to see the high-degree fit settle.
+
+## Common Misconceptions
+- Lower training error always means a better model. (Past a point, lower training error comes from fitting noise, and validation error starts to rise.)
+- Overfitting is fixed only by making the model smaller. (More data, regularization, data augmentation and early stopping can also reduce it without shrinking the model.)
+- A model with high training error is overfitting. (High training error signals underfitting; overfitting shows up as low training error with much higher validation error.)
+- Tuning many settings against the validation set gives an honest estimate of performance. (Repeated selection can overfit the validation set too, which is why a separate test set is kept aside.)
+
 ## Questions
 
 ```yaml

@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Main inhibitory transmitter. GABA_A: fast ionotropic, Cl− permeable, hyperpolarizes or shunts. GABA_B: slow metabotropic, opens K+ channels. GABAergic interneurons prevent excitotoxicity and generate rhythm.
 
+## How It's Best Learned
+Work a small Ohm's-law example of shunting. A cell at rest has 10 nS of conductance, and E_Cl equals resting potential. A 100 pA excitatory current then shifts the voltage by 100 pA ÷ 10 nS = 10 mV. Open 10 nS of GABA_A conductance and the same current gives only 100 ÷ 20 = 5 mV, with no Cl⁻ current at rest. Then redo the case with E_Cl below rest, where GABA also hyperpolarizes.
+
+## Common Misconceptions
+- GABA inhibits only by making the membrane more negative. (Opening GABA_A channels also raises membrane conductance, which shrinks the effect of excitatory input even when little net current flows.)
+- GABA_A activation always moves Cl⁻ into the cell. (The direction depends on the Cl⁻ gradient. In immature neurons with high internal Cl⁻, GABA_A activation can depolarize.)
+- Benzodiazepines open GABA_A channels by themselves. (They bind a separate site and increase how often GABA opens the channel, so GABA must be present for them to act.)
+- GABA_A and GABA_B receptors produce the same kind of inhibition. (GABA_A acts in milliseconds through a Cl⁻ channel. GABA_B acts more slowly through G-proteins, opening K+ channels and reducing transmitter release.)
+
 ## Questions
 
 ```yaml

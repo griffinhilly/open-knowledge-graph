@@ -19,7 +19,16 @@ status: validated
 # Saltatory Conduction in Myelinated Axons
 
 ## Core Idea
-Myelin insulation reduces capacitive loss; action potentials regenerate only at Nodes of Ranvier. Depolarization 'jumps' between nodes. ~50× faster than unmyelinated (~50 m/s).
+Myelin insulation reduces capacitive loss; action potentials regenerate only at Nodes of Ranvier. Depolarization 'jumps' between nodes. ~50× faster than unmyelinated axons (~50 m/s vs ~1 m/s).
+
+## How It's Best Learned
+Draw the same axon bare and wrapped in myelin, and mark where the voltage-gated Na+ channels sit. Trace current from one active spot: in the bare axon it leaks and must charge every patch, while in the myelinated axon it reaches the next node above threshold. Then strip one internode and predict slowing or block. Last, compare 1 m of travel: 1 s at 1 m/s, 20 ms at 50 m/s.
+
+## Common Misconceptions
+- The impulse jumps through the fluid outside the axon. (What jumps is the site where the action potential is regenerated. Current spreads passively along the inside of the axon from one node to the next.)
+- Myelin speeds conduction by making ion channels open faster. (Myelin raises membrane resistance and lowers capacitance. The channels sit mainly at the nodes and open at their usual speed.)
+- Neurons make their own myelin. (Myelin comes from glial cells: oligodendrocytes in the CNS and Schwann cells in the PNS.)
+- Longer internodes would always make conduction faster. (If an internode were too long, the passive current would decay below threshold before reaching the next node, and conduction would fail.)
 
 ## Questions
 

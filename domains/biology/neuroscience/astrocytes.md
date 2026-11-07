@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Glial cells surrounding synapses. Take up glutamate/GABA via transporters, preventing excitotoxicity. Release neuroactive molecules. Modulate transmission through calcium signaling. Partners in 'tripartite synapse.'
 
+## How It's Best Learned
+Draw one synapse with an astrocyte process wrapped around it, then trace two loops in different colors. The clearance loop takes glutamate into the astrocyte, converts it to glutamine, and returns it to the neuron. The signaling loop runs from transmitter binding to an astrocyte calcium rise to gliotransmitter release. Label the clearance loop in milliseconds and the calcium loop in seconds.
+
+## Common Misconceptions
+- Astrocytes are passive glue that holds neurons in place. (They clear transmitter, buffer K+, supply metabolites, and modulate synaptic transmission.)
+- Astrocytes signal by firing action potentials, like neurons. (Astrocytes signal mainly through rises in internal calcium that unfold over seconds.)
+- Astrocytes make the myelin sheath. (In the central nervous system, oligodendrocytes make myelin. Schwann cells make it in the peripheral nervous system.)
+- Astrocytes by themselves form the blood-brain barrier. (The main barrier is the tight junctions between capillary endothelial cells. Astrocyte endfeet contact the capillaries and help support the barrier.)
+
 ## Questions
 
 ```yaml

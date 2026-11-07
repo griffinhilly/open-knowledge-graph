@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The cerebellum uses a learning algorithm based on LTD at parallel fiber-Purkinje cell synapses to correct motor errors. During movement, climbing fibers signal error; when error occurs, climbing fiber activity triggers LTD at active parallel fiber synapses, adjusting cerebellar output to reduce future error. This error-correction mechanism is essential for acquiring motor skills.
 
+## How It's Best Learned
+Use prism adaptation as the worked case. A person throws darts while wearing prism goggles that shift the view sideways. The first throws miss to one side, then drift back onto target over many trials, and when the goggles come off the throws miss the other way. Map each phase onto the circuit: what the climbing fiber signals, which parallel fiber synapses undergo LTD, and how Purkinje output to the deep nuclei changes.
+
+## Common Misconceptions
+- Cerebellar damage paralyzes a limb. (The motor cortex still starts movements. Damage causes ataxia: movements are inaccurate, poorly timed, and fail to improve with practice.)
+- LTD weakens synapses, so it must undo learning. (In the cerebellum, LTD is the learning step. Weakening the inputs that were active during an error changes the Purkinje cell's output on later trials.)
+- Each Purkinje cell receives many climbing fibers, like it receives many parallel fibers. (In the adult, each Purkinje cell receives one climbing fiber and a very large number of parallel fibers.)
+- Cerebellar tremor is the same as the resting tremor of Parkinson's disease. (Cerebellar tremor appears during movement and grows as the hand nears the target. Resting tremor is typical of Parkinson's disease.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Main excitatory transmitter. AMPA: fast transmission. NMDA: coincidence detector (needs glutamate + depolarization), mediates plasticity via Ca2+. mGluRs: slow G-protein cascades.
 
+## How It's Best Learned
+Build a truth table for the NMDA receptor with two inputs, glutamate bound (yes/no) and membrane depolarized (yes/no), and two outputs, Mg²⁺ block present and Ca²⁺ entry. Make the same table for the AMPA receptor and compare. Then use both tables to explain associative pairing: a weak input alone, a strong input alone, and the two together at the same moment.
+
+## Common Misconceptions
+- Glutamate binding is enough to open the NMDA channel. (At resting potential, Mg²⁺ blocks the pore. The membrane must also be depolarized for current to flow.)
+- NMDA receptors carry most of the fast excitatory current. (AMPA receptors carry most of it. NMDA receptors are largely blocked at rest and are known mainly for their Ca²⁺ signal.)
+- All glutamate receptors are ion channels. (Metabotropic glutamate receptors are G-protein-coupled receptors that act through second messengers.)
+- More glutamate in the synapse always means better signaling. (Excess extracellular glutamate can overstimulate receptors and kill neurons, which is called excitotoxicity.)
+
 ## Questions
 
 ```yaml

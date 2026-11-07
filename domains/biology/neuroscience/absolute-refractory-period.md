@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The absolute refractory period (1–2 ms in mammalian neurons) is when no new action potential can be initiated because Na+ channels are inactivated. The relative refractory period follows, when stronger-than-normal stimuli can trigger spikes because K+ conductance is elevated and the membrane is hyperpolarized. These refractory periods set an upper limit on spike frequency and prevent backward propagation.
 
+## How It's Best Learned
+Sketch one action potential and draw two traces under it on the same time axis: the fraction of Na+ channels inactivated and the K+ conductance. Shade the absolute and relative windows. Then run a paired-pulse thought experiment: give a second stimulus at longer and longer delays after the first, and predict at each delay whether it can fire and how much current it needs.
+
+## Common Misconceptions
+- The absolute refractory period happens because the membrane is hyperpolarized. (It is caused by Na+ channel inactivation. The hyperpolarization from open K+ channels belongs to the relative refractory period.)
+- A strong enough stimulus can override any refractory period. (Only the relative period yields to stronger stimuli. During the absolute period, too few Na+ channels can open for any stimulus to trigger a spike.)
+- A neuron's real maximum firing rate equals one divided by its absolute refractory period. (That ratio gives a theoretical ceiling. Most neurons fire well below it.)
+- Refractoriness is a state of the whole neuron. (It is local to each patch of membrane. The patch just behind a moving spike is refractory while the patch ahead is ready to fire.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 MCTS builds a game tree incrementally through random simulations. Each iteration selects nodes using UCB, expands children, runs random playouts, and backpropagates results. It excels in large branching-factor games where evaluation functions are unavailable, balancing exploration and exploitation.
 
+## How It's Best Learned
+Trace a few iterations on tic-tac-toe by hand, labeling each node with wins and visits. Then compute UCB1 with C = √2 for two children of a root visited 10 times: 1 win in 2 visits scores about 2.02, while 5 wins in 8 scores about 1.38. Selection picks the less-tried move despite its lower win rate.
+
+## Common Misconceptions
+- MCTS needs a heuristic evaluation function like minimax. (Pure MCTS estimates a position's value from the results of playouts, so it can work without a hand-built evaluator.)
+- The final move should be the child with the highest UCB1 score. (UCB1 guides search inside the tree; the move played is usually the most-visited child of the root.)
+- Random playouts are too noisy to be useful. (Each playout is noisy, but averages over many playouts give usable estimates, and the tree focuses them on promising lines.)
+- MCTS must finish searching before it can recommend a move. (It is an anytime algorithm; you can stop it at any iteration and read off the current best move.)
+
 ## Questions
 
 ```yaml

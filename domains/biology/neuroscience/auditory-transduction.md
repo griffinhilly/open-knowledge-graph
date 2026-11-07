@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Hair cells in the cochlea transduce sound vibrations into neural signals through mechanically gated ion channels in stereocilia. Displacement of the basilar membrane bends the stereociliary bundle, opening cation channels that depolarize the hair cell and trigger neurotransmitter release. Place coding—where different frequencies stimulate distinct locations along the cochlea—encodes frequency information.
 
+## How It's Best Learned
+Model a hair bundle with a staircase of pencils, each tied to its taller neighbor by a thread from its tip. Tilt the bundle toward the tallest pencil and the threads tighten; tilt it back and they slacken. Map tight threads to open channels and depolarization. Then build a two-column table comparing inner and outer hair cells: number, main job, and the effect of losing them.
+
+## Common Misconceptions
+- K+ entering a cell cannot depolarize it, because K+ currents usually hyperpolarize. (The endolymph bathing the stereocilia tips is rich in K+, so opening the tip channels lets K+ flow in and depolarizes the hair cell.)
+- Bending the bundle in either direction excites the hair cell. (Deflection toward the tallest row opens channels and depolarizes. Deflection the other way closes them and hyperpolarizes.)
+- The transduction channels open through a chemical messenger. (They are pulled open directly by tension on the tip links, which is why transduction is so fast.)
+- Outer hair cells carry most of the sound signal to the brain. (Inner hair cells are the main transducers for the auditory nerve. Outer hair cells amplify and sharpen the basilar membrane's vibration.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Self-supervised learning creates training signals from unlabeled data via pretext tasks (predicting rotations, masked token reconstruction). Contrastive methods maximize agreement between augmented views of the same instance. This approach learns rich, transferable representations without manual annotation, enabling powerful transfer learning.
 
+## How It's Best Learned
+Build one pretext example by hand: from "the cat sat on the mat", hide "sat" and note that the target comes from the sentence itself. Then run a linear probe. Freeze a self-supervised pretrained encoder and a randomly initialized copy of it, train a linear classifier on a small labeled subset for each, and compare accuracy.
+
+## Common Misconceptions
+- Self-supervised learning has no training targets. (It uses an ordinary supervised loss; the targets are generated from the data instead of by human labelers.)
+- Self-supervised and semi-supervised learning are the same thing. (Semi-supervised training uses a small labeled set alongside unlabeled data, while self-supervised pretraining uses no human labels and labels usually enter at fine-tuning.)
+- Any augmentation helps contrastive learning. (Augmentations that destroy information the downstream task needs teach the model to ignore that information.)
+- Contrastive learning only needs positive pairs. (Without negatives or another safeguard, the encoder can map every input to the same vector, which makes every pair agree trivially.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Self-supervised learning creates training signals from unlabeled data via pretex
     - "They should have used contrastive learning instead of rotation prediction"
     - "They need to evaluate on the full unlabeled dataset, not just the labeled pretext examples"
   answer: 1
-  explanation: "Self-supervised learning uses pretext tasks to develop representations, not to solve the pretext task itself. A model that perfectly predicts rotations might still have learned shortcuts (e.g., texture biases) that don't generalize to semantic tasks like object detection or classification. The true measure of success is transfer performance: how well the pretrained representations fine-tune on a small labeled dataset for a real downstream task. High pretext accuracy is necessary but not sufficient — it doesn't guarantee rich, transferable representations."
+  explanation: "Self-supervised learning uses pretext tasks to develop representations, not to solve the pretext task itself. A model that perfectly predicts rotations might still have learned shortcuts (e.g., texture biases) that don't generalize to semantic tasks like object detection or classification. The true measure of success is transfer performance: how well the pretrained representations fine-tune on a small labeled dataset for a real downstream task. High pretext accuracy is not sufficient — it doesn't guarantee rich, transferable representations."
 
 - question: "Why are augmentations (random cropping, color jitter, blurring) central to contrastive self-supervised learning?"
   type: multiple-choice

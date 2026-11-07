@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Seq2seq models encode variable-length inputs and decode to variable-length outputs. Attention allows decoders to focus on relevant input parts. Applications include translation, summarization, and question answering. Beam search improves decoding quality.
 
+## How It's Best Learned
+Work a two-step decode by hand. The first token is A with probability 0.6 or B with 0.4. After A the best next token has probability 0.4, and after B it has 0.9. Greedy picks A and ends at 0.6 × 0.4 = 0.24. A beam of width 2 keeps both and finds B's path at 0.4 × 0.9 = 0.36. Then plot attention weights from a trained translation model.
+
+## Common Misconceptions
+- The decoder sees the correct previous words at test time, as in training. (Training often feeds the true previous token, called teacher forcing, but at test time the decoder consumes its own predictions, so early mistakes can carry forward.)
+- The output has one token for each input token. (The decoder runs until it emits an end-of-sequence token, so output length is not tied to input length.)
+- A wider beam always gives better translations. (Wider beams tend to find higher-probability sequences, but these can be shorter or blander, and quality can drop at large widths.)
+- With attention, the encoder no longer needs to summarize the input. (Attention reads the encoder's hidden states at every position, so the encoder still has to compute a useful state for each token.)
+
 ## Questions
 
 ```yaml
@@ -36,15 +45,15 @@ Seq2seq models encode variable-length inputs and decode to variable-length outpu
   answer: 1
   explanation: "The fixed-size context vector is the architectural bottleneck. Regardless of input length, the encoder must compress everything into one dense vector — a short sentence and a long paragraph must both fit into the same dimensionality. For long inputs, details inevitably get lost. This is the exact problem attention mechanisms solve by letting the decoder access all encoder hidden states, not just the final one."
 
-- question: "During decoding, beam search with width k=5 is used instead of greedy decoding. Which best describes what beam search guarantees?"
+- question: "During decoding, beam search with width k=5 is used instead of greedy decoding. Which best describes what beam search does and does not guarantee?"
   type: multiple-choice
   options:
     - "It finds the globally optimal output sequence with probability 1"
-    - "It finds an output sequence at least as good as greedy decoding, but the global optimum is not guaranteed"
+    - "It keeps the k best partial sequences at each step and usually beats greedy decoding, but the global optimum is not guaranteed"
     - "It samples k diverse outputs randomly, improving expected quality"
     - "It guarantees the highest-probability individual token at every step"
   answer: 1
-  explanation: "Beam search maintains the top-k partial sequences at each step and selects the highest-scoring complete sequence. It is strictly better than greedy decoding (k=1) because it considers more candidates, but it does not exhaustively search all possible outputs. The global optimum can still be missed if it was never in the beam. Beam search is a practical approximation, not an exact algorithm."
+  explanation: "Beam search maintains the top-k partial sequences at each step and selects the highest-scoring complete sequence. It usually beats greedy decoding (k=1) because it considers more candidates, though even that is not guaranteed: the greedy path can drop out of the beam. It does not exhaustively search all possible outputs. The global optimum can still be missed if it was never in the beam. Beam search is a practical approximation, not an exact algorithm."
 
 - question: "In a seq2seq model without attention, the decoder can primarily use information about the first few input tokens because LSTM hidden states decay over time."
   type: true-false

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 After reaching peak depolarization, the action potential repolarizes as voltage-gated Na+ channels inactivate while K+ channels (which activated more slowly) reach peak conductance, driving outward K+ current. The delayed peak of K+ conductance often causes undershoot—hyperpolarization beyond resting potential—before the membrane returns to baseline.
 
+## How It's Best Learned
+Draw the voltage trace, then draw Na+ conductance and K+ conductance against the same time axis below it. Mark where K+ conductance passes Na+ conductance and where the voltage crosses resting potential while K+ conductance is still high. Use the sketch to predict two changes: slower K+ activation widens the spike, and removing Na+ inactivation leaves the membrane stuck depolarized.
+
+## Common Misconceptions
+- The Na+/K+ pump causes the undershoot. (The undershoot comes from K+ channels that are still open, which pull the membrane toward the K+ equilibrium potential. The pump is far too slow to shape a single spike.)
+- K+ channels wait until Na+ channels have shut before they start to open. (Both respond to the same depolarization from the start. K+ channels activate more slowly, so their conductance peaks later.)
+- An inactivated Na+ channel is just a closed channel. (Inactivation is a separate state in which the pore is blocked. The channel cannot reopen until the membrane repolarizes and it recovers to the closed state.)
+
 ## Questions
 
 ```yaml

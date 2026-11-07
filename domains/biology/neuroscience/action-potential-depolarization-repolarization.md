@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Depolarization (Na+ influx toward +30 mV), repolarization (K+ efflux, Na+ inactivation), afterhyperpolarization (delayed K+ closure). All-or-none: threshold crossed triggers full action potential.
 
+## How It's Best Learned
+Draw the voltage trace and label each phase with the channel that dominates and the direction ions move. Then test the labels with drug predictions. Tetrodotoxin blocks voltage-gated Na+ channels, so ask what happens to the rising phase. Tetraethylammonium blocks many K+ channels, so ask what happens to repolarization and spike width.
+
+## Common Misconceptions
+- The Na+/K+ pump repolarizes the membrane after each spike. (Repolarization comes from Na+ channel inactivation and K+ efflux through voltage-gated channels. The pump works on a slower timescale and maintains gradients over many spikes.)
+- An action potential moves so many ions that it changes the concentrations inside and outside the cell. (Only a tiny fraction of the ions cross during one spike, so the concentrations stay nearly the same.)
+- A stronger stimulus produces a taller action potential. (Above threshold, the spike runs to about the same amplitude. Stronger input changes how often the neuron fires.)
+- Na+ channels repolarize the cell by simply closing again. (They enter an inactivated state that differs from the resting closed state, and K+ efflux drives the voltage back down.)
+
 ## Questions
 
 ```yaml

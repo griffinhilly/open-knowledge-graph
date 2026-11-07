@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 RNNs process sequences maintaining hidden states updated at each time step. Information propagates temporally enabling sequence modeling. Backpropagation through time (BPTT) unfolds the network across time but suffers from vanishing/exploding gradients.
 
+## How It's Best Learned
+Unroll a scalar linear RNN, h(t) = w · h(t−1) + x(t), for 10 steps on paper. The derivative of h(10) with respect to h(0) is w¹⁰. With w = 0.5 that is about 0.001, and with w = 1.5 it is about 58. Then train a small RNN to recall a token from 5 steps back and then 50 steps back, and compare.
+
+## Common Misconceptions
+- Each time step has its own weights. (The same weight matrices are reused at every step, which is why one network handles sequences of any length.)
+- The hidden state stores the whole input history exactly. (It is a fixed-size summary, so older details get compressed or overwritten.)
+- Gradient clipping solves the RNN gradient problem. (Clipping limits exploding gradients but does nothing for vanishing ones; gated cells such as LSTM and GRU target those.)
+- An unrolled RNN is a different network from the recurrent one. (Unrolling is a way to draw and differentiate the same network; every copy shares the same parameters.)
+
 ## Questions
 
 ```yaml

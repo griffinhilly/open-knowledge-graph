@@ -27,6 +27,12 @@ Named entity recognition identifies and classifies named entities (people, organ
 ## How It's Best Learned
 Implement NER using BiLSTM-CRF and compare with transformer-based models (BERT fine-tuned), observing how architectural differences affect recognition accuracy and speed.
 
+## Common Misconceptions
+- NER can be done by looking words up in a list of known names. (The same word can be a person, place or organization depending on context, and new names appear constantly, so context-based models are needed.)
+- Token-level accuracy is a good measure of NER quality. (Most tokens are O, so a model can score high per token while missing entities; entity-level precision, recall and F1 are the usual measures.)
+- Each token's label can be chosen independently. (Labels depend on their neighbors, as in an I-PER needing a preceding B-PER or I-PER; a CRF or similar decoder enforces this.)
+- Capitalized words are entities and lowercase words are not. (Sentence-initial words are capitalized, and entities in informal text or many languages lack capitals.)
+
 ## Questions
 
 ```yaml

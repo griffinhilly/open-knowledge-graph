@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Lasting increase in synaptic strength from high-frequency stimulation. Ca2+ influx through NMDA receptors activates kinases (CaMKII) that insert AMPA receptors on postsynaptic membrane.
 
+## How It's Best Learned
+Walk through a recording experiment. Record baseline EPSCs at a hippocampal synapse, deliver a high-frequency train, and keep recording for an hour. Then predict two variants: an NMDA receptor blocker applied only during the train, and the same blocker applied only after LTP is established. The first should prevent LTP. The second should leave it in place, because AMPA receptors carry the larger response.
+
+## Common Misconceptions
+- After LTP, the extra current flows through NMDA receptors. (NMDA receptors trigger LTP by admitting Ca²⁺. The stronger response is carried mainly by more AMPA receptors, and by AMPA receptors with higher conductance.)
+- Glutamate binding is what removes the Mg²⁺ block. (Glutamate binding is required, but Mg²⁺ leaves the pore only when the postsynaptic membrane is depolarized.)
+- LTP strengthens every synapse on the stimulated neuron. (LTP is input-specific. Mainly the synapses that were active during the depolarization are strengthened, and inactive inputs on the same cell stay largely unchanged.)
+- LTP and memory are the same thing. (LTP is a synaptic change that is widely thought to support memory. Linking it to a particular memory takes further evidence, such as blocking LTP and testing learning.)
+
 ## Questions
 
 ```yaml

@@ -26,10 +26,19 @@ status: validated
 ## Core Idea
 The hippocampus is critical for forming declarative memories (facts and events) and for spatial representation. Hippocampal place cells fire at specific locations, and their ensemble activity creates a cognitive map of space. During sleep, hippocampal activity replays experiences, gradually transferring them to cortex for long-term storage. Damage impairs new memory formation while sparing older, consolidated memories.
 
+## How It's Best Learned
+Use H.M.'s case to sort four tasks into "spared" and "lost": recalling a childhood home, practicing mirror-tracing, naming today's breakfast, and learning a new route. Then draw a timeline for one memory, from encoding through several nights of sleep to months later. Mark the hippocampus-cortex links at each point, and predict what a lesion at each point would spare.
+
+## Common Misconceptions
+- The hippocampus is where long-term memories are permanently kept. (In the consolidation model, the hippocampus links the cortical pieces of a new memory. Over time the cortex comes to hold the memory with less need for the hippocampus.)
+- Hippocampal damage wipes out all memory. (Older, consolidated memories and motor skills are largely spared. The main loss is the ability to form new declarative memories.)
+- Place cells work like a GPS that reports fixed world coordinates. (Place fields belong to a particular environment. In a different environment the same cells can fire in new places or fall silent, which is called remapping.)
+- Sleep replay plays an experience back at its original speed. (Replay during sharp-wave ripples is compressed in time, so a place-cell sequence that took seconds during running repeats in a much shorter burst.)
+
 ## Questions
 
 ```yaml
-- question: "Patient H.M. had both hippocampi surgically removed. Which of the following abilities would you expect him to RETAIN?"
+- question: "Patient H.M. had large parts of both hippocampi and nearby medial temporal lobe tissue surgically removed. Which of the following abilities would you expect him to RETAIN?"
   type: multiple-choice
   options:
     - "Remembering what he ate for breakfast that morning"
@@ -67,7 +76,7 @@ The hippocampus is critical for forming declarative memories (facts and events) 
 
 ## Explainer
 
-The hippocampus is perhaps the most studied structure in memory neuroscience, and understanding it begins with a famous clinical case. Patient H.M. had both hippocampi surgically removed to treat epilepsy in 1953. The seizures improved, but H.M. was left with a devastating deficit: he could no longer form new conscious memories of facts or events — a condition called **anterograde amnesia**. Yet he could still recall childhood memories, learn new motor skills, and carry on a normal conversation (as long as it lasted less than about 30 seconds). This dissociation revealed that the hippocampus is essential for *forming* new **declarative memories** (facts and episodes) but not for storing them permanently or for other memory types. The prerequisite concept of LTP provides the synaptic mechanism: the rapid, associative strengthening of connections in hippocampal circuits is what allows new experiences to be encoded quickly.
+The hippocampus is perhaps the most studied structure in memory neuroscience, and understanding it begins with a famous clinical case. Patient H.M. had large parts of both hippocampi and nearby medial temporal lobe tissue surgically removed to treat epilepsy in 1953. The seizures improved, but H.M. was left with a devastating deficit: he could no longer form new conscious memories of facts or events — a condition called **anterograde amnesia**. Yet he could still recall childhood memories, learn new motor skills, and carry on a normal conversation (as long as it lasted less than about 30 seconds). This dissociation revealed that the hippocampus is essential for *forming* new **declarative memories** (facts and episodes) but not for storing them permanently or for other memory types. The prerequisite concept of LTP provides the synaptic mechanism: the rapid, associative strengthening of connections in hippocampal circuits is what allows new experiences to be encoded quickly.
 
 The hippocampus does not store memories the way a hard drive stores files. Instead, it acts more like an index or a fast-learning buffer. When you experience an event, a sparse pattern of hippocampal neurons fires to represent the conjunction of sensory details — what you saw, heard, felt, and where you were. This pattern is linked to the distributed cortical areas that processed each sensory modality. Retrieving the memory means reactivating the hippocampal index pattern, which in turn reactivates the cortical representations. **Memory consolidation** is the gradual process by which the cortex learns these associations directly, eliminating the need for the hippocampal index. This is why H.M. retained old memories: they had already been consolidated to cortex before his surgery. It also explains the temporal gradient of amnesia seen in hippocampal damage — recent memories are most vulnerable because they still depend on the hippocampal trace.
 

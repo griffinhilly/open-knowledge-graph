@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 M1 neurons tuned to movement direction and parameters. Ramping activity precedes movement. Population decoding reveals movement intent. Projects to spinal motor neurons and brainstem.
 
+## How It's Best Learned
+Work a population vector by hand. Give four cells preferred directions of right, up, left, and down, firing 30, 20, 10, and 0 spikes/s. Add each direction weighted by its rate: x = 30 − 10 = 20 and y = 20 − 0 = 20, so the vector points up and to the right at 45°. Then delete the left cell and recompute: (30, 20), about 34°, still up and to the right.
+
+## Common Misconceptions
+- Each M1 neuron codes one direction and stays silent for the others. (Tuning is broad. A cell fires for many directions, most strongly for its preferred one, and the population sets the movement.)
+- M1 becomes active only when the movement starts. (Activity ramps up hundreds of milliseconds before the movement, during preparation.)
+- Each M1 neuron controls a single muscle. (Many M1 neurons influence several muscles, and each muscle receives input from a spread of M1 sites.)
+
 ## Questions
 
 ```yaml

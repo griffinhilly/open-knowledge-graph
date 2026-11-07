@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Lasting decrease from low-frequency stimulation. Moderate Ca2+ elevation activates phosphatases (calcineurin) that remove AMPA receptors, weakening transmission.
 
+## How It's Best Learned
+Draw a graph with postsynaptic Ca²⁺ level on the x-axis and change in synaptic strength on the y-axis. Low Ca²⁺ gives no change, moderate Ca²⁺ gives LTD, and high Ca²⁺ gives LTP. Place 1 Hz stimulation for several minutes and a high-frequency burst on the curve. Then predict what blocking NMDA receptors, or blocking calcineurin, does to each protocol.
+
+## Common Misconceptions
+- LTD is just LTP wearing off. (LTD is an active process with its own trigger and enzymes. It can push a synapse below its starting strength.)
+- LTD happens when the synapse gets no calcium. (NMDA-dependent LTD needs a moderate Ca²⁺ rise. Blocking NMDA receptors prevents it, as it prevents LTP.)
+- Weakening synapses is a kind of damage. (LTD carries information too. In the cerebellum it is linked to motor learning, and in development it helps remove poorly matched connections.)
+- LTD works by cutting glutamate release. (The canonical form is postsynaptic: AMPA receptors are removed from the membrane. Some presynaptic forms exist at particular synapses.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ Lasting decrease from low-frequency stimulation. Moderate Ca2+ elevation activat
 - question: "LTD weakens synapses by reducing glutamate release from the presynaptic terminal."
   type: true-false
   answer: false
-  explanation: "LTD is primarily a postsynaptic phenomenon. The weakening occurs through AMPA receptor internalization (endocytosis) at the postsynaptic membrane — fewer receptors means smaller electrical responses to the same amount of glutamate. Glutamate release from the presynaptic terminal is not reduced. This distinction matters: LTD changes the postsynaptic sensitivity to neurotransmitter, not the amount of neurotransmitter released. (Some presynaptic forms of LTD do exist, particularly at specific synapses, but the canonical NMDA-dependent cerebellar and hippocampal LTD is postsynaptic.)"
+  explanation: "LTD is primarily a postsynaptic phenomenon. The weakening occurs through AMPA receptor internalization (endocytosis) at the postsynaptic membrane — fewer receptors means smaller electrical responses to the same amount of glutamate. Glutamate release from the presynaptic terminal is not reduced. This distinction matters: LTD changes the postsynaptic sensitivity to neurotransmitter, not the amount of neurotransmitter released. (Some presynaptic forms of LTD do exist, particularly at specific synapses, but the canonical forms of cerebellar and hippocampal LTD are postsynaptic.)"
 
 - question: "Explain why a brain that could only undergo LTP — but not LTD — would have severely impaired learning ability."
   type: short-answer

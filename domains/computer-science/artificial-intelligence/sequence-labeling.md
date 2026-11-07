@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Sequence labeling assigns labels to each element in a sequence (part-of-speech tagging, named entity recognition). Conditional Random Fields (CRFs) model label dependencies, capturing that consecutive labels influence each other. As discriminative models, CRFs typically outperform generative HMMs for sequence labeling tasks.
 
+## How It's Best Learned
+Score every tagging of "dogs bark" by hand with tags N and V. Give weight 1 to "ends in -s" with N, 1 to "bark" with V, and 2 to the transition N→V. Then NN, NV, VN and VV score 1, 4, 0 and 1. Exponentiate and normalize, and NV gets probability about 0.89. Then find the same best path with Viterbi.
+
+## Common Misconceptions
+- Picking the most likely label at each token gives the best sequence. (Choosing labels one at a time can produce invalid combinations such as O followed by I-PER; a CRF scores whole sequences.)
+- A classic CRF learns its own features. (It learns weights for feature functions that someone defines; in neural taggers the network supplies features and the CRF layer scores label transitions.)
+- Normalizing over all label sequences means training has to list every sequence. (The forward algorithm computes that sum by dynamic programming in time linear in the sentence length.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Sequence labeling assigns labels to each element in a sequence (part-of-speech t
 - question: "Both Hidden Markov Models and linear-chain CRFs use the Viterbi algorithm to find the most probable label sequence at inference time."
   type: true-false
   answer: true
-  explanation: "The Viterbi algorithm is a dynamic programming approach that efficiently finds the most probable path through a sequence of states or labels — it applies to any model where the score of a label sequence decomposes into local scores at each position and at each adjacent pair. Both HMMs and linear-chain CRFs have this factorization structure, so Viterbi works for both. The partition function (for training) is computed with the forward algorithm in both cases. The algorithms are shared; the difference is what is being computed — joint probability in HMMs, conditional probability in CRFs."
+  explanation: "The Viterbi algorithm is a dynamic programming approach that efficiently finds the most probable path through a sequence of states or labels — it applies to any model where the score of a label sequence decomposes into local scores at each position and at each adjacent pair. Both HMMs and linear-chain CRFs have this factorization structure, so Viterbi works for both. The forward algorithm is shared too: in an HMM it computes the likelihood P(x), and in a CRF it computes the partition function needed for training. The algorithms are shared; the difference is what is being computed — joint probability in HMMs, conditional probability in CRFs."
 
 - question: "A CRF's main advantage over an HMM is that it captures label-to-label dependencies that HMMs fundamentally cannot model."
   type: true-false
@@ -68,4 +76,4 @@ HMMs handle these dependencies by modeling the joint probability P(observations,
 
 **Conditional Random Fields (CRFs)** solve this by modeling the conditional probability P(labels | observations) directly, without modeling how observations are generated. This discriminative approach means CRFs can incorporate arbitrary **feature functions** that examine any part of the input sequence — the current word, neighboring words, capitalization patterns, suffixes, prefixes — without worrying about their joint distribution. A linear-chain CRF defines a score for each label sequence as a weighted sum of feature functions evaluated at each position and each pair of adjacent labels, then normalizes over all possible label sequences to produce a valid probability distribution.
 
-Training a CRF means finding feature weights that maximize the conditional likelihood of the correct label sequences in the training data. Inference — finding the most probable label sequence for a new input — uses the **Viterbi algorithm**, the same dynamic programming approach you learned for HMMs. The partition function (normalizing constant) is computed with the **forward algorithm**, again borrowed from HMMs. The algorithmic machinery is familiar; the difference is entirely in what is being modeled. Because CRFs are discriminative and feature-rich, they consistently outperform HMMs on tasks like POS tagging and NER. Modern systems often combine a neural network (BiLSTM or Transformer) to produce contextualized features with a CRF layer on top to enforce label consistency — getting the best of learned representations and structured prediction.
+Training a CRF means finding feature weights that maximize the conditional likelihood of the correct label sequences in the training data. Inference — finding the most probable label sequence for a new input — uses the **Viterbi algorithm**, the same dynamic programming approach you learned for HMMs. The partition function (normalizing constant) is computed with the **forward algorithm**, again borrowed from HMMs. The algorithmic machinery is familiar; the difference is entirely in what is being modeled. Because CRFs are discriminative and feature-rich, they typically outperform HMMs on tasks like POS tagging and NER. Modern systems often combine a neural network (BiLSTM or Transformer) to produce contextualized features with a CRF layer on top to enforce label consistency — getting the best of learned representations and structured prediction.

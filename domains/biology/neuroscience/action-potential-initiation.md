@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 When membrane potential depolarizes past threshold (typically around −50 mV), voltage-gated Na+ channels open faster than K+ channels, creating a positive feedback loop where inward Na+ current further depolarizes the membrane. This regenerative depolarization is the essence of excitability: subthreshold stimuli produce no action potential, while suprathreshold stimuli trigger a full stereotyped spike regardless of stimulus magnitude.
 
+## How It's Best Learned
+Make a current-balance sketch. For voltages from −70 mV to −40 mV, draw the inward Na+ current and the outward K+ and leak current on the same axes. Threshold is where the net current turns inward. Then predict the response to stimuli at half, 0.9 times, 1.1 times, and twice threshold, and check each answer against the all-or-none rule.
+
+## Common Misconceptions
+- Threshold is a fixed voltage built into the Na+ channel. (Threshold is the voltage where inward Na+ current overcomes the outward currents. It can shift with channel availability and recent activity.)
+- Below threshold, no Na+ channels open. (Some Na+ channels open with any depolarization. Below threshold, their current is outweighed by outward K+ leak current, so the membrane returns to rest.)
+- A stimulus twice as strong as threshold produces a spike twice as large. (Once threshold is crossed, the spike has a stereotyped size. Stronger input raises firing rate.)
+- Action potentials usually start in the dendrites, where the synapses are. (In most neurons, synaptic potentials spread to the axon initial segment, where dense Na+ channels make it the usual initiation site.)
+
 ## Questions
 
 ```yaml
@@ -74,4 +83,4 @@ Imagine a neuron sitting at rest at −70 mV. A small excitatory input depolariz
 
 The **all-or-none principle** follows directly from this positive feedback loop. There is no such thing as a half-sized action potential. Either the stimulus is too weak to reach threshold — in which case the membrane simply relaxes back to rest — or it crosses threshold and the full regenerative cycle fires. A stimulus twice as strong as threshold does not produce a spike twice as large; it produces the same stereotyped spike. This is analogous to lighting a match: you either generate enough friction to ignite it or you don't, but once lit, the flame doesn't burn hotter because you struck harder. Neurons encode information not by varying spike amplitude but by varying **firing rate** — the number of spikes per second.
 
-The site where action potentials typically initiate is the **axon initial segment** (also called the axon hillock region), where voltage-gated Na⁺ channels are packed at especially high density. Synaptic inputs arriving at dendrites and the soma produce graded potentials that spread passively — decreasing with distance, as predicted by the Goldman equation you studied. These graded potentials summate at the axon initial segment, and if their combined effect crosses threshold there, the action potential fires and propagates down the axon. This spatial arrangement means the axon initial segment acts as the neuron's decision point: a final integrator that converts the analog sum of thousands of synaptic inputs into a discrete, all-or-none digital output.
+The site where action potentials typically initiate is the **axon initial segment** (also called the axon hillock region), where voltage-gated Na⁺ channels are packed at especially high density. Synaptic inputs arriving at dendrites and the soma produce graded potentials that spread passively, decreasing with distance. These graded potentials summate at the axon initial segment, and if their combined effect crosses threshold there, the action potential fires and propagates down the axon. This spatial arrangement means the axon initial segment acts as the neuron's decision point: a final integrator that converts the analog sum of thousands of synaptic inputs into a discrete, all-or-none digital output.

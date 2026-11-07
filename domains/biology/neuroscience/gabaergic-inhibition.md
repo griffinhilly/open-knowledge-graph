@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 GABA (gamma-aminobutyric acid) is the primary inhibitory neurotransmitter in the brain, released by interneurons to hyperpolarize postsynaptic neurons and reduce firing. GABAergic circuits provide lateral inhibition that sharpens sensory contrast, temporal gating of inputs, and feedback stabilization of network activity.
 
+## How It's Best Learned
+Draw the lateral, feedforward, and feedback motifs side by side and label the question each answers: where, when, or how much. Then compute lateral inhibition on a row of seven cells with inputs 2, 2, 2, 6, 2, 2, 2. Each output equals the input minus 0.25 times the sum of its two neighbors' inputs. The middle three become 0, 5, 0, so the peak stands out more.
+
+## Common Misconceptions
+- Inhibition only turns overall activity down. (Its wiring patterns shape activity: lateral inhibition sharpens maps, feedforward inhibition sets timing windows, and feedback inhibition limits population firing.)
+- Lateral inhibition makes the most active cell fire harder. (It mainly suppresses the neighbors. The peak cell may drop a little too, but the difference between it and its neighbors grows.)
+- All GABAergic interneurons do the same thing. (Subtypes target different parts of a principal neuron, such as the soma, the axon initial segment, or the dendrites, and each has a distinct effect.)
+
 ## Questions
 
 ```yaml

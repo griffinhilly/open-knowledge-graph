@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Learns to cancel prediction errors through LTD at parallel fiber-Purkinje synapse. Climbing fibers carry error; LTD updates cerebellar output to match predicted outcomes.
 
+## How It's Best Learned
+Work through adaptation of the vestibulo-ocular reflex, which turns the eyes against a head turn to keep the image still. Magnifying glasses make the image slip on every turn, and over days the reflex grows stronger. Write out one trial step by step: head turn, image slip, climbing fiber signal, LTD at the active parallel fiber synapses, changed Purkinje output. Then say what the model predicts if LTD is blocked.
+
+## Common Misconceptions
+- The cerebellum only fixes errors after they happen, like a thermostat. (With practice, it learns predictions that adjust the motor command before the error occurs. This is why skilled movements become smooth.)
+- Cerebellar learning works mainly by strengthening synapses, as in the hippocampus. (The classic cerebellar learning rule is LTD at parallel fiber synapses that are active when the climbing fiber fires, though other plasticity sites exist in the circuit.)
+- The cerebellum has no role outside movement. (Evidence suggests it also contributes to timing, language, and some cognitive and emotional functions.)
+
 ## Questions
 
 ```yaml

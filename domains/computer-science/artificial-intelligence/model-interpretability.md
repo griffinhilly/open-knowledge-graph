@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Model interpretability answers why models make specific predictions, enabling debugging, building trust, and meeting regulatory requirements. Approaches include saliency maps (highlighting important input regions), attention visualization, and feature importance measures. Both global (model-wide) and local (per-prediction) explanations are valuable.
 
+## How It's Best Learned
+Train an image classifier on a dataset where you have planted a shortcut, such as a small colored square that appears only in one class. Then compute a saliency map and check whether it points at the square or at the object. Comparing two methods on the same prediction shows how explanations can disagree.
+
+## Common Misconceptions
+- If a saliency map highlights the right region, the model must be reasoning correctly. (A map can look plausible and still miss what drives the output, so explanations need checks against known ground truth.)
+- High attention weight on a token means that token caused the prediction. (Attention shows where information was mixed in one layer; later layers can transform or discount it.)
+- A global feature-importance ranking explains each individual prediction. (A feature that matters on average can be irrelevant for a given input, which is why local explanations exist.)
+
 ## Questions
 
 ```yaml

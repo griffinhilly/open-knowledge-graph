@@ -31,6 +31,12 @@ Multilayer perceptrons stack fully-connected layers with nonlinear activations (
 ## How It's Best Learned
 Train MLPs on XOR and other nonlinear problems to understand why hidden layers are necessary, then observe how depth affects learning efficiency.
 
+## Common Misconceptions
+- Adding more layers adds power even without activation functions. (Stacked linear layers collapse into one affine map, so the network still draws only linear boundaries.)
+- The universal approximation theorem means a single hidden layer is all you need in practice. (The theorem shows a wide enough layer exists; it does not bound how many neurons that takes or say training will find it.)
+- A network that fits its training data well will generalize. (A large MLP can memorize the training set and still perform poorly on new data.)
+- Weights can all start at zero. (Identical starting weights give hidden units identical gradients, so they stay copies of each other; random initialization breaks this symmetry.)
+
 ## Questions
 
 ```yaml

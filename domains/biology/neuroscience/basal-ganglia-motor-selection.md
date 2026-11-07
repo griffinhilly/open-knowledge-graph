@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The basal ganglia (striatum, globus pallidus, substantia nigra) form interconnected loops that select which motor program to execute and suppress unwanted actions. Dopamine in the striatum modulates the balance between direct (movement-facilitating) and indirect (movement-inhibiting) pathways; loss of dopamine in Parkinson's disease tips the balance toward inhibition, causing bradykinesia and rigidity.
 
+## How It's Best Learned
+Draw the circuit and put a + or − on every arrow: cortex to striatum +, striatum to GPi −, striatum to GPe −, GPe to STN −, STN to GPi +, GPi to thalamus −. Multiply the signs along each route to get its net effect on the thalamus. The direct route comes out +, the indirect route −. Then remove dopamine and predict which route gains the upper hand.
+
+## Common Misconceptions
+- The basal ganglia send the commands that make muscles move. (They gate movement. They release the thalamus from inhibition for the chosen action and keep other actions suppressed.)
+- The output nuclei are quiet at rest and switch on to allow movement. (GPi and SNr fire at high rates at rest. Movement requires reducing that output.)
+- Dopamine excites every striatal neuron. (It excites direct-pathway neurons through D1 receptors and inhibits indirect-pathway neurons through D2 receptors.)
+- Parkinsonian slowness comes from weak muscles or a weak motor cortex. (In the direct/indirect model, it comes from excess inhibition of the thalamus, so the gate stays mostly closed.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ The basal ganglia (striatum, globus pallidus, substantia nigra) form interconnec
 - question: "Why is Parkinson's disease best understood as a problem of excessive inhibition rather than a simple loss of motor drive, and what happens to the balance of direct and indirect pathways when dopamine is depleted?"
   type: short-answer
   answer: "In Parkinson's disease, the loss of dopaminergic neurons in the substantia nigra pars compacta disrupts the balance between the basal ganglia's two pathways. Without dopamine: the direct pathway (which inhibits GPi/SNr and releases the thalamus) is weakened, and the indirect pathway (which ultimately excites GPi/SNr and strengthens thalamic suppression) is disinhibited. The net result is that GPi/SNr fire excessively, imposing too much inhibition on the thalamus, which cannot adequately activate motor cortex. Patients cannot easily initiate or sustain movement not because the motor cortex or muscles are weak, but because the brake is stuck on — the gating system defaults to suppression."
-  explanation: "Understanding Parkinson's as a gating failure rather than a motor weakness explains why treatments (dopamine precursors like L-DOPA, D2 antagonists, deep brain stimulation of STN) target the basal ganglia circuit rather than the motor cortex or neuromuscular junction. It also explains why dyskinesias (excess involuntary movements) can be a side effect of too much dopamine replacement — the gate swings too far the other way."
+  explanation: "Understanding Parkinson's as a gating failure rather than a motor weakness explains why treatments (dopamine precursors like L-DOPA, D2 agonists, deep brain stimulation of STN) target the basal ganglia circuit rather than the motor cortex or neuromuscular junction. It also explains why dyskinesias (excess involuntary movements) can be a side effect of too much dopamine replacement — the gate swings too far the other way."
 ```
 
 ## Explainer

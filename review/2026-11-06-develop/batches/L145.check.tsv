@@ -1,0 +1,66 @@
+domains/computer-science/artificial-intelligence/activation-functions.md	how	4	0	ok	0.25^10 ~ 9.5e-7 verified
+domains/computer-science/artificial-intelligence/activation-functions.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/active-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/active-learning.md	mis	8	0	ok	note (old, left): Q3 T/F says active learning cannot start without a labeled seed set, but cold-start query methods exist; Explainer "10-100x fewer labels" is an overclaim
+domains/computer-science/artificial-intelligence/active-learning.md	old:q:4:explanation	1	1	fixed	invented terms "query by committee bias"/"boundary obsession" (query-by-committee is a different strategy) replaced with "a form of sampling bias"
+domains/computer-science/artificial-intelligence/actor-critic-methods.md	how	4	0	ok	advantage 1.7 and target 3.7 verified
+domains/computer-science/artificial-intelligence/actor-critic-methods.md	mis	8	0	ok	note: shared-body bullet is true; Explainer calls the critic "a separate value function network" (mild tension, left)
+domains/computer-science/artificial-intelligence/actor-critic-methods.md	old:q:4:answer	1	1	fixed	"The raw reward is used instead of raw reward" -> "The advantage is used instead of raw reward"
+domains/computer-science/artificial-intelligence/adversarial-examples-robustness.md	mis	8	0	ok	note (old, left): Q3 explanation calls the robustness-accuracy tradeoff "fundamental", which is contested
+domains/computer-science/artificial-intelligence/anomaly-detection.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/anomaly-detection.md	mis	8	0	ok	note (old, left): Core Idea lists isolation forests as a "statistical" method
+domains/computer-science/artificial-intelligence/astar-search-algorithm.md	how	4	0	ok	traced: S-A-G cost 4; with h(A)=10, G popped via B at cost 5
+domains/computer-science/artificial-intelligence/astar-search-algorithm.md	mis	8	0	ok	note (old, left): Q4 explanation says a perfect heuristic expands only optimal-path nodes; ignores ties between equal-cost paths
+domains/computer-science/artificial-intelligence/attention-mechanisms.md	how	4	0	ok	weights 0.576/0.284/0.140 verified
+domains/computer-science/artificial-intelligence/attention-mechanisms.md	mis	8	0	ok	note (old, left): Q4 and Explainer say each head uses d_k/h dims; in the standard notation d_k already equals d_model/h
+domains/computer-science/artificial-intelligence/autoencoders-unsupervised.md	mis	8	0	ok	note: overcomplete-code bullet is correct, but old Q3 explanation and Explainer call the bottleneck essential (left)
+domains/computer-science/artificial-intelligence/backtracking-search-csp.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/batch-normalization.md	mis	8	0	ok	note (old, left): Q3 says BN "cannot" reduce capacity; gamma=sigma recovery is only approximate since sigma varies by batch
+domains/computer-science/artificial-intelligence/bayesian-networks-inference.md	how	4	0	ok	P(W)=0.28, 0.2/0.28=0.714, P(R|W,S)=0.2 verified
+domains/computer-science/artificial-intelligence/bayesian-networks-inference.md	mis	8	1	fixed	explaining-away bullet stated as absolutes ("makes" dependent, "lowers"); softened to "can make" and "in the usual case"
+domains/computer-science/artificial-intelligence/bayesian-networks-inference.md	old:q:4:answer	1	1	fixed	Flu/Allergies -> Cough called "a common-cause structure"; it is a common-effect (collider) structure
+domains/computer-science/artificial-intelligence/bayesian-optimization.md	how	3	0	ok	x sin x peaks near 2.03 (1.82) and 7.98 (7.92) verified
+domains/computer-science/artificial-intelligence/bayesian-optimization.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/belief-propagation-algorithm.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/capsule-networks.md	how	4	0	ok	squash lengths 25/26 and 0.2 verified
+domains/computer-science/artificial-intelligence/capsule-networks.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/classification-metrics.md	how	5	0	ok	acc 0.95, P 0.80, R 0.50, F1 0.615 verified
+domains/computer-science/artificial-intelligence/classification-metrics.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/classification-metrics.md	old:core	1	1	fixed	"Precision measures false positive rate" is false (FPR = FP/(FP+TN)); now "Precision penalizes false positives; recall penalizes false negatives"
+domains/computer-science/artificial-intelligence/collaborative-filtering.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/collaborative-filtering.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/confusion-matrix.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/confusion-matrix.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/confusion-matrix.md	old:q:2:question	1	1	fixed	garbled "where primarily 1% of transactions" -> "where 1% of transactions"
+domains/computer-science/artificial-intelligence/confusion-matrix.md	old:q:4:answer	1	1	fixed	precision described as "measuring the false alarm rate" (that is FPR); now "showing how many alarms are false"
+domains/computer-science/artificial-intelligence/content-based-filtering.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/content-based-filtering.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/contrastive-learning.md	how	5	0	ok	weight 0.623, loss 0.474 -> 0.837 verified; note: closing clause about augmentations is not shown by the computation (left)
+domains/computer-science/artificial-intelligence/contrastive-learning.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/convolutional-neural-networks.md	how	4	0	ok	feature-map rows 3,3,0,0 and 0,3,3,0 and 1,792 params verified
+domains/computer-science/artificial-intelligence/convolutional-neural-networks.md	mis	8	0	ok	note (old, left): Q5 explanation "exponentially more data" is an unsupported overclaim; Q2 "single digits per filter" (3x3+bias = 10)
+domains/computer-science/artificial-intelligence/cross-validation-techniques.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/cross-validation-techniques.md	old:q:4:explanation	1	1	fixed	"Variance decreases roughly as 1/k" contradicts correlated folds and the file's own Q3; now "usually by less than a factor of k, because the fold estimates are correlated"
+domains/computer-science/artificial-intelligence/cross-validation-techniques.md	old:explainer	1	1	fixed	"k independent evaluations" -> "k evaluations" (folds overlap; next paragraph says so)
+domains/computer-science/artificial-intelligence/curriculum-learning.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/curriculum-learning.md	mis	8	0	ok	note (old, left): Q3 and Explainer equate anti-curriculum with hard-example mining
+domains/computer-science/artificial-intelligence/curse-of-dimensionality.md	how	4	0	ok	1-0.9^2=0.19, 1-0.9^100=0.99997 verified
+domains/computer-science/artificial-intelligence/curse-of-dimensionality.md	mis	8	0	ok	note (old, left): Q1 explanation's "nowhere near enough" and "exponentially more data" are loose
+domains/computer-science/artificial-intelligence/data-augmentation.md	how	3	0	ok
+domains/computer-science/artificial-intelligence/data-augmentation.md	mis	8	0	ok	note (old, left): Q1 ("'d'-shape") and Q4 (flipped '8') explanations are muddled, not clearly wrong
+domains/computer-science/artificial-intelligence/dbscan-clustering.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/decision-boundary-classification.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/decision-trees-forests.md	how	4	0	ok	Gini 0.32 vs 0.375 verified
+domains/computer-science/artificial-intelligence/decision-trees-forests.md	mis	8	1	fixed	XOR bullet said "two splits" classify every point; a depth-2 tree needs three split nodes; now "two levels of splits"
+domains/computer-science/artificial-intelligence/decision-trees-forests.md	old:q:2:explanation	1	1	fixed	each tree called "an independent" estimator (trees are correlated) -> "another randomized"; note (left): Explainer "handle missing data" depends on implementation; Q1 option C says errors become "independent"
+domains/computer-science/artificial-intelligence/deep-q-networks.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	how	4	0	ok
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	old:q:0:explanation	1	1	fixed	"t-SNE (and UMAP)" cannot map new points; UMAP's reference implementation has transform(); limited to t-SNE
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	old:q:2:question	1	1	fixed	"Unlike t-SNE and UMAP" -> "Unlike standard t-SNE" so the true answer key holds
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	old:q:2:explanation	1	1	fixed	removed UMAP from "no function for new data" and "visualization tools only" -> "standard t-SNE is mainly a visualization tool"
+domains/computer-science/artificial-intelligence/dimensionality-reduction.md	old:explainer	1	1	fixed	"can't directly project new points" corrected for UMAP; "non-invertible" -> "neither gives an exact way to reconstruct"; note (left): "UMAP produces more interpretable distances between clusters" is contested
+domains/computer-science/artificial-intelligence/dropout-regularization.md	how	3	0	ok	[4,0,12,0] verified
+domains/computer-science/artificial-intelligence/dropout-regularization.md	mis	8	0	ok
+domains/computer-science/artificial-intelligence/dropout-regularization.md	old:explainer	1	1	fixed	"trains all 2^n subnetworks simultaneously" -> samples random subnetworks; only a tiny fraction is ever sampled, and shared weights shape the rest
+domains/computer-science/artificial-intelligence/dropout-regularization.md	old:q:3:explanation	1	1	fixed	"every subnetwork configuration contributes gradient updates" was false for large n; same correction

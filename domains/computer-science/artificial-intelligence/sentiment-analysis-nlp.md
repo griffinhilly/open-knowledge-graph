@@ -29,6 +29,12 @@ Sentiment analysis classifies text as positive, negative, or neutral by learning
 ## How It's Best Learned
 Train sentiment classifiers using different approaches (Naive Bayes, logistic regression, LSTM, transformer) and compare their ability to handle negation, sarcasm, and domain-specific language.
 
+## Common Misconceptions
+- A word's sentiment is the same in every domain. (Polarity shifts with context: "unpredictable" praises a movie plot but criticizes a car's steering, so models trained on one domain can falter on another.)
+- Text without opinion words is neutral. (A factual sentence such as "the battery died after two hours" carries clear negative sentiment.)
+- A model that reads word order will catch sarcasm. (Sarcasm often depends on context outside the sentence or on tone, and contextual models still misread it often.)
+- A 0.95 positive score means a strongly positive review. (The score reflects the classifier's confidence in the label, so a mild review can receive a confident positive score.)
+
 ## Questions
 
 ```yaml

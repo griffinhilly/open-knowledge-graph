@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Monte Carlo methods estimate value functions by averaging complete episode returns, enabling learning from any state visited in episodes. Unlike temporal difference methods, they do not bootstrap and have high variance but unbiased estimates; importance sampling corrects for off-policy trajectories, extending applicability to learning from previously logged data.
 
+## How It's Best Learned
+Start with blackjack or a short gridworld and compute first-visit estimates by hand for a few episodes. If a state yields returns +1, −1, and +1 across three episodes, its estimate is 1/3. Then run thousands of episodes in code and plot the estimate against episode count to watch the variance shrink.
+
+## Common Misconceptions
+- Monte Carlo methods can update value estimates after each step. (They need the complete return, so updates wait until the episode ends; stepwise updates are what TD methods do.)
+- Because Monte Carlo estimates are unbiased, a few episodes give a reliable value. (Unbiased means correct on average; with few episodes the high variance can leave the estimate far from the true value.)
+- Importance sampling makes off-policy learning as reliable as on-policy learning. (Large probability ratios can make ordinary importance sampling estimates extremely noisy when the two policies differ a lot.)
+- Monte Carlo methods work on any task. (They need episodes that terminate, because the return is only known once the episode ends.)
+
 ## Questions
 
 ```yaml

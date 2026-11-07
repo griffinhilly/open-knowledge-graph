@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Representation learning automatically discovers useful feature representations from raw data through deep learning. Learned representations are more informative and generalizable than hand-crafted features. Autoencoders, GANs, and self-supervised methods learn representations; downstream tasks leverage these compact, meaningful embeddings.
 
+## How It's Best Learned
+Take a few hundred labeled images and train the same logistic regression twice: once on raw pixels, once on features from a pretrained network's penultimate layer. Compare accuracy. Then project both feature sets to 2D with PCA, color points by class, and see which one already groups the classes before any classifier is fit.
+
+## Common Misconceptions
+- A small autoencoder bottleneck keeps only the features a classifier needs. (Reconstruction rewards keeping whatever helps rebuild the input, which may include details irrelevant to the downstream task.)
+- Individual dimensions of an embedding have clear human meanings. (Meaning usually lies in directions and distances across many dimensions, and single coordinates are often hard to interpret.)
+- A representation learned on one dataset works equally well on any other. (Transfer is strongest between similar domains and can degrade when the target data differs a lot.)
+- Learned features make domain knowledge unnecessary. (Choices of architecture, training objective and data augmentation still encode assumptions about the domain.)
+
 ## Questions
 
 ```yaml

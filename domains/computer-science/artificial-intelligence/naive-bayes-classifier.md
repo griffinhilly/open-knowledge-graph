@@ -29,6 +29,11 @@ The naive Bayes classifier uses Bayes' theorem with a strong conditional indepen
 ## How It's Best Learned
 Implement naive Bayes for text classification and examine learned probabilities to understand which features are most predictive of each class.
 
+## Common Misconceptions
+- Naive Bayes only works when the features really are independent. (The assumption is usually violated, yet the classifier often still ranks the correct class first.)
+- The probabilities naive Bayes outputs are trustworthy confidence levels. (They are often pushed toward 0 or 1, so they need calibration before use as risk estimates.)
+- A word never seen with a class just contributes nothing to that class's score. (Without smoothing it contributes a factor of zero, which wipes out that class regardless of the other words.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +55,7 @@ Implement naive Bayes for text classification and examine learned probabilities 
     - "50,000^10 — the full joint distribution across all words for each class"
     - "10 — one class-conditional distribution treated as a single parameter"
   answer: 1
-  explanation: "With the naive Bayes independence assumption, P(X₁, X₂, ..., Xₙ | C) = P(X₁|C) · P(X₂|C) · ... · Pₙ(Xₙ|C). So we need one P(word_i | class_j) for each of the 50,000 words × 10 classes = 500,000 parameters. Without the independence assumption, estimating the full joint distribution P(X₁, X₂, ..., X₅₀,₀₀₀ | C) would require an astronomically large number of parameters — effectively impossible with any realistic training set. The independence assumption reduces an intractable estimation problem to a tractable one."
+  explanation: "With the naive Bayes independence assumption, P(X₁, X₂, ..., Xₙ | C) = P(X₁|C) · P(X₂|C) · ... · P(Xₙ|C). So we need one P(word_i | class_j) for each of the 50,000 words × 10 classes = 500,000 parameters. Without the independence assumption, estimating the full joint distribution P(X₁, X₂, ..., X₅₀,₀₀₀ | C) would require an astronomically large number of parameters — effectively impossible with any realistic training set. The independence assumption reduces an intractable estimation problem to a tractable one."
 
 - question: "Naive Bayes requires that its conditional independence assumption holds approximately in the data for it to achieve good classification accuracy."
   type: true-false

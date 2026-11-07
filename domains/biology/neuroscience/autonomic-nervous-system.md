@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Controls involuntary functions (heart rate, digestion, pupils). Sympathetic: fight-or-flight (noradrenaline). Parasympathetic: rest-digest (acetylcholine). Opposing effects on most organs; coordinated by brainstem/hypothalamus.
 
+## How It's Best Learned
+Draw two parallel wiring rows, one per division: central neuron, preganglionic fiber, ganglion, postganglionic fiber, target. Label the transmitter at each synapse, where the outflow leaves the CNS, and where the ganglia sit. Then fill an organ table (heart, pupil, gut, salivary glands) for each division. Check it by predicting what atropine, a muscarinic blocker, does to heart rate, pupils, and saliva.
+
+## Common Misconceptions
+- The sympathetic division uses only noradrenaline and the parasympathetic uses only acetylcholine. (Both divisions use acetylcholine at the ganglionic synapse. They differ mainly at the target organ.)
+- The sympathetic division turns on only in emergencies. (Both divisions are active at rest, and the balance between them shifts continuously.)
+- Every organ gets opposing input from both divisions. (Most do, but some targets, such as most blood vessels and sweat glands, are controlled mainly by the sympathetic division.)
+- Heart rate rises during exercise only because sympathetic drive increases. (Withdrawal of parasympathetic vagal tone also raises heart rate.)
+
 ## Questions
 
 ```yaml
@@ -52,6 +61,6 @@ You are already familiar with synaptic transmission: a presynaptic neuron releas
 
 The sympathetic division prepares the body for action. Its postganglionic neurons release noradrenaline onto target tissues, activating receptors that increase heart rate and contractile force, dilate pupils and airways, constrict blood vessels in the gut (redirecting blood to muscle), and slow digestion. The sympathetic division is also the stimulus for the adrenal medulla, which releases adrenaline (epinephrine) directly into the bloodstream — amplifying and prolonging the fight-or-flight response beyond what local noradrenaline release alone could sustain. The cell bodies of preganglionic sympathetic neurons are located in the thoracic and lumbar spinal cord (the "thoracolumbar" outflow), and their ganglia lie in chains close to the spinal column, giving each preganglionic neuron access to many postganglionic targets simultaneously.
 
-The parasympathetic division promotes the rest-and-digest state. Its postganglionic neurons release acetylcholine onto target organs, activating muscarinic receptors that slow heart rate, constrict pupils, stimulate digestion and glandular secretion, and relax airways. Parasympathetic preganglionic neurons originate in the brainstem (via cranial nerves, especially the vagus nerve, which reaches most thoracic and abdominal organs) and in the sacral spinal cord — the "craniosacral" outflow. Unlike sympathetic ganglia, parasympathetic ganglia are located close to or within the target organs, giving each preganglionic fiber a more targeted, less broadcast effect.
+The parasympathetic division promotes the rest-and-digest state. Its postganglionic neurons release acetylcholine onto target organs, activating muscarinic receptors that slow heart rate, constrict pupils, stimulate digestion and glandular secretion, and constrict airways. Parasympathetic preganglionic neurons originate in the brainstem (via cranial nerves, especially the vagus nerve, which reaches most thoracic and abdominal organs) and in the sacral spinal cord — the "craniosacral" outflow. Unlike sympathetic ganglia, parasympathetic ganglia are located close to or within the target organs, giving each preganglionic fiber a more targeted, less broadcast effect.
 
 Both divisions are tonically active at rest, and most organs are under the simultaneous influence of both. This dual innervation allows continuous, graded control. Resting heart rate, for example, is largely held below the heart's intrinsic pacemaker rate by ongoing parasympathetic (vagal) tone — withdraw the vagal brake and heart rate rises even without increasing sympathetic input. The brainstem and hypothalamus integrate sensory information about the body's internal state and orchestrate the relative activity of both divisions to maintain homeostasis, adjusting the balance moment to moment in response to exercise, stress, digestion, and posture.

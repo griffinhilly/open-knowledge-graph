@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Probabilistic graphical models represent joint probability distributions compactly using graph structure where nodes are variables and edges encode conditional independence. This enables efficient representation and inference when the joint distribution would be exponentially large; directed acyclic graphs represent Bayesian networks while undirected graphs represent Markov random fields.
 
+## How It's Best Learned
+Count free parameters for binary variables. Rain → WetGrass ← Sprinkler needs 1 + 1 + 4 = 6 numbers, against 7 for the full joint. For 20 variables with at most 3 parents, the network needs at most 160, against about a million. Then draw a chain, a fork and a collider, and state which pairs become independent once the middle node is observed.
+
+## Common Misconceptions
+- An edge in a Bayesian network means one variable causes the other. (Edges encode probabilistic dependence; a causal reading is an extra assumption the data alone does not confirm.)
+- Evidence only flows in the direction of the arrows. (Observing an effect changes beliefs about its causes, so inference runs both ways.)
+- Two causes with no edge between them stay independent no matter what is observed. (Observing their common effect, or one of its descendants, can make them dependent, which is the explaining-away pattern.)
+- A compact graph makes exact inference easy. (Compact storage does not guarantee tractable inference; exact inference is hard in general and its cost depends on the graph's structure.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Probabilistic graphical models represent joint probability distributions compact
     - "Observing Z makes X and Y conditionally independent, because Z screens off Y from X"
     - "Observing Z increases uncertainty about X because the downstream observation introduces conflicting information"
   answer: 1
-  explanation: "In Bayesian networks, belief propagation flows in both directions, regardless of the direction of causal arrows. Observing Z tells us something about Y's likely value (since Z is caused by Y), and knowing more about Y tells us something about X's likely value (since X causes Y). This 'explaining away' or 'backward inference' is the core of Bayesian reasoning — causes and effects update each other bidirectionally. Option A is the classic misconception: thinking causal arrows block inference from going 'backward.' In probability, causation tells you the model structure; inference flows wherever the evidence leads."
+  explanation: "In Bayesian networks, belief propagation flows in both directions, regardless of the direction of causal arrows. Observing Z tells us something about Y's likely value (since Z is caused by Y), and knowing more about Y tells us something about X's likely value (since X causes Y). This 'backward' (diagnostic) inference is the core of Bayesian reasoning — causes and effects update each other bidirectionally. Option A is the classic misconception: thinking causal arrows block inference from going 'backward.' In probability, causation tells you the model structure; inference flows wherever the evidence leads."
 
 - question: "The joint probability distribution in a Bayesian network factorizes as the product of each variable's conditional probability given its parents alone — this is what makes the network a compact representation."
   type: true-false

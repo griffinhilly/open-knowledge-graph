@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Semi-supervised learning leverages both labeled and abundant unlabeled data. Techniques include self-training (pseudo-labeling unlabeled data), consistency regularization (enforcing prediction invariance under perturbations), and co-training (multiple models train each other). This practical approach handles scenarios where labeling is expensive but unlabeled data is plentiful.
 
+## How It's Best Learned
+Use the two-moons dataset with one labeled point per moon. A linear classifier trained on those two points usually draws a boundary that cuts across both moons. Run label propagation over the unlabeled points and watch the boundary bend into the gap. Then repeat on two heavily overlapping blobs, where the cluster assumption fails, and compare.
+
+## Common Misconceptions
+- Unlabeled data can stand in for labels entirely. (Unlabeled points reveal cluster structure, but some labeled examples per class are needed to say which label goes with which cluster.)
+- Unlabeled data from any source helps. (Unlabeled examples from a different distribution, or from classes missing in the labeled set, can mislead the model.)
+- Semi-supervised learning is the same as active learning. (Active learning asks a person to label chosen examples; semi-supervised learning uses unlabeled examples without asking for new labels.)
+- Co-training works with any two models. (It relies on two views that each predict reasonably well and make different errors; two near-identical models mostly agree and add little.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ Semi-supervised learning leverages both labeled and abundant unlabeled data. Tec
   answer: true
   explanation: "This is consistency regularization, the key principle behind methods like MixMatch, UDA, and FixMatch. By penalizing prediction differences between weakly and strongly augmented versions of the same input, the model is forced to place its decision boundary where small perturbations don't flip the prediction — which tends to be in low-density gaps between clusters. This is more principled than raw pseudo-labeling because it doesn't require the initial model to make correct predictions, only consistent ones."
 
-- question: "Adding more unlabeled data to a semi-supervised learning system will typically improve or at least not harm model performance compared to supervised learning on the labeled set alone."
+- question: "Adding more unlabeled data to a semi-supervised learning system will always improve or at least not harm model performance compared to supervised learning on the labeled set alone."
   type: true-false
   answer: false
   explanation: "This is a common and dangerous misconception. When the cluster assumption fails, unlabeled data actively degrades performance by steering the decision boundary in the wrong direction. Semi-supervised methods can legitimately underperform a purely supervised baseline when class boundaries are not aligned with density structure. This is well-documented empirically. The decision to use SSL should depend on whether the data distribution satisfies the assumption, not on the availability of unlabeled data."

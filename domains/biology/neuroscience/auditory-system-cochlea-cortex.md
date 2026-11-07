@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Sound vibrates basilar membrane → stereocilia on hair cells → spiral ganglion neurons. Cochlear tonotopy: high frequencies at base, low at apex. Signals via brainstem to auditory cortex.
 
+## How It's Best Learned
+Draw the cochlea unrolled into a straight strip, base on the left and apex on the right. Label how width and stiffness change along it, and mark the order in which a high, middle, and low tone reach peak displacement. Then follow one tone up the relay chain (cochlear nucleus, superior olive, inferior colliculus, medial geniculate, A1), writing one job per station.
+
+## Common Misconceptions
+- High frequencies peak at the base because sound reaches the base first. (The location depends on the membrane's mechanics. The base is narrow and stiff, so it is tuned to high frequencies, and the wide, flexible apex is tuned to low ones.)
+- Hair cells fire action potentials into the auditory nerve. (Hair cells produce graded receptor potentials and release glutamate. The spiral ganglion neurons they contact are the cells that fire action potentials.)
+- Each ear sends its signals only to the opposite hemisphere. (Auditory pathways cross at several brainstem levels, so each hemisphere receives input from both ears. This mixing is what lets the superior olive compare the two ears.)
+
 ## Questions
 
 ```yaml

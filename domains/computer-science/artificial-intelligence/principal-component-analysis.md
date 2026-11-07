@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 PCA finds orthogonal directions capturing maximum data variance via covariance matrix eigendecomposition. It reduces dimensionality preserving variance. Explained variance ratio guides component selection. PCA is linear; non-linear variants (UMAP, t-SNE) handle complex structure.
 
+## How It's Best Learned
+Work a 2-by-2 case by hand. For covariance matrix [[2, 1], [1, 2]], the eigenvectors are (1, 1)/√2 with eigenvalue 3 and (1, −1)/√2 with eigenvalue 1. The first component explains 3/4 of the variance. Then plot a correlated 2D point cloud, draw both axes on it, and project onto the first one.
+
+## Common Misconceptions
+- PCA picks the most important original features. (Each component is a linear combination of all features, so PCA builds new axes instead of selecting existing ones.)
+- Scaling the features does not affect PCA. (Variance depends on units, so a feature measured in larger units can dominate; standardizing first is common when units differ.)
+- The direction of highest variance is the one that best separates classes. (PCA ignores labels, and the class difference can sit in a low-variance direction.)
+- Low-variance components are noise and safe to drop. (PCA cannot tell signal from noise; it only ranks directions by variance.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Semantic networks represent knowledge as labeled directed graphs where nodes are concepts and edges represent relationships such as "is-a", "part-of", or "has-property". They enable inheritance (properties of a parent class apply to children) and path-based reasoning, though they are less expressive than first-order logic and can lead to ambiguity in reasoning.
 
+## How It's Best Learned
+Draw a small network on paper with Animal, Bird, Penguin and Robin, linked by is-a and has-property edges. Answer queries by tracing paths upward, such as whether a robin has a heart or a penguin can fly. Then add the Nixon diamond: Nixon is-a Quaker (pacifist) and is-a Republican (not pacifist). Specificity cannot pick an answer.
+
+## Common Misconceptions
+- An is-a edge means the same thing wherever it appears. (It can mean class membership, as in Fido is-a Dog, or a subclass link, as in Dog is-a Animal, and mixing the two up produces wrong inferences.)
+- Properties pass along any edge in the graph. (Inheritance follows is-a links; a wheel is part-of a car but does not share the car's properties.)
+- The system understands what its edge labels mean. (A label such as "part-of" only has effect if the inference procedure is written to treat it specially.)
+- An inherited property is a guaranteed fact. (In default reasoning it is an assumption that a more specific node can override, so a conclusion can be withdrawn when new facts are added.)
+
 ## Questions
 
 ```yaml
@@ -56,8 +65,8 @@ Semantic networks represent knowledge as labeled directed graphs where nodes are
 
 - question: "Why does multiple inheritance create a problem for semantic networks that does not arise in the same way in first-order logic, and what is the underlying reason?"
   type: short-answer
-  answer: "In a semantic network, when a node inherits from two parent nodes that assign conflicting values to the same property, the specificity convention (closer wins) fails to resolve the conflict — both parents are equally close. The network has no principled mechanism to choose between them, creating ambiguity in any inference that depends on the disputed property. First-order logic handles this cleanly because it represents knowledge as explicit propositions with logical connectives; exceptions and conditions can be stated precisely with if-then rules and negation-as-failure or explicit exceptions. FOL can say 'X has property P unless Q holds,' whereas a semantic network has no syntax for such conditional overrides."
-  explanation: "This limitation was a major motivation for developing more expressive knowledge representation formalisms like description logics and ontology languages (OWL), which have formal semantics and well-defined inference procedures that handle inheritance, exceptions, and disjunctions without ambiguity."
+  answer: "In a semantic network, when a node inherits from two parent nodes that assign conflicting values to the same property, the specificity convention (closer wins) fails to resolve the conflict — both parents are equally close. The network has no principled mechanism to choose between them, creating ambiguity in any inference that depends on the disputed property. First-order logic handles this cleanly because it represents knowledge as explicit propositions with logical connectives; exceptions and conditions can be stated precisely with if-then rules and explicit exception conditions. FOL can say 'X has property P unless Q holds,' whereas a semantic network has no syntax for such conditional overrides."
+  explanation: "This limitation was a major motivation for developing more expressive knowledge representation formalisms like description logics and ontology languages (OWL), which have formal semantics and well-defined inference procedures that handle inheritance and disjunctions without ambiguity."
 ```
 
 ## Explainer

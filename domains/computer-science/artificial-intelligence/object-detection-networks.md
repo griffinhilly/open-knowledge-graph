@@ -27,6 +27,12 @@ Object detection networks locate and classify objects in images by predicting bo
 ## How It's Best Learned
 Implement object detection on images using a pretrained model, then fine-tune on a custom dataset to understand the tradeoffs between speed and accuracy.
 
+## Common Misconceptions
+- A detector outputs one box per object. (Most detectors produce many overlapping candidates, and non-maximum suppression removes the duplicates afterward.)
+- A predicted box counts as correct if it touches the object. (Evaluation requires the box to overlap the ground truth above an IoU threshold, such as 0.5, and to have the right class.)
+- Detection is classification run separately on every part of the image. (Modern detectors share one feature map and predict boxes directly, avoiding a separate pass for each window.)
+- A lower NMS threshold is safer because it removes more duplicates. (Set too low, it also deletes correct boxes for objects that overlap each other, such as people in a crowd.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +59,7 @@ Implement object detection on images using a pretrained model, then fine-tune on
 - question: "In Faster R-CNN, the convolutional backbone processes the image only once, and the resulting feature map is shared between the Region Proposal Network and the classification head."
   type: true-false
   answer: true
-  explanation: "Shared feature computation is the key innovation of Faster R-CNN over its predecessor Fast R-CNN and the original R-CNN. Rather than running a separate CNN on each candidate region (thousands of forward passes), Faster R-CNN computes the feature map once and allows both the RPN and classifier to operate on the same features. This dramatically reduces computation and is what makes two-stage detection tractable at near-real-time speeds."
+  explanation: "Shared feature computation is what makes this design fast. The original R-CNN ran a separate CNN on each candidate region (thousands of forward passes). Fast R-CNN computed the feature map once but still generated proposals with slow selective search. Faster R-CNN's key innovation is the RPN, which proposes regions from the same feature map the classifier uses. This dramatically reduces computation and is what makes two-stage detection tractable at near-real-time speeds."
 
 - question: "Object detection is fundamentally equivalent to running an image classifier on a sliding window at nearly every possible location and scale, making it a straightforward extension of image classification."
   type: true-false

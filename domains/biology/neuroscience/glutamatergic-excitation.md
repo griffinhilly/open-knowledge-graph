@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Glutamate is the primary excitatory neurotransmitter in the vertebrate CNS, acting through AMPA and NMDA receptors to depolarize postsynaptic neurons. While essential for information transfer and learning, glutamate overexcitation causes excitotoxicity and neuronal damage, implicating it in neurodegenerative diseases.
 
+## How It's Best Learned
+Follow one synapse through three scenarios and fill a row for each: AMPA state, NMDA state, Ca²⁺ level, outcome. First, a single weak input. Second, presynaptic firing paired with postsynaptic depolarization. Third, the sustained glutamate release of a stroke. The rows show that the same Ca²⁺ signal that triggers plasticity becomes toxic when it is large and prolonged.
+
+## Common Misconceptions
+- AMPA receptors trigger LTP because they are the most common glutamate receptors. (NMDA receptors trigger it by admitting Ca²⁺. Added AMPA receptors are how the stronger synapse is expressed.)
+- Ca²⁺ entry through NMDA receptors is harmful in itself. (Brief, local Ca²⁺ entry is the normal trigger for plasticity. Damage comes from prolonged, excessive entry.)
+- The best treatment for excitotoxicity would be to block NMDA receptors completely. (NMDA receptors are needed for normal signaling and plasticity. Memantine is useful because it blocks them only partly.)
+
 ## Questions
 
 ```yaml

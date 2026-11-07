@@ -27,6 +27,12 @@ Policy networks directly parameterize the policy π(a|s) using a neural network,
 ## How It's Best Learned
 Implement REINFORCE and train a policy network on a continuous control task, then add a baseline to reduce variance and observe faster convergence.
 
+## Common Misconceptions
+- A policy network outputs the single best action. (It usually outputs a probability distribution, such as softmax probabilities or a Gaussian's mean and variance, and actions are sampled from it during training.)
+- The network can be trained with ordinary supervised labels for the correct action. (No correct labels exist; the log-probability of the sampled action is weighted by the return or advantage.)
+- The value network that supplies the baseline also chooses actions. (The critic only estimates expected return; the policy network alone decides what to do.)
+- Making the policy deterministic early speeds up learning. (A policy that stops sampling alternatives stops exploring and can lock in a poor behavior.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +54,7 @@ Implement REINFORCE and train a policy network on a continuous control task, the
     - "It reduces variance while keeping the gradient estimate unbiased, because the expected value of a state-dependent baseline over all actions is zero"
     - "It converts the policy gradient into a value-based update, making the algorithm equivalent to Q-learning"
   answer: 2
-  explanation: "The mathematical key is that Eₐ[∇θ log π(a|s; θ) × b(s)] = b(s) × ∇θ Eₐ[log π(a|s; θ)] = b(s) × 0 = 0, because log-probabilities over all actions sum to zero in expectation. This means subtracting any state-dependent baseline leaves the expected gradient unchanged — the estimate is still unbiased. But individual samples now compare each action against b(s), dramatically reducing the variance of the estimate. The quantity Gₜ − b(sₜ) is the 'advantage' — positive when this action was better than expected, negative when worse — which is a much lower-variance signal than the raw return."
+  explanation: "The mathematical key is that Eₐ[∇θ log π(a|s; θ) × b(s)] = b(s) × Σₐ ∇θ π(a|s; θ) = b(s) × ∇θ 1 = 0, because the action probabilities always sum to one. This means subtracting any state-dependent baseline leaves the expected gradient unchanged — the estimate is still unbiased. But individual samples now compare each action against b(s), dramatically reducing the variance of the estimate. The quantity Gₜ − b(sₜ) is the 'advantage' — positive when this action was better than expected, negative when worse — which is a much lower-variance signal than the raw return."
 
 - question: "Subtracting a state-dependent baseline from the return in REINFORCE introduces bias into the policy gradient estimate."
   type: true-false

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The autonomic nervous system controls involuntary functions (heart rate, digestion, pupil size) through sympathetic (fight-or-flight) and parasympathetic (rest-and-digest) divisions with opposing effects on most organs. Sympathetic neurons release norepinephrine; parasympathetic neurons release acetylcholine. The balance between these divisions maintains homeostatic stability.
 
+## How It's Best Learned
+Work from heart pharmacology outward. Predict resting heart rate after atropine, then after a beta-blocker, then with both drugs, and name which division each drug removes. With both blocked, the heart runs at its own pacemaker rate. Then apply the same receptor-blocking logic to pupils, airways, and salivary glands, writing which receptor type each division acts on.
+
+## Common Misconceptions
+- Resting heart rate is the heart's own built-in rhythm. (The pacemaker's own rate is faster. Ongoing vagal input holds resting heart rate below it.)
+- All acetylcholine receptors in the autonomic system are muscarinic. (The ganglionic synapses in both divisions use nicotinic receptors. Muscarinic receptors sit on parasympathetic target organs.)
+- Every sympathetic postganglionic neuron releases norepinephrine. (Most do, but the sympathetic fibers to sweat glands release acetylcholine.)
+- Only one division is active at a time, like a switch. (Both are active at rest, and organ function reflects the balance between them.)
+
 ## Questions
 
 ```yaml

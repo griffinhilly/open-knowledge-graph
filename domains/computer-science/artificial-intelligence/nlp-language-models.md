@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Language models compute P(next_token|context) autoregressively. Neural LMs use RNNs or Transformers. Large pre-trained models (GPT, BERT) learn via self-supervised tasks: next-token (decoder) or masked token (encoder) prediction.
 
+## How It's Best Learned
+Start with a bigram model counted by hand. In the corpus "the cat sat. the cat ran. the dog sat.", P(cat | the) = 2/3 and P(sat | cat) = 1/2. Then sample text from a small pretrained model at several temperatures. Finally, draw the causal attention mask beside a BERT-style masked input to see what each objective lets a position see.
+
+## Common Misconceptions
+- A language model looks up answers in a stored copy of its training text. (It learns a probability distribution over next tokens and generates from that, which is why it can produce fluent text that is false.)
+- BERT is better than GPT at everything because it reads in both directions. (Bidirectional context suits understanding tasks, while the left-to-right objective is what makes generation natural.)
+- The model predicts whole words. (It predicts tokens, which are often word pieces, so a single word may take several prediction steps.)
+
 ## Questions
 
 ```yaml

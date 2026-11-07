@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 ROC (Receiver Operating Characteristic) curves plot true positive rate vs. false positive rate across classification thresholds. AUC (Area Under Curve) summarizes the curve as a single score (0 to 1): 0.5 = random, 1.0 = perfect. ROC is threshold-independent, ideal for imbalanced problems. AUC estimates the probability that the classifier ranks a random positive higher than a random negative.
 
+## How It's Best Learned
+Build a curve by hand from four scores: positives at 0.9 and 0.6, negatives at 0.7 and 0.2. Lowering the threshold past each score gives the points (0, 0.5), (0.5, 0.5), (0.5, 1) and (1, 1). The area is 0.75. Check it against the pair count: the positive scores higher in 3 of the 4 positive-negative pairs.
+
+## Common Misconceptions
+- An AUC of 0.85 means the model is right 85% of the time. (AUC is the chance a random positive outscores a random negative; accuracy depends on the threshold chosen.)
+- A higher-AUC model is better at every threshold. (ROC curves can cross, so a lower-AUC model can win in the false-positive range an application cares about.)
+- An AUC below 0.5 means the model learned nothing. (It ranks systematically backward, and flipping its scores gives an AUC above 0.5.)
+- A good AUC means the predicted probabilities are accurate. (AUC depends only on the ranking of scores, so a model can rank well while its probabilities are badly calibrated.)
+
 ## Questions
 
 ```yaml

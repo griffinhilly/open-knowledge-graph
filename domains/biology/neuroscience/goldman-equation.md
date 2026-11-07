@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Extends Nernst to multiple ions, weighting each by permeability. Explains why resting potential (~−70 mV) lies between K+ and Na+ equilibrium potentials, dominated by K+ permeability.
 
+## How It's Best Learned
+Work the equation by hand, ignoring Cl⁻. Use K+ 5 mM out and 140 mM in, Na+ 145 mM out and 15 mM in, and P_Na = 0.025 × P_K. The ratio is 8.625 / 140.375, and 61.5 mV × log10 of it gives about −75 mV. Multiply P_Na by 500 and redo it to get about +46 mV. Then raise outside K+ to 10 mM: about −62 mV.
+
+## Common Misconceptions
+- Because K+ dominates at rest, the resting potential equals E_K. (Any Na+ permeability above zero pulls the membrane a little positive of E_K.)
+- Permeability alone sets the membrane potential. (Without concentration gradients, every ratio inside the logarithm is 1 and the potential is 0 mV.)
+- The Goldman equation is just an average of the Nernst potentials, weighted by permeability. (The weights act on concentrations inside the logarithm, so the result is not a simple linear average.)
+- The Na+/K+ pump directly produces most of the resting potential. (Most of it comes from the gradients and permeabilities in the equation. The pump's main job is to keep the gradients in place.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Policy gradient methods directly optimize the policy π(a|s) via gradient ascent on expected return. REINFORCE uses full episode returns; advantage actor-critic uses value baselines. Methods are on-policy but handle continuous actions naturally.
 
+## How It's Best Learned
+Do one REINFORCE update by hand on a two-armed bandit with softmax preferences θ = (0, 0). Pull arm 1 and get reward 1. The gradient of log π(arm 1) is (0.5, −0.5), so with step size 1, θ becomes (0.5, −0.5). Arm 1's probability rises from 0.5 to about 0.73. Then add a baseline equal to the average reward and compare update sizes.
+
+## Common Misconceptions
+- A large return means the action taken was a good one. (A return of 10 is unremarkable in a state that usually yields 10; the advantage G_t − V(s_t) measures how much better than expected the action did.)
+- Subtracting a baseline biases the gradient. (A baseline that depends only on the state leaves the expected gradient unchanged and only reduces variance.)
+- Policy gradient methods converge to the best possible policy. (Gradient ascent on expected return can stall at a local optimum.)
+- Old experience can be reused freely, as in Q-learning. (Basic policy gradients are on-policy, so data from an older policy needs correction such as importance weighting.)
+
 ## Questions
 
 ```yaml

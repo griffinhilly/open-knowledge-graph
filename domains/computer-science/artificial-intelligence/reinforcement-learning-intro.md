@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 RL learns from interaction with an environment. Agents select actions, receive rewards, and observe state transitions. Goal is maximizing cumulative discounted reward. Model-free methods learn value/policy directly; model-based methods learn transition/reward models.
 
+## How It's Best Learned
+Compute a discounted return by hand: rewards 0, 0, 10 give 8.1 with γ = 0.9 and 2.5 with γ = 0.5. Then code a three-armed bandit with ε-greedy action selection. Plot average reward for ε = 0, 0.1 and 0.5. The greedy agent often locks onto a worse arm, which makes the exploration tradeoff concrete before moving to multi-state problems.
+
+## Common Misconceptions
+- The reward tells the agent which action was correct. (A reward only scores the outcome; the agent must work out which earlier actions earned it.)
+- The agent should maximize the reward of the next step. (The objective is cumulative discounted reward, so a small immediate cost can be worth paying for a larger later gain.)
+- Once the agent finds an action that works, it should stop exploring. (Without some exploration it may never discover better actions it has not yet tried.)
+- Reinforcement learning needs a model of the environment. (Model-free methods such as Q-learning learn values directly from experienced transitions without one.)
+
 ## Questions
 
 ```yaml

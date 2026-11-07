@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Mediates fear conditioning: neutral cue paired with aversive stimulus → cue alone evokes fear. Lateral amygdala receives sensory input; central amygdala drives autonomic responses. Basolateral amygdala required for consolidation.
 
+## How It's Best Learned
+Draw the circuit as boxes and arrows: tone and shock inputs converge on the lateral amygdala, which projects to the central amygdala, which fans out to the hypothalamus, periaqueductal gray, and brainstem. Then work lesion predictions on the diagram. Ask what a lateral lesion before training does to learning, and what a central lesion after training does to freezing and heart rate.
+
+## Common Misconceptions
+- The amygdala is the place where the feeling of fear happens. (Amygdala circuits learn threat associations and trigger defensive responses. The conscious feeling of fear is thought to involve other brain regions as well, and the amygdala also responds to rewarding and other salient events.)
+- Extinction erases the original fear memory. (Extinction is new learning that competes with the original association. The fear can return with time or in a new context.)
+- The lateral and central amygdala do the same job. (The lateral nucleus is where the cue and the shock are associated. The central nucleus sends the output that produces freezing and autonomic responses.)
+
 ## Questions
 
 ```yaml

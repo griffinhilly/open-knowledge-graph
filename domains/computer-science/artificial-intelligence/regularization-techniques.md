@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Regularization reduces overfitting by penalizing model complexity. L1 (Lasso) encourages sparsity; L2 (Ridge) shrinks weights. Early stopping halts at validation peak. Dropout randomly removes neurons; batch normalization stabilizes activations. Data augmentation increases effective samples.
 
+## How It's Best Learned
+Minimize a one-weight loss (w − a)² plus a penalty with λ = 1, by hand. With a = 3, L2 (w²) gives w = 1.5 and L1 (|w|) gives w = 2.5. With a = 0.4, L2 gives w = 0.2 but L1 gives exactly 0. That contrast shows why L1 produces sparse models. Then sweep λ on a real model and plot validation error.
+
+## Common Misconceptions
+- Regularization makes the model fit the training data better. (It usually raises training error a little in exchange for lower error on new data.)
+- More regularization is always safer. (Too strong a penalty forces the model to underfit, so the strength λ is tuned on validation data.)
+- L2 regularization removes unhelpful features. (L2 shrinks weights toward zero but rarely makes them exactly zero; L1 is the penalty that zeroes weights out.)
+- Dropout stays on when the model makes predictions. (Dropout is applied only during training; at test time all units are active, with scaling to keep outputs consistent.)
+
 ## Questions
 
 ```yaml

@@ -31,6 +31,15 @@ status: validated
 ## Core Idea
 Modern optimizers like Adam and RMSprop adapt learning rates per parameter using gradient history, improving convergence over vanilla SGD. Adam (Adaptive Moment Estimation) combines momentum and RMSprop, making it robust across diverse problems. Optimizer choice affects convergence speed and stability, though learning rate scheduling may be necessary regardless.
 
+## How It's Best Learned
+Run SGD, momentum, RMSprop and Adam on the ravine f(x, y) = x² + 100y² and plot each path. Plain SGD zigzags across the steep y direction, while adaptive methods rescale it. Then work Adam's first step by hand: after bias correction m̂ = g and v̂ = g², so the step is about α in every coordinate, whatever the gradient's size.
+
+## Common Misconceptions
+- Adam is always the best optimizer. (It often converges fast, but well-tuned SGD with momentum can generalize better on some tasks, so the choice is empirical.)
+- Adaptive optimizers make the learning rate irrelevant. (The global learning rate still scales every update and remains the most important setting to tune.)
+- Momentum just makes the steps bigger. (It averages past gradients, so steps grow along directions that stay consistent and oscillating directions partly cancel.)
+- Adding L2 regularization to the loss is the same as weight decay in Adam. (Adam rescales the L2 gradient per parameter, so the two differ; AdamW applies the decay separately.)
+
 ## Questions
 
 ```yaml
