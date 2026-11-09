@@ -2,7 +2,7 @@
 
 Project root: `C:\Users\griff\Projects\griffin\open-knowledge-graph`. Tonight, agents wrote new `## How It's Best Learned` and `## Common Misconceptions` sections into public topic pages (openknowledgegraph.com), and a checker fixed them. You are a fresh, independent auditor. Your job is to MEASURE how many errors remain, not to trust either earlier agent.
 
-Your input: `review/2026-11-06-develop/recheck/<PART>.tsv`, one line per sampled part: `<path>\t<how|mis>`.
+Your input: `review/2026-11-06-develop/recheck/<PART>.tsv`, one line per sampled part: `<path>\t<how|mis|old:<section>|ex|q:i:field>`. For an `old:` line, the claim under test is the checker's fix to older text (find it in the matching `batches/*.check.tsv`); for `ex`, the extended Explainer; for `q:i:field`, that question field. Count and report errors per part as well as per claim.
 
 ## For each line
 1. Read the file. Read the named section (How It's Best Learned or Common Misconceptions) and the Core Idea for context.

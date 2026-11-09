@@ -9,6 +9,9 @@ Your batches: `review/2026-11-06-develop/batches/<BATCH>.tsv` (one or more, list
 - `q:<i>:answer` / `q:<i>:explanation` = that field of question item `i` (0-based) in the Questions YAML is new.
 Only the new parts are in scope for the counts. If older text in the file is clearly wrong (a wrong answer key, a false formula or date, leftover drafting chatter) and you are certain, fix it with a minimal edit and log it on its own line with field `old:<section>`; otherwise just note it. Never touch frontmatter.
 
+## Writer flags
+Read the writer's `## Flags` in `batches/<BATCH>.report.md`. For each suspected error in existing text, fix it under the older-text rule only if you are certain, and log it `old:`; otherwise note it. Never act on prerequisite or frontmatter flags.
+
 ## Tools
 Use ONLY Read, Grep, Glob, Edit, Write. No Bash, no PowerShell, no git. You may look facts up in other topic files with Grep. Edit only the files on your list.
 
