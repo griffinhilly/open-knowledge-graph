@@ -130,3 +130,21 @@
 20:11	e-bt-earth(297) done -> apply. launched e-bt-history
 20:11	c-L142(53/2 +7 old) w-L135 -> c-L135. launched w-L154
 20:12	5 batches cf271b3f9 + fence 8a1a6170b (56). chain (.chain.log): L120 L131 L132 L142 + fence L120 + LHB + earth edges
+20:21	LATE (pre-stop) completions: checkers c-L122(341/8) c-L123(289/6) c-L124(334/7) c-L126(352/8) DONE -> batches L122 L123 L124 L126 READY TO COMMIT (not pushed). Writer-only done, need checkers: L134 L135 L137 L138 L139 L140 L148 L153. Others L141 L143-L147 L149-L152 L154 partial.
+22:21	RESUME (Griffin go): committed 9ed5ed8a2 = L122-L126+L136 (135 files). Launching checkers L128 L129 L134 L135 L137 L138 L139 L140 L148+L153; then resumed writers L141 L143-L147 L149-L152 L154.
+22:22	launched 20: c-L128 c-L129 c-L134 c-L135 c-L137 c-L138 c-L139 c-L140 c-L148+L153; resumed writers w-L141 L143 L144 L145 L146 L147 L149 L150 L151 L152 L154 (resume note: skip parts already present). Then: checkers for resumed writers -> commit_batches. Push needs Griffin's OK.
+22:23	w-L141 done (all 30 prior; flags: viral-capsid dup Explainer + adenovirus T=25 claim, gram-staining prose mis). launched c-L141 with flags.
+22:26	c-L137(270/1 +2 old) committed 09cae4fb3
+22:27	c-L139(270/0 +9 old) c-L140(327/3 +6 old) c-L148(186/2 +3 old) c-L153(34/1) committed b6bccfa0d. w-L143 w-L147 done -> checkers
+22:28	c-L134(322/1 +8 old) c-L135(285/6 +old) committed 91cc5c455. w-L144 w-L146 done -> checkers
+22:29	c-L128(293/3 +13 old) c-L138(323/1 +14 old) committed 94a0a3d85. w-L145 w-L151 done -> checkers
+22:31	c-L129(334/2 +22 old) committed d95e56d94. w-L149 w-L150 done -> checkers. Still running: c-L141 c-L143 c-L147 c-L144 c-L146 c-L145 c-L151 c-L149 c-L150, w-L152 w-L154
+22:32	c-L141(322/3 +12 old) committed f939df4ea. w-L152 done -> checker
+22:32	all resumed writers done. w-L154 -> c-L154. Running checkers: L143 L144 L145 L146 L147 L149 L150 L151 L152 L154
+22:32	Griffin: pause after this (98% weekly). No new launches. Letting 10 running checkers finish, then commit. Remaining for later: L155-L239 writers; residual re-check; edge reviews; push of local commits (needs Griffin).
+22:34	c-L144(268/0 +8 old) committed dda78faa9
+22:36	c-L143(347/0 +19 old) c-L147(314/5 +15 old) committed eb219864e
+22:37	c-L151(290/0 +15 old) committed c75cece4d
+22:38	c-L145(321/2 +17 old) c-L146(307/1 +18 old) c-L152(262/2 +5 old) committed bcd94a59a
+22:39	c-L149(268/3 +old) c-L150(226/0 +15 old) committed 1d14e3ff8. Only c-L154 still running. Rewrite needed (Griffin/next): space-hierarchy-theorem.md, ATM q4.
+22:41	c-L154(371/1 +28 old) committed 393ff7926. ALL 22 resume batches committed. PAUSED (98%). Unpushed: 13 commits. Rewrites needed: space-hierarchy-theorem, ATM q4, doppler-applications-astronomy q2, plasmids Q0, Berlin-borders in L134 Africa files.

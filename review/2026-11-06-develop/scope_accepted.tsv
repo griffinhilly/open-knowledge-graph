@@ -1,0 +1,13 @@
+domains/literature/literary-movements-and-periods/zola-naturalism-heredity-environment.md	q0.explanation changed	checker: 'genetic inheritance' -> 'inherited traits' (anachronism), reviewed
+domains/physics/quantum-mechanics/atomic-orbitals-quantum.md	q0.explanation changed	checker c-L015: |psi1s|^2 peak -> radial probability peak at a0
+domains/physics/quantum-mechanics/second-order-perturbation-theory.md	Core Idea changed; Explainer changed	checker c-L017: 'always negative' (ground state only), 'negligible' distant states
+domains/physics/quantum-mechanics/second-order-perturbation-theory.md	Core Idea changed	checker c-L017
+domains/physics/quantum-mechanics/second-order-perturbation-theory.md	Explainer changed	checker c-L017
+domains/mathematics/commutative-algebra/ca-associated-primes.md	Explainer changed	checker c-L037: embedded primes wording contradicted correct new bullets
+domains/mathematics/differential-geometry/parallel-transport.md	Core Idea changed	checker c-L038: flat transport path-independence only for contractible loops
+domains/mathematics/differential-geometry/parallel-transport.md	q3.question changed	checker c-L038: same
+domains/earth-and-space-sciences/geophysics/seismic-tomography-velocity-imaging.md	question count changed	c-L075 merged duplicate Questions blocks
+domains/economics/advanced-macroeconomics/neoclassical-growth-steady-state.md	question count changed	c-L077 merged duplicate Questions blocks
+domains/mathematics/real-analysis/pointwise-convergence-function-sequences.md	question count changed	merged two near-duplicate Questions blocks (pre-existing), kept 5 unique
+domains/computer-science/distributed-systems/cache-coherence-protocols.md	question count changed	c-L124 merged duplicate Questions blocks (10 questions kept)
+domains/computer-science/artificial-intelligence/knowledge-graphs.md	question count changed	c-L146 merged duplicate Questions blocks (8 kept, 2 dup dropped)
