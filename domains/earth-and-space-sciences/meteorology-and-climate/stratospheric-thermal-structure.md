@@ -22,7 +22,15 @@ status: validated
 # Stratospheric Thermal Structure and Ozone
 
 ## Core Idea
-Temperature in the stratosphere increases with altitude due to absorption of shortwave ultraviolet radiation by ozone (O₃), creating a temperature inversion unlike the troposphere. This thermal structure controls stratospheric dynamics and limits convection. Ozone depletion over polar regions reduces UV absorption, intensifying the temperature inversion and strengthening the polar vortex.
+Temperature in the stratosphere increases with altitude due to absorption of shortwave ultraviolet radiation by ozone (O₃), creating a temperature inversion unlike the troposphere. This thermal structure controls stratospheric dynamics and limits convection. Ozone depletion over polar regions reduces UV absorption, cooling the lower stratosphere and strengthening the polar vortex.
+
+## How It's Best Learned
+Plot ozone concentration and temperature against altitude on the same axes, from the surface to 60 km. Ozone peaks near 20–25 km, but temperature peaks near 50 km. Explain the gap: higher up, sunlight has lost less of its UV, and the absorbed energy is shared among far fewer molecules. Then lift a parcel 1 km above the tropopause. It cools about 10°C while its surroundings stay level or warm, so it sinks back.
+
+## Common Misconceptions
+- The warmest part of the stratosphere is where ozone is most concentrated. (Ozone concentration peaks near 20–25 km, but temperature peaks near the stratopause at about 50 km, where UV is less depleted and the absorbed energy warms much thinner air.)
+- Since temperature rises all through the stratosphere, its top must be warmer than the ground. (In a standard mid-latitude profile the rise starts near −55°C at the tropopause and reaches only about 0°C at the stratopause, colder than the global mean surface of about 15°C.)
+- The stable stratosphere has no vertical motion at all. (Convection is suppressed, but a slow large-scale circulation lifts air in the tropics and lowers it toward the poles over months to years.)
 
 ## Questions
 

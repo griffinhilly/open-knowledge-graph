@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Horizontal temperature gradients must be balanced by vertical wind shear through the thermal wind balance equation. A warm air mass to the south and cool air to the north requires westerly wind shear that increases with height, explaining why the jet stream is strongest where the equator-to-pole temperature gradient is largest. This balance explains the seasonal intensification of mid-latitude jets in winter (when temperature contrasts are strong) and their weakness in summer.
 
+## How It's Best Learned
+Draw a north–south cross section with a warm column in the south and a cold column in the north. Keep the 1000 hPa surface flat and draw the 500 hPa surface higher over the warm column. At 500 hPa the heights now fall toward the north, so the Northern Hemisphere geostrophic wind there is westerly. Then subtract an observed 850 hPa wind from the 500 hPa wind above it to get the thermal wind vector.
+
+## Common Misconceptions
+- A strong wind at some level means a strong temperature gradient beneath it. (Thermal wind links the temperature gradient to the change of wind with height. A strong wind that is the same at every level implies no horizontal temperature gradient.)
+- The thermal wind blows from warm air toward cold air. (It runs parallel to the isotherms, with cold air on its left in the Northern Hemisphere. Wind blowing from warm toward cold air is warm advection by the actual wind, a different idea.)
+- The way the wind turns with height says nothing about temperature. (In the Northern Hemisphere, a geostrophic wind that veers with height indicates warm-air advection, and one that backs with height indicates cold-air advection.)
+
 ## Questions
 
 ```yaml

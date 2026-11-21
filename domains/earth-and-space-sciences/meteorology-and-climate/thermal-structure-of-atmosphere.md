@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The atmosphere exhibits distinct vertical layers with characteristic temperature profiles driven by how different constituents absorb solar radiation and emit terrestrial radiation. The troposphere, where most weather occurs, typically shows decreasing temperature with altitude, while the stratosphere shows increasing temperature due to ozone absorption of ultraviolet radiation. This thermal structure fundamentally controls atmospheric density, pressure, and dynamic behavior.
 
+## How It's Best Learned
+Sketch the standard temperature profile from 0 to 100 km and label each layer with its heat source: the ground for the troposphere, ozone absorbing UV for the stratosphere, and extreme UV and X-rays for the thermosphere. Note that the mesosphere has no strong heat source. Draw the pressure curve beside it. Pressure falls smoothly with height while temperature reverses direction three times, which shows that the layers are defined by temperature.
+
+## Common Misconceptions
+- Air gets colder all the way up because it gets thinner. (Pressure and density fall steadily with height, but temperature reverses at the tropopause, the stratopause and the mesopause.)
+- The layer boundaries sit at the same height everywhere. (The tropopause is near 16–18 km over the tropics and about 8–10 km over the poles, and it shifts with the seasons and with weather systems.)
+- The thermosphere would feel extremely hot. (Its high temperature means its molecules move fast, but they are so sparse that an object there would pick up very little heat from the gas.)
+
 ## Questions
 
 ```yaml

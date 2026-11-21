@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 By examining the magnitude of different terms in the momentum, continuity, and thermodynamic equations, we can identify which processes are important at different spatial and temporal scales. This justifies approximations like hydrostatic balance for large scales and geostrophic wind for mid-latitudes, while revealing that small-scale waves and convection require different treatments.
 
+## How It's Best Learned
+Build a table of the horizontal momentum terms using synoptic values: L = 1,000 km, U = 10 m/s and f = 10⁻⁴ s⁻¹. The acceleration term U²/L comes out near 10⁻⁴ m/s² and the Coriolis term fU near 10⁻³ m/s², so their ratio is the Rossby number, 0.1. Then redo the table for a thunderstorm with L = 10 km and watch the ordering flip.
+
+## Common Misconceptions
+- A term dropped in scale analysis is zero. (It is small compared with the dominant terms for that class of motion, often by a factor of 10 or more, and it can matter again at a different scale.)
+- Hydrostatic balance means the air has no vertical motion. (It means vertical acceleration is tiny compared with gravity and the vertical pressure gradient. Synoptic systems still rise and sink slowly, at roughly a centimeter per second.)
+- A term that scales as small can never control what happens. (The geostrophic wind is nearly nondivergent, so the convergence and divergence that drive synoptic vertical motion come from the much smaller ageostrophic wind.)
+
 ## Questions
 
 ```yaml
@@ -28,10 +36,10 @@ By examining the magnitude of different terms in the momentum, continuity, and t
   options:
     - "Vertical velocity is exactly zero at synoptic scales, so vertical acceleration terms vanish identically."
     - "The Coriolis force in the vertical direction exactly cancels the vertical acceleration, making their sum zero."
-    - "The pressure gradient force and gravity are both O(10 m/s²), while vertical acceleration and Coriolis terms are O(10⁻² m/s²) — they are negligibly small compared to the dominant balance."
+    - "The pressure gradient force and gravity are both O(10 m/s²), while vertical acceleration and Coriolis terms are O(10⁻³ m/s²) or smaller — they are negligibly small compared to the dominant balance."
     - "The atmosphere is geometrically thin relative to Earth's radius at synoptic scales, which automatically eliminates vertical terms."
   answer: 2
-  explanation: "Scale analysis works by estimating the order of magnitude of each term using characteristic values (L ~ 1000 km, U ~ 10 m/s, H ~ 10 km for synoptic scale). For the vertical equation, the vertical pressure gradient and gravity are both ~10 m/s², while vertical acceleration (w·∂w/∂z) is ~10⁻⁴ m/s² and the Coriolis term is ~10⁻³ m/s² — four orders of magnitude smaller. Dropping terms 10,000 times smaller than the dominant balance introduces negligible error. This is the quantitative justification for hydrostatic balance: it follows from scale estimates, not from assuming vertical velocity is zero."
+  explanation: "Scale analysis works by estimating the order of magnitude of each term using characteristic values (L ~ 1000 km, U ~ 10 m/s, H ~ 10 km for synoptic scale). For the vertical equation, the vertical pressure gradient and gravity are both ~10 m/s², while vertical acceleration (Dw/Dt) is ~10⁻⁷ m/s² and the Coriolis term is ~10⁻³ m/s² — four or more orders of magnitude smaller. Dropping terms 10,000 times smaller than the dominant balance introduces negligible error. This is the quantitative justification for hydrostatic balance: it follows from scale estimates, not from assuming vertical velocity is zero."
 
 - question: "A thunderstorm has a horizontal scale of L ≈ 10 km and wind speeds of U ≈ 10 m/s, giving a Rossby number Ro = U/(fL) ≈ 10. What does scale analysis predict about the appropriate approximate equations for this storm?"
   type: multiple-choice

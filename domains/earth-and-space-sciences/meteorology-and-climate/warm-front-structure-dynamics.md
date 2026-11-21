@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A warm front is a gradual density discontinuity where warm air mass is replacing cold air, tilting upward and poleward with height. Warm fronts move slower than cold fronts and force cold air to rise gradually along the sloping boundary, producing stratiform precipitation ahead of the front. Passage brings warming, pressure rise, and increased moisture.
 
+## How It's Best Learned
+Draw a cross section at true scale with a 1:200 slope: the frontal surface is only 1 km up at 200 km ahead of the surface front and 5 km up at 1,000 km ahead. Add the cloud sequence along it, with cirrus farthest ahead and nimbostratus nearest the surface front. Then read a station's hourly observations as a warm front passes: pressure, wind direction, temperature and dew point.
+
+## Common Misconceptions
+- A front is a steep wall of air, as textbook drawings show it. (Diagrams stretch the vertical scale. At a 1:200 slope the frontal surface rises only 1 km over 200 km and looks almost flat at true scale.)
+- The warm air pushes the cold air away along the ground. (The cold, dense air stays near the surface and retreats slowly. The warm air rides up over it, and the surface front advances as the cold air withdraws.)
+- Warm fronts bring only mild, harmless weather. (When warm air rides over a shallow layer of below-freezing surface air, rain falling into that layer can freeze on contact with cold surfaces, which is the classic setup for an ice storm.)
+
 ## Questions
 
 ```yaml

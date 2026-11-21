@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Upper-level features in the tropics, particularly troughs and equatorial waves, drive much of the weather despite weak temperature gradients. The tropical upper troposphere contains anticyclones over heating regions (monsoon highs) and troughs in trough regions. These upper-level anomalies produce divergence patterns that trigger or suppress convection at the surface, controlling tropical weather and cyclogenesis.
 
+## How It's Best Learned
+Work from 200 hPa streamline charts for a Northern Hemisphere summer. Trace the TUTT axis between the upper-level anticyclones, mark the cold-core lows along it, and lay water vapor imagery on top. TUTT cells often appear as dry swirls with deep convection on their eastern side. Then compare a disturbance sitting east of a TUTT cell with one sitting directly beneath a cell.
+
+## Common Misconceptions
+- A TUTT low has a matching low at the surface. (TUTT cells are cold-core lows that are strongest in the upper troposphere and weaken downward, so they usually have no closed circulation at the surface.)
+- The stormiest weather sits right under the trough. (Under the center and western side of a TUTT cell, upper-level convergence and sinking air tend to suppress convection. Thunderstorms favor the eastern side, where the flow aloft diverges.)
+- Any TUTT near a tropical disturbance helps it strengthen. (The effect depends on geometry. Divergent outflow from a cell at a favorable distance can help, while a cell too close or overhead brings shear that can tear the disturbance apart.)
+
 ## Questions
 
 ```yaml

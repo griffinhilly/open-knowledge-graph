@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The tropopause is the sharp boundary between the troposphere (where temperature decreases with altitude) and the stratosphere (where it increases), located at ~8–18 km depending on latitude and season. It marks the top of weather and acts as a dynamical barrier limiting vertical motion. The temperature minimum at the tropopause is maintained by ozone absorption of UV radiation in the stratosphere.
 
+## How It's Best Learned
+Plot a tropical and a polar radiosonde sounding on the same temperature–height axes. Find the tropopause on each with the lapse-rate rule: the lowest level where cooling slows to 2°C/km or less and stays that slow, on average, through the next 2 km. Compare the two heights and temperatures. The tropical tropopause comes out both higher and colder, which many learners do not expect.
+
+## Common Misconceptions
+- The tropics are hot, so the tropical tropopause must be warmer than the polar one. (The tropical tropopause, near 16–18 km, is the colder one, often below −80°C, because the air keeps cooling through a much deeper troposphere. The polar tropopause is near −50°C.)
+- The tropopause is a smooth surface at one height. (Its height changes with latitude, season and passing weather, and it has breaks and folds near the jet streams.)
+- Nothing crosses the tropopause. (Air rises slowly into the stratosphere over the tropics, the strongest storms overshoot into it, and stratospheric air descends into the troposphere in tropopause folds near jet streams.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ The tropopause is the sharp boundary between the troposphere (where temperature 
 - question: "Explain how the tropopause acts as a 'cold trap' for water vapor, and why this matters for stratospheric composition."
   type: short-answer
   answer: "The cold tropopause (temperatures as low as -80°C near the equatorial tropopause) acts as a cold trap because water vapor condenses and freezes when air cools to these extreme temperatures. As tropospheric air rises toward the stratosphere, it passes through this temperature minimum. Any moisture present condenses into ice crystals that fall back, stripping the air of nearly all water vapor before it enters the stratosphere. The result is stratospheric humidity near 3–5 ppm. This matters because even small amounts of water vapor in the stratosphere can participate in ozone-depleting reactions, and the cold trap is the primary mechanism keeping the stratosphere dry."
-  explanation: "The cold trap also explains why aircraft contrails persist longer in the stratosphere than in the troposphere — the extreme dryness means ice deposited by jet exhaust sublimates slowly. Volcanic aerosols similarly have longer residence times in the stratosphere's dry, stable air."
+  explanation: "The cold trap also matters for contrails: the lower stratosphere is usually so dry that contrail ice sublimates quickly there, and long-lived contrails form mainly in ice-supersaturated air in the upper troposphere. Volcanic aerosols, by contrast, have long residence times in the stratosphere's dry, stable air."
 ```
 
 ## Explainer

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The atmosphere's three-cell circulation pattern (Hadley, Ferrel, and Polar cells) arises from the differential heating of Earth by the sun combined with the Coriolis force. Zonal (east-west) winds are determined by the balance between solar heating and friction, while meridional (north-south) winds transport heat from equator to poles and complete the circulation. This circulation creates distinct climate zones: wet tropics (Hadley convergence), dry subtropics (Hadley subsidence), and temperate mid-latitudes (Ferrel cell).
 
+## How It's Best Learned
+Start by splitting a few wind barbs into u (east–west) and v (north–south) parts; a 20 m/s southwest wind has u ≈ v ≈ 14 m/s. Then compare two 500 hPa maps, one with nearly straight height contours (high zonal index) and one with deep troughs and ridges (low zonal index), and shade where v is large. Southerly flow east of each trough marks where warm air moves poleward.
+
+## Common Misconceptions
+- Zonal flow means westerly flow. (Zonal means east–west in either direction. The trade winds and the polar easterlies are zonal winds that blow toward the west.)
+- The Hadley cell's surface return flow blows straight toward the equator. (The Coriolis effect turns that return flow westward, so the trade winds blow mostly from the east: from the northeast in the Northern Hemisphere and from the southeast in the Southern Hemisphere.)
+- The Ferrel cell is a loop that individual air parcels travel around. (It appears when winds are averaged around latitude circles. Midlatitude air moves mainly within traveling cyclones and anticyclones, so air parcels do not trace a simple closed Ferrel loop.)
+
 ## Questions
 
 ```yaml
