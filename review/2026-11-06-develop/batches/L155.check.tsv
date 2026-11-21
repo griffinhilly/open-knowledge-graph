@@ -1,0 +1,90 @@
+domains/physics/waves-and-optics/grazing-angle-critical-condition.md	how	3	0	ok
+domains/physics/waves-and-optics/grazing-angle-critical-condition.md	old:core	1	0	ok	noted, not fixed: "underwater objects appear to reflect light from below the water surface" is garbled (probably means the underside of the surface mirrors underwater objects beyond the critical angle); unclear rather than false
+domains/physics/waves-and-optics/harmonic-wave-time-dependence.md	how	3	0	ok
+domains/physics/waves-and-optics/harmonic-wave-time-dependence.md	mis	8	0	ok
+domains/physics/waves-and-optics/impedance-matching-and-reflection.md	how	3	0	ok
+domains/physics/waves-and-optics/impedance-matching-and-reflection.md	mis	8	0	ok
+domains/physics/waves-and-optics/impedance-matching-and-reflection.md	old:explainer	2	2	fixed	(1) string inversion at a fixed wall was credited to the sign of the pressure-form R, but R = +1 there (no inversion); now says R is the force wave and string displacement takes the opposite sign. (2) pressure-form t = 2Z2/(Z1+Z2), which exceeds 1 only when Z2 > Z1, was paired with "large amplitude in a low-impedance medium, power = amplitude^2 x Z" (velocity form); now states both conventions
+domains/physics/waves-and-optics/impedance-matching-and-reflection.md	old:q:1:explanation	1	1	fixed	pressure-form t paired with velocity-form power rule; now uses velocity transmission coefficient t = 2Z1/(Z1+Z2), which exceeds 1 when Z2 < Z1, matching keyed option C
+domains/physics/waves-and-optics/impedance-matching-and-reflection.md	old:q:2:explanation	1	1	fixed	same fixed-wall/free-end string inversion error as the Explainer
+domains/physics/waves-and-optics/lens-equation-magnification-formula.md	how	2	0	ok
+domains/physics/waves-and-optics/lens-equation-magnification-formula.md	mis	8	0	ok
+domains/physics/waves-and-optics/lens-image-formation-ray-diagrams.md	how	2	0	ok
+domains/physics/waves-and-optics/lens-image-formation-ray-diagrams.md	mis	6	0	ok
+domains/physics/waves-and-optics/lens-image-formation-ray-diagrams.md	old:q:3:explanation	1	1	fixed	said virtual images have positive di; they have negative di, which is what gives positive m
+domains/physics/waves-and-optics/lens-power-dioptric-strength.md	how	3	0	ok
+domains/physics/waves-and-optics/lens-power-dioptric-strength.md	mis	8	0	ok
+domains/physics/waves-and-optics/linear-superposition-principle.md	how	3	0	ok
+domains/physics/waves-and-optics/linear-superposition-principle.md	mis	8	0	ok
+domains/physics/waves-and-optics/longitudinal-wave-characteristics.md	how	3	0	ok
+domains/physics/waves-and-optics/longitudinal-wave-characteristics.md	mis	6	0	ok
+domains/physics/waves-and-optics/magnification-linear-angular.md	how	3	0	ok
+domains/physics/waves-and-optics/magnification-linear-angular.md	mis	6	0	ok
+domains/physics/waves-and-optics/malus-law-derivation.md	how	2	0	ok
+domains/physics/waves-and-optics/malus-law-derivation.md	mis	8	0	ok
+domains/physics/waves-and-optics/malus-law-derivation.md	old:q:2:explanation	1	1	fixed	said the field is "not absorbed per se", contradicting the Explainer; a sheet polarizer absorbs the whole field at 90 degrees (a wire grid reflects it); reworded so projection stays the reason for the zero
+domains/physics/waves-and-optics/mirror-and-lens-aberrations.md	how	2	0	ok
+domains/physics/waves-and-optics/mirror-and-lens-aberrations.md	mis	8	1	fixed	bullet 2: "Reflection does not depend on wavelength" overstated (reflectance does vary); now "the law of reflection" and "a front-surface mirror"
+domains/physics/waves-and-optics/mirror-and-lens-aberrations.md	old:explainer	3	3	fixed	called aperture/focal length "the f-number" (it is the inverse); parabolic mirror said to focus parallel rays "regardless of the angle" (only axis-parallel rays; off-axis beams show coma); stopping down said to "always" improve sharpness (diffraction takes over at small apertures)
+domains/physics/waves-and-optics/mirror-and-lens-aberrations.md	old:q:0:question	1	1	fixed	stem "background is sharp but the subject looks slightly soft" points to misfocus fixed by depth of field (option A), not spherical aberration (key B); stem now says the image is soft even where it is in focus
+domains/physics/waves-and-optics/mirror-image-formation-ray-diagrams.md	how	2	0	ok
+domains/physics/waves-and-optics/mirror-image-formation-ray-diagrams.md	mis	8	0	ok
+domains/physics/waves-and-optics/multiple-slit-grating-equation.md	how	4	0	ok
+domains/physics/waves-and-optics/multiple-slit-grating-equation.md	mis	8	0	ok
+domains/physics/waves-and-optics/multiple-slit-grating-equation.md	old:q:2:explanation	1	1	fixed	n_max = floor(d/lambda) gives 4 for d/lambda = 4, but the example lists +-3; added "or one less when d/lambda is a whole number"
+domains/physics/waves-and-optics/optical-instruments-design.md	how	4	0	ok
+domains/physics/waves-and-optics/optical-instruments-design.md	mis	8	0	ok
+domains/physics/waves-and-optics/optical-instruments-design.md	old:q:3:explanation	1	1	fixed	numerical aperture said to relate to focal length and wavelength; NA = n sin(theta), and resolution depends on wavelength and NA
+domains/physics/waves-and-optics/optical-instruments-design.md	old:q:4:explanation	1	1	fixed	higher-power objectives said to have "shorter effective wavelengths"; objective power does not change the wavelength; phrase removed
+domains/physics/waves-and-optics/optical-instruments-magnification.md	how	2	0	ok
+domains/physics/waves-and-optics/optical-instruments-magnification.md	mis	8	0	ok
+domains/physics/waves-and-optics/optical-instruments-magnification.md	old:explainer	1	1	fixed	binoculars cited as using an erecting lens system; binoculars erect with prisms; now cites a classic terrestrial telescope
+domains/physics/waves-and-optics/optical-path-length-definition.md	how	3	0	ok
+domains/physics/waves-and-optics/optical-path-length-definition.md	mis	6	0	ok
+domains/physics/waves-and-optics/paraxial-ray-approximation.md	how	3	0	ok
+domains/physics/waves-and-optics/paraxial-ray-approximation.md	mis	6	0	ok
+domains/physics/waves-and-optics/paraxial-ray-approximation.md	old:q:0:question	1	1	fixed	"center sharp, edges blurry" signals off-axis aberrations (coma, astigmatism, field curvature), not spherical aberration (key B), which blurs the center too; stem and one explanation sentence now describe an image soft everywhere that sharpens when stopped down
+domains/physics/waves-and-optics/particle-velocity-oscillating-motion.md	how	3	0	ok
+domains/physics/waves-and-optics/phase-and-phase-relationships.md	how	2	0	ok
+domains/physics/waves-and-optics/phase-and-phase-relationships.md	mis	8	0	ok
+domains/physics/waves-and-optics/polarization-linear-production.md	how	2	0	ok
+domains/physics/waves-and-optics/polarization-linear-production.md	mis	8	0	ok
+domains/physics/waves-and-optics/polarization-linear-production.md	old:core	1	1	fixed	Malus's law attributed to "crossed polarizers" at general theta; crossed means 90 degrees; now "a second polarizer (analyzer) at angle theta to the first"
+domains/physics/waves-and-optics/polarization-linear-production.md	old:explainer	1	0	ok	noted, not fixed: "by choosing the right thickness, one component can be selectively blocked" is loose (blocking is usually done by polarizing prisms), but walk-off in a thick calcite crystal can separate the beams, so not certainly wrong
+domains/physics/waves-and-optics/polarization-production-and-analysis.md	how	3	0	ok
+domains/physics/waves-and-optics/polarization-production-and-analysis.md	mis	6	0	ok
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	how	3	0	ok
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	mis	8	0	ok
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	old:explainer	2	2	fixed	X-ray microscopes said to image atoms (electron microscopes do; X-ray microscopes do not); bright-light pupil said to resolve less finely than a dark-adapted eye (real acuity is worse in the dark); now states only the diffraction-limit comparison
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	old:q:3:explanation	1	1	fixed	radio (1 cm to 1 m) over 500 nm given as 10^4 to 10^8; it is about 10^4 to 10^6
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	old:q:0:explanation	1	0	ok	noted, not fixed: for a ground-based 1 m telescope, seeing rather than diffraction usually limits resolution, so option D is defensible; key B is right for the diffraction limit the topic is about
+domains/physics/waves-and-optics/rayleigh-criterion-resolution.md	old:q:4:explanation	1	0	ok	noted, not fixed: "all progress in astronomy comes from building bigger mirrors" is hyperbole
+domains/physics/waves-and-optics/real-and-virtual-images-optics.md	how	3	0	ok
+domains/physics/waves-and-optics/real-and-virtual-images-optics.md	mis	8	0	ok
+domains/physics/waves-and-optics/real-and-virtual-images-optics.md	old:core	1	1	fixed	virtual images described as erect and enlarged in general; convex mirrors and diverging lenses give diminished virtual images; now scoped to a single lens or mirror with both cases named
+domains/physics/waves-and-optics/real-and-virtual-images-optics.md	old:explainer	1	1	fixed	said a camera at the mirror cannot capture the bathroom-mirror image and must point at you; a camera aimed at a mirror photographs it (its lens refocuses the diverging rays); what fails is a sensor at the image location
+domains/physics/waves-and-optics/reflection-and-law-of-reflection.md	how	2	0	ok
+domains/physics/waves-and-optics/reflection-and-law-of-reflection.md	mis	6	0	ok
+domains/physics/waves-and-optics/reflection-and-law-of-reflection.md	old:q:0:question	1	1	fixed	student's conclusion (60 degrees from the surface on the other side) was correct, so no option was right; stem now has the student record 60 degrees as the angle of incidence and predict 60 degrees from the normal
+domains/physics/waves-and-optics/reflection-and-law-of-reflection.md	old:q:0:explanation	1	1	fixed	claimed surface angles disagree "for other angles"; equal angles from the normal always give equal angles from the surface
+domains/physics/waves-and-optics/reflection-angle-geometry.md	how	2	0	ok
+domains/physics/waves-and-optics/reflection-angle-geometry.md	mis	8	0	ok
+domains/physics/waves-and-optics/reflection-angle-geometry.md	old:core	1	0	ok	noted, not fixed: "whether smooth or rough" patch picture assumes patches smooth at the wavelength scale; minor
+domains/physics/waves-and-optics/refraction-and-snells-law.md	how	3	0	ok
+domains/physics/waves-and-optics/refraction-and-snells-law.md	mis	8	0	ok
+domains/physics/waves-and-optics/refractive-index-material-property.md	how	3	0	ok
+domains/physics/waves-and-optics/refractive-index-material-property.md	mis	8	0	ok
+domains/physics/waves-and-optics/refractive-index-material-property.md	old:explainer	1	1	fixed	"light can only slow down, so n is always >= 1" is false (X-rays in matter, plasmas, silver at visible wavelengths have n < 1); now limited to transparent materials at visible wavelengths
+domains/physics/waves-and-optics/refractive-index-material-property.md	old:q:3:question	1	1	fixed	"any ordinary material" n >= 1 fails for metals such as silver in visible light; stem now says ordinary transparent material for visible light, and the explanation drops "always"
+domains/physics/waves-and-optics/refractive-index-material-wavelength.md	how	3	0	ok
+domains/physics/waves-and-optics/refractive-index-material-wavelength.md	mis	6	0	ok
+domains/physics/waves-and-optics/refractive-index-material-wavelength.md	q:4:explanation	2	0	ok
+domains/physics/waves-and-optics/refractive-index-material-wavelength.md	old:q:1:explanation	1	1	fixed	crown and flint "dispersion curves run in opposite directions"; in both glasses n falls as wavelength rises; the doublet works through opposite powers with different dispersions
+domains/physics/waves-and-optics/resonance-pipes-open-closed.md	how	3	0	ok
+domains/physics/waves-and-optics/resonance-pipes-open-closed.md	mis	8	0	ok
+domains/physics/waves-and-optics/resonance-pipes-open-closed.md	old:q:1:options	1	1	fixed	option C called 680 Hz "twice the fundamental" (2 x 170 = 340 Hz); now "the second harmonic of an open pipe of the same length"
+domains/physics/waves-and-optics/resonance-pipes-open-closed.md	old:q:1:explanation	1	1	fixed	same "680 Hz = 2x170 Hz" error; also listed open-pipe harmonics as 170, 340, 510 Hz, but for this length they are 340, 680, 1020 Hz
+domains/physics/waves-and-optics/resonance-pipes-open-closed.md	old:explainer	1	1	fixed	clarinet spectrum said to contain "only odd harmonics"; real clarinets have weak even harmonics; now "dominated by the odd harmonics"
+domains/physics/waves-and-optics/resonance-strings-fixed-ends.md	how	3	0	ok
+domains/physics/waves-and-optics/resonance-strings-fixed-ends.md	mis	8	0	ok
+domains/physics/waves-and-optics/resonance-strings-fixed-ends.md	old:q:3:explanation	1	0	ok	noted, not fixed: "no standing wave builds up" off resonance overstates (a driven string has a small forced response); reads correctly for free normal modes

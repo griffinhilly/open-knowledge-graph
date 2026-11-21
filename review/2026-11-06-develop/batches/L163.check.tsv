@@ -1,0 +1,83 @@
+domains/earth-and-space-sciences/astronomy/apparent-magnitude-brightness-measurement.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/apparent-magnitude-brightness-measurement.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/asteroid-belt-structure.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/asteroid-belt-structure.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/asymptotic-giant-branch-evolution.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/asymptotic-giant-branch-evolution.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/asymptotic-giant-branch-evolution.md	old:q:4:answer	1	0	ok	note only: credits the thermal-pulse runaway to a "degenerate or near-degenerate" shell; the AGB pulse is the thin-shell instability (the explanation says so); left
+domains/earth-and-space-sciences/astronomy/baryon-acoustic-oscillations-structure.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/baryon-acoustic-oscillations-structure.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/big-bang-nucleosynthesis.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/big-bang-nucleosynthesis.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-accretion.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-accretion.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-accretion.md	old:q:0:options	1	0	ok	note only (writer flag): option C and explanation say "10 to 60 times"; 6%/0.7% is about 9x; rounding, left
+domains/earth-and-space-sciences/astronomy/black-hole-event-horizon-properties.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-event-horizon-properties.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-event-horizon-properties.md	old:Explainer	1	0	ok	note only: Sgr A* horizon (~12 million km) called "comparable to the size of Mercury's orbit" (radius ~58 million km, about 5x larger); loose, left
+domains/earth-and-space-sciences/astronomy/black-hole-formation-and-mechanics.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/black-hole-formation-and-mechanics.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/chemical-evolution-galactic-nucleosynthesis.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/chemical-evolution-galactic-nucleosynthesis.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/cometary-orbits-and-dynamics.md	how	5	0	ok
+domains/earth-and-space-sciences/astronomy/cometary-orbits-and-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/cometary-orbits-and-dynamics.md	old:q:0:explanation	2	2	fixed	(writer flag) "Short-period comets (under ~200 years) originate from the Kuiper Belt" holds for Jupiter-family comets, not Halley-types; now "Most short-period comets, especially Jupiter-family comets with periods under ~20 years"; "reliable diagnostic" changed to "useful diagnostic"
+domains/earth-and-space-sciences/astronomy/cometary-orbits-and-dynamics.md	old:Core Idea	1	0	ok	note only: "short-period comets from the Kuiper Belt" is the same simplification (Halley-type comets likely come from the Oort cloud); Explainer's "primarily" is defensible by number; left
+domains/earth-and-space-sciences/astronomy/core-hydrogen-burning-main-sequence.md	how	5	0	ok
+domains/earth-and-space-sciences/astronomy/core-hydrogen-burning-main-sequence.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/core-hydrogen-burning-main-sequence.md	old:Explainer	2	1	fixed	(writer flag) "equilibrium between gravity and radiation pressure" changed to "internal pressure" (gas pressure supports Sun-like stars); note only: Explainer gives ~20 Myr for 10 Msun while the M^-2.5 scaling in q:0 and How gives ~30 Myr; real models give ~20-25 Myr, left
+domains/earth-and-space-sciences/astronomy/cosmic-distance-ladder-calibration.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-distance-ladder-calibration.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-inflation-and-early-universe.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-inflation-and-early-universe.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-microwave-background-observations.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-microwave-background-observations.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/cosmic-microwave-background-observations.md	old:Explainer	1	0	ok	note only (writer flag): denser regions described as hotter; on large scales the Sachs-Wolfe effect makes overdense regions look slightly colder; simplification, left (same in q:0 explanation)
+domains/earth-and-space-sciences/astronomy/cosmological-redshift-and-hubble-law.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/cosmological-redshift-and-hubble-law.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/cosmological-redshift-and-hubble-law.md	old:Explainer	1	1	fixed	(writer flag) "redshifts z > 1 have recession velocities that formally exceed c" changed to "beyond a redshift of about 1.5" (LCDM proper recession velocity reaches c near z ~ 1.5)
+domains/earth-and-space-sciences/astronomy/cosmological-redshift-and-hubble-law.md	old:q:2:explanation	1	0	ok	note only: "the Doppler interpretation gives velocities exceeding c" is true only of v = cz; the relativistic Doppler formula never gives v > c; left
+domains/earth-and-space-sciences/astronomy/eclipsing-binary-stars-light-curves.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/eclipsing-binary-stars-light-curves.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/exoplanet-orbital-determination-methods.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/exoplanet-orbital-determination-methods.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/extinction-and-interstellar-reddening.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/extinction-and-interstellar-reddening.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/galaxy-rotation-curves-dark-matter.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/gamma-ray-burst-jet-physics.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/gamma-ray-burst-jet-physics.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/gamma-ray-burst-jet-physics.md	old:q:0:explanation	1	1	fixed	not flagged by writer: beaming factor "(1 - cos theta)/2" is for one cone; for the two opposite jets the file describes it is 1 - cos theta (matches the new How); now "for two opposite jets ... 1 - cos theta_jet, where theta_jet is the jet half-opening angle"
+domains/earth-and-space-sciences/astronomy/gas-giants-formation-migration.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/gas-giants-formation-migration.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/gravitational-lensing-mass.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/gravitational-lensing-mass.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/gravitational-lensing-mass.md	old:q:0:explanation	1	1	fixed	not flagged by writer: "Option 2 is the key misconception" reads as the second option, which is the correct answer; changed to "Option C" (the "only dark matter" option; letters are the repo convention)
+domains/earth-and-space-sciences/astronomy/gravitational-waves-binary-mergers.md	how	5	0	ok
+domains/earth-and-space-sciences/astronomy/gravitational-waves-binary-mergers.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/gravitational-waves-binary-mergers.md	old:Explainer	2	2	fixed	(writer flags) "distortions ... on the order of 10^-21 meters" confused strain with length; now "a strain of about 10^-21, which changes a 4 km arm by about 10^-18 meters"; GW170817 "neutrino signals" removed (searches found none)
+domains/earth-and-space-sciences/astronomy/gravitational-waves-binary-mergers.md	old:q:4:explanation	1	1	fixed	(writer flag) "luminosity ∝ mass^5 × speed^6 / separation^5" double-counts; now "for two comparable masses ... ∝ (mass)^5 / (separation)^5, which is equivalent to a steep (orbital speed)^10 dependence"
+domains/earth-and-space-sciences/astronomy/horizontal-branch-evolution.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/horizontal-branch-evolution.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/horizontal-branch-evolution.md	old:Core Idea	1	1	fixed	(writer flag) "still much cooler than main sequence stars of equivalent luminosity" false for blue/extreme HB stars; now "though the redder ones are still much cooler"
+domains/earth-and-space-sciences/astronomy/horizontal-branch-evolution.md	old:q:4:explanation	3	3	fixed	(writer flag) "detonated helium flash at ... the Schonberg-Chandrasekhar limit" wrong (degenerate ignition at ~0.45-0.50 Msun); "entirely driven by mass loss" overstated and the metallicity/age clause garbled; now within-cluster spread mainly mass loss, between clusters metallicity first, with age and other second parameters
+domains/earth-and-space-sciences/astronomy/impact-craters-and-hazards.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/impact-craters-and-hazards.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/impact-craters-and-hazards.md	old:Explainer	1	0	ok	note only (writer flag): Explainer puts nuclear deflection "for larger threats with longer warning times"; q:1 explanation calls nuclear "last resort ... insufficient warning"; literature favours nuclear for large objects or short warning; left
+domains/earth-and-space-sciences/astronomy/inverse-square-law-stellar-radiation.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/inverse-square-law-stellar-radiation.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/inverse-square-law-stellar-radiation.md	old:q:2:explanation	1	1	fixed	not flagged by writer: "Alpha Centauri A appears faint" is false (mag ~0.0, among the brightest stars); now "appears tens of billions of times fainter than the Sun"
+domains/earth-and-space-sciences/astronomy/inverse-square-law-stellar-radiation.md	old:Explainer	1	1	fixed	not flagged by writer: Sun-to-faintest-galaxy flux ratio "roughly 10^25"; -26.7 to about +31 mag is ~58 mag, ~10^23; changed to 10^23
+domains/earth-and-space-sciences/astronomy/large-scale-structure-universe.md	how	2	0	ok
+domains/earth-and-space-sciences/astronomy/large-scale-structure-universe.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/large-scale-structure-universe.md	old:q:2:explanation	1	0	ok	note only: "slightly hotter regions correspond to slightly denser regions" ignores the large-scale Sachs-Wolfe effect (overdense looks colder); left
+domains/earth-and-space-sciences/astronomy/lunar-geology-and-history.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/lunar-geology-and-history.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/lunar-geology-and-history.md	old:q:1:explanation	1	1	fixed	(writer flag) crust "approximately 60 km near side versus over 100 km far side" is pre-GRAIL (GRAIL mean ~34-43 km); numbers removed, kept "markedly thinner on the near side"
+domains/earth-and-space-sciences/astronomy/lunar-geology-and-history.md	old:Explainer	2	1	fixed	(writer flag) same outdated "about 60 km versus 100+ km" removed; note only: Late Heavy Bombardment stated as settled though now debated (also q:3 explanation), left
+domains/earth-and-space-sciences/astronomy/moon-earth-system-dynamics.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/moon-earth-system-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/neutron-star-formation-collapse.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/neutron-star-formation-collapse.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/neutron-star-formation-collapse.md	old:q:4:answer	1	1	fixed	(writer flag) 3 × 10^46 J "comparable to the Sun's total energy output over billions of years"; Sun's lifetime output ~10^44 J; now "a few hundred times the Sun's total energy output over its whole lifetime"
+domains/earth-and-space-sciences/astronomy/neutron-star-formation-collapse.md	old:q:1:explanation	1	1	fixed	(writer flag) strong-force repulsion labelled "(neutron degeneracy pressure)"; now "a nearly incompressible resistance, aided by neutron degeneracy pressure"
+domains/earth-and-space-sciences/astronomy/neutron-star-formation-collapse.md	old:Explainer	2	2	fixed	(writer flag) same strong-force = degeneracy label fixed ("aided by neutron degeneracy pressure"); "rotate ... hundreds of times per second due to conservation of angular momentum" now says born spinning many times per second, fastest spun up later by accretion

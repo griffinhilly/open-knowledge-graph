@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Memory-mapped files allow a file to be accessed as a region of memory, enabling efficient large-file operations and inter-process data sharing. Reads and writes to the mapped region are transparently managed by the kernel, with the page cache handling I/O. This provides an alternative to explicit read()/write() calls and enables zero-copy data transfer between processes.
 
+## How It's Best Learned
+Write two small programs that count the newlines in a large file, one with read() into a buffer and one with mmap() and a pointer loop, and compare the code. Then map one file with MAP_SHARED in two processes, write a byte in one, and read it in the other. Finally, truncate the file while it is mapped and touch a page past the new end to see SIGBUS.
+
+## Common Misconceptions
+- mmap() reads the whole file into memory when it is called. (It only sets up the mapping. Each page is loaded on first access through a page fault.)
+- A store to a mapped region puts the data on disk. (It changes a page in the page cache. The kernel writes the page back later, or when msync() is called.)
+- MAP_SHARED and MAP_PRIVATE differ only in performance. (With MAP_SHARED, writes go to the shared page cache and reach the file. With MAP_PRIVATE, the first write to a page makes a private copy that other processes and the file do not see.)
+- Memory-mapped I/O is faster than read() for every workload. (For small or sequential reads, read() can be as fast or faster, and mapping adds page faults and setup cost.)
+
 ## Questions
 
 ```yaml

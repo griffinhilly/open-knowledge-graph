@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Rounding to the nearest hundred replaces a number with the closest multiple of 100. The tens digit determines rounding: 0–4 round down, 5–9 round up. For example, 247 rounds to 200 and 267 rounds to 300.
 
+## How It's Best Learned
+Use a number line from 200 to 300 with 250 marked in the middle. Learners place 247 and 267 on it and see which hundred is closer. Then they underline the tens digit and connect it to the halfway mark. Include tricky cases: 349 (rounds to 300 even though the ones digit is 9), 350 (rounds up to 400), and 950 (rounds to 1,000).
+
+## Common Misconceptions
+- I look at the ones digit, so 349 rounds to 400. (Look at the tens digit. 349 is 49 past 300, less than halfway to 400, so it rounds down to 300.)
+- I can round in steps: 349 to 350, then 350 to 400. (Rounding twice can give the wrong hundred. Round the original number in one step: 349 is closer to 300.)
+- Rounding to the nearest hundred never changes the thousands. (Rounding up can carry: 960 rounds up to 1,000.)
+
 ## Questions
 
 ```yaml
@@ -66,6 +74,6 @@ You already know how to round to the nearest ten — you look at the ones digit 
 
 Think of the multiples of 100 as "landmarks" on the number line. Every three-digit number lives between two of these landmarks. For example, 247 lives between 200 and 300. To decide which landmark is closer, look at the tens digit of 247, which is 4. The rule: tens digit 0–4 means you're closer to the lower hundred (round down to 200); tens digit 5–9 means you're closer to the upper hundred (round up to 300). So 247 → 200, and 267 → 300.
 
-Why the tens digit? Because the tens and ones together form a two-digit number between 00 and 99, and you're asking whether that part is closer to 00 (round down) or to 100 (round up). The halfway point is 50. If the tens digit is 5 or more, the leftover part is 50 or above — closer to the next hundred. If the tens digit is 4 or less, the leftover is below 50 — closer to the current hundred. The ones digit doesn't matter because even 99 doesn't push you over the halfway point once the tens digit is only 4 (49 < 50).
+Why the tens digit? Because the tens and ones together form a two-digit number between 00 and 99, and you're asking whether that part is closer to 00 (round down) or to 100 (round up). The halfway point is 50. If the tens digit is 5 or more, the leftover part is 50 or above — closer to the next hundred. If the tens digit is 4 or less, the leftover is below 50 — closer to the current hundred. The ones digit doesn't matter because even a ones digit of 9 doesn't push you over the halfway point once the tens digit is only 4 (49 < 50).
 
 Rounding to the nearest hundred is one of the first tools you'll use for **estimation** in multiplication and division. When you need to estimate 4 × 247, rounding 247 to 200 turns it into 4 × 200 = 800 — a fact you can compute in your head. The rounder the numbers, the easier the mental math. That's the real payoff: rounding is not just about approximation for its own sake, it's a strategy that makes hard problems manageable.

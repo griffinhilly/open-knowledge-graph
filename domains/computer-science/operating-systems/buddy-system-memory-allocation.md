@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The buddy system allocates memory in power-of-two sizes, recursively subdividing large blocks and merging free blocks of equal size. It reduces external fragmentation compared to simple contiguous allocation and enables efficient coalescing of freed memory. The algorithm is practical for kernel memory allocation but has internal fragmentation overhead due to power-of-two constraints.
 
+## How It's Best Learned
+Work one sequence on paper with 1024 KB starting at address 0. Allocate 100 KB, 240 KB and 60 KB, then free them in the same order, drawing the split tree after each step. Find each freed block's buddy with address XOR size. The first two frees merge nothing, and the last one triggers four merges back to a single 1024 KB block.
+
+## Common Misconceptions
+- Any two adjacent free blocks of the same size can merge. (Only buddies, the two halves of one earlier split, can merge. Two equal free blocks from different parents stay separate.)
+- A request is rounded to the nearest power of two. (It is rounded up to the smallest power of two that fits, so 70 KB becomes 128 KB, not 64 KB.)
+- With coalescing, enough total free memory means a large request will succeed. (Free blocks that are not buddies cannot merge, so memory can hold many small free blocks and still lack one large enough.)
+- The buddy system removes fragmentation. (It reduces external fragmentation through fast coalescing, but rounding up to powers of two adds internal fragmentation.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ The buddy system allocates memory in power-of-two sizes, recursively subdividing
 - question: "When a block is freed in the buddy system, the allocator checks whether its buddy is also free, merges them into a double-sized block, then checks whether that merged block's buddy is also free, continuing up the hierarchy."
   type: true-false
   answer: true
-  explanation: "This recursive coalescing is the buddy system's primary defense against external fragmentation. Each merge doubles the block size, and the check continues up the hierarchy until a non-free buddy is found or the entire memory region is merged into one block. The XOR property makes each buddy check O(1), so the entire coalescing process is O(log n) where n is the number of levels. This aggressive merging means free memory naturally reassembles into large blocks without any compaction."
+  explanation: "This recursive coalescing is the buddy system's primary defense against external fragmentation. Each merge doubles the block size, and the check continues up the hierarchy until a non-free buddy is found or the entire memory region is merged into one block. The XOR property makes each buddy check O(1), so the entire coalescing process takes at most one step per level: O(log n) in the size of the managed region. This aggressive merging means free memory naturally reassembles into large blocks without any compaction."
 
 - question: "Why does the buddy system impose power-of-two block sizes, and what problem does this constraint create?"
   type: short-answer

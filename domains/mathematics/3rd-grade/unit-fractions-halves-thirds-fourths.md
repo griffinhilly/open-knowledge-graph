@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A unit fraction has numerator 1 and represents one equal part of a whole: ½ (one of two equal parts), ⅓ (one of three), ¼ (one of four). The denominator indicates how many equal parts partition the whole.
 
+## How It's Best Learned
+Have learners fold same-size paper strips into halves, thirds and fourths, label one part of each, and line the strips up to compare ½, ⅓ and ¼ directly. Ask how many ¼ pieces cover a whole strip. Include a shape cut into three unequal pieces and ask whether one piece is ⅓.
+
+## Common Misconceptions
+- ¼ is bigger than ½ because 4 is bigger than 2. (The whole is cut into more equal parts, so each part is smaller: ¼ < ½.)
+- Any one of three pieces is ⅓, even if the pieces are different sizes. (The parts must be equal. A shape cut into three unequal pieces does not show thirds.)
+- Half of a small pizza and half of a large pizza are the same amount. (A fraction is a part of its own whole, so half of a larger whole is more.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ A unit fraction has numerator 1 and represents one equal part of a whole: ½ (on
     - "You have the same amount — both got one slice"
     - "It depends on how large the pizza is"
   answer: 1
-  explanation: "Your friend has more pizza. When a whole is cut into fewer pieces, each piece is larger. 4 cuts give bigger slices than 8 cuts from the same pizza. So ¼ > ⅛ — even though 4 is smaller than 8. This is the crucial counterintuitive insight: for unit fractions, a larger denominator means a smaller piece, not a larger one. Option A is the most common wrong answer, reflecting the tempting but false idea that bigger numbers mean bigger fractions."
+  explanation: "Your friend has more pizza. When a whole is cut into fewer pieces, each piece is larger. 4 equal slices are bigger than 8 equal slices from the same pizza. So ¼ > ⅛ — even though 4 is smaller than 8. This is the crucial counterintuitive insight: for unit fractions, a larger denominator means a smaller piece, not a larger one. Option A is the most common wrong answer, reflecting the tempting but false idea that bigger numbers mean bigger fractions."
 
 - question: "Which of the following correctly orders these unit fractions from smallest to largest: ½, ¼, ⅓?"
   type: multiple-choice
@@ -49,7 +57,7 @@ A unit fraction has numerator 1 and represents one equal part of a whole: ½ (on
 - question: "Because 4 is larger than 2, the fraction ¼ is larger than ½."
   type: true-false
   answer: false
-  explanation: "This is the central misconception about unit fractions. ¼ is actually smaller than ½. The denominator counts how many equal pieces the whole is divided into — more pieces means smaller pieces. Think of cutting a sandwich: 4 equal cuts produce smaller pieces than 2 equal cuts. The 'bigger number = bigger fraction' intuition from whole numbers works in reverse for unit fractions."
+  explanation: "This is the central misconception about unit fractions. ¼ is actually smaller than ½. The denominator counts how many equal pieces the whole is divided into — more pieces means smaller pieces. Think of cutting a sandwich: 4 equal pieces are smaller than 2 equal pieces. The 'bigger number = bigger fraction' intuition from whole numbers works in reverse for unit fractions."
 
 - question: "The denominator of a fraction tells you how many equal parts the whole has been divided into."
   type: true-false

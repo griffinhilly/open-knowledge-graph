@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Treatment effects vary across individuals. Conditional average treatment effects (CATE) measure effects for specific subgroups or covariate values. Methods include subgroup analysis, interaction terms, machine learning trees, and causal forests.
 
+## How It's Best Learned
+Simulate a randomized trial where the true effect is 10 for the 30% of people over 40 and 0 for everyone else, so the ATE is 3. Regress the outcome on treatment, an over-40 dummy and their interaction to recover both effects. Then add 20 pure-noise covariates, test each one's interaction with treatment, and count how many look significant by chance.
+
+## Common Misconceptions
+- The effect is significant for women and not for men, so the effect differs by sex. (A significant result in one group and an insignificant one in another does not show a difference. Test the difference directly, for example with a treatment × sex interaction.)
+- A CATE tells you each person's own treatment effect. (τ(x) is an average over everyone with covariates x. People with the same x can respond differently, and no one's individual effect is observed, since each person shows only one potential outcome.)
+- If the effect is larger for older workers, age is what causes the larger effect. (Randomizing treatment does not randomize age. Age may stand in for other traits that differ with it, such as work experience.)
+
 ## Questions
 
 ```yaml

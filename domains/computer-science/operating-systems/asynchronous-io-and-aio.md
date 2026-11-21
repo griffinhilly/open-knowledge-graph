@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Asynchronous I/O allows a process to initiate an I/O operation and continue execution without blocking until completion. The kernel delivers completion notification via signals, callbacks, or polling mechanisms. AIO is essential for high-concurrency servers and improves latency and throughput compared to blocking I/O with multiple threads.
 
+## How It's Best Learned
+Write the same small task twice: read three files one after another with blocking calls, then submit all three reads and collect the completions as they arrive. Draw a timeline for each version that marks when the CPU sits idle. Then compare a readiness API (epoll: "this descriptor can be read now") with a completion API (io_uring or IOCP: "your read has finished").
+
+## Common Misconceptions
+- Non-blocking I/O with select or epoll is the same as asynchronous I/O. (Readiness APIs report when a descriptor can be read without waiting, and the process still does the read itself. Completion-based AIO submits the operation and reports when it has finished.)
+- Asynchronous I/O makes the disk or network faster. (The device takes about as long either way. The gain is that the process does other work during the wait, so more requests make progress at once.)
+- When an asynchronous read call returns, the data is already in the buffer. (The return only means the request was accepted. The program must not read or reuse the buffer until the completion notification arrives.)
+- Handling many I/O operations at once requires many threads. (One thread can keep many operations in flight and handle each completion as it arrives.)
+
 ## Questions
 
 ```yaml

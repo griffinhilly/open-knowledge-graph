@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 When an exception (fault, trap, or abort) occurs, the handler must save the interrupted context, diagnose the cause, take corrective action (e.g., allocate memory, terminate the process), and either resume or terminate execution.
 
+## How It's Best Learned
+Make a table with one row each for fault, trap and abort, and columns for an example, the saved return address, and the usual outcome. Then, on x86 Linux, write three tiny C programs: one that dereferences a null pointer, one that divides an integer by a zero read from input, and one that calls `getpid()`. Predict what each process experiences (SIGSEGV, SIGFPE, a normal return) before running it.
+
+## Common Misconceptions
+- Every exception returns to the next instruction. (A fault returns to the faulting instruction so it can be retried. A trap returns to the next instruction, and an abort usually does not return at all.)
+- An exception and a hardware interrupt are the same kind of event. (An exception is caused by the instruction the CPU is executing. A hardware interrupt comes from a device and has nothing to do with the current instruction.)
+- A page fault and a segmentation fault are the same thing. (A page fault is a CPU exception that the kernel often resolves by loading the page. A segmentation fault is the kernel's decision that the access was invalid, delivered to the process as SIGSEGV.)
+- The handler for a user program's exception runs inside that program. (The CPU switches to kernel mode and runs the kernel's handler. If the program has installed a signal handler, the kernel may then deliver a signal that runs it.)
+
 ## Questions
 
 ```yaml

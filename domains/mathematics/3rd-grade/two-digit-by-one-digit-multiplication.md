@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 To multiply 24 × 3, use the distributive property: break 24 into 20 + 4, then (20 × 3) + (4 × 3) = 60 + 12 = 72. Area models (rectangles divided into tens and ones) support this strategy before introducing the standard vertical algorithm.
 
+## How It's Best Learned
+Draw an area model for 24 × 3: a rectangle 3 tall and 24 wide, split into a 20-wide part and a 4-wide part, labeled 60 and 12. Next to it, record the partial products in a column (60 + 12 = 72) and then the vertical algorithm, matching the carried 1 to the ten inside 12. Then try 47 × 3 and 73 × 6 the same way.
+
+## Common Misconceptions
+- 25 × 4 is 2 × 4 and 5 × 4 written side by side, which gives 820. (The 2 means 20, so the partial products are 80 and 20, and 80 + 20 = 100.)
+- I multiply the tens and then just add the ones: 24 × 3 = 60 + 4 = 64. (Both parts are multiplied by 3: 60 + 12 = 72.)
+- In the vertical method, I add the carried digit before multiplying the tens: 3 × (2 + 1) = 9, so 24 × 3 = 92. (Multiply the tens first, then add the carried 1: 3 × 2 = 6, plus 1 is 7, giving 72.)
+
 ## Questions
 
 ```yaml

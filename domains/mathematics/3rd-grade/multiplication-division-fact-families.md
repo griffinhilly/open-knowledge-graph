@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A fact family ties four related number sentences: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Understanding these relationships reinforces that division undoes multiplication and shows how a single quantity can be expressed multiple ways.
 
+## How It's Best Learned
+Start with 12 tiles in 3 rows of 4. Have learners write one sentence for reading the rows, one for the columns, and one each for splitting the 12 into 3 equal rows and into 4 equal rows. Then move to fact-family triangles with one corner covered, such as 56 on top with 8 and a blank below, and ask which sentence finds the blank.
+
+## Common Misconceptions
+- A fact family is just one times fact and one division fact. (Three numbers such as 3, 4 and 12 give four sentences: two multiplication facts with the factors swapped and two division facts.)
+- In the division sentences, the numbers can go in any order, like 3 ÷ 12 = 4. (The product is the total being split, so it comes first: 12 ÷ 3 = 4 and 12 ÷ 4 = 3.)
+- Division facts have to be memorized separately from multiplication facts. (Each division fact can be read from a known multiplication fact: 7 × 8 = 56 gives 56 ÷ 8 = 7 and 56 ÷ 7 = 8.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ A fact family ties four related number sentences: 3 × 4 = 12, 4 × 3 = 12, 12 �
     - "7, 63, and 7 — because 63 divided by 7 equals 9, which should replace 9"
     - "7 and 9 only — 63 is the product, not a member of the family"
   answer: 0
-  explanation: "A fact family always consists of exactly three numbers (here 7, 9, and 63) and exactly four number sentences: two multiplication (7×9=63 and 9×7=63) and two division (63÷7=9 and 63÷9=7). The product (63) is just as much a member of the family as the factors. Option B introduces a false idea about six sentences — the family always has exactly four."
+  explanation: "A fact family with two different factors consists of three numbers (here 7, 9, and 63) and exactly four number sentences: two multiplication (7×9=63 and 9×7=63) and two division (63÷7=9 and 63÷9=7). The product (63) is just as much a member of the family as the factors. Option B introduces a false idea about six sentences — a family like this one has exactly four."
 
 - question: "Knowing 6 × 7 = 42 automatically gives you the division fact 42 ÷ 7 = 6 without any additional calculation."
   type: true-false
@@ -65,7 +73,7 @@ A fact family ties four related number sentences: 3 × 4 = 12, 4 × 3 = 12, 12 �
 
 ## Explainer
 
-You have already memorized multiplication and division facts — you know that 3 × 4 = 12 and that 12 ÷ 4 = 3. A **fact family** makes the connection between these facts explicit: three numbers (like 3, 4, and 12) are related, and knowing any one multiplication fact gives you three more facts for free. The family always contains exactly four sentences, and they all say the same thing in different ways.
+You have already memorized multiplication and division facts — you know that 3 × 4 = 12 and that 12 ÷ 4 = 3. A **fact family** makes the connection between these facts explicit: three numbers (like 3, 4, and 12) are related, and knowing any one multiplication fact gives you three more facts for free. When the two factors are different, the family contains four sentences, and they all say the same thing in different ways.
 
 Think of a rectangle made of 12 tiles arranged in 3 rows of 4. That single picture captures all four facts at once: 3 rows of 4 equals 12 tiles (3 × 4 = 12). 4 columns of 3 equals 12 tiles (4 × 3 = 12). If you have 12 tiles and arrange them in 3 equal rows, you get 4 per row (12 ÷ 3 = 4). If you arrange them in 4 equal rows, you get 3 per row (12 ÷ 4 = 3). The rectangle hasn't changed — you are just reading it from different directions.
 

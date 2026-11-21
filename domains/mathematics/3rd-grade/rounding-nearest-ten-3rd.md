@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Rounding to the nearest ten replaces a number with the closest multiple of 10. Numbers ending in 0–4 round down; 5–9 round up. A number line visually shows which ten is nearest: 34 is closer to 30, but 37 is closer to 40.
 
+## How It's Best Learned
+Have learners mark 34 and 37 on a number line from 30 to 40, with 35 marked as the halfway point, and count the hops to each end. After several numbers, they state the ones-digit rule from what they saw. Include 35 to discuss the round-up convention, and 96, where rounding up lands on 100.
+
+## Common Misconceptions
+- Rounding means changing the ones digit to 0, so 37 rounds to 30. (That only works when rounding down. 37 is 3 away from 40 and 7 away from 30, so it rounds up to 40.)
+- The tens digit decides, so 45 rounds to 40 because 4 is small. (The tens digit tells you which two tens the number lies between. The ones digit decides the direction, and 5 rounds up, so 45 rounds to 50.)
+- Rounding 97 up keeps it in the nineties. (Rounding up goes to the next ten, and the ten after 90 is 100.)
+
 ## Questions
 
 ```yaml

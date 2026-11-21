@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Even numbers are divisible by 2 (0, 2, 4, 6, 8...); odd numbers have a remainder of 1 when divided by 2 (1, 3, 5, 7, 9...). Patterns emerge: even + even = even, odd + odd = even, even + odd = odd.
 
+## How It's Best Learned
+Build each number as a two-row tower of cubes, so an odd number has one cube sticking out. Join two towers and see whether the extra cubes pair up. Then have learners predict whether sums like 47 + 38 are odd or even from the ones digits, and check by adding. Finish by testing a false claim such as "odd + odd = odd" with examples.
+
+## Common Misconceptions
+- Two odd numbers add up to an odd number. (The leftover one from each odd number pairs up with the other, so odd + odd is even: 3 + 5 = 8.)
+- A number like 34 is odd because it has an odd digit in it. (The ones digit decides: 34 ends in 4, so it is even, and it splits into 17 pairs.)
+- Zero is neither odd nor even. (Zero is even: it splits into two equal groups of 0 with nothing left over.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Even numbers are divisible by 2 (0, 2, 4, 6, 8...); odd numbers have a remainder
   answer: true
   explanation: "True — and this surprises many students. Each odd number has one extra unpaired unit. When you combine two odd numbers, those two leftover units pair up with each other, leaving nothing unpaired in the total. For example: 3 + 5 = 8, 7 + 9 = 16, 11 + 13 = 24. This holds without exception."
 
-- question: "You is expected to calculate the actual sum to determine whether 47 + 38 is odd or even."
+- question: "You are expected to calculate the actual sum to determine whether 47 + 38 is odd or even."
   type: true-false
   answer: false
   explanation: "False. Parity rules let you predict without calculating. 47 is odd and 38 is even; odd + even = odd. So 47 + 38 must be odd — and indeed, 47 + 38 = 85, which is odd. Using known structure to predict outcomes without full calculation is exactly what these rules are for."

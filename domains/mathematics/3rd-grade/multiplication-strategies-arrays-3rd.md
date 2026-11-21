@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 An array is a rectangular arrangement of objects in rows and columns. A 4-by-6 array has 4 rows and 6 objects in each row, representing 4 × 6 = 24. Arrays make multiplication concrete and visible, supporting mental strategies and understanding of commutativity.
 
+## How It's Best Learned
+Give learners grid paper and a hard fact such as 6 × 7. They draw the 6-by-7 array, cut it after the fifth column, and write 6 × 5 + 6 × 2 = 30 + 12 = 42. Then they cut it a different way, 6 × 4 + 6 × 3 = 24 + 18 = 42, to see that any cut gives the same total. Turning the paper shows 7 rows of 6.
+
+## Common Misconceptions
+- When I split an array, the two parts have to be equal halves. (The cut can go after any column, as long as the two column counts add up to the original factor, like 5 + 2 = 7.)
+- After splitting, I multiply the two partial products. (The partial products are added, because the two smaller arrays together hold every tile of the original: 30 + 12 = 42.)
+- To split 6 × 7, I can split both numbers and use 3 × 5 + 3 × 2. (Cut along one side only, so each part keeps the full other side: 6 × 5 + 6 × 2. Splitting both sides makes four pieces, and 3 × 5 + 3 × 2 counts only two of them.)
+
 ## Questions
 
 ```yaml

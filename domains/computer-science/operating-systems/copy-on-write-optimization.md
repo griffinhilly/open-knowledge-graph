@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Copy-on-write defers copying memory pages until a process modifies them, reducing overhead when child processes immediately exec(). When fork() creates a child, both parent and child share physical pages; modification triggers a page fault and copy. CoW is essential for efficient process creation in modern operating systems and reduces memory waste.
 
+## How It's Best Learned
+Draw the parent's and child's page tables right after fork(), with every entry pointing at the same physical frames and marked read-only. Then have the child write to one page and redraw: one new frame, one entry now writable, every other entry still shared. Repeat with the parent writing to a different page, and count how many frames were copied in total.
+
+## Common Misconceptions
+- Reading a shared page after fork() causes it to be copied. (Reads are served from the shared frame with no fault. Only a write to a shared page triggers a copy.)
+- The first write after fork() copies the whole address space. (Only the page that was written is copied. Every other page stays shared until it is written too.)
+- The fault on a write to a copy-on-write page is an error that will crash the process. (The page is read-only on purpose. The kernel recognizes the copy-on-write page, copies it, makes the new copy writable and lets the write complete.)
+- Because parent and child share pages, each can see the other's writes. (A write gives the writing process its own private copy first, so neither process sees the other's changes to private memory.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Picture graphs use symbols (pictures) to represent data. A scale explains what each symbol represents—for example, one apple picture = 2 real apples. Scales are necessary when data quantities are large, making one-symbol-per-item impractical.
 
+## How It's Best Learned
+Give learners a small data set, such as 12, 8 and 6 votes, and have them graph it twice: one symbol per vote, then with a key of each symbol = 2. Comparing the graphs shows the symbol counts halve while the totals stay the same. Then have them read a graph with a key of 10 by skip-counting along each row, including one half symbol.
+
+## Common Misconceptions
+- Each picture stands for one thing, so I just count the pictures. (Read the key first. Five symbols with "each symbol = 3" means 5 × 3 = 15.)
+- A half symbol does not count. (A half symbol stands for half the scale value: if each symbol = 4, half a symbol is 2.)
+- Any scale works for any data. (A scale that divides most values evenly is easier to draw and read. A value of 7 with a scale of 5 needs 2/5 of a symbol, which is hard to show.)
+
 ## Questions
 
 ```yaml

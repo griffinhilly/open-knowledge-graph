@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 An operating system is system software that manages hardware resources and provides services to applications. It handles resource allocation, execution control, and protection to enable multiple programs to run concurrently and safely share hardware. Modern operating systems are essential intermediaries between applications and physical hardware.
 
+## How It's Best Learned
+Pick one everyday action, such as saving a file in a text editor, and list every point where the OS is involved: the system call, the file system finding free space, the driver talking to the disk, and the scheduler running other programs while the write waits. Label each item as resource management, abstraction or protection. Then repeat the exercise for a second action, such as playing a video.
+
+## Common Misconceptions
+- The operating system is the desktop, windows and icons on the screen. (The graphical shell is an ordinary program running on top of the OS. The core of the OS is the kernel, which manages hardware and serves system calls.)
+- Applications talk to the hardware directly, and the OS only supervises. (Applications normally reach hardware through system calls. In user mode, the CPU blocks privileged instructions and direct device access.)
+- The kernel is a program that runs constantly in the background. (Much of the kernel's work happens in response to events: system calls, interrupts and exceptions. Between those events, the CPU runs application code.)
+- Multitasking means the CPU runs all programs at the same instant. (Each core runs one thread at a time, or a few with simultaneous multithreading, and the OS switches between programs quickly enough to look simultaneous. Real parallelism is limited by the number of cores and hardware threads.)
+
 ## Questions
 
 ```yaml

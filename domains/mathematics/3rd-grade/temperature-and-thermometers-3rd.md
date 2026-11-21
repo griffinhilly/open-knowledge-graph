@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 Temperature measures how hot or cold something is. Thermometers show temperature in degrees Fahrenheit or Celsius. Water freezes at 32°F (0°C) and boils at 212°F (100°C). Students learn to read and interpret temperature scales.
 
+## How It's Best Learned
+Treat the thermometer as an up-and-down number line. Before each reading, learners work out what one space is worth: if 60 and 70 are labeled with 10 spaces between them, each space is 1 degree. Then set Celsius and Fahrenheit thermometers side by side and mark the anchors, freezing at 0°C and 32°F and boiling at 100°C and 212°F. A week of morning readings links the numbers to how the day feels.
+
+## Common Misconceptions
+- Water freezes at 0°F. (On the Fahrenheit scale water freezes at 32°F. The freezing point is 0 on the Celsius scale.)
+- 30°C is colder than 60°F because 30 is a smaller number. (The two scales use different-sized degrees, so compare within one scale. 30°C is a hot day, much warmer than 60°F.)
+- Each small mark on a thermometer is 1 degree. (What a mark is worth depends on the scale. Count the spaces between two labels before reading.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Temperature measures how hot or cold something is. Thermometers show temperature
 - question: "A temperature of 50°C is below the boiling point of water."
   type: true-false
   answer: true
-  explanation: "Water boils at 100°C. Since 50°C is only half of 100°C, it is well below boiling — roughly equivalent to a very hot bath or an extreme heat wave. The Celsius scale is particularly intuitive for these comparisons because 0°C = freezing and 100°C = boiling, creating a clean 0–100 reference range for everyday temperatures."
+  explanation: "Water boils at 100°C. Since 50°C is only half of 100°C, it is well below boiling — hotter than bath water (about 40°C) and about as hot as the air in an extreme heat wave. The Celsius scale is particularly intuitive for these comparisons because 0°C = freezing and 100°C = boiling, creating a clean 0–100 reference range for everyday temperatures."
 
 - question: "Why are the freezing and boiling points of water useful anchors when learning to interpret temperature scales?"
   type: short-answer
@@ -59,10 +67,10 @@ Temperature measures how hot or cold something is. Thermometers show temperature
 
 ## Explainer
 
-**Temperature** is a measure of how much thermal energy something has — in everyday terms, how hot or cold it is. A **thermometer** measures temperature by using a liquid (traditionally mercury, now often colored alcohol) that expands when warmed and contracts when cooled. The liquid rises or falls inside a narrow tube marked with a numbered scale, and you read the temperature where the liquid's surface meets the scale.
+**Temperature** is a measure of how fast the tiny particles in something are moving on average — in everyday terms, how hot or cold it is. A **thermometer** measures temperature by using a liquid (traditionally mercury, now often colored alcohol) that expands when warmed and contracts when cooled. The liquid rises or falls inside a narrow tube marked with a numbered scale, and you read the temperature where the liquid's surface meets the scale.
 
 Two scales are commonly used. **Fahrenheit** (°F) is used in the United States for everyday weather and cooking. On this scale, water freezes at 32°F and boils at 212°F. So a warm summer day might be 85°F, a fever is around 100°F, and a cold winter morning might be 10°F. **Celsius** (°C) is used in science and in most other countries. Water freezes at 0°C and boils at 100°C, which makes the scale feel very logical — 0 is cold enough to freeze, 100 is hot enough to boil. A comfortable room is around 20–22°C.
 
-Reading a thermometer is similar to reading a ruler or number line: find the line where the liquid top sits and read the nearest labeled number, then count tick marks up or down if the liquid falls between labeled marks. If each space between labeled marks is divided into 2 equal parts, each tick equals half a degree; divided into 5 equal parts, each tick equals 2 degrees. Pay attention to how the scale is divided before you read.
+Reading a thermometer is similar to reading a ruler or number line: find the line where the liquid top sits and read the nearest labeled number, then count tick marks up or down if the liquid falls between labeled marks. If the labels go up by 1 degree and each space between them is divided into 2 equal parts, each tick equals half a degree; if the labels go up by 10 degrees and each space is divided into 5 equal parts, each tick equals 2 degrees. Pay attention to how the scale is divided before you read.
 
 Temperature is not just a school concept — it appears in weather forecasts, cooking recipes, science experiments, and medical care. When you hear "the high today is 72°F," you're reading a thermometer's output. When a recipe says "bake at 350°F," someone calibrated an oven with a thermometer. Getting comfortable reading and interpreting temperature now prepares you for all those real-world uses.

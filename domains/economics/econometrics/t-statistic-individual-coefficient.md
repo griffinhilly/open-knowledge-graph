@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The t-statistic tⱼ = (β̂ⱼ - βⱼ₀) / se(β̂ⱼ) tests individual coefficients under normality, following a t-distribution with n - k degrees of freedom under H₀: βⱼ = βⱼ₀. It is used to construct confidence intervals and conduct significance tests on individual parameters.
 
+## How It's Best Learned
+Take a printed regression table and recompute each t-statistic as coefficient divided by standard error, then check it against the reported p-value. Next test a null other than zero. With β̂ = 0.8 and se = 0.15, t ≈ 5.33 against β = 0, but t = (0.8 − 1)/0.15 ≈ −1.33 against β = 1. At the 5% level, the same estimate rejects the first null and not the second.
+
+## Common Misconceptions
+- An insignificant coefficient shows that the variable has no effect. (Failing to reject means the data cannot rule out zero. The confidence interval may still include effects large enough to matter.)
+- A larger t-statistic means a larger or more important effect. (The t-statistic measures the estimate relative to its standard error. In a very large sample, a tiny effect can have a large t.)
+- The t-statistic in a regression table tests any hypothesis about the coefficient. (Software reports t for H₀: βⱼ = 0. To test another value, subtract that value from the estimate before dividing by the standard error.)
+- The usual t-test stays valid when the errors are heteroskedastic. (The usual standard error assumes constant error variance. Under heteroskedasticity, build the t-statistic from a robust standard error, which is approximately valid in large samples.)
+
 ## Questions
 
 ```yaml

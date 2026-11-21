@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A right angle measures 90 degrees and forms an L-shape or corner like the corner of a square or rectangle. Identifying right angles helps classify shapes (rectangles have 4 right angles; triangles may have 0 or 1).
 
+## How It's Best Learned
+Give learners cut-out shapes: rectangles, squares, triangles, a leaning parallelogram, and a trapezoid with two right angles. They test every corner with a paper corner, mark each right angle with the small square symbol, and sort the shapes by how many right angles they have. Then ask them to draw a triangle with two right angles; trying it shows the sides never meet.
+
+## Common Misconceptions
+- A square turned on its point is a diamond with no right angles. (Turning a shape does not change its angles. A tilted square still has four right angles.)
+- If one corner of a four-sided shape is a right angle, all four are. (Check each corner. A trapezoid can have two right angles and two that are not.)
+- A shape with a right angle must be a square or a rectangle. (Right triangles and some trapezoids also have right angles.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ A right angle measures 90 degrees and forms an L-shape or corner like the corner
     - "0 right angles, because the slanted corners are acute or obtuse, not 90 degrees"
     - "1 right angle, at the sharpest corner of the shape"
   answer: 2
-  explanation: "A typical parallelogram (think of a leaning rectangle) has no right angles — its corners are either acute (sharp) or obtuse (wide open), not exactly 90 degrees. Right angles belong to the rectangle family. A rectangle IS a parallelogram, but a special one where all four corners are exactly 90 degrees. Shapes outside the rectangle family — like slanted parallelograms, rhombuses (diamond shapes), or most trapezoids — have no right angles at all."
+  explanation: "A typical parallelogram (think of a leaning rectangle) has no right angles — its corners are either acute (sharp) or obtuse (wide open), not exactly 90 degrees. Right angles belong to the rectangle family. A rectangle IS a parallelogram, but a special one where all four corners are exactly 90 degrees. Many shapes outside the rectangle family — like slanted parallelograms, rhombuses (diamond shapes), or most trapezoids — have no right angles at all."
 
 - question: "You want to check whether a corner on a hand-drawn shape is a right angle. What is the most reliable method?"
   type: multiple-choice

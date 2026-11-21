@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Rounding numbers to the nearest ten or hundred helps with estimation. Before calculating 47 + 38, rounding to 50 + 40 = 90 provides a quick estimate to check if the exact answer is reasonable.
 
+## How It's Best Learned
+Have learners write an estimate before each exact sum: 47 + 38 becomes 50 + 40 = 90, and the exact 85 is checked against it. Show a worked answer with a planted error, such as 47 + 38 = 715 from adding each column without regrouping, and let the estimate catch it. Then round 247 + 389 to tens (640) and to hundreds (600), and compare both with the exact 636.
+
+## Common Misconceptions
+- If my exact answer does not match my estimate, the exact answer is wrong. (An estimate is only close, so 85 and 90 can both be right. A big gap, like 175 against 90, is what signals a mistake.)
+- Estimating is the same as guessing. (An estimate comes from rounding the numbers and computing with the rounded values, so it can be checked and explained.)
+- To estimate, I work out the exact answer and then round it. (Round the numbers first and then compute. Rounding an answer after you find it cannot check that answer.)
+
 ## Questions
 
 ```yaml
@@ -49,10 +57,10 @@ Rounding numbers to the nearest ten or hundred helps with estimation. Before cal
   answer: false
   explanation: "This is a common misconception. Estimation has two uses: (1) providing a quick approximate answer when precision isn't needed, and (2) checking whether an exact calculation is reasonable — even when you have already computed exactly. The second use is arguably more important: after solving 238 × 47, an estimate of 200 × 50 = 10,000 tells you the exact answer should be in the thousands. If your calculator shows 11,186, that's plausible; if it shows 111,860, something went wrong. Estimation serves as a built-in error detector."
 
-- question: "Rounding to the nearest ten gives a closer estimate than rounding to the nearest hundred."
+- question: "Rounding to the nearest ten usually gives a closer estimate than rounding to the nearest hundred."
   type: true-false
   answer: true
-  explanation: "Rounding to the nearest ten preserves more precision than rounding to the nearest hundred, so the estimate is closer to the exact answer. For example, 247 + 389: rounding to hundreds gives 200 + 400 = 600, while rounding to tens gives 250 + 390 = 640. The exact answer is 636, so the tens estimate (640) is much closer. The tradeoff is that rounding to hundreds is faster. Choosing between the two is a judgment call based on how much precision you need versus how quickly you need the answer."
+  explanation: "Rounding to the nearest ten preserves more precision than rounding to the nearest hundred, so the estimate is usually closer to the exact answer. For example, 247 + 389: rounding to hundreds gives 200 + 400 = 600, while rounding to tens gives 250 + 390 = 640. The exact answer is 636, so the tens estimate (640) is much closer. The tradeoff is that rounding to hundreds is faster. Choosing between the two is a judgment call based on how much precision you need versus how quickly you need the answer."
 
 - question: "Why is estimation described as a 'built-in accuracy check' for exact calculations?"
   type: short-answer
@@ -64,7 +72,7 @@ Rounding numbers to the nearest ten or hundred helps with estimation. Before cal
 
 You have practiced rounding numbers to the nearest ten and nearest hundred — finding the friendly, round number closest to an awkward one. Now you will put that skill to work in a real context: **estimation**. Instead of computing an exact answer and then wondering if it's correct, estimation lets you quickly predict roughly what the answer should be before you calculate, giving you a built-in accuracy check.
 
-Here is the basic move: before solving 47 + 38, round each number to the nearest ten. 47 rounds to 50; 38 rounds to 40. Now the problem becomes 50 + 40 = 90, which you can compute instantly in your head. Your **estimate** is 90. When you calculate the exact answer, 47 + 38 = 85, you can ask: is 85 close to 90? Yes — both are in the eighties, so the answer is reasonable. If you had accidentally gotten 185, the estimate of 90 would immediately flag that something had gone wrong.
+Here is the basic move: before solving 47 + 38, round each number to the nearest ten. 47 rounds to 50; 38 rounds to 40. Now the problem becomes 50 + 40 = 90, which you can compute instantly in your head. Your **estimate** is 90. When you calculate the exact answer, 47 + 38 = 85, you can ask: is 85 close to 90? Yes — they are only 5 apart, so the answer is reasonable. If you had accidentally gotten 185, the estimate of 90 would immediately flag that something had gone wrong.
 
 Estimation is also the right tool when an exact answer isn't needed at all. Suppose you're at a store with $20 and your items cost $3.47, $5.89, and $4.12. You don't need the precise sum — you just need to know if you have enough. Round to $3 + $6 + $4 = $13. Safely under $20, so you're fine. The speed of estimation is the entire point: you trade a small amount of precision for a large gain in convenience.
 

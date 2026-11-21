@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Three-digit numbers can be written in expanded form to show the value of each digit. For example, 234 = 200 + 30 + 4. This makes clear that the 2 represents 200, not just 2.
 
+## How It's Best Learned
+Have learners build 234 with base-ten blocks (2 hundreds flats, 3 tens rods, 4 ones cubes) and write one addend for each kind of block: 200 + 30 + 4. Then build 305, which has no rods, and write 300 + 0 + 5. Place-value cards for 200, 30 and 4 that stack into 234 let learners pull a number apart and put it back together.
+
+## Common Misconceptions
+- The expanded form of 234 is 2 + 3 + 4. (Each addend keeps its place value: 200 + 30 + 4. The sum 2 + 3 + 4 is only 9.)
+- A zero in a number does nothing, so 305 means the same as 35. (The zero shows there are no tens and keeps the 3 in the hundreds place: 305 = 300 + 0 + 5, while 35 = 30 + 5.)
+- 400 + 7 is written as 47. (There are no tens, so a zero holds the tens place: 400 + 7 = 407.)
+
 ## Questions
 
 ```yaml

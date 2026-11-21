@@ -23,6 +23,9 @@ status: validated
 ## Core Idea
 First-Come-First-Served is the simplest scheduling algorithm: processes run in the order they arrive until completion. It is non-preemptive, fair, and easy to implement. However, short jobs can suffer long waits if a long job arrives first, causing the convoy effect and poor average waiting time.
 
+## How It's Best Learned
+Draw Gantt charts for the same three jobs in two arrival orders. With a 24 ms job first and two 3 ms jobs behind it, the waits are 0, 24 and 27 ms, for an average of 17 ms. With the two short jobs first, the waits are 0, 3 and 6 ms, for an average of 3 ms. The gap between the two charts is the convoy effect.
+
 ## Common Misconceptions
 FCFS is optimal (it is not; convoy effect harms responsiveness). All non-preemptive algorithms are equally bad (FCFS often outperforms preemptive scheduling for CPU-bound workloads).
 

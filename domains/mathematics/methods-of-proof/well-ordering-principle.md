@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The well-ordering principle states every non-empty set of positive integers has a least element. Logically equivalent to mathematical induction, it can prove statements by assuming a counterexample exists and deriving a contradiction via the least element.
 
+## How It's Best Learned
+Before any proof, test the principle on four sets: the even positive integers, the integers above a million, all of ℤ, and the open interval (0, 1). Then prove that every integer greater than 1 has a prime factor. Write S, the set of failures, name its least element m, and list what minimality gives you: every k with 1 < k < m has a prime factor.
+
+## Common Misconceptions
+- The well-ordering principle says every non-empty set of numbers has a smallest element. (It applies to non-empty sets of positive integers. The open interval (0, 1) is non-empty and has no least element, because for any x in it, x/2 is also in it and smaller.)
+- Well-ordering fails for the reals only because they are dense, so any discrete set is well-ordered. (Discreteness is not enough: ℤ has no least element. A non-empty set of integers has a least element when it has a lower bound, which ℤ lacks.)
+- A minimal-counterexample proof works with any counterexample. (The contradiction depends on minimality. It uses the fact that every smaller positive integer satisfies the statement, which is true only of the least counterexample.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ The well-ordering principle states every non-empty set of positive integers has 
   answer: 3
   explanation: "Options A, B, and C are all sets of positive integers, so the well-ordering principle guarantees each has a least element (2, 5, and 1,000,001 respectively). But (0, 1) is a set of positive real numbers, not positive integers, and has no least element: for any x in (0, 1), the value x/2 is also in (0, 1) and is smaller. This shows the well-ordering principle is specific to the natural numbers — it fails for positive real numbers because the reals are dense (no 'next' number), not discrete."
 
-- question: "The well-ordering principle is a stronger statement than mathematical induction — it can prove results that induction can seldom."
+- question: "The well-ordering principle is a stronger statement than mathematical induction — it can prove results that induction cannot."
   type: true-false
   answer: false
   explanation: "The well-ordering principle and mathematical induction (including strong induction) are logically equivalent — each can be derived from the other. Given well-ordering, you can prove induction; given induction, you can prove well-ordering. Neither is more powerful. The practical difference is stylistic: induction naturally expresses 'build up step-by-step,' while proof by minimal counterexample (well-ordering) naturally expresses 'assume failure and derive contradiction.' Both are always available for any statement about positive integers."
@@ -57,8 +65,8 @@ The well-ordering principle states every non-empty set of positive integers has 
 
 - question: "Explain why the well-ordering principle fails for the positive real numbers, and what this reveals about what makes the positive integers special."
   type: short-answer
-  answer: "The positive real numbers do not satisfy well-ordering because any non-empty subset need not have a minimum. The open interval (0, 1) contains positive reals but has no least element: for any x in (0, 1), x/2 is also in (0, 1) and is smaller. The positive integers are special because they are discrete — between any two integers there are only finitely many others, so any non-empty set must eventually reach a bottom. The reals are dense — between any two reals there are infinitely many others — so you can always descend further without hitting a minimum."
-  explanation: "This discreteness is the foundational property that makes induction and well-ordering work for ℕ but not for ℝ. Both proof techniques depend on the existence of a 'first failure' — a smallest integer for which the statement fails. In a dense ordered set like ℝ, no such first failure need exist. The well-ordering principle is not a logical tautology; it is an axiom capturing what's structurally unique about the natural numbers."
+  answer: "The positive real numbers do not satisfy well-ordering because any non-empty subset need not have a minimum. The open interval (0, 1) contains positive reals but has no least element: for any x in (0, 1), x/2 is also in (0, 1) and is smaller. The positive integers are special because they are discrete and bounded below — each positive integer has only finitely many positive integers below it, so a non-empty set of them has only finitely many candidates below any member and must reach a bottom. The reals are dense — between any two reals there are infinitely many others — so you can always descend further without hitting a minimum."
+  explanation: "This combination of discreteness and a lower bound is the foundational property that makes induction and well-ordering work for ℕ but not for ℝ. Both proof techniques depend on the existence of a 'first failure' — a smallest integer for which the statement fails. In a dense ordered set like ℝ, no such first failure need exist. The well-ordering principle is not a logical tautology; it is an axiom capturing what's structurally unique about the natural numbers."
 ```
 
 ## Explainer

@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Multiplying a two-digit number by a one-digit number can be done by decomposing the two-digit number into tens and ones, multiplying each part, and adding: 24 × 3 = (20 × 3) + (4 × 3) = 60 + 12 = 72. Arrays and area models support this understanding.
 
+## How It's Best Learned
+Have learners build 24 three times with base-ten blocks, then count the rods (6 tens = 60) and the cubes (12 ones). Trading 10 cubes for a rod shows 72. Next, draw the area model and write (20 × 3) + (4 × 3) under the blocks. Ask for an estimate first: 24 is near 25, and 25 × 3 = 75, so 72 is reasonable.
+
+## Common Misconceptions
+- For 24 × 3, I get 2 × 3 = 6 and 4 × 3 = 12, so the answer is 612. (The 2 is 2 tens, so 2 × 3 is 6 tens, or 60. Then 60 + 12 = 72.)
+- Splitting 24 into 20 + 4 is only a way to get close to the answer. (The parts add up to exactly 24, so 20 × 3 + 4 × 3 is exactly 24 × 3.)
+- 20 × 3 is a new fact I have to memorize. (20 is 2 tens, so 20 × 3 is 6 tens, or 60, from the fact 2 × 3 = 6.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ Multiplying a two-digit number by a one-digit number can be done by decomposing 
   answer: true
   explanation: "Correct. 24 = 20 + 4, so 24 × 3 = (20 + 4) × 3 = (20 × 3) + (4 × 3) = 60 + 12 = 72. This decomposition works because our number system is built on place value, and the distributive property guarantees that multiplying each part then adding equals multiplying the whole."
 
-- question: "Decomposing a two-digit number into tens and ones before multiplying is mainly necessary when you can seldom remember the answer."
+- question: "Decomposing a two-digit number into tens and ones before multiplying is mainly necessary when you cannot remember the answer."
   type: true-false
   answer: false
   explanation: "Decomposing is not a memory workaround — it is the fundamental strategy that scales to all larger multiplications. Understanding why it works (place value + distributive property) is more important than any specific answer, because the identical method extends to two-digit by two-digit, three-digit by two-digit, and beyond. The strategy IS the mathematical understanding."

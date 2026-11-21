@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Students read time to the nearest minute using hour and minute hands. The hour hand points between numbers; the minute hand points to a number representing 5 minutes. Times like 3:17 and 3:47 require recognizing minutes past and before the hour.
 
+## How It's Best Learned
+Start from a time learners can already read, such as 3:15, then move the minute hand one tick at a time and say each time aloud: 3:16, 3:17. At first, a clock face with 5, 10, 15 and so on written outside the numbers helps; remove it once counting on from the landmarks is quick. Then name the same times as minutes past and minutes to: 3:47 is 13 minutes to 4.
+
+## Common Misconceptions
+- At 3:50 the hour hand is almost at the 4, so the time is 4:50. (The hour is the number the hour hand has most recently passed, so the time is still 3:50.)
+- The minute hand pointing at the 4 means 4 minutes. (Each number marks 5 minutes, so the 4 means 20 minutes.)
+- Two ticks past the 3 is 16 minutes, counting 15 as the first tick. (Start at 15 and count each tick after it: 16, 17. Two ticks past the 3 is 17 minutes.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ Students read time to the nearest minute using hour and minute hands. The hour h
     - "4:53 — it is 13 minutes before 5 o'clock"
     - "You cannot read the hour because the hand is between numbers"
   answer: 1
-  explanation: "The hour hand reads the number it has most recently passed — not the nearest number. Even when the hand is very close to the 5, if it hasn't crossed the 5, the hour is 4. At 4:47, the hour hand has traveled about 78% of the way from 4 to 5, which is why it appears close to 5. Option C describes the same time correctly as '13 minutes to 5' but isn't one of the standard time formats asked here. Option A is the classic trap — proximity to a number is not the same as having passed it."
+  explanation: "The hour hand reads the number it has most recently passed — not the nearest number. Even when the hand is very close to the 5, if it hasn't crossed the 5, the hour is 4. At 4:47, the hour hand has traveled about 78% of the way from 4 to 5, which is why it appears close to 5. Option C mixes up the two ways of saying the time: 4:47 is 13 minutes to 5, but 4:53 is only 7 minutes to 5, a different time. Option A is the classic trap — proximity to a number is not the same as having passed it."
 
 - question: "The hour hand on an analog clock moves continuously and is between two numbers for most of each hour, not just at the exact o'clock position."
   type: true-false

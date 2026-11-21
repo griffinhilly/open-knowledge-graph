@@ -22,7 +22,13 @@ status: validated
 WLS applies inverse-variance weights to observations to correct for heteroskedasticity. High-variance observations receive lower weight, improving efficiency when the variance structure is known or can be estimated.
 
 ## How It's Best Learned
-Estimate the variance function from residuals, then use predicted variances as weights in a second-stage regression. Compare WLS standard errors to OLS standard errors to verify the efficiency gain.
+Estimate the variance function from residuals, then use the inverses of the predicted variances as weights in a second-stage regression. Compare WLS standard errors to OLS standard errors to verify the efficiency gain.
+
+## Common Misconceptions
+- The WLS weight is the inverse of each observation's standard deviation. (The weight on each squared residual is 1/σᵢ². Dividing each observation by σᵢ is the equivalent transformation, which is why the square root of the weight appears there.)
+- If WLS and OLS estimates differ a lot, heteroskedasticity must have biased OLS. (Heteroskedasticity alone biases neither estimator, so the two should differ only by sampling noise. A large, systematic gap points to a problem with the model of the mean, such as the wrong functional form.)
+- WLS standard errors are valid whatever variance model you chose. (They rely on the variance model being right. With feasible WLS, a common safeguard is to report robust standard errors as well.)
+- The R² from WLS can be compared directly with the R² from OLS. (The WLS R² describes the fit of the weighted, transformed model, so it measures something different from the OLS R².)
 
 ## Questions
 

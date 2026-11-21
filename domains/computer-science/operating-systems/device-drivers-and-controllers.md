@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Device drivers are kernel code modules that manage hardware devices, translating high-level I/O operations into device-specific commands and protocols. Hardware controllers execute these commands and signal completion via interrupts. Device drivers abstract hardware differences and provide a uniform interface to user programs, isolating applications from hardware details.
 
+## How It's Best Learned
+Trace one `read()` of a disk file as a chain of arrows: system call, file system, driver, controller registers, interrupt, interrupt handler, wake-up of the waiting process. On each arrow, write what is passed down or back. Then run `lspci -k` on a Linux machine to see which kernel driver is bound to each device.
+
+## Common Misconceptions
+- The driver and the controller are the same thing. (The controller is hardware that runs the device. The driver is kernel software that gives the controller commands through its registers.)
+- The CPU sits in the driver waiting until the device finishes. (After issuing a command, the driver usually lets the CPU run other work. The controller raises an interrupt when the operation is done.)
+- A uniform interface means drivers share the same internal code. (Drivers expose the same operations, such as open, read, write and ioctl, but each driver's internals are specific to its hardware.)
+- A crash in a driver affects only programs that use that device. (A driver in kernel space shares the kernel's memory and privilege, so one bad pointer can corrupt or crash the whole system.)
+
 ## Questions
 
 ```yaml

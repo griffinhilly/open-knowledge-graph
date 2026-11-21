@@ -21,7 +21,16 @@ status: validated
 # Message Passing IPC: Semantics and Guarantees
 
 ## Core Idea
-Message passing provides asynchronous, indirect IPC: senders and receivers need not know each other. Semantics vary: blocking vs. non-blocking send/receive, FIFO vs. priority ordering, and reliability guarantees (at-most-once, at-least-once, exactly-once).
+Message passing can provide asynchronous, indirect IPC, in which senders and receivers need not know each other; it can also be synchronous or direct. Semantics vary: blocking vs. non-blocking send/receive, FIFO vs. priority ordering, and reliability guarantees (at-most-once, at-least-once, exactly-once).
+
+## How It's Best Learned
+Make a two-by-two table of blocking and non-blocking send against blocking and non-blocking receive, and write in each cell what each side does while the other is not ready. Then act out a lost acknowledgment: the receiver processes a message and sends an ack, the ack is lost, and the sender times out. Write what at-most-once, at-least-once and exactly-once delivery each do next.
+
+## Common Misconceptions
+- Exactly-once delivery is at-least-once delivery over a more reliable network. (Retries alone produce duplicates whenever an acknowledgment is lost. Exactly-once effects need deduplication state, such as message IDs the receiver remembers, or idempotent handlers.)
+- When a non-blocking send returns, the message has been delivered. (It means the message was handed to the channel. The receiver may not have it yet, and under at-most-once delivery it may never arrive.)
+- A FIFO channel delivers messages from all senders in the order they were sent. (FIFO ordering usually covers messages from a single sender. Ordering across senders needs a stronger guarantee, such as total ordering.)
+- At-least-once delivery is the safer choice because nothing is lost. (Duplicates can be as harmful as losses, for example a card charged twice, unless the handler is idempotent.)
 
 ## Questions
 

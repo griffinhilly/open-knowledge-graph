@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 White's test detects heteroskedasticity by regressing squared residuals on all regressors and their interactions, testing whether these variables explain squared residuals. Unlike Breusch-Pagan, it is robust to specific forms of heteroskedasticity, making it practical for applied work when the source of heteroskedasticity is unknown.
 
+## How It's Best Learned
+Work one case by hand. With regressors x₁ and x₂, the auxiliary regression of ê² uses x₁, x₂, x₁², x₂² and x₁x₂, so nR² is compared with a χ² distribution with 5 degrees of freedom. If n = 200 and the auxiliary R² is 0.08, nR² = 16, above the 5% critical value of 11.07. Then simulate constant-variance errors with an omitted x² term and see how often the test rejects.
+
+## Common Misconceptions
+- Failing to reject White's test proves the errors are homoskedastic. (Non-rejection means the test found no evidence. With many auxiliary terms and a small sample, its power can be low.)
+- White's test and White robust standard errors are the same thing. (The test diagnoses heteroskedasticity; robust standard errors correct inference for it. You can use robust standard errors without running the test.)
+- Every regressor should be squared in the auxiliary regression, including dummy variables. (A 0/1 dummy squared equals itself, so its square is redundant and is dropped.)
+
 ## Questions
 
 ```yaml

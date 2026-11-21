@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 When a hardware interrupt or exception occurs, the CPU consults an interrupt vector table indexed by interrupt number to find the handler address. This enables the OS to dispatch control rapidly without querying what caused the interrupt.
 
+## How It's Best Learned
+Build a toy dispatcher in C: an array of 256 function pointers, a `register_handler(k, f)` that fills slot k, and a `dispatch(k)` that calls `table[k]()`. Register handlers for 0, 14 and 32, then compare that single lookup with an if-else chain over the same numbers. Finally, list what an x86 CPU pushes when an interrupt arrives in user mode, and what `iret` restores.
+
+## Common Misconceptions
+- The CPU searches for the right handler when an interrupt arrives. (It reads the handler's address directly from the table entry for that interrupt number.)
+- The table holds the handler code itself. (On x86, each entry holds the handler's address, plus details such as the code segment and privilege level. The code lives elsewhere in kernel memory.)
+- The operating system chooses every vector number. (On x86, vectors 0 to 31 are fixed by the architecture for CPU exceptions. The OS assigns the remaining vectors to devices and software interrupts.)
+- The hardware saves all of the interrupted program's registers. (The CPU saves only a few, such as the instruction pointer and flags, plus the user stack pointer when the privilege level changes. The handler saves any other registers it uses.)
+
 ## Questions
 
 ```yaml

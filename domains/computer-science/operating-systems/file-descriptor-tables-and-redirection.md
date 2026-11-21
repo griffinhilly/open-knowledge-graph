@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Each process maintains a file descriptor table mapping small integers to open files, sockets, and pipes. Standard file descriptors 0 (stdin), 1 (stdout), and 2 (stderr) are inherited from the parent and can be redirected by closing and reopening different files. File descriptor manipulation is the basis for shell I/O redirection, piping, and inter-process communication.
 
+## How It's Best Learned
+Write a short C program that opens a file and prints the descriptor it receives, usually 3. Then close fd 1, open a second file, and call printf: the text lands in that file. Repeat the redirection with `dup2()`. After each step, draw the process's descriptor table and the kernel's open-file table side by side, with arrows between them.
+
+## Common Misconceptions
+- The kernel reserves fd 1 for the terminal. (Descriptors 0, 1 and 2 are a convention set up by the shell. Any descriptor can refer to a file, pipe, socket or terminal.)
+- After fork(), parent and child have independent copies of each open file. (The child gets a copy of the descriptor table, but both entries point to the same open-file entry, so the two processes share the file offset.)
+- The order of redirections on a command line does not matter. (The shell applies them left to right. In `cmd > out 2>&1` both streams go to `out`, but in `cmd 2>&1 > out` stderr still goes where stdout pointed before.)
+- Calling close() on a descriptor closes the file for every process using it. (close() removes only the caller's table entry. The kernel keeps the open file until no descriptor in any process refers to it.)
+
 ## Questions
 
 ```yaml

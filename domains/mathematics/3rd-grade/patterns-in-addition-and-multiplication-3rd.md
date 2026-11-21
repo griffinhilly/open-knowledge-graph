@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Patterns appear in multiplication tables (e.g., 5s always end in 5 or 0; 9s have digits that sum to 9). Recognizing patterns helps with fluency and mental math. Number sequences (e.g., 2, 4, 6, 8...) show the structure of addition and multiplication.
 
+## How It's Best Learned
+Have learners color the multiples of 5 on a hundreds chart, then the multiples of 9, and describe where each set lands. For each pattern, ask why it happens. Two jumps of 5 make 10, so the ones digit repeats every second jump: 5, 0, 5, 0. Adding 9 is adding 10 and taking away 1, so from 18 to 27 the tens digit goes up one and the ones digit goes down one.
+
+## Common Misconceptions
+- The digits of a multiple of 9 always add up to exactly 9. (They add up to 9 or a multiple of 9: for 99, 9 + 9 = 18.)
+- Numbers ending in 5 are multiples of 5, so numbers ending in 3 are multiples of 3. (The ones-digit test works for 2, 5 and 10 but not for 3: 13 ends in 3 and is not a multiple of 3, while 12 is.)
+- If a pattern works for the first few numbers, it must keep going. (A pattern can be trusted once you see why it works. The sequence 2, 4, 8 could go on to 16 by doubling or to 14 by adding 2, then 4, then 6.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ Patterns appear in multiplication tables (e.g., 5s always end in 5 or 0; 9s have
 
 - question: "Why do the digits of multiples of 9 always sum to 9 (or a multiple of 9), and how can you use this to check if a number is a multiple of 9?"
   type: short-answer
-  answer: "In base 10, each time you add 9 to a number, the tens digit increases by 1 and the ones digit decreases by 1 — keeping the digit sum constant. To check if a number is a multiple of 9, add its digits: if they sum to 9 (or a multiple of 9), the number is a multiple of 9; if not, it isn't."
+  answer: "In base 10, adding 9 is adding 10 and taking away 1, so from 9 up to 90 each new multiple has a tens digit 1 higher and a ones digit 1 lower — keeping the digit sum at 9. Past 90 the digit sum can change (99 gives 18), but it stays a multiple of 9. To check if a number is a multiple of 9, add its digits: if they sum to 9 (or a multiple of 9), the number is a multiple of 9; if not, it isn't."
   explanation: "For example: 9 (digit sum 9), 18 (1+8=9), 27 (2+7=9), 36 (3+6=9), 45 (4+5=9). The pattern holds for large numbers too: 99 (9+9=18, 1+8=9), 108 (1+0+8=9). This is a real mathematical property of 9 in base 10, not a memorization shortcut — though it doubles as one of the most useful mental math checks a student can learn."
 ```
 

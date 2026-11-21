@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Deadlock prevention breaks at least one necessary condition. Resource ordering prevents circular wait. Atomic acquisition of all resources prevents hold-and-wait. Avoidance algorithms (Banker's algorithm) allocate only if the system remains safe. Prevention is simpler but reduces concurrency; avoidance is complex but allows more parallelism.
 
+## How It's Best Learned
+Start from the two-lock deadlock: thread 1 locks A then B, thread 2 locks B then A. Fix it three ways: a global lock order, taking both locks in one atomic step, and releasing A when a try-lock on B fails. For each fix, name the condition it removes (circular wait, hold-and-wait, no preemption) and its cost. Then compare the Banker's algorithm, which removes no condition.
+
+## Common Misconceptions
+- Avoidance works by removing one of the four deadlock conditions. (Avoidance leaves all four conditions possible. It refuses any grant that would leave the system in an unsafe state.)
+- Resource ordering is the only form of prevention. (Prevention can target any of the four conditions. Requesting everything at once removes hold-and-wait, and making a blocked process release what it holds removes no preemption.)
+- Resource ordering forces a process to acquire every resource in the numbered list. (A process can skip numbers. The rule is only that each new request is numbered higher than everything it already holds.)
+- Removing mutual exclusion is usually the easiest prevention method. (Many resources, such as a lock or a printer in the middle of a job, cannot be shared safely, so this condition is often the hardest to remove.)
+
 ## Questions
 
 ```yaml

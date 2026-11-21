@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A page fault occurs when a process accesses a non-resident page. The handler finds or allocates the page, evicts a victim if needed, performs disk I/O, updates page tables, and resumes. Replacement policy (LRU, FIFO) significantly affects performance.
 
+## How It's Best Learned
+Write the handler as numbered steps on one page and walk three cases through it. A swapped-out page with a free frame available needs one disk read. A swapped-out page with no free frame and a dirty victim needs a write and then a read. A first touch of a newly allocated heap page needs no disk I/O, because the kernel can zero-fill a free frame.
+
+## Common Misconceptions
+- The faulting process keeps the CPU while it waits for its page. (The handler starts the disk read, blocks the process, and lets the scheduler run another process until the I/O completes.)
+- Every page fault involves a disk read. (A first touch of new anonymous memory can be served by zero-filling a frame, and a page already in the page cache can be mapped without disk I/O.)
+- Evicting a page costs a disk write every time. (Only a dirty victim must be written back. A clean page can be dropped, because its contents can be read again from disk.)
+- A fault on a non-resident page and an invalid access are handled the same way. (The handler first checks whether the address belongs to the process. A valid page is loaded, while an invalid access is reported as a segmentation fault.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ A page fault occurs when a process accesses a non-resident page. The handler fin
   answer: true
   explanation: "The page fault handler brings the missing page into memory and updates the page table, but the original instruction was aborted when the fault occurred and cannot be simply resumed. The hardware retries the faulting instruction from the beginning once the handler returns. This 'restartable instruction' property is essential to virtual memory: the process is unaware a fault occurred, and the instruction proceeds as if the page had been in memory all along."
 
-- question: "Most page fault, regardless of type, results in a disk read to load the missing page."
+- question: "Every page fault, regardless of type, results in a disk read to load the missing page."
   type: true-false
   answer: false
   explanation: "Not all page faults involve a disk read. Demand-zero pages — freshly allocated anonymous memory pages never previously written — have no content on disk; the OS simply allocates a free frame and zeroes it. Additionally, if a victim page chosen for eviction has a clean dirty bit (never modified since being loaded), no write-back is needed. The common valid page fault does require a disk read, but 'every page fault' always does is false."

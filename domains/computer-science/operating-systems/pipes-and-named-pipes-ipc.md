@@ -24,7 +24,16 @@ status: validated
 # Pipes and Named Pipes (FIFOs) for IPC
 
 ## Core Idea
-Pipes are unidirectional communication channels between processes; unnamed pipes work only for parent-child processes, while named pipes (FIFOs) allow communication between arbitrary processes. Pipes are simple to use and deeply integrated into the Unix shell for composing commands but are limited to byte-stream communication. Named pipes enable flexible inter-process data flow by appearing as files in the filesystem.
+Pipes are unidirectional communication channels between processes; unnamed pipes work only for related processes that inherit the descriptors (parent and child, or siblings), while named pipes (FIFOs) allow communication between arbitrary processes. Pipes are simple to use and deeply integrated into the Unix shell for composing commands but are limited to byte-stream communication. Named pipes enable flexible inter-process data flow by appearing as files in the filesystem.
+
+## How It's Best Learned
+Create a FIFO with `mkfifo /tmp/f`, run `cat /tmp/f` in one terminal and `echo hi > /tmp/f` in another, and note that each open waits until the other side arrives. Then write a C program in which a parent writes into a pipe and a forked child reads it. Have the child forget to close its own copy of the write end, and watch it wait forever for end-of-file.
+
+## Common Misconceptions
+- Each read() returns exactly what one write() sent. (A pipe is a byte stream. Reads can merge or split writes, so a program that needs message boundaries must add its own framing.)
+- A named pipe stores its data in the file on disk. (The filesystem entry is only a name to open. The data passes through a kernel memory buffer.)
+- The reader gets end-of-file as soon as the writer stops writing. (read() returns 0 only when every write end is closed, including copies inherited through fork(). One forgotten write descriptor keeps the reader waiting.)
+- Writing to a pipe whose reader has exited just fills the buffer. (With no readers left, the write raises SIGPIPE, which by default terminates the writer. If SIGPIPE is ignored, the write fails with EPIPE.)
 
 ## Questions
 

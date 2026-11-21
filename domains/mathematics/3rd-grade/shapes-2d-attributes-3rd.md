@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 2D shapes have measurable attributes: number of sides, angles, pairs of parallel sides, symmetry. A rectangle has 4 right angles, 2 pairs of parallel sides, and 2 lines of symmetry. Comparing shapes by attributes deepens geometric reasoning.
 
+## How It's Best Learned
+Have learners sort a set of paper shapes by one attribute at a time (right angles, pairs of parallel sides, lines of symmetry) and record each shape in a table. They fold the cut-outs to test symmetry and use a paper corner to test right angles. Then play "guess my shape" with attribute clues only, such as "four sides, four right angles, sides not all equal" for a rectangle.
+
+## Common Misconceptions
+- A square is not a rectangle. (A square has 4 right angles and 2 pairs of parallel sides, which is everything a rectangle needs. It also has 4 equal sides.)
+- Folding a rectangle corner to corner gives a line of symmetry. (For a rectangle that is not a square, the two halves do not match along a diagonal. It has 2 lines of symmetry, both through the middles of opposite sides.)
+- A shape is a triangle only if it looks like the usual pointed-up triangle. (Any closed shape with three straight sides is a triangle, including long, thin ones and ones with a right angle.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ status: validated
 - question: "A non-square rectangle has exactly 2 lines of symmetry: one horizontal and one vertical."
   type: true-false
   answer: true
-  explanation: "A non-square rectangle can be folded in half horizontally (top half matches bottom) or vertically (left half matches right), giving 2 lines of symmetry. A diagonal fold does NOT work because a rectangle's length and width are different — folding corner to corner produces two unequal triangles. This distinguishes it from a square, which also has diagonal symmetry because all its sides are equal."
+  explanation: "A non-square rectangle can be folded in half horizontally (top half matches bottom) or vertically (left half matches right), giving 2 lines of symmetry. A diagonal fold does NOT work because a rectangle's length and width are different — folding along a diagonal leaves the two triangles not lining up. This distinguishes it from a square, which also has diagonal symmetry because all its sides are equal."
 
 - question: "Nearly every rectangle is also a square because most rectangles have 4 equal angles."
   type: true-false

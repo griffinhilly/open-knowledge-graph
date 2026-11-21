@@ -19,7 +19,16 @@ status: validated
 # Command-Line Arguments and Environment Variables
 
 ## Core Idea
-Processes receive command-line arguments through argc/argv and environment variables through an environment array, providing the primary means of configuring process behavior at startup. The shell constructs these when executing a command, expanding wildcards and substituting variable values. Both are inherited by child processes unless explicitly modified.
+Processes receive command-line arguments through argc/argv and environment variables through an environment array, providing the primary means of configuring process behavior at startup. The shell constructs these when executing a command, expanding wildcards and substituting variable values. Environment variables are inherited by child processes unless explicitly modified; arguments are not.
+
+## How It's Best Learned
+Write a small C program that prints argc, each argv[i], and getenv("FOO"). Before each run, predict the output for `./prog *.txt`, `./prog "*.txt"`, `./prog $HOME`, `FOO=1 ./prog`, and plain `FOO=1` followed by `./prog`. The mismatches between prediction and output show which work the shell does before the program starts.
+
+## Common Misconceptions
+- The program receives `*.txt` and expands the wildcard itself. (On Unix shells, the shell expands the pattern before exec, so argv holds the matching filenames. Quoting the pattern passes it through unchanged.)
+- argv[0] is always the path of the program file. (argv[0] is whatever string the caller passed to exec. By convention it is the program's name, but it can be anything.)
+- A variable assigned in the shell with `FOO=1` is visible to the programs the shell runs. (A plain assignment to a variable that was never exported stays inside the shell. Only exported variables, or the one-command form `FOO=1 ./prog`, go into a child's environment.)
+- Running a script that exports a variable sets it in the calling shell. (The script runs in a child process, and its environment changes end with it. Sourcing the script runs it in the current shell.)
 
 ## Questions
 

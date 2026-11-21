@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A reflection flips a shape over a line (like a mirror). A rotation turns a shape around a point. Both transformations preserve the shape and size. Tracing and folding activities make these concrete.
 
+## How It's Best Learned
+Have learners trace a shape with no symmetry, such as a flag or the letter L, on tracing paper. To reflect, they flip the tracing over a drawn line and match it up. To rotate, they hold one point down with a pencil tip and turn the paper a quarter or half turn. Then they sort pairs of pictures by asking whether the tracing had to be flipped to match.
+
+## Common Misconceptions
+- A reflected shape is a different shape because it faces the other way. (A reflection keeps every side length and angle, so the image is the same shape and size, only flipped.)
+- Turning a shape upside down is the same as flipping it. (For many shapes they differ. A half turn changes b into q, a flip over an up-and-down line changes b into d, and a flip over a side-to-side line changes b into p.)
+- A shape can only rotate around its own center. (The center of rotation can be any point, even one outside the shape. The shape swings around that point.)
+
 ## Questions
 
 ```yaml
@@ -30,7 +38,7 @@ A reflection flips a shape over a line (like a mirror). A rotation turns a shape
     - "q — the letter rotated 180°"
     - "p — the letter both flipped and rotated"
   answer: 1
-  explanation: "Folding paper over a line is exactly what a reflection does — it produces a mirror image. The letter 'b' reflected over a vertical line becomes 'd': the bump that faced right now faces left. The shape, size, and proportions are perfectly preserved — only the left-right orientation is reversed. 'q' would require a 180° rotation, and 'p' would require both a reflection and a rotation."
+  explanation: "Folding paper over a line is exactly what a reflection does — it produces a mirror image. The letter 'b' reflected over a vertical line becomes 'd': the bump that faced right now faces left. The shape, size, and proportions are perfectly preserved — only the left-right orientation is reversed. 'q' would require a 180° rotation, and 'p' would come from a flip over a horizontal line, not a vertical one."
 
 - question: "Which of the following is true about both reflections AND rotations?"
   type: multiple-choice

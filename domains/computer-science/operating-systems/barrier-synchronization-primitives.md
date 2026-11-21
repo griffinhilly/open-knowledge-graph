@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Barriers coordinate multiple threads or processes by requiring all participants to reach a synchronization point before proceeding. They are essential in parallel applications where iterations or phases must complete synchronously. A simple barrier implementation uses mutexes and condition variables to count arrivals and signal when all participants have arrived.
 
+## How It's Best Learned
+Build the centralized barrier from a mutex, an arrival counter and a condition variable, and test it with four threads that print "phase 1" and then "phase 2". Then ask what a woken waiter sees if it re-checks `count < N` after the last thread has already reset the counter to zero. Fixing that hang with a generation number shows why a reusable barrier needs more than a count.
+
+## Common Misconceptions
+- A barrier protects shared data the way a mutex does. (A barrier only controls when threads move from one phase to the next. Threads inside the same phase can still race on shared data.)
+- The last thread to arrive can release the others with a signal. (A signal is guaranteed to wake only one waiting thread. The last arrival must broadcast so that all N-1 waiters are released.)
+- Resetting the counter to zero is enough to make a barrier reusable. (A woken thread that re-checks the counter can see the reset value and go back to sleep, and a fast thread can re-enter before slow ones leave. A generation number or sense flag keeps one round separate from the next.)
+- A barrier makes all threads resume at the same instant. (It guarantees only that no thread leaves before all have arrived. The scheduler decides the order and timing in which released threads run.)
+
 ## Questions
 
 ```yaml

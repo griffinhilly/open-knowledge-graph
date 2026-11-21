@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Synthetic control constructs a weighted average of control units to form a counterfactual for a treated unit. This method is powerful when there is one treated unit and many potential controls but pre-treatment trends diverge.
 
+## How It's Best Learned
+Build a toy example first. The treated unit's outcome is 10, 12, 14 before the policy and 20 after. Donor A runs 8, 10, 12 then 14; donor B runs 12, 14, 16 then 18. Neither donor matches alone, but weights of 0.5 each reproduce the pre-period exactly, so the synthetic value is 16 and the estimated effect is 4. Then plot placebo gaps for every donor in a real state panel.
+
+## Common Misconceptions
+- The weights can take any values, including negative ones, as long as the pre-treatment fit is good. (In the standard method, weights are non-negative and sum to one. This keeps the synthetic unit within the range of the donors and limits extrapolation.)
+- Any untreated unit can go in the donor pool. (Donors hit by similar policies, or affected by spillovers from the treated unit, no longer show the untreated path and are usually left out.)
+- Placebo tests give a p-value from repeated sampling, like a t-test. (They rank the treated unit's gap among the gaps from fake treatments of the donors. With 19 donors and one treated unit, the smallest possible p-value is 1/20 = 0.05.)
+
 ## Questions
 
 ```yaml

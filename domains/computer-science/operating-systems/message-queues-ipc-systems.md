@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Message queues enable asynchronous communication where processes send discrete messages that queue in the kernel until the receiver retrieves them. The kernel manages the queue, decoupling sender and receiver in time and making the system more resilient to transient overload. Message queues can enforce FIFO ordering, priority-based delivery, or type-based message selection.
 
+## How It's Best Learned
+On Linux, write one program that creates a POSIX queue with `mq_open`, sends five messages with different priorities, and exits. Start a second program afterward that receives them. Note that the highest-priority message comes out first and that the queue outlived its sender. On many systems, `ls /dev/mqueue` shows the queue until `mq_unlink` removes it.
+
+## Common Misconceptions
+- Sending to a message queue never blocks. (When the queue is full, the sender blocks, or gets an error if it opened the queue in non-blocking mode.)
+- A message queue disappears when the processes that used it exit. (POSIX and System V queues stay in the kernel until they are removed or the system reboots, so abandoned queues keep holding resources.)
+- A message queue is a pipe with a different API. (A pipe carries a byte stream with no message boundaries. A message queue keeps each message separate and can deliver by priority or type.)
+- Message queues are as fast as shared memory because both are managed by the kernel. (Each send and receive is a system call that copies data through the kernel. With shared memory, processes read and write the same pages directly.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Dividing two-digit numbers (e.g., 48 ÷ 3) builds on division facts and understanding of tens and ones. Students might think '4 tens ÷ 3 = 1 ten remainder 1 ten (10 ones), then 10 + 8 = 18 ones ÷ 3 = 6 ones, so 48 ÷ 3 = 16.'
 
+## How It's Best Learned
+Have learners build 48 with base-ten blocks (4 tens rods, 8 ones cubes) and share them into 3 equal groups. Each group gets 1 rod, and the leftover rod is traded for 10 cubes, making 18 cubes, so each group gets 6 more. Each group holds 16. They record each step beside the blocks, check with 3 × 16 = 48, then repeat with 52 ÷ 4.
+
+## Common Misconceptions
+- When the tens do not divide evenly, I can drop the leftover ten. (The leftover ten is 10 ones that still have to be shared. In 48 ÷ 3 it joins the 8 ones to make 18, and 18 ÷ 3 = 6, so the answer is 16.)
+- Division can be done in either order, like multiplication. (48 ÷ 3 shares 48 into 3 groups. Swapping the numbers gives a different problem.)
+- I should start with the ones, like in addition. (Start with the tens, so a leftover ten can be traded for 10 ones and shared along with the ones.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +40,7 @@ Dividing two-digit numbers (e.g., 48 ÷ 3) builds on division facts and understa
     - "Multiply 52 × 4, then divide the product by 2 to get the answer"
     - "Split 52 into 50 and 2, divide each by 4 independently and add the results"
   answer: 1
-  explanation: "Place-value decomposition: 52 = 5 tens and 2 ones. Ask: how many times does 4 go into 5 tens? Once (4 tens), with 1 ten leftover. Convert the leftover ten to 10 ones and combine with the existing 2 ones: 12 ones. Now ask: how many times does 4 go into 12 ones? Three times exactly. Result: 1 ten + 3 ones = 13. Option D fails because 50 ÷ 4 = 12.5 (not a whole number), so you cannot divide the tens independently without handling the remainder — the leftover must be passed down to the ones place."
+  explanation: "Place-value decomposition: 52 = 5 tens and 2 ones. Ask: how many times does 4 go into 5 tens? Once (4 tens), with 1 ten leftover. Convert the leftover ten to 10 ones and combine with the existing 2 ones: 12 ones. Now ask: how many times does 4 go into 12 ones? Three times exactly. Result: 1 ten + 3 ones = 13. Option D only works with non-whole numbers (50 ÷ 4 = 12.5 and 2 ÷ 4 = 0.5, which add to 13), so with whole numbers the leftover ten must be passed down to the ones place instead."
 
 - question: "After dividing the tens digit in 48 ÷ 3, there is 1 ten left over. What do you do with that leftover ten?"
   type: multiple-choice
@@ -49,7 +57,7 @@ Dividing two-digit numbers (e.g., 48 ÷ 3) builds on division facts and understa
   answer: true
   explanation: "Multiplication is the inverse of division, so multiplying the quotient by the divisor should return the dividend. 3 × 16 = 48 confirms that 48 ÷ 3 = 16 is correct. This check is always available and takes only a few seconds. It also reinforces the conceptual relationship: division and multiplication are reverse operations — every division problem has a corresponding multiplication equation."
 
-- question: "If the tens digit of a two-digit number can seldom be divided evenly by the divisor, there is no valid answer and the problem cannot be completed."
+- question: "If the tens digit of a two-digit number cannot be divided evenly by the divisor, there is no valid answer and the problem cannot be completed."
   type: true-false
   answer: false
   explanation: "An uneven division of the tens digit is normal and expected — it simply produces a remainder that gets converted to ones and added to the existing ones digit before dividing again. For example, in 52 ÷ 4, the tens (5) don't divide evenly by 4: 4 goes into 5 once with 1 leftover. That leftover ten becomes 10 ones, combined with 2 to make 12 ones, which divides evenly by 4 to give 3. The answer is 13. The 'no valid answer' misconception comes from applying whole-number thinking at each step independently, rather than carrying the remainder forward."

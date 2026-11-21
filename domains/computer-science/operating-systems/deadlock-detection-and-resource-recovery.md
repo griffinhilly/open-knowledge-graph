@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Deadlock detection uses resource allocation graphs to identify cycles, indicating deadlock. The OS periodically checks for cycles. Recovery involves terminating processes (simple but destructive) or preempting resources (complex but less disruptive). Detection-and-recovery trades off prevention overhead for acceptance of occasional deadlocks.
 
+## How It's Best Learned
+Draw a graph with two resources of two instances each. P1 holds one R2 and waits for R1; P3 holds one R1 and waits for R2; P2 holds the other R1 and P4 the other R2, and neither waits. Find the cycle, then run the marking algorithm. P2 and P4 finish first, their releases let P1 and P3 finish, and the cycle turns out not to be a deadlock.
+
+## Common Misconceptions
+- A cycle in the resource allocation graph always means deadlock. (That holds when each resource has a single instance. With several instances, a process outside the cycle can release an instance and break the wait.)
+- Killing one process in the deadlock is enough to end it. (The released resources may not unblock the others, which is why detection is rerun after each termination.)
+- Detection keeps deadlocks from happening. (Detection finds a deadlock only after it has formed. The stuck processes waste time until the next check and recovery.)
+- Preempting a resource just means taking it from one process and giving it to another. (The victim may have left the resource half-updated, so preemption usually needs a rollback to a checkpoint. If the same process is chosen as victim each time, it can starve.)
+
 ## Questions
 
 ```yaml

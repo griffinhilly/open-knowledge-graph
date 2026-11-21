@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The Variance Inflation Factor (VIF) quantifies how much a coefficient's variance is inflated by multicollinearity: VIF = 1/(1 - Rⱼ²), where Rⱼ² comes from regressing regressor j on all others. VIF values above 5–10 typically indicate problematic multicollinearity requiring remediation.
 
+## How It's Best Learned
+With exactly two regressors, Rⱼ² is their squared correlation, so a correlation of 0.9 gives VIF = 1/(1 − 0.81) ≈ 5.3, and 0.95 gives about 10.3. Simulate pairs of regressors at rising correlations, compute each VIF from the auxiliary regression, and check that the slope's standard error grows by about √VIF relative to the uncorrelated case.
+
+## Common Misconceptions
+- A high VIF means the coefficient is biased. (Multicollinearity short of perfect collinearity leaves OLS unbiased. It widens the sampling spread of the estimate.)
+- If no pair of regressors is highly correlated, the VIFs must be low. (A regressor can be close to a linear combination of several others while each pairwise correlation is moderate. The auxiliary R² catches this; a correlation matrix may not.)
+- High VIFs among the control variables spoil the estimate for the variable of interest. (VIF is specific to each coefficient. If the variable of interest is uncorrelated with the controls, its VIF is 1 however collinear the controls are among themselves.)
+- A VIF above 10 means you should drop the variable. (The thresholds are rules of thumb. Dropping a relevant regressor can cause omitted variable bias, which may be worse than imprecision.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +51,7 @@ The Variance Inflation Factor (VIF) quantifies how much a coefficient's variance
     - "Use GLS instead of OLS to eliminate the multicollinearity"
     - "Increase the sample size until VIF falls below 10"
   answer: 1
-  explanation: "VIF is a diagnostic, not a decision rule. It tells you how much variance inflation you have but not which variable to drop or how to fix the problem. In this case, height_cm and height_inches are perfect linear functions of each other — one should be dropped on conceptual grounds. But VIF alone doesn't tell you which. In other settings (X and X²), centering helps; in others, combining variables makes sense; in others still, you accept the imprecision because theory requires both. VIF quantifies the cost; the remedy requires judgment."
+  explanation: "VIF is a diagnostic, not a decision rule. It tells you how much variance inflation you have but not which variable to drop or how to fix the problem. In this case, height_cm and height_inches are, up to rounding, perfect linear functions of each other — one should be dropped on conceptual grounds. But VIF alone doesn't tell you which. In other settings (X and X²), centering helps; in others, combining variables makes sense; in others still, you accept the imprecision because theory requires both. VIF quantifies the cost; the remedy requires judgment."
 
 - question: "A high VIF on a coefficient indicates that the OLS estimate is imprecise but not necessarily biased."
   type: true-false

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The kernel maintains buffer caches between processes and storage devices to reduce I/O latency and optimize bandwidth utilization. Write-back caching defers writes to disk; read caching avoids repeated disk accesses for the same data. Buffer cache management, including dirty buffer flushing and page replacement policies, is critical to both performance and data durability guarantees.
 
+## How It's Best Learned
+On Linux, time `cat bigfile > /dev/null` twice in a row, using a file that fits in RAM but was not read recently. The second run is much faster because the data now comes from the page cache. Then write a few hundred megabytes and watch the `Dirty:` line in `/proc/meminfo` rise, and fall again after running `sync`.
+
+## Common Misconceptions
+- When write() returns, the data is on disk. (With write-back caching, it means only that the data reached the kernel's cache. An fsync() call is needed to force it to the device.)
+- Calling close() on a file flushes its data to disk. (On Linux and many Unix systems, close() does not force dirty data to the device. fsync() or a similar call does.)
+- Each process has its own private buffer cache. (The cache is shared, so one process's read can turn another process's later read of the same block into a cache hit.)
+- Memory the kernel uses for caching is taken away from programs. (Clean cached pages can be dropped quickly when programs need memory. Dirty pages must be written back first.)
+
 ## Questions
 
 ```yaml

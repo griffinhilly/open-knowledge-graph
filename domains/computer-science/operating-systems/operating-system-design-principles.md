@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Operating systems balance fundamental design principles: resource management (sharing fairly and efficiently), abstraction (hiding complexity), protection (isolating processes), and performance. These principles often conflict; understanding them explains the structure of real OSes.
 
+## How It's Best Learned
+Make a table of three real design choices with columns for "gains" and "pays": a database that manages its own disk blocks instead of using the file system, device drivers run inside the kernel instead of as user processes, and equal time slices instead of priorities. Naming which principle each choice serves and which it sacrifices makes the tensions concrete.
+
+## Common Misconceptions
+- A well-designed OS can maximize every design goal at once. (The goals pull against each other. More protection means more boundary crossings, and more abstraction can hide details an application needs for speed.)
+- Abstraction is free because it only hides details. (Each layer adds indirection and general-case choices, which is why specialized programs such as databases sometimes bypass it.)
+- Fair scheduling means giving every process the same CPU time. (Fairness can be weighted, as with nice values or priorities, and equal slices ignore what each process needs. Schedulers trade strict equality for throughput or responsiveness, depending on the workload.)
+- Protection is a software check the OS runs on each program. (It rests on hardware. User and kernel modes and the MMU stop a program from running privileged instructions or touching memory outside its mappings.)
+
 ## Questions
 
 ```yaml

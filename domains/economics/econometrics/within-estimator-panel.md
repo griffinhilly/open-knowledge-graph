@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The within estimator controls for unit-specific time-invariant unobserved heterogeneity by demeaning variables within each unit or including unit fixed effects. It is robust to selection based on stable individual characteristics but requires strict exogeneity: errors must be uncorrelated with past, present, and future regressors.
 
+## How It's Best Learned
+Build a two-firm, three-year panel by hand. Firm A has x = 1, 2, 3 and y = 12, 14, 16; firm B has x = 5, 6, 7 and y = 30, 32, 34. Pooled OLS gives a slope of about 4.1. After subtracting each firm's own means, the slope is 2. Rerun with a dummy for each firm and confirm that the slope is again 2.
+
+## Common Misconceptions
+- Fixed effects can estimate the effect of a trait that never changes, such as a worker's country of birth. (Demeaning wipes out any variable that is constant within a unit, so its coefficient is not identified.)
+- Demeaning by hand and then running OLS gives correct standard errors. (The slope matches the dummy-variable version, but plain OLS on demeaned data ignores the N unit means already estimated. Its degrees of freedom are too high, so the standard errors are too small.)
+- A large panel guarantees precise fixed effects estimates. (Precision depends on how much x varies within units over time. If x barely changes for each unit, standard errors can be large even with many units.)
+- Fixed effects cannot make measurement error bias worse. (It can. Demeaning removes the stable part of the true x but keeps much of the measurement noise, so attenuation bias often grows.)
+
 ## Questions
 
 ```yaml

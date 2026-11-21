@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Perimeter is the distance around a shape. For rectangles and squares, it's the sum of all side lengths. A rectangle with sides 3 and 5 has perimeter 3 + 5 + 3 + 5 = 16 units. For a square, perimeter = 4 × side length.
 
+## How It's Best Learned
+Draw a 5-by-3 rectangle on grid paper and have learners trace its edge, writing each side as they pass it: 5 + 3 + 5 + 3 = 16 units. Then shade the 15 squares inside to contrast area with perimeter. After several rectangles, ask them to notice each side length appears twice, which leads to 2 × (length + width), and 4 × side for squares.
+
+## Common Misconceptions
+- The perimeter of a rectangle is length + width. (That adds only two of the four sides. A 5-by-3 rectangle has perimeter 5 + 3 + 5 + 3 = 16.)
+- To find perimeter, multiply length by width. (Length × width gives the area, in square units. Perimeter adds the side lengths and is measured in units of length.)
+- On grid paper, the perimeter is the number of squares along the edge. (Count the unit lengths on the edge instead. A 5-by-3 rectangle has 12 squares touching its edge but a perimeter of 16, because each corner square has two outside edges.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,12 @@ Mutual exclusion ensures only one thread executes in a critical section (shared 
 ## How It's Best Learned
 Implement a spinlock and a blocking lock; measure contention, overhead, and performance under various contention levels.
 
+## Common Misconceptions
+- A plain boolean flag checked in a loop works as a lock. (Two threads can both read the flag as free before either sets it. The check and the set must be one atomic step.)
+- Spinlocks are wasteful and should be avoided. (For very short critical sections, spinning briefly costs less than two context switches. Spinning wastes CPU when the holder keeps the lock for a long time or is not running.)
+- Any correct lock is also fair. (Mutual exclusion says nothing about order. A naive spinlock can let one thread win repeatedly while another starves, which ticket locks prevent by serving waiters in arrival order.)
+- Taking a lock protects the shared data from all other code. (A lock works only among the threads that use it. Code that touches the data without acquiring the lock can still race.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +60,7 @@ Implement a spinlock and a blocking lock; measure contention, overhead, and perf
   answer: false
   explanation: "A naive spinlock does not guarantee starvation freedom. On some hardware, memory access patterns can favor one core over others, causing a thread to spin indefinitely while another repeatedly re-acquires the lock. Ticket locks address this by assigning each waiting thread a number and serving them in order, guaranteeing that every thread eventually gets its turn. Starvation freedom is a design property that must be explicitly built in — it does not come for free from mutual exclusion alone."
 
-- question: "The fundamental hardware requirement for any correct lock implementation is an operation that atomically reads and writes a shared variable in a single indivisible step."
+- question: "The standard hardware basis for practical lock implementations is an operation that atomically reads and writes a shared variable in a single indivisible step."
   type: true-false
   answer: true
   explanation: "Without atomicity, any implementation of acquire() that checks 'is the lock free?' and then 'marks it as taken' is vulnerable to interleaving: two threads can both pass the check before either marks it. Hardware atomic instructions — test-and-set, compare-and-swap, fetch-and-add — make the read-modify-write sequence indivisible. This hardware primitive is the foundation that all higher-level synchronization mechanisms are built on."

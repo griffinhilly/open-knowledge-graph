@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Word problems contextualize multiplication: 'If each box holds 8 pencils and there are 5 boxes, how many pencils total?' Students identify factors from context, write a number sentence (5 × 8), and interpret the product in terms of the original situation.
 
+## How It's Best Learned
+Before computing, have learners sketch the story as circles for groups with dots inside, or fill a three-column table: number of groups, size of each group, total. Then they write the number sentence and a labeled answer. Mix in stories that use the same numbers but need addition, such as "5 pencils and 8 more," so learners check for equal groups first.
+
+## Common Misconceptions
+- If a word problem has two numbers, I multiply them. (Multiply when the story has equal groups. "Sam has 5 pencils and gets 8 more" is addition.)
+- The word "each" means I multiply. ("Each" usually marks a group size, but the story may give the total and ask for the number of groups, as in "24 stickers, 4 for each friend," which is division.)
+- The first number in the story is the number of groups. ("8 pencils in each box, 5 boxes" names the group size first. The context, not the order, decides which number is which.)
+- The answer is just the number. (The product needs the unit of what was counted: 5 boxes of 8 pencils is 40 pencils, not 40 boxes.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A right angle measures 90° and is found at the corners of rectangles and squares. Students identify right angles in their environment (door frame, corner of paper) and distinguish them from angles that are smaller (acute) or larger (obtuse).
 
+## How It's Best Learned
+Have learners fold a scrap of paper in half and then in half again, lining up the fold, to make a right-angle checker. They hunt the room for corners and sort each as smaller than, equal to, or larger than the checker. Two paper strips joined with a paper fastener make an angle they can open slowly from acute, through right, to obtuse.
+
+## Common Misconceptions
+- An angle with longer sides is a bigger angle. (Angle size is how far the two sides open. Short sides and long sides can make the same angle.)
+- A right angle has to look like the letter L. (A right angle that is turned or tilted is still 90°. Turning it does not change how far it opens.)
+- A straight line is a very big obtuse angle. (Obtuse angles are more than 90° and less than 180°. An angle of exactly 180° is a straight angle.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 When expressions include multiple operations, a convention ensures everyone computes the same answer: multiplication and division before addition and subtraction, left to right. So 2 + 3 × 4 = 2 + 12 = 14, not 5 × 4 = 20.
 
+## How It's Best Learned
+Have learners compute 2 + 3 × 4 both ways and get 14 and 20. Then ask which value matches "2 loose apples plus 3 bags of 4 apples" (14). Show that (2 + 3) × 4 = 20 writes a different story: 5 bags of 4 apples. In practice, learners underline each multiplication or division before computing anything else.
+
+## Common Misconceptions
+- I should always work from left to right, like reading. (Left to right settles ties between operations on the same level. In 2 + 3 × 4 the multiplication comes first, giving 14.)
+- Multiplication comes before division. (They are on the same level and go left to right: 12 ÷ 4 × 3 = 3 × 3 = 9.)
+- Parentheses do not change the answer. (They change the order: (2 + 3) × 4 = 20, but 2 + 3 × 4 = 14.)
+
 ## Questions
 
 ```yaml

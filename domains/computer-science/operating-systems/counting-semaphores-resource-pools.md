@@ -24,6 +24,12 @@ Counting semaphores have integer values (≥0) representing available resources.
 ## How It's Best Learned
 Use counting semaphores to implement a bounded buffer, thread pool, or resource pool manager.
 
+## Common Misconceptions
+- A counting semaphore keeps track of which thread holds which resource. (It stores only a count. The program must record which connection or slot each thread took, usually in a mutex-protected structure.)
+- The order of waiting on the mutex and the counting semaphore does not matter. (If a producer takes the mutex and then blocks on `empty`, no consumer can get the mutex to free a slot, and the threads deadlock.)
+- Only the thread that called wait() may call signal(). (Any thread can signal a semaphore. In a bounded buffer, consumers signal `empty`, which producers wait on.)
+- An extra signal() is harmless. (Each signal raises the count, so an unmatched signal lets the semaphore admit more threads than there are resources.)
+
 ## Questions
 
 ```yaml

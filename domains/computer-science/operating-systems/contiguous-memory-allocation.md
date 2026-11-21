@@ -25,6 +25,9 @@ status: validated
 ## Core Idea
 The simplest memory allocation scheme places each process in a single contiguous region of physical memory. Fixed-partition schemes divide RAM into fixed-size regions (suffering internal fragmentation when a process is smaller than its partition), while variable-partition schemes allocate exactly what is needed (suffering external fragmentation — enough total free memory exists, but it is scattered in small non-contiguous holes). Allocation policies — First-Fit (allocate first hole large enough), Best-Fit (smallest hole that works), and Worst-Fit (largest hole) — trade off allocation speed against fragmentation. Compaction, relocating all processes to consolidate free space, is expensive and requires execution-time address binding.
 
+## How It's Best Learned
+Take free holes of 100, 500, 200, 300 and 600 KB in address order. Place requests of 212, 417, 112 and 426 KB under First-Fit, Best-Fit and Worst-Fit, writing the hole list after each step. Best-Fit places all four. First-Fit and Worst-Fit both fail on the 426 KB request, even though more than 426 KB is still free in total.
+
 ## Common Misconceptions
 - Best-Fit does not always result in least fragmentation in practice; First-Fit is often competitive and faster.
 - External fragmentation is not fixable by compaction alone; paging eliminates it structurally.

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 At boot, firmware initializes hardware and loads the kernel into memory; the kernel then initializes data structures, device drivers, and spawns the init process. The kernel detects and enumerates hardware, sets up memory management and paging, loads device drivers, and establishes process management infrastructure. This complex orchestration is essential for proper system startup and transition to user space.
 
+## How It's Best Learned
+Draw the boot as a chain of four boxes: firmware, bootloader, kernel, init. In each box, write what that stage can use (hardware only, a file system, virtual memory, processes) and what it hands to the next stage. Then read the kernel log from one real Linux boot (`dmesg`) and place each group of messages in the right box.
+
+## Common Misconceptions
+- The operating system is already running when the bootloader menu appears. (The bootloader runs before the kernel, so there is no virtual memory, scheduler or process management yet.)
+- The kernel can read the root file system on its own as soon as it starts. (If the disk or file system driver is a loadable module, the kernel first needs an initial ramdisk, placed in memory by the bootloader, to load that driver.)
+- init is just the first program to run and has no special role afterward. (PID 1 runs for the life of the system, starts user-space services, and on Unix-like systems typically adopts orphaned processes.)
+- Device drivers are ordinary user programs that init starts. (In a monolithic kernel such as Linux, most drivers run as kernel code, either built into the kernel image or loaded as modules, for example from the initial ramdisk.)
+
 ## Questions
 
 ```yaml

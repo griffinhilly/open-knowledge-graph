@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Skip-counting by 2s (2, 4, 6, 8, ...), 5s (5, 10, 15, ...), and 10s (10, 20, 30, ...) shows multiplication patterns. Counting by 3s models 3 × 1, 3 × 2, 3 × 3, etc. Number lines and 100-charts visualize these patterns.
 
+## How It's Best Learned
+Have learners hop by 4s on a number line while a partner writes each landing spot beside its fact: 4 = 4 × 1, 8 = 4 × 2, 12 = 4 × 3. Raising one finger per hop tracks the second factor. Then ask for the 7th number when counting by 4s and check it by counting (28) and by recalling 4 × 7 = 28. Shading the 3s on a hundreds chart shows diagonal stripes.
+
+## Common Misconceptions
+- To find 6 × 7 by skip-counting, I say 6 and then count seven more numbers. (The count of numbers said is the second factor. To find 6 × 7, say seven numbers: 6, 12, 18, 24, 30, 36, 42.)
+- Skip-counting only works for 2s, 5s and 10s. (Any number can be skip-counted. Counting by 7s gives 7, 14, 21, 28, which is the 7s table in order.)
+- Counting by 4s from any starting number gives multiples of 4. (Starting at 2 gives 2, 6, 10, which are not multiples of 4. The multiples come from counting by 4s from 0: 4, 8, 12.)
+
 ## Questions
 
 ```yaml

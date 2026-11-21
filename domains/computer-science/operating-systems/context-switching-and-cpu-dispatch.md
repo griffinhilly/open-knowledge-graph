@@ -26,6 +26,12 @@ Context switching is the OS mechanism to pause one process and resume another. T
 ## How It's Best Learned
 Instrument a kernel or OS simulator to trace context switches and measure overhead such as cache misses and TLB flushes.
 
+## Common Misconceptions
+- Most of the cost of a context switch is saving and restoring registers. (Register save and restore is fast. The larger cost is often indirect: the new process must rebuild its TLB entries and cache contents.)
+- Every system call or interrupt causes a context switch. (Entering the kernel is a mode switch, and the kernel often returns to the same process. A context switch happens only when the kernel resumes a different process or thread.)
+- A context switch copies the process's memory into the PCB. (The PCB holds CPU state and pointers to memory management structures such as the page table. The process's memory stays where it is in RAM.)
+- The scheduler and the dispatcher are the same component. (The scheduler decides which process runs next. The dispatcher carries out that decision by saving and loading context and transferring control.)
+
 ## Questions
 
 ```yaml

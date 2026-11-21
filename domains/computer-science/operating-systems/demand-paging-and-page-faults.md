@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Demand paging loads pages into memory only when accessed, reducing memory pressure and enabling programs larger than physical RAM. A page fault occurs when accessing a page not in memory; the kernel fetches it from disk and resumes execution. Frequent page faults (thrashing) severely degrade performance and indicate excessive memory overcommitment or poor working set behavior.
 
+## How It's Best Learned
+Compute the effective access time with 100 ns memory and a 10 ms disk for fault rates of 1 in 1,000 and 1 in 1,000,000. The first comes to about 10,100 ns, roughly 100 times slower than memory alone. The second is about 110 ns, only 10 percent slower. Then run a program under `/usr/bin/time -v` on Linux and read its major and minor fault counts.
+
+## Common Misconceptions
+- A page fault means the program has a bug. (A fault on a valid address whose page is not loaded yet is normal under demand paging. Only an access outside the valid address space is an error.)
+- Every page fault reads from disk. (Minor faults are resolved without disk I/O, for example when the page is already in memory or is a new page that only needs to be zero-filled.)
+- After a page fault, the program carries on from the next instruction. (The kernel restarts the faulting instruction, so the memory access is retried once the page is present.)
+- With enough disk space, demand paging lets any number of programs run well. (When the combined working sets exceed physical memory, the system thrashes and throughput collapses.)
+
 ## Questions
 
 ```yaml

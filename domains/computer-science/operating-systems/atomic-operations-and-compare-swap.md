@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Atomic operations execute indivisibly without interruption, enabling lock-free synchronization primitives. Compare-and-swap (CAS) atomically compares a memory location's value and conditionally updates it in a single operation. Lock-free algorithms using CAS can improve concurrency and reduce context switch overhead but are notoriously difficult to implement and reason about correctly.
 
+## How It's Best Learned
+Trace two threads incrementing a shared counter that starts at 5. First use plain read-add-write: both read 5, both write 6, and one update is lost. Then use the CAS loop: both read 5, the first CAS(5, 6) succeeds, the second CAS(5, 6) fails, that thread re-reads 6 and CAS(6, 7) succeeds. Finish by tracing the A-to-B-to-A sequence on a linked stack to see the ABA problem.
+
+## Common Misconceptions
+- Lock-free means every thread finishes its operation in a bounded number of steps. (Lock-free guarantees that some thread makes progress. A single thread can keep losing CAS races and retry many times; the bounded-steps guarantee is the stronger property called wait-free.)
+- If a CAS succeeds, nothing has changed since the thread read the value. (CAS checks only that the current value equals the expected one, so a change from A to B and back to A goes unnoticed. This is the ABA problem.)
+- Declaring a variable volatile makes `count++` atomic. (In C, C++ and Java, volatile does not make a read-modify-write atomic, so updates can still be lost. Atomic types or atomic instructions are needed.)
+- Lock-free code is faster than mutex-based code. (Under heavy contention, repeated failed CAS attempts waste CPU time and memory traffic, and an uncontended mutex is often cheap. Which is faster depends on the workload.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ Atomic operations execute indivisibly without interruption, enabling lock-free s
 - question: "Lock-free algorithms using CAS seldom cause threads to wait, so they are generally faster than mutex-based algorithms for the same operation."
   type: true-false
   answer: false
-  explanation: "Lock-free means no thread ever blocks indefinitely (a liveness guarantee), but it does not mean threads never waste time. Under high contention, many threads may repeatedly fail their CAS and retry in tight loops — a form of livelock that burns CPU cycles without making progress. A mutex allows contending threads to sleep and yield the CPU, which can be more efficient when contention is sustained. Lock-free code excels for short critical sections with low-to-moderate contention; mutexes can be better when contention is high or critical sections are long."
+  explanation: "Lock-free means no thread ever blocks indefinitely (a liveness guarantee), but it does not mean threads never waste time. Under high contention, many threads may repeatedly fail their CAS and retry in tight loops — wasted retries that burn CPU cycles, and an unlucky thread can starve even though some thread always makes progress. A mutex allows contending threads to sleep and yield the CPU, which can be more efficient when contention is sustained. Lock-free code excels for short critical sections with low-to-moderate contention; mutexes can be better when contention is high or critical sections are long."
 
 - question: "Explain why ordinary loads and stores cannot be composed into a correct compare-and-swap, even with careful ordering."
   type: short-answer

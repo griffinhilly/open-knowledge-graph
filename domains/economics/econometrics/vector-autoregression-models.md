@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A VAR(p) model extends AR to multiple series where each variable depends on its own and all other variables' lags. VARs capture dynamic cross-variable relationships without imposing strong identifying assumptions. Impulse responses show shock propagation; forecast error variance decomposition quantifies each variable's contribution to forecast error in others.
 
+## How It's Best Learned
+Take a two-variable VAR(1) whose coefficient matrix has rows (0.5, 0.2) and (0.1, 0.4). Shock the first variable by 1 and multiply by the matrix each period: the responses are (0.5, 0.1) after one period and (0.27, 0.09) after two. The eigenvalues, 0.6 and 0.3, explain why they die out. Then estimate a real two-variable VAR and compare impulse responses under both Cholesky orderings.
+
+## Common Misconceptions
+- Impulse responses from an estimated VAR show causal effects without further assumptions. (Reduced-form errors are correlated across equations, so a "shock" mixes several underlying shocks. A causal reading needs an identification scheme, such as a Cholesky ordering or sign restrictions.)
+- If x Granger-causes y, then x causes y. (Granger causality means past x helps predict y given y's own past. Expectations or an omitted third variable can create that pattern without x causing y.)
+- A VAR is stable if every coefficient is below 1 in absolute value. (Stability depends on the eigenvalues of the companion matrix. A VAR(1) matrix with rows (0.5, 0.6) and (0.6, 0.5) has an eigenvalue of 1.1, so it is explosive.)
+- Adding more lags always makes a VAR better. (Each extra lag adds k² coefficients in a k-variable system, so the estimates get noisy fast. Information criteria such as AIC and BIC weigh fit against this cost.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Students master multiplication facts for 3s, 4s, 6s, 7s, 8s, and 9s through skip-counting, repeated addition, and arrays. Fluency with these facts (retrievable within 5 seconds) is essential for multi-digit multiplication and division.
 
+## How It's Best Learned
+Learn the facts in an order that reuses known ones: 4s as doubled 2s, 8s as doubled 4s, 6s as doubled 3s, and 9s as ten groups minus one group (9 × 6 = 60 − 6 = 54). On a times-table chart, shade each fact once it comes back instantly; shading 3 × 7 also shades 7 × 3. Then drill only the unshaded facts in short rounds.
+
+## Common Misconceptions
+- 3 × 7 and 7 × 3 are two different facts to memorize. (By the commutative property both equal 21, so learning one gives the other.)
+- If I can skip-count to the answer, I know the fact. (Skip-counting is a good backup, but fluency means recalling the product directly without counting up.)
+- Doubling works for any fact, so the 7s are the 3s doubled. (Doubling a fact doubles one factor: 3s become 6s and 4s become 8s. Doubling 3 × 5 = 15 gives 6 × 5 = 30, not 7 × 5.)
+- The 9s digit pattern works for every 9 fact. (It holds for the single-digit 9s facts but breaks later: 9 × 11 = 99, and 9 + 9 = 18.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +40,7 @@ Students master multiplication facts for 3s, 4s, 6s, 7s, 8s, and 9s through skip
   type: multiple-choice
   options: ["4 × 7 = 28, then double it to get 56", "8 × 10 = 80, then subtract 8 + 8 + 8", "8 × 5 = 40, then add 8 + 8 + 8", "Skip-count by 8 seven times"]
   answer: 0
-  explanation: "The doubling strategy says the 8s are the 4s doubled: since 4 × 7 = 28, then 8 × 7 = 56 (double 28). This requires knowing one simpler fact and performing one doubling — far faster than skip-counting. Options C and D work but are slower and more error-prone. Option B requires subtracting three 8s, which is harder than simply doubling 28."
+  explanation: "The doubling strategy says the 8s are the 4s doubled: since 4 × 7 = 28, then 8 × 7 = 56 (double 28). This requires knowing one simpler fact and performing one doubling — far faster than skip-counting. Option D works but is slower and more error-prone. Option C is wrong: 40 plus three more 8s is 64, which is 8 × 8. Option B works (80 − 24 = 56) but requires subtracting three 8s, which is harder than simply doubling 28."
 
 - question: "A student uses the 9s digit pattern: 'The tens digit is one less than the factor, and the digits add up to 9.' She is solving 9 × 6. What is her answer?"
   type: multiple-choice
@@ -51,7 +60,7 @@ Students master multiplication facts for 3s, 4s, 6s, 7s, 8s, and 9s through skip
 
 - question: "What is 7 x 8? Show how you could figure it out if you forgot the answer."
   type: short-answer
-  answer: "7 x 8 = 56. One way to figure it out: if you know 7 x 7 = 49, just add one more 7 to get 56. Another way: know that 4 x 8 = 32 and double it isn't right (that gives 64 which is 8 x 8), so instead use 7 x 4 = 28 and double it to get 56, since 7 x 8 = 7 x (4 x 2) = (7 x 4) x 2 = 28 x 2 = 56."
+  answer: "7 x 8 = 56. One way to figure it out: if you know 7 x 7 = 49, just add one more 7 to get 56. Another way: use 7 x 4 = 28 and double it to get 56, since 7 x 8 = 7 x (4 x 2) = (7 x 4) x 2 = 28 x 2 = 56."
   explanation: "The best approach is to just know that 7 x 8 = 56 by heart. But when you forget, strategies help: you can build from a nearby fact you do know (like 7 x 7 = 49 + 7) or use doubling (7 x 4 = 28, doubled = 56). The goal is eventually to recall all multiplication facts automatically so you do not have to figure them out each time."
 ```
 

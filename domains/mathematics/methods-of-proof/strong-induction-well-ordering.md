@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Strong induction (complete induction) assumes P(k) for all k ≤ n when proving P(n+1), providing more flexibility than regular induction. The well-ordering principle—every non-empty subset of ℕ has a minimum element—is logically equivalent to induction and provides an alternative proof method. These techniques are essential for proofs involving recursion or sequences with complex dependencies.
 
+## How It's Best Learned
+Take the claim that every integer n ≥ 2 is a product of primes and try to write its inductive step with ordinary induction. The step stalls, because the factors a and b of a composite n+1 can be far below n. Then prove the claim twice, once by strong induction and once by assuming a smallest counterexample, and compare the two write-ups line by line.
+
+## Common Misconceptions
+- Strong induction proves more than ordinary induction, because its hypothesis assumes more. (The richer hypothesis makes the step easier to write but adds no proving power. Strong induction, ordinary induction and the well-ordering principle are logically equivalent.)
+- One base case is enough for any strong induction proof. (If the step for P(n+1) uses both P(n) and P(n−1), as a Fibonacci recurrence does, the step at n = 1 calls on P(0), which was never proved. Prove P(1) and P(2) directly and run the step for n ≥ 2.)
+- Once I name the smallest counterexample n₀, the well-ordering proof is finished. (Naming n₀ is the setup. The proof must still reach a contradiction, by showing P(n₀) holds after all or by finding a smaller counterexample.)
+- Every finite set has a minimum, so well-ordering adds nothing new. (The set of counterexamples can be infinite, and the principle guarantees a least element for every non-empty subset of ℕ. It fails for other sets, such as the open interval (0, 1).)
+
 ## Questions
 
 ```yaml
