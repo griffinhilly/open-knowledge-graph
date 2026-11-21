@@ -26,10 +26,19 @@ status: validated
 ## Core Idea
 In type theory, linguistic expressions are assigned types (e.g., t for truth values, e for individuals, ⟨e,t⟩ for properties). Meaning is computed by applying typed functions systematically, ensuring only well-typed combinations are possible.
 
+## How It's Best Learned
+Assign a type to every word in "Every student runs" and draw the tree with a type at each node. Combine daughters by function application until the root reaches t, writing the lambda term beside each type. Then try a bad combination, such as applying "runs" to another ⟨e,t⟩ predicate, and see exactly where type-checking fails.
+
+## Common Misconceptions
+- Type ⟨e,t⟩ belongs to verbs. (It is the type of any one-place predicate: intransitive verbs like "runs", common nouns like "student", and predicative adjectives like "tall".)
+- A quantifier phrase such as "every student" has type e because it can be a subject. (It has type ⟨⟨e,t⟩,t⟩, and the determiner "every" on its own has type ⟨⟨e,t⟩,⟨⟨e,t⟩,t⟩⟩.)
+- The function is whichever word comes first. (The types decide which daughter is the function: in "Maria runs" the predicate on the right applies to the subject on the left.)
+- A type mismatch means the sentence is ungrammatical. (A mismatch in a well-formed sentence, such as a quantifier in object position, signals that an extra step is needed, such as quantifier raising or type shifting.)
+
 ## Questions
 
 ```yaml
-- question: "A common noun like 'runs' denotes a property — a function that takes an individual and returns a truth value. What semantic type does 'runs' have?"
+- question: "An intransitive verb like 'runs' denotes a property — a function that takes an individual and returns a truth value. What semantic type does 'runs' have?"
   type: multiple-choice
   options: ["t", "e", "⟨e,t⟩", "⟨t,t⟩"]
   answer: 2
@@ -52,7 +61,7 @@ If you have studied compositional semantics, you already know the core principle
 
 The basic types are just two: **e** (entities — individuals in the domain of discourse, like people, places, or objects) and **t** (truth values — true or false). Everything else is a function type built from these. A one-place predicate like "runs" has type ⟨e,t⟩: give it an entity and you get a truth value. The sentence "Maria runs" composes by applying the ⟨e,t⟩ function to the entity Maria (type e), returning a truth value — which is exactly what a sentence denotes.
 
-Quantifier phrases reveal why higher-order types are necessary. "Every student" does not denote an individual; it denotes a relation between sets. Formally, it has type ⟨⟨e,t⟩,t⟩ — a function that takes a property (type ⟨e,t⟩) and returns a truth value. "Every student runs" is parsed as applying the ⟨⟨e,t⟩,t⟩ quantifier to the ⟨e,t⟩ predicate. The type-matching rule licenses this combination and predicts the output type (t), confirming that the result is a truth-evaluable sentence. This is the key insight you would miss if you treated quantifiers as ordinary noun phrases.
+Quantifier phrases reveal why higher-order types are necessary. "Every student" does not denote an individual; it denotes a set of properties (the determiner *every* on its own denotes a relation between sets). Formally, it has type ⟨⟨e,t⟩,t⟩ — a function that takes a property (type ⟨e,t⟩) and returns a truth value. "Every student runs" is parsed as applying the ⟨⟨e,t⟩,t⟩ quantifier to the ⟨e,t⟩ predicate. The type-matching rule licenses this combination and predicts the output type (t), confirming that the result is a truth-evaluable sentence. This is the key insight you would miss if you treated quantifiers as ordinary noun phrases.
 
 Composition proceeds by function application: wherever you have a function of type ⟨σ,τ⟩ adjacent to an argument of type σ, apply the function to the argument and obtain something of type τ. The type system is what lets you track this mechanically across an arbitrarily complex sentence. If a combination fails type-checking — say, you try to apply a truth value to a predicate — that is a formal signal that the expressions do not compose in the intended way, which may indicate a scope ambiguity or a syntactic mismatch.
 

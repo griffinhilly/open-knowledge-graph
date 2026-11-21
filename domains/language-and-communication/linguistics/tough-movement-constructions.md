@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Tough-constructions (e.g., 'This problem is tough to solve') involve apparent extraction of an underlying object to the subject position of an evaluative adjective. Analysis remains debated: raising, movement, or control. The construction is restricted to English and similar languages and interacts with complex predicate structure.
 
+## How It's Best Learned
+Start from the pair "John is easy to please" and "John is eager to please", and paraphrase each as "It is ___ to please John"; only the "easy" version works. Then build a table of tough (easy, hard), raising (seem, likely), and control (eager, try) predicates, and test each for a fillable gap, an it-paraphrase, and whether the subject gets a role from the matrix predicate.
+
+## Common Misconceptions
+- In "John is easy to please", John does the pleasing. (John is the one pleased, as the paraphrase "It is easy for anyone to please John" shows; in "John is eager to please", John does the pleasing.)
+- Any adjective can appear in the tough pattern. (Only a limited class allows it, including easy, hard, tough, difficult, and impossible; "This book is likely to read" is ungrammatical.)
+- The gap must be the direct object of the infinitive. (It can also be the object of a preposition, as in "This violin is easy to play sonatas on", though it cannot be the infinitive's subject.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Tough-constructions (e.g., 'This problem is tough to solve') involve apparent ex
     - "The raising analysis, because raising predicates always produce gaps in embedded clauses"
     - "A construction grammar analysis, because the gap reflects the NP's membership in both matrix and embedded clauses"
   answer: 1
-  explanation: "The impossibility of 'This sonata is easy to play it' — where a pronoun co-refers with the fronted subject — is a classic diagnostics for movement. Movement leaves a trace or gap in the original position; inserting a pronoun there creates two elements competing for the same thematic role (Principle C violation or simple redundancy). Standard control predicates allow pronouns in embedded positions ('John is eager to see him,' with different referents). The gap in tough-constructions behaves like a movement trace, supporting the movement analysis over control."
+  explanation: "The impossibility of 'This sonata is easy to play it' — where a pronoun co-refers with the fronted subject — is a classic diagnostic for movement. Movement leaves a trace or gap in the original position; inserting a pronoun there creates two elements competing for the same thematic role. Standard control predicates allow pronouns in embedded positions ('John is eager to see him,' with different referents). The gap in tough-constructions behaves like a movement trace, supporting the movement analysis over control."
 
 - question: "The raising analysis of tough-movement faces a specific empirical challenge. What is it?"
   type: multiple-choice

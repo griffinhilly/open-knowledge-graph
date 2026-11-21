@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Feature structures are formal objects (attribute-value pairs organized hierarchically) used to represent linguistic constituents. Types define what features are allowed and their constraints, enabling systematic representation of agreement, subcategorization, and other phenomena.
 
+## How It's Best Learned
+Draw attribute-value matrices for "she" (CAT noun, AGR [PER 3, NUM sg], CASE nom) and for "walks", whose SUBJ value requires AGR [PER 3, NUM sg]. Unify that SUBJ value with "she" and see it succeed, then try "they" (AGR [PER 3, NUM pl]) and find the clash on NUM. Finally sketch a three-level type hierarchy for verbs and mark the level where each feature is first introduced.
+
+## Common Misconceptions
+- A type is one more feature, like NUM. (A type labels a whole structure and fixes which features it may carry and what sorts of values they take; NUM is an attribute inside a structure of a suitable type.)
+- Feature values are always atoms such as sg or pl. (A value can itself be a feature structure, as when AGR holds a structure with PER and NUM inside it.)
+- A subtype can override what its supertype says. (In the standard formalism inheritance is monotonic: a subtype adds features or narrows values but cannot contradict its supertype. Default inheritance is a separate extension.)
+- Two paths with equal values are the same as structure sharing. (With structure sharing, marked by a shared tag, both paths point to one object, so information added through one path also appears at the other.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Prefix and suffix affixation are the two most common affix types, attaching to the beginning or end of roots or stems. Affixes interact with stress patterns, phonotactic constraints, and semantic/grammatical properties of bases. Prefixes and suffixes differ in productivity, multiple attachment, and semantic transparency across and within languages.
 
+## How It's Best Learned
+Bracket complex words such as unhappiness, rewritable, and modernization from the inside out, labeling the category of every intermediate form. Check each step by asking whether the affix's input matches what it selects: -ness wants an adjective, -ation wants a verb. Then sort a list of affixed words by whether the category changed, and hunt for the few prefixes that do change it, such as en- in endanger.
+
+## Common Misconceptions
+- Prefixes never change a word's category. (Most English prefixes preserve it, but a few change it: en- turns the noun danger into the verb endanger, and be- turns the noun friend into the verb befriend.)
+- Affixes can attach in any order, as long as all the pieces end up in the word. (Each affix selects a base of a particular category, so the order is fixed: in modernization, -ize must form the verb modernize before -ation can attach.)
+- Two affixes with the same spelling are the same morpheme. (The -er of teacher forms agent nouns from verbs, while the -er of taller forms comparatives from adjectives; they share a form but differ in function and base.)
+- Any suffix can attach to any base of the right category. (Many suffixes add further restrictions; -ity attaches readily to Latinate bases such as probable but sounds odd on native ones, as in *hardity.)
+
 ## Questions
 
 ```yaml

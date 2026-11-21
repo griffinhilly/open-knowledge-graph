@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 In formal semantics, quantifiers denote generalized quantifiers (functions from properties to truth values). Scope is determined by logical form; variable binding is formalized via lambda abstraction, which allows pronouns to be bound to quantified antecedents.
 
+## How It's Best Learned
+For each two-quantifier sentence, write both readings in predicate logic. Then build a small model, say three professors, two papers, and a table of who assigned what, that makes the ∀∃ reading true and the ∃∀ reading false; no model does the reverse. Finally derive "every student thinks he will pass": abstract over the pronoun's variable to get an ⟨e,t⟩ property and apply the quantifier to it.
+
+## Common Misconceptions
+- "Every student" denotes the set of students. (The noun "student" denotes that set; "every student" denotes a function from properties to truth values, type ⟨⟨e,t⟩,t⟩.)
+- The two readings of "Every professor assigned some paper" are independent, so either can be true without the other. (The ∃∀ reading entails the ∀∃ reading: if one paper was assigned by every professor, then each professor assigned some paper.)
+- A pronoun with a quantified antecedent refers to the whole group of students at once. (A bound pronoun acts as a variable that takes each student as its value in turn, which lambda abstraction makes explicit.)
+- Scope always follows the surface order of the quantifiers. (Many sentences allow inverse scope, and LF is the level where the non-surface order is represented.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ In formal semantics, quantifiers denote generalized quantifiers (functions from 
   answer: true
   explanation: "On the wide-scope reading for 'someone': ∃y[∀x[loves(x,y)]] — there is some specific person that everyone loves. On the narrow-scope reading: ∀x[∃y[loves(x,y)]] — for each person, there is (possibly a different) someone they love. These have different truth conditions: the first entails the second, but not vice versa. Formal semantics locates this ambiguity at Logical Form (LF) — the level at which scope relations are explicitly represented, which may differ from surface word order."
 
-- question: "In formal semantics, 'nearly every student' denotes the set of most students — the collection of individuals who have the property of being a student."
+- question: "In formal semantics, 'every student' denotes the set of students — the collection of individuals who have the property of being a student."
   type: true-false
   answer: false
   explanation: "This is the most tempting misconception about quantified expressions. 'Every student' does not denote a set or collection of individuals — that would give it type ⟨e,t⟩. Instead, it denotes a generalized quantifier: a function from properties to truth values, type ⟨⟨e,t⟩, t⟩. 'Every student passed' is true if and only if the property 'passed' holds of every individual in the student domain. The key distinction is between the quantifier as a second-order object and the extension of the noun 'student' as a set. Confusing these leads to type errors in compositional derivations."

@@ -33,6 +33,15 @@ status: validated
 ## Core Idea
 Viewpoint aspect (perfective vs. imperfective) is a grammatical category marking how the speaker presents the temporal contours of an event. Perfective aspect views the event as a bounded whole; imperfective aspect views it as internally structured or ongoing. This is orthogonal to lexical aspect (aktionsart) and is typically marked morphosyntactically.
 
+## How It's Best Learned
+Draw each event as a segment on a timeline and mark the viewpoint: a frame around the whole segment for perfective, a point inside it for imperfective. Test with "when" clauses: "When I came in, she wrote a letter" puts the writing after the entry, while "When I came in, she was writing a letter" puts the entry inside the writing. Then fill a grid crossing both viewpoints with states, activities, accomplishments, and achievements.
+
+## Common Misconceptions
+- Perfective is a kind of past tense. (Aspect is separate from tense; in Russian, perfective verbs in present-tense form refer to the future, as in "napishu", "I will write".)
+- The English perfect, as in "I have written", is the perfective. (The perfect relates a past situation to a later reference point, such as the present; it is a separate category from perfective viewpoint despite the similar name.)
+- Imperfective means the same as progressive. (Imperfective covers ongoing and habitual readings, and in Russian also plain reference to an event having occurred; the English progressive is a narrower form.)
+- A perfective event must be short. (Perfective presents an event as a bounded whole whatever its length; it does not say how long the event took.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Relative clause formation encompasses diverse grammatical strategies: wh-movement and relative pronouns, resumptive pronouns, headless/free relatives, and correlative constructions. The choice of strategy interacts with the Accessibility Hierarchy, island constraints, and language-specific morphosyntax.
 
+## How It's Best Learned
+Take one meaning, "the woman I gave the book to", and gloss it in each strategy: an English gap relative, a resumptive version ("the woman that I gave the book to her"), and a correlative frame ("which woman I gave the book to, that woman left"). Then relativize each position on the Accessibility Hierarchy in a language you know, from subject down to object of comparison, and note where the strategy changes or fails.
+
+## Common Misconceptions
+- A relative clause always follows its head noun. (Japanese, Korean, and Turkish place the relative clause before the noun, and correlatives put it in a separate clause at the left edge.)
+- The Accessibility Hierarchy says every language can relativize subjects and objects. (It claims that every language can relativize subjects and that the relativizable positions form an unbroken top segment of the hierarchy; some languages stop at subjects.)
+- Resumptive pronouns are leftover pronouns that speakers forgot to delete. (In Hebrew, Arabic, and many other languages they are a regular strategy, and they mark the same role in the clause that a gap marks in English.)
+
 ## Questions
 
 ```yaml

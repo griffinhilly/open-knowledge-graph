@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Metrical phonology formalizes stress assignment through hierarchically organized feet—binary-branching units of strong and weak syllables. Some languages assign stress by fixed position (always the final or penultimate syllable), while others by weight (heavy syllables attract stress) or syllable count. Metrical grids and trees predict primary and secondary stress locations.
 
+## How It's Best Learned
+Take nonce three-syllable words with the weight patterns L L L, L H L, and H L L, and assign stress under two rule sets: a quantity-insensitive penultimate rule and the Latin rule (stress a heavy penult, otherwise the antepenult). Mark feet and grid columns for each word. Two of the three patterns come out differently, which isolates what quantity sensitivity does.
+
+## Common Misconceptions
+- In a quantity-sensitive language, every heavy syllable gets stress. (Weight attracts stress only where the rule looks for it; in Latin "Rōmānus" the first syllable is heavy, but stress goes to the heavy penult.)
+- Secondary stresses are scattered unpredictably. (They fall on the heads of feet other than the main one, so the same foot parse that locates primary stress predicts them.)
+- Syllable weight is defined the same way in every language. (Languages differ on what counts as heavy: Latin treats closed syllables as heavy, while some languages treat only syllables with long vowels as heavy.)
+
 ## Questions
 
 ```yaml

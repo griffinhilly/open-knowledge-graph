@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Linguistic structure can be represented using symbols, variables, and operators (e.g., S → NP VP). These symbolic systems allow linguists to state generalizations about word order, feature agreement, and other patterns concisely.
 
+## How It's Best Learned
+Start with a toy grammar (S → NP VP, NP → Det N, VP → V NP) and a lexicon of the, a, dog, cat, and chased. Derive "the dog chased a cat" one rewrite at a time and draw the tree, then confirm that "dog the chased a cat" has no derivation. Next add "dogs" [NUM: pl] and "chases" [NUM: sg], require subject and verb to match, and check that "the dogs chases a cat" is blocked.
+
+## Common Misconceptions
+- The arrow in S → NP VP describes steps a speaker takes in time. (It means "consists of" or "can be rewritten as"; a rule states a structural relation, not an order of speech production.)
+- Phrase structure rules are rules of correct usage, like style advice. (They describe which structures the language allows; a formal grammar is a generative system, not a list of dos and don'ts.)
+- A symbol like NP stands for one particular phrase. (It names a category, so a single rule covers every phrase of that category, as x in algebra covers every number.)
+- Symbolic notation is only shorthand to save space. (Its value is that rules make testable predictions about strings no one has listed, including which new combinations are well formed.)
+
 ## Questions
 
 ```yaml
@@ -30,11 +39,11 @@ Linguistic structure can be represented using symbols, variables, and operators 
   type: multiple-choice
   options:
     - "It is shorter and takes less space on the page"
-    - "It captures a generalization that applies to an infinite class of phrases, expressing what they all have in common"
+    - "It captures a generalization that applies to an open-ended class of phrases, expressing what they all have in common"
     - "It prevents ambiguity by specifying exactly which noun phrases are permitted"
     - "It allows computers to parse sentences faster than natural language descriptions"
   answer: 1
-  explanation: "The rule NP → Det N applies to 'the dog,' 'a tree,' 'every student,' and infinitely many other phrases — it expresses the shared structural fact about all of them at once. This is the algebraic move: replacing a specific instance with a variable that ranges over an infinite class. Without symbolic abstraction, a linguist would need to list each phrase individually, which is impossible and misses the generalization entirely."
+  explanation: "The rule NP → Det N applies to 'the dog,' 'a tree,' 'every student,' and countless other phrases — it expresses the shared structural fact about all of them at once. This is the algebraic move: replacing a specific instance with a variable that ranges over a whole class. Without symbolic abstraction, a linguist would need to list each phrase individually, which is impossible and misses the generalization entirely."
 
 - question: "A student says the rule S → NP VP merely describes sentences that already exist rather than predicting which combinations are grammatical. What is wrong with this view?"
   type: multiple-choice
@@ -46,10 +55,10 @@ Linguistic structure can be represented using symbols, variables, and operators 
   answer: 1
   explanation: "A grammar in the formal sense is a generative system — it specifies which combinations of symbols are well-formed and which are not. This makes predictions: any sequence that cannot be derived by the rules is predicted to be ungrammatical. The student's view misses that the rules apply to novel sentences never heard before, which is what makes symbolic representation so powerful — it captures productivity and systematicity, not just a catalogue of past utterances."
 
-- question: "A phrase structure rule like NP → Det N describes individual noun phrases rather than stating a generalization across an infinite class of phrases."
+- question: "A phrase structure rule like NP → Det N describes individual noun phrases rather than stating a generalization across an open-ended class of phrases."
   type: true-false
   answer: false
-  explanation: "The whole point of symbolic abstraction is to move from specific instances to general patterns. NP → Det N applies to every determiner-noun combination in the language — an infinite set of phrases — with a single rule. This is the linguistic parallel to algebraic variables: 'x' doesn't describe one number, it ranges over all of them. Rules describe patterns, not instances."
+  explanation: "The whole point of symbolic abstraction is to move from specific instances to general patterns. NP → Det N applies to every determiner-noun combination in the language — an open-ended set of phrases — with a single rule. This is the linguistic parallel to algebraic variables: 'x' doesn't describe one number, it ranges over all of them. Rules describe patterns, not instances."
 
 - question: "Feature notation like [+plural] or [CASE: nom] allows agreement and selection restrictions to be stated symbolically rather than as lists of individual word combinations."
   type: true-false
@@ -68,6 +77,6 @@ From your introduction to formal linguistics, you've encountered the idea that l
 
 The most familiar example is the **phrase structure rule**: S → NP VP. Read this as "a sentence consists of a noun phrase followed by a verb phrase." The arrow means "can be expanded as" or "consists of." The symbols on the right — NP, VP — are themselves categories that can be expanded by further rules: NP → Det N, VP → V NP, and so on. Together, a set of such rules constitutes a **grammar** in the formal sense — not a list of dos and don'ts, but a generative system that specifies which combinations of symbols are well-formed structures of the language. The tree diagrams you may have seen in syntax are simply the visible record of which rules were applied in which order to build a given sentence.
 
-The power of symbolic representation is that it captures **generalizations**. The rule NP → Det N applies to "the dog," "a tree," "every student" — an infinite class of phrases. Without symbolic abstraction, you would need to list each phrase individually, which is both impossible and misses the point. Symbols let linguists express what all these phrases have in common: they are all headed by a noun and optionally preceded by a determiner. Similarly, **feature notation** (writing [+plural], [−animate], or [3sg] on category labels) allows agreement and selection restrictions to be stated symbolically rather than as lists of exceptions.
+The power of symbolic representation is that it captures **generalizations**. The rule NP → Det N applies to "the dog," "a tree," "every student" — an open-ended class of phrases. Without symbolic abstraction, you would need to list each phrase individually, which is both impossible and misses the point. Symbols let linguists express what all these phrases have in common: they are all headed by a noun and preceded by a determiner. Similarly, **feature notation** (writing [+plural], [−animate], or [3sg] on category labels) allows agreement and selection restrictions to be stated symbolically rather than as lists of exceptions.
 
-Symbolic representation becomes the foundation for everything more complex that follows — typed feature structures, formal grammars (context-free, context-sensitive), and the derivational accounts in minimalism and HPSG all depend on this basic notation. When you encounter a rule like S → NP VP or a feature matrix like [CASE: nom, NUM: pl], you are reading the symbolic vocabulary that lets linguists make predictions, state crosslinguistic generalizations, and build computational models. Learning to read and write in this notation is not just a technical drill — it is learning the formal language that linguistics uses to communicate structural claims with precision.
+Symbolic representation becomes the foundation for everything more complex that follows — typed feature structures, formal grammars (context-free, context-sensitive), and the derivational accounts in minimalism and constraint-based accounts in HPSG all depend on this basic notation. When you encounter a rule like S → NP VP or a feature matrix like [CASE: nom, NUM: pl], you are reading the symbolic vocabulary that lets linguists make predictions, state crosslinguistic generalizations, and build computational models. Learning to read and write in this notation is not just a technical drill — it is learning the formal language that linguistics uses to communicate structural claims with precision.

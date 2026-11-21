@@ -34,6 +34,15 @@ status: validated
 ## Core Idea
 Formal accounts distinguish presupposition (background assumptions required for a sentence to have a truth value) from assertion (the main claim). Presuppositions project—they are preserved in negation and under quantifiers—a key property formalized in theories like Partial Function Logic.
 
+## How It's Best Learned
+Take a handful of triggers (stopped smoking, the king of France, regret that, again) and embed each sentence under negation, a yes/no question, an if-clause, and "might". Record which content survives every embedding. Then write a partial-function entry for one trigger, with its definedness condition stated apart from its value, and compute what it returns in a world where the condition fails.
+
+## Common Misconceptions
+- A sentence whose presupposition fails is false. (On the partial-function account it is undefined, with no truth value; it is false only where the presupposition holds and the assertion does not.)
+- Presupposed content is the same as entailed content. (A positive sentence often entails its presuppositions too, but plain entailments disappear under negation: "John stopped smoking" entails that he does not smoke now, and "John didn't stop smoking" does not.)
+- Presuppositions project out of every embedding. (Some contexts filter them: "If John used to smoke, he has stopped smoking" does not presuppose that John smoked, because the if-clause supplies that content first.)
+- Accommodation means the hearer ignores a missing presupposition. (The hearer adds the presupposed content to the common ground, then processes the assertion against the updated context.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +74,7 @@ Formal accounts distinguish presupposition (background assumptions required for 
 - question: "The sentence 'The king of France is not bald' is false in the actual world, because there is no king of France and the sentence makes a claim about him."
   type: true-false
   answer: false
-  explanation: "This is the classic confusion between presupposition failure and falsehood. The sentence is *undefined* (lacks a truth value) in the actual world, not false. It is false only in worlds where France has a king who has hair. When the presupposition fails (no king exists), the sentence cannot be evaluated as true or false — it is like asking whether the current king of France is bald: the question doesn't have an answer, it has a defective presupposition. Under the partial functions formalization, the sentence's truth value function is simply not defined for the actual world. Three-valued logic captures this with a third value (⊥, or 'undefined') that is distinct from false."
+  explanation: "This is the classic confusion between presupposition failure and falsehood. The sentence is *undefined* (lacks a truth value) in the actual world, not false. It is false only in worlds where France has a king who is bald. When the presupposition fails (no king exists), the sentence cannot be evaluated as true or false — it is like asking whether the current king of France is bald: the question doesn't have an answer, it has a defective presupposition. Under the partial functions formalization, the sentence's truth value function is simply not defined for the actual world. Three-valued logic captures this with a third value (⊥, or 'undefined') that is distinct from false."
 
 - question: "What is the formal diagnostic test for distinguishing whether a piece of content is presupposed or asserted, and why does it work?"
   type: short-answer

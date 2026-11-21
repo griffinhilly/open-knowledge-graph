@@ -1,0 +1,71 @@
+domains/language-and-communication/linguistics/prefix-suffix-affixation.md	how	3	0	ok
+domains/language-and-communication/linguistics/prefix-suffix-affixation.md	mis	8	0	ok
+domains/language-and-communication/linguistics/presupposition-formally.md	how	3	0	ok
+domains/language-and-communication/linguistics/presupposition-formally.md	mis	8	0	ok
+domains/language-and-communication/linguistics/presupposition-formally.md	old:q:3:explanation	1	1	fixed	"The king of France is not bald" was said to be false where the king "has hair"; it is false where he is bald (writer flag 2)
+domains/language-and-communication/linguistics/presupposition-formally.md	old:Core Idea	2	0	ok	note only: "Partial Function Logic" is not a standard theory name (the partial-function approach is), and projection under quantifiers is contested; left (writer flag 14)
+domains/language-and-communication/linguistics/principles-and-parameters-theory.md	how	3	0	ok
+domains/language-and-communication/linguistics/principles-and-parameters-theory.md	mis	8	0	ok
+domains/language-and-communication/linguistics/principles-and-parameters-theory.md	old:q:3:explanation	1	1	fixed	null-subject cluster "confirmed cross-linguistically" overstated; now says typological surveys found the properties co-vary less tightly than first predicted (writer flag 10)
+domains/language-and-communication/linguistics/principles-and-parameters-theory.md	old:Explainer	1	0	fixed	typo "born out" changed to "borne out"; note only: the claim that L2 parameter resetting is confirmed (here and Q4 explanation "borne out by empirical evidence") is debated; left
+domains/language-and-communication/linguistics/prosodic-structure-formalism.md	how	3	0	ok
+domains/language-and-communication/linguistics/prosodic-structure-formalism.md	mis	8	0	ok
+domains/language-and-communication/linguistics/prosodic-structure-formalism.md	old:Explainer	1	1	fixed	stress-shift example "*thirteen MEN* become *THIRteen men*" implied MEN loses stress; now "*thirTEEN MEN* become *THIRteen MEN*" (agrees with Q1; not flagged by writer)
+domains/language-and-communication/linguistics/prosodic-structure-formalism.md	old:q:2:explanation	1	0	ok	note only: strict layering presented as inviolable; later work treats it as violable constraints and allows recursion; left (writer flag 15)
+domains/language-and-communication/linguistics/reduplication-morphology.md	how	4	0	ok
+domains/language-and-communication/linguistics/reduplication-morphology.md	mis	8	0	ok
+domains/language-and-communication/linguistics/relative-clause-formation.md	how	3	0	ok
+domains/language-and-communication/linguistics/relative-clause-formation.md	mis	6	0	ok	3 bullets
+domains/language-and-communication/linguistics/relative-clause-formation.md	old:Explainer	2	0	ok	note only: Turkish is not a standard correlative example (it relativizes mainly with prenominal participles, as the new bullet says); "that" is usually analyzed as a complementizer, not a relative pronoun; left (writer flag 12)
+domains/language-and-communication/linguistics/relative-clause-formation.md	old:q:1:options	1	0	ok	note only: Hebrew direct-object relatives allow a gap or a resumptive, so "the grammatically regular way" is slightly overstated; key still best option; left
+domains/language-and-communication/linguistics/scope-and-binding-formally.md	how	3	0	ok
+domains/language-and-communication/linguistics/scope-and-binding-formally.md	mis	8	0	ok
+domains/language-and-communication/linguistics/scope-and-binding-formally.md	old:q:3:question	1	1	fixed	stem "'nearly every student' denotes the set of most students" was garbled and mismatched the explanation; now "'every student' denotes the set of students"; answer false unchanged (writer flag 4)
+domains/language-and-communication/linguistics/selectional-restrictions.md	how	3	0	ok
+domains/language-and-communication/linguistics/selectional-restrictions.md	mis	6	0	ok	3 bullets; bullet 3 (restriction applies to whole sentence) is a weakly held belief but plausible; kept
+domains/language-and-communication/linguistics/semantic-linking-to-syntax.md	mis	6	0	ok
+domains/language-and-communication/linguistics/semantic-linking-to-syntax.md	old:q:1:explanation	1	0	ok	note only: "The vase broke" called a "middle" here, in Q1 option B and in the Explainer; standard English usage calls it anticausative/inchoative (middle = "This vase breaks easily"), though broad typological "middle voice" covers it; left (writer flag 13)
+domains/language-and-communication/linguistics/semantic-types-and-composition.md	how	3	0	ok
+domains/language-and-communication/linguistics/semantic-types-and-composition.md	mis	8	0	ok
+domains/language-and-communication/linguistics/semantic-types-and-composition.md	old:q:0:question	1	1	fixed	"A common noun like 'runs'" changed to "An intransitive verb like 'runs'" (writer flag 3)
+domains/language-and-communication/linguistics/semantic-types-and-composition.md	old:Explainer	1	1	fixed	"'Every student' ... denotes a relation between sets" was wrong (that is the determiner); now "denotes a set of properties (the determiner *every* on its own denotes a relation between sets)" (writer flag 3)
+domains/language-and-communication/linguistics/serial-verb-constructions.md	how	3	0	ok
+domains/language-and-communication/linguistics/serial-verb-constructions.md	mis	8	0	ok
+domains/language-and-communication/linguistics/serial-verb-constructions.md	old:Explainer	3	3	fixed	shared argument is "knife", not "meat"; "object of V1 is the subject of V2" did not fit the same-subject instrument example, now "the verbs share arguments" with she/knife roles stated; Yoruba moved out of Kwa to "other Niger-Congo languages" (writer flag 5)
+domains/language-and-communication/linguistics/stress-assignment-rules.md	how	3	0	ok
+domains/language-and-communication/linguistics/stress-assignment-rules.md	mis	6	0	ok	3 bullets
+domains/language-and-communication/linguistics/suppletion-irregular-forms.md	how	3	0	ok
+domains/language-and-communication/linguistics/suppletion-irregular-forms.md	mis	8	0	ok
+domains/language-and-communication/linguistics/suppletion-irregular-forms.md	old:Explainer	1	1	fixed	"because *go* lacked a past tense form" was false (Old English had ēode); now "in Middle English, replacing the older past tense *ēode*" (writer flag 6)
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	how	3	0	ok
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	mis	8	0	ok
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	old:q:0:options	1	1	fixed	non-recursive NP → Det N with a finite lexicon does not cover an "infinite class"; correct option now says "open-ended class" (writer flag 11)
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	old:q:0:explanation	1	1	fixed	same: "infinitely many other phrases" / "an infinite class" changed to "countless other phrases" / "a whole class"
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	old:q:2:question	1	1	fixed	same: "an infinite class" changed to "an open-ended class"; answer false unchanged
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	old:q:2:explanation	1	1	fixed	same: "an infinite set" changed to "an open-ended set"
+domains/language-and-communication/linguistics/symbolic-representation-linguistics.md	old:Explainer	3	3	fixed	"an infinite class" changed to "an open-ended class"; "optionally preceded by a determiner" contradicted NP → Det N, now "preceded"; HPSG is constraint-based, not derivational, now "constraint-based accounts in HPSG" (writer flag 11). Note only: "tree diagrams ... record of which rules were applied in which order" is loose (a tree does not fix derivation order); left
+domains/language-and-communication/linguistics/syntax-semantics-interface-formal.md	how	3	0	ok
+domains/language-and-communication/linguistics/syntax-semantics-interface-formal.md	mis	8	0	ok
+domains/language-and-communication/linguistics/syntax-semantics-interface-formal.md	old:Explainer	1	1	fixed	wide/narrow scope labels for "a book" were reversed; swapped (single-book reading = wide scope) (writer flag 1)
+domains/language-and-communication/linguistics/syntax-semantics-interface-formal.md	old:q:0:explanation	1	1	fixed	same reversal: parentheticals swapped so "every student" over "a book" = possibly different books, "a book" over "every student" = single book (writer flag 1)
+domains/language-and-communication/linguistics/tough-movement-constructions.md	how	3	0	ok
+domains/language-and-communication/linguistics/tough-movement-constructions.md	mis	6	0	ok	3 bullets
+domains/language-and-communication/linguistics/tough-movement-constructions.md	old:q:0:explanation	1	1	fixed	removed "(Principle C violation or simple redundancy)": the pronoun is not an R-expression, so Principle C does not apply; also typo "a classic diagnostics" changed to "a classic diagnostic" (writer flag 8)
+domains/language-and-communication/linguistics/tough-movement-constructions.md	old:q:1:explanation	1	0	ok	note only: Q1 key, Q4 answer and Explainer say tough-adjectives "resist expletives", yet "It is tough to solve this problem" is fine; the defensible version is that tough subjects cannot be expletives or idiom chunks (unlike raising). Fixing needs a rewrite of Q1, Q4 and the Explainer paragraph, not a minimal edit; left (writer flag 8)
+domains/language-and-communication/linguistics/tough-movement-constructions.md	old:Explainer	1	0	ok	note only: "Current minimalist analyses generally treat it as a form of A-movement" overstates (null-operator A-bar analyses are common); also in Q4 explanation; left (writer flag 8)
+domains/language-and-communication/linguistics/typed-feature-structures.md	how	3	0	ok
+domains/language-and-communication/linguistics/typed-feature-structures.md	mis	8	0	ok
+domains/language-and-communication/linguistics/unification-mechanism.md	how	4	0	ok
+domains/language-and-communication/linguistics/unification-mechanism.md	mis	6	0	ok	3 bullets
+domains/language-and-communication/linguistics/unification-mechanism.md	old:Explainer	1	1	fixed	unifying [NUM, PERS] with [NUM, PERS, TENSE] gives three attribute-value pairs, not "all five values" (writer flag 9)
+domains/language-and-communication/linguistics/viewpoint-aspect-perfective-imperfective.md	how	3	0	ok
+domains/language-and-communication/linguistics/viewpoint-aspect-perfective-imperfective.md	mis	8	0	ok
+domains/language-and-communication/linguistics/word-formation-rules.md	how	3	0	ok
+domains/language-and-communication/linguistics/word-formation-rules.md	mis	8	0	ok
+domains/language-and-communication/linguistics/word-formation-rules.md	old:q:3:question	1	1	fixed	"furiousness" is an attested word; Aronoff's blocking example is *furiosity, blocked by "fury"; changed (writer flag 7)
+domains/language-and-communication/linguistics/word-formation-rules.md	old:q:3:explanation	1	1	fixed	same; now "speakers don't coin 'furiosity' even though '-ity' attaches to other '-ous' adjectives, as in 'curious → curiosity'"
+domains/language-and-communication/linguistics/word-formation-rules.md	old:q:4:answer	1	1	fixed	same: two mentions of furiousness changed to furiosity
+domains/language-and-communication/linguistics/word-formation-rules.md	old:Explainer	1	1	fixed	same: "no productive *furiousness*" changed to "no *furiosity*"
+domains/language-and-communication/linguistics/zero-derivation-conversion.md	how	4	0	ok
+domains/language-and-communication/linguistics/zero-derivation-conversion.md	mis	6	0	ok	3 bullets
+domains/language-and-communication/linguistics/zero-derivation-conversion.md	old:Core Idea	1	1	fixed	"'to run' (verb from noun)" contradicted the Explainer (the verb run is primary); example changed to "'to bottle' (verb from noun)" (not flagged by writer)

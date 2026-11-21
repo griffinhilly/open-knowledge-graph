@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Predicates impose selectional restrictions—constraints on the semantic types of their arguments. Verbs like "eat" require animate subjects and consumable objects; "believe" requires sentient subjects. These restrictions are lexical properties stored in a predicate's argument structure and may reduce to semantic well-formedness conditions (arguments must denote individuals with specific properties).
 
+## How It's Best Learned
+Make a grid with predicates (eat, elapse, frighten, believe) down one side and candidate arguments (the child, the rock, sadness, an hour) across the top, and mark each pairing as normal or odd. State the feature each predicate requires, such as an animate subject for "eat", and test whether a feature list or a type label states it more cleanly. Then pick an odd cell and read it as metaphor.
+
+## Common Misconceptions
+- A selectionally odd sentence is ungrammatical. (It is syntactically well formed and interpretable; speakers call it odd rather than broken, and it can work as metaphor or in fiction.)
+- Selectional restrictions are the same as subcategorization. (Subcategorization states which syntactic complements a predicate takes, such as an NP object; selectional restrictions state what kind of thing each argument must denote.)
+- A restriction applies to the whole sentence rather than to one argument slot. (Each restriction targets a particular argument of a particular predicate: "frighten" requires a sentient object, but its subject can be almost anything, as in "The noise frightened the cat".)
+
 ## Questions
 
 ```yaml

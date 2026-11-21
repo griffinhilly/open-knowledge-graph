@@ -23,7 +23,15 @@ status: validated
 # Zero Derivation (Conversion)
 
 ## Core Idea
-Zero derivation (conversion) is word formation without overt morphology: a word changes part of speech through syntactic or pragmatic reanalysis. English examples: 'to run' (verb from noun), 'a run' (noun from verb), 'green' (verb, adjective, noun). Conversion is particularly productive in English and Germanic languages.
+Zero derivation (conversion) is word formation without overt morphology: a word changes part of speech through syntactic or pragmatic reanalysis. English examples: 'to bottle' (verb from noun), 'a run' (noun from verb), 'green' (verb, adjective, noun). Conversion is particularly productive in English and Germanic languages.
+
+## How It's Best Learned
+Collect word pairs such as bottle, hammer, run, and empty, and run three tests on each: which sense is defined through the other ("to bottle" means "to put into a bottle"), which use a dictionary dates earlier, and whether the new word takes regular inflection. The two verbs "ring" show the last test at work: "rang the bell" but "ringed the city".
+
+## Common Misconceptions
+- Conversion only turns nouns into verbs. (It also forms nouns from verbs, as in "a swim", and verbs from adjectives, as in "to empty" or "to dry".)
+- A converted verb takes the irregular forms of a look-alike verb. (Converted verbs usually take regular endings: the noun "ring" (a circle) gives "The troops ringed the city", not "rang", and baseball's "fly out" gives "flied out".)
+- Noun-verb pairs that differ in stress, like REcord and reCORD, are ordinary conversion. (The forms are not identical, since the stress differs, so many analysts treat these pairs as a related but separate pattern.)
 
 ## Questions
 

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Reduplication is a morphological operation copying part or all of a root to express grammatical or semantic meaning: full reduplication (entire root repeated), partial reduplication (initial CV, final syllable, etc.), and templatic reduplication. Common meanings include plurality, aspect (habitual, iterative), diminution, and intensity.
 
+## How It's Best Learned
+Work from a small data set: Tagalog sulat "write" → susulat "will write" and takbo "run" → takbo-takbo "run around". Write the template for each pattern (CV copy, full copy), then predict the future form of bili "buy" and check it against bibili. A two-row table comparing a fixed affix such as English -ed with a copying template shows why the reduplicant changes with each base.
+
+## Common Misconceptions
+- Reduplication is just repeating a word for emphasis. (In many languages it is a regular grammatical process with stable meanings, such as Tagalog CV copying for future aspect, and it can copy only part of a root.)
+- Partial reduplication always copies the first syllable. (The template sets the shape, so a language may copy an initial CV, an initial CVC, or material from the end of the root.)
+- Reduplication always means "more". (It also marks diminutives, attenuation such as "sort of", and aspect, so its meaning depends on the language and the construction.)
+- English has no reduplication. (English has several patterns, including "fancy-shmancy" and contrastive reduplication, as in "I want a SALAD salad", meaning a prototypical one.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,11 @@ Linking rules map thematic roles (agent, patient, goal, location) to syntactic p
 ## How It's Best Learned
 Compare alternating predicates across languages and note which thematic roles shift positions. Predict ungrammatical alternations using proposed linking rules.
 
+## Common Misconceptions
+- The subject of a sentence is the agent. (Subjects can bear many roles: the patient in "The vase broke", the recipient in "Mary received a letter", and the instrument in "The key opened the door".)
+- A passive changes who did what. (In "The window was broken by John", John is still the agent and the window still the patient; only the mapping of those roles to syntactic positions changes.)
+- Which verbs allow an alternation is an arbitrary list that has to be memorized. (Alternations largely track semantic verb classes: "load" patterns with "spray" and allows both frames, while "pour" and "fill" each allow only one.)
+
 ## Questions
 
 ```yaml

@@ -33,6 +33,14 @@ status: validated
 ## Core Idea
 Unification is a formal operation that merges two feature structures by resolving shared features. It provides a mathematical account of agreement: two constituents can combine only if their features unify without contradiction.
 
+## How It's Best Learned
+Work a graded set of unifications on paper: [NUM sg] with [NUM sg, GEND fem], [NUM sg] with [NUM pl], and the nested pair [AGR [NUM sg]] with [AGR [PER 3]]. Then treat "sheep" as unspecified for NUM and check that it unifies with both "sleeps" and "sleep". Doing each pair in both orders shows that the result does not depend on order.
+
+## Common Misconceptions
+- Unification overwrites one structure's values with the other's. (It never replaces a value; it succeeds only if the values are compatible, and the result holds the information from both inputs, whichever order they come in.)
+- Unification is a test for equality. (An equality test would reject [NUM sg] against [NUM sg, GEND fem]; unification accepts them and returns the richer structure, so it builds information as well as checking it.)
+- When unification fails, the grammar keeps whatever parts matched. (Failure yields no structure at all, so the combination is not licensed.)
+
 ## Questions
 
 ```yaml
@@ -76,7 +84,7 @@ Unification is a formal operation that merges two feature structures by resolvin
 
 You already know how to represent linguistic information as **typed feature structures** — attribute-value matrices where grammatical properties like number, person, case, and gender are encoded as attribute-value pairs. Unification is the operation that determines whether two such structures are compatible, and if so, what the combined structure looks like. Think of it as checking whether two puzzle pieces can join: if neither contradicts the other, they merge; if they conflict on any shared attribute, they fail to unify, and no grammatical combination is possible.
 
-The formal definition is straightforward. Two feature structures unify if, for every attribute they share, their values for that attribute are compatible. Compatibility means either both values are identical, or one value is underspecified (a variable that can take any value) and the other provides a specific value that fills it in. The result of unification is a new feature structure containing all attributes from both inputs, with shared attributes resolved to their specific values. Consider a subject noun phrase specified as [NUM: plural, PERS: 3rd] and a verb specified as [NUM: plural, PERS: 3rd, TENSE: past] — these unify successfully, yielding a combined structure with all five values. Now try a subject [NUM: singular] with a verb requiring [NUM: plural] — the NUM attribute conflicts, unification fails, and the grammar correctly predicts the sentence is ungrammatical ("*The cat were sleeping").
+The formal definition is straightforward. Two feature structures unify if, for every attribute they share, their values for that attribute are compatible. Compatibility means either both values are identical, or one value is underspecified (a variable that can take any value) and the other provides a specific value that fills it in. The result of unification is a new feature structure containing all attributes from both inputs, with shared attributes resolved to their specific values. Consider a subject noun phrase specified as [NUM: plural, PERS: 3rd] and a verb specified as [NUM: plural, PERS: 3rd, TENSE: past] — these unify successfully, yielding a combined structure with all three attribute-value pairs. Now try a subject [NUM: singular] with a verb requiring [NUM: plural] — the NUM attribute conflicts, unification fails, and the grammar correctly predicts the sentence is ungrammatical ("*The cat were sleeping").
 
 This mechanism elegantly handles the range of agreement phenomena you've studied. Subject-verb agreement in English, gender and case agreement between articles and nouns in German, person agreement in Spanish verbs — all can be modeled as unification constraints. The grammar specifies that to combine a subject and verb, their feature structures must unify on the relevant attributes. Where agreement is more complex — as in languages with multiple agreement targets — the feature structures simply carry more attributes, and unification handles the logic without special-case rules.
 
