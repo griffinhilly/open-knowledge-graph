@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Single nucleotide polymorphisms (SNPs) are single-base variations that occur ~1 per 300 bp in the human genome, with ~4-5 million SNPs per person. Most SNPs are neutral (in intergenic or 3rd-codon-position sites), though tag SNPs in linkage disequilibrium with functional variants enable genome-wide association studies (GWAS). SNPs are the most abundant genetic markers and form the basis for understanding genetic diversity, population structure, and disease susceptibility.
 
+## How It's Best Learned
+Build a small genotype table, such as five SNPs typed on 20 chromosomes, in which two of the SNPs carry matching alleles on every chromosome. Notice that typing one predicts the other, which is what makes a tag SNP useful. Then place sample SNPs on a gene diagram (intergenic, intronic, synonymous, missense) and say which one changes the amino acid sequence.
+
+## Common Misconceptions
+- A SNP is any single-base mutation. (A SNP is a single-base variant common enough to count as a polymorphism, conventionally with the rarer allele at 1% or more in a population; new or very rare changes are called mutations or rare variants.)
+- The SNP that a GWAS flags is the one that causes the trait. (It may only be in linkage disequilibrium with the causal variant, which can lie elsewhere in the same block and must be found by fine-mapping.)
+- Most SNPs change a protein. (Most lie outside coding sequence, and many coding SNPs are synonymous, leaving the amino acid unchanged.)
+- Carrying a disease-associated SNP means a person will get the disease. (Most GWAS associations shift risk modestly, so many carriers stay healthy and many non-carriers become ill.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +75,7 @@ Single nucleotide polymorphisms (SNPs) are single-base variations that occur ~1 
 
 ## Explainer
 
-You already know that mutations are changes in DNA sequence — but not every mutation is a SNP. A **single nucleotide polymorphism (SNP)** is specifically a single-base position where two or more variants exist in a population at a frequency of at least 1%. This frequency threshold is what distinguishes a SNP from a rare mutation: if fewer than 1 in 100 people carry the variant, it is typically classified as a rare variant rather than a polymorphism. With roughly one SNP every 300 base pairs, the human genome contains millions of these common variation points, making SNPs by far the most abundant type of genetic marker.
+You already know that mutations are changes in DNA sequence — but not every mutation is a SNP. A **single nucleotide polymorphism (SNP)** is specifically a single-base position where two or more variants exist in a population at a frequency of at least 1%. This frequency threshold is what distinguishes a SNP from a rare mutation: if the variant is found on fewer than 1 in 100 copies of the chromosome in the population, it is typically classified as a rare variant rather than a polymorphism. With roughly one SNP every 300 base pairs, the human genome contains millions of these common variation points, making SNPs by far the most abundant type of genetic marker.
 
 Most SNPs have no detectable effect on the organism. This makes sense when you consider where they tend to fall. The vast majority occur in **intergenic regions** — stretches of DNA between genes that do not encode proteins. Among SNPs that fall within genes, many land in the **third position of codons**, where the genetic code's redundancy (wobble) means a base change often codes for the same amino acid. These **synonymous SNPs** change the DNA letter but not the protein product. Only a small fraction of SNPs are **nonsynonymous** — altering the amino acid sequence — and an even smaller fraction meaningfully affect protein function or gene regulation.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Silencers are cis-regulatory DNA sequences that actively suppress gene expression, functioning both proximally and distally from their target promoters. Repressor proteins bound to silencers recruit corepressor complexes containing histone deacetylases and chromatin remodelers that establish repressive chromatin states. Silencers are often as important as enhancers for precise developmental regulation, particularly in preventing gene expression in inappropriate tissues or developmental stages.
 
+## How It's Best Learned
+Anchor the topic in a reporter-gene experiment. Place a candidate element near a promoter that drives a reporter, then measure output in two cell types, with the element in both orientations and at several distances. A silencer lowers output below the promoter-alone baseline in cells that carry its repressor. Then predict how an HDAC inhibitor should change that result.
+
+## Common Misconceptions
+- A gene with no activator bound is silenced in the same way a silencer silences it. (Without activators a gene sits at a low basal level, while a silencer recruits repressors and corepressors that push expression below that level.)
+- Each regulatory element is a silencer or an enhancer by nature. (Its effect depends on which factors bind it in a given cell, and some elements activate in one cell type and repress in another.)
+- Silencers and insulators do the same job. (An insulator acts by position, blocking an enhancer from a promoter or stopping heterochromatin from spreading when it sits between them; a silencer recruits repressive machinery to its target gene.)
+
 ## Questions
 
 ```yaml

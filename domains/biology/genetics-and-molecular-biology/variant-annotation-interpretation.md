@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Variant annotation assigns functional consequence to detected variants: whether they cause missense/nonsense changes, affect splicing, disrupt regulatory regions, or create/destroy transcription factor binding sites. Interpretation requires considering population frequency (rare variants more likely pathogenic), computational predictions (PolyPhen, SIFT scores), evolutionary conservation, and segregation in families. The ACMG classification system categorizes variants as pathogenic, likely pathogenic, uncertain significance, likely benign, or benign.
 
+## How It's Best Learned
+Take one variant through the whole chain. Start from its VCF line, run it through an annotation tool such as VEP, record the predicted consequence and its gnomAD frequency, and check ClinVar for earlier reports. Write each finding as an ACMG-style evidence item, marked as pointing toward benign or pathogenic and given a strength level, before proposing a class.
+
+## Common Misconceptions
+- A variant missing from gnomAD must be pathogenic. (Absence from population databases is one piece of evidence; many benign variants are rare or private to a single family.)
+- A VUS is probably harmful, or probably harmless. (VUS means the evidence is not enough either way; it should not by itself drive clinical decisions, and it may be reclassified as evidence builds.)
+- A synonymous variant cannot cause disease. (A synonymous change can still create or destroy a splice site or other splicing signal, so it needs assessment like other variants.)
+- Annotation and interpretation are the same step. (Annotation labels what a variant does to a transcript, such as missense or splice-site; interpretation weighs that label with frequency, segregation and functional data to judge whether it causes disease.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ Variant annotation assigns functional consequence to detected variants: whether 
     - "Because population databases like gnomAD include functional studies of each variant they list"
     - "Because common variants are tagged by GWAS studies, allowing direct disease association testing"
   answer: 1
-  explanation: "The logic is straightforward: if a variant causes a rare disease (say, 1 in 100,000 individuals), it cannot be present in 5% of healthy individuals. Rare Mendelian diseases have population frequencies far below 1%, so any variant found at >0.1–1% in gnomAD healthy controls is almost certainly benign — regardless of what computational tools predict. This is why population frequency is the first filter applied and why finding a variant in gnomAD at appreciable frequency is considered strong evidence of benignity (ACMG criterion BA1/BS1)."
+  explanation: "The logic is straightforward: if a variant causes a rare disease (say, 1 in 100,000 individuals), it cannot be present in 5% of healthy individuals. Rare Mendelian diseases have population frequencies far below 1%, so a variant much more common in gnomAD than the disease could allow is very likely benign, whatever computational tools predict. The cutoff depends on inheritance, penetrance and prevalence: recessive disease alleles can be fairly common because carriers are healthy (CFTR F508del exceeds 1% in some European populations), and the ACMG stand-alone benign criterion BA1 is set at 5%. This is why population frequency is the first filter applied and why finding a variant in gnomAD at appreciable frequency is considered strong evidence of benignity (ACMG criterion BA1/BS1)."
 
 - question: "A variant classified as a VUS (variant of uncertain significance) may be reclassified as pathogenic or benign over time as additional evidence accumulates from more cases and functional studies."
   type: true-false

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 X-inactivation (lyonization) is the epigenetic silencing of one X chromosome in female mammals, equalizing X-linked gene dosage between XX females and XY males. The process is initiated by Xist RNA, transcribed from the X-inactivation center (Xic), which coats the chromosome in cis and recruits chromatin-silencing complexes. Methylation of promoter CpG islands and repressive histone marks establish and maintain the heterochromatic inactive X (Xi). X-inactivation is random—either the maternal or paternal X is silenced in each cell—creating a mosaic phenotype in females. Early X-inactivation patterns establish developmental cell lineages, and reactivation of the inactivated X occurs in germ cells. Some disorders (e.g., Rett syndrome from MECP2 mutations) show variable severity in heterozygous females due to unequal X-inactivation patterns.
 
+## How It's Best Learned
+Model the early embryo as a grid of founder cells: flip a coin for each to choose its inactive X, then let each cell grow into a patch of the same color. Run it with 8 founder cells and again with 100 to see why a small founder pool gives more variable ratios. Then connect the grid to a calico cat's coat and to symptoms in carrier females.
+
+## Common Misconceptions
+- The inactive X is completely silent. (Some genes escape inactivation, including most of those in the pseudoautosomal regions, which helps explain why a missing or extra X affects development in humans.)
+- The same parental X is silenced in every cell of a female. (In the embryo proper the choice is random in each cell, so the maternal X is off in some cell lineages and the paternal X in others.)
+- A cell with three X chromosomes keeps two of them active. (Cells keep one X active and inactivate the rest, so an XXX cell has one active X and two Barr bodies.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ X-inactivation (lyonization) is the epigenetic silencing of one X chromosome in 
 - question: "Xist RNA acts in cis — it coats and silences only the chromosome from which it is transcribed, not the other X chromosome in the same cell."
   type: true-false
   answer: true
-  explanation: "Cis action is mechanistically crucial and was initially surprising — RNA molecules can diffuse, so why does Xist stay on its chromosome of origin? Xist is thought to be retained in proximity to its transcription site through nuclear architecture, and it spreads outward from the X-inactivation center (Xic) along the chromosome rather than drifting to the other X. The active X also expresses a non-coding RNA (Tsix) that blocks Xist coating in cis, creating a mutually exclusive regulation where only one X accumulates enough Xist to trigger silencing. If Xist acted in trans, it would silence both X chromosomes — lethal for females."
+  explanation: "Cis action is mechanistically crucial and was initially surprising — RNA molecules can diffuse, so why does Xist stay on its chromosome of origin? Xist is thought to be retained in proximity to its transcription site through nuclear architecture, and it spreads outward from the X-inactivation center (Xic) along the chromosome rather than drifting to the other X. In mouse, the future active X also expresses Tsix, a non-coding RNA antisense to Xist that represses Xist transcription in cis, creating a mutually exclusive regulation where only one X accumulates enough Xist to trigger silencing. If Xist acted in trans, it would silence both X chromosomes — lethal for females."
 
 - question: "Once X-inactivation is established in a somatic cell lineage, the inactive X can easily be reactivated by ordinary cell division or differentiation signals."
   type: true-false

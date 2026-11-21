@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Test crosses (crossing an individual of unknown genotype with a homozygous recessive) reveal the gamete types produced by the heterozygous parent, directly exposing the genotype. The ratio of offspring classes reflects the frequencies of gamete types; for example, a monohybrid cross Aa × aa produces 1 Aa : 1 aa (1:1 phenotypic ratio), while a dihybrid AaBb × aabb produces 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb (1:1:1:1). This method is powerful for determining whether genes are linked (deviation from expected ratios), and if linked, for estimating recombination frequency. Working with multiple test crosses allows construction of genetic maps and linear ordering of genes on chromosomes.
 
+## How It's Best Learned
+Draw the test cross as a Punnett square with a single column, since the aabb parent makes only ab gametes; each offspring class then reads off one gamete of the unknown parent. Then work a linked case: a coupling-phase parent (AB/ab) giving 42 AaBb, 40 aabb, 9 Aabb and 9 aaBb offspring has 18% recombinants, so the genes are about 18 map units apart.
+
+## Common Misconceptions
+- If the first few offspring all show the dominant trait, the parent must be AA. (An Aa parent gives n dominant offspring in a row with probability (1/2)^n, so small samples can miss recessives; confidence grows with sample size.)
+- Any convenient individual can serve as the tester. (The tester must be homozygous recessive; a tester with a dominant allele would mask which allele the unknown parent passed on.)
+- The same offspring classes count as recombinant in every dihybrid test cross. (It depends on the phase of the heterozygous parent: for AB/ab the recombinant gametes are Ab and aB, while for Ab/aB they are AB and ab.)
+- Recombination frequency keeps rising with the distance between genes. (Observed recombination frequency levels off near 50%, the value for unlinked genes, because multiple crossovers between distant loci can restore parental combinations.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +72,7 @@ Test crosses (crossing an individual of unknown genotype with a homozygous reces
 - question: "Explain why recombination frequency measured in a dihybrid test cross can be used to estimate genetic distance between two genes."
   type: short-answer
   answer: "In a test cross, the aabb parent contributes only recessive alleles to every offspring, so each offspring class directly represents one gamete type produced by the heterozygous parent. For linked genes, most gametes are parental-type (original chromosome arrangements) and recombinant gametes arise only when crossing over occurs between the two loci. Crossing over occurs more frequently between genes that are far apart (more physical space for crossover events) and less frequently between genes that are close together. The recombination frequency — recombinants divided by total offspring — therefore estimates how often the chromosomal segment between the two genes undergoes crossing over, which correlates with physical distance."
-  explanation: "This is why 1 map unit (1 centimorgan) is defined as a 1% recombination frequency. The linear relationship between recombination frequency and genetic distance (up to about 50 cM, beyond which the genes behave as if unlinked) is what allows test cross data to build genetic maps and order genes along chromosomes."
+  explanation: "This is why 1 map unit (1 centimorgan) is defined as a 1% recombination frequency. The relationship between recombination frequency and genetic distance is close to linear for nearby genes; for distant genes, multiple crossovers make recombination frequency level off near 50%, where the genes behave as if unlinked. This relationship is what allows test cross data to build genetic maps and order genes along chromosomes."
 ```
 
 ## Explainer

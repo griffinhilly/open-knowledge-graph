@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 MicroRNAs (miRNAs) are small regulatory RNAs (~22 nucleotides) that bind mRNA targets through base complementarity, typically repressing translation or promoting mRNA degradation. Pri-miRNA is transcribed as a long primary transcript (>1 kb), cleaved by Drosha in the nucleus to pre-miRNA (~70 nt), exported from nucleus via Exportin-5, and cleaved by Dicer in the cytoplasm to generate mature miRNA. The RNA-Induced Silencing Complex (RISC), guided by miRNA, scans mRNAs for target sites; perfect complementarity triggers endonucleolytic cleavage by Argonaute protein, while imperfect pairing (typical in animals) represses translation. miRNAs regulate hundreds of genes each, controlling development, differentiation, stress responses, and disease processes; dysregulation of miRNA pathways is implicated in cancer.
 
+## How It's Best Learned
+Draw miRNA biogenesis on a two-compartment cell sketch and label where each step happens: transcription and Drosha cleavage in the nucleus, Exportin-5 export, then Dicer cleavage and RISC loading in the cytoplasm. Next, align a miRNA against a target 3' UTR with nucleotides 2–8 marked as the seed. Compare a seed-only match with a near-perfect match and predict repression or slicing for each.
+
+## Common Misconceptions
+- miRNAs and siRNAs are the same thing under two names. (Both are short RNAs loaded into Argonaute, but miRNAs come from the cell's own hairpin transcripts processed by Drosha and Dicer, while siRNAs typically come from long double-stranded RNA cut by Dicer or are introduced experimentally.)
+- A miRNA must match its target along its whole length to act. (In animals, pairing in the seed region is usually enough, and the rest of the miRNA often pairs imperfectly.)
+- Both strands of the Dicer product guide silencing. (One strand, the guide, stays in Argonaute, and the passenger strand is usually discarded.)
+
 ## Questions
 
 ```yaml

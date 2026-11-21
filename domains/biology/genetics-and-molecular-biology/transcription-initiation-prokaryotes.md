@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 In prokaryotes, transcription initiation requires sigma factors—dissociable subunits that confer promoter-specific DNA recognition to the core RNA polymerase. Sigma factors recognize consensus sequences upstream of the transcription start site: the -10 region (Pribnow box, consensus TATAAT) and the -35 region (consensus TTGACA). Different sigma factors (σ70 for housekeeping genes, σ32 for heat-shock, σ54 for nitrogen metabolism) recognize distinct promoter variants, enabling global gene regulation in response to stress. Sigma factor dissociates after synthesis of ~8-10 nucleotides of transcript, allowing the polymerase core to transition to elongation.
 
+## How It's Best Learned
+Line up five or six E. coli σ70 promoter sequences at their -10 and -35 regions and derive the consensus yourself; most natural promoters differ from it at one or more positions. Then predict how a mutation toward or away from TATAAT or TTGACA, or a change in the spacer from its optimal 17 base pairs, should change promoter strength.
+
+## Common Misconceptions
+- Sigma factor finds promoters by itself and then brings in the polymerase. (Free σ70 binds promoter DNA poorly; its DNA-binding regions work once it joins the core enzyme, so promoter recognition is done by the holoenzyme.)
+- The Pribnow box is the bacterial TATA box and is bound by TBP. (Both are AT-rich, but the -10 element is read by sigma and is where DNA melting begins; bacteria have no TBP.)
+- A natural promoter works well only if it matches the consensus exactly. (Few natural promoters match the consensus at every position; many genes use weaker promoters because they are needed at lower levels.)
+
 ## Questions
 
 ```yaml

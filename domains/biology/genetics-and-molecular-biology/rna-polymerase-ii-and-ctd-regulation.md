@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 RNA polymerase II's carboxy-terminal domain (CTD), containing multiple repeats (~26-52 copies) of a heptapeptide sequence (YSPTSPS), undergoes dynamic phosphorylation during transcription initiation and elongation at serines 2 and 5 and tyrosine 1. CTD phosphorylation patterns recruit distinct factors: Ser5 phosphorylation recruits 5' capping enzymes, while Ser2 phosphorylation recruits splicing factors and 3' end processing machinery. This coupling coordinates transcription with mRNA processing, linking initiation, elongation, and termination mechanistically. Transcription elongation is regulated by DSIF and NELF complexes, which pause RNA polymerase II until relieved by P-TEFb kinase (CDK9/Cyclin T), enabling rapid transcriptional responses to stress and developmental signals.
 
+## How It's Best Learned
+Draw a gene as a line from promoter to poly(A) site and sketch two curves above it: Ser5 phosphorylation high near the promoter and falling, Ser2 phosphorylation low at first and rising toward the 3' end. Mark where the capping enzyme, splicing factors and cleavage-polyadenylation factors join. Then predict which step fails if the TFIIH kinase or P-TEFb is blocked.
+
+## Common Misconceptions
+- The CTD is either phosphorylated or not, like a single on/off switch. (The CTD has many repeats, and different residues carry marks at different stages; factors read the pattern, such as Ser5 marks near the promoter and Ser2 marks later in elongation.)
+- Pol II makes the whole transcript first, and capping and splicing happen afterward. (Capping starts soon after the nascent RNA emerges from the polymerase, and many introns are removed while transcription is still going on, because the CTD brings these factors to the moving polymerase.)
+- A polymerase paused near the promoter has stalled by mistake. (Pausing by DSIF and NELF is a regulated checkpoint; P-TEFb releases the polymerase into productive elongation, which lets the cell switch genes on quickly.)
+
 ## Questions
 
 ```yaml

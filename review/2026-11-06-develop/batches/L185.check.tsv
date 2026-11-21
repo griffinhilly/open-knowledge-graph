@@ -1,0 +1,52 @@
+domains/biology/genetics-and-molecular-biology/rna-polymerase-ii-and-ctd-regulation.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/rna-polymerase-ii-and-ctd-regulation.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/rna-structure-and-base-pairing.md	how	3	0	ok	GGGAAAUCCC fold rechecked: G1-C10, G2-C9, G3-C8 stem, AAAU loop
+domains/biology/genetics-and-molecular-biology/rna-structure-and-base-pairing.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/sex-linked-inheritance-and-x-linked-genes.md	how	3	1	fixed	"the two reciprocal crosses" misused the term (carrier mother x normal father is not the reciprocal of affected father x normal mother); now "two crosses"
+domains/biology/genetics-and-molecular-biology/sex-linked-inheritance-and-x-linked-genes.md	mis	8	0	ok	writer's prereq flag 12 (near-duplicate of sex-linked-inheritance) not acted on
+domains/biology/genetics-and-molecular-biology/silencer-elements-and-repression.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/silencer-elements-and-repression.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/single-nucleotide-polymorphisms-snps.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/single-nucleotide-polymorphisms-snps.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/small-rnas-mirna-and-rnai.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/small-rnas-mirna-and-rnai.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/test-cross-analysis-determining-genotypes.md	how	4	0	ok	42/40/9/9 coupling example rechecked: recombinants Aabb+aaBb = 18/100 = 18 cM
+domains/biology/genetics-and-molecular-biology/test-cross-analysis-determining-genotypes.md	mis	8	0	ok	new bullet 4 (RF plateaus near 50%) contradicted old q4 explanation; old text fixed below
+domains/biology/genetics-and-molecular-biology/transcription-elongation-and-termination.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-elongation-and-termination.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-factor-binding-specificity.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-factor-binding-specificity.md	mis	6	0	ok	4^6 = 4,096 is per position on one strand (about half that scanning both strands); "about" and "random sequence" keep it acceptable
+domains/biology/genetics-and-molecular-biology/transcription-factors-and-gene-regulation.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-factors-and-gene-regulation.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-initiation-eukaryotes.md	how	2	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-initiation-eukaryotes.md	mis	6	0	ok	writer's builds-toward loop flag 13 is frontmatter, not acted on
+domains/biology/genetics-and-molecular-biology/transcription-initiation-prokaryotes.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/transcription-initiation-prokaryotes.md	mis	6	0	ok	noted, not fixed (writer flag 8): old Core/Explainer/q4 present obligatory sigma release at 8-10 nt (classic model; release now seen as stochastic, some sigma70 retained); "far fewer sigma factors than polymerase molecules" and "a few thousand sigma70 molecules can service many more core" are unverified against measured sigma70:core ratios
+domains/biology/genetics-and-molecular-biology/translation-elongation-and-termination.md	how	3	0	ok	AUG-UUU-GGC-UAA = Met-Phe-Gly-stop rechecked
+domains/biology/genetics-and-molecular-biology/translation-elongation-and-termination.md	mis	6	0	ok	noted, not fixed: old q3 explanation says ribozyme finding "confirm[ed] the RNA World hypothesis" (supports, does not confirm)
+domains/biology/genetics-and-molecular-biology/translation-initiation-start-codon.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/translation-initiation-start-codon.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/translation-initiation-start-codon.md	q:4:explanation	1	0	ok
+domains/biology/genetics-and-molecular-biology/unequal-crossing-over-duplication.md	how	3	0	ok	3+3 copies shifted by one -> 4 and 2 rechecked
+domains/biology/genetics-and-molecular-biology/unequal-crossing-over-duplication.md	mis	6	0	ok	noted, not fixed: old Explainer "normally works flawlessly" (hedged by "normally"; left)
+domains/biology/genetics-and-molecular-biology/variant-annotation-interpretation.md	how	2	0	ok
+domains/biology/genetics-and-molecular-biology/variant-annotation-interpretation.md	mis	8	0	ok	noted, not fixed: old Explainer calls absence from population databases "moderate" (PM2 in ACMG 2015; ClinGen SVI now recommends supporting); old q1 keyed option "mathematically impossible" holds only for high-penetrance alleles but is still the best option
+domains/biology/genetics-and-molecular-biology/x-inactivation-and-dosage-compensation.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/x-inactivation-and-dosage-compensation.md	mis	6	1	fixed	bullet 1 implied all pseudoautosomal genes escape; some PAR2 genes (SPRY3, VAMP7) are subject to X inactivation; now "most of those in the pseudoautosomal regions"
+domains/biology/genetics-and-molecular-biology/rna-structure-and-base-pairing.md	old:q:1:explanation	1	1	fixed	writer flag 11: DNA "catalytically inert" is false (in-vitro-selected deoxyribozymes catalyze reactions); now "far less suited to catalysis"
+domains/biology/genetics-and-molecular-biology/sex-linked-inheritance-and-x-linked-genes.md	old:ex	1	1	fixed	writer flag 1: removed leftover self-correction "(who receive their Y from him? No — ...). More precisely:"
+domains/biology/genetics-and-molecular-biology/sex-linked-inheritance-and-x-linked-genes.md	old:q:1	2	2	fixed	writer flag 2: stem said grandson was "the son's son", which cannot receive the grandfather's X and contradicts the key; now "his daughter's son"; option C said "great-grandfather", now "grandfather"
+domains/biology/genetics-and-molecular-biology/sex-linked-inheritance-and-x-linked-genes.md	old:core	1	1	fixed	writer flag 3: "especially for X-linked dominant conditions lethal in males" tied male lethality to imprinting (it comes from hemizygosity); clause removed
+domains/biology/genetics-and-molecular-biology/single-nucleotide-polymorphisms-snps.md	old:ex	1	1	fixed	"fewer than 1 in 100 people carry the variant" confused allele frequency with carrier frequency (a 1% allele is carried by about 2% of people); now "fewer than 1 in 100 copies of the chromosome"
+domains/biology/genetics-and-molecular-biology/test-cross-analysis-determining-genotypes.md	old:q:4:explanation	1	1	fixed	"linear relationship ... up to about 50 cM" is false (RF is near-linear only for nearby genes; multiple crossovers make it plateau near 50%); reworded to match new mis bullet 4
+domains/biology/genetics-and-molecular-biology/transcription-factors-and-gene-regulation.md	old:q:2:explanation	1	1	fixed	writer flag 7: said MyoD does not bind each muscle gene and called direct binding "an inefficient design the cascade avoids"; MyoD binds E-boxes directly at many muscle genes and works in feed-forward circuits with myogenin and MEF2; explanation rewritten (key false kept, as MyoD does not act independently)
+domains/biology/genetics-and-molecular-biology/transcription-initiation-eukaryotes.md	old:q:0:option	1	1	fixed	keyed option said nucleosomes must be moved "before any transcription factor can reach the DNA"; pioneer factors bind nucleosomal DNA; now "before the general transcription factors can reach the DNA"
+domains/biology/genetics-and-molecular-biology/transcription-initiation-eukaryotes.md	old:ex	1	1	fixed	same "Before any transcription factor can reach the DNA" -> "Before the general transcription factors can reach the DNA"
+domains/biology/genetics-and-molecular-biology/translation-elongation-and-termination.md	old:ex	2	2	fixed	writer flag 5: rejection before GTP hydrolysis was labeled "the kinetic proofreading step"; it is initial selection, and proofreading is the post-hydrolysis check before accommodation; reworded. Also eRF3 listed as a recycling factor; eRF3 acts in termination, ABCE1 splits the ribosome; now "from ABCE1 (eukaryotes)"
+domains/biology/genetics-and-molecular-biology/translation-elongation-and-termination.md	old:q:1:explanation	1	1	fixed	writer flag 5: "dissociate before GTP hydrolysis — a second selection step on top of base pairing" -> initial selection before hydrolysis plus proofreading after it
+domains/biology/genetics-and-molecular-biology/translation-elongation-and-termination.md	old:q:4:answer	1	1	fixed	writer flag 5: "Incorrect tRNAs dissociate before this conformational change" -> rejection before GTP hydrolysis (initial selection) and after it (proofreading), separated by the irreversible step
+domains/biology/genetics-and-molecular-biology/translation-initiation-start-codon.md	old:q:3	1	1	fixed	writer flag 4: true-false stem was ambiguous (an in-frame downstream AUG gives a correctly read, N-truncated protein); stem now specifies an AUG out of frame with the true start; explanation says "out-of-frame AUG" and notes the in-frame case
+domains/biology/genetics-and-molecular-biology/translation-initiation-start-codon.md	old:ex	1	1	fixed	writer flag 4: "begins at the wrong AUG, every subsequent codon is misread" -> "begins at an AUG out of frame with the true start"
+domains/biology/genetics-and-molecular-biology/unequal-crossing-over-duplication.md	old:ex	1	1	fixed	writer flag 10: attributed extraction of oxygen from maternal blood to embryonic hemoglobin and gave fetal Hb "intermediate" affinity; textbook point is that fetal Hb binds O2 more tightly than adult Hb so the fetus takes O2 from maternal blood; reworded, embryonic affinity claim dropped
+domains/biology/genetics-and-molecular-biology/variant-annotation-interpretation.md	old:q:1:explanation	1	1	fixed	writer flag 6: "any variant found at >0.1-1% in gnomAD healthy controls is almost certainly benign" fails for recessive alleles (CFTR F508del exceeds 1% in some European populations); now cutoff depends on inheritance, penetrance and prevalence, BA1 stand-alone at 5%
+domains/biology/genetics-and-molecular-biology/x-inactivation-and-dosage-compensation.md	old:q:2:explanation	1	1	fixed	writer flag 9: Tsix "blocks Xist coating in cis" -> in mouse, Tsix is antisense to Xist and represses Xist transcription in cis on the future active X

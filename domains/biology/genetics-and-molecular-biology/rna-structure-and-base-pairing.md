@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 RNA's single-stranded nature and 2' hydroxyl group on the ribose sugar enable complex intramolecular base pairing and secondary structures absent in DNA. Self-complementary sequences within RNA form stable hairpin (stem-loop) structures, bulges, and internal loops; more complex tertiary structures include pseudoknots and exposed single-stranded regions (junctions) that serve as binding sites. These structures are critical for RNA function—they protect coding sequences, create binding sites for proteins and other RNAs, and facilitate RNA catalysis. Thermodynamic stability and kinetic accessibility (formation rates) determine which secondary structures form under physiological conditions.
 
+## How It's Best Learned
+Fold short sequences by hand before using software. Look for a stretch whose reverse complement appears a few bases downstream, pair the two as a stem, and leave the bases between them as the loop. For example, 5'-GGGAAAUCCC-3' folds into a three-base-pair stem (GGG with CCC) closed by a four-base loop, AAAU. Then compare your folds with a free-energy folding program.
+
+## Common Misconceptions
+- A single-stranded RNA is a floppy chain with no shape unless a protein holds it. (Many RNAs fold on their own into stems and loops, and magnesium ions help stabilize their compact tertiary folds.)
+- An RNA stem forms where two stretches have the same sequence. (Pairing needs complementary stretches running in opposite directions, so a region pairs with its reverse complement.)
+- RNA helices contain only A-U and G-C pairs. (G-U wobble pairs are common in RNA stems and add to their stability, so folding programs include them.)
+- The fold with the lowest free energy is the one the RNA takes in the cell. (RNA folds while it is being made, so the order of synthesis, ion levels and bound proteins can hold it in another structure.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ RNA's single-stranded nature and 2' hydroxyl group on the ribose sugar enable co
     - "RNA contains uracil instead of thymine, and uracil is a more chemically reactive base"
     - "RNA is thermally less stable than DNA, making its bonds easier to break and reform during catalysis"
   answer: 1
-  explanation: "The 2' hydroxyl is the critical chemical difference between RNA and DNA. It participates in hydrogen bonds that stabilize tertiary folds, forces the A-form helix geometry (wider and shallower than DNA's B-form), and can directly participate in nucleophilic attack during ribozyme-catalyzed reactions. DNA lacks the 2'-OH and is structurally locked into B-form duplexes — informationally stable but catalytically inert. RNA's ability to fold into precise three-dimensional architectures is what gives it catalytic capability."
+  explanation: "The 2' hydroxyl is the critical chemical difference between RNA and DNA. It participates in hydrogen bonds that stabilize tertiary folds, forces the A-form helix geometry (wider and shallower than DNA's B-form), and can directly participate in nucleophilic attack during ribozyme-catalyzed reactions. DNA lacks the 2'-OH and is structurally locked into B-form duplexes — informationally stable but far less suited to catalysis. RNA's ability to fold into precise three-dimensional architectures is what gives it catalytic capability."
 
 - question: "The secondary structure that an RNA molecule adopts is generally the arrangement of base pairs with the greatest overall thermodynamic stability — the global energy minimum."
   type: true-false

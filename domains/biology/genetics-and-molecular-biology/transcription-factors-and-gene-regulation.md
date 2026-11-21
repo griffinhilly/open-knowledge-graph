@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Transcription factors are proteins that bind DNA-specific sequences and regulate transcription rates. They contain DNA-binding domains with distinct structural motifs (zinc fingers, helix-turn-helix, basic leucine zippers, helix-loop-helix) that recognize specific DNA sequences through contacts with major or minor grooves. Activation domains recruit co-activators, chromatin remodelers, and Mediator complex, while repression domains recruit co-repressors and histone deacetylases. Combinatorial control—where multiple transcription factors bind the same promoter or enhancer and cooperate—allows cells to integrate signals and produce graded or switch-like gene expression responses. Master regulators controlling developmental programs exemplify the hierarchical organization of transcription factor networks.
 
+## How It's Best Learned
+Draw a transcription factor as two separate blocks, a DNA-binding domain and an activation domain. Then work through a domain-swap experiment: fuse the yeast GAL4 DNA-binding domain to an activation domain from another protein and predict which genes the hybrid turns on. Finally, make a truth table for an enhancer that needs factors A and B together and fill in expression for each combination.
+
+## Common Misconceptions
+- Each transcription factor controls one gene. (A factor binds many sites and can regulate many genes, and most genes respond to several factors at once.)
+- A factor is either an activator or a repressor by nature. (Some factors activate or repress depending on the cofactors they recruit in a given cell type.)
+- The activation domain has to touch DNA to work. (The activation domain recruits coactivators, Mediator and chromatin remodelers rather than binding DNA, which is why it can be moved onto a different DNA-binding domain and still work.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ Transcription factors are proteins that bind DNA-specific sequences and regulate
 - question: "A master regulator like MyoD directly activates nearly every muscle-specific gene by independently binding the promoter of each gene and recruiting RNA polymerase."
   type: true-false
   answer: false
-  explanation: "Master regulators work through hierarchical regulatory cascades, not direct one-to-one activation of all target genes. MyoD binds enhancers of downstream transcription factors, which in turn activate further sets of genes. This hierarchical organization means that a single master regulator can coordinate the expression of hundreds of genes without directly binding each one. The 'direct activation of all targets independently' model would require every muscle gene to have a MyoD binding site — an inefficient design that the hierarchical cascade avoids."
+  explanation: "Master regulators do not act alone at each target. MyoD binds E-boxes directly at many muscle genes, but it binds as a heterodimer with E proteins, and it also switches on downstream transcription factors such as myogenin and MEF2, which then join MyoD at many target genes in feed-forward circuits. This layered organization lets a single master regulator coordinate hundreds of genes, many of them with the help of factors it induced."
 
 - question: "The same transcription factor can activate transcription in one cell type and repress it in another, depending on which co-activators or co-repressors are present."
   type: true-false

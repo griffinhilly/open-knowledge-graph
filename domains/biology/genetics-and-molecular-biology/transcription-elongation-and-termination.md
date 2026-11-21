@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 After initiation, RNA polymerase synthesizes RNA in the 5' to 3' direction, moving processively along the template DNA strand while maintaining the transcription bubble. In prokaryotes, transcription terminates at specific sites marked by termination signals: rho-independent (intrinsic) termination involves a GC-rich palindromic sequence in the RNA transcript that forms a stable hairpin structure, destabilizing the RNA-DNA hybrid and causing release; rho-dependent termination requires the Rho protein, a helicase that translocates along nascent RNA and disrupts the polymerase when transcription pauses. In eukaryotes, termination involves cleavage of the transcript by CPSF complex in response to polyadenylation signals (typically AAUAAA), mechanistically distinct from prokaryotic termination and coupled to 3' end processing.
 
+## How It's Best Learned
+Draw an intrinsic terminator in the RNA: write a GC-rich inverted repeat followed by a run of U's, fold the repeat into a hairpin, and mark the U-rich stretch sitting in the RNA-DNA hybrid. Then build a three-column table for intrinsic, Rho-dependent and eukaryotic poly(A)-coupled termination, listing what signal is read, what reads it, and what releases the polymerase.
+
+## Common Misconceptions
+- Transcription stops at the stop codon. (Stop codons end translation; transcription ends at a terminator or, for Pol II, past the poly(A) signal, so mRNAs carry untranslated sequence after the stop codon.)
+- Pol II stops exactly at the AAUAAA signal. (CPSF cleaves the RNA about 10–30 nucleotides downstream of the signal, and the polymerase keeps transcribing past that point before it is released.)
+- RNA polymerase moves along the template strand in the 5' to 3' direction. (It reads the template 3' to 5' while building RNA 5' to 3', so the RNA has the same sequence as the coding strand, with U in place of T.)
+
 ## Questions
 
 ```yaml

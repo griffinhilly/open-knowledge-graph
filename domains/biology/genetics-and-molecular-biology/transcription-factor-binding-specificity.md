@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Transcription factors recognize specific DNA sequences through sequence-specific contacts in the major groove, where amino acids hydrogen bond to specific bases. The DNA-binding domain structure (zinc fingers, helix-turn-helix, basic leucine zipper, helix-loop-helix) determines which DNA sequences are recognized. Specificity arises from both direct base contacts and indirect DNA bending effects, and is often cooperative, where multiple transcription factors enhance each other's recruitment.
 
+## How It's Best Learned
+Read a sequence logo for one factor's motif: tall letters mark positions where the protein strongly prefers one base, short stacks mark positions that tolerate variation. Next, inspect a solved structure of a zinc finger or helix-turn-helix protein on DNA and find the side chains in the major groove. Then score two candidate sites that differ at one tall position and predict which binds better.
+
+## Common Misconceptions
+- A transcription factor binds one exact DNA sequence. (Most factors bind a family of related sequences with graded affinity, which motif logos and position weight matrices describe.)
+- Every match to a factor's motif in the genome is a working binding site. (A 6-base motif turns up by chance about once every 4,096 bases in random sequence, so chromatin access, partner factors and DNA shape decide which matches are bound in a cell.)
+- Specificity comes entirely from hydrogen bonds to the bases. (The shape, flexibility and groove width of the DNA also matter, which is called indirect readout.)
+
 ## Questions
 
 ```yaml
