@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Enhancers are distal DNA sequences that increase gene transcription from distances up to 1 Mb away and even from opposite DNA strands. They function through chromatin looping, where proteins bound at enhancers physically interact with the promoter via Mediator complex and cohesin-mediated loop formation. Enhancer activity is tissue-specific and developmental stage-specific, controlled by lineage-determining transcription factors.
 
+## How It's Best Learned
+Draw one gene with three enhancers (upstream, downstream, and inside an intron of a neighboring gene) and show a different one looping to the promoter in each tissue. Then walk through a reporter test: place a candidate enhancer next to a minimal promoter driving GFP, flip its orientation, and move it downstream. A classic enhancer still drives expression in each case.
+
+## Common Misconceptions
+- An enhancer must sit just upstream of its gene. (Enhancers can be upstream, downstream, in introns, or inside neighboring genes, sometimes hundreds of kilobases away, and they work in either orientation.)
+- An enhancer regulates the nearest gene. (Looping can skip nearby genes. The ZRS, for example, lies within another gene yet controls sonic hedgehog about 1 Mb away.)
+- An enhancer is active in every cell because its DNA is in every cell. (Its activity depends on which transcription factors are present to bind it, so the same sequence can be active in limb cells and silent elsewhere.)
+- A mutation far from any gene cannot cause disease. (A mutation in a distant enhancer can disrupt a gene's expression in one tissue, as ZRS mutations cause limb malformations.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +70,7 @@ Enhancers are distal DNA sequences that increase gene transcription from distanc
 - question: "How does the modular organization of enhancers — one gene controlled by multiple enhancers each active in different tissues — create opportunities for evolutionary change in body plans without altering protein sequences?"
   type: short-answer
   answer: "Each enhancer independently drives expression of the same gene in a specific tissue or developmental context. Evolution can mutate or disable one enhancer without affecting the others, changing the gene's expression pattern in one tissue while leaving all other functions intact. Conversely, a single nucleotide change can create a new transcription factor binding site in an enhancer, turning expression on in a new context. Because the protein sequence is not changed — only when and where it is produced — this is a low-risk route to morphological change: it does not risk disrupting protein function in the many other contexts where the gene already works. Morphological evolution driven by enhancer changes rather than coding changes helps explain why proteins are often highly conserved across species that look very different."
-  explanation: "This modularity is a key principle in evolutionary developmental biology (evo-devo). The classic example is the repeated, independent evolution of eye loss in cave fish — achieved by mutations in a sonic hedgehog enhancer active in eye tissue, without affecting the protein used everywhere else in the body."
+  explanation: "This modularity is a key principle in evolutionary developmental biology (evo-devo). A classic example is the repeated, independent loss of pelvic spines in freshwater stickleback fish, caused by deletions of a Pitx1 enhancer active in the developing pelvis, without affecting the protein's roles elsewhere in the body."
 ```
 
 ## Explainer

@@ -21,7 +21,16 @@ status: validated
 # Haploinsufficiency and Gene Dosage Effects
 
 ## Core Idea
-Haploinsufficiency occurs when one functional copy of a gene is insufficient to maintain normal phenotype, indicating dosage-sensitive genes requiring stoichiometric balance. ~15-20% of human genes are dosage-sensitive, particularly genes encoding proteins in complexes or regulatory networks where balance matters. Dosage-sensitive genes show dominant negative effects in heterozygotes; examples include genes causing contiguous gene syndromes and disease-associated CNV genes.
+Haploinsufficiency occurs when one functional copy of a gene is insufficient to maintain normal phenotype, indicating dosage-sensitive genes requiring stoichiometric balance. ~15-20% of human genes are dosage-sensitive, particularly genes encoding proteins in complexes or regulatory networks where balance matters. Loss of one copy of a dosage-sensitive gene therefore causes a dominant phenotype in heterozygotes, without the interfering mutant product of a dominant-negative allele; examples include genes causing contiguous gene syndromes and disease-associated CNV genes.
+
+## How It's Best Learned
+Plot function against protein level (0, 50 and 100% of normal). Draw one curve for a typical recessive gene that plateaus before 50%, and one for a haploinsufficient gene whose threshold sits above 50%. Place a heterozygous loss-of-function carrier on each curve and see which one is affected. Then add a dominant-negative heterozygote, whose mutant protein poisons complexes and drops function below 50%, to compare mechanisms.
+
+## Common Misconceptions
+- A loss-of-function mutation must be recessive. (For a haploinsufficient gene, half the normal protein is not enough, so heterozygotes are affected and the condition is dominant.)
+- Haploinsufficiency and dominant-negative effects are the same thing. (In haploinsufficiency the mutant allele simply contributes too little product. A dominant-negative allele makes a product that interferes with the normal one.)
+- Haploinsufficient genes are mostly metabolic enzymes. (Many enzymes work well at half dose because they are rarely rate-limiting. Dosage-sensitive genes are more often transcription factors and subunits of balanced complexes.)
+- The working copy makes up for the lost one by doubling its output. (The remaining copy typically keeps its usual output, so total protein falls to about half.)
 
 ## Questions
 
@@ -46,7 +55,7 @@ Haploinsufficiency occurs when one functional copy of a gene is insufficient to 
   answer: 2
   explanation: "The two major categories of dosage-sensitive genes are (1) proteins that must be present in precise stoichiometric ratios as parts of multi-subunit complexes — halving one subunit leaves excess others that may form incomplete or toxic partial assemblies — and (2) transcription factors, whose concentration determines which and how many downstream target genes are expressed. Housekeeping enzymes (option B) are typically the opposite — in most metabolic pathways, enzyme is not rate-limiting and 50% activity is sufficient. Structural proteins (option A) like collagen are generally haploinsufficient in some contexts, but the underlying reason is the stoichiometry principle."
 
-- question: "Since haploinsufficiency involves a loss-of-function mutation where one gene copy is intact, haploinsufficient disorders should generally be recessive — you still have one working copy after most."
+- question: "Since haploinsufficiency involves a loss-of-function mutation where one gene copy is intact, haploinsufficient disorders should generally be recessive — you still have one working copy after all."
   type: true-false
   answer: false
   explanation: "This is the central misconception about haploinsufficiency. Recessive disorders are recessive precisely because 50% protein output is sufficient — that's the norm for most genes. Haploinsufficiency is the exception where 50% is specifically not enough. Because the heterozygote (with one working copy) is affected, the disorder is by definition dominant: one allele change is enough to produce disease. The pattern is dominant despite being a loss-of-function mutation — the dominance comes not from a toxic mutant product but from quantitative insufficiency of the normal product."

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Genetic heterogeneity means different genes can produce the same phenotype (locus heterogeneity) or the same gene can produce different phenotypes (allelic heterogeneity). Examples: retinitis pigmentosa caused by mutations in >90 genes, and CFTR mutations ranging from severe cystic fibrosis to mild pancreatic disease. Recognizing genetic heterogeneity complicates genetic counseling and explains why families with the same diagnosis may have different mutations and prognoses.
 
+## How It's Best Learned
+Run the deaf-parents cross twice on paper. First give both parents recessive mutations in the same gene (aa × aa) and show every child is affected. Then put the mutations in different genes (aaBB × AAbb) and show every child is AaBb and hears. Then sort examples into locus heterogeneity (retinitis pigmentosa, hearing loss) and allelic heterogeneity (CFTR).
+
+## Common Misconceptions
+- Two people with the same diagnosis have the same genetic cause. (Under locus heterogeneity, the same disease can come from mutations in different genes, which may differ in inheritance pattern and recurrence risk.)
+- Different mutations in the same gene cause the same disease. (Under allelic heterogeneity, mutations in one gene can cause very different outcomes. CFTR mutations range from classic cystic fibrosis to male infertility alone.)
+- A negative test for the most common gene rules out a genetic cause. (If other genes can cause the condition, a single-gene test leaves them unchecked, so a gene panel or exome sequencing may be needed.)
+- Two parents with recessive deafness can have only deaf children. (If their mutations are in different genes, each child receives a working copy of both genes and can hear.)
+
 ## Questions
 
 ```yaml

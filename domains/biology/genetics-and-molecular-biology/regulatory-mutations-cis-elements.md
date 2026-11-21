@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Regulatory mutations affect transcription factor binding sites, promoter sequences, enhancers, or silencers, altering gene expression levels rather than protein sequence. These mutations can have dramatic phenotypic effects despite leaving the protein unchanged, as seen in β-thalassemia mutations in the β-globin promoter. Regulatory mutations are harder to predict in impact because they depend on the specific regulatory context; some TFBS mutations may not be tolerated, while others in redundant sites have minimal effect.
 
+## How It's Best Learned
+Compare two mutant alleles of one gene side by side: a promoter variant that weakens factor binding and a missense variant that changes one amino acid. Predict mRNA level, protein amount and protein function for each. Then add an enhancer deletion at a locus with two partly redundant enhancers, and predict its effect with and without the second enhancer present.
+
+## Common Misconceptions
+- A mutation outside the coding sequence cannot cause disease. (Mutations in promoters, enhancers or binding sites can reduce or misplace expression of a normal protein, as some β-thalassemia promoter mutations lower β-globin output.)
+- Regulatory mutations can only reduce expression. (A mutation can also create a new binding site, causing overexpression or expression in the wrong tissue.)
+- Deleting an enhancer always has a large effect. (Many genes have partly redundant enhancers, so losing one may change little, while losing the sole enhancer for a tissue can be severe.)
+- A cis-regulatory mutation affects both copies of the gene. (A cis mutation acts only on the allele on its own DNA molecule, so in a heterozygote the other copy is still regulated normally.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Promoters are DNA sequences that specify the transcription start site and initiate transcription, containing core elements (TATA box, CAAT box, GC box in eukaryotes; Pribnow box and -35 region in prokaryotes) recognized by transcription machinery. Enhancers are distal cis-acting regulatory elements that increase transcription from afar, functioning regardless of orientation, distance, or strand position relative to the promoter. Silencers repress transcription, while insulators (or boundary elements) block interactions between enhancers and promoters, preventing inappropriate regulatory contacts. These elements are recognized by sequence-specific transcription factors, which recruit co-activators or co-repressors to control chromatin state and recruitment of RNA polymerase machinery.
 
+## How It's Best Learned
+Draw a two-gene map and place each element type on it: a core promoter at each start site, enhancers at several distances and orientations, a silencer, and an insulator between the genes. Then run the classic reporter tests on paper: flip and move each candidate element and record which keep working. A typical promoter fails when flipped or moved far away, while an enhancer keeps working.
+
+## Common Misconceptions
+- Every eukaryotic promoter contains a TATA box. (Many human promoters lack one and rely on other core elements, such as initiator sequences or GC-rich regions.)
+- Cis and trans describe whether an element sits upstream or downstream of a gene. (Cis means on the same DNA molecule as the gene it controls. Trans refers to diffusible factors, usually proteins, that can act on either copy of a gene.)
+- An insulator is a kind of silencer. (An insulator blocks contact between an enhancer and a promoter on opposite sides of it, or stops heterochromatin from spreading. A silencer recruits repressors to turn a gene down.)
+- Enhancers must sit close to the promoter they regulate. (Enhancers can act from tens or hundreds of kilobases away, reaching the promoter through DNA looping.)
+
 ## Questions
 
 ```yaml

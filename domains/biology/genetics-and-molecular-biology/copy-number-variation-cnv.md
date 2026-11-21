@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Copy number variations (CNVs) are segments ≥1 kb that differ in copy number between individuals, representing the most common form of structural variation in human genomes (~12% of the genome is CNV). CNVs can be benign or cause disease through gene dosage imbalance; recurrent CNVs associated with neurodevelopmental disorders often involve duplications and deletions of genomic regions with segmental duplications. CNVs contribute to both genetic disease and human evolution.
 
+## How It's Best Learned
+Draw two homologs, each with matching arrows for a pair of flanking segmental duplications. Misalign the arrows, draw the crossover, and read off the products: one chromosome with a duplication, one with a deletion. Then read simple sequencing coverage plots, where a one-copy deletion shows about half the normal read depth and a three-copy duplication about 1.5 times. Finish by contrasting AMY1 gains with the 22q11.2 deletion.
+
+## Common Misconceptions
+- CNVs are rare mutations that usually cause disease. (Most people carry many CNVs, and most common CNVs are benign. Disease-causing CNVs typically change the dosage of dosage-sensitive genes.)
+- A bigger CNV is always more harmful. (Gene content and dosage sensitivity matter more than size. A large CNV in a gene-poor region may be harmless, while a small deletion of a dosage-sensitive gene can cause disease.)
+- An inherited CNV must be benign because a healthy parent carries it. (Some pathogenic CNVs show incomplete penetrance or variable expressivity, so an unaffected or mildly affected parent can pass on a CNV that causes disease in the child.)
+- All CNVs arise from nonallelic homologous recombination. (NAHR drives recurrent CNVs at segmental-duplication hotspots, but nonhomologous end joining and replication errors such as fork stalling and template switching also produce CNVs.)
+
 ## Questions
 
 ```yaml

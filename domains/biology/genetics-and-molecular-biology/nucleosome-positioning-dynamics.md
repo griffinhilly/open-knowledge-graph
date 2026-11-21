@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Nucleosome positioning is not random but determined by DNA sequence preferences, histone-DNA binding energy, and chromatin remodeling factor activity. Promoter regions typically have nucleosome-depleted regions upstream of the transcription start site, while gene bodies display periodic nucleosome spacing. Nucleosome positioning is dynamic: nucleosomes are displaced during transcription initiation and rapidly reassembled afterward, and dynamic repositioning regulates access to regulatory DNA.
 
+## How It's Best Learned
+Read an averaged MNase-seq profile aligned on transcription start sites. Find the dip of the NDR, the −1 and +1 peaks, and the evenly spaced peaks that fade into the gene body. Then predict how the profile would change after depleting a remodeler, inserting a poly(dA:dT) tract or activating the gene, and tie each prediction to one of the three positioning factors.
+
+## Common Misconceptions
+- Nucleosomes sit at random along DNA. (Positions are shaped by DNA sequence, remodeling complexes and competing DNA-binding proteins, giving ordered patterns such as promoter NDRs and phased gene-body arrays.)
+- DNA sequence alone fixes where nucleosomes sit. (Sequence biases positioning, but remodelers and transcription factors can override it, and NDRs can fill in when remodelers are lost.)
+- Transcription strips a gene of its nucleosomes for as long as it is active. (Histone chaperones such as FACT disassemble nucleosomes ahead of RNA polymerase II and reassemble them behind it, so the gene body largely stays packaged.)
+- An MNase-seq peak shows a nucleosome present in every cell. (MNase-seq averages over many cells, so a peak reports how often a position is occupied across the population.)
+
 ## Questions
 
 ```yaml

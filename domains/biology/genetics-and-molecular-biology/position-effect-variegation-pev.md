@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Position effect variegation (PEV) is the mosaic expression of a gene when relocated adjacent to heterochromatin, where some cells express the gene (euchromatic state) and others silence it (heterochromatic spreading). The silenced state can be inherited through cell divisions as an epigenetic mark. PEV demonstrates that chromatin state is position-dependent and can override intrinsic cis-regulatory elements, with major implications for understanding how chromosomal context affects gene expression.
 
+## How It's Best Learned
+Draw a chromosome with a block of heterochromatin and the white gene moved next to it by an inversion. Then sketch a cell lineage tree for the eye: at an early division, flip a coin for each progenitor to decide whether silencing reaches white, and color all its descendants to match. The result is patches, not scattered cells. Finally, predict eye color in Su(var) and E(var) mutant backgrounds.
+
+## Common Misconceptions
+- The white patches come from mutations in the white gene. (The gene sequence is intact. Silencing comes from heterochromatin spreading into the relocated gene, and the silenced state is passed to the cell's descendants.)
+- Each eye cell decides on its own whether to silence the gene. (The decision is made in early progenitor cells and inherited through later divisions, which is why the eye shows coherent patches.)
+- A gene's promoter and enhancers alone determine whether it is expressed. (PEV shows that chromosomal context can silence a gene whose cis-regulatory elements are fully intact.)
+- Su(var) mutations make variegation stronger. (Suppressors of variegation reduce silencing and give more red tissue. Enhancers of variegation, E(var), increase silencing.)
+
 ## Questions
 
 ```yaml

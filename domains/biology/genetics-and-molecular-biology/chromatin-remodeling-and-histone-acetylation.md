@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Chromatin-remodeling complexes (SWI/SNF, ISWI, CHD, INO80 families) use ATP hydrolysis to alter nucleosome positioning, eject nucleosomes, or alter histone-DNA contacts, making promoters and enhancers accessible to transcription factors and RNA polymerase. Histone acetyltransferases (HATs) add acetyl groups to lysine residues on histone tails, neutralizing positive charge and loosening DNA-histone interactions, creating 'open' chromatin favorable for transcription. Histone deacetylases (HDACs) remove acetyl groups, promoting repressive chromatin and gene silencing. Acetylation states are dynamically regulated by enzyme recruitment through transcription factors and are inherited through cell division, making acetylation a reversible yet persistent epigenetic mechanism.
 
+## How It's Best Learned
+Start with a two-column comparison: remodelers (use ATP, move or eject whole nucleosomes) versus HATs and HDACs (add or remove acetyl groups, change tail charge). Then trace one inducible gene step by step: an activator binds, recruits a HAT and a remodeler, bromodomain proteins dock on the new acetyl-lysines, and the promoter opens. Finally, predict what an HDAC inhibitor would change at that gene.
+
+## Common Misconceptions
+- Remodeling complexes and HATs are the same kind of enzyme, since both open chromatin. (Remodelers use ATP to move, eject or restructure nucleosomes. HATs chemically acetylate lysines on histone tails. They often act together at one promoter but are distinct enzymes.)
+- Acetylation works only by neutralizing charge. (Charge neutralization weakens tail-DNA contacts, but acetylated lysines also serve as docking sites for bromodomain proteins that recruit further transcription machinery.)
+- An HDAC inhibitor turns on every gene in the genome. (Only a subset of genes change expression after HDAC inhibition, and some of them go down rather than up.)
+- Once a gene is deacetylated, it is permanently silenced. (Acetylation is reversible. HATs and HDACs act continually, so a locus can switch state when the balance of recruited enzymes changes.)
+
 ## Questions
 
 ```yaml

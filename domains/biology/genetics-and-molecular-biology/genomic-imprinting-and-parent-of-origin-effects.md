@@ -24,7 +24,16 @@ status: validated
 # Genomic Imprinting and Parent-of-Origin Effects
 
 ## Core Idea
-Genomic imprinting is the epigenetic silencing of one parental allele during gametogenesis, such that gene expression depends critically on parent-of-origin. Imprinting is established through DNA methylation and repressive histone modifications during gametogenesis and is maintained through cell division via hemimethylated DNA recognition. The phenomenon violates Mendelian expectations: identical heterozygous genotypes produce different phenotypes depending on which parent contributed the mutant allele. Imprinted gene clusters are controlled by imprinting control regions (ICRs) that coordinate silencing of multiple genes. Defects in imprinting cause disorders such as Prader-Willi syndrome (paternal Igf2r imprinting defect), Angelman syndrome (maternal UBE3A silencing), and Beckwith-Wiedemann syndrome; some cancers show abnormal imprinting of growth-promoting genes.
+Genomic imprinting is the epigenetic silencing of one parental allele during gametogenesis, such that gene expression depends critically on parent-of-origin. Imprinting is established through DNA methylation and repressive histone modifications during gametogenesis and is maintained through cell division via hemimethylated DNA recognition. The phenomenon violates Mendelian expectations: identical heterozygous genotypes produce different phenotypes depending on which parent contributed the mutant allele. Imprinted gene clusters are controlled by imprinting control regions (ICRs) that coordinate silencing of multiple genes. Defects in imprinting cause disorders such as Prader-Willi syndrome (loss of paternally expressed genes at 15q11-q13), Angelman syndrome (maternal UBE3A silencing), and Beckwith-Wiedemann syndrome; some cancers show abnormal imprinting of growth-promoting genes.
+
+## How It's Best Learned
+Draw a three-generation pedigree for a gene expressed only from the paternal copy and trace one loss-of-function allele through it. The allele causes disease when inherited from a father and is silent when inherited from a mother. Then build a four-row table for 15q11-q13 (paternal deletion, maternal deletion, maternal uniparental disomy, paternal uniparental disomy) and name the syndrome each produces.
+
+## Common Misconceptions
+- Once an allele is imprinted, it stays silenced in every later generation. (Imprints are erased in the germ line and reset by the sex of the parent, so a paternally expressed allele that is silent in a son who got it from his mother becomes active in his own children.)
+- Imprinting changes the DNA sequence of one allele. (It marks the allele epigenetically, mainly through DNA methylation at imprinting control regions, and leaves the sequence unchanged.)
+- Two copies of chromosome 15 guarantee normal function. (In uniparental disomy both copies come from one parent, so genes expressed only from the other parent are silent. Maternal uniparental disomy 15 causes Prader-Willi syndrome.)
+- Prader-Willi and Angelman syndromes are one disorder because they map to the same region. (They result from losing different genes with opposite parental expression: paternally expressed genes in Prader-Willi, maternally expressed UBE3A in Angelman.)
 
 ## Questions
 
@@ -57,7 +66,7 @@ Genomic imprinting is the epigenetic silencing of one parental allele during gam
 - question: "The parental conflict hypothesis proposes that paternally expressed genes tend to promote fetal resource extraction while maternally expressed genes tend to restrain it — reflecting divergent evolutionary interests between maternal and paternal genomes."
   type: true-false
   answer: true
-  explanation: "In species where females can mate with multiple males, a father's genetic interest is maximizing the growth of his current offspring (regardless of cost to the mother's other offspring by different fathers), while the mother's interest is balancing investment across all her offspring. Imf2 (paternally expressed, growth-promoting) and Igf2r (maternally expressed, growth-restraining, sequesters IGF2) exemplify this tug-of-war. The parental conflict hypothesis explains why imprinting evolved as an adaptive system despite its apparent riskiness."
+  explanation: "In species where females can mate with multiple males, a father's genetic interest is maximizing the growth of his current offspring (regardless of cost to the mother's other offspring by different fathers), while the mother's interest is balancing investment across all her offspring. Igf2 (paternally expressed, growth-promoting) and Igf2r (maternally expressed, growth-restraining, sequesters IGF2) exemplify this tug-of-war. The parental conflict hypothesis explains why imprinting evolved as an adaptive system despite its apparent riskiness."
 
 - question: "Why do Prader-Willi and Angelman syndromes arise from defects in the same chromosomal region, and what does this reveal about the logic of genomic imprinting?"
   type: short-answer

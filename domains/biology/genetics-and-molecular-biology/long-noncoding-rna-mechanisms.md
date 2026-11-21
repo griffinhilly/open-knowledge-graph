@@ -21,7 +21,16 @@ status: validated
 # Long Noncoding RNA Regulatory Mechanisms
 
 ## Core Idea
-Long noncoding RNAs (>200 nt) regulate gene expression through diverse mechanisms including recruiting chromatin modifiers (e.g., XIST recruits PRC2), competing with protein translation for miRNA binding (ceRNA model), serving as scaffolds for RNP complexes, and acting as guides for DNA modification. lncRNAs are often differentially expressed in disease states and development, yet most are poorly characterized. Their mechanisms range from cis-acting (regulating nearby genes) to trans-acting (diffusible regulatory effects).
+Long noncoding RNAs (>200 nt) regulate gene expression through diverse mechanisms including recruiting chromatin modifiers (e.g., XIST recruits PRC2), competing with mRNAs for miRNA binding (ceRNA model), serving as scaffolds for RNP complexes, and acting as guides for DNA modification. lncRNAs are often differentially expressed in disease states and development, yet most are poorly characterized. Their mechanisms range from cis-acting (regulating nearby genes) to trans-acting (diffusible regulatory effects).
+
+## How It's Best Learned
+Sort a few well-studied lncRNAs on a grid of mechanism (guide, scaffold, decoy) against range (cis or trans), starting with XIST as a cis guide and HOTAIR as a scaffold. Then design an experiment for a lncRNA whose locus deletion changes a neighboring gene: list what antisense knockdown and an inserted transcription terminator would each test, and which result would implicate the RNA itself.
+
+## Common Misconceptions
+- Noncoding means nonfunctional. (Many lncRNAs have no known function, but some, such as XIST, have clear regulatory roles. Function has to be shown case by case.)
+- All lncRNAs act on nearby genes. (Some act in cis near their site of transcription, like XIST, while others act in trans on genes elsewhere, as HOTAIR is reported to do.)
+- A phenotype after deleting a lncRNA locus proves the RNA is functional. (A deletion can also remove nearby regulatory DNA or stop transcription through the region, so RNA-level tests such as antisense knockdown are needed.)
+- Any lncRNA with miRNA binding sites works as an effective sponge. (Titration needs enough binding sites to soak up a meaningful share of the miRNA, so a lncRNA expressed at low levels is unlikely to have much effect.)
 
 ## Questions
 

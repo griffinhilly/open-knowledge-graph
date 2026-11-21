@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 DNA barcoding uses a short, standardized DNA sequence to identify species, typically the cytochrome c oxidase I (COX1) gene in animals. This approach is faster and more objective than morphological identification, works from degraded DNA, and reveals cryptic species. COX1 shows sufficient variation between species and conservation within species to enable >99% accurate identification using databases like BOLD. Applications include biodiversity surveys, food authentication, and invasive species detection.
 
+## How It's Best Learned
+Give learners three short aligned COX1 fragments: two from one species and one from a sister species. They count differing sites and convert each pair to percent divergence. The within-species value should fall well below the between-species value, which is the "barcode gap" that identification depends on. Then ask what happens to that gap when a gene evolves too slowly, as plant mitochondrial genes do.
+
+## Common Misconceptions
+- DNA barcoding sequences the whole genome of a specimen. (It reads one short standardized region, such as a fragment of about 650 base pairs of COX1 in animals, and compares it with a reference library.)
+- The same barcode gene works for every kind of organism. (Plants mainly use the chloroplast genes rbcL and matK because plant mitochondrial genes evolve too slowly, and fungi use the ITS region.)
+- A barcode query will always return the right species. (A match is only as good as the reference library. If the species is missing or misidentified in the database, the query can return no match or a wrong one.)
+
 ## Questions
 
 ```yaml

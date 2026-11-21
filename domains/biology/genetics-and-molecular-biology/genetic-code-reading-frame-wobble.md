@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The genetic code is degenerate—multiple codons encode the same amino acid—yet nearly universal across organisms, suggesting a single evolutionary origin. Wobble base pairing at the third codon position of mRNA allows non-Watson-Crick (flexible) pairing between tRNA anticodon and codon, explaining why fewer than 61 tRNAs are needed for all sense codons. The reading frame—the grouping of nucleotides into consecutive triplets—is established at the start codon (AUG) and maintained throughout translation through the cyclic advancement of tRNAs along the ribosome. Frameshifts (insertions or deletions not divisible by three) cause severe disruptions in protein sequence downstream of the mutation, often producing non-functional proteins.
 
+## How It's Best Learned
+Write a short mRNA and mark it in all three frames to see that only the frame set by AUG gives the intended peptide. Insert one base and retranslate with a codon table until the new frame hits a stop codon. For wobble, list the four alanine codons (GCU, GCC, GCA, GCG) and use Crick's wobble rules to find the fewest anticodons that read them all (two suffice: one with inosine at the wobble position, one with C).
+
+## Common Misconceptions
+- Any change at the third codon position is silent. (Many are, but in two-codon families the third base matters. CAA and CAG encode glutamine, while CAU and CAC encode histidine.)
+- Each codon needs its own tRNA. (Wobble pairing lets one tRNA read two or three codons, so cells use fewer than 61 tRNA species.)
+- A frameshift changes only the amino acids near the mutation. (It changes every codon read after the insertion or deletion, and the shifted frame often reaches a premature stop codon.)
+- Wobble happens at the first base of the codon. (Codon and anticodon pair antiparallel, so the wobble pair forms between the codon's third base and the anticodon's first, 5′, base.)
+
 ## Questions
 
 ```yaml

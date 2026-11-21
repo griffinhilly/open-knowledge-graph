@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Aneuploidy is abnormal chromosome number resulting from nondisjunction during meiosis or mitosis. Monosomy (loss of one chromosome) is usually lethal except for sex chromosomes; trisomy is often viable but causes imbalance in dosage-sensitive genes. Autosomal trisomies (like trisomy 21/Down syndrome) cause widespread developmental abnormalities due to ~50% increase in expression of ~300 genes. Aneuploidies become increasingly common with maternal age, particularly meiosis I nondisjunction.
 
+## How It's Best Learned
+Draw meiosis for one chromosome pair twice: once with nondisjunction at meiosis I, once at meiosis II. List the four gametes each time (MI: two n+1, two n−1; MII: two normal, one n+1, one n−1). Fertilize each with a normal gamete and name the result. Then compare gene-product ratios in a trisomic cell (3:2) and a triploid cell (3:3).
+
+## Common Misconceptions
+- Aneuploidy means having an extra whole set of chromosomes. (That is polyploidy. Aneuploidy is the gain or loss of one or a few chromosomes, which upsets the ratio of gene products between chromosomes.)
+- Down syndrome is caused by one defective gene on chromosome 21. (The genes on the extra chromosome are typically normal. The features come from extra dosage of many genes at once.)
+- The maternal-age effect comes from mutations piling up in older eggs. (The main cause is the decay of cohesion between chromosomes during the decades-long prophase I arrest of oocytes, which raises the rate of nondisjunction.)
+- Nondisjunction happens only when gametes are made. (It can also occur in mitosis, producing mosaic individuals with a mix of normal and aneuploid cells, and it is common in cancer cells.)
+
 ## Questions
 
 ```yaml
