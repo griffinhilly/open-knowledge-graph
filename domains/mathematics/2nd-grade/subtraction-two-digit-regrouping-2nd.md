@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When the ones digit being subtracted exceeds the minuend's ones, regroup 1 ten into 10 ones. In 32 - 15, cannot subtract 5 from 2, so regroup: 32 = 2 tens + 12 ones, then 12 - 5 = 7 ones, 2 - 1 = 1 ten, result is 17.
 
+## How It's Best Learned
+Model 32 − 15 with base-ten blocks: with 3 rods and 2 units there are too few units to remove 5, so trade one rod for 10 units, then remove 1 rod and 5 units to leave 17. Record each block move in the written algorithm beside it. Before solving a mixed set, sort the problems into "regroup" and "no regroup" by comparing the ones digits.
+
+## Common Misconceptions
+- In 32 − 15, take the smaller ones digit from the larger: 5 − 2 = 3, so the answer is 23. (The ones column asks for 2 − 5, and subtraction cannot be flipped. Regroup to get 12 ones, then 12 − 5 = 7, giving 17.)
+- After trading a ten, there are still 3 tens to subtract from. (One ten moved into the ones, so 2 tens remain. Keeping 3 counts that ten twice and gives 27.)
+- Regrouping makes the number smaller, so 32 becomes 22. (32 is still 32 after regrouping, now shown as 2 tens and 12 ones.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ When the ones digit being subtracted exceeds the minuend's ones, regroup 1 ten i
 - question: "Why must you cross out the tens digit and write a smaller number after you regroup? What happens if you forget this step?"
   type: short-answer
   answer: "When you borrow a ten, that ten moves to the ones column — it no longer belongs to the tens column. If you don't reduce the tens digit, you're counting that ten twice: once in the ones column (where you added it) and once in the tens column (where you left it). This secretly adds 10 to your number and makes the final answer wrong."
-  explanation: "Forgetting to reduce the tens digit is the most common regrouping error. For example, in 32 − 15, if you regroup to get 12 ones but leave the tens as 3 instead of writing 2, you will compute 2 − 1 = 1 ten and record 17 — the correct answer. But if you leave it as 3, you'll compute 3 − 1 = 2 tens, giving 27, which is wrong. The act of crossing out the old tens digit and writing the new one is the record-keeping step that prevents double-counting."
+  explanation: "Forgetting to reduce the tens digit is the most common regrouping error. For example, in 32 − 15, if you regroup to get 12 ones and correctly write 2 for the tens, you will compute 2 − 1 = 1 ten and record 17 — the correct answer. But if you leave it as 3, you'll compute 3 − 1 = 2 tens, giving 27, which is wrong. The act of crossing out the old tens digit and writing the new one is the record-keeping step that prevents double-counting."
 ```
 
 ## Explainer

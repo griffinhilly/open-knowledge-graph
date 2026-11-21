@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Three-digit numbers contain a hundreds place, a tens place, and a ones place. The hundreds digit represents groups of one hundred. For example, 245 = 2 hundreds + 4 tens + 5 ones = 200 + 40 + 5.
 
+## How It's Best Learned
+Build three-digit numbers with base-ten blocks (flats, rods and units) on a place-value mat, then record each one in standard form, expanded form and words. Include numbers with zeros, like 307 and 370, so learners see an empty column on the mat. Then work the other way: given 12 tens and 3 ones, trade 10 rods for a flat and write 123.
+
+## Common Misconceptions
+- A digit is worth the same wherever it sits, so the 3 in 345 is worth 3. (The 3 is in the hundreds place, so it is worth 300.)
+- Zero is worth nothing, so it can be dropped and 307 is the same as 37. (The zero holds the tens place empty. Without it the 3 slides into the tens place and the number becomes thirty-seven.)
+- "Three hundred seven" is written 3007, because you write 300 and then 7. (The parts combine: 300 + 7 = 307, with the 7 filling the ones place.)
+- 245 has 4 tens and no more, because the tens digit is 4. (The tens digit counts the tens left after the hundreds are bundled. Since each hundred is 10 tens, 245 has 24 tens in all, plus 5 ones.)
+
 ## Questions
 
 ```yaml

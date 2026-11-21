@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Skip counting (2, 4, 6, 8...) is a fast way to find products with those numbers. Counting by 2s five times gives 2×5=10. Skip counting reveals patterns and builds fluency with multiplication facts.
 
+## How It's Best Learned
+Lay out real equal groups, such as 6 pairs of socks, and skip count while touching each group. Say each count as a multiplication fact: after the third pair, "3 × 2 = 6." Then color the counts by 2s, 5s and 10s on a hundreds chart and compare the ones digits in each pattern, which gives a quick way to check answers.
+
+## Common Misconceptions
+- The last number you say tells how many groups you counted. (The last number is the total. The number of skips is the number of groups: 5, 10, 15, 20 is four skips, so 4 × 5 = 20.)
+- Counting by 5s three times and counting by 3s five times give different answers. (Both give 15. Three groups of 5 and five groups of 3 look different but hold the same total.)
+- Skip counting works for 2s, 5s and 10s but not for other numbers. (Any group size can be skip counted, like 3, 6, 9, 12 for groups of 3. The 2s, 5s and 10s come first because their patterns are easy to spot.)
+
 ## Questions
 
 ```yaml

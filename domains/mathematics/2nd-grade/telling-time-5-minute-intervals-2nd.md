@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Clock faces divide into 5-minute intervals. From 12 to 1 is 5 minutes, 1 to 2 is 5 minutes, etc. Skip counting by 5s helps determine minutes: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60. The minute hand moves to each number for every 5 minutes.
 
+## How It's Best Learned
+Write 5, 10, 15 and so on up to 55 in small numbers outside each numeral on a paper-plate clock. Move only the minute hand and have learners skip count from 12 to it, then remove the helper numbers once counting is quick. Anchor on 15, 30 and 45 at the 3, 6 and 9, and include times like 7:50, where the hour hand is nearly at the next number.
+
+## Common Misconceptions
+- The number the minute hand points to is the number of minutes, so the hand on 4 means 4 minutes. (Each number marks 5 minutes, so the hand on 4 means 20 minutes past the hour.)
+- At 7:50 the hour hand is almost on the 8, so the time is 8:50. (The hour hand moves toward the next number all hour. It has not reached 8 yet, so the hour is still 7.)
+- The two hands can be read either way. (The short hand shows the hour and the long hand shows the minutes. Swapping them turns 4:00 into 12:20.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Clock faces divide into 5-minute intervals. From 12 to 1 is 5 minutes, 1 to 2 is
   answer: 1
   explanation: "Each number on the clock face marks a 5-minute interval, not a 1-minute mark. To find the minutes, skip count by 5s from 12 to where the minute hand points: 5 (at 1), 10 (at 2), 15 (at 3), 20 (at 4). Reading the clock number directly as minutes is the most common error when learning 5-minute interval time."
 
-- question: "The hour hand is just past the 7, and the minute hand points to the 9. What time is it?"
+- question: "The hour hand is between the 7 and the 8, and the minute hand points to the 9. What time is it?"
   type: multiple-choice
   options:
     - "7:09"
@@ -44,7 +52,7 @@ Clock faces divide into 5-minute intervals. From 12 to 1 is 5 minutes, 1 to 2 is
     - "7:45"
     - "9:07"
   answer: 2
-  explanation: "Skip count by 5s from 12 to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45 — that's 45 minutes. The hour hand just past 7 tells you it's in the 7 o'clock hour. So the time is 7:45. Option A (7:09) is the classic error of reading the number 9 directly as '9 minutes' rather than skip-counting to get 45."
+  explanation: "Skip count by 5s from 12 to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45 — that's 45 minutes. The hour hand has passed 7 but not reached 8, so it's in the 7 o'clock hour. So the time is 7:45. Option A (7:09) is the classic error of reading the number 9 directly as '9 minutes' rather than skip-counting to get 45."
 
 - question: "When the minute hand points to the 6, it means 6 minutes have passed in that hour."
   type: true-false
@@ -70,4 +78,4 @@ The key is reading the **minute hand** using skip counting. When the minute hand
 
 A useful anchor is the **half hour**: when the minute hand points straight down at 6, you've counted 30 minutes (5×6 = 30). You already knew that 6:30 means "half past six." Now you know why — the minute hand has traveled exactly half of its journey around the clock. Similarly, when the minute hand is at 3, it's "quarter past" the hour (15 minutes = one quarter of 60). When it's at 9, it's "quarter to" the next hour (45 minutes gone, 15 to go).
 
-To read any time: first look at the hour hand and identify which hour it just passed. Then skip count by 5s from 12 to wherever the minute hand points. For example, if the hour hand is just past 4 and the minute hand points to 8, count 5–10–15–20–25–30–35–40: the time is 4:40. With practice, reading the minute hand becomes automatic, and you'll stop needing to count every step — you'll just see "at the 7" and instantly know "35 minutes."
+To read any time: first look at the hour hand and identify which hour it just passed. Then skip count by 5s from 12 to wherever the minute hand points. For example, if the hour hand is between 4 and 5 and the minute hand points to 8, count 5–10–15–20–25–30–35–40: the time is 4:40. With practice, reading the minute hand becomes automatic, and you'll stop needing to count every step — you'll just see "at the 7" and instantly know "35 minutes."

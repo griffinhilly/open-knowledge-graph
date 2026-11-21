@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Subtracting two-digit numbers without regrouping means subtracting ones from ones and tens from tens separately, maintaining place value. Example: 35 - 12 = (30 - 10) + (5 - 2) = 20 + 3 = 23.
 
+## How It's Best Learned
+Build only the top number with base-ten blocks, since the bottom number is the amount taken away. For 57 − 23, lay out 5 rods and 7 units, take away 3 units and 2 rods, and read 34. Check by adding back (34 + 23 = 57), and include problems like 68 − 5 so learners practice lining up ones under ones.
+
+## Common Misconceptions
+- In each column, take the smaller digit from the larger one. (That habit gives right answers here because the top digit is never the smaller one. In 32 − 15 it gives 23, while the true answer is 17.)
+- In 68 − 5, take the 5 from the 6. (The 5 is 5 ones, so it comes off the 8: 68 − 5 = 63.)
+- When the ones subtract to zero, as in 46 − 6, the zero can be left off and the answer is 4. (The zero holds the ones place. 46 − 6 is 40, which is 4 tens and no ones.)
+
 ## Questions
 
 ```yaml

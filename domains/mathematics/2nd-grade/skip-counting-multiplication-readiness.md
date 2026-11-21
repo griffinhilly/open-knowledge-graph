@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Skip counting by 2s, 5s, and 10s models repeated addition and becomes the foundation for multiplication. Counting 2, 4, 6, 8 is equivalent to 2+2+2+2, which represents 4 groups of 2 or 4 × 2.
 
+## How It's Best Learned
+Use things that come in natural groups, like pairs of shoes, nickels or dimes, and have learners raise one finger for each group as they skip count. The fingers show the number of groups, and the last number said is the total. Next to each count, write the matching repeated addition (2 + 2 + 2 + 2 = 8) before showing 4 × 2.
+
+## Common Misconceptions
+- Skip counting is a faster way to say numbers and has nothing to do with groups. (Each number said adds one more group of the same size, so 2, 4, 6, 8 means four groups of 2.)
+- Saying "0, 2, 4, 6" shows four groups of 2, because four numbers were said. (Zero is the starting point before any group is added. 0, 2, 4, 6 shows three groups of 2, which make 6.)
+- In 4 groups of 2, the 4 is the skip size. (The skip size is the number in each group, 2. The 4 tells how many skips you take.)
+
 ## Questions
 
 ```yaml

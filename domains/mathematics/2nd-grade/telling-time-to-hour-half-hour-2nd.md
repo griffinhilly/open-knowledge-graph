@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 On an analog clock, the hour hand points to the hour, and the minute hand points to 12 at the hour. At half past, the minute hand points to 6. Time is read as, for example, 'three thirty' and written as 3:30.
 
+## How It's Best Learned
+Use a geared practice clock, where turning the minute hand also moves the hour hand, so learners watch the hour hand travel halfway from 3 to 4 while the minute hand goes from 12 to 6. Have them say each time two ways ("half past three," "three thirty") and write it as 3:30. Then sort mixed clock cards into o'clock and half-past times.
+
+## Common Misconceptions
+- At half past, read the number the hour hand is heading toward, so halfway between 4 and 5 is 5:30. (Read the number the hour hand has already passed. Halfway between 4 and 5 is 4:30.)
+- At half past three, the hour hand points straight at the 3. (The hour hand keeps moving through the hour, so at 3:30 it sits halfway between 3 and 4.)
+- The minute hand on the 6 means 6 minutes past. (The 6 marks 30 minutes, half of the 60 minutes in an hour.)
+- When the minute hand comes back to 12 after 4 o'clock, the time is 4:60. (When the minute hand reaches 12, a new hour begins and the minutes start again at zero, so the time is 5:00.)
+
 ## Questions
 
 ```yaml
@@ -54,11 +63,11 @@ On an analog clock, the hour hand points to the hour, and the minute hand points
 - question: "When reading a half-past time, you should look at the hour hand and read the number it is closest to pointing at directly."
   type: true-false
   answer: false
-  explanation: "At half past, the hour hand is positioned halfway between two numbers — equidistant from both — so 'closest to pointing at' is ambiguous and would lead you to read either number. The rule is: read the *lower* (earlier) number, because the hour that is 'in progress' is the one that already started. At 4:30, the hour hand is between 4 and 5 — you read 4, not 5, because the 4 o'clock hour began 30 minutes ago and hasn't ended yet."
+  explanation: "At half past, the hour hand is positioned halfway between two numbers — equidistant from both — so 'closest to pointing at' is ambiguous and would lead you to read either number. The rule is: read the *earlier* number (the one the hand has already passed), because the hour that is 'in progress' is the one that already started. At 4:30, the hour hand is between 4 and 5 — you read 4, not 5, because the 4 o'clock hour began 30 minutes ago and hasn't ended yet."
 
 - question: "When the minute hand points to the 6, how do you figure out the hour number to write, and why might a student accidentally write the wrong hour?"
   type: short-answer
-  answer: "Look at the hour hand: it will be halfway between two numbers. Read the lower (earlier) of those two numbers — that is the hour that has been 'in progress' for the past 30 minutes. A student might write the wrong hour by reading the larger number (the upcoming hour) instead of the one that already started. For example, with the hour hand between 7 and 8, the time is 7:30, not 8:30 — because the 7 o'clock hour started 30 minutes ago."
+  answer: "Look at the hour hand: it will be halfway between two numbers. Read the earlier of those two numbers (the one the hand has already passed) — that is the hour that has been 'in progress' for the past 30 minutes. A student might write the wrong hour by reading the next number (the upcoming hour) instead of the one that already started. For example, with the hour hand between 7 and 8, the time is 7:30, not 8:30 — because the 7 o'clock hour started 30 minutes ago."
   explanation: "The two-step check helps avoid this error: first, confirm the minute hand is at 6 (so you know it's a :30 time); then read the hour hand and choose the earlier of the two numbers it is between. The hour doesn't change until the minute hand returns all the way to 12."
 ```
 

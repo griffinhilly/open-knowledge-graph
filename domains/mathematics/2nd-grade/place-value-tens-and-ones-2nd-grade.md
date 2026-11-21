@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 A two-digit number is composed of tens and ones. The tens digit shows groups of ten; the ones digit shows individual units. In 34, there are 3 tens and 4 ones, totaling 30 + 4 = 34. Place value is essential for understanding addition, subtraction, and number magnitude.
 
+## How It's Best Learned
+Have learners bundle loose straws or craft sticks into tens with rubber bands, then write the number that matches the bundles and loose sticks. Build 34 and 43 side by side and ask which has more bundles. Then show one amount more than one way, such as 34 as 3 tens and 4 ones or as 2 tens and 14 ones.
+
+## Common Misconceptions
+- The 3 in 34 means 3. (It is in the tens place, so it means 3 tens, or 30.)
+- 43 and 34 are the same amount because they use the same digits. (Position changes value. 43 is 4 tens and 3 ones, 34 is 3 tens and 4 ones, so 43 is 9 more.)
+- Thirty-four is written 304, because you write 30 and then 4. (The 4 takes the ones place where the 0 of 30 would be, so 30 + 4 is written 34.)
+- Fourteen is written 41, because you hear the 4 first. (The teen words name the ones first, but 14 is 1 ten and 4 ones, so the 1 goes in the tens place.)
+
 ## Questions
 
 ```yaml

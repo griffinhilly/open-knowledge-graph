@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A picture graph uses symbols to show data. Each symbol may represent 1 or more items (key shows the value). To read, count the symbols in each row; to create, decide on a symbol and draw rows to show data.
 
+## How It's Best Learned
+Survey the class, graph the results with one sticker per vote, then redraw the same data with a key of each sticker = 2 votes and compare the two graphs. Use counts that are all even at first so no half symbols are needed. When reading a scaled graph, have learners skip count by the key value while touching each symbol (3, 6, 9, 12, 15 for five symbols worth 3).
+
+## Common Misconceptions
+- The number of pictures in a row is the number of items. (That works when the key says each symbol = 1. With a key of each symbol = 2, a row of 4 symbols shows 8 items.)
+- A row that stretches farther across the page has more, even if its pictures are bigger or spaced out. (Each symbol is worth the value in the key, so count symbols. Drawing every symbol the same size and lining up the rows keeps row length a fair guide.)
+- To find how many more one row has, subtract the symbol counts and stop. (The difference in symbols must also be scaled by the key. With each symbol = 2, rows of 6 and 4 symbols differ by 4 items, not 2.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ A picture graph uses symbols to show data. Each symbol may represent 1 or more i
   answer: false
   explanation: "This is only correct if the key says each symbol = 1. If the key says each symbol = 3 (or any number greater than 1), you must multiply the symbol count by the key value to get the actual data. Skipping the multiplication step is the most common picture-graph reading error — it produces an answer that is too small by a factor equal to the key value."
 
-- question: "When comparing two rows in a picture graph where each symbol = 3, you should multiply each row's symbol count by 3 before comparing, not compare the symbol counts directly."
+- question: "When finding how many more students one row shows than another in a picture graph where each symbol = 3, you need to use the key, not just subtract the symbol counts."
   type: true-false
   answer: true
   explanation: "Because the key applies equally to every row, comparing symbol counts directly gives the same relative ordering as comparing the actual values — the row with more symbols always has more data. So in practice, for simple 'which is more' comparisons, you don't have to multiply first. However, when asked 'how many more' or 'what is the total', you must apply the key. The habit of always applying the key before making any numerical comparison prevents errors on these calculation questions."

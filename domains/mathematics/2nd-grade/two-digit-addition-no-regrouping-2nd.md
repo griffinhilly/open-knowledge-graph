@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Adding two-digit numbers without regrouping means adding ones to ones and tens to tens separately. For example, 23 + 14 = (20 + 10) + (3 + 4) = 30 + 7 = 37. This foundation precedes regrouping situations.
 
+## How It's Best Learned
+Start with base-ten blocks: build 23 and 14, push the rods together and the units together, and count 3 rods and 7 units for 37. Then write the same problem stacked, ones under ones, and match each column to its pile of blocks. Include problems like 42 + 5, where the 5 has to go under the 2.
+
+## Common Misconceptions
+- In 42 + 5, the 5 goes under the 4 because both numbers start on the left. (The 5 is 5 ones, so it lines up under the 2 in the ones place. The answer is 47, not 92.)
+- In 23 + 14, the tens add to 3, so the tens part is worth 3. (The 2 and 1 are 2 tens and 1 ten, so they make 3 tens, or 30.)
+- You have to add the ones before the tens or the answer will be wrong. (Without regrouping the columns do not affect each other, so either order gives the same answer. Starting with the ones is a good habit for when regrouping appears.)
+
 ## Questions
 
 ```yaml
