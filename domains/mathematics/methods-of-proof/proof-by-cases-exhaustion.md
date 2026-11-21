@@ -23,7 +23,15 @@ status: validated
 # Proof by Cases
 
 ## Core Idea
-A proof by cases partitions the domain into exhaustive, non-overlapping cases and proves the goal within each case. If the goal holds for every case, it holds overall. This technique is essential when direct proof requires considering different scenarios or when natural divisions in the domain suggest different proof strategies.
+A proof by cases splits the domain into exhaustive cases (usually non-overlapping, though overlap is allowed) and proves the goal within each case. If the goal holds for every case, it holds overall. This technique is essential when direct proof requires considering different scenarios or when natural divisions in the domain suggest different proof strategies.
+
+## How It's Best Learned
+Before writing any case, list the cases and check that together they cover the whole domain, for example "n leaves remainder 0, 1 or 2 when divided by 3." Then use those three cases to prove that n³ − n is divisible by 3, writing n³ − n = (n − 1)n(n + 1). A second exercise is |xy| = |x||y|, split by the signs of x and y with zero included in one of the cases.
+
+## Common Misconceptions
+- The cases x > 0 and x < 0 cover every real number. (They miss x = 0, which needs its own case or a case written as x ≥ 0.)
+- Proving the claim in each listed case is enough. (The proof also has to show that the cases cover the domain, which is often a one-line remark such as "every integer is even or odd.")
+- In the case where m and n are both odd, both can be written with one k, as m = 2k + 1 and n = 2k + 1. (Using the same k forces m = n; two odd numbers need separate parameters, such as m = 2j + 1 and n = 2k + 1.)
 
 ## Questions
 
@@ -42,7 +50,7 @@ A proof by cases partitions the domain into exhaustive, non-overlapping cases an
   type: multiple-choice
   options:
     - "Each case must use a different proof technique so the argument is varied"
-    - "The cases must be non-overlapping and together cover every element of the domain"
+    - "The cases must together cover every element of the domain"
     - "There must be exactly two cases representing a binary division of the domain"
     - "The cases must be ordered from simplest to most complex to aid readability"
   answer: 1

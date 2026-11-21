@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 A logical statement is a declarative sentence that is either true or false, never both. Logical connectives—AND, OR, NOT, IF-THEN—combine simple statements into compound statements, allowing us to express complex logical relationships precisely. Mastering these connectives is the foundation for all formal reasoning.
 
+## How It's Best Learned
+Sort a mixed list of sentences into statements and non-statements, including questions, commands and sentences with an unassigned variable, such as "n is prime." Then write the truth tables for ∧, ∨, ¬ and → and attach an everyday example to each row. Pay close attention to the two rows of P → Q in which P is false.
+
+## Common Misconceptions
+- "P or Q" is false when both P and Q are true. (Mathematical "or" is inclusive, so P ∨ Q is true whenever at least one part is true, including when both are.)
+- If P is false, then "if P then Q" is false. (A conditional is false only when P is true and Q is false, so with a false hypothesis it is vacuously true.)
+- "If P then Q" claims that P causes Q. (The conditional asserts only that the case "P true, Q false" does not occur; "if 2 + 2 = 4, then Paris is in France" is true though neither part causes the other.)
+
 ## Questions
 
 ```yaml

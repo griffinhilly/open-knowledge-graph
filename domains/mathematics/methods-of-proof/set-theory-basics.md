@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A set is a collection of distinct elements. Sets can be finite or infinite, described by membership rules. Set theory provides foundational language for mathematics using notation for membership (∈), equality, and containment (⊆).
 
+## How It's Best Learned
+Write sets in both roster and set-builder form and convert in each direction, for example {x | x is a positive odd integer less than 10} = {1, 3, 5, 7, 9}. Then list every subset of {a, b, c}, including ∅ and the set itself, and check that there are eight. Mark which of them are proper subsets.
+
+## Common Misconceptions
+- Listing order matters, so {1, 2} and {2, 1} are different sets. (Sets are unordered; both contain exactly the elements 1 and 2, so they are equal.)
+- A set is not a subset of itself. (Every set A satisfies A ⊆ A; the proper-subset symbol ⊂ is the one that excludes A = B.)
+- The elements of a set have to be the same kind of object. (A set can mix numbers, letters and other sets, as in {1, a, {2}}.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ A set is a collection of distinct elements. Sets can be finite or infinite, desc
 - question: "What is the difference between A ⊆ B and A ⊂ B?"
   type: short-answer
   answer: "A ⊆ B means A is a subset of B (every element of A is in B, and A may equal B). A ⊂ B means A is a proper subset of B (every element of A is in B, but A ≠ B — B has at least one element A does not)."
-  explanation: "The distinction mirrors ≤ vs. < for numbers. A ⊆ B allows the possibility A = B, while A ⊂ B requires A to be strictly smaller. Every set is a subset of itself (A ⊆ A), but no set is a proper subset of itself."
+  explanation: "The distinction mirrors ≤ vs. < for numbers. A ⊆ B allows the possibility A = B, while A ⊂ B requires B to have at least one element that A lacks. Every set is a subset of itself (A ⊆ A), but no set is a proper subset of itself."
 ```
 
 ## Explainer

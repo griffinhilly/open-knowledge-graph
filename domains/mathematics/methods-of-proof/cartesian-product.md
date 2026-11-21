@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Cartesian product A × B is the set of all ordered pairs (a, b) with a ∈ A and b ∈ B. It provides the foundation for defining relations and functions, and |A × B| = |A| · |B|.
 
+## How It's Best Learned
+Lay out A × B as a grid, with the elements of A labeling the rows and those of B labeling the columns, so each cell holds one pair and |A| · |B| shows up as rows times columns. Then build B × A for the same two sets and compare the lists pair by pair. Finish with A × ∅ to see why that product has no elements.
+
+## Common Misconceptions
+- |A × B| equals |A| + |B|. (Each of the |A| choices of first coordinate pairs with each of the |B| choices of second coordinate, so the count is |A| · |B|.)
+- A × B and B × A are the same set because they use the same elements. (Their pairs have the coordinates in opposite roles, so the two products differ unless A = B or one of the sets is empty.)
+- The pair (a, b) is the same object as the set {a, b}. (Order matters in a pair, so (1, 2) ≠ (2, 1), while {1, 2} = {2, 1}.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Mathematical induction proves statements about natural numbers by (1) proving the base case (n=1), and (2) proving that if true for n=k, then true for n=k+1. This establishes a logical chain covering all natural numbers.
 
+## How It's Best Learned
+Use a fixed template for each proof: state P(n) as a sentence, prove the base case, write "assume P(k)" next to the target P(k+1), and mark where the hypothesis is used. A good first exercise is 1 + 3 + 5 + ... + (2n − 1) = n². Afterward, study the "all horses are the same color" argument and find the value of k at which its inductive step fails.
+
+## Common Misconceptions
+- The inductive step assumes what we are trying to prove, so induction is circular. (It assumes P(k) for one arbitrary k and proves the conditional P(k) → P(k+1); the base case then starts the chain.)
+- If the inductive step works, the base case is a formality. (Without it the chain has no starting point: for P(n) = "n = n + 1," the step from k to k + 1 is valid, yet P(n) is false for every n.)
+- Checking the first several cases is a form of induction. (Checking cases proves those cases and nothing more; induction needs a general argument that P(k) implies P(k+1) for an arbitrary k.)
+
 ## Questions
 
 ```yaml

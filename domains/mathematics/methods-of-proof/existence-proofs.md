@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 An existence proof establishes that an object satisfying certain properties exists. This can be constructive (exhibiting the object explicitly) or non-constructive (showing non-existence leads to contradiction). Both are valid.
 
+## How It's Best Learned
+Sort short existence proofs into constructive and non-constructive piles. A constructive model: "there is an integer n > 1 whose square ends in the digit 1" is proved by n = 9, since 9² = 81. For the non-constructive side, work through the √2^√2 argument line by line and state exactly which question the proof leaves undecided.
+
+## Common Misconceptions
+- An existence proof has to point to the specific object. (A non-constructive proof can show that an object exists, for instance by deriving a contradiction from its absence, without identifying it.)
+- Naming a candidate is enough for a constructive proof. (The proof also has to verify that the candidate has the required property.)
+- Non-constructive proofs are not accepted in mainstream mathematics. (Mainstream mathematics accepts them; the objection comes from constructivists, who hold a minority position.)
+
 ## Questions
 
 ```yaml

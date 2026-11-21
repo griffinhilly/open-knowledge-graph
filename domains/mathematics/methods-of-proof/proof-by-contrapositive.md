@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 To prove 'If P then Q', we can instead prove the contrapositive: 'If not Q then not P'. Since a conditional and its contrapositive are logically equivalent, proving one proves the other. This technique is powerful when the contrapositive is easier to establish than the original statement or when assuming the negation of the conclusion leads naturally to the negation of the hypothesis.
 
+## How It's Best Learned
+For each conditional, write the contrapositive out in words before starting, negating each part carefully. Practice first on "if n² is even, then n is even," starting from "n is odd." Then try "if xy is irrational, then x or y is irrational," whose contrapositive needs De Morgan's law: "if x and y are both rational, then xy is rational."
+
+## Common Misconceptions
+- The contrapositive of P → Q is ¬P → ¬Q. (That is the inverse, which is equivalent to the converse rather than to the original; the contrapositive is ¬Q → ¬P.)
+- Proof by contrapositive and proof by contradiction are the same method. (A contrapositive proof assumes ¬Q and derives the specific statement ¬P; a contradiction proof assumes P and ¬Q and derives any false statement.)
+- The negation of "x or y is irrational" is "x or y is rational." (By De Morgan's law, the negation is "x and y are both rational.")
+
 ## Questions
 
 ```yaml

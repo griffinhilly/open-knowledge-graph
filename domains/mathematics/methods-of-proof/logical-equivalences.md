@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Two statements are logically equivalent if they have identical truth values in all cases. Key equivalences like p → q ≡ ¬p ∨ q allow rewriting statements in different forms, essential for proof construction.
 
+## How It's Best Learned
+Prove one equivalence two ways: first by a truth table for p → q and ¬p ∨ q, then by a chain of named laws. A good chain to try rewrites ¬(p → q) as ¬(¬p ∨ q), then applies De Morgan's law and double negation to reach p ∧ ¬q. Keep a reference list of the laws so that each step in a chain cites one.
+
+## Common Misconceptions
+- Two statements are equivalent if they agree in the cases you checked. (They have to agree in every row of the truth table, and one disagreeing row breaks the equivalence.)
+- The converse q → p is equivalent to p → q. (The converse can be false while the original is true; the equivalent form is the contrapositive ¬q → ¬p.)
+- Equivalent statements have to look alike or use the same connectives. (p → q and ¬p ∨ q use different connectives yet have identical truth tables.)
+- p ≡ q and p ↔ q mean the same thing. (p ↔ q is a compound statement that can be true in some rows and false in others; p ≡ q is the claim that p ↔ q is true in every row, that is, a tautology.)
+
 ## Questions
 
 ```yaml

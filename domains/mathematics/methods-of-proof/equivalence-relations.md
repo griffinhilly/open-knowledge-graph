@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 An equivalence relation is reflexive, symmetric, and transitive. Every equivalence relation partitions its domain into equivalence classes of mutually related elements, formalizing the notion of 'sameness' for a given property.
 
+## How It's Best Learned
+Start with congruence mod 3 on the integers: prove reflexivity, symmetry and transitivity from the definition (3 divides a − b), then sort the integers from −6 to 6 into piles to see the three classes. Next, test relations that fail exactly one property, such as ≤ (not symmetric) and "differs by at most 1" (not transitive), and write a counterexample for each failure.
+
+## Common Misconceptions
+- Two of the three properties are enough, because the third follows from them. (Each property has to be checked: ≤ is reflexive and transitive but not symmetric, and "differs by at most 1" is reflexive and symmetric but not transitive, since 0 ~ 1 and 1 ~ 2 but not 0 ~ 2.)
+- An element can belong to two different equivalence classes. (If c lies in [a] and in [b], symmetry and transitivity give a ~ b, so [a] = [b]; distinct classes are disjoint.)
+- An equivalence relation is equality under another name. (Equality is one equivalence relation, but others group distinct elements together, as congruence mod 3 groups 1 with 4.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ An equivalence relation is reflexive, symmetric, and transitive. Every equivalen
 - question: "The relation 'less than' (<) on the real numbers is an equivalence relation because it is transitive."
   type: true-false
   answer: false
-  explanation: "Transitivity alone is not sufficient for an equivalence relation. 'Less than' fails reflexivity (no number satisfies a < a) and fails symmetry (a < b does not imply b < a). An equivalence relation requires all three properties: reflexive, symmetric, and transitive. Transitivity alone produces a strict partial order, not an equivalence relation."
+  explanation: "Transitivity alone is not sufficient for an equivalence relation. 'Less than' fails reflexivity (no number satisfies a < a) and fails symmetry (a < b does not imply b < a). An equivalence relation requires all three properties: reflexive, symmetric, and transitive. 'Less than' is irreflexive and transitive, which makes it a strict partial order, not an equivalence relation."
 
 - question: "What is an equivalence class, and how do equivalence classes relate to the partition of a set?"
   type: short-answer

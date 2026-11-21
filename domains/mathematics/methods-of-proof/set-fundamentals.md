@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A set is a well-defined collection of distinct objects. Membership (x ∈ S) and subset relationships (A ⊆ B) form the foundation for formal mathematics. The principle of extensionality—two sets are equal if and only if they have the same elements—provides the rigorous framework for reasoning about sets throughout mathematics.
 
+## How It's Best Learned
+Practice the element-chasing template for subset proofs: "Let x ∈ A. Then ..., so x ∈ B." Start with {n ∈ ℤ : 6 divides n} ⊆ {n ∈ ℤ : n is even}, using n = 6k = 2(3k). Then sort tricky pairs such as {1} and {{1}}, or ∅ and {∅}, deciding for each pair whether ∈ holds, whether ⊆ holds, or both.
+
+## Common Misconceptions
+- ∈ and ⊆ mean the same thing. (x ∈ S says x is an element of S, while A ⊆ B says every element of A is in B; {1} ∈ {{1}} is true, but {1} ⊆ {{1}} is false because 1 is not an element of {{1}}.)
+- The empty set is an element of every set. (∅ is a subset of every set, but it is an element of some sets, such as {∅}, and not of others, such as {1, 2}.)
+- {∅} is the empty set. (It has one element, the empty set itself, so it is not empty.)
+- Two sets with the same number of elements are equal. ({1, 2} and {3, 4} both have two elements but are different sets; equality requires A ⊆ B and B ⊆ A.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +40,7 @@ A set is a well-defined collection of distinct objects. Membership (x ∈ S) and
   type: multiple-choice
   options: ["A is a proper subset of B", "B contains more elements than A", "A and B are equal by extensionality", "A ⊂ B but B ⊄ A"]
   answer: 2
-  explanation: "By the principle of extensionality, two sets are equal if and only if they have exactly the same elements. Order and repetition are irrelevant in sets, so {1, 2, 3} and {3, 1, 2} are the same set. A proper subset relationship would require A to have fewer elements than B."
+  explanation: "By the principle of extensionality, two sets are equal if and only if they have exactly the same elements. Order and repetition are irrelevant in sets, so {1, 2, 3} and {3, 1, 2} are the same set. A proper subset relationship would require B to contain an element not in A."
 
 - question: "The set {2, 2, 5, 5, 5} contains five elements."
   type: true-false

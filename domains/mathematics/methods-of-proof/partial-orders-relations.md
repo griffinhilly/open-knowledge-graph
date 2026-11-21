@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A partial order is a relation that is reflexive, antisymmetric (a ≤ b and b ≤ a imply a = b), and transitive. Partial orders generalize familiar orderings like ≤ on numbers and ⊆ on sets. Unlike total orders, not every pair of elements need be comparable, reflecting real hierarchical structures in mathematics.
 
+## How It's Best Learned
+Draw the Hasse diagram of ⊆ on the power set of {1, 2, 3}: eight subsets in four levels by size, with an edge between two sets when one is the other plus one element. Compare it with the chain 1 ≤ 2 ≤ 3 ≤ 4, where every pair is comparable. Then read off incomparable pairs, such as {1, 2} and {2, 3}, as elements with no upward path from either one to the other.
+
+## Common Misconceptions
+- Antisymmetric means the same as "not symmetric." (Antisymmetry says that a ≤ b and b ≤ a force a = b; the equality relation is both symmetric and antisymmetric.)
+- A partial order has to compare every pair of elements. (That requirement defines a total order; under ⊆, {1, 2} and {2, 3} are incomparable.)
+- Any reflexive and transitive relation is a partial order. (Without antisymmetry it is a preorder: "has at most as many elements as" on finite sets relates {1} and {2} in both directions although they are different sets.)
+
 ## Questions
 
 ```yaml

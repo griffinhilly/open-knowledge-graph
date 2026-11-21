@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A function f: A → B is a relation where each element of A (the domain) maps to exactly one element of B (the codomain). The range is the set of all elements in B that are actually outputs of f. Distinguishing codomain from range is critical: the codomain is fixed by definition, while the range is determined by which outputs are attained.
 
+## How It's Best Learned
+For each function, write out its domain, codomain and rule, then compute the range as a set. Good cases are f(x) = x² with codomain ℝ and then with codomain [0, ∞), and g(n) = 2n from ℤ to ℤ, whose range is the even integers. Arrow diagrams for small maps such as {1, 2, 3} → {a, b, c, d} show codomain elements that receive no arrow.
+
+## Common Misconceptions
+- The range and the codomain are the same thing. (The codomain is declared as part of the function; the range is the set of outputs actually attained, which can be a proper subset of the codomain.)
+- A function is the same thing as its formula. (A function also includes a domain and a codomain, so x² on ℝ → ℝ and x² on ℝ → [0, ∞) are different functions, and only the second is surjective.)
+- A rule can still be a function from A to B if some elements of A get no output. (Every element of the domain needs exactly one output, so f(x) = 1/x is not a function from ℝ to ℝ: 0 has no output.)
+
 ## Questions
 
 ```yaml

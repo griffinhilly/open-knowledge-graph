@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 De Morgan's Laws state that ¬(p ∧ q) ≡ ¬p ∨ ¬q and ¬(p ∨ q) ≡ ¬p ∧ ¬q. These laws describe how negation distributes over AND and OR, essential for manipulating logical expressions.
 
+## How It's Best Learned
+Verify both laws with a four-row truth table, then turn each into a sentence you can test, comparing "not (rich and famous)" with "not rich or not famous." Next, negate a mathematical condition such as "x > 0 and x < 5" and check the result, "x ≤ 0 or x ≥ 5," against test values like x = −1, 3 and 7.
+
+## Common Misconceptions
+- Negation passes through a connective unchanged, so ¬(p ∧ q) is ¬p ∧ ¬q. (The connective flips: ¬(p ∧ q) ≡ ¬p ∨ ¬q, as the case p true, q false shows.)
+- The negation of "x > 0 and x < 5" is "x < 0 or x > 5." (Each comparison has to be negated exactly: the negation of x > 0 is x ≤ 0, so the result is "x ≤ 0 or x ≥ 5.")
+- De Morgan's laws work for two statements only. (Repeated application gives ¬(p ∨ q ∨ r) ≡ ¬p ∧ ¬q ∧ ¬r, and the same holds for longer conjunctions and disjunctions.)
+
 ## Questions
 
 ```yaml

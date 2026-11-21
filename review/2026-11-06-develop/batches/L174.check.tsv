@@ -1,0 +1,86 @@
+domains/physics/classical-mechanics/angular-momentum-of-rigid-body.md	how	3	0	ok	dumbbell L = 2ma²·ω_perp checked: perpendicular to rod
+domains/physics/classical-mechanics/angular-momentum-of-rigid-body.md	mis	6	0	ok
+domains/physics/classical-mechanics/center-of-mass-motion.md	how	4	0	ok	split-shell 3R/2 checked
+domains/physics/classical-mechanics/center-of-mass-motion.md	mis	6	0	ok
+domains/physics/classical-mechanics/central-force-motion-analysis.md	how	3	0	ok
+domains/physics/classical-mechanics/central-force-motion-analysis.md	mis	6	0	ok
+domains/physics/classical-mechanics/central-force-motion-analysis.md	old:core	1	1	fixed	writer flag 1: "bound orbits are closed curves" contradicts Bertrand/Q4; now only inverse-square and Hooke's-law close every bound orbit
+domains/physics/classical-mechanics/central-force-motion-analysis.md	old:q:1:explanation	1	1	fixed	writer flag 3: "E < 0 alone does not determine boundedness" false for 1/r² with U→0 at infinity; reason for rejecting A corrected
+domains/physics/classical-mechanics/central-force-motion-analysis.md	old:q:2:explanation	1	1	fixed	writer flag 2: barrier does not beat potentials as steep as −1/r², so answer "false" was wrong for a general central force; stem restricted to inverse-square force, explanation says why
+domains/physics/classical-mechanics/central-force-motion-analysis.md	old:ex	1	1	fixed	same unqualified barrier claim in Explainer; qualified to potentials less steep than −1/r² (not flagged by writer)
+domains/physics/classical-mechanics/coefficient-of-restitution.md	mis	8	0	ok
+domains/physics/classical-mechanics/collision-analysis-applications.md	how	4	0	ok
+domains/physics/classical-mechanics/collision-analysis-applications.md	mis	8	0	ok
+domains/physics/classical-mechanics/conservative-vector-fields-mechanics.md	how	4	0	ok	curls 0 and 2, loop integrals 0 and 2π, U = −xy checked; "straight up" leg has no friction, which still shows path dependence
+domains/physics/classical-mechanics/conservative-vector-fields-mechanics.md	mis	6	0	ok
+domains/physics/classical-mechanics/coriolis-effect-classical-mechanics.md	how	4	0	ok	ENU cross products re-derived: N→E, E→S+up, up→W
+domains/physics/classical-mechanics/coriolis-effect-classical-mechanics.md	mis	6	0	ok
+domains/physics/classical-mechanics/coriolis-effect-classical-mechanics.md	old:q:0:explanation	1	1	fixed	"deflects ALL moving objects to their right" contradicts the new (correct) bullet on vertical motion; now "horizontally moving"
+domains/physics/classical-mechanics/coupled-oscillator-equations.md	how	3	0	ok
+domains/physics/classical-mechanics/coupled-oscillator-equations.md	mis	6	1	fixed	"coupling gives the system new mode frequencies" implied both change; Q3 and Explainer say the symmetric mode keeps √(k/m); now "not all equal to √(k/m)"
+domains/physics/classical-mechanics/damped-harmonic-oscillator.md	how	3	0	ok	b=1,2,3 discriminants −3, 0, 5 checked
+domains/physics/classical-mechanics/damped-harmonic-oscillator.md	mis	6	0	ok
+domains/physics/classical-mechanics/driven-harmonic-oscillator.md	how	4	0	ok	A(ω) formula checked against mx''+bx'+kx=F₀cos ωt
+domains/physics/classical-mechanics/driven-harmonic-oscillator.md	mis	8	0	ok
+domains/physics/classical-mechanics/driven-harmonic-oscillator.md	old:q:1:explanation	1	1	fixed	writer flag 16: "actuator pushes in the wrong direction relative to motion" implies negative work; now force opposes displacement, average power still positive
+domains/physics/classical-mechanics/driven-harmonic-oscillator.md	old:q:2:explanation	1	1	fixed	resonance denominator given as b/(mω₀); it is bω₀/m, giving A = F₀/(bω₀) (not flagged by writer)
+domains/physics/classical-mechanics/driven-harmonic-oscillator.md	old:ex	1	1	fixed	writer flag 16: isolation needs drive well above ω₀, not "far from" it (far below gives static response); "building seismic dampers" → seismic base isolation
+domains/physics/classical-mechanics/energy-analysis-oscillations.md	mis	8	0	ok
+domains/physics/classical-mechanics/energy-conservation-applications.md	how	3	0	ok	loop h = 2.5R checked
+domains/physics/classical-mechanics/energy-conservation-applications.md	mis	6	0	ok
+domains/physics/classical-mechanics/energy-conservation-applications.md	old:q:1:explanation	1	1	fixed	writer flag 7: KE = PE is at half the maximum height, not at the fastest point; muddled "equilibrium" sentence replaced
+domains/physics/classical-mechanics/energy-conservation-applications.md	old:ex	1	1	fixed	writer flag 8: PE at infinity is zero; escape KE equals GMm/R
+domains/physics/classical-mechanics/energy-dissipation-and-irreversibility.md	how	4	0	ok	C(19,10) = 92,378 and 10 all-in-one states checked
+domains/physics/classical-mechanics/energy-dissipation-and-irreversibility.md	mis	6	0	ok
+domains/physics/classical-mechanics/energy-dissipation-and-irreversibility.md	old:ex	1	1	fixed	energy said to decay "at the same exponential rate" as amplitude e^(−bt/2m); it decays as e^(−bt/m) (not flagged by writer)
+domains/physics/classical-mechanics/energy-dissipation-in-damped-oscillations.md	how	3	0	ok
+domains/physics/classical-mechanics/energy-dissipation-in-damped-oscillations.md	mis	6	0	ok
+domains/physics/classical-mechanics/gravitational-potential-energy-extended.md	how	4	0	ok	1,000 km climb: mgh 9.8 MJ, exact 8.49 MJ recomputed
+domains/physics/classical-mechanics/gravitational-potential-energy-extended.md	mis	6	0	ok
+domains/physics/classical-mechanics/gravitational-potential-energy-extended.md	old:ex	1	1	fixed	writer flag 18: garbled "(U doubles toward zero)" → "(U moves halfway to zero)"
+domains/physics/classical-mechanics/gyroscopic-motion-precession.md	how	4	0	ok
+domains/physics/classical-mechanics/gyroscopic-motion-precession.md	mis	6	0	ok
+domains/physics/classical-mechanics/gyroscopic-motion-precession.md	old:q:2:explanation	1	1	fixed	writer flag 4: "precession axis is along τ" false; Ω is vertical, perpendicular to τ and L, τ = Ω × L
+domains/physics/classical-mechanics/gyroscopic-motion-precession.md	old:ex	2	2	fixed	writer flag 4: same error twice in Explainer (vector-equation sentence and right-hand-rule parenthesis); both restated via τ = Ω × L
+domains/physics/classical-mechanics/hamiltonian-mechanics-intro.md	how	4	0	ok
+domains/physics/classical-mechanics/hamiltonian-mechanics-intro.md	mis	6	0	ok
+domains/physics/classical-mechanics/instantaneous-center-of-rotation.md	how	4	0	ok	ladder IC at far rectangle corner checked
+domains/physics/classical-mechanics/instantaneous-center-of-rotation.md	mis	6	0	ok
+domains/physics/classical-mechanics/instantaneous-center-of-rotation.md	old:ex	1	1	fixed	writer flag 9: 3 o'clock point moves forward and downward for a wheel rolling right; rolling direction now stated
+domains/physics/classical-mechanics/lagrangian-mechanics-intro.md	how	3	0	ok
+domains/physics/classical-mechanics/lagrangian-mechanics-intro.md	mis	6	0	ok
+domains/physics/classical-mechanics/lagrangian-mechanics-intro.md	old:q:2:explanation	1	1	fixed	writer flag 14: for L = T − V with ordinary T the action is a minimum or saddle, never a true maximum
+domains/physics/classical-mechanics/mechanical-energy-and-non-conservative-forces.md	how	4	0	ok
+domains/physics/classical-mechanics/mechanical-energy-and-non-conservative-forces.md	mis	6	0	ok
+domains/physics/classical-mechanics/mechanical-energy-and-non-conservative-forces.md	old:core	1	1	fixed	writer flag 12: "mechanical energy decreases" unconditional; now limited to dissipative non-conservative forces
+domains/physics/classical-mechanics/non-conservative-forces-dissipation.md	how	4	0	ok
+domains/physics/classical-mechanics/non-conservative-forces-dissipation.md	mis	6	0	ok
+domains/physics/classical-mechanics/non-conservative-forces-dissipation.md	old:ex	1	1	fixed	writer flag 11: "friction and drag always oppose motion" false in general (friction can do positive work); limited to fixed-floor and still-air cases
+domains/physics/classical-mechanics/non-inertial-frames-and-pseudo-forces.md	how	4	0	ok	tan θ = a/g and m(g + a) checked
+domains/physics/classical-mechanics/non-inertial-frames-and-pseudo-forces.md	mis	6	0	ok
+domains/physics/classical-mechanics/non-inertial-frames-and-pseudo-forces.md	old:ex	1	1	fixed	"F_pseudo = −m a_frame, regardless of its mass" contradicts the formula and the next sentence; "regardless of its mass" removed (not flagged by writer)
+domains/physics/classical-mechanics/non-inertial-frames-fictitious-forces.md	mis	6	0	ok
+domains/physics/classical-mechanics/non-inertial-frames-fictitious-forces.md	old:core	1	1	fixed	writer flag 13: centrifugal force −mω²r points inward; now mω²r outward, = −mω × (ω × r)
+domains/physics/classical-mechanics/normal-modes-oscillations.md	how	4	0	ok	(A,0) = (A/2)(1,1) + (A/2)(1,−1) checked
+domains/physics/classical-mechanics/normal-modes-oscillations.md	mis	6	0	ok
+domains/physics/classical-mechanics/normal-modes-oscillations.md	old:ex	1	1	fixed	writer flag 15: Tacoma Narrows attributed to wind driving a normal mode; now aeroelastic flutter (self-excited) in a torsional mode
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	how	4	0	ok	vis-viva and r_p v_p = r_a v_a checked
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	mis	6	0	ok
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	old:core	2	2	fixed	writer flags 5-6: e formula had (GM)² (wrong dimensions), now (GMm)² with μ; "low energy and high L yield ellipses" → any E < 0 gives an ellipse
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	old:q:0:explanation	1	1	fixed	writer flag 5: e formula (GM)² → (GMm)²
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	old:q:3:explanation	1	1	fixed	writer flag 5: e formula (GM)² → (GMm)²
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	old:q:4:answer	1	1	fixed	writer flag 5: e formula (GM)² → (GMm)²
+domains/physics/classical-mechanics/orbital-elements-and-trajectories.md	old:ex	3	3	fixed	writer flags 5-6: e formula; "L large → second term small → e ≈ 0" wrong (term → −1 for e ≈ 0); "e approaches 1 and beyond (hyperbolic)" at fixed E < 0 wrong
+domains/physics/classical-mechanics/orbital-energy-and-escape-velocity.md	how	4	0	ok	7.9 vs 11.2 km/s checked
+domains/physics/classical-mechanics/orbital-energy-and-escape-velocity.md	mis	6	0	ok
+domains/physics/classical-mechanics/orbital-stability-mechanics.md	how	4	0	ok	V_eff'' = k(n+3)r₀^(n−1) and κ² = (n+3)Ω² re-derived
+domains/physics/classical-mechanics/orbital-stability-mechanics.md	mis	6	0	ok
+domains/physics/classical-mechanics/parallel-axis-theorem.md	how	3	0	ok
+domains/physics/classical-mechanics/parallel-axis-theorem.md	mis	6	0	ok
+domains/physics/classical-mechanics/parallel-axis-theorem.md	old:q:0:explanation	1	1	fixed	writer flag 10: "all the mass is now at least distance R from the new axis" false; MR² is the CM point-mass term
+domains/physics/classical-mechanics/parallel-axis-theorem.md	old:ex	1	1	fixed	writer flag 10: "every bit of mass is now at least d away" false; restated as the CM point-mass term
+domains/physics/classical-mechanics/perpendicular-axis-theorem.md	how	4	0	ok	ring MR²/2, square Ma²/6 and diagonals Ma²/12 checked
+domains/physics/classical-mechanics/perpendicular-axis-theorem.md	mis	6	0	ok
+domains/physics/classical-mechanics/phase-and-amplitude-forced-oscillations.md	how	4	0	ok
+domains/physics/classical-mechanics/phase-and-amplitude-forced-oscillations.md	mis	6	0	ok
+domains/physics/classical-mechanics/phase-and-amplitude-forced-oscillations.md	old:ex	1	1	fixed	writer flag 15: Tacoma Narrows as forced resonance ("the same physics"); now flutter, with forced resonance kept for rotating machinery

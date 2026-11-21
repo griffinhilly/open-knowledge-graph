@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Function composition (f ∘ g)(x) = f(g(x)) combines functions sequentially. A function has an inverse if and only if it is a bijection: f^{−1}(f(x)) = x and f(f^{−1}(y)) = y for all x, y. Composition and inverses are essential operations used throughout mathematics and critical for proofs about cardinality.
 
+## How It's Best Learned
+Compose two concrete functions on ℝ in both orders, such as f(x) = x + 1 and g(x) = 2x, which give f(g(x)) = 2x + 1 and g(f(x)) = 2x + 2. Draw arrow diagrams A → B → C to track which set each step lands in. Then find the inverse of h(x) = 2x + 1 by solving y = 2x + 1 for x, and check that both compositions with h return the identity.
+
+## Common Misconceptions
+- f ∘ g means "apply f first." (It means apply g first and then f, since (f ∘ g)(x) = f(g(x)).)
+- The order of composition does not matter. (With f(x) = x + 1 and g(x) = 2x, f ∘ g gives 2x + 1 while g ∘ f gives 2x + 2.)
+- f⁻¹(x) means 1/f(x). (The inverse function undoes f, so f⁻¹(f(x)) = x; for f(x) = 2x the inverse is x/2, while 1/f(x) is 1/(2x).)
+
 ## Questions
 
 ```yaml

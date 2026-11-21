@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 A partial order is reflexive, antisymmetric, and transitive, generalizing the notion of ordering without requiring all pairs be comparable. Partial orders structure posets and lattices, used in hierarchies and data structures.
 
+## How It's Best Learned
+Check the three axioms on several candidate relations and record a counterexample whenever one fails: divisibility on the positive integers, divisibility on the nonzero integers, and < on ℝ. Then draw the Hasse diagram for divisibility on {1, 2, 3, 4, 6, 12}, joining each element to the elements directly above it, and list the incomparable pairs.
+
+## Common Misconceptions
+- Divisibility is a partial order on any set of integers. (It is one on the positive integers, but on the nonzero integers antisymmetry fails, because 2 divides −2 and −2 divides 2.)
+- A Hasse diagram should draw an edge for every related pair. (It draws an edge only for covering pairs, with nothing strictly between them; the other relations follow by transitivity and reflexivity.)
+- The relation < on ℝ is a partial order. (Under this definition it is not, because a < a fails for every a; < is a strict partial order, and adding equality gives the partial order ≤.)
+
 ## Questions
 
 ```yaml
@@ -63,6 +71,6 @@ You already know that a **binary relation** R on a set A is a subset of A × A, 
 
 The ordinary ≤ relation on ℝ satisfies all three conditions and is the prototypical order. But the word "partial" signals the key difference from this familiar example: in a partial order, **not every pair of elements needs to be comparable**. Two elements a and b are comparable if a ≤ b or b ≤ a; in a partial order, there may be pairs where neither holds. The **subset relation** ⊆ on a family of sets illustrates this perfectly: {1, 2} and {2, 3} are neither a subset of each other nor supersets, so they are **incomparable** in the partial order.
 
-Another vivid example is **divisibility** on the positive integers: write m ≤ n to mean "m divides n." Then 2 | 4 and 2 | 6, but 4 and 6 are incomparable because neither divides the other. The partial order captures the divisibility hierarchy — 1 is below everything, primes are just above 1, composites are above their factors — without forcing a total ranking of all integers. A partial order where every pair is comparable is a **total order** (or linear order), which is the special case ≤ on ℝ.
+Another vivid example is **divisibility** on the positive integers: write m ≤ n to mean "m divides n." Then 2 | 4 and 2 | 6, but 4 and 6 are incomparable because neither divides the other. The partial order captures the divisibility hierarchy — 1 is below everything, primes are just above 1, composites are above their factors — without forcing a total ranking of all integers. A partial order where every pair is comparable is a **total order** (or linear order); ≤ on ℝ is one example.
 
 Partial orders are most naturally visualized with a **Hasse diagram**: draw each element as a dot, and draw an upward edge from a to b whenever a < b (i.e., a ≤ b and a ≠ b) and there is no element c strictly between them. This gives a compact picture of the ordering structure. Beyond visualization, partial orders appear whenever you need to encode precedence or dependency without full comparability: task scheduling (some tasks must precede others, but many are independent), version control (commits form a partial order under ancestry), and type theory (subtyping is a partial order on types). Recognizing these structures lets you apply the theory of posets — including bounds, chains, antichains, and lattices — to reason about them precisely.

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Basic set operations are union (A ∪ B, elements in either set), intersection (A ∩ B, elements in both), and complement (A^c, elements not in A). These follow algebraic laws and are essential for working with relations and partitions.
 
+## How It's Best Learned
+Compute concrete examples by hand with A = {1, 2, 3, 4}, B = {3, 4, 5, 6} and universe U = {1, ..., 8}: find A ∪ B, A ∩ B, A^c and (A ∪ B)^c, then check that (A ∪ B)^c equals A^c ∩ B^c. Next, test the law A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) by shading both sides on a three-circle Venn diagram.
+
+## Common Misconceptions
+- Intersection distributes over union, but union does not distribute over intersection. (Both laws hold: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) as well as A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).)
+- If two sets share no elements, their intersection does not exist. (The intersection is the empty set ∅, which is a set like any other.)
+- The size of A ∪ B is |A| + |B|. (Elements in both sets are counted once, so for finite sets |A ∪ B| = |A| + |B| − |A ∩ B|; in the example above that is 4 + 4 − 2 = 6.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Basic set operations are union (A ∪ B, elements in either set), intersection (
   answer: 1
   explanation: "A ∩ B contains elements in both A and B simultaneously. Only 3 and 4 appear in both sets. Option A is A ∪ B (elements in either set). Option C is the symmetric difference (elements in one but not both). Option D would be the case if the sets shared no elements."
 
-- question: "For any sets A and B, the union A ∪ B usually contains strictly more elements than the intersection A ∩ B."
+- question: "For any sets A and B, the union A ∪ B contains strictly more elements than the intersection A ∩ B."
   type: true-false
   answer: false
   explanation: "If A = B, then A ∪ B = A ∩ B = A — they are identical and have the same number of elements. More generally, A ∪ B = A ∩ B if and only if A = B. The union is always at least as large as the intersection, but equality is possible."

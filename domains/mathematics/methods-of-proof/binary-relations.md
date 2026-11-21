@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A binary relation R on sets A and B is a subset of A × B, expressing relationships between elements. Relations have properties: reflexive (relates to itself), symmetric (mutual), transitive (chaining). These properties characterize equivalence and ordering relations.
 
+## How It's Best Learned
+Write a relation on a small set such as {1, 2, 3} as a list of pairs, then draw it as a directed graph with one arrow per pair. Read each property off the picture: reflexive means a loop at every node, symmetric means every arrow has a return arrow, and transitive means every two-step path has a direct arrow. Then test "divides" on {1, 2, 3, 4, 6} the same way.
+
+## Common Misconceptions
+- A relation has to follow some rule or formula. (Any subset of A × A is a relation on A, including the empty set and an arbitrary list of pairs.)
+- Reflexive means that some element is related to itself. (Reflexivity requires (a, a) ∈ R for every a in A, so a single missing loop breaks it.)
+- Symmetry and transitivity together force reflexivity. (An element that appears in no pair is never forced to relate to itself, so the empty relation on a nonempty set is symmetric and transitive but not reflexive.)
+
 ## Questions
 
 ```yaml

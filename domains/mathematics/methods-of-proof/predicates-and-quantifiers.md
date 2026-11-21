@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A predicate is a statement with variables whose truth depends on variable values. Quantifiers specify scope: ∀ (universal) means all values satisfy the predicate; ∃ (existential) means at least one does. These express mathematical theorems precisely.
 
+## How It's Best Learned
+Translate sentences between English and symbols in both directions, naming the domain each time, since ∃x (x² = 2) is true over ℝ and false over ℚ. Then read ∀x ∃y (y > x) and ∃y ∀x (y > x) over ℝ as games between two players: in the first, the ∀ player moves first; in the second, the ∃ player must commit first. Decide who wins each game.
+
+## Common Misconceptions
+- A predicate such as "x is prime" is true or false on its own. (It has no truth value until x is given a value or bound by a quantifier.)
+- The order of quantifiers does not affect the meaning. (∀x ∃y (y > x) is true over ℝ, while ∃y ∀x (y > x) is false, because no real number exceeds every real number.)
+- "Every prime greater than 2 is odd" can be written ∀x (Prime(x) ∧ x > 2 ∧ Odd(x)). (That formula claims every object in the domain is an odd prime greater than 2; the restriction needs an implication, ∀x ((Prime(x) ∧ x > 2) → Odd(x)).)
+
 ## Questions
 
 ```yaml

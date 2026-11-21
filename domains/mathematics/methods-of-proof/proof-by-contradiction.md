@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 In a proof by contradiction, we assume the negation of our goal and derive a contradiction (a statement that is both true and false). Since the assumption leads to an absurdity, the original statement must be true. This technique works for any statement, not just conditionals, making it versatile for goals that resist direct proof.
 
+## How It's Best Learned
+Work through the proof that √2 is irrational with each line labeled as assumption, deduction or contradiction. Then practice writing only the opening line for several goals; for "there is no largest prime," it is "Suppose there is a largest prime p." Finish by proving that √3 is irrational, which follows the same pattern with divisibility by 3 in place of evenness.
+
+## Common Misconceptions
+- To prove "if A then B" by contradiction, assume not-B and nothing else. (The negation of A → B is A ∧ ¬B, so the proof may use both A and ¬B.)
+- The contradiction has to take the form "P and not P." (Any statement known to be false will do, such as 0 = 1 or a clash with an assumption made earlier in the proof.)
+- If an attempt at a contradiction fails, the statement must be false. (A failed attempt shows only that this line of argument did not work; the statement may still be true.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ In a proof by contradiction, we assume the negation of our goal and derive a con
     - "Assume A ∧ ¬B (the hypothesis is true and the conclusion is false)"
     - "Assume ¬A ∧ ¬B (both hypothesis and conclusion are false)"
   answer: 2
-  explanation: "To prove 'if A then B' by contradiction, you assume the negation of the entire conditional. The negation of 'if A then B' is 'A and not-B' — not simply ¬B. Assuming only ¬B is a common error that proves something weaker or creates a circular argument. The proof then derives a contradiction from A ∧ ¬B, establishing that this combination is impossible, and therefore 'if A then B' must hold."
+  explanation: "To prove 'if A then B' by contradiction, you assume the negation of the entire conditional. The negation of 'if A then B' is 'A and not-B' — not simply ¬B. Assuming only ¬B is a common error: it throws away the hypothesis A, which the argument usually needs to reach a contradiction. The proof then derives a contradiction from A ∧ ¬B, establishing that this combination is impossible, and therefore 'if A then B' must hold."
 
 - question: "In the classic proof that √2 is irrational, the contradiction reached is:"
   type: multiple-choice
@@ -67,7 +75,7 @@ In a proof by contradiction, we assume the negation of our goal and derive a con
 
 - question: "Why must you negate the *entire* goal when setting up a proof by contradiction, and what goes wrong if you only negate part of it?"
   type: short-answer
-  answer: "You must negate the entire goal because the proof works by showing the negation leads to a contradiction — if you only negate part of the goal, you are assuming something different from 'the goal is false,' so any contradiction you derive doesn't establish the full original statement. For a conditional 'if A then B,' negating only B assumes 'not-B' without assuming A, which means contradictions you reach might depend on the absence of A rather than on A ∧ ¬B — proving a weaker or different result."
+  answer: "You must negate the entire goal because the proof works by showing the negation leads to a contradiction — if you only negate part of the goal, you are assuming something different from 'the goal is false,' so a contradiction you derive may not establish the full original statement. For a conditional 'if A then B,' the full negation is A ∧ ¬B; assuming only not-B throws away the hypothesis A, which the argument usually needs to reach a contradiction."
   explanation: "Logical hygiene here is essential. The proof's validity depends on the chain: (negation of goal) → contradiction → goal is true. If the negation is incomplete or incorrect, the chain breaks. Partial negations lead to proofs that feel valid but actually establish something other than the intended claim — a subtle error that can be difficult to spot after the fact."
 ```
 

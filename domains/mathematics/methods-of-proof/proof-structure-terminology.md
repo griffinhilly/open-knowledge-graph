@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A proof is a logical argument establishing a conclusion from accepted premises. Key terms include theorem (important true statement), lemma (auxiliary helper result), corollary (consequence of a theorem), and conjecture (unproven claim). Understanding proof structure—hypothesis, logical steps, and conclusion—is essential for reading and writing mathematical arguments clearly.
 
+## How It's Best Learned
+Rewrite theorems stated in plain language into explicit "if P, then Q" form and label P and Q. For example, "the sum of two odd integers is even" becomes "if m and n are odd integers, then m + n is even." Then take a short proof and mark the line where each hypothesis is used. If a hypothesis is never used, either the theorem holds without it or the proof has a gap.
+
+## Common Misconceptions
+- The hypothesis of a theorem is a guess, as in a science experiment. (In a proof, the hypothesis is the assumed P in "if P, then Q"; an unproved claim believed to be true is called a conjecture.)
+- Proving a theorem includes proving its hypothesis. (The proof assumes the hypothesis and shows that the conclusion follows; whether the hypothesis holds in a particular situation is a separate question.)
+- A conjecture checked in millions of cases has become a theorem. (It becomes a theorem when it is proved; numerical evidence alone does not settle it.)
+
 ## Questions
 
 ```yaml

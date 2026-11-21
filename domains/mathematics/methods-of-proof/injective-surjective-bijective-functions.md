@@ -21,7 +21,15 @@ status: validated
 # Injective, Surjective, and Bijective Functions
 
 ## Core Idea
-A function is injective (one-to-one) if different inputs map to different outputs. It is surjective (onto) if every element of the codomain is the range. A bijection is both injective and surjective, establishing a one-to-one correspondence between domain and codomain. Bijections are fundamental for comparing sizes of infinite sets.
+A function is injective (one-to-one) if different inputs map to different outputs. It is surjective (onto) if every element of the codomain is in the range. A bijection is both injective and surjective, establishing a one-to-one correspondence between domain and codomain. Bijections are fundamental for comparing sizes of infinite sets.
+
+## How It's Best Learned
+Draw arrow diagrams between small finite sets: trying maps {1, 2, 3} → {a, b, c, d} shows why none can be onto, and trying maps {1, 2, 3, 4} → {a, b, c} shows why none can be one-to-one. For real functions, use the two proof templates. For injectivity, assume f(a) = f(a′) and derive a = a′; for surjectivity, take an arbitrary b in the codomain and solve f(a) = b for a.
+
+## Common Misconceptions
+- Surjective means every input has an output. (Every function gives each input an output; surjectivity asks whether every element of the codomain is reached.)
+- Injective means each input goes to exactly one output. (That is part of being a function; injectivity says distinct inputs go to distinct outputs.)
+- A function that fails to be injective must be surjective, or the reverse. (The two properties are independent: n ↦ 2n on ℤ is injective but not surjective, and x² on ℝ → ℝ is neither.)
 
 ## Questions
 
@@ -44,14 +52,14 @@ A function is injective (one-to-one) if different inputs map to different output
     - "Any function from A to B that has an algebraically computable inverse formula"
     - "A function where every element of A is in the range of B"
   answer: 1
-  explanation: "A bijection is precisely the combination of injectivity (no collisions — distinct inputs map to distinct outputs) and surjectivity (no gaps — every codomain element is reached). This creates a perfect one-to-one pairing. Option A is tempting but wrong: |A| = |B| is true for finite sets with a bijection, but for infinite sets |A| = |B| is defined *by* the existence of a bijection, making it circular. Option C is wrong: some bijections (e.g., Cantor's pairing function) have inverses that aren't simple formulas."
+  explanation: "A bijection is precisely the combination of injectivity (no collisions — distinct inputs map to distinct outputs) and surjectivity (no gaps — every codomain element is reached). This creates a perfect one-to-one pairing. Option A is tempting but wrong: |A| = |B| is true for finite sets with a bijection, but for infinite sets |A| = |B| is defined *by* the existence of a bijection, making it circular. Option C is wrong: some bijections have inverses that aren't simple formulas."
 
 - question: "The function n ↦ 2n from ℤ to ℤ (mapping each integer to its double) is injective but not surjective."
   type: true-false
   answer: true
   explanation: "Injective: if 2m = 2n, then m = n — distinct inputs give distinct outputs. Not surjective: the odd integers (1, 3, 5, ...) are in the codomain ℤ but are never outputs of 2n. This illustrates that injectivity and surjectivity are independent properties: a function can have one without the other."
 
-- question: "A bijection between an infinite set and one of its proper subsets is impractical — it would violate the principle that a whole is greater than its parts."
+- question: "A bijection between an infinite set and one of its proper subsets is impossible — it would violate the principle that a whole is greater than its parts."
   type: true-false
   answer: false
   explanation: "This is false — and it is the defining counterintuitive feature of infinite sets. The function n ↦ 2n bijects ℤ with the even integers, a proper subset of ℤ. Dedekind used this property as the *definition* of an infinite set: a set is infinite if and only if it can be put into bijection with a proper subset of itself. The intuition that 'whole > part' holds for finite sets but breaks down for infinite ones."

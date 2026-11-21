@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Proofs are logical arguments establishing truth of statements using axioms and logical rules. Key terms: theorem (proven statement), axiom (assumed true), lemma (helper result), corollary (consequence), hypothesis and conclusion (if-then parts).
 
+## How It's Best Learned
+Take a short theorem and its proof from a textbook and annotate them: underline the hypothesis, box the conclusion, and label each line of the proof with its justification (definition, hypothesis, earlier result or algebra). Then go through one textbook section, note how each result is labeled, and explain what each lemma contributes to the theorem it supports.
+
+## Common Misconceptions
+- A lemma is a less certain kind of theorem. (A lemma is fully proved; the label reflects its supporting role, not its reliability.)
+- Axioms are statements proved so thoroughly that no one doubts them. (Axioms are accepted without proof as starting points; they are chosen, not derived.)
+- Showing that a statement works in many examples counts as a proof. (Examples can suggest a theorem, but a proof derives the conclusion from the hypothesis for every case the statement covers.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ Proofs are logical arguments establishing truth of statements using axioms and l
 - question: "In a direct proof of 'If P, then Q,' the mathematician begins by assuming Q is true and then derives P — this is the standard structure of a direct proof."
   type: true-false
   answer: false
-  explanation: "In a direct proof, you assume the hypothesis P and derive the conclusion Q. Assuming Q and deriving P is the structure of a proof by contrapositive (where you prove ¬P → ¬Q instead) or part of proof by contradiction. Reversing hypothesis and conclusion is a common beginner error — often confused with contrapositive reasoning. In a direct proof, the flow is always: start with P, apply logical steps, arrive at Q."
+  explanation: "In a direct proof, you assume the hypothesis P and derive the conclusion Q. Assuming Q and deriving P proves the converse Q → P, which is a different statement (the contrapositive is ¬Q → ¬P). Reversing hypothesis and conclusion is a common beginner error — often confused with contrapositive reasoning. In a direct proof, the flow is always: start with P, apply logical steps, arrive at Q."
 
 - question: "Why is writing a mathematical proof described as a 'communication to a reader' rather than just a chain of private reasoning, and what does this mean for how proofs should be structured?"
   type: short-answer

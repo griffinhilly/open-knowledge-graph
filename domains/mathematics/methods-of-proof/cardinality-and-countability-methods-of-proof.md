@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Cardinality measures set size via bijections: two sets have equal cardinality if a bijection exists between them. A set is countable if it has the same cardinality as ℕ. This enables precise reasoning about infinite sets.
 
+## How It's Best Learned
+Build explicit bijections before studying the diagonal argument: write out n ↦ 2n from ℕ onto the even naturals, and the listing 0, 1, −1, 2, −2, ... of ℤ, then give a formula for the second. Next, run the diagonal construction by hand on a list of five decimals, replacing each diagonal digit with 5 (or with 4 if it is already 5). Confirm the new number differs from every row.
+
+## Common Misconceptions
+- A proper subset has to be smaller than the whole set. (That holds for finite sets, but n ↦ 2n is a bijection from ℕ onto the even naturals, so an infinite set can match a proper subset of itself.)
+- Because the rationals are dense, there must be uncountably many of them. (Density is about order, not size; the fractions p/q can be listed by a zigzag through a grid, so ℚ is countable.)
+- In the diagonal argument, any change to each diagonal digit works. (Some reals have two decimal forms, such as 0.1999... = 0.2000..., so a careful version picks replacement digits other than 0 and 9.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +78,4 @@ A set is **countably infinite** if a bijection exists between it and the natural
 
 Yet not all infinite sets are countable. The real numbers ℝ are **uncountable** — their cardinality, denoted **c**, is strictly greater than ℵ₀ (the cardinality of ℕ). Cantor's diagonal proof demonstrates this directly. Suppose you claim to have a list r₁, r₂, r₃, ... covering every real in [0, 1]. Construct a new number by taking the nth decimal digit of rₙ and changing it. This new number differs from every rₙ in at least one position, so it cannot appear on the list — contradicting completeness. Any list misses a real; therefore no bijection between ℕ and ℝ exists. Notice that the proof is constructive: it shows you exactly how to find the missing element given any purported bijection.
 
-The argument generalizes: the **power set** P(A) always has strictly greater cardinality than A, for any set A. This means there is no "largest" infinity — there is an unending hierarchy ℵ₀ < c < P(c) < .... In proof work, cardinality arguments appear in two modes. Constructively, you exhibit a bijection to establish equality of size (e.g., show that an odd natural number corresponds bijectively to every natural number). By contradiction, you assume a bijection exists and derive a diagonalization contradiction to prove no such bijection can exist — as with ℝ. Recognizing which mode applies is a core skill in reasoning about infinite sets.
+The argument generalizes: the **power set** P(A) always has strictly greater cardinality than A, for any set A. This means there is no "largest" infinity — there is an unending hierarchy ℵ₀ < c < |P(ℝ)| < .... In proof work, cardinality arguments appear in two modes. Constructively, you exhibit a bijection to establish equality of size (e.g., show that the odd natural numbers correspond bijectively to the natural numbers). By contradiction, you assume a bijection exists and derive a diagonalization contradiction to prove no such bijection can exist — as with ℝ. Recognizing which mode applies is a core skill in reasoning about infinite sets.

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A function f: A → B is injective (one-to-one) if distinct inputs give distinct outputs; surjective (onto) if every element of B is mapped to; bijective if both. Bijections establish correspondences and are essential for comparing cardinalities.
 
+## How It's Best Learned
+Fill a two-by-two table (injective or not, surjective or not) with one example per cell, using maps from ℕ = {0, 1, 2, ...} to itself: n ↦ n, n ↦ n + 1, n ↦ ⌊n/2⌋ and the constant map n ↦ 0. Justify each placement with a short proof or a counterexample. Then change only the codomain of n ↦ n + 1 to {1, 2, 3, ...} and see which cell it moves to.
+
+## Common Misconceptions
+- If finite sets A and B have the same size, every function from A to B is a bijection. (A constant map from {1, 2} to {a, b} is neither injective nor surjective. What equal finite sizes guarantee is that a function between the sets is injective exactly when it is surjective.)
+- To prove injectivity, show that each input gives one output. (Every function does that; injectivity requires that f(a₁) = f(a₂) force a₁ = a₂.)
+- An injective function that is not surjective has no inverse of any kind. (Restricting its codomain to its range gives a bijection, which has an inverse defined on the range.)
+
 ## Questions
 
 ```yaml

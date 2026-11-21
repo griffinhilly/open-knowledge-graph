@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 To disprove a universal statement 'For all x, P(x)', we need only find a single counterexample where P(x) is false. A counterexample is a concrete instance proving the statement false. Disproofs by counterexample are often simpler than constructing positive proofs and are the primary tool for showing that conjectures are false.
 
+## How It's Best Learned
+Practice on short false claims, naming the domain and predicate first. Two good starters are "n² + n + 41 is prime for every natural number n," which fails at n = 40 because the value is 1681 = 41², and "if a divides bc, then a divides b or a divides c," which fails for a = 6, b = 2, c = 3. Check that each candidate meets the hypothesis and breaks the conclusion.
+
+## Common Misconceptions
+- Many confirming cases add up to something close to a proof. (No number of checked cases proves a universal claim: n² + n + 41 is prime for n = 0 through 39 and still fails at n = 40.)
+- An edge case such as 0 or the empty set is too trivial to count as a counterexample. (Any element of the domain that makes the predicate false disproves the universal claim, and edge cases are often where claims fail.)
+- A counterexample can come from outside the stated domain. (The candidate has to satisfy every hypothesis of the claim, so a negative number cannot refute a claim about positive integers.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ To disprove a universal statement 'For all x, P(x)', we need only find a single 
   answer: 1
   explanation: "Counterexamples are diagnostic tools, not just destroyers. If the counterexample exploits a boundary or degenerate case, it suggests the conjecture can be saved by restricting the domain. If it is generic, the conjecture is fundamentally wrong. In either case, the counterexample reveals exactly where truth ends and falsity begins — pointing toward the correct, restricted statement worth proving."
 
-- question: "To disprove 'Most prime numbers are odd,' you need to show that infinitely many even primes exist."
+- question: "To disprove 'All prime numbers are odd,' you need to show that infinitely many even primes exist."
   type: true-false
   answer: false
   explanation: "One counterexample is logically complete. The prime 2 is even, and that single case immediately refutes the universal claim. Gathering more even primes would be redundant — the disproof is finished the moment you exhibit one case where the predicate fails. The logical negation of 'For all primes p, p is odd' is 'There exists a prime p that is even,' and 2 proves the existential."

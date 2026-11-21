@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A conditional statement 'If P, then Q' (P → Q) is false only when P is true and Q is false; otherwise it is true. A biconditional 'P if and only if Q' (P ↔ Q) is true when both statements have the same truth value. Understanding the contrapositive—'If not Q then not P'—is crucial: it is logically equivalent to the original conditional.
 
+## How It's Best Learned
+Write the four-row truth table for P → Q and attach a promise to it, such as "If you score 90, you get an A," then ask in which row the promise is broken. Next, take a true theorem like "if n is divisible by 4, then n is even" and write its converse, inverse and contrapositive. Test each one with n = 6 to see which of them fail.
+
+## Common Misconceptions
+- A conditional with a false hypothesis is false, or has no truth value. (P → Q is false in one case only, P true and Q false; when P is false the conditional is true.)
+- "If P then Q" and "if Q then P" say the same thing. (The converse can fail while the original holds: every multiple of 4 is even, but 6 is even and not a multiple of 4.)
+- "P only if Q" means Q → P. (It means P → Q: P can hold only when Q holds.)
+- Proving one direction is enough to establish "P if and only if Q." (A biconditional needs both P → Q and Q → P.)
+
 ## Questions
 
 ```yaml

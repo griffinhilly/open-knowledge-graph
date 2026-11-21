@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The Cartesian product A × B is the set of all ordered pairs (a, b) with a ∈ A and b ∈ B. A relation from A to B is any subset of A × B, formalizing correspondence between elements. Relations are the foundation for functions, equivalence, and order, making them central to mathematical structure.
 
+## How It's Best Learned
+Take A = {1, 2} and B = {x, y}, write the four pairs of A × B, and then list every subset of that set of pairs. There are 2⁴ = 16 subsets, and each one is a relation from A to B. Mark the ones in which each element of A appears exactly once as a first coordinate: those 4 are the functions, a small special case.
+
+## Common Misconceptions
+- A relation from A to B has to pair every element of A with something. (Any subset of A × B is a relation, including the empty set; requiring each element of A to appear exactly once is what makes a relation a function.)
+- A relation needs a formula or a rule behind it. (A relation is a set of ordered pairs, so an arbitrary list such as {(1, y), (2, x)} qualifies.)
+- If (a, b) is in a relation, then b is related to a as well. (Pairs are ordered: (a, b) ∈ R says a is related to b, and reversing every pair gives the inverse relation R⁻¹ ⊆ B × A, which in general differs from R.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ The Cartesian product A × B is the set of all ordered pairs (a, b) with a ∈ A
 - question: "The Cartesian product A × B and the Cartesian product B × A contain exactly the same ordered pairs."
   type: true-false
   answer: false
-  explanation: "Ordered pairs are sensitive to order: (a, b) and (b, a) are different elements unless a = b. So A × B = {(a, b) : a ∈ A, b ∈ B} and B × A = {(b, a) : b ∈ B, a ∈ A} are different sets whenever A ≠ B. For example, if A = {1} and B = {x}, then A × B = {(1, x)} but B × A = {(x, 1)}. The word 'ordered' in 'ordered pair' is doing real mathematical work here."
+  explanation: "Ordered pairs are sensitive to order: (a, b) and (b, a) are different elements unless a = b. So A × B = {(a, b) : a ∈ A, b ∈ B} and B × A = {(b, a) : b ∈ B, a ∈ A} are different sets whenever A ≠ B and neither set is empty. For example, if A = {1} and B = {x}, then A × B = {(1, x)} but B × A = {(x, 1)}. The word 'ordered' in 'ordered pair' is doing real mathematical work here."
 
 - question: "Why does defining a relation as a subset of a Cartesian product unify concepts like 'less than,' 'divides,' and 'is a function of' under a single mathematical framework?"
   type: short-answer
