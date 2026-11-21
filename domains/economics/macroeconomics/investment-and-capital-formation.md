@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Investment I depends on the expected present value of capital's future returns relative to its cost. A lower interest rate makes capital more valuable, increasing desired investment. Firms compare the marginal product of capital to the user cost of capital (which includes interest rates, depreciation, and taxes). Investment is more volatile than consumption because it is forward-looking and sensitive to expectations and interest rates.
 
+## How It's Best Learned
+Price a machine's yearly cost and compare it with what it produces. A $10,000 machine with a 4% real interest rate and 10% depreciation has a user cost of $1,400 a year; if it adds $1,500 of output a year, it is worth buying. At a 6% rate the cost becomes $1,600, and the same machine no longer pays. Then add a second and third machine with falling marginal output to find the desired capital stock.
+
+## Common Misconceptions
+- In macroeconomics, buying stocks or bonds counts as investment. (Investment here means spending on new capital goods, housing and inventories; buying an existing financial asset changes ownership without adding capital.)
+- The user cost of capital is just the interest rate. (It also includes depreciation and taxes, so long-lived and short-lived equipment face different costs at the same interest rate.)
+- Firms that pay for capital out of their own cash are unaffected by interest rates. (Retained earnings could earn the market rate elsewhere, so the interest rate is still an opportunity cost.)
+- Investment is a small share of GDP, so it matters little in recessions. (Its share is modest, but it swings far more than consumption, so it can account for a large part of the fall in GDP during downturns.)
+
 ## Questions
 
 ```yaml

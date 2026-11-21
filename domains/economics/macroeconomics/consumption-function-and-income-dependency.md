@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The consumption function describes how aggregate household consumption depends primarily on disposable income (current and expected future), along with wealth, interest rates, and confidence. Keynes posited that the marginal propensity to consume (the share of additional income spent) is less than one and stable over time, making consumption a predictable component of aggregate demand.
 
+## How It's Best Learned
+Draw C = 200 + 0.75Y_d next to the 45-degree line and fill a short table for Y_d = 0, 400, 800 and 1,200. Consumption equals income at Y_d = 800, and saving is positive above that point. Then compare the slope (the MPC, 0.75) with the ratio C/Y_d at each income: it falls from 1.25 to 1.0 to about 0.92, so the average propensity to consume drops as income rises.
+
+## Common Misconceptions
+- The MPC is the share of total income that households spend. (That share is the average propensity to consume, C/Y_d. The MPC is the share of an extra dollar that is spent, which is the slope of the function.)
+- Consumption depends on total income before taxes. (The function uses disposable income, so a tax change affects consumption through after-tax income.)
+- A movement along the consumption function and a shift of it are the same thing. (A change in disposable income moves along the line; a change in wealth, interest rates, confidence or expected future income shifts the whole line.)
+- With an MPC of 0.8, a household given $100 more spends $80 more in every case. (That is the simple Keynesian prediction. Forward-looking theories predict a smaller response when households expect the gain to be temporary.)
+
 ## Questions
 
 ```yaml

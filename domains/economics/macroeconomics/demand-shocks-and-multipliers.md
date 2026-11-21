@@ -26,7 +26,15 @@ status: validated
 # Demand Shocks and the Multiplier Mechanism
 
 ## Core Idea
-When demand increases (e.g., from higher government spending), output initially rises more than the initial shock due to the multiplier effect: additional income from the initial increase generates further consumption and investment. The size of the multiplier depends on the marginal propensity to consume, tax rates, and the openness of the economy. Multipliers are typically 1.5 to 2 in developed economies, but can vary with the state of the business cycle and interest rate response.
+When demand increases (e.g., from higher government spending), output initially rises more than the initial shock due to the multiplier effect: additional income from the initial increase generates further consumption and investment. The size of the multiplier depends on the marginal propensity to consume, tax rates, and the openness of the economy. Estimated multipliers vary widely, from below 1 to above 2, with the state of the business cycle and the interest rate response.
+
+## How It's Best Learned
+Build the spending rounds in a spreadsheet for a $100 injection. With an MPC of 0.8, a 25% tax rate and an import share of 0.15, each round passes on 0.8 × 0.75 − 0.15 = 0.45 of the one before, so the total approaches 100/0.55 ≈ $182. In the no-leakage case 0.8 passes on and the total is $500. The first case gets 90% of the way in 3 rounds; the second needs 11.
+
+## Common Misconceptions
+- The multiplier is one fixed number for a given country. (It depends on leakages, the amount of slack and how the central bank responds, so estimates differ across periods and conditions.)
+- All rounds of the multiplier happen at once. (Each round takes time as income is received and spent, so the effect builds over time rather than appearing immediately.)
+- Only government spending has a multiplier. (Any autonomous change in spending, such as a fall in investment or exports, sets off the same rounds of lost income and lower spending.)
 
 ## Questions
 
@@ -64,7 +72,7 @@ When demand increases (e.g., from higher government spending), output initially 
 - question: "Why does a demand shock produce a total output increase larger than the initial injection, and what prevents real-world multipliers from reaching the 1/(1 − MPC) prediction?"
   type: short-answer
   answer: "Each dollar of new spending becomes income for someone else, who spends a fraction MPC of it, generating more income, which generates more spending — a geometric series summing to 1/(1−MPC) times the original injection. Real-world multipliers fall short because of leakages: taxes reduce disposable income available for spending, imports divert spending to foreign workers, and crowding out (higher interest rates from government borrowing) reduces private investment, partially offsetting the stimulus."
-  explanation: "The core mechanism is an income-consumption feedback loop. The formula 1/(1−MPC) captures the closed-economy, no-tax, no-crowding-out ideal. Each leakage — taxes, imports, interest-rate effects — reduces the effective MPC in each spending round, shrinking the geometric series and thus the total multiplier. Understanding that the multiplier is a propagation process (not a magic amplifier) makes it clear why real-world estimates cluster around 1.5–2 rather than 5."
+  explanation: "The core mechanism is an income-consumption feedback loop. The formula 1/(1−MPC) captures the closed-economy, no-tax, no-crowding-out ideal. Each leakage — taxes, imports, interest-rate effects — reduces the effective MPC in each spending round, shrinking the geometric series and thus the total multiplier. Understanding that the multiplier is a propagation process (not a magic amplifier) makes it clear why real-world estimates fall far below 5."
 ```
 
 ## Explainer

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The current account is the balance of goods and services trade plus net income from abroad plus transfers. A current account deficit means the country is importing more than it exports and receiving net financial inflows to finance the gap. Current account deficits are not inherently problematic if they reflect strong investment returns or temporary shocks, but persistent deficits raise questions about sustainability and competitiveness.
 
+## How It's Best Learned
+Set up a national accounts table with Y = 1,000, C = 650, I = 250 and G = 150. Spending exceeds income by 50, so net exports are −50, and national saving (Y − C − G = 200) falls 50 short of investment. Then raise investment by 50 in one version and consumption by 50 in another: both widen the deficit to 100, but only the first adds capital that can earn the repayment.
+
+## Common Misconceptions
+- A current account deficit is the same as a trade deficit. (The trade balance is usually the largest part, but the current account also includes net primary income, such as interest and dividends, and net transfers such as remittances.)
+- A current account deficit is money draining out of the economy. (The deficit is matched by foreign purchases of domestic assets or lending to residents, so it is a form of borrowing.)
+- A current account surplus shows that a country is economically stronger. (A surplus means national saving exceeds domestic investment; it can reflect weak domestic investment rather than competitiveness.)
+- Tariffs on imports will reliably close the deficit. (The deficit equals investment minus national saving, so a tariff narrows it only if it changes saving or investment; exchange-rate moves and lower exports can offset much of the import cut.)
+
 ## Questions
 
 ```yaml

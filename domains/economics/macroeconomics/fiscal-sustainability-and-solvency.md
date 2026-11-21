@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A government is fiscally sustainable if the present value of its current and future revenues equals the present value of current and future spending plus existing debt. Unsustainable deficits eventually force painful adjustments: higher taxes, spending cuts, inflation (if the central bank accommodates), or default. Assessing sustainability requires long-term budget projections and assumptions about demographic trends, growth, and interest rates.
 
+## How It's Best Learned
+Compute the primary balance that holds the debt ratio steady, roughly (r − g) × b, for a few cases. Debt of 100% of GDP with r = 4% and g = 2% needs a primary surplus of about 2% of GDP; debt of 120% with r = 2% and g = 3% allows a primary deficit of about 1.2%. Raise r to 4% in the second case and the required balance becomes a surplus of about 1.2%. Then match each result to the adjustment options in the Explainer.
+
+## Common Misconceptions
+- A debt ratio above a fixed threshold, such as 60% of GDP, means a government is insolvent. (No single threshold separates solvent from insolvent; the answer depends on r − g, the path of primary balances and the government's capacity to raise revenue.)
+- Solvency and liquidity are the same thing. (A solvent government can still face a crisis if lenders refuse to roll over maturing debt; a lender-of-last-resort backstop can resolve that without changing long-run solvency.)
+- Sustainability can be judged from this year's budget. (It depends on future primary balances, growth and interest rates, so assessments rest on long-run projections that carry wide uncertainty.)
+- A government that borrows in its own currency can never face fiscal limits. (It can avoid outright default by creating money, but heavy reliance on that route risks inflation, which is itself one of the forms of adjustment.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ A government is fiscally sustainable if the present value of its current and fut
 
 - question: "Why is the comparison of r and g (interest rate minus growth rate) the primary diagnostic for fiscal sustainability rather than the absolute level of debt or the size of the current deficit?"
   type: short-answer
-  answer: "Fiscal sustainability is fundamentally a question about debt dynamics over time, not a snapshot comparison. The debt-to-GDP ratio evolves according to: Δ(D/Y) ≈ (r − g)(D/Y) − primary surplus/Y. When r < g, the (r − g) term is negative, which means debt compounds more slowly than the economy grows — even a primary deficit leaves the ratio trending downward. When r > g, every dollar of debt compounds faster than the tax base grows, creating explosive dynamics that require primary surpluses to counteract. The absolute debt level matters only in proportion to this dynamic: a 120% debt ratio is benign with r − g = −1%, dangerous with r − g = +4%. The current deficit similarly says nothing about sustainability without knowing the long-run r − g environment."
+  answer: "Fiscal sustainability is fundamentally a question about debt dynamics over time, not a snapshot comparison. The debt-to-GDP ratio evolves according to: Δ(D/Y) ≈ (r − g)(D/Y) − primary surplus/Y. When r < g, the (r − g) term is negative, which means debt compounds more slowly than the economy grows — even a primary deficit leaves the ratio falling, as long as the deficit is smaller than (g − r) times the debt ratio. When r > g, every dollar of debt compounds faster than the tax base grows, creating explosive dynamics that require primary surpluses to counteract. The absolute debt level matters only in proportion to this dynamic: a 120% debt ratio is benign with r − g = −1%, dangerous with r − g = +4%. The current deficit similarly says nothing about sustainability without knowing the long-run r − g environment."
   explanation: "This is why standard fiscal rules based on deficit-to-GDP or debt-to-GDP thresholds (like the EU's 3% and 60% rules) are theoretically unsatisfying: they fix on static levels rather than the dynamic forces that actually determine whether a debt path converges or diverges. The r − g comparison gives the correct analytical foundation, even though projecting it 30–50 years into the future involves large uncertainty about future growth rates and interest rates."
 ```
 

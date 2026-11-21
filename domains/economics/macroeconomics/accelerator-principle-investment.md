@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The accelerator principle states that investment depends on the change in output, not the level of output. Firms expand their capital stock when demand is rising (accelerating), but cut investment sharply during slowdowns. This creates an amplification mechanism: a small deceleration in output growth triggers a large drop in investment, magnifying the downturn.
 
+## How It's Best Learned
+Build a table with a capital-output ratio of 2 and output of 100, 110, 120, 125, 125 over five years. Desired capital is 200, 220, 240, 250, 250, so net investment in years 2 to 5 runs 20, 20, 10, 0. Plot output and net investment together: output never falls, yet investment drops to zero. Then add 10% depreciation to see gross investment stay positive.
+
+## Common Misconceptions
+- If output is still growing, investment must be rising too. (Under the accelerator, net investment tracks the size of the output increase. When growth slows, net investment falls even though output keeps rising.)
+- When net investment reaches zero, firms stop buying capital goods. (Firms still replace worn-out capital, so gross investment stays positive at roughly the rate of depreciation.)
+- The accelerator says firms close the gap to their desired capital stock right away. (The simple version assumes this, but adjustment costs, financing limits and uncertainty lead firms to adjust in steps; flexible accelerator models describe this partial adjustment.)
+- The accelerator replaces the interest rate as a driver of investment. (It adds a demand-growth channel. The cost of capital still affects how much capital firms want per unit of output.)
+
 ## Questions
 
 ```yaml

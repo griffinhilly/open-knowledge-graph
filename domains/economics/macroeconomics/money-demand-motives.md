@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Agents demand money for three motives: transactions (to facilitate exchange), precautionary (to handle unexpected needs), and speculative (to take advantage of expected changes in asset prices). The transactions and precautionary demands increase with income, while speculative demand depends on interest rates and expectations of future interest rate movements. The aggregate money demand function M_d/P = L(Y, i) is increasing in output and decreasing in the nominal interest rate.
 
+## How It's Best Learned
+Put numbers on two motives. A worker paid $3,000 a month who spends it evenly holds $1,500 on average; paid twice a month, the average is $750, so payment timing changes transactions demand. For the speculative motive, price a bond paying $50 a year forever: it is worth $1,000 at 5% and $800 at 6.25%, so a holder who expects that rise faces a $200 loss against a $50 coupon and prefers cash.
+
+## Common Misconceptions
+- Money demand means how much money people would like to have. (It means how much of a given wealth people choose to hold as money rather than as bonds or other assets.)
+- Higher interest rates make holding money more attractive. (Money pays little or no interest, so higher rates raise the cost of holding it and reduce the amount demanded.)
+- Only the speculative motive responds to interest rates. (Inventory models of cash holding, such as Baumol–Tobin, imply that people keep smaller average transaction balances when interest rates are higher.)
+- Money demand is a fixed nominal amount. (The function is written for real balances, so if the price level doubles, the nominal money people want roughly doubles at the same output and interest rate.)
+
 ## Questions
 
 ```yaml

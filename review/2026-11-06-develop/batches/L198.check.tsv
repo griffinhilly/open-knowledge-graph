@@ -1,0 +1,94 @@
+domains/economics/macroeconomics/accelerator-principle-investment.md	how	4	0	ok
+domains/economics/macroeconomics/accelerator-principle-investment.md	mis	8	0	ok
+domains/economics/macroeconomics/automatic-stabilizers-fiscal-tools.md	how	3	0	ok
+domains/economics/macroeconomics/automatic-stabilizers-fiscal-tools.md	mis	8	0	ok
+domains/economics/macroeconomics/capital-flows-and-financial-account.md	how	2	0	ok
+domains/economics/macroeconomics/capital-flows-and-financial-account.md	mis	6	0	ok
+domains/economics/macroeconomics/capital-flows-and-financial-account.md	old:q:0:explanation	1	0	ok	left as is: "Options A, C, and D are specific channels" is loose (D is not a financing channel) and CA + FA = 0 omits the capital account and errors and omissions; simplification, not certain enough to edit
+domains/economics/macroeconomics/consumption-determinants-and-function.md	how	4	0	ok
+domains/economics/macroeconomics/consumption-determinants-and-function.md	mis	8	0	ok
+domains/economics/macroeconomics/consumption-function-and-income-dependency.md	how	4	0	ok
+domains/economics/macroeconomics/consumption-function-and-income-dependency.md	mis	8	0	ok
+domains/economics/macroeconomics/covered-and-uncovered-interest-parity.md	how	4	0	ok
+domains/economics/macroeconomics/covered-and-uncovered-interest-parity.md	mis	6	0	ok
+domains/economics/macroeconomics/crowding-out-and-fiscal-effects.md	how	5	0	ok
+domains/economics/macroeconomics/crowding-out-and-fiscal-effects.md	mis	6	0	ok
+domains/economics/macroeconomics/current-account-and-external-balance.md	how	4	0	ok
+domains/economics/macroeconomics/current-account-and-external-balance.md	mis	8	1	fixed	bullet 1: "The trade balance is the largest part" stated without qualifier; false for e.g. Japan, where the primary income surplus exceeds the trade balance; now "usually the largest part"
+domains/economics/macroeconomics/current-account-sustainability-intertemporal.md	how	4	1	fixed	"end new lending in year 5 ... surplus near 2% of GDP" holds only for the r = 2%, g = 5% country (debt ~96% of GDP); the r = 4%, g = 1% country would need ~5%; now names the first country
+domains/economics/macroeconomics/current-account-sustainability-intertemporal.md	mis	6	0	ok
+domains/economics/macroeconomics/current-account-sustainability-intertemporal.md	old:core-idea	1	1	fixed	g > r with a persistent deficit makes the debt ratio converge to a finite level, not shrink; "shrink" replaced with "level off instead of growing without limit" (writer flag)
+domains/economics/macroeconomics/current-account-sustainability-intertemporal.md	old:q:0	1	1	fixed	option B text and explanation said the ratio "shrinks over time" with a persistent deficit; now "levels off"; keyed answer unchanged (writer flag)
+domains/economics/macroeconomics/current-account-sustainability-intertemporal.md	old:explainer	2	2	fixed	para 3 "persistent deficit will cause the debt ratio to shrink" now "converges to a finite level (falls only if it starts above it)"; para 1 "capital account surplus" now "financial account surplus" (writer flag)
+domains/economics/macroeconomics/deflation-dynamics-and-zero-bound.md	how	4	0	ok
+domains/economics/macroeconomics/deflation-dynamics-and-zero-bound.md	mis	8	0	ok
+domains/economics/macroeconomics/demand-shocks-and-multipliers.md	how	4	0	ok
+domains/economics/macroeconomics/demand-shocks-and-multipliers.md	mis	6	0	ok
+domains/economics/macroeconomics/demand-shocks-and-multipliers.md	old:core-idea	1	1	fixed	"Multipliers are typically 1.5 to 2" stated as settled; contradicts own Explainer (below 1 to above 2); now "estimates vary widely, from below 1 to above 2" (writer flag)
+domains/economics/macroeconomics/demand-shocks-and-multipliers.md	old:q:4:explanation	1	1	fixed	"real-world estimates cluster around 1.5–2 rather than 5" now "fall far below 5" (writer flag)
+domains/economics/macroeconomics/discretionary-fiscal-policy-decisions.md	how	2	0	ok
+domains/economics/macroeconomics/discretionary-fiscal-policy-decisions.md	mis	8	0	ok
+domains/economics/macroeconomics/discretionary-fiscal-policy-decisions.md	old:explainer	1	1	fixed	"2008-style recession ... arrive in 2010 ... contributing to inflationary pressure" misdescribes the real case (US unemployment ~9.6%, low inflation in 2010); made generic (writer flag)
+domains/economics/macroeconomics/exchange-rate-regimes-and-monetary-policy.md	how	2	0	ok
+domains/economics/macroeconomics/exchange-rate-regimes-and-monetary-policy.md	mis	8	0	ok
+domains/economics/macroeconomics/expectations-augmented-phillips-curve-modern.md	how	3	0	ok
+domains/economics/macroeconomics/expectations-augmented-phillips-curve-modern.md	mis	8	0	ok
+domains/economics/macroeconomics/expectations-augmented-phillips-curve-modern.md	old:q:0	1	0	ok	left as is: key "both inflation and unemployment rise" is ambiguous (ever-rising inflation with u held low vs. u returning to u*); standard textbook reading defensible
+domains/economics/macroeconomics/fiscal-sustainability-and-solvency.md	how	4	0	ok
+domains/economics/macroeconomics/fiscal-sustainability-and-solvency.md	mis	8	0	ok
+domains/economics/macroeconomics/fiscal-sustainability-and-solvency.md	old:q:4:answer	1	1	fixed	"when r < g ... even a primary deficit leaves the ratio trending downward" false in general; ratio falls only while the primary deficit is below (g − r) × debt ratio (writer flag)
+domains/economics/macroeconomics/government-deficit-and-debt-dynamics.md	how	4	0	ok
+domains/economics/macroeconomics/government-deficit-and-debt-dynamics.md	mis	8	0	ok
+domains/economics/macroeconomics/government-deficit-and-debt-dynamics.md	old:core-idea	1	1	fixed	formula "debt next year = debt × (1 + i) + deficit" was labelled the ratio and double-counted interest; now "The debt stock evolves ... + primary deficit" (writer flag)
+domains/economics/macroeconomics/government-deficit-and-debt-dynamics.md	old:q:2:explanation	1	1	fixed	"balanced budget and stable debt are only the same when r = g" wrong: overall balance fixes the debt stock so the ratio falls with nominal growth; it is a zero primary balance that holds it steady when r = g (writer flag)
+domains/economics/macroeconomics/growth-accounting-decomposition.md	how	5	0	ok
+domains/economics/macroeconomics/growth-accounting-decomposition.md	mis	6	0	ok
+domains/economics/macroeconomics/growth-accounting-decomposition.md	old:q:2:question	1	1	fixed	typo "doubles most its factor inputs" now "doubles all its factor inputs" (explanation assumes all inputs double) (writer flag)
+domains/economics/macroeconomics/growth-accounting-decomposition.md	old:explainer	1	0	ok	left as is: "even there, TFP ultimately drove convergence" (South Korea, Taiwan) is contested (Young 1995 attributes most growth to accumulation); not certain enough to edit
+domains/economics/macroeconomics/hyperinflation-and-money-dynamics.md	how	3	0	ok
+domains/economics/macroeconomics/hyperinflation-and-money-dynamics.md	mis	8	0	ok
+domains/economics/macroeconomics/hyperinflation-and-money-dynamics.md	old:explainer	2	2	fixed	at 50% monthly inflation cash loses 1 − 1/1.5 = one third of its value per month, not half; both "50% of its value monthly" and "loses half its value monthly" corrected (writer flag)
+domains/economics/macroeconomics/inflation-dynamics-and-persistence.md	mis	6	0	ok	section sits after Explainer (placement left to commit script)
+domains/economics/macroeconomics/inflation-dynamics-and-persistence.md	old:explainer	2	2	fixed	Volcker did not convince the public of "2% inflation" (no 2% target until 2012; inflation settled ~3–4%), now "low inflation"; "holding it there" removed (unemployment peaked 10.8% and stayed above 10% for under a year) (writer flag)
+domains/economics/macroeconomics/inflation-dynamics-and-persistence.md	old:q:1:explanation	1	1	fixed	"driving unemployment to nearly 11% and holding it there for years" false; "and holding it there for years" removed (writer flag)
+domains/economics/macroeconomics/inflation-dynamics-and-persistence.md	old:q:4:answer	1	1	fixed	"nearly 11% unemployment for years" now "unemployment peaking near 11%" (writer flag)
+domains/economics/macroeconomics/inflation-dynamics-and-persistence.md	old:q:1	1	0	ok	left as is: stem "rather than simply announcing a new 2% inflation target" reads as a counterfactual, not a claim the Fed had one
+domains/economics/macroeconomics/inflation-expectations-formation.md	how	3	0	ok
+domains/economics/macroeconomics/inflation-expectations-formation.md	mis	8	0	ok
+domains/economics/macroeconomics/inflation-expectations-formation.md	old:explainer	1	1	fixed	policy ineffectiveness was attributed to rational expectations alone; it needs flexible prices too (with sticky prices systematic policy has real effects); qualified (writer flag)
+domains/economics/macroeconomics/inflation-expectations-formation.md	old:q:3:question	1	1	fixed	garbled "correctly predict the future in most period, leaving no room for forecast errors" now "in every period" (own find; same "all/every"→"most" corruption as growth-accounting Q2)
+domains/economics/macroeconomics/inflation-expectations-formation.md	old:core-idea	1	0	ok	left as is: calling π^e = π_{-1} "adaptive expectations" is the naive special case but is common textbook usage
+domains/economics/macroeconomics/investment-and-capital-formation.md	how	3	0	ok
+domains/economics/macroeconomics/investment-and-capital-formation.md	mis	8	0	ok
+domains/economics/macroeconomics/investment-demand-and-interest-rates.md	how	3	0	ok
+domains/economics/macroeconomics/investment-demand-and-interest-rates.md	mis	6	0	ok
+domains/economics/macroeconomics/investment-demand-and-interest-rates.md	old:explainer	1	1	fixed	PV of $12,000 for 10 years at 3% is ~$102,360, not "$102,200"; now "$102,400" (writer flag)
+domains/economics/macroeconomics/labor-force-participation-macro.md	how	6	0	ok
+domains/economics/macroeconomics/labor-force-participation-macro.md	mis	6	0	ok
+domains/economics/macroeconomics/labor-force-participation-macro.md	old:q:1:question	1	1	fixed	impossible premise (55+ share rises "while every other age group's share stays constant"; shares sum to 100%) removed; key still holds because 55+ has the lowest participation (writer flag)
+domains/economics/macroeconomics/labor-force-participation-macro.md	old:q:3:explanation	1	0	ok	left as is: discouraged workers "captured ... in the LFPR" is loose (they lower it as non-participants) but readable as true
+domains/economics/macroeconomics/loanable-funds-equilibrium.md	how	2	0	ok
+domains/economics/macroeconomics/loanable-funds-equilibrium.md	mis	6	0	ok
+domains/economics/macroeconomics/monetary-base-and-money-creation.md	how	3	0	ok
+domains/economics/macroeconomics/monetary-base-and-money-creation.md	mis	6	0	ok
+domains/economics/macroeconomics/monetary-base-and-money-creation.md	old:core-idea	1	1	fixed	listed "changing reserve requirements" as a way to expand the base; own Explainer and Q1 say it changes the multiplier, not the base; corrected (writer flag)
+domains/economics/macroeconomics/monetary-base-and-money-creation.md	old:explainer	1	0	ok	left as is: "keeps a fraction as reserves and lends the rest" is the textbook simplification of deposit creation
+domains/economics/macroeconomics/money-demand-motives.md	how	4	0	ok
+domains/economics/macroeconomics/money-demand-motives.md	mis	8	0	ok	bullet 3 (Baumol–Tobin interest sensitivity of transaction balances) refines Q4's "instead" framing; correct, so kept
+domains/economics/macroeconomics/money-demand-motives.md	old:q:4:answer	1	0	ok	left as is: "grow proportionally with income" is the simple Keynesian form; Baumol–Tobin gives less than proportional; minor
+domains/economics/macroeconomics/nairu-natural-unemployment-rate.md	how	3	0	ok
+domains/economics/macroeconomics/nairu-natural-unemployment-rate.md	mis	6	0	ok
+domains/economics/macroeconomics/nairu-natural-unemployment-rate.md	old:core-idea	1	1	fixed	said NAIRU differs from the natural rate "by accounting for institutional and frictional factors"; those are part of Friedman's natural rate (he named minimum wages and unions); now "defined by its inflation implications and allows for nominal rigidities", matching the Explainer (writer flag)
+domains/economics/macroeconomics/nairu-natural-unemployment-rate.md	old:explainer	1	1	fixed	deleted "These factors shift the NAIRU without necessarily changing real equilibrium employment" (UI, unions and minimum wages shift equilibrium unemployment itself) (writer flag)
+domains/economics/macroeconomics/nairu-natural-unemployment-rate.md	old:q:4:explanation	1	0	ok	left as is: 1990s NAIRU estimates "leaving unemployment higher than necessary" is doubtful (Fed let u fall to ~4%) but contested for the 2010s
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	how	3	0	ok
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	mis	6	0	ok
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	old:q:1:explanation	1	1	fixed	said all other options (incl. D, workers leaving the labor force) raise frictional or structural unemployment; people outside the labor force are not unemployed; now A and B raise it, D mainly lowers participation (writer flag)
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	old:q:4:answer	1	1	fixed	removed opioid crisis "removing prime-age workers" as a structural-unemployment shifter (labor force exit is not unemployment) (writer flag)
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	old:explainer	1	1	fixed	removed opioid crisis "which removed prime-age workers from the labor force" from the list of NAIRU shifters, same reason (writer flag)
+domains/economics/macroeconomics/natural-rate-of-unemployment-nairu.md	old:q:1	1	0	ok	left as is: internet job boards as a 1990s NAIRU driver is one contested hypothesis (Katz–Krueger 1999); stated as fact
+domains/economics/macroeconomics/okuns-law-output-unemployment.md	how	3	0	ok
+domains/economics/macroeconomics/okuns-law-output-unemployment.md	mis	6	0	ok
+domains/economics/macroeconomics/output-gap-and-potential-output.md	how	4	0	ok
+domains/economics/macroeconomics/output-gap-and-potential-output.md	mis	8	0	ok
+domains/economics/macroeconomics/output-gap-and-potential-output.md	old:core-idea	1	1	fixed	"A negative gap means the economy is in recession" false (gap can persist while output grows, as the new How shows); now "has slack, as in a recession or a slow recovery" (writer flag)

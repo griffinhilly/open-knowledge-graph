@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The consumption function C = C₀ + cY_d relates consumption to disposable income, where c is the marginal propensity to consume (0 < c < 1). Empirically, consumption depends on current income, permanent income, wealth, interest rates, and expectations. The marginal propensity to consume determines the fiscal multiplier and is therefore critical for understanding demand dynamics.
 
+## How It's Best Learned
+Take one household and three $1,000 changes: a one-time bonus, a permanent raise of $1,000 a year, and a $1,000 gain in stock wealth. Under C = C₀ + 0.8Y_d, the bonus and the raise each add $800 of spending and the wealth gain adds nothing. Under the permanent income hypothesis, the raise adds close to $1,000 a year, while the bonus and the wealth gain add only their small annual value. Then redo the bonus for a household that cannot borrow.
+
+## Common Misconceptions
+- The MPC is one fixed number for the whole economy. (It differs across households and by type of income change; estimates tend to be higher for low-wealth or credit-constrained households and lower for temporary windfalls.)
+- Autonomous consumption C₀ is spending that depends on nothing. (It is spending that does not depend on current disposable income; it shifts with wealth, interest rates, access to credit and expectations.)
+- Higher interest rates always reduce consumption. (The substitution effect favors saving, but for net savers the income effect raises spending power, so the net effect depends on the household's position.)
+- Wealth affects spending only when people sell assets. (A rise in net worth can raise spending without any sale, because households plan consumption around their total resources.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Okun's Law describes the empirical relationship between unemployment and output: for each 1% point increase in unemployment, output typically falls by about 2-3% relative to potential. This relationship holds because firms hoard labor during downturns and hiring lags recovery, creating inertia. The slope of Okun's Law changes across time and countries, reflecting labor market institutions and labor hoarding practices.
 
+## How It's Best Learned
+Work the gap form in both directions with c = 2. Unemployment of 6.5% against a natural rate of 4.5% implies output about 4% below potential, and a 3% output gap implies about 1.5 points of excess unemployment. Then isolate the hours channel: a firm that cuts every worker from 40 to 36 hours lowers hours worked by 10% while measured unemployment does not change.
+
+## Common Misconceptions
+- Output falls in proportion to unemployment, since only the unemployed stop producing. (Shorter hours, labor hoarding, lower participation and lower productivity add to the output loss, so the coefficient exceeds 1.)
+- Okun's Law is a fixed law like those in physics. (It is an empirical regularity whose coefficient differs across countries and has shifted over time.)
+- Any positive GDP growth lowers unemployment. (Unemployment tends to fall only when output grows faster than potential; growth at or below the potential rate leaves it flat or rising.)
+
 ## Questions
 
 ```yaml

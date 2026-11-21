@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Growth accounting decomposes output growth into contributions from capital growth, labor growth, and total factor productivity (TFP) growth: ΔY/Y = α(ΔK/K) + (1-α)(ΔL/L) + ΔA/A. The Solow residual (TFP growth) captures technological progress but also mismeasurement and organizational improvements. Growth accounting reveals that in developed economies, most long-run growth comes from productivity rather than factor accumulation.
 
+## How It's Best Learned
+Work one decomposition by hand, then redo it per worker. With α = 0.3, capital growth of 4%, labor growth of 1% and output growth of 3%, capital contributes 1.2 points, labor 0.7 and TFP the remaining 1.1. Per worker, output grows 2% and capital per worker 3%, so capital deepening adds 0.9 and TFP is again 1.1. Then count 0.5 points of labor-quality growth as input and watch TFP fall to 0.75.
+
+## Common Misconceptions
+- Each input's growth adds to output growth one for one. (Each input's growth is weighted by its income share, so 4% capital growth with α = 0.3 adds 1.2 points.)
+- TFP growth is a direct measure of technological progress. (TFP is a residual, so it also picks up better allocation, changes in how intensively inputs are used, and errors in measuring capital and labor.)
+- Growth accounting shows what causes growth. (It shows proximate sources. It does not explain why capital was accumulated or why TFP rose, and faster TFP growth can itself encourage more capital accumulation.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Growth accounting decomposes output growth into contributions from capital growt
   answer: 1
   explanation: "From the production function, capital exhibits diminishing marginal returns — as K/L rises, each additional unit of capital adds less to output. A country doubling its capital grows output by less than double, so the capital contribution to growth shrinks over time. Sustained long-run growth therefore requires ongoing TFP growth — improvements in how inputs are used. This is one of the core insights of growth accounting: factor accumulation explains catch-up growth but not sustained long-run prosperity."
 
-- question: "If a country doubles most its factor inputs — capital and labor — and GDP exactly doubles, then TFP growth over that period is positive."
+- question: "If a country doubles all its factor inputs — capital and labor — and GDP exactly doubles, then TFP growth over that period is positive."
   type: true-false
   answer: false
   explanation: "Under constant returns to scale, doubling all inputs produces exactly double the output with zero TFP growth. Growth accounting assigns TFP growth = ΔY/Y – α(ΔK/K) – (1–α)(ΔL/L). If Y doubles (100% growth) and K and L both double, then the formula gives: 100% – α×100% – (1–α)×100% = 100% – 100% = 0%. TFP growth measures how much more output the economy extracts from a given bundle of inputs — not just whether output grew."

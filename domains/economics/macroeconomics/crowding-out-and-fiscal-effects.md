@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 When government increases spending without increasing revenue, it must borrow, increasing demand for loanable funds and raising interest rates. Higher interest rates reduce private investment and possibly consumption, offsetting part of the stimulus. Complete crowding out occurs if the interest rate rise reduces private spending by exactly the amount of government spending, leaving total output unchanged. Partial crowding out is more common, with the degree depending on monetary policy response and the economy's openness.
 
+## How It's Best Learned
+Use a linear loanable funds market: saving S = 100 + 20r and private investment I = 300 − 30r, with r in percent. Equilibrium is r = 4% with investment of 180. A $50 deficit adds to demand, so 100 + 20r = 350 − 30r gives r = 5%, private investment of 150 and saving of 200. Of the $50 borrowed, $30 displaces private investment and $20 comes from extra saving.
+
+## Common Misconceptions
+- Crowding out means fiscal policy has no effect on output. (Complete crowding out is the extreme case. In the more common partial case, output still rises, but by less than the simple multiplier suggests.)
+- In an open economy, foreign lending removes crowding out. (Capital inflows can hold down the domestic interest rate, but the resulting currency appreciation tends to reduce net exports instead.)
+- Crowding out is equally strong at every point in the cycle. (When the central bank holds interest rates steady, as it may in a deep slump or at the zero lower bound, the interest-rate channel is muted and crowding out is smaller.)
+
 ## Questions
 
 ```yaml

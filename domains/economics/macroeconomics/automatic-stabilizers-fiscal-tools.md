@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Automatic stabilizers are tax and transfer policies that automatically increase during recessions and decrease during expansions without explicit policy action. Progressive income taxes, unemployment insurance, and means-tested transfers all reduce income volatility and smooth consumption across households and time. Automatic stabilizers dampen the amplitude of business cycles without requiring discretionary policy changes.
 
+## How It's Best Learned
+Follow one household through a job loss. With a tax of 10% on the first $40,000 and 30% above it, earnings of $60,000 leave $50,000 after tax. If earnings drop to $30,000 and $6,000 of untaxed unemployment benefits arrive, after-tax income is $33,000: a fall of $17,000 against a $30,000 drop in earnings. Then sort budget lines into those that move on their own in a recession and those that need a new law.
+
+## Common Misconceptions
+- Automatic stabilizers only help in recessions. (They work in both directions: in booms, tax receipts rise faster than income and transfer spending falls, which restrains demand.)
+- Automatic stabilizers prevent recessions. (They reduce the swings in disposable income and spending, but they offset only part of a shock, so output still falls.)
+- A deficit that grows during a recession shows the government chose to stimulate. (Much of the rise comes from lower tax receipts and higher transfers that happen without any new decision; economists separate this cyclical part from the structural balance.)
+- Any tax counts as an automatic stabilizer. (A tax stabilizes when its receipts rise and fall with income. A fixed lump-sum tax does not change with the cycle, so it gives no automatic cushion.)
+
 ## Questions
 
 ```yaml

@@ -23,7 +23,16 @@ status: validated
 # The Output Gap and Potential Output
 
 ## Core Idea
-Potential output (Y*) is the output the economy produces at full employment with stable inflation. The output gap is the difference between actual and potential output: Y - Y*. A positive gap (actual > potential) means the economy is overheating, inflation pressure builds, and labor markets are tight. A negative gap means the economy is in recession, unemployment is above natural rate, and inflation is subdued. The output gap is difficult to measure in real time because potential output is not directly observable.
+Potential output (Y*) is the output the economy produces at full employment with stable inflation. The output gap is the difference between actual and potential output: Y - Y*. A positive gap (actual > potential) means the economy is overheating, inflation pressure builds, and labor markets are tight. A negative gap means the economy has slack, as in a recession or a slow recovery, unemployment is above natural rate, and inflation is subdued. The output gap is difficult to measure in real time because potential output is not directly observable.
+
+## How It's Best Learned
+Compute gaps from two paths. Let potential grow 2% a year from 100 and actual output run 100, 99, 100, 102: the gap is 0, about −2.9%, −3.9% and −3.9%, so output grows in the last two years while the gap stays wide. Then assume 1.5% trend growth and recompute: the final gap shrinks to about −2.5%, which shows how much the diagnosis depends on the potential estimate.
+
+## Common Misconceptions
+- Potential output is the most the economy could possibly produce. (It is the output consistent with stable inflation and normal use of resources; actual output can exceed it for a time.)
+- Any GDP growth closes a negative gap. (The gap narrows only when actual output grows faster than potential.)
+- The output gap is measured directly, like GDP. (Potential output is estimated with filters, production functions or multivariate models, and these methods often disagree.)
+- A positive output gap is good news because output is high. (Output above potential tends to push up wages and prices, and policy usually tightens to bring it back.)
 
 ## Questions
 

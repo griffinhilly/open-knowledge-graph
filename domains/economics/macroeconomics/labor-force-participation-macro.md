@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Labor force participation—the fraction of the working-age population that is employed or actively seeking work—varies with demographics (age structure, education), economic incentives (wages, benefits), and social factors. Aggregate labor supply depends on participation rates as well as hours per worker. Changes in participation affect the natural rate of unemployment and potential output.
 
+## How It's Best Learned
+Compute three ratios for one small population: 200 adults, 120 employed, 10 unemployed and 70 not in the labor force. The participation rate is 65%, the unemployment rate 7.7% and the employment-population ratio 60%. Now move 5 unemployed people to "stopped looking": participation falls to 62.5% and unemployment to 4%, while the employment-population ratio stays at 60%.
+
+## Common Misconceptions
+- Everyone without a job is unemployed. (To count as unemployed, a person generally must be available for work and have looked for a job recently; others without jobs are counted as outside the labor force.)
+- The participation rate and the employment-population ratio are the same measure. (Participation counts the employed plus the unemployed; the employment-population ratio counts only the employed.)
+- A falling participation rate means the labor market is getting weaker. (It can also reflect an aging population or more years in school, so analysts separate demographic trends from cyclical moves.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Labor force participation—the fraction of the working-age population that is e
   answer: 1
   explanation: "The classic way the unemployment rate can fall without a genuine labor market improvement is if workers exit the labor force rather than finding employment. Discouraged workers who stop searching are no longer counted as unemployed (they leave both the numerator and denominator of the unemployment rate), so their departure mechanically reduces the measured rate. The simultaneous drop in LFPR from ~66% to ~63% during 2008–2016 was a key signal that much of the headline improvement reflected labor force exit, not job-finding — which is why economists argued that substantial slack remained even as the unemployment rate returned to pre-recession levels."
 
-- question: "A country's population is aging — workers over 55 now constitute a larger share of the working-age population, while every other age group's share stays constant. Each individual age group's participation rate remains completely unchanged. What happens to the aggregate labor force participation rate?"
+- question: "A country's population is aging — workers over 55 now constitute a larger share of the working-age population. Each individual age group's participation rate remains completely unchanged. What happens to the aggregate labor force participation rate?"
   type: multiple-choice
   options:
     - "It stays constant, because no individual changed their behavior"

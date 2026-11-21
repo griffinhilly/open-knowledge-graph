@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The loanable funds market equilibrates the supply of savings with the demand for investment at a particular real interest rate. An increase in desired savings (from higher income or lower consumption) shifts supply right, lowering rates. An increase in desired investment shifts demand right, raising rates. Government deficits increase the demand for loanable funds, typically raising interest rates and crowding out private investment in the economy.
 
+## How It's Best Learned
+Solve one market with numbers: saving S = 100 + 20r and investment demand I = 400 − 30r give r = 6% and $220 of lending. Then place five events on the right curve and direction before redrawing: higher household saving, a technology boom, a larger budget deficit, new capital inflows, and a rise in the interest rate itself, which moves along both curves without shifting either.
+
+## Common Misconceptions
+- The interest rate in this model is the nominal rate a bank quotes. (The model's price is the real interest rate, the return after expected inflation.)
+- Loanable funds are the same as the money supply. (Loanable funds are flows of saving offered to borrowers over a period; the money supply is a stock of liquid assets at a point in time.)
+- A deficit should be drawn as both a rise in demand and a fall in supply. (Some textbooks show a deficit as extra demand for funds and others as lower national saving; either way the rate rises, but drawing both shifts counts the deficit twice.)
+
 ## Questions
 
 ```yaml

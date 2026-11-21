@@ -23,7 +23,15 @@ status: validated
 # Monetary Base and Money Creation
 
 ## Core Idea
-The monetary base (H), also called high-powered money, consists of currency in circulation and bank reserves held at the central bank. The central bank can expand the base through open market operations (buying assets), discount lending, or changing reserve requirements. The monetary base is the foundation from which the broader money supply is created through the banking system's lending process.
+The monetary base (H), also called high-powered money, consists of currency in circulation and bank reserves held at the central bank. The central bank can expand the base through open market operations (buying assets) or discount lending; changing reserve requirements alters the money multiplier rather than the base. The monetary base is the foundation from which the broader money supply is created through the banking system's lending process.
+
+## How It's Best Learned
+Use T-accounts. When the central bank buys $100 of bonds from a bank, its assets rise by $100 of bonds and its liabilities by $100 of reserves; the bank swaps bonds for reserves, so the base rises $100 while deposits are unchanged. Repeat with a household as the seller: now reserves and the household's deposit both rise by $100. Then compute the base from a sample balance sheet as currency plus reserves.
+
+## Common Misconceptions
+- The monetary base and the money supply are the same thing. (The base is currency plus bank reserves; broad money such as M2 counts the public's currency and deposits and leaves out reserves.)
+- Doubling the base doubles the money supply. (The link runs through bank lending and borrower demand, and after 2008 the base grew far faster than M2.)
+- The public can spend bank reserves. (Reserves are vault cash and balances that banks hold at the central bank; they settle payments between banks and are not part of the money the public spends.)
 
 ## Questions
 

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Under fixed exchange rates, a country's monetary policy is constrained by the need to maintain the peg; policy cannot be used for stabilization without abandoning the peg. Under floating rates, monetary policy is free to target inflation and employment. Intermediate regimes (bands, crawling pegs) offer flexibility at the cost of complexity. The choice of regime reflects a tradeoff between monetary autonomy and exchange rate stability.
 
+## How It's Best Learned
+Draw the trilemma triangle with a fixed exchange rate, free capital flows and monetary autonomy at its corners. Place three regimes on its sides: a currency board with open capital markets, a floating inflation targeter, and a peg with capital controls. For each, trace what follows a one-point domestic rate cut, using UIP to show why the pegged, open economy must keep its rate close to the anchor country's.
+
+## Common Misconceptions
+- A fixed exchange rate means the rate never changes. (A peg can be devalued or abandoned, and the risk that this happens can show up as a premium on domestic interest rates.)
+- A floating rate shields an economy from foreign shocks. (A float lets the exchange rate absorb part of a shock, but its movements also pass through to prices and to balance sheets that carry foreign-currency debt.)
+- A central bank with enough resolve can keep both a peg and independent interest rates. (With free capital flows, a gap between domestic and foreign rates draws capital in or out and puts pressure on the peg. Capital controls or a large stock of reserves can buy room; resolve alone cannot.)
+- Countries that call their currency floating let it move freely. (Many central banks with floating regimes intervene to limit large moves, a pattern called fear of floating, especially where debts are in foreign currency.)
+
 ## Questions
 
 ```yaml

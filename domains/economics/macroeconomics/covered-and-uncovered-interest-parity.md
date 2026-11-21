@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Interest rate parity (IRP) requires that the interest rate differential between two countries equals the expected change in the exchange rate: investors must earn the same return in both currencies after accounting for currency depreciation. Covered IRP (using forward contracts) holds almost exactly due to arbitrage; uncovered IRP relies on rational expectations and holds less precisely. IRP links monetary policy across countries in the open economy.
 
+## How It's Best Learned
+Work one round trip with numbers. With a U.S. rate of 5%, a euro rate of 3% and a spot rate of $1.10 per euro, CIP requires a one-year forward rate of 1.10 × 1.05/1.03 ≈ $1.121. If the forward rate were $1.15, borrowing $1.10, converting to €1 and investing at 3% returns $1.1845 against $1.155 owed, a riskless profit. Then swap the forward rate for an expected spot rate and ask what is now at risk.
+
+## Common Misconceptions
+- Investors should put money wherever the interest rate is highest. (Under parity, the higher rate is offset by expected depreciation of that currency or by its forward discount, so the extra yield is not a free gain.)
+- The forward rate is the market's forecast of the future spot rate. (Under CIP the forward rate follows from the spot rate and the two interest rates by arbitrage; it equals the expected future spot rate only when UIP also holds, which requires that investors demand no currency risk premium.)
+- Because CIP holds closely, UIP must hold too. (CIP is enforced by riskless arbitrage, while UIP depends on expectations and attitudes to risk, and the evidence suggests it often fails over short horizons.)
+
 ## Questions
 
 ```yaml

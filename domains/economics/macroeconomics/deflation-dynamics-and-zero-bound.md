@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 When deflation occurs (falling prices), real interest rates rise even at zero nominal rates, reducing investment and consumption. Deflation expectations become self-fulfilling: consumers and firms postpone purchases, reducing demand and causing more deflation. The zero lower bound prevents nominal rates from becoming negative, trapping the economy in a liquidity trap where conventional monetary policy cannot stimulate demand.
 
+## How It's Best Learned
+Hold the nominal rate at 0% and list expected inflation of +2%, 0%, −1% and −3%. The real rate runs −2%, 0%, +1% and +3%, so a project earning 2% real pays in the first three cases and not in the last. Then add a fixed $100,000 loan and show that three years of 3% deflation raise its real burden by almost 10%.
+
+## Common Misconceptions
+- Falling prices are good news because money buys more. (Lower prices help people holding cash, but they raise the real burden of fixed nominal debts and, when expected, encourage delayed spending that cuts output and jobs.)
+- A zero nominal interest rate means monetary policy is as loose as it can be. (Spending depends on the real rate; with expected deflation, a zero nominal rate still leaves a positive real rate.)
+- At the zero lower bound the central bank has no tools left. (It can still use forward guidance, asset purchases and in some cases slightly negative rates, though these work less predictably than ordinary rate cuts.)
+- Any fall in the price level starts a spiral. (Brief or mild price declines need not become self-reinforcing; the danger grows when deflation is expected to persist and nominal rates are already at the floor.)
+
 ## Questions
 
 ```yaml

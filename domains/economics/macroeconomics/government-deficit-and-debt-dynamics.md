@@ -22,7 +22,16 @@ status: validated
 # Government Deficits and Debt Dynamics
 
 ## Core Idea
-The government deficit is spending minus revenues in any year; accumulated deficits create public debt. The debt-to-GDP ratio evolves according to: debt next year = debt this year × (1 + interest rate) + deficit. If the real interest rate exceeds GDP growth, debt accumulates and becomes unsustainable unless deficits shrink. Understanding deficit-debt dynamics is essential for evaluating long-run fiscal sustainability.
+The government deficit is spending minus revenues in any year; accumulated deficits create public debt. The debt stock evolves according to: debt next year = debt this year × (1 + interest rate) + primary deficit. If the real interest rate exceeds GDP growth, debt accumulates and becomes unsustainable unless deficits shrink. Understanding deficit-debt dynamics is essential for evaluating long-run fiscal sustainability.
+
+## How It's Best Learned
+Start from b = 80%, r = 4% and g = 2% and iterate bₜ₊₁ = bₜ(1 + r)/(1 + g) + dₜ₊₁ for ten years with a zero primary deficit. The ratio rises about 1.6 points in the first year and keeps climbing. Then find by trial the primary surplus that holds it flat (about 1.6% of GDP), and rerun with g = 5% to watch the ratio fall with no surplus at all.
+
+## Common Misconceptions
+- The deficit and the debt are two names for the same thing. (The deficit is a yearly flow; the debt is the stock built up by past deficits and surpluses.)
+- A balanced primary budget keeps the debt ratio constant. (With a zero primary deficit, the ratio still rises when r exceeds g and falls when g exceeds r.)
+- A shrinking deficit means the debt is shrinking. (While any overall deficit remains, the debt stock is still rising; only the pace of increase has slowed.)
+- The interest rate alone decides whether debt is a growing burden. (For the debt ratio, what matters is the interest rate relative to growth, together with the primary balance.)
 
 ## Questions
 
@@ -50,7 +59,7 @@ The government deficit is spending minus revenues in any year; accumulated defic
 - question: "A government that runs a perfectly balanced budget (total spending equals total revenues) will generally keep its debt-to-GDP ratio stable."
   type: true-false
   answer: false
-  explanation: "A 'balanced budget' in the overall sense (including interest payments) is different from a zero primary deficit. If the overall budget balances, interest payments are being covered by current revenues — meaning the government is running a primary surplus equal to its interest payments. However, even with a zero primary deficit (excluding interest), if r > g, the debt-to-GDP ratio still rises via the snowball effect. The common confusion is equating 'balanced budget' with 'stable debt' — these are only the same when r = g."
+  explanation: "A 'balanced budget' in the overall sense (including interest payments) is different from a zero primary deficit. If the overall budget balances, interest payments are being covered by current revenues — meaning the government is running a primary surplus equal to its interest payments. However, even with a zero primary deficit (excluding interest), if r > g, the debt-to-GDP ratio still rises via the snowball effect. The common confusion is equating 'balanced budget' with 'stable debt'. With an overall balance the debt stock stays fixed, so the ratio falls whenever nominal GDP grows; it is a zero primary balance that holds the ratio steady, and only when r = g."
 
 - question: "The government's annual deficit adds to the accumulated stock of public debt."
   type: true-false

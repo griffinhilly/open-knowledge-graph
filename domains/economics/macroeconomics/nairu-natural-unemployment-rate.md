@@ -29,7 +29,15 @@ status: validated
 # NAIRU: Non-Accelerating Inflation Rate of Unemployment
 
 ## Core Idea
-The NAIRU is the unemployment rate consistent with stable inflation—below it, inflation accelerates; above it, inflation decelerates. It differs from the natural rate by accounting for institutional and frictional factors that prevent wages from adjusting instantly. The NAIRU is unobservable and must be estimated, making it a key parameter in monetary policy decisions.
+The NAIRU is the unemployment rate consistent with stable inflation—below it, inflation accelerates; above it, inflation decelerates. It is closely related to the natural rate but is defined by its inflation implications, and it allows for nominal rigidities that prevent wages from adjusting instantly. The NAIRU is unobservable and must be estimated, making it a key parameter in monetary policy decisions.
+
+## How It's Best Learned
+Write the accelerationist rule Δπ = −0.5(u − u*) and run the Explainer's policy case. At u = 4.5%, a believed NAIRU of 5% predicts inflation rising 0.25 points a year, but a true NAIRU of 4% means inflation is falling 0.25 points a year. Then use published data to plot the change in inflation against unemployment for two different decades and see where each fitted line crosses zero.
+
+## Common Misconceptions
+- The NAIRU is a published statistic, like the unemployment rate. (It is a model-based estimate; different institutions publish different values, and they revise them as new data arrive.)
+- Unemployment below the NAIRU raises inflation once and then stops. (In the accelerationist framework, inflation keeps rising each period that unemployment stays below the NAIRU, because each rise feeds into expected inflation.)
+- If unemployment falls below the NAIRU estimate and inflation stays calm, the concept has failed. (The usual reading is that the estimate was too high or that inflation is responding with a lag, which is how many economists interpreted the late 1990s.)
 
 ## Questions
 
@@ -74,7 +82,7 @@ The NAIRU is the unemployment rate consistent with stable inflation—below it, 
 
 From the Phillips curve, you know the empirical relationship: lower unemployment tends to coincide with higher inflation. From the natural rate hypothesis, you know the theoretical reason: when unemployment falls below its natural level, workers gain bargaining power, wages rise faster than productivity, firms pass costs to consumers, and inflation accelerates. The **NAIRU** — Non-Accelerating Inflation Rate of Unemployment — is the unemployment rate at which these pressures exactly cancel out: inflation neither rises nor falls. It is the gravitational center of the labor market.
 
-The distinction between NAIRU and the "natural rate" is subtle but important. The natural rate, as Friedman formulated it, is the equilibrium level set by real factors — the time it takes to find jobs (frictional unemployment), the mismatch between skills demanded and supplied (structural unemployment). The NAIRU is a related but more empirically operationalizable concept: it's defined by its inflation implications rather than by labor market structure. It explicitly incorporates **nominal rigidities** — the fact that wages and prices don't adjust instantly — and institutional factors like the generosity of unemployment insurance, the power of unions, and minimum wage laws. These factors shift the NAIRU without necessarily changing real equilibrium employment.
+The distinction between NAIRU and the "natural rate" is subtle but important. The natural rate, as Friedman formulated it, is the equilibrium level set by real factors — the time it takes to find jobs (frictional unemployment), the mismatch between skills demanded and supplied (structural unemployment). The NAIRU is a related but more empirically operationalizable concept: it's defined by its inflation implications rather than by labor market structure. It explicitly incorporates **nominal rigidities** — the fact that wages and prices don't adjust instantly — and institutional factors like the generosity of unemployment insurance, the power of unions, and minimum wage laws.
 
 The central challenge is that the NAIRU is **unobservable**. You can measure actual unemployment; you cannot observe the rate at which inflation would stop accelerating. Economists estimate it — typically using statistical methods that smooth the unemployment series or use the historical relationship between unemployment gaps and inflation changes — but estimates come with substantial uncertainty. The Congressional Budget Office estimates the US NAIRU; the Federal Reserve has its own model-based estimates. Critically, these estimates change over time and are often revised after the fact. In the late 1990s, the US unemployment rate fell well below prior NAIRU estimates without triggering inflation, suggesting the NAIRU had shifted lower — probably due to productivity gains and globalization holding down prices.
 

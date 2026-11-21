@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The financial account records net changes in foreign asset holdings and liabilities. Capital inflows (purchases of domestic assets by foreigners) finance current account deficits and can accelerate investment. The mix of capital flows matters: foreign direct investment is stable, while portfolio flows can be volatile. Large capital inflows can appreciate the currency and create sustainability concerns if they suddenly reverse, as happened in many emerging markets during financial crises.
 
+## How It's Best Learned
+Record a few transactions as paired entries. A country imports $100 of machines and pays by selling $100 of government bonds to the exporter's bank: the current account shows −100 and the financial account shows a $100 net inflow. Then rank a set of inflows (a factory purchase, a bond sale, a 90-day bank loan) by how fast each could leave, and connect that ranking to the sudden-stop cases in the Explainer.
+
+## Common Misconceptions
+- A financial account surplus means the country is earning money from abroad. (It means foreigners are acquiring more claims on the country than residents acquire abroad, so the country is a net borrower or a net seller of assets.)
+- Capital inflows are always good for growth. (They can finance productive investment, but large short-term inflows can also feed currency appreciation and credit booms, and they can reverse quickly.)
+- All foreign investment can leave equally fast. (Direct investment in plants and firms is hard to sell quickly, while portfolio holdings and short-term loans can be sold or not rolled over within days.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The modern Phillips curve relates inflation to unemployment and inflation expectations: inflation = expected inflation + a function of the output gap. Unlike the original Phillips curve, it accounts for the fact that inflation expectations can shift the entire relationship. The expectations term explains stagflation and why policymakers must manage expectations to control inflation without accepting high unemployment.
 
+## How It's Best Learned
+Simulate π = πᵉ + 0.5(u* − u) year by year with u* = 5% and adaptive expectations (πᵉ = last year's inflation). Hold unemployment at 4% from a start of 2% inflation: inflation goes 2.5%, 3%, 3.5%, rising half a point each year. Then return unemployment to 5% and see inflation stop rising but stay at 3.5%; bringing it back to 2% needs unemployment above 5% for a while.
+
+## Common Misconceptions
+- The expectations-augmented curve says there is no short-run tradeoff. (A short-run tradeoff exists for a given level of expected inflation; it disappears in the long run as expectations adjust.)
+- Stagflation proves the Phillips curve is useless. (The original stable-tradeoff version failed, but the expectations-augmented version, with supply shocks, accounts for inflation and unemployment rising together.)
+- Expected inflation in the equation means what professional economists forecast. (It is the expectation held by the wage and price setters whose decisions drive inflation, which can differ from professional forecasts.)
+- A higher inflation target buys permanently lower unemployment. (Once expectations adjust to the higher rate, unemployment returns to its natural rate; in this model the long-run curve is vertical.)
+
 ## Questions
 
 ```yaml
