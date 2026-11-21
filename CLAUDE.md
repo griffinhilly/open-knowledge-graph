@@ -3,7 +3,7 @@
 Open-source, machine-readable knowledge graphs mapping prerequisite relationships between topics across every domain of human knowledge.
 
 ## Project Structure
-- `domains/` — 19 domains, 15,285 topics, 261 courses
+- `domains/` — 19 domains, 15,495 topics, 261 courses
 - `tools/` — Python tooling (parse_topic.py [shared parser], validate.py, visualize_hierarchy.py, visualize_radial.py, visualize_domain_map.py, generate_topic_pages.py, generate_quiz_page.py, generate_assessment.py, generate_assessment_page.py, generate_assessment_questions.py, connect_leaves.py, dedup_pairs.py, find_near_duplicates.py, reconcile_domain_stages.py, spot_check_new_topics.py, map_dangling_prereqs.py, stats.py, reconcile.py, wire_capacities.py [origin-layer wiring + anti-collapse gate + connectivity], test_fluency_capacity.js [origin-layer fluency regression], visualize_origin_layer.py [PRIVATE origin-layer D3 viz — internal only])
 - `hooks/` — Git hooks (pre-push: cycle detection + CI script check). Setup: `git config core.hooksPath hooks`
 - `tools/overnight/` — Autonomous generation orchestrator (used to build the initial graph and Q+E content)
@@ -36,7 +36,7 @@ Tool commands: see `guides/tools-reference.md`
 Visualization design: see `guides/visualization.md`
 
 ## Current Status
-- **15,285 topics** across **19 domains**, **261 courses** — plus a **10-node origin layer** (`kind: capacity`, hidden `developmental-origins` meta-domain), a private structural substrate excluded from all headline counts and public surfaces. See `plans/origin-layer-spec.md`.
+- **15,495 topics** across **19 domains**, **261 courses** — plus a **10-node origin layer** (`kind: capacity`, hidden `developmental-origins` meta-domain), a private structural substrate excluded from all headline counts and public surfaces. See `plans/origin-layer-spec.md`.
 - **7 developmental stages**: proto-formal (origin layer), pre-formal, concrete-operations, abstract-reasoning, formal-systems, advanced, expert
 - **All `kind: topic` nodes at `status: validated`**; the 10 `kind: capacity` nodes are `status: reference` (not assessable).
 - Live at `openknowledgegraph.com` (GitHub Pages + custom domain; `griffinhilly.github.io/open-knowledge-graph/` 301s there)

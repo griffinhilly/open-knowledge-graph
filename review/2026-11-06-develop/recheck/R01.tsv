@@ -1,0 +1,25 @@
+domains/biology/ecology-and-evolution/ecological-niche-modeling-and-species-distribution.md	mis	L110	ok	
+domains/biology/evolutionary-biology/fixation-probability.md	old:q:3:explanation	L088	fixed	Claimed 2s holds "regardless of how large s is" and gave 20%/40% for s=0.1/0.2; branching-process values are about 18%/31%. Fixed.
+domains/computer-science/distributed-systems/consensus-problem.md	how	L124	ok	each broken algorithm breaks the stated property
+domains/computer-science/distributed-systems/sequential-consistency.md	old:q:4:answer	L125	fixed	Said SC is achievable with "causal ordering or vector clocks"; those give causal consistency, not a single total order. Removed the example. Also note (not fixed): Explainer claims SC has "higher availability" than linearizability, which is doubtful (SC is not available under partition either).
+domains/computer-science/theory-of-computation/alphabets-and-language-definition.md	old:q:2:question	L149	fixed	"the set of most finite strings" changed to "all finite strings"
+domains/computer-science/theory-of-computation/pspace-complexity-class.md	old:Core Idea	L150	fixed	"strictly contains NP ... though both containments are unproven" contradicted itself; now "contains NP and is believed strictly larger than both NP and P, though neither strict containment is proven"
+domains/economics/advanced-macroeconomics/expectation-formation-mechanisms.md	how	L076	ok	6 years × 2 points = 12 point-years
+domains/economics/advanced-microeconomics/adverse-selection-screening.md	mis	L078	ok	
+domains/history/early-modern-period/baroque-sensuality-theology.md	old:ex	L128	fixed	Explainer said Baroque "did not spread to" England or the Dutch Republic (false: English Baroque, Dutch Baroque painting). Narrowed to the Catholic church-decoration program. Q1 premise "not significantly" left as is; it conflicts with baroque-art-and-culture.md.
+domains/history/historiography/historical-methodology-systems.md	mis	L092	ok	
+domains/history/history-of-science/climate-science-history.md	mis	L011	ok	
+domains/history/modern-history/total-war-mobilization-economy.md	old:ex	L136	fixed	Explainer said women entered industrial work "at scale for the first time"; women were a large part of the industrial (textile) workforce long before 1914. Reworded to "entered war industries in large numbers". Note (not fixed): old q:3 keys false for "largely returned to laissez-faire", which is contested for Britain and the US, where many controls were dismantled 1919-21.
+domains/literature/childrens-and-ya-literature/children-high-fantasy-epic-form.md	q:4:answer	L116	ok	
+domains/literature/critical-theory/formalist-estrangement-technique.md	old:ex	L151	fixed	(1) The "horse flogged from the horse's perspective" example conflates two of Shklovsky's examples. His flogging example is from Tolstoy's essay "Shame", which describes flogging without naming it; now says that. (2) "foundation of later structuralist and New Critical approaches": New Criticism developed independently; reworded
+domains/literature/digital-and-experimental-literature/hypertext-fiction-form.md	q:4:answer	L013	ok	
+domains/literature/digital-and-experimental-literature/zork-parser-interaction-simulation.md	mis	L014	ok	Checked Colossal Cave Adventure predates and inspired Zork.
+domains/literature/literary-movements-and-periods/langston-hughes-vernacular-jazz.md	q:4:answer	L002	ok	
+domains/mathematics/abstract-algebra/ring-definition-examples.md	how	L068	ok	worked: AB = E11, BA = E22, AB+BA = I, 2AB = 2E11
+domains/mathematics/abstract-algebra/unique-factorization-domains.md	old:q:2:explanation	L069	fixed	"every prime ideal is maximal" in a PID; corrected to "every nonzero prime ideal"
+domains/mathematics/linear-algebra/gaussian-elimination.md	how	L086	ok	(1,2,3) verified in all three equations
+domains/mathematics/multivariable-calculus/clairaut-theorem.md	how	L060	ok	worked: both orders give 6x^2y + cos(xy) - xy sin(xy); counterexample gives 1 and -1
+domains/mathematics/multivariable-calculus/stokes-and-divergence-theorems.md	how	L062	ok	worked: 4pi both sides; 2pi both sides
+domains/mathematics/real-analysis/introduction-lebesgue-integral.md	how	L098	ok	
+domains/mathematics/real-analysis/limit-superior-and-inferior.md	how	L098	ok	
+domains/physics/electrodynamics/maxwell-stress-tensor.md	q:4:explanation	L084	ok	

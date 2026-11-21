@@ -14,7 +14,7 @@ The prerequisite graph is a directed acyclic graph (DAG) and is the source of tr
 
 | | |
 |---|---|
-| Topics | ~15,285 |
+| Topics | ~15,495 |
 | Domains | 19 |
 | Courses | 261 |
 | Developmental stages | 6 (pre-formal → expert) |

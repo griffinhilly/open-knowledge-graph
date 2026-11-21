@@ -1,0 +1,25 @@
+domains/biology/biochemistry/aromatic-amino-acid-catabolism.md	old:core	L107	fixed	Core Idea said all three aromatic amino acids are exclusively glucogenic; Phe, Tyr and Trp are all both glucogenic and ketogenic (Explainer already said so for Tyr).
+domains/biology/microbiology/bacterial-aerobic-respiration-electron-transport.md	how	L140	ok	
+domains/biology/neuroscience/myelinated-axon-saltatory-conduction.md	old:core	L143	fixed	"~50x faster than unmyelinated (~50 m/s)" read as if unmyelinated were 50 m/s. Changed to "(~50 m/s vs ~1 m/s)", matching the Explainer
+domains/chemistry/inorganic-chemistry/chelate-effect-stability-constants.md	mis	L005	fixed	bullet 1: "Ni-N bonds are similar in strength" overstated (en has a more negative ΔH); softened to "enthalpy changes differ only modestly; most of the gain". Older Explainer error not in scope: says acetylacetonate forms five-membered rings (it forms six-membered)
+domains/chemistry/materials-chemistry/glass-and-amorphous-materials.md	how	L021	ok	
+domains/computer-science/computer-architecture/logic-gates-fundamentals.md	mis	L126	ok	
+domains/computer-science/information-theory/minimum-description-length.md	mis	L028	ok	
+domains/computer-science/quantum-computing/quantum-entanglement-as-resource.md	mis	L032	ok	
+domains/earth-and-space-sciences/geophysics/conduction-models-crustal-heat.md	old:q:0:explanation	L073	fixed	steady-state equation written with diffusivity: d2T/dz2 = -A/kappa; corrected to -A/k (conductivity), as in q:4 answer
+domains/earth-and-space-sciences/remote-sensing-and-gis/disaster-monitoring-remote-sensing.md	mis	L064	fixed	Bullet 1 correction "each satellite passes over on a fixed orbit" ignored geostationary satellites that watch continuously; scoped to low-orbit and added GEO caveat. Bullet 4 said smoke blocks thermal sensors; thermal/SWIR largely see through smoke; now cloud blocks optical and thermal, smoke blocks visible
+domains/economics/behavioral-economics/choice-architecture.md	mis	L007	fixed	Bullet 1 said every layout has a default; a forced active choice has none. Dropped "default", kept order and emphasis.
+domains/economics/development-economics/trade-and-development.md	mis	L066	ok	
+domains/history/early-modern-period/descartes-rationalism-method.md	mis	L128	fixed	Format only: nested parentheses inside the correction (dates) replaced with commas.
+domains/history/early-modern-period/encomienda-colonial-labor.md	how	L128	ok	
+domains/history/historiography/quentin-skinner-contextualism.md	how	L093	fixed	Hobbes says LIBERTAS is "written" on the turrets of Lucca (Leviathan ch. 21), not "painted"
+domains/history/history-of-science/history-of-psychology-science.md	q:1:explanation	L011	fixed	Said behaviorism 'set aside memory, reasoning, and language' (copied overstatement; verbal-learning research and Skinner's Verbal Behavior studied them in S-R terms). Now 'pushed internal processes such as memory, reasoning, and language to the margins'. Older Explainer (40-60% fail) conflicts with Q3 (36-39% replicated).
+domains/history/history-of-science/nuclear-weapons-history.md	mis	L011	fixed	Bullet 3 'under attack by US depth charges' dropped the qualifier: the US dropped practice (signaling) depth charges. Now 'harassed by US practice depth charges'.
+domains/literature/childrens-and-ya-literature/ya-romantic-relationships-first-love.md	q:4:answer	L118	ok	
+domains/literature/literary-movements-and-periods/dante-alighieri-divine-comedy.md	mis	L001	fixed	style only: banned word "journey" replaced in bullet 2.
+domains/literature/literary-movements-and-periods/realism-movement-overview.md	how	L003	fixed	Style only: banned word "landscape" replaced with "wild nature".
+domains/mathematics/number-theory/pell-equation.md	old:q:1:explanation	L095	fixed	Said every period-end convergent solves the equation; for odd period length they alternate −1, +1.
+domains/mathematics/probability-and-mathematical-statistics/independence-sigma-algebras.md	mis	L102	ok	
+domains/physics/electricity-and-magnetism/electric-field-continuous-distributions.md	mis	L137	ok	
+domains/physics/nonlinear-dynamics/iterated-maps-logistic-map.md	mis	L047	ok	
+domains/physics/statistical-mechanics/renormalization-group-intro.md	old:explainer	L053	fixed	2D Ising, liquid-gas and polymer collapse put in one class with "2D"; liquid-gas is 3D Ising, theta point is a different class

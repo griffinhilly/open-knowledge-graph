@@ -1,0 +1,12 @@
+domains/biology/ecology-and-evolution/conservation-genetics-and-population-recovery.md	how	4	0
+domains/biology/microbiology/lysogenic-conversion-virulence-factors.md	how	5	0
+domains/biology/microbiology/viral-replication-strategies-rna-vs-dna.md	old:q:2	8	2	(1) "host cells contain no enzyme capable of copying RNA from an RNA template" / explanation "Therefore, no host RdRp exists" — false as an absolute and contradicted by the item's own explanation: host RNA polymerase II copies HDV RNA from an RNA template, and plants, fungi, protists and nematodes encode cellular RdRPs (Arabidopsis RDR6, Neurospora QDE-1, C. elegans RRF-1). Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC3185533 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2441838 . (2) Keyed-true absolute "Apart from retroviruses, RNA viruses must encode their own RdRp" — the explanation itself names HDV as an exception (HDV encodes no RdRp), and other satellite viruses also rely on helper or host polymerases, so the statement keyed TRUE has real counterexamples on its own page. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC1143735
+domains/biology/structural-biology/structure-solution-methods.md	mis	6	0
+domains/computer-science/advanced-algorithms/approximation-algorithms-advanced.md	mis	8	0
+domains/computer-science/compilers/ll-parsing.md	old:q:3:question	2	0
+domains/computer-science/computer-architecture/overflow-underflow-arithmetic.md	mis	8	0
+domains/computer-science/quantum-computing/simons-algorithm.md	mis	8	0
+domains/earth-and-space-sciences/geophysics/lithospheric-structure-and-strength.md	old:q:0:explanation	4	0
+domains/economics/labor-economics/human-capital-theory.md	mis	8	0
+domains/history/historiography/prosopography-collective-biography.md	how	3	0
+domains/literature/childrens-and-ya-literature/early-reader-conventions.md	how	4	0

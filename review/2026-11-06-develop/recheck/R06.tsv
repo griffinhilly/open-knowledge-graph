@@ -1,0 +1,25 @@
+domains/biology/biochemistry/receptor-signaling-pathways.md	old:core	L108	fixed	Core Idea listed Ras among "downstream kinases"; Ras is a GTPase (new bullet in protein-kinase-signaling-cascades says so)
+domains/biology/ecology-and-evolution/trophic-cascade-top-down-control.md	mis	L112	ok	Bullet 2 correctly hedges Yellowstone
+domains/biology/evolutionary-biology/reproductive-isolation.md	old:ex	L089	fixed	hybrid at first contact is AaBb, not "aabb (or AaBb)"
+domains/biology/neuroscience/sodium-potassium-atpase.md	old:q:0	L144	noted	Writer flag confirmed but not changed. Q0 and Q4 say the neuron can fire "for many minutes" after ouabain, while the Explainer says gradients "collapse within minutes". It is a tension rather than a clear error, because the timescale depends on cell size.
+domains/computer-science/advanced-algorithms/property-testing.md	how	L022	ok	Worked: one-point deviation on 3 bits gives distance 1/8 and BLR rejection 18/64.
+domains/computer-science/artificial-intelligence/dbscan-clustering.md	mis	L145	ok	
+domains/computer-science/distributed-systems/cache-coherence-protocols.md	old:questions	L124	fixed	file had two ## Questions sections; merged the second YAML list into the first
+domains/computer-science/theory-of-computation/linear-bounded-automata.md	old:ex	L149	fixed	"every LBA computation is guaranteed to halt" changed to "every LBA can be made to halt on all inputs, by counting steps up to the number of possible configurations"
+domains/economics/advanced-microeconomics/first-price-auction.md	how	L078	ok	b = v/2 and (N-1)v/N FOC verified
+domains/economics/development-economics/disease-health-constraints.md	how	L065	ok	
+domains/history/early-modern-period/galilean-observation-experimentation.md	old:core	L129	fixed	Core Idea credited Galileo with seeing "Saturn's rings"; he saw Saturn's odd shape, and Huygens identified the ring in 1655
+domains/history/early-modern-period/martin-luther-95-theses-reformation.md	how	L129	ok	Thesis 1 and Thesis 86 checked
+domains/history/historiography/historical-evidence-epistemology.md	q:4:explanation	L092	ok	Note (not fixed): older Common Misconceptions section runs two bullets onto one line and lacks the "(correction)" format.
+domains/literature/childrens-and-ya-literature/children-literature-disney-effect.md	mis	L116	ok	
+domains/literature/genre-fiction/lovecraft-eldritch-forbidden-knowledge.md	q:4:answer	L120	ok	
+domains/literature/literary-movements-and-periods/romanticism-movement-overview.md	mis	L003	ok	Older text has banned phrases ("At its core" in Explainer, "delve" in q:4 explanation); not in scope.
+domains/mathematics/1st-grade/telling-time-to-hour-1st.md	old:q:1	L106	fixed	Correct option said the hour hand "only steps" to the next number; reworded to "takes one full trip of the minute hand ... to move".
+domains/mathematics/abstract-algebra/polynomial-rings.md	how	L068	ok	worked: (2x+1)(x/2 - 1/4) = x^2 - 1/4, remainder 5/4
+domains/mathematics/abstract-algebra/subgroups-subgroup-test.md	mis	L068	fixed	bullet 1 dropped qualifier: closure alone suffices only for nonempty finite subsets (empty set is closed); added "nonempty"
+domains/mathematics/differential-equations/spring-mass-systems.md	mis	L059	ok	
+domains/mathematics/representation-theory/tensor-product-of-representations.md	how	L042	ok	Sym² (3,1,0) and Λ² (1,-1,1) verified.
+domains/physics/electrodynamics/faraday-law-advanced.md	old:ex	L084	fixed	Explainer said a loop "anywhere" outside the solenoid gets an EMF; only loops that encircle it do (contradicted new bullet 2)
+domains/physics/electrodynamics/lorenz-gauge.md	how	L084	ok	derived φ wave equation and □λ source; correct
+domains/physics/statistical-mechanics/pair-distribution-function.md	mis	L053	ok	
+domains/physics/statistical-mechanics/scaling-invariance-universality.md	old:q:0	L053	fixed	iron given 3D Ising exponents; it is Heisenberg -> uniaxial magnet

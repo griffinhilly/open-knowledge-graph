@@ -1,0 +1,25 @@
+domains/biology/ecology-and-evolution/conservation-genetics-and-population-recovery.md	how	L110	ok	0.98^10~0.82 verified
+domains/biology/microbiology/lysogenic-conversion-virulence-factors.md	how	L141	ok	
+domains/biology/microbiology/viral-replication-strategies-rna-vs-dna.md	old:q:2	L142	fixed	T/F "All RNA viruses must encode their own RdRp" keyed true, contradicting retroviruses (and the new mis bullet 1); scoped to "Apart from retroviruses" and noted HDV in explanation; answer true unchanged
+domains/biology/structural-biology/structure-solution-methods.md	mis	L019	ok	
+domains/computer-science/advanced-algorithms/approximation-algorithms-advanced.md	mis	L022	fixed	Bullet 1 belief was true as stated (the ratio is defined against the true optimum); reworded to be about the proof. Bullet 3 said the LP "appears only in the proof", contradicting Core Idea (complementary slackness guides the algorithm).
+domains/computer-science/compilers/ll-parsing.md	old:q:3:question	L123	fixed	Garbled "that LL(1) can seldom" changed to "cannot". Old note: Explainer calls left-recursion removal "left-factoring"; not edited.
+domains/computer-science/computer-architecture/overflow-underflow-arithmetic.md	mis	L127	fixed	bullet 3 absolute "a trap happens only with instructions that request one" (some machines trap by mode, e.g. VAX enable bit) and "a flag is set" (MIPS/RISC-V set none); softened
+domains/computer-science/quantum-computing/simons-algorithm.md	mis	L032	ok	old text: Explainer gives O(n^2) total time, then O(n^3) for Gaussian elimination
+domains/earth-and-space-sciences/geophysics/lithospheric-structure-and-strength.md	old:q:0:explanation	L074	fixed	"more of the plate is below the brittle-ductile transition temperature" read as the wrong side of the BDT -> "cold enough to resist creep"; cut Hawaiian sentence claiming stronger subsidence on older lithosphere (contradicts the answer)
+domains/economics/labor-economics/human-capital-theory.md	mis	L008	ok	
+domains/history/historiography/prosopography-collective-biography.md	how	L093	ok	
+domains/literature/childrens-and-ya-literature/early-reader-conventions.md	how	L117	ok	Green Eggs and Ham 50 words correct
+domains/literature/childrens-and-ya-literature/nonsense-verse-linguistic-play-subversion.md	q:4:answer	L117	ok	
+domains/literature/creative-nonfiction/nature-observation-technique.md	old:ex	L056	fixed	Named Alexis Henderson (fantasy/horror novelist) as a nature writer on grief and landscape; changed to Helen Macdonald (H is for Hawk). Old Misconceptions bullets also off-format; not edited.
+domains/literature/creative-nonfiction/nature-writing-tradition.md	q:4:answer	L056	ok	
+domains/literature/literary-movements-and-periods/minimalism-reduction-economy.md	q:4:answer	L002	ok	
+domains/mathematics/1st-grade/picture-graph-creation-interpretation.md	how	L105	ok	
+domains/mathematics/differential-geometry/tangent-vectors-and-tangent-spaces.md	mis	L038	ok	
+domains/mathematics/measure-theory-and-functional-analysis/bessel-parseval.md	how	L081	ok	
+domains/mathematics/representation-theory/frobenius-reciprocity.md	how	L042	ok	"the two-dimensional one becomes ω + ω²" is shorthand for σ ⊕ σ̄; correct, left as is.
+domains/mathematics/representation-theory/young-diagrams-and-tableaux.md	mis	L042	ok	
+domains/mathematics/topology/basis-for-topology.md	old:q:3:question	L070	fixed	garbled "is expected to ... should" -> "must"
+domains/mathematics/topology/covering-spaces.md	how	L070	ok	z³ lift and index-3 image verified
+domains/physics/nonlinear-dynamics/hamiltonian-chaos.md	how	L047	ok	standard-map Jacobian det=1 verified
+domains/physics/quantum-mechanics/creation-annihilation-operators.md	mis	L015	ok	

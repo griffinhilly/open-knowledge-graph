@@ -1,0 +1,25 @@
+domains/biology/evolutionary-biology/hamilton-rule.md	how	6	0
+domains/computer-science/computer-architecture/full-adder-and-carry-logic.md	old:q:0:explanation	5	0
+domains/computer-science/cryptography/post-quantum-cryptography.md	mis	8	0
+domains/computer-science/formal-methods/bounded-model-checking.md	how	4	0
+domains/computer-science/information-theory/slepian-wolf-coding.md	how	5	0
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	old:Core Idea	5	1	"PCP reductions elegantly prove undecidability of grammar problems (CFG equivalence, ambiguity of unrestricted grammars)" - the classic PCP application is ambiguity of CONTEXT-FREE grammars (the page's own Explainer says so); for unrestricted grammars ambiguity is a nonstandard notion and their undecidable properties follow from Rice's theorem without PCP. Borderline: true-but-misattributed rather than flatly false. https://www.cis.upenn.edu/~jean/cis511/Spring04/PCP.pdf
+domains/earth-and-space-sciences/geophysics/heat-flow-measurement-geothermal.md	how	5	0
+domains/earth-and-space-sciences/planetary-science/impact-cratering-mechanics.md	old:q:3:explanation	5	2	(1) "The floor rebounds upward as the rock (which behaved plastically under extreme shock pressure) partly recovers ... The analogy to water is physically apt - rock under gigapascals of shock pressure flows like a viscous fluid." The GPa figure is now right for the shock state, but the central uplift forms in the modification stage, after the shock has passed; the fluid-like flow then is explained by transient weakening (acoustic fluidization, Melosh 1979), not by the rock being under shock pressure or recovering from plastic deformation. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645986/ ; https://sseh.uchicago.edu/doc/Melosh_Ivanov_1999.pdf || (2) "For very large impacts, the rebound overshoots and collapses outward, producing multiple concentric rings (multi-ring basins)." Overshoot and outward collapse of the central uplift gives a peak ring (one inner ring); the outer rings of multi-ring basins are attributed to ring faulting and inward flow, and there is no consensus mechanism. https://en.wikipedia.org/wiki/Multi-ringed_basin
+domains/economics/advanced-macroeconomics/ricardian-equivalence.md	how	5	0
+domains/history/early-modern-period/middle-passage-atlantic-forced-migration.md	mis	8	0
+domains/history/historical-methods/chronometric-dating-methods.md	old:q:1:explanation	5	1	"The radiocarbon date could reflect old-wood effect ... or reused timber from an older structure." The question has both dates from the SAME beam. Reuse shifts the beam's date relative to the building, but it shifts radiocarbon and dendrochronology equally, so it cannot explain radiocarbon reading older than the dendro felling date. Only in-built age (inner rings), contamination or lab/calibration error can. https://en.wikipedia.org/wiki/Old_wood_effect ; https://www.radiocarbon.com/old-wood-effect.htm
+domains/history/history-of-science/colonial-science-knowledge.md	how	4	0
+domains/history/history-of-science/darwin-evolution-reception.md	how	7	1	"Sort the objections Darwin faced in 1859 into two columns: scientific (no mechanism of heredity, Kelvin's age of Earth)" - minor anachronism: Kelvin's age-of-Earth objection was first published in 1862 ("On the Secular Cooling of the Earth"), so it was not an objection Darwin faced in 1859. (The Misconceptions bullet repeats it as "When Darwin published".) https://www.scientificamerican.com/article/when-lord-kelvin-nearly-killed-darwins-theory1/
+domains/literature/childrens-and-ya-literature/fairy-tale-retellings-contemporary-children.md	q:4:answer	2	0
+domains/literature/creative-nonfiction/nature-observation-technique.md	q:4:answer	3	0
+domains/literature/critical-theory/formalism-russian-literary-theory.md	old:ex	5	0
+domains/literature/digital-and-experimental-literature/participatory-narrative-audience-creation.md	q:4:answer	3	0
+domains/literature/genre-fiction/clarke-first-contact-transcendence.md	q:4:answer	2	0
+domains/literature/genre-fiction/genre-world-building-consistency.md	q:4:answer	2	0
+domains/literature/literary-movements-and-periods/postmodernism-movement-overview.md	q:4:answer	3	0
+domains/mathematics/abstract-algebra/permutation-groups.md	how	4	0
+domains/mathematics/linear-algebra/dimension-vector-space.md	how	4	0
+domains/mathematics/probability-and-mathematical-statistics/relationships-between-modes-of-convergence.md	how	5	0
+domains/mathematics/topology/completeness-metric-spaces.md	mis	6	0
+domains/physics/waves-and-optics/doppler-effect-comprehensive.md	how	4	0

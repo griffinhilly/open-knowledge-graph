@@ -1,0 +1,25 @@
+domains/biology/evolutionary-biology/hamilton-rule.md	how	L089	ok	break-even b = c/r (2, 4, 8) and haplodiploid 0.75/0.25 verified
+domains/computer-science/computer-architecture/full-adder-and-carry-logic.md	old:q:0:explanation	L126	fixed	said 10000000+00000001 generates a carry at bit 0; 0+1 generates none. Fixed to "no carry propagates at all"
+domains/computer-science/cryptography/post-quantum-cryptography.md	mis	L024	ok	
+domains/computer-science/formal-methods/bounded-model-checking.md	how	L026	ok	
+domains/computer-science/information-theory/slepian-wolf-coding.md	how	L029	ok	Worked: bins are complement pairs; distances to Y sum to 3, so only one is within 1 bit. Total 5 bits vs 6.
+domains/computer-science/theory-of-computation/post-correspondence-problem.md	old:Core Idea	L150	ok	note only: "ambiguity of unrestricted grammars" is true but misleading; the classic PCP result is ambiguity of CFGs (Explainer says so)
+domains/earth-and-space-sciences/geophysics/heat-flow-measurement-geothermal.md	how	L074	ok	25 K/km x 2.4 = 60 mW/m2; Bullard plot slope = q verified
+domains/earth-and-space-sciences/planetary-science/impact-cratering-mechanics.md	old:q:3:explanation	L100	fixed	Said rock flows "under megapascals" of shock pressure; fluid-like behavior needs gigapascals (Explainer: hundreds of GPa).
+domains/economics/advanced-macroeconomics/ricardian-equivalence.md	how	L077	ok	1050/1.05=1000 checked
+domains/history/early-modern-period/middle-passage-atlantic-forced-migration.md	mis	L129	ok	note only: old Explainer presents the tight-packing/mortality link as settled; left
+domains/history/historical-methods/chronometric-dating-methods.md	old:q:1:explanation	L131	fixed	Old-wood parenthetical said the inner rings came from "a long-lived tree that died long before the tree was felled" (self-contradictory); now says the inner rings formed long before felling.
+domains/history/history-of-science/colonial-science-knowledge.md	how	L011	ok	
+domains/history/history-of-science/darwin-evolution-reception.md	how	L011	ok	
+domains/literature/childrens-and-ya-literature/fairy-tale-retellings-contemporary-children.md	q:4:answer	L117	ok	
+domains/literature/creative-nonfiction/nature-observation-technique.md	q:4:answer	L056	ok	
+domains/literature/critical-theory/formalism-russian-literary-theory.md	old:ex	L151	fixed	"Kholstomer" is not a horse-race description; Shklovsky cites the horse's puzzlement over "my horse" (property). Rewrote the sentence
+domains/literature/digital-and-experimental-literature/participatory-narrative-audience-creation.md	q:4:answer	L014	ok	
+domains/literature/genre-fiction/clarke-first-contact-transcendence.md	q:4:answer	L119	ok	
+domains/literature/genre-fiction/genre-world-building-consistency.md	q:4:answer	L120	ok	
+domains/literature/literary-movements-and-periods/postmodernism-movement-overview.md	q:4:answer	L003	ok	
+domains/mathematics/abstract-algebra/permutation-groups.md	how	L068	ok	
+domains/mathematics/linear-algebra/dimension-vector-space.md	how	L086	ok	
+domains/mathematics/probability-and-mathematical-statistics/relationships-between-modes-of-convergence.md	how	L103	ok	
+domains/mathematics/topology/completeness-metric-spaces.md	mis	L070	ok	
+domains/physics/waves-and-optics/doppler-effect-comprehensive.md	how	L154	ok	

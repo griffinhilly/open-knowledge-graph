@@ -24,6 +24,6 @@ git commit -q -F - <<MSG
 $msg
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_017QZFXqPWxhZ6QqXVSbbCUx
+Claude-Session: https://claude.ai/code/session_017QZFXoxZWAMx8NMAS5cUf6
 MSG
 git log --oneline -1

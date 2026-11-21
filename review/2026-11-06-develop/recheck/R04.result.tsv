@@ -1,0 +1,25 @@
+domains/biology/neuroscience/somatosensory-touch-perception.md	mis	6	0
+domains/biology/structural-biology/structure-solution-methods.md	how	4	0
+domains/computer-science/cryptography/message-authentication-codes.md	how	5	0
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	how	4	0	borderline (not counted): "the recursion stack holds one bit per variable" simplifies the space analysis; textbook versions also charge each level for formula/bookkeeping (O(m) per level), but the conclusion that polynomial space suffices is right. https://homes.cs.washington.edu/~anuprao/pubs/431/lecture12.pdf
+domains/earth-and-space-sciences/geophysics/focal-depth-classification-seismotectonics.md	q:4:explanation	4	0
+domains/earth-and-space-sciences/geophysics/seismic-network-design-and-station-deployment.md	old:explainer	2	0
+domains/economics/development-economics/lewis-model-structural-transformation.md	how	4	0
+domains/history/economic-social-history/demographic-transition-history.md	mis	8	0	borderline (not counted): bullet 1 "The surge comes mainly from falling death rates" has a real counterexample in 18th-c. England, where Wrigley and Schofield attribute most growth to rising fertility (https://www.campop.geog.cam.ac.uk/blog/2025/07/31/population-change/); bullet 2 takes one side (Pritchett) of a still-open debate with Bongaarts over family planning's role (https://econpapers.repec.org/paper/wbkwbrwps/1273.htm). Both are hedged, so neither is counted wrong.
+domains/history/historical-methods/environmental-proxy-analysis.md	how	4	0
+domains/history/historical-methods/intellectual-genealogies.md	mis	8	0
+domains/literature/creative-nonfiction/biography-literary-form.md	q:4:answer	3	0
+domains/literature/creative-nonfiction/place-based-essayistic.md	how	2	0
+domains/literature/creative-nonfiction/scene-reconstruction-memory.md	old:ex	4	0	borderline (not counted): Kidder's House is mainly observed immersion reporting, so calling it "extensive scene reconstruction" is a stretch. The checker's title fix (The Executioner's Song) is correct. https://en.wikipedia.org/wiki/The_Executioner%27s_Song
+domains/literature/digital-and-experimental-literature/environmental-storytelling-games.md	q:4:answer	3	0
+domains/literature/digital-and-experimental-literature/transmedia-storytelling-multiplatform.md	q:4:answer	3	0
+domains/literature/genre-fiction/thriller-escalating-tension.md	q:4:answer	3	0
+domains/literature/literary-movements-and-periods/greek-tragedy-structure-performance.md	mis	6	0
+domains/mathematics/measure-theory-and-functional-analysis/measurable-functions.md	old:q:3	6	1	The checker's stem fix is correct (the Dirichlet function is measurable and continuous nowhere). Residual error in the same item's explanation: "Many important measurable functions (indicator functions of Borel sets, for instance) are discontinuous everywhere" is overstated. Most indicator functions of Borel sets are not discontinuous everywhere: 1_[0,1] is discontinuous only at 0 and 1, and 1_R is continuous. Only special cases such as 1_Q are discontinuous everywhere. https://en.wikipedia.org/wiki/Indicator_function ; https://en.wikipedia.org/wiki/Dirichlet_function
+domains/mathematics/multivariable-calculus/chain-rule-multivariable-function.md	how	4	0
+domains/mathematics/number-theory/pell-equation.md	old:q:2:explanation	4	0
+domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md	old:core	5	1	The checker's fix is correct: an estimator attaining the bound is the UMVUE, but a UMVUE need not attain it (S^2 for normal sigma^2). Residual error in the same Core Idea: "The CRLB shows that Fisher information lower-bounds estimator precision" is inverted. Var(T) >= 1/I(theta) means precision (1/Var) <= I(theta), so Fisher information is an UPPER bound on precision, and 1/I is the lower bound on variance. https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound
+domains/mathematics/real-analysis/weierstrass-approximation-theorem.md	old:q:4:answer	5	0	borderline (not counted): "they grow without bound outside any bounded region" and "polynomials diverge as x -> ±inf" are false for constant polynomials. This is the same imprecision the checker fixed elsewhere by adding "non-constant", but it is conventional usage here.
+domains/physics/electricity-and-magnetism/magnetic-force-lorentz.md	mis	6	0
+domains/physics/electrodynamics/lienard-potential-applications.md	old:q:2	5	0
+domains/physics/quantum-field-theory/spin-statistics-theorem.md	mis	6	0

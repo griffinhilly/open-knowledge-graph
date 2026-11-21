@@ -1,0 +1,25 @@
+domains/biology/evolutionary-biology/horizontal-gene-transfer.md	mis	L089	ok	
+domains/computer-science/theory-of-computation/hamiltonian-path-cycle.md	old:ex	L149	fixed	Karp 1972 "via reduction from the satisfiability problem" changed to "via a chain of reductions from the satisfiability problem through vertex cover"
+domains/earth-and-space-sciences/geophysics/heat-flow-conduction-steady-state.md	old:core	L074	fixed	said continental ~60 "exceeds" oceanic ~82; rewrote: continental ~60-65 is lower than oceanic average ~100 mW/m2
+domains/earth-and-space-sciences/geophysics/lithospheric-structure-and-strength.md	mis	L074	ok	
+domains/economics/labor-economics/wage-determination.md	how	L008	ok	
+domains/history/early-modern-period/caravel-ship-design-maritime-technology.md	how	L128	fixed	Said a square-rigged ship "can only run roughly downwind"; overstated (square riggers could sail across the wind). Reworded.
+domains/history/economic-social-history/roman-economy.md	mis	L010	fixed	Bullet 4 said the 3rd-century debasement was of the denarius; by mid-century the debased silver coin was the antoninianus. Older text: Q5 and Explainer make the same denarius slip; Q2 says 1-2 million slaves in Italy, Explainer says 2-3 million; Q1 credits Caesar and Augustus with free grain (Clodius, 58 BCE); Explainer lists Laurion as a Roman slave mine.
+domains/literature/childrens-and-ya-literature/picture-book-as-complete-art-form.md	old:ex	L117	fixed	"Caldecott Prize" in Q3 explanation and Explainer corrected to "Caldecott Medal"
+domains/literature/creative-nonfiction/list-essay-enumeration.md	how	L056	ok	
+domains/literature/creative-nonfiction/memoir-family-narrative.md	q:4:answer	L056	ok	
+domains/literature/critical-theory/interpretive-community-theory.md	mis	L152	ok	
+domains/literature/genre-fiction/dark-fantasy-moral-ambiguity.md	q:4:answer	L119	ok	
+domains/literature/literary-movements-and-periods/cyberpunk-digital-dystopia.md	q:4:answer	L001	ok	
+domains/mathematics/1st-grade/decomposing-shapes.md	how	L104	ok	
+domains/mathematics/differential-equations/higher-order-linear-odes.md	mis	L058	ok	
+domains/mathematics/differential-equations/resonance-and-damping.md	old:ex	L058	fixed	Tacoma Narrows presented as resonance; the accepted cause is aeroelastic flutter, now stated
+domains/mathematics/multivariable-calculus/optimization-multivariable-basics.md	mis	L062	ok	
+domains/mathematics/number-theory/congruence-properties.md	how	L094	ok	
+domains/mathematics/topology/local-compactness.md	how	L071	ok	worked Y at origin: compact nbhd closed in ℝ² forces points (x,0), x≠0
+domains/physics/condensed-matter-physics/reciprocal-lattice-brillouin-zones.md	how	L044	ok	all four dot products checked
+domains/physics/electrodynamics/cylindrical-harmonics-em.md	how	L083	ok	
+domains/physics/particle-physics/parton-distribution-functions.md	old:q:2:question	L048	fixed	"Two major collaborations (CT, MSHT, NNPDF)" lists three; changed to "Three".
+domains/physics/statistical-mechanics/maxwell-boltzmann-distribution.md	mis	L052	ok	
+domains/physics/statistical-mechanics/phase-transitions-first-and-second-order.md	mis	L053	ok	
+domains/physics/statistical-mechanics/virial-coefficients-interaction.md	mis	L054	fixed	Bullet 3: "That holds for hard spheres" wrong, pure hard-sphere B2 is constant and does not rise; changed to hard core with attractive well (square well).

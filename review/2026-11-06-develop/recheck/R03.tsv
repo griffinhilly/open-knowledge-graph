@@ -1,0 +1,25 @@
+domains/biology/microbiology/fermentation-pathways-and-end-products.md	old:core	L140	fixed	Core Idea listed butyrate and methane as mixed-acid fermentation products; methane is made by methanogenic archaea, not mixed-acid fermentation. Now "acetate, formate, succinate, ethanol"
+domains/computer-science/compilers/dependent-types-programming.md	mis	L122	ok	
+domains/computer-science/cryptography/blockchain-consensus-cryptography.md	mis	L024	ok	
+domains/economics/advanced-macroeconomics/mundell-fleming-open-economy.md	how	L077	ok	
+domains/history/early-modern-period/rousseau-general-will-social-contract.md	mis	L130	ok	note: old q:3 explanation glosses the will of all as "the majority opinion"; loose but left
+domains/history/medieval-world/medieval-portuguese-kingdom-formation.md	old:ex	L114	fixed	The Explainer said Henry founded "a school of navigation at Sagres". Modern historians treat this as a later legend, so it now says he based himself near Sagres.
+domains/literature/digital-and-experimental-literature/branching-narrative-choice.md	mis	L013	ok	
+domains/literature/genre-fiction/body-horror-transgression.md	q:4:answer	L119	ok	
+domains/literature/genre-fiction/cyberpunk-technology-corruption.md	q:4:answer	L119	ok	
+domains/literature/genre-fiction/generation-ships-isolated-worlds.md	q:4:answer	L119	ok	
+domains/literature/genre-fiction/literary-fiction-vs-genre-debate.md	q:4:answer	L120	ok	
+domains/literature/literary-movements-and-periods/naturalism-scientific-determinism.md	mis	L002	ok	
+domains/literature/literary-movements-and-periods/zola-naturalism-heredity-environment.md	q:4:answer	L004	ok	
+domains/mathematics/1st-grade/identifying-three-dimensional-shapes.md	how	L104	ok	
+domains/mathematics/abstract-algebra/galois-groups.md	mis	L067	ok	
+domains/mathematics/differential-equations/legendre-equations.md	how	L058	ok	
+domains/mathematics/numerical-analysis/richardson-extrapolation.md	old:q:2:explanation	L096	fixed	claimed simply using step h/2 "achieves the same O(h^2) error"; A(h/2) is still O(h)
+domains/mathematics/probability-and-mathematical-statistics/conditional-expectation.md	mis	L102	fixed	Tower bullet said "It needs one inside the other"; overstated (identity can hold for non-nested sigma-algebras, e.g. X G1-measurable and G1, G2 independent). Now "The general identity needs one inside the other."
+domains/mathematics/probability-and-mathematical-statistics/convergence-in-lp.md	old:format	L102	fixed	Explainer sat before Questions; moved after Questions (text otherwise unchanged).
+domains/mathematics/real-analysis/heine-borel-theorem.md	mis	L098	ok	
+domains/mathematics/topology/open-sets-in-topological-spaces.md	how	L071	ok	Note: Explainer before Questions (old order)
+domains/physics/electrodynamics/cavity-resonators.md	mis	L083	fixed	"At cutoff the guide wavelength cannot fit" is false for TM modes with p = 0; scoped it to TE₁₀ and the guide's lowest cutoff.
+domains/physics/quantum-mechanics/quantum-operators.md	how	L016	fixed	"Write the same operators [x, p] as matrices on a two-state system" is impossible: no finite matrices satisfy [x,p]=i hbar (trace argument). Replaced with spin operators as 2x2 matrices plus a one-line reason.
+domains/physics/statistical-mechanics/canonical-partition-function.md	old:ex	L051	fixed	infinite ladder called "N-state"; high-T ⟨E⟩ said to saturate (it is ≈ kT)
+domains/physics/statistical-mechanics/phase-transitions-first-and-second-order.md	old:core-idea	L053	fixed	second derivatives "diverge" -> "jump or diverge" (mean-field and BCS give a finite jump)

@@ -148,3 +148,43 @@
 22:38	c-L145(321/2 +17 old) c-L146(307/1 +18 old) c-L152(262/2 +5 old) committed bcd94a59a
 22:39	c-L149(268/3 +old) c-L150(226/0 +15 old) committed 1d14e3ff8. Only c-L154 still running. Rewrite needed (Griffin/next): space-hierarchy-theorem.md, ATM q4.
 22:41	c-L154(371/1 +28 old) committed 393ff7926. ALL 22 resume batches committed. PAUSED (98%). Unpushed: 13 commits. Rewrites needed: space-hierarchy-theorem, ATM q4, doppler-applications-astronomy q2, plasmids Q0, Berlin-borders in L134 Africa files.
+2026-11-20 22:31	RESUME (Griffin voice go, 74% weekly, budget 98): launching re-check R01-R08 (200 parts: how60 mis60 old50 q30) + writers w-L155..L166. Rule: nothing pushed; stop writer launches if re-check residual is high.
+2026-11-20 22:43	CSS externalized (commit above, local): site ~1.05 GB -> ~0.83 GB, A/B pixel-identical. w-L160 done -> c-L160. Re-check so far R01 R03 R06: 435 claims / 12 wrong (2.8%), 12/75 parts.
+2026-11-20 22:47	recheck done (R05 partial: safeguards flag ended the agent at 12/25; not retried). Writers done L155-L159 L161-L166 -> checkers launched. Launched w-L170..L174. Usage 78%.
+2026-11-20 22:52	c-L156(157/0 +15 old) committed 29f0922be. launched w-L175. Usage 80%.
+2026-11-20 22:54	c-L171(136/0 +4 old) committed 618afbd70. w-L169 -> c-L169. launched w-L176.
+2026-11-20 22:56	c-L158(246/2 +23 old) c-L161(294/5 +12 old) c-L167(112/0 +6 old) c-L173(27/1 +7 old) committed (68 files). launched w-L177..L180.
+2026-11-20 22:57	c-L157(293/0 +21 old) c-L163(285/0 +20 old) c-L164(202/3 +26 old) committed (79 files). w-L170 -> c-L170.
+2026-11-20 23:02	c-L155(292/1 +25 old) c-L159(320/2 +29 old) c-L160(293/1 +50 old) c-L162(223/6 +29 old) c-L165(269/1 +29 old) c-L166(275/2 +29 old) committed (174 files). w-L168 w-L172 w-L174 -> checkers.
+2026-11-20 23:02	launched w-L184..L188 (84%). Plan: stop new writers ~88-90%; remaining slots -> checkers only.
+2026-11-20 23:04	c-L169(217/0 +old) committed (21 files).
+2026-11-20 23:06	c-L170(310/0 +14 old) committed (30 files).
+2026-11-20 23:07	c-L183(96/0 +6 old) committed (10 files). w-L180 -> c-L180.
+2026-11-20 23:11	c-L177(145/1 +11 old) committed (15 files).
+2026-11-20 23:12	c-L172(287/0 +19 old) committed (30 files). w-L178 w-L181 w-L185 -> checkers.
+2026-11-20 23:14	c-L174(288/1 +29 old) committed (30 files).
+2026-11-20 23:15	c-L175(249/1 +20 old) committed (22 files). w-L186 -> c-L186.
+2026-11-20 23:15	launched w-L191 w-L192 (last writers; 87%). Running: 10 checkers + 6 writers.
+2026-11-20 23:16	c-L180(211/0 +19 old) committed (20 files). w-L187 w-L190 -> checkers.
+2026-11-20 23:17	c-L176(328/1 +25 old) c-L182(285/2 +21 old) c-L188(154/2 +old) committed (74 files). w-L184 -> c-L184.
+2026-11-20 23:18	launched w-L193..L196 (88%). Hard stop on new writers now; expect landing ~95%.
+2026-11-20 23:19	c-L168(269/1 +~55 old) c-L179(184/0 +19 old) committed (50 files). w-L189 -> c-L189.
+2026-11-20 23:21	c-L185(166/2 +17 old) committed (17 files).
+2026-11-20 23:23	c-L186(301/2 +20 old) committed (30 files).
+2026-11-20 23:24	c-L187(301/1 +12 old) committed (30 files).
+2026-11-20 23:24	c-L178(275/0 +41 old, ECS Questions blocks merged 10->10) c-L190(257/1 +30 old) commit attempted (54 files). w-L195 -> c-L195.
+2026-11-20 23:25	L178 scope fail = duplicate Questions merge (10->10 verified) -> scope_accepted.tsv; L178 L190 committed.
+2026-11-20 23:27	c-L181(283/2 +27 files old) committed; R(5,5)<=46 verified (arXiv 2409.15709), ramsey-numbers.md fixed too.
+2026-11-20 23:28	c-L192(91/0 +17 old) committed (10 files). w-L191 w-L196 -> checkers.
+2026-11-20 23:30	c-L189(311/3 +30 old) committed (30 files). w-L194 -> c-L194 (last writer).
+2026-11-20 23:31	c-L184(332/0 +41 old) committed (30 files).
+2026-11-20 23:31	launched w-L197..L200 (91%, final wave; expect ~95%).
+2026-11-20 23:32	c-L195(106/1 +16 old) committed (12 files).
+2026-11-20 23:38	c-L193(330/4 +14 old) committed (29 files).
+2026-11-20 23:39	c-L196(316/4 +25 old) committed (30 files).
+2026-11-20 23:40	c-L191(247/3 +30 old) committed (30 files). w-L200 -> c-L200.
+2026-11-20 23:41	c-L194(293/2 +42 old) committed (30 files).
+2026-11-20 23:43	c-L197(18/2 +11 old) committed (2 files).
+2026-11-20 23:44	c-L199(186/1 +7 old) committed (16 files). w-L198 -> c-L198 (last).
+2026-11-20 23:50	c-L200(267/2 +19 old) committed (30 files). Only c-L198 left.
+2026-11-20 23:53	c-L198(314/2 +15 old) committed (30 files). ALL Nov-20 batches L155-L200 committed. Run complete.

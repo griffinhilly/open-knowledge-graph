@@ -1,0 +1,25 @@
+domains/biology/neuroscience/somatosensory-touch-perception.md	mis	L144	ok	
+domains/biology/structural-biology/structure-solution-methods.md	how	L019	ok	
+domains/computer-science/cryptography/message-authentication-codes.md	how	L024	ok	
+domains/computer-science/theory-of-computation/pspace-complete-problems.md	how	L150	ok	
+domains/earth-and-space-sciences/geophysics/focal-depth-classification-seismotectonics.md	q:4:explanation	L073	fixed	"the difference must come from the slab staying cold" overstated (slab also differs in hydration and stress); softened to "the slab's low temperature is the key difference"
+domains/earth-and-space-sciences/geophysics/seismic-network-design-and-station-deployment.md	old:explainer	L075	fixed	stations all north (gap to south) leave north-south position poorly constrained, not east-west; now matches q0 explanation
+domains/economics/development-economics/lewis-model-structural-transformation.md	how	L066	ok	
+domains/history/economic-social-history/demographic-transition-history.md	mis	L009	ok	
+domains/history/historical-methods/environmental-proxy-analysis.md	how	L131	ok	Calibration arithmetic checked: slope 4 °C/mm, intercept 10; 0.5 mm -> 12 °C; extrapolation caveat correct.
+domains/history/historical-methods/intellectual-genealogies.md	mis	L132	ok	
+domains/literature/creative-nonfiction/biography-literary-form.md	q:4:answer	L055	ok	
+domains/literature/creative-nonfiction/place-based-essayistic.md	how	L057	ok	
+domains/literature/creative-nonfiction/scene-reconstruction-memory.md	old:ex	L057	fixed	title given as "In the Executioner's Song"; corrected to The Executioner's Song
+domains/literature/digital-and-experimental-literature/environmental-storytelling-games.md	q:4:answer	L013	ok	
+domains/literature/digital-and-experimental-literature/transmedia-storytelling-multiplatform.md	q:4:answer	L014	ok	Older text: Core Idea uses banned word 'fosters' (not in scope, not fixed).
+domains/literature/genre-fiction/thriller-escalating-tension.md	q:4:answer	L121	ok	
+domains/literature/literary-movements-and-periods/greek-tragedy-structure-performance.md	mis	L002	ok	
+domains/mathematics/measure-theory-and-functional-analysis/measurable-functions.md	old:q:3	L081	fixed	true-false stem "is expected to be continuous at almost nearly every point" restored to "must be continuous at almost every point"
+domains/mathematics/multivariable-calculus/chain-rule-multivariable-function.md	how	L060	ok	worked: tree and substitution agree
+domains/mathematics/number-theory/pell-equation.md	old:q:2:explanation	L095	fixed	Said fundamental solution is always at end of first period; for odd period length it is the second.
+domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md	old:core	L102	fixed	Core Idea said equality holds iff T is the UMVUE; false (a UMVUE need not attain the bound) and contradicted the Explainer (equality iff T is linear in the score). Reworded.
+domains/mathematics/real-analysis/weierstrass-approximation-theorem.md	old:q:4:answer	L099	fixed	"Uniform approximation over all of R fails for any bounded function" is false for constants; added "non-constant".
+domains/physics/electricity-and-magnetism/magnetic-force-lorentz.md	mis	L138	ok	
+domains/physics/electrodynamics/lienard-potential-applications.md	old:q:2	L084	fixed	velocity-field flux written as 1/r²×r²=constant; corrected to 1/r⁴×r²=1/r²
+domains/physics/quantum-field-theory/spin-statistics-theorem.md	mis	L049	ok	
