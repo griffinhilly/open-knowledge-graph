@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Phase space plots position x vs. momentum p (or velocity v) show the complete instantaneous state of a dynamical system. For a harmonic oscillator, the curve traced out is an ellipse (from E = ½ m v² + ½ k x² = const). Closed curves represent periodic motion; open curves represent unbounded motion. Phase-space trajectories reveal dynamics without solving equations explicitly and are key to analyzing stability and chaos.
 
+## How It's Best Learned
+Take x = A cos(ωt) and v = −Aω sin(ωt), compute (x, v) at eight evenly spaced times over one period, and plot the points with x across and v up. They fall on an ellipse traced clockwise. Then add the ellipse for double the amplitude and a sketch of a damped oscillator spiraling inward, and set the x(t) and v(t) graphs beside the portrait to match points.
+
+## Common Misconceptions
+- The phase-space curve is the path the object follows through space. (The axes are position and velocity, so the curve tracks the state; a mass on a spring moves along a straight line while its phase point goes around an ellipse.)
+- A bigger ellipse means a longer period. (For a harmonic oscillator every ellipse takes the same period, 2π/ω; the phase point moves faster around a bigger one.)
+- Two trajectories can cross if the system passes through the same state at different times. (When the forces do not depend explicitly on time, the state fixes the whole future, so distinct trajectories cannot cross.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Phase space plots position x vs. momentum p (or velocity v) show the complete in
 
 - question: "Two different initial conditions for the same frictionless harmonic oscillator can share the same phase-space trajectory."
   type: true-false
-  answer: false
+  answer: true
   explanation: "For a frictionless harmonic oscillator, the phase-space trajectory is an ellipse determined solely by total energy E. Two initial conditions with the same energy trace the same ellipse but start at different points on it. Two initial conditions with different energies trace different, non-intersecting ellipses. In general, phase-space trajectories for a deterministic system cannot cross — if two trajectories shared a point, the system would have two different futures from the same state, violating determinism. This non-crossing property is one of phase space's most important structural features."
 
 - question: "A closed curve in phase space indicates that the system's motion is periodic — it repeats the same sequence of states indefinitely."

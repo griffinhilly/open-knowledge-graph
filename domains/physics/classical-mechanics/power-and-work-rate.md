@@ -24,7 +24,16 @@ status: validated
 # Power and Work Rate
 
 ## Core Idea
-Power is the rate of energy transfer: P = dW/dt. For a constant force, P = F · v cos(θ), where θ is the angle between force and velocity. Instantaneous power is F · v (dot product); average power is total work divided by time. High power requires either large force, high velocity, or both—crucial for comparing motors, engines, and human performance.
+Power is the rate of energy transfer: P = dW/dt. For a constant force, P = Fv cos(θ), where θ is the angle between force and velocity. Instantaneous power is F · v (dot product); average power is total work divided by time. High power requires either large force, high velocity, or both—crucial for comparing motors, engines, and human performance.
+
+## How It's Best Learned
+Time yourself climbing a flight of stairs, then divide the work (weight times vertical rise) by the time: a 60 kg person rising 3 m in 6 s delivers about 290 W. Next, hold that power fixed and use P = Fv to find the speed at which it could lift loads of 100 N, 500 N and 1000 N. The table shows force traded for speed at constant power.
+
+## Common Misconceptions
+- A more powerful engine does more work. (Power is a rate; total work is power times time, so a weaker motor running longer can do more.)
+- Any force on a moving object delivers power to it. (Only the force component along the velocity counts; a force perpendicular to the velocity, like the pull that keeps an object in uniform circular motion, delivers zero power.)
+- Power cannot be negative. (When a force opposes the velocity, as friction or brakes do, F · v is negative and the force is removing energy from the object.)
+- Watts and kilowatt-hours measure the same thing. (A watt is a rate of one joule per second; a kilowatt-hour is an amount of energy, 3.6 million joules.)
 
 ## Questions
 

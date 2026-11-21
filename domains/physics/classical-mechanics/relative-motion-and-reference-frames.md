@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Velocity and position are frame-dependent. If object A has velocity v_A in frame F, and frame F moves at v_F relative to frame G, then A's velocity in G is v_A + v_F (Galilean velocity addition). The same trajectory looks different to different observers, but physics laws are identical in all inertial frames, reflecting Galilean relativity.
 
+## How It's Best Learned
+Work a river crossing with labeled subscripts. A boat heads straight across at 4 m/s relative to the water, and the current runs at 3 m/s. Draw v_BG = v_BW + v_WG as a vector triangle to get 5 m/s at about 37° downstream. Then find the heading that lands the boat directly opposite: about 49° upstream of straight across, with the crossing speed cut to about 2.6 m/s.
+
+## Common Misconceptions
+- There is one true velocity, the one measured relative to the ground. (The ground is one frame among many; in Galilean relativity no inertial frame is privileged.)
+- To combine velocities, add the speeds. (Velocities add as vectors; 4 m/s and 3 m/s at right angles give 5 m/s, not 7 m/s.)
+- A ball dropped inside a train moving at constant velocity falls straight down for every observer. (It falls straight down in the train frame, but in the ground frame it follows a parabola because it keeps the train's horizontal velocity.)
+- The velocity of A relative to B is the same as the velocity of B relative to A. (They have equal size but opposite direction: v_AB = −v_BA.)
+
 ## Questions
 
 ```yaml

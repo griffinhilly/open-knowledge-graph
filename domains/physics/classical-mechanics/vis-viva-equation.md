@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 The vis-viva ('living force') equation relates speed v at distance r to the semi-major axis a of the orbit: v² = G M (2/r − 1/a). This compact formula directly yields orbital speed anywhere without computing the full trajectory. For circular orbits, v = √(G M / r); for ellipses, speed is highest at perihelion (closest) and lowest at aphelion (farthest).
 
+## How It's Best Learned
+Get both limiting cases from the one formula: set a = r for circular speed, then let a grow without bound for escape speed. Next, work a Hohmann transfer from a circular orbit of radius r out to 2r. The transfer ellipse has a = 1.5r, so vis-viva gives a speed at the starting point of √(4/3) ≈ 1.15 times the circular speed there; that difference is the first burn.
+
+## Common Misconceptions
+- At a given distance, orbital speed depends on how elongated the orbit is. (At a given r the speed depends only on a, so orbits with the same semi-major axis have the same speed at the same distance, whatever their eccentricity.)
+- To catch up with a spacecraft ahead in the same orbit, speed up. (A forward burn raises a and lengthens the period, so you fall behind; catching up takes a brief move to a lower, faster orbit.)
+- A heavier satellite needs a higher speed at the same point in the same orbit. (For a satellite much lighter than the central body its mass cancels; v depends only on GM, r and a.)
+
 ## Questions
 
 ```yaml

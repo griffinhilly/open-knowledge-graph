@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 In the center-of-mass frame, the two colliding bodies approach each other along a line, the collision analysis is symmetric, and the total momentum is zero by definition. This frame provides the clearest picture of the collision dynamics.
 
+## How It's Best Learned
+Finish the Explainer's example: a 1 kg ball at 3 m/s strikes a 2 kg ball at rest, head-on and elastic. In the CM frame, moving at 1 m/s, the velocities +2 and −1 m/s reverse. Adding 1 m/s back gives lab velocities of −1 and +2 m/s, which conserve both momentum and the 4.5 J of kinetic energy. In a perfectly inelastic version both stop in the CM frame, losing all 3 J of CM-frame kinetic energy.
+
+## Common Misconceptions
+- In the CM frame the two bodies move at equal speeds. (They carry equal and opposite momenta, so their speeds are equal only when their masses are equal.)
+- A perfectly inelastic collision turns all the kinetic energy into heat. (Only the CM-frame kinetic energy can be lost; the share ½Mv_cm² must remain because total momentum is conserved.)
+- Kinetic energy has the same value in every frame. (Lab kinetic energy equals CM-frame kinetic energy plus ½Mv_cm², so it depends on the frame, though the energy lost in a collision does not.)
+
 ## Questions
 
 ```yaml

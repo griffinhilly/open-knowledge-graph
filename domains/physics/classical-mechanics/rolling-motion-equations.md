@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Rolling without slipping means the contact point has zero velocity, giving the constraint v_cm = Rω. This reduces the degrees of freedom and allows complete analysis of motion down inclines, through loops, and in collisions.
 
+## How It's Best Learned
+Solve a solid sphere rolling down an incline twice, once with forces and the rolling constraint and once with energy. Both should give a_cm = (5/7)g sin θ and v = √(10gh/7) after a drop h. Then use the force solution to find the friction needed, f = (2/7)mg sin θ, and set it equal to μ_s mg cos θ to find the steepest incline that allows rolling without slipping: tan θ = (7/2)μ_s.
+
+## Common Misconceptions
+- Static friction on a rolling object points opposite to its motion. (Its direction is whatever the constraint needs: up the slope for a ball rolling down and also for one rolling up, and zero for steady rolling on level ground.)
+- A heavier or larger ball of the same shape rolls down faster. (Mass and radius both cancel; a_cm depends only on I/mR², which is set by the shape, and on the incline angle.)
+- The no-loss energy equation still works if the object starts to slip. (Once it slips, kinetic friction does work at the sliding contact and turns mechanical energy into heat, so the equation needs a loss term.)
+
 ## Questions
 
 ```yaml

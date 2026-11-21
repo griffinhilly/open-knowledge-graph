@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A physical pendulum is an extended rigid body pivoted at a point. Its restoring torque is proportional to sin(θ), and for small angles it undergoes simple harmonic motion with period T = 2π√(I/(mgd)), where I is moment of inertia and d is distance to center of mass.
 
+## How It's Best Learned
+Hang a meter stick from a nail through a hole near one end, time ten small swings, and compare the result with T = 2π√(2L/3g), about 1.64 s. Then repeat with holes closer to the center, computing I = I_cm + md² each time. The period first falls slightly, reaching a minimum near d ≈ 0.29L, then rises sharply as d shrinks, which L_eq = I/(md) predicts.
+
+## Common Misconceptions
+- I in the period formula is the moment of inertia about the center of mass. (The body turns about the pivot, so I must be taken about the pivot, usually with I = I_cm + md².)
+- d is the length of the object. (d is the distance from the pivot to the center of mass, which is the lever arm for gravity's torque.)
+- Moving the pivot closer to the center of mass always makes the pendulum swing faster. (The period has a minimum; as d approaches zero the restoring torque vanishes and the period grows without limit.)
+- A heavier pendulum of the same shape has a longer period. (I and mgd both scale with mass, so mass cancels and only the shape and pivot position matter.)
+
 ## Questions
 
 ```yaml
@@ -57,12 +66,12 @@ A physical pendulum is an extended rigid body pivoted at a point. Its restoring 
 - question: "The period of a physical pendulum can be calculated using T = 2π√(L/g) as long as L is taken to be the total physical length of the object."
   type: true-false
   answer: false
-  explanation: "T = 2π√(L/g) applies only to the simple pendulum, where all mass is concentrated at a single point at distance L from the pivot. For a physical pendulum, the correct formula is T = 2π√(I/(mgd)). This reduces to the simple pendulum result only when I = mL² and d = L (all mass at the tip), which is not the case for any real extended object."
+  explanation: "T = 2π√(L/g) applies only to the simple pendulum, where all mass is concentrated at a single point at distance L from the pivot. For a physical pendulum, the correct formula is T = 2π√(I/(mgd)). This matches the simple pendulum result only when I/(md) happens to equal L, as when all the mass sits at the tip (I = mL², d = L); for a typical extended object it does not."
 
 - question: "Explain why a uniform rod pivoted at one end swings faster than a simple pendulum of the same total length, using the concept of equivalent length."
   type: short-answer
   answer: "The equivalent length of a physical pendulum is L_eq = I/(md). For a uniform rod pivoted at one end, I = mL²/3 and d = L/2, so L_eq = (mL²/3)/(m·L/2) = 2L/3. Since T = 2π√(L_eq/g), and 2L/3 < L, the rod has a shorter period than a simple pendulum of the same length. Physically, the mass is distributed along the rod with much of it closer to the pivot than the tip, so the rod's effective oscillation length is shorter than its total length."
-  explanation: "The equivalent length concept lets you map any physical pendulum to a simple pendulum for the purpose of calculating period. The 'effective length' is always less than the total length for uniform objects (center of mass is inside the object), which is why distributed-mass pendulums swing faster than point-mass pendulums of the same size."
+  explanation: "The equivalent length concept lets you map any physical pendulum to a simple pendulum for the purpose of calculating period. For a uniform rod pivoted at one end, the effective length (2L/3) is less than the total length, which is why it swings faster than a point-mass pendulum of the same length."
 ```
 
 ## Explainer

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 In a reference frame rotating with angular velocity ω, two pseudo-forces appear: the centrifugal force F_cf = m ω² r (pointing outward) and the Coriolis force F_cor = −2 m ω × v (perpendicular to velocity). The centrifugal force vanishes in the inertial frame (it accounts for centripetal acceleration in the rotating frame); the Coriolis force deflects moving objects perpendicular to their velocity.
 
+## How It's Best Learned
+Track one object in both frames. On a nearly frictionless platform turning counterclockwise, a puck slid outward from the center moves in a straight line for an observer above. Replot its positions in the platform's rotating coordinates at equal time steps to see the path curve to the right, the way −2mω × v predicts. Then estimate the Coriolis acceleration 2ωv for a car at 30 m/s on Earth: at most about 0.004 m/s².
+
+## Common Misconceptions
+- Centrifugal force flings an object outward when it is released from a spinning platform. (In the inertial frame no outward force acts; the released object moves off in a straight line along the tangent to its circle.)
+- The Coriolis force makes sinks drain in opposite directions in the two hemispheres. (At sink scale the Coriolis effect is far too small; the swirl comes from the basin's shape and leftover motion in the water.)
+- The Coriolis force speeds objects up or slows them down. (It is perpendicular to the velocity in the rotating frame, so it changes direction and does no work.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +73,7 @@ In a reference frame rotating with angular velocity ω, two pseudo-forces appear
 
 From your prerequisite on non-inertial frames and pseudo-forces, you know the fundamental idea: Newton's second law *F = ma* holds only in **inertial frames** — frames that are not accelerating relative to the fixed stars. When you work in an accelerating frame, you introduce **pseudo-forces** (fictitious forces) that have no physical source but account for the acceleration of the frame itself. In a car braking hard, you feel "thrown forward" — that's the pseudo-force that appears in the car's non-inertial (decelerating) frame. Rotating frames are a special case: instead of a one-time linear acceleration, the frame is continuously changing direction.
 
-Consider why rotation counts as acceleration at all: **centripetal acceleration** is required to keep any object moving in a circle (it points inward, toward the axis). From the rotating frame, an object that is stationary in the inertial frame appears to be spiraling outward — and to explain this within the rotating frame, you must introduce a pseudo-force pushing it outward. This is the **centrifugal force**: F_cf = mω²r, directed radially outward from the axis of rotation. In the inertial frame, there is no centrifugal force — what exists is centripetal force directed inward, keeping the object on its circular path. In the rotating frame, these cancel: centripetal force pushes in, centrifugal force pushes out, and the object appears stationary.
+Consider why rotation counts as acceleration at all: **centripetal acceleration** is required to keep any object moving in a circle (it points inward, toward the axis). From the rotating frame, an object that rides along with the platform appears to be at rest even though a real inward force acts on it — and to explain this within the rotating frame, you must introduce a pseudo-force pushing it outward. This is the **centrifugal force**: F_cf = mω²r, directed radially outward from the axis of rotation. In the inertial frame, there is no centrifugal force — what exists is centripetal force directed inward, keeping the object on its circular path. In the rotating frame, these cancel: centripetal force pushes in, centrifugal force pushes out, and the object appears stationary.
 
 The second pseudo-force is the **Coriolis force**: F_cor = −2m(ω × v). It appears only when an object is moving within the rotating frame — it is proportional to the object's velocity (as measured in the rotating frame) and directed perpendicular to that velocity. The cross product ω × v gives the direction: always at right angles to both the rotation axis and the object's velocity. The key intuition is this: when an object moves outward in a rotating frame, it is actually moving in a straight line in the inertial frame, but the frame is rotating under it — so from inside the frame, the path appears to curve. The Coriolis force is the pseudo-force that accounts for this apparent curvature.
 

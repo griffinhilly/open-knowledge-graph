@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Work done by a torque is W = ∫τ dθ, and instantaneous power is P = τω. The work-energy theorem states that work equals the change in rotational kinetic energy, W = ½I(ω_f² − ω_i²).
 
+## How It's Best Learned
+Spin up a flywheel two ways and check that they agree. A constant 4 N·m torque on a 2 kg·m² flywheel starting from rest gives α = 2 rad/s², so after 5 s it has turned 25 rad and reached 10 rad/s. The work τθ = 100 J matches ½Iω² = 100 J. Then compute the power at the end, τω = 40 W, twice the 20 W average, since power grows with ω under constant torque.
+
+## Common Misconceptions
+- A constant torque delivers constant power. (P = τω, so under constant torque the power rises as the body speeds up.)
+- The work done by a torque is τ times the number of revolutions. (The angle must be in radians; one revolution is 2π rad, so each turn takes 2πτ of work.)
+- A torque does work whenever it acts. (A torque on something that does not turn, such as a wrench on a stuck bolt, does no work because the angle turned is zero.)
+
 ## Questions
 
 ```yaml

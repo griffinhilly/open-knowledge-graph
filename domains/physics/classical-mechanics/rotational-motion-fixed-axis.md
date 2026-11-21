@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 When a rigid body rotates about a fixed axis, all points follow circular paths with the same angular velocity ω and angular acceleration α. The moment of inertia I plays the role of mass in τ = Iα.
 
+## How It's Best Learned
+Work one problem with the linear analogy written beside each step. A 2 kg solid disk of radius 0.5 m turns on a fixed axle, pushed by a 3 N force tangent to its rim. Then I = 0.25 kg·m², τ = 1.5 N·m and α = 6 rad/s², so after 2 s from rest ω = 12 rad/s and the rim moves at 6 m/s. Redo it for a hoop of the same mass and radius.
+
+## Common Misconceptions
+- An object has one moment of inertia, like its mass. (I depends on the axis; a thin rod has mL²/12 about its center and mL²/3 about one end.)
+- A constant torque makes a body spin at a constant rate. (A constant net torque gives a constant angular acceleration, so ω keeps changing; a constant ω needs zero net torque.)
+- A large force always produces a large torque. (Torque depends on the lever arm and angle, τ = rF sin θ; a force pushing on a door at its hinge produces almost none.)
+
 ## Questions
 
 ```yaml

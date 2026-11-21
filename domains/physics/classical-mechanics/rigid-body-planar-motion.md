@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A rigid body in 2D undergoes both translational and rotational motion. Its motion can be analyzed as motion of the center of mass plus rotation about the center of mass: total KE = ½Mv_cm² + ½Iω².
 
+## How It's Best Learned
+Work a uniform rod of mass M and length L lying on frictionless ice, struck perpendicular to its length at one end with impulse J. Use J = Mv_cm and J(L/2) = (ML²/12)ω to get v_cm = J/M and ω = 6J/(ML). Then find the point momentarily at rest: L/6 past the center, two-thirds of the way from the struck end. Repeat with the strike at the center, where ω = 0.
+
+## Common Misconceptions
+- A force applied off-center makes the body spin instead of moving, so its center accelerates less. (For a free body the center of mass accelerates at F/M wherever the force acts; an off-center force adds rotation on top of the same translation.)
+- Στ = Iα can be written about any point you like. (The simple form holds about the center of mass or a fixed axis; about an arbitrary accelerating point it needs extra terms.)
+- ½I_cm ω² is the whole kinetic energy of a rolling or tumbling body. (That is only the rotational part about the center of mass; the translational term ½Mv_cm² must be added.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ A rigid body in 2D undergoes both translational and rotational motion. Its motio
     - "Equal to √(2gh) — rolling objects reach the same speed as sliding point masses"
     - "Less than √(2gh) — energy is split between translation and rotation, leaving less for translational speed"
     - "Greater than √(2gh) — rotation adds kinetic energy to the system"
-    - "The comparison depends on the object's shape but not its mass"
+    - "The comparison depends on the object's mass but not its shape"
   answer: 1
   explanation: "A frictionlessly sliding point mass converts all potential energy to translational KE: ½Mv² = Mgh, giving v = √(2gh). A rolling rigid body must also supply rotational KE (½Iω²), so less energy is available for translation. With v_cm = Rω, both kinetic energy terms depend on v_cm, and conservation of energy gives v_cm = √(2gh / (1 + I/MR²)) < √(2gh). The shape (via I/MR²) determines exactly how much slower it is."
 

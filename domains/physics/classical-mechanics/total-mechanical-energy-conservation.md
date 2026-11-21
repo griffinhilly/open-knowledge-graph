@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The total mechanical energy E = K + U is conserved when only conservative forces act. This powerful principle reduces dynamics to finding turning points and velocities without integrating the equations of motion.
 
+## How It's Best Learned
+Sketch U(x) = ½kx² for a mass on a spring, draw horizontal lines for several energies E, and mark the turning points where each line meets the curve. Read the speed at any x from K = E − U(x). Then repeat for a pendulum on a rigid rod, U = mgL(1 − cos θ): with E below 2mgL it swings back and forth, and with E above 2mgL it goes over the top.
+
+## Common Misconceptions
+- Mechanical energy is conserved whenever there is no friction. (Non-conservative forces that do net work, such as a hand pushing or an engine, change it; a normal force from a fixed surface does no work and leaves it unchanged.)
+- At a turning point the particle has zero acceleration because it is at rest. (Its velocity is zero, but the force −dU/dx is generally not zero, which is why it turns back.)
+- Potential energy has an absolute value, so the total energy must be positive. (Only differences in U matter; the zero is a choice, and with the usual choice a bound gravitational orbit has negative total energy.)
+
 ## Questions
 
 ```yaml

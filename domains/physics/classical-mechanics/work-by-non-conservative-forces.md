@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Non-conservative forces (friction, air resistance) do path-dependent work and dissipate mechanical energy into heat. The work-energy theorem still holds—W_total = ΔKE—but you must explicitly include W_friction and other non-conservative work. Mechanical energy (KE + PE) decreases by an amount equal to the magnitude of work done by these forces.
 
+## How It's Best Learned
+Put numbers into the Explainer's ramp with m = 2 kg. The 4 m ramp at 30° drops 2 m, so gravity does about 39.2 J; the normal force is mg cos 30° ≈ 17.0 N, so friction does about −13.6 J and the box arrives with about 25.6 J. Then drag the box across a level floor between two points by a straight path and by one twice as long, and compare the friction work.
+
+## Common Misconceptions
+- Friction destroys energy. (It converts mechanical energy into thermal energy; the total energy stays the same.)
+- Kinetic friction on an incline is μ_k mg. (The normal force on an incline is mg cos θ, so the friction is μ_k mg cos θ.)
+- Friction work is μ_k N times the straight-line distance between start and end. (It uses the distance actually traveled along the path, which is why a winding route costs more.)
+- A heavier box slides down a rough ramp more slowly because friction on it is larger. (Friction and the gravity component both scale with mass, so the acceleration g(sin θ − μ_k cos θ) does not depend on mass.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Non-conservative forces (friction, air resistance) do path-dependent work and di
 - question: "Why can't we define a potential energy function for friction, the way we define gravitational potential energy?"
   type: short-answer
   answer: "Potential energy is defined for conservative forces because their work depends only on position (start and end points), not on path. Gravitational PE works because gravity does the same work between any two heights regardless of route — PE = mgh captures this path-independence. Friction's work depends on path length: drag an object in a complete circle and friction does negative work the entire time, even though you return to the starting position. There is no function of position whose change equals the work done by friction, so no potential energy can be defined for it."
-  explanation: "The roundtrip test is the clearest diagnostic: a conservative force does zero net work on a closed loop (all PE is recovered). Friction always does negative work, accumulating energy loss on any loop. This path-dependence is precisely why PE cannot be defined and why mechanical energy is not conserved when friction is present."
+  explanation: "The roundtrip test is the clearest diagnostic: a conservative force does zero net work on a closed loop (all PE is recovered). Kinetic friction from a fixed surface always does negative work on the sliding object, accumulating energy loss on any loop. This path-dependence is precisely why PE cannot be defined and why mechanical energy is not conserved when friction is present."
 
 - question: "A block of mass 5 kg slides down a 3-meter rough ramp (30° incline, μₖ = 0.3), starting from rest. Which expression correctly gives the block's final kinetic energy?"
   type: multiple-choice

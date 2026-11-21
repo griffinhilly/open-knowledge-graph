@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A rotating object has kinetic energy KE_rot = ½ I ω², where I is the moment of inertia about the rotation axis and ω is angular velocity. This is the rotational analog of KE = ½ m v². For an object both rotating and translating, total KE = ½ m v_CM² + ½ I_CM ω², where both terms contribute to the energy.
 
+## How It's Best Learned
+Build ½Iω² from ½mv² before using the formula. Two 1 kg masses on a light rod, each 0.5 m from the axis and spinning at 4 rad/s, move at 2 m/s, so their kinetic energies sum to 4 J; I = 0.5 kg·m² gives ½(0.5)(4²) = 4 J as well. Then move the masses out to 1 m and see the energy at the same ω rise to 16 J.
+
+## Common Misconceptions
+- Rotational kinetic energy is a different kind of energy from ordinary kinetic energy. (It is the ½mv² of every particle, summed; ½Iω² is a shortcut for that sum.)
+- Doubling the spin rate doubles the rotational kinetic energy. (The energy goes as ω², so it quadruples.)
+- For a rolling object you can add ½Mv_CM² to ½Iω² with I taken about the contact point. (With I about the contact point, ½Iω² already gives the total kinetic energy; adding the translational term counts it twice.)
+- At the same ω, the heavier object always has more rotational kinetic energy. (It depends on I, so a lighter hoop can carry more than a heavier solid disk of the same radius.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +79,4 @@ The analogy runs deep and is worth tracing explicitly. In translation, kinetic e
 
 The real power emerges when an object both rotates and translates simultaneously — like a wheel rolling down a ramp or a ball rolling across a floor. The **total kinetic energy** has two additive terms: translational KE of the center of mass moving through space (½mv_CM²) plus rotational KE about the center of mass (½I_CM ω²). Both terms are funded by the same source of energy — gravitational potential energy when rolling down an incline. This is why a hollow cylinder rolls slower to the bottom of a ramp than a solid sphere of the same mass and radius: the hollow cylinder concentrates its mass at large radius, giving it a larger I, so a greater fraction of the available potential energy is channeled into rotation and less into translational speed.
 
-Energy methods using this framework are extremely efficient. For a rolling object on a frictionless incline, you can write the energy equation at two points: (½mv² + ½Iω² + mgh)_initial = (½mv² + ½Iω² + mgh)_final. The rolling-without-slipping constraint v_CM = Rω links the translational and rotational terms, making the equation solvable for the final speed without ever computing torques or angular accelerations step by step. This single equation replaces what would otherwise require separate translational and rotational Newton's laws and a careful treatment of the static friction force that sustains rolling.
+Energy methods using this framework are extremely efficient. For an object rolling without slipping down an incline, you can write the energy equation at two points: (½mv² + ½Iω² + mgh)_initial = (½mv² + ½Iω² + mgh)_final. The rolling-without-slipping constraint v_CM = Rω links the translational and rotational terms, making the equation solvable for the final speed without ever computing torques or angular accelerations step by step. This single equation replaces what would otherwise require separate translational and rotational Newton's laws and a careful treatment of the static friction force that sustains rolling.

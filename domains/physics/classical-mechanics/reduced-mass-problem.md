@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 In a two-body gravitational system (e.g., Earth–Sun or binary stars), the center of mass moves with constant velocity, and the relative motion reduces to a single-body problem: a reduced mass μ = m₁ m₂ / (m₁ + m₂) orbits a fixed potential with mass M = m₁ + m₂. When one mass dominates (m₁ >> m₂), the reduced mass μ ≈ m₂, and the lighter body orbits the heavier one.
 
+## How It's Best Learned
+Before any derivation, compute μ for mass ratios of 1:1, 1:10 and 1:1000. The results, 0.5, about 0.91 and about 0.999 times the smaller mass, show μ approaching the lighter mass as the other grows. Then subtract the two bodies' equations of motion to derive μr̈ = F(r), and check that gravity's −Gm₁m₂/r² can be rewritten as −GμM/r², the pull of a fixed mass M on a mass μ.
+
+## Common Misconceptions
+- The reduced mass is the mass of the lighter body. (μ combines both masses and is smaller than either one; it approaches the lighter mass only when the other is much heavier.)
+- In a star-planet system the star stays fixed. (Both bodies orbit the common center of mass; the star's orbit is small because each body's distance from the center of mass is inversely proportional to its mass.)
+- Using μ is an approximation for when one body is much heavier. (The reduction is exact for any mass ratio; only replacing μ with the lighter mass is an approximation.)
+- Solving for r gives each body's path directly. (It gives the separation vector; each position then follows from R and r, for example r₁ = R + (m₂/M)r.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +40,7 @@ In a two-body gravitational system (e.g., Earth–Sun or binary stars), the cent
     - "Because the Sun's orbital velocity is exactly zero in the solar system's rest frame"
     - "Because the Earth's orbital period is short enough that the Sun's motion is negligible"
   answer: 1
-  explanation: "When one mass dominates (m₁ ≫ m₂), the reduced mass μ = m₁m₂/(m₁+m₂) ≈ m₂. The equation of motion for the relative coordinate r becomes μr̈ = F(r), which with μ ≈ m₂ is essentially the equation for m₂ orbiting a fixed mass. The Sun does wobble slightly (the actual CM is near the Sun's surface), but the correction is one part in 300,000. The reduced-mass framework makes this approximation and its error quantitatively precise."
+  explanation: "When one mass dominates (m₁ ≫ m₂), the reduced mass μ = m₁m₂/(m₁+m₂) ≈ m₂. The equation of motion for the relative coordinate r becomes μr̈ = F(r), which with μ ≈ m₂ is essentially the equation for m₂ orbiting a fixed mass. The Sun does wobble slightly (the Earth–Sun CM lies only about 450 km from the Sun's center, deep inside the Sun), but the correction is one part in 300,000. The reduced-mass framework makes this approximation and its error quantitatively precise."
 
 - question: "Two stars of equal mass m are in mutual gravitational orbit. What is their reduced mass, and what does this tell you about their orbital geometry?"
   type: multiple-choice

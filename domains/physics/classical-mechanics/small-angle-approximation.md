@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 For small angles θ, sin(θ) ≈ θ and cos(θ) ≈ 1 convert nonlinear equations into linear ones. This approximation is essential for treating oscillating systems as simple harmonic, enabling analytical solutions.
 
+## How It's Best Learned
+Build a table of θ in radians, sin θ and the percentage error of sin θ ≈ θ at 5°, 10°, 20°, 30° and 45°. The errors, about 0.1%, 0.5%, 2%, 5% and 11%, show where the approximation holds. Then time ten swings of a string pendulum released from 5° and from 45°: the large swings take a few percent longer (about 4% at a full 45° amplitude), the amplitude dependence that the approximation removes.
+
+## Common Misconceptions
+- sin θ ≈ θ works with the angle in degrees. (It works only in radians; sin 10° is about 0.17, not 10.)
+- A pendulum's period is independent of amplitude at any amplitude. (Isochrony is a small-angle result; the period grows with amplitude, by about 4% at a 45° amplitude for a simple pendulum.)
+- In the potential energy mgL(1 − cos θ), you can use cos θ ≈ 1. (That makes the potential energy zero; you need the next term, cos θ ≈ 1 − θ²/2, which gives U ≈ ½mgLθ².)
+
 ## Questions
 
 ```yaml
@@ -62,7 +70,7 @@ For small angles θ, sin(θ) ≈ θ and cos(θ) ≈ 1 convert nonlinear equation
 
 ## Explainer
 
-From your study of the physical pendulum, you arrived at the equation of motion by applying Newton's second law for rotation: the restoring torque is τ = -mg·L·sin(θ), giving d²θ/dt² = -(g/L)·sin(θ). This is a **nonlinear** differential equation — the presence of sin(θ) rather than θ makes it analytically intractable for large amplitudes. No closed-form solution exists. The small-angle approximation is the key that transforms this equation into one you already know how to solve.
+From your study of the physical pendulum, you arrived at the equation of motion by applying Newton's second law for rotation: the restoring torque is τ = -mg·L·sin(θ), giving d²θ/dt² = -(g/L)·sin(θ). This is a **nonlinear** differential equation — the presence of sin(θ) rather than θ makes it analytically intractable for large amplitudes. No solution in elementary functions exists; the exact solution needs elliptic functions. The small-angle approximation is the key that transforms this equation into one you already know how to solve.
 
 The approximation rests on the **Taylor expansion** of sin(θ) around θ = 0 (with θ in radians): sin(θ) = θ − θ³/6 + θ⁵/120 − ⋯. For small θ, each successive term is far smaller than the previous one. At θ = 0.1 rad (about 5.7°), the first dropped term θ³/6 ≈ 0.000167 — less than 0.2% of θ itself. We simply discard all terms beyond first order, leaving **sin(θ) ≈ θ**. Similarly, cos(θ) = 1 − θ²/2 + ⋯, so **cos(θ) ≈ 1** for small θ. The entire approximation depends on working in radians, where the small-angle series has this clean form — in degrees, none of this works.
 

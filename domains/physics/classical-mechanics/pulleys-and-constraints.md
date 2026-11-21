@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Ideal pulleys redirect forces without losses, maintaining constant tension. Constraint forces (like tension) can be eliminated by using constraint equations relating accelerations of connected masses, reducing the number of equations needed.
 
+## How It's Best Learned
+Measure each mass's position downward from the fixed pulley, write the total rope length in those coordinates, and differentiate twice to get the acceleration constraint. Start with the Atwood machine, where x_A + x_B = constant gives a_A = −a_B. Then hang mass B from a movable pulley, where 2x_B + x_A = constant gives a_A = −2a_B, and check it by asking how far A moves when B drops 1 cm.
+
+## Common Misconceptions
+- The rope tension equals the weight of the hanging mass. (That holds only if the mass is not accelerating; in a moving Atwood machine the tension lies between the two weights.)
+- Masses connected by one rope always share the same acceleration magnitude. (With a movable pulley the load moves half as far as the free end, so its acceleration is half as large; the rope-length equation sets the ratio.)
+- The heavier mass in an Atwood machine falls with acceleration g. (The tension holds it back; with heavier mass m_B and an ideal pulley, a = (m_B − m_A)g/(m_A + m_B), which is less than g.)
+- A pulley with mechanical advantage reduces the work needed to lift a load. (The force drops, but the free end moves farther by the same factor, so for an ideal system the work is unchanged.)
+
 ## Questions
 
 ```yaml

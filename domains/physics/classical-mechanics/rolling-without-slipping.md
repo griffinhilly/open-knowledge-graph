@@ -22,7 +22,15 @@ status: validated
 # Rolling Without Slipping
 
 ## Core Idea
-Rolling without slipping enforces the kinematic constraint v_CM = R ω: the center-of-mass velocity equals radius times angular velocity. This couples translation and rotation, reducing degrees of freedom. In energy analysis, rolling objects combine translational KE (½ m v²) and rotational KE (½ I ω²); the fraction going to each depends on the moment of inertia (e.g., 1/3 rotational for a solid cylinder, 2/5 for a solid sphere).
+Rolling without slipping enforces the kinematic constraint v_CM = R ω: the center-of-mass velocity equals radius times angular velocity. This couples translation and rotation, reducing degrees of freedom. In energy analysis, rolling objects combine translational KE (½ m v²) and rotational KE (½ I ω²); the fraction going to each depends on the moment of inertia (e.g., 1/3 rotational for a solid cylinder, 2/7 for a solid sphere).
+
+## How It's Best Learned
+Roll a can with a chalk mark on its rim through one full turn and measure how far its center moves: the distance should equal the circumference, 2πR. Differentiating that relation, x = Rθ, gives v_CM = Rω. Then add translational and rotational velocities at four points: the top moves at 2v_CM, the center at v_CM, the contact point at zero, and the front point level with the center at √2 v_CM.
+
+## Common Misconceptions
+- Every point on a rolling wheel moves forward at v_CM. (Velocities add: the top moves at 2v_CM and the contact point is momentarily at rest.)
+- v_CM = Rω holds whenever a wheel spins while it moves. (It holds only without slipping; a skidding wheel has v_CM > Rω and a wheel spinning in place on ice has v_CM < Rω.)
+- A wheel needs static friction to keep rolling at steady speed on level ground. (Ideal steady rolling on level ground needs no friction; static friction is called on when something, such as a slope or an applied torque, would otherwise make v_CM and Rω change unequally.)
 
 ## Questions
 

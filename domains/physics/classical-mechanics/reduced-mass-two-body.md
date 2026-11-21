@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The two-body problem can be reduced to a one-body problem using the reduced mass μ = m₁m₂/(m₁+m₂). The relative motion evolves as if a single particle of mass μ moves in the central force, while the center of mass moves uniformly.
 
+## How It's Best Learned
+Check the kinetic-energy split with numbers before trusting the algebra. A 1 kg mass moving at 3 m/s toward a 2 kg mass at rest has 4.5 J. The center of mass moves at 1 m/s, so ½MV² = 1.5 J; μ = 2/3 kg and the relative speed is 3 m/s, so ½μṙ² = 3 J. Then draw each body's orbit around the center of mass as a scaled copy of the relative orbit.
+
+## Common Misconceptions
+- Each body's orbit around the center of mass has a different period from the relative orbit. (Each body's path is a scaled copy of the relative orbit, so all three share one period.)
+- The relative orbit is the same size as one body's orbit around the center of mass. (Its size is the sum of the two bodies' orbit sizes, since r = r₁ − r₂.)
+- The total kinetic energy is ½μṙ². (That is only the relative part; the full kinetic energy adds ½MV², which is zero only in the center-of-mass frame.)
+
 ## Questions
 
 ```yaml

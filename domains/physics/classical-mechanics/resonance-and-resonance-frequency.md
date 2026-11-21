@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Resonance occurs when the driving frequency matches the natural frequency (or close to it), producing a large-amplitude steady-state oscillation. The sharpness and height of the resonance peak depend on damping: less damping yields a sharper, taller peak (high quality factor Q). Resonance is exploited in radio tuning and mechanical systems but must be avoided in structures (buildings, bridges) to prevent dangerous vibrations.
 
+## How It's Best Learned
+Drive an oscillator by hand: hold the top of a spring with a mass on it and move your hand up and down slowly, then near the natural frequency, then fast. Slow driving gives a small response in step with your hand, matched driving gives a large one, and fast driving gives a small one moving opposite to your hand. Then plot |A(ω)| for two damping values on the same axes to compare peak height and width.
+
+## Common Misconceptions
+- Resonance needs a large driving force. (A small periodic force at the right frequency builds a large amplitude over many cycles; damping sets the limit.)
+- At resonance the amplitude keeps growing forever. (With damping it grows until the energy lost per cycle equals the energy supplied per cycle, then holds steady.)
+- An object such as a string or a bridge has one resonant frequency. (Extended objects have many normal modes, each with its own resonant frequency.)
+- The amplitude peak sits exactly at ω₀ for any damping. (Damping shifts the amplitude peak below ω₀; for light damping the shift is small.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ Resonance occurs when the driving frequency matches the natural frequency (or cl
 
 - question: "Explain why resonance can be both deliberately exploited and deliberately avoided in engineering, and give an example of each use case."
   type: short-answer
-  answer: "Resonance is exploited when large-amplitude response to a small driving force is desired. In a radio receiver, a high-Q circuit resonates at one frequency to select that carrier signal from background noise. In musical instruments, air columns and strings are designed to resonate at specific frequencies to amplify sound. Resonance is avoided when large oscillations would be destructive. Bridges, buildings, and mechanical structures must have natural frequencies far from typical driving frequencies (traffic, wind, seismic activity) to prevent runaway oscillation — the Tacoma Narrows Bridge collapsed when wind drove oscillations near a structural resonance. The same principle (driving frequency matching natural frequency → large amplitude) is a tool when controlled and a hazard when not."
+  answer: "Resonance is exploited when large-amplitude response to a small driving force is desired. In a radio receiver, a high-Q circuit resonates at one frequency to select that carrier signal from background noise. In musical instruments, air columns and strings are designed to resonate at specific frequencies to amplify sound. Resonance is avoided when large oscillations would be destructive. Bridges, buildings, and mechanical structures must have natural frequencies far from typical driving frequencies (traffic, wind, seismic activity) to prevent runaway oscillation. The same principle (driving frequency matching natural frequency → large amplitude) is a tool when controlled and a hazard when not."
   explanation: "The key is that resonance itself is neither good nor bad — it is a physical phenomenon whose consequences depend on context. Whether you want to amplify a signal (radio), sustain a tone (instrument), or prevent catastrophic vibration (structure) determines whether resonance is the goal or the danger."
 ```
 

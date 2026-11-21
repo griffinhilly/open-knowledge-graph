@@ -24,12 +24,20 @@ status: validated
 # Torque and Angular Acceleration Relations
 
 ## Core Idea
-The net torque equals the moment of inertia times angular acceleration: τ_net = Iα. This is the rotational analog of Newton's second law and applies to both rigid bodies and systems of particles.
+The net torque equals the moment of inertia times angular acceleration: τ_net = Iα. This is the rotational analog of Newton's second law and applies to rigid bodies; a general system of particles obeys the broader form τ_net = dL/dt.
+
+## How It's Best Learned
+Solve an Atwood machine with a massive pulley: 3 kg and 1 kg hanging from a solid-disk pulley of mass 2 kg and radius 0.1 m. Write F = ma for each mass, (T₁ − T₂)R = Iα for the pulley, and a = αR. You get a = 2g/5 ≈ 3.92 m/s², below the massless-pulley value g/2, with tensions of about 17.6 N and 13.7 N. Check that their difference times R equals Iα.
+
+## Common Misconceptions
+- The tension is the same on both sides of any pulley. (When the pulley has rotational inertia and is angularly accelerating, the two tensions differ, and their difference supplies the net torque.)
+- Zero net torque means the object is not rotating. (Zero net torque means constant angular velocity, which can be nonzero.)
+- τ = Iα works with τ and I taken about any axes. (Torque and moment of inertia must be about the same axis, either a fixed axis or one through the center of mass.)
 
 ## Questions
 
 ```yaml
-- question: "Two identical masses hang on either side of a pulley. In which scenario does the system have lower linear acceleration?"
+- question: "Two unequal masses hang on either side of a pulley. In which scenario does the system have lower linear acceleration?"
   type: multiple-choice
   options:
     - "When the pulley is very light (negligible moment of inertia)"
@@ -54,7 +62,7 @@ The net torque equals the moment of inertia times angular acceleration: τ_net =
   answer: false
   explanation: "Moment of inertia explicitly depends on mass distribution: I = ∫r² dm. A hollow cylinder (all mass at the rim) has a greater moment of inertia than a solid cylinder of the same mass and radius, because all the mass sits at maximum r. The r² weighting means even modest redistributions of mass — like a figure skater extending their arms — have large effects on I."
 
-- question: "In a pulley-and-mass system where the pulley has a nonzero moment of inertia, the rope tension must be different on the two sides of the pulley."
+- question: "In a pulley-and-mass system where the pulley has a nonzero moment of inertia and is angularly accelerating, the rope tension must be different on the two sides of the pulley."
   type: true-false
   answer: true
   explanation: "For the pulley to angularly accelerate, there must be a net torque: τ_net = (T₁ − T₂)R = Iα. This requires T₁ ≠ T₂. If the tensions were equal, the net torque on the pulley would be zero, meaning no angular acceleration — inconsistent with the hanging masses accelerating. Unequal tension is the defining feature of a massive pulley problem and is what distinguishes it from the massless-pulley case."
