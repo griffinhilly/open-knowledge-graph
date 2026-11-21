@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 To analyze information, students first decide what to measure, collect the data (using surveys or observations), and organize it into categories. Tally marks, lists, and tables are useful organizational tools.
 
+## How It's Best Learned
+Run a short, real class survey, such as "What is your favorite season?", with the answer choices set before anyone answers. Learners tally each answer as it is called out, grouping marks in fives, then copy the totals into a frequency table. As a last step, they check that the table's totals add up to the number of people asked.
+
+## Common Misconceptions
+- You can collect answers first and decide on the question afterward. (The question decides what to ask and which categories to use, so it has to come first.)
+- A few answers that do not fit the categories can be left out. (Every response should be counted. Add an "other" category if needed, or the totals will not match the number of people surveyed.)
+- A frequency table shows different information from the tally chart it came from. (It shows the same counts, written as numbers so the categories are easier to read and compare.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The flux of radiation received from a star decreases with the square of the distance from the star, following the inverse square law. Flux is proportional to luminosity and inversely proportional to distance squared, which connects a star's intrinsic power output to observed brightness. This fundamental relationship enables determination of stellar luminosities from observed fluxes once distances are known.
 
+## How It's Best Learned
+Shine a small bulb through a square hole and hold graph paper at 1, 2 and 3 m from the bulb. The lit patch covers 1, 4 and 9 times as many squares, so each square gets 1/4 and then 1/9 as much light. Then use F = L/(4πd²) on the Sun: Earth receives about 1,361 W/m², so Mars, at 1.52 AU, receives about 1,361/1.52² ≈ 590 W/m².
+
+## Common Misconceptions
+- Twice as far away means half as bright. (Flux falls with the square of distance, so twice as far means one quarter of the flux.)
+- Starlight fades with distance because the light loses energy as it travels. (Within the galaxy, a photon crossing empty space keeps its energy. Flux falls because the same power spreads over a larger sphere. Dust, and redshift over cosmic distances, add further dimming.)
+- Flux and luminosity are two names for brightness. (Luminosity is a star's total power output in watts and does not depend on the observer. Flux is the power per square meter that reaches the observer, and it depends on distance.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ The flux of radiation received from a star decreases with the square of the dist
 - question: "A star that appears as the brightest object in the night sky is not necessarily the most luminous star — it could be moderately luminous but relatively close to Earth."
   type: true-false
   answer: true
-  explanation: "True. Apparent brightness (flux) depends on both luminosity and distance: F = L / (4πd²). A nearby, moderately luminous star can appear far brighter than a distant supergiant. Sirius, the brightest star in the night sky, is not among the most luminous stars in our galaxy — it appears bright because it is only 8.6 light-years away. Alpha Centauri A appears faint despite being similar to the Sun because even a few light-years of distance dramatically reduces flux."
+  explanation: "True. Apparent brightness (flux) depends on both luminosity and distance: F = L / (4πd²). A nearby, moderately luminous star can appear far brighter than a distant supergiant. Sirius, the brightest star in the night sky, is not among the most luminous stars in our galaxy — it appears bright because it is only 8.6 light-years away. Alpha Centauri A, a star similar to the Sun, appears tens of billions of times fainter than the Sun because even a few light-years of distance dramatically reduces flux."
 
 - question: "Doubling the distance from a star reduces the observed flux by half."
   type: true-false
@@ -72,4 +80,4 @@ This equation is the bridge between what a star *is* (its luminosity, an intrins
 
 The practical power of F = L / (4πd²) lies in what it lets you calculate when you know two of the three quantities. If you measure a star's flux (from photometry, which you've studied via apparent magnitude) and you know its distance (from parallax or another method), you can solve for its luminosity — its true power output. Conversely, if you know a star's luminosity by other means (for instance, from its spectral type or because it is a Cepheid variable with a known period-luminosity relation), measuring its flux lets you determine its distance. This second application is the basis of the **standard candle** method and is central to how astronomers measure distances across the universe.
 
-The inverse square law also explains the magnitude system's logarithmic structure. Because flux decreases so rapidly with distance, the range of stellar brightnesses we observe spans many orders of magnitude — from the Sun's flux at Earth to the faintest detectable galaxies, the ratio is roughly 10²⁵. The magnitude scale compresses this enormous range into manageable numbers. Every difference of 5 magnitudes corresponds to a factor of 100 in flux, which in turn corresponds to a factor of 10 in distance (since 10² = 100). This tight coupling between magnitudes, fluxes, and distances pervades all of observational astronomy.
+The inverse square law also explains the magnitude system's logarithmic structure. Because flux decreases so rapidly with distance, the range of stellar brightnesses we observe spans many orders of magnitude — from the Sun's flux at Earth to the faintest detectable galaxies, the ratio is roughly 10²³. The magnitude scale compresses this enormous range into manageable numbers. Every difference of 5 magnitudes corresponds to a factor of 100 in flux, which in turn corresponds to a factor of 10 in distance (since 10² = 100). This tight coupling between magnitudes, fluxes, and distances pervades all of observational astronomy.

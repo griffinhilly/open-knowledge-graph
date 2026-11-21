@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Seconds after the Big Bang, the hot, dense early universe underwent nuclear fusion, creating primordial hydrogen, helium, and trace amounts of deuterium and lithium. Nucleosynthesis predictions depend sensitively on baryon density and the expansion rate, allowing observational tests of cosmological models and constraints on dark matter.
 
+## How It's Best Learned
+Work out the helium fraction from one number: when fusion begins there is about 1 neutron for every 7 protons. Take 16 nucleons (2 neutrons and 14 protons), lock both neutrons into one helium-4 nucleus, and helium's share of the mass is 4/16, or 25%. Then study a plot of predicted abundances against baryon density to see which element changes most steeply.
+
+## Common Misconceptions
+- The Big Bang made all the elements, including carbon and iron. (It made mainly hydrogen and helium, with traces of deuterium, helium-3 and lithium. Heavier elements come from stars.)
+- The 75% hydrogen and 25% helium split counts atoms. (The split is by mass. A helium nucleus has about four times the mass of a hydrogen nucleus, so there is roughly one helium nucleus for every 12 hydrogen nuclei.)
+- A universe with more ordinary matter would keep more deuterium. (The reverse holds. At higher baryon density, more deuterium is fused into helium-4, so less of it survives.)
+- Most of the helium in the universe was made in stars. (Most of it was made in the first minutes. Stars have added only a modest amount on top of the primordial share of about 25% by mass.)
+
 ## Questions
 
 ```yaml

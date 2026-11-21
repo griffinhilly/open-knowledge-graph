@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A fact family connects multiplication and division facts using three numbers. For example, 3, 4, and 12 form the family: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Learning one fact helps recall the others.
 
+## How It's Best Learned
+Build one array of 12 counters in 3 rows of 4. The learner writes all four equations the array shows: 3 × 4 = 12 and 4 × 3 = 12 by reading rows and columns, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3 by splitting the array into rows or into columns. Then give three numbers, such as 6, 7 and 42, and have them write the family without counters.
+
+## Common Misconceptions
+- 6 ÷ 42 = 7 belongs in the 6, 7, 42 family. (In the division facts, the product 42 comes first: 42 ÷ 6 = 7 and 42 ÷ 7 = 6.)
+- Any three numbers can make a fact family, such as 3, 5 and 12. (Two of the numbers must multiply to make the third. Since 3 × 5 = 15, the numbers 3, 5 and 12 are not a family.)
+- Every fact family has four facts. (A family built on a square fact, such as 7 × 7 = 49, has only two: 7 × 7 = 49 and 49 ÷ 7 = 7.)
+
 ## Questions
 
 ```yaml

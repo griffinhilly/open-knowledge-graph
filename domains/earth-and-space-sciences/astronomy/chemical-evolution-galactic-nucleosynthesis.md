@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Galaxies enrich themselves with heavy elements through successive generations of star formation and stellar feedback. Elements heavier than helium are created in stars (via fusion and neutron capture) and dispersed when stars explode as supernovae, enriching the interstellar medium. Measuring metallicity patterns across stellar populations reveals a galaxy's star formation history and the timescales of chemical enrichment.
 
+## How It's Best Learned
+First learn the bracket notation with one example: [Fe/H] = −1.0 means the star has one tenth of the Sun's iron-to-hydrogen ratio. Then sketch a timeline after a single burst of star formation. Core-collapse supernovae add alpha elements within millions of years, and Type Ia supernovae add iron after hundreds of millions. Use the timeline to predict the plateau and the knee in a plot of [α/Fe] against [Fe/H].
+
+## Common Misconceptions
+- In astronomy, "metals" means metals such as iron and copper. (Astronomers call every element heavier than helium a metal, including carbon, nitrogen and oxygen.)
+- Fusion in stellar cores made all the heavy elements. (Core fusion releases energy only up to about iron. Most heavier elements form by neutron capture, slowly in AGB stars and rapidly in violent events such as neutron star mergers.)
+- A star's metallicity gives its exact age. (Metallicity tracks age only roughly. Different parts of a galaxy enrich at different rates, so stars of similar age can have quite different [Fe/H].)
+- A star's surface metallicity rises as it ages because it makes metals inside. (The surface mostly keeps the composition of the gas the star formed from. Products of core fusion largely stay inside, apart from some mixing in late phases.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Multi-step word problems require multiple operations and decisions about which numbers to use and in what order. Students draw pictures, write equations, and solve step-by-step, checking that their answer makes sense.
 
+## How It's Best Learned
+Use problems that mix multiplication or division with addition or subtraction, such as "Maria has 3 bags with 6 apples each and gives away 7." Before computing, the learner writes a short plan: what the question asks, what must be found first, and which operation fits each step. Then they solve one step at a time (3 × 6 = 18, then 18 − 7 = 11) and check the answer against the story.
+
+## Common Misconceptions
+- The steps go in the order the numbers appear. (The order depends on what each step needs. In "Maya gave away 9 of the crayons in her 4 boxes of 8," the 9 comes first, but you need 4 × 8 = 32 before you can subtract 9.)
+- "3 bags with 6 apples each" means you add 3 + 6. (That phrase describes 3 equal groups, so the total is 3 × 6 = 18.)
+- If every calculation is correct, the answer is correct. (Correct arithmetic with the wrong plan still gives a wrong answer, so check that the result fits the story.)
+
 ## Questions
 
 ```yaml

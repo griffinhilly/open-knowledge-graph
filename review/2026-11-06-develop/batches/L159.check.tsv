@@ -1,0 +1,87 @@
+domains/biology/physiology/acid-base-balance-renal-regulation.md	how	3	0	ok
+domains/biology/physiology/acid-base-balance-renal-regulation.md	mis	8	0	ok
+domains/biology/physiology/acid-base-respiratory-compensation.md	how	4	0	ok	HH arithmetic verified (7.40, 7.10, 7.30)
+domains/biology/physiology/acid-base-respiratory-compensation.md	mis	8	0	ok	Not fixed (understatement, not certain-wrong): Core Idea says renal mechanisms "take hours"; onset is hours, full effect 3-5 days.
+domains/biology/physiology/acid-base-respiratory-compensation.md	old:q:4:explanation	1	1	fixed	"partial compensation can normalize pH" contradicted Q3 and the Explainer; now "compensation can bring pH close to normal".
+domains/biology/physiology/adrenal-catecholamine-secretion.md	how	4	0	ok
+domains/biology/physiology/adrenal-catecholamine-secretion.md	mis	8	0	ok
+domains/biology/physiology/adrenal-catecholamine-secretion.md	old:core	1	1	fixed	"chromaffin cells lack extensive synaptic input" contradicted the file's own Q0 and Explainer; now states direct preganglionic innervation.
+domains/biology/physiology/adrenal-catecholamine-secretion.md	old:q:4:explanation	1	1	fixed	"only endocrine tissue directly innervated by the sympathetic nervous system" false (renal JG cells, pancreatic islets); now says it receives preganglionic fibers directly with no postganglionic neuron.
+domains/biology/physiology/airway-resistance-breathing.md	how	4	0	ok	1/0.8^4 = 2.44 and 100R/1000 = 0.1R verified
+domains/biology/physiology/airway-resistance-breathing.md	mis	6	0	ok	Not fixed: Q0 explanation "work of breathing proportional to resistance x flow" is defensible per breath at fixed volume (power scales with flow^2); left.
+domains/biology/physiology/airway-resistance-breathing.md	old:explainer	1	1	fixed	Vagal pathway "is the pathway that drives bronchoconstriction in asthma" overstated (inflammatory mediators are major drivers); now "contributes to".
+domains/biology/physiology/anterior-pituitary-hormone-axes.md	how	3	0	ok
+domains/biology/physiology/anterior-pituitary-hormone-axes.md	mis	8	0	ok
+domains/biology/physiology/atrioventricular-conduction-delay.md	mis	8	0	ok
+domains/biology/physiology/atrioventricular-conduction-delay.md	q:4:explanation	1	0	ok
+domains/biology/physiology/atrioventricular-conduction-delay.md	old:core	1	1	fixed	Said first-, second- and third-degree block all cause incomplete or absent ventricular depolarization and reduced output; wrong for first-degree (file's own Q0 calls it benign). Rewritten as a range.
+domains/biology/physiology/autonomic-parasympathetic-dominance.md	how	4	0	ok
+domains/biology/physiology/autonomic-parasympathetic-dominance.md	mis	6	1	fixed	Bullet 2 belief "Exercise speeds the heart mainly by switching on the sympathetic system" is true at higher intensities (the correction itself concedes this); belief scoped to the start of exercise.
+domains/biology/physiology/blood-flow-redistribution-homeostasis.md	how	5	0	ok	Flows match Explainer percentages (1, 0.75, 0.75 L/min; 20 L/min; 3%)
+domains/biology/physiology/blood-flow-redistribution-homeostasis.md	mis	6	0	ok
+domains/biology/physiology/blood-flow-redistribution-homeostasis.md	old:core	1	1	fixed	"sympathetic activation ... selectively dilating vessels in active muscles" contradicted Q0 and Q3; now local metabolites dilate, sympathetic constricts.
+domains/biology/physiology/blood-flow-redistribution-homeostasis.md	old:q:1:answer	1	1	fixed	Key was B (fixed ~5 L blood volume forces redistribution); volume does not cap flow, and B's "regardless of how much cardiac output rises" is false. Key changed to C (dilating all beds would drop arterial pressure); explanation rewritten.
+domains/biology/physiology/blood-flow-redistribution-homeostasis.md	old:explainer	1	1	fixed	Same volume-limits-flow error; now cites limited maximal cardiac output and arterial pressure.
+domains/biology/physiology/brainstem-vital-functions.md	how	4	0	ok
+domains/biology/physiology/brainstem-vital-functions.md	mis	6	0	ok
+domains/biology/physiology/brainstem-vital-functions.md	old:explainer	1	1	fixed	DRG said to set the baseline rhythm; the rhythm generator is the pre-Botzinger complex in the ventral group. DRG now "drives inspiration".
+domains/biology/physiology/brainstem-vital-functions.md	old:q:1:options	1	1	fixed	Keyed option said medullary centers "sustain breathing and heartbeat"; the SA node sustains the heartbeat (and the new bullet says so). Now "breathing and blood pressure".
+domains/biology/physiology/capillary-filtration-and-reabsorption.md	mis	8	0	ok	Not fixed: whole file teaches the classic arteriolar-filtration / venular-reabsorption model; the revised Starling principle (glycocalyx) finds little sustained reabsorption. Needs a planned revision, not a checker edit.
+domains/biology/physiology/capillary-microcirculation-exchange.md	how	4	0	ok	Starling arithmetic verified (+13, -7, +3)
+domains/biology/physiology/capillary-microcirculation-exchange.md	mis	6	0	ok	Same revised-Starling note as capillary-filtration-and-reabsorption.
+domains/biology/physiology/carbon-dioxide-transport-and-buffering.md	how	4	0	ok
+domains/biology/physiology/carbon-dioxide-transport-and-buffering.md	mis	8	0	ok
+domains/biology/physiology/carbon-dioxide-transport-and-buffering.md	old:core	1	1	fixed	Core Idea gave bicarbonate ~87% while Questions and Explainer give ~70%; set to "about 70%".
+domains/biology/physiology/cardiac-output-control-regulation.md	how	3	0	ok	4.9 and 21.6 L/min verified
+domains/biology/physiology/cardiac-output-control-regulation.md	mis	8	0	ok
+domains/biology/physiology/cardiac-output-control-regulation.md	old:q:4:explanation	1	1	fixed	Defined chronotropic incompetence as impaired parasympathetic withdrawal; it means an inadequate heart-rate rise with exercise, of varied cause. Reworded.
+domains/biology/physiology/circadian-rhythm-and-melatonin.md	how	4	0	ok
+domains/biology/physiology/circadian-rhythm-and-melatonin.md	mis	8	0	ok
+domains/biology/physiology/collecting-duct-water-reabsorption.md	how	4	0	ok
+domains/biology/physiology/collecting-duct-water-reabsorption.md	mis	6	0	ok
+domains/biology/physiology/collecting-duct-water-reabsorption.md	old:q:2:explanation	1	1	fixed	"gradient ... regardless of ADH levels ... constitutive" false: ADH strengthens the gradient (urea recycling) and its absence causes washout. Reworded.
+domains/biology/physiology/coronary-circulation-regulation.md	how	4	0	ok
+domains/biology/physiology/coronary-circulation-regulation.md	mis	8	1	fixed	Bullet 4 correction "using up the reserve needed during exertion" overstated for a lesion silent at rest; now "part of the reserve". Not fixed: Q1 and Explainer say a 60% stenosis makes arterioles dilate maximally at rest (resting flow is usually preserved until much tighter stenoses); right repair unclear, left.
+domains/biology/physiology/cortisol-stress-axis-adaptation.md	how	3	0	ok
+domains/biology/physiology/cortisol-stress-axis-adaptation.md	mis	8	0	ok
+domains/biology/physiology/cortisol-stress-axis-adaptation.md	old:q:4:explanation	1	1	fixed	Causal overclaim "precisely because they allow the axis to cycle normally"; now "likely in part because".
+domains/biology/physiology/counter-current-multiplier-medulla.md	how	4	0	ok
+domains/biology/physiology/counter-current-multiplier-medulla.md	mis	8	0	ok
+domains/biology/physiology/counter-current-multiplier-medulla.md	old:q:2:question	1	1	fixed	Statement keyed false ("a steeper gradient generally produces more concentrated urine") is true with ADH present, as Q4 says; stem now reads "alone determines ... whatever the ADH level", so false is unambiguous.
+domains/biology/physiology/electrocardiogram-and-heart-rhythm.md	how	4	0	ok	40 ms boxes, PR 3-5 boxes, 300/n verified
+domains/biology/physiology/electrocardiogram-and-heart-rhythm.md	mis	8	0	ok
+domains/biology/physiology/endothelium-vasodilation-mechanisms.md	how	4	0	ok
+domains/biology/physiology/endothelium-vasodilation-mechanisms.md	mis	8	0	ok	Not fixed: Q0 keys shear-stress NO as the primary arteriolar dilator in working muscle; most sources give local metabolic factors as primary. No correct alternative among the options; item needs a rewrite.
+domains/biology/physiology/endothelium-vasodilation-mechanisms.md	old:q:3:explanation	1	1	fixed	PKG "dephosphorylates myosin light chain kinase" wrong; PKG activates myosin light chain phosphatase, which dephosphorylates myosin light chains (the Explainer had it right).
+domains/biology/physiology/endothelium-vasodilation-mechanisms.md	old:q:1:explanation	1	1	fixed	"arterial stiffening is a consequence of endothelial dysfunction rather than its cause" overclaims a one-way relation; now "not the main reason NO bioavailability falls".
+domains/biology/physiology/energy-expenditure-metabolic-rate.md	how	4	0	ok	1,600 + 240 + 560 = 2,400; TEF 10-15 vs 100-150 kcal verified
+domains/biology/physiology/energy-expenditure-metabolic-rate.md	mis	8	0	ok
+domains/biology/physiology/energy-expenditure-metabolic-rate.md	old:core	1	1	fixed	"chronic overfeeding increases metabolic efficiency and resistance to weight loss" contradicted the Explainer (NEAT rises with overfeeding); replaced with the restriction-adaptation statement the file supports.
+domains/biology/physiology/energy-expenditure-metabolic-rate.md	old:q:2:explanation	1	1	fixed	Claim that raising BMR via lean mass has a larger sustained impact than exercise is unsupported (added muscle raises RMR only modestly); clause cut.
+domains/biology/physiology/gastric-parietal-cell-secretion.md	how	4	0	ok
+domains/biology/physiology/gastric-parietal-cell-secretion.md	mis	8	0	ok
+domains/biology/physiology/gastric-parietal-cell-secretion.md	old:core	1	1	fixed	"ATP-driven muscular force" wrong (an ion pump, not muscle); now "ATP-driven transport".
+domains/biology/physiology/gastric-secretion-digestion-physiology.md	how	3	0	ok
+domains/biology/physiology/gastric-secretion-digestion-physiology.md	mis	6	0	ok
+domains/biology/physiology/gastrointestinal-secretion-motility.md	how	4	0	ok
+domains/biology/physiology/gastrointestinal-secretion-motility.md	mis	8	0	ok	Not fixed: Q0 key (cholecystectomy + CCK blockade) claims "no bile emulsification" and "no pancreatic enzyme secretion"; hepatic bile still drains and secretin/vagal drive remain, but option C is also imperfect. Item needs a rewrite.
+domains/biology/physiology/gastrointestinal-secretion-motility.md	old:q:3:explanation	1	1	fixed	"gut motility continues normally after spinal cord injury" false (neurogenic bowel is common); now basic propulsion persists while bowel control is often impaired.
+domains/biology/physiology/gastrointestinal-secretion-motility.md	old:q:2:explanation	1	1	fixed	High-fat meals more satiating than isocaloric carbohydrate is contested; now hedged and limited to protein.
+domains/biology/physiology/glomerular-filtration-mechanism.md	how	4	0	ok	NFP 10, 5, 0 verified
+domains/biology/physiology/glomerular-filtration-mechanism.md	mis	8	0	ok	Not fixed: Q3 treats the GBM charge barrier and minimal change disease as settled; charge selectivity is debated and MCD is mainly podocyte injury. "partly" in the stem hedges; left.
+domains/biology/physiology/glomerular-filtration-pressure.md	how	3	0	ok	NFP 10 and 5 verified
+domains/biology/physiology/glomerular-filtration-pressure.md	mis	6	0	ok
+domains/biology/physiology/heart-rate-control-autonomic-modulation.md	how	4	0	ok	Format note (old, left): existing Common Misconceptions is a prose sentence, not bullets.
+domains/biology/physiology/heart-rate-control-autonomic-modulation.md	q:4:explanation	1	0	ok
+domains/biology/physiology/heart-rate-control-autonomic-modulation.md	old:explainer	1	1	fixed	Attributed fast vagal onset to ACh hydrolysis and slow sympathetic onset to NE reuptake (onset and offset conflated). Now: vagal onset via direct G-protein gating of GIRK, offset via AChE; sympathetic onset via cAMP cascade, offset via reuptake.
+domains/biology/physiology/heart-rate-control-autonomic-modulation.md	old:q:2:explanation	1	1	fixed	Same hydrolysis-explains-onset error; corrected.
+domains/biology/physiology/hemoglobin-cooperativity-oxygen-binding.md	mis	8	0	ok
+domains/biology/physiology/hemostasis-coagulation-cascade.md	how	5	0	ok
+domains/biology/physiology/hemostasis-coagulation-cascade.md	mis	8	0	ok
+domains/biology/physiology/hemostasis-coagulation-cascade.md	old:q:0:explanation	1	1	fixed	"diagnostic signature of vWF disease" ignores that vWF carries factor VIII (low VIII, long aPTT, especially type 3); now "typical of milder vWF disease" with the factor VIII caveat.
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	how	4	0	ok
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	mis	6	0	ok
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	old:q:1:options	1	1	fixed	Keyed option C said gluconeogenesis supplies "essentially all" output at 30 h; isotope studies give roughly two-thirds to three-quarters. Now "most" (still the only correct option).
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	old:q:1:explanation	1	1	fixed	Same "essentially all" claim, plus "glycogenolysis dominating" the first 12-18 h (gluconeogenesis is already about half after an overnight fast); softened to "a large share" and "most".
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	old:explainer	1	1	fixed	Same two overstatements; softened to "a large share" and "most".
+domains/biology/physiology/hepatic-glucose-production-glycogenolysis.md	old:q:0:explanation	1	1	fixed	"marathon runner still develops hypoglycemia" overstated; now "can still develop".

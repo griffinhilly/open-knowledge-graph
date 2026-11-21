@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Massive structures bend light paths, magnifying and distorting background objects' images—gravitational lensing. Strong lensing creates multiple images or Einstein rings; weak lensing subtly distorts shapes. Lensing provides direct mass measurements independent of dynamics and uniquely constrains the dark matter distribution in galaxy clusters and across the universe.
 
+## How It's Best Learned
+Look at graph paper or a small light through the base of a wine glass, which bends light roughly as a point mass does. Sliding the glass around shows arcs, double images and, at close alignment, a ring. For weak lensing, draw many randomly tilted ellipses, add the same small stretch to all of them, and notice that the stretch shows up only in the average shape.
+
+## Common Misconceptions
+- Lensing maps show where the dark matter is and nothing else. (Lensing responds to all mass along the line of sight, luminous or dark. Separating the two needs other data, such as X-ray maps of hot gas.)
+- A gravitational lens focuses light to a single point like a glass lens. (A gravitational lens bends rays passing close to the mass more than rays passing far away, so it has no single focal point. It forms arcs, multiple images or rings instead.)
+- Lensed images look brighter because the lens adds energy to the light. (Lensing keeps the surface brightness of the source the same. An image looks brighter overall because it is enlarged, so more of the source's light is redirected toward us.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Massive structures bend light paths, magnifying and distorting background object
     - "Only the dark matter mass, since luminous matter would show up separately in optical images"
     - "The velocity dispersion of cluster galaxies, which can then be used to infer the mass"
   answer: 1
-  explanation: "The Einstein ring radius is determined by the total mass of the lens and the angular diameter distances to the lens and source — nothing else. Critically, lensing responds to all mass equally, with no distinction between luminous matter (stars, gas) and dark matter. Option 2 is the key misconception: lensing cannot separate dark from luminous mass — it yields total projected mass within the Einstein radius. Distinguishing the components requires additional data (X-ray imaging for gas, optical for stars)."
+  explanation: "The Einstein ring radius is determined by the total mass of the lens and the angular diameter distances to the lens and source — nothing else. Critically, lensing responds to all mass equally, with no distinction between luminous matter (stars, gas) and dark matter. Option C is the key misconception: lensing cannot separate dark from luminous mass — it yields total projected mass within the Einstein radius. Distinguishing the components requires additional data (X-ray imaging for gas, optical for stars)."
 
 - question: "Astronomers use weak gravitational lensing to map dark matter in a galaxy cluster. Why must they analyze the shapes of thousands of background galaxies rather than just a few?"
   type: multiple-choice

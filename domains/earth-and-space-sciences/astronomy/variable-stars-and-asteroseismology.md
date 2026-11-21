@@ -19,7 +19,16 @@ status: validated
 # Variable Stars and Stellar Pulsations
 
 ## Core Idea
-Variable stars change brightness on timescales ranging from milliseconds to years, driven by radial pulsations, surface activity, or eclipses. Asteroseismology uses detected oscillation frequencies to probe stellar interior structure, providing accurate measurements of mass and age. Cepheid variables and RR Lyrae stars are distance indicators with period-luminosity relations calibrated to ~1% accuracy. Short-period variables like white dwarf pulsators provide complementary constraints on extreme conditions.
+Variable stars change brightness on timescales ranging from milliseconds to years, driven by radial pulsations, surface activity, or eclipses. Asteroseismology uses detected oscillation frequencies to probe stellar interior structure, providing accurate measurements of mass and age. Cepheid variables and RR Lyrae stars are distance indicators with calibrated period-luminosity relations; the best Cepheid calibrations reach about 1–2% accuracy. Short-period variables like white dwarf pulsators provide complementary constraints on extreme conditions.
+
+## How It's Best Learned
+Plot a Cepheid's light curve from a table of magnitudes over several cycles and read off the period. Then take two Cepheids with the same period: a 5-magnitude difference means 100 times less flux and so 10 times the distance. Draw the kappa mechanism as a cycle (compress, more opaque, heat trapped, expand, more transparent, heat escapes) to see why only some stars pulsate.
+
+## Common Misconceptions
+- All variable stars pulsate. (Some vary because a companion eclipses them, because of starspots, or because of eruptions. Pulsating stars are one class among several.)
+- A Cepheid that looks brighter has a longer period. (The period tracks intrinsic luminosity. Apparent brightness also depends on distance, so a faint-looking Cepheid in a distant galaxy can have a long period.)
+- A pulsating star is brightest when it is largest. (A Cepheid's light change follows its surface temperature more than its size. It is brightest near its smallest radius, as it begins to expand.)
+- Asteroseismology measures surface properties like temperature and color. (It uses oscillation frequencies to probe the interior. Surface temperature and color come from spectra and photometry.)
 
 ## Questions
 

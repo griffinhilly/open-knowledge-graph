@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Planetary mass is determined through orbital dynamics: a planet's mass is inferred from the gravitational perturbations it produces on its host star (radial velocity) or on transiting planet timing. For moons, orbital velocities of satellites yield the primary body's mass. Combining mass with radius (from transit photometry) enables determination of mean density, providing strong constraints on planetary composition and internal structure.
 
+## How It's Best Learned
+Start with a moon. Put Io's orbit (radius 4.22 × 10⁸ m, period 1.53 × 10⁵ s, about 1.77 days) into Kepler's third law, M = 4π²a³/(GT²), and recover Jupiter's mass, about 1.9 × 10²⁷ kg. Then sketch a star's velocity curve for a tilted orbit to see why radial velocity gives only M sin i. Finish by computing densities for two planets of the same radius but different masses.
+
+## Common Misconceptions
+- Radial velocity measures a planet's true mass. (It gives M sin i, a minimum mass, because only the star's motion along our line of sight shows up as a Doppler shift. A transit, which needs a nearly edge-on orbit, removes most of the ambiguity.)
+- Kepler's third law applied to a moon's orbit gives the moon's mass. (It gives the total mass of the pair. Because a moon is usually tiny next to its planet, the result is in practice the planet's mass.)
+- A transit tells you a planet's mass. (A transit gives the radius from the depth of the dip. Mass needs a gravitational effect, such as the star's wobble, timing shifts caused by neighboring planets, or a spacecraft's path.)
+
 ## Questions
 
 ```yaml
@@ -68,6 +76,6 @@ You already know from Kepler's third law that orbital period and semi-major axis
 
 The most common technique uses **radial velocity measurements** of the host star. As a planet orbits, the star responds with a reflex motion around the barycenter. The amplitude of the star's velocity wobble depends on the planet's mass, the orbital period, and the inclination of the orbit to our line of sight. From the Doppler data alone, you get M sin i — a minimum mass. If the planet also transits (meaning the orbit is nearly edge-on, so sin i ≈ 1), the inclination ambiguity vanishes and you recover the true mass. For systems with multiple transiting planets, **transit timing variations** offer an independent mass measurement: gravitational interactions between planets shift transit times by detectable amounts, and modeling those shifts reveals the masses involved without any spectroscopic data at all.
 
-For bodies in our own solar system, mass determination is more direct. A planet's mass can be measured by tracking the orbit of a natural satellite — apply Kepler's third law to the moon's orbit and you solve for the planet's mass. Spacecraft flybys offer similar precision: the trajectory deflection of a probe passing near a planet is governed entirely by the planet's gravitational field, yielding mass to high accuracy. This is how we first obtained precise masses for Mercury and Pluto, which lack large natural satellites.
+For bodies in our own solar system, mass determination is more direct. A planet's mass can be measured by tracking the orbit of a natural satellite — apply Kepler's third law to the moon's orbit and you solve for the planet's mass. Spacecraft flybys offer similar precision: the trajectory deflection of a probe passing near a planet is governed entirely by the planet's gravitational field, yielding mass to high accuracy. This is how we first obtained precise masses for Mercury and Venus, which have no moons.
 
 The real scientific payoff comes when you combine mass with radius. A transit gives you the planet's radius from the depth of the brightness dip; radial velocity or timing variations give you the mass. Dividing mass by volume yields **mean density**, and density is the single most powerful discriminator of composition. A density near 5.5 g/cm³ suggests a rocky, Earth-like interior. A density below 1.5 g/cm³ points to a thick hydrogen-helium envelope — a gas giant or sub-Neptune. Intermediate densities might indicate water-rich worlds or rocky cores with modest atmospheres. Without mass, a transit radius alone cannot distinguish a dense rocky super-Earth from a puffy mini-Neptune of the same size, which is why mass determination is the essential second measurement that turns a detected planet into a characterized world.

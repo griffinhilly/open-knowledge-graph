@@ -26,6 +26,12 @@ Galaxy rotation curves measure orbital velocities of gas and stars at different 
 ## How It's Best Learned
 Study actual rotation curve data from nearby galaxies like Andromeda and the Milky Way. Understand how orbital mechanics predicts velocity curves and why flat curves require dark matter. Consider alternative explanations and the evidence favoring dark matter.
 
+## Common Misconceptions
+- A flat rotation curve means the galaxy turns like a solid wheel. (In a solid wheel, speed would rise in proportion to radius. A flat curve means stars at different radii move at about the same speed, so outer stars take longer to complete an orbit.)
+- Dark matter is ordinary matter that is too dim to see, such as faint stars or cold gas. (Searches for faint stars, cold gas and dark compact objects have not found nearly enough mass, and evidence such as the cosmic microwave background indicates that most dark matter is not made of ordinary atoms.)
+- Dark matter sits in the disk alongside the visible stars. (Flat curves are explained by a roughly spherical halo that extends far beyond the visible disk.)
+- Dark matter and dark energy are the same thing. (Dark matter adds gravitational pull that holds galaxies together. Dark energy is linked to the accelerating expansion of the universe.)
+
 ## Questions
 
 ```yaml

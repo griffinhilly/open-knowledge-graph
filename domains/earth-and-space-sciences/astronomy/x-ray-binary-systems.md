@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 X-ray binary systems consist of a compact object (white dwarf, neutron star, or black hole) accreting material from a companion star. The accretion disk heats to millions of degrees, emitting X-rays that often dominate the system's luminosity. These systems provide direct observational evidence for neutron stars and black holes and are laboratories for testing extreme physics.
 
+## How It's Best Learned
+Compute the energy released per kilogram falling onto a neutron star, GM/R with M = 1.4 solar masses and R = 10 km: about 2 × 10¹⁶ J/kg, roughly 20% of mc², against 0.7% for hydrogen fusion. Then apply Wien's law to a 10⁷ K inner disk to see its peak land near 0.3 nm, in X-rays. Sketch Roche lobes and the L1 point for a low-mass system beside a wind-fed high-mass one.
+
+## Common Misconceptions
+- The X-rays come from the black hole itself. (A black hole emits no light. The X-rays come from hot gas in the inner disk before it crosses the event horizon.)
+- Gas falls straight from the companion onto the compact object. (Gas that overflows the companion's Roche lobe carries orbital angular momentum, so it circles and forms a disk. It spirals inward as friction in the disk carries angular momentum outward.)
+- The compact object sucks gas off its companion like a vacuum cleaner. (Transfer happens when the companion overflows its Roche lobe or sheds a wind. At a distance, a compact object pulls no harder than an ordinary star of the same mass.)
+
 ## Questions
 
 ```yaml

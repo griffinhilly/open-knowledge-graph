@@ -20,10 +20,18 @@ status: validated
 ## Core Idea
 When elapsed time spans more than one hour, students add hours and minutes separately. For example, from 2:15 PM to 5:30 PM is 3 hours and 15 minutes. Number lines and timelines help visualize the passage of time.
 
+## How It's Best Learned
+Draw an open number line labeled with the start time, each whole hour along the way, and the end time. For 2:15 PM to 5:30 PM, the learner jumps 45 minutes to 3:00, then 2 hours to 5:00, then 30 minutes to 5:30. They add the jumps, regroup 75 minutes as 1 hour 15 minutes, and check with the shortcut: 2:15 to 5:15 is 3 hours, plus 15 minutes.
+
+## Common Misconceptions
+- You can subtract clock times like ordinary numbers, so 5:30 − 2:45 gives 2 hours 85 minutes. (Minutes regroup at 60, not 100. Counting up gives 15 minutes to 3:00, 2 hours to 5:00 and 30 minutes to 5:30, for 2 hours 45 minutes.)
+- An answer such as 2 hours 75 minutes is finished. (Any minutes total of 60 or more should be regrouped, so 2 hours 75 minutes is 3 hours 15 minutes.)
+- When the end time has a smaller hour number, as in 10:30 AM to 1:15 PM, you subtract the hours. (Count forward through 12:00 noon: 30 minutes to 11:00, 2 hours to 1:00 and 15 minutes to 1:15, for 2 hours 45 minutes.)
+
 ## Questions
 
 ```yaml
-- question: "A student calculates elapsed time from 3:40 PM to 6:10 PM and arrives at '2 hours and 90 minutes.' What should the correct final answer be?"
+- question: "A student adds up the jumps in an elapsed-time problem and gets a total of '2 hours and 90 minutes.' What should the correct final answer be?"
   type: multiple-choice
   options:
     - "2 hours 90 minutes — this is already correct"
@@ -46,12 +54,12 @@ When elapsed time spans more than one hour, students add hours and minutes separ
 - question: "When calculating elapsed time, if your minutes total reaches 75, you must convert it: 75 minutes = 1 hour and 15 minutes."
   type: true-false
   answer: true
-  explanation: "Because there are 60 minutes in an hour, any minutes total of 60 or more must be regrouped. 75 = 60 + 15, so 75 minutes equals 1 additional hour plus 15 remaining minutes. Failing to regroup is the most common elapsed-time error and produces answers that are off by exactly one hour."
+  explanation: "Because there are 60 minutes in an hour, any minutes total of 60 or more must be regrouped. 75 = 60 + 15, so 75 minutes equals 1 additional hour plus 15 remaining minutes. Failing to regroup is the most common elapsed-time error and leaves the answer in a form like '2 hours 75 minutes' instead of '3 hours 15 minutes.'"
 
 - question: "Elapsed time uses the same regrouping rules as regular addition — just like adding two-digit numbers."
   type: true-false
   answer: false
-  explanation: "Regular addition regroups at 10 (10 ones = 1 ten). Elapsed time regroups at 60 (60 minutes = 1 hour). This is the critical difference: time is base-60, not base-10. A student who applies base-10 thinking to time might write '1 hour 30 minutes' when the real answer is '1 hour 30 minutes' only if the minutes happened to be exactly 90 — but the regrouping threshold is always 60, not 100. Every elapsed-time calculation must check whether minutes have reached 60 or more, not 100 or more."
+  explanation: "Regular addition regroups at 10 (10 ones = 1 ten). Elapsed time regroups at 60 (60 minutes = 1 hour). This is the critical difference: time is base-60, not base-10. A student who applies base-10 thinking to time might leave '90 minutes' as it is, when it should be regrouped as '1 hour 30 minutes', because the regrouping threshold is 60, not 100. Every elapsed-time calculation must check whether minutes have reached 60 or more, not 100 or more."
 
 - question: "Why can't you use the same regrouping rules from regular addition when working with hours and minutes? Give a specific example."
   type: short-answer

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Parallax—the apparent shift in nearby star position as Earth orbits the Sun—provides direct distance measurements via trigonometry. The distance ladder extends from parallax to variable stars to galaxy luminosities, calibrating cosmic distances step-by-step. Accurate distances are fundamental to measuring luminosities, ages, and testing cosmological models.
 
+## How It's Best Learned
+Start by holding a thumb at arm's length and switching eyes. Then work d = 1/p for p = 0.5, 0.1 and 0.01 arcseconds (2, 10 and 100 parsecs) to see how fast the angle shrinks with distance. Next, draw the ladder as stacked rungs with arrows showing which method calibrates which, and trace how an error in the parallax rung shifts every distance above it.
+
+## Common Misconceptions
+- The parallax angle is the full shift a star shows over six months. (By convention p is half that shift, the angle that 1 AU subtends at the star. Putting the full shift into d = 1/p gives half the true distance.)
+- The yearly shift comes from the star's own motion through space. (Parallax comes from Earth's changing viewpoint, so it repeats each year. A star's proper motion is a separate steady drift that has to be separated from the yearly wobble.)
+- Each rung of the ladder is an independent check on the others. (Each rung is calibrated with the one below it, so a systematic error near the bottom carries upward instead of averaging out.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +73,7 @@ Parallax—the apparent shift in nearby star position as Earth orbits the Sun—
 
 ## Explainer
 
-Hold your thumb at arm's length and alternate closing each eye. Your thumb appears to jump against the background — that shift is **parallax**, and the same principle lets astronomers measure distances to nearby stars. As Earth orbits the Sun, a nearby star's apparent position shifts against the fixed backdrop of vastly more distant stars. The total angular shift over six months (when Earth moves from one side of its orbit to the other) defines the **parallax angle**, and the half-angle p is related to distance by d = 1/p, where d is in parsecs and p is in arcseconds. This is direct trigonometry: the baseline is Earth's orbital radius (1 AU), and you are solving for the far side of a very long, very thin triangle.
+Hold your thumb at arm's length and alternate closing each eye. Your thumb appears to jump against the background — that shift is **parallax**, and the same principle lets astronomers measure distances to nearby stars. As Earth orbits the Sun, a nearby star's apparent position shifts against the fixed backdrop of vastly more distant stars. The total angular shift over six months (when Earth moves from one side of its orbit to the other) is twice the **parallax angle** p, which is related to distance by d = 1/p, where d is in parsecs and p is in arcseconds. This is direct trigonometry: the baseline is Earth's orbital radius (1 AU), and you are solving for the far side of a very long, very thin triangle.
 
 Parallax works beautifully for nearby stars, but even the closest star (Proxima Centauri) has a parallax angle of only 0.77 arcseconds — less than the apparent width of a coin seen from two miles away. Beyond a few hundred parsecs, the angle becomes too small to measure reliably even with space-based telescopes like Hipparcos and Gaia. This is where the **cosmic distance ladder** begins. The ladder is a chain of methods, each calibrated against the rung below it. Parallax calibrates the distances to nearby Cepheid variable stars; Cepheids then calibrate distances to other galaxies; galaxy luminosities and Type Ia supernovae extend the reach to cosmological scales. Each rung relies on the accuracy of the previous one.
 

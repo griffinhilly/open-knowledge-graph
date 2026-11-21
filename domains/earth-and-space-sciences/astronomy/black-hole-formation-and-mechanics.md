@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Black holes form when the most massive stars (>20 solar masses) collapse to densities so extreme that spacetime itself curves into a region from which not even light can escape—the event horizon. The Schwarzschild radius defines the event horizon's size; within it, spacetime curvature becomes the dominant feature of the gravitational interaction.
 
+## How It's Best Learned
+Trace a massive star's end as a chain of failed supports. The iron core grows past about 1.4 solar masses and electron degeneracy pressure fails; if the remnant is above roughly 2–3 solar masses, neutron degeneracy pressure fails too. Then draw light cones at several distances from the center, tilting further inward closer in, until inside the horizon every future direction points toward the singularity.
+
+## Common Misconceptions
+- Every star becomes a black hole when it dies. (A star must be very massive to leave a core heavy enough to collapse into a black hole. The Sun will end as a white dwarf.)
+- With a powerful enough rocket, you could climb back out from inside the horizon. (Inside the horizon every future-directed path leads toward the singularity, so no amount of thrust carries anything outward.)
+- A black hole pulls harder than the star it came from, at the same distance. (At a given distance outside, gravity depends only on the mass. The pull becomes extreme because matter can get much closer to the center than the star's old surface.)
+
 ## Questions
 
 ```yaml

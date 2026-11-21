@@ -30,7 +30,16 @@ status: validated
 # The Triple-Alpha Process: Helium Fusion and Carbon Production
 
 ## Core Idea
-The triple-alpha process is the nuclear reaction by which three helium-4 nuclei (alpha particles) fuse to form carbon-12 in the cores of red giant stars. The process occurs through a resonance in carbon-12 that Friedrich Hoyle famously predicted—the Hoyle resonance—allowing carbon production despite the extreme improbability of three-body collisions, making it essential for building carbon and all heavier elements.
+The triple-alpha process is the nuclear reaction by which three helium-4 nuclei (alpha particles) fuse to form carbon-12 in the cores of red giant stars. The process occurs through a resonance in carbon-12 that Fred Hoyle famously predicted—the Hoyle resonance—allowing carbon production despite the extreme improbability of three-body collisions, making it essential for building carbon and all heavier elements.
+
+## How It's Best Learned
+Write out the mass numbers 1, 4, 5, 8 and 12 and cross out 5 and 8, which have no stable nucleus, to see why helium burning has to jump to carbon. Then draw a carbon-12 energy-level diagram with the beryllium-8 plus alpha energy marked beside the 7.65 MeV level. Finish by retracing Hoyle's argument step by step, from the observed carbon abundance to a predicted energy level.
+
+## Common Misconceptions
+- Three helium nuclei have to collide at the same instant. (The process runs in two steps. Two alphas form short-lived beryllium-8, and a third alpha must strike it before it falls apart.)
+- Beryllium-8 builds up as a stockpile for the second step. (It decays in about 10⁻¹⁶ seconds. Only a tiny equilibrium population exists at any moment.)
+- Helium fusion starts as soon as the core's hydrogen runs out. (The helium core must first contract and heat to about 10⁸ K. Until then the star burns hydrogen in a shell around an inert helium core.)
+- The triple-alpha process makes the elements heavier than carbon. (It makes carbon-12. Heavier elements need further reactions, starting with carbon-12 capturing another alpha to form oxygen-16.)
 
 ## Questions
 
@@ -43,7 +52,7 @@ The triple-alpha process is the nuclear reaction by which three helium-4 nuclei 
     - "It prevents the carbon-12 that forms from immediately capturing another alpha particle to become oxygen-16"
     - "It lowers the temperature threshold required for helium fusion, allowing the triple-alpha process to begin earlier in stellar evolution"
   answer: 1
-  explanation: "Beryllium-8 decays in about 10⁻¹⁶ seconds — stabilizing it is not what the Hoyle resonance does. Instead, the resonance is an excited energy level in carbon-12 at 7.65 MeV that happens to match exactly the combined energy of a beryllium-8 nucleus plus an incoming alpha particle. This energy match, called a nuclear resonance, amplifies the capture probability by many orders of magnitude — like a tuned antenna dramatically boosting reception at one frequency. Without it, three-body collisions would be far too rare to produce meaningful amounts of carbon."
+  explanation: "Beryllium-8 decays in about 10⁻¹⁶ seconds — stabilizing it is not what the Hoyle resonance does. Instead, the resonance is an excited energy level in carbon-12 at 7.65 MeV that lies just above the combined energy of a beryllium-8 nucleus plus an incoming alpha particle (by about 0.29 MeV), close enough for colliding nuclei in a hot core to reach it. This energy match, called a nuclear resonance, amplifies the capture probability by many orders of magnitude — like a tuned antenna dramatically boosting reception at one frequency. Without it, three-body collisions would be far too rare to produce meaningful amounts of carbon."
 
 - question: "Fred Hoyle predicted the existence of the Hoyle resonance before it was confirmed in the laboratory. What was the core of his reasoning?"
   type: multiple-choice
@@ -58,7 +67,7 @@ The triple-alpha process is the nuclear reaction by which three helium-4 nuclei 
 - question: "The triple-alpha process requires temperatures above roughly 10⁸ K because helium fusion must overcome both the instability of beryllium-8 and the electrostatic repulsion between positively charged nuclei."
   type: true-false
   answer: true
-  explanation: "Both obstacles are real and both require high temperatures. The beryllium-8 problem requires extremely frequent collisions so that a small equilibrium population of fleeting Be-8 nuclei exists at any moment — this demands temperatures above ~10⁸ K (found in red giant cores, not main-sequence stars). Additionally, quantum tunneling (which is temperature-dependent) must allow the alpha particle to penetrate the Coulomb barrier of the Be-8 nucleus. These conditions are only met in the degenerate helium cores of red giants, which is why the triple-alpha process begins the red giant phase."
+  explanation: "Both obstacles are real and both require high temperatures. The beryllium-8 problem requires extremely frequent collisions so that a small equilibrium population of fleeting Be-8 nuclei exists at any moment — this demands temperatures above ~10⁸ K (found in red giant cores, not main-sequence stars). Additionally, quantum tunneling (which is temperature-dependent) must allow the alpha particle to penetrate the Coulomb barrier of the Be-8 nucleus. These conditions are reached in the contracted helium cores of red giants, and helium ignition ends the red-giant-branch phase."
 
 - question: "Beryllium-8 is a stable nucleus that accumulates in stellar cores as helium fusion proceeds, providing a steady reservoir for triple-alpha reactions."
   type: true-false

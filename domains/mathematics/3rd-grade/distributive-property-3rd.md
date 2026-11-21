@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The distributive property states that 3 × 7 = 3 × (5 + 2) = (3 × 5) + (3 × 2). Breaking a number into parts and multiplying each part separately mirrors dividing a rectangle into smaller rectangles. This supports mental math and prepares for multi-digit algorithms.
 
+## How It's Best Learned
+Outline a 6-by-8 rectangle on grid paper. The learner draws one line to cut it into a 6-by-5 piece and a 6-by-3 piece, writes each piece's product inside it (30 and 18), and adds them to get 48. Then they cut the same rectangle a different way, into two 6-by-4 pieces, and see that the total is still 48.
+
+## Common Misconceptions
+- You split one factor and then just add the leftover part: 6 × 7 = 6 × 5 + 2. (Both parts must be multiplied by 6: (6 × 5) + (6 × 2) = 30 + 12 = 42.)
+- After splitting, you multiply the two partial products together. ((3 × 5) × (3 × 2) is 90, not 21. The partial products are added, because the two pieces of the rectangle together make the whole.)
+- A factor has to be broken into 5 plus something. (Any split works, such as 8 = 4 + 4 or 7 = 6 + 1. Choose the parts that give facts you already know.)
+
 ## Questions
 
 ```yaml

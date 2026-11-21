@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Material infalling toward a black hole forms an accretion disk, heated by friction and compression. Viscosity transports angular momentum outward while matter spirals inward, converting gravitational energy to radiation with extraordinary efficiency. Accretion powers the brightest objects in the universe—quasars and active galactic nuclei—and produces x-ray binaries and relativistic jets.
 
+## How It's Best Learned
+Draw the disk as nested rings, with the inner rings orbiting faster, and mark the two flows: angular momentum outward and mass inward. Then compare energy yields for 1 kg with E = ηmc². Fusion at η = 0.007 gives about 6 × 10¹⁴ J. Accretion onto a non-spinning black hole at η = 0.06 gives about 5 × 10¹⁵ J, nearly ten times more.
+
+## Common Misconceptions
+- A black hole sucks in everything near it, like a vacuum cleaner. (Far from the hole, its gravity matches that of any object of the same mass. Gas reaches it only after losing angular momentum, which is why a disk forms.)
+- The light from an accreting black hole comes from inside the black hole. (The radiation comes from hot gas in the disk outside the event horizon. Nothing escapes from inside the horizon.)
+- Gas falls straight into a black hole. (Almost any infalling gas has some sideways motion, so it orbits and spreads into a disk. It moves inward only as friction in the disk carries its angular momentum away.)
+
 ## Questions
 
 ```yaml

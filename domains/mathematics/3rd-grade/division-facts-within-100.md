@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Division facts (24 ÷ 6 = 4) arise from multiplication facts (6 × 4 = 24). Fluency with division facts within 100 mirrors fluency with multiplication: students retrieve quotients quickly and understand division as the inverse of multiplication.
 
+## How It's Best Learned
+Work through one table at a time, such as the 7s. For each fact the learner knows, like 7 × 8 = 56, they say both division facts aloud: 56 ÷ 7 = 8 and 56 ÷ 8 = 7. Then mix those division facts with the multiplication facts in short, quick rounds. Keep any slow facts in a small pile to start the next session.
+
+## Common Misconceptions
+- To solve 56 ÷ 8, you count up by 8s until you reach 56. (That works but is slow. Fluency means asking "8 times what is 56?" and recalling 8 × 7 = 56.)
+- Dividing by a bigger number gives a bigger answer. (Dividing the same total by a bigger number gives a smaller answer: 24 ÷ 3 = 8, but 24 ÷ 6 = 4.)
+- A number divided by itself is 0. (A number other than 0 divided by itself is 1, as in 9 ÷ 9 = 1, because 9 × 1 = 9.)
+- Dividing by 1 gives 1. (Dividing by 1 leaves the number unchanged: 8 ÷ 1 = 8, because 1 × 8 = 8.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Division facts (24 ÷ 6 = 4) arise from multiplication facts (6 × 4 = 24). Flue
   answer: true
   explanation: "The three facts 7 × 9 = 63, 63 ÷ 7 = 9, and 63 ÷ 9 = 7 form a fact family — they all express the same numerical relationship, just from different angles. Multiplication and division are inverse operations, so a single multiplication fact gives you both related division facts for free. This is why division fluency does not require a completely separate memorization effort."
 
-- question: "To become fluent at division facts, students need to memorize an largely separate set of division facts from their multiplication facts."
+- question: "To become fluent at division facts, students need to memorize a largely separate set of division facts from their multiplication facts."
   type: true-false
   answer: false
   explanation: "Division facts are not a separate set — they are multiplication facts read backwards. If you know all the multiplication facts through 9 × 9, you already have access to every division fact within 100. The key skill is recognizing that 24 ÷ 6 = ? is the same question as 6 × ? = 24. Fluency comes from practicing this reframing quickly, not from memorizing a second set of facts."

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A shape has line symmetry if it can be folded in half along a line so both halves match exactly. A square has 4 lines of symmetry; a rectangle has 2. Students identify and draw lines of symmetry using folding and mirrors.
 
+## How It's Best Learned
+Give the learner paper cutouts of a square, a rectangle that is not a square, an equilateral triangle and a scalene triangle. They fold each shape along every line they think might work, crease only the folds where the halves match, and record the count for each shape in a table. Comparing the square and the rectangle side by side shows why the rectangle's diagonal fold fails.
+
+## Common Misconceptions
+- Any line that cuts a shape into two same-size pieces is a line of symmetry. (A rectangle's diagonal cuts it into two matching triangles, but folding along it does not make the halves land on each other, so it is not a line of symmetry.)
+- Lines of symmetry have to be straight up and down or straight across. (A square's two diagonals are also lines of symmetry.)
+- Turning a shape changes how many lines of symmetry it has. (Turning a shape turns its lines of symmetry with it, so the number stays the same.)
+
 ## Questions
 
 ```yaml

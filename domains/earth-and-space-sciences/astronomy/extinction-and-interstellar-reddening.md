@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Interstellar dust grains absorb and scatter starlight, preferentially removing blue light more efficiently than red light—a process producing reddening of starlight colors. Extinction is the overall dimming of starlight by dust, measurable as differences in apparent magnitude; reddening is the selective color shift. Both effects depend on the amount of dust along the line of sight and the grain size distribution. Accounting for extinction and reddening is essential for accurate distance and luminosity determinations.
 
+## How It's Best Learned
+Work one correction from start to finish. An A0 star should have B−V near 0.00. If it is observed at 0.50, then E(B−V) = 0.50, and with R_V = 3.1, A_V ≈ 1.55 magnitudes. Leaving that out of the distance modulus inflates the distance by a factor of 10^(1.55/5) ≈ 2, so the star seems about twice as far away as it is.
+
+## Common Misconceptions
+- Dust makes stars look redder by adding red light. (Dust removes more blue light than red. What reaches us looks redder because blue is missing, not because red was added.)
+- Interstellar reddening is the same as redshift. (Redshift moves spectral lines to longer wavelengths. Reddening changes the color balance by removing blue light and leaves the line wavelengths in place.)
+- A reddened star is a cooler star. (Its spectral lines still show its true temperature. Only its broadband color changes, and the mismatch between the two measures the dust.)
+
 ## Questions
 
 ```yaml

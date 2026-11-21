@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Making change requires understanding coin values and computing the difference between a price and amount paid. For example, if an item costs 37¢ and you pay 50¢, the change is 50 − 37 = 13¢. Real and modeled shopping contexts apply arithmetic skills.
 
+## How It's Best Learned
+Set up a pretend store with price tags under $1 and real or play coins. One learner pays more than the price, such as 2 quarters for a 37¢ item. The "clerk" counts up out loud from the price, handing over 3 pennies to reach 40¢ and then 1 dime to reach 50¢. Both then write the matching subtraction, 50 − 37 = 13, to check the change.
+
+## Common Misconceptions
+- A bigger coin is worth more, so a nickel is worth more than a dime. (A dime is smaller than a nickel but is worth 10¢, twice the nickel's 5¢.)
+- "Pays with 3 quarters" means the amount paid is 3¢. (Find the value of the coins first: 3 quarters is 3 × 25¢ = 75¢.)
+- There is only one correct set of coins for a given amount of change. (13¢ can be 1 dime and 3 pennies or 2 nickels and 3 pennies. The first uses fewer coins, but both are correct change.)
+
 ## Questions
 
 ```yaml

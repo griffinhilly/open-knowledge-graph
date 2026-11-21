@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Students measure weight using scales in ounces, pounds (customary) or grams, kilograms (metric). Comparing known objects (a pencil weighs about 5 grams; a pound of butter) builds referents for unit sizes.
 
+## How It's Best Learned
+Hand the learner two benchmarks to hold, a paper clip (about 1 gram) and a textbook (about 1 kilogram). They then predict the weight of several classroom objects, such as a glue stick or a lunch box, and weigh each one on a kitchen scale that shows grams and ounces. Recording each prediction next to the result sharpens their sense of unit size over several rounds.
+
+## Common Misconceptions
+- A bigger object always weighs more. (A large pillow can weigh less than a small rock. Size and weight are different attributes, so you weigh both to compare.)
+- A pound has 10 or 100 ounces, the way a meter has 100 centimeters. (Customary units do not group by tens. There are 16 ounces in a pound.)
+- An ounce and a gram are about the same. (An ounce is about 28 grams, so a gram is a much smaller unit.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ Students measure weight using scales in ounces, pounds (customary) or grams, kil
     - "Kilograms are a liquid measurement and cannot apply to flour"
     - "The metric system is not used in cooking"
   answer: 1
-  explanation: "Mental benchmarks let you check whether an answer is reasonable. One kilogram is about the weight of a textbook. 250 kilograms would be an enormous, room-filling pile of flour — obviously wrong for a recipe. The correct unit is almost certainly grams (250 g ≈ about 1 cup of flour) or possibly pounds. Matching the unit to the expected scale of the object is the core judgment skill this topic develops."
+  explanation: "Mental benchmarks let you check whether an answer is reasonable. One kilogram is about the weight of a textbook. 250 kilograms would be an enormous, room-filling pile of flour — obviously wrong for a recipe. The correct unit is almost certainly grams (250 g is about 2 cups of flour) or possibly pounds. Matching the unit to the expected scale of the object is the core judgment skill this topic develops."
 
 - question: "You need to weigh a paper clip. Which unit is most appropriate?"
   type: multiple-choice

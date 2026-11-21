@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A fraction can describe a part of a group (set). For example, 2/3 of 6 objects means 4 objects. Comparing fractions with the same denominator (e.g., 2/4 vs. 3/4) is straightforward: the one with more parts is larger.
 
+## How It's Best Learned
+Give the learner 12 counters. They find 1/3 of 12 by sorting the counters into 3 equal groups of 4, then find 2/3 by pushing 2 of the groups together, for 8. Next they find 1/4, 2/4 and 3/4 of 12 (3, 6 and 9) and line the results up, so they see that more fourths means more counters.
+
+## Common Misconceptions
+- To find 2/3 of 12, you divide 12 by 2. (The denominator sets the number of equal groups, so 12 ÷ 3 = 4 in each group. The numerator says to take 2 of those groups, which is 8.)
+- 2/3 of a set means 2 objects. (It means 2 of 3 equal groups. In a set of 12 objects, that is 8.)
+- 3/4 of 8 and 3/4 of 20 are the same amount. (A fraction of a set depends on the size of the set: 3/4 of 8 is 6, but 3/4 of 20 is 15.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ A fraction can describe a part of a group (set). For example, 2/3 of 6 objects m
     - "Divide 20 by 4 (the denominator sets the group size), then multiply by 3 (the numerator picks how many groups): 5 × 3 = 15"
     - "Subtract 4 from 20 and add 3 to the result"
   answer: 2
-  explanation: "The two-step method follows directly from the two roles in a fraction. The denominator (4) tells you how many equal groups to create: 20 ÷ 4 = 5 per group. The numerator (3) tells you how many of those groups to take: 3 × 5 = 15. The denominator acts first as a divisor (it divides the set), and the numerator acts second as a multiplier (it selects how many parts). Option A reverses the roles, which happens to give the same arithmetic result here (60 ÷ 4 = 15 = 20 ÷ 4 × 3) but misrepresents the conceptual structure."
+  explanation: "The two-step method follows directly from the two roles in a fraction. The denominator (4) tells you how many equal groups to create: 20 ÷ 4 = 5 per group. The numerator (3) tells you how many of those groups to take: 3 × 5 = 15. The denominator acts first as a divisor (it divides the set), and the numerator acts second as a multiplier (it selects how many parts). Option A reverses the roles: 20 × 4 = 80, and 80 ÷ 3 is not even a whole number, so it cannot give 15."
 
 - question: "When two fractions have the same denominator, the fraction with the larger numerator is always the larger fraction."
   type: true-false

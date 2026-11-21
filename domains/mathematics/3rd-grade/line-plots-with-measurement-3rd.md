@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A line plot displays data on a number line using Xs or dots above each value. It's useful for measurement data (lengths, heights) and shows the distribution of values, with gaps and clusters visible.
 
+## How It's Best Learned
+Have the class measure something real, such as each learner's pencil, to the nearest half inch. Draw a number line marked in halves from the shortest length to the longest, and have each learner place their own X. Then ask questions the plot answers: which length is most common, where the gaps are, and how much longer the longest pencil is than the shortest.
+
+## Common Misconceptions
+- The number line only needs the values that appear in the data. (The scale must show every value in the range, evenly spaced, including values with no Xs. Otherwise the gaps disappear.)
+- The tallest stack shows the largest measurement. (The tallest stack shows the most common value. The largest measurement is the X farthest to the right.)
+- The Xs can be any size, as long as each one sits above the right number. (The Xs should be the same size and evenly stacked, so the heights of the stacks can be compared fairly.)
+
 ## Questions
 
 ```yaml

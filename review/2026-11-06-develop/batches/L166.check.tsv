@@ -1,0 +1,82 @@
+domains/economics/econometrics/instrumental-variables-validity.md	how	3	0	ok
+domains/economics/econometrics/instrumental-variables-validity.md	mis	8	0	ok
+domains/economics/econometrics/instrumental-variables-validity.md	old:q:0:explanation	1	1	fixed	"bias does not disappear asymptotically ... remains a finite-sample problem that scale cannot fix" contradicted itself; now "with truly weak instruments, a larger sample alone does not remove this bias"
+domains/economics/econometrics/lagged-dependent-variable-regression.md	how	4	0	ok	simulation path 1, 1.5, 1.75 and long-run effects 2 and 10 verified
+domains/economics/econometrics/lagged-dependent-variable-regression.md	mis	6	0	ok	0.9^5 = 0.59 verified
+domains/economics/econometrics/lagged-dependent-variable-regression.md	old:core	1	1	fixed	said SEs "require adjustment for the correlation between Y(t-1) and subsequent errors"; with serially uncorrelated errors usual SEs are asymptotically valid; the real consequence is finite-sample bias from correlation with past errors
+domains/economics/econometrics/lagged-dependent-variable-regression.md	old:ex	1	1	fixed	recommended Durbin-Watson for an LDV model; DW is biased toward 2 with a lagged dependent regressor; now Breusch-Godfrey or Durbin's h
+domains/economics/econometrics/lagged-dependent-variable-regression.md	old:q:3:explanation	1	1	fixed	same Durbin-Watson recommendation; same fix
+domains/economics/econometrics/local-polynomial-regression.md	how	4	0	ok
+domains/economics/econometrics/local-polynomial-regression.md	mis	8	0	ok
+domains/economics/econometrics/local-polynomial-regression.md	old:q:1:options	1	1	fixed	keyed option said local constant has "upward bias" at the edges; sign of boundary bias follows the slope of the true function; "upward" removed
+domains/economics/econometrics/local-polynomial-regression.md	old:ex	1	1	fixed	same "upward bias" claim; "upward" removed
+domains/economics/econometrics/marginal-effect-interpretation.md	how	4	0	ok	Lambda(-2+0.5x): x=4 gives 0.125, x=0 gives p=0.119 and ME=0.052, verified
+domains/economics/econometrics/marginal-effect-interpretation.md	mis	6	0	ok
+domains/economics/econometrics/marginal-effect-interpretation.md	old:q:0:options	1	1	fixed	keyed option for a PROBIT model called the latent index the "log-odds scale"; now "the argument of the normal CDF"
+domains/economics/econometrics/matching-estimators-causal-inference.md	how	3	0	ok
+domains/economics/econometrics/matching-estimators-causal-inference.md	mis	6	0	ok
+domains/economics/econometrics/measurement-error-econometrics.md	mis	8	0	ok
+domains/economics/econometrics/measurement-error-econometrics.md	old:ex	1	1	fixed	said the true regressor x* is part of the composite error; the composite error e - b*u contains the measurement error u, and x = x* + u is correlated with u
+domains/economics/econometrics/measurement-error-econometrics.md	old:q:0:explanation	1	1	fixed	same error ("the true x* is embedded in the composite error"); now u
+domains/economics/econometrics/missing-data-econometrics.md	mis	8	1	fixed	bullet 1 said MAR data "needs adjustment"; complete-case regression is unbiased under MAR when missingness depends only on included regressors; now "often needs adjustment"
+domains/economics/econometrics/missing-data-econometrics.md	old:ex	1	1	fixed	said listwise deletion under MAR is biased "because it throws away the information in the observed covariates"; discarding information causes inefficiency, not bias; now "can still be biased because the complete cases differ systematically on the observed variables that predict missingness"
+domains/economics/econometrics/missing-data-econometrics.md	old:q:2:explanation	1	1	fixed	"Under MAR or MNAR ... listwise deletion produces biased estimates" overstated; now "can be a biased subsample ... can produce biased estimates"
+domains/economics/econometrics/missing-data-econometrics.md	old:q:0	1	0	noted	dropout driven by severe side effects (usually recorded) is keyed MNAR; that holds only if dropout depends on the unobserved outcome, so MAR (option B) is defensible as written. Item is ambiguous; not edited
+domains/economics/econometrics/model-specification-testing.md	how	3	1	fixed	"y depends on x^2, fit a line ... U-shape ... RESET should reject" fails for x centered on zero (fitted slope ~0, RESET has ~no power), and x ~ N(0,1) is the usual simulation default; added "with x positive (say from 1 to 10)"
+domains/economics/econometrics/model-specification-testing.md	mis	8	0	ok
+domains/economics/econometrics/multicollinearity-vif-detection.md	how	4	0	ok	R2=0.8 gives VIF 5, SE x2.24, verified
+domains/economics/econometrics/multicollinearity-vif-detection.md	mis	8	0	ok
+domains/economics/econometrics/multicollinearity-vif-detection.md	old:ex	1	1	fixed	"condition number of X'X equals the square root of lambda_max/lambda_min"; that square root is the condition number of (scaled) X; X'X's is the ratio itself; now names X and says eigenvalues of X'X
+domains/economics/econometrics/multicollinearity.md	how	3	0	ok	negative correlation of slope estimates holds for positively correlated regressors, as set up
+domains/economics/econometrics/multicollinearity.md	old:core	1	1	fixed	"VIFs quantify how much each regressor's standard error is inflated"; VIF is the variance inflation, the SE grows by sqrt(VIF); the file's own Explainer and the VIF-detection topic say so
+domains/economics/econometrics/nonlinear-models-interpretation.md	mis	6	0	ok
+domains/economics/econometrics/nonlinear-models-interpretation.md	old:ex	1	1	fixed	with b=0.2, Explainer gave 3 pp at a 20% baseline and only 1.5 pp at 70%; b*p(1-p) gives 3.2 pp and 4.2 pp, so 70% is larger, as the file's own Q1 says; corrected with the arithmetic shown
+domains/economics/econometrics/nonlinear-models-interpretation.md	old:q:4:explanation	1	1	fixed	0.4 pp at p=0.05 and 5 pp at p=0.5 cannot share one coefficient (p(1-p) ratio is 5.3); 5 pp at 0.5 implies about 1 pp at 0.05; now "about 1 pp"
+domains/economics/econometrics/normal-linear-regression-model.md	how	3	0	ok	df = 10 - 2 = 8 verified
+domains/economics/econometrics/normal-linear-regression-model.md	mis	6	0	ok
+domains/economics/econometrics/ordered-choice-models.md	how	3	0	ok
+domains/economics/econometrics/ordered-choice-models.md	mis	8	0	ok
+domains/economics/econometrics/ordered-choice-models.md	old:q:1	2	2	fixed	keyed answer (leverage shifts toward worse ratings) contradicted an explanation that opened "the analyst has the direction right"; coding was unstated; added coding 1 = AAA ... to the stem so the key is right, and rewrote the explanation to match (also removed "middle categories lose while the tails gain")
+domains/economics/econometrics/ordered-choice-models.md	old:q:3	2	2	fixed	"positive coefficient generally increases P(highest category)" keyed false; P(top) = 1 - F(mu_{J-1} - x'b) always rises with x'b; answer now true; explanation's "increasing the top and bottom extremes simultaneously" was impossible (bottom always falls); rewritten
+domains/economics/econometrics/ordered-choice-models.md	old:q:4:answer	1	1	fixed	"middle categories can lose probability from both ends"; with an upward shift a middle category gains mass at its lower threshold and loses at its upper one; corrected
+domains/economics/econometrics/ordered-choice-models.md	old:ex	1	1	fixed	said a positive shift can "increase the probability of the lowest category"; the lowest always falls; now top always rises, bottom always falls, middle can go either way
+domains/economics/econometrics/overidentification-test.md	how	3	0	ok	chi2(1) 5% = 3.84 verified; the n*R^2 step is the Sargan form, consistent with the fixed Explainer
+domains/economics/econometrics/overidentification-test.md	mis	8	0	ok
+domains/economics/econometrics/overidentification-test.md	old:ex	1	1	fixed	called n*R^2 from regressing 2SLS residuals on the instruments "the J-statistic"; that is Sargan's homoskedastic form; Hansen's J is the robust GMM version in the Core Idea; clarified
+domains/economics/econometrics/overidentification-test.md	old:q:3:explanation	1	1	fixed	same Sargan/Hansen conflation; clarified
+domains/economics/econometrics/panel-data-structure-advantages.md	how	3	0	ok
+domains/economics/econometrics/panel-data-structure-advantages.md	mis	8	0	ok
+domains/economics/econometrics/parallel-trends-assumption-validity.md	mis	8	0	ok	section placement after Explainer left for the reorder script, as instructed
+domains/economics/econometrics/prediction-intervals-regression.md	how	3	0	ok
+domains/economics/econometrics/prediction-intervals-regression.md	mis	8	0	ok
+domains/economics/econometrics/propensity-score-methods.md	how	3	0	ok
+domains/economics/econometrics/propensity-score-methods.md	mis	8	0	ok
+domains/economics/econometrics/quantile-regression-econometrics.md	how	4	0	ok	Q_tau(y|x) = x(1 + z_tau): slopes -0.28, 1, 2.28 and OLS slope 1 verified
+domains/economics/econometrics/quantile-regression-econometrics.md	mis	8	0	ok
+domains/economics/econometrics/quantile-regression-econometrics.md	old:q:0	2	2	fixed	keyed option and explanation read conditional-quantile coefficients as effects on high or low earners ("benefits those already near the top"), which needs rank invariance and contradicts the new misconception bullet 1; reworded to the 10th/90th percentile of the conditional distribution and added the rank caveat
+domains/economics/econometrics/quasi-maximum-likelihood-estimation.md	how	3	0	ok
+domains/economics/econometrics/quasi-maximum-likelihood-estimation.md	mis	8	0	ok
+domains/economics/econometrics/quasi-maximum-likelihood-estimation.md	old:core	1	1	fixed	"Under mild regularity conditions, QML estimators are consistent ... even if the true distribution differs"; in general QMLE converges to a pseudo-true value; consistency needs e.g. an LEF likelihood with correct mean; contradicted new misconception bullet 3; qualified
+domains/economics/econometrics/r-squared-goodness-of-fit.md	how	4	0	ok
+domains/economics/econometrics/r-squared-goodness-of-fit.md	mis	6	0	ok
+domains/economics/econometrics/reduced-form-equations.md	how	3	0	ok	0.2/0.5 = 0.4 verified
+domains/economics/econometrics/reduced-form-equations.md	mis	8	0	ok
+domains/economics/econometrics/robust-standard-errors.md	how	3	0	ok
+domains/economics/econometrics/robust-standard-errors.md	old:mis	2	2	fixed	bullet 2 "too fine a level (few clusters)": fine clustering gives many clusters; few clusters comes from too coarse a level, as the Explainer says; now "too coarse"; bullet 1 claimed robust SEs are "never smaller than OLS SEs on average", which is false; now "not always larger"
+domains/economics/econometrics/selection-bias-econometrics.md	how	3	0	ok	naive = ATT + E[Y(0)|D=1] - E[Y(0)|D=0] verified
+domains/economics/econometrics/sensitivity-analysis-econometrics.md	how	3	0	ok
+domains/economics/econometrics/sensitivity-analysis-econometrics.md	mis	8	0	ok
+domains/economics/econometrics/serial-correlation.md	how	3	0	ok	DW ~ 2(1 - 0.8) = 0.4 verified
+domains/economics/econometrics/serial-correlation.md	old:q:3:explanation	1	1	fixed	"GLS corrects efficiency and standard errors, not the point estimates"; GLS/FGLS is a different estimator with different point estimates; now "different, more efficient point estimates ... not a fix for bias"
+domains/economics/econometrics/sharp-regression-discontinuity-design.md	how	3	0	ok
+domains/economics/econometrics/sharp-regression-discontinuity-design.md	mis	8	0	ok
+domains/economics/econometrics/sharp-regression-discontinuity-design.md	old:ex	1	0	noted	sharp RD estimand called "LATE" (also Q0, Q2, Q4); the usual term is the average treatment effect at the cutoff, LATE usually means compliers in IV/fuzzy RD; terminology only, not edited
+domains/economics/econometrics/specification-error-reset-test.md	how	3	0	ok
+domains/economics/econometrics/specification-error-reset-test.md	mis	8	0	ok
+domains/economics/econometrics/specification-error-reset-test.md	old:q:0:explanation	1	1	fixed	"Y-hat^2 implicitly tests all quadratic and interaction terms simultaneously"; it is one fixed combination weighted by the estimated coefficients; qualified
+domains/economics/econometrics/specification-error-reset-test.md	old:q:4:answer	1	1	fixed	same overstatement ("tests all quadratic and interaction effects at once"); qualified
+domains/economics/econometrics/specification-tests-econometrics.md	how	3	0	ok	chi2(1) 5% = 3.84 verified
+domains/economics/econometrics/specification-tests-econometrics.md	mis	8	0	ok
+domains/economics/econometrics/standard-error-calculation.md	mis	6	0	ok
+domains/economics/econometrics/standard-error-calculation.md	old:ex	1	1	fixed	"Robust SEs are almost always at least as large as conventional SEs" is false (robust-standard-errors.md Q2 says so); now "can be larger or smaller"
+domains/economics/econometrics/standard-error-calculation.md	old:q:1:explanation	1	1	fixed	"confirms that error variance is not constant" overstated what one comparison shows; now "clearly exceed ... suggests"

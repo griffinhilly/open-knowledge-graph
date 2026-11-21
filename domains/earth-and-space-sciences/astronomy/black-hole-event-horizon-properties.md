@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Black holes form when massive stellar cores collapse catastrophically, creating a spacetime region bounded by the event horizon from which light cannot escape. The Schwarzschild radius (Rs = 2GM/c²) defines the event horizon size and is proportional to black hole mass. Near black holes, tidal forces become extreme and spacetime curvature dominates. Black holes are detected indirectly through accretion disk radiation, gravitational effects on nearby stars, and gravitational waves. Their interior remains causally disconnected from the observable universe.
 
+## How It's Best Learned
+Compute the Schwarzschild radius for one solar mass (about 3 km) and scale it linearly: 10 solar masses gives 30 km, and the Milky Way's black hole of about 4 million solar masses gives about 12 million km. Then tell one infall story twice, side by side. Write it once as the falling astronaut's own clock records it, and once as a distant observer's telescope sees it.
+
+## Common Misconceptions
+- Crossing the event horizon would feel like hitting a wall. (The horizon is a boundary in spacetime with no material there. For a large black hole, a falling observer notices nothing special at the crossing.)
+- If the Sun were replaced by a black hole of the same mass, Earth would be pulled in. (At Earth's distance the gravity would be unchanged, so Earth's orbit would stay the same.)
+- Bigger black holes are denser. (The radius grows in proportion to mass, so the average density inside the horizon falls as 1/M². A supermassive black hole has a far lower average density than a stellar-mass one.)
+- Tidal forces at the horizon would tear any visitor apart. (Tidal forces at the horizon get weaker as the black hole's mass grows. At a stellar-mass black hole they are deadly, but at a supermassive one they are gentle at the horizon.)
+
 ## Questions
 
 ```yaml

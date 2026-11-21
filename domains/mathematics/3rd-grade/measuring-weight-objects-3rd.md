@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Weight can be measured in ounces, pounds, grams, or kilograms. Using a balance scale or digital scale, students weigh objects and compare. Approximations are sufficient at this stage (e.g., a book weighs about 2 pounds).
 
+## How It's Best Learned
+Give the learner a pan balance and a set of gram weights. They balance small objects, such as a crayon or an eraser, by adding weights until the pans are level, and record the total. Then they weigh the same objects on a digital scale in grams to check, and switch the display to ounces to see the number change while the object stays the same.
+
+## Common Misconceptions
+- On a balance scale, the higher side holds the heavier object. (The heavier side sinks lower. The pans are level when both sides weigh the same.)
+- A scale reading can be written down without looking at the unit. (A digital scale may show grams, ounces or pounds, and "250" means a very different weight in each. Check the unit before recording.)
+- Two objects of the same size weigh the same. (A wooden block and a metal block of the same size can weigh very different amounts.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +40,7 @@ Weight can be measured in ounces, pounds, grams, or kilograms. Using a balance s
     - "Grams are for very small objects — a large dog should be measured in kilograms (a large dog weighs roughly 30 kg, not 30 g)"
     - "Nothing — grams and kilograms are interchangeable"
   answer: 2
-  explanation: "A gram is an extremely small unit — a paperclip weighs about 1 gram. A large dog weighing 30 grams would be lighter than a sheet of paper. The appropriate unit is kilograms: a large dog might weigh 25–40 kg. Choosing the wrong unit makes a measurement meaningless even if the number is accurate. This is why the first judgment before measuring is: which unit is appropriate for this object's size?"
+  explanation: "A gram is an extremely small unit — a paperclip weighs about 1 gram. A large dog weighing 30 grams would weigh about as much as 30 paper clips. The appropriate unit is kilograms: a large dog might weigh 25–40 kg. Choosing the wrong unit makes a measurement meaningless even if the number is accurate. This is why the first judgment before measuring is: which unit is appropriate for this object's size?"
 
 - question: "Which unit is most appropriate for measuring the weight of a single grape?"
   type: multiple-choice

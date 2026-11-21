@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 The cosmic distance ladder is a series of overlapping distance measurement methods, each calibrating the next: parallax for nearby stars → Cepheids and RR Lyrae variables in nearby galaxies → Type Ia supernovae in distant galaxies → the Hubble constant and cosmic expansion. Each rung is essential; errors in nearby distances propagate errors throughout cosmology.
 
+## How It's Best Learned
+Follow one galaxy up the ladder on paper. Parallax fixes the zero point of the Cepheid period-luminosity relation, a Cepheid's period then gives the galaxy's distance, and a Type Ia supernova in the same galaxy gets its peak luminosity from that distance. Then make the parallax distances 2% too large and trace the effect: every distance above grows 2%, so H₀ = v/d comes out about 2% low.
+
+## Common Misconceptions
+- Each rung of the ladder is an independent check on the others. (Each rung is calibrated by the one below it, so a systematic error at the bottom carries into every rung above.)
+- Measuring many more galaxies removes any error in H₀. (Averaging shrinks random scatter, but a shared calibration offset shifts every distance the same way and does not average out.)
+- Every Type Ia supernova has the same peak brightness. (Their peak luminosities vary. Astronomers standardize them using the relation between peak brightness and how fast they fade.)
+
 ## Questions
 
 ```yaml

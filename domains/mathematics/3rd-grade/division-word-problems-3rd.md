@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Division word problems take two forms: 'How many in each group?' (sharing) or 'How many groups?' (grouping). Both use division, but the language differs. Drawing pictures helps clarify which operation and structure the problem represents.
 
+## How It's Best Learned
+Give the learner a mixed set of short story problems, some calling for multiplication and some for division. For each one, they underline the total if it is given, circle what is unknown, and write an equation with a blank, such as 30 ÷ 5 = ___. They finish by writing the answer as a sentence with a label, such as "We need 6 bags."
+
+## Common Misconceptions
+- The word "each" means the problem is division. ("Each" also appears in multiplication stories, such as "5 bags with 6 cookies each." Decide by asking which quantity is unknown.)
+- Any story with one big number and one small number is a division problem. (If the story gives the number of groups and the size of each group and asks for the total, it calls for multiplication.)
+- The answer is just a number, so it does not need a label. (The label tells what the quotient counts, such as 6 cookies per friend or 6 bags, and that depends on the story.)
+
 ## Questions
 
 ```yaml

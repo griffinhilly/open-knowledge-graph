@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The commutative property states that 3 × 4 = 4 × 3. The order of factors does not change the product. Visualized with arrays: a 3-by-4 rectangular arrangement rotated 90° becomes 4-by-3, containing the same number of squares.
 
+## How It's Best Learned
+Have the learner build a 3-by-4 array of counters on a sheet of paper, count it, then turn the paper a quarter turn and count again. Repeat with pairs like 2 × 8 and 8 × 2. Then shade matching pairs on a multiplication chart, such as 3 × 7 and 7 × 3, to see that they mirror each other across the diagonal.
+
+## Common Misconceptions
+- 3 × 4 and 4 × 3 describe the same situation in a story problem. (They have the same product, but 3 groups of 4 and 4 groups of 3 are different arrangements.)
+- Since order does not matter in multiplication, it does not matter in division either. (12 ÷ 3 = 4, but 3 ÷ 12 does not equal 4. Changing the order in division usually changes the answer.)
+- Turning an array sideways changes how many objects are in it. (Rotating the array moves no counters, so the total stays the same.)
+- Every fact in the times table has to be memorized separately. (Each fact a × b has a partner b × a with the same product, so learning one gives you the other.)
+
 ## Questions
 
 ```yaml
@@ -69,6 +78,6 @@ You've seen multiplication as equal groups: 3 × 4 means three groups of four ob
 
 Written as a rule: a × b = b × a for any whole numbers a and b. This has real practical value. If you've memorized that 8 × 3 = 24, you automatically know that 3 × 8 = 24 without any extra work. In fact, the commutative property is why the multiplication table is symmetric — every entry above the diagonal mirrors an entry below it. You only need to learn roughly half the unique facts.
 
-The property also gives you flexibility when computing. If 9 × 2 feels unfamiliar, reframe it as 2 × 9 and skip-count by twos. If 7 × 4 seems hard, try 4 × 7 and count by fours instead. The commutative property is a license to pick whichever order is easier for your thinking in a given moment.
+The property also gives you flexibility when computing. If 2 × 9 feels unfamiliar, reframe it as 9 × 2 and skip-count by twos. If 4 × 7 seems hard, try 7 × 4 and count by fours instead. The commutative property is a license to pick whichever order is easier for your thinking in a given moment.
 
 It's worth being precise about what the property says and doesn't say. It says the **product** is the same — not that the two expressions describe the same situation. Three groups of four kids is a different physical setup from four groups of three kids, even though both count to 12. In a word problem, the order of factors sometimes carries real-world meaning. But numerically, the result is always identical, and that's the property you'll use repeatedly when building fluency, simplifying expressions, and later working in algebra.

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Students measure lengths using rulers (inches, centimeters) and meter sticks, reading measurements to the nearest inch or centimeter. Hands-on practice with real objects develops accuracy and understanding of unit size.
 
+## How It's Best Learned
+Give the learner a ruler whose zero mark is set in from the end, plus paper strips cut to lengths that fall between marks. They line one end of each strip up with zero, read the other end, and decide which whole inch or centimeter it is closer to. Then they measure a strip that starts at the 2-inch mark instead of zero, to check that they count the units between the ends.
+
+## Common Misconceptions
+- You line the object up with the end of the ruler. (Line it up with the zero mark, which on many rulers sits a little way in from the end.)
+- If an object starts at the 1 mark, its length is the number at the other end. (Count the units between the two ends. An object that runs from the 1 mark to the 6 mark is 5 units long.)
+- A length measured "to the nearest inch" is exact. (It is the closest whole inch. The true length may be a little more or a little less.)
+
 ## Questions
 
 ```yaml

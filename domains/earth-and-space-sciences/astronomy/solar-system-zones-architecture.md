@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The solar system exhibits a clear architectural structure: four small, rocky terrestrial planets in the inner region; an asteroid belt marking the frost line where ices condensed; four massive gas and ice giants in the outer region; and a distant cloud of icy bodies. This structure reflects the conditions during formation and migration history of the planets.
 
+## How It's Best Learned
+Lay the solar system out to scale on a long paper strip at 10 cm per AU: Earth sits 10 cm from the Sun, Jupiter 52 cm, Neptune about 3 m. Mark the frost line (3–5 AU) and the asteroid belt, label what could condense in each zone, and note that the Oort Cloud would sit hundreds of meters to kilometers away. Then ask which features migration models say have moved.
+
+## Common Misconceptions
+- The planets are spaced about evenly, as in most diagrams. (Spacing widens with distance: the four inner planets all lie within about 1.5 AU of the Sun, while Neptune orbits at about 30 AU.)
+- The asteroid belt is the wreckage of a planet that broke apart. (Its total mass is less than 5% of the Moon's. It is material that Jupiter's gravity kept from forming a planet.)
+- The outer planets became giants because gas existed only far from the Sun. (Hydrogen and helium filled the inner disk too. Outer cores grew big enough to capture gas because ices added solid material beyond the frost line.)
+- The planets formed at the distances where they orbit today. (Migration models such as the Nice model suggest the giant planets moved early on, with Neptune likely forming closer to the Sun and moving outward.)
+
 ## Questions
 
 ```yaml
@@ -70,6 +79,6 @@ From Kepler's laws you understand that planets orbit the Sun at distances govern
 
 The key boundary is the **frost line** (also called the snow line), located at roughly 3–5 AU from the Sun during the solar system's formation. Inside this distance, temperatures were too high for water, methane, and ammonia to exist as solids — only rock and metal could condense from the solar nebula. Outside it, these volatile ices could freeze and accumulate. Since ices were far more abundant than rock in the original nebula, protoplanets beyond the frost line had access to much more solid material. This explains the fundamental dichotomy: the **inner solar system** produced four small, dense, rocky terrestrial planets (Mercury, Venus, Earth, Mars), while the **outer solar system** produced massive planets with enormous icy and gaseous envelopes (Jupiter, Saturn, Uranus, Neptune).
 
-Between Mars and Jupiter lies the **asteroid belt**, a region where Jupiter's gravitational influence prevented the rocky material from coalescing into a single planet. The total mass of the asteroid belt is less than 5% of the Moon's mass — not a destroyed planet, but a planet that never formed. Beyond Neptune, the **Kuiper Belt** contains icy bodies left over from the outer solar system's formation, and still farther out, the **Oort Cloud** is a spherical shell of cometary nuclei extending perhaps halfway to the nearest star. These outer reservoirs represent material that was too spread out and too slowly orbiting to be swept up by the giant planets.
+Between Mars and Jupiter lies the **asteroid belt**, a region where Jupiter's gravitational influence prevented the rocky material from coalescing into a single planet. The total mass of the asteroid belt is less than 5% of the Moon's mass — not a destroyed planet, but a planet that never formed. Beyond Neptune, the **Kuiper Belt** contains icy bodies left over from the outer solar system's formation, and still farther out, the **Oort Cloud** is a spherical shell of cometary nuclei extending perhaps halfway to the nearest star. The Kuiper Belt holds icy material that never assembled into a planet, while the Oort Cloud is thought to be made of icy planetesimals that the giant planets scattered outward.
 
 This neat zonal picture is complicated by **planetary migration** — the giant planets did not necessarily form exactly where we find them today. Models such as the Nice model suggest that Jupiter and Saturn migrated through resonances early in solar system history, scattering smaller bodies and reshaping the architecture. Neptune likely formed much closer to the Sun and migrated outward, sweeping Kuiper Belt objects into resonant orbits as it went. The solar system's current structure is therefore not a frozen snapshot of initial conditions but the product of billions of years of gravitational evolution layered on top of the original compositional zones set by the frost line.

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The asteroid belt between Mars and Jupiter contains over a million asteroids larger than 1 km and countless smaller fragments. Multiple gaps (Kirkwood gaps) mark orbital resonances with Jupiter that destabilized asteroids. The belt preserves pristine planetesimal material, revealing the composition and conditions of the early solar system.
 
+## How It's Best Learned
+Locate the main Kirkwood gaps yourself with Kepler's third law. An asteroid in the 3:1 resonance has one third of Jupiter's period, so its distance is 5.2 AU × (1/3)^(2/3) ≈ 2.5 AU, and the 2:1 gap falls near 5.2 × (1/2)^(2/3) ≈ 3.3 AU. Then compare these values with a histogram of asteroid counts against semi-major axis and check that the dips line up.
+
+## Common Misconceptions
+- The asteroid belt is a crowded field where spacecraft must dodge rocks. (The belt is mostly empty space. Its total mass is about 4% of the Moon's, and probes have crossed it without incident.)
+- The belt is the wreckage of a planet that broke apart. (No planet formed there. Jupiter's gravity raised collision speeds so planetesimals shattered instead of merging, and the total mass is far too small for a planet.)
+- Kirkwood gaps are empty rings you could see in a snapshot of the belt, like the gaps in Saturn's rings. (The gaps show up in a plot of orbital semi-major axes. Because many asteroid orbits are eccentric, asteroids still pass through those distances at any given moment.)
+- Asteroids are all the same kind of rock. (Composition changes with distance: silicate-rich S-types are more common in the inner belt and dark, carbon-rich C-types in the outer belt.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 To estimate 7 × 28, round 28 to 30 and compute 7 × 30 = 210. The estimate is close to the true answer (196) and is faster to calculate mentally. Estimation checks if an answer is reasonable and supports mental math development.
 
+## How It's Best Learned
+Give the learner worked products to check, some right and some wrong, such as 7 × 28 = 196 and 4 × 38 = 242. For each, they round the two-digit factor to the nearest ten, find the estimate mentally (210 and 160), and mark the worked answer "reasonable" or "recheck." For division, round to a nearby multiple of the divisor: 185 ÷ 6 is close to 180 ÷ 6 = 30.
+
+## Common Misconceptions
+- An estimate is a guess. (An estimate comes from rounding and then computing, as in 7 × 28 is about 7 × 30 = 210.)
+- If the estimate does not match the exact answer, the estimate is wrong. (An estimate is meant to be close. 210 is a useful estimate for 7 × 28 even though the exact answer is 196.)
+- If a worked answer is close to the estimate, it must be correct. (Being close only makes it reasonable. 6 × 38 = 238 is close to the estimate 6 × 40 = 240, but the exact product is 228.)
+- For division, you round the first number to the nearest ten. (Rounding 185 to 190 gives 190 ÷ 6, which is not a basic fact. Round to a nearby multiple of 6 instead, such as 180, so 180 ÷ 6 = 30.)
+
 ## Questions
 
 ```yaml
@@ -58,9 +67,9 @@ To estimate 7 × 28, round 28 to 30 and compute 7 × 30 = 210. The estimate is c
   answer: false
   explanation: "Rounding should go toward the nearest ten (or whichever place makes the arithmetic easy) — not always up. 28 rounds up to 30, but 42 rounds down to 40. Always rounding up produces estimates that are systematically too high and less useful as a sanity check. The goal is the closest, cleanest number, not a guaranteed overestimate."
 
-- question: "Explain how you would use estimation to check whether the answer to 8 × 46 = 408 is reasonable, and what you would conclude."
+- question: "Explain how you would use estimation to check whether the answer to 8 × 46 = 368 is reasonable, and what you would conclude."
   type: short-answer
-  answer: "Round 46 to the nearest ten: 50. Estimate: 8 × 50 = 400. The computed answer of 408 is very close to 400 (off by less than 2%), so 408 is a reasonable answer. If the computed answer had been 48 or 4,080, the estimate of 400 would immediately reveal those as errors worth investigating."
+  answer: "Round 46 to the nearest ten: 50. Estimate: 8 × 50 = 400. The computed answer of 368 is close to 400 (off by 32, less than 10%), so 368 is a reasonable answer. If the computed answer had been 48 or 4,080, the estimate of 400 would immediately reveal those as errors worth investigating."
   explanation: "Estimation sets the expected magnitude of the answer. As long as the computed answer is close to the estimate, you can be confident the calculation is probably correct. A large gap between estimate and computation is a red flag — not proof of error, but a clear signal to recheck. This is estimation as a sanity check: fast, rough, and powerful."
 ```
 

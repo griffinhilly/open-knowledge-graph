@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 In sufficiently massive and cool protoplanetary disks, the disk itself can become gravitationally unstable, fragmenting into massive clumps that rapidly collapse into giant planets on timescales of hundreds to thousands of years. This mechanism is especially relevant for explaining the most distant, massive planets in exoplanet systems where core accretion alone would be too slow.
 
+## How It's Best Learned
+Make a side-by-side table of core accretion (bottom-up) and disk instability (top-down): timescale, typical planet mass and distance from the star. Then take the fragmentation conditions one at a time. Ask how raising the disk's temperature, spin or surface density moves Toomre Q, and what a disk with Q below 1 but slow cooling does instead of fragmenting (it forms spiral arms).
+
+## Common Misconceptions
+- Any disk with Q below 1 breaks up into planets. (Low Q is necessary but not sufficient. The collapsing regions must also cool quickly; with slow cooling the disk forms spiral density waves instead of bound clumps.)
+- Disk instability and core accretion are rival theories, so one of them must be wrong. (They may work in different places: core accretion in the inner and middle disk, disk instability in the outer regions of massive disks.)
+- Disk instability builds planets the same way as core accretion, only faster. (Core accretion grows a solid core first and then captures gas. Disk instability collapses a clump of disk gas directly, with no solid-core stage needed.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ In sufficiently massive and cool protoplanetary disks, the disk itself can becom
     - "At large orbital distances, orbital periods are long and disk material is sparse, making core growth too slow — the gas disk dissipates before a core can capture a hydrogen envelope"
     - "The Toomre Q parameter is always greater than 1 at large distances, preventing any planet formation"
   answer: 2
-  explanation: "Core accretion is a bottom-up process requiring millions of years to build a rocky core large enough to capture gas. At large orbital distances (50–100 AU), the physical timescale problem is severe: orbital periods are long (objects move slowly relative to one another), the surface density of solids is low, and collisional growth is extremely slow. Protoplanetary disks typically disperse within a few million years. Core accretion simply cannot build a massive core quickly enough at these distances before the gas disk disappears. Disk instability, which can form a massive planet in thousands of years, provides the only plausible mechanism for observed planets at wide separations."
+  explanation: "Core accretion is a bottom-up process requiring millions of years to build a rocky core large enough to capture gas. At large orbital distances (50–100 AU), the physical timescale problem is severe: orbital periods are long (objects move slowly relative to one another), the surface density of solids is low, and collisional growth is extremely slow. Protoplanetary disks typically disperse within a few million years. Core accretion simply cannot build a massive core quickly enough at these distances before the gas disk disappears. Disk instability, which can form a massive planet in thousands of years, is a leading candidate mechanism for observed planets at wide separations."
 
 - question: "A protoplanetary disk has Toomre Q < 1, meaning it is gravitationally unstable. Under what additional condition will the disk actually fragment into bound objects rather than simply developing spiral density waves?"
   type: multiple-choice
@@ -53,7 +61,7 @@ In sufficiently massive and cool protoplanetary disks, the disk itself can becom
 - question: "A protoplanetary disk with Toomre Q < 1 will typically fragment directly into planetary-mass objects, regardless of other disk properties."
   type: true-false
   answer: false
-  explanation: "Q < 1 is necessary but not sufficient for fragmentation. Even a gravitationally unstable disk (Q < 1) may not fragment if its cooling timescale is too long. In that case, the disk develops spiral density waves — a non-fragmenting response that redistributes angular momentum and mass without forming bound clumps. The disk may also heat up due to the energy released by these waves, raising Q back above 1 and suppressing fragmentation. True fragmentation into bound objects requires Q < 1 AND rapid enough cooling, typically expressed as the cooling timescale being less than a few times the orbital period."
+  explanation: "Q < 1 is necessary but not sufficient for fragmentation. Even a gravitationally unstable disk (Q < 1) may not fragment if its cooling timescale is too long. In that case, the disk develops spiral density waves — a non-fragmenting response that redistributes angular momentum and mass without forming bound clumps. The disk may also heat up due to the energy released by these waves, raising Q back above 1 and suppressing fragmentation. True fragmentation into bound objects requires Q < 1 AND rapid enough cooling, typically expressed as the cooling timescale being less than about 3/Ω (Ω is the orbital angular frequency), roughly half an orbital period."
 
 - question: "Why does disk instability preferentially operate in the outer regions of protoplanetary disks, and why is this complementary to core accretion rather than competing with it?"
   type: short-answer

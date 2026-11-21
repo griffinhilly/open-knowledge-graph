@@ -29,6 +29,11 @@ Terrestrial planets form through hierarchical accretion of planetesimals and pla
 ## How It's Best Learned
 Compare terrestrial planets' masses, densities, and compositions. Discuss how planet size affects internal differentiation. Examine how proximity to the Sun influenced composition and atmospheric retention.
 
+## Common Misconceptions
+- The inner planets are rocky because the Sun's heat pushed all the gas outward. (Hydrogen and helium filled the inner disk too. The inner planets stayed small because only rock and metal could condense there, so they never grew massive enough to hold much of that gas.)
+- Planets grew smoothly by sweeping up dust. (Growth went through stages: sticking into planetesimals, runaway accretion into embryos, then giant impacts among embryos over tens of millions of years.)
+- Venus is so hot because it is so close to the Sun. (Mercury is closer, yet Venus's surface is hotter. Its thick CO₂ atmosphere and runaway greenhouse effect set its temperature.)
+
 ## Questions
 
 ```yaml

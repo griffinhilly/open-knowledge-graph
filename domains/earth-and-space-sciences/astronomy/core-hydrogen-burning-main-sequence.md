@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Main-sequence stars fuse hydrogen to helium in their cores via the proton-proton chain (low mass) or CNO cycle (high mass), generating the energy that maintains hydrostatic equilibrium. The hydrogen-burning lifetime scales as ~M/L ∝ M^(-2.5), varying from >10 billion years for low-mass stars to millions of years for massive stars. The main sequence represents the longest phase of stellar evolution and contains ~90% of all observable stars. The mass-luminosity relation emerges from this physics.
 
+## How It's Best Learned
+Fill in a table using t ≈ 10 billion years × M^(−2.5), with M in solar masses: 0.5 gives about 57 billion years, 2 gives about 1.8 billion, and 10 gives about 30 million. Then compare the two fusion routes by raising the core temperature 10%. The pp-chain rate grows by about 1.1⁴ ≈ 1.5 times, and the CNO rate by about 1.1¹⁶ ≈ 4.6 times.
+
+## Common Misconceptions
+- In the CNO cycle, carbon, nitrogen and oxygen are used up as fuel. (They act as catalysts and are returned at the end of each cycle. The net reaction is still four hydrogen nuclei into one helium-4 nucleus.)
+- A main-sequence star stays exactly the same until its hydrogen runs out. (As helium builds up in the core, the star slowly grows brighter and somewhat larger. The Sun is brighter now than when it formed.)
+- A star leaves the main sequence once it has used up all its hydrogen. (It leaves when the hydrogen in its core runs out. Most of the hydrogen in its outer layers is still unburned at that point.)
+- The Sun shines because it is burning, like a fire. (Its energy comes from nuclear fusion of hydrogen into helium in the core, which releases far more energy per kilogram than any chemical burning.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ The specific fusion pathway depends on stellar mass. In stars up to about 1.3 so
 
 This temperature sensitivity creates the **mass-luminosity relation**: luminosity scales roughly as L ∝ M^3.5 for main-sequence stars. A star ten times the Sun's mass is not ten times as luminous — it is roughly 3,000 times as luminous. This has a profound consequence for stellar lifetimes. A star's fuel supply is proportional to its mass, but it burns through that fuel at a rate proportional to its luminosity. The main-sequence lifetime therefore scales as M/L ∝ M/M^3.5 = M^(-2.5). A star with 10 solar masses lives only about 20 million years on the main sequence, while a star with 0.5 solar masses can burn hydrogen for over 50 billion years — longer than the current age of the universe.
 
-The **main sequence** itself is the diagonal band on the Hertzsprung-Russell diagram where roughly 90% of all observed stars reside. This is not because stars preferentially form there, but because hydrogen burning is by far the longest phase of stellar evolution — stars spend the vast majority of their lives here before exhausting their core hydrogen and evolving off the main sequence. When you look at the night sky, almost every star you see is in this phase: steadily converting hydrogen to helium, maintaining the delicate equilibrium between gravity and radiation pressure that defines a stable star.
+The **main sequence** itself is the diagonal band on the Hertzsprung-Russell diagram where roughly 90% of all observed stars reside. This is not because stars preferentially form there, but because hydrogen burning is by far the longest phase of stellar evolution — stars spend the vast majority of their lives here before exhausting their core hydrogen and evolving off the main sequence. When you look at the night sky, almost every star you see is in this phase: steadily converting hydrogen to helium, maintaining the delicate equilibrium between gravity and internal pressure that defines a stable star.

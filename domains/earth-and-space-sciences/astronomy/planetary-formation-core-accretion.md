@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Core accretion is the dominant theory of planetary formation, in which kilometer-sized planetesimals accumulate through collisions to form planetary cores. Planets migrate inward and outward through gravitational interactions with the protoplanetary disk, explaining why giant planets are found at various orbital distances rather than being segregated by their formation distance from the star.
 
+## How It's Best Learned
+Build a timeline of the growth stages (dust sticking, the meter-size barrier, planetesimals, runaway and oligarchic accretion, critical core mass, runaway gas accretion), noting each stage's size range and controlling force. Add the 3–10 million year disk lifetime to the same axis to see why giant-planet cores must reach about 10 Earth masses fast. Then mark the snow line on a disk sketch and draw migration arrows.
+
+## Common Misconceptions
+- Dust grains keep sticking together steadily until they become planets. (Growth stalls near the meter scale, where gas drag makes bodies spiral inward faster than they grow. Streaming instabilities are the leading proposed way past this barrier.)
+- Gas giants form wherever there is plenty of gas. (In core accretion, a gas giant first needs a solid core of roughly 10 Earth masses. Beyond the snow line, ice adds enough solid material for cores to reach that mass before the disk gas disperses.)
+- Planets stay at the distance where they formed. (Gravitational torques from the disk can move planets inward or outward. Hot Jupiters, far inside the snow line, are usually explained by inward migration.)
+
 ## Questions
 
 ```yaml

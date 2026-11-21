@@ -23,7 +23,15 @@ status: validated
 # Elapsed Time Within an Hour
 
 ## Core Idea
-Elapsed time is the duration between a start time and end time. From 2:15 PM to 2:45 PM, 30 minutes have elapsed. Students count on by 5s or 1s on a clock face, or subtract end time from start time, to find elapsed time within one hour.
+Elapsed time is the duration between a start time and end time. From 2:15 PM to 2:45 PM, 30 minutes have elapsed. Students count on by 5s or 1s on a clock face, or subtract the start time from the end time, to find elapsed time within one hour.
+
+## How It's Best Learned
+Time real classroom activities. Record each start and end time on a two-column chart labeled "Clock time" and "How long." The learner fills in the "How long" column by moving the minute hand of a practice clock forward in 5-minute hops, such as 6 hops from 2:15 to 2:45 for 30 minutes, then checks with 45 − 15 = 30.
+
+## Common Misconceptions
+- The answer to "how long did it last?" is the end time. (The end time, such as 4:40, is a moment on the clock. The answer is an amount of time, such as 30 minutes.)
+- When counting on by 5s, you count every mark you say, including the start. (Count the hops, not the marks. From 2:15 to 2:45 you say 7 marks but make 6 hops, so 30 minutes pass.)
+- Counting on works only when both times end in 0 or 5. (Count by ones to the next 5-minute mark, then by fives, then by ones: 3:17 to 3:52 is 3 + 30 + 2 = 35 minutes.)
 
 ## Questions
 
@@ -36,7 +44,7 @@ Elapsed time is the duration between a start time and end time. From 2:15 PM to 
     - "75 minutes"
     - "45 minutes"
   answer: 1
-  explanation: "Elapsed time within the same hour can be found by subtracting the start minutes from the end minutes: 55 − 20 = 35 minutes. You can also count on by 5s: 3:20 → 3:25 → 3:30 → 3:35 → 3:40 → 3:45 → 3:50 → 3:55 = 7 hops of 5 = 35 minutes. The hour (3) stays the same throughout, so only the minutes change. Option A (25) is a common error from 55 − 30 or 50 − 20; option D (45) would be the duration from 3:10 to 3:55."
+  explanation: "Elapsed time within the same hour can be found by subtracting the start minutes from the end minutes: 55 − 20 = 35 minutes. You can also count on by 5s: 3:20 → 3:25 → 3:30 → 3:35 → 3:40 → 3:45 → 3:50 → 3:55 = 7 hops of 5 = 35 minutes. The hour (3) stays the same throughout, so only the minutes change. Option A (25) is a common error from 55 − 30; option D (45) would be the duration from 3:10 to 3:55."
 
 - question: "Leah solves this problem: 'A timer starts at 4:10 and stops at 4:40. How long did it run?' She answers '4:40.' What is Leah confusing?"
   type: multiple-choice

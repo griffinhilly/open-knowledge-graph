@@ -19,7 +19,16 @@ status: validated
 # Star Clusters and Age Determination via Isochrones
 
 ## Core Idea
-Star clusters contain hundreds to millions of stars of common origin and age. Plotting cluster stars on a color-magnitude diagram and fitting theoretical isochrones (tracks of constant age) determines cluster age. Globular clusters (old, ~13 Gyr) trace the Milky Way's halo; open clusters (young, <100 Myr) trace the disk. Age-dating constrains stellar evolution models.
+Star clusters contain hundreds to millions of stars of common origin and age. Plotting cluster stars on a color-magnitude diagram and fitting theoretical isochrones (tracks of constant age) determines cluster age. Globular clusters (old, ~13 Gyr) trace the Milky Way's halo; open clusters (typically a few Myr to a few hundred Myr old) trace the disk. Age-dating constrains stellar evolution models.
+
+## How It's Best Learned
+Plot the color-magnitude diagrams of a young open cluster and a globular cluster on the same axes and find each turnoff. Then slide isochrones of several ages over one diagram, shifting them vertically for distance, until the turnoff, subgiant branch and giant branch fit at once. Draw a single star's evolutionary track on the same plot to keep track and isochrone apart.
+
+## Common Misconceptions
+- Older clusters have brighter turnoffs. (The turnoff moves to fainter, redder stars as a cluster ages, because the most massive stars leave the main sequence first.)
+- The red giants in a cluster are older than the main-sequence stars next to them. (Cluster members have about the same age. The giants started with more mass and so evolved faster.)
+- An isochrone is the path one star follows through its life. (That path is an evolutionary track. An isochrone joins stars of many masses at one age.)
+- Stars in a cluster all have about the same mass because they formed together. (They share age and composition but span a wide range of masses, which is what makes the turnoff visible.)
 
 ## Questions
 

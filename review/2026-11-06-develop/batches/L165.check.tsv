@@ -1,0 +1,93 @@
+domains/economics/econometrics/adjusted-r-squared-model-comparison.md	how	4	0	ok	recomputed: adj R² 0.570 -> 0.559, R² 0.600 -> 0.605
+domains/economics/econometrics/adjusted-r-squared-model-comparison.md	mis	6	0	ok	|t| > 1 rule checked
+domains/economics/econometrics/autocorrelation-lag-structure.md	how	3	0	ok
+domains/economics/econometrics/autocorrelation-lag-structure.md	mis	6	0	ok
+domains/economics/econometrics/autocorrelation-lag-structure.md	old:Core Idea	1	1	fixed	"inflates standard errors" read as the opposite of q:0 and Explainer; now "makes the usual standard errors wrong (typically too small)" (writer flag 10)
+domains/economics/econometrics/autoregressive-ar-models.md	how	3	0	ok	AR(1) ACF 0.5, 0.25, 0.125 and PACF checked
+domains/economics/econometrics/autoregressive-ar-models.md	mis	6	0	ok	AR(2) 0.6/0.5 has a root at about 0.94, inside the unit circle; mean c/(1-φ) = 4 checked
+domains/economics/econometrics/between-estimator-panel.md	how	3	0	ok
+domains/economics/econometrics/between-estimator-panel.md	mis	6	0	ok
+domains/economics/econometrics/bootstrap-inference-econometrics.md	mis	6	0	ok
+domains/economics/econometrics/bootstrap-inference-econometrics.md	old:Explainer	1	0	ok	note only (writer flag 19): para 4 blurs stationarity and dependence (iid bootstrap fails from dependence; block bootstrap needs stationarity); para 3 "corrects them for almost anything" overclaims; left
+domains/economics/econometrics/breusch-godfrey-test.md	how	3	0	ok	n·R² = 12 vs χ²(4) 9.49 checked
+domains/economics/econometrics/breusch-godfrey-test.md	mis	6	0	ok	same LM form against AR(p) and MA(p) (Godfrey 1978) checked
+domains/economics/econometrics/breusch-godfrey-test.md	old:q:0:explanation	1	1	fixed	"residuals are mechanically correlated with this regressor" is false (OLS residuals are orthogonal to regressors); now "this regressor is correlated with past errors" (writer flag 6)
+domains/economics/econometrics/breusch-godfrey-test.md	old:q:4:explanation	1	1	fixed	HAC under omitted dynamics does not give consistent estimates when the omitted lags correlate with included regressors; now says so (writer flag 7)
+domains/economics/econometrics/breusch-godfrey-test.md	old:Explainer	1	0	ok	note only: para 1 "inflates standard errors" has the same ambiguity as flag 10; left
+domains/economics/econometrics/chow-test-structural-breaks.md	how	4	0	ok	F = 15/2.14 = 7.0; F(2,56) 5% = 3.16 checked
+domains/economics/econometrics/chow-test-structural-breaks.md	mis	6	0	ok
+domains/economics/econometrics/confidence-intervals-regression.md	how	4	0	ok	[0.26, 0.74], t = 4.2 and -1.7 checked
+domains/economics/econometrics/confidence-intervals-regression.md	mis	6	0	ok
+domains/economics/econometrics/confidence-intervals-regression.md	old:q:3:explanation	1	1	fixed	"A p-value gives a binary (reject/fail to reject) answer" is false; now "summarizes the evidence ... in a single number" (writer flag 13)
+domains/economics/econometrics/count-data-models.md	how	3	0	ok	exp(0.10) = 1.105 checked
+domains/economics/econometrics/count-data-models.md	mis	6	0	ok
+domains/economics/econometrics/count-data-models.md	old:Explainer	1	1	fixed	zero-inflated count part described as "given non-zero" (that is a hurdle model); now notes the count part can still produce zeros (writer flag 12)
+domains/economics/econometrics/cross-validation-model-evaluation.md	how	3	0	ok
+domains/economics/econometrics/cross-validation-model-evaluation.md	mis	6	0	ok
+domains/economics/econometrics/cross-validation-model-evaluation.md	old:Core Idea	1	1	fixed	"This prevents overfitting" overclaims; now "This detects overfitting", matching q:1 (writer flag 20)
+domains/economics/econometrics/durbin-watson-statistic.md	how	4	0	ok	sums 8/12 = 0.67 and 36/12 = 3 checked
+domains/economics/econometrics/durbin-watson-statistic.md	mis	6	1	fixed	bullet 1: "a look at the residual plot can settle it" overclaims; now "a Breusch-Godfrey test can settle the question, and a residual plot can help"
+domains/economics/econometrics/durbin-watson-statistic.md	old:q:1:explanation	1	1	fixed	"residuals are mechanically correlated with the lagged regressor" is false; now the error is correlated with the lagged regressor under autocorrelation (writer flag 6)
+domains/economics/econometrics/durbin-watson-statistic.md	old:q:4:answer	1	1	fixed	same false claim "by construction"; now explains that OLS absorbs part of the autocorrelation into the coefficient on Yₜ₋₁ (writer flag 6)
+domains/economics/econometrics/durbin-watson-statistic.md	old:Explainer	1	1	fixed	para 4 same false claim; now "the regressor is correlated with past errors" (writer flag 6)
+domains/economics/econometrics/dynamic-panel-arellano-bond-estimator.md	how	4	0	ok	T = 4 gives 3 instruments = (T-1)(T-2)/2; pooled OLS up, FE down checked
+domains/economics/econometrics/dynamic-panel-arellano-bond-estimator.md	mis	6	0	ok
+domains/economics/econometrics/dynamic-panel-gmm.md	how	3	0	ok
+domains/economics/econometrics/dynamic-panel-gmm.md	mis	6	0	ok	predetermined (t-1 back) vs endogenous (t-2 back) timing checked
+domains/economics/econometrics/dynamic-panel-gmm.md	old:Core Idea	1	1	fixed	mean stationarity was backwards (system GMM needs it, difference GMM does not); FE failure also blamed on correlation with αᵢ; both corrected (writer flags 1, 2)
+domains/economics/econometrics/dynamic-panel-gmm.md	old:q:0:options	1	1	fixed	correct option blamed correlation with the fixed effect; now "depends on past errors, so after demeaning it is correlated with the demeaned error" (writer flag 2)
+domains/economics/econometrics/dynamic-panel-gmm.md	old:q:0:explanation	1	1	fixed	strict exogeneity was defined as "uncorrelated with αᵢ"; now "uncorrelated with the idiosyncratic errors in every period", mechanism corrected (writer flag 2)
+domains/economics/econometrics/dynamic-panel-gmm.md	old:q:4:answer	1	1	fixed	same αᵢ mechanism; now past shocks that also enter the unit mean of the error (writer flag 2)
+domains/economics/econometrics/dynamic-panel-gmm.md	old:q:4:explanation	1	1	fixed	"demeaning (unlike differencing) creates a correlation" contradicted the answer (differencing does too); removed "(unlike differencing)"
+domains/economics/econometrics/dynamic-panel-gmm.md	old:Explainer	2	2	fixed	para 1 mechanism corrected as in q:0 (flag 2); para 4 "rejection suggests instrument proliferation" was backwards, now "invalid instruments" (flag 3); q:1 explanation "Δy is close to zero" is loose, left
+domains/economics/econometrics/dynamic-panel-models.md	how	3	0	ok
+domains/economics/econometrics/dynamic-panel-models.md	mis	6	0	ok	long-run effect β/(1-ρ) checked
+domains/economics/econometrics/elastic-net-ridge-lasso-regression.md	mis	6	0	ok
+domains/economics/econometrics/elastic-net-ridge-lasso-regression.md	old:Explainer	1	1	fixed	"ridge shrinks all coefficients proportionally" holds only for an orthonormal design; removed "proportionally" (writer flag 21)
+domains/economics/econometrics/endogenous-regressors-bias.md	how	4	0	ok	plim = 1 + 0.5/2 = 1.25 checked
+domains/economics/econometrics/endogenous-regressors-bias.md	mis	6	0	ok
+domains/economics/econometrics/endogenous-regressors-bias.md	old:Core Idea	1	1	fixed	"Even weak correlation ... induces substantial bias" overclaims; now "can induce" (writer flag 16)
+domains/economics/econometrics/endogenous-regressors-bias.md	old:Explainer	1	1	fixed	"more-able workers are hired more" did not match Cov(education, ability); now "get more education" (writer flag 16)
+domains/economics/econometrics/estimator-consistency-unbiasedness.md	how	3	0	ok
+domains/economics/econometrics/estimator-consistency-unbiasedness.md	mis	6	0	ok
+domains/economics/econometrics/f-statistic-overall-significance.md	how	4	0	ok	F = 2.81 vs F(4,45) 2.58; F = 0.98 at k = 10 checked
+domains/economics/econometrics/f-statistic-overall-significance.md	mis	6	0	ok	n = 1,000, R² = 0.02 gives F = 5.08 checked
+domains/economics/econometrics/f-statistic-overall-significance.md	old:q:2:explanation	1	0	ok	note only: garbled "in the numerator denominator ESS/k"; left
+domains/economics/econometrics/f-test-joint-significance.md	how	3	0	ok	F = 5 vs F(2,50) 3.18 checked
+domains/economics/econometrics/f-test-joint-significance.md	old:Common Misconceptions	2	2	fixed	both bullets stated true facts under a Misconceptions heading, so the page labeled them as errors; rewritten as belief + correction (writer flag 22)
+domains/economics/econometrics/feasible-generalized-least-squares-fgls.md	how	3	0	ok
+domains/economics/econometrics/feasible-generalized-least-squares-fgls.md	mis	6	0	ok
+domains/economics/econometrics/feasible-generalized-least-squares-fgls.md	old:q:4:answer	1	1	fixed	"FGLS introduces systematic bias" under a wrong variance form contradicted the new mis bullet 1; now loses efficiency and the usual standard errors become invalid (writer flag 15)
+domains/economics/econometrics/feasible-generalized-least-squares-fgls.md	old:q:4:explanation	1	0	ok	note only: "robust standard errors are conservative" is loose; Explainer para 3 "generated-regressor bias" is questionable; left
+domains/economics/econometrics/first-difference-estimator-panel.md	how	3	0	ok	slope 3.5 - 1 = 2.5 checked
+domains/economics/econometrics/first-difference-estimator-panel.md	mis	6	0	ok
+domains/economics/econometrics/first-difference-estimator-panel.md	old:q:4:answer	1	1	fixed	blamed imprecision on little variation in ΔY; precision depends on ΔX variation vs Var(Δε); answer now says so (writer flag 8)
+domains/economics/econometrics/first-difference-estimator-panel.md	old:Explainer	1	0	ok	note only: Core Idea and Explainer para 5 still frame FD imprecision as "persistent outcomes" and tie it to Arellano-Bond; a coherent fix needs a rewrite, left
+domains/economics/econometrics/fuzzy-regression-discontinuity-design.md	how	4	0	ok	0.06/0.75 = 0.08 checked
+domains/economics/econometrics/fuzzy-regression-discontinuity-design.md	mis	6	0	ok
+domains/economics/econometrics/fuzzy-regression-discontinuity-design.md	old:Core Idea	1	1	fixed	"The running variable serves as an instrument" is wrong; now the threshold-crossing indicator, with the running variable as a control (writer flag 4)
+domains/economics/econometrics/fuzzy-regression-discontinuity-design.md	old:Explainer	1	1	fixed	"strictly between 0 and 1 on both sides" excluded one-sided noncompliance; now "on at least one side" (writer flag 5)
+domains/economics/econometrics/gauss-markov-theorem-ols.md	how	3	0	ok
+domains/economics/econometrics/gauss-markov-theorem-ols.md	mis	6	0	ok
+domains/economics/econometrics/gauss-markov-theorem-ols.md	old:q:2	1	0	ok	note only (writer flag 14): stem "among most unbiased estimators" is garbled; MLE example is weak but regression MLEs under symmetric errors are often unbiased, and changing "most" to "all" would hit the Hansen (2022) debate; left
+domains/economics/econometrics/generalized-least-squares.md	how	4	0	ok
+domains/economics/econometrics/generalized-least-squares.md	mis	6	0	ok
+domains/economics/econometrics/generalized-method-of-moments.md	how	4	0	ok	Poisson moments E[y-λ] = 0 and E[(y-λ)²-λ] = 0 checked
+domains/economics/econometrics/generalized-method-of-moments.md	mis	6	0	ok
+domains/economics/econometrics/generalized-method-of-moments.md	old:q:4:answer	1	1	fixed	"nJ ~ χ²(q)" scaled twice; now "J = n·g(θ̂)'Ŵg(θ̂) ~ χ²(q)" (writer flag 17)
+domains/economics/econometrics/graphical-diagnostic-tools.md	how	3	0	ok
+domains/economics/econometrics/graphical-diagnostic-tools.md	mis	6	0	ok
+domains/economics/econometrics/hausman-specification-test.md	how	4	0	ok	H = 0.01/0.0064 = 1.56 and 0.01/0.0013 = 7.7 checked
+domains/economics/econometrics/hausman-specification-test.md	mis	6	0	ok
+domains/economics/econometrics/hausman-specification-test.md	old:Explainer	1	0	ok	note only (writer flag 18): "can yield a negative-definite matrix" is imprecise (it can fail to be positive definite) but not false; left
+domains/economics/econometrics/hausman-test-fe-versus-re.md	how	3	0	ok
+domains/economics/econometrics/hausman-test-fe-versus-re.md	mis	6	0	ok
+domains/economics/econometrics/heteroskedasticity-detection-testing.md	how	3	0	ok	n·R² = 8.0 vs χ²(2) 5.99 checked
+domains/economics/econometrics/heteroskedasticity-detection-testing.md	mis	6	0	ok
+domains/economics/econometrics/heteroskedasticity-detection-testing.md	old:Core Idea	1	1	fixed	White's test described only as fitted values and squares; now regressors, squares and cross-products, with the fitted-value short form noted (writer flag 11)
+domains/economics/econometrics/heteroskedasticity-detection-testing.md	old:q:1:explanation	1	1	fixed	same misdescription, which also contradicted the "more degrees of freedom" limitation in the answer; corrected (writer flag 11)
+domains/economics/econometrics/heteroskedasticity-detection-testing.md	old:Explainer	1	1	fixed	para 4 same misdescription; corrected (writer flag 11)
+domains/economics/econometrics/heteroskedasticity-types-causes.md	how	3	0	ok	log transform of y = x(0.8 + e) removes the fan checked
+domains/economics/econometrics/heteroskedasticity-types-causes.md	mis	6	0	ok
+domains/economics/econometrics/heteroskedasticity-types-causes.md	old:Core Idea	2	2	fixed	"omitted variables correlated with X" describes omitted-variable bias and contradicted "does not bias OLS"; now "whose effect varies with X"; "inflates standard errors" now "makes the usual standard errors wrong (typically too small)" (writer flags 9, 10)
+domains/economics/econometrics/heteroskedasticity-types-causes.md	old:Explainer	1	1	fixed	para 3 omitted-variable sentence implied a mean shift (bias); now the omitted factor's influence grows or shrinks with X (writer flag 9)

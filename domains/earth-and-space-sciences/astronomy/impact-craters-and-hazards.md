@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Impact craters on planets and moons record collisions throughout solar system history. Large impacts release enormous energy, creating shock waves and heat that reshape surfaces and atmospheres. Impact risk assessment determines the frequency and consequences of asteroid collisions with Earth, informing planetary defense strategies.
 
+## How It's Best Learned
+Estimate one impact's energy by hand. Take a 50 m stony asteroid with a density of 3,000 kg/m³: its mass is about 2 × 10⁸ kg, and at 20 km/s its kinetic energy ½mv² is about 4 × 10¹⁶ J, roughly 10 megatons of TNT. Then compare that figure with an airburst like Tunguska and with how often objects of this size arrive.
+
+## Common Misconceptions
+- A crater is about the size of the object that made it. (The impactor releases its energy as a shock wave that digs out a cavity many times its own diameter.)
+- Asteroids that strike at an angle leave oval craters. (The energy spreads out from the impact point as a shock wave, so most craters are round even for slanted impacts. Clearly elongated craters come from very shallow, grazing impacts.)
+- The Moon has more craters than Earth because it gets hit more often. (Earth is struck at least as often, but erosion, plate tectonics and vegetation erase or hide its craters. The Moon has no weather or plate motion to remove them.)
+
 ## Questions
 
 ```yaml

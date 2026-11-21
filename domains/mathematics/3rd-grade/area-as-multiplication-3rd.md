@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The area of a rectangle equals length times width because a 6-by-4 rectangle contains 4 rows of 6 squares (or 6 columns of 4). Area = length × width connects geometry to multiplication and introduces a formula within concrete experience.
 
+## How It's Best Learned
+Draw a 6-by-4 rectangle on grid paper and have the learner count every square first. Then shade one row, label it "6," and count the rows, so the total becomes 4 × 6 = 24. Next, show a rectangle with only its side lengths marked and no grid inside, and have the learner sketch the rows to check the product.
+
+## Common Misconceptions
+- To find the area, you add the length and the width. (Adding 6 + 4 gives 10, but a 6-by-4 rectangle holds 4 rows of 6 squares, which is 4 × 6 = 24 square units.)
+- The area formula is a separate rule that has nothing to do with counting squares. (Length × width counts the same unit squares row by row; the multiplication is a shortcut for that count.)
+- Length × width works for any shape, including an L-shape. (The shortcut needs every row to hold the same number of squares. An L-shape must first be split into rectangles, and their areas added.)
+- Area can be written in plain units, such as centimeters. (Area counts squares, so it is written in square units, such as square centimeters.)
+
 ## Questions
 
 ```yaml

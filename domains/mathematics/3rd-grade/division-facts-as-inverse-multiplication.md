@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Division 'undoes' multiplication. If 3 × 4 = 12, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Using fact families (e.g., 3, 4, 12) helps students see that division facts are determined once multiplication facts are known.
 
+## How It's Best Learned
+Use triangle flash cards with the product at the top corner and the two factors at the bottom. The learner covers one corner and names the fact that finds it. Covering the 4 on a 3-4-12 card means solving 12 ÷ 3 by thinking "3 times what is 12?" Start with families the learner already knows well, such as the 2s and 5s, then move to harder ones.
+
+## Common Misconceptions
+- Division facts are a separate set that must be memorized on their own. (Each multiplication fact gives two division facts: 6 × 8 = 48 also tells you 48 ÷ 6 = 8 and 48 ÷ 8 = 6.)
+- The numbers in a division fact can be switched around, as in multiplication. (12 ÷ 3 = 4, but 3 ÷ 12 does not equal 4. In a division fact, the product comes first.)
+- Solving 35 ÷ 7 needs a special division method. (You can ask "7 times what equals 35?" and use the fact you know, 7 × 5 = 35.)
+
 ## Questions
 
 ```yaml

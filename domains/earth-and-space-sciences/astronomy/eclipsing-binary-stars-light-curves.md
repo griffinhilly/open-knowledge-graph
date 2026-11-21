@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In eclipsing binary systems, one star periodically passes in front of the other as viewed from Earth, producing characteristic dimming in the observed light curve. Analysis of light curves yields orbital period, stellar radii, and orbital inclination; combining with radial velocity measurements gives both stellar masses directly. Eclipsing binaries provide some of the most accurate measurements of stellar radii and masses and are crucial calibrators of the cosmic distance scale.
 
+## How It's Best Learned
+Build a two-star light curve with numbers for an edge-on orbit, treating both disks as evenly bright. A small hot star gives 80 units of light, and a cool star twice its radius gives 20. When the small star passes behind, the total drops from 100 to 20. When it passes in front, it covers a quarter of the large star's disk, so the total falls only to 95. Then sketch both dips and mark where each eclipse begins and ends.
+
+## Common Misconceptions
+- The deeper eclipse happens when the bigger star is hidden. (In a circular orbit the same area is covered at both eclipses, so the deeper one comes when the star with the higher surface brightness, which is the hotter star, is covered.)
+- Eclipsing binaries are a special physical type of binary star. (Whether a binary eclipses depends on our viewing angle: its orbit must be nearly edge-on as seen from Earth.)
+- A light curve alone gives the stars' sizes in kilometers. (By itself it gives radii relative to the orbital separation. Radial velocities are needed to set the physical scale.)
+
 ## Questions
 
 ```yaml

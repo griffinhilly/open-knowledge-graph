@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 A fraction like ¾ means 3 equal parts out of 4 equal parts. The denominator (4) is the total number of equal parts; the numerator (3) is how many are being counted. Each part must be the same size.
 
+## How It's Best Learned
+Have the learner fold paper squares and strips into halves, fourths and eighths, then shade some parts and write the fraction, saying what each number counts. Mix in pre-cut shapes where some pieces are unequal. The learner sorts them into "shows fourths" and "does not show fourths," checking by laying the pieces on top of each other.
+
+## Common Misconceptions
+- Any shape cut into 4 pieces shows fourths. (The 4 pieces must be equal in size. Four unequal pieces are not fourths.)
+- Equal parts must be the same shape. (Equal parts must cover the same amount of the whole. A square can be cut into two small squares and two triangles that each cover one fourth of it.)
+- The denominator counts the parts that are not shaded. (The denominator counts all the equal parts in the whole. In ¾, there are 4 parts in all, and 1 of them is unshaded.)
+- ⅛ is bigger than ¼ because 8 is bigger than 4. (More equal parts means smaller parts, so ⅛ of a whole is less than ¼ of the same whole.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Elapsed time is the amount of time that passes between a start time and end time. Within an hour, students can count up by fives and ones, or subtract minute values, to find elapsed time.
 
+## How It's Best Learned
+Use a geared practice clock or a number line from :00 to :60 marked in fives. For 2:14 to 2:47, the learner hops 1 minute to 2:15, counts by fives to 2:45 (30 minutes), then adds 2 ones to reach 2:47, for 1 + 30 + 2 = 33 minutes. Then they check the answer with subtraction: 47 − 14 = 33.
+
+## Common Misconceptions
+- To find elapsed time, you add the two minute numbers. (14 + 47 = 61 is not the gap between 2:14 and 2:47. Counting up or subtracting gives 47 − 14 = 33 minutes.)
+- The elapsed time is the end time, such as "2:47." (The end time is a moment on the clock. Elapsed time is an amount of time, such as 33 minutes.)
+- Each number on the clock face stands for one minute. (For the minute hand, each number marks 5 minutes, so the minute hand pointing at 7 means 35 minutes past the hour.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Elapsed time is the amount of time that passes between a start time and end time
   answer: 1
   explanation: "Counting up: 1 + 30 + 2 = 33 minutes. The student hops from the start time forward in chunks — 1 minute to reach the nearest 5, then by fives, then individual ones — keeping a running total. This mirrors making change: count forward from the price until you reach the amount paid. Since both times are in the same hour (2:__), subtracting 47 - 14 = 33 also works as a shortcut."
 
-- question: "A class activity begins at 2:08 and ends at 2:44. Which approach correctly finds the elapsed time?"
+- question: "A class activity begins at 2:08 and ends at 2:44. Which approach is the most direct way to find the elapsed time?"
   type: multiple-choice
   options:
     - "44 + 8 = 52 minutes"

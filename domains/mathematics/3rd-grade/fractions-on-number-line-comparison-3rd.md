@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A number line shows fractions as distances from 0. Fractions to the right are greater. Number lines help students see that 1/2 = 2/4 and that fractions can be compared by position.
 
+## How It's Best Learned
+On one number line from 0 to 1, mark fourths above the line and halves below it, using a ruler so the spacing is even. The learner labels each mark, notices that 1/2 and 2/4 fall on the same point, then says which of 1/4 and 3/4 is farther right. Repeat on a new line with thirds above and sixths below.
+
+## Common Misconceptions
+- 1/8 is greater than 1/3 because 8 is greater than 3. (More equal parts makes each part shorter, so 1/8 lies closer to 0 than 1/3 does.)
+- To place 3/4, you count three tick marks starting with the one at 0. (Fractions count the equal spaces from 0, not the marks. On a line cut into fourths, 3/4 is at the end of the third space.)
+- 1/2 and 2/4 are different amounts because they are written differently. (They fall at the same point on the number line, so they name the same amount.)
+
 ## Questions
 
 ```yaml

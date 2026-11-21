@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A star's effective temperature is the temperature of an equivalent blackbody that radiates the same total energy per unit surface area. Star color—determined from spectral peaks or photometric color indices—indicates effective temperature: O-type stars are blue and hot (~30,000+ K), while M-type stars are red and cool (~3,000 K). Color provides a direct and rapid classification of stellar temperatures.
 
+## How It's Best Learned
+Sketch blackbody curves for 3,000 K, 6,000 K and 30,000 K and mark where the B and V filters sit, to see why the ratio of B to V flux tracks temperature. Then use L = 4πR²σT⁴ in ratio form: a star with the Sun's temperature and 10 times its radius is 100 times as luminous, while doubling the temperature at fixed radius gives 16 times.
+
+## Common Misconceptions
+- Effective temperature is the temperature measured at one layer of the star. (It is the temperature of a blackbody with the same output per unit area. The real photosphere spans a range of temperatures.)
+- Red means hot and blue means cold, as on a faucet. (For glowing objects it runs the other way: blue stars are the hottest and red stars the coolest.)
+- Stars of the same color have the same luminosity. (The same temperature means the same output per unit area. A giant of a given color is far more luminous than a dwarf of that color because its surface is far larger.)
+- Some stars should look green, since a star's spectrum can peak in green light. (A star whose spectrum peaks in green emits strongly across the whole visible range, so it looks white to the eye.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The redshift of distant galaxies—the stretching of wavelengths due to expansion of spacetime—is related to distance by the Hubble law: recession velocity is proportional to distance (v = H₀d). This relationship revealed that the universe is expanding uniformly and enabled the first measurements of the cosmic expansion rate (Hubble constant ~70 km/s/Mpc). Cosmological redshift differs fundamentally from Doppler redshift: it results from metric expansion, not motion through space.
 
+## How It's Best Learned
+Practice with 1 + z = λ_observed/λ_emitted. A hydrogen line emitted at 656.3 nm and seen at 1,312.6 nm gives z = 1, so the universe has doubled in scale since that light left. Then mark dots on a balloon, measure the distances between them with string, inflate it, and measure again. Each separation grows roughly in proportion to its starting length, which is the pattern v ∝ d.
+
+## Common Misconceptions
+- Galaxies fly apart from the central point where the Big Bang happened. (Every observer sees the same pattern of recession, so the expansion has no center.)
+- Everything expands with space, including atoms, people and the solar system. (Systems held together by gravity or electric forces, such as atoms, planets and galaxies, do not expand with space.)
+- The Hubble constant has had the same value throughout cosmic history. (It is the same everywhere at a given moment, but the expansion rate changes over time. H₀ is today's value.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +78,4 @@ The Hubble law is expressed as v = H₀d, where v is the recession velocity of a
 
 The critical conceptual distinction is between **cosmological redshift** and ordinary Doppler redshift. A Doppler shift occurs when a source moves through space — it is a kinematic effect. Cosmological redshift is fundamentally different: the galaxies are not flying apart through a pre-existing space; rather, the fabric of space itself is expanding, and the light waves traveling through it get stretched along with it. A photon emitted with a certain wavelength when the universe was smaller arrives with a longer wavelength because space has expanded during the photon's journey. The redshift parameter z is defined as the fractional change in wavelength: z = (λ_observed - λ_emitted) / λ_emitted. A galaxy at z = 1 means the universe has doubled in scale since that light was emitted.
 
-This distinction matters because at large distances, the Doppler interpretation breaks down. Galaxies with redshifts z > 1 have recession velocities that formally exceed the speed of light, which would be impossible for motion through space but is perfectly consistent with metric expansion — space itself is not bound by the speed-of-light limit. The Hubble law in its simple form (v = H₀d) is an approximation valid for nearby galaxies; at cosmological distances, the full general-relativistic treatment replaces it with a relationship between redshift and the scale factor of the universe. Measuring the Hubble constant precisely remains one of the central challenges of modern cosmology, with different measurement methods currently yielding slightly discrepant values — the so-called **Hubble tension** — which may point to new physics beyond the standard cosmological model.
+This distinction matters because at large distances, the Doppler interpretation breaks down. Galaxies beyond a redshift of about 1.5 have recession velocities that exceed the speed of light, which would be impossible for motion through space but is perfectly consistent with metric expansion — space itself is not bound by the speed-of-light limit. The Hubble law in its simple form (v = H₀d) is an approximation valid for nearby galaxies; at cosmological distances, the full general-relativistic treatment replaces it with a relationship between redshift and the scale factor of the universe. Measuring the Hubble constant precisely remains one of the central challenges of modern cosmology, with different measurement methods currently yielding slightly discrepant values — the so-called **Hubble tension** — which may point to new physics beyond the standard cosmological model.

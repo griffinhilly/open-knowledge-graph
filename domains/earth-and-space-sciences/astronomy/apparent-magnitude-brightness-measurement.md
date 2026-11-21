@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Apparent magnitude is a logarithmic measure of brightness as observed from Earth, where the scale is defined such that larger magnitude numbers represent fainter objects. The magnitude system extends from historical visual observations (where the brightest stars were defined as magnitude 1) to all wavelengths using instrumental photometry. Apparent magnitude depends on both intrinsic luminosity and distance.
 
+## How It's Best Learned
+Build a small table that turns magnitude differences of 1, 2.5, 5 and 10 into flux ratios of about 2.512, 10, 100 and 10,000, using m₁ − m₂ = −2.5 log₁₀(F₁/F₂). Then test the table on the Sun (−26.7) and the full Moon (about −12.7). Their 14-magnitude gap means the Sun looks about 10^5.6, or roughly 400,000, times brighter.
+
+## Common Misconceptions
+- A star with a bigger magnitude number is brighter. (Larger numbers mean fainter objects. A magnitude +1 star is 100 times brighter than a magnitude +6 star.)
+- A star that is 5 magnitudes brighter gives 5 times as much light. (The scale is logarithmic: 5 magnitudes is a factor of 100 in flux, and each single magnitude is a factor of about 2.512.)
+- The brightest-looking stars are the most powerful ones. (Apparent magnitude depends on distance as well as luminosity, so a nearby dim star can look brighter than a distant luminous one.)
+- Magnitude 1 is the brightest possible value, since the old scale started there. (The scale continues past zero into negative numbers for very bright objects, such as the full Moon at about −12.7 and the Sun at −26.7.)
+
 ## Questions
 
 ```yaml

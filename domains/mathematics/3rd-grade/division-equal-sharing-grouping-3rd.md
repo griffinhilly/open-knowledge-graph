@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Division has two interpretations: (1) Sharing: 12 cookies distributed equally among 3 friends gives 4 cookies each. (2) Grouping: 12 objects grouped into sets of 3 makes 4 groups. Both yield 12 ÷ 3 = 4, but the context and question differ.
 
+## How It's Best Learned
+Give the learner 12 counters and two story cards: "12 cookies shared among 3 plates" and "12 cookies packed 3 to a bag." For the first, they deal counters one at a time onto 3 plates. For the second, they scoop out groups of 3 until none are left. Both end with 4, and the learner says what the 4 counts each time.
+
+## Common Misconceptions
+- Sharing problems and grouping problems need different arithmetic. (Both use the same division, such as 12 ÷ 3 = 4. Only the meaning of the 4 changes.)
+- The number you divide by tells how many groups there are. (That is true in sharing problems. In grouping problems, such as "12 cookies, 3 per bag," it tells the size of each group.)
+- The answer to a division problem is the amount each person gets. (In a grouping problem, the answer is how many groups you can make.)
+- Shares can be uneven as long as everything gets handed out. (Division means every group gets the same amount.)
+
 ## Questions
 
 ```yaml

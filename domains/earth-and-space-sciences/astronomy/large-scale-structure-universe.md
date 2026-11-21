@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The universe's matter clusters hierarchically into filaments, sheets, and voids. Galaxy clusters form at filament intersections; vast voids contain few galaxies. This cosmic web structure emerges from gravitational instability amplifying tiny initial density fluctuations. Surveys reveal the structure and constrain the matter content and expansion history of the universe.
 
+## How It's Best Learned
+Lay a wedge-shaped slice from a galaxy redshift survey such as SDSS next to a slice from a dark-matter simulation such as the Millennium Simulation. Label filaments, nodes, sheets and voids in each. Then pick one void and one cluster, describe each as a region that began slightly below or slightly above average density, and say how gravity changed it over time.
+
+## Common Misconceptions
+- Cosmic voids are completely empty. (Voids hold far fewer galaxies than average, but they still contain some galaxies, gas and dark matter.)
+- The cosmic web is made mostly of galaxies. (Galaxies are the bright tracers. Most of the web's mass is dark matter, and the galaxies and gas follow it.)
+- The universe is lumpy on every scale, however large. (Averaged over scales of several hundred million light-years and more, matter is spread nearly evenly, which supports the assumption that the universe is uniform on large scales.)
+
 ## Questions
 
 ```yaml

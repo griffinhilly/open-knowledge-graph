@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Gamma-ray bursts (GRBs) are the most luminous electromagnetic events known, releasing as much energy in seconds as the Sun will in its entire lifetime. Long GRBs are associated with core-collapse supernovae, while short GRBs arise from neutron star mergers; both involve relativistic jets propagating at >0.99c that produce radiation across the full electromagnetic spectrum.
 
+## How It's Best Learned
+Work the beaming correction. Two opposite jets of half-angle θ cover a fraction 1 − cos θ of the sky. For θ = 5°, that is about 0.004, so the true energy is about 1/260 of the isotropic-equivalent value, and an observer in a random direction sees only about 1 in 260 such bursts. Then build a table comparing long and short bursts by duration, host galaxy and progenitor.
+
+## Common Misconceptions
+- Gamma-ray bursts come from inside our own galaxy. (Afterglow observations in the late 1990s showed that they come from distant galaxies.)
+- Every core-collapse supernova produces a gamma-ray burst. (Long bursts come from a rare subset involving massive, rapidly rotating stars. Most supernovae produce no burst.)
+- The jets are beams made of gamma rays. (The jets are plasma moving at nearly the speed of light. The gamma rays are emitted by that plasma.)
+- The two-second line sorts every burst by its source. (The two classes overlap in duration, and a few bursts have a duration that points to one kind of source while other evidence points to the other.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ Gamma-ray bursts (GRBs) are the most luminous electromagnetic events known, rele
     - "The gamma-ray detectors used are more sensitive at high energies, artificially inflating the flux measurement"
     - "GRBs release energy in multiple jets pointing in different directions, each counted separately"
   answer: 1
-  explanation: "When a jet moves at nearly the speed of light (Lorentz factors Γ ~ 100–1000), special relativity compresses the emitted photons into a narrow cone of half-angle ~1/Γ in the forward direction and boosts their energies and arrival rates. An observer on-axis sees a source that appears ~Γ² times brighter than the true isotropic luminosity. The standard practice of computing 'isotropic equivalent energy' (assuming equal radiation in all directions) therefore grossly overestimates the true total energy. The beaming correction factor is roughly (1 - cosθ_jet)/2, where θ_jet is the jet opening angle, typically a few degrees."
+  explanation: "When a jet moves at nearly the speed of light (Lorentz factors Γ ~ 100–1000), special relativity compresses the emitted photons into a narrow cone of half-angle ~1/Γ in the forward direction and boosts their energies and arrival rates. An observer on-axis sees a source that appears ~Γ² times brighter than the true isotropic luminosity. The standard practice of computing 'isotropic equivalent energy' (assuming equal radiation in all directions) therefore grossly overestimates the true total energy. The beaming correction factor for two opposite jets is roughly 1 - cosθ_jet, where θ_jet is the jet half-opening angle, typically a few degrees."
 
 - question: "A short GRB is detected with an afterglow and localized to an elliptical galaxy with no recent star formation. Which progenitor mechanism is most consistent with all these observations?"
   type: multiple-choice

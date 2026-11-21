@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Giant planets form in the outer solar system by rapid core accretion of icy planetesimals followed by gravitational capture of hydrogen and helium gas from the protoplanetary disk. Migration theories propose that Jupiter and Saturn initially migrated inward, then outward, dramatically reshaping the inner solar system and explaining the distribution of asteroids and comets.
 
+## How It's Best Learned
+Draw a plot of planet mass against time with three stages: solid core growth, slow gas capture, and runaway gas capture once the core passes about 10 Earth masses. Mark the disk's 3–10 million year lifetime as a deadline on the time axis. Then sketch Jupiter's distance from the Sun against time under the Grand Tack: inward to about 1.5 AU, then outward once Saturn locks into resonance with it.
+
+## Common Misconceptions
+- Gas giants formed far out because the cold let hydrogen and helium freeze and collect. (Hydrogen and helium do not freeze in the disk. The cold lets water and other ices condense, which adds solid material, so cores grow big enough to pull in the gas.)
+- Planets migrate by moving through empty space on their own. (Migration happens through gravitational exchanges of angular momentum with the surrounding gas disk, and later with swarms of planetesimals.)
+- The Grand Tack is an established fact of solar system history. (It is one hypothesis that would explain Mars's small mass and the depleted asteroid belt. Other models compete, and it remains debated.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Sixths and eighths extend the fraction toolkit for thirds, fourths, and halves. Eighths are common in real-world measurement (ruler inches) and music. Students partition rectangles and circles into 6 and 8 equal parts, naming portions like ⅙, ⅛, ⅜.
 
+## How It's Best Learned
+Build sixths and eighths from parts the learner already knows. Fold a paper strip in half three times to make eighths, and fold a same-size strip into thirds, then fold it in half to make sixths. Lay one ⅙ piece next to one ⅛ piece to compare them, then shade portions such as ⅜ and ⅚ and name each in numbers and words.
+
+## Common Misconceptions
+- ⅛ is larger than ⅙ because 8 is larger than 6. (The same whole cut into 8 equal parts has smaller parts than when it is cut into 6, so ⅛ is less than ⅙.)
+- To make eighths, you make 8 cuts. (Count the parts, not the cuts. Seven cuts across a strip make 8 parts, and 4 cuts through the center of a circle make 8 parts.)
+- ⅛ of a pizza is the same amount as ⅛ of a cookie. (A fraction depends on its whole. One eighth of a large pizza is more food than one eighth of a small cookie.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Sixths and eighths extend the fraction toolkit for thirds, fourths, and halves. 
 - question: "One-eighth of a pizza is larger than one-sixth of the same pizza."
   type: true-false
   answer: false
-  explanation: "⅛ < ⅙. When you cut the same whole into more pieces, each piece is smaller. Eight pieces are smaller than six pieces from the same pizza. Even though 8 > 6 as numbers, ⅛ < ⅙ as fractions — the denominator tells you how many equal pieces the whole was divided into, so more pieces means each piece is smaller."
+  explanation: "⅛ < ⅙. When you cut the same whole into more pieces, each piece is smaller. Each of eight equal pieces is smaller than each of six equal pieces from the same pizza. Even though 8 > 6 as numbers, ⅛ < ⅙ as fractions — the denominator tells you how many equal pieces the whole was divided into, so more pieces means each piece is smaller."
 
 - question: "The denominator of a fraction tells you how many equal pieces the whole is divided into."
   type: true-false
@@ -71,4 +79,4 @@ You already know what fractions mean from working with equal parts: a fraction n
 
 The most important pattern to notice is that a bigger denominator means smaller individual pieces. One-half (½) is a large piece — the whole cut in just two. One-sixth (⅙) is smaller, and one-eighth (⅛) is smaller still. This is counterintuitive at first because 8 > 6 > 2 as numbers, but as denominators they describe smaller and smaller shares. A useful picture: imagine cutting the same chocolate bar into 4 pieces vs. 8 pieces. The 8-piece version gives everyone smaller portions.
 
-Eighths appear constantly in real-world measurement. A standard ruler divides each inch into 8 equal parts — those tiny marks between the inch numbers are eighths. A recipe might call for ⅜ cup of sugar. In music, an eighth note lasts half as long as a quarter note. Working with sixths and eighths now builds the fluency you'll need when fractions appear in geometry, measurement, and eventually on the number line — where understanding that ⅜ sits closer to ½ than to 0 requires exactly the kind of fraction sense you're developing here.
+Eighths appear constantly in real-world measurement. Many inch rulers mark eighths of an inch between the inch numbers. A recipe might call for ⅜ cup of sugar. In music, an eighth note lasts half as long as a quarter note. Working with sixths and eighths now builds the fluency you'll need when fractions appear in geometry, measurement, and eventually on the number line — where understanding that ⅜ sits closer to ½ than to 0 requires exactly the kind of fraction sense you're developing here.

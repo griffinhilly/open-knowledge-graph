@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A shape has line symmetry if it can be folded along a line so both halves match exactly. Some shapes have multiple lines of symmetry. Squares have 4, rectangles have 2, circles have infinite.
 
+## How It's Best Learned
+Have the learner trace each shape onto thin paper, fold the tracing along a proposed line, and hold it up to a window to see whether the edges overlap. Work through shapes in an order that adds lines: scalene triangle (0), isosceles triangle (1), rectangle (2), equilateral triangle (3), square (4). Finish with a paper circle, where every fold through the center works.
+
+## Common Misconceptions
+- A shape with more sides has more lines of symmetry. (A rectangle that is not a square has 4 sides and 2 lines of symmetry, while an equilateral triangle has 3 sides and 3 lines.)
+- If a shape has one line of symmetry, it must have a second one crossing it. (An isosceles triangle that is not equilateral has exactly one line of symmetry.)
+- A circle has a set number of lines of symmetry, such as 4 or 8. (Every line through the center of a circle is a line of symmetry, so there are infinitely many.)
+
 ## Questions
 
 ```yaml
@@ -26,11 +34,11 @@ A shape has line symmetry if it can be folded along a line so both halves match 
   type: multiple-choice
   options:
     - "The student didn't fold precisely enough — a diagonal fold always works for rectangles"
-    - "A rectangle's length and width are different, so folding corner-to-corner creates two unequal triangles"
+    - "A rectangle's length and width are different, so folding corner-to-corner lands a short side on a long side"
     - "Rectangles have no lines of symmetry at all"
     - "Diagonal folds only work for triangles and circles, never for quadrilaterals"
   answer: 1
-  explanation: "A diagonal fold on a rectangle creates two right triangles. For the halves to match, both triangles would need to be the same size — but because the rectangle's length ≠ width, the two triangles are different. Compare this to a square: because all sides are equal, a diagonal fold produces two identical right triangles that match perfectly. The diagonal line of symmetry only works when all sides involved are equal."
+  explanation: "A diagonal cuts a rectangle into two right triangles of the same size, but folding along the diagonal does not lay one exactly on the other. Because the rectangle's length ≠ width, the fold lands a short side on a long side, so corners stick out. Compare this to a square: because all sides are equal, the diagonal fold lands each side on a side of the same length, and the halves match perfectly. A diagonal fold works only when the sides it brings together are equal."
 
 - question: "A shape has 4 equal sides and 4 right angles. How many lines of symmetry does it have?"
   type: multiple-choice
@@ -54,7 +62,7 @@ A shape has line symmetry if it can be folded along a line so both halves match 
 
 - question: "Why does a square have more lines of symmetry than a non-square rectangle, even though both shapes have 4 right angles and 2 pairs of parallel sides?"
   type: short-answer
-  answer: "A square has all 4 sides equal in length, which allows both the diagonal folds to work — folding corner-to-corner produces two identical right triangles. A non-square rectangle has unequal length and width, so diagonal folds create triangles of different sizes that don't match. The equal sides give the square 2 extra lines of symmetry (the diagonals) that the rectangle lacks."
+  answer: "A square has all 4 sides equal in length, which allows both the diagonal folds to work — folding corner-to-corner produces two identical right triangles. A non-square rectangle has unequal length and width, so a diagonal fold lands a short side on a long side, and the halves don't match. The equal sides give the square 2 extra lines of symmetry (the diagonals) that the rectangle lacks."
   explanation: "This is the key insight: lines of symmetry depend not just on angle properties but also on side-length equality. Two shapes can share the same angle attributes (4 right angles) and still differ in symmetry because their side lengths differ. This illustrates why attribute-based classification captures more than just angle counting — side lengths and symmetry are independent attributes that each add information about a shape's structure."
 ```
 

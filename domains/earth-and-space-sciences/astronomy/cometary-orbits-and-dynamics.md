@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Comets orbit in extremely elliptical paths, spending most of their time in the distant outer solar system (Oort cloud, Kuiper Belt) and briefly approaching the Sun. Gravitational interactions with giant planets scatter comets into observable orbits. Long-period comets come from the Oort cloud; short-period comets from the Kuiper Belt. Comets are icy remnants of planetary formation.
 
+## How It's Best Learned
+Compute one orbit with Kepler's third law (P² = a³, in years and AU). A perihelion of 1 AU and an aphelion of 35 AU give a semi-major axis of 18 AU, a period of 18^1.5 ≈ 76 years, and an eccentricity of 34/36 ≈ 0.94. Draw that ellipse to scale and shade equal-area wedges to see how briefly the comet stays near the Sun. Then sort sample comets into likely source regions by period and inclination.
+
+## Common Misconceptions
+- A comet's tail streams out behind it along its path. (Comet tails point roughly away from the Sun, pushed by sunlight and the solar wind, so as a comet heads back out from the Sun its tail goes ahead of it.)
+- A comet streaks across the sky in seconds, like a shooting star. (A comet is far beyond Earth's atmosphere and shifts only slowly against the stars, so it can be watched night after night. Quick streaks are meteors burning up in the air.)
+- A comet's orbit stays the same forever. (Encounters with giant planets, especially Jupiter, can shorten the orbit, lengthen it, or eject the comet from the solar system.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Comets orbit in extremely elliptical paths, spending most of their time in the d
     - "Both come from the Kuiper Belt; the inclination difference reflects different Neptune encounters"
     - "Comet A is a returning Oort cloud comet; Comet B is a Kuiper Belt object on its first approach"
   answer: 1
-  explanation: "Short-period comets (under ~200 years) originate from the disk-shaped Kuiper Belt, so they tend to orbit in or near the ecliptic plane — consistent with Comet A. Long-period comets come from the spherical Oort cloud, so they arrive from all directions with random inclinations — consistent with Comet B's perpendicular approach. The orbital period combined with the inclination is a reliable diagnostic of source region."
+  explanation: "Most short-period comets, especially Jupiter-family comets with periods under ~20 years, originate from the disk-shaped Kuiper Belt region, so they tend to orbit in or near the ecliptic plane — consistent with Comet A. Long-period comets come from the spherical Oort cloud, so they arrive from all directions with random inclinations — consistent with Comet B's perpendicular approach. The orbital period combined with the inclination is a useful diagnostic of source region."
 
 - question: "Why do short-period comet populations need to be continuously replenished even though the solar system is billions of years old?"
   type: multiple-choice

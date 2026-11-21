@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Multi-step problems require two or more operations. For example: 'Maria has 24 stickers, gives 6 to a friend, and buys 10 more. How many now?' requires subtraction then addition (24 − 6 + 10 = 28). Drawing pictures and identifying the sequence of steps are key strategies.
 
+## How It's Best Learned
+Start from one two-step story: "Jake had 30 cards, gave 8 to his sister, then bought 5 more." The learner draws a picture or bar for each event, writes one equation per step (30 − 8 = 22, then 22 + 5 = 27), and circles the in-between number. Then they write their own two-step story for an expression such as 4 × 5 + 3.
+
+## Common Misconceptions
+- You can solve it by combining the first and last numbers you see. (Adding 30 + 5 skips the 8 cards Jake gave away. Each event in the story needs a step: 30 − 8 = 22, then 22 + 5 = 27.)
+- The result of the first step is the final answer. (The first result, such as 22 cards, is often an in-between amount that the next step uses.)
+- Every number in the problem has to be used. (Some problems include extra information. The question decides which numbers you need.)
+
 ## Questions
 
 ```yaml
@@ -52,10 +60,10 @@ Multi-step problems require two or more operations. For example: 'Maria has 24 s
   answer: 2
   explanation: "Hidden quantities are the intermediate steps — the results of earlier operations that become the inputs for later ones. In the sticker example (24 stickers, give away 6, buy 10 more), the result after giving away 6 (18 stickers) is the hidden quantity. It is 'hidden' because the problem doesn't state it; you must discover it. Recognizing that a hidden quantity exists — that you can't go directly from the given numbers to the final answer — is the key insight of multi-step problem solving."
 
-- question: "In a multi-step word problem, performing the operations in the wrong order will produce a wrong answer."
+- question: "In a multi-step word problem, performing the operations in the wrong order can produce a wrong answer."
   type: true-false
   answer: true
-  explanation: "Order matters in multi-step problems when the result of one step is the starting point for the next. If Jake gives away 8 cards first and then buys 5, the sequence is 30 − 8 = 22, then 22 + 5 = 27. If you add first: 30 + 5 = 35, then 35 − 8 = 27 — in this case the order happens to not matter due to the commutative property of addition and subtraction. But in many problems (especially those with multiplication), order is critical. The habit of following the story's sequence is always correct."
+  explanation: "Order matters in multi-step problems when the result of one step is the starting point for the next. If Jake gives away 8 cards first and then buys 5, the sequence is 30 − 8 = 22, then 22 + 5 = 27. If you add first: 30 + 5 = 35, then 35 − 8 = 27 — in this case the order happens not to matter, because adding 5 and taking away 8 give the same total in either order. But in many problems (especially those with multiplication), order is critical. The habit of following the story's sequence is always correct."
 
 - question: "Multi-step word problems test whether students can perform harder arithmetic than single-step problems."
   type: true-false

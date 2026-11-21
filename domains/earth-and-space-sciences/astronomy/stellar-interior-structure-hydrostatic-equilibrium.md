@@ -28,10 +28,15 @@ Stars maintain constant radius through hydrostatic equilibrium, where the outwar
 ## How It's Best Learned
 Understand the balance between pressure and gravity. Use stellar models to explore how changing stellar mass or composition affects interior structure. Connect interior conditions to observable properties like luminosity and spectrum.
 
+## Common Misconceptions
+- Fusion pushes the star outward like a constant explosion held in by gravity. (Fusion supplies heat. The support is a pressure gradient in hot gas: each layer is held up because the gas beneath it is at higher pressure.)
+- Pressure pushes outward, so it must be strongest near the surface. (Pressure rises toward the center, where it must support the weight of all the overlying gas. Surface pressure is close to zero.)
+- If fusion stopped, the star would collapse within seconds. (Stored heat keeps the pressure up for a long time. The Sun would contract slowly over millions of years, its thermal timescale.)
+
 ## Questions
 
 ```yaml
-- question: "Nuclear fusion in a main-sequence star's core suddenly stops. What happens over the next hours to days?"
+- question: "Nuclear fusion in a main-sequence star's core suddenly stops. What happens over the following millions of years?"
   type: multiple-choice
   options:
     - "Nothing observable — the star has enough stored thermal energy to maintain hydrostatic equilibrium for millions of years"

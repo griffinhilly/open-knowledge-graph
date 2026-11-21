@@ -19,7 +19,15 @@ status: validated
 # Measuring Length in Multiple Units
 
 ## Core Idea
-Objects can be measured in inches, feet, centimeters, or meters. Knowing approximate conversions (12 inches = 1 foot, 100 cm = 1 meter) allows flexible measurement. Choosing an appropriate unit depends on the object's size.
+Objects can be measured in inches, feet, centimeters, or meters. Knowing the conversions (12 inches = 1 foot, 100 cm = 1 meter) allows flexible measurement. Choosing an appropriate unit depends on the object's size.
+
+## How It's Best Learned
+Measure the same objects twice, such as a book, a desk and a doorway: once with an inch ruler or yardstick and once with a centimeter ruler or meter stick. Record each pair in a two-column table and ask which column has the bigger numbers and why. Then have the learner choose the best unit for new objects, such as a fingernail or a hallway, before measuring them.
+
+## Common Misconceptions
+- The bigger number always means the longer object. (Compare in the same unit. A 2-meter table is longer than a 100-centimeter door, even though 2 is less than 100.)
+- To change feet into inches, you divide by 12. (Inches are smaller, so you need more of them. Multiply by 12: 4 feet is 48 inches.)
+- An inch and a centimeter are about the same length. (An inch is about two and a half centimeters, so a length in centimeters has a bigger number than the same length in inches.)
 
 ## Questions
 
@@ -52,7 +60,7 @@ Objects can be measured in inches, feet, centimeters, or meters. Knowing approxi
 - question: "Measuring the length of a pencil in feet would give a number less than 1."
   type: true-false
   answer: true
-  explanation: "True. A typical pencil is about 7-8 inches long, and 12 inches = 1 foot. So a pencil is about 7/12 of a foot — less than 1. Feet are too large a unit for a pencil; you need many pencils end-to-end to make one foot. This is why choosing an appropriate unit matters: using a unit that is much larger than the object you are measuring gives a small, awkward fraction. Inches are a better unit for a pencil because they produce a convenient whole number."
+  explanation: "True. A typical pencil is about 7-8 inches long, and 12 inches = 1 foot. So a pencil is about 7/12 of a foot — less than 1. Feet are too large a unit for a pencil; one pencil does not even reach one foot. This is why choosing an appropriate unit matters: using a unit that is much larger than the object you are measuring gives a small, awkward fraction. Inches are a better unit for a pencil because they produce a convenient whole number."
 
 - question: "If you switch from measuring in inches to measuring in feet, what happens to the number you get, and why?"
   type: short-answer

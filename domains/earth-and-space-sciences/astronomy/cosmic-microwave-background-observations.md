@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 The cosmic microwave background is the thermal radiation pervading the universe, emitted when the universe became transparent approximately 380,000 years after the Big Bang. Its blackbody spectrum (~2.7 K) and tiny temperature fluctuations (~10^-5 K on degree scales) encode fundamental information about the early universe's composition (baryon and photon densities), geometry (curvature), and the growth of structure. CMB observations have profoundly constrained modern cosmology, revealing a flat, dark-energy-dominated universe.
 
+## How It's Best Learned
+Apply Wien's law twice. At recombination, near 3,000 K, the peak wavelength is 2.9 mm·K ÷ 3,000 K ≈ 1 micrometer, in the near-infrared. Today, at 2.725 K, it is about 1.1 mm, in the microwave band. The ratio of about 1,100 matches the expansion since recombination. Then compare a Planck temperature map with its power spectrum and find the first peak at about one degree.
+
+## Common Misconceptions
+- The CMB comes from one spot where the Big Bang exploded. (It was emitted everywhere at once, which is why it arrives from every direction.)
+- The CMB shows the moment of the Big Bang itself. (It was released about 380,000 years later, when neutral atoms formed and the universe became transparent. Earlier times are hidden behind it from light-based telescopes.)
+- CMB photons were microwaves when they were emitted. (They left near 3,000 K, mostly as infrared light with some visible light. Expansion has since stretched them by a factor of about 1,100 into microwaves.)
+
 ## Questions
 
 ```yaml

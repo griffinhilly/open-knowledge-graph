@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 The Earth-Moon system evolves through tidal interactions: the Moon recedes from Earth at ~3.8 cm/year, Earth's rotation slows, and angular momentum is conserved. The Moon is tidally locked (always facing Earth), and its gravity drives tides in Earth's oceans and crust. This system exemplifies tidal evolution in any gravitationally coupled pair.
 
+## How It's Best Learned
+Scale the measured rates up to geologic time. At 3.8 cm per year, the Moon moves about 3,800 km farther away in 100 million years, roughly 1% of its present distance of about 384,000 km. At 2.3 ms per century, the day would lengthen by about 38 minutes over the same span, if the rate stayed constant. Then draw Earth's offset tidal bulge and mark the direction of each torque.
+
+## Common Misconceptions
+- Tides happen because the Moon pulls the ocean toward it. (Tides come from the difference in the Moon's pull across Earth. The near side is pulled more than Earth's center and the center more than the far side, which stretches Earth along the Earth-Moon line into two bulges.)
+- The Moon will keep drifting away until it escapes Earth. (Recession would stop once Earth's day matched the month, with the Moon still bound to Earth. The Sun's own evolution is expected to change the system long before then.)
+- Earth's day has always been 24 hours long. (Tidal friction has been slowing Earth's spin, so days were shorter in the distant past.)
+
 ## Questions
 
 ```yaml

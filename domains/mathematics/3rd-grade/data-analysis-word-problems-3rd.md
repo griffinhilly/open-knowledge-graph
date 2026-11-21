@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Word problems involving graphs or data require students to extract relevant information, use the graph or table to find values, and perform calculations to answer questions.
 
+## How It's Best Learned
+Give the learner one scaled bar graph, such as favorite sports with a scale of 2, and several different questions about it: "How many more chose soccer than tennis?" and "How many chose soccer and baseball in all?" For each question, they circle only the bars it needs, write those values down, then choose and carry out the operation.
+
+## Common Misconceptions
+- The word "more" in a question means you should add. ("How many more" compares two amounts, so it usually calls for subtraction.)
+- Every number on the graph has to be used to answer the question. (Most questions need only a few of the values, and the question tells you which ones.)
+- A bar that stops between two labeled lines can be read as the lower label. (On a scale marked by twos, a bar halfway between 10 and 12 shows 11.)
+
 ## Questions
 
 ```yaml

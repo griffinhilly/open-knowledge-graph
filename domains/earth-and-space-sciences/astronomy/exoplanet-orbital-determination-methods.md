@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The radial velocity method detects planets through periodic Doppler shifts in stellar light caused by the star's orbital motion around the system's barycenter, revealing minimum planetary mass and orbital period. The transit method measures the dimming of starlight as a planet passes in front of its host star, yielding planetary radius and orbital inclination. Combining both methods yields the actual mass and complete orbital characterization. Direct imaging, astrometry, and timing variations provide complementary detections.
 
+## How It's Best Learned
+Compute transit depths with depth ≈ (R_planet/R_star)². A Jupiter-sized planet crossing a Sun-like star blocks about (0.1)² = 1% of the light, and an Earth-sized one blocks under 0.01%. Then take one planet with both a transit radius and a radial-velocity minimum mass, set sin i ≈ 1, and compute its density to judge whether it is rocky or gaseous.
+
+## Common Misconceptions
+- The radial velocity method watches the planet move. (It measures the star's motion toward and away from us as it circles the barycenter. The planet itself is usually not seen.)
+- If a star has planets, we will see them transit. (Transits happen only when the orbit is nearly edge-on from our view, so most planetary systems never show transits to us.)
+- The planets found so far are a fair sample of all planets. (Each method has biases. Radial velocity and transits both favor large planets on short orbits, so hot Jupiters are over-represented among known planets.)
+
 ## Questions
 
 ```yaml

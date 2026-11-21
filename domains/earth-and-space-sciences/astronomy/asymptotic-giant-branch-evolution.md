@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Asymptotic giant branch (AGB) stars are in a brief, late evolutionary phase where both hydrogen and helium shells burn around an inert carbon-oxygen core. Extreme mass loss (up to 10^-4 solar masses per year) during this phase creates circumstellar dust shells and eventually unbinds the envelope, creating planetary nebulae and leaving behind white dwarf remnants.
 
+## How It's Best Learned
+Draw the HR-diagram track of a Sun-like star from the main sequence through the red giant branch, horizontal branch and AGB to the planetary nebula and white dwarf. At each stage, label what burns where: core, shell, or nothing. Then sketch the AGB interior as nested layers (carbon-oxygen core, helium shell, hydrogen shell, convective envelope) and compare it with the single-shell red giant.
+
+## Common Misconceptions
+- AGB stars shine by burning carbon in their cores. (The carbon-oxygen core is inert because the star is not massive enough to ignite carbon. The energy comes from the helium and hydrogen shells around it.)
+- Planetary nebulae have something to do with planets. (The name comes from their disk-like look in small telescopes. They are ejected stellar envelopes made to glow by ultraviolet light from the hot exposed core.)
+- A planetary nebula is a supernova-like explosion that destroys the star. (The envelope leaves through strong winds over a long period, not in one blast, and the core survives as a white dwarf.)
+- The two shells in an AGB star burn smoothly side by side. (The helium shell burns unstably in thermal pulses, each followed by mixing that can carry fresh carbon up to the surface.)
+
 ## Questions
 
 ```yaml

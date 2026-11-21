@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Photometry measures stellar brightness in different wavelength bands; color indices compare magnitudes at different wavelengths, revealing temperature. Spectral classification (O, B, A, F, G, K, M types) orders stars by temperature and composition. Together, photometry and spectroscopy enable measurement of distance, luminosity, temperature, and mass for stars.
 
+## How It's Best Learned
+Compute a few color indices by hand: B = 6.2 and V = 5.6 give B−V = +0.6, close to the Sun's color, while B = 4.8 and V = 5.0 give −0.2, a hot blue star. Then line up sample spectra from O to M and track one feature at a time: hydrogen lines strengthen from O to A and fade toward M, while titanium oxide bands appear in the coolest stars.
+
+## Common Misconceptions
+- A larger B−V means a brighter or hotter star. (Magnitudes run backward, so a large positive B−V means the star is fainter in blue than in visual light, which marks a cooler star.)
+- A star with weak hydrogen lines has little hydrogen. (Line strength depends on temperature. In O stars most hydrogen is ionized, and in M stars nearly all of it is in the ground state, so the visible lines are weak although hydrogen dominates both.)
+- A star's color index changes with its distance. (B−V is a difference of two magnitudes, so the distance term cancels. Interstellar dust can redden a star, though, making it look cooler than it is.)
+
 ## Questions
 
 ```yaml

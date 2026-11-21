@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Cosmic inflation—exponential expansion in the universe's first fraction of a second—explains the universe's observed flatness, isotropy, and absence of exotic relic particles. Inflation also transforms quantum fluctuations into seeds of galaxies and clusters. Observational signatures include patterns in the cosmic microwave background and the large-scale structure of the universe.
 
+## How It's Best Learned
+Start with the arithmetic of e-folds: each one multiplies lengths by e ≈ 2.718, so 60 e-folds stretch a region by about 10²⁶. Then build a three-row table for the horizon, flatness and relic-particle problems. For each row, list what the standard Big Bang predicts, what is observed, and how stretching by that factor closes the gap.
+
+## Common Misconceptions
+- Inflation is the same thing as the ongoing expansion of the universe. (Inflation was a brief burst of exponential expansion in the first fraction of a second. It is distinct from the slower expansion that followed and from today's acceleration driven by dark energy.)
+- Expansion faster than light during inflation breaks relativity. (The light-speed limit applies to motion through space, not to the stretching of space itself.)
+- Inflation made the early universe perfectly smooth. (It left tiny density variations, stretched from quantum fluctuations, which appear in the CMB as temperature differences of about 1 part in 100,000 and later grew into galaxies.)
+- Inflation has been observed directly. (It is inferred from its predictions, such as flatness and nearly scale-invariant fluctuations. The inflaton field has not been detected, and primordial gravitational waves have not been confirmed.)
+
 ## Questions
 
 ```yaml

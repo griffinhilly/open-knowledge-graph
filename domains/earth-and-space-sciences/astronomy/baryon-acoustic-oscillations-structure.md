@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Baryon acoustic oscillations (BAO) are imprints left in the large-scale structure of the universe from sound waves traveling through the early universe's plasma. These acoustic peaks in the matter power spectrum serve as a standard ruler: their known comoving distance can be measured from galaxy surveys, providing independent measurements of cosmic expansion history and constraining dark energy without relying on distance ladder calibrations.
 
+## How It's Best Learned
+Follow one overdense spot in the early plasma. A spherical sound wave carries baryons outward while dark matter stays near the center, and at recombination the wave freezes, leaving a shell of radius about 150 Mpc in today's units. Overlap many such shells to see why the signal is only a small bump in galaxy-pair counts. Then compute an angle: seen from a comoving distance of 1,500 Mpc, the ruler spans about 0.1 radian, near 6 degrees.
+
+## Common Misconceptions
+- BAO are sound waves still traveling through space today. (The waves stopped at recombination, about 380,000 years after the Big Bang. What remains is a frozen pattern in where matter sits.)
+- BAO show up as rings around individual galaxies in images. (The feature is a small statistical excess of galaxy pairs separated by about 150 Mpc, found only by averaging over very many galaxies.)
+- A standard ruler works the same way as a standard candle. (A ruler gives distance from a known size and a measured angle. A candle gives distance from a known luminosity and a measured brightness. BAO are a ruler.)
+- The 150 Mpc scale was already that size when the waves froze. (It was roughly 1,000 times smaller at recombination. The 150 Mpc figure is the comoving size, scaled up by the expansion since then.)
+
 ## Questions
 
 ```yaml
