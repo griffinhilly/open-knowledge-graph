@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Hamiltonian mechanics uses the Hamiltonian H = T + V (total energy) and canonical variables (position q, momentum p). Hamilton's equations ∂H/∂p = dq/dt and −∂H/∂q = dp/dt are first-order, time-reversible, and symmetric in q and p, making phase-space analysis elegant. For time-independent systems, H is conserved (energy conservation), and this formalism is the foundation for quantum mechanics via the Schrödinger equation.
 
+## How It's Best Learned
+Start from L = ½mq̇² − ½kq² for a mass on a spring. Compute p = mq̇, build H = pq̇ − L = p²/2m + ½kq², write both Hamilton's equations, and check that they combine into mq̈ = −kq. Then draw the phase-space orbits, which are ellipses of constant H. Repeat for a pendulum to see closed swings, full rotations and the separatrix between them.
+
+## Common Misconceptions
+- The Hamiltonian is always T + V. (That holds when the coordinates have no explicit time dependence and V does not depend on velocity; for a bead on a rotating hoop, H is conserved but differs from the energy.)
+- The momentum p is always mass times velocity. (Canonical momentum is p = ∂L/∂q̇; for an angle coordinate it is an angular momentum, and in a magnetic field it includes a qA term.)
+- Hamiltonian mechanics is Lagrangian mechanics with new symbols. (The equations are equivalent, but phase space adds structure, such as Liouville's theorem and Poisson brackets, that the Lagrangian form does not show.)
+
 ## Questions
 
 ```yaml

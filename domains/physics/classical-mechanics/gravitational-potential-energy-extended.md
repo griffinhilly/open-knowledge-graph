@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Gravitational potential energy between two masses is U(r) = −G m₁ m₂ / r (with U = 0 at r = ∞). Unlike the near-Earth approximation U = mgh (linear in height), the true gravitational PE is inversely proportional to distance and negative, indicating an attractive interaction. Total mechanical energy E = KE + U is conserved in gravitational systems, determining whether orbits are bound (E < 0) or unbound (E ≥ 0).
 
+## How It's Best Learned
+Plot U(r) = −GMm/r from Earth's surface outward, with the straight line mgh drawn tangent to it at r = R. Then compute a 1,000 km climb for 1 kg both ways: mgh gives about 9.8 MJ, while GMm(1/R − 1/(R + h)) gives about 8.5 MJ. The gap shows how quickly the constant-g model drifts.
+
+## Common Misconceptions
+- Negative potential energy means the object has less than no energy. (The sign comes from choosing U = 0 at infinity; only differences in U have physical meaning.)
+- Since the force goes as 1/r², the potential energy does too. (Integrating a 1/r² force gives a 1/r potential, so doubling r halves |U| but quarters the force.)
+- U = mgh and U = −GMm/r are rival formulas, and one must be wrong. (mgh is the small-h approximation to the change in −GMm/r near the surface, with g = GM/R².)
+
 ## Questions
 
 ```yaml
@@ -69,7 +77,7 @@ Gravitational potential energy between two masses is U(r) = −G m₁ m₂ / r (
 
 You already know **potential energy** as stored energy associated with position in a force field: the closer you are to Earth's surface, the lower your gravitational PE (taking the surface as reference). And from **Newton's law of gravitation** you know the force law: F = −G m₁ m₂ / r², always attractive, falling off as 1/r². The extended potential energy formula is just what you get when you integrate that force law over all possible separations, using infinity as the natural zero point.
 
-The formula U(r) = −G m₁ m₂ / r has two features that initially surprise students. First, it is always **negative**. This is because gravity is attractive: to pull two masses apart from their natural tendency to fall together, you must add energy. Starting at infinity (U = 0), any finite separation is *below* the natural reference — you're in an energy well. The deeper you are (smaller r), the more negative U is, and the more energy you would need to supply to reach r = ∞. Second, it is inversely proportional to r (not r²): the *force* falls off as 1/r², but integrating that gives a 1/r potential. At twice the distance, the potential energy is halved in magnitude (U doubles toward zero), while the force is reduced to one-quarter.
+The formula U(r) = −G m₁ m₂ / r has two features that initially surprise students. First, it is always **negative**. This is because gravity is attractive: to pull two masses apart from their natural tendency to fall together, you must add energy. Starting at infinity (U = 0), any finite separation is *below* the natural reference — you're in an energy well. The deeper you are (smaller r), the more negative U is, and the more energy you would need to supply to reach r = ∞. Second, it is inversely proportional to r (not r²): the *force* falls off as 1/r², but integrating that gives a 1/r potential. At twice the distance, the potential energy is halved in magnitude (U moves halfway to zero), while the force is reduced to one-quarter.
 
 The near-Earth approximation U = mgh is the limit of this formula for small height h above Earth's surface. If you expand −GMm/(R + h) around h = 0, the first correction is +GMmh/R² = mgh (since g = GM/R²). For h ≪ R, the approximation is excellent; for satellite orbits or interplanetary trajectories, you must use the full 1/r formula. The crossover happens roughly at heights comparable to Earth's radius (~6400 km).
 

@@ -25,6 +25,12 @@ The coefficient of restitution e is the ratio of relative velocity of separation
 ## How It's Best Learned
 Measure e experimentally by dropping balls and measuring rebound heights. Use e to solve collision problems as an alternative to energy conservation, which fails for inelastic collisions.
 
+## Common Misconceptions
+- The ratio of rebound height to drop height equals e. (Height scales with speed squared, so h'/h = e² and e = √(h'/h).)
+- A ball has one value of e, whatever it hits. (e describes the pair of surfaces in contact, and in practice it also changes with impact speed.)
+- e is the fraction of kinetic energy that survives the collision. (e is a ratio of relative speeds; for a ball bouncing off a fixed floor, the fraction of kinetic energy kept is e².)
+- When e is less than 1, some momentum is lost. (In a collision between two free objects, momentum is conserved for any e; a value below 1 means kinetic energy is lost.)
+
 ## Questions
 
 ```yaml

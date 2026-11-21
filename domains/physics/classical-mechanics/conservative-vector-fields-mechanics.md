@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A conservative force field has the property that work done is path-independent and can be written as the negative gradient of a potential energy function: F = −∇U. Line integrals around closed loops vanish, and mechanical energy is conserved.
 
+## How It's Best Learned
+Compute the work done by gravity and by friction along two paths between the same points, such as straight up versus a ramp, and compare. Then take F = (y, x) and F = (−y, x), find each curl and each work integral around the unit circle, and recover U = −xy for the first. The second one has nonzero loop work and no potential.
+
+## Common Misconceptions
+- Conservative forces do no work. (They do work along most paths; the net work around a closed loop is zero.)
+- Any force that depends only on position is conservative. (F = (−y, x) depends only on position, yet it does nonzero work around a circle.)
+- The value of U at a single point has physical meaning. (Only differences in U matter; adding a constant to U leaves F = −∇U unchanged.)
+
 ## Questions
 
 ```yaml

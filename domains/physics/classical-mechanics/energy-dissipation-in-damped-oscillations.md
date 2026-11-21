@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The damping force dissipates mechanical energy at a rate P_damp = b v² (always positive). Over time, total mechanical energy decays exponentially: E(t) = E₀ exp(−t/τ), where τ = m/b is the characteristic decay time. In driven-damped oscillations, the external force continuously supplies energy, which the damping continuously dissipates; at steady state, input and dissipation balance.
 
+## How It's Best Learned
+Plot x(t), v(t) and E(t) for an underdamped oscillator on one time axis. E(t) falls in a staircase: steep where the mass passes x = 0, flat at the turning points. Then derive dE/dt = −bv² yourself by differentiating E = ½mv² + ½kx² and substituting mẍ = −bẋ − kx.
+
+## Common Misconceptions
+- Energy drains fastest at the turning points, where the stored energy is largest. (The loss rate is bv², which is zero at the turning points and largest at equilibrium.)
+- Energy and amplitude decay at the same rate. (E ∝ A², so if A falls as e^(−bt/2m), E falls as e^(−bt/m), twice as fast.)
+- A driven oscillator at steady state has stopped losing energy to damping. (Damping still removes energy every cycle; the driver supplies the same amount, so the total holds steady.)
+
 ## Questions
 
 ```yaml

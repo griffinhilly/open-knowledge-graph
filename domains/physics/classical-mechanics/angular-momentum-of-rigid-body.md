@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 For a rigid body rotating about a fixed axis, angular momentum L = I ω, where I is the moment of inertia about that axis. The rotational equation of motion τ_net = I α = dL/dt shows that torque changes angular momentum, exactly as force changes linear momentum. When no external torque acts, L is conserved.
 
+## How It's Best Learned
+Start with a rotating stool and hand weights: compute L = Iω with arms out, then predict the new spin rate with arms in before trying it. Next take a dumbbell (two point masses on a light rod) spinning about an axis tilted away from the rod. Sum r × mv for the two masses and you find L perpendicular to the rod, not along ω.
+
+## Common Misconceptions
+- When a skater pulls in her arms, her spin rate stays the same and her angular momentum drops. (With no external torque, L = Iω stays fixed, so a smaller I forces a larger ω.)
+- Rotational kinetic energy is conserved along with angular momentum when the skater pulls in. (Kinetic energy L²/2I rises as I falls; the skater's muscles do work pulling the arms inward.)
+- Angular momentum points along the axis the body spins about. (L is parallel to ω only for rotation about a principal axis; about other axes the inertia tensor turns L away from ω.)
+
 ## Questions
 
 ```yaml

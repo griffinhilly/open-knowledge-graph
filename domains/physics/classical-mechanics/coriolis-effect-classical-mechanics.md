@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 The Coriolis force F_cor = −2 m ω × v deflects moving objects in rotating frames (e.g., on Earth, which rotates at ω ≈ 7.3 × 10⁻⁵ rad/s). In the Northern Hemisphere, moving objects are deflected rightward; in the Southern Hemisphere, leftward. This effect is crucial for large-scale phenomena: hurricanes rotate due to Coriolis deflection, ocean currents curve, and ballistic trajectories deviate significantly over long distances.
 
+## How It's Best Learned
+Watch or sketch a puck sliding across a turntable: its path is straight in the room and curved as seen from the turntable. Then use local east-north-up axes with ω = ω(0, cos φ, sin φ) and compute −2m ω × v for northward, eastward and upward motion. You get east, south plus up, and west, which shows where the right-deflection rule applies.
+
+## Common Misconceptions
+- The Coriolis effect makes sinks drain in opposite directions in the two hemispheres. (At sink scale the effect is far too weak; the basin's shape and leftover motion in the water set the swirl.)
+- The Coriolis effect is strongest at the equator because the ground moves fastest there. (For horizontal motion it scales with sin φ, so it vanishes at the equator and peaks at the poles.)
+- "Deflected to the right" covers every direction of motion in the Northern Hemisphere. (The rule describes horizontal motion; an object rising straight up is pushed west.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +39,7 @@ The Coriolis force F_cor = −2 m ω × v deflects moving objects in rotating fr
     - "Downward, toward the Earth's surface"
     - "It has no effect on air flowing exactly northward"
   answer: 1
-  explanation: "In the Northern Hemisphere, the Coriolis force deflects ALL moving objects to their right. Northward-moving air is deflected rightward (eastward). When air flows inward from all directions toward a low-pressure center, consistent rightward deflection produces counter-clockwise circulation. Option A gives the Southern Hemisphere result."
+  explanation: "In the Northern Hemisphere, the Coriolis force deflects ALL horizontally moving objects to their right. Northward-moving air is deflected rightward (eastward). When air flows inward from all directions toward a low-pressure center, consistent rightward deflection produces counter-clockwise circulation. Option A gives the Southern Hemisphere result."
 
 - question: "Why do tropical cyclones never form right at the equator?"
   type: multiple-choice

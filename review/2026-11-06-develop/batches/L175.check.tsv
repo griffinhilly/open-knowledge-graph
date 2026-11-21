@@ -1,0 +1,65 @@
+domains/physics/classical-mechanics/phase-space-trajectories.md	how	4	0	ok
+domains/physics/classical-mechanics/phase-space-trajectories.md	mis	6	0	ok
+domains/physics/classical-mechanics/phase-space-trajectories.md	old:q:2:answer	1	1	fixed	writer flag 1: key was false but statement is true (same-energy initial conditions share one ellipse, as the item's own explanation says); set answer to true
+domains/physics/classical-mechanics/physical-pendulum-dynamics.md	how	5	0	ok
+domains/physics/classical-mechanics/physical-pendulum-dynamics.md	mis	8	0	ok
+domains/physics/classical-mechanics/physical-pendulum-dynamics.md	old:q:3:explanation	1	1	fixed	writer flag 11: "only when I = mL² and d = L" too strong; any body with I/(md) = L matches; reworded
+domains/physics/classical-mechanics/physical-pendulum-dynamics.md	old:q:4:explanation	1	1	fixed	writer flag 11: "effective length always less than total length for uniform objects" false (uniform rod pivoted within ~0.09L of center has L_eq > L); narrowed to rod pivoted at one end
+domains/physics/classical-mechanics/power-and-work-rate.md	how	3	0	ok
+domains/physics/classical-mechanics/power-and-work-rate.md	mis	8	0	ok
+domains/physics/classical-mechanics/power-and-work-rate.md	old:core	1	1	fixed	writer flag 17: "P = F · v cos(θ)" double-counts cos θ next to the dot-product notation; now P = Fv cos(θ). "For a constant force" restriction left (unneeded but not false)
+domains/physics/classical-mechanics/pulleys-and-constraints.md	how	4	0	ok
+domains/physics/classical-mechanics/pulleys-and-constraints.md	mis	8	0	ok
+domains/physics/classical-mechanics/reduced-mass-problem.md	how	4	0	ok
+domains/physics/classical-mechanics/reduced-mass-problem.md	mis	8	0	ok
+domains/physics/classical-mechanics/reduced-mass-problem.md	old:q:0:explanation	1	1	fixed	writer flag 7: Earth–Sun CM is ~450 km from the Sun's center, not near its surface (that is Sun–Jupiter)
+domains/physics/classical-mechanics/reduced-mass-two-body.md	how	6	0	ok
+domains/physics/classical-mechanics/reduced-mass-two-body.md	mis	6	0	ok
+domains/physics/classical-mechanics/reduced-mass-two-body.md	old:q:4:answer	1	0	noted	writer flag 14 not changed: "general analytical solutions impossible" is loose (Sundman 1912 series) but standard textbook framing; Poincaré non-integrability claim is correct. Explainer "μr̈ = F(r)r̂ + (angular momentum terms)" also loose; not changed
+domains/physics/classical-mechanics/relative-motion-and-reference-frames.md	how	5	0	ok
+domains/physics/classical-mechanics/relative-motion-and-reference-frames.md	mis	8	0	ok
+domains/physics/classical-mechanics/resonance-and-resonance-frequency.md	how	4	0	ok
+domains/physics/classical-mechanics/resonance-and-resonance-frequency.md	mis	8	0	ok
+domains/physics/classical-mechanics/resonance-and-resonance-frequency.md	old:q:4:answer	1	1	fixed	writer flag 13: Tacoma Narrows given as forced resonance from wind; engineering account is self-excited aeroelastic flutter; deleted the clause. Explainer's hedged wording ("involved wind-driven oscillation near a structural resonance frequency") left; noted
+domains/physics/classical-mechanics/rigid-body-planar-motion.md	how	6	0	ok
+domains/physics/classical-mechanics/rigid-body-planar-motion.md	mis	6	0	ok
+domains/physics/classical-mechanics/rigid-body-planar-motion.md	old:q:1:options	1	1	fixed	writer flag 16: distractor D ("depends on shape but not mass") was a true statement, so the item had two defensible answers; flipped to "mass but not shape"
+domains/physics/classical-mechanics/rolling-motion-equations.md	how	5	0	ok
+domains/physics/classical-mechanics/rolling-motion-equations.md	mis	6	0	ok
+domains/physics/classical-mechanics/rolling-without-slipping.md	how	5	0	ok
+domains/physics/classical-mechanics/rolling-without-slipping.md	mis	6	0	ok
+domains/physics/classical-mechanics/rolling-without-slipping.md	old:core	1	1	fixed	writer flag 5: rotational KE share for a rolling solid sphere is 2/7, not 2/5 (2/5 is I/mR²)
+domains/physics/classical-mechanics/rotating-reference-frames.md	how	4	0	ok
+domains/physics/classical-mechanics/rotating-reference-frames.md	mis	6	0	ok
+domains/physics/classical-mechanics/rotating-reference-frames.md	old:ex	1	1	fixed	writer flag 6: object stationary in inertial frame does not spiral outward in rotating frame (it circles at constant radius); sentence now describes an object riding with the platform, which matches the rest of the paragraph
+domains/physics/classical-mechanics/rotational-kinetic-energy.md	how	4	0	ok
+domains/physics/classical-mechanics/rotational-kinetic-energy.md	mis	8	0	ok
+domains/physics/classical-mechanics/rotational-kinetic-energy.md	old:ex	1	1	fixed	writer flag 8: "rolling object on a frictionless incline" contradicts rolling without slipping (needs static friction); now "rolling without slipping down an incline"
+domains/physics/classical-mechanics/rotational-motion-fixed-axis.md	how	5	0	ok
+domains/physics/classical-mechanics/rotational-motion-fixed-axis.md	mis	6	0	ok
+domains/physics/classical-mechanics/small-angle-approximation.md	how	4	0	ok
+domains/physics/classical-mechanics/small-angle-approximation.md	mis	6	0	ok
+domains/physics/classical-mechanics/small-angle-approximation.md	old:ex	1	1	fixed	writer flag 12: "No closed-form solution exists" — exact solution exists in elliptic functions; now "no solution in elementary functions". Not changed (minor, noted): "θ < 15° ... error below 1%" (1.15% at 15°), simple-pendulum torque under "physical pendulum" framing, Q3 explanation "about 0.5%" (≈0.4%)
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	how	4	0	ok
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	mis	6	0	ok
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	old:core	1	1	fixed	writer flag 2: "specific to the 1/r force law; f ∝ r can be unstable" false (attractive F ∝ r gives stable circles; F ∝ 1/rⁿ stable for n < 3); replaced with the n < 3 / n ≥ 3 rule
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	old:q:1:explanation	1	1	fixed	"for other force laws bound orbits precess" false for the harmonic force (closed orbits); added "generally"
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	old:q:4:answer	1	1	fixed	writer flag 3: threshold for no local minimum is n ≥ 3, not n > 2
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	old:q:4:explanation	1	1	fixed	writer flag 3: stability is not specific to 1/r²; reworded to depend on the force law's form (minimum for 1/r², none for 1/r³ or steeper)
+domains/physics/classical-mechanics/stability-of-circular-orbits.md	old:ex	3	3	fixed	writer flags 3-4: "n > 2" → "n ≥ 3"; harmonic potential has closed orbits but ω_r = 2ω_orbit, not equal; removed "specifically" from "depends specifically on the 1/r² character"
+domains/physics/classical-mechanics/torque-angular-acceleration.md	how	5	0	ok
+domains/physics/classical-mechanics/torque-angular-acceleration.md	mis	6	0	ok
+domains/physics/classical-mechanics/torque-angular-acceleration.md	old:core	1	1	fixed	writer flag 10: τ = Iα does not hold for general systems of particles (I can change); now "applies to rigid bodies; a general system obeys τ_net = dL/dt"
+domains/physics/classical-mechanics/torque-angular-acceleration.md	old:q:0:question	1	1	fixed	writer flag 9: "two identical masses" give zero acceleration for any pulley; stem now "two unequal masses"
+domains/physics/classical-mechanics/torque-angular-acceleration.md	old:q:3:question	1	1	fixed	writer flag 10: tensions differ only while the pulley angularly accelerates; added "and is angularly accelerating" so the true key holds
+domains/physics/classical-mechanics/total-mechanical-energy-conservation.md	how	4	0	ok
+domains/physics/classical-mechanics/total-mechanical-energy-conservation.md	mis	6	0	ok
+domains/physics/classical-mechanics/two-body-collision-center-of-mass.md	how	5	0	ok
+domains/physics/classical-mechanics/two-body-collision-center-of-mass.md	mis	6	1	fixed	bullet 2 belief "can turn all the kinetic energy into heat" is true when total momentum is zero, so it mislabels a possible case; belief now "turns all the kinetic energy into heat"
+domains/physics/classical-mechanics/vis-viva-equation.md	how	4	0	ok
+domains/physics/classical-mechanics/vis-viva-equation.md	mis	6	0	ok
+domains/physics/classical-mechanics/work-by-non-conservative-forces.md	how	5	0	ok
+domains/physics/classical-mechanics/work-by-non-conservative-forces.md	mis	8	0	ok
+domains/physics/classical-mechanics/work-by-non-conservative-forces.md	old:q:3:explanation	1	1	fixed	writer flag 15: "Friction always does negative work" false (static friction on a crate in an accelerating truck does positive work); narrowed to kinetic friction from a fixed surface. Core Idea "ME decreases by |W|" left: true for the dissipative forces it names; noted
+domains/physics/classical-mechanics/work-power-rotation.md	how	6	0	ok
+domains/physics/classical-mechanics/work-power-rotation.md	mis	6	0	ok

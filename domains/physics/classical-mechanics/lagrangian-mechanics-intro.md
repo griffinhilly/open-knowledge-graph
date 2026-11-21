@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Lagrangian mechanics reformulates Newton's laws using L = T − V (kinetic minus potential energy) and the principle of stationary action. The Euler–Lagrange equation d/dt(∂L/∂ẋ) − ∂L/∂x = 0 yields equations of motion without explicitly calculating forces or accelerations. This powerful approach naturally incorporates constraints via generalized coordinates and reveals symmetries that lead to conservation laws.
 
+## How It's Best Learned
+Solve the simple pendulum twice. First use Newton's laws, resolving the tension. Then use θ as the coordinate with L = ½mℓ²θ̇² + mgℓ cos θ; the Euler–Lagrange equation gives mℓ²θ̈ + mgℓ sin θ = 0 in a few lines, with no tension. Then try an Atwood machine or a double pendulum, where the savings grow.
+
+## Common Misconceptions
+- The Lagrangian is the total energy. (L = T − V is the difference; the total energy is T + V.)
+- Nature always picks the path of least action. (The true path makes the action stationary; for long enough time intervals it is often a saddle point rather than a minimum.)
+- Constraint forces vanish from the physics in the Lagrangian method. (They still act; coordinates that satisfy the constraint keep them out of the equations, and Lagrange multipliers recover them when you need them.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Lagrangian mechanics reformulates Newton's laws using L = T − V (kinetic minus
 - question: "The principle of stationary action states that nature usually takes the path that minimizes the action integral."
   type: true-false
   answer: false
-  explanation: "Hamilton's principle states that nature takes the path for which the action is stationary — meaning the first variation is zero — not necessarily minimized. The action can be a minimum, a maximum, or a saddle point depending on the system and boundary conditions. 'Principle of least action' is a historical misnomer that persisted; the mathematically correct statement is stationary action. The distinction matters in field theory and for paths near caustics."
+  explanation: "Hamilton's principle states that nature takes the path for which the action is stationary — meaning the first variation is zero — not necessarily minimized. The action can be a minimum or a saddle point depending on the system and the time interval; for L = T − V with ordinary kinetic energy it is never a true maximum. 'Principle of least action' is a historical misnomer that persisted; the mathematically correct statement is stationary action. The distinction matters in field theory and for paths near caustics."
 
 - question: "Noether's theorem implies that if a system's Lagrangian has time-translation symmetry (it does not explicitly depend on time), then the system's total energy is conserved."
   type: true-false

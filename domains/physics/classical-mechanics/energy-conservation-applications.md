@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Energy conservation is applied to find speeds, heights, and turning points in systems ranging from pendulums to planetary orbits without solving differential equations, making it a cornerstone of classical mechanics problem-solving.
 
+## How It's Best Learned
+Start with a block sliding from height h down a frictionless curved track. E₁ = E₂ gives v = √(2gh) at the bottom whatever the track's shape, while F = ma would need that shape. Then find the lowest release height for a block to clear a loop of radius R, using energy plus the condition mg = mv²/R at the top (h = 2.5R).
+
+## Common Misconceptions
+- At a turning point the net force is zero. (The speed is zero there, but the force is not; at the end of a pendulum's swing the restoring force is at its largest.)
+- A steeper frictionless track gives a faster speed at the bottom. (Only the drop in height sets the final speed; a steeper track just gets there sooner.)
+- Energy methods stop working once friction acts. (Total energy is still conserved; you subtract the energy dissipated as heat from the mechanical energy budget.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Energy conservation is applied to find speeds, heights, and turning points in sy
     - "The point where kinetic energy equals zero — all mechanical energy has been converted to potential energy"
     - "The point where potential energy reaches its maximum rate of increase"
   answer: 2
-  explanation: "A turning point is defined as where the velocity — and therefore kinetic energy — reaches zero. The object momentarily stops; its entire mechanical energy is stored as potential energy. Option B describes a different thing: KE = PE occurs at the midpoint of the swing, where the bob is moving fastest relative to its height (not the turning point). This confusion is common because 'equilibrium' in everyday language suggests 'stopped,' but in energy terms KE = PE is where motion is at its peak, not its end."
+  explanation: "A turning point is defined as where the velocity — and therefore kinetic energy — reaches zero. The object momentarily stops; its entire mechanical energy is stored as potential energy. Option B describes a different point: with PE measured from the lowest point, KE = PE where the bob is at half its maximum height, part way up the arc, not at the turning point. The bob moves fastest at the lowest point, where PE is smallest."
 
 - question: "Energy conservation can mainly be applied to simple systems with a small number of forces; for complex multi-force systems, you should use Newton's second law and solve differential equations."
   type: true-false
@@ -72,4 +80,4 @@ The method is always the same. Identify two states of the system (often an initi
 
 **Turning points** are a particularly elegant application. A turning point is where kinetic energy goes to zero — the object momentarily stops before reversing direction. At that point, all energy is potential. If you know total mechanical energy E and the potential energy function U(x), a turning point occurs wherever U(x) = E. For a pendulum, the turning point is the maximum angle where the bob stops and swings back; for a mass on a spring, it's the maximum displacement. You can identify all turning points and the range of motion simply by comparing the horizontal line E to the U(x) curve — regions where U > E are classically forbidden because they would require negative kinetic energy. This graphical approach, called **energy landscape** or **effective potential** reasoning, is one of the most powerful ideas in all of classical mechanics and extends directly to orbital mechanics and quantum mechanics.
 
-Friction and other non-conservative forces break exact conservation, but the framework still works with a modification: E₁ - W_friction = E₂, where W_friction is the energy lost to heat. In practice this means that if a block slides down a ramp and you measure speeds at top and bottom, any deficit in mechanical energy tells you how much was dissipated. Energy accounting — tracking where energy goes — is the unifying principle. Whether you are computing escape velocity (kinetic energy at the surface equal to gravitational potential energy at infinity), the amplitude of a pendulum after a collision, or the speed of water at the bottom of a dam, the strategy is always to write down the energy budget between two states and let conservation do the work.
+Friction and other non-conservative forces break exact conservation, but the framework still works with a modification: E₁ - W_friction = E₂, where W_friction is the energy lost to heat. In practice this means that if a block slides down a ramp and you measure speeds at top and bottom, any deficit in mechanical energy tells you how much was dissipated. Energy accounting — tracking where energy goes — is the unifying principle. Whether you are computing escape velocity (kinetic energy at the surface just large enough to make the total energy zero, so it equals GMm/R), the amplitude of a pendulum after a collision, or the speed of water at the bottom of a dam, the strategy is always to write down the energy budget between two states and let conservation do the work.

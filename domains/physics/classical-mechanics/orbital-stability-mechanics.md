@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Circular orbits are stable if the effective potential has a minimum. Small perturbations lead to epicyclic oscillations. The condition for stability depends on the force law: gravity admits stable circular orbits while some power-law forces do not.
 
+## How It's Best Learned
+For F = −krⁿ, write V_eff = V(r) + L²/(2mr²), find r₀ from dV_eff/dr = 0, and evaluate the second derivative there. Do it for n = −2 and n = −4 and watch the sign flip. Then use κ² = (n + 3)Ω² to check that gravity gives κ = Ω, so its orbits close, while a Hooke's-law force (n = 1) gives κ = 2Ω.
+
+## Common Misconceptions
+- Any attractive central force allows stable circular orbits. (For power-law forces F ∝ rⁿ, circular orbits are stable only when n > −3.)
+- A nudged stable orbit settles back into a perfect circle. (Without dissipation it keeps oscillating radially about r₀; nothing damps the epicycle.)
+- A stable orbit has to be a closed one. (Stability means small perturbations stay small; under most force laws a perturbed stable orbit precesses and never closes.)
+
 ## Questions
 
 ```yaml

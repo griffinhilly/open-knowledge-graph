@@ -36,6 +36,15 @@ status: validated
 ## Core Idea
 When a periodic external force F(t) = F₀ cos(ωt) drives a damped oscillator, the system reaches a steady-state oscillation at the driving frequency ω. The amplitude and phase depend strongly on ω and damping: near the natural frequency (resonance), the amplitude is large. Far from resonance, the oscillator is either in phase (below resonance) or 180° out of phase (above resonance) with the drive.
 
+## How It's Best Learned
+Hold a string pendulum by its top and move your hand side to side, first slowly, then near its natural frequency, then fast. The bob follows your hand, then swings wide, then moves opposite your hand. Then plot A(ω) = (F₀/m)/√((ω₀² − ω²)² + (bω/m)²) for two damping values and match each feature to what you saw.
+
+## Common Misconceptions
+- In steady state the oscillator moves at its natural frequency. (Once the transient decays, it moves at the driving frequency ω.)
+- At resonance the amplitude becomes infinite. (Any damping keeps the peak finite; lighter damping makes it taller and narrower.)
+- The mass moves in step with the driving force at every frequency. (The displacement lags by a phase that runs from near 0° below resonance, through 90° at ω₀, toward 180° far above.)
+- The displacement amplitude peaks exactly at ω₀. (With damping it peaks slightly below ω₀; the power absorbed from the drive peaks at ω₀.)
+
 ## Questions
 
 ```yaml
@@ -57,12 +66,12 @@ When a periodic external force F(t) = F₀ cos(ωt) drives a damped oscillator, 
     - "The displacement is approximately 180° out of phase — the mass moves opposite to the applied force"
     - "The phase relationship is random above the natural frequency and cannot be predicted"
   answer: 2
-  explanation: "Phase behavior is one of the most important and underemphasized aspects of forced oscillations. Below resonance: displacement ≈ in phase with force. At resonance: displacement lags force by exactly 90°. Above resonance: displacement is approximately 180° out of phase — push right, it goes left. At high frequency, inertia dominates and the mass barely has time to respond before the force reverses. The 180° phase flip above resonance has real engineering consequences: if you try to drive a stiff structure above its natural frequency, your actuator pushes in the wrong direction relative to motion."
+  explanation: "Phase behavior is one of the most important and underemphasized aspects of forced oscillations. Below resonance: displacement ≈ in phase with force. At resonance: displacement lags force by exactly 90°. Above resonance: displacement is approximately 180° out of phase — push right, it goes left. At high frequency, inertia dominates and the mass barely has time to respond before the force reverses. The 180° phase flip above resonance has real engineering consequences: above the natural frequency the force opposes the displacement, and the response is small, though the drive still delivers positive average power."
 
 - question: "At resonance (ω = ω₀), the steady-state amplitude of a driven harmonic oscillator diverges to infinity."
   type: true-false
   answer: false
-  explanation: "Amplitude diverges only in the idealized case of zero damping. With any real damping, the resonance amplitude is finite — large, but bounded by b/(mω₀) in the denominator of the amplitude formula. The lighter the damping, the taller and narrower the resonance peak, but real physical systems always have some damping. The idealized zero-damping result is a useful limit for understanding the trend, but it is not physically achievable."
+  explanation: "Amplitude diverges only in the idealized case of zero damping. With any real damping, the resonance amplitude is finite — large, but set by the bω₀/m term left in the denominator of the amplitude formula, giving A = F₀/(bω₀). The lighter the damping, the taller and narrower the resonance peak, but real physical systems always have some damping. The idealized zero-damping result is a useful limit for understanding the trend, but it is not physically achievable."
 
 - question: "The complementary (homogeneous) solution to the driven oscillator equation represents a transient that decays with time, leaving only the particular solution as the long-term behavior."
   type: true-false
@@ -83,7 +92,7 @@ The complementary solution is the damped transient you already know — it decay
 
 The amplitude of the steady-state response, as a function of driving frequency ω, tells the most important story. Far below ω₀ (driving slowly), the spring dominates and the oscillator follows the force closely — the amplitude approaches F₀/k (the static displacement). Far above ω₀ (driving fast), the inertia dominates, the oscillator can't keep up, and the amplitude falls toward zero. Near ω₀, something interesting happens: the system's energy builds up because the driving force is nearly in sync with the natural oscillation. This is **resonance**. With lighter damping, the resonance peak is taller and narrower; with heavy damping, the peak broadens and flattens. In the limit of zero damping, the amplitude at ω = ω₀ diverges — it would grow without bound.
 
-The **phase shift** between force and displacement is equally important and often underemphasized. Below resonance, the displacement is approximately in phase with the force — push right, it goes right. At resonance, the displacement lags the force by exactly 90°: when the force is maximum, the velocity is maximum but the displacement is zero. Above resonance, the displacement is approximately 180° out of phase — push right, it goes left. This phase behavior has real engineering consequences. When you want maximum energy transfer into a system (tuning a radio, driving a resonant circuit, shaking a building), you want to drive at the natural frequency. When you want to isolate a system from vibrations (car suspension, building seismic dampers), you want your driving frequencies far from the natural frequency, so the amplitude response stays small.
+The **phase shift** between force and displacement is equally important and often underemphasized. Below resonance, the displacement is approximately in phase with the force — push right, it goes right. At resonance, the displacement lags the force by exactly 90°: when the force is maximum, the velocity is maximum but the displacement is zero. Above resonance, the displacement is approximately 180° out of phase — push right, it goes left. This phase behavior has real engineering consequences. When you want maximum energy transfer into a system (tuning a radio, driving a resonant circuit, shaking a building), you want to drive at the natural frequency. When you want to isolate a system from vibrations (car suspension, seismic base isolation), you want the driving frequencies well above the natural frequency, so little of the motion is transmitted.
 
 The driven harmonic oscillator is the prototype for an enormous range of physical phenomena: AC circuits (with RLC standing in for the mechanical parts), optical absorption, NMR spectroscopy, structural engineering under periodic loads. Every instance involves the same interplay of a natural frequency, a driving frequency, a damping coefficient, and the resulting steady-state amplitude and phase. Mastering this system gives you a physical intuition that transfers across all of these domains.
 

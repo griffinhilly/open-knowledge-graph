@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Real collisions in billiards, vehicle crashes, and particle experiments require careful analysis using both momentum conservation and the coefficient of restitution, accounting for two and three-dimensional motion.
 
+## How It's Best Learned
+For a glancing blow between smooth balls, rotate your axes to the line of centers. Apply momentum and the restitution equation along that line, and leave the perpendicular velocity parts unchanged. Check your method on the equal-mass elastic case, where the two balls leave at 90° to each other. Then work one crash problem backward from skid distance to impact speeds.
+
+## Common Misconceptions
+- Kinetic energy is lost in a crash, so momentum must be lost too. (Momentum is conserved during the brief impact when external impulses are small, even if most kinetic energy goes into deformation.)
+- The struck ball moves off in the direction the cue ball was traveling. (For smooth balls it moves along the line of centers at contact, because the contact force acts along that line.)
+- In an equal-mass collision the cue ball stops dead. (That happens in a head-on elastic collision; in a glancing blow the cue ball keeps moving at an angle.)
+- One momentum equation is enough for a 2D collision. (Momentum is a vector, so each component needs its own equation, plus restitution or geometry data to fix the remaining unknowns.)
+
 ## Questions
 
 ```yaml

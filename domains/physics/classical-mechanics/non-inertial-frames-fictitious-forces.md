@@ -19,10 +19,15 @@ status: validated
 # Non-Inertial Reference Frames and Fictitious Forces
 
 ## Core Idea
-In an accelerating reference frame, fictitious forces (inertial forces) appear: a force −ma opposing the frame's acceleration, a centrifugal force −mω²r in a rotating frame, and a Coriolis force −2m(ω × v) for moving objects.
+In an accelerating reference frame, fictitious forces (inertial forces) appear: a force −ma opposing the frame's acceleration, a centrifugal force mω²r directed outward from the axis, −mω × (ω × r), in a rotating frame, and a Coriolis force −2m(ω × v) for moving objects.
 
 ## How It's Best Learned
 Analyze simple systems in rotating and linearly accelerating frames. Compare results to the inertial frame to see how fictitious forces simplify the analysis.
+
+## Common Misconceptions
+- A rider on a merry-go-round feels a centrifugal force in the ground frame too. (In the ground frame there is only an inward net force, from friction or a handrail, keeping the rider on a circle; centrifugal force appears only in the rotating frame.)
+- A scale reads more in an upward-accelerating elevator because gravity gets stronger. (Gravity is unchanged; the scale pushes up with m(g + a) to give you the upward acceleration.)
+- A ball released from a spinning platform flies straight outward along the radius. (In the ground frame it moves off in a straight line along the tangent; in the rotating frame its path curves because of both the centrifugal and Coriolis forces.)
 
 ## Questions
 

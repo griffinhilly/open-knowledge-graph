@@ -28,6 +28,12 @@ In simple harmonic motion, kinetic and potential energy continuously exchange, w
 ## How It's Best Learned
 Plot kinetic, potential, and total energy vs. time and position. Verify that maximum kinetic energy equals maximum potential energy. Relate amplitude to total energy.
 
+## Common Misconceptions
+- Kinetic and potential energy oscillate at the same frequency as the displacement. (Each goes through two cycles per period, because they depend on sin² and cos².)
+- Halfway to the turning point, the energy is split equally between kinetic and potential. (At x = A/2 the potential energy is only a quarter of E; the even split happens at x = A/√2.)
+- Doubling the amplitude doubles the energy. (E = ½kA², so doubling A quadruples E.)
+- Total energy is highest at the turning points, where the spring is most stretched. (The total stays at ½kA² everywhere; only the split between kinetic and potential changes.)
+
 ## Questions
 
 ```yaml

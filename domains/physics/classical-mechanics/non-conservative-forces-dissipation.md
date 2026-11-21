@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Non-conservative forces like friction, air resistance, and viscosity convert mechanical energy into heat and internal energy. Their work is path-dependent, and mechanical energy decreases over time.
 
+## How It's Best Learned
+Compare two round trips. Slide a block 1 m out and 1 m back against a 5 N friction force: friction does −5 J each way, −10 J in all. Lift a book 1 m and lower it again: gravity's work on the two legs cancels to zero. Then try to assign a "friction potential energy" to each point and see it fail, because the work from A to B changes with the route.
+
+## Common Misconceptions
+- Friction does no work on a round trip, since the block ends where it started. (Friction opposes the sliding on both legs, so its negative work adds up each way.)
+- Air drag on a thrown ball cancels out between the way up and the way down. (Drag opposes the motion on both legs, so the ball comes back to the launch height slower than it was thrown.)
+- Once energy turns into heat, it drops out of energy conservation. (Thermal energy is part of the total; only the mechanical part decreases.)
+
 ## Questions
 
 ```yaml
@@ -69,6 +77,6 @@ From your prerequisite on **conservative vector fields**, you know the defining 
 
 **Friction** is the canonical example. When you slide a block across a floor, kinetic friction opposes motion at every instant along the path. Take the block on a round trip — push it forward 1 m, then pull it back 1 m — and friction does negative work in *both* legs of the journey. The work done going forward is −f·d; the work done going back is also −f·d. You end where you started, but you have lost 2f·d of mechanical energy. There is no potential energy function for friction because energy is not stored and recovered — it is genuinely lost to heat and sound. This is the precise meaning of path-dependence: the total work done by friction between two points depends on how you travel between them, not just the endpoints.
 
-The energy accounting equation for systems with non-conservative forces is ΔKE + ΔPE = W_nc, where W_nc is the work done by all non-conservative forces. Because friction and drag always oppose motion, W_nc is negative, and total **mechanical energy decreases**. This "missing" mechanical energy does not vanish — it converts into **thermal energy** (heat) and internal energy of the materials. The first law of thermodynamics ensures total energy is conserved across all forms, but the mechanical portion steadily shrinks. In any real-world system — a pendulum in air, a car slowing to a stop, a ball bouncing — dissipation is always present.
+The energy accounting equation for systems with non-conservative forces is ΔKE + ΔPE = W_nc, where W_nc is the work done by all non-conservative forces. When friction and drag oppose the motion, as they do for a block sliding on a fixed floor or a ball moving through still air, W_nc is negative, and total **mechanical energy decreases**. This "missing" mechanical energy does not vanish — it converts into **thermal energy** (heat) and internal energy of the materials. The first law of thermodynamics ensures total energy is conserved across all forms, but the mechanical portion steadily shrinks. In any real-world system — a pendulum in air, a car slowing to a stop, a ball bouncing — dissipation is always present.
 
 The deepest consequence is **irreversibility**. A conservative system — a frictionless pendulum, an ideal spring — is time-reversible: play the motion backward and it obeys the same physical laws as forward motion. Add friction, and reversal becomes impossible: the reversed motion would require friction to spontaneously *add* energy to the system, which never happens. Dissipation gives physical processes a **direction in time**: the forward slide and the backward slide are distinguishable by the heat generated. This asymmetry is the mechanical foundation of the second law of thermodynamics — the tendency of isolated systems toward greater disorder and energy dispersal — which you will explore in the topic on energy dissipation and irreversibility. Non-conservative forces are the bridge between Newton's reversible equations of motion and the irreversible thermal world we actually inhabit.

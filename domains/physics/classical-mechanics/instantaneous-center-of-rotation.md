@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 At any instant, a rigid body undergoing plane motion can be viewed as rotating about a unique point (the instantaneous center). The velocity of every point is perpendicular to the line from that point to the instantaneous center, with magnitude v = ω·r. For a wheel rolling without slipping, the instantaneous center is the contact point where v = 0.
 
+## How It's Best Learned
+Start with a ladder sliding down a wall: its top moves straight down and its foot moves straight along the floor. Draw the perpendiculars to those two velocities. They meet at the corner opposite the wall-floor corner, in the rectangle that has the ladder as its diagonal. Use distances from that point to find the speeds of the top, foot and midpoint. Then check a rolling wheel the same way.
+
+## Common Misconceptions
+- The instantaneous center stays put, like a hinge. (It is the zero-velocity point at one instant, and in general it moves as the body moves.)
+- The contact point of a rolling wheel has zero velocity, so it also has zero acceleration. (It accelerates toward the wheel's center, at v²/R for steady rolling.)
+- Every point on a rolling wheel moves at the speed of its center. (Speed is ω times the distance from the contact point, so the top moves at 2v_cm and the contact point is at rest.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ The key insight is that any such motion, at any instant, can be analyzed *as if*
 
 Finding the IC is a geometric construction. If you know the *direction* of velocity for two different points on the body, the IC must lie on the perpendicular to each of those velocity vectors (because velocity is always perpendicular to the radius from the center of rotation). Draw the perpendicular to the velocity of point A through A, and the perpendicular to the velocity of point B through B — the IC is their intersection. No equations needed; just geometry.
 
-The rolling wheel is the canonical example. The center of mass moves horizontally at speed v_cm, so its velocity direction is horizontal and the perpendicular through it is vertical. The contact point with the ground has zero velocity (the no-slip condition), which means the contact point *is* the IC. Now every point's velocity is determined geometrically: the top of the wheel is at distance 2R from the contact point, so its speed is 2Rω = 2v_cm — twice the center's speed, directed horizontally. A point at the wheel's 3 o'clock position is at distance R√2 from the contact point, so it moves at v_cm√2, directed at 45° upward and forward. All of these follow from a single principle without resolving vector components or solving simultaneous equations. For complex linkages — four-bar mechanisms, slider-cranks, robotic arms — the IC method turns what would be a system of equations into a sequence of geometric constructions, making velocity analysis tractable even for mechanisms with many moving parts.
+The rolling wheel is the canonical example. The center of mass moves horizontally at speed v_cm, so its velocity direction is horizontal and the perpendicular through it is vertical. The contact point with the ground has zero velocity (the no-slip condition), which means the contact point *is* the IC. Now every point's velocity is determined geometrically: the top of the wheel is at distance 2R from the contact point, so its speed is 2Rω = 2v_cm — twice the center's speed, directed horizontally. For a wheel rolling to the right, a point at the 3 o'clock position is at distance R√2 from the contact point, so it moves at v_cm√2, directed at 45° forward and downward. All of these follow from a single principle without resolving vector components or solving simultaneous equations. For complex linkages — four-bar mechanisms, slider-cranks, robotic arms — the IC method turns what would be a system of equations into a sequence of geometric constructions, making velocity analysis tractable even for mechanisms with many moving parts.

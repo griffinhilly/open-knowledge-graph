@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Two or more oscillators connected by springs form a coupled system where the equation of motion for each mass depends on the displacements of its neighbors. The system has multiple natural frequencies and exhibits energy exchange.
 
+## How It's Best Learned
+Hang two identical pendulums joined by a weak spring. Start them swinging together, then opposite, then with one at rest, and time the energy swaps in the last case. Next write m ẍ₁ = −kx₁ + k_c(x₂ − x₁) and its partner, solve det(K − ω²M) = 0, and check that the two frequencies match the first two tests.
+
+## Common Misconceptions
+- Coupled masses trade energy back and forth however you start them. (Started in a single normal mode, the system stays in that mode and no energy moves between the masses.)
+- Each mass still oscillates at its own frequency √(k/m). (The system has its own mode frequencies, not all equal to √(k/m), and each mass's motion is in general a mix of them.)
+- A normal mode is the motion of one particular mass. (A mode is a pattern of the whole system, with every mass moving at one frequency in a fixed ratio.)
+
 ## Questions
 
 ```yaml

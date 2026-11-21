@@ -38,6 +38,14 @@ status: validated
 ## Core Idea
 A damped oscillator experiences a restoring force (−kx) and velocity-dependent friction (−bv). The equation m d²x/dt² + b dx/dt + kx = 0 exhibits three regimes: underdamped (oscillates while decaying), critically damped (no oscillation, fastest return to equilibrium), and overdamped (slow decay without oscillation). Damping reduces the oscillation frequency compared to the undamped case.
 
+## How It's Best Learned
+Record a lightly damped oscillator, such as a mass on a spring, and mark successive peak amplitudes. Plot ln(amplitude) against time; the slope gives −γ. Then solve mr² + br + k = 0 with m = 1 and k = 1 for b = 1, 2 and 3. You get complex, repeated and real roots, one example of each regime.
+
+## Common Misconceptions
+- More damping always brings the system to rest faster. (Past critical damping, extra damping slows the return to equilibrium.)
+- Damping shrinks the amplitude but leaves the frequency unchanged. (The underdamped frequency ω_d = √(ω₀² − γ²) is below ω₀, though the shift is tiny for light damping.)
+- The amplitude drops by the same amount each cycle. (With −bv damping it drops by the same fraction each cycle, so the envelope decays exponentially.)
+
 ## Questions
 
 ```yaml

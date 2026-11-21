@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A bound circular orbit at radius r has total energy E = −G M m / (2r), entirely determined by the semi-major axis. Escape velocity v_esc = √(2 G M / R) is the minimum speed at Earth's surface to reach infinity with v = 0 (E = 0). For any object, the relationship between E, v, and r determines orbit type: elliptical (E < 0), parabolic (E = 0), or hyperbolic (E > 0).
 
+## How It's Best Learned
+Derive E = −GMm/(2r) for a circular orbit from GMm/r² = mv²/r. Then compare the circular speed √(GM/r) with the escape speed √(2GM/r) at the same radius: the ratio is √2, about 7.9 versus 11.2 km/s at Earth's surface. Finally use KE = −E to see why a satellite that loses energy to drag drops lower and speeds up.
+
+## Common Misconceptions
+- A heavier spacecraft needs a higher escape velocity. (v_esc = √(2GM/R) depends on the planet's mass and radius, not on the spacecraft's mass.)
+- A rocket must reach escape velocity to leave Earth. (Escape velocity applies to an unpowered projectile; a rocket that keeps thrusting can leave at a lower speed.)
+- A satellite that loses energy to air drag slows down. (It drops to a lower orbit and speeds up, because KE = −E for a circular orbit.)
+
 ## Questions
 
 ```yaml

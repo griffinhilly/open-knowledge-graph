@@ -3,7 +3,7 @@ domains/mathematics/complex-analysis/analytic-continuation.md	mis	8	0	ok
 domains/mathematics/complex-analysis/argument-principle.md	how	5	0	ok
 domains/mathematics/complex-analysis/argument-principle.md	mis	8	0	ok
 domains/mathematics/complex-analysis/cauchy-riemann-equations.md	how	4	0	ok
-domains/mathematics/complex-analysis/cauchy-riemann-equations.md	mis	6	0	ok
+domains/mathematics/complex-analysis/cauchy-riemann-equations.md	mis	6	0	ok	mis bullet 1 contradicted old Q1 key (fixed below as old:q:0)
 domains/mathematics/complex-analysis/cauchys-integral-formula-derivatives.md	how	3	0	ok
 domains/mathematics/complex-analysis/cauchys-integral-formula-derivatives.md	mis	6	0	ok
 domains/mathematics/complex-analysis/complex-trigonometric-functions.md	how	4	0	ok
@@ -21,13 +21,13 @@ domains/mathematics/complex-analysis/fundamental-theorem-algebra-complex.md	mis	
 domains/mathematics/complex-analysis/harmonic-conjugates.md	how	4	0	ok
 domains/mathematics/complex-analysis/harmonic-conjugates.md	mis	8	0	ok
 domains/mathematics/complex-analysis/harmonic-functions-complex-analysis.md	how	3	0	ok
-domains/mathematics/complex-analysis/harmonic-functions-complex-analysis.md	mis	6	0	ok
+domains/mathematics/complex-analysis/harmonic-functions-complex-analysis.md	mis	6	0	ok	noted, not fixed: old Explainer calls Laplace's equation "the condition that a function has no local extrema" (loose; no-extrema does not imply harmonic)
 domains/mathematics/complex-analysis/limits-continuity-complex-functions.md	how	4	0	ok
 domains/mathematics/complex-analysis/limits-continuity-complex-functions.md	mis	6	0	ok
 domains/mathematics/complex-analysis/liouville-theorem.md	how	4	0	ok
 domains/mathematics/complex-analysis/liouville-theorem.md	mis	6	0	ok
 domains/mathematics/complex-analysis/maximum-modulus-principle.md	how	3	0	ok
-domains/mathematics/complex-analysis/maximum-modulus-principle.md	mis	6	0	ok
+domains/mathematics/complex-analysis/maximum-modulus-principle.md	mis	6	0	ok	noted, not fixed: old Explainer calls the principle "a dramatically stronger version" of Liouville (framing; tied to writer's prereq flag, not acted on)
 domains/mathematics/complex-analysis/mobius-transformations.md	how	4	0	ok
 domains/mathematics/complex-analysis/mobius-transformations.md	mis	6	0	ok
 domains/mathematics/complex-analysis/modulus-and-argument.md	q:4:explanation	1	0	ok
@@ -36,4 +36,21 @@ domains/mathematics/complex-analysis/power-series-complex-plane.md	mis	8	0	ok
 domains/mathematics/complex-analysis/singularities-classification.md	how	4	0	ok
 domains/mathematics/complex-analysis/singularities-classification.md	mis	6	0	ok
 domains/mathematics/complex-analysis/topological-spaces-complex-plane.md	how	1	0	ok
-domains/mathematics/complex-analysis/topological-spaces-complex-plane.md	mis	6	0	ok
+domains/mathematics/complex-analysis/topological-spaces-complex-plane.md	mis	6	0	ok	noted, not fixed: old Explainer says holomorphy requires D "open connected"; only openness is required (connected = the convention for "domain"); minor
+domains/mathematics/complex-analysis/analytic-continuation.md	old:q:3:explanation	1	1	fixed	"Path-independence holds only in simply connected domains" is false (1/z on C minus 0 continues path-independently); monodromy gives a sufficient condition; now "is guaranteed in ... (the monodromy theorem)"
+domains/mathematics/complex-analysis/analytic-continuation.md	old:q:4:explanation	1	1	fixed	"which has no series representation in the critical strip" is false (alternating eta series, local Taylor series); now "which the series Σ n⁻ˢ does not represent in the critical strip"
+domains/mathematics/complex-analysis/argument-principle.md	old:core	1	1	fixed	hypotheses missing; added "simple closed contour, traversed counterclockwise, that passes through no zeros or poles of f"
+domains/mathematics/complex-analysis/cauchy-riemann-equations.md	old:q:0	1	1	fixed	keyed option "f is holomorphic (complex-differentiable) at z₀" overclaimed (holomorphy needs a neighborhood) -> "f is complex-differentiable at z₀"; explanation "necessary and sufficient" -> "sufficient" (continuous partials not necessary at a point); "harmonicity holds locally at the point" replaced
+domains/mathematics/complex-analysis/complex-trigonometric-functions.md	old:core	1	1	fixed	"|sin(iy)| = sinh(y)" -> |sinh(y)| (negative for y<0); "period 2π (on the real axis)" -> period 2π (holds on all of C)
+domains/mathematics/complex-analysis/complex-trigonometric-functions.md	old:ex	1	1	fixed	"|sin(iy)| = sinh(y)" -> |sinh(y)| in a sentence about |y| increasing
+domains/mathematics/complex-analysis/complex-trigonometric-functions.md	old:q:0:explanation	1	1	fixed	same |sinh(y)| fix (sentence says as |y| -> ∞); option text and other y -> +∞ uses left
+domains/mathematics/complex-analysis/connected-simply-connected-plane.md	old:ex	1	1	fixed	path-independence on simply connected domains holds for analytic integrands only (z̄ is a counterexample); "a complex function" -> "an analytic function"
+domains/mathematics/complex-analysis/evaluating-integrals-residues.md	old:q:2:explanation	1	1	fixed	"typically twice the correct answer" is false; for rational f with deg q ≥ deg p + 2 all residues sum to 0, so summing every pole gives 0
+domains/mathematics/complex-analysis/evaluating-integrals-residues.md	old:q:4:answer	2	2	fixed	example 1/sin(z) has all poles on the real axis -> 1/cosh(z) (poles at i(π/2 + kπ)); "half-residues" holds only at simple poles, now stated
+domains/mathematics/complex-analysis/harmonic-conjugates.md	old:ex	1	1	fixed	"u and v are each other's harmonic conjugates" is false; the conjugate of v is −u; now "symmetric up to sign: −u is a harmonic conjugate of v"
+domains/mathematics/complex-analysis/harmonic-conjugates.md	old:q:3	1	1	fixed	true-false statement "u is also the harmonic conjugate of v" (keyed true) was false; statement changed to "−u is a harmonic conjugate of v" (key true kept) and explanation rewritten via −if = v − iu
+domains/mathematics/complex-analysis/limits-continuity-complex-functions.md	old:core	1	1	fixed	limit definition lacked 0 < |z − z₀| and was garbled; rewritten as the standard punctured-neighborhood definition
+domains/mathematics/complex-analysis/limits-continuity-complex-functions.md	old:ex	1	1	fixed	"equal their Taylor series everywhere they are defined" -> "on every disk contained in their domain"
+domains/mathematics/complex-analysis/maximum-modulus-principle.md	old:core	1	1	fixed	"no isolated peaks or valleys": valleys wrong (|f| has interior minima at zeros, e.g. |z| at 0); removed "or valleys"
+domains/mathematics/complex-analysis/mobius-transformations.md	old:ex	1	1	fixed	decomposition parameters (z+b/a, az) only give az+b and cannot produce the general map; replaced with generic translations z+β, scalings z ↦ αz, inversion 1/z
+domains/mathematics/complex-analysis/power-series-complex-plane.md	old:ex	1	1	fixed	"boundary circle is where the series cannot converge absolutely" is false (Σ zⁿ/n² converges absolutely on |z|=1; also contradicted new How); now "may converge or diverge"

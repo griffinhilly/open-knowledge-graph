@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Normal modes are special oscillation patterns where all parts of a coupled system oscillate sinusoidally at the same frequency, with fixed amplitude ratios. Any motion is a superposition of normal modes, each evolving independently.
 
+## How It's Best Learned
+Find both modes of the symmetric two-mass system from det(K − ω²M) = 0. Then displace mass 1 by A, leave mass 2 at equilibrium, and release both from rest. Split that start as (A, 0) = (A/2)(1, 1) + (A/2)(1, −1), let each part oscillate at its own frequency, and add them back to see beats. Then animate five masses on a string and watch the mode shapes look like standing waves.
+
+## Common Misconceptions
+- Energy flows from one normal mode to another during the motion. (In an undamped linear system each mode keeps its own energy; the swaps you see are between masses, as two modes drift in and out of step.)
+- The number of normal modes depends on how you start the system. (A system with N degrees of freedom has N modes; the start sets only how much of each is present.)
+- In a normal mode, every part moves with the same amplitude. (The parts share one frequency, but their amplitudes follow the mode vector and can differ in size and sign.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +80,4 @@ The connection to **eigenvalues and eigenvectors** (your prerequisite) is direct
 
 The **superposition principle** is what makes normal modes powerful. The normal mode vectors form a complete, orthogonal basis (in the sense defined by the mass matrix) — any initial condition can be decomposed into a sum of normal mode contributions. Each mode evolves independently: mode 1 oscillates at ω₁ with a fixed amplitude, mode 2 at ω₂, and the actual motion is their sum. This decomposition is the mechanical analog of Fourier analysis: just as any periodic function is a sum of sinusoids at different frequencies, any coupled oscillator motion is a sum of normal modes at different frequencies. This is why the technique generalizes far beyond two masses.
 
-The payoff extends throughout physics and engineering. A vibrating string has infinitely many normal modes — the harmonics you know from music. A molecule has normal modes of vibration that determine which infrared frequencies it absorbs (and thus its spectroscopic signature). A crystal lattice's normal modes are **phonons**, the quantum mechanical quanta of sound. Structural engineers calculate the normal mode frequencies of bridges and buildings to ensure they are not excited by wind or traffic at those frequencies (the Tacoma Narrows Bridge failed partly because wind drove it near a normal mode frequency). The concept unifies a vast range of oscillatory phenomena under a single mathematical framework, and it is one of the most transferable tools in theoretical physics.
+The payoff extends throughout physics and engineering. A vibrating string has infinitely many normal modes — the harmonics you know from music. A molecule has normal modes of vibration that determine which infrared frequencies it absorbs (and thus its spectroscopic signature). A crystal lattice's normal modes are **phonons**, the quantum mechanical quanta of sound. Structural engineers calculate the normal mode frequencies of bridges and buildings to ensure they are not excited by wind or traffic at those frequencies (the Tacoma Narrows Bridge collapsed in 1940 after wind set off aeroelastic flutter, a self-excited twisting oscillation in one of its torsional modes, rather than ordinary forced resonance). The concept unifies a vast range of oscillatory phenomena under a single mathematical framework, and it is one of the most transferable tools in theoretical physics.

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The center of mass (CM) of a system moves as if all mass were concentrated there with external forces applied there: M·a_CM = F_external. Internal forces do not affect CM motion, only the motion of individual parts relative to the CM. This theorem greatly simplifies multi-body problems by separating overall motion (CM trajectory) from internal dynamics (orbits about the CM).
 
+## How It's Best Learned
+Work the classic shell problem: a projectile with range R splits at its peak into two equal halves, and one half drops straight down from rest. Both halves land at the same moment and the CM still lands at R, so the other half lands at 3R/2. Then find how far a floating boat slides back when a person walks along it.
+
+## Common Misconceptions
+- A large enough internal force, like an explosion, can change where the center of mass goes. (Internal forces come in equal and opposite pairs, so only external forces change the CM's motion.)
+- The center of mass has to lie inside the material of the object. (For a ring or a boomerang the CM sits in empty space.)
+- An astronaut floating in space can swim forward by waving her arms. (She can turn her body, but she cannot shift her CM without pushing on or throwing something.)
+
 ## Questions
 
 ```yaml

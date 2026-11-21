@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 In steady-state forced oscillation, the amplitude A(ω) = F₀/√[(k−mω²)² + (bω)²] and phase lag φ(ω) both vary with driving frequency. At low ω, the oscillator is nearly in phase with the drive (φ ≈ 0°); at ω = ω₀, the phase lag is 90°; at high ω, it lags by nearly 180°. Energy transfer from the driving force is maximum when force and velocity are in phase (at resonance for high-Q systems).
 
+## How It's Best Learned
+Plot A(ω) and φ(ω) on stacked axes for a low-Q and a high-Q oscillator, using tan φ = bω/(k − mω²) with φ between 0° and 180°. Mark where φ passes 90° and where A peaks, and see the gap between them shrink as Q grows. Then shake the top of a hanging spring at low, resonant and high frequency, and note where the mass is each time your hand is highest.
+
+## Common Misconceptions
+- The phase lag jumps suddenly from 0° to 180° at resonance. (With damping it changes smoothly and passes 90° at ω₀; the change gets sharper as damping falls.)
+- Power input is largest when the force and the displacement are in phase. (Power is force times velocity, so it peaks when force and velocity are in phase, at ω₀.)
+- The amplitude peak and the 90° phase point fall at the same frequency. (The 90° point is at ω₀, but with damping the displacement amplitude peaks slightly below ω₀.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ Start with amplitude. The formula A(ω) = F₀/√[(k−mω²)² + (bω)²] show
 
 The phase behavior is in some ways more revealing than the amplitude. At low driving frequencies (ω << ω₀), the oscillator has time to follow the driving force almost instantaneously: it moves in phase with the force (φ ≈ 0°). Think of slowly pushing a child on a swing — push when they're moving forward, and they follow your lead. At ω = ω₀, the phase lag is exactly 90°: the oscillator's displacement peaks a quarter-cycle after the driving force peaks. At high driving frequencies (ω >> ω₀), the oscillator can't keep up at all: it lags by nearly 180°, moving almost opposite to the driving force.
 
-The 90° phase shift at resonance is the key to understanding why resonance amplitude is large. Power delivered by any force equals force times velocity. Maximum power transfer occurs when force and velocity are in phase. At resonance, the 90° lag in displacement means that velocity — the time derivative of displacement — is exactly in phase with the driving force. Force and velocity are aligned, so power flows into the system at the maximum possible rate. When damping is small, this sustained power input drives the amplitude to large values. Engineers who design bridges, aircraft wings, and electronic circuits invest heavily in knowing where resonant frequencies lie and what Q values are tolerable — the Tacoma Narrows Bridge collapse is the standard cautionary tale, but the same physics drives vibration fatigue in any rotating machinery subjected to periodic forcing near a structural resonance.
+The 90° phase shift at resonance is the key to understanding why resonance amplitude is large. Power delivered by any force equals force times velocity. Maximum power transfer occurs when force and velocity are in phase. At resonance, the 90° lag in displacement means that velocity — the time derivative of displacement — is exactly in phase with the driving force. Force and velocity are aligned, so power flows into the system at the maximum possible rate. When damping is small, this sustained power input drives the amplitude to large values. Engineers who design bridges, aircraft wings, and electronic circuits invest heavily in knowing where resonant frequencies lie and what Q values are tolerable — the Tacoma Narrows Bridge collapse is often cited here, though it is better explained as aeroelastic flutter, a self-excited oscillation, than as forced resonance. Forced resonance does drive vibration fatigue in rotating machinery subjected to periodic forcing near a structural resonance.

@@ -23,7 +23,15 @@ status: validated
 # Mechanical Energy and Non-Conservative Forces
 
 ## Core Idea
-Mechanical energy (KE + PE) is conserved only when all forces are conservative. With non-conservative forces present, the modified conservation law is E_mech,i + W_nc = E_mech,f, where W_nc is the work done by non-conservative forces (negative if they dissipate energy). Total energy including heat is always conserved, but mechanical energy decreases.
+Mechanical energy (KE + PE) is conserved only when all forces are conservative. With non-conservative forces present, the modified conservation law is E_mech,i + W_nc = E_mech,f, where W_nc is the work done by non-conservative forces (negative if they dissipate energy). Total energy including heat is always conserved, but mechanical energy decreases when the non-conservative forces are dissipative, such as friction.
+
+## How It's Best Learned
+Work a block sliding down a rough ramp with an energy bar chart, drawing bars for KE, PE and thermal energy at the top and the bottom. Compute the friction work as −μmg cos θ · d, find the final speed from E_mech,f = E_mech,i + W_nc, and check that the bars total the same at both ends. Then try a gentler ramp of the same height: the path is longer, so the thermal bar grows.
+
+## Common Misconceptions
+- Friction makes energy disappear. (The lost mechanical energy shows up as thermal energy in the block and the surface; total energy is conserved.)
+- The friction force on a ramp is μmg. (Friction is μ times the normal force, which on a ramp of angle θ is mg cos θ.)
+- Friction work depends only on the start and end heights, like gravity's work. (It grows with path length, so a longer route between the same points turns more energy into heat.)
 
 ## Questions
 

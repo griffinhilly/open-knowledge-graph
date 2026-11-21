@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 For any planar (2D) object, the moment of inertia about an axis perpendicular to the plane equals the sum of moments about two perpendicular axes in the plane: I_z = I_x + I_y. This gives a quick way to find the out-of-plane moment from in-plane measurements, especially useful for thin disks and plates.
 
+## How It's Best Learned
+Check the theorem on one point mass at (x, y, 0), where r_z² = x² + y² = r_x² + r_y². Then pair it with symmetry: a thin ring with I_z = MR² gives MR²/2 about any diameter. For a square plate of side a, I_x = I_y = Ma²/12 gives I_z = Ma²/6. Apply the theorem again to the two diagonals to show that each also gives Ma²/12.
+
+## Common Misconceptions
+- The theorem works for any object with axial symmetry, such as a solid cylinder. (It needs all the mass in one plane; thickness adds a 2Σmz² term to I_x + I_y.)
+- The two in-plane axes can be any two lines in the plane. (They must be perpendicular to each other and cross at the point where the perpendicular axis meets the plane.)
+- All three axes must pass through the center of mass. (The theorem holds at any point in the plane where the three axes meet; it is the parallel axis theorem that singles out the CM.)
+
 ## Questions
 
 ```yaml
