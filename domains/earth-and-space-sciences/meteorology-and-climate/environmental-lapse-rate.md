@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The environmental lapse rate is the observed temperature decrease with altitude in a specific atmosphere at a given time, measured directly from radiosondes or remote sensing. Unlike the adiabatic lapse rate, it varies with location, season, and time of day. Comparing the environmental lapse rate to the adiabatic rates determines atmospheric stability and convective potential.
 
+## How It's Best Learned
+Compute the ELR layer by layer from one sounding. Say the lowest 200 m cools 2.5°C (12.5°C/km), the 1–2 km layer cools 7°C, and the 3–4 km layer cools 2°C. Against the dry rate of 9.8°C/km and a moist rate near 6°C/km, these layers are unstable, conditionally unstable and stable. Repeat with morning and afternoon soundings from one station.
+
+## Common Misconceptions
+- The environmental lapse rate is 6.5°C/km. (That is the standard-atmosphere average. The real ELR changes with place, season, time of day and weather, and it is negative in an inversion.)
+- The ELR is how fast a rising parcel cools. (That is the adiabatic lapse rate. The ELR describes the surrounding air as a balloon measures it.)
+- If temperature falls with height, the air must be unstable. (Stability depends on how fast it falls compared with the adiabatic rates. A layer cooling at 2°C/km is stable even though it gets colder with height.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ The environmental lapse rate is the observed temperature decrease with altitude 
 - question: "If the environmental lapse rate in a layer exceeds the dry adiabatic lapse rate, that layer of the atmosphere is absolutely unstable."
   type: true-false
   answer: true
-  explanation: "Absolute instability occurs when the ELR exceeds the dry adiabatic lapse rate (≈9.8°C/km). In this condition, any parcel — dry or moist — that is displaced upward will be warmer than its environment at every level above its starting point and will continue rising without additional forcing. This is the most unstable condition possible and produces vigorous, deep convection. In practice, superadiabatic lapse rates are common in the lowest few meters above a strongly heated surface on sunny days."
+  explanation: "Absolute instability occurs when the ELR exceeds the dry adiabatic lapse rate (≈9.8°C/km). In this condition, any parcel — dry or moist — that is displaced upward will be warmer than its environment at every level above its starting point and will continue rising without additional forcing. This is the most unstable condition possible and drives vigorous convective mixing within the layer. In practice, superadiabatic lapse rates are common in the lowest few meters above a strongly heated surface on sunny days."
 
 - question: "What is the fundamental difference between the environmental lapse rate and the dry adiabatic lapse rate, and why does comparing them determine atmospheric stability?"
   type: short-answer

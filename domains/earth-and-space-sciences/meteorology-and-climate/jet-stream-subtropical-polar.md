@@ -23,7 +23,15 @@ status: validated
 # Subtropical and Polar Jet Streams
 
 ## Core Idea
-Jet streams are narrow bands of strong westerly winds (~100+ m/s) at upper levels, located where the thermal wind is strongest. The subtropical jet marks the poleward edge of the Hadley cell and subtropical anticyclones (~30° lat), while the polar jet forms at the baroclinic zone between mid and polar latitudes (~60° lat). Polar jet variability drives mid-latitude weather patterns and storm tracks.
+Jet streams are narrow bands of strong westerly winds (typically 30–70 m/s, occasionally over 100 m/s) at upper levels, located where the thermal wind is strongest. The subtropical jet marks the poleward edge of the Hadley cell and subtropical anticyclones (~30° lat), while the polar jet forms at the baroclinic zone between mid and polar latitudes (~60° lat). Polar jet variability drives mid-latitude weather patterns and storm tracks.
+
+## How It's Best Learned
+Draw a latitude-height cross-section of west-east wind and find the two wind maxima. Overlay temperature and see that the polar jet sits above the zone where temperature changes fastest with latitude. Then compare 250 hPa wind maps from a winter and a summer month, and from a fast zonal week and a blocked week.
+
+## Common Misconceptions
+- The jet stream is one unbroken river of wind circling the globe. (It comes in segments with faster jet streaks embedded, and each hemisphere usually has two main jets, subtropical and polar, that sometimes merge.)
+- The jet stream stays in the same place all year. (The jets move toward the equator and strengthen in winter, then shift poleward and weaken in summer. The polar jet also wanders with each passing wave.)
+- The jet is fastest above the coldest air. (Thermal wind balance places the jet core above the zone of strongest horizontal temperature change, not over the coldest air mass.)
 
 ## Questions
 

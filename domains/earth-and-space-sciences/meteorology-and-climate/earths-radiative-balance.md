@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Earth's climate is controlled by the balance between incoming solar radiation and outgoing terrestrial radiation. The atmosphere is partially transparent to incoming sunlight but absorbs and re-radiates outgoing infrared radiation back to the surface, creating the natural greenhouse effect that makes Earth habitable. An imbalance where more radiation is absorbed than escapes (due to increased greenhouse gases) leads to net warming; understanding this budget is fundamental to climate science.
 
+## How It's Best Learned
+Build the budget from numbers. Divide 1,361 W/m² by 4 to get about 340, keep 70% after reflection to get about 240, then solve σT⁴ = 240 to find T ≈ 255 K, or −18°C. Then draw boxes for surface, atmosphere and space with every flux as an arrow, and check that each box balances.
+
+## Common Misconceptions
+- Greenhouse gases trap heat so that it never leaves the planet. (At equilibrium Earth still emits as much energy to space as it absorbs. The gases raise the level it is emitted from to a colder altitude, so the surface must be warmer to keep the balance.)
+- Greenhouse gases warm Earth by letting in more sunlight. (They are largely transparent to incoming sunlight. They act on the outgoing infrared.)
+- Every part of Earth receives the full solar constant of about 1,361 W/m². (That is the flux on a surface facing the Sun. Averaged over the whole sphere, day and night, it comes to about 340 W/m².)
+- The surface loses its energy only by radiating it. (Evaporation and direct heating of the air also carry about 100 W/m² from the surface into the atmosphere.)
+
 ## Questions
 
 ```yaml

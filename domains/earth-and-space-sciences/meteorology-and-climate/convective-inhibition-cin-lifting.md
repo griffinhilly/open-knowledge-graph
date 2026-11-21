@@ -19,7 +19,15 @@ status: validated
 # Convective Inhibition and Lifting Barriers
 
 ## Core Idea
-CIN represents the energy required to lift a parcel from the surface to its Level of Free Convection, where buoyancy becomes positive. Warm, dry air aloft (creating a stable layer) can suppress convection despite high CAPE at lower levels. Understanding CIN explains why convection requires lifting mechanisms (fronts, boundaries, topography) and why strong storms form when CIN is broken.
+CIN represents the energy required to lift a parcel from the surface to its Level of Free Convection, where buoyancy becomes positive. Warm, dry air aloft (creating a stable layer) can suppress convection despite high CAPE. Understanding CIN explains why convection requires lifting mechanisms (fronts, boundaries, topography) and why strong storms form when CIN is broken.
+
+## How It's Best Learned
+On a Skew-T, lift a surface parcel along the dry adiabat to its LCL, then along the moist adiabat. Shade the area below the LFC where the parcel line sits left of the environment: that is CIN. Warm the surface a few degrees to mimic afternoon heating and redraw. The shaded area shrinks, showing how heating erodes the cap.
+
+## Common Misconceptions
+- CAPE minus CIN gives the energy a storm will actually have. (They belong to different layers. CIN is the barrier below the LFC, and CAPE is released above it only if something lifts a parcel through that barrier.)
+- Any CIN is bad news for severe weather. (Moderate CIN can hold off weak early convection, letting CAPE build until a strong trigger breaks the cap.)
+- A sounding's CIN stays fixed through the day. (Surface heating, low-level moistening and broad lifting can erode it, while warm air moving in aloft can strengthen it.)
 
 ## Questions
 
@@ -62,7 +70,7 @@ CIN represents the energy required to lift a parcel from the surface to its Leve
 
 ## Explainer
 
-You already know that **CAPE** (Convective Available Potential Energy) measures the total buoyant energy available to a rising air parcel — it tells you how explosive convection could be if it gets going. But CAPE alone does not determine whether storms actually fire. A atmosphere can have enormous CAPE and remain perfectly clear all day. The missing piece is **Convective Inhibition (CIN)** — the energy barrier that must be overcome before a parcel can reach the altitude where it becomes buoyant and accelerates upward on its own.
+You already know that **CAPE** (Convective Available Potential Energy) measures the total buoyant energy available to a rising air parcel — it tells you how explosive convection could be if it gets going. But CAPE alone does not determine whether storms actually fire. An atmosphere can have enormous CAPE and remain perfectly clear all day. The missing piece is **Convective Inhibition (CIN)** — the energy barrier that must be overcome before a parcel can reach the altitude where it becomes buoyant and accelerates upward on its own.
 
 Think of CIN as a lid on a pot. Between the surface and the **Level of Free Convection (LFC)**, the rising parcel is cooler and denser than its surroundings, meaning it would sink back down if not forcibly pushed upward. This stable layer often exists because of warm, dry air aloft — a common feature called a **capping inversion**. On a thermodynamic diagram like a Skew-T, CIN appears as the area between the environmental temperature profile and the parcel's path where the environment is warmer than the parcel. The parcel must be given enough kinetic energy to punch through this negative-buoyancy zone before it hits the LFC and CAPE takes over.
 

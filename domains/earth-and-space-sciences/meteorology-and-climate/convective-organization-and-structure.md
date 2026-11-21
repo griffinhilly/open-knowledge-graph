@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Individual convective cells can organize into larger systems like supercells and mesoscale convective systems (MCS) that persist for hours and produce severe weather. This organization depends on the balance between buoyancy-driven updrafts (fueled by latent heat release) and wind shear that tilts the updraft, plus the cold pool produced by evaporative cooling of precipitation that can trigger new cells. Understanding this balance is crucial for predicting whether conditions favor isolated storms or organized severe weather.
 
+## How It's Best Learned
+Draw two storm cross-sections: one with a vertical updraft and rain falling back into it, one with the updraft tilted by shear and rain falling beside it. Add a cold pool and show its gust front lifting new cells. Then compare soundings with weak and strong deep-layer shear against radar loops of a pulse storm, a squall line and a supercell.
+
+## Common Misconceptions
+- More CAPE means more organized storms. (CAPE sets how strong updrafts can get. Organization depends mostly on wind shear and how it interacts with the cold pool, so high CAPE with weak shear often gives short-lived pulse storms.)
+- An MCS is one very large thunderstorm. (It is a system of many cells at different stages, with new cells rising along the gust front as older ones decay.)
+- A stronger cold pool always makes a storm system last longer. (Longevity depends on the balance between the cold pool and low-level shear. A cold pool far stronger than the shear races ahead and undercuts the updrafts.)
+- More shear is better for any storm. (Shear organizes storms that have enough buoyancy, but strong shear can tear apart weak updrafts in a low-CAPE environment.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Individual convective cells can organize into larger systems like supercells and
 - question: "Wind shear enables long-lived convective systems by tilting the updraft so that precipitation falls downwind of the rising air rather than directly through it."
   type: true-false
   answer: true
-  explanation: "This is the fundamental organizing principle. In the absence of shear, updraft and downdraft overlap vertically, and the storm destroys itself within an hour. Shear separates them horizontally: the updraft leans downshear, and precipitation falls into the downdraft region, which is displaced from the updraft. The two airstreams coexist without interfering, allowing the storm to persist and intensify. Strong deep-layer shear is associated with supercell formation; weaker but directionally varying shear favors squall lines and MCS organization."
+  explanation: "This is the fundamental organizing principle. In the absence of shear, updraft and downdraft overlap vertically, and the storm destroys itself within an hour. Shear separates them horizontally: the updraft leans downshear, and precipitation falls into the downdraft region, which is displaced from the updraft. The two airstreams coexist without interfering, allowing the storm to persist and intensify. Strong deep-layer shear is associated with supercell formation; weaker to moderate shear, concentrated in the lowest few kilometers, favors multicell squall lines and MCS organization."
 
 - question: "A stronger cold pool typically leads to a more intense and longer-lived mesoscale convective system."
   type: true-false
@@ -72,6 +81,6 @@ From your study of convective instability indices, you know how to assess whethe
 
 Consider a simple thunderstorm in an environment with no wind shear. The updraft rises vertically, produces rain, and that rain falls straight back down through the updraft, choking it off. The storm dies within 30–60 minutes. Now add wind shear — wind speed or direction changing with height. The shear tilts the updraft so that precipitation falls downwind of the rising air rather than through it. The updraft and downdraft become spatially separated, and the storm can sustain itself much longer. This is the fundamental principle behind **storm organization**: shear prevents the storm from destroying itself.
 
-The most dramatic example is the **supercell** — a single rotating thunderstorm that can persist for hours and produce tornadoes, giant hail, and damaging winds. Supercells form when strong deep-layer shear (wind direction and speed changing significantly from the surface through the upper troposphere) creates a horizontally rotating tube of air that gets tilted into the vertical by the updraft. This produces a **mesocyclone**, a rotating updraft 2–10 km across that is the hallmark of the supercell. But convection can also organize into **squall lines** and **mesoscale convective systems** (MCS) — systems of many interacting cells stretching hundreds of kilometers and lasting 12 hours or more.
+The most dramatic example is the **supercell** — a single rotating thunderstorm that can persist for hours and produce tornadoes, giant hail, and damaging winds. Supercells form when strong deep-layer shear (wind direction and speed changing significantly from the surface through the upper troposphere) creates a horizontally rotating tube of air that gets tilted into the vertical by the updraft. This produces a **mesocyclone**, a rotating updraft 2–10 km across that is the hallmark of the supercell. But convection can also organize into **squall lines** and **mesoscale convective systems** (MCS) — systems of many interacting cells stretching hundreds of kilometers and often lasting many hours.
 
 The mechanism connecting individual cells into an MCS is the **cold pool**: a dome of rain-cooled air that spreads outward at the surface beneath the storm. As this cold, dense air pushes into the warm, unstable environment, its leading edge (the gust front) acts as a lifting mechanism that triggers new convective cells. When the rate of new cell production along the gust front matches the rate at which old cells decay, the system becomes self-sustaining — it propagates forward by continually regenerating. The balance between cold pool intensity and ambient low-level shear determines the system's structure: when they are well-matched, the lifting is most effective and the system is most long-lived. Too strong a cold pool overwhelms the shear and the system undercuts itself; too weak and new cells cannot be triggered fast enough.

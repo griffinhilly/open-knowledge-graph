@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The rate of change of surface pressure (pressure tendency) is intimately connected to vertical motion and system intensification. Falling pressure at the surface indicates rising motion, as air must flow upward to replace diverging air aloft; rapidly falling pressure often precedes severe weather. The omega equation quantifies this relationship and explains why the strongest vertical motion and convection occur in regions of upper-level divergence and positive vorticity advection.
 
+## How It's Best Learned
+Log a barometer every three hours through a storm passage (many phones have one) and note the clouds and rain beside each reading. Convert each fall to mass: 1 hPa is about 10 kg of air removed above every square meter (100 Pa ÷ 9.8 m/s²). Then compare your log with a surface map of three-hour pressure tendencies.
+
+## Common Misconceptions
+- Sinking air pushes down on the surface and lowers the pressure. (Surface pressure is the weight of the whole column. Sinking air comes with convergence aloft, which adds mass and raises surface pressure.)
+- The pressure reading itself tells you what the weather will be. (The trend matters more. A steady fall can signal an approaching or deepening low even while the reading is still high.)
+- Any pressure fall means a storm is forming right overhead. (Part of a fall can come from an existing low moving toward the station, so forecasters separate a system's motion from its deepening.)
+
 ## Questions
 
 ```yaml

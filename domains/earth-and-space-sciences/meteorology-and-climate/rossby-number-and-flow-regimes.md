@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Rossby number (Ro = U/(fL)) measures the relative importance of inertial forces to Coriolis forces. Small Ro (<1) indicates Coriolis dominance (geostrophic flow), while large Ro (>1) means inertia dominates (ageostrophic flow). This dimensionless number determines which physical processes control the motion at different scales.
 
+## How It's Best Learned
+Fill in a table of Ro = U/(fL) with f = 10⁻⁴ s⁻¹. A dust devil (10 m/s, 10 m) gives 10,000; a thunderstorm (10 m/s, 10 km) gives 10; a sea breeze (5 m/s, 50 km) gives 1; a cyclone (10 m/s, 1,000 km) gives 0.1. Then move the cyclone to 10° latitude, where f is about a quarter as large, and watch Ro rise to about 0.4.
+
+## Common Misconceptions
+- Earth's rotation sets the spin direction of tornadoes and draining sinks. (At those scales Ro is huge, so the Coriolis effect is negligible, and both can turn either way.)
+- A Rossby number below 1 means the flow is exactly geostrophic. (Small Ro means geostrophic balance is a good first approximation. The ageostrophic part, roughly Ro times the geostrophic wind, still drives development.)
+- The Rossby number depends only on the size of the system. (It depends on wind speed, size and latitude. A system of the same size and speed has a larger Ro near the equator, where f is small.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +66,7 @@ The Rossby number (Ro = U/(fL)) measures the relative importance of inertial for
 
 - question: "What does each part of the Rossby number formula Ro = U/(fL) represent physically, and why does their ratio determine which forces dominate large-scale atmospheric flow?"
   type: short-answer
-  answer: "U represents the characteristic inertial acceleration scale — the tendency of air to resist deflection and continue moving in a straight line. f × L represents the Coriolis acceleration scale — the magnitude of rotational deflection over the length scale L. Their ratio Ro tells you which effect wins: when Ro ≪ 1, Coriolis forces are much larger than inertial accelerations and the flow is approximately geostrophic; when Ro ≫ 1, inertia dominates and rotation is a negligible perturbation."
+  answer: "U is the characteristic wind speed, L the horizontal length scale and f the Coriolis parameter. The inertial acceleration (the tendency of air to resist deflection and continue moving in a straight line) scales as U²/L, and the Coriolis acceleration scales as fU. Dividing the first by the second gives Ro = U/(fL), and this ratio tells you which effect wins: when Ro ≪ 1, Coriolis forces are much larger than inertial accelerations and the flow is approximately geostrophic; when Ro ≫ 1, inertia dominates and rotation is a negligible perturbation."
   explanation: "The Rossby number is an example of dimensional scaling — expressing physical forces as a dimensionless ratio to immediately identify the dominant physics. The Coriolis parameter f = 2Ω sin(φ) depends on latitude, so the same flow type can have different Ro values at different latitudes. This explains why geostrophic balance is a better approximation at high latitudes (larger f) than near the equator (f → 0), where even large-scale systems can have Ro ≈ 1 and require more complete equations."
 ```
 
@@ -66,7 +74,7 @@ The Rossby number (Ro = U/(fL)) measures the relative importance of inertial for
 
 From your study of the Coriolis effect, you know that Earth's rotation deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, and that this deflection depends on latitude and the speed of the air. From pressure systems and winds, you know that large-scale winds tend toward a balance between the pressure gradient force and the Coriolis force. The **Rossby number** gives you a precise way to determine when that balance holds and when it breaks down.
 
-The Rossby number is defined as **Ro = U / (f × L)**, where U is the characteristic wind speed, f is the Coriolis parameter (which depends on latitude), and L is the characteristic horizontal length scale of the motion. The numerator (U) represents inertial forces — the tendency of air to keep moving in a straight line — while the denominator (f × L) represents the Coriolis force's ability to deflect that motion. The ratio tells you which force wins. When Ro is much less than 1, the Coriolis force dominates, and the flow is approximately **geostrophic** — winds flow nearly parallel to isobars, and the equations of motion simplify dramatically. When Ro is much greater than 1, inertia dominates, and the Coriolis effect is negligible — the flow behaves as if Earth were not rotating.
+The Rossby number is defined as **Ro = U / (f × L)**, where U is the characteristic wind speed, f is the Coriolis parameter (which depends on latitude), and L is the characteristic horizontal length scale of the motion. The ratio compares the inertial acceleration, which scales as U²/L (the tendency of air to keep moving in a straight line), with the Coriolis acceleration, which scales as fU (the Coriolis force's ability to deflect that motion); dividing one by the other gives U/(fL). The ratio tells you which force wins. When Ro is much less than 1, the Coriolis force dominates, and the flow is approximately **geostrophic** — winds flow nearly parallel to isobars, and the equations of motion simplify dramatically. When Ro is much greater than 1, inertia dominates, and the Coriolis effect is negligible — the flow behaves as if Earth were not rotating.
 
 Consider concrete examples. A mid-latitude cyclone has winds of roughly 10–20 m/s, a length scale of about 1,000 km, and f ≈ 10⁻⁴ s⁻¹, giving Ro ≈ 0.1. This confirms that synoptic-scale weather systems are strongly influenced by rotation and approximately geostrophic — which is why geostrophic balance is such a useful starting point for weather analysis. Now consider a tornado: wind speeds of 50–100 m/s over a length scale of perhaps 100 m, giving Ro ≈ 5,000. The Coriolis force is completely irrelevant to tornado dynamics — these are dominated by local pressure gradients and centrifugal effects. A sea breeze (U ≈ 5 m/s, L ≈ 50 km) gives Ro ≈ 1, meaning Coriolis and inertial forces are comparable — the sea breeze is noticeably deflected by rotation over the course of a day but not dominated by it.
 

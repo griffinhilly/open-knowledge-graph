@@ -21,7 +21,16 @@ status: validated
 # Omega Equation and Vertical Motion Diagnosis
 
 ## Core Idea
-The omega equation (ω = dP/dt) relates vertical pressure velocity to the geostrophic flow and static stability. It shows that vertical motion results from horizontal divergence of vorticity (mainly) and horizontal temperature advection. This diagnostic tool allows meteorologists to identify regions of ascent and descent without direct vertical wind measurements.
+The omega equation (ω = dP/dt) relates vertical pressure velocity to the geostrophic flow and static stability. It shows that vertical motion results mainly from the change of vorticity advection with height (differential vorticity advection) and from horizontal temperature advection. This diagnostic tool allows meteorologists to identify regions of ascent and descent without direct vertical wind measurements.
+
+## How It's Best Learned
+Overlay a 500 hPa vorticity map and an 850 hPa temperature-and-wind map from one time. Shade vorticity advection downstream of the trough and warm advection where wind blows from warm toward cold air. Predict ascent where they overlap, then check satellite clouds. To fix the sign, convert ω = −0.3 Pa/s at 500 hPa using w ≈ −ω/(ρg) with ρ ≈ 0.7 kg/m³: about 4 cm/s upward.
+
+## Common Misconceptions
+- Positive ω means rising air. (Rising air moves toward lower pressure, so ω = dp/dt is negative for ascent.)
+- Air rises wherever upper-level vorticity is large. (The forcing is vorticity advection that increases with height, not vorticity itself. Right under the trough axis, where vorticity peaks, the advection is often near zero.)
+- Warm advection forces ascent because warm air is buoyant and floats upward. (The ascent is a balanced response. Rising air cools adiabatically and offsets the advected warming so that thermal wind balance holds; it is not parcel buoyancy.)
+- The omega equation describes thunderstorm updrafts too. (It is a quasi-geostrophic tool for large-scale motion of a few cm/s. Convective updrafts lie far outside its assumptions.)
 
 ## Questions
 
@@ -58,7 +67,7 @@ The omega equation (ω = dP/dt) relates vertical pressure velocity to the geostr
 
 - question: "Using the omega equation's two main forcing terms, explain why precipitation in a mid-latitude cyclone tends to fall ahead of an upper-level trough rather than beneath it or behind it."
   type: short-answer
-  answer: "The two forcings for ascent in the omega equation are (1) differential vorticity advection — positive vorticity advection strengthening with height — and (2) warm air advection. Ahead of an upper-level trough (to the east), the jet stream is transporting high-vorticity air from the trough westward into lower-vorticity air, producing strong positive vorticity advection that increases with height. Simultaneously, the surface low's warm sector advects warm air northward, providing the second ascent forcing. Both forcings combine to drive strong rising motion ahead of the trough, producing clouds and precipitation. Behind the trough (to the west), negative vorticity advection and cold air advection both force descent, producing clear skies."
+  answer: "The two forcings for ascent in the omega equation are (1) differential vorticity advection — positive vorticity advection strengthening with height — and (2) warm air advection. Ahead of an upper-level trough (to the east), the jet stream is transporting high-vorticity air from the trough eastward (downstream) into lower-vorticity air, producing strong positive vorticity advection that increases with height. Simultaneously, the surface low's warm sector advects warm air northward, providing the second ascent forcing. Both forcings combine to drive strong rising motion ahead of the trough, producing clouds and precipitation. Behind the trough (to the west), negative vorticity advection and cold air advection both force descent, producing clear skies."
   explanation: "This explanation transforms the classic weather-map pattern — 'precipitation ahead of the trough, clearing behind' — from an empirical observation into a physically understood consequence of atmospheric dynamics. The omega equation thus converts weather analysis from pattern recognition into causal reasoning. Meteorologists routinely evaluate differential vorticity advection and temperature advection on 500 mb and 850 mb charts to predict where significant vertical motion will occur 12–48 hours ahead, a direct operational application of this diagnostic equation."
 ```
 

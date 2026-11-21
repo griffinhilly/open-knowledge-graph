@@ -23,10 +23,16 @@ status: validated
 # Absolute and Relative Vorticity
 
 ## Core Idea
-Absolute vorticity is the sum of the planet's rotation (planetary vorticity, 2Ω) and the wind's rotation relative to the Earth (relative vorticity). In the Northern Hemisphere, planetary vorticity is always positive, meaning even still air has vorticity due to Earth's rotation. Cyclones have large positive relative vorticity, while anticyclones have negative relative vorticity that can partially cancel planetary vorticity.
+Absolute vorticity is the sum of the planet's rotation (planetary vorticity, f = 2Ω sin φ) and the wind's rotation relative to the Earth (relative vorticity). In the Northern Hemisphere, planetary vorticity is always positive, meaning even still air has vorticity due to Earth's rotation. Cyclones have large positive relative vorticity, while anticyclones have negative relative vorticity that can partially cancel planetary vorticity.
 
 ## How It's Best Learned
-Calculate relative vorticity from wind field divergence using finite differences. Trace how total absolute vorticity changes along a parcel trajectory.
+Calculate relative vorticity (∂v/∂x − ∂u/∂y) from a gridded wind field using finite differences. Trace how total absolute vorticity changes along a parcel trajectory.
+
+## Common Misconceptions
+- Planetary vorticity is the same everywhere, since the whole Earth spins at one rate. (Planetary vorticity is f = 2Ω sin φ, the part of Earth's spin about the local vertical. It is largest at the poles and zero at the equator.)
+- A Northern Hemisphere anticyclone has negative absolute vorticity because it turns clockwise. (Its relative vorticity is negative, but planetary vorticity is positive and in most anticyclones larger in size, so the absolute vorticity stays positive.)
+- Air moving in a straight line has no relative vorticity. (Relative vorticity comes from shear as well as curvature. Straight flow whose speed changes across the stream, as on the flanks of a jet, has relative vorticity.)
+- A parcel's relative vorticity stays the same unless some local force spins it up or down. (When a parcel changes latitude its f changes, and because absolute vorticity is roughly conserved, its relative vorticity changes to compensate.)
 
 ## Questions
 
@@ -64,7 +70,7 @@ Calculate relative vorticity from wind field divergence using finite differences
 - question: "Explain how conservation of absolute vorticity causes air parcels displaced poleward to develop anticyclonic curvature, and how this produces the wavelike Rossby wave pattern in the mid-latitude upper atmosphere."
   type: short-answer
   answer: "When a parcel moves poleward, f increases. To conserve ζ + f, relative vorticity ζ decreases — the parcel acquires anticyclonic (clockwise in the NH) curvature. This curves the flow back equatorward. Once moving equatorward, f decreases and ζ must increase — the parcel acquires cyclonic curvature, turning it poleward again. This oscillation between poleward displacement (anticyclonic response, equatorward turning) and equatorward displacement (cyclonic response, poleward turning) produces the large-scale wave pattern. These planetary waves, known as Rossby waves, propagate westward relative to the mean flow and steer surface weather systems."
-  explanation: "The key is that absolute vorticity conservation makes the atmosphere behave like a restoring-force system: poleward displacement generates the anticyclonic curvature that returns the parcel equatorward, and equatorward displacement generates the cyclonic curvature that returns it poleward. The result is a standing or slowly propagating wave rather than unlimited straight-line motion. The wavelength and propagation speed of Rossby waves depend on the meridional gradient of f (the β effect), which is why they only form in rotating systems and are absent at the equator."
+  explanation: "The key is that absolute vorticity conservation makes the atmosphere behave like a restoring-force system: poleward displacement generates the anticyclonic curvature that returns the parcel equatorward, and equatorward displacement generates the cyclonic curvature that returns it poleward. The result is a standing or slowly propagating wave rather than unlimited straight-line motion. The wavelength and propagation speed of Rossby waves depend on the meridional gradient of f (the β effect), which is why they only form in rotating systems."
 ```
 
 ## Explainer

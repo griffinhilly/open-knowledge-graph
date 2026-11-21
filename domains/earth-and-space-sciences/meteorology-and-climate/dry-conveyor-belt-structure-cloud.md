@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The dry conveyor belt is an airstream that descends from the upper troposphere, wraps around the cyclone's western side, and produces the cloud-free 'dry slot' seen in satellite imagery. It marks the approach of the cold front and represents subsaturated air that prevents cloud formation despite strong ascent nearby. Recognition of the dry slot in satellite imagery is crucial for cyclone analysis and forecasting.
 
+## How It's Best Learned
+Put a water vapor image of a mature cyclone beside its surface analysis and trace all three conveyor belts, ending with the dry airstream that descends into the dark slot behind the cold front. Then follow a parcel down 3 km: it warms about 30°C with no vapor added, so its relative humidity collapses. Step through a day of images to watch the slot evolve.
+
+## Common Misconceptions
+- Air in the dry slot is dry because it rained out its moisture on the way down. (It starts with very little vapor because it comes from cold upper levels. Warming by compression as it sinks lowers its relative humidity without removing any water.)
+- The dry slot is a quiet region with no weather. (Along its leading edge, where it meets the moist ascending air, there can be strong gusts, rapid pressure changes and embedded convection.)
+- The dry conveyor belt is a low-level airstream that sweeps dry air in from the west. (It begins in the upper troposphere or lower stratosphere and descends as it wraps around the cyclone.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ The dry conveyor belt is an airstream that descends from the upper troposphere, 
 - question: "The dry conveyor belt originates in the upper troposphere or lower stratosphere, where temperatures are so cold that absolute moisture content is extremely low even before any descent begins."
   type: true-false
   answer: true
-  explanation: "This is the first half of the two-part explanation for why the dry slot is cloud-free. The upper troposphere at typical DCB altitudes (roughly 300–500 hPa) has temperatures well below −30°C, and cold air's saturation vapor pressure is very low. The actual water vapor mixing ratio in this air is therefore tiny — the air is intrinsically dry by virtue of its high-altitude origin, before any descent occurs. Descent then amplifies this dryness by warming the air adiabatically, lowering relative humidity further. This is distinct from boundary-layer dry slots caused by surface processes."
+  explanation: "This is the first half of the two-part explanation for why the dry slot is cloud-free. The upper troposphere at typical DCB altitudes (roughly 300–500 hPa) has temperatures of roughly −20°C to −50°C, and cold air's saturation vapor pressure is very low. The actual water vapor mixing ratio in this air is therefore tiny — the air is intrinsically dry by virtue of its high-altitude origin, before any descent occurs. Descent then amplifies this dryness by warming the air adiabatically, lowering relative humidity further. This is distinct from boundary-layer dry slots caused by surface processes."
 
 - question: "Explain the two-part reason why air in the dry conveyor belt is so dry that it suppresses cloud formation, even though it is descending into a vigorous cyclone environment."
   type: short-answer

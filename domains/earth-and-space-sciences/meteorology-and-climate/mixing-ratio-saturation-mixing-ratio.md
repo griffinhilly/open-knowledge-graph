@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Mixing ratio is the mass of water vapor per unit mass of dry air, independent of pressure (unlike relative humidity). Saturation mixing ratio is the maximum mixing ratio air can hold at a given temperature and pressure. Comparing actual to saturation mixing ratio gives relative humidity, essential for understanding convective instability and cloud formation.
 
+## How It's Best Learned
+Read both values off a Skew-T for air at 1000 hPa with T = 30°C and Td = 20°C. The mixing-ratio line through the temperature gives a saturation value near 27 g/kg; the line through the dew point gives the actual value, about 15 g/kg, so RH is about 55%. Lift the parcel and watch the actual value stay put while the saturation value falls to meet it at the LCL.
+
+## Common Misconceptions
+- Relative humidity tells you how much water vapor the air contains. (It compares actual to saturation mixing ratio. Saturated air at 0°C holds less vapor than desert air at 40°C and 20% relative humidity.)
+- An unsaturated parcel's mixing ratio drops as it rises, because the air spreads out. (Expansion changes volume and density, not the ratio of vapor mass to dry-air mass. The mixing ratio stays fixed until condensation or mixing changes it.)
+- Saturation mixing ratio depends only on temperature. (Temperature dominates, but pressure matters too. At the same temperature, lower pressure gives a higher saturation mixing ratio.)
+
 ## Questions
 
 ```yaml

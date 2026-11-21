@@ -34,6 +34,11 @@ Extratropical cyclones develop through baroclinic instability along temperature 
 ## How It's Best Learned
 Analyze satellite and surface analysis maps to identify cyclone structure, track pressure evolution, and predict deepening. Use conceptual models like the Norwegian cyclone model.
 
+## Common Misconceptions
+- An extratropical cyclone is a weak version of a hurricane. (It runs on horizontal temperature contrasts rather than warm ocean water, and it has fronts, which hurricanes lack. Strong ones can bring hurricane-force winds over a wider area.)
+- The worst weather sits at the low-pressure center marked L. (Much of the cloud and precipitation lies along the fronts and in the broad band ahead of the warm front, well away from the center.)
+- The warm front and cold front are two separate systems that happen to meet. (Both belong to one circulation. In the Northern Hemisphere, the cyclone's counterclockwise flow pulls warm air poleward on its east side and cold air equatorward on its west side, forming both fronts.)
+
 ## Questions
 
 ```yaml
@@ -53,9 +58,9 @@ Analyze satellite and surface analysis maps to identify cyclone structure, track
     - "Sudden heavy convective showers followed by rapid clearing as the frontal boundary passes"
     - "A gradual transition from high cirrus clouds to thickening altostratus and nimbostratus, with steady prolonged precipitation spreading hundreds of kilometers ahead of the surface front"
     - "Clear skies, because the advancing warm air mass pushes existing cloud cover away ahead of it"
-    - "A narrow squall line of thunderstorms, similar to the weather found immediately behind a cold front"
+    - "A narrow squall line of thunderstorms, similar to the weather found along a cold front"
   answer: 1
-  explanation: "Warm fronts have a very gentle slope — warm air glides gradually upward over retreating cold air across a zone hundreds of kilometers wide. This gradual ascent produces a predictable cloud sequence from top to bottom of the ascending air: high cirrus first (ice crystals at altitude), then cirrostratus, altostratus, and finally nimbostratus near the surface, with steady rain or snow extending far ahead of the surface front position. This is the textbook warm front signature. The sharper, narrower squall lines occur behind cold fronts, where the steeper frontal slope drives more vigorous convective overturning."
+  explanation: "Warm fronts have a very gentle slope — warm air glides gradually upward over retreating cold air across a zone hundreds of kilometers wide. This gradual ascent produces a predictable cloud sequence from top to bottom of the ascending air: high cirrus first (ice crystals at altitude), then cirrostratus, altostratus, and finally nimbostratus near the surface, with steady rain or snow extending far ahead of the surface front position. This is the textbook warm front signature. The sharper, narrower squall lines occur along or ahead of cold fronts, where the steeper frontal slope drives more vigorous convective overturning."
 
 - question: "Extratropical cyclones derive their energy from horizontal temperature contrasts between air masses, not from warm ocean surface temperatures."
   type: true-false
@@ -81,4 +86,4 @@ The classic life cycle follows the **Norwegian cyclone model**, developed in the
 
 During the **mature stage**, the cyclone reaches its lowest central pressure. Between the warm and cold fronts lies the **warm sector** — a wedge of warm, moist air at the surface. The cold front typically moves faster than the warm front, gradually narrowing the warm sector. When the cold front catches the warm front, the warm air is lifted entirely off the surface, producing an **occluded front**. This marks the beginning of the decay stage: without warm air at the surface feeding energy into the system, the temperature contrast weakens and the cyclone fills (pressure rises) over the next few days.
 
-The three-dimensional structure of these systems is what produces organized weather patterns. Ahead of the warm front, warm air glides upward over a gently sloping cold air mass, producing a characteristic sequence of clouds — high cirrus first, then thickening to altostratus and finally nimbostratus, with steady precipitation spreading hundreds of kilometers ahead of the surface front. Behind the cold front, the steep slope of advancing cold air produces a narrower but more intense band of convective showers. Extratropical cyclones are the atmosphere's primary mechanism for transporting heat from lower to higher latitudes, and their predictable structure is the foundation of mid-latitude weather forecasting.
+The three-dimensional structure of these systems is what produces organized weather patterns. Ahead of the warm front, warm air glides upward over a gently sloping cold air mass, producing a characteristic sequence of clouds — high cirrus first, then thickening to altostratus and finally nimbostratus, with steady precipitation spreading hundreds of kilometers ahead of the surface front. Along and just ahead of the cold front, the steep slope of advancing cold air produces a narrower but more intense band of convective showers. Extratropical cyclones are the atmosphere's primary mechanism for transporting heat from lower to higher latitudes, and their predictable structure is the foundation of mid-latitude weather forecasting.

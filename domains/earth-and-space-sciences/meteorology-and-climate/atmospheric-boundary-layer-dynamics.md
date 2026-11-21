@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 The lowest ~1-2 km of atmosphere (the boundary layer) experiences strong surface friction that disrupts geostrophic balance. Within this layer, wind changes both speed and direction with height in a pattern called the Ekman spiral, with surface winds directed 20-30° toward the low-pressure side of the geostrophic wind. Turbulent mixing in the boundary layer redistributes heat and moisture vertically, affecting convection and weather development.
 
+## How It's Best Learned
+Draw the force balance for surface air: pressure gradient force, Coriolis force at right angles to the wind, and friction opposite the wind. Show that slowing the wind shrinks Coriolis, so the wind must cross isobars toward low pressure. Then plot wind vectors from several heights in one sounding as a hodograph and watch them turn and lengthen toward the geostrophic wind.
+
+## Common Misconceptions
+- Friction weakens the pressure gradient force, and that is why surface winds turn toward low pressure. (Friction acts on the wind. A slower wind means a weaker Coriolis force, and the unchanged pressure gradient force then turns the flow toward low pressure.)
+- The boundary layer is a fixed slab about 1–2 km deep. (Its depth follows the day. Afternoon heating can mix it to a kilometer or more, while on a clear night over land it can shrink to a few hundred meters.)
+- Strong turbulence in the boundary layer just means strong wind. (Turbulence is the eddy motion that carries heat, moisture and momentum up and down. A hot afternoon with light winds can still have vigorous convective mixing.)
+- Surface winds blow straight across the isobars from high to low pressure. (They cross at an angle, a few tens of degrees, so most of the flow still runs along the isobars.)
+
 ## Questions
 
 ```yaml

@@ -24,10 +24,15 @@ status: validated
 # Cold Front Structure and Dynamics
 
 ## Core Idea
-A cold front is a steep density discontinuity where cold air mass is actively replacing warm air, tilting backward with height due to wind shear. Cold fronts move faster than warm fronts and produce sharp pressure falls, convective precipitation, and temperature drops in their wake. The slope and speed of a cold front depend on the temperature contrast and wind shear across the boundary.
+A cold front is a steep density discontinuity where cold air mass is actively replacing warm air, tilting backward with height due to wind shear. Cold fronts move faster than warm fronts and produce a pressure trough, convective precipitation, and sharp pressure rises and temperature drops in their wake. The slope and speed of a cold front depend on the temperature contrast and wind shear across the boundary.
 
 ## How It's Best Learned
 Study cold front passage on surface analysis and satellite imagery. Compare surface winds, pressure, temperature, and dew point across the boundary.
+
+## Common Misconceptions
+- The cold front line marks the coldest air. (The front is the leading edge of the cold air mass. The coldest air usually lies well behind it.)
+- The advancing cold air climbs up over the warm air like a ramp. (Cold air is denser, so it stays low and wedges under the warm air. The warm air is the air that gets lifted, and the frontal surface slopes back over the cold side.)
+- Every cold front brings thunderstorms. (Storms need moisture and instability in the warm air ahead. A front moving into dry, stable air may bring only a wind shift and cooler temperatures.)
 
 ## Questions
 
@@ -64,8 +69,8 @@ Study cold front passage on surface analysis and satellite imagery. Compare surf
 
 - question: "Why does a cold front tilt backward (toward the cold air side) with height rather than being oriented vertically?"
   type: short-answer
-  answer: "Cold air is denser than warm air, so it resists upward displacement and hugs the surface. As the cold air mass advances, friction slows the air near the ground relative to the air above, causing the frontal surface to slope backward over the cold air — the surface front position leads the upper-level frontal position. Wind shear between the two air masses further modifies this tilt. The slope reflects the balance between the horizontal density contrast driving the front forward and friction effects that lag the surface boundary behind the upper-level boundary."
-  explanation: "A vertical cold front would require cold air to advance at the same speed at all altitudes, but surface friction prevents this. The tilted wedge structure means the cold air undercuts the warm air mass, which is also why lifting (and precipitation) is concentrated at the frontal boundary rather than spread far ahead of it."
+  answer: "Cold air is denser than warm air, so it resists upward displacement and hugs the surface. The advancing cold air therefore forms a wedge beneath the warm air, and the frontal surface slopes backward over the cold air — the surface front position leads the upper-level frontal position. On the rotating Earth, the slope is set by the balance between the temperature contrast, the Coriolis force and the wind shear across the front. Surface friction mainly slows the cold air at the ground, which steepens the front's leading edge."
+  explanation: "A vertical boundary between cold and warm air cannot stay in balance: the denser cold air spreads out beneath the lighter warm air, so the boundary leans back over the cold side. The tilted wedge structure means the cold air undercuts the warm air mass, which is also why lifting (and precipitation) is concentrated at the frontal boundary rather than spread far ahead of it."
 ```
 
 ## Explainer

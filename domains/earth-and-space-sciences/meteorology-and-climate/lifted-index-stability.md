@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The Lifted Index (LI) is the temperature difference between a lifted parcel at 500 hPa and the environment at that level; negative values indicate instability. LI values classify stability: stable (LI > 0), weakly unstable (−2 to 0), unstable (−6 to −2), and very unstable (< −6). Unlike CAPE, LI is a single-point diagnostic that gives a quick snapshot of stability at a key height.
 
+## How It's Best Learned
+On a Skew-T, lift a near-surface parcel along the dry adiabat to its LCL, then along the moist adiabat to 500 hPa. Subtract its temperature from the environment's: an environment at −10°C and a parcel at −5°C give LI = −10 − (−5) = −5, unstable. Then repeat on a sounding with a strong cap near 700 hPa and see what the LI misses.
+
+## Common Misconceptions
+- A positive LI means the air is unstable, since a bigger number means more energy. (LI is environment minus parcel. A positive value means the parcel arrives colder than its surroundings, so the air is stable.)
+- A strongly negative LI guarantees thunderstorms. (The LI ignores whether a cap below 500 hPa will stop parcels and whether anything will lift them in the first place.)
+- The LI measures instability through the whole column. (It compares temperatures at a single level, so buoyancy concentrated well above or below 500 hPa can be missed. CAPE integrates over the full depth.)
+
 ## Questions
 
 ```yaml

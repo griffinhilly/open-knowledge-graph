@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A temperature inversion is an abnormal atmospheric layer where temperature increases with altitude, creating a strong stable layer that suppresses vertical motion. Inversions form through radiative cooling (ground-based), warm air advection over cooler surfaces, or subsidence in high-pressure systems. They trap pollutants and moisture, leading to smog and reduced visibility in the boundary layer.
 
+## How It's Best Learned
+Plot a night sounding on a temperature-height chart: 5°C at the ground, 12°C at 200 m. Lift a surface parcel along the dry adiabat, about 10°C per km, so it reaches 200 m near 3°C, about 9°C colder than its surroundings. Then compare radiation, subsidence and frontal inversions side by side by height, time of day and weather.
+
+## Common Misconceptions
+- An inversion is a layer of cold air. (An inversion is defined by temperature rising with height. The air in it is warmer than the air just below, even when both are cold.)
+- Inversions happen only at night. (Radiation inversions form mainly at night, but subsidence inversions under high pressure can last for days, and frontal inversions form wherever warm air rides over cold air.)
+- Any stable layer is an inversion. (A layer can be stable while temperature still falls with height, as long as it falls more slowly than a rising parcel cools. An inversion is the extreme case where temperature rises.)
+- The warm layer traps air by pressing down on it because it is heavy. (The warm air is less dense than the cool air below. A parcel rising into it is cooler and denser than its new surroundings, so buoyancy pushes it back down.)
+
 ## Questions
 
 ```yaml

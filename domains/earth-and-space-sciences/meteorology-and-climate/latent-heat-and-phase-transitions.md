@@ -33,7 +33,16 @@ status: validated
 # Latent Heat and Water Phase Transitions
 
 ## Core Idea
-The energy required to change water between phases (vaporization ~2,500 kJ/kg, melting ~334 kJ/kg) is enormous compared to sensible heat. Evaporation from ocean and land surfaces cools the surface while transferring energy to water vapor; when vapor condenses, this latent heat is released to the atmosphere, fueling convection. This energy transfer is the primary driver of atmospheric circulation and the most important energy source for tropical cyclones.
+The energy required to change water between phases (vaporization ~2,500 kJ/kg, melting ~334 kJ/kg) is enormous compared to sensible heat. Evaporation from ocean and land surfaces cools the surface while transferring energy to water vapor; when vapor condenses, this latent heat is released to the atmosphere, fueling convection. This energy transfer is a major driver of atmospheric circulation and the most important energy source for tropical cyclones.
+
+## How It's Best Learned
+Work one comparison first. Condensing 1 kg of vapor releases about 2,500 kJ, and air needs about 1 kJ per kg per °C, so that heat could warm roughly 2,500 kg of air by 1°C. Then sort the six phase changes into those that absorb energy and those that release it. Finally, trace energy from ocean evaporation to condensation in a cloud.
+
+## Common Misconceptions
+- Water vapor at the same temperature as dry air carries no extra energy. (The vapor holds the latent heat that went into evaporating it. A thermometer cannot see that energy until the vapor condenses and releases it.)
+- Condensation cools the air, just as evaporation does. (The two are opposites. Evaporation absorbs heat and cools its surroundings, while condensation releases heat and warms them.)
+- Water has to reach 100°C to become vapor. (Evaporation goes on at any temperature, from a cool lake or a wet sidewalk. Boiling is the special case where vapor bubbles form throughout the liquid.)
+- Melting ice takes about as much energy as evaporating water. (Melting takes about 334 kJ/kg, less than a seventh of the roughly 2,500 kJ/kg needed for evaporation.)
 
 ## Questions
 

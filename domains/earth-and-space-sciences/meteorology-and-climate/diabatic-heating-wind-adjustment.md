@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 When condensation releases latent heat in a cyclone, the atmosphere cannot remain in geostrophic balance. The heating creates a wind imbalance (divergence aloft, convergence below) that must be adjusted through ageostrophic circulation, which accelerates the cyclone's intensification. This diabatic-dynamic feedback is central to rapid deepening and explains why the heaviest rain regions correspond to the strongest intensification.
 
+## How It's Best Learned
+Sketch an air column with heating that peaks at mid-levels. Mark the heated layer thickening, heights rising above it, outflow aloft, falling surface pressure and inflow at the ground. Then add the PV pattern: a positive anomaly below the heating peak and a negative one above. Finish by comparing a cyclone's precipitation map with its map of surface pressure falls.
+
+## Common Misconceptions
+- Latent heat warms the column, and warm air means high pressure, so heating should weaken a low. (Heating raises heights aloft and drives outflow there. The loss of mass from the column lowers the surface pressure and deepens the low.)
+- Heavy rain is just a product of the cyclone and does not change it. (Latent heating feeds back on the circulation through outflow aloft, inflow below and low-level PV production.)
+- Heating creates the most PV right at the level of strongest heating. (PV grows where heating increases with height, which is below the heating peak. Above the peak, where heating decreases with height, PV is destroyed.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ When condensation releases latent heat in a cyclone, the atmosphere cannot remai
     - "At exactly 5 km, at the level of maximum heating"
     - "Uniformly throughout the troposphere, as heating affects the entire column"
   answer: 1
-  explanation: "PV is generated below the level of maximum diabatic heating and destroyed above it. This follows from the PV equation: diabatic heating creates a vertical gradient of heating that acts as a source of cyclonic vorticity below the heating maximum (where warm air is still rising and compressing vortex tubes) and as a sink above (where divergence is destroying PV). The low-level PV anomaly produced below the heating level amplifies the cyclonic circulation in the lower troposphere, directly deepening the surface low. This is why bomb cyclones — which are associated with copious latent heat release — develop intense surface circulations."
+  explanation: "PV is generated below the level of maximum diabatic heating and destroyed above it. This follows from the PV equation: diabatic heating creates a vertical gradient of heating that acts as a source of cyclonic vorticity below the heating maximum (where inflowing air converges and stretches vortex tubes) and as a sink above (where divergence is destroying PV). The low-level PV anomaly produced below the heating level amplifies the cyclonic circulation in the lower troposphere, directly deepening the surface low. This is why bomb cyclones — which are associated with copious latent heat release — develop intense surface circulations."
 
 - question: "During rapid cyclone intensification driven by diabatic heating, the atmosphere temporarily departs from geostrophic balance."
   type: true-false

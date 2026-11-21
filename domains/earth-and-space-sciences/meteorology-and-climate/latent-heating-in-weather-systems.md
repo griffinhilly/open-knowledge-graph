@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Latent heat released during condensation (about 2,500 kJ/kg) is the primary energy source driving weather systems from thunderstorms to tropical cyclones. This heating warms the air, reducing its density and strengthening updrafts, which further enhances moisture convergence and condensation in a positive feedback. Tropical cyclones are fueled almost entirely by latent heat release and cannot form over cold water; their intensity is directly related to the amount of latent heat energy available.
 
+## How It's Best Learned
+On a Skew-T, lift two parcels with the same surface temperature, one dry and one humid. Above its LCL the humid parcel follows the moist adiabat and reaches 500 hPa much warmer than the dry one; that gap is latent heating. Then draw the feedback loop as a cycle and mark where cold water or dry air breaks it.
+
+## Common Misconceptions
+- Latent heat is new energy that a storm creates. (It was absorbed when the water evaporated, often far from the storm, and is carried in as vapor until condensation releases it.)
+- Warm water is all a hurricane needs. (Sea surface temperatures above about 26.5°C are needed but not enough. A storm also needs a starting disturbance, weak vertical wind shear, moist air aloft and enough distance from the equator.)
+- Latent heating matters only in tropical storms. (It also speeds the deepening of mid-latitude cyclones, which is why one that draws on moist ocean air can strengthen faster than one over dry land.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ Latent heat released during condensation (about 2,500 kJ/kg) is the primary ener
   answer: true
   explanation: "This is a real and important distinction. Extratropical (mid-latitude) cyclones are primarily driven by baroclinic instability — temperature contrasts between polar and tropical air create available potential energy that drives storm development. Latent heat contributes significantly (especially along frontal boundaries) but is not the dominant energy source. Tropical cyclones, by contrast, derive essentially all their energy from latent heat in the eyewall — they have no baroclinic temperature contrast to exploit. This is why tropical cyclones weaken immediately over cool water while extratropical cyclones can continue developing without warm ocean access."
 
-- question: "A thunderstorm releases far less total energy than a tropical cyclone because thunderstorms are smaller and shorter-lived systems."
+- question: "Thunderstorms and tropical cyclones run on fundamentally different energy sources, which is why a thunderstorm releases far less total energy."
   type: true-false
   answer: false
   explanation: "A single large thunderstorm complex can release energy equivalent to a small nuclear weapon over its lifetime. Tropical cyclones release enormous energy over days and hundreds of kilometers, so their total energy release is larger — but the energy mechanism is the same: latent heat from condensing water vapor. The key insight is that latent heat powers ALL significant atmospheric convection. The difference between a thunderstorm and a tropical cyclone is scale and organization, not the underlying energy source. Both are running on the same fuel."

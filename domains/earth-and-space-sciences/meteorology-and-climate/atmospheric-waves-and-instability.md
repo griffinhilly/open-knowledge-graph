@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 The atmosphere supports wave-like disturbances including Rossby waves (which owe their existence to Earth's rotation and meridional variation of the Coriolis parameter) and gravity waves (driven by buoyancy). Large-amplitude Rossby waves can become unstable and break down into smaller-scale eddies and weather systems. These waves are the primary mechanism for mid-latitude weather variability on timescales from days to weeks and connect surface weather to upper-atmospheric patterns.
 
+## How It's Best Learned
+Displace one parcel north from a straight westerly flow and apply ζ + f ≈ constant: f grows, so ζ turns negative and the parcel curves back south, overshoots, and turns north again. Repeat with a parcel pushed up in a stable layer to see the buoyancy restoring force. Then follow the troughs and ridges on a week of 500 hPa maps.
+
+## Common Misconceptions
+- Rossby waves and gravity waves are the same kind of wave at different sizes. (They have different restoring forces. Rossby waves depend on the change of the Coriolis parameter with latitude, and gravity waves depend on buoyancy in stable air.)
+- Air pushed poleward picks up cyclonic spin because the Coriolis effect is stronger there. (With absolute vorticity roughly conserved, the larger f at higher latitude makes relative vorticity drop. The parcel turns anticyclonically, and that curvature sends it back toward the equator.)
+- Rossby waves travel eastward on their own, like the storms they steer. (Relative to the mean flow they propagate westward. They drift east on a map when the westerlies carry them faster than that, and very long waves can stall or move west.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ The atmosphere supports wave-like disturbances including Rossby waves (which owe
     - "Pressure gradient forces from surface high and low pressure systems"
     - "Centrifugal forces arising from the curvature of airflow around the Earth"
   answer: 1
-  explanation: "Rossby waves exist because the Coriolis parameter f = 2Ω sin(latitude) increases with latitude. Air displaced northward gains relative cyclonic vorticity (the planet's vorticity is larger there), which deflects it back southward; displaced southward it loses vorticity and curves back northward. This beta effect is the restoring force. Buoyancy is the restoring force for gravity waves — a different class of atmospheric wave with much smaller scale and shorter period."
+  explanation: "Rossby waves exist because the Coriolis parameter f = 2Ω sin(latitude) increases with latitude. Air displaced northward moves to where planetary vorticity is larger, so to conserve absolute vorticity it gains anticyclonic relative vorticity, which turns it back southward; displaced southward it gains cyclonic relative vorticity and curves back northward. This beta effect is the restoring force. Buoyancy is the restoring force for gravity waves — a different class of atmospheric wave with much smaller scale and shorter period."
 
 - question: "A forecaster observes large-amplitude Rossby waves with very slow eastward propagation locked over a continent. What should they predict for near-term surface weather?"
   type: multiple-choice

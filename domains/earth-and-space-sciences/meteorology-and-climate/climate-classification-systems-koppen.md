@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Climate classification systems categorize Earth's climates based on temperature and precipitation patterns, with Köppen-Geiger being the most widely used. Categories include tropical (hot year-round), dry (limited precipitation), temperate (warm/cool seasons), cold (cold winters), and polar (permanent ice). These systems reveal spatial patterns of global climate and are used to assess climate change impacts on ecosystems.
 
+## How It's Best Learned
+Classify real station climographs letter by letter. Take a station with ample rain in every month, a coldest month of 5°C and a warmest of 27°C. It is not dry, so the coldest month gives C, the lack of a dry season gives f, and a warmest month above 22°C gives a: Cfa. Then check your codes against a world biome map.
+
+## Common Misconceptions
+- C stands for cold. (C is the temperate group, with the coldest month between 0°C and 18°C. The group with freezing winters and warm summers is D.)
+- A dry climate is just a place with little rain. (Köppen compares precipitation with a temperature-based dryness threshold, so the same rainfall can count as dry in a hot place and humid in a cool one.)
+- Köppen zones are fixed lines on the map. (They come from thresholds applied to long-term averages, so they shift when the climate changes or when a different period of data is used.)
+- A C climate, with its coldest month above 0°C, never has freezing weather. (The code summarizes monthly averages over many years. A Cfa city can still have freezing nights in winter.)
+
 ## Questions
 
 ```yaml

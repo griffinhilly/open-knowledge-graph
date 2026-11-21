@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Wind carries water vapor and other atmospheric properties horizontally in a process called advection. Warm, moist advection occurs when winds bring warm, humid air toward a location, often triggering convection and precipitation; cold, dry advection suppresses convection. Large-scale atmospheric circulation transports moisture from tropical oceans toward poles and from oceans over land, sustaining the hydrological cycle and determining where and how much precipitation falls.
 
+## How It's Best Learned
+Draw a box with a 10 m/s wind blowing through it. Air entering carries 14 g/kg and air leaving carries 8 g/kg, so the flux in (140 units) exceeds the flux out (80 units). The extra 60 units is moisture convergence, the supply that can feed rain inside the box. Then trace an atmospheric river on a map of integrated vapor transport.
+
+## Common Misconceptions
+- A strong wind delivers lots of moisture. (Moisture flux is wind speed times moisture content, so a gentle flow of humid air can deliver more than a fast flow of dry air.)
+- Humid air arriving means it will rain. (Rain also needs lifting and sustained moisture convergence. Humid air can sit under a stable layer for days without rain.)
+- Advection means air moving up and down. (In weather analysis, advection usually means transport by the horizontal wind. Rising and sinking motion is treated separately.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ Wind carries water vapor and other atmospheric properties horizontally in a proc
   options:
     - "Air mass A, because higher wind speed always dominates moisture transport"
     - "Air mass B, because the moisture content is more than twice as high, outweighing the lower wind speed"
-    - "They transport equal amounts, since 20 × 5 = 100 and 10 × 14 = 140 — wait, B transports more"
+    - "They transport equal amounts, since the faster wind of A offsets the higher moisture content of B"
     - "Air mass A, because dry air at high speed carries more latent heat"
   answer: 1
   explanation: "Moisture flux is the product of wind speed and moisture content. Air mass A: 20 × 5 = 100 units. Air mass B: 10 × 14 = 140 units. Air mass B transports 40% more moisture despite lower wind speed. This illustrates the key principle: both factors — wind speed (the belt) and moisture content (the cargo) — must be considered together. A gentle wind carrying very humid tropical air can exceed a fast wind carrying dry continental air."
@@ -57,7 +65,7 @@ Wind carries water vapor and other atmospheric properties horizontally in a proc
 - question: "Warm advection — the transport of warmer air into a region by the wind — usually increases precipitation at the destination because warm air holds more water vapor."
   type: true-false
   answer: false
-  explanation: "Warm advection increases the *capacity* to hold moisture, but precipitation requires more than capacity — it requires moisture convergence (more water vapor flowing in than flowing out), a lifting mechanism, and actual condensation. Warm advection can even suppress precipitation if it creates a stable, subsiding air mass. For example, warm anticyclonic advection often brings clear skies, not rain. The necessary condition for sustained precipitation is moisture convergence, not simply the presence of warm or moist air."
+  explanation: "Warm advection increases the *capacity* to hold moisture, but precipitation requires more than capacity — it requires moisture convergence (more water vapor flowing in than flowing out), a lifting mechanism, and actual condensation. Warm advection aloft can even suppress convection by building a stable layer (a cap) over cooler surface air. The necessary condition for sustained precipitation is moisture convergence, not simply the presence of warm or moist air."
 
 - question: "Moisture convergence — a region where more water vapor flows in than flows out — is a necessary condition for sustained precipitation."
   type: true-false
@@ -72,7 +80,7 @@ Wind carries water vapor and other atmospheric properties horizontally in a proc
 
 ## Explainer
 
-From your understanding of pressure systems and winds, you know that air moves in response to pressure gradients, deflected by the Coriolis force into the familiar patterns of cyclones, anticyclones, and prevailing wind belts. From the water cycle, you know that the atmosphere carries water vapor evaporated from surfaces and eventually returns it as precipitation. **Moisture transport** connects these ideas: the wind doesn't just move air — it moves the water vapor dissolved in that air, and where that moisture goes determines where rain and snow will fall.
+From your understanding of pressure systems and winds, you know that air moves in response to pressure gradients, deflected by the Coriolis force into the familiar patterns of cyclones, anticyclones, and prevailing wind belts. From the water cycle, you know that the atmosphere carries water vapor evaporated from surfaces and eventually returns it as precipitation. **Moisture transport** connects these ideas: the wind doesn't just move air — it moves the water vapor mixed into that air, and where that moisture goes determines where rain and snow will fall.
 
 **Advection** is the horizontal transport of any atmospheric property by the wind. When meteorologists say "warm advection," they mean the wind is carrying warmer air into a region; "moisture advection" means the wind is carrying more humid air in. The amount of moisture transported depends on two factors: the wind speed and the moisture content of the air (its mixing ratio or specific humidity). You can think of it as a conveyor belt: the wind is the belt, and the water vapor is the cargo. A strong wind carrying dry air may transport less moisture than a gentle wind carrying very humid tropical air — both the belt speed and the cargo load matter.
 

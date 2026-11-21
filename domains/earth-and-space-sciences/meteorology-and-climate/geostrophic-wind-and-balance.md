@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 In the free atmosphere away from surface friction, wind direction is determined by balance between the pressure gradient force (pushing toward low pressure) and the Coriolis force (deflecting moving air). This geostrophic balance results in wind flowing parallel to pressure contours, with speed proportional to the pressure gradient. The geostrophic approximation is excellent for mid-latitude weather systems and explains why high-pressure systems have clockwise flow in the Northern Hemisphere.
 
+## How It's Best Learned
+Compute one geostrophic wind by hand. With a 4 hPa change over 200 km, air density 1.2 kg/m³ and f = 1.0 × 10⁻⁴ s⁻¹ near 45°, V_g = (400 Pa ÷ 200,000 m) ÷ (1.2 × 1.0 × 10⁻⁴) ≈ 17 m/s. Halve the isobar spacing and the speed doubles. Move the same gradient to 20° latitude and it roughly doubles again.
+
+## Common Misconceptions
+- Wind blows straight from high pressure to low pressure. (Above the friction layer, the Coriolis force turns the flow until it runs parallel to the isobars, with low pressure on the left in the Northern Hemisphere.)
+- The Coriolis force speeds up or slows down the wind. (It acts at right angles to the motion, so it changes the wind's direction but not its speed.)
+- A weaker Coriolis force at low latitudes means a weaker geostrophic wind. (For the same pressure gradient, a smaller f gives a faster geostrophic wind. Close to the equator the balance itself breaks down.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The LCL is the height where a parcel lifted dry adiabatically reaches saturation. It represents the cloud base height for rising air parcels and can be estimated from surface temperature and dew point. The LCL increases with decreasing initial moisture (larger T-Td spread) and is important for estimating cloud heights and understanding convective cloud structure.
 
+## How It's Best Learned
+Estimate a cloud base, then check it graphically. With T = 24°C and Td = 8°C, the spread is 16°C, so the LCL is about 125 × 16 = 2,000 m. On a Skew-T, follow the dry adiabat up from the temperature and the mixing-ratio line up from the dew point; they cross at the LCL. Compare your estimates with the bases of real afternoon cumulus.
+
+## Common Misconceptions
+- A rising parcel's dew point stays fixed. (It falls about 2°C per km as the parcel expands, much more slowly than its temperature, which is why the two meet.)
+- More humid air makes higher clouds. (Humid air has a smaller temperature-dew point spread, saturates sooner and gives a lower cloud base.)
+- The LCL is where a parcel becomes warmer than the air around it. (That is the level of free convection. The LCL is where the parcel reaches its own dew point, whatever the environment is doing.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ The LCL is the height where a parcel lifted dry adiabatically reaches saturation
 
 - question: "Why do low-LCL environments (small temperature-dew point spreads) tend to be associated with greater tornado potential in severe weather forecasting?"
   type: short-answer
-  answer: "A low LCL means cloud base is close to the ground, which implies a deep, moist boundary layer with high relative humidity near the surface. In tornadic supercell thunderstorms, tornadoes develop when a rotating updraft stretches and intensifies near the ground. A low cloud base means this rotation can be stretched over a longer vertical column within the boundary layer — the distance between the surface and cloud base is where the stretching is most intense. Additionally, high moisture near the surface means the air can sustain the updraft with less entrainment of drier air. The LCL height is thus used as a quick proxy for the moisture depth available to support low-level rotation and tornado development."
+  answer: "A low LCL means cloud base is close to the ground, which implies a deep, moist boundary layer with high relative humidity near the surface. In tornadic supercell thunderstorms, tornadoes develop when a rotating updraft stretches and intensifies near the ground. With moist air below a low cloud base, falling rain causes less evaporative cooling, so the storm's downdrafts and outflow (including the rear-flank downdraft) stay less cold and less stable. The updraft can then draw in this near-surface air and stretch its rotation. Additionally, high moisture near the surface means the air can sustain the updraft with less entrainment of drier air. The LCL height is thus used as a quick proxy for the moisture depth available to support low-level rotation and tornado development."
   explanation: "The LCL is much more than a cloud base estimator — in severe convective weather, it connects surface moisture to the likelihood of the most dangerous storm hazards. Operational forecasters routinely check LCL height (often seeking values below 1000 m for tornado watches) alongside CAPE and wind shear. The LCL's role as the gateway to moist adiabatic ascent means it is the starting point for all calculations of convective instability, making it foundational to both routine cloud forecasting and severe weather prediction."
 ```
 

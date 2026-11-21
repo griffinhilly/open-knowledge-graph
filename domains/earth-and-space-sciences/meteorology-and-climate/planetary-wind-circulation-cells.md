@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Three primary circulation cells organize atmospheric winds: the tropical Hadley cell (equator to 30° lat, driven by differential solar heating), the mid-latitude Ferrel cell (30° to 60°, driven by baroclinic eddies), and the polar cell (60° to pole, driven by pole-equator temperature gradient). The Coriolis effect deflects these flows, creating trade winds, mid-latitude westerlies, and polar easterlies.
 
+## How It's Best Learned
+Draw an equator-to-pole cross-section with the three loops. Add each Northern Hemisphere surface flow and turn it right with Coriolis: equatorward flow from 30° becomes the northeast trades, poleward flow from 30° becomes the westerlies, and equatorward flow from the pole becomes the polar easterlies. Mark rising branches as wet and sinking branches as dry, then compare with a world map of deserts and rainforests.
+
+## Common Misconceptions
+- All three cells run on warm air rising and cold air sinking. (The Hadley and polar cells are thermally direct. The Ferrel cell is thermally indirect and is maintained by mid-latitude weather systems.)
+- The trade winds blow straight toward the equator. (The Coriolis effect turns them, so they blow from the northeast in the Northern Hemisphere and from the southeast in the Southern.)
+- Mid-latitude westerlies blow as steadily as the trades. (The westerlies are an average over passing cyclones and anticyclones, so on a given day the wind there can come from almost any direction.)
+- The cell boundaries sit fixed at 30° and 60°. (Those are rough averages. The boundaries shift with the seasons, and continents and weather systems break up the real circulation.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Three primary circulation cells organize atmospheric winds: the tropical Hadley 
   answer: 1
   explanation: "At 15°N, the ship is within the Hadley cell's trade wind belt. Surface air flows equatorward from the subtropical high (~30°N) toward the ITCZ. The Coriolis effect in the Northern Hemisphere deflects this southward flow to the right, turning it into northeasterly flow (wind coming FROM the northeast). Option A is wrong — westerlies are the mid-latitude (30°–60°) phenomenon. Trade winds blow FROM the east, opposite to the westerlies."
 
-- question: "The Hadley cell, Ferrel cell, and polar cell are most thermally direct circulation cells — warm air rises and cold air sinks in each."
+- question: "The Hadley cell, Ferrel cell, and polar cell are all thermally direct circulation cells — warm air rises and cold air sinks in each."
   type: true-false
   answer: false
   explanation: "The Ferrel cell is thermally INDIRECT. In a thermally direct cell, warm air rises and cool air sinks — driven by buoyancy from temperature differences (like the Hadley and polar cells). In the Ferrel cell, relatively cooler air 'rises' at the polar front and warmer air 'sinks' in the subtropics — the opposite of what direct thermal driving would produce. The Ferrel cell exists because it is forced by the momentum and heat transport of mid-latitude weather systems, not by direct convection."

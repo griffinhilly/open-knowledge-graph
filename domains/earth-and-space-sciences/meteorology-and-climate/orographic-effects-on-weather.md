@@ -26,7 +26,16 @@ status: validated
 # Orographic Forcing and Precipitation Patterns
 
 ## Core Idea
-When moist air encounters a mountain, it is forced upward, cools adiabatically, and produces heavy precipitation on the windward slope. On the leeward side, descending air warms adiabatically and becomes drier, creating a rain shadow desert. This process creates the global distribution of deserts and wet regions, with examples including the Sierra Nevada in California and the Himalayas controlling monsoon patterns across Asia.
+When moist air encounters a mountain, it is forced upward, cools adiabatically, and produces heavy precipitation on the windward slope. On the leeward side, descending air warms adiabatically and becomes drier, creating a rain shadow desert. This process shapes many regional patterns of deserts and wet regions, with examples including the Sierra Nevada in California and the Himalayas controlling monsoon patterns across Asia.
+
+## How It's Best Learned
+Work one crossing by hand. Sea-level air at 20°C with a dew point of 12°C meets a 3 km ridge. It cools about 10°C/km to its LCL near 1 km (10°C), then about 6°C/km to the crest (−2°C). Coming down dry, it warms about 10°C/km and reaches the lee base near 28°C. Then lay one range's rainfall map over its relief map.
+
+## Common Misconceptions
+- Mountains get more rain because their cold slopes chill the air until it condenses. (The cooling comes from forced lifting. Rising air expands and cools adiabatically whatever the temperature of the ground.)
+- Air sinking down the lee slope arrives cold because it came from cold heights. (Compression warms it at the dry adiabatic rate, which is why foehn and chinook winds are warm.)
+- The lee side is dry only because the air already lost its water. (Warming on the way down also lowers its relative humidity, so even the moisture that remains is far from saturation.)
+- Precipitation keeps increasing all the way to the summit. (On very high ranges it often peaks partway up the windward slope, because the air has already lost much of its water before it reaches the top.)
 
 ## Questions
 
@@ -75,4 +84,4 @@ Picture a moist air mass traveling inland from the Pacific Ocean toward the Sier
 
 Now consider what happens on the other side. The air descends the **leeward slope**, but it is now much drier — most of its moisture fell as precipitation on the windward side. As it descends, it compresses and warms at the dry adiabatic rate (9.8°C/km), which is faster than the moist rate at which it cooled during ascent. The result is that air arriving at the base of the leeward side is warmer and significantly drier than it was at the same elevation on the windward side. This asymmetry creates the **rain shadow** — a region of arid conditions downwind of a mountain range. The Great Basin desert east of the Sierra Nevada, the Patagonian steppe east of the Andes, and the Gobi Desert north of the Himalayas are all rain shadow deserts created by this mechanism.
 
-Orographic effects operate at every scale, from individual hills that produce localized showers to continent-spanning mountain ranges that control entire climate regimes. The Himalayas do not merely create a rain shadow — they block the northward advance of the Indian monsoon moisture, concentrating some of the heaviest rainfall on Earth along their southern flanks (Cherrapunji in northeastern India averages over 11,000 mm of rain per year) while leaving the Tibetan Plateau and Central Asia parched. Even modest topography matters: in the British Isles, western Scotland receives 3,000+ mm of rain annually while eastern England, just a few hundred kilometers downwind of the highlands, receives under 600 mm. Wherever wind meets terrain, orographic forcing shapes the distribution of water — and with it, agriculture, settlement patterns, and ecosystems.
+Orographic effects operate at every scale, from individual hills that produce localized showers to continent-spanning mountain ranges that control entire climate regimes. The Himalayas do not merely create a rain shadow — they block the northward advance of the Indian monsoon moisture, concentrating some of the heaviest rainfall on Earth along their southern flanks and on nearby ranges such as the Khasi Hills (where Cherrapunji in northeastern India averages over 11,000 mm of rain per year) while leaving the Tibetan Plateau and Central Asia parched. Even modest topography matters: in the British Isles, western Scotland receives 3,000+ mm of rain annually while eastern England, just a few hundred kilometers downwind of the highlands, receives under 600 mm. Wherever wind meets terrain, orographic forcing shapes the distribution of water — and with it, agriculture, settlement patterns, and ecosystems.
