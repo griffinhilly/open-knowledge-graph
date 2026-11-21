@@ -1,0 +1,104 @@
+domains/biology/physiology/hypothalamic-neuroendocrine-integration.md	how	3	0	ok
+domains/biology/physiology/hypothalamic-neuroendocrine-integration.md	mis	8	0	ok
+domains/biology/physiology/hypothalamic-neuroendocrine-integration.md	old:q:0:explanation	1	1	fixed	"this axonal route does not pass through the median eminence" is false (the magnocellular axons run through its internal zone); now says they pass through it and ADH release can also suffer, while the anterior lobe loses all releasing hormones; key unchanged
+domains/biology/physiology/hypothalamic-neuroendocrine-integration.md	old:Explainer	1	1	fixed	"a few micrograms ... milligram quantities ... gram-scale responses" (cortisol output is ~10-20 mg/day, not grams); replaced the figures with qualitative amplification; note only: "genuinely remarkable" (banned phrase) left in old text
+domains/biology/physiology/hypothalamic-neuroendocrine-integration.md	old:q:4:answer	1	1	fixed	same "micrograms ... milligrams" amplification figures; now "small amounts ... much larger"
+domains/biology/physiology/insulin-glucagon-glucose-homeostasis.md	how	2	0	ok
+domains/biology/physiology/insulin-glucagon-glucose-homeostasis.md	mis	8	0	ok
+domains/biology/physiology/insulin-glucagon-glucose-homeostasis.md	old:Explainer	1	1	fixed	"Without insulin, tissues cannot take up glucose" (brain, liver, red cells do not need insulin; contradicted the new bullet); now "muscle and fat take up little glucose"
+domains/biology/physiology/insulin-glucagon-glucose-homeostasis.md	old:Core Idea	1	0	ok	note only: "responding without hormonal intermediates" ignores incretin and autonomic input; true of the direct sensing itself; left
+domains/biology/physiology/intestinal-absorption-nutrient-transport.md	how	2	0	ok
+domains/biology/physiology/intestinal-absorption-nutrient-transport.md	mis	8	0	ok
+domains/biology/physiology/intestinal-brush-border-digestion.md	how	2	0	ok
+domains/biology/physiology/intestinal-brush-border-digestion.md	mis	8	0	ok
+domains/biology/physiology/kidney-tubular-processing-urine.md	how	2	0	ok
+domains/biology/physiology/kidney-tubular-processing-urine.md	mis	8	0	ok
+domains/biology/physiology/kidney-tubular-processing-urine.md	old:q:1:options	1	1	fixed	keyed option said the proximal tubule is "unregulated"; angiotensin II and PTH act there; now "roughly constant fraction" and "main sites of hormonal fine-tuning"; key unchanged
+domains/biology/physiology/kidney-tubular-processing-urine.md	old:q:1:explanation	2	2	fixed	"cannot be instructed ... in response to hormones" false; "~65% of filtered ... glucose, and bicarbonate" false (glucose ~100%, contradicts q:3); rewrote that sentence
+domains/biology/physiology/kidney-tubular-processing-urine.md	old:Explainer	2	2	fixed	same "~65% of ... bicarbonate, glucose, and amino acids" (now ~65% Na/water, ~80% bicarbonate, nearly all glucose/amino acids) and "obligatory and unregulated" (now "largely obligatory ... although angiotensin II and PTH adjust some of its transport")
+domains/biology/physiology/kidney-tubular-processing-urine.md	old:Core Idea	1	0	ok	note only: "water reabsorption in the distal tubule and collecting duct": early DCT is water-impermeable, but late distal tubule is ADH-sensitive in some conventions; left
+domains/biology/physiology/lactation-neuroendocrine-control.md	mis	8	0	ok
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:Core Idea	1	1	fixed	pregnancy mechanism wrong: prolactin rises through pregnancy; milk secretion is held back by high progesterone at the breast, not by estrogen-driven dopamine; rewrote those two sentences
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:q:0:options	1	1	fixed	keyed option 2 ("estrogen stimulates hypothalamic dopamine ... inhibits prolactin") was false, so no option was right; option 2 now states the progesterone mechanism; key index 2 kept
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:q:0:explanation	1	1	fixed	rewritten to the progesterone-at-the-breast mechanism; also says why options 0 and 3 are wrong
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:q:4:answer	1	1	fixed	same estrogen-dopamine story; rewritten to rising prolactin plus progesterone block and progesterone withdrawal at delivery
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:q:4:explanation	1	1	fixed	"estrogen → dopamine → inhibited prolactin" cascade replaced; galactorrhea line kept but corrected (prolactinoma secretes prolactin autonomously)
+domains/biology/physiology/lactation-neuroendocrine-control.md	old:Explainer	1	1	fixed	same mechanism in paragraph 2; now progesterone block at the breast and progesterone withdrawal at delivery
+domains/biology/physiology/loop-of-henle-concentration-gradient.md	how	3	0	ok	stepwise model checked by hand: bottom 400, 500, 550 over three rounds; exit fluid 200, 200, 150
+domains/biology/physiology/loop-of-henle-concentration-gradient.md	mis	8	0	ok
+domains/biology/physiology/lung-compliance-and-elastic-recoil.md	mis	8	0	ok
+domains/biology/physiology/lung-compliance-and-elastic-recoil.md	old:Explainer	1	0	ok	note only: "reduces the overall work of breathing by roughly two-thirds" looks like a garbled version of "surface tension supplies ~2/3 of recoil"; not certain it is wrong; left
+domains/biology/physiology/motor-control-spinal-coordination.md	how	3	0	ok
+domains/biology/physiology/motor-control-spinal-coordination.md	mis	8	0	ok
+domains/biology/physiology/motor-control-spinal-coordination.md	old:Explainer	1	1	fixed	listed breathing among spinal CPGs; the breathing rhythm generator is in the medulla (pre-Bötzinger); removed "or breathing"
+domains/biology/physiology/muscle-contraction-mechanics-force-velocity.md	how	3	0	ok	Hill curve with k = 0.25 checked: power peak at P = V = 0.309
+domains/biology/physiology/muscle-contraction-mechanics-force-velocity.md	mis	8	0	ok
+domains/biology/physiology/muscle-contraction-mechanics-force-velocity.md	old:Explainer	2	2	fixed	"Every available cross-bridge is attached ... remains bound" at P0 is false (heads keep cycling; contradicts new bullet 4); shot-put sentence "implement weight is chosen to allow near-optimal power output" false (weight is set by rule); both rewritten
+domains/biology/physiology/muscle-contraction-mechanics-force-velocity.md	old:q:4:question	1	1	fixed	stem asked why a shot-putter "uses" the regulated weight (true answer: the rules); answer claimed power peak maximizes release velocity (a lighter shot leaves the hand faster); stem, last answer sentence and explanation rewritten around light vs heavy implements
+domains/biology/physiology/muscle-contraction-mechanics-force-velocity.md	old:q:0:explanation	1	0	ok	note only: names "option B"/"option A" while options are unlettered; letters map correctly to indices 1 and 0; left
+domains/biology/physiology/myocardial-contractility-mechanisms.md	how	2	0	ok
+domains/biology/physiology/myocardial-contractility-mechanisms.md	mis	8	0	ok
+domains/biology/physiology/neuroendocrine-stress-integration.md	how	2	0	ok
+domains/biology/physiology/neuroendocrine-stress-integration.md	mis	8	0	ok
+domains/biology/physiology/neuroendocrine-stress-integration.md	old:q:0:question	1	1	fixed	stem said a cortisol-secreting adrenal tumor's cortisol "fails to suppress CRH and ACTH"; feedback works and ACTH is low; explanation's "caused by failure of HPA negative feedback" also fixed (tumor is autonomous); key unchanged
+domains/biology/physiology/neuroendocrine-stress-integration.md	old:q:1:explanation	1	1	fixed	"neither [CRH nor ACTH] appears in the peripheral bloodstream" false for ACTH; now CRH stays mainly in portal blood and ACTH acts on the cortex, not the medulla
+domains/biology/physiology/neuroendocrine-stress-integration.md	old:Explainer	1	1	fixed	"When this feedback fails — as in ... prolonged corticosteroid therapy" (exogenous steroids suppress an intact axis); now "When cortisol stays high for long periods"
+domains/biology/physiology/osmolarity-regulation-collecting-duct.md	how	3	0	ok	600/1200 = 0.5 L and 600/50 = 12 L checked
+domains/biology/physiology/osmolarity-regulation-collecting-duct.md	mis	8	0	ok
+domains/biology/physiology/osmolarity-regulation-collecting-duct.md	old:q:4:answer	1	1	fixed	"Within 30–60 minutes, the kidneys can excrete most of the excess water" after 2 L (a water load takes a few hours); stem's "within the following hour" removed and last answer sentence corrected
+domains/biology/physiology/osmolarity-regulation-collecting-duct.md	old:Explainer	1	1	fixed	"dilute tubular fluid passes through unchanged, producing urine as dilute as 50 mOsm/L" (~100 → 50 needs more salt reabsorption); now "keeps losing salt but little water"
+domains/biology/physiology/oxygen-diffusion-capacity-lungs.md	how	4	0	ok
+domains/biology/physiology/oxygen-diffusion-capacity-lungs.md	mis	8	0	ok
+domains/biology/physiology/oxygen-transport-hemoglobin-dynamics.md	how	4	0	ok	saturations 98/75/35% at 100/40/20 mmHg match standard tables (Severinghaus gives 32% at 20)
+domains/biology/physiology/oxygen-transport-hemoglobin-dynamics.md	mis	8	0	ok
+domains/biology/physiology/oxygen-transport-hemoglobin-dynamics.md	q:4:explanation	1	0	ok
+domains/biology/physiology/oxygen-transport-hemoglobin-dynamics.md	old:Explainer	2	2	fixed	"red blood cells passing through are making more 2,3-BPG" (it changes over hours to days); "oxygen delivery from ~250 ... to over 3,000 mL/min" are consumption figures (resting delivery ~1,000); both corrected
+domains/biology/physiology/pancreatic-beta-cell-insulin-secretion.md	how	3	0	ok
+domains/biology/physiology/pancreatic-beta-cell-insulin-secretion.md	mis	8	0	ok
+domains/biology/physiology/pancreatic-beta-cell-insulin-secretion.md	old:Explainer	1	1	fixed	"insulin secretion rate is directly proportional to blood glucose" (dose-response is sigmoidal); now "rises in a graded way with"; note only: GLUT2 as the beta-cell transporter is rodent data (human beta cells mainly GLUT1), in Explainer and q:4 answer; left
+domains/biology/physiology/pancreatic-enzyme-secretion.md	how	3	0	ok
+domains/biology/physiology/pancreatic-enzyme-secretion.md	mis	8	0	ok
+domains/biology/physiology/pancreatic-enzyme-secretion.md	old:Core Idea	1	1	fixed	"These proteases and lipases are synthesized as inactive zymogens" (lipase is secreted active; Explainer says only proteases); removed "and lipases"
+domains/biology/physiology/pancreatic-enzyme-secretion.md	old:Explainer	1	0	ok	note only: meal-by-meal "lipase-rich" secretion is doubtful (adaptation over days); direct acinar CCK action is contested in humans; left
+domains/biology/physiology/parathyroid-hormone-calcium-regulation.md	how	2	0	ok
+domains/biology/physiology/parathyroid-hormone-calcium-regulation.md	mis	8	0	ok
+domains/biology/physiology/proximal-tubule-reabsorption-secretion.md	how	3	0	ok
+domains/biology/physiology/proximal-tubule-reabsorption-secretion.md	mis	8	0	ok
+domains/biology/physiology/renal-blood-pressure-regulation.md	how	3	0	ok
+domains/biology/physiology/renal-blood-pressure-regulation.md	mis	8	0	ok
+domains/biology/physiology/sensory-neural-coding-perception.md	how	2	0	ok
+domains/biology/physiology/sensory-neural-coding-perception.md	mis	8	0	ok
+domains/biology/physiology/sensory-neural-coding-perception.md	old:q:4:explanation	1	1	fixed	called central sensitization a disrupted "normal adaptation mechanism"; it is increased responsiveness of central pain neurons; rewritten
+domains/biology/physiology/thyroid-hormone-synthesis-regulation.md	how	2	0	ok
+domains/biology/physiology/thyroid-hormone-synthesis-regulation.md	mis	8	0	ok
+domains/biology/physiology/thyroid-hormone-synthesis-regulation.md	old:Explainer	1	1	fixed	"In hypothyroidism ... TSH rises" holds only for primary hypothyroidism; now "In primary hypothyroidism (insufficient hormone from the gland itself)"
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	how	4	1	fixed	called shivering part of "the sympathetic response"; shivering is driven by somatic motor nerves; now "fast neural response (sympathetic vasoconstriction and brown fat activation, plus shivering through motor nerves)" and mechanism label "fast signaling through membrane receptors"
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	mis	8	0	ok
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	old:Core Idea	1	1	fixed	heat production "through mitochondrial uncoupling" alone; thyroid thermogenesis is mainly raised ATP turnover (ion pumps), as the Explainer says; now "through increased ATP turnover and mitochondrial uncoupling"; note only: cold-induced TSH rise is small in adult humans; left
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	old:q:1:explanation	1	1	fixed	listed shivering among "sympathetic responses"; now "fast neural responses (sympathetic vasoconstriction, shivering driven by motor nerves, ...)"
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	old:q:3:explanation	1	1	fixed	"basal metabolic rate across all tissues" (adult brain, spleen, gonads do not respond); now "most tissues"
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	old:q:4:explanation	1	1	fixed	"cortisol → cortisone" reversed as a prohormone example; now "cortisone → cortisol"
+domains/biology/physiology/thyroid-hormone-thermoregulation.md	old:Explainer	2	2	fixed	"first wave is rapid and sympathetic" while listing shivering (now "rapid and neural"); "basal metabolic rate across all tissues" (now "most tissues")
+domains/biology/physiology/vascular-smooth-muscle-contraction.md	mis	8	0	ok
+domains/biology/physiology/vascular-smooth-muscle-contraction.md	old:q:2:explanation	1	1	fixed	latched cross-bridges hold tension "without cycling — and therefore without consuming ATP"; they cycle very slowly at low ATP cost; corrected
+domains/biology/physiology/vascular-smooth-muscle-contraction.md	old:q:4:answer	1	1	fixed	same: "non-cycling state ... without metabolic cost"; now "slowly cycling state ... at low metabolic cost"
+domains/biology/physiology/vascular-smooth-muscle-contraction.md	old:Explainer	1	1	fixed	same latch overstatement (the sentence also said "minimal metabolic cost", contradicting itself); corrected
+domains/biology/physiology/vascular-tone-resistance-regulation.md	how	3	0	ok	1/0.9^4 = 1.524 checked
+domains/biology/physiology/vascular-tone-resistance-regulation.md	mis	8	0	ok
+domains/biology/physiology/vascular-tone-resistance-regulation.md	old:Core Idea	2	2	fixed	"contraction shortens vessel length" (it narrows, not shortens) and "exponentially increasing resistance" (1/r^4 is a power law); rewritten
+domains/biology/physiology/vascular-tone-resistance-regulation.md	old:q:0:explanation	1	1	fixed	"20% reduction in diameter roughly doubles resistance"; 1/0.8^4 = 2.44; now "about 2.4-fold"
+domains/biology/physiology/vascular-tone-resistance-regulation.md	old:q:4:answer	1	1	fixed	same 20% / "roughly doubles"; now "about 2.4-fold"
+domains/biology/physiology/vascular-tone-resistance-regulation.md	old:Explainer	1	1	fixed	same 20% / "roughly doubles"; now "about 2.4-fold"
+domains/biology/physiology/venous-circulation-and-venous-return.md	how	2	0	ok
+domains/biology/physiology/venous-circulation-and-venous-return.md	mis	8	0	ok
+domains/biology/physiology/venous-circulation-and-venous-return.md	old:Explainer	1	0	ok	note only: "How does blood travel uphill against this gradient?" is misleading (the ankle-to-heart pressure difference favors flow; the real problem is pooling in distensible veins); textbook-common framing; left
+domains/biology/physiology/ventilation-mechanics-control.md	how	3	0	ok
+domains/biology/physiology/ventilation-mechanics-control.md	mis	8	0	ok
+domains/biology/physiology/ventilation-mechanics-control.md	old:q:3:explanation	1	1	fixed	credited exercise hyperpnea to rising arterial PCO2; in moderate exercise PCO2 and pH stay near normal and the drive is thought to be largely neural; key (false) unchanged; explanation rewritten
+domains/biology/physiology/ventilation-mechanics-control.md	old:Explainer	1	1	fixed	same "increased CO2 production raises PCO2 ... drives the increase in ventilation"; corrected
+domains/biology/physiology/ventilation-perfusion-matching.md	how	3	0	ok	(98+75)/2 = 86.5 and (100+75)/2 = 87.5 checked
+domains/biology/physiology/ventilation-perfusion-matching.md	mis	8	0	ok
+domains/biology/physiology/ventilation-perfusion-matching.md	old:q:1:explanation	1	1	fixed	"dead space responds to supplemental oxygen" (dead-space units carry no blood); now hypoxemia with an embolus comes mainly from low V/Q regions, which respond
+domains/biology/physiology/ventilation-perfusion-matching.md	old:q:3:explanation	1	1	fixed	"hypoxemia from dead space ... responds ... because increasing alveolar PO2 in functional regions can compensate" (wrong mechanism; good units are already near 100%, as the file's shunt explanations say); now low V/Q units themselves load more oxygen
+domains/biology/physiology/ventilation-perfusion-matching.md	old:q:4:explanation	1	1	fixed	same "V/Q mismatch from dead space ... functional lung units can be rescued"; now low V/Q units
+domains/biology/physiology/ventilation-perfusion-matching.md	old:Explainer	1	1	fixed	same "(including dead space) ... functional regions compensate"; now low V/Q units' own alveolar PO2 rises

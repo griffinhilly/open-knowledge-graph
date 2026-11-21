@@ -31,6 +31,15 @@ status: validated
 ## Core Idea
 Themes are abstract ideas that texts explore through concrete situations, characters, and choices. Thematic analysis involves identifying recurring patterns and showing how specific textual details support interpretation of what the text argues or explores about a theme. Rather than stating what a theme is, analysis explains HOW various elements work together to develop that theme across the text.
 
+## How It's Best Learned
+Start from a theme label such as "isolation" and collect the patterns that keep returning: parallel characters, repeated situations, recurring images. Write a claim that says what the pattern suggests about isolation and that someone could dispute. Then look for a character or plotline that pulls the other way, and revise the claim so it accounts for that tension.
+
+## Common Misconceptions
+- Saying "the theme is revenge" is thematic analysis. (That is a label. A thematic claim says what the text suggests about revenge and points to the details that build that suggestion.)
+- A theme is whatever a character or the narrator says outright. (Explicit statements can contribute. Most thematic work happens through accumulation: repeated situations, parallel characters, recurring images and structural oppositions.)
+- The strongest reading reduces the text to one central message. (Many texts explore tensions between competing positions, and the analysis often lives in the relationship between them.)
+- One striking scene is enough to establish a theme. (A single scene can illustrate a claim. The claim itself rests on a pattern that recurs across the text.)
+
 ## Questions
 
 ```yaml

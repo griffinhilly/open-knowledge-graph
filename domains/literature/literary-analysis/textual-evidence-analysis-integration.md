@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Effective literary analysis builds arguments from specific textual evidence—direct quotations or paraphrased details. Evidence selection means choosing details that genuinely support your argument, not merely illustrative examples. Integration requires explaining how evidence proves your point, not assuming reader inference. Weak analysis uses evidence as filler; strong analysis uses evidence as proof.
 
+## How It's Best Learned
+Start from a weak sentence such as: The author writes, "her hands trembled at the door," which shows she is nervous. Rewrite it so the analysis says what the specific word does: "trembled" names an involuntary movement, so her body shows a fear she may be trying to hide. Then test the revision by asking whether a different passage could prove the same point equally well.
+
+## Common Misconceptions
+- A well-chosen quotation speaks for itself. (The reader needs an analysis sentence that explains how the specific language supports the claim. A quotation left without one is a dropped quotation.)
+- Any quotation about the topic will work as evidence. (Evidence has to support the specific claim. For an argument that a character's silence is resistance, a scene where they stay silent under confrontation is stronger than one showing they are quiet in general.)
+- Restating the quotation in my own words is analysis. (That is paraphrase. Analysis explains what the language does, such as why this word rather than another produces the effect you claim.)
+- If a quotation complicates my argument, I should leave it out. (Complicating evidence is often a reason to refine the claim, which tends to make the argument more precise.)
+
 ## Questions
 
 ```yaml

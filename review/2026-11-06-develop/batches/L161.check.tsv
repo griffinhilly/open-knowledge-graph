@@ -1,0 +1,67 @@
+domains/computer-science/operating-systems/asynchronous-io-and-aio.md	how	3	0	ok
+domains/computer-science/operating-systems/asynchronous-io-and-aio.md	mis	8	0	ok
+domains/computer-science/operating-systems/asynchronous-io-and-aio.md	old:ex	0	0	ok	writer flag on kqueue / blocking reads not acted on: kqueue can deliver POSIX AIO completions (EVFILT_AIO) and a blocking read on a ready descriptor does return at once, so not certainly wrong
+domains/computer-science/operating-systems/atomic-operations-and-compare-swap.md	how	3	0	ok	CAS trace 5->6->7 checked
+domains/computer-science/operating-systems/atomic-operations-and-compare-swap.md	mis	8	0	ok
+domains/computer-science/operating-systems/atomic-operations-and-compare-swap.md	old:q:3:explanation	1	1	fixed	called repeated CAS failure "livelock ... without making progress"; lock-free guarantees some thread progresses. Now: wasted retries, an unlucky thread can starve
+domains/computer-science/operating-systems/barrier-synchronization-primitives.md	how	3	0	ok
+domains/computer-science/operating-systems/barrier-synchronization-primitives.md	mis	8	1	fixed	"A signal wakes at most one waiting thread" contradicts POSIX (pthread_cond_signal unblocks at least one); now "is guaranteed to wake only one"
+domains/computer-science/operating-systems/boot-process-and-kernel-initialization.md	how	3	0	ok
+domains/computer-science/operating-systems/boot-process-and-kernel-initialization.md	mis	8	0	ok	"no virtual memory" in bootloader is loose on x86-64 UEFI (identity paging on) but matches Explainer; left
+domains/computer-science/operating-systems/boot-process-and-kernel-initialization.md	old:core	0	0	ok	writer flag not acted on: firmware loading the kernel is possible (Linux EFI stub), so not certainly wrong; short-answer initrd looseness also left
+domains/computer-science/operating-systems/buddy-system-memory-allocation.md	how	4	0	ok	1024 KB trace re-derived: frees of 100 KB and 240 KB merge nothing, 60 KB free gives four merges
+domains/computer-science/operating-systems/buddy-system-memory-allocation.md	mis	8	0	ok
+domains/computer-science/operating-systems/buddy-system-memory-allocation.md	old:q:3:explanation	1	1	fixed	"O(log n) where n is the number of levels" is wrong (O(n) in levels); now one step per level, O(log n) in region size
+domains/computer-science/operating-systems/command-line-arguments-and-environment.md	how	2	0	ok
+domains/computer-science/operating-systems/command-line-arguments-and-environment.md	mis	8	1	fixed	"A plain assignment stays inside the shell" false when the variable was already exported; scoped to never-exported variables
+domains/computer-science/operating-systems/command-line-arguments-and-environment.md	old:core	1	1	fixed	"Both are inherited by child processes" wrong for arguments (Explainer says so); now only environment variables are inherited
+domains/computer-science/operating-systems/context-switching-and-cpu-dispatch.md	mis	8	0	ok	writer TLB "entire flush" flag not acted on (simplification; PCID/ASID avoid it)
+domains/computer-science/operating-systems/contiguous-memory-allocation.md	how	4	0	ok	100/500/200/300/600 with 212/417/112/426 re-derived for all three policies; 959 KB free when FF and WF fail
+domains/computer-science/operating-systems/copy-on-write-optimization.md	how	3	0	ok
+domains/computer-science/operating-systems/copy-on-write-optimization.md	mis	8	0	ok	old q0 says data pages are never written before exec(); in practice the child usually dirties a stack page. Left as approximation
+domains/computer-science/operating-systems/counting-semaphores-resource-pools.md	mis	8	0	ok
+domains/computer-science/operating-systems/deadlock-banker-algorithm.md	how	3	0	ok
+domains/computer-science/operating-systems/deadlock-banker-algorithm.md	mis	8	0	ok
+domains/computer-science/operating-systems/deadlock-banker-algorithm.md	old:core	1	1	fixed	"without ... blocking any progress" false (requests can be made to wait, per q0); reworded
+domains/computer-science/operating-systems/deadlock-banker-algorithm.md	old:ex	1	1	fixed	after P3's extra unit P3 needs 6, not 7; conclusion (unsafe) unchanged
+domains/computer-science/operating-systems/deadlock-detection-and-resource-recovery.md	how	3	0	ok	cycle-without-deadlock graph re-derived with marking algorithm
+domains/computer-science/operating-systems/deadlock-detection-and-resource-recovery.md	mis	8	0	ok
+domains/computer-science/operating-systems/deadlock-prevention-and-avoidance.md	how	4	0	ok
+domains/computer-science/operating-systems/deadlock-prevention-and-avoidance.md	mis	8	0	ok
+domains/computer-science/operating-systems/demand-paging-and-page-faults.md	how	5	0	ok	EAT re-derived: 10,099.9 ns and ~110 ns
+domains/computer-science/operating-systems/demand-paging-and-page-faults.md	mis	8	0	ok
+domains/computer-science/operating-systems/device-drivers-and-controllers.md	how	3	0	ok
+domains/computer-science/operating-systems/device-drivers-and-controllers.md	mis	8	0	ok
+domains/computer-science/operating-systems/directory-structures.md	how	4	0	ok
+domains/computer-science/operating-systems/directory-structures.md	old:ex	1	1	fixed	".." link given as the reason for a directory's count >= 2; added that "." links the directory to itself
+domains/computer-science/operating-systems/exception-handling-os-internals.md	how	4	0	ok
+domains/computer-science/operating-systems/exception-handling-os-internals.md	mis	8	0	ok
+domains/computer-science/operating-systems/fcfs-scheduling-algorithm.md	how	4	0	ok	24/3/3 waits and averages re-derived
+domains/computer-science/operating-systems/file-descriptor-tables-and-redirection.md	how	3	0	ok
+domains/computer-science/operating-systems/file-descriptor-tables-and-redirection.md	mis	8	0	ok
+domains/computer-science/operating-systems/interrupt-vector-dispatch.md	how	3	0	ok
+domains/computer-science/operating-systems/interrupt-vector-dispatch.md	mis	8	1	fixed	"Each entry holds the handler's address" stated generally; ARM vector tables hold instructions. Scoped to x86
+domains/computer-science/operating-systems/io-buffering-and-kernel-buffers.md	how	3	0	ok
+domains/computer-science/operating-systems/io-buffering-and-kernel-buffers.md	mis	8	0	ok
+domains/computer-science/operating-systems/memory-mapped-files-io.md	how	3	0	ok
+domains/computer-science/operating-systems/memory-mapped-files-io.md	mis	8	0	ok
+domains/computer-science/operating-systems/message-passing-ipc-semantics.md	how	2	0	ok
+domains/computer-science/operating-systems/message-passing-ipc-semantics.md	mis	8	0	ok
+domains/computer-science/operating-systems/message-passing-ipc-semantics.md	old:core	1	1	fixed	defined message passing as asynchronous and indirect; Explainer covers blocking send. Now "can provide ... can also be synchronous or direct"
+domains/computer-science/operating-systems/message-queues-ipc-systems.md	how	3	0	ok
+domains/computer-science/operating-systems/message-queues-ipc-systems.md	mis	8	0	ok
+domains/computer-science/operating-systems/mutual-exclusion-and-locks.md	mis	8	0	ok
+domains/computer-science/operating-systems/mutual-exclusion-and-locks.md	old:q:3:question	1	1	fixed	"fundamental hardware requirement for any correct lock" false (Peterson, Lamport bakery use only loads/stores); stem now "standard hardware basis for practical lock implementations", key still true
+domains/computer-science/operating-systems/operating-system-design-principles.md	how	2	0	ok
+domains/computer-science/operating-systems/operating-system-design-principles.md	mis	8	1	fixed	"Equal shares can waste time on processes that cannot use it": schedulers give no time to blocked processes. Correction now cites weighted fairness
+domains/computer-science/operating-systems/operating-systems-introduction.md	how	2	0	ok
+domains/computer-science/operating-systems/operating-systems-introduction.md	mis	8	1	fixed	"Each core runs one thing at a time" false with SMT; added hardware threads
+domains/computer-science/operating-systems/page-fault-processing.md	how	3	0	ok
+domains/computer-science/operating-systems/page-fault-processing.md	mis	8	0	ok
+domains/computer-science/operating-systems/page-fault-processing.md	old:q:3:question	1	1	fixed	stem "Most page fault" was broken and did not match its explanation ("every page fault"); restored "Every page fault", key false unchanged
+domains/computer-science/operating-systems/pipes-and-named-pipes-ipc.md	how	3	0	ok
+domains/computer-science/operating-systems/pipes-and-named-pipes-ipc.md	mis	8	0	ok
+domains/computer-science/operating-systems/pipes-and-named-pipes-ipc.md	old:core	1	1	fixed	"only for parent-child processes" excluded siblings (ls | grep); now related processes that inherit the descriptors
+domains/computer-science/operating-systems/priority-scheduling-algorithms.md	how	4	0	ok	Gantt waits re-derived: 0/10/6 non-preemptive, 6/2/0 preemptive
+domains/computer-science/operating-systems/priority-scheduling-algorithms.md	old:q:3:explanation	1	1	fixed	CFS described as dynamic priority adjustment; CFS weights vruntime by nice. Now cites Windows I/O-wake boosts
+domains/computer-science/operating-systems/priority-scheduling-algorithms.md	old:ex	1	1	fixed	same CFS claim in Explainer; now Windows boosts vs CFS nice-weighted shares

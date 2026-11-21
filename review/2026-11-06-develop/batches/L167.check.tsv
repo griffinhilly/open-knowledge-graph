@@ -1,0 +1,30 @@
+domains/economics/econometrics/survival-analysis-econometrics.md	how	4	0	ok	Kaplan-Meier recomputed: S = 0.8, 0.6, 0.3; median 10; completed mean (3+5+10)/3 = 6
+domains/economics/econometrics/survival-analysis-econometrics.md	mis	8	0	ok
+domains/economics/econometrics/survival-analysis-econometrics.md	old:q:4:explanation	1	1	fixed	writer flag: equated the hazard with the density; now says events contribute the density f(t) = h(t)S(t)
+domains/economics/econometrics/survival-analysis-econometrics.md	old:ex	1	1	fixed	writer flag: "duration dependence is essentially autocorrelation in the hazard" replaced with its definition (hazard changes with time already spent in the state)
+domains/economics/econometrics/synthetic-control-methods.md	how	4	0	ok	0.5/0.5 weights reproduce 10, 12, 14 exactly; synthetic 16, gap 4
+domains/economics/econometrics/synthetic-control-methods.md	mis	6	0	ok
+domains/economics/econometrics/t-statistic-individual-coefficient.md	how	4	0	ok	0.8/0.15 = 5.33; -0.2/0.15 = -1.33
+domains/economics/econometrics/t-statistic-individual-coefficient.md	mis	8	0	ok
+domains/economics/econometrics/treatment-effect-heterogeneity.md	how	3	0	ok	ATE = 0.3 x 10 = 3
+domains/economics/econometrics/treatment-effect-heterogeneity.md	mis	6	0	ok
+domains/economics/econometrics/treatment-effect-heterogeneity.md	old:ex	1	0	ok	writer flag noted, not fixed: "Both frameworks assume ... the average adequately captures what matters" is a loose framing of the ATE focus, not a clear factual error
+domains/economics/econometrics/variance-inflation-factor.md	how	4	0	ok	1/0.19 = 5.26; 1/0.0975 = 10.26
+domains/economics/econometrics/variance-inflation-factor.md	mis	8	0	ok
+domains/economics/econometrics/variance-inflation-factor.md	old:q:1:explanation	1	1	fixed	writer flag: stem gives VIF > 1,000 but explanation said "perfect linear functions" (exact collinearity gives infinite VIF); added "up to rounding"
+domains/economics/econometrics/vector-autoregression-models.md	how	4	0	ok	A(1,0) = (0.5, 0.1); A(0.5, 0.1) = (0.27, 0.09); trace 0.9, det 0.18 -> eigenvalues 0.6, 0.3; explosive example eigenvalues 1.1 and -0.1
+domains/economics/econometrics/vector-autoregression-models.md	mis	8	0	ok
+domains/economics/econometrics/vector-autoregression-models.md	old:q:4:explanation	1	0	ok	writer flag noted, not fixed: the quoted saying is not a standard phrase, but the idea (identified only up to an orthogonal rotation) is real
+domains/economics/econometrics/weak-instruments-diagnostic.md	how	4	0	ok
+domains/economics/econometrics/weak-instruments-diagnostic.md	mis	6	0	ok	F = t^2 = 4 for t = 2
+domains/economics/econometrics/weak-instruments-diagnostic.md	old:ex	3	3	fixed	writer flags: (1) one-instrument F > 10 = 10% relative bias is wrong (2SLS has no finite mean with one instrument; relative-bias values need 3+ instruments; F > 10 is Staiger-Stock); (2) LIML "median-unbiased" -> "approximately median-unbiased"; (3) para 2 ran exclusion-restriction magnification together with finite-sample bias toward OLS; now split into two problems
+domains/economics/econometrics/weak-instruments-diagnostic.md	old:q:0:explanation	2	2	fixed	"Stock-Yogo rule of thumb (F > 10 for approximately 10% relative bias)" with two instruments -> "common rule of thumb of F > 10"; LIML -> "approximately median-unbiased"
+domains/economics/econometrics/weak-instruments-diagnostic.md	old:q:4:explanation	1	1	fixed	writer flag: relative-bias bound stated for a single instrument; now scoped to three or more instruments, with size-based values for one instrument
+domains/economics/econometrics/weighted-least-squares.md	mis	8	0	ok
+domains/economics/econometrics/weighted-least-squares.md	old:how	1	1	fixed	writer flag: "use predicted variances as weights" -> inverses of the predicted variances
+domains/economics/econometrics/weighted-least-squares.md	old:q:4:explanation	1	0	ok	writer flag noted, not fixed: ruler/tape analogy argues from count right after "not by count"; muddled but not false
+domains/economics/econometrics/white-test-heteroskedasticity.md	how	4	0	ok	2 regressors -> 5 aux terms; 200 x 0.08 = 16 > 11.07 (chi-sq 5, 5%)
+domains/economics/econometrics/white-test-heteroskedasticity.md	mis	6	0	ok
+domains/economics/econometrics/white-test-heteroskedasticity.md	old:core+ex	2	0	ok	writer flag noted, not fixed: "robust to specific forms" and "nonparametric in its approach" are loose wording for "assumes no specific form"; the Explainer states the intended meaning
+domains/economics/econometrics/within-estimator-panel.md	how	3	0	ok	pooled Sxy/Sxx = 116/28 = 4.14; within slope 2 for both firms
+domains/economics/econometrics/within-estimator-panel.md	mis	8	0	ok

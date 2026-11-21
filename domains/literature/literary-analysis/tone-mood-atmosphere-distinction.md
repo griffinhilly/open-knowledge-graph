@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Tone is the author's attitude toward subject matter, conveyed through word choice and narrative voice. Mood is the emotional atmosphere or feeling the text creates in the reader. Atmosphere is the pervasive emotional quality of setting. Distinguishing these allows precise analysis of how texts shape reader emotion and judgment.
 
+## How It's Best Learned
+Analyze one passage in a three-column chart. Under tone, name the narrator's attitude and the words that show it. Under atmosphere, name the feeling of the setting and the sensory details that build it. Under mood, name the reader's response and the devices that produce it. Kafka's "The Metamorphosis" makes a good test case, because its flat narration and the reader's unease diverge.
+
+## Common Misconceptions
+- Tone and mood are two words for the same thing. (Tone is the attitude the narrator or author takes toward the subject. Mood is the emotional response the text produces in the reader, and the two can diverge, as when detached narration produces unease.)
+- Mood is personal, so it cannot be supported with evidence. (Mood is engineered through diction, pacing, imagery and sensory description. A claim about mood should cite those devices.)
+- Tone tells me how the author felt in real life. (Tone is the attitude the text constructs, often through a narrator, and it can differ from the author's own views.)
+- Atmosphere and mood are interchangeable. (Atmosphere is the emotional quality of the setting. Mood is the reader's response to the whole text, which can differ from the atmosphere.)
+
 ## Questions
 
 ```yaml

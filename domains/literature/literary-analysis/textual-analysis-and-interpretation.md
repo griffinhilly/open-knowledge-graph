@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Careful interpretation of specific passages transforms observation of textual features into understanding of broader significance. By examining word choice, syntax, imagery, and structural patterns in detail, readers develop interpretations that explain how and why particular moments matter. Textual analysis is the bridge between identifying what a text says and understanding what it means.
 
+## How It's Best Learned
+Work with one short passage. First list three or four observations about word choice, syntax or imagery, with no interpretation. Then write a "so what" sentence for each one, saying what the feature does. Keep the observation that best explains the passage and build a claim on it, quoting the few words that carry the point.
+
+## Common Misconceptions
+- Summarizing what happens in a passage counts as analyzing it. (Summary reports content. Analysis explains how specific choices of diction, syntax, imagery and structure produce meaning.)
+- The more devices I identify, the stronger my analysis. (Listing every metaphor or instance of alliteration is cataloguing. Strong analysis selects the most significant features and explains what they do.)
+- A quotation proves my point by itself. (Evidence is quotation plus explanation. The analysis has to show which words or constructions in the quotation support the claim.)
+- A passage has one correct interpretation, and every other reading is wrong. (The same observation can support several defensible interpretations. Each one holds up when it explains, from the text, why the feature matters.)
+
 ## Questions
 
 ```yaml

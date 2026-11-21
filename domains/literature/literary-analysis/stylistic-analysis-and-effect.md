@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Style encompasses the author's characteristic choices in diction, sentence structure, imagery, and sound. Stylistic analysis involves recognizing patterns in these choices and explaining what effects they achieve. Authors might use formal vs. colloquial language, simple vs. complex sentences, or concrete vs. abstract imagery to create different effects, establish tone, and shape interpretation.
 
+## How It's Best Learned
+Mark up one short passage at three levels: label the register of key words, write each sentence's word count in the margin, and underline recurring images. Then rewrite one sentence in a different style, such as splitting a long sentence into fragments or swapping a Latinate word for an Anglo-Saxon one. Describe what the rewrite changed. That difference is the effect your analysis should name.
+
+## Common Misconceptions
+- Naming the feature is the analysis, so "the passage uses short sentences" is a finished point. (That sentence is description. Analysis adds an effect claim: what the short sentences do in this passage and how that serves the text's meaning.)
+- Each stylistic feature has a fixed effect, so short sentences always signal tension. (Effects depend on context. Short sentences can also create calm finality, flat detachment or deadpan humor, so the effect claim has to come from the passage itself.)
+- Style is decoration on top of the content, so a summary of the content captures the passage. (Diction, syntax and rhythm shape how the content is received. A paraphrase in a different style changes the passage's effect and meaning.)
+- Style means word choice. (Style also covers sentence structure, sound, rhythm and imagery. Syntax is often where stylistic effects are easiest to see.)
+
 ## Questions
 
 ```yaml
@@ -73,7 +82,7 @@ Style encompasses the author's characteristic choices in diction, sentence struc
 
 From your work on diction and style, you already know that word choice is never neutral — every word arrives with register, connotation, and history. **Stylistic analysis** extends that insight from individual words to the full range of language choices an author makes: not just what words appear, but how sentences are built, how ideas are sequenced, how sound and rhythm operate, and what imagery recurs. Style is the texture of a text, and analyzing it means asking: what patterns are consistent across this author's writing, and what do those patterns achieve?
 
-**Diction** remains the entry point. Formal diction creates distance and authority; colloquial diction creates intimacy and immediacy. Latinate vocabulary (words derived from Latin via French: *illuminate*, *perambulate*, *opulence*) tends toward abstraction and elevation; Anglo-Saxon vocabulary (*light*, *walk*, *riches*) tends toward directness and physicality. A writer who consistently chooses Anglo-Saxon roots is making a stylistic choice with identifiable effects — earthiness, simplicity, force. A writer who mixes registers creates friction that itself carries meaning. The first analytical move is to name the dominant register and identify where the author departs from it and why.
+**Diction** remains the entry point. Formal diction creates distance and authority; colloquial diction creates intimacy and immediacy. Latinate vocabulary (words derived from Latin, often via French: *illuminate*, *perambulate*, *opulence*) tends toward abstraction and elevation; Anglo-Saxon vocabulary (*light*, *walk*, *wealth*) tends toward directness and physicality. A writer who consistently chooses Anglo-Saxon roots is making a stylistic choice with identifiable effects — earthiness, simplicity, force. A writer who mixes registers creates friction that itself carries meaning. The first analytical move is to name the dominant register and identify where the author departs from it and why.
 
 **Syntax** — sentence structure — is where style becomes most kinetic. Long, subordinated sentences with multiple embedded clauses create a sense of accumulation, complexity, or breathlessness, depending on what fills them. Short sentences create emphasis, finality, or speed. Fragments create interruption or urgency. Parallelism (repeating the same grammatical structure: "We shall fight on the beaches, we shall fight on the landing grounds") creates rhetorical momentum and memorability. When analyzing syntax, map the sentence lengths across a passage: do they vary? Do they shorten as tension rises? Does a long sentence break into short ones at a crucial moment? The rhythm of sentences is as crafted as any other element.
 

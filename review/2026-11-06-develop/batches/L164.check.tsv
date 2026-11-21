@@ -1,0 +1,62 @@
+domains/earth-and-space-sciences/astronomy/parallax-and-distance-ladders.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/parallax-and-distance-ladders.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/parallax-and-distance-ladders.md	old:explainer	1	1	fixed	said the full six-month shift "defines the parallax angle" then called p the half-angle; contradicted the new bullet; now "is twice the parallax angle p"
+domains/earth-and-space-sciences/astronomy/planetary-formation-core-accretion.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-formation-core-accretion.md	mis	6	1	fixed	bullet 2 stated flatly that every gas giant first needs a ~10 Earth-mass core; disk instability (sibling topic) needs none; scoped to "In core accretion"
+domains/earth-and-space-sciences/astronomy/planetary-formation-disk-instability.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-formation-disk-instability.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-formation-disk-instability.md	old:q:0:explanation	1	1	fixed	"the only plausible mechanism" for wide-orbit giants overstated; now "a leading candidate mechanism"
+domains/earth-and-space-sciences/astronomy/planetary-formation-disk-instability.md	old:q:3:explanation	1	1	fixed	fragmentation criterion "less than a few times the orbital period" wrong; Gammie criterion is t_cool below about 3/Omega, roughly half an orbit
+domains/earth-and-space-sciences/astronomy/planetary-mass-determination-techniques.md	how	4	0	ok	Io numbers re-derived: 1.90e27 kg
+domains/earth-and-space-sciences/astronomy/planetary-mass-determination-techniques.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-mass-determination-techniques.md	old:explainer	1	1	fixed	Pluto has Charon and its mass came from Charon's orbit; replaced with Venus ("Mercury and Venus, which have no moons")
+domains/earth-and-space-sciences/astronomy/planetary-structure-and-internal-composition.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-structure-and-internal-composition.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/planetary-structure-and-internal-composition.md	old:explainer	1	1	fixed	"Mars's mostly solidified core" wrong; InSight seismic data show a liquid core that no longer sustains a dynamo
+domains/earth-and-space-sciences/astronomy/post-main-sequence-evolution-pathways.md	how	4	1	fixed	burning-stage durations (C centuries, O months, Si days) fit a ~25 Msun star, not 15 Msun (O burning ~2.6 yr, C ~2000 yr); changed 15 to 25
+domains/earth-and-space-sciences/astronomy/post-main-sequence-evolution-pathways.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/post-main-sequence-evolution-pathways.md	old:explainer	1	1	fixed	intermediate-mass remnants "close to the Chandrasekhar limit" overstated; only progenitors near the top of the 2-8 Msun range approach it
+domains/earth-and-space-sciences/astronomy/solar-system-zones-architecture.md	how	5	0	ok	scale strip re-derived; Oort Cloud 2,000-100,000 AU = 200 m to 10 km
+domains/earth-and-space-sciences/astronomy/solar-system-zones-architecture.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/solar-system-zones-architecture.md	old:explainer	1	1	fixed	Oort Cloud described as material too spread out to be swept up; it is thought to be planetesimals scattered outward by the giant planets
+domains/earth-and-space-sciences/astronomy/spectral-photometry-colors.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/spectral-photometry-colors.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/star-clusters-age-dating.md	how	3	0	ok
+domains/earth-and-space-sciences/astronomy/star-clusters-age-dating.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/star-clusters-age-dating.md	old:core-idea	1	1	fixed	"open clusters (young, <100 Myr)" contradicted the Explainer (Hyades ~625 Myr) and Q3; now "typically a few Myr to a few hundred Myr old"
+domains/earth-and-space-sciences/astronomy/stellar-effective-temperature-color.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/stellar-effective-temperature-color.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	how	4	0	ok	1.1^16 and 1.1^4 re-derived
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	mis	6	0	ok
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	old:core-idea	1	1	fixed	"Unlike the pp chain, the CNO cycle is temperature-sensitive"; pp is ~T^4; now "far more temperature-sensitive than the pp chain"
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	old:explainer	1	1	fixed	bottleneck placed at C-13 + p; the slowest step is N-14 + p -> O-15 (as the file's own questions say); moved the phrase
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	old:q:1:explanation	1	1	fixed	15 -> 17 MK gives (17/15)^16 ~ 7, ratio to pp ~4.5, not "tens to hundreds"; replaced with the 10% rule (x4.6 vs x1.5)
+domains/earth-and-space-sciences/astronomy/stellar-fusion-cno-cycle.md	old:q:2:explanation	1	1	fixed	garbled nuclide notation "¹He⁴"; now "⁴He"
+domains/earth-and-space-sciences/astronomy/stellar-fusion-triple-alpha-process.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/stellar-fusion-triple-alpha-process.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/stellar-fusion-triple-alpha-process.md	old:core-idea	1	1	fixed	"Friedrich Hoyle" -> "Fred Hoyle"
+domains/earth-and-space-sciences/astronomy/stellar-fusion-triple-alpha-process.md	old:q:0:explanation	1	1	fixed	"happens to match exactly"; the Hoyle state lies ~0.29 MeV above the Be-8 + alpha threshold, reached thermally
+domains/earth-and-space-sciences/astronomy/stellar-fusion-triple-alpha-process.md	old:q:2:explanation	1	1	fixed	helium ignition ends the red-giant-branch phase, not begins it; "only ... degenerate" cores wrong for intermediate-mass stars
+domains/earth-and-space-sciences/astronomy/stellar-interior-structure-hydrostatic-equilibrium.md	mis	6	0	ok	older How section is generic study advice (not in scope, not changed)
+domains/earth-and-space-sciences/astronomy/stellar-interior-structure-hydrostatic-equilibrium.md	old:q:0:question	1	1	fixed	stem asked about "the next hours to days", where distractor A ("nothing observable") is arguably right and the explanation and new bullet give a millions-of-years timescale; stem now "the following millions of years"
+domains/earth-and-space-sciences/astronomy/supernova-type-ia-thermonuclear.md	how	4	0	ok	m - M = 35 -> 100 Mpc re-derived
+domains/earth-and-space-sciences/astronomy/supernova-type-ia-thermonuclear.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/supernova-type-ia-thermonuclear.md	old:q:1:explanation	1	1	fixed	stray "ε-NTU method" (heat-exchanger term); now "The method"
+domains/earth-and-space-sciences/astronomy/supernova-type-ia-thermonuclear.md	old:q:3:explanation	1	1	fixed	"scatter in peak luminosity reduced to 5-7%"; ~0.1-0.15 mag is 10-15% in luminosity, 5-7% in distance; reworded to distance. "factor of 10-15" spread left as is (holds only with subluminous events included)
+domains/earth-and-space-sciences/astronomy/supernova-type-ia-thermonuclear.md	old:explainer	1	1	fixed	same 5-7% luminosity/distance slip; reworded to distance
+domains/earth-and-space-sciences/astronomy/supernova-type-ii-core-collapse.md	how	4	0	ok	(3/5)GM^2/R = 3.1e46 J re-derived
+domains/earth-and-space-sciences/astronomy/supernova-type-ii-core-collapse.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/supernova-type-ii-core-collapse.md	old:q:1:explanation	1	1	fixed	"10^44 J per solar mass" of iron photodisintegrated is ~17x low; 8.8 MeV/nucleon gives ~1.7e44 J per 0.1 Msun
+domains/earth-and-space-sciences/astronomy/supernova-type-ii-core-collapse.md	old:explainer	1	1	fixed	"every grain of iron in Earth's core" from core-collapse SNe; Type Ia make a large share of iron; now "most of the oxygen ... and a large share of the iron"
+domains/earth-and-space-sciences/astronomy/supernova-type-ii-core-collapse.md	old:explainer	1	1	fixed	r-process stated as made in the explosion; now hedged (debated vs neutron-star mergers)
+domains/earth-and-space-sciences/astronomy/terrestrial-planets-formation.md	mis	6	0	ok	older How section is generic study advice (not in scope, not changed)
+domains/earth-and-space-sciences/astronomy/variable-stars-and-asteroseismology.md	how	4	0	ok
+domains/earth-and-space-sciences/astronomy/variable-stars-and-asteroseismology.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/variable-stars-and-asteroseismology.md	old:core-idea	1	1	fixed	"~1% accuracy" applied to both Cepheid and RR Lyrae P-L relations; only the best Cepheid calibrations reach ~1-2%
+domains/earth-and-space-sciences/astronomy/white-dwarf-remnants.md	how	4	0	ok	density and teaspoon mass re-derived (1.1e9 kg/m^3, ~5.4 t)
+domains/earth-and-space-sciences/astronomy/white-dwarf-remnants.md	mis	8	0	ok
+domains/earth-and-space-sciences/astronomy/white-dwarf-remnants.md	old:core-idea	1	1	fixed	"billion-ton remnants"; a 0.6 Msun white dwarf is ~1e27 tonnes; now "extremely dense remnants"
+domains/earth-and-space-sciences/astronomy/white-dwarf-remnants.md	old:explainer	1	1	fixed	0.5-8 Msun range said to include "the vast majority of all stars"; most stars are red dwarfs below 0.5 Msun; clause dropped
+domains/earth-and-space-sciences/astronomy/white-dwarf-remnants.md	old:q:1:explanation	1	1	fixed	carbon "ignites throughout the degenerate core simultaneously"; models ignite near the center and a flame spreads; now "ignites near the center"
+domains/earth-and-space-sciences/astronomy/x-ray-binary-systems.md	how	4	0	ok	GM/R = 1.86e16 J/kg = 0.21 c^2; Wien peak 0.29 nm re-derived
+domains/earth-and-space-sciences/astronomy/x-ray-binary-systems.md	mis	6	1	fixed	bullet 2 said infalling gas always forms a disk; the file's Explainer notes wind-fed HMXBs may lack a full disk; scoped to Roche-lobe overflow
