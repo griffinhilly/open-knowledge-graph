@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Address Resolution Protocol (ARP) is a Layer 2.5 protocol that maps IPv4 addresses to MAC addresses on a local network segment. When a host needs to send a packet to a destination IP address on the same link, it broadcasts an ARP request; the host with that IP responds with its MAC address, allowing the sender to frame the packet correctly.
 
+## How It's Best Learned
+Run `arp -a` (or `ip neigh` on Linux), delete one local host's entry, and ping that host while capturing in Wireshark. The capture shows the broadcast request, the unicast reply, and the entry returning to the cache. Next, delete the gateway's entry and ping an off-subnet address: the new ARP request asks for the gateway's IP, not the remote host's.
+
+## Common Misconceptions
+- To reach a remote server, my computer ARPs for that server's MAC address. (ARP works only on the local link; for an off-subnet destination the host ARPs for its default gateway and puts the gateway's MAC in the frame.)
+- ARP replies are broadcast, just like ARP requests. (Requests go to the broadcast MAC address, but a normal reply is sent unicast back to the requester.)
+- A host accepts only ARP replies to requests it sent. (Many implementations accept unsolicited replies and update their cache, and ARP has no authentication, which is the weakness ARP spoofing exploits.)
+- IPv6 hosts use ARP too. (IPv6 replaces ARP with Neighbor Discovery, which uses ICMPv6 messages sent to multicast addresses.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +80,4 @@ The **ARP process** works through a simple broadcast-and-reply mechanism. The se
 
 ARP entries have a finite **time-to-live** (typically 1–20 minutes depending on the operating system), after which they expire and must be refreshed. This ensures that if a device changes its network interface or IP assignment, stale mappings do not persist indefinitely. You can inspect the ARP table on most systems with `arp -a`, and you will see entries for every local host your machine has recently communicated with. When the destination IP address is not on the local network, the sender ARPs for the **default gateway's MAC address** instead — the router will handle forwarding the packet to the remote network, but it still needs to be reached via a local Ethernet frame.
 
-ARP's simplicity is also its vulnerability. Because any device can send an ARP reply — even unsolicited — an attacker can send forged ARP replies claiming that their MAC address corresponds to the gateway's IP address. This **ARP spoofing** (or ARP poisoning) attack redirects traffic through the attacker's machine, enabling man-in-the-middle interception. ARP has no authentication mechanism; it trusts every reply it receives. This is why ARP security extensions like Dynamic ARP Inspection (DAI) exist at the switch level, and why IPv6 replaced ARP entirely with the more secure Neighbor Discovery Protocol (NDP).
+ARP's simplicity is also its vulnerability. Because any device can send an ARP reply — even unsolicited — an attacker can send forged ARP replies claiming that their MAC address corresponds to the gateway's IP address. This **ARP spoofing** (or ARP poisoning) attack redirects traffic through the attacker's machine, enabling man-in-the-middle interception. ARP has no authentication mechanism; it trusts every reply it receives. This is why ARP security extensions like Dynamic ARP Inspection (DAI) exist at the switch level. IPv6 replaced ARP with the Neighbor Discovery Protocol (NDP), which faces the same kind of spoofing unless extra protections such as Secure Neighbor Discovery (SEND) are deployed.

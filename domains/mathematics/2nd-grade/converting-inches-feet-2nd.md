@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 12 inches equals 1 foot. To convert, multiply feet by 12 to get inches, or divide inches by 12 to get feet. For example, 2 feet = 24 inches.
 
+## How It's Best Learned
+Lay 12-inch rulers end to end along a hallway and keep a running count of inches as each ruler is added: 12, 24, 36. Record the counts in a table of feet and inches. Then measure an object longer than one ruler, such as a desk, and write the length both ways, for example 2 feet 6 inches and 30 inches.
+
+## Common Misconceptions
+- To change feet to inches, add 12. (Each foot is 12 inches, so 3 feet is 3 groups of 12, which is 36 inches, not 15.)
+- 2 feet 6 inches is 26 inches. (2 feet is 24 inches, so 2 feet 6 inches is 24 + 6 = 30 inches.)
+- The bigger number is always the longer length, so 30 inches is longer than 3 feet. (3 feet is 36 inches, which is longer than 30 inches.)
+
 ## Questions
 
 ```yaml
@@ -70,6 +78,6 @@ You have already practiced measuring lengths using a ruler — you know that inc
 
 Think of a foot as a group, like an egg carton holds 12 eggs. Just as 2 cartons hold 24 eggs, 2 feet hold 24 inches. To go from feet to inches — from big units to small units — you **multiply by 12**. You are "unpacking" each foot into its 12 individual inches. So 3 feet = 3 × 12 = 36 inches.
 
-To go the other direction — from inches to feet — you ask: "How many groups of 12 fit into this number?" That is **division**. If you have 36 inches and want to know how many feet that is, you divide: 36 ÷ 12 = 3 feet. The same relationship, used in reverse. A useful memory trick: going to **s**maller units means you **m**ultiply (both start with the same feeling — things get bigger in count), and going to larger units means you divide.
+To go the other direction — from inches to feet — you ask: "How many groups of 12 fit into this number?" That is **division**. If you have 36 inches and want to know how many feet that is, you divide: 36 ÷ 12 = 3 feet. The same relationship, used in reverse. A useful rule: going to smaller units means you multiply (the count gets bigger), and going to larger units means you divide.
 
 In everyday life, you might measure something with a ruler and get a number bigger than 12. Converting to feet makes large measurements easier to say and compare. A table that is 36 inches wide is easier to picture as 3 feet wide. Practice by measuring objects around you with a ruler and then writing the same length two ways — once in inches and once in feet and inches.

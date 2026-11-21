@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Each layer in the protocol stack encapsulates data from the layer above by prepending its own header, creating a nested structure of headers and payload. When data moves down the stack, each layer adds headers; when it moves up, each layer removes its headers. This encapsulation allows protocols to operate independently while maintaining the abstraction boundaries that define the layered architecture.
 
+## How It's Best Learned
+Open a captured web request in Wireshark and expand the details pane: Ethernet, then IP, then TCP, then HTTP, each nested in the one before. Draw the frame as nested boxes with the Ethernet trailer at the end. Then add up the overhead at minimum header sizes: a 1,000-byte payload gains 20 bytes of TCP, 20 of IP and 18 of Ethernet header plus trailer, giving 1,058 bytes.
+
+## Common Misconceptions
+- The Ethernet header the sender adds reaches the destination unchanged. (Each router strips the incoming frame and builds a new one for the next link, while the IP header travels end to end with small changes such as the TTL.)
+- Encapsulation hides the data inside it. (Headers wrap the data but any device can read them; hiding content needs a separate mechanism such as TLS.)
+- Every layer adds both a header and a trailer. (Most layers add only a header; trailers appear mainly at the link layer, such as Ethernet's frame check sequence.)
+- Segment, packet and frame are three names for the same thing. (Each names the unit at one layer, a TCP segment inside an IP packet inside a link-layer frame.)
+
 ## Questions
 
 ```yaml

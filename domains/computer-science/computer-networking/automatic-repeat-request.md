@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 ARQ protocols recover from packet loss by having the receiver acknowledge correct receipt and the sender retransmit unacknowledged packets. Stop-and-wait ARQ sends one packet at a time and waits for acknowledgment, while sliding-window variants (Go-Back-N, Selective Repeat) allow multiple outstanding packets. ARQ is fundamental to reliable data transfer in networks.
 
+## How It's Best Learned
+Draw sender and receiver timelines, with time running down the page, for Stop-and-Wait, Go-Back-N and Selective Repeat, losing the same packet in each and counting the transmissions. Add a case where an ACK is lost instead, to see why sequence numbers are needed. Then compute Stop-and-Wait utilization: a 1,000-bit packet at 1 Mbps over a 30 ms RTT keeps the link busy 1 ms out of 31, about 3%.
+
+## Common Misconceptions
+- A timeout means the data packet was lost. (The packet may have arrived while its ACK was lost or delayed; sequence numbers let the receiver discard the duplicate copy and acknowledge it again.)
+- Go-Back-N resends only the packet that was lost. (It resends the lost packet and every unacknowledged packet after it, because its receiver discards out-of-order arrivals; Selective Repeat resends only the missing ones.)
+- ARQ repairs the corrupted bits in a damaged packet. (Plain ARQ detects the damage, discards the packet and obtains a fresh copy by retransmission; repairing bits in place is the job of forward error correction.)
+- A bigger window keeps raising throughput. (Gains stop once the window covers the bandwidth-delay product, and in Selective Repeat the window can be at most half the sequence-number space or old and new packets become ambiguous.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Load balancers distribute incoming requests across multiple servers to balance load, improve throughput, and provide fault tolerance. They may operate at layer 4 (transport) for simple round-robin distribution or layer 7 (application) for sophisticated decisions based on request content. Load balancing is essential for scaling services and maintaining availability.
 
+## How It's Best Learned
+Put HAProxy in front of two local test servers that each reply with their own name, and send repeated `curl` requests to watch round-robin alternate. Slow one server down, switch to least-connections, and send concurrent load with a tool such as `ab`: the slow server now receives fewer requests. Then stop one server and watch its health check fail and its traffic move to the other.
+
+## Common Misconceptions
+- Round-robin spreads the work evenly. (It spreads the number of requests evenly; when requests differ in cost or servers differ in speed, some servers end up much busier than others.)
+- A Layer 4 load balancer can route by URL path. (It sees addresses and ports; routing by path, header or cookie needs a Layer 7 balancer that parses the request.)
+- Adding a load balancer removes every single point of failure. (The balancer becomes one itself unless it runs as a redundant pair or cluster.)
+- Session affinity has no downside. (Pinning a client to one server keeps its state in place but can unbalance load and loses the state if that server fails; keeping sessions in a shared store avoids both problems.)
+
 ## Questions
 
 ```yaml

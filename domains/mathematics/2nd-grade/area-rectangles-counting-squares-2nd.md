@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Area is the space inside a shape. Count the number of unit squares (like tiles) that cover a rectangle to find its area. A rectangle that is 3 units long and 2 units wide covers 6 unit squares, so its area is 6 square units.
 
+## How It's Best Learned
+Have learners cover paper rectangles with color tiles or square sticky notes, leaving no gaps or overlaps, and count them. Then draw the same rectangle on grid paper and count row by row (4, 8, 12) to link tiling with repeated addition. Comparing a 2-by-6 and a 3-by-4 rectangle, which both cover 12 squares, shows that different shapes can have the same area.
+
+## Common Misconceptions
+- You find area by adding the length and the width. (A 3-by-4 rectangle covers 12 unit squares, not 7, because area counts every square inside.)
+- Gaps or overlaps between tiles do not matter as long as you count the tiles. (Tiles must cover the shape with no gaps and no overlaps, or the count will not match the area.)
+- Area is measured in units, the same as length. (Area counts squares, so it is given in square units, such as square centimeters.)
+- A rectangle that looks longer has more area. (A 1-by-10 rectangle covers 10 squares, while a 4-by-4 square covers 16.)
+
 ## Questions
 
 ```yaml

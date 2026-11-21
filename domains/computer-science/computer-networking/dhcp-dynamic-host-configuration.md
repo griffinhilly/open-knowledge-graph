@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 DHCP automatically assigns IP addresses and network configuration to clients from a pool of addresses managed by a server. Clients request a lease for a specific duration and must renew it to maintain their address; leases expiring return addresses to the pool. DHCP eliminates manual configuration errors and simplifies network management, especially in environments with mobile or frequently-changing devices.
 
+## How It's Best Learned
+Capture a full exchange in Wireshark while forcing a new lease (`ipconfig /release` then `ipconfig /renew` on Windows). Fill a table with each message's source and destination IP, noting the client's 0.0.0.0 source and the broadcast destinations. Then read the lease time and work out when renewal (T1, half the lease) and rebinding (T2, 87.5% of the lease) will begin.
+
+## Common Misconceptions
+- A new client sends its Discover straight to the DHCP server. (The client has no address and does not know the server, so it broadcasts the Discover from 0.0.0.0 to 255.255.255.255.)
+- DHCP hands out IP addresses and nothing else. (The same exchange delivers the subnet mask, default gateway, DNS servers, lease time and other settings as DHCP options.)
+- Every subnet needs its own DHCP server. (A router can act as a DHCP relay agent, forwarding a client's broadcast as unicast to a central server, so one server can serve many subnets.)
+- A device keeps its address until it leaves the network. (It holds the address for the lease period and must renew it; if the lease expires unrenewed, the server can give the address to another device.)
+
 ## Questions
 
 ```yaml

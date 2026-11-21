@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 HTTPS wraps HTTP with TLS (formerly SSL), adding encryption and authentication. TLS uses public-key cryptography to establish a secure session, then switches to symmetric encryption for efficiency. X.509 certificates prove server identity, protecting against man-in-the-middle attacks.
 
+## How It's Best Learned
+Open a site's certificate in the browser and walk the chain from the site certificate through an intermediate to a root in the trust store, noting names and validity dates. Then run `openssl s_client -connect example.com:443` to see the negotiated TLS version, cipher suite and chain. A Wireshark capture of the same connection typically shows the server name in plain text in the first handshake message, while the HTTP data that follows is encrypted.
+
+## Common Misconceptions
+- The padlock means the site is safe and honest. (It means the connection is encrypted and the certificate matches the domain; phishing sites can hold valid certificates too.)
+- The certificate's public key encrypts all the page data. (Public-key operations authenticate the server and set up shared keys during the handshake; the data itself is encrypted with fast symmetric ciphers such as AES.)
+- HTTPS hides which website I am visiting. (The path and content are encrypted, but the server's IP address stays visible, and the host name usually shows in DNS lookups and in the handshake's SNI field.)
+- SSL certificates and TLS certificates are different things. (Both names refer to the same X.509 certificates; "SSL" is a legacy name, and the old SSL protocol versions are disabled in modern browsers.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +44,7 @@ HTTPS wraps HTTP with TLS (formerly SSL), adding encryption and authentication. 
     - "It generates the symmetric session key used for encrypting data"
     - "It replaces public-key cryptography to make the handshake more efficient"
   answer: 1
-  explanation: "Encryption alone does not tell you *who* you are encrypting data for. Without certificate authentication, an attacker could intercept your connection, present their own public key, and read your 'encrypted' traffic — a man-in-the-middle attack. The X.509 certificate, signed by a trusted Certificate Authority, proves the public key actually belongs to the claimed domain. Option C is a common confusion: the certificate contains the server's public key but does not generate the session key — that comes from the Diffie-Hellman exchange."
+  explanation: "Encryption alone does not tell you *who* you are encrypting data for. Without certificate authentication, an attacker could intercept your connection, present their own public key, and read your 'encrypted' traffic — a man-in-the-middle attack. The X.509 certificate, signed by a trusted Certificate Authority, proves the public key actually belongs to the claimed domain. Option C is a common confusion: the certificate contains the server's public key but does not generate the session key — that comes from the key exchange (Diffie-Hellman in TLS 1.3)."
 
 - question: "Why does TLS use public-key cryptography during the handshake but switch to symmetric encryption (like AES) for the actual data transfer?"
   type: multiple-choice

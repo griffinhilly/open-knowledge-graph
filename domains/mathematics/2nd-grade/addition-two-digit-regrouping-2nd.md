@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When ones sum to 10 or more, regroup 10 ones as 1 ten. In 27 + 15: ones sum to 12 (regroup as 1 ten + 2 ones), then add tens (2 + 1 + 1 = 4 tens), yielding 42. Regrouping preserves place value.
 
+## How It's Best Learned
+Model 27 + 15 on a place-value mat with base-ten blocks: 2 rods and 7 cubes, then 1 rod and 5 cubes. Push the 12 cubes together, trade 10 of them for a rod, and record each move in the written problem beside the mat. Then have learners decide before computing whether the ones reach 10, as in 34 + 25 (no) versus 34 + 28 (yes).
+
+## Common Misconceptions
+- When the ones add to 12, you write 12 below the ones column. (Each place holds one digit, so 12 ones is recorded as 2 ones, with 1 ten moved to the tens column.)
+- The carried 1 is worth one. (The carried 1 stands for 1 ten, made from the 10 ones that were traded.)
+- The small carried 1 is only a reminder and does not get added. (The carried ten is part of the sum, so in 27 + 15 the tens are 2 + 1 + 1 = 4.)
+
 ## Questions
 
 ```yaml

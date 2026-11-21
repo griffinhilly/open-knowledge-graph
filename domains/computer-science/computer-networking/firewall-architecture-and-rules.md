@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Firewalls filter traffic based on rules matching packet headers (stateless) or connection state (stateful), allowing or blocking flows to implement security policies. Stateless firewalls make decisions on individual packets; stateful firewalls track connection state and can make decisions based on the conversation history. Modern firewalls also perform deep packet inspection and application-layer filtering.
 
+## How It's Best Learned
+Write an ordered rule list for three zones (internet, DMZ, internal) and trace five or six test packets through it by hand, marking the first rule each one matches. Include a broad permit above a specific deny and watch the deny go dead. Then trace a web server's reply through a stateless filter and through a stateful one to see why only the stateless filter needs an inbound rule.
+
+## Common Misconceptions
+- A firewall applies the most specific rule that matches. (Many firewalls stop at the first matching rule in list order, so a broad rule placed above a narrow one overrides it.)
+- A stateful firewall needs a separate allow rule for return traffic. (Its connection table admits replies that belong to sessions started from inside, so those replies need no inbound rule.)
+- Blocking a port blocks the application that usually runs on it. (Applications can move to other ports or tunnel inside allowed ones such as 443, which is one reason next-generation firewalls inspect payloads.)
+- A perimeter firewall stops every attack. (It cannot stop attacks that start inside the network, ride on traffic it is set to allow, or hide in encrypted content it does not inspect.)
+
 ## Questions
 
 ```yaml

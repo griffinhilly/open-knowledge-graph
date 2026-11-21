@@ -25,7 +25,16 @@ status: validated
 # Content Delivery Networks (CDNs)
 
 ## Core Idea
-A CDN is a geographically distributed network of caches (edge servers) that store copies of popular content. CDNs intercept DNS requests and direct clients to the nearest edge server, reducing latency and bandwidth costs. Modern CDNs like Akamai, Cloudflare, and AWS CloudFront are critical infrastructure for web performance.
+A CDN is a geographically distributed network of caches (edge servers) that store copies of popular content. CDNs typically answer DNS requests for the content they serve and direct clients to the nearest edge server, reducing latency and bandwidth costs. Modern CDNs like Akamai, Cloudflare, and AWS CloudFront are critical infrastructure for web performance.
+
+## How It's Best Learned
+Run `dig` on a CDN-hosted hostname and follow its CNAME chain into the CDN's own domain. Repeat the lookup through a resolver on a different network and compare the edge addresses returned. Then fetch one asset twice with `curl -I` and compare headers such as `Age` or the CDN's cache-status header, which show a miss turning into a hit.
+
+## Common Misconceptions
+- A CDN keeps a full copy of the website on every edge server. (Most edge caches hold only objects that were requested at that location, fetch others from the origin on a miss, and evict items that go unused.)
+- A CDN helps only with static files. (Static content gains the most from caching, but CDNs also speed dynamic pages by terminating connections near users and keeping warm connections to the origin.)
+- The CDN knows each user's exact location. (DNS-based steering usually sees the address of the user's recursive resolver, not the user's own, so a user on a distant resolver can be sent to a distant edge; the EDNS Client Subnet extension narrows this gap.)
+- Content on a CDN changes as soon as the origin changes. (Edge copies stay until their cache lifetime runs out or the site purges them, so users can see the old version for a while.)
 
 ## Questions
 
@@ -48,7 +57,7 @@ A CDN is a geographically distributed network of caches (edge servers) that stor
     - "Redirection requires a 301 HTTP response, which introduces additional round trips that eliminate any latency savings"
     - "CDNs cannot determine a user's geographic location, so routing decisions are made randomly"
   answer: 1
-  explanation: "CDN routing is DNS-based, not HTTP-based. When the user's browser resolves the domain, the CDN's authoritative DNS server returns the IP of the nearest edge server — the routing decision happens before any HTTP connection is made. The browser then connects directly to that edge server. If the CDN worked by inspecting HTTP requests after connection, the user would still have connected to a distant server first, negating much of the latency benefit."
+  explanation: "In the common DNS-based design, CDN routing happens at name resolution, not by inspecting HTTP requests; anycast-based CDNs also choose the edge before any HTTP request is sent. When the user's browser resolves the domain, the CDN's authoritative DNS server returns the IP of the nearest edge server — the routing decision happens before any HTTP connection is made. The browser then connects directly to that edge server. If the CDN worked by inspecting HTTP requests after connection, the user would still have connected to a distant server first, negating much of the latency benefit."
 
 - question: "CDN caching is most effective for dynamic, personalized content — such as a user's account dashboard — because that content generates the highest volume of requests."
   type: true-false

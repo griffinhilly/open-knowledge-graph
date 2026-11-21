@@ -21,7 +21,16 @@ status: validated
 # Multicast Routing Protocols
 
 ## Core Idea
-Multicast routing forwards packets from a sender to all members of a group using minimal spanning trees, avoiding unnecessary duplication. Protocol Independent Multicast (PIM) is a widely deployed multicast routing protocol that supports both source-specific and shared trees. Multicast is essential for bandwidth-efficient delivery of video, audio, and other one-to-many applications.
+Multicast routing forwards packets from a sender to all members of a group using distribution trees (shortest-path trees rooted at the source or shared trees rooted at a rendezvous point), avoiding unnecessary duplication. Protocol Independent Multicast (PIM) is a widely deployed multicast routing protocol that supports both source-specific and shared trees. Multicast is essential for bandwidth-efficient delivery of video, audio, and other one-to-many applications.
+
+## How It's Best Learned
+Draw about eight routers with one source and three receivers. Build the source tree with the reverse-path check: a router accepts a packet only on its interface toward the source. Then pick a rendezvous point, build the shared tree from the receivers' joins, and count the copies on each link in both trees. Compare with unicast by counting copies on the link next to the source.
+
+## Common Misconceptions
+- The source sends one copy per receiver, and routers just forward them. (The source sends a single copy, and routers replicate it only where the tree branches.)
+- PIM runs its own routing algorithm. (PIM reuses the unicast routing table, built by OSPF, BGP or static routes, to find the path back toward a source or rendezvous point.)
+- Multicast trees grow outward from the source. (In PIM Sparse Mode the tree is built from the receivers' side, as join messages travel toward the rendezvous point or source.)
+- Multicast works across the public internet the way unicast does. (Multicast routing between providers is rarely enabled, so multicast is mostly used inside enterprise, campus and provider networks such as IPTV systems.)
 
 ## Questions
 

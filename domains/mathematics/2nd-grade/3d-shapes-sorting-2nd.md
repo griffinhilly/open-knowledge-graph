@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Three-dimensional shapes include cubes, rectangular prisms, cylinders, cones, and spheres. They have faces (flat surfaces), edges, and vertices. Sort 3D shapes by properties like whether they roll, stack, or have curved surfaces.
 
+## How It's Best Learned
+Bring real objects: a ball, a soup can, a cereal box, a number cube and a cone-shaped block. Let learners test each one on a tilted book and record in a table whether it rolls, slides or stacks. Then they match each object to its shape name, count the flat faces by touch, and sort the set by a rule they say aloud, such as "has a curved surface."
+
+## Common Misconceptions
+- A cube and a square are the same shape. (A square is flat and two-dimensional; a cube is a solid with 6 square faces.)
+- A cylinder is all curved, so it has no flat parts. (A cylinder has two flat circular ends as well as its curved surface, which is why it can stand and also roll.)
+- Each shape can go in only one sorting group. (A shape belongs in every group whose rule it meets, so a cylinder fits both "rolls" and "stacks.")
+- A cylinder lying on its side is a different shape from a cylinder standing up. (Moving or turning a solid does not change its faces, edges or vertices.)
+
 ## Questions
 
 ```yaml

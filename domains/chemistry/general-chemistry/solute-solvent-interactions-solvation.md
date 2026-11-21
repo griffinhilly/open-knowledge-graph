@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Dissolution occurs when solute-solvent interactions overcome solute-solute and solvent-solvent interactions. Solvation (or hydration in water) is the process where solvent molecules surround and stabilize dissolved ions or molecules. Polar solvents excel at dissolving ionic compounds; nonpolar solvents dissolve nonpolar solutes (like dissolves like).
 
+## How It's Best Learned
+Draw dissolving as a three-line energy ledger: separate solute particles, separate solvent molecules, then form solute-solvent contacts. Sketch one Na⁺ and one Cl⁻, each ringed by four water molecules, with oxygen facing Na⁺ and hydrogens facing Cl⁻. Then predict whether salt, sugar, ethanol and vegetable oil dissolve in water, and check by stirring small amounts into water.
+
+## Common Misconceptions
+- Dissolving is the solute breaking into small pieces, and the solvent plays no active part. (Solvent molecules surround and stabilize each dissolved particle. Without strong enough solute-solvent attractions, the solute stays together.)
+- In a hydration shell, water's hydrogen atoms point toward every ion. (Water orients by charge: the partly negative oxygen faces cations such as Na⁺, and the partly positive hydrogens face anions such as Cl⁻.)
+- Dissolving always releases heat because new attractions form. (Some solutes, such as ammonium nitrate, dissolve endothermically. They still dissolve because the entropy gain is large enough.)
+- Oil and water separate because they have different densities. (Density decides which layer ends up on top. They separate because water molecules attract each other much more strongly than they attract oil.)
+
 ## Questions
 
 ```yaml
@@ -61,6 +70,7 @@ Dissolution occurs when solute-solvent interactions overcome solute-solute and s
 - question: "Explain why ethanol (which has an -OH group) is miscible with water in all proportions, while hexane (a nonpolar hydrocarbon) separates from water immediately."
   type: short-answer
   answer: "Ethanol's -OH group can form hydrogen bonds with water molecules, providing strong solute-solvent interactions. The energy gained from these ethanol-water hydrogen bonds is sufficient to compensate for disrupting the water-water and ethanol-ethanol hydrogen bonds being broken. Hexane is nonpolar and can only offer London dispersion forces to water. These are far too weak to compensate for disrupting water's strong hydrogen-bonding network, so the energy balance strongly disfavors dissolution. This is the 'like dissolves like' principle in operation: matching interaction types makes dissolution thermodynamically favorable."
+  explanation: "The deciding factor is the kind of attraction each molecule can offer water. Ethanol's -OH group can both donate and accept hydrogen bonds, so ethanol molecules fit into water's hydrogen-bonding network and replace the water-water contacts they disrupt. Hexane has no polar groups, so mixing it with water would break hydrogen bonds and give back only weak dispersion forces. 'Like dissolves like' is shorthand for this match between interaction types."
 ```
 
 ## Explainer

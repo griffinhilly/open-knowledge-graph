@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Ionic formulas are determined by balancing positive (cation) and negative (anion) charges. The formula shows the simplest whole-number ratio of ions, with no net charge. Polyatomic ions are written as units. The cation is named first, followed by the anion. Understanding charge and valence is essential for writing correct formulas.
 
+## How It's Best Learned
+Write each ion with its charge before combining, then use the lowest common multiple of the charges to set the counts. For Al³⁺ and SO₄²⁻ the multiple is 6, so two Al³⁺ (+6) balance three SO₄²⁻ (−6), giving Al₂(SO₄)₃. Check every finished formula by adding the charges to confirm they total zero.
+
+## Common Misconceptions
+- The subscript after an ion in a formula is its charge. (Subscripts count ions, and charges are not written in the formula. In CaCl₂, the 2 means two chloride ions, each with a −1 charge.)
+- Any subscripts in a formula can be reduced, including those inside a polyatomic ion. (Reduce only the numbers of ions. Sodium peroxide is Na₂O₂, not NaO, because the peroxide ion is O₂²⁻.)
+- A polyatomic ion needs parentheses every time it appears. (Parentheses are needed when there is more than one of that ion. One sulfate ion, as in CaSO₄, needs none.)
+- A transition metal has one fixed charge, like a Group 1 or Group 2 metal. (Many transition metals form more than one ion, such as Fe²⁺ and Fe³⁺. The Roman numeral in a name like iron(III) oxide gives the charge, so the formula is Fe₂O₃.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Ionic formulas are determined by balancing positive (cation) and negative (anion
 
 - question: "Why must you reduce the ratio to its simplest whole numbers after applying the criss-cross method? Give an example where failing to do so would produce a wrong formula."
   type: short-answer
-  answer: "Ionic formulas express the simplest whole-number ratio of ions — the empirical ratio in the crystal lattice. The criss-cross method ensures charge balance but can produce non-simplified ratios. For example, Mg²⁺ and O²⁻ criss-cross to Mg₂O₂, but the correct formula is MgO (ratio 1:1). Reporting Mg₂O₂ implies a different compound than MgO and would give incorrect molar masses and stoichiometric calculations."
+  answer: "Ionic formulas express the simplest whole-number ratio of ions — the empirical ratio in the crystal lattice. The criss-cross method ensures charge balance but can produce non-simplified ratios. For example, Mg²⁺ and O²⁻ criss-cross to Mg₂O₂, but the correct formula is MgO (ratio 1:1). Reporting Mg₂O₂ breaks the formula-unit convention and doubles the formula mass used in molar-mass and stoichiometric calculations."
   explanation: "Simplification is required because ionic formulas are empirical — they describe the fundamental ratio, not the absolute count of ions. Two formulas with the same ratio (MgO and Mg₂O₂) describe the same compound; only the simplified form is the accepted convention."
 ```
 

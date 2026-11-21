@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Mental math strategies for subtraction include counting on, counting back, using tens, and relating subtraction to addition. For example, 45 - 18 can be solved by counting up from 18 to 45 (18 → 20 → 45 is 2 + 25 = 27).
 
+## How It's Best Learned
+Draw each problem on an open number line. For 53 − 28, jump from 28 to 30, then to 50, then to 53, and add the jumps: 2 + 20 + 3 = 25. Then solve it again by taking 30 from 53 to get 23 and adding 2 back. Comparing the two lines helps learners choose a strategy, such as counting up for 62 − 57 and rounding for 71 − 29.
+
+## Common Misconceptions
+- After rounding 29 up to 30, you take away 1 more at the end. (Taking away 30 removes 1 too many, so add 1 back: 71 − 30 = 41, and 41 + 1 = 42.)
+- When counting up, the answer is the number you land on. (The answer is the total of the jumps: counting up from 28 lands on 53, but the difference is 2 + 20 + 3 = 25.)
+- In 45 − 18 you can take the smaller ones digit from the larger, 8 − 5 = 3, and get 33. (The 8 ones are taken from 45, not the other way around; counting up from 18 to 45 shows the answer is 27.)
+
 ## Questions
 
 ```yaml

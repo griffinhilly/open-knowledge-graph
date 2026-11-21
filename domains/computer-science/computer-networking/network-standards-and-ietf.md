@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Internet Engineering Task Force (IETF) develops open standards for Internet protocols through a collaborative process documented in Requests for Comments (RFCs). Standards are crucial for interoperability; without them, networks from different vendors could not communicate. The standards process involves iterative refinement through working groups and community feedback.
 
+## How It's Best Learned
+On rfc-editor.org, look up RFC 793 (TCP) and follow its "Obsoleted by" link to the current specification. Then open an active Internet-Draft in the IETF Datatracker and note its working group, status and expiry date. Reading RFC 2119, which defines how specifications use MUST, SHOULD and MAY, makes every later RFC easier to read.
+
+## Common Misconceptions
+- Every RFC is an Internet standard. (The series also holds informational, experimental, best current practice and historic documents, and each RFC's header states its category.)
+- A published RFC is edited when an error is found. (A published RFC never changes; errata are recorded separately, and revisions come as new RFCs that update or obsolete it.)
+- The IETF sets the standards for every layer of networking. (The IETF focuses on internet protocols such as IP, TCP and HTTP; link technologies such as Ethernet and Wi-Fi are standardized by IEEE 802 committees.)
+- Taking part in the IETF requires a paid membership. (There is no formal membership; anyone can join working-group mailing lists and contribute, though in-person meetings charge a registration fee.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +57,7 @@ The Internet Engineering Task Force (IETF) develops open standards for Internet 
 - question: "TCP, HTTP, DNS, and TLS are all defined in RFC documents that serve as authoritative protocol specifications."
   type: true-false
   answer: true
-  explanation: "True. The RFC series contains the definitive specifications for virtually every Internet protocol. RFC 793 defines TCP, RFC 2616 (and later updates) defines HTTP/1.1, RFC 1035 defines DNS, and various RFCs define TLS. For any Internet protocol, reading the relevant RFC is reading the actual source of truth — not a textbook summary. This is one of the core practical points of studying network standards: these documents are publicly available and are what engineers actually use."
+  explanation: "True. The RFC series contains the definitive specifications for virtually every Internet protocol. RFC 9293 defines TCP (replacing the original RFC 793), RFC 9112 defines HTTP/1.1 (succeeding RFC 2616), RFC 1035 defines DNS, and various RFCs define TLS. For any Internet protocol, reading the relevant RFC is reading the actual source of truth — not a textbook summary. This is one of the core practical points of studying network standards: these documents are publicly available and are what engineers actually use."
 
 - question: "The IETF is a formal membership organization similar to ISO, where participation requires accreditation and proposals advance through official voting."
   type: true-false
@@ -67,6 +76,6 @@ Now that you understand how networks function at a basic level — how data move
 
 The IETF's primary output is the **Request for Comments (RFC)** document series. Despite the humble name — originally these really were requests for feedback — RFCs have become the authoritative specifications for Internet protocols. TCP, IP, HTTP, DNS, TLS, and virtually every protocol you have encountered in networking is defined in one or more RFCs. Each RFC has a number (e.g., RFC 793 for TCP, RFC 2616 for HTTP/1.1) and, once published, is never modified — corrections and updates come as new RFCs that obsolete or extend earlier ones. This creates a traceable history of how each protocol evolved.
 
-The standards process itself is deliberately incremental. A new idea typically starts as an **Internet-Draft**, a working document that expires after six months if not renewed. Working groups — focused teams organized around specific topics like routing, security, or transport — debate, revise, and test these drafts. If a draft gains rough consensus (not unanimity, but general agreement that it is the best available approach), it advances through stages: **Proposed Standard**, **Draft Standard**, and finally **Internet Standard**. In practice, most widely deployed protocols sit at the Proposed Standard level — the bar for full standardization is high, and the community has learned that real-world deployment matters more than formal status.
+The standards process itself is deliberately incremental. A new idea typically starts as an **Internet-Draft**, a working document that expires after six months if not renewed. Working groups — focused teams organized around specific topics like routing, security, or transport — debate, revise, and test these drafts. If a draft gains rough consensus (not unanimity, but general agreement that it is the best available approach), it advances through two maturity levels: **Proposed Standard** and then **Internet Standard** (a middle Draft Standard level was dropped in 2011). In practice, most widely deployed protocols sit at the Proposed Standard level — the bar for full standardization is high, and the community has learned that real-world deployment matters more than formal status.
 
 Why does this matter to you as someone learning networking? Because standards are the reason your laptop can talk to a server running completely different software, built by a different company, in a different country. **Interoperability** — the ability of independent implementations to communicate correctly — is the whole point. When you read a protocol specification, you are reading a contract: if both sides follow this document, communication will succeed. Understanding that these contracts exist, how they are created, and where to find them (the RFC archive at rfc-editor.org) gives you the ability to go beyond textbook descriptions and read the actual source of truth for any Internet protocol.

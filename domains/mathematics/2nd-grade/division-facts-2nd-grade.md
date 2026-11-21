@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Division facts relate directly to multiplication facts. If 2 × 5 = 10, then 10 ÷ 2 = 5 and 10 ÷ 5 = 2. Fact families show this inverse relationship. Students learn division facts linked to known multiplication facts.
 
+## How It's Best Learned
+Start each division fact from a known multiplication fact drawn as an array: a 3-by-4 array of dots shows 3 × 4, 4 × 3, 12 ÷ 3 and 12 ÷ 4. Fact-family triangles help too: put the product at the top and the two factors below, cover one factor, and ask for it. Practice one family at a time, such as the 2s, 5s and 10s, before mixing.
+
+## Common Misconceptions
+- Division facts are a new list to memorize from scratch. (Each division fact comes from a multiplication fact: 18 ÷ 6 = 3 because 6 × 3 = 18.)
+- 3 ÷ 12 is the same fact as 12 ÷ 3. (Changing the order changes the answer: 12 ÷ 3 = 4, but 3 ÷ 12 is less than 1.)
+- Any number divided by 1 equals 1. (Splitting a number into 1 group leaves the whole amount in that group, so 7 ÷ 1 = 7.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Division facts relate directly to multiplication facts. If 2 × 5 = 10, then 10 
   answer: true
   explanation: "Yes — this is exactly the inverse relationship. Every multiplication fact generates two division facts (and another multiplication fact with the factors swapped). The three numbers 4, 8, and 32 form a fact family. Learning one fact for free means you get three more, which is why mastering multiplication facts gives you most of your division fluency at the same time."
 
-- question: "Division facts is expected to be memorized largely separately from multiplication facts, since the two operations work differently."
+- question: "Division facts must be memorized largely separately from multiplication facts, since the two operations work differently."
   type: true-false
   answer: false
   explanation: "This is the key misconception this topic addresses. Because division is the inverse of multiplication, division facts are not independent — they are derived from multiplication facts. 18 ÷ 6 = 3 because 6 × 3 = 18. Students who understand the inverse relationship don't need to memorize a separate set of division facts; they ask 'what times the divisor equals the dividend?' and use what they already know."

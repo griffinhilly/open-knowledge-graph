@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 IGMP allows hosts to join and leave IP multicast groups and informs routers about active group memberships on each link. Routers use IGMP information to decide which multicast groups to forward on each interface. Without IGMP, routers would have to flood all multicast traffic to all links, wasting bandwidth significantly.
 
+## How It's Best Learned
+Join a multicast group on a test machine, for example with a short socket program that sets IP_ADD_MEMBERSHIP, and capture the unsolicited report; then leave the group and capture the departure message. Most current hosts use IGMPv3, so expect version 3 reports sent to 224.0.0.22. Then draw one LAN with three IGMPv2 listeners and walk through a query to see suppression leave a single report.
+
+## Common Misconceptions
+- IGMP routes multicast traffic between routers. (IGMP runs only between hosts and routers on one link; protocols such as PIM build the distribution trees between routers.)
+- To receive a group, a host subscribes with the multicast source. (The host tells its local router through IGMP, and the source is not told who is listening.)
+- The router keeps a list of every host in each group. (In IGMPv1 and v2 the router tracks only whether at least one listener exists on each link, which is why report suppression is safe.)
+- Leaving a group stops the traffic at once. (In IGMPv2 the router first sends a group-specific query and waits for other listeners to answer; in IGMPv1 traffic continues until the membership times out.)
+
 ## Questions
 
 ```yaml

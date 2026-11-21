@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Anycast allows multiple servers to share the same IP address, with routing protocols directing packets to the nearest or best server based on network distance. Unlike unicast (one sender to one receiver) and multicast (one sender to many receivers), anycast provides one-sender-to-one-of-many-receivers semantics. Anycast is used in DNS and CDNs to direct clients to nearby servers.
 
+## How It's Best Learned
+Draw a small topology with three servers advertising the same prefix and several client routers. For each client, pick the route with the best metric and mark which server it reaches. Then withdraw one server's advertisement and redo the selection to see failover happen with no extra machinery. Running `traceroute` to a public anycast resolver from two distant networks shows two different paths ending at the same address.
+
+## Common Misconceptions
+- Anycast sends each packet to the geographically closest server. (Routers choose by routing metrics and policy, such as BGP path selection, so the chosen server is closest in routing terms, which can differ from physical distance.)
+- Anycast is a form of multicast, so every server gets a copy. (Each packet goes to one of the servers that share the address; multicast delivers a copy to every member of a group.)
+- Anycast needs a special protocol or client-side setup. (The servers advertise the same prefix through ordinary routing, and clients send to what looks like a normal IP address.)
+- TCP cannot run over anycast at all. (TCP works when routes stay stable for the life of a connection; the risk is that a route change mid-connection delivers packets to a node that lacks the connection state.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +80,4 @@ Imagine a DNS service that operates servers in New York, London, and Tokyo, all 
 
 Anycast works best for **short, stateless transactions** like DNS queries, where each request-response pair is independent. This is because routing can change: if a network path shifts, subsequent packets might be delivered to a different server than the one that received the first packet. For a single UDP query-and-response this is harmless, but for a long-lived TCP connection, a mid-conversation route change would send packets to a server that has no knowledge of the connection state, breaking the session. Modern CDNs work around this limitation using techniques like connection pinning and flow-aware load balancers, but the natural fit for anycast remains short-lived, stateless protocols.
 
-The practical benefits are twofold: **latency reduction** and **resilience**. Latency drops because users are automatically routed to the geographically nearest server without any client-side configuration or DNS-based geographic steering. Resilience improves because if one anycast node goes offline and stops advertising the route, traffic automatically shifts to the next-closest node — the routing protocol reconverges, and clients are redirected within seconds. This is why the root DNS servers, major public DNS resolvers like 8.8.8.8, and DDoS mitigation services all rely heavily on anycast.
+The practical benefits are twofold: **latency reduction** and **resilience**. Latency drops because users are automatically routed to a server that is nearby in routing terms (usually, though not always, geographically close) without any client-side configuration or DNS-based geographic steering. Resilience improves because if one anycast node goes offline and stops advertising the route, traffic automatically shifts to the next-closest node — the routing protocol reconverges, and clients are redirected within seconds. This is why the root DNS servers, major public DNS resolvers like 8.8.8.8, and DDoS mitigation services all rely heavily on anycast.

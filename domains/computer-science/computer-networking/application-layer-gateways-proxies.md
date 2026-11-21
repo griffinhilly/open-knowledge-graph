@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Application-layer gateways (proxies) terminate client connections, parse application protocol messages, and make forwarding decisions based on application content rather than just network headers. Proxies can filter malicious content, cache responses, rewrite URLs, and enforce policies on application-specific protocols. They provide stronger security than network-layer firewalls but require protocol-specific logic.
 
+## How It's Best Learned
+Point a browser at a local forward proxy such as Squid or mitmproxy and capture traffic on both sides of it. One page load shows two TCP connections with different endpoints and sequence numbers, which makes connection splitting visible. Then sketch a forward proxy and a reverse proxy side by side, labeling whom each one acts for and which party knows it exists.
+
+## Common Misconceptions
+- A proxy forwards packets like a router, with some extra filtering. (A proxy terminates the client's TCP connection and opens a separate one to the server, so it handles application messages rather than individual packets.)
+- A proxy can read HTTPS traffic as easily as plain HTTP. (Without TLS interception, which needs a certificate the clients trust, a proxy sees the destination and encrypted bytes but not the HTTP content.)
+- Forward and reverse proxies are different technologies. (Both are application-layer intermediaries; they differ in placement and in whom they serve, clients for a forward proxy and servers for a reverse proxy.)
+- An application-layer gateway inspects every protocol that passes through it. (It can inspect only protocols it has parsing logic for; other traffic is either tunneled through uninspected or blocked.)
+
 ## Questions
 
 ```yaml

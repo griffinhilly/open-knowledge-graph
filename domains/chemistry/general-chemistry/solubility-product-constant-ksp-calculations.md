@@ -27,6 +27,12 @@ The solubility product constant (Ksp) is the equilibrium expression for a dissol
 ## How It's Best Learned
 Write Ksp expressions for various ionic compounds, calculate Ksp from solubility data, and use Ksp to find solubility. Verify with experimental data.
 
+## Common Misconceptions
+- A larger Ksp always means a more soluble salt. (Ksp values rank solubility directly only for salts with the same ion ratio. For different ratios, solve each Ksp for the molar solubility s and compare those.)
+- Each ion's concentration equals the molar solubility s. (Each ion's concentration is s times its coefficient. For PbCl₂, [Pb²⁺] = s but [Cl⁻] = 2s, so Ksp = s(2s)² = 4s³.)
+- Adding more water or more solid changes the value of Ksp. (Ksp depends on temperature. Adding water lets more salt dissolve, but at saturation the ion concentrations again satisfy the same Ksp.)
+- The undissolved solid belongs in the Ksp expression because it is part of the equilibrium. (A pure solid has constant activity, so it is left out, as in other heterogeneous equilibrium expressions.)
+
 ## Questions
 
 ```yaml

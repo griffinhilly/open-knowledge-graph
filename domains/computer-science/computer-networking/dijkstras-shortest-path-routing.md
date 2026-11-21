@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Dijkstra's algorithm is used in link-state routing protocols like OSPF to compute the shortest path from a router to all other routers in a network. Each router runs Dijkstra independently on its synchronized view of the network topology, producing a shortest-path tree rooted at that router.
 
+## How It's Best Learned
+Run the algorithm by hand with a table of one column per router and one row per step. A small graph works well: A–B 2, A–C 5, B–C 1, B–D 4, C–D 1. From A, C's tentative cost drops from 5 to 3 once B is confirmed, and D's from 6 to 4 once C is. Then read off the forwarding table: every first hop from A is B.
+
+## Common Misconceptions
+- One central controller runs Dijkstra for the whole network. (In OSPF each router runs it separately on the shared topology database, building a tree rooted at itself.)
+- The forwarding table stores the whole shortest path to each destination. (It keeps the next hop and outgoing interface; each router along the way makes its own next-hop decision.)
+- A node's first tentative cost is its final cost. (Tentative costs can drop when a newly confirmed node offers a cheaper route; a cost becomes final when its node enters the confirmed set.)
+- Link cost means physical distance or delay. (In OSPF the cost is a configured metric, by default derived from interface bandwidth, and operators can set it to express their own preferences.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ The algorithm works by maintaining two sets: a **confirmed set** of routers whos
 
 The result is a **shortest-path tree (SPT)** rooted at the source router. Each branch of this tree represents the optimal forwarding path to a destination. The router only needs the first hop of each path to build its **forwarding table**: to reach destination X, send the packet out the interface that leads to the next hop on the shortest path to X. Because every router in the network has the same topology database (synchronized via link-state advertisements), every router independently computes its own SPT, and the forwarding decisions are globally consistent — packets follow optimal paths without loops.
 
-In practice, OSPF (Open Shortest Path First) runs Dijkstra every time the topology changes — a link goes down, a cost changes, or a new router joins. The algorithm's time complexity is O(N² ) for a simple implementation or O(N log N + E) with a priority queue, where N is the number of routers and E is the number of links. For networks of hundreds or even thousands of routers, this runs in milliseconds. The real cost is not computation but **convergence** — the time for all routers to receive the updated topology information and recompute their trees. During convergence, routers may briefly have inconsistent views, potentially causing transient loops or packet drops until the network stabilizes.
+In practice, OSPF (Open Shortest Path First) runs Dijkstra every time the topology changes — a link goes down, a cost changes, or a new router joins. The algorithm's time complexity is O(N²) for a simple implementation or O((N + E) log N) with a binary-heap priority queue, where N is the number of routers and E is the number of links. For networks of hundreds or even thousands of routers, this runs in milliseconds. The real cost is not computation but **convergence** — the time for all routers to receive the updated topology information and recompute their trees. During convergence, routers may briefly have inconsistent views, potentially causing transient loops or packet drops until the network stabilizes.

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Comparing two-digit numbers first examines the tens digits. If they differ, the number with more tens is greater. If tens are equal, compare the ones digits. Understanding place value is key to accurate comparison.
 
+## How It's Best Learned
+Show each number with tens rods and ones cubes side by side, so 48 and 51 appear as 4 rods and 8 cubes against 5 rods and 1 cube. Then find both numbers on a hundreds chart: the one in a lower row, or farther right in the same row, is greater. Practice with pairs that tempt a ones-first guess, such as 39 and 41.
+
+## Common Misconceptions
+- The number with the bigger ones digit is greater, so 48 > 51. (Tens are compared first: 51 has 5 tens and 48 has 4 tens, so 51 > 48.)
+- 27 and 72 are the same because they use the same digits. (27 is 2 tens and 7 ones, while 72 is 7 tens and 2 ones, so 72 is greater.)
+- The pointed end of < or > faces the bigger number. (The open end faces the bigger number and the point faces the smaller one, as in 47 < 53.)
+
 ## Questions
 
 ```yaml

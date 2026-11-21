@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Thermochemistry studies heat changes during chemical reactions. Enthalpy (H) is the heat content at constant pressure. Exothermic reactions release heat (ΔH < 0); endothermic reactions absorb heat (ΔH > 0). Standard enthalpy of reaction (ΔH°rxn) quantifies heat released or absorbed. Hess's law allows calculation of reaction enthalpies from other reactions.
 
+## How It's Best Learned
+Do a coffee-cup calorimetry problem on paper first. If 50.0 g of water warms by 6.00 °C, then q = (50.0 g)(4.184 J/(g·°C))(6.00 °C) = 1255 J, or about 1.26 kJ absorbed by the water, so the reaction's q is about −1.26 kJ. Then run the same sign reasoning for a cold pack, where the water cools and ΔH is positive.
+
+## Common Misconceptions
+- A negative ΔH means the reaction mixture gets colder. (Negative ΔH means the system released heat, so the surroundings, such as the water in a calorimeter, get warmer.)
+- Heat and temperature are the same thing. (Temperature reflects the average kinetic energy of particles; heat is energy transferred because of a temperature difference. A large pool at 20 °C holds far more thermal energy than a cup of boiling water.)
+- A more exothermic reaction goes faster. (ΔH does not set the rate. Rate depends on the activation energy, and a catalyst changes the rate without changing ΔH.)
+- Reversing a reaction leaves ΔH unchanged. (Reversing a reaction flips the sign of ΔH, and doubling the equation doubles ΔH.)
+
 ## Questions
 
 ```yaml

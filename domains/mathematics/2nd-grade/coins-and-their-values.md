@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 U.S. coins have fixed values: a penny = 1¢, nickel = 5¢, dime = 10¢, quarter = 25¢. Students identify coins by appearance and know their values. Understanding coin values enables counting money and making change.
 
+## How It's Best Learned
+Work with real or realistic coins and line them up by value rather than size: penny, nickel, dime, quarter. Practice trades that show the values, such as 5 pennies for a nickel and 2 nickels for a dime. Feeling the edges also helps: dimes and quarters have ridged edges, while pennies and nickels are smooth.
+
+## Common Misconceptions
+- A bigger coin is worth more. (A dime is smaller than both a penny and a nickel but is worth 10¢, more than either.)
+- To find how much money you have, count the coins. (Three coins could be 3¢ or 75¢; you add each coin's value, not the number of coins.)
+- A quarter with a different picture on the back, such as a state design, is worth a different amount. (Every quarter is worth 25¢, whatever design it shows.)
+
 ## Questions
 
 ```yaml

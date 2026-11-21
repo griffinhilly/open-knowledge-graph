@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Bellman-Ford algorithm is the basis for distance-vector routing protocols (e.g., RIP) where routers share their distance vectors (hop counts or costs) with direct neighbors. Each router updates its routing table based on neighbors' announcements, converging to shortest paths in a distributed manner, though more slowly than link-state protocols.
 
+## How It's Best Learned
+Work a three-router example by hand: links X–Y cost 4, Y–Z cost 1, X–Z cost 50. Apply "my cost to D = min over neighbors of (link cost + neighbor's cost to D)" round by round until tables stop changing. Then raise X–Y to 60 and keep iterating: Y and Z bounce their costs to X upward by small steps. Repeat with poison reverse and the loop clears in a few rounds.
+
+## Common Misconceptions
+- Each router runs Bellman-Ford over a map of the whole network. (A distance-vector router knows only its own link costs and the vectors its neighbors send; it never holds the full topology.)
+- Good news and bad news spread at the same speed. (A cost decrease spreads within a few exchanges, but a failure or cost increase can set off count-to-infinity, where estimates rise a little each round.)
+- Split horizon with poison reverse removes every routing loop. (It stops loops between two neighbors but can fail when the loop runs through three or more routers.)
+- The routers must update in synchronized rounds for the algorithm to work. (The distributed version is asynchronous: each router recomputes when it hears a new vector or a link cost changes, and the tables still converge once changes stop.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ The Bellman-Ford algorithm is the basis for distance-vector routing protocols (e
     - "A's advertisement is ignored because B originally told A about X, and split horizon prevents A from advertising it back"
     - "The count-to-infinity cannot start because triggered updates will propagate the failure instantly"
   answer: 1
-  explanation: "This is the count-to-infinity problem. B's direct link to X has failed, so its cost to X is now infinite. But before that failure propagates, A tells B: 'I can reach X at cost 3 (via you!).' B doesn't know A's route loops back through itself, so it updates to reach X via A at cost 4. Next round, A hears B's update (cost 4 to X) and updates to cost 5, then B to cost 6, and so on — the cost increments indefinitely until it reaches 16 (RIP's infinity). Split horizon (option C) would only prevent this if A had a simple two-router topology with B, not in more complex network configurations."
+  explanation: "This is the count-to-infinity problem. B's direct link to X has failed, so its cost to X is now infinite. But before that failure propagates, A tells B: 'I can reach X at cost 3 (via you!).' B doesn't know A's route loops back through itself, so it updates to reach X via A at cost 4. Next round, A hears B's update (cost 4 to X) and updates to cost 5, then B to cost 6, and so on — the cost increments indefinitely until it reaches 16 (RIP's infinity). Option C does not apply: A did advertise the route back to B, so split horizon is not in use here. Split horizon would block this two-router loop, but it cannot stop loops that run through three or more routers."
 
 - question: "Why is RIP (which uses distance-vector routing) limited to networks with a maximum diameter of 15 hops?"
   type: multiple-choice

@@ -29,6 +29,12 @@ Solution stoichiometry uses molarity and volume to relate quantities in solution
 ## How It's Best Learned
 Practice dilution problems before moving to reaction stoichiometry in solution.
 
+## Common Misconceptions
+- Adding water to a solution removes some of the solute, so the moles go down. (Dilution keeps the moles of solute fixed and spreads them through more volume, so the concentration falls while the amount of solute stays the same.)
+- M₁V₁ = M₂V₂ works for mixing any two solutions. (It describes adding solvent to one solution with no reaction. When solutes react, convert each to moles and use the balanced equation.)
+- In M₁V₁ = M₂V₂, V₂ is the volume of water added. (V₂ is the final total volume. Diluting 25.0 mL to 100 mL means adding about 75 mL of water.)
+- Volumes must be in liters for M₁V₁ = M₂V₂. (Any volume unit works if both sides use the same one. Liters are needed when you calculate moles as M × V.)
+
 ## Questions
 
 ```yaml

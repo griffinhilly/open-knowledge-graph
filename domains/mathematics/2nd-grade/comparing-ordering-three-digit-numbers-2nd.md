@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Ordering three-digit numbers follows a hierarchy: compare hundreds first, then tens, then ones. Numbers can be arranged from least to greatest or greatest to least using place-value understanding.
 
+## How It's Best Learned
+Build both numbers with base-ten blocks, or draw them as hundreds squares, tens sticks and ones dots, and compare the hundreds pieces first. Writing the numbers one above the other in a place-value chart makes the left-to-right check visible. For ordering, have learners mark numbers such as 128, 734 and 743 on an open number line from 0 to 1,000.
+
+## Common Misconceptions
+- The number with bigger digits is larger, so 299 is greater than 301. (301 has 3 hundreds and 299 has 2, so 301 is greater even though 299 has larger tens and ones digits.)
+- Numbers made of the same digits, such as 743 and 734, are equal. (The digits sit in different places: 743 has 4 tens and 734 has 3 tens, so 743 > 734.)
+- A zero in the tens place can be skipped when comparing. (When the hundreds match, the tens decide, so 450 > 405 because 5 tens is more than 0 tens.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Ordering three-digit numbers follows a hierarchy: compare hundreds first, then t
   answer: true
   explanation: "503 has 5 hundreds; 498 has 4 hundreds. Since 5 > 4, 503 > 498, regardless of what the tens and ones say. You never need to examine lower place values when a higher place value has already decided the comparison. The ones digit 3 vs. 8 is irrelevant here."
 
-- question: "A number with a 9 in the ones place is typically greater than a number with a 1 in the ones place."
+- question: "A number with a 9 in the ones place is always greater than a number with a 1 in the ones place."
   type: true-false
   answer: false
   explanation: "The ones place is the least important position. For example, 201 > 199, even though 199 has a 9 in the ones place and 201 has only a 1. The hundreds digit (2 vs. 1) determines the comparison before the ones digit is ever considered. Higher place values always override lower ones."

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Estimation checks whether answers are reasonable. Round each number to the nearest ten and perform the operation mentally. Example: 24 + 18 ≈ 20 + 20 = 40, so an exact answer near 42 is reasonable.
 
+## How It's Best Learned
+Before solving, have learners round each number on a number line marked in tens and write the estimate in a box above the problem. After solving, they compare the exact answer with the box. Include a worked example with a planted error, such as 47 + 38 = 125, and ask whether the estimate of 50 + 40 = 90 catches it.
+
+## Common Misconceptions
+- If the exact answer does not match the estimate, the exact answer is wrong. (An estimate is close, not equal: 24 + 18 is 42, and the estimate is 40.)
+- Estimating means guessing any number that seems about right. (In this topic, an estimate comes from rounding each number first, such as 63 − 29 ≈ 60 − 30 = 30.)
+- An answer close to the estimate must be correct. (An estimate catches large errors but can miss small ones: 47 + 38 = 87 sits near 90 but is still wrong, because the sum is 85.)
+
 ## Questions
 
 ```yaml

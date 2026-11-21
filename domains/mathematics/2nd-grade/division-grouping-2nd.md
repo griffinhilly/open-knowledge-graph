@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Division as grouping asks: 'How many groups of this size fit?' Example: 12 ÷ 3 asks, 'How many groups of 3 can we make from 12?' The answer is 4 groups. Both interpretations yield the same answer but frame the problem differently.
 
+## How It's Best Learned
+Give learners 12 counters and some small cups. To solve 12 ÷ 3, fill one cup with 3, then another, until the counters run out, and count the cups. Then share the same 12 among 3 cups and compare: the answer is 4 both times, but once it counts cups and once it counts counters in each cup. Jumps of 3 on a number line from 0 to 12 give a second picture of grouping.
+
+## Common Misconceptions
+- Grouping and sharing are different kinds of math, so they give different answers. (Both are division, and 12 ÷ 3 = 4 either way, though the 4 means different things.)
+- In a grouping problem, the answer tells how many go in each group. (In grouping, the group size is given, and the answer is the number of groups.)
+- When you count by 3s up to 12, the answer is the last number you say. (The last number, 12, is the total; the answer is how many 3s you counted, which is 4.)
+
 ## Questions
 
 ```yaml

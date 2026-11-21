@@ -20,7 +20,16 @@ status: validated
 # IPv4 vs. IPv6 Comparison
 
 ## Core Idea
-IPv6 expands address space from 32 bits to 128 bits, eliminating the need for NAT and enabling direct end-to-end communication. IPv6 also simplifies headers, improves security through mandatory IPsec support, and provides better multicast and anycast support. The transition from IPv4 to IPv6 has been gradual because of the installed base of IPv4 infrastructure.
+IPv6 expands address space from 32 bits to 128 bits, eliminating the need for NAT and enabling direct end-to-end communication. IPv6 also simplifies headers, includes IPsec in its core specifications (required at first, recommended since 2011), and provides better multicast and anycast support. The transition from IPv4 to IPv6 has been gradual because of the installed base of IPv4 infrastructure.
+
+## How It's Best Learned
+Expand an abbreviated IPv6 address such as 2001:db8::1 to all eight groups (2001:0db8:0000:0000:0000:0000:0000:0001). Then lay the two headers side by side and cross out the IPv4 fields that IPv6 dropped: header checksum, header length, fragmentation fields and options. On a dual-stack connection, compare `ping -4` and `ping -6` to the same host name to see both protocols in use.
+
+## Common Misconceptions
+- IPv6 is IPv4 with longer addresses. (IPv6 also uses a fixed 40-byte base header, drops the header checksum, leaves fragmentation to the source, and replaces ARP with Neighbor Discovery.)
+- An IPv6-only host can talk directly to an IPv4-only host. (The two protocols do not interoperate at the network layer; they need dual-stack, tunneling or translation such as NAT64.)
+- Without NAT, every IPv6 device is open to the whole internet. (Global addresses make devices reachable in principle, but a stateful firewall can still block unsolicited inbound traffic.)
+- The larger IPv6 header makes packets slower to forward. (The base header is bigger, but its fixed length, missing checksum and lack of router fragmentation make forwarding simpler.)
 
 ## Questions
 

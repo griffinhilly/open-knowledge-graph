@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 ICMP is a diagnostic protocol for reporting errors and network conditions (e.g., destination unreachable, time exceeded). Applications like ping and traceroute use ICMP to test reachability and map network paths, making ICMP essential for network troubleshooting.
 
+## How It's Best Learned
+Run `traceroute` (or `tracert` on Windows) to a distant host with Wireshark capturing, and match each output line to a Time Exceeded message and its source address. Open one of those messages to find the copied header of the probe that expired. With Unix-style traceroute, the final hop answers with Port Unreachable instead, because its probes are UDP packets sent to unused ports.
+
+## Common Misconceptions
+- ICMP is the same thing as ping. (Ping uses two ICMP types, Echo Request and Echo Reply; ICMP also carries error reports such as Destination Unreachable and Time Exceeded.)
+- Blocking all ICMP makes a network safer at no cost. (It breaks Path MTU Discovery and hides useful error reports, so careful networks filter specific ICMP types instead.)
+- A host that does not answer ping is down. (Many hosts and firewalls drop Echo Requests on purpose, so silence shows only that no Echo Reply came back.)
+- ICMP is a transport protocol like TCP and UDP. (ICMP rides inside IP as protocol number 1 but belongs to the network layer, and it has no port numbers.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ ICMP is a diagnostic protocol for reporting errors and network conditions (e.g.,
     - "It reads the routing tables from each router along the path using SNMP"
     - "It sends a packet with the Record Route IP option, which causes each router to add its address to the packet header"
   answer: 0
-  explanation: "Traceroute exploits the TTL (Time to Live) mechanism. A router that receives a packet with TTL=0 discards it and sends back an ICMP Time Exceeded message (type 11) — which reveals the router's IP address. By incrementing TTL from 1 upward, traceroute triggers one Time Exceeded per hop, mapping the path. This is a clever indirect use of an error-reporting mechanism."
+  explanation: "Traceroute exploits the TTL (Time to Live) mechanism. A router that decrements a packet's TTL to 0 discards it and sends back an ICMP Time Exceeded message (type 11) — which reveals the router's IP address. By incrementing TTL from 1 upward, traceroute triggers one Time Exceeded per hop, mapping the path. This is a clever indirect use of an error-reporting mechanism."
 
 - question: "A network administrator completely blocks all ICMP traffic at the corporate firewall for security reasons. Which legitimate network function is most likely to break as a result?"
   type: multiple-choice

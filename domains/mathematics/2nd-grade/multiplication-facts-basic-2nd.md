@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Basic multiplication facts for 0s, 1s, 2s, 5s, and 10s build automaticity. 0 × n = 0; 1 × n = n. Facts for 2s, 5s, and 10s follow skip-counting patterns, enabling quick recall and confidence.
 
+## How It's Best Learned
+Act out the 0s and 1s with plates and counters: 0 plates of 5 holds nothing, and 1 plate of 5 holds 5. Build the 2s from known doubles, such as 2 × 6 = 6 + 6. For the 5s and 10s, color the multiples on a hundreds chart and notice that they fall in the columns ending in 5 and 0. Short daily recall rounds can move to mixed facts once each family is secure.
+
+## Common Misconceptions
+- 0 × 7 = 7, just as 7 + 0 = 7. (Adding 0 leaves a number unchanged, but 0 groups of 7 contain nothing, so 0 × 7 = 0.)
+- Multiplying always makes a number bigger. (Multiplying by 1 leaves a number the same, and multiplying by 0 gives 0.)
+- 2 × 8 is the same as 8 + 2. (2 × 8 means 2 groups of 8, which is 8 + 8 = 16, not 10.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Basic multiplication facts for 0s, 1s, 2s, 5s, and 10s build automaticity. 0 × 
   answer: true
   explanation: "Multiplying by 1 means having exactly one group of something — and one group of 8 is just 8. This isn't a fact to memorize; it's a truth that follows directly from what multiplication means. Once you understand it, 1 × anything is instantly solvable for any number."
 
-- question: "To know that 0 × 7 = 0, you is expected to have specifically memorized that fact."
+- question: "To know that 0 × 7 = 0, you must have specifically memorized that fact."
   type: true-false
   answer: false
   explanation: "You don't need to memorize 0 × 7 — you need to understand what zero groups means. If you have 0 bags with 7 items each, you have no bags, so you have 0 items total. This same reasoning instantly gives you 0 × 1, 0 × 100, 0 × 1,000,000 — all equal zero for the same reason. Understanding replaces the need to memorize the entire zeros family."

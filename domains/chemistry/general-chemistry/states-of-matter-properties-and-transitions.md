@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Matter exists in three main states—solid, liquid, and gas—distinguished by how closely particles are packed and how freely they move. Phase transitions occur when energy addition or removal overcomes intermolecular forces. Melting, vaporization, sublimation, and their reverses are endothermic or exothermic processes.
 
+## How It's Best Learned
+Draw the same ten particles three ways: as an ordered lattice, a close-packed jumble, and a sparse scatter. Label what each particle can do in each picture and which wins, attraction or motion. Then compare two small molecules of similar size, methane (boils at −161 °C) and water (boils at 100 °C), and trace the gap to water's hydrogen bonding.
+
+## Common Misconceptions
+- Particles in a solid do not move. (They vibrate about fixed positions. What they cannot do is slide past their neighbors.)
+- When a substance is heated and expands, its particles get bigger. (The particles stay the same size. Heating makes them move more, which increases the space between them.)
+- Turning up the burner under boiling water makes the water hotter than 100 °C. (At 1 atm the boiling water stays at about 100 °C. The extra heat makes it boil away faster.)
+- The bubbles in boiling water are air, or hydrogen and oxygen gas. (Once water is boiling, the bubbles are water vapor. The small bubbles that appear early in heating are mostly dissolved air leaving the water.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Matter exists in three main states—solid, liquid, and gas—distinguished by h
 - question: "A substance with stronger intermolecular forces will generally have a higher boiling point than a similarly sized substance with weaker intermolecular forces."
   type: true-false
   answer: true
-  explanation: "Boiling point is determined by how much kinetic energy molecules need to escape the liquid phase. Stronger intermolecular forces (e.g., hydrogen bonds vs. London dispersion forces) hold molecules together more tightly, requiring higher temperature — and thus greater kinetic energy — to achieve separation. This is why water (strong hydrogen bonds) boils at 100°C while methane (only weak London forces) boils at −161°C, despite methane having a higher molecular mass."
+  explanation: "Boiling point is determined by how much kinetic energy molecules need to escape the liquid phase. Stronger intermolecular forces (e.g., hydrogen bonds vs. London dispersion forces) hold molecules together more tightly, requiring higher temperature — and thus greater kinetic energy — to achieve separation. This is why water (strong hydrogen bonds) boils at 100°C while methane (only weak London forces) boils at −161°C, even though the two molecules have similar molar masses (16 and 18 g/mol)."
 
 - question: "Why doesn't the temperature of water rise above 100°C while it is actively boiling at atmospheric pressure, even if you increase the heat input?"
   type: short-answer
@@ -74,6 +83,6 @@ From your study of intermolecular forces, you know that molecules attract each o
 
 **Phase transitions** happen when the balance tips. When you heat a solid, you are adding kinetic energy to the particles. At the **melting point**, the added energy is just enough to overcome the forces holding particles in their fixed lattice positions, and the solid becomes a liquid. Crucially, during the transition itself, the temperature does not rise — all the energy being added goes into breaking intermolecular attractions rather than increasing particle speed. This is the **enthalpy of fusion**. The same principle applies at the **boiling point**, where the **enthalpy of vaporization** represents the energy needed to fully separate liquid-phase particles into the gas phase. Because vaporization requires overcoming all remaining intermolecular contact, it always demands more energy than melting.
 
-The reverse processes release energy. **Condensation** (gas to liquid) and **freezing** (liquid to solid) are exothermic — the formation of intermolecular attractions releases the same energy that was required to break them. **Sublimation** is the direct transition from solid to gas, skipping the liquid phase entirely, and it requires energy equal to the sum of fusion and vaporization enthalpies. Dry ice (solid CO₂) sublimes at atmospheric pressure because CO₂'s weak London dispersion forces and low molecular symmetry make the liquid phase unstable under normal conditions.
+The reverse processes release energy. **Condensation** (gas to liquid) and **freezing** (liquid to solid) are exothermic — the formation of intermolecular attractions releases the same energy that was required to break them. **Sublimation** is the direct transition from solid to gas, skipping the liquid phase entirely, and it requires energy equal to the sum of fusion and vaporization enthalpies. Dry ice (solid CO₂) sublimes at atmospheric pressure because CO₂'s triple-point pressure (about 5.1 atm) is above atmospheric pressure, so liquid CO₂ cannot exist under normal conditions.
 
 The strength of a substance's intermolecular forces directly predicts its phase behavior. Water, with its extensive hydrogen bonding network, has an unusually high boiling point for its molecular weight. Methane, relying only on weak London forces, is a gas at room temperature. Comparing boiling points across a series of molecules is really comparing the strength of their intermolecular forces — a principle that connects this topic directly to everything you learned about molecular polarity and intermolecular attractions.

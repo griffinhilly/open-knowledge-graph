@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Network management involves monitoring device health, link usage, and service quality; collecting metrics via SNMP agents on devices; and configuring devices from a central management station. Monitoring tools collect metrics like CPU, memory, interface statistics, and application-level metrics to detect problems before they impact users. Real-time alerting on threshold violations enables rapid response.
 
+## How It's Best Learned
+Poll a lab switch or router with `snmpwalk` and find the interface counters in IF-MIB. Read `ifHCInOctets` twice, 60 seconds apart, and compute utilization: the difference times 8, divided by 60 and by the interface speed in bits per second. Then write an alert rule that fires only after three high samples in a row, and test it against a short traffic burst to see dampening work.
+
+## Common Misconceptions
+- The MIB is a database kept on the management station. (Each device's agent exposes its own MIB; the management station reads those variables by polling or receives them in traps.)
+- Regular polling catches every problem. (A short outage between two polls can go unseen, which is why agents also send traps when events happen.)
+- One alert threshold fits every link. (What counts as abnormal depends on each link's baseline, so thresholds work best when set relative to normal behavior.)
+- SNMP can only read metrics. (SNMP can also change device variables with SET requests, though many networks now push configuration with other tools such as NETCONF.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ The dominant protocol for this collection is **SNMP (Simple Network Management P
 
 Monitoring becomes powerful when raw metrics are combined with **baselines and thresholds**. A baseline captures normal behavior — say, a WAN link that typically runs at 40% utilization during business hours. An alert fires when utilization crosses 85%, not because 85% is universally bad, but because it deviates significantly from this network's normal pattern. Good monitoring systems distinguish between a brief spike (often harmless) and a sustained threshold violation (likely a real problem) by using dampening — requiring the condition to persist for some interval before firing. This prevents alert fatigue, where administrators are buried under thousands of transient notifications and start ignoring them all.
 
-Beyond reactive alerting, modern network management includes **configuration management** and **performance trending**. Configuration management tracks the running configuration of every device, detects unauthorized changes, and can push standardized configurations across the network. Performance trending stores historical metrics so administrators can identify slow degradation — a link whose utilization has grown 5% per month will saturate in six months, and capacity planning catches this before users notice. Together, these capabilities — fault detection, performance monitoring, configuration control, and capacity planning — form the FCAPS framework (Fault, Configuration, Accounting, Performance, Security) that defines the scope of network management as a discipline.
+Beyond reactive alerting, modern network management includes **configuration management** and **performance trending**. Configuration management tracks the running configuration of every device, detects unauthorized changes, and can push standardized configurations across the network. Performance trending stores historical metrics so administrators can identify slow degradation — a link at 70% utilization that gains 5 percentage points per month will saturate in six months, and capacity planning catches this before users notice. Together, these capabilities — fault detection, performance monitoring, configuration control, and capacity planning — form the FCAPS framework (Fault, Configuration, Accounting, Performance, Security) that defines the scope of network management as a discipline.

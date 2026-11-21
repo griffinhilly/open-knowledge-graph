@@ -31,6 +31,15 @@ status: validated
 ## Core Idea
 Matter exists as solid (fixed shape), liquid (fixed volume), or gas (expands to fill container). Phase changes occur when temperature or pressure changes provide enough energy to overcome intermolecular forces. Melting (solid→liquid), boiling (liquid→gas), and sublimation (solid→gas) are endothermic; reverse processes are exothermic. Heat of fusion and vaporization quantify energy needed.
 
+## How It's Best Learned
+Heat stirred, crushed ice in a beaker on a hot plate, read a thermometer every 30 seconds, and plot a heating curve. The flat stretches near 0 °C and 100 °C show energy going into phase changes instead of raising the temperature. Then compare boiling points of molecules with similar molar mass, such as ethanol and propane, and explain each gap by intermolecular forces.
+
+## Common Misconceptions
+- If you keep heating melting ice, its temperature keeps rising. (An ice-water mixture stays near 0 °C until the ice is gone. The added energy frees molecules from the lattice instead of raising the temperature.)
+- Boiling breaks the bonds inside water molecules. (Boiling separates whole molecules from one another by overcoming intermolecular forces. Steam is still H₂O.)
+- Freezing and condensation absorb energy. (Both release energy to the surroundings, which is one reason a steam burn is worse than a burn from water at the same temperature.)
+- Sublimation takes less energy because it skips the liquid phase. (The enthalpy of sublimation is roughly the sum of the enthalpies of fusion and vaporization.)
+
 ## Questions
 
 ```yaml

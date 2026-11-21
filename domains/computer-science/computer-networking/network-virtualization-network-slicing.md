@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Network slicing partitions shared physical infrastructure into independent virtual networks with isolated resources and customized behavior, allowing multiple tenants or applications to coexist. Slicing combines SDN, NFV, and other technologies to enable flexible allocation of bandwidth, latency, and other network properties. Slicing is critical for 5G networks supporting diverse service requirements.
 
+## How It's Best Learned
+Take one 10 Gbps link and divide it among three slices: low-latency control traffic, bulk video and sensor telemetry. For each, write a guaranteed bandwidth share, a latency target and how its traffic is marked (VLAN tag or tunnel). Then flood the video slice on paper and work out what each slice receives under hard partitioning and under weighted fair queuing, where idle capacity can be borrowed.
+
+## Common Misconceptions
+- A network slice is just a VLAN. (A VLAN separates traffic at layer 2, while a slice also reserves resources and carries its own policies end to end, across the radio, transport and core parts of a 5G network.)
+- Sharing hardware through virtualization automatically keeps tenants from slowing each other down. (Separating traffic stops tenants from seeing each other's packets, but performance isolation needs reserved bandwidth, queues or compute; slicing adds those reservations.)
+- Slicing is another name for SDN. (SDN supplies programmable control, but a slice also needs resource partitioning and traffic isolation, often with NFV supplying the network functions.)
+- Slicing creates extra capacity. (Slices divide existing capacity, so a share guaranteed to one slice is unavailable to the others while that slice is using it.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Network slicing partitions shared physical infrastructure into independent virtu
 - question: "Network slicing enables a single physical infrastructure to simultaneously support applications with radically different latency and throughput requirements by isolating their allocated resources."
   type: true-false
   answer: true
-  explanation: "This is exactly the value proposition of network slicing. A 5G network must serve autonomous vehicles (requiring sub-millisecond latency and near-zero packet loss), IoT sensors (tiny data bursts, relaxed latency), and video streaming (high throughput, flexible latency) — all with incompatible SLA requirements. Slicing creates independent virtual networks, each configured and allocated resources to match its application's requirements, running simultaneously on shared hardware without interfering with each other."
+  explanation: "This is exactly the value proposition of network slicing. A 5G network must serve autonomous vehicles (requiring very low latency and near-zero packet loss), IoT sensors (tiny data bursts, relaxed latency), and video streaming (high throughput, flexible latency) — all with incompatible SLA requirements. Slicing creates independent virtual networks, each configured and allocated resources to match its application's requirements, running simultaneously on shared hardware without interfering with each other."
 
 - question: "Network slices require dedicated physical hardware for each tenant; they can seldom function on shared switches and links."
   type: true-false
@@ -55,7 +64,7 @@ Network slicing partitions shared physical infrastructure into independent virtu
 
 - question: "What problem does network slicing solve in 5G networks, and why wasn't deploying separate physical networks for each application type a viable solution?"
   type: short-answer
-  answer: "5G must simultaneously serve applications with incompatible requirements: autonomous vehicles need guaranteed sub-millisecond latency, IoT sensors need massive device connectivity with tiny data bursts, and smartphones need high throughput for streaming. These requirements cannot all be optimized by a single monolithic network configuration. Separate physical networks would require duplicating all infrastructure (towers, cables, core equipment) for each use case — economically impractical at 5G scale. Network slicing solves this by creating logically isolated virtual networks with tailored configurations on shared physical infrastructure, giving each application type a customized network while splitting the infrastructure cost across all use cases."
+  answer: "5G must simultaneously serve applications with incompatible requirements: autonomous vehicles need guaranteed low latency, IoT sensors need massive device connectivity with tiny data bursts, and smartphones need high throughput for streaming. These requirements cannot all be optimized by a single monolithic network configuration. Separate physical networks would require duplicating all infrastructure (towers, cables, core equipment) for each use case — economically impractical at 5G scale. Network slicing solves this by creating logically isolated virtual networks with tailored configurations on shared physical infrastructure, giving each application type a customized network while splitting the infrastructure cost across all use cases."
   explanation: "The economic argument is central: 5G infrastructure is enormously expensive to build and operate. Requiring separate physical infrastructure for each service type would multiply those costs several times over, making the business case impossible. Network slicing is the technical innovation that makes one physical deployment economically serve the full breadth of 5G use cases — what operators call 'network as a service.'"
 ```
 

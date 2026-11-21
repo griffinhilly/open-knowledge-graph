@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Bar graphs use rectangular bars to represent quantities. The height or length of each bar shows the count for that category, enabling quick comparison across categories. Creating bar graphs involves organizing data and scaling appropriately.
 
+## How It's Best Learned
+Have learners survey the class on a question with four choices, such as favorite fruit, and build the graph on grid paper with one square per vote. Then read it back with comparison questions: how many more chose apples than pears, and how many voted in all. Writing the title and labeling both axes before drawing any bar builds the habit of saying what the graph shows.
+
+## Common Misconceptions
+- "How many more chose apples?" is answered by reading the apple bar. (How many more is a difference, so subtract the shorter bar's count from the taller bar's count.)
+- You find a bar's value by counting grid squares. (When the scale counts by 2s or 5s, each grid line stands for more than 1, so read the number on the axis.)
+- The number scale can start wherever is convenient. (Bars should start at 0 so that a bar twice as tall stands for twice the count.)
+
 ## Questions
 
 ```yaml

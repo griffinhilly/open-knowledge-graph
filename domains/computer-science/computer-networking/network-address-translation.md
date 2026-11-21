@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 NAT translates IP addresses in packet headers as they cross a boundary, allowing multiple devices with private addresses to share a single public address. NAT rewrites source addresses in outgoing packets and destination addresses in incoming replies, maintaining a translation table. While NAT was designed as a workaround for IPv4 address scarcity, it also provides a basic security benefit by hiding internal network structure.
 
+## How It's Best Learned
+Fill in a translation table by hand for two internal hosts that both connect to the same web server on port 443, giving each a different external port, then translate each reply back to the right host. Next, compare the address a "what is my IP" site reports with your machine's own address from `ipconfig` or `ip addr` to see translation on a real network.
+
+## Common Misconceptions
+- NAT is a firewall. (Dropping unsolicited inbound packets is a side effect of having no table entry rather than a security policy, and port forwarding or UPnP can open paths inward.)
+- Each internal device needs its own public address to be online at the same time. (With port address translation, many devices share one public address and are told apart by external port numbers.)
+- NAT changes only IP addresses. (Port address translation also rewrites port numbers, and the router must recompute the IP checksum and the TCP or UDP checksum.)
+- A NAT mapping lasts as long as the device stays on the network. (Mappings time out when a connection closes or sits idle, which is why some long-lived flows send keepalives.)
+
 ## Questions
 
 ```yaml

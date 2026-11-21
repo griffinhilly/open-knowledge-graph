@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 An array is a rectangular arrangement showing rows and columns. The product is rows × columns. Arrays bridge concrete and abstract multiplication. Arrays reveal commutativity: a 3×4 array rotated becomes 4×3, showing both equal 12.
 
+## How It's Best Learned
+Have learners build arrays with square tiles or draw them on grid paper, circling each row to see it as one equal group. For a 3 × 4 array, they skip count by rows (4, 8, 12) and by columns (3, 6, 9, 12), then turn the paper a quarter turn to see a 4 × 3 array with the same 12 squares. Finding arrays around the room, such as egg cartons or window panes, gives practice naming rows and columns.
+
+## Common Misconceptions
+- Rows go up and down. (Rows run across from left to right; columns run up and down.)
+- A 3 × 5 array has 3 items in each row. (A 3 × 5 array has 3 rows with 5 items in each row.)
+- Turning an array a quarter turn changes the total. (Rotating a 3 × 4 array gives a 4 × 3 array with the same 12 items.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ An array is a rectangular arrangement showing rows and columns. The product is r
   answer: 3
   explanation: "Both 5 × 4 and 4 × 5 correctly represent the situation — and both equal 20. This is precisely the point of commutativity: you can read the array as 5 rows of 4 (5 × 4) or 4 columns of 5 (4 × 5), and the product is the same. Option A (addition) finds how many total rows and columns exist, not how many desks."
 
-- question: "In a 3×5 array (3 rows, 5 columns), there are exactly 3 items in nearly every row."
+- question: "In a 3×5 array (3 rows, 5 columns), there are exactly 3 items in each row."
   type: true-false
   answer: false
   explanation: "In a 3×5 array, there are 3 rows and 5 columns. Each row contains 5 items; each column contains 3 items. So rows have 5 items each, not 3. The misconception comes from confusing the row count with the row size — '3 rows' tells you how many rows there are, not how many items are in each one."

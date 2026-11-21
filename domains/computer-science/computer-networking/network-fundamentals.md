@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Networks connect multiple computers to share resources and communicate by forwarding data units (packets) across links. Modern networks use a layered protocol stack where each layer provides services to the layer above while consuming services from the layer below. Understanding nodes, links, packets, and protocol layering is foundational to studying any networking technology.
 
+## How It's Best Learned
+Run `traceroute` to a distant site and sketch the result as nodes and links, marking which nodes are routers. Then open a Wireshark capture of one web page load, pick a single packet, and name each header from the outside in, together with the kind of device that acts on it: switch, router or receiving host. One real packet makes the layer diagram concrete.
+
+## Common Misconceptions
+- A message crosses the network as one continuous stream. (Data is split into packets that are forwarded separately and put back together at the destination.)
+- The internet and the web are the same thing. (The web is one application, built on HTTP, that runs over the internet alongside email, DNS, video calls and much else.)
+- A router reads the whole message to decide where to send it. (A router reads the network-layer header, mainly the destination address, and forwards the packet without needing its content.)
+- Each layer talks directly to the same layer on the other machine. (Peer layers exchange headers logically, but the data physically travels down the sender's stack, across the links and up the receiver's stack.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Error detection techniques use redundant information (checksums, parity bits, or cryptographic hashes) to identify corrupted data, while error correction codes can reconstruct lost or damaged data without retransmission. Detection is cheaper but requires retransmission; correction adds overhead but improves efficiency in high-loss environments. Networks typically use error detection at multiple layers combined with retransmission protocols.
 
+## How It's Best Learned
+Write 16 data bits as a 4×4 grid and add a parity bit to each row and each column. Flip one bit: the failing row and failing column cross at it, so it can be corrected. Flip two bits in the same row: two columns fail but no row does, so the error is detected but cannot be located. Compare the cost, 8 check bits here against 1 for plain parity.
+
+## Common Misconceptions
+- A passing check means the data is correct. (Every detection code misses some error patterns, such as an even number of flips under single parity; a pass means no detectable error occurred.)
+- Error correction makes retransmission unnecessary. (A correcting code fixes errors up to its design limit; heavier damage must still be detected and resent, which is why many links pair correction with ARQ.)
+- Correction beats detection because it avoids retransmissions. (Correction spends extra bits on every message even when nothing goes wrong, so on clean, low-delay links detection plus retransmission usually costs less.)
+- Errors are checked once, at the link layer. (Checks happen at several layers, such as Ethernet's CRC on each link and TCP's checksum end to end, because data can also be damaged inside routers and hosts.)
+
 ## Questions
 
 ```yaml

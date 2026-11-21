@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 A solution is a homogeneous mixture where a solute dissolves in a solvent. Solubility depends on intermolecular forces ('like dissolves like'), temperature, and pressure. Polar solutes dissolve in polar solvents; nonpolar in nonpolar. Dissolution is an equilibrium process; a saturated solution contains the maximum dissolved solute at that temperature.
 
+## How It's Best Learned
+Read solubility curves for potassium nitrate, table salt and oxygen gas on one temperature axis: the nitrate curve climbs steeply, salt's stays nearly flat, and oxygen's falls. Opening a cold and a warm bottle of soda shows the gas trend directly. Then sort salt, sugar, vegetable oil and iodine by whether each should dissolve better in water or in hexane, giving the intermolecular forces behind each choice.
+
+## Common Misconceptions
+- Water dissolves almost everything, so the choice of solvent rarely matters. (Water dissolves many ionic and polar substances but very little of nonpolar ones such as oils. Matching intermolecular forces decides solubility.)
+- Heating increases the solubility of every solute. (Most solids become more soluble when heated, but gases become less soluble, which is why warm soda goes flat faster.)
+- Raising the pressure increases the solubility of any solute. (Pressure strongly affects how much gas dissolves in a liquid, as Henry's law describes, but it has little effect on solids or liquids dissolving in liquids.)
+- In a saturated solution, dissolving has stopped. (Saturation is a dynamic equilibrium. Particles keep dissolving and recrystallizing at equal rates, so the concentration stays constant.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 IDS systems detect suspicious network traffic patterns using signature matching or anomaly detection; IPS systems extend IDS by actively blocking detected attacks. Both monitor traffic at network or host level for signs of compromise or attacks. Machine learning techniques increasingly supplement signature-based detection to identify novel attack patterns.
 
+## How It's Best Learned
+Run Snort or Suricata in IDS mode, replay a sample attack capture with `tcpreplay`, and read which rules fired. Then write one signature that matches a test string, send that string in an HTTP request, and confirm the alert. Finally switch the rule to drop in inline mode and send a harmless request that happens to contain the string, so a false positive becomes a blocked connection.
+
+## Common Misconceptions
+- An IDS blocks the attacks it detects. (An IDS watches a copy of the traffic and raises alerts; blocking needs an inline IPS or another device that acts on the alert.)
+- Anomaly detection catches every new attack. (It flags departures from a learned baseline, so attacks that resemble normal traffic slip past, while unusual but legitimate activity sets off false alarms.)
+- A network IDS can read encrypted traffic. (Without decryption it sees metadata such as addresses, timing and volume; payload signatures need the content decrypted first, for example on the host.)
+- With an IDS in place, a firewall is unnecessary. (A firewall decides which connections are allowed at all, while an IDS or IPS looks for malicious content and behavior inside allowed traffic, so the two work together.)
+
 ## Questions
 
 ```yaml
@@ -39,11 +48,11 @@ IDS systems detect suspicious network traffic patterns using signature matching 
   type: multiple-choice
   options:
     - "Firewalls are hardware devices and cannot be updated with new security rules quickly enough"
-    - "Firewalls enforce policies about who can communicate with whom, but cannot inspect payload content — a SQL injection attack embedded in a valid HTTP request passes freely through a firewall"
+    - "Traditional firewalls enforce policies about who can communicate with whom, but cannot inspect payload content — a SQL injection attack embedded in a valid HTTP request passes freely through such a firewall"
     - "IDS/IPS monitors network traffic for performance degradation that firewalls ignore"
     - "Firewalls only work at the network perimeter, while IDS/IPS also monitor internal traffic"
   answer: 1
-  explanation: "Firewalls operate at the network/transport layer, filtering by IP address, port, and protocol. They are blind to the content of permitted traffic. A SQL injection attack, a cross-site scripting payload, or malware download embedded in an HTTP request is invisible to a firewall that allows HTTP on port 80. IDS/IPS perform deep packet inspection, analyzing payload content and behavioral patterns to detect malicious activity within otherwise permitted sessions. Firewalls and IDS/IPS are complementary controls, not substitutes."
+  explanation: "Traditional firewalls operate at the network/transport layer, filtering by IP address, port, and protocol. They are blind to the content of permitted traffic. A SQL injection attack, a cross-site scripting payload, or malware download embedded in an HTTP request is invisible to a firewall that allows HTTP on port 80. IDS/IPS perform deep packet inspection, analyzing payload content and behavioral patterns to detect malicious activity within otherwise permitted sessions. Firewalls and IDS/IPS are complementary controls, not substitutes."
 
 - question: "Anomaly-based IDS is strictly superior to signature-based IDS because it can detect novel attacks that have no known signature."
   type: true-false

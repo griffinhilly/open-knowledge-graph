@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Rounding approximates a number to a nearby ten or hundred. Rounding to the nearest ten helps estimate sums and differences. For example, 47 rounds to 50; 23 rounds to 20. Rounding develops number sense and checks the reasonableness of computed answers.
 
+## How It's Best Learned
+Draw a number line from 40 to 50 with every number marked, place 47 on it, and count the jumps each way: 3 to 50 and 7 to 40. Repeat with 45 to show the halfway case and the convention of rounding up. Then place 347 on a line from 300 to 400 marked in tens, and see that the tens digit decides the nearest hundred.
+
+## Common Misconceptions
+- 45 rounds to 40 because it is closer to 40. (45 is exactly halfway, 5 from each ten, and by convention it rounds up to 50.)
+- To round 47 to the nearest ten, drop the ones digit and get 40. (Dropping the ones digit gives the ten below; 47 is 3 from 50 and 7 from 40, so it rounds to 50.)
+- To round 347 to the nearest hundred, look at the ones digit. (For the nearest hundred, the tens digit decides: 347 has 4 tens, so it rounds down to 300.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ You've already worked with comparing and ordering three-digit numbers, so you un
 
 Why does this matter? Because rounding lets you estimate quickly without doing exact arithmetic. If you need to add 47 + 23, you can first estimate: 50 + 20 = 70. Then when you compute the exact answer (70), you can check — does 70 feel reasonable given your estimate of 70? Yes! Estimation gives your brain a target, so computation errors become obvious. If you accidentally computed 47 + 23 = 90, your estimate of 70 tells you something went wrong.
 
-The same idea extends to hundreds. The number 347 sits between 300 and 400; since the tens digit is 4, it rounds down to 300. This layered thinking — first round to the nearest ten, then check if you need to "re-round" to the nearest hundred — builds the **number sense** that will make mental math feel natural throughout school and everyday life.
+The same idea extends to hundreds. The number 347 sits between 300 and 400; since the tens digit is 4, it rounds down to 300. This layered thinking — the ones digit decides the nearest ten, and the tens digit decides the nearest hundred — builds the **number sense** that will make mental math feel natural throughout school and everyday life.

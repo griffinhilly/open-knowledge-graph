@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Mental math strategies for addition include making tens, counting on, breaking apart numbers, and using place value. For example, 28 + 15 = 28 + 2 + 13 = 30 + 13 = 43. Flexible strategies develop fluency and number sense.
 
+## How It's Best Learned
+Solve one problem, such as 28 + 15, three ways on open number lines: jump 2 to 30 and then 13 to 43; jump 10 to 38 and then 5 to 43; and count on by ones for comparison. Then show a mixed set like 39 + 6 and 34 + 52, and have learners name the strategy that fits each before they solve it.
+
+## Common Misconceptions
+- Mental math means picturing the written column method in your head. (Mental strategies change the problem into easier steps, such as 28 + 2 + 13, instead of stacking digits.)
+- Each problem has one correct strategy. (Any correct strategy gives the same sum; the best choice depends on the numbers, and a second strategy can check the first.)
+- When making a ten, you add 2 to 28 and still add the whole 15. (The 2 comes out of the 15, so 28 + 15 becomes 30 + 13, not 30 + 15.)
+
 ## Questions
 
 ```yaml

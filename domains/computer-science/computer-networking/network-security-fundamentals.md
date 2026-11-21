@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Network security addresses threats like eavesdropping, spoofing, and denial of service. Firewalls filter traffic based on IP addresses and ports; encryption protects confidentiality; authentication prevents spoofing; rate limiting mitigates denial-of-service attacks. Effective security requires defense in depth across multiple layers.
 
+## How It's Best Learned
+Write a one-page threat model for a small office: list the assets, the likely adversaries and what they can do. Map each threat to the control that addresses it, such as a firewall rule, TLS, authentication, rate limiting or logging, and mark any threat left without a control. Then pick one control, assume it fails, and name the layer that would still catch the attack.
+
+## Common Misconceptions
+- Encryption makes a network secure. (TLS protects data in transit from reading and tampering, but it does not stop denial of service, exposed interfaces or a compromised internal host.)
+- With a firewall at the edge, everything inside the network can be trusted. (Insiders, phishing and infected devices operate inside the perimeter, which is why internal segmentation and monitoring matter.)
+- Encryption and authentication give the same protection. (Encryption hides content from eavesdroppers, while authentication proves who is on the other end; an encrypted channel to an impostor is still unsafe.)
+- Blocking the attacking address stops a denial-of-service attack. (Per-source limits help against one attacker, but a distributed attack comes from many sources and needs upstream filtering or scrubbing.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A sigma (σ) bond is formed by direct orbital overlap along the internuclear axis and allows free rotation. A pi (π) bond is formed by lateral overlap of p orbitals above and below the internuclear axis and restricts rotation. Double bonds consist of one σ and one π bond; triple bonds have one σ and two π bonds.
 
+## How It's Best Learned
+Sketch ethylene with a p orbital drawn as two lobes above and below each carbon, then rotate one CH₂ end by 90° and see that the lobes no longer line up to overlap. Then count bonds in a few molecules: N₂ has one σ and two π bonds, CO₂ has two σ and two π, and ethylene (C₂H₄) has five σ and one π. Treat each single bond as one σ to make counting quick.
+
+## Common Misconceptions
+- A double bond is two identical bonds, so a C=C bond is twice as strong as a C–C bond. (It is one σ bond plus one weaker π bond, so a C=C bond is stronger than a C–C bond but less than twice as strong.)
+- The two lobes of a π bond are two separate bonds. (The lobes above and below the axis together form one π bond that holds one pair of electrons.)
+- Any bond can be a π bond, including a single bond. (In Lewis structures and simple valence bond theory, a single bond is a σ bond. π bonds are the second and third bonds between the same pair of atoms.)
+- A double bond makes the whole molecule rigid. (Rotation is blocked about the double bond itself. Single bonds elsewhere in the molecule still rotate easily at room temperature.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 OSPF is a widely-used interior gateway protocol (IGP) that routers within an autonomous system use to exchange topology information and compute shortest paths. OSPF organizes networks into areas to reduce overhead, supports equal-cost multipath routing, and converges quickly to topology changes.
 
+## How It's Best Learned
+In a simulator such as GNS3 or Packet Tracer, build two OSPF areas joined through Area 0 by area border routers. Compare `show ip ospf database` on an internal router in each area: each holds detailed router LSAs only for its own area and summary LSAs for the rest. Then give two paths equal cost and check that both appear in the routing table.
+
+## Common Misconceptions
+- OSPF cost is the hop count. (Each interface has a configured cost, commonly derived from its bandwidth, and a route's cost is the sum of interface costs along the path.)
+- A link failure makes every OSPF router rerun Dijkstra. (Detailed LSAs flood only within the area where the change happened; routers in other areas see changes to summary routes.)
+- Two routers exchange LSAs as soon as they are connected. (They first form an adjacency through Hello packets, which require matching settings such as area ID, timers and subnet, and only then synchronize their databases.)
+- OSPF areas can connect to each other in any arrangement. (Every non-backbone area must attach to Area 0, directly or through a virtual link, and traffic between areas passes through the backbone.)
+
 ## Questions
 
 ```yaml
@@ -73,4 +82,4 @@ OSPF is a **link-state protocol**. Each router advertises the state of its direc
 
 The challenge with pure link-state flooding is scalability. In a network with thousands of routers, every link change triggers a flood of LSAs to every router, and every router must re-run Dijkstra on the full graph. OSPF solves this with **areas** — logical subdivisions of the network. Area 0 (the **backbone area**) connects all other areas. Routers within an area exchange detailed LSAs only with each other; **Area Border Routers (ABRs)** summarize routes between areas. This hierarchy means a link failure in Area 3 triggers re-computation only within Area 3 — routers in Area 1 see only a summarized route change, not the internal topology details. The result is faster convergence and smaller LSDBs.
 
-OSPF also supports **equal-cost multipath (ECMP)** routing: when Dijkstra finds multiple paths with the same total cost, OSPF installs all of them in the routing table and load-balances traffic across them. This is a significant advantage over protocols that select a single best path. Combined with fast convergence (routers detect link failures through hello packets and can recompute paths within seconds), OSPF remains the dominant interior gateway protocol for enterprise and service provider networks.
+OSPF also supports **equal-cost multipath (ECMP)** routing: when Dijkstra finds multiple paths with the same total cost, OSPF installs all of them in the routing table and load-balances traffic across them. This is a significant advantage over protocols that select a single best path. Combined with fast convergence (routers detect link failures through hello packets and can recompute paths within seconds), OSPF remains a dominant interior gateway protocol in enterprise networks, and it shares service-provider networks with IS-IS, which many large providers prefer.

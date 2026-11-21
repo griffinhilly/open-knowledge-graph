@@ -1,0 +1,111 @@
+domains/language-and-communication/linguistics/acquisition-of-formal-systems.md	how	3	0	ok
+domains/language-and-communication/linguistics/acquisition-of-formal-systems.md	mis	8	0	ok	Bullet 2 (pro-drop cluster debated) contradicted the older Explainer and q:3; fixed the older text (see old: lines).
+domains/language-and-communication/linguistics/acquisition-of-formal-systems.md	old:ex	1	1	fixed	"Acquisition research ... has found substantial support" overstated the contested pro-drop cluster; now "some support, though whether these properties truly cluster across languages is debated."
+domains/language-and-communication/linguistics/acquisition-of-formal-systems.md	old:q:3:explanation	1	1	fixed	"has been substantially supported by cross-linguistic acquisition research" softened to "some support ... cross-linguistic clustering is debated."
+domains/language-and-communication/linguistics/acquisition-of-formal-systems.md	old:q:2:question	1	1	fixed	Grammar: "children is expected" -> "children are expected".
+domains/language-and-communication/linguistics/applicative-voice-operations.md	how	2	0	ok
+domains/language-and-communication/linguistics/applicative-voice-operations.md	mis	8	0	ok	Writer flag 2 (q:1 and Explainer say applicatives are more common where case morphology is limited) is not established but I am not certain it is false; noted, not changed.
+domains/language-and-communication/linguistics/assimilation-phonological-process.md	how	2	0	ok
+domains/language-and-communication/linguistics/assimilation-phonological-process.md	mis	8	0	ok	Bullet 4 treats "in case" [ŋ] as place assimilation, which conflicted with the older Explainer; older text fixed.
+domains/language-and-communication/linguistics/assimilation-phonological-process.md	old:ex	1	1	fixed	"in case" -> [ɪŋkeɪs] was given as total assimilation; the nasal takes velar place but stays a nasal. Reworded as a partial (place) case.
+domains/language-and-communication/linguistics/categorial-syntax.md	how	4	0	ok	Derivation of "Mary likes the black cats" and the blocked "likes Mary cats" checked by hand.
+domains/language-and-communication/linguistics/categorial-syntax.md	mis	6	0	ok	Bullet 3 (CCG adds composition and type raising) conflicted with older q:2 explanation; older text fixed.
+domains/language-and-communication/linguistics/categorial-syntax.md	old:q:2:explanation	1	1	fixed	"There is only one combinatory rule" holds only for classic (AB) categorial grammar; prefixed "In classic categorial grammar".
+domains/language-and-communication/linguistics/categorial-syntax.md	old:q:3:explanation	1	1	fixed	"subjects bear the '\' type, requiring the predicate to their right" was reversed; the predicate NP\S bears the backslash and seeks its subject on the left.
+domains/language-and-communication/linguistics/causative-voice-constructions.md	how	2	0	ok
+domains/language-and-communication/linguistics/causative-voice-constructions.md	mis	6	0	ok	q:4 explanation "repeated causativization is constrained in most languages" is unsupported (Turkish double causatives); noted, not changed.
+domains/language-and-communication/linguistics/causative-voice-constructions.md	old:q:1:question	1	1	fixed	Turkish getir- "derived from gel- via the suffix -t" is wrong (not the -t allomorph); now "a causative of gel-".
+domains/language-and-communication/linguistics/causative-voice-constructions.md	old:q:4:answer	1	1	fixed	English "I made her eat the cake" was analyzed with "her" as indirect object; that dative-causee pattern belongs to morphological causatives such as Turkish. Answer now attributes the role assignment to a morphological causative.
+domains/language-and-communication/linguistics/cleft-constructions.md	how	2	0	ok
+domains/language-and-communication/linguistics/cleft-constructions.md	mis	6	0	ok
+domains/language-and-communication/linguistics/constituent-trees-and-notation.md	how	2	0	ok
+domains/language-and-communication/linguistics/constituent-trees-and-notation.md	mis	6	0	ok
+domains/language-and-communication/linguistics/constraint-based-phonology-formal.md	how	3	0	ok	Tableau for /pla/ and the six rankings (three outputs, two rankings each) verified by hand.
+domains/language-and-communication/linguistics/constraint-based-phonology-formal.md	mis	6	0	ok	q:2 and Explainer "every candidate violates at least one constraint" is doubtful (a faithful unmarked candidate can satisfy all constraints in a tableau) but I am not certain enough to flip a true/false key; noted.
+domains/language-and-communication/linguistics/constraint-based-phonology-formal.md	old:q:0:question	1	1	fixed	With only *Complex >> Dep-IO stated, [la] violates neither constraint and [əb.la] ties [bə.la]; keyed [bə.la] was not derivable. Stem now also ranks Max-IO and Onset above Dep-IO, which makes [bə.la] the unique winner.
+domains/language-and-communication/linguistics/constraint-based-phonology-formal.md	old:q:1:question	2	2	fixed	Under *NoCoda >> Max-IO the keyed [kan] still has a coda and loses to [ka] or ties/loses to [kanto]. Changed the constraints to *ComplexCoda and Dep-IO >> Max-IO, under which [kan] is the unique winner among the options; explanation rewritten to match.
+domains/language-and-communication/linguistics/derivation-vs-generation.md	how	3	0	ok
+domains/language-and-communication/linguistics/derivation-vs-generation.md	mis	6	0	ok	Core Idea labels constraint-based grammars "generation" (nonstandard; both are generative) and the Explainer's ML generative/discriminative analogy is loose; noted, not changed (the topic title rests on the first).
+domains/language-and-communication/linguistics/derivation-vs-generation.md	old:ex	1	1	fixed	OT was grouped with grammars where a structure is grammatical iff it satisfies all constraints; OT constraints are violable. Now LFG and HPSG are named as that mode, with OT as a related ranked-violable case.
+domains/language-and-communication/linguistics/epenthesis-insertion-process.md	how	4	0	ok	Rule ordering checked: epenthesis before devoicing gives [bʌsɪz]; reverse gives *[bʌsɪs].
+domains/language-and-communication/linguistics/epenthesis-insertion-process.md	mis	6	0	ok	Bullet 2 (intrusive r as consonant epenthesis) conflicted with the older "always the most unmarked segment" claim; older text softened.
+domains/language-and-communication/linguistics/epenthesis-insertion-process.md	old:ex	3	3	fixed	escuela is inherited from Latin schola, not borrowed from English "school" (replaced with estrés < stress); "always the minimal, most unmarked segment" -> "usually"; typo "vowelsequence".
+domains/language-and-communication/linguistics/epenthesis-insertion-process.md	old:q:2:explanation	1	1	fixed	"they are the minimal, most unmarked segments" -> "typically".
+domains/language-and-communication/linguistics/epenthesis-insertion-process.md	old:q:4:explanation	1	1	fixed	"The answer is always the most default, most unmarked option" -> "usually".
+domains/language-and-communication/linguistics/event-semantics-formal.md	how	3	0	ok
+domains/language-and-communication/linguistics/event-semantics-formal.md	mis	6	0	ok	Bullet 1 (almost/allegedly cannot be dropped) conflicted with the older q:2 claim about "all adverbs"; older text fixed.
+domains/language-and-communication/linguistics/event-semantics-formal.md	old:ex	2	2	fixed	"ran(john)" was called a two-place predicate (it is one-place); the role-predicate formula was labeled Davidsonian. Now gives Davidson's ∃e[run(john, e)] and notes the role form is the neo-Davidsonian version.
+domains/language-and-communication/linguistics/event-semantics-formal.md	old:q:2:explanation	1	1	fixed	"makes all adverbs logically uniform ... stripping any adverb" -> "such adverbs" (non-intersective adverbs like almost do not drop).
+domains/language-and-communication/linguistics/evidentiality-information-source.md	mis	8	0	ok
+domains/language-and-communication/linguistics/evidentiality-information-source.md	old:ex	2	2	fixed	Quechua, Turkish and Korean said to require a source "on every assertion" (overstated; Turkish split is in the past); "-miş is not a past tense" contradicted the next clause. Both reworded.
+domains/language-and-communication/linguistics/evidentiality-information-source.md	old:q:2:question	1	1	fixed	Grammar: "speakers is expected" -> "speakers are expected".
+domains/language-and-communication/linguistics/evidentiality-information-source.md	old:q:2:explanation	1	1	fixed	Same "every assertion" overstatement; now limited to the Turkish past tense as the example.
+domains/language-and-communication/linguistics/evidentiality-information-source.md	old:q:0:explanation	1	1	fixed	-miş for a witnessed event was called "grammatically incorrect"; it is a misrepresentation of source, not ungrammatical, and -miş has a mirative use. Reworded.
+domains/language-and-communication/linguistics/feature-matrices-phonology.md	how	3	0	ok	[−voice, −continuant] = {p t k} and no class for {p s g} checked against the 12-segment chart.
+domains/language-and-communication/linguistics/feature-matrices-phonology.md	mis	6	0	ok	Bullet 1 ([−continuant] includes nasals and affricates) conflicted with the older Explainer; older text fixed.
+domains/language-and-communication/linguistics/feature-matrices-phonology.md	old:ex	1	1	fixed	{p b t d k g} said to share "[−continuant]" as an alternative to [+stop]; [−continuant] alone also takes in nasals and affricates. Now "[−continuant, −sonorant] comes close, though it also takes in the affricates".
+domains/language-and-communication/linguistics/feature-matrices-phonology.md	old:q:1:explanation	1	1	fixed	"most restrictive (smallest) set of features" confused description size with class size; now "best described by the smallest set of feature values".
+domains/language-and-communication/linguistics/formal-phonotactics.md	how	3	0	ok
+domains/language-and-communication/linguistics/formal-phonotactics.md	mis	6	0	ok
+domains/language-and-communication/linguistics/formal-semantics-of-modality.md	how	2	0	ok	Three-world model checked: □p true at w1, ◇p false at w2.
+domains/language-and-communication/linguistics/formal-semantics-of-modality.md	mis	6	0	ok
+domains/language-and-communication/linguistics/formal-semantics-of-modality.md	old:q:1:explanation	2	2	fixed	"the complement of one accessible world is non-empty" was garbled (now "the set of accessible worlds where it rains is non-empty"); "something weaker than its formal definition — e.g., probably" had the direction reversed (now "stronger").
+domains/language-and-communication/linguistics/formal-semantics-of-tense.md	how	4	0	ok
+domains/language-and-communication/linguistics/formal-semantics-of-tense.md	mis	6	0	ok	Explainer gives event variables "type e"; events usually get their own type; noted, not changed.
+domains/language-and-communication/linguistics/formal-semantics-of-tense.md	old:q:0:explanation	1	1	fixed	"R is what Reichenbach added to Prior's simpler framework" reversed the chronology (Reichenbach 1947 predates Prior's tense logic). Reworded without the "added to" claim.
+domains/language-and-communication/linguistics/grammatical-gender-systems.md	how	2	0	ok
+domains/language-and-communication/linguistics/grammatical-gender-systems.md	mis	8	0	ok
+domains/language-and-communication/linguistics/grammatical-gender-systems.md	old:q:2:question	1	1	fixed	Ungrammatical leftover "most language classifies" -> "every language classifies" (matches the "universal feature" claim being tested as false).
+domains/language-and-communication/linguistics/grammatical-number-systems.md	how	2	0	ok
+domains/language-and-communication/linguistics/grammatical-number-systems.md	mis	6	0	ok	Bullet 2 (dual/paucal often restricted to pronouns) conflicted with the older Explainer; older text fixed. q:4 equates "explicit quantifiers" with numeral classifiers; noted.
+domains/language-and-communication/linguistics/grammatical-number-systems.md	old:ex	3	3	fixed	Austronesian dual "encoded in the verb or noun" -> "in the pronoun"; "Japanese nouns bear no number morphology at all" ignored -tachi (now "no obligatory number morphology"); "nouns (the most common locus)" -> "most familiar locus for English speakers", with pronouns added.
+domains/language-and-communication/linguistics/head-driven-phrase-structure-grammar.md	how	3	0	ok
+domains/language-and-communication/linguistics/head-driven-phrase-structure-grammar.md	mis	6	0	ok
+domains/language-and-communication/linguistics/head-driven-phrase-structure-grammar.md	old:ex	1	1	fixed	"Which book did she read?" was said to have "the gap inside the relative clause"; there is no relative clause. Now "the gap after read".
+domains/language-and-communication/linguistics/intonational-phonology.md	how	3	0	ok
+domains/language-and-communication/linguistics/intonational-phonology.md	mis	8	0	ok	H*L / L*H labels in the Explainer differ from ToBI notation but are used in other autosegmental work; noted.
+domains/language-and-communication/linguistics/intonational-phonology.md	old:q:2:explanation	1	1	fixed	"rising question intonation is specific to languages like English" understated how widespread it is; now "common but not universal".
+domains/language-and-communication/linguistics/intonational-phonology.md	old:q:0:explanation	1	1	fixed	"not universal or natural" -> "not universal ... even where common tendencies exist".
+domains/language-and-communication/linguistics/lexical-functional-grammar.md	how	3	0	ok	"*Maria saw" fails Completeness, consistent with LFG well-formedness.
+domains/language-and-communication/linguistics/lexical-functional-grammar.md	mis	6	0	ok	The new How (Completeness) contradicted older q:3's biconditional; older text fixed.
+domains/language-and-communication/linguistics/lexical-functional-grammar.md	old:q:3:question	1	1	fixed	Keyed-true biconditional "grammatical iff equations can be satisfied" omitted Completeness and Coherence (so it was false); stem and explanation now include them.
+domains/language-and-communication/linguistics/lexical-functional-grammar.md	old:ex	1	1	fixed	"in Japanese or Turkish the subject can appear after the verb"; Japanese is verb-final. Now "the subject and object can appear in either order".
+domains/language-and-communication/linguistics/lexical-functional-grammar.md	old:q:1:explanation	1	1	fixed	Self-contradictory "an SOV language with object-first order" -> "a language that allows object-first order".
+domains/language-and-communication/linguistics/lexical-organization-formal.md	how	2	0	ok
+domains/language-and-communication/linguistics/lexical-organization-formal.md	mis	6	0	ok	The new How stars "*She put the book" as ungrammatical, which conflicted with older q:0; older text fixed.
+domains/language-and-communication/linguistics/lexical-organization-formal.md	old:q:0:explanation	1	1	fixed	A subcategorization violation was said to be "not ungrammatical in a formal sense"; standard usage (and q:4) treats it as ungrammatical.
+domains/language-and-communication/linguistics/lexical-organization-formal.md	old:q:1:options	2	2	fixed	cathedral, catapult and cafeteria were said to share stress pattern and syllable count; stress falls on different syllables and counts differ (3/3/5). Keyed option and explanation now cite shared initial sounds only.
+domains/language-and-communication/linguistics/linguistic-typology-formal.md	how	2	0	ok
+domains/language-and-communication/linguistics/linguistic-typology-formal.md	mis	6	0	ok	q:0/q:1 explanations overstate head-direction consistency and present formal over historical explanations as settled; noted, not changed.
+domains/language-and-communication/linguistics/linguistic-typology-formal.md	old:q:4:answer	1	1	fixed	VSO -> prepositions is Greenberg's Universal 3, not 4 (4 is SOV -> postpositions).
+domains/language-and-communication/linguistics/linguistic-typology-formal.md	old:core	1	1	fixed	"all languages encode agency, tense, and aspect"; many languages (e.g., Mandarin) lack grammatical tense. Now "express agency and the timing of events, though not always through grammatical tense".
+domains/language-and-communication/linguistics/linguistic-typology-formal.md	old:ex	2	2	fixed	Split ergativity stated as always perfective-conditioned (splits also follow person, animacy, clause type); "rule out the attested impossibilities" -> "unattested combinations".
+domains/language-and-communication/linguistics/long-distance-extraction.md	how	2	0	ok
+domains/language-and-communication/linguistics/long-distance-extraction.md	mis	6	0	ok
+domains/language-and-communication/linguistics/long-distance-extraction.md	old:q:4:answer	1	1	fixed	"the NP constitutes a bounding node that cannot be crossed" conflicted with subjacency as the explanation states it; now "crossing two bounding nodes (the NP and the clause above it) in a single step".
+domains/language-and-communication/linguistics/metathesis-sound-rearrangement.md	how	3	0	ok	Hebrew hit- + saper -> histaper and OE brid -> bird checked.
+domains/language-and-communication/linguistics/metathesis-sound-rearrangement.md	mis	6	0	ok	Writer swapped in milagro < miraculum (correct r/l swap). "nuclear" -> "nucular" in the Explainer is often analyzed as analogy, not metathesis; noted, not changed.
+domains/language-and-communication/linguistics/metathesis-sound-rearrangement.md	old:ex	1	1	fixed	parabola > palabra was called "a complex vowel-consonant reordering"; it is vowel loss followed by an r/l swap.
+domains/language-and-communication/linguistics/metathesis-sound-rearrangement.md	old:q:1:explanation	1	1	fixed	Rotuman metathesis was said to avoid bad vowel-consonant sequences, contradicting q:4 and the Explainer (it marks a grammatical category). Replaced with that.
+domains/language-and-communication/linguistics/middle-voice-constructions.md	how	3	0	ok
+domains/language-and-communication/linguistics/middle-voice-constructions.md	mis	6	0	ok	q:1 "if a sentence can appear in progressive aspect, it is not a dispositional middle" may be too strong (e.g., "The book is selling well"); noted, not changed.
+domains/language-and-communication/linguistics/middle-voice-constructions.md	old:ex	1	1	fixed	"Romance and Slavic languages use reflexive clitics (se, sich, się)": sich is German. Now names Romance, Germanic and Slavic with each form's language.
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	how	2	0	ok
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	mis	6	0	ok
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	old:q:1:explanation	1	1	fixed	Venus called "the brightest object in the morning sky" (the Moon is brighter); now "the bright star-like body seen in the morning sky".
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	old:q:4:answer	2	2	fixed	Same "brightest object" error; "'Mary believes Venus is Venus' is trivially true" -> "attributes a trivial belief" (the report itself is not automatically true).
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	old:q:3:explanation	1	1	fixed	Belief report labeled "(tautology)" -> "(a trivial belief)".
+domains/language-and-communication/linguistics/model-theoretic-semantics.md	old:core	1	1	fixed	"assigns truth values to atomic propositions" describes propositional models; now "assigns denotations to the basic vocabulary, which fixes the truth values of sentences".
+domains/language-and-communication/linguistics/morpheme-structure-constraints.md	how	3	1	fixed	"sprog" was listed as an invented word but is a real British English word (informal, "child"); replaced with "strog", which keeps the str/sr contrast with "srog".
+domains/language-and-communication/linguistics/morpheme-structure-constraints.md	mis	6	0	ok	Explainer treats the "ring" sound as /n/+/g/; this matches the SPE underlying-/ng/ analysis but reads as if [ŋ] were two phonemes; noted, not changed.
+domains/language-and-communication/linguistics/morpheme-structure-constraints.md	old:ex	1	1	fixed	"the initial vowel in España reflects the /esk/ adaptation" is wrong (España continues Latin Hispania); replaced with the "estudent" example.
+domains/language-and-communication/linguistics/morpheme-structure-constraints.md	old:core	1	1	fixed	"systematically exclude phonetically awkward ... combinations" overstated (e.g., English bans easy /ŋ/ onsets); "systematically" -> "often".
+domains/language-and-communication/linguistics/morphology-phonology-interface.md	how	3	0	ok
+domains/language-and-communication/linguistics/morphology-phonology-interface.md	mis	6	0	ok
+domains/language-and-communication/linguistics/morphology-phonology-interface.md	old:q:1:question	2	2	fixed	"PHOto -> phoTOgraphy" was given as an -ity example (no -ity) and monosyllabic "BRIGHT -> BRIGHTness" cannot show stress shift. Replaced with POSitive -> posiTIVity vs POSitiveness.
+domains/language-and-communication/linguistics/morphology-phonology-interface.md	old:core	1	1	fixed	Plural [ɪz] was cited as an affix changing a root; the change is in the affix. Now cites sane -> sanity for root change and the plural for root-conditioned affix shape.
+domains/language-and-communication/linguistics/phrase-structure-rules.md	how	2	0	ok
+domains/language-and-communication/linguistics/phrase-structure-rules.md	mis	6	0	ok	Bullet 1 (indirect recursion) exposed that older q:0/Explainer examples were not recursive; older text fixed. q:4/Explainer say movement challenges pure CFGs, though GPSG handles unbounded dependencies context-freely; noted.
+domains/language-and-communication/linguistics/phrase-structure-rules.md	old:q:0:explanation	1	1	fixed	VP -> V NP PP plus PP -> P NP is not recursive by itself; added NP -> NP PP.
+domains/language-and-communication/linguistics/phrase-structure-rules.md	old:ex	2	2	fixed	Same non-recursive example (added NP -> NP PP); Swiss German cross-serial dependencies described as verb agreement / co-reference; they hold between verbs and the case of their object NPs.
+domains/language-and-communication/linguistics/phrase-structure-rules.md	old:q:4:answer	1	1	fixed	Swiss German example described as subject-verb agreement and co-reference; now verbs requiring particular cases on their object NPs, in crossing order.

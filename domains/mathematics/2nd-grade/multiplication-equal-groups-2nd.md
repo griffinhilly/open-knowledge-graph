@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Multiplication represents equal groups. The first number tells how many groups; the second tells how many in each group. 3 × 4 means 3 groups of 4, totaling 12. Repeated addition 4 + 4 + 4 = 12 illustrates the concept.
 
+## How It's Best Learned
+Have learners build "3 groups of 4" with 4 counters on each of 3 paper plates. They record the same picture three ways: skip counting (4, 8, 12), repeated addition (4 + 4 + 4) and 3 × 4 = 12. Then they write a story for an expression, such as 5 × 2 as 5 bikes with 2 wheels each, and draw the groups to check the total of 10.
+
+## Common Misconceptions
+- 3 × 4 means 3 + 4. (3 × 4 means 3 groups of 4, which is 4 + 4 + 4 = 12, not 7.)
+- Groups of different sizes can still be shown with multiplication. (Multiplication describes equal groups, so plates holding 2, 4 and 6 counters must be added, not multiplied.)
+- Because 3 × 4 = 4 × 3, both show the same picture. (The products match, but 3 groups of 4 and 4 groups of 3 are different arrangements.)
+
 ## Questions
 
 ```yaml

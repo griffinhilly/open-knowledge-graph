@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Link-state routing protocols have each router flood information about its directly connected links to all other routers, allowing each router to independently compute shortest paths using Dijkstra's algorithm. OSPF is the most deployed link-state protocol; it converges faster than distance-vector approaches and avoids count-to-infinity problems but requires more memory and CPU.
 
+## How It's Best Learned
+Draw five routers and write each one's LSA (its neighbors and link costs) on a card. Flood by passing copies across every link, with each router discarding cards it already holds, until all routers have the full set. Each router then runs Dijkstra with itself as root. Fail one link, issue two new LSAs with higher sequence numbers, and see which routers' trees change.
+
+## Common Misconceptions
+- Link-state routers send their routing tables to their neighbors. (Each router floods a description of its own links, and every router computes its own routes from the shared map.)
+- Flooding reaches only direct neighbors, as in distance-vector routing. (Each router re-forwards a new LSA out its other interfaces, so it reaches every router in the area, and sequence numbers stop old copies from circulating.)
+- Link-state routing can never form a loop. (Count-to-infinity cannot occur, but while new LSAs are still spreading, routers can briefly hold different maps and form short-lived loops.)
+- OSPF is the only link-state protocol. (IS-IS is another widely used link-state protocol, common in large service-provider networks.)
+
 ## Questions
 
 ```yaml

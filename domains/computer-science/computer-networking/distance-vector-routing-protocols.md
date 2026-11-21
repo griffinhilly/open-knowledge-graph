@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Distance-vector routing protocols compute shortest paths based on a simple metric by having each router advertise its distances to all destinations and update based on neighbors' advertisements. RIP is a classic distance-vector protocol that uses hop count as its metric. Distance-vector protocols converge slowly and suffer from count-to-infinity problems, but remain simple to implement.
 
+## How It's Best Learned
+On paper, take a chain A–B–C with network X attached to C, cut the C–X link, and play the updates round by round. Without split horizon, if B's next update reaches C first, C and B count up together to 16. With split horizon, B never advertises X back to C, and the route dies in two messages. Then try a triangle with one delayed message to see split horizon fail.
+
+## Common Misconceptions
+- Distance-vector routers send only their changes. (Classic protocols such as RIP resend the whole distance vector on a periodic timer, with triggered updates added to report changes sooner.)
+- The fewest hops means the fastest path. (Hop count ignores bandwidth and delay, so RIP can choose two slow links over three fast ones.)
+- Poison reverse and triggered updates eliminate count-to-infinity. (They prevent or shorten many loops, but loops through three or more routers can still count up to the maximum metric.)
+- RIP's 15-hop limit exists to keep routing tables small. (Treating 16 as infinity puts a bound on count-to-infinity; the cap on network size is a side effect.)
+
 ## Questions
 
 ```yaml
@@ -73,4 +82,4 @@ Here is how convergence works in practice. Initially, each router only knows abo
 
 **RIP (Routing Information Protocol)** is the textbook distance-vector protocol. It uses **hop count** as its metric (each link costs 1), sends updates every 30 seconds, and caps the maximum distance at 15 hops (16 = infinity/unreachable). RIP's simplicity makes it easy to configure but limits it to small networks. Larger or more complex networks use protocols with richer metrics.
 
-The critical weakness of distance-vector routing is slow convergence after failures — the **count-to-infinity problem**. Suppose router A reaches network X through B with cost 2, and the link from B to X fails. B removes its route, but then receives A's next update saying "I can reach X with cost 2." B mistakenly concludes it can reach X through A with cost 3. A then updates to cost 4 via B, B updates to 5, and so on — the distance "counts to infinity" (15 in RIP) before the routers agree the network is unreachable. Mitigations include **split horizon** (don't advertise a route back to the neighbor you learned it from), **poison reverse** (advertise it back with infinite cost), and **triggered updates** (send changes immediately instead of waiting for the periodic timer). These techniques reduce but do not fully eliminate slow convergence, which is why larger networks often prefer link-state protocols that have a complete topology view.
+The critical weakness of distance-vector routing is slow convergence after failures — the **count-to-infinity problem**. Suppose router A reaches network X through B with cost 2, and the link from B to X fails. B removes its route, but then receives A's next update saying "I can reach X with cost 2." B mistakenly concludes it can reach X through A with cost 3. A then updates to cost 4 via B, B updates to 5, and so on — the distance "counts to infinity" (16 in RIP) before the routers agree the network is unreachable. Mitigations include **split horizon** (don't advertise a route back to the neighbor you learned it from), **poison reverse** (advertise it back with infinite cost), and **triggered updates** (send changes immediately instead of waiting for the periodic timer). These techniques reduce but do not fully eliminate slow convergence, which is why larger networks often prefer link-state protocols that have a complete topology view.

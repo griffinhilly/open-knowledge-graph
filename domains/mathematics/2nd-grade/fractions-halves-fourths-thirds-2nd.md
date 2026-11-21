@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A fraction represents equal parts of a whole. Halves divide into 2 equal parts; thirds into 3; fourths into 4. One half is one of two equal parts. Fractions require understanding that parts must be equal in size and knowing what the whole is.
 
+## How It's Best Learned
+Fold same-size paper strips into halves, thirds and fourths, label each part, and line the strips up one above another so learners see that a fourth is smaller than a third. Mix in shapes cut into unequal pieces and ask whether they show fourths. Then halve one square three ways, straight down, straight across and corner to corner, to show that each way makes halves.
+
+## Common Misconceptions
+- 1/4 is bigger than 1/3 because 4 is bigger than 3. (Cutting the same whole into more parts makes each part smaller, so 1/4 is less than 1/3.)
+- Any shape cut into 4 pieces shows fourths. (The 4 pieces must be equal in size to be fourths.)
+- Halves of a square must be rectangles, so a square cut corner to corner is not in halves. (Cutting along the diagonal gives two equal triangles, and each is one half of the square.)
+- Half of a small pizza is the same amount as half of a large pizza. (A fraction depends on its whole, so half of a large pizza is more pizza than half of a small one.)
+
 ## Questions
 
 ```yaml

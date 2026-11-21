@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Students identify written numerals 1–100 and connect them to quantity and spoken names. This includes recognizing two-digit numerals and understanding which digits compose them (e.g., 47 contains a 4 and a 7).
 
+## How It's Best Learned
+Say a number aloud and have learners find it on a hundreds chart, build it with tens rods and ones cubes, and write it. Pair numbers with swapped digits, such as 47 and 74 or 16 and 61, and build both to see the different amounts. Give extra practice with pairs whose spoken names sound alike, such as seventeen and seventy.
+
+## Common Misconceptions
+- 47 and 74 are about the same number because they use the same digits. (The left digit counts tens, so 47 is 4 tens and 7 ones, while 74 is 7 tens and 4 ones.)
+- Sixteen is written 61, because you hear "six" first. (For the teens, the spoken name says the ones first, but the numeral puts the 1 ten on the left, so sixteen is 16.)
+- Forty-seven is written 407, because you hear "forty" and then "seven." (Forty is 4 tens, so the 4 goes in the tens place and the 7 in the ones place: 47.)
+
 ## Questions
 
 ```yaml

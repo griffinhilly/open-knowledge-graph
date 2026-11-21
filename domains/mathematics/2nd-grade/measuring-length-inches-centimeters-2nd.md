@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Inches (customary) and centimeters (metric) are both used for measuring length. Rulers display both scales. Approximately 1 inch = 2.5 centimeters. Students measure the same objects in both units to understand how unit choice affects the numerical result.
 
+## How It's Best Learned
+Have learners measure the same five objects, such as a crayon, a book and a glue stick, once with the inch edge and once with the centimeter edge, and record both numbers in a two-column table. Ask which column always has the bigger numbers and why. Laying a 1-inch tile beside centimeter cubes, about two and a half cubes per inch, shows the size difference directly.
+
+## Common Misconceptions
+- You can line up the object with the end of the ruler or with the 1. (Measure from the 0 mark; starting at the 1 makes the reading one unit too long.)
+- Inches and centimeters are about the same size, so the two numbers should match. (An inch is about 2.5 centimeters, so the same object measures a larger number in centimeters.)
+- A measurement is just a number. (A length needs its unit: 7 inches is about 18 centimeters, much longer than 7 centimeters.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Division as equal sharing asks: 'If we share equally among groups, how many does each group get?' Example: 12 ÷ 3 asks, 'Share 12 items equally among 3 people. How many does each person get?' The answer is 4.
 
+## How It's Best Learned
+Give each learner counters and a few paper plates. To solve 12 ÷ 3, deal the counters one at a time onto 3 plates until none are left, then count one plate. Record each deal as an equation and check it with multiplication: 3 plates of 4 make 12. Include a total that does not share evenly, such as 13 among 3, so learners see that 1 is left over.
+
+## Common Misconceptions
+- In 12 ÷ 3, the 3 is how many each person gets. (In sharing, the 3 is the number of groups, and the answer, 4, is how many each group gets.)
+- Shares can be different sizes as long as every item is handed out. (Equal sharing means every group gets the same amount, so uneven piles do not show division.)
+- 12 ÷ 3 and 3 ÷ 12 mean the same thing. (Order matters: 12 shared among 3 gives 4 each, while 3 shared among 12 gives each less than 1.)
+
 ## Questions
 
 ```yaml

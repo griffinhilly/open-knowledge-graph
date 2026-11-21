@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Data collection involves asking a question and recording answers. Data is organized in lists, tally charts, or tables by category. Organization makes it easier to see patterns and create graphs.
 
+## How It's Best Learned
+Have learners choose a survey question with three or four fixed choices, ask classmates, and tally each answer as it comes in. Then turn the tallies into a table of totals and check that the totals add up to the number of people asked. Setting the raw list of answers beside the finished tally chart shows what organizing adds.
+
+## Common Misconceptions
+- Any question works for a survey. (Open questions such as "What do you like to do?" often give answers too scattered to group, while fixed choices give clear categories.)
+- A group of five tally marks is five lines in a row. (The fifth mark crosses the first four, so each bundle shows 5 at a glance and can be counted by 5s.)
+- The category totals do not need to match the number of people asked. (When each person gives one answer, the totals should add up to the number asked, which catches missed or double-counted answers.)
+
 ## Questions
 
 ```yaml

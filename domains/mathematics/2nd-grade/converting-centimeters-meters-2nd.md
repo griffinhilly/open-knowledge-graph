@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 100 centimeters equals 1 meter. To convert, multiply meters by 100 to get centimeters. For example, 3 meters = 300 centimeters.
 
+## How It's Best Learned
+Have learners count by tens along the centimeter marks of a meter stick until they reach 100. Then measure something a little longer than the stick, such as a desk, and say the length both ways: 1 meter 25 centimeters is 125 centimeters. A table of 1 m = 100 cm, 2 m = 200 cm and 3 m = 300 cm shows that each extra meter adds 100 centimeters.
+
+## Common Misconceptions
+- There are 10 centimeters in a meter. (There are 100 centimeters in 1 meter, so 10 centimeters is a much shorter length.)
+- Changing meters to centimeters gives a smaller number, because centimeters are small. (A smaller unit takes more pieces to cover the same length, so 3 meters becomes 300 centimeters.)
+- A bigger number always means a longer length, so 150 centimeters is longer than 2 meters. (Compare in the same unit: 2 meters is 200 centimeters, which is longer than 150 centimeters.)
+
 ## Questions
 
 ```yaml

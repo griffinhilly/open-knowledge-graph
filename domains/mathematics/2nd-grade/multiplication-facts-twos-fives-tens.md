@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The 2s, 5s, and 10s multiplication facts are easiest to learn because of patterns in skip counting. 2×5=10, 5×4=20, 10×3=30. Mastering these facts provides a foundation for harder facts in later grades.
 
+## How It's Best Learned
+Have learners color the 2s, 5s and 10s on three hundreds charts and describe each pattern: the 2s end in 0, 2, 4, 6 or 8, the 5s end in 0 or 5, and the 10s end in 0. Link each family to a picture, such as pairs of socks, nickels and dimes. Then use known facts as anchors, for example finding 6 × 5 by adding one more 5 to 5 × 5 = 25.
+
+## Common Misconceptions
+- Multiplying by 10 means adding 10, so 10 × 6 = 16. (10 × 6 is 6 groups of 10, which is 60.)
+- 5 × 3 and 3 × 5 are separate facts that must each be learned. (Changing the order of the factors does not change the product, so knowing 5 × 3 = 15 also gives 3 × 5 = 15.)
+- When skip counting to find 5 × 4, the answer is the 5th number you say. (5 × 4 is the 4th stop when counting by 5s: 5, 10, 15, 20.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ The 2s, 5s, and 10s multiplication facts are easiest to learn because of pattern
   answer: true
   explanation: "Multiplying by 2 means 'two groups of,' which is exactly the same as adding the number to itself. 2 × 9 = two groups of 9 = 9 + 9 = 18. This connection to addition doubles is what makes the 2s facts easiest to learn — every 2s fact is already a known double: 2 × 3 = 3 + 3 = 6, 2 × 7 = 7 + 7 = 14."
 
-- question: "The 2s, 5s, and 10s facts are called 'anchor facts' because they are the primary multiplication facts students ever need to know."
+- question: "The 2s, 5s, and 10s facts are called 'anchor facts' because they are the only multiplication facts students ever need to know."
   type: true-false
   answer: false
   explanation: "Anchor facts are called that because you use them to derive other, harder facts — not because they're sufficient on their own. Knowing 5 × 8 = 40 helps you find 6 × 8 (add one group of 8), and knowing 2 × 7 = 14 helps you find 4 × 7 (double it). The 2s, 5s, and 10s are stepping stones toward the full multiplication table, not the complete destination."
