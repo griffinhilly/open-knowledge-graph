@@ -48,6 +48,26 @@ DOMAIN_HUES = {
     "arts-and-aesthetics": 335, "music": 290,
 }
 
+# Shared stylesheets: every page of one kind has the same <style> block except the
+# domain hue, so it is written once (topics/topic.css etc.) and pages keep only
+# `--h`. Saves ~10 KB per page against GitHub Pages' 1 GB site cap.
+SHARED_CSS = {}  # path relative to TOPICS_DIR -> css text
+
+
+def externalize_style(html, css_path, href, hue=None):
+    """Replace the page's first <style> block with a link to the shared stylesheet.
+
+    Fails loudly if a page's style differs from the first page's, so a
+    page-specific rule can never be silently dropped.
+    """
+    start = html.index("<style>")
+    end = html.index("</style>", start)
+    css = html[start + len("<style>"):end]
+    if SHARED_CSS.setdefault(css_path, css) != css:
+        raise ValueError(f"{css_path}: a page's <style> differs from the shared stylesheet")
+    inline = f"<style>:root{{--h:{hue}}}</style>\n" if hue is not None else ""
+    return html[:start] + inline + f'<link rel="stylesheet" href="{href}">' + html[end + len("</style>"):]
+
 
 from parse_topic import parse_topic, parse_sections, meta_description, seo_meta_tags, SITE_BASE_URL, ANALYTICS_SNIPPET
 
@@ -420,7 +440,7 @@ a:hover {{ color:#9cd; text-decoration:underline; }}
 
 h1 {{
   font-size:24px; color:#eee; margin-bottom:8px;
-  border-left:4px solid hsl({hue},55%,50%);
+  border-left:4px solid hsl(var(--h),55%,50%);
   padding-left:16px;
 }}
 .subtitle {{
@@ -460,8 +480,8 @@ h1 {{
   border-color:#333; background:#12122a;
 }}
 .q-option.selected {{
-  border-color:hsl({hue},50%,45%);
-  background:hsl({hue},30%,12%);
+  border-color:hsl(var(--h),50%,45%);
+  background:hsl(var(--h),30%,12%);
 }}
 .q-option.correct {{
   border-color:#4a7; background:rgba(68,170,119,0.1);
@@ -481,14 +501,14 @@ h1 {{
   margin-bottom:16px;
 }}
 .reveal-btn {{
-  background:hsl({hue},30%,20%); color:hsl({hue},50%,70%);
-  border:1px solid hsl({hue},30%,30%);
+  background:hsl(var(--h),30%,20%); color:hsl(var(--h),50%,70%);
+  border:1px solid hsl(var(--h),30%,30%);
   padding:8px 20px; border-radius:6px;
   cursor:pointer; font-size:13px; font-weight:600;
   transition:background 0.2s;
 }}
 .reveal-btn:hover {{
-  background:hsl({hue},30%,25%);
+  background:hsl(var(--h),30%,25%);
 }}
 .reveal-btn.used {{
   background:#151525; color:#556; border-color:#222;
@@ -496,7 +516,7 @@ h1 {{
 }}
 .q-explanation {{
   margin-top:16px; padding:16px;
-  background:#0a0a18; border-left:3px solid hsl({hue},40%,40%);
+  background:#0a0a18; border-left:3px solid hsl(var(--h),40%,40%);
   border-radius:0 6px 6px 0;
 }}
 .q-explanation p {{
@@ -838,7 +858,7 @@ a:hover {{ color:#9cd; text-decoration:underline; }}
 
 h1 {{
   font-size:28px; color:#eee; margin-bottom:8px;
-  border-left:4px solid hsl({hue},55%,50%);
+  border-left:4px solid hsl(var(--h),55%,50%);
   padding-left:16px;
 }}
 
@@ -847,7 +867,7 @@ h1 {{
   margin-bottom:24px; font-size:12px;
 }}
 .stage-badge {{
-  background:hsl({hue},30%,20%); color:hsl({hue},50%,70%);
+  background:hsl(var(--h),30%,20%); color:hsl(var(--h),50%,70%);
   padding:3px 10px; border-radius:12px; font-weight:600;
 }}
 .depth-info {{ color:#556; }}
@@ -979,17 +999,17 @@ h1 {{
 }}
 .hero-stat {{ display:flex; flex-direction:column; }}
 .hero-stat .stat-num {{
-  font-size:22px; font-weight:700; color:hsl({hue},55%,62%); line-height:1.2;
+  font-size:22px; font-weight:700; color:hsl(var(--h),55%,62%); line-height:1.2;
 }}
 .hero-stat .stat-label {{ font-size:11.5px; color:#667; }}
 .map-btn {{
   margin-left:auto; font-size:13px; font-weight:600;
-  color:hsl({hue},55%,65%); border:1px solid hsl({hue},35%,30%);
+  color:hsl(var(--h),55%,65%); border:1px solid hsl(var(--h),35%,30%);
   padding:8px 14px; border-radius:6px; white-space:nowrap;
   transition:background 0.2s, border-color 0.2s;
 }}
 .map-btn:hover {{
-  background:hsl({hue},35%,14%); border-color:hsl({hue},45%,45%);
+  background:hsl(var(--h),35%,14%); border-color:hsl(var(--h),45%,45%);
   text-decoration:none;
 }}
 
@@ -1003,8 +1023,8 @@ h1 {{
 }}
 .strip-dot {{
   display:inline-block; width:13px; height:13px; border-radius:50%;
-  background:hsl({hue},60%,58%);
-  box-shadow:0 0 10px hsla({hue},60%,58%,0.8);
+  background:hsl(var(--h),60%,58%);
+  box-shadow:0 0 10px hsla(var(--h),60%,58%,0.8);
   vertical-align:middle; margin:0 4px;
 }}
 .chain-more {{
@@ -1031,26 +1051,26 @@ h1 {{
 .questions-link {{
   display:inline-flex; align-items:center; gap:8px;
   padding:10px 20px;
-  background:hsl({hue},30%,15%); border:1px solid hsl({hue},30%,25%);
-  border-radius:8px; color:hsl({hue},50%,70%);
+  background:hsl(var(--h),30%,15%); border:1px solid hsl(var(--h),30%,25%);
+  border-radius:8px; color:hsl(var(--h),50%,70%);
   font-size:14px; font-weight:600;
   text-decoration:none;
   transition:background 0.2s, border-color 0.2s;
 }}
 .questions-link:hover {{
-  background:hsl({hue},30%,20%); border-color:hsl({hue},40%,35%);
-  text-decoration:none; color:hsl({hue},50%,80%);
+  background:hsl(var(--h),30%,20%); border-color:hsl(var(--h),40%,35%);
+  text-decoration:none; color:hsl(var(--h),50%,80%);
 }}
 .questions-link .q-count {{
-  font-size:12px; font-weight:400; color:hsl({hue},30%,55%);
+  font-size:12px; font-weight:400; color:hsl(var(--h),30%,55%);
 }}
 
 .reflective-card {{
-  background:rgba(20,22,32,0.6); border:1px solid hsl({hue},20%,25%);
+  background:rgba(20,22,32,0.6); border:1px solid hsl(var(--h),20%,25%);
   border-radius:10px; padding:20px 22px; margin-top:8px;
 }}
 .reflective-card h3 {{
-  font-size:15px; color:hsl({hue},40%,72%); margin-bottom:6px;
+  font-size:15px; color:hsl(var(--h),40%,72%); margin-bottom:6px;
   font-weight:600;
 }}
 .reflective-card .reflective-sub {{
@@ -1064,21 +1084,21 @@ h1 {{
   resize:vertical; outline:none;
 }}
 .reflective-card textarea:focus {{
-  border-color:hsl({hue},30%,40%);
+  border-color:hsl(var(--h),30%,40%);
 }}
 .reflective-card .reflective-actions {{
   display:flex; gap:14px; align-items:center; margin-top:12px;
   flex-wrap:wrap;
 }}
 .reflective-card .mark-read-btn {{
-  background:hsl({hue},30%,25%); color:hsl({hue},55%,78%);
-  border:1px solid hsl({hue},35%,38%);
+  background:hsl(var(--h),30%,25%); color:hsl(var(--h),55%,78%);
+  border:1px solid hsl(var(--h),35%,38%);
   padding:9px 20px; border-radius:6px;
   font-size:13px; font-weight:600; cursor:pointer;
   transition:background 0.15s, color 0.15s;
 }}
 .reflective-card .mark-read-btn:hover {{
-  background:hsl({hue},35%,32%); color:hsl({hue},60%,86%);
+  background:hsl(var(--h),35%,32%); color:hsl(var(--h),60%,86%);
 }}
 .reflective-card .mark-read-btn.done {{
   background:rgba(80,160,80,0.18); color:#8d8; border-color:rgba(80,160,80,0.45);
@@ -1483,10 +1503,12 @@ def main():
     count = 0
     q_count = 0
     for tid in sorted(all_data.keys()):
+        hue = DOMAIN_HUES.get(all_data[tid].get("domain", ""), 0)
         html = generate_topic_page(
             tid, all_data, all_sections, prereqs_of, dependents_of, depths,
             pedagogy_types=pedagogy_types, og_cards=og_cards,
         )
+        html = externalize_style(html, "topic.css", "topic.css", hue)
         out = TOPICS_DIR / f"{tid}.html"
         out.write_text(html, encoding="utf-8")
         count += 1
@@ -1497,6 +1519,7 @@ def main():
         questions = parse_questions_yaml(questions_raw)
         if questions:
             q_html = generate_questions_page(tid, all_data, all_sections, questions)
+            q_html = externalize_style(q_html, "questions.css", "questions.css", hue)
             q_out = TOPICS_DIR / f"{tid}-questions.html"
             q_out.write_text(q_html, encoding="utf-8")
             q_count += 1
@@ -1511,13 +1534,16 @@ def main():
     tags_dir.mkdir(exist_ok=True)
 
     for tag, tids in tag_map.items():
-        tag_html = generate_tag_page(tag, tids, all_data)
+        tag_html = externalize_style(generate_tag_page(tag, tids, all_data), "tags/tag.css", "tag.css")
         tag_out = tags_dir / f"{tag_to_slug(tag)}.html"
         tag_out.write_text(tag_html, encoding="utf-8")
 
     # Tag index page
     index_html = generate_tag_index(tag_map)
     (tags_dir / "index.html").write_text(index_html, encoding="utf-8")
+
+    for css_path, css in SHARED_CSS.items():
+        (TOPICS_DIR / css_path).write_text(css, encoding="utf-8")
 
     # Copy fluency.js to output
     fluency_src = ROOT / "lib" / "fluency.js"
