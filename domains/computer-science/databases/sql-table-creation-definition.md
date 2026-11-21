@@ -28,6 +28,12 @@ Data Definition Language (DDL) comprises SQL commands to create, alter, and drop
 ## How It's Best Learned
 Write CREATE TABLE statements for various scenarios, specifying appropriate data types (INT, VARCHAR, DATE, etc.) and constraints. Practice ALTER TABLE for adding/dropping columns and changing constraints.
 
+## Common Misconceptions
+- VARCHAR(255) reserves space for 255 characters in every row. (VARCHAR stores only the characters used plus a small length prefix, so the number is a maximum. CHAR(n) is the type that pads values to a fixed length.)
+- FLOAT is a good type for prices. (Floating-point types store binary approximations, so many decimal amounts such as 0.10 cannot be stored exactly and sums can drift. NUMERIC or DECIMAL stores exact decimal amounts.)
+- A FOREIGN KEY column must hold a value in every row. (A foreign key column accepts NULL unless it is also declared NOT NULL. The database checks the reference only for non-NULL values.)
+- Inserting NULL into a column that has a DEFAULT stores the default. (The DEFAULT is used when the INSERT omits the column or writes the keyword DEFAULT. An explicit NULL is stored as NULL, or rejected if the column is NOT NULL.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,11 @@ LEFT OUTER JOIN includes all rows from the left table and matching rows from the
 ## How It's Best Learned
 Compare results of INNER vs LEFT JOIN on the same query to understand what rows are included/excluded. Practice scenarios where entities have optional relationships (e.g., employees who may not have assigned projects).
 
+## Common Misconceptions
+- A filter on the right table in the WHERE clause still keeps every left row. (A condition such as `WHERE o.status = 'shipped'` is unknown for the NULL-filled rows, so it removes them and the LEFT JOIN behaves like an INNER JOIN. Move the condition into the ON clause to keep every left row.)
+- A LEFT JOIN returns one row for each row in the left table. (A left row with three matches appears three times. Only unmatched left rows are certain to appear exactly once, with NULLs on the right.)
+- In a LEFT JOIN grouped by customer, COUNT(*) reports 0 for customers with no orders. (The unmatched customer still produces one row, so COUNT(*) returns 1. COUNT(o.id) skips NULLs and returns 0.)
+
 ## Questions
 
 ```yaml

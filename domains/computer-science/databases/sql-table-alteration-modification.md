@@ -20,10 +20,19 @@ status: validated
 ## Core Idea
 ALTER TABLE modifies table structure after creation—adding columns, dropping columns, renaming columns, changing data types, and adding/dropping constraints. Schema modifications must consider existing data and running applications that depend on the table structure.
 
+## How It's Best Learned
+In PostgreSQL, create a small orders table whose rows include one NULL email, one 60-character status and one customer_id with no matching customer. Predict, then run, three changes: SET NOT NULL on email, narrowing status to VARCHAR(50), and adding the foreign key. Each fails on its bad row. Then, in a second session, hold open a transaction that has read the table and watch an ALTER TABLE wait for its lock.
+
+## Common Misconceptions
+- ADD CONSTRAINT checks only rows written from now on. (By default the database checks existing rows too and fails if any violate the new constraint. PostgreSQL's NOT VALID option skips that check for CHECK and foreign key constraints until a later VALIDATE CONSTRAINT.)
+- Dropping a column frees its disk space at once. (In PostgreSQL, DROP COLUMN only hides the column. The space comes back gradually as later updates rewrite rows, or all at once when the whole table is rewritten.)
+- Any ALTER TABLE can be undone with ROLLBACK if it runs inside a transaction. (PostgreSQL supports this, but MySQL and Oracle commit implicitly around most DDL statements, so ROLLBACK cannot undo the change there.)
+- Changing a column to a wider type is a quick catalog change. (Widening a VARCHAR is often catalog-only, but changing INTEGER to BIGINT changes the stored size of every value, so PostgreSQL rewrites the whole table.)
+
 ## Questions
 
 ```yaml
-- question: "Your team wants to add a NOT NULL column with a DEFAULT value to a 50-million-row orders table during peak business hours. Which outcome should you expect?"
+- question: "Your team wants to add a NOT NULL column with a DEFAULT value to a 50-million-row orders table on PostgreSQL 10 during peak business hours. Which outcome should you expect?"
   type: multiple-choice
   options:
     - "The operation completes instantly because adding a default is a metadata-only change"
@@ -31,7 +40,7 @@ ALTER TABLE modifies table structure after creation—adding columns, dropping c
     - "The operation fails immediately because NOT NULL columns cannot have defaults"
     - "The operation succeeds but existing rows get NULL instead of the default value"
   answer: 1
-  explanation: "Adding a column with a DEFAULT value on many older or certain database configurations requires rewriting every existing row to store the default, taking an exclusive lock for the duration. On a 50-million-row table this can block all queries for minutes. Modern PostgreSQL (v11+) handles this specific case more efficiently for volatile defaults, but behavior varies by engine and version. The practical lesson is: always test ALTER TABLE operations on production-sized data, and plan schema changes for maintenance windows when they involve full rewrites."
+  explanation: "Adding a column with a DEFAULT value on many older or certain database configurations requires rewriting every existing row to store the default, taking an exclusive lock for the duration. On a 50-million-row table this can block all queries for minutes. Modern PostgreSQL (v11+) skips the rewrite when the default is non-volatile, such as a constant, but behavior varies by engine and version. The practical lesson is: always test ALTER TABLE operations on production-sized data, and plan schema changes for maintenance windows when they involve full rewrites."
 
 - question: "An ALTER TABLE command attempts to change a column from VARCHAR(100) to VARCHAR(50). Under what condition will this operation fail?"
   type: multiple-choice
@@ -43,7 +52,7 @@ ALTER TABLE modifies table structure after creation—adding columns, dropping c
   answer: 3
   explanation: "Narrowing a data type is a constraint tightening: the database must verify that all existing data fits the new type. If even one row has a 51-character value, the ALTER TABLE will fail with a constraint violation — it does not silently truncate. This is the general principle: any ALTER TABLE that imposes a new constraint (NOT NULL, shorter length, type change, foreign key) will fail if current data violates that constraint. The fix is either to clean the data first or to widen rather than narrow."
 
-- question: "An ALTER TABLE operation that adds a nullable column with no default value is always a fast, metadata-only change regardless of table size."
+- question: "In PostgreSQL, an ALTER TABLE operation that adds a nullable column with no default value is always a fast, metadata-only change regardless of table size."
   type: true-false
   answer: true
   explanation: "Adding a nullable column with no default does not need to touch existing rows — the database records the new column in the catalog and uses NULL as the implicit value for existing rows without actually rewriting storage. This is one of the few ALTER TABLE operations that is genuinely instant even on billion-row tables. The contrast with adding a NOT NULL column with a default (which may require rewriting rows) is an important practical distinction for production deployments."
@@ -55,7 +64,7 @@ ALTER TABLE modifies table structure after creation—adding columns, dropping c
 
 - question: "Why do some ALTER TABLE operations lock the table for seconds or minutes on large tables, while others complete almost instantly? What determines which category an operation falls into?"
   type: short-answer
-  answer: "The key distinction is whether the operation requires reading and rewriting existing rows (a table rewrite) or only updating the database catalog metadata. Operations like adding a nullable column with no default, renaming a column, or dropping a constraint are metadata-only — the database records the change in system tables and returns immediately. Operations like adding a NOT NULL constraint, adding a column with a default, changing a data type, or adding an index that must be built require scanning and sometimes rewriting every row, holding an exclusive lock for the duration."
+  answer: "The key distinction is whether the operation requires reading and rewriting existing rows (a table rewrite) or only updating the database catalog metadata. Operations like adding a nullable column with no default, renaming a column, or dropping a constraint are metadata-only — the database records the change in system tables and returns immediately. Operations like adding a NOT NULL constraint, adding a column with a volatile default such as random(), changing a data type, or adding an index that must be built require scanning and sometimes rewriting every row, holding an exclusive lock for the duration."
   explanation: "Understanding this distinction is critical for production database management. The rule of thumb: anything that validates or transforms existing data requires a scan; anything that only changes how future writes are interpreted is metadata-only. Many production teams use tools like pg_repack or online schema change utilities precisely to avoid the table lock during large rewrites."
 ```
 

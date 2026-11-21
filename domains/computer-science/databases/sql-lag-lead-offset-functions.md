@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 LAG accesses a previous row in the window, LEAD accesses a following row, and FIRST_VALUE/LAST_VALUE access specific rows within a frame. These enable row-to-row comparisons and sequential analysis.
 
+## How It's Best Learned
+Start with six months of revenue for one region and add `LAG(revenue) OVER (ORDER BY month)` and `LEAD(revenue) OVER (ORDER BY month)` as two extra columns. Check by hand that the first row's LAG and the last row's LEAD are NULL. Then add a second region's six months, use PARTITION BY region, and watch the NULL reappear at each region's first row. Finally, delete one month and see LAG reach back across the gap.
+
+## Common Misconceptions
+- LAG returns the row stored just before the current one in the table. (LAG follows the ORDER BY inside the OVER clause. Without that ORDER BY, some databases reject the query and others use an undefined row order.)
+- On a monthly table, LAG(revenue, 1) gives last month's revenue. (It gives the previous row's revenue. If a month has no row, the previous row is from two months back, so check the series for gaps first.)
+- The third argument of LAG replaces any NULL that LAG returns. (The default is used only when no row exists at that offset, such as the first row of a partition. If the previous row exists but its value is NULL, LAG returns NULL.)
+- LAST_VALUE(price) OVER (ORDER BY sale_date) returns the partition's last price. (With an ORDER BY, the default frame ends at the current row and any rows tied with it, so LAST_VALUE usually returns the current row's value. Extend the frame to UNBOUNDED FOLLOWING to reach the last row.)
+
 ## Questions
 
 ```yaml
@@ -41,7 +50,7 @@ LAG accesses a previous row in the window, LEAD accesses a following row, and FI
     - "The price from the current row itself"
     - "NULL, because LAST_VALUE requires an explicit frame"
   answer: 2
-  explanation: "This is the most common LAST_VALUE gotcha. The default window frame is ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW — it only includes rows from the start of the partition up to the current row. So LAST_VALUE of that frame is always the current row's own value. To get the actual last row of the partition, you must explicitly extend the frame: ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING. This is why FIRST_VALUE works intuitively with the default frame (the first row in the partition is always in the frame) but LAST_VALUE does not."
+  explanation: "This is the most common LAST_VALUE gotcha. The default window frame is RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW — it only includes rows from the start of the partition up to the current row and any rows tied with it on sale_date. So LAST_VALUE of that frame is the current row's own value (or, when several sales share that date, the last of the tied rows). To get the actual last row of the partition, you must explicitly extend the frame: ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING. This is why FIRST_VALUE works intuitively with the default frame (the first row in the partition is always in the frame) but LAST_VALUE does not."
 
 - question: "When a partition boundary is crossed, LAG returns NULL (or the specified default) rather than looking into the previous partition."
   type: true-false
@@ -65,6 +74,6 @@ From your introduction to window functions, you know that OVER defines a window 
 
 **LAG(column, offset, default)** looks backward. Given rows ordered by some column, `LAG(revenue, 1)` on each row returns the revenue from the previous row. The offset defaults to 1 but can be any positive integer — `LAG(revenue, 3)` looks three rows back. The optional third argument provides a default when there is no previous row (the first row in the window has nothing to look back at, so without a default you get NULL). **LEAD** is the mirror: `LEAD(revenue, 1)` looks one row forward. Together they let you compute differences, growth rates, and trends in a single pass: `revenue - LAG(revenue, 1) OVER (ORDER BY month)` gives you month-over-month change on every row.
 
-**FIRST_VALUE** and **LAST_VALUE** access the first or last row within the current window frame rather than at a fixed offset. `FIRST_VALUE(price) OVER (PARTITION BY product ORDER BY sale_date)` gives you the earliest recorded price for each product, repeated on every row — useful for computing how far the current price has moved from its starting point. LAST_VALUE requires care: the default frame is `ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`, so LAST_VALUE just returns the current row's value. To get the actual last row in the partition, you need to extend the frame: `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`. **NTH_VALUE(column, n)** generalizes this further, returning the value from the nth row in the frame.
+**FIRST_VALUE** and **LAST_VALUE** access the first or last row within the current window frame rather than at a fixed offset. `FIRST_VALUE(price) OVER (PARTITION BY product ORDER BY sale_date)` gives you the earliest recorded price for each product, repeated on every row — useful for computing how far the current price has moved from its starting point. LAST_VALUE requires care: with an ORDER BY, the default frame is `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`, which ends at the current row and any rows tied with it, so LAST_VALUE returns the current row's value unless later rows tie with it. To get the actual last row in the partition, you need to extend the frame: `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING`. **NTH_VALUE(column, n)** generalizes this further, returning the value from the nth row in the frame.
 
 The key mental model is that these functions turn a tabular result into something you can navigate positionally — forward, backward, or to specific landmarks — without restructuring the query. PARTITION BY resets the navigation for each group (so LAG across a partition boundary returns NULL or the default, not a value from a different group), and ORDER BY determines which direction "previous" and "next" mean. Any time you find yourself writing a self-join to compare a row with its neighbor, LAG or LEAD is almost certainly the cleaner solution.

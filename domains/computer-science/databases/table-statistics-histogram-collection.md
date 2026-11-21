@@ -20,7 +20,15 @@ status: validated
 # Table Statistics, Histograms, and Column Statistics
 
 ## Core Idea
-Database systems maintain statistics on column distributions: histograms partition values into buckets to represent skewed distributions, most-frequent-value (MFV) lists track high-cardinality values, and sampling estimates statistics without scanning entire tables. The optimizer uses these statistics to estimate selectivity more accurately than uniform distribution assumptions. Regular statistic maintenance is essential as data changes.
+Database systems maintain statistics on column distributions: histograms partition values into buckets to represent skewed distributions, most-frequent-value (MFV) lists track high-frequency values, and sampling estimates statistics without scanning entire tables. The optimizer uses these statistics to estimate selectivity more accurately than uniform distribution assumptions. Regular statistic maintenance is essential as data changes.
+
+## How It's Best Learned
+In PostgreSQL, load 100,000 rows where one city holds 40% of them, run ANALYZE, and query the pg_stats view to find that city in most_common_vals with a frequency near 0.4. Compare estimated and actual row counts in EXPLAIN ANALYZE for that city and for a rare one. Then bulk-insert rows for a new dominant city and watch its estimate stay low until statistics are refreshed.
+
+## Common Misconceptions
+- The database updates its statistics on every insert, update and delete. (Histograms and most-common-value lists change only when a statistics command such as ANALYZE runs, either by hand or automatically, as when PostgreSQL's autovacuum analyzes a table after enough rows have changed.)
+- Column statistics tell the optimizer how columns relate to each other. (Ordinary statistics describe one column at a time, so the optimizer usually treats filters on different columns as independent and multiplies their selectivities. For correlated columns such as city and zip code this underestimates rows, which PostgreSQL's CREATE STATISTICS can correct with multi-column statistics.)
+- A higher statistics target always gives better plans. (A larger target samples more rows and stores more histogram buckets and common values, which helps on large or skewed columns. It also makes ANALYZE and planning slower, so it is often raised only for columns with poor estimates.)
 
 ## Questions
 
@@ -43,7 +51,7 @@ Database systems maintain statistics on column distributions: histograms partiti
     - "Equi-depth captures the exact frequencies of the most common values, eliminating estimation error for those values"
     - "Equi-depth requires no maintenance after data changes, while equi-width must be rebuilt after every insert"
   answer: 1
-  explanation: "Equi-depth (equi-height) histograms place bucket boundaries so each bucket contains roughly the same number of rows. In a skewed distribution, the dense ranges get many narrow buckets — high resolution where it matters most. Equi-width divides the value range into equal intervals, so a skewed distribution packs most rows into a few wide buckets, yielding crude estimates for the popular ranges. Note that MFV (most-frequent-value) lists, not equi-depth histograms, capture exact counts for top values."
+  explanation: "Equi-depth (equi-height) histograms place bucket boundaries so each bucket contains roughly the same number of rows. In a skewed distribution, the dense ranges get many narrow buckets — high resolution where it matters most. Equi-width divides the value range into equal intervals, so a skewed distribution packs most rows into a few wide buckets, yielding crude estimates for the popular ranges. Note that MFV (most-frequent-value) lists, not equi-depth histograms, record per-value frequencies for top values."
 
 - question: "When a query plan suddenly degrades after a large bulk insert, stale statistics are one of the first things worth checking."
   type: true-false
@@ -67,6 +75,6 @@ From your study of cardinality and selectivity estimation, you know the query op
 
 The simplest statistics are per-column summaries: the number of distinct values, the fraction of NULLs, the minimum and maximum values, and the total row count. These let the optimizer make basic estimates — if a column has 100 distinct values in a 10,000-row table, a filter on a specific value is estimated to return about 100 rows, assuming uniform distribution. But real data is rarely uniform. A `city` column might have 40% of rows in "New York" and 0.1% in "Boise." Assuming uniformity would wildly misestimate both queries.
 
-**Histograms** solve this by partitioning the column's value range into buckets, each recording a count or frequency. An **equi-width histogram** divides the range into equal intervals, while an **equi-depth (equi-height) histogram** adjusts bucket boundaries so each bucket contains roughly the same number of rows — better for skewed data because popular ranges get narrower buckets with more precise estimates. **Most-frequent-value (MFV) lists** complement histograms by tracking the exact frequencies of the top N most common values. Together, the MFV list handles the peaks and the histogram covers the rest of the distribution.
+**Histograms** solve this by partitioning the column's value range into buckets, each recording a count or frequency. An **equi-width histogram** divides the range into equal intervals, while an **equi-depth (equi-height) histogram** adjusts bucket boundaries so each bucket contains roughly the same number of rows — better for skewed data because popular ranges get narrower buckets with more precise estimates. **Most-frequent-value (MFV) lists** complement histograms by tracking the frequencies of the top N most common values. Together, the MFV list handles the peaks and the histogram covers the rest of the distribution.
 
 Because collecting exact statistics requires a full table scan, databases typically use **sampling**: reading a random subset of pages or rows and extrapolating. PostgreSQL's `ANALYZE` command, for example, samples a configurable number of rows per column to build histograms and MFV lists. This is fast enough to run regularly but introduces sampling error. The critical operational point is that statistics go stale as data is inserted, updated, and deleted. If your table has grown 10x since the last ANALYZE, the optimizer is planning queries against an outdated picture of the data. Most databases offer auto-analyze features, but high-churn tables may need manual intervention. When a query plan suddenly degrades, stale statistics are one of the first things to check.

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Stored procedures are SQL programs stored in the database that encapsulate business logic and enforce consistent behavior across applications. They support control flow (IF/ELSE, loops), variables, and error handling. Transaction control statements (BEGIN, COMMIT, ROLLBACK, SAVEPOINT) manage transaction boundaries, grouping multiple statements into atomic units that succeed completely or fail together.
 
+## How It's Best Learned
+Build a transfer_funds procedure in one dialect, such as PostgreSQL's PL/pgSQL, in stages: two UPDATE statements, then an IF that raises an error when the balance is too low, then a row-count check that raises an error if the receiving account does not exist. After each stage, call it with a missing receiving account and query both accounts to see whether the debit survived.
+
+## Common Misconceptions
+- The statements inside a stored procedure automatically form one transaction. (This depends on the database. In MySQL with autocommit on, each statement in a procedure commits on its own unless the procedure starts a transaction explicitly.)
+- An UPDATE that matches no rows raises an error. (It succeeds and reports zero rows affected. A procedure that needs the row to exist must check the row count, for example with FOUND in PL/pgSQL or @@ROWCOUNT in SQL Server, and raise its own error.)
+- ROLLBACK TO SAVEPOINT ends the transaction. (It undoes the work done after the savepoint and leaves the transaction open. A COMMIT or ROLLBACK is still needed to end it.)
+- Stored procedures are immune to SQL injection. (A procedure that builds a query string from user input and runs it as dynamic SQL is as open to injection as application code. Passing the values as parameters avoids this.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ Stored procedures are SQL programs stored in the database that encapsulate busin
 
 - question: "Why does putting business logic in a stored procedure provide stronger consistency guarantees than putting the same logic in application code, even if both implementations are correct?"
   type: short-answer
-  answer: "Application code can be deployed inconsistently across multiple applications, can have version mismatches, or can be bypassed by anyone with direct database access. A stored procedure lives inside the database itself — it is the only path through which the operation executes, regardless of which application, user, or tool initiates the call. It also runs atomically inside the database engine, so network failures between application steps cannot leave the database in a half-updated state."
+  answer: "Application code can be deployed inconsistently across multiple applications, can have version mismatches, or can be bypassed by anyone with direct database access. A stored procedure lives inside the database itself — once direct write access to the tables is revoked, it is the only path through which the operation executes, regardless of which application, user, or tool initiates the call. It also runs inside the database engine, so when it wraps its steps in a transaction, network failures between application steps cannot leave the database in a half-updated state."
   explanation: "The key insight is that the database is the single source of truth, and stored procedures enforce rules at that level. Application-layer logic is contingent on every caller using the same version of the correct code — which is hard to guarantee in practice. By contrast, a stored procedure ensures that the rules are enforced at the point where data actually changes, making consistency a property of the database rather than a property of every application that talks to it."
 ```
 

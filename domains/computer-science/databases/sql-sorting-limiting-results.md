@@ -24,6 +24,12 @@ ORDER BY sorts result sets by one or more columns in ascending (ASC) or descendi
 ## How It's Best Learned
 Practice sorting by multiple columns with different directions, and use LIMIT/OFFSET to implement pagination. Understand how databases optimize ordering when indexes exist.
 
+## Common Misconceptions
+- `ORDER BY last_name, first_name DESC` sorts both columns in descending order. (Each sort key takes its own direction. Here last_name sorts ascending by default and only first_name sorts descending.)
+- Rows that tie on the ORDER BY columns come back in a fixed order. (Tied rows can come back in any order, and that order can change between runs. Add a unique column such as id as the last sort key so pages stay stable.)
+- NULLs sort the same way in every database. (PostgreSQL and Oracle put NULLs last in ascending order, while MySQL and SQL Server put them first. PostgreSQL and Oracle accept NULLS FIRST or NULLS LAST to choose.)
+- An OFFSET page shows the same rows no matter when it is requested. (If rows are inserted or deleted between requests, later rows shift position, so a reader can see a row twice or miss one. Keyset pagination, which filters on the last value seen, avoids this shifting.)
+
 ## Questions
 
 ```yaml
