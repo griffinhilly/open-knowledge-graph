@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The F-statistic F = (ESS/k) / (RSS/(n-k-1)) tests H₀: all slopes equal zero; it follows an F(k, n-k-1) distribution under the null. High F values indicate the model explains significant variation, though this does not imply causal effects.
 
+## How It's Best Learned
+Rewrite F in terms of R², F = (R²/k) / ((1 − R²)/(n − k − 1)), and work two cases. With n = 50, k = 4 and R² = 0.20, F ≈ 2.81, above the 5% critical value of about 2.58. Keep R² = 0.20 but use k = 10, and F drops to about 0.98. The same fit spread over more regressors no longer rejects.
+
+## Common Misconceptions
+- A significant F means the model explains a large share of the variation. (In large samples a small R² can still be significant: with n = 1,000, k = 4 and R² = 0.02, F ≈ 5.1.)
+- An insignificant F shows that none of the regressors matters. (One relevant regressor among many irrelevant ones can have its contribution averaged over k numerator degrees of freedom, so its own t-test can reject while F does not.)
+- The usual F-test stays valid when the errors are heteroskedastic. (The classical formula assumes constant error variance; with heteroskedasticity a robust Wald test of the same restrictions is needed.)
+
 ## Questions
 
 ```yaml

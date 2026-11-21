@@ -29,6 +29,12 @@ Smooth muscle cells in arterioles contract in response to neural, hormonal, and 
 ## How It's Best Learned
 Compare the calcium-calmodulin-MLCK pathway in smooth muscle to tropomyosin-troponin regulation in skeletal muscle. Examine how norepinephrine, angiotensin II, and local metabolites trigger contraction via different signaling pathways.
 
+## Common Misconceptions
+- Smooth muscle is switched on by calcium binding troponin, as in skeletal muscle. (Smooth muscle has no troponin; calcium-calmodulin activates MLCK, and phosphorylation of the myosin light chain is the switch.)
+- Vascular smooth muscle gets its calcium from the sarcoplasmic reticulum, as skeletal muscle does. (It uses both calcium entering through membrane channels and calcium released from the SR through IP₃ receptors.)
+- Smooth muscle relaxes as soon as calcium falls. (Relaxation also needs myosin light chain phosphatase to remove the phosphate from myosin, and signals that change this enzyme's activity change force at the same calcium level.)
+- Nitric oxide relaxes the vessel by acting on the endothelium. (The endothelium makes nitric oxide, which diffuses into the smooth muscle and raises cGMP there to cause relaxation.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +61,7 @@ Compare the calcium-calmodulin-MLCK pathway in smooth muscle to tropomyosin-trop
 - question: "The latch state in vascular smooth muscle allows arterioles to sustain tonic contraction for hours with minimal ATP consumption."
   type: true-false
   answer: true
-  explanation: "True. After initial MLCK-driven phosphorylation produces rapid cross-bridge cycling, myosin can become partially dephosphorylated while still attached to actin. These 'latched' cross-bridges maintain tension without cycling — and therefore without consuming ATP. This energy-saving mechanism is essential for the sustained baseline arteriolar tone that determines peripheral resistance and blood pressure. Without it, maintaining vascular tone would require continuously high metabolic cost."
+  explanation: "True. After initial MLCK-driven phosphorylation produces rapid cross-bridge cycling, myosin can become partially dephosphorylated while still attached to actin. These 'latched' cross-bridges detach very slowly, so they maintain tension while cycling, and consuming ATP, far less often. This energy-saving mechanism is essential for the sustained baseline arteriolar tone that determines peripheral resistance and blood pressure. Without it, maintaining vascular tone would require continuously high metabolic cost."
 
 - question: "Norepinephrine released from sympathetic nerve endings causes vasodilation by activating alpha-1 adrenergic receptors on vascular smooth muscle cells."
   type: true-false
@@ -64,7 +70,7 @@ Compare the calcium-calmodulin-MLCK pathway in smooth muscle to tropomyosin-trop
 
 - question: "Why is the latch state physiologically essential for blood pressure regulation, and what would happen without it?"
   type: short-answer
-  answer: "Blood pressure requires continuous arteriolar tone — ongoing partial contraction in the walls of arterioles that creates peripheral resistance. Maintaining this tone through constant cross-bridge cycling would require enormous continuous ATP expenditure, which is metabolically unsustainable over hours or days. The latch state solves this by allowing myosin to remain attached to actin in a low-energy, non-cycling state after partial dephosphorylation, maintaining tension without metabolic cost. Without the latch state, arterioles would require either unsustainably high ATP consumption to maintain tone, or tone would collapse — leading to vasodilatory hypotension."
+  answer: "Blood pressure requires continuous arteriolar tone — ongoing partial contraction in the walls of arterioles that creates peripheral resistance. Maintaining this tone through constant cross-bridge cycling would require enormous continuous ATP expenditure, which is metabolically unsustainable over hours or days. The latch state solves this by allowing myosin to remain attached to actin in a low-energy, slowly cycling state after partial dephosphorylation, maintaining tension at low metabolic cost. Without the latch state, arterioles would require either unsustainably high ATP consumption to maintain tone, or tone would collapse — leading to vasodilatory hypotension."
   explanation: "The latch state reveals that vascular smooth muscle is not simply a scaled-down version of skeletal muscle — it is a mechanistically distinct system optimized for sustained, tonic regulation rather than rapid, phasic contraction. This distinction explains why smooth muscle can hold a blood vessel constricted for days while a skeletal muscle would fatigue in minutes."
 ```
 
@@ -76,4 +82,4 @@ The pathway begins with a rise in intracellular calcium concentration. This calc
 
 This mechanism explains how blood vessels respond to diverse signals. **Norepinephrine** released from sympathetic nerve endings binds alpha-1 adrenergic receptors on vascular smooth muscle, activating the Gq-phospholipase C-IP₃ pathway to release calcium from internal stores and trigger MLCK-dependent contraction. **Angiotensin II** uses the same Gq pathway through its AT1 receptor. Local metabolic signals work differently — in active tissues, the accumulation of CO₂, H⁺, adenosine, and potassium ions causes relaxation by reducing calcium entry or activating potassium channels that hyperpolarize the smooth muscle cell. The endothelium adds another layer of control: nitric oxide diffuses into smooth muscle and activates guanylate cyclase, producing cGMP, which activates a kinase that reduces calcium levels and promotes relaxation.
 
-Smooth muscle also has a unique energy-saving trick called the **latch state**. After initial phosphorylation drives rapid cross-bridge cycling, myosin can be partially dephosphorylated while still attached to actin. These "latched" cross-bridges maintain tension without cycling — and therefore without consuming ATP — allowing arterioles to sustain tonic contraction for hours or days with minimal metabolic cost. This is essential for maintaining vascular tone, the baseline level of arteriolar constriction that determines peripheral resistance and, ultimately, blood pressure. Without sustained smooth muscle contraction in arteriolar walls, blood pressure would collapse. This is exactly what happens in severe vasodilatory shock, where loss of vascular tone causes catastrophic hypotension.
+Smooth muscle also has a unique energy-saving trick called the **latch state**. After initial phosphorylation drives rapid cross-bridge cycling, myosin can be partially dephosphorylated while still attached to actin. These "latched" cross-bridges detach very slowly, so they maintain tension while cycling, and consuming ATP, far less often — allowing arterioles to sustain tonic contraction for hours or days with minimal metabolic cost. This is essential for maintaining vascular tone, the baseline level of arteriolar constriction that determines peripheral resistance and, ultimately, blood pressure. Without sustained smooth muscle contraction in arteriolar walls, blood pressure would collapse. This is exactly what happens in severe vasodilatory shock, where loss of vascular tone causes catastrophic hypotension.

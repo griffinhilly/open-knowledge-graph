@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Hausman test compares FE and RE estimators under H₀: Cov(αᵢ, X) = 0 (RE is valid). The test statistic H = (β̂_FE - β̂_RE)' Var̂(β̂_FE - β̂_RE)⁻¹ (β̂_FE - β̂_RE) ~ χ²ₖ. Rejection favors FE; failure to reject can justify the more efficient RE.
 
+## How It's Best Learned
+Simulate two panels, one where the unit effect αᵢ is independent of x and one where αᵢ rises with each unit's average x. Run FE, RE and the Hausman test on both and see which one rejects. Then try the Mundlak version: add each unit's mean of x to the RE regression and test whether its coefficient is zero. Compare that conclusion with the classic statistic.
+
+## Common Misconceptions
+- The Hausman test checks whether unit effects exist at all. (It tests whether the unit effects are correlated with the regressors; whether they exist is a separate question, addressed by the Breusch-Pagan LM test for random effects.)
+- A rejection shows that the fixed effects model is correctly specified. (The test assumes FE is consistent; time-varying confounders would bias both estimators, and the test cannot detect them.)
+- A negative H statistic is evidence in favor of random effects. (In finite samples the estimated variance difference may not be positive definite, so H can come out negative; this signals a need for a robust version of the test.)
+
 ## Questions
 
 ```yaml

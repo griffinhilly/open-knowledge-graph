@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Fluid exchange across capillaries follows Starling forces: hydrostatic pressure drives filtration while oncotic pressure opposes it. At the arterial end, hydrostatic pressure exceeds oncotic pressure, promoting filtration; at the venous end, oncotic pressure dominates and fluid is reabsorbed. Lymphatic vessels return excess interstitial fluid, completing the circuit. Disruption of Starling forces leads to edema.
 
+## How It's Best Learned
+Draw a capillary with all four Starling forces labeled at each end, and use net pressure = (Pc − Pi) − (πc − πi). With Pc of 35 at the arteriolar end and 15 at the venular end, Pi of 0, πc of 25 and πi of 3, the two ends give +13 and −7 mmHg. Then change one value at a time: dropping πc to 15, as in liver failure, turns the venular end to filtration (+3).
+
+## Common Misconceptions
+- Lymphatics matter only when something goes wrong. (Lymphatics return the daily net excess of filtered fluid, roughly 3 L per day. Without them, fluid would accumulate in the tissues even with normal Starling forces.)
+- Plasma proteins pull fluid out into the tissues. (Plasma proteins hold water inside the vessel. Protein that leaks into the interstitium, as in inflammation, raises interstitial oncotic pressure and favors filtration.)
+- Saline restores plasma oncotic pressure the way albumin does. (The small solutes in saline cross the capillary wall freely and spread through the extracellular fluid. Saline adds volume without raising plasma oncotic pressure.)
+
 ## Questions
 
 ```yaml

@@ -24,9 +24,12 @@ status: validated
 ## Core Idea
 The F-test evaluates whether a set of coefficients is jointly statistically significant, testing the null hypothesis that all slope coefficients equal zero simultaneously. The overall F-statistic compares the explained variance in the restricted model (intercept only) to the full model; individual t-tests cannot perform this joint test without inflating Type I error. F-tests also apply to linear restrictions — for instance, testing whether two coefficients are equal. The F-statistic follows an F-distribution with (q, n−k−1) degrees of freedom, where q is the number of restrictions being tested.
 
+## How It's Best Learned
+Compute one F by hand from restricted and unrestricted fits. With RSS_restricted = 120, RSS_unrestricted = 100, q = 2 and n − k − 1 = 50, F = (20/2) / (100/50) = 5, above the 5% critical value of about 3.18. Then simulate two highly correlated regressors and find a sample where both t-tests fail but their joint F-test rejects.
+
 ## Common Misconceptions
-- Individually insignificant coefficients can be jointly significant — this matters when regressors are correlated.
-- The overall F-test rejecting the null does not mean every individual variable matters, only that the model as a whole has predictive content.
+- Coefficients that are individually insignificant cannot be jointly significant. (They can be, especially when the regressors are highly correlated, because the F-test uses their combined contribution.)
+- A rejected overall F-test means every individual variable matters. (It shows only that the slopes are not all zero, so the model as a whole has predictive content.)
 
 ## Questions
 

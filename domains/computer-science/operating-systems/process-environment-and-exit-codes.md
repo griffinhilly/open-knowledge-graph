@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Each process has an environment consisting of environment variables, working directory, file descriptors, and resource limits. When a process exits, it returns an exit code (0 for success, non-zero for failure) that parent processes can retrieve via wait(). The parent must reap terminated children to prevent zombie processes from accumulating.
 
+## How It's Best Learned
+Run `true`, `false` and a misspelled command name in a shell, printing `$?` after each. Then write a C program whose child calls `exit(3)` while the parent sleeps for 20 seconds before calling `waitpid()`. During the sleep, find the child marked `Z` in `ps` output. After the reap, decode the status with `WIFEXITED` and `WEXITSTATUS` and print the code.
+
+## Common Misconceptions
+- A zombie process is still running and holding its memory. (A zombie has finished and its memory is freed. Its process table entry remains, holding the exit status until the parent reaps it.)
+- A child process can change its parent's environment variables. (The child gets a copy of the environment when it is created, and later changes stay in the child. This is why a script run as a child cannot change the calling shell's variables unless the shell sources it.)
+- A program can report any integer as its exit code. (A parent using `wait()` sees the low 8 bits, so codes range from 0 to 255, and `exit(256)` is reported as 0.)
+- Orphans and zombies are the same thing. (An orphan is a live process whose parent has exited; it is adopted by init or a designated subreaper. A zombie has exited but has not yet been reaped.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +79,4 @@ The environment includes several components. **Environment variables** are key-v
 
 **Exit codes** are the mechanism by which a process reports its outcome to its parent. When a process calls `exit(n)` or returns from `main`, the integer `n` becomes its exit status. The universal convention is that **0 means success** and **any non-zero value means failure**, with different non-zero values sometimes indicating different failure modes (e.g., 1 for general errors, 2 for misuse of a command, 127 for command not found). The parent process retrieves this status by calling `wait()` or `waitpid()`, which blocks until a child terminates and then returns the child's exit code. Shell scripts use `$?` to check the exit code of the last command, and constructs like `&&` and `||` chain commands based on success or failure.
 
-There is a subtle but important lifecycle issue: when a process terminates, the kernel cannot immediately discard all of its information, because the parent might not have called `wait()` yet. The terminated process enters a **zombie state** — its memory is freed and it is no longer running, but its process table entry persists, holding the exit code. The zombie exists solely so the parent can retrieve the exit status. If the parent calls `wait()`, the zombie is cleaned up (reaped). If the parent never calls `wait()` — because it is buggy or because it exited first — zombies accumulate. In the case where the parent exits first, the orphaned child is adopted by the `init` process (PID 1), which periodically reaps its adopted children. Long-running server processes that spawn many children must be diligent about reaping to avoid exhausting the process table with zombies.
+There is a subtle but important lifecycle issue: when a process terminates, the kernel cannot immediately discard all of its information, because the parent might not have called `wait()` yet. The terminated process enters a **zombie state** — its memory is freed and it is no longer running, but its process table entry persists, holding the exit code. The zombie exists solely so the parent can retrieve the exit status. If the parent calls `wait()`, the zombie is cleaned up (reaped). If a parent that is still running never calls `wait()`, zombies accumulate. In the case where the parent exits first, the orphaned child is adopted by the `init` process (PID 1), which periodically reaps its adopted children. Long-running server processes that spawn many children must be diligent about reaping to avoid exhausting the process table with zombies.

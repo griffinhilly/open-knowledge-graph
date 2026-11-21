@@ -25,6 +25,12 @@ Lung compliance—the change in lung volume per unit change in pressure—depend
 ## How It's Best Learned
 Compare pressure-volume curves for normal lungs vs. lungs with reduced compliance. Discuss why surfactant reduces surface tension and why its absence (in respiratory distress syndrome) causes compliance to fall.
 
+## Common Misconceptions
+- High compliance means the lung is stiff. (Compliance is volume change per unit pressure change, so a stiff lung has low compliance; stiffness, called elastance, is the inverse of compliance.)
+- A highly compliant lung is a healthy lung. (Emphysema raises compliance by destroying elastic fibers, but the lung then lacks the recoil it needs to empty, so air is trapped.)
+- Elastic recoil comes from the lung's elastic fibers alone. (Surface tension at the alveolar air-liquid film supplies a large share of recoil, which is why surfactant changes compliance so much.)
+- Surfactant lowers surface tension by the same amount in every alveolus. (Its effect grows as an alveolus shrinks and the molecules crowd together, which lets small alveoli stay open beside large ones.)
+
 ## Questions
 
 ```yaml

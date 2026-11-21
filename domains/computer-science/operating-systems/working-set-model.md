@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The working set of a process is the pages it actively uses in a time window. Temporal and spatial locality mean programs reuse nearby pages; keeping the working set resident minimizes page faults. Thrashing occurs when working set exceeds available frames, causing excessive disk I/O and performance collapse.
 
+## How It's Best Learned
+Compute working sets from a reference string by hand. With window Δ = 4 and references 1 2 3 4 1 2 5 6 5 6 5 6, list the distinct pages among the last four references at each step. The set grows to four pages in the first phase and shrinks to {5, 6} once the program loops on two pages. Then sum working-set sizes for several processes, compare the total with free frames, and choose which process to suspend.
+
+## Common Misconceptions
+- Thrashing means the CPU is overloaded. (During thrashing, CPU utilization falls, because processes spend their time waiting for pages to be read from disk. The bottleneck is paging I/O.)
+- A process's working set is every page it has touched. (It is the set of pages referenced within the recent window Δ, and it changes as the program moves between phases.)
+- A larger window Δ is always better. (Too large a window keeps pages from earlier phases and overstates need; too small a window misses pages the program still uses. Choosing Δ is a tradeoff.)
+
 ## Questions
 
 ```yaml

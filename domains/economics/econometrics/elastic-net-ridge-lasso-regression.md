@@ -25,6 +25,11 @@ Ridge (L2), Lasso (L1), and Elastic Net add penalty terms to OLS loss. Ridge shr
 ## How It's Best Learned
 Fit models with varying penalty parameters (lambda) and plot coefficient paths. Use cross-validation to choose the optimal lambda that balances fit and parsimony.
 
+## Common Misconceptions
+- Penalized coefficients can be read like OLS coefficients, with the usual standard errors. (Shrinkage pulls estimates toward zero, and standard OLS standard errors and p-values are not valid after penalizing or after Lasso selection.)
+- Predictors can go into the penalty on their original scales. (The penalty compares coefficient sizes directly, so a variable measured in dollars is penalized differently from the same variable in thousands of dollars; standardizing first puts predictors on equal footing.)
+- The variables Lasso keeps are the true drivers of the outcome. (Among correlated predictors Lasso may keep one somewhat arbitrarily, and the selected set can change from sample to sample.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +73,7 @@ Fit models with varying penalty parameters (lambda) and plot coefficient paths. 
 
 Standard OLS finds the coefficient vector that minimizes the sum of squared residuals — it fits the data as closely as possible, with no other constraint. When you have many predictors, especially correlated ones (multicollinearity, your prerequisite), OLS develops a problem: it will assign large and opposite-signed coefficients to correlated variables, chasing noise in the sample to marginally improve fit. The estimates become numerically unstable and virtually useless for interpretation or prediction on new data. **Regularization** is the solution — deliberately accept a little more bias in exchange for much lower variance.
 
-Ridge regression adds a penalty term to the OLS loss function: instead of minimizing Σ(yᵢ - ŷᵢ)², it minimizes Σ(yᵢ - ŷᵢ)² + **λ**Σβⱼ² (the L2 penalty). The λ parameter controls how harsh the penalty is. When λ = 0, you get standard OLS. As λ increases, coefficients are pulled ("shrunk") toward zero. Crucially, ridge shrinks all coefficients proportionally but never eliminates any entirely — you always retain p predictors in the model. This makes ridge ideal when many variables each contribute a small signal and you want to dampen their collective noise.
+Ridge regression adds a penalty term to the OLS loss function: instead of minimizing Σ(yᵢ - ŷᵢ)², it minimizes Σ(yᵢ - ŷᵢ)² + **λ**Σβⱼ² (the L2 penalty). The λ parameter controls how harsh the penalty is. When λ = 0, you get standard OLS. As λ increases, coefficients are pulled ("shrunk") toward zero. Crucially, ridge shrinks all coefficients but never eliminates any entirely — you always retain p predictors in the model. This makes ridge ideal when many variables each contribute a small signal and you want to dampen their collective noise.
 
 **Lasso** (Least Absolute Shrinkage and Selection Operator) uses an L1 penalty instead: Σ(yᵢ - ŷᵢ)² + λΣ|βⱼ|. The absolute value rather than squared penalty has a geometric consequence: the constraint region has corners at the axes, and the optimal solution often sits exactly at a corner where some βⱼ = 0. Lasso therefore performs **automatic variable selection** — it zeros out weak predictors entirely, producing sparse models. If you believe only a subset of your variables genuinely matter, lasso is the more appropriate tool.
 

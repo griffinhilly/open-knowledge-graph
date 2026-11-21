@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The parathyroid glands secrete parathyroid hormone (PTH) when serum calcium falls below ~8.5 mg/dL, and PTH increases blood calcium by promoting bone resorption (via RANKL signaling), renal calcium reabsorption, and synthesis of active vitamin D (1,25-dihydroxyvitamin D3). PTH simultaneously increases phosphate excretion, maintaining calcium-phosphate balance essential for neuromuscular and cardiac function.
 
+## How It's Best Learned
+Draw the parathyroid glands at the center with arrows to bone, the kidney tubules, and, through calcitriol, the intestine. Label each arrow with its mechanism and how fast it acts. Then work three cases: a parathyroid adenoma, surgical loss of the parathyroids, and vitamin D deficiency. For each, predict serum calcium, phosphate, and PTH, and check that the phosphate change follows from PTH's action on the kidney.
+
+## Common Misconceptions
+- PTH raises phosphate along with calcium because both come out of bone. (PTH also increases phosphate excretion in the proximal tubule, so serum phosphate usually falls when PTH is high.)
+- PTH acts directly on osteoclasts to break down bone. (PTH acts on osteoblasts, which then express RANKL to activate osteoclasts.)
+- PTH can only destroy bone. (Continuously high PTH causes net bone loss, but intermittent doses can build bone, which is why the PTH analog teriparatide is used to treat osteoporosis.)
+- Vitamin D is active as soon as it is made in the skin or eaten. (It must be hydroxylated twice, first in the liver to 25-hydroxyvitamin D and then in the kidney by 1α-hydroxylase to calcitriol.)
+
 ## Questions
 
 ```yaml

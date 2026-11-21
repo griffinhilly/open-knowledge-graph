@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Spinlocks are synchronization primitives where a process repeatedly checks a lock in a loop without yielding the CPU. They are efficient for very short critical sections on multiprocessor systems but waste CPU cycles on single-processor systems or under high lock contention. The choice between spinlocks and blocking locks depends on expected contention and critical section duration.
 
+## How It's Best Learned
+Write a test-and-set spinlock with C11 `atomic_flag` and have two threads increment a shared counter under it, then under a `pthread_mutex_t`. Use `time` to compare both versions with a single increment in the critical section and with a `usleep(1000)` added. Repeat with both threads pinned to one core using `taskset -c 0`, where a spinner can burn its time slice while the holder cannot run.
+
+## Common Misconceptions
+- Spinlocks are faster than mutexes because they skip the kernel. (They win when the wait is shorter than the cost of sleeping and waking and the holder is running on another CPU. For long waits they burn CPU time that other threads could use.)
+- It is fine to sleep or block while holding a spinlock. (Waiters keep spinning the whole time, and in kernel code sleeping with a spinlock held can deadlock the system. Keep spinlock critical sections short and non-blocking.)
+- The spin loop should retry test-and-set as fast as it can. (Each atomic write pulls the cache line to the spinning core, so the line bounces between cores. A test-and-test-and-set loop spins on a plain read and tries the atomic write when the lock looks free.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Spinlocks are synchronization primitives where a process repeatedly checks a loc
   answer: true
   explanation: "A spinlock loop like `while (test_and_set(&lock) == 1) {}` works because test-and-set is an atomic read-modify-write operation: it reads the current value and writes 1 in a single uninterruptible step. Without atomicity, two threads could both read 0, both decide the lock is free, and both enter the critical section — a race condition. The atomic instruction ensures mutual exclusion without OS intervention, which is what makes spinlocks viable in interrupt handlers and kernel code where calling into the scheduler is impossible."
 
-- question: "Spinlocks are typically more efficient than blocking locks because they avoid the overhead of context switches."
+- question: "Spinlocks are always more efficient than blocking locks because they avoid the overhead of context switches."
   type: true-false
   answer: false
   explanation: "Spinlocks are only more efficient when the critical section is short enough that the wait time is less than the cost of a context switch, AND only on multiprocessor systems where the lock holder can make progress on another CPU. On a single-processor system, spinning wastes the entire time slice. Under high contention or for long critical sections, spinning burns CPU cycles that could do useful work elsewhere. A blocking lock that yields the CPU is more efficient whenever the expected wait exceeds the context switch cost."

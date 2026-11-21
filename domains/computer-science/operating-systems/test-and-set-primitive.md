@@ -24,7 +24,15 @@ status: validated
 # Test-and-Set and Atomic Primitives
 
 ## Core Idea
-Test-and-set, compare-and-swap, and similar atomic operations read and modify memory in a single indivisible instruction. These enable efficient lock implementation without polling or context switches, providing the hardware foundation for high-level synchronization primitives.
+Test-and-set, compare-and-swap, and similar atomic operations read and modify memory in a single indivisible instruction. These enable efficient lock implementation without context switches, providing the hardware foundation for high-level synchronization primitives.
+
+## How It's Best Learned
+Write test-and-set as pseudocode, build `acquire` and `release` from it, and trace two threads calling `acquire` at once to see that exactly one gets the old value 0. Then use compare-and-swap to push onto a lock-free stack: read the head, point the new node at it, and CAS the head from the old value to the new node, retrying on failure. Trace a push that fails because another thread pushed first.
+
+## Common Misconceptions
+- Test-and-set returns 1 when the lock has been acquired. (It returns the old value. A return of 0 means the lock was free and is now yours; 1 means another thread already held it.)
+- An atomic instruction makes the whole critical section atomic. (The single read-modify-write is indivisible. The lock built from it is what keeps other threads out of the code between acquire and release.)
+- CAS detects any change made since the value was read. (It compares the current value with the expected one. If another thread changed A to B and back to A, the CAS still succeeds; this is the ABA problem.)
 
 ## Questions
 

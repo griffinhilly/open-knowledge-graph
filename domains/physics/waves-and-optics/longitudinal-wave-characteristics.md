@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 In longitudinal waves, particles oscillate parallel to the direction of energy propagation, creating regions of compression and rarefaction. Sound waves are the primary example, and unlike transverse waves, longitudinal waves cannot be polarized.
 
+## How It's Best Learned
+Stretch a slinky along a table, tape a paper marker to one coil, and push and pull the end. The marker shuttles back and forth while compressions travel the full length. Then draw a row of evenly spaced dots, shift each one along the row by an amount that follows a sine of its position, and mark where dots crowd and spread. The crowded spots fall at dots that hardly moved.
+
+## Common Misconceptions
+- In a sound wave, air travels from the source to the listener. (Each parcel of air oscillates about a fixed position; the pattern of compressions is what moves outward.)
+- Compressions are where particles are displaced the most. (For a sinusoidal wave, compressions and rarefactions sit where displacement is zero; maximum displacement lies midway between them, where the pressure is at its normal value.)
+- Longitudinal waves travel through gases alone. (Liquids and solids carry them too; sound is faster in water and steel than in air.)
+
 ## Questions
 
 ```yaml

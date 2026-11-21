@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Optical path length is OPL = ∫n·ds along a ray path. It determines phase accumulation: phase = 2π·OPL/λ₀. Two rays with equal optical path length accumulate equal phase, making optical path length the relevant quantity for determining interference, not geometric path length alone.
 
+## How It's Best Learned
+Put a thin film, 10 μm thick with n = 1.5, in one of two beams that are later recombined. Compared with the air it replaces, it adds an optical path of (n − 1) × 10 μm = 5 μm. At λ₀ = 500 nm that is 10 wavelengths, so the fringe pattern shifts by 10 fringes. Raising n to 1.55 adds one more fringe.
+
+## Common Misconceptions
+- Optical path length is how far the light physically travels. (OPL is n times the geometric length: the vacuum distance that would give the same phase.)
+- Light gains extra phase in glass because its frequency changes there. (The frequency stays the same; the wavelength shortens to λ₀/n, so more cycles fit in each meter.)
+- Phase in a medium is OPL divided by the wavelength in that medium. (Phase is 2π × OPL / λ₀ with the vacuum wavelength; dividing OPL by λ₀/n counts the index twice.)
+
 ## Questions
 
 ```yaml

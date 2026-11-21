@@ -20,7 +20,16 @@ status: validated
 # Energy Expenditure and Metabolic Rate
 
 ## Core Idea
-Basal metabolic rate reflects the energy cost of maintaining cellular and organ function at rest; it varies with age, sex, body composition, and thyroid status. Total energy expenditure includes basal rate, thermoregulation (including cold and diet-induced thermogenesis), and activity. Hormones (thyroid, catecholamines) modulate metabolic rate to match demands; chronic overfeeding increases metabolic efficiency and resistance to weight loss.
+Basal metabolic rate reflects the energy cost of maintaining cellular and organ function at rest; it varies with age, sex, body composition, and thyroid status. Total energy expenditure includes basal rate, thermoregulation (including cold and diet-induced thermogenesis), and activity. Hormones (thyroid, catecholamines) modulate metabolic rate to match demands; prolonged caloric restriction lowers metabolic rate beyond what tissue loss explains, which makes further weight loss harder.
+
+## How It's Best Learned
+Build a one-day energy budget for a sedentary adult who spends 2,400 kcal: BMR 1,600 (about 67%), thermic effect of food 240 (10%) and activity 560 (about 23%). Then change one input at a time. Swapping 500 kcal of fat for 500 kcal of protein, for example, raises the thermic cost of that food from about 10–15 kcal to about 100–150 kcal.
+
+## Common Misconceptions
+- People with obesity have a slow metabolism. (In absolute terms, larger bodies usually have a higher BMR, because extra weight includes some lean tissue and every tissue uses some energy at rest.)
+- Exercise is the largest part of daily energy use. (In most sedentary people, BMR accounts for 60–75% of daily expenditure, and activity for much less.)
+- BMR is fixed for each person. (It changes with body composition, thyroid status and age, and it falls during prolonged caloric restriction by more than tissue loss explains.)
+- All the calories in food are available as usable energy. (Part is spent processing the food: about 20–30% of protein calories, compared with 2–3% for fat.)
 
 ## Questions
 
@@ -48,7 +57,7 @@ Basal metabolic rate reflects the energy cost of maintaining cellular and organ 
 - question: "In most sedentary people, physical exercise accounts for the majority of daily energy expenditure."
   type: true-false
   answer: false
-  explanation: "This is one of the most common misconceptions about energy balance. Basal metabolic rate (BMR) accounts for 60–75% of total daily energy expenditure in sedentary individuals — a surprisingly large fraction that reflects the continuous, unavoidable cost of maintaining organ function, ion gradients, protein synthesis, and cellular homeostasis. Even with moderate exercise, most people's total activity thermogenesis (exercise + NEAT) accounts for only 15–30% of total expenditure. This has practical implications: exercise alone has a modest effect on total energy expenditure, while interventions that raise BMR (increasing lean mass, optimizing thyroid function) have a larger sustained impact."
+  explanation: "This is one of the most common misconceptions about energy balance. Basal metabolic rate (BMR) accounts for 60–75% of total daily energy expenditure in sedentary individuals — a surprisingly large fraction that reflects the continuous, unavoidable cost of maintaining organ function, ion gradients, protein synthesis, and cellular homeostasis. Even with moderate exercise, most people's total activity thermogenesis (exercise + NEAT) accounts for only 15–30% of total expenditure. This has practical implications: exercise alone has a modest effect on total energy expenditure."
 
 - question: "Among the three macronutrients, protein has the highest thermic effect — meaning eating protein costs more metabolic energy to digest and process than the same caloric amount of fat or carbohydrate."
   type: true-false

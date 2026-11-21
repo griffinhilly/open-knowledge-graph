@@ -29,9 +29,12 @@ status: validated
 ## Core Idea
 Robust standard errors (Huber-White or 'sandwich' estimators) produce valid standard errors and confidence intervals in the presence of heteroskedasticity of unknown form, without requiring knowledge of the specific variance structure. Clustered standard errors extend this to settings where observations within groups (e.g., workers in the same firm, students in the same school) share common unobserved factors, inducing within-cluster correlation. Using clustered standard errors when observations are not truly independent is essential for valid inference in panel and grouped data. Modern applied econometrics routinely reports clustered standard errors as a default.
 
+## How It's Best Learned
+Simulate data where the error spread grows with x, such as u = x·e with x between 1 and 10 and e drawn from a standard normal. Over many samples, compare the classical and robust standard errors of the slope with the actual spread of the slope estimates. Then add a shared shock for each group of observations and repeat with clustered standard errors.
+
 ## Common Misconceptions
-- Robust standard errors are never smaller than OLS standard errors on average; they can be larger or smaller in any given regression.
-- Clustering at too fine a level (few clusters) produces unreliable estimates; the rule of thumb requires at least 30-50 clusters.
+- Robust standard errors are not always larger than OLS standard errors; they can be larger or smaller in any given regression.
+- Clustering at too coarse a level (few clusters) produces unreliable estimates; the rule of thumb requires at least 30-50 clusters.
 
 ## Questions
 

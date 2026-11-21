@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A valid instrument Z must satisfy: (1) Relevance—Cov(Z, X) ≠ 0; (2) Exogeneity—E[Zu] = 0. Weak instruments (low correlation with X) yield biased 2SLS estimates even in large samples. Exogeneity is untestable; justification rests on theory or research design.
 
+## How It's Best Learned
+Take one instrument, such as quarter of birth for schooling, and check the two conditions separately. For relevance, run the first-stage regression of X on Z and read the F-statistic. For exogeneity, draw a causal diagram, list every path from Z to Y, and argue why each path that skips X is closed. Then try a second candidate instrument and compare the two arguments.
+
+## Common Misconceptions
+- A valid instrument must be uncorrelated with the outcome Y. (Exogeneity means Z is uncorrelated with the error u. If X affects Y, a valid and relevant instrument will be correlated with Y through X.)
+- A strong first stage shows the instrument is valid. (A large F-statistic shows relevance only. An instrument can move X strongly and still reach Y through another path, which makes 2SLS inconsistent.)
+- You can test exogeneity by checking whether Z is correlated with the regression residuals. (With one instrument, the IV residuals are uncorrelated with Z by construction, and OLS residuals are not estimates of u when X is endogenous. Exogeneity has to be argued from theory or design.)
+- A weak instrument is fine as long as the sample is large. (Strength is measured by the first-stage F-statistic, not the raw sample size. A data set with hundreds of thousands of observations can still have a weak first stage if Z moves X very little.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +43,7 @@ A valid instrument Z must satisfy: (1) Relevance—Cov(Z, X) ≠ 0; (2) Exogenei
     - "The F-statistic must exceed 100 for valid IV estimation; 3.2 is marginally too low"
     - "Weak instruments only bias 2SLS in small samples; with large samples the problem disappears"
   answer: 1
-  explanation: "Weak instruments (the rule of thumb is F > 10 in the first stage) cause 2SLS to be nearly as biased as OLS, even in large samples. The whole point of IV is to use a 'clean' source of variation in X that is uncorrelated with the error. If the instrument barely moves X, the first stage adds little information, and the second stage estimate is dominated by the same endogeneity contaminating OLS. The bias does not disappear asymptotically with truly weak instruments — it remains a finite-sample problem that scale cannot fix."
+  explanation: "Weak instruments (the rule of thumb is F > 10 in the first stage) cause 2SLS to be nearly as biased as OLS, even in large samples. The whole point of IV is to use a 'clean' source of variation in X that is uncorrelated with the error. If the instrument barely moves X, the first stage adds little information, and the second stage estimate is dominated by the same endogeneity contaminating OLS. With truly weak instruments, a larger sample alone does not remove this bias."
 
 - question: "A researcher has two instruments for one endogenous variable and runs the Sargan-Hansen overidentification test, which they pass. What does passing this test establish?"
   type: multiple-choice

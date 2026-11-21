@@ -21,7 +21,16 @@ status: validated
 # Adrenal Medullary Catecholamine Secretion
 
 ## Core Idea
-The adrenal medulla releases epinephrine and norepinephrine in response to sympathetic nervous system activation (chromaffin cells lack extensive synaptic input and respond directly to acetylcholine), triggering the fight-or-flight response through effects on heart rate, blood pressure, and metabolism. These catecholamines bind adrenergic receptors and are rapidly metabolized by monoamine oxidase and catechol-O-methyltransferase.
+The adrenal medulla releases epinephrine and norepinephrine in response to sympathetic nervous system activation (chromaffin cells are innervated directly by preganglionic sympathetic fibers and respond to their acetylcholine), triggering the fight-or-flight response through effects on heart rate, blood pressure, and metabolism. These catecholamines bind adrenergic receptors and are rapidly metabolized by monoamine oxidase and catechol-O-methyltransferase.
+
+## How It's Best Learned
+Draw two sympathetic routes side by side. In the first, a preganglionic neuron releases acetylcholine onto nicotinic receptors of a postganglionic neuron, which releases norepinephrine onto one organ. In the second, the same kind of preganglionic neuron acts on a chromaffin cell, which releases mostly epinephrine into blood. Then add the synthesis chain, tyrosine → L-DOPA → dopamine → norepinephrine → epinephrine, and mark where cortisol-induced PNMT acts.
+
+## Common Misconceptions
+- ACTH from the pituitary triggers the adrenal medulla, as it does the adrenal cortex. (ACTH acts on the cortex. The medulla is triggered by acetylcholine from preganglionic sympathetic fibers acting on nicotinic receptors.)
+- The adrenal medulla releases mostly norepinephrine, like sympathetic nerves. (In humans it releases about 80% epinephrine. Most norepinephrine in plasma comes from sympathetic nerve terminals.)
+- Epinephrine and norepinephrine have the same effects because both bind adrenergic receptors. (They differ in receptor affinity. Epinephrine acts strongly on β₂ receptors and norepinephrine acts weakly there, so epinephrine can dilate skeletal muscle arterioles where norepinephrine mainly constricts.)
+- Circulating epinephrine keeps acting for hours after a scare. (Its plasma half-life is a minute or two, so levels fall soon after stimulation stops. Longer-lasting stress effects depend on slower signals such as cortisol.)
 
 ## Questions
 
@@ -59,7 +68,7 @@ The adrenal medulla releases epinephrine and norepinephrine in response to sympa
 - question: "Why is the adrenal medulla described as being 'at the intersection of the nervous system and the endocrine system'? What makes chromaffin cells unusual?"
   type: short-answer
   answer: "Chromaffin cells are embryologically derived from neural crest tissue — the same lineage that produces sympathetic postganglionic neurons — and they are innervated by sympathetic preganglionic fibers via acetylcholine, placing them squarely in the autonomic nervous system circuit. But instead of releasing neurotransmitter across a synapse to one specific target, they release epinephrine and norepinephrine into the bloodstream, where these molecules function as hormones reaching all tissues simultaneously. This makes the adrenal medulla a neuroendocrine organ: it uses neural wiring to trigger hormonal output."
-  explanation: "The key insight is that chromaffin cells are essentially postganglionic sympathetic neurons that 'forgot' to grow axons and instead secrete into blood. This explains why the adrenal medulla is the only endocrine tissue directly innervated by the sympathetic nervous system. The arrangement allows the brain to trigger a systemic hormonal surge (via the medulla) and simultaneous local sympathetic responses (via postganglionic nerves) through a single command — the hallmark of the fight-or-flight response."
+  explanation: "The key insight is that chromaffin cells are essentially postganglionic sympathetic neurons that 'forgot' to grow axons and instead secrete into blood. This explains why the adrenal medulla receives preganglionic sympathetic fibers directly, with no postganglionic neuron in between. The arrangement allows the brain to trigger a systemic hormonal surge (via the medulla) and simultaneous local sympathetic responses (via postganglionic nerves) through a single command — the hallmark of the fight-or-flight response."
 ```
 
 ## Explainer

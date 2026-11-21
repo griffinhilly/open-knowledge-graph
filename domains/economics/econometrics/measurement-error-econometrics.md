@@ -24,6 +24,12 @@ Measurement error in a regressor causes classical attenuation bias, shrinking OL
 ## How It's Best Learned
 Simulate data with known measurement error and observe how coefficients shrink. Consider IV estimation or instrumental variable techniques if measurement error is suspected.
 
+## Common Misconceptions
+- Random measurement error just adds noise, so it washes out in a large sample. (Classical error in a regressor biases OLS toward zero, and a larger sample does not remove the bias. The estimate converges to the attenuated value.)
+- Error in the outcome causes the same bias as error in a regressor. (Classical error in y that is unrelated to x leaves OLS consistent. It raises standard errors instead.)
+- Measurement error in one regressor affects only that regressor's coefficient. (In multiple regression, the bias can spread to the coefficients on correlated regressors, in either direction.)
+- Every kind of measurement error pushes estimates toward zero. (The toward-zero result is for classical error in a single regressor. Error that is correlated with the true value or with other variables can bias estimates in other directions.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +41,7 @@ Simulate data with known measurement error and observe how coefficients shrink. 
     - "It will be biased downward toward zero — measurement error attenuates the coefficient"
     - "It will have larger standard errors but remain consistent"
   answer: 2
-  explanation: "Classical measurement error in a regressor causes attenuation bias: the OLS coefficient is biased toward zero, not away from it. The noisy measure x = x* + u creates endogeneity because the true x* is embedded in the composite error, making the observed x correlated with the disturbance. The attenuation factor is Var(x*) / [Var(x*) + Var(u)], always between 0 and 1. The researcher's estimated return will be smaller than the true return — the more noise, the more severe the downward bias."
+  explanation: "Classical measurement error in a regressor causes attenuation bias: the OLS coefficient is biased toward zero, not away from it. The noisy measure x = x* + u creates endogeneity because the measurement error u is embedded in the composite error, making the observed x correlated with the disturbance. The attenuation factor is Var(x*) / [Var(x*) + Var(u)], always between 0 and 1. The researcher's estimated return will be smaller than the true return — the more noise, the more severe the downward bias."
 
 - question: "A study measures household income perfectly but measures household consumption with random error. Which of the following best describes the effect on OLS estimates of income's effect on consumption?"
   type: multiple-choice
@@ -69,7 +75,7 @@ The OLS assumptions you studied require that regressors are measured accurately.
 
 Start with the simplest case: **classical measurement error in a regressor**. Suppose the true model is y = β·x* + ε, but you observe x = x* + u, where u is random noise uncorrelated with x*. You can only run the regression of y on x. It turns out the OLS estimator of β converges not to β, but to β · [Var(x*) / (Var(x*) + Var(u))]. This fraction — the ratio of true variance to observed variance — is always between 0 and 1. This is **attenuation bias**: measurement error shrinks the estimated coefficient toward zero. The noisier your measure, the more severe the attenuation. If you're trying to estimate the return to education and your measure of education is poor, your estimated return will be biased downward.
 
-The intuition connects directly to your knowledge of omitted variable bias. In both cases, something in the error term correlates with your regressor. With measurement error in x, the true regressor x* is part of the composite error (since y = β·x + (ε − β·u)), and x and x* are correlated — creating endogeneity. The bias always goes toward zero for a single regressor, but with multiple regressors, measurement error in one variable can bias coefficients on others in any direction.
+The intuition connects directly to your knowledge of omitted variable bias. In both cases, something in the error term correlates with your regressor. With measurement error in x, the measurement error u is part of the composite error (since y = β·x + (ε − β·u)), and x = x* + u is correlated with u — creating endogeneity. The bias always goes toward zero for a single regressor, but with multiple regressors, measurement error in one variable can bias coefficients on others in any direction.
 
 **Measurement error in the outcome variable** (y = y* + v) is less damaging: if v is classical measurement error uncorrelated with x, OLS remains consistent, though standard errors increase and precision falls. This asymmetry is important — researchers are often more worried about mismeasured outcomes than they need to be, while underweighting the consequences of mismeasured regressors.
 

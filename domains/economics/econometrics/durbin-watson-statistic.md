@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The Durbin-Watson statistic DW = Σ(ûₜ - ûₜ₋₁)² / Σûₜ² approximates 2(1 - ρ̂) where ρ̂ is the first-order autocorrelation. Values near 2 suggest no autocorr, < 2 suggests positive autocorr, and > 2 suggests negative autocorr, providing a quick diagnostic.
 
+## How It's Best Learned
+Compute DW by hand on six residuals: 1, 2, 1, −1, −2, −1. The squared differences sum to 8 and the squared residuals sum to 12, so DW ≈ 0.67, a sign of positive autocorrelation. Now flip the sign of every second residual to get 1, −2, 1, 1, −2, 1. The squared differences now sum to 36, so DW = 3, a sign of negative autocorrelation.
+
+## Common Misconceptions
+- A DW value in the inconclusive zone means there is no autocorrelation. (The zone means the bounds test cannot decide; a Breusch-Godfrey test can settle the question, and a residual plot can help.)
+- A DW of 1.5 is close enough to 2 to ignore. (It implies ρ̂ ≈ 0.25, and whether that is significant depends on the sample size and the number of regressors through the critical bounds.)
+- DW measures how persistent the dependent variable is. (It is computed from regression residuals, so a highly persistent y can still give DW near 2 if the regressors explain that persistence.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ The Durbin-Watson statistic DW = Σ(ûₜ - ûₜ₋₁)² / Σûₜ² approxima
     - "No — DW only applies to cross-sectional data, not time-series regressions"
     - "Yes — the lagged dependent variable controls for autocorrelation, so DW remains valid"
   answer: 1
-  explanation: "When a lagged dependent variable appears as a regressor, the DW statistic is biased toward 2, making it appear that there is no autocorrelation even when true autocorrelation exists. The residuals are mechanically correlated with the lagged regressor in a way that violates the test's assumptions. For models with lagged dependent variables, the Breusch-Godfrey test is the appropriate diagnostic — it explicitly handles this structure."
+  explanation: "When a lagged dependent variable appears as a regressor, the DW statistic is biased toward 2, making it appear that there is no autocorrelation even when true autocorrelation exists. Under autocorrelation the error is correlated with the lagged regressor, which violates the test's assumptions. For models with lagged dependent variables, the Breusch-Godfrey test is the appropriate diagnostic — it explicitly handles this structure."
 
 - question: "A Durbin-Watson value near 4 indicates strong negative first-order autocorrelation in the residuals."
   type: true-false
@@ -56,7 +64,7 @@ The Durbin-Watson statistic DW = Σ(ûₜ - ûₜ₋₁)² / Σûₜ² approxima
 
 - question: "Why does the Durbin-Watson test give invalid results when a lagged dependent variable appears as a regressor?"
   type: short-answer
-  answer: "The DW test assumes that, under the null of no autocorrelation, the residuals are uncorrelated with each other and with the regressors. When a lagged dependent variable (Yₜ₋₁) is a regressor, OLS residuals ûₜ are mechanically correlated with the lagged regressor by construction. This correlation causes the DW statistic to be biased toward 2, making it appear that autocorrelation is absent even when it exists. The test's asymptotic distribution is no longer valid under this specification."
+  answer: "The DW test assumes that, under the null of no autocorrelation, the residuals are uncorrelated with each other and with the regressors. When a lagged dependent variable (Yₜ₋₁) is a regressor and the errors are autocorrelated, the true error is correlated with Yₜ₋₁, so OLS absorbs part of the autocorrelation into the coefficient on Yₜ₋₁ and the residuals look less autocorrelated than the errors. This causes the DW statistic to be biased toward 2, making it appear that autocorrelation is absent even when it exists. The test's asymptotic distribution is no longer valid under this specification."
   explanation: "Intuitively, the model already 'absorbs' some time structure through the lagged DV, making residuals look more random than they truly are. The Breusch-Godfrey test handles this by explicitly modeling the relationship between residuals and lagged regressors in an auxiliary regression, making it robust to situations where DW is not."
 ```
 
@@ -68,4 +76,4 @@ The key insight is the relationship DW ≈ 2(1 − ρ̂). If there is no autocor
 
 In practice, you compare the computed DW statistic to critical bounds dL and dU from the Durbin-Watson tables (which depend on sample size n and the number of regressors k). If DW < dL, reject the null of no positive autocorrelation. If DW > 4 − dL, reject the null of no negative autocorrelation. Between dL and dU is an inconclusive zone — not evidence of no autocorrelation, but not decisive evidence against it either. This inconclusive region is one of the test's known limitations.
 
-The Durbin-Watson statistic has two important restrictions to internalize. First, it only tests for **first-order** autocorrelation — whether ûₜ is correlated with ûₜ₋₁. It will miss higher-order patterns (e.g., quarterly seasonality where ûₜ correlates with ûₜ₋₄). Second, it is invalid when a lagged dependent variable appears as a regressor, because in that case the residuals are mechanically correlated with the regressor, violating the test's assumptions. For those more complex situations, you will next encounter the Breusch-Godfrey test, which handles both higher-order autocorrelation and lagged-dependent-variable models.
+The Durbin-Watson statistic has two important restrictions to internalize. First, it only tests for **first-order** autocorrelation — whether ûₜ is correlated with ûₜ₋₁. It will miss higher-order patterns (e.g., quarterly seasonality where ûₜ correlates with ûₜ₋₄). Second, it is invalid when a lagged dependent variable appears as a regressor, because in that case the regressor is correlated with past errors, violating the test's assumptions. For those more complex situations, you will next encounter the Breusch-Godfrey test, which handles both higher-order autocorrelation and lagged-dependent-variable models.

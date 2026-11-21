@@ -29,6 +29,9 @@ status: validated
 ## Core Idea
 Selection bias occurs when the units who receive treatment systematically differ from controls in ways that also affect the outcome, making the treated group a non-representative counterfactual for the untreated. A classic example: estimating returns to job training by comparing trainees to non-trainees, when those who chose to train were already more motivated. Selection on observables (confounding) can be addressed by controlling for all relevant characteristics; selection on unobservables requires an instrument, a discontinuity, or a differencing strategy. Heckman's selection model handles selection into a sample from a latent participation equation.
 
+## How It's Best Learned
+Build a small table of potential outcomes in which each person has both Y(0) and Y(1), and let the people with high Y(0) choose treatment. Compute the true ATT and the naive difference in observed means, and confirm that the gap between them equals E[Y(0)|D=1] − E[Y(0)|D=0]. Then let the people with low Y(0) select in, and watch the bias turn negative.
+
 ## Common Misconceptions
 - Matching on observables does not solve selection on unobservables — it only balances measured covariates.
 - Selection bias and attrition bias are related but distinct: attrition bias arises from non-random dropout from a study.

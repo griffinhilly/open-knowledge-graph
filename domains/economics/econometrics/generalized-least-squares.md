@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 GLS transforms the regression by the inverse of the error variance-covariance matrix, restoring efficiency when errors are heteroskedastic or serially correlated. When the covariance structure is known, GLS recovers BLUE properties; when unknown and must be estimated from residuals, the procedure is feasible GLS (FGLS).
 
+## How It's Best Learned
+Take the case Var(uᵢ) = σ²xᵢ. Divide every column, including the column of ones, and the outcome by √xᵢ, then run OLS on the transformed data. Next compute (X'Ω⁻¹X)⁻¹X'Ω⁻¹y directly with Ω = diag(xᵢ) and confirm the two give the same coefficients. Repeat with an AR(1) error, where the transformation is the quasi-difference yₜ − ρyₜ₋₁.
+
+## Common Misconceptions
+- GLS estimates a different set of coefficients from the original model. (The transformation reweights the observations, but the coefficients are the same β as in the untransformed equation.)
+- The constant column can be left as ones when transforming for weighted least squares. (Every column, including the constant, must be divided by the same factor; otherwise the transformed regression is a different model.)
+- The R² from the transformed regression describes how well the model fits y. (The transformed regression has a different dependent variable, so its R² is not comparable to the OLS R² for y.)
+
 ## Questions
 
 ```yaml

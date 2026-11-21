@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Polarization restricts oscillation to a single plane perpendicular to propagation. Unpolarized light (random oscillation planes) becomes linearly polarized by passing through a polarizer. A second polarizer (analyzer) transmits intensity I = I₀ cos²θ (Malus' law), where θ is the angle between polarization axes. Polarization can be produced by selective absorption, reflection (Brewster's angle), or birefringent crystals.
 
+## How It's Best Learned
+Hold one polarizer sheet over a lamp and rotate it: the brightness does not change, as expected for unpolarized light. Add a second sheet as an analyzer and turn it to find the dark position. Then point the analyzer at an LCD screen, at glare off a window, and at blue sky about 90° from the sun, rotating it each time to test which sources are already polarized.
+
+## Common Misconceptions
+- The transmission axis of a polarizer runs along its long molecules, like slots in a fence. (The aligned chains absorb the field component along their length, so the transmission axis is perpendicular to them.)
+- An ideal polarizer passes I₀ cos²θ of unpolarized light. (Unpolarized light gives I₀/2 at every orientation; Malus' law applies once the light is linearly polarized.)
+- Polarized sunglasses block all reflected light. (They block the horizontally polarized part of glare, which dominates near Brewster's angle; the rest of the reflection still passes.)
+
 ## Questions
 
 ```yaml

@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Local polynomial regression fits a polynomial within a neighborhood around each point, producing a nonparametric estimate of conditional expectations. Bandwidth (window size) controls smoothness; larger bandwidth reduces variance but increases bias.
 
+## How It's Best Learned
+Generate noisy data from a known curve, such as y = sin(x) plus noise for x from 0 to 6, and fit local linear regressions with three bandwidths. Plot them over the true curve: the narrow fit wiggles with the noise, the wide fit flattens the peaks, and a middle bandwidth tracks the curve. Then compare local constant and local linear fits at the edge of the data.
+
+## Common Misconceptions
+- A wider bandwidth is better because it uses more data. (A wider window lowers variance but makes the polynomial fit the curve over a larger range, which raises bias. The best bandwidth balances the two.)
+- Local polynomial regression fits one polynomial to the whole data set. (It fits a separate kernel-weighted polynomial at each evaluation point, using the observations near that point.)
+- A higher-degree local polynomial is always more accurate. (Raising the degree can reduce bias but adds variance. Local linear is a common default, especially at boundaries such as an RD cutoff.)
+- The bandwidth is a technical detail that does not change the answer. (Estimates can shift with the bandwidth, which is why careful RD studies report results across several bandwidths.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Local polynomial regression fits a polynomial within a neighborhood around each 
   type: multiple-choice
   options:
     - "Local linear uses more observations, reducing variance at the boundary"
-    - "Local constant has worse boundary behavior because it cannot capture the slope of the true function, introducing upward bias at the edges of the support"
+    - "Local constant has worse boundary behavior because it cannot capture the slope of the true function, introducing bias at the edges of the support"
     - "Local linear automatically selects the optimal bandwidth, while local constant requires manual tuning"
     - "Local constant regression is biased everywhere, not just at boundaries"
   answer: 1
@@ -66,4 +75,4 @@ The mechanics work like this. Pick a point x₀ where you want to estimate the c
 
 **Bandwidth selection** is the central tuning decision and involves a fundamental **bias-variance tradeoff** you first encountered in statistical modeling. A narrow bandwidth uses only observations very close to x₀, giving a highly local fit with low bias (no need to extrapolate across a wide range) but high variance (few observations, noisy estimate). A wide bandwidth borrows strength from more observations, reducing variance, but forces the local polynomial to approximate the true function over a larger range, introducing bias if the true function curves. Optimal bandwidth minimizes mean squared error, which balances these forces — the standard approach is **cross-validation** or the **plug-in bandwidth selector** that estimates the curvature of the underlying function.
 
-The degree of the polynomial also matters. Local linear regression (degree 1) is the workhorse in econometrics, particularly in RD designs, because it has better boundary behavior than local constant regression: it does not suffer from the same upward bias at the edges of the support. Local quadratic adds another layer of flexibility but at the cost of variance. In RD applications, the key quantity is the difference between the fitted values from the left-side and right-side local polynomial regressions evaluated at the cutoff — this gives the causal effect estimate. The choice of bandwidth and polynomial degree are both robustness checks that credible RD papers report across multiple specifications.
+The degree of the polynomial also matters. Local linear regression (degree 1) is the workhorse in econometrics, particularly in RD designs, because it has better boundary behavior than local constant regression: it does not suffer from the same bias at the edges of the support. Local quadratic adds another layer of flexibility but at the cost of variance. In RD applications, the key quantity is the difference between the fitted values from the left-side and right-side local polynomial regressions evaluated at the cutoff — this gives the causal effect estimate. The choice of bandwidth and polynomial degree are both robustness checks that credible RD papers report across multiple specifications.

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Phase describes the position of a point within a wave cycle, expressed as an angle from 0 to 2π. Phase difference between two waves determines whether they interfere constructively (same phase) or destructively (π radians out of phase). A path difference of λ/2 corresponds to a phase difference of π radians.
 
+## How It's Best Learned
+Draw two sine waves of the same wavelength on transparent sheets, overlay them, and slide one by λ/4, λ/2 and λ, sketching the sum each time. Then work a two-speaker problem with λ = 0.68 m: path differences of 0.34 m and 0.68 m give phase differences of π and 2π, so a listener hears a minimum at the first spot and a maximum at the second.
+
+## Common Misconceptions
+- A path difference of one whole wavelength makes the waves cancel. (A full wavelength gives a 2π phase difference, which puts the waves back in step.)
+- Any phase difference other than zero makes waves cancel. (Full cancellation of equal waves needs π or an odd multiple of π; at π/2 the resultant is √2 times one wave's amplitude.)
+- Phase is a single number for the whole wave, like its wavelength. (Phase says where a given point is in its cycle at a given moment, so it changes along the wave and over time.)
+- Phase difference depends on the distance between the sources alone. (It depends on the difference in path lengths to the point of interest, plus any phase difference between the sources.)
+
 ## Questions
 
 ```yaml

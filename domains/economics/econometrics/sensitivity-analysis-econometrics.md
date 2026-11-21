@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Sensitivity analysis examines whether estimates remain robust to alternative assumptions, functional forms, samples, or control variables. It provides evidence of how sensitive conclusions are to modeling choices.
 
+## How It's Best Learned
+Take one estimate and build a specification table with one row per choice: control set, sample restriction, functional form and standard error method, each with its coefficient and confidence interval. Plot all the estimates in one chart, sorted by size. Then find the single change that moves the estimate most, and work out why it matters.
+
+## Common Misconceptions
+- A result that survives many robustness checks has been shown to be causal. (Robustness to observed controls does not rule out bias from unobserved confounders, and every specification can share the same flaw.)
+- Robustness checks are a way to find the specification that works. (Choosing the most favorable of many specifications and hiding the rest is specification searching. Sensitivity analysis reports the whole set.)
+- An estimate that falls as controls are added is fragile. (A small, steady change that stays far from zero can reflect controls removing mild bias. Fragility means the estimate collapses, changes sign, or loses significance after minor changes.)
+- Tight bootstrap confidence intervals show the result is robust. (The bootstrap measures sampling variability for one specification. It says nothing about how the estimate moves across models.)
+
 ## Questions
 
 ```yaml

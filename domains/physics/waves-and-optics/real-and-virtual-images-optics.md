@@ -19,7 +19,16 @@ status: validated
 # Real and Virtual Images: Formation and Characteristics
 
 ## Core Idea
-Real images form where light rays converge after refraction/reflection—they can be projected on a screen and appear in optical calculations with positive image distance. Virtual images form where rays appear to diverge—they cannot be projected and have negative image distance, appearing erect and enlarged as in magnifying glasses.
+Real images form where light rays converge after refraction/reflection—they can be projected on a screen and appear in optical calculations with positive image distance. Virtual images form where rays appear to diverge—they cannot be projected and have negative image distance. A single lens or mirror makes them erect: enlarged in a magnifying glass, diminished in a convex mirror.
+
+## How It's Best Learned
+With a magnifying lens and a sheet of paper, catch the real image of a bright window on the paper and note that it is inverted. Then hold the lens close to print, look through it, and try to catch that enlarged image on the paper; nothing appears. Finally, compare a plane mirror, where your image seems to sit behind the glass.
+
+## Common Misconceptions
+- A virtual image cannot be seen. (It can be seen through the lens or in a mirror, because the diverging rays enter the eye; it cannot be caught on a screen.)
+- A real image exists only when a screen is placed there. (It forms in space wherever the rays cross; a screen makes it visible from many directions, and an eye placed beyond it, looking back toward the lens, can see it in midair.)
+- A negative image distance means the image is smaller than the object. (The sign of the image distance tells you the image's side and type, virtual for negative; size comes from |m|.)
+- Real images are larger than the object. (A real image can be larger or smaller; a camera forms a real image much smaller than the scene.)
 
 ## Questions
 
@@ -68,4 +77,4 @@ A virtual image forms where no actual rays meet. Instead, the rays leaving the o
 
 The distinction shows up cleanly in the sign convention you use with the lens and mirror equations. In the standard convention, **positive image distance** means the image forms on the outgoing-light side of the lens (or in front of a mirror) — that is a real image. **Negative image distance** means the image is on the incoming-light side — virtual. Real images are always inverted (the magnification is negative); virtual images formed by a single converging element (or any convex mirror) are always upright (positive magnification). This correspondence between sign and character is not arbitrary — it is built directly into the geometry of ray convergence and divergence.
 
-Knowing whether an image is real or virtual matters practically, not just mathematically. Camera sensors and film can only capture real images, because they require light to physically strike the recording surface. Projectors cast real images onto screens. The virtual image in your bathroom mirror is visible to your eyes but cannot be captured by a camera placed at the mirror — the camera must be pointed at you (the object), not at the mirror. Keeping this distinction sharp prevents confusion whenever a problem asks about image location, orientation, or whether an image can be observed from a particular vantage point.
+Knowing whether an image is real or virtual matters practically, not just mathematically. Camera sensors and film can only capture real images, because they require light to physically strike the recording surface. Projectors cast real images onto screens. The virtual image in your bathroom mirror cannot be caught on a sensor or screen placed at the image location behind the glass. A camera aimed at the mirror can photograph it only because the camera's own lens, like your eye, refocuses the diverging rays into a real image on its sensor. Keeping this distinction sharp prevents confusion whenever a problem asks about image location, orientation, or whether an image can be observed from a particular vantage point.

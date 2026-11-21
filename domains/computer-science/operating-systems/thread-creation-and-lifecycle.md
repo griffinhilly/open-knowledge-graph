@@ -24,6 +24,11 @@ Threads are created via APIs like pthread_create() (POSIX) or Thread constructor
 ## How It's Best Learned
 Write multi-threaded programs using pthreads or Java/C++ threading APIs to understand thread creation, joining, and lifecycle management.
 
+## Common Misconceptions
+- The new thread starts running after the creating thread's next few lines. (It can start before or after `pthread_create()` returns, and without synchronization the order between the two threads is unpredictable.)
+- Passing `&i` from a loop gives each new thread its own value of `i`. (Every thread gets the address of the same variable, which the loop keeps changing. Give each thread its own copy, for example a separately allocated value.)
+- In a C program, when `main()` returns, the other threads keep running until they finish. (Returning from `main()` calls `exit()`, which ends the whole process and every thread in it. Join the threads first, or end `main()` with `pthread_exit()`.)
+
 ## Questions
 
 ```yaml

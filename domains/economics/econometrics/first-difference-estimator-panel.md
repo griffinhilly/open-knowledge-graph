@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The first-difference estimator eliminates time-invariant unobserved heterogeneity by taking successive period differences, then running OLS on differenced variables. Simple and intuitive, it loses information and performs poorly with persistent outcomes, motivating alternative estimators.
 
+## How It's Best Learned
+Work a three-worker, two-period example by hand. Workers A and C start training in period 2 and their wages rise by 4 and 3; worker B never trains and gains 1. Regressing ΔY on ΔX with an intercept gives a slope of 2.5, the treated gain of 3.5 minus the untreated gain of 1. Then demean each worker's two observations, add a period dummy, and confirm that the within estimate matches.
+
+## Common Misconceptions
+- First differences can estimate the effect of a fixed trait such as gender. (Any regressor that does not change over time differences out along with αᵢ, so its coefficient cannot be estimated.)
+- Differencing helps with measurement error in X. (Differencing often makes attenuation bias worse, because the true change in X can be small relative to the change in measurement noise.)
+- First differences need only that each period's X be uncorrelated with that period's error. (The differenced equation needs ΔXᵢₜ uncorrelated with εᵢₜ − εᵢₜ₋₁, which fails if X responds to last period's shock.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ The first-difference estimator eliminates time-invariant unobserved heterogeneit
 
 - question: "Why does the first-difference estimator become imprecise when the outcome variable is highly persistent (changes very little from period to period)?"
   type: short-answer
-  answer: "FD identifies β from ΔYᵢ = βΔXᵢ + Δεᵢ — regression of outcome changes on predictor changes. If Y barely moves between periods, most ΔYᵢ values cluster near zero and there is very little variation in the dependent variable to identify β. The signal-to-noise ratio collapses: the small systematic movements in ΔY are swamped by even modest noise in Δε. A highly persistent outcome means the within-unit changes that FD relies on are too small to be reliably measured."
+  answer: "FD identifies β from ΔYᵢ = βΔXᵢ + Δεᵢ — regression of outcome changes on predictor changes. Its precision depends on how much ΔX varies relative to the noise in Δε, not on how much ΔY varies. When an outcome is highly persistent because its drivers barely change between periods, most ΔXᵢ values cluster near zero, leaving very little variation to identify β. The signal-to-noise ratio collapses: the small systematic movements βΔX are swamped by even modest noise in Δε. A highly persistent outcome means the within-unit changes that FD relies on are too small to be reliably measured."
   explanation: "This structural weakness motivates GMM-based panel estimators like Arellano-Bond, which use lagged levels as instruments for the differenced equation — recovering the level variation that FD discards."
 ```
 

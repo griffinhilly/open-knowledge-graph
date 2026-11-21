@@ -25,6 +25,9 @@ status: validated
 ## Core Idea
 Segmentation divides a process's address space into variable-size logical segments that correspond to meaningful program units: code, stack, heap, shared libraries. Each segment has a base (physical start address) and a limit (maximum length), stored in a segment table. Logical addresses are two-dimensional: a segment number and an offset within that segment. The MMU checks that the offset doesn't exceed the segment limit (generating a segmentation fault if it does) and adds the base to produce the physical address. Segmentation supports protection (code segments can be read-only), sharing (two processes map the same code segment), and growing segments (the stack segment grows dynamically). Modern x86-64 systems use paging as the primary mechanism but retain segmentation vestiges.
 
+## How It's Best Learned
+Build a three-entry segment table, for example code (base 1400, limit 1000), stack (base 4300, limit 1100) and heap (base 6300, limit 400). Translate (0, 250), (1, 1050) and (2, 400) by hand: check the offset against the limit, then add the base. The first two give 1650 and 5350; the third traps, because valid heap offsets run from 0 to 399. Then sketch physical memory and mark the holes between segments.
+
 ## Common Misconceptions
 - Segmentation does not eliminate external fragmentation because segments are variable-size and must be contiguous in physical memory.
 - A segmentation fault is not always due to segmentation hardware; on paging systems it generically means an invalid memory access.

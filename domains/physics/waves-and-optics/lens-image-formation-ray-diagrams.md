@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Thin lens equation (1/f = 1/do + 1/di) and magnification (m = -di/do) predict image location, size, and orientation. Converging lenses form real, inverted images when objects are beyond the focal point, and virtual, upright magnified images when objects are closer than f. Diverging lenses always form virtual, upright, diminished images. Ray diagrams using principal rays visualize these relationships.
 
+## How It's Best Learned
+Draw to scale on graph paper: a 2 cm object, a converging lens with f = 4 cm, and object distances of 12, 8, 6 and 2 cm. Trace the three principal rays each time and measure the image. Then check against 1/f = 1/do + 1/di: the images fall at 6, 8, 12 and −4 cm, with heights of 1, 2, 4 and 4 cm.
+
+## Common Misconceptions
+- Covering half of a lens cuts off half of the image. (Every part of the lens receives light from every object point, so the whole image still forms, just dimmer.)
+- Only the three principal rays form the image. (In the thin-lens model every ray from an object point that passes through the lens heads to the same image point; the principal rays are the easiest ones to draw.)
+- For a diverging lens, a parallel ray bends toward the far focal point. (It bends outward as if it came from the focal point on the object side; the ray aimed at the far-side focal point is the one that leaves parallel.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Thin lens equation (1/f = 1/do + 1/di) and magnification (m = -di/do) predict im
 - question: "A negative magnification (m < 0) means the image is inverted and real."
   type: true-false
   answer: true
-  explanation: "True. Magnification m = −di/do. For a real image formed by a converging lens (object beyond focal point), di is positive and do is positive, so m = −di/do is negative. A negative m means the image is flipped relative to the object — inverted. Real images are always inverted for single converging lenses with do > f. Virtual images (formed when do < f for converging, or always for diverging) have positive di (measured on the same side as the object by sign convention), giving positive m and an upright image."
+  explanation: "True. Magnification m = −di/do. For a real image formed by a converging lens (object beyond focal point), di is positive and do is positive, so m = −di/do is negative. A negative m means the image is flipped relative to the object — inverted. Real images are always inverted for single converging lenses with do > f. Virtual images (formed when do < f for converging, or always for diverging) have negative di (the image is on the same side as the object), giving positive m and an upright image."
 
 - question: "Why must film in a slide projector be loaded upside-down?"
   type: short-answer

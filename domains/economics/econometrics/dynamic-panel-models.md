@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 When the lagged dependent variable appears as a regressor in panel data, standard estimators are inconsistent. GMM methods (Arellano-Bond, Blundell-Bond) use internal instruments from lags of the dependent variable to achieve consistency.
 
+## How It's Best Learned
+Simulate a panel with fixed effects and a true persistence of 0.5, using 500 units over 5 periods, and estimate it by fixed effects. The estimate comes out well below 0.5. Rerun with 5,000 units over 5 periods, then with 500 units over 50 periods. Only the longer panel brings the estimate close to 0.5, which shows that the bias shrinks with T and not with N.
+
+## Common Misconceptions
+- Dropping the fixed effects and using pooled OLS avoids the problem. (The unit effect stays in the error and is positively correlated with yᵢ,ₜ₋₁, so pooled OLS typically biases the persistence coefficient upward.)
+- The coefficient on xᵢₜ in a dynamic model is its long-run effect. (It is the short-run effect; with persistence ρ below 1, a permanent one-unit change in x has a long-run effect of β/(1 − ρ).)
+- A large coefficient on the lagged outcome proves that past outcomes cause current ones. (Persistence can also come from serially correlated shocks or unmodeled heterogeneity, and the model separates these only under its assumptions about the errors.)
+
 ## Questions
 
 ```yaml

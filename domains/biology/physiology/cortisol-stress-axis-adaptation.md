@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The hypothalamic-pituitary-adrenal (HPA) axis responds to stress by releasing cortisol, which mobilizes glucose and fatty acids, suppresses immunity, and enhances blood pressure. Acute stress responses are adaptive; chronic stress impairs immune function and increases infection risk. The HPA axis exhibits diurnal variation and negative feedback, which can be disrupted in chronic stress or depression.
 
+## How It's Best Learned
+Make a two-column table of cortisol's actions, one column for an acute surge lasting hours and one for months of elevation. Pair each acute benefit with its chronic cost, such as gluconeogenesis with hyperglycemia and muscle wasting. Then interpret time-stamped values: a high 8 AM cortisol, a high 11 PM cortisol, and a dexamethasone suppression test in which cortisol fails to fall.
+
+## Common Misconceptions
+- Cortisol is released only when something goes wrong. (Cortisol is secreted every day on a rhythm that peaks in the early morning. Stress adds surges on top of that rhythm.)
+- Cortisol and adrenaline are the same fight-or-flight signal. (Epinephrine comes from the adrenal medulla within seconds of sympathetic activation. Cortisol comes from the adrenal cortex through the CRH–ACTH cascade and acts over minutes to hours, largely by changing gene expression.)
+- Any immune suppression by cortisol is harmful. (In the short term, cortisol restrains excessive inflammation, which limits tissue damage. Harm comes mainly when elevation is sustained.)
+- Steroid medicines are unrelated to the body's own cortisol. (Drugs such as prednisone act on the same receptors and suppress CRH and ACTH through negative feedback. Stopping them abruptly after long use can cause adrenal insufficiency.)
+
 ## Questions
 
 ```yaml
@@ -62,7 +71,7 @@ The hypothalamic-pituitary-adrenal (HPA) axis responds to stress by releasing co
 - question: "Explain why the distinction between acute and chronic cortisol elevation is the central conceptual key to understanding stress-related disease."
   type: short-answer
   answer: "Acute cortisol elevation prepares the body for immediate challenge — mobilizing glucose and fatty acids, suppressing inflammatory overreaction, maintaining blood pressure — and resolves within hours as the stressor ends and negative feedback returns the axis to baseline. Chronic elevation means the same effects persist indefinitely: sustained immunosuppression becomes infection susceptibility; sustained gluconeogenesis becomes hyperglycemia and muscle wasting; sustained vasoconstriction becomes hypertension. Stress-related disease is not caused by a different biology than the acute stress response — it is caused by failure to return to baseline. The same adaptive mechanisms, running chronically, produce pathology. This is why the HPA axis's negative feedback and diurnal cycling are not trivial details but central to health."
-  explanation: "The clinical implications are substantial: interventions that reduce chronic HPA activation (treating depression, reducing work stress, improving sleep) have measurable effects on immune function, metabolic markers, and cardiovascular risk — precisely because they allow the axis to cycle normally again rather than remaining chronically activated."
+  explanation: "The clinical implications are substantial: interventions that reduce chronic HPA activation (treating depression, reducing work stress, improving sleep) have measurable effects on immune function, metabolic markers, and cardiovascular risk — likely in part because they allow the axis to cycle normally again rather than remaining chronically activated."
 ```
 
 ## Explainer

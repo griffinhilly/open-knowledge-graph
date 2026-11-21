@@ -25,7 +25,10 @@ status: validated
 # Multicollinearity
 
 ## Core Idea
-Multicollinearity arises when two or more regressors are highly (but not perfectly) correlated, making it difficult for OLS to separately identify their individual effects. It inflates standard errors, widens confidence intervals, and makes individual t-tests unreliable — but it does not bias the coefficient estimates. Variance Inflation Factors (VIFs) quantify how much each regressor's standard error is inflated relative to the case of no correlation. Perfect multicollinearity (e.g., including both a variable and its exact linear combination) makes (X'X) singular and OLS undefined.
+Multicollinearity arises when two or more regressors are highly (but not perfectly) correlated, making it difficult for OLS to separately identify their individual effects. It inflates standard errors, widens confidence intervals, and makes individual t-tests unreliable — but it does not bias the coefficient estimates. Variance Inflation Factors (VIFs) quantify how much each coefficient's variance is inflated relative to the case of no correlation (the standard error grows by the square root of the VIF). Perfect multicollinearity (e.g., including both a variable and its exact linear combination) makes (X'X) singular and OLS undefined.
+
+## How It's Best Learned
+Simulate two regressors with correlation 0.95, build y from both with known coefficients, and fit OLS on many simulated samples. The estimates scatter widely but center on the true values, which shows imprecision without bias. Plot the pairs of estimates against each other to see that they are negatively correlated. Then lower the regressor correlation to 0.2 and compare the spread.
 
 ## Common Misconceptions
 - Multicollinearity is a data problem, not a model misspecification — it does not violate any Gauss-Markov assumption.

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The mirror equation (1/f = 1/do + 1/di) and magnification (m = -di/do) apply to both converging (concave) and diverging (convex) mirrors, with sign conventions: concave mirrors have positive f and can form real or virtual images, while convex mirrors have negative f and always form virtual images. Ray diagrams showing three principal rays predict image properties.
 
+## How It's Best Learned
+Draw a concave mirror with f = 10 cm (center of curvature at 20 cm) and a 2 cm object at 30, 20, 15 and 5 cm. Trace two principal rays for each, then confirm with the mirror equation: images at 15, 20, 30 and −10 cm. Repeat the 30 cm case with a convex mirror of f = −10 cm to get an upright image 7.5 cm behind, a quarter the size.
+
+## Common Misconceptions
+- A ray drawn to the center of the mirror reflects straight back. (A ray aimed at the center of curvature reflects back on itself; a ray hitting the mirror's center point reflects at an equal angle on the other side of the axis.)
+- The focal point of a concave mirror is at its center of curvature. (For paraxial rays the focal point lies halfway between the mirror and the center of curvature, so f = R/2.)
+- A convex mirror's image lies far behind the mirror. (It lies between the mirror and the focal point behind it; it can look far away because it is small.)
+- Every image in a concave mirror is inverted. (With the object inside the focal length, the image is virtual and upright, as in a makeup mirror.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The thyroid synthesizes thyroid hormones T3 (triiodothyronine) and T4 (thyroxine) from iodine and the amino acid tyrosine through tyrosyl iodination and coupling reactions, with production regulated by TSH from the anterior pituitary. Thyroid hormones increase metabolic rate and are essential for normal growth, development, and thermoregulation.
 
+## How It's Best Learned
+Draw one follicular cell between the blood and the colloid and number the steps: iodide uptake by NIS, transport into the colloid, TPO iodination of thyroglobulin tyrosines, coupling into T4 and T3, then endocytosis and release. Then work three lab patterns from the feedback loop: a destroyed thyroid, Graves disease, and a person taking too many T4 tablets. Predict TSH and T4 for each.
+
+## Common Misconceptions
+- High TSH means the thyroid is making too much hormone. (High TSH usually signals that the thyroid is making too little; the pituitary raises TSH because feedback from T3 and T4 is weak.)
+- Thyroid hormone is stored inside the cells, like most other hormones. (It is stored outside the cells, attached to thyroglobulin in the colloid that fills each follicle.)
+- Iodine is attached to free tyrosine molecules. (TPO iodinates tyrosine residues within the thyroglobulin protein, and the coupling into T3 and T4 also happens on thyroglobulin.)
+- A goiter means the thyroid is overactive. (A goiter is an enlarged gland; it can occur with low output, as in iodine deficiency where high TSH drives growth, or with high output, as in Graves disease.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +77,4 @@ The thyroid gland is organized into spherical **follicles**, each lined by a sin
 
 When thyroid hormones are needed, follicular cells endocytose colloid droplets, fuse them with lysosomes, and proteolyze thyroglobulin to liberate T4 and T3. The gland releases mostly T4 (about 90%), which is relatively inactive — it serves as a circulating reservoir. Peripheral tissues, especially the liver and kidneys, convert T4 to the more potent T3 using **deiodinase enzymes** that remove one iodine atom. This peripheral conversion means that target cells can locally regulate their own thyroid hormone exposure, adding a layer of fine-tuning beyond what the central axis provides.
 
-The entire system is governed by a classic negative feedback loop. The hypothalamus releases **thyrotropin-releasing hormone (TRH)**, which stimulates the anterior pituitary to secrete **thyroid-stimulating hormone (TSH)**. TSH binds receptors on follicular cells and stimulates every step of hormone production — iodide uptake, thyroglobulin synthesis, TPO activity, colloid endocytosis, and hormone release. As circulating T3 and T4 levels rise, they inhibit both TRH and TSH secretion, reducing thyroid stimulation. This feedback keeps thyroid hormone levels remarkably stable. In **hypothyroidism** (insufficient hormone), TSH rises as the pituitary tries to whip an underperforming gland into action — elevated TSH is the most sensitive early marker. In **hyperthyroidism** (excess hormone, as in Graves disease where antibodies mimic TSH), TSH is suppressed because the feedback loop is intact but the gland is being driven by an autonomous stimulus.
+The entire system is governed by a classic negative feedback loop. The hypothalamus releases **thyrotropin-releasing hormone (TRH)**, which stimulates the anterior pituitary to secrete **thyroid-stimulating hormone (TSH)**. TSH binds receptors on follicular cells and stimulates every step of hormone production — iodide uptake, thyroglobulin synthesis, TPO activity, colloid endocytosis, and hormone release. As circulating T3 and T4 levels rise, they inhibit both TRH and TSH secretion, reducing thyroid stimulation. This feedback keeps thyroid hormone levels remarkably stable. In **primary hypothyroidism** (insufficient hormone from the gland itself), TSH rises as the pituitary tries to whip an underperforming gland into action — elevated TSH is the most sensitive early marker. In **hyperthyroidism** (excess hormone, as in Graves disease where antibodies mimic TSH), TSH is suppressed because the feedback loop is intact but the gland is being driven by an autonomous stimulus.

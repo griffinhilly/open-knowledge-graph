@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Confidence intervals quantify uncertainty around parameter estimates using estimated standard errors and critical values from the t-distribution; hypothesis tests evaluate whether parameters equal specific values. Both rely on asymptotic normality and require valid estimates of standard errors, accounting for any heteroskedasticity or serial correlation.
 
+## How It's Best Learned
+Work one interval and its duality by hand. With β̂ = 0.50 and se = 0.12 in a large sample, the 95% interval is 0.50 ± 1.96 × 0.12, or about [0.26, 0.74]. Testing β = 0 gives t ≈ 4.2 and rejects; testing β = 0.7 gives t ≈ −1.7 and does not reject, and 0.7 lies inside the interval. Then simulate 100 samples from a known model and count how many intervals cover the true β.
+
+## Common Misconceptions
+- A 95% confidence interval for a slope contains 95% of the individual outcomes. (It describes uncertainty about the coefficient; an interval for a single new outcome is a prediction interval and is much wider.)
+- If two coefficients' confidence intervals overlap, the coefficients are not significantly different. (Overlapping intervals can still go with a significant difference, because the test of β₁ − β₂ uses the standard error of the difference.)
+- An interval that contains zero shows the effect is zero. (The same interval may also contain large effects; it shows only that the data cannot rule out zero.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ Confidence intervals quantify uncertainty around parameter estimates using estim
 - question: "Because the confidence interval and the hypothesis test are mathematically equivalent, reporting a p-value conveys strictly less information than reporting the confidence interval."
   type: true-false
   answer: true
-  explanation: "A p-value gives a binary (reject/fail to reject) answer for one specific null hypothesis (usually H₀: β = 0). The confidence interval communicates the same decision (does 0 fall outside it?) but also shows the range of plausible values for β and the precision of the estimate. Knowing β̂ = 0.5 with CI [0.48, 0.52] versus CI [0.1, 0.9] conveys very different information about the reliability and practical importance of the effect, even though both might reject H₀: β = 0. This is why journals increasingly require reporting of confidence intervals alongside p-values — the p-value alone discards information about effect size and uncertainty."
+  explanation: "A p-value summarizes the evidence against one specific null hypothesis (usually H₀: β = 0) in a single number. The confidence interval communicates the same decision (does 0 fall outside it?) but also shows the range of plausible values for β and the precision of the estimate. Knowing β̂ = 0.5 with CI [0.48, 0.52] versus CI [0.1, 0.9] conveys very different information about the reliability and practical importance of the effect, even though both might reject H₀: β = 0. This is why journals increasingly require reporting of confidence intervals alongside p-values — the p-value alone discards information about effect size and uncertainty."
 
 - question: "Why does the presence of heteroskedasticity invalidate standard OLS confidence intervals, and what is the appropriate remedy?"
   type: short-answer

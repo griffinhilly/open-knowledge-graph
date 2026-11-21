@@ -19,7 +19,15 @@ status: validated
 # Heteroskedasticity: Types and Causes
 
 ## Core Idea
-Heteroskedasticity (non-constant error variance) occurs when Var(u|X) depends on X. Common sources include measurement error increasing with variable magnitude, omitted variables correlated with X, or model misspecification. Heteroskedasticity does not bias OLS but inflates standard errors.
+Heteroskedasticity (non-constant error variance) occurs when Var(u|X) depends on X. Common sources include measurement error increasing with variable magnitude, omitted variables whose effect varies with X, or model misspecification. Heteroskedasticity does not bias OLS but makes the usual standard errors wrong (typically too small).
+
+## How It's Best Learned
+Generate data as y = 0.8x + x·e, with e independent of x and a standard deviation of 0.1. The error spread grows with x. Plot residuals against x to see the fan, then regress log y on log x and plot again; the fan disappears because the error is now additive and constant in logs. Repeat with two subgroups that share the same x range but have different error spreads.
+
+## Common Misconceptions
+- Heteroskedasticity means that X or Y varies a lot across observations. (It refers to the variance of the error conditional on X; a variable with a wide spread can still have a constant error variance.)
+- Heteroskedasticity is only a cross-sectional problem. (Time series can show it too, as when the volatility of financial returns rises and falls in clusters.)
+- Heteroskedasticity always makes the usual OLS standard errors too small. (The direction depends on the pattern; if the error variance is largest for x values near the mean, the usual standard errors can be too large.)
 
 ## Questions
 
@@ -66,6 +74,6 @@ One of the OLS assumptions you learned is **homoskedasticity**: the variance of 
 
 The intuition for why this happens in economic data is usually about scale. Consider a cross-sectional regression of household consumption on income. Poor households have limited options — their spending is tightly clustered near a predictable floor. Wealthy households have far more discretion; two households with the same income might spend very differently. So errors grow with income. Similarly, if you model firm profits as a function of revenue, errors in estimating the profit margin for a small firm are measured in thousands while errors for a large firm are measured in millions — even if the percentage error is the same, the absolute variance differs dramatically. This type, where variance grows with the scale of X, is the most common form in applied economics.
 
-Other causes are subtler. **Omitted variables** cause heteroskedasticity when the omitted factor's influence is correlated with X — the omission introduces a non-random component into the error that varies with X. **Model misspecification** (for example, fitting a linear model to a relationship that is truly quadratic) can produce a systematic pattern in residuals that mimics heteroskedasticity. **Subgroup differences** also cause it: if your sample contains a mix of large and small firms, or urban and rural households, the error process may differ structurally across groups even at the same X value.
+Other causes are subtler. **Omitted variables** cause heteroskedasticity when the omitted factor's influence grows or shrinks with X — the omission adds a component to the error whose variance varies with X. **Model misspecification** (for example, fitting a linear model to a relationship that is truly quadratic) can produce a systematic pattern in residuals that mimics heteroskedasticity. **Subgroup differences** also cause it: if your sample contains a mix of large and small firms, or urban and rural households, the error process may differ structurally across groups even at the same X value.
 
 The critical practical consequence is what heteroskedasticity does — and does not — do to OLS. The estimates β̂ remain **unbiased** and **consistent**: on average, they still point at the right population parameters. What breaks is the variance formula. The standard formula for Var(β̂) assumes homoskedasticity; when that assumption fails, the formula gives the wrong answer, which means your standard errors, t-statistics, and confidence intervals are all wrong. Typically the standard errors are underestimated and t-statistics are inflated, making results look more statistically significant than they really are. Recognizing the types and causes of heteroskedasticity is the first step toward diagnosing and correcting it — which is why testing for it and using robust standard errors are standard practice in applied work.

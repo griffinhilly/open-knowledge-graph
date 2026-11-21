@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 FGLS estimates the error covariance matrix from residuals, then applies GLS using the estimated structure. While more practical than GLS (which requires knowing covariance a priori), FGLS is sensitive to misspecification of the covariance form and sacrifices some efficiency through the two-step estimation.
 
+## How It's Best Learned
+Run one feasible weighted least squares procedure step by step. Fit OLS, regress log(û²) on the regressors, exponentiate the fitted values to get ĥ, then rerun the regression with weights 1/ĥ. Put the OLS estimates with robust standard errors beside the FGLS estimates. Then repeat with a deliberately wrong variance model to see what changes and what does not.
+
+## Common Misconceptions
+- A wrong variance model makes the FGLS coefficients inconsistent. (With exogenous regressors FGLS stays consistent under the wrong weights; what suffers is efficiency, and the usual FGLS standard errors become invalid.)
+- Once the variance is modeled, robust standard errors are unnecessary. (Computing robust standard errors after the FGLS fit protects inference in case the variance model is wrong.)
+- FGLS for AR(1) errors is safe with any regressors. (Quasi-differencing combines xₜ and xₜ₋₁ with the error, so it needs strictly exogenous regressors; with feedback from past shocks it can be inconsistent where OLS is not.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ FGLS estimates the error covariance matrix from residuals, then applies GLS usin
 
 - question: "Why do practitioners often prefer heteroskedasticity-robust standard errors over FGLS when facing heteroskedasticity, even though FGLS explicitly models and corrects for the heteroskedasticity?"
   type: short-answer
-  answer: "Robust standard errors correct the *inference* (standard errors and test statistics) without modifying the OLS point estimates, and they require no assumption about the *form* of heteroskedasticity — only its existence. FGLS requires specifying a parametric model for how variance depends on covariates, estimating that model from residuals, and transforming the data accordingly. If the specified form is wrong, FGLS introduces systematic bias in the transformation. Robust standard errors sacrifice the efficiency gains from GLS but avoid the risk of misspecification-induced distortions. FGLS is most valuable when the covariance structure is well-motivated theoretically and the sample is large enough for precise first-stage estimation."
+  answer: "Robust standard errors correct the *inference* (standard errors and test statistics) without modifying the OLS point estimates, and they require no assumption about the *form* of heteroskedasticity — only its existence. FGLS requires specifying a parametric model for how variance depends on covariates, estimating that model from residuals, and transforming the data accordingly. If the specified form is wrong, FGLS loses its efficiency advantage and its usual standard errors become invalid. Robust standard errors sacrifice the efficiency gains from GLS but avoid the risk of misspecification-induced distortions. FGLS is most valuable when the covariance structure is well-motivated theoretically and the sample is large enough for precise first-stage estimation."
   explanation: "The key asymmetry: robust standard errors are conservative (sacrifice efficiency) but robust to misspecification; FGLS gains efficiency conditional on correct specification but can fail badly when misspecified. In practice, the form of heteroskedasticity is rarely known with certainty, making the robustness of the simpler approach more attractive unless there is a strong theoretical prior about the variance structure."
 ```
 

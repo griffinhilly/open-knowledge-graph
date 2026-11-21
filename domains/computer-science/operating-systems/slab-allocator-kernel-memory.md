@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The slab allocator pre-allocates memory in slabs (contiguous blocks containing multiple objects of the same type) to reduce allocation overhead. Each object type (inode, file descriptor, task structure, etc.) has its own cache of slabs. The allocator caches pre-constructed objects to reduce initialization cost and dramatically improves kernel memory allocation performance.
 
+## How It's Best Learned
+Work one cache by hand: a 4096-byte slab holds 21 objects of 192 bytes with 64 bytes left over, while rounding each object up to 256 bytes fits 16 (ignoring slab metadata). Then trace a run of allocations and frees across two slabs, moving each slab between the full, partial and empty lists. On Linux, `/proc/slabinfo` or `slabtop`, run as root, lists real caches and their object sizes.
+
+## Common Misconceptions
+- The slab allocator replaces the buddy system. (It sits on top of it: slabs are built from pages the buddy allocator supplies, and the slab layer carves them into objects.)
+- A freed object goes straight back to the kernel's general pool of free memory. (It returns to its cache's slab, still constructed, and is reused for the next allocation of that type. Pages go back to the buddy system when the kernel reclaims empty slabs.)
+- Slab allocation wastes no space. (A slab is rarely an exact multiple of the object size, so some bytes per slab are left over, and free slots in partly used slabs cannot serve other caches.)
+- Every kernel allocation uses a cache for one object type. (Linux's general-purpose `kmalloc()` draws from a set of caches sorted by size, so many allocations come from caches named for a size rather than a type.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Pancreatic beta cells sense blood glucose via glucokinase and trigger insulin secretion when glucose rises above ~100 mg/dL, with the insulin response amplified by amino acids, fatty acids, and gastrointestinal hormones (incretins). Insulin promotes glucose uptake, glycogenesis, and protein synthesis while inhibiting gluconeogenesis and lipolysis in target tissues.
 
+## How It's Best Learned
+Draw the stimulus-secretion chain as a row of boxes from glucose entry to exocytosis, with an up or down arrow at each step. Test the chain with two drugs: a sulfonylurea blocks KATP channels and diazoxide opens them. For each, predict the membrane potential, calcium entry, and insulin output. Then add incretins as a cAMP branch that raises output at the same glucose level.
+
+## Common Misconceptions
+- Opening KATP channels triggers insulin release. (Rising ATP closes KATP channels; the depolarization that follows opens voltage-gated calcium channels, and calcium entry triggers exocytosis.)
+- Beta cells need a signal from another organ to detect a rise in glucose. (Beta cells sense glucose through their own metabolism: glucokinase activity and the ATP/ADP ratio track the blood glucose level.)
+- Glucose is the only stimulus for insulin secretion. (Amino acids such as leucine and arginine, fatty acids, and incretins such as GLP-1 also raise insulin output.)
+- Insulin release after a glucose rise is one smooth increase. (Secretion is biphasic: a quick first phase from granules ready for release, then a slower, sustained second phase.)
+
 ## Questions
 
 ```yaml
@@ -62,7 +71,7 @@ Pancreatic beta cells sense blood glucose via glucokinase and trigger insulin se
 
 ## Explainer
 
-From your study of the endocrine system, you know that hormones are secreted by endocrine cells in response to specific stimuli and act on distant target tissues. The pancreatic **beta cell** is a beautifully engineered glucose sensor — its insulin secretion rate is directly proportional to blood glucose concentration, making it the centerpiece of the body's glucose homeostasis system. Understanding how the beta cell converts a change in blood glucose into a precisely graded insulin signal requires following a molecular chain of events often called the **stimulus-secretion coupling pathway**.
+From your study of the endocrine system, you know that hormones are secreted by endocrine cells in response to specific stimuli and act on distant target tissues. The pancreatic **beta cell** is a beautifully engineered glucose sensor — its insulin secretion rate rises in a graded way with blood glucose concentration, making it the centerpiece of the body's glucose homeostasis system. Understanding how the beta cell converts a change in blood glucose into a precisely graded insulin signal requires following a molecular chain of events often called the **stimulus-secretion coupling pathway**.
 
 The chain begins with glucose entering the beta cell through **GLUT2 transporters**, which have a high capacity and low affinity — meaning they transport glucose at a rate proportional to blood glucose concentration, without saturating at physiological levels. Inside the cell, **glucokinase** phosphorylates glucose to glucose-6-phosphate, committing it to glycolysis. Glucokinase is the rate-limiting step and the true glucose sensor: its Km of about 8 mM (144 mg/dL) means that its activity increases steeply across the physiological glucose range. As glucose is metabolized through glycolysis and oxidative phosphorylation, the intracellular **ATP/ADP ratio rises**. This rising ATP closes **ATP-sensitive potassium channels (KATP channels)** on the cell membrane. With potassium efflux blocked, the membrane depolarizes. Depolarization opens **voltage-gated calcium channels**, and the resulting influx of Ca2+ triggers exocytosis of insulin-containing secretory granules. The elegance of this design is that each step is proportional: more glucose means more ATP, more KATP closure, more depolarization, more calcium entry, and more insulin release.
 

@@ -20,8 +20,11 @@ status: validated
 ## Core Idea
 The readers-writers problem allows multiple readers concurrently but requires exclusive access for writers. Simple solutions risk starving one group. Reader-preference solutions favor readers; writer-preference favor writers. Fair solutions prevent starvation via condition variables tracking reader/writer counts.
 
+## How It's Best Learned
+Write the reader-preference solution: a mutex-guarded reader count plus a resource lock that the first reader takes and the last reader releases. Trace a timeline where readers overlap without a gap while one writer waits, and note that the count never returns to zero. Then add a turnstile that an arriving writer holds, retrace the same arrivals, and see the writer enter once the current readers leave.
+
 ## Common Misconceptions
-Any solution works (reader-preference starves writers; writer-preference starves readers). Readers never conflict (they do; writes require exclusive access).
+Any solution works (reader-preference starves writers; writer-preference starves readers). Readers need no synchronization at all (readers do not conflict with each other, but they must be kept out while a writer has exclusive access).
 
 ## Questions
 

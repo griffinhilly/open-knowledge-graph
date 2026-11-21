@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Arellano-Bond estimator addresses Yᵢₜ = αYᵢₜ₋₁ + X'ᵢₜβ + αᵢ + εᵢₜ by first-differencing to eliminate αᵢ, then using lagged Yᵢₜ as instruments for ΔYᵢₜ₋₁. This is a dynamic panel GMM estimator consistent as N → ∞ with T fixed, addressing the Nickell bias of FE with lagged dependent variables.
 
+## How It's Best Learned
+Write out the differenced equations for a panel with T = 4 and list the valid instruments for each: Y₁ for the t = 3 equation, and Y₁ and Y₂ for t = 4. That makes 3 instruments, and the count grows as (T − 1)(T − 2)/2. Then simulate a panel with α = 0.5 and compare pooled OLS, fixed effects and Arellano-Bond. The first two usually bracket the truth from above and below.
+
+## Common Misconceptions
+- The differenced residuals should show no first-order serial correlation. (Differencing serially uncorrelated errors makes Δεᵢₜ and Δεᵢₜ₋₁ share εᵢₜ₋₁ with opposite signs, so AR(1) in differences is expected; AR(2) is the warning sign.)
+- Yᵢₜ₋₁ can serve as an instrument for ΔYᵢₜ₋₁. (Yᵢₜ₋₁ contains εᵢₜ₋₁, which also appears in Δεᵢₜ, so the most recent valid level is Yᵢₜ₋₂ when the errors are serially uncorrelated.)
+- Arellano-Bond is the right tool for long panels with few units. (Its justification is large N with fixed T; when T is long the instrument count explodes, and the Nickell bias of fixed effects shrinks roughly in proportion to 1/T.)
+
 ## Questions
 
 ```yaml

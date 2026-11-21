@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Cardiac muscle contraction is triggered by calcium-induced calcium release from the sarcoplasmic reticulum, binding troponin and exposing myosin-binding sites on actin. The strength of contraction depends on intracellular calcium concentration and sarcomere length (Frank-Starling mechanism). Sympathetic stimulation increases contractility via increased calcium handling and phosphorylation of contractile proteins.
 
+## How It's Best Learned
+Draw one myocyte's calcium cycle as a loop. Calcium enters through L-type channels, triggers RyR2 release from the SR, binds troponin C, and is then pumped back into the SR by SERCA or out of the cell by the Na⁺/Ca²⁺ exchanger. Mark where each sympathetic phosphorylation acts. Then plot stroke volume against end-diastolic volume at rest and under sympathetic drive, and compare the two curves.
+
+## Common Misconceptions
+- Cardiac muscle releases its SR calcium the same way skeletal muscle does. (Cardiac release needs trigger calcium entering through L-type channels to open RyR2; skeletal muscle links its voltage sensor mechanically to the SR release channel.)
+- Most of the calcium for each heartbeat comes from outside the cell. (In mammalian ventricular muscle most of it comes from the SR; the L-type influx is the smaller trigger.)
+- The Frank-Starling effect is an increase in contractility. (The Starling effect is a stronger beat from greater stretch at the same contractility; a rise in contractility raises force at any given stretch.)
+- A stronger sympathetic contraction must come with slower relaxation. (Sympathetic phosphorylation of phospholamban and troponin I speeds relaxation, which helps preserve filling time at high heart rates.)
+
 ## Questions
 
 ```yaml

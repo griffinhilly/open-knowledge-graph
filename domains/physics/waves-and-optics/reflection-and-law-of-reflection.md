@@ -27,10 +27,18 @@ status: validated
 ## Core Idea
 The law of reflection states that the angle of incidence equals the angle of reflection, both measured from the normal to the surface. Reflection occurs when waves encounter a boundary and return into the original medium. The law applies to all wave types reflecting from smooth surfaces.
 
+## How It's Best Learned
+Lay a small plane mirror on paper, draw its normal, and send a narrow beam in at 20°, 40° and 60° from the normal, marking each reflected ray. Then stand a pin in front of the mirror, sight along two reflected rays from different positions, and extend those lines behind the mirror. They meet as far behind the mirror as the pin is in front.
+
+## Common Misconceptions
+- The angle of incidence is measured from the mirror surface. (It is measured from the normal; the angle from the surface is its complement.)
+- The reflected ray can leave in a different plane from the incoming ray. (The incident ray, the normal and the reflected ray lie in one plane.)
+- A plane mirror image is on the surface of the mirror. (It appears as far behind the mirror as the object is in front.)
+
 ## Questions
 
 ```yaml
-- question: "A student measures a light ray hitting a mirror at 60° from the surface and concludes the reflected ray makes 60° with the surface on the other side. What error has the student made?"
+- question: "A student measures a light ray hitting a mirror at 60° from the surface, records 60° as the angle of incidence, and predicts the reflected ray will leave at 60° from the normal. What error has the student made?"
   type: multiple-choice
   options:
     - "The reflected ray should be on the same side as the incident ray"
@@ -38,7 +46,7 @@ The law of reflection states that the angle of incidence equals the angle of ref
     - "The law of reflection only applies when angles are measured from the surface, so the student is correct"
     - "The error is that the ray's angle changes upon reflection because the mirror absorbs some energy"
   answer: 1
-  explanation: "The law of reflection measures angles from the normal — an imaginary line perpendicular to the surface at the point of contact — not from the surface itself. A ray 60° from the surface is 30° from the normal (since 90° − 60° = 30°). The reflected ray is therefore 30° from the normal, which equals 60° from the surface. In this specific case the numbers agree, but for other angles they won't, and the conceptual error (measuring from the surface) is still wrong in principle and breaks the consistency with Snell's law for refraction."
+  explanation: "The law of reflection measures angles from the normal — an imaginary line perpendicular to the surface at the point of contact — not from the surface itself. A ray 60° from the surface is 30° from the normal (since 90° − 60° = 30°). The reflected ray is therefore 30° from the normal (which is again 60° from the surface, since equal angles from the normal always give equal angles from the surface). Recording the angle from the surface as the angle of incidence mixes up the two references and breaks the consistency with Snell's law for refraction, which also measures from the normal."
 
 - question: "Why does a flat mirror produce an image that appears to be located behind the mirror, at the same distance as the object in front?"
   type: multiple-choice

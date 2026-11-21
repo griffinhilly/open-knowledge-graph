@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Model specification testing evaluates whether chosen functional form, regressor sets, and error structure assumptions are appropriate for the data. Common tests include Ramsey RESET for functional form misspecification and comparison of nested models through F-tests; diagnostic checks examine residuals for deviations from white noise.
 
+## How It's Best Learned
+Generate data where y depends on x², with x positive (say from 1 to 10), fit a straight line, and plot the residuals against the fitted values to see the U-shaped pattern. Then run RESET by adding ŷ² and ŷ³ and testing them jointly with an F-test; with enough data it should reject. Add x² to the model and repeat both checks to see the pattern disappear.
+
+## Common Misconceptions
+- Not rejecting RESET proves the model is correctly specified. (It means the test found no evidence against the functional form. RESET has limited power against some problems and does not check others, such as heteroskedasticity.)
+- A RESET rejection tells you what to add. (It signals that something systematic is missing but does not say whether the fix is a squared term, an interaction, a log, or an omitted variable.)
+- A high R² means the specification is fine. (A model can fit well and still have the wrong functional form or omit a confounder. Residual plots and specification tests catch problems that R² does not.)
+- A fan-shaped residual plot means the coefficients are biased. (Heteroskedasticity alone leaves OLS coefficients unbiased. It makes the usual standard errors wrong.)
+
 ## Questions
 
 ```yaml

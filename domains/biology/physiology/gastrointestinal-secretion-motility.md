@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Gastrointestinal secretion and motility are coordinated by intrinsic neural networks (enteric nervous system) and hormones (CCK, secretin). Peristalsis propels food through the tract; segmentation in the small intestine mixes contents. Hormones optimize timing: CCK stimulates gallbladder contraction, pancreatic enzyme secretion, and slows gastric emptying. This coordination ensures complete digestion and absorption while preventing reflux.
 
+## How It's Best Learned
+Follow one fatty, acidic meal from the stomach to the ileum on a timeline. At each step, write the luminal trigger, the hormone or reflex it sets off, and the response: acid leads to secretin and bicarbonate, while fat and protein lead to CCK, bile, enzymes and slower emptying. Then sketch peristalsis and segmentation at two moments each, to see that one ring travels while the other pattern alternates in place.
+
+## Common Misconceptions
+- The gut needs the brain to move food along. (The enteric nervous system can run peristalsis and segmentation on its own. The brain and spinal cord modulate it.)
+- Peristalsis is the main movement of the small intestine during a meal. (During digestion, segmentation dominates and mixes chyme against the absorptive surface. Between meals, the migrating motor complex sweeps the gut.)
+- Gravity moves food through the gut. (Muscular contractions move it, which is why people can swallow lying down and astronauts digest food in orbit.)
+- Bile digests fat. (Bile salts emulsify fat into small droplets and form micelles. Pancreatic lipase does the chemical breakdown.)
+
 ## Questions
 
 ```yaml
@@ -51,12 +60,12 @@ Gastrointestinal secretion and motility are coordinated by intrinsic neural netw
 - question: "Cholecystokinin (CCK) is released primarily in response to carbohydrates (starch and sugars) arriving in the duodenum, making it the main hormonal trigger for starch digestion."
   type: true-false
   answer: false
-  explanation: "CCK is released in response to fats and proteins in the duodenum — not primarily carbohydrates. Its targets (bile for fat emulsification, lipase and proteases from the pancreas) reflect its role as coordinator of fat and protein digestion. Carbohydrate digestion is managed mainly by salivary and pancreatic amylase in an environment maintained by secretin-stimulated bicarbonate. CCK also functions as a satiety hormone, which partly explains why high-fat, high-protein meals produce stronger satiety signals than isocaloric high-carbohydrate meals."
+  explanation: "CCK is released in response to fats and proteins in the duodenum — not primarily carbohydrates. Its targets (bile for fat emulsification, lipase and proteases from the pancreas) reflect its role as coordinator of fat and protein digestion. Carbohydrate digestion is managed mainly by salivary and pancreatic amylase in an environment maintained by secretin-stimulated bicarbonate. CCK also functions as a satiety hormone, which may partly explain why high-protein meals tend to be more satiating than isocaloric high-carbohydrate meals."
 
 - question: "The enteric nervous system can coordinate peristalsis and segmentation independently of signals from the brain and spinal cord."
   type: true-false
   answer: true
-  explanation: "The enteric nervous system is a functionally autonomous network of approximately 100 million neurons embedded in the gut wall. It coordinates complete motor programs — peristalsis, segmentation, secretomotor reflexes — without requiring input from the central nervous system. This was demonstrated by showing that the isolated, denervated intestine still performs coordinated peristaltic movements in response to luminal distension. The CNS modulates enteric function (via the vagus nerve and sympathetic innervation) but is not required for its basic operation — which is why gut motility continues normally after spinal cord injury and earns the ENS its title of 'second brain.'"
+  explanation: "The enteric nervous system is a functionally autonomous network of approximately 100 million neurons embedded in the gut wall. It coordinates complete motor programs — peristalsis, segmentation, secretomotor reflexes — without requiring input from the central nervous system. This was demonstrated by showing that the isolated, denervated intestine still performs coordinated peristaltic movements in response to luminal distension. The CNS modulates enteric function (via the vagus nerve and sympathetic innervation) but is not required for its basic operation — which is why the gut still propels its contents after spinal cord injury, although bowel control is often impaired, and why the ENS is called the 'second brain.'"
 
 - question: "Why must gastric emptying be slow and controlled rather than rapid, and what specific mechanisms enforce this timing?"
   type: short-answer

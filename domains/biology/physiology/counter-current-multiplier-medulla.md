@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The loop of Henle functions as a countercurrent multiplier, actively pumping sodium from the thick ascending limb (which is impermeable to water) while allowing water reabsorption from the descending limb. This creates a progressively increasing osmotic gradient from cortex to medulla. The medullary gradient allows the collecting duct to produce highly concentrated or dilute urine depending on vasopressin levels.
 
+## How It's Best Learned
+Run the classic stepwise model by hand. Start with the loop and interstitium all at 300 mOsm/L. Step 1: the ascending limb pumps NaCl out until its fluid sits 200 below the interstitium. Step 2: the descending limb loses water until it matches the interstitium. Step 3: shift the fluid one position around the bend and repeat. After several rounds the bend climbs far above 300, while fluid leaving the ascending limb stays dilute.
+
+## Common Misconceptions
+- Both limbs of the loop actively transport salt. (Only the thick ascending limb actively transports NaCl. The descending limb is permeable to water and concentrates its fluid passively by losing water.)
+- Fluid leaving the loop of Henle is concentrated. (Fluid leaving the thick ascending limb is dilute, around 100 mOsm/L, because solute left without water. Concentration happens later, in the collecting duct, when ADH is present.)
+- Some transporter pumps water into the medulla. (No pump moves water. Water moves passively by osmosis, following the NaCl that the ascending limb transports.)
+- Blocking NKCC2 would make the urine more concentrated. (Loop diuretics such as furosemide block NKCC2, which dissipates the medullary gradient. The result is a large volume of less concentrated urine.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ The loop of Henle functions as a countercurrent multiplier, actively pumping sod
   answer: 1
   explanation: "The ascending limb's impermeability to water is the essential feature of the countercurrent multiplier. When solute (Na+, K+, Cl−) is pumped out but water cannot follow, a solute-rich interstitium and dilute tubular fluid are created simultaneously. If water could cross the ascending limb, it would follow the solute down its osmotic gradient, re-equilibrating tubular and interstitial fluid and erasing the concentration difference. No gradient, no mechanism for concentrating the descending limb fluid, no multiplication — the gradient collapses to whatever a single transport step could sustain."
 
-- question: "The magnitude of the medullary osmotic gradient created by the countercurrent multiplier directly determines how concentrated the final urine will be — a steeper gradient generally produces more concentrated urine."
+- question: "The magnitude of the medullary osmotic gradient created by the countercurrent multiplier alone determines how concentrated the final urine will be, whatever the ADH level."
   type: true-false
   answer: false
   explanation: "The medullary gradient is the tool, not the outcome. It sets the maximum concentration the collecting duct could theoretically achieve. Whether the gradient is actually used depends on ADH (vasopressin) levels. When ADH is present, it inserts aquaporin-2 water channels into collecting duct cells, allowing water to flow out into the hypertonic medulla and producing concentrated urine. When ADH is absent, the collecting duct remains impermeable to water, and the dilute fluid from the ascending limb exits largely unchanged as high-volume, dilute urine — even though the gradient is intact. The countercurrent multiplier builds the gradient; ADH is the switch that determines whether to use it."

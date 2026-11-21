@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 The Breusch-Godfrey test detects serial correlation of any order by regressing residuals on lagged residuals and original regressors, then testing joint significance of the lagged residuals. This extends the Durbin-Watson test to higher-order autocorrelation and higher-order lags, providing a flexible diagnostic tool.
 
+## How It's Best Learned
+Run the test by hand once on a quarterly regression. Save the OLS residuals, regress them on the original regressors plus four lagged residuals, and compute n·R² from that auxiliary regression. With n = 100 and an auxiliary R² of 0.12, the statistic is 12, above the 5% χ²(4) critical value of about 9.49, so you reject. Then compare the result with the software's built-in test.
+
+## Common Misconceptions
+- Failing to reject with one lag rules out serial correlation. (Correlation can sit at higher lags, such as lag 4 in quarterly data, so the order tested should reflect the data frequency.)
+- A rejection shows that the errors follow an AR(p) process. (The test has the same form against AR(p) and MA(p) alternatives, and a rejection can also come from omitted dynamics in the main equation.)
+- The original regressors can be left out of the auxiliary regression. (Without them the test can be invalid when a regressor, such as a lagged dependent variable, is correlated with past errors.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ The Breusch-Godfrey test detects serial correlation of any order by regressing r
     - "Because the original regressors serve as instrumental variables for the lagged residuals"
     - "To ensure the auxiliary regression has the same degrees of freedom as the main model"
   answer: 1
-  explanation: "This is the key design feature that makes Breusch-Godfrey superior to Durbin-Watson. When the main model includes a lagged dependent variable (e.g., y_{t-1} as a regressor), the Durbin-Watson test is invalid because the residuals are mechanically correlated with this regressor. Including the original regressors in the auxiliary regression purges this mechanical dependence, allowing the test statistic to correctly reflect genuine serial correlation in the disturbances. Without this inclusion, the test would be biased in exactly the cases where serial correlation testing is most needed."
+  explanation: "This is the key design feature that makes Breusch-Godfrey superior to Durbin-Watson. When the main model includes a lagged dependent variable (e.g., y_{t-1} as a regressor), the Durbin-Watson test is invalid because this regressor is correlated with past errors. Including the original regressors in the auxiliary regression accounts for this dependence, allowing the test statistic to correctly reflect genuine serial correlation in the disturbances. Without this inclusion, the test would be biased in exactly the cases where serial correlation testing is most needed."
 
 - question: "A researcher runs the Durbin-Watson test on a quarterly time series model and fails to reject no serial correlation. They then run Breusch-Godfrey with p=4 and reject. What does this tell us?"
   type: multiple-choice
@@ -68,7 +76,7 @@ The Breusch-Godfrey test detects serial correlation of any order by regressing r
 - question: "What does rejecting the null hypothesis in a Breusch-Godfrey test tell you, and what are the two main remedies depending on the likely source of the serial correlation?"
   type: short-answer
   answer: "Rejection means at least one of the p lagged residual coefficients is significantly different from zero — the residuals carry predictable autocorrelation structure. The source diagnosis determines the remedy: if serial correlation reflects dynamic misspecification (the model's conditional mean is wrong), add lags of the dependent variable to the main equation. If it reflects pure disturbance autocorrelation (the DGP genuinely has correlated errors), use Newey-West HAC standard errors to produce valid inference without changing the point estimates."
-  explanation: "The distinction between a misspecified model and a correctly specified model with autocorrelated errors is crucial. Adding lags fixes the former by capturing dynamics erroneously left in the residuals. HAC standard errors fix inference for the latter without altering point estimates. Applying the wrong remedy — HAC when the true problem is omitted dynamics — produces consistent but potentially inefficient estimates and leaves the misspecification in place."
+  explanation: "The distinction between a misspecified model and a correctly specified model with autocorrelated errors is crucial. Adding lags fixes the former by capturing dynamics erroneously left in the residuals. HAC standard errors fix inference for the latter without altering point estimates. Applying the wrong remedy — HAC when the true problem is omitted dynamics — leaves the misspecification in place, and the point estimates can be inconsistent if the omitted lags are correlated with the included regressors."
 ```
 
 ## Explainer

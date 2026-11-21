@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Under the Gauss-Markov assumptions (linearity, zero-mean errors, homoskedasticity, no autocorrelation, no perfect multicollinearity), OLS is the Best Linear Unbiased Estimator (BLUE)—it has the smallest variance among all linear unbiased estimators. This fundamental result justifies OLS as the primary estimation method in applied econometrics.
 
+## How It's Best Learned
+Pit OLS against another linear unbiased estimator of the slope: the endpoints estimator (yₙ − y₁)/(xₙ − x₁), using the observations with the largest and smallest x. Simulate many samples under the Gauss-Markov assumptions and compare the spread of the two estimators. Then make the error variance grow with x and show that weighted least squares now beats OLS.
+
+## Common Misconceptions
+- The Gauss-Markov theorem requires normally distributed errors. (Normality is not one of its assumptions; it is needed for exact t and F distributions in small samples.)
+- BLUE means OLS has the lowest mean squared error of any estimator. (The comparison covers only linear unbiased estimators; a biased estimator such as ridge regression can have lower mean squared error.)
+- "Linear" means the fitted relationship must be a straight line in x. (It means the estimator is a linear function of the y values and the model is linear in its parameters, so regressors such as x² or log x are allowed.)
+
 ## Questions
 
 ```yaml

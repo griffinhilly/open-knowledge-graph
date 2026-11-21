@@ -21,7 +21,16 @@ status: validated
 # Pancreatic Acinar Enzyme Secretion
 
 ## Core Idea
-Pancreatic acinar cells release digestive enzymes (amylase, lipase, and protease zymogens) into the duodenum in response to cholecystokinin (CCK) and secretin, with enzyme composition adjusted to match meal macronutrient composition. These proteases and lipases are synthesized as inactive zymogens and activated in the small intestine to prevent autodigestion.
+Pancreatic acinar cells release digestive enzymes (amylase, lipase, and protease zymogens) into the duodenum in response to cholecystokinin (CCK) and secretin, with enzyme composition adjusted to match meal macronutrient composition. These proteases are synthesized as inactive zymogens and activated in the small intestine to prevent autodigestion.
+
+## How It's Best Learned
+Make a two-column table for acinar cells and duct cells. For each, list the product, the main hormone that drives it, the duodenal cell that releases that hormone, and the luminal trigger. Then send one fatty, acidic meal into the duodenum and say what each trigger releases. Finish by tracing the cascade from enterokinase to trypsin to the other zymogens, and mark where early activation would cause pancreatitis.
+
+## Common Misconceptions
+- The pancreas activates its proteases before releasing them. (The proteases leave the pancreas as inactive zymogens; enterokinase on the duodenal brush border starts their activation.)
+- Enterokinase activates each protease zymogen directly. (Enterokinase converts trypsinogen to trypsin, and trypsin then activates the other protease zymogens and more trypsinogen.)
+- Acinar cells make the bicarbonate in pancreatic juice along with the enzymes. (Duct cells secrete the bicarbonate-rich fluid, mainly in response to secretin; acinar cells make the enzymes.)
+- Pancreatic secretion starts only when food reaches the duodenum. (In the cephalic phase, vagal signals from the sight and smell of food start some secretion, though the intestinal phase drives most of it.)
 
 ## Questions
 

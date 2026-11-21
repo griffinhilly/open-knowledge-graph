@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Prediction intervals account for both uncertainty in parameter estimates and irreducible error variance, making them wider than confidence intervals for mean predictions. Choosing between prediction and confidence intervals depends on the task: use confidence intervals to estimate mean effects, prediction intervals to forecast individual outcomes.
 
+## How It's Best Learned
+Work one simple-regression case with the forecast variance formula s²[1 + 1/n + (x₀ − x̄)²/Σ(xᵢ − x̄)²]. Compute the interval at x₀ = x̄ and at a point far from x̄. Then compute the confidence interval for the mean, which drops the leading 1. Finally, double n in the formula to see which terms shrink and which one stays.
+
+## Common Misconceptions
+- With a big enough sample, a prediction interval becomes very narrow. (Parameter uncertainty shrinks with n, but the new observation's own error does not. A 95% interval approaches about ±1.96σ under normal errors.)
+- A 95% confidence interval for the mean shows where 95% of individual outcomes will fall. (It covers the average outcome at that X. Individual outcomes scatter around that average, which the prediction interval accounts for.)
+- A prediction interval has the same width at every X. (It widens as X moves away from the sample mean, because errors in the estimated slope matter more there.)
+- A wide prediction interval for an extrapolation covers all the risk. (The interval assumes the model is correct. Beyond the observed range, an unknown nonlinearity can make the true uncertainty larger.)
+
 ## Questions
 
 ```yaml

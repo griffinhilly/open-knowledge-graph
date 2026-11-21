@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Matching estimators (nearest neighbor, kernel, local polynomial) estimate treatment effects nonparametrically by comparing outcomes between treated and control units with similar covariates. These methods avoid functional form assumptions but require sufficient overlap in covariate distributions and careful choice of bandwidth or neighborhood size.
 
+## How It's Best Learned
+Work a small example by hand: five treated and eight control units, each with an age and an outcome. For each treated unit, find the control closest in age, take the outcome difference, and average the differences to get the ATT. Then redo it with kernel weights that fall as the age gap grows, and plot both groups' age histograms to check overlap.
+
+## Common Misconceptions
+- Matching is nonparametric, so it needs no identifying assumptions. (It drops functional form assumptions only. It still needs conditional independence given the matched covariates, and overlap between the groups.)
+- Matching on many covariates also removes bias from unobserved factors. (Matching balances only what is measured. An unobserved confounder such as motivation can still bias the estimate.)
+- A treated unit with no close control can be matched to the nearest one without harm. (When overlap fails, distant matches add bias. Dropping such units avoids that but changes the population the estimate describes.)
+
 ## Questions
 
 ```yaml

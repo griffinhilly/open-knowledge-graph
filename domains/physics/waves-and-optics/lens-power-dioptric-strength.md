@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Optical power P = 1/f (measured in diopters, D = m⁻¹) quantifies a lens's ability to converge or diverge light. A lens's focal length depends on its shape and refractive index: 1/f = (n-1)(1/R₁ - 1/R₂), connecting geometric and material properties.
 
+## How It's Best Learned
+Convert focal lengths to diopters and back: f = 0.5 m, 0.25 m and −0.4 m give +2, +4 and −2.5 D. Then put the +4 D and −2.5 D lenses in contact, add the powers to get +1.5 D, and check that 1/f = 1/f₁ + 1/f₂ gives the same f of about 0.67 m. Finish by reading the sphere value on an eyeglass prescription as a power in diopters.
+
+## Common Misconceptions
+- Diopters can be found from a focal length in centimeters. (A diopter is an inverse meter, so f must be in meters; f = 20 cm gives 5 D, not 0.05 D.)
+- Lens powers add for any two lenses. (Simple addition holds for thin lenses in contact; two thin lenses a distance d apart in air combine as P = P₁ + P₂ − dP₁P₂.)
+- A lens's power depends on its shape alone. (The lensmaker's equation includes the factor n − 1, so the same shape made from higher-index glass has more power.)
+- A minus prescription is a weak lens. (The sign says the lens diverges; its strength is the size of the number, so −4 D is as strong as +4 D.)
+
 ## Questions
 
 ```yaml

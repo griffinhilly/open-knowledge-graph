@@ -20,6 +20,9 @@ status: validated
 ## Core Idea
 When light travels from a denser to a less dense medium (e.g., glass to air), Snell's law predicts a refraction angle beyond 90° at large incidence angles. This is impossible, so instead total internal reflection occurs for incident angles exceeding the critical angle θ_c = arcsin(n₂/n₁). Optical fibers rely on TIR to guide light; the critical angle also explains why underwater objects appear to reflect light from below the water surface.
 
+## How It's Best Learned
+Tabulate sin θ₂ = 1.5 sin θ₁ for light going from glass into air at θ₁ = 20°, 30°, 40° and 42°. The values run 0.51, 0.75, 0.96 and then 1.004, which is impossible, so the critical angle sits near 41.8°. Then aim a laser through the curved side of an acrylic half-cylinder at the center of its flat face and rotate it until the refracted beam disappears.
+
 ## Common Misconceptions
 Total internal reflection requires light to travel from a denser to less dense medium—it does not occur for the opposite direction.
 

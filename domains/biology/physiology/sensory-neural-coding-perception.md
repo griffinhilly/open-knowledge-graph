@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Sensory receptors convert physical stimuli into electrical signals via transduction, with stimulus intensity encoded in firing rate and population coding. Sensory adaptation reduces responses to constant stimuli, allowing detection of changes. Different sensory pathways preserve different stimulus features and project to distinct cortical areas.
 
+## How It's Best Learned
+Sketch the spike trains of one skin afferent during a press held for several seconds. Draw a rapidly adapting and a slowly adapting receptor, each at a light and a firm press, so one figure shows rate coding and adaptation together. Then apply the labeled-line idea to three cases: pressing on a closed eye, a cochlear implant, and a phantom limb. Explain each sensation by which pathway is active.
+
+## Common Misconceptions
+- Each sensory nerve carries its own special kind of signal. (Action potentials look alike in every sensory nerve; the sensation depends on which pathway carries them.)
+- Every sensory receptor fires action potentials. (Some receptors, such as photoreceptors and cochlear hair cells, produce only graded receptor potentials and pass the signal to neurons that fire.)
+- Adaptation happens only in the brain, as a loss of attention. (Much adaptation starts in the receptor itself: a rapidly adapting receptor's firing drops during a held stimulus whether or not you attend to it.)
+- Firing rate rises in step with stimulus intensity over the whole range. (A neuron's rate levels off at high intensities, so the system also recruits more receptors, including ones with higher thresholds.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +72,7 @@ Sensory receptors convert physical stimuli into electrical signals via transduct
 - question: "Why does the sensation of clothing touching your skin disappear within minutes of putting it on, and what does this reveal about how the sensory system prioritizes information?"
   type: short-answer
   answer: "The disappearance of clothing sensation is sensory adaptation. The mechanoreceptors detecting the constant, unchanging pressure of fabric on skin are rapidly or slowly adapting receptors that progressively reduce their firing rate in response to a sustained, static stimulus. Because the stimulus is not changing, the nervous system treats it as low-priority background information and reduces the neural 'bandwidth' devoted to reporting it. This reveals that the sensory system is fundamentally a change-detection system, not a continuous monitoring system. Novelty and change — which are most likely to signal threats or opportunities requiring behavioral responses — are amplified, while constant, unchanging conditions are progressively filtered. The system maximizes information transmission by reporting what has changed, not what has always been."
-  explanation: "This principle extends beyond touch: you stop noticing background noise in a room after a few minutes, the smell of your own home within hours of arriving, and the weight of familiar objects within moments of holding them. All represent adaptation shifting neural resources toward new information. The clinical relevance: chronic pain adaptation failure (central sensitization) occurs when the normal adaptation mechanism is disrupted, causing constant stimuli to remain intensely perceived."
+  explanation: "This principle extends beyond touch: you stop noticing background noise in a room after a few minutes, the smell of your own home within hours of arriving, and the weight of familiar objects within moments of holding them. All represent adaptation shifting neural resources toward new information. The clinical relevance: in central sensitization, a feature of many chronic pain states, pain-processing neurons in the spinal cord and brain become more responsive, so ordinary or constant stimuli can be felt as intensely painful."
 ```
 
 ## Explainer

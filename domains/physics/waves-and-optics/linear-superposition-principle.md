@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 When multiple waves travel through the same region, their displacements add algebraically—a property valid only for small-amplitude waves in linear media. This linearity allows us to construct complex waveforms from sinusoidal components (Fourier analysis) and is the foundation of interference and diffraction phenomena.
 
+## How It's Best Learned
+Draw two identical, symmetric triangular pulses on a string, one upright and one inverted, heading toward each other. Sketch the string at four moments (apart, half overlapping, fully overlapping, apart again), adding displacements point by point. At full overlap the string is flat, yet both pulses re-emerge. A long spring stretched on the floor shows the same result.
+
+## Common Misconceptions
+- When two pulses cancel to a flat string, their energy is destroyed. (At that instant the string is still moving, so the energy is kinetic, and both pulses re-emerge.)
+- Waves bounce off each other when they meet, like colliding balls. (In a linear medium they pass through each other and leave unchanged.)
+- Superposition means adding intensities. (Displacements or fields add; intensity goes as the square of the total, so two equal in-phase waves give four times the intensity of one.)
+- Superposition holds for every wave. (It needs a linear medium; large-amplitude waves, such as breaking ocean waves or intense laser pulses in fibers, can violate it.)
+
 ## Questions
 
 ```yaml

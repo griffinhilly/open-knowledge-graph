@@ -21,7 +21,15 @@ status: validated
 # Fuzzy Regression Discontinuity Design
 
 ## Core Idea
-In fuzzy RDD, the probability of treatment jumps discontinuously at the threshold c*, but not from 0 to 1. The running variable serves as an instrument for treatment. The estimand is the LATE (Local Average Treatment Effect) for units near the cutoff whose treatment status is affected by the discontinuity.
+In fuzzy RDD, the probability of treatment jumps discontinuously at the threshold c*, but not from 0 to 1. The threshold-crossing indicator serves as an instrument for treatment, with the running variable as a control. The estimand is the LATE (Local Average Treatment Effect) for units near the cutoff whose treatment status is affected by the discontinuity.
+
+## How It's Best Learned
+Draw two binned plots against the running variable, one for the treatment rate and one for the outcome, and read off both jumps. If take-up jumps from 5% to 80% and the outcome jumps by 6 percentage points, the estimate is 0.06/0.75 = 0.08 for compliers. Then run two-stage least squares on the same data with an above-cutoff dummy as the instrument. With the same bandwidth and controls, it reproduces the ratio.
+
+## Common Misconceptions
+- Comparing treated and untreated units close to the cutoff gives the treatment effect. (On each side, take-up is a choice and is confounded; only the jump created by the threshold is as good as random.)
+- A first-stage jump that is statistically significant is strong enough. (When the jump in treatment probability is small, the ratio divides by a number near zero, so the estimate becomes very noisy and weak-instrument problems appear.)
+- Because fuzzy RDD uses IV, manipulation of the running variable matters less. (Sorting around the cutoff still breaks the comparison, so density tests and covariate balance checks matter as much as in sharp RDD.)
 
 ## Questions
 
@@ -66,7 +74,7 @@ In fuzzy RDD, the probability of treatment jumps discontinuously at the threshol
 
 From your study of sharp RDD, you know the basic idea: if assignment to treatment is determined by whether a running variable crosses a threshold, units just below and just above the cutoff are nearly identical, making the discontinuity a natural experiment. The clean assumption in sharp RDD is that every unit above the threshold receives treatment and every unit below does not — the assignment rule is perfectly enforced. But in many real applications, the threshold only *changes the probability* of treatment — some units above it don't receive treatment, and some below it do. This is the **fuzzy RDD** setting.
 
-The classic example is a scholarship program that automatically sends an eligibility letter to students scoring above a test cutoff. Most students who receive the letter take up the scholarship, but some don't bother, and a few below the cutoff receive it through discretionary decisions by administrators. The running variable (test score) no longer perfectly determines treatment — it only shifts the probability. Near the cutoff, you observe a jump in the fraction treated, but not from 0 to 1. Graphically, if you plot treatment takeup against the running variable, you see a discontinuous *jump* at the threshold, but the treatment probability remains strictly between 0 and 1 on both sides.
+The classic example is a scholarship program that automatically sends an eligibility letter to students scoring above a test cutoff. Most students who receive the letter take up the scholarship, but some don't bother, and a few below the cutoff receive it through discretionary decisions by administrators. The running variable (test score) no longer perfectly determines treatment — it only shifts the probability. Near the cutoff, you observe a jump in the fraction treated, but not from 0 to 1. Graphically, if you plot treatment takeup against the running variable, you see a discontinuous *jump* at the threshold, but the treatment probability stays strictly between 0 and 1 on at least one side.
 
 Here is where your knowledge of **instrumental variables** becomes essential. Being just above versus just below the cutoff serves as an instrument for actual treatment receipt. Think through the IV conditions: (1) **Relevance**: crossing the threshold increases the probability of treatment — this is the first stage, and it is directly visible as the jump in treatment rate. (2) **Exclusion**: being just above the cutoff only affects outcomes through its effect on treatment take-up, not through any direct channel. The local nature of RDD — comparing only units very close to the cutoff — makes this exclusion assumption far more credible than in a typical IV setup, because units just above and just below are nearly identical in all other respects.
 

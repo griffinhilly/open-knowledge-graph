@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Glomerular filtration begins with ultrafiltration of plasma across the three-layer glomerular filtration barrier (fenestrated endothelium, basement membrane, and podocyte slit diaphragms), driven by the Starling pressure gradient and determined by glomerular filtration rate (GFR, ~120 mL/min). Regulation of afferent and efferent arteriolar resistance adjusts GFR to maintain body fluid composition.
 
+## How It's Best Learned
+Work the net filtration pressure with typical values: 55 − 15 − 30 = 10 mmHg. Then change one value at a time and predict GFR. Afferent constriction that drops glomerular pressure to 50 halves the net pressure to 5. A blocked ureter that raises Bowman's capsule pressure to 25 brings it to 0. Moderate efferent constriction raises glomerular pressure and so raises net pressure.
+
+## Common Misconceptions
+- Constricting either arteriole lowers GFR. (Moderate efferent constriction raises glomerular pressure and GFR. Afferent constriction and severe efferent constriction lower it.)
+- The filtrate is basically urine. (About 180 L of filtrate forms each day, but urine output is typically 1–2 L. The tubules reabsorb about 99% of the filtered water.)
+- Only waste products are filtered. (Glucose, amino acids, salts and water pass into the filtrate at about their plasma concentrations. The tubules then reclaim what the body needs.)
+- GFR rises and falls in step with blood pressure. (Autoregulation keeps GFR fairly constant across a wide range of mean arterial pressure, roughly 80–180 mmHg.)
+
 ## Questions
 
 ```yaml

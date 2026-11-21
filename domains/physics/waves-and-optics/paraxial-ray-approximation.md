@@ -22,10 +22,18 @@ status: validated
 ## Core Idea
 The paraxial approximation assumes rays travel at small angles to the optical axis (θ ≈ sin θ ≈ tan θ). This simplification yields linear relationships between object distance, image distance, and focal length, making lens and mirror equations tractable. Non-paraxial rays produce spherical aberration.
 
+## How It's Best Learned
+Tabulate sin θ and tan θ against θ: the errors stay under 0.5% at 0.1 rad but reach about 4% and 9% at 0.5 rad. Then trace parallel rays exactly off a concave mirror with R = 20 cm. A ray at height 2 cm crosses the axis 9.95 cm from the mirror, near f = R/2 = 10 cm, while a ray at height 10 cm crosses at about 8.45 cm.
+
+## Common Misconceptions
+- Paraxial rays are rays parallel to the axis. (Paraxial rays stay close to the axis and make small angles with it; they need not be parallel.)
+- The lens and mirror equations are exact for every ray. (They hold in the paraxial limit; rays far from the axis of a spherical surface focus at a different distance, which is spherical aberration.)
+- There is a fixed angle below which a ray is paraxial. (How small is small enough depends on the accuracy needed; the error in sin θ ≈ θ is about θ³/6, so it grows quickly with angle.)
+
 ## Questions
 
 ```yaml
-- question: "A photographer shoots wide-open (large aperture), and the center of the image is sharp but the edges are blurry. Which phenomenon best explains this?"
+- question: "A photographer shoots wide-open (large aperture), and the whole image, even its center, is slightly soft; stopping down makes it sharp. Which phenomenon best explains this?"
   type: multiple-choice
   options:
     - "Diffraction, because the aperture is too small to resolve edge detail"
@@ -33,7 +41,7 @@ The paraxial approximation assumes rays travel at small angles to the optical ax
     - "Chromatic aberration, because different wavelengths bend differently at the lens edge"
     - "Vignetting, because the lens blocks light at steep angles"
   answer: 1
-  explanation: "Wide aperture means more light passes through the outer portions of the lens, where rays strike at steeper angles. These marginal rays are non-paraxial: the approximation sin θ ≈ θ breaks down, so they refract more strongly than paraxial rays and focus at a shorter distance. The result is that the image plane satisfying the paraxial thin-lens equation is sharp for center rays but blurry for edge rays — spherical aberration. This is exactly why professional lenses use aspherical elements: to satisfy the exact focusing condition for marginal rays without relying on the paraxial assumption."
+  explanation: "Wide aperture means more light passes through the outer portions of the lens, where rays strike at steeper angles. These marginal rays are non-paraxial: the approximation sin θ ≈ θ breaks down, so they refract more strongly than paraxial rays and focus at a shorter distance. The result is that at the image plane given by the paraxial thin-lens equation, rays through the center of the lens focus while rays through its edge arrive spread out, blurring every image point, including the center of the frame — spherical aberration. This is exactly why professional lenses use aspherical elements: to satisfy the exact focusing condition for marginal rays without relying on the paraxial assumption."
 
 - question: "Why does the paraxial approximation make lens and mirror optics analytically tractable in a way that full trigonometric ray tracing does not?"
   type: multiple-choice

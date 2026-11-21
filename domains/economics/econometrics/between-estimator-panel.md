@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The random effects estimator assumes unobserved heterogeneity is uncorrelated with regressors, treating the unit-specific effect as random. When this orthogonality condition holds, random effects is more efficient than fixed effects because it exploits both within-unit and between-unit variation; the between estimator uses only cross-sectional variation.
 
+## How It's Best Learned
+Build a tiny panel of three firms over three years by hand. Average each firm's y and x and run OLS on the three averages to get the between estimate. Then demean within each firm and run OLS on the deviations to get the within estimate. Comparing the two slopes shows which kind of variation each one uses and where random effects sits between them.
+
+## Common Misconceptions
+- Averaging over time removes the unobserved unit effect from the between estimator. (The unit effect αᵢ stays in each unit's average error, so the between estimator is inconsistent whenever αᵢ is correlated with the regressors.)
+- "Random effects" means each unit has its own random slope. (In the standard model the random part is the unit intercept αᵢ, treated as a draw from a distribution; the slopes are common to all units.)
+- The between estimator uses all NT observations. (It collapses each unit to one row of averages, so it runs on N data points.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Chow test detects whether regression coefficients differ across two subperiods by comparing the sum of squared residuals from pooled versus separate regressions for each period. When the break date is unknown, CUSUM and Quandt-Andrews tests search across possible dates to identify break points.
 
+## How It's Best Learned
+Compute one Chow statistic by hand: F = [(RSS_pooled − RSS₁ − RSS₂)/k] / [(RSS₁ + RSS₂)/(n − 2k)], with k parameters per regression. With n = 60, k = 2, RSS_pooled = 150 and RSS₁ + RSS₂ = 120, F = 15/2.14 ≈ 7.0, well above the 5% critical value of about 3.16. Then rerun it as a regression with a period dummy and its interactions with each regressor.
+
+## Common Misconceptions
+- The Chow test works only for time periods. (The same test compares any two groups, such as men and women in a wage equation.)
+- Failing to reject proves the relationship is stable. (With short subperiods the test has low power, and a break at a date other than the one tested can go undetected.)
+- The Chow test stays valid when the error variance differs between the two periods. (The standard F version assumes equal error variances, so with a variance shift a heteroskedasticity-robust Wald version is safer.)
+
 ## Questions
 
 ```yaml

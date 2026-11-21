@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Glomerular filtration rate (GFR) is driven by net filtration pressure—the balance of hydrostatic pressure in the glomerulus and oncotic pressure in both the glomerulus and Bowman's space. Autoregulation maintains constant GFR despite blood pressure changes via myogenic and tubuloglomerular feedback mechanisms. Changes in GFR must be matched by reabsorption or excretion to maintain fluid balance.
 
+## How It's Best Learned
+Compute net filtration pressure at both ends of a glomerular capillary: 55 − 30 − 15 = 10 mmHg at the afferent end, and 55 − 35 − 15 = 5 mmHg once oncotic pressure has risen to 35. Sketch the falling line between them, heading toward filtration equilibrium. Then draw tubuloglomerular feedback as a flowchart and run it once for a rise and once for a fall in GFR.
+
+## Common Misconceptions
+- Net filtration pressure is the same along the whole glomerular capillary. (It falls as filtration concentrates plasma proteins and raises oncotic pressure, and it may approach zero near the efferent end.)
+- The macula densa senses blood pressure. (It senses NaCl delivery in the tubular fluid. Pressure in the afferent arteriole is sensed by stretch of the arteriole's own wall, which drives the myogenic response.)
+- A normal serum creatinine means a normal GFR. (Creatinine also depends on muscle mass, and its normal range is wide. GFR can fall a great deal before creatinine leaves that range, especially in people with little muscle.)
+
 ## Questions
 
 ```yaml

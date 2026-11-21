@@ -19,7 +19,15 @@ status: validated
 # Cross-Validation and Out-of-Sample Model Evaluation
 
 ## Core Idea
-K-fold and leave-one-out cross-validation assess out-of-sample predictive performance by iteratively holding out data, fitting on the remainder, and testing on the holdout. This prevents overfitting and provides honest estimates of generalization error.
+K-fold and leave-one-out cross-validation assess out-of-sample predictive performance by iteratively holding out data, fitting on the remainder, and testing on the holdout. This detects overfitting and provides honest estimates of generalization error.
+
+## How It's Best Learned
+Fit polynomials of degree 1 through 8 to one dataset and plot two curves against degree: training mean squared error and 5-fold cross-validation error. Training error never rises with degree, since each model nests the one before, while the CV error usually bottoms out and then rises. Coding the fold loop yourself once, before using a library function, makes clear which data each fit is allowed to see.
+
+## Common Misconceptions
+- Random k-fold splits work fine for time series. (Shuffling lets the model train on later observations to predict earlier ones; time-series work uses rolling or expanding windows that train only on the past.)
+- The cross-validation error of the winning model is a fair estimate of its future error. (When CV picks the best of many models, the minimum is optimistic; an untouched test set or nested CV gives a fairer estimate.)
+- Choosing predictors on the full dataset and then cross-validating is fine. (Selection that uses the outcome leaks information from the held-out folds, so it must be repeated inside each fold.)
 
 ## Questions
 

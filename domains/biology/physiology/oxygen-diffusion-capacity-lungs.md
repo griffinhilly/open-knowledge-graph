@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Oxygen diffusion across the alveolar-capillary membrane depends on diffusing capacity (DLCO), which incorporates the alveolar surface area, membrane thickness, and diffusion coefficient of oxygen. Diseases causing alveolar thickening (fibrosis) or surface area loss (emphysema) impair diffusion and cause hypoxemia, particularly during exercise.
 
+## How It's Best Learned
+Plot capillary PO₂ against time spent in the capillary, rising from about 40 mmHg at entry toward the alveolar value near 100 mmHg. Draw a normal curve that levels off by about 0.25 s and a fibrosis curve that rises more slowly. Mark the transit times at rest (0.75 s) and in heavy exercise (0.25 s). Then read off which blood leaves the capillary short of equilibrium.
+
+## Common Misconceptions
+- A low DLCO means the lungs cannot move air in and out. (DLCO measures gas transfer across the alveolar-capillary membrane; airflow obstruction is measured with spirometry.)
+- Blood needs its whole trip through the capillary to pick up oxygen. (At rest, blood equilibrates in about a third of the transit time, which leaves a reserve for exercise.)
+- A normal resting oxygen saturation shows that diffusion is normal. (The diffusion reserve can hide early fibrosis at rest; the deficit often appears only when exercise shortens transit time.)
+- Emphysema and fibrosis lower DLCO by the same mechanism. (Fibrosis thickens the membrane; emphysema destroys alveolar walls and removes surface area.)
+
 ## Questions
 
 ```yaml

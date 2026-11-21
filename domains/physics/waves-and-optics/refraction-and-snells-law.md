@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Refraction occurs when a wave crosses an interface between two media with different wave speeds, causing the wave to bend. Snell's law relates incident and refracted angles: n₁ sin θ₁ = n₂ sin θ₂, where n is the refractive index of each medium. Refraction happens because the wave slows down (or speeds up), changing its direction while maintaining frequency.
 
+## How It's Best Learned
+Trace a beam through a rectangular glass block on paper. Mark where it enters and leaves, draw normals at both faces, and measure θ₁ and θ₂ for three entry angles. Compute sin θ₁ / sin θ₂ each time: it should come out near 1.5 for every angle, while θ₁/θ₂ drifts, and the exit beam runs parallel to the entry beam.
+
+## Common Misconceptions
+- Light changes frequency when it enters glass, because its speed changes. (The frequency stays fixed and the wavelength shortens instead.)
+- Light bends toward the normal at every boundary. (It bends toward the normal going into a higher index and away from it going into a lower index.)
+- A ray that meets the boundary along the normal still bends. (At θ₁ = 0, Snell's law gives θ₂ = 0, so the ray passes straight through, though it still changes speed.)
+- The ratio of the two angles is constant. (The ratio of their sines is constant; the ratio of the angles changes, noticeably at large angles.)
+
 ## Questions
 
 ```yaml

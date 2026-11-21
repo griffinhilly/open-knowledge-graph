@@ -24,6 +24,11 @@ Round-Robin scheduling allocates each process a fixed time quantum, then moves i
 ## How It's Best Learned
 Trace through RR scheduling with different time quanta to observe context switches and measure turnaround time and response time changes.
 
+## Common Misconceptions
+- Round robin gives every process the same share of CPU time. (It gives each process at most one quantum per turn. A process that blocks for I/O before its quantum ends gives up the rest of that turn, so I/O-bound processes often get less CPU time than CPU-bound ones.)
+- A process holds the CPU for its full quantum. (If its burst ends early, it releases the CPU and the next process starts at once; in the example, P2 finishes at 7 ms after using 3 ms of its 4 ms quantum.)
+- Round robin gives the lowest average turnaround time. (It improves response time, but when jobs have similar lengths it can make average turnaround worse than FCFS, because every job finishes near the end.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +50,7 @@ Trace through RR scheduling with different time quanta to observe context switch
     - "Performance is unchanged because every process still gets the same total CPU time"
     - "The system behaves more like FCFS because context switches become rare"
   answer: 1
-  explanation: "With a 1ms quantum, every process gets a turn very quickly — response time (time to first CPU access) drops dramatically. But each context switch incurs overhead: saving and restoring registers, cache flushing, scheduler overhead. With a 1ms quantum, the system might spend half its CPU time on context switching rather than actual computation, reducing throughput. The quantum must be large enough to amortize context-switch cost while small enough to maintain responsiveness — typically 10–100ms in practice."
+  explanation: "With a 1ms quantum, every process gets a turn very quickly — response time (time to first CPU access) drops dramatically. But each context switch incurs overhead: saving and restoring registers, cache and TLB misses after the switch, scheduler overhead. With a 1ms quantum, the system might spend half its CPU time on context switching rather than actual computation, reducing throughput. The quantum must be large enough to amortize context-switch cost while small enough to maintain responsiveness — typically 10–100ms in practice."
 
 - question: "Round-Robin scheduling guarantees that every process in the ready queue will eventually receive CPU time, regardless of how long any individual process runs."
   type: true-false
@@ -69,6 +74,6 @@ From your study of CPU scheduling basics, you know that the operating system mus
 
 Imagine a group of students sharing one computer in a lab. Under FCFS, whoever sits down first uses it until they are done — even if they need three hours and someone else needs thirty seconds. Under Round-Robin, a timer goes off every, say, ten minutes, and the current user must get up and go to the back of the line. Everyone gets regular access, and no one waits too long for their first turn. This is why RR is the foundation of **time-sharing systems** — it guarantees responsiveness by ensuring every process gets CPU time at regular intervals.
 
-The critical design choice is the **quantum size**. If the quantum is very small (say, 1 millisecond), every process gets a turn almost immediately — response time is excellent. But each context switch costs time: the OS must save the current process's registers, update its state, load the next process's context, and flush caches. With a tiny quantum, you spend more time switching than computing. If the quantum is very large (say, 10 seconds), context switches are rare, but the system starts behaving like FCFS — a process runs for so long that others wait excessively. The sweet spot is typically 10–100 milliseconds: long enough to amortize the context-switch overhead, short enough that users perceive the system as concurrent.
+The critical design choice is the **quantum size**. If the quantum is very small (say, 1 millisecond), every process gets a turn almost immediately — response time is excellent. But each context switch costs time: the OS must save the current process's registers, update its state, load the next process's context, and then refill caches and the TLB as the new process runs. With a tiny quantum, you spend more time switching than computing. If the quantum is very large (say, 10 seconds), context switches are rare, but the system starts behaving like FCFS — a process runs for so long that others wait excessively. The sweet spot is typically 10–100 milliseconds: long enough to amortize the context-switch overhead, short enough that users perceive the system as concurrent.
 
 Consider a concrete example: three processes P1, P2, and P3 arrive at time 0 with burst times of 24, 3, and 3 milliseconds, and the quantum is 4ms. P1 runs for 4ms, then yields. P2 runs for 3ms and finishes (it needed less than a full quantum). P3 runs for 3ms and finishes. P1 gets the CPU back and runs its remaining 20ms in five more quanta. Under FCFS, P2 and P3 would have waited 24ms and 27ms respectively. Under RR, P2 finished at 7ms and P3 at 10ms — dramatically better response times for the short jobs, at the cost of P1 taking slightly longer overall due to context switches.

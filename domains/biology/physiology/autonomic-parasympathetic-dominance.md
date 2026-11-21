@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The autonomic nervous system operates as a balanced, dual-control system with sympathetic activation promoting 'fight-or-flight' and parasympathetic promoting 'rest-and-digest.' In resting conditions, the parasympathetic tone dominates via vagal control of heart rate and gastrointestinal function. Dynamic balance between these systems maintains homeostasis and allows rapid adaptation to changing demands.
 
+## How It's Best Learned
+Use drug-blockade numbers to measure each branch. Resting heart rate is about 70 bpm, atropine raises it to near 100, and a beta-blocker lowers it only slightly. From these, estimate the size of the vagal brake (about 30 bpm) and of the resting sympathetic push (small). Then sort organs by which division sets their resting tone: the SA node and gut, compared with most arterioles and sweat glands.
+
+## Common Misconceptions
+- At rest one division is on and the other is off. (Both divisions fire tonically at the same time. The organ's state reflects the balance between them.)
+- At the start of exercise, the heart speeds up mainly because the sympathetic system switches on. (In the first seconds, heart rate rises mostly through vagal withdrawal. Sympathetic drive adds more at higher intensities.)
+- Parasympathetic dominance at rest applies to every organ. (Most blood vessels and sweat glands receive sympathetic fibers only, so their resting tone is set by sympathetic activity.)
+
 ## Questions
 
 ```yaml

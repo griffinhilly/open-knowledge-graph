@@ -19,7 +19,10 @@ status: validated
 # Process Termination and Resource Cleanup
 
 ## Core Idea
-Processes terminate via exit() system call or signal delivery. The OS transitions the process to zombie state until the parent reaps it via waitpid(). Resource cleanup includes freeing memory, closing file descriptors, and notifying child processes. Proper cleanup prevents resource leaks and zombie accumulation.
+Processes terminate via exit() system call or signal delivery. The OS transitions the process to zombie state until the parent reaps it via waitpid(). Resource cleanup includes freeing memory, closing file descriptors, notifying the parent (SIGCHLD), and reparenting any children. Proper cleanup prevents resource leaks and zombie accumulation.
+
+## How It's Best Learned
+Write a C program whose child calls `exit(7)` while the parent sleeps 30 seconds before calling `waitpid()`. During the sleep, run `ps -o pid,ppid,stat,cmd` and find the child in state Z; after the reap, check that it is gone and print `WEXITSTATUS(status)`. Then reverse the timing so the parent exits first, and watch the sleeping child's PPID change to 1 or to a subreaper.
 
 ## Common Misconceptions
 Calling exit() immediately frees all resources (some remain in zombie state until reaped). Orphan processes are killed (they are reparented to init/systemd, not killed).

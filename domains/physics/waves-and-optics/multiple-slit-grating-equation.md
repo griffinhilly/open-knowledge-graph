@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 A diffraction grating with spacing d between slits produces sharp bright fringes at angles satisfying d sin(θ) = nλ (grating equation). Each order n shows a different color for white light (spectrum), making gratings powerful tools for spectroscopy. Gratings achieve higher resolution than double slits because many slits interfere simultaneously.
 
+## How It's Best Learned
+Work a 600 lines/mm grating: d ≈ 1.67 μm, so first-order blue light (450 nm) appears near 15.7° and red (650 nm) near 23.0°. Then draw phasors with a 45° phase step between neighbors. Two phasors still sum to about 92% of their peak amplitude, while eight close into an octagon and sum to zero. This is why more slits give narrower maxima.
+
+## Common Misconceptions
+- More slits move the bright fringes to new angles. (The maxima stay where d sin θ = nλ puts them; more slits make them narrower and brighter.)
+- The central maximum of a grating shows a spectrum too. (At n = 0 every wavelength meets the condition at θ = 0, so the central maximum stays white.)
+- A grating with more lines per millimeter shows more orders. (More lines per millimeter means smaller d, which sends each order to a larger angle and leaves fewer orders below 90°.)
+- A grating spreads colors in the same order as a prism, with violet bent most. (In a grating the longer wavelength goes to the larger angle, so red lies farther out in each order; in a glass prism violet is deviated most.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ A diffraction grating with spacing d between slits produces sharp bright fringes
 - question: "The maximum diffraction order observable from a grating is limited by the condition that sin(θ) ≤ 1, so higher orders simply cannot exist at any angle."
   type: true-false
   answer: true
-  explanation: "The grating equation gives sin(θ) = nλ/d. Since sin(θ) cannot physically exceed 1 (a beam diffracted past 90° would travel backward through the grating), the maximum observable order is n_max = floor(d/λ). For example, a grating with d = 2.0 μm illuminated by λ = 500 nm (d/λ = 4) can show at most orders 0, ±1, ±2, ±3 — order ±4 would require sin(θ) = 4·500/2000 = 1.0 exactly (grazing, impractical), and order ±5 would require sin(θ) = 1.25, which is impossible. No amount of grating size or intensity can make higher orders appear."
+  explanation: "The grating equation gives sin(θ) = nλ/d. Since sin(θ) cannot physically exceed 1 (a beam diffracted past 90° would travel backward through the grating), the maximum observable order is n_max = floor(d/λ), or one less when d/λ is a whole number, since that order would leave at exactly 90°. For example, a grating with d = 2.0 μm illuminated by λ = 500 nm (d/λ = 4) can show at most orders 0, ±1, ±2, ±3 — order ±4 would require sin(θ) = 4·500/2000 = 1.0 exactly (grazing, impractical), and order ±5 would require sin(θ) = 1.25, which is impossible. No amount of grating size or intensity can make higher orders appear."
 
 - question: "The diffraction grating equation d sin(θ) = nλ is a different physical condition from the double-slit constructive interference condition, generalized to many slits."
   type: true-false

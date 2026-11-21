@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Poisson regression models count outcomes by linking the conditional mean to covariates, with the constraint that mean equals variance. Negative binomial relaxes this restriction, allowing overdispersion when variance exceeds the mean.
 
+## How It's Best Learned
+Start with coefficient reading: if β = 0.10 on a regressor, a one-unit increase multiplies the expected count by exp(0.10) ≈ 1.105, about 10.5% more. Next, compare the sample mean and variance of a real count variable, such as doctor visits. Then fit Poisson and negative binomial models to the same data and compare their coefficients and standard errors side by side.
+
+## Common Misconceptions
+- Poisson regression gives consistent coefficients only if the outcome is truly Poisson distributed. (The coefficients stay consistent when the conditional mean exp(Xβ) is correctly specified, even with overdispersion; it is the default standard errors that go wrong.)
+- The coefficient β is the change in the count from a one-unit increase in x. (It is the change in the log of the expected count, so the effect on the count itself depends on the level: ∂E[y|x]/∂x = β·exp(Xβ).)
+- A dataset with many zeros needs a zero-inflated model. (Poisson and negative binomial models with low means can produce many zeros; zeros are excessive only relative to what the fitted model predicts.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ The Poisson model imposes one distinctive restriction: the mean equals the varia
 
 **Negative binomial regression** relaxes equidispersion by introducing an extra dispersion parameter α. When α = 0, the negative binomial collapses to Poisson — you can formally test this restriction. The NB model can be derived by treating each observation as drawn from a Poisson distribution whose own mean varies across individuals according to a gamma distribution. The intuition is that individuals have unobserved heterogeneity in their base rate of the count outcome, and this unobserved variation inflates the variance. In practice, testing whether the negative binomial significantly improves on Poisson is one of the first diagnostics to run on any count dataset.
 
-A further extension worth knowing is the **zero-inflated** count model, which handles data with far more zeros than any Poisson or negative binomial distribution can accommodate. This arises when zeros come from two distinct processes — for example, lifelong non-smokers who can never have a smoking-related diagnosis, versus smokers who happen to have zero incidents this period. Zero-inflated models combine a binary component (is the outcome structurally zero?) with a count component (given non-zero, how many?), letting each process have its own covariates.
+A further extension worth knowing is the **zero-inflated** count model, which handles data with far more zeros than any Poisson or negative binomial distribution can accommodate. This arises when zeros come from two distinct processes — for example, lifelong non-smokers who can never have a smoking-related diagnosis, versus smokers who happen to have zero incidents this period. Zero-inflated models combine a binary component (is the outcome structurally zero?) with a count component (for units not structurally zero, how many? — this part can still produce zeros), letting each process have its own covariates.

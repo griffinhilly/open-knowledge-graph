@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The small intestine's brush border epithelium displays numerous enzymes (disaccharidases like lactase and sucrase, amino-peptidases, and phosphatases) that complete the hydrolysis of carbohydrates and proteins into absorbable monosaccharides and amino acids. This anatomical arrangement couples digestion to active absorption, minimizing nutrient loss.
 
+## How It's Best Learned
+Make a table with one row per dietary sugar or protein. List what pancreatic enzymes leave behind, which brush border enzyme finishes the job, the products, and the transporter that takes them up. Then run lactose intolerance through the table. Remove lactase, follow the intact lactose to the colon, and note the osmotic water pull and the bacterial gas.
+
+## Common Misconceptions
+- Pancreatic enzymes finish digestion, and the intestinal lining only absorbs. (Pancreatic amylase and proteases leave disaccharides, oligosaccharides, and peptides; enzymes on the brush border finish the hydrolysis.)
+- Lactose intolerance is an allergy to milk. (Lactose intolerance is low lactase activity, so lactose stays in the lumen; milk allergy is an immune reaction to milk proteins.)
+- Brush border enzymes are secreted into the intestinal juice. (They are anchored in the microvillar membrane of enterocytes, so their products form right beside the transporters.)
+- Proteins must be broken down to single amino acids before they can be absorbed. (Enterocytes also take up di- and tripeptides through PepT1, and peptidases inside the cell split most of them into amino acids.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 GMM exploits moment conditions E[f(Yᵢ, θ)] = 0 to estimate θ by minimizing a quadratic form in sample moments. It generalizes OLS, IV, and MLE; yields efficient estimators when moment conditions are correctly specified. The Hansen J-test checks overidentification.
 
+## How It's Best Learned
+Start with a one-parameter, two-moment toy problem. For Poisson data with mean λ, both E[y − λ] = 0 and E[(y − λ)² − λ] = 0 hold, but in a sample the two moments point to different values of λ. Minimize g'Wg first with the identity matrix and then with the optimal weighting matrix, and compute J. Repeat with overdispersed data and watch J grow as the second moment fails.
+
+## Common Misconceptions
+- GMM requires assuming a full distribution for the data, as maximum likelihood does. (GMM uses only the stated moment conditions, which is why it stays valid when the rest of the distribution is unknown.)
+- Adding more moment conditions always improves the estimate. (Each added moment must be valid, or the estimator becomes inconsistent, and many weak moments add finite-sample bias.)
+- Two-step GMM is better than one-step in any sample. (Its efficiency gain is asymptotic; with many moments and a modest sample, the estimated weighting matrix is noisy and two-step standard errors can be too small without a finite-sample correction.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +72,7 @@ GMM exploits moment conditions E[f(Yᵢ, θ)] = 0 to estimate θ by minimizing a
 
 - question: "Why does having more moment conditions than parameters in GMM create both an opportunity and a testable restriction, and how does the Hansen J-test exploit the latter?"
   type: short-answer
-  answer: "Opportunity: each additional valid moment condition contains information about θ that can improve estimation precision. By choosing the weighting matrix to exploit the most informative moments, the researcher achieves greater efficiency than any just-identified estimator. Testable restriction: if the model is correctly specified, all moment conditions should hold simultaneously — but with more conditions than parameters, there is no θ that sets all sample moments to exactly zero. At the GMM optimum, the weighted residual g(θ̂)'Ŵg(θ̂) is small but nonzero. The Hansen J-statistic scales this residual by the sample size: nJ ~ χ²(q) under the null of correct specification, where q = (number of moment conditions) - (number of parameters). A large J indicates the moment conditions are in systematic conflict with each other, signaling that at least one is misspecified."
+  answer: "Opportunity: each additional valid moment condition contains information about θ that can improve estimation precision. By choosing the weighting matrix to exploit the most informative moments, the researcher achieves greater efficiency than any just-identified estimator. Testable restriction: if the model is correctly specified, all moment conditions should hold simultaneously — but with more conditions than parameters, there is no θ that sets all sample moments to exactly zero. At the GMM optimum, the weighted residual g(θ̂)'Ŵg(θ̂) is small but nonzero. The Hansen J-statistic scales this residual by the sample size: J = n·g(θ̂)'Ŵg(θ̂) ~ χ²(q) under the null of correct specification, where q = (number of moment conditions) - (number of parameters). A large J indicates the moment conditions are in systematic conflict with each other, signaling that at least one is misspecified."
   explanation: "The J-test is the overidentification test: it asks whether the 'extra' moment conditions, beyond what is needed for identification, are consistent with the same θ. Passing provides some evidence of instrument validity; failing is diagnostic of misspecification. Importantly, the J-test cannot detect if all instruments are invalid in the same direction — it only detects internal inconsistency among the moment conditions."
 ```
 

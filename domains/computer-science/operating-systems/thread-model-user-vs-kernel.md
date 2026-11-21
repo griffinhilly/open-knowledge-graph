@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Threads are lightweight execution units sharing an address space within a process. User-level threads are scheduled by user-space libraries, reducing kernel overhead but limiting parallelism to one thread per process. Kernel threads are scheduled by the OS, enabling true parallelism. Hybrid models (M:N) attempt to balance overhead and parallelism.
 
+## How It's Best Learned
+Draw the many-to-one, one-to-one and many-to-many models, each with user threads, kernel threads and four CPU cores. On each drawing, trace two events: one thread calls a blocking `read()`, and four threads are ready at once. Mark which threads can still run. Then on Linux, start a program with several pthreads and list them with `ps -eLf` or `ls /proc/<pid>/task` to see a kernel thread ID for each.
+
+## Common Misconceptions
+- User-level threads are faster than kernel threads in every way. (Creating and switching them is cheaper, but in the many-to-one model they cannot run in parallel on several cores, and one blocking call can stop them all.)
+- Concurrency and parallelism mean the same thing. (Concurrency means tasks overlap in time, possibly by taking turns on one core. Parallelism means they run at the same instant on different cores. Many-to-one threads give the first but not the second.)
+- A kernel-level thread is a thread that runs inside the kernel. (In this model, a kernel-level thread is one the kernel knows about and schedules, and it usually runs ordinary user code. Linux also uses "kernel thread" for tasks that run in kernel mode alone, which is a different idea.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ Threads are lightweight execution units sharing an address space within a proces
     - "The OS moves them to a different process so they can continue running"
     - "They automatically migrate to kernel threads to bypass the blocking issue"
   answer: 1
-  explanation: "This is the critical flaw of user-level threads: the OS doesn't know they exist. When one user-level thread makes a blocking system call, the OS blocks the entire process — it cannot know other threads want to run because they are invisible to the kernel. The user-space library has no way to intercept a blocking kernel call and schedule another thread instead. This makes user-level threads unsuitable for I/O-bound applications despite their low scheduling overhead."
+  explanation: "This is the critical flaw of user-level threads: the OS doesn't know they exist. When one user-level thread makes a blocking system call, the OS blocks the entire process — it cannot know other threads want to run because they are invisible to the kernel. A plain user-space library cannot stop an ordinary blocking kernel call from suspending the whole process, unless it replaces such calls with non-blocking versions. This makes user-level threads unsuitable for I/O-bound applications despite their low scheduling overhead."
 
 - question: "A developer benchmarks thread creation and finds that creating 10,000 kernel threads (1:1 model) is significantly slower than creating an equivalent number of goroutines in Go. What is the most likely explanation?"
   type: multiple-choice
@@ -53,7 +61,7 @@ Threads are lightweight execution units sharing an address space within a proces
 - question: "Kernel threads are slower to create and switch than user-level threads because all kernel thread operations require crossing the user-kernel boundary via a system call."
   type: true-false
   answer: true
-  explanation: "A system call involves saving user-space context, switching the CPU to kernel mode (a privileged mode change), executing the kernel operation, then returning — typically tens of microseconds. User-space thread context switches just swap register sets without any privilege level change, costing microseconds or less. This overhead difference motivates M:N threading approaches in languages like Go and Erlang, where the runtime multiplexes millions of lightweight threads onto a small fixed pool of kernel threads."
+  explanation: "A system call involves saving user-space context, switching the CPU to kernel mode (a privileged mode change), executing the kernel operation, then returning — from a fraction of a microsecond to a few microseconds on current hardware. User-space thread context switches just swap register sets without any privilege level change, which costs less. This overhead difference motivates M:N threading approaches in languages like Go and Erlang, where the runtime multiplexes millions of lightweight threads onto a small fixed pool of kernel threads."
 
 - question: "What is the fundamental tradeoff between user-level and kernel-level threads, and why have most modern operating systems settled on the 1:1 model?"
   type: short-answer
@@ -65,7 +73,7 @@ Threads are lightweight execution units sharing an address space within a proces
 
 You already know that a process has its own address space, registers, and resources. A **thread** is a way to have multiple streams of execution within a single process, all sharing the same memory and open files but each with its own program counter, register set, and stack. If a process is like a house, threads are the people living in it — they share the kitchen and living room (memory, file handles) but each has their own to-do list (instruction pointer) and personal workspace (stack). The critical question is: who manages these threads?
 
-**User-level threads** are managed entirely by a library in user space — the operating system doesn't even know they exist. The thread library handles creation, scheduling, and switching between threads, all without making system calls. This makes thread operations extremely fast: creating a user-level thread or switching between them might take microseconds rather than the tens of microseconds a kernel call would cost. The tradeoff is severe, though. Because the OS sees only one process, it schedules that process onto one CPU core. If you have four user-level threads, they take turns running on that one core — you get concurrency (interleaved execution) but not parallelism (simultaneous execution). Even worse, if one user-level thread makes a blocking system call (like a disk read), the entire process blocks, freezing all threads, because the kernel doesn't know there are other threads that could keep running.
+**User-level threads** are managed entirely by a library in user space — the operating system doesn't even know they exist. The thread library handles creation, scheduling, and switching between threads, all without making system calls. This makes thread operations extremely fast: creating a user-level thread or switching between them avoids entering the kernel, which costs from a fraction of a microsecond for a bare system call to a few microseconds for a kernel thread switch. The tradeoff is severe, though. Because the OS sees only one process, it schedules that process onto one CPU core. If you have four user-level threads, they take turns running on that one core — you get concurrency (interleaved execution) but not parallelism (simultaneous execution). Even worse, if one user-level thread makes a blocking system call (like a disk read), the entire process blocks, freezing all threads, because the kernel doesn't know there are other threads that could keep running.
 
 **Kernel-level threads** solve these problems by making the OS aware of each thread. The kernel schedules threads individually, so different threads in the same process can run on different CPU cores simultaneously — true parallelism. If one thread blocks on I/O, the kernel simply schedules another thread from the same process. The cost is overhead: every thread creation, destruction, and context switch requires a system call and kernel data structures. On modern systems, this overhead is small enough that kernel threads are the dominant model. Linux, for example, implements threads as lightweight processes (via `clone()`) that share address space, making kernel thread operations fast enough for most applications.
 

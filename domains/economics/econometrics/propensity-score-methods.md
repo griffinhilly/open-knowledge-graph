@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The propensity score is the probability of treatment given covariates. Propensity score methods balance treated and control groups on observed characteristics through matching, stratification, weighting, or regression adjustment.
 
+## How It's Best Learned
+Estimate a logit of treatment status on the covariates and plot histograms of the fitted scores for treated and control units to check overlap. After matching or weighting, build a balance table of standardized mean differences for each covariate, before and after. Revise the score model, for example by adding interactions, until balance is good, and only then estimate the effect.
+
+## Common Misconceptions
+- The propensity score comes from regressing the outcome on the covariates. (The dependent variable is treatment status. The outcome plays no role in estimating the score.)
+- Good balance on the observed covariates means the estimate is unbiased. (Balance on observables says nothing about unobserved confounders, and unconfoundedness cannot be tested.)
+- The best propensity model is the one that predicts treatment most accurately. (The aim is balance on the confounders. A model that separates the groups almost perfectly gives scores near 0 or 1, which signals poor overlap and produces extreme weights.)
+- Two units with the same propensity score have the same covariates. (The balancing property is about distributions: at a given score, covariates are balanced across treated and control groups, but a matched pair can differ on individual covariates.)
+
 ## Questions
 
 ```yaml

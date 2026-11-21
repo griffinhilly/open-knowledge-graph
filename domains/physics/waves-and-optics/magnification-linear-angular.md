@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Linear magnification m = -i/o relates image and object sizes, becoming negative for inverted images. Angular magnification M = θ'/θ compares angles subtended at the eye, used for instruments like microscopes and telescopes where angular resolution determines usefulness.
 
+## How It's Best Learned
+Compare angles directly. A 5 mm letter at 25 cm subtends about 0.02 rad. With the letter at the focal point of a 5 cm magnifier, it subtends about 0.5/5 = 0.1 rad, so M = 5, matching 25 cm/f. Then work a microscope: an objective with m = −40 and a 10× eyepiece give 400× overall, inverted.
+
+## Common Misconceptions
+- A magnifier works because its image is bigger than the object. (What matters is the angle at the eye; in relaxed viewing the image is at infinity, and the gain comes from viewing the object from closer than 25 cm.)
+- The 25 cm in M = 25 cm/f is a property of the lens. (It is a conventional near-point distance for the unaided eye, used as the reference for comparison.)
+- More magnification always shows more detail. (Beyond the resolution limit set by aperture and wavelength, extra magnification enlarges the blur.)
+
 ## Questions
 
 ```yaml

@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Real-time systems require deterministic scheduling guarantees to meet task deadlines. Rate-Monotonic Scheduling (RMS) assigns priorities inversely to task period length, while Earliest Deadline First (EDF) dynamically selects the task nearest its deadline. Both algorithms have precise schedulability conditions and are used in safety-critical applications.
 
+## How It's Best Learned
+Draw two tasks on a timeline: T1 runs 2 ms every 5 ms, T2 runs 4 ms every 7 ms, and each deadline is the end of its period. Under RMS, T1 preempts T2 at 5 ms and T2 misses its 7 ms deadline. Under EDF, T2 has the nearer deadline at 5 ms, finishes at 6 ms, and both tasks meet their deadlines. Then compare the utilization, about 0.97, with each algorithm's bound.
+
+## Common Misconceptions
+- Real-time means fast. (Real-time means predictable: tasks must finish by their deadlines, which may be long. A fast system that sometimes misses a deadline does not meet a hard real-time requirement.)
+- A task set above the RMS utilization bound will miss deadlines under RMS. (The bound is a sufficient test, not a necessary one. Many task sets above it still meet every deadline, which an exact response-time analysis or a timeline over the hyperperiod can show.)
+- Because EDF can reach 100% utilization, it is the better choice in every system. (EDF is optimal on one processor for independent preemptive tasks, but its misses under overload are harder to predict, and its optimality does not carry over to multiprocessors.)
+
 ## Questions
 
 ```yaml

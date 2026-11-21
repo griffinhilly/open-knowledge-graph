@@ -1,0 +1,80 @@
+domains/computer-science/operating-systems/priority-scheduling-inversion.md	how	3	1	fixed	said all three tasks "share one lock"; in the scenario (and the Explainer) M never uses the lock; now "where H and L share one lock and M never uses it"
+domains/computer-science/operating-systems/priority-scheduling-inversion.md	mis	6	0	ok
+domains/computer-science/operating-systems/priority-scheduling-inversion.md	old:Explainer	2	2	fixed	writer flag: resets were on the Pathfinder lander's flight computer, not the Sojourner rover; also "prevents priority inversion entirely" changed to "prevents unbounded priority inversion" (a ceiling still allows one bounded block, as the new mis bullet 2 says)
+domains/computer-science/operating-systems/priority-scheduling-inversion.md	old:Explainer	1	0	ok	note only (writer flag): ceiling paragraph pairs the immediate-ceiling raise with the original PCP acquisition rule; imprecise, not false; left
+domains/computer-science/operating-systems/process-creation-fork-exec.md	how	3	0	ok
+domains/computer-science/operating-systems/process-creation-fork-exec.md	old:Common Misconceptions	2	2	fixed	writer flag: both "misconceptions" were true statements ("fork() returns twice", "exec() returns on error"); rewritten as two bullets stating the false beliefs (fork returns once; exec returns after the new program finishes) with the same corrections
+domains/computer-science/operating-systems/process-environment-and-exit-codes.md	how	4	0	ok
+domains/computer-science/operating-systems/process-environment-and-exit-codes.md	mis	8	0	ok
+domains/computer-science/operating-systems/process-environment-and-exit-codes.md	old:Explainer	1	1	fixed	writer flag: "because it is buggy or because it exited first — zombies accumulate" contradicted the next sentence (init reaps orphans); now "If a parent that is still running never calls wait(), zombies accumulate"
+domains/computer-science/operating-systems/process-model-formalization.md	how	3	0	ok
+domains/computer-science/operating-systems/process-model-formalization.md	mis	8	0	ok
+domains/computer-science/operating-systems/process-states-and-transitions.md	how	3	0	ok
+domains/computer-science/operating-systems/process-states-and-transitions.md	mis	6	0	ok
+domains/computer-science/operating-systems/process-termination-and-cleanup.md	how	4	0	ok
+domains/computer-science/operating-systems/process-termination-and-cleanup.md	old:Core Idea	1	1	fixed	writer flag: "notifying child processes" changed to "notifying the parent (SIGCHLD), and reparenting any children"
+domains/computer-science/operating-systems/process-termination-and-cleanup.md	old:Common Misconceptions	2	0	ok	note only: old section not in bullet format; content correct; left
+domains/computer-science/operating-systems/processor-affinity-and-cpu-binding.md	how	4	0	ok
+domains/computer-science/operating-systems/processor-affinity-and-cpu-binding.md	mis	6	1	fixed	bullet 3: "accesses still cross the interconnect unless memory placement is also set" ignored cache hits and kernel page migration (automatic NUMA balancing); now "reached across the interconnect on each cache miss, unless memory placement is also set ... or the kernel migrates them"
+domains/computer-science/operating-systems/processor-affinity-and-cpu-binding.md	old:Explainer	1	1	fixed	writer flag: affinity restricts the pinned threads, not others; the "fifth thread cannot use those pinned cores" sentence replaced with the real tradeoff (pinned threads wait when their cores are busy even if others are idle)
+domains/computer-science/operating-systems/processor-affinity-and-cpu-binding.md	old:q:3	1	1	fixed	garble: "guarantees the process generally runs on a warm cache" restored to "always runs" (statement stays false; explanation agrees)
+domains/computer-science/operating-systems/processor-affinity-and-cpu-binding.md	old:q:1	1	0	ok	note only (writer flag): option C (OS migrates data over time) can be true under Linux automatic NUMA balancing; keyed option B says "every" access crosses (cache hits do not) and "2-3x" is unsourced; fixing needs option rewrites, left for review
+domains/computer-science/operating-systems/producer-consumer-classic-sync.md	mis	6	0	ok
+domains/computer-science/operating-systems/producer-consumer-classic-sync.md	old:q:3	1	1	fixed	garble (not flagged by writer): "seldom need synchronization" restored to "never need synchronization" (statement false; explanation agrees)
+domains/computer-science/operating-systems/readers-writers-problem-synchronization.md	how	3	0	ok
+domains/computer-science/operating-systems/readers-writers-problem-synchronization.md	old:Common Misconceptions	1	1	fixed	writer flag: "Readers never conflict (they do; ...)" implied readers conflict with each other, contradicting q:2; now "Readers need no synchronization at all (readers do not conflict with each other, but they must be kept out while a writer has exclusive access)"; paragraph format left
+domains/computer-science/operating-systems/real-time-scheduling-algorithms.md	how	4	0	ok	worked: U = 0.4 + 0.571 = 0.971; RMS: T2 has 1 ms left at its 7 ms deadline; EDF: T2 finishes at 6, schedule holds since U <= 1; RMS bound for n=2 is 0.828
+domains/computer-science/operating-systems/real-time-scheduling-algorithms.md	mis	6	0	ok
+domains/computer-science/operating-systems/resource-limits-and-process-accounting.md	how	4	0	ok
+domains/computer-science/operating-systems/resource-limits-and-process-accounting.md	mis	8	0	ok
+domains/computer-science/operating-systems/resource-limits-and-process-accounting.md	old:Explainer	1	0	ok	note only (writer flag): "maximum resident memory size" is listed as commonly limited; Linux has ignored RLIMIT_RSS since 2.6; minor, left
+domains/computer-science/operating-systems/round-robin-scheduling.md	mis	6	0	ok
+domains/computer-science/operating-systems/round-robin-scheduling.md	old:q:1:explanation	1	1	fixed	writer flag: "cache flushing" changed to "cache and TLB misses after the switch" (data caches are not flushed on modern CPUs); "might spend half its CPU time" left (hedged; indirect cache costs can be large for big working sets)
+domains/computer-science/operating-systems/round-robin-scheduling.md	old:Explainer	1	1	fixed	same: "flush caches" changed to "refill caches and the TLB as the new process runs"
+domains/computer-science/operating-systems/scheduling-fairness-and-starvation.md	how	3	0	ok
+domains/computer-science/operating-systems/scheduling-fairness-and-starvation.md	mis	6	0	ok
+domains/computer-science/operating-systems/scheduling-fairness-and-starvation.md	old:q:3	1	1	fixed	garble: "most process receives" restored to "every process receives" (statement false; explanation agrees)
+domains/computer-science/operating-systems/segmentation.md	how	4	0	ok	worked: (0,250) -> 1650, (1,1050) -> 5350, (2,400) traps since 400 >= limit 400
+domains/computer-science/operating-systems/segmentation.md	old:Common Misconceptions	2	0	ok	note only: old bullets state the corrections, not beliefs, and lack the "(correction)" form; content correct; left
+domains/computer-science/operating-systems/shared-memory-inter-process-communication.md	how	3	0	ok
+domains/computer-science/operating-systems/shared-memory-inter-process-communication.md	mis	6	0	ok
+domains/computer-science/operating-systems/shared-memory-inter-process-communication.md	old:q:2	1	1	fixed	garble: "mainly one process" restored to "only one process" (statement false; explanation agrees)
+domains/computer-science/operating-systems/shared-memory-inter-process-communication.md	old:Explainer	2	2	fixed	writer flag: shmget segments are found by key, not name (now "by its key or name", "named" dropped); "destroyed when the last user releases it" is wrong on Unix; now persists until removed (shmctl IPC_RMID or shm_unlink) and the last process detaches
+domains/computer-science/operating-systems/shell-execution-model.md	how	4	1	fixed	printf is a bash builtin, so the word-splitting demo involved no exec yet claimed "before exec"; changed both commands to /usr/bin/printf
+domains/computer-science/operating-systems/shell-execution-model.md	mis	6	0	ok
+domains/computer-science/operating-systems/shell-execution-model.md	old:q:2:explanation	1	1	fixed	writer flag: command substitution itself runs in a child; "all before creating any child process" now "runs command substitutions (each in its own subshell), all before forking the child that runs the command"
+domains/computer-science/operating-systems/shell-execution-model.md	old:Explainer	1	1	fixed	same: "before fork" now "before the fork for the command (a command substitution runs its enclosed command in a subshell first)"
+domains/computer-science/operating-systems/signal-handling-and-delivery.md	how	3	0	ok
+domains/computer-science/operating-systems/signal-handling-and-delivery.md	mis	6	0	ok
+domains/computer-science/operating-systems/signal-handling-and-delivery.md	old:q:1:explanation	1	1	fixed	writer flag: POSIX async-signal-safe list has well over 100 entries; "roughly 70 others" now "over a hundred others"
+domains/computer-science/operating-systems/signal-handling-and-delivery.md	old:q:4:answer	1	1	fixed	writer flag: "about 70 safe functions" now "over a hundred safe functions"
+domains/computer-science/operating-systems/signal-handling-and-delivery.md	old:Explainer	2	2	fixed	writer flag: "as if nothing happened" replaced with the EINTR / SA_RESTART caveat; also "write, _exit, and a few others" now "and others on a POSIX list" (same undercount)
+domains/computer-science/operating-systems/slab-allocator-kernel-memory.md	how	4	0	ok	worked: 21 x 192 = 4032, 64 left of 4096; 4096 / 256 = 16
+domains/computer-science/operating-systems/slab-allocator-kernel-memory.md	mis	8	0	ok
+domains/computer-science/operating-systems/sockets-and-network-ipc.md	how	4	0	ok
+domains/computer-science/operating-systems/sockets-and-network-ipc.md	mis	8	0	ok
+domains/computer-science/operating-systems/sockets-and-network-ipc.md	old:q:4:explanation	1	1	fixed	writer flag: unsourced "30-50% lower latency ... consistently" replaced with "Benchmarks commonly show lower latency ... though the size of the gap depends on the workload"
+domains/computer-science/operating-systems/sockets-and-network-ipc.md	old:q:1:explanation	1	1	fixed	writer flag: removed "checksum calculation" from loopback costs (Linux loopback does not compute checksums)
+domains/computer-science/operating-systems/sockets-and-network-ipc.md	old:q:4:answer	1	1	fixed	same: removed "performs checksums"
+domains/computer-science/operating-systems/software-mutual-exclusion-solutions.md	how	4	0	ok
+domains/computer-science/operating-systems/software-mutual-exclusion-solutions.md	mis	6	1	fixed	bullet 3 belief "enough for mutual exclusion": set-then-check flags do keep mutual exclusion and fail progress (deadlock), so the belief as stated was partly true; now "enough to solve the critical-section problem". Bullet 1 "each process sets turn to the other's ID" matches the textbook form taught on the page; left
+domains/computer-science/operating-systems/software-mutual-exclusion-solutions.md	old:q:2	1	1	fixed	garble: "uses primarily a flag array ... can satisfy most three" restored to "uses only ... can satisfy all three" (statement false; explanation agrees)
+domains/computer-science/operating-systems/software-mutual-exclusion-solutions.md	old:q:3:explanation	2	2	fixed	not flagged by writer: Peterson's exit code does not set turn (only re-entry does), and the waiting process's loop condition becomes false, not "satisfied"; both corrected
+domains/computer-science/operating-systems/software-mutual-exclusion-solutions.md	old:Explainer	1	0	ok	note only (writer flag): "flags without turn (allows both to enter ... if they set flags at the same time)" fits only the check-then-set variant; set-then-check deadlocks; ambiguous, not certainly wrong; left
+domains/computer-science/operating-systems/spinlocks-and-busy-waiting.md	how	3	0	ok
+domains/computer-science/operating-systems/spinlocks-and-busy-waiting.md	mis	6	0	ok
+domains/computer-science/operating-systems/spinlocks-and-busy-waiting.md	old:q:3	1	1	fixed	garble (not flagged by writer): "Spinlocks are typically more efficient" restored to "always more efficient"; the explanation ("only more efficient when ...") rebuts an absolute
+domains/computer-science/operating-systems/test-and-set-primitive.md	how	3	0	ok
+domains/computer-science/operating-systems/test-and-set-primitive.md	mis	6	0	ok
+domains/computer-science/operating-systems/test-and-set-primitive.md	old:Core Idea	1	1	fixed	writer flag: a test-and-set lock polls (the Explainer spins); "without polling or context switches" now "without context switches"
+domains/computer-science/operating-systems/thread-creation-and-lifecycle.md	mis	6	1	fixed	bullet 3 unscoped on a page that also covers Java and Python, whose runtimes wait for non-daemon threads; scoped to "In a C program"
+domains/computer-science/operating-systems/thread-model-user-vs-kernel.md	how	3	0	ok
+domains/computer-science/operating-systems/thread-model-user-vs-kernel.md	mis	6	0	ok
+domains/computer-science/operating-systems/thread-model-user-vs-kernel.md	old:Explainer	1	1	fixed	writer flag: a kernel call does not cost "tens of microseconds"; now "from a fraction of a microsecond for a bare system call to a few microseconds for a kernel thread switch"
+domains/computer-science/operating-systems/thread-model-user-vs-kernel.md	old:q:3:explanation	1	1	fixed	writer flag: same overstated syscall cost; now "from a fraction of a microsecond to a few microseconds on current hardware"; user-level switch "costing microseconds or less" now "which costs less"
+domains/computer-science/operating-systems/thread-model-user-vs-kernel.md	old:q:0:explanation	1	1	fixed	writer flag: "has no way to intercept a blocking kernel call" too strong (jacket routines); now "cannot stop an ordinary blocking kernel call from suspending the whole process, unless it replaces such calls with non-blocking versions"
+domains/computer-science/operating-systems/virtual-address-translation-scheme.md	how	4	0	ok	worked: VPN 0xA, offset 0x3F4, 0x2C000 + 0x3F4 = 0x2C3F4; 20-bit VPN splits as directory 0, table 10; 3 references on a miss, 1 on a hit
+domains/computer-science/operating-systems/virtual-address-translation-scheme.md	mis	6	0	ok
+domains/computer-science/operating-systems/virtual-address-translation-scheme.md	old:q:2	1	1	fixed	garble: "is expected to still access main memory" restored to "must still access" (statement false; explanation agrees)
+domains/computer-science/operating-systems/working-set-model.md	how	4	1	fixed	exercise fails when worked: the set has 1, 2, 3 pages at the first three steps, so "holds four pages through the first phase" is wrong; now "grows to four pages in the first phase" (it is 4 from step 4 to step 8, then 3, then {5, 6})
+domains/computer-science/operating-systems/working-set-model.md	mis	6	0	ok

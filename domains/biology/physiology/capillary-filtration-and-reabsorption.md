@@ -26,6 +26,12 @@ Fluid continuously moves between the capillary lumen and tissue interstitium, dr
 ## How It's Best Learned
 Calculate net filtration pressure using typical values for hydrostatic and oncotic pressures in arteriolar and venular ends of capillaries. Apply Starling's equation to clinical scenarios like liver disease, malnutrition, and inflammation.
 
+## Common Misconceptions
+- Edema means the capillaries are leaking. (Increased permeability is one cause. Raised capillary hydrostatic pressure, as in heart failure, and low plasma oncotic pressure, as in liver disease, cause edema through capillary walls of normal permeability.)
+- Oncotic pressure is a force separate from osmosis. (It is the osmotic pressure of plasma proteins that cannot cross the capillary wall. Small solutes such as glucose and sodium cross freely, so they create little lasting osmotic force across it.)
+- Low albumin pulls fluid out of the vessels. (Low albumin removes part of the inward pull. Normal hydrostatic pressure then filters out more fluid than returns.)
+- Fluid that leaves a capillary must come back through a capillary. (Part of it returns through lymphatic vessels. When lymph drainage is blocked, fluid builds up even if the Starling forces are normal.)
+
 ## Questions
 
 ```yaml

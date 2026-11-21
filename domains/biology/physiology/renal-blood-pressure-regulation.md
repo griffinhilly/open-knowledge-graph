@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The juxtaglomerular apparatus senses renal perfusion pressure and glomerular filtration rate, releasing renin when pressure drops. Renin activates the renin-angiotensin-aldosterone system (RAAS): angiotensin II causes vasoconstriction and stimulates aldosterone, which promotes sodium reabsorption. Sodium retention increases blood volume and pressure, completing a negative feedback loop. This system is critical for long-term blood pressure regulation.
 
+## How It's Best Learned
+Draw the cascade as a flow chart. Start with the three triggers for renin release: less stretch of JG cells, less NaCl at the macula densa, and sympathetic beta-1 input. Continue through angiotensinogen, angiotensin I, and angiotensin II to its four effects. Mark where ACE inhibitors, ARBs, and spironolactone cut the chain. Then run a hemorrhage through the chart and sort the effects into fast and slow.
+
+## Common Misconceptions
+- Renin is a hormone that raises blood pressure directly. (Renin is an enzyme: it cleaves angiotensinogen to angiotensin I, and angiotensin II produces the pressure effects.)
+- The whole renin-angiotensin system is located in the kidney. (The kidney releases renin, but angiotensinogen comes from the liver, and much of the ACE that makes angiotensin II lines the blood vessels of the lungs.)
+- Aldosterone raises blood pressure by constricting blood vessels. (Aldosterone acts on the collecting duct to increase sodium reabsorption, and the retained sodium and water expand blood volume.)
+- The kidney releases renin when blood pressure is high, to bring it down. (Renin release rises when renal perfusion pressure falls, and the cascade it starts raises pressure.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Operating systems limit per-process resource consumption (memory, CPU time, file descriptors, disk I/O) to prevent resource exhaustion and ensure fair allocation. Process accounting tracks resource usage for billing, capacity planning, and auditing. Limits are enforced by the kernel at the per-process, user, or system level and can be adjusted dynamically or by configuration.
 
+## How It's Best Learned
+Compare `ulimit -Sn` and `ulimit -Hn` to see the soft and hard limits on open files. In a subshell, set `ulimit -Sn 16` and run a program that opens files in a loop until `open()` fails with EMFILE. Raise the soft limit again, then try to set it above the hard limit and see the refusal. For the accounting side, run the same program under `/usr/bin/time -v`.
+
+## Common Misconceptions
+- A resource limit reserves that amount of the resource for the process. (A limit is a ceiling. It sets nothing aside, so a process can still fail before reaching its limit if the system runs short.)
+- The soft limit is a warning and the hard limit is what the kernel enforces. (The kernel enforces the soft limit: a call that would exceed it fails or, for CPU time, triggers a signal. The hard limit caps how far the soft limit may be raised.)
+- Running `ulimit` changes the limits for every process on the system. (Limits belong to each process and are inherited by its children, so `ulimit` affects the shell and the programs it starts afterward.)
+- Process accounting shows what processes are doing right now. (Classic Unix process accounting writes a record when each process exits, so it describes finished processes. Live usage comes from tools such as `top` or from `/proc`.)
+
 ## Questions
 
 ```yaml

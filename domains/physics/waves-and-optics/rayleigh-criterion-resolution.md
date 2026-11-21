@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The Rayleigh criterion states that two point sources are just resolved when the principal maximum of one's diffraction pattern coincides with the first minimum of the other's. For a circular aperture of diameter D, angular resolution θ ≈ 1.22λ/D. This fundamental limit applies to telescopes, microscopes, and all imaging systems.
 
+## How It's Best Learned
+Sketch two identical diffraction peaks and add them at separations of twice, once and half the Rayleigh spacing, watching the central dip shrink and then vanish. Then put numbers into θ = 1.22λ/D at 550 nm: a 3 mm pupil gives about 2.2 × 10⁻⁴ rad, and a 10 m mirror gives about 6.7 × 10⁻⁸ rad.
+
+## Common Misconceptions
+- At the Rayleigh limit the two images are cleanly separated. (They overlap heavily; the combined pattern shows a dip of only about a quarter between the two peaks.)
+- Higher magnification lets a telescope split closer stars. (Magnification enlarges the overlapping Airy disks along with everything else; a larger aperture or a shorter wavelength shrinks them.)
+- The diffraction limit comes from imperfect lenses. (It comes from the finite aperture and applies to perfect optics too.)
+- The Rayleigh criterion is a sharp physical boundary. (It is a convenient convention; with a clean, bright signal, sources somewhat closer than the limit can still be told apart.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ The Rayleigh criterion states that two point sources are just resolved when the 
 - question: "A radio telescope operating at λ = 10 cm requires a much larger aperture than an optical telescope at λ = 500 nm to achieve the same angular resolution."
   type: true-false
   answer: true
-  explanation: "Resolution θ_min ≈ 1.22λ/D means that to achieve the same θ_min with a longer wavelength, you need a proportionally larger aperture. Radio wavelengths (~1 cm to 1 m) are roughly 10⁴ to 10⁸ times longer than optical wavelengths (~500 nm). To match a 10 cm optical telescope's resolution at λ = 500 nm (θ ≈ 6 μrad), a radio telescope at λ = 10 cm would need an aperture of ~20 km. This is why radio astronomers use aperture synthesis arrays spanning continents (VLBI)."
+  explanation: "Resolution θ_min ≈ 1.22λ/D means that to achieve the same θ_min with a longer wavelength, you need a proportionally larger aperture. Radio wavelengths (~1 cm to 1 m) are roughly 10⁴ to 10⁶ times longer than optical wavelengths (~500 nm). To match a 10 cm optical telescope's resolution at λ = 500 nm (θ ≈ 6 μrad), a radio telescope at λ = 10 cm would need an aperture of ~20 km. This is why radio astronomers use aperture synthesis arrays spanning continents (VLBI)."
 
 - question: "Why does increasing aperture improve angular resolution, and why can't higher magnification achieve the same effect?"
   type: short-answer
@@ -66,6 +75,6 @@ From Fraunhofer diffraction, you know that light passing through a circular aper
 
 Now consider two stars close together in the sky. Each one forms its own Airy disk at the focal plane of the telescope. When the stars are far apart, the two disks are well separated and clearly distinguishable. As the angular separation decreases, the disks overlap more and more. At some separation, the overlap is so complete that the combined intensity pattern looks like a single elongated blob rather than two distinct peaks — the stars appear as one. Lord Rayleigh proposed a convenient definition of the threshold: two point sources are **just resolved** when the central maximum of one Airy disk falls exactly on the first minimum of the other's. At this separation, there is still a slight dip between the two peaks in the combined pattern — just enough to distinguish two objects from one.
 
-The resulting formula, θ_min ≈ 1.22λ/D, packs in powerful intuition about both λ and D. Shorter wavelengths (smaller λ) produce smaller Airy disks and therefore better resolution — this is why X-ray and electron microscopes can image atoms while optical microscopes cannot. Larger apertures (bigger D) also produce smaller Airy disks — this is why a 10-meter telescope resolves far finer detail than a 0.1-meter telescope, and why the human pupil in bright light (smaller) resolves less finely than a dark-adapted eye (larger). Resolution and light-gathering are both improved by larger apertures, which is why astronomers relentlessly build bigger mirrors.
+The resulting formula, θ_min ≈ 1.22λ/D, packs in powerful intuition about both λ and D. Shorter wavelengths (smaller λ) produce smaller Airy disks and therefore better resolution — this is why electron microscopes can image individual atoms while optical microscopes cannot. Larger apertures (bigger D) also produce smaller Airy disks — this is why a 10-meter telescope resolves far finer detail than a 0.1-meter telescope, and why the eye's diffraction limit is coarser with a small pupil than with a wide one. Resolution and light-gathering are both improved by larger apertures, which is why astronomers relentlessly build bigger mirrors.
 
 The practical implications extend across instrumentation. A radio telescope working at centimeter wavelengths needs a dish measured in kilometers to match the angular resolution of a modest optical telescope — which is why radio astronomers use **aperture synthesis** (arrays of dishes spread across basins or continents). In microscopy, the Rayleigh criterion sets the diffraction limit that ordinary optical microscopes cannot beat; techniques like STED and PALM microscopy use clever tricks to work around this limit, earning their inventors a Nobel Prize. Whenever you see a specification for the "resolving power" or "angular resolution" of an instrument, it is this criterion — or one of its variants — that defines the number.

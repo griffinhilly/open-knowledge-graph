@@ -24,8 +24,12 @@ status: validated
 ## Core Idea
 Processes are created via system calls like fork() (Unix/Linux) or CreateProcess() (Windows). fork() creates a child process as a copy of the parent; exec() replaces the current process image with a new program. Together, they enable process spawning and program execution in Unix-like systems.
 
+## How It's Best Learned
+Write a short C program that calls `fork()`, prints `getpid()` and the return value in each branch, and has the parent call `waitpid()`. The order of the two processes' lines is not guaranteed from run to run. Then have the child call `execlp("ls", "ls", "-l", (char *)NULL)` followed by a `printf`, and confirm that the `printf` runs when the program name is misspelled and the exec fails.
+
 ## Common Misconceptions
-fork() returns twice (it does: once in the parent returning the child's PID, once in the child returning 0). exec() returns on error (it never returns on success; the process image is replaced).
+- fork() returns once, like an ordinary function call. (It returns twice: once in the parent with the child's PID, and once in the child with 0.)
+- exec() returns after the new program finishes. (On success it never returns, because the process image is replaced. It returns only on error.)
 
 ## Questions
 

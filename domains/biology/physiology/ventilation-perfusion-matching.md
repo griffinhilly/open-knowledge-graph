@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Effective gas exchange requires that ventilation (air reaching alveoli) matches perfusion (blood flow through pulmonary capillaries) in the same lung regions; a V/Q ratio near 1 is optimal. Ventilation-perfusion mismatch occurs in pulmonary and cardiac diseases, causing hypoxemia and CO2 retention despite normal alveolar ventilation.
 
+## How It's Best Learned
+Mix blood from two lung units with equal flow. One unit leaves at 98% saturation; the shunted unit keeps its mixed venous 75%. Ignoring dissolved oxygen, the mix is about 86.5%. On 100% oxygen the good unit can only reach 100%, so the mix rises to just 87.5%. Repeat with a low V/Q unit in place of the shunt, which does gain oxygen when its alveolar PO₂ rises.
+
+## Common Misconceptions
+- In healthy lungs every region has a V/Q ratio of 1. (In an upright person V/Q runs from about 3 at the apex to about 0.6 at the base, and the overall match is still good enough for near-full saturation.)
+- The apex gets more ventilation than the base. (The base receives more ventilation and more perfusion; perfusion rises faster toward the base, so V/Q is higher at the apex.)
+- Fluid-filled alveoli in pneumonia are dead space. (Fluid-filled alveoli with intact blood flow are shunt, V/Q = 0; dead space is ventilation without blood flow, as beyond a pulmonary embolus.)
+- Pulmonary arterioles dilate in hypoxia, as systemic arterioles do. (Pulmonary arterioles constrict when alveolar PO₂ falls, which moves blood toward better-ventilated regions.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Effective gas exchange requires that ventilation (air reaching alveoli) matches 
     - "V/Q = 1.0, called optimal matching — embolism has no effect on V/Q ratio"
     - "V/Q < 0.6, called a low V/Q zone — blood flow exceeds ventilation"
   answer: 1
-  explanation: "Dead space is ventilation without perfusion — air arrives at the alveoli but no blood is present to pick up oxygen. A pulmonary embolism eliminates perfusion while ventilation continues, making V/Q → ∞ in that region. A shunt is the opposite: perfusion without ventilation (V/Q = 0). This distinction matters clinically: dead space responds to supplemental oxygen, while true shunt does not."
+  explanation: "Dead space is ventilation without perfusion — air arrives at the alveoli but no blood is present to pick up oxygen. A pulmonary embolism eliminates perfusion while ventilation continues, making V/Q → ∞ in that region. A shunt is the opposite: perfusion without ventilation (V/Q = 0). This distinction matters clinically: dead-space units carry no blood, so the hypoxemia seen with an embolism comes mainly from low V/Q regions elsewhere in the lung, which do respond to supplemental oxygen, while true shunt does not."
 
 - question: "Hypoxic pulmonary vasoconstriction (HPV) is a local response that diverts blood away from poorly ventilated alveoli — the opposite of how systemic blood vessels respond to low oxygen in peripheral tissues."
   type: true-false
@@ -54,12 +63,12 @@ Effective gas exchange requires that ventilation (air reaching alveoli) matches 
 - question: "Supplemental oxygen can correct hypoxemia from any form of V/Q mismatch, including true shunt, if the FiO₂ is increased high enough."
   type: true-false
   answer: false
-  explanation: "True shunt (V/Q = 0) does not respond to supplemental oxygen regardless of FiO₂, because shunted blood bypasses ventilated alveoli entirely and never encounters the extra oxygen. In contrast, hypoxemia from dead space or low V/Q mismatch does respond to supplemental oxygen, because increasing alveolar PO₂ in functional regions can compensate for the impaired ones. The response to 100% O₂ is therefore a key clinical test for distinguishing shunt from other causes of hypoxemia."
+  explanation: "True shunt (V/Q = 0) does not respond to supplemental oxygen regardless of FiO₂, because shunted blood bypasses ventilated alveoli entirely and never encounters the extra oxygen. In contrast, hypoxemia from low V/Q units does respond to supplemental oxygen, because those units are poorly ventilated but still ventilated, so raising the inspired oxygen raises their alveolar PO₂ and lets their blood load more oxygen. The response to 100% O₂ is therefore a key clinical test for distinguishing shunt from other causes of hypoxemia."
 
 - question: "Why does true shunt (V/Q = 0) not respond to supplemental oxygen, even at 100% FiO₂? Explain the mechanism."
   type: short-answer
   answer: "In true shunt, a fixed fraction of blood flows through completely unventilated lung units — it never contacts alveolar gas, regardless of how high the inspired oxygen concentration is raised. The oxygenated blood exiting normal lung units is already near 100% hemoglobin saturation, so increasing FiO₂ adds only a trivial amount of dissolved oxygen (not enough to compensate for the deoxygenated shunt fraction being added to the output). The resulting mixture remains hypoxemic because the shunted fraction is a fixed oxygen debt that supplemental therapy cannot reach."
-  explanation: "This contrasts with V/Q mismatch from dead space, where functional lung units can be 'rescued' by raising alveolar PO₂. The shunt fraction is immune to FiO₂ manipulation because the blood physically bypasses the gas exchange surface."
+  explanation: "This contrasts with low V/Q units, which are poorly ventilated but still ventilated, so they can be 'rescued' by raising alveolar PO₂. The shunt fraction is immune to FiO₂ manipulation because the blood physically bypasses the gas exchange surface."
 ```
 
 ## Explainer
@@ -70,4 +79,4 @@ In an ideal lung, every alveolus would receive exactly the right amount of air a
 
 The lung has an elegant local mechanism to optimize V/Q matching: **hypoxic pulmonary vasoconstriction (HPV)**. When an alveolus is poorly ventilated — say, due to a mucus plug or atelectasis — the local oxygen tension drops. Unlike systemic vessels, which dilate in response to hypoxia, pulmonary arterioles *constrict* when surrounding alveolar PO2 falls. This diverts blood away from poorly ventilated regions toward better-ventilated alveoli, improving overall gas exchange efficiency. HPV is a purely local response mediated by oxygen-sensitive potassium channels in pulmonary smooth muscle cells — no neural input required. On the airway side, local CO2 levels influence bronchiolar tone: high alveolar CO2 (from good perfusion but poor ventilation) causes bronchodilation to increase airflow to that region.
 
-**V/Q mismatch** is the most common cause of hypoxemia in clinical medicine. There are two extremes to understand. A region with ventilation but no perfusion (V/Q = infinity) is called **dead space** — the air reaches the alveolus but no blood is there to pick up oxygen. Pulmonary embolism is the classic cause. A region with perfusion but no ventilation (V/Q = 0) is called a **shunt** — blood passes through the lung without encountering fresh air, returning to the left heart still deoxygenated. Pneumonia, pulmonary edema, and atelectasis create shunt physiology. Most real disease produces a spectrum of V/Q ratios between these extremes rather than pure dead space or shunt. A key clinical distinction is that hypoxemia from V/Q mismatch (including dead space) generally responds to supplemental oxygen, because increasing alveolar PO2 in the functional regions compensates for the impaired ones. True shunt, however, does not respond to supplemental oxygen — the blood bypassing ventilated alveoli never encounters the extra oxygen, no matter how high you raise the FiO2.
+**V/Q mismatch** is the most common cause of hypoxemia in clinical medicine. There are two extremes to understand. A region with ventilation but no perfusion (V/Q = infinity) is called **dead space** — the air reaches the alveolus but no blood is there to pick up oxygen. Pulmonary embolism is the classic cause. A region with perfusion but no ventilation (V/Q = 0) is called a **shunt** — blood passes through the lung without encountering fresh air, returning to the left heart still deoxygenated. Pneumonia, pulmonary edema, and atelectasis create shunt physiology. Most real disease produces a spectrum of V/Q ratios between these extremes rather than pure dead space or shunt. A key clinical distinction is that hypoxemia from low V/Q units generally responds to supplemental oxygen, because raising the inspired oxygen raises alveolar PO2 even in poorly ventilated units. True shunt, however, does not respond to supplemental oxygen — the blood bypassing ventilated alveoli never encounters the extra oxygen, no matter how high you raise the FiO2.

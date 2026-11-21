@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Panel data combines observations across units (individuals, firms, countries) over time, enabling control for unobserved heterogeneity, identification of time-varying effects, and more precise estimation of relationships. The balanced/unbalanced distinction and time dimension affect estimator choice and interpretation.
 
+## How It's Best Learned
+Lay out a small panel in long format: three workers over four years, one row per (i, t). Compute each worker's mean wage and subtract it from each year's wage to see the within variation. Compare that with the spread of the worker means, which is the between variation. Then delete one row to see what makes a panel unbalanced.
+
+## Common Misconceptions
+- Panel data removes all omitted variable bias. (Within-unit comparisons remove bias from factors that are constant over time for each unit. Time-varying confounders remain.)
+- The main value of a panel is the larger number of observations. (The extra rows help precision, but the key gain is the within-unit comparison that controls for time-invariant unobserved traits.)
+- Repeated cross-sections are the same as panel data. (A panel follows the same units over time. Repeated cross-sections draw new samples each period, so they cannot track change within a unit.)
+- Fixed effects can estimate the effect of a trait that never changes within a unit. (A time-invariant variable is absorbed by the unit fixed effect, so the within estimator cannot identify its coefficient.)
+
 ## Questions
 
 ```yaml

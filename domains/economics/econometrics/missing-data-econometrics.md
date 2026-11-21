@@ -22,6 +22,12 @@ Missing data can be missing completely at random (MCAR), missing at random (MAR)
 ## How It's Best Learned
 Examine patterns of missing data. Use listwise deletion as a baseline, then try multiple imputation or IPW to see if conclusions change.
 
+## Common Misconceptions
+- "Missing at random" means the values are missing by pure chance. (That describes MCAR. MAR means missingness depends only on observed variables, so it can still be systematic and often needs adjustment.)
+- Multiple imputation fixes any missing-data problem. (Standard multiple imputation assumes MAR. When missingness depends on the missing values themselves, as under MNAR, it can still be biased.)
+- Filling each missing value once and then treating the data as complete is fine. (Single imputation treats guesses as real data and understates uncertainty. Multiple imputation draws several values and combines the results so the standard errors reflect the missing information.)
+- The observed data can show whether missingness is MAR or MNAR. (You can check whether missingness relates to observed variables, which can rule out MCAR. Telling MAR from MNAR depends on the values you do not see, so the data alone cannot settle it.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +54,7 @@ Examine patterns of missing data. Use listwise deletion as a baseline, then try 
 - question: "Under the MCAR mechanism, listwise deletion (dropping all observations with missing values) produces an unbiased but smaller sample."
   type: true-false
   answer: true
-  explanation: "MCAR means the probability of being missing is completely independent of all variables, observed and unobserved. Under MCAR, the complete cases are a simple random subsample of the full sample — not systematically different from the missing cases on any relevant dimension. Listwise deletion therefore produces unbiased estimates; the only cost is reduced sample size (and thus wider confidence intervals). Under MAR or MNAR, the complete cases are a biased subsample, and listwise deletion produces biased estimates."
+  explanation: "MCAR means the probability of being missing is completely independent of all variables, observed and unobserved. Under MCAR, the complete cases are a simple random subsample of the full sample — not systematically different from the missing cases on any relevant dimension. Listwise deletion therefore produces unbiased estimates; the only cost is reduced sample size (and thus wider confidence intervals). Under MAR or MNAR, the complete cases can be a biased subsample, and listwise deletion can produce biased estimates."
 
 - question: "If missing data is classified as MAR (Missing at Random), no statistical adjustment is needed because the data is, by definition, randomly missing."
   type: true-false
@@ -65,7 +71,7 @@ Examine patterns of missing data. Use listwise deletion as a baseline, then try 
 
 Missing data is not just an inconvenience — it is a selection problem. When observations drop out of your dataset, the remaining sample may no longer be representative of the population you care about. Whether this matters depends entirely on *why* the data are missing, which is what the three standard mechanisms capture. Think of the missingness mechanism as a treatment assignment rule: what determined whether each observation's data was observed or not?
 
-**MCAR (Missing Completely at Random)** means the probability of being missing is unrelated to both observed and unobserved variables. Imagine a lab assistant randomly drops 5% of blood sample vials — there is no systematic pattern to which samples are lost. Under MCAR, listwise deletion (dropping incomplete cases) produces an unbiased sample; you lose efficiency but not validity. **MAR (Missing at Random)** is more common and more nuanced: missingness depends on observed variables but, conditional on those variables, is unrelated to the unobserved outcome. For example, older survey respondents are less likely to report income, but conditional on age, the missing income values are not systematically different from the reported ones. Under MAR, listwise deletion is still biased because it throws away the information in the observed covariates, but methods that model the missingness process — like **multiple imputation** — can recover valid estimates.
+**MCAR (Missing Completely at Random)** means the probability of being missing is unrelated to both observed and unobserved variables. Imagine a lab assistant randomly drops 5% of blood sample vials — there is no systematic pattern to which samples are lost. Under MCAR, listwise deletion (dropping incomplete cases) produces an unbiased sample; you lose efficiency but not validity. **MAR (Missing at Random)** is more common and more nuanced: missingness depends on observed variables but, conditional on those variables, is unrelated to the unobserved outcome. For example, older survey respondents are less likely to report income, but conditional on age, the missing income values are not systematically different from the reported ones. Under MAR, listwise deletion can still be biased because the complete cases differ systematically on the observed variables that predict missingness, but methods that model the missingness process — like **multiple imputation** — can recover valid estimates.
 
 **MNAR (Missing Not at Random)** is the hardest case: the probability of being missing depends on the missing value itself. High-income respondents systematically refuse to report income; severely depressed patients drop out of clinical trials. No standard statistical adjustment can fix MNAR without external assumptions, because you cannot distinguish "the data is missing" from "the data has a particular value" using only what you observe. You must either obtain the missing data through follow-up or build a **selection model** that jointly models the outcome and the missingness process with identifying assumptions.
 

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Adjusted R² = 1 - ((RSS/(n-k-1)) / (TSS/(n-1))) penalizes adding regressors via a degrees-of-freedom adjustment. Unlike R², it can decrease when irrelevant variables are added, making it useful for comparing non-nested models with different regressor counts.
 
+## How It's Best Learned
+Compute both measures by hand once. With n = 30, k = 2, RSS = 40 and TSS = 100, R² = 0.600 and adjusted R² ≈ 0.570. Add a noise regressor that cuts RSS to 39.5: R² rises to 0.605, but adjusted R² falls to about 0.559. Then repeat the experiment in software with a column of random numbers.
+
+## Common Misconceptions
+- A variable that raises adjusted R² must be statistically significant. (Adding one regressor raises adjusted R² whenever its |t| exceeds 1, a much lower bar than the roughly 1.96 needed at the 5% level.)
+- The model with the highest adjusted R² is the correct or causal model. (Adjusted R² measures in-sample fit per degree of freedom; a model with omitted variable bias can still score well.)
+- Adjusted R² can compare a model of y with a model of log(y). (Each R² is a share of the variation in its own dependent variable, so the comparison is valid only when the dependent variable is the same.)
+
 ## Questions
 
 ```yaml

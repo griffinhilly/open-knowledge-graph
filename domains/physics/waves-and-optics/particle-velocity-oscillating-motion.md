@@ -21,6 +21,9 @@ status: validated
 ## Core Idea
 As a wave passes through a medium, individual particles oscillate perpendicular to (transverse waves) or along (longitudinal waves) the direction of wave propagation. Particle velocity (v_particle = ∂u/∂t) is distinct from and usually much less than wave speed (v_wave). The phase difference between particle displacement and velocity is 90°.
 
+## How It's Best Learned
+Take u = 0.01 sin(4x − 200t) on a string, in meters and seconds, and compare the two speeds. The wave speed is ω/k = 50 m/s, while the peak particle speed is Aω = 2 m/s. Then plot u and ∂u/∂t along x at t = 0 and check that the velocity peaks where u crosses zero and vanishes at each crest.
+
 ## Common Misconceptions
 Particles in a wave do not propagate along with the wave—they remain near their equilibrium position while the wave pattern travels past them.
 

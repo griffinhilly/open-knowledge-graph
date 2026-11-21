@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Processor affinity controls which CPUs a process or thread can execute on, enabling cache optimization and NUMA-aware scheduling. Hard affinity strictly restricts execution to specific CPUs; soft affinity expresses a preference while allowing migration if necessary. Binding processes to CPUs can improve cache hit rates and memory locality on multiprocessor and NUMA systems.
 
+## How It's Best Learned
+On Linux, read a running process's CPU mask with `taskset -p <pid>`, then pin a CPU-bound program with `taskset -c 2` and watch it stay on that core in `htop`. Compare `perf stat -e cpu-migrations` for pinned and unpinned runs of the same program. Then sketch a two-socket NUMA machine and trace where a pinned thread's memory accesses go when its pages sit on the other socket.
+
+## Common Misconceptions
+- Pinning a process to a core makes it run faster. (Affinity avoids the cost of cold caches and remote memory after a move. If the chosen core is busy while others sit idle, the pinned process waits and can run slower.)
+- Without an affinity setting, the scheduler moves threads between cores at random. (Most schedulers already apply soft affinity, preferring the core a thread last ran on and migrating it mainly to balance load.)
+- Binding a thread to one socket's cores keeps all its memory accesses local. (CPU binding controls where the thread runs, not where its pages live. Pages allocated on another node are reached across the interconnect on each cache miss, unless memory placement is also set, for example with `numactl --membind`, or the kernel migrates them.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Processor affinity controls which CPUs a process or thread can execute on, enabl
   answer: true
   explanation: "This is precisely the mechanism: the CPU's hardware cache builds up a warm working set for a process over time. If the scheduler migrates the process to a different core, that cache warmth is lost and must be rebuilt from scratch. Processor affinity — whether soft (preference) or hard (restriction) — keeps the process on the core whose cache is already warm, reducing expensive cache misses. The hardware built the locality; affinity prevents the scheduler from discarding it."
 
-- question: "Hard affinity is generally preferable to soft affinity because it guarantees the process generally runs on a warm cache."
+- question: "Hard affinity is generally preferable to soft affinity because it guarantees the process always runs on a warm cache."
   type: true-false
   answer: false
   explanation: "Hard affinity trades scheduling flexibility for cache locality. If pinned cores are busy and other cores sit idle, the scheduler cannot use those idle cores even when the pinned threads are waiting. This can cause load imbalance and hurt overall throughput. Soft affinity achieves most of the cache benefit — it tries to keep processes on their home core — while preserving the freedom to migrate when load balancing requires it. Hard affinity is the right choice for latency-sensitive applications (real-time audio, HFT) but often the wrong default for general workloads."
@@ -68,4 +76,4 @@ From your study of context switching and CPU dispatch, you know that when the OS
 
 Hard affinity becomes critical on **NUMA (Non-Uniform Memory Access)** systems, where each CPU socket has its own local memory bank. Accessing local memory is fast; accessing a remote socket's memory can take two to three times as long. If a process's data lives in socket 0's memory but the scheduler moves the process to socket 1, every memory access crosses the interconnect. By binding the process to the cores on socket 0, you guarantee that memory accesses stay local. Database servers, real-time audio processing, and high-frequency trading systems routinely use CPU binding for this reason.
 
-The tradeoff is straightforward: affinity improves cache and memory locality at the cost of scheduling flexibility. If you pin four threads to four cores and a fifth thread needs CPU time, it cannot use those pinned cores even if the pinned threads are sleeping. On Linux, the `taskset` command and `sched_setaffinity()` system call control hard affinity; on Windows, `SetProcessAffinityMask()` and `SetThreadAffinityMask()` serve the same purpose. The key insight is that processor affinity is not about making the CPU faster — it is about preventing the scheduler from undoing the locality that the hardware cache hierarchy has already built up.
+The tradeoff is straightforward: affinity improves cache and memory locality at the cost of scheduling flexibility. If you pin four threads to four cores and those cores are busy, the pinned threads must wait even when other cores sit idle. On Linux, the `taskset` command and `sched_setaffinity()` system call control hard affinity; on Windows, `SetProcessAffinityMask()` and `SetThreadAffinityMask()` serve the same purpose. The key insight is that processor affinity is not about making the CPU faster — it is about preventing the scheduler from undoing the locality that the hardware cache hierarchy has already built up.

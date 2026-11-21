@@ -26,6 +26,9 @@ status: validated
 ## Core Idea
 Serial correlation (autocorrelation) in regression errors means Cov(u_t, u_s) ≠ 0 for t ≠ s, violating the Gauss-Markov assumption. Like heteroskedasticity, it does not bias coefficient estimates but makes standard OLS standard errors invalid — typically understating them, leading to overconfidence in results. The Durbin-Watson statistic tests for first-order autocorrelation (AR(1) errors). The standard remedy is heteroskedasticity-and-autocorrelation consistent (HAC) standard errors (Newey-West), which are valid for both heteroskedasticity and serial correlation of unknown form. Alternatively, explicitly modeling the error structure with GLS or FGLS corrects both efficiency and inference.
 
+## How It's Best Learned
+Simulate a regression where both x and the error follow AR(1) processes with ρ = 0.8, and plot the residuals over time to see the long runs. Repeat the simulation many times and compare the spread of the slope estimates with the average OLS standard error, which comes out too small. Then compute Newey-West standard errors and the Durbin-Watson statistic, which should be near 2(1 − 0.8) = 0.4.
+
 ## Common Misconceptions
 - Serial correlation in errors is distinct from including lagged y as a regressor — the latter can create different (but related) biases.
 - Newey-West standard errors require choosing a bandwidth (number of lags); the choice matters and should be reported.
@@ -61,7 +64,7 @@ Serial correlation (autocorrelation) in regression errors means Cov(u_t, u_s) �
 - question: "When serial correlation is detected in regression residuals, the OLS coefficient estimates are biased and should be recalculated using GLS."
   type: true-false
   answer: false
-  explanation: "This is the central misconception about serial correlation. Unlike omitted variable bias or endogeneity, serial correlation in errors does NOT bias OLS coefficient estimates — they remain unbiased and consistent. The problem is entirely in the standard errors (and therefore inference). GLS corrects efficiency and standard errors, not the point estimates. The recommendation to use GLS or Newey-West is about getting valid p-values and confidence intervals, not about fixing biased slopes. Practitioners who re-estimate slopes due to serial correlation are solving the wrong problem."
+  explanation: "This is the central misconception about serial correlation. Unlike omitted variable bias or endogeneity, serial correlation in errors does NOT bias OLS coefficient estimates — they remain unbiased and consistent. The problem is entirely in the standard errors (and therefore inference). GLS gives different, more efficient point estimates along with valid standard errors, but it is not a fix for bias. The recommendation to use GLS or Newey-West is about getting valid p-values and confidence intervals, not about fixing biased slopes. Practitioners who re-estimate slopes due to serial correlation are solving the wrong problem."
 
 - question: "Why does serial correlation in regression errors cause standard errors to be understated, even though the coefficient estimates themselves are unbiased?"
   type: short-answer

@@ -21,7 +21,16 @@ status: validated
 # Linear Polarization: Production and Analysis Methods
 
 ## Core Idea
-Unpolarized light becomes linearly polarized through selective absorption (polarizers), reflection at Brewster's angle, or birefringence. Malus's law describes intensity transmission through crossed polarizers: I = I₀cos²θ. Polarization analysis is critical for optical communications and materials characterization.
+Unpolarized light becomes linearly polarized through selective absorption (polarizers), reflection at Brewster's angle, or birefringence. Malus's law describes intensity transmission through a second polarizer (analyzer) at angle θ to the first: I = I₀cos²θ. Polarization analysis is critical for optical communications and materials characterization.
+
+## How It's Best Learned
+Over a lamp, stack two polarizer sheets and rotate one, recording brightness at 0°, 30°, 45°, 60° and 90°; compare with cos²θ = 1, 0.75, 0.5, 0.25 and 0. Then view glare from a glossy floor through one sheet as you turn it. Finish by sliding a third sheet at 45° between two crossed sheets, predicting the result first.
+
+## Common Misconceptions
+- A polarizer passes light that is already vibrating along its axis and blocks everything else. (It passes the component of each field along its axis, so light polarized at any angle short of 90° partly gets through, and it emerges polarized along the axis.)
+- Light reflected and transmitted at Brewster's angle are both fully polarized. (The reflected beam is fully polarized; the transmitted beam is partly polarized.)
+- Adding a polarizer can only reduce the light that gets through. (Between crossed polarizers, a third sheet at 45° raises transmission from zero to a quarter of the intensity leaving the first sheet.)
+- How much unpolarized light a polarizer passes depends on how the sheet is turned. (An ideal polarizer passes half of unpolarized light at any orientation.)
 
 ## Questions
 

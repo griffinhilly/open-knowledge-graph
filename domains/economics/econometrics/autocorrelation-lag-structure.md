@@ -21,7 +21,15 @@ status: validated
 # Autocorrelation: Structure and Sources
 
 ## Core Idea
-Autocorrelation (serial correlation) occurs when errors are correlated over time: Cov(uₜ, uₛ) ≠ 0 for t ≠ s, often following an AR(1) structure. Sources include omitted variables, model misspecification, or true dynamics. Autocorrelation does not bias OLS but inflates standard errors, invalidating inference.
+Autocorrelation (serial correlation) occurs when errors are correlated over time: Cov(uₜ, uₛ) ≠ 0 for t ≠ s, often following an AR(1) structure. Sources include omitted variables, model misspecification, or true dynamics. Autocorrelation does not bias OLS but makes the usual standard errors wrong (typically too small), invalidating inference.
+
+## How It's Best Learned
+Simulate two error series, one white noise and one AR(1) with ρ = 0.8, and plot each against time and as an ACF. The AR(1) series shows long runs and a slowly decaying ACF. Then fit a straight-line trend to an exponentially growing series with white-noise shocks and plot the residuals. The curved pattern shows how misspecification alone can create autocorrelation.
+
+## Common Misconceptions
+- Autocorrelated residuals prove that the true error process is autoregressive. (A persistent omitted variable or a wrong functional form can leave autocorrelation in the residuals even when the underlying shocks are independent.)
+- Autocorrelation always takes the AR(1) form. (MA(1) errors show correlation at lag 1 only, and seasonal data can show spikes at lag 4 or lag 12; the ACF and PACF reveal which structure is present.)
+- Once residuals look autocorrelated, the fix is to change the standard errors. (If the cause is a missing lag or a misspecified trend, respecifying the model addresses the source; corrected standard errors only repair inference for the model as written.)
 
 ## Questions
 

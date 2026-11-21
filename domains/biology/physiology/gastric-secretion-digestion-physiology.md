@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Gastric parietal cells secrete hydrochloric acid and intrinsic factor; chief cells secrete pepsinogen. Acid activates pepsinogen to pepsin, which initiates protein digestion. Gastric motility churns food into a liquid bolus (chyme) for controlled release into the small intestine. Hormonal and neural signals coordinate acid secretion and motility in response to meal composition, preventing reflux and optimizing digestion.
 
+## How It's Best Learned
+Make a three-row table for one meal: cephalic, gastric and intestinal phases. For each phase, record the trigger, the main signal, its share of acid output (about 30%, 60% and 10%) and whether it stimulates or inhibits secretion. Then add the pepsinogen-to-pepsin step and the mucosal barrier, and use the table to predict what an NSAID or a PPI changes.
+
+## Common Misconceptions
+- The stomach is where most digestion and absorption happen. (Pepsin starts protein digestion, but most digestion and nearly all nutrient absorption take place in the small intestine.)
+- The stomach lining survives acid because its cells are acid-proof. (Protection comes from a bicarbonate-rich mucus layer, tight junctions between cells, rapid cell renewal and mucosal blood flow, supported largely by prostaglandins.)
+- Food entering the stomach makes its contents more acidic right away. (Food buffers gastric acid, so intragastric pH rises at first. That rise and the arriving peptides then drive gastrin release and more acid secretion.)
+
 ## Questions
 
 ```yaml

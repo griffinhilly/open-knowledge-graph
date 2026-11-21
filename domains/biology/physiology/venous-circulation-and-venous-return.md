@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Veins are high-compliance, thin-walled, low-pressure vessels that serve as a capacitance reservoir, holding ~60% of blood volume and acting as the major determinant of cardiac preload. Venous return—the rate of blood returning to the right atrium—depends on the pressure gradient between peripheral veins and the right atrium, opposed by venous compliance and resistance. The skeletal muscle pump (contraction propelling blood against one-way valves) and respiratory pump (negative intrathoracic pressure during inspiration enhancing venous return) are essential mechanisms for venous return against gravity, especially when standing. Cardiac output is ultimately limited by venous return; increased preload via enhanced venous return increases stroke volume via the Frank-Starling mechanism.
 
+## How It's Best Learned
+Draw the circulation as a pump between a small, stiff arterial tank and a large, stretchy venous tank. Mark the venous pressures at the ankle and right atrium during standing. Then run three cases through the drawing: standing still, walking, and sympathetic venoconstriction. For each, say what happens to venous volume, venous return, preload, and stroke volume.
+
+## Common Misconceptions
+- Veins are passive return pipes. (Veins hold most of the blood volume, and sympathetic venoconstriction shifts blood toward the heart and raises preload.)
+- Venous valves push blood toward the heart. (Valves only stop backflow; the push comes from muscle compression of the veins and from the pressure changes of breathing.)
+- Venous return and cardiac output are independent and can differ for long periods. (The circulation is a closed loop, so in a steady state venous return equals cardiac output.)
+- Breathing in slows venous return because the expanding lungs press on the veins. (During inspiration, intrathoracic pressure becomes more negative, which draws blood into the chest veins and right atrium.)
+
 ## Questions
 
 ```yaml

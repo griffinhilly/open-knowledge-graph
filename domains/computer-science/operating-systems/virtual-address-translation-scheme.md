@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Paging divides virtual and physical spaces into fixed-size pages; a page table maps virtual page numbers to physical frame numbers. Multi-level page tables reduce memory overhead; TLBs (translation lookaside buffers) cache recent translations for hardware-speed lookups.
 
+## How It's Best Learned
+Translate an address by hand. With 4 KB pages and 32-bit addresses, 0x0000A3F4 splits into VPN 0xA and offset 0x3F4; if page 0xA maps to frame 0x2C, the physical address is 0x2C3F4. Then split the same VPN into two 10-bit indices (directory 0, table 10) and count the memory references for the access: three on a TLB miss, one on a hit.
+
+## Common Misconceptions
+- The TLB stores page contents. (It caches translations: a page number mapped to a frame number, with permission bits. The data comes from the CPU caches or main memory.)
+- Multi-level page tables make each lookup faster. (They save memory by leaving out tables for unmapped regions. On a TLB miss, each level adds a memory read, so a walk is slower than a single-level lookup.)
+- Consecutive virtual pages sit in consecutive physical frames. (Each page maps on its own, so neighboring virtual pages can land in scattered frames. This is how paging avoids external fragmentation.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Paging divides virtual and physical spaces into fixed-size pages; a page table m
   answer: 1
   explanation: "A flat page table needs one entry per virtual page. A 64-bit address space with 4 KB pages has 2^52 possible pages — storing one 8-byte entry per page would require 32 petabytes per process. Multi-level page tables solve this by only allocating page table nodes for virtual address ranges the process actually uses. Unmapped regions (the vast majority of a 64-bit space) require no page table storage at all, making the structure sparse and practical."
 
-- question: "On a TLB hit, the CPU is expected to still access main memory once to verify the cached translation has not been invalidated."
+- question: "On a TLB hit, the CPU must still access main memory once to verify the cached translation has not been invalidated."
   type: true-false
   answer: false
   explanation: "The entire purpose of the TLB is to eliminate page table memory accesses for the common case. On a TLB hit, the cached virtual-to-physical translation is used directly in a single cycle — no main memory access is needed for address translation. If TLB entries required verification on every access, the performance benefit would be entirely lost. Entries are invalidated by the OS on context switches and explicit flushes; between invalidations, cached translations are trusted."

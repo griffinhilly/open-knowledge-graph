@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The small intestine absorbs most nutrients via specific transporters: glucose and galactose by active transport, fructose by facilitated diffusion, amino acids by cotransporters. Fat is emulsified by bile and absorbed as monoglycerides and fatty acids, then resynthesized into triglycerides for packaging into chylomicrons. The intestinal epithelium continuously renews (every 3-5 days) and maintains a selective barrier via tight junctions.
 
+## How It's Best Learned
+Draw one enterocyte with its apical and basolateral membranes. Place SGLT1 and GLUT5 on the apical side, and GLUT2 and the Na⁺/K⁺-ATPase on the basolateral side. Trace glucose, fructose, and a fatty acid from the lumen to blood or lymph. Then remove one part at a time, such as the pump or the bile salts, and predict which nutrient's absorption fails.
+
+## Common Misconceptions
+- Glucose and fructose are absorbed the same way because both are simple sugars. (Glucose enters through SGLT1, which depends on the sodium gradient; fructose enters through GLUT5, which does not need sodium.)
+- Absorbed fat goes straight into blood capillaries like the other nutrients. (Enterocytes rebuild triglycerides and package them into chylomicrons, which enter the lacteals and reach the blood through the thoracic duct.)
+- Bile digests fat. (Bile salts emulsify fat and form micelles; pancreatic lipase does the chemical breakdown into fatty acids and monoglycerides.)
+- SGLT1 uses ATP directly to pull glucose in. (SGLT1 is secondary active transport: it draws energy from the sodium gradient, and the basolateral Na⁺/K⁺-ATPase spends ATP to keep that gradient.)
+
 ## Questions
 
 ```yaml

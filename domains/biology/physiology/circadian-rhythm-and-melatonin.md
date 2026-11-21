@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The suprachiasmatic nucleus (SCN) acts as the body's master clock, synchronizing circadian rhythms of body temperature, hormone secretion, cortisol levels, and metabolism to the light-dark cycle via phototransduction in intrinsically photosensitive retinal ganglion cells. Melatonin from the pineal gland signals darkness and promotes sleep, with its secretion suppressed by light exposure and enhanced during nighttime.
 
+## How It's Best Learned
+Draw a 24-hour timeline and place the evening rise in melatonin, the early-morning low in core body temperature and the cortisol rise before waking. Then mark how light shifts the clock: light in the evening delays it, and light after the temperature low advances it. Use the timeline to work out when a traveler flying east should seek or avoid bright light.
+
+## Common Misconceptions
+- Melatonin works like a sleeping pill. (It acts mainly as a darkness timing signal. Its direct sleep-promoting effect is mild, and supplements work best for shifting the clock.)
+- Without daylight the body loses its daily rhythms. (The SCN keeps running in constant darkness with a period close to 24 hours. Light resets it each day.)
+- Melatonin is a sleep hormone, so night-active animals release it during the day while they sleep. (Melatonin rises at night in both day-active and night-active species. It signals darkness, not sleep.)
+- The SCN is the body's one and only clock. (The liver, gut and muscles have their own molecular clocks. The SCN keeps them synchronized.)
+
 ## Questions
 
 ```yaml

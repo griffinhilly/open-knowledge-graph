@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 The bicarbonate buffer system is the body's primary pH buffer; CO2 and HCO3- form a buffer pair whose ratio determines pH via the Henderson-Hasselbalch equation. Chemoreceptors sense pH and CO2, adjusting ventilation to exhale excess CO2 and restore pH. Respiratory compensation occurs within minutes, while renal mechanisms take hours but are more powerful for sustained correction.
 
+## How It's Best Learned
+Work the Henderson-Hasselbalch equation with numbers. Normal HCO₃⁻ of 24 and PCO₂ of 40 give 24/1.2 = 20, log 20 ≈ 1.3, pH 7.4. Halve HCO₃⁻ to 12 and pH falls to 7.1. Then let ventilation lower PCO₂ to 25: 12/0.75 = 16, log 16 ≈ 1.2, pH about 7.3. The pH improves but stays below 7.4, which is partial compensation.
+
+## Common Misconceptions
+- A low PCO₂ means the primary problem is respiratory alkalosis. (Low PCO₂ can be the lungs compensating for metabolic acidosis. Check the pH first: if pH is acidic and HCO₃⁻ is low, the low PCO₂ is the compensation.)
+- Because the lungs exhale CO₂ and not H⁺, breathing cannot change the body's acid level. (Exhaling CO₂ pulls CO₂ + H₂O ⇌ H⁺ + HCO₃⁻ to the left, which consumes H⁺. This is why CO₂ is called a volatile acid.)
+- Respiratory compensation can bring pH all the way back to 7.4. (It moves pH toward normal but stops short, partly because the falling PCO₂ and rising pH weaken the drive to breathe.)
+- The lungs can compensate for a disorder of breathing itself. (When the primary problem is in ventilation, the lungs cannot correct it. The kidneys compensate by adjusting plasma HCO₃⁻.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +72,7 @@ The bicarbonate buffer system is the body's primary pH buffer; CO2 and HCO3- for
 - question: "Why does the bicarbonate buffer system depend on the ratio of HCO3- to CO2 rather than the absolute concentration of either component alone?"
   type: short-answer
   answer: "The Henderson-Hasselbalch equation shows pH is determined by the logarithm of [HCO3-]/[0.03 × PCO2] — only the ratio matters. This is because buffering is a chemical equilibrium: what determines where CO2 + H2O ⇌ H+ + HCO3- sits is the relative amounts of each component, not their absolute values. This is why the respiratory and renal systems can cooperate: the lungs lower CO2 (shrinking the denominator) and the kidneys raise HCO3- (enlarging the numerator), both shifting the ratio toward the normal 20:1 that yields pH 7.4. A patient could have abnormally high absolute levels of both components, but if the ratio is 20:1, pH is still 7.4."
-  explanation: "The ratio-dependence is also why partial compensation can normalize pH even while both components remain abnormal. Recognizing this is the key to reading compensated blood gas results clinically."
+  explanation: "The ratio-dependence is also why compensation can bring pH close to normal even while both components remain abnormal. Recognizing this is the key to reading compensated blood gas results clinically."
 ```
 
 ## Explainer

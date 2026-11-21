@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 R² = 1 - (RSS / TSS) measures the fraction of variation in Y explained by regressors, ranging from 0 to 1. Higher values indicate better fit, but R² cannot determine whether the model is causal or whether omitted variables bias estimates.
 
+## How It's Best Learned
+Compute R² by hand from RSS and TSS for a five-point data set, and check that in simple regression it equals the squared correlation of x and y. Then add a column of random noise as an extra regressor and refit: R² rises a little while adjusted R² usually falls. This shows why R² alone cannot choose between models.
+
+## Common Misconceptions
+- A high R² means the coefficients are unbiased or causal. (R² measures in-sample fit. Bias depends on identification, such as whether confounders are omitted.)
+- A low R² means the model is useless. (A randomized experiment can have a small R² and still give an unbiased treatment effect, because the outcome has many other causes.)
+- If adding a variable raises R², the variable belongs in the model. (R² cannot fall when a regressor is added, even pure noise. Adjusted R² or out-of-sample checks are better guides.)
+
 ## Questions
 
 ```yaml

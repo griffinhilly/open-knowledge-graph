@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Parallel trends requires that absent treatment, treated and control groups follow identical outcome trends. Untestable using post-treatment data alone, but examinable using pre-treatment periods: if trends diverge before treatment, the assumption is questionable. Placebo tests and sensitivity analysis are essential for credibility.
 
+## How It's Best Learned
+Plot pre-treatment trends for treated and control groups before running any regression. A visual inspection is often more informative than a formal pre-trends test. Then run an event study specification and check whether pre-treatment coefficients are near zero.
+
+## Common Misconceptions
+- Parallel pre-treatment trends prove the assumption holds. (Pre-trends are evidence about the past. The assumption concerns the post-treatment counterfactual, which is never observed.)
+- Parallel trends requires the two groups to have the same outcome levels. (DiD allows a constant gap in levels. The assumption is about equal changes over time in the absence of treatment.)
+- A pre-trends test that fails to reject shows the trends are parallel. (A test with few pre-periods or noisy data has low power and can miss real differences in trends.)
+- If trends are parallel in levels, they are also parallel in logs. (When the groups start at different levels, parallel trends on one scale generally fail on the other, so the assumption depends on how the outcome is measured.)
+
 ## Questions
 
 ```yaml
@@ -67,6 +76,3 @@ The fundamental difficulty is that parallel trends is a counterfactual claim. Yo
 What you *can* do is look at the pre-treatment record. If treated and control groups had parallel trends before the treatment began, that pattern gives indirect evidence that they would have continued in parallel. The standard diagnostic is to plot both groups' outcome means over multiple pre-treatment periods and visually inspect whether their trajectories run parallel. More formally, you can run an **event study regression** that includes leads and lags of treatment: the coefficients on pre-treatment leads should be near zero and statistically insignificant if the parallel trends assumption holds. Significant pre-treatment trends ("pre-trends") are a red flag — they suggest the groups were on diverging paths before treatment, which undermines the DiD identification.
 
 **Placebo tests** offer another layer of scrutiny. If you assign treatment to a group that wasn't actually treated (or choose a fake treatment date for the real group) and the DiD estimator finds a large "effect," that is evidence against the parallel trends assumption — something other than the treatment is producing the pattern. Sensitivity analysis using different control groups, different time windows, or weighting schemes (like synthetic control or **callaway-santanna** estimators for staggered rollout designs) can further probe robustness. A compelling DiD paper does not merely apply the formula — it builds a case that the parallel trends assumption is plausible, using all of these tools together.
-
-## How It's Best Learned
-Plot pre-treatment trends for treated and control groups before running any regression. A visual inspection is often more informative than a formal pre-trends test. Then run an event study specification and check whether pre-treatment coefficients are near zero.

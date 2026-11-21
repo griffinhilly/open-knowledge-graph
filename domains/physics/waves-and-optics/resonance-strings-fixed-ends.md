@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A string fixed at both ends resonates when its length equals an integer number of half-wavelengths: L = nλ/2. This produces standing waves with fixed nodes at the ends and resonant frequencies fₙ = nv/(2L), where n = 1,2,3... defines the harmonic number.
 
+## How It's Best Learned
+Drive an elastic cord with a vibrator and slowly raise the frequency; steady patterns with 1, 2, 3 and 4 loops appear at whole-number multiples of the lowest frequency. Then touch a guitar string lightly at its midpoint while plucking it. This damps every harmonic with an antinode at the middle, so the second harmonic becomes the lowest and the note jumps an octave.
+
+## Common Misconceptions
+- Higher harmonics travel faster along the string. (On an ideal string every harmonic travels at the same speed √(T/μ); higher harmonics have shorter wavelengths and higher frequencies.)
+- The number of loops equals the number of nodes. (The nth harmonic has n loops and n + 1 nodes, counting the two fixed ends.)
+- The fundamental's wavelength equals the string length. (Half a wavelength fits on the string, so λ₁ = 2L.)
+- A plucked string vibrates at its fundamental alone. (A pluck excites many harmonics at once, and the pluck point sets their mix.)
+
 ## Questions
 
 ```yaml

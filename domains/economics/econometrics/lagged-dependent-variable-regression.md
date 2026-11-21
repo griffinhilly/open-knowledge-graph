@@ -25,7 +25,15 @@ status: validated
 # Lagged Dependent Variable Regression
 
 ## Core Idea
-The model Yₜ = β₀ + β₁Yₜ₋₁ + β₂Xₜ + uₜ includes lagged Y; β₁ measures persistence and dynamic adjustment. OLS remains consistent if uₜ is serially uncorrelated and exogenous, but standard errors require adjustment for the correlation between Yₜ₋₁ and subsequent errors.
+The model Yₜ = β₀ + β₁Yₜ₋₁ + β₂Xₜ + uₜ includes lagged Y; β₁ measures persistence and dynamic adjustment. OLS remains consistent if uₜ is serially uncorrelated and exogenous, but it is biased in finite samples because Yₜ₋₁ is correlated with past errors.
+
+## How It's Best Learned
+Simulate the model in a spreadsheet with β₀ = 0 and no error term. Start with X and Y at zero, raise X to 1 permanently, and track Y period by period. With β₁ = 0.5 and β₂ = 1, Y goes to 1, then 1.5, then 1.75, approaching the long-run effect β₂/(1 − β₁) = 2. Repeat with β₁ = 0.9 to see slower adjustment toward a long-run effect of 10.
+
+## Common Misconceptions
+- The coefficient on Xₜ is the full effect of X on Y. (β₂ is only the immediate effect. A permanent one-unit change in X has a long-run effect of β₂/(1 − β₁), which is larger in size than β₂ when 0 < β₁ < 1.)
+- Once Yₜ₋₁ is in the model, serial correlation in the errors no longer matters. (If the errors are autocorrelated, Yₜ₋₁ is correlated with the current error through uₜ₋₁, and OLS becomes inconsistent. Checking the residuals for serial correlation is part of validating the model.)
+- A β₁ of 0.9 means shocks fade quickly because the process is stationary. (A shock decays as β₁ raised to the number of periods, so with 0.9 about 59% of it remains after five periods. Stationarity means the shock dies out eventually, not quickly.)
 
 ## Questions
 
@@ -58,7 +66,7 @@ The model Yₜ = β₀ + β₁Yₜ₋₁ + β₂Xₜ + uₜ includes lagged Y; �
 - question: "When residuals from a lagged dependent variable regression show serial autocorrelation, this is a signal that the exogeneity assumption for Yₜ₋₁ may be violated, making OLS estimates biased."
   type: true-false
   answer: true
-  explanation: "Serial autocorrelation in the residuals means uₜ is correlated with uₜ₋₁. But Yₜ₋₁ depends on uₜ₋₁ (since Yₜ₋₁ = β₀ + β₁Yₜ₋₂ + β₂Xₜ₋₁ + uₜ₋₁), so Yₜ₋₁ is correlated with uₜ. This violates the OLS exogeneity condition, causing bias. This is why testing for serial correlation (Durbin-Watson, Breusch-Godfrey) is essential in LDV models — it is not just a specification nicety but a direct check on whether OLS is consistent."
+  explanation: "Serial autocorrelation in the residuals means uₜ is correlated with uₜ₋₁. But Yₜ₋₁ depends on uₜ₋₁ (since Yₜ₋₁ = β₀ + β₁Yₜ₋₂ + β₂Xₜ₋₁ + uₜ₋₁), so Yₜ₋₁ is correlated with uₜ. This violates the OLS exogeneity condition, causing bias. This is why testing for serial correlation (Breusch-Godfrey or Durbin's h; the ordinary Durbin-Watson statistic is biased toward 2 when a lagged dependent variable is a regressor) is essential in LDV models — it is not just a specification nicety but a direct check on whether OLS is consistent."
 
 - question: "Explain the difference between the short-run and long-run effects of X on Y in a lagged dependent variable model, and derive why the long-run multiplier is β₂/(1 − β₁)."
   type: short-answer
@@ -72,4 +80,4 @@ Your multiple regression model assumes that the regressors explain current outco
 
 The coefficient β₁ on the lagged dependent variable has a clean interpretation: it measures **persistence**, the fraction of a deviation from steady state that carries forward one period. If β₁ = 0.8, a one-unit shock to Y today fades to 0.8 units next period, 0.64 the period after, and so on — a geometric decay you may recognize from sequences. When 0 < β₁ < 1, the process is stationary and mean-reverting. The dynamic effect of X on Y also becomes richer: a one-unit increase in X today raises Y immediately by β₂, but also raises Yₜ₊₁ by β₁β₂ (via the lagged term), and Yₜ₊₂ by β₁²β₂, continuing indefinitely. The total **long-run effect** of X on Y is β₂ / (1 − β₁), substantially larger than the immediate impact when β₁ is close to 1.
 
-From your time series basics you know that the relationship between Yₜ and Yₜ₋₁ creates a structural constraint on the error term. OLS on this model requires that uₜ be serially uncorrelated — if errors are themselves autocorrelated, then Yₜ₋₁ will be correlated with uₜ through the chain Yₜ₋₁ → uₜ₋₁ → uₜ, violating the exogeneity condition and biasing estimates. This is why you cannot simply import a cross-sectional regression mindset into dynamic time series. Testing residuals for serial correlation (Durbin-Watson or Breusch-Godfrey) is not optional — it is the diagnostic that validates your model. If autocorrelation is present, the solution is either to add more lags or to specify the error structure explicitly, not to ignore it.
+From your time series basics you know that the relationship between Yₜ and Yₜ₋₁ creates a structural constraint on the error term. OLS on this model requires that uₜ be serially uncorrelated — if errors are themselves autocorrelated, then Yₜ₋₁ will be correlated with uₜ through the chain Yₜ₋₁ → uₜ₋₁ → uₜ, violating the exogeneity condition and biasing estimates. This is why you cannot simply import a cross-sectional regression mindset into dynamic time series. Testing residuals for serial correlation (Breusch-Godfrey or Durbin's h, since the ordinary Durbin-Watson statistic is biased toward 2 when Yₜ₋₁ is a regressor) is not optional — it is the diagnostic that validates your model. If autocorrelation is present, the solution is either to add more lags or to specify the error structure explicitly, not to ignore it.

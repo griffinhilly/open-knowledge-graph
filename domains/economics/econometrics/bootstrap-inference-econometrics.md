@@ -30,6 +30,11 @@ Bootstrap methods construct empirical sampling distributions by repeatedly resam
 ## How It's Best Learned
 Start with the nonparametric bootstrap: resample observations with replacement, recompute the estimator, and repeat many times. Compare bootstrap standard errors to parametric assumptions to assess robustness.
 
+## Common Misconceptions
+- The bootstrap gives valid inference for any estimator. (It can fail for statistics such as the sample maximum, or for parameters at the edge of their allowed range, where resampling does not mimic the true sampling distribution.)
+- The bootstrap fixes the problems of very small samples. (Its justification is large-sample; with few observations the empirical distribution can be a poor stand-in for the population.)
+- Resampling individual rows is fine for clustered data. (If errors are correlated within clusters, such as students in the same school, resampling whole clusters preserves that dependence; resampling rows understates the variance.)
+
 ## Questions
 
 ```yaml

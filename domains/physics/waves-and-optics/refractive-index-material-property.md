@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The refractive index n = c/v is the ratio of light speed in vacuum (c) to light speed in the material (v). Water has n ≈ 1.33, glass typically n ≈ 1.5, and vacuum has n = 1 by definition. Refractive index is wavelength-dependent (dispersion), generally increasing as wavelength decreases. Higher refractive index means slower light and greater bending.
 
+## How It's Best Learned
+Compute the speed of light in water, glass and diamond from v = c/n: about 2.26, 2.0 and 1.24 × 10⁸ m/s. Then lower a borosilicate (Pyrex-type) glass rod into vegetable oil and watch it nearly vanish, because the two indices nearly match. In water the same rod stays plainly visible, since the index gap is larger.
+
+## Common Misconceptions
+- A higher refractive index means a denser material. (Index and mass density often rise together but not always; vegetable oil is less dense than water yet has a higher index.)
+- A material has a single refractive index. (n varies with wavelength, so a quoted value refers to one wavelength.)
+- How much a material bends light is set by its own index alone. (Bending at a boundary depends on both indices; a ray entering glass from water bends less than one entering glass from air.)
+- Light slows in glass because it keeps colliding with atoms. (The slowing comes from the wave driving the material's electrons, whose re-radiated waves combine with the original to give a slower wave; no collisions are involved.)
+
 ## Questions
 
 ```yaml
@@ -49,10 +58,10 @@ The refractive index n = c/v is the ratio of light speed in vacuum (c) to light 
   answer: false
   explanation: "This is false — refractive index is wavelength-dependent, a property called dispersion. Blue light (shorter wavelength) typically has a higher n in glass than red light (longer wavelength), because blue light is closer to the ultraviolet resonance frequencies of the material's electrons and couples more strongly with them. If n were constant across wavelengths, prisms would produce no spectrum and rainbows would not exist."
 
-- question: "The refractive index of any ordinary material must be greater than or equal to 1."
+- question: "For visible light, the refractive index of any ordinary transparent material is greater than or equal to 1."
   type: true-false
   answer: true
-  explanation: "True. By definition n = c/v, where c is the speed of light in vacuum and v is the speed in the material. Since light can only slow down in a material (v ≤ c), the ratio n = c/v ≥ 1 always. Vacuum has n = 1 exactly. No ordinary material allows light to travel faster than c, so n < 1 is not possible for real materials in normal conditions."
+  explanation: "True. By definition n = c/v, where c is the speed of light in vacuum and v is the speed in the material. Transparent materials such as glass, water and plastic slow visible light (v < c), so n = c/v > 1. Vacuum has n = 1 exactly. Outside this regime n can fall below 1, as for X-rays in matter, plasmas, or silver at visible wavelengths; there the wave crests travel faster than c, but no signal or energy does."
 
 - question: "Why is the refractive index described as a 'material property' rather than simply a number that describes how light bends at a surface? What does it actually encode about the material?"
   type: short-answer
@@ -62,7 +71,7 @@ The refractive index n = c/v is the ratio of light speed in vacuum (c) to light 
 
 ## Explainer
 
-From Snell's law, you know that light bends when it crosses a boundary between two media because its speed changes. The **refractive index** n is the number that quantifies how much a given material slows light: n = c/v, where c is the speed of light in vacuum (~3 × 10⁸ m/s) and v is the speed of light in that material. Since light can only slow down, not speed up, n is always ≥ 1. Vacuum has n = 1 exactly; air is so close to vacuum that n_air ≈ 1.0003, usually rounded to 1. Water slows light by about 25% (n ≈ 1.33), and glass slows it by about 33% (n ≈ 1.5). Diamond, famous for its intense sparkle, has n ≈ 2.42 — light travels at less than half its vacuum speed inside a diamond.
+From Snell's law, you know that light bends when it crosses a boundary between two media because its speed changes. The **refractive index** n is the number that quantifies how much a given material slows light: n = c/v, where c is the speed of light in vacuum (~3 × 10⁸ m/s) and v is the speed of light in that material. In transparent materials at visible wavelengths light travels slower than in vacuum, so n > 1 there. (In special cases, such as X-rays passing through matter, n dips slightly below 1: the wave crests outrun c, but no signal or energy does.) Vacuum has n = 1 exactly; air is so close to vacuum that n_air ≈ 1.0003, usually rounded to 1. Water slows light by about 25% (n ≈ 1.33), and glass slows it by about 33% (n ≈ 1.5). Diamond, famous for its intense sparkle, has n ≈ 2.42 — light travels at less than half its vacuum speed inside a diamond.
 
 Snell's law — which you already know — takes on a cleaner form in terms of refractive indices: n₁ sin θ₁ = n₂ sin θ₂. When light passes from a low-n medium to a high-n medium (say, from air into glass), it slows and bends toward the normal. When it passes from high-n to low-n (glass into air), it speeds up and bends away from the normal. The larger the difference in refractive indices between two materials, the more dramatic the bending at their interface. This is why the air-glass interface in a lens redirects light rays to a focus, and why a coin in a glass of water appears to be in a different position than it actually is.
 

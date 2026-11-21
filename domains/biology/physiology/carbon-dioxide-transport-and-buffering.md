@@ -23,7 +23,16 @@ status: validated
 # Carbon Dioxide Transport and the Bicarbonate Buffer System
 
 ## Core Idea
-Carbon dioxide is transported in blood as dissolved gas, carbaminohemoglobin, and bicarbonate ion, with the bicarbonate buffer system playing the largest role (~87%) in CO2 carriage and pH regulation. The chloride shift and Haldane effect couple CO2 and oxygen transport, enabling efficient gas exchange.
+Carbon dioxide is transported in blood as dissolved gas, carbaminohemoglobin, and bicarbonate ion, with the bicarbonate buffer system playing the largest role (about 70%) in CO2 carriage and pH regulation. The chloride shift and Haldane effect couple CO2 and oxygen transport, enabling efficient gas exchange.
+
+## How It's Best Learned
+Draw one red blood cell in a tissue capillary and trace CO₂ along all three routes: dissolved, bound to globin amino groups, and converted by carbonic anhydrase to H⁺ and HCO₃⁻, with HCO₃⁻ leaving in exchange for Cl⁻ and H⁺ binding to deoxyhemoglobin. Then redraw the same cell in a lung capillary with every arrow reversed. Finally, ask which route a carbonic anhydrase inhibitor would slow most.
+
+## Common Misconceptions
+- Most CO₂ travels dissolved in plasma because CO₂ is very soluble. (Dissolved CO₂ carries only about 7–10% of the total. Most travels as bicarbonate.)
+- CO₂ competes with oxygen for the same site on hemoglobin. (CO₂ binds amino groups on the globin chains to form carbaminohemoglobin. Carbon monoxide is the gas that competes for the heme site.)
+- The Bohr effect and the Haldane effect are the same thing. (The Bohr effect is CO₂ and H⁺ lowering hemoglobin's oxygen affinity. The Haldane effect is oxygen binding lowering hemoglobin's capacity for CO₂ and H⁺.)
+- Bicarbonate is formed mainly in the plasma. (Plasma has little carbonic anhydrase, so most of the conversion happens inside red blood cells. The bicarbonate then moves into plasma by the chloride shift.)
 
 ## Questions
 

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 In sharp RDD, treatment is a deterministic function of a running variable cᵢ, with discontinuous assignment at threshold c*. The causal effect is the discontinuity in E[Y|cᵢ] at c*. Nonparametric local regression near the cutoff or global polynomial fitting identifies this effect under continuity of potential outcomes.
 
+## How It's Best Learned
+Simulate a running variable from 0 to 100 with a cutoff at 50 and a known jump of 5 in the outcome there. Plot binned means of the outcome against the running variable, then fit local linear regressions on each side and read the gap at 50. Repeat with several bandwidths, and run the density and covariate checks on the same data.
+
+## Common Misconceptions
+- RD estimates the effect for everyone who is treated. (The sharp RD estimate is the effect for units at the cutoff. Extending it to units far from the cutoff needs extra assumptions.)
+- Continuity means the outcome must be a straight line in the running variable. (It only requires the expected potential outcomes to change smoothly at the cutoff. The relationship can curve.)
+- A high-degree global polynomial gives a more accurate RD estimate. (High-degree global polynomials can be unstable near the cutoff, which sits at the edge of each side's data. Local linear regression in a window is the usual choice.)
+- A jump in the outcome at the cutoff shows the design is valid. (The jump is the estimate, not a check. Sorting around the cutoff or jumps in pre-determined covariates can create a jump that the treatment did not cause.)
+
 ## Questions
 
 ```yaml

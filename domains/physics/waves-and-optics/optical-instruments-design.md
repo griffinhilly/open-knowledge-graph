@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Optical instruments combine lenses, mirrors, and apertures to magnify or resolve objects beyond unaided eye capability. Microscopes maximize angular magnification and resolution; telescopes maximize light-gathering and angular magnification. Each type involves design tradeoffs between magnification, resolution, aberration correction, and field of view.
 
+## How It's Best Learned
+Compare two telescopes on paper, with 70 mm and 200 mm objectives, both of focal length 900 mm and used with a 10 mm eyepiece. Both give 90×, but the larger one gathers about 8 times the light and resolves about 0.7 arcseconds instead of 2.0 at 550 nm. Swapping to a 5 mm eyepiece doubles both magnifications and changes neither of the other numbers.
+
+## Common Misconceptions
+- A bigger magnification number means a better instrument. (Magnification enlarges; fine detail is limited by resolution, set by aperture and wavelength, and brightness by aperture area.)
+- A longer-focal-length objective lets a telescope see finer detail. (It raises the magnification with a given eyepiece, but resolving power depends on the objective's diameter.)
+- Better-made lenses can beat the diffraction limit. (Even aberration-free optics are limited by diffraction, to roughly half a wavelength in a light microscope; finer detail needs shorter wavelengths or other techniques.)
+- A telescope's main job is to make things look bigger. (For faint objects its main job is collecting light, which grows with the square of the objective's diameter.)
+
 ## Questions
 
 ```yaml
@@ -53,12 +62,12 @@ Optical instruments combine lenses, mirrors, and apertures to magnify or resolve
 - question: "In a compound microscope, using a higher-power eyepiece usually reveals finer structural detail that a lower-power eyepiece would miss."
   type: true-false
   answer: false
-  explanation: "The eyepiece is a magnifying glass applied to the intermediate image formed by the objective. It can only magnify what the objective already resolved — it cannot add new information. If the objective lens has already reached its diffraction limit, a more powerful eyepiece produces 'empty magnification': a larger but equally blurry image. Resolution is determined by the objective's numerical aperture (related to its focal length and the wavelength of light), not by the eyepiece."
+  explanation: "The eyepiece is a magnifying glass applied to the intermediate image formed by the objective. It can only magnify what the objective already resolved — it cannot add new information. If the objective lens has already reached its diffraction limit, a more powerful eyepiece produces 'empty magnification': a larger but equally blurry image. Resolution is set by the wavelength of light and the objective's numerical aperture (NA = n sin θ, where θ is the half-angle of the cone of light the objective accepts), not by the eyepiece."
 
 - question: "Why does increasing magnification beyond a certain point fail to reveal additional detail in a light microscope?"
   type: short-answer
   answer: "Magnification and resolution are independent. The objective lens sets the resolution — the finest detail it can distinguish — based on the wavelength of light and its numerical aperture (approximately λ/2 for visible light, ~200 nm). Once that limit is reached, any further magnification just enlarges the already-blurred image without recovering new information. This is called 'empty magnification.' To resolve finer detail, you must use shorter-wavelength radiation (ultraviolet, electrons) rather than higher magnification."
-  explanation: "This is the central design constraint of all optical instruments: magnification and resolution are not the same thing. A 100× objective can resolve features a 10× objective cannot, because higher-power objectives have larger numerical apertures and shorter effective wavelengths. But switching from a 5× to a 25× eyepiece on the same objective adds no new structural information — only enlargement of the same resolution limit."
+  explanation: "This is the central design constraint of all optical instruments: magnification and resolution are not the same thing. A 100× objective can resolve features a 10× objective cannot, because higher-power objectives usually have larger numerical apertures. But switching from a 5× to a 25× eyepiece on the same objective adds no new structural information — only enlargement of the same resolution limit."
 ```
 
 ## Explainer

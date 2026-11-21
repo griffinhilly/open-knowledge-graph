@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 An AR(p) model regresses a series on its own p lags: yₜ = c + φ₁yₜ₋₁ + ... + φₚyₜ₋ₚ + εₜ. Order p is chosen using ACF/PACF plots or information criteria; AR models capture temporal dependence and form the basis for ARMA and ARIMA extensions.
 
+## How It's Best Learned
+Start with an AR(1) and compute its ACF by hand: with φ₁ = 0.5 the autocorrelations are 0.5, 0.25, 0.125, while the PACF is 0.5 at lag 1 and zero after. Then simulate AR(1) and AR(2) series, compare their ACF and PACF plots with that pattern, and fit orders 1 through 4 to see which one BIC picks.
+
+## Common Misconceptions
+- An AR(p) is stationary as long as each φ coefficient is below 1 in absolute value. (Stationarity depends on the roots of the characteristic polynomial; an AR(2) with φ₁ = 0.6 and φ₂ = 0.5 is nonstationary because the coefficients sum to more than 1.)
+- The constant c is the mean of the series. (For a stationary AR(1) the mean is c/(1 − φ₁), so c = 2 with φ₁ = 0.5 gives a mean of 4.)
+- Adding more lags always improves forecasts. (Extra lags raise in-sample fit but add estimation noise, so information criteria or out-of-sample checks often favor a lower order.)
+
 ## Questions
 
 ```yaml

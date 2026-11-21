@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Open pipes (open at both ends) resonate at frequencies fₙ = nv/(2L) for all integers n ≥ 1. Closed pipes (closed at one end) resonate at frequencies fₙ = (2n-1)v/(4L) for n ≥ 1, producing only odd harmonics. Open ends correspond to pressure antinodes; closed ends to pressure nodes.
 
+## How It's Best Learned
+Blow across one end of a narrow tube about 50 cm long, then cover the far end with your palm and blow again; the pitch drops by about an octave. Sketch pressure nodes and antinodes for the first three resonances of each case. For L = 0.5 m and v = 340 m/s, the ideal formulas give 340, 680 and 1020 Hz open, and 170, 510 and 850 Hz closed.
+
+## Common Misconceptions
+- A closed end is a pressure node because the air there cannot move. (Air cannot move at a closed end, so it is a displacement node, which makes it a pressure antinode.)
+- The second resonance of a closed pipe is twice its fundamental. (A closed pipe has only odd harmonics, so its next resonance is three times the fundamental.)
+- Closing one end of an open pipe raises its pitch. (It lowers the fundamental from v/(2L) to v/(4L), an octave down.)
+- A pipe's resonant frequencies depend mainly on what it is made of. (For a rigid pipe they are set by its length, its end conditions and the speed of sound in the air inside.)
+
 ## Questions
 
 ```yaml
@@ -41,10 +50,10 @@ Open pipes (open at both ends) resonate at frequencies fₙ = nv/(2L) for all in
   options:
     - "170 Hz — the fundamental of the closed pipe, which is also its first (not second) resonance"
     - "510 Hz — closed pipes support only odd harmonics, so the second resonance is the third harmonic: f₃ = 3v/(4L) = 3×340/(4×0.5) = 510 Hz"
-    - "680 Hz — twice the fundamental, as if the pipe had even harmonics like an open pipe"
+    - "680 Hz — the second harmonic of an open pipe of the same length, as if the closed pipe had even harmonics"
     - "340 Hz — the fundamental of an open pipe of the same length"
   answer: 1
-  explanation: "The fundamental of a closed pipe is f₁ = v/(4L) = 340/(4×0.5) = 170 Hz. Because closed pipes only support odd harmonics, there is no second harmonic — the next resonance is the third harmonic: f₃ = 3v/(4L) = 510 Hz. Option C (680 Hz = 2×170 Hz) represents the non-existent second harmonic; closed pipes skip all even harmonics. This is the key distinction from open pipes, which do support all harmonics (170 Hz, 340 Hz, 510 Hz, ...). A student who forgets that closed pipes have only odd harmonics will incorrectly guess 340 Hz or 680 Hz as the second resonance."
+  explanation: "The fundamental of a closed pipe is f₁ = v/(4L) = 340/(4×0.5) = 170 Hz. Because closed pipes only support odd harmonics, there is no second harmonic — the next resonance is the third harmonic: f₃ = 3v/(4L) = 510 Hz. Option C (680 Hz) is the second harmonic of an open pipe of the same length; the closed pipe's own second harmonic, 2 × 170 = 340 Hz, does not exist, because closed pipes skip all even harmonics. This is the key distinction from open pipes, which do support all harmonics (340 Hz, 680 Hz, 1020 Hz, ... for an open pipe of this length). A student who forgets that closed pipes have only odd harmonics will incorrectly guess 340 Hz or 680 Hz as the second resonance."
 
 - question: "An open end of an air column is a point of maximum pressure variation — a pressure antinode."
   type: true-false
@@ -70,4 +79,4 @@ The key rule is: a **closed end** creates a displacement node (air molecules can
 
 For an **open pipe**, both ends are pressure nodes. The simplest pattern requires one half-wavelength to span the pipe: λ₁/2 = L, giving λ₁ = 2L and f₁ = v/(2L). Each additional half-wavelength also fits (two nodes at the ends with any number of antinodes in between), giving fₙ = nv/(2L) for n = 1, 2, 3... All harmonics are present — the full series of multiples of the fundamental.
 
-For a **closed pipe** (one end closed, one open), you need a pressure antinode at the closed end and a pressure node at the open end. The simplest pattern fitting this condition has a quarter-wavelength: λ₁/4 = L, giving f₁ = v/(4L). The next pattern that also satisfies both boundary conditions fits three-quarter wavelengths (one antinode at the closed end, then a node, another antinode, another node at the open end), giving f₃ = 3v/(4L). Only odd multiples of the quarter-wavelength fit — hence only odd harmonics: fₙ = (2n−1)v/(4L). The missing even harmonics explain why a **clarinet** (which behaves as a closed-open pipe because the reed seals one end) has a hollow, reedy timbre — its spectrum contains only odd harmonics 1, 3, 5... A **flute** (open at both ends) produces all harmonics and sounds richer. Two pipes of the same length produce fundamentals an octave apart: the open pipe's fundamental is twice the closed pipe's fundamental, because half the pipe length fits a half-wavelength instead of a quarter-wavelength.
+For a **closed pipe** (one end closed, one open), you need a pressure antinode at the closed end and a pressure node at the open end. The simplest pattern fitting this condition has a quarter-wavelength: λ₁/4 = L, giving f₁ = v/(4L). The next pattern that also satisfies both boundary conditions fits three-quarter wavelengths (one antinode at the closed end, then a node, another antinode, another node at the open end), giving f₃ = 3v/(4L). Only odd multiples of the quarter-wavelength fit — hence only odd harmonics: fₙ = (2n−1)v/(4L). The missing even harmonics explain why a **clarinet** (which behaves as a closed-open pipe because the reed seals one end) has a hollow, reedy timbre — its spectrum is dominated by the odd harmonics 1, 3, 5..., with the even ones weak in its low register. A **flute** (open at both ends) produces all harmonics and sounds richer. Two pipes of the same length produce fundamentals an octave apart: the open pipe's fundamental is twice the closed pipe's fundamental, because half the pipe length fits a half-wavelength instead of a quarter-wavelength.

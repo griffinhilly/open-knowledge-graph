@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 The proximal tubule selectively reabsorbs glucose, amino acids, and ions via active transport and recovers water by osmosis. The loop of Henle creates an osmotic gradient through countercurrent multiplication, allowing water reabsorption in the distal tubule and collecting duct. The distal tubule and collecting duct regulate sodium and water excretion via hormonal control, determining final urine composition.
 
+## How It's Best Learned
+Make a table with one row per segment: proximal tubule, descending limb, ascending limb, distal tubule, collecting duct. For each, note what is reabsorbed, whether water can follow, whether the fluid leaving is dilute or concentrated, and which hormone acts there. Fill the table twice, once with high ADH and once with no ADH, and compare the final urine.
+
+## Common Misconceptions
+- Urine becomes concentrated as it flows through the loop of Henle. (Fluid leaving the ascending limb is more dilute than plasma; urine is concentrated later, in the collecting duct, when ADH lets water leave into the hyperosmotic medulla.)
+- Most filtered water is reabsorbed in the collecting duct under ADH control. (The proximal tubule reabsorbs about 65% of filtered water; ADH adjusts a much smaller final fraction that sets the urine's concentration.)
+- Urine is filtrate with the water taken out. (The tubules reclaim most filtered solutes and also secrete substances such as potassium and hydrogen ions, so urine composition differs greatly from filtrate.)
+- Glucose in the urine means the kidney is secreting glucose. (Filtered glucose is normally all reabsorbed in the proximal tubule; it spills into urine when the filtered load exceeds the carriers' transport maximum.)
+
 ## Questions
 
 ```yaml
@@ -47,11 +56,11 @@ The proximal tubule selectively reabsorbs glucose, amino acids, and ions via act
   type: multiple-choice
   options:
     - "The proximal tubule reabsorbs sodium while the distal tubule secretes it"
-    - "The proximal tubule performs obligatory, unregulated reabsorption of a fixed fraction of filtrate; the distal tubule and collecting duct are hormonally regulated and determine final urine composition"
+    - "The proximal tubule reabsorbs a large, roughly constant fraction of filtrate; the distal tubule and collecting duct are the main sites of hormonal fine-tuning and determine final urine composition"
     - "The proximal tubule responds to ADH while the distal tubule responds to aldosterone"
     - "The proximal tubule handles proteins while the distal tubule handles electrolytes"
   answer: 1
-  explanation: "The proximal tubule is a high-capacity, fixed-fraction recovery system — it reabsorbs ~65% of filtered sodium, water, glucose, and bicarbonate regardless of the body's current hydration status. It cannot be instructed to reabsorb more or less in response to hormones. The distal tubule and collecting duct are the regulated fine-tuning segment: aldosterone adjusts sodium and potassium handling, and ADH controls water permeability. These final segments determine whether urine will be dilute or concentrated, acidic or neutral, rich or poor in potassium — making them the kidney's decision-making zone."
+  explanation: "The proximal tubule is a high-capacity recovery system that reabsorbs a roughly constant ~65% of filtered sodium and water, along with nearly all filtered glucose and most bicarbonate. Some hormones act there (angiotensin II raises its sodium reabsorption, and PTH lowers its phosphate reabsorption), but it does not set the final urine concentration. The distal tubule and collecting duct are the regulated fine-tuning segment: aldosterone adjusts sodium and potassium handling, and ADH controls water permeability. These final segments determine whether urine will be dilute or concentrated, acidic or neutral, rich or poor in potassium — making them the kidney's decision-making zone."
 
 - question: "The ascending limb of the loop of Henle concentrates the tubular fluid by reabsorbing water from it as it moves toward the cortex."
   type: true-false
@@ -73,7 +82,7 @@ The proximal tubule selectively reabsorbs glucose, amino acids, and ions via act
 
 The kidneys filter about 180 liters of plasma per day at the glomerulus, yet you excrete only 1-2 liters of urine. The difference — over 99% of the filtrate — is reclaimed by **tubular reabsorption** as fluid travels through the nephron. From your study of proximal tubule function and the loop of Henle, you understand the individual segments; this topic integrates them into a complete picture of how the nephron transforms a massive, indiscriminate filtrate into precisely composed urine.
 
-The **proximal tubule** does the bulk work, reabsorbing approximately 65% of filtered sodium, water, bicarbonate, glucose, and amino acids. Its strategy is straightforward: Na+/K+-ATPase on the basolateral membrane creates a low intracellular sodium concentration, and sodium-coupled cotransporters on the apical membrane harness this gradient to pull glucose, amino acids, and phosphate into the cell. Water follows osmotically through aquaporin-1 channels, and solutes like urea and chloride are dragged along by solvent drag. The proximal tubule is obligatory and unregulated — it reabsorbs a fixed fraction of whatever is filtered, regardless of whether the body needs to conserve or excrete more water. Think of it as a first-pass recovery system that grabs everything valuable before the filtrate moves on.
+The **proximal tubule** does the bulk work, reabsorbing approximately 65% of filtered sodium and water, about 80% of filtered bicarbonate, and nearly all filtered glucose and amino acids. Its strategy is straightforward: Na+/K+-ATPase on the basolateral membrane creates a low intracellular sodium concentration, and sodium-coupled cotransporters on the apical membrane harness this gradient to pull glucose, amino acids, and phosphate into the cell. Water follows osmotically through aquaporin-1 channels, and solutes like urea and chloride are dragged along by solvent drag. The proximal tubule is largely obligatory — it reabsorbs a roughly constant fraction of whatever is filtered, regardless of whether the body needs to conserve or excrete more water, although hormones such as angiotensin II and PTH adjust some of its transport. Think of it as a first-pass recovery system that grabs everything valuable before the filtrate moves on.
 
 The **loop of Henle** serves a fundamentally different purpose: it builds the **medullary osmotic gradient** that makes concentrated urine possible. The descending limb is permeable to water but not solutes, so water leaves as the tubular fluid descends into the increasingly hyperosmotic medulla. The ascending limb is impermeable to water but actively pumps out NaCl via the Na+/K+/2Cl− cotransporter (NKCC2), diluting the tubular fluid while adding solute to the medullary interstitium. This countercurrent multiplication creates a gradient from about 300 mOsm/kg at the cortex to 1200 mOsm/kg at the papilla — a standing osmotic "hill" that the collecting duct can later exploit.
 

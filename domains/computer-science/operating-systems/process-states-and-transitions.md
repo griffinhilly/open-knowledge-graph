@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Processes cycle through states: new (created), ready (waiting for CPU), running (executing), blocked (waiting for I/O or event), and terminated. State transitions are triggered by the scheduler, I/O completion, or system calls. Understanding the process state machine is fundamental to comprehending OS behavior and scheduling.
 
+## How It's Best Learned
+Keep a five-state diagram beside you and run one scenario through it: process A is dispatched, its time slice ends, process B runs and calls `read()` on a disk file, A runs again, and then the disk interrupt arrives. After each event, write down each process's state and which queue it sits in. Then watch a program that alternates between a busy loop and `sleep` in `top`, where its state flips between R and S.
+
+## Common Misconceptions
+- A process that leaves the running state must be waiting for something. (A timer interrupt or a newly ready higher-priority process can preempt it. It then goes to ready and can run again as soon as it is dispatched.)
+- A blocked process keeps checking whether its I/O has finished. (It sits on a wait queue and gets no CPU time. The kernel moves it to ready when the event occurs.)
+- In Linux `ps` or `top` output, state R means the process is on a CPU right now. (R covers both running and runnable, so it includes processes waiting in the ready queue.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The first-stage equation (X regressed on Z) is the reduced form for X, showing how exogenous variation in Z translates to variation in the endogenous X. Weak first-stage (low R² or t-statistics) indicates weak instruments; guidance suggests F-statistic > 10 for instrument strength diagnostics.
 
+## How It's Best Learned
+Run three regressions on one data set, all with the same controls: the first stage (X on Z), the reduced form (y on Z), and 2SLS. With one instrument, check that the reduced-form coefficient divided by the first-stage coefficient equals the 2SLS estimate. For example, if Z raises X by 0.5 and y by 0.2, the IV estimate is 0.4.
+
+## Common Misconceptions
+- The reduced form for y is the same as the structural equation. (The structural equation has X on the right side, and its coefficient is the effect of X. The reduced form regresses y on Z and controls; under the exclusion restriction, its coefficient equals the first-stage coefficient times the effect of X.)
+- A significant IV estimate shows the first stage is strong enough. (Significance of the IV estimate says nothing about instrument strength. Check the first-stage F-statistic on the excluded instruments.)
+- The overall F-statistic of the first-stage regression measures instrument strength. (The relevant F tests only the excluded instruments. Strong controls can make the overall F large even when the instruments add little.)
+- A strong first stage validates the instrument. (It shows relevance only. The exclusion restriction is a separate assumption that the first stage cannot test.)
+
 ## Questions
 
 ```yaml

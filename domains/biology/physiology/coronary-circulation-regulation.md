@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The coronary arteries supply blood to the heart muscle itself, and their blood flow must adjust dynamically to match myocardial oxygen demand during changes in heart rate and contractility. Metabolic autoregulation (via adenosine and other metabolites) and endothelial-mediated vasodilation are the primary mechanisms maintaining this coupling.
 
+## How It's Best Learned
+Use oxygen use = blood flow × oxygen extracted per unit of blood. Suppose demand triples. Skeletal muscle starting at about 25% extraction could cover that by extracting about 75%, but a heart already near 75% can rise only a little, so most of the increase must come from flow. Then sketch left coronary flow over one beat to see why that extra flow arrives mainly in diastole.
+
+## Common Misconceptions
+- Heart muscle takes its oxygen from the blood inside its chambers. (The ventricular walls are too thick to be supplied by diffusion from chamber blood. The coronary arteries, branching from the aorta, supply the muscle.)
+- Left coronary flow peaks in systole, when aortic pressure is highest. (Contraction compresses the vessels in the left ventricular wall, so left coronary flow is lowest in systole and highest in diastole.)
+- During exercise, sympathetic activity mainly constricts the coronary arteries. (Sympathetic stimulation has a mild direct constrictor effect, but it raises cardiac work, and the resulting metabolites dilate coronary arterioles. The net effect is a large rise in flow.)
+- A narrowed coronary artery that causes no symptoms at rest is harmless. (Downstream arterioles can dilate to keep resting flow normal, using up part of the reserve needed during exertion. Stress testing unmasks such lesions.)
+
 ## Questions
 
 ```yaml

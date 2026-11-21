@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The collecting duct's water permeability is regulated by antidiuretic hormone (ADH/vasopressin), which increases aquaporin-2 water channel expression via V2 receptor signaling, allowing water to reabsorb osmotically according to the osmotic gradient established by the loop of Henle. This is the final control point for urine concentration and plasma osmolarity.
 
+## How It's Best Learned
+Follow a sample of tubular fluid down the collecting duct twice. With high ADH, it enters at about 100 mOsm/kg, equilibrates with the cortical interstitium near 300, then rises toward 1200 at the papilla. With no ADH, it stays dilute and can fall to about 50, because solute is still reabsorbed while water stays in. Then match central and nephrogenic diabetes insipidus to the step that fails.
+
+## Common Misconceptions
+- ADH makes the kidney pump water out of the tubule. (Water moves passively by osmosis through aquaporin-2 channels. ADH sets the permeability, and the medullary gradient supplies the driving force.)
+- Drinking a lot of water raises ADH so the kidneys can handle the load. (Extra water lowers plasma osmolarity, which lowers ADH release. The collecting duct then stays nearly impermeable and dilute urine flows.)
+- Diabetes insipidus is a form of sugar diabetes. (Diabetes insipidus is a problem of ADH release or response, and the urine contains no excess glucose. The shared word refers to a large urine output.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ The collecting duct's water permeability is regulated by antidiuretic hormone (A
 - question: "Without ADH, the collecting duct is nearly impermeable to water, meaning the osmotic gradient built by the loop of Henle has essentially no effect on urine concentration."
   type: true-false
   answer: true
-  explanation: "This is the key insight: the gradient and the valve are separate systems. The loop of Henle builds and maintains the medullary osmotic gradient regardless of ADH levels — that process is continuous and constitutive. But the gradient only draws water out of the collecting duct if the collecting duct wall is permeable to water, which requires ADH-driven AQP2 insertion. Without ADH, the tubular fluid passes through the collecting duct without losing water, producing dilute urine. The gradient is 'wasted' — fully present but unused. This is precisely what happens in central diabetes insipidus (no ADH) or nephrogenic diabetes insipidus (no V2 receptor response)."
+  explanation: "This is the key insight: the gradient and the valve are separate systems. The loop of Henle builds the medullary osmotic gradient whether or not ADH is present; ADH strengthens it, mainly through urea recycling, but does not create it. But the gradient only draws water out of the collecting duct if the collecting duct wall is permeable to water, which requires ADH-driven AQP2 insertion. Without ADH, the tubular fluid passes through the collecting duct without losing water, producing dilute urine. The gradient is 'wasted' — fully present but unused. This is precisely what happens in central diabetes insipidus (no ADH) or nephrogenic diabetes insipidus (no V2 receptor response)."
 
 - question: "ADH increases urine concentration primarily by enhancing the osmotic gradient in the renal medulla, driving more water out of the collecting duct."
   type: true-false

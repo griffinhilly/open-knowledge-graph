@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Hemostasis prevents bleeding through a coordinated sequence of vascular constriction, platelet adhesion and aggregation into a plug, and activation of the coagulation cascade—extrinsic and intrinsic pathways converging on a common pathway that generates thrombin and cross-linked fibrin clot. Anticoagulants and fibrinolysis then limit clot extent and promote dissolution.
 
+## How It's Best Learned
+Draw the cascade as a branching diagram and tag each branch with its lab test: PT covers factor VII plus the common pathway, and aPTT covers factors XII, XI, IX and VIII plus the common pathway. Then predict results for three cases: hemophilia A (long aPTT, normal PT), warfarin (long PT, since factor VII falls first) and a low platelet count (both tests normal despite bleeding).
+
+## Common Misconceptions
+- In a wound, clotting starts with factor XII through the intrinsic pathway. (Tissue factor exposed at the injury is the main trigger in the body. People lacking factor XII have a prolonged aPTT in the lab but no bleeding disorder.)
+- Platelets make the finished clot by themselves. (Platelets form the first plug, and fibrin from the cascade makes it stable. Activated platelet membranes also provide the surface on which clotting factor complexes assemble.)
+- Heparin and warfarin dissolve existing clots. (They prevent new clot formation and growth. An existing clot is broken down by plasmin, which thrombolytic drugs such as tPA activate.)
+- A bleeding disorder means a clotting factor is missing. (Bleeding can also come from too few platelets, poorly working platelets or von Willebrand factor deficiency, all of which impair primary hemostasis.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ Hemostasis prevents bleeding through a coordinated sequence of vascular constric
     - "The pattern indicates a concurrent factor XII deficiency that slows but doesn't abolish clotting"
     - "Normal fibrin formation is impossible without vWF because vWF directly activates thrombin"
   answer: 1
-  explanation: "vWF tethers platelets to exposed subendothelial collagen via the GPIb receptor, initiating primary hemostasis. Without it, the platelet plug forms poorly or not at all, causing prolonged bleeding from minor injuries. However, the coagulation cascade (secondary hemostasis) can still be triggered by tissue factor via the extrinsic pathway and ultimately generate fibrin — explaining why larger wounds eventually seal. This dissociation between primary and secondary hemostasis is the diagnostic signature of vWF disease."
+  explanation: "vWF tethers platelets to exposed subendothelial collagen via the GPIb receptor, initiating primary hemostasis. Without it, the platelet plug forms poorly or not at all, causing prolonged bleeding from minor injuries. However, the coagulation cascade (secondary hemostasis) can still be triggered by tissue factor via the extrinsic pathway and ultimately generate fibrin — explaining why larger wounds eventually seal. This dissociation between primary and secondary hemostasis is typical of milder vWF disease; because vWF also carries and protects factor VIII, severe deficiency can impair fibrin formation too."
 
 - question: "Why does the coagulation cascade generate thrombin so effectively from a tiny initial tissue factor signal?"
   type: multiple-choice

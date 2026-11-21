@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The kidneys regulate acid-base balance through reabsorption of filtered bicarbonate (proximal tubule), secretion of hydrogen ions (distal tubule and collecting duct), and excretion of non-volatile acids, with the distal segments as primary fine-tuning sites. Chronic respiratory acidosis or alkalosis triggers renal compensatory responses over days to restore pH toward normal.
 
+## How It's Best Learned
+Follow one secreted H⁺ to two different fates. In the proximal tubule it meets filtered HCO₃⁻, forms CO₂ and water, and the bicarbonate returns to blood with no net acid lost. In the collecting duct it is trapped by HPO₄²⁻ or NH₃ and leaves in urine, adding one new HCO₃⁻ to blood. Then read a COPD blood gas with both pictures in mind.
+
+## Common Misconceptions
+- Proximal H⁺ secretion is how the kidney gets rid of acid. (Proximal H⁺ secretion mainly reclaims filtered bicarbonate, so no net H⁺ leaves the body. Net acid excretion happens when secreted H⁺ is trapped in urine as titratable acid or ammonium.)
+- Most excreted acid leaves as free H⁺ in the urine. (Urine pH cannot fall much below about 4.5, so free H⁺ carries a tiny share. Nearly all excreted acid leaves bound to phosphate or as ammonium.)
+- The kidneys correct a pH disturbance as fast as the lungs do. (Ventilation changes PCO₂ within minutes, while renal changes in plasma bicarbonate build over several days.)
+- Good renal compensation returns pH exactly to normal. (Compensation usually moves pH toward normal without reaching it. A fully normal pH with abnormal PCO₂ and HCO₃⁻ suggests a mixed disorder.)
+
 ## Questions
 
 ```yaml

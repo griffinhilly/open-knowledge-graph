@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Cardiac output equals heart rate times stroke volume, each regulated by distinct mechanisms. Heart rate is controlled by parasympathetic (vagal) and sympathetic input to the sinoatrial node; stroke volume depends on preload, contractility, and afterload. During exercise, both increase in parallel to match metabolic demands, with sympathetic activation being the primary driver.
 
+## How It's Best Learned
+Use CO = HR × SV with real numbers. At rest, 70 bpm × 70 mL ≈ 4.9 L/min. In heavy exercise, 180 bpm × 120 mL ≈ 21.6 L/min. Then sort interventions by which term they change and in which direction: atropine, standing up quickly, a rise in arterial pressure, a sympathetic surge. For each change in stroke volume, name whether preload, contractility or afterload moved.
+
+## Common Misconceptions
+- A faster heart rate always means more cardiac output. (At very high rates, diastole becomes so short that filling and stroke volume fall. Very rapid arrhythmias can lower cardiac output.)
+- Preload and afterload both describe how full the ventricle is. (Preload is the stretch from filling before contraction. Afterload is the pressure the ventricle must work against during ejection, set mainly by arterial pressure.)
+- A low resting heart rate means a low cardiac output. (Trained athletes may rest near 45 bpm with a normal resting cardiac output, because each beat ejects more blood.)
+- The Frank-Starling effect and increased contractility are the same thing. (Frank-Starling is a stronger beat from greater stretch with contractility unchanged. A rise in contractility, as with sympathetic stimulation, strengthens the beat at any given stretch.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ Cardiac output equals heart rate times stroke volume, each regulated by distinct
 - question: "Why does the resting heart rate fall well below the SA node's intrinsic firing rate, and what sequence of autonomic changes occurs at the start of exercise?"
   type: short-answer
   answer: "The SA node has an intrinsic pacemaker rate of approximately 100 bpm when isolated from all autonomic input. At rest, the vagus nerve (parasympathetic) continuously releases acetylcholine onto the SA node, slowing its spontaneous depolarization and holding heart rate to ~60–70 bpm — well below the intrinsic rate. This is called resting vagal tone, and it means the heart is actively braked at rest. When exercise begins, parasympathetic withdrawal occurs first: vagal tone decreases rapidly (within one heartbeat), releasing the brake and allowing heart rate to rise toward the intrinsic rate. Sympathetic activation follows, releasing norepinephrine to further accelerate the SA node and enhance contractility beyond the intrinsic baseline. The analogy is releasing the brake before pressing the accelerator."
-  explanation: "Understanding the distinction between intrinsic rate, resting rate, and the two phases of autonomic modulation is fundamental to interpreting both normal physiology and clinical findings. For example, a patient whose heart rate doesn't increase appropriately at exercise onset may have impaired parasympathetic withdrawal (chronotropic incompetence), which can be distinguished from blunted sympathetic drive by the timing and pattern of the heart rate response."
+  explanation: "Understanding the distinction between intrinsic rate, resting rate, and the two phases of autonomic modulation is fundamental to interpreting both normal physiology and clinical findings. For example, in a patient whose heart rate doesn't rise appropriately with exercise (chronotropic incompetence), impaired parasympathetic withdrawal can be distinguished from blunted sympathetic drive by the timing and pattern of the heart rate response."
 ```
 
 ## Explainer

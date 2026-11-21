@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Hausman test compares fixed and random effects estimators; a large difference suggests the random effects orthogonality assumption is violated. Under the null hypothesis, the test statistic is asymptotically chi-squared, guiding practitioners toward fixed effects when the assumption fails.
 
+## How It's Best Learned
+Compute the one-coefficient version by hand: H = (β̂_FE − β̂_RE)² / [Var(β̂_FE) − Var(β̂_RE)]. With β̂_FE = 0.50 (se 0.10) and β̂_RE = 0.40 (se 0.06), H ≈ 1.56, below the 5% χ²(1) critical value of 3.84. Keep the same estimates but set the FE standard error to 0.07, and H ≈ 7.7 rejects. The same gap can pass or fail depending on precision.
+
+## Common Misconceptions
+- Failing to reject proves that the unit effects are uncorrelated with the regressors. (The test can have low power, especially when the FE estimates are imprecise; non-rejection means the data cannot tell the estimators apart.)
+- The test compares every coefficient, including those on time-invariant regressors. (Fixed effects cannot estimate time-invariant coefficients, so the comparison covers only the time-varying regressors.)
+- The classic Hausman formula works with heteroskedastic or clustered errors. (It relies on random effects being fully efficient under the null; when that fails, a robust version such as a Mundlak-style auxiliary regression is used.)
+
 ## Questions
 
 ```yaml

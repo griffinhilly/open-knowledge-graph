@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The electrocardiogram (ECG) records the electrical activity of the heart on the body surface, translating the heart's electrical signals into a standardized waveform of P waves, QRS complexes, and T waves. Deviations from the normal ECG pattern reveal arrhythmias, conduction blocks, myocardial infarction, and electrolyte abnormalities.
 
+## How It's Best Learned
+Draw the conduction path (SA node, atria, AV node, bundle of His, bundle branches, Purkinje fibers) above one labeled ECG beat, and connect each wave and interval to its step. Then measure real strips on the grid: at 25 mm/s each small box is 40 ms, so a normal PR interval spans 3 to 5 small boxes. Estimate heart rate as 300 divided by the number of large boxes between R waves.
+
+## Common Misconceptions
+- The ECG shows the heart contracting. (It records electrical activity only. A heart can show organized electrical activity with no effective pumping, a state called pulseless electrical activity.)
+- An upward wave means depolarization and a downward wave means repolarization. (Direction depends on how the summed electrical vector points relative to each lead. The T wave is upright in most leads even though it shows repolarization.)
+- The P wave is the SA node firing. (The SA node is too small to register on a surface ECG. The P wave comes from atrial muscle depolarizing after the SA node fires.)
+- Every lead shows the same waveform. (Each lead views the summed vector from a different angle, so one beat can be upright in one lead and inverted in another.)
+
 ## Questions
 
 ```yaml

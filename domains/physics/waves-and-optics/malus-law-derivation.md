@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Malus's law states that linearly polarized light of intensity I₀ transmitted through a polarizer oriented at angle θ to the polarization direction has transmitted intensity I = I₀cos²θ. This relationship arises from the component of the electric field parallel to the polarizer's transmission axis.
 
+## How It's Best Learned
+Draw the incident field as an arrow of length E₀ and the transmission axis at angle θ, then split the arrow into parts along and across the axis. Tabulate cos θ and cos²θ at 0°, 30°, 45°, 60° and 90°: cos²θ runs 1, 0.75, 0.5, 0.25 and 0. Compare that column with light-meter readings through two polarizer sheets over a lamp as you rotate one.
+
+## Common Misconceptions
+- The transmitted field amplitude falls by cos²θ. (The amplitude falls by cos θ; the intensity, which goes as amplitude squared, falls by cos²θ.)
+- Malus's law also gives the output for unpolarized light. (An ideal polarizer passes half of unpolarized light at any orientation; cos²θ applies once the light is linearly polarized.)
+- Light leaving a polarizer keeps its original polarization direction and is just dimmer. (It leaves polarized along the polarizer's transmission axis, which is why a third sheet at 45° between crossed sheets lets light through.)
+- θ is the angle between the polarizer and the beam direction. (θ is the angle between the incoming polarization and the transmission axis, both lying in the plane perpendicular to the beam.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ Malus's law states that linearly polarized light of intensity I₀ transmitted t
 - question: "According to Malus's law, at θ = 90° (crossed polarizers), the transmitted intensity is zero because the electric field is largely absorbed by the polarizer material."
   type: true-false
   answer: false
-  explanation: "The zero transmission at θ = 90° follows from cos²(90°) = 0, which means the component of the electric field parallel to the transmission axis is exactly zero — there is no projection along the allowed direction, so nothing passes through. It is not that the field is absorbed per se; it is that the field has no component in the direction that the polarizer transmits. The mechanism is vector projection (only the component along the transmission axis passes), not selective absorption of a particular amount."
+  explanation: "The zero transmission at θ = 90° follows from cos²(90°) = 0, which means the component of the electric field parallel to the transmission axis is exactly zero — there is no projection along the allowed direction, so nothing passes through. The blocked field is absorbed (in a sheet polarizer) or reflected (in a wire-grid polarizer), and at 90° that is the whole field, not most of it. What sets the zero is vector projection: the field has no component along the transmission axis, so none of it passes."
 
 - question: "When polarized light at 45° strikes a polarizer, exactly half the original intensity is transmitted."
   type: true-false

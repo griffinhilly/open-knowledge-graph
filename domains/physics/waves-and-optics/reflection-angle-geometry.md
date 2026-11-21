@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The law of reflection states that the angle of incidence equals the angle of reflection, both measured from the normal to the surface. This law applies to all types of waves and surfaces, whether smooth or rough (rough surfaces scatter in many directions, each obeying the local reflection law). Reflection is the foundation of mirror optics.
 
+## How It's Best Learned
+Mount a small mirror at the center of a protractor, aim a fixed laser at it, and turn the mirror by 5°, 10° and 15°. Mark where the reflected spot lands and measure how far the beam turned: 10°, 20° and 30°. Then draw the normal before and after each turn to see why the beam moves twice as far as the mirror.
+
+## Common Misconceptions
+- Turning a mirror by some angle turns the reflected beam by the same angle. (The beam turns by twice the mirror's rotation, because the angles of incidence and reflection both change.)
+- The angle between the incident and reflected rays equals the angle of incidence. (The angle between the two rays is twice the angle of incidence.)
+- A surface that feels smooth will reflect like a mirror. (What counts is roughness compared with the wavelength; paper can feel smooth yet scatter visible light in all directions.)
+- Diffuse reflection breaks the law of reflection. (Each tiny patch reflects about its own local normal; the normals point many ways, so the light spreads out.)
+
 ## Questions
 
 ```yaml

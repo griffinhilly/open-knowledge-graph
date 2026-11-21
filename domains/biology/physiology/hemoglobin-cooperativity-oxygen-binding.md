@@ -28,6 +28,12 @@ Hemoglobin's sigmoidal oxygen binding curve results from cooperative allosteric 
 ## How It's Best Learned
 Plot the oxygen-hemoglobin dissociation curve and compare to a hyperbolic myoglobin binding curve. Discuss how pH, PCO2, temperature, and 2,3-BPG shift the curve leftward (increased affinity) or rightward (decreased affinity).
 
+## Common Misconceptions
+- A right shift means hemoglobin carries less oxygen overall. (A right shift lowers affinity, but at lung PO₂ near 100 mmHg the curve is flat, so loading changes little while more oxygen is released at tissue PO₂.)
+- Saturation and oxygen content are the same thing. (Saturation is the percent of binding sites occupied. Content also depends on how much hemoglobin there is, so an anemic person can be 98% saturated and still carry little oxygen.)
+- Carbon monoxide does harm by taking up binding sites and nothing more. (CO binds heme more than 200 times as tightly as oxygen and also shifts the curve to the left, so the remaining sites release oxygen less readily.)
+- The S-shaped curve comes from having four binding sites. (Four independent sites would still give a hyperbolic curve. The S shape comes from binding at one site raising affinity at the others.)
+
 ## Questions
 
 ```yaml

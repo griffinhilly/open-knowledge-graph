@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Marginal effects measure the change in predicted outcome for a unit increase in a regressor. The average marginal effect (AME) averages individual effects across the sample; the marginal effect at the mean (MEM) evaluates at sample means.
 
+## How It's Best Learned
+Start from a fitted logit with one regressor, P(y = 1) = Λ(−2 + 0.5x), where Λ is the logistic function. The marginal effect is 0.5·p(1 − p). At x = 4 the index is 0, p = 0.5, and the effect is 0.125. At x = 0, p ≈ 0.12 and the effect is about 0.05. Average such effects over a sample to get the AME, then compare with the effect at the sample mean.
+
+## Common Misconceptions
+- A probit or logit coefficient is the change in probability for a one-unit rise in x. (The coefficient acts on the index scale, which is the log-odds for logit. The probability change depends on where each observation sits on the curve.)
+- The AME and the MEM are the same number. (In nonlinear models they usually differ, because the average of a nonlinear function is not the function evaluated at the average. They coincide in a linear model.)
+- For a binary regressor, the derivative gives the right effect. (A switch from 0 to 1 is a discrete change. The usual approach is to compute each observation's predicted probability with the variable set to 1 and to 0, take the difference, and average.)
+
 ## Questions
 
 ```yaml
@@ -28,7 +36,7 @@ Marginal effects measure the change in predicted outcome for a unit increase in 
   options:
     - "The probability that a college graduate is employed compared to a non-graduate"
     - "The percentage-point increase in employment probability for college graduates"
-    - "The change in the latent index (log-odds scale) for a college graduate versus a non-graduate"
+    - "The change in the latent index (the argument of the normal CDF) for a college graduate versus a non-graduate"
     - "The average marginal effect of college education, interpretable as an 8-percentage-point increase"
   answer: 2
   explanation: "In a probit model, coefficients are on the scale of the latent index (the argument of the normal CDF), not on the probability scale. A coefficient of 0.8 means the index increases by 0.8 for college graduates — which corresponds to some increase in probability that depends on where on the CDF you are evaluating. To get the probability-scale effect, you need to compute a marginal effect: multiply by the normal density φ(Xβ) at the relevant covariate values."

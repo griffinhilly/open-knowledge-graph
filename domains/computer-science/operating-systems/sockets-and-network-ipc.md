@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Sockets are the primary mechanism for network communication and can also be used for local IPC via Unix domain sockets. TCP sockets provide reliable, connection-oriented communication; UDP sockets provide connectionless, datagram-based communication. Unix domain sockets enable efficient local inter-process communication without network stack overhead.
 
+## How It's Best Learned
+Write a small TCP echo server (socket, bind, listen, accept, then a read-write loop) and test it with `nc localhost <port>`. Convert it to UDP with `recvfrom` and `sendto`, and note that `listen` and `accept` disappear. Then bind the TCP version to a Unix domain path such as `/tmp/echo.sock`, connect with `socat - UNIX-CONNECT:/tmp/echo.sock`, and find the socket file with `ls -l`.
+
+## Common Misconceptions
+- Each `send()` on a TCP socket arrives as one `recv()` on the other side. (TCP is a byte stream with no message boundaries. One send can arrive across several receives, or several sends in one, so the application must frame its own messages.)
+- UDP is the right choice whenever speed matters. (UDP skips connection setup and retransmission, but an application that needs every message must then add its own acknowledgments and retries. For reliable bulk transfer, TCP is usually the better fit.)
+- A Unix domain socket file disappears when the server exits. (The path stays in the filesystem until something unlinks it, and a later `bind()` to the same path fails until it is removed.)
+- `accept()` connects the listening socket to the client. (It returns a new socket for that one connection. The listening socket stays open to accept more clients.)
+
 ## Questions
 
 ```yaml
@@ -41,7 +50,7 @@ Sockets are the primary mechanism for network communication and can also be used
     - "Unix domain sockets are more secure because they cannot be accessed over a network"
     - "Unix domain sockets allow multiple processes to share a single file descriptor"
   answer: 1
-  explanation: "The decisive advantage is performance. TCP loopback, despite being local, still processes the full network stack — IP header construction, checksum calculation, routing decisions, and TCP segment handling — even though the data never leaves the machine. Unix domain sockets use a filesystem path as their address and transfer data entirely within kernel memory, bypassing all of that. The result is measurably lower latency and higher throughput. While the security benefit (option C) is real, it is a secondary consideration; the primary motivation in production systems like Nginx-to-PostgreSQL connections is reduced overhead."
+  explanation: "The decisive advantage is performance. TCP loopback, despite being local, still processes the full network stack — IP header construction, routing decisions, and TCP segment handling — even though the data never leaves the machine. Unix domain sockets use a filesystem path as their address and transfer data entirely within kernel memory, bypassing all of that. The result is measurably lower latency and higher throughput. While the security benefit (option C) is real, it is a secondary consideration; the primary motivation in production systems like Nginx-to-PostgreSQL connections is reduced overhead."
 
 - question: "Unix domain sockets use IP addresses and port numbers to identify communication endpoints."
   type: true-false
@@ -55,8 +64,8 @@ Sockets are the primary mechanism for network communication and can also be used
 
 - question: "Why might a production system prefer Unix domain sockets over TCP loopback for communication between two processes running on the same machine?"
   type: short-answer
-  answer: "Unix domain sockets bypass the network stack entirely. TCP loopback still processes IP and TCP headers, performs checksums, and goes through the full kernel networking subsystem even though no data ever crosses a network interface. Unix domain sockets transfer data directly between kernel buffers using a filesystem path as the address, eliminating that overhead. The result is lower latency and higher throughput for local IPC — which matters at scale when a web server makes hundreds of database calls per request."
-  explanation: "The network stack isn't free even on loopback. Profiling studies consistently show that Unix domain socket connections have 30-50% lower latency than TCP loopback for typical database query workloads. Production systems like PostgreSQL, Redis, and Nginx all support Unix domain sockets specifically for co-located deployments. The tradeoff is that you lose the ability to move either process to a separate host without a configuration change — but that's usually acceptable when performance is the priority."
+  answer: "Unix domain sockets bypass the network stack entirely. TCP loopback still processes IP and TCP headers and goes through the full kernel networking subsystem even though no data ever crosses a network interface. Unix domain sockets transfer data directly between kernel buffers using a filesystem path as the address, eliminating that overhead. The result is lower latency and higher throughput for local IPC — which matters at scale when a web server makes hundreds of database calls per request."
+  explanation: "The network stack isn't free even on loopback. Benchmarks commonly show lower latency for Unix domain sockets than for TCP loopback, though the size of the gap depends on the workload. Production systems like PostgreSQL, Redis, and Nginx all support Unix domain sockets specifically for co-located deployments. The tradeoff is that you lose the ability to move either process to a separate host without a configuration change — but that's usually acceptable when performance is the priority."
 ```
 
 ## Explainer

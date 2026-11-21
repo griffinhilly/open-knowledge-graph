@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 The anterior pituitary secretes hormones (TSH, ACTH, FSH/LH, prolactin, growth hormone) in response to releasing factors from the hypothalamus. Each hormone exhibits negative feedback from its target gland, maintaining tight control. These axes regulate metabolism, stress response, and reproduction. Understanding feedback loops explains why removing negative feedback signals causes excessive hormone secretion.
 
+## How It's Best Learned
+Build one table with a row per axis: hypothalamic hormone, pituitary hormone, target gland, target hormone and feedback signal. Then, for each axis, predict the two-tier lab pattern for target-gland failure (low target hormone, high pituitary hormone) and for pituitary failure (both low). Add prolactin last, as the row whose main hypothalamic control is inhibition by dopamine.
+
+## Common Misconceptions
+- All hypothalamic control of the anterior pituitary is stimulatory. (Dopamine inhibits prolactin, and somatostatin inhibits growth hormone and TSH. This is why stalk damage raises prolactin while most other pituitary hormones fall.)
+- A high pituitary hormone level means the pituitary is diseased. (High TSH with low T4 usually means the thyroid is failing. The pituitary is responding normally to the loss of negative feedback.)
+- Target hormones feed back on the pituitary alone. (In the thyroid and adrenal axes they act on both the hypothalamus and the pituitary.)
+- Hormones taken as medicine leave the body's own axis untouched. (Long-term glucocorticoid or thyroid hormone treatment suppresses the upstream hormones through the same negative feedback. After prolonged steroid use the adrenal cortex may not respond at once when the drug stops, which is why doses are tapered.)
+
 ## Questions
 
 ```yaml

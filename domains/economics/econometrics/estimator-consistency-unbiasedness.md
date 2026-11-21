@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Unbiasedness means the estimator's expected value equals the true parameter; consistency means it converges to the true value as sample size grows; efficiency compares variance among unbiased estimators. OLS is unbiased under assumptions MLR 1-4 and consistent under weaker conditions, making these properties central to assessing when OLS is reliable.
 
+## How It's Best Learned
+Compare two estimators of a population mean by simulation. Using only the first observation is unbiased but inconsistent, since its spread never shrinks. The sample mean plus 1/n is biased but consistent, since the bias and spread both vanish. Plot each estimator's sampling distribution at n = 10, 100 and 1,000 to see the two properties separate.
+
+## Common Misconceptions
+- An unbiased estimator gives an estimate close to the true value. (Unbiasedness is about the average across repeated samples; a single estimate from a high-variance unbiased estimator can be far off.)
+- A consistent estimator is accurate in the sample I have. (Consistency is a limit as n grows; it does not say how large n must be, and finite-sample bias can still be sizable.)
+- An efficient estimator has the smallest variance of any possible estimator. (Gauss-Markov efficiency compares linear unbiased estimators only; a biased estimator such as ridge regression can have smaller variance and even smaller mean squared error.)
+
 ## Questions
 
 ```yaml

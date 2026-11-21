@@ -18,7 +18,16 @@ status: validated
 # Quasi-Maximum Likelihood Estimation
 
 ## Core Idea
-QML estimates models by maximizing a (possibly incorrect) log-likelihood function. Under mild regularity conditions, QML estimators are consistent and asymptotically normal even if the true distribution differs. The covariance matrix requires a sandwich adjustment accounting for likelihood misspecification.
+QML estimates models by maximizing a (possibly incorrect) log-likelihood function. Under regularity conditions, QML estimators are asymptotically normal around a pseudo-true value. For linear exponential family likelihoods with a correctly specified conditional mean, that value is the true mean parameter, so the estimator is consistent even if the true distribution differs. The covariance matrix requires a sandwich adjustment accounting for likelihood misspecification.
+
+## How It's Best Learned
+Simulate a continuous outcome y = exp(0.5 + 0.3x)·v, where v is drawn from a gamma distribution with mean 1, so y is not a count. Fit a Poisson regression; the coefficients should land near 0.5 and 0.3. Repeat over many samples, then compare the spread of the estimates with the default Poisson standard errors and with the sandwich standard errors to see which one matches.
+
+## Common Misconceptions
+- Poisson regression requires the outcome to be a count. (The Poisson QMLE is consistent for the mean parameters whenever E[y|x] is correctly specified, so it is used for non-negative continuous outcomes such as trade flows.)
+- Once the coefficients are consistent, the usual standard errors are fine too. (Under misspecification the information matrix equality fails, so the inverse-Hessian standard errors are invalid. The sandwich estimator is needed.)
+- Any wrong likelihood still gives consistent estimates. (The robustness result covers specific cases, such as linear exponential family likelihoods with a correctly specified conditional mean. A wrong mean function breaks it.)
+- QMLE keeps the efficiency of true maximum likelihood. (With a misspecified likelihood the estimator is generally less efficient than MLE under the true distribution. Consistency can survive, but efficiency usually does not.)
 
 ## Questions
 

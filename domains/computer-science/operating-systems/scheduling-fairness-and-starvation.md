@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Fair scheduling ensures all processes receive a reasonable share of CPU time and prevents indefinite delay (starvation). Starvation can occur when high-priority processes continuously arrive or when low-priority lock holders block high-priority processes. Modern systems use aging, priority inheritance, and proportional-share scheduling to mitigate these problems.
 
+## How It's Best Learned
+On paper, run a strict priority scheduler where a new high-priority job arrives each time one finishes, and confirm that a waiting low-priority job does not run. Add aging, one priority level per fixed wait interval, and find when the low job first runs. Then give two CPU-bound jobs weights of 2 and 1 under proportional share, and check that the first gets about two-thirds of the CPU over a long window.
+
+## Common Misconceptions
+- Starvation and deadlock are the same thing. (In deadlock, a set of processes wait on each other and none can proceed. In starvation, the system keeps making progress, but one process is passed over without limit.)
+- Fair scheduling means every process gets equal CPU time. (Fairness usually means each process gets its intended share and none is delayed without bound. Weighted schedulers such as CFS deliberately give more CPU to higher-weight processes.)
+- Aging means the scheduler stops respecting priorities. (High-priority work still runs first in normal conditions. Aging bounds how long a low-priority process can be passed over.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ Fair scheduling ensures all processes receive a reasonable share of CPU time and
   answer: true
   explanation: "Aging is the standard solution to starvation in priority-based schedulers. By incrementally raising a waiting process's priority, aging ensures that even the lowest-priority process will eventually reach a priority level high enough to be scheduled. This converts a system with potential indefinite postponement into one with bounded waiting time."
 
-- question: "A proportional-share scheduler like Linux's CFS guarantees that most process receives exactly equal CPU time regardless of its share weight."
+- question: "A proportional-share scheduler like Linux's CFS guarantees that every process receives exactly equal CPU time regardless of its share weight."
   type: true-false
   answer: false
   explanation: "Proportional-share schedulers allocate CPU in proportion to each process's assigned shares — a process with twice the shares gets roughly twice the CPU time, not equal time. CFS specifically tracks 'virtual runtime' and always schedules the process with the least accumulated virtual runtime, scaled by its weight. Equality is a special case when all processes have equal shares; the general guarantee is proportionality, not equality."

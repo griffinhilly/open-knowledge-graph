@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The proximal tubule performs selective reabsorption of glucose, amino acids, sodium, and other filtered nutrients via active and passive transport coupled to the Na+-gradient, while also secreting drugs, organic acids, and excess H+ from peritubular blood into the tubular lumen. These two processes together determine which substances are retained and which are excreted.
 
+## How It's Best Learned
+Draw one proximal tubule cell with the Na⁺/K⁺-ATPase on the basolateral side and SGLT2, a sodium-amino acid cotransporter, and NHE3 on the apical side. Add the bicarbonate loop through carbonic anhydrase. Then graph filtered, reabsorbed, and excreted glucose against plasma glucose to see the transport maximum. Compare it with penicillin, which reaches the lumen mainly by secretion.
+
+## Common Misconceptions
+- The fluid leaving the proximal tubule is concentrated because so much water was removed. (Water follows solute closely, so the fluid leaving is about isosmotic with plasma, only much smaller in volume.)
+- The proximal tubule only reabsorbs. (It also secretes organic anions and cations, such as penicillin, and H⁺ from the blood side into the lumen.)
+- Filtered bicarbonate is carried across the apical membrane by a bicarbonate transporter. (Filtered bicarbonate combines with secreted H⁺ to form CO₂ and water, which enter the cell; the cell remakes bicarbonate and sends it to the blood.)
+- Glucose appears in the urine as soon as blood glucose rises above normal. (Glucose spills only when the filtered load exceeds the transporters' capacity, which takes a blood glucose well above the normal fasting range.)
+
 ## Questions
 
 ```yaml

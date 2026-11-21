@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The thin lens equation 1/s_o + 1/s_i = 1/f relates object distance, image distance, and focal length. Magnification m = -s_i/s_o is positive (upright image) when m > 0 and negative (inverted) when m < 0. Real images form when s_i > 0 (converging lens with s_o > f); virtual images form when s_i < 0. These relationships are identical to mirror equations, reflecting the mathematical duality between reflection and refraction.
 
+## How It's Best Learned
+Work one converging lens, f = 10 cm, at object distances of 30, 20, 15, 10 and 5 cm, and tabulate s_i and m. You get 15 cm (m = −0.5), 20 cm (−1), 30 cm (−2), no finite image, and −10 cm (+2). Reading down the table shows the real image growing and receding as s_o approaches f, then turning virtual and upright.
+
+## Common Misconceptions
+- A negative image distance means the calculation went wrong. (A negative s_i is a valid answer: the image is virtual and on the same side of the lens as the object.)
+- Moving an object closer to a converging lens brings the image closer too. (For s_o > f, moving the object toward the lens pushes the real image farther away, and the image distance grows without limit as s_o approaches f.)
+- The thin lens equation works for converging lenses alone. (It also covers diverging lenses when f is entered as a negative number; for a real object the result is then a virtual image with s_i < 0.)
+- A positive magnification means the image is larger than the object. (The sign of m gives orientation and |m| gives size, so m = +0.5 is upright and half the object's height.)
+
 ## Questions
 
 ```yaml

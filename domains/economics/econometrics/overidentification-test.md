@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The Hansen J-test checks whether extra instruments are exogenous. Under H₀ that E[Zᵢuᵢ] = 0, the statistic J = n · gₙ'Ŵ⁻¹gₙ ~ χ²₍ₘ₋ₖ₎, where m is the number of instruments and k is the number of endogenous regressors. Rejection suggests at least one instrument is invalid.
 
+## How It's Best Learned
+Work one case with two instruments for one endogenous regressor. Estimate β by IV with each instrument alone, then by 2SLS with both. If the two single-instrument estimates are far apart relative to their standard errors, expect the test to reject. Then compute n·R² from regressing the 2SLS residuals on all the instruments and compare it with the χ²(1) 5% critical value, 3.84.
+
+## Common Misconceptions
+- Passing the J-test shows the instruments are valid. (It shows only that they agree with one another. If all instruments share the same violation, the test can pass.)
+- A rejection tells you which instrument is invalid. (It says the instruments cannot all be valid, not which one fails. Dropping instruments until the test passes is a specification search.)
+- The J-test can be run with one instrument for one endogenous regressor. (That model is just-identified, so there are zero overidentifying restrictions and nothing to test.)
+- The J-test checks whether the instruments are strong. (It concerns exogeneity. Relevance is checked with the first-stage F-statistic.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ The Hansen J-test checks whether extra instruments are exogenous. Under H₀ tha
 - question: "The Hansen J-test detects instrument invalidity by checking whether the 2SLS residuals are correlated with the instruments."
   type: true-false
   answer: true
-  explanation: "If all instruments are valid (uncorrelated with the structural error u), they should be uncorrelated with the residuals from a consistent 2SLS estimator. The J-statistic is computed as n × R² from regressing 2SLS residuals on all instruments. If any instrument is invalid — correlated with u — it will also correlate with the residuals, inflating this R² and pushing J above the χ²(m − k) critical value."
+  explanation: "If all instruments are valid (uncorrelated with the structural error u), they should be uncorrelated with the residuals from a consistent 2SLS estimator. Under homoskedasticity, the statistic can be computed as n × R² from regressing 2SLS residuals on all instruments (Sargan's form); Hansen's J is the heteroskedasticity-robust GMM version of the same idea. If any instrument is invalid — correlated with u — it will also correlate with the residuals, inflating this R² and pushing J above the χ²(m − k) critical value."
 
 - question: "Why can the J-test only be run in the overidentified case, and what does each additional instrument add to the test?"
   type: short-answer
@@ -66,7 +75,7 @@ From your 2SLS prerequisite, you know the fundamental challenge: when regressor 
 
 The **overidentified case** creates a testable implication. When you have more instruments than endogenous regressors (m > k), you have redundant instruments. If all instruments are truly valid — satisfying the exclusion restriction — they should each be uncorrelated with the structural error u and should all point toward the same estimate of β. The Hansen J-test exploits this: it takes the 2SLS residuals and tests whether the instruments help predict them. If instruments are valid, they should be uncorrelated with the residuals; if any instrument correlates with u, it will also correlate with the residuals, and the test detects this.
 
-The **J-statistic** is computed as n times the R² from regressing 2SLS residuals on all instruments. Under the null that all instruments are valid, J ~ χ²(m − k), where the degrees of freedom equal the number of overidentifying restrictions — the excess instruments beyond what is needed for identification. With exactly one instrument and one endogenous variable, there are zero overidentifying restrictions and the J-test cannot be computed. Each additional instrument adds one testable restriction. Rejection at conventional significance levels is evidence that at least one instrument violates exogeneity.
+Under homoskedasticity, the statistic can be computed as n times the R² from regressing 2SLS residuals on all instruments (Sargan's version); Hansen's **J-statistic** is the heteroskedasticity-robust GMM version given in the Core Idea. Under the null that all instruments are valid, J ~ χ²(m − k), where the degrees of freedom equal the number of overidentifying restrictions — the excess instruments beyond what is needed for identification. With exactly one instrument and one endogenous variable, there are zero overidentifying restrictions and the J-test cannot be computed. Each additional instrument adds one testable restriction. Rejection at conventional significance levels is evidence that at least one instrument violates exogeneity.
 
 The critical limitation is that **rejection identifies a problem but not the culprit**. The J-test tells you the set of instruments is collectively inconsistent with all being valid; it cannot tell you which instrument is the bad one. This matters because researchers sometimes respond to rejection by searching over instrument sets until the test passes — a form of specification search that exploits the in-sample correlation structure rather than testing a genuine prior. The correct response to rejection is to reconsider the economic argument for each instrument and potentially abandon the approach.
 

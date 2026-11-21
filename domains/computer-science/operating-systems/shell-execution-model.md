@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The shell parses commands, applies expansions (wildcards, variables), handles redirection and pipes, and uses fork/exec to create child processes. Input redirection (<) and output redirection (>) modify the child's file descriptors before exec(). Pipes connect the stdout of one process to the stdin of another, enabling powerful composition and data flow between programs.
 
+## How It's Best Learned
+Trace a pipeline with `strace -f -e trace=%process,pipe,pipe2,dup2,dup3 bash -c 'ls | wc -l > out.txt'` and find the pipe, the two child processes, and each child's `dup2` before its `execve`. Then predict, and check, what `x='a b'; /usr/bin/printf '[%s]\n' $x` prints compared with `/usr/bin/printf '[%s]\n' "$x"`, to see that word splitting happens in the shell before exec.
+
+## Common Misconceptions
+- Programs such as `ls` expand `*.txt` themselves. (The shell expands the pattern before exec, so the program receives a list of file names. If nothing matches, bash by default passes the pattern unchanged.)
+- In `cmd1 | cmd2`, the second command starts after the first one finishes. (The shell starts both, and they run concurrently; `cmd2` reads data as `cmd1` writes it.)
+- `cd` is a program the shell runs like other commands. (A child process cannot change its parent's working directory, so `cd` has to be a builtin that runs inside the shell itself.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ The shell parses commands, applies expansions (wildcards, variables), handles re
 - question: "Variable expansion (e.g., $HOME) and glob expansion (e.g., *.txt) happen inside the child process after exec() is called."
   type: true-false
   answer: false
-  explanation: "All expansion happens in the shell process *before* fork. The shell substitutes $HOME with its value, expands *.txt to the matching list of filenames, and processes command substitutions, all before creating any child process. The child receives only the final, expanded arguments. This is why quoting matters: `echo '$HOME'` suppresses expansion and the child sees the literal string, while `echo \"$HOME\"` allows it and the child sees the expanded value."
+  explanation: "All expansion happens in the shell process *before* fork. The shell substitutes $HOME with its value, expands *.txt to the matching list of filenames, and runs command substitutions (each in its own subshell), all before forking the child that runs the command. The child receives only the final, expanded arguments. This is why quoting matters: `echo '$HOME'` suppresses expansion and the child sees the literal string, while `echo \"$HOME\"` allows it and the child sees the expanded value."
 
 - question: "A child process created by the shell inherits its parent's open file descriptors, including stdin, stdout, and stderr."
   type: true-false
@@ -68,4 +76,4 @@ What makes the shell powerful is what happens between fork and exec. After forki
 
 **Pipes** extend this idea to chain processes together. When you write `cat log.txt | grep ERROR | wc -l`, the shell creates two pipes (each a pair of connected file descriptors), forks three child processes, and wires each one's stdin and stdout to the appropriate pipe ends. All three processes run concurrently — `cat` produces data, `grep` filters it, and `wc` counts lines — with the kernel buffering data in the pipe as needed. This compositional model lets you build complex data-processing pipelines from small, single-purpose tools without any of those tools needing to know about each other.
 
-Before any of this happens, the shell also performs **expansion**: it replaces `*.txt` with matching filenames (globbing), substitutes `$HOME` with its value (variable expansion), and processes backticks or `$(...)` by running the enclosed command and inserting its output (command substitution). These transformations happen in the shell process itself, before fork, so the child process sees only the final, expanded arguments. Understanding this sequence — parse, expand, fork, redirect, exec — demystifies shell behavior and explains why quoting matters: quotes control which expansions the shell performs before handing arguments to the child program.
+Before any of this happens, the shell also performs **expansion**: it replaces `*.txt` with matching filenames (globbing), substitutes `$HOME` with its value (variable expansion), and processes backticks or `$(...)` by running the enclosed command and inserting its output (command substitution). These transformations happen in the shell process itself, before the fork for the command (a command substitution runs its enclosed command in a subshell first), so the child process sees only the final, expanded arguments. Understanding this sequence — parse, expand, fork, redirect, exec — demystifies shell behavior and explains why quoting matters: quotes control which expansions the shell performs before handing arguments to the child program.

@@ -23,10 +23,16 @@ status: validated
 # Atrioventricular Node Conduction and Physiological Delay
 
 ## Core Idea
-The atrioventricular (AV) node introduces a critical ~0.1-second (100 ms) physiological delay in electrical conduction between atrial and ventricular depolarization. This delay exists because AV nodal cells have fewer fast sodium channels than ventricular myocytes and conduct action potentials much more slowly (~0.05 m/s vs. 1 m/s in ventricles). This delay is essential: it allows atrial contraction to complete and fully fill the ventricles before ventricular activation, optimizing ventricular preload and cardiac output. Pathological delays in AV conduction (first, second, or third-degree AV block) result in incomplete or absent ventricular depolarization and reduced cardiac output.
+The atrioventricular (AV) node introduces a critical ~0.1-second (100 ms) physiological delay in electrical conduction between atrial and ventricular depolarization. This delay exists because AV nodal cells have fewer fast sodium channels than ventricular myocytes and conduct action potentials much more slowly (~0.05 m/s vs. 1 m/s in ventricles). This delay is essential: it allows atrial contraction to complete and fully fill the ventricles before ventricular activation, optimizing ventricular preload and cardiac output. Pathological AV conduction ranges from a prolonged but intact delay (first-degree AV block, usually benign) to dropped or absent conduction to the ventricles (second- and third-degree block), which can reduce cardiac output.
 
 ## How It's Best Learned
 Observe the PR interval on electrocardiograms as the reflection of AV nodal conduction time. Study how drugs (digoxin, beta-blockers, calcium channel blockers) that slow AV conduction affect PR interval. Examine electrophysiology tracings showing slow conduction velocity in AV node tissue.
+
+## Common Misconceptions
+- First-degree AV block means some beats are dropped. (In first-degree block every atrial impulse still reaches the ventricles, and only the delay is longer. Dropped beats define second-degree block.)
+- The PR interval measures the time spent in the AV node alone. (It runs from the start of atrial depolarization to the start of ventricular depolarization, so it also includes atrial conduction and the His-Purkinje system. The AV node contributes the largest part.)
+- The AV node conducts slowly because its pathway is physically narrow. (The slowness comes from its electrical properties: action potentials driven mainly by L-type calcium channels with few fast sodium channels, and relatively few gap junctions between cells.)
+- Most ventricular filling happens during the AV delay. (Most filling is passive and occurs earlier in diastole. The delay lets atrial contraction add the final 15–25%.)
 
 ## Questions
 
@@ -64,6 +70,7 @@ Observe the PR interval on electrocardiograms as the reflection of AV nodal cond
 - question: "Explain why the 'atrial kick' requires the AV node delay in order to contribute meaningfully to ventricular filling."
   type: short-answer
   answer: "The atrial kick is the final surge of blood pushed into the ventricle when the atrium contracts. For this to increase ventricular preload, two conditions must be met simultaneously: the atrioventricular valves must still be open (so blood can flow from atria to ventricles), and the ventricles must not yet have begun contracting (so the incoming blood can actually increase end-diastolic volume rather than meeting a rising ventricular pressure). The AV node delay creates this window. After atrial depolarization, the electrical impulse slows to ~0.05 m/s in the AV node, taking ~100 ms to traverse it. During this pause, the atria complete their mechanical contraction and the additional blood enters the ventricles. Only after the signal passes through the AV node, bundle of His, and Purkinje fibers does ventricular contraction begin — by which time the atria are done and the ventricles are maximally filled. Without the delay, ventricular systole would begin during atrial contraction, closing the AV valves prematurely and eliminating the atrial kick's benefit."
+  explanation: "Atrial systole adds volume to the ventricle only while the ventricle is still relaxed and the AV valves are open. The roughly 100 ms AV nodal delay places atrial contraction inside that window, and the fast His-Purkinje system then activates the ventricles almost at once. The atrial contribution matters most when passive filling time is short, as at high heart rates, which is why losing coordinated atrial contraction in atrial fibrillation can reduce stroke volume."
 ```
 
 ## Explainer

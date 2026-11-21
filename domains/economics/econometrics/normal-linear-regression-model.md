@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 The normal regression model assumes u ~ N(0,σ²) in addition to OLS assumptions. This distributional assumption enables hypothesis testing and confidence intervals via t and F statistics, allowing exact inference in finite samples rather than relying on asymptotics.
 
+## How It's Best Learned
+Simulate a simple regression with 10 observations many times, once with normal errors and once with skewed errors such as centered exponential draws. In each run, test the true slope value and record whether the t-statistic passes the 5% critical value of the t distribution with 8 degrees of freedom. The normal case rejects about 5% of the time. Then raise n and compare.
+
+## Common Misconceptions
+- OLS needs normal errors to be unbiased. (Unbiasedness comes from assumptions such as a zero conditional mean of the errors. Normality adds the exact sampling distribution used for exact t and F tests.)
+- The normality assumption means Y or the regressors must be normally distributed. (It concerns the error term given X. Y can be far from normal overall, for example when a regressor is skewed.)
+- Without normal errors, t-tests are invalid at any sample size. (In large samples the Central Limit Theorem makes t and F tests approximately valid under mild conditions. Normality matters most in small samples.)
+
 ## Questions
 
 ```yaml

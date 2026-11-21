@@ -19,7 +19,16 @@ status: validated
 # Gastric Parietal Cell Secretion and Acid Production
 
 ## Core Idea
-Gastric parietal cells secrete hydrochloric acid and intrinsic factor in response to histamine, acetylcholine, and gastrin, with H+/K+-ATPase (proton pump) providing the ATP-driven muscular force to concentrate hydrogen ions against a massive gradient. Gastric acid denatures proteins and activates pepsinogen; intrinsic factor is essential for vitamin B12 absorption.
+Gastric parietal cells secrete hydrochloric acid and intrinsic factor in response to histamine, acetylcholine, and gastrin, with H+/K+-ATPase (proton pump) providing the ATP-driven transport that concentrates hydrogen ions against a massive gradient. Gastric acid denatures proteins and activates pepsinogen; intrinsic factor is essential for vitamin B12 absorption.
+
+## How It's Best Learned
+Draw one parietal cell with its apical and basolateral sides. Place carbonic anhydrase inside, the H⁺/K⁺-ATPase and the Cl⁻ and K⁺ channels on the apical side, and the Cl⁻/HCO₃⁻ exchanger on the basolateral side. Add the M3, CCK-B and H2 receptors, and mark where atropine, H2 blockers and PPIs act. Then use the drawing to predict the alkaline tide.
+
+## Common Misconceptions
+- Parietal cells secrete HCl as a single molecule. (H⁺ and Cl⁻ cross the apical membrane separately, H⁺ through the pump and Cl⁻ through channels, and form HCl in the lumen.)
+- Antacids, H2 blockers and PPIs all work the same way. (Antacids neutralize acid already in the lumen. H2 blockers block one stimulatory receptor. PPIs inhibit the pump itself, the final step.)
+- Stomach acid digests protein by itself. (Acid denatures proteins and converts pepsinogen to pepsin. Pepsin does the cleaving, and most protein digestion is completed in the small intestine.)
+- Acid secretion starts only when food reaches the stomach. (In the cephalic phase, vagal acetylcholine starts secretion at the sight, smell or thought of food.)
 
 ## Questions
 

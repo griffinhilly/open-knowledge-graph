@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Quantile regression estimates the effect of X on different quantiles (median, 25th percentile, etc.) of the conditional distribution of Y. It reveals whether relationships differ across the distribution and is robust to outliers.
 
+## How It's Best Learned
+Simulate data where the spread of Y grows with X, such as y = x + x·e for positive x, with e drawn from a standard normal. Fit OLS and quantile regressions at the 10th, 50th and 90th percentiles and plot the lines over the scatter. The quantile lines fan out, with slopes near −0.28, 1 and 2.28, while OLS gives a single slope near 1.
+
+## Common Misconceptions
+- The 90th-percentile coefficient is the effect for the people who are high earners. (It describes how the 90th percentile of the conditional distribution shifts. Reading it as the effect on particular people needs the extra assumption that they keep their rank in the distribution.)
+- Quantile regression is OLS run on the subsample with high or low values of Y. (Splitting the sample on Y selects on the outcome and biases the slopes. Quantile regression uses all observations and weights residuals asymmetrically with the check function.)
+- The 75th-percentile regression gives the 75th percentile of Y in the whole population. (It estimates a conditional quantile: the 75th percentile of Y given X.)
+- Quantile regression is robust to every kind of outlier. (Its resistance is to extreme values of Y. Extreme values of the regressors can still pull the fit.)
+
 ## Questions
 
 ```yaml
@@ -28,11 +37,11 @@ Quantile regression estimates the effect of X on different quantiles (median, 25
   type: multiple-choice
   options:
     - "OLS is biased in this dataset and should be discarded in favor of quantile regression"
-    - "The return to education is much larger for high earners than for low earners — education disproportionately benefits those already near the top of the conditional wage distribution"
+    - "The return to education is much larger at the top of the conditional wage distribution than at the bottom — education raises the 90th percentile of wages far more than the 10th percentile"
     - "High-earning workers received more years of education on average, explaining the higher coefficient"
     - "The 90th percentile estimate is driven by outliers in the data, which is why it differs from OLS"
   answer: 1
-  explanation: "The pattern of increasing coefficients across quantiles reveals distributional heterogeneity that OLS averages away. It means that, controlling for other factors, an additional year of education raises wages by 3% for workers near the bottom of the conditional distribution but 18% near the top. OLS's 8% is a weighted average of these. This finding has real policy implications — if education mainly benefits already-advantaged workers, it may widen inequality even while raising average wages. Option D is wrong: quantile regression minimizes asymmetric loss functions and is itself more robust to outliers than OLS."
+  explanation: "The pattern of increasing coefficients across quantiles reveals distributional heterogeneity that OLS averages away. It means that, controlling for other factors, an additional year of education raises the 10th percentile of the conditional wage distribution by about 3% but the 90th percentile by about 18%. OLS's 8% is a weighted average of these. This finding has real policy implications — if education stretches the top of the distribution more than the bottom, it widens wage dispersion even while raising average wages. Reading these as effects on particular low or high earners needs the extra assumption that workers keep their rank in the distribution. Option D is wrong: quantile regression minimizes asymmetric loss functions and is itself more robust to outliers than OLS."
 
 - question: "A policymaker needs to know whether a job training program 'lifts the floor' for low-wage workers or primarily benefits middle-earners. Which approach best answers this question?"
   type: multiple-choice

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Residual plots (vs. fitted values, scale-location) visually detect heteroskedasticity, nonlinearity, and outliers. QQ plots compare residuals to a normal distribution. These informal checks complement and motivate formal statistical tests.
 
+## How It's Best Learned
+Simulate three datasets with one known flaw each: an omitted quadratic term, an error spread that grows with x, and heavy-tailed errors. Fit a straight-line OLS model to each and draw the residuals-vs-fitted, scale-location and QQ plots. Match each flaw to the plot that exposes it. Then plot residuals from a correctly specified model with n = 30 to see how much pattern appears by chance.
+
+## Common Misconceptions
+- A QQ plot of y checks the normality assumption. (The assumption concerns the errors, so the residuals are what to plot; y can be far from normal when x is skewed even if the errors are normal.)
+- A residual plot with no visible pattern shows the model is correctly specified. (OLS residuals are uncorrelated with the included regressors by construction, so an omitted variable correlated with them can bias the estimates without leaving a pattern.)
+- A curved QQ plot means the OLS coefficients are biased. (Non-normal errors do not bias OLS; they mainly affect exact t-tests and intervals in small samples.)
+
 ## Questions
 
 ```yaml

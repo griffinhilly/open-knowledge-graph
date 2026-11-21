@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A process is formally a state machine transitioning between discrete states (new, ready, running, waiting, terminated) triggered by scheduling decisions and I/O completion. This model enables proof of correctness for scheduling algorithms and synchronization protocols.
 
+## How It's Best Learned
+Draw the five-state diagram and label each arrow with its trigger and the actor that fires it: the scheduler, the process, or an interrupt. Trace one process through admission, dispatch, a timer preemption, a second dispatch, a blocking `read()`, the disk interrupt, a third dispatch and exit, checking each step against the diagram. Then list transitions the model forbids, such as waiting to running, and say why each is excluded.
+
+## Common Misconceptions
+- Ready and waiting both just mean "not running." (A ready process could run if it got a CPU. A waiting process cannot proceed until an event such as I/O completion occurs, and the scheduler chooses from ready processes alone.)
+- A process whose I/O completes goes straight back to running. (Completion moves it to ready; it runs when the scheduler next dispatches it.)
+- Real kernels use exactly these five states. (Real systems add states, such as stopped or suspended states, or Linux's split between interruptible and uninterruptible sleep. The five-state model keeps what the analysis needs.)
+- A proof about the state machine proves the kernel code correct. (The proof covers the model. The code still has to be shown to match the model, by testing or separate verification.)
+
 ## Questions
 
 ```yaml

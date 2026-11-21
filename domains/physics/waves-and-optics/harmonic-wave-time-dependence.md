@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A harmonic wave has the form u(x,t) = A sin(kx - ωt + φ), where amplitude A, wavenumber k, angular frequency ω, and phase φ completely describe the wave's behavior. This sinusoidal form emerges naturally from the wave equation for periodic sources and is the building block for any periodic wave via Fourier analysis.
 
+## How It's Best Learned
+Take one concrete wave, u = 0.02 sin(2x − 6t) in meters and seconds, and plot two snapshots u(x) at t = 0 and t = 0.5 s. Follow one crest: it moves 1.5 m in 0.5 s, which matches ω/k = 3 m/s. Then plot u(t) at x = 0 to see the period 2π/6 ≈ 1.05 s, and repeat with kx + ωt to watch the crest move the other way.
+
+## Common Misconceptions
+- The wavenumber k is the wavelength, or the number of waves in the medium. (k = 2π/λ is the phase change per meter, in radians, so a larger k means a shorter wavelength.)
+- Angular frequency ω and frequency f are the same number. (ω = 2πf, so a 50 Hz wave has ω ≈ 314 rad/s.)
+- The ratio ω/k is how fast each bit of the medium moves. (ω/k is the speed of the pattern, such as a crest; each point of the medium oscillates in place with a peak speed of Aω.)
+- Changing the phase constant φ changes the wave's shape or speed. (φ shifts the sinusoid in x or t; it sets where in its cycle the wave is at x = 0 and t = 0.)
+
 ## Questions
 
 ```yaml

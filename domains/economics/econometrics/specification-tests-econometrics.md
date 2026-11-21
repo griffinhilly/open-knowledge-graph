@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Specification tests formally check whether key assumptions hold. The RESET test detects omitted nonlinearities by adding powers of fitted values; Hausman tests compare two estimators to detect endogeneity or misspecification.
 
+## How It's Best Learned
+Run both tests on one data set. For RESET, add ŷ² and ŷ³ to a wage regression and F-test them jointly. For Hausman, estimate the coefficient of interest by OLS and by IV, then compute H = (b_IV − b_OLS)² / [Var(b_IV) − Var(b_OLS)] and compare it with the χ²(1) 5% critical value, 3.84. Note which problem each test can and cannot detect.
+
+## Common Misconceptions
+- A Hausman test that fails to reject proves the regressor is exogenous. (With a weak instrument the IV estimate is noisy, so real differences between IV and OLS can go undetected.)
+- The Hausman test checks whether the instrument is valid. (It assumes a valid instrument and asks whether OLS and IV differ. With an invalid instrument the comparison is not informative.)
+- A RESET rejection means you must add more control variables. (It signals a functional form problem. The fix might be a squared term, an interaction, or a transformation.)
+- Passing both tests shows the model is correct. (Each test has power only against certain alternatives. Passing them is supporting evidence, not proof.)
+
 ## Questions
 
 ```yaml

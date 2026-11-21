@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The loop of Henle operates as a countercurrent multiplier to generate an osmotic gradient in the medullary interstitium, with the thick ascending limb actively pumping out sodium and chloride while remaining impermeable to water, establishing a medullary osmolarity of ~1200 mOsm/L. This gradient enables the collecting duct to regulate urine osmolarity from 50 to 1200 mOsm/L.
 
+## How It's Best Learned
+Work the stepwise model by hand. Draw both limbs at three levels, with all fluid starting at 300 mOsm/L. Alternate two steps. First, let the ascending limb pump until it sits 200 below the descending side at each level, keeping that level's average unchanged. Then push the fluid one position around the hairpin. After a few rounds the bottom climbs well above 300 while the fluid leaving the ascending limb stays dilute.
+
+## Common Misconceptions
+- The loop of Henle concentrates the urine. (The loop builds the medullary gradient, and the fluid leaving it is dilute; the collecting duct concentrates urine when ADH makes it permeable to water.)
+- The descending limb actively transports salt. (The descending limb is passive and loses water to the salty interstitium; the thick ascending limb does the active NaCl pumping.)
+- One strong pump at the bottom of the loop creates the whole gradient. (The ascending limb makes only about a 200 mOsm/L difference at any level; the countercurrent flow multiplies that small step along the length of the loop.)
+- Any blood flow through the medulla must wash the gradient away. (The vasa recta run in hairpin loops and act as countercurrent exchangers, so they return most solute to the interstitium instead of carrying it off.)
+
 ## Questions
 
 ```yaml

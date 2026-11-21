@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The vascular endothelium releases vasodilators—primarily nitric oxide and prostacyclin—in response to shear stress and receptor activation, enabling blood flow autoregulation and nutrient delivery. Endothelial dysfunction, characterized by reduced vasodilator production, contributes to hypertension, atherosclerosis, and cardiovascular disease.
 
+## How It's Best Learned
+Draw an endothelial cell next to a smooth muscle cell and trace three parallel pathways with their second messengers: eNOS → NO → soluble guanylyl cyclase → cGMP; COX → prostacyclin → IP receptor → cAMP; EDHF → K⁺ channels → hyperpolarization. Then study the classic arterial-ring experiment: acetylcholine relaxes a ring with intact endothelium but contracts one whose endothelium has been rubbed away.
+
+## Common Misconceptions
+- Endothelial cells store nitric oxide and release it when needed. (NO is a gas made on demand by eNOS from L-arginine. It diffuses out at once and is short-lived, so its action stays local.)
+- Acetylcholine dilates blood vessels by acting directly on smooth muscle. (Its dilating effect works through endothelial muscarinic receptors that trigger NO release. On smooth muscle stripped of endothelium, acetylcholine causes contraction.)
+- Nitrate drugs such as nitroglycerin work by boosting the patient's own eNOS. (Nitrates are converted to NO themselves, so they relax smooth muscle even when the endothelium is damaged.)
+- Endothelial dysfunction means the endothelial cells have died. (It mainly means reduced NO bioavailability, largely from oxidative stress and eNOS uncoupling, in cells that are still present.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +51,7 @@ The vascular endothelium releases vasodilators—primarily nitric oxide and pros
     - "Loss of endothelial cells from glucose toxicity, reducing the total surface area of NO-producing tissue"
     - "Impaired shear stress sensing due to arterial stiffening, preventing eNOS activation"
   answer: 1
-  explanation: "Endothelial dysfunction in diabetes centers on oxidative stress. Hyperglycemia and dyslipidemia generate excess reactive oxygen species (ROS), particularly superoxide. Superoxide rapidly reacts with NO to form peroxynitrite, destroying NO before it reaches smooth muscle. Worse, oxidative stress can 'uncouple' eNOS — depleting the cofactor tetrahydrobiopterin (BH4) causes eNOS to produce superoxide rather than NO, creating a vicious cycle. This is the dominant mechanism of reduced NO bioavailability in diabetes and other cardiovascular risk states. While arterial stiffening (option D) does occur in diabetes, it is a consequence of endothelial dysfunction rather than its cause."
+  explanation: "Endothelial dysfunction in diabetes centers on oxidative stress. Hyperglycemia and dyslipidemia generate excess reactive oxygen species (ROS), particularly superoxide. Superoxide rapidly reacts with NO to form peroxynitrite, destroying NO before it reaches smooth muscle. Worse, oxidative stress can 'uncouple' eNOS — depleting the cofactor tetrahydrobiopterin (BH4) causes eNOS to produce superoxide rather than NO, creating a vicious cycle. This is the dominant mechanism of reduced NO bioavailability in diabetes and other cardiovascular risk states. While arterial stiffening (option D) does occur in diabetes, it is not the main reason NO bioavailability falls."
 
 - question: "The vascular endothelium is primarily a passive structural barrier whose main function is to prevent blood cells from leaking out of vessels."
   type: true-false
@@ -52,7 +61,7 @@ The vascular endothelium releases vasodilators—primarily nitric oxide and pros
 - question: "Nitric oxide produced by vascular endothelial cells causes smooth muscle relaxation by activating soluble guanylyl cyclase to increase intracellular cGMP levels."
   type: true-false
   answer: true
-  explanation: "This is the core molecular mechanism of NO-mediated vasodilation. NO, a small lipid-soluble gas, diffuses freely from the endothelial cell into adjacent smooth muscle cells. There it binds to the heme group of soluble guanylyl cyclase (sGC), activating it to convert GTP to cGMP. Rising cGMP activates protein kinase G (PKG), which phosphorylates multiple smooth muscle targets: it lowers intracellular calcium by promoting calcium efflux and sequestration, and it dephosphorylates myosin light chain kinase, reducing cross-bridge cycling. The net result is smooth muscle relaxation and vessel dilation. This pathway is pharmacologically exploited by nitrate drugs (which generate NO) and by PDE5 inhibitors (which prevent cGMP degradation)."
+  explanation: "This is the core molecular mechanism of NO-mediated vasodilation. NO, a small lipid-soluble gas, diffuses freely from the endothelial cell into adjacent smooth muscle cells. There it binds to the heme group of soluble guanylyl cyclase (sGC), activating it to convert GTP to cGMP. Rising cGMP activates protein kinase G (PKG), which phosphorylates multiple smooth muscle targets: it lowers intracellular calcium by promoting calcium efflux and sequestration, and it activates myosin light chain phosphatase, which dephosphorylates myosin light chains and reduces cross-bridge cycling. The net result is smooth muscle relaxation and vessel dilation. This pathway is pharmacologically exploited by nitrate drugs (which generate NO) and by PDE5 inhibitors (which prevent cGMP degradation)."
 
 - question: "Why is endothelial dysfunction considered the earliest detectable stage of cardiovascular disease, and what are the downstream consequences of chronically reduced NO production in the vessel wall?"
   type: short-answer
