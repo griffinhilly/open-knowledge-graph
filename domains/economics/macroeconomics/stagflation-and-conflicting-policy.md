@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Stagflation—the simultaneous occurrence of high inflation and high unemployment—creates a policy dilemma: expansionary policy reduces unemployment but raises inflation, while contractionary policy reduces inflation but increases unemployment. Successfully managing stagflation requires either eliminating the supply shock, shifting expectations (credibility of inflation targeting), or accepting a difficult tradeoff in the near term.
 
+## How It's Best Learned
+On an expectations-augmented Phillips curve, mark where the economy lands after a supply shock. Trace two paths from there. Accommodate, and expected inflation rises and shifts the curve up again. Tighten, and the economy moves along the curve toward higher unemployment until expected inflation falls and the curve shifts back. Then compute a sacrifice ratio: cutting inflation by 4 points at a cost of 12 point-years of extra unemployment gives a ratio of 3.
+
+## Common Misconceptions
+- Stagflation proved the Phillips curve tradeoff does not exist. (It showed that the short-run curve shifts when expected inflation or supply costs change; along a given short-run curve, the tradeoff still holds.)
+- With the right mix of monetary and fiscal policy, a government can bring inflation and unemployment down at once. (Demand tools move the economy along a tradeoff; lowering both together needs supply conditions to improve or inflation expectations to fall.)
+- Accommodating the shock is the painless choice. (It keeps unemployment lower at first, but if expected inflation rises, bringing inflation back down later costs more unemployment.)
+- A credible central bank can end high inflation at no cost in jobs. (Credibility lowers the sacrifice ratio by speeding the fall in expectations, but disinflations usually still bring some rise in unemployment.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Stagflation—the simultaneous occurrence of high inflation and high unemploymen
 - question: "During stagflation, contractionary monetary policy is the dominant policy tool because tightening reduces both unemployment and inflation simultaneously."
   type: true-false
   answer: false
-  explanation: "This is exactly the misconception stagflation exposes. Contractionary policy reduces inflation by cooling aggregate demand, but it does so at the cost of higher unemployment — it deepens the recessionary dimension of stagflation. There is no tool that reduces both simultaneously when the economy faces a negative supply shock. The Volcker disinflation of 1979–82 chose contractionary policy to fight inflation, and it worked — but it produced the deepest US recession since the Great Depression. The policy tradeoff, not a free lunch, is the defining feature of stagflation."
+  explanation: "This is exactly the misconception stagflation exposes. Contractionary policy reduces inflation by cooling aggregate demand, but it does so at the cost of higher unemployment — it deepens the recessionary dimension of stagflation. There is no tool that reduces both simultaneously when the economy faces a negative supply shock. The Volcker disinflation of 1979–82 chose contractionary policy to fight inflation, and it worked — but it produced a deep recession, with unemployment peaking at 10.8% in late 1982. The policy tradeoff, not a free lunch, is the defining feature of stagflation."
 
 - question: "Why does stagflation create a 'policy dilemma' that a normal recession or normal inflation episode does not, and how does central bank credibility help resolve it over time?"
   type: short-answer

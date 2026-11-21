@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Alternative price indices measure inflation differently: the Consumer Price Index (CPI) tracks prices paid by households; the Producer Price Index (PPI) tracks input costs; the GDP deflator reflects prices of all domestically produced goods. Each uses different weights and baskets, so inflation rates can diverge. The choice of index affects policy decisions and wealth redistribution through nominal contracts.
 
+## How It's Best Learned
+Work a two-good example by hand. Apples rise from $1 to $2, bread stays at $2, and buyers switch from 10 apples and 5 loaves to 5 apples and 10 loaves. Priced with the old basket (the CPI's fixed-basket method), the cost rises 50%; priced with the new basket, closer to how the deflator works, it rises 20%. Then sort an imported car, a domestically built factory robot and a haircut into CPI only, deflator only, or both.
+
+## Common Misconceptions
+- The CPI and the GDP deflator measure the same prices, so they should report the same inflation. (The CPI includes imported consumer goods and leaves out investment goods and government purchases; the deflator does the opposite, and the two use different weights.)
+- When the Fed says 2% inflation, it means CPI inflation. (The Federal Reserve states its 2% goal in terms of the PCE price index, which usually runs a little below CPI.)
+- A fixed-basket index shows exactly how much more it costs to keep the same standard of living. (Buyers shift toward goods that became relatively cheaper, so a fixed basket tends to overstate the rise; chained indexes reduce this substitution bias.)
+- The official inflation rate is the inflation every household faces. (Households buy different baskets, so a retiree with heavy medical spending and a young renter can face different inflation from the same price changes.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Alternative price indices measure inflation differently: the Consumer Price Inde
 - question: "Why might elderly retirees experience higher effective inflation than the official CPI suggests, and which feature of CPI's design explains this gap?"
   type: short-answer
   answer: "Elderly households spend proportionally more on medical care and housing — two categories that have inflated substantially faster than the overall CPI. CPI is designed to reflect the spending basket of a typical urban consumer, which weights these categories lower than they represent in a retiree's actual budget. Because Social Security cost-of-living adjustments are tied to CPI, retirees receive increases calibrated to average spending patterns rather than their own. A 3% CPI increase may correspond to a 4–5% cost-of-living increase for someone whose spending is dominated by healthcare."
-  explanation: "This is a concrete example of how index design has distributional consequences. The choice of basket and weights is not neutral — it determines who gains and who loses from inflation adjustments embedded in contracts, benefit programs, and wage negotiations. A separate Experimental Price Index for the Elderly (CPI-E) has been developed to track this divergence, and it consistently shows higher inflation for the 62+ population than the standard CPI."
+  explanation: "This is a concrete example of how index design has distributional consequences. The choice of basket and weights is not neutral — it determines who gains and who loses from inflation adjustments embedded in contracts, benefit programs, and wage negotiations. A separate Experimental Price Index for the Elderly (CPI-E) has been developed to track this divergence, and it has tended to show higher inflation for the 62+ population than the standard CPI."
 ```
 
 ## Explainer

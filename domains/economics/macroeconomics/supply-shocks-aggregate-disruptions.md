@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Supply shocks (like oil price increases or productivity declines) shift the aggregate supply curve, directly raising costs and inflation. Unlike demand shocks, supply shocks can cause stagflation—simultaneous increases in inflation and unemployment. The policy response to supply shocks is difficult because demand-management policies that lower unemployment worsen inflation. Supply shocks explain why inflation and unemployment sometimes move together, violating the usual trade-off.
 
+## How It's Best Learned
+On an AS-AD diagram, shift short-run AS left and record the new price level and output. From that point run three policy experiments (no action, AD shifted right, AD shifted left) and fill in a table of the price level and output for each. Then sort events by type and sign: the 1973 oil embargo, a widespread drought, a collapse in business investment, and the mid-1990s U.S. productivity surge.
+
+## Common Misconceptions
+- Inflation and unemployment always move in opposite directions. (That tradeoff fits demand shocks; a negative supply shock can push both up at once.)
+- Any jump in prices is a supply shock. (A supply shock changes production costs or capacity and shifts the AS curve; a price rise driven by stronger spending is a move along the AS curve instead.)
+- Expansionary policy can undo a negative supply shock. (It shifts AD and can restore output, but only by raising the price level further; it does not move the AS curve back.)
+- Supply shocks are bad news by nature. (Positive shocks such as productivity gains or cheaper energy shift AS right, raising output and lowering prices.)
+
 ## Questions
 
 ```yaml

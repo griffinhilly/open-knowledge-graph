@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Supply shocks (oil price spikes, crop failures, productivity declines) shift aggregate supply leftward, raising prices and reducing output simultaneously—stagflation. Unlike demand shocks, which produce a tradeoff between inflation and unemployment, supply shocks worsen both. Supply shocks are particularly difficult for policymakers: stimulating demand alleviates unemployment but worsens inflation, while restricting demand reduces inflation but increases unemployment.
 
+## How It's Best Learned
+Practice diagnosis from the direction of two numbers. For each pair, name the curve that moved: prices up with output down (AS left), prices up with output up (AD right), both down (AD left), prices down with output up (AS right). Then draw the AS-left case and show why moving AD in either direction improves one number and worsens the other.
+
+## Common Misconceptions
+- Stagflation can only happen if the central bank prints too much money. (In the AS-AD model, a leftward AS shift by itself raises the price level and lowers output; accommodating policy can turn that jump into lasting inflation.)
+- Cost-push and demand-pull inflation look the same. (In the AS-AD model, demand-pull inflation comes with rising output and cost-push inflation with falling output, so the direction of output helps tell them apart.)
+- A supply shock starts an inflation that keeps going by itself. (A one-time leftward AS shift raises the price level once; ongoing inflation needs more, such as rising wage demands, higher expected inflation or accommodating policy.)
+- Tightening demand cures stagflation because it brings inflation down. (It lowers inflation but cuts output further, trading the inflation problem for a deeper recession.)
+
 ## Questions
 
 ```yaml

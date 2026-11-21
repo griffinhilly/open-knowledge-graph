@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 In macroeconomic equilibrium, wages adjust to balance supply and demand, with unemployment at its natural rate. However, bargaining power, efficiency wages, and insider-outsider effects mean wages don't clear markets instantly. Higher unemployment increases firms' bargaining power and reduces wage growth; lower unemployment strengthens workers' bargaining power. Wage-setting behavior is central to understanding both inflation and unemployment dynamics.
 
+## How It's Best Learned
+Draw the wage-setting curve (real wage falling as unemployment rises) and the flat price-setting curve at 1/(1 + markup), with productivity set to 1. Read the natural rate where they cross. Then run two shifts: a higher markup lowers the price-setting curve, and more generous unemployment benefits raise the wage-setting curve. Both raise the natural rate, and tracing why is the point.
+
+## Common Misconceptions
+- Unemployment above frictional levels means wages have failed to adjust. (In efficiency-wage and bargaining models it can be an equilibrium: firms choose not to cut wages even when unemployed workers would accept less.)
+- A firm paying above the going wage must be generous or forced by a union. (Under efficiency wages, a profit-maximizing firm pays a premium because less shirking, lower turnover and better applicants more than cover the cost.)
+- Low unemployment raises workers' real wages for good. (Workers can win higher nominal wages, but if firms protect their markup by raising prices, the real wage is pulled back to the price-setting level and inflation rises instead.)
+- When unemployment rises, insiders' wages fall quickly and let outsiders back in. (Insiders bargain mainly for themselves, so outsiders' unemployment puts little pressure on insider wages, which can let unemployment persist.)
+
 ## Questions
 
 ```yaml

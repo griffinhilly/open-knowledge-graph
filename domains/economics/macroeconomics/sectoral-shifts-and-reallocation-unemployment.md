@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 When demand shifts across sectors (manufacturing declining, services expanding), workers must move between sectors and occupations. Reallocation unemployment rises during these transitions because workers cannot instantly relocate or retrain. Large sectoral shifts (deindustrialization, technological change) increase natural unemployment and can persist if workers' skills or locations don't match job opportunities.
 
+## How It's Best Learned
+Work a two-region example: one region loses 1,000 factory jobs while hospitals in another region post 1,000 openings. Jobs and job seekers balance in total, yet unemployment rises. List each barrier (skills, distance, the wage cut) and pair it with a policy aimed at it. Then plot vacancies against unemployment: rising mismatch shows up as an outward shift of this Beveridge curve rather than a move along it.
+
+## Common Misconceptions
+- If job openings equal the number of unemployed workers, unemployment should fall fast. (Openings and job seekers can be in different places and need different skills, so both can stay high together.)
+- Any rise in unemployment can be cured with demand stimulus. (Stimulus helps when total demand falls short; it does little for mismatch and can raise inflation instead.)
+- Rising reallocation unemployment means the economy is shrinking. (It can rise while total output and jobs grow, because the cost falls on workers leaving declining sectors.)
+- Displaced workers stay jobless because they don't want to work. (Industry-specific skills, the cost of moving, and the loss of an industry wage premium lengthen the search even for workers who want jobs.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Tobin's Q is the ratio of the market value of capital to its replacement cost. When Q > 1, the market values capital higher than its replacement cost, so firms invest more; when Q < 1, they disinvest. The stock market crash that reduces Q can trigger a sharp decline in investment, amplifying recessions. This link from financial markets to real investment makes asset prices a leading indicator.
 
+## How It's Best Learned
+Value a firm that earns $10 million a year forever and whose capital would cost $160 million to replace. At a 5% discount rate its market value is $200 million and Q = 1.25. At 8% its value falls to $125 million and Q is about 0.78. The same profits, discounted at a higher rate, move the firm from expanding to letting its capital run down.
+
+## Common Misconceptions
+- Tobin's Q is the same as a price-to-book ratio. (Book value records what assets cost when bought, less depreciation; Q's denominator is what it would cost to replace the capital at today's prices.)
+- The numerator of Q is the firm's stock market value. (In most definitions it is the market value of all claims on the firm, debt as well as equity; equity alone understates it for a firm that has debt.)
+- When Q is above 1, a firm should build all the capital it can right away. (Installing capital is costly and takes time, so in the theory the investment rate rises with Q rather than closing the gap at once.)
+- The Q measured from market data is the payoff on the next machine. (Data give average Q for all existing capital, while the investment decision depends on marginal q for one more unit; the two coincide under special conditions such as constant returns and perfect competition.)
+
 ## Questions
 
 ```yaml

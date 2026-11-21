@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Growth accounting decomposes output growth into contributions from capital accumulation, labor growth, and total factor productivity (TFP)—the residual measuring technological progress and efficiency improvements. The Solow residual shows that most long-run growth comes from TFP, not capital deepening, highlighting the importance of innovation, education, and institutions. TFP growth varies across countries and over time, explaining divergent growth rates.
 
+## How It's Best Learned
+Run a growth-accounting table by hand. With output growing 4%, capital 5% and labor 1%, α = 0.4 gives TFP growth of 4 − 2.0 − 0.6 = 1.4%; with α = 0.3 the same data give 4 − 1.5 − 0.7 = 1.8%. Watching the residual move with an assumed share makes clear that TFP is inferred, not observed. Then compare two economies with equal saving but different TFP growth over 50 years.
+
+## Common Misconceptions
+- Since TFP explains much of growth, capital accumulation hardly matters. (Capital deepening is a sizable part of growth in most growth-accounting studies, and in some fast-growing economies factor accumulation accounts for much of the growth.)
+- The Solow residual is a precise measurement. (It depends on the assumed factor shares and on how well capital and labor are measured; unmeasured gains in input quality end up in the residual.)
+- TFP growth means new inventions and nothing else. (The residual also captures better allocation of resources, institutions, management practices and measurement error.)
+- Two countries with the same saving rate and labor growth must end up equally rich. (In the basic Solow model they converge to the same steady state when their technology is also the same; differences in TFP sustain income gaps.)
+
 ## Questions
 
 ```yaml

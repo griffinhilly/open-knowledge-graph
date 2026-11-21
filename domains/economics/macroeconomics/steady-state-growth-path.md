@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 In steady-state growth, all variables grow at constant rates and the capital-output ratio remains constant. With Cobb-Douglas production and constant rates of population growth (n) and technological progress (g), the economy grows at n + g. The steady-state capital-output ratio depends on the savings rate, depreciation rate, and parameters of the production function. Deviations from steady-state generate dynamics toward convergence.
 
+## How It's Best Learned
+Plug numbers into K/Y = s/(δ + n + g). With s = 0.24, δ = 0.05, n = 0.01 and g = 0.02, K/Y = 3; raise s to 0.32 and K/Y rises to 4. Then sketch log output per worker against time: a straight line with slope g, a steeper stretch during the transition, and a new line parallel to the old one but higher. The sketch separates a level effect from a growth effect.
+
+## Common Misconceptions
+- A permanently higher saving rate makes output grow faster forever. (It raises the level of the path and speeds growth during the transition; long-run growth returns to n + g for output and g for output per worker.)
+- In the steady state, the economy stops growing. (Capital and output per effective worker are constant, but total output grows at n + g and output per worker grows at g.)
+- The steady-state capital-output ratio is fixed by technology alone. (It equals s/(δ + n + g), so a higher saving rate raises it and faster depreciation, population growth or technological progress lowers it.)
+- Every economy on a balanced growth path ends up equally rich. (Each economy converges to its own path, set by its s, δ, n, g and production function, so different parameters give different income levels.)
+
 ## Questions
 
 ```yaml

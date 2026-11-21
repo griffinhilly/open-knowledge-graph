@@ -23,7 +23,16 @@ status: validated
 # Trend and Cycle Decomposition
 
 ## Core Idea
-Time series decomposition separates output into trend (the sustainable path determined by fundamentals like productivity) and cycle (deviations due to demand and supply shocks). Methods like the Hodrick-Prescott filter isolate these components, though the decomposition depends on the method chosen and real-time estimates are noisy. The trend is often called the output gap when compared to actual output, and is critical for monetary policy decisions.
+Time series decomposition separates output into trend (the sustainable path determined by fundamentals like productivity) and cycle (deviations due to demand and supply shocks). Methods like the Hodrick-Prescott filter isolate these components, though the decomposition depends on the method chosen and real-time estimates are noisy. The deviation of actual output from trend is often called the output gap, and it is critical for monetary policy decisions.
+
+## How It's Best Learned
+Take the log of quarterly real GDP and extract a trend three ways: a straight line, an HP filter with λ = 1600, and an HP filter with λ = 100,000. Compare the cycle each method gives for 2008–09. Then re-run the λ = 1600 filter on data that ends in 2009 and see how much the latest gap estimate shifts once later data are added.
+
+## Common Misconceptions
+- The HP trend is the economy's potential output. (It is a statistical smoothing of the data; it can differ from production-function estimates of potential, and it bends toward long slumps or booms.)
+- Output below trend means the economy is in recession. (A recession is a period of falling activity; output can stay below trend well into a recovery, and it can start falling while still above trend.)
+- The latest gap estimate is as reliable as estimates for past years. (At the end of the sample the filter has no later data to anchor it, so the newest estimates tend to be revised most as data arrive.)
+- λ = 1600 is a value estimated from the data. (It is a convention for quarterly data; other values give different trends from the same series.)
 
 ## Questions
 

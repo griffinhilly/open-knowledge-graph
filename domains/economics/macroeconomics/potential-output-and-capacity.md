@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Potential output is the level of output the economy can produce sustainably at full employment without accelerating inflation. It depends on the stock of capital, labor force, labor productivity, and technology. Potential output grows at the long-run growth rate; fluctuations of actual output around potential define the business cycle.
 
+## How It's Best Learned
+Compare the Congressional Budget Office's estimates of U.S. potential GDP against actual GDP across several business cycles. Note how the output gap was sharply negative in 2009 and again in 2020, and how it turned positive by 2022. Then ask: what changed about the level of potential output itself during the COVID period, and why?
+
+## Common Misconceptions
+- Potential output is the most the economy could produce with every factory running nonstop and everyone working overtime. (It is the sustainable level at normal utilization and the natural rate of unemployment; output can run above it for a time, but rising inflation follows.)
+- If actual GDP grows as fast as potential, the output gap is zero. (Equal growth rates hold the gap at whatever size it already has; closing a negative gap needs actual output to grow faster than potential for a while.)
+- Potential output is a published measurement, like GDP. (It is an estimate of what the economy would produce, so different methods give different values and estimates are often revised.)
+- Potential output grows only when technology improves. (It also rises with the labor force and the capital stock, so higher participation or immigration lifts it.)
+
 ## Questions
 
 ```yaml
@@ -74,6 +83,3 @@ The key word is "sustainable." Potential output is not the absolute maximum outp
 Potential output grows over time as these inputs grow. The labor force expands with population and participation; the capital stock accumulates through investment; technology improves through R&D and diffusion. In a typical developed economy, potential output grows at roughly 2–3% per year, setting the baseline against which actual GDP growth is measured. If actual GDP is growing at 4%, the economy is closing an **output gap** — actual output is catching up toward (or overshooting) potential. If actual GDP is growing at 1% while potential grows at 2%, a negative output gap is widening — the economy is falling further below capacity.
 
 The **output gap** (Y − Y*) is a central concept in macroeconomic policy. Positive output gaps — actual output above potential — are associated with rising inflation, as resource markets tighten and firms and workers gain pricing power. Negative output gaps are associated with slack: high unemployment, low capacity utilization, and below-target inflation. Central banks and fiscal policymakers use estimated output gaps to calibrate whether stimulus or restraint is appropriate. The critical practical difficulty is that potential output is not directly observable — it must be estimated, and estimates differ substantially across methodologies (production function approach, HP filter, CBO methodology). Policy errors from mis-estimating potential output are common and consequential.
-
-## How It's Best Learned
-Compare the Congressional Budget Office's estimates of U.S. potential GDP against actual GDP across several business cycles. Note how the output gap was sharply negative in 2009 and again in 2020, and how it turned positive by 2022. Then ask: what changed about the level of potential output itself during the COVID period, and why?

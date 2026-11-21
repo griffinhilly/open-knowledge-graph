@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A recession is commonly defined as two consecutive quarters of negative real GDP growth, though the NBER defines it more flexibly as a significant decline in economic activity lasting more than a few months. Dating committees examine multiple indicators (GDP, income, employment, sales) to identify turning points. Recessions are heterogeneous in cause (demand-driven, supply-driven, financial), severity, and duration, making a single definition sometimes misleading.
 
+## How It's Best Learned
+Put quarterly real GDP growth next to monthly payroll employment for 2001 and for 2007–09, and mark the NBER peak and trough months. In 2001 the two-quarter rule never triggers, yet employment fell for months. Then follow the unemployment rate past the June 2009 trough and watch it keep rising. That gap separates "the contraction ended" from "the economy recovered."
+
+## Common Misconceptions
+- Two quarters in a row of falling real GDP is the official definition of a recession. (In the U.S., the dates most often treated as official come from the NBER, which looks for a significant, widespread and lasting decline across several indicators; the two-quarter rule is a shorthand.)
+- When a recession ends, the economy is back to where it was. (The trough is the low point of activity; output and jobs can stay below their previous peak for years after it.)
+- The NBER announces a recession as soon as it begins. (It usually dates peaks and troughs months after the fact, because it waits for revised data and clear evidence of a turning point.)
+- All recessions call for the same response. (They differ in cause; stimulus suits a demand collapse, while after a supply shock it mainly raises prices.)
+
 ## Questions
 
 ```yaml

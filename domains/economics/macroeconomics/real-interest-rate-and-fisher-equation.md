@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The Fisher equation relates the nominal interest rate i to the real interest rate r and expected inflation π^e: i = r + π^e. The real interest rate is what matters for consumption and investment decisions because it reflects the true return to saving in terms of purchasing power. If inflation rises unexpectedly, real returns to existing lenders fall while real costs to borrowers fall, creating a redistribution of wealth.
 
+## How It's Best Learned
+Follow one loan from signing to repayment. Lender and borrower agree on 6% nominal while expecting 2% inflation, so the expected real rate is about 4%. Inflation comes in at 5%, so the realized real rate is about 1% (exactly 1.06/1.05 − 1 ≈ 0.95%). Say who gained and why. Then repeat with a 0% nominal rate and 2% deflation, where the real rate turns positive.
+
+## Common Misconceptions
+- The interest rate on my savings tells me how much richer I am getting. (Purchasing power grows at the real rate, roughly the nominal rate minus inflation, and that can be negative.)
+- The Fisher equation uses the inflation that actually happens. (The ex ante equation uses expected inflation, because the nominal rate is set before inflation is known; the ex post real rate uses realized inflation.)
+- Higher inflation hurts borrowers. (Unexpected inflation helps borrowers with fixed-rate debt, since they repay in dollars worth less than anticipated; inflation that was fully expected is already built into the nominal rate.)
+- A zero nominal interest rate means borrowing is free. (During deflation, a zero nominal rate implies a positive real rate, so the real cost of borrowing is above zero.)
+
 ## Questions
 
 ```yaml

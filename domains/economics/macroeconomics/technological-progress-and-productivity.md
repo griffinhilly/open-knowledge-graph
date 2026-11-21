@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Technological progress shifts the production function outward, allowing more output from the same inputs. Total factor productivity (TFP) growth is the residual after accounting for capital and labor contributions. Sources of TFP growth include innovation, knowledge spillovers, learning-by-doing, organizational improvements, and efficiency gains. Productivity shocks can generate business cycles and are central to real business cycle theories.
 
+## How It's Best Learned
+Compare two experiments with Y = A·K^(1/3)·L^(2/3): doubling A doubles Y, while doubling K raises Y by about 26%. Then sort examples into sources of TFP growth: a new chip design (innovation), a rival copying a factory layout (spillover), unit costs falling as a plant's cumulative output grows (learning-by-doing), and a switch to a better inventory system (organization).
+
+## Common Misconceptions
+- TFP is a direct measure of technology. (It is computed as a residual, so it also picks up management, how resources are allocated, and measurement error.)
+- When firms install newer, more advanced machines, that spending counts as TFP growth. (In growth accounting, investment in equipment shows up as capital growth; TFP is the output growth left over after measured inputs are counted.)
+- Real business cycle theory is the settled explanation of recessions. (It is one school of thought; many economists give demand shocks and sticky prices a large role, and the size of technology shocks' role is debated.)
+- A drop in measured TFP during a recession means the economy has lost know-how. (Measured TFP also moves with how intensively firms use their workers and machines, so it tends to fall in downturns even when knowledge is unchanged.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +76,7 @@ Technological progress shifts the production function outward, allowing more out
 
 The production function Y = A·F(K, L) you studied decomposes output into three drivers: capital, labor, and a third factor — **total factor productivity (TFP)**, represented by A. In empirical work, TFP is computed as a residual: take the growth in output, subtract the weighted contributions of capital and labor growth, and whatever remains is attributed to technology. This "Solow residual" is sometimes called the measure of our ignorance because it captures everything we cannot directly observe — managerial efficiency, worker know-how, organizational improvements, and genuine innovation.
 
-Think of TFP as a multiplier on the whole production function rather than an extra input. Doubling capital and labor might double output if returns to scale are constant. But if TFP also doubles, output quadruples from the same physical inputs. Historical data suggest that most long-run growth in living standards — far more than capital accumulation alone — comes from TFP growth. The industrial revolution, electrification, and the computing revolution were largely TFP events: existing inputs suddenly became far more productive.
+Think of TFP as a multiplier on the whole production function rather than an extra input. Doubling capital and labor might double output if returns to scale are constant. But if TFP also doubles, output quadruples. Historical data suggest that most long-run growth in living standards — far more than capital accumulation alone — comes from TFP growth. The industrial revolution, electrification, and the computing revolution were largely TFP events: existing inputs suddenly became far more productive.
 
 Sources of TFP growth fall into several categories. **Innovation** creates new production methods or products. **Knowledge spillovers** mean that one firm's discovery raises productivity across the industry without being fully internalized — a positive externality. **Learning-by-doing** compresses per-unit costs as cumulative production rises, the logic behind experience curves in manufacturing. Organizational improvements — better inventory systems, improved quality control — raise output without adding machines or workers.
 
