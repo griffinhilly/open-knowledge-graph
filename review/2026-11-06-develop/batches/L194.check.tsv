@@ -1,0 +1,98 @@
+domains/earth-and-space-sciences/meteorology-and-climate/absolute-relative-vorticity.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/absolute-relative-vorticity.md	old:core	1	1	fixed	Planetary vorticity given as 2Ω; changed to f = 2Ω sin φ (writer flag 2).
+domains/earth-and-space-sciences/meteorology-and-climate/absolute-relative-vorticity.md	old:how	1	1	fixed	Relative vorticity computed "from wind field divergence"; it is the curl. Changed to (∂v/∂x − ∂u/∂y) from a gridded wind field (writer flag 1).
+domains/earth-and-space-sciences/meteorology-and-climate/absolute-relative-vorticity.md	old:q:4:explanation	1	1	fixed	Said Rossby waves are "absent at the equator"; equatorial Rossby waves exist and β is largest there. Clause removed (not flagged by writer).
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-boundary-layer-dynamics.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-boundary-layer-dynamics.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-inversion-temperature.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-inversion-temperature.md	mis	8	1	fixed	Bullet 2 correction said radiation inversions "are nightly" (overstated: they need clear calm nights, and polar-winter ones persist for days). Changed to "form mainly at night".
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-waves-and-instability.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-waves-and-instability.md	mis	6	0	ok	Old text, not fixed: Q4 explanation, Q5 answer and Explainer credit barotropic instability with producing the mid-latitude cyclones; those grow mainly by baroclinic instability. Q4/Q5 also frame barotropic instability as shear exceeding a beta threshold (Rayleigh-Kuo is about the absolute-vorticity gradient β − u_yy changing sign). Needs a rewrite, not a minimal edit.
+domains/earth-and-space-sciences/meteorology-and-climate/atmospheric-waves-and-instability.md	old:q:0:explanation	1	1	fixed	Sign error: poleward-displaced air gains anticyclonic, not cyclonic, relative vorticity. Rewritten to match ζ + f conservation (writer flag 3).
+domains/earth-and-space-sciences/meteorology-and-climate/climate-classification-systems-koppen.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/climate-classification-systems-koppen.md	mis	8	1	fixed	Bullet 4 belief was a strawman ("a code tells you the weather on a given day"). Reframed to "A C climate, with its coldest month above 0°C, never has freezing weather"; correction kept. Old text, not fixed: writer flag 5 (Antarctica E vs B) left, since Köppen's temperature-based dryness threshold also fails at very low temperatures, so the explanation is defensible.
+domains/earth-and-space-sciences/meteorology-and-climate/coastal-upwelling-ekman-dynamics.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/coastal-upwelling-ekman-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/coastal-upwelling-ekman-dynamics.md	old:q:4:explanation	1	1	fixed	"major upwelling systems are all on the eastern sides" -> "most of the world's major coastal upwelling systems lie on the eastern sides" (Somali upwelling is western-boundary; writer flag 6).
+domains/earth-and-space-sciences/meteorology-and-climate/coastal-upwelling-ekman-dynamics.md	old:explainer	1	1	fixed	At the Ekman depth the current is opposite the surface current, not opposite the wind. Wording changed (writer flag 6).
+domains/earth-and-space-sciences/meteorology-and-climate/cold-front-structure-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/cold-front-structure-dynamics.md	old:core	1	1	fixed	Said cold fronts produce "sharp pressure falls" in their wake; pressure rises behind the front. Now "a pressure trough ... and sharp pressure rises and temperature drops in their wake" (writer flag 7).
+domains/earth-and-space-sciences/meteorology-and-climate/cold-front-structure-dynamics.md	old:q:4:answer	1	1	fixed	Attributed backward tilt to friction, with self-contradicting logic (friction slowing surface air would make the surface front lag, not lead). Rewritten: dense cold air wedges under warm air; slope set by temperature contrast, Coriolis and shear; friction steepens the leading edge (writer flag 8).
+domains/earth-and-space-sciences/meteorology-and-climate/cold-front-structure-dynamics.md	old:q:4:explanation	1	1	fixed	Same friction error ("surface friction prevents" a vertical front). Replaced with the density-wedge reason.
+domains/earth-and-space-sciences/meteorology-and-climate/convective-inhibition-cin-lifting.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/convective-inhibition-cin-lifting.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/convective-inhibition-cin-lifting.md	old:explainer	1	1	fixed	Typo "A atmosphere" -> "An atmosphere" (writer flag 29).
+domains/earth-and-space-sciences/meteorology-and-climate/convective-inhibition-cin-lifting.md	old:core	1	1	fixed	"high CAPE at lower levels" (CAPE lies above the LFC) -> "high CAPE" (writer flag 29).
+domains/earth-and-space-sciences/meteorology-and-climate/convective-organization-and-structure.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/convective-organization-and-structure.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/convective-organization-and-structure.md	old:q:2:explanation	1	1	fixed	"weaker but directionally varying shear favors squall lines" was reversed (curved shear favors supercells). Now "weaker to moderate shear, concentrated in the lowest few kilometers, favors multicell squall lines" (writer flag 9).
+domains/earth-and-space-sciences/meteorology-and-climate/convective-organization-and-structure.md	old:explainer	1	1	fixed	MCSs described as "lasting 12 hours or more" (overstated; definitions use about 3-6 h). Now "often lasting many hours" (not flagged by writer).
+domains/earth-and-space-sciences/meteorology-and-climate/diabatic-heating-wind-adjustment.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/diabatic-heating-wind-adjustment.md	mis	6	0	ok	Old text, not fixed: Q4 and Explainer give the bomb criterion as a flat 24 hPa/24 h; Sanders and Gyakum scale it by sin φ / sin 60° (writer flag 28). Common simplification, left.
+domains/earth-and-space-sciences/meteorology-and-climate/diabatic-heating-wind-adjustment.md	old:q:1:explanation	1	1	fixed	Below the heating maximum, convergence stretches vortex tubes; text said rising air was "compressing" them (writer flag 10).
+domains/earth-and-space-sciences/meteorology-and-climate/dry-conveyor-belt-structure-cloud.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/dry-conveyor-belt-structure-cloud.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/dry-conveyor-belt-structure-cloud.md	old:q:3:explanation	1	1	fixed	300-500 hPa "well below −30°C" overstated (500 hPa is near −20°C in the standard atmosphere). Now "roughly −20°C to −50°C" (writer flag 11).
+domains/earth-and-space-sciences/meteorology-and-climate/earths-radiative-balance.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/earths-radiative-balance.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/environmental-lapse-rate.md	how	5	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/environmental-lapse-rate.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/environmental-lapse-rate.md	old:q:3:explanation	1	1	fixed	Superadiabatic layers do not by themselves give "vigorous, deep convection" (they are shallow; deep convection needs moist instability). Now "drives vigorous convective mixing within the layer" (writer flag 12).
+domains/earth-and-space-sciences/meteorology-and-climate/equivalent-potential-temperature-conserved.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/equivalent-potential-temperature-conserved.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/equivalent-potential-temperature-conserved.md	old:q:2:explanation	1	1	fixed	θₑ decreasing with height is potential (convective) instability, not conditional instability. Term corrected (writer flag 13).
+domains/earth-and-space-sciences/meteorology-and-climate/equivalent-potential-temperature-conserved.md	old:explainer	2	2	fixed	Same "conditional instability" term corrected; and "does not change as the parcel moves" qualified to "moves adiabatically", matching the new misconception bullet (writer flag 13).
+domains/earth-and-space-sciences/meteorology-and-climate/extratropical-cyclone-structure-stages.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/extratropical-cyclone-structure-stages.md	old:explainer	1	1	fixed	Intense convective band placed "behind the cold front"; it lies along and just ahead of it. Corrected (writer flag 14).
+domains/earth-and-space-sciences/meteorology-and-climate/extratropical-cyclone-structure-stages.md	old:q:1:explanation	1	1	fixed	"squall lines occur behind cold fronts" -> "along or ahead of cold fronts" (writer flag 14).
+domains/earth-and-space-sciences/meteorology-and-climate/extratropical-cyclone-structure-stages.md	old:q:1:options	1	1	fixed	Distractor D embedded the same false premise ("weather found immediately behind a cold front"); changed to "along a cold front".
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	old:explainer	2	2	fixed	Gradient-flow ageostrophic wind said to point "inward in troughs and outward in ridges"; it runs along the flow (against it in troughs, with it in ridges). Also "exit side of jet streaks" -> left-exit and right-entrance of NH jet streaks (writer flags 15, 16).
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	old:q:0:question	1	1	fixed	Stem tied divergence to "the exit region" of a jet streak; only the left exit (NH) is divergent. Now "left exit region of a Northern Hemisphere jet streak" (writer flag 16).
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	old:q:2:question	1	1	fixed	Garbled "typically primarily 10–15%" -> "typically 10–15%".
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-balance-deviation-ageostrophic.md	old:q:3:explanation	1	1	fixed	Geostrophic divergence is zero only with constant f; added "(when the small change of f with latitude is ignored)" (writer flag 16). Stem's "by definition" left.
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-wind-and-balance.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/geostrophic-wind-and-balance.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/ice-nucleation-freezing-processes.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/ice-nucleation-freezing-processes.md	old:q:3:explanation	1	1	fixed	Feldspar called a clay mineral. Now "feldspars and clay minerals such as kaolinite" (writer flag 17).
+domains/earth-and-space-sciences/meteorology-and-climate/ice-nucleation-freezing-processes.md	old:explainer	1	1	fixed	Same feldspar error corrected (writer flag 17).
+domains/earth-and-space-sciences/meteorology-and-climate/ice-nucleation-freezing-processes.md	old:core	1	1	fixed	Freezing range "−5°C to −40°C" contradicted the file's −2°C biological INPs. Now "about −2°C to −40°C" (writer flag 17).
+domains/earth-and-space-sciences/meteorology-and-climate/jet-stream-subtropical-polar.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/jet-stream-subtropical-polar.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/jet-stream-subtropical-polar.md	old:core	1	1	fixed	Jet speeds "~100+ m/s" -> "typically 30–70 m/s, occasionally over 100 m/s" (writer flag 18).
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heat-and-phase-transitions.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heat-and-phase-transitions.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heat-and-phase-transitions.md	old:core	1	1	fixed	Latent heat "the primary driver of atmospheric circulation" (differential solar heating is) -> "a major driver" (writer flag 19).
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heating-in-weather-systems.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heating-in-weather-systems.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/latent-heating-in-weather-systems.md	old:q:3:question	1	1	fixed	Wrong answer key: the stem "a thunderstorm releases far less total energy than a tropical cyclone" is true, and the explanation says so, but the key was false. Stem rewritten to "run on fundamentally different energy sources, which is why ..." so the false key and explanation fit (not flagged by writer).
+domains/earth-and-space-sciences/meteorology-and-climate/lifted-condensation-level-lcl.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/lifted-condensation-level-lcl.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/lifted-condensation-level-lcl.md	old:q:4:answer	1	1	fixed	Said a low cloud base lets rotation be stretched over a "longer vertical column" (a low base means a shorter sub-cloud layer). Replaced with the standard reason: moist low levels limit evaporative cooling, so downdrafts and the RFD stay less cold and stable (writer flag 20).
+domains/earth-and-space-sciences/meteorology-and-climate/lifted-index-stability.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/lifted-index-stability.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/mixing-ratio-saturation-mixing-ratio.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/mixing-ratio-saturation-mixing-ratio.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/moisture-transport-and-advection.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/moisture-transport-and-advection.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/moisture-transport-and-advection.md	old:q:0:options	1	1	fixed	Option C held drafting chatter ("— wait, B transports more"). Replaced with a clean distractor (writer flag 21).
+domains/earth-and-space-sciences/meteorology-and-climate/moisture-transport-and-advection.md	old:q:2:explanation	1	1	fixed	Said warm advection can create "a stable, subsiding air mass" and that warm anticyclonic advection brings clear skies; QG warm advection forces ascent (conflicts with omega-equation file). Replaced with: warm advection aloft can suppress convection by building a cap (writer flag 22).
+domains/earth-and-space-sciences/meteorology-and-climate/moisture-transport-and-advection.md	old:explainer	1	1	fixed	"water vapor dissolved in that air" (vapor is a gas component, not dissolved) -> "mixed into".
+domains/earth-and-space-sciences/meteorology-and-climate/omega-equation-vertical-motion.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/omega-equation-vertical-motion.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/omega-equation-vertical-motion.md	old:core	1	1	fixed	"horizontal divergence of vorticity (mainly)" -> change of vorticity advection with height (differential vorticity advection) (writer flag 23).
+domains/earth-and-space-sciences/meteorology-and-climate/omega-equation-vertical-motion.md	old:q:4:answer	1	1	fixed	Jet carries high-vorticity air "westward" -> "eastward (downstream)" (writer flag 24).
+domains/earth-and-space-sciences/meteorology-and-climate/orographic-effects-on-weather.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/orographic-effects-on-weather.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/orographic-effects-on-weather.md	old:core	1	1	fixed	"creates the global distribution of deserts" (many come from subtropical subsidence) -> "shapes many regional patterns" (writer flag 25).
+domains/earth-and-space-sciences/meteorology-and-climate/orographic-effects-on-weather.md	old:explainer	1	1	fixed	Cherrapunji placed on Himalayan southern flanks; it is in the Khasi Hills. Now "and on nearby ranges such as the Khasi Hills (where Cherrapunji ...)" (writer flag 26).
+domains/earth-and-space-sciences/meteorology-and-climate/planetary-wind-circulation-cells.md	how	4	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/planetary-wind-circulation-cells.md	mis	8	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/planetary-wind-circulation-cells.md	old:q:2:question	1	1	fixed	Garbled stem "are most thermally direct" made the false key wrong (two of three cells are direct). Changed "most" to "all", matching "in each" and the explanation (not flagged by writer).
+domains/earth-and-space-sciences/meteorology-and-climate/pressure-tendency-and-vertical-motion.md	how	3	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/pressure-tendency-and-vertical-motion.md	mis	6	0	ok	Old text, not fixed: flat 24 hPa/24 h bomb criterion (latitude-scaled in Sanders and Gyakum), writer flag 28; common simplification, left.
+domains/earth-and-space-sciences/meteorology-and-climate/rossby-number-and-flow-regimes.md	how	5	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/rossby-number-and-flow-regimes.md	mis	6	0	ok
+domains/earth-and-space-sciences/meteorology-and-climate/rossby-number-and-flow-regimes.md	old:q:4:answer	1	1	fixed	Called U the "inertial acceleration scale" and fL the "Coriolis acceleration scale" (both are velocities). Rewritten: inertial ~ U²/L, Coriolis ~ fU, ratio U/(fL) (writer flag 27).
+domains/earth-and-space-sciences/meteorology-and-climate/rossby-number-and-flow-regimes.md	old:explainer	1	1	fixed	Same numerator/denominator labeling corrected (writer flag 27).

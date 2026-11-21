@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Tides arise from the gravitational attraction of the Moon and Sun on Earth's oceans and are modified by Earth's rotation. Equilibrium tidal theory predicts two tidal bulges per day, with the amplitude depending on latitude and the alignment of lunar and solar cycles. Semi-diurnal (two tides per day) and diurnal tides dominate; the interaction of solar and lunar forcing creates spring and neap tides at two-week intervals.
 
+## How It's Best Learned
+Draw Earth with three points on the Earth-Moon line (near side, center, far side) and an arrow for the Moon's pull at each, longest on the near side. Subtract the center arrow from each one, and the leftover arrows point outward on both sides, giving two bulges. Then check the Sun-Moon comparison: a mass ratio of 27 million divided by a distance ratio of 390 cubed (about 59 million) gives about 0.46.
+
+## Common Misconceptions
+- The far-side bulge is flung out by Earth's daily spin. (Both bulges come from the difference in the Moon's pull across Earth. The far side is pulled less than Earth's center, so its water is left behind.)
+- Spring tides happen in the spring. (Spring tides come about every two weeks, at new and full moon, when the Sun and Moon line up. The name has nothing to do with the season.)
+- The Sun raises bigger tides than the Moon because it is far more massive. (Tide-generating force falls off with the cube of distance, so the Sun's tidal effect is only about 46% of the Moon's.)
+- Every coast gets two equal high tides a day. (Equilibrium theory predicts two, but continents, basin resonance and friction give some coasts one tide a day and others unequal highs and lows.)
+
 ## Questions
 
 ```yaml

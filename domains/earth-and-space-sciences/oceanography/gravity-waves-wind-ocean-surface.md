@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Surface ocean waves are gravity-driven waves where gravity provides the restoring force. Wind transfers energy to waves through pressure and friction; wave height, period, and speed depend on wind speed, duration, and fetch. Wave characteristics evolve from short, chaotic wind-sea waves near the generating region to organized, long-period swell far from the source.
 
+## How It's Best Learned
+Watch a floating cork in a wave tank: it moves in a loop and stays near its starting point as crests pass. Then use the deep-water relation c ≈ 1.56 × T (speed in m/s, period in seconds) to compare an 8-second wave (about 12.5 m/s) with a 16-second wave (about 25 m/s). Predict which arrives first at a beach far from the storm.
+
+## Common Misconceptions
+- The water in a wave travels across the ocean with it. (Water particles move in near-circular orbits and end up close to where they started. The wave carries energy, not the water.)
+- Taller waves travel faster. (In deep water, speed depends on wavelength or period, not height. A long-period swell of modest height outruns a tall short-period wave.)
+- Wave size depends only on how hard the wind blows. (Wind speed, fetch and duration all matter. A strong wind over a short fetch or for a short time cannot build large waves.)
+- Clean, regular swell means the storm's energy has mostly worn away. (Dispersion sorts waves by period as they travel, which makes swell regular. Long-period swell loses little energy crossing deep water.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Surface ocean waves are gravity-driven waves where gravity provides the restorin
 - question: "At a depth equal to about half the wavelength, the orbital motion of water particles becomes negligible — this is why deep-water waves do not interact with the seafloor."
   type: true-false
   answer: true
-  explanation: "Wave-induced orbital motion decreases exponentially with depth. At a depth of roughly half the wavelength (L/2), particle displacement is less than 4% of what it is at the surface — effectively negligible. This defines the deep-water limit: waves whose wavelength is short relative to water depth 'feel' no bottom and travel according to deep-water wave theory. When depth decreases below L/2, the wave begins to interact with the seafloor, slowing, steepening, and eventually breaking."
+  explanation: "Wave-induced orbital motion decreases exponentially with depth. At a depth of roughly half the wavelength (L/2), particle displacement is about 4% of what it is at the surface — effectively negligible. This defines the deep-water limit: waves whose wavelength is short relative to water depth 'feel' no bottom and travel according to deep-water wave theory. When depth decreases below L/2, the wave begins to interact with the seafloor, slowing, steepening, and eventually breaking."
 
 - question: "Larger ocean waves generally travel faster than smaller ones."
   type: true-false

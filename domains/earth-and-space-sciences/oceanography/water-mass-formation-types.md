@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Water masses form in specific source regions through cooling and evaporation, acquiring distinctive temperature and salinity signatures that are preserved as they move through the ocean. Different water masses (North Atlantic Deep Water, Antarctic Bottom Water) maintain their identity through vast distances and drive global circulation patterns over centuries.
 
+## How It's Best Learned
+Plot a CTD profile from a textbook or public dataset on temperature-salinity axes with density contours drawn in. Label the bends where the curve passes between water masses. Then mix two water masses in equal parts on paper: the mixture falls at the midpoint of the straight line joining them. Because density contours curve, that mixture can be denser than either parent.
+
+## Common Misconceptions
+- A water mass is identified by where it is found. (It is identified by its temperature-salinity signature, set at the surface in its source region and carried with it as it spreads.)
+- The coldest water is always the densest. (Salinity matters too. NADW sinks partly because it starts salty, and AABW is densest because it is both very cold and salty from brine rejection.)
+- Once a water mass sinks, its properties change quickly. (Cut off from the atmosphere, it changes only through slow mixing with its neighbors, so its signature can last for centuries.)
+- Deep water forms anywhere the surface gets cold. (Only a few regions, such as the Nordic and Labrador Seas and the margins of Antarctica, make water dense enough to sink to great depth.)
+
 ## Questions
 
 ```yaml

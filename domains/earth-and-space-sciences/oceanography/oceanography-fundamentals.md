@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Oceanography integrates physics, chemistry, biology, and geology to understand ocean processes and their influence on Earth's climate, weather, and life. The discipline examines phenomena ranging from surface waves to deep-sea trenches and explains how oceans regulate planetary heat and nutrient cycles.
 
+## How It's Best Learned
+Pick one observation, such as a cold, fish-rich coastal strip, and explain it four times: with physics (winds and upwelling), chemistry (nutrients), biology (plankton and fish) and geology (shelf and seafloor shape). Draw arrows linking the four explanations. Then look up monthly average temperatures for a coastal city and an inland city at similar latitude and compare their yearly ranges to see the ocean's thermal inertia.
+
+## Common Misconceptions
+- Oceanography is the study of marine life. (Marine biology is one branch. Oceanography also covers the physics, chemistry and geology of the ocean, and how they interact.)
+- The four branches of oceanography can be studied separately without losing anything. (Most ocean questions cross branches. A change in wind alters upwelling, nutrient supply, plankton growth and the carbon that reaches the seafloor.)
+- The ocean warms and cools about as fast as the air above it. (Water's high heat capacity and the ocean's huge volume let it absorb or release large amounts of heat with small temperature changes, so it responds slowly.)
+
 ## Questions
 
 ```yaml

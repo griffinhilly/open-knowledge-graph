@@ -21,7 +21,15 @@ status: validated
 # Chemosynthesis and Deep-Sea Hydrothermal Vent Ecosystems
 
 ## Core Idea
-Hydrothermal vents at mid-ocean ridges emit hot, chemically reduced fluids that support ecosystems independent of photosynthesis. Chemosynthetic bacteria oxidize dissolved hydrogen sulfide (H₂S) for energy, forming the base of a food web of tube worms, crabs, and specialized microbes. These ecosystems thrive in total darkness and extreme conditions, offering insights into the limits of life and the origin of life on early Earth.
+Hydrothermal vents at mid-ocean ridges emit hot, chemically reduced fluids that support ecosystems whose primary production runs on chemical energy rather than sunlight. Chemosynthetic bacteria oxidize dissolved hydrogen sulfide (H₂S) for energy, forming the base of a food web of tube worms, crabs, and specialized microbes. These ecosystems thrive in total darkness and extreme conditions, offering insights into the limits of life and the origin of life on early Earth.
+
+## How It's Best Learned
+Make a two-column table comparing photosynthesis and chemosynthesis: energy source, carbon source, product, and where each happens. Then trace one parcel of seawater down through the cracked crust, through heating near magma, and back out of a black smoker, noting what it gains and loses. Finally, place a tube worm on that diagram and ask why it lives where vent fluid meets cold, oxygenated water.
+
+## Common Misconceptions
+- Vent animals get their energy from the heat of the vent. (Heat drives the fluid chemistry, but microbes gain energy by oxidizing reduced chemicals such as hydrogen sulfide. The animals depend on the organic matter those microbes make.)
+- Chemosynthetic bacteria feed on minerals the way animals feed on food. (They are primary producers. They use the energy from oxidizing dissolved compounds to fix carbon dioxide into organic matter, much as plants use light.)
+- A vent community stays in one place for thousands of years. (Many individual vents stay active for only decades to centuries. When one shuts down, its community must disperse and colonize new vents.)
 
 ## Questions
 
@@ -54,7 +62,7 @@ Hydrothermal vents at mid-ocean ridges emit hot, chemically reduced fluids that 
 - question: "Hydrothermal vent ecosystems depend on organic matter sinking from photosynthetic organisms in the surface ocean."
   type: true-false
   answer: false
-  explanation: "This is the key misconception. Vent ecosystems are energetically independent of the sunlit surface ocean. They are powered entirely by chemical energy from hydrothermal fluids — reduced compounds like H₂S that chemosynthetic bacteria oxidize for energy. While some organic matter does drift down from the surface (called 'marine snow'), vent communities are not dependent on it — they produce their own organic matter through chemosynthesis. This independence from solar energy is what makes vent ecosystems scientifically remarkable and relevant to discussions of life's origins."
+  explanation: "This is the key misconception. Vent food webs do not rest on organic matter from the sunlit surface ocean. Their primary production is powered by chemical energy from hydrothermal fluids — reduced compounds like H₂S that chemosynthetic bacteria oxidize for energy. While some organic matter does drift down from the surface (called 'marine snow'), vent communities are not dependent on it — they produce their own organic matter through chemosynthesis. (The dissolved oxygen many vent microbes use does come ultimately from photosynthesis, so the independence is from sunlight as a direct energy source.) This independence is what makes vent ecosystems scientifically remarkable and relevant to discussions of life's origins."
 
 - question: "How does chemosynthesis differ from photosynthesis, and what does this difference reveal about the requirements for life?"
   type: short-answer

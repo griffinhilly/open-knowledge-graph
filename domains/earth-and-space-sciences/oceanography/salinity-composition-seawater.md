@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Seawater contains dissolved salts—primarily sodium, chloride, magnesium, and sulfate—in roughly constant proportions, totaling approximately 35 parts per thousand (ppt). Salinity variations between regions affect density structure, create stable or unstable stratification, and influence biological productivity and chemical cycling.
 
+## How It's Best Learned
+Work a constant-proportions calculation: chloride is about 55% of the dissolved salts by mass, so a sample with 19.4 g/kg of chloride holds about 19.4 ÷ 0.55 ≈ 35 g/kg of salts. Then partly freeze a cup of salt water, pour off the liquid, rinse and melt the ice, and compare the two with a conductivity meter. The melted ice reads much fresher.
+
+## Common Misconceptions
+- The salt in seawater is just sodium chloride. (Sodium and chloride make up about 86% of the dissolved material. Magnesium, sulfate, calcium and potassium make up most of the rest.)
+- If salinity varies from place to place, the mix of ions must vary too. (Total salinity varies, but the ratios among the major ions stay nearly fixed. This is the principle of constant proportions.)
+- Sea ice is frozen seawater with the same salt content. (Freezing excludes most of the salt, which leaves dense brine in the water below. Sea ice is much fresher than the seawater it formed from.)
+- Surface salinity is highest at the equator because it is hottest there. (Heavy equatorial rain freshens the surface. The highest open-ocean surface salinities are in the subtropical gyres, where evaporation exceeds precipitation.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Seawater contains dissolved salts—primarily sodium, chloride, magnesium, and s
 
 - question: "Explain why the principle of constant proportions holds for major seawater ions, and what oceanographic measurements this principle makes possible."
   type: short-answer
-  answer: "The principle holds because the residence times of major ions in the ocean (millions of years for Na⁺ and Cl⁻, thousands for Ca²⁺) are orders of magnitude longer than the ocean's mixing time (~1,000 years). The ocean circulates and homogenizes its composition many times over before ionic ratios can drift, so any local addition (rivers, hydrothermal vents) or removal (burial, evaporite formation) is quickly smoothed out. This constancy enables salinity measurement by proxy: rather than measuring every ion individually, oceanographers measure chlorinity or electrical conductivity — both quick and precise — and calculate total salinity from known fixed ratios. This simplification underlies all seawater density calculations, which in turn drive models of ocean stratification and circulation."
+  answer: "The principle holds because the residence times of major ions in the ocean (millions of years for Na⁺ and Cl⁻, roughly a million for Ca²⁺) are orders of magnitude longer than the ocean's mixing time (~1,000 years). The ocean circulates and homogenizes its composition many times over before ionic ratios can drift, so any local addition (rivers, hydrothermal vents) or removal (burial, evaporite formation) is quickly smoothed out. This constancy enables salinity measurement by proxy: rather than measuring every ion individually, oceanographers measure chlorinity or electrical conductivity — both quick and precise — and calculate total salinity from known fixed ratios. This simplification underlies all seawater density calculations, which in turn drive models of ocean stratification and circulation."
   explanation: "The practical implication is enormous: a single conductivity sensor on a profiling float can generate continuous salinity data at every depth. Without the constancy of proportions, every salinity determination would require separate analysis of multiple ions — impractical for autonomous instruments. The principle also means that historical chlorinity measurements made before conductivity sensors can be converted to modern salinity values, giving oceanographers a century of comparable data."
 ```
 

@@ -26,7 +26,16 @@ status: validated
 # Marine Food Web Structure and Energy Transfer
 
 ## Core Idea
-Energy flows from phytoplankton (primary producers) through zooplankton to fish and marine mammals, with approximately 10% energy transfer efficiency per trophic level. Food web structure and energy flow pathways vary dramatically between upwelling regions (short food chains, large fish), tropical reefs (diverse webs), and deep ocean (chemosynthetic base).
+Energy flows from phytoplankton (primary producers) through zooplankton to fish and marine mammals, with approximately 10% energy transfer efficiency per trophic level. Food web structure and energy flow pathways vary dramatically between upwelling regions (short food chains, large fish yields), tropical reefs (diverse webs), and deep ocean (chemosynthetic base).
+
+## How It's Best Learned
+Start both chains with 10,000 energy units and apply 10% at each step. An upwelling chain (diatoms, zooplankton, anchovies) leaves 100 units, or 1%, at the fish. A gyre chain with five levels (picoplankton, microzooplankton, mesozooplankton, small fish, larger fish) leaves 1 unit, or 0.01%. Then run the same chain for mercury, which stays in tissue and concentrates at each step instead of shrinking.
+
+## Common Misconceptions
+- Most of the energy eaten at one level passes on to the next. (Most is used for metabolism or lost as heat and waste. Only about 10% becomes biomass the next level can eat.)
+- The 10% figure is an exact constant. (It is a rule-of-thumb average. Real transfer efficiencies vary among ecosystems and trophic levels.)
+- A more diverse, more complex food web produces more fish. (Long, branched webs lose energy at every extra step, so less primary production reaches fish than in a short upwelling chain.)
+- Removing a top predator affects only the animals it eats. (Trophic cascades can change populations two or more levels down, as when losing sea otters lets urchins strip kelp forests.)
 
 ## Questions
 
@@ -64,7 +73,7 @@ Energy flows from phytoplankton (primary producers) through zooplankton to fish 
 - question: "Why do upwelling regions like the coast of Peru support much higher commercial fish yields than subtropical gyres, despite both being ocean systems? Use trophic efficiency in your answer."
   type: short-answer
   answer: "Upwelling regions deliver nutrient-rich deep water to the surface, fueling explosive blooms of large phytoplankton (especially diatoms). These are grazed by large zooplankton, which are eaten directly by schooling fish like anchovies — a food chain of only 3 trophic steps. Subtropical gyres support nutrient-poor waters with small picoplankton, requiring 5 or more trophic steps before energy reaches fish. Since each step loses ~90% of energy, a 3-step chain delivers ~1% of primary production as fish, while a 5-step chain delivers ~0.01% — a 100-fold difference in efficiency. Even with the same primary productivity, the shorter chain in upwelling regions produces far more harvestable fish."
-  explanation: "This is why the Peruvian anchovy fishery was historically one of the world's most productive, despite the region's relatively modest size. The combination of high primary productivity AND a short food chain makes upwelling regions extraordinarily productive for large fish. When El Niño events suppress upwelling, the anchovy catch can collapse almost overnight — illustrating how tightly fish abundance is coupled to both nutrient supply and food chain length."
+  explanation: "This is why the Peruvian anchovy fishery was historically one of the world's most productive, despite the region's relatively modest size. The combination of high primary productivity AND a short food chain makes upwelling regions extraordinarily productive for fish. When El Niño events suppress upwelling, the anchovy catch can collapse almost overnight — illustrating how tightly fish abundance is coupled to both nutrient supply and food chain length."
 ```
 
 ## Explainer

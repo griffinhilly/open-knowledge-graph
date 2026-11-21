@@ -1,0 +1,85 @@
+domains/earth-and-space-sciences/oceanography/abyssal-plains-and-ocean-trenches.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/abyssal-plains-and-ocean-trenches.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/abyssal-plains-and-ocean-trenches.md	old:core	2	2	fixed	Writer flag 1. ">11 km" changed to "nearly 11 km" (Challenger Deep ~10.9 km; matches Explainer). Trenches do not host volcanism; arcs parallel them on the overriding plate.
+domains/earth-and-space-sciences/oceanography/chemosynthesis-hydrothermal-vents.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/chemosynthesis-hydrothermal-vents.md	mis	6	1	fixed	Bullet 3 correction "Individual vents stay active for decades to centuries" stated as universal; some vent fields (e.g. Lost City) have been active for tens of thousands of years. Hedged to "Many individual vents".
+domains/earth-and-space-sciences/oceanography/chemosynthesis-hydrothermal-vents.md	old:core	1	1	fixed	Writer flag 2. "independent of photosynthesis" overstated (sulfide oxidation uses O2 from photosynthesis). Now "primary production runs on chemical energy rather than sunlight".
+domains/earth-and-space-sciences/oceanography/chemosynthesis-hydrothermal-vents.md	old:q:3:explanation	1	1	fixed	Writer flag 2. "energetically independent ... powered entirely by chemical energy" softened; added note that the O2 vent microbes use comes ultimately from photosynthesis. Key (false) unchanged and correct.
+domains/earth-and-space-sciences/oceanography/coastal-sediment-transport-dynamics.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/coastal-sediment-transport-dynamics.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/coral-symbiosis-reef-ecosystem.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/coral-symbiosis-reef-ecosystem.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/coriolis-effect-ocean-dynamics.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/coriolis-effect-ocean-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/coriolis-effect-ocean-dynamics.md	old:q:0	1	1	fixed	Writer flag 3. Stem said "Trade winds blow westward along the coast of California", which is not alongshore and contradicts the southward wind in option C and the explanation. Stem now "Winds blow southward (equatorward)"; options A/B reworded to fit (Southward with the wind; Eastward 90° left). Key unchanged (2).
+domains/earth-and-space-sciences/oceanography/coriolis-effect-ocean-dynamics.md	old:q:1:explanation	1	1	fixed	Writer flag 4. "must gain relative vorticity to conserve potential vorticity" has the sign backwards (poleward f increase forces relative vorticity down). Replaced with the Stommel account: wind and rising f both add anticyclonic spin on the west side, friction against the coast must supply the opposite spin, which needs a narrow fast jet.
+domains/earth-and-space-sciences/oceanography/coriolis-effect-ocean-dynamics.md	old:ex	1	1	fixed	Writer flag 4. Same vorticity sign error in the western-intensification paragraph; same correction.
+domains/earth-and-space-sciences/oceanography/deep-ocean-abyssal-currents.md	how	4	0	ok	Transport arithmetic checked: 0.05 x 500,000 x 1,000 = 2.5e7 m3/s.
+domains/earth-and-space-sciences/oceanography/deep-ocean-abyssal-currents.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/deep-ocean-abyssal-currents.md	old:q:0:explanation	1	1	fixed	Writer flag 5. "1-10 cm/s, roughly the pace of a slow walk": walking is ~100 cm/s. Now "roughly 10 to 100 times slower than a person walks".
+domains/earth-and-space-sciences/oceanography/deep-ocean-abyssal-currents.md	old:ex	1	1	fixed	Writer flag 5. "a slow walk compared to surface currents" (the Gulf Stream itself is about walking pace) changed to "a crawl compared to".
+domains/earth-and-space-sciences/oceanography/dissolved-oxygen-biogeochemical-cycles.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/dissolved-oxygen-biogeochemical-cycles.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/ekman-boundary-layer-transport.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/ekman-boundary-layer-transport.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/estuarine-mixing-salt-wedge.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/estuarine-mixing-salt-wedge.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/gravity-waves-wind-ocean-surface.md	how	3	0	ok	c = gT/2pi = 1.56T checked; 8 s -> 12.5 m/s, 16 s -> 25 m/s.
+domains/earth-and-space-sciences/oceanography/gravity-waves-wind-ocean-surface.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/gravity-waves-wind-ocean-surface.md	old:q:2:explanation	1	1	fixed	Writer flag 6. "less than 4%" at L/2: e^-pi = 4.3%. Now "about 4%".
+domains/earth-and-space-sciences/oceanography/internal-waves-density-stratification.md	how	3	0	ok	g' = 9.81 x 2/1025 = 0.019 m/s2, ~512x weaker; checked.
+domains/earth-and-space-sciences/oceanography/internal-waves-density-stratification.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/internal-waves-density-stratification.md	old:ex	1	1	fixed	Writer flag 7. "often just a few centimeters per second" understates internal-wave speeds and conflicts with the file's Q2. Now "typically tens of centimeters to a few meters per second, compared to meters to tens of meters per second for surface waves".
+domains/earth-and-space-sciences/oceanography/marine-food-web-energy-transfer.md	how	4	0	ok	10,000 -> 100 (2 transfers) and -> 1 (4 transfers) checked.
+domains/earth-and-space-sciences/oceanography/marine-food-web-energy-transfer.md	mis	8	0	ok	Noted (old, unfixed): "bioaccumulation" used for trophic concentration (usually "biomagnification"); Q3 explanation uses "fishing down the food web" (Pauly's term for depletion) as a positive.
+domains/earth-and-space-sciences/oceanography/marine-food-web-energy-transfer.md	old:core	1	1	fixed	Writer flag 8. Upwelling "(short food chains, large fish)": short upwelling chains yield small pelagic fish such as anchovies (per own Explainer). Now "large fish yields".
+domains/earth-and-space-sciences/oceanography/marine-food-web-energy-transfer.md	old:q:4:explanation	1	1	fixed	Same issue: "productive for large fish" -> "productive for fish" (the example is anchovies).
+domains/earth-and-space-sciences/oceanography/marine-nutrient-cycling-limitation.md	how	3	0	ok	Redfield check: 0.5 uM P x 16 = 8 uM N needed vs 4 available; N runs out first.
+domains/earth-and-space-sciences/oceanography/marine-nutrient-cycling-limitation.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/marine-nutrient-cycling-limitation.md	old:q:2	1	1	fixed	Writer flag 9. "N is the primary limiting nutrient ... in most regions of the open ocean" keyed false, contradicting the Explainer and the literature. Stem changed to "in every region"; false key and explanation ("not universal") now consistent.
+domains/earth-and-space-sciences/oceanography/marine-nutrient-cycling-limitation.md	old:q:4:answer	1	1	fixed	Not flagged by writer. Upwelling called "the only physical mechanism" that returns deep nutrients; the file's Explainer and new bullet also name vertical mixing and winter convection. Now "along with vertical mixing and winter convection, one of the few physical mechanisms".
+domains/earth-and-space-sciences/oceanography/marine-phytoplankton-primary-production.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/marine-phytoplankton-primary-production.md	mis	8	1	fixed	Bullet 4 belief "Most of Earth's photosynthesis happens on land" is marginally true by standard NPP estimates (land ~56 vs ocean ~49 Pg C/yr), so it was not a misconception. Belief changed to "Nearly all"; correction unchanged. Noted (old, unfixed): Core Idea "equal to or exceeding terrestrial plants" is a stretch; Q3 "every other oxygen molecule you breathe" is a loose popular claim.
+domains/earth-and-space-sciences/oceanography/marine-phytoplankton-primary-production.md	old:q:4:explanation	1	1	fixed	Writer flag 10. "the tropics ... are biological deserts" conflicts with productive equatorial upwelling in the Explainer. Now "the subtropical gyres".
+domains/earth-and-space-sciences/oceanography/mid-ocean-ridge-seafloor-spreading-rates.md	how	3	0	ok	250 km / 10 Ma = 2.5 cm/yr half, 5 cm/yr full; checked.
+domains/earth-and-space-sciences/oceanography/mid-ocean-ridge-seafloor-spreading-rates.md	mis	8	0	ok	Noted (old, unfixed, writer flag 21): Q0's hypothetical MAR half-rate 2.5 cm/yr (5 full) vs Explainer's ~2.5 cm/yr full rate; within Q1's 2-5 cm/yr range, so left.
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-equilibrium-acidification.md	how	4	0	ok	[H+] 6.3e-9 vs 7.9e-9, ratio 1.26; Omega proportional to [CO3] at fixed Ca; checked.
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-equilibrium-acidification.md	mis	8	1	fixed	Bullet 3 "even in water with pH above 8": in ordinary seawater aragonite undersaturation sets in near pH 7.9 or lower; pH > 8 with Omega < 1 needs unusually low DIC. Changed to "even in water that is still basic".
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-equilibrium-acidification.md	old:ex	1	1	fixed	Writer flag 11. "pushes the entire chain to the right ... consuming CO3(2-)": shifting the written chain right would produce carbonate. Rewritten: first steps shift right producing H+, which combines with CO3(2-) to form HCO3-, with the net reaction stated.
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-system-buffering.md	how	4	0	ok
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-system-buffering.md	mis	6	0	ok	Noted (old, unfixed): Q0 explanation "current pH is ~8.0" vs ~8.1 elsewhere (global mean ~8.05; left).
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-system-buffering.md	old:q:1:explanation	1	1	fixed	Writer flag 12. Freshwater pKa values (6.35, 10.33) paired with 9% carbonate at pH 8.1; pK2 = 10.33 would give <1%. Now uses seawater apparent constants (~6 and ~9) and notes the freshwater values.
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-system-buffering.md	old:q:4:answer	1	1	fixed	Writer flag 13. Revelle factor described as dissolved CO2 vs pCO2 (proportional by Henry's law). Now: each further DIC increase gives a larger fractional rise in pCO2.
+domains/earth-and-space-sciences/oceanography/ocean-carbonate-system-buffering.md	old:q:2	1	1	fixed	Writer flag 13. Keyed true while its explanation said the stem "overstates the case". Stem now "greatly reduced the pH change the added CO2 would otherwise cause"; explanation opening changed to "True." and "has not fully neutralized the added acid".
+domains/earth-and-space-sciences/oceanography/ocean-density-thermal-stratification.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/ocean-density-thermal-stratification.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/ocean-temperature-structure-thermocline.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/ocean-temperature-structure-thermocline.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/oceanography-fundamentals.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/oceanography-fundamentals.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/oxygen-minimum-zones-biogeography.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/oxygen-minimum-zones-biogeography.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/oxygen-minimum-zones-biogeography.md	old:core	1	1	fixed	Writer flag 14. "Within OMZs, anaerobic processes dominate, including ... sulfate reduction" overgeneralized (own Q1 and Explainer limit sulfate reduction to extreme cases). Now "Within the most oxygen-depleted OMZs ... and, in the most extreme cases, sulfate reduction".
+domains/earth-and-space-sciences/oceanography/paleoceanography-proxy-reconstruction.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/paleoceanography-proxy-reconstruction.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/photic-zone-light-ocean-penetration.md	how	4	0	ok	ln(100)/K: K=0.03 -> 153 m, K=0.3 -> 15 m; checked.
+domains/earth-and-space-sciences/oceanography/photic-zone-light-ocean-penetration.md	mis	6	0	ok
+domains/earth-and-space-sciences/oceanography/photic-zone-light-ocean-penetration.md	old:q:4	3	3	fixed	Writer flag 15. Stem "entirely dependent", answer "All organic matter ... must originate in the sunlit layer", explanation "can only consume energy, never produce it" / "Every organism" ignore chemosynthetic vent and seep production. Hedged to "almost entirely" / "Nearly all" / "Nearly every", naming vents and seeps as the exception.
+domains/earth-and-space-sciences/oceanography/photic-zone-light-ocean-penetration.md	old:ex	2	2	fixed	Writer flag 15. Aphotic zone placed directly below the euphotic zone as "permanently dark" (skips the dim twilight layer), and "every organism ... depends" on surface production. Added the twilight layer and the vent/seep exception; "depends entirely" -> "almost entirely".
+domains/earth-and-space-sciences/oceanography/phytoplankton-productivity-limiting-factors.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/phytoplankton-productivity-limiting-factors.md	mis	8	0	ok	Noted (old, unfixed): Q4 lists the Antarctic divergence among the most productive regions and says upwelling supplies iron; Southern Ocean upwelled water is iron-poor (HNLC). Left; not a minimal fix.
+domains/earth-and-space-sciences/oceanography/phytoplankton-productivity-limiting-factors.md	old:q:4	1	1	fixed	Writer flag 16. Stem called the Antarctic divergence a "coastal upwelling zone"; it is open-ocean upwelling. "coastal" removed.
+domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md	how	3	0	ok	19.4 / 0.55 = 35.3 g/kg; Na+Cl ~86%; checked.
+domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md	mis	8	1	fixed	Bullet 4 "The highest surface salinities are in the subtropical gyres": marginal seas such as the Red Sea (~40) are saltier. Changed to "highest open-ocean surface salinities".
+domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md	old:q:4:answer	1	1	fixed	Writer flag 17. Ca2+ residence time "thousands" of years (would not be orders of magnitude above the ~1,000-yr mixing time the same sentence claims). Now "roughly a million".
+domains/earth-and-space-sciences/oceanography/salinity-distribution-sources-sinks.md	how	3	0	ok	35 x 100/99 = 35.35 checked.
+domains/earth-and-space-sciences/oceanography/salinity-distribution-sources-sinks.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/salinity-distribution-sources-sinks.md	old:ex	1	1	fixed	Writer flag 18. "dense, salty water produced by subtropical evaporation ... feeds the deep limb": subtropical water is warm and light. Now: subtropical salty water feeds it once carried poleward and cooled, alongside polar brine.
+domains/earth-and-space-sciences/oceanography/subtropical-ocean-gyres-formation.md	how	4	0	ok
+domains/earth-and-space-sciences/oceanography/subtropical-ocean-gyres-formation.md	mis	8	0	ok	Noted (old, unfixed, writer flag 19): Explainer "the Gulf Stream warms Western Europe by several degrees" states a debated ocean-vs-atmosphere attribution as settled.
+domains/earth-and-space-sciences/oceanography/tidal-equilibrium-mechanics.md	how	3	0	ok	27e6 / 390^3 (5.93e7) = 0.46 checked.
+domains/earth-and-space-sciences/oceanography/tidal-equilibrium-mechanics.md	mis	8	0	ok
+domains/earth-and-space-sciences/oceanography/tidal-mechanics-astronomical-forcing.md	how	3	0	ok	Beat period 12 x 12.42 / 0.42 h = 354.9 h = 14.8 d; S2/M2 = 0.46 checked.
+domains/earth-and-space-sciences/oceanography/tidal-mechanics-astronomical-forcing.md	mis	6	0	ok	Noted (old, unfixed, writer flag 20): orbital-frame "centrifugal effect" framing is a valid equivalent description and does not contradict tidal-equilibrium Q0 (which rejects Earth's daily spin), so left. Fundy natural period ~12.5 h vs commonly cited ~13 h; estimates vary, not certain enough to change.
+domains/earth-and-space-sciences/oceanography/water-mass-formation-types.md	how	3	0	ok
+domains/earth-and-space-sciences/oceanography/water-mass-formation-types.md	mis	8	0	ok	AABW clause in bullet 2 is a weak counterexample to "coldest is densest" (AABW is the coldest and densest, and fresher than NADW) but not false. Noted (old, unfixed, writer flag 19): Q3 "the Gulf Stream-NADW system is what keeps northwestern Europe unusually warm" states a debated attribution as settled.

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Ocean salinity results from a balance between evaporative loss, precipitation input, river discharge, and ice formation/melting. Salinity patterns create density contrasts that fuel thermohaline circulation, with regional salinity variations reflecting local hydrology and climate conditions.
 
+## How It's Best Learned
+Treat salinity as a budget. A 100 m surface layer at 35 PSU that loses 1 m of fresh water to net evaporation keeps its salt in 99 m of water, so its salinity becomes 35 × 100/99 ≈ 35.35 PSU. Then plot evaporation minus precipitation and surface salinity against latitude on the same axes, and see how closely the two curves track each other.
+
+## Common Misconceptions
+- The hottest surface water is the saltiest. (Near the equator, heavy rain keeps surface salinity relatively low. The saltiest surface water is in the subtropics, where evaporation exceeds precipitation.)
+- Evaporation removes salt along with the water. (Evaporation removes nearly pure water and leaves the salt behind, so salinity rises.)
+- Rivers make coastal water saltier because they carry dissolved minerals. (River water is nearly fresh, so near river mouths it lowers salinity. Large rivers such as the Amazon create wide low-salinity plumes.)
+- Melting sea ice makes the surrounding water saltier. (Sea ice is relatively fresh, so melting caps the surface with lower-salinity water. Freezing, through brine rejection, is what raises salinity.)
+
 ## Questions
 
 ```yaml
@@ -73,4 +82,4 @@ The two dominant controls on surface salinity are **evaporation** and **precipit
 
 Two additional processes act as significant **freshwater sources and sinks**. River discharge injects large volumes of fresh water near coastlines, creating pronounced low-salinity plumes — the Amazon River, for example, depresses surface salinity across thousands of square kilometers of the tropical Atlantic. At high latitudes, **sea ice formation** is a powerful salt source: when seawater freezes, most of the dissolved salt is expelled from the growing ice crystal in a process called **brine rejection**, leaving behind cold, extremely salty water that is dense enough to sink to the ocean floor. Conversely, when sea ice melts in spring, it releases relatively fresh water that caps the surface and freshens the upper ocean.
 
-These salinity contrasts matter because they directly affect density and therefore circulation. The dense, salty water produced by subtropical evaporation and polar brine rejection feeds the deep limb of the thermohaline circulation — the global conveyor belt that moves water masses between ocean basins over centuries. Changes in the freshwater budget — increased glacial meltwater, shifts in precipitation patterns, or altered river runoff — can weaken or redirect these density-driven flows. Salinity is not just a chemical property of seawater; it is a dynamical variable that links the atmosphere's water cycle to the ocean's deepest circulation.
+These salinity contrasts matter because they directly affect density and therefore circulation. Salty water from subtropical evaporation, once currents carry it poleward and it cools, and dense brine from polar sea-ice formation feed the deep limb of the thermohaline circulation — the global conveyor belt that moves water masses between ocean basins over centuries. Changes in the freshwater budget — increased glacial meltwater, shifts in precipitation patterns, or altered river runoff — can weaken or redirect these density-driven flows. Salinity is not just a chemical property of seawater; it is a dynamical variable that links the atmosphere's water cycle to the ocean's deepest circulation.

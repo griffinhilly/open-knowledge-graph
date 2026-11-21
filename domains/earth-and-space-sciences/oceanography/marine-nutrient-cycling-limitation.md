@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Nitrogen, phosphorus, and silica cycling couples physical ocean transport with biological uptake and decomposition, with different nutrients limiting primary productivity in different ocean regions. Nutrient-rich upwelling zones support high productivity while nutrient-poor subtropical gyres support lower biomass.
 
+## How It's Best Learned
+Put nitrate-versus-depth profiles from a subtropical gyre and an upwelling station side by side, and mark the base of the euphotic zone on each. Then test a water sample against the Redfield ratio of 16 nitrogen to 1 phosphorus: with 4 µM nitrate and 0.5 µM phosphate, phytoplankton would need 8 µM nitrate to use all the phosphate, so nitrogen runs out first.
+
+## Common Misconceptions
+- Warm, sunlit water should be the most productive. (Subtropical gyres are warm and bright but nutrient-poor, because stratification and downwelling keep deep nutrients away from the surface.)
+- Plenty of nitrate means phytoplankton will bloom. (In high-nutrient, low-chlorophyll regions such as the Southern Ocean, scarce iron limits growth despite abundant nitrate.)
+- Nutrients taken up at the surface are lost from the ocean. (Sinking organic matter is decomposed at depth, which returns the nutrients to dissolved form. Upwelling and mixing can bring them back up.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Nitrogen, phosphorus, and silica cycling couples physical ocean transport with b
   answer: 1
   explanation: "Subtropical gyres are defined by convergent surface flow (Ekman transport pushes surface water toward the gyre center) and downwelling. This circulation actively subducts surface water and its nutrients downward, away from the euphotic zone. The result is a stratified water column with a strong permanent thermocline that prevents nutrient-rich deep water from mixing upward. Despite ample sunlight and warm temperatures, phytoplankton are starved of dissolved nitrogen, phosphorus, and other nutrients. These 'blue-water deserts' are oligotrophic precisely because the physical circulation works against nutrient replenishment — the opposite of upwelling zones."
 
-- question: "Nitrogen is the primary limiting nutrient for marine primary productivity in most regions of the open ocean."
+- question: "Nitrogen is the primary limiting nutrient for marine primary productivity in every region of the open ocean."
   type: true-false
   answer: false
   explanation: "While nitrogen (as nitrate or ammonium) limits productivity in much of the open ocean, this is not universal. In High Nutrient Low Chlorophyll (HNLC) regions — the Southern Ocean, the equatorial Pacific, and the subarctic Pacific — iron is the limiting nutrient because nitrogen is abundant but iron is vanishingly scarce. In some coastal and estuarine environments, phosphorus can be limiting. Silica specifically limits diatoms, which require it for their frustules. Liebig's Law means productivity is constrained by whichever nutrient is in shortest supply relative to biological demand in that specific location — and that nutrient varies by ocean region and season."
@@ -61,7 +69,7 @@ Nitrogen, phosphorus, and silica cycling couples physical ocean transport with b
 
 - question: "Explain the 'biological pump' and how it creates the vertical nutrient gradient observed in the open ocean."
   type: short-answer
-  answer: "The biological pump is the process by which the ocean's surface biological community converts dissolved inorganic nutrients into organic matter via photosynthesis and then exports that organic matter to depth. In the euphotic zone, phytoplankton take up dissolved nitrate, phosphate, and other nutrients and fix them into organic carbon compounds. When phytoplankton die, are eaten (with feces sinking), or aggregate into dense marine snow particles, this organic matter sinks out of the sunlit zone. In deeper waters, bacteria decompose (remineralize) the sinking particles, releasing the nutrients back into dissolved form. Because the biological pump continuously strips nutrients from the surface (where light is available) and re-releases them at depth (where light cannot reach), a stable vertical gradient develops: low nutrients at the surface, high nutrients at depth. This gradient is what makes deep-water upwelling so consequential — it is the only physical mechanism that can return those deep nutrients to where phytoplankton can use them."
+  answer: "The biological pump is the process by which the ocean's surface biological community converts dissolved inorganic nutrients into organic matter via photosynthesis and then exports that organic matter to depth. In the euphotic zone, phytoplankton take up dissolved nitrate, phosphate, and other nutrients and fix them into organic carbon compounds. When phytoplankton die, are eaten (with feces sinking), or aggregate into dense marine snow particles, this organic matter sinks out of the sunlit zone. In deeper waters, bacteria decompose (remineralize) the sinking particles, releasing the nutrients back into dissolved form. Because the biological pump continuously strips nutrients from the surface (where light is available) and re-releases them at depth (where light cannot reach), a stable vertical gradient develops: low nutrients at the surface, high nutrients at depth. This gradient is what makes deep-water upwelling so consequential — along with vertical mixing and winter convection, it is one of the few physical mechanisms that can return those deep nutrients to where phytoplankton can use them."
   explanation: "The biological pump also sequesters carbon: the organic matter that sinks and is remineralized at depth represents carbon that was removed from the atmosphere-surface ocean system. Changes in pump efficiency due to ocean warming, acidification, or altered circulation could significantly affect how much CO₂ the ocean can absorb — one reason understanding marine nutrient cycling matters for climate projections."
 ```
 

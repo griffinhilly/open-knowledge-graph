@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Mid-ocean ridges spread at rates ranging from <2 cm/yr (ultraslow, Southwest Indian Ridge) to >15 cm/yr (fast, East Pacific Rise), controlled by plate-driving forces and mantle temperature. Seafloor age increases linearly with distance from the ridge axis; age is determined using paleomagnetic reversals and radiometric dating of dredged samples, enabling reconstruction of plate motion history over tens of millions of years.
 
+## How It's Best Learned
+Work an age-distance problem from a magnetic stripe map. If a stripe boundary dated at 10 million years lies 250 km from the ridge axis, the half-spreading rate is 250 km ÷ 10 Ma = 25 km/Ma, or 2.5 cm/yr, and the full rate is 5 cm/yr. Then plot cross-sections of the Mid-Atlantic Ridge and the East Pacific Rise at the same scale to see how rate changes shape.
+
+## Common Misconceptions
+- The spreading rate is how fast one plate moves away from the ridge. (Spreading rate is usually quoted as the total rate at which the two plates separate. Each side moves away from the axis at about half that rate.)
+- The oldest seafloor is billions of years old, like the oldest continental rocks. (The oldest surviving oceanic crust is about 200 million years old. Older seafloor has been subducted back into the mantle.)
+- Every mid-ocean ridge has a deep valley along its crest. (Slow ridges such as the Mid-Atlantic Ridge have an axial rift valley, while fast ridges such as the East Pacific Rise form a broad, smooth swell.)
+- Magnetic stripes mark bands of different rock types. (The stripes record the direction of Earth's magnetic field when the basalt cooled, alternating between normal and reversed polarity.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Ocean water density is primarily controlled by temperature and salinity, creating distinct layers or strata that suppress vertical mixing. Denser water sinks while less dense water rises, establishing stable stratification. This density-driven layering is fundamental to ocean circulation patterns, ecosystem structure, and the transport of heat and nutrients.
 
+## How It's Best Learned
+Pour warm, dyed water gently onto cold water in a clear container and watch it stay on top. Stir the surface lightly and notice that mixing stops at the interface. Then compare a tropical and a polar temperature profile and predict which one winter cooling can overturn, and why that column would bring more nutrients to the surface.
+
+## Common Misconceptions
+- Temperature alone sets seawater density. (Salinity matters too. In cold polar water, salinity differences can control density more than temperature does.)
+- Layered water never exchanges anything across the boundary. (Mixing across the pycnocline is suppressed, not zero. Wind, winter cooling, upwelling and breaking internal waves can carry water and nutrients across it.)
+- Stronger stratification brings more nutrients to the surface. (Stronger stratification suppresses vertical mixing, so fewer nutrients reach the sunlit layer.)
+- Warming the surface helps water sink and drive deep circulation. (Warming lowers density, which strengthens stratification and makes deep-water formation harder.)
+
 ## Questions
 
 ```yaml

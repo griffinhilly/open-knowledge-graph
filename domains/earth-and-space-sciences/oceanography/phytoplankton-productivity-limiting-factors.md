@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Phytoplankton growth depends on light availability (limited in deep water), temperature (affects metabolic rates), nutrient availability (nitrogen, phosphorus, iron), and grazing pressure from zooplankton. Spatial and temporal variations in these factors create distinct high-productivity (upwelling zones) and low-productivity (subtropical gyres) regions.
 
+## How It's Best Learned
+Draw the euphotic depth as a fixed line, then draw the mixed layer twice: deeper than that line in winter and shallower in spring. Ask in which case a cell spends enough time in light to grow. Then name the most likely limiting factor at four sites: a subtropical gyre, the Southern Ocean, a muddy estuary, and a temperate sea in winter.
+
+## Common Misconceptions
+- Warmer water always means more phytoplankton growth. (Warming speeds metabolism up to an optimum, but it also strengthens stratification and cuts nutrient supply, so warming can lower productivity.)
+- Low phytoplankton biomass means the cells are growing slowly. (Grazers can remove cells as fast as they grow, so a region can have high production with a low standing stock.)
+- A nutrient needed only in trace amounts cannot limit growth. (Iron is needed in tiny amounts, yet adding it to iron-poor waters such as parts of the Southern Ocean triggers large blooms.)
+- More wind mixing always helps phytoplankton by bringing up nutrients. (Mixing that carries cells below the euphotic zone faster than they can photosynthesize gives negative net growth. This is why the temperate spring bloom waits for stratification.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Phytoplankton growth depends on light availability (limited in deep water), temp
   answer: false
   explanation: "This is a common but incorrect generalization. While warmer temperatures do accelerate metabolic rates up to a thermal optimum, they also strengthen thermal stratification, which reduces the upward supply of nutrients from depth. In much of the ocean, this tradeoff means warming reduces productivity by cutting off nutrient resupply — the opposite of what intuition suggests. Predicted ocean warming under climate change is expected to expand nutrient-poor stratified zones and reduce overall marine primary productivity in many regions."
 
-- question: "Why are coastal upwelling zones — such as the Peruvian coast or the Antarctic divergence — among the most biologically productive regions in the ocean?"
+- question: "Why are upwelling zones — such as the Peruvian coast or the Antarctic divergence — among the most biologically productive regions in the ocean?"
   type: short-answer
   answer: "Upwelling brings cold, nutrient-rich water from depth to the sunlit surface layer, simultaneously supplying nitrogen, phosphorus, iron, and other nutrients that are chronically depleted in the euphotic zone. With both light and nutrients available at the same time, phytoplankton can grow rapidly, supporting dense zooplankton populations and the entire food web above them."
   explanation: "Productivity requires both energy (light) and raw materials (nutrients) simultaneously in the same location. Upwelling solves the nutrient limitation problem that makes most of the open ocean a biological desert. The Peruvian upwelling system, driven by wind-induced Ekman transport, is among the most productive on Earth and supports enormous fisheries — a direct consequence of nutrient delivery from depth."

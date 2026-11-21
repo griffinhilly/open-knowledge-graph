@@ -18,7 +18,16 @@ status: validated
 # Oxygen Minimum Zones and Marine Biogeography
 
 ## Core Idea
-Oxygen minimum zones (OMZs) are persistent low-oxygen regions at intermediate depths where high respiration from sinking organic matter exceeds oxygen supply from sluggish circulation. OMZs are expanding in the modern ocean due to warming and deoxygenation, constraining available habitat. Within OMZs, anaerobic processes dominate, including denitrification (which removes bioavailable nitrogen) and sulfate reduction (which produces toxic sulfide).
+Oxygen minimum zones (OMZs) are persistent low-oxygen regions at intermediate depths where high respiration from sinking organic matter exceeds oxygen supply from sluggish circulation. OMZs are expanding in the modern ocean due to warming and deoxygenation, constraining available habitat. Within the most oxygen-depleted OMZs, anaerobic processes take over, including denitrification (which removes bioavailable nitrogen) and, in the most extreme cases, sulfate reduction (which produces toxic sulfide).
+
+## How It's Best Learned
+Lay a map of surface chlorophyll next to a map of dissolved oxygen at about 400 m depth, and find where high productivity lines up with low oxygen, such as the eastern tropical Pacific and the Arabian Sea. Then fill a supply-and-demand table for three cases: productive and well ventilated, unproductive and poorly ventilated, productive and poorly ventilated. Only the third builds a strong OMZ.
+
+## Common Misconceptions
+- Oxygen minimum zones sit at the surface beneath algal blooms. (They sit at intermediate depths, often 200–1,000 m. The surface stays oxygenated by air-sea exchange and photosynthesis.)
+- An OMZ forms wherever the surface water is productive. (It needs both high oxygen demand and poor resupply. A productive region with good ventilation may not develop a strong OMZ.)
+- OMZs are lifeless. (Microbes thrive there using nitrate and other electron acceptors, and some animals with special adaptations exploit OMZ edges.)
+- OMZ water is generally full of hydrogen sulfide. (Sulfide builds up mainly in the most extreme cases, after nitrate is also used up. Denitrification is the more common anaerobic pathway.)
 
 ## Questions
 

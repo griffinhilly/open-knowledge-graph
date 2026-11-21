@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Coral reef ecosystems depend on symbiosis between coral animals and intracellular photosynthetic algae (zooxanthellae). The algae provide up to 90% of the coral's energy; the coral provides the algae with shelter and access to nutrients. This partnership is highly sensitive to thermal stress; temperature increases above seasonal maxima cause bleaching (symbiont loss) and can kill reefs if sustained.
 
+## How It's Best Learned
+Draw two boxes, a coral polyp and its algae, and connect them with arrows: sugars and oxygen flow to the coral, and carbon dioxide and nitrogen waste flow to the algae. Then run a scenario where water stays 1–2°C above the seasonal maximum for several weeks. Trace which arrow fails first and what the coral loses when it does.
+
+## Common Misconceptions
+- Corals are plants or rocks. (Corals are animals, colonies of polyps related to jellyfish and anemones. The photosynthesis comes from algae living inside their cells.)
+- A white, bleached coral is dead. (A bleached coral is alive but starving after expelling its algae. It can recover if temperatures return to normal within a few weeks.)
+- Reefs are so rich in life because tropical water is full of nutrients. (Tropical reef water is nutrient-poor. Reefs stay productive because coral and algae recycle nutrients tightly between them.)
+
 ## Questions
 
 ```yaml

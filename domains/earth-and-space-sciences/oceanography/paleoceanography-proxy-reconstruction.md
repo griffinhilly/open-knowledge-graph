@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Scientists reconstruct past ocean conditions using chemical and biological signatures preserved in sediment cores and shells (oxygen isotopes, trace metals, foraminifera assemblages). Paleoceanographic records reveal how ocean circulation, temperature, and productivity have changed on timescales from centuries to millions of years, providing context for modern climate change.
 
+## How It's Best Learned
+Build a proxy table with three columns: the proxy, what it records, and what can corrupt it (dissolution, diagenesis, bioturbation, dating error). Then work a two-layer case: benthic δ¹⁸O rises between layers while Mg/Ca shows no cooling, so the rise points to ice growth. Repeat with Mg/Ca showing cooling, and discuss how the δ¹⁸O signal now splits between temperature and ice volume.
+
+## Common Misconceptions
+- A rise in foraminiferal δ¹⁸O means the ocean got colder. (It can mean colder water, larger ice sheets that remove light ¹⁶O from seawater, or both. A second proxy such as Mg/Ca is needed to separate them.)
+- Each layer of a sediment core records one precise moment. (Burrowing animals mix the sediment, so one sample can blend material deposited centuries apart.)
+- A proxy reads past conditions directly, like an old thermometer. (A proxy is a property that responds to a variable. It must be calibrated against modern conditions and can be altered by dissolution or diagenesis.)
+- One good core is enough to describe the global ocean. (A single core reflects local conditions and its own errors. Reconstructions compare many cores from different basins.)
+
 ## Questions
 
 ```yaml

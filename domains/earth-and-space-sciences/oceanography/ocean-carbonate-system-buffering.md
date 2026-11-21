@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Dissolved CO₂ in seawater exists in equilibrium as carbonic acid, bicarbonate, and carbonate ions, forming a powerful buffering system that maintains ocean pH near 8.2. This carbonate equilibrium regulates the solubility of biogenic calcium carbonate shells and controls how much atmospheric CO₂ the ocean can absorb before experiencing acidification.
 
+## How It's Best Learned
+Read the species split off a Bjerrum plot drawn for seawater, which shows the fraction of CO₂, bicarbonate and carbonate at each pH. Use a seawater version, because dissolved salts shift the equilibrium constants away from their freshwater values. Mark pH 8.1 and read roughly 90% bicarbonate, 9% carbonate and 1% CO₂. Then write the net reaction CO₂ + CO₃²⁻ + H₂O → 2HCO₃⁻ to see what each added CO₂ molecule uses up.
+
+## Common Misconceptions
+- Most of the CO₂ the ocean absorbs stays as dissolved CO₂ gas. (At ocean pH about 90% of dissolved inorganic carbon is bicarbonate. Dissolved CO₂ is only about 1%.)
+- A buffer stops the pH from changing. (A buffer reduces the pH change. Each addition of CO₂ still lowers pH a little and uses up carbonate ions.)
+- The ocean can keep absorbing CO₂ at the same rate indefinitely. (As carbonate ions are drawn down, the Revelle factor rises and seawater takes up less CO₂ for each further rise in atmospheric CO₂.)
+
 ## Questions
 
 ```yaml
@@ -48,12 +56,12 @@ Dissolved CO₂ in seawater exists in equilibrium as carbonic acid, bicarbonate,
     - "Bicarbonate (HCO₃⁻) — roughly 90% of dissolved inorganic carbon at ocean pH"
     - "Carbonate (CO₃²⁻) — it is the most stable form in alkaline water"
   answer: 2
-  explanation: "At pH 8.1–8.2, the equilibrium strongly favors bicarbonate. The first pKa of carbonic acid is about 6.35, so at pH 8.1 the first deprotonation is essentially complete — nearly all of the carbonic acid has lost a proton to become HCO₃⁻. The second pKa is about 10.33, so at ocean pH the second deprotonation is only partial, leaving carbonate at about 9% and dissolved CO₂ at only ~1%. Understanding this distribution is essential because bicarbonate is the form that absorbs most of the CO₂ the ocean takes up."
+  explanation: "At pH 8.1–8.2, the equilibrium strongly favors bicarbonate. In seawater the dissolved salts lower the apparent pKa values below their freshwater values (6.35 and 10.33). The first apparent pKa is about 6, so at pH 8.1 the first deprotonation is essentially complete — nearly all of the carbonic acid has lost a proton to become HCO₃⁻. The second apparent pKa is about 9, so at ocean pH the second deprotonation is only partial, leaving carbonate at about 9% and dissolved CO₂ at only ~1%. Understanding this distribution is essential because bicarbonate is the form that absorbs most of the CO₂ the ocean takes up."
 
-- question: "The ocean has absorbed roughly 30% of human CO₂ emissions since industrialization without experiencing catastrophic pH collapse, demonstrating that the carbonate buffer has effectively neutralized the added acid."
+- question: "The ocean has absorbed roughly 30% of human CO₂ emissions since industrialization without experiencing catastrophic pH collapse, demonstrating that the carbonate buffer has greatly reduced the pH change the added CO₂ would otherwise cause."
   type: true-false
   answer: true
-  explanation: "True in one sense and nuanced in another. The buffer has indeed prevented catastrophic pH collapse — without it, ocean pH would have dropped far more than the ~0.1 pH units observed so far. However, 'effectively neutralized' overstates the case: each mole of CO₂ absorbed does lower pH slightly and consumes carbonate ions, weakening the buffer for future additions. The Revelle factor quantifies how this works: as the buffer weakens, each additional unit of CO₂ causes more pH change. The ocean is doing its job, but at a cost to its own future buffering capacity."
+  explanation: "True. The buffer has prevented catastrophic pH collapse — without it, ocean pH would have dropped far more than the ~0.1 pH units observed so far. However, the buffer has not fully neutralized the added acid: each mole of CO₂ absorbed does lower pH slightly and consumes carbonate ions, weakening the buffer for future additions. The Revelle factor quantifies how this works: as the buffer weakens, each additional unit of CO₂ causes more pH change. The ocean is doing its job, but at a cost to its own future buffering capacity."
 
 - question: "Ocean acidification describes the process by which the ocean's pH drops below 7, making it truly acidic and immediately lethal to most marine organisms."
   type: true-false
@@ -62,7 +70,7 @@ Dissolved CO₂ in seawater exists in equilibrium as carbonic acid, bicarbonate,
 
 - question: "Explain why the ocean's capacity to absorb additional CO₂ decreases over time as more CO₂ is added, even though the buffering system continues to function."
   type: short-answer
-  answer: "Each CO₂ molecule added to seawater reacts to form bicarbonate, consuming carbonate ions in the process. As carbonate ion concentration falls, the buffer becomes less effective — there are fewer carbonate ions available to absorb the next increment of CO₂. This weakening is quantified by the Revelle factor: as total dissolved inorganic carbon increases, the same increase in dissolved CO₂ causes a larger change in partial pressure of CO₂, meaning less CO₂ can be absorbed per unit of atmospheric pressure difference. The buffer is not destroyed, but it becomes progressively less capable of absorbing CO₂ without large pH changes."
+  answer: "Each CO₂ molecule added to seawater reacts to form bicarbonate, consuming carbonate ions in the process. As carbonate ion concentration falls, the buffer becomes less effective — there are fewer carbonate ions available to absorb the next increment of CO₂. This weakening is quantified by the Revelle factor: as total dissolved inorganic carbon increases, each further increase in it causes a larger fractional rise in the partial pressure of CO₂, meaning less CO₂ can be absorbed per unit rise in atmospheric CO₂. The buffer is not destroyed, but it becomes progressively less capable of absorbing CO₂ without large pH changes."
   explanation: "This is the crucial distinction between 'the buffer is working' and 'the buffer capacity is unlimited.' A buffer works by consuming its reserve components — in this case, carbonate ions — to neutralize added acid. Once those reserves are depleted, the buffer fails. The ocean's carbonate reserve is enormous, so the buffer won't fail catastrophically in the near term, but each increment of anthropogenic CO₂ leaves the system with a smaller reserve and greater sensitivity to future additions. This is why early CO₂ additions were absorbed cheaply and later additions are increasingly costly in terms of pH change."
 ```
 

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Ocean temperature decreases nonlinearly with depth, defining three layers: a warm, sunlit surface layer; a sharp transition region called the thermocline; and a cold, near-uniform deep ocean. The thermocline creates a density discontinuity that suppresses vertical mixing and acts as a barrier limiting nutrient supply to surface waters and isolating heat in the upper ocean.
 
+## How It's Best Learned
+Plot a tropical and a polar temperature profile on the same depth axis, using a textbook figure or float data such as Argo profiles. Mark the mixed layer, thermocline and deep layer on each. Then add a mid-latitude station in summer and in winter, and watch a seasonal thermocline form and then disappear.
+
+## Common Misconceptions
+- Ocean temperature falls steadily with depth all the way to the bottom. (It drops sharply through the thermocline, then stays nearly constant, around 0–4°C, through the deep ocean.)
+- The thermocline is strongest in polar seas because the water there is coldest. (It is strongest in the tropics and subtropics, where a warm surface layer sits over cold deep water. Near the poles it is weak or absent.)
+- The thermocline sits at the same depth everywhere. (Its depth and sharpness change with latitude and season. Mid-latitudes form a seasonal thermocline in summer that winter mixing erodes.)
+- The deep ocean is cold because sunlight cannot reach it. (Darkness keeps it from warming, but the cold itself comes from polar surface water that sank and filled the deep basins.)
+
 ## Questions
 
 ```yaml

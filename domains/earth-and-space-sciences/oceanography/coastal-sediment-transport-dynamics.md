@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Waves, currents, and tides move sediment along coasts in characteristic patterns driven by energy dissipation and gravitational restoring forces. Understanding sediment transport explains the formation and evolution of beaches, barrier islands, deltas, and coastal erosion patterns.
 
+## How It's Best Learned
+Sketch a beach from above with wave crests arriving at an angle. Draw the swash running up the beach in the wave direction and the backwash running straight down the slope, then follow one sand grain through four wave cycles to see its net drift. Next, add a groin across the beach and shade where sand piles up and where it is lost.
+
+## Common Misconceptions
+- Waves that hit the beach head-on are what move sand along the coast. (Head-on waves move sand mainly onshore and offshore. Net alongshore movement needs waves that arrive at an angle.)
+- Sand stripped from a beach in a storm is lost for good. (Much of it settles in nearshore bars and moves back onto the beach as calmer waves return.)
+- A groin or jetty adds sand to the shoreline. (It traps sand that was already moving alongshore. The updrift side widens while the downdrift side loses its supply and erodes.)
+- A delta forms wherever a river reaches the sea. (A delta builds only where the river delivers sediment faster than waves, tides and currents can carry it away.)
+
 ## Questions
 
 ```yaml

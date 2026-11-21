@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Tides result from gravitational forces of the Moon and Sun pulling on ocean water and the centrifugal effects in the Earth-Moon system. Tidal range, timing, and type depend on latitude, coastline geometry, and orbital configurations, with semidiurnal and diurnal tides representing the most common patterns.
 
+## How It's Best Learned
+In a spreadsheet, add two sine waves: M2 with a period of 12.42 hours, and S2 with a period of 12.00 hours and 0.46 times the M2 amplitude. Plot the sum over 30 days. The combined range swells and shrinks with a beat period of about 14.8 days, which is the spring-neap cycle built from two constituents.
+
+## Common Misconceptions
+- Places with the biggest tides must feel the strongest pull from the Moon. (The forcing is nearly the same over neighboring regions. Huge ranges such as the Bay of Fundy's come from a basin amplifying a normal signal through near-resonance.)
+- High tide arrives when the Moon is overhead. (Real tides travel as long waves that reflect and rotate around amphidromic points, so high tide at a port can lag the Moon's passage by hours.)
+- Tide tables are made by extending recent observations forward. (They sum tidal constituents, each tied to an astronomical cycle of known period, with amplitudes and phases fitted from that location's records.)
+
 ## Questions
 
 ```yaml

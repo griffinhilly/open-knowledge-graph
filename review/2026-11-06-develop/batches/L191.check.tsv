@@ -1,0 +1,90 @@
+domains/computer-science/databases/bcnf-higher-normalization.md	how	4	0	ok	candidate keys {Student, Subject} and {Student, Instructor} verified
+domains/computer-science/databases/bcnf-higher-normalization.md	mis	6	0	ok
+domains/computer-science/databases/buffer-pool-cache-replacement-policies.md	how	3	0	ok	LRU 5 misses / FIFO 6 misses on A B C A D A B verified
+domains/computer-science/databases/buffer-pool-cache-replacement-policies.md	mis	6	0	ok
+domains/computer-science/databases/buffer-pool-cache-replacement-policies.md	old:core	1	1	fixed	pages are not identified by frame numbers; now "each cached page occupies a frame"
+domains/computer-science/databases/buffer-pool-cache-replacement-policies.md	old:ex	1	1	fixed	clock as "the policy most real database systems use" overstated; now "systems such as PostgreSQL use a variant of it"
+domains/computer-science/databases/buffer-pool-cache-replacement-policies.md	old:q:2:explanation	1	1	fixed	"most systems use clock (or variants like Clock-Pro or 2Q)": 2Q is not a clock variant and InnoDB uses midpoint-insertion LRU; reworded to LRU approximations/variants with those two examples
+domains/computer-science/databases/checkpoint-fuzzy-recovery.md	how	3	0	ok	redo from 40, undo back to 30, records before 30 unneeded: verified
+domains/computer-science/databases/checkpoint-fuzzy-recovery.md	mis	6	0	ok
+domains/computer-science/databases/checkpoint-fuzzy-recovery.md	old:core	1	1	fixed	truncation is bounded by the oldest LSN recovery could need, not by commit status
+domains/computer-science/databases/checkpoint-fuzzy-recovery.md	old:ex	1	1	fixed	"recovery only needs to process log entries after the most recent checkpoint" contradicted fuzzy-checkpoint recovery and new bullet 2; now "can start near the most recent checkpoint"
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	how	3	0	ok	undo / redo / ARIES traces verified
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	mis	6	0	ok
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	old:core	1	1	fixed	"redoes committed work" contradicted Q4 and new bullet 1; now "redoes all logged work"
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	old:ex	1	1	fixed	"The undo log entry ... A becomes 8" -> "redo log entry"
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	old:ex	1	1	fixed	ARIES redo starts at the oldest change that may not be on disk (min recLSN), which can precede the checkpoint
+domains/computer-science/databases/crash-recovery-undo-redo-logs.md	old:q:2:explanation	1	1	fixed	garbled reason for the undo rule; now: undo records hold only old values, so a committed change must already be on disk
+domains/computer-science/databases/denormalization-strategy.md	mis	6	0	ok
+domains/computer-science/databases/dirty-read-anomaly.md	how	2	0	ok
+domains/computer-science/databases/dirty-read-anomaly.md	mis	6	0	ok
+domains/computer-science/databases/distributed-replication-consistency-models.md	how	3	0	ok	W=2/R=2 overlap and W=1/R=2 disjoint sets on N=3 verified
+domains/computer-science/databases/distributed-replication-consistency-models.md	mis	6	0	ok
+domains/computer-science/databases/distributed-replication-consistency-models.md	old:core	1	1	fixed	quorum does not require a majority; now states W of N, R, and W + R > N
+domains/computer-science/databases/distributed-replication-consistency-models.md	old:ex	1	1	fixed	"majority" -> "quorum (often a majority)"; dropped DynamoDB, which exposes eventual vs strong reads, not W/R knobs
+domains/computer-science/databases/entity-relationship-model-weak-entities-isa.md	how	3	0	ok
+domains/computer-science/databases/entity-relationship-model-weak-entities-isa.md	mis	6	1	fixed	bullet 2 belief "a weak entity has no key of its own" is the standard textbook definition (Elmasri-Navathe); belief reworded to "has nothing of its own that helps identify it"; correction unchanged
+domains/computer-science/databases/entity-relationship-model-weak-entities-isa.md	old:q:1	1	1	fixed	stem said queries touch only Student-specific attributes, so all three strategies need zero joins and option D was defensible; stem now asks for full Student records with no joins and no Faculty rows in the table, and the option A sentence in the explanation was corrected
+domains/computer-science/databases/er-to-relational-schema-conversion.md	how	2	0	ok
+domains/computer-science/databases/er-to-relational-schema-conversion.md	mis	6	0	ok
+domains/computer-science/databases/index-selection-optimization.md	mis	6	0	ok	bullet 1 "needs a leftmost prefix" ignores skip scans but is hedged by "usually"; left
+domains/computer-science/databases/index-selection-optimization.md	old:q:3:explanation	1	1	fixed	index pages are not smaller than table pages; index entries are narrower than rows
+domains/computer-science/databases/index-types-btree-hash-bitmap.md	how	2	0	ok
+domains/computer-science/databases/index-types-btree-hash-bitmap.md	mis	6	0	ok
+domains/computer-science/databases/isolation-level-read-committed.md	mis	8	1	fixed	bullet 1 said each statement sees data committed when it starts: true for MVCC engines, not lock-based RC (SQL Server default, which bullet 4 lists); now "only data already committed when it reads"
+domains/computer-science/databases/isolation-level-read-committed.md	old:q:4:explanation	1	1	fixed	under MVCC RC one aggregation statement is consistent; the inconsistency arises across the report's separate queries
+domains/computer-science/databases/isolation-level-read-uncommitted.md	how	3	0	ok
+domains/computer-science/databases/isolation-level-read-uncommitted.md	mis	6	0	ok
+domains/computer-science/databases/isolation-level-repeatable-read.md	mis	6	0	ok
+domains/computer-science/databases/isolation-level-repeatable-read.md	old:how	1	1	fixed	old How told learners to show inserts never appear, which is the misconception in new bullet 1 and contradicts Core Idea and Q1; now tests re-reads, then checks whether a new row appears
+domains/computer-science/databases/isolation-level-repeatable-read.md	old:ex	1	1	fixed	"No other transaction can modify or delete that row" holds only for lock-based implementations; scoped
+domains/computer-science/databases/isolation-level-repeatable-read.md	old:q:0	1	0	ok	noted only: keyed "4 rows" is what the standard allows; PostgreSQL and InnoDB plain SELECTs return 3
+domains/computer-science/databases/isolation-level-repeatable-read.md	old:q:3	1	0	ok	noted only: "false" key is contestable, since InnoDB and PostgreSQL REPEATABLE READ block phantoms for plain reads
+domains/computer-science/databases/isolation-level-serializable.md	how	3	0	ok	X/Y schedule verified: serial (1,1) or (2,2), interleaved (2,1)
+domains/computer-science/databases/isolation-level-serializable.md	mis	6	0	ok
+domains/computer-science/databases/isolation-level-serializable.md	old:ex	1	1	fixed	SSI dangerous structure is two consecutive rw-dependencies, not a full cycle, and checks are not only at commit
+domains/computer-science/databases/isolation-level-serializable.md	old:q:2:explanation	1	1	fixed	same "dangerous structure = dependency cycle" error
+domains/computer-science/databases/isolation-level-serializable.md	old:q:0:explanation	1	0	ok	noted only: "READ COMMITTED, the weakest level that prevents only dirty reads" reads ambiguously; left
+domains/computer-science/databases/join-dependencies-fifth-nf.md	how	3	0	ok	4-row SPJ instance recomputed: each pairwise join adds exactly one spurious row; 3-way join returns the original 4
+domains/computer-science/databases/join-dependencies-fifth-nf.md	mis	6	0	ok
+domains/computer-science/databases/join-dependencies-fifth-nf.md	old:ex	1	1	fixed	"cannot be mechanically derived from the data the way functional dependencies can": no dependency can be confirmed from an instance; reworded
+domains/computer-science/databases/join-dependencies-fifth-nf.md	old:q:4	1	0	ok	noted only: stem premise "unlike 1NF, 2NF, or 3NF" has the same issue; answer hedges ("hypothesize"); fixing needs a rewrite
+domains/computer-science/databases/multivalued-dependencies-fourth-nf.md	how	4	0	ok
+domains/computer-science/databases/multivalued-dependencies-fourth-nf.md	mis	6	0	ok
+domains/computer-science/databases/multivalued-dependencies-fourth-nf.md	old:ex	1	1	fixed	"functional relationship ... table structure is fine": an FD Instructor -> Textbook would violate BCNF; reworded
+domains/computer-science/databases/nonrepeatable-read-anomaly.md	how	2	0	ok
+domains/computer-science/databases/nonrepeatable-read-anomaly.md	mis	6	0	ok
+domains/computer-science/databases/phantom-read-anomaly.md	how	3	0	ok
+domains/computer-science/databases/phantom-read-anomaly.md	mis	6	0	ok
+domains/computer-science/databases/phantom-read-anomaly.md	old:ex	1	1	fixed	"cannot prevent phantoms is architectural" scoped to lock-based implementations (PostgreSQL REPEATABLE READ blocks phantoms)
+domains/computer-science/databases/physical-storage-pages-records.md	how	4	0	ok	compaction changes one slot entry; 40 rows/page and 12,500 pages verified
+domains/computer-science/databases/physical-storage-pages-records.md	mis	6	0	ok
+domains/computer-science/databases/query-cardinality-selectivity-estimation.md	how	2	0	ok	5,000 and 3,000 verified; matches Q1
+domains/computer-science/databases/query-cardinality-selectivity-estimation.md	mis	6	0	ok
+domains/computer-science/databases/query-execution-plan-analysis-explain.md	how	2	0	ok
+domains/computer-science/databases/query-execution-plan-analysis-explain.md	mis	6	0	ok
+domains/computer-science/databases/query-execution-plan-analysis-explain.md	old:ex	1	0	ok	noted only: closing "EXPLAIN does not change anything" sits beside an EXPLAIN ANALYZE workflow; literally true of plain EXPLAIN
+domains/computer-science/databases/referential-integrity-cascading-actions.md	how	3	0	fixed	clarity only: "the orders key" -> "the foreign key on orders" (could be read as the primary key)
+domains/computer-science/databases/referential-integrity-cascading-actions.md	mis	6	1	fixed	bullet 2 "the delete fails" overstated: MySQL rejects SET NULL on a NOT NULL column when the constraint is defined; added that case
+domains/computer-science/databases/snapshot-isolation-write-skew.md	how	4	0	ok
+domains/computer-science/databases/snapshot-isolation-write-skew.md	mis	6	0	ok
+domains/computer-science/databases/snapshot-isolation-write-skew.md	old:ex	1	1	fixed	SI is incomparable with lock-based REPEATABLE READ (Berenson et al. 1995); now "stronger than READ COMMITTED but weaker than SERIALIZABLE"
+domains/computer-science/databases/snapshot-isolation-write-skew.md	old:ex	1	1	fixed	write skew is not unique to SI (READ COMMITTED allows it); now "an anomaly that snapshot isolation does not prevent"
+domains/computer-science/databases/snapshot-isolation-write-skew.md	old:q:4:answer	1	1	fixed	"but not vice versa" garbled: the read/write overlap runs both ways; the write sets are disjoint
+domains/computer-science/databases/snapshot-isolation-write-skew.md	old:core	1	0	ok	noted only: "is rare in practice" is unsupported
+domains/computer-science/databases/sql-constraint-enforcement.md	mis	6	0	ok
+domains/computer-science/databases/sql-constraint-enforcement.md	old:q:0:explanation	1	1	fixed	a CHECK constraint does not apply to DELETE; Explainer's collective "INSERT, UPDATE, and DELETE" left, since FKs are checked on DELETE
+domains/computer-science/databases/sql-data-insertion-modification.md	mis	6	0	ok
+domains/computer-science/databases/sql-data-insertion-modification.md	old:q:4:explanation	1	1	fixed	BEGIN does not "create a checkpoint" (a recovery term in this course); now "keeps the changes pending"
+domains/computer-science/databases/sql-data-retrieval-select.md	how	2	0	ok
+domains/computer-science/databases/sql-data-retrieval-select.md	mis	6	0	ok
+domains/computer-science/databases/sql-data-retrieval-select.md	old:ex	1	0	ok	noted only: "a new set of rows" is loose next to the new DISTINCT bullet
+domains/computer-science/databases/sql-delete-with-conditions.md	how	3	0	ok
+domains/computer-science/databases/sql-delete-with-conditions.md	mis	6	0	ok
+domains/computer-science/databases/sql-delete-with-conditions.md	old:q:0	1	1	fixed	FK direction reversed in stem: order_items must reference orders for the keyed cascade
+domains/computer-science/databases/sql-delete-with-conditions.md	old:q:0:explanation	1	1	fixed	default ON DELETE action is NO ACTION, not RESTRICT
+domains/computer-science/databases/sql-delete-with-conditions.md	old:ex	1	1	fixed	same RESTRICT-default error in Explainer
+domains/computer-science/databases/sql-delete-with-conditions.md	old:ex	1	1	fixed	DELETE ... LIMIT is MySQL-only; labeled as MySQL syntax
+domains/computer-science/databases/sql-filtering-conditions.md	mis	6	0	ok	NOT IN with NULL verified: never true
+domains/computer-science/databases/sql-isolation-levels-anomalies.md	how	2	0	fixed	wording only: "check that" -> "check whether", since engines may prevent more than the grid requires (new bullet 2)
+domains/computer-science/databases/sql-isolation-levels-anomalies.md	mis	6	0	ok

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Rivers introduce fresh water into oceans, creating strong density gradients in estuaries where fresh and salt water meet. Different estuarine mixing patterns (salt-wedge, partially mixed, well-mixed) result from the competition between river discharge and tidal mixing, creating distinct stratification and habitat characteristics.
 
+## How It's Best Learned
+Draw three long sections, river on the left and ocean on the right, one each for a salt-wedge, partially mixed and well-mixed estuary, with salinity contours in each. Under each, sketch the salinity profile a probe would record at the midpoint. A tank demo helps first: pull a divider between dyed salt water and fresh water and watch the salt water slide underneath as a wedge.
+
+## Common Misconceptions
+- River water and seawater mix as soon as the river reaches the sea. (Fresh water is less dense and can flow out over the salt water as a separate layer. How much they mix depends on tidal energy relative to river flow.)
+- In estuarine circulation, salty water flows out to sea along the bottom. (Fresher water flows seaward at the surface, and saltier, denser water flows landward along the bottom.)
+- More river flow always mixes an estuary more thoroughly. (In a salt-wedge estuary, higher discharge pushes the wedge seaward and keeps stratification strong. Thorough mixing needs strong tidal energy relative to river flow.)
+- An estuary's type is a fixed property. (One estuary can shift between salt-wedge, partially mixed and well-mixed as river discharge and tidal strength change.)
+
 ## Questions
 
 ```yaml

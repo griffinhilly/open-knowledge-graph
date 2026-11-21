@@ -20,7 +20,15 @@ status: validated
 # Abyssal Plains and Ocean Trenches: Seafloor Morphology
 
 ## Core Idea
-Abyssal plains are broad, flat, sediment-covered regions of the deep ocean floor at depths of 4,000–6,000 m, formed by the deposition of turbidites and pelagic mud. Ocean trenches are narrow, deep depressions marking subduction zones where oceanic lithosphere descends into the mantle; trenches reach maximum depths >11 km and host the world's most intense earthquakes and active volcanism.
+Abyssal plains are broad, flat, sediment-covered regions of the deep ocean floor at depths of 4,000–6,000 m, formed by the deposition of turbidites and pelagic mud. Ocean trenches are narrow, deep depressions marking subduction zones where oceanic lithosphere descends into the mantle; trenches reach maximum depths of nearly 11 km, host the world's most intense earthquakes, and are paralleled by chains of volcanoes on the overriding plate.
+
+## How It's Best Learned
+Draw two seafloor cross-sections side by side: an Atlantic passive margin (shelf, slope, rise, abyssal plain) and a Pacific active margin (shelf, slope, trench, then deep floor). On each, trace where sediment from a turbidity current comes to rest. The comparison shows why the Atlantic plain is buried flat while the Pacific trench catches the sediment first.
+
+## Common Misconceptions
+- The deep ocean floor is flat everywhere because it is so far down. (Most deep oceanic crust is rough, with abyssal hills and seamounts. Abyssal plains are flat only where sediment has buried that relief.)
+- Trenches form where plates pull apart and the seafloor cracks open. (Trenches form at convergent boundaries where one plate bends down and subducts. Plates pulling apart build mid-ocean ridges.)
+- The deepest water lies in the middle of an ocean basin. (The deepest points are in trenches, which often sit near basin edges beside island arcs or continents, such as the Mariana Trench and the Peru-Chile Trench.)
 
 ## Questions
 

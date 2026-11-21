@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Phytoplankton are single-celled photosynthetic organisms that form the base of marine food webs, fixing atmospheric CO₂ at rates equal to or exceeding terrestrial plants. Primary productivity varies dramatically with nutrient availability, light, and temperature, ranging from <50 g C/m²/yr in oligotrophic subtropical gyres to >500 g C/m²/yr in highly productive upwelling zones.
 
+## How It's Best Learned
+Draw a 2×2 grid with light (high or low) on one axis and nutrients (high or low) on the other. Place a subtropical gyre, a coastal upwelling zone, a high-latitude sea in winter and the deep ocean in the right boxes, and predict which box is productive. Then check the prediction against a satellite chlorophyll map, where the gyres show as blue and upwelling coasts as green.
+
+## Common Misconceptions
+- Warm, sunny tropical water must be the most productive. (A stable warm surface layer blocks nutrient supply from below, so subtropical gyres are among the least productive waters.)
+- Light is the main limit on phytoplankton in the open ocean. (In most open-ocean regions, nutrients such as nitrogen, phosphorus or iron limit growth more than light does.)
+- Phytoplankton are small seaweeds. (Phytoplankton are mostly single cells, including cyanobacteria and algae such as diatoms, drifting in the water. Seaweeds are large multicellular algae.)
+- Nearly all of Earth's photosynthesis happens on land. (Phytoplankton carry out roughly half of global photosynthesis despite their tiny size.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ Phytoplankton are single-celled photosynthetic organisms that form the base of m
 - question: "Explain why the deep ocean contains abundant nutrients but low primary production, while upwelling zones are highly productive. What physical process resolves the paradox?"
   type: short-answer
   answer: "Phytoplankton need both light and nutrients to photosynthesize. The ocean stratifies these two requirements in separate layers: light is available only in the upper photic zone (roughly top 200m), while nutrients accumulate in the deep ocean as dead organic matter sinks and decomposes. In most of the open ocean, these layers don't mix, so the photic zone is chronically nutrient-starved. Upwelling zones resolve this by wind-driven circulation that pushes surface water aside, causing deep, nutrient-rich water to rise into the sunlit layer. With both light and nutrients available simultaneously, phytoplankton bloom in extraordinary abundance."
-  explanation: "This spatial separation of light and nutrients is the master variable controlling ocean productivity. It explains why the tropics — sunny, warm, seemingly ideal — are biological deserts, while cold, stormy coastal upwelling zones off Peru, California, and Namibia support some of Earth's richest fisheries. Any factor that disrupts stratification (storms, currents, seasonal cooling) tends to increase productivity. Climate change concerns partly center on increased ocean stratification that would further separate these layers."
+  explanation: "This spatial separation of light and nutrients is the master variable controlling ocean productivity. It explains why the subtropical gyres — sunny, warm, seemingly ideal — are biological deserts, while cold, stormy coastal upwelling zones off Peru, California, and Namibia support some of Earth's richest fisheries. Any factor that disrupts stratification (storms, currents, seasonal cooling) tends to increase productivity. Climate change concerns partly center on increased ocean stratification that would further separate these layers."
 ```
 
 ## Explainer

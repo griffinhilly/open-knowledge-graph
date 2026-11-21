@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Subtropical ocean gyres are large, slow-rotating circulation cells formed by wind-driven Ekman transport and Coriolis deflection. Wind-driven convergence of surface water raises sea level at gyre centers, creating pressure gradients that drive strong western boundary currents (e.g., Gulf Stream, Kuroshio). These currents transport enormous amounts of heat and fresh water poleward, influencing regional and global climate.
 
+## How It's Best Learned
+Draw a Northern Hemisphere basin with trade winds blowing west along its southern edge and westerlies blowing east along its northern edge. Add Ekman transport arrows 90° to the right of each wind: northward from the trades, southward from the westerlies. Shade where they converge, mark the sea-level mound, and draw the flow clockwise around it with high pressure on the right. Then thicken the western arm.
+
+## Common Misconceptions
+- The winds push the water around the gyre in a circle directly. (The winds drive Ekman transport toward the gyre center. The resulting sea-level mound and its pressure gradient, balanced by the Coriolis effect, drive the circular flow.)
+- The sea surface is flat across an ocean basin. (Ekman convergence raises the sea surface at a subtropical gyre's center by about 1–2 m, a slope that satellite altimetry can measure.)
+- A gyre center is rich in plankton because water collects there. (Converging water sinks and carries nutrients down, so gyre centers are among the least productive parts of the ocean.)
+- The currents on both sides of a gyre are equally strong. (Western boundary currents such as the Gulf Stream are narrow, fast and deep, while the eastern return flows are broad, slow and shallow.)
+
 ## Questions
 
 ```yaml

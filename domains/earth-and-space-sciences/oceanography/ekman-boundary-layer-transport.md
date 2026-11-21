@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Wind stress on the ocean surface creates an Ekman spiral: the surface layer moves at ~45° to the wind direction due to Coriolis forcing, with successive deeper layers rotating further until flow reverses at the Ekman depth (~100 m). Net Ekman transport is perpendicular to the wind, enabling coastal upwelling when alongshore winds blow equatorward.
 
+## How It's Best Learned
+Draw the Ekman spiral as a set of arrows: the surface arrow 45° to the right of the wind, and each deeper arrow shorter and turned further right. Add the arrows tip to tail and see the sum point 90° to the right of the wind. Then test it on a Southern Hemisphere coast: a northward wind along Peru gives transport 90° to the left, which is westward and offshore.
+
+## Common Misconceptions
+- Net Ekman transport points 45° from the wind, the same as the surface current. (The surface current is about 45° off, but the depth-integrated transport is 90° to the right of the wind in the Northern Hemisphere and 90° to the left in the Southern.)
+- The Ekman spiral extends all the way to the seafloor. (It is confined to the wind-driven surface layer, typically around 100 m thick. Below the Ekman depth the wind-driven flow has nearly died out.)
+- Any wind blowing along a coast causes upwelling. (Upwelling needs Ekman transport directed offshore. In the Northern Hemisphere that means wind with the coast on its left; wind in the opposite direction pushes water onshore and drives downwelling.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Dissolved oxygen in seawater is produced by phytoplankton photosynthesis in sunlit surface waters and distributed to depth by thermohaline and wind-driven circulation. Respiration by microbes and animals consumes oxygen; where circulation is weak and respiration is high, oxygen becomes depleted, creating oxygen minimum zones that reshape the chemical environment and available habitat.
 
+## How It's Best Learned
+Plot a vertical oxygen profile from the surface to 4,000 m and label each segment with its main supply (air-sea exchange, photosynthesis, ventilation) and main demand (respiration). Then build a redox ladder beside it: oxygen, nitrate, manganese, iron, sulfate, in order of falling energy yield. Write next to each rung the byproduct it leaves in the water.
+
+## Common Misconceptions
+- Oxygen is lowest at the seafloor because that is farthest from the surface. (The minimum usually sits at intermediate depths, often 200–1000 m, where sinking organic matter fuels respiration and fresh oxygen arrives slowly. Below it, oxygen often recovers.)
+- Deep water has no way to get oxygen because photosynthesis happens only near the surface. (Surface water at high latitudes absorbs oxygen, then sinks and carries it into the deep ocean.)
+- When oxygen runs out, microbes stop breaking down organic matter. (They switch to other electron acceptors such as nitrate, manganese, iron and sulfate, each yielding less energy.)
+- Low-oxygen water matters only for animals that need to breathe. (It changes whole element cycles. Denitrification removes bioavailable nitrogen, and iron and phosphorus become more soluble.)
+
 ## Questions
 
 ```yaml
