@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Friedel-Crafts alkylation adds an alkyl group to a benzene ring via an alkyl carbocation intermediate, typically generated from an alkyl halide and a Lewis acid catalyst (AlCl₃). The reaction proceeds through electrophilic aromatic substitution with the benzene π-electrons attacking the carbocation. Rearrangement to more stable carbocations can occur, making primary alkyl halides problematic substrates.
 
+## How It's Best Learned
+Run the mechanism with benzene and AlCl₃ for two halides: 2-chloropropane, which gives isopropylbenzene with no shift, and 1-chloropropane, where a 1,2-hydride shift also leads to isopropylbenzene. For each, draw the AlCl₃–halide complex, the cation, the arenium ion, and loss of the proton to AlCl₄⁻, which regenerates AlCl₃. Then show why isopropylbenzene reacts again faster than benzene.
+
+## Common Misconceptions
+- AlCl₃ is used up in alkylation, as it is in acylation. (In alkylation, AlCl₄⁻ removes the ring proton and regenerates AlCl₃, so it acts as a catalyst; in acylation the ketone product ties it up.)
+- Vinyl and aryl halides work as alkylating agents. (They do not form carbocations under these conditions, so they are not used in Friedel-Crafts alkylation.)
+- The proton lost from the arenium ion is removed by the solvent. (AlCl₄⁻ takes it, which forms HCl and regenerates AlCl₃.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Friedel-Crafts alkylation adds an alkyl group to a benzene ring via an alkyl car
 - question: "Friedel-Crafts alkylation of benzene with 1-chloropropane and AlCl₃ gives predominantly n-propylbenzene."
   type: true-false
   answer: false
-  explanation: "False. The primary carbocation formed from 1-chloropropane undergoes a 1,2-hydride shift to the more stable secondary carbocation before attacking benzene. The predominant product is isopropylbenzene (cumene), not n-propylbenzene. This rearrangement is unavoidable with primary alkyl halides longer than ethyl."
+  explanation: "False. The primary carbocation formed from 1-chloropropane undergoes a 1,2-hydride shift to the more stable secondary carbocation before attacking benzene. The predominant product is isopropylbenzene (cumene), not n-propylbenzene. Rearrangement is a serious problem with primary alkyl halides longer than ethyl, so the straight-chain product cannot be made cleanly this way."
 
 - question: "Friedel-Crafts alkylation fails on nitrobenzene because AlCl₃ is not a strong enough Lewis acid to ionize the alkyl halide in the presence of the nitro group."
   type: true-false

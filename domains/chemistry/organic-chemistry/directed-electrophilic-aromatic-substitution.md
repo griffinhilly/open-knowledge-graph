@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Substituents on benzene rings direct incoming electrophiles to specific positions: electron-donating groups (alkyl, -OH, -OR, -NR₂) are ortho/para-directing and activating; electron-withdrawing groups (halogens are ortho/para-directing but deactivating; -CN, -NO₂, -C(=O)R are meta-directing and deactivating). Directing effects arise from stabilization of the carbocation intermediate by electron donation or destabilization by electron withdrawal.
 
+## How It's Best Learned
+For anisole and then nitrobenzene, draw the three resonance structures of the arenium ion formed by ortho, meta and para attack of an electrophile E⁺. Circle each structure that puts the positive charge on the carbon bearing the substituent. For anisole, add the extra structure in which the oxygen lone pair shares that charge; for nitrobenzene, note the charge sits beside a positive nitrogen. Then repeat with chlorobenzene.
+
+## Common Misconceptions
+- Every deactivating group directs meta. (Halogens deactivate the ring but direct ortho/para, because their lone pairs stabilize the ortho and para arenium ions.)
+- A meta director makes the meta position more reactive than a position on benzene. (Meta attack on a deactivated ring is still slower than attack on benzene; meta is the least slowed position.)
+- Ortho and para products form in equal amounts. (There are two ortho positions and one para position, and steric hindrance often reduces ortho attack, so the ratio depends on the substituent and the electrophile.)
+
 ## Questions
 
 ```yaml

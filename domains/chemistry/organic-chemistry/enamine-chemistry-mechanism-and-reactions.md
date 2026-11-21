@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Enamines form from the condensation of secondary amines with aldehydes or ketones, yielding activated C=C double bonds with increased nucleophilicity at the β-carbon. Enamines act as nucleophiles in conjugate additions and alkylations, serving as masked enolates that avoid over-alkylation. The mechanism mirrors imine formation but with dehydration producing the C=C rather than C=N.
 
+## How It's Best Learned
+Run one Stork sequence on paper: cyclohexanone plus pyrrolidine with acid and water removal, then allyl bromide, then aqueous acid, giving 2-allylcyclohexanone. Before the alkylation step, draw the enamine's second resonance form, with negative charge on the ring carbon and positive charge on nitrogen, to locate the nucleophilic carbon. Track where the nitrogen is at each step.
+
+## Common Misconceptions
+- Primary amines are used to make enamines. (Primary amines give imines with aldehydes and ketones; secondary amines give enamines, because their iminium ion has no N–H left to lose.)
+- The carbon bonded to nitrogen is the nucleophilic carbon. (Resonance from the nitrogen lone pair puts electron density on the other alkene carbon, the one that was alpha to the original carbonyl.)
+- The amine stays in the final product. (Hydrolysis of the iminium salt regenerates the carbonyl and releases the amine, so the product is an alkylated ketone or aldehyde.)
+- Enamines alkylate cleanly on carbon with any alkyl halide. (Simple alkyl halides often react at nitrogen instead; carbon alkylation works best with reactive electrophiles such as allylic or benzylic halides and α-halo carbonyl compounds, or with Michael acceptors.)
+
 ## Questions
 
 ```yaml
@@ -32,11 +41,11 @@ Enamines form from the condensation of secondary amines with aldehydes or ketone
   type: multiple-choice
   options:
     - "Enamines are weaker nucleophiles than enolates and therefore react more slowly, allowing the reaction to be stopped at monoalkylation"
-    - "After the first alkylation, the iminium ion product cannot re-form an enamine without hydrolysis first, so the reaction is self-limiting at one alkylation"
+    - "After the first alkylation, the product is an iminium ion, which is not nucleophilic, so a second alkylation is strongly suppressed"
     - "Enamines react at the carbonyl carbon rather than the alpha carbon, which only accommodates one substituent"
     - "Secondary amines block both alpha positions of the ketone, physically preventing a second alkylation"
   answer: 1
-  explanation: "The self-limiting mechanism is the key. After the enamine's beta carbon attacks an electrophile, the nitrogen becomes positively charged (an iminium ion). This iminium ion cannot form another enamine without first being hydrolyzed to regenerate the free carbonyl and amine — and the amine is washed away in workup. So the first alkylation product is 'locked in' and cannot react again as a nucleophile. Direct enolate chemistry lacks this braking mechanism: the monoalkylated product is still acidic at the alpha position and can form another enolate."
+  explanation: "The self-limiting mechanism is the key. After the enamine's beta carbon attacks an electrophile, the nitrogen becomes positively charged (an iminium ion). This positively charged iminium ion is not a nucleophile, so it does not attack a second electrophile. Re-forming an enamine would require removing an α-proton from the iminium ion, so dialkylation is suppressed, though not impossible. Hydrolysis then releases the monoalkylated carbonyl compound. Direct enolate chemistry lacks this braking mechanism: the monoalkylated product is still acidic at the alpha position and can form another enolate."
 
 - question: "In an enamine derived from a ketone and pyrrolidine, which carbon is the primary nucleophilic site, and what electronic feature creates this nucleophilicity?"
   type: multiple-choice
@@ -68,7 +77,7 @@ Enamines form from the condensation of secondary amines with aldehydes or ketone
 
 You have already seen how secondary amines react with aldehydes and ketones to form enamines through the imine-enamine formation pathway. Now the question becomes: why are enamines useful, and what can you do with them? The answer lies in understanding enamines as **masked enolates** — nucleophilic species that react at the alpha carbon of the original carbonyl, but with better selectivity than enolates themselves.
 
-Recall from keto-enol tautomerism that enolates are powerful nucleophiles at the alpha carbon, but they suffer from a practical problem: they can be alkylated more than once, because the product of monoalkylation is still acidic at the alpha position and can form another enolate. Enamines solve this problem elegantly. In an enamine, the nitrogen lone pair donates electron density into the C=C double bond through **resonance**, making the **beta carbon** (the carbon alpha to the original carbonyl) strongly nucleophilic. When this carbon attacks an electrophile — an alkyl halide in an SN2 reaction or a Michael acceptor in a conjugate addition — the nitrogen becomes positively charged (an iminium ion). This iminium ion cannot form another enamine without being hydrolyzed first, which means the reaction stops cleanly at monoalkylation. This self-limiting behavior is the key advantage over direct enolate chemistry.
+Recall from keto-enol tautomerism that enolates are powerful nucleophiles at the alpha carbon, but they suffer from a practical problem: they can be alkylated more than once, because the product of monoalkylation is still acidic at the alpha position and can form another enolate. Enamines solve this problem elegantly. In an enamine, the nitrogen lone pair donates electron density into the C=C double bond through **resonance**, making the **beta carbon** (the carbon alpha to the original carbonyl) strongly nucleophilic. When this carbon attacks an electrophile — an alkyl halide in an SN2 reaction or a Michael acceptor in a conjugate addition — the nitrogen becomes positively charged (an iminium ion). This iminium ion is not nucleophilic, so the reaction largely stops at monoalkylation. This self-limiting behavior is the key advantage over direct enolate chemistry.
 
 The **Stork enamine synthesis** is the classic application of this reactivity. The procedure has three steps: (1) form the enamine by condensing a secondary amine (typically pyrrolidine, morpholine, or piperidine) with a ketone under acid catalysis with removal of water; (2) react the enamine with an electrophile (alkyl halide or α,β-unsaturated carbonyl compound), which produces an iminium salt; (3) hydrolyze the iminium salt under mildly acidic aqueous conditions to regenerate the carbonyl group and release the amine. The net result is alkylation at the alpha position of the original ketone, achieved with monoalkylation selectivity that would be difficult or impossible using enolate chemistry directly.
 

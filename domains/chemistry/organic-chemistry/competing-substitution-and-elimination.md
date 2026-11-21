@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Substitution and elimination reactions compete under the same conditions, with the dominant pathway determined by substrate structure (primary/secondary/tertiary), nucleophile strength and basicity, solvent polarity, and temperature. Predicting product distributions requires analyzing all four mechanisms (SN1, SN2, E1, E2) simultaneously.
 
+## How It's Best Learned
+Build a grid with substrate class (methyl, primary, secondary, tertiary) down the side and reagent type across the top: strong nucleophile and weak base, strong nucleophile and strong base, bulky strong base, weak nucleophile and weak base. Fill each cell with the major pathway before checking it. Then test the grid on single cases, such as 2-bromopropane with NaOEt in ethanol (mainly E2) and with NaI in acetone (SN2).
+
+## Common Misconceptions
+- Tertiary substrates always react by SN1. (With a strong base such as tert-butoxide, a tertiary substrate gives E2; SN1 and E1 need a weak nucleophile, usually in a polar protic solvent.)
+- A strong nucleophile always gives substitution. (Hydroxide and ethoxide are also strong bases, and with secondary or tertiary substrates they often give mostly E2.)
+- SN1 conditions give only the substitution product. (SN1 and E1 pass through the same carbocation, so they usually compete, and more alkene forms at higher temperature.)
+- Methyl halides undergo E2 with strong bases. (A methyl halide has no β-hydrogen, so it cannot eliminate and reacts by SN2.)
+
 ## Questions
 
 ```yaml

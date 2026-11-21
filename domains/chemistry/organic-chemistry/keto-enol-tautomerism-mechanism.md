@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Keto-enol tautomerism is a reversible equilibrium between a carbonyl (keto) form and its hydroxyl-alkene (enol) form, catalyzed by acid or base. Under normal conditions, the keto form predominates due to greater stability, but the enol form is an important reactive intermediate in many reactions. The mechanism involves protonation of the carbonyl oxygen (or deprotonation of the α-carbon) followed by proton transfer.
 
+## How It's Best Learned
+Write both mechanisms for acetone side by side with curved arrows: acid-catalyzed (protonate the oxygen, then remove an α-hydrogen) and base-catalyzed (remove an α-hydrogen, then protonate the oxygen). Label the intermediate in each: a protonated carbonyl in acid, an enolate in base. Then draw the enol of acetylacetone with its six-membered hydrogen-bonded ring and explain why its enol content is far higher than acetone's.
+
+## Common Misconceptions
+- The keto and enol forms are resonance structures of one molecule. (They are tautomers, distinct compounds in which a hydrogen sits in a different place; resonance structures differ only in where electrons are drawn.)
+- An enol and an enolate are the same thing. (An enol is a neutral compound with C=C–OH; an enolate is the anion formed by removing the α-proton, with the negative charge shared by carbon and oxygen.)
+- Every aldehyde and ketone has an enol form. (Tautomerization needs a hydrogen on the α-carbon, so compounds such as benzaldehyde have no enol tautomer.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ Keto-enol tautomerism is a reversible equilibrium between a carbonyl (keto) form
 
 ## Explainer
 
-From enolate chemistry, you know that the α-hydrogens of a carbonyl compound are acidic because the resulting anion is stabilized by resonance delocalization onto the electronegative oxygen. **Keto-enol tautomerism** is a closely related phenomenon, but instead of removing the α-proton entirely (to form an enolate anion), the proton simply migrates from the α-carbon to the carbonyl oxygen within the same molecule. The result is an **enol** — a compound with a hydroxyl group (-OH) attached to a carbon-carbon double bond (an alkene). The keto and enol forms are called **tautomers**: constitutional isomers that interconvert rapidly through proton transfer.
+From enolate chemistry, you know that the α-hydrogens of a carbonyl compound are acidic because the resulting anion is stabilized by resonance delocalization onto the electronegative oxygen. **Keto-enol tautomerism** is a closely related phenomenon, but instead of ending with the α-proton removed (an enolate anion), the net change moves a hydrogen from the α-carbon to the carbonyl oxygen. Under acid or base catalysis this happens in two proton-transfer steps, in which one proton is added and a different one is removed. The result is an **enol** — a compound with a hydroxyl group (-OH) attached to a carbon-carbon double bond (an alkene). The keto and enol forms are called **tautomers**: constitutional isomers that interconvert rapidly through proton transfer.
 
 The mechanism proceeds by two distinct pathways depending on whether the catalyst is acid or base. In **acid-catalyzed** tautomerism, a proton first adds to the carbonyl oxygen, activating the α-C-H bond. Then the α-hydrogen leaves as a proton, and the electrons from that C-H bond form the new C=C double bond of the enol. In **base-catalyzed** tautomerism, a base removes the α-hydrogen first, generating an enolate intermediate. The enolate then picks up a proton on oxygen from the solvent, producing the enol. Both pathways are fully reversible, and the system reaches an equilibrium between the two tautomers.
 

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Catalytic hydrogenation adds H₂ across C=C and C≡C bonds via heterogeneous catalysts (Pt, Pd, Ni). Standard catalysts reduce alkynes to alkanes; the Lindlar catalyst (Pd/CaCO₃ with Pb and quinoline) is deactivated to give syn addition to alkynes, yielding cis-alkenes. Stereoselectivity and regioselectivity depend on the catalyst and substrate geometry.
 
+## How It's Best Learned
+Put hex-3-yne in the center of a page with three arrows: H₂ with Pd/C to hexane, H₂ with Lindlar catalyst to cis-hex-3-ene, and Na in liquid NH₃ to trans-hex-3-ene. Under the Lindlar arrow, sketch the metal surface delivering both H atoms from one face. Then hydrogenate 1,2-dimethylcyclohexene over Pt and draw why the two methyl groups end up cis.
+
+## Common Misconceptions
+- An ordinary Pd or Pt catalyst can stop an alkyne reduction at the alkene. (With an unpoisoned catalyst and excess H₂, the alkene goes on to the alkane; a poisoned catalyst such as Lindlar's is used to stop at the alkene.)
+- The lead and quinoline in Lindlar catalyst make the hydrogens add anti. (The poisons lower the catalyst's activity; both H atoms still come from the metal surface on one face, so the product is the cis-alkene.)
+- H₂ adds to alkenes readily without a catalyst. (H₂ does not add at a useful rate on its own; the metal surface adsorbs both H₂ and the alkene and weakens the H–H bond.)
+
 ## Questions
 
 ```yaml

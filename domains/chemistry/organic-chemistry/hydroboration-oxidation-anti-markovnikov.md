@@ -25,7 +25,16 @@ status: validated
 # Hydroboration-Oxidation: Anti-Markovnikov Addition
 
 ## Core Idea
-Hydroboration-oxidation is a two-step sequence: first, borane (BH₃) adds to the alkene in a syn manner (both atoms add from the same face) and anti-Markovnikov manner (B adds to the less substituted carbon); then, hydrogen peroxide oxidizes the C-B bond to C-OH, inverting stereochemistry at that center. This sequence provides primary alcohols from terminal alkenes and secondary alcohols from internal alkenes with predictable regioselectivity and stereochemistry.
+Hydroboration-oxidation is a two-step sequence: first, borane (BH₃) adds to the alkene in a syn manner (both atoms add from the same face) and anti-Markovnikov manner (B adds to the less substituted carbon); then, hydrogen peroxide oxidizes the C-B bond to C-OH, with retention of stereochemistry at that center. This sequence provides primary alcohols from terminal alkenes and secondary alcohols from internal alkenes with predictable regioselectivity and stereochemistry.
+
+## How It's Best Learned
+Work 1-methylcyclohexene through both steps. Draw B and H adding to the same face of the ring, with boron on C2 and hydrogen on C1. Put the OH where the boron was and check that the product is trans-2-methylcyclohexanol. Then draw acid-catalyzed hydration of the same alkene, which gives 1-methylcyclohexanol, and compare where the OH ends up.
+
+## Common Misconceptions
+- "Anti-Markovnikov" means the two new groups add to opposite faces. (Anti-Markovnikov describes regiochemistry, with OH on the less substituted carbon; in the hydroboration step, boron and hydrogen add syn, to the same face.)
+- Hydroboration-oxidation always gives a primary alcohol. (Terminal alkenes give primary alcohols, but most internal alkenes, such as 1-methylcyclohexene, give secondary alcohols.)
+- The OH oxygen comes from water during workup. (It comes from hydrogen peroxide; the peroxide binds boron, and the alkyl group migrates from boron to oxygen.)
+- One BH₃ reacts with only one alkene. (Each B–H bond can add to an alkene, so one BH₃ can react with up to three alkene molecules.)
 
 ## Questions
 
@@ -68,7 +77,7 @@ Hydroboration-oxidation is a two-step sequence: first, borane (BH₃) adds to th
 
 ## Explainer
 
-From electrophilic addition to alkenes, you know that adding HBr or H₂O across a double bond typically follows Markovnikov's rule — the electrophile (H⁺) adds to the less substituted carbon, forming the more stable carbocation at the more substituted position, and the nucleophile (Br⁻ or OH⁻) ends up there. **Hydroboration-oxidation** achieves the opposite regiochemistry: the hydroxyl group ends up on the *less* substituted carbon, giving **anti-Markovnikov** addition. This complementary selectivity makes it one of the most important reactions in your synthetic toolkit.
+From electrophilic addition to alkenes, you know that adding HBr or H₂O across a double bond typically follows Markovnikov's rule — the electrophile (H⁺) adds to the less substituted carbon, forming the more stable carbocation at the more substituted position, and the nucleophile (Br⁻ or H₂O) ends up there. **Hydroboration-oxidation** achieves the opposite regiochemistry: the hydroxyl group ends up on the *less* substituted carbon, giving **anti-Markovnikov** addition. This complementary selectivity makes it one of the most important reactions in your synthetic toolkit.
 
 The first step is **hydroboration**: borane (BH₃, often used as the THF complex BH₃·THF) adds across the double bond in a single concerted step — no carbocation intermediate forms. Boron is electron-deficient (it has an empty p orbital), so it acts as the electrophile, but because the addition is concerted rather than stepwise, both the B–H bond and the new C–B and C–H bonds form simultaneously through a four-membered transition state. Boron, being the larger atom, preferentially bonds to the **less sterically hindered** (less substituted) carbon. This steric preference is what produces anti-Markovnikov regiochemistry — it has nothing to do with carbocation stability because no carbocation ever forms. The concerted mechanism also ensures **syn addition**: boron and hydrogen both add from the same face of the double bond.
 

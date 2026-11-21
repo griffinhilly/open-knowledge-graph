@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Alkene double bonds cannot rotate freely, creating distinct geometric isomers (cis/trans in simple cases, E/Z in general). The E/Z system uses Cahn-Ingold-Prelog priority rules: higher atomic number atoms get priority 1; at each sp² carbon, the two highest-priority groups determine E (opposite sides) or Z (same side). Unlike cis/trans, E/Z applies regardless of group complexity.
 
+## How It's Best Learned
+Draw both isomers of 2-chlorobut-2-ene. At C2, rank Cl above CH₃ by atomic number; at C3, rank CH₃ above H. Label each isomer E or Z, then label the same drawings cis or trans by the two methyl groups: the isomer with cis methyls is E. Then practice a tie that must be broken one atom further out, such as ethyl against methyl.
+
+## Common Misconceptions
+- Z always means cis and E always means trans. (The labels often match, but E/Z follows CIP priorities while cis/trans follows matching groups, so they can disagree, as in 2-chlorobut-2-ene.)
+- The larger group, or the one with more atoms, gets higher priority. (Priority is decided by atomic number at the first point of difference, so –OH outranks –CH₂CH₂CH₂CH₃.)
+- Every alkene has an E and a Z isomer. (If either sp² carbon carries two identical groups, as in 2-methylbut-2-ene, there is no E/Z isomerism.)
+- E and Z isomers interconvert at room temperature, like conformers. (Rotation would break the π bond, so they do not interconvert under ordinary conditions.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +47,7 @@ Alkene double bonds cannot rotate freely, creating distinct geometric isomers (c
   answer: 1
   explanation: "Z (zusammen = together in German) designates the isomer where the two higher-priority groups — as ranked by CIP priority rules — are on the same side of the double bond. E (entgegen = opposite) designates opposite sides. The cis/trans labels are not interchangeable with E/Z: cis/trans compares 'same groups,' while E/Z compares 'higher-priority groups at each carbon,' and these rankings can disagree."
 
-- question: "A chemist synthesizes both geometric isomers of 2-butene (CH₃CH=CHCH₃) and measures their boiling points. She finds they differ by about 4°C. Her lab partner claims this is a measurement error because the two molecules have the same formula and connectivity. Who is correct?"
+- question: "A chemist synthesizes both geometric isomers of 2-butene (CH₃CH=CHCH₃) and measures their boiling points. She finds they differ by about 3°C. Her lab partner claims this is a measurement error because the two molecules have the same formula and connectivity. Who is correct?"
   type: multiple-choice
   options:
     - "The lab partner — identical molecular formulas guarantee identical properties"
@@ -72,4 +81,4 @@ The older **cis/trans** naming convention works for simple cases. If the two "sa
 
 Once you have assigned priorities at both carbons, the naming is straightforward. If the two higher-priority groups are on the **same side** (zusammen in German), the isomer is **Z**. If they are on **opposite sides** (entgegen), it is **E**. A helpful mnemonic: Z = same side (think "zee zame zide"), E = opposite. Note that Z does not always correspond to cis, and E does not always correspond to trans — the CIP priority ranking may differ from an intuitive "same group" comparison, especially with complex substituents.
 
-These geometric isomers are not just naming exercises — they are genuinely different compounds with different physical and chemical properties. Z and E isomers have different melting points, boiling points, dipole moments, and reactivities. For example, Z-but-2-ene has a slightly higher dipole moment than E-but-2-ene because the methyl groups on the same side create a net molecular dipole, while in the E isomer the symmetry partially cancels it out. In pharmaceutical chemistry, the wrong geometric isomer of a drug can be inactive or even harmful. Mastering E/Z assignment is also preparation for the R/S system at tetrahedral stereocenters, which uses the same CIP priority rules in three dimensions.
+These geometric isomers are not just naming exercises — they are genuinely different compounds with different physical and chemical properties. Z and E isomers have different melting points, boiling points, dipole moments, and reactivities. For example, Z-but-2-ene has a slightly higher dipole moment than E-but-2-ene because the methyl groups on the same side create a net molecular dipole, while in the E isomer the bond dipoles cancel by symmetry, giving zero net dipole. In pharmaceutical chemistry, the wrong geometric isomer of a drug can be inactive or even harmful. Mastering E/Z assignment is also preparation for the R/S system at tetrahedral stereocenters, which uses the same CIP priority rules in three dimensions.

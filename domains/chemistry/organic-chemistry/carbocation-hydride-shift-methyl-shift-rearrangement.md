@@ -22,7 +22,16 @@ status: validated
 # Carbocation Rearrangement: Hydride and Alkyl Shifts
 
 ## Core Idea
-When a secondary carbocation is adjacent to a quaternary carbon, a hydride or alkyl group (often methyl) shifts from that quaternary carbon to the positive carbon, forming a more stable tertiary carbocation. These 1,2-shifts occur to increase carbocation stability and are a competing process in SN1 and E1 reactions. The driving force is the relief of strain and increased stabilization from additional alkyl substitution.
+When a secondary carbocation is adjacent to a tertiary or quaternary carbon, a hydride (from a tertiary carbon) or an alkyl group, often methyl (from a quaternary carbon), shifts from that carbon to the positive carbon, forming a more stable tertiary carbocation. These 1,2-shifts occur to increase carbocation stability and are a competing process in SN1 and E1 reactions. The driving force is the increased stabilization from additional alkyl substitution; relief of ring strain adds to it in ring expansions.
+
+## How It's Best Learned
+Work two SN1 cases side by side with HBr: 3-methylbutan-2-ol (hydride shift) and 3,3-dimethylbutan-2-ol (methyl shift). Number the carbons, draw the first secondary cation at C2, then draw a curved arrow moving the migrating group with its bonding pair from C3 to C2. Name the rearranged products, 2-bromo-2-methylbutane and 2-bromo-2,3-dimethylbutane, and compare them with the products you would predict without a shift.
+
+## Common Misconceptions
+- The migrating group moves away from the positive carbon to a neighbor. (The group moves with its bonding pair from the neighboring carbon onto the positive carbon, and the positive charge ends up on the carbon it left.)
+- A hydride shift moves a proton. (It moves a hydrogen together with its two bonding electrons, which is why it is called a hydride, H⁻, shift.)
+- A carbocation rearranges whenever any shift is possible. (A shift is favored when it gives a more stable cation, such as secondary to tertiary; a shift to a less stable cation is uphill.)
+- SN2 reactions also give rearranged products. (SN2 has no carbocation intermediate, so these shifts do not occur in SN2 reactions.)
 
 ## Questions
 

@@ -24,6 +24,11 @@ Hydroboration (R₂BH addition to alkenes) gives anti-Markovnikov products: BH a
 ## How It's Best Learned
 Compare Markovnikov (HBr + alkene) with anti-Markovnikov (BH₃/H₂O₂ + alkene) products for the same substrate. Draw the concerted cyclic transition state for hydroboration. Follow oxidation step using a detailed mechanism.
 
+## Common Misconceptions
+- Boron bonds to the less substituted carbon because boron is a nucleophile. (Boron is the electrophile, with an empty p orbital; it bonds to the less substituted, less hindered carbon of the double bond.)
+- The H and OH add anti, because the OH arrives in a separate step. (Boron and H add syn in the concerted step, and oxidation replaces boron with OH at the same position with retention, so the net addition of H and OH is syn.)
+- Hydroboration-oxidation can give rearranged products, as acid-catalyzed hydration can. (No carbocation forms, so no hydride or alkyl shifts occur.)
+
 ## Questions
 
 ```yaml

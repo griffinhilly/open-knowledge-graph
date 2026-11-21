@@ -21,7 +21,15 @@ status: validated
 # Crossed Aldol Condensation and Selectivity Control
 
 ## Core Idea
-Crossed aldol reactions combine two different carbonyl compounds. Without selectivity control, all four possible self- and crossed products form. Selectivity is achieved by using a non-enolizable aldehyde (formaldehyde, benzaldehyde) that can only act as an electrophile, or by forming a specific enolate via LDA (lithium diisopropylamide) with one carbonyl before adding the other. Acid or base catalysts determine the E/Z selectivity of the resulting α,β-unsaturated carbonyl.
+Crossed aldol reactions combine two different carbonyl compounds. Without selectivity control, all four possible self- and crossed products form. Selectivity is achieved by using a non-enolizable aldehyde (formaldehyde, benzaldehyde) that can only act as an electrophile, or by forming a specific enolate via LDA (lithium diisopropylamide) with one carbonyl before adding the other. Dehydration of the aldol adduct usually gives the more stable E isomer of the α,β-unsaturated carbonyl.
+
+## How It's Best Learned
+Draw every possible adduct first: for propanal plus butanal with NaOH, write both enolates and both electrophiles to get four aldol adducts. Next, replace butanal with benzaldehyde and cross out each pathway that needs a benzaldehyde enolate. Then preform the enolate of cyclohexanone with LDA at −78 °C, add propanal, and identify the one adduct that can form.
+
+## Common Misconceptions
+- Pivaldehyde can form an enolate because it has an α-carbon. (Enolate formation needs a hydrogen on the α-carbon; pivaldehyde's α-carbon carries three methyl groups and no hydrogen.)
+- LDA works in catalytic amounts, like NaOH in a simple aldol. (LDA is used in a full equivalent so that all of one partner becomes its enolate before the second partner is added.)
+- The aldol addition product and the aldol condensation product are the same compound. (Addition gives a β-hydroxy carbonyl; condensation is the later loss of water that gives the α,β-unsaturated carbonyl.)
 
 ## Questions
 
@@ -31,10 +39,10 @@ Crossed aldol reactions combine two different carbonyl compounds. Without select
   options:
     - "A statistical mixture of four aldol products forms because both compounds can act as nucleophile or electrophile"
     - "Only the self-condensation of acetaldehyde occurs because benzaldehyde does not react with NaOH"
-    - "A single crossed aldol product forms cleanly because benzaldehyde has no α-hydrogens and can only act as electrophile"
+    - "The crossed aldol product dominates because benzaldehyde has no α-hydrogens and can only act as electrophile"
     - "Benzaldehyde forms an enolate faster than acetaldehyde because the phenyl ring stabilizes the negative charge"
   answer: 2
-  explanation: "Benzaldehyde has no α-hydrogens (the carbon adjacent to the carbonyl is part of the phenyl ring), so NaOH cannot deprotonate it to form an enolate. Benzaldehyde can only serve as the electrophilic carbonyl partner. Acetaldehyde can only act as the nucleophile (enolate). With only one possible nucleophile and one possible electrophile, a single crossed aldol product forms cleanly. Option A describes what happens when *both* partners are enolizable — which benzaldehyde is not."
+  explanation: "Benzaldehyde has no α-hydrogens (the carbon adjacent to the carbonyl is part of the phenyl ring), so NaOH cannot deprotonate it to form an enolate. Benzaldehyde can only serve as the electrophilic carbonyl partner, and acetaldehyde supplies the only enolate. Acetaldehyde's self-aldol still competes, so in practice acetaldehyde is added slowly to the benzaldehyde, and the crossed product dominates. Option A describes what happens when *both* partners are enolizable — which benzaldehyde is not."
 
 - question: "A chemist wants to perform a crossed aldol reaction between two enolizable ketones with no self-condensation products. Which strategy is most effective?"
   type: multiple-choice
@@ -64,10 +72,10 @@ Crossed aldol reactions combine two different carbonyl compounds. Without select
 
 ## Explainer
 
-In the standard aldol reaction you already know, a single carbonyl compound reacts with itself: one molecule forms an enolate (nucleophile), and another molecule acts as the electrophilic carbonyl partner. But what happens when you mix two *different* carbonyl compounds under basic conditions? Each can form an enolate, and each can act as an electrophile. With two possible nucleophiles and two possible electrophiles, you get up to four different aldol products — plus their dehydration products. This statistical mixture is the central problem of **crossed aldol reactions**, and most of organic synthesis is about solving it.
+In the standard aldol reaction you already know, a single carbonyl compound reacts with itself: one molecule forms an enolate (nucleophile), and another molecule acts as the electrophilic carbonyl partner. But what happens when you mix two *different* carbonyl compounds under basic conditions? Each can form an enolate, and each can act as an electrophile. With two possible nucleophiles and two possible electrophiles, you get up to four different aldol products — plus their dehydration products. This statistical mixture is the central problem of **crossed aldol reactions**, and the strategies below are ways of solving it.
 
-The simplest solution is to make one partner incapable of forming an enolate. A carbonyl compound is **non-enolizable** if it has no α-hydrogens — no hydrogens on the carbon adjacent to the C=O. Formaldehyde (HCHO), benzaldehyde (PhCHO), and pivaldehyde ((CH₃)₃CCHO) all lack α-hydrogens. When you mix benzaldehyde with acetone under basic conditions, only acetone can form an enolate, and benzaldehyde can only serve as the electrophile. The reaction has just one possible pathway, giving a single crossed aldol product cleanly.
+The simplest solution is to make one partner incapable of forming an enolate. A carbonyl compound is **non-enolizable** if it has no α-hydrogens — no hydrogens on the carbon adjacent to the C=O. Formaldehyde (HCHO), benzaldehyde (PhCHO), and pivaldehyde ((CH₃)₃CCHO) all lack α-hydrogens. When you mix benzaldehyde with acetone under basic conditions, only acetone can form an enolate, and benzaldehyde can only serve as the electrophile. This removes every pathway that needs a benzaldehyde enolate, so the crossed aldol product dominates.
 
 When both partners *are* enolizable, you need a more deliberate approach. **LDA** (lithium diisopropylamide) is a strong, sterically hindered, non-nucleophilic base that deprotonates quantitatively at −78°C. By adding LDA to one carbonyl compound first, you generate a specific **preformed enolate** before the second carbonyl is introduced. Since all of compound A has been converted to its enolate before compound B arrives, compound A can only act as the nucleophile and compound B can only act as the electrophile. This kinetic control eliminates the scrambling problem entirely.
 
-The distinction between the **aldol addition** product (a β-hydroxy carbonyl) and the **aldol condensation** product (an α,β-unsaturated carbonyl formed by dehydration) also matters for selectivity. Under thermodynamic conditions (heat, excess base), the β-hydroxy intermediate loses water to form the conjugated enone. The geometry of the resulting double bond (E vs Z) depends on the reaction conditions: bulky bases and kinetic control tend to favor the Z-enolate and hence the Z-product, while thermodynamic conditions favor the more stable E-alkene. Controlling both which partners combine and which geometric isomer forms is what makes crossed aldol chemistry a precise and powerful tool in synthesis.
+The distinction between the **aldol addition** product (a β-hydroxy carbonyl) and the **aldol condensation** product (an α,β-unsaturated carbonyl formed by dehydration) also matters for selectivity. Under thermodynamic conditions (heat, excess base), the β-hydroxy intermediate loses water to form the conjugated enone. The resulting double bond usually has the more stable E geometry. Enolate geometry (E or Z) matters earlier, at the addition stage: it controls the relative (syn or anti) stereochemistry of the β-hydroxy adduct. Controlling both which partners combine and which stereoisomer forms is what makes crossed aldol chemistry a precise and powerful tool in synthesis.

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Substituents on aromatic rings direct incoming electrophiles to specific positions. Electron-donating groups (OH, OR, NHR) are ortho/para-directing and activating—they stabilize positive charge on the ortho/para carbocations via resonance. Electron-withdrawing groups (CN, NO₂, COR, COOH) are meta-directing and deactivating—they destabilize these same carbocations. Halogens are ortho/para-directing but deactivating (inductive withdrawal dominates resonance donation).
 
+## How It's Best Learned
+Sort ten substituents into three bins: activating ortho/para, deactivating ortho/para, and deactivating meta. Use –NH₂, –OH, –OCH₃, –CH₃, –Cl, –Br, –CHO, –COCH₃, –CN and –NO₂. Look at the atom bonded to the ring: a lone pair there points to ortho/para, and a multiple bond from it to a more electronegative atom points to meta. Alkyl groups have neither; they donate through σ bonds and direct ortho/para.
+
+## Common Misconceptions
+- The carbonyl oxygen's lone pairs make an acetyl group (–COCH₃) an ortho/para director. (The atom bonded to the ring is the carbonyl carbon, which has no lone pair and withdraws electrons by resonance, so acetyl directs meta.)
+- For –OH and –OCH₃, induction and resonance both donate electrons. (Oxygen withdraws electrons by induction but donates by resonance; resonance wins, so these groups activate the ring.)
+- An amino group stays a strong ortho/para director in strongly acidic conditions. (Strong acid protonates –NH₂ to –NH₃⁺, which has no lone pair and is a deactivating meta director.)
+
 ## Questions
 
 ```yaml

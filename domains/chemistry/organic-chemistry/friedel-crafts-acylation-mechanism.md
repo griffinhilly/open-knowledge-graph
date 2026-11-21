@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Friedel-Crafts acylation adds an acyl group (RCO-) to benzene via an acylium ion (RCO⁺) intermediate, generated from an acyl chloride or anhydride with a Lewis acid catalyst. Unlike alkylation, acylation does not undergo rearrangement and readily forms aromatic ketones. The reaction is more reliable for synthesizing aromatic ketones from acyl chlorides.
 
+## How It's Best Learned
+Write the four steps for benzene plus acetyl chloride with AlCl₃: AlCl₃ binds the chlorine, the acylium ion forms, the ring attacks to give the arenium ion, and AlCl₄⁻ removes the proton to give acetophenone. Draw both resonance forms of the acylium ion. Then add the step that is easy to leave out: the ketone oxygen binding AlCl₃, which is why a full equivalent is used and an aqueous workup is needed.
+
+## Common Misconceptions
+- AlCl₃ is a true catalyst in acylation and is needed only in small amounts. (The ketone product binds AlCl₃ strongly, so about one full equivalent is used, and the complex is broken during aqueous workup.)
+- The ring attacks the oxygen of the acylium ion, since one resonance form puts the positive charge there. (The ring bonds to the acyl carbon; the form with positive charge on oxygen shows why the ion is stabilized, but carbon is the electrophilic site.)
+- Friedel-Crafts acylation works on any aromatic ring. (Strongly deactivated rings such as nitrobenzene do not react, and amino groups bind the Lewis acid instead of reacting.)
+
 ## Questions
 
 ```yaml

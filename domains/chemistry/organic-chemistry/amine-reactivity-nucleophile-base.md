@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Amines are nucleophiles and bases due to their lone pair on nitrogen. Basicity (measured by pKb or conjugate acid pKa) reflects the availability of the lone pair for protonation; nucleophilicity reflects the lone pair's tendency to attack an electrophilic carbon. Aliphatic amines are better nucleophiles than anilines due to electron delocalization in the aromatic ring, while basicity and nucleophilicity trends are not always parallel.
 
+## How It's Best Learned
+Make a two-column table for methylamine, cyclohexylamine, diisopropylamine and aniline: conjugate-acid pKa in one column, relative rate of reaction with methyl iodide in the other. Explain each row with two questions: is the lone pair delocalized, and is the nitrogen crowded? The rows where the two columns disagree, such as diisopropylamine, show where basicity and nucleophilicity part ways.
+
+## Common Misconceptions
+- The stronger base is always the better nucleophile. (The two often correlate, but steric bulk lowers nucleophilicity much more than basicity, as diisopropylamine shows.)
+- Aniline is a weak base mainly because the ring pulls electrons away by induction. (The main cause is delocalization of the nitrogen lone pair into the ring's π system; induction plays a smaller part.)
+- The pKa used to rank amine basicity is the acidity of the amine's own N–H. (Basicity is ranked by the pKa of the conjugate ammonium ion; a higher value there means a stronger base.)
+
 ## Questions
 
 ```yaml

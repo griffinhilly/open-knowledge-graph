@@ -23,7 +23,15 @@ status: validated
 # Epoxide Ring-Opening Reactions
 
 ## Core Idea
-Epoxides (three-membered oxygen-containing rings) are strained and highly reactive. Nucleophiles attack to open the ring; the regioselectivity depends on the substitution pattern and conditions. Under SN2 conditions (weak nucleophile, neutral pH), the nucleophile attacks the less substituted carbon (via backside attack). Under SN1 conditions (strong nucleophile, acidic pH with protonation), rearrangement can occur, and the nucleophile attacks the more substituted carbon.
+Epoxides (three-membered oxygen-containing rings) are strained and highly reactive. Nucleophiles attack to open the ring; the regioselectivity depends on the substitution pattern and conditions. Under basic or neutral conditions with a strong nucleophile (hydroxide, an alkoxide or a Grignard reagent), the nucleophile attacks the less substituted carbon by SN2 backside attack. Under acidic conditions, the epoxide oxygen is protonated and the opening gains partial SN1 character: a weak nucleophile (water or an alcohol) attacks the more substituted carbon, still from the backside, so the attacked carbon is inverted.
+
+## How It's Best Learned
+Open 2,2-dimethyloxirane two ways: with sodium methoxide in methanol, and with methanol plus a trace of H₂SO₄. Draw the backside attack in each case, name the products (1-methoxy-2-methylpropan-2-ol and 2-methoxy-2-methylpropan-1-ol), and note which carbon the nucleophile chose. Then open cyclohexene oxide with aqueous acid and draw why the diol product is trans.
+
+## Common Misconceptions
+- Epoxides are as unreactive as ordinary ethers. (Ring strain from bond angles near 60° makes epoxides far more reactive, so they open with nucleophiles such as hydroxide or alkoxides that leave ordinary ethers untouched.)
+- The nucleophile always attacks the less hindered carbon. (That holds under basic conditions; under acidic conditions the more substituted carbon, which carries more positive charge, is usually attacked.)
+- Acid-catalyzed opening scrambles the stereochemistry at the attacked carbon. (Attack still comes from the face opposite the C–O bond, so the attacked carbon is inverted and the two new groups end up anti.)
 
 ## Questions
 

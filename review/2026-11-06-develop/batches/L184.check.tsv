@@ -1,0 +1,103 @@
+domains/biology/genetics-and-molecular-biology/aneuploidy-imbalance.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/aneuploidy-imbalance.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/chi-square-analysis-in-genetics.md	how	4	0	ok	χ² arithmetic verified (1.33 at n=400; 13.3 at n=4,000)
+domains/biology/genetics-and-molecular-biology/chi-square-analysis-in-genetics.md	mis	6	0	ok	100/n rescaling verified
+domains/biology/genetics-and-molecular-biology/chi-square-analysis-in-genetics.md	q:4:explanation	1	0	ok
+domains/biology/genetics-and-molecular-biology/chi-square-analysis-in-genetics.md	old:ex	1	1	fixed	"9:3:3:1 ratio confirms independent assortment" contradicted Q[1] and the Explainer's own last paragraph; now "is consistent with"
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-and-histone-acetylation.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-and-histone-acetylation.md	mis	8	0	ok	old text noted, not changed: Core Idea, Explainer and Q[4] answer say acetylation is inherited through division; contested (acetyl marks turn over fast), not certain enough to edit
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-swi-snf.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-swi-snf.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-swi-snf.md	old:ex	1	1	fixed	listed H2A.Z variant exchange as a SWI/SNF outcome; H2A.Z deposition is by INO80-family SWR1-type complexes; now says so (matches the Explainer's own INO80 paragraph)
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-swi-snf.md	old:q:2:explanation	1	1	fixed	removed "or exchanging histone variants" from the SWI/SNF outcomes, same error
+domains/biology/genetics-and-molecular-biology/chromatin-remodeling-swi-snf.md	old:q:4:answer	1	1	fixed	"depends entirely on being recruited" overstated (bromodomain and DNA-binding subunits); now "mainly", matching the new misconception
+domains/biology/genetics-and-molecular-biology/copy-number-variation-cnv.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/copy-number-variation-cnv.md	mis	8	0	ok	old text noted, not changed: "~12% of the genome is CNV" is an early (2006) estimate later revised downward
+domains/biology/genetics-and-molecular-biology/dna-barcoding-markers.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/dna-barcoding-markers.md	mis	6	0	ok	old text noted, not changed: Core ">99% accurate" unsourced; Explainer credits faster mtDNA evolution partly to "lack of recombination" (debatable, not certain wrong)
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	how	4	0	ok	probe-based 4 kb vs 7 kb blot matches the Explainer
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	old:q:0:question	1	1	fixed	stem did not say whether all fragments or only probed ones are seen, so the 3-band key clashed with the probe-based Explainer; stem now specifies every fragment is visualized
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	old:q:0:explanation	1	1	fixed	said option A (4 kb + 7 kb) is a homozygous normal pattern; homozygous normal is 4 kb + 3 kb; rewritten
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	old:q:3:explanation	1	1	fixed	GAATTC to GAACTC (T to C) is a transition, not a transversion
+domains/biology/genetics-and-molecular-biology/dna-fingerprinting-rflp.md	old:ex	1	1	fixed	"courts accept DNA fingerprinting as definitive evidence" overstated; now "strong evidence of identity"
+domains/biology/genetics-and-molecular-biology/dna-methylation-and-epigenetic-silencing.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/dna-methylation-and-epigenetic-silencing.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/dna-methylation-and-epigenetic-silencing.md	old:core	1	1	fixed	"MBD1-MBD4" includes MBD3, which does not bind methylated DNA selectively in mammals; now MBD1, MBD2, MBD4
+domains/biology/genetics-and-molecular-biology/dna-methylation-and-epigenetic-silencing.md	old:ex	1	1	fixed	same MBD3 error ("MBD1-4")
+domains/biology/genetics-and-molecular-biology/enhancer-elements-and-interaction.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/enhancer-elements-and-interaction.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/enhancer-elements-and-interaction.md	old:q:4:explanation	1	1	fixed	cavefish eye loss is not caused by loss of an Shh eye enhancer (it involves expanded midline Shh, polygenic); replaced with the stickleback Pitx1 pelvic-enhancer deletions
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	how	4	0	ok	9:7, 15:1 and Labrador 9:3:4 regroupings verified
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	old:core	2	2	fixed	duplicate genes give 15:1 (was 9:7); recessive epistasis is 9:3:4 (was 13:3, which is dominant suppression)
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	old:ex	1	1	fixed	two-step pathway (9 purple, 3 yellow, 4 white) was labeled 12:3:1 dominant epistasis; it is 9:3:4 recessive epistasis
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	old:q:0:question	1	1	fixed	white parents "AABB and aabb": AABB is purple under complementary action; now AAbb and aaBB
+domains/biology/genetics-and-molecular-biology/epistasis-and-complementary-genes.md	old:q:1:options+explanation	1	1	fixed	keyed option B and the explanation described a substrate pathway (that gives 9:3:4, with A_B_ and A_bb differing); rewrote option B and explanation to true dominant epistasis with the squash 12:3:1 example; stem "biochemical logic" changed to "logic" so B is the single best answer
+domains/biology/genetics-and-molecular-biology/gene-conversion-meiotic.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/gene-conversion-meiotic.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/gene-conversion-meiotic.md	old:ex	1	1	fixed	said rewriting the invading strand to match the template restores the original allele (backwards; that converts the recipient) and that both repair outcomes give 3:1; rewritten as restoration (2:2) vs conversion (3:1), matching the new How section
+domains/biology/genetics-and-molecular-biology/gene-conversion-meiotic.md	old:q:4:answer	1	1	fixed	same backwards restoration/conversion statement; rewritten the same way
+domains/biology/genetics-and-molecular-biology/genetic-code-reading-frame-wobble.md	how	4	0	ok	two anticodons for Ala (IGC, CGC) verified
+domains/biology/genetics-and-molecular-biology/genetic-code-reading-frame-wobble.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md	mis	8	0	ok	allelic-heterogeneity bullet uses the file's loose definition (one gene, different phenotypes); consistent with Core Idea
+domains/biology/genetics-and-molecular-biology/genetic-recombination-and-linkage-mapping.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/genetic-recombination-and-linkage-mapping.md	mis	8	0	ok	old text noted, not changed: Explainer says expected doubles = product of the two "single-crossover frequencies"; ambiguous rather than wrong (should be interval recombination frequencies including doubles)
+domains/biology/genetics-and-molecular-biology/genetic-recombination-and-linkage-mapping.md	old:ex	2	2	fixed	"40 cM apart recombine in ~40%" contradicted Q[2] and the new misconception, now says RF falls below map distance at larger distances; "middle gene flips in both single-crossover classes" wrong, now "only one switched in the double crossovers"
+domains/biology/genetics-and-molecular-biology/genomic-imprinting-and-parent-of-origin-effects.md	how	3	0	ok	15q11-q13 deletion/UPD table verified
+domains/biology/genetics-and-molecular-biology/genomic-imprinting-and-parent-of-origin-effects.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/genomic-imprinting-and-parent-of-origin-effects.md	old:core	1	1	fixed	"Prader-Willi syndrome (paternal Igf2r imprinting defect)" wrong; now loss of paternally expressed genes at 15q11-q13
+domains/biology/genetics-and-molecular-biology/genomic-imprinting-and-parent-of-origin-effects.md	old:q:3:explanation	1	1	fixed	typo "Imf2" for Igf2
+domains/biology/genetics-and-molecular-biology/haploinsufficiency-dosage.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/haploinsufficiency-dosage.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/haploinsufficiency-dosage.md	old:core	1	1	fixed	"Dosage-sensitive genes show dominant negative effects" conflated two mechanisms and contradicted Q[4] and the new misconception; rewritten to separate them
+domains/biology/genetics-and-molecular-biology/haploinsufficiency-dosage.md	old:q:2:question	1	1	fixed	garbled stem "one working copy after most" now "after all"
+domains/biology/genetics-and-molecular-biology/histone-variants-and-replacement.md	how	2	0	ok
+domains/biology/genetics-and-molecular-biology/histone-variants-and-replacement.md	mis	8	0	ok	old text noted, not changed: Q[3] (H2A.Z nucleosomes less stable, keyed true) and the H3.3 instability claims are contested in vitro
+domains/biology/genetics-and-molecular-biology/histone-variants-and-replacement.md	old:ex	1	1	fixed	"the remodeling complex HIRA": HIRA is a histone chaperone (as Q[0] and the new misconception say)
+domains/biology/genetics-and-molecular-biology/intron-removal-and-splicing.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/intron-removal-and-splicing.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/intron-removal-and-splicing.md	old:ex	1	1	fixed	"The human DSCAM gene in fruit flies" now "The Dscam gene of fruit flies"
+domains/biology/genetics-and-molecular-biology/intron-removal-and-splicing.md	old:q:4:answer	1	1	fixed	"exon skipping and intron retention almost always shift the frame" overstated (multiple-of-3 exons keep it, as the new How section shows); now "often", and last sentence limited to frameshifting splice mutations
+domains/biology/genetics-and-molecular-biology/intron-removal-and-splicing.md	old:q:4:explanation	1	1	fixed	SMA is not caused by splice-site mutations (SMN1 loss; SMN2 exon 7 skipping from an exonic change); removed SMA from the list and described nusinersen accurately
+domains/biology/genetics-and-molecular-biology/locus-control-regions-lcr.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/locus-control-regions-lcr.md	mis	6	0	ok	old text noted, not changed: Explainer and Q[1] say the locus stays fully closed without the LCR; contested (mouse LCR deletion left the locus DNase-sensitive)
+domains/biology/genetics-and-molecular-biology/locus-control-regions-lcr.md	old:q:2:question	1	1	fixed	garbled stem "most five globin genes" now "all five"
+domains/biology/genetics-and-molecular-biology/locus-control-regions-lcr.md	old:q:4:answer	2	2	fixed	BCL11A and ZBTB7A described as stabilizing LCR-γ contact; they repress γ-globin; "LCR and β-globin promoter are 6–22 kb apart" (that is the LCR-to-ε distance) now "tens of kilobases apart"
+domains/biology/genetics-and-molecular-biology/long-noncoding-rna-mechanisms.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/long-noncoding-rna-mechanisms.md	mis	8	0	ok	old text noted, not changed: Explainer states HOTAIR trans repression of HOXD as fact; disputed by mouse knockout work (new bullet hedges with "is reported")
+domains/biology/genetics-and-molecular-biology/long-noncoding-rna-mechanisms.md	old:core	1	1	fixed	"competing with protein translation for miRNA binding" garbled; ceRNAs compete with mRNAs for miRNAs
+domains/biology/genetics-and-molecular-biology/maternal-inheritance-and-extranuclear-genes.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/maternal-inheritance-and-extranuclear-genes.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/maternal-inheritance-and-extranuclear-genes.md	old:core	1	1	fixed	"Mitochondrial diseases exhibit maternal inheritance" over-general and contradicted the new nuclear-gene misconception; now limited to mtDNA mutations
+domains/biology/genetics-and-molecular-biology/maternal-inheritance-and-extranuclear-genes.md	old:ex	2	2	fixed	LHON is usually homoplasmic, so sibling variation is not from differing mutant fractions; example swapped to MELAS and mitochondrial myopathies; closing "mitochondrial disease" narrowed to mtDNA disease
+domains/biology/genetics-and-molecular-biology/maternal-inheritance-and-extranuclear-genes.md	old:q:3:question	1	1	fixed	garbled stem "passes most her mitochondria to most child" now "every child inherits the mother's mitochondria" (statement stays false)
+domains/biology/genetics-and-molecular-biology/missense-nonsense-silent-mutation-effects.md	how	4	0	ok	GAG→GUG/GAA/UAG verified
+domains/biology/genetics-and-molecular-biology/missense-nonsense-silent-mutation-effects.md	mis	8	0	ok	old text noted, not changed: "~25% neutral, ~73% slightly deleterious" unsourced and does not match published estimates I know; Q[3] calls Glu to Val "moderate" while Explainer calls it charged to hydrophobic
+domains/biology/genetics-and-molecular-biology/missense-nonsense-silent-mutation-effects.md	old:ex	2	2	fixed	"histones, which interact with every other protein in the nucleus" false, now "among the most conserved proteins known"; NMD was said to degrade truncated proteins (it degrades mRNA), reworded
+domains/biology/genetics-and-molecular-biology/monohybrid-inheritance-and-segregation.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/monohybrid-inheritance-and-segregation.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/monohybrid-inheritance-and-segregation.md	old:q:2:explanation	1	1	fixed	"This physical separation is not probabilistic": which homolog goes to which pole is random; reworded
+domains/biology/genetics-and-molecular-biology/next-generation-sequencing-ngs.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/next-generation-sequencing-ngs.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/next-generation-sequencing-ngs.md	old:q:2:question	1	1	fixed	garbled stem "were most amplified together" now "were amplified together" (not in writer flags)
+domains/biology/genetics-and-molecular-biology/nucleosome-positioning-dynamics.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/nucleosome-positioning-dynamics.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/position-effect-variegation-pev.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/position-effect-variegation-pev.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/promoters-enhancers-and-regulatory-regions.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/promoters-enhancers-and-regulatory-regions.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/quantitative-genetics-and-polygenic-traits.md	how	4	0	ok	binomial classes and R = 0.5 × 8 = 4 cm verified
+domains/biology/genetics-and-molecular-biology/quantitative-genetics-and-polygenic-traits.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/quantitative-genetics-and-polygenic-traits.md	q:4:explanation	1	0	ok
+domains/biology/genetics-and-molecular-biology/quantitative-genetics-and-polygenic-traits.md	old:ex	1	1	fixed	"h² ≈ 2 × slope on mid-parent" wrong; mid-parent slope estimates h² directly, factor 2 applies to a single parent
+domains/biology/genetics-and-molecular-biology/regulatory-mutations-cis-elements.md	how	3	0	ok
+domains/biology/genetics-and-molecular-biology/regulatory-mutations-cis-elements.md	mis	8	0	ok
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	how	4	0	ok
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	mis	6	0	ok
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	old:core	1	1	fixed	70S and 80S called "ribosomal subunits"; they are whole ribosomes
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	old:q:0:explanation	1	1	fixed	"overturned the assumption that all biological catalysis requires protein enzymes": ribozymes were found in the early 1980s, before the ribosome work; also "stripped ribosomal proteins away" now "most"
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	old:q:1:explanation	1	1	fixed	"unambiguous support" overstated (some proteins resisted extraction); now "strong support" plus the 2000 crystal structures
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	old:q:4:answer	1	1	fixed	same "overturned the assumption" error
+domains/biology/genetics-and-molecular-biology/ribosomal-rna-and-ribosome-assembly.md	old:ex	2	2	fixed	same "overturned" error and overstated protein-stripping result, rewritten; "rRNA genes are transcribed as a single precursor" ignored eukaryotic 5S (Pol III), now "most rRNA" plus the 5S exception, matching the new How section

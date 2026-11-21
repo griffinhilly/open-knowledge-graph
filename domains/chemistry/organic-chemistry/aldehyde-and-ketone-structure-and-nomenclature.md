@@ -28,7 +28,16 @@ status: validated
 # Aldehyde and Ketone Structure and Nomenclature
 
 ## Core Idea
-Aldehydes contain a carbonyl group (C=O) bonded to a hydrogen and an alkyl group; ketones have the carbonyl bonded to two alkyl groups. Both are classified under the carbonyl functional group. Aldehydes are named using the suffix -al; ketones use -one. The carbonyl carbon is always the highest priority in the parent chain, making aldehydes more oxidized and generally more reactive in nucleophilic addition.
+Aldehydes contain a carbonyl group (C=O) bonded to a hydrogen and an alkyl group; ketones have the carbonyl bonded to two alkyl groups. Both are classified under the carbonyl functional group. Aldehydes are named using the suffix -al; ketones use -one. The parent chain must contain the carbonyl carbon and is numbered to give it the lowest possible number. Aldehydes are more easily oxidized than ketones and generally more reactive in nucleophilic addition.
+
+## How It's Best Learned
+Run the same three steps on every structure: find the longest chain that contains the carbonyl carbon, number it so the carbonyl gets the lowest number (C1 for an aldehyde), then swap the alkane's -e for -al or -one. Practice on a set that differs only in carbonyl position, such as pentanal, pentan-2-one and pentan-3-one. Then draw each structure back from its name to check.
+
+## Common Misconceptions
+- An aldehyde name needs a locant, as in "1-butanal". (The -al suffix puts the carbonyl at C1 by definition, so a chain aldehyde is named butanal with no number.)
+- Any compound with a C=O group is an aldehyde or a ketone. (Carboxylic acids, esters and amides also contain C=O; a ketone needs two carbon groups on the carbonyl carbon, and an aldehyde needs at least one hydrogen there.)
+- A ketone chain can be numbered from either end. (Number from the end that gives the carbonyl carbon the lowest locant, so CH₃COCH₂CH₂CH₃ is pentan-2-one, not pentan-4-one.)
+- Formaldehyde is not a real aldehyde because it has no alkyl group. (Formaldehyde, H₂C=O, is the simplest aldehyde; the carbonyl carbon carries two hydrogens instead of one hydrogen and one carbon group.)
 
 ## Questions
 

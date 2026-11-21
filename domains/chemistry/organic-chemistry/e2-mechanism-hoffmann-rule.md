@@ -27,7 +27,16 @@ status: validated
 # E2 Elimination Mechanism and Hoffmann's Rule
 
 ## Core Idea
-E2 is a bimolecular elimination occurring in a single step via an anti-periplanar transition state. Hoffmann's rule states that when Zaitsev's rule is expected to give a minor product (due to steric hindrance), the less substituted alkene becomes the major product. E2 is favored by primary and secondary substrates, strong bases, and low temperatures.
+E2 is a bimolecular elimination occurring in a single step via an anti-periplanar transition state. Hoffmann's rule states that when Zaitsev's rule is expected to give a minor product (due to steric hindrance), the less substituted alkene becomes the major product. E2 is favored by strong bases and higher temperatures, and it occurs with primary, secondary, and tertiary substrates; tertiary substrates eliminate readily by E2 because SN2 is blocked.
+
+## How It's Best Learned
+Draw Newman projections of 2-bromobutane down the C2–C3 bond and rotate until an H on C3 is anti to Br. There are two such conformers: one leads to trans-2-butene and one to cis-2-butene. Then look down C1–C2 for the route to 1-butene. Predict the major product with NaOEt and with KOtBu, and explain the switch by which hydrogens each base can reach.
+
+## Common Misconceptions
+- E2 can remove any β-hydrogen, whatever its position. (The β-hydrogen and the leaving group must be able to line up anti-periplanar, 180° apart along the C–C bond, for the concerted step to occur.)
+- E2 passes through a carbocation, so rearrangements are possible. (E2 is one concerted step in which the C–H bond, the π bond and the C–leaving group bond change together, so no carbocation forms and no rearrangement occurs.)
+- The E2 rate depends only on the substrate. (Both the substrate and the base take part in the single step, so the rate depends on both concentrations.)
+- A bulky base gives the less substituted alkene because that alkene is more stable. (The less substituted alkene is less stable; it forms faster because its β-hydrogens are easier for a bulky base to reach.)
 
 ## Questions
 

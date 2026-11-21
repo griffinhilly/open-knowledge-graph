@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The Claisen condensation couples two molecules of an ester by enolate attack and C-C bond formation. Base (e.g., EtO⁻) deprotonates an α-hydrogen on one ester, forming an enolate; this attacks the ester carbonyl of another ester molecule (nucleophilic acyl substitution). The product is a β-keto ester (stabilized by the adjacent carbonyl groups). The reaction is driven by irreversible deprotonation of the final product (which has a very acidic α-hydrogen between two carbonyls).
 
+## How It's Best Learned
+Write the full mechanism for two molecules of ethyl acetate with sodium ethoxide: enolate formation, attack on the second carbonyl, loss of ethoxide, deprotonation of the β-keto ester, then acid workup. Label each acid with its pKa (ester α-H about 25, ethanol about 16, β-keto ester about 11) to see which steps run downhill. Then repeat with ethyl 2-methylpropanoate, which has one α-hydrogen, and find where the sequence stalls.
+
+## Common Misconceptions
+- The Claisen is an aldol with esters, so the product keeps an OH group. (The tetrahedral intermediate expels ethoxide, as in nucleophilic acyl substitution, so the product is a β-keto ester rather than a β-hydroxy ester.)
+- A catalytic amount of base is enough. (A full equivalent is needed, because the base is used up deprotonating the β-keto ester product, and that step drives the reaction.)
+- Any strong base will do, such as NaOH or sodium methoxide with an ethyl ester. (Hydroxide hydrolyzes the ester, and a mismatched alkoxide swaps the ester's alkoxy group, so the alkoxide is usually chosen to match the ester.)
+- The neutral β-keto ester sits in the flask until the reaction ends. (Under the basic conditions it exists mainly as its enolate; acid workup protonates it to give the neutral product.)
+
 ## Questions
 
 ```yaml

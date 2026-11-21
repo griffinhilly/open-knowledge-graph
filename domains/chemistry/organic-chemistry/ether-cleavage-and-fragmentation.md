@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Ethers cleave when treated with strong hydrogen halides (HI, HBr) via carbocation intermediates, typically following an SN1 mechanism for secondary and tertiary ethers. The reaction produces an alcohol and an alkyl halide. In mass spectrometry, ethers undergo characteristic α-cleavage adjacent to oxygen, producing resonance-stabilized cations, which is useful for structure elucidation.
 
+## How It's Best Learned
+Cleave three ethers with excess HBr on paper: diethyl ether, methyl tert-butyl ether and anisole (methyl phenyl ether). For each, protonate the oxygen first, then decide between SN2 and SN1 at each carbon and write the products. Anisole is the telling case: bromide attacks the methyl carbon, giving phenol and methyl bromide, because neither SN2 nor SN1 occurs at the aryl carbon.
+
+## Common Misconceptions
+- Cleaving an aryl alkyl ether with HX gives an aryl halide. (Halide does not substitute at the sp² aryl carbon under these conditions, so anisole gives phenol and a methyl halide.)
+- The halide attacks the neutral ether directly. (The ether oxygen must be protonated first, because an alkoxide is too poor a leaving group.)
+- One equivalent of HX turns both alkyl groups into alkyl halides. (One equivalent gives an alcohol and an alkyl halide; excess HX is needed to convert the alcohol into a second alkyl halide.)
+
 ## Questions
 
 ```yaml
@@ -49,12 +57,12 @@ Ethers cleave when treated with strong hydrogen halides (HI, HBr) via carbocatio
 - question: "Protonation of the ether oxygen is a required first step before HX cleavage can proceed, because the unprotonated C-O bond has a poor leaving group."
   type: true-false
   answer: true
-  explanation: "This is the key that unlocks ether reactivity. The alkoxide group (-OR) is a very poor leaving group — far worse than water. Protonation converts it to a protonated alcohol (-+OH-R), which is equivalent to water as a leaving group. Without this step, neither SN1 nor SN2 can occur at the ether carbon because no suitable leaving group is present. This is why strong acid (HI or HBr, not HCl) is required."
+  explanation: "This is the key that unlocks ether reactivity. The alkoxide group (-OR) is a very poor leaving group — far worse than water. Protonation converts the ether into an oxonium ion (R–O⁺(H)–R'), so the leaving group becomes a neutral alcohol, which leaves about as easily as water. Without this step, neither SN1 nor SN2 can occur at the ether carbon because no suitable leaving group is present. This is why a strong acid is required."
 
 - question: "HCl can cleave ethers just as efficiently as HBr given a long enough reaction time."
   type: true-false
   answer: false
-  explanation: "HCl cannot cleave most ethers regardless of reaction time. The failure is mechanistic, not kinetic: HCl is simply not acidic enough to protonate the ether oxygen effectively under ordinary conditions, and chloride is a poor nucleophile compared to iodide or bromide. Reaction time cannot compensate for a thermodynamically unfavorable protonation equilibrium. This is why HI and HBr are the standard reagents for ether cleavage, and HCl is not."
+  explanation: "HCl cleaves most ethers far more slowly than HBr. HCl is a strong acid and does protonate the ether oxygen, but chloride is a much weaker nucleophile than bromide or iodide in protic solvents, so the substitution step is slow under ordinary conditions. This is why HI and HBr are the standard reagents for ether cleavage, and HCl is not."
 
 - question: "In mass spectrometry of ethers, α-cleavage is the dominant fragmentation pathway. Explain what α-cleavage is and why oxygen's lone pairs make it favored."
   type: short-answer
@@ -64,7 +72,7 @@ Ethers cleave when treated with strong hydrogen halides (HI, HBr) via carbocatio
 
 ## Explainer
 
-From your study of alcohols and ethers, you know that the C-O bond in ethers is relatively unreactive — ethers are commonly used as solvents precisely because they resist most reagents. The oxygen is a poor leaving group, so ethers do not undergo substitution under ordinary conditions. However, treatment with **strong hydrogen halides** (HI or HBr, but not HCl, which is too weak an acid) provides enough activation to cleave the ether. The first step is **protonation of the oxygen**, converting the poor leaving group (-OR) into a good one (-HOR, analogous to water). This protonation is the key that unlocks ether reactivity.
+From your study of alcohols and ethers, you know that the C-O bond in ethers is relatively unreactive — ethers are commonly used as solvents precisely because they resist most reagents. The oxygen is a poor leaving group, so ethers do not undergo substitution under ordinary conditions. However, treatment with **strong hydrogen halides** (HI or HBr; HCl works poorly, mainly because chloride is a weaker nucleophile) provides enough activation to cleave the ether. The first step is **protonation of the oxygen**, converting the poor leaving group (-OR) into a good one (-HOR, analogous to water). This protonation is the key that unlocks ether reactivity.
 
 After protonation, the cleavage pathway depends on the ether's structure, following the same logic you learned in substitution reactions. For **simple, unhindered ethers** (like diethyl ether), an SN2 mechanism operates: the halide ion (I⁻ or Br⁻) attacks the less substituted carbon in a backside displacement, releasing the alcohol. For ethers with a **tertiary or secondary carbon**, an SN1 pathway is more likely: the protonated ether ionizes to form a carbocation, which is then captured by the halide. With excess HX, the alcohol product can undergo a second round of protonation and substitution, converting both alkyl groups to alkyl halides. HI is the most effective reagent because iodide is both an excellent nucleophile and a good leaving group, and HI is a stronger acid than HBr.
 

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Haloalkanes (alkyl halides) are saturated hydrocarbons where one or more hydrogens are replaced by halogens (F, Cl, Br, I). They are classified as primary, secondary, or tertiary based on whether the halogen-bearing carbon is bonded to one, two, or three carbons, respectively. This classification is critical for predicting their reactivity in substitution and elimination reactions.
 
+## How It's Best Learned
+Work through the four C₄H₉Br isomers: 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane and 2-bromo-2-methylpropane. For each, draw the structure, check the IUPAC name, and count the carbons bonded to the C–Br carbon to classify it as 1°, 2° or 3°. Note that 1-bromo-2-methylpropane is primary even though the molecule is branched.
+
+## Common Misconceptions
+- A branched haloalkane is tertiary. (The class depends only on the carbon bonded to the halogen, so 1-bromo-2-methylpropane is primary despite its branch.)
+- The halogen always gets the lowest locant. (Halogens and alkyl groups are both prefixes and are treated alike; the chain is numbered for the lowest set of locants, so the name is 4-chloro-2-methylhexane, not 3-chloro-5-methylhexane.)
+- Halogens are named with a suffix, as alcohols use -ol. (Halogens are named as prefixes, such as fluoro-, chloro-, bromo- and iodo-, on the parent alkane.)
+
 ## Questions
 
 ```yaml

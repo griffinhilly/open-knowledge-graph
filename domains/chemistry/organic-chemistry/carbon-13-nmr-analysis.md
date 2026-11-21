@@ -19,7 +19,16 @@ status: validated
 # Carbon-13 NMR Spectroscopy and DEPT
 
 ## Core Idea
-¹³C NMR directly observes all carbon atoms, with offsets reflecting bonding environment (quaternary carbons are typically more deshielded). DEPT (Distortionless Enhancement by Polarization Transfer) distinguishes carbon types: CH₃ and CH point up; CH₂ points down; quaternary carbons disappear. Since ¹³C has low natural abundance (~1%) and long relaxation times, ¹³C NMR is less sensitive than ¹H NMR but provides direct carbon connectivity and is essential for assigning quaternary carbons.
+¹³C NMR directly observes all carbon atoms, with chemical shifts reflecting bonding environment (sp² carbons and carbons bonded to electronegative atoms are more deshielded). DEPT (Distortionless Enhancement by Polarization Transfer) distinguishes carbon types: in DEPT-135, CH₃ and CH point up, CH₂ points down, and quaternary carbons disappear. Since ¹³C has low natural abundance (~1%) and long relaxation times, ¹³C NMR is less sensitive than ¹H NMR but counts the distinct carbon environments directly and is essential for assigning quaternary carbons.
+
+## How It's Best Learned
+Predict the spectra of a small molecule before reading real ones. For 2-butanone (CH₃COCH₂CH₃), count four distinct carbons, place the ketone carbonyl far downfield (above 200 ppm) and the other three in the alkyl region, then predict DEPT-135: two CH₃ peaks up, one CH₂ peak down, and the carbonyl missing. Check the prediction against the broadband-decoupled and DEPT-135 spectra side by side.
+
+## Common Misconceptions
+- Peak size in a ¹³C spectrum shows how many carbons each peak represents, as integration does in ¹H NMR. (Routine broadband-decoupled ¹³C spectra are not reliably integrated, because relaxation times and NOE enhancement differ between carbons; quaternary carbons often give small peaks.)
+- ¹³C peaks are split by neighboring carbons the way ¹H peaks are split by neighboring hydrogens. (At about 1.1% abundance, two ¹³C atoms are rarely adjacent, so C–C splitting is negligible; broadband decoupling removes the C–H splitting.)
+- An upward peak in DEPT-135 identifies a CH₃ group. (CH₃ and CH both point up, so chemical shift or a DEPT-90 spectrum, which shows only CH carbons, is needed to tell them apart.)
+- A carbon missing from DEPT-135 is missing from the molecule. (Carbons with no attached hydrogens, such as ketone carbonyls, are absent from DEPT-135 but appear in the broadband-decoupled spectrum.)
 
 ## Questions
 

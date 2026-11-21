@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Carboxylic acid derivatives share the acyl group (RCO-) and undergo nucleophilic acyl substitution. Acyl chlorides are highly reactive; anhydrides and esters are moderately reactive; amides are least reactive. IUPAC nomenclature specifies the type (e.g., ethanoate for an ester, ethanamide for an amide). Understanding the reactivity trends and functional group structures is essential for synthesis planning.
 
+## How It's Best Learned
+Line up the four derivatives as a reactivity ladder: acyl chloride, anhydride, ester, amide. For each, draw the resonance donation from the atom bonded to the carbonyl and name the leaving group. Then name the two-carbon member of each family from ethanoic acid (ethanoyl chloride, ethanoic anhydride, methyl ethanoate, ethanamide) and use the ladder to decide which conversions between them run directly.
+
+## Common Misconceptions
+- In an ester name such as methyl ethanoate, the first word names the acid part. (The first word names the alkyl group from the alcohol, and "ethanoate" comes from the acid, so methyl ethanoate is CH₃COOCH₃.)
+- An ester is the same functional group as a carboxylic acid because both contain C(=O)O. (An acid has O–H on that oxygen and an ester has O–R, so an ester has no acidic O–H proton.)
+- Any derivative can be converted directly into any other. (Direct conversions run from more reactive to less reactive, such as acyl chloride to ester; going up the ladder usually requires hydrolysis to the acid and reactivation.)
+- A carboxylic acid reacts with an amine as readily as an acyl chloride does. (The amine first deprotonates the acid to form a carboxylate salt, which is a poor electrophile for acyl substitution.)
+
 ## Questions
 
 ```yaml

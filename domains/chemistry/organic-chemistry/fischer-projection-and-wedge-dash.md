@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Fischer projections represent three-dimensional molecules on a two-dimensional plane, with horizontal bonds projecting forward and vertical bonds projecting backward. Wedge-dash notation uses wedges (forward) and dashes (backward) to indicate stereochemistry. Fischer projections and wedge-dash are interconvertible representations critical for communicating stereochemical structures.
 
+## How It's Best Learned
+Hold a model of glyceraldehyde so the CHO and CH₂OH bonds point up and down, away from you, while the H and OH point left and right, toward you; that view flattens into the Fischer cross. Redraw the same model in wedge-dash. Then rotate the Fischer drawing 180° and then 90° in the plane, rebuild a model from each version, and test whether it superimposes on the original.
+
+## Common Misconceptions
+- A Fischer projection shows a flat molecule. (Each cross is a stereocenter seen from a fixed viewpoint: horizontal bonds come toward the viewer and vertical bonds go away.)
+- A Fischer projection can be flipped over like a sheet of paper. (Turning it over reverses which bonds point toward you, so the drawing then represents the mirror image.)
+- Any rotation in the plane of the page is allowed. (A 180° rotation keeps the configuration, but a 90° rotation turns the drawing into one of the mirror image.)
+- In wedge-dash, a wedge and a dash at the same carbon can be swapped without changing anything. (Swapping them inverts that stereocenter.)
+
 ## Questions
 
 ```yaml

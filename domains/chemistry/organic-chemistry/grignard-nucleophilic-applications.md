@@ -21,7 +21,16 @@ status: validated
 # Grignard Reagents and Carbon-Carbon Bond Formation
 
 ## Core Idea
-Grignard reagents (RMgX) are powerful nucleophiles formed from alkyl/aryl halides and magnesium. They attack electrophilic carbons in carbonyls (aldehydes, ketones, esters, CO₂) to form C-C bonds and (after aqueous workup) alcohols or carboxylic acids. Grignards also react with alkyl halides (SN2-like, for 1° halides), epoxides (ring-opening), and carbon dioxide. They cannot tolerate water, alcohols, amines, or carbonyl groups in the starting halide.
+Grignard reagents (RMgX) are powerful nucleophiles formed from alkyl/aryl halides and magnesium. They attack electrophilic carbons in carbonyls (aldehydes, ketones, esters, CO₂) to form C-C bonds and (after aqueous workup) alcohols or carboxylic acids. Grignards also open epoxides at the less hindered carbon; they couple poorly with alkyl halides unless a copper catalyst is added. They cannot tolerate water, alcohols, amines, or carbonyl groups in the starting halide.
+
+## How It's Best Learned
+Take 2-phenylbutan-2-ol and find all three Grignard routes by cutting each C–C bond to the carbinol carbon: PhMgBr with butan-2-one, CH₃MgBr with 1-phenylpropan-1-one, and CH₃CH₂MgBr with acetophenone. Explain why no ester route exists. Then compare 3-methylpentan-3-ol, whose two ethyl groups allow a route from ethyl acetate and two equivalents of CH₃CH₂MgBr.
+
+## Common Misconceptions
+- The Grignard carbon bonds to the carbonyl oxygen. (It bonds to the carbonyl carbon; the oxygen becomes a magnesium alkoxide that is protonated during workup.)
+- The aqueous acid can be present from the start. (Acid or water would protonate the Grignard reagent, so the acid workup is added only after the addition is complete.)
+- A Grignard reagent opens an epoxide at the more substituted carbon. (It attacks in an SN2-like way at the less hindered carbon.)
+- Terminal alkynes are compatible with Grignard reagents. (The alkyne C–H is acidic enough to protonate the Grignard and destroy it.)
 
 ## Questions
 

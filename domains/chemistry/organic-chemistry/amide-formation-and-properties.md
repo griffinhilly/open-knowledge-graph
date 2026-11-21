@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Amides form from nucleophilic acyl substitution of an amine on a carboxylic acid, acid chloride, or ester. The C-N bond has significant double-bond character due to resonance delocalization, restricting rotation and creating syn and anti conformers. Amides are weak nucleophiles and bases but excellent hydrogen bond donors and acceptors, making them abundant in proteins and synthetic polymers.
 
+## How It's Best Learned
+Draw both resonance structures of N-methylacetamide side by side, then box the planar six-atom amide unit and mark the partial charges on oxygen and nitrogen. Use that one drawing to explain three facts: restricted C–N rotation, the weak basicity of the nitrogen, and slow hydrolysis. Then compare two routes to the same amide: acetyl chloride plus methylamine, and acetic acid plus methylamine, noting why the second first forms a salt.
+
+## Common Misconceptions
+- Mixing a carboxylic acid with an amine at room temperature gives the amide directly. (The amine first deprotonates the acid to form an ammonium carboxylate salt; the amide then needs strong heating, a coupling reagent, or a more reactive acyl derivative such as an acid chloride.)
+- The amide nitrogen is basic like an amine nitrogen, so amides protonate on nitrogen. (The lone pair is delocalized into the carbonyl, so amides are very weak bases, and strong acids protonate them mainly on the carbonyl oxygen.)
+- The amide C–N bond rotates freely like other single bonds. (Resonance gives it partial double-bond character, so rotation has a substantial energy barrier and the amide unit stays planar.)
+- Because amides resist hydrolysis, they cannot be hydrolyzed. (Hot concentrated acid or base hydrolyzes amides, and protease enzymes cleave peptide bonds under mild conditions in cells.)
+
 ## Questions
 
 ```yaml

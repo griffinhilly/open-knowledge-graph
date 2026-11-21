@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Friedel-Crafts alkylation uses an alkyl halide and Lewis acid catalyst (AlCl₃) to alkylate aromatic rings, forming C-C bonds. The mechanism involves carbocation formation; consequently, rearrangement occurs with primary halides, and the resulting alkyl group activates the ring toward further alkylation (polyalkylation problem). Friedel-Crafts alkylation fails on strongly deactivated rings and benzene rings with certain electron-withdrawing groups.
 
+## How It's Best Learned
+List the main ways Friedel-Crafts alkylation fails, then test targets against the list: rearrangement (propylbenzene), polyalkylation (toluene from benzene and CH₃Cl), a deactivated ring (alkylating nitrobenzene), and a Lewis-basic group (alkylating aniline). For each failed target, propose a working route, such as acylation then reduction for propylbenzene, or alkylating before nitrating.
+
+## Common Misconceptions
+- Rearrangement is a problem only with primary halides. (A secondary cation can also shift to a tertiary one when a 1,2-shift is available, so any halide whose cation can reach a more stable cation is at risk.)
+- One equivalent of alkyl halide prevents polyalkylation. (The monoalkylated product is more reactive than benzene and competes for the electrophile, so a large excess of benzene is used instead.)
+- Aniline is a good substrate because –NH₂ activates the ring. (The nitrogen lone pair binds AlCl₃, using up the catalyst and turning the amino group into a strongly deactivating substituent.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Friedel-Crafts alkylation uses an alkyl halide and Lewis acid catalyst (AlCl₃)
     - "allylbenzene — formed by elimination before ring attack"
     - "No reaction — primary alkyl halides cannot form carbocations with AlCl₃"
   answer: 1
-  explanation: "The AlCl₃ generates an incipient primary carbocation from 1-chloropropane, which rapidly rearranges via a 1,2-hydride shift to the more stable secondary carbocation. That secondary carbocation is the actual electrophile that attacks benzene, giving isopropylbenzene. Primary carbocations are too unstable to persist, so rearrangement is essentially unavoidable with primary alkyl halides."
+  explanation: "The AlCl₃ generates an incipient primary carbocation from 1-chloropropane, which rapidly rearranges via a 1,2-hydride shift to the more stable secondary carbocation. That secondary carbocation is the actual electrophile that attacks benzene, giving isopropylbenzene. Primary carbocations are too unstable to persist, so rearrangement is a major pathway whenever a 1,2-shift can give a more stable cation, as it can with 1-chloropropane."
 
 - question: "Why does polyalkylation occur in Friedel-Crafts alkylation, even when benzene is the sole starting material?"
   type: multiple-choice

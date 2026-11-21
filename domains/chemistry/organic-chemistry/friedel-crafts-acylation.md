@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Friedel-Crafts acylation uses an acyl chloride (RCOCl) and Lewis acid to introduce a ketone (RCOR') to an aromatic ring. The mechanism proceeds via an acylium ion (RCO⁺) that attacks the aromatic ring. Unlike alkylation, acylation does NOT suffer from rearrangement (no secondary carbocation), and the ketone product is deactivating, preventing polyacylation. The acyl group is meta-directing, guiding subsequent electrophilic aromatic substitution.
 
+## How It's Best Learned
+Plan two syntheses that start with acylation. First, make propylbenzene: propanoyl chloride with AlCl₃, then Clemmensen or Wolff-Kishner reduction. Second, make 1-bromo-3-propylbenzene by acylating, brominating while the meta-directing acyl group is on the ring, and only then reducing. Compare with the order reversed: reducing first leaves an ortho/para-directing propyl group, and bromine goes elsewhere.
+
+## Common Misconceptions
+- Polyacylation is a problem, as polyalkylation is. (The acyl group deactivates the ring, so a second acylation does not occur under normal conditions.)
+- Clemmensen and Wolff-Kishner reductions turn the ketone into an alcohol. (They reduce the C=O all the way to CH₂; a reagent such as NaBH₄ would stop at the alcohol.)
+- The order of acylation, reduction and a second substitution does not matter. (The acyl group directs meta and an alkyl group directs ortho/para, so the order decides where the second group goes.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Friedel-Crafts acylation uses an acyl chloride (RCOCl) and Lewis acid to introdu
 - question: "The acylium ion (RCO⁺) undergoes rearrangement to a more stable carbocation before attacking the aromatic ring."
   type: true-false
   answer: false
-  explanation: "This is false. The acylium ion is resonance-stabilized: the positive charge is delocalized between carbon and oxygen (R–C≡O⁺ ↔ R–C=O⁺), making it already stabilized without needing to rearrange. Simple carbocations (primary, secondary, tertiary) can rearrange via hydride or methyl shifts to reach a lower-energy structure, but the acylium ion's resonance stabilization removes the thermodynamic incentive to rearrange. This is precisely why Friedel-Crafts acylation gives predictable carbon skeletons while alkylation often does not."
+  explanation: "This is false. The acylium ion is resonance-stabilized: the positive charge is delocalized between carbon and oxygen (R–C≡O⁺ ↔ R–C⁺=O), making it already stabilized without needing to rearrange. Simple carbocations (primary, secondary, tertiary) can rearrange via hydride or methyl shifts to reach a lower-energy structure, but the acylium ion's resonance stabilization removes the thermodynamic incentive to rearrange. This is precisely why Friedel-Crafts acylation gives predictable carbon skeletons while alkylation often does not."
 
 - question: "Friedel-Crafts acylation requires a full stoichiometric equivalent of AlCl₃, not merely a catalytic amount."
   type: true-false
@@ -61,7 +69,7 @@ Friedel-Crafts acylation uses an acyl chloride (RCOCl) and Lewis acid to introdu
 
 - question: "Explain why the acylium ion does not undergo carbocation rearrangement, whereas a simple primary carbocation does."
   type: short-answer
-  answer: "The acylium ion is resonance-stabilized: the positive charge is shared between carbon and oxygen through the π bond of the carbonyl (R–C≡O⁺ ↔ R–C=O). This delocalization makes the acylium ion thermodynamically stable without rearranging. A simple primary carbocation has no such stabilization — it is a localized, high-energy species with a strong thermodynamic driving force to rearrange (via hydride or methyl migration) to reach a lower-energy secondary or tertiary carbocation. The acylium ion's resonance removes that driving force entirely."
+  answer: "The acylium ion is resonance-stabilized: the positive charge is shared between carbon and oxygen through the π bond of the carbonyl (R–C≡O⁺ ↔ R–C⁺=O). This delocalization makes the acylium ion thermodynamically stable without rearranging. A simple primary carbocation has no such stabilization — it is a localized, high-energy species with a strong thermodynamic driving force to rearrange (via hydride or methyl migration) to reach a lower-energy secondary or tertiary carbocation. The acylium ion's resonance removes that driving force entirely."
   explanation: "The mechanism of carbocation rearrangement is driven by enthalpy: a primary carbocation rearranges because the product secondary or tertiary carbocation is significantly more stable. The acylium ion avoids this by achieving stability through a different mechanism — resonance delocalization of the positive charge onto electronegative oxygen. With no lower-energy structure available via rearrangement, the acylium ion attacks the aromatic ring with its original carbon skeleton intact, guaranteeing the expected product."
 ```
 
@@ -69,7 +77,7 @@ Friedel-Crafts acylation uses an acyl chloride (RCOCl) and Lewis acid to introdu
 
 You know from Friedel-Crafts alkylation that a Lewis acid catalyst (typically AlCl₃) activates an electrophile to attack an aromatic ring. Acylation follows the same logic but uses an **acyl chloride** (RCOCl) instead of an alkyl halide. AlCl₃ coordinates with the chlorine of the acyl chloride, generating a resonance-stabilized **acylium ion** (RC≡O⁺). This electrophile then attacks the π system of the aromatic ring through the standard electrophilic aromatic substitution mechanism: the acylium ion forms a sigma complex (arenium ion), and loss of a proton restores aromaticity, yielding an aryl ketone.
 
-The acylium ion is the reason Friedel-Crafts acylation solves two major problems that plague alkylation. First, **no carbocation rearrangement occurs**. In alkylation, primary carbocations can undergo hydride or methyl shifts to form more stable secondary or tertiary carbocations, leading to unexpected products. The acylium ion avoids this entirely because it is already stabilized by resonance — the positive charge is shared between carbon and oxygen (R–C≡O⁺ ↔ R–C=O). There is no energetic incentive to rearrange. Second, **polysubstitution does not occur**. The ketone product is an electron-withdrawing group that deactivates the ring toward further electrophilic attack, so the reaction stops cleanly after one acyl group is installed. Contrast this with alkylation, where the alkyl group activates the ring, inviting additional substitutions.
+The acylium ion is the reason Friedel-Crafts acylation solves two major problems that plague alkylation. First, **no carbocation rearrangement occurs**. In alkylation, primary carbocations can undergo hydride or methyl shifts to form more stable secondary or tertiary carbocations, leading to unexpected products. The acylium ion avoids this entirely because it is already stabilized by resonance — the positive charge is shared between carbon and oxygen (R–C≡O⁺ ↔ R–C⁺=O). There is no energetic incentive to rearrange. Second, **polysubstitution does not occur**. The ketone product is an electron-withdrawing group that deactivates the ring toward further electrophilic attack, so the reaction stops cleanly after one acyl group is installed. Contrast this with alkylation, where the alkyl group activates the ring, inviting additional substitutions.
 
 These advantages make acylation a cornerstone of aromatic synthesis. A common strategy exploits both: to attach a straight-chain alkyl group to a ring without rearrangement, you first acylate (installing the correct carbon skeleton as a ketone) and then reduce the carbonyl to a methylene group using Clemmensen reduction (Zn/Hg, HCl) or Wolff-Kishner reduction (hydrazine, KOH, heat). This two-step sequence — acylation followed by reduction — reliably delivers the product that direct alkylation would scramble.
 
