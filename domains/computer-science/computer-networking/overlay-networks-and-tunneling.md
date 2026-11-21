@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Overlay networks layer logical topologies on top of physical networks by tunneling packets from one endpoint to another through intermediate routers. A tunnel encapsulates packets from the overlay network inside packets destined to the tunnel endpoint, where they are decapsulated. Overlays enable VPNs, multicast on unicast-only networks, and experimental protocol deployments.
 
+## How It's Best Learned
+Set up a GRE tunnel between two Linux hosts or network namespaces, ping across it, and capture on the underlay interface in Wireshark. Each packet shows two IP headers: an outer one between the tunnel endpoints and an inner one between the overlay addresses. Then ping with the don't-fragment flag at growing sizes to find the largest packet the tunnel carries, and compare it with the 1500-byte link MTU.
+
+## Common Misconceptions
+- A tunnel is a separate physical or dedicated link between the two endpoints. (A tunnel is encapsulation; the outer packets cross the same shared routers and links as other traffic, routed by the underlay's normal protocols.)
+- Tunneling means the traffic is encrypted. (Plain encapsulation such as GRE or VXLAN carries the inner packet unencrypted; confidentiality requires a protocol such as IPsec that encrypts the inner packet.)
+- Transit routers read the inner header to decide where to send a tunneled packet. (Transit routers forward on the outer header; the inner header is used at the far tunnel endpoint after decapsulation.)
+- Two nodes that are neighbors in the overlay are physically close. (Overlay adjacency says nothing about physical distance; one overlay link can cross many routers and whole continents.)
+
 ## Questions
 
 ```yaml

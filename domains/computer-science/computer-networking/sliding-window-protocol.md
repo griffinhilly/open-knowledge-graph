@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A sliding window allows a sender to have multiple packets in flight without waiting for acknowledgments, improving throughput by overlapping transmission and acknowledgment. The window size controls how many unacknowledged packets can exist; it slides forward as acknowledgments arrive. Both TCP and selective repeat ARQ use sliding windows to balance throughput with reliability.
 
+## How It's Best Learned
+Draw a timeline with sender and receiver columns and a window of 4 over sequence numbers 0 to 9, sliding the window each time an ACK arrives. Then lose packet 2 and redraw the timeline twice, once for Go-Back-N and once for Selective Repeat, counting the packets each one resends. Finish by sizing the window a real link needs from its bandwidth-delay product.
+
+## Common Misconceptions
+- The window is a fixed number of packets for the whole connection. (In TCP the window is counted in bytes and changes during a connection as the receiver's free buffer and the sender's congestion window change.)
+- A bigger window always makes the transfer faster. (Throughput stops rising once the window covers the bandwidth-delay product; beyond that, the extra in-flight data mostly waits in router queues and adds delay.)
+- With Selective Repeat, the window can be as large as the sequence number space. (The window can be at most half the sequence space; a larger one lets the receiver mistake a retransmitted old packet for a new one.)
+
 ## Questions
 
 ```yaml

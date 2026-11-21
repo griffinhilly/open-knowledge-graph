@@ -22,18 +22,27 @@ status: validated
 ## Core Idea
 Packet switching divides data into small packets that are independently routed across shared network links, while circuit switching establishes a dedicated end-to-end path before communication begins. Packet switching provides better utilization of shared resources and fault tolerance but introduces latency variability; circuit switching guarantees bandwidth but wastes resources if no data is being sent. Most modern networks use packet switching.
 
+## How It's Best Learned
+Work the classic sizing example: a 1 Mbps link, with users who send at 100 kbps when active and are active 10% of the time. Circuit switching admits 10 users. With packet switching, 35 users overload the link only when 11 or more are active at once, which a binomial calculation puts at about 0.0004.
+
+## Common Misconceptions
+- Circuit switching needs a physical wire running end to end for each call. (A circuit can be a reserved time slot or frequency band on shared trunk links, as in TDM and FDM; what makes it a circuit is the reservation held for the whole session.)
+- All packets of one message follow the same path through a packet-switched network. (Each packet can be forwarded independently, so packets of one message may take different routes and arrive out of order.)
+- Statistical multiplexing gives each user a guaranteed share of the link. (Capacity is shared on demand with no reservation; when many users send at once, packets queue and some can be dropped.)
+- Packet switching is more efficient in every situation. (For a source that sends at a steady rate for the whole session, a reserved circuit wastes little capacity and avoids per-packet headers and queuing jitter.)
+
 ## Questions
 
 ```yaml
-- question: "100 users share a 1 Gbps packet-switched link. Each user can burst at 10 Mbps but is only actively transmitting 10% of the time. A network engineer claims this configuration works well in practice. What is the core reason?"
+- question: "200 users share a 1 Gbps packet-switched link. Each user can burst at 10 Mbps but is only actively transmitting 10% of the time. A network engineer claims this configuration works well in practice. What is the core reason?"
   type: multiple-choice
   options:
     - "Each user is allocated a guaranteed 10 Mbps slice of the 1 Gbps link at all times"
-    - "Statistical multiplexing: because users are bursty and mostly idle, the probability that all 100 burst simultaneously is very low, so shared capacity suffices on average"
+    - "Statistical multiplexing: because users are bursty and mostly idle, the probability that more than 100 of the 200 burst simultaneously is very low, so shared capacity suffices on average"
     - "Packet switching compresses data, reducing the effective bandwidth required per user"
     - "Routers distribute bandwidth perfectly equally so each user always gets exactly 10 Mbps"
   answer: 1
-  explanation: "This is the fundamental efficiency argument for packet switching. If the link were circuit-switched, serving 100 users at 10 Mbps each would require 1 Gbps — exactly the link capacity — and idle time would be wasted. Packet switching uses statistical multiplexing: since real traffic is bursty and users are idle most of the time, the network can serve far more users than its dedicated capacity would suggest. When users don't all burst at once (which is statistically typical), everyone gets what they need. The cost of this efficiency is that when many users burst simultaneously, they experience queuing delays — variable latency is the price of statistical sharing."
+  explanation: "This is the fundamental efficiency argument for packet switching. If the link were circuit-switched, it could admit only 100 users at 10 Mbps each, and each reserved 10 Mbps would sit idle 90% of the time. Packet switching uses statistical multiplexing: since real traffic is bursty and users are idle most of the time, the network can serve far more users than its dedicated capacity would suggest. When no more than 100 users burst at once (about 20 are active on average), everyone gets what they need. The cost of this efficiency is that when many users burst simultaneously, they experience queuing delays — variable latency is the price of statistical sharing."
 
 - question: "A surgeon is performing a remote operation over a network, relying on robotic arm feedback with a hard real-time requirement of sub-5ms round-trip latency at all times. Which switching approach better serves this use case?"
   type: multiple-choice
@@ -67,6 +76,6 @@ Think of the difference between a phone call and sending a letter. In a traditio
 
 **Packet switching** takes a fundamentally different approach. Instead of reserving a path, it breaks your data into small, self-contained **packets**, each labeled with a source address, destination address, and sequence number. These packets are tossed into the network independently, and each router along the way makes its own forwarding decision about where to send each packet next. Two packets from the same message might travel completely different routes and arrive out of order — the receiving end reassembles them using the sequence numbers. This is how the internet works, and it is the design you studied in network fundamentals.
 
-The core tradeoff comes down to resource utilization versus predictability. Circuit switching guarantees a fixed amount of bandwidth for the entire session, which means consistent latency and no contention — ideal for real-time voice. But if you pause mid-conversation, the circuit sits idle while still consuming network capacity that no one else can use. Packet switching shares links among many users simultaneously through **statistical multiplexing**: since most connections are bursty (active in short bursts, idle most of the time), the network can serve far more users than it has dedicated capacity for. A 1 Gbps link shared among 100 users who each burst at 10 Mbps works well because they rarely all burst at once.
+The core tradeoff comes down to resource utilization versus predictability. Circuit switching guarantees a fixed amount of bandwidth for the entire session, which means consistent latency and no contention — ideal for real-time voice. But if you pause mid-conversation, the circuit sits idle while still consuming network capacity that no one else can use. Packet switching shares links among many users simultaneously through **statistical multiplexing**: since most connections are bursty (active in short bursts, idle most of the time), the network can serve far more users than it has dedicated capacity for. A 1 Gbps link shared among 200 users who each burst at 10 Mbps and are active 10% of the time works well because more than 100 of them almost never burst at once.
 
 The cost of this efficiency is **variable latency**. Packets may queue behind other packets at congested routers, introducing delays that fluctuate depending on network load. This is why video calls sometimes stutter — the underlying packet-switched network cannot guarantee the constant timing that circuit switching provides. Modern networks address this with quality-of-service mechanisms and buffering, but the fundamental tradeoff remains: packet switching wins on efficiency and resilience (if one path fails, packets reroute around it), while circuit switching wins on guaranteed performance. The internet's dominance proves that for most applications, the efficiency gains of packet switching far outweigh the cost of managing variable delay.

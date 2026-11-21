@@ -25,7 +25,15 @@ status: validated
 # Network Switching and Switching Tables
 
 ## Core Idea
-A network switch is a Layer 2 device that forwards frames based on destination MAC addresses using a MAC address table. Switches learn MAC addresses by observing source addresses in arriving frames, then forward frames destined for known addresses directly to the appropriate port, reducing collision domains and improving bandwidth utilization.
+A network switch is a Layer 2 device that forwards frames based on destination MAC addresses using a MAC address table. Switches learn MAC addresses by observing source addresses in arriving frames, then forward frames destined for known addresses directly to the appropriate port, giving each port its own collision domain and improving bandwidth utilization.
+
+## How It's Best Learned
+Fill in a MAC table by hand. Draw a four-port switch with hosts A, B, C and D and an empty table, then process three frames in order: A to B, B to A, C to A. For each frame, record what the switch learns and whether it floods or forwards. A network simulator or a Linux bridge (`bridge fdb show`) lets you watch the same steps on a live table.
+
+## Common Misconceptions
+- A switch learns where a device is from the destination address of frames sent to it. (Learning uses the source MAC address and the port the frame arrived on; the destination address is used to look up where to send the frame.)
+- A switch keeps broadcasts from reaching every device. (Broadcast frames are flooded out every port in the same VLAN, so a switched LAN is still one broadcast domain; routers or VLANs divide it.)
+- A switch forwards frames by reading their IP addresses. (A Layer 2 switch forwards on the destination MAC address in the Ethernet header; IP addresses matter to routers, and to Layer 3 switches when they route.)
 
 ## Questions
 

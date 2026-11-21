@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Route aggregation combines multiple routing table entries with consecutive CIDR blocks into a single entry with a shorter prefix, reducing routing table size. For example, 192.168.0.0/24 and 192.168.1.0/24 can be aggregated as 192.168.0.0/23. Aggregation is essential for scaling the Internet; without it, routing tables would contain billions of entries.
 
+## How It's Best Learned
+Write the third octet of each network in binary, line the rows up, and count the leading bits they all share. For 10.1.0.0/24 through 10.1.3.0/24 the shared prefix is 22 bits, giving 10.1.0.0/22. Repeat with 10.1.1.0/24 and 10.1.2.0/24: the shared prefix is again /22, but that block also covers two networks you do not hold.
+
+## Common Misconceptions
+- Any run of consecutive networks can be summarized as one prefix. (The block must also contain a power-of-two number of networks and start on a boundary that matches its size; 10.1.1.0/24 and 10.1.2.0/24 are consecutive, but no single /23 covers just those two.)
+- A shorter prefix describes a smaller network. (Fewer prefix bits leave more host bits, so a /22 covers four times as many addresses as a /24.)
+- Once routes are aggregated, the specific routes are no longer needed anywhere. (Routers inside the network still use the specific routes to deliver traffic; the aggregate is what gets advertised outward, and a router holding both picks the more specific one.)
+- Aggregation loses no information. (A summary hides which parts of the block are reachable, so if one covered subnet fails, the aggregate can keep attracting traffic that is then dropped.)
+
 ## Questions
 
 ```yaml

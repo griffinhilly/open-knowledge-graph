@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 TCP connections are established via a three-way handshake: the client sends SYN, the server responds with SYN-ACK, and the client replies with ACK. This exchange initializes sequence numbers and ensures both sides are ready to communicate, preventing connection issues due to stale segments from past connections.
 
+## How It's Best Learned
+Capture a connection to a website in Wireshark and inspect its first three segments: SYN, SYN-ACK, ACK. Turn off relative sequence numbers to see the real initial sequence numbers, and check that each ACK number equals the other side's ISN plus one. Then try a port where nothing is listening and find the RST the host sends back (a firewall may drop the SYN instead).
+
+## Common Misconceptions
+- Each side's sequence numbers start at 0. (Each side picks a hard-to-guess initial sequence number; Wireshark shows relative numbers starting at 0 by default, which hides the real values.)
+- An ACK number of ISN + 1 means one byte of data was received. (The SYN flag itself uses up one sequence number, so the reply to a SYN acknowledges ISN + 1 even though no data was sent.)
+- Once the server sends its SYN-ACK, the connection is set up on the server's side. (The server waits in SYN-RECEIVED until the final ACK arrives; a SYN flood works by filling the server with these half-open connections.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ TCP connections are established via a three-way handshake: the client sends SYN,
 - question: "TCP uses a three-way handshake (rather than two) primarily because it is a full-duplex protocol and each direction of communication requires a separate setup phase."
   type: true-false
   answer: false
-  explanation: "The three-way handshake is not fundamentally about full-duplex operation — it is about mutual acknowledgment of initial sequence numbers. Each side must both propose an ISN and receive confirmation that the other side received it. This requires a minimum of three messages regardless of duplex operation. A two-way handshake would fail even for unidirectional communication because the initiating side would have no confirmation its SYN was received. Connection teardown (the four-way FIN exchange) is the mechanism that separately closes each direction of data flow."
+  explanation: "The three-way handshake is not fundamentally about full-duplex operation — it is about mutual acknowledgment of initial sequence numbers. Each side must both propose an ISN and receive confirmation that the other side received it. This requires a minimum of three messages regardless of duplex operation. A two-way handshake would fail even for unidirectional communication because the responding side would have no confirmation that the SYN came from a live client rather than a delayed duplicate from an old connection. Connection teardown (the four-way FIN exchange) is the mechanism that separately closes each direction of data flow."
 
 - question: "Why must TCP's connection setup use exactly three messages rather than two? What would go wrong with a two-way handshake?"
   type: short-answer

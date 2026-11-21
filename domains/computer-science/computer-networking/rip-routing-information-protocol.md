@@ -67,6 +67,7 @@ RIP converges very slowly due to counting to infinity; split-horizon and poison 
 - question: "Explain why hop count is a poor routing metric and describe a specific network scenario where RIP would choose a significantly worse path than a bandwidth-aware routing protocol. What fundamental information is hop count unable to capture?"
   type: short-answer
   answer: "Hop count treats every link as identical, assigning a cost of 1 regardless of bandwidth, latency, reliability, or load. It cannot distinguish a 1 Gbps fiber link from a 56 Kbps dial-up connection. A concrete scenario: a path through three gigabit links (3 hops) vs. a path through two dial-up modems (2 hops) — RIP selects the dial-up path because it has fewer hops, even though the gigabit path delivers orders of magnitude more throughput. OSPF avoids this by using link cost inversely proportional to bandwidth, so high-capacity links are strongly preferred. The fundamental limitation is that hop count conflates topological distance (number of routers traversed) with actual transmission quality."
+  explanation: "RIP adds a cost of 1 for each router crossed, so its metric measures only how many routers lie on a path. Link bandwidth, delay and load never enter the calculation, which lets a short path over slow links beat a longer path over fast ones. OSPF by default sets each link's cost from its bandwidth, so in the same topology it prefers the high-capacity path."
 ```
 
 ## Explainer

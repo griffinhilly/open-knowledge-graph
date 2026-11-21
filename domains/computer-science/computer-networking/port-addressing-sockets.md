@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Ports are 16-bit identifiers that allow multiple applications to use the same transport protocol on a single host. A socket is an endpoint of a network connection, identified by a tuple (IP, protocol, port). Well-known ports (0–1023) are assigned to standard services; ephemeral ports (49152–65535) are assigned dynamically to clients.
 
+## How It's Best Learned
+Open two connections to the same server at once, for example by running `nc example.com 80` in two terminals, then list them with `ss -tan` (Linux) or `netstat -an` (Windows). Both rows show the same remote address and port 80 but different local ports, which is the four-tuple keeping them apart. Then start two listeners on one port and read the error the second one gets.
+
+## Common Misconceptions
+- A server port can serve only one client at a time. (Connections are told apart by the full four-tuple, so thousands of clients can be connected to one server port at once.)
+- A port number identifies a particular program. (A port identifies an endpoint that some process has bound; a program can listen on any free port it has permission to bind, and traffic on port 80 need not be HTTP.)
+- TCP port 53 and UDP port 53 are the same port. (TCP and UDP have separate port spaces, so a TCP socket and a UDP socket can each bind port 53 independently; DNS uses both.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Sockets are the primary API for network programming. TCP servers use socket(), bind(), listen(), and accept() to receive connections; clients use socket() and connect(). UDP uses sendto() and recvfrom(). Understanding socket semantics is essential for building networked applications.
 
+## How It's Best Learned
+Write a TCP echo server and client with Python's `socket` module and run them in two terminals. Print a line before and after each call (bind, listen, accept, recv) to see where the server blocks. Then connect a second client while the first is still open, watch its messages go unanswered, and fix the stall by handling each accepted socket in its own thread.
+
+## Common Misconceptions
+- One send() on one side matches one recv() on the other. (TCP delivers a byte stream with no message boundaries, so one send can arrive across several recv calls, or several sends can arrive in one.)
+- When send() returns, the data has reached the other host. (A successful send means the kernel accepted the data into its send buffer; delivery happens later, and send can accept fewer bytes than requested.)
+- A recv() that returns 0 means no data has arrived yet. (On a TCP socket, a return of 0 means the peer has closed its side of the connection; a blocking recv waits when no data is available.)
+
 ## Questions
 
 ```yaml

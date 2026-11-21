@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 SDN decouples the control plane (routing decisions) from the data plane (packet forwarding) by centralizing control in a logically centralized controller. Switches become simple forwarding devices following controller-installed rules, enabling dynamic network reconfiguration and simplified management. OpenFlow is the most widely deployed protocol for controller-switch communication.
 
+## How It's Best Learned
+In Mininet, build a network of two hosts and one switch with a learning-switch controller, then ping between the hosts. Dump the switch's flow table before and after the ping to watch the controller install match-action rules in response to the first packets. Then add one rule that drops traffic from a single host, and compare that step with logging into each switch to change its configuration.
+
+## Common Misconceptions
+- In SDN, every packet goes to the controller for a decision. (Switches forward packets that match installed rules on their own; in a reactive setup the controller sees mainly the first packets of a new flow, and rules can also be installed in advance.)
+- A logically centralized controller is one physical server. (Production controllers usually run as a cluster of replicated instances that present one logical view; "centralized" describes the control logic, not the hardware.)
+- SDN and OpenFlow are the same thing. (OpenFlow is one southbound protocol for programming switches; SDN is the architecture of separating and centralizing the control plane, which can use other interfaces such as P4Runtime.)
+- If the controller goes down, the network stops forwarding traffic. (Switches keep forwarding traffic that matches rules they already hold; what stops is the handling of new flows and policy changes.)
+
 ## Questions
 
 ```yaml

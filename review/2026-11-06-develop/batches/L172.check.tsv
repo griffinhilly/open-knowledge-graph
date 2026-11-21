@@ -1,0 +1,86 @@
+domains/mathematics/methods-of-proof/binary-relations.md	how	4	0	ok
+domains/mathematics/methods-of-proof/binary-relations.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/cardinality-and-countability-methods-of-proof.md	how	4	0	ok	replace-with-5-or-4 rule avoids 0 and 9, consistent with bullet 3
+domains/mathematics/methods-of-proof/cardinality-and-countability-methods-of-proof.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/cardinality-and-countability-methods-of-proof.md	old:Explainer	2	2	fixed	writer flag 8: "ℵ₀ < c < P(c)" mixed a cardinal with a set, now "|P(ℝ)|" (matches q:3); garbled "an odd natural number corresponds bijectively to every natural number" now "the odd natural numbers correspond bijectively to the natural numbers"
+domains/mathematics/methods-of-proof/cardinality-and-countability-methods-of-proof.md	old:Core Idea	1	0	ok	note only: "countable if same cardinality as ℕ" is the countably-infinite sense; many texts also count finite sets; convention-dependent, left. Explainer and q:1 "changing it" omit the 0/9 caveat; the new bullet now covers it; left
+domains/mathematics/methods-of-proof/cartesian-product.md	how	3	0	ok
+domains/mathematics/methods-of-proof/cartesian-product.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/cartesian-products-relations.md	how	4	0	ok	16 subsets and 4 functions checked
+domains/mathematics/methods-of-proof/cartesian-products-relations.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/cartesian-products-relations.md	old:q:3:explanation	1	1	fixed	writer flag 7: "different sets whenever A ≠ B" false when one set is empty; now "whenever A ≠ B and neither set is empty"
+domains/mathematics/methods-of-proof/conditional-and-biconditional-statements.md	how	3	0	ok	n = 6 breaks converse and inverse, checked
+domains/mathematics/methods-of-proof/conditional-and-biconditional-statements.md	mis	8	0	ok
+domains/mathematics/methods-of-proof/counterexamples-and-disproofs.md	how	4	0	ok	1681 = 41² and a = 6, b = 2, c = 3 checked
+domains/mathematics/methods-of-proof/counterexamples-and-disproofs.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/counterexamples-and-disproofs.md	old:q:2:question	1	1	fixed	writer flag 1: "Most prime numbers are odd" is true and 2 does not refute it; explanation treats it as universal; now "All prime numbers are odd"; key unchanged
+domains/mathematics/methods-of-proof/counterexamples-and-disproofs.md	old:Explainer	1	0	ok	note only (writer flag 17): "all differentiable functions are continuous" is the converse, not a domain restriction; muddled example but each statement is true; left
+domains/mathematics/methods-of-proof/de-morgans-laws.md	how	3	0	ok	test values −1, 3, 7 checked
+domains/mathematics/methods-of-proof/de-morgans-laws.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/equivalence-relations.md	how	4	0	ok
+domains/mathematics/methods-of-proof/equivalence-relations.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/equivalence-relations.md	old:q:1:explanation	1	1	fixed	writer flag 12: "Transitivity alone produces a strict partial order" false (≤ is transitive and not strict); now "'Less than' is irreflexive and transitive, which makes it a strict partial order"
+domains/mathematics/methods-of-proof/equivalence-relations.md	old:Explainer	1	0	ok	note only (writer flag 12): "Admiration ... may be symmetric" is a weak, hedged example; not false; left
+domains/mathematics/methods-of-proof/existence-and-uniqueness-proofs.md	how	4	0	ok
+domains/mathematics/methods-of-proof/existence-and-uniqueness-proofs.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/existence-and-uniqueness-proofs.md	old:Explainer	1	1	fixed	writer flag 11: "additive identity in any group" with e · e′ notation; groups need not be additive; now "identity element of any group"
+domains/mathematics/methods-of-proof/existence-proofs.md	how	3	0	ok	9² = 81 checked
+domains/mathematics/methods-of-proof/existence-proofs.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/function-composition-and-inverses.md	how	4	0	ok	2x + 1 vs 2x + 2 checked
+domains/mathematics/methods-of-proof/function-composition-and-inverses.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/functions-domain-codomain-range.md	how	3	0	ok
+domains/mathematics/methods-of-proof/functions-domain-codomain-range.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/injective-surjective-bijective-functions.md	how	4	0	ok
+domains/mathematics/methods-of-proof/injective-surjective-bijective-functions.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/injective-surjective-bijective-functions.md	old:Core Idea	1	1	fixed	writer flag 5: garbled "every element of the codomain is the range"; now "is in the range"
+domains/mathematics/methods-of-proof/injective-surjective-bijective-functions.md	old:q:1:explanation	1	1	fixed	writer flag 14: Cantor pairing function's inverse has a closed form (floor and square root); removed the "(e.g., Cantor's pairing function)" example; rest of sentence true
+domains/mathematics/methods-of-proof/injective-surjective-bijective-functions.md	old:q:3:question	1	1	fixed	"is impractical" made the true-false claim vague; explanation addresses possibility; now "is impossible"; key unchanged
+domains/mathematics/methods-of-proof/injective-surjective-bijective.md	how	5	0	ok	all four ℕ → ℕ maps placed correctly; n ↦ n + 1 onto {1, 2, 3, ...} becomes bijective
+domains/mathematics/methods-of-proof/injective-surjective-bijective.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/logical-equivalences.md	how	3	0	ok
+domains/mathematics/methods-of-proof/logical-equivalences.md	mis	8	0	ok
+domains/mathematics/methods-of-proof/mathematical-induction.md	how	3	0	ok
+domains/mathematics/methods-of-proof/mathematical-induction.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/mathematical-induction.md	old:q:2:explanation	1	0	ok	note only (writer flag 10): horses example shows a flawed step, not a missing base case; explanation admits this; weak support, not false; left
+domains/mathematics/methods-of-proof/negation-of-quantified-statements.md	how	3	0	ok
+domains/mathematics/methods-of-proof/negation-of-quantified-statements.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/negation-of-quantified-statements.md	old:q:0:explanation	1	1	fixed	"swapping the quantifier AND over-negating ... only one x fails" misdescribed option A (∀x ¬P keeps ∀) and said "only one" for "at least one"; now "keeping the universal quantifier and negating the predicate ... at least one x fails"
+domains/mathematics/methods-of-proof/partial-orders-relations.md	how	4	0	ok
+domains/mathematics/methods-of-proof/partial-orders-relations.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/partial-orders.md	how	3	0	ok
+domains/mathematics/methods-of-proof/partial-orders.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/partial-orders.md	old:Explainer	1	1	fixed	writer flag 15: total order "which is the special case ≤ on ℝ"; ≤ on ℝ is one example; now "≤ on ℝ is one example"
+domains/mathematics/methods-of-proof/predicates-and-quantifiers.md	how	3	0	ok
+domains/mathematics/methods-of-proof/predicates-and-quantifiers.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/proof-by-cases-exhaustion.md	how	4	0	ok	n³ − n = (n − 1)n(n + 1) checked
+domains/mathematics/methods-of-proof/proof-by-cases-exhaustion.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/proof-by-cases-exhaustion.md	old:Core Idea	1	1	fixed	writer flag 4: "exhaustive, non-overlapping cases" contradicts q:2 (overlap allowed, which is true); now "exhaustive cases (usually non-overlapping, though overlap is allowed)"
+domains/mathematics/methods-of-proof/proof-by-cases-exhaustion.md	old:q:1:options	1	1	fixed	writer flag 4: keyed option required "non-overlapping", which its own explanation calls unnecessary; now "The cases must together cover every element of the domain"; key unchanged. Explainer para 1 still says intersections are empty but para 2 qualifies it; left
+domains/mathematics/methods-of-proof/proof-by-contradiction.md	how	3	0	ok
+domains/mathematics/methods-of-proof/proof-by-contradiction.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/proof-by-contradiction.md	old:q:0:explanation	1	1	fixed	writer flag 6: assuming only ¬B "proves something weaker or creates a circular argument" is false (a contradiction from ¬B alone proves B, which is stronger); now says it throws away hypothesis A, which the argument usually needs
+domains/mathematics/methods-of-proof/proof-by-contradiction.md	old:q:4:answer	1	1	fixed	writer flag 6: same "weaker result" error and "contradictions might depend on the absence of A" (¬A was never assumed); now "may not establish" plus "full negation is A ∧ ¬B; assuming only not-B throws away A"
+domains/mathematics/methods-of-proof/proof-by-contradiction.md	old:q:3:explanation	1	0	ok	note only (writer flag 6): calls the √2 proof "non-constructive"; proving a negation by contradiction is constructively valid; the file uses the word loosely throughout (Explainer too); left
+domains/mathematics/methods-of-proof/proof-by-contrapositive.md	how	3	0	ok
+domains/mathematics/methods-of-proof/proof-by-contrapositive.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/proof-structure-and-terminology.md	how	2	0	ok
+domains/mathematics/methods-of-proof/proof-structure-and-terminology.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/proof-structure-and-terminology.md	old:q:3:explanation	1	1	fixed	writer flag 2: "Assuming Q and deriving P is ... contrapositive (where you prove ¬P → ¬Q)" is wrong twice (that is the converse; ¬P → ¬Q is the inverse); now "proves the converse Q → P ... (the contrapositive is ¬Q → ¬P)"
+domains/mathematics/methods-of-proof/proof-structure-terminology.md	how	3	0	ok
+domains/mathematics/methods-of-proof/proof-structure-terminology.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/set-fundamentals.md	how	3	0	ok
+domains/mathematics/methods-of-proof/set-fundamentals.md	mis	8	0	ok
+domains/mathematics/methods-of-proof/set-fundamentals.md	old:q:0:explanation	1	1	fixed	writer flag 13: "proper subset would require A to have fewer elements than B" false for infinite sets; now "would require B to contain an element not in A"
+domains/mathematics/methods-of-proof/set-operations-union-intersection-complement.md	how	3	0	ok
+domains/mathematics/methods-of-proof/set-operations-union-intersection-complement.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/set-operations-union-intersection-complement.md	old:q:0:explanation	1	1	fixed	writer flag 3: description of option A's error was reversed (it does complement A and B; it fails to flip ∪ to ∩); now says so
+domains/mathematics/methods-of-proof/set-operations-union-intersection-complement.md	old:q:3:question	1	1	fixed	writer flag 9: "typically" made the false key debatable; removed; key unchanged
+domains/mathematics/methods-of-proof/set-operations.md	how	3	0	ok	(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ = {7, 8} checked
+domains/mathematics/methods-of-proof/set-operations.md	mis	6	0	ok	4 + 4 − 2 = 6 checked against the How example
+domains/mathematics/methods-of-proof/set-operations.md	old:q:1:question	1	1	fixed	writer flag 9: "usually" made the false key debatable; removed; key unchanged
+domains/mathematics/methods-of-proof/set-theory-basics.md	how	3	0	ok
+domains/mathematics/methods-of-proof/set-theory-basics.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/set-theory-basics.md	old:q:2:explanation	1	1	fixed	writer flag 13: "A ⊂ B requires A to be strictly smaller" false for infinite sets; now "requires B to have at least one element that A lacks"
+domains/mathematics/methods-of-proof/statements-and-logical-connectives.md	how	3	0	ok
+domains/mathematics/methods-of-proof/statements-and-logical-connectives.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/statements-and-logical-connectives.md	old:Explainer	1	0	ok	note only (writer flag 16): uses "x > 5" as statement P although it is a predicate under the Core Idea (and the new How); illustrates negation correctly; left. q:2 wording "not implied" is garbled but key is right; left

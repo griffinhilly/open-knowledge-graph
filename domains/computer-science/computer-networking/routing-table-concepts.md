@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A routing table maps destination addresses to outgoing interfaces and next-hop addresses. Routers use longest-prefix matching to find the most specific route for each packet destination. Efficient routing table lookup requires data structures like tries or hash tables to handle millions of routes at line-rate speeds.
 
+## How It's Best Learned
+Print a real routing table with `ip route` (Linux), `route print` (Windows) or `netstat -rn` (macOS) and find the default route, the directly connected subnet and the gateway. Then write a small table by hand, such as 0.0.0.0/0, 10.0.0.0/8 and 10.1.2.0/24, and pick the next hop for several destinations by longest-prefix match. Check each pick by writing the addresses in binary.
+
+## Common Misconceptions
+- A router picks whichever matching route has the best metric. (Prefix length is compared first; administrative distance and metric only break ties between routes to the same prefix.)
+- A routing table stores the full path to each destination. (An entry holds the next hop and outgoing interface; each router along the way does its own lookup.)
+- When no entry matches, the router asks its neighbors where to send the packet. (With no match and no default route, the router drops the packet and usually sends an ICMP destination-unreachable message back to the source.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ A routing table maps destination addresses to outgoing interfaces and next-hop a
     - "Both routes are used — the router load-balances across both"
     - "The default route, since neither entry is an exact match for 10.10.5.3"
   answer: 1
-  explanation: "Longest-prefix match always takes priority over metric comparison. Both entries match 10.10.5.3 (/8 covers all 10.x.x.x, /16 covers 10.10.x.x), but the /16 is more specific. The router selects the longest prefix regardless of metric — metrics only matter when comparing routes of the same prefix length from different sources. Option A is the classic misconception: students often apply metrics as the primary decision criterion, but prefix length takes absolute priority."
+  explanation: "Longest-prefix match always takes priority over metric comparison. Both entries match 10.10.5.3 (/8 covers all 10.x.x.x, /16 covers 10.10.x.x), but the /16 is more specific. The router selects the longest prefix regardless of metric — metrics only matter when comparing routes to the same prefix learned by the same routing protocol (administrative distance decides between different sources). Option A is the classic misconception: students often apply metrics as the primary decision criterion, but prefix length takes absolute priority."
 
 - question: "What is the role of the default route (0.0.0.0/0) in a routing table?"
   type: multiple-choice
@@ -49,7 +57,7 @@ A routing table maps destination addresses to outgoing interfaces and next-hop a
 - question: "A router generally selects the route with the lowest metric when multiple entries match a destination address."
   type: true-false
   answer: false
-  explanation: "False — the primary selection criterion is prefix length (specificity), not metric. The router first applies longest-prefix match: among all entries whose network address and mask match the destination, it selects the one with the most bits matching. Metrics are only consulted to break ties among routes with equal prefix lengths from different sources. A route with a higher metric but a longer prefix will always win over a shorter-prefix route with a lower metric."
+  explanation: "False — the primary selection criterion is prefix length (specificity), not metric. The router first applies longest-prefix match: among all entries whose network address and mask match the destination, it selects the one with the most bits matching. Metrics are only consulted to break ties among routes to the same prefix learned by the same routing protocol; administrative distance decides between routes from different sources. A route with a higher metric but a longer prefix will always win over a shorter-prefix route with a lower metric."
 
 - question: "Directly connected routes are automatically added to a routing table when a router interface is configured with an IP address."
   type: true-false

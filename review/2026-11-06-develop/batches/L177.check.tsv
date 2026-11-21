@@ -1,0 +1,46 @@
+domains/computer-science/computer-networking/overlay-networks-and-tunneling.md	how	3	0	ok
+domains/computer-science/computer-networking/overlay-networks-and-tunneling.md	mis	8	0	ok
+domains/computer-science/computer-networking/packet-switching-circuit-switching.md	how	3	0	ok	Kurose-Ross sizing example checked: 10 circuits; overload needs 11+ of 35 active; P ≈ 0.0004
+domains/computer-science/computer-networking/packet-switching-circuit-switching.md	mis	8	0	ok
+domains/computer-science/computer-networking/packet-switching-circuit-switching.md	old:q:0	1	1	fixed	writer flag 1: 100 users x 10 Mbps = 1 Gbps equals link capacity, so the example showed no multiplexing gain and option B's reason was not the reason it works; changed to 200 users (stem, option B, explanation: circuit switching admits only 100; ~20 active on average)
+domains/computer-science/computer-networking/packet-switching-circuit-switching.md	old:ex	1	1	fixed	same flaw in Explainer ("100 users ... rarely all burst at once"); now 200 users active 10% of the time, more than 100 almost never burst at once
+domains/computer-science/computer-networking/packet-switching-circuit-switching.md	old:ex	1	0	noted	writer flag 2: "each labeled with ... sequence number" and Q2 "reassembles using sequence numbers" blur layers (IP has no sequence number; TCP's segment header carries it inside the packet). A simplification, not certainly false. Not edited.
+domains/computer-science/computer-networking/port-addressing-sockets.md	how	3	0	ok
+domains/computer-science/computer-networking/port-addressing-sockets.md	mis	6	1	fixed	bullet 2 "a program can listen on any free port" overstated (Unix needs privilege for ports below 1024); now "any free port it has permission to bind"
+domains/computer-science/computer-networking/port-addressing-sockets.md	old:core	1	0	noted	writer flag 9: ephemeral range 49152–65535 is IANA's dynamic range; OS defaults differ (Linux 32768–60999). Q3 hedges with "typically"; Core Idea and Explainer state it flatly. Not edited.
+domains/computer-science/computer-networking/qos-quality-of-service.md	how	3	0	ok
+domains/computer-science/computer-networking/qos-quality-of-service.md	mis	8	0	ok
+domains/computer-science/computer-networking/rip-routing-information-protocol.md	q:4:explanation	1	0	ok	OSPF bandwidth-derived default cost is a vendor default (Cisco, Juniper, FRR), not RFC 2328; acceptable as stated
+domains/computer-science/computer-networking/route-aggregation-supernetting.md	how	3	0	ok	binary checked: 0-3 share 22 bits; 1 and 2 share 6 bits of the third octet, so /22 also covers .0 and .3
+domains/computer-science/computer-networking/route-aggregation-supernetting.md	mis	8	0	ok
+domains/computer-science/computer-networking/route-aggregation-supernetting.md	old:core	1	0	noted	writer flag 6: "billions of entries" without aggregation is likely overstated for IPv4 (~16.7M /24 blocks); Q2 explanation repeats it. Counterfactual, not certainly false. Not edited.
+domains/computer-science/computer-networking/route-aggregation-supernetting.md	old:q:3:explanation	1	0	noted	writer flag 7: "bit 23 is 0 in the third octet" is right under 0-indexed bit numbering (bit 24 if 1-indexed); ambiguous rather than wrong. "Third octet is even" would be clearer. Not edited.
+domains/computer-science/computer-networking/routing-table-concepts.md	how	2	0	ok
+domains/computer-science/computer-networking/routing-table-concepts.md	mis	6	0	ok
+domains/computer-science/computer-networking/routing-table-concepts.md	old:q:0:explanation	1	1	fixed	writer flag 8: said metrics compare routes "from different sources"; different sources are compared by administrative distance, metric compares routes from the same protocol. Corrected
+domains/computer-science/computer-networking/routing-table-concepts.md	old:q:2:explanation	1	1	fixed	writer flag 8: same error ("ties among routes ... from different sources"); corrected to same prefix, same protocol, with AD between sources
+domains/computer-science/computer-networking/sliding-window-protocol.md	how	2	0	ok
+domains/computer-science/computer-networking/sliding-window-protocol.md	mis	6	0	ok
+domains/computer-science/computer-networking/socket-programming-basics.md	how	3	0	ok
+domains/computer-science/computer-networking/socket-programming-basics.md	mis	6	0	ok
+domains/computer-science/computer-networking/software-defined-networking.md	how	2	0	ok
+domains/computer-science/computer-networking/software-defined-networking.md	mis	8	0	ok
+domains/computer-science/computer-networking/software-defined-networking.md	old:ex	1	0	noted	writer flag 13: "made SDN the dominant architecture for modern large-scale networks" is strong outside hyperscale data centers and WANs. Judgment call. Not edited.
+domains/computer-science/computer-networking/switching-basics.md	how	2	0	ok	trace A>B flood, B>A forward, C>A forward
+domains/computer-science/computer-networking/switching-basics.md	mis	6	0	ok
+domains/computer-science/computer-networking/switching-basics.md	old:core	1	1	fixed	writer flag 12: "reducing collision domains" reads as fewer domains; a switch creates one per port. Now "giving each port its own collision domain"
+domains/computer-science/computer-networking/tcp-connection-establishment.md	how	3	0	ok
+domains/computer-science/computer-networking/tcp-connection-establishment.md	mis	6	0	ok
+domains/computer-science/computer-networking/tcp-connection-establishment.md	old:q:3:explanation	1	1	fixed	writer flag 5: claimed the initiator gets no confirmation its SYN arrived; it gets the SYN-ACK. The responder lacks proof the SYN is fresh rather than a delayed duplicate. Corrected
+domains/computer-science/computer-networking/traffic-shaping-and-policing.md	how	3	0	ok	token bucket trace checked: 5 at t=0, then 1,2,3,4,5 ms; policer passes 5, drops 5
+domains/computer-science/computer-networking/traffic-shaping-and-policing.md	mis	6	0	ok
+domains/computer-science/computer-networking/traffic-shaping-and-policing.md	old:core	1	0	noted	writer flag 10: "without discarding them" / "no packets are lost" / Q2 true idealize the shaper (finite queues do drop under sustained excess). Standard textbook framing. Not edited.
+domains/computer-science/computer-networking/vpn-virtual-private-networks.md	how	3	0	ok
+domains/computer-science/computer-networking/vpn-virtual-private-networks.md	mis	6	0	ok
+domains/computer-science/computer-networking/vpn-virtual-private-networks.md	old:ex	1	1	fixed	writer flag 11: OpenVPN "use standard HTTPS ports" (default is UDP 1194; TCP 443 is optional); now "can run over the standard HTTPS port". WireGuard "rather than negotiating complex key exchanges" understates its Noise handshake; left as is
+domains/computer-science/computer-networking/vpn-virtual-private-networks.md	old:q:2:question	1	1	fixed	typo "most their traffic" → "most of their traffic"
+domains/computer-science/computer-networking/vpn-virtual-private-networks.md	old:q:0:explanation	1	0	noted	writer flag 11: distractor B (ISP forwards to the gateway) is partly true physically; key C still best. Not edited.
+domains/computer-science/computer-networking/wireless-networking-802-11.md	how	3	0	ok
+domains/computer-science/computer-networking/wireless-networking-802-11.md	mis	6	0	ok	channel overlap checked: ch1 2412, ch3 2422, ch6 2437 MHz, ~20-22 MHz wide
+domains/computer-science/computer-networking/wireless-networking-802-11.md	old:ex	2	2	fixed	writer flags 3-4: called self-interference "the hidden node problem" (now two separate difficulties); said laptop-to-server frames have different transmitter and source (on the uplink they are the same; receiver AP and destination differ)
+domains/computer-science/computer-networking/wireless-networking-802-11.md	old:q:3:explanation	1	1	fixed	writer flag 4: gave the server's MAC as destination; MAC addresses are link-local, so it is the default router's. Added that a station-to-AP frame uses three address fields and the fourth serves AP-to-AP relay (WDS)

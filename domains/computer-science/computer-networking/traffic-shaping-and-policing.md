@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Traffic shaping smooths bursty traffic to match a specified rate, buffering excess packets for later transmission without discarding them. Policing enforces a rate limit by discarding excess traffic, providing hard guarantees but risking packet loss. Both techniques use token bucket algorithms and are essential for implementing service-level agreements and preventing congestion.
 
+## How It's Best Learned
+Run a token bucket by hand: rate 1 token per millisecond, depth 5 tokens, bucket full at the start, and each packet costs 1 token. Send a burst of 10 packets at time 0. A shaper sends 5 at once and the rest at 1, 2, 3, 4 and 5 ms, while a policer passes 5 and drops 5. Repeat with depth 10 and compare.
+
+## Common Misconceptions
+- The bucket size sets the average rate. (The token fill rate sets the long-run average; the bucket depth sets how large a burst can pass at once.)
+- A policer has to drop every packet that exceeds the rate. (A policer can instead re-mark excess packets to a lower priority and let them through, so they are dropped first if congestion occurs later.)
+- A 10 Mbps rate limit means packets never leave faster than 10 Mbps. (Each packet still goes out at the physical link speed; the limit controls the average over time, and the bucket depth allows short bursts at full line rate.)
+
 ## Questions
 
 ```yaml

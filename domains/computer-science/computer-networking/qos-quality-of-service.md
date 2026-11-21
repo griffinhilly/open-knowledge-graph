@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 QoS techniques prioritize and shape network traffic to meet application requirements (e.g., low latency for voice, high throughput for video). QoS mechanisms include traffic classification, queue scheduling (e.g., weighted fair queuing), and rate limiting, enabling service providers to offer differentiated services and meet service-level agreements.
 
+## How It's Best Learned
+Take one congested link carrying two classes, voice packets and a bulk download, and write out a short sequence of packet arrivals. Trace that same sequence through FIFO, strict priority and weighted fair queuing, noting which packets wait and which are dropped under each. Then follow one voice packet from its DSCP marking at the network edge through the queue at each hop.
+
+## Common Misconceptions
+- QoS adds bandwidth to a congested link. (QoS decides which traffic gets the existing capacity first and which waits or is dropped; favoring one class during congestion means another class does worse.)
+- Enabling QoS speeds up traffic even on a lightly loaded link. (Scheduling choices have an effect only when a queue forms; if packets never wait, every class is treated the same.)
+- Giving voice the highest priority means voice gets more bandwidth. (Voice usually needs little bandwidth; priority gives it low delay and jitter by serving its packets first.)
+- A DSCP marking set by the sender is honored all the way across the internet. (Each network decides whether to trust, re-mark or ignore incoming DSCP values, so a marking often loses its meaning once traffic leaves the network that set it.)
+
 ## Questions
 
 ```yaml
