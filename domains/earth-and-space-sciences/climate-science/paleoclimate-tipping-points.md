@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Tipping points are critical thresholds where small perturbations trigger large, abrupt climate shifts. Paleoclimate records show evidence of tipping points in ice-sheet collapse, thermohaline circulation shutdown, and vegetation state changes. Hysteresis (different forcing thresholds for transitions in opposite directions) appears in glacial-interglacial cycles. Understanding paleoclimate tipping points informs predictions of modern climate risks.
 
+## How It's Best Learned
+Build a zero-dimensional energy balance model in which albedo falls from an icy value to an ice-free value over a range of temperatures. Raise the solar input in steps, letting the model reach equilibrium each time, then lower it again; plotting equilibrium temperature against forcing shows two paths that form a hysteresis loop. Finally, add noise and push the forcing slowly toward a threshold while tracking rolling variance and lag-1 autocorrelation.
+
+## Common Misconceptions
+- Once the forcing that pushed a system past a tipping point is removed, the system returns to its old state. (With hysteresis, the new state can persist after the forcing is removed. Returning requires pushing the forcing back past a different threshold, often well beyond the starting value.)
+- Any abrupt shift in a proxy record is evidence of a tipping point. (A fast change can also be a proportional response to a fast forcing, such as a large eruption, or an artifact of dating or proxy behavior. A tipping point needs a self-sustaining response out of proportion to the forcing.)
+- Rising variance and slower recovery give a reliable countdown to a tipping point. (These signals are expected when a system drifts slowly toward a bifurcation, but a noise-driven jump can happen with little warning, and the signals can also appear with no transition following.)
+- "Tipping" means the change itself is instant. (The threshold crossing can be quick, but the transition that follows can take decades to millennia, as with the loss of a large ice sheet.)
+
 ## Questions
 
 ```yaml
@@ -62,8 +71,8 @@ Tipping points are critical thresholds where small perturbations trigger large, 
 
 - question: "Explain why the asymmetry between slow glaciation and rapid deglaciation in glacial-interglacial cycles is evidence of hysteresis, rather than simply reflecting the asymmetry in orbital forcing."
   type: short-answer
-  answer: "If the asymmetry were purely from orbital forcing, the rate of climate change should track the rate of insolation change. But ice-sheet growth (glaciation) takes ~90,000 years while deglaciation takes ~10,000 years, far more asymmetric than the orbital forcing itself. This asymmetry reflects hysteresis: growing an ice sheet requires crossing a threshold against the ice-albedo feedback acting as resistance, while melting it triggers the same feedback in a self-reinforcing direction that runs to completion faster. The positive feedback, once activated, drives rapid collapse regardless of how slowly the forcing changed."
-  explanation: "The Milankovitch cycles that drive glacial-interglacial oscillations change insolation gradually and asymmetrically, but not nearly as asymmetrically as the climate response. The 'sawtooth' pattern of glacial cycles — slow cooling and ice growth, rapid warming and collapse — reflects the nonlinear dynamics of a system with bistability. Ice growth is slow because it fights against positive feedbacks; ice loss is fast because positive feedbacks are now amplifying the retreat. The difference in collapse vs. growth rates is a fingerprint of hysteresis, not a direct read of orbital mechanics."
+  answer: "If the asymmetry were purely from orbital forcing, the rate of climate change should track the rate of insolation change. But ice-sheet growth (glaciation) takes ~90,000 years while deglaciation takes ~10,000 years, far more asymmetric than the orbital forcing itself. This asymmetry reflects hysteresis: ice-sheet growth is limited by how fast snowfall can add mass, while melting, once a threshold is crossed, is sped up by self-reinforcing feedbacks such as ice-albedo and the lowering of the ice surface into warmer air. The positive feedback, once activated, drives rapid collapse regardless of how slowly the forcing changed."
+  explanation: "The Milankovitch cycles that drive glacial-interglacial oscillations change insolation gradually and asymmetrically, but not nearly as asymmetrically as the climate response. The 'sawtooth' pattern of glacial cycles — slow cooling and ice growth, rapid warming and collapse — reflects the nonlinear dynamics of a system with bistability. Ice growth is slow because snowfall limits how fast mass can be added; ice loss is fast because positive feedbacks amplify the retreat once it starts. The difference in collapse vs. growth rates is a fingerprint of hysteresis, not a direct read of orbital mechanics."
 ```
 
 ## Explainer

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Long-distance extraction involves movement across multiple clause boundaries (e.g., 'Who did you say that Mary met?'). Such dependencies are constrained by islands (complex NP island, wh-island, adjunct island) and subjacency effects, though constraints vary crosslinguistically.
 
+## How It's Best Learned
+Build a graded set of sentences. Start with "Who did Mary meet?", embed it once ("Who did you say that Mary met?") and then twice, marking each intermediate Spec,CP on a tree. Then replace one bridge clause at a time with an island at the same depth, such as "the claim that" or "whether," and compare judgments, ideally from several speakers on a rating scale.
+
+## Common Misconceptions
+- Extraction gets worse with every clause it crosses. (Through bridge complement clauses, depth alone does not make a sentence ungrammatical, though long dependencies are harder to process; what blocks extraction is the type of clause crossed.)
+- Every complement clause is equally transparent. (Verbs differ: extraction across "say" or "think" is fine, but across manner-of-speaking verbs like "whisper" or factive verbs like "regret" it is often degraded.)
+- All islands block extraction equally. (Linguists distinguish weak islands, such as wh-islands, which allow some extraction with mild degradation, from strong islands such as adjuncts and complex NPs.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ Long-distance extraction involves movement across multiple clause boundaries (e.
 
 - question: "Why does 'Who did you say that Mary met?' succeed as long-distance extraction while 'Who did you read the claim that Mary met?' fails? What structural difference accounts for the contrast?"
   type: short-answer
-  answer: "In 'Who did you say that Mary met?', the gap is inside a complement clause — 'that Mary met' is a direct argument (complement) of 'say,' a transparent extraction domain. In 'Who did you read the claim that Mary met?', the gap is inside a noun complement clause embedded within the complex NP 'the claim that Mary met.' Complex NPs are islands: no element may be extracted from a relative clause or noun complement clause, because the NP constitutes a bounding node that cannot be crossed. The difference is not distance but the structural type of the embedded clause: complement clauses are transparent; complex NPs are barriers."
+  answer: "In 'Who did you say that Mary met?', the gap is inside a complement clause — 'that Mary met' is a direct argument (complement) of 'say,' a transparent extraction domain. In 'Who did you read the claim that Mary met?', the gap is inside a noun complement clause embedded within the complex NP 'the claim that Mary met.' Complex NPs are islands: no element may be extracted from a relative clause or noun complement clause, because escaping it means crossing two bounding nodes (the NP and the clause above it) in a single step, which subjacency forbids. The difference is not distance but the structural type of the embedded clause: complement clauses are transparent; complex NPs are barriers."
   explanation: "The complex NP island is one of the most robust extraction constraints across languages. The theoretical explanation varies by framework: in subjacency theory, crossing the NP boundary violates the constraint against crossing more than one bounding node per movement step. In more recent theories, the nominal structure's feature properties block movement through it. Practically, the test is whether the embedded clause is an argument of a verb (extractable) or embedded inside a nominal phrase (island). 'The claim that...' is the latter — the complement clause belongs to the noun 'claim,' not to the matrix verb 'read.'"
 ```
 

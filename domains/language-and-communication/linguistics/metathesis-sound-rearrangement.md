@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Metathesis is a phonological process in which two segments exchange positions within a word or phrase. It can be sporadic (lexically-specific), regular (phonologically conditioned), and is often motivated by repair of illicit sequences or vowel-consonant reordering constraints.
 
+## How It's Best Learned
+Line up sporadic and regular cases side by side. For sporadic, use English history: Old English brid became bird, and ascian varied with acsian. For regular, use the Modern Hebrew reflexive prefix hit-, whose t swaps with a stem-initial sibilant (hit- + saper gives histaper). Write the Hebrew case as a rule, then try to write one for bird and see why it fails.
+
+## Common Misconceptions
+- Metathesis is a slip of the tongue. (Some forms start as variation, but many become stable: aks has centuries of attestation, and regular metathesis is part of the grammar in languages such as Rotuman.)
+- Metathesis swaps adjacent sounds and nothing else. (Most cases involve neighbors, but non-adjacent swaps occur too: Spanish milagro comes from Latin miraculum, where r and l traded places.)
+- A word that shows metathesis predicts the same swap in similar words. (Sporadic metathesis is lexical: ask has the variant aks, but mask and desk do not undergo the same swap.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Metathesis is a phonological process in which two segments exchange positions wi
     - "Morphological transparency — metathesis makes grammatical relationships clearer by moving inflectional segments to predictable positions"
     - "Borrowing pressure — metathesis occurs primarily when loanwords enter a language"
   answer: 1
-  explanation: "While metathesis can serve multiple functions, phonotactic repair is the most systematically documented motivation. Languages have constraints on which sequences of sounds are permissible (phonotactics). When a sequence arises that violates these constraints — through borrowing, morphological combination, or historical change — speakers may reorder segments to produce a well-formed sequence. Consonant clusters at syllable edges are common targets, especially when a language strongly prefers open (CV) syllables. Rotuman regular metathesis, for instance, applies to avoid vowel-consonant sequences that violate syllable preferences."
+  explanation: "While metathesis can serve multiple functions, phonotactic repair is the most systematically documented motivation. Languages have constraints on which sequences of sounds are permissible (phonotactics). When a sequence arises that violates these constraints — through borrowing, morphological combination, or historical change — speakers may reorder segments to produce a well-formed sequence. Consonant clusters at syllable edges are common targets, especially when a language strongly prefers open (CV) syllables. Regular metathesis can also serve morphology: in Rotuman it marks a grammatical category."
 
 - question: "Metathesis changes the order of segments in a word but does not alter the phonological features of the segments themselves."
   type: true-false
@@ -65,7 +73,7 @@ Metathesis is a phonological process in which two segments exchange positions wi
 
 From your study of **phonological rules and derivation**, you know that phonological processes alter segments in systematic ways — assimilation makes sounds more alike, deletion removes segments, insertion adds them. **Metathesis** is a different kind of operation: rather than changing a segment's features, it reorders two segments, swapping their positions within a word. The segments themselves stay intact; only where they sit in the sequence changes.
 
-The most familiar English example is the word "ask," which many speakers produce as "aks" — swapping the /s/ and /k/. This is often stigmatized as a modern error, but it is in fact ancient: Old English had both "ascian" and "acsian" as variants, and the metathesized form has continuous attestation across centuries of English dialects. Another common example is "nuclear" pronounced as "nucular" — the /l/ and the following vowel exchange positions. Historical linguistics is full of such cases: the Latin word "parabola" (a speech, a parable) metathesized into Spanish "palabra" (word) through a complex vowel-consonant reordering over several centuries.
+The most familiar English example is the word "ask," which many speakers produce as "aks" — swapping the /s/ and /k/. This is often stigmatized as a modern error, but it is in fact ancient: Old English had both "ascian" and "acsian" as variants, and the metathesized form has continuous attestation across centuries of English dialects. Another common example is "nuclear" pronounced as "nucular" — the /l/ and the following vowel exchange positions. Historical linguistics is full of such cases: the Latin word "parabola" (a speech, a parable) became Spanish "palabra" (word) through vowel loss followed by a swap of /r/ and /l/ over several centuries.
 
 Why does metathesis happen? The primary motivation is often **repair of phonotactically difficult sequences**. Every language has constraints on what sequences of sounds are permitted within a syllable or word boundary. When a sequence arises through borrowing, morphological combination, or historical change that violates these constraints, speakers may reorder sounds to produce a more acceptable structure. Consonant clusters at syllable edges are a common target: if a language prefers open syllables (CV rather than CVC or CCV), a cluster like /sk/ at the end of a syllable might be repaired by metathesis into a more permissible arrangement.
 

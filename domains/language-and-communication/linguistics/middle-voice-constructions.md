@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Middle voice is a grammatical voice marking situations where the subject participates in or is affected by the action, intermediate between active and passive. Instantiated as reflexive, reciprocal, or middle semantics, middle voice reduces transitivity and is preserved in Indo-European languages (e.g., Ancient Greek) and reflexive systems in Romance and Slavic languages.
 
+## How It's Best Learned
+Run the English middle tests on a set of verbs: "This bread cuts easily," "This book reads easily," "*The answer knows easily." For each good one, try a progressive, a by-phrase, and dropping the adverb. Then compare French se forms such as se laver "wash oneself," s'habiller "get dressed" and "Ce livre se lit facilement" ("This book reads easily") to see one marker covering reflexive, grooming and dispositional middle uses.
+
+## Common Misconceptions
+- A middle is a passive without the auxiliary. (A passive describes an event and allows an agent by-phrase, while a dispositional middle describes a property of its subject and resists a by-phrase.)
+- Any transitive verb can form an English middle. (Middles favor verbs whose object is affected, like cut or bribe; stative verbs like know or see resist them.)
+- French se means "oneself" in every use. (Se also marks reciprocal and middle uses, as in "Ce livre se lit facilement," where nobody reads themselves.)
+
 ## Questions
 
 ```yaml
@@ -72,7 +80,7 @@ From your work on valency and thematic roles, you know that **voice** alternatio
 
 The clearest examples come from Ancient Greek, where middle voice was a fully grammaticalized morphological category. In Greek, *lúo* (I loosen — active) versus *lúomai* (I loosen for myself / I am loosened — middle). The middle form signals that the subject has a special stake in the action, that the action is self-beneficial or self-affecting. This is the **reflexive-benefactive** use of the middle: the agent acts upon or for themselves. Modern English lacks dedicated middle morphology but achieves the same semantic effect with reflexive pronouns: "She washed herself" encodes that the washer and the washed are the same entity.
 
-A second instantiation is **reciprocal middle**: two or more participants act upon each other symmetrically. "They embraced" encodes mutual action — each participant is simultaneously agent and patient. Romance and Slavic languages use reflexive clitics (*se*, *sich*, *się*) for both reflexive and reciprocal readings, which creates genuine ambiguity: French *ils se regardent* can mean "they look at themselves" (reflexive) or "they look at each other" (reciprocal). The disambiguation comes from context and the semantics of the verb.
+A second instantiation is **reciprocal middle**: two or more participants act upon each other symmetrically. "They embraced" encodes mutual action — each participant is simultaneously agent and patient. Romance, Germanic and Slavic languages use reflexive forms (French *se*, German *sich*, Polish *się*) for both reflexive and reciprocal readings, which creates genuine ambiguity: French *ils se regardent* can mean "they look at themselves" (reflexive) or "they look at each other" (reciprocal). The disambiguation comes from context and the semantics of the verb.
 
 The third and most theoretically interesting instantiation is the **generic or dispositional middle**. English sentences like "This bread cuts easily" or "The book reads quickly" look active on the surface — they have a subject and verb — but the subject is not an agent. Bread does not do any cutting; *this bread* is the patient. These constructions express a dispositional property of the subject: a characteristic readiness to undergo the action. Note that they require a manner adverb (easily, quickly) and cannot appear in progressive aspect (*\*This bread is cutting easily*). They are not passive (no *by*-phrase is possible in the same way), but they are not truly active either. This is the middle voice position in the voice system — where the line between doing and being done to dissolves.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Spectral methods (Fourier analysis, wavelets) identify periodicities in paleoclimate time series. Orbital forcing leaves spectral signatures (19, 23, 41, 100 kyr cycles) in paleoclimate records; detecting these cycles confirms orbital control. Spectral analysis also reveals non-stationary behavior (e.g., changing cycle frequency over time) and background climate variability independent of orbital forcing.
 
+## How It's Best Learned
+Build a synthetic record first: add 41,000- and 23,000-year sine waves to AR(1) red noise sampled every 1,000 years, then compute its periodogram with a red-noise significance level, and its wavelet map. Next, make the 41,000-year wave fade while a 100,000-year wave grows. The periodogram shows both peaks but not when the switch happened; the wavelet map shows the timing.
+
+## Common Misconceptions
+- Orbital peaks in an orbitally tuned record independently confirm orbital forcing. (If the age model was built by matching the record to orbital cycles, the tuning itself puts orbital power into the spectrum, so the test is partly circular. Records with independent age models give a cleaner test.)
+- Any periodicity can be found if the record is good enough. (Periods shorter than twice the sampling interval cannot be resolved, a period must repeat several times within the record to be detected reliably, and variability faster than the sampling can alias into false longer-period peaks.)
+- A wavelet map gives the exact time a periodicity switched on. (Wavelets trade time precision for frequency precision, so long periods are poorly placed in time. Power near the ends of the record lies inside the cone of influence, where edge effects distort it.)
+
 ## Questions
 
 ```yaml

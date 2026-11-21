@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The mental lexicon formally stores semantic, phonological, syntactic, and pragmatic properties of words. Words are organized by morphological family (run, running, runner), semantic field (emotions: angry, sad, happy), and phonological similarity (rhyming words). Psycholinguistic evidence reveals that lexical entries contain subcategorization frames, argument structures, and selectional restrictions.
 
+## How It's Best Learned
+Build small lexical entries for put, devour and elapse, with fields for sound, category, subcategorization frame and selectional restrictions. Then write test sentences that break one field at a time: "*She put the book" breaks the frame of put, while "#The table elapsed" breaks a selectional restriction. Judge how each kind of oddness feels and whether a metaphor can rescue it.
+
+## Common Misconceptions
+- The mental lexicon is like a dictionary of words and definitions. (Each entry also stores sound, category and combination information, and entries are linked by sound, meaning and morphological family.)
+- Selectional restrictions and subcategorization frames are the same thing. (A subcategorization frame lists the syntactic complements a word takes; selectional restrictions are semantic requirements on what fills those slots.)
+- Each word form corresponds to one entry with one meaning. (Homonyms like bank "riverside" and bank "financial institution" are usually treated as separate entries, while related senses of a polysemous word may share an entry.)
+
 ## Questions
 
 ```yaml
@@ -33,17 +41,17 @@ The mental lexicon formally stores semantic, phonological, syntactic, and pragma
     - "The subcategorization frame stored in 'persuade's' lexical entry requires a direct object and complement; an adverb alone cannot satisfy it, making the sentence feel incomplete"
     - "This is a pragmatic oddity — the sentence is grammatically fine but unusual in real contexts"
   answer: 2
-  explanation: "Subcategorization frames are part of each verb's lexical entry and specify what complements the verb requires. 'Persuade' demands a direct object (a person) and typically a clausal complement or infinitive — 'I persuaded her to leave.' An adverb alone doesn't fill those slots. The result isn't ungrammatical in a formal sense, but feels broken because the frame is unsatisfied. This is distinct from a pragmatic issue — it stems directly from stored syntactic-semantic information in the lexical entry."
+  explanation: "Subcategorization frames are part of each verb's lexical entry and specify what complements the verb requires. 'Persuade' demands a direct object (a person) and typically a clausal complement or infinitive — 'I persuaded her to leave.' An adverb alone doesn't fill those slots. The result is ungrammatical because the frame is unsatisfied. This is distinct from a pragmatic issue — it stems directly from stored syntactic-semantic information in the lexical entry."
 
 - question: "A speaker experiencing a tip-of-the-tongue state for the word 'cathedral' produces 'catapult' and 'cafeteria' before recovering the target. What does this reveal about the mental lexicon?"
   type: multiple-choice
   options:
     - "The lexicon organizes words by semantic field — cathedrals, catapults, and cafeterias are conceptually related"
-    - "The lexicon has a phonological dimension — words sharing onset sounds and stress patterns are linked and can be co-activated during retrieval"
+    - "The lexicon has a phonological dimension — words sharing initial sounds are linked and can be co-activated during retrieval"
     - "The lexicon organizes words by morphological family — all three words share a common root"
     - "The tip-of-the-tongue state indicates a disorder affecting words beginning with 'ca-'"
   answer: 1
-  explanation: "Tip-of-the-tongue states are a window into lexical organization. The words retrieved are phonologically similar (same onset, similar stress and syllable count), not semantically related. 'Catapult' and 'cafeteria' are not in the same semantic field as 'cathedral,' but they share surface sound properties. This reveals that the mental lexicon has an independent phonological organizational layer, and accessing one phonological neighborhood can activate neighboring entries — even when the semantic properties of the target are fully known."
+  explanation: "Tip-of-the-tongue states are a window into lexical organization. The words retrieved are phonologically similar (they share the initial sounds ca-), not semantically related. 'Catapult' and 'cafeteria' are not in the same semantic field as 'cathedral,' but they share surface sound properties. This reveals that the mental lexicon has an independent phonological organizational layer, and accessing one phonological neighborhood can activate neighboring entries — even when the semantic properties of the target are fully known."
 
 - question: "A verb's selectional restrictions specify which syntactic structures it can appear in — for example, whether it takes a direct object or a complement clause."
   type: true-false

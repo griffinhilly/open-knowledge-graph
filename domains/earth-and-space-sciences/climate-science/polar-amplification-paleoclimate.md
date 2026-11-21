@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Polar regions warm more than the tropics during climate transitions (Polar Amplification), driven by ice-albedo feedback and reduced poleward heat transport during glaciations. Greenland ice-core records show polar warming ~2x larger than tropical warming during terminations. Understanding paleoclimate polar amplification constrains feedback strengths and polar climate sensitivity.
 
+## How It's Best Learned
+Plot proxy estimates of Last Glacial Maximum temperature change against latitude, using ice-core, marine and land sites, and fit a smooth curve. Read the amplification factor as the ratio of high-latitude to tropical change. Then overlay the zonal-mean curve from one or more models, and note where each is too flat or too steep and which proxy types drive the disagreement.
+
+## Common Misconceptions
+- Dividing a Greenland ice-core warming by a tropical sea surface warming gives a clean amplification factor. (The two numbers measure different things. The ice-core value is local air temperature over a high ice sheet, affected by changes in ice elevation and in the season when snow fell, while the tropical value is a sea surface temperature with its own biases.)
+- Both poles warm in step during a deglaciation. (During the last deglaciation, Antarctica warmed during intervals when Greenland stayed cold, including the Younger Dryas. This pattern, the bipolar seesaw, reflects shifts in ocean heat transport between the hemispheres.)
+- The polar amplification factor is a fixed property of the climate system. (The ratio depends on the period, the hemisphere and the forcing, because the feedbacks involved differ. Ice albedo matters in glacial cycles, while the ice-free Eocene must rely on other mechanisms.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ Polar regions warm more than the tropics during climate transitions (Polar Ampli
 
 - question: "Why does the ice-albedo feedback cause polar regions to warm more than tropical regions when the same global forcing is applied?"
   type: short-answer
-  answer: "The ice-albedo feedback is geographically selective: it only operates where ice and snow exist. When any warming signal reaches the poles, retreating ice exposes dark ocean and land that absorb far more solar radiation than the reflective ice they replace, causing additional local warming that melts more ice — a self-amplifying loop. In the tropics, where there is no ice to melt, this loop is absent, so the tropics warm roughly in proportion to the direct forcing without additional amplification. The poles warm more because they experience the global forcing plus this local feedback; the tropics experience only the global forcing."
+  answer: "The ice-albedo feedback is geographically selective: it only operates where ice and snow exist. When any warming signal reaches the poles, retreating ice exposes dark ocean and land that absorb far more solar radiation than the reflective ice they replace, causing additional local warming that melts more ice — a self-amplifying loop. In the tropics, where there is no ice to melt, this loop is absent, so the tropics miss this extra amplification, although other feedbacks such as water vapor still act there. The poles warm more because they experience the global forcing plus this local feedback."
   explanation: "The insight is feedback spatial selectivity: an amplifying feedback confined to one region preferentially warms that region. Even a uniform global forcing is not uniformly felt once you account for the locally concentrated feedback. The poles are effectively inside the feedback loop; the tropics are outside it."
 ```
 

@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Storm tracks are preferred regions where midlatitude cyclones develop and intensify, determined by atmospheric baroclinicity and shear. The location and intensity of storm tracks strongly influence regional precipitation, wind, and temperature extremes. Climate change shifts storm tracks poleward and can alter their intensity, directly affecting extreme weather statistics and precipitation distribution in populated regions.
 
+## How It's Best Learned
+Build a storm-track map from reanalysis: band-pass filter daily 500 hPa geopotential height to keep 2–6 day variability, then map its winter variance. Overlay the Eady growth rate, which combines vertical wind shear and static stability, and note that the variance peaks downstream of the strongest baroclinicity. Repeat with a warmer-climate model run to look for a poleward shift.
+
+## Common Misconceptions
+- Storm activity peaks exactly where the temperature gradient is sharpest. (Cyclones keep growing as the flow carries them east, so eddy activity peaks downstream of the strongest baroclinicity, farther out over the oceans.)
+- Moisture affects how much rain storms bring but not how storms develop. (Latent heat released in rising warm, moist air can intensify cyclones. This is one reason warming could strengthen some storms even as the low-level temperature gradient weakens.)
+- The projected poleward shift of storm tracks is caused by Arctic warming. (In model studies the poleward shift is tied mostly to warming of the tropical upper troposphere. Low-level Arctic warming tends to pull storm tracks equatorward, and the net result depends on which effect wins.)
+
 ## Questions
 
 ```yaml
@@ -72,7 +80,7 @@ Storm tracks are preferred regions where midlatitude cyclones develop and intens
 
 ## Explainer
 
-From your study of baroclinic instability, you know that horizontal temperature gradients in the atmosphere contain available potential energy that can be converted into the kinetic energy of growing weather systems. **Storm tracks** are the geographical corridors where this conversion happens most vigorously — the regions where midlatitude cyclones preferentially form, intensify, and travel. On Earth, the two major storm tracks run across the North Atlantic and North Pacific, roughly following the polar jet stream. A weaker but persistent storm track circles the Southern Ocean. These are not fixed highways but statistical features: if you average the positions of thousands of cyclones over many years, the storm tracks emerge as bands of maximum eddy activity.
+From your study of baroclinic instability, you know that horizontal temperature gradients in the atmosphere contain available potential energy that can be converted into the kinetic energy of growing weather systems. **Storm tracks** are the geographical corridors where this conversion happens most vigorously — the regions where midlatitude cyclones preferentially form, intensify, and travel. On Earth, the two major storm tracks run across the North Atlantic and North Pacific, roughly following the polar jet stream. A persistent, year-round storm track circles the Southern Ocean. These are not fixed highways but statistical features: if you average the positions of thousands of cyclones over many years, the storm tracks emerge as bands of maximum eddy activity.
 
 The location of a storm track is anchored by the strongest **baroclinicity** — the sharpest horizontal temperature contrasts. Over the North Atlantic, the warm Gulf Stream meets cold continental air flowing off North America, creating a powerful temperature gradient that fuels cyclone development. The jet stream, which you know from eddy-mean flow interaction acts both as a waveguide and as a source of vertical wind shear, steers the developing cyclones eastward. Storm tracks therefore sit on the poleward flank of the subtropical jet, where shear and temperature gradients align to maximize baroclinic growth rates.
 

@@ -22,10 +22,18 @@ status: validated
 ## Core Idea
 Constraint-based phonology, especially Optimality Theory, formalizes phonology as the interaction of violable constraints ranked by language. Outputs are optimal (minimal-cost) structures satisfying the ranking; this replaces ordered rules with ranked principles.
 
+## How It's Best Learned
+Build a small tableau by hand. Take the input /pla/, the constraints *Complex, Max-IO and Dep-IO, and three candidates: [pla], [la] and [pə.la]. Mark violations and find the winner under *Complex >> Max-IO >> Dep-IO. Then work through all six rankings. They yield three different outputs, two rankings each, which is a small factorial typology.
+
+## Common Misconceptions
+- Violations add up, so the candidate with the fewest total marks wins. (OT uses strict domination: one violation of a higher-ranked constraint outweighs any number of violations of lower-ranked ones. Summing weighted violations belongs to Harmonic Grammar, a related model.)
+- GEN produces sensible candidates and nothing else. (GEN may produce any candidate, including bizarre ones; implausible forms lose in EVAL, so the predictions come from the ranking rather than from limits on GEN.)
+- OT is ordered rules relabeled as ranked constraints. (Rules apply one after another, each changing the form; OT constraints evaluate whole candidate outputs in parallel, so a single markedness constraint can drive different repairs in different contexts.)
+
 ## Questions
 
 ```yaml
-- question: "In a language, the markedness constraint *Complex (no complex onsets) is ranked above the faithfulness constraint Dep-IO (don't insert segments). The underlying form /bla/ is the input. What does EVAL select as the optimal output?"
+- question: "In a language, the markedness constraint *Complex (no complex onsets) is ranked above the faithfulness constraint Dep-IO (don't insert segments), and Max-IO (don't delete segments) and Onset (syllables need an onset) are also ranked above Dep-IO. The underlying form /bla/ is the input. What does EVAL select as the optimal output?"
   type: multiple-choice
   options:
     - "/bla/ — because the input form should always be preserved when possible"
@@ -35,7 +43,7 @@ Constraint-based phonology, especially Optimality Theory, formalizes phonology a
   answer: 3
   explanation: "When *Complex outranks Dep-IO, the grammar tolerates faithfulness violations (insertions) to avoid complex onsets. The output /bəla/ violates only Dep-IO (one insertion), which is the lower-ranked constraint. The faithful output /bla/ violates the higher-ranked *Complex and is therefore suboptimal. This demonstrates the core OT insight: the winning form is not the one that satisfies all constraints, but the one that only violates lower-ranked ones. Different languages with different rankings produce different optimal outputs from the same input."
 
-- question: "A language ranks *NoCoda (no coda consonants) above Max-IO (don't delete input segments). Given the underlying form /kant/ as input, what output does OT predict?"
+- question: "A language ranks *ComplexCoda (no coda clusters) and Dep-IO (don't insert segments) above Max-IO (don't delete input segments). Given the underlying form /kant/ as input, what output does OT predict?"
   type: multiple-choice
   options:
     - "/kant/ — because faithfulness constraints should always be satisfied in the optimal output"
@@ -43,7 +51,7 @@ Constraint-based phonology, especially Optimality Theory, formalizes phonology a
     - "/kanto/ — because epenthesis satisfies both constraints simultaneously"
     - "/ant/ — because onset consonants are less marked than coda consonants"
   answer: 1
-  explanation: "/kan/ is optimal because *NoCoda outranks Max-IO: the language tolerates deletion (violating Max-IO) to avoid a coda consonant (satisfying *NoCoda). The faithful output /kant/ would violate the higher-ranked constraint. This is the OT architecture in action: ranked constraints compete, the higher-ranked one wins, and the output is the candidate that minimizes violations starting from the top. A language with the opposite ranking (Max-IO >> *NoCoda) would preserve /kant/ intact."
+  explanation: "/kan/ is optimal because *ComplexCoda and Dep-IO outrank Max-IO: the language tolerates deletion (violating Max-IO) to avoid a coda cluster (satisfying *ComplexCoda), and it cannot repair the cluster by inserting a vowel because Dep-IO is also ranked high. The faithful output /kant/ would violate the higher-ranked *ComplexCoda. This is the OT architecture in action: ranked constraints compete, the higher-ranked one wins, and the output is the candidate that minimizes violations starting from the top. A language ranking Max-IO and Dep-IO above *ComplexCoda would preserve /kant/ intact."
 
 - question: "In Optimality Theory, every candidate output violates at least one constraint — the 'optimal' output is optimal not because it's perfect, but because it violates only lower-ranked constraints."
   type: true-false

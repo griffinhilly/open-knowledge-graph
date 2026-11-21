@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Intonational phonology models pitch patterns as sequences of discrete tones (H for high, L for low) anchored to prosodic constituents. Unlike tone languages where pitch lexically distinguishes words, intonation expresses pragmatic and grammatical meaning—questions typically rise, statements fall, and focus shifts pitch peaks. Intonational systems are learned and vary across languages.
 
+## How It's Best Learned
+Record one sonorant-rich sentence, such as "Marianna made the marmalade," as a statement, as a question, and with focus on each word in turn. View the pitch tracks in a tool such as Praat and label pitch accents (H*, L*, L+H*) and boundary tones (L-L%, H-H%). Compare how the nuclear accent moves with focus while the final boundary tone changes with sentence type.
+
+## Common Misconceptions
+- Intonation is emotional coloring laid over the words. (Intonational phonology treats contours as a system of discrete tones that signals focus, sentence type and phrasing, alongside attitude.)
+- Every rise and fall in a pitch track is a separate meaningful unit. (The analysis posits a few tonal targets, pitch accents and boundary tones, and treats the pitch between them as transitions from one target to the next.)
+- Tone languages have no intonation. (Speakers of tone languages also use intonation, which is layered over the lexical tones.)
+- In English a rise means a question. (Rises also mark continuation, uncertainty and checking, and some questions, such as many wh-questions, are said with a fall.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ Intonational phonology models pitch patterns as sequences of discrete tones (H f
     - "Intonational systems are language-specific and learned; many languages mark questions with falling pitch or grammatical particles rather than rising pitch"
     - "The claim is wrong only because questions in English can also fall in pitch depending on type"
   answer: 2
-  explanation: "Intonation patterns are not universal or natural — they are learned, language-specific conventions. Many languages mark polar questions (yes/no questions) with falling intonation, or use grammatical particles entirely rather than pitch. If rising question intonation were an iconic 'lifting' gesture, it would be universal — but it isn't. This is one of the strongest pieces of evidence that intonation is a rule-governed phonological system, not transparent expression. A second-language learner cannot transfer their native intonation patterns and assume they'll be interpreted correctly."
+  explanation: "Intonation patterns are not universal — they are learned, language-specific conventions, even where common tendencies exist. Many languages mark polar questions (yes/no questions) with falling intonation, or use grammatical particles entirely rather than pitch. If rising question intonation were an iconic 'lifting' gesture, it would be universal — but it isn't. This is one of the strongest pieces of evidence that intonation is a rule-governed phonological system, not transparent expression. A second-language learner cannot transfer their native intonation patterns and assume they'll be interpreted correctly."
 
 - question: "Consider the two utterances: 'I saw JOHN' (nuclear accent on JOHN) and 'I SAW John' (nuclear accent on SAW). What changes between them?"
   type: multiple-choice
@@ -52,7 +61,7 @@ Intonational phonology models pitch patterns as sequences of discrete tones (H f
 - question: "Rising intonation on 'He's leaving' turns a statement into a question because rising pitch signals questions across most human languages."
   type: true-false
   answer: false
-  explanation: "False on both counts. First, the cross-linguistic claim is incorrect: rising question intonation is specific to languages like English, not universal. Many languages use falling intonation for questions, or mark questions grammatically (through particles or word order) without pitch changes. Second, even in English, the pragmatic interpretation of rising intonation is more complex than 'rising = question' — rising intonation can also signal surprise, incompleteness, or check-ins for confirmation. Intonational meaning is systematic but language-specific and context-sensitive."
+  explanation: "False on both counts. First, the cross-linguistic claim is overstated: rising question intonation is common but not universal. Many languages use falling intonation for questions, or mark questions grammatically (through particles or word order) without pitch changes. Second, even in English, the pragmatic interpretation of rising intonation is more complex than 'rising = question' — rising intonation can also signal surprise, incompleteness, or check-ins for confirmation. Intonational meaning is systematic but language-specific and context-sensitive."
 
 - question: "Unlike tone languages such as Mandarin, English uses pitch to convey pragmatic and grammatical meaning at the utterance level rather than to lexically distinguish word meanings."
   type: true-false

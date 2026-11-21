@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Global climate models (GCMs) have coarse resolution (~100 km), insufficient for regional and local impact assessment. Downscaling refines GCM output to finer scales (~10 km or less) using dynamical models (regional climate models) or statistical methods. Downscaling increases model uncertainty (structural and parametric) but captures regional details (orographic precipitation, coastal effects, urban heating). Downscaled projections are widely used in water resource, agriculture, and disaster-risk studies, though they inherit GCM biases and uncertainty.
 
+## How It's Best Learned
+Pick one mountainous river basin and compare three precipitation maps for the same historical period: the raw GCM output, an RCM run driven by that GCM, and gridded observations. Then apply a simple quantile-mapping bias correction to the GCM series at one location and check whether it changes the projected trend in heavy-rain days. The exercise shows what resolution adds and what it inherits.
+
+## Common Misconceptions
+- A finer-resolution projection is a more accurate projection. (Resolution adds spatial detail such as terrain effects, but the projected change still depends on the driving GCM and on the regional model's own physics, so a 10 km map can look precise and still be wrong.)
+- Bias correction removes the GCM's errors from the projected change. (It adjusts the statistics of the historical simulation to match observations. It does not fix errors in the simulated change, such as a misplaced storm track, and some methods alter the projected trend.)
+- Statistical and dynamical downscaling give the same answer if both are done well. (They rest on different assumptions, a stable empirical relationship in one case and model physics in the other, and they can disagree. This is one reason ensembles use both.)
+
 ## Questions
 
 ```yaml

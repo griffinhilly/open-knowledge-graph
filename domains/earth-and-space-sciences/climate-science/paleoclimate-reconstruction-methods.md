@@ -26,6 +26,11 @@ Paleoclimate reconstruction relies on statistical relationships between proxy va
 ## How It's Best Learned
 Develop a transfer function using modern foraminiferal assemblages and measured SST; apply regression to quantify the proxy-climate relationship. Test the model on withheld samples (cross-validation) to estimate reconstruction uncertainty, then apply to paleoclimate samples.
 
+## Common Misconceptions
+- Leave-one-out cross-validation gives an honest error estimate however the calibration samples are spread. (When nearby samples are similar because of spatial autocorrelation, each withheld sample has close neighbors left in the training set, and the error estimate comes out too optimistic.)
+- A transfer function reproduces extreme past values as well as typical ones. (Regression-type methods pull estimates toward the middle of the calibration range, so values near its ends tend to be biased toward the mean, and conditions outside that range are extrapolations.)
+- The modern analogue technique signals clearly when no good analogue exists. (It still returns an estimate from the least dissimilar modern samples, so the dissimilarity of the closest analogues has to be checked before the estimate can be trusted.)
+
 ## Questions
 
 ```yaml

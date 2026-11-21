@@ -25,7 +25,15 @@ status: validated
 # Morpho-Phonological Interaction and Cyclic Application
 
 ## Core Idea
-Morpho-phonology formalizes interactions where morphological structure conditions phonological rules. Affixes may trigger sound changes in roots (English plurals: [ɪz] after sibilants). Phonological rules apply cyclically—first to root+affix, then to progressively larger words. This interface explains allomorphy, apparent exceptions to phonological rules, and preservation of underlying contrasts in morphologically sensitive positions.
+Morpho-phonology formalizes interactions where morphological structure conditions phonological rules. Affixes may trigger sound changes in roots (sane → sanity), and roots may condition the shape of affixes (English plurals: [ɪz] after sibilants). Phonological rules apply cyclically—first to root+affix, then to progressively larger words. This interface explains allomorphy, apparent exceptions to phonological rules, and preservation of underlying contrasts in morphologically sensitive positions.
+
+## How It's Best Learned
+Sort derived words by suffix and track the root. Compare sane–sanity, serene–serenity and divine–divinity with sane–saneness for vowel changes, then parent–parental and atom–atomic with parenthood and atomless for stress. Tabulate which suffixes alter the root. The table should split the suffixes into two groups that match class I and class II.
+
+## Common Misconceptions
+- The vowel change in sanity shows the rule is irregular. (The change recurs across many pairs, such as serene–serenity and divine–divinity, and depends on the class of the suffix.)
+- A rule that changes roots in derived words must also apply inside single morphemes of the same shape. (Trisyllabic laxing shortens the vowel in sanity and divinity but not in single-morpheme words like nightingale or ivory; many analyses restrict such rules to derived environments.)
+- Class I and class II are labels for Latinate and native suffixes. (The classes correlate with etymology but are defined by behavior; -able, which came into English from Latin through French, often behaves like a class II suffix.)
 
 ## Questions
 
@@ -40,7 +48,7 @@ Morpho-phonology formalizes interactions where morphological structure condition
   answer: 2
   explanation: "While the Latinate/Germanic distinction has some descriptive validity, the theoretical explanation is the class I/class II affix distinction and cyclic application. Class I affixes (like '-ity', '-ic', '-al') attach within the inner morphological domain and can trigger phonological changes in the root during cyclic application; class II affixes (like '-ness', '-ful', '-less') attach outside this domain and leave root phonology undisturbed. The key insight is that the morpheme's identity — not just the phonological environment — determines which rules fire. This is what makes it an interface phenomenon rather than a purely phonological one."
 
-- question: "A linguist notices that a particular stress-shift rule in English applies when '-ity' is added ('PHOto' → 'phoTOgraphy') but not when '-ness' is added ('BRIGHt' → 'BRIGHTness', not 'brIGHTness'). The linguist proposes that these are arbitrary lexical exceptions. What does cyclic application theory predict instead?"
+- question: "A linguist notices that a particular stress-shift rule in English applies when '-ity' is added ('POSitive' → 'posiTIVity') but not when '-ness' is added ('POSitive' → 'POSitiveness', not 'posiTIVeness'). The linguist proposes that these are arbitrary lexical exceptions. What does cyclic application theory predict instead?"
   type: multiple-choice
   options:
     - "Cyclic theory agrees — these are exceptional cases where the phonological component fails to apply uniformly"

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Transient Climate Response (TCR) is the temperature change during a period of rising CO₂ (e.g., when CO₂ doubles exponentially), accounting for incomplete ocean heat uptake. TCR (~1.8°C for doubled CO₂) is less than ECS (~3°C) because the deep ocean has not yet warmed. TCR is more relevant for near-term (next century) projections. The difference between TCR and ECS depends on ocean heat uptake efficiency, which varies across climate models and is uncertain.
 
+## How It's Best Learned
+Start from two approximations: ECS = F₂ₓ/λ and TCR ≈ F₂ₓ/(λ + κ), where λ is the climate feedback parameter and κ is the ocean heat uptake efficiency. With F₂ₓ = 3.7 W/m², λ = 1.2 and κ = 0.8 W/m²/K, ECS ≈ 3.1 °C and TCR ≈ 1.85 °C. Now change κ alone: ECS stays fixed while TCR moves.
+
+## Common Misconceptions
+- TCR is the warming observed so far. (TCR is defined for an idealized 1%-per-year CO₂ rise at the moment of doubling. Observed warming reflects all forcings, including aerosols and other gases, and CO₂ has not yet doubled.)
+- Two models with the same ECS will have the same TCR. (TCR also depends on how fast the ocean takes up heat, so models with equal ECS but different ocean mixing have different TCRs.)
+- Once CO₂ stops rising, the surface reaches its full ECS warming within a few decades. (With CO₂ held constant, the surface mixed layer adjusts within years to decades, but the deep ocean takes centuries or longer, so the final approach to equilibrium is slow.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ Transient Climate Response (TCR) is the temperature change during a period of ri
     - "Surface temperatures will not change meaningfully until CO₂ stops rising, after which ECS warming occurs instantaneously."
     - "TCR and ECS are numerically identical, so the distinction doesn't affect current temperature predictions."
   answer: 1
-  explanation: "We are in the transient regime: CO₂ is still rising, the deep ocean is still absorbing heat, and the surface has not yet warmed to its eventual equilibrium. The observed warming to date reflects the transient response — less than ECS because ocean thermal inertia has absorbed a fraction of the energy imbalance. The gap between current observed warming and ECS represents 'committed' or 'pipeline' warming: even if emissions stopped today, temperatures would continue rising for decades to centuries as the ocean slowly equilibrates. This is why TCR better describes near-term observations while ECS describes ultimate outcomes."
+  explanation: "We are in the transient regime: CO₂ is still rising, the deep ocean is still absorbing heat, and the surface has not yet warmed to its eventual equilibrium. The observed warming to date reflects the transient response — less than ECS because ocean thermal inertia has absorbed a fraction of the energy imbalance. The gap between current observed warming and ECS represents 'committed' or 'pipeline' warming: even if CO₂ concentrations were held at today's level, temperatures would continue rising for decades to centuries as the ocean slowly equilibrates. This is why TCR better describes near-term observations while ECS describes ultimate outcomes."
 
 - question: "A climate model has very vigorous deep-ocean heat transport. Compared to a model with sluggish deep-ocean mixing, how would this model's TCR relate to its ECS?"
   type: multiple-choice
@@ -50,15 +58,15 @@ Transient Climate Response (TCR) is the temperature change during a period of ri
   answer: 1
   explanation: "Ocean heat uptake efficiency is the key variable governing the TCR-ECS gap. A model with vigorous deep-ocean mixing rapidly transports heat from the surface mixed layer into the deep interior. This efficient heat removal keeps the surface cooler than it would otherwise be during the transient period, producing a TCR well below ECS. Conversely, a model with sluggish deep mixing keeps more heat at the surface, causing faster surface warming and a TCR closer to ECS. This is one of the dominant sources of spread across climate models and a major reason TCR is uncertain."
 
-- question: "If global CO₂ emissions stopped today, some additional surface warming would still occur over the coming decades because the deep ocean has not yet fully equilibrated with the current energy imbalance."
+- question: "If atmospheric CO₂ concentrations were held at today's level, some additional surface warming would still occur over the coming decades because the deep ocean has not yet fully equilibrated with the current energy imbalance."
   type: true-false
   answer: true
-  explanation: "This 'committed warming' or 'warming in the pipeline' is a direct consequence of the ocean's enormous heat capacity. Even at current CO₂ concentrations, Earth's energy budget is out of balance — more energy is entering the system than leaving. The deep ocean is gradually absorbing this excess, but it does so slowly. Until the ocean equilibrates with the current forcing, surface temperatures will continue to rise even without further emissions. Estimates suggest 0.3–0.5°C of additional committed warming is already locked in from past and present emissions."
+  explanation: "This 'committed warming' or 'warming in the pipeline' is a direct consequence of the ocean's enormous heat capacity. Even at current CO₂ concentrations, Earth's energy budget is out of balance — more energy is entering the system than leaving. The deep ocean is gradually absorbing this excess, but it does so slowly. Until the ocean equilibrates with the current forcing, surface temperatures will continue to rise even without further increases in CO₂. Estimates of this constant-concentration commitment over the coming decades are a few tenths of a degree. If emissions stopped entirely, CO₂ concentrations would fall as the ocean and land absorb carbon, and the IPCC assesses the further warming in that case as close to zero."
 
 - question: "TCR is generally a better predictor of long-term climate consequences than ECS, because TCR is derived from observations rather than theoretical models."
   type: true-false
   answer: false
-  explanation: "TCR and ECS serve different purposes — neither is universally 'better.' TCR is more useful for near-term projections (next 50–100 years) because it describes the transient warming we actually experience while emissions continue. ECS is essential for long-term consequences: it captures the full committed warming, including the centuries-long tail of ocean heat uptake that will unfold even after emissions cease. TCR systematically underestimates ultimate consequences, while ECS overestimates near-term change. Policy decisions on different timescales need both numbers."
+  explanation: "TCR and ECS serve different purposes — neither is universally 'better.' TCR is more useful for near-term projections (next 50–100 years) because it describes the transient warming we actually experience while emissions continue. ECS is essential for long-term consequences: it captures the full committed warming, including the centuries-long tail of ocean heat uptake that unfolds if concentrations stay elevated. TCR systematically underestimates ultimate consequences, while ECS overestimates near-term change. Policy decisions on different timescales need both numbers."
 
 - question: "Explain why TCR is always less than ECS, and what this implies about the difference between near-term observed warming and the long-term committed warming."
   type: short-answer
@@ -74,4 +82,4 @@ The standard definition uses a specific thought experiment: CO₂ increases at 1
 
 The quantity that governs how large the TCR-ECS gap is called **ocean heat uptake efficiency** — how effectively the ocean transports heat from the surface mixed layer into the deep interior. Models with vigorous deep-ocean mixing have high heat uptake efficiency: they shuttle more heat downward, keeping the surface temporarily cooler and producing a lower TCR relative to their ECS. Models with sluggish deep mixing warm the surface faster, yielding TCR closer to ECS. This is one of the largest sources of spread across climate models, because ocean mixing involves turbulent processes at scales far below what models resolve directly.
 
-For near-term climate projections — the next 50 to 100 years — TCR is more useful than ECS precisely because we live in the transient regime. The world is not waiting for equilibrium; emissions continue to rise, and what we experience is the transient response. TCR connects more directly to observable quantities: it can be estimated from the historical record of warming and forcing, making it better constrained by data than ECS. However, TCR underestimates the full consequences of today's emissions, because the committed warming embedded in ocean heat uptake will continue to emerge for centuries even if emissions stop. Understanding both TCR and ECS is essential — TCR tells you what happens soon, ECS tells you what you have locked in.
+For near-term climate projections — the next 50 to 100 years — TCR is more useful than ECS precisely because we live in the transient regime. The world is not waiting for equilibrium; emissions continue to rise, and what we experience is the transient response. TCR connects more directly to observable quantities: it can be estimated from the historical record of warming and forcing, making it better constrained by data than ECS. However, TCR underestimates the full consequences of today's emissions, because the committed warming embedded in ocean heat uptake will continue to emerge for centuries even if concentrations stop rising. Understanding both TCR and ECS is essential — TCR tells you what happens soon, ECS tells you what you have locked in.

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Event semantics treats verbs as predicates over events, not just propositions. Formalized by quantifying over event variables: 'John ran' is ∃e[run(e) ∧ agent(e, john)]. This naturally captures adverbial modification and explains patterns in passivization and nominalization.
 
+## How It's Best Learned
+Write the event formula for "Brutus stabbed Caesar in the back with a knife" and list every sentence you get by dropping modifiers; the four sentences form a diamond of entailments. Then check the reverse direction: "Brutus stabbed Caesar in the back" and "Brutus stabbed Caesar with a knife" together do not entail the full sentence, because each can describe a different stabbing event.
+
+## Common Misconceptions
+- Any adverb can be dropped as a conjunct. (This works for intersective modifiers of manner, place and time, but not for adverbs like "almost" or "allegedly": "John almost ran" does not entail "John ran.")
+- Two modified sentences together entail the combined sentence. (Each sentence asserts that its own event exists, and the two events may differ, so their modifiers cannot be pooled onto one event.)
+- The event variable picks out one particular event the speaker has in mind. (The variable is existentially bound: "John ran" says that at least one running event with John as agent exists, without identifying which.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Event semantics treats verbs as predicates over events, not just propositions. F
 - question: "In Davidsonian event semantics, adverbs such as 'quickly' and 'in the park' are predicates over the event variable — they add information about the event itself rather than modifying the verb predicate or operating on the proposition."
   type: true-false
   answer: true
-  explanation: "This is the central move of the Davidsonian analysis. Instead of treating 'quickly' as an operator on the predicate (ran → ran-quickly) or on the proposition (P → quickly-P), Davidson treats it as a conjunct predicate over the same event variable: ∃e[run(e) ∧ agent(e,j) ∧ quick(e)]. This makes all adverbs logically uniform — they are all predications over events — and immediately explains why stripping any adverb yields a valid entailment: you simply drop a conjunct from a conjunction."
+  explanation: "This is the central move of the Davidsonian analysis. Instead of treating 'quickly' as an operator on the predicate (ran → ran-quickly) or on the proposition (P → quickly-P), Davidson treats it as a conjunct predicate over the same event variable: ∃e[run(e) ∧ agent(e,j) ∧ quick(e)]. This makes such adverbs logically uniform — they are all predications over events — and immediately explains why stripping any such adverb yields a valid entailment: you simply drop a conjunct from a conjunction."
 
 - question: "The primary motivation for introducing event variables into semantic representations is to handle quantification over individuals — standard predicate logic lacks the expressive power to represent who performed an action without an event argument."
   type: true-false
@@ -64,7 +72,7 @@ Event semantics treats verbs as predicates over events, not just propositions. F
 
 From your work on semantic types and composition, you know how to build the meaning of a sentence by combining types: a transitive verb is a function from individuals to properties, and applying it to arguments yields a proposition. That approach works cleanly for simple subject-predicate sentences. But it encounters problems as soon as you add adverbs. In the Davidsonian tradition, "John ran quickly in the park" should entail "John ran" — if you strip away the adverbs, the core event persists. In a purely propositional semantics, "ran(john)" and "ran-quickly-in-the-park(john)" are completely separate predicates with no logical relationship. You cannot derive one from the other. **Event semantics** solves this by introducing a new argument slot — the **event variable** — into the logical representation of verbs.
 
-The **Davidsonian analysis** reanalyzes verbs as relations that include an event participant. Instead of "ran(john)" as a two-place predicate, the logical form becomes ∃e[run(e) ∧ agent(e, john)]: there exists an event *e* such that *e* is a running event and John is the agent of *e*. Adverbs become predicates over the same event variable, conjoined to the main predication: "John ran quickly" → ∃e[run(e) ∧ agent(e, john) ∧ quick(e)]. Now the entailment falls out automatically: if ∃e[run(e) ∧ agent(e, john) ∧ quick(e)] is true, then ∃e[run(e) ∧ agent(e, john)] is also true, because you simply drop the conjunct. Adverbs are existential statements about the same event, not modifications of the predicate itself.
+The **Davidsonian analysis** reanalyzes verbs as relations that include an event participant. Instead of "ran(john)" as a one-place predicate, Davidson added an event argument, ∃e[run(john, e)]. Written with the separate role predicates of the neo-Davidsonian version described below, the logical form becomes ∃e[run(e) ∧ agent(e, john)]: there exists an event *e* such that *e* is a running event and John is the agent of *e*. Adverbs become predicates over the same event variable, conjoined to the main predication: "John ran quickly" → ∃e[run(e) ∧ agent(e, john) ∧ quick(e)]. Now the entailment falls out automatically: if ∃e[run(e) ∧ agent(e, john) ∧ quick(e)] is true, then ∃e[run(e) ∧ agent(e, john)] is also true, because you simply drop the conjunct. Adverbs are existential statements about the same event, not modifications of the predicate itself.
 
 The **neo-Davidsonian extension** separates thematic roles entirely from the verb's argument structure. In the original Davidson, "John saw Mary" might still embed the agent and patient directly. In the neo-Davidsonian version, even subject and object are introduced as separate conjuncts: ∃e[see(e) ∧ agent(e, john) ∧ patient(e, mary)]. This modularity pays off for **passivization**: "Mary was seen" simply drops the agent conjunct and promotes the patient — the event predicate and the patient role remain, and the agent is existentially closed or suppressed. The semantics of passives no longer requires a separate lexical entry; it follows from the structure of the event representation.
 

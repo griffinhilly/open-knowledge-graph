@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Phonotactic constraints formally specify which sound sequences are permissible in a language (e.g., onset clusters must satisfy sonority sequencing). These constraints can be expressed as formal rules, forbidden structures, or ranked preferences (in Optimality Theory).
 
+## How It's Best Learned
+Give each segment class a sonority index (for example stops 1, fricatives 2, nasals 3, liquids 4, glides 5, vowels 6) and plot onsets such as /pl/, /tr/, /lp/ and /sp/ as rising or falling lines. Then state German final devoicing twice, once as a forbidden structure over feature matrices and once as *VOICED-CODA ranked above IDENT-VOICE, and check that both versions reject the same forms.
+
+## Common Misconceptions
+- The Sonority Sequencing Principle has no exceptions. (Many languages, including English, allow /s/ + stop onsets such as /sp/ and /st/, where sonority falls before it rises.)
+- A sequence that is illegal at the start of a word is illegal everywhere. (Phonotactic constraints are positional: English bars /ŋ/ in onsets but allows it in codas, as in sing.)
+- Phonotactic judgments are all-or-nothing. (Speakers rate invented words on a gradient, so some unattested clusters sound worse than others; many models assign weights or probabilities rather than a strict yes or no.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Temporal logic formalizes the semantics of tense by quantifying over time intervals and assigning truth values relative to moments. Past, present, and future tenses are formalized as assertions about when events hold relative to the speech time.
 
+## How It's Best Learned
+Draw a timeline for each English form of one verb and mark S, R and E. Contrast "She left" (E and R together, before S), "She has left" (E before R, with R at S) and "She had left" (E before R, R before S). Then use the diagrams to give a Reichenbach-style account of why "She has left yesterday" sounds wrong: "yesterday" places R in the past, while the present perfect puts R at S.
+
+## Common Misconceptions
+- Tense locates the event relative to now, and nothing more. (Reichenbach's analysis adds a reference time: the simple past and the present perfect both place E before S but differ in where R falls.)
+- Each tense form has one fixed time meaning. (English present forms can describe scheduled future events, as in "The train leaves at six," and habits, as in "She walks to work.")
+- Tense and aspect are the same category. (Tense locates a situation in time; aspect concerns how the situation is viewed, so "She ran" and "She was running" share past tense but differ in aspect.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ Temporal logic formalizes the semantics of tense by quantifying over time interv
     - "R equals S, with E before both — the reference point is identical to the speech time, placing only the event in the past"
     - "E equals R, both before S — the event and reference time coincide at a single past moment"
   answer: 1
-  explanation: "In 'She had left before I arrived': E = the leaving event, R = the arriving event (the reference point from which the leaving is viewed), S = the moment of utterance. The leaving (E) preceded the arriving (R), which in turn preceded the speech moment (S): E < R < S. This is what makes the past perfect different from simple past — simple past is just E, R before S with R≈E, while past perfect requires a distinct earlier event anchored to an intermediate reference point. The R point is what Reichenbach added to Prior's simpler framework to distinguish these tenses."
+  explanation: "In 'She had left before I arrived': E = the leaving event, R = the arriving event (the reference point from which the leaving is viewed), S = the moment of utterance. The leaving (E) preceded the arriving (R), which in turn preceded the speech moment (S): E < R < S. This is what makes the past perfect different from simple past — simple past is just E, R before S with R≈E, while past perfect requires a distinct earlier event anchored to an intermediate reference point. The R point is what lets Reichenbach's three-point analysis distinguish these tenses, which Prior's simpler operator framework treats less directly."
 
 - question: "A researcher proposes evaluating all tensed sentences at a single world-speech-time pair — using only the speech time S, with no separate reference time R. Which pair of tenses would this framework fail to distinguish?"
   type: multiple-choice

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Wind-driven circulation is forced by surface wind stress and produces large-scale gyres and boundary currents; buoyancy-driven circulation is forced by surface heat and freshwater fluxes and drives deep overturning cells like the Atlantic Meridional Overturning Circulation. Both systems interact and together transport heat globally. Changes in either wind stress or surface buoyancy fluxes can alter ocean circulation and climate, with different regional impacts.
 
+## How It's Best Learned
+Draw an Atlantic map and a north-south depth section side by side. On the map, draw the gyres and boundary currents and mark the wind pattern. On the section, draw the overturning cell and mark the sinking regions and the Southern Ocean upwelling. Trace one water parcel through both, then predict how each picture changes if the westerlies weaken or the subpolar surface freshens.
+
+## Common Misconceptions
+- The Gulf Stream and the AMOC are the same current. (The Gulf Stream is mainly the western boundary current of the wind-driven subtropical gyre, and only part of its flow belongs to the overturning, so the AMOC could weaken while a strong Gulf Stream continues.)
+- Deep water forms wherever surface water gets cold. (Sinking to great depth happens in a few regions, such as the Nordic and Labrador Seas and the shelves around Antarctica, where cooling, high salinity or brine released by forming sea ice make surface water dense enough to sink.)
+- Wind moves only the surface layer, so it plays no part in the deep circulation. (Ekman divergence under the Southern Ocean westerlies draws deep water up to the surface, which closes the overturning loop.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +66,7 @@ Wind-driven circulation is forced by surface wind stress and produces large-scal
 - question: "Wind-driven circulation primarily affects the upper ~1,000 meters of the ocean, while buoyancy-driven thermohaline circulation extends through the full depth of the ocean."
   type: true-false
   answer: true
-  explanation: "This depth distinction is fundamental. Wind stress decays with depth and directly drives circulation only in the upper ocean — roughly the top 1,000 meters, encompassing the mixed layer and the thermocline. Below this, wind forcing is negligible. Buoyancy-driven circulation, by contrast, operates at all depths: surface water sinks in deep water formation regions, fills the abyssal ocean, and returns to the surface over ~1,000-year timescales. The full conveyor belt of thermohaline circulation is a whole-ocean phenomenon driven by surface density contrasts, not wind."
+  explanation: "This depth distinction is fundamental. Wind stress decays with depth and directly drives circulation only in the upper ocean — roughly the top 1,000 meters, encompassing the mixed layer and the thermocline. The main exception is the Southern Ocean, where the wind-driven Antarctic Circumpolar Current reaches the sea floor. Buoyancy-driven circulation, by contrast, operates at all depths: surface water sinks in deep water formation regions, fills the abyssal ocean, and returns to the surface over ~1,000-year timescales. The full conveyor belt of thermohaline circulation is a whole-ocean phenomenon driven by surface density contrasts, with Southern Ocean winds helping to close the loop."
 
 - question: "Why is the Southern Ocean critical to the thermohaline circulation, even though deep water forms primarily in the North Atlantic? What would happen to the thermohaline circulation if Southern Ocean winds weakened significantly?"
   type: short-answer

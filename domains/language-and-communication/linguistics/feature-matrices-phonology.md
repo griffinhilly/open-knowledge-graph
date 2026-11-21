@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Sounds are formally represented as matrices of binary or multi-valued features (e.g., [+voice], [+anterior]). This allows systematic statement of which feature combinations form natural classes and how features change in phonological processes.
 
+## How It's Best Learned
+Make a small chart for /p t k b d g m n f v s z/ with the features [voice], [continuant], [sonorant], [nasal], [labial], [coronal] and [dorsal]. Find the fewest feature values that pick out {p, t, k}; in this chart [−voice, −continuant] does it. Then try {p, s, g} and confirm that no combination selects those three without others. Finally, write /t/ → [d] as a change to one row of the matrix.
+
+## Common Misconceptions
+- Adding features to a description makes the class bigger. (Each added value narrows the class: in English [−continuant] covers the oral stops, affricates and nasals, while [−continuant, −voice] leaves /p t k tʃ/.)
+- Any group of sounds that undergoes a rule together counts as a natural class. (A natural class is a set that shared feature values pick out without including other sounds; a set that can be stated only as a list is not natural in this sense, and phonologists look for another analysis.)
+- Every segment must have a + or − value for every feature. (Many analyses leave predictable values unspecified, and some frameworks use privative features that are either present or absent.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Sounds are formally represented as matrices of binary or multi-valued features (
     - "[+nasal] — all allow air to flow through the nasal cavity"
     - "[−continuant] — all are produced with complete oral closure"
   answer: 2
-  explanation: "The feature [+nasal] uniquely defines the class {m, n, ŋ} — all three are nasal consonants in which the velum is lowered and air flows through the nose. [+labial] applies only to /m/; [+voice] includes many other consonants (b, d, g, v, z, etc.); [−continuant] includes all oral stops as well. A natural class must be the most restrictive (smallest) set of features that picks out exactly the sounds that behave together. The [+nasal] specification is both necessary and sufficient to identify this class."
+  explanation: "The feature [+nasal] uniquely defines the class {m, n, ŋ} — all three are nasal consonants in which the velum is lowered and air flows through the nose. [+labial] applies only to /m/; [+voice] includes many other consonants (b, d, g, v, z, etc.); [−continuant] includes all oral stops as well. A natural class is best described by the smallest set of feature values that picks out exactly the sounds that behave together. The [+nasal] specification is both necessary and sufficient to identify this class."
 
 - question: "Feature matrices reveal not just what changes in a phonological process but also what remains constant — and this is as analytically important as identifying the change."
   type: true-false
@@ -67,7 +75,7 @@ Sounds are formally represented as matrices of binary or multi-valued features (
 
 From your work with **phonological features**, you know that sounds are not atomic — they are bundles of articulatory and acoustic properties. A **feature matrix** is simply the formal notation that makes this explicit: instead of writing a sound as a symbol (like /p/ or /d/), you write it as a column of feature-value pairs, each feature set to + or − depending on whether the sound has that property. The matrix for /b/, for example, would show [+voice], [+labial], [−nasal], [+stop] (in whatever feature system you're using). Together these values uniquely identify the segment.
 
-The power of the matrix representation is what it reveals about groups of sounds. Consider the set {p, b, t, d, k, g} — these are English stops. What do they all share? In feature notation, they all have the value [+stop] (or [−continuant] in some frameworks). That shared feature is the formal definition of their **natural class**: a group of sounds that share one or more features and that behave as a unit in phonological rules. Rules can then be written with feature specifications rather than lists of individual sounds. Instead of saying "voicing assimilation affects /p/, /t/, /k/," you say it affects [−voice, +stop], which is both more general and more explanatory.
+The power of the matrix representation is what it reveals about groups of sounds. Consider the set {p, b, t, d, k, g} — these are English stops. What do they all share? In feature notation, they all have the value [+stop] (in frameworks without [stop], [−continuant, −sonorant] comes close, though it also takes in the affricates). That shared feature is the formal definition of their **natural class**: a group of sounds that share one or more features and that behave as a unit in phonological rules. Rules can then be written with feature specifications rather than lists of individual sounds. Instead of saying "voicing assimilation affects /p/, /t/, /k/," you say it affects [−voice, +stop], which is both more general and more explanatory.
 
 Feature matrices earn their complexity in the description of **phonological processes**. When a rule changes /t/ to /d/ before a voiced consonant, the matrix representation makes the process transparent: only the value of [voice] changes from − to +; every other feature value stays the same. This partial-change representation is impossible with symbols alone. The matrix shows you *exactly* what changes and what remains constant — which is the linguist's goal when writing a rule.
 

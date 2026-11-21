@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Categorial grammar assigns types (e.g., (NP\S)/NP for a transitive verb) to words, where ⟨e,t⟩ represents functions and slash denotes directionality. Syntax is reduction: applying a function of type A/B to an argument of type B yields type A, directly integrating syntax and semantics.
 
+## How It's Best Learned
+Derive a sentence by hand. Under each word of "Mary likes the black cats" write its type: NP, (NP\S)/NP, NP/N, N/N, N. Cancel step by step: black + cats gives N, the + N gives NP, likes + NP gives NP\S, and Mary + NP\S gives S. Then try "likes Mary cats" and find the step where reduction blocks.
+
+## Common Misconceptions
+- The slash direction is a matter of notation and does not affect grammaticality. (The direction encodes word order: in this notation A/B looks for B on its right and B\A looks for B on its left, so changing a slash changes which strings reduce to S.)
+- NP\S means the same thing in every textbook. (Conventions differ: in the style used here NP\S takes an NP on its left to give S, while Combinatory Categorial Grammar writes the same category as S\NP, with the result first.)
+- Categorial grammar can use nothing but function application. (Classic categorial grammar uses application alone, but Combinatory Categorial Grammar adds rules such as function composition and type raising, and the Lambek calculus derives similar rules as theorems.)
+
 ## Questions
 
 ```yaml
@@ -45,12 +53,12 @@ Categorial grammar assigns types (e.g., (NP\S)/NP for a transitive verb) to word
 - question: "In categorial grammar, a string of words is grammatical if and only if its component types reduce to type S through function application."
   type: true-false
   answer: true
-  explanation: "This is the core principle. Every grammatical sentence reduces to type S; any combination that fails to reduce — because wrong types are adjacent or directionality is violated — is ungrammatical. There is only one combinatory rule: function application (A/B + B → A, or B + B\\A → A). The entire grammar is this single rule applied to a typed lexicon. Grammaticality is a global property: the whole string must reduce, not merely adjacent pairs."
+  explanation: "This is the core principle. Every grammatical sentence reduces to type S; any combination that fails to reduce — because wrong types are adjacent or directionality is violated — is ungrammatical. In classic categorial grammar there is only one combinatory rule: function application (A/B + B → A, or B + B\\A → A). The entire grammar is this single rule applied to a typed lexicon. Grammaticality is a global property: the whole string must reduce, not merely adjacent pairs."
 
 - question: "Categorial grammar requires separate word-order rules — such as 'subjects precede verbs in English' — in addition to type assignments, just as phrase-structure grammars do."
   type: true-false
   answer: false
-  explanation: "This is precisely the elegance of the framework. Word order is not stipulated separately — it is encoded in the slash directionality of the type assignments. A forward slash requires the argument to the right; a backward slash requires it to the left. Subject-before-verb order in English emerges because subjects bear the '\\' type, requiring the predicate to their right. Languages with different word orders receive the same functional types but with different slash orientations. Word-order variation is a systematic consequence of type directionality, not an additional set of rules."
+  explanation: "This is precisely the elegance of the framework. Word order is not stipulated separately — it is encoded in the slash directionality of the type assignments. A forward slash requires the argument to the right; a backward slash requires it to the left. Subject-before-verb order in English emerges because the predicate bears the '\\' type (NP\\S), requiring its subject NP to its left. Languages with different word orders receive the same functional types but with different slash orientations. Word-order variation is a systematic consequence of type directionality, not an additional set of rules."
 
 - question: "In what sense does categorial grammar 'integrate syntax and semantics,' and why is this considered an advantage?"
   type: short-answer

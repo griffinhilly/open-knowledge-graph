@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The surface energy budget partitions incoming solar radiation into reflected shortwave radiation, latent heat flux, sensible heat flux, and ground heat storage. This balance varies regionally and temporally, determining surface temperature and driving local climate. Changes in surface properties or atmospheric composition alter the balance, making this a critical link between atmospheric forcing and climate response.
 
+## How It's Best Learned
+Work one midday budget by hand. Compute net radiation as (1 − α)S↓ + L↓ − L↑, subtract the ground heat flux, and split the rest using the Bowen ratio β = H/LE. With 500 W/m² available, β = 0.25 gives H = 100 and LE = 400 W/m², while β = 4 gives H = 400 and LE = 100 W/m². Then compare flux-tower data from a forest and a desert.
+
+## Common Misconceptions
+- Evaporation removes energy from the climate system. (The energy travels upward in water vapor and is released when the vapor condenses, often far away. Evaporation cools the surface while warming the air where clouds form.)
+- Downward longwave radiation is small next to sunlight. (Averaged over the globe, the downward longwave radiation reaching the surface from the atmosphere is about twice the sunlight the surface absorbs.)
+- Ground heat flux can be ignored. (Over a full day it is often small on land, but at midday it can take a sizable share of net radiation, especially over bare dry soil. Over the oceans, heat storage is a large term.)
+
 ## Questions
 
 ```yaml
@@ -62,7 +70,7 @@ The surface energy budget partitions incoming solar radiation into reflected sho
 
 - question: "Why do urban areas tend to be warmer than surrounding rural areas (the urban heat island effect)? Explain using the surface energy balance framework."
   type: short-answer
-  answer: "Urban surfaces (concrete, asphalt) differ from rural vegetation in three key ways. First, low albedo means urban surfaces absorb more solar radiation, increasing available energy. Second, impervious surfaces have negligible latent heat flux — no vegetation to transpire, and water runs off rather than evaporating — so the Bowen ratio is very high (most energy becomes sensible heat). Third, urban surfaces have low thermal conductivity relative to their heat capacity, storing heat during the day and releasing it slowly at night. The result is that more energy enters the urban surface, and more of that energy goes into warming the air rather than evaporating water, producing the characteristic heat island."
+  answer: "Urban surfaces (concrete, asphalt) differ from rural vegetation in three key ways. First, low albedo means urban surfaces absorb more solar radiation, increasing available energy. Second, impervious surfaces have negligible latent heat flux — no vegetation to transpire, and water runs off rather than evaporating — so the Bowen ratio is very high (most energy becomes sensible heat). Third, urban materials such as concrete and asphalt conduct and store large amounts of heat during the day and release it slowly at night. The result is that more energy enters the urban surface, and more of that energy goes into warming the air rather than evaporating water, producing the characteristic heat island."
   explanation: "This illustrates why surface energy balance is not just an academic framework — it explains real policy-relevant phenomena. Urban greening (parks, green roofs, street trees) reduces heat islands by restoring latent heat flux. Cool roofs (high albedo coatings) reduce available energy. Both strategies target different terms in the same energy budget equation. Understanding the budget lets you quantify the expected benefit of each intervention."
 ```
 

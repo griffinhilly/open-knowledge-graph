@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 A two-layer model divides the climate system into a surface and an atmosphere, each with a temperature. This simplified model captures the essential physics that atmospheric back-radiation increases surface temperature while maintaining radiative balance to space. Despite its simplicity, it reproduces key climate sensitivities and feedback mechanisms, making it useful for understanding how atmospheric properties control surface warming.
 
+## How It's Best Learned
+Write the two balances with S ≈ 240 W/m² of absorbed sunlight: surface S + εσTa⁴ = σTs⁴, and atmosphere εσTs⁴ = 2εσTa⁴. Solving gives Ts⁴ = 2S/[σ(2 − ε)]. Tabulate Ts for ε = 0, 0.5, 0.8 and 1 (about 255, 274, 290 and 303 K), then find the ε that gives the observed 288 K (about 0.77).
+
+## Common Misconceptions
+- A colder atmosphere cannot warm a warmer surface, so back-radiation breaks the second law. (Net heat still flows from the warmer surface to the colder atmosphere. Back-radiation reduces the surface's net loss, so the surface must reach a higher temperature to shed the sunlight it absorbs.)
+- With ε = 1 the layer traps all the surface's infrared, so the surface heats without limit. (A single fully absorbing layer gives a finite surface temperature, 2^(1/4) times the effective temperature, or about 303 K. More warming in this framework requires more layers.)
+- The absorbing atmospheric layer ends up warmer than the surface. (The atmosphere's balance gives Ta = Ts/2^(1/4), about 84% of the surface temperature in kelvin, so the layer is colder than the surface.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ A two-layer model divides the climate system into a surface and an atmosphere, e
 - question: "When greenhouse gas concentrations increase, both the surface and the stratosphere warm, because the atmosphere retains more energy overall."
   type: true-false
   answer: false
-  explanation: "The stratosphere actually cools when greenhouse gases increase — a counterintuitive but observationally confirmed signature. In the two-layer framework: higher emissivity directs more energy downward (back-radiation) rather than upward, forcing the upper atmospheric layer to cool to maintain radiative balance to space. The troposphere and surface warm while the stratosphere cools. This stratospheric cooling fingerprint is one of the key observational tests distinguishing greenhouse warming from solar-driven warming."
+  explanation: "The stratosphere actually cools when greenhouse gases increase — a counterintuitive but observationally confirmed signature. This surface-plus-one-layer model cannot show it, because here the atmospheric layer warms as emissivity rises; explaining stratospheric cooling needs a more detailed model, for example one in which the upper layer is also heated by absorbed sunlight, as the real stratosphere is by ozone. The troposphere and surface warm while the stratosphere cools. This stratospheric cooling fingerprint is one of the key observational tests distinguishing greenhouse warming from solar-driven warming."
 
 - question: "Using the two-layer energy balance model, explain why increasing atmospheric emissivity causes surface warming without any change in incoming solar radiation."
   type: short-answer
@@ -75,4 +83,4 @@ The key insight is that the atmosphere is partly transparent to incoming shortwa
 
 Writing out the energy balance equations for each layer makes the physics concrete. The atmosphere must be in radiative equilibrium: the infrared it absorbs from below must equal the total infrared it emits (upward plus downward). The surface must also balance: absorbed solar radiation plus atmospheric back-radiation must equal the surface's upward infrared emission. Solving these two coupled equations simultaneously yields both temperatures. When atmospheric emissivity is zero (no greenhouse gases), the model collapses back to the simple one-layer case. As emissivity increases toward one, the surface temperature rises — quantifying how greenhouse gas concentration controls warming.
 
-Despite having only two layers and no convection, winds, or ocean currents, this model captures the essential **climate sensitivity** concept: how much surface temperature changes per unit change in atmospheric properties. You can perturb the model — increase emissivity to simulate adding CO₂ — and calculate the resulting surface warming. This is the conceptual foundation for understanding climate feedbacks in more complex general circulation models. The two-layer model also reveals why the stratosphere cools when the troposphere warms under increased greenhouse forcing: the atmospheric layer must still radiate enough energy to space, but with more back-radiation going downward, the upper layer's temperature adjusts differently than the surface. This counterintuitive result, confirmed by observations, emerges naturally from the two-layer framework.
+Despite having only two layers and no convection, winds, or ocean currents, this model captures the essential **climate sensitivity** concept: how much surface temperature changes per unit change in atmospheric properties. You can perturb the model — increase emissivity to simulate adding CO₂ — and calculate the resulting surface warming. This is the conceptual foundation for understanding climate feedbacks in more complex general circulation models. The model also has a clear limit: it cannot show the observed cooling of the stratosphere under added greenhouse gases, because here the atmospheric layer warms as emissivity rises. Explaining stratospheric cooling needs a more detailed model, for example one in which the upper layer is also heated by absorbed sunlight, as the real stratosphere is by ozone.

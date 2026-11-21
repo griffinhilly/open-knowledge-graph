@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Solar irradiance varies on 11-year (sunspot cycle) and longer timescales. Total solar irradiance variations are ~0.1%, corresponding to a forcing of ~0.2 W/m² at the 11-year peak, small compared to greenhouse gas forcing. However, solar variability may have contributed to the Maunder Minimum cooling (17th century) and continues to modulate climate on decadal timescales. Solar forcing is well-constrained from satellite observations and paleoclimate proxies.
 
+## How It's Best Learned
+Convert the cycle amplitude to a forcing yourself: ΔF ≈ ΔTSI × (1 − albedo)/4, so 1.4 W/m² × 0.7/4 ≈ 0.25 W/m², close to the usual 0.2 W/m² figure. Then plot the satellite TSI record since 1978 against global temperature, and a cosmogenic-isotope reconstruction against temperature over the last millennium. In each, compare the size of the 11-year cycle with any long-term trend.
+
+## Common Misconceptions
+- A 0.1% change in TSI means a 1.4 W/m² forcing on Earth. (TSI is measured on a surface facing the Sun. Spreading it over the whole sphere divides it by 4, and about 30% is reflected, so the global-mean forcing is closer to 0.2–0.25 W/m².)
+- Solar output varies by the same 0.1% at every wavelength. (Ultraviolet output varies by several percent or more over the cycle, which affects stratospheric ozone and heating. This is one route by which solar effects on regional climate can differ from what TSI alone suggests.)
+- The Maunder Minimum caused the Little Ice Age. (Cold conditions of the Little Ice Age began before the Maunder Minimum and also reflect clusters of volcanic eruptions and internal variability. Reconstructions differ on how much the solar minimum contributed.)
+
 ## Questions
 
 ```yaml
@@ -40,7 +48,7 @@ Solar irradiance varies on 11-year (sunspot cycle) and longer timescales. Total 
     - "The claim fails quantitatively — the 11-year solar cycle produces a peak forcing of ~0.2 W/m², far too small to account for warming driven by ~2.7 W/m² of greenhouse gas forcing"
     - "The claim is consistent with the data because the Maunder Minimum caused significant cooling, so a high-solar period should cause equivalent warming"
   answer: 2
-  explanation: "The quantitative mismatch is decisive. Satellite observations since 1978 show TSI varies by about 0.1% (roughly 1.4 W/m²) over the solar cycle, translating to a radiative forcing at Earth's surface of only ~0.2 W/m² at peak. Cumulative anthropogenic greenhouse gas forcing since pre-industrial times is approximately 2.7 W/m² and growing. A 0.2 W/m² forcing cannot drive warming that a 2.7 W/m² forcing produces. Moreover, solar activity has shown no net upward trend since the 1980s, while global temperatures have continued rising — further falsifying the solar-as-primary-driver hypothesis."
+  explanation: "The quantitative mismatch is decisive. Satellite observations since 1978 show TSI varies by about 0.1% (roughly 1.4 W/m²) over the solar cycle, translating to a global-mean radiative forcing of only ~0.2 W/m² at peak. Cumulative anthropogenic greenhouse gas forcing since pre-industrial times is approximately 2.7 W/m² and growing. A 0.2 W/m² forcing cannot drive warming that a 2.7 W/m² forcing produces. Moreover, solar activity has shown no net upward trend since the 1980s, while global temperatures have continued rising — further falsifying the solar-as-primary-driver hypothesis."
 
 - question: "Why is the Sun slightly brighter at sunspot maximum, even though sunspot maximum means more dark spots covering the solar surface?"
   type: multiple-choice

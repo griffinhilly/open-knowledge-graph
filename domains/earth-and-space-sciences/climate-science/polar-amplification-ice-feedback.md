@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Polar amplification—Arctic and Antarctic regions warming faster than the global average—is primarily driven by the ice-albedo feedback: as ice melts, darker ocean or land is exposed, absorbing more solar radiation and causing further melting. Additional feedback mechanisms (lapse-rate, water-vapor, cloud feedbacks) also contribute. Paleoclimate records confirm that ice-albedo feedback is strong; future Arctic warming is predicted to exceed global-mean warming by a factor of 2–3, with profound effects on Arctic ecosystems and global climate patterns.
 
+## How It's Best Learned
+Start with one number: replacing sea ice (albedo about 0.6) with open ocean (about 0.07) under 200 W/m² of summer sunlight at the surface adds about 106 W/m² of absorbed energy. Then sketch tropical and Arctic temperature profiles before and after warming to see the lapse-rate effect. Finish with seasonal maps of Arctic warming, which show when the summer heat stored in the ocean reappears.
+
+## Common Misconceptions
+- Arctic amplification is largest in summer, when the sea ice melts. (Surface warming is largest in autumn and winter. Heat absorbed by open water in summer is stored in the ocean and released to the air as the ice re-forms, and thinner winter ice insulates the air less from the ocean.)
+- A positive feedback makes warming run away without limit. (A positive feedback enlarges the response, but the planet's infrared emission rises with temperature, so the system settles at a new, warmer equilibrium unless the combined feedbacks exceed that restoring effect.)
+- Without snow and sea ice there would be no polar amplification. (Model experiments with the surface-albedo feedback switched off still produce polar amplification, usually weaker, through the lapse-rate feedback and changes in poleward heat transport.)
+
 ## Questions
 
 ```yaml

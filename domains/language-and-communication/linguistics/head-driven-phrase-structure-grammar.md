@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Head-Driven Phrase Structure Grammar (HPSG) builds on typed feature structures to represent phrases. The head of a phrase determines key properties; constituents are gathered in valence lists that track which arguments are satisfied. Structure-sharing encodes agreement and long-distance dependencies.
 
+## How It's Best Learned
+Write lexical entries for "she," "devours" and "pizza" with HEAD, SPR and COMPS values, then combine them by hand: the Head-Complement rule builds the VP and empties COMPS, and the Head-Specifier rule builds the S and empties SPR. Mark shared values with boxed tags. Then build a topicalized version, "Pizza, she devours," and follow the SLASH value from the missing object up to the fronted NP.
+
+## Common Misconceptions
+- HPSG is a phrase structure grammar with features added to each rule. (HPSG uses a few very general rule schemata; most grammatical information sits in richly structured lexical entries organized in a type hierarchy.)
+- The boxed tags in an attribute-value matrix number the steps of a derivation. (A tag marks token identity: every occurrence of the same tag is one and the same value, not a copy.)
+- Without movement, HPSG cannot link a fronted phrase to its gap. (The SLASH feature records the missing element at the gap and passes it up the tree until a filler satisfies it.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +79,4 @@ The central organizing concept is the **head**. Every grammatical phrase has a h
 
 Arguments and complements are tracked through **valence lists** — specifically, the COMPS (complements) and SPR (specifier) lists. A transitive verb like "devours" begins with a non-empty COMPS list requiring a noun phrase object. When it combines with its object, the complement is consumed off the list: the resulting verb phrase has an empty COMPS list. This is the grammar's way of encoding subcategorization. A well-formed sentence is one where all valence requirements have been satisfied — every list is empty at the top of the tree.
 
-**Structure-sharing** — the use of co-indexed values across different parts of a feature structure — is what makes long-distance dependencies tractable without movement. In a sentence like "Which book did she read?", the gap inside the relative clause is linked to the fronted wh-word not by moving anything but by propagating a SLASH feature up the tree from the gap site to the point where it is discharged. Structure-sharing ensures the phonological, syntactic, and semantic properties of the filler and the gap are kept identical — they are the same object in the data structure, not two copies that need to be kept in sync. This is the formal payoff of the unification mechanism: identity constraints are natural and automatic rather than imposed by stipulation.
+**Structure-sharing** — the use of co-indexed values across different parts of a feature structure — is what makes long-distance dependencies tractable without movement. In a sentence like "Which book did she read?", the gap after "read" is linked to the fronted wh-word not by moving anything but by propagating a SLASH feature up the tree from the gap site to the point where it is discharged. Structure-sharing ensures the phonological, syntactic, and semantic properties of the filler and the gap are kept identical — they are the same object in the data structure, not two copies that need to be kept in sync. This is the formal payoff of the unification mechanism: identity constraints are natural and automatic rather than imposed by stipulation.

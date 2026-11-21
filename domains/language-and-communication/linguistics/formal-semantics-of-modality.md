@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Modal logic formalizes modality using possible worlds: a sentence is necessarily true if it holds in all accessible worlds, possibly true if it holds in some. Accessibility relations between worlds encode different modal systems (deontic, epistemic, etc.).
 
+## How It's Best Learned
+Draw a three-world model with arrows for accessibility. For example, let w1 access w1 and w2, let w2 access w3 alone, and make p true at w1 and w2. Then □p is true at w1, but ◇p is false at w2. Next, redraw the arrows for an epistemic and a deontic reading of one "must" sentence and compare which worlds each reading quantifies over.
+
+## Common Misconceptions
+- "Might p" means p is likely. (Epistemic "might" requires one accessible world where p holds; it makes no claim about probability.)
+- Necessity means truth in every conceivable world. (Modals quantify over the accessible worlds: "You must pay the fee" ranges over worlds that follow the rules, not over all possible worlds.)
+- Deontic "must p" entails p. (Obligations can go unmet, so deontic accessibility is usually taken to be non-reflexive, and □p → p fails on deontic readings.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Modal logic formalizes modality using possible worlds: a sentence is necessarily
     - "'It rains tomorrow' is true in at least one world accessible from the current world given what the speaker knows"
     - "'It rains tomorrow' is true in the majority of worlds accessible from the current world"
   answer: 2
-  explanation: "◇φ (possibly φ) is true at world w iff there exists at least one world v such that wRv and φ is true at v. 'Might' is an existential quantifier over accessible worlds — it requires only one accessible world where it rains. This contrasts with □φ (necessarily φ / 'must'), which requires rain in *all* accessible worlds. The common error is thinking 'might' means something weaker than its formal definition — e.g., 'probably' or 'more likely than not.' Formally, 'might' asserts only that the complement of one accessible world is non-empty, which is a much weaker claim."
+  explanation: "◇φ (possibly φ) is true at world w iff there exists at least one world v such that wRv and φ is true at v. 'Might' is an existential quantifier over accessible worlds — it requires only one accessible world where it rains. This contrasts with □φ (necessarily φ / 'must'), which requires rain in *all* accessible worlds. The common error is thinking 'might' means something stronger than its formal definition — e.g., 'probably' or 'more likely than not.' Formally, 'might' asserts only that the set of accessible worlds where it rains is non-empty, which is a much weaker claim."
 
 - question: "'It is necessarily true that 2+2=4' means the same thing as 'It is actually true that 2+2=4' — both are asserting truth in the world we inhabit."
   type: true-false

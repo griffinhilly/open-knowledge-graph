@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Paleoclimate records reveal rapid climate shifts on decadal to centennial timescales, including Dansgaard-Oeschger events (abrupt warming/cooling cycles during glacial periods), Heinrich Events (massive ice-sheet collapses), and the Younger Dryas. These events are linked to ocean circulation instabilities and freshwater forcing. Understanding paleoclimate tipping points informs assessments of whether modern climate could exhibit sudden transitions if pushed by anthropogenic forcing.
 
+## How It's Best Learned
+Line up a Greenland ice-core δ¹⁸O record for 60,000 to 10,000 years ago with a North Atlantic ice-rafted debris record and an Antarctic ice-core record on a shared timescale. Mark each D-O warming, each Heinrich layer and the Younger Dryas. Measure how long each warming took, and note what Antarctica was doing during each northern cold interval.
+
+## Common Misconceptions
+- Abrupt events recorded in Greenland hit the whole planet the same way. (The largest signals were in the North Atlantic region. Antarctic records often show gradual warming during northern cold intervals, the pattern called the bipolar seesaw.)
+- Heinrich events and Dansgaard-Oeschger events are two names for the same thing. (D-O events are the warming and cooling cycles recorded in Greenland. Heinrich events are iceberg discharges, marked by layers of ice-rafted debris, that occurred during some of the coldest stadials, every few D-O cycles.)
+- An abrupt event is fast from start to finish. (A D-O event typically began with warming over a few decades, but the cooling that followed was gradual over centuries before a final drop, so the cycle is strongly asymmetric.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ Paleoclimate records reveal rapid climate shifts on decadal to centennial timesc
     - "Icebergs carry cold Arctic air masses southward via the Labrador Current, chilling surface temperatures"
     - "Freshwater absorbs more solar radiation per unit volume than saltwater, cooling the mixed layer"
   answer: 1
-  explanation: "The Atlantic Meridional Overturning Circulation (AMOC) depends on dense, salty water sinking in the North Atlantic to drive the conveyor belt of heat transport. When large freshwater pulses (from melting ice sheets or draining glacial lakes) flood the surface ocean, they dilute the saltwater, reducing density and preventing sinking. The 'conveyor belt' stalls, cutting off the northward transport of tropical heat. Without this heat source, North Atlantic temperatures plunge rapidly. This mechanism explains why D-O events, Heinrich Events, and the Younger Dryas all involved sudden cessation of AMOC."
+  explanation: "The Atlantic Meridional Overturning Circulation (AMOC) depends on dense, salty water sinking in the North Atlantic to drive the conveyor belt of heat transport. When large freshwater pulses (from melting ice sheets or draining glacial lakes) flood the surface ocean, they dilute the saltwater, reducing density and preventing sinking. The 'conveyor belt' stalls, cutting off the northward transport of tropical heat. Without this heat source, North Atlantic temperatures plunge rapidly. This is the leading explanation for the AMOC weakening seen during D-O stadials, Heinrich Events and the Younger Dryas, though the D-O mechanism is still debated."
 
 - question: "Dansgaard-Oeschger events show that Greenland temperatures rose 8–15°C in as little as a few decades — a rate of change far too fast to be explained by gradual orbital or greenhouse gas forcing alone."
   type: true-false

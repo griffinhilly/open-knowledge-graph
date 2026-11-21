@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Earth's orbital parameters—eccentricity (100 ky cycle), obliquity (41 ky), and precession (23 ky)—modulate solar insolation at the top of the atmosphere. The resulting radiation changes (1–2 W/m²) are small but trigger ice-sheet growth and decay through feedback mechanisms. The spectral pattern of glacial-interglacial cycles reflects these orbital frequencies, confirming the Milankovitch hypothesis that orbital forcing is a pacemaker of ice ages.
 
+## How It's Best Learned
+Plot a computed 65°N summer insolation series for the last 800,000 years beside a benthic δ¹⁸O stack, then compute the power spectrum of each. The insolation spectrum is dominated by precession and obliquity, while the δ¹⁸O record is dominated by the 100,000-year cycle. Then use an insolation calculator to change one orbital parameter at a time and see its seasonal and latitudinal signature.
+
+## Common Misconceptions
+- Ice ages happen when Earth as a whole receives less sunlight over the year. (Orbital cycles change the global annual total very little. They mainly shift sunlight between seasons and latitudes, and high-northern-latitude summer insolation matters most for ice sheets.)
+- Earth is closest to the Sun during northern summer, and that is why summer is warm. (Seasons come from axial tilt. Today perihelion falls in early January, during northern winter, and precession slowly moves perihelion through the seasons.)
+- The 100,000-year glacial cycle is driven by eccentricity's strong effect on insolation. (Eccentricity has the weakest direct effect of the three parameters. Its main role is to scale the size of the precession signal, and the strong 100,000-year rhythm is thought to involve ice-sheet and carbon-cycle dynamics.)
+- Orbital changes affect both hemispheres the same way at the same time. (Obliquity changes the seasonal contrast in both hemispheres together, but precession acts in opposite directions: when northern summer falls at perihelion, southern summer falls at aphelion.)
+
 ## Questions
 
 ```yaml

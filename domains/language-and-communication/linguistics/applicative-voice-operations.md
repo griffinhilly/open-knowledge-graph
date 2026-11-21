@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Applicative voice is a valency-increasing operation that promotes a peripheral thematic role (benefactive, locative, instrumental, malefactive) to object status. Applicative morphemes, frequent in Bantu languages, allow constructions like 'build-APPL a house for him' (benefactive applicative) to function as syntactically transitive or ditransitive structures.
 
+## How It's Best Learned
+Start from three versions of one event: a base clause ("cook food"), the same clause with a prepositional phrase ("cook food for him"), and the applicative ("cook-APPL him food"). Gloss each morpheme. Then run object tests on each noun phrase: can it become the subject of a passive, can the verb's object marker refer to it, does it sit right after the verb? Repeat for benefactive, locative and instrumental applicatives and compare.
+
+## Common Misconceptions
+- An applicative is a preposition fused onto the verb, with no syntactic effect. (The applied phrase becomes a core object; tests such as passivization and object agreement show it behaving like one.)
+- Applicatives are a Bantu peculiarity. (Bantu languages are the textbook case, but applicatives occur in many other families, including Austronesian languages such as Indonesian and many languages of the Americas.)
+- When an applicative creates two objects, both behave the same way. (Languages differ: in some, the applied object alone shows full object properties, while in others both objects can passivize or take object marking.)
+- Applicatives and causatives do the same thing. (Both add an argument, but a causative adds a new causer as subject, while an applicative adds a peripheral participant as object.)
+
 ## Questions
 
 ```yaml

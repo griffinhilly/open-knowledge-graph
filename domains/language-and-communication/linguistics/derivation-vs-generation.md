@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Generative approaches show how rules progressively build structures from base elements (derivation). Constraint-based approaches specify well-formedness conditions that structures must satisfy (generation). Both can model the same phenomena but differ in how they organize formal knowledge.
 
+## How It's Best Learned
+Write one grammar fragment both ways. As rewrite rules, S → NP VP, NP → Det N and VP → V NP derive "the dog chased the cat" step by step. As conditions, the same fragment says that every S node has an NP daughter followed by a VP daughter, and so on for NP and VP. Test "*dog the chased cat the" under each: no derivation produces it, and any tree for it breaks the NP condition.
+
+## Common Misconceptions
+- A derivation describes the order in which a speaker produces a sentence. (The order of rule applications is a formal property of the grammar; it is not, by itself, a model of real-time speech production.)
+- Constraint-based grammars have no rules. (HPSG and LFG include phrase-structure schemata and lexical rules; what makes them constraint-based is that these state conditions a structure must meet rather than ordered operations.)
+- One of the two styles has been shown to be correct. (Both can model much of the same data; the choice rests on arguments about explanation, learnability and processing, and remains debated.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +77,7 @@ Generative approaches show how rules progressively build structures from base el
 
 From your work with **constituent trees** and **phrase structure rules**, you know that a grammar can be written as a set of rules like S → NP VP, NP → Det N, and so on. These rules work by expansion: start with the symbol S, pick a rule that rewrites it, apply more rules to the resulting symbols, and continue until you have a string of words. The sequence of steps — each rule application transforming one symbolic expression into another — is a **derivation**. The final tree records the history of those steps. Derivational thinking asks: what is the *procedure* that built this structure?
 
-**Constraint-based** frameworks invert the question. Instead of asking how a structure is built step by step, they ask: what conditions must any well-formed structure satisfy? A constraint-based grammar specifies a set of constraints — requirements about word order, case, agreement, argument structure — and a structure is grammatical if and only if it satisfies all of them simultaneously. There is no ordered sequence of rule applications; all constraints evaluate the candidate structure at once. Lexical-Functional Grammar (LFG), Head-Driven Phrase Structure Grammar (HPSG), and Optimality Theory (OT) all work in this mode.
+**Constraint-based** frameworks invert the question. Instead of asking how a structure is built step by step, they ask: what conditions must any well-formed structure satisfy? A constraint-based grammar specifies a set of constraints — requirements about word order, case, agreement, argument structure — and a structure is grammatical if and only if it satisfies all of them simultaneously. There is no ordered sequence of rule applications; all constraints evaluate the candidate structure at once. Lexical-Functional Grammar (LFG) and Head-Driven Phrase Structure Grammar (HPSG) work in this mode. Optimality Theory (OT) is a related case: its constraints are ranked and violable, so the grammatical output is the candidate that best satisfies the ranking.
 
 The conceptual difference matters because it changes what "explanation" looks like. In a derivational account, explaining why a structure is ill-formed means showing that no valid derivation produces it — some rule was violated or failed to apply. In a constraint-based account, an ill-formed structure violates one or more constraints, and explaining it means identifying which constraints are at stake. In practice, both frameworks can capture the same empirical facts; the debate is partly about which organization better reflects the mental grammar humans actually use and which scales more gracefully to complex phenomena like long-distance dependencies, ellipsis, or cross-linguistic variation.
 

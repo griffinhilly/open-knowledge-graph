@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Large volcanic eruptions inject sulfur dioxide into the stratosphere, forming reflective sulfate aerosols that reduce solar radiation reaching the surface. Volcanic forcing is negative (cooling) and can exceed 1–2 W/m² for major eruptions, causing detectable global cooling lasting 1–3 years. Paleoclimate records document repeated volcanic forcing; modern observations show that volcanic aerosols perturb the climate system and provide natural experiments for understanding climate response to rapid forcing changes.
 
+## How It's Best Learned
+Use Pinatubo as the worked case. Plot stratospheric aerosol optical depth, the satellite-measured change in top-of-atmosphere flux and global surface temperature for 1990–1996 on one time axis. Fit an exponential decay to the aerosol curve to estimate the e-folding time, then measure how far the temperature minimum lags the forcing peak and explain the lag through the ocean's heat capacity.
+
+## Common Misconceptions
+- Volcanic ash is what cools the climate after an eruption. (Ash particles are large and fall out within days to weeks. The cooling that lasts a year or more comes from sulfate droplets formed from SO₂ in the stratosphere.)
+- Volcanoes emit more CO₂ than human activity, so they are a net warming influence. (Present-day volcanic CO₂ emissions are on the order of 1% of human emissions, and on human timescales the main climate effect of a large eruption is cooling from sulfate.)
+- A large eruption brings colder winters everywhere. (Observations after several large tropical eruptions showed warmer winters over parts of northern Eurasia, which has been linked to a stronger polar vortex. How much of this the eruptions caused is still debated.)
+
 ## Questions
 
 ```yaml

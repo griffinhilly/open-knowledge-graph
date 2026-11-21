@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Assimilation is a phonological process in which a sound becomes more similar to a neighboring sound, copying features of place, manner, or voicing. Examples include nasal assimilation (input /n/ becomes [m] before /p/) and voicing assimilation. Assimilation may be progressive, regressive, or mutual, and can be context-restricted.
 
+## How It's Best Learned
+Write the feature matrix of the prefix nasal and of each following consonant in indirect, impossible and illegal, then circle the features that change. Do the same for the plural suffix in cats and dogs. Then say incomplete, input and in case at normal speed and notice where your tongue or lips make the nasal; casual speech often gives [ŋ] before /k/ and [m] before /p/.
+
+## Common Misconceptions
+- Regressive assimilation means an earlier sound changes a later one. (Regressive, or anticipatory, assimilation runs backward: a later sound changes an earlier one, as when the /p/ of possible turns the prefix nasal into [m].)
+- Assimilation is sloppy or lazy speech. (It is regular and rule-governed; the English plural voicing pattern applies to new words as reliably as to old ones.)
+- Assimilation means a sound becomes identical to its neighbor. (Most assimilation copies one feature or a few, such as place or voicing; total assimilation, as in illegal, is one type among several.)
+- Spelling shows where assimilation happens. (Spelling records some cases, like im- in impossible, but many are spoken only: input is often said with [m] and in case with [ŋ], though the letter stays n.)
+
 ## Questions
 
 ```yaml
@@ -68,5 +77,5 @@ The clearest examples involve **place of articulation**. English has a prefix *i
 
 **Progressive assimilation** works in the opposite direction: the preceding sound influences the following one. The English plural suffix provides a classic example. The underlying form is /z/, but after voiceless consonants it surfaces as [s]: *cat-s* [kæts], *dog-z* [dɒgz]. The voicing value of the final consonant in the root propagates forward onto the suffix. You can describe this with a phonological rule you already know how to write: /z/ → [s] / [−voice] ___ (the suffix becomes voiceless when it follows a voiceless segment). This is assimilation of the **voicing** feature.
 
-**Total assimilation** — where a sound becomes completely identical to its neighbor — appears in phrases across many languages and in fast, casual speech. In Latin, *ad-* (toward) became *ac-* before /c/ (*accede*), *ap-* before /p/ (*append*), *af-* before /f/ (*affirm*). The prefix consonant fully copied every feature of the following consonant. You can see the same process in English loanwords and even in rapid speech: "in case" → [ɪŋkeɪs], where the coronal nasal assimilates fully to the velar place of the /k/. Assimilation is not a corruption or irregularity — it is a regular, rule-governed process that operates predictably across contexts, and your ability to write formal phonological rules from the previous topic is exactly the framework needed to describe and predict where it applies.
+**Total assimilation** — where a sound becomes completely identical to its neighbor — appears in phrases across many languages and in fast, casual speech. In Latin, *ad-* (toward) became *ac-* before /c/ (*accede*), *ap-* before /p/ (*append*), *af-* before /f/ (*affirm*). The prefix consonant fully copied every feature of the following consonant. You can see the same process in English loanwords. Rapid speech shows a partial version: "in case" → [ɪŋkeɪs], where the coronal nasal takes the velar place of the /k/ but stays a nasal. Assimilation is not a corruption or irregularity — it is a regular, rule-governed process that operates predictably across contexts, and your ability to write formal phonological rules from the previous topic is exactly the framework needed to describe and predict where it applies.
 

@@ -31,6 +31,11 @@ The Younger Dryas (12.9-11.7 ka) was a sudden return to near-glacial conditions 
 ## How It's Best Learned
 Plot δ18O or temperature records from ice cores, lake sediments, and ocean cores spanning 13-11 ka, identify the Younger Dryas interval by its cooling, and measure the rate of cooling and warming. Examine IRD and benthic isotope records to infer circulation changes associated with the YD.
 
+## Common Misconceptions
+- The Younger Dryas was a global cold snap. (The strongest cooling was in the North Atlantic region. Much of Antarctica warmed during the same interval, consistent with the bipolar seesaw.)
+- A drop in CO₂ caused the Younger Dryas cooling. (Antarctic ice cores show CO₂ continued to rise during the Younger Dryas, so the cooling is attributed to a change in ocean heat transport, not to a greenhouse gas decline.)
+- The source and route of the meltwater are settled. (Drainage of glacial Lake Agassiz is the leading hypothesis, but whether the water went east through the St. Lawrence or north to the Arctic Ocean is still debated.)
+
 ## Questions
 
 ```yaml

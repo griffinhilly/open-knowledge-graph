@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Cleft constructions split a clause into two parts to foreground and focus a constituent: 'It is Mary who left' (it-cleft) or 'What I want is coffee' (pseudo-cleft). Clefts obligatorily focus the clefted phrase and differ in which phrase types and syntactic positions permit clefting.
 
+## How It's Best Learned
+Take one sentence, such as "Mary broke the vase yesterday," and build every cleft you can: "It was Mary who broke the vase," "It was the vase that Mary broke," "It was yesterday that Mary broke the vase," "What Mary broke was the vase." Pair each with the question it answers best. Then negate each cleft and check that its background, such as "someone broke the vase," survives.
+
+## Common Misconceptions
+- A cleft says the same thing as the plain sentence, with extra emphasis. (A cleft adds a presupposition that someone fits the description, and an it-cleft usually suggests exhaustiveness: "It was Mary who left" implies nobody else in the relevant group left.)
+- Negating a cleft cancels its presupposition. ("It wasn't Mary who left" still takes for granted that someone left; surviving negation is a standard test for presupposition.)
+- Any phrase can be focused in an it-cleft. (English it-clefts readily focus noun phrases, prepositional phrases and some adverbials, but they resist a bare verb phrase; "What she did was leave" works where "It was leave that she did" does not.)
+
 ## Questions
 
 ```yaml

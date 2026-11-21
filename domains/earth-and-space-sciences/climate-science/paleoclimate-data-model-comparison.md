@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Paleoclimate models are evaluated by simulating past climates and comparing to proxy reconstructions. Metrics include goodness-of-fit to δ18O, sea-level, ice-sheet extent, and regional climate proxies. Model skill across diverse paleoclimate states (LGM, mid-Holocene, D-O events) tests physical parameterizations and feedback strengths. Ensemble comparisons reveal model consensus and disagreement on paleoclimate mechanisms.
 
+## How It's Best Learned
+Take one PMIP simulation of the Last Glacial Maximum and a site-level compilation of proxy sea surface temperatures. Sample the model at each proxy location and in each proxy's recording season, then plot model against proxy with the proxy error bars. Repeat using the model's annual mean at the nearest grid cell, and see how much the verdict on the model changes.
+
+## Common Misconceptions
+- If a model matches the proxy data for one period, its physics must be right. (Agreement can come from compensating errors, such as a feedback that is too strong offset by one that is too weak. This is why models are tested against several periods and variables.)
+- A mismatch between model and data means the model is wrong. (The proxy side can also be at fault through its calibration, seasonal bias, dating or non-climate influences, so a mismatch is a reason to re-examine both.)
+- When most models in an intercomparison agree, the answer is settled. (Models share parameterizations, boundary conditions and tuning choices, so they can share the same bias. Agreement among models measures consensus, and the data are the test of accuracy.)
+
 ## Questions
 
 ```yaml

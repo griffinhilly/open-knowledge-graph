@@ -25,10 +25,18 @@ status: validated
 ## Core Idea
 Warmer air holds more moisture; as climate warms, atmospheric water vapor increases (Clausius-Clapeyron relation). Since water vapor is a potent greenhouse gas, increased humidity amplifies warming (positive feedback). The Clausius-Clapeyron constraint provides robust estimates of humidity feedback strength, which paleoclimate data can verify by comparing model-derived humidity to proxy indicators.
 
+## How It's Best Learned
+Work the numbers first. At fixed relative humidity and about 7% per °C, a world 5 °C colder holds about 1/1.07⁵ ≈ 0.71 of today's water vapor. Then use ΔT = ΔT₀/(1 − f) to see that a water-vapor gain f near 0.5 doubles a no-feedback response. Finally, sort Last Glacial Maximum proxies into those that constrain temperature and those that constrain humidity.
+
+## Common Misconceptions
+- The water vapor feedback runs away: more vapor, more warming, more vapor, without end. (With a feedback gain below 1, each round adds less warming than the last, and Earth's infrared emission rises with temperature, so the climate settles at a new equilibrium. A runaway requires conditions far hotter than Earth's.)
+- Near-surface humidity is what drives the feedback. (Most of the feedback comes from water vapor in the upper troposphere, where the air is cold and much of the emission to space originates, so a small absolute change there has a large radiative effect.)
+- Constant relative humidity follows directly from the Clausius-Clapeyron relation. (Clausius-Clapeyron fixes the saturation vapor pressure. The tendency of relative humidity to stay roughly constant comes from the atmosphere's circulation and mixing, is seen in observations and models, and varies by region.)
+
 ## Questions
 
 ```yaml
-- question: "Why can't water vapor alone drive long-term climate change the way CO₂ can, even though water vapor is a more potent greenhouse gas per molecule?"
+- question: "Why can't water vapor alone drive long-term climate change the way CO₂ can, even though water vapor contributes more to the greenhouse effect than CO₂ does?"
   type: multiple-choice
   options:
     - "Water vapor absorbs infrared radiation in narrower spectral bands than CO₂, limiting its greenhouse effect"

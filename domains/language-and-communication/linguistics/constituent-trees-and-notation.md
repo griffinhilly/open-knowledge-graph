@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Constituent structure is formally represented as labeled trees where nodes represent phrases and edges represent dominance relations. Notational systems (brackets, indented lists, line diagrams) make trees explicit and computationally processable.
 
+## How It's Best Learned
+Convert in both directions. Draw the tree for "The old man saw the cat," write its labeled bracketing, then rebuild the tree from the brackets alone. Next, draw both trees for "I saw the man with the telescope" and test each with pronoun substitution: "him" can replace the whole string "the man with the telescope" in only one of them, the reading where the man has the telescope.
+
+## Common Misconceptions
+- A node dominates every node drawn lower on the page. (A dominates B when a downward path of branches leads from A to B; the subject NP sits higher than the object NP but does not dominate it.)
+- Brackets carry less information than a tree diagram. (Labeled bracketing and a tree are two notations for the same structure; every dominance relation in one can be read off the other.)
+- Each sentence has one correct tree. (A structurally ambiguous string has a different tree for each reading, and different theories can assign different trees to the same reading, for example flat versus strictly binary branching.)
+
 ## Questions
 
 ```yaml

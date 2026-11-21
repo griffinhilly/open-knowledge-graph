@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Radiative-convective equilibrium describes how the atmosphere self-adjusts its temperature profile to balance radiative cooling with convective heat transport. The troposphere becomes statically unstable if it cools too rapidly with height, triggering convection that carries heat upward until a stable lapse rate is reached. This equilibrium profile is fundamental to understanding how the climate system responds to radiative perturbations.
 
+## How It's Best Learned
+Run a single-column model twice: once in pure radiative equilibrium and once with convective adjustment, which resets any layer steeper than a critical lapse rate back to that rate while conserving energy. Compare the two temperature profiles and surface temperatures. Then double CO₂ in the adjusted run and plot the change at each level to find the tropospheric warming and stratospheric cooling.
+
+## Common Misconceptions
+- Added CO₂ warms the surface through back-radiation, whatever the temperature profile. (In radiative-convective equilibrium the warming depends on the lapse rate. Raising the emission level reduces outgoing radiation because temperature falls with height; in an isothermal atmosphere, raising it would change nothing.)
+- The stratosphere cools under more CO₂ because the troposphere traps heat that would otherwise reach it. (The main cause lies in the stratosphere itself: added CO₂ there increases its infrared emission more than the energy it absorbs, so the layer cools to a new balance.)
+- The lapse rate is 6.5 °C/km everywhere. (That is a global-mean value. The moist adiabat is gentler in warm, humid air and steeper in cold, dry air, where it approaches the dry rate of about 9.8 °C/km.)
+
 ## Questions
 
 ```yaml
