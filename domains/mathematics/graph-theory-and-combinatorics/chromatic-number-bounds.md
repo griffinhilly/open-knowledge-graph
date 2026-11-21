@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The chromatic number is the minimum colors needed so no adjacent vertices share a color. Upper bounds come from greedy algorithms (at most Δ+1, where Δ is max degree) and from relaxations; lower bounds come from clique size and spectral properties. Exact computation is NP-hard, making bounds and special cases practically important.
 
+## How It's Best Learned
+Run greedy coloring on the path a–b–c–d twice. The order a, b, c, d uses 2 colors, but the order a, d, b, c forces c to take a third color, so greedy's result depends on the order even though the Δ+1 bound does not. Then bracket χ for the 5-cycle between ω = 2 and Δ+1 = 3, and argue directly that 3 colors are needed.
+
+## Common Misconceptions
+- The greedy algorithm finds the chromatic number. (Its result depends on the vertex order. Some order always achieves χ, but no efficient way to find that order is known in general.)
+- A triangle-free graph can be colored with 2 colors. (Odd cycles of length 5 or more are triangle-free and need 3 colors, and the Grötzsch graph is triangle-free with chromatic number 4.)
+- A large maximum degree forces many colors. (Δ gives only an upper bound. The star K_{1,n} has maximum degree n but chromatic number 2.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Turán's Theorem determines the maximum number of edges in an n-vertex graph containing no clique of size r+1: the extremal graph is the Turán graph T(n,r), a balanced complete r-partite graph. This foundational result shows that complete multipartite graphs are optimal for avoiding cliques, initiating extremal graph theory.
 
+## How It's Best Learned
+Count the edges of a complete multipartite graph as C(n, 2) minus the pairs inside parts. For n = 7 and r = 3, the balanced split 3, 2, 2 gives 21 − 5 = 16 edges, while 3, 3, 1 gives 15 and 5, 1, 1 gives 11. Then add any one edge to T(7, 3) and find the K₄ it creates.
+
+## Common Misconceptions
+- Every K_{r+1}-free graph is r-partite. (Many are not. The 5-cycle is triangle-free but not bipartite. Turán's theorem says only that the edge-maximizing graph is complete r-partite.)
+- Any complete r-partite graph has the maximum number of edges. (Unbalanced ones have fewer. For n = 7 and r = 3, parts of sizes 5, 1, 1 give 11 edges against 16 for the balanced split.)
+- A triangle-free graph can have nearly all possible edges if they are arranged cleverly. (It has at most n²/4 edges, which for large n is about half of the n(n−1)/2 possible pairs.)
+
 ## Questions
 
 ```yaml
@@ -50,10 +58,10 @@ Turán's Theorem determines the maximum number of edges in an n-vertex graph con
   answer: 1
   explanation: "A triangle-free graph avoids K₃, so by Turán's theorem the extremal graph is T(6, 2) — the balanced complete bipartite graph K_{3,3}. It has 3 × 3 = 9 edges. The 6-cycle has only 6 edges. K_6 minus one edge still contains many triangles — you'd need to remove many more. T(6, 2) = K_{3,3} is the unique maximum triangle-free graph on 6 vertices, a special case of Mantel's Theorem. The key insight: complete bipartite = Turán graph for r = 2."
 
-- question: "If you split n vertices into r groups of unequal sizes for a K_{r+1}-free graph, you can always increase the edge count by transferring vertices to make the groups more balanced."
+- question: "If you split n vertices into r groups for a complete r-partite graph and two groups differ in size by 2 or more, you can always increase the edge count by transferring a vertex to make the groups more balanced."
   type: true-false
   answer: true
-  explanation: "This balancing argument is the combinatorial core of Turán's proof. Suppose groups A and B have sizes a > b + 1. Transferring one vertex from A to B changes the edge count: you lose (n − a) cross-edges involving that vertex (edges to vertices outside A and B) but gain (a − 1) new cross-edges to A's remaining vertices and lose edges to B. The net effect of balancing is always non-negative, with strict gain when groups are sufficiently unequal. This is why the Turán graph with equal (or near-equal) group sizes uniquely maximizes the edge count."
+  explanation: "This balancing argument is the combinatorial core of Turán's proof. Suppose groups A and B have sizes a > b + 1. Transferring one vertex v from A to B changes only v's edges: before, v is adjacent to the n − a vertices outside A; afterward, it is adjacent to the n − b − 1 vertices outside its new group. The net change is a − b − 1 ≥ 1, so the edge count strictly increases. This is why the Turán graph with equal (or near-equal) group sizes uniquely maximizes the edge count."
 
 - question: "The Turán graph T(n, r) is not the unique graph achieving the maximum number of edges in a K_{r+1}-free graph — there are many other graphs with the same edge count."
   type: true-false
@@ -74,4 +82,4 @@ The question is subtler than it appears. You can always add edges to a graph unt
 
 The theorem says T(n, r) is not just *one* extremal graph — it is the *unique* graph (up to isomorphism) achieving the maximum edge count without a K_{r+1}. The edge count itself is called the **Turán number** ex(n, K_{r+1}). For example, ex(n, K₃) is the maximum number of edges in a triangle-free graph on n vertices, achieved by the complete bipartite graph K_{⌊n/2⌋, ⌈n/2⌉} — that's T(n, 2). Mantel's Theorem (1907) established this special case a generation before Turán proved the general result in 1941.
 
-Why does "balanced" matter? If you split into r groups of unequal size, you can actually increase the edge count by equalizing them — transferring a vertex from a larger group to a smaller one always adds at least as many edges as it removes. This balancing argument is the combinatorial core of the proof. Turán's theorem inaugurated **extremal graph theory**, the study of how local constraints (avoiding a forbidden subgraph) bound global structure (edge density). It also underlies the **Kruskal-Katona theorem**, the **Zarankiewicz problem**, and many results in Ramsey theory — all asking what graph structure is forced when density is high enough.
+Why does "balanced" matter? If you split into r groups of unequal size, you can actually increase the edge count by equalizing them — transferring a vertex from a larger group to a smaller one always adds at least as many edges as it removes. This balancing argument is the combinatorial core of the proof. Turán's theorem inaugurated **extremal graph theory**, the study of how local constraints (avoiding a forbidden subgraph) bound global structure (edge density). It also underlies the **Zarankiewicz problem** and many results in Ramsey theory — all asking what graph structure is forced when density is high enough.

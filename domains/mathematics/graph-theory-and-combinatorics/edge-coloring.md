@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Edge coloring assigns colors to edges so no two edges sharing a vertex have the same color. The chromatic index is the minimum colors needed. Edge coloring has practical applications in scheduling and frequency assignment, and relates closely to finding matchings.
 
+## How It's Best Learned
+Start with K₄: its six edges split into three perfect matchings, one per color, so χ' = Δ = 3. Then try the triangle, whose three edges pairwise meet, so it needs 3 colors though Δ = 2. Finally, schedule a 6-team round robin by the circle method: fix one team at the center, place the other five on a circle, rotate the pairing, and read each round as one color class.
+
+## Common Misconceptions
+- The chromatic index equals the maximum degree. (By Vizing's theorem it is Δ or Δ+1. The triangle has Δ = 2 but needs 3 colors.)
+- Edge coloring needs a theory separate from vertex coloring. (Edge coloring G is the same as vertex coloring its line graph, whose vertices are the edges of G, joined when those edges share an endpoint.)
+- Since K_n has maximum degree n−1, every complete graph needs n−1 edge colors. (That holds for even n. For odd n, each color class covers at most (n−1)/2 edges, so the n(n−1)/2 edges need n colors.)
+
 ## Questions
 
 ```yaml
@@ -66,6 +74,6 @@ From vertex coloring, you learned to assign colors to vertices so that no two ad
 
 Why does this matter? Notice that all edges of the same color form a **matching** — a set of edges with no shared endpoints. So an edge coloring is exactly a partition of all edges into matchings, and the chromatic index is the fewest matchings needed to cover all edges. This connection to matchings is what makes edge coloring both deep and useful. A concrete scheduling example: suppose you have a round-robin tournament where every pair of teams must play once, and each team plays at most one game per time slot. Each time slot corresponds to a matching (games played simultaneously), and the chromatic index tells you the minimum number of slots needed. For n teams (the complete graph Kₙ), this turns out to be n−1 if n is even and n if n is odd.
 
-A fundamental observation: every vertex has degree Δ (using Δ for the maximum degree), and all edges at that vertex need different colors, so χ'(G) ≥ Δ. You might hope χ'(G) = Δ always, but it isn't quite that clean. **Vizing's theorem** — the central result of edge coloring — says the truth is very close: χ'(G) is either Δ or Δ+1. Graphs achieving χ'(G) = Δ are called **Class 1**; those requiring Δ+1 colors are **Class 2**. Bipartite graphs are always Class 1 (a theorem of König), but determining whether an arbitrary graph is Class 1 or Class 2 is NP-complete. This makes Vizing's theorem particularly striking: the answer lies in a range of just two values, but pinning down which one is computationally hard.
+A fundamental observation: some vertex has degree Δ (using Δ for the maximum degree), and all edges at that vertex need different colors, so χ'(G) ≥ Δ. You might hope χ'(G) = Δ always, but it isn't quite that clean. **Vizing's theorem** — the central result of edge coloring — says the truth is very close: χ'(G) is either Δ or Δ+1. Graphs achieving χ'(G) = Δ are called **Class 1**; those requiring Δ+1 colors are **Class 2**. Bipartite graphs are always Class 1 (a theorem of König), but determining whether an arbitrary graph is Class 1 or Class 2 is NP-complete. This makes Vizing's theorem particularly striking: the answer lies in a range of just two values, but pinning down which one is computationally hard.
 
 The practical intuition for why one extra color can be necessary: imagine a vertex with very high degree. All its incident edges need distinct colors, saturating Δ colors just at that one vertex. If the rest of the graph's edge-matching structure doesn't align cleanly with that vertex's demands, one additional color becomes unavoidable. Vizing's proof shows this can always be resolved with at most one extra, which is a remarkably tight bound — a testament to the hidden structure in how edges and vertices interact.

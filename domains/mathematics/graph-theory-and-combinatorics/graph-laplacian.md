@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The Laplacian matrix L = D - A (where D is the diagonal degree matrix) has smallest eigenvalue 0 with eigenvector all-ones. The second-smallest eigenvalue (algebraic connectivity) measures graph connectivity. The Laplacian's null space and eigenvalues reveal graph structure, cuts, and dynamical properties in many applications.
 
+## How It's Best Learned
+Expand xᵀLx for a small graph and check that it equals the sum of (xᵢ − xⱼ)² over the edges. That one identity shows why L has no negative eigenvalues and why a vector constant on each component gives 0. Then treat the path a–b–c as a network of unit resistors, fix voltage 1 at a and 0 at c, and solve (Lv)_b = 0 to get v_b = 1/2.
+
+## Common Misconceptions
+- The Laplacian can have negative eigenvalues, like the adjacency matrix. (L is positive semidefinite, because xᵀLx is a sum of squares (xᵢ − xⱼ)² over edges, so every eigenvalue is at least 0.)
+- A small Fiedler value means the graph has few edges. (λ₂ detects bottlenecks rather than edge count. Two large cliques joined by a single edge have many edges but a small λ₂.)
+- Counting zero eigenvalues of the adjacency matrix also counts components. (That works for L, not for A. The single edge K₂ is connected, and its adjacency matrix has eigenvalues 1 and −1, with no 0.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ The Laplacian matrix L = D - A (where D is the diagonal degree matrix) has small
   answer: 1
   explanation: "The Fiedler value measures algebraic connectivity: large λ₂ means the graph is robust and well-connected with many independent paths between most vertex pairs. Small λ₂ (near zero) means the graph is close to being disconnected — there is a bottleneck where a small edge cut would fragment it. The Fiedler vector corresponding to λ₂ encodes the near-optimal partition split, which is why λ₂ and its eigenvector are the basis of spectral graph partitioning and spectral clustering."
 
-- question: "Since L·1 = 0 (the most-ones vector is in the Laplacian's null space), nearly every graph — connected or not — has exactly one zero eigenvalue."
+- question: "Since L·1 = 0 (the all-ones vector is in the Laplacian's null space), every graph — connected or not — has exactly one zero eigenvalue."
   type: true-false
   answer: false
   explanation: "For a connected graph, there is exactly one zero eigenvalue, corresponding to the global all-ones vector. For a disconnected graph with k components, there are k zero eigenvalues — one per component — because each component contributes its own independent null-space vector (1 on its vertices, 0 elsewhere). Counting zero eigenvalues is precisely how the Laplacian encodes connectivity information."

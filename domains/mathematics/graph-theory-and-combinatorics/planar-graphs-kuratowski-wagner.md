@@ -28,6 +28,11 @@ Kuratowski's theorem characterizes planar graphs: a graph is planar if and only 
 ## How It's Best Learned
 Attempt to draw K₅ and K₃,₃ in the plane, recognizing why both are non-planar. Then verify Kuratowski's criterion on graphs you suspect are non-planar by finding a subdivision.
 
+## Common Misconceptions
+- A K₅ minor always comes with a K₅ subdivision. (Not always. The Petersen graph has a K₅ minor but no K₅ subdivision, since all its vertices have degree 3. It does contain a K₃,₃ subdivision, so the two theorems still agree.)
+- Some planar graphs need curved edges to avoid crossings. (By Fáry's theorem, every simple planar graph has a crossing-free drawing in which all edges are straight segments.)
+- A nonplanar graph cannot be drawn without crossings on any surface. (K₅ and K₃,₃ both embed on the torus without crossings. The theorems concern the plane, or equivalently the sphere.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +56,7 @@ Attempt to draw K₅ and K₃,₃ in the plane, recognizing why both are non-pla
   answer: 1
   explanation: "Wagner's theorem states: a graph is planar if and only if it contains no minor isomorphic to K₅ or K₃,₃. Having K₃,₃ as a minor is sufficient to conclude non-planarity — this is the full biconditional. Options A and D reflect a common confusion: minors are a coarser relation than subdivisions, but both are sufficient to certify non-planarity."
 
-- question: "Kuratowski's theorem proves that nearly every non-planar graph IS either K₅ or K₃,₃."
+- question: "Kuratowski's theorem proves that every non-planar graph IS either K₅ or K₃,₃."
   type: true-false
   answer: false
   explanation: "Kuratowski's theorem says a graph is non-planar if and only if it CONTAINS a subdivision of K₅ or K₃,₃ — not that it equals one. Non-planar graphs can be arbitrarily large and complex; what's guaranteed is that somewhere inside them you can find a K₅ or K₃,₃ subdivision as a pattern. The theorem characterizes non-planarity by a forbidden pattern, not by identity with those two graphs."
@@ -75,4 +80,4 @@ The two fundamental non-planar graphs are **K₅** (complete graph on 5 vertices
 
 Wagner's theorem reframes the same idea using **graph minors** instead of subdivisions. A minor is obtained by contracting edges (merging the two endpoints into one vertex) and deleting edges or vertices. Wagner proved: a graph is planar if and only if it has no minor isomorphic to K₅ or K₃,₃. Minors are a strictly coarser equivalence than subdivisions — every subdivision is a minor, but not vice versa — so the two theorems are equivalent but their proofs use different machinery.
 
-The significance of these theorems extends far beyond planarity. They inspired the **Robertson-Seymour theorem**, one of the deepest results in graph theory, which proved that for *any* graph property closed under minors, there is a finite list of forbidden minors characterizing it — a vast generalization of Wagner's theorem. The algorithmic implications are also profound: planarity testing can be done in linear time by searching for K₅ or K₃,₃ subdivisions, and the structure of planar graphs underpins efficient algorithms for the four-color theorem, network routing, and VLSI circuit layout.
+The significance of these theorems extends far beyond planarity. They inspired the **Robertson-Seymour theorem**, one of the deepest results in graph theory, which proved that for *any* graph property closed under minors, there is a finite list of forbidden minors characterizing it — a vast generalization of Wagner's theorem. The algorithmic implications are also profound: planarity testing can be done in linear time, a failing test can return a K₅ or K₃,₃ subdivision as a certificate, and the structure of planar graphs underpins efficient algorithms for the four-color theorem, network routing, and VLSI circuit layout.

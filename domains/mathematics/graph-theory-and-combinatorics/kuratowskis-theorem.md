@@ -24,7 +24,15 @@ status: validated
 # Kuratowski's Theorem and Forbidden Minors
 
 ## Core Idea
-Kuratowski's Theorem characterizes planar graphs by forbidden minors: a graph is planar if and only if it contains no subdivision of K₅ or K₃,₃. This shows that planarity is completely determined by the absence of two specific topological structures, providing a constructive understanding of why certain graphs cannot be drawn planar.
+Kuratowski's Theorem characterizes planar graphs by forbidden subdivisions: a graph is planar if and only if it contains no subdivision of K₅ or K₃,₃. This shows that planarity is completely determined by the absence of two specific topological structures, providing a constructive understanding of why certain graphs cannot be drawn planar.
+
+## How It's Best Learned
+Prove K₅ and K₃,₃ nonplanar by counting: K₅ breaks E ≤ 3V − 6 (10 > 9), and the triangle-free K₃,₃ breaks E ≤ 2V − 4 (9 > 8). Delete one edge from each and draw the result without crossings. Then subdivide one edge of K₃,₃: it stays nonplanar, yet the count now passes (10 ≤ 10), which shows why the theorem has to speak of subdivisions rather than edge counts.
+
+## Common Misconceptions
+- A nonplanar graph must contain K₅ or K₃,₃ as a subgraph. (It must contain a subdivision of one of them. The Petersen graph is nonplanar, but it contains neither K₅ nor K₃,₃ as a subgraph.)
+- A graph that satisfies E ≤ 3V − 6 is planar. (The inequality is only necessary. K₃,₃ has 9 edges on 6 vertices, within the bound of 12, yet it is nonplanar.)
+- A graph drawn with crossing edges is nonplanar. (Planarity asks whether some drawing has no crossings. K₄ is often drawn with its two diagonals crossing, but it also has a drawing with none.)
 
 ## Questions
 
@@ -47,7 +55,7 @@ Kuratowski's Theorem characterizes planar graphs by forbidden minors: a graph is
     - "They are the two densest graphs that can be drawn in the plane with crossings"
     - "They are the only graphs whose vertex count exceeds the planar Euler bound E ≤ 3V − 6"
   answer: 0
-  explanation: "K₅ and K₃,₃ are the unique minimal non-planar graphs. Every proper subgraph of each is planar (remove any vertex or edge and the result can be drawn without crossings). This minimality is what makes them the correct 'obstructions': any non-planar graph must contain a subdivision of one of them, but no smaller non-planar structure exists. Option D is partially true but incomplete — K₃,₃ is bipartite (no triangles), so the relevant bound is E ≤ 2V − 4, and many other graphs also violate Euler bounds without being minimal."
+  explanation: "Up to subdivision, K₅ and K₃,₃ are the only minimal non-planar graphs. Every proper subgraph of each is planar (remove any vertex or edge and the result can be drawn without crossings). This minimality is what makes them the correct 'obstructions': any non-planar graph must contain a subdivision of one of them, but no smaller non-planar structure exists. Option D is partially true but incomplete — K₃,₃ is bipartite (no triangles), so the relevant bound is E ≤ 2V − 4, and many other graphs also violate Euler bounds without being minimal."
 
 - question: "According to Kuratowski's theorem, a graph is planar if and only if it contains no subgraph that is a subdivision of K₅ or K₃,₃."
   type: true-false
@@ -71,6 +79,6 @@ From your study of planar graphs, you know that a graph is **planar** if it can 
 
 The precise statement involves **subdivisions**. A subdivision of a graph G is obtained by inserting additional vertices of degree 2 into edges, effectively replacing each edge with a path. This doesn't change the essential crossing structure — if K₅ can't be drawn planar, then a graph with a subdivided K₅ embedded inside it (as a subgraph after those edge-subdivision vertices are added) also can't be drawn planar. The theorem says: a graph is planar if and only if it contains no subgraph that is a subdivision of K₅ or K₃,₃. In other words, **K₅ and K₃,₃ are the only obstruction families for planarity**.
 
-Why these two and not others? The intuition comes from counting. K₅ has 5 vertices and 10 edges; for a planar graph, Euler's formula gives E ≤ 3V − 6, so we need 10 ≤ 9 — a contradiction. K₃,₃ has 6 vertices and 9 edges; it's bipartite, so it has no triangles, meaning every face has at least 4 edges, which gives E ≤ 2V − 4 = 8 — another contradiction. These are the minimal graphs that violate planarity: remove any vertex or edge from either one and the result is planar. This minimality is exactly what makes them the right "forbidden" structures.
+Why these two and not others? The intuition comes from counting. K₅ has 5 vertices and 10 edges; for a planar graph, Euler's formula gives E ≤ 3V − 6, so we need 10 ≤ 9 — a contradiction. K₃,₃ has 6 vertices and 9 edges; it's bipartite, so it has no triangles, meaning every face has at least 4 edges, which gives E ≤ 2V − 4 = 8 — another contradiction. Up to subdivision, these are the minimal graphs that violate planarity: remove any vertex or edge from either one and the result is planar. This minimality is exactly what makes them the right "forbidden" structures.
 
 The proof that K₅ and K₃,₃ subdivisions are *sufficient* to obstruct planarity is the hard direction — it was proved by Kazimierz Kuratowski in 1930 and requires showing that any non-planar graph must contain one of them. The related **Wagner's theorem** (your next topic) gives an equivalent characterization using graph minors instead of subdivisions — contracting edges rather than inserting vertices. Together, these theorems opened the field of **graph minor theory**, culminating in the Robertson–Seymour theorem, which shows that every graph property closed under minors can be characterized by a finite list of forbidden minors. Planarity, with just two forbidden minors, was the first and simplest example of this deep pattern.

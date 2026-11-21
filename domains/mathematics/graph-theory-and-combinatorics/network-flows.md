@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A flow network is a directed graph where each edge has a capacity, and a flow assigns values respecting capacity and flow conservation (inflow equals outflow at internal vertices). Network flows model routing, transportation, and resource distribution. Understanding feasibility and optimality is central to applied graph theory and combinatorial optimization.
 
+## How It's Best Learned
+Draw a five-edge network with capacities s→a = 3, s→b = 2, a→b = 1, a→t = 2, b→t = 3, and route flow by hand: 2 units along s–a–t, 1 along s–a–b–t, and 2 along s–b–t. Check the capacity limits and conservation at a and b. Then compare the flow value of 5 with the capacity of the cut that separates s from everything else.
+
+## Common Misconceptions
+- A maximum flow fills every edge to capacity. (Many edges can stay below capacity. In a maximum flow, the edges that must be full are those crossing a minimum cut from the source side to the sink side.)
+- The value of a flow is the total of the flows on all edges. (It is the net flow leaving the source. A unit sent along a three-edge path adds 3 to the edge total but only 1 to the value.)
+- Flow values must be whole numbers. (Flows can be fractional. When all capacities are integers, some maximum flow is integral, but other maximum flows may not be.)
+
 ## Questions
 
 ```yaml

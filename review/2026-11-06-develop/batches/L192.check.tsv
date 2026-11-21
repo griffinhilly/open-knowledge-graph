@@ -1,0 +1,33 @@
+domains/computer-science/databases/sql-lag-lead-offset-functions.md	how	3	0	ok
+domains/computer-science/databases/sql-lag-lead-offset-functions.md	mis	8	0	ok	Bullet 4 (RANGE frame, ties) is correct and exposed the old Explainer/Q2 error below. Noted, not fixed: Q3 stem "derived from most rows" reads like an all->most garble (key false either way); Q4 answer says LAG handles "missing rows" more cleanly, which sits uneasily with bullet 2 but is ambiguous.
+domains/computer-science/databases/sql-lag-lead-offset-functions.md	old:explainer	1	1	fixed	Writer flag: default frame with ORDER BY is RANGE (includes ties), not ROWS; reworded.
+domains/computer-science/databases/sql-lag-lead-offset-functions.md	old:q:1:explanation	1	1	fixed	Writer flag: same ROWS->RANGE error; added the tie case. Keyed answer (current row) kept as best option.
+domains/computer-science/databases/sql-outer-joins-comprehensive.md	mis	6	0	ok
+domains/computer-science/databases/sql-set-operations-combining-results.md	mis	6	0	ok
+domains/computer-science/databases/sql-set-operations-combining-results.md	old:q:2:question	1	1	fixed	Writer flag: garbled stem "UNION MOST generally returns more rows than UNION" restored to "UNION ALL always returns more rows than UNION"; false key and explanation now match.
+domains/computer-science/databases/sql-sorting-limiting-results.md	mis	8	0	ok
+domains/computer-science/databases/sql-stored-procedures-control-flow.md	how	3	0	ok
+domains/computer-science/databases/sql-stored-procedures-control-flow.md	mis	8	0	ok	Noted, not fixed: Q3 stem "commits most of the work" reads like an all->most garble (key false either way). Q0 explanation "regardless of who or what calls it" left; it is about callers of the procedure.
+domains/computer-science/databases/sql-stored-procedures-control-flow.md	old:q:4:answer	2	2	fixed	Writer flag: "the only path" holds only once direct table writes are revoked; added that condition. Also "runs atomically" contradicted new mis bullet 1 (MySQL autocommits per statement); now conditioned on wrapping a transaction.
+domains/computer-science/databases/sql-table-alteration-modification.md	how	4	0	ok
+domains/computer-science/databases/sql-table-alteration-modification.md	mis	8	0	ok	Noted, not fixed: Q1 explanation "does not silently truncate" ignores MySQL non-strict mode (minor).
+domains/computer-science/databases/sql-table-alteration-modification.md	old:q:0:question	1	1	fixed	Writer flag: keyed answer (full rewrite) is wrong on PostgreSQL 11+, MySQL 8.0 instant ADD COLUMN, etc. for a constant default; scoped stem to PostgreSQL 10.
+domains/computer-science/databases/sql-table-alteration-modification.md	old:q:0:explanation	1	1	fixed	Writer flag: PG 11 fast default applies to non-volatile defaults, not volatile; reversed wording fixed.
+domains/computer-science/databases/sql-table-alteration-modification.md	old:q:2:question	1	1	fixed	Writer flag: "always fast metadata-only" keyed true is false for MySQL before 8.0 (table rebuild); scoped stem to PostgreSQL.
+domains/computer-science/databases/sql-table-alteration-modification.md	old:q:4:answer	1	1	fixed	Writer flag: "adding a column with a default" listed as a rewrite; outdated for constant defaults in PG 11+; now "volatile default such as random()".
+domains/computer-science/databases/sql-table-creation-definition.md	mis	8	0	ok
+domains/computer-science/databases/sql-triggers-before-after-events.md	how	3	0	ok
+domains/computer-science/databases/sql-triggers-before-after-events.md	mis	8	0	ok
+domains/computer-science/databases/sql-triggers-before-after-events.md	old:explainer	1	1	fixed	Writer flag: AFTER trigger fires "after the change has been committed" contradicted new mis bullet 1 and Q2; now "applied to the table, still inside the same transaction".
+domains/computer-science/databases/sql-triggers-before-after-events.md	old:q:0:explanation	1	1	fixed	Writer flag: same "committed" error; now "applied".
+domains/computer-science/databases/sql-triggers-before-after-events.md	old:q:4:answer	1	1	fixed	Writer flag: same "committed" error; now "applied to the table, still inside the same transaction".
+domains/computer-science/databases/sql-update-with-joins.md	how	3	0	ok
+domains/computer-science/databases/sql-update-with-joins.md	mis	6	0	ok	Bullet 2 is right for the aliased self-join case; an unaliased repeat of the target name errors in PostgreSQL instead (not wrong, just incomplete).
+domains/computer-science/databases/sql-update-with-joins.md	old:explainer	1	1	fixed	Writer flag: SQL Server does not accept UPDATE t1 JOIN t2 ... SET; removed "and SQL Server".
+domains/computer-science/databases/sql-update-with-joins.md	old:q:1:explanation	1	1	fixed	Writer flag: same SQL Server claim; now "MySQL allows".
+domains/computer-science/databases/sql-update-with-joins.md	old:q:2:explanation	1	1	fixed	Writer flag: explanation opened "While both produce the same result", conceding the stem it keys false; replaced with the real functional difference (single statement atomic vs separately committed loop can stop partway).
+domains/computer-science/databases/table-statistics-histogram-collection.md	how	3	0	ok
+domains/computer-science/databases/table-statistics-histogram-collection.md	mis	6	0	ok	Noted, not fixed: Q3 stem "requires mainly a brief metadata lookup" reads like an only->mainly garble (key false either way).
+domains/computer-science/databases/table-statistics-histogram-collection.md	old:core	1	1	fixed	Writer flag: MFV lists track high-frequency values, not high-cardinality ones.
+domains/computer-science/databases/table-statistics-histogram-collection.md	old:explainer	1	1	fixed	Writer flag: MFV frequencies come from the ANALYZE sample, so "exact frequencies" contradicted the file's own sampling paragraph; dropped "exact".
+domains/computer-science/databases/table-statistics-histogram-collection.md	old:q:1:explanation	1	1	fixed	Writer flag: "capture exact counts" -> "record per-value frequencies".

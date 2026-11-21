@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 Exponential generating functions (EGFs) are F(x) = Σ(aₙ/n!)x^n and encode labeled structures (permutations, labeled graphs). Multiplying EGFs corresponds to merging labeled structures, making them ideal for labeled enumeration. The symbolic method with EGFs elegantly counts labeled graphs, trees, and other structures via transfer between combinatorics and analysis.
 
+## How It's Best Learned
+Check small cases by hand before trusting the algebra. Square e^x, take the coefficient of xⁿ, multiply by n!, and confirm you get 2ⁿ, the number of ways to split n labeled items into two named groups. Then derive the derangement EGF e^(−x)/(1−x) from "a permutation is a set of fixed points together with a derangement" and check that it gives D₃ = 2 and D₄ = 9.
+
+## Common Misconceptions
+- The coefficient of xⁿ in an EGF is the count aₙ. (The coefficient is aₙ/n!, so you multiply by n! to recover the count. The coefficient of xⁿ in 1/(1−x) is 1, but it encodes n! permutations.)
+- A labeled count is always the unlabeled count times n!. (That holds only when no structure has a nontrivial symmetry. On 3 vertices there are 3 labeled graphs with exactly one edge but only 1 unlabeled one, a ratio of 3 rather than 3! = 6.)
+- The product F(x)G(x) puts an A-structure and a B-structure on the same set of labels. (It splits the labels into two disjoint blocks, one carrying an A-structure and the other a B-structure, and sums over all such splits.)
+
 ## Questions
 
 ```yaml
@@ -41,7 +49,7 @@ Exponential generating functions (EGFs) are F(x) = Σ(aₙ/n!)x^n and encode lab
   answer: 1
   explanation: "In an EGF, the coefficient of xⁿ is aₙ/n!. If aₙ = n!, then aₙ/n! = 1 for all n, and Σ 1·xⁿ = 1/(1-x). This is a useful sanity check: 1/(1-x) is the EGF for permutations, and e^x is the EGF for the sequence aₙ = 1 (one labeled structure of each size, like a set)."
 
-- question: "Multiplying two EGFs F(x) and G(x) gives an EGF whose coefficient of xⁿ counts the number of structures formed by placing most n labeled elements into either type A or type B (choosing one type for most elements)."
+- question: "Multiplying two EGFs F(x) and G(x) gives an EGF whose coefficient of xⁿ counts the number of structures formed by placing all n labeled elements into either type A or type B (choosing one type for all elements)."
   type: true-false
   answer: false
   explanation: "EGF multiplication does the opposite: F(x)·G(x) counts structures formed by *partitioning* the n labeled elements — sending k to type A and the remaining n-k to type B — and summing over all k from 0 to n. The C(n,k) factor for choosing the partition emerges automatically from the n! denominators. It is not a binary choice of which type to use; it is a counted distribution across both."

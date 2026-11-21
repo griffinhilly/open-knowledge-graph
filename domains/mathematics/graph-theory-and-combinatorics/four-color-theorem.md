@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The Four Color Theorem states that every planar graph is 4-colorable. Despite its simple statement, the only known proofs are computational, relying on case analysis via computer verification. This theorem marks a shift in mathematics toward algorithmic and computer-assisted proofs.
 
+## How It's Best Learned
+First prove that six colors suffice: E ≤ 3V − 6 forces a vertex of degree at most 5, and induction does the rest. Next, use a Kempe-chain swap to cut this to five, then try the same swap with four colors to see where a degree-5 vertex blocks it. To see that three colors can fail, draw a ring split into three regions around a central region.
+
+## Common Misconceptions
+- Four colors suffice for any map, even when a country has detached pieces. (The theorem assumes each country is one connected region. If separate pieces must share a color, more than four colors may be needed.)
+- Regions that touch at a single point must get different colors. (Only regions that share a border segment count as adjacent. Otherwise a pie cut into many slices would need one color per slice.)
+- A planar graph needs four colors only if it has four mutually adjacent vertices. (The wheel formed by a hub joined to every vertex of a 5-cycle has no K₄, yet it needs four colors: the 5-cycle needs three, and the hub touches all of them.)
+- Because a computer checked the cases, the theorem is still in doubt. (It is accepted as proved. A second, independent computer-assisted proof appeared in the 1990s, and the proof has been verified in a formal proof assistant.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ The Four Color Theorem states that every planar graph is 4-colorable. Despite it
   answer: 1
   explanation: "The Five Color Theorem has a clean, elegant proof using Kempe chains that any mathematician can verify by hand. This makes the contrast with the Four Color Theorem strikingly sharp: improving by one color — from five to four — required decades of failed attempts and ultimately a massive computer-assisted case analysis. The Five Color Theorem thus isolates exactly where the difficulty lives, and its elegant proof makes the computational messiness of the Four Color proof all the more philosophically striking."
 
-- question: "Nearly every planar graph can be properly colored with primarily three colors."
+- question: "Every planar graph can be properly colored with three colors."
   type: true-false
   answer: false
   explanation: "Three colors are not always sufficient for planar graphs. The Four Color Theorem guarantees four colors always work, but some planar graphs genuinely require four — you can construct configurations where three colors leave adjacent vertices with no valid third option. The theorem's statement is tight: four is both sufficient and sometimes necessary."
@@ -69,7 +78,7 @@ The Four Color Theorem states that every planar graph is 4-colorable. Despite it
 
 You already know that a **planar graph** is one that can be drawn in a plane without edge crossings, and that **graph coloring** assigns colors to vertices so that no two adjacent vertices share a color. The Four Color Theorem asks: how many colors do you ever need to color a planar graph properly? The answer is at most four — no matter how complex the planar graph, four colors always suffice.
 
-The map-coloring version of this question is easier to visualize. Imagine a political map where you want to color countries so that no two neighboring countries share a color. Each country is a region, and the coloring rule says bordering regions must differ. If you convert this to graph theory — make each country a vertex and draw edges between neighboring countries — the result is a planar graph (because countries are regions on a flat map, and their borders don't cross). The Four Color Theorem then tells you that four colors are enough for any such map. Cartographers discovered empirically long before 1879 that four colors appeared sufficient; proving it took nearly a century.
+The map-coloring version of this question is easier to visualize. Imagine a political map where you want to color countries so that no two neighboring countries share a color. Each country is a region, and the coloring rule says bordering regions must differ. If you convert this to graph theory — make each country a vertex and draw edges between neighboring countries — the result is a planar graph (because countries are regions on a flat map, and their borders don't cross). The Four Color Theorem then tells you that four colors are enough for any such map. Francis Guthrie conjectured in 1852 that four colors always suffice; proving it took more than 120 years.
 
 Three colors are not always enough — you can construct planar graphs requiring four — but five colors are more than sufficient, and proving the **Five Color Theorem** is a clean, elegant exercise using a technique called Kempe chains. The jump from five to four is where the difficulty lies. After failed attempts at clean proofs (including a "proof" in 1879 that stood for 11 years before a flaw was found), Appel and Haken proved the theorem in 1976 by reducing the problem to checking roughly 1,900 specific graph configurations by computer. This was the first major theorem whose proof relied essentially on computer assistance, and it sparked genuine debate among mathematicians about what counts as a proof.
 

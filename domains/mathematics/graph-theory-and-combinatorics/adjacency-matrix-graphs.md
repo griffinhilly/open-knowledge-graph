@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The adjacency matrix A of a graph encodes its structure; its eigenvalues (spectrum) reveal deep information about the graph. The largest eigenvalue λ₁ relates to edge density, expansion properties, and diameter. Spectral methods connect linear algebra to graph combinatorics.
 
+## How It's Best Learned
+Start with graphs small enough to check by hand. Write the adjacency matrix of the 4-cycle, square it, and confirm each entry of A² against the 2-step walks you can trace on the drawing. Then compare spectra: K_n has eigenvalues n−1 and −1, while the cycle C_n has eigenvalues 2cos(2πk/n), so its spectral gap shrinks toward 0 as n grows, matching how easily a long cycle can be cut in half.
+
+## Common Misconceptions
+- The entry (Aᵏ)ᵢⱼ counts the paths of length k from i to j. (It counts walks, which may repeat vertices and edges. For example, (A²)ᵢᵢ equals the degree of i, because each walk goes out along an edge and straight back.)
+- The largest eigenvalue of A equals the maximum degree. (That holds for a d-regular graph, where λ₁ = d. In general λ₁ lies between the average degree and the maximum degree.)
+- Two graphs with the same spectrum must be isomorphic. (Cospectral non-isomorphic graphs exist. A standard small example is the star K_{1,4} and the 4-cycle plus an isolated vertex, which both have eigenvalues 2, 0, 0, 0, −2.)
+- A large spectral gap requires a dense graph. (Expander families keep every degree bounded while the spectral gap stays bounded away from zero, so they stay sparse.)
+
 ## Questions
 
 ```yaml
@@ -50,12 +59,12 @@ The adjacency matrix A of a graph encodes its structure; its eigenvalues (spectr
 - question: "For a d-regular graph (every vertex has exactly d neighbors), the largest eigenvalue of the adjacency matrix equals d."
   type: true-false
   answer: true
-  explanation: "For a d-regular graph, the all-ones vector 𝟏 is an eigenvector of A with eigenvalue d, because (A𝟏)ᵢ = Σⱼ Aᵢⱼ = degree of i = d for every vertex i. By the Perron-Frobenius theorem, the largest eigenvalue of a non-negative matrix equals its maximum row sum, confirming λ₁ = d exactly. The corresponding eigenvector 𝟏 reflects the graph's uniform degree structure."
+  explanation: "For a d-regular graph, the all-ones vector 𝟏 is an eigenvector of A with eigenvalue d, because (A𝟏)ᵢ = Σⱼ Aᵢⱼ = degree of i = d for every vertex i. No eigenvalue of a non-negative matrix can exceed its maximum row sum, which here is d, confirming λ₁ = d exactly. The corresponding eigenvector 𝟏 reflects the graph's uniform degree structure."
 
 - question: "The eigenvalues of the adjacency matrix can primarily tell us how many edges a graph has — they cannot reveal global connectivity or structural properties."
   type: true-false
   answer: false
-  explanation: "The spectrum encodes rich structural information far beyond edge count. The spectral gap determines expansion and connectivity; the multiplicity of eigenvalue 0 is related to bipartiteness; and the smallest eigenvalues' eigenvectors reveal community structure, forming the mathematical basis of spectral clustering. A graph's edge count is captured by Tr(A²)/2 = |E|, but eigenvalues collectively reveal global topological properties that are invisible from individual matrix entries."
+  explanation: "The spectrum encodes rich structural information far beyond edge count. The spectral gap determines expansion and connectivity; a spectrum symmetric about 0 signals bipartiteness; and the eigenvectors of the largest eigenvalues reveal community structure, forming the mathematical basis of spectral clustering. A graph's edge count is captured by Tr(A²)/2 = |E|, but eigenvalues collectively reveal global topological properties that are invisible from individual matrix entries."
 
 - question: "Why does the spectral gap — the difference between the two largest eigenvalues — determine how quickly a random walk on a graph converges to its stationary distribution?"
   type: short-answer
@@ -71,4 +80,4 @@ Because A is a real symmetric matrix, your prerequisite on eigenvalues guarantee
 
 The **spectral gap** — the difference λ₁ − λ₂ — is one of the most important quantities in spectral graph theory. A large spectral gap means the graph is a good **expander**: information, random walks, or network traffic spreads quickly and does not get trapped in clusters. Expander graphs are used in error-correcting codes, derandomization, and network design precisely because their spectral gap guarantees rapid mixing. Conversely, a small spectral gap indicates that the graph is nearly disconnected — it can be cut into large pieces with few crossing edges. The **Cheeger inequality** makes this intuition precise by bounding the edge expansion ratio above and below by functions of the spectral gap.
 
-Spectral methods also detect clustering and community structure. The eigenvectors corresponding to the smallest eigenvalues tend to assign similar values to vertices in the same community and different values to vertices in different communities — this is the mathematical basis for **spectral clustering**, a technique widely used in data science and machine learning. The adjacency matrix bridge between graph combinatorics and linear algebra is one of the most productive in all of mathematics: discrete, combinatorial structure becomes continuous geometry in eigenspace, and techniques from one world illuminate the other.
+Spectral methods also detect clustering and community structure. The eigenvectors corresponding to the largest eigenvalues tend to assign similar values to vertices in the same community and different values to vertices in different communities — this is the mathematical basis for **spectral clustering**, a technique widely used in data science and machine learning. The adjacency matrix bridge between graph combinatorics and linear algebra is one of the most productive in all of mathematics: discrete, combinatorial structure becomes continuous geometry in eigenspace, and techniques from one world illuminate the other.

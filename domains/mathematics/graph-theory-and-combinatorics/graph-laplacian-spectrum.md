@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The Laplacian matrix L = D − A (D = degree diagonal, A = adjacency) is central to spectral graph theory. Its smallest nonzero eigenvalue (algebraic connectivity) measures graph robustness; eigenvectors reveal graph structure. The Laplacian spectrum unifies many graph properties.
 
+## How It's Best Learned
+Compute L for the path on three vertices and find its eigenvalues 0, 1, 3. Remove one edge and watch a second 0 appear, one per component. Then compare λ₂ = 2 − 2cos(π/n) for the path Pₙ, which shrinks toward 0, with λ₂ = n for Kₙ, and check that the signs of the Fiedler vector of two triangles joined by one edge separate the two triangles.
+
+## Common Misconceptions
+- The eigenvalue 0 appears exactly once in every Laplacian spectrum. (Its multiplicity equals the number of connected components, so a disconnected graph has 0 repeated.)
+- The Laplacian spectrum is the adjacency spectrum shifted by the degree. (That holds for a d-regular graph, where L = dI − A gives Laplacian eigenvalues d − λᵢ. For graphs that are not regular, no single shift relates the two spectra.)
+- λ₂ counts the edges you must cut to disconnect the graph. (It is a real number and usually not an integer. For a graph that is not complete, λ₂ is at most the vertex connectivity, which is at most the edge connectivity.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ The Laplacian matrix L = D − A (D = degree diagonal, A = adjacency) is central
 - question: "A large algebraic connectivity (λ₂) indicates that a graph has a bottleneck — a sparse cut that makes it easy to disconnect the graph into two large parts."
   type: true-false
   answer: false
-  explanation: "False. A *small* λ₂ indicates a bottleneck; a *large* λ₂ indicates dense, robust connectivity. The Cheeger inequality bounds edge expansion by λ₂: a graph with small λ₂ has low edge expansion, meaning you can separate it into two large parts by cutting relatively few edges. A graph with large λ₂ (like a complete graph or expander) requires cutting many edges to bisect it — it has no bottleneck. Expander graphs, which are specifically designed for robustness and efficient communication, are characterized by having λ₂ that grows with the number of vertices. This direction (large = robust, small = bottleneck) is essential for applying the Laplacian to network analysis."
+  explanation: "False. A *small* λ₂ indicates a bottleneck; a *large* λ₂ indicates dense, robust connectivity. The Cheeger inequality bounds edge expansion by λ₂: a graph with small λ₂ has low edge expansion, meaning you can separate it into two large parts by cutting relatively few edges. A graph with large λ₂ (like a complete graph or expander) requires cutting many edges to bisect it — it has no bottleneck. Expander graphs, which are specifically designed for robustness and efficient communication, are characterized by having λ₂ bounded below by a positive constant while every degree stays bounded. This direction (large = robust, small = bottleneck) is essential for applying the Laplacian to network analysis."
 
 - question: "Why does every row of the Laplacian matrix L = D − A sum to zero, and what does this algebraic property reflect about the graph?"
   type: short-answer

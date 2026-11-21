@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A graph H is a minor of G if H can be obtained by deleting vertices/edges and contracting edges. Minor-closed families are sets closed under taking minors (e.g., planar graphs, forests, bounded treewidth graphs). The theory of graph minors underpins modern structural graph theory and has led to deep results about decomposition and decidability.
 
+## How It's Best Learned
+Practice contraction on graphs you can draw. Contract alternate edges of C₆ to get a triangle. Then take the Petersen graph, contract the five spokes that join its outer and inner cycles, and check that every merged vertex now touches the other four, giving K₅. Finally, delete and contract edges in a forest and confirm that the result stays a forest.
+
+## Common Misconceptions
+- A minor of G must appear as a subgraph of G. (Contraction can produce graphs that no deletion can. The triangle is a minor of C₆ but not a subgraph of it.)
+- Contraction can only make a graph sparser. (It can raise degrees. Contracting the five spokes of the 3-regular Petersen graph produces the 4-regular K₅.)
+- A family closed under deleting edges and vertices is minor-closed. (It must also be closed under contraction. Bipartite graphs survive deletion, but contracting one edge of a 4-cycle gives a triangle, which is not bipartite.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ A graph H is a minor of G if H can be obtained by deleting vertices/edges and co
   answer: true
   explanation: "This is the foundational example of a minor-closed family. Deleting a vertex or edge from a planar embedding trivially preserves planarity. Edge contraction — merging two adjacent vertices — also preserves planarity: the merged vertex can be placed in the region shared by the two original vertices, and no new crossings are introduced. Since planarity is preserved under all three minor operations (vertex deletion, edge deletion, edge contraction), planar graphs are closed under taking minors. Wagner's theorem then characterizes this family by its two forbidden minors: K₅ and K₃,₃."
 
-- question: "The Robertson-Seymour theorem tells us the explicit list of forbidden minors for nearly every minor-closed family, including those families whose forbidden minors are currently unknown to researchers."
+- question: "The Robertson-Seymour theorem tells us the explicit list of forbidden minors for every minor-closed family, including those families whose forbidden minors are currently unknown to researchers."
   type: true-false
   answer: false
   explanation: "The theorem proves existence — every minor-closed family has a finite forbidden-minor list — but it is non-constructive and does not provide an algorithm for finding that list. For many natural minor-closed families (e.g., graphs embeddable on a torus, graphs of treewidth ≤ 4), the complete forbidden-minor list is either unknown or contains so many elements that it is only partially characterized. The theorem guarantees finiteness; it says nothing about what the forbidden minors are or how to find them."
@@ -66,4 +74,4 @@ The best way to build intuition is with a concrete example. Start with a cycle o
 
 A family of graphs is **minor-closed** if, whenever G is in the family, every minor of G is also in the family. Planar graphs form a minor-closed family: any minor of a planar graph is still planar (deleting or contracting edges can't introduce crossings). Forests (acyclic graphs) are minor-closed: removing edges or contracting them in a tree gives smaller trees or single vertices. **Bounded treewidth** graphs are minor-closed, and treewidth is a fundamental measure of how "tree-like" a graph is — many NP-hard problems become polynomial when restricted to bounded-treewidth graphs.
 
-The deepest result in this area is the **Robertson-Seymour theorem** (Graph Minor Theorem): in any infinite sequence of graphs, some graph is a minor of a later one. Equivalently, every minor-closed family can be characterized by a *finite* list of **forbidden minors** — graphs not in the family such that any minor not in the family contains one of these as a minor. Planar graphs have exactly two forbidden minors (K₅ and K₃,₃). Forests have one (a triangle). The Robertson-Seymour theorem guarantees such a finite list exists for *every* minor-closed family, even when we don't know what the list is. This connects abstract structure theory to algorithms: if you can recognize a forbidden minor in polynomial time, you can recognize membership in the family in polynomial time, giving a meta-theorem that produces efficient algorithms from structural characterizations.
+The deepest result in this area is the **Robertson-Seymour theorem** (Graph Minor Theorem): in any infinite sequence of graphs, some graph is a minor of a later one. Equivalently, every minor-closed family can be characterized by a *finite* list of **forbidden minors** — graphs not in the family such that any graph not in the family contains one of these as a minor. Planar graphs have exactly two forbidden minors (K₅ and K₃,₃). Forests have one (a triangle). The Robertson-Seymour theorem guarantees such a finite list exists for *every* minor-closed family, even when we don't know what the list is. This connects abstract structure theory to algorithms: if you can recognize a forbidden minor in polynomial time, you can recognize membership in the family in polynomial time, giving a meta-theorem that produces efficient algorithms from structural characterizations.

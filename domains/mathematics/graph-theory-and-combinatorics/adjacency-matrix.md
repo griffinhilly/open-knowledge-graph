@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The adjacency matrix A of a graph has A[i,j] = 1 if vertices i,j are adjacent, 0 otherwise. Its eigenvalues (spectrum) encode structural information: largest eigenvalue relates to max degree, closed walks of length k appear in tr(A^k), and spectral properties reveal connectivity, regularity, and expansion. Spectral graph theory bridges linear algebra and graph combinatorics.
 
+## How It's Best Learned
+Work from a graph you can draw. For the triangle K₃, write A, compute A² and A³ by hand, and check that the diagonal of A² gives the degrees and that tr(A³) = 6 counts the one triangle six times. Then find the eigenvalues of K₃ (2, −1, −1) and of the path on three vertices (√2, 0, −√2), and notice that the bipartite path has a spectrum symmetric about zero.
+
+## Common Misconceptions
+- The trace of A³ equals the number of triangles. (Each triangle is counted six times, once for each starting vertex and direction, so the triangle count is tr(A³)/6.)
+- A zero entry (Aᵏ)ᵢⱼ means i and j are far apart. (It means only that no walk of length exactly k joins them. In a bipartite graph, two neighbors have no walk of length 2 between them, so (A²)ᵢⱼ = 0 even though they are adjacent.)
+- Relabeling the vertices produces a different matrix, so it changes the spectrum. (Relabeling replaces A with PAPᵀ for a permutation matrix P. That is a similarity transformation, so the eigenvalues stay the same.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +79,4 @@ The construction is direct. Label the vertices 1 through n. The **adjacency matr
 
 The **spectrum** of A — its set of eigenvalues — is a structural fingerprint of the graph. Because A is symmetric (for undirected graphs), all eigenvalues are real. The **largest eigenvalue** (spectral radius) is bounded by the maximum degree; a d-regular graph (every vertex has degree d) has spectral radius exactly d, with the all-ones vector as the corresponding eigenvector. The **spectral gap** — the difference between the largest and second-largest eigenvalue — measures how well-connected the graph is. A large spectral gap means random walks on the graph mix rapidly and the graph has strong **expansion** properties: no small set of edges separates the graph into large pieces. This is why expander graphs, which have large spectral gaps, are useful in network design and theoretical computer science.
 
-Spectral properties also reveal combinatorial structure directly. **Bipartite graphs** have spectra symmetric around zero: if λ is an eigenvalue, so is −λ. The number of zero eigenvalues of A is related to the rank of the matrix and the structure of connected components. **Spectral clustering** — partitioning a graph by computing eigenvectors of a related matrix (the graph Laplacian) — exploits these connections to identify natural communities in networks, making spectral graph theory central to machine learning and network analysis. The key takeaway is that a matrix encoding a graph is not just a notation convenience: its eigenvalues carry deep information about connectivity, bottlenecks, and long-term behavior of processes on the graph.
+Spectral properties also reveal combinatorial structure directly. **Bipartite graphs** have spectra symmetric around zero: if λ is an eigenvalue, so is −λ. The number of zero eigenvalues of A equals n minus the rank of A. **Spectral clustering** — partitioning a graph by computing eigenvectors of a related matrix (the graph Laplacian) — exploits these connections to identify natural communities in networks, making spectral graph theory central to machine learning and network analysis. The key takeaway is that a matrix encoding a graph is not just a notation convenience: its eigenvalues carry deep information about connectivity, bottlenecks, and long-term behavior of processes on the graph.

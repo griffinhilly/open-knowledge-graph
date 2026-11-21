@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Menger's Theorem states that the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal disconnects them. This theorem reveals that connectivity is dual to separability; it follows as a consequence of max-flow min-cut by translating path-disjointness into flow problems.
 
+## How It's Best Learned
+In the cube graph Q₃, find three internally vertex-disjoint paths from 000 to 111, then check that removing the three neighbors of 000 separates them, so both counts equal 3. Next, take two triangles that share a vertex x, with u and v in different triangles. There are two edge-disjoint u–v paths but only one vertex-disjoint path, because x alone separates them.
+
+## Common Misconceptions
+- The edge form and the vertex form always give the same number. (Vertex-disjoint paths are a stricter requirement. When a single cut vertex separates u from v, they can still have several edge-disjoint paths but only one internally vertex-disjoint path.)
+- Finding k disjoint paths proves that the maximum is k. (It proves only that the maximum is at least k. Exhibiting a cut of size k completes the proof, and Menger's theorem says such a matching cut exists.)
+- The vertex form applies to any two vertices. (It is stated for non-adjacent u and v. If u and v are adjacent, no set of other vertices separates them.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ Menger's Theorem states that the maximum number of edge-disjoint paths between t
     - "It depends on the rest of the network topology"
     - "The minimum cut could be as low as 1 if a single edge appears in all paths"
   answer: 1
-  explanation: "Menger's theorem establishes an equality: max edge-disjoint paths = min edge cut. If you can find 3 edge-disjoint paths, you know the minimum cut is exactly 3. This is not just a lower bound — it's exact. Option A describes only the easy half (any cut must sever all disjoint paths, so the cut size ≥ the number of disjoint paths); Menger's theorem gives you the other direction too."
+  explanation: "Menger's theorem establishes an equality: max edge-disjoint paths = min edge cut. If the maximum number of edge-disjoint paths is 3, you know the minimum cut is exactly 3. This is not just a lower bound — it's exact. Option A describes only the easy half (any cut must sever all disjoint paths, so the cut size ≥ the number of disjoint paths); Menger's theorem gives you the other direction too."
 
 - question: "To prove the vertex form of Menger's theorem using the edge form, each internal vertex v is replaced by:"
   type: multiple-choice

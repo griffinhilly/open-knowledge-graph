@@ -17,7 +17,16 @@ status: validated
 # Hamiltonian Cycles: Sufficient Conditions and Challenges
 
 ## Core Idea
-A Hamiltonian cycle visits every vertex exactly once. Sufficient conditions include Dirac's theorem (minimum degree ≥ n/2) and Ore's theorem (degree sum of adjacent vertices ≥ n). Despite these sufficient conditions, determining Hamiltonicity is NP-complete in general.
+A Hamiltonian cycle visits every vertex exactly once. Sufficient conditions include Dirac's theorem (minimum degree ≥ n/2) and Ore's theorem (degree sum of non-adjacent vertices ≥ n). Despite these sufficient conditions, determining Hamiltonicity is NP-complete in general.
+
+## How It's Best Learned
+Test how sharp Dirac's bound is with small examples. Glue two copies of K₄ at one vertex: n = 7, the minimum degree is 3, just below 7/2, and the shared cut vertex blocks any Hamiltonian cycle. Then check that K_{2,3} fails Ore's condition and has no Hamiltonian cycle, since a cycle in a bipartite graph alternates sides and these sides differ in size.
+
+## Common Misconceptions
+- A graph that fails Dirac's condition has no Hamiltonian cycle. (The condition is sufficient, not necessary. The cycle Cₙ has every degree equal to 2 and is itself a Hamiltonian cycle.)
+- A Hamiltonian cycle uses every edge. (It visits every vertex once and can leave many edges unused. Using every edge exactly once is the Eulerian condition.)
+- A graph with a Hamiltonian path also has a Hamiltonian cycle. (The path Pₙ is its own Hamiltonian path but contains no cycle at all.)
+- Minimum degree at least 2 is enough for a Hamiltonian cycle. (Two triangles sharing one vertex have minimum degree 2, but the shared vertex is a cut vertex, so no Hamiltonian cycle exists.)
 
 ## Questions
 
@@ -30,7 +39,7 @@ A Hamiltonian cycle visits every vertex exactly once. Sufficient conditions incl
     - "Yes — Dirac's theorem applies whenever every vertex has the same degree"
     - "No — Dirac's theorem only applies to complete graphs"
   answer: 1
-  explanation: "Dirac's theorem requires minimum degree ≥ n/2. With n = 10, the threshold is n/2 = 5. A minimum degree of 4 falls below it, so Dirac's theorem gives no guarantee. The graph might still have a Hamiltonian cycle — but not because of Dirac's theorem. This is a common off-by-one mistake; the condition is strict."
+  explanation: "Dirac's theorem requires minimum degree ≥ n/2. With n = 10, the threshold is n/2 = 5. A minimum degree of 4 falls below it, so Dirac's theorem gives no guarantee. The graph might still have a Hamiltonian cycle — but not because of Dirac's theorem. This is a common off-by-one mistake; the minimum degree must actually reach n/2."
 
 - question: "The cycle graph C₁₀ has 10 vertices, every vertex has degree 2, and it clearly has a Hamiltonian cycle (the graph itself is one). Yet n/2 = 5, so every vertex's degree is far below the Dirac threshold. What does this tell us?"
   type: multiple-choice

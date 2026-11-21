@@ -1,0 +1,89 @@
+domains/chemistry/organic-chemistry/aldehyde-and-ketone-structure-and-nomenclature.md	how	3	0	ok
+domains/chemistry/organic-chemistry/aldehyde-and-ketone-structure-and-nomenclature.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/aldehyde-and-ketone-structure-and-nomenclature.md	old:core	2	2	fixed	Writer flag. "The carbonyl carbon is always the highest priority" is false (acids, derivatives and nitriles outrank aldehydes and ketones); "making aldehydes more oxidized" is false (an aldehyde carbon is less oxidized than a ketone's). Replaced with the numbering rule and "more easily oxidized".
+domains/chemistry/organic-chemistry/amide-formation-and-properties.md	how	4	0	ok
+domains/chemistry/organic-chemistry/amide-formation-and-properties.md	mis	8	0	ok	Noted only: Core Idea and Explainer call amide isomers "syn and anti"; cis/trans (or E/Z) is the usual term. Terminology, not fixed.
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	how	3	1	fixed	Called each SN2 product the neutral amine, which contradicts the file's own misconception bullet 3 (the SN2 step gives an ammonium salt). Now "each alkylation product, after proton transfer".
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	old:core	1	1	fixed	Writer flag. Quaternary ammonium salts are the substrates of Hofmann elimination, not "directing groups". Changed to "substrates", matching the Explainer.
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	old:q:1:question	1	1	fixed	Writer flag. Ag2O is not "a strong, bulky base"; it exchanges iodide for hydroxide, and hydroxide is the base. Parenthetical corrected. Noted only: ethyltrimethylammonium has beta-H only on the ethyl group, so ethylene is the sole possible alkene and the Zaitsev/Hofmann contrast in the options and explanation does not really arise; answer key still right.
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	old:ex	1	1	fixed	"a strong base like silver oxide": same Ag2O error; now "silver oxide, which supplies hydroxide as the base, and heat".
+domains/chemistry/organic-chemistry/amine-alkylation-quaternary-ammonium.md	old:q:4:answer	1	0	ok	Noted only: "a tertiary amine reacts faster still" is overstated (sterics often make tertiary amines slower than secondary), but not certain enough to edit.
+domains/chemistry/organic-chemistry/amine-reactivity-nucleophile-base.md	how	3	0	ok
+domains/chemistry/organic-chemistry/amine-reactivity-nucleophile-base.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/anti-markovnikov-addition-hydroboration.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/carbocation-hydride-shift-methyl-shift-rearrangement.md	how	5	0	ok	Products checked: 3-methylbutan-2-ol/HBr gives 2-bromo-2-methylbutane; 3,3-dimethylbutan-2-ol/HBr gives 2-bromo-2,3-dimethylbutane.
+domains/chemistry/organic-chemistry/carbocation-hydride-shift-methyl-shift-rearrangement.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/carbocation-hydride-shift-methyl-shift-rearrangement.md	old:core	2	2	fixed	Writer flag. A hydride cannot shift from a quaternary carbon (it has no H); now "tertiary or quaternary" neighbor with the source of each group named. Driving force is mainly greater cation stability; strain relief only in ring expansions.
+domains/chemistry/organic-chemistry/carbon-13-nmr-analysis.md	how	4	0	ok
+domains/chemistry/organic-chemistry/carbon-13-nmr-analysis.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/carbon-13-nmr-analysis.md	old:core	3	3	fixed	Writer flag. 1D 13C gives no C-C connectivity (now "counts the distinct carbon environments directly"); "quaternary carbons are typically more deshielded" replaced with sp2/electronegative-neighbor rule from the Explainer; up/down pattern now tied to DEPT-135. "offsets" changed to "chemical shifts".
+domains/chemistry/organic-chemistry/carboxylic-acid-derivatives-esters-amides-acyl-chlorides.md	how	3	0	ok
+domains/chemistry/organic-chemistry/carboxylic-acid-derivatives-esters-amides-acyl-chlorides.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/catalytic-hydrogenation-lindlar-catalyst.md	how	4	0	ok
+domains/chemistry/organic-chemistry/catalytic-hydrogenation-lindlar-catalyst.md	mis	6	0	ok	Noted only (writer flags, not certain enough to edit): Core Idea "regioselectivity" probably means chemoselectivity; Explainer and q1 say the alkene is more reactive than the alkyne on Pd, whereas alkynes usually adsorb more strongly and are reduced first (q1 option C, marked wrong, is part of the usual explanation).
+domains/chemistry/organic-chemistry/claisen-condensation.md	how	4	0	ok
+domains/chemistry/organic-chemistry/claisen-condensation.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/competing-substitution-and-elimination.md	how	3	0	ok
+domains/chemistry/organic-chemistry/competing-substitution-and-elimination.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/crossed-aldol-selective-condensation.md	how	4	0	ok
+domains/chemistry/organic-chemistry/crossed-aldol-selective-condensation.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/crossed-aldol-selective-condensation.md	old:core	1	1	fixed	Writer flag. Catalysts do not set E/Z of the enone; condensation usually gives the E isomer. Enolate geometry controls syn/anti of the aldol adduct instead.
+domains/chemistry/organic-chemistry/crossed-aldol-selective-condensation.md	old:ex	3	3	fixed	Writer flag. (1) "bulky bases ... favor the Z-enolate and hence the Z-product" corrected as in Core Idea. (2) Benzaldehyde + acetone "has just one possible pathway ... cleanly": the enolizable partner can still self-condense; now "removes every pathway that needs a benzaldehyde enolate, so the crossed product dominates". (3) "most of organic synthesis is about solving it" hyperbole removed.
+domains/chemistry/organic-chemistry/crossed-aldol-selective-condensation.md	old:q:0	2	2	fixed	Writer flag. Option C "forms cleanly" and explanation "acetaldehyde can only act as the nucleophile ... one possible electrophile" are false: acetaldehyde self-condenses readily. Option now says the crossed product dominates; explanation notes the competing self-aldol and slow addition. Answer key unchanged.
+domains/chemistry/organic-chemistry/directed-electrophilic-aromatic-substitution.md	how	4	0	ok
+domains/chemistry/organic-chemistry/directed-electrophilic-aromatic-substitution.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/directed-ortho-para-effects.md	how	4	0	ok
+domains/chemistry/organic-chemistry/directed-ortho-para-effects.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/e-z-geometric-isomerism.md	how	4	0	ok	Checked: the cis-methyl isomer of 2-chlorobut-2-ene is E.
+domains/chemistry/organic-chemistry/e-z-geometric-isomerism.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/e-z-geometric-isomerism.md	old:ex	1	1	fixed	Writer flag. trans-2-butene is centrosymmetric with zero dipole; "the symmetry partially cancels it" changed to full cancellation.
+domains/chemistry/organic-chemistry/e-z-geometric-isomerism.md	old:q:1:question	1	1	fixed	Writer flag. cis-2-butene bp about 3.7 C, trans about 0.9 C: gap about 3 C, not 4 C.
+domains/chemistry/organic-chemistry/e1-mechanism-zaitsev-rule.md	how	5	0	ok
+domains/chemistry/organic-chemistry/e1-mechanism-zaitsev-rule.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/e1-mechanism-zaitsev-rule.md	old:ex	1	1	fixed	Writer flag. "by Hammond's postulate, it resembles the more stable product" misapplies Hammond (deprotonating a carbocation is exothermic, so the TS is early). Replaced with the partial-double-bond argument. Noted only: q1 explanation "nor substrate strength" is garbled; q3 Hammond parenthetical is loose; q4 answer's "bulky bases" toward E1 and "strong nucleophiles" toward SN1 are debatable. Not edited.
+domains/chemistry/organic-chemistry/e2-mechanism-hoffmann-rule.md	how	4	0	ok
+domains/chemistry/organic-chemistry/e2-mechanism-hoffmann-rule.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/e2-mechanism-hoffmann-rule.md	old:core	2	2	fixed	Writer flag. E2 is not limited to primary/secondary substrates (tertiary eliminate readily by E2) and higher, not lower, temperature favors elimination. Noted only: "Hoffmann" should be "Hofmann" throughout, but the misspelling is in the id and title (frontmatter), so it is left for the lead; q0 "blocked by surrounding methyl groups" is a loose description of 2-bromobutane.
+domains/chemistry/organic-chemistry/enamine-chemistry-mechanism-and-reactions.md	how	3	0	ok
+domains/chemistry/organic-chemistry/enamine-chemistry-mechanism-and-reactions.md	mis	8	1	fixed	Bullet 1 said secondary amines "have no N-H to lose"; a secondary amine has one N-H. Now "their iminium ion has no N-H left to lose". Style: bullet 4 "allylic, benzylic or alpha-halo carbonyl halides" reworded to "allylic or benzylic halides and alpha-halo carbonyl compounds" for clarity.
+domains/chemistry/organic-chemistry/enamine-chemistry-mechanism-and-reactions.md	old:q:0	2	2	fixed	Writer flag. "the iminium ion cannot re-form an enamine without hydrolysis" is false (an iminium with an alpha-H can be deprotonated); "the amine is washed away in workup" is not the reason. Option B and explanation now say the iminium ion is not nucleophilic, so dialkylation is suppressed though not impossible. Answer key unchanged.
+domains/chemistry/organic-chemistry/enamine-chemistry-mechanism-and-reactions.md	old:ex	1	1	fixed	Same "cannot form another enamine without being hydrolyzed" claim; now "is not nucleophilic, so the reaction largely stops at monoalkylation".
+domains/chemistry/organic-chemistry/epoxide-ring-opening.md	how	5	0	ok	Checked names: NaOMe gives 1-methoxy-2-methylpropan-2-ol; MeOH/H+ gives 2-methoxy-2-methylpropan-1-ol.
+domains/chemistry/organic-chemistry/epoxide-ring-opening.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/epoxide-ring-opening.md	old:core	3	3	fixed	Writer flag and lead request. Nucleophile strengths were swapped (basic opening uses strong nucleophiles, acidic opening weak ones); "rearrangement can occur" is not a typical outcome and contradicts the inversion the file teaches. Rewritten to match the Explainer and questions.
+domains/chemistry/organic-chemistry/ether-cleavage-and-fragmentation.md	how	4	0	ok
+domains/chemistry/organic-chemistry/ether-cleavage-and-fragmentation.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/ether-cleavage-and-fragmentation.md	old:ex	1	1	fixed	Writer flag. HCl is a strong acid; it cleaves ethers poorly mainly because chloride is a weaker nucleophile. "which is too weak an acid" corrected.
+domains/chemistry/organic-chemistry/ether-cleavage-and-fragmentation.md	old:q:3:explanation	2	2	fixed	Writer flag. "not acidic enough ... thermodynamically unfavorable protonation equilibrium" and "mechanistic, not kinetic" are false; the limitation is slow substitution by chloride. Explanation rewritten; answer (false) unchanged.
+domains/chemistry/organic-chemistry/ether-cleavage-and-fragmentation.md	old:q:2:explanation	2	2	fixed	Writer flag. Garbled "-+OH-R" replaced with an oxonium ion description; "(HI or HBr, not HCl)" as the reason a strong acid is needed implied HCl is not a strong acid, removed.
+domains/chemistry/organic-chemistry/fischer-projection-and-wedge-dash.md	how	3	0	ok
+domains/chemistry/organic-chemistry/fischer-projection-and-wedge-dash.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-acylation-mechanism.md	how	4	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-acylation-mechanism.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-acylation.md	how	4	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-acylation.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-acylation.md	old:ex	1	1	fixed	Writer flag. Acylium resonance written "R–C≡O⁺ ↔ R–C=O" (second form missing its charge); now "R–C≡O⁺ ↔ R–C⁺=O".
+domains/chemistry/organic-chemistry/friedel-crafts-acylation.md	old:q:2:explanation	1	1	fixed	Writer flag. "R–C=O⁺" puts the charge on the wrong atom for the carbon form; now "R–C⁺=O".
+domains/chemistry/organic-chemistry/friedel-crafts-acylation.md	old:q:4:answer	1	1	fixed	Writer flag. Same resonance notation error as the Explainer; corrected. Noted only: Core Idea "(no secondary carbocation)" is unclear but not false.
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation-mechanism.md	how	4	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation-mechanism.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation-mechanism.md	old:q:2:explanation	1	1	fixed	Writer flag. "This rearrangement is unavoidable with primary alkyl halides longer than ethyl" is overstated (1-chloropropane gives a mixture that includes n-propylbenzene); softened to a serious problem that prevents clean straight-chain products.
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation.md	how	4	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/friedel-crafts-alkylation.md	old:q:0:explanation	1	1	fixed	Not flagged by writer for this file (same issue as the mechanism file). "rearrangement is essentially unavoidable with primary alkyl halides" is false for chloroethane and overstated for 1-chloropropane; now tied to cases where a 1,2-shift gives a more stable cation.
+domains/chemistry/organic-chemistry/grignard-nucleophilic-applications.md	how	5	0	ok	Checked all three routes to 2-phenylbutan-2-ol and the ester route to 3-methylpentan-3-ol.
+domains/chemistry/organic-chemistry/grignard-nucleophilic-applications.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/grignard-nucleophilic-applications.md	old:core	1	1	fixed	Writer flag. Uncatalyzed Grignard coupling with alkyl halides is generally poor (needs Cu catalysis or a cuprate); the "SN2-like, for 1° halides" claim removed. Duplicate "and carbon dioxide" also removed.
+domains/chemistry/organic-chemistry/grignard-reagent.md	q:4:explanation	1	0	ok
+domains/chemistry/organic-chemistry/grignard-reagent.md	old:q:4:answer	1	1	fixed	Writer flag. EtMgBr + propanal gives pentan-3-ol, not 2-pentanol. Now CH3MgBr + butanal or propylMgBr + acetaldehyde.
+domains/chemistry/organic-chemistry/grignard-reagent.md	old:ex	1	1	fixed	Same 2-pentanol error in the last paragraph; corrected the same way.
+domains/chemistry/organic-chemistry/haloalkane-structure-nomenclature.md	how	3	0	ok
+domains/chemistry/organic-chemistry/haloalkane-structure-nomenclature.md	mis	6	0	ok	Checked: 4-chloro-2-methylhexane ({2,4} beats {3,5}).
+domains/chemistry/organic-chemistry/hydroboration-oxidation-anti-markovnikov.md	how	4	0	ok
+domains/chemistry/organic-chemistry/hydroboration-oxidation-anti-markovnikov.md	mis	8	1	fixed	Bullet 2 implied all internal alkenes give secondary alcohols; tetrasubstituted alkenes give tertiary alcohols. Now "most internal alkenes".
+domains/chemistry/organic-chemistry/hydroboration-oxidation-anti-markovnikov.md	old:core	1	1	fixed	Writer flag and lead request. Oxidation of C–B to C–OH goes with retention, not inversion, as the Explainer, q3 and the new sections say.
+domains/chemistry/organic-chemistry/hydroboration-oxidation-anti-markovnikov.md	old:ex	1	1	fixed	Writer flag. In acid-catalyzed hydration the nucleophile is water, not OH⁻. Noted only: q0 "regiochemistry is entirely steric in origin" overstates; electronic effects also contribute.
+domains/chemistry/organic-chemistry/keto-enol-tautomerism-mechanism.md	how	4	0	ok
+domains/chemistry/organic-chemistry/keto-enol-tautomerism-mechanism.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/keto-enol-tautomerism-mechanism.md	old:ex	1	1	fixed	Writer flag. "the proton simply migrates ... within the same molecule" contradicts the stepwise, intermolecular mechanism in the next paragraph; now states the net change and the two proton-transfer steps.
