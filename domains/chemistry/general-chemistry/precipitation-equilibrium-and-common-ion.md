@@ -25,6 +25,12 @@ Precipitation occurs when the ionic product Q exceeds Ksp. The common ion effect
 ## How It's Best Learned
 Calculate Q and compare to Ksp to predict whether precipitation occurs. Apply Le Chatelier's principle to understand the common ion effect.
 
+## Common Misconceptions
+- Q can be calculated from the concentrations in the bottles before mixing. (Mixing dilutes each ion into the total volume, so combining equal volumes halves each concentration before Q is calculated.)
+- A smaller Ksp always means a less soluble salt. (The comparison is reliable only for salts with the same ion ratio; Ag₂CrO₄ has a smaller Ksp than AgCl but a larger molar solubility.)
+- With a common ion present, the molar solubility of AgCl is still √Ksp. (The common ion enters the Ksp expression; for 0.10 M NaCl, the simple Ksp calculation gives s ≈ Ksp/0.10 = 1.8 × 10⁻⁹ M, far below √Ksp, though complex ions such as AgCl₂⁻ make the measured value higher.)
+- When Q exceeds Ksp, all of the dissolved ions precipitate. (Solid forms until Q falls back to Ksp, so some ions stay in solution.)
+
 ## Questions
 
 ```yaml
@@ -70,6 +76,6 @@ From your work with the solubility product constant (Ksp), you know that every s
 
 Q has the same mathematical form as Ksp — it is the product of the current ion concentrations raised to their stoichiometric powers — but Q describes the system *right now*, not necessarily at equilibrium. If Q < Ksp, the solution is unsaturated and no precipitate forms; ions can still dissolve. If Q = Ksp, the solution is exactly saturated and at equilibrium. If Q > Ksp, the ion concentrations exceed what the equilibrium can support, and the excess ions must come out of solution as a solid precipitate until Q drops back to Ksp. This Q-versus-Ksp comparison is the single most important tool for predicting precipitation in any mixing problem.
 
-The **common ion effect** adds an elegant twist. Suppose you have a saturated solution of AgCl at equilibrium, and you add NaCl. The chloride ions from NaCl increase [Cl⁻], which pushes Q above Ksp. The system responds — exactly as Le Chatelier's principle predicts — by shifting the equilibrium to the left: more AgCl precipitates out, reducing [Ag⁺] until the product [Ag⁺][Cl⁻] returns to Ksp. The net result is that AgCl is *less* soluble in a solution that already contains Cl⁻ than in pure water. The ion that both the added salt and the sparingly soluble salt have in common — chloride, in this case — is the **common ion**, and its presence always decreases the solubility of the sparingly soluble salt.
+The **common ion effect** adds an elegant twist. Suppose you have a saturated solution of AgCl at equilibrium, and you add NaCl. The chloride ions from NaCl increase [Cl⁻], which pushes Q above Ksp. The system responds — exactly as Le Chatelier's principle predicts — by shifting the equilibrium to the left: more AgCl precipitates out, reducing [Ag⁺] until the product [Ag⁺][Cl⁻] returns to Ksp. The net result is that AgCl is *less* soluble in a solution that already contains Cl⁻ than in pure water. The ion that both the added salt and the sparingly soluble salt have in common — chloride, in this case — is the **common ion**, and its presence decreases the solubility of the sparingly soluble salt.
 
 This principle has direct practical applications. In qualitative analysis, chemists exploit the common ion effect to selectively precipitate specific cations by adding the right anion in excess. In water treatment, adjusting ion concentrations controls which salts precipitate. And in biological systems, the balance between dissolved calcium and phosphate ions determines whether bones mineralize or kidney stones form — both governed by the same Q-versus-Ksp logic. Mastering this framework gives you a quantitative handle on solubility that goes far beyond memorizing solubility rules.

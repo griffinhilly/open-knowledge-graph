@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Ionization energy is the minimum energy needed to remove an electron from a gaseous atom. It increases across a period and decreases down a group, reflecting nuclear charge and electron shielding.
 
+## How It's Best Learned
+Plot first ionization energy against atomic number for elements 1 to 20 from a data table. Mark the large drops at the start of each period and the small dips at B, O, Al and S, and explain each one with the electron configuration of that atom. Then list magnesium's successive ionization energies and find the large jump after the second electron, where removal reaches the neon core.
+
+## Common Misconceptions
+- Ionization energy is energy an atom gives off when it loses an electron. (Energy must be supplied to remove the electron, so ionizing a gaseous atom is endothermic.)
+- An element with more protons has a higher ionization energy. (Down a group, the added shell and extra shielding outweigh the larger nuclear charge, so ionization energy falls from Li to Cs.)
+- Ionization energy rises smoothly across each period. (In periods 2 and 3 it dips from Group 2 to Group 13 and from Group 15 to Group 16, because of subshell structure.)
+- Removing a second electron costs about the same as removing the first. (Each later electron comes from a more positive ion and costs more, and the cost jumps sharply when the electron comes from a noble-gas core, as with sodium's second electron.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ Ionization energy is the minimum energy needed to remove an electron from a gase
 - question: "Ionization energy increases smoothly and without exception from left to right across nearly every period of the periodic table."
   type: true-false
   answer: false
-  explanation: "There are two notable dips in the otherwise rising trend across each period: (1) IE drops from Group 2 to Group 13 because the Group 13 element loses a p electron (higher energy than the s electron lost from Group 2); (2) IE drops from Group 15 to Group 16 because the Group 16 element's 2p subshell has a paired electron with added repulsion, making it easier to remove. These exceptions are not random — they reflect subshell structure and are reproducible across periods."
+  explanation: "There are two notable dips in the otherwise rising trend across periods 2 and 3: (1) IE drops from Group 2 to Group 13 because the Group 13 element loses a p electron (higher energy than the s electron lost from Group 2); (2) IE drops from Group 15 to Group 16 because the Group 16 element's p subshell has a paired electron with added repulsion, making it easier to remove. These exceptions are not random — they reflect subshell structure and appear in both periods."
 
 - question: "Explain why sodium (Na) has a much lower first ionization energy than chlorine (Cl), even though both are in period 3."
   type: short-answer

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Molecular geometry describes the 3D arrangement of atoms in a molecule, while electron pair geometry includes both bonding and lone pairs. Repulsive forces between electron pairs (bonding and lone) determine the geometry. Lone pairs occupy more space than bonding pairs, affecting actual molecular shapes.
 
+## How It's Best Learned
+Tie two, three and four balloons together at their knots and watch them settle into linear, trigonal planar and tetrahedral arrangements. Treat one balloon of the four as a lone pair and name only the shape the other three make. Then, for CH₄, NH₃ and H₂O, write the electron pair geometry and the molecular geometry in two columns from each Lewis structure.
+
+## Common Misconceptions
+- A molecule has the shape of its flat Lewis drawing, so methane is a square with 90° angles. (Lewis structures show which atoms connect; in three dimensions, methane's bonds point to the corners of a tetrahedron at 109.5°.)
+- Lone pairs do not affect the shape because they are not atoms. (Lone pairs take up space, set the electron pair geometry, and squeeze the bond angles, as in water's 104.5°.)
+- Electron pair geometry and molecular geometry are two names for the same thing. (They differ when the central atom has lone pairs; NH₃ has a tetrahedral electron pair geometry but a trigonal pyramidal molecular geometry.)
+
 ## Questions
 
 ```yaml

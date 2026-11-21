@@ -30,6 +30,12 @@ Half-reactions separate oxidation from reduction in redox reactions. The oxidati
 ## How It's Best Learned
 Practice writing half-reactions in acidic and basic solutions separately, then combining them.
 
+## Common Misconceptions
+- The oxidation half-reaction is the one that contains oxygen. (Oxidation means losing electrons, an increase in oxidation number; Zn → Zn²⁺ + 2e⁻ is an oxidation with no oxygen in it.)
+- Electrons can go on whichever side makes the atoms balance. (Electrons are added last, to balance charge; they appear as products in an oxidation half-reaction and as reactants in a reduction half-reaction.)
+- A half-reaction is balanced once the atoms match. (The total charge must also match; in MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O, each side has a net charge of +2.)
+- Two balanced half-reactions can be added exactly as written. (First multiply each by an integer so that electrons lost equal electrons gained; that reduction of MnO₄⁻ pairs with five copies of Fe²⁺ → Fe³⁺ + e⁻.)
+
 ## Questions
 
 ```yaml

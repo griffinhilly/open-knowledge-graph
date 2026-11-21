@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Isotopes are atoms of the same element with different numbers of neutrons, resulting in different mass numbers but the same atomic number. Atomic mass is the weighted average of all naturally occurring isotopes' masses. Isotopes have different physical properties but similar chemical properties because chemistry depends on electron configuration.
 
+## How It's Best Learned
+Model a two-isotope element with two kinds of beans of different masses: count and weigh each kind, then divide the total mass by the total count to get the weighted average per bean. Repeat with chlorine, 0.758 × 35 + 0.242 × 37 ≈ 35.5, and compare it with the simple average of 36. Writing A, Z and A − Z for each isotope keeps neutron counts straight.
+
+## Common Misconceptions
+- The atomic mass on the periodic table is the element's mass number. (Mass number counts the protons and neutrons in one isotope and is a whole number; atomic mass is the abundance-weighted average of the isotopes' masses.)
+- Atomic mass is the plain average of the isotope masses. (Each isotope is weighted by its natural abundance; for chlorine the plain average of 35 and 37 is 36, but the weighted average is about 35.5.)
+- All isotopes are radioactive. (Many isotopes are stable, including carbon-12 and carbon-13; an isotope is any form of an element with a particular number of neutrons.)
+- Adding a neutron turns an atom into a different element. (The element is set by the number of protons; carbon-12 with one more neutron is carbon-13, which is still carbon.)
+
 ## Questions
 
 ```yaml
@@ -66,6 +75,6 @@ From your study of atomic structure, you know that an atom's identity is defined
 
 The notation is straightforward. The **mass number** (A) is the total count of protons plus neutrons. You write isotopes as the element symbol with the mass number as a superscript (¹²C, ¹³C, ¹⁴C) or in hyphenated form (carbon-12, carbon-13, carbon-14). The number of neutrons is simply A − Z. Since the periodic table lists elements by atomic number, and isotopes share the same atomic number, all isotopes of an element occupy the same box on the periodic table.
 
-Now look at the atomic mass listed on the periodic table — for carbon, it reads 12.011 amu, not 12.000. That is because atomic mass is the **weighted average** of all naturally occurring isotopes, accounting for each isotope's mass and its natural abundance. Carbon is 98.9% carbon-12 (mass 12.000 amu) and 1.1% carbon-13 (mass 13.003 amu), with a trace of radioactive carbon-14. The weighted average calculation is: (0.989 × 12.000) + (0.011 × 13.003) = 12.011 amu. This is why no element has an atomic mass that is a whole number — the average always reflects the mixture of isotopes found in nature.
+Now look at the atomic mass listed on the periodic table — for carbon, it reads 12.011 amu, not 12.000. That is because atomic mass is the **weighted average** of all naturally occurring isotopes, accounting for each isotope's mass and its natural abundance. Carbon is 98.9% carbon-12 (mass 12.000 amu) and 1.1% carbon-13 (mass 13.003 amu), with a trace of radioactive carbon-14. The weighted average calculation is: (0.989 × 12.000) + (0.011 × 13.003) = 12.011 amu. This is why carbon's atomic mass is not a whole number — the average reflects the mixture of isotopes found in nature.
 
 Understanding isotopes matters beyond just reading the periodic table. In mass spectrometry, which you will encounter later, isotopes produce distinct peaks that reveal molecular composition. Radioactive isotopes like carbon-14 are used in radiometric dating because they decay at known rates. In medicine, radioactive iodine-131 targets the thyroid gland for imaging and treatment. And the concept of weighted averages of isotopic masses is essential for converting between mass and moles — the molar mass you use in stoichiometry comes directly from these averaged atomic masses.

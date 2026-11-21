@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Ionic bonds form when electrons are transferred from a metal to a nonmetal, creating positively charged cations and negatively charged anions. These ions attract each other electrostatically. Ionic compounds form when there is a large difference in electronegativity (typically > 1.7), making electron transfer favorable.
 
+## How It's Best Learned
+Place pairs such as K–F (3.2), Na–Cl (2.3), H–Cl (1.1) and C–O (0.9) on one line of electronegativity difference running from covalent to ionic, rather than sorting them into two bins. Then count neighbors in a model of the NaCl lattice: each Na⁺ is surrounded by six Cl⁻ ions, which shows why no single Na–Cl pair forms a molecule.
+
+## Common Misconceptions
+- Sodium hands its electron to chlorine because losing it releases energy. (Removing the electron costs energy, and chlorine's electron affinity does not fully repay that cost; the energy released as the ions attract each other in the lattice makes forming NaCl favorable overall.)
+- Any metal paired with any nonmetal forms a purely ionic bond. (Bond character runs along a continuum with electronegativity difference, and the 1.7 cutoff is a convention rather than a sharp boundary.)
+- The formula NaCl describes one molecule made of one Na and one Cl. (It gives the 1:1 ratio of ions in an extended lattice, where each ion is attracted to many neighbors.)
+- Solid NaCl conducts electricity because it contains ions. (The ions are fixed in the lattice; NaCl conducts when melted or dissolved, once the ions can move.)
+
 ## Questions
 
 ```yaml

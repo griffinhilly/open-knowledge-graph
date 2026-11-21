@@ -69,6 +69,7 @@ Draw and label diagrams for exothermic and endothermic one-step reactions, then 
 - question: "Why can a highly exothermic reaction still proceed very slowly at room temperature? Use the features of a reaction coordinate diagram to explain the difference between thermodynamic favorability and kinetic accessibility."
   type: short-answer
   answer: "Thermodynamic favorability (ΔH or ΔG) describes the energy difference between reactants and products — whether the reaction releases or absorbs energy overall. Kinetic accessibility describes how easily the system can get from reactants to products, which depends on the activation energy (the height of the peak in the energy diagram). A reaction coordinate diagram for a slow exothermic reaction shows a deep drop from reactants to products (large negative ΔH), but a tall peak in between (large Ea). Molecules at room temperature lack sufficient thermal energy to surmount this barrier, so the reaction is negligible even though products are much lower in energy. The two quantities are independent: ΔH tells you where you end up; Ea tells you how hard it is to get there."
+  explanation: "On the diagram, ΔH is the vertical distance from reactants to products, and Ea is the rise from reactants to the peak. These are different distances, so a deep drop does not by itself tell you how high the barrier is. The rate depends on the fraction of molecules with enough energy to clear the peak, and that fraction is tiny at room temperature when Ea is large, as in the burning of diamond."
 ```
 
 ## Explainer

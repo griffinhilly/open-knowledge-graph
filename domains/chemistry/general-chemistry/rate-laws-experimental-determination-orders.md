@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A rate law relates reaction rate to reactant concentrations: rate = k[A]^m[B]^n, where m and n are orders determined experimentally (not from stoichiometry). Overall order is m + n. Zero-order reactions have constant rate; first-order rates depend linearly on concentration; second-order rates depend on concentration squared. Rate laws reveal reaction mechanism insights.
 
+## How It's Best Learned
+Work from a table of initial-rate trials. Pick two trials in which only [A] changes, and solve (rate ratio) = (concentration ratio)^m for m, using logarithms when the answer is not obvious: a rate ratio of 2.83 for a doubling of [A] gives m = log 2.83 / log 2 ≈ 1.5. Repeat for B, then find k from one trial and check its units.
+
+## Common Misconceptions
+- Reaction orders are the coefficients in the balanced equation. (Orders come from experiment and can differ from the coefficients.)
+- Reaction orders must be whole numbers. (Measured orders can be zero or fractions such as ½ or 3/2.)
+- The rate constant k changes when the concentrations change. (k depends on temperature, not on concentration; the rate changes with concentration while k stays fixed.)
+- A reactant that is zero order takes no part in the reaction. (It can still be consumed; zero order means its concentration does not affect the rate under the conditions measured.)
+
 ## Questions
 
 ```yaml

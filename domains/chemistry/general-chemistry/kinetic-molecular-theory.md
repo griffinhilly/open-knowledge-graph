@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Kinetic molecular theory explains gas behavior by proposing that gases consist of tiny particles in constant random motion. Pressure results from particle collisions with container walls; temperature is proportional to average kinetic energy. The theory explains gas laws and predicts that real gases deviate at high pressure or low temperature where intermolecular forces matter.
 
+## How It's Best Learned
+Run a gas-in-a-box simulation and change one variable at a time: add particles, shrink the box, then raise the temperature. Before each change, predict whether wall collisions become more frequent, harder, or both, then check the pressure reading. Finish with helium and xenon at the same temperature: speed scales as 1/√m, so helium atoms move about √(131/4) ≈ 5.7 times faster.
+
+## Common Misconceptions
+- At the same temperature, every gas molecule moves at the same speed. (Molecules share the same average kinetic energy; lighter molecules move faster on average, and the speeds within one gas spread over a wide distribution.)
+- Doubling the Celsius temperature doubles the average kinetic energy. (Kinetic energy is proportional to absolute temperature; going from 20 °C to 40 °C is 293 K to 313 K, a rise of about 7%.)
+- Gas particles slow down between collisions, the way a rolling ball does. (In the model, particles move in straight lines at constant speed between collisions, and elastic collisions do not drain the gas's total kinetic energy.)
+- Gas pressure comes from particles pushing each other apart. (In the ideal model, particles exert no forces on each other except during collisions; pressure comes from impacts on the container walls.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ Kinetic molecular theory explains gas behavior by proposing that gases consist o
     - "High temperature and high pressure — the gas becomes too energetic for ideal behavior"
     - "Low temperature and low pressure — the gas is near condensation and the model collapses entirely"
   answer: 1
-  explanation: "Real gases deviate below ideal predictions when intermolecular attractions are significant (low temperature — slow particles) AND when particle volume matters (high pressure — crowded particles). At low temperature, particles move slowly enough that van der Waals attractions briefly pull them toward each other, reducing the force of wall collisions and lowering observed pressure below ideal prediction. At high pressure, the actual volume of the molecules reduces available empty space beyond what the ideal model assumes."
+  explanation: "Real gases fall below ideal predictions when intermolecular attractions are significant: low temperature slows the particles, and high pressure crowds them close together. At low temperature, particles move slowly enough that van der Waals attractions briefly pull them toward each other, reducing the force of wall collisions and lowering observed pressure below ideal prediction. At high pressure, the actual volume of the molecules also matters, but it has the opposite effect: it reduces the available empty space and pushes the pressure above the ideal value, so a pressure below ideal points to attractions."
 
 - question: "According to kinetic molecular theory, doubling the absolute temperature of a gas at constant volume doubles its average kinetic energy and increases its pressure."
   type: true-false

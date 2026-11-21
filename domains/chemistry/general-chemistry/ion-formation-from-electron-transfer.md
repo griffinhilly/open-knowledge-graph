@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Ions form when atoms gain or lose electrons to achieve stable electron configurations, typically following the octet rule. The number of electrons lost or gained determines the charge of the resulting ion.
 
+## How It's Best Learned
+Write the electron configuration of each atom beside that of its ion, for example Na 1s²2s²2p⁶3s¹ and Na⁺ 1s²2s²2p⁶, and name the noble gas that matches. Do this for Na, Mg, Al, S and Cl, and read each charge from the number of electrons removed or added. Then count protons and electrons for each ion to confirm the sign and size of its charge.
+
+## Common Misconceptions
+- An ion's charge equals the number of electrons it has. (Charge is the number of protons minus the number of electrons; Na⁺ has 11 protons and 10 electrons, for a charge of +1.)
+- Gaining electrons makes an ion positive because the atom gained something. (Electrons carry negative charge, so gaining them gives an anion and losing them gives a cation.)
+- Na⁺ is the same as a neon atom because the two have the same electron configuration. (Na⁺ still has 11 protons, so it carries a +1 charge and holds its electrons more tightly than neon does.)
+- Transition metals lose their d electrons first because the d electrons were added last in the filling order. (Iron, [Ar]4s²3d⁶, loses its 4s electrons first, so Fe²⁺ is [Ar]3d⁶.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +78,7 @@ Ions form when atoms gain or lose electrons to achieve stable electron configura
 
 From electron configuration, you know that atoms arrange their electrons in shells and subshells, and that noble gases have completely filled outer shells. **Ion formation** is driven by the energetic advantage of achieving or approaching these stable configurations. Atoms do not gain or lose electrons randomly — the number they transfer is determined by how close they already are to a full outer shell.
 
-**Cations** (positive ions) form when atoms lose electrons. Metals on the left side of the periodic table have just one, two, or three valence electrons. Removing those electrons is energetically favorable because the atom reaches the stable configuration of the preceding noble gas. Sodium (Na), with the configuration 1s²2s²2p⁶3s¹, loses its single 3s electron to become Na⁺, which has the same electron configuration as neon. The energy required to remove this electron (ionization energy) is modest because the atom gains so much stability in return. Magnesium loses two electrons to form Mg²⁺, and aluminum loses three to form Al³⁺ — each reaching the neon configuration.
+**Cations** (positive ions) form when atoms lose electrons. Metals on the left side of the periodic table have just one, two, or three valence electrons. Removing those electrons still costs energy, but far less than removing a core electron, and it leaves the atom with the configuration of the preceding noble gas. Sodium (Na), with the configuration 1s²2s²2p⁶3s¹, loses its single 3s electron to become Na⁺, which has the same electron configuration as neon. The energy required to remove this electron (ionization energy) is modest because the 3s electron is far from the nucleus and shielded by the ten inner electrons. Magnesium loses two electrons to form Mg²⁺, and aluminum loses three to form Al³⁺ — each reaching the neon configuration.
 
 **Anions** (negative ions) form when atoms gain electrons. Nonmetals on the right side of the periodic table are just one, two, or three electrons short of a full outer shell. Chlorine (Cl), with configuration [Ne]3s²3p⁵, needs only one electron to complete its 3p subshell and reach the argon configuration, so it forms Cl⁻. Oxygen gains two electrons to form O²⁻, and nitrogen gains three to form N³⁻. The energy released when an atom gains an electron (electron affinity) reflects how strongly the atom pulls that electron into its nearly complete shell.
 

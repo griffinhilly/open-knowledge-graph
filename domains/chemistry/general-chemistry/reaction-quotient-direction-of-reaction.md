@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The reaction quotient Q has the same form as K but uses current (non-equilibrium) concentrations or pressures. Comparing Q to K predicts the shift needed to reach equilibrium: if Q < K, the reaction proceeds forward; if Q > K, it shifts backward. When Q = K, the system is at equilibrium.
 
+## How It's Best Learned
+Draw a number line, mark K on it, and place Q for each problem: if Q must increase to reach K, the reaction runs forward, and if Q must decrease, it runs in reverse. Practice with N₂ + 3H₂ ⇌ 2NH₃ at Kc = 0.50, where 1.0 M N₂, 1.0 M H₂ and 2.0 M NH₃ give Q = 4.0, so the reaction runs in reverse. Include a mixture with no products, where Q = 0.
+
+## Common Misconceptions
+- Q > K means the system needs more products, so the reaction goes forward. (Q > K means there are already too many products relative to equilibrium, so the reaction runs in reverse.)
+- A reaction with a very small K will not proceed forward from pure reactants. (With no products, Q = 0, which is less than any positive K, so some forward reaction occurs even if little product forms.)
+- Pure solids and liquids belong in the Q expression. (They are left out of Q just as they are left out of K.)
+- When Q = K, the forward and reverse reactions stop. (Both continue at equal rates, so there is no net change.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Molar mass is the sum of atomic masses of all atoms in a formula unit. It has units of g/mol and serves as a conversion factor between moles and grams. Using molar mass, chemists can convert between number of atoms/molecules, moles, and mass—fundamental conversions in all stoichiometric calculations.
 
+## How It's Best Learned
+Draw the chain mass ⇄ moles ⇄ particles, label the arrows ÷M, ×M, ×Nₐ and ÷Nₐ, and trace each problem on it before calculating. Build molar masses with one row per element (count × atomic mass), as in 6(12.01) + 12(1.008) + 6(16.00) = 180.16 g/mol for glucose. Carry units through every step so that a flipped conversion factor shows up at once.
+
+## Common Misconceptions
+- One mole of any substance has the same mass. (A mole is a fixed count, 6.022 × 10²³ particles, so its mass depends on the substance: 18.02 g for water and 180.16 g for glucose.)
+- One mole of O₂ contains 6.022 × 10²³ oxygen atoms. (It contains that many O₂ molecules, which is twice as many oxygen atoms, about 1.204 × 10²⁴.)
+- To change grams to moles, multiply by the molar mass. (Divide by the molar mass, n = m/M; multiplying leaves units of g²/mol.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,12 @@ Le Chatelier's principle states that when a stress (change in concentration, pre
 ## How It's Best Learned
 For each type of stress (concentration, pressure, temperature), predict the direction of shift and verify using Q and K reasoning.
 
+## Common Misconceptions
+- Raising the temperature speeds up the reaction, so the equilibrium shifts toward products. (For an exothermic reaction, a higher temperature lowers K and shifts the equilibrium toward reactants, even though both rates increase.)
+- Adding an inert gas raises the pressure, so the equilibrium shifts. (At constant volume, an inert gas leaves the concentrations and partial pressures of the reacting gases unchanged, so there is no shift.)
+- Adding more of a solid reactant pushes the reaction forward. (Pure solids and liquids do not appear in Q or K, so adding more of one that is already present does not shift the position.)
+- A catalyst shifts the equilibrium toward products. (A catalyst speeds up the forward and reverse reactions equally, so the system reaches the same equilibrium sooner.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +74,7 @@ For each type of stress (concentration, pressure, temperature), predict the dire
 
 You already understand the reaction quotient Q and the equilibrium constant K, and you know that when Q < K the reaction proceeds forward, when Q > K it proceeds in reverse, and when Q = K the system is at equilibrium. Le Chatelier's principle is a qualitative shortcut that predicts the same outcomes: when you disturb an equilibrium, the system shifts in the direction that partially counteracts the disturbance. The word "partially" is essential — the system never fully restores the original conditions; it reaches a new equilibrium that reduces the stress.
 
-**Concentration changes** are the most intuitive. Consider the equilibrium N₂ + 3H₂ ⇌ 2NH₃. If you add more N₂, you have temporarily increased the numerator's reactant — in Q terms, Q drops below K because the denominator has grown relative to the product term. The system responds by consuming some of the added N₂ and producing more NH₃ until Q = K again. If you remove NH₃ (by condensing it out, as is done industrially), the effect is similar: the product concentration drops, Q falls below K, and the equilibrium shifts forward. The key insight is that K itself does not change — only the position of equilibrium shifts to restore Q = K.
+**Concentration changes** are the most intuitive. Consider the equilibrium N₂ + 3H₂ ⇌ 2NH₃. If you add more N₂, you have temporarily increased a reactant concentration — in Q terms, Q drops below K because the denominator has grown relative to the product term. The system responds by consuming some of the added N₂ and producing more NH₃ until Q = K again. If you remove NH₃ (by condensing it out, as is done industrially), the effect is similar: the product concentration drops, Q falls below K, and the equilibrium shifts forward. The key insight is that K itself does not change — only the position of equilibrium shifts to restore Q = K.
 
 **Pressure changes** affect gaseous equilibria and are best understood by counting moles of gas on each side. In the Haber reaction, there are 4 moles of gas on the left (1 N₂ + 3 H₂) and 2 on the right (2 NH₃). Increasing pressure (by decreasing volume) favors the side with fewer gas moles — the system shifts toward NH₃ because producing 2 moles from 4 reduces the total number of gas particles and thus the pressure. If the reaction has equal moles of gas on both sides, pressure changes have no effect on equilibrium position. Adding an inert gas at constant volume does not shift equilibrium because it does not change the concentrations of any reactant or product.
 

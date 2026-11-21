@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Molecular polarity results from both bond polarity (electronegativity difference) and molecular geometry. Polar molecules have unequal charge distribution and a net dipole moment; nonpolar molecules have either no bond dipoles or symmetric cancellation. Polarity determines solubility, boiling point, and intermolecular forces.
 
+## How It's Best Learned
+Build CO₂, H₂O, BF₃, NH₃, CCl₄ and CH₂Cl₂ with a model kit, draw the bond-dipole arrows on each, and add them tip to tail. Judge polarity from the 3D model: CH₂Cl₂ drawn flat on paper can look as if its dipoles cancel, but in three dimensions they do not, and the molecule is polar. Then predict which of the six have a net dipole before checking a table of dipole moments.
+
+## Common Misconceptions
+- Any molecule with polar bonds is polar. (Bond dipoles add as vectors, and in symmetric shapes such as CO₂, BF₃ and CCl₄ they cancel.)
+- A lone pair on the central atom guarantees a polar molecule. (XeF₂ and XeF₄ have lone pairs on xenon, but their linear and square planar shapes make the bond dipoles cancel, so both are nonpolar.)
+- A polar molecule carries a net charge. (A polar molecule is neutral overall; one end is partially negative and the other partially positive.)
+- Every tetrahedral molecule is nonpolar. (Four identical substituents cancel, but mixed ones do not; CH₃Cl and CH₂Cl₂ are tetrahedral around carbon and polar.)
+
 ## Questions
 
 ```yaml

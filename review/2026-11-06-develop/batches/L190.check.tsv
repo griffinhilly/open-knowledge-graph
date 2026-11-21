@@ -1,0 +1,78 @@
+domains/chemistry/organic-chemistry/markovnikov-rule-and-mechanism.md	how	3	0	ok
+domains/chemistry/organic-chemistry/markovnikov-rule-and-mechanism.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/markovnikov-rule-in-addition-reactions.md	how	3	0	ok
+domains/chemistry/organic-chemistry/markovnikov-rule-in-addition-reactions.md	mis	8	0	ok	bullet 3 "Br adds to the terminal carbon" assumes a terminal alkene such as propene; left as is
+domains/chemistry/organic-chemistry/markovnikov-rule-in-addition-reactions.md	old:q:0:options	1	1	fixed	keyed option B said protonating 2-methylpropene gives a "secondary" carbocation; it gives a tertiary one (as the explanation says); secondary -> tertiary
+domains/chemistry/organic-chemistry/mass-spectrometry-fragmentation.md	how	5	0	ok	2-pentanone M=86, alpha-cleavage m/z 43 and 71, McLafferty m/z 58 all verified
+domains/chemistry/organic-chemistry/mass-spectrometry-fragmentation.md	mis	6	0	ok	writer flag on Explainer "carbon four atoms away (the gamma-carbon)" not fixed: counting from the carbonyl O it is four atoms away, so ambiguous rather than wrong
+domains/chemistry/organic-chemistry/meso-compounds-prochirality.md	how	3	0	ok
+domains/chemistry/organic-chemistry/meso-compounds-prochirality.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/meso-compounds-prochirality.md	old:q:3:explanation	1	1	fixed	called the mirror plane "a constitutional feature"; meso and (R,R) share one constitution, so it is configurational; now "a feature of its configuration"
+domains/chemistry/organic-chemistry/meso-compounds-prochirality.md	old:explainer	1	1	fixed	prochiral-center definition omitted that the other two substituents must differ (CH2Cl2 would qualify); added
+domains/chemistry/organic-chemistry/newman-projection-and-conformations.md	how	3	0	ok	2-bromobutane C3 H's anti to Br give cis vs trans 2-butene, verified
+domains/chemistry/organic-chemistry/newman-projection-and-conformations.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/newman-projections-eclipsing.md	how	4	0	ok	H-H ~4, H-CH3 ~6 kJ/mol; ethane 12, propane 14 kJ/mol match standard textbook values
+domains/chemistry/organic-chemistry/newman-projections-eclipsing.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/nmr-chemical-shift-prediction.md	how	3	0	ok	CH4/CH3Cl/CH2Cl2/CHCl3 series ending at 7.26 ppm verified
+domains/chemistry/organic-chemistry/nmr-chemical-shift-prediction.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/nmr-spectroscopy-organic.md	how	3	0	ok	ethyl acetate 3H s, 2H q, 3H t verified
+domains/chemistry/organic-chemistry/nmr-spectroscopy-organic.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/nmr-spectroscopy-organic.md	old:explainer	1	1	fixed	said if A splits B into a quartet then B splits A into a quartet too; J is shared but multiplicity is not (ethyl CH2 q, CH3 t); rewrote sentence, dropped banned "Crucially"
+domains/chemistry/organic-chemistry/nucleophilic-aromatic-substitution.md	how	3	0	ok	3,5-dinitro Meisenheimer complex puts charge on C2/C4/C6 only, never on nitro-bearing C3/C5, verified
+domains/chemistry/organic-chemistry/nucleophilic-aromatic-substitution.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/nucleophilic-aromatic-substitution.md	old:core	1	1	fixed	"SNAr competes with SN2 for haloaromatics" is false (aryl halides do not undergo SN2); clause deleted
+domains/chemistry/organic-chemistry/nucleophilic-aromatic-substitution.md	old:q:0:explanation	1	1	fixed	"Ortho/para substitution is a strict mechanistic requirement" contradicted the explanation's own "far less stabilization" for meta; sentence deleted
+domains/chemistry/organic-chemistry/nucleophilic-aromatic-substitution.md	old:q:1:options	1	1	fixed	keyed option B called the Meisenheimer complex "the rate-determining intermediate"; now "formed in the rate-determining step"
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	how	4	0	ok	3,3-dimethyl-1-butene: acid gives 2,3-dimethyl-2-butanol, oxymercuration gives 3,3-dimethyl-2-butanol, verified
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	old:core	1	1	fixed	"followed by carbocation rearrangement if needed" contradicted the next sentence and the Explainer (no rearrangement); deleted
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	old:q:0:explanation	1	1	fixed	"carbenyl" is not a term; -> "carbocation"
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	old:q:3:explanation	1	1	fixed	"carbenyl" -> "carbocation"
+domains/chemistry/organic-chemistry/oxymercuration-markovnikov-hydration.md	old:q:4:answer	1	1	fixed	"carbenyl" -> "carbocation"
+domains/chemistry/organic-chemistry/polar-protic-aprotic-solvents.md	how	3	0	ok
+domains/chemistry/organic-chemistry/polar-protic-aprotic-solvents.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/proton-coupling-constants-jcoupling.md	how	3	0	ok	0.025 ppm x 300 MHz = 7.5 Hz; bromoethane q/t share J, verified
+domains/chemistry/organic-chemistry/proton-coupling-constants-jcoupling.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/proton-coupling-constants-jcoupling.md	old:core	2	2	fixed	allylic 4J "4-8 Hz" -> 0-3 Hz (standard range); vicinal 3J "8-14 Hz" excluded the common ~7 Hz free-rotation value and conflicted with Explainer/Q4 6-14 Hz; -> 6-14 Hz
+domains/chemistry/organic-chemistry/proton-coupling-constants-jcoupling.md	old:explainer	2	2	fixed	allylic coupling "can reach 4-8 Hz" -> typically 0-3 Hz; "0 or 180 (anti-periplanar)" mislabeled 0 deg -> "syn- or anti-periplanar"
+domains/chemistry/organic-chemistry/r-s-nomenclature-cahn-ingold-prelog-rules.md	how	3	0	ok	glyceraldehyde CHO {O,O,H} > CH2OH {O,H,H} verified
+domains/chemistry/organic-chemistry/r-s-nomenclature-cahn-ingold-prelog-rules.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/r-s-nomenclature-cahn-ingold-prelog-rules.md	old:core	1	1	fixed	put "atomic weight of attached atoms" before outward exploration; CIP uses atomic number through the whole digraph and mass number only for isotopes; reordered with isotope note
+domains/chemistry/organic-chemistry/r-s-stereochemical-designation.md	how	3	0	ok
+domains/chemistry/organic-chemistry/r-s-stereochemical-designation.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/radical-chain-reactions.md	how	4	0	ok	6x1 vs 2x4 -> 43%/57% verified
+domains/chemistry/organic-chemistry/radical-chain-reactions.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/radical-chain-reactions.md	old:explainer	1	1	fixed	said Cl abstraction is endothermic because C-H > H-Cl; H-Cl (~431 kJ/mol) exceeds all alkane C-H except methane, so it is exothermic; rewrote paragraph (Cl exothermic/early TS, Br endothermic/late TS, H-Br ~366)
+domains/chemistry/organic-chemistry/radical-chain-reactions.md	old:q:4:answer	1	1	fixed	"For Cl, the abstraction is less endothermic" -> "exothermic for most C-H bonds"
+domains/chemistry/organic-chemistry/relative-reactivity-carboxylic-acid-derivatives.md	how	3	0	ok	leaving-group and donation rankings agree, verified
+domains/chemistry/organic-chemistry/relative-reactivity-carboxylic-acid-derivatives.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/relative-reactivity-carboxylic-acid-derivatives.md	old:core	1	1	fixed	"N donation stabilizes the intermediate" -> stabilizes the starting amide and lowers carbonyl electrophilicity (matches Explainer's ground-state argument)
+domains/chemistry/organic-chemistry/relative-reactivity-carboxylic-acid-derivatives.md	old:q:2:explanation	1	1	fixed	"releases the strain of the unstable starting material" misused "strain" (no ring strain); -> "turns a less stable starting material into"
+domains/chemistry/organic-chemistry/sn1-mechanism-kinetics-and-factors.md	how	3	0	ok
+domains/chemistry/organic-chemistry/sn1-mechanism-kinetics-and-factors.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/sn2-mechanism-kinetics-and-factors.md	how	3	0	ok	(R)-2-bromobutane + CN- -> (S)-2-methylbutanenitrile verified (CN takes Br's priority rank)
+domains/chemistry/organic-chemistry/sn2-mechanism-kinetics-and-factors.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/stereoisomer-enumeration.md	how	3	0	ok
+domains/chemistry/organic-chemistry/stereoisomer-enumeration.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/stereoisomer-enumeration.md	old:q:4:explanation	1	1	fixed	"subtract one from your 2^n count" fails for larger molecules (e.g. trihydroxyglutaric acid); -> meso form equals its letter-flipped mirror image, so count it once
+domains/chemistry/organic-chemistry/structure-elucidation-using-ir-nmr-and-ms.md	how	4	1	fixed	C4H8O2 with 3H s, 2H q, 3H t and C=O 1735 fits methyl propanoate equally; added shifts (s ~2.0, q ~4.1, t ~1.2 ppm) that single out ethyl acetate
+domains/chemistry/organic-chemistry/structure-elucidation-using-ir-nmr-and-ms.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/structure-elucidation-using-ir-nmr-and-ms.md	old:explainer	1	1	fixed	DoU formula given "for a formula CxHyNnOoXx" reused subscript x for C and X; replaced with plain definition of C, H, N, X counts
+domains/chemistry/organic-chemistry/williamson-ether-synthesis-sn2.md	how	3	0	ok
+domains/chemistry/organic-chemistry/williamson-ether-synthesis-sn2.md	mis	6	0	ok
+domains/chemistry/organic-chemistry/wittig-reaction-ylides.md	how	3	0	ok	MeBr/Ph3P/n-BuLi/cyclohexanone -> methylenecyclohexane verified
+domains/chemistry/organic-chemistry/wittig-reaction-ylides.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/wittig-reaction-ylides.md	old:core	1	1	fixed	E/Z reversed (said stabilized -> Z, unstabilized -> E); corrected to stabilized -> mainly E, unstabilized -> mainly Z, matching Q1 and Explainer
+domains/chemistry/organic-chemistry/wittig-reaction-ylides.md	old:explainer	1	1	fixed	ylide carbon called "carbene-like"; it is a phosphorus-stabilized carbanion; phrase deleted
+domains/chemistry/organic-chemistry/wittig-reaction-ylides.md	old:q:2:explanation	1	1	fixed	"No other alkene-forming reaction offers this level of regiochemical certainty" overstated (HWE, Julia, Peterson); sentence deleted
+domains/chemistry/organic-chemistry/wittig-reaction.md	how	4	0	ok	benzaldehyde + Ph3P=CHCO2Et -> ethyl (E)-cinnamate; propanal + Ph3P=CHCH2CH3 -> (Z)-3-hexene, verified
+domains/chemistry/organic-chemistry/wittig-reaction.md	mis	6	0	ok	writer flag on Core Idea betaine intermediate noted, not fixed (dated for Li-free conditions but still standard textbook presentation)
+domains/chemistry/organic-chemistry/wittig-reaction.md	old:explainer	1	1	fixed	"stabilizes the adjacent carbanion through d-orbital overlap" is the discredited explanation; mechanism phrase deleted
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	how	3	0	ok	2-bromo-2-methylbutane products (tri- vs disubstituted) and NaOEt/t-BuOK outcomes verified
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	mis	8	0	ok
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:q:0:options	1	1	fixed	keyed option B said t-BuOK "cannot reach" internal beta-H; 2-bromobutane + t-BuOK still gives much 2-butene; -> reaches them less easily
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:q:0:explanation	1	1	fixed	same "cannot reach / can only abstract" overstatement; also mislocated internal H "adjacent to C2" -> "on C3"; softened and noted 2-butene still forms
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:q:1:explanation	1	1	fixed	"cannot reach ... is forced to" -> reaches less easily, abstracts terminal H more often
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:q:3:explanation	1	1	fixed	"sterically prevented from reaching" -> "sterically hindered from reaching"
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:q:4:answer	1	1	fixed	"preventing it from reaching the internal beta-hydrogens" -> makes them harder to reach
+domains/chemistry/organic-chemistry/zaitsevs-rule-hofmann-elimination.md	old:explainer	1	1	fixed	"physically cannot reach the more hindered internal beta-hydrogens" -> has more trouble reaching them

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Percent yield compares actual yield (obtained experimentally) to theoretical yield (calculated from stoichiometry): % yield = (actual/theoretical) × 100%. A percent yield of 100% is ideal; real reactions often give less due to incomplete reactions, side reactions, or product loss. Percent yield measures reaction efficiency.
 
+## How It's Best Learned
+Work one problem from start to finish: 10.0 g of H₂ with excess O₂ has a theoretical yield of 89.4 g of H₂O, so recovering 75.0 g is an 83.9% yield. Then sort the possible causes of the missing 14.4 g into incomplete reaction, side reactions and mechanical losses. Finish with a multi-step case, multiplying 0.90 five times to get about 59%.
+
+## Common Misconceptions
+- A yield above 100% means the reaction worked unusually well. (It signals an error, most often a product that still holds solvent or other impurities.)
+- The theoretical yield can be calculated from whichever reactant is convenient. (It comes from the limiting reagent; starting from the excess reagent gives a value that is too high.)
+- The overall yield of a multi-step synthesis equals the yield of its worst step. (Step yields multiply, so five steps at 85% each give about 44% overall.)
+- An actual yield in grams can be divided by a theoretical yield in moles. (Both yields must be in the same units, grams with grams or moles with moles, before you divide.)
+
 ## Questions
 
 ```yaml

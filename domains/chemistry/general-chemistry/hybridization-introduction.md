@@ -27,6 +27,12 @@ Hybridization describes how atomic orbitals mix to form new hybrid orbitals suit
 ## How It's Best Learned
 Determine the number of electron groups around a central atom, predict hybridization, and sketch the geometry. Verify predictions using molecular models.
 
+## Common Misconceptions
+- Hybridization is decided by counting bonds. (Count electron groups, including lone pairs; NH₃ has three bonds and one lone pair, so nitrogen is sp³.)
+- A double bond uses two hybrid orbitals, so it counts as two groups. (A double bond is one sigma bond from a hybrid orbital plus one pi bond from an unhybridized p orbital; each carbon in ethylene is sp².)
+- sp³ hybridization means a tetrahedral molecular shape. (sp³ sets a tetrahedral arrangement of electron groups; with lone pairs present, the atoms form a pyramidal shape, as in NH₃, or a bent one, as in H₂O.)
+- Atoms physically remix their orbitals before they bond. (Hybridization is a mathematical model that matches observed geometry; no separate remixing step takes place.)
+
 ## Questions
 
 ```yaml

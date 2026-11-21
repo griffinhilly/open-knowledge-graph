@@ -24,6 +24,12 @@ The reaction quotient Q has the same form as the equilibrium constant K but uses
 ## How It's Best Learned
 Calculate Q for various concentration sets and predict the direction of shift.
 
+## Common Misconceptions
+- Before equilibrium, Q is always smaller than K. (Q can start above K, for example when only products are mixed, and the reaction then runs in reverse.)
+- Q = K means the reactant and product concentrations are equal. (Q = K means the ratio in the expression matches K; at equilibrium the individual concentrations can be very different from each other.)
+- If both reactants and products are present, the system is at equilibrium. (Equilibrium requires Q = K; a mixture can contain every species and still be far from it.)
+- Rewriting the equation changes which way the mixture will react. (Reversing the equation inverts both Q and K, and doubling the coefficients squares both, so the predicted change in the mixture stays the same.)
+
 ## Questions
 
 ```yaml

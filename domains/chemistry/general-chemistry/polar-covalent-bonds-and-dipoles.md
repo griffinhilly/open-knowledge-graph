@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 When atoms with different electronegativities bond, the electron density shifts toward the more electronegative atom, creating a polar bond with partial positive and negative charges (δ+ and δ−). The dipole moment quantifies this separation of charge and is a vector quantity with both magnitude and direction.
 
+## How It's Best Learned
+Rank the bonds H–H, C–H, N–H, O–H and H–F by electronegativity difference, and draw each with δ+ and δ− labels and a dipole arrow from δ+ to δ−. Then compare H–F with H–Cl: H–Cl is the longer bond, yet H–F has the larger dipole moment, so in μ = q × d the larger charge outweighs the shorter distance in this case.
+
+## Common Misconceptions
+- The atoms in a polar bond carry full charges, as ions do. (The charges are partial, a fraction of an electron's charge, and the electrons are still shared.)
+- The dipole arrow points toward the less electronegative atom. (In the chemistry convention, the arrow runs from δ+ to δ−, toward the more electronegative atom; some physics texts draw the vector the other way.)
+- C–H bonds are strongly polar because carbon and hydrogen are different elements. (Their electronegativity difference is about 0.35, so C–H bonds are usually treated as close to nonpolar.)
+- A molecule with polar bonds must be polar. (Bond dipoles add as vectors, and in CO₂ the two C=O dipoles cancel.)
+
 ## Questions
 
 ```yaml

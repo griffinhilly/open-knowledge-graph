@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Atomic orbitals are regions of space where electrons are likely to be found. Orbitals are characterized by shape (s, p, d, f) and energy level, and the principal quantum number determines orbital size and energy.
 
+## How It's Best Learned
+Start from dot-density pictures of 1s, 2s and 2p, where each dot marks one place the electron could be found, and draw the boundary surface that encloses about 90% of the dots. Then list the allowed l values for n = 1 to 4 (l runs from 0 to n − 1) and count the orbitals per subshell (1, 3, 5, 7) to rebuild the s, p, d and f labels from the rules.
+
+## Common Misconceptions
+- An orbital is a path the electron travels, like a planet's orbit. (An orbital is a probability map of where the electron is likely to be found; the electron has no defined track.)
+- The two lobes of a p orbital hold two different electrons, one in each lobe. (Both lobes belong to a single orbital, which holds up to two electrons, and an electron in it can be found in either lobe.)
+- A 2s orbital is a larger copy of the 1s orbital. (It is larger, and it also contains a spherical node where the probability of finding the electron is zero.)
+- Orbitals with the same n have the same energy in every atom. (That holds for hydrogen; in multi-electron atoms, shielding and penetration put 2s below 2p.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ Atomic orbitals are regions of space where electrons are likely to be found. Orb
   answer: true
   explanation: "Penetration and shielding are the two key concepts here. s orbitals have a non-zero probability density at the nucleus (no angular nodes), so they penetrate inside the inner electron shells more effectively than p orbitals, which have a nodal plane through the nucleus. An electron that penetrates inside inner shells experiences less shielding — it 'sees' more of the bare nuclear charge. A higher effective nuclear charge means a stronger attraction to the nucleus and lower (more negative) energy. This energy difference within a principal shell is absent in hydrogen but becomes important in all multi-electron atoms."
 
-- question: "Since most orbitals within the second principal shell (n = 2) share the same principal quantum number, they most have the same energy in a multi-electron atom like carbon."
+- question: "Since all orbitals within the second principal shell (n = 2) share the same principal quantum number, they must have the same energy in a multi-electron atom like carbon."
   type: true-false
   answer: false
   explanation: "This would be true for hydrogen, where there is only one electron and no electron-electron repulsion. In multi-electron atoms, electron-electron repulsion and shielding break the degeneracy of orbitals within the same principal shell. The 2s orbital in carbon is lower in energy than the 2p orbitals precisely because of differential penetration and shielding. Carbon's electron configuration (1s²2s²2p²) reflects this: the 2s fills completely before any electrons enter 2p. If 2s and 2p were degenerate in carbon, we would expect all four valence electrons to fill orbitals by Hund's rule equally, which is not observed."

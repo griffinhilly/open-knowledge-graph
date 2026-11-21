@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A reaction mechanism is a sequence of elementary steps that sum to the overall reaction. Elementary steps are molecular-level events showing exactly which atoms/molecules collide. An intermediate is produced in one step and consumed in a later step. The rate-determining (slowest) step governs overall kinetics and the rate law must be consistent with the proposed mechanism.
 
+## How It's Best Learned
+Start with the reaction NO₂ + CO → NO + CO₂. Add its two steps, 2NO₂ → NO₃ + NO (slow) and NO₃ + CO → NO₂ + CO₂ (fast), cancel NO₃ and one NO₂, and confirm that they give the overall equation. Write the slow step's rate law, rate = k[NO₂]², and note that CO does not appear. Then move to a mechanism with a fast pre-equilibrium before the slow step.
+
+## Common Misconceptions
+- An intermediate and a transition state are the same thing. (An intermediate sits in an energy minimum and can sometimes be detected; a transition state is the top of a barrier and cannot be isolated.)
+- Any species that appears in one step and cancels later is an intermediate. (An intermediate is formed first and used up later; a catalyst is used up first and regenerated later.)
+- The first step of a mechanism is the rate-determining step. (The rate-determining step is the slowest one, and it can come anywhere in the sequence.)
+- A rate law that matches a proposed mechanism proves the mechanism. (Agreement is evidence; other mechanisms can predict the same rate law.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ A reaction mechanism is a sequence of elementary steps that sum to the overall r
   answer: true
   explanation: "Elementary steps are single molecular-level events. For a bimolecular step, two specific molecules must collide, so the rate depends on the probability of both being present — which is proportional to [A][B]. This is the one case where stoichiometry directly gives the rate law. This rule applies only to elementary steps, not to overall reactions."
 
-- question: "If the overall balanced equation for a reaction is first order in A and first order in B, the reaction is expected to proceed through a single bimolecular elementary step."
+- question: "If the experimentally determined rate law for a reaction is first order in A and first order in B, the reaction is expected to proceed through a single bimolecular elementary step."
   type: true-false
   answer: false
   explanation: "The experimentally observed rate law tells you about the rate-determining step, not the overall mechanism. A second-order rate law could arise from a multi-step mechanism in which the slow step happens to involve one molecule of A and one of B — even if the overall equation has different stoichiometry or if earlier steps involve other species. The mechanism cannot be read off from the overall rate law alone."

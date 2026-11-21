@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 In most reactions, one reactant (limiting reagent) is completely consumed while others remain (excess reagents). The limiting reagent determines the maximum amount of product (theoretical yield). Theoretical yield assumes 100% reaction completion. To find the limiting reagent, compare mole amounts to stoichiometric ratios.
 
+## How It's Best Learned
+Begin with a recipe: with 2 slices of bread and 1 slice of cheese per sandwich, divide each ingredient count by its recipe number. Then work 2H₂ + O₂ → 2H₂O from 10 g of each reactant: 5 mol H₂ and 0.3125 mol O₂ give ratios of 2.5 and 0.3125, so O₂ limits and 0.625 mol H₂O forms. End by finding the H₂ left over, 4.375 mol.
+
+## Common Misconceptions
+- The reactant present in the greater mass is in excess. (Masses must be converted to moles and divided by coefficients; 10 g of H₂ is 5 mol, far more than the 0.3125 mol in 10 g of O₂.)
+- The reactant with fewer moles is the limiting reagent. (Moles must be divided by the coefficients; in N₂ + 3H₂ → 2NH₃, 3 mol H₂ runs out before 2 mol N₂ does.)
+- The theoretical yield can be calculated from either reactant. (It comes from the limiting reagent; starting from the excess reagent gives a value that is too high.)
+- The theoretical yield is the amount you will collect. (It is the maximum possible amount; the actual yield is usually lower.)
+
 ## Questions
 
 ```yaml

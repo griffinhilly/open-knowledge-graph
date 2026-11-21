@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 In a gas mixture, each gas exerts its own partial pressure as if it occupied the container alone; total pressure is the sum of all partial pressures. Partial pressure of a gas equals its mole fraction times the total pressure. This principle explains vapor pressure above solutions and gas collection over water.
 
+## How It's Best Learned
+Fill in a table for air at sea level (1.00 atm) and at an altitude where the total pressure is 0.50 atm, with columns for the mole fraction, total pressure and partial pressure of N₂ and O₂. Check that the partial pressures at each altitude add up to the total, allowing for the small share of other gases. Then solve a gas-collected-over-water problem by subtracting the water vapor pressure before using PV = nRT.
+
+## Common Misconceptions
+- At high altitude, air contains a smaller percentage of oxygen. (The mole fraction of O₂ stays near 21%; the total pressure falls, so the partial pressure of O₂ falls with it.)
+- The heavier gas in a mixture contributes more of the pressure. (Partial pressure depends on mole fraction, not molar mass; equal moles of H₂ and CO₂ in the same container exert equal partial pressures.)
+- A gas collected over water is pure. (It also contains water vapor at the water's vapor pressure for that temperature, which must be subtracted from the total.)
+- Mole fraction is the same as mass fraction. (Air is 78% nitrogen by moles, but its mass fraction differs because N₂ and O₂ have different molar masses.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 For reactions involving gases at the same temperature and pressure, volume ratios equal mole ratios (from the ideal gas law). This allows direct volume-to-volume conversions without calculating moles. At STP (0°C, 1 atm), 1 mole of ideal gas occupies 22.4 L. This is faster for gas calculations than converting through moles.
 
+## How It's Best Learned
+Begin with a gas-only reaction such as N₂ + 3H₂ → 2NH₃ and read the coefficients directly as liters at a fixed temperature and pressure. Then switch to Zn + 2HCl → ZnCl₂ + H₂ and see why the shortcut fails for solid zinc. Keep a two-route flowchart (volume → volume, or mass → moles → moles → volume) and choose the route before calculating.
+
+## Common Misconceptions
+- Equal volumes of two gases at the same temperature and pressure have equal masses. (They contain equal numbers of moles; at STP, 22.4 L of H₂ has a mass of about 2 g, while 22.4 L of O₂ has a mass of about 32 g.)
+- The total volume of gas stays the same during a reaction. (Gas volume follows moles of gas, so in N₂ + 3H₂ → 2NH₃, 4 volumes of reactant gas become 2 volumes of product.)
+- The molar volume of 22.4 L/mol works for any gas problem. (That value holds for an ideal gas at 0 °C and 1 atm; at other conditions, find the volume from PV = nRT.)
+- The volume-ratio shortcut also applies to the solids and liquids in an equation. (It applies to gases at the same temperature and pressure; amounts of solids and liquids must go through moles and molar mass.)
+
 ## Questions
 
 ```yaml
@@ -68,6 +77,6 @@ In standard stoichiometry, you convert grams to moles using molar mass, apply th
 
 Consider the combustion of methane: CH₄ + 2O₂ → CO₂ + 2H₂O. The coefficients tell you that 1 mole of methane reacts with 2 moles of oxygen. If both gases are at the same T and P, this also means 1 liter of methane reacts with 2 liters of oxygen and produces 1 liter of carbon dioxide. The volume ratio mirrors the mole ratio exactly. This is **Avogadro's law** in action — equal volumes of gases at the same conditions contain equal numbers of molecules.
 
-At **standard temperature and pressure** (STP: 0°C and 1 atm), one mole of any ideal gas occupies exactly 22.4 liters. This **molar volume** serves as a conversion factor between moles and liters at STP, functioning much like molar mass converts between moles and grams. If a reaction produces 0.50 mol of oxygen gas at STP, that corresponds to 0.50 × 22.4 = 11.2 L. When conditions are not at STP, you use PV = nRT directly: find moles from stoichiometry, then solve for volume (or vice versa) at the given temperature and pressure.
+At **standard temperature and pressure** (STP: 0°C and 1 atm), one mole of any ideal gas occupies about 22.4 liters. This **molar volume** serves as a conversion factor between moles and liters at STP, functioning much like molar mass converts between moles and grams. If a reaction produces 0.50 mol of oxygen gas at STP, that corresponds to 0.50 × 22.4 = 11.2 L. When conditions are not at STP, you use PV = nRT directly: find moles from stoichiometry, then solve for volume (or vice versa) at the given temperature and pressure.
 
 The practical workflow depends on what you are given. If the problem gives volumes of gases at the same conditions, use volume ratios directly — no mole calculation needed. If the problem mixes gases with solids or liquids, convert the non-gas quantities to moles through molar mass, apply the mole ratio, then convert the gas moles to volume using either the molar volume at STP or PV = nRT at other conditions. Recognizing which path to take is the key skill: gas-to-gas problems are fast mental arithmetic, while mixed-phase problems require the full stoichiometric chain with the ideal gas law as the final step.

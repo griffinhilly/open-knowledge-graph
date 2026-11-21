@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The Valence Shell Electron Pair Repulsion (VSEPR) theory predicts molecular shape based on the repulsion between electron pairs (bonding and lone pairs) around a central atom. Electron geometry describes all electron pairs; molecular geometry describes only atoms. Common shapes include linear, trigonal planar, tetrahedral, trigonal pyramidal, and bent.
 
+## How It's Best Learned
+Follow one fixed sequence for every molecule: Lewis structure, electron groups on the central atom, electron geometry, then which groups are lone pairs. Build each result with a model kit, starting with CH₄, NH₃ and H₂O, then CO₂ to practice counting a double bond as one group. Finish with SF₄, placing the lone pair in an equatorial position to get the see-saw shape.
+
+## Common Misconceptions
+- Molecules with the same formula pattern have the same shape, so SO₂ is linear like CO₂. (Sulfur in SO₂ has a lone pair, which makes the molecule bent; carbon in CO₂ has none, so CO₂ is linear.)
+- A double bond counts as two electron groups. (A single, double or triple bond each counts as one group, which is why CO₂ has two groups and is linear.)
+- In a trigonal bipyramid, a lone pair can sit in any position. (Lone pairs take equatorial positions, where they have fewer 90° neighbors, which gives SF₄ its see-saw shape.)
+- Lone pairs take up less room than bonds because no atom is attached. (Lone pairs spread out more and repel more strongly, which compresses the H–O–H angle in water to 104.5°.)
+
 ## Questions
 
 ```yaml

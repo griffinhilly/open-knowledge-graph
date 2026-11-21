@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Henry's law states that the solubility of a gas is directly proportional to the partial pressure of that gas above the solution (at constant temperature). Increased pressure forces more gas molecules into solution; increased temperature decreases gas solubility by increasing molecular motion. This law applies to ideal solutions of gases.
 
+## How It's Best Learned
+Work ratio problems before using tabulated kH values. If the CO₂ partial pressure above a soda falls from 2.0 atm to 0.0004 atm, the equilibrium dissolved concentration falls by the same factor, 5,000. Then set a gas-solubility table beside one for a solid such as sugar to see the opposite temperature trends. In every problem, write down the gas's own partial pressure.
+
+## Common Misconceptions
+- Henry's law uses the total pressure above the liquid. (It uses the partial pressure of the dissolving gas; oxygen dissolving from air at 1 atm responds to an O₂ partial pressure of about 0.21 atm.)
+- Gases dissolve better in warm water, the way sugar does. (Gas solubility in water usually drops as temperature rises, which is why warm soda goes flat faster than cold soda.)
+- The Henry's law constant is a universal constant, like R. (Each gas–solvent pair has its own kH, and its value changes with temperature.)
+- Henry's law predicts how much HCl or NH₃ dissolves in water. (These gases react with water, so far more dissolves than the law predicts; it fits best for dilute gases that do not react with the solvent.)
+
 ## Questions
 
 ```yaml

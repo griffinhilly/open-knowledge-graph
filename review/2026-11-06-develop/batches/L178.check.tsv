@@ -1,0 +1,100 @@
+domains/earth-and-space-sciences/climate-science/abrupt-climate-change-mechanisms.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/abrupt-climate-change-mechanisms.md	old:q:0	1	1	fixed	writer flag 20: Lake Agassiz trigger stated as fact; hedged to "Meltwater, likely from glacial Lake Agassiz" (matches the Explainer's "likely")
+domains/earth-and-space-sciences/climate-science/abrupt-climate-change-mechanisms.md	old:q:0	1	0	noted	writer flag 20: "8–16°C cooling in Greenland over decades" for the Younger Dryas reuses the D-O warming range; YD onset amplitude and pace are not certain enough to restate. Not edited.
+domains/earth-and-space-sciences/climate-science/albedo-feedback-paleoclimate.md	how	4	0	ok	EBM recomputed: 254.6 K -> 253.7 K, drop 0.91 K
+domains/earth-and-space-sciences/climate-science/albedo-feedback-paleoclimate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/amazon-rainforest-dieback-scenarios.md	how	3	0	ok	box chain recomputed: 100/50/25/12.5/6.25 -> 100/50/12.5/6.25/3.125, every downwind box halves
+domains/earth-and-space-sciences/climate-science/amazon-rainforest-dieback-scenarios.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/anthropogenic-aerosol-forcing-effects.md	how	3	0	ok	3.1-1.5=1.6, 3.1-0.5=2.6
+domains/earth-and-space-sciences/climate-science/anthropogenic-aerosol-forcing-effects.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/atlantic-meridional-overturning-stability.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/atlantic-meridional-overturning-stability.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/atlantic-meridional-overturning-stability.md	old:core	1	1	fixed	writer flag 1: AMOC weakening shifts tropical rainfall southward, not northward; "northward" -> "southward"
+domains/earth-and-space-sciences/climate-science/atlantic-meridional-overturning-stability.md	old:ex	1	1	fixed	writer flag 2: "freshwater pulses from collapsing ice sheets triggered Heinrich events and D-O oscillations"; Heinrich events are the discharges and a freshwater D-O trigger is not established; reworded so Heinrich events are described as the iceberg/freshwater discharges and no trigger is asserted
+domains/earth-and-space-sciences/climate-science/atlantic-meridional-overturning-stability.md	old:q:2	1	1	fixed	writer flag 2: deleted "triggered by massive freshwater pulses from collapsing ice sheets" from the explanation
+domains/earth-and-space-sciences/climate-science/atlantic-multidecadal-oscillation.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/atlantic-multidecadal-oscillation.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/atlantic-multidecadal-oscillation.md	old:core	1	1	fixed	writer flag 3: warm AMO phase brings a wetter Sahel (Explainer agrees); "drought in the Sahel" -> "wetter conditions in the Sahel"
+domains/earth-and-space-sciences/climate-science/atmospheric-circulation-reconstruction.md	how	2	0	ok
+domains/earth-and-space-sciences/climate-science/atmospheric-circulation-reconstruction.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/carbon-cycle-long-term.md	how	6	0	ok	all three reactions and the net Urey reaction balanced for atoms and charge
+domains/earth-and-space-sciences/climate-science/carbon-cycle-long-term.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/carbon-cycle-paleoclimate.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/carbon-cycle-paleoclimate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/carbon-cycle-paleoclimate.md	old:q:0	1	0	noted	writer flag 22: "temperature slightly leading CO₂" holds for Antarctic temperature in older chronologies; synchronized records show near-synchrony. A simplification, not certainly false. Not edited.
+domains/earth-and-space-sciences/climate-science/carbon-dioxide-ocean-circulation.md	how	3	0	ok	buffer reaction balanced
+domains/earth-and-space-sciences/climate-science/carbon-dioxide-ocean-circulation.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/carbon-dioxide-ocean-circulation.md	old:q:0	1	1	fixed	writer flag 4: "glacial periods with stronger ventilation ... lower CO₂" is backwards, and with "weaker" the sentence no longer supports the point; deleted the sentence
+domains/earth-and-space-sciences/climate-science/carbon-dioxide-ocean-circulation.md	old:q:3	1	1	fixed	checker find: CO₂ uptake does not change total alkalinity; "consuming carbonate and reducing alkalinity" -> "consuming carbonate ions"
+domains/earth-and-space-sciences/climate-science/carbon-dioxide-ocean-circulation.md	old:q:4	2	2	fixed	checker find: same alkalinity error ("reducing the ocean's alkalinity and buffering capacity" -> "buffering capacity"); Revelle factor sentence was reversed (high R means DIC changes little for a given atmospheric change), rewritten
+domains/earth-and-space-sciences/climate-science/climate-extremes-and-attribution.md	how	4	0	ok	P(Z>3)=0.135%, P(Z>2)=2.28%, ratio 16.9
+domains/earth-and-space-sciences/climate-science/climate-extremes-and-attribution.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/climate-tipping-points.md	how	3	0	ok	folds at x=±1/√3, F=∓2/(3√3)=∓0.385
+domains/earth-and-space-sciences/climate-science/climate-tipping-points.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/cloud-feedback-paleoclimate.md	how	3	0	ok	note: equating cloud feedback with the change in cloud radiative effect ignores cloud masking; a standard first approximation, left as is
+domains/earth-and-space-sciences/climate-science/cloud-feedback-paleoclimate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/eddy-mean-flow-interaction.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/eddy-mean-flow-interaction.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	how	3	0	ok	3.7/1.2=3.08, 3.7/0.9=4.11, 3.7/1.5=2.47
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:questions	0	0	fixed	writer flag 5: two ## Questions blocks (5 + 5); parse_topic.py reads only the first. Merged into one block; before 10 questions in 2 blocks, after 10 in 1 block (block-2 items are now q:5 to q:9). Duplicates kept as instructed.
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:core	1	1	fixed	writer flag 6: "warming commitment even if emissions stop immediately" contradicts the AR6 zero-emissions-commitment finding (temperature roughly level); now "if CO₂ concentrations are held constant"
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:0	2	2	fixed	writer flag 7: option B and explanation said ECS needs ice sheets at equilibrium (ECS holds ice sheets fixed); removed "and ice sheets"; also "stabilized emissions" -> "CO₂ held constant" (the stem holds concentration fixed)
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:2	1	1	fixed	writer flag 6: premise "if CO₂ emissions stopped" with "continue warming for centuries" explanation; premise changed to concentrations held at today's level, key false kept, explanation adjusted
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:3	1	1	fixed	writer flag 8: "ECS = forcing / (1 − feedback parameter)" garbled; now ECS = ΔT₀/(1 − f) with terms defined
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:4	1	1	fixed	writer flag 7: removed "ice sheets have reached their new steady state" from the ECS definition in the answer
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:5	1	1	fixed	writer flag 7 (was block-2 q:0): option B and explanation listed ice sheets (and vegetation) as part of ECS equilibrium; now "including the deep ocean"
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:7	1	1	fixed	writer flag 6 (was block-2 q:2): keyed true that temperatures keep rising if all emissions stop; premise changed to concentrations held constant so the true key is right; explanation now contrasts the zero-emissions case (roughly level, AR6) and drops the ice-sheet and cumulative-emissions lines
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:q:8	1	1	fixed	writer flag 7 (was block-2 q:3): "ECS ... including all slow feedbacks" -> "(with ice sheets held fixed)"
+domains/earth-and-space-sciences/climate-science/equilibrium-climate-sensitivity.md	old:ex	2	2	fixed	writer flags 6 and 7: ECS definition no longer includes ice-sheet steady state (adds that including it gives Earth system sensitivity); "even if emissions stopped today ... continue warming" -> "if CO₂ concentrations were held at today's level"
+domains/earth-and-space-sciences/climate-science/forcing-feedback-framework.md	how	4	0	ok	3.7/1.15=3.22; cloud ±0.3 gives 4.35 and 2.55 (asymmetric). note: Planck-only 3.7/3.2=1.16, stated "about 1.1" to match the file's convention
+domains/earth-and-space-sciences/climate-science/forcing-feedback-framework.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/forcing-feedback-framework.md	old:q:3	1	1	fixed	writer flag 18: statement keyed false though true for Earth-like feedbacks, explanation garbled ("positive feedbacks are net negative"); rewrote the statement so false is right (stable equilibrium "no matter how strong" the feedbacks) and rewrote the explanation around ΔT = F/(λ₀ − Σλᵢ)
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	mis	8	0	ok
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:core	1	1	fixed	writer flag 9: "~10°C global temperature variations" -> "~4–7°C" (matches last-glacial-maximum.md and forcing-feedback-framework.md)
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:q:0	1	1	fixed	writer flag 9: "full ~10°C warming" -> "full glacial-interglacial warming"
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:q:1	1	1	fixed	writer flag 10: keyed option said eccentricity's effect on global mean insolation is "the weakest of the three"; it is the only one with any; now "only a fraction of a percent"
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:q:1	1	0	noted	writer flag 10 minor: "less than 0.1%" (also Q2, Explainer) understates the high-eccentricity end (~0.1–0.2%); true for most of the range. Not edited.
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:q:2	1	1	fixed	writer flag 9: stem and explanation "~10°C" -> "global ... ~4–7°C"; key unchanged
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:q:4	1	1	fixed	writer flag 9: stem "~10°C" -> "~4–7°C global"
+domains/earth-and-space-sciences/climate-science/glacial-interglacial-cycles.md	old:ex	1	1	fixed	writer flag 9: "temperature swings of ~10°C" -> "global temperature swings of ~4–7°C"
+domains/earth-and-space-sciences/climate-science/greenhouse-gas-absorption-emission.md	how	4	0	ok	667 cm⁻¹ = 15.0 μm
+domains/earth-and-space-sciences/climate-science/greenhouse-gas-absorption-emission.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/greenhouse-gas-absorption-emission.md	old:ex	1	1	fixed	writer flag 19: "emission to space is more efficient" points the wrong way and contradicted the new mis bullet; now added CO₂ raises the emission altitude into colder air so less energy escapes
+domains/earth-and-space-sciences/climate-science/holocene-climate-variability.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/holocene-climate-variability.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/holocene-climate-variability.md	q:4:explanation	1	0	ok
+domains/earth-and-space-sciences/climate-science/holocene-climate-variability.md	old:core	1	1	fixed	writer flag 17: NH summer insolation peaked ~11–10 ka, before the 9–6 ka optimum; "peak" -> "elevated"
+domains/earth-and-space-sciences/climate-science/holocene-climate-variability.md	old:ex	1	1	fixed	writer flag 17: same "peak summer insolation" claim; now "high ... declining from a peak around 11,000–10,000 years ago"
+domains/earth-and-space-sciences/climate-science/ice-sheet-climate-coupling.md	how	3	0	ok	0.5 km x 6.5 °C/km = 3.25 °C
+domains/earth-and-space-sciences/climate-science/ice-sheet-climate-coupling.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/ice-sheet-climate-coupling.md	old:core	1	1	fixed	writer flag 15: feedbacks "generate ... (Milankovitch cycles)"; Milankovitch cycles are orbital; now feedbacks "amplify orbital (Milankovitch) forcing"
+domains/earth-and-space-sciences/climate-science/ice-sheet-climate-coupling.md	old:q:1	1	1	fixed	writer flag 16: deleted "despite the global warming trend during deglaciation" (H2–H6 fall within the glacial)
+domains/earth-and-space-sciences/climate-science/ice-sheet-climate-coupling.md	old:ex	1	1	fixed	writer flag 16: deleted "even as the global trend was toward deglaciation"
+domains/earth-and-space-sciences/climate-science/jet-stream-variability-climate.md	how	3	0	ok	(9.8/(1e-4 x 250)) x 1e-5 = 3.9e-3 /s; ~39 m/s over 10 km
+domains/earth-and-space-sciences/climate-science/jet-stream-variability-climate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/jet-stream-variability-climate.md	old:core	1	1	fixed	writer flag 14: garbled "weaken the subtropical jet poleward" -> "shift the jets poleward"
+domains/earth-and-space-sciences/climate-science/last-glacial-maximum.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/last-glacial-maximum.md	old:q:0	1	1	fixed	writer flag 11: 190/280 = 0.68; "roughly half of pre-industrial" -> "about two-thirds"
+domains/earth-and-space-sciences/climate-science/last-glacial-maximum.md	old:ex	1	1	fixed	writer flag 11: same fix in the Explainer
+domains/earth-and-space-sciences/climate-science/line-by-line-radiative-transfer.md	how	3	0	ok	mean(e^-10, e^-0.1)=0.452; e^-5.05=0.0064
+domains/earth-and-space-sciences/climate-science/line-by-line-radiative-transfer.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/marine-sediment-paleoclimate.md	how	3	0	ok	0.8/0.25 = 3.2 °C
+domains/earth-and-space-sciences/climate-science/marine-sediment-paleoclimate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/marine-sediment-paleoclimate.md	old:q:2	1	0	noted	checker find: explanation (and Explainer) says every archive, including cave records, is "ultimately tied to this marine timescale"; U-Th-dated speleothems and layer-counted ice cores have independent chronologies. Overstated, but the keyed statement is a common simplification. Not edited.
+domains/earth-and-space-sciences/climate-science/methane-paleoclimate-feedback.md	how	3	0	ok	1 - e^-3 = 0.95
+domains/earth-and-space-sciences/climate-science/methane-paleoclimate-feedback.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/methane-paleoclimate-feedback.md	old:ex	2	2	fixed	writer flags 12 and 13: "~800 ppb preindustrial" -> "~730 ppb" (AR6 729 ppb); "molecule-for-molecule ... 25–30 times" -> "per kilogram" (GWP is per unit mass; per molecule is ~10x)
+domains/earth-and-space-sciences/climate-science/methane-paleoclimate-feedback.md	old:q:1	1	1	fixed	writer flag 13: "potency per molecule is ~25–30x" -> "per kilogram"
+domains/earth-and-space-sciences/climate-science/monsoon-paleoclimate-dynamics.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/monsoon-paleoclimate-dynamics.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/monsoon-systems-and-climate.md	how	3	0	ok
+domains/earth-and-space-sciences/climate-science/monsoon-systems-and-climate.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/monsoon-systems-and-climate.md	old:q:4	1	0	noted	writer flag 21: Tibetan Plateau elevated heating presented as settled; the mechanical-barrier view (Boos and Kuang 2010) contests it. Contested, not certainly false. Not edited.
+domains/earth-and-space-sciences/climate-science/multi-proxy-climate-reconstruction.md	how	3	0	ok	weights 4,1,1; 1/√6 = 0.41
+domains/earth-and-space-sciences/climate-science/multi-proxy-climate-reconstruction.md	mis	6	0	ok
+domains/earth-and-space-sciences/climate-science/ocean-circulation-paleoclimate.md	how	3	0	ok	~1000-yr seesaw time constant matches Stocker and Johnsen (~1120 yr)
+domains/earth-and-space-sciences/climate-science/ocean-circulation-paleoclimate.md	mis	8	0	ok	note: "starts cooling when Greenland warms" ignores the ~200-yr Antarctic lag (WAIS Divide); consistent with the file's Q1, left as is
+domains/earth-and-space-sciences/climate-science/ocean-stratification-and-mixing.md	how	3	0	ok	α ~2.5e-4/K (20 °C), ~0.5e-4/K (0 °C); β ~7.6e-4 x 0.1 = 0.76e-4
+domains/earth-and-space-sciences/climate-science/ocean-stratification-and-mixing.md	mis	6	0	ok

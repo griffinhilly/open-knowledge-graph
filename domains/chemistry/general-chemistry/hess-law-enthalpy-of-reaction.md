@@ -29,6 +29,12 @@ Hess's law states that enthalpy change depends only on reactants and products, n
 ## How It's Best Learned
 Practice manipulating and combining thermochemical equations (reversing, multiplying) to yield target reactions, tracking ΔH changes appropriately.
 
+## Common Misconceptions
+- Multiplying an equation by 2 leaves ΔH unchanged because it is the same reaction. (ΔH scales with the amounts, so doubling every coefficient doubles ΔH.)
+- A species cancels between equations even if its physical state differs. (H₂O(l) and H₂O(g) have different enthalpies, so they cancel only when the states match.)
+- The steps in a Hess's law calculation must be the real pathway of the reaction. (The steps are bookkeeping; any set of equations that sums to the target gives the same ΔH, because enthalpy depends only on the starting and final states.)
+- Hess's law means ΔH is the same at any temperature or pressure. (It says ΔH does not depend on the path at given conditions; ΔH itself can change with temperature, pressure and phase.)
+
 ## Questions
 
 ```yaml

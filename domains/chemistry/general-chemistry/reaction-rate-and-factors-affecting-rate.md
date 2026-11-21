@@ -27,6 +27,12 @@ Reaction rate is the change in concentration over time. Concentration, temperatu
 ## How It's Best Learned
 Observe how changing one factor at a time affects reaction rate in experiments or simulations.
 
+## Common Misconceptions
+- Heating speeds up a reaction mainly because molecules collide more often. (The larger effect is that a greater fraction of collisions carry energy above the activation energy.)
+- Every collision between reactant molecules produces a reaction. (A collision must have enough energy, and often the right orientation, to lead to reaction.)
+- A reaction that releases more energy also runs faster. (Rate depends on the activation energy, which is separate from ΔH; some strongly exothermic reactions are slow at room temperature.)
+- A catalyst is used up as the reaction proceeds. (A catalyst takes part in the mechanism but is regenerated, so it is not consumed overall.)
+
 ## Questions
 
 ```yaml
@@ -63,6 +69,7 @@ Observe how changing one factor at a time affects reaction rate in experiments o
 - question: "Explain why a catalyst increases reaction rate without changing the equilibrium position of the reaction. What does the catalyst change, and what does it leave unchanged?"
   type: short-answer
   answer: "A catalyst increases reaction rate by providing an alternative reaction pathway with a lower activation energy barrier, allowing more molecules to successfully reach the transition state per unit time. What the catalyst changes: the activation energy Ea (lower for the alternative pathway) and the reaction rates in both directions (both forward and reverse proceed faster). What the catalyst leaves unchanged: the overall free energy difference ΔG° between reactants and products, and therefore the equilibrium constant K. Because the catalyst lowers Ea equally for both the forward and reverse reactions, the ratio of forward to reverse rates — which equals K at equilibrium — remains the same. Thermodynamics determines the destination (equilibrium concentrations); kinetics determines the speed of travel (how fast equilibrium is reached). Catalysts accelerate the journey without changing where it ends."
+  explanation: "The catalyst changes the route between reactants and products while leaving the energies of both unchanged. Since ΔG° and K depend only on those endpoint energies, the equilibrium position stays the same. Lowering the barrier by the same amount in both directions speeds the forward and reverse reactions by the same factor, so the system reaches that same equilibrium sooner."
 ```
 
 ## Explainer

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Metallic bonding involves delocalized electrons moving freely throughout a lattice of metal cations. This electron sea model explains metallic properties: conductivity (mobile electrons), malleability (atoms can shift without breaking bonds), ductility, and luster. Metallic bonding strength varies with nuclear charge and electron count.
 
+## How It's Best Learned
+Draw the electron-sea picture for sodium and for magnesium side by side, with one electron per Na⁺ and two per Mg²⁺ in the sea, and predict which metal melts at the higher temperature (magnesium). Then slide one row of cations by one position and compare the result with the same shift in an NaCl lattice, where like charges end up next to each other.
+
+## Common Misconceptions
+- Metal atoms in a solid stay neutral and share electron pairs with their neighbors, as in covalent bonds. (In the electron-sea model, valence electrons spread across the whole solid and leave a lattice of cations behind.)
+- Metals bend easily because metallic bonds are weak. (Malleability comes from the bonding being non-directional; metallic bonds can be very strong, as tungsten's melting point of 3,422 °C shows.)
+- The metal cations move through a wire to carry the current. (The cations stay at their lattice sites and vibrate; the delocalized electrons carry the current.)
+
 ## Questions
 
 ```yaml

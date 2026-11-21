@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Some molecules cannot be represented by a single Lewis structure. Resonance structures are multiple valid Lewis structures that together describe the actual bonding, where electrons are delocalized across multiple bonds. The actual structure is a hybrid of all resonance forms, with bond order and length between single and double bond values.
 
+## How It's Best Learned
+Draw the three Lewis structures of carbonate, then draw the hybrid with one solid and one dashed line for each C–O bond and a charge of −⅔ on each oxygen. Compare the bond order of 1⅓ with the measured length of about 1.29 Å, between C–O (1.43 Å) and C=O (1.20 Å). Use curved arrows to move lone pairs and π bonds while every atom stays in place.
+
+## Common Misconceptions
+- A molecule flips back and forth between its resonance structures. (The molecule exists only as the hybrid; the separate structures are partial descriptions of one electron distribution.)
+- Moving an atom, such as a hydrogen, produces another resonance structure. (Resonance structures differ only in where electrons are placed; moving an atom gives a different compound, an isomer.)
+- All resonance structures contribute equally to the hybrid. (Structures with complete octets, minimal formal charges and negative charge on the more electronegative atom contribute more.)
+- The double-headed resonance arrow means two forms are in equilibrium. (The ↔ arrow links drawings of one species; equilibrium between real species uses ⇌.)
+
 ## Questions
 
 ```yaml

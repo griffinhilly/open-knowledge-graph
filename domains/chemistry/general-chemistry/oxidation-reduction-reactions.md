@@ -23,7 +23,16 @@ status: validated
 # Oxidation-Reduction Reactions: Electron Transfer
 
 ## Core Idea
-Redox reactions involve electron transfer: oxidation is losing electrons (increase in oxidation number), reduction is gaining electrons (decrease in oxidation number). An oxidizing agent causes oxidation (itself reduced); a reducing agent causes reduction (itself oxidized). Balancing redox equations requires matching electron loss and gain. Most acid-base and synthesis reactions are actually redox reactions.
+Redox reactions involve electron transfer: oxidation is losing electrons (increase in oxidation number), reduction is gaining electrons (decrease in oxidation number). An oxidizing agent causes oxidation (itself reduced); a reducing agent causes reduction (itself oxidized). Balancing redox equations requires matching electron loss and gain. Many synthesis reactions are redox reactions, but acid-base neutralizations such as HCl + NaOH are not.
+
+## How It's Best Learned
+Write the oxidation number above every atom on both sides of an equation, draw an arrow from each atom's old number to its new one, and label the arrow "oxidized" if the number rises or "reduced" if it falls. Start with Zn + Cu²⁺ → Zn²⁺ + Cu, then try 2H₂ + O₂ → 2H₂O, where no ions appear. Name the agents last: the species holding the oxidized atom is the reducing agent.
+
+## Common Misconceptions
+- The oxidizing agent is the substance that gets oxidized. (The oxidizing agent takes electrons and is itself reduced; in Zn + Cu²⁺ → Zn²⁺ + Cu, Cu²⁺ is the oxidizing agent.)
+- Oxidation requires oxygen. (Oxidation is a loss of electrons, an increase in oxidation number; Cu²⁺ oxidizes zinc with no oxygen involved.)
+- An increase in oxidation number means the atom gained electrons, because the number went up. (Electrons are negative, so losing them raises the oxidation number.)
+- Oxidation numbers are the real charges on the atoms. (They are bookkeeping values; the hydrogens in H₂O carry partial positive charges smaller than a full +1.)
 
 ## Questions
 
@@ -41,7 +50,7 @@ Redox reactions involve electron transfer: oxidation is losing electrons (increa
 - question: "The oxidizing agent in a redox reaction is the species that loses electrons."
   type: true-false
   answer: false
-  explanation: "This is the single most common redox misconception. The oxidizing agent GAINS electrons (is itself reduced) — it causes oxidation in the other reactant by pulling away electrons. The REDUCING agent loses electrons (is itself oxidized). Memory device: OIL RIG — Oxidation Is Loss, Reduction Is Gain. The agent terminology always refers to what the species does TO the other reactant, not what happens to itself... except in reverse."
+  explanation: "This is the single most common redox misconception. The oxidizing agent GAINS electrons (is itself reduced) — it causes oxidation in the other reactant by pulling away electrons. The REDUCING agent loses electrons (is itself oxidized). Memory device: OIL RIG — Oxidation Is Loss, Reduction Is Gain. The agent terminology always refers to what the species does TO the other reactant, not what happens to itself."
 
 - question: "Assign oxidation numbers to all atoms in the reaction 2H₂ + O₂ → 2H₂O, and identify which element is oxidized and which is reduced."
   type: short-answer
