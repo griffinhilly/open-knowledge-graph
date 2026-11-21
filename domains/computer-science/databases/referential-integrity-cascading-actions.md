@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Referential integrity ensures that foreign key values correspond to existing primary key values in referenced tables. Cascading actions define what happens when referenced rows are modified: CASCADE automatically updates/deletes dependent rows, SET NULL sets foreign keys to null, SET DEFAULT uses default values, and RESTRICT prevents the operation if dependent rows exist. Choosing the right action prevents orphaned records and maintains consistency.
 
+## How It's Best Learned
+Build three small tables: customers, orders with a foreign key ON DELETE RESTRICT, and order_items with a foreign key to orders ON DELETE CASCADE. Delete a customer who has orders and read the error. Delete one order and check that its items are gone. Then change the foreign key on orders to a nullable column with ON DELETE SET NULL and delete the customer again.
+
+## Common Misconceptions
+- ON DELETE CASCADE also deletes the parent when a child row is deleted. (Cascades run from the referenced parent to its children. Deleting one order line leaves the order untouched.)
+- SET NULL works on any foreign key. (The foreign key column must allow NULL. If it is declared NOT NULL or is part of the child's primary key, the delete fails, or the system rejects the constraint when it is defined, as MySQL does.)
+- A NULL foreign key violates referential integrity. (SQL treats a NULL foreign key as not referencing anything, so it passes the check. Declare the column NOT NULL if every child must have a parent.)
+
 ## Questions
 
 ```yaml

@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 A non-repeatable read occurs when a transaction reads a row, another transaction modifies it, and the first transaction re-reads the same row and sees different data.
 
+## How It's Best Learned
+In two PostgreSQL sessions, have session 1 begin at READ COMMITTED and read a balance. Let session 2 update that balance and commit, then repeat the read in session 1 and see the new value. Run it again with session 1 at REPEATABLE READ, where the second read returns the original value. Write each run as a timeline next to a dirty-read and a phantom timeline.
+
+## Common Misconceptions
+- A non-repeatable read means the transaction saw uncommitted data. (The second read sees a value that another transaction committed. Seeing uncommitted data is a dirty read, which READ COMMITTED already prevents.)
+- Only a changed value counts; a row that vanishes is a different anomaly. (If another transaction deletes the row and commits, the re-read finds nothing, and that is also a non-repeatable read.)
+- Preventing non-repeatable reads requires SERIALIZABLE. (REPEATABLE READ is enough for re-reads of the same rows. SERIALIZABLE adds protection against further anomalies such as phantoms.)
+
 ## Questions
 
 ```yaml

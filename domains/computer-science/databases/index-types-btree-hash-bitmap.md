@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 B-tree indexes provide sorted access supporting range queries through multi-level balanced tree structures; hash indexes use hash functions for fast exact-match lookups but don't support range queries; bitmap indexes use bit arrays for low-cardinality columns, excelling in data warehouse environments. Each type has different I/O characteristics, space requirements, and INSERT/UPDATE/DELETE costs.
 
+## How It's Best Learned
+Take one table, orders(order_id, customer_email, price, region, status), and five queries: an equality match on customer_email, price BETWEEN 10 AND 50, ORDER BY price, region = 'West' AND status = 'Active', and customer_email LIKE 'sm%'. For each query, name the index types that can serve it and why. Then draw a bitmap for eight rows and compute the region-and-status AND by hand.
+
+## Common Misconceptions
+- A bitmap index stores one bit for each distinct value. (It stores one bit array per distinct value, with one bit per row in each array. A row's bit is 1 in the array for its value.)
+- Bitmap indexes suit any column with few distinct values, even in a busy OLTP table. (Each insert or update must change the bit arrays and can cause lock contention, so bitmaps fit read-heavy, bulk-loaded warehouse tables better.)
+- A hash index is far faster than a B-tree for every exact-match lookup. (Hashing avoids the tree descent, but a B-tree is usually only a few levels deep with its upper levels cached, so the gap is often small, and the B-tree also handles ranges and ordering.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Cardinality estimation predicts how many rows result from query operations to guide optimizer decisions. Selectivity is the fraction of rows passing a condition (e.g., age > 18 might have selectivity 0.3). The optimizer combines estimates from individual operations and uses data distribution statistics. Accurate estimates are critical for good plan selection; errors of 2-3x are common but errors of 100x+ cause terrible plans.
 
+## How It's Best Learned
+Compute estimates by hand before reading a plan. On a 100,000-row table where city has 20 equally common values, city = 'Denver' gives 1/20 × 100,000 = 5,000 rows. Adding age > 30 at selectivity 0.6 gives 3,000 rows under independence. Then load data in which the two columns are correlated and compare that 3,000 with the actual rows that EXPLAIN ANALYZE reports.
+
+## Common Misconceptions
+- Selectivity is the number of rows a filter returns. (Selectivity is the fraction of rows that pass, between 0 and 1. Multiplying it by the input row count gives the estimated cardinality.)
+- Multiplying selectivities gives the exact result for AND conditions. (It assumes the columns are independent. For correlated columns, such as city and state, the true combined fraction can be far higher or lower.)
+- A larger selectivity number means a more selective filter. (As a fraction it runs the other way: 0.001 means few rows pass, which is what people mean when they call a filter highly selective.)
+
 ## Questions
 
 ```yaml

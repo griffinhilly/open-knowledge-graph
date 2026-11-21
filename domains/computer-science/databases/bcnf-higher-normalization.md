@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Boyce-Codd Normal Form (BCNF) is a stricter form of 3NF where every determinant is a candidate key. Fourth and Fifth Normal Forms address multivalued and join dependencies. While theoretically superior, BCNF and higher forms may not always be practical; understanding when to stop normalizing is crucial.
 
+## How It's Best Learned
+Work the Tutoring(Student, Subject, Instructor) example with Instructor → Subject. Find both candidate keys, {Student, Subject} and {Student, Instructor}, then test the left side of each FD: Instructor is not a superkey, so BCNF fails. Decompose into (Instructor, Subject) and (Student, Instructor), then try to check {Student, Subject} → Instructor on the two pieces and see why it now needs a join.
+
+## Common Misconceptions
+- A relation in 3NF is also in BCNF. (3NF lets X → Y stand when Y is part of a candidate key, even if X is not a superkey. That gap appears with overlapping candidate keys, as in Tutoring.)
+- A BCNF decomposition can lose rows of data. (The standard BCNF decomposition is lossless: joining the pieces returns the original rows. What can be lost is the ability to check some FDs within a single table.)
+- 4NF and 5NF fix functional-dependency problems that BCNF missed. (BCNF already removes the redundancy that FDs cause. 4NF and 5NF deal with multivalued and join dependencies, which FDs cannot express.)
+
 ## Questions
 
 ```yaml

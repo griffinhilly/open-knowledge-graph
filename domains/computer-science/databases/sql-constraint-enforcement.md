@@ -25,6 +25,11 @@ Constraints enforce data integrity rules at the database level. PRIMARY KEY uniq
 ## How It's Best Learned
 Design schemas with appropriate constraints, understand how constraints prevent invalid operations, and practice handling constraint violations in INSERT/UPDATE statements.
 
+## Common Misconceptions
+- A CHECK constraint rejects a row when its condition comes out NULL. (CHECK rejects a row only when the condition is false. A NULL age makes CHECK (age >= 0) unknown, so the row is accepted unless the column is also NOT NULL.)
+- DEFAULT validates the values written to a column. (DEFAULT only supplies a value when an INSERT omits the column. An explicit value, even NULL, replaces the default and is not checked by it.)
+- UNIQUE and PRIMARY KEY are interchangeable. (A table has at most one PRIMARY KEY, and its columns cannot be NULL. A table can have several UNIQUE constraints, and they allow NULLs.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +41,7 @@ Design schemas with appropriate constraints, understand how constraints prevent 
     - "The analyst can insert any age value, including negative numbers, because no database constraint prevents it"
     - "The FOREIGN KEY constraint on a related table prevents the invalid age from being inserted"
   answer: 2
-  explanation: "Application-level validation only runs when code passes through the application layer. A direct SQL session, a migration script, a bug in a different application, or any other client bypasses the Python code entirely. The database will happily accept whatever value is sent. Only a CHECK constraint enforced by the database itself is unconditional — it applies to every INSERT, UPDATE, and DELETE from every client. This is the core reason to move business rules into the schema: constraints cannot be bypassed."
+  explanation: "Application-level validation only runs when code passes through the application layer. A direct SQL session, a migration script, a bug in a different application, or any other client bypasses the Python code entirely. The database will happily accept whatever value is sent. Only a CHECK constraint enforced by the database itself is unconditional — it applies to every INSERT and UPDATE from every client. This is the core reason to move business rules into the schema: constraints cannot be bypassed."
 
 - question: "Which statement best describes the difference between UNIQUE and PRIMARY KEY constraints?"
   type: multiple-choice

@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 SERIALIZABLE is the highest isolation level; it prevents all anomalies (dirty reads, non-repeatable reads, phantom reads) by effectively serializing transactions, though at a performance cost.
 
+## How It's Best Learned
+Work one schedule by hand. Store X = 1 and Y = 2 as two rows; T1 sets Y to the value of X, and T2 sets X to the value of Y. Run serially, the results for (X, Y) are (1, 1) or (2, 2). Let both reads happen before both writes and you get (2, 1), which matches neither order. Then run that interleaving in two PostgreSQL sessions at SERIALIZABLE and watch one transaction fail.
+
+## Common Misconceptions
+- SERIALIZABLE runs transactions one at a time. (It requires the outcome to match some serial order. Engines still run transactions concurrently and block or abort the ones that would break that match.)
+- The equivalent serial order must be the order in which transactions were submitted. (Any serial order is acceptable, so it can differ from the order in which transactions started.)
+- Under SERIALIZABLE, a correct transaction cannot fail because of other transactions. (SSI engines abort transactions with serialization errors, and lock-based engines can deadlock, so applications need retry logic.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ SERIALIZABLE is the highest isolation level; it prevents all anomalies (dirty re
 - question: "Under SERIALIZABLE isolation, some transactions may be aborted mid-execution and require application-level retry logic to handle."
   type: true-false
   answer: true
-  explanation: "This is the practical cost of SERIALIZABLE. SSI-based implementations (like PostgreSQL) abort transactions when they detect a 'dangerous structure' — a dependency cycle indicating non-serializability. The aborted transaction must be retried. Strict 2PL avoids aborts (using blocking instead) but can deadlock, which also requires retry. Applications targeting SERIALIZABLE must be designed to retry on serialization failures."
+  explanation: "This is the practical cost of SERIALIZABLE. SSI-based implementations (like PostgreSQL) abort transactions when they detect a 'dangerous structure' — two consecutive read-write dependencies that could make the result non-serializable. The aborted transaction must be retried. Strict 2PL avoids aborts (using blocking instead) but can deadlock, which also requires retry. Applications targeting SERIALIZABLE must be designed to retry on serialization failures."
 
 - question: "SERIALIZABLE isolation guarantees that concurrent transactions execute in the exact chronological order they were submitted to the database."
   type: true-false
@@ -64,6 +72,6 @@ You already know from studying concurrency control that databases offer a spectr
 
 How databases achieve this varies. Traditional implementations use **strict two-phase locking** (2PL): every transaction acquires locks before accessing data and holds all locks until it commits or aborts. For SERIALIZABLE, this includes **predicate locks** (also called range locks) that cover not just individual rows but entire ranges matching a query's WHERE clause, preventing phantom inserts. If transaction A reads "all orders where amount > 1000," a predicate lock prevents transaction B from inserting a new order with amount 1500 until A finishes. The downside is that aggressive locking increases the chance of **deadlocks** — situations where two transactions each wait for a lock the other holds — and reduces concurrency because transactions block each other more frequently.
 
-Modern databases like PostgreSQL use a more sophisticated approach called **Serializable Snapshot Isolation** (SSI). Instead of blocking transactions with locks, SSI lets each transaction work on a consistent snapshot of the database (as in MVCC) and tracks dependencies between transactions. At commit time, the system checks whether the dependency graph contains a cycle — a pattern called a "dangerous structure" — that would make the execution non-serializable. If it detects one, it aborts one of the involved transactions, which the application must then retry. SSI achieves serializability with much less blocking than 2PL, making it practical for high-throughput systems.
+Modern databases like PostgreSQL use a more sophisticated approach called **Serializable Snapshot Isolation** (SSI). Instead of blocking transactions with locks, SSI lets each transaction work on a consistent snapshot of the database (as in MVCC) and tracks dependencies between transactions. As transactions run and commit, the system watches for a pattern called a "dangerous structure": two consecutive read-write dependencies among concurrent transactions, which every non-serializable execution under snapshot isolation contains. If it detects one, it aborts one of the involved transactions, which the application must then retry. SSI achieves serializability with much less blocking than 2PL, making it practical for high-throughput systems.
 
 The key practical consideration is **when to use SERIALIZABLE**. It is the right choice when your application's correctness depends on conditions that span multiple reads — for example, ensuring that a seat is not double-booked, or that an account balance never goes negative across concurrent withdrawals. In these cases, weaker isolation levels allow race conditions that produce incorrect results. The cost is that some transactions will be aborted and must be retried, so your application code must include retry logic. Many teams default to Read Committed for most operations and selectively escalate to SERIALIZABLE for the critical transactions where correctness cannot be compromised.

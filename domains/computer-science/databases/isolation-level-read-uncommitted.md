@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 READ UNCOMMITTED is the lowest isolation level; it allows transactions to read uncommitted (dirty) data from other transactions, offering maximum concurrency but minimum isolation.
 
+## How It's Best Learned
+Use a lock-based engine such as SQL Server, whose READ COMMITTED uses locks by default. Leave an UPDATE uncommitted in one session. A second session at READ COMMITTED waits on the lock, while the same SELECT at READ UNCOMMITTED returns at once with the uncommitted value. Then sort sample workloads, such as a rough row count, a payment and an audit report, by whether a value that later vanishes would cause harm.
+
+## Common Misconceptions
+- READ UNCOMMITTED also loosens the rules for writers, so their changes are no longer atomic. (The level changes only what reads can see. A writer's changes still commit or roll back as a unit.)
+- Setting READ UNCOMMITTED guarantees dirty reads in any database. (The SQL standard permits dirty reads at this level but does not require them. PostgreSQL, for example, runs READ UNCOMMITTED as READ COMMITTED.)
+- Rollbacks are rare, so dirty reads are rare enough to ignore. (Rollbacks happen routinely from constraint violations, deadlocks, timeouts and application errors, and each one can leave a dirty reader holding a value that never existed.)
+
 ## Questions
 
 ```yaml

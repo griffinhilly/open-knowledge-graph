@@ -27,6 +27,11 @@ Data Manipulation Language (DML) modifies table contents. INSERT adds new rows, 
 ## How It's Best Learned
 Practice INSERT with explicit column lists, multi-row inserts, and INSERT...SELECT. Practice UPDATE with WHERE conditions affecting multiple rows. Understand the importance of WHERE clauses to avoid accidental data loss.
 
+## Common Misconceptions
+- If one row in a multi-row INSERT or an INSERT...SELECT breaks a constraint, the other rows are still stored. (In transactional databases a statement is atomic: if any row fails, the whole statement fails and none of its rows are stored.)
+- Leaving a column out of an INSERT stores zero or an empty string there. (The column gets its DEFAULT, or NULL if no default is defined. If the column is NOT NULL with no default, standard SQL rejects the INSERT.)
+- In UPDATE t SET a = b, b = a, the second assignment uses the new value of a. (Standard SQL evaluates every right-hand side against the row's old values, so this swaps a and b. MySQL is an exception: it generally applies single-table assignments left to right.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +68,7 @@ Practice INSERT with explicit column lists, multi-row inserts, and INSERT...SELE
 - question: "What is the purpose of wrapping UPDATE or DELETE statements in a transaction, and when would you use ROLLBACK?"
   type: short-answer
   answer: "A transaction lets you verify the effect of a destructive statement before making it permanent. After executing the UPDATE or DELETE, you SELECT to check affected rows. If correct, COMMIT makes the change permanent. If something is wrong, ROLLBACK undoes the entire operation as if it never happened."
-  explanation: "UPDATE and DELETE have no built-in undo outside a transaction. Wrapping in BEGIN...COMMIT creates a checkpoint: the changes are visible within your session but not yet to others. Only on COMMIT do they become permanent. If the WHERE clause matched more rows than expected — a common mistake — ROLLBACK lets you escape without data loss."
+  explanation: "UPDATE and DELETE have no built-in undo outside a transaction. Wrapping in BEGIN...COMMIT keeps the changes pending: they are visible within your session but not yet to others. Only on COMMIT do they become permanent. If the WHERE clause matched more rows than expected — a common mistake — ROLLBACK lets you escape without data loss."
 ```
 
 ## Explainer

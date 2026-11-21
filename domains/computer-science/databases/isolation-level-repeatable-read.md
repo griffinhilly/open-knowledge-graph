@@ -23,7 +23,12 @@ status: validated
 REPEATABLE READ prevents dirty reads and non-repeatable reads by holding read locks for the duration of the transaction, but allows phantom reads (new rows matching a WHERE clause).
 
 ## How It's Best Learned
-Demonstrate that the same query in a transaction returns the same rows, even if another session inserts new matching rows.
+Demonstrate that re-reading a row in a transaction returns the same values even if another session updates and commits it in between. Then insert a new matching row from another session and check whether a re-run range query shows it (the standard allows it to).
+
+## Common Misconceptions
+- REPEATABLE READ guarantees that re-running a range query returns the same set of rows. (The SQL standard allows phantoms at this level. Some engines, such as PostgreSQL, also hide new rows from plain reads, but code that needs a stable row set should not rely on that.)
+- REPEATABLE READ prevents every anomaly except phantoms. (Snapshot-based implementations, such as PostgreSQL's, still allow write skew, where two transactions read overlapping data and each updates a different row.)
+- REPEATABLE READ changes only what a transaction sees, so it cannot make a transaction fail. (In PostgreSQL, for example, updating a row that another transaction changed and committed after your snapshot raises a serialization error, and the application must retry.)
 
 ## Questions
 
@@ -68,7 +73,7 @@ Demonstrate that the same query in a transaction returns the same rows, even if 
 
 You already understand that concurrency control allows multiple transactions to run simultaneously while maintaining the illusion that each runs in isolation. Different **isolation levels** make different tradeoffs between how much isolation you get and how much concurrency the system can support. **REPEATABLE READ** sits in the middle of this spectrum — it provides stronger guarantees than READ COMMITTED but weaker ones than SERIALIZABLE.
 
-The guarantee of REPEATABLE READ is this: if your transaction reads a row, and you read that same row again later in the same transaction, you will see the same data both times. No other transaction can modify or delete that row while yours is in progress. Under READ COMMITTED, by contrast, a second read could return different values if another transaction committed a change in between — this is the **non-repeatable read** anomaly, and REPEATABLE READ eliminates it. The mechanism varies by database: some use **read locks** held for the entire transaction duration (so no one else can modify the rows you've read), while others like PostgreSQL use **snapshot isolation** (your transaction sees a consistent snapshot of the database as of when it began, so other transactions' changes are simply invisible to you).
+The guarantee of REPEATABLE READ is this: if your transaction reads a row, and you read that same row again later in the same transaction, you will see the same data both times. In lock-based implementations, no other transaction can modify or delete that row while yours is in progress. Under READ COMMITTED, by contrast, a second read could return different values if another transaction committed a change in between — this is the **non-repeatable read** anomaly, and REPEATABLE READ eliminates it. The mechanism varies by database: some use **read locks** held for the entire transaction duration (so no one else can modify the rows you've read), while others like PostgreSQL use **snapshot isolation** (your transaction sees a consistent snapshot of the database as of when it began, so other transactions' changes are simply invisible to you).
 
 The important limitation of REPEATABLE READ is that it does not prevent **phantom reads**. While no existing row you've read can change, a different transaction can *insert new rows* that would match your query's WHERE clause. If you run `SELECT * FROM orders WHERE customer_id = 42` twice in the same transaction, both queries return the same values for the rows they find, but the second query might return additional rows that didn't exist when the first query ran. This matters in scenarios like reporting or inventory checks where you need the set of matching rows to be stable, not just the values within individual rows. To prevent phantoms, you need SERIALIZABLE isolation, which typically adds range locks or serialization conflict detection.
 

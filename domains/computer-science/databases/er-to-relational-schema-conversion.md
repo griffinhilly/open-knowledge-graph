@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Systematic rules convert each ER construct to relational tables: entity types become tables, attributes become columns, relationships become foreign keys or junction tables based on cardinality, weak entities create composite keys, and specialization hierarchies use either single tables with type discriminators or multiple related tables. Understanding these mappings ensures sound database design that properly represents requirements.
 
+## How It's Best Learned
+Convert one small ER diagram that contains each construct: Department 1:N Employee, Employee M:N Project with an hours attribute, a weak entity Dependent, and a multivalued phone attribute. Write each table with its primary and foreign keys. Then test the schema with sample rows: one employee on two projects, and two employees who each have a dependent named Sam.
+
+## Common Misconceptions
+- In a one-to-many relationship, the foreign key goes on the "one" side. (It goes on the "many" side. Each employee row holds one dept_id, while a department row could not hold a list of employees in one cell.)
+- Every relationship needs its own junction table. (A many-to-many relationship needs one. A one-to-many relationship fits in a foreign key column on the "many" side.)
+- An attribute of a many-to-many relationship belongs in one of the two entity tables. (It describes a pairing, such as the hours one employee works on one project, so it goes in the junction table.)
+
 ## Questions
 
 ```yaml

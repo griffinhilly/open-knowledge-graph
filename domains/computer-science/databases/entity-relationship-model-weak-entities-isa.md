@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The extended ER model includes weak entities (those requiring a strong entity for identity, like apartments within buildings) and specialization/generalization hierarchies (ISA relationships like Employee → FullTimeEmployee, PartTimeEmployee). These advanced constructs enable modeling of real-world structures with inheritance and dependency relationships that basic ER diagrams cannot express.
 
+## How It's Best Learned
+Model Building and Apartment first: choose the partial key (apartment number), write the full key (building_id, apt_number), and test it with two buildings that each have an apartment 3B. Then settle the Person ISA constraints with concrete cases. Can a teaching assistant be both Student and Faculty (overlapping)? Is there a person who is neither, such as a staff member (partial)?
+
+## Common Misconceptions
+- An entity with total participation in a relationship is a weak entity. (Total participation alone does not make an entity weak. An entity is weak when its own attributes cannot identify it, so its key must include the owner's key.)
+- A weak entity has nothing of its own that helps identify it, so the owner alone identifies it. (It has a partial key, or discriminator, that is unique within one owner. Combined with the owner's key, it identifies each instance.)
+- Total specialization means each entity belongs to every subclass. (Total means every superclass entity belongs to at least one subclass. Whether it can belong to more than one is the separate disjoint or overlapping choice.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ The extended ER model includes weak entities (those requiring a strong entity fo
   answer: 1
   explanation: "Section numbers are only unique within a course — 'Section 2' of CS101 differs from 'Section 2' of MATH201. This is the classic weak entity pattern: Section cannot be identified by its own attributes alone. Its partial key (section number) combined with the owner's primary key (course ID) forms its full identity. Option A is wrong because numbers collide across courses. Option C is wrong because it misidentifies which key belongs to the weak entity. Option D loses the ability to record section-specific data like enrollment or instructor."
 
-- question: "A university models Person with subclasses Student and Faculty. Queries almost always access only Student-specific attributes for one subclass at a time. Which ISA mapping strategy minimizes joins for these queries?"
+- question: "A university models Person with subclasses Student and Faculty. Queries almost always read complete Student records, shared Person attributes included, and never touch Faculty rows. Which ISA mapping strategy answers these queries with no joins and without storing Faculty rows in the table being read?"
   type: multiple-choice
   options:
     - "Separate tables for Person, Student, and Faculty — Student references Person via foreign key"
@@ -44,7 +52,7 @@ The extended ER model includes weak entities (those requiring a strong entity fo
     - "A single combined table with a type discriminator and nullable columns for subclass attributes"
     - "All three strategies produce equivalent join costs for this query pattern"
   answer: 1
-  explanation: "When queries focus on one subclass at a time, having a separate Student table avoids the overhead of scanning a large combined table. The single-table approach (C) avoids joins but wastes space on nulls and weakens constraints. The subclass-only approach (B) avoids joins but duplicates shared attributes and makes cross-subclass queries expensive. Option A (separate tables) requires a join to reconstruct a full person record but is efficient when queries target subclass-specific attributes."
+  explanation: "When queries focus on one subclass at a time, having a separate Student table avoids the overhead of scanning a large combined table. The single-table approach (C) avoids joins but wastes space on nulls and weakens constraints. The subclass-only approach (B) avoids joins but duplicates shared attributes and makes cross-subclass queries expensive. Option A (separate tables) needs a join with Person to rebuild each full Student record."
 
 - question: "When a weak entity's identifying strong entity is deleted, the weak entities it owns should also be deleted."
   type: true-false

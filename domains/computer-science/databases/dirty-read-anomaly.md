@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A dirty read occurs when a transaction reads data written by another uncommitted transaction. If the writing transaction rolls back, the reading transaction has consumed invalid data.
 
+## How It's Best Learned
+Write the bank example as a two-column timeline, one column per transaction, and mark the step where B's value stops being valid. Then reproduce it in two sessions of a database that honors READ UNCOMMITTED, such as MySQL: A updates the balance without committing, B reads it, A rolls back, and B reads again. Repeat with B at READ COMMITTED and compare what B sees.
+
+## Common Misconceptions
+- A dirty read causes harm only if the reader goes on to write something. (A read-only report or a decision shown to a user is wrong too, as the bank statement example shows.)
+- When the writer rolls back, the reader's mistake is undone as well. (The rollback restores the database, but it cannot reach values the reader has already used or displayed.)
+- Any change seen between two reads counts as a dirty read. (A dirty read sees data that is not yet committed. Seeing a change that another transaction committed between two reads is a non-repeatable read.)
+
 ## Questions
 
 ```yaml

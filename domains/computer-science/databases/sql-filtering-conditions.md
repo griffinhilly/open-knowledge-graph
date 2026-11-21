@@ -26,6 +26,11 @@ The WHERE clause filters rows based on conditions using comparison operators (=,
 ## How It's Best Learned
 Practice writing WHERE clauses with progressively complex conditions—single conditions, AND/OR combinations, range filtering, string pattern matching using LIKE, and NULL checks.
 
+## Common Misconceptions
+- WHERE status != 'active' returns every row that is not active, including rows where status is NULL. (Comparing NULL to 'active' gives unknown, so those rows are dropped. Add OR status IS NULL to keep them.)
+- WHERE x NOT IN (1, 2, NULL) returns the rows where x is 3. (The test x <> NULL is unknown for every row, so the whole NOT IN is never true and no rows come back.)
+- LIKE 'J%' finds names that contain a J anywhere. (The pattern 'J%' matches names that begin with J. To match a J anywhere, use '%J%'. Whether case matters depends on the database and collation.)
+
 ## Questions
 
 ```yaml

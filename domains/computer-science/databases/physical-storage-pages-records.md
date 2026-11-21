@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Databases organize data into fixed-size pages (typically 4-8KB) as the unit of disk I/O. Pages contain records (rows) with headers tracking metadata. Heap files store records in arbitrary order, requiring full table scans. Record formats include a fixed portion (known-size columns) and variable portion (VARCHAR, BLOB). Slot arrays within pages track record locations. Understanding page organization predicts I/O costs accurately.
 
+## How It's Best Learned
+Sketch one 8 KB slotted page: a header, a slot array growing from the front, records filling from the back, and free space between them. Insert three records, delete the middle one, compact the page, and note that only one slot entry changes. Then size a table: ignoring header and slot overhead, 8,192 / 200 gives 40 whole rows per page, so 500,000 rows need 12,500 pages.
+
+## Common Misconceptions
+- Reading one row from disk costs one row's worth of I/O. (The page is the unit of I/O, so fetching a 200-byte row still transfers the whole page that holds it.)
+- An index entry stores the byte offset of a record in the file. (It typically stores a record ID made of a page number and slot number. The slot array maps the slot to the record's current offset, so the record can move within its page.)
+- A heap file keeps rows in insertion order, so recent rows are easy to find. (A heap places records wherever there is space, including gaps left by deletions, so without an index a lookup may scan every page.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,12 @@ READ COMMITTED prevents dirty reads by only reading committed data, but allows n
 ## How It's Best Learned
 Observe how two concurrent sessions interact: the first reads data, the second modifies and commits, and the first re-reads and sees the change.
 
+## Common Misconceptions
+- READ COMMITTED gives a transaction one consistent snapshot from its first statement to its last. (Each statement sees only data already committed when it reads, so two reads of the same row can return different committed values.)
+- READ COMMITTED prevents lost updates because it reads only committed data. (Two transactions can read the same committed value and both write a new value based on it, so one update overwrites the other unless the row is locked or a stricter level is used.)
+- Under READ COMMITTED, readers wait for writers to finish. (That happens in lock-based implementations. MVCC engines such as PostgreSQL and Oracle let a reader see the last committed version without waiting.)
+- READ COMMITTED is the default in every database. (It is the default in PostgreSQL, Oracle and SQL Server, but MySQL's InnoDB engine defaults to REPEATABLE READ.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +67,7 @@ Observe how two concurrent sessions interact: the first reads data, the second m
 - question: "Explain why READ COMMITTED prevents dirty reads but not non-repeatable reads, and describe a scenario where this distinction matters."
   type: short-answer
   answer: "READ COMMITTED ensures each statement sees only committed data at the moment it runs. This prevents dirty reads because you never act on data from an in-progress transaction that hasn't committed. However, if you read the same row twice within your transaction, the second read takes a fresh snapshot — so if another transaction commits a change in between, you see the new value. This is a non-repeatable read. A scenario where it matters: a transaction reads an account balance, performs a calculation, then re-reads the balance before writing. If another transaction commits a deposit in between, the two reads disagree, and the calculation may be wrong."
-  explanation: "The core distinction is between statement-level consistency (READ COMMITTED) and transaction-level consistency (REPEATABLE READ). READ COMMITTED gives you a fresh snapshot per statement — great for concurrency, but it means the same query can return different results within one transaction. Applications that read-then-act (especially those that read multiple times) are vulnerable to non-repeatable read anomalies. Financial report generation is a classic example: if rows change between the start and end of a large aggregation query, the totals may be internally inconsistent."
+  explanation: "The core distinction is between statement-level consistency (READ COMMITTED) and transaction-level consistency (REPEATABLE READ). READ COMMITTED gives you a fresh snapshot per statement — great for concurrency, but it means the same query can return different results within one transaction. Applications that read-then-act (especially those that read multiple times) are vulnerable to non-repeatable read anomalies. Financial report generation is a classic example: if rows change between the separate queries that build the report, its totals may not agree with each other."
 ```
 
 ## Explainer

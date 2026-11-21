@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Join dependencies generalize functional and multivalued dependencies to cases where a relation can be reconstructed from multiple projections without information loss. Fifth Normal Form (5NF, or Project-Join Normal Form) requires that only join dependencies implied by keys exist. While 5NF is the ultimate decomposition goal, most practical databases operate at BCNF; going beyond is rarely justified by the complexity it introduces.
 
+## How It's Best Learned
+Take the four supplier-part-project rows (S1, P1, J2), (S1, P2, J1), (S2, P1, J1) and (S1, P1, J1), and project them onto the three column pairs. Join any two of the projections and you get one spurious row. Join all three and you get back exactly the original four. The table cannot be rebuilt from two of its projections, but it can be rebuilt from three.
+
+## Common Misconceptions
+- A table with no functional or multivalued dependencies is fully normalized. (A three-way join dependency can still cause redundancy, as in the supplier-part-project table.)
+- Any three-column table can be split into its pairwise projections and joined back without loss. (That works only when the join dependency holds. Otherwise, joining the projections adds rows that were never in the original.)
+- A join dependency can be confirmed by checking the rows currently in the table. (Current rows can show that a dependency fails, but only the business rule can establish that it holds for future data.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +79,4 @@ Consider a concrete example. Suppose a table records which suppliers can supply 
 
 **Fifth Normal Form** (5NF), also called **Project-Join Normal Form** (PJNF), requires that every join dependency in the table is implied by its candidate keys. If a join dependency exists that is not implied by keys, the table can be decomposed into the corresponding projections without losing information. After decomposition, each projection stores an independent fact, and the original table is recoverable by joining them back together. This eliminates the redundancy that the join dependency caused.
 
-In practice, 5NF is rarely pursued explicitly. The scenarios that violate 5NF but satisfy 4NF involve subtle multi-way relationships that are uncommon in typical business data. Detecting join dependencies requires understanding the semantic rules of the domain — they cannot be mechanically derived from the data the way functional dependencies can. Most real-world schemas stop at BCNF or 4NF, where the redundancy problems are concrete and the decompositions are straightforward. Fifth normal form is best understood as the theoretical endpoint of lossless decomposition: the guarantee that no further decomposition can eliminate redundancy. Knowing it exists helps you recognize the rare cases where a three-way (or n-way) relationship is creating anomalies that lower normal forms do not explain.
+In practice, 5NF is rarely pursued explicitly. The scenarios that violate 5NF but satisfy 4NF involve subtle multi-way relationships that are uncommon in typical business data. Detecting join dependencies requires understanding the semantic rules of the domain — like any dependency, they cannot be confirmed from the data alone, and they are harder to spot than functional dependencies. Most real-world schemas stop at BCNF or 4NF, where the redundancy problems are concrete and the decompositions are straightforward. Fifth normal form is best understood as the theoretical endpoint of lossless decomposition: the guarantee that no further decomposition can eliminate redundancy. Knowing it exists helps you recognize the rare cases where a three-way (or n-way) relationship is creating anomalies that lower normal forms do not explain.

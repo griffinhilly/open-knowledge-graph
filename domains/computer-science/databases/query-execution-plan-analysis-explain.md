@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 The EXPLAIN statement displays the optimizer's chosen execution plan, showing operations (Seq Scan, Index Scan, Join) with estimated row counts, costs, and timing. Analyzing EXPLAIN output reveals whether the optimizer made good decisions and identifies bottlenecks like full table scans or inefficient joins. Discrepancies between estimated and actual row counts indicate poor statistics. Understanding plan interpretation is essential for query tuning.
 
+## How It's Best Learned
+Pick one indexed PostgreSQL table and run EXPLAIN ANALYZE on two filters: one that matches a few rows and one that matches most of the table. Read each tree from the innermost node outward, write down the estimated and actual rows at every node, and explain why the two plans differ. Then run EXPLAIN ANALYZE on a DELETE between BEGIN and ROLLBACK, and check that the rows are still there.
+
+## Common Misconceptions
+- EXPLAIN runs the query. (Plain EXPLAIN only plans it. EXPLAIN ANALYZE runs it, so on an INSERT or DELETE it changes data unless it sits in a transaction that is rolled back.)
+- A Seq Scan means an index is missing. (For small tables, or filters that match a large share of rows, a sequential scan can be the cheapest plan.)
+- The cost numbers are in milliseconds. (Cost is in planner units, scaled in PostgreSQL so that reading one page sequentially costs 1. Only EXPLAIN ANALYZE reports actual time in milliseconds.)
+
 ## Questions
 
 ```yaml

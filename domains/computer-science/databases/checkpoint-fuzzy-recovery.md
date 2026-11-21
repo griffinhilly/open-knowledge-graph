@@ -20,7 +20,15 @@ status: validated
 # Checkpointing: Sharp and Fuzzy Checkpoints
 
 ## Core Idea
-Checkpoints create known good states for faster recovery. Sharp checkpoints stop all activity and flush dirty pages, creating precise recovery points but causing long pauses. Fuzzy checkpoints allow transactions to continue while recording which pages are being flushed, reducing latency but complicating recovery. Checkpoints also truncate logs, discarding records for committed transactions, preventing infinite log growth.
+Checkpoints create known good states for faster recovery. Sharp checkpoints stop all activity and flush dirty pages, creating precise recovery points but causing long pauses. Fuzzy checkpoints allow transactions to continue while recording which pages are being flushed, reducing latency but complicating recovery. Checkpoints also let the system truncate the log, discarding records older than the oldest point recovery could still need, preventing infinite log growth.
+
+## How It's Best Learned
+Draw a log timeline with LSNs and place a fuzzy checkpoint record at LSN 60. Give it a dirty page table (P1 with recovery LSN 40, P2 with 55) and an active transaction T3 whose first record is at LSN 30. Work out where redo starts (40), how far back undo may reach if T3 never commits (30), and which records crash recovery no longer needs (those before 30).
+
+## Common Misconceptions
+- A fuzzy checkpoint writes every dirty page to disk before its record is logged. (That describes a sharp checkpoint. A fuzzy checkpoint records which pages are dirty and lets them reach disk later while transactions keep running.)
+- Recovery never needs log records older than the last checkpoint. (After a fuzzy checkpoint, redo can begin earlier, at the oldest recovery LSN of any dirty page, and undo can reach back to the first record of a transaction that was still active.)
+- Checkpoints only speed up recovery, so skipping them costs nothing but recovery time. (Checkpoints also set the point before which log records can be discarded. Without them the system has no safe place to truncate the log.)
 
 ## Questions
 
@@ -63,7 +71,7 @@ Checkpoints create known good states for faster recovery. Sharp checkpoints stop
 
 ## Explainer
 
-You already know that write-ahead logging (WAL) ensures durability by recording every change in a log before modifying the actual data pages, and that crash recovery replays or undoes log entries to restore the database to a consistent state. But consider what happens if the system has been running for months — the log could contain millions of entries. Replaying from the very beginning on every crash would be catastrophically slow. **Checkpointing** solves this by periodically creating a known-good synchronization point between the log and the data on disk, so recovery only needs to process log entries after the most recent checkpoint.
+You already know that write-ahead logging (WAL) ensures durability by recording every change in a log before modifying the actual data pages, and that crash recovery replays or undoes log entries to restore the database to a consistent state. But consider what happens if the system has been running for months — the log could contain millions of entries. Replaying from the very beginning on every crash would be catastrophically slow. **Checkpointing** solves this by periodically creating a known-good synchronization point between the log and the data on disk, so recovery can start near the most recent checkpoint instead of at the beginning of the log.
 
 A **sharp checkpoint** (also called a consistent checkpoint) is the conceptually simple approach: pause all transaction processing, flush every dirty page in the buffer pool to disk, write a checkpoint record to the log, and then resume. After a sharp checkpoint, every committed transaction's changes are safely on disk, and recovery can ignore all log entries before the checkpoint record. The problem is obvious — the system is completely unavailable during the flush. If the buffer pool is large and many pages are dirty, this pause can last seconds or even minutes, which is unacceptable for production systems.
 

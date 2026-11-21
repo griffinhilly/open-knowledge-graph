@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 SQL isolation levels define how much concurrent transactions can interfere: READ UNCOMMITTED allows dirty reads, READ COMMITTED prevents dirty reads but allows non-repeatable reads, REPEATABLE READ prevents both but allows phantoms, and SERIALIZABLE provides complete isolation as if transactions ran sequentially. Higher isolation prevents more anomalies but reduces concurrency and throughput.
 
+## How It's Best Learned
+Build the grid yourself: the four levels as rows, and dirty reads, non-repeatable reads and phantoms as columns, marking each cell allowed or prevented. For each allowed cell, write a two-transaction timeline that produces the anomaly. Then run two of those timelines in two database sessions and check whether the level you set gives the result the grid predicts.
+
+## Common Misconceptions
+- A higher isolation level is always the better choice. (Stronger levels add blocking or aborted transactions and reduce throughput. The usual advice is to choose the weakest level that your correctness needs allow.)
+- Each named level behaves the same in every database. (The standard says which anomalies a level must prevent, and engines may prevent more. PostgreSQL's REPEATABLE READ also blocks phantoms, and PostgreSQL treats READ UNCOMMITTED as READ COMMITTED.)
+- A level that prevents all three standard anomalies is serializable. (Snapshot isolation prevents dirty reads, non-repeatable reads and phantoms in their usual form, yet it still allows write skew.)
+
 ## Questions
 
 ```yaml

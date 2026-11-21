@@ -26,6 +26,11 @@ Denormalization intentionally introduces redundancy to improve query performance
 ## How It's Best Learned
 Identify schemas where joins are expensive, evaluate whether denormalization improves performance, design update mechanisms to maintain consistency, and measure actual query performance improvements.
 
+## Common Misconceptions
+- Denormalizing makes the whole database faster. (It can speed up the specific reads it targets, but every write that touches a copied value now has extra work to keep the copies in sync.)
+- Once a redundant column is added, the database keeps it consistent by itself. (A plain copied column has no link to its source. Triggers, application code, or a materialized view refresh must keep it up to date.)
+- The main cost of denormalization is extra storage. (Storage is rarely the main concern. The larger risk is inconsistency when an update reaches one copy and misses another.)
+
 ## Questions
 
 ```yaml

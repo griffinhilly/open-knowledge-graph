@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The SELECT statement is the primary SQL command for retrieving data from one or more tables. It specifies which columns to retrieve (projection) and which rows satisfy conditions (selection). SELECT statements form the basis of all data queries and reporting.
 
+## How It's Best Learned
+Print a small employees table of six to eight rows and predict each result grid on paper before running the query. Try SELECT name, salary; then SELECT department, and notice repeated values; then SELECT name, salary * 12 AS annual_salary. Run each query and compare it with your prediction, checking the number of rows and columns as well as the values.
+
+## Common Misconceptions
+- SELECT department FROM employees lists each department once. (SQL keeps duplicate rows unless you write SELECT DISTINCT. Projection in relational algebra returns a set, but SQL returns every row.)
+- Computing salary * 12 in a SELECT changes the stored salaries. (SELECT only reads. Expressions in the column list produce new values in the result and leave the table unchanged.)
+- Rows come back in the order they were inserted. (Without ORDER BY the order is unspecified and can change between runs, for example after an index is added.)
+
 ## Questions
 
 ```yaml

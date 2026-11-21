@@ -25,6 +25,11 @@ Effective indexing requires choosing which columns to index based on query patte
 ## How It's Best Learned
 Analyze query patterns in a real application, identify high-cardinality columns in WHERE/JOIN predicates, create composite indexes in order of selectivity, and validate that queries use intended indexes.
 
+## Common Misconceptions
+- A composite index on (country, city) also speeds up queries that filter only on city. (The index is sorted by country first, so a city-only filter usually cannot use it to seek. A query needs a leftmost prefix of the indexed columns.)
+- Every column that appears in a WHERE clause should get its own index. (Each index adds work to inserts, deletes and updates of its columns and takes space, so columns in rare queries or with few distinct values often do not justify one.)
+- An index on a low-selectivity column like status cannot help any query. (It can still help queries for a rare value, such as the 5% of rows marked suspended, even though it does little for the common values.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +61,7 @@ Analyze query patterns in a real application, identify high-cardinality columns 
 - question: "A covering index can answer a query entirely from the index structure without accessing the underlying table rows."
   type: true-false
   answer: true
-  explanation: "A covering index is one that contains all the columns a query needs — the SELECT columns, WHERE filters, and JOIN keys. When the index covers the query, the database can return results directly from the index without a 'table lookup' (also called a heap fetch or bookmark lookup). This is a major performance win because index pages are much smaller than table pages, so the same data fits in far fewer I/O operations. Identifying opportunities for covering indexes is one of the highest-leverage query optimization techniques."
+  explanation: "A covering index is one that contains all the columns a query needs — the SELECT columns, WHERE filters, and JOIN keys. When the index covers the query, the database can return results directly from the index without a 'table lookup' (also called a heap fetch or bookmark lookup). This is a major performance win because index entries are much narrower than full table rows, so the needed data fits in far fewer pages and I/O operations. Identifying opportunities for covering indexes is one of the highest-leverage query optimization techniques."
 
 - question: "Explain the leftmost prefix rule for composite indexes and why column order in a composite index matters enormously."
   type: short-answer

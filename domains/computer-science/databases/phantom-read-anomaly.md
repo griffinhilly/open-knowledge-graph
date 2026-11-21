@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A phantom read occurs when a transaction executes a query twice, and between the two executions another transaction inserts rows matching the WHERE clause, causing the result set size to change.
 
+## How It's Best Learned
+Draw the predicate amount > 1000 as an interval on a number line, mark the rows a query returned as dots, and place a new row at 1500. Row locks cover only the dots, while a predicate or range lock covers the whole interval, gaps included. Then run two sessions at READ COMMITTED: count the matching rows in one, insert a matching row in the other and commit, and count again.
+
+## Common Misconceptions
+- A phantom is a row whose values changed between two reads. (That is a non-repeatable read. A phantom is a row that newly matches the query's condition between two runs of the query.)
+- Locking every row a query returned prevents phantoms. (A row inserted later was not there to lock. Preventing phantoms needs something beyond row locks, such as a predicate or index-range lock, or conflict detection as in serializable snapshot isolation.)
+- Only an INSERT can create a phantom. (An UPDATE that changes an existing row so it now matches the condition, such as setting its status to 'pending', has the same effect.)
+
 ## Questions
 
 ```yaml
@@ -67,6 +75,6 @@ You already know from repeatable read isolation that a transaction can lock the 
 
 Consider a concrete scenario. Transaction A runs `SELECT * FROM orders WHERE status = 'pending'` and gets back 50 rows. Meanwhile, Transaction B inserts a new order with `status = 'pending'` and commits. When Transaction A runs the same query again, it now gets 51 rows. The 51st row is the **phantom** — it appeared out of nowhere from A's perspective. None of the original 50 rows changed (repeatable read prevented that), but the result set itself grew. This is unsettling because Transaction A may have made decisions based on the assumption that there were exactly 50 pending orders.
 
-The reason repeatable read cannot prevent phantoms is architectural. Row-level locks only apply to rows that have already been identified and read. You cannot lock a row that does not exist yet. To prevent phantoms, the database must lock the *predicate* — the condition `status = 'pending'` — so that no new row matching that condition can be inserted while the transaction holds the lock. This is what the **serializable** isolation level provides, often implemented through predicate locking, index-range locking, or serializable snapshot isolation.
+In a lock-based implementation, the reason repeatable read cannot prevent phantoms is architectural. Row-level locks only apply to rows that have already been identified and read. You cannot lock a row that does not exist yet. To prevent phantoms, the database must lock the *predicate* — the condition `status = 'pending'` — so that no new row matching that condition can be inserted while the transaction holds the lock. This is what the **serializable** isolation level provides, often implemented through predicate locking, index-range locking, or serializable snapshot isolation.
 
 Phantom reads matter most in transactions that perform aggregate calculations or make decisions based on the completeness of a result set. If a banking system sums all transactions for an account and then a new transaction sneaks in, the sum becomes stale. Understanding phantoms clarifies why serializable isolation exists and why it carries a performance cost — preventing phantoms requires locking not just data, but the *absence* of data that could appear.
