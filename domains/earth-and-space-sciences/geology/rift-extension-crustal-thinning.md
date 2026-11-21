@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Continental rifting involves lithospheric extension, necking, and progressive crustal thinning. Magmatism accompanies extension as asthenospheric material rises and undergoes adiabatic decompression melting. Rift basins accumulate thick sequences of rift-fill sediments and eventually may develop into passive continental margins.
 
+## How It's Best Learned
+Spread layered sand over a rubber sheet and stretch the sheet slowly: normal faults, horsts and grabens appear at the surface. Then draw a P-T diagram with the mantle solidus and an adiabat, and mark where a rising parcel of mantle crosses the solidus and starts to melt. Finish with a sequence of stages from the East African Rift to the Red Sea to the Atlantic margin.
+
+## Common Misconceptions
+- Rift volcanism needs a hot spot. (Rising asthenosphere can melt by decompression alone, without added heat; some rifts do sit above plumes, but a plume is not required.)
+- A graben is the high block and a horst the low one. (A graben is the down-dropped block and a horst the upstanding block between grabens.)
+- Every continental rift goes on to become an ocean. (Many rifts stop extending before the continent splits and are left as failed rifts filled with sediment.)
+- The crust stretches until it snaps along a single crack. (The brittle upper crust breaks along many normal faults while the lower crust and mantle lithosphere thin by ductile flow.)
+
 ## Questions
 
 ```yaml

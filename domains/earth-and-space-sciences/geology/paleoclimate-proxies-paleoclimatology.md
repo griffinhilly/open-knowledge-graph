@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Paleoclimate is inferred from multiple geological proxies including oxygen and carbon isotope ratios, fossil assemblage composition, sediment grain size distributions, paleomagnetic inclination, and evaporite mineral suites. Integration of multiple proxies provides robust paleoclimate reconstructions constraining temperature, precipitation, and atmospheric composition.
 
+## How It's Best Learned
+Build a table for one time interval with a row per proxy (foram δ¹⁸O, Mg/Ca, pollen, evaporites) and columns for what it records, what else can shift it, and how burial could alter it. Then work a separation case: if Mg/Ca shows no change in water temperature while foram δ¹⁸O rises, the rise points to growing ice sheets.
+
+## Common Misconceptions
+- A proxy is a direct measurement of past temperature. (A proxy is a preserved signal tied to climate through a mechanism and a calibration, so it carries uncertainty and can respond to more than one variable.)
+- Higher δ¹⁸O in foram shells means warmer water. (Higher δ¹⁸O in shells points to colder water, larger ice sheets, or both.)
+- δ¹⁸O means the same thing in ice cores and in marine shells. (In polar ice, lower δ¹⁸O marks colder conditions, while in foram shells higher δ¹⁸O marks colder water or more ice, so the two records move in opposite directions.)
+- When two proxies disagree, the answer is to average them. (The disagreement is a clue to diagenesis, local effects or a calibration that fails outside modern conditions.)
+
 ## Questions
 
 ```yaml

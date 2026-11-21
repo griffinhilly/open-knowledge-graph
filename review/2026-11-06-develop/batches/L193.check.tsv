@@ -1,0 +1,80 @@
+domains/earth-and-space-sciences/geology/continental-collision-orogeny-crustal-thickening.md	how	3	0	ok	Airy root 2.7/0.6 = 4.5 km per km of elevation; 4.5 km plateau -> ~20 km root verified
+domains/earth-and-space-sciences/geology/continental-collision-orogeny-crustal-thickening.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/diagenesis-burial-lithification.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/diagenesis-burial-lithification.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/earthquake-mechanisms-stress-release.md	how	4	0	ok
+domains/earth-and-space-sciences/geology/earthquake-mechanisms-stress-release.md	mis	6	0	ok
+domains/earth-and-space-sciences/geology/erosion-agents-fluvial-glacial-coastal.md	how	4	0	ok
+domains/earth-and-space-sciences/geology/erosion-agents-fluvial-glacial-coastal.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/fold-fault-formation-stress-analysis.md	how	4	0	ok	Anderson assignments (sigma1 normal, sigma3 reverse, sigma2 strike-slip) correct
+domains/earth-and-space-sciences/geology/fold-fault-formation-stress-analysis.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/fold-structure-classification-mechanics.md	how	6	0	ok	Fleuty interlimb limits and Ramsay isogon classes (1B converge, 2 parallel) correct
+domains/earth-and-space-sciences/geology/fold-structure-classification-mechanics.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/fractional-crystallization-magmatic-differentiation.md	how	4	0	ok	mass balance 42/80 = 52.5% verified
+domains/earth-and-space-sciences/geology/fractional-crystallization-magmatic-differentiation.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/groundwater-aquifers-flow-properties.md	how	4	0	ok	Darcy Q = 10 m3/day and 0.1/0.3 = 0.33 m/day verified
+domains/earth-and-space-sciences/geology/groundwater-aquifers-flow-properties.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/igneous-rock-texture-classification.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/igneous-rock-texture-classification.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/magma-composition-viscosity-rheology.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/magma-composition-viscosity-rheology.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/mantle-convection-lithosphere.md	how	4	0	ok	5 cm/yr x 20 Myr = 1,000 km verified
+domains/earth-and-space-sciences/geology/mantle-convection-lithosphere.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/mass-movement-types-triggers-hazards.md	how	5	0	ok	tan35/tan30 = 1.21; saturated slope-parallel seepage FS ~0.6 verified; "driving force stays the same" holds under the usual constant-unit-weight simplification
+domains/earth-and-space-sciences/geology/mass-movement-types-triggers-hazards.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-equilibrium-phase-diagrams.md	how	4	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-equilibrium-phase-diagrams.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-facies-rock-associations.md	how	4	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-facies-rock-associations.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-grade-pressure-temperature-paths.md	how	5	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-grade-pressure-temperature-paths.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md	how	5	1	fixed	"garnet and pyroxene but no hornblende or chlorite points to granulite" also fits eclogite (garnet + omphacite, listed one sentence earlier); added plagioclase to the granulite assemblage
+domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md	mis	8	1	fixed	belief "Where a rock came from affects..." reads as protolith, which does control the assemblage via bulk composition; reworded to "A rock's geographic location affects..." to match the correction and Q1
+domains/earth-and-space-sciences/geology/metamorphic-textures-microstructures.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/metamorphic-textures-microstructures.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/paleoclimate-proxies-paleoclimatology.md	how	2	0	ok
+domains/earth-and-space-sciences/geology/paleoclimate-proxies-paleoclimatology.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/paleomagnetic-reversal-magnetostratigraphy.md	how	3	0	ok	7.8 m / 0.78 Myr = 1 cm/kyr verified
+domains/earth-and-space-sciences/geology/paleomagnetic-reversal-magnetostratigraphy.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/paleontology-trace-fossils-interpretation.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/paleontology-trace-fossils-interpretation.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/pedogenesis-soil-horizons-classification.md	how	4	0	ok
+domains/earth-and-space-sciences/geology/pedogenesis-soil-horizons-classification.md	mis	8	1	fixed	"the B horizon is where clay, iron oxides or carbonates washed down from above accumulate" stated as a definition; cambic (Bw) and oxic B horizons form by in-place alteration or residual concentration; now "altered by soil formation, and in many soils it is where..."
+domains/earth-and-space-sciences/geology/plate-boundary-forces.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/plate-boundary-processes-interactions.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/plate-boundary-processes-interactions.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/rift-extension-crustal-thinning.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/rift-extension-crustal-thinning.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/sedimentary-depositional-environments.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/sedimentary-depositional-environments.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/seismic-waves-p-s-surface.md	how	4	0	ok	1/3.5 - 1/6 = 0.119 s/km; 12 s -> ~100 km verified
+domains/earth-and-space-sciences/geology/seismic-waves-p-s-surface.md	mis	8	1	fixed	"at least three stations are needed to fix the epicenter" overstated (a three-component station can add back-azimuth from P particle motion); now "with S–P gaps alone, at least three stations..."
+domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md	how	4	0	ok	10 C/km x 35 km = 350 C at ~1 GPa, inside the stated blueschist bounds
+domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/thermal-contact-metamorphism.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/volcano-classification-magma-types.md	how	3	0	ok
+domains/earth-and-space-sciences/geology/volcano-classification-magma-types.md	mis	8	0	ok
+domains/earth-and-space-sciences/geology/plate-boundary-forces.md	old:core	2	2	fixed	writer flag 1: "divergent ... (lowest stress vertical); transform ... (highest stress vertical)" contradicted Anderson and the file's own Explainer/Q1/Q3/Q5; now highest (sigma1) vertical at divergent, intermediate (sigma2) vertical at transform
+domains/earth-and-space-sciences/geology/plate-boundary-forces.md	old:q:3:explanation	1	1	fixed	writer flag 2: P axis was placed in the compressional quadrants and T in the "tensional"; reversed: P axis lies in the dilatational quadrants, T axis in the compressional
+domains/earth-and-space-sciences/geology/earthquake-mechanisms-stress-release.md	old:ex	1	1	fixed	writer flag 3: normal/thrust beach balls described by "top and bottom" vs "sides", which depends on fault strike (fits an E-W normal fault and a N-S thrust equally); replaced with the orientation-free criterion: white (dilatational) center = normal, shaded center = thrust
+domains/earth-and-space-sciences/geology/earthquake-mechanisms-stress-release.md	old:q:1	2	2	fixed	writer flag 3: stem ambiguous for the same reason; explanation tied "compression above and below" to a vertical maximum stress axis (compressional first motions surround the T axis, not P); stem now describes a white center band, explanation rewritten via P/T axes; key (normal faulting) kept
+domains/earth-and-space-sciences/geology/fold-structure-classification-mechanics.md	old:ex	1	1	fixed	writer flag 4: vergence "points toward the direction from which the compressive force came" contradicted Q1 and standard usage; now "points in the direction of tectonic transport, away from the side the compression came from"
+domains/earth-and-space-sciences/geology/fold-fault-formation-stress-analysis.md	old:ex	1	1	fixed	writer flag 13: "three principal components: compressive, tensile, shear" conflated stress types with principal stresses (no shear on principal planes); now "three basic kinds"
+domains/earth-and-space-sciences/geology/fold-fault-formation-stress-analysis.md	old:q:1:explanation	1	0	noted	writer flag 13: rifting "driven by tensile stress"; at depth all principal stresses are compressive and extension means sigma3 horizontal. Common intro simplification; not edited.
+domains/earth-and-space-sciences/geology/fractional-crystallization-magmatic-differentiation.md	old:q:2	2	2	fixed	writer flag 8: statement "residual liquid will still evolve toward a more silica-rich composition" is true under equilibrium crystallization (liquid moves along the liquidus), so key false was wrong, and explanation said melt composition "does not permanently change"; stem now "will still solidify into a range of rock types" (key false kept), explanation says the liquid changes but is used up and the rock keeps the parent's bulk composition
+domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md	old:ex	1	1	fixed	writer flag 9: subducting basalt said to pass through greenschist at ~30 km and 300-400 C; those conditions (~0.9 GPa) lie in the blueschist field and the cold-gradient series goes prehnite-pumpellyite -> blueschist (as metamorphic-facies-rock-associations.md states); replaced greenschist step with prehnite-pumpellyite and dropped the 50-70 km figure
+domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md	old:q:3:explanation	1	0	noted	writer flag 9: counterclockwise paths tied to "contact metamorphism"; contact metamorphism is roughly isobaric heating, and counterclockwise paths are more usually tied to arc magmatism, underplating or extension. Same wording in Explainer para 4. Not edited.
+domains/earth-and-space-sciences/geology/metamorphic-facies-rock-associations.md	old:ex	1	1	fixed	writer flag 16: low-pressure series "may jump from greenschist directly to granulite"; low-P series pass through amphibolite-grade (hornblende-hornfels) conditions; now "reaches amphibolite- and granulite-facies temperatures at shallow depths, where andalusite or sillimanite rather than kyanite grows in mudrocks"
+domains/earth-and-space-sciences/geology/sedimentary-depositional-environments.md	old:core	1	1	fixed	writer flag 5: "paleography" (study of old handwriting) -> "paleogeography"
+domains/earth-and-space-sciences/geology/sedimentary-depositional-environments.md	old:q:0	1	1	fixed	writer flag 5: keyed regression option said "as the shoreline migrated landward"; in a regression the shoreline moves seaward; changed to "seaward"
+domains/earth-and-space-sciences/geology/sedimentary-depositional-environments.md	old:q:4:answer	1	1	fixed	writer flag 5: coal -> beach sandstone -> shallow marine limestone deepens upward, a transgression; was labeled seaward migration (regression); now "(bottom to top) ... migrated landward (transgression)"
+domains/earth-and-space-sciences/geology/seismic-waves-p-s-surface.md	old:q:0:explanation	1	1	fixed	writer flag 6: "S-wave shadow zone, roughly 105°–140°" is the P-wave shadow zone; direct S is absent beyond ~104°; now "beyond roughly 104° from the epicenter"
+domains/earth-and-space-sciences/geology/seismic-waves-p-s-surface.md	old:ex	1	0	noted	writer flag 6: velocities "speeding up in denser rock"; the rise with depth comes from moduli rising faster than density, though Birch's law gives a positive velocity-density correlation in practice. Not edited.
+domains/earth-and-space-sciences/geology/volcano-classification-magma-types.md	old:q:0	1	1	fixed	writer flag 11: keyed option called Mount St. Helens 1980 magma "andesitic"; it was dacite; changed to "dacitic" (explanation already says andesitic/dacitic)
+domains/earth-and-space-sciences/geology/volcano-classification-magma-types.md	old:core	1	0	noted	writer flag 11: "calderas form from high-viscosity rhyolitic eruptions" omits basaltic shield calderas (e.g., Kilauea, Mauna Loa); q:3 explanation has the same generalization. Not edited.
+domains/earth-and-space-sciences/geology/volcano-classification-magma-types.md	old:q:4:answer	1	0	noted	writer flag 11: arc silica attributed to incorporating continental crust; oceanic island arcs make andesite without continental crust and fractional crystallization also raises silica. Same in Explainer para 3. Not edited.
+domains/earth-and-space-sciences/geology/continental-collision-orogeny-crustal-thickening.md	old:ex	1	0	noted	writer flag 7: "2.7 g/cm³ compared to 3.3 g/cm³ for oceanic lithosphere"; 3.3 is the mantle value used in q:0 (oceanic lithosphere averaged with its mantle part is near 3.3, so not certainly wrong). Not edited.
+domains/earth-and-space-sciences/geology/mass-movement-types-triggers-hazards.md	old:ex	1	0	noted	writer flag 10: water "lubricating grain contacts"; the main mechanism is pore pressure lowering effective normal stress (water does lower friction for some clays, so not certainly wrong). Not edited.
+domains/earth-and-space-sciences/geology/plate-boundary-processes-interactions.md	old:q:2	1	0	noted	writer flag 12: deep earthquakes to ~700 km keyed true as brittle fracture of the cold slab; below a few hundred km ordinary brittle failure is suppressed and mechanisms (transformational faulting etc.) are debated. Explainer para 3 repeats it. Not edited.
+domains/earth-and-space-sciences/geology/mantle-convection-lithosphere.md	old:q:3	1	0	noted	writer flag 15: plumes from the core-mantle boundary, largely independent of plate flow, keyed true as settled; plume depth of origin is debated. Mainstream model, so not edited.
+domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md	old:core	1	0	noted	writer flag 14: "inverted geothermal gradient"; usual term is depressed (low) gradient, though the q:4 explanation defines its usage. 1.5 GPa ~45 km is within range at mantle density. Not edited.

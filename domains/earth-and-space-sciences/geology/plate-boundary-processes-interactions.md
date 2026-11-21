@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Three main plate boundaries drive distinct geological processes: divergent boundaries create new oceanic crust at mid-ocean ridges, convergent boundaries cause subduction and crustal thickening at mountain belts, and transform boundaries generate earthquakes through lateral slip. Oblique boundaries exhibit mixed kinematics.
 
+## How It's Best Learned
+Fill in a table with the three boundary types as rows and columns for relative motion, earthquake depth, volcanism and its melting mechanism, and a type example. Then plot earthquake depths on a cross-section through a subduction zone such as the Andes: the hypocenters deepen along a dipping band that traces the slab. Contrast that with the shallow, narrow band of earthquakes along a mid-ocean ridge.
+
+## Common Misconceptions
+- Rising magma at a ridge pushes the plates apart. (Magma rises into the gap as the plates separate; plate motion comes mainly from slab pull and from gravity acting on the elevated ridge.)
+- Volcanoes at ridges and arcs form because the mantle there is extra hot. (Ridge magma forms by decompression of rising mantle, and arc magma forms when water from the slab lowers the mantle's melting point.)
+- Colliding continents form a deep trench, like an ocean plate subducting. (Continental crust is too buoyant to subduct easily, so it crumples and thickens into mountains instead.)
+- A fracture zone that extends beyond a ridge offset is an active transform fault along its whole length. (Only the segment between the two ridge tips slips; beyond them, both sides move together and the scar is inactive.)
+
 ## Questions
 
 ```yaml

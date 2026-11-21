@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Earthquakes generate body waves (P and S waves) and surface waves (Rayleigh and Love) that propagate through and along the Earth. Wave velocities depend on rock composition and density; travel-time differences constrain hypocenter location, focal depth, and Earth's internal structure.
 
+## How It's Best Learned
+Stretch a Slinky on a table, push one end to send a P wave, then flick it sideways to send an S wave. Next, work a location problem. With P at 6 km/s and S at 3.5 km/s, the S–P gap grows by about 0.12 s per kilometer, so a 12-second gap means about 100 km. Draw distance circles for three stations on a map and find where they meet.
+
+## Common Misconceptions
+- P waves do the most damage because they arrive first. (P waves usually bring a short, small jolt; the larger, longer shaking comes later with S and surface waves.)
+- S waves fail to cross the outer core because they lose strength on the way. (Liquid cannot resist shear, so S waves cannot travel through the outer core at all.)
+- Surface waves travel through Earth's deep interior. (Surface waves travel along the surface, and their motion fades with depth; longer wavelengths reach somewhat deeper.)
+- One seismograph station can locate an earthquake. (One station's S–P gap gives distance but not direction; with S–P gaps alone, at least three stations are needed to fix the epicenter.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +45,7 @@ Earthquakes generate body waves (P and S waves) and surface waves (Rayleigh and 
     - "Earth's outer core is liquid; S waves require a solid medium and cannot propagate through it"
     - "S waves were converted to P waves at the core-mantle boundary and arrived as P waves"
   answer: 2
-  explanation: "S waves are shear waves that require a medium capable of resisting shear deformation — liquids cannot sustain shear stress and therefore cannot transmit S waves. When seismologists mapped the angular distances where S waves are completely absent (the S-wave shadow zone, roughly 105°–140° from the epicenter), they concluded that S waves must be passing through a region that cannot transmit shear — Earth's liquid outer core. P waves (compressional) can travel through both solids and liquids, so they continue through the outer core, though refracted. The S-wave shadow zone is the primary seismological evidence for the liquid outer core."
+  explanation: "S waves are shear waves that require a medium capable of resisting shear deformation — liquids cannot sustain shear stress and therefore cannot transmit S waves. When seismologists mapped the angular distances where S waves are completely absent (the S-wave shadow zone, beyond roughly 104° from the epicenter), they concluded that S waves must be passing through a region that cannot transmit shear — Earth's liquid outer core. P waves (compressional) can travel through both solids and liquids, so they continue through the outer core, though refracted. The S-wave shadow zone is the primary seismological evidence for the liquid outer core."
 
 - question: "During an earthquake, which wave type typically causes the most structural damage to buildings?"
   type: multiple-choice

@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 Rivers, glaciers, and waves are the primary agents of erosion and sediment transport. Each agent produces characteristic landforms (river valleys, glacial cirques, wave-cut platforms), sediment sizes, and stratigraphic sequences. Understanding erosional processes reveals paleoenvironmental conditions and hazards.
 
+## How It's Best Learned
+Put photos or topographic profiles of a river valley and a glaciated valley side by side, then pair each with its sediment: sorted, rounded gravel versus unsorted till with striated clasts. A stream table run at two slopes shows how gradient changes downcutting versus lateral erosion. Finish by tracing longshore drift on an aerial photo of a spit.
+
+## Common Misconceptions
+- Weathering and erosion are the same process. (Weathering breaks rock down in place; erosion removes the broken material and carries it away.)
+- Glaciers sort their sediment by size the way rivers do. (Ice carries all sizes together and drops them as unsorted till; the meltwater streams that drain a glacier do sort their sediment.)
+- Rivers cut bedrock mainly by the push of the water itself. (In bedrock channels, much of the cutting is abrasion by the sand and gravel the river carries.)
+- Waves erode a coastline evenly along its length. (Wave energy is concentrated on headlands and spread out in bays, so headlands are worn back while bays collect sediment.)
+
 ## Questions
 
 ```yaml

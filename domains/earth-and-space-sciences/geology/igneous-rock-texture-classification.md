@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Igneous rock textures (phaneritic, aphanitic, porphyritic, glassy) directly reflect cooling history and magma emplacement depth. Slow cooling in magma chambers produces large crystals, while rapid cooling at the surface produces fine-grained or glassy textures. Texture is an important indicator of magma chamber dynamics and crustal processes.
 
+## How It's Best Learned
+Melt salol (phenyl salicylate) and put drops on a warm slide and on a chilled slide: under a hand lens, the warm slide grows a few large crystals and the cold one many small ones. Then sort hand samples into a grid with composition across the top and texture down the side, placing granite and rhyolite, gabbro and basalt, a porphyry, obsidian and pumice.
+
+## Common Misconceptions
+- Obsidian is glassy because it cooled very slowly. (Glass forms when melt cools too fast for atoms to arrange into crystals; slow cooling gives coarse crystals.)
+- Two rocks with the same minerals formed under the same conditions. (Granite and rhyolite share a composition, but granite cooled slowly at depth and rhyolite cooled quickly at or near the surface.)
+- Crystal size depends only on how long the magma took to cool. (Volatile content matters too: pegmatites grow very large crystals from water-rich melts in which ions move easily.)
+- The phenocrysts and the groundmass of a porphyritic rock grew together. (The phenocrysts grew first during slow cooling, and the groundmass formed later when the remaining melt cooled quickly.)
+
 ## Questions
 
 ```yaml

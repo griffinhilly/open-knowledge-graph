@@ -25,6 +25,12 @@ Igneous intrusions heat surrounding wall rock, creating contact metamorphic aure
 ## How It's Best Learned
 Model heat diffusion from an intrusion using geothermal equations. Map mineral isograds in contact aureoles.
 
+## Common Misconceptions
+- Contact metamorphism needs high pressure, like all metamorphism. (Contact aureoles form at shallow depth and low pressure with heat as the main driver, which is why andalusite appears instead of kyanite.)
+- The width of an aureole depends only on how hot the magma was. (Intrusion size, wall-rock thermal properties and circulating fluids also matter; a large pluton heats a far wider zone than a thin dike.)
+- Contact metamorphic rocks are foliated like schists. (Many contact rocks, such as hornfels, are fine-grained and lack foliation because they recrystallize without strong directed stress.)
+- Contact metamorphism always leaves the rock's chemistry unchanged. (Fluids from the magma can bring in or remove elements, a process called metasomatism.)
+
 ## Questions
 
 ```yaml

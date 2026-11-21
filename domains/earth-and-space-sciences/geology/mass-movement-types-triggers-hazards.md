@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Mass wasting—gravitational movement of soil and rock down slopes—includes landslides, rockfalls, debris flows, and creep. Triggers include heavy rainfall, earthquakes, and human modification of slopes. Factor of safety calculations predict slope stability.
 
+## How It's Best Learned
+Work the infinite-slope factor of safety for dry sand, FS = tan φ ÷ tan β: a 35° friction angle on a 30° slope gives 0.700 ÷ 0.577 ≈ 1.2. Then saturate the slope with water seeping parallel to the surface. This roughly halves the effective normal stress while the driving force stays the same, so FS drops to about 0.6. Follow with a sort that places creep, slides, rockfalls and debris flows on axes of speed and water content.
+
+## Common Misconceptions
+- Rain causes landslides mainly by adding weight to the slope. (Added weight plays a part, but the larger effect is usually rising pore water pressure, which lowers the friction that holds the slope.)
+- A slope that has been stable for decades will stay stable. (Weathering, root decay or a slowly rising water table can lower the factor of safety until the slope fails.)
+- Mass movements are sudden events. (Creep moves soil at millimeters to centimeters per year and is often noticed only through tilted posts, walls and tree trunks.)
+- Steep slopes fail before gentle ones. (Material strength and water matter as much as angle; a gentle slope in weak, saturated clay can fail while a steep slope in strong rock stands.)
+
 ## Questions
 
 ```yaml

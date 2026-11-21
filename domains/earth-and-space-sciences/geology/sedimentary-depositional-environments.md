@@ -24,7 +24,16 @@ status: validated
 # Sedimentary Depositional Environments and Facies
 
 ## Core Idea
-Depositional environments (fluvial, deltaic, lacustrine, shallow marine, deep marine, aeolian) produce characteristic sediment assemblages, grain sizes, structures, and fossil associations. Recognition of these facies patterns in rock sequences allows reconstruction of ancient paleography and basin development.
+Depositional environments (fluvial, deltaic, lacustrine, shallow marine, deep marine, aeolian) produce characteristic sediment assemblages, grain sizes, structures, and fossil associations. Recognition of these facies patterns in rock sequences allows reconstruction of ancient paleogeography and basin development.
+
+## How It's Best Learned
+Draw a cross-section from a river through a beach and shelf to the deep sea, and label each belt with its grain size, structures and fossils. Then move the shoreline seaward in steps and log the stack that builds at one fixed point: the belts appear in order, which is Walther's Law. Repeat with the shoreline moving landward to see the stack reverse.
+
+## Common Misconceptions
+- Any vertical stack of facies shows environments that were side by side. (Walther's Law holds for conformable successions; an erosion surface can place unrelated environments on top of each other.)
+- A coarsening-upward sequence records sea-level rise. (Coarsening upward usually records progradation or regression, as shallower, higher-energy settings move over deeper ones.)
+- Cross-bedding means a river deposited the sand. (Cross-beds form wherever ripples or dunes migrate, including deltas, tidal channels, shallow seas and deserts; set size and grain texture help tell them apart.)
+- Red beds mean a desert. (Red color comes from iron oxides formed under oxidizing conditions, which occur in many continental settings such as river floodplains.)
 
 ## Questions
 
@@ -34,7 +43,7 @@ Depositional environments (fluvial, deltaic, lacustrine, shallow marine, deep ma
   options:
     - "A series of separate depositional events at different locations, later juxtaposed by faulting"
     - "An impossible sequence — deep marine and continental facies cannot occur in the same conformable section"
-    - "A regression (sea retreat) — the environments that were originally laterally adjacent shifted across this location through time as the shoreline migrated landward"
+    - "A regression (sea retreat) — the environments that were originally laterally adjacent shifted across this location through time as the shoreline migrated seaward"
     - "A transgression (sea advance) — the sea progressively deepened over this location, drowning the continental setting"
   answer: 2
   explanation: "Walther's Law states that facies stacked in a conformable vertical sequence were originally deposited in laterally adjacent environments. Deep sea, shelf, shoreline, and continental environments exist side by side geographically. When the shoreline retreats (regression), each successive environment migrates to overlie the previous one, recording the lateral geography as a vertical stack. The bottom-to-top sequence from deep marine to continental reads as: 'first deep sea was here, then the shelf, then the shoreline, then dry land.' A transgression (sea advance) would produce the reverse — continental to deep marine."
@@ -61,7 +70,7 @@ Depositional environments (fluvial, deltaic, lacustrine, shallow marine, deep ma
 
 - question: "What is Walther's Law, and how does it allow a geologist to reconstruct a map of ancient lateral environments from a single vertical rock outcrop?"
   type: short-answer
-  answer: "Walther's Law states that in a conformable (uninterrupted) vertical sequence, the facies stacked on top of one another were originally deposited in laterally adjacent environments. Because depositional belts (deep sea, shelf, shoreline, coastal plain, desert) exist side by side geographically, when those belts migrate laterally — driven by sea-level change, delta progradation, or tectonics — each successive environment deposits its characteristic sediments over the same location in sequence. Reading the vertical stack upward therefore reconstructs what was once a horizontal cross-section of the paleo-landscape. For example, a vertical sequence of coal → beach sandstone → shallow marine limestone records a coastline that migrated seaward (regression) across that point, leaving the terrestrial, intertidal, and marine belts stacked in order."
+  answer: "Walther's Law states that in a conformable (uninterrupted) vertical sequence, the facies stacked on top of one another were originally deposited in laterally adjacent environments. Because depositional belts (deep sea, shelf, shoreline, coastal plain, desert) exist side by side geographically, when those belts migrate laterally — driven by sea-level change, delta progradation, or tectonics — each successive environment deposits its characteristic sediments over the same location in sequence. Reading the vertical stack upward therefore reconstructs what was once a horizontal cross-section of the paleo-landscape. For example, a vertical sequence (bottom to top) of coal → beach sandstone → shallow marine limestone records a coastline that migrated landward (transgression) across that point, leaving the terrestrial, intertidal, and marine belts stacked in order."
   explanation: "This law turns the geological problem of 'reconstructing the past in 3D from outcrops in 2D' into something tractable. By combining Walther's Law with multiple outcrop sections across a region, geologists construct paleogeographic maps that show the ancient distribution of sea, land, rivers, and basins — the starting point for understanding basin evolution and resource distribution."
 ```
 

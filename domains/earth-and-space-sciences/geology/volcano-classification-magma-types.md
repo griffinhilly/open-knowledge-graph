@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Volcanoes are classified by eruption style and magma composition: shield volcanoes erupt low-viscosity basaltic lava with gentle slopes, stratovolcanoes erupt intermediate andesite with explosive behavior, and calderas form from high-viscosity rhyolitic eruptions. Magma source—mantle melting at ridges and arcs, or crustal melting—determines composition.
 
+## How It's Best Learned
+Pour equal volumes of runny syrup and thick paste onto a flat plate and compare the width and steepness of each pile. Then draw the profiles of Mauna Loa and Mount Fuji at the same scale. Finish with a table that links each volcano type to its silica content, viscosity, gas escape, shape and tectonic setting.
+
+## Common Misconceptions
+- Every volcano is a steep cone with a crater on top. (Shield volcanoes are broad and gently sloping, and a caldera is a large collapse depression rather than a peak.)
+- A caldera is a giant crater blasted out by the eruption. (A caldera forms when the ground collapses into a magma chamber emptied by the eruption.)
+- Shield volcanoes are small because their eruptions are gentle. (Fluid basaltic lava spreads over wide areas, so shield volcanoes such as Mauna Loa are among the largest volcanoes on Earth.)
+- Effusive basaltic eruptions are harmless. (Basaltic lava flows can bury roads and towns, and the gases they release can harm people and crops downwind.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ Volcanoes are classified by eruption style and magma composition: shield volcano
   type: multiple-choice
   options:
     - "Hawaii is a younger volcano with less accumulated pressure"
-    - "Hawaii's basaltic magma has low silica content, giving it low viscosity so gases escape easily and lava flows freely; Mount St. Helens' andesitic magma is highly viscous and traps gases until pressure builds to explosive levels"
+    - "Hawaii's basaltic magma has low silica content, giving it low viscosity so gases escape easily and lava flows freely; Mount St. Helens' dacitic magma is highly viscous and traps gases until pressure builds to explosive levels"
     - "Hawaiian eruptions occur underwater, which slows the lava and reduces explosive force"
     - "Stratovolcanoes like Mount St. Helens receive more magma per year, generating more pressure"
   answer: 1

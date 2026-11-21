@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Subduction zones produce inverted geothermal gradients due to rapid burial of cool oceanic lithosphere. Subducting slabs create diagnostic metamorphic facies (blueschist, eclogite) reflecting high pressure and relatively low temperature. Mineral assemblages in subduction zone metamorphic rocks preserve pressure-temperature-time records of plate descent.
 
+## How It's Best Learned
+On a P-T diagram, shade the blueschist field (above about 0.6 GPa, below about 500°C) and the eclogite field beyond 1.5 GPa. Draw a cold slab gradient of 10°C/km: at 35 km, roughly 1 GPa, it sits near 350°C, inside the blueschist field. A normal continental gradient is far hotter at that depth and misses the field. Then sketch a cross-section with trench, slab, mantle wedge and arc.
+
+## Common Misconceptions
+- Subducted rock heats up as fast as it is buried. (Cold slabs sink faster than heat can conduct into them, so temperature lags far behind pressure.)
+- Eclogite forms before blueschist, at shallower depth. (Eclogite forms at greater depth and higher pressure, replacing blueschist as the slab descends.)
+- Most subducted rock comes back to the surface. (Most is carried into the mantle; exhumed blueschist and eclogite are rare slivers that returned before sinking too deep.)
+- Arc magma comes from the slab itself melting. (Arc magma mostly forms when water released from the slab lowers the melting point of the mantle wedge above it.)
+
 ## Questions
 
 ```yaml

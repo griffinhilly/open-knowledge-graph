@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Paleomagnetic reversals create distinctive magnetic polarity zones in volcanic and sedimentary sequences. These zones can be correlated to the geomagnetic polarity time scale, providing precise dating without radiometric analysis. Magnetostratigraphy is particularly valuable for Neogene and younger sequences.
 
+## How It's Best Learned
+Give learners N and R readings at known depths, have them draw the black-and-white polarity column, and slide it along a printed GPTS strip to find the match. A short section that fits two places and a longer one that fits only one show why section length matters. Then compute a rate: if the Brunhes-Matuyama boundary (0.78 Ma) lies 7.8 m down a core, sediment accumulated at 1 cm per 1,000 years.
+
+## Common Misconceptions
+- Reversals happen on a regular schedule. (Polarity intervals are irregular, from tens of thousands to millions of years, and that irregularity is what makes the pattern matchable.)
+- A single polarity reading gives a rock's age. (Normal and reversed polarity each recur many times; an age comes from matching a pattern of zones to the GPTS, often with fossils or a dated layer to pick the right segment.)
+- During a reversal, the geographic poles or Earth's spin axis flip. (Only the magnetic field reverses; the rotation axis and geographic poles stay where they are.)
+- Sediments record the field when they harden into rock. (Magnetic grains align as they settle and during early burial, so the record dates from deposition, not lithification.)
+
 ## Questions
 
 ```yaml

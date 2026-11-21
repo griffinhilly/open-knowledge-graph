@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 As magma cools, minerals crystallize in a sequence determined by equilibrium thermodynamics (Bowen's reaction series). Early-formed crystals are typically denser and sink; liquid becomes progressively enriched in incompatible elements. This process explains compositional variation within individual magma chambers and layered igneous complexes.
 
+## How It's Best Learned
+Work a mass balance by hand. Start with 100 g of melt at 50% SiO₂ and remove 20 g of olivine at about 40% SiO₂: the remaining 80 g holds 42 g of SiO₂, or 52.5%. Repeat with a second removal to see the trend continue. Then read a cross-section of a layered intrusion such as Skaergaard from base to top, matching each cumulate layer to its step in the series.
+
+## Common Misconceptions
+- Removing crystals cannot change the melt, because mass is conserved. (Mass is conserved for crystals and liquid together; the liquid alone changes when crystals of a different composition leave it.)
+- The first minerals to crystallize are light and float to the top of the chamber. (Early olivine and pyroxene are denser than basaltic melt, so they tend to sink and collect on the chamber floor.)
+- Crystallizing minerals in Bowen's order is enough to produce a range of rock types. (If crystals stay in the melt and react with it, the magma solidifies to a rock with the parent's bulk composition; differentiation needs the crystals to be separated.)
+- Incompatible elements are elements that cannot crystallize at all. (They fit poorly into the early minerals, so they stay in the melt and become concentrated until late-stage or accessory minerals take them up.)
+
 ## Questions
 
 ```yaml
@@ -45,10 +54,10 @@ As magma cools, minerals crystallize in a sequence determined by equilibrium the
   answer: 1
   explanation: "The critical word is 'fractional': it means removal of crystalline phases from the system. If early crystals remain in contact with the melt and continue reacting with it (equilibrium crystallization), the system follows Bowen's series but re-equilibrates at each temperature step — the bulk composition of the melt tracks the equilibrium path and there is no net differentiation. Only when crystals are physically isolated (by settling, wall crystallization, or filter pressing) does the remaining liquid permanently lose those components, driving compositional evolution. The sequence itself proves only that minerals crystallized; it says nothing about whether they were removed."
 
-- question: "If early-formed crystals in a magma chamber remain in contact with the cooling melt and react continuously with it, the residual liquid will still evolve toward a more silica-rich composition over time."
+- question: "If early-formed crystals in a magma chamber remain in contact with the cooling melt and react continuously with it, the magma will still solidify into a range of rock types, from mafic to silica-rich."
   type: true-false
   answer: false
-  explanation: "This is the key distinction between equilibrium and fractional crystallization. When crystals remain in contact with the melt, they undergo back-reactions according to Bowen's reaction series — olivine reacts with melt to form pyroxene, etc. The system maintains chemical equilibrium at each temperature, and the bulk composition of the melt does not permanently change (crystals and melt exchange components). Only physical removal of crystals prevents back-reaction and allows the melt to 'lock in' a depleted composition, driving differentiation."
+  explanation: "This is the key distinction between equilibrium and fractional crystallization. When crystals remain in contact with the melt, they undergo back-reactions according to Bowen's reaction series — olivine reacts with melt to form pyroxene, etc. The remaining liquid does change composition as it cools, but it keeps exchanging components with the crystals and is used up before it reaches extreme compositions, so the magma solidifies to a single rock with the parent's bulk composition. Only physical removal of crystals prevents back-reaction and allows the melt to 'lock in' a depleted composition, driving differentiation."
 
 - question: "Layered igneous intrusions like the Bushveld Complex preserve direct physical evidence of fractional crystallization as compositional layers of dense, early-crystallizing minerals concentrated at the base of the intrusion."
   type: true-false

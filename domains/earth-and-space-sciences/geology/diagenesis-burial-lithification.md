@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Diagenesis involves physical (compaction, pressure-solution) and chemical (cementation, precipitation, dissolution) processes occurring at low temperature and pressure during sediment burial. These processes transform unconsolidated sediment into solid rock and control porosity/permeability evolution, important for fluid flow and diagenetic mineral formation.
 
+## How It's Best Learned
+Measure porosity first: fill a measured volume of dry sand with water and divide the water volume by the sand volume. Then draw a burial sequence of thin-section sketches for one sandstone: loose grains, tighter packing, sutured contacts from pressure solution, and quartz or calcite cement filling the pores. Label what each step does to porosity and permeability.
+
+## Common Misconceptions
+- Sediment becomes rock because heat at depth melts the grains together. (Lithification happens at low temperature through compaction and cementation by minerals that precipitate from pore water; melting would produce igneous rock.)
+- Compaction alone turns sand into sandstone. (Compaction tightens the packing of sand, but in most sandstones the grains are bound by cement precipitated in the pores.)
+- Porosity can only decrease with burial. (Acidic fluids can dissolve grains or cement and create secondary porosity, and early cement can protect pores from later compaction.)
+- Diagenesis ends as soon as the sediment becomes rock. (Diagenesis continues through burial until metamorphic conditions are reached, and cements can be added, dissolved and replaced more than once.)
+
 ## Questions
 
 ```yaml

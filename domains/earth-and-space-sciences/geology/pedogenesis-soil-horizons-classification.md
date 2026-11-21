@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Soil formation (pedogenesis) involves weathering, organic matter accumulation, and mineral leaching over time, producing distinctive A, B, and C horizons. Soil properties reflect parent material, climate, topography, organisms, and age—the interacting factors controlling soil type and fertility.
 
+## How It's Best Learned
+Label the O, A, E, B, C and R horizons on a soil pit or a photo of one, and tag each with its process: addition, mixing, eluviation, illuviation or early weathering. A drop of dilute acid that fizzes shows carbonate in a B horizon. Then compare a Spodosol under conifers, a Mollisol under grassland and an Oxisol in the tropics, and tie each difference to one CLORPT factor.
+
+## Common Misconceptions
+- Soil is just broken-up rock. (Soil also holds organic matter, water, air and living organisms, and its horizons form as materials move through the profile.)
+- Every soil has O, A, E, B and C horizons. (Many soils lack an O or E horizon, and a young soil may have only an A horizon over C.)
+- The B horizon is weathered bedrock. (Weathered parent material is the C horizon; the B horizon is altered by soil formation, and in many soils it is where clay, iron oxides or carbonates washed down from above accumulate.)
+- Deep red tropical soils must be very fertile because plants grow so well on them. (Many are heavily leached of nutrients, and much of the fertility sits in the thin organic-rich layer near the surface.)
+
 ## Questions
 
 ```yaml

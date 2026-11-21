@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Fossils provide the primary basis for dating and correlating sedimentary rocks. Trace fossils—burrows, trackways, and feeding marks—record organism behavior, locomotion, and habitat; their assemblages indicate water depth, substrate type, and paleoenvironment independent of body fossil preservation.
 
+## How It's Best Learned
+Make traces in a tray of damp sand: poke vertical holes for dwelling burrows, walk a toy across it for a trackway, and drag a stick in tight loops for a grazing trail. Classify each by behavior (dwelling, crawling, feeding, resting, escaping). Then place the Skolithos, Cruziana, Zoophycos and Nereites assemblages on a shoreline-to-deep-sea profile, and explain each placement by wave energy and food supply.
+
+## Common Misconceptions
+- A trace fossil tells you which animal made it. (Ichnotaxa name the trace, because different animals can make the same trace and one animal can make several kinds.)
+- A layer with no body fossils had no life in it. (Burrows and trails show organisms were present even where shells and bones were dissolved or never formed.)
+- Trace fossils are as useful as body fossils for dating rocks. (Most traces are poor for age correlation because the same behaviors recur through time; their main value is environmental.)
+- Ichnofacies are a direct depth gauge. (They track energy, substrate, oxygen and food supply, which often change with depth but not in lockstep, so an assemblage can appear at more than one depth.)
+
 ## Questions
 
 ```yaml

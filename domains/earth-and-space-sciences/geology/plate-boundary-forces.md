@@ -24,10 +24,16 @@ status: validated
 # Forces at Plate Boundaries: Stress Orientation and Motion
 
 ## Core Idea
-Plate boundaries experience distinct stress regimes: divergent boundaries have extension (lowest stress vertical); transform boundaries have strike-slip (highest stress vertical); convergent boundaries have compression. Focal mechanisms of earthquakes reveal stress orientation and help identify which type of plate boundary exists.
+Plate boundaries experience distinct stress regimes: divergent boundaries have extension (highest stress vertical); transform boundaries have strike-slip (intermediate stress vertical); convergent boundaries have compression. Focal mechanisms of earthquakes reveal stress orientation and help identify which type of plate boundary exists.
 
 ## How It's Best Learned
 Use focal mechanisms to infer stress orientations. Compare stress tensors to plate motion vectors and boundary geometry.
+
+## Common Misconceptions
+- Every earthquake at a subduction zone is a thrust event. (Megathrust earthquakes on the plate interface are thrusts, but normal-fault earthquakes occur where the plate bends before entering the trench and within the sinking slab.)
+- A transform boundary has no compression or extension anywhere along it. (Bends and step-overs create local compression or extension, producing pushed-up ridges and pull-apart basins.)
+- A focal mechanism shows which plane is the fault. (It gives two possible planes; aftershock patterns, surface rupture or local geology are needed to choose between them.)
+- At an oblique convergent boundary, one fault takes up all the motion. (Oblique convergence is often split between thrusting near the trench and strike-slip faulting in the overriding plate.)
 
 ## Questions
 
@@ -60,7 +66,7 @@ Use focal mechanisms to infer stress orientations. Compare stress tensors to pla
 - question: "Focal mechanism solutions derived from earthquake first-motion data can reveal the orientation of the regional stress field at the earthquake's location."
   type: true-false
   answer: true
-  explanation: "A focal mechanism solution shows the fault plane orientation and slip direction, from which the principal stress axes can be inferred: the compressional quadrants indicate the maximum stress direction (P-axis) and the tensional quadrants indicate the minimum stress direction (T-axis). By inverting populations of focal mechanisms in a region, geologists map the full regional stress tensor — determining not just fault type but the absolute orientation of σ₁, σ₂, and σ₃ throughout the crust. This is why focal mechanisms are among the most powerful remote-sensing tools in structural geology and seismic hazard assessment."
+  explanation: "A focal mechanism solution shows the fault plane orientation and slip direction, from which the principal stress axes can be inferred: the P axis (an estimate of the maximum compressive stress direction) lies in the dilatational quadrants and the T axis (the minimum) lies in the compressional quadrants. By inverting populations of focal mechanisms in a region, geologists map the full regional stress tensor — determining not just fault type but the absolute orientation of σ₁, σ₂, and σ₃ throughout the crust. This is why focal mechanisms are among the most powerful remote-sensing tools in structural geology and seismic hazard assessment."
 
 - question: "Explain why convergent boundaries produce thrust and reverse faults while divergent boundaries produce normal faults, in terms of which principal stress axis is vertical at each boundary type."
   type: short-answer

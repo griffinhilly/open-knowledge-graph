@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Metamorphic grade reflects temperature and pressure conditions; mineral assemblages record equilibrium PT conditions at specific times. PT paths (P-T-t trajectories) show burial, heating, and exhumation history of rocks. Comparison of observed mineral assemblages to experimental phase diagrams reveals the geothermal history of orogenic belts.
 
+## How It's Best Learned
+Plot a clockwise path on a P-T diagram, with temperature across and pressure up, and mark burial, peak and exhumation. Then read one garnet in thin section: chlorite inclusions in its core record the prograde stage, the garnet itself records near-peak growth, and chlorite replacing its rim records retrograde cooling. Finish by adding a subduction path that climbs steeply in pressure with little heating.
+
+## Common Misconceptions
+- Metamorphic grade tells you the whole path a rock followed. (Grade records peak conditions; the path comes from earlier and later assemblages such as inclusions and retrograde rims.)
+- Metamorphic grade is mainly a measure of depth. (Grade mostly tracks temperature: contact metamorphism can reach high grade at shallow depth, and blueschists form deep but at low temperature.)
+- A rock reaches its highest pressure and highest temperature at the same moment. (On a clockwise path, peak pressure often comes before peak temperature, because heating lags behind burial.)
+- Exhumation undoes the reactions that happened during burial. (Retrograde reactions are often incomplete because the rock is cooling and may lack water, so peak assemblages commonly survive.)
+
 ## Questions
 
 ```yaml

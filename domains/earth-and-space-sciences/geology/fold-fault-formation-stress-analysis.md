@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Folds and faults are primary structures accommodating crustal deformation; their geometry, kinematics, and chronology reveal stress regimes, strain rates, and the sequence of tectonic events. Stress inversion from fault slip patterns maps paleostress orientations in mountain belts and rift zones.
 
+## How It's Best Learned
+Draw a block diagram for each of the three fault types and mark which principal stress is vertical: σ1 for normal faults, σ3 for reverse faults, σ2 for strike-slip faults. Then push one wall of a sandbox filled with layered sand and flour and watch thrusts form and stack near the surface. Finish by labeling every fold and fault on a real mountain-belt cross-section with the stress that formed it.
+
+## Common Misconceptions
+- A region with both folds and faults must have gone through two separate deformation events. (One compressive event can fault cold, shallow rock and fold warmer, deeper rock at the same time.)
+- Stress and strain mean the same thing. (Stress is force per unit area acting on the rock; strain is the change in shape that results, and the same stress can produce very different strain in different rocks.)
+- The hanging wall is whichever block moved. (The hanging wall is the block above an inclined fault plane; on a normal fault it moves down relative to the footwall, and on a reverse fault it moves up.)
+- A fault's present orientation shows the stress acting on it today. (Fault slip records the stress at the time of movement, and later tilting or a change in the stress field can leave the fault inactive or rotated.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ Folds and faults are primary structures accommodating crustal deformation; their
 
 From your understanding of plate boundary processes, you know that tectonic forces push, pull, and shear the crust. The question structural geology answers is: how does rock respond to those forces? The answer depends on the type of **stress** applied, the conditions under which the rock deforms, and the mechanical properties of the rock itself. The result is either **folding** (bending without breaking) or **faulting** (breaking and sliding), and often both operating together in the same region.
 
-**Stress** in geology has three principal components: compressive stress squeezes rock together, tensile stress pulls it apart, and shear stress slides one block past another. In a compressive regime — such as a convergent plate boundary — horizontal shortening dominates, producing **folds** (wavelike bends in originally flat-lying layers) and **reverse faults** (where one block is pushed up and over the other along an inclined fracture). In a tensile regime — such as a continental rift — the crust is being stretched, and it accommodates this extension by breaking along **normal faults**, where the hanging wall drops down relative to the footwall. In a shear-dominated setting — like a transform plate boundary — **strike-slip faults** develop, with blocks sliding horizontally past one another. Recognizing the type of structure tells you immediately what kind of stress field produced it.
+**Stress** in geology comes in three basic kinds: compressive stress squeezes rock together, tensile stress pulls it apart, and shear stress slides one block past another. In a compressive regime — such as a convergent plate boundary — horizontal shortening dominates, producing **folds** (wavelike bends in originally flat-lying layers) and **reverse faults** (where one block is pushed up and over the other along an inclined fracture). In a tensile regime — such as a continental rift — the crust is being stretched, and it accommodates this extension by breaking along **normal faults**, where the hanging wall drops down relative to the footwall. In a shear-dominated setting — like a transform plate boundary — **strike-slip faults** develop, with blocks sliding horizontally past one another. Recognizing the type of structure tells you immediately what kind of stress field produced it.
 
 Whether rock folds or faults depends on conditions at the time of deformation. At shallow depths where rocks are cold and under low confining pressure, they tend to be **brittle** — they fracture and fault when stressed beyond their strength. At greater depths where temperature and pressure are higher, the same rock becomes **ductile**, deforming by slow internal flow rather than sudden fracture. This is why you often see faults cutting through shallow levels of a mountain belt while the deeper levels display tight, flowing folds — the same stress field produced different structures at different depths. Intermediate conditions produce a fascinating spectrum of hybrid structures: fault-propagation folds, where a fault tip generates a fold ahead of it, or cataclastic flow zones where thousands of tiny fractures accommodate bulk ductile behavior.
 

@@ -36,6 +36,15 @@ status: validated
 ## Core Idea
 Mineral assemblages in metamorphic rocks reflect equilibrium at specific pressure-temperature (P-T) conditions. Phase diagrams show which minerals are stable at different P-T; mineral boundaries define metamorphic facies. Comparing observed minerals to phase diagrams reveals the P-T path rocks followed during metamorphism.
 
+## How It's Best Learned
+Start with the Al₂SiO₅ diagram. Kyanite, andalusite and sillimanite share one formula, so each line is a single reaction and the triple point divides three fields. Draw a burial-then-heating path across it and list the mineral stable in each segment. Then interpret a texture: kyanite cores inside sillimanite mean the rock crossed from the kyanite field into the sillimanite field.
+
+## Common Misconceptions
+- The minerals in a rock show the conditions it is under now. (Minerals record where the rock equilibrated; during cooling and exhumation, reactions are often too slow to reset the assemblage.)
+- Each line on a metamorphic phase diagram marks where a mineral melts. (Most lines mark solid-state reactions, along which two assemblages have equal Gibbs free energy.)
+- A rock in the amphibolite facies must be an amphibolite. (A facies is a P-T region named after the assemblage that forms in metabasalt; a mudrock in the same facies becomes a schist with minerals such as garnet or kyanite.)
+- A reaction runs to completion as soon as a boundary is crossed. (Reactions need activation energy, time and often fluid, so rocks can overstep a boundary or keep relic minerals.)
+
 ## Questions
 
 ```yaml

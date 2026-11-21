@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Continental collision produces crustal thickening and high-pressure metamorphism. The collision zone records obduction of mantle material and emplacement of oceanic and metamorphic rocks. Isostatic adjustment causes slow exhumation and continued erosion of thickened crust over millions of years.
 
+## How It's Best Learned
+Draw India and Eurasia twice: first with an ocean basin and a subducting slab, then after closure, with stacked thrust sheets, an ophiolite slice and a deep crustal root. Then put numbers on the iceberg idea. With crust at 2.7 g/cm³ and mantle at 3.3 g/cm³, each kilometer of extra elevation needs about 4.5 km of root (2.7 ÷ 0.6), so a 4.5 km plateau needs a root of about 20 km.
+
+## Common Misconceptions
+- In a collision, one continent dives deep into the mantle the way oceanic plates do. (Continental crust is too buoyant to sink far, so the crust shortens, folds and stacks into thrust sheets instead.)
+- Mountains are held up only by the rock under them being strong. (A thick, low-density crustal root floating on denser mantle supports most of the height of a large range or plateau.)
+- Once collision stops, the mountains wear down quickly. (As erosion removes rock from the top, the buoyant root rises, so the range lowers slowly over tens to hundreds of millions of years.)
+- Ophiolites in a mountain belt are squeezed pieces of continental crust. (Ophiolites are slices of oceanic crust and upper mantle thrust onto the continent, and they mark where an ocean basin closed.)
+
 ## Questions
 
 ```yaml

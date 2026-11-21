@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Magma viscosity is controlled primarily by silica content, temperature, and dissolved volatile concentration. Higher silica content produces more viscous (andesitic to rhyolitic) magmas that generate explosive eruptions, while lower silica (basaltic) magmas are fluid and produce effusive eruptions. This composition-behavior relationship explains observed volcanic phenomena.
 
+## How It's Best Learned
+Pour water, cooking oil and honey down a tilted board and time each, then warm the honey and repeat to see temperature's effect. Match each fluid to a magma type. Then draw linked SiO₄ tetrahedra for a low-silica and a high-silica melt, and show where a water molecule breaks one Si–O–Si bridge into two Si–OH ends.
+
+## Common Misconceptions
+- Dissolved water makes magma thicker. (Dissolved water breaks Si–O–Si bridges and lowers viscosity; the danger comes when it leaves solution as gas during ascent.)
+- Basaltic volcanoes erupt gently because basalt contains no gas. (Basalt can carry substantial volatiles, but its low viscosity lets bubbles escape before pressure builds.)
+- The hottest magma produces the most violent eruptions. (Hot basaltic magma is the least viscous and usually erupts effusively; cooler, silica-rich magma is the most explosive.)
+- A more viscous magma is also a denser magma. (Viscosity is resistance to flow; rhyolite melt is less dense than basalt melt but far more viscous.)
+
 ## Questions
 
 ```yaml

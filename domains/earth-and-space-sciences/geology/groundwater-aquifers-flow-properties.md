@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Groundwater flows through porous and fractured rocks in response to hydraulic gradients. Aquifer properties—porosity (void fraction) and permeability (flow capacity)—determine water availability and flow rates. Groundwater chemistry reflects rock composition and residence time, affecting suitability for human consumption.
 
+## How It's Best Learned
+Fill three clear tubes with gravel, sand and clay, pour the same volume of water into each, and time the drainage: the clay holds water but passes almost none. Then work Darcy's law. With K = 10 m/day, a gradient of 0.01 and A = 100 m², Q = 10 m³/day. Dividing the flux (K × gradient = 0.1 m/day) by a porosity of 0.3 gives a pore-water speed of about 0.33 m/day.
+
+## Common Misconceptions
+- Groundwater collects in underground rivers and lakes. (Most groundwater fills small pores and fractures in sediment and rock; open caves with flowing water occur mainly in limestone karst.)
+- The higher a rock's porosity, the better the aquifer. (Clay can have higher porosity than sand but very low permeability, so it yields little water to a well.)
+- Groundwater flows downhill in the direction the land slopes. (It flows from high to low hydraulic head, which combines elevation and pressure; the water table often follows topography, but water in a confined aquifer can flow upward.)
+- Groundwater moves fast enough that pollution flushes out in a few years. (Typical speeds are centimeters to meters per day, so contamination can persist for decades.)
+
 ## Questions
 
 ```yaml

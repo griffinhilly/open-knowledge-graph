@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Metamorphic rock textures—foliation, banding, porphyroblast growth, and grain-size variation—reflect the stress regime and deformation history during metamorphism. Microstructural features such as pressure shadows, strain patterns, and mineral zoning record the sequence of metamorphic events and cooling paths.
 
+## How It's Best Learned
+Mix paper confetti or mica flakes into a ball of putty, squash it flat, and cut it open: the flakes now lie roughly perpendicular to the squeeze, a model foliation. Next, compare photos of slate, schist and gneiss at the same scale. Then sketch two garnets, one with straight inclusion trails continuous with the matrix foliation and one with spiral trails, and state the growth timing each implies.
+
+## Common Misconceptions
+- Foliation forms from the weight of the rock above. (Burial pressure that is equal in all directions gives minerals no preferred orientation; foliation needs directed stress.)
+- Foliation and bedding are the same layering. (Bedding is the original depositional layering; slaty cleavage often cuts across it at an angle, especially near fold hinges.)
+- The bands in a gneiss are the original sedimentary layers. (Gneissic banding mostly forms by metamorphic segregation of light and dark minerals, though in some gneisses it partly follows older layering.)
+- Porphyroblasts are large crystals left over from the original rock. (Porphyroblasts grow during metamorphism; large surviving grains from the parent rock are relics, not porphyroblasts.)
+
 ## Questions
 
 ```yaml
