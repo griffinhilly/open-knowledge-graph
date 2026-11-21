@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Methane (CH4) is a potent greenhouse gas with ~25-30x the global warming potential of CO2 on a 100-year horizon. Paleoclimate CH4 sources include wetlands, thermohaline circulation changes (ocean methane), and permafrost thaw. Ice-core CH4 records show strong variability linked to monsoon intensity (wetland area) and termination phases (outgassing); understanding paleoclimate CH4 cycles is crucial for predicting future methane feedback.
 
+## How It's Best Learned
+Use a one-box budget, dC/dt = E − C/τ, with a lifetime τ of about a decade. A step rise in emissions E moves the concentration most of the way to its new level within about three lifetimes, roughly 30 years, which matches the decades-long methane jumps at Dansgaard-Oeschger warmings. Then compare Greenland and Antarctic methane records to see how the gap between them helps locate sources.
+
+## Common Misconceptions
+- Methane hydrates drove the rapid methane jumps recorded in glacial ice cores. (Isotope measurements on ice-core methane point mainly to wetland sources rather than large releases from marine hydrates.)
+- Because methane is well mixed, ice cores cannot tell where it came from. (A small concentration difference between Greenland and Antarctic ice, together with isotopes, helps separate northern sources from tropical ones.)
+- Changes in ice-core methane reflect emissions alone. (Concentration also depends on the sink, mainly oxidation by hydroxyl radicals, which can change with climate; most studies attribute the large glacial-interglacial changes mainly to sources, but the sink's role is still debated.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Methane (CH4) is a potent greenhouse gas with ~25-30x the global warming potenti
     - "Methane is only emitted by human activities, making its total quantity smaller than CO2"
     - "The 100-year global warming potential metric underestimates CO2's warming effect"
   answer: 0
-  explanation: "The key is atmospheric lifetime. Methane is oxidized in the atmosphere in roughly 10–12 years, so a pulse of methane disappears relatively quickly. CO2, once emitted, can persist for hundreds to thousands of years. Over a 100-year horizon, methane's potency per molecule is ~25–30x higher than CO2, but its short lifetime limits cumulative warming for sustained emissions. CO2 dominates long-term climate forcing precisely because it accumulates."
+  explanation: "The key is atmospheric lifetime. Methane is oxidized in the atmosphere in roughly 10–12 years, so a pulse of methane disappears relatively quickly. CO2, once emitted, can persist for hundreds to thousands of years. Over a 100-year horizon, methane's potency per kilogram is ~25–30x higher than CO2, but its short lifetime limits cumulative warming for sustained emissions. CO2 dominates long-term climate forcing precisely because it accumulates."
 
 - question: "Ice-core records show that atmospheric methane concentrations were lower during glacial periods than during interglacials."
   type: true-false
@@ -65,7 +73,7 @@ Methane (CH4) is a potent greenhouse gas with ~25-30x the global warming potenti
 
 ## Explainer
 
-From your study of paleoclimatology, you understand that past climate changes are reconstructed from natural archives like ice cores, sediments, and tree rings. From the carbon cycle in paleoclimate contexts, you know that carbon moves between atmosphere, ocean, land, and lithosphere on timescales ranging from years to millions of years, and that shifts in these reservoirs drive changes in atmospheric greenhouse gas concentrations. **Methane** (CH₄) is the second most important greenhouse gas after CO₂, and although its atmospheric concentration is far lower (~800 ppb preindustrial vs. ~280 ppm for CO₂), its molecule-for-molecule warming effect is roughly **25–30 times stronger** than CO₂ over a 100-year period. This potency makes methane a critical amplifier of climate change — both past and future.
+From your study of paleoclimatology, you understand that past climate changes are reconstructed from natural archives like ice cores, sediments, and tree rings. From the carbon cycle in paleoclimate contexts, you know that carbon moves between atmosphere, ocean, land, and lithosphere on timescales ranging from years to millions of years, and that shifts in these reservoirs drive changes in atmospheric greenhouse gas concentrations. **Methane** (CH₄) is the second most important greenhouse gas after CO₂, and although its atmospheric concentration is far lower (~730 ppb preindustrial vs. ~280 ppm for CO₂), its warming effect per kilogram is roughly **25–30 times stronger** than CO₂'s over a 100-year period. This potency makes methane a critical amplifier of climate change — both past and future.
 
 The best direct record of past atmospheric methane comes from **ice cores**. Air bubbles trapped in Antarctic and Greenland ice preserve samples of ancient atmosphere stretching back 800,000 years. These records reveal that methane concentrations oscillated dramatically between glacial periods (~350 ppb) and interglacials (~700 ppb), closely tracking — but not identical to — the CO₂ and temperature cycles. The tight correlation suggests methane is both a responder to and an amplifier of climate change. But where does this methane come from, and what drives its variability?
 

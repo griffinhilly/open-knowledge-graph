@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Anthropogenic sulfate, nitrate, and organic aerosols from fossil fuel combustion and biomass burning reflect solar radiation (direct effect, negative forcing) and modify cloud properties (indirect effect). Aerosol forcing is approximately -0.5 to -1.5 W/m², partially offsetting greenhouse gas warming. This aerosol masking effect means that removing aerosol pollution (a health priority) would accelerate warming. Aerosol forcing is spatially heterogeneous and produces regional climate impacts distinct from greenhouse gas forcing.
 
+## How It's Best Learned
+Build a simplified forcing table with a greenhouse-gas row (+3.1 W/m²) and an aerosol row (−0.5 to −1.5 W/m²). The net ranges from 1.6 to 2.6 W/m², so the same observed warming implies very different climate sensitivities. Then compare a map of aerosol optical depth with one of CO₂ concentration to see patchy versus well-mixed forcing.
+
+## Common Misconceptions
+- All aerosols cool the climate. (Black carbon absorbs sunlight and warms, especially when it darkens snow and ice; the combined effect of anthropogenic aerosols is still net cooling.)
+- Aerosol cooling cancels greenhouse warming evenly, so it just makes global warming smaller. (Aerosol forcing is concentrated near its sources, mostly in the Northern Hemisphere, so it also shifts temperature gradients, monsoons and rainfall belts.)
+- Cutting aerosol emissions would unmask warming slowly, over decades, the way CO₂ builds up. (Aerosols leave the air within days to weeks, so their forcing drops soon after emissions fall; the temperature response then follows over years as the ocean adjusts.)
+
 ## Questions
 
 ```yaml

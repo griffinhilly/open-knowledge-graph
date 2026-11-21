@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Over geological timescales (millions of years), atmospheric CO₂ is regulated by the silicate weathering cycle: CO₂ dissolves in rain to weather silicate rocks, the weathering products are transported to the ocean where they precipitate as carbonates, and subduction returns carbon to the mantle. This cycle operates on million-year timescales and is sensitive to tectonics, climate, and erosion rates, explaining CO₂ variations over deep time and climate stability.
 
+## How It's Best Learned
+Balance the reactions step by step. Silicate weathering: CaSiO₃ + 2CO₂ + H₂O → Ca²⁺ + 2HCO₃⁻ + SiO₂. Carbonate formation in the ocean: Ca²⁺ + 2HCO₃⁻ → CaCO₃ + CO₂ + H₂O. Net: CaSiO₃ + CO₂ → CaCO₃ + SiO₂. Repeat with limestone (CaCO₃ + CO₂ + H₂O → Ca²⁺ + 2HCO₃⁻) and see that its net effect is zero. Then draw the temperature–weathering–CO₂ loop and confirm its sign is negative.
+
+## Common Misconceptions
+- Weathering any rock, including limestone, draws down CO₂ over the long term. (Carbonate weathering takes up one CO₂, but forming carbonate in the ocean releases it again, so silicate weathering is what removes CO₂ on million-year timescales.)
+- Shell building in the ocean is the step that pulls CO₂ out of the air. (Precipitating CaCO₃ releases CO₂; the net drawdown comes from silicate weathering, which consumed two CO₂ for each calcium ion delivered to the sea.)
+- The weathering thermostat keeps Earth's climate steady. (It acts over hundreds of thousands to millions of years, far too slowly to prevent ice ages, hothouse intervals or present-day warming.)
+
 ## Questions
 
 ```yaml

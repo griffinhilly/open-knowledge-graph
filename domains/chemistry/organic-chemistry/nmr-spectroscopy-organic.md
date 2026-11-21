@@ -38,6 +38,15 @@ status: validated
 ## Core Idea
 ¹H NMR measures proton environments: chemical shifts (0–10 ppm) reflect the electronic environment; integration shows the relative number of protons; multiplicity (singlet, doublet, etc.) results from coupling to neighboring protons. ¹³C NMR directly observes carbon atoms; offsets reflect carbon environment. 2D techniques (COSY, HSQC, HMBC) correlate nuclei across bonds. NMR is the most powerful routine tool for determining connectivity and confirming molecular structure.
 
+## How It's Best Learned
+Read every ¹H spectrum in a fixed order: count the signals, then read each one's shift, integration and splitting. Ethyl acetate is a good first case, with a 3H singlet, a 2H quartet and a 3H triplet. Assign each signal, then confirm that the quartet and triplet belong to the CH₂ and CH₃ of the ethyl group on adjacent carbons.
+
+## Common Misconceptions
+- Integration gives the exact number of hydrogens in each signal. (Integration gives ratios. A molecular formula or another known count converts the ratio into actual numbers.)
+- A signal with n peaks has n neighboring protons. (By the n+1 rule, n equivalent neighbors give n+1 lines, so a triplet means two neighbors.)
+- The three hydrogens of a CH₃ group split one another. (Chemically equivalent protons do not split each other's signal. Splitting comes from non-equivalent neighbors.)
+- Peak heights in a routine ¹³C spectrum show how many carbons each signal represents. (In routine decoupled ¹³C spectra, intensity also depends on relaxation and NOE effects, so peak size is not a reliable carbon count.)
+
 ## Questions
 
 ```yaml
@@ -70,6 +79,6 @@ Chemical shift (in ppm, measured relative to the reference compound TMS at 0 ppm
 
 Integration gives the relative number of protons producing each signal. If one signal integrates as 3 and another as 2, the actual proton counts are in a 3:2 ratio — say, a CH₃ and a CH₂. Integration does not give absolute counts; you need some independent information (like molecular formula from mass spectrometry) to convert ratios to absolute numbers. If the molecular formula tells you there are 5 protons total and you see a 3:2 ratio, you know the signals represent 3H and 2H.
 
-Multiplicity arises from spin–spin coupling (J-coupling): the magnetic moment of nearby protons slightly perturbs the magnetic field experienced by the proton you are observing. Under the first-order approximation (n+1 rule), a proton with n equivalent neighboring protons shows n+1 lines. A singlet (1 line) means no neighboring protons; a doublet (2 lines) means 1 neighbor; a triplet means 2; a quartet means 3; and so on. Crucially, coupling is mutual: if proton A splits proton B into a quartet, then proton B splits proton A into a quartet as well, with the same coupling constant J. Reading multiplicities across the spectrum lets you piece together which carbons are adjacent, effectively tracing the molecular skeleton.
+Multiplicity arises from spin–spin coupling (J-coupling): the magnetic moment of nearby protons slightly perturbs the magnetic field experienced by the proton you are observing. Under the first-order approximation (n+1 rule), a proton with n equivalent neighboring protons shows n+1 lines. A singlet (1 line) means no neighboring protons; a doublet (2 lines) means 1 neighbor; a triplet means 2; a quartet means 3; and so on. Coupling is mutual: if proton A splits proton B, then proton B also splits proton A, with the same coupling constant J. The two multiplicities can differ, because each depends on how many neighbors that proton has; in an ethyl group the CH₂ is a quartet and the CH₃ a triplet. Reading multiplicities across the spectrum lets you piece together which carbons are adjacent, effectively tracing the molecular skeleton.
 
 ¹³C NMR complements ¹H NMR by showing the carbon framework directly. Because ¹³C is only 1.1% naturally abundant, sensitivity is lower, but modern techniques compensate. ¹³C spectra are usually broad-band decoupled, showing a single peak per unique carbon with no splitting. 2D techniques like COSY (which maps H–H coupling) and HSQC (which correlates each ¹H to the ¹³C it is directly attached to) extend these ideas to resolve overlapping signals and confirm assignments in complex molecules. Together, ¹H NMR, ¹³C NMR, and 2D methods form a complete toolkit that can determine the structure of most small organic molecules without X-ray crystallography.

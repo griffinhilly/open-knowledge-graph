@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 CO₂ solubility in seawater decreases with temperature and increases with pressure and alkalinity, controlling how much atmospheric CO₂ dissolves at the surface. Ocean circulation then transports dissolved inorganic carbon into the deep, creating a large storage reservoir. The solubility pump and circulation patterns determine the ocean's capacity to absorb atmospheric CO₂ and sequester it for centuries to millennia.
 
+## How It's Best Learned
+Use a map of the air–sea CO₂ partial-pressure difference to find where the ocean takes up and releases CO₂, then overlay the main deep-water formation regions. Next, work the buffering reaction CO₂ + CO₃²⁻ + H₂O → 2HCO₃⁻ and track how each increment of uptake uses up carbonate ion. This links the solubility pump to the ocean's declining uptake efficiency.
+
+## Common Misconceptions
+- Most of the carbon in seawater is dissolved CO₂ gas. (About 99% of dissolved inorganic carbon is bicarbonate and carbonate ions, which is why the ocean holds far more carbon than gas solubility alone would allow.)
+- Surface water comes into equilibrium with atmospheric CO₂ within days. (Because the carbonate system must also adjust, CO₂ equilibration of the mixed layer takes on the order of a year, so water can sink before it has fully equilibrated.)
+- The ocean absorbs anthropogenic CO₂ mainly through the biological pump. (The extra uptake is driven mainly by rising atmospheric CO₂, which raises the air–sea partial-pressure difference; the biological pump moves large amounts of carbon but is thought to have changed comparatively little.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ CO₂ solubility in seawater decreases with temperature and increases with press
     - "Atmospheric CO₂ would be unaffected, because ocean chemistry controls CO₂ levels, not circulation"
     - "Atmospheric CO₂ would decrease, because slower circulation means carbon stays near the surface longer and re-releases to the atmosphere"
   answer: 1
-  explanation: "The solubility pump works by having cold, CO₂-saturated surface water sink into the deep ocean, physically removing carbon from contact with the atmosphere. If deep water formation slows, less CO₂-rich water descends, the deep-ocean carbon reservoir fills more slowly, and more CO₂ remains in the atmosphere. Paleoclimate records support this: glacial periods with stronger ventilation of deep Southern Ocean waters corresponded to lower atmospheric CO₂ than interglacials. A weakened thermohaline circulation would reduce this carbon sink."
+  explanation: "The solubility pump works by having cold, CO₂-saturated surface water sink into the deep ocean, physically removing carbon from contact with the atmosphere. If deep water formation slows, less CO₂-rich water descends, the deep-ocean carbon reservoir fills more slowly, and more CO₂ remains in the atmosphere. A weakened thermohaline circulation would reduce this carbon sink."
 
 - question: "Why do high-latitude oceans tend to absorb CO₂ from the atmosphere while tropical oceans tend to release it?"
   type: multiple-choice
@@ -59,11 +67,11 @@ CO₂ solubility in seawater decreases with temperature and increases with press
 - question: "As the ocean absorbs more anthropogenic CO₂, its capacity to absorb additional CO₂ in the future increases, because more carbonate chemistry is available to buffer the incoming gas."
   type: true-false
   answer: false
-  explanation: "This reverses the reality. When CO₂ dissolves in seawater, it reacts with carbonate ions (CO₃²⁻) to form bicarbonate (HCO₃⁻), consuming carbonate and reducing alkalinity. As carbonate ion concentrations fall, the ocean's buffering capacity decreases — each additional mole of CO₂ acidifies the ocean more and is absorbed less efficiently. This is a positive feedback on atmospheric CO₂: as humans emit more CO₂, the ocean becomes progressively less able to absorb the next increment, so a larger fraction stays in the atmosphere. The fraction of annual emissions absorbed by the ocean is expected to decline over time."
+  explanation: "This reverses the reality. When CO₂ dissolves in seawater, it reacts with carbonate ions (CO₃²⁻) to form bicarbonate (HCO₃⁻), consuming carbonate ions. As carbonate ion concentrations fall, the ocean's buffering capacity decreases — each additional mole of CO₂ acidifies the ocean more and is absorbed less efficiently. This is a positive feedback on atmospheric CO₂: as humans emit more CO₂, the ocean becomes progressively less able to absorb the next increment, so a larger fraction stays in the atmosphere. The fraction of annual emissions absorbed by the ocean is expected to decline over time."
 
 - question: "Explain why the ocean's capacity to absorb anthropogenic CO₂ is expected to decline over time, even setting aside the effect of rising ocean temperatures."
   type: short-answer
-  answer: "When CO₂ dissolves in seawater, it reacts with carbonate ions (CO₃²⁻) to form bicarbonate (HCO₃⁻). This reaction consumes carbonate ions, reducing the ocean's alkalinity and buffering capacity. As carbonate ion concentrations fall, the thermodynamic resistance to further CO₂ uptake increases — each additional molecule of CO₂ encounters less buffering and drives the equilibrium further toward atmospheric retention. The Revelle factor quantifies this: a high Revelle factor means the ocean must change its dissolved CO₂ concentration a lot for a given atmospheric change, indicating reduced uptake efficiency."
+  answer: "When CO₂ dissolves in seawater, it reacts with carbonate ions (CO₃²⁻) to form bicarbonate (HCO₃⁻). This reaction consumes carbonate ions, reducing the ocean's buffering capacity. As carbonate ion concentrations fall, the thermodynamic resistance to further CO₂ uptake increases — each additional molecule of CO₂ encounters less buffering and drives the equilibrium further toward atmospheric retention. The Revelle factor quantifies this: a high Revelle factor means the ocean's dissolved inorganic carbon changes only a little for a given atmospheric change, indicating reduced uptake efficiency."
   explanation: "This is distinct from the temperature effect (warmer water holds less CO₂) but acts in the same direction. Both effects together — reduced solubility from warming and reduced buffering from acidification — mean the ocean's current role as absorbing ~25% of annual emissions will likely decline as atmospheric CO₂ rises. This creates a self-amplifying dynamic: more CO₂ in the atmosphere makes the ocean absorb proportionally less, leaving even more CO₂ in the atmosphere."
 ```
 

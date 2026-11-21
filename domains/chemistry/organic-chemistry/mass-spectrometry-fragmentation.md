@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Mass spectrometry ionizes molecules and measures mass/charge (m/z) of resulting ions and fragments. The molecular ion peak (M⁺) gives the molecular weight; the base peak is the most abundant fragment. Fragmentation patterns are characteristic: α-cleavage (loss of atoms adjacent to heteroatoms), loss of small molecules (H₂O, CO), and rearrangements (McLafferty). MS used alongside IR and NMR determines molecular formula and functional groups.
 
+## How It's Best Learned
+Read each spectrum from the molecular ion down, writing every major fragment as a neutral loss: M − 15 (CH₃), M − 18 (H₂O), M − 28 (CO or C₂H₄). Then predict a known compound before looking at its spectrum. For 2-pentanone (M = 86), α-cleavage gives acylium ions at m/z 43 and 71, and McLafferty loss of ethylene gives m/z 58.
+
+## Common Misconceptions
+- The base peak is the molecular ion. (The base peak is the most abundant ion, often a stable fragment. The molecular ion can be weak or even absent.)
+- The neutral pieces lost in fragmentation show up as peaks too. (Only charged ions reach the detector. A neutral loss is seen only as the mass gap between M⁺ and the fragment.)
+- Every fragment comes from a single bond breaking. (Rearrangements also occur. In the McLafferty rearrangement a γ-hydrogen moves to the carbonyl oxygen as the α–β bond breaks, expelling a neutral alkene.)
+
 ## Questions
 
 ```yaml

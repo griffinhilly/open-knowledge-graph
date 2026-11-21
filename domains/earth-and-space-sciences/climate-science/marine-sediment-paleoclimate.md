@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Marine sediments preserve climate signals through microfossil assemblages (foraminifera, ostracods, diatoms), isotopic ratios (δ¹⁸O, δ¹³C), sediment grain size, and geochemistry. Benthic foraminifera δ¹⁸O is a primary record of glacial-interglacial cycles and combines ice-volume and temperature signals. Planktonic records reflect surface ocean conditions. The long continuous records (millions of years) make marine sediments essential for understanding climate on orbital and longer timescales.
 
+## How It's Best Learned
+Split a glacial-interglacial benthic δ¹⁸O change into its parts. If the total shift is about 1.8‰ and ice growth explains about 1.0‰, the remaining 0.8‰ at roughly 0.25‰ per °C implies about 3°C of deep-water cooling. Then check that estimate against a Mg/Ca temperature record from the same core.
+
+## Common Misconceptions
+- Each centimeter of marine sediment records about a year. (Open-ocean sediment often accumulates a few centimeters per thousand years, and burrowing animals mix the layers, so resolution is often centuries or more.)
+- Depth in a core converts to age at a constant rate. (Accumulation rates change, so age models rely on tie points such as radiocarbon dates, magnetic reversals, ash layers and orbital tuning.)
+- Foraminifera shells are preserved wherever they fall. (Below the carbonate compensation depth calcite dissolves, and partial dissolution above it can bias species counts and shell chemistry.)
+
 ## Questions
 
 ```yaml

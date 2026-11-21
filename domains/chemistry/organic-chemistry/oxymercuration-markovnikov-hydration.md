@@ -21,7 +21,16 @@ status: validated
 # Oxymercuration: Markovnikov Hydration of Alkenes
 
 ## Core Idea
-Oxymercuration uses Hg(OAc)₂ to add water to alkenes in a Markovnikov fashion, with subsequent NaBH₄ reduction converting the C-HgOAc intermediate to C-H. The reaction proceeds via a mercurinium ion intermediate that is attacked by water, followed by carbocation rearrangement if needed. This method avoids carbocation rearrangement better than simple acid-catalyzed hydration.
+Oxymercuration uses Hg(OAc)₂ to add water to alkenes in a Markovnikov fashion, with subsequent NaBH₄ reduction converting the C-HgOAc intermediate to C-H. The reaction proceeds via a mercurinium ion intermediate that is attacked by water. This method avoids carbocation rearrangement better than simple acid-catalyzed hydration.
+
+## How It's Best Learned
+Hydrate 3,3-dimethyl-1-butene two ways side by side. Acid-catalyzed hydration passes through a secondary carbocation that undergoes a methyl shift, giving 2,3-dimethyl-2-butanol. Oxymercuration-demercuration passes through the bridged mercurinium ion and gives 3,3-dimethyl-2-butanol with the skeleton intact. Draw the mercurinium ion with the larger partial positive charge marked on the more substituted carbon.
+
+## Common Misconceptions
+- Oxymercuration and acid-catalyzed hydration always give the same alcohol. (Both follow Markovnikov regiochemistry, but acid-catalyzed hydration can rearrange through a free carbocation, while oxymercuration keeps the original skeleton.)
+- Water attacks the less hindered carbon of the mercurinium ion. (Water attacks the more substituted carbon, which carries more of the partial positive charge. Electronic factors outweigh steric hindrance here.)
+- The NaBH₄ step decides where the OH ends up. (The OH position is set when water opens the mercurinium ion. Demercuration only replaces the C–HgOAc bond with C–H.)
+- Oxymercuration gives anti-Markovnikov alcohols, like hydroboration. (Oxymercuration puts OH on the more substituted carbon. Hydroboration-oxidation is the method that puts OH on the less substituted carbon.)
 
 ## Questions
 
@@ -34,7 +43,7 @@ Oxymercuration uses Hg(OAc)₂ to add water to alkenes in a Markovnikov fashion,
     - "Oxymercuration-demercuration, but only if the substrate has no substituents near the double bond"
     - "Hydroboration-oxidation, because it also gives Markovnikov products and avoids rearrangement"
   answer: 1
-  explanation: "Oxymercuration proceeds through a mercurinium ion — a three-membered ring where mercury bridges both carbons and distributes the positive charge, so no discrete carbocation ever forms. Because there is no carbenyl center to migrate to, rearrangements cannot occur. Acid-catalyzed hydration (option A) forms a true carbocation that rearranges readily. Hydroboration-oxidation (option D) avoids rearrangement but gives anti-Markovnikov regiochemistry, placing OH on the less substituted carbon."
+  explanation: "Oxymercuration proceeds through a mercurinium ion — a three-membered ring where mercury bridges both carbons and distributes the positive charge, so no discrete carbocation ever forms. Because there is no carbocation center to migrate to, rearrangements cannot occur. Acid-catalyzed hydration (option A) forms a true carbocation that rearranges readily. Hydroboration-oxidation (option D) avoids rearrangement but gives anti-Markovnikov regiochemistry, placing OH on the less substituted carbon."
 
 - question: "In the oxymercuration step, water attacks the more substituted carbon of the mercurinium ion. What is the best explanation for this regioselectivity?"
   type: multiple-choice
@@ -54,11 +63,11 @@ Oxymercuration uses Hg(OAc)₂ to add water to alkenes in a Markovnikov fashion,
 - question: "The mercurinium ion intermediate in oxymercuration is equivalent to a classical carbocation because both carry a formal positive charge on carbon."
   type: true-false
   answer: false
-  explanation: "This is a critical distinction. In a classical carbocation, a single sp²-hybridized carbon bears the full positive charge and is highly susceptible to rearrangement (1,2-hydride or alkyl shifts). In the mercurinium ion, the positive charge is delocalized across a three-membered ring involving mercury — neither carbon carries a full positive charge. Because there is no carbenyl center, the driving force for rearrangement is absent. The bridging by mercury is precisely what makes oxymercuration synthetically useful for substrates that would rearrange under carbocation conditions."
+  explanation: "This is a critical distinction. In a classical carbocation, a single sp²-hybridized carbon bears the full positive charge and is highly susceptible to rearrangement (1,2-hydride or alkyl shifts). In the mercurinium ion, the positive charge is delocalized across a three-membered ring involving mercury — neither carbon carries a full positive charge. Because there is no carbocation center, the driving force for rearrangement is absent. The bridging by mercury is precisely what makes oxymercuration synthetically useful for substrates that would rearrange under carbocation conditions."
 
 - question: "Explain why the mercurinium ion intermediate prevents carbocation rearrangement, and identify the step in the overall oxymercuration-demercuration sequence where regioselectivity is established."
   type: short-answer
-  answer: "Carbocation rearrangements occur because a 1,2-hydride or alkyl shift can convert a less stable carbocation into a more stable one — the driving force is stabilization of the cationic center. In a mercurinium ion, the positive charge is spread across the bridged three-membered ring (C–Hg–C) rather than concentrated on a single carbon, so there is no empty p-orbital to receive a migrating group. Without a true carbenyl center, the electronic driving force for rearrangement is absent. Regioselectivity is established in the second step when water (the nucleophile) attacks the mercurinium ion: it preferentially attacks the more substituted carbon because that carbon bears more of the partial positive character."
+  answer: "Carbocation rearrangements occur because a 1,2-hydride or alkyl shift can convert a less stable carbocation into a more stable one — the driving force is stabilization of the cationic center. In a mercurinium ion, the positive charge is spread across the bridged three-membered ring (C–Hg–C) rather than concentrated on a single carbon, so there is no empty p-orbital to receive a migrating group. Without a true carbocation center, the electronic driving force for rearrangement is absent. Regioselectivity is established in the second step when water (the nucleophile) attacks the mercurinium ion: it preferentially attacks the more substituted carbon because that carbon bears more of the partial positive character."
   explanation: "The demercuration step (NaBH₄ reduction of C–HgOAc to C–H) occurs after regioselectivity is already set. It replaces the mercury group with hydrogen but does not change which carbon bears the oxygen. Understanding that selectivity is established at the nucleophilic attack step — not during the demercuration — is key to predicting products."
 ```
 

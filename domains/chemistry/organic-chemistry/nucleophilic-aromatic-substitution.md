@@ -19,7 +19,16 @@ status: validated
 # Nucleophilic Aromatic Substitution (SNAr)
 
 ## Core Idea
-Nucleophilic aromatic substitution (SNAr) replaces a halogen or other leaving group on an aromatic ring with a nucleophile. This reaction is enhanced by electron-withdrawing groups (especially nitro groups) in the ortho/para positions relative to the leaving group. The mechanism involves formation of a Meisenheimer complex (anionic intermediate) with a tetrahedral carbon. SNAr competes with SN2 for haloaromatics; very activated rings (polycyano or polynitro) undergo SNAr readily.
+Nucleophilic aromatic substitution (SNAr) replaces a halogen or other leaving group on an aromatic ring with a nucleophile. This reaction is enhanced by electron-withdrawing groups (especially nitro groups) in the ortho/para positions relative to the leaving group. The mechanism involves formation of a Meisenheimer complex (anionic intermediate) with a tetrahedral carbon. Very activated rings (polycyano or polynitro) undergo SNAr readily.
+
+## How It's Best Learned
+Draw the Meisenheimer complex for methoxide adding to 1-chloro-2,4-dinitrobenzene, and push the negative charge through each resonance form until it reaches the nitro oxygens. Repeat with 1-chloro-3,5-dinitrobenzene and notice that no form puts the charge on a nitro-bearing carbon. Then mark the rate-determining addition step on an energy diagram to see why aryl fluorides react well.
+
+## Common Misconceptions
+- SNAr is a one-step displacement like SN2. (SNAr takes two steps: addition forms the Meisenheimer complex, then the leaving group departs and aromaticity returns.)
+- An electron-withdrawing group activates the ring equally wherever it sits. (A group ortho or para to the leaving group can take the negative charge by resonance. A meta group withdraws only inductively and helps much less.)
+- Fluoride is a poor leaving group, so aryl fluorides react slowest in SNAr. (Addition is the rate-determining step, and fluorine's electronegativity speeds it, so aryl fluorides react fastest among the aryl halides.)
+- Groups that activate a ring for EAS also activate it for SNAr. (The demands are opposite. Electron-donating groups help EAS but slow SNAr, which needs an electron-poor ring.)
 
 ## Questions
 
@@ -32,13 +41,13 @@ Nucleophilic aromatic substitution (SNAr) replaces a halogen or other leaving gr
     - "Both react at the same rate because both have two nitro groups withdrawing electron density"
     - "3,5-dinitrochlorobenzene, because nitro groups in the meta position activate the ring toward nucleophilic attack"
   answer: 1
-  explanation: "SNAr reactivity depends on stabilization of the Meisenheimer complex, the anionic intermediate where the nucleophile has added but the leaving group has not yet departed. The negative charge that develops in the ring must be delocalized somewhere — and only ortho/para electron-withdrawing groups (like nitro groups) are positioned to accept that charge via resonance into their own structures. Meta nitro groups withdraw electrons inductively but cannot participate in resonance delocalization of the Meisenheimer intermediate, so they provide far less stabilization. Ortho/para substitution is a strict mechanistic requirement, not just a preference."
+  explanation: "SNAr reactivity depends on stabilization of the Meisenheimer complex, the anionic intermediate where the nucleophile has added but the leaving group has not yet departed. The negative charge that develops in the ring must be delocalized somewhere — and only ortho/para electron-withdrawing groups (like nitro groups) are positioned to accept that charge via resonance into their own structures. Meta nitro groups withdraw electrons inductively but cannot participate in resonance delocalization of the Meisenheimer intermediate, so they provide far less stabilization."
 
 - question: "In SNAr reactions, fluorine is the best leaving group, even though fluorine is the worst leaving group in SN2 reactions. What best explains this reversal?"
   type: multiple-choice
   options:
     - "Fluorine is a stronger base than other halogens, making it a better nucleophile in the elimination step"
-    - "Fluorine's high electronegativity stabilizes the Meisenheimer complex (the rate-determining intermediate), making the addition step faster even though fluorine is hard to expel"
+    - "Fluorine's high electronegativity stabilizes the Meisenheimer complex (formed in the rate-determining step), making the addition step faster even though fluorine is hard to expel"
     - "The C–F bond is the longest of the carbon-halogen bonds, making it easier to break in the aromatic context"
     - "Fluorine's small size prevents steric clash with the incoming nucleophile, increasing reaction rate"
   answer: 1

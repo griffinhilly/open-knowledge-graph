@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Line-by-line radiative transfer computes the absorption and emission of radiation by resolving the spectral absorption lines of atmospheric gases at high spectral resolution. This approach is computationally intensive but provides the most accurate calculation of radiative fluxes and forcings, serving as a benchmark for validating faster parameterized schemes used in climate models.
 
+## How It's Best Learned
+Work a two-point toy band. Give one spectral point an absorption coefficient k = 10 and another k = 0.1 per unit path, with a path length of 1. The true band transmission is the average of exp(−10) and exp(−0.1), about 0.45; using the mean k of 5.05 gives exp(−5.05), about 0.006. Then plot one CO₂ line at surface pressure and at 200 hPa to see pressure broadening.
+
+## Common Misconceptions
+- Because line-by-line models resolve every line, their results carry no meaningful uncertainty. (They inherit errors from line parameters, line shapes in the far wings, the water vapor continuum, and the input temperature and gas profiles.)
+- A spectral line's width is a fixed property of the molecule. (Width depends on pressure and temperature; collisions broaden lines in the dense lower atmosphere, while Doppler broadening dominates high up where pressure is low.)
+- Averaging absorption coefficients across a band gives the right band transmission. (Transmission depends exponentially on absorption, so the transmission of the average coefficient differs from the average transmission, and band averaging this way overstates absorption.)
+
 ## Questions
 
 ```yaml

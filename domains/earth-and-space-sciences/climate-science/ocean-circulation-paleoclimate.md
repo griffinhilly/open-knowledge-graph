@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 The Atlantic Meridional Overturning Circulation (AMOC) transports heat northward; its strength controls regional climate and modulates global mean temperature. Paleoclimate records show AMOC variations linked to freshwater forcing (meltwater, precipitation), ice-sheet discharge, and internal variability. Changes in AMOC during D-O cycles and Heinrich events demonstrate ocean circulation's role in abrupt climate change.
 
+## How It's Best Learned
+Put Greenland and Antarctic ice-core temperature records on a common age scale for the last glacial period and mark the Heinrich layers from North Atlantic cores. Then test the thermal bipolar seesaw: smooth an inverted copy of the Greenland record with a time constant of about a thousand years and compare the result with the Antarctic curve.
+
+## Common Misconceptions
+- An AMOC collapse cools the whole planet sharply. (It mainly redistributes heat: the North Atlantic region cools while parts of the Southern Hemisphere warm, so the global mean change is much smaller than the regional ones.)
+- Heinrich events and Dansgaard-Oeschger events are the same thing. (D-O events are the many abrupt warmings of the last glacial period; Heinrich events are a smaller number of massive iceberg discharges that occurred during some of the coldest stadials.)
+- Antarctica shows abrupt jumps that mirror Greenland's. (Antarctic changes are gradual because the Southern Ocean stores heat; Antarctica warms slowly during Greenland cold phases and starts cooling when Greenland warms.)
+- Sediment proxies measure past AMOC strength directly. (Strength is inferred from indirect tracers such as Pa/Th ratios, benthic δ¹³C and sediment grain size, each with its own complications.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Newman projections depict molecules as viewed along a C-C bond, with the front carbon at the center and the back carbon as a circle. Staggered conformations (bonds offset by 60°) are lower in energy than eclipsed conformations (bonds aligned). Newman projections are essential for visualizing stereochemical outcomes in reactions like E2, where orbital alignment matters.
 
+## How It's Best Learned
+Hold a butane model, sight down the C2–C3 bond, and turn the back carbon in 60° steps. Draw a Newman projection at each stop, label it anti, gauche or eclipsed, and sketch energy against dihedral angle. Then draw 2-bromobutane along C2–C3, put each C3 hydrogen anti to Br in turn, and see which choice gives cis-2-butene and which gives trans.
+
+## Common Misconceptions
+- All staggered conformations of a molecule have the same energy. (In ethane they do, but in butane the gauche form lies above anti because the two methyl groups are close together.)
+- A molecule stays locked in its lowest-energy conformation, and the other conformations are separate isomers. (Rotation about a C–C single bond is fast at room temperature. The molecule samples many conformations, with lower-energy ones more populated.)
+- Anti-periplanar means the H and the leaving group sit on the same face. (Anti-periplanar means a 180° dihedral angle: the two groups lie in one plane on opposite sides of the C–C bond.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The Amazon rainforest is sustained by water recycling: evapotranspiration from the forest generates moisture that precipitates inland, sustaining forest. Above a warming threshold (~3–4°C global warming), moisture recycling weakens, reduced rainfall permits savanna encroachment, further reducing evapotranspiration and completing a positive feedback toward grassland. Climate models disagree on the exact threshold and the rate of transition, but paleoclimate evidence from past dry periods supports the possibility of dieback, with catastrophic biodiversity loss and carbon cycle impacts.
 
+## How It's Best Learned
+Draw the moisture-recycling loop as a chain of five boxes running west from the Atlantic coast, where half of each box's rain is re-evaporated and falls in the next box. Start box 1 with 100 units of rain, then cut recycling in box 2 to a quarter: rainfall in every box downwind of it halves. Then compare model projections with and without CO₂ effects on plant water use.
+
+## Common Misconceptions
+- Amazon dieback is a warming problem, separate from deforestation. (Clearing, fire and warming all weaken the same moisture-recycling feedback, so land clearing can push the forest toward its threshold even without further warming.)
+- Passing the tipping point would turn the whole forest into savanna at once. (Studies generally describe a patchy, region-by-region shift that could unfold over decades or longer, and the drier, more heavily cleared southeastern Amazon is often seen as most vulnerable.)
+- Rising CO₂ will protect the forest because trees will use water more efficiently. (Higher CO₂ can improve water-use efficiency and is one reason models disagree, but the size of this effect in mature tropical forest is poorly known, so it cannot be counted on to offset drought, fire and clearing.)
+
 ## Questions
 
 ```yaml

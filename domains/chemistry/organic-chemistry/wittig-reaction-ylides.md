@@ -21,7 +21,16 @@ status: validated
 # The Wittig Reaction: Ylides and Alkene Synthesis
 
 ## Core Idea
-The Wittig reaction converts carbonyls (aldehydes, ketones) to alkenes using phosphonium ylides (R₃P⁺=C⁻R'), generated from triphenylphosphine and alkyl halides via carbanionic intermediates. The ylide attacks the carbonyl carbon; the resulting intermediate (oxaphosphetane) decomposes to release an alkene and triphenylphosphine oxide. Stabilized ylides (bearing electron-withdrawing groups) give Z-alkenes (thermodynamic); unstabilized ylides give E-alkenes (kinetic).
+The Wittig reaction converts carbonyls (aldehydes, ketones) to alkenes using phosphonium ylides (R₃P⁺=C⁻R'), generated from triphenylphosphine and alkyl halides via carbanionic intermediates. The ylide attacks the carbonyl carbon; the resulting intermediate (oxaphosphetane) decomposes to release an alkene and triphenylphosphine oxide. Stabilized ylides (bearing electron-withdrawing groups) give mainly E-alkenes (thermodynamic); unstabilized ylides give mainly Z-alkenes (kinetic).
+
+## How It's Best Learned
+Work one full sequence from start to finish. Methyl bromide and Ph₃P give the phosphonium salt, n-BuLi turns it into Ph₃P=CH₂, and the ylide converts cyclohexanone through the oxaphosphetane into methylenecyclohexane and Ph₃P=O. Then run the logic backward on target alkenes: replace the C=C with C=O on one side and decide which half should become the ylide.
+
+## Common Misconceptions
+- The ylide forms directly from the alkyl halide and a base. (Ph₃P first displaces the halide by SN2 to give a phosphonium salt. The base then removes a proton from the carbon next to phosphorus.)
+- The ylide carbon bonds to the carbonyl oxygen. (The ylide carbon bonds to the carbonyl carbon. The oxygen ends up on phosphorus as Ph₃P=O.)
+- The reaction is driven mainly by forming the new C=C bond. (The main driving force is the very strong P=O bond formed in triphenylphosphine oxide.)
+- Like an elimination, the Wittig can put the new double bond in more than one position. (The new C=C forms exactly where the C=O was, so its position is fixed.)
 
 ## Questions
 
@@ -49,7 +58,7 @@ The Wittig reaction converts carbonyls (aldehydes, ketones) to alkenes using pho
 - question: "The Wittig reaction gives complete regiochemical control over double bond placement: the new C=C appears exactly where the C=O existed in the starting carbonyl compound."
   type: true-false
   answer: true
-  explanation: "This is the most synthetically powerful feature of the Wittig reaction. The ylide's nucleophilic carbon attacks the carbonyl carbon, and the subsequent oxaphosphetane decomposition places the double bond precisely where the carbonyl was. No other alkene-forming reaction offers this level of regiochemical certainty. It is why retrosynthetic analysis of alkene targets almost always considers the Wittig disconnection: mentally replace C=C with C=O to identify the precursors."
+  explanation: "This is the most synthetically powerful feature of the Wittig reaction. The ylide's nucleophilic carbon attacks the carbonyl carbon, and the subsequent oxaphosphetane decomposition places the double bond precisely where the carbonyl was. It is why retrosynthetic analysis of alkene targets almost always considers the Wittig disconnection: mentally replace C=C with C=O to identify the precursors."
 
 - question: "The oxaphosphetane intermediate in the Wittig reaction is a stable, isolable compound under standard synthetic conditions."
   type: true-false
@@ -66,7 +75,7 @@ The Wittig reaction converts carbonyls (aldehydes, ketones) to alkenes using pho
 
 From your study of nucleophilic addition to carbonyls, you know that nucleophiles attack the electrophilic carbonyl carbon to form new C–C bonds — Grignard reagents do this to give alcohols. The **Wittig reaction** takes this idea one step further: instead of stopping at an alcohol, it replaces the entire C=O with a C=C, converting a carbonyl directly into an alkene. This makes the Wittig reaction one of the most powerful tools in synthetic chemistry because you know exactly where the double bond will end up — right where the carbonyl used to be.
 
-The reagent that makes this possible is a **phosphonium ylide**, a species with a negatively charged carbon bonded to a positively charged phosphorus: R₃P⁺–C⁻R'. The ylide is prepared in two steps. First, triphenylphosphine (Ph₃P) attacks an alkyl halide in an SN2 reaction to form a phosphonium salt. Then, a strong base (like n-butyllithium) removes a proton from the carbon adjacent to phosphorus, generating the ylide. The carbon in the ylide is both nucleophilic (it carries a formal negative charge) and carbene-like, which is what allows it to attack the carbonyl.
+The reagent that makes this possible is a **phosphonium ylide**, a species with a negatively charged carbon bonded to a positively charged phosphorus: R₃P⁺–C⁻R'. The ylide is prepared in two steps. First, triphenylphosphine (Ph₃P) attacks an alkyl halide in an SN2 reaction to form a phosphonium salt. Then, a strong base (like n-butyllithium) removes a proton from the carbon adjacent to phosphorus, generating the ylide. The carbon in the ylide is nucleophilic (it carries a formal negative charge), which is what allows it to attack the carbonyl.
 
 When the ylide meets the carbonyl, the nucleophilic carbon of the ylide attacks the electrophilic carbonyl carbon, forming a four-membered ring intermediate called an **oxaphosphetane** — a ring containing carbon, oxygen, and phosphorus. This intermediate then undergoes a concerted [2+2] cycloreversion: the ring breaks apart to release the alkene and triphenylphosphine oxide (Ph₃P=O). The formation of the very strong P=O bond (bond energy ~540 kJ/mol) is the thermodynamic driving force that makes the entire reaction irreversible and highly favorable.
 

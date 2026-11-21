@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The Wittig reaction converts aldehydes or ketones to alkenes via a phosphonium ylide nucleophile, which attacks the carbonyl to form a betaine intermediate that collapses to an oxaphosphetane and then to the alkene and phosphine oxide. This reaction is stereoselective, with stabilized ylides favoring E-alkenes and unstabilized ylides favoring Z-alkenes, making it invaluable for precise alkene synthesis.
 
+## How It's Best Learned
+Sort ylides first by one question: does the carbanion carbon carry a conjugating electron-withdrawing group such as an ester? Then predict two products side by side. Benzaldehyde with Ph₃P=CHCO₂Et gives mainly ethyl (E)-cinnamate, while propanal with Ph₃P=CHCH₂CH₃ gives mainly (Z)-3-hexene. Draw the oxaphosphetane for each to see where the geometry is set.
+
+## Common Misconceptions
+- Stabilized ylides react faster because they are more stable. (Stabilization lowers reactivity. Stabilized ylides react more slowly and favor E-alkenes, while unstabilized ylides react quickly and favor Z-alkenes.)
+- The Wittig reaction works only with aldehydes. (Ketones also react, though more slowly, and are often used to make trisubstituted alkenes.)
+- The ylide carbon bonds to the carbonyl oxygen. (The ylide carbon bonds to the carbonyl carbon. The oxygen ends up on phosphorus as Ph₃P=O.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +76,7 @@ The Wittig reaction converts aldehydes or ketones to alkenes via a phosphonium y
 
 From your study of nucleophilic addition to carbonyls, you know that nucleophiles attack the electrophilic carbonyl carbon, forming a new C–C bond. The Wittig reaction uses this same carbonyl electrophilicity but replaces the typical nucleophile with a remarkable species: a **phosphorus ylide** (also called a Wittig reagent). An ylide is a molecule with adjacent positive and negative charges — in this case, a positively charged phosphorus bonded to a negatively charged, nucleophilic carbon. That carbanion character is what drives the initial attack on the carbonyl.
 
-The ylide is prepared in two steps. First, a phosphine (usually triphenylphosphine, PPh₃) performs an SN2 reaction on an alkyl halide to form a **phosphonium salt**. Then a strong base (like n-butyllithium) deprotonates the carbon adjacent to phosphorus, generating the ylide. The key insight is that phosphorus happily bears a positive charge and stabilizes the adjacent carbanion through d-orbital overlap — something nitrogen or oxygen cannot do as effectively. This is why phosphorus is uniquely suited to this chemistry.
+The ylide is prepared in two steps. First, a phosphine (usually triphenylphosphine, PPh₃) performs an SN2 reaction on an alkyl halide to form a **phosphonium salt**. Then a strong base (like n-butyllithium) deprotonates the carbon adjacent to phosphorus, generating the ylide. The key insight is that phosphorus happily bears a positive charge and stabilizes the adjacent carbanion — something nitrogen or oxygen cannot do as effectively. This is why phosphorus is uniquely suited to this chemistry.
 
 When the ylide encounters an aldehyde or ketone, its nucleophilic carbon attacks the carbonyl carbon in the familiar addition step. But instead of stopping at a simple alkoxide, the oxygen swings around to attack the phosphorus, forming a four-membered ring called an **oxaphosphetane**. This ring is unstable and undergoes a concerted [2+2] cycloreversion: the ring breaks apart to release the desired alkene and triphenylphosphine oxide (Ph₃P=O) as a byproduct. The thermodynamic driving force is the extraordinary strength of the P=O bond (~540 kJ/mol), which makes the overall reaction highly favorable.
 

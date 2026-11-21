@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Monsoons are seasonal wind reversals driven by differential heating of land and ocean. Monsoon strength is sensitive to orbital forcing (precession, obliquity) and ice-sheet albedo. Paleoclimate records from Asian, African, and American monsoon regions show millennial-scale variability linked to insolation cycles and abrupt climate events. Paleomonsoon reconstructions illuminate climate sensitivity to radiative forcing.
 
+## How It's Best Learned
+Plot a Chinese speleothem δ¹⁸O record against Northern Hemisphere summer insolation for the last 250,000 years and match the precession peaks. Overlay a South American speleothem record over their common interval to see the opposite-phase response. Then mark the Heinrich stadials to see abrupt weakening on top of the orbital pacing.
+
+## Common Misconceptions
+- Chinese cave δ¹⁸O is a direct rain gauge for local monsoon rainfall. (The signal also reflects rainout upstream and changes in moisture source, so many researchers read it as a measure of large-scale circulation rather than local rainfall amount.)
+- When orbital forcing strengthens monsoons, it strengthens them everywhere. (Precession raises summer insolation in one hemisphere while lowering it in the other, so Northern and Southern Hemisphere monsoons tend to vary in opposite phase on orbital timescales.)
+- Monsoon peaks line up exactly with insolation peaks in every record. (Some marine monsoon records lag insolation by thousands of years, and whether this reflects ice-volume and ocean influences or differences between proxies is still debated.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Climate change alters the frequency, intensity, and duration of extreme events. Attribution science quantifies how much a specific event was made more (or less) likely by anthropogenic forcing using statistical comparison of observations to large ensembles of model simulations with and without human influence. Recent studies show many heat waves, droughts, and heavy precipitation events would be much rarer without climate change. Attribution provides a bridge between global climate projections and local impacts, informing adaptation and loss assessment.
 
+## How It's Best Learned
+Work the probability arithmetic on a normal distribution. Shift the mean up by one standard deviation and compare the chance of exceeding the old 3σ threshold: it rises from about 0.13% to about 2.3%, roughly 17 times more likely. Then read one published rapid attribution study and identify its event definition, its factual and counterfactual ensembles, and its stated uncertainty.
+
+## Common Misconceptions
+- An event that was "made 100 times more likely" was also made 100 times more intense. (Probability ratio and intensity change are different measures; far out in the tail, a small shift in intensity can multiply the probability many times.)
+- Attribution studies find that climate change made every event more likely. (Some events, such as certain cold extremes, have become less likely, and studies report both directions as well as cases with no detectable change.)
+- The result depends on physics alone, not on how the event is defined. (The chosen region, duration and variable change the answer; a three-day local heat peak and a month-long national average can give quite different probability ratios.)
+
 ## Questions
 
 ```yaml

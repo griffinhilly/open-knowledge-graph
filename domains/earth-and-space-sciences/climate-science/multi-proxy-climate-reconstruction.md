@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Single proxies have uncertainty and biases; combining multiple independent proxies (δ18O, Mg/Ca, alkenones, pollen, speleothems) improves paleoclimate reconstructions. Multi-proxy ensembles weight each proxy by calibration skill; ensemble means and ranges quantify reconstruction uncertainty. Proxy agreement or disagreement reveals regional climate complexity and proxy-specific biases.
 
+## How It's Best Learned
+Combine three records with independent errors of 0.5, 1.0 and 1.0°C using inverse-variance weights of 4, 1 and 1. The combined error is 1/√6, about 0.4°C, a modest gain over the best record. Then study the Holocene temperature conundrum, where proxy compilations show cooling after the mid-Holocene while many models show warming, and seasonal bias in proxies is one proposed explanation.
+
+## Common Misconceptions
+- Each proxy records annual mean temperature. (Many proxies record one season, such as the growing season for tree rings or the main production season for alkenones, and mixing seasonal records can bias an annual reconstruction.)
+- Records from different archives line up in time exactly. (Each record has its own age-model error, so apparent leads and lags between proxies can be dating artifacts unless age uncertainty is carried through.)
+- A proxy that matches the instrumental period will track climate equally well in the past. (Calibration assumes the proxy–climate relationship is stable; some high-latitude tree-ring series diverge from measured temperatures in recent decades, which shows the assumption can fail.)
+
 ## Questions
 
 ```yaml

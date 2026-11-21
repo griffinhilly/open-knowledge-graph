@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Williamson ether synthesis couples an alkoxide nucleophile (RO⁻) with a primary alkyl halide or tosylate in an SN2 reaction to form an ether. The reaction works best with primary substrates to avoid elimination. This is the most general method for ether synthesis and is widely used because the regiochemistry is predictable: the alkoxide attacks the alkyl halide at the carbon bearing the leaving group.
 
+## How It's Best Learned
+Plan each target ether by writing both disconnections side by side. For ethyl isopropyl ether, compare sodium isopropoxide plus bromoethane with sodium ethoxide plus 2-bromopropane, and predict which gives more ether and why. Then do the same for cyclohexyl methyl ether, where one choice puts the leaving group on a methyl carbon and the other on a secondary ring carbon.
+
+## Common Misconceptions
+- Either disconnection of an ether works equally well. (The carbon that carries the leaving group must be methyl or primary. Putting a secondary or tertiary carbon there lets E2 compete or dominate.)
+- The alkoxide must come from the less hindered alcohol. (Hindered alkoxides such as tert-butoxide work as the nucleophile. The constraint falls on the electrophile.)
+- An alcohol reacts with an alkyl halide to give an ether as readily as an alkoxide does. (A neutral alcohol is a much weaker nucleophile. Deprotonating it first, for example with NaH, gives the alkoxide that makes the SN2 step fast.)
+
 ## Questions
 
 ```yaml

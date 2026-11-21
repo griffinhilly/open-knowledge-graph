@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Polar protic solvents (H₂O, ROH, RCOOH) form hydrogen bonds, solvating anions and reducing their nucleophilicity. Polar aprotic solvents (DMSO, DMF, acetonitrile) dissolve ionic compounds but cannot hydrogen-bond, leaving nucleophiles more reactive. Aprotic solvents strongly enhance SN2 reactivity and are used in ionic synthesis reactions. The choice of solvent dramatically affects reaction outcome.
 
+## How It's Best Learned
+Sort common solvents with one test: does the molecule have a hydrogen on O or N? Water, methanol and acetic acid do; DMSO, DMF, acetone and acetonitrile do not. Then draw fluoride and iodide each inside a shell of hydrogen-bonded methanol molecules, and compare the halide nucleophilicity order in methanol with the order in DMSO.
+
+## Common Misconceptions
+- Aprotic means nonpolar. (DMSO, DMF and acetonitrile are strongly polar and dissolve many salts. Aprotic only means they have no O–H or N–H to donate a hydrogen bond.)
+- Any solvent containing hydrogen atoms is protic. (The hydrogen must be bonded to an electronegative atom such as O or N. DMSO and acetone have hydrogens only on carbon, so they are aprotic.)
+- Polar aprotic solvents speed up SN2 by solvating the nucleophile better. (They solvate cations well but leave anions poorly solvated, and the less solvated anion reacts faster.)
+- Nucleophilicity follows basicity in any solvent. (In protic solvents the halide order is I⁻ > Br⁻ > Cl⁻ > F⁻, opposite to basicity, because hydrogen bonds hold small anions most tightly.)
+
 ## Questions
 
 ```yaml

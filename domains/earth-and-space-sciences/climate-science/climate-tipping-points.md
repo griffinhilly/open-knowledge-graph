@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Tipping points are thresholds in climate forcing beyond which the climate system undergoes an abrupt, often irreversible shift to a different state. Candidates include Amazon rainforest dieback, Atlantic circulation collapse, ice-sheet disintegration, and permafrost thaw. Tipping points involve strong positive feedbacks that switch the system from one stable state to another. Once crossed, the system cannot recover by reversing forcing due to hysteresis, with profound implications for climate projections and policy.
 
+## How It's Best Learned
+Study the one-variable model dx/dt = −x³ + x + F. Plot its equilibria against F to get an S-shaped curve with folds near F = ±0.385, then ramp F slowly up and back down in a short simulation to watch the jump and the hysteresis loop. Then map each tipping element onto the picture: what x is, what F is, and which feedback makes the middle branch unstable.
+
+## Common Misconceptions
+- Any positive feedback will make climate run away. (Most positive feedbacks, such as water vapor, amplify warming but leave a stable equilibrium because the planet's added infrared emission outweighs them; a tipping point requires feedbacks strong enough to remove that stability locally.)
+- Crossing a tipping point means the change happens right away. (A threshold can be crossed long before the change is complete; ice-sheet loss, for example, may unfold over centuries to millennia once committed.)
+- Scientists know the exact threshold temperature for each tipping element. (Threshold estimates span wide ranges and depend on the models used; the Amazon and AMOC estimates are especially uncertain.)
+
 ## Questions
 
 ```yaml

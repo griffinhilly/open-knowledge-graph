@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The Cahn-Ingold-Prelog system assigns R (Rectus) or S (Sinister) to any chiral stereocenter. Atoms bonded to the stereocenter are ranked by atomic number (highest = 1). Viewing the stereocenter with group 4 pointing away, if 1→2→3 proceeds clockwise, the center is R; counterclockwise is S. This system unambiguously names enantiomers regardless of chemical properties.
 
+## How It's Best Learned
+Assign one stereocenter, such as C2 of 2-bromobutane, from several drawings: H on a dash, H on a wedge, H in the plane, and a Fischer projection. Check each answer with a model. When H is not in back, swap it with a group that points back, read the arc, then reverse the result, since one swap inverts the configuration.
+
+## Common Misconceptions
+- An S compound rotates plane-polarized light to the left. (R/S is a geometric label from the priority rules. The sign of rotation must be measured and has no systematic link to R or S.)
+- The arc can be read directly even when group 4 is on a wedge. (With group 4 toward the viewer, the observed arc is reversed, so an apparent clockwise arc means S.)
+- If no bond to the stereocenter changes in a reaction, the R/S label stays the same. (The spatial arrangement is kept, but the label can still flip if the reaction changes the priority order of the groups.)
+
 ## Questions
 
 ```yaml

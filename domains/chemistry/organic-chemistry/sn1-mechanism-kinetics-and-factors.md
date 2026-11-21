@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 The SN1 reaction is a two-step unimolecular nucleophilic substitution where the rate-determining step is carbocation formation. First-order kinetics depend only on the substrate concentration. Factors favoring SN1 include tertiary carbon centers, polar protic solvents, stable carbocations, and weak or neutral nucleophiles.
 
+## How It's Best Learned
+Draw a reaction-energy diagram with two humps: a high first barrier for ionization and a low second one for capture by the nucleophile. Use it to explain the rate law, since nucleophile concentration affects only the fast second step. Then hydrolyze (S)-3-bromo-3-methylhexane on paper, drawing the planar cation and water attacking each face to give both enantiomers.
+
+## Common Misconceptions
+- Adding more nucleophile speeds up an SN1 reaction. (Rate = k[substrate]. The nucleophile acts only in the fast second step, so its concentration does not change the rate.)
+- "Unimolecular" means only one molecule takes part in the whole reaction. (It means the rate-determining step involves one species, the substrate. The nucleophile still reacts, in the second step.)
+- SN1 at a stereocenter gives a perfect 50:50 mixture of enantiomers. (The planar cation can be attacked from both faces, but ion pairing often leaves a slight excess of the inversion product.)
+- Primary substrates cannot react by SN1. (Primary allylic and benzylic substrates can, because resonance stabilizes the resulting cation.)
+
 ## Questions
 
 ```yaml

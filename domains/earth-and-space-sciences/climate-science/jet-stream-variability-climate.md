@@ -29,7 +29,15 @@ status: validated
 # Jet Stream Variability and Climate
 
 ## Core Idea
-The strength and position of subtropical and polar jet streams control the distribution of weather systems and determine regional climate. Jet stream variability is driven by large-scale waves and feedback with eddy activity; climate change can weaken the subtropical jet poleward, affecting storm tracks and precipitation patterns. Understanding jet stream sensitivity to forcing is critical for predicting regional climate impacts.
+The strength and position of subtropical and polar jet streams control the distribution of weather systems and determine regional climate. Jet stream variability is driven by large-scale waves and feedback with eddy activity; climate change can shift the jets poleward, affecting storm tracks and precipitation patterns. Understanding jet stream sensitivity to forcing is critical for predicting regional climate impacts.
+
+## How It's Best Learned
+Start from thermal wind balance and estimate a jet speed: a 10 K temperature drop over 1,000 km, with f = 10⁻⁴ s⁻¹ and T ≈ 250 K, gives about 4 m/s of wind shear per kilometer, or roughly 40 m/s over 10 km. Then compare 250 hPa wind maps for a week of zonal flow and a week with a persistent ridge.
+
+## Common Misconceptions
+- Each hemisphere has one jet stream. (Often there are two: the subtropical jet at the poleward edge of the Hadley cell and the eddy-driven polar-front jet, which can merge in some seasons and longitudes.)
+- Arctic amplification has been shown to make the jet wavier and weather more extreme. (Some studies propose this link, but it is debated and hard to separate from natural variability, and many model studies find a weak or inconsistent effect.)
+- A jet that shifts poleward must also become wavier. (Mean latitude and waviness are separate measures; a jet can shift poleward while its meanders grow, shrink or stay the same.)
 
 ## Questions
 

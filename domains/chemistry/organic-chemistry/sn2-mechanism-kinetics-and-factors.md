@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 The SN2 reaction is a one-step bimolecular nucleophilic substitution occurring via a single transition state with inversion of stereochemistry. Second-order kinetics depend on both substrate and nucleophile concentrations. Factors favoring SN2 include primary carbon centers, polar aprotic solvents, strong nucleophiles, and good leaving groups.
 
+## How It's Best Learned
+Build a model of the SN2 transition state with five groups around carbon: the nucleophile and leaving group at opposite ends and three groups flat in the middle. Replace hydrogens with methyl groups to watch the back side close up from methyl to tertiary. Then draw (R)-2-bromobutane reacting with cyanide in DMSO and confirm the inverted product is (S)-2-methylbutanenitrile.
+
+## Common Misconceptions
+- SN2 inversion means the label always changes from R to S. (The geometry inverts, but the label depends on priorities. If the nucleophile ranks differently from the leaving group relative to the other groups, the label can stay the same.)
+- A stronger base is always a better SN2 nucleophile. (In protic solvents, large polarizable anions such as I⁻ are better nucleophiles than stronger bases such as F⁻.)
+- Any primary substrate reacts quickly by SN2. (Branching next to the reacting carbon also blocks the back side, so neopentyl halides react very slowly even though they are primary.)
+- Any polar solvent speeds up SN2. (Polar aprotic solvents speed it, but polar protic solvents hydrogen-bond to the nucleophile and slow it.)
+
 ## Questions
 
 ```yaml

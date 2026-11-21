@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 The forcing-feedback framework separates climate responses into radiative forcings (external perturbations) and feedbacks (self-amplifying or self-limiting responses). Climate sensitivity is determined by the ratio of forcing to net feedback; positive feedbacks amplify warming while negative feedbacks damp it. This framework quantifies how ice-albedo, cloud, water-vapor, and lapse-rate feedbacks control the climate response to increased greenhouse gases.
 
+## How It's Best Learned
+Fill in a feedback budget with rough central values: Planck response 3.2 W/m²/K, water vapor plus lapse rate 1.3, surface albedo 0.35, clouds 0.4. With F = 3.7 W/m², ΔT = 3.7/(3.2 − 2.05) ≈ 3.2°C, against about 1.1°C from the Planck response alone. Then shift the cloud term by ±0.3 and see that the warm side moves further than the cool side.
+
+## Common Misconceptions
+- A negative lapse-rate feedback means the atmosphere cools as the surface warms. (In the tropics the upper troposphere warms more than the surface, so more energy radiates to space per degree of surface warming; the whole column still warms.)
+- Positive feedbacks mean Earth's warming will run away. (The climate stays stable while the Planck response exceeds the sum of positive feedbacks; with central estimates, Earth's feedbacks amplify the no-feedback warming roughly threefold without causing a runaway.)
+- Feedback strengths are fixed numbers for the planet. (They can change with the climate state and with the spatial pattern of surface warming, so a value inferred from one period may not apply to another.)
+
 ## Questions
 
 ```yaml
@@ -57,10 +65,10 @@ The forcing-feedback framework separates climate responses into radiative forcin
   answer: true
   explanation: "Correct. The Clausius-Clapeyron relation tells us that warmer air can hold exponentially more water vapor. Water vapor is a potent greenhouse gas, so this additional moisture traps more outgoing longwave radiation, causing further warming — a self-amplifying (positive) feedback loop. The water vapor feedback is the single strongest positive feedback in the climate system, roughly doubling the warming that CO₂ alone would produce."
 
-- question: "A climate system with primarily negative feedbacks would warm less than a system with net positive feedbacks in response to the same forcing, but both systems would eventually reach a new stable equilibrium at a higher temperature."
+- question: "Any climate system with net positive feedbacks will eventually reach a new stable equilibrium at a higher temperature, no matter how strong those feedbacks are."
   type: true-false
   answer: false
-  explanation: "This statement is misleading about the behavior when net feedbacks are strongly positive. The equilibrium temperature change is ΔT = F / (λ₀ − Σλᵢ), where λ₀ is the Planck response parameter and Σλᵢ is the sum of all feedback parameters. When positive feedbacks are net negative (all feedbacks negative), the denominator is large and ΔT is small. But if positive feedbacks approach λ₀ in magnitude, the denominator approaches zero and ΔT becomes very large — potentially a runaway. A system with only negative feedbacks would warm less than a no-feedback system, not more, and would certainly not behave the same as a net-positive-feedback system."
+  explanation: "The equilibrium temperature change is ΔT = F / (λ₀ − Σλᵢ), where λ₀ is the Planck response parameter and Σλᵢ is the sum of the other feedback parameters. While the positive feedbacks stay weaker than the Planck response, as on Earth today, the system does settle at a new, warmer equilibrium, and it warms more than a system dominated by negative feedbacks. But as the positive feedbacks approach λ₀, the denominator approaches zero and ΔT becomes very large, and if they exceed λ₀ there is no stable equilibrium: a runaway. The strength of the feedbacks relative to the Planck response decides whether a stable equilibrium exists."
 
 - question: "Why does climate sensitivity become very large — or potentially runaway — when the sum of positive feedbacks approaches the Planck feedback parameter, and what does this tell us about the mathematical structure of the forcing-feedback framework?"
   type: short-answer

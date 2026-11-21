@@ -24,7 +24,15 @@ status: validated
 # Atlantic Multidecadal Oscillation
 
 ## Core Idea
-The Atlantic Multidecadal Oscillation is a pattern of coherent sea surface temperature variability in the North Atlantic with a timescale of 60–80 years, related to fluctuations in the Atlantic Meridional Overturning Circulation. Warm (positive) phases are linked to increased Atlantic hurricane activity and drought in the Sahel, while cool phases enhance precipitation in North America. Its interactions with anthropogenic forcing remain uncertain.
+The Atlantic Multidecadal Oscillation is a pattern of coherent sea surface temperature variability in the North Atlantic with a timescale of 60–80 years, related to fluctuations in the Atlantic Meridional Overturning Circulation. Warm (positive) phases are linked to increased Atlantic hurricane activity and wetter conditions in the Sahel, while cool phases enhance precipitation in North America. Its interactions with anthropogenic forcing remain uncertain.
+
+## How It's Best Learned
+Take a North Atlantic sea surface temperature series and compute the AMO index two ways: remove a linear trend, then instead subtract the near-global mean SST. Plot both. The gap between them shows how much the "oscillation" depends on how forced warming is removed. Then look at an unforced control simulation to see what variability appears without external forcing.
+
+## Common Misconceptions
+- The AMO is a regular cycle with a fixed 60–80 year period, so its phases can be forecast like a clock. (The instrumental record holds about two cycles and proxies show irregular, quasi-periodic behavior; "oscillation" here does not imply a fixed period.)
+- The AMO index is a direct measure of AMOC strength. (The index is a sea surface temperature pattern; AMOC changes are one proposed driver, alongside aerosol and greenhouse forcing and atmospheric variability.)
+- A cool AMO phase would cancel global warming. (At most a cool phase would temporarily offset part of the warming, mainly in and around the North Atlantic, while the long-term forced trend continues.)
 
 ## Questions
 

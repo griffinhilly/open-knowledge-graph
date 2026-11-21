@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 Monsoons are large-scale sea-breeze systems driven by differential heating between continents and oceans, reversing direction seasonally and producing the majority of tropical and subtropical precipitation. Monsoon intensity and timing are modulated by ocean temperatures, land-sea temperature contrasts, and upper-level circulation. Climate change is altering monsoon systems, with implications for water security in populous monsoon regions.
 
+## How It's Best Learned
+Compare January and July maps of surface pressure, 850 hPa wind and rainfall over South Asia to see the seasonal reversal. Then plot monthly temperature and rainfall for a city in northern India. The hottest month comes before the rains, which shows that latent heat released in monsoon storms, more than surface heating, sustains the circulation once it starts.
+
+## Common Misconceptions
+- "Monsoon" means the rainy season. (The term refers to the seasonal reversal of winds and the rainfall regime that goes with it; the dry winter phase is also part of the monsoon.)
+- The land is hottest when monsoon rain is heaviest. (In South Asia the hottest weeks usually come before onset; once rain begins, clouds and evaporation cool the surface, and latent heat released in storms keeps the circulation going.)
+- Every El Niño year brings a failed Indian monsoon. (El Niño tilts the odds toward a weaker monsoon, but some El Niño years have near-normal rainfall, partly because Indian Ocean conditions can offset the Pacific influence.)
+
 ## Questions
 
 ```yaml

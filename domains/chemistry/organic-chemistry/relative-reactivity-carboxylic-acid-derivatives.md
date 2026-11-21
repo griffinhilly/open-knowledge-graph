@@ -23,7 +23,16 @@ status: validated
 # Relative Reactivity of Carboxylic Acid Derivatives
 
 ## Core Idea
-Carboxylic acid derivatives follow a reactivity hierarchy in nucleophilic acyl substitution: acyl chlorides > anhydrides > esters > amides (in order of decreasing reactivity). This trend reflects the stability of the tetrahedral intermediate and the quality of the leaving group. Amides are the least reactive because nitrogen's strong electron donation stabilizes the intermediate, while chlorine is the best leaving group.
+Carboxylic acid derivatives follow a reactivity hierarchy in nucleophilic acyl substitution: acyl chlorides > anhydrides > esters > amides (in order of decreasing reactivity). This trend reflects the stability of the tetrahedral intermediate and the quality of the leaving group. Amides are the least reactive because nitrogen's strong electron donation stabilizes the starting amide and makes its carbonyl less electrophilic, while chlorine is the best leaving group.
+
+## How It's Best Learned
+Rank the four derivatives twice: once by leaving-group basicity, using the conjugate acids HCl, RCOOH, ROH and NH₃, and once by how well the heteroatom's lone pair donates into the carbonyl. The two rankings agree. Then draw the reactivity ladder and mark which conversions run downhill with only the nucleophile, such as acetyl chloride plus ethanol giving ethyl acetate.
+
+## Common Misconceptions
+- An amide should be reactive because its nitrogen came from a good nucleophile. (The amine's nucleophilicity does not carry over. In the amide, nitrogen donates into the carbonyl, and leaving would mean departing as NH₂⁻ or NR₂⁻, a very strong base.)
+- Chlorine's lone pairs donate into the carbonyl as well as oxygen's do. (Chlorine's 3p orbitals overlap poorly with carbon's 2p, so chlorine gives little resonance donation and the carbonyl stays highly electrophilic.)
+- The most electronegative heteroatom gives the most reactive derivative. (Oxygen is more electronegative than chlorine, yet esters are far less reactive than acyl chlorides. Resonance donation and leaving-group ability set the order.)
+- Any derivative can be made from any other by adding the right nucleophile. (Direct conversions run downhill, from more reactive to less reactive. Going uphill needs activating reagents or harsh conditions.)
 
 ## Questions
 
@@ -51,7 +60,7 @@ Carboxylic acid derivatives follow a reactivity hierarchy in nucleophilic acyl s
 - question: "In nucleophilic acyl substitution, reactions spontaneously convert more reactive derivatives to less reactive ones, but not the reverse."
   type: true-false
   answer: true
-  explanation: "The reactivity hierarchy (acyl chlorides > anhydrides > esters > amides) reflects thermodynamic stability as well as kinetic reactivity. Converting an acyl chloride to an ester or amide releases the strain of the unstable starting material and produces a more stable, lower-energy product — thermodynamics and kinetics both favor the 'downhill' direction. Going 'uphill' (e.g., ester to acyl chloride) requires external activation (thionyl chloride, PCl₅) because the products are higher in energy than the starting materials."
+  explanation: "The reactivity hierarchy (acyl chlorides > anhydrides > esters > amides) reflects thermodynamic stability as well as kinetic reactivity. Converting an acyl chloride to an ester or amide turns a less stable starting material into a more stable, lower-energy product — thermodynamics and kinetics both favor the 'downhill' direction. Going 'uphill' (e.g., ester to acyl chloride) requires external activation (thionyl chloride, PCl₅) because the products are higher in energy than the starting materials."
 
 - question: "Acyl chlorides are highly reactive primarily because chlorine's lone pairs donate strongly into the carbonyl, making it very electrophilic."
   type: true-false

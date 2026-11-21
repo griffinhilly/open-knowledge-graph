@@ -23,7 +23,15 @@ status: validated
 # R/S Nomenclature and Cahn-Ingold-Prelog Priority Rules
 
 ## Core Idea
-The Cahn-Ingold-Prelog rules assign priorities 1-4 to groups on a chiral center based on atomic number, then by atomic weight of attached atoms, then by examining second and third atoms iteratively. Once priorities are assigned, viewing the molecule with group 4 away and tracing 1→2→3 clockwise gives R (rectus); counterclockwise gives S (sinister). This absolute configuration system uniquely specifies each enantiomer.
+The Cahn-Ingold-Prelog rules assign priorities 1-4 to groups on a chiral center based on atomic number, then by examining second and third atoms iteratively (mass number is used only to rank isotopes). Once priorities are assigned, viewing the molecule with group 4 away and tracing 1→2→3 clockwise gives R (rectus); counterclockwise gives S (sinister). This absolute configuration system uniquely specifies each enantiomer.
+
+## How It's Best Learned
+Before ranking, write the set of atoms attached to each group's first atom, listed highest first. At the stereocenter of glyceraldehyde, CHO becomes {O,O,H} with its duplicated oxygen and CH₂OH becomes {O,H,H}, so CHO ranks above CH₂OH. Then build a model of each enantiomer, point H away, and read the 1→2→3 direction.
+
+## Common Misconceptions
+- The larger group wins, so a long carbon chain outranks a short group with a heteroatom. (Priority is decided at the first point of difference by atomic number. –CH₂OH outranks –CH₂CH₂CH₂CH₃ because O beats C in the second sphere.)
+- Tie-breaking adds up the atomic numbers of all the atoms in each set. (The atoms are compared one pair at a time, highest first, and the first difference decides. A set {O,H,H} beats {C,C,C}.)
+- Swapping two groups in a drawing just redraws the same molecule. (Swapping any two groups at a stereocenter converts R to S. A second swap restores the original configuration.)
 
 ## Questions
 

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Surface albedo is the fraction of incident solar radiation reflected to space; higher albedo (snow, ice) cools climate. Ice-albedo feedback amplifies climate changes: cooling expands snow and ice, increasing albedo and cooling further; warming contracts ice, decreasing albedo and warming further. This positive feedback is critical to glacial cycles and abrupt climate transitions.
 
+## How It's Best Learned
+Start with a zero-dimensional energy balance, T = [S(1 − α)/(4σ)]^(1/4), and compute how much the effective temperature drops when albedo rises from 0.30 to 0.31 (about 0.9 K, with S = 1361 W/m²). Then make albedo depend on temperature, high below a freezing threshold, and find the multiple equilibria graphically. This leads straight to glacial amplification and Snowball Earth.
+
+## Common Misconceptions
+- Ice reflects sunlight all year, so the ice-albedo feedback works the same in every season. (Albedo matters only where and when sunlight arrives; during polar night there is no sunlight to reflect, so the feedback acts through snow and ice present in the sunlit season.)
+- A positive ice-albedo feedback means cooling will run away until the planet freezes. (Usually the feedback amplifies a change and the climate settles at a new equilibrium, because a cooler surface emits less infrared; a runaway to a Snowball state needs ice to reach latitudes low enough that the feedback overwhelms this restoring effect.)
+- Earth's planetary albedo is set mainly by its ice and snow. (Clouds and the atmosphere supply most of the sunlight Earth reflects, and clouds over ice reduce how much a change in surface albedo alters reflection at the top of the atmosphere.)
+
 ## Questions
 
 ```yaml

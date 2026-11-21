@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Eddies (transient storms and waves) interact with the mean flow through eddy heat and momentum transport, exerting a net drag that drives or opposes the mean circulation. In the midlatitudes, eddy momentum convergence in the storm tracks opposes poleward expansion while eddy heat transport helps balance the mean flow. Changes in eddy activity with climate forcing can reshape the mean circulation, affecting regional climate patterns and extremes.
 
+## How It's Best Learned
+Write the zonal-mean momentum budget, ∂[u]/∂t ≈ f[v] − ∂[u′v′]/∂y + X, where X is friction, and on a reanalysis cross-section find where the eddy flux [u′v′] converges and diverges relative to the jet core. Then follow a barotropic model experiment in which stirring in midlatitudes launches Rossby waves that break in the subtropics, and watch a jet form at the stirring latitude.
+
+## Common Misconceptions
+- Eddies act like friction, so they slow the mean flow wherever they are active. (Eddy momentum flux converges at the jet latitude and accelerates the westerlies there; eddies decelerate the flow where the flux diverges, such as where waves break in the subtropics.)
+- Rossby waves carry westerly momentum in the direction they travel. (For Rossby waves the meridional momentum flux runs opposite to the meridional group velocity, so waves spreading equatorward carry westerly momentum poleward into their source region.)
+- The subtropical jet and the eddy-driven jet are the same feature. (The subtropical jet forms largely from angular momentum carried poleward by the Hadley cell, while the eddy-driven jet is maintained by eddy momentum convergence and extends deep through the troposphere; the two can merge in some seasons and longitudes.)
+
 ## Questions
 
 ```yaml

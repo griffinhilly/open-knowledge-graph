@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 For a molecule with n chiral centers, the maximum number of stereoisomers is 2^n. However, this count decreases if the molecule possesses planes of symmetry or internal mirror images (meso forms). Systematically drawing all possibilities using wedge-dash notation and comparing structures with rotation and reflection ensures accurate enumeration of all distinct stereoisomers.
 
+## How It's Best Learned
+Enumerate with a table. List every R/S combination, then pair each entry with its mirror image by flipping every letter. Work 2,3-dibromobutane first: RR and SS form an enantiomeric pair, while RS and SR turn out to be one meso compound. Then try 2,3-dibromopentane, whose two centers carry different groups, and confirm that all four combinations are distinct.
+
+## Common Misconceptions
+- 2^n gives the number of stereoisomers. (It gives the maximum. Meso forms lower the count when the molecule has internal symmetry.)
+- (R,S) and (S,R) are always two different stereoisomers. (They are enantiomers when the two centers differ. When the centers carry identical substituent sets, they can be the same meso compound.)
+- Only stereocenters count toward n. (A double bond that can be E or Z also has two configurations and adds to the count.)
+- A meso form always lowers the total by exactly one. (Larger symmetric molecules can have more than one meso form, so the real count comes from drawing and comparing every combination.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +70,7 @@ For a molecule with n chiral centers, the maximum number of stereoisomers is 2^n
 - question: "Why does tartaric acid have only 3 stereoisomers instead of the 4 predicted by the 2^n rule?"
   type: short-answer
   answer: "Tartaric acid has two chiral centers, each bearing the same set of substituents (OH, H, COOH, and the adjacent chiral carbon). This means one of the four R/S combinations — the R,S configuration — has an internal mirror plane: the top half of the molecule (one chiral center) is the mirror image of the bottom half (the other chiral center). This internal symmetry makes the R,S molecule superimposable on its own mirror image (it is a meso compound), so R,S and S,R are not two distinct stereoisomers but one single achiral compound. The actual stereoisomers are: (R,R), (S,S), and meso (R,S) = 3 total."
-  explanation: "The systematic approach is to list all R/S combinations, draw each structure, and look for internal mirror planes. When the substituents on two chiral centers are identical, always suspect a meso form. If you can draw a horizontal mirror plane through the center of the molecule and the two halves are mirror images, you have found a meso compound — subtract one from your 2^n count."
+  explanation: "The systematic approach is to list all R/S combinations, draw each structure, and look for internal mirror planes. When the substituents on two chiral centers are identical, always suspect a meso form. If you can draw a horizontal mirror plane through the center of the molecule and the two halves are mirror images, you have found a meso compound. It is identical to its letter-flipped mirror image, so count it once, not twice."
 ```
 
 ## Explainer

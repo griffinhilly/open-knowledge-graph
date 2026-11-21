@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Organic structures are determined by integrating data from multiple spectroscopic techniques: IR identifies functional groups via characteristic absorption frequencies; NMR (¹H and ¹³C) reveals connectivity and multiplicity patterns; mass spectrometry provides molecular weight and fragmentation patterns indicating functional groups and structure. Systematic analysis using degree of unsaturation, molecular formula, and spectroscopic clues yields the unique structure.
 
+## How It's Best Learned
+Solve each unknown in a fixed order: formula and degree of unsaturation, IR to screen functional groups, ¹H NMR signals, then assembly. Try C₄H₈O₂ first: one degree of unsaturation, a carbonyl near 1735 cm⁻¹, and a 3H singlet near 2.0 ppm, a 2H quartet near 4.1 ppm and a 3H triplet near 1.2 ppm point to ethyl acetate. The shifts rule out its isomer methyl propanoate, which gives the same three splitting patterns. End every problem by predicting the spectra of your answer and comparing.
+
+## Common Misconceptions
+- A degree of unsaturation of 1 means the compound has a double bond. (One degree means one ring or one π bond. Other data must decide which.)
+- No O–H stretch in the IR means no oxygen in the molecule. (Ketones, aldehydes, esters and ethers contain oxygen but have no O–H.)
+- The number of ¹H NMR signals equals the number of hydrogens. (Each signal represents a set of equivalent hydrogens. Integration gives the ratio of hydrogens in each set.)
+- Once a structure fits one spectrum, the problem is solved. (Each technique alone fits several structures. The answer must agree with the formula, the IR and the NMR at the same time.)
+
 ## Questions
 
 ```yaml
@@ -70,7 +79,7 @@ Organic structures are determined by integrating data from multiple spectroscopi
 
 You have already learned each spectroscopic technique individually — IR tells you what functional groups are present, NMR tells you how atoms are connected and what their chemical environments look like, and mass spectrometry tells you the molecular weight and how the molecule breaks apart. Structure elucidation is the art of combining all three into a single coherent picture. Think of it as detective work: each technique gives you different clues, and no single technique alone is usually sufficient to determine a structure unambiguously.
 
-Start every problem the same way. First, extract the **molecular formula** from the mass spectrum (the molecular ion peak M⁺ gives the molecular weight; high-resolution MS can give the exact formula). From the molecular formula, calculate the **degree of unsaturation** (also called index of hydrogen deficiency): DoU = (2C + 2 + N − H − X) / 2 for a formula CₓHᵧNₙOₒXₓ. Each degree of unsaturation represents one ring or one double bond; four degrees of unsaturation strongly suggest an aromatic ring. This single number immediately constrains the possibilities — if DoU = 0, you know the molecule is saturated and acyclic; if DoU = 5, you are probably looking at a substituted benzene ring plus one additional unsaturation.
+Start every problem the same way. First, extract the **molecular formula** from the mass spectrum (the molecular ion peak M⁺ gives the molecular weight; high-resolution MS can give the exact formula). From the molecular formula, calculate the **degree of unsaturation** (also called index of hydrogen deficiency): DoU = (2C + 2 + N − H − X) / 2, where C, H, N and X are the numbers of carbon, hydrogen, nitrogen and halogen atoms (oxygen does not enter the formula). Each degree of unsaturation represents one ring or one double bond; four degrees of unsaturation strongly suggest an aromatic ring. This single number immediately constrains the possibilities — if DoU = 0, you know the molecule is saturated and acyclic; if DoU = 5, you are probably looking at a substituted benzene ring plus one additional unsaturation.
 
 Next, check the **IR spectrum** for diagnostic absorptions. A broad O–H stretch around 2500–3300 cm⁻¹ with a carbonyl near 1710 cm⁻¹ screams carboxylic acid. A sharp N–H stretch around 3300–3500 cm⁻¹ suggests an amine or amide. A carbonyl at 1735 cm⁻¹ points to an ester, while 1680 cm⁻¹ suggests an amide or conjugated carbonyl. The IR acts as a quick filter — it tells you which functional groups to look for (and which to rule out) before you even touch the NMR data.
 

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The global carbon cycle includes atmospheric CO2, dissolved inorganic carbon in oceans, and organic carbon burial in sediments. Paleoclimate CO2 (measured in ice cores) varies from ~190 ppm during glacials to ~280 ppm in interglacials, driven by ocean circulation, solubility, and biological productivity changes. Understanding paleoclimate carbon cycling reveals mechanisms of climate-carbon coupling.
 
+## How It's Best Learned
+Build a budget for the glacial CO₂ drop of about 90 ppm. List each proposed mechanism, including colder water, saltier seawater, smaller land carbon stores, Southern Ocean stratification, iron fertilization and carbonate compensation, and mark whether it lowers or raises atmospheric CO₂. Then match each mechanism to a proxy that could test it, such as benthic δ¹³C, deep-water radiocarbon ages or dust flux.
+
+## Common Misconceptions
+- Temperature leading CO₂ in ice cores shows that CO₂ does not cause warming. (The timing shows CO₂ acted as a feedback once orbital forcing began the change; the added CO₂ still increased greenhouse forcing and amplified the warming.)
+- Colder seawater dissolving more CO₂ explains the glacial drop. (Solubility explains part of it, but saltier glacial seawater and smaller land carbon stores pushed the other way, so circulation and biological changes are needed to close the budget.)
+- Expanded glacial forests and soils stored the missing carbon. (Evidence suggests land carbon storage was smaller during glacials, so the ocean had to absorb carbon released from land as well as from the atmosphere.)
+
 ## Questions
 
 ```yaml

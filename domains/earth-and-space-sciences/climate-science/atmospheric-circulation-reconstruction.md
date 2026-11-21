@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Atmospheric circulation patterns drive regional climate; reconstructing past circulation is essential for understanding paleoclimate variability. Proxies include dust flux patterns (wind intensity), pollen/vegetation shifts (precipitation patterns), stable isotopes (atmospheric transport), and numerical modeling constrained by paleoclimate data. Jet streams, monsoons, and trade winds have shifted in response to orbital forcing and ice-sheet topography.
 
+## How It's Best Learned
+Pick one past state, such as the Last Glacial Maximum, and build a table with one row per proxy: what it measures, what circulation change it suggests, and what else could produce the same signal. Then compare the table with a model simulation of that state, for example the split jet over the Laurentide ice sheet, and note where proxies and model agree or conflict.
+
+## Common Misconceptions
+- More dust in an ice core means stronger winds. (Dust flux also rises when source regions dry out, expand or lose vegetation, so flux alone cannot separate wind strength from source changes; grain size and source fingerprints help.)
+- A shift in speleothem δ¹⁸O records a change in local temperature. (In the tropics the amount effect and changes in moisture source usually dominate, so a shift may record where the moisture came from or how much rained out along the way.)
+- Fossil pollen records past rainfall directly. (Pollen records vegetation, which also responds to temperature, seasonality, CO₂ and disturbance, so reading circulation from it requires knowing what limited the plants.)
+
 ## Questions
 
 ```yaml

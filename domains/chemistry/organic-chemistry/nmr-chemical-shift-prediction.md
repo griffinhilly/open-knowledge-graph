@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Chemical shifts (δ) are predicted by considering electron density (shielding) around the nucleus. Electron-withdrawing groups (Cl, O, N) deshield nuclei, shifting them downfield (higher ppm). Electron-donating groups shield, shifting them upfield (lower ppm). Aromatic rings exhibit ring current effects: protons inside (above/below the ring) are shielded (upfield); external protons are deshielded (downfield). Carbonyl carbons and α-carbons to heteroatoms are significantly deshielded.
 
+## How It's Best Learned
+Predict each shift before you look it up: start from a base value, add substituent effects, then compare with the measured spectrum. The series CH₄, CH₃Cl, CH₂Cl₂, CHCl₃ shows the cumulative inductive shift ending at 7.26 ppm. Then compare benzene with the alkene protons of cyclohexene: both sit on sp² carbons, and benzene's extra downfield shift comes from the ring current.
+
+## Common Misconceptions
+- A downfield signal means more electron density around the proton. (Downfield, or higher ppm, means less shielding electron density. More electron density shields the nucleus and moves the signal upfield.)
+- Any signal between 6.5 and 8.5 ppm must be an aromatic proton. (Shift ranges overlap. CHCl₃ appears at 7.26 ppm from inductive withdrawal alone, with no ring present.)
+- Being near a π system always deshields a proton. (The ring current deshields protons in the ring plane outside the ring but shields protons held above or inside it, as in the inner protons of [18]annulene.)
+- An electronegative atom shifts every proton in the molecule. (The inductive effect falls off quickly with distance and is small beyond two or three bonds.)
+
 ## Questions
 
 ```yaml

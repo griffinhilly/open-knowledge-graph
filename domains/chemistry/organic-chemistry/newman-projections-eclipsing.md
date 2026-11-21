@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A Newman projection is a diagram viewed along a C-C bond showing the three groups attached to the front atom and the three attached to the back atom. Eclipsing occurs when bonds on the front and back atoms align directly—these conformations are high-energy due to electron pair repulsion. Staggered conformations (bonds offset by 60°) are lower energy.
 
+## How It's Best Learned
+Treat each eclipsing pair as a cost and add the costs up. At about 4 kJ/mol per H–H pair, ethane's three pairs give its 12 kJ/mol barrier. Then draw eclipsed propane along C1–C2: two H–H pairs plus one H–CH₃ pair (about 6 kJ/mol) give about 14 kJ/mol. Repeat the count for each eclipsed form of butane.
+
+## Common Misconceptions
+- Eclipsed ethane is higher in energy because the hydrogens bump into each other. (The H atoms in eclipsed ethane are too far apart for much steric clash. The cost is torsional strain from the aligned C–H bonds.)
+- Eclipsed conformations are stable forms the molecule settles into. (Eclipsed forms are energy maxima on the rotation profile. The molecule passes through them while rotating between staggered minima.)
+- Gauche butane is strained because it is partly eclipsed. (Gauche is a staggered form with no torsional strain. Its extra energy is steric strain between the two nearby methyl groups.)
+- Every eclipsing interaction costs the same. (Larger groups cost more: an H–CH₃ pair costs more than an H–H pair, and a CH₃–CH₃ pair costs the most.)
+
 ## Questions
 
 ```yaml

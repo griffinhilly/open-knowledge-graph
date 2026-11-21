@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Markovnikov's rule states that in HX addition to an alkene, H adds to the carbon with more hydrogens (the less substituted carbon), and X adds to form the more substituted carbocation intermediate. This is a mechanistic consequence: the rate-determining step is carbocation formation, and more substituted carbocations are more stable. The rule applies to HX, H₂SO₄, etc., whenever a carbocation intermediate is involved.
 
+## How It's Best Learned
+Before writing any product, draw both carbocations that protonation could give and label each primary, secondary or tertiary. Work a graded set: HBr with propene, then 2-methylpropene, then 3,3-dimethyl-1-butene, where the secondary cation beside a quaternary carbon undergoes a 1,2-methyl shift. Sketch an energy diagram with the two competing protonation barriers to see why the lower one wins.
+
+## Common Misconceptions
+- Markovnikov's rule is a hydrogen-counting rule, so H goes to the carbon with more hydrogens whatever the substrate. (The rule follows from carbocation stability in the rate-determining protonation step. Counting hydrogens fails when a rearrangement moves the cation, so the mechanism is the better guide.)
+- The halide picks which carbon it bonds to, preferring the less hindered end. (The proton adds first and fixes where the positive charge sits. The halide ion then bonds to that carbocation carbon.)
+- A product with the halogen on a carbon that was not part of the double bond means the rule was broken. (A 1,2-hydride or methyl shift moved the cation to a more stable position before capture, which follows the same stability principle.)
+- The Markovnikov product forms because it is the most stable final product. (Regiochemistry is set by rates: the transition state leading to the more stable carbocation is lower in energy, so that pathway is faster.)
+
 ## Questions
 
 ```yaml

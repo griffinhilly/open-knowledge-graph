@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Markovnikov's rule states that in addition of H-X to unsymmetrical alkenes, hydrogen adds to the carbon with more hydrogens, placing the halogen on the carbon with fewer hydrogens. This occurs because the carbocation intermediate is stabilized on the more substituted carbon. Anti-Markovnikov additions occur when the mechanism avoids carbocation formation, such as hydroboration-oxidation or peroxide-catalyzed HBr addition.
 
+## How It's Best Learned
+Run one alkene, propene, through three reactions side by side: HBr alone, HBr with peroxides, and hydroboration-oxidation. For each, write the intermediate first (carbocation, carbon radical, or none in the concerted step) and then the product. Watching the regiochemistry flip as the intermediate changes shows that the mechanism, not the reagent formula, decides where H and X go.
+
+## Common Misconceptions
+- Anti-Markovnikov products are exceptions that break Markovnikov's rule. (The rule covers additions that pass through a carbocation. Radical and concerted additions fall outside its scope.)
+- Peroxides reverse the regiochemistry of any HX addition. (The peroxide effect works for HBr. With HCl and HI, one of the radical chain steps is unfavorable, so those additions stay Markovnikov.)
+- In radical HBr addition, the product flips because the radical now prefers the less substituted carbon. (The radical still forms on the more substituted carbon. Br• adds first, to the terminal carbon, so H ends up on the more substituted carbon.)
+- Markovnikov's rule is only about HX. (It applies to other electrophilic additions through a carbocation, such as acid-catalyzed hydration, which puts OH on the more substituted carbon.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ Markovnikov's rule states that in addition of H-X to unsymmetrical alkenes, hydr
   type: multiple-choice
   options:
     - "Br on the terminal carbon (CH₂), because HBr adds so that H goes to the less substituted carbon"
-    - "Br on the central carbon [(CH₃)₂CBr–CH₃], because the secondary carbocation intermediate is more stable than the primary"
+    - "Br on the central carbon [(CH₃)₂CBr–CH₃], because the tertiary carbocation intermediate is more stable than the primary"
     - "Br on the central carbon, because the central carbon has fewer hydrogens and Markovnikov's rule is a fixed law"
     - "An equal mixture of both products, because carbocation stability cannot predict regiochemistry"
   answer: 1

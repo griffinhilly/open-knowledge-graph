@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Ocean stratification—the stable density structure from light warm surface water over denser deep water—controls vertical mixing and the exchange between surface and deep waters. Strong stratification inhibits mixing and traps heat and carbon in the upper ocean, while weak stratification permits deeper penetration. Climate change increases stratification by warming the surface and freshening it with ice melt, potentially reducing deep ocean ventilation and nutrient supply.
 
+## How It's Best Learned
+Use a linear equation of state to compare warming and freshening. Near 20°C, seawater density falls by a fraction of about 2.5 × 10⁻⁴ per °C, but near 0°C by about 0.5 × 10⁻⁴; a salinity drop of 0.1 lowers it by about 0.8 × 10⁻⁴ at either temperature. Work out which change matters more in tropical and in polar water, then check against Argo profiles.
+
+## Common Misconceptions
+- Warm water lies on top of cold water everywhere in the ocean. (Density depends on salinity as well as temperature; in the Arctic, cold, fresh surface water sits above warmer, saltier water of Atlantic origin.)
+- Stronger stratification stops the ocean from absorbing heat. (The ocean still takes up most of the excess heat; stratification slows its transfer to depth, so more of it stays in the upper layers.)
+- The deep ocean mixes by slow, uniform diffusion everywhere. (Deep mixing is concentrated over rough seafloor where tides generate breaking internal waves, and deep water is renewed mainly at a few sinking sites in the North Atlantic and around Antarctica.)
+
 ## Questions
 
 ```yaml

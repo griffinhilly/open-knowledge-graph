@@ -1,0 +1,99 @@
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix-graphs.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix-graphs.md	mis	8	0	ok
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix-graphs.md	old:questions	3	3	fixed	q2: Perron-Frobenius "largest eigenvalue equals max row sum" -> no eigenvalue exceeds max row sum; q3: "multiplicity of 0 related to bipartiteness" -> spectrum symmetric about 0; "smallest eigenvalues' eigenvectors" -> largest (adjacency, not Laplacian)
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix-graphs.md	old:explainer	1	1	fixed	community-structure eigenvectors: smallest -> largest (adjacency matrix)
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix.md	how	5	0	ok
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/adjacency-matrix.md	old:explainer	1	1	fixed	zero eigenvalues of A do not count components (K2); now "equals n minus the rank of A"
+domains/mathematics/graph-theory-and-combinatorics/bipartite-matching.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/bipartite-matching.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/bipartite-matching.md	old:questions	3	3	fixed	q0: options B and C both true -> B rewritten to a false option, explanation updated; q3: garbled stem "Most maximum matching" -> "Every"; q4: matched edges k/2 -> (k-1)/2
+domains/mathematics/graph-theory-and-combinatorics/block-designs-steiner-systems.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/block-designs-steiner-systems.md	mis	8	0	ok
+domains/mathematics/graph-theory-and-combinatorics/block-designs-steiner-systems.md	old:explainer	2	2	fixed	integrality conditions mislabeled as Fisher's inequality (b >= v); a pair of OLS -> complete set of n-1 MOLS gives (n^2,n,1)-design (affine plane). Not changed: q1 uses (21,5,1), which exists (projective plane of order 4); q4 credits Fisher with BIBD theory (Yates introduced BIBDs)
+domains/mathematics/graph-theory-and-combinatorics/chromatic-number-bounds.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/chromatic-number-bounds.md	mis	6	0	ok	not changed: q4 answer says adjacent vertices share "no more than one neighbor" in a triangle-free graph (they share none)
+domains/mathematics/graph-theory-and-combinatorics/degree-sequences.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/degree-sequences.md	mis	8	0	ok
+domains/mathematics/graph-theory-and-combinatorics/degree-sequences.md	old:questions	2	2	fixed	q3: removed false P4/K1,3 shared-sequence example; q0: "remaining vertices can absorb (max 4)" -> Erdos-Gallai bound k(k-1) + sum min(d_i,k) = 2 + 2 = 4
+domains/mathematics/graph-theory-and-combinatorics/edge-coloring.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/edge-coloring.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/edge-coloring.md	old:explainer	1	1	fixed	"every vertex has degree Delta" -> "some vertex"
+domains/mathematics/graph-theory-and-combinatorics/exponential-generating-functions.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/exponential-generating-functions.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/exponential-generating-functions.md	old:questions	1	1	fixed	q2: garbled stem "most n labeled elements ... most elements" -> "all"
+domains/mathematics/graph-theory-and-combinatorics/extremal-graph-theory.md	how	5	0	ok
+domains/mathematics/graph-theory-and-combinatorics/extremal-graph-theory.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/extremal-graph-theory.md	old:questions	2	2	fixed	q3, q4: false Bondy-Simonovits claim ex(n,H)=Theta(n^(1+1/(chi-1))) -> Erdos-Stone-Simonovits (1-1/(chi-1))n^2/2 + o(n^2); open case C6 -> C8; Bondy-Simonovits restated as ex(n,C2k)=O(n^(1+1/k))
+domains/mathematics/graph-theory-and-combinatorics/extremal-graph-theory.md	old:explainer	3	3	fixed	same Bondy-Simonovits error; "more chromatic -> fewer edges" was backwards; C6 growth rate is known (C8 open)
+domains/mathematics/graph-theory-and-combinatorics/four-color-theorem.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/four-color-theorem.md	mis	8	0	ok
+domains/mathematics/graph-theory-and-combinatorics/four-color-theorem.md	old:explainer	2	2	fixed	unsupported "cartographers discovered empirically" and "nearly a century" -> Guthrie conjectured 1852, proof took more than 120 years
+domains/mathematics/graph-theory-and-combinatorics/four-color-theorem.md	old:questions	1	1	fixed	q2: garbled stem "Nearly every ... primarily three colors" -> "Every planar graph can be properly colored with three colors"
+domains/mathematics/graph-theory-and-combinatorics/generating-functions-advanced.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/generating-functions-advanced.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/generating-functions-advanced.md	q:4:explanation	1	0	ok
+domains/mathematics/graph-theory-and-combinatorics/generating-functions-advanced.md	old:explainer	4	4	fixed	(1-x/r)^alpha -> (1-x/r)^(-alpha) for n^(alpha-1); d/dy at y=1 gives the total, divide by count for the mean; BGF height example (height is not additive) replaced by expected number of leaves; Catalan formula typo (1/n+1) -> 1/(n+1)
+domains/mathematics/graph-theory-and-combinatorics/generating-functions-advanced.md	old:questions	1	1	fixed	q1 option C (the key): "cannot be solved by direct algebra" false (quadratic formula) -> "extracts coefficients without solving it"
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian-spectrum.md	how	5	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian-spectrum.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian-spectrum.md	old:questions	1	1	fixed	q3: expanders have lambda2 bounded below by a constant with bounded degree, not growing with n
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-laplacian.md	old:questions	1	1	fixed	q2: garbled stem "most-ones vector ... nearly every graph" -> "all-ones vector ... every graph"
+domains/mathematics/graph-theory-and-combinatorics/graph-minors-robertson-seymour.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-minors-robertson-seymour.md	old:questions	4	4	fixed	q0: torus has "hundreds" -> thousands known; q2: minor form of planarity is Wagner's, not Kuratowski's; q2 garbled "nearly every" -> "every"; q4: "fixed-parameter tractable" -> polynomial-time
+domains/mathematics/graph-theory-and-combinatorics/graph-minors-robertson-seymour.md	old:explainer	1	1	fixed	"fixed-parameter tractable" -> polynomial-time membership test
+domains/mathematics/graph-theory-and-combinatorics/graph-minors.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-minors.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/graph-minors.md	old:explainer	1	1	fixed	forbidden-minor definition "any minor not in the family" -> "any graph not in the family"
+domains/mathematics/graph-theory-and-combinatorics/graph-minors.md	old:questions	1	1	fixed	q3: garbled "nearly every" -> "every"
+domains/mathematics/graph-theory-and-combinatorics/hamiltonian-cycle-conditions.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/hamiltonian-cycle-conditions.md	mis	8	0	ok
+domains/mathematics/graph-theory-and-combinatorics/hamiltonian-cycle-conditions.md	old:core	1	1	fixed	Ore's theorem: "adjacent" -> "non-adjacent"
+domains/mathematics/graph-theory-and-combinatorics/hamiltonian-cycle-conditions.md	old:questions	1	1	fixed	q0: "the condition is strict" (Dirac is >= n/2) -> "the minimum degree must actually reach n/2"
+domains/mathematics/graph-theory-and-combinatorics/inclusion-exclusion-advanced-applications.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/inclusion-exclusion-advanced-applications.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/inclusion-exclusion-advanced-applications.md	old:explainer	1	1	fixed	chromatic polynomial counts colorings from a palette of k, not "exactly k colors"
+domains/mathematics/graph-theory-and-combinatorics/inclusion-exclusion-advanced-applications.md	old:questions	1	1	fixed	q3: garbled stem "can mainly ... can seldom" -> "can only ... cannot"
+domains/mathematics/graph-theory-and-combinatorics/infinite-ramsey-theory.md	mis	6	1	fixed	content correct; format: section sat after Questions/Explainer (inherited order). Reordered body to Core Idea, How, Misconceptions, Questions, Explainer; no text changed in the move
+domains/mathematics/graph-theory-and-combinatorics/infinite-ramsey-theory.md	old:questions	2	2	fixed	q1: explanation said options C and D "describe true generalizations" (they are false restrictions); q2: "2-coloring of N" -> "of the pairs from N", "should appear" -> "must appear"
+domains/mathematics/graph-theory-and-combinatorics/integer-partitions.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/integer-partitions.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/integer-partitions.md	old:explainer	2	2	fixed	conjugation is a reflection across the main diagonal, not a 90-degree rotation; Ramanujan proved the mod 5 and mod 7 cases himself, the prime-power extensions took decades
+domains/mathematics/graph-theory-and-combinatorics/integer-partitions.md	old:questions	2	2	fixed	q4: "rotating the grid 90 degrees" -> reflecting across main diagonal; q3: garbled "nearly every" -> "every"
+domains/mathematics/graph-theory-and-combinatorics/introduction-matroids.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/introduction-matroids.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/introduction-matroids.md	old:questions	2	2	fixed	q3 (marked true) overstated "wherever greedy works, a matroid underlies" -> restated as the Rado-Edmonds converse (greedy optimal for every weight function on an independence system); q4 explanation broke off mid-argument ("actually the argument is more subtle") -> standard exchange proof
+domains/mathematics/graph-theory-and-combinatorics/kuratowskis-theorem.md	how	5	0	ok
+domains/mathematics/graph-theory-and-combinatorics/kuratowskis-theorem.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/kuratowskis-theorem.md	old:core	1	1	fixed	"forbidden minors: ... no subdivision" -> "forbidden subdivisions" (title/H1 left as is; title is frontmatter)
+domains/mathematics/graph-theory-and-combinatorics/kuratowskis-theorem.md	old:questions	1	1	fixed	q1: "the unique minimal non-planar graphs" -> "up to subdivision, the only minimal non-planar graphs"
+domains/mathematics/graph-theory-and-combinatorics/kuratowskis-theorem.md	old:explainer	1	1	fixed	same minimality claim qualified "up to subdivision"
+domains/mathematics/graph-theory-and-combinatorics/latin-squares.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/latin-squares.md	mis	6	1	fixed	bullet 2: "for n >= 2 most ordered pairs never appear" is false at n = 2 (half) -> "the other n^2 - n ordered pairs never appear"
+domains/mathematics/graph-theory-and-combinatorics/latin-squares.md	old:explainer	3	3	fixed	Z_n addition table is a Latin square for every n, not only primes; exactly two 2x2 Latin squares exist; n = 10 computer search settled the projective plane (9 MOLS), not a pair of OLS (known since 1959)
+domains/mathematics/graph-theory-and-combinatorics/latin-squares.md	old:questions	3	3	fixed	q0: option D explanation muddled -> OLS pairs exist for composite orders such as 4, 8, 9, 10; q4: n = 10 ambiguity fixed; q3: garbled "nearly every cell" -> "every cell", explanation contrast aligned with stem
+domains/mathematics/graph-theory-and-combinatorics/matrix-tree-theorem.md	how	5	0	ok
+domains/mathematics/graph-theory-and-combinatorics/matrix-tree-theorem.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/matrix-tree-theorem.md	old:questions	2	2	fixed	q1: explanation said off-diagonal cofactors need not equal tau(G); every signed cofactor does (adj L = tau J). Option D (also true as written) rewritten to the false "bare determinant, no sign" version, explanation corrected; q3: garbled "primarily approximately" -> "only approximately"
+domains/mathematics/graph-theory-and-combinatorics/matrix-tree-theorem.md	old:explainer	4	4	fixed	cofactor restricted to i = j -> any i, j with sign (-1)^(i+j); Kirchhoff was a physicist, not an electrical engineer; garbled Wilson's-algorithm sentence -> outputs each spanning tree with probability 1/tau(G); "1 x 1 to (n-1) x (n-1)" -> (n-1) x (n-1)
+domains/mathematics/graph-theory-and-combinatorics/mengers-theorem.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/mengers-theorem.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/mengers-theorem.md	old:questions	1	1	fixed	q0 explanation "if you can find 3 edge-disjoint paths, the min cut is exactly 3" contradicted the new (correct) misconception bullet -> "if the maximum number ... is 3"
+domains/mathematics/graph-theory-and-combinatorics/network-flows.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/network-flows.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/planar-graphs-kuratowski-wagner.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/planar-graphs-kuratowski-wagner.md	old:explainer	1	1	fixed	linear-time planarity tests do not work by searching for K5/K3,3 subdivisions -> they can return one as a certificate
+domains/mathematics/graph-theory-and-combinatorics/planar-graphs-kuratowski-wagner.md	old:questions	1	1	fixed	q2: garbled "nearly every" -> "every"
+domains/mathematics/graph-theory-and-combinatorics/ramsey-numbers-and-bounds.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/ramsey-numbers-and-bounds.md	old:questions	3	3	fixed	q2 and q4: R(5,5) upper bound 48 -> 46 (Angeltveit-McKay 2024), q2 garbled "most edge colorings" -> "all"; q4 explanation: 2^(n^2/2) is not doubly exponential. Not verified: R(6,6) <= 165 in q4 answer
+domains/mathematics/graph-theory-and-combinatorics/ramsey-numbers-and-bounds.md	old:explainer	2	2	fixed	lower bound 2^(k/2) does not "match" 4^k exponentially (bases sqrt2 vs 4); R(5,5) 48 -> 46
+domains/mathematics/graph-theory-and-combinatorics/ramsey-theory-foundations.md	how	3	0	ok
+domains/mathematics/graph-theory-and-combinatorics/ramsey-theory-foundations.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/ramsey-theory-foundations.md	old:questions	1	1	fixed	q3: R(5,5) upper bound 48 -> 46
+domains/mathematics/graph-theory-and-combinatorics/ramsey-theory-foundations.md	old:explainer	1	1	fixed	R(5,5) upper bound 48 -> 46
+domains/mathematics/graph-theory-and-combinatorics/turans-theorem.md	how	4	0	ok
+domains/mathematics/graph-theory-and-combinatorics/turans-theorem.md	mis	6	0	ok
+domains/mathematics/graph-theory-and-combinatorics/turans-theorem.md	old:explainer	1	1	fixed	removed claim that Turan's theorem underlies Kruskal-Katona (shadows of set families)
+domains/mathematics/graph-theory-and-combinatorics/turans-theorem.md	old:questions	2	2	fixed	q2 (marked true): "unequal sizes" includes sizes differing by 1, where no transfer helps -> "differ in size by 2 or more"; garbled vertex-transfer explanation -> net change a - b - 1 >= 1

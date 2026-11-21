@@ -36,6 +36,11 @@ Abrupt climate change arises from nonlinearities in ocean circulation, ice-sheet
 ## How It's Best Learned
 Compare high-resolution paleoclimate records (ice cores, marine sediments, speleothems) across D-O and YD events to identify common preceding conditions and trigger mechanisms. Run paleoclimate models with prescribed freshwater forcing to simulate abrupt transitions and compare to observations.
 
+## Common Misconceptions
+- An abrupt climate change needs an equally abrupt cause, such as a sudden jump in solar output. (Near a threshold, a slow or modest forcing can set off a fast transition, because internal feedbacks set the pace once the threshold is crossed.)
+- Abrupt events changed climate by about the same amount everywhere. (Many were strongest around the North Atlantic, and through the bipolar seesaw parts of the Southern Hemisphere often warmed while the north cooled.)
+- A transition that happened quickly will reverse just as quickly once the trigger is removed. (A system with more than one stable state can show hysteresis, so recovery may need the forcing pushed well past the original threshold.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +52,7 @@ Compare high-resolution paleoclimate records (ice cores, marine sediments, spele
     - "A sharp drop in atmospheric CO₂ reduced the greenhouse effect, driving cooling proportional to the forcing"
     - "Increased volcanic activity injected aerosols that blocked sunlight, cooling the Northern Hemisphere directly"
   answer: 1
-  explanation: "The Younger Dryas is the canonical example of disproportionate response to modest forcing. Meltwater from glacial Lake Agassiz reduced North Atlantic surface salinity, weakening AMOC sinking and cutting poleward heat transport. This triggered ice-albedo feedbacks (cooling expanded sea ice, increasing reflectivity) and atmospheric circulation shifts — positive feedbacks that amplified the initial small perturbation into 8–16°C cooling in Greenland over decades. The forcing was the trigger; internal feedbacks did most of the work."
+  explanation: "The Younger Dryas is the canonical example of disproportionate response to modest forcing. Meltwater, likely from glacial Lake Agassiz, reduced North Atlantic surface salinity, weakening AMOC sinking and cutting poleward heat transport. This triggered ice-albedo feedbacks (cooling expanded sea ice, increasing reflectivity) and atmospheric circulation shifts — positive feedbacks that amplified the initial small perturbation into 8–16°C cooling in Greenland over decades. The forcing was the trigger; internal feedbacks did most of the work."
 
 - question: "Which combination of factors best explains why small perturbations can trigger abrupt, large-magnitude climate transitions?"
   type: multiple-choice

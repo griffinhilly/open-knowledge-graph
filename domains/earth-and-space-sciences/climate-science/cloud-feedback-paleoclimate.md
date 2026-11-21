@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Clouds affect climate through competing effects: high, thin clouds trap outgoing radiation (warming), while low, thick clouds reflect solar radiation (cooling). Cloud feedbacks remain the largest source of uncertainty in climate sensitivity. Paleoclimate records (reduced solar variability, proxy-based cloud indicators) help constrain cloud feedback strength across different climate states.
 
+## How It's Best Learned
+Separate two quantities on paper: the cloud radiative effect, which is what clouds do to the energy budget now, and the cloud feedback, which is how that effect changes per degree of warming. Then follow the paleoclimate chain for the Last Glacial Maximum: estimate forcing, estimate cooling, infer the net feedback, subtract the better-known feedbacks, and note how each step's uncertainty collects in the cloud residual.
+
+## Common Misconceptions
+- Because clouds cool the planet overall today, cloud feedback must be negative. (Clouds currently have a net cooling effect, but feedback depends on how clouds change with warming; less low cloud means less cooling, which is a positive feedback.)
+- Paleoclimate records measure past cloud cover. (Most paleoclimate constraints apply to total climate sensitivity; cloud feedback is inferred as what is left after estimating forcing and the other feedbacks, so it inherits their uncertainties.)
+- A feedback estimated from a glacial climate applies unchanged to future warming. (Feedbacks can depend on the climate state and on the spatial pattern of warming, so cold-climate estimates need adjustment before they are applied to a warmer world.)
+
 ## Questions
 
 ```yaml
