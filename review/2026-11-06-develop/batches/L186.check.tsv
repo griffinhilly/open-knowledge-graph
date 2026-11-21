@@ -1,0 +1,82 @@
+domains/chemistry/general-chemistry/acid-base-neutralization-reactions.md	how	4	0	ok
+domains/chemistry/general-chemistry/acid-base-neutralization-reactions.md	mis	8	1	fixed	bullet 1 correction overstated: "equal moles of a strong acid and a strong base give pH 7" fails for H2SO4 + NaOH or Ba(OH)2 + HCl; now "equal moles of H+ and OH-"
+domains/chemistry/general-chemistry/acid-base-strength-ka-kb-calculations.md	how	4	0	ok	ICE numbers checked (x = 1.34e-3, pH 2.87, 1.3% < 5%)
+domains/chemistry/general-chemistry/acid-base-strength-ka-kb-calculations.md	mis	8	0	ok
+domains/chemistry/general-chemistry/acid-base-strength-ka-kb-calculations.md	old:ex	1	1	fixed	writer flag 19: "strong acid has weak conjugate base, and vice versa" reads as "weak acid has strong conjugate base"; now "the weaker the acid, the stronger its conjugate base" (also removes clash with new bullet 3)
+domains/chemistry/general-chemistry/activation-energy-catalysis-reaction-pathways.md	mis	8	0	ok
+domains/chemistry/general-chemistry/bond-classification.md	how	5	0	ok
+domains/chemistry/general-chemistry/bond-classification.md	mis	8	0	ok
+domains/chemistry/general-chemistry/bond-classification.md	old:ex	1	0	ok	note only (writer flag 20): "covalent compounds form discrete molecules with lower melting points" ignores network solids; simplification, new bullet 3 covers the exception
+domains/chemistry/general-chemistry/bond-energy-and-enthaly.md	mis	8	1	fixed	bullet 4 causal clause overgeneralized: "the second bond in a double bond is weaker than the first" is false for N=N and O=O (more than twice the single bond); now scoped to C=C (pi weaker than sigma)
+domains/chemistry/general-chemistry/buffer-chemistry-le-chatelier-application.md	how	4	0	ok	pH 4.67 and 2.00 checked
+domains/chemistry/general-chemistry/buffer-chemistry-le-chatelier-application.md	mis	8	0	ok
+domains/chemistry/general-chemistry/buffer-chemistry-le-chatelier-application.md	old:ex	1	0	ok	note only (writer flag 21): "carbonate buffer system" is loose naming for carbonic acid/bicarbonate; not changed
+domains/chemistry/general-chemistry/chemical-equations-and-balancing.md	how	4	0	ok	ethane balance checked
+domains/chemistry/general-chemistry/chemical-equations-and-balancing.md	mis	8	0	ok
+domains/chemistry/general-chemistry/colligative-properties-solutions.md	how	4	0	ok	dTf = 1.86 C for 0.50 m NaCl checked
+domains/chemistry/general-chemistry/colligative-properties-solutions.md	mis	8	0	ok
+domains/chemistry/general-chemistry/colligative-properties-solutions.md	old:ex	1	1	fixed	writer flag 11: surface-blocking model of vapor pressure lowering replaced with mole fraction / Raoult's law (entropic) account
+domains/chemistry/general-chemistry/colligative-properties-solutions.md	old:q:1	1	1	fixed	writer flag 11: keyed option B and explanation used the surface-site model; reworded to mole-fraction account, key unchanged
+domains/chemistry/general-chemistry/colligative-properties-solutions.md	old:q:4:explanation	1	1	fixed	writer flag 12: "easily measured ... for micromolar solutions" (1 uM gives about 2.5 Pa); now millimolar, about 2.5 kPa at 1 mM
+domains/chemistry/general-chemistry/common-ion-effect.md	how	4	0	ok	s = 1.3e-5 vs 1.8e-9 M checked (ratio about 7,500)
+domains/chemistry/general-chemistry/common-ion-effect.md	mis	6	0	ok
+domains/chemistry/general-chemistry/common-ion-effect.md	old:q:1	1	1	fixed	writer flag 6: "adding concentrated HCl" (excess concentrated Cl- forms AgCl2- and contradicts new bullet 3); now "a slight excess of dilute HCl"
+domains/chemistry/general-chemistry/complex-ions-and-stability.md	how	4	0	ok	1e-9 ratio and Ksp x Kf = 3.1e-3 checked
+domains/chemistry/general-chemistry/complex-ions-and-stability.md	mis	8	0	ok
+domains/chemistry/general-chemistry/composition-of-compounds.md	how	4	0	ok	Fe2O3 ratio 1:1.50 checked
+domains/chemistry/general-chemistry/composition-of-compounds.md	mis	6	0	ok
+domains/chemistry/general-chemistry/composition-of-compounds.md	old:q:1:explanation	1	1	fixed	writer flag 5: said C3H12 has a different ratio and called "C2H8" option D; rewritten (C3H12 same 1:4 ratio but not simplest; CH3 and C2H6 are 1:3); key unchanged
+domains/chemistry/general-chemistry/concentration-and-molarity.md	how	3	0	ok
+domains/chemistry/general-chemistry/concentration-and-molarity.md	mis	8	0	ok
+domains/chemistry/general-chemistry/concentration-and-molarity.md	old:q:1	1	1	fixed	writer flag 14: option D held drafting chatter ("0.50... wait, you need more"); now an inverted-division distractor "0.50 M / 0.25 mol = 2.0"
+domains/chemistry/general-chemistry/concentration-and-molarity.md	old:q:0	1	0	ok	note only (writer flag 14): 0.50 mol NaCl in 0.80 L water giving 1.00 L is physically implausible (about 0.81 L); hypothetical, needs a rewrite of options, not changed
+domains/chemistry/general-chemistry/coordination-chemistry-basics.md	how	4	0	ok	oxidation states Fe(+2), Co(+3) checked
+domains/chemistry/general-chemistry/coordination-chemistry-basics.md	mis	8	0	ok
+domains/chemistry/general-chemistry/coordination-chemistry-basics.md	old:ex	1	1	fixed	writer flag 7: permanganate (d0, charge-transfer color) listed as a d-electron color; removed from the list
+domains/chemistry/general-chemistry/coordination-chemistry-basics.md	old:q:4:answer	1	1	fixed	writer flag 8: EDTA chelation for "lead, mercury, arsenic"; mercury and arsenic are treated with other chelators; now "chiefly lead"
+domains/chemistry/general-chemistry/coordination-chemistry-basics.md	old:q:1	1	0	ok	note only (writer flag 9): chelate effect explained kinetically ("breaking two bonds at once"); standard account is mainly entropic; simplification, not changed
+domains/chemistry/general-chemistry/covalent-bonding-formation.md	how	4	0	ok
+domains/chemistry/general-chemistry/covalent-bonding-formation.md	mis	6	0	ok
+domains/chemistry/general-chemistry/crystal-structures-and-properties.md	how	4	0	ok
+domains/chemistry/general-chemistry/crystal-structures-and-properties.md	mis	8	0	ok
+domains/chemistry/general-chemistry/dilution-and-solution-preparation.md	how	4	0	ok	4.2 mL and serial dilution checked
+domains/chemistry/general-chemistry/dilution-and-solution-preparation.md	mis	6	0	ok
+domains/chemistry/general-chemistry/dilution-and-solution-preparation.md	old:q:0	1	1	fixed	writer flag 15: option D "160 mL" matched no reasoning and explanation held drafting chatter; option now 175 mL (water added) and explanation cleaned
+domains/chemistry/general-chemistry/dissolution-equilibrium-and-saturation.md	how	3	0	ok
+domains/chemistry/general-chemistry/dissolution-equilibrium-and-saturation.md	mis	6	0	ok
+domains/chemistry/general-chemistry/electrochemistry-oxidation-reduction-applications.md	how	4	0	ok	1.10 V and -212 kJ checked
+domains/chemistry/general-chemistry/electrochemistry-oxidation-reduction-applications.md	mis	6	0	ok
+domains/chemistry/general-chemistry/electrolytic-cells-and-electrolysis.md	how	3	0	ok
+domains/chemistry/general-chemistry/electrolytic-cells-and-electrolysis.md	mis	8	0	ok
+domains/chemistry/general-chemistry/electrolytic-cells-and-electrolysis.md	old:q:3:explanation	1	1	fixed	writer flag 13: water reduced instead of Na+ "(lower overpotential)"; reason is reduction potential (about -0.83 V vs -2.71 V)
+domains/chemistry/general-chemistry/electron-affinity.md	how	4	0	ok
+domains/chemistry/general-chemistry/electron-affinity.md	mis	8	0	ok
+domains/chemistry/general-chemistry/electron-affinity.md	old:q:1	1	0	ok	note only (checker): explanation says nitrogen's EA is "still negative"; most tables give N as about zero or slightly endothermic (N- unbound), which would make option B also defensible; data contested, not changed
+domains/chemistry/general-chemistry/electronegativity-and-bond-polarity.md	q:4:explanation	1	0	ok
+domains/chemistry/general-chemistry/electronegativity-and-bond-polarity.md	old:q:4:answer	1	1	fixed	writer flag 10: "makes the carbon a nucleophilic target"; carbonyl carbon is electrophilic; now "an electrophilic target for nucleophiles"
+domains/chemistry/general-chemistry/electronegativity-and-polarity-continuum.md	how	4	0	ok
+domains/chemistry/general-chemistry/electronegativity-and-polarity-continuum.md	mis	6	0	ok
+domains/chemistry/general-chemistry/electronegativity-and-polarity-continuum.md	old:ex	1	0	ok	note only (writer flag 23): NaCl dEN 2.1 here vs 2.3 in bond-classification.md; different EN tables, not wrong
+domains/chemistry/general-chemistry/endothermic-and-exothermic-reactions.md	how	4	0	ok
+domains/chemistry/general-chemistry/endothermic-and-exothermic-reactions.md	mis	6	0	ok
+domains/chemistry/general-chemistry/endothermic-and-exothermic-reactions.md	old:q:3	1	0	ok	note only (writer flag 18): Explainer says endothermic vessel "feels cold" while Q3 keys "typically feels cold" as false; key is debatable, not changed
+domains/chemistry/general-chemistry/entropy-disorder-randomness-fundamentals.md	how	4	0	ok	microstate counts 1/4/6 of 16 checked
+domains/chemistry/general-chemistry/entropy-disorder-randomness-fundamentals.md	mis	6	0	ok
+domains/chemistry/general-chemistry/entropy-disorder-randomness-fundamentals.md	old:core	1	1	fixed	writer flag 16: "entropy of an isolated system always increases"; now "never decreases"
+domains/chemistry/general-chemistry/entropy-disorder-randomness-fundamentals.md	old:q:4:explanation	1	1	fixed	writer flag 17: "water evaporates spontaneously above its boiling point but condenses below it" (water evaporates below bp into unsaturated air); now scoped to 1 atm
+domains/chemistry/general-chemistry/entropy-disorder-randomness-fundamentals.md	old:q:1:explanation	1	0	ok	note only (writer flag 17): freezer used as the example of a spontaneous entropy-decreasing process; framing mixes in pumped work, not changed
+domains/chemistry/general-chemistry/equilibrium-expression-kc-kp-constants.md	how	4	0	ok	Kp = 4.6e-4 checked
+domains/chemistry/general-chemistry/equilibrium-expression-kc-kp-constants.md	old:ex	2	2	fixed	writer flags 1-2: "only dissolved species enter Kc" (gases enter Kc; file's own Q1 gives Kc = [CO2]) and "exponent comes from the rate-law derivation" (it comes from the balanced equation); both fixed
+domains/chemistry/general-chemistry/equilibrium-expression-kc-kp-constants.md	old:mis	1	1	fixed	writer flag 1: "only solutes contribute to Kc"; now "only gases and solutes"
+domains/chemistry/general-chemistry/equilibrium-expression-kc-kp-constants.md	old:q:0:explanation	1	1	fixed	writer flag 3: "Kp < Kc at any temperature above 0 K"; holds only when RT > 1 (about T > 12 K with R = 0.08206); fixed
+domains/chemistry/general-chemistry/factors-affecting-reaction-rates.md	how	3	0	ok
+domains/chemistry/general-chemistry/factors-affecting-reaction-rates.md	mis	8	0	ok
+domains/chemistry/general-chemistry/free-energy-change-spontaneity-work.md	mis	8	0	ok
+domains/chemistry/general-chemistry/free-energy-change-spontaneity-work.md	old:q:4	1	1	fixed	checker find: answer and explanation called the same-sign (dH, dS) cases "mixed-sign", contradicting the preceding sentence; now "same-sign"
+domains/chemistry/general-chemistry/galvanic-electrochemical-cells.md	mis	8	0	ok
+domains/chemistry/general-chemistry/gas-laws-ideal-gas.md	how	4	0	ok	2.4 L checked
+domains/chemistry/general-chemistry/gas-laws-ideal-gas.md	mis	6	0	ok
+domains/chemistry/general-chemistry/gas-laws-ideal-gas.md	old:q:4:answer	1	1	fixed	writer flag 4: "(286 K to 572 K)"; 10 C is 283 K; now "(283 K to 566 K)"
+domains/chemistry/general-chemistry/gas-pressure-from-kinetic-theory.md	how	5	0	ok	F = mv^2/L derivation checked
+domains/chemistry/general-chemistry/gas-pressure-from-kinetic-theory.md	mis	6	0	ok
+domains/chemistry/general-chemistry/gas-pressure-from-kinetic-theory.md	old:q:1:explanation	1	1	fixed	writer flag 22: "mean free paths between collisions with the walls" misuses the term; now "distances between collisions with the walls"

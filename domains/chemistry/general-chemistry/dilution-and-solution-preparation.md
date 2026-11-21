@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When a solution is diluted by adding solvent, the moles of solute remain constant while volume increases, decreasing molarity. The dilution equation M₁V₁ = M₂V₂ relates initial and final molarity and volume. Proper solution preparation involves dissolving a solute, then diluting to the mark in a volumetric flask to ensure accurate concentration.
 
+## How It's Best Learned
+Derive M₁V₁ = M₂V₂ from "moles before = moles after" before using it. Then plan a real preparation: 500 mL of 0.10 M HCl from 12 M stock needs V₁ = (0.10 × 500)/12 ≈ 4.2 mL. Add that acid to water already in a 500 mL volumetric flask, then fill to the mark. Finish with a serial dilution, where four 1:10 steps take 1.0 M to 1.0 × 10⁻⁴ M.
+
+## Common Misconceptions
+- "Dilute to 200 mL" means add 200 mL of water. (V₂ is the final total volume. You add enough solvent to bring the solution up to 200 mL.)
+- M₁V₁ = M₂V₂ works for any two solutions that react. (It describes diluting one solute. In a reaction such as H₂SO₄ + 2NaOH, the mole ratio from the balanced equation must be used.)
+- Mixing 50 mL of solution with 50 mL of water gives exactly 100 mL. (Volumes are close to additive for dilute aqueous solutions but not exact in general. That is one reason to fill a volumetric flask to the mark.)
+
 ## Questions
 
 ```yaml
@@ -33,9 +41,9 @@ When a solution is diluted by adding solvent, the moles of solute remain constan
     - "400 mL — calculated as (0.50 / 4.0) × 200"
     - "25 mL — calculated as M₁V₁ = M₂V₂: (4.0)(V₁) = (0.50)(200)"
     - "100 mL — calculated by dividing both concentrations"
-    - "160 mL — the volume of water needed after taking stock solution"
+    - "175 mL — the volume of water needed after taking stock solution"
   answer: 1
-  explanation: "Applying M₁V₁ = M₂V₂: (4.0 M)(V₁) = (0.50 M)(200 mL), so V₁ = 25 mL. The student takes 25 mL of stock and dilutes it to a total volume of 200 mL (not adds 200 mL of water). Option D (160 mL) is a common error: it represents the volume of water to add (200 − 25 = 175 mL, though option D shows 160 suggesting an arithmetic error), confusing 'volume of solvent added' with 'final volume.' The equation always uses final total volume, not the volume of solvent added."
+  explanation: "Applying M₁V₁ = M₂V₂: (4.0 M)(V₁) = (0.50 M)(200 mL), so V₁ = 25 mL. The student takes 25 mL of stock and dilutes it to a total volume of 200 mL (not adds 200 mL of water). Option D (175 mL) is a common error: it is roughly the volume of water to add (200 − 25 = 175 mL), not the volume of stock to take. The equation always uses final total volume, not the volume of solvent added."
 
 - question: "A student prepares a solution by dissolving the correct mass of solute in a beaker, then transfers it to a 500 mL graduated cylinder and adds water until the volume reads 500 mL. Another student uses a 500 mL volumetric flask and fills to the calibration mark. Whose preparation is more accurate, and why?"
   type: multiple-choice

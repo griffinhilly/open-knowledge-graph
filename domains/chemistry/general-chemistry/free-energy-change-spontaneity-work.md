@@ -26,6 +26,12 @@ Gibbs free energy (G = H − TS) combines enthalpy and entropy into a single cri
 ## How It's Best Learned
 Calculate ΔG from ΔH and ΔS data; analyze how temperature changes affect spontaneity; relate ΔG to K via ΔG° = −RT ln K.
 
+## Common Misconceptions
+- A spontaneous reaction happens quickly. ("Spontaneous" means thermodynamically favorable. Methane in air at room temperature has a large negative ΔG° but needs a spark to react at a noticeable rate.)
+- ΔG and ΔG° are the same quantity. (ΔG° applies to standard conditions. The actual ΔG depends on concentrations through ΔG = ΔG° + RT ln Q, so a reaction with positive ΔG° can still proceed when Q is small enough.)
+- ΔH in kJ and ΔS in J/K can go straight into ΔG = ΔH − TΔS. (Convert both to the same energy unit first. Mixing kJ and J gives an answer off by a factor of 1000.)
+- Temperature in Celsius works in ΔG = ΔH − TΔS. (T must be in kelvin. Using Celsius gives the wrong value of TΔS and the wrong crossover temperature.)
+
 ## Questions
 
 ```yaml
@@ -61,8 +67,8 @@ Calculate ΔG from ΔH and ΔS data; analyze how temperature changes affect spon
 
 - question: "Why does temperature act as a lever that can switch a reaction from non-spontaneous to spontaneous? Which types of reactions are temperature-sensitive in this way, and which are not?"
   type: short-answer
-  answer: "Temperature appears in ΔG = ΔH − TΔS as the coefficient of the entropy term, amplifying or shrinking the entropy contribution. When ΔH and ΔS have the same sign, temperature determines which term dominates: for ΔH > 0, ΔS > 0 (endothermic, entropy-increasing), there is a crossover T = ΔH/ΔS above which the reaction becomes spontaneous; for ΔH < 0, ΔS < 0 (exothermic, entropy-decreasing), there is a crossover above which the reaction becomes non-spontaneous. These mixed-sign cases are temperature-sensitive. The temperature-insensitive cases are when ΔH and ΔS have opposite signs: ΔH < 0 and ΔS > 0 gives ΔG < 0 at all temperatures (always spontaneous); ΔH > 0 and ΔS < 0 gives ΔG > 0 at all temperatures (never spontaneous)."
-  explanation: "This four-case analysis is one of the most useful frameworks in thermodynamics. Once you know the signs of ΔH and ΔS, you can predict qualitative spontaneity behavior across all temperatures without calculating ΔG numerically. The mixed-sign cases — where temperature is the controlling variable — are the most interesting chemically and include many biologically important processes like protein folding and nucleic acid hybridization."
+  answer: "Temperature appears in ΔG = ΔH − TΔS as the coefficient of the entropy term, amplifying or shrinking the entropy contribution. When ΔH and ΔS have the same sign, temperature determines which term dominates: for ΔH > 0, ΔS > 0 (endothermic, entropy-increasing), there is a crossover T = ΔH/ΔS above which the reaction becomes spontaneous; for ΔH < 0, ΔS < 0 (exothermic, entropy-decreasing), there is a crossover above which the reaction becomes non-spontaneous. These same-sign cases are temperature-sensitive. The temperature-insensitive cases are when ΔH and ΔS have opposite signs: ΔH < 0 and ΔS > 0 gives ΔG < 0 at all temperatures (always spontaneous); ΔH > 0 and ΔS < 0 gives ΔG > 0 at all temperatures (never spontaneous)."
+  explanation: "This four-case analysis is one of the most useful frameworks in thermodynamics. Once you know the signs of ΔH and ΔS, you can predict qualitative spontaneity behavior across all temperatures without calculating ΔG numerically. The same-sign cases — where temperature is the controlling variable — are the most interesting chemically and include many biologically important processes like protein folding and nucleic acid hybridization."
 ```
 
 ## Explainer

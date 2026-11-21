@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Percent composition describes the mass percentage of each element in a compound. Empirical formula is the simplest whole-number ratio of atoms in a compound, determined from percent composition or experimental data. Molecular formula is the actual number of atoms, found by dividing molecular mass by empirical formula mass.
 
+## How It's Best Learned
+Set each problem out as a table with columns for element, grams in a 100 g sample, molar mass, moles, and moles divided by the smallest. Start with 40.0% C, 6.7% H, 53.3% O, which gives CH₂O cleanly. Then try iron oxide at 69.9% Fe and 30.1% O: the ratio is Fe 1 : O 1.50, so multiply by 2 to get Fe₂O₃ instead of rounding.
+
+## Common Misconceptions
+- The mass percentages give the atom ratio directly. (Percentages are by mass, and atoms of different elements have different masses. Convert each mass to moles before comparing. CH₂O is 40% C and 53% O by mass, yet has one atom of each.)
+- Any ratio can be rounded to the nearest whole number. (A ratio near 1.5, 1.33 or 1.25 means multiplying every value by 2, 3 or 4. Rounding 1.5 to 2 gives the wrong formula.)
+- The empirical formula is the formula of the actual molecule. (It is the simplest ratio. Glucose has the empirical formula CH₂O but the molecular formula C₆H₁₂O₆.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Percent composition describes the mass percentage of each element in a compound.
     - "C₂H₆ — a 2:6 ratio of C to H"
     - "C₃H₁₂ — a 3:12 ratio of C to H"
   answer: 1
-  explanation: "Assume 100g: 75.0g C / 12.01 g/mol = 6.25 mol C; 25.0g H / 1.008 g/mol = 24.8 mol H. Divide by the smaller (6.25): C = 1, H = 24.8/6.25 ≈ 3.97 ≈ 4. The empirical formula is CH₄. Note that C₂H₈ (option D simplified) is the same ratio and is equivalent, but CH₄ is the simplest whole-number form. C₃H₁₂ and C₂H₆ represent different ratios and are incorrect."
+  explanation: "Assume 100g: 75.0g C / 12.01 g/mol = 6.25 mol C; 25.0g H / 1.008 g/mol = 24.8 mol H. Divide by the smaller (6.25): C = 1, H = 24.8/6.25 ≈ 3.97 ≈ 4. The empirical formula is CH₄. C₃H₁₂ (option D) has the same 1:4 ratio, but it is not the simplest whole-number form. CH₃ and C₂H₆ (options A and C) have a 1:3 ratio and are incorrect."
 
 - question: "Glucose (C₆H₁₂O₆) and acetic acid (C₂H₄O₂) have different empirical formulas."
   type: true-false

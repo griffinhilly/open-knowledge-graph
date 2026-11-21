@@ -27,6 +27,12 @@ Galvanic cells harness spontaneous redox reactions to generate electrical curren
 ## How It's Best Learned
 Draw cell diagrams and identify which half-reaction occurs at each electrode.
 
+## Common Misconceptions
+- The anode of a galvanic cell is the positive electrode. (In a galvanic cell the anode is negative, because oxidation leaves electrons in the electrode, and they flow out into the wire.)
+- A bigger electrode or more solution gives a higher voltage. (Cell potential depends on which half-reactions are paired and on concentrations, not on size. A larger cell can deliver more total charge at the same voltage.)
+- A cell delivers its E°cell until it suddenly runs out. (E°cell applies at standard conditions. As the reaction proceeds and concentrations change, the voltage gradually falls.)
+- Both electrodes wear away as the cell runs. (In the zinc–copper cell, the zinc anode loses mass as Zn²⁺ dissolves, while the copper cathode gains mass as copper deposits.)
+
 ## Questions
 
 ```yaml

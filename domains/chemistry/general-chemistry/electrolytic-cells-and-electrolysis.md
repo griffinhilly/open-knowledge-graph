@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Electrolytic cells use an external electrical source to drive non-spontaneous redox reactions. Unlike galvanic cells, electrons are forced into the cathode (reduction site) from an external power source.
 
+## How It's Best Learned
+Draw a galvanic cell and an electrolytic cell side by side for the same pair of half-reactions. Label the anode, the cathode, each electrode's sign, and the direction of electron flow. Then list every species in molten NaCl and in aqueous NaCl that could be reduced at the cathode, and decide which one wins in each case. Plating copper onto a key from CuSO₄ solution makes the cathode's role visible.
+
+## Common Misconceptions
+- The anode is negative in every cell, as in a battery. (Oxidation is always at the anode, but in an electrolytic cell the anode is connected to the positive terminal and the cathode to the negative terminal.)
+- Any applied voltage will drive electrolysis. (The voltage must at least equal the magnitude of the reverse cell potential, and real cells need extra overpotential on top of that.)
+- Electrolysis of any aqueous metal salt deposits the metal at the cathode. (For active metals such as sodium, water is reduced instead, giving H₂ and OH⁻.)
+- Electrons travel through the solution from one electrode to the other. (Electrons move in the wires. In the electrolyte, ions carry the charge.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ Electrolytic cells use an external electrical source to drive non-spontaneous re
 - question: "Electrolysis of molten sodium chloride and electrolysis of aqueous sodium chloride produce the same products at the cathode."
   type: true-false
   answer: false
-  explanation: "In molten NaCl, the only cations present are Na⁺, so sodium metal is produced at the cathode. In aqueous NaCl, water is also present, and H₂O is reduced preferentially at the cathode (lower overpotential), producing H₂ gas and OH⁻ rather than sodium metal. The competition between water and Na⁺ reduction in aqueous solution changes the product entirely — this is why the chlor-alkali industrial process (aqueous) produces H₂ and NaOH, not sodium metal."
+  explanation: "In molten NaCl, the only cations present are Na⁺, so sodium metal is produced at the cathode. In aqueous NaCl, water is also present, and H₂O is reduced preferentially at the cathode (its reduction potential, about −0.83 V, is far less negative than −2.71 V for Na⁺/Na), producing H₂ gas and OH⁻ rather than sodium metal. The competition between water and Na⁺ reduction in aqueous solution changes the product entirely — this is why the chlor-alkali industrial process (aqueous) produces H₂ and NaOH, not sodium metal."
 
 - question: "Why does an electrolytic cell require an external power source, and what thermodynamic condition distinguishes an electrolytic reaction from a galvanic one?"
   type: short-answer

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Reaction rate depends on concentration (higher concentration increases collision frequency), temperature (increases molecular speed and collision energy), nature of reactants (molecular structure and bonding), surface area (for heterogeneous reactions), and presence of catalysts (provides alternative lower-energy pathway). Understanding these factors is essential for controlling reaction speed in synthesis and safety.
 
+## How It's Best Learned
+Run controlled comparisons that change one factor at a time: marble chips versus powdered marble in the same dilute HCl, and an effervescent tablet in cold versus warm water. Time how long each takes to stop fizzing. Then match every result to its cause in collision theory: more frequent collisions, more energetic collisions, or a lower energy barrier.
+
+## Common Misconceptions
+- Heating speeds up a reaction mainly because molecules collide more often. (Collisions do become a little more frequent, but the larger effect is that a much bigger fraction of collisions carry energy above Ea.)
+- Raising the temperature speeds up only endothermic reactions. (Rates rise with temperature for nearly all reactions, exothermic or endothermic. The sign of ΔH affects where equilibrium lies, not this rate trend.)
+- Doubling the concentration of any reactant doubles the rate. (The effect depends on the reaction order for that reactant, found by experiment. For a second-order reactant the rate quadruples, and for a zero-order reactant it does not change.)
+- A faster reaction makes more product. (Rate controls how quickly the reaction finishes. The amount of product is set by stoichiometry and, for reversible reactions, by the equilibrium position.)
+
 ## Questions
 
 ```yaml

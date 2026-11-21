@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Coordination complexes form when a central metal ion bonds with electron-donating ligands. Ligands donate electron pairs to the metal, forming coordinate covalent bonds. Complex ions have characteristic charges and geometries.
 
+## How It's Best Learned
+Take each complex apart in a table: metal, ligands, donor atoms, coordination number, ligand charges, and metal oxidation state. For [Fe(CN)₆]⁴⁻, x + 6(−1) = −4 gives Fe²⁺ with coordination number 6. For [Co(NH₃)₅Cl]²⁺, x + 0 − 1 = +2 gives Co³⁺. If possible, watch ammonia added to copper(II) sulfate solution turn it deep blue as [Cu(NH₃)₄]²⁺ forms.
+
+## Common Misconceptions
+- The coordination number is the number of ligands. (It is the number of donor atoms bonded to the metal. [Co(en)₃]³⁺ has three ligands but a coordination number of 6, because each en binds through two atoms.)
+- The charge on a complex ion is the metal's oxidation state. (The complex's charge is the metal's charge plus the ligand charges. [Fe(CN)₆]⁴⁻ contains iron in the +2 state.)
+- Ligands must carry a negative charge. (Neutral molecules with a lone pair, such as H₂O and NH₃, are common ligands.)
+- Four-coordinate complexes are tetrahedral. (Many are, but others are square planar, such as [PtCl₄]²⁻.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ Coordination complexes form when a central metal ion bonds with electron-donatin
 
 - question: "Explain why EDTA is used medically to treat heavy metal poisoning. What property makes it so effective at removing metal ions from the body, and how does this relate to the chelate effect?"
   type: short-answer
-  answer: "EDTA is a hexadentate ligand — it has six donor atoms (two nitrogen and four oxygen) that simultaneously coordinate to a metal ion, forming an extraordinarily stable octahedral complex. Because detaching EDTA requires breaking all six metal-ligand bonds at once, the complex is thermodynamically and kinetically very stable — far more so than any combination of six monodentate ligands. When administered, EDTA binds tightly to toxic metal ions (lead, mercury, arsenic) in the bloodstream, forming stable, water-soluble complexes that are excreted through the kidneys, removing the metal from the body before it can cause further damage."
+  answer: "EDTA is a hexadentate ligand — it has six donor atoms (two nitrogen and four oxygen) that simultaneously coordinate to a metal ion, forming an extraordinarily stable octahedral complex. Because detaching EDTA requires breaking all six metal-ligand bonds at once, the complex is thermodynamically and kinetically very stable — far more so than any combination of six monodentate ligands. When administered, EDTA binds tightly to toxic metal ions, chiefly lead, in the bloodstream, forming stable, water-soluble complexes that are excreted through the kidneys, removing the metal from the body before it can cause further damage."
   explanation: "The chelate effect scales with the number of donor atoms: bidentate ligands are more stable than monodentate, and hexadentate EDTA forms among the most stable complexes known for many metals. This is why EDTA is also used industrially as a water softener (chelating calcium and magnesium ions) and in food preservation (chelating metal ions that would catalyze oxidation)."
 ```
 
@@ -70,4 +79,4 @@ A **coordination complex** consists of a central metal ion surrounded by ligands
 
 Ligands come in different varieties based on how many donor atoms they have. **Monodentate** ligands like NH₃, Cl⁻, and H₂O donate through a single atom. **Bidentate** ligands like ethylenediamine (en) have two donor atoms and grip the metal at two points, like a crab's claw — this is why multi-donor ligands are called **chelating** agents (from the Greek word for claw). Chelating ligands form more stable complexes than comparable monodentate ligands because detaching requires breaking multiple bonds simultaneously, an effect known as the **chelate effect**. EDTA, with six donor atoms, is a powerful chelating agent used in everything from water softening to medical treatment of heavy metal poisoning.
 
-The geometry of a coordination complex depends on its coordination number: two ligands typically give a linear arrangement, four can give either tetrahedral or square planar geometry, and six ligands arrange octahedrally. These geometries determine the complex's physical properties — its color, magnetic behavior, and reactivity. The vivid colors of transition metal complexes (the green of chromium(III), the purple of permanganate, the blue of copper-ammonia) arise because d-electrons absorb specific wavelengths of visible light, and the energy gap between d-orbitals depends on the geometry and the identity of the ligands. This is why adding different ligands to the same metal ion can produce dramatically different colors.
+The geometry of a coordination complex depends on its coordination number: two ligands typically give a linear arrangement, four can give either tetrahedral or square planar geometry, and six ligands arrange octahedrally. These geometries determine the complex's physical properties — its color, magnetic behavior, and reactivity. The vivid colors of transition metal complexes (the green of chromium(III), the blue of copper-ammonia) arise because d-electrons absorb specific wavelengths of visible light, and the energy gap between d-orbitals depends on the geometry and the identity of the ligands. This is why adding different ligands to the same metal ion can produce dramatically different colors.

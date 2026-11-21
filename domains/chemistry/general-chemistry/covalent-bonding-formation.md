@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Covalent bonds form when atoms share electrons to fill their valence shells. Bonds can be nonpolar (equal sharing between identical atoms) or polar (unequal sharing based on electronegativity difference). Multiple bonds (double, triple) occur when atoms share more than one pair of electrons. Bond strength depends on both bond type and atomic size.
 
+## How It's Best Learned
+Sketch potential energy against the distance between two H atoms. Energy falls as they approach, reaches a minimum at the bond length (about 74 pm), then rises steeply. The depth of that well is the bond energy. Then line up C–C, C=C and C≡C bond energies from a table and see that strength grows with each added pair, though not in proportion.
+
+## Common Misconceptions
+- A molecule with polar bonds must be a polar molecule. (Bond dipoles can cancel by symmetry. CO₂ has two polar C=O bonds but is a nonpolar molecule because it is linear.)
+- Covalent bonds are weak, which is why molecular substances melt easily. (Many covalent bonds are very strong. Molecular substances melt at low temperatures because the forces between molecules are weak, while the bonds inside each molecule stay intact.)
+- Atoms share electrons because they want a full octet. (The octet is a useful counting rule. The bond forms because the shared electrons are attracted to both nuclei, which lowers the total energy.)
+
 ## Questions
 
 ```yaml

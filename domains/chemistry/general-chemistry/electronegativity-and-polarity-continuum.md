@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Electronegativity is a measure of an atom's ability to attract electrons in a covalent bond. The electronegativity difference between atoms determines bond character on a spectrum from purely covalent (similar atoms) to ionic (very different atoms). Periodic trends in electronegativity reflect the underlying periodic trends in atomic properties.
 
+## How It's Best Learned
+Place six bonds on one ΔEN number line from 0 to about 3.3: H–H, C–H, H–Cl, H–F, Na–Cl and Li–F. Draw a dipole arrow on each polar bond pointing toward the δ– atom. Then hide the numbers, predict the order from periodic table positions alone, and check. Seeing C–H sit near H–H while H–F sits near Na–Cl breaks the habit of sorting bonds into boxes.
+
+## Common Misconceptions
+- A bond between two nonmetals is nonpolar. (Nonmetal pairs can have large ΔEN. O–H and H–F are strongly polar bonds between nonmetals.)
+- Electronegativity is a measured quantity, like mass, with one true value per element. (It is a unitless scale derived from other data. Pauling and other scales give somewhat different numbers, so tables can disagree slightly.)
+- Every compound of a metal with a nonmetal is ionic. (Large ΔEN usually gives mostly ionic bonding, but some metal compounds, such as aluminum chloride, have substantial covalent character.)
+
 ## Questions
 
 ```yaml

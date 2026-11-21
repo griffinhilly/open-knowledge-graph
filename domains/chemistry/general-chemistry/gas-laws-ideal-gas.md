@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The ideal gas law, PV = nRT, relates pressure (P), volume (V), moles (n), and temperature (T) using the gas constant R. At constant conditions, Boyle's law (P ∝ 1/V), Charles's law (V ∝ T), and Avogadro's law (V ∝ n) follow. The ideal gas model assumes no intermolecular forces and negligible particle volume, valid for most gases at moderate conditions.
 
+## How It's Best Learned
+Derive each named law from PV = nRT by circling the variables held constant: fixing n and T leaves PV = constant. Then solve before-and-after problems with P₁V₁/T₁ = P₂V₂/T₂, converting every temperature to kelvin first. A 2.0 L balloon at 300 K heated to 360 K at constant pressure grows to 2.0 × 360/300 = 2.4 L. A sealed syringe lets you feel Boyle's law directly.
+
+## Common Misconceptions
+- One mole of any gas occupies 22.4 L. (That value holds for an ideal gas at 0 °C and 1 atm. At 25 °C and 1 atm, one mole of ideal gas occupies about 24.5 L.)
+- Equal volumes of different gases at the same temperature and pressure hold different numbers of molecules, depending on molar mass. (For ideal gases, equal volumes at the same T and P hold equal numbers of moles, whatever the gas.)
+- Any value of R works with any units. (R must match the units used. Use 0.08206 L·atm/(mol·K) with liters and atmospheres, and 8.314 J/(mol·K) with pascals and cubic meters.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ The ideal gas law, PV = nRT, relates pressure (P), volume (V), moles (n), and te
 
 - question: "Why must temperature be expressed in Kelvin — not Celsius or Fahrenheit — when using the ideal gas law? What goes wrong mathematically and physically if you use Celsius?"
   type: short-answer
-  answer: "The gas laws express direct proportionalities: V ∝ T (Charles's law) and PV ∝ T (ideal gas law). These proportionalities only hold on an absolute scale where zero means zero molecular kinetic energy. Kelvin is that scale: 0 K corresponds to no thermal motion. If you substitute T = 0°C into PV = nRT, you get V = 0 (gas disappears) — physically nonsensical. If you double the Celsius temperature from 10°C to 20°C, the ideal gas law predicts volume increases by a factor of 293/283 ≈ 1.035, not 2 — because you must double the Kelvin temperature (286 K to 572 K) to double the volume. Using Celsius gives the wrong proportionality and a numerically wrong answer."
+  answer: "The gas laws express direct proportionalities: V ∝ T (Charles's law) and PV ∝ T (ideal gas law). These proportionalities only hold on an absolute scale where zero means zero molecular kinetic energy. Kelvin is that scale: 0 K corresponds to no thermal motion. If you substitute T = 0°C into PV = nRT, you get V = 0 (gas disappears) — physically nonsensical. If you double the Celsius temperature from 10°C to 20°C, the ideal gas law predicts volume increases by a factor of 293/283 ≈ 1.035, not 2 — because you must double the Kelvin temperature (283 K to 566 K) to double the volume. Using Celsius gives the wrong proportionality and a numerically wrong answer."
   explanation: "This is the most common calculation error with gas laws. The Celsius scale's zero is arbitrary (the freezing point of water), not physically meaningful. Kelvin zero is physically grounded. Any time you see T in a thermodynamics formula expressing proportionality or ratio, it means Kelvin."
 ```
 

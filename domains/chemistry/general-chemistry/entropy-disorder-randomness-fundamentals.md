@@ -22,7 +22,15 @@ status: validated
 # Entropy and Disorder in Chemistry
 
 ## Core Idea
-Entropy (S) quantifies disorder or randomness in a system. The second law of thermodynamics states that the entropy of an isolated system always increases (ΔS_universe > 0 for spontaneous processes). Entropy increases with temperature, with phase transitions to more disordered states, and with increased number of particles or particle freedom. Entropy is a state function.
+Entropy (S) quantifies disorder or randomness in a system. The second law of thermodynamics states that the entropy of an isolated system never decreases (ΔS_universe > 0 for spontaneous processes). Entropy increases with temperature, with phase transitions to more disordered states, and with increased number of particles or particle freedom. Entropy is a state function.
+
+## How It's Best Learned
+Count microstates for four labeled particles in a box with two halves. All four on the left can happen 1 way, a 3–1 split 4 ways, and a 2–2 split 6 ways, out of 16 total. The spread-out state wins because it has the most arrangements. Then predict the sign of ΔS for a list of reactions by comparing moles of gas, and check against tabulated S° values.
+
+## Common Misconceptions
+- Entropy is visible messiness, so a cluttered room has high entropy. (Thermodynamic entropy counts molecular arrangements and energy states. Rearranging everyday objects changes it by a negligible amount.)
+- An endothermic process cannot be spontaneous. (Ice melting at room temperature absorbs heat and still happens on its own, because the system's entropy rises enough to raise the universe's entropy.)
+- Elements in their standard states have zero entropy, as they have zero enthalpy of formation. (Standard entropies of elements at 298 K are positive. Zero entropy is approached only by a perfect crystal near 0 K.)
 
 ## Questions
 
@@ -60,7 +68,7 @@ Entropy (S) quantifies disorder or randomness in a system. The second law of the
 - question: "Why can't enthalpy change alone predict whether a process is spontaneous, and what role does entropy play in completing the explanation?"
   type: short-answer
   answer: "Enthalpy change measures heat flow, but some spontaneous processes are endothermic (ice melting, gas expansion) and some non-spontaneous processes are exothermic. Spontaneity depends on ΔS_universe = ΔS_system + ΔS_surroundings. Entropy captures the tendency of matter and energy to disperse into the maximum number of microstates. A process is spontaneous when the total increase in accessible arrangements (for the universe) outweighs any decrease — this is what enthalpy alone misses."
-  explanation: "This is why Gibbs free energy (ΔG = ΔH − TΔS) is needed: it combines both factors at a given temperature. At low temperatures, the enthalpy term dominates (exothermic reactions are favored); at high temperatures, the TΔS term dominates (high-entropy processes are favored). The temperature dependence reveals why some processes switch from non-spontaneous to spontaneous as temperature changes — for example, why water evaporates spontaneously above its boiling point but condenses spontaneously below it."
+  explanation: "This is why Gibbs free energy (ΔG = ΔH − TΔS) is needed: it combines both factors at a given temperature. At low temperatures, the enthalpy term dominates (exothermic reactions are favored); at high temperatures, the TΔS term dominates (high-entropy processes are favored). The temperature dependence reveals why some processes switch from non-spontaneous to spontaneous as temperature changes — for example, why water at 1 atm boils spontaneously above 100 °C, while water vapor at 1 atm condenses spontaneously below it."
 ```
 
 ## Explainer

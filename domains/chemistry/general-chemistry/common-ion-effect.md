@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The common ion effect occurs when a soluble salt sharing an ion with a sparingly soluble salt is added. The added ion shifts the dissolution equilibrium, decreasing the solubility of the sparingly soluble salt.
 
+## How It's Best Learned
+Compute the same salt's solubility twice. For AgCl (Ksp = 1.8 × 10⁻¹⁰) in pure water, s² = Ksp gives s ≈ 1.3 × 10⁻⁵ M. In 0.10 M NaCl, s(0.10 + s) = Ksp, and since s is tiny, s ≈ 1.8 × 10⁻⁹ M. Comparing the two values, roughly 7,000 times apart, makes the effect concrete. Then repeat with AgNO₃ as the source of the common ion.
+
+## Common Misconceptions
+- Adding a common ion lowers Ksp. (Ksp is fixed at a given temperature. The solubility drops because the added ion already uses part of the ion product.)
+- Adding any soluble salt lowers the solubility of a sparingly soluble salt. (The suppression needs a shared ion. A salt with no common ion, such as KNO₃ added to AgCl, does not suppress solubility and can raise it slightly through ionic-strength effects.)
+- Adding more of the common ion keeps lowering the solubility without limit. (For some salts, very high concentrations of the common ion form complex ions, such as AgCl₂⁻ in concentrated chloride, and the solubility rises again.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ The common ion effect occurs when a soluble salt sharing an ion with a sparingly
   answer: 1
   explanation: "Ksp is fixed, so with [Cl⁻] already elevated by NaCl, the product [Ag⁺][Cl⁻] would exceed Ksp if AgCl dissolved to the same extent as in pure water. The equilibrium shifts left, reducing [Ag⁺] and therefore reducing AgCl solubility. Option C is the classic mistake: Ksp doesn't change, but solubility does — the pre-existing Cl⁻ uses up part of the ion-product 'budget.'"
 
-- question: "In qualitative analysis, adding concentrated HCl to a solution is used to precipitate Ag⁺ as AgCl more completely than plain water would allow. Which principle best explains why HCl is more effective?"
+- question: "In qualitative analysis, adding a slight excess of dilute HCl to a solution is used to precipitate Ag⁺ as AgCl more completely than plain water would allow. Which principle best explains why HCl is more effective?"
   type: multiple-choice
   options:
     - "HCl lowers the pH, which destabilizes the Ag⁺ ion in solution"

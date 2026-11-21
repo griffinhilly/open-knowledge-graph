@@ -33,6 +33,15 @@ status: validated
 ## Core Idea
 Solids form repeating 3D patterns of atoms or ions. Ionic solids have alternating cations and anions in fixed arrangements. Metallic solids have atoms in close-packed arrays. Covalent network solids have all atoms bonded throughout. Molecular solids have discrete molecules held by intermolecular forces. Crystal type determines physical properties like hardness and melting point.
 
+## How It's Best Learned
+Count atoms in a unit cell with a model or drawing. A corner atom counts 1/8, an edge atom 1/4, a face atom 1/2, and a body atom 1. A face-centered cubic cell gives 8 × 1/8 + 6 × 1/2 = 4 atoms. Then sort a list of solids (NaCl, copper, diamond, ice, sugar) into the four types using melting point, hardness and conductivity in solid and liquid form.
+
+## Common Misconceptions
+- All solids are crystalline. (Glass and many plastics are amorphous solids, with no long-range repeating pattern.)
+- Every atom drawn in a unit cell belongs to that cell. (Atoms on corners, edges and faces are shared with neighboring cells, so a face-centered cubic cell contains 4 atoms, not 14.)
+- Melting a molecular solid breaks its covalent bonds. (Melting separates the molecules from each other. The covalent bonds inside each molecule stay intact.)
+- Covalent network solids cannot conduct electricity. (Most are insulators, but graphite conducts along its carbon layers because some of its electrons are delocalized.)
+
 ## Questions
 
 ```yaml

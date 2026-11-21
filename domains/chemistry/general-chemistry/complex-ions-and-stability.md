@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Complex ion stability is measured by the formation constant Kf. Higher Kf values indicate more stable complexes. Equilibrium calculations for complex formation parallel those for other equilibrium systems.
 
+## How It's Best Learned
+Rearrange Kf to give the ratio of free metal to complex. For [Cu(NH₃)₄]²⁺ (Kf ≈ 1 × 10¹³) with free NH₃ at 0.10 M, [Cu²⁺]/[Cu(NH₃)₄²⁺] = 1/(Kf × 0.10⁴) = 1 × 10⁻⁹. Next, add the equations for AgCl dissolving and for [Ag(NH₃)₂]⁺ forming, and multiply their constants: Ksp × Kf ≈ 3 × 10⁻³. That single number shows why ammonia dissolves AgCl.
+
+## Common Misconceptions
+- A large Kf means the complex forms quickly. (Kf describes the equilibrium position, not the rate. Some very stable complexes exchange ligands slowly and others exchange them fast.)
+- Ammonia dissolves AgCl by reacting with the chloride ion. (Ammonia binds Ag⁺ to form [Ag(NH₃)₂]⁺. Removing free Ag⁺ pulls the dissolution equilibrium to the right.)
+- The overall formation constant is the sum of the stepwise constants. (When reactions add, their equilibrium constants multiply, so Kf = K₁ × K₂ × … × Kn.)
+- Kf values rank stability directly even when the complexes bind different numbers of ligands. (When n differs, Kf has different units and the free metal fraction depends on [L]ⁿ. Compare by calculating free metal at the actual ligand concentration.)
+
 ## Questions
 
 ```yaml

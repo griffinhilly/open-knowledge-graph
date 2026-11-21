@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Exothermic reactions release heat (ΔH < 0); endothermic reactions absorb heat (ΔH > 0). The sign and magnitude of ΔH determine heat flow between system and surroundings.
 
+## How It's Best Learned
+Draw enthalpy diagrams for methane combustion and for dissolving ammonium nitrate, placing products below or above reactants and labeling the gap ΔH. Then dissolve calcium chloride and ammonium nitrate in separate cups of water and record the temperature changes. For each, treat the dissolving salt as the system and the water as the surroundings, and state which way heat flowed and the sign of ΔH.
+
+## Common Misconceptions
+- A rising thermometer reading means the reaction absorbed heat. (The thermometer measures the surroundings. A rise means the reaction released heat into the water, so ΔH is negative.)
+- Exothermic reactions happen on their own and endothermic ones need heating. (The sign of ΔH does not decide whether a process occurs. Ammonium nitrate dissolves on its own while absorbing heat, and many exothermic reactions need a spark to start.)
+- A reaction's ΔH is a fixed amount of heat no matter how much reacts. (ΔH is given per mole of reaction as written. Burning twice as much methane releases twice as much heat.)
+
 ## Questions
 
 ```yaml

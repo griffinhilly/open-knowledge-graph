@@ -37,6 +37,15 @@ status: validated
 ## Core Idea
 Chemical equations show reactants (left side) converting to products (right side) through breaking and forming bonds. Balancing equations ensures mass is conserved: the same number of each element's atoms appears on both sides. Coefficients (not subscripts) are adjusted to balance. Equation type (synthesis, combustion, etc.) indicates the reaction type.
 
+## How It's Best Learned
+Keep an atom inventory under the equation, one column per element, and update it after every coefficient change. Build H₂ and O₂ with model kits and rearrange them into water to see why 2H₂ + O₂ → 2H₂O needs a second H₂. Then balance ethane combustion: C₂H₆ + 7/2 O₂ → 2CO₂ + 3H₂O, and double everything to clear the fraction: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.
+
+## Common Misconceptions
+- A balanced equation has the same number of molecules on each side. (Atoms of each element are conserved, but the number of molecules can change. In 2H₂ + O₂ → 2H₂O, three molecules become two.)
+- A coefficient multiplies only the first element in the formula. (A coefficient multiplies every atom in the formula. 3H₂O contains 6 hydrogen atoms and 3 oxygen atoms.)
+- Coefficients give the masses of reactants and products. (Coefficients give ratios of particles or moles. Converting to grams requires each substance's molar mass.)
+- If an equation balances, the reaction will happen. (Balancing only accounts for atoms. Whether and how fast a reaction occurs depends on thermodynamics and kinetics.)
+
 ## Questions
 
 ```yaml

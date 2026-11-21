@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bonds are classified based on electronegativity difference and electron behavior. Ionic bonds (Δ EN > 1.7) involve electron transfer; covalent bonds (Δ EN < 1.7) involve sharing; metallic bonds involve delocalized electrons in a lattice. This classification predicts compound properties like melting point, solubility, and conductivity.
 
+## How It's Best Learned
+Draw a number line of ΔEN from 0 to about 3.3. Place H₂ (0), HCl (about 1.0) and NaCl (about 2.3) on it, and mark 1.7 as a fuzzy zone rather than a wall. Set metals such as copper in a separate box, since metallic bonding is defined by delocalized electrons, not by ΔEN. Then fill in a table of predicted melting point and conductivity (solid, molten, dissolved) for each bond type.
+
+## Common Misconceptions
+- A ΔEN above 1.7 guarantees an ionic compound. (The cutoff is a rough guide. HF has a ΔEN of about 1.8 but is a covalent molecule.)
+- Ionic solids conduct electricity because they are made of charged particles. (In the solid, the ions are held in fixed lattice positions. Ionic compounds conduct when melted or dissolved, because then the ions can move.)
+- Every covalently bonded substance is made of small molecules with low melting points. (Network covalent solids such as diamond and quartz are held together by covalent bonds throughout, so they melt only at very high temperatures.)
+- Metallic bonds are covalent bonds between metal atoms. (Covalent bonds share electron pairs between specific atoms. In a metal, the valence electrons are spread across the whole lattice.)
+
 ## Questions
 
 ```yaml

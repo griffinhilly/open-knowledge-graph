@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Electron affinity is the energy change when an atom gains an electron. Nonmetals generally have higher electron affinity than metals, reflecting their tendency to gain electrons.
 
+## How It's Best Learned
+Plot electron affinity across periods 2 and 3 from a data table, next to a plot of ionization energy. Mark the elements that break the trend, such as nitrogen and the noble gases. For each one, draw an orbital box diagram showing where the incoming electron must go: into a half-filled 2p orbital for nitrogen, or into a new shell for neon. Then compare F and Cl.
+
+## Common Misconceptions
+- Electron affinity and electronegativity are the same property. (Electron affinity is the energy change when an isolated gas-phase atom gains an electron. Electronegativity describes how strongly an atom pulls on shared electrons in a bond.)
+- A larger electron affinity is always a larger positive number. (Sources differ. Some report the energy change, which is negative when energy is released, and others report the energy released as a positive number. Check the convention before comparing values.)
+- Fluorine has the most negative electron affinity because it is the most electronegative element. (Chlorine's electron affinity is more negative, because fluorine's small 2p orbitals crowd the added electron.)
+- Adding a second electron to an anion also releases energy. (Adding an electron to a negative ion is usually endothermic. O⁻ + e⁻ → O²⁻ absorbs energy, because the electron is repelled by the ion's negative charge.)
+
 ## Questions
 
 ```yaml

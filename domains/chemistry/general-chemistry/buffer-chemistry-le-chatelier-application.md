@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 A buffer solution resists pH change when small amounts of acid or base are added. Effective buffers contain a weak acid and its conjugate base (or weak base and its conjugate acid) in roughly equal amounts. The Henderson-Hasselbalch equation relates pH to buffer composition: pH = pKa + log([A−]/[HA]). Buffers work via Le Chatelier shifts.
 
+## How It's Best Learned
+Track moles before and after an addition. A 1.0 L buffer holds 0.10 mol acetic acid and 0.10 mol acetate (pKa 4.76), so pH = 4.76. Add 0.010 mol HCl: acetate falls to 0.09 mol and acid rises to 0.11 mol, so pH = 4.76 + log(0.09/0.11) ≈ 4.67. The same HCl in 1.0 L of pure water gives pH 2.00. That contrast shows what a buffer does.
+
+## Common Misconceptions
+- A buffer keeps the pH exactly constant. (A buffer reduces the change in pH. The pH still shifts a little, and it shifts a lot once one component is used up.)
+- Any acid mixed with its salt makes a buffer, such as HCl with NaCl. (Cl⁻ is too weak a base to take up added H⁺. A buffer needs a weak acid and its conjugate base, or a weak base and its conjugate acid.)
+- Buffers hold solutions at pH 7. (A buffer holds the pH near the pKa of its weak acid. An acetate buffer works near pH 4.8.)
+- Diluting a buffer with water changes its pH a lot. (Dilution leaves the [A⁻]/[HA] ratio unchanged, so the pH stays about the same. The buffer's capacity drops.)
+
 ## Questions
 
 ```yaml

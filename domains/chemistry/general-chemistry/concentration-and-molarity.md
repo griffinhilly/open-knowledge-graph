@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Molarity (M) is moles of solute per liter of solution: M = n/V. It is the most common unit for solution concentration in chemistry. Other units include molality (moles per kg solvent), mass percent, and parts per million. Molarity allows chemists to calculate reactant amounts in solution-based reactions.
 
+## How It's Best Learned
+Make a solution with a volumetric flask, or follow a diagram of one: dissolve 5.84 g NaCl (0.100 mol) in some water, then fill to the 100.0 mL mark to get 1.00 M. Then treat molarity as a conversion factor, writing units at each step: 25.0 mL × (1 L/1000 mL) × 0.200 mol/L = 5.00 × 10⁻³ mol.
+
+## Common Misconceptions
+- Pouring out part of a solution lowers its molarity. (Any portion of a uniform solution has the same molarity. A smaller portion contains fewer moles because its volume is smaller.)
+- The volume in M = n/V is the volume of water added. (It is the volume of the final solution. The solute can change the total volume, so you fill to the mark after dissolving.)
+- Molarity and molality are the same thing. (Molality is moles per kilogram of solvent. The two are close for dilute aqueous solutions but differ noticeably for concentrated ones.)
+- A 1.0 M solution of any salt contains 1.0 mol of particles per liter. (Molarity counts formula units. A liter of 1.0 M CaCl₂ contains 1.0 mol Ca²⁺ and 2.0 mol Cl⁻.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ Molarity (M) is moles of solute per liter of solution: M = n/V. It is the most c
     - "0.125 L — because 0.25 mol × 0.50 M = 0.125"
     - "0.50 L — because 0.25 mol ÷ 0.50 M = 0.50 L"
     - "0.50 L — because 0.50 M solution contains 0.50 mol per 0.50 L"
-    - "2.0 L — because 0.25 mol × (1 L / 0.50 mol) = 0.50... wait, you need more"
+    - "2.0 L — because 0.50 M ÷ 0.25 mol = 2.0"
   answer: 1
   explanation: "Rearranging M = n/V gives V = n/M = 0.25 mol ÷ 0.50 mol/L = 0.50 L. You measure 500 mL of the stock solution, which contains exactly 0.50 mol/L × 0.50 L = 0.25 mol of HCl. Option A is a dimensional-analysis error that multiplies instead of divides. This calculation — converting a mole requirement into a volume measurement — is the core practical application of molarity, used in every titration, dilution, and solution-based synthesis."
 

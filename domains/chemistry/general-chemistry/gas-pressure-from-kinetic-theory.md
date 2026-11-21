@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Gas pressure arises from the cumulative force of molecular collisions with container walls. Increased temperature increases molecular speed and collision frequency, raising pressure. Increased volume decreases collision frequency, lowering pressure. This molecular explanation unifies all gas law relationships into a coherent picture.
 
+## How It's Best Learned
+Follow one molecule bouncing between two walls a distance L apart at speed v. Each hit gives the wall momentum 2mv, and hits on one wall come v/(2L) times per second, so the average force is mv²/L. Doubling L halves the force, which is Boyle's law for one molecule. Doubling v quadruples it, which matches pressure rising with kinetic energy and so with temperature.
+
+## Common Misconceptions
+- At the same temperature, heavier gas molecules exert more pressure. (At the same temperature, all gases have the same average kinetic energy, so heavier molecules move more slowly. Equal numbers of molecules in equal volumes give the same pressure.)
+- Gas pressure pushes mainly downward, like the weight of a solid. (Molecules move in all directions, so a gas pushes equally on every wall. In a lab-sized container, gravity makes a negligible difference.)
+- Molecules lose energy each time they hit a wall, so a gas in a closed box would slowly stop pushing. (When the walls are at the same temperature as the gas, collisions transfer no net energy on average, and the pressure stays steady.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Gas pressure arises from the cumulative force of molecular collisions with conta
     - "Molecular speeds are unchanged (temperature is constant), but molecules travel shorter distances between wall collisions, so each unit of wall area receives more hits per second"
     - "The molecules become denser and heavier when compressed, delivering more force per collision"
   answer: 2
-  explanation: "At constant temperature, molecular speeds do not change — kinetic energy (and therefore speed) depends only on temperature. What changes when volume decreases is the distance molecules must travel before hitting a wall: smaller volume means shorter mean free paths between collisions with the walls. More collisions per second per unit area means more force per unit area — higher pressure. This is Boyle's law derived from first principles. Option A is the most tempting wrong answer: molecules do not actually speed up when compressed (that would change the temperature)."
+  explanation: "At constant temperature, molecular speeds do not change — kinetic energy (and therefore speed) depends only on temperature. What changes when volume decreases is the distance molecules must travel before hitting a wall: smaller volume means shorter distances between collisions with the walls. More collisions per second per unit area means more force per unit area — higher pressure. This is Boyle's law derived from first principles. Option A is the most tempting wrong answer: molecules do not actually speed up when compressed (that would change the temperature)."
 
 - question: "Gas pressure is a property that individual molecules possess and carry with them, which they deliver to the container walls upon collision."
   type: true-false

@@ -27,6 +27,12 @@ Bond energy is the energy required to break a bond. ΔH for a reaction equals en
 ## How It's Best Learned
 Use bond energy tables to calculate ΔH; compare with other methods like Hess's Law.
 
+## Common Misconceptions
+- Breaking chemical bonds releases energy. (Breaking any bond takes energy. Energy is released when new bonds form, and a reaction is exothermic when the bonds formed are stronger than the bonds broken.)
+- ΔH equals the energy of bonds formed minus the energy of bonds broken. (The order is reversed: ΔH ≈ Σ(bonds broken) − Σ(bonds formed). Swapping the terms flips the sign of the answer.)
+- A bond energy calculation gives the exact ΔH of a reaction. (Table values are averages over many molecules and assume gas-phase species, so the result is an estimate. Enthalpies of formation give more exact values.)
+- A double bond is twice as strong as a single bond between the same atoms. (A C=C bond is stronger than a C–C bond but less than twice as strong, because its second bond (the π bond) is weaker than the first (the σ bond).)
+
 ## Questions
 
 ```yaml

@@ -1,0 +1,69 @@
+domains/chemistry/general-chemistry/gas-stoichiometry.md	how	3	0	ok
+domains/chemistry/general-chemistry/gas-stoichiometry.md	mis	8	0	ok
+domains/chemistry/general-chemistry/gas-stoichiometry.md	old:ex	1	1	fixed	writer flag 10: "exactly 22.4 liters" changed to "about 22.4 liters" (22.414 L at 0 °C, 1 atm)
+domains/chemistry/general-chemistry/half-reactions-and-balancing.md	mis	8	0	ok
+domains/chemistry/general-chemistry/henrys-law-gas-solubility.md	how	3	0	ok
+domains/chemistry/general-chemistry/henrys-law-gas-solubility.md	mis	8	0	ok
+domains/chemistry/general-chemistry/hess-law-enthalpy-of-reaction.md	mis	8	0	ok
+domains/chemistry/general-chemistry/hybridization-introduction.md	mis	8	0	ok
+domains/chemistry/general-chemistry/ion-formation-from-electron-transfer.md	how	3	0	ok
+domains/chemistry/general-chemistry/ion-formation-from-electron-transfer.md	mis	8	0	ok
+domains/chemistry/general-chemistry/ion-formation-from-electron-transfer.md	old:ex	2	2	fixed	writer flag 3: "Removing those electrons is energetically favorable" (ionization is always endothermic) and "IE is modest because the atom gains so much stability" rewritten: removal costs energy but far less than a core electron; Na's IE is modest because the 3s electron is distant and shielded
+domains/chemistry/general-chemistry/ion-formation-from-electron-transfer.md	old:q:3:explanation	1	0	ok	noted, not fixed: explanation says ion formation is "driven by" reaching a noble-gas configuration and that Na loses an electron equally with or without Cl⁻ nearby; this teaches the octet-as-driving-force idea (lattice energy pays for ion formation in NaCl), and the answer key "false" is arguable; fixing needs a question rewrite. Explainer paras 1 and 4 keep the same framing.
+domains/chemistry/general-chemistry/ionic-bonding-formation.md	how	3	0	ok
+domains/chemistry/general-chemistry/ionic-bonding-formation.md	mis	8	0	ok
+domains/chemistry/general-chemistry/ionization-energy-and-electron-removal.md	how	3	0	ok
+domains/chemistry/general-chemistry/ionization-energy-and-electron-removal.md	mis	8	0	ok
+domains/chemistry/general-chemistry/ionization-energy-and-electron-removal.md	old:q:3:explanation	1	1	fixed	writer flag 6: "dips across each period ... reproducible across periods" is false for period 5 (In > Sr, Te > Sb); limited to periods 2 and 3, and "2p subshell" changed to "p subshell" so it also fits period 3
+domains/chemistry/general-chemistry/isotopes-and-atomic-mass.md	how	3	0	ok
+domains/chemistry/general-chemistry/isotopes-and-atomic-mass.md	mis	8	0	ok
+domains/chemistry/general-chemistry/isotopes-and-atomic-mass.md	old:ex	1	1	fixed	writer flag 11: "no element has a whole-number atomic mass because the average always reflects the mixture" is wrong for single-isotope elements (F, Na, Al); narrowed to carbon's atomic mass
+domains/chemistry/general-chemistry/kinetic-molecular-theory.md	how	3	0	ok
+domains/chemistry/general-chemistry/kinetic-molecular-theory.md	mis	8	0	ok
+domains/chemistry/general-chemistry/kinetic-molecular-theory.md	old:q:1:explanation	1	1	fixed	writer flag 4: explanation gave molecular volume as a cause of pressure below ideal; excluded volume raises pressure above ideal. Rewrote so attractions explain the low pressure and volume is stated to act the other way. Keyed option still correct.
+domains/chemistry/general-chemistry/le-chatelier-principle-applications.md	mis	8	0	ok
+domains/chemistry/general-chemistry/le-chatelier-principle-applications.md	old:ex	1	1	fixed	writer flag 5: "increased the numerator's reactant" (N₂ is in the denominator) changed to "increased a reactant concentration"
+domains/chemistry/general-chemistry/le-chatelier-principle-applications.md	old:q:3:explanation	1	0	ok	noted, not fixed: quotes "The Explainer explicitly states", a page-internal reference in a quiz explanation; not a factual error
+domains/chemistry/general-chemistry/limiting-reagent-determination.md	how	4	0	ok
+domains/chemistry/general-chemistry/limiting-reagent-determination.md	mis	8	0	ok
+domains/chemistry/general-chemistry/metallic-bonding-and-conductivity.md	how	3	0	ok
+domains/chemistry/general-chemistry/metallic-bonding-and-conductivity.md	mis	6	0	ok
+domains/chemistry/general-chemistry/molar-mass-and-conversions.md	how	3	0	ok
+domains/chemistry/general-chemistry/molar-mass-and-conversions.md	mis	6	0	ok
+domains/chemistry/general-chemistry/molar-mass-and-conversions.md	old:q:3:explanation	1	0	ok	noted, not fixed: writer flag 12, the amu/g-per-mol match was exact by definition before the 2019 SI change and is now approximate (to about 1 part in 10⁹); the explanation also uses "seamless"
+domains/chemistry/general-chemistry/molecular-geometry-basics.md	how	3	0	ok
+domains/chemistry/general-chemistry/molecular-geometry-basics.md	mis	6	0	ok
+domains/chemistry/general-chemistry/molecular-geometry-prediction.md	how	3	0	ok
+domains/chemistry/general-chemistry/molecular-geometry-prediction.md	mis	8	0	ok
+domains/chemistry/general-chemistry/orbital-theory-and-shapes.md	how	3	0	ok
+domains/chemistry/general-chemistry/orbital-theory-and-shapes.md	mis	8	0	ok
+domains/chemistry/general-chemistry/orbital-theory-and-shapes.md	old:q:3:question	1	1	fixed	writer flag 8: typo "they most have" changed to "they must have"; also "most orbitals within the second principal shell share the same n" changed to "all orbitals", since every n = 2 orbital has n = 2
+domains/chemistry/general-chemistry/oxidation-reduction-reactions.md	how	3	0	ok
+domains/chemistry/general-chemistry/oxidation-reduction-reactions.md	mis	8	0	ok
+domains/chemistry/general-chemistry/oxidation-reduction-reactions.md	old:core	1	1	fixed	writer flag 1: "Most acid-base and synthesis reactions are actually redox reactions" is false (HCl + NaOH has no oxidation-number change); now "Many synthesis reactions are redox reactions, but acid-base neutralizations such as HCl + NaOH are not."
+domains/chemistry/general-chemistry/oxidation-reduction-reactions.md	old:q:1:explanation	1	1	fixed	writer flag 2: deleted the garbled, self-contradicting tail "... except in reverse"
+domains/chemistry/general-chemistry/partial-pressure-and-mole-fraction.md	how	3	0	ok
+domains/chemistry/general-chemistry/partial-pressure-and-mole-fraction.md	mis	8	0	ok
+domains/chemistry/general-chemistry/percent-yield-calculations.md	how	4	0	ok
+domains/chemistry/general-chemistry/percent-yield-calculations.md	mis	8	0	ok
+domains/chemistry/general-chemistry/polar-covalent-bonds-and-dipoles.md	how	3	0	ok
+domains/chemistry/general-chemistry/polar-covalent-bonds-and-dipoles.md	mis	8	0	ok
+domains/chemistry/general-chemistry/polarity-and-dipole-moments.md	how	3	0	ok
+domains/chemistry/general-chemistry/polarity-and-dipole-moments.md	mis	8	0	ok
+domains/chemistry/general-chemistry/polarity-and-dipole-moments.md	old:ex	1	0	ok	noted, not fixed: "Symmetric molecules — linear with identical bonds, trigonal planar, tetrahedral with four identical substituents — always cancel" leaves trigonal planar unqualified (H₂C=O is trigonal planar and polar); the "symmetric" heading may cover it
+domains/chemistry/general-chemistry/precipitation-equilibrium-and-common-ion.md	mis	8	1	fixed	bullet 3 gave s ≈ 1.8 × 10⁻⁹ M as AgCl's solubility in 0.10 M NaCl; that is the simple-model value, but at 0.10 M Cl⁻ AgCl₂⁻ formation makes the real solubility about 10⁻⁶ M (and the writer's own flag 7 makes this point). Reframed as what the simple Ksp calculation gives, noting complex ions raise the measured value.
+domains/chemistry/general-chemistry/precipitation-equilibrium-and-common-ion.md	old:ex	1	1	fixed	writer flag 7: "its presence always decreases the solubility" is too strong (AgCl redissolves as AgCl₂⁻ at high Cl⁻); dropped "always"
+domains/chemistry/general-chemistry/rate-laws-experimental-determination-orders.md	how	3	0	ok
+domains/chemistry/general-chemistry/rate-laws-experimental-determination-orders.md	mis	8	0	ok
+domains/chemistry/general-chemistry/reaction-coordinate-diagrams.md	q:4:explanation	4	0	ok
+domains/chemistry/general-chemistry/reaction-mechanisms-elementary-steps.md	how	3	0	ok
+domains/chemistry/general-chemistry/reaction-mechanisms-elementary-steps.md	mis	8	0	ok
+domains/chemistry/general-chemistry/reaction-mechanisms-elementary-steps.md	old:q:3:question	1	1	fixed	writer flag 9: "overall balanced equation ... is first order in A" changed to "experimentally determined rate law ... is first order in A"; orders belong to the rate law
+domains/chemistry/general-chemistry/reaction-quotient-direction-of-reaction.md	how	3	0	ok
+domains/chemistry/general-chemistry/reaction-quotient-direction-of-reaction.md	mis	8	0	ok
+domains/chemistry/general-chemistry/reaction-quotient-q.md	mis	8	0	ok
+domains/chemistry/general-chemistry/reaction-rate-and-factors-affecting-rate.md	mis	8	0	ok
+domains/chemistry/general-chemistry/reaction-rate-and-factors-affecting-rate.md	q:4:explanation	3	0	ok
+domains/chemistry/general-chemistry/reaction-rate-and-factors-affecting-rate.md	old:ex	1	0	ok	noted, not fixed: writer flag 13, the Explainer's surface-area paragraph and q:2 explanation use sugar dissolving (a physical process) to illustrate reaction rate; imprecise, not false
+domains/chemistry/general-chemistry/resonance-structures.md	how	3	0	ok
+domains/chemistry/general-chemistry/resonance-structures.md	mis	8	0	ok

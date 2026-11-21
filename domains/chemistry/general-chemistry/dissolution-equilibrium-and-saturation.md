@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A saturated solution contains the maximum dissolved solute at a given temperature; the dissolution process and crystallization are in dynamic equilibrium. An unsaturated solution contains less solute and can dissolve more. A supersaturated solution temporarily contains more dissolved solute than saturation but is unstable and will crystallize when disturbed.
 
+## How It's Best Learned
+Read points off a solubility curve and label each one unsaturated (below the curve), saturated (on it) or supersaturated (above it). Then use the seed-crystal test on three unknown solutions: the crystal dissolves, stays the same size, or sets off crystallization. If possible, watch a cooled supersaturated sodium acetate solution crystallize when seeded, and feel the flask warm.
+
+## Common Misconceptions
+- A saturated solution is a concentrated solution. (Saturation depends on how soluble the solute is. A saturated solution of AgCl is very dilute, while an unsaturated sugar solution can be very concentrated.)
+- Stirring or grinding the solid lets more dissolve in a saturated solution. (Stirring and grinding make solute dissolve faster. They do not raise the amount that can dissolve at that temperature.)
+- Heating a solvent increases the solubility of every solute. (Most solids become more soluble when heated, but gases become less soluble, and a few solids, such as calcium hydroxide, are less soluble in hot water.)
+
 ## Questions
 
 ```yaml

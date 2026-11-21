@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Electrochemistry involves the transfer of electrons between chemical species. In redox reactions, oxidation is loss of electrons and reduction is gain. Oxidation states track electron transfer and balance redox equations. Electrochemical cells harness electron flow to do work (galvanic cells) or use electrical energy to drive non-spontaneous reactions (electrolytic cells).
 
+## How It's Best Learned
+Draw a zinc–copper cell and label the anode, the cathode, electron flow in the wire, and ion flow in the salt bridge. Write both half-reactions with their E° values and compute E°cell = 0.34 − (−0.76) = 1.10 V. Then find ΔG° = −nFE° = −2 × 96,485 × 1.10 ≈ −212 kJ. Finally, redraw it as an electrolytic cell and note which labels change.
+
+## Common Misconceptions
+- When a half-reaction is multiplied by 2 to balance electrons, its E° doubles. (E° is an intensive property and does not depend on how many moles react. Only ΔG° scales with the amount.)
+- The anode is the negative electrode. (The anode is where oxidation occurs. It is negative in a galvanic cell but positive in an electrolytic cell.)
+- Electrons flow through the salt bridge. (Electrons travel through the external wire. The salt bridge carries ions, which keep each compartment electrically neutral.)
+
 ## Questions
 
 ```yaml

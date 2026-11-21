@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Neutralization occurs when an acid reacts with a base to form salt and water. The net ionic equation shows H⁺ from the acid reacting with OH⁻ from the base to form H₂O.
 
+## How It's Best Learned
+Write three equations in a column for HCl + NaOH: molecular, full ionic, and net ionic. Cross out each ion that appears unchanged on both sides. Repeat for HBr + KOH and notice that the same net equation is left. Then do acetic acid + NaOH, where the acid stays as an intact molecule, and compare the result with the strong-acid case.
+
+## Common Misconceptions
+- Every neutralization ends at pH 7. (Equal moles of H⁺ and OH⁻ from a strong acid and a strong base give pH 7 at 25 °C. A weak acid neutralized by a strong base gives a slightly basic solution, because its conjugate base accepts protons from water.)
+- The salt formed in a neutralization is table salt. ("Salt" means any ionic compound made from the base's cation and the acid's anion. HNO₃ and KOH, for example, give KNO₃.)
+- Spectator ions cancel because they react with each other to make the salt. (Spectator ions stay dissolved and unchanged. They cancel because they appear in identical form on both sides of the ionic equation.)
+- A weak acid can be written as H⁺(aq) in the net ionic equation, the same as a strong acid. (A weak acid is mostly un-ionized in water, so it is written as the intact molecule, as in CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.)
+
 ## Questions
 
 ```yaml
