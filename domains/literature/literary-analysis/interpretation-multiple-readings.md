@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Texts often support multiple valid interpretations. Ambiguity can be intentional, reflecting genuine complexity in human experience. Analyzing ambiguity means examining what textual evidence supports different readings. Valid interpretations require textual grounding; not all readings are equally supported. Recognizing multiplicity deepens rather than weakens analytical rigor.
 
+## How It's Best Learned
+Take a short poem that supports two readings and build an evidence table with one column per reading, listing the specific words and images that support each. Then add a third, weaker reading and check whether the text contradicts it. Watching the third reading fail where the first two hold makes the line between valid multiplicity and "anything goes" concrete.
+
+## Common Misconceptions
+- If a text has more than one valid reading, any reading is valid. (Valid readings need grounding in specific textual evidence, and a reading that contradicts the text fails that test.)
+- Ambiguity means the writer was vague or careless. (Literary ambiguity can sustain two or more coherent meanings at once, a resource William Empson examined in Seven Types of Ambiguity.)
+- Two different readings must compete, so one of them has to be wrong. (Readings can work at different levels, such as literal, personal, and historical, and coexist without contradiction.)
+- The analyst's job is to settle which reading is correct. (Analysis often describes the competing readings, the evidence for each, and what is at stake between them.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Close reading involves sustained attention to language, form, and structure. It moves beyond paraphrase to examine word choice, imagery, rhythm, and structural patterns. Close reading reveals how textual details accumulate to create meaning. It is both a method and a habit of mind.
 
+## How It's Best Learned
+Choose a passage of five to ten lines and make three separate passes: one for word choice (why "crimson" rather than "red"), one for sentence rhythm and syntax, and one for repeated images or structural shifts. After the three passes, look for a detail that turned up in more than one pass. Build your interpretive claim around that point of overlap.
+
+## Common Misconceptions
+- Close reading means paraphrasing a passage carefully. (Paraphrase restates what a text says; close reading examines how the specific wording and form produce meaning.)
+- One striking word is enough to support a big claim. (Claims are stronger when built on patterns; a single detail is a hypothesis to test against other details.)
+- Naming a device, such as "this is a metaphor," completes the analysis. (Identification is a starting point; the analysis asks why this choice was made and what it does in the text.)
+
 ## Questions
 
 ```yaml

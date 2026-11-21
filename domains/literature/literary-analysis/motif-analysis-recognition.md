@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 A motif is a recurring image, phrase, action, or idea that appears throughout a work, often developing or complicating in meaning as it reappears. Motifs create coherence and reinforce theme. Analyzing motifs involves tracking their repetitions, noting variations or transformations, and understanding what the pattern contributes to the work's overall meaning.
 
+## How It's Best Learned
+Track one motif, such as blood in Macbeth, in a log with three columns: where it appears (act and scene), its context, and a word or phrase for what it means at that point. When the log is complete, read it from top to bottom and state the trajectory in one sentence. Comparing the first and last entries often shows the shift most clearly.
+
+## Common Misconceptions
+- Anything that is repeated is a motif. (Local repetition can be emphasis or coincidence; a motif recurs across the work, often at significant moments.)
+- A motif means the same thing every time it appears. (Motifs often develop or change in meaning, and that change is much of what the analysis tracks.)
+- Motif and symbol are two words for the same thing. (A symbol can stand for an idea at a single point; a motif is defined by recurrence, though a recurring symbol can also work as a motif.)
+- Listing every occurrence completes the analysis. (The catalog is the first step; the analysis states what the pattern contributes to the work's themes.)
+
 ## Questions
 
 ```yaml

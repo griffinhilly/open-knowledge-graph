@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Plot is not merely the sequence of events but the deliberate arrangement of those events to create meaning and effect. How a story unfolds—what is revealed when, what is withheld, what surprises readers—shapes interpretation and emotional response. Understanding plot means analyzing why events are ordered as they are and what that ordering reveals about the text's themes and concerns.
 
+## How It's Best Learned
+Lay out a novel's events twice: once in story order (chronology) and once in plot order (the order the text reveals them). Mark each event as scene or summary. Wherever the two orders differ, or a brief event gets a long scene, ask what the reader would lose if the text told it the other way. A mystery that opens on a corpse is a clear first case.
+
+## Common Misconceptions
+- Story and plot mean the same thing. (Story is the chronological sequence of events; plot is the arrangement of those events in the text.)
+- Plot analysis means retelling what happens. (Plot analysis asks why events are ordered and paced as they are and what that arrangement does to the reader.)
+- A fragmented or non-chronological plot is a stylistic flourish. (Structure can carry theme; the circling structure of Beloved, for example, enacts the hold of a traumatic past.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Plot is not merely the sequence of events but the deliberate arrangement of thos
 - question: "A plot structure that is non-chronological, fragmented, or deliberately incomplete can itself constitute a thematic argument rather than merely a stylistic choice."
   type: true-false
   answer: true
-  explanation: "At the deepest level, form and content are not separable. Beloved's circular, fragmented structure enacts the impossibility of escaping trauma — the form performs the theme. The Trial's mid-sentence ending is the existentialist argument about bureaucratic power, not a production error. When structure and meaning align, the narrative uses its plot as its primary meaning-making device."
+  explanation: "At the deepest level, form and content are not separable. Beloved's circular, fragmented structure enacts the impossibility of escaping trauma — the form performs the theme. When structure and meaning align, the narrative uses its plot as its primary meaning-making device."
 
 - question: "'Story' and 'plot' are synonyms — both refer to the sequence of events as the reader encounters them in the text."
   type: true-false
@@ -74,4 +82,4 @@ The most powerful plot tool is **control of information**: what the reader knows
 
 Your prerequisite in textual analysis and interpretation gives you the tools to read these structural choices as closely as you'd read a metaphor. Ask: why does the novel open here? Why does this chapter end on this sentence? Why is this event described in summary while that one gets a full scene? The distinction between **scene** (dramatized in real time, dialogue included) and **summary** (events compressed into narration) is a plot choice that signals relative importance and attention. Events given full scene treatment are foregrounded as significant; events swept through in summary are demoted. A chapter that ends with an incomplete sentence, a cut to another scene at a moment of peak tension, a final paragraph that deliberately refuses closure — all of these are plot decisions that make thematic arguments.
 
-At the deepest level, some narratives use their plot structure as their primary meaning-making device. Beloved's circular, fragmented, non-chronological structure — returning again and again to the traumatic event at its center, approaching it from different angles but never fully arriving — enacts the impossibility of leaving trauma behind; the form performs the theme. The Trial ends literally in the middle of a sentence; the unfinished plot is the existentialist point about bureaucratic power. When you analyze plot, you're not just mapping structure — you're asking: what does it mean that this story is told this way?
+At the deepest level, some narratives use their plot structure as their primary meaning-making device. Beloved's circular, fragmented, non-chronological structure — returning again and again to the traumatic event at its center, approaching it from different angles but never fully arriving — enacts the impossibility of leaving trauma behind; the form performs the theme. When you analyze plot, you're not just mapping structure — you're asking: what does it mean that this story is told this way?

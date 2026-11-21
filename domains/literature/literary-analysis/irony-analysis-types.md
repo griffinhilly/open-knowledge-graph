@@ -31,6 +31,15 @@ status: validated
 ## Core Idea
 Irony operates when meaning is contradicted by reality or expectation. Verbal irony involves saying one thing while meaning another; situational irony occurs when events contradict expectations; dramatic irony gives readers knowledge characters lack. Analyzing irony requires identifying its type, understanding what expectation or meaning it inverts, and determining what that inversion contributes to theme or tone.
 
+## How It's Best Learned
+For each ironic moment, fill in three slots: the type (verbal, situational, or dramatic), the literal meaning or expectation being inverted, and what the inversion contributes to theme or tone. Oedipus Rex is a good place to practice the third slot, because the audience's knowledge turns each confident step of his investigation into part of the play's claim about self-knowledge.
+
+## Common Misconceptions
+- Any unlucky coincidence is ironic. (Situational irony needs a pointed mismatch between expectation and outcome that illuminates something; bad luck or surprise alone is coincidence.)
+- Verbal irony is the same as sarcasm. (Sarcasm is one blunt form; understatement and mock praise can be ironic without contempt.)
+- Naming the type of irony is the analysis. (Classification identifies the mechanism; analysis explains what is inverted and what that does to theme or tone.)
+- Dramatic irony means a dramatic or shocking twist. (Dramatic irony refers to the audience knowing something that a character does not.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Intertextuality occurs when a text references, echoes, or builds upon another text, creating layers of meaning. Allusions function when they assume reader knowledge and create resonance by comparing the current text to a prior one. Analyzing intertextual references involves identifying what text is referenced and explaining how that reference enriches, complicates, or comments on the current text's meaning.
 
+## How It's Best Learned
+Read the source and the new text side by side, starting with a short, clear pair such as the April opening of Chaucer's General Prologue and the first line of The Waste Land. List what the source carries (mood, associations, values), then note what the new text does with each item: keeps it, reverses it, or changes it. Finish by naming the relationship, such as irony, borrowed authority, or revision.
+
+## Common Misconceptions
+- Spotting the reference completes the analysis. (Identification is a precondition; the analysis explains what the source carries into the new text and how that changes the meaning.)
+- Allusions are a way for writers to show off their reading. (Borrowed authority is one possible function, but allusions can also create irony or argue back against the source.)
+- Intertextuality requires a direct quotation from a specific text. (It ranges from quotation to faint echo, and genre conventions link a text to a whole tradition without any single source.)
+
 ## Questions
 
 ```yaml

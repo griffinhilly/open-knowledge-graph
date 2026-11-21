@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Dialogue reveals character through word choice, voice, and what remains unspoken. Beyond simply moving plot forward, dialogue functions to develop characterization, reveal conflict, establish voice, and express subtext—the gap between what characters say and what they mean. Analyzing dialogue requires examining both explicit content and the layers of meaning beneath the surface.
 
+## How It's Best Learned
+Choose one dialogue scene and answer three questions in writing for each speaker: what do they want, what do they fear, and what can they not say? Then write a one-sentence narrator's summary of the same exchange ("they argued about money") and set it beside the scene. The comparison shows what live dialogue carries that summary flattens.
+
+## Common Misconceptions
+- The main job of dialogue is to move the plot along. (Dialogue also builds voice, reveals conflict, and carries subtext, and a scene can do much of this with little plot movement.)
+- Subtext is a hidden code that decodes into one clear message. (Subtext lives in the gap between what is said and what cannot be said, and it often resists a clean paraphrase.)
+- A scene where characters chat about nothing much is filler. (Small talk can carry threat, avoidance, or desire, as in Harold Pinter's plays.)
+- A character's voice means how loudly or emotionally they speak. (Voice is the habitual pattern of a character's word choice, sentence shape, and speech habits.)
+
 ## Questions
 
 ```yaml

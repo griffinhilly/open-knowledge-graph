@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Characters in literature are constructions made of dialogue, action, description, and what others say about them. Interpreting character involves understanding how these various techniques work together to reveal psychology, motivation, and significance. Character analysis moves beyond describing what a character does to explaining why they matter thematically and what they reveal about the text's meaning.
 
+## How It's Best Learned
+Work on one character in three written steps. List two or three concrete pieces of evidence (a line, a gesture, a choice), state what they reveal about the character's psychology, then state what that psychology means for the text's theme. Practicing first on a familiar case, such as Hamlet's delay, makes the job of each step visible before you try an unfamiliar text.
+
+## Common Misconceptions
+- Analyzing a character means listing their personality traits. (Naming traits is description; interpretation argues what those traits mean for the text's larger concerns.)
+- When a character says one thing and does another, the author slipped up. (Gaps between speech and action are often deliberate evidence about the character's inner life.)
+- Characters should be judged exactly as if they were real people. (Characters are constructions, so analysis asks what the text uses them to explore, even though readers draw on their sense of real people to infer motive.)
+- A strong interpretation can go beyond what the text shows. (Every interpretive claim needs a specific textual anchor, and every detail cited needs an interpretive payoff.)
+
 ## Questions
 
 ```yaml

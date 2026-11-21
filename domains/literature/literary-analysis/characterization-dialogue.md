@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Dialogue reveals character through word choice, speech patterns, topics raised, and silences. Beyond plot function, dialogue allows readers to hear character voice and infer interior states. Subtext—what is implied but not stated—often matters more than surface conversation.
 
+## How It's Best Learned
+Annotate a short exchange line by line, twice: once for what each line literally says, once for what it does (deflects, tests, accuses, reassures). Then rewrite one evasive line as a direct statement of feeling and compare the two versions. The comparison shows what the indirect line tells you about the speaker that the direct one cannot.
+
+## Common Misconceptions
+- What characters say about themselves is the best guide to who they are. (Characters may misjudge or misrepresent themselves; how they speak and what they avoid often reveals more than their claims.)
+- Nonstandard grammar in dialogue just signals a character's level of education. (Diction and register can also signal region, community, intimacy, or a deliberate performance, depending on context.)
+- If characters are talking about trivial topics, the scene is unimportant. (Small talk often carries subtext, with characters negotiating power or avoiding a painful subject.)
+- Silences and non-answers leave nothing to analyze. (What a character refuses to answer or changes the subject away from shows where the emotional pressure lies.)
+
 ## Questions
 
 ```yaml

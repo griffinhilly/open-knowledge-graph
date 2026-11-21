@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Point of view—first-person, second-person, third-person limited or omniscient—fundamentally shapes what the reader knows and believes. POV is not merely a technical choice; it controls access to information, creates reliability or distance, and determines emotional engagement. Each POV enables and constrains interpretation.
 
+## How It's Best Learned
+Rewrite a short passage from a different point of view, for example turning a first-person paragraph into third-person omniscient. List what the reader now knows that they did not know before, and what they lost. Then ask the same question of a whole novel, such as how Lolita would change if Dolores Haze told it.
+
+## Common Misconceptions
+- Point of view affects only the tone or style of a story. (Point of view controls what information the reader can access and how the reader is positioned toward the characters.)
+- Third-person omniscient is the neutral, objective perspective. (An omniscient narrator still selects whose minds to enter, what to reveal, and when to comment.)
+- A first-person narrator tells us what really happened. (A first-person narrator is also a character with a stake in the account, so their selections are evidence about them as well as about events.)
+- Third-person narration cannot create irony at the focal character's expense. (Third-person limited allows a gap between what the focal character understands and what the reader perceives.)
+
 ## Questions
 
 ```yaml

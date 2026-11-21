@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 An allusion is a brief, indirect reference to another literary work, historical event, or cultural figure. Allusions enrich meaning by invoking associations; analyzing them requires recognizing the reference, understanding its original context, and interpreting how it illuminates the current text. Allusions assume reader knowledge and create layers of meaning.
 
+## How It's Best Learned
+Keep a running allusion log as you read, with three columns: the source, its location in the current text, and its apparent function (affirming, ironic, or transforming). When you do not know a source well, read the relevant passage before filling in the third column. After finishing the book, read down the log for clusters, such as allusions that gather at moments of crisis.
+
+## Common Misconceptions
+- Once I recognize the source, the work is done. (Recognition is the first step; analysis also asks how the source is invoked and what importing it accomplishes.)
+- Knowing the name of the source is enough, even if I don't know what happens in it. (An allusion imports the source's situation and associations, so the analyst needs that context to say what the allusion does.)
+- An allusion endorses the work it refers to. (Allusions can affirm a source, ironize it, or transform it.)
+- Allusions refer only to other works of literature. (They can also point to myths, scripture, historical events, and cultural figures.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Foreshadowing plants subtle hints of future events, creating anticipation and shaping reader interpretation. Effective foreshadowing feels inevitable in retrospect but not predictable beforehand. Analyzing foreshadowing reveals authorial intent and connects seemingly disparate narrative elements into unified design.
 
+## How It's Best Learned
+Read a short story with a strong ending twice. On the second reading, mark each detail that points toward the ending and note where it sits: in dialogue, in setting, or in a passing gesture. For each mark, ask whether a first-time reader would have noticed it, and what kept it from standing out.
+
+## Common Misconceptions
+- Good foreshadowing lets a careful reader predict the ending. (Covert foreshadowing works best when it reads as ordinary detail at first and is recognized in retrospect; hints that give the ending away make it feel predictable.)
+- Foreshadowing has to be hidden to count. (Overt foreshadowing, like the Prologue of Romeo and Juliet announcing the lovers' deaths, is a legitimate mode that builds tragic irony.)
+- Any early detail that resembles a later event is foreshadowing. (Analysis has to show that the detail works as part of the design, preparing the reader rather than matching by chance.)
+- Foreshadowing points only to plot events. (Early details can also prepare themes or a change in a character.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +44,7 @@ Foreshadowing plants subtle hints of future events, creating anticipation and sh
     - "It embeds a load-bearing narrative detail inside apparently low-stakes domestic description, exploiting the reader's relaxed attention"
     - "It plants a physical symbol of travel and escape that thematically anticipates the climax"
   answer: 2
-  explanation: "Effective covert foreshadowing exploits the reader's attention management. The sentence reads as realistic domestic detail — the kind of specific observation that creates fictional believability. Only in retrospect, after the keys matter, does it register as structural load-bearing. If the sentence had flagged its own importance ('Marcus noticed the keys, wondering if they would become important'), the foreshadowing would fail — readers would be on guard. The skill is placing the planted element inside a low-stakes passage where attention is relaxed. This is Chekhov's Gun: the prop must look like scenery to work."
+  explanation: "Effective covert foreshadowing exploits the reader's attention management. The sentence reads as realistic domestic detail — the kind of specific observation that creates fictional believability. Only in retrospect, after the keys matter, does it register as structural load-bearing. If the sentence had flagged its own importance ('Marcus noticed the keys, wondering if they would become important'), the foreshadowing would fail — readers would be on guard. The skill is placing the planted element inside a low-stakes passage where attention is relaxed. This is Chekhov's Gun at work: a detail introduced early is later used."
 
 - question: "Romeo and Juliet's Prologue announces the lovers' deaths before the play begins. Chekhov's Gun embeds objects that only register as structural after the payoff. How do these two modes create different effects?"
   type: multiple-choice
@@ -67,7 +76,7 @@ Foreshadowing plants subtle hints of future events, creating anticipation and sh
 
 You've already learned to identify foreshadowing—those planted hints that something is coming. Now the question is: how does foreshadowing actually work as a craft technique, and what distinguishes foreshadowing that feels earned from foreshadowing that feels cheap? The answer lies in what critics call **double legibility**: the foreshadowing must read naturally on first encounter (or not be noticed at all) while being recognizable in retrospect as having pointed toward what eventually happens.
 
-Consider two modes. The first is *overt* foreshadowing: Shakespeare's *Romeo and Juliet* opens with a Prologue announcing the lovers will die before the play begins. The audience watches the entire play knowing the outcome, experiencing tragic irony as the characters hope and plan. The second mode is *covert*: **Chekhov's gun**—the rule that if a gun appears in Act 1, it must fire by Act 3—embeds objects, details, and offhand comments that look like world-building but are structural load-bearing devices in disguise. The reader notices the gun only after it fires.
+Consider two modes. The first is *overt* foreshadowing: Shakespeare's *Romeo and Juliet* opens with a Prologue announcing the lovers will die before the play begins. The audience watches the entire play knowing the outcome, experiencing tragic irony as the characters hope and plan. The second mode is *covert*: **Chekhov's gun**—the rule that if a gun appears in Act 1, it must fire by Act 3—embeds objects, details, and offhand comments that look like world-building but are structural load-bearing devices in disguise. The reader sees the gun early but grasps its importance only after it fires.
 
 Effective covert foreshadowing works because it exploits the reader's attention management. Readers don't notice everything; they build a mental model of what matters. Skilled authors plant foreshadowing inside apparently low-stakes descriptive passages—a character's casual remark, a detail of setting, a small gesture—precisely because the reader's guard is down. When the planted element pays off, the reader experiences **retroactive inevitability**: *of course* that detail mattered. The narrative feels unified, not coincidental. This is the effect you're trying to explain when you analyze foreshadowing: not just "this hints at that," but "this was designed so that readers would feel the ending was necessary, not arbitrary."
 

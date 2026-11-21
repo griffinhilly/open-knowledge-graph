@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A literary argument makes a specific, defensible claim about how a text creates meaning or achieves effects. Unlike summary or personal response, a literary thesis explains not just WHAT a text contains but WHY and HOW particular textual elements matter. Strong interpretive theses demonstrate understanding of authorial craft and its relationship to broader thematic or formal significance.
 
+## How It's Best Learned
+Take a weak thesis such as "In Pride and Prejudice, Austen uses irony" and revise it in two steps. First add how the technique works (whose judgments the irony undercuts), then add why that matters to the novel's meaning. Finally, list two passages that could count as evidence against the revised thesis and decide whether it survives them.
+
+## Common Misconceptions
+- The best thesis is one nobody could disagree with. (A claim that careful readers accept without proof is too obvious to argue; a strong thesis is one a reasonable reader could dispute.)
+- Naming the author's technique is a thesis. (A technique alone is an observation; the thesis links the technique to what it achieves.)
+- Passages that don't fit my thesis are best left out. (Counterevidence has to be accounted for, and a thesis is stronger when it can explain the passages that cut against it.)
+- Saying a book is important or great is an interpretive claim. (That is an evaluation of worth; an interpretive thesis explains how the text makes meaning.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ A literary argument makes a specific, defensible claim about how a text creates 
   answer: true
   explanation: "Yes — a literary argument makes a claim about how the text creates meaning, so specific passages can count as evidence for or against it. A thesis that nothing in the text could contradict is probably a vague truism rather than a real interpretation. The intellectual seriousness of literary argument comes from its openness to counterevidence: you must account for passages that cut against your reading, not just ignore them."
 
-- question: "A thesis that nearly most careful readers would agree with is the strongest kind of literary argument, because it doesn't require much proof."
+- question: "A thesis that most careful readers would agree with is the strongest kind of literary argument, because it doesn't require much proof."
   type: true-false
   answer: false
   explanation: "Universal agreement signals that a thesis is too obvious to count as an argument. A literary argument requires a claim that a reasonable, careful reader of the same text *could* dispute. If the claim is almost self-evident (e.g., 'Hamlet explores themes of mortality'), it adds nothing — any thoughtful reader already knows this. The goal is a claim that requires real textual evidence to sustain, and that invites genuine intellectual disagreement."

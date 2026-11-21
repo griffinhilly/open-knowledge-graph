@@ -1,0 +1,77 @@
+domains/literature/literary-analysis/analytical-thesis-literary-essay.md	how	4	0	ok
+domains/literature/literary-analysis/analytical-thesis-literary-essay.md	mis	8	0	ok
+domains/literature/literary-analysis/authorial-intent-inference.md	how	4	0	ok
+domains/literature/literary-analysis/authorial-intent-inference.md	mis	6	0	ok
+domains/literature/literary-analysis/character-foil-analysis.md	how	4	0	ok
+domains/literature/literary-analysis/character-foil-analysis.md	mis	8	0	ok
+domains/literature/literary-analysis/character-foil-analysis.md	old:ex	1	1	fixed	writer flag 8: "adds a sixth method" after listing four methods; changed to "adds another method"
+domains/literature/literary-analysis/character-interpretation-texts.md	how	3	0	ok
+domains/literature/literary-analysis/character-interpretation-texts.md	mis	8	0	ok
+domains/literature/literary-analysis/characterization-dialogue.md	how	3	0	ok
+domains/literature/literary-analysis/characterization-dialogue.md	mis	8	0	ok
+domains/literature/literary-analysis/close-reading-textual-analysis.md	how	3	0	ok
+domains/literature/literary-analysis/close-reading-textual-analysis.md	mis	6	0	ok
+domains/literature/literary-analysis/conflict-analysis-narrative.md	how	3	0	ok
+domains/literature/literary-analysis/conflict-analysis-narrative.md	mis	6	0	ok
+domains/literature/literary-analysis/conflict-narrative-function.md	how	3	0	ok
+domains/literature/literary-analysis/conflict-narrative-function.md	mis	8	0	ok
+domains/literature/literary-analysis/dialogue-analysis-and-function.md	how	3	0	ok
+domains/literature/literary-analysis/dialogue-analysis-and-function.md	mis	8	0	ok
+domains/literature/literary-analysis/extended-metaphor-analysis.md	how	3	0	ok
+domains/literature/literary-analysis/extended-metaphor-analysis.md	mis	6	0	ok
+domains/literature/literary-analysis/figurative-language-meaning-making.md	how	3	0	ok
+domains/literature/literary-analysis/figurative-language-meaning-making.md	mis	6	0	ok
+domains/literature/literary-analysis/figurative-language-meaning-making.md	old:q:3:question	1	1	fixed	garbled "account for most property"; changed to "most properties" (answer false still holds)
+domains/literature/literary-analysis/foreshadowing-narrative-technique.md	how	3	0	ok
+domains/literature/literary-analysis/foreshadowing-narrative-technique.md	mis	8	0	ok
+domains/literature/literary-analysis/foreshadowing-narrative-technique.md	old:ex	1	1	fixed	writer flag 6: "The reader notices the gun only after it fires" is false (Chekhov's gun hangs visibly on the wall); now "sees the gun early but grasps its importance only after it fires". Flag 7 ("what critics call double legibility" may be a coined term; Q4 is built on it) noted, not changed. Old text also uses banned "load-bearing"; left as is
+domains/literature/literary-analysis/foreshadowing-narrative-technique.md	old:q:0:explanation	1	1	fixed	writer flag 6: "Chekhov's Gun: the prop must look like scenery to work" misstates the principle (narrative economy, not concealment); now "Chekhov's Gun at work: a detail introduced early is later used"
+domains/literature/literary-analysis/genre-analysis-and-meaning.md	how	3	0	ok
+domains/literature/literary-analysis/genre-analysis-and-meaning.md	mis	6	0	ok
+domains/literature/literary-analysis/genre-analysis-and-meaning.md	old:q:1:explanation	1	0	ok	writer flag 3 noted, not changed: claims that Victorian ghost-story conventions were "still fluid" and settled by the early 20th century are doubtful (Gothic supernatural conventions date from the 18th c.), and the explanation never rebuts distractor index 2; key (index 3) is right. Not certain enough to rewrite
+domains/literature/literary-analysis/genre-analysis-and-meaning.md	old:ex	1	0	ok	writer flag 4 noted, not changed: "hamartia (fatal flaw)" is a common but contested gloss (Aristotle's sense is closer to error); dictionaries accept "tragic flaw", so not clearly wrong
+domains/literature/literary-analysis/imagery-sensory-language.md	how	3	0	ok
+domains/literature/literary-analysis/imagery-sensory-language.md	mis	8	0	ok
+domains/literature/literary-analysis/interpretation-multiple-readings.md	how	3	0	ok
+domains/literature/literary-analysis/interpretation-multiple-readings.md	mis	8	0	ok
+domains/literature/literary-analysis/intertextual-analysis-and-meaning.md	how	3	0	ok
+domains/literature/literary-analysis/intertextual-analysis-and-meaning.md	mis	6	0	ok
+domains/literature/literary-analysis/irony-analysis-types.md	how	2	0	ok
+domains/literature/literary-analysis/irony-analysis-types.md	mis	8	0	ok
+domains/literature/literary-analysis/irony-identification-effect.md	how	3	0	ok
+domains/literature/literary-analysis/irony-identification-effect.md	mis	8	0	ok
+domains/literature/literary-analysis/literary-allusion-identification-tracking.md	how	3	0	ok
+domains/literature/literary-analysis/literary-allusion-identification-tracking.md	mis	8	0	ok
+domains/literature/literary-analysis/literary-analysis-overview.md	how	3	0	ok
+domains/literature/literary-analysis/literary-analysis-overview.md	mis	8	0	ok
+domains/literature/literary-analysis/literary-analysis-overview.md	old:q:0:options	1	1	fixed	writer flag 9: option D "Fitzgerald wrote the novel in 1925"; it was written mainly 1923-24 and published April 1925; changed "wrote" to "published"
+domains/literature/literary-analysis/literary-analysis-overview.md	old:ex	1	1	fixed	writer flag 9: non-word "orientive approaches"; now "several different approaches"
+domains/literature/literary-analysis/literary-argument-thesis.md	how	3	0	ok
+domains/literature/literary-analysis/literary-argument-thesis.md	mis	8	0	ok
+domains/literature/literary-analysis/literary-argument-thesis.md	old:q:3:question	1	1	fixed	writer flag 10: garbled "nearly most careful readers"; now "most careful readers" (answer false still holds)
+domains/literature/literary-analysis/literary-context-and-interpretation.md	how	4	0	ok
+domains/literature/literary-analysis/literary-context-and-interpretation.md	mis	8	0	ok
+domains/literature/literary-analysis/literary-context-and-interpretation.md	old:ex	1	1	fixed	writer flag 2: "my friend" is not in the last line of Dulce et Decorum Est (it opens line 25 of 28; last line is "Pro patria mori"); now "in the poem's closing lines"
+domains/literature/literary-analysis/literary-context-and-interpretation.md	old:q:4:answer	1	1	fixed	writer flag 2: same error, "in the final line" changed to "in the closing lines"
+domains/literature/literary-analysis/motif-analysis-recognition.md	how	3	0	ok
+domains/literature/literary-analysis/motif-analysis-recognition.md	mis	8	0	ok
+domains/literature/literary-analysis/narrative-perspective-analysis.md	how	3	0	ok
+domains/literature/literary-analysis/narrative-perspective-analysis.md	mis	8	0	ok
+domains/literature/literary-analysis/narrator-analysis-reliability.md	how	3	0	ok
+domains/literature/literary-analysis/narrator-analysis-reliability.md	mis	6	0	ok
+domains/literature/literary-analysis/plot-analysis-and-meaning.md	how	4	0	ok
+domains/literature/literary-analysis/plot-analysis-and-meaning.md	mis	6	0	ok
+domains/literature/literary-analysis/plot-analysis-and-meaning.md	old:ex	1	1	fixed	writer flag 1: "The Trial ends literally in the middle of a sentence" is false (its last sentence is complete; The Castle breaks off, but because it is unfinished); sentence deleted
+domains/literature/literary-analysis/plot-analysis-and-meaning.md	old:q:2:explanation	1	1	fixed	writer flag 1: same Trial claim ("mid-sentence ending ... not a production error"); sentence deleted, Beloved example remains
+domains/literature/literary-analysis/point-of-view-interpretation.md	how	2	0	ok
+domains/literature/literary-analysis/point-of-view-interpretation.md	mis	8	0	ok
+domains/literature/literary-analysis/point-of-view-interpretation.md	old:ex	1	1	fixed	writer flag 5: called shared reader-character discovery "dramatic irony", which requires the reader to know more; label removed ("Because the narrator sees only what the focal character sees, the reader and character are often discovering things together")
+domains/literature/literary-analysis/point-of-view-interpretation.md	old:q:1:explanation	1	1	fixed	writer flag 5: P&P example (reader shares Elizabeth's misreading) contradicted the explanation's own point that the reader registers what the character cannot; example sentence deleted
+domains/literature/literary-analysis/setting-analysis-and-function.md	how	3	0	ok
+domains/literature/literary-analysis/setting-analysis-and-function.md	mis	6	0	ok
+domains/literature/literary-analysis/setting-analysis-and-function.md	old:q:0:explanation	1	1	fixed	writer flag 11: "sits between Gatsby's aspirations and his origins" is false as geography; now "lies between West Egg and New York City" (ch. 2)
+domains/literature/literary-analysis/setting-functional-analysis.md	how	2	0	ok
+domains/literature/literary-analysis/setting-functional-analysis.md	mis	6	0	ok
+domains/literature/literary-analysis/stream-of-consciousness-close-reading.md	how	3	0	ok
+domains/literature/literary-analysis/stream-of-consciousness-close-reading.md	mis	8	0	ok
+domains/literature/literary-analysis/unreliable-narrator.md	old:ex	1	1	ok	writer flag 12, outside batch so not edited: Explainer line 81 says "Steven Booth's taxonomy"; the critic is Wayne C. Booth

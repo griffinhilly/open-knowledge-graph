@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Narrators range from reliable (offering accurate understanding of events) to unreliable (misrepresenting, withholding, or misinterpreting what happens). Recognizing narrator reliability involves comparing a narrator's account with other textual evidence. Unreliable narration creates gaps between what a narrator says and what actually happens, requiring readers to interpret the gap itself as meaningful.
 
+## How It's Best Learned
+Set up two columns for one narrator: the surface story (what the narrator claims) and the deep story (what the rest of the text implies). Fill the second column from three sources: contradictions within the account, details the narrator dwells on or skips, and other characters' reactions. "The Tell-Tale Heart" is a short first case, since the narrator's repeated claims of sanity sit beside actions that contradict them.
+
+## Common Misconceptions
+- An unreliable narrator is a liar. (Deliberate concealment is one source of unreliability; self-deception and limited perspective, as with a child narrator, are others.)
+- If a narrator is unreliable, nothing they say can be trusted. (Unreliability is patterned, so the task is to identify what is distorted and use the rest of the text to build a fuller account.)
+- A first-person narrator knows their own motives best. (Narrators can misread their own motives, and the pattern of their actions can contradict what they claim.)
+
 ## Questions
 
 ```yaml

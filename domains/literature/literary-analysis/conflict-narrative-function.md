@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Conflict—whether external (character versus circumstance or other) or internal (character versus self)—drives narrative forward and reveals character. The nature and resolution of conflict embody thematic concerns. Analyzing conflict means examining both its dramatic function and its thematic significance.
 
+## How It's Best Learned
+In a text you know, find the moment of greatest pressure on the protagonist and write down the two values the choice sets against each other. Then imagine the opposite outcome, for example Atticus winning the Tom Robinson case, and write one sentence on what the novel would then be arguing. Comparing the real and imagined endings shows how resolution carries meaning.
+
+## Common Misconceptions
+- Conflict is there to make the plot exciting. (Conflict also reveals character under pressure and carries thematic claims through its shape and its resolution.)
+- If an outside threat caused the dilemma, the conflict must be external. (Outside circumstances often create a dilemma, but when the competing values sit inside the character, the conflict is internal.)
+- The ending tells you who won, not what the text means. (How a conflict resolves, or fails to, is a thematic choice; success, defeat, and ambiguity each imply a different view of the world.)
+- The kind of antagonist is just a choice of scenery. (Whether the opposing force is nature, society, or another person shapes what the text can say about power and human limits.)
+
 ## Questions
 
 ```yaml

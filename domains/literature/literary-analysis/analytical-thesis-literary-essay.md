@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A strong analytical thesis for literary writing makes a specific, arguable claim about meaning, often focusing on how technique (characterization, structure, imagery) creates or reveals that meaning. Unlike plot summaries, analytical theses engage with interpretation and defend a position. A thesis guides the essay by establishing what evidence will be examined and how it supports the argument.
 
+## How It's Best Learned
+Revise one weak thesis in stages. Start with a topic ("The Great Gatsby is about the American Dream"), add a technique (the green light imagery), then add a claim about what the technique does. After each draft, try to write one sentence a reasonable reader could use to disagree. If you cannot write that sentence, the thesis is still descriptive.
+
+## Common Misconceptions
+- A thesis is a preview of the topics the essay will cover. (A thesis makes an arguable claim about meaning; a list of topics or plot points gives the reader nothing to contest.)
+- A strong thesis is one that is obviously correct. (A strong thesis is one a reasonable reader could dispute; a claim everyone already accepts leaves the essay nothing to prove.)
+- Naming a technique makes a thesis analytical. (The thesis also has to say what the technique does or reveals; "this novel uses symbols" names a device but makes no claim.)
+- Once written, the thesis should stay fixed while I collect evidence. (Revising the thesis as close reading shows what the text supports is normal, and forcing evidence to fit a fixed claim leads to cherry-picking.)
+
 ## Questions
 
 ```yaml

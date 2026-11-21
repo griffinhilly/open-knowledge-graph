@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Authorial intent refers to the author's purpose in writing—what they wanted to communicate or explore. While readers cannot access intent directly, it can be inferred from patterns of language, theme, characterization, and the work's historical and cultural context. Analyzing intent requires distinguishing between explicit statements and implicit meanings revealed through technique.
 
+## How It's Best Learned
+Pick one formal choice in a text you know, such as the missing quotation marks in Cormac McCarthy's The Road, and write two or three competing hypotheses about why a writer would make it. Test each hypothesis against other features of the text and its paratext (title, epigraph, dedication). Rank the hypotheses by how much converging evidence supports each one.
+
+## Common Misconceptions
+- If I find an interview where the author explains the book, that settles what it means. (An author's statement is one piece of evidence; the text can support meanings the author did not consciously plan.)
+- Since nobody can read an author's mind, claims about intent are just guesses. (Intent claims are arguments built from textual patterns, paratext, and context, and they can be stronger or weaker depending on the evidence.)
+- Every detail in a text was consciously planned by the author. (Writers make many choices without deliberate planning, so analysis treats recurring patterns and clear formal decisions as the strongest evidence of purpose.)
+
 ## Questions
 
 ```yaml

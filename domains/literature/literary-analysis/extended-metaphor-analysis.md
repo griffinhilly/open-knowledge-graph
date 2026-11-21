@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 An extended metaphor develops a single comparison across multiple lines or passages, sometimes throughout an entire work. Unlike brief metaphors, extended metaphors create complex systems of meaning as their implications unfold. Analyzing extended metaphors requires tracing how the comparison evolves, what new dimensions it adds, and how it shapes overall thematic meaning.
 
+## How It's Best Learned
+Draw a two-column map. On one side list the vehicle's full field of associations (for a ship: navigation, storm, anchor, harbor, cargo, crew); on the other, note how the poem applies each one to the tenor. Tick the elements the poet develops, then look at the unticked ones and ask what their absence implies. Jaques's "All the world's a stage" speech is a manageable first case.
+
+## Common Misconceptions
+- An extended metaphor is one metaphor repeated several times. (Each new application presses the comparison further and adds a dimension, so the meaning grows as the metaphor develops.)
+- Once I have named the tenor and the vehicle, the analysis is done. (The analysis traces which aspects of the vehicle are developed, which are left out, and how that selection shapes the theme.)
+- The main purpose of an extended metaphor is to make writing vivid. (Vividness is one effect, but the selective mapping also carries a perspective on the subject, so the metaphor can work as an argument.)
+
 ## Questions
 
 ```yaml

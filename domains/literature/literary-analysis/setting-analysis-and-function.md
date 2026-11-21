@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Setting encompasses time, place, and social context, functioning far beyond mere background. Texts use setting to establish atmosphere, constrain or enable character action, carry thematic significance, and reflect or shape character psychology. Analyzing setting means understanding how a text's specific location and time period are essential to its meaning, not decorative elements.
 
+## How It's Best Learned
+Apply the substitution test in writing: move a story to a different time and place, then list what in its plot and theme would have to change. Run the test first on a setting with obvious weight, such as the moors in Wuthering Heights, then on a story whose setting seems incidental. Sort what each setting does into atmosphere, constraint, and symbol.
+
+## Common Misconceptions
+- Setting is just where and when a story happens. (Setting also includes social context, and it can create atmosphere, limit what characters can do, and carry theme.)
+- A realistic setting detail is there to add realism. (Realistic details can also do symbolic work, as the Valley of Ashes does in The Great Gatsby.)
+- Once I have named a setting's mood, I have analyzed it. (Atmosphere is one function; analysis also asks how the setting shapes action and what it means.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Setting encompasses time, place, and social context, functioning far beyond mere
     - "The student should discuss how the Valley of Ashes affects the novel's pacing and narrative structure"
     - "Nothing is missing — identifying a realistic setting detail is sufficient for literary analysis"
   answer: 1
-  explanation: "Advanced setting analysis asks what thematic or symbolic work the setting does, not just what it realistically depicts. The Valley of Ashes sits between Gatsby's aspirations and his origins, and its geography embodies the novel's central claim: that the glittering surface of wealth conceals material waste and human exploitation. Treating it as a 'realism' choice mistakes a decorative function for a structural one."
+  explanation: "Advanced setting analysis asks what thematic or symbolic work the setting does, not just what it realistically depicts. The Valley of Ashes lies between West Egg and New York City, and its geography embodies the novel's central claim: that the glittering surface of wealth conceals material waste and human exploitation. Treating it as a 'realism' choice mistakes a decorative function for a structural one."
 
 - question: "Ibsen sets his plays in bourgeois drawing rooms. Which analysis demonstrates the most sophisticated understanding of how this setting functions?"
   type: multiple-choice

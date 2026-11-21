@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Conflict—whether between characters, within a character, between character and society, or between character and nature—drives narrative forward and reveals character values and themes. Analyzing conflict involves identifying what struggle the text explores and explaining what that struggle reveals about the text's meaning. Conflict is the engine through which narrative generates both plot and meaning.
 
+## How It's Best Learned
+Make a two-row chart for one conflict. The top row names the surface struggle (Atticus against Maycomb's white community); the bottom row names the values beneath it (moral individualism against collective prejudice). Then pick three points in the narrative, such as the opening, a turning point, and the ending, and note how each row changes at each point.
+
+## Common Misconceptions
+- Once I have labeled the conflict type, the analysis is done. (Classification is a starting point; the analysis explains what values or forces are in opposition and what the text's treatment of them implies.)
+- A story has one conflict of one type. (Complex texts often layer several conflicts, and a single struggle can be external and internal at the same time.)
+- An unresolved conflict means the story is unfinished or flawed. (Leaving a conflict open can be a deliberate claim that the underlying tension has no clean answer.)
+
 ## Questions
 
 ```yaml

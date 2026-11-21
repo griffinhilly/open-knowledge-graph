@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Irony occurs when expectation and reality diverge in meaningful ways. Verbal irony involves saying one thing and meaning another. Situational irony involves outcomes contrary to expectation. Dramatic irony occurs when readers know more than characters do. Each type creates distinct effects on reader understanding and judgment.
 
+## How It's Best Learned
+Make a chart with one row per type of irony and two columns: the mechanism (a statement, an outcome, or a gap in knowledge) and its typical effect on the reader. Fill each row with one clear example: Austen's opening sentence in Pride and Prejudice, "The Gift of the Magi," and Oedipus Rex. Then test the chart on a new passage by first asking where the gap sits.
+
+## Common Misconceptions
+- Situational irony comes from what someone says. (Situational irony comes from events, when an outcome contradicts expectation, and no speaker needs to say anything ironic.)
+- All types of irony affect the reader in the same way. (The types work through different mechanisms, so the effects differ, such as the double awareness of verbal irony or the suspense and sympathy of dramatic irony.)
+- Verbal irony requires a mocking tone. (Literary verbal irony can be controlled and understated, as in a claim framed as universal fact that the rest of the work undermines.)
+- Dramatic irony happens only in plays. (Despite the name, it occurs in novels and stories whenever the reader knows more than a character.)
+
 ## Questions
 
 ```yaml

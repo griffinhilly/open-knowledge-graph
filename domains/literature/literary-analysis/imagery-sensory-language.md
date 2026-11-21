@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Imagery describes objects, actions, or states through sensory detail. Authors use visual, auditory, tactile, olfactory, and gustatory imagery to create vivid scenes and evoke emotion. Patterns of imagery reveal thematic concerns. Analyzing imagery means examining both individual images and cumulative patterns.
 
+## How It's Best Learned
+Rewrite a vivid image in flat language ("the sun hammered the asphalt" becomes "it was hot") and list what was lost. Then trace one image cluster, such as water or decay, through a whole text, noting each appearance in order. Mark where the pattern shifts or breaks and check what is happening in the story at that point.
+
+## Common Misconceptions
+- Imagery means visual description. (Imagery can appeal to any sense, including sound, touch, smell, and taste, and one image can engage several senses at once.)
+- Labeling which sense an image appeals to is the analysis. (Classification is a first step; analysis explains why these details were chosen and what they do.)
+- Imagery is decoration that makes writing pleasant to read. (Imagery builds atmosphere and characterizes, and a pattern of images can carry a thematic argument.)
+- When an imagery pattern breaks, the writer was being inconsistent. (A break in a pattern can signal a change in a character or situation and is often worth close attention.)
+
 ## Questions
 
 ```yaml

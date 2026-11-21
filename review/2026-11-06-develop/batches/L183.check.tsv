@@ -1,0 +1,27 @@
+domains/mathematics/2nd-grade/picture-graphs-read-create-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/picture-graphs-read-create-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/picture-graphs-read-create-2nd.md	old:q:3:question	1	1	fixed	writer flag 4: true-false said you should multiply each row before comparing, but its own explanation says direct symbol comparison gives the right ordering (answer true conflicted with explanation). Reworded the statement to the "how many more" case, which the explanation and Explainer support; answer stays true
+domains/mathematics/2nd-grade/picture-graphs-read-create-2nd.md	old:explainer	0	0	ok	noted only: "Always apply the key before comparing numbers, not after" overstates; scaling the symbol difference afterward also works. Writer flag 5 (scaled keys are CCSS grade 3, 3.MD.B.3; grade 2 is single-unit, 2.MD.D.10) noted, not acted on. Prereq flag 6 not acted on
+domains/mathematics/2nd-grade/place-value-hundreds-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/place-value-hundreds-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/place-value-tens-and-ones-2nd-grade.md	how	3	0	ok
+domains/mathematics/2nd-grade/place-value-tens-and-ones-2nd-grade.md	mis	8	0	ok
+domains/mathematics/2nd-grade/skip-counting-as-multiplication.md	how	3	0	ok
+domains/mathematics/2nd-grade/skip-counting-as-multiplication.md	mis	6	0	ok
+domains/mathematics/2nd-grade/skip-counting-multiplication-readiness.md	how	3	0	ok
+domains/mathematics/2nd-grade/skip-counting-multiplication-readiness.md	mis	6	0	ok
+domains/mathematics/2nd-grade/subtraction-two-digit-regrouping-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/subtraction-two-digit-regrouping-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/subtraction-two-digit-regrouping-2nd.md	old:q:4:explanation	1	1	fixed	writer flag 2: sentence said "leave the tens as 3 instead of writing 2" then computed 2 - 1 = 1 and called 17 correct; changed to "correctly write 2 for the tens"
+domains/mathematics/2nd-grade/telling-time-5-minute-intervals-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/telling-time-5-minute-intervals-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/telling-time-5-minute-intervals-2nd.md	old:q:1:question	1	1	fixed	writer flag 3: "hour hand is just past the 7" at 7:45 (it is three quarters of the way to 8); changed to "between the 7 and the 8", and the explanation's "just past 7" to "has passed 7 but not reached 8"
+domains/mathematics/2nd-grade/telling-time-5-minute-intervals-2nd.md	old:explainer	1	1	fixed	writer flag 3: "hour hand is just past 4" at 4:40 (two thirds of the way to 5); changed to "between 4 and 5"
+domains/mathematics/2nd-grade/telling-time-to-hour-half-hour-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/telling-time-to-hour-half-hour-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/telling-time-to-hour-half-hour-2nd.md	old:q:3:explanation	1	1	fixed	writer flag 1: "read the lower (earlier) number" fails at 12:30 (lower number is 1); changed to "the earlier number (the one the hand has already passed)"
+domains/mathematics/2nd-grade/telling-time-to-hour-half-hour-2nd.md	old:q:4:answer	1	1	fixed	writer flag 1: same "lower (earlier)" rule, and "the larger number (the upcoming hour)" also fails at 12:30; changed to "earlier ... already passed" and "the next number"
+domains/mathematics/2nd-grade/two-digit-addition-no-regrouping-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/two-digit-addition-no-regrouping-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/two-digit-subtraction-no-regrouping-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/two-digit-subtraction-no-regrouping-2nd.md	mis	6	0	ok

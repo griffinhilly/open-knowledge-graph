@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Literary texts emerge from and respond to specific historical moments and cultural contexts. Understanding context—what was happening socially, politically, and artistically when a text was written—illuminates textual choices and meanings. Context provides evidence for interpretation, though interpreting texts always involves balancing historical knowledge with the text's formal properties and our own contemporary perspective.
 
+## How It's Best Learned
+Read a short poem first with no background and note what puzzles you. Then add one piece of context at a time, such as the date of writing or the work the poem responds to, and check which puzzle each piece resolves. Owen's "Dulce et Decorum Est" works well for this. Context that explains no specific word, image, or tone stays out of the analysis.
+
+## Common Misconceptions
+- Historical context tells you what the text really means. (Context is evidence for an interpretation; it does not settle meaning, and texts can carry meanings their authors did not plan.)
+- Adding background about the period makes an analysis stronger. (Background helps only when it explains a specific textual choice; otherwise it is padding.)
+- Knowing the author's life explains the work. (Reading a text as autobiography collapses the literary work into its conditions; biography is one kind of evidence among several.)
+- I can read an older text the same way I read a contemporary one. (Reading without historical awareness can import present-day assumptions and distort meanings that depended on the period's language and conventions.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Literary texts emerge from and respond to specific historical moments and cultur
 
 - question: "Describe what 'using context as evidence, not as a replacement for close reading' looks like in practice. What distinguishes a strong use of historical context from a weak one?"
   type: short-answer
-  answer: "A strong use connects specific historical knowledge to a specific moment in the text. Example: 'Owen's address to the reader as \"my friend\" in the final line becomes a pointed accusation when we know the poem directly responds to Jessie Pope's jingoistic recruitment poetry — \"my friend\" targets Pope.' A weak use merely describes the period without connecting to the text: 'World War One was brutal and caused widespread trauma.' The test: does the context explain a specific word, image, structural choice, or tonal shift? If yes, it earns its place. If it floats free of the text, it's padding that substitutes for analysis."
+  answer: "A strong use connects specific historical knowledge to a specific moment in the text. Example: 'Owen's address to the reader as \"my friend\" in the closing lines becomes a pointed accusation when we know the poem directly responds to Jessie Pope's jingoistic recruitment poetry — \"my friend\" targets Pope.' A weak use merely describes the period without connecting to the text: 'World War One was brutal and caused widespread trauma.' The test: does the context explain a specific word, image, structural choice, or tonal shift? If yes, it earns its place. If it floats free of the text, it's padding that substitutes for analysis."
   explanation: "This discipline — context illuminating text, not replacing it — is what distinguishes literary analysis from cultural history. Both are valid; the distinction is what the object of study is. In literary analysis, the text is always the object; context is a tool applied in service of understanding the text."
 ```
 
@@ -65,7 +74,7 @@ Literary texts emerge from and respond to specific historical moments and cultur
 
 Your work in textual analysis and interpretation taught you to read carefully — to notice what a text says, how it says it, and what that means. Context adds a second layer of evidence to that interpretive work. A text does not arrive from nowhere: it was written by a particular person, in a particular place, at a particular moment in history, for a particular audience. Understanding that context does not replace close reading — it deepens it by illuminating choices that might otherwise seem arbitrary.
 
-Consider a concrete example. Reading Wilfred Owen's "Dulce et Decorum Est" as pure text, you notice the bitter irony of the Latin title set against the visceral horror of the imagery. But knowing that Owen wrote during World War One, that the poem was responding to Jessie Pope's jingoistic recruitment poetry, that Owen himself died one week before the armistice — this context makes the poem's anger legible in a new way. The phrase "my friend" in the poem's last line suddenly has a target. The bitterness becomes directed, not just atmospheric. Context can transform your reading of tone, stance, and purpose.
+Consider a concrete example. Reading Wilfred Owen's "Dulce et Decorum Est" as pure text, you notice the bitter irony of the Latin title set against the visceral horror of the imagery. But knowing that Owen wrote during World War One, that the poem was responding to Jessie Pope's jingoistic recruitment poetry, that Owen himself died one week before the armistice — this context makes the poem's anger legible in a new way. The phrase "my friend" in the poem's closing lines suddenly has a target. The bitterness becomes directed, not just atmospheric. Context can transform your reading of tone, stance, and purpose.
 
 **Historical context** includes the political climate, major events, social structures, and dominant ideologies of the period. **Cultural context** includes artistic movements, literary conventions, and the aesthetic debates a writer was participating in or reacting against. A writer working in 1890s Paris is breathing symbolism; a writer in 1930s New York is surrounded by labor politics and the Great Depression. Neither deterministically produces the work, but both shape the field of choices available. When you bring this context to a text, you can ask: what pressures or conditions made this form or subject matter available or necessary? What was the writer pushing against?
 

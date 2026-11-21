@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Genres are systems of conventions—recognizable patterns, forms, and expectations—that shape how texts create meaning. A sonnet's structural requirements, a tragedy's expectation of downfall, a mystery's architecture of clues all set up particular expectations that texts fulfill or deliberately subvert. Analyzing genre means understanding how a text engages with generic conventions and what meaning that engagement creates.
 
+## How It's Best Learned
+Before reading, write a short list of the conventions you expect from the genre, such as a detective mystery's crime, clues, suspects, detective figure, and final solution. While reading, mark each one as met, modified, or refused. For each refusal, write one sentence on what the text gains by withholding what the genre promised.
+
+## Common Misconceptions
+- A text that follows its genre's conventions is formulaic and not worth analyzing. (Working well within conventions takes craft, and the question of what a text does with its conventions still applies.)
+- A genre is a fixed category with a stable rulebook. (Conventions change over time, so what counts as a departure depends on what was conventional when the text was written.)
+- Each text belongs to exactly one genre. (Many texts mix genres, and analysis can track how the conventions of each interact.)
+
 ## Questions
 
 ```yaml

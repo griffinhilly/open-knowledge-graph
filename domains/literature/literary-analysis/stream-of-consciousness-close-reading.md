@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Stream of consciousness presents unfiltered interior thought, revealing a character's consciousness through fragmented, associative language that mimics natural thinking. Reading stream of consciousness requires attention to syntax disruptions, non-linear progression, emotional undertones, and the absence of conventional narrative markers. This technique offers intimate access to character psychology while challenging conventional reading practices.
 
+## How It's Best Learned
+Take half a page of stream of consciousness, such as part of Molly Bloom's monologue at the end of Ulysses, and number each shift in thought. For each shift, write the link that joins the two thoughts: a shared image, a sound, a memory, or a feeling. Then reconstruct, in two or three plain sentences, what is happening outside the character's mind.
+
+## Common Misconceptions
+- Stream of consciousness is random thought with no structure. (The connections follow associative logic, such as resemblance, sound, emotion, or memory, so they can be traced.)
+- Missing punctuation and broken sentences mean the author lost control. (These are deliberate choices that render thought without conventional narrative markers.)
+- Being inside a character's head means we see them as they truly are. (The technique gives access without an evaluative frame, so the reader must infer what the character misses, avoids, or distorts.)
+- Stream of consciousness is a kind of first-person narration. (It can appear in first or third person; Mrs. Dalloway, for example, renders its characters' thoughts in the third person.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Point of view determines what information readers have access to and how they learn about the world of the text. First-person perspective offers intimacy and subjectivity; third-person limited provides insight into one character's mind; omniscient narration offers broader knowledge. The choice of perspective shapes interpretation because it controls what readers know, when they know it, and how they judge events and characters.
 
+## How It's Best Learned
+Ask three questions of one scene's point of view: what can the reader know here, what is kept out, and whose judgment is the reader invited to share? Then compare two works that limit the reader in different ways, such as Stevens's first-person account in The Remains of the Day and the third-person narration that follows Elizabeth Bennet in Pride and Prejudice.
+
+## Common Misconceptions
+- Point of view is a technical label with no effect on meaning. (Point of view controls what readers know, when they know it, and how they judge characters, so it shapes interpretation.)
+- A calm, precise first-person narrator is a reliable one. (A measured tone can be a form of self-protection; Stevens's formal restraint hides the feelings the novel is about.)
+- Omniscient narration is a neutral way of delivering facts. (Choosing which minds to enter and what to report implies a view of what can be known.)
+- In third-person limited, readers can see only what the focal character believes. (The narration is confined to one character's perceptions, but readers can still interpret those perceptions differently from the character.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ Point of view determines what information readers have access to and how they le
     - "Dramatic irony: the limitation of the perspective is itself the source of interpretive meaning, since readers interpret the same events differently than the character does"
     - "Unreliable narration, since the character is deliberately deceiving the reader"
   answer: 2
-  explanation: "Dramatic irony in third-person limited arises precisely because the reader and the focal character share access to the same scenes but interpret them differently. The narrator sees only what the focal character sees — but the reader can register what the character cannot. Austen's *Pride and Prejudice* works this way: Elizabeth Bennet's misreading of Darcy is the reader's initial misreading too, and the gradual correction of that misreading is the novel's engine. The limitation is the point. Option A misidentifies the mode: omniscience allows access to any mind; limited perspective confines access to one character's consciousness."
+  explanation: "Dramatic irony in third-person limited arises precisely because the reader and the focal character share access to the same scenes but interpret them differently. The narrator sees only what the focal character sees — but the reader can register what the character cannot. The limitation is the point. Option A misidentifies the mode: omniscience allows access to any mind; limited perspective confines access to one character's consciousness."
 
 - question: "An omniscient narrator who can enter any character's mind and report any fact is simply a neutral delivery mechanism, making no interpretive claims about the world of the novel."
   type: true-false
@@ -69,6 +78,6 @@ You already know how to identify point of view — first person, third-person li
 
 First-person narration grants maximum intimacy and minimum reliability. We are inside one consciousness, hearing its self-report — but self-reports are always filtered through memory, desire, self-protection, and blind spots. The first-person narrator of *The Great Gatsby* idolizes Gatsby and the reader must constantly correct for that distortion. Stevens in *The Remains of the Day* narrates with formal precision precisely to avoid confronting what he feels; his restraint is itself the subject of the novel. **Unreliable narration** is not a trick or a flaw — it is the first-person perspective taken seriously. Any first-person narrator is telling you what they see and believe, not necessarily what is true. Reading first person means reading the gap between the narrator's account and the reality their account inadvertently reveals.
 
-Third-person limited confines access to one character's consciousness without that character narrating. The narrator is outside — reporting rather than speaking — but focalized through one perspective. This creates a particular kind of dramatic irony: the narrator sees only what the focal character sees, so the reader and character are often discovering things together. When Jane Austen writes through Elizabeth Bennet's perspective in *Pride and Prejudice*, Elizabeth's initial misreading of Darcy is the reader's misreading too. The correction of that misreading becomes the novel's motor. The limitation is the point.
+Third-person limited confines access to one character's consciousness without that character narrating. The narrator is outside — reporting rather than speaking — but focalized through one perspective. Because the narrator sees only what the focal character sees, the reader and character are often discovering things together. When Jane Austen writes through Elizabeth Bennet's perspective in *Pride and Prejudice*, Elizabeth's initial misreading of Darcy is the reader's misreading too. The correction of that misreading becomes the novel's motor. The limitation is the point.
 
 Omniscient narration expands access but raises different questions. A narrator who can enter any mind and report any fact is making a claim about the knowability of the social world — one associated with the confident Victorian realist tradition. When omniscience begins to fracture, as in modernist novels, or when an omniscient narrator pointedly refuses to enter certain minds, those choices signal thematic commitments about knowledge and consciousness. Always ask: what does this narrator *choose* not to tell us, and why? Perspective is never just a technical delivery mechanism — it is the story's implicit theory of what it is possible to know.
