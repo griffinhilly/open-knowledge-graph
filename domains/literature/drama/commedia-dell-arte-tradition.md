@@ -25,6 +25,11 @@ Commedia dell'arte was an improvisational theatrical tradition originating in Re
 ## How It's Best Learned
 Study the character types and stock scenarios, then watch how they influence modern comedies, sitcoms, and physical theater.
 
+## Common Misconceptions
+- Commedia performers made everything up on the spot. (They worked from a canovaccio that fixed the plot's turning points, played stock types with set traits, and drew on rehearsed lazzi.)
+- Every commedia character wore a mask. (Comic types such as Pantalone, Arlecchino and Il Dottore wore half-masks, but the Innamorati usually played unmasked.)
+- Commedia was a low street form with no effect on written drama. (Its stock types and routines fed into later scripted comedy, including Molière's plays, and into the English pantomime tradition.)
+
 ## Questions
 
 ```yaml

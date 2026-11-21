@@ -1,0 +1,78 @@
+domains/literature/drama/anagnorisis-discovery-recognition.md	how	3	0	ok
+domains/literature/drama/anagnorisis-discovery-recognition.md	mis	6	0	ok
+domains/literature/drama/anagnorisis-discovery-recognition.md	old:ex	1	1	fixed	Explainer said the discovery arrives for Oedipus and the audience simultaneously; the audience knew the myth and Tiresias names Oedipus early, so changed to the audience watching it come (also contradicted the file's own Q0 explanation)
+domains/literature/drama/anagnorisis-discovery-recognition.md	old:q:1:answer	1	1	fixed	Key was B ("qualifies only if the discovery also causes a reversal"); Poetics ch.10 allows a complex plot to turn on recognition, reversal or both, so recognition needs no reversal. Re-keyed to A and rewrote explanation (writer flag)
+domains/literature/drama/anagnorisis-discovery-recognition.md	old:q:2	1	1	fixed	Defined complex plots as involving "both" recognition and reversal; Aristotle says reversal, recognition, or both
+domains/literature/drama/character-transformation-arc.md	how	3	0	ok
+domains/literature/drama/character-transformation-arc.md	mis	6	0	ok
+domains/literature/drama/character-transformation-arc.md	old:ex	1	1	fixed	Oedipus Rex ends with Oedipus begging for exile and led back inside, not exiled; changed "blinded exile" to "blinded man begging to be exiled"
+domains/literature/drama/character-types-and-roles.md	how	3	0	ok
+domains/literature/drama/character-types-and-roles.md	mis	8	1	fixed	Bullet 3 "his quick revenge": Laertes takes his revenge only in the final duel, alongside Hamlet's; his rush to seek it is what is quick. Changed to "headlong rush to revenge"
+domains/literature/drama/commedia-dell-arte-tradition.md	mis	6	0	ok
+domains/literature/drama/denouement-and-resolution.md	how	2	0	ok
+domains/literature/drama/denouement-and-resolution.md	mis	6	0	ok
+domains/literature/drama/denouement-and-resolution.md	old:ex	1	1	fixed	"Oedipus blinds himself and exits Thebes": Creon defers exile to the oracle and Oedipus is led into the palace; changed to "begs to be driven out of Thebes" (writer flag)
+domains/literature/drama/dramatic-action-and-activity.md	how	3	0	ok	Pre-existing order has Explainer before Questions; new sections correctly placed after Core Idea; order not changed
+domains/literature/drama/dramatic-action-and-activity.md	mis	6	0	ok
+domains/literature/drama/dramatic-climax-construction.md	how	4	0	ok	Checked: blade, poison and cup are plotted by Claudius and Laertes in 4.7
+domains/literature/drama/dramatic-climax-construction.md	mis	6	0	ok
+domains/literature/drama/dramatic-conventions-audience-contract.md	how	3	0	ok
+domains/literature/drama/dramatic-conventions-audience-contract.md	mis	6	0	ok
+domains/literature/drama/dramatic-exposition-revelation.md	how	2	0	ok
+domains/literature/drama/dramatic-exposition-revelation.md	mis	6	0	ok
+domains/literature/drama/dramatic-form-and-structure-types.md	how	4	0	ok
+domains/literature/drama/dramatic-form-and-structure-types.md	mis	6	0	ok
+domains/literature/drama/dramatic-space-and-setting.md	how	3	0	ok
+domains/literature/drama/dramatic-space-and-setting.md	mis	6	0	ok
+domains/literature/drama/dramatic-space-and-setting.md	old:ex	1	0	fixed	Typo only: "The settings says" -> "The setting says"
+domains/literature/drama/dramatic-tension-and-suspense.md	how	3	0	ok	Noted, not changed: older Explainer labels Hitchcock's bomb as "delayed revelation" when it is audience superior knowledge
+domains/literature/drama/dramatic-tension-and-suspense.md	mis	6	0	ok
+domains/literature/drama/dramatic-tension-management.md	how	3	0	ok	Checked: Porter scene is 2.3, right after Duncan's murder (2.2) and before Macduff discovers it
+domains/literature/drama/dramatic-tension-management.md	mis	6	0	ok
+domains/literature/drama/ensemble-and-collective-drama.md	how	3	0	ok
+domains/literature/drama/ensemble-and-collective-drama.md	mis	6	0	ok
+domains/literature/drama/exposition-in-drama.md	how	3	0	ok
+domains/literature/drama/exposition-in-drama.md	mis	6	0	ok
+domains/literature/drama/exposition-in-drama.md	old:ex	1	1	fixed	Said the audience learns of Nora's loan "because Torvald is confronting her"; she reveals it to Mrs. Linde in Act 1 and Krogstad threatens her with it; Torvald confronts her only in Act 3 (writer flag)
+domains/literature/drama/exposition-in-drama.md	old:q:4:explanation	1	1	fixed	Same Nora/Torvald error as Explainer
+domains/literature/drama/falling-action-and-resolution.md	how	3	0	ok
+domains/literature/drama/falling-action-and-resolution.md	mis	6	0	ok
+domains/literature/drama/falling-action-and-resolution.md	old:ex	1	1	fixed	Listed Gertrude among deaths after Hamlet kills Claudius; she dies before, and her death plus Laertes's confession prompt it. Removed Gertrude (writer flag)
+domains/literature/drama/farce-and-physical-comedy.md	how	2	0	ok
+domains/literature/drama/farce-and-physical-comedy.md	mis	6	0	ok	Noted, not changed: older Q0 and Q3 explanations cite "The explainer states..." (meta reference)
+domains/literature/drama/five-act-structure.md	how	4	0	ok	Checked: Polonius killed 3.4; dispatch to England 4.3; Ophelia's madness and Laertes's return 4.5
+domains/literature/drama/five-act-structure.md	mis	6	0	ok
+domains/literature/drama/five-act-structure.md	old:ex	2	2	fixed	Act III example "Macbeth murders Duncan" (it is 2.2) replaced by Cornwall blinding Gloucester (3.7); Act IV "Lear degrade in the storm" (storm is Act 3) replaced by the mad Lear meeting blinded Gloucester (4.6) (writer flag). Horace inheritance claim noted, not changed
+domains/literature/drama/five-act-structure.md	old:q:0:explanation	1	1	fixed	Same Lear storm-in-Act-IV error
+domains/literature/drama/five-act-structure.md	old:q:1	1	1	fixed	Keyed Duncan's murder as the Act III event and put Banquo's murder in Act IV (they are 2.2 and 3.3). Rebuilt the four options and explanation on Hamlet acts (Ghost 1.5, Polonius 3.4, Ophelia/Laertes 4.5, Fortinbras 5.2); key unchanged at C
+domains/literature/drama/five-act-structure.md	old:q:2:explanation	1	1	fixed	Same Lear storm-in-Act-IV error
+domains/literature/drama/five-act-structure.md	old:q:4:explanation	2	2	fixed	Act IV does not contain Macbeth ordering Banquo's murder (3.1) or Lady Macbeth's decline (sleepwalking 5.1); now witches again and Macduff's family (4.1-4.2), with sleepwalking opening Act V
+domains/literature/drama/in-the-round-theatre-staging.md	how	3	0	ok
+domains/literature/drama/in-the-round-theatre-staging.md	mis	6	0	ok
+domains/literature/drama/in-the-round-theatre-staging.md	old:ex	2	2	fixed	Brook's 1970 Dream was a white box on the RST proscenium stage, not in the round, and Brook is not an in-the-round practitioner; removed the Brook attribution and used the Royal Exchange, Manchester as the example (writer flag)
+domains/literature/drama/in-the-round-theatre-staging.md	old:q:2:explanation	1	1	fixed	Deleted sentence on "Peter Brook's celebrated work in this mode"
+domains/literature/drama/kabuki-theatre-conventions.md	how	3	0	ok	Checked: kumadori red = heroic/righteous, blue = villains
+domains/literature/drama/kabuki-theatre-conventions.md	mis	6	0	fixed	Clarity only: belief "The hanamichi is a walkway for entrances and exits" was literally true; added "only" so it reads as the misconception the correction answers
+domains/literature/drama/monologue-and-soliloquy-craft.md	how	2	0	ok
+domains/literature/drama/monologue-and-soliloquy-craft.md	mis	6	0	ok
+domains/literature/drama/monologue-and-soliloquy-craft.md	old:core	1	1	fixed	Defined both monologue and soliloquy as speaking alone; a monologue is any long speech by one character, often to others. Split the definitions and changed "A monologue creates" to "A soliloquy creates" (writer flag)
+domains/literature/drama/monologue-and-soliloquy-craft.md	old:ex	1	1	fixed	"My Last Duchess": the Duke never describes a murder, only hints at it; changed to an account that "only hints that he had her killed" (writer flag)
+domains/literature/drama/proscenium-staging-conventions.md	mis	8	0	ok
+domains/literature/drama/protagonist-antagonist-pairing.md	how	3	0	ok	Pre-existing order has Explainer before Questions; not changed
+domains/literature/drama/protagonist-antagonist-pairing.md	mis	6	0	ok
+domains/literature/drama/satire-in-drama.md	how	3	0	ok
+domains/literature/drama/satire-in-drama.md	mis	6	0	ok
+domains/literature/drama/satire-in-drama.md	old:ex	1	1	fixed	"Effective dramatic satire does not aim at individuals" contradicted by Aristophanes (Cleon, Socrates), whom the file itself cites; hedged to "tends to aim less at individuals than at" (writer flag). Noted, not changed: Swift's "vex the world" was about his own labours, not satire in general; Q0 premise about named-minister plays unverified
+domains/literature/drama/script-notation-and-direction.md	how	3	0	ok
+domains/literature/drama/script-notation-and-direction.md	mis	6	0	ok
+domains/literature/drama/stage-blocking-movement.md	how	3	0	ok
+domains/literature/drama/stage-blocking-movement.md	mis	6	0	ok
+domains/literature/drama/subtext-and-unspoken-meaning.md	how	3	0	ok
+domains/literature/drama/subtext-and-unspoken-meaning.md	mis	6	0	ok
+domains/literature/drama/theatrical-period-movements.md	how	3	0	ok
+domains/literature/drama/theatrical-period-movements.md	mis	6	1	fixed	Bullet 1 said Brecht worked "in the theatre spaces Realism had built"; the proscenium predates Realism (the file's own Q3 says Realism inherited it). Changed to "staged his plays in proscenium theatres"
+domains/literature/drama/theatrical-period-movements.md	old:q:3:explanation	1	1	fixed	Same claim, self-contradicting within the explanation; now "proscenium theatres Realism had inherited". Noted, not changed: Explainer overstates commedia as street-only and as a "reaction against" learned theatre (writer flag, interpretive)
+domains/literature/drama/theme-in-dramatic-action.md	how	3	0	ok
+domains/literature/drama/theme-in-dramatic-action.md	mis	6	0	ok
+domains/literature/drama/tragic-and-comic-vision.md	how	3	0	ok
+domains/literature/drama/tragic-and-comic-vision.md	mis	6	0	ok	Noted, not changed: older Q0, Q1 and Q3 explanations refer to "The Explainer" (writer flag; meta reference, not a factual error)

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Kabuki is a Japanese theatrical form combining drama, music, and dance with elaborate costumes and stylized movement and gesture. Kabuki employs specific performance conventions including the hanamichi (runway through the audience), codified emotional expressions, and precise systems of movement that communicate character and emotion. Understanding kabuki provides insight into non-Western theatrical traditions and alternative approaches to representing character and narrative on stage.
 
+## How It's Best Learned
+Watch a recorded kabuki scene with a guide to its codes, noting each mie, each use of the hanamichi and each audience call. Learning a few kumadori colors first, such as red for heroic figures and blue for villains, lets you read characters on sight. Then compare one moment of high emotion with a similar moment in a realistic play, and list what each asks the audience to read.
+
+## Common Misconceptions
+- Kabuki's stylized acting makes it less emotionally serious than realistic theatre. (Its codes carry emotional and moral meaning through a different vocabulary, which trained audiences read quickly.)
+- The hanamichi is only a walkway for entrances and exits. (It is also a playing space where actors deliver important speeches and strike poses close to the audience.)
+- Audience shouts during a kabuki performance are rude interruptions. (Kakegoe, calls of an actor's house name, are an accepted part of the performance, often timed to moments such as a mie.)
+
 ## Questions
 
 ```yaml

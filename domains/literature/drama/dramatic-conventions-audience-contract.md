@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Drama operates through shared conventions—agreed-upon codes between performers and audience about how theatrical space and action will be understood. These range from the fourth wall to soliloquies, from realistic settings to symbolic abstraction. Understanding conventions allows writers and performers to play with or deliberately violate them for meaningful effect.
 
+## How It's Best Learned
+Pick one convention, such as the soliloquy, and write down what an audience must accept for it to work. Then read or watch a scene that breaks a contract, such as an actor in a Brecht play turning to address the house, and name the expectation the break depends on. Comparing how kabuki and a realistic play signal emotion shows that each contract has to be learned.
+
+## Common Misconceptions
+- Realistic theatre has no conventions. (Realism rests on conventions such as the fourth wall; they feel invisible because audiences raised on realistic film and television have absorbed them.)
+- Breaking a convention jolts any audience. (A violation gets its force from the audience's expectation that the convention would hold, so an audience without that expectation feels little.)
+- Theatrical conventions are the same everywhere. (They vary by tradition and period; Greek tragedy, kabuki and immersive theatre each set different terms with their audiences.)
+
 ## Questions
 
 ```yaml

@@ -35,6 +35,14 @@ status: validated
 ## Core Idea
 Subtext is the true meaning beneath what characters say—their hidden desires, fears, and intentions. In drama, subtext is the gap between dialogue and action, between what a character claims and what they actually want. Skilled performers and writers use this gap to create psychological depth, emotional truth, and dramatic irony.
 
+## How It's Best Learned
+Take a short exchange in which a character says "I'm fine" or "I forgive you," and write beside each line what the character wants at that moment. Then read the line two ways, once matching the words and once against them with a contradicting action, and compare. A Pinter scene, where talk about trivial things circles something unnamed, is good further practice.
+
+## Common Misconceptions
+- Subtext means a character is lying. (A character may be unaware of their own subtext, or may avoid a subject without trying to deceive; subtext is the gap between what is said and what is wanted.)
+- Subtext lives only in the words. (Action often carries it, as when a character's behavior contradicts what they say.)
+- Having characters name their feelings makes a scene clearer and stronger. (When a character states the subtext outright, the gap the audience works to read disappears and tension usually drops.)
+
 ## Questions
 
 ```yaml

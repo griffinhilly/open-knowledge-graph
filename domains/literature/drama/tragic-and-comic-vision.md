@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Tragedy and comedy represent fundamentally different visions of human experience and possibility. Tragedy emphasizes human limitation, suffering, and the force of fate or circumstance, while comedy emphasizes resilience, community, and the absurdity of human pretension. These are not merely genres but modes of understanding the world and the human condition.
 
+## How It's Best Learned
+Read the endings of Romeo and Juliet and Much Ado About Nothing side by side, and list how each handles a misunderstanding between lovers. Ask whether the mistake proves fatal or survivable, and who is left on stage at the end. Then put the same two questions to a Chekhov play or Waiting for Godot, where neither answer fits cleanly.
+
+## Common Misconceptions
+- Tragedies are sad and comedies are funny. (The difference lies in the governing vision of whether mistakes are fatal or survivable; comedies contain real suffering, and tragedies can contain humor.)
+- Comedy is a lighter, less serious form than tragedy. (Comedy carries its own serious view of human life, centered on resilience, community and the exposure of self-importance.)
+- Every play belongs fully to one vision or the other. (Many plays, such as Chekhov's, hold both visions in tension, and that mix can be the point.)
+
 ## Questions
 
 ```yaml

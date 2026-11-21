@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Satire in drama uses wit, irony, exaggeration, and mockery to critique social institutions, political systems, or human behavior. Dramatic satire ranges from gentle social commentary to sharp political critique and may appear in comedies or more serious works. The most effective satire entertains audiences while they recognize the underlying commentary, making the critique palatable through humor.
 
+## How It's Best Learned
+Read Tartuffe and list the traits that make Tartuffe a type rather than one particular man, then name a present-day figure the type fits. Mark each place where the audience sees through him while Orgon does not, and note how that gap makes Orgon's reverence look absurd. Then write a short satiric scene that attacks an institution through a type.
+
+## Common Misconceptions
+- Satire is any comedy that makes fun of people. (Satire uses humor to criticize institutions, systems or behavior, and it aims at a recognition that lasts after the laugh.)
+- The more plainly a satire states its message, the better it works. (Satire works through irony and exaggeration; a message spelled out tends to read as a lecture, which audiences resist.)
+- Satire has to be light and funny throughout. (Satire can appear in serious works as well as comedies, and its humor can be dark or bitter.)
+
 ## Questions
 
 ```yaml
@@ -71,6 +79,6 @@ The key tool is **exaggeration**, pushed just far enough that the audience knows
 
 Irony — which you've already encountered — operates throughout. **Dramatic irony** (when the audience knows something characters don't) is especially powerful in satire: we can see the emperor has no clothes before the characters in the play do, which makes their reverence absurd and damning. **Verbal irony** (characters saying the opposite of what they mean) is used to mock through apparent praise — a technique as old as Aristophanes, who had characters laud the most corrupt figures in Athenian public life.
 
-**Targets** matter in satire. Effective dramatic satire does not aim at individuals but at **types** or **institutions** — the hypocritical priest, the vain aristocrat, the sycophantic courtier. This is why the comedies of Molière (*Tartuffe*, *The Miser*) survive: they attack recognizable social mechanisms, not specific historical personalities. When satire targets an individual, it shades into lampoon, which tends to age poorly once the target is forgotten.
+**Targets** matter in satire. Effective dramatic satire tends to aim less at individuals than at **types** or **institutions** — the hypocritical priest, the vain aristocrat, the sycophantic courtier. This is why the comedies of Molière (*Tartuffe*, *The Miser*) survive: they attack recognizable social mechanisms, not specific historical personalities. When satire targets an individual, it shades into lampoon, which tends to age poorly once the target is forgotten.
 
 Finally, satire in drama is always in dialogue with its historical moment. Understanding what a satiric play was attacking requires reconstructing its context: what anxieties, corruptions, or absurdities did its original audience recognize in the exaggeration? That historical reading is what separates deep analysis of satiric drama from surface reading — laughter is the door, but what the playwright wanted you to think about after the laughter dies down is the real subject.

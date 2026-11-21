@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 In drama, themes are not stated by characters or narrator but emerge through action and conflict. Themes are discovered by what characters do when facing their central dilemma, making thematic meaning inseparable from plot and character in ways unique to drama. A character's choices reveal the play's values and concerns.
 
+## How It's Best Learned
+Choose a play and list the major choices the protagonist makes and what each one costs. Then look for the pattern: what kind of choice keeps recurring, and what does the play show happening to someone who makes it? Write the theme as a claim the action supports, instead of a topic word like "love." Nora's final exit in A Doll's House is a good single act to start from.
+
+## Common Misconceptions
+- A play's theme is the moral a character states. (Characters' speeches can be ironic, partial or contradicted by their own choices; the theme emerges from the pattern of action.)
+- A theme is a single word like "love" or "power." (A word like that names a subject; a theme is what the play's action suggests about the subject.)
+- Theme is a message laid on top of the plot. (In drama the theme is built from the choices characters make under pressure, so it cannot be separated from the plot.)
+
 ## Questions
 
 ```yaml

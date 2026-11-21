@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Anagnorisis is the moment of recognition or discovery in which a character, often the protagonist, gains crucial understanding about their situation, identity, or past. This moment frequently precipitates peripeteia and creates profound emotional and dramatic impact. In classical tragedy, anagnorisis often involves recognition of true kinship, divine will, or the irreversible consequences of one's own actions.
 
+## How It's Best Learned
+Work through Oedipus Rex scene by scene and note each new piece of information Oedipus receives, with what he believes before and after it. Then mark the scene where the pieces combine and his picture of himself collapses. Compare it with a comic recognition, such as the reunion of the twins at the end of Twelfth Night, where discovery clears up confusion instead of destroying a life.
+
+## Common Misconceptions
+- Anagnorisis is the discovery of another person's true identity. (Recognition of kinship is the classic case, but a character can also recognize divine will, the meaning of their own past actions, or what they have become.)
+- Recognition and reversal are two names for the same moment. (Anagnorisis is a change in knowledge and peripeteia is a change in fortune; they often coincide, as in Oedipus Rex, and Aristotle ranks that coincidence highest.)
+- Anagnorisis belongs only to Greek tragedy. (Shakespeare's comedies and romances stage recognition scenes, and modern drama often turns recognition inward, toward what a character has become.)
+
 ## Questions
 
 ```yaml
@@ -46,10 +54,10 @@ Anagnorisis is the moment of recognition or discovery in which a character, ofte
     - "Qualifies only if the discovery also causes a reversal of the character's fortune"
     - "Is not anagnorisis because it does not involve recognition of true kinship"
     - "Is the highest form of anagnorisis because it produces intense emotional impact"
-  answer: 1
-  explanation: "Aristotle values anagnorisis most when it causes peripeteia — a reversal of fortune. A discovery that produces emotion but no reversal is a lower-ranked, simpler form. The truly powerful anagnorisis retroactively reinterprets the character's entire situation and triggers consequences. Option A is the common mistake: technically meeting the definition (ignorance to knowledge) without achieving the form's highest potential. The kinship restriction in option C is too narrow — anagnorisis encompasses many kinds of discovery."
+  answer: 0
+  explanation: "Aristotle defines recognition as a change from ignorance to knowledge, so this scene qualifies. He ranks it below a recognition that coincides with a reversal of fortune, as in Oedipus, but he does not require a reversal: a complex plot can turn on recognition, on reversal, or on both. Option B turns his ranking into a requirement. The kinship restriction in option C is too narrow, since anagnorisis covers many kinds of discovery, and option D mistakes emotional intensity for the link to reversal that Aristotle ranks highest."
 
-- question: "Aristotle considers complex plots — those involving both anagnorisis and peripeteia — superior to simple plots because the movement from ignorance to knowledge produces the most intense tragic effect."
+- question: "Aristotle considers complex plots — those involving anagnorisis, peripeteia, or both — superior to simple plots because the movement from ignorance to knowledge produces the most intense tragic effect."
   type: true-false
   answer: true
   explanation: "This is central to Aristotle's Poetics. He explicitly ranks complex plots above simple ones because recognition and reversal together create the most powerful tragic emotions — pity and fear. The coincidence of discovery and reversal, as in Oedipus, represents the pinnacle of tragic construction."
@@ -69,7 +77,7 @@ Anagnorisis is the moment of recognition or discovery in which a character, ofte
 
 From Aristotelian tragedy you know the six elements of drama (plot, character, thought, diction, melody, spectacle) and Aristotle's claim that plot is the soul of tragedy. Within that framework, anagnorisis is one of the plot mechanisms Aristotle prizes most highly — he ranks complex plots (those involving reversal and recognition) above simple plots because the movement from ignorance to knowledge produces the most intense tragic effect. Understanding anagnorisis means understanding *why* that movement has such force.
 
-**Anagnorisis** — "recognition" or "discovery" — is the moment when a character learns something that fundamentally changes their understanding of who they are, who others are, or what they have done. The paradigm case is Oedipus: the play is structured as an investigation into the identity of the person who killed Laius. The discovery — that the investigator and the killer are the same person, and that the killer is his own father's murderer and his mother's husband — is engineered so that it arrives for Oedipus and the audience simultaneously. The recognition is not merely a plot fact; it is the revelation of an entire life's meaning, retroactively reinterpreted. Everything that looked like success was catastrophe; every act of his own will was instrument of his doom.
+**Anagnorisis** — "recognition" or "discovery" — is the moment when a character learns something that fundamentally changes their understanding of who they are, who others are, or what they have done. The paradigm case is Oedipus: the play is structured as an investigation into the identity of the person who killed Laius. The discovery — that the investigator and the killer are the same person, and that the killer is his own father's murderer and his mother's husband — closes in on Oedipus step by step, while the audience, who knew the myth, watches it come. The recognition is not merely a plot fact; it is the revelation of an entire life's meaning, retroactively reinterpreted. Everything that looked like success was catastrophe; every act of his own will was instrument of his doom.
 
 The dramatic power depends on the relationship between anagnorisis and **peripeteia** (reversal). When these coincide — as in Oedipus, where the moment of recognition is also the moment of reversal from prosperity to ruin — Aristotle considers this the highest dramatic achievement. The recognition causes the reversal: knowing the truth doesn't just change Oedipus's understanding; it destroys the life he built on ignorance. This is different from a discovery that merely provides information. Tragic anagnorisis has existential consequences; it undoes the character's world.
 

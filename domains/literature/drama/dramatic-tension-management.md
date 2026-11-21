@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Dramatic tension is created through conflict between characters' desires and obstacles to those desires. Managing tension across multiple acts means strategically raising and lowering the stakes, introducing new complications at the right moments, and controlling the pace of revelation and discovery so the audience never loses investment.
 
+## How It's Best Learned
+Draw a tension curve for a full play: list the scenes along a horizontal line and rate each for intensity, then mark where the valleys fall. The Porter scene in Macbeth, which comes right after the scene of Duncan's murder, is a clear example of a valley set between peaks. Then check whether each new complication arrives as the pressure from the last one starts to settle.
+
+## Common Misconceptions
+- Each scene should be more intense than the one before. (Unbroken escalation tends to exhaust the audience before the climax; lower valleys give the peaks their force.)
+- Comic relief weakens a tragedy. (A comic scene can release pressure so that the next escalation lands harder, as the Porter scene does in Macbeth just before the murder is discovered.)
+- Dramatic irony is the same thing as suspense about what will happen. (With dramatic irony the audience already knows what a character does not, so the tension comes from waiting for the discovery instead of from doubt about the outcome.)
+
 ## Questions
 
 ```yaml

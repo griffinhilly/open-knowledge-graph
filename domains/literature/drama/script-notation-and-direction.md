@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Stage scripts use specific formatting and notation to communicate intent to directors and actors: stage directions indicate movement, gestures, and tone; parentheticals and italics convey subtext and delivery. Understanding these conventions allows readers to envision the performance and allows writers to communicate their vision precisely and economically.
 
+## How It's Best Learned
+Take one page of a published play and sort every non-dialogue line into movement, delivery or setting. Read each line that carries a parenthetical aloud with and without it, and decide whether the words alone point to the right reading. Then block a short scene and write its moves in compact notation, such as "(crosses down left)."
+
+## Common Misconceptions
+- Stage right is the audience's right. (Stage directions use the actor's view facing the audience, so stage right is the audience's left.)
+- More stage directions and parentheticals make a better script. (Heavy notation often signals dialogue that does not carry its own tone, and it leaves actors less room to interpret.)
+- Every stage direction in a printed play comes from the playwright. (Some published scripts, especially acting editions, record choices from a particular production.)
+
 ## Questions
 
 ```yaml

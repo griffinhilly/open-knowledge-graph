@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Dramatic tension emerges from the audience's awareness of conflict, stakes, and uncertainty about the outcome, creating compelling desire to see how situations resolve. Suspense is the specific technique of withholding information or delaying resolution to maintain this tension. Playwrights manipulate tension through pacing, strategic revelation of information, raising character objectives, and escalating dramatic stakes.
 
+## How It's Best Learned
+Take one scene and check the three conditions in turn: what the conflict is, what is at stake, and what is still uncertain. Then rewrite it twice, once with the stakes removed and once with the outcome made certain, and compare how each version reads. Hitchcock's bomb-under-the-table example is a good model for testing what changes when the audience knows more than the characters.
+
+## Common Misconceptions
+- Suspense depends on keeping the audience in the dark. (Suspense can come from the audience knowing more than the characters, as with a bomb under a table that the people sitting there cannot see.)
+- Strong conflict is enough to create tension. (Conflict produces tension when the audience also understands the stakes and the outcome is still in doubt.)
+- Tension should rise without a break from start to finish. (Playwrights often follow high tension with apparent relief that plants the next crisis, so the audience relaxes just before the next blow.)
+
 ## Questions
 
 ```yaml

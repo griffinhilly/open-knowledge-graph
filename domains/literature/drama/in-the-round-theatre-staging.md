@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 In-the-round staging places the performance space in the center with audience surrounding on all sides, eliminating the frame-like separation of proscenium theatre. This mode creates immediacy and intimacy, making the audience complicit in the dramatic action. Playwrights and directors must adapt their approach, managing sightlines and using spatial proximity to create engagement and emotional connection.
 
+## How It's Best Learned
+Sketch a circular playing space with seats on every side and block a two-person argument so that no section sees only one actor's back for long. Then block the same scene on a proscenium sketch and list what changes: where the actors face, what scenery fits, and how entrances happen. Notice how exits through aisles in the audience alter the scene's effect.
+
+## Common Misconceptions
+- In-the-round staging is a proscenium play with seats added around it. (The surrounding audience changes blocking, scenery, lighting and entrances, and it makes the audience visible to itself.)
+- Good blocking in the round picks one main direction to face. (There is no single front, so blocking keeps turning to share faces and sightlines around the circle.)
+- In-the-round productions cannot use any scenery. (Tall or bulky pieces block sightlines, but low furniture, props, floor treatments and lighting can still define the space.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ In-the-round staging places the performance space in the center with audience su
 - question: "Choosing in-the-round staging over proscenium staging is itself a meaningful aesthetic and philosophical argument about what theatre is, not simply a neutral venue decision."
   type: true-false
   answer: true
-  explanation: "The topic's central claim is that staging configuration carries meaning. Choosing in-the-round is choosing a particular theory of theatre: that it is a communal event witnessed collectively rather than an illusion to be sustained behind a fourth wall. This is why productions dealing with community, collective judgment, ritual, and public life often reach for arena staging — the form reinforces the content. Peter Brook's celebrated work in this mode was as much a statement about theatre's social role as an aesthetic preference."
+  explanation: "The topic's central claim is that staging configuration carries meaning. Choosing in-the-round is choosing a particular theory of theatre: that it is a communal event witnessed collectively rather than an illusion to be sustained behind a fourth wall. This is why productions dealing with community, collective judgment, ritual, and public life often reach for arena staging — the form reinforces the content."
 
 - question: "In-the-round staging is most advantageous for productions that rely on elaborate scenic spectacle and visual illusion."
   type: true-false
@@ -71,7 +79,7 @@ This spatial change is not merely logistical — it fundamentally alters the phe
 
 The design and directing challenges are substantial. Because every seat has a different sightline, **blocking** must constantly rotate: actors who face one section of the audience must soon turn to face another, which requires choreographic discipline and prohibits the kind of sustained frontal staging that proscenium allows. Large **set pieces** are generally impossible because they would obstruct sightlines; the staging tends toward minimal, suggestive scenery rather than illusionistic environments. **Lighting** becomes architectural, shaping the space through angle and intensity rather than creating a painted scene behind a frame. Entrances and exits are made through aisles running through the audience, which means characters literally pass through the crowd — another device that collapses the usual separation.
 
-The intimacy afforded by in-the-round suits certain kinds of dramatic material unusually well. Plays that depend on psychological intensity rather than scenic spectacle — chamber plays, contemporary realistic drama, plays with small casts — often gain power from the compression and proximity. The audience is close enough to see facial expressions clearly, to feel the physical energy of the performance, to register breathing and pause. **Peter Brook**, one of the form's great practitioners, described the empty space at the center as a place charged with potential — every entry into it activates the attention of the surrounding audience in a way that a large proscenium stage cannot replicate. His productions, including the celebrated *A Midsummer Night's Dream* (1970) in a white-walled box, demonstrated that in the right hands, in-the-round staging can produce theatrical experiences of exceptional intensity with almost no scenic apparatus.
+The intimacy afforded by in-the-round suits certain kinds of dramatic material unusually well. Plays that depend on psychological intensity rather than scenic spectacle — chamber plays, contemporary realistic drama, plays with small casts — often gain power from the compression and proximity. The audience is close enough to see facial expressions clearly, to feel the physical energy of the performance, to register breathing and pause. The empty space at the center is charged with potential — every entry into it activates the attention of the surrounding audience in a way that a large proscenium stage cannot replicate. Theatres built for the form, such as the Royal Exchange in Manchester, have shown that in the right hands, in-the-round staging can produce theatrical experiences of exceptional intensity with almost no scenic apparatus.
 
 The broader lesson is that staging configuration is not a neutral frame for content but an argument about the relationship between performer and audience. Choosing in-the-round is choosing a particular theory of what theatre is: a communal event witnessed collectively rather than an illusion to be sustained. The form carries meaning — one reason why productions dealing with community, collective judgment, ritual, and public life often reach for arena staging rather than proscenium, and why contemporary playwrights have used it to challenge the comfortable passivity that the picture-frame stage can encourage in audiences.
 

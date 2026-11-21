@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 While many plays focus on individual protagonists, ensemble drama distributes dramatic focus across multiple characters with roughly equal weight. The Greek chorus functions as a collective voice, and modern ensemble work reveals alternative ways of organizing dramatic action and meaning. Ensemble structures can emphasize community, circularity, and the power of groups.
 
+## How It's Best Learned
+Pick a Chekhov play such as Three Sisters and chart each main character's desire and what becomes of it, in parallel columns. Then ask what the group shares that no single column shows. Setting that chart beside one for a protagonist-centered play like Hamlet makes the different organizing principle visible. For the chorus, track what it witnesses, judges and fails to prevent in one Greek tragedy.
+
+## Common Misconceptions
+- An ensemble play is a play that failed to settle on its protagonist. (Spreading focus across a group is a deliberate structure in which meaning comes from relationships and the group's shared condition.)
+- The Greek chorus is a narrator who summarizes the plot. (The chorus witnesses, interprets and reacts as a community, and it can be wrong or divided.)
+- Ensemble plays lack structure because nobody wins or loses. (Their endings are often circular or open, and that shape makes an argument that community is an ongoing condition.)
+
 ## Questions
 
 ```yaml

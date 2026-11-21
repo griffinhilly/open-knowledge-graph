@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Farce is a genre of comedy relying on improbable situations, mistaken identities, rapid-fire action, and physical humor to generate laughter. Farcical comedy emphasizes the absurdity of situations over character development, often including elaborate comic business and slapstick. Effective farce requires precise timing, clear communication of absurd logic, and physical control from actors to avoid descending into mere chaos.
 
+## How It's Best Learned
+Read a mistaken-identity farce such as The Comedy of Errors and keep a chart of what each character believes at each entrance, beside what the audience knows. Then, with a few people, stage a short sequence of entrances and exits through three doors, first loosely and then to a strict count, and compare how the two versions play.
+
+## Common Misconceptions
+- Farce is chaos, and the actors should let loose. (Farce is rehearsed to exact timing so that it only looks out of control; loose timing lets the tension drain away.)
+- Farce is comedy with thin characters, so it takes less craft. (Farce puts situation ahead of character by design, and building its escalating mechanism takes careful plotting.)
+- Slapstick is decoration added on top of the story. (Physical gags follow the same pattern of setup and escalation as the plot's complications.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Dramatic character types—protagonist, antagonist, supporting characters, and comic characters—serve distinct functional roles in dramatic structure. Character archetypes (the Hero, the Mentor, the Shadow, etc.) appear across cultures and genres. Understanding these types and roles helps analyze character function, predict dramatic developments, and recognize patterns in how characters interact within the dramatic system.
 
+## How It's Best Learned
+Take one play, such as Hamlet, and make a two-column table: each character's name, and the function they serve in relation to the protagonist, such as opponent, ally, foil or comic figure. Then set Laertes beside Hamlet and list how each responds to a father's murder; the contrast shows what a foil does. Finally, find a character who fills two roles at once, like the Fool in King Lear.
+
+## Common Misconceptions
+- The protagonist is whoever has the most lines or stage time. (The protagonist is the character whose desire drives the plot; an observer or narrator can be on stage more without being the protagonist.)
+- The antagonist has to be a single villain. (The antagonist is whatever opposes the protagonist's desire, which can be a social system, nature or the protagonist's own psychology, and a human antagonist need not be evil.)
+- A character with few scenes plays a minor part in the play's meaning. (A foil like Laertes has limited stage time, yet his headlong rush to revenge shows by contrast what is unusual about Hamlet's delay.)
+- Each character fits exactly one type. (Characters often hold several roles at once; the Fool in King Lear is a comic figure and also the one who sees Lear's folly most clearly.)
+
 ## Questions
 
 ```yaml

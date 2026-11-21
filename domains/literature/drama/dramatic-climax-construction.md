@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 The climax is the moment of greatest intensity where the central conflict reaches its peak and the outcome is determined. Constructing a climax requires careful setup throughout the play so that the climactic moment feels earned and inevitable rather than arbitrary. The climax is the answer to the dramatic question that has driven the entire play.
 
+## How It's Best Learned
+Start from a play's climax and work backward. List every object, trait, secret or relationship the climax depends on, then find where each was first planted. Hamlet's duel works well: the poisoned blade and cup are arranged by Claudius and Laertes in Act 4, and Laertes's grievance dates from his father's death. Then take a mystery whose killer appears only in the last scene and list what would need planting.
+
+## Common Misconceptions
+- The best climax is a complete surprise. (A strong climax is surprising in its form yet feels inevitable afterward; surprise with no setup feels arbitrary.)
+- The climax is the loudest or most violent scene. (The climax is where the central conflict peaks and its outcome is decided, which can happen through a quiet choice or a single line.)
+- Resolving the plot is enough to make a climax work. (A climax that settles the action but leaves the play's deeper dramatic question open can feel hollow; ideally the plot climax and the character climax coincide.)
+
 ## Questions
 
 ```yaml

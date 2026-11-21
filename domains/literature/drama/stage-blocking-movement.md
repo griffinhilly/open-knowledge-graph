@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Blocking—the precise movement and positioning of actors on stage—is not merely technical staging but a form of visual language that communicates power dynamics, emotional states, relationships, and meaning. Every movement must serve the drama. Distance between characters, the direction they face, and their vertical positioning all convey information that dialogue cannot.
 
+## How It's Best Learned
+Stage one line, such as "I forgive you," three ways: moving toward the other character, standing still, and backing toward the exit. Note how each version changes what the line means. Then sketch a ground plan for a scene from a play you are reading, mark positions at each beat with arrows for crosses, and ask what each move says about power or closeness.
+
+## Common Misconceptions
+- Blocking is traffic control to keep actors from colliding. (Positions and moves carry meaning about power, closeness and emotion, and they can contradict the spoken line.)
+- The stage directions in a published play are the correct blocking. (Directors and actors often rework the movement, and different blocking can change what a moment means.)
+- Only the speaking actor's movement matters. (Silent characters' positions guide where the audience looks, and placing one character apart from a group can signal that character's separateness before they speak.)
+
 ## Questions
 
 ```yaml

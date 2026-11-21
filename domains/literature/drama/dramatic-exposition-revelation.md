@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Exposition in drama—revealing backstory, setting details, and necessary information—must be integrated naturally into dialogue and action rather than delivered as speeches. Effective dramatic exposition reveals information only as characters have reasons to share it with each other, avoiding the 'exposition dump' where a character delivers large blocks of background.
 
+## How It's Best Learned
+Take a scene in which two characters tell each other what both already know, and rewrite it so the same facts come out as an accusation or a defense in an argument. Then read a scene from Long Day's Journey into Night and mark each piece of backstory with the reason the speaker has to say it at that moment.
+
+## Common Misconceptions
+- Good exposition means keeping background information to a minimum. (The aim is to motivate it, so that each fact comes out because a character has a reason to share it then.)
+- Exposition belongs in the opening scenes. (Information can be released across the whole play, and holding a revelation until it does the most damage is a common technique.)
+- Exposition exists to tell the audience facts they do not yet know. (In Oedipus Rex the audience already knew the story, so the exposition worked as a slow recognition that fed dramatic irony.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Drama takes multiple structural forms: the well-made play with its tight causality and escalating complications, episodic structures that accumulate scenes, circular structures that return to origins, or experimental forms that fragment time and causality. Each form creates different meanings and effects. The form a playwright chooses shapes what stories can be told and how audiences will interpret them.
 
+## How It's Best Learned
+Diagram the scene sequence of two plays in different forms. For a well-made play, draw an arrow from each cause to its effect; for a Brecht play, draw the scenes as separate boxes and note what links them. Then try swapping two scenes in each and see which play breaks. Placing the first and last scenes of Waiting for Godot side by side shows circular form.
+
+## Common Misconceptions
+- Structure is a neutral container for the content. (Form shapes meaning: a tight causal chain implies an orderly world driven by individuals, while episodic form can direct attention to groups and conditions.)
+- An episodic or circular play is a badly built well-made play. (These forms break or loop the causal chain on purpose, as Brecht and Beckett did, to produce effects that tight causality cannot.)
+- Episodic means the scenes are unconnected. (Episodic scenes are linked by theme, character or setting, even though they do not drive causally toward one climax.)
+
 ## Questions
 
 ```yaml

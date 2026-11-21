@@ -27,6 +27,12 @@ The proscenium arch creates a 'picture frame' relationship between actors and au
 ## How It's Best Learned
 Compare how the same scene plays in proscenium versus other staging configurations. Observe what blocking and composition strategies work in this framed space.
 
+## Common Misconceptions
+- Stage right is the audience's right. (Directions use the actor's view facing the audience, so stage right is the audience's left.)
+- Upstage means closer to the audience. (Upstage is the back of the stage, farther from the audience; downstage is the front.)
+- Actors on a proscenium stage should face each other fully, as people do in life. (Actors often "cheat out," angling toward the audience while addressing each other, so faces and voices carry.)
+- The proscenium is a neutral frame that suits any play. (Its framed, frontal layout favors scenic illusion and the fourth wall, which is one reason anti-realist movements often moved away from it.)
+
 ## Questions
 
 ```yaml

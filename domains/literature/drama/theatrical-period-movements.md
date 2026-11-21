@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Drama has evolved through distinct historical periods—ancient Greek, Roman, Commedia dell'arte, Elizabethan, Restoration, Realism, Modernism, and contemporary forms—each with its own conventions, concerns, and styles. Understanding these movements reveals how drama responds to historical change, cultural values, and technological possibility. Each period's drama illuminates the concerns and possibilities of its moment in history.
 
+## How It's Best Learned
+Build a table with one row per period and three columns: the playing space, one signature convention, and what that convention answered or rejected. Fill it first for Greek tragedy, Elizabethan drama, Realism and Brecht's epic theatre, since each of the later three reacts to something before it. Then pick one recurring problem, such as showing inner life, and trace how the chorus, the soliloquy and realist subtext each handle it.
+
+## Common Misconceptions
+- Each period replaced the one before it completely. (Periods inherit, adapt and reject earlier conventions selectively; Brecht reacted against Realism yet still staged his plays in proscenium theatres.)
+- Older conventions were crude attempts at realism. (Devices such as the chorus or the bare platform stage solved the theatrical problems of their own time, with their own sophistication.)
+- Theatre history is one Western line from Greece to the present. (Traditions such as Noh and kabuki developed their own conventions outside that line.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ Drama has evolved through distinct historical periods—ancient Greek, Roman, Co
 - question: "Each theatrical period in history represents a clean break from its predecessor, replacing old conventions mostly rather than selectively inheriting, modifying, or rejecting them."
   type: true-false
   answer: false
-  explanation: "False. Theatre history is characterized by inheritance, reaction, and synthesis—not wholesale replacement. The Elizabethan theatre borrowed classical structure from Rome while absorbing popular performance conventions. Realism reacted against Romantic declamation but retained the proscenium stage it had inherited. Brecht reacted against Realism but used the theatrical spaces Realism had built. Even the most radical theatrical movements define themselves in relation to what came before. The question is always: what is this period keeping, what is it rejecting, and what new synthesis is it creating?"
+  explanation: "False. Theatre history is characterized by inheritance, reaction, and synthesis—not wholesale replacement. The Elizabethan theatre borrowed classical structure from Rome while absorbing popular performance conventions. Realism reacted against Romantic declamation but retained the proscenium stage it had inherited. Brecht reacted against Realism but still worked in the proscenium theatres Realism had inherited. Even the most radical theatrical movements define themselves in relation to what came before. The question is always: what is this period keeping, what is it rejecting, and what new synthesis is it creating?"
 
 - question: "Why is it more analytically useful to ask 'what problem was this theatrical convention solving?' than simply to describe the stylistic features of a dramatic period?"
   type: short-answer
