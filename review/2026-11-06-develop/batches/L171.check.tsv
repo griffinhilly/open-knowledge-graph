@@ -1,0 +1,23 @@
+domains/literature/literary-analysis/stylistic-analysis-and-effect.md	how	4	0	ok
+domains/literature/literary-analysis/stylistic-analysis-and-effect.md	mis	8	0	ok
+domains/literature/literary-analysis/stylistic-analysis-and-effect.md	old:ex	1	1	fixed	writer flag 1: Latinate glossed as "derived from Latin via French", but illuminate and perambulate came straight from Latin; now "derived from Latin, often via French"
+domains/literature/literary-analysis/stylistic-analysis-and-effect.md	old:ex	1	1	fixed	not flagged: "riches" listed as Anglo-Saxon, but it comes from Old French richesse; swapped for "wealth" (Old English wela + -th)
+domains/literature/literary-analysis/symbol-interpretation-and-meaning.md	how	3	0	ok
+domains/literature/literary-analysis/symbol-interpretation-and-meaning.md	mis	8	0	ok
+domains/literature/literary-analysis/symbolism-symbolic-meaning.md	how	3	0	ok
+domains/literature/literary-analysis/symbolism-symbolic-meaning.md	mis	8	0	ok
+domains/literature/literary-analysis/symbolism-symbolic-meaning.md	old:q:0:explanation	1	1	fixed	writer flag 3: "which reading does the text have built the case for?" -> "which reading has the text built the case for?"
+domains/literature/literary-analysis/symbolism-symbolic-meaning.md	old:ex	1	0	ok	writer flag 4 noted, not fixed: "literary tradition is a prerequisite for advanced symbolic reading" reads as a general claim, not certainly wrong; whether to add a tradition prereq is a graph decision (flags 5-6 on prereqs and near-duplicates also left for graph owners)
+domains/literature/literary-analysis/textual-analysis-and-interpretation.md	how	4	0	ok
+domains/literature/literary-analysis/textual-analysis-and-interpretation.md	mis	8	0	ok
+domains/literature/literary-analysis/textual-evidence-analysis-integration.md	how	3	0	ok
+domains/literature/literary-analysis/textual-evidence-analysis-integration.md	mis	8	0	ok
+domains/literature/literary-analysis/thematic-development.md	how	4	0	ok
+domains/literature/literary-analysis/thematic-development.md	mis	6	0	ok	3 bullets
+domains/literature/literary-analysis/theme-analysis-and-exploration.md	how	3	0	ok
+domains/literature/literary-analysis/theme-analysis-and-exploration.md	mis	8	0	ok
+domains/literature/literary-analysis/theme-analysis-craft.md	how	4	0	ok
+domains/literature/literary-analysis/theme-analysis-craft.md	mis	8	0	ok
+domains/literature/literary-analysis/theme-analysis-craft.md	old:ex	1	1	fixed	writer flag 2: shared surface story "leaves home, encounters the world, returns changed" fits neither example (Stephen leaves Ireland at the end of Portrait; Candide ends on a farm near Constantinople); now "and is changed"
+domains/literature/literary-analysis/tone-mood-atmosphere-distinction.md	how	5	0	ok
+domains/literature/literary-analysis/tone-mood-atmosphere-distinction.md	mis	8	0	ok

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The superposition principle states that when two or more waves occupy the same region, the resultant displacement is the algebraic sum of the individual displacements. This principle assumes waves are linear and don't significantly alter the medium's properties. Superposition is the foundation for understanding interference, diffraction, and standing waves.
 
+## How It's Best Learned
+On graph paper, draw an upward triangular pulse and an identical downward one moving toward each other. Redraw them at full overlap by adding heights point by point; the line goes flat for an instant. Then send the same pair of pulses from opposite ends of a Slinky on the floor and watch them pass through each other and keep their shapes.
+
+## Common Misconceptions
+- Two waves that meet bounce off each other like colliding balls. (Waves pass through each other; after the overlap each one continues with its original shape, speed and direction.)
+- When two pulses cancel to zero displacement, their energy is destroyed. (At that instant the medium is still moving, so the energy is present as kinetic energy, and the pulses reappear after the overlap.)
+- Superposition means adding the sizes of the two displacements. (Displacements add with their signs, so +2 cm and −2 cm at the same point give zero.)
+- Superposition works for waves of any size. (It holds when the medium responds in proportion to the disturbance; very large disturbances such as shock waves behave nonlinearly.)
+
 ## Questions
 
 ```yaml

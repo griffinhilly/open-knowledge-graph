@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Wavefronts are surfaces of constant phase connecting all points oscillating in phase. Rays are lines perpendicular to wavefronts showing energy flow direction. The ray approximation is valid when wavelength is much smaller than obstacles, forming the basis of geometric optics.
 
+## How It's Best Learned
+Tap the surface of a tray of water with a pencil tip to make circular crests, then push a ruler's edge into the water to make straight ones. Sketch each set of crests and draw rays as arrows at right angles to them. Then draw a short arc of a very large circle to see why wavefronts far from a source look flat.
+
+## Common Misconceptions
+- A ray is a thin beam of light, like a laser beam. (A ray is a line drawn perpendicular to the wavefronts to show the direction energy travels; a real beam has width and spreads by diffraction.)
+- The ray picture works whenever the light is bright or coherent enough. (Its validity depends on size: it works when apertures and obstacles are much larger than the wavelength and fails as they approach it.)
+- Light from a point source travels in parallel rays. (Near a point source the wavefronts are spheres and the rays spread out like spokes; the rays are nearly parallel only far from the source.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Wavefronts are surfaces of constant phase connecting all points oscillating in p
   answer: 2
   explanation: "Near a point source, wavefronts are concentric spheres and rays fan outward like spokes. At very large distances, the radius of curvature of those spheres becomes so large that the wavefronts appear locally flat — these are called plane waves — and the corresponding rays are approximately parallel. This is why sunlight (from a source ~150 million km away) is modeled as parallel rays. Rays never converge back toward a source in a uniform medium, and wavefronts and rays are dual descriptions that always coexist."
 
-- question: "A ray and a wavefront are two independent physical entities that coexist in wave propagation; the ray points in the direction of energy travel and is always perpendicular to the associated wavefront."
+- question: "A ray and a wavefront are two complementary descriptions of the same wave propagation; in an isotropic medium, the ray points in the direction of energy travel and is perpendicular to the associated wavefront."
   type: true-false
   answer: true
   explanation: "This is correct. Rays and wavefronts are dual representations of the same wave propagation: wavefronts are surfaces of constant phase, and rays are lines drawn perpendicular to those surfaces indicating the direction of energy flow. They are not independent objects but complementary descriptions — each encodes the same physical information in different geometric form. Near a point source, spherical wavefronts pair with outward-radiating rays; for plane waves, flat wavefronts pair with parallel rays."

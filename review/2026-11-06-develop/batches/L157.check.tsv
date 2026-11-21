@@ -1,0 +1,81 @@
+domains/mathematics/3rd-grade/area-and-perimeter-relationship-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/area-and-perimeter-relationship-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/area-and-perimeter-relationship-3rd.md	old:ex	2	2	fixed	writer flag 1: "2 + 14 = 16" for a 3x4 rectangle (perimeter is 14) and "2x6 and 3x4 both have perimeter 16"; replaced with 6 + 8 = 14 and the 1x7 vs 3x5 example the paragraph already gave. Flag 2 (Q0/Q3/Q4 "independent", "tells you nothing predictable") is an overstatement but not clearly false at this level; noted only
+domains/mathematics/3rd-grade/area-as-multiplication-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/area-as-multiplication-3rd.md	mis	8	0	ok
+domains/mathematics/3rd-grade/collecting-and-organizing-data-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/collecting-and-organizing-data-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/commutative-property-multiplication-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/commutative-property-multiplication-3rd.md	mis	8	0	ok
+domains/mathematics/3rd-grade/commutative-property-multiplication-3rd.md	old:ex	2	2	fixed	writer flag 3: under the file's own convention (3 x 4 = three groups of four), 9 x 2 already means counting by twos and 7 x 4 already means counting by fours; swapped the pairs so the reframe goes 2 x 9 -> 9 x 2 and 4 x 7 -> 7 x 4
+domains/mathematics/3rd-grade/data-analysis-word-problems-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/data-analysis-word-problems-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/distributive-property-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/distributive-property-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/division-equal-sharing-grouping-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/division-equal-sharing-grouping-3rd.md	mis	8	0	ok
+domains/mathematics/3rd-grade/division-facts-as-inverse-multiplication.md	how	4	0	ok
+domains/mathematics/3rd-grade/division-facts-as-inverse-multiplication.md	mis	6	0	ok
+domains/mathematics/3rd-grade/division-facts-within-100.md	how	4	0	ok
+domains/mathematics/3rd-grade/division-facts-within-100.md	mis	8	0	ok
+domains/mathematics/3rd-grade/division-facts-within-100.md	old:q:3:question	1	1	fixed	typo "an largely" -> "a largely" (not flagged by writer)
+domains/mathematics/3rd-grade/division-word-problems-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/division-word-problems-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/elapsed-time-multiple-hours-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/elapsed-time-multiple-hours-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/elapsed-time-multiple-hours-3rd.md	old:q:0:question	1	1	fixed	writer flag 4: 3:40 PM to 6:10 PM is 2 h 30 min, so the keyed 3 h 30 min was wrong and the "2 hours and 90 minutes" premise impossible; removed the specific times so the stem is about regrouping a total of 2 h 90 min, which makes the keyed option and explanation correct
+domains/mathematics/3rd-grade/elapsed-time-multiple-hours-3rd.md	old:q:2:explanation	1	1	fixed	writer flag 6: an unregrouped 2 h 75 min is the same amount in nonstandard form, not "off by exactly one hour"; replaced that clause
+domains/mathematics/3rd-grade/elapsed-time-multiple-hours-3rd.md	old:q:3:explanation	1	1	fixed	writer flag 5: garbled self-contradicting sentence ("might write '1 hour 30 minutes' when the real answer is '1 hour 30 minutes'"); rewritten as leaving 90 minutes unregrouped
+domains/mathematics/3rd-grade/elapsed-time-within-hour-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/elapsed-time-within-hour-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/elapsed-time-within-hour-3rd.md	old:q:1:question	1	1	fixed	not flagged by writer: options B (44 - 8 = 36) and C (count back from 2:44 to 2:08 = 36) are both correct for "Which approach correctly finds"; stem changed to "most direct way", matching the explanation's "C works but is harder"
+domains/mathematics/3rd-grade/elapsed-time-within-hour.md	how	3	0	ok
+domains/mathematics/3rd-grade/elapsed-time-within-hour.md	mis	6	0	ok
+domains/mathematics/3rd-grade/elapsed-time-within-hour.md	old:q:0:explanation	1	1	fixed	writer flag 7: "50 - 20" is 30, not 25; dropped it
+domains/mathematics/3rd-grade/elapsed-time-within-hour.md	old:core	1	1	fixed	not flagged by writer: "subtract end time from start time" reversed; now "subtract the start time from the end time". Writer prereq/duplicate flags not acted on (frontmatter)
+domains/mathematics/3rd-grade/estimation-multiplication-division.md	how	4	0	ok
+domains/mathematics/3rd-grade/estimation-multiplication-division.md	mis	8	0	ok
+domains/mathematics/3rd-grade/estimation-multiplication-division.md	old:q:4	2	2	fixed	writer flag 8: 8 x 46 = 368, not 408; question and model answer now use 368 (off by 32 from the 400 estimate, under 10%) instead of 408 "off by less than 2%"
+domains/mathematics/3rd-grade/fact-families-multiplication-and-division-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/fact-families-multiplication-and-division-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/fractions-equal-parts.md	how	3	0	ok	minor tension, not counted: the overlay check in How cannot confirm equal-area pieces of different shapes, which mis bullet 2 says can still be fourths
+domains/mathematics/3rd-grade/fractions-equal-parts.md	mis	8	0	ok
+domains/mathematics/3rd-grade/fractions-of-a-set-comparison-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/fractions-of-a-set-comparison-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/fractions-of-a-set-comparison-3rd.md	old:q:1:explanation	1	1	fixed	writer flag 9: option A (20 x 4 then divide by 3) gives 80 / 3, not 15; removed the "same arithmetic result" claim
+domains/mathematics/3rd-grade/fractions-on-number-line-comparison-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/fractions-on-number-line-comparison-3rd.md	mis	6	0	ok	writer flag 10 (Q3 keyed false; Explainer para 3 says separate lines cannot be compared): arguable, since aligned same-length lines are a standard tool, but the statement does not say the lines match; noted only
+domains/mathematics/3rd-grade/fractions-sixths-eighths.md	how	4	0	ok
+domains/mathematics/3rd-grade/fractions-sixths-eighths.md	mis	6	0	ok
+domains/mathematics/3rd-grade/fractions-sixths-eighths.md	old:ex	1	1	fixed	writer flag 11: "A standard ruler divides each inch into 8 equal parts" overstated (many mark sixteenths); now "Many inch rulers mark eighths"
+domains/mathematics/3rd-grade/fractions-sixths-eighths.md	old:q:2:explanation	1	1	fixed	writer flag 11: "Eight pieces are smaller than six pieces" (8 and 6 pieces of one pizza are both the whole); now compares each piece
+domains/mathematics/3rd-grade/line-plots-with-measurement-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/line-plots-with-measurement-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/line-symmetry-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/line-symmetry-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/line-symmetry-in-shapes-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/line-symmetry-in-shapes-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/line-symmetry-in-shapes-3rd.md	old:q:0	2	2	fixed	writer flag 12: keyed option and explanation said a rectangle's diagonal makes "two unequal triangles"; a diagonal makes two congruent triangles, and the fold fails because a short side lands on a long side. Option text and explanation corrected
+domains/mathematics/3rd-grade/line-symmetry-in-shapes-3rd.md	old:q:4:answer	1	1	fixed	writer flag 12: "diagonal folds create triangles of different sizes" corrected to the short-side-on-long-side reason
+domains/mathematics/3rd-grade/making-change-and-money-word-problems.md	how	4	0	ok
+domains/mathematics/3rd-grade/making-change-and-money-word-problems.md	mis	6	0	ok	noted only (old Q0): explanation says option D (10 cents) "performs the subtraction backwards", but 45 - 50 does not give 10
+domains/mathematics/3rd-grade/measuring-capacity-liquid-containers-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/measuring-capacity-liquid-containers-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/measuring-capacity-liquid-containers-3rd.md	old:ex	1	1	fixed	writer flag 13: a school lunch milk carton is half a pint (1 cup), not about 1 pint
+domains/mathematics/3rd-grade/measuring-length-multiple-units-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/measuring-length-multiple-units-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/measuring-length-multiple-units-3rd.md	old:core	1	1	fixed	writer flag 14: 12 in = 1 ft and 100 cm = 1 m are exact; dropped "approximate"
+domains/mathematics/3rd-grade/measuring-length-multiple-units-3rd.md	old:q:3:explanation	1	1	fixed	not flagged by writer: "you need many pencils end-to-end to make one foot" is false for a 7-8 inch pencil; now "one pencil does not even reach one foot"
+domains/mathematics/3rd-grade/measuring-length-standard-units-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/measuring-length-standard-units-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/measuring-weight-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/measuring-weight-3rd.md	mis	6	0	ok	writer flag 16 (Explainer: a balance scale finds "gravitational pull") imprecise but hedged by the mass/weight note; noted only. Flag 18 (pencil 5 g here vs 10 g in measuring-weight-objects-3rd): both are rough "about" benchmarks for a ~6-7 g pencil; noted only
+domains/mathematics/3rd-grade/measuring-weight-3rd.md	old:q:0:explanation	1	1	fixed	writer flag 15: 250 g of all-purpose flour is about 2 cups (a cup is ~120-125 g), not about 1 cup
+domains/mathematics/3rd-grade/measuring-weight-objects-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/measuring-weight-objects-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/measuring-weight-objects-3rd.md	old:q:0:explanation	1	1	fixed	writer flag 17: a sheet of printer paper is ~5 g, so 30 g is not "lighter than a sheet of paper"; now "about as much as 30 paper clips" (the file's own 1 g benchmark)
+domains/mathematics/3rd-grade/multi-step-word-problems-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/multi-step-word-problems-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/multi-step-word-problems-3rd.md	old:q:2	2	2	fixed	writer flag 19: keyed-true "wrong order will produce a wrong answer" contradicted by its own Jake example (both orders give 27); stem now "can produce", which is true. Also removed "commutative property of addition and subtraction" (subtraction is not commutative)
+domains/mathematics/3rd-grade/multi-step-word-problems-mixed-operations-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/multi-step-word-problems-mixed-operations-3rd.md	mis	6	0	ok

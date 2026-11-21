@@ -1,0 +1,73 @@
+domains/mathematics/3rd-grade/multiplication-division-fact-families.md	how	3	0	ok
+domains/mathematics/3rd-grade/multiplication-division-fact-families.md	mis	6	0	ok
+domains/mathematics/3rd-grade/multiplication-division-fact-families.md	old:ex	1	1	fixed	"always contains exactly four sentences" false for square facts (file's own q3 says 5x5 gives two); qualified
+domains/mathematics/3rd-grade/multiplication-division-fact-families.md	old:q:1:explanation	1	1	fixed	"always exactly three numbers / exactly four sentences" false for square facts; scoped to two different factors
+domains/mathematics/3rd-grade/multiplication-facts-threes-through-nines.md	how	4	0	ok
+domains/mathematics/3rd-grade/multiplication-facts-threes-through-nines.md	mis	8	0	ok	bullet 3 belief ("7s are the 3s doubled") is somewhat contrived but plausible; correction right
+domains/mathematics/3rd-grade/multiplication-facts-threes-through-nines.md	old:q:4:answer	1	1	fixed	model answer argued with itself ("4 x 8 = 32 and double it isn't right..."); kept only the working strategy
+domains/mathematics/3rd-grade/multiplication-facts-threes-through-nines.md	old:q:0:explanation	1	1	fixed	said option C works; 8 x 5 = 40 plus three 8s = 64, not 56 (not in writer flags)
+domains/mathematics/3rd-grade/multiplication-strategies-arrays-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/multiplication-strategies-arrays-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/multiplication-word-problems-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/multiplication-word-problems-3rd.md	mis	8	0	ok
+domains/mathematics/3rd-grade/odd-and-even-numbers-patterns-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/odd-and-even-numbers-patterns-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/odd-and-even-numbers-patterns-3rd.md	old:q:3:question	1	1	fixed	grammar: "You is expected" -> "You are expected"
+domains/mathematics/3rd-grade/order-of-operations-intro.md	how	4	0	ok
+domains/mathematics/3rd-grade/order-of-operations-intro.md	mis	6	0	ok
+domains/mathematics/3rd-grade/patterns-in-addition-and-multiplication-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/patterns-in-addition-and-multiplication-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/patterns-in-addition-and-multiplication-3rd.md	old:q:4:answer	1	1	fixed	"adding 9 always keeps the digit sum constant" false past 90 (90 + 9 = 99); scoped to 9 through 90 and noted the digit sum stays a multiple of 9
+domains/mathematics/3rd-grade/perimeter-finding-regular-shapes-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/perimeter-finding-regular-shapes-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/picture-graphs-with-scale.md	how	3	1	fixed	key of 5 with a half symbol stands for 2.5 votes, an impossible count (and clashes with the file's own advice to avoid awkward partial symbols); changed to a key of 10
+domains/mathematics/3rd-grade/picture-graphs-with-scale.md	mis	6	0	ok
+domains/mathematics/3rd-grade/place-value-expanded-form-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/place-value-expanded-form-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/right-angles-and-classification.md	how	3	0	ok
+domains/mathematics/3rd-grade/right-angles-and-classification.md	mis	6	0	ok
+domains/mathematics/3rd-grade/right-angles-in-shapes-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/right-angles-in-shapes-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/right-angles-in-shapes-3rd.md	old:q:0:explanation	1	1	fixed	"shapes outside the rectangle family have no right angles at all" false (right triangles, right trapezoids); "Shapes" -> "Many shapes"
+domains/mathematics/3rd-grade/rotations-and-reflections-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/rotations-and-reflections-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/rotations-and-reflections-3rd.md	old:q:0:explanation	1	1	fixed	said 'p' needs a reflection and a rotation; one flip over a horizontal line gives p (new mis bullet says so too) (not in writer flags)
+domains/mathematics/3rd-grade/rounding-application-in-estimation-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/rounding-application-in-estimation-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/rounding-application-in-estimation-3rd.md	old:ex	1	1	fixed	"85 and 90 are both in the eighties" false; now "only 5 apart"
+domains/mathematics/3rd-grade/rounding-application-in-estimation-3rd.md	old:q:3:question	1	1	fixed	keyed-true absolute fails for 145 + 155 (hundreds gives exact 300, tens gives 310); added "usually" to question and explanation
+domains/mathematics/3rd-grade/rounding-nearest-hundred-3rd.md	how	5	0	ok
+domains/mathematics/3rd-grade/rounding-nearest-hundred-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/rounding-nearest-hundred-3rd.md	old:ex	1	1	fixed	"even 99 doesn't push you over the halfway point" wrong as written; -> "even a ones digit of 9"
+domains/mathematics/3rd-grade/rounding-nearest-ten-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/rounding-nearest-ten-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/shapes-2d-attributes-3rd.md	how	3	0	ok
+domains/mathematics/3rd-grade/shapes-2d-attributes-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/shapes-2d-attributes-3rd.md	old:q:2:explanation	1	1	fixed	"folding corner to corner produces two unequal triangles" false: a diagonal splits a rectangle into two congruent triangles that just do not line up when folded (not in writer flags)
+domains/mathematics/3rd-grade/skip-counting-patterns-3rd.md	how	5	0	ok
+domains/mathematics/3rd-grade/skip-counting-patterns-3rd.md	mis	6	1	fixed	bullet 1 belief ("I can stop once I reach about the right size") is a strawman; replaced with the real off-by-one error (say 6, then seven more numbers) that the correction already answers
+domains/mathematics/3rd-grade/telling-time-three-digit-precision-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/telling-time-three-digit-precision-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/telling-time-three-digit-precision-3rd.md	old:q:0:explanation	1	1	fixed	"base-5 system" wrong (each number marks 5 minutes); option B distractor was self-contradictory (computed 38, claimed 35); B now "7 x 5 = 35" and explanation says it forgets the ticks
+domains/mathematics/3rd-grade/telling-time-three-digit-precision-3rd.md	old:q:1:explanation	1	1	fixed	"base-10 where 9 + 1 = 10 stays within the same place" false; 9 + 1 carries to tens, same kind of rollover
+domains/mathematics/3rd-grade/telling-time-three-digit-precision-3rd.md	old:ex	1	1	fixed	"twenty-two minutes to nine" never named 8:38, and "both describe the same moment" equated it with 8:22; named 8:38
+domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md	old:ex	2	2	fixed	temperature defined as total thermal energy (it tracks average particle energy); tick examples silently assumed different label steps (1 vs 10 degrees); both stated explicitly
+domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md	old:q:3:explanation	1	1	fixed	50 C water is scalding, not a "very hot bath" (baths are about 40 C); kept the heat-wave comparison
+domains/mathematics/3rd-grade/time-to-the-minute.md	how	3	0	ok
+domains/mathematics/3rd-grade/time-to-the-minute.md	mis	6	0	ok
+domains/mathematics/3rd-grade/time-to-the-minute.md	old:q:1:explanation	1	1	fixed	said option C (4:53) "describes the same time correctly"; 4:53 is 7 minutes to 5, a different time
+domains/mathematics/3rd-grade/two-digit-by-one-digit-division.md	how	4	0	ok
+domains/mathematics/3rd-grade/two-digit-by-one-digit-division.md	mis	6	0	ok
+domains/mathematics/3rd-grade/two-digit-by-one-digit-division.md	old:q:0:explanation	1	1	fixed	"option D fails ... you cannot divide the tens independently" false (12.5 + 0.5 = 13); now says D works only with non-whole numbers
+domains/mathematics/3rd-grade/two-digit-by-one-digit-division.md	old:q:3:question	1	1	fixed	garbled "can seldom be divided evenly" -> "cannot be divided evenly"
+domains/mathematics/3rd-grade/two-digit-by-one-digit-multiplication.md	how	3	0	ok
+domains/mathematics/3rd-grade/two-digit-by-one-digit-multiplication.md	mis	6	0	ok
+domains/mathematics/3rd-grade/two-digit-multiplication-one-digit-3rd.md	how	4	0	ok
+domains/mathematics/3rd-grade/two-digit-multiplication-one-digit-3rd.md	mis	6	0	ok
+domains/mathematics/3rd-grade/two-digit-multiplication-one-digit-3rd.md	old:q:3:question	1	1	fixed	garbled "when you can seldom remember" -> "when you cannot remember"
+domains/mathematics/3rd-grade/unit-fractions-halves-thirds-fourths.md	how	3	0	ok
+domains/mathematics/3rd-grade/unit-fractions-halves-thirds-fourths.md	mis	6	0	ok
+domains/mathematics/3rd-grade/unit-fractions-halves-thirds-fourths.md	old:q:0:explanation	1	1	fixed	"4 cuts give bigger slices than 8 cuts" confused cuts with pieces (a fourth is 4 slices, made by 2 cuts); now "4 equal slices"
+domains/mathematics/3rd-grade/unit-fractions-halves-thirds-fourths.md	old:q:2:explanation	1	1	fixed	same cuts-vs-pieces mix-up ("4 equal cuts produce smaller pieces than 2 equal cuts"); now pieces

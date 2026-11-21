@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The mirror equation 1/f = 1/o + 1/i applies to spherical mirrors with focal length f = R/2 (R is radius of curvature). Sign conventions matter: concave mirrors have positive f; convex mirrors have negative f. Real objects have positive o; virtual objects (uncommon) have negative o.
 
+## How It's Best Learned
+Work one concave mirror with f = 10 cm at three object distances. At o = 30 cm, i = 15 cm and m = −0.5 (real, inverted, reduced). At o = 20 cm, i = 20 cm and m = −1. At o = 5 cm, i = −10 cm and m = +2 (virtual, upright, enlarged). Sketch a ray diagram for each case and check that the signs match the picture.
+
+## Common Misconceptions
+- A negative image distance means the calculation went wrong. (A negative i is a valid result; it means the image is virtual and lies behind the mirror.)
+- A convex mirror can form a real image if the object is far enough away. (For a real object, the negative f of a convex mirror makes i negative at every object distance, so the image is always virtual, upright and reduced.)
+- The focal length of a spherical mirror equals its radius of curvature. (The focal point lies halfway between the mirror and the center of curvature, so f = R/2 in the paraxial approximation.)
+- A magnification of −2 means the image is smaller than the object. (The sign of m gives orientation, with negative meaning inverted; the size |m| = 2 means the image is twice the object's height.)
+
 ## Questions
 
 ```yaml
@@ -68,6 +77,6 @@ You already know from the paraxial approximation that when rays travel at small 
 
 The key geometric fact is that a spherical mirror has a **center of curvature** C at distance R from the mirror surface, and a **focal point** F at distance R/2. Any ray parallel to the optical axis reflects through F; any ray directed toward C reflects straight back. These are the two standard construction rays for ray diagrams. The focal length f = R/2 is not a coincidence — it follows from the paraxial approximation applied to the law of reflection on a spherical surface. Without the paraxial assumption, rays from different heights would focus at slightly different points (spherical aberration), and a single focal length would not exist.
 
-The **sign convention** is the part that trips students up most. The convention is defined by the physics: distances measured in the direction light travels from the object are positive; distances measured against that direction are negative. For a real object in front of a concave mirror, both o and f are positive, and the equation predicts where the real image forms on the same side as the object. For a convex mirror, f is negative (the focal point is behind the mirror, on the non-reflecting side), and the image distance i comes out negative too — indicating a **virtual image** behind the mirror that light rays never actually pass through, but that your eye perceives by tracing the diverging reflected rays backward. This is the image you see when looking into a car's convex rear-view mirror: always upright, always smaller than the object, always virtual.
+The **sign convention** is the part that trips students up most. The convention is defined by the physics: distances measured on the reflecting side of the mirror, where the incoming and reflected light actually travel, are positive; distances behind the mirror are negative. For a real object in front of a concave mirror, both o and f are positive, and the equation predicts where the real image forms on the same side as the object. For a convex mirror, f is negative (the focal point is behind the mirror, on the non-reflecting side), and the image distance i comes out negative too — indicating a **virtual image** behind the mirror that light rays never actually pass through, but that your eye perceives by tracing the diverging reflected rays backward. This is the image you see when looking into a car's convex rear-view mirror: always upright, always smaller than the object, always virtual.
 
 The **magnification** m = −i/o ties the formula to what you actually observe. When m is negative, the image is inverted (real images from concave mirrors); when m is positive, the image is upright (virtual images). When |m| > 1, the image is enlarged; when |m| < 1, it is reduced. These four combinations — inverted/upright, real/virtual, enlarged/reduced — map cleanly onto the different regions of object distance relative to f and R, and understanding which combination applies in a given configuration is the practical skill the formula enables.

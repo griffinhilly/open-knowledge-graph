@@ -1,0 +1,16 @@
+domains/mathematics/methods-of-proof/strong-induction-well-ordering.md	how	2	0	ok
+domains/mathematics/methods-of-proof/strong-induction-well-ordering.md	mis	8	0	ok
+domains/mathematics/methods-of-proof/strong-induction.md	how	3	0	ok	verified 12=4+4+4, 13=4+4+5, 14=4+5+5, 15=5+5+5, 11 not payable; n-4 >= 12 for n >= 16
+domains/mathematics/methods-of-proof/strong-induction.md	mis	6	0	ok
+domains/mathematics/methods-of-proof/well-ordering-principle.md	how	2	0	ok
+domains/mathematics/methods-of-proof/well-ordering-principle.md	mis	6	1	fixed	bullet 1: "x/2 is smaller than any x in it" left out that x/2 stays in (0, 1), so the reason given did not show there is no least element; now "for any x in it, x/2 is also in it and smaller"
+domains/mathematics/methods-of-proof/strong-induction.md	old:q:0:question	1	1	fixed	writer flag: "n−3 could be far less than n" is false (n−3 is always 3 below n); now "n−3 is three cases below n". "if n+1 ≥ 17" makes 16 an extra base case but is not false; left
+domains/mathematics/methods-of-proof/strong-induction.md	old:q:0:explanation	1	1	fixed	writer flag: "13, which could be far below n" is false (n+1 = 17 gives n = 16); now "13, which is three below n = 16"
+domains/mathematics/methods-of-proof/strong-induction.md	old:q:1:explanation	1	1	fixed	example "a = 3 and n = 100" is impossible (n+1 = 101 is prime); changed to n = 98 (99 = 3·33)
+domains/mathematics/methods-of-proof/strong-induction.md	old:q:3:explanation	1	1	fixed	writer flag: failure point misstated (under the file's own indexing the n = 2 hypothesis holds P(1) and P(2)); the real failure is that the step proving the F₂ case needs F₀; sentence rewritten
+domains/mathematics/methods-of-proof/well-ordering-principle.md	old:q:2:question	1	1	fixed	writer flag: garbled "induction can seldom" now "induction cannot"; answer key (false) unchanged and matches explanation
+domains/mathematics/methods-of-proof/well-ordering-principle.md	old:q:4:answer	1	1	fixed	writer flag: credited well-ordering to discreteness alone ("finitely many others between any two integers" also holds for ℤ, which has no least element); now discrete and bounded below
+domains/mathematics/methods-of-proof/well-ordering-principle.md	old:q:4:explanation	1	1	fixed	writer flag: "This discreteness is the foundational property" now "This combination of discreteness and a lower bound"
+domains/mathematics/methods-of-proof/well-ordering-principle.md	old:q:1:explanation	1	0	ok	writer flag noted, not fixed: density is a valid reason the reals fail; the text does not claim discreteness suffices
+domains/mathematics/methods-of-proof/strong-induction-well-ordering.md	old:ex	1	0	ok	writer flag noted, not fixed: "genuine axiom, not provable from basic arithmetic without it" is loose (in Peano arithmetic it follows from the induction axiom) but defensible for arithmetic without induction
+domains/mathematics/methods-of-proof/strong-induction-well-ordering.md	old:q:2:explanation	1	0	ok	writer flag noted, not fixed: opens with a self-reference to the page's Explainer; style only

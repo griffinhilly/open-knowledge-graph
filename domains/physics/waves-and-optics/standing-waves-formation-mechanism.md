@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Standing waves result from the superposition of two traveling waves of equal frequency and amplitude moving in opposite directions. The interference creates points of zero displacement (nodes) and maximum displacement (antinodes). Standing waves are stationary in space, unlike traveling waves, and their formation is essential for resonance in musical instruments and cavities.
 
+## How It's Best Learned
+Tie a long rope to a post and shake the free end, raising the rate slowly until the rope settles into one, then two, then three loops. Then, in a graphing tool, plot sin(x − t), sin(x + t) and their sum with a slider for t. The two parts slide in opposite directions while the zeros of the sum stay at x = 0, π, 2π.
+
+## Common Misconceptions
+- A node is a point where the medium moves only a little. (In an ideal standing wave a node does not move at all, because the two traveling waves cancel there at every instant.)
+- A standing wave forms because the wave stops traveling. (Both component waves keep moving at the wave speed in opposite directions; only their sum has a pattern that stays in place.)
+- An antinode is a point held at maximum displacement. (An antinode swings through the largest range, and it passes through zero twice each cycle at the same moment as the rest of the string.)
+- Any two waves moving in opposite directions make a standing wave. (Clean nodes need equal frequency and equal amplitude; with unequal amplitudes the nodes still move a little.)
+
 ## Questions
 
 ```yaml

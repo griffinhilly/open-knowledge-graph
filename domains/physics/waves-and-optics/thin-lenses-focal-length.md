@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A thin lens is a transparent optical element that refracts light at two surfaces. A converging lens (positive f) bends rays toward the focal point; a diverging lens (negative f) bends rays away. Focal length f is the distance from the lens where parallel rays converge (or appear to diverge). Lens power P = 1/f (in diopters) quantifies the strength of focusing.
 
+## How It's Best Learned
+Use a magnifying glass to focus the image of a distant window onto a sheet of paper, and measure the lens-to-paper distance; that is roughly f. Convert it to power: 25 cm gives 1/0.25 m = 4 diopters. Then draw parallel rays through a converging and a diverging lens side by side, extending the diverging rays backward to find the virtual focus.
+
+## Common Misconceptions
+- Every image forms at the focal point. (Rays arriving parallel to the axis meet at the focal point; an object at a finite distance forms its image at a different distance, given by the thin lens equation.)
+- A wider lens focuses more strongly. (Focal length depends on the curvature of the surfaces and the refractive index; a larger diameter gathers more light but does not by itself change f.)
+- Light passes through the focal point of a diverging lens. (Parallel rays leaving a diverging lens spread apart and do not cross; the focal point is where their backward extensions meet, on the incoming side.)
+- A larger diopter number means a weaker lens. (Power is 1/f, so more diopters means a shorter focal length and stronger bending: +4 D has f = 25 cm, while +2 D has f = 50 cm.)
+
 ## Questions
 
 ```yaml
@@ -71,4 +80,4 @@ Consider a **converging (convex) lens** with both surfaces curving outward. A ra
 
 A **diverging (concave) lens** curves inward. The same analysis reverses: parallel rays entering the lens are bent *away* from the axis and emerge spreading outward. Tracing those diverging rays backward (just as you did with virtual images in plane mirrors) reveals that they appear to diverge from a point on the *same* side as the incoming light — a virtual focal point. The focal length is negative for a diverging lens. The sign convention is consistent: positive *f* means converging power, real focus on the transmission side; negative *f* means diverging power, virtual focus on the incoming side.
 
-**Lens power** P = 1/f measured in diopters (m⁻¹) quantifies how strongly a lens bends light. A short focal length means strong bending — high power. A long focal length means gentle bending — low power. This is why your optometrist prescribes lenses in diopters: +2.0 D is a converging lens with f = 0.5 m used to correct farsightedness; −3.0 D is a diverging lens with f ≈ 0.33 m used to correct nearsightedness. Powers add when lenses are placed in contact, which is why compound lenses in cameras and telescopes combine multiple elements to achieve a desired total power with fewer aberrations than a single thick lens could provide.
+**Lens power** P = 1/f measured in diopters (m⁻¹) quantifies how strongly a lens bends light. A short focal length means strong bending — high power. A long focal length means gentle bending — low power. This is why your optometrist prescribes lenses in diopters: +2.0 D is a converging lens with f = 0.5 m used to correct farsightedness; −3.0 D is a diverging lens with f ≈ −0.33 m used to correct nearsightedness. Powers add when lenses are placed in contact, which is why compound lenses in cameras and telescopes combine multiple elements to achieve a desired total power with fewer aberrations than a single thick lens could provide.

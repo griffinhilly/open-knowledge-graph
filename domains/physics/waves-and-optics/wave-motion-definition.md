@@ -24,7 +24,15 @@ status: validated
 # Wave Motion: Definition and Classification
 
 ## Core Idea
-A wave is a disturbance that propagates through a medium by transferring energy without permanently displacing the medium itself. Waves are classified by particle motion direction (transverse vs. longitudinal) and by dimensionality, with all waves obeying principles of superposition and interference.
+A wave is a disturbance that propagates through a medium by transferring energy without permanently displacing the medium itself. Waves are classified by particle motion direction (transverse vs. longitudinal) and by dimensionality, with linear waves obeying principles of superposition and interference.
+
+## How It's Best Learned
+Tie a ribbon to the middle of a long Slinky and send a single pulse along it; the ribbon moves and returns while the pulse runs to the end. Repeat with a side-to-side flick and then a push-pull motion to see a transverse and a longitudinal wave. Then ask what reached the far end and what stayed put.
+
+## Common Misconceptions
+- A wave carries the medium along with it, like a current. (The particles of the medium oscillate about their rest positions; the pattern and its energy travel, and the medium stays roughly in place.)
+- Bigger waves travel faster. (For ordinary amplitudes the speed is set by the medium, so a large and a small pulse on the same rope travel at the same speed.)
+- Transverse and longitudinal describe which way the wave travels. (Both kinds travel forward; the labels describe how the particles move relative to that travel, perpendicular for transverse and parallel for longitudinal.)
 
 ## Questions
 
@@ -45,7 +53,7 @@ A wave is a disturbance that propagates through a medium by transferring energy 
     - "Air molecules oscillate back and forth parallel to the direction the sound travels, creating alternating compressions and rarefactions"
     - "Air molecules oscillate perpendicular to the direction the sound travels, like a rope shaken sideways"
     - "Air molecules travel from the sound source to the listener, carrying kinetic energy with them"
-    - "Air molecules do not move at all — only pressure values change propagate through the medium"
+    - "Air molecules do not move at all — only pressure changes propagate through the medium"
   answer: 0
   explanation: "In a longitudinal wave, particle displacement is parallel to the direction of propagation — the defining characteristic. Air molecules get pushed back and forth along the direction the sound is heading, creating regions of high pressure (compressions) and low pressure (rarefactions). This contrasts with transverse waves (like light or a shaken rope), where particle motion is perpendicular to propagation. Option C is the wave-as-matter-flow misconception: molecules don't travel from source to listener; the disturbance pattern does."
 

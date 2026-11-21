@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The fundamental relation v = fλ connects wave speed (v), frequency (f), and wavelength (λ). Frequency is determined by the source, wavelength by the medium's properties (via wave speed), and the product always gives the propagation speed. This simple relation allows prediction of how waves behave when they change media.
 
+## How It's Best Learned
+Hold the frequency fixed and fill in λ = v/f for a 440 Hz tone in air (343 m/s, λ ≈ 0.78 m) and in water (1480 m/s, λ ≈ 3.4 m). Repeat for light: 550 nm light entering glass with n = 1.5 keeps its frequency, and its wavelength drops to about 367 nm. In a ripple tank, crests bunch up over a shallow region where the waves slow.
+
+## Common Misconceptions
+- A wave's frequency changes when it enters a new medium, because its speed changes. (The source sets the frequency, and it stays the same across a boundary; speed and wavelength change together.)
+- Higher-frequency waves travel faster. (In a medium without dispersion all frequencies travel at the same speed; a higher frequency goes with a shorter wavelength.)
+- Wavelength is fixed by the source, like frequency. (Wavelength depends on both the source frequency and the wave speed in the medium, λ = v/f, so it changes when the medium changes.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +80,4 @@ The physical derivation is worth carrying out mentally once. In one period T, th
 
 The equation's most important consequence involves what happens when a wave crosses from one medium into another. The **frequency is set by the source** and does not change at the boundary — it would be physically incoherent for the medium to somehow alter the rate at which the source oscillates. What changes is the wave speed, which depends on the new medium's properties (density, elasticity for mechanical waves; permittivity, permeability for electromagnetic waves). Since v = fλ and f is fixed, a slower medium forces a shorter wavelength; a faster medium forces a longer wavelength. When light enters glass (slower medium), its frequency stays fixed, its speed drops, and its wavelength shortens. The direction change you call **refraction** is a consequence of this wavelength change at the boundary.
 
-In practice, v = fλ solves a third of unknown given the other two. For sound in air at 20 °C, v ≈ 343 m/s; a 440 Hz musical A has wavelength 343/440 ≈ 0.78 m. For visible light in vacuum, v = 3 × 10⁸ m/s; green light at 550 nm has frequency f = 3 × 10⁸ / 550 × 10⁻⁹ ≈ 5.5 × 10¹⁴ Hz. When a problem tells you a wave passes from air into water where sound travels at 1,480 m/s, the frequency stays at 440 Hz and the wavelength becomes 1480/440 ≈ 3.4 m — more than four times longer. The same number of cycles per second now spans much more distance per cycle.
+In practice, v = fλ gives any one of the three quantities from the other two. For sound in air at 20 °C, v ≈ 343 m/s; a 440 Hz musical A has wavelength 343/440 ≈ 0.78 m. For visible light in vacuum, v = 3 × 10⁸ m/s; green light at 550 nm has frequency f = 3 × 10⁸ / 550 × 10⁻⁹ ≈ 5.5 × 10¹⁴ Hz. When a problem tells you a wave passes from air into water where sound travels at 1,480 m/s, the frequency stays at 440 Hz and the wavelength becomes 1480/440 ≈ 3.4 m — more than four times longer. The same number of cycles per second now spans much more distance per cycle.

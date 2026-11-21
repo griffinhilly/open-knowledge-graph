@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Wave plates (retarders) introduce a phase difference between orthogonal polarization components through birefringence. A quarter-wave plate (retardance λ/4) converts linear polarization to circular; a half-wave plate (retardance λ/2) rotates linear polarization by twice the plate orientation angle.
 
+## How It's Best Learned
+Write the input field as two components along the fast and slow axes, then delay the slow one by the retardance. Work three cases: 45° into a quarter-wave plate gives circular light, 30° gives elliptical light, and 22.5° into a half-wave plate gives a 45° rotation. A rotating polarizer after the plate shows steady brightness for circular light and a dip that never reaches zero for elliptical light.
+
+## Common Misconceptions
+- A quarter-wave plate turns any linear polarization into circular. (Only input at 45° to the axes gives equal components and circular output; other angles give elliptical light, and input along an axis passes through unchanged.)
+- A half-wave plate rotates polarization by a fixed amount. (The rotation is twice the angle between the input polarization and the fast axis, so input along the fast axis is unchanged and input at 45° to it turns by 90°.)
+- A wave plate works by absorbing one polarization component. (It delays one component relative to the other; an ideal plate absorbs nothing, which is what separates it from a polarizer.)
+- A quarter-wave plate gives a quarter-wave delay at every wavelength. (The retardance depends on wavelength, so a simple plate made for one wavelength gives a different retardance at others.)
+
 ## Questions
 
 ```yaml

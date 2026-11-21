@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Sound travels as longitudinal pressure waves, with particles oscillating parallel to the direction of wave propagation. Sound speed depends on the medium's properties (density and elasticity), not on frequency or amplitude. In air at 20°C, sound travels at ~343 m/s; in water it's ~1480 m/s due to higher elasticity.
 
+## How It's Best Learned
+Stretch a Slinky along a table and push one end in and out along its length. Tape one coil and watch it shuttle back and forth while the compressions run the full length. Then check the speed with thunder: 1000 m ÷ 343 m/s ≈ 2.9 s, so each 3 s of delay after a flash puts the storm about 1 km away.
+
+## Common Misconceptions
+- Air molecules travel from the source to your ear and carry the sound with them. (The wave moves each molecule back and forth about its average position; the pressure pattern travels, and the air as a whole does not flow to the listener.)
+- High-pitched sounds travel faster than low-pitched ones. (In air the speed is set by the medium and is almost the same for all audible frequencies, so the notes of a distant band arrive together.)
+- Sound must travel slower in water because water is denser. (Water also resists compression far more than air, and that stiffness outweighs the extra density, giving about 1480 m/s against about 343 m/s.)
+- The sine curve drawn for a sound wave shows air moving up and down. (The curve plots pressure or displacement against position; the air itself moves back and forth along the direction of travel.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Sound travels as longitudinal pressure waves, with particles oscillating paralle
 
 - question: "Why does sound travel faster in warm air than in cold air, even though neither frequency nor amplitude has changed?"
   type: short-answer
-  answer: "Temperature increases the bulk modulus of air: warmer air has more energetically moving molecules that resist compression more elastically, effectively increasing the medium's stiffness. Since v = √(B/ρ) and bulk modulus increases with temperature while density slightly decreases (warmer air expands), both effects raise speed. In practice, sound speed in air increases by about 0.6 m/s per 1°C rise. Frequency and amplitude are properties of the source, not the medium — changing them doesn't change propagation speed."
+  answer: "At a fixed pressure, warmer air expands, so its density falls, while its bulk modulus (γP for an ideal gas) stays the same. Since v = √(B/ρ), the lower density raises the speed; equivalently, v = √(γRT/M) grows with absolute temperature. In practice, sound speed in air increases by about 0.6 m/s per 1°C rise. Frequency and amplitude are properties of the source, not the medium — changing them doesn't change propagation speed."
   explanation: "This illustrates the key principle: sound speed is a property of the medium, not the source. Warm the medium and speed changes; change only the source (louder, higher pitch) and speed stays the same. The same principle explains why you hear thunder after seeing lightning: light arrives nearly instantly, but sound travels at a fixed medium-dependent speed, so the delay directly measures distance."
 ```
 
@@ -70,5 +79,5 @@ From your study of wave types, you know the key distinction: in a **transverse**
 
 You also know from the wave equation v = fλ that wave speed, frequency, and wavelength are linked. For sound, this relationship holds, but the speed v is set entirely by the **medium** — not by the frequency or amplitude of the source. Sound speed depends on two competing properties: the **bulk modulus** (how strongly the medium resists compression — a higher modulus means faster transmission) and the **density** (how much mass must be accelerated — higher density slows transmission). Mathematically, v = √(B/ρ), where B is the bulk modulus and ρ is density. Water has both higher bulk modulus and higher density than air, but the modulus effect dominates, which is why sound travels about four times faster in water (~1480 m/s) than in air (~343 m/s).
 
-Temperature affects sound speed because it affects the bulk modulus of a gas. Warmer air has faster-moving molecules and resists compression more elastically, so sound travels faster: in air, roughly +0.6 m/s per degree Celsius rise. This explains a familiar experience: you see a lightning bolt essentially instantaneously (light arrives in microseconds), but you hear the thunder about 3 seconds later per kilometer of distance. The delay is pure sound travel time, and knowing the speed of sound lets you estimate how far away the storm is. Frequency and amplitude change what you hear (pitch and loudness), but they don't change the propagation speed — that is entirely a property of the medium.
+Temperature also affects sound speed in a gas. At a fixed pressure, warmer air is less dense while its bulk modulus (γP for an ideal gas) stays the same, so sound travels faster: in air, roughly +0.6 m/s per degree Celsius rise. This explains a familiar experience: you see a lightning bolt essentially instantaneously (light arrives in microseconds), but you hear the thunder about 3 seconds later per kilometer of distance. The delay is pure sound travel time, and knowing the speed of sound lets you estimate how far away the storm is. Frequency and amplitude change what you hear (pitch and loudness), but they don't change the propagation speed — that is entirely a property of the medium.
 

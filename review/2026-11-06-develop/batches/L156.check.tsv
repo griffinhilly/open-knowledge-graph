@@ -1,0 +1,48 @@
+domains/physics/waves-and-optics/single-aperture-diffraction-minima.md	q:4:explanation	1	0	ok
+domains/physics/waves-and-optics/sound-level-logarithmic-scale.md	how	4	0	ok
+domains/physics/waves-and-optics/sound-level-logarithmic-scale.md	mis	6	0	ok
+domains/physics/waves-and-optics/sound-waves-longitudinal.md	how	4	0	ok
+domains/physics/waves-and-optics/sound-waves-longitudinal.md	mis	8	0	ok
+domains/physics/waves-and-optics/spherical-mirror-formula.md	how	6	0	ok
+domains/physics/waves-and-optics/spherical-mirror-formula.md	mis	8	0	ok
+domains/physics/waves-and-optics/standing-waves-formation-mechanism.md	how	3	0	ok
+domains/physics/waves-and-optics/standing-waves-formation-mechanism.md	mis	8	0	ok
+domains/physics/waves-and-optics/superposition-principle-waves.md	how	3	0	ok
+domains/physics/waves-and-optics/superposition-principle-waves.md	mis	8	0	ok
+domains/physics/waves-and-optics/thin-lenses-focal-length.md	how	3	0	ok
+domains/physics/waves-and-optics/thin-lenses-focal-length.md	mis	8	0	ok
+domains/physics/waves-and-optics/two-source-interference-patterns.md	how	3	0	ok
+domains/physics/waves-and-optics/two-source-interference-patterns.md	mis	8	0	ok
+domains/physics/waves-and-optics/vibrating-air-column-modes.md	how	3	0	ok
+domains/physics/waves-and-optics/vibrating-air-column-modes.md	mis	8	0	ok
+domains/physics/waves-and-optics/vibrating-string-normal-modes.md	how	4	0	ok
+domains/physics/waves-and-optics/vibrating-string-normal-modes.md	mis	8	0	ok
+domains/physics/waves-and-optics/wave-motion-definition.md	how	2	0	ok
+domains/physics/waves-and-optics/wave-motion-definition.md	mis	6	0	ok
+domains/physics/waves-and-optics/wave-plates-quarter-half-wave.md	how	6	0	ok
+domains/physics/waves-and-optics/wave-plates-quarter-half-wave.md	mis	8	0	ok
+domains/physics/waves-and-optics/wavefront-and-ray-description.md	how	4	0	ok
+domains/physics/waves-and-optics/wavefront-and-ray-description.md	mis	6	0	ok
+domains/physics/waves-and-optics/wavelength-color-refractive-index.md	how	3	0	ok	refraction angles 27.9 and 27.5 deg recomputed from n = 1.51 / 1.53 at 45 deg
+domains/physics/waves-and-optics/wavelength-color-refractive-index.md	mis	8	0	ok
+domains/physics/waves-and-optics/wavelength-frequency-speed-relation.md	how	4	0	ok
+domains/physics/waves-and-optics/wavelength-frequency-speed-relation.md	mis	6	0	ok
+domains/physics/waves-and-optics/sound-level-logarithmic-scale.md	old:core	1	1	fixed	writer flag 2: factor of 10^12 spans 120 dB, not 0-140 dB; changed to 0-120 dB (matches Explainer)
+domains/physics/waves-and-optics/sound-level-logarithmic-scale.md	old:ex	1	1	fixed	writer flag 3: pH and Richter scales are logarithmic to compress range, not because of perception; removed them from the perceptual-logic sentence
+domains/physics/waves-and-optics/sound-level-logarithmic-scale.md	old:q:4:explanation	1	1	fixed	writer flag 4: "never more than doubles intensity" false (10 sources = 10x); now "each doubling of the number of identical sources adds only about 3 dB"
+domains/physics/waves-and-optics/sound-waves-longitudinal.md	old:ex	1	1	fixed	writer flag 5: at fixed pressure the ideal-gas bulk modulus gamma*P does not rise with T; speed rises because density falls; rewrote the cause sentence, kept +0.6 m/s per deg C
+domains/physics/waves-and-optics/sound-waves-longitudinal.md	old:q:4:answer	1	1	fixed	writer flag 5: same error ("bulk modulus increases ... both effects raise speed"); now density falls at fixed pressure, B = gamma*P unchanged, v = sqrt(gamma*R*T/M)
+domains/physics/waves-and-optics/spherical-mirror-formula.md	old:ex	1	1	fixed	writer flag 6: "direction light travels from the object is positive" would make points behind the mirror positive; now reflecting side positive, behind negative (matches Q4 and the real-is-positive usage)
+domains/physics/waves-and-optics/spherical-mirror-formula.md	old:q:4:question	1	0	ok	note only: stem says "positive distances in the direction of incoming light"; ambiguous rather than wrong, left as is
+domains/physics/waves-and-optics/vibrating-string-normal-modes.md	old:q:2:explanation	1	1	fixed	writer flag 7: midpoint pluck suppresses even harmonics (node at midpoint), not "the second harmonic and above"; 3rd, 5th remain
+domains/physics/waves-and-optics/vibrating-string-normal-modes.md	old:q:3:explanation	1	1	fixed	checker find: lambda = L/n does put nodes at both ends (they are the even modes); old text said it violates the boundary conditions for n = 1; now says it misses the odd modes
+domains/physics/waves-and-optics/wavefront-and-ray-description.md	old:q:2:question	1	1	fixed	writer flag 8: true-false stem called rays and wavefronts "two independent physical entities" while keyed true and its explanation says "not independent objects"; stem now "complementary descriptions", and "always perpendicular" limited to isotropic media; key stays true
+domains/physics/waves-and-optics/wave-motion-definition.md	old:core	1	1	fixed	writer flag 9: "all waves obeying superposition" overstated; superposition holds for linear waves (as the Explainer and superposition-principle-waves say); now "linear waves"
+domains/physics/waves-and-optics/wave-motion-definition.md	old:q:1:options	1	1	fixed	writer flag 9: typo in option D "only pressure values change propagate" -> "only pressure changes propagate"
+domains/physics/waves-and-optics/wavelength-color-refractive-index.md	old:q:1:explanation	1	1	fixed	writer flag 10: option D (core diameter filtering wavelengths) is not modal dispersion; now "filtering by the core, which would remove light rather than spread the pulse in time"
+domains/physics/waves-and-optics/two-source-interference-patterns.md	old:q:4:explanation	1	1	fixed	writer flag 11: "1801 experiment ... single pinhole and two downstream pinholes" is not the documented setup (1803 lecture used a thin card; two slits in 1807 Lectures); removed date and apparatus detail, kept single-source coherence point
+domains/physics/waves-and-optics/thin-lenses-focal-length.md	old:ex	1	1	fixed	writer flag 12: -3.0 D gives f = -0.33 m under the file's sign convention, not +0.33 m
+domains/physics/waves-and-optics/wavelength-frequency-speed-relation.md	old:ex	1	1	fixed	writer flag 13: garbled "solves a third of unknown given the other two" -> "gives any one of the three quantities from the other two"
+domains/physics/waves-and-optics/wavelength-frequency-speed-relation.md	old:core	1	0	ok	note only, writer flag 13: "wavelength by the medium's properties (via wave speed)" is a simplification (lambda = v/f depends on source too); not clearly wrong, left as is
+domains/physics/waves-and-optics/single-aperture-diffraction-minima.md	old:mis	1	0	ok	note only, writer flag 1: old misconceptions line "not the same as interference" sits uneasily with the Core Idea (diffraction = interference of wavelets across the aperture) and is not in bullet form; how section is one sentence; a defensible textbook distinction, not certain-wrong, left as is
+domains/physics/waves-and-optics/two-source-interference-patterns.md	old:ex	1	0	ok	note only: "Sunlight from two separate holes would not produce a stable pattern" is loose (direct sunlight through closely spaced holes can make fringes); left as is

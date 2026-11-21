@@ -64,6 +64,7 @@ Single-slit diffraction is not the same as interference; it arises from the slit
 - question: "Why does a narrower slit produce a wider diffraction pattern, and what general principle does this illustrate about waves and spatial confinement?"
   type: short-answer
   answer: "The first dark minimum occurs at a sin θ = λ, so sin θ = λ/a. Reducing the slit width a increases sin θ, pushing the minimum to a larger angle and spreading the central maximum. The general principle is that spatially confining a wave in one dimension forces it to spread in angle: a narrow slit is a small spatial 'window,' and squeezing light through a smaller opening forces greater diffraction. This is the wave-optics analog of the Heisenberg uncertainty principle: tighter spatial localization (small Δx, here the slit width a) implies greater spread in the transverse momentum or wave-vector (large Δkₓ). Ray optics predicts no such spreading — it is an inherently wave phenomenon arising because the slit width becomes comparable to the wavelength."
+  explanation: "The answer follows from the minimum condition a sin θ = λ. The angle of the first minimum depends on the ratio λ/a, so a smaller a gives a larger angle, and for small angles halving the slit width roughly doubles the width of the central maximum. The link to the uncertainty principle is an analogy that holds for waves in general: a narrower spatial extent goes with a wider spread of directions."
 ```
 
 ## Explainer

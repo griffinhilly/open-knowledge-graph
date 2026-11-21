@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A string fixed at both ends resonates at frequencies where standing waves fit exactly: f_n = nv/(2L) for n = 1, 2, 3,... (n = 1 is the fundamental, higher n are harmonics). Wave speed v = √(T/μ) depends on tension T and mass per unit length μ. Plucking excites multiple harmonics simultaneously, determining the string's timbre.
 
+## How It's Best Learned
+Work one string through the formulas: with L = 0.65 m and v = 286 m/s, f₁ = 286/(2 × 0.65) = 220 Hz, and the next harmonics are 440, 660 and 880 Hz. Predict what quadrupling the tension does (v doubles, so f₁ becomes 440 Hz). Then touch a guitar string lightly at one third of its length and pluck it; the note jumps to 3f₁.
+
+## Common Misconceptions
+- The fundamental wavelength equals the length of the string. (The fundamental is one loop, which is half a wavelength, so λ₁ = 2L.)
+- Tightening a string raises only the fundamental. (Every harmonic f_n = nv/(2L) scales with v = √(T/μ), so all of them rise by the same factor.)
+- Doubling the tension doubles the frequency. (Frequency goes as the square root of tension, so doubling T raises f by a factor of √2, about 1.41; quadrupling T doubles it.)
+- A plucked string vibrates in one mode at a time. (A pluck excites many modes at once, and the mix of their amplitudes sets the timbre.)
+
 ## Questions
 
 ```yaml
@@ -51,12 +60,12 @@ A string fixed at both ends resonates at frequencies where standing waves fit ex
 - question: "When a guitar string is plucked, multiple normal modes are excited simultaneously, and the relative amplitudes of those harmonics — not just the fundamental — determine the timbre of the resulting sound."
   type: true-false
   answer: true
-  explanation: "Plucking at a particular point on the string excites a superposition of normal modes. The fundamental determines the perceived pitch, but the relative amplitudes of the harmonics shape the tonal quality (timbre). A violin and a guitar playing the same pitch differ primarily in which harmonics are emphasized. Plucking near the bridge excites more high harmonics (brighter, harsher sound); plucking near the midpoint suppresses the second harmonic and above (warmer sound). The Fourier analysis of the initial displacement determines the harmonic content — a core reason why Fourier decomposition is so musically relevant."
+  explanation: "Plucking at a particular point on the string excites a superposition of normal modes. The fundamental determines the perceived pitch, but the relative amplitudes of the harmonics shape the tonal quality (timbre). A violin and a guitar playing the same pitch differ primarily in which harmonics are emphasized. Plucking near the bridge excites more high harmonics (brighter, harsher sound); plucking at the midpoint suppresses the even harmonics, which have a node there (warmer sound). The Fourier analysis of the initial displacement determines the harmonic content — a core reason why Fourier decomposition is so musically relevant."
 
 - question: "A string fixed at both ends can sustain standing waves at wavelengths λₙ = L/n, where L is the string length and n = 1, 2, 3, ..., because each wavelength fits an integer number of full waves into the string."
   type: true-false
   answer: false
-  explanation: "The correct condition is λₙ = 2L/n, not L/n. The fixed endpoints must be nodes (zero displacement), and the constraint is that an integer number of *half-wavelengths* must fit within L: L = nλₙ/2, giving λₙ = 2L/n. For the fundamental (n = 1), the half-wavelength equals L, so the full wavelength λ₁ = 2L is *twice* the string length. The string contains exactly half a wave at the fundamental. Stating λₙ = L/n would mean fitting full wavelengths — this would give the correct positions for nodes but would require nodes at places other than the endpoints, violating the boundary conditions for n = 1."
+  explanation: "The correct condition is λₙ = 2L/n, not L/n. The fixed endpoints must be nodes (zero displacement), and the constraint is that an integer number of *half-wavelengths* must fit within L: L = nλₙ/2, giving λₙ = 2L/n. For the fundamental (n = 1), the half-wavelength equals L, so the full wavelength λ₁ = 2L is *twice* the string length. The string contains exactly half a wave at the fundamental. Stating λₙ = L/n would mean fitting only full wavelengths. Those modes do exist (they are the even harmonics of λₙ = 2L/n), but the rule misses the fundamental and every other odd mode."
 
 - question: "Explain why a string fixed at both ends can only sustain certain discrete frequencies rather than vibrating at any frequency."
   type: short-answer

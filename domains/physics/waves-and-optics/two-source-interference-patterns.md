@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Two coherent sources separated by distance d create an interference pattern in space, with alternating regions of constructive and destructive interference. Bright fringes occur where the path difference equals nλ (n = 0, 1, 2, ...), and dark fringes occur where the path difference equals (n + ½)λ. The fringe spacing depends on wavelength, source separation, and observation distance.
 
+## How It's Best Learned
+Drive two speakers about 1 m apart from one tone generator and walk slowly along a line a few meters in front of them; loud and quiet spots alternate. At 680 Hz, λ = 343/680 ≈ 0.50 m, so at the first quiet spot the distances to the two speakers should differ by about 0.25 m. Measure both distances to check.
+
+## Common Misconceptions
+- Dark fringes mean the wave's energy has been destroyed. (The energy is redistributed: dark regions receive less and bright regions more, and the total over the pattern matches what the sources emit.)
+- Moving the sources farther apart spreads the fringes out. (The fringe spacing is λL/d, so a larger separation d packs the fringes closer together.)
+- Two separate light bulbs of the same color will produce fringes. (Their phase difference changes randomly, so any fringes shift too fast to see and average to even brightness; the sources need a fixed phase relationship.)
+- The interference pattern exists only where it lands on the screen. (Bright and dark regions fill the space in front of the sources along hyperbola-shaped curves of constant path difference; a screen samples them at one distance.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ Two coherent sources separated by distance d create an interference pattern in s
 - question: "Explain why two separate light bulbs illuminating two pinholes would NOT produce a stable interference pattern, but a single light bulb illuminating two pinholes WOULD. What property is required and why does the setup matter?"
   type: short-answer
   answer: "Coherence — a fixed, stable phase relationship between the two sources — is required for a stable interference pattern. Two separate light bulbs emit light with independently and randomly fluctuating phases. Even if both illuminate the same pinholes, the phase difference between the two pinholes varies randomly, so the fringe positions shift constantly and average out to uniform brightness. A single bulb illuminating two pinholes guarantees coherence: both pinholes are driven by the same wavefront, so the phase difference between them is constant (zero for a point source on the axis). The fringes are stable because the interference condition is fixed in space."
-  explanation: "This is why lasers made interference experiments easy and why Young's original 1801 experiment was so ingenious — it extracted coherence from ordinary (incoherent) sunlight by using a single pinhole as the source and two downstream pinholes as the coherent pair. The spatial coherence of the single source is transferred to the pair. Modern interference experiments typically use laser light directly, since laser emission is highly coherent by design."
+  explanation: "This is why lasers made interference experiments easy and why Young's experiment was so ingenious — it extracted coherence from ordinary (incoherent) sunlight by letting light from a single small opening illuminate the two openings that act as the coherent pair. The spatial coherence of the single source is transferred to the pair. Modern interference experiments typically use laser light directly, since laser emission is highly coherent by design."
 ```
 
 ## Explainer

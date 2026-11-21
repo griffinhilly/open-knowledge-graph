@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The refractive index varies with wavelength (n(λ)), so different colors refract at different angles. Short wavelengths (blue) refract more than long wavelengths (red) in normal dispersion. This causes white light to separate into a spectrum. Dispersion explains rainbows and is exploited in prisms for spectroscopy. Dispersion relation n(ω) or n(k) is fundamental to understanding wave behavior in all media.
 
+## How It's Best Learned
+Send sunlight or a narrow flashlight beam through a glass prism onto a wall and note which color is bent most. Then compute one interface: with n = 1.51 for red and n = 1.53 for violet, a ray entering from air at 45° refracts to about 27.9° and 27.5°. The exit face widens that small gap into the visible spread of colors.
+
+## Common Misconceptions
+- Red light bends most because it has the longest wavelength. (In normal dispersion n is larger for shorter wavelengths, so violet and blue bend most and red bends least.)
+- The prism adds color to white light. (White light already contains the colors; the prism separates them because each has a slightly different refractive index.)
+- A material has one refractive index. (n varies with wavelength, so a quoted value such as 1.5 for glass refers to one wavelength, often yellow light near 589 nm.)
+- Light changes color inside glass because its wavelength shortens. (The frequency stays fixed when light enters glass, and the light has its original wavelength again once it leaves, so its color is unchanged.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ The refractive index varies with wavelength (n(λ)), so different colors refract
     - "Total internal reflection fails at certain wavelengths, allowing some light to escape the fiber"
     - "The fiber's core diameter limits which wavelengths can propagate, selectively filtering the pulse"
   answer: 1
-  explanation: "Because n varies with wavelength, different wavelengths travel at different speeds v = c/n through the fiber. A pulse that starts as a narrow spike in time broadens as it travels — the 'blue' components arrive at a slightly different time than the 'red' components. Over long distances, the spread becomes large enough that successive pulses overlap, making individual bits indistinguishable. This is a fundamental physical limitation arising directly from dispersion. Option A describes attenuation, a separate issue. Option C describes a failure of confinement, not dispersion. Option D describes modal dispersion, a different phenomenon."
+  explanation: "Because n varies with wavelength, different wavelengths travel at different speeds v = c/n through the fiber. A pulse that starts as a narrow spike in time broadens as it travels — the 'blue' components arrive at a slightly different time than the 'red' components. Over long distances, the spread becomes large enough that successive pulses overlap, making individual bits indistinguishable. This is a fundamental physical limitation arising directly from dispersion. Option A describes attenuation, a separate issue. Option C describes a failure of confinement, not dispersion. Option D describes filtering by the core, which would remove light rather than spread the pulse in time."
 
 - question: "In normal dispersion (as found in glass and water), blue light travels more slowly through the medium than red light."
   type: true-false

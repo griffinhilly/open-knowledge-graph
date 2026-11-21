@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A closed pipe (closed at both ends) resonates at f_n = nv/(2L). An open pipe (open at both ends) also resonates at f_n = nv/(2L). A pipe open at one end and closed at the other resonates at f_n = (2n-1)v/(4L), containing only odd harmonics. These differences arise from boundary conditions: closed ends require nodes (zero velocity), open ends require antinodes.
 
+## How It's Best Learned
+Sketch the first three displacement patterns for an open-open pipe and a closed-open pipe, with antinodes at open ends and nodes at closed ends, and count the quarter wavelengths in each. Then blow across the top of a length of open pipe and cover the bottom with your palm. The pitch drops about an octave as f₁ goes from v/(2L) to v/(4L).
+
+## Common Misconceptions
+- An open end has no boundary condition because the air there is free. (The pressure at an open end stays close to atmospheric, which makes it a pressure node and a displacement antinode.)
+- Closing both ends of a pipe gives only odd harmonics, like closing one end. (A pipe closed at both ends has displacement nodes at both ends and supports all harmonics f_n = nv/(2L), the same set as an open-open pipe.)
+- Pressure nodes and displacement nodes sit in the same places. (They are a quarter wavelength apart: a displacement node is a pressure antinode, and a displacement antinode is a pressure node.)
+- A closed-open pipe has the same fundamental as an open pipe of equal length, with fewer overtones. (Its fundamental is v/(4L), half that of an open-open pipe of the same length in the ideal model, so it sounds about an octave lower.)
+
 ## Questions
 
 ```yaml
