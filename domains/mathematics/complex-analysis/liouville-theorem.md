@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Any bounded entire function (holomorphic on all of ℂ) must be constant. This remarkable rigidity theorem shows that the only way a holomorphic function can be bounded globally is if it doesn't vary. It follows from Cauchy's integral formula and has profound consequences, including elegant proofs of the Fundamental Theorem of Algebra.
 
+## How It's Best Learned
+Sort candidates by which hypothesis fails: sin z and e^z are entire but unbounded, while 1/(1 + |z|²) is bounded but not holomorphic. Then prove the theorem from Cauchy's estimate |f'(z₀)| ≤ M/R and let R → ∞. Extend it: if |f(z)| ≤ C|z| for large |z|, the same estimate for f'' tends to 0, so f(z) = az + b.
+
+## Common Misconceptions
+- Liouville's theorem says entire functions are constant. (It also needs boundedness on all of ℂ. sin z, e^z and every nonconstant polynomial are entire and unbounded.)
+- A function bounded on the real axis counts as bounded. (Boundedness must hold on the whole plane. sin z is bounded on ℝ, but |sin(iy)| = |sinh y| grows without bound.)
+- The theorem also applies to functions bounded and holomorphic on a disk or half-plane. (On a smaller region many nonconstant functions are bounded, such as f(z) = z on the unit disk. The proof needs circles of every radius.)
+
 ## Questions
 
 ```yaml

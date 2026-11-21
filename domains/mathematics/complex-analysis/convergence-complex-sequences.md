@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A sequence {zₙ} in the complex plane converges to w if for every ε > 0, there exists N such that |zₙ - w| < ε for all n > N. Convergence is equivalent to both the real and imaginary parts converging separately. Complex sequences inherit all key properties: uniqueness of limits, Cauchy sequences, Bolzano-Weierstrass.
 
+## How It's Best Learned
+Plot zₙ = ((1 + i)/2)ⁿ and watch the points spiral into 0, then prove convergence from |zₙ| = (1/√2)ⁿ → 0. Next plot iⁿ, whose modulus stays 1 while the terms cycle through 1, i, −1, −i. Pick out the subsequence i⁴ᵏ = 1 to see Bolzano-Weierstrass at work on a bounded sequence that does not converge.
+
+## Common Misconceptions
+- If |zₙ| converges, then zₙ converges. (zₙ = (−1)ⁿ has |zₙ| = 1 for every n but no limit. The special case |zₙ| → 0 does force zₙ → 0.)
+- A convergent sequence must have a convergent argument too. (zₙ = −1 + i(−1)ⁿ/n converges to −1, yet its principal argument jumps between values near π and near −π.)
+- A bounded sequence in ℂ must converge, since it is trapped in a disk. (Bolzano-Weierstrass promises only a convergent subsequence. iⁿ stays on the unit circle but never settles.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A contour integral is the integral of f(z) around a closed path γ, written ∮_γ f(z) dz. For holomorphic f on a simply connected domain, any closed contour integral is zero — a consequence of Cauchy's theorem. For f with isolated singularities, the contour integral picks up 2πi times the sum of residues inside, the foundation of the residue theorem.
 
+## How It's Best Learned
+Parametrize the unit circle as z = e^(iθ) and compute ∮ zⁿ dz for n = −2, −1, 0, 1. The integrand becomes i·e^(i(n+1)θ), so only n = −1 gives a nonzero result, 2πi. Then integrate 1/z around the square with corners ±1 ± i one side at a time. Each side contributes πi/2, and the total is again 2πi.
+
+## Common Misconceptions
+- If f has singularities inside the contour, the integral cannot be zero. (Residues can cancel. ∮ dz/(z² + 1) around |z| = 2 is 0, although both poles ±i lie inside.)
+- A bigger contour gives a bigger integral. (What matters is which singularities are enclosed and how many times. ∮ dz/z is 2πi around every counterclockwise circle centered at 0.)
+- Direction of travel does not matter on a closed path. (Reversing the orientation flips the sign, so ∮ dz/z taken clockwise around the origin is −2πi.)
+
 ## Questions
 
 ```yaml

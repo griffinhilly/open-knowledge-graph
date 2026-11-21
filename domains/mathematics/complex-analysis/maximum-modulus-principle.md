@@ -17,7 +17,15 @@ status: validated
 # Maximum Modulus Principle
 
 ## Core Idea
-If f is holomorphic on a domain D and |f| attains a local maximum at an interior point z₀ ∈ D, then f is constant on D. The maximum of |f| must occur on the boundary. This principle reflects the rigidity of analytic functions: they cannot have isolated peaks or valleys in their magnitude.
+If f is holomorphic on a domain D and |f| attains a local maximum at an interior point z₀ ∈ D, then f is constant on D. The maximum of |f| must occur on the boundary. This principle reflects the rigidity of analytic functions: they cannot have isolated peaks in their magnitude.
+
+## How It's Best Learned
+Find the largest value of |z² + 1| on the closed unit disk. On the boundary z = e^(it), |f| = |e^(2it) + 1| = 2|cos t|, so the maximum 2 occurs at z = ±1. Inside, |z² + 1| ≤ |z|² + 1 < 2. Then plot |f| as a surface over the disk and confirm it has no interior peak.
+
+## Common Misconceptions
+- The principle says f itself is largest on the boundary. (It is about |f|. The values of f are complex numbers, which have no order.)
+- If |f| ≤ M on the boundary of an unbounded region, then |f| ≤ M inside. (This can fail without control at infinity. On the upper half-plane, |e^(−iz)| = e^y equals 1 on the real axis but is unbounded above it.)
+- If |f| reaches its maximum at an interior point, f could still vary elsewhere in the domain. (On a connected domain, an interior maximum forces f to be constant on the whole domain, not only near the point.)
 
 ## Questions
 

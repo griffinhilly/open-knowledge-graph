@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A real-valued function u(x,y) is harmonic if ∇²u = ∂²u/∂x² + ∂²u/∂y² = 0. The real and imaginary parts of any holomorphic function are harmonic. Conversely, on simply connected domains, any harmonic function is the real part of some holomorphic function. Harmonic functions model steady-state heat and electrostatic potential.
 
+## How It's Best Learned
+Check Laplace's equation on the real and imaginary parts of z², z³ and e^z, then on the non-example x² + y², whose Laplacian is 4. Verify the mean value property for u = x² − y² on a circle of radius r about (1, 0): u(1 + r cos t, r sin t) = 1 + 2r cos t + r² cos 2t, which averages to 1 = u(1, 0). Then read the maximum principle off that average.
+
+## Common Misconceptions
+- A harmonic function can have a peak or a dip inside its domain, as x² + y² has at the origin. (x² + y² is not harmonic, since its Laplacian is 4. A nonconstant harmonic function on a connected domain has no interior local maximum or minimum.)
+- Harmonic means each second partial derivative is zero. (Only their sum must vanish. For x² − y², u_xx = 2 and u_yy = −2.)
+- The product of two harmonic functions is harmonic. (x is harmonic, but x·x = x² is not, since ∇²(x²) = 2.)
+
 ## Questions
 
 ```yaml

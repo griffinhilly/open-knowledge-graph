@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The complex plane inherits a metric topology from the Euclidean distance d(z, w) = |z - w|. Open sets are unions of open disks; closed sets are complements of open sets. This topology is what makes limits, continuity, and integration rigorous, and it is key for understanding domains of holomorphic functions and the structure of singularities.
 
+## How It's Best Learned
+For each set, pick points and try to fit an open disk around each one inside the set: {|z| < 1}, {|z| ≤ 1}, {0 < |z| < 1}, the real axis, {|z| < 1} ∪ {1}, and ℂ. Sort them into open, closed, both or neither. Then name each set's boundary and check which sets contain all of it.
+
+## Common Misconceptions
+- A set that is not open must be closed. (Sets can be neither. {|z| < 1} ∪ {1} contains one boundary point but not the rest.)
+- No set can be both open and closed. (ℂ and the empty set are both. Because ℂ is connected, they are the only ones.)
+- An interval such as (0, 1) on the real axis is open in ℂ, since it is open in ℝ. (No disk around one of its points stays on the real line. Openness depends on the surrounding space.)
+
 ## Questions
 
 ```yaml

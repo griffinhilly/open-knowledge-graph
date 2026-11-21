@@ -17,7 +17,16 @@ status: validated
 # The Argument Principle
 
 ## Core Idea
-If f is meromorphic on a simply connected domain and γ is a closed contour, then (1/2πi) ∮_γ f'(z)/f(z) dz = Z - P, where Z is the number of zeros and P is the number of poles of f inside γ (counting multiplicity). This counts zeros minus poles as a winding number and is the foundation for many theorems about the distribution of zeros.
+If f is meromorphic on a simply connected domain and γ is a simple closed contour, traversed counterclockwise, that passes through no zeros or poles of f, then (1/2πi) ∮_γ f'(z)/f(z) dz = Z - P, where Z is the number of zeros and P is the number of poles of f inside γ (counting multiplicity). This counts zeros minus poles as a winding number and is the foundation for many theorems about the distribution of zeros.
+
+## How It's Best Learned
+Start with f(z) = zⁿ on the unit circle: f'/f = n/z, the integral gives n, and the image circle wraps n times around 0. Next take f(z) = z²/(z − 1/2) on |z| = 1. Write f'/f = 2/z − 1/(z − 1/2) and read off Z − P = 2 − 1 = 1. Then plot the image curve f(γ) and count its single net turn around the origin.
+
+## Common Misconceptions
+- The integral counts how many distinct zeros f has. (It counts zeros with multiplicity. A zero of order n gives f'/f a simple pole with residue n, so a double zero adds 2.)
+- Poles add to the count the same way zeros do. (A pole of order m contributes −m, so the integral gives Z − P. Three zeros and one simple pole inside give 2, not 4.)
+- Since f'/f is the derivative of log f, its integral around a closed curve must be 0. (Around a curve that encloses zeros or poles, log f need not return to its starting value. Its imaginary part, the argument, changes by 2π times the winding number of f(γ) about 0, and the integral records that change.)
+- The formula still works if f has a zero on the contour. (Then f'/f has a pole on γ and the integral is undefined. The contour must avoid the zeros and poles of f.)
 
 ## Questions
 

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 If u is a harmonic function on a simply connected domain D, a harmonic conjugate v is a harmonic function such that f = u + iv is holomorphic on D. The Cauchy-Riemann equations tell us how to find v from u: v is obtained by integration using ∂v/∂x = -∂u/∂y and ∂v/∂y = ∂u/∂x. Every harmonic function has a unique harmonic conjugate up to an additive constant.
 
+## How It's Best Learned
+Practice the routine on u = eˣ cos y. From v_y = u_x = eˣ cos y, get v = eˣ sin y + g(x). Matching v_x = eˣ sin y + g'(x) with −u_y = eˣ sin y forces g' = 0, so f = u + iv = e^z. Then run the same routine on u = (1/2) ln(x² + y²). It produces the polar angle (arctan(y/x) on the right half-plane), which gains 2π on a loop around the origin.
+
+## Common Misconceptions
+- A harmonic conjugate is unique. (On a connected domain it is unique only up to an added real constant. If v works, so does v + 5.)
+- After integrating v_y = u_x in y, the constant of integration is a number. (It is a function g(x). For u = −y, integrating v_y = 0 gives v = g(x), and only the second equation, v_x = −u_y = 1, shows v = x + C.)
+- Any harmonic function can serve as the conjugate of any other. (u = x and v = x are both harmonic, but x + ix fails u_x = v_y. The conjugate must satisfy both Cauchy-Riemann equations with u.)
+- Every harmonic function has a conjugate on its whole domain. (On the punctured plane, (1/2) ln(x² + y²) has none. Existence is guaranteed on simply connected domains.)
+
 ## Questions
 
 ```yaml
@@ -49,10 +58,10 @@ If u is a harmonic function on a simply connected domain D, a harmonic conjugate
   answer: false
   explanation: "This is only true on simply connected domains — domains with no holes. On domains that are not simply connected (like the punctured plane, or an annulus), a harmonic function may not have a single-valued harmonic conjugate because the line integral used to construct it can be path-dependent. The canonical counterexample is u = (1/2)ln(x² + y²) on ℝ² \\ {0}: it is harmonic there, but its 'natural' conjugate arctan(y/x) is multivalued. On any simply connected domain, the Cauchy-Riemann equations can always be integrated to produce a single-valued harmonic conjugate."
 
-- question: "If v is the harmonic conjugate of u on a simply connected domain, then u is also the harmonic conjugate of v, and both u and v individually satisfy Laplace's equation."
+- question: "If v is the harmonic conjugate of u on a simply connected domain, then −u is a harmonic conjugate of v, and both u and v individually satisfy Laplace's equation."
   type: true-false
   answer: true
-  explanation: "Both claims follow from the structure of holomorphic functions. If f = u + iv is holomorphic, then if = −v + iu is also holomorphic (multiplication by i rotates the function). This shows that u is the real part of a holomorphic function whose imaginary part is −v, confirming the symmetric relationship: u and v are each other's harmonic conjugates (up to sign). Additionally, both u and v are the real and imaginary parts of a holomorphic function, and all such parts satisfy Laplace's equation — this is a direct consequence of the Cauchy-Riemann equations."
+  explanation: "Both claims follow from the structure of holomorphic functions. If f = u + iv is holomorphic, then −if = v − iu is also holomorphic (multiplication by −i rotates the function). This shows that v is the real part of a holomorphic function whose imaginary part is −u, so −u is a harmonic conjugate of v. (u itself is not, unless f is constant, because v + iu = i·(u − iv) = i·f̄, which is not holomorphic.) Additionally, both u and v are the real and imaginary parts of a holomorphic function, and all such parts satisfy Laplace's equation — this is a direct consequence of the Cauchy-Riemann equations."
 
 - question: "Why does the harmonic conjugate of u = (1/2)ln(x² + y²) fail to exist on the punctured plane ℝ² \\ {0}, even though u is harmonic there?"
   type: short-answer
@@ -62,7 +71,7 @@ If u is a harmonic function on a simply connected domain D, a harmonic conjugate
 
 ## Explainer
 
-From your study of harmonic functions, you know that u(x, y) is harmonic if it satisfies Laplace's equation ∂²u/∂x² + ∂²u/∂y² = 0. You also know the Cauchy-Riemann equations: if f = u + iv is holomorphic, then ∂u/∂x = ∂v/∂y and ∂u/∂y = −∂v/∂x. A **harmonic conjugate** of u is a function v satisfying exactly these two equations — it is the imaginary part of a holomorphic function whose real part is u. The relationship is symmetric: u and v are each other's harmonic conjugates, and both are individually harmonic.
+From your study of harmonic functions, you know that u(x, y) is harmonic if it satisfies Laplace's equation ∂²u/∂x² + ∂²u/∂y² = 0. You also know the Cauchy-Riemann equations: if f = u + iv is holomorphic, then ∂u/∂x = ∂v/∂y and ∂u/∂y = −∂v/∂x. A **harmonic conjugate** of u is a function v satisfying exactly these two equations — it is the imaginary part of a holomorphic function whose real part is u. The relationship is symmetric up to sign: −u is a harmonic conjugate of v, and both are individually harmonic.
 
 The construction of v from u is concrete and computational. Since ∂v/∂y = ∂u/∂x, integrate with respect to y to obtain v up to an unknown function of x alone. Then use the second Cauchy-Riemann equation ∂v/∂x = −∂u/∂y to determine that function. For example, if u = x² − y², then ∂u/∂x = 2x and ∂u/∂y = −2y. Integrating ∂v/∂y = 2x with respect to y gives v = 2xy + g(x). Then ∂v/∂x = 2y + g'(x) must equal −∂u/∂y = 2y, so g'(x) = 0 and g is a constant. The harmonic conjugate is v = 2xy + C, and the corresponding holomorphic function is f = (x² − y²) + i(2xy) = (x + iy)² = z².
 

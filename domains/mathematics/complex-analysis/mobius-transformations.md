@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 A Möbius transformation is f(z) = (az + b)/(cz + d) where ad - bc ≠ 0. These are conformal maps of the extended complex plane (including ∞) and form a group under composition. They map circles and lines to circles and lines, making them useful for transforming domains in conformal mapping problems.
 
+## How It's Best Learned
+Build f(z) = (z − i)/(z + i) and check points: i ↦ 0, 0 ↦ −1, ∞ ↦ 1 and 1 ↦ −i, so the real axis lands on the unit circle. Test 2i ↦ 1/3 to see the upper half-plane go inside. Then split a general map with c ≠ 0 using (az + b)/(cz + d) = a/c − (ad − bc)/(c(cz + d)): a linear map, the inversion w ↦ 1/w, a scaling and a translation in turn.
+
+## Common Misconceptions
+- A circle always maps to a circle. (A circle through the pole z = −d/c maps to a line. On the Riemann sphere, lines count as circles through ∞.)
+- A Möbius map sends the center of a circle to the center of the image circle. (In general it does not. Under 1/z, the circle |z − 2| = 1 maps to the circle with diameter from 1/3 to 1, centered at 2/3, but the center 2 maps to 1/2.)
+- Conformal means lengths are kept too. (Möbius maps keep angles, not lengths or straightness. 1/z sends the line Re z = 1 to the circle |w − 1/2| = 1/2, minus the point 0.)
+
 ## Questions
 
 ```yaml
@@ -62,7 +70,7 @@ A Möbius transformation is f(z) = (az + b)/(cz + d) where ad - bc ≠ 0. These 
 
 You've already studied conformal mappings — angle-preserving maps of the complex plane that translate, rotate, scale, and transform domains to make boundary value problems solvable. Möbius transformations are the most important class of conformal maps, combining several elementary operations into a single elegant formula that acts on the entire extended complex plane.
 
-A **Möbius transformation** (also called a **linear fractional transformation**) is any map f(z) = (az + b)/(cz + d) where a, b, c, d ∈ ℂ and **ad - bc ≠ 0**. The condition ad - bc ≠ 0 (the determinant of the matrix [[a,b],[c,d]] is nonzero) ensures the map isn't degenerate — if ad = bc, the transformation collapses to a constant. Every Möbius transformation is a composition of three elementary operations you already know: a translation (z ↦ z + b/a), a scaling and rotation (z ↦ az), and an **inversion** (z ↦ 1/z). The inversion is the new ingredient that plain linear maps can't provide — it maps points near the origin to points far away, and vice versa.
+A **Möbius transformation** (also called a **linear fractional transformation**) is any map f(z) = (az + b)/(cz + d) where a, b, c, d ∈ ℂ and **ad - bc ≠ 0**. The condition ad - bc ≠ 0 (the determinant of the matrix [[a,b],[c,d]] is nonzero) ensures the map isn't degenerate — if ad = bc, the transformation collapses to a constant. Every Möbius transformation is a composition of three kinds of elementary operation you already know: translations (z ↦ z + β), scalings and rotations (z ↦ αz with α ≠ 0), and an **inversion** (z ↦ 1/z). The inversion is the new ingredient that plain linear maps can't provide — it maps points near the origin to points far away, and vice versa.
 
 The key geometric property: **Möbius transformations map circles and lines to circles and lines**. Here, "line" is treated as a circle through the point at infinity in the extended complex plane ℂ ∪ {∞}. A Möbius transformation sends z = -d/c to ∞ (the pole) and sends ∞ to a/c. This is why they're defined on the **Riemann sphere** — they become bijections of that compact space. The image of a circle under a Möbius transformation is another circle or possibly a line, and critically, angles between curves are preserved (conformality is maintained).
 

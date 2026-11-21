@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Every non-constant polynomial p(z) of degree n ≥ 1 has exactly n roots (counting multiplicity) in ℂ. The complex-analytic proof: assume p has no zeros; then 1/p is entire and bounded (since |1/p(z)| → 0 as |z| → ∞), so by Liouville's theorem, 1/p is constant, contradicting that p is non-constant.
 
+## How It's Best Learned
+Write out the bounding step for one polynomial. For p(z) = z³ − 2z + 5, the triangle inequality gives |p(z)| ≥ |z|³ − 2|z| − 5, which is at least 16 when |z| ≥ 3. So |1/p| ≤ 1/16 outside that disk, and any root lies in |z| < 3. Then run the argument for x² + 1 over ℝ: 1/(x² + 1) is bounded and smooth on ℝ yet not constant, because real analysis has no Liouville theorem.
+
+## Common Misconceptions
+- The proof finds the roots, the way the quadratic formula does. (It shows a root exists without locating it. For degree 5 and higher there is no general formula in radicals.)
+- A polynomial of degree n has n different roots. (The count includes multiplicity: z² has degree 2 but the single root 0, counted twice.)
+- 1/p is bounded just because it tends to 0 at infinity. (That controls |1/p| only outside some large disk. Inside the disk, boundedness comes from continuity on a closed bounded set, which needs the assumption that p has no zeros.)
+
 ## Questions
 
 ```yaml

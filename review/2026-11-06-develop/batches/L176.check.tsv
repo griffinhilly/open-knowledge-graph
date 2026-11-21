@@ -1,0 +1,84 @@
+domains/computer-science/computer-networking/anycast-networking.md	how	3	0	ok
+domains/computer-science/computer-networking/anycast-networking.md	mis	8	0	ok	unfixed old: Explainer metric list "hop count, latency, or link cost" (writer flag 14) left as a loose generalization; Q4 stem "registry of most active servers" reads garbled
+domains/computer-science/computer-networking/anycast-networking.md	old:ex	1	1	fixed	Explainer said users reach "the geographically nearest server", contradicting the new correct bullet; now "nearby in routing terms (usually, though not always, geographically close)"
+domains/computer-science/computer-networking/application-layer-gateways-proxies.md	how	3	0	ok
+domains/computer-science/computer-networking/application-layer-gateways-proxies.md	mis	8	0	ok
+domains/computer-science/computer-networking/arp-address-resolution-protocol.md	how	4	0	ok
+domains/computer-science/computer-networking/arp-address-resolution-protocol.md	mis	8	0	ok	unfixed old: Q2 option/explanation "overwriting any existing entry" is implementation-dependent (flag 10b), left
+domains/computer-science/computer-networking/arp-address-resolution-protocol.md	old:ex	1	1	fixed	flag 10: "more secure Neighbor Discovery Protocol" is false; NDP faces the same spoofing without SEND; reworded
+domains/computer-science/computer-networking/automatic-repeat-request.md	how	3	0	ok
+domains/computer-science/computer-networking/automatic-repeat-request.md	mis	8	0	ok
+domains/computer-science/computer-networking/bellman-ford-distance-vector-routing.md	how	3	0	ok
+domains/computer-science/computer-networking/bellman-ford-distance-vector-routing.md	mis	8	0	ok	unfixed old: Explainer "at minimum 15 rounds (7.5 minutes in RIP)" is a model simplification (flag 7b), left
+domains/computer-science/computer-networking/bellman-ford-distance-vector-routing.md	old:q:0:explanation	1	1	fixed	flag 7: claimed split horizon would block this only in a two-router topology; it blocks this exact advertisement; rewritten
+domains/computer-science/computer-networking/bgp-border-gateway-protocol.md	how	3	0	ok
+domains/computer-science/computer-networking/bgp-border-gateway-protocol.md	mis	8	0	ok
+domains/computer-science/computer-networking/bgp-border-gateway-protocol.md	old:ex	1	1	fixed	flag 13: listed "transit" as a third relationship type; transit is the service in customer-provider; now two types
+domains/computer-science/computer-networking/bgp-border-gateway-protocol.md	old:q:4:explanation	1	1	fixed	same "three relationship types ... transit" error; now two types
+domains/computer-science/computer-networking/content-delivery-networks.md	how	3	0	ok
+domains/computer-science/computer-networking/content-delivery-networks.md	mis	8	0	ok
+domains/computer-science/computer-networking/content-delivery-networks.md	old:core	1	1	fixed	flag 8: "CDNs intercept DNS requests"; they answer as the delegated authoritative server; reworded
+domains/computer-science/computer-networking/content-delivery-networks.md	old:q:1:explanation	1	1	fixed	flag 8: "CDN routing is DNS-based, not HTTP-based" too absolute (anycast CDNs); scoped to the DNS-based design and noted anycast
+domains/computer-science/computer-networking/cyclic-redundancy-check.md	how	5	0	ok	worked example re-verified: 1101000 / 1011 remainder 001; 1011000 error undetected
+domains/computer-science/computer-networking/cyclic-redundancy-check.md	mis	8	1	fixed	bullet 3 said resisting tampering "needs a keyed message authentication code", which excludes digital signatures; now "a cryptographic check such as a keyed MAC or a digital signature"
+domains/computer-science/computer-networking/cyclic-redundancy-check.md	old:ex	1	1	fixed	flag 3: "If any bits were corrupted ... the remainder will be nonzero" contradicted Q1/Q4; now "almost always" with the multiple-of-generator exception
+domains/computer-science/computer-networking/cyclic-redundancy-check.md	old:q:4:answer	1	1	fixed	flag 3: CRC-32 "chosen by exhaustive mathematical analysis to maximize detection ... across all error classes" overstated; softened. Q5 explanation "optimally matched" left
+domains/computer-science/computer-networking/dhcp-dynamic-host-configuration.md	how	3	0	ok
+domains/computer-science/computer-networking/dhcp-dynamic-host-configuration.md	mis	8	0	ok
+domains/computer-science/computer-networking/dijkstras-shortest-path-routing.md	how	3	0	ok	4-node example re-verified (C 5->3, D 6->4, all first hops B)
+domains/computer-science/computer-networking/dijkstras-shortest-path-routing.md	mis	8	0	ok
+domains/computer-science/computer-networking/dijkstras-shortest-path-routing.md	old:ex	1	1	fixed	flag 11: "O(N log N + E) with a priority queue" needs a Fibonacci heap; now "O((N + E) log N) with a binary-heap priority queue"
+domains/computer-science/computer-networking/distance-vector-routing-protocols.md	how	3	0	ok
+domains/computer-science/computer-networking/distance-vector-routing-protocols.md	mis	8	0	ok
+domains/computer-science/computer-networking/distance-vector-routing-protocols.md	old:ex	1	1	fixed	flag 2: "counts to infinity (15 in RIP)" -> 16
+domains/computer-science/computer-networking/encapsulation-and-protocol-layers.md	how	3	0	ok	1,000 + 20 + 20 + 18 = 1,058 verified
+domains/computer-science/computer-networking/encapsulation-and-protocol-layers.md	mis	8	0	ok
+domains/computer-science/computer-networking/error-detection-and-correction.md	how	4	0	ok
+domains/computer-science/computer-networking/error-detection-and-correction.md	mis	8	0	ok
+domains/computer-science/computer-networking/firewall-architecture-and-rules.md	how	3	0	ok
+domains/computer-science/computer-networking/firewall-architecture-and-rules.md	mis	8	0	ok
+domains/computer-science/computer-networking/https-and-tls.md	how	3	0	ok
+domains/computer-science/computer-networking/https-and-tls.md	mis	8	0	ok	unfixed old: Explainer orders key exchange after identity verification; in TLS 1.3 the key share precedes the certificate, left
+domains/computer-science/computer-networking/https-and-tls.md	old:q:0:explanation	1	1	fixed	flag 19: session key "comes from the Diffie-Hellman exchange" ignored TLS 1.2 RSA key transport; now "the key exchange (Diffie-Hellman in TLS 1.3)"
+domains/computer-science/computer-networking/icmp-internet-control-message-protocol.md	how	3	0	ok
+domains/computer-science/computer-networking/icmp-internet-control-message-protocol.md	mis	8	0	ok	unfixed old: Q2 explanation "DHCP do not depend on ICMP" defensible since the server ping probe is optional and internal (flag 9b), left
+domains/computer-science/computer-networking/icmp-internet-control-message-protocol.md	old:q:0:explanation	1	1	fixed	flag 9: "receives a packet with TTL=0" -> "decrements a packet's TTL to 0"
+domains/computer-science/computer-networking/igmp-internet-group-management.md	how	3	0	ok
+domains/computer-science/computer-networking/igmp-internet-group-management.md	mis	8	0	ok	unfixed old: Q4 stem "100 hosts most listening ... most 100 hosts" is garbled; not rewritten because IGMPv3 has no report suppression, so an "all" version would be version-dependent
+domains/computer-science/computer-networking/intrusion-detection-and-prevention.md	how	3	0	ok
+domains/computer-science/computer-networking/intrusion-detection-and-prevention.md	mis	8	0	ok
+domains/computer-science/computer-networking/intrusion-detection-and-prevention.md	old:q:1	1	1	fixed	flag 16: option 1 and explanation said firewalls "cannot inspect payload content", false for next-generation firewalls; scoped to "Traditional firewalls"
+domains/computer-science/computer-networking/ipv4-ipv6-comparison.md	how	3	0	ok
+domains/computer-science/computer-networking/ipv4-ipv6-comparison.md	mis	8	0	ok	unfixed old: Q1 "below 50% globally" and Explainer "above 40%" are time-sensitive (flag 4b), left
+domains/computer-science/computer-networking/ipv4-ipv6-comparison.md	old:core	1	1	fixed	flag 4: "improves security through mandatory IPsec support"; RFC 6434 (2011) downgraded IPsec to SHOULD; reworded
+domains/computer-science/computer-networking/link-state-routing-protocols.md	how	3	0	ok
+domains/computer-science/computer-networking/link-state-routing-protocols.md	mis	8	0	ok
+domains/computer-science/computer-networking/load-balancing-server-selection.md	how	3	0	ok
+domains/computer-science/computer-networking/load-balancing-server-selection.md	mis	8	0	ok
+domains/computer-science/computer-networking/mobile-ip-and-handover.md	how	2	0	ok
+domains/computer-science/computer-networking/mobile-ip-and-handover.md	mis	8	0	ok	unfixed old: Q3 explanation "mandatory IPsec support" for IPv6, left
+domains/computer-science/computer-networking/mobile-ip-and-handover.md	old:ex	1	1	fixed	flag 1: "LTE implement soft handovers"; LTE uses hard handover, soft handover is CDMA/UMTS; corrected
+domains/computer-science/computer-networking/mobile-ip-and-handover.md	old:q:3:explanation	1	1	fixed	flag 1: same LTE soft-handover error; corrected
+domains/computer-science/computer-networking/multicast-routing-protocols.md	how	2	0	ok
+domains/computer-science/computer-networking/multicast-routing-protocols.md	mis	8	0	ok
+domains/computer-science/computer-networking/multicast-routing-protocols.md	old:core	1	1	fixed	flag 6: "minimal spanning trees" -> distribution trees (source shortest-path or RP-rooted shared)
+domains/computer-science/computer-networking/network-address-translation.md	how	2	0	ok
+domains/computer-science/computer-networking/network-address-translation.md	mis	8	0	ok
+domains/computer-science/computer-networking/network-fundamentals.md	how	2	0	ok
+domains/computer-science/computer-networking/network-fundamentals.md	mis	8	0	ok
+domains/computer-science/computer-networking/network-management-and-monitoring.md	how	3	0	ok
+domains/computer-science/computer-networking/network-management-and-monitoring.md	mis	8	0	ok	unfixed old: Explainer's FCAPS sentence lists capabilities that do not map onto F-C-A-P-S, left
+domains/computer-science/computer-networking/network-management-and-monitoring.md	old:ex	1	1	fixed	flag 12: "grown 5% per month will saturate in six months" had no start level; now "a link at 70% utilization that gains 5 percentage points per month"
+domains/computer-science/computer-networking/network-security-fundamentals.md	how	2	0	ok
+domains/computer-science/computer-networking/network-security-fundamentals.md	mis	8	0	ok	unfixed old: Explainer "authentication ... preventing spoofing attacks where an adversary forges source addresses" (flag 17) arguable, left
+domains/computer-science/computer-networking/network-standards-and-ietf.md	how	3	0	ok
+domains/computer-science/computer-networking/network-standards-and-ietf.md	mis	8	0	ok	unfixed old: Explainer examples "RFC 793 for TCP, RFC 2616 for HTTP/1.1" left as historical examples
+domains/computer-science/computer-networking/network-standards-and-ietf.md	old:ex	1	1	fixed	flag 5: three-stage track; RFC 6410 (2011) cut it to Proposed Standard and Internet Standard
+domains/computer-science/computer-networking/network-standards-and-ietf.md	old:q:2:explanation	1	1	fixed	flag 5: "RFC 793 defines TCP", "RFC 2616 defines HTTP/1.1" out of date; now RFC 9293 and RFC 9112, naming the originals
+domains/computer-science/computer-networking/network-virtualization-network-slicing.md	how	2	0	ok
+domains/computer-science/computer-networking/network-virtualization-network-slicing.md	mis	8	0	ok	unfixed old: Q1 stem and Explainer "sub-millisecond latency" for remote surgery left
+domains/computer-science/computer-networking/network-virtualization-network-slicing.md	old:q:2:explanation	1	1	fixed	flag 18: autonomous vehicles "requiring sub-millisecond latency" overstated; now "very low latency"
+domains/computer-science/computer-networking/network-virtualization-network-slicing.md	old:q:4:answer	1	1	fixed	flag 18: same sub-millisecond claim; now "low latency"
+domains/computer-science/computer-networking/ospf-open-shortest-path-first.md	how	3	0	ok
+domains/computer-science/computer-networking/ospf-open-shortest-path-first.md	mis	8	0	ok
+domains/computer-science/computer-networking/ospf-open-shortest-path-first.md	old:ex	1	1	fixed	flag 15: "dominant IGP for enterprise and service provider networks" overstated; now notes IS-IS in many large providers

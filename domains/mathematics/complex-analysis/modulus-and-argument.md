@@ -64,6 +64,7 @@ Assuming argument has a unique value; it is defined only up to multiples of 2π.
 - question: "Why does multiplying a complex number by i rotate it by 90°, and how does this explain why i² = −1?"
   type: short-answer
   answer: "The number i sits on the unit circle at argument π/2 (90° counterclockwise from the positive real axis) and has modulus 1. When you multiply any complex number z by i, the moduli multiply (1 × |z| = |z|, so the distance from the origin is unchanged) and the arguments add (arg(z) + π/2). Multiplication by i is therefore a 90° counterclockwise rotation. Applying this twice — computing i² — rotates by 90° + 90° = 180°. A 180° rotation maps any point to its antipodal point on the opposite side of the origin. For the real number 1 (which lies at argument 0 on the unit circle), a 180° rotation lands at −1. So i × i = i² = −1. This is not a coincidence or an arbitrary rule — it is the geometric content of what it means to rotate the complex plane by 90° twice."
+  explanation: "Complex multiplication multiplies moduli and adds arguments, so multiplying by a number of modulus 1 and argument π/2 is a pure quarter-turn about the origin. Doing it twice is a half-turn, which sends every z to −z, and applied to 1 it gives i² = −1. The same rule predicts i³ = −i and i⁴ = 1, since three and four quarter-turns land on −i and then back on 1."
 ```
 
 ## Explainer

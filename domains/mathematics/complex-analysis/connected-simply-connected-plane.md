@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A region D is connected if it cannot be split into two disjoint non-empty open sets. A region is simply connected if every closed loop can be continuously shrunk to a point (equivalently, its fundamental group is trivial). Simply connected domains are crucial for Cauchy's theorem and ensuring that complex line integrals are path-independent.
 
+## How It's Best Learned
+Draw a loop in each region and try to shrink it to a point without leaving: a disk, the annulus {1 < |z| < 2}, the punctured plane ℂ ∖ {0}, and the slit plane ℂ ∖ (−∞, 0]. The slit plane is the instructive case: the removed ray runs out to infinity, so no loop in it can surround a missing point. Then compute ∮ dz/z around the unit circle to see the hole at 0 produce 2πi.
+
+## Common Misconceptions
+- A region in one piece is simply connected. (One piece means connected. The annulus is connected, but a loop around its inner hole cannot be shrunk to a point inside it.)
+- Removing a single point cannot matter, since a point has no area. (The punctured disk is not simply connected. A loop around the missing point cannot shrink within the region, and ∮ dz/z = 2πi detects the gap.)
+- Simply connected means convex. (Every convex region is simply connected, but so are many non-convex ones, such as an L-shaped region or the slit plane.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ From topology of the complex plane, you know that open sets and neighborhoods de
 
 **Simple connectivity** is a stronger condition. A connected region is **simply connected** if every closed curve in D can be continuously deformed (shrunk) to a point while staying within D. The intuition is that D has no holes. A disk is simply connected. An annulus {1 < |z| < 2} is connected but not simply connected, because a loop encircling the inner hole cannot be shrunk to a point without crossing the hole. The punctured plane ℂ\{0} is also not simply connected — a circle around the origin cannot be contracted.
 
-Why does simple connectivity matter in complex analysis? When you integrate a complex function along a curve, the value can depend on the path — unless the domain is simply connected. In a simply connected domain, any two paths from point A to point B can be continuously deformed into each other, and for analytic functions, this deformation preserves the integral value. This is the geometric content behind path-independence. Cauchy's theorem (your next topic) will state this precisely: if f is analytic on a simply connected domain D, then ∮_C f(z) dz = 0 for every closed curve C in D. The simply connected condition ensures there is "nothing inside" the curve that could contribute a nonzero integral.
+Why does simple connectivity matter in complex analysis? When you integrate an analytic function along a curve, the value can depend on the path — unless the domain is simply connected. In a simply connected domain, any two paths from point A to point B can be continuously deformed into each other, and for analytic functions, this deformation preserves the integral value. This is the geometric content behind path-independence. Cauchy's theorem (your next topic) will state this precisely: if f is analytic on a simply connected domain D, then ∮_C f(z) dz = 0 for every closed curve C in D. The simply connected condition ensures there is "nothing inside" the curve that could contribute a nonzero integral.
 
 The canonical example where simple connectivity fails — and matters — is f(z) = 1/z on ℂ\{0}. Integrating around a circle enclosing the origin gives 2πi, not 0. The punctured plane has a hole at the origin, and the function 1/z detects that hole through integration. Simple connectivity is the condition that rules out such holes and guarantees that antiderivatives exist globally within the domain — a result that will underpin both Cauchy's integral formula and the definition of the complex logarithm.
 

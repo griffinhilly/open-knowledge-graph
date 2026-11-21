@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 If two analytic functions agree on a set with a limit point in their common domain, then they are identical on the entire connected component of their domain. This identity theorem implies that an analytic function is completely determined by its values on any small open set, and can be uniquely extended (continued) along paths in the plane — the basis for understanding multi-valued functions and Riemann surfaces.
 
+## How It's Best Learned
+Take Σ zⁿ, which converges only on |z| < 1 and equals 1/(1 − z) there. Re-expand 1/(1 − z) around z₀ = −1/2 to get (2/3) Σ (2(z + 1/2)/3)ⁿ, valid on |z + 1/2| < 3/2. Evaluate it at z = −1.5, outside the first disk, and get 2/5 = 1/(1 − (−1.5)). Then continue log z disk by disk around the origin and watch the value gain 2πi.
+
+## Common Misconceptions
+- If a function's defining series diverges at a point, the function has no value there. (The series is one representation, valid on one region. The continued function can have values far beyond it, as ζ(s) does for Re(s) ≤ 1 away from s = 1.)
+- Two holomorphic functions that agree at infinitely many points must be equal. (The points need a limit point inside the domain. sin(πz) and 0 agree at every integer, but the integers have no limit point in ℂ.)
+- Continuation is a choice, so the same function can be extended in many different ways. (Any two holomorphic extensions to the same connected open set agree, by the Identity Theorem. Different results come from continuing along paths that wind differently around a singular point, as with log z.)
+- Every function can be continued to the whole plane except a few points. (Some series have a natural boundary. Σ z^(2ⁿ) cannot be continued past any point of the unit circle.)
+
 ## Questions
 
 ```yaml
@@ -52,12 +61,12 @@ If two analytic functions agree on a set with a limit point in their common doma
 - question: "Analytic continuation usually produces the same value regardless of the path taken, because the Identity Theorem guarantees that holomorphic extensions are unique."
   type: true-false
   answer: false
-  explanation: "The Identity Theorem guarantees local uniqueness — there is only one holomorphic extension in any overlapping disk. But global continuation along paths can be path-dependent when the path encircles branch points (like the origin for log z or z^(1/2)). Monodromy — returning a different value after a closed loop — is a consequence of the multi-valued nature of these functions in the plane. Path-independence holds only in simply connected domains containing no branch points; the Riemann surface resolves the ambiguity by providing a globally single-valued domain."
+  explanation: "The Identity Theorem guarantees local uniqueness — there is only one holomorphic extension in any overlapping disk. But global continuation along paths can be path-dependent when the path encircles branch points (like the origin for log z or z^(1/2)). Monodromy — returning a different value after a closed loop — is a consequence of the multi-valued nature of these functions in the plane. Path-independence is guaranteed in simply connected domains containing no branch points (the monodromy theorem); the Riemann surface resolves the ambiguity by providing a globally single-valued domain."
 
 - question: "The Riemann zeta function is defined by Σ n⁻ˢ, which converges only for Re(s) > 1. Why does analytic continuation matter for understanding ζ(s) beyond this region?"
   type: short-answer
   answer: "Analytic continuation uniquely extends ζ(s) to all of ℂ minus the pole at s = 1, because the Identity Theorem guarantees that any two holomorphic functions agreeing on an open set must be identical throughout their connected domain. The extended function is the unique analytic function that matches the series where the series converges. This matters because the extended function reveals properties invisible in the convergent region — including the zeros in the critical strip 0 < Re(s) < 1, whose distribution is the subject of the Riemann Hypothesis."
-  explanation: "This example shows why analytic continuation is not merely a technical extension trick but a conceptual expansion of what a function is. The series Σ n⁻ˢ is not 'the' Riemann zeta function — it is a representation valid in one region. The analytically continued function, which has no series representation in the critical strip, is the complete mathematical object, and understanding the distinction is essential for complex analysis and analytic number theory."
+  explanation: "This example shows why analytic continuation is not merely a technical extension trick but a conceptual expansion of what a function is. The series Σ n⁻ˢ is not 'the' Riemann zeta function — it is a representation valid in one region. The analytically continued function, which the series Σ n⁻ˢ does not represent in the critical strip, is the complete mathematical object, and understanding the distinction is essential for complex analysis and analytic number theory."
 ```
 
 ## Explainer

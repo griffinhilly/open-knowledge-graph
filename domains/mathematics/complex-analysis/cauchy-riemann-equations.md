@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 If f(z) = u(x,y) + i v(x,y) is holomorphic, then ∂u/∂x = ∂v/∂y and ∂u/∂y = -∂v/∂x. These equations are necessary and sufficient (with continuity of partial derivatives) for f to be analytic. They reveal that the real and imaginary parts are not independent: once one is specified on a simply connected domain, the other is determined up to a constant.
 
+## How It's Best Learned
+Check the equations on three examples before proving anything. For z² = (x² − y²) + i·2xy, u_x = 2x = v_y and u_y = −2y = −v_x everywhere. For z̄ = x − iy, u_x = 1 but v_y = −1, so they fail everywhere. For |z|² = x² + y², they hold only at z = 0. Then derive the equations from the difference quotient along the two axes.
+
+## Common Misconceptions
+- If the equations hold at a point, f is holomorphic there. (Holomorphic means complex-differentiable on an open neighborhood. |z|² satisfies the equations only at 0, so it is differentiable at 0 and holomorphic nowhere.)
+- Satisfying the equations at a point is enough for complex differentiability there. (Sufficiency needs more, such as continuous partial derivatives near the point. For f = √|xy|, the equations hold at 0, yet f is not complex-differentiable there.)
+- The second equation is ∂u/∂y = ∂v/∂x. (It carries a minus sign: ∂u/∂y = −∂v/∂x. The sign is what makes the Jacobian a rotation combined with a uniform scaling.)
+
 ## Questions
 
 ```yaml
@@ -33,11 +41,11 @@ If f(z) = u(x,y) + i v(x,y) is holomorphic, then ∂u/∂x = ∂v/∂y and ∂u/
   type: multiple-choice
   options:
     - "f is real-differentiable at z₀ as a map from ℝ² to ℝ², but not necessarily complex-differentiable"
-    - "f is holomorphic (complex-differentiable) at z₀"
+    - "f is complex-differentiable at z₀"
     - "u and v are each harmonic on all of ℂ"
     - "f can be extended to a real-analytic function on a neighborhood of z₀"
   answer: 1
-  explanation: "The Cauchy-Riemann equations together with continuity of partial derivatives are necessary and sufficient for complex differentiability at a point. Option A is wrong: satisfying the CR equations with continuous partials implies complex differentiability, which is stronger than (and implies) real differentiability, not the other way around. Option C overstates scope — harmonicity holds locally at the point, not necessarily on all of ℂ."
+  explanation: "The Cauchy-Riemann equations together with continuity of partial derivatives are sufficient for complex differentiability at a point. Option A is wrong: satisfying the CR equations with continuous partials implies complex differentiability, which is stronger than (and implies) real differentiability, not the other way around. Option C overstates scope — conditions at a single point say nothing about harmonicity on all of ℂ."
 
 - question: "What is the geometric meaning of the Cauchy-Riemann equations, distinguishing holomorphic maps from arbitrary real-differentiable maps?"
   type: multiple-choice

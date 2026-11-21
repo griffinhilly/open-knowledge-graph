@@ -1,0 +1,44 @@
+domains/chemistry/general-chemistry/sigma-pi-bonds-and-orbitals.md	how	5	0	ok
+domains/chemistry/general-chemistry/sigma-pi-bonds-and-orbitals.md	mis	8	1	fixed	Bullet 3 said "in the molecules of general chemistry" every single bond is σ; B₂ in gen-chem MO diagrams has bond order 1 from π electrons only. Scoped to Lewis structures and simple valence bond theory.
+domains/chemistry/general-chemistry/solubility-product-constant-ksp-calculations.md	mis	8	0	ok
+domains/chemistry/general-chemistry/solute-solvent-interactions-solvation.md	how	3	0	ok	Sketch uses 4 waters per ion; real hydration numbers are nearer 6, but this reads as a 2D drawing instruction, left as is.
+domains/chemistry/general-chemistry/solute-solvent-interactions-solvation.md	mis	8	0	ok	Oil-water bullet gives the enthalpy (attraction) account; writer Flag 12 (hydrophobic effect largely entropic) noted, left as an acceptable simplification consistent with Core Idea and Explainer.
+domains/chemistry/general-chemistry/solute-solvent-interactions-solvation.md	q:4:explanation	1	0	ok
+domains/chemistry/general-chemistry/solution-properties.md	how	5	0	ok
+domains/chemistry/general-chemistry/solution-properties.md	mis	8	0	ok	Older Q2 true-false ("can seldom ... under any circumstances") is awkwardly worded but its key is defensible; noted, not changed.
+domains/chemistry/general-chemistry/solution-stoichiometry-dilution.md	mis	8	0	ok
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	how	5	1	fixed	Called melting ice (ΔH +, ΔS +) a "mixed case" right after a table of signs; changed to "temperature-dependent case". Numbers (6.01 kJ/mol, 22.0 J/(mol·K), 273 K) check out.
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	mis	8	0	ok	Older Explainer cites combustion as a −ΔH/+ΔS example; methane combustion to liquid water has negative ΔS, so not universal. Noted, not changed.
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	old:q:1:explanation	1	1	fixed	Writer Flag 9: rebuttal "ΔH does not change with temperature" was attached to option D; it answers option A. Relabeled to A.
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	old:q:2:question	1	1	fixed	Writer Flag 10: "typically spontaneous" made the false key indefensible at 298 K; changed to "always", which the explanation already argues against.
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	old:q:4	3	3	fixed	Not flagged by writer. Question, answer and explanation had the sign cases reversed: temperature is the switch when ΔH and ΔS share a sign, not when they differ. Swapped "same"/"opposite" in question and answer; explanation's "mixed cases (+/− or −/+)" changed to "same-sign cases (−/− or +/+)".
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	old:q:0:explanation	1	1	fixed	Called the +ΔH/+ΔS case "mixed-sign"; changed to "same-sign".
+domains/chemistry/general-chemistry/spontaneity-and-gibbs-free-energy-intro.md	old:ex	1	1	fixed	"The interesting cases are the mixed signs" after listing both mixed-sign cases as fixed; changed to the two cases where ΔH and ΔS share a sign.
+domains/chemistry/general-chemistry/standard-enthalpy-formation.md	how	5	0	ok	Verified −890.3 kJ (l), −802.3 kJ (g), shift 88 kJ.
+domains/chemistry/general-chemistry/standard-enthalpy-formation.md	mis	8	0	ok
+domains/chemistry/general-chemistry/standard-enthalpy-formation.md	old:ex	2	2	fixed	Writer Flag 11: "exact values" changed to "accurate values"; "costing −ΣΔH°f ... releasing ΣΔH°f" sign language changed to "an enthalpy change of −ΣΔH°f / +ΣΔH°f".
+domains/chemistry/general-chemistry/standard-enthalpy-formation.md	old:q:0:explanation	1	1	fixed	Writer Flag 11: "exact results" changed to "accurate results".
+domains/chemistry/general-chemistry/states-of-matter-phase-changes.md	how	3	0	ok
+domains/chemistry/general-chemistry/states-of-matter-phase-changes.md	mis	8	0	ok	Writer Flag 3 (Explainer sublimation sentence) is muddled but roughly correct (solid's vapor pressure reaches 1 atm below any stable-liquid condition); noted, not changed.
+domains/chemistry/general-chemistry/states-of-matter-properties-and-transitions.md	how	4	0	ok
+domains/chemistry/general-chemistry/states-of-matter-properties-and-transitions.md	mis	8	0	ok
+domains/chemistry/general-chemistry/states-of-matter-properties-and-transitions.md	old:q:3:explanation	1	1	fixed	Writer Flag 1: "despite methane having a higher molecular mass" (16 vs 18 g/mol) changed to similar molar masses.
+domains/chemistry/general-chemistry/states-of-matter-properties-and-transitions.md	old:ex	1	1	fixed	Writer Flag 2: dry ice sublimation blamed on "low molecular symmetry" (CO₂ is linear, highly symmetric); replaced with triple-point pressure about 5.1 atm above 1 atm.
+domains/chemistry/general-chemistry/stoichiometry-calculations.md	how	5	0	ok	Verified 4.96 mol, 89.4 g H₂O, 79.4 g O₂.
+domains/chemistry/general-chemistry/stoichiometry-calculations.md	mis	8	0	ok	Writer Flag 6b ("assumes stoichiometric proportions" in Core Idea/Explainer) is a pedagogical framing the Explainer qualifies; noted, not changed.
+domains/chemistry/general-chemistry/stoichiometry-calculations.md	old:ex	1	1	fixed	Writer Flag 6: "four-step path" listing steps (1)-(3); changed to "three-step".
+domains/chemistry/general-chemistry/stoichiometry-calculations.md	old:q:2:question	1	1	fixed	Writer Flag 6: "four-step conversion pathway" with a three-conversion answer; changed to "three-step".
+domains/chemistry/general-chemistry/the-mole-concept-and-avogadro.md	how	4	0	ok	Verified 2.00 mol, 1.20 × 10²⁴ molecules, 3.61 × 10²⁴ atoms.
+domains/chemistry/general-chemistry/the-mole-concept-and-avogadro.md	mis	8	0	ok	Writer Flag 5 (sand "several meters deep"): about 1 m for 1 mm grains, more for coarse sand; depends on grain size, not certain wrong, noted, not changed.
+domains/chemistry/general-chemistry/the-mole-concept-and-avogadro.md	old:ex	2	2	fixed	Writer Flag 4: "exactly 6.022 × 10²³" and "defined so that ... exactly 12 grams" predate the 2019 SI redefinition; now states exact value 6.02214076 × 10²³ and that the C-12 relation is historical and now almost exact.
+domains/chemistry/general-chemistry/the-mole-concept-and-avogadro.md	old:q:1	2	2	fixed	Writer Flag 4: answer option B "is defined so that ... exactly 12 grams" changed to "was chosen so that ... 12 grams"; explanation now says the C-12 definition was the original one and gives the 2019 definition.
+domains/chemistry/general-chemistry/the-mole-concept-and-avogadro.md	old:q:4:explanation	1	1	fixed	Writer Flag 4: "make this bridge exact. By defining the mole so that 12 g of C-12 = 1 mole" changed to "make this bridge work. By originally defining".
+domains/chemistry/general-chemistry/thermochemistry-heat-and-energy.md	how	4	0	ok	Verified q = 1255 J.
+domains/chemistry/general-chemistry/thermochemistry-heat-and-energy.md	mis	8	0	ok
+domains/chemistry/general-chemistry/valence-electrons-and-reactivity.md	how	3	0	ok
+domains/chemistry/general-chemistry/valence-electrons-and-reactivity.md	mis	8	0	ok	Bullet 4 (losing an electron costs energy) is correct but contradicted the Explainer's "energetically favorable to lose"; Explainer fixed (see old:ex).
+domains/chemistry/general-chemistry/valence-electrons-and-reactivity.md	old:q:4:answer	1	1	fixed	Writer Flag 7: deleted "Neither group benefits from sharing electrons..." (O and halogens share electrons in H₂O, HCl, Cl₂).
+domains/chemistry/general-chemistry/valence-electrons-and-reactivity.md	old:ex	1	1	fixed	"find it energetically favorable to lose those electrons" is false for isolated atoms (ionization always costs energy); changed to "tend to lose ... when they react" and "tend to gain".
+domains/chemistry/general-chemistry/writing-ionic-formulas.md	how	3	0	ok
+domains/chemistry/general-chemistry/writing-ionic-formulas.md	mis	8	0	ok	Writer Flag 8b ("always reduce" vs Na₂O₂, Hg₂Cl₂): reducing the ratio of ions, with polyatomic ions as units, is still right; no change. New bullet 2 covers it.
+domains/chemistry/general-chemistry/writing-ionic-formulas.md	old:q:4:answer	1	1	fixed	Writer Flag 8: answer said Mg₂O₂ "implies a different compound", contradicting its own explanation (same compound); changed to "breaks the formula-unit convention and doubles the formula mass".

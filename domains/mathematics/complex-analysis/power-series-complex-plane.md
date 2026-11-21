@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 A power series Σ aₙ(z - z₀)^n converges on a disk |z - z₀| < R (the radius of convergence) to a holomorphic function, and diverges outside. On any compact subset of the disk, convergence is uniform. The function can be differentiated and integrated term-by-term inside the radius of convergence.
 
+## How It's Best Learned
+Compute three radii by the ratio test: Σ zⁿ has R = 1, Σ zⁿ/n! has R = ∞, and Σ n!zⁿ has R = 0. Then predict, without computing coefficients, that the Taylor series of 1/(1 + z²) at z₀ = 1 has R = √2, the distance from 1 to ±i. On |z| = 1, compare Σ zⁿ, which diverges at every point, with Σ zⁿ/n², which converges at every point.
+
+## Common Misconceptions
+- The series converges on the closed disk |z − z₀| ≤ R. (Convergence is guaranteed only on the open disk. Each boundary point must be checked, and Σ zⁿ diverges at every point of |z| = 1.)
+- The radius is set by where the real function misbehaves. (It is the distance from z₀ to the nearest complex singularity. 1/(1 + x²) is smooth on ℝ, yet its series at 0 has R = 1 because of the poles at ±i.)
+- Convergence is uniform on the whole open disk. (It is uniform on each smaller closed disk |z − z₀| ≤ r with r < R. Σ zⁿ does not converge uniformly on |z| < 1.)
+- Differentiating term by term can shrink the radius. (The derived series has the same R. Its behavior on the boundary can change: Σ zⁿ/n² converges at z = 1, but its derivative series Σ zⁿ⁻¹/n diverges there.)
+
 ## Questions
 
 ```yaml
@@ -74,4 +83,4 @@ The key theorem is that the convergence region is not just an analytic accident 
 
 Inside the disk, you can differentiate and integrate term-by-term with no concerns about swapping limit and integral — this is justified by **uniform convergence** on compact subsets. Concretely: on any closed disk |z − z₀| ≤ r with r < R, the partial sums converge uniformly. Differentiating the series gives d/dz Σ aₙ(z − z₀)ⁿ = Σ naₙ(z − z₀)ⁿ⁻¹, which has the same radius of convergence R. The derived series represents f′(z), and you can differentiate again to get f″, and so on infinitely. This is why holomorphic functions are automatically infinitely differentiable — a fact with no real analogue.
 
-The boundary circle |z − z₀| = R is where the series cannot converge absolutely, and the function typically has a singularity somewhere on it. This singularity is the reason the radius of convergence stops where it does: the power series "sees" the nearest singularity in the complex plane, even if you started with a real function on the real line. For example, the real function f(x) = 1/(1 + x²) seems well-behaved everywhere on ℝ, but its power series centered at 0 converges only for |x| < 1 — because the complex extension has poles at z = ±i, which are distance 1 from the origin.
+On the boundary circle |z − z₀| = R the series may converge or diverge, and the function typically has a singularity somewhere on it. This singularity is the reason the radius of convergence stops where it does: the power series "sees" the nearest singularity in the complex plane, even if you started with a real function on the real line. For example, the real function f(x) = 1/(1 + x²) seems well-behaved everywhere on ℝ, but its power series centered at 0 converges only for |x| < 1 — because the complex extension has poles at z = ±i, which are distance 1 from the origin.

@@ -1,0 +1,81 @@
+domains/mathematics/2nd-grade/2d-shapes-attributes-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/2d-shapes-attributes-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/2d-shapes-attributes-2nd.md	old:ex	1	1	fixed	Writer flag 7: the reason given for "no more than one right angle" covered three right angles, not two; replaced with "two right angles already add up to 180 degrees ... nothing for the third angle"
+domains/mathematics/2nd-grade/3d-shapes-sorting-2nd.md	how	3	1	fixed	Party hat is an open cone with no base, so "count the flat faces by touch" gives 0 and contradicts the Explainer (a cone has one flat face); changed to "a cone-shaped block"
+domains/mathematics/2nd-grade/3d-shapes-sorting-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/addition-mental-math-strategies-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/addition-mental-math-strategies-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/addition-two-digit-regrouping-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/addition-two-digit-regrouping-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/addition-word-problems-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/addition-word-problems-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/addition-word-problems-2nd.md	old:ex	1	1	fixed	Writer flag 1: compare example asked for Jake's amount, which it had already given (34); now "Sam has 23 cards. Jake has 11 more than Sam. How many does Jake have?"
+domains/mathematics/2nd-grade/addition-word-problems-2nd.md	old:ex	1	1	fixed	Signal-word list said *more* usually points to addition, contradicting the Q2 answer key (false) and Q0; removed *more* from the list. Not changed: the paragraph still calls signal words "the key trick", which sits uneasily with Q2 and the new bullet 2
+domains/mathematics/2nd-grade/area-rectangles-counting-squares-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/area-rectangles-counting-squares-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/bar-graphs-read-create-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/bar-graphs-read-create-2nd.md	mis	6	0	ok	Old-text note (writer flag 9), not fixed: Q2 key (false) is defensible at this level, but its explanation ("don't have a natural order") and the Explainer ("do not work for continuous measurements like temperature over time") overstate; bar graphs of daily or monthly values and ordered categories are common
+domains/mathematics/2nd-grade/coins-and-their-values.md	how	3	0	ok
+domains/mathematics/2nd-grade/coins-and-their-values.md	mis	6	0	ok
+domains/mathematics/2nd-grade/collecting-organizing-data-2nd.md	how	3	0	ok	Minor: learners tally live, so there is no raw list to set beside the chart unless they also keep one; not counted as wrong
+domains/mathematics/2nd-grade/collecting-organizing-data-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/comparing-ordering-three-digit-numbers-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/comparing-ordering-three-digit-numbers-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/comparing-ordering-three-digit-numbers-2nd.md	old:q:3:question	1	1	fixed	Writer flag 10: "is typically greater" made the false key murky (a 9-ending number is greater slightly more than half the time); restored "is always greater", which the explanation's counterexample refutes
+domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md	how	3	0	ok
+domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md	mis	6	0	ok
+domains/mathematics/2nd-grade/converting-centimeters-meters-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/converting-centimeters-meters-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/converting-inches-feet-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/converting-inches-feet-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/converting-inches-feet-2nd.md	old:ex	1	1	fixed	Writer flag 8: garbled memory trick (bolded s and m do not match); replaced with the plain rule "going to smaller units means you multiply (the count gets bigger)"
+domains/mathematics/2nd-grade/division-equal-sharing-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/division-equal-sharing-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/division-facts-2nd-grade.md	how	3	0	ok
+domains/mathematics/2nd-grade/division-facts-2nd-grade.md	mis	6	0	ok
+domains/mathematics/2nd-grade/division-facts-2nd-grade.md	old:q:3:question	1	1	fixed	Writer flag 10: ungrammatical "Division facts is expected to be memorized"; restored "must be memorized" (key false stays correct)
+domains/mathematics/2nd-grade/division-grouping-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/division-grouping-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/estimation-addition-subtraction-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/estimation-addition-subtraction-2nd.md	mis	6	1	fixed	Bullet 2 correction "An estimate comes from rounding each number first" overstated (front-end and compatible-number estimates exist); hedged to "In this topic, an estimate comes from rounding..."
+domains/mathematics/2nd-grade/estimation-and-rounding-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/estimation-and-rounding-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/estimation-and-rounding-2nd.md	old:ex	1	1	fixed	Writer flag 6: "first round to the nearest ten, then re-round to the nearest hundred" describes double rounding (349 -> 350 -> 400, but 349 rounds to 300); now "the ones digit decides the nearest ten, and the tens digit decides the nearest hundred"
+domains/mathematics/2nd-grade/fractions-halves-fourths-thirds-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/fractions-halves-fourths-thirds-2nd.md	mis	8	0	ok
+domains/mathematics/2nd-grade/making-change-2nd.md	how	4	0	ok
+domains/mathematics/2nd-grade/making-change-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/making-change-2nd.md	old:ex	1	1	fixed	Writer flag 2: counting up from 17 cents said "20 (another penny and a nickel)"; 19 to 20 is one penny. Now "19 (another penny), 20 (a third penny), 25 (a nickel)"
+domains/mathematics/2nd-grade/making-change-2nd.md	old:q:2:question	1	1	fixed	Writer flag 10: "The primary correct way" blurred the false key; restored "The only correct way" (matches Q0 option A wording)
+domains/mathematics/2nd-grade/making-change-2nd.md	old:q:2:explanation	1	1	fixed	Writer flag 10: "counting-up method also naturally produces the fewest coins" is false in general (35 cents counted up from 15 by 5 then 10s gives 4 coins; a quarter and a dime gives 2); now "often leads to the fewest coins"
+domains/mathematics/2nd-grade/measuring-length-inches-centimeters-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/measuring-length-inches-centimeters-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/measuring-length-standard-units-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/measuring-length-standard-units-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/measuring-length-standard-units-2nd.md	old:ex	2	2	fixed	Writer flag 5: standard crayon "about 7 inches ... about 19 centimeters" was wrong twice (a standard crayon is about 3 5/8 in; 7 in is about 17.8 cm); now "about 3½ inches ... about 9 centimeters"
+domains/mathematics/2nd-grade/measuring-length-standard-units-2nd.md	old:ex	1	1	fixed	Writer flag 5: "Place the zero mark (the very end of the ruler)" contradicted the rest of the sentence and the new bullet 2; removed the parenthetical
+domains/mathematics/2nd-grade/mental-math-two-digit-subtraction-2nd.md	how	4	0	ok
+domains/mathematics/2nd-grade/mental-math-two-digit-subtraction-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	how	4	0	ok
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	old:ex	1	1	fixed	Writer flag 3: "amount paid plus the change equals the price" reversed; now "the price plus the change equals the amount paid"
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	old:q:0:explanation	2	2	fixed	Writer flag 4: explanation claimed largest-first "minimizes counting steps" and pennies-first takes "many more steps"; both orders take 7 counts. Rewrote to the real benefit (easy running totals). Also option D ("all counting orders take the same number of steps and reach the same answer") was literally true, making the key ambiguous; changed to "every counting order is equally easy". Key unchanged (1)
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	old:q:2:question	1	1	fixed	Writer flag 4: true-false "leads to fewer counting steps" with key true was false (one count per coin in any order); reworded to "makes the running total easier to keep track of" so key true is correct; explanation's "many more steps" replaced with "adding the large coins to awkward totals"
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	old:q:4:answer	1	1	fixed	Writer flag 4: "for larger collections the difference grows" is false (step count always equals coin count); now "the same number of steps, since each coin is one count in either order"
+domains/mathematics/2nd-grade/money-coins-paper-bills-2nd.md	old:ex	2	2	fixed	Writer flag 4: "Starting with pennies would force you to count 1 by 1 all the way" and "minimizes the number of counting steps" were false; now "would leave you adding big coins to awkward totals" and "keeps the running total on friendly numbers"
+domains/mathematics/2nd-grade/multiplication-equal-groups-2nd.md	how	3	0	ok
+domains/mathematics/2nd-grade/multiplication-equal-groups-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/multiplication-facts-basic-2nd.md	how	4	0	ok
+domains/mathematics/2nd-grade/multiplication-facts-basic-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/multiplication-facts-basic-2nd.md	old:q:3:question	1	1	fixed	Writer flag 10: ungrammatical "you is expected to have specifically memorized"; restored "you must have specifically memorized" (key false stays correct)
+domains/mathematics/2nd-grade/multiplication-facts-twos-fives-tens.md	how	4	0	ok
+domains/mathematics/2nd-grade/multiplication-facts-twos-fives-tens.md	mis	6	0	ok	Note: bullet 1 reads 10 × 6 as "6 groups of 10", matching this file's skip-count framing (bullet 3, Q4, Explainer) but not the groups-first convention in Q0 and multiplication-equal-groups-2nd; value correct, left as is
+domains/mathematics/2nd-grade/multiplication-facts-twos-fives-tens.md	old:q:3:question	1	1	fixed	Writer flag 10: garbled "the primary multiplication facts students ever need to know"; restored "the only multiplication facts" (key false stays correct)
+domains/mathematics/2nd-grade/multiplication-introduction-arrays.md	how	4	0	ok
+domains/mathematics/2nd-grade/multiplication-introduction-arrays.md	mis	6	0	ok
+domains/mathematics/2nd-grade/multiplication-introduction-arrays.md	old:q:2:question	1	1	fixed	Writer flag 10: "exactly 3 items in nearly every row" garbled; now "in each row" (key false stays correct)
+domains/mathematics/2nd-grade/number-recognition-1-100-2nd-grade.md	how	3	0	ok
+domains/mathematics/2nd-grade/number-recognition-1-100-2nd-grade.md	mis	6	0	ok
+domains/mathematics/2nd-grade/perimeter-rectangles-2nd.md	how	4	0	ok
+domains/mathematics/2nd-grade/perimeter-rectangles-2nd.md	mis	6	0	ok
+domains/mathematics/2nd-grade/perimeter-rectangles-2nd.md	old:q:3:question	1	1	fixed	Writer flag 10: "you primarily need to add" garbled; restored "you only need to add" (key false stays correct)

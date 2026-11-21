@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 If f is holomorphic in a simply connected domain D and γ encloses z₀, then f^(n)(z₀) = (n!/2πi) ∮_γ f(z)/(z - z₀)^(n+1) dz for any positive integer n. This shows every holomorphic function is infinitely differentiable and all derivatives are also holomorphic. It is the gateway to Taylor series.
 
+## How It's Best Learned
+Compute ∮ e^z/z³ dz around |z| = 1 two ways. The formula with f(z) = e^z and n = 2 gives (2πi/2!)·f''(0) = πi. Expanding e^z/z³ = 1/z³ + 1/z² + 1/(2z) + ··· and integrating term by term gives 2πi·(1/2) = πi as well. Then bound the integral on a circle of radius R to get Cauchy's estimate |f^(n)(z₀)| ≤ n!M/Rⁿ, where M is the maximum of |f| on that circle.
+
+## Common Misconceptions
+- The n! goes in the denominator, as in a Taylor coefficient. (The formula has n! in front: f^(n)(z₀) = (n!/2πi) ∮ f(z)/(z − z₀)^(n+1) dz. Dividing by n! then gives the Taylor coefficient aₙ.)
+- The power in the denominator is n. (It is n + 1. Setting n = 0 must return Cauchy's integral formula, which has (z − z₀) to the first power.)
+- Infinite differentiability is an extra assumption the formula needs. (It is a conclusion. A function complex-differentiable on an open set has every higher derivative, because the formula produces each one from boundary values.)
+
 ## Questions
 
 ```yaml

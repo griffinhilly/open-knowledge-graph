@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Many difficult real integrals (improper integrals, trigonometric integrals) can be evaluated by closing the contour in the complex plane and using the residue theorem. For example, integrals of the form ∫_{-∞}^{∞} dx/(polynomial) are computed by integrating along the real axis and closing via a semicircle in the upper half-plane, picking up residues at poles with positive imaginary part.
 
+## How It's Best Learned
+Work ∫_{−∞}^{∞} dx/(x² + 4) end to end: close with an upper semicircle, keep only the pole at 2i, find Res = 1/(4i), and get π/2. Check it against the antiderivative (1/2)arctan(x/2). Then convert ∫₀^{2π} dθ/(2 + cos θ) with z = e^{iθ}. The integrand becomes (2/i)/(z² + 4z + 1), only the root z = −2 + √3 lies inside the unit circle, and the answer is 2π/√3.
+
+## Common Misconceptions
+- Every pole of the integrand contributes. (Only poles inside the closed contour count. For the upper semicircle, these are the poles with Im z > 0.)
+- The arc integral vanishes for any rational integrand. (The ML bound needs deg q ≥ deg p + 2. For 1/z, the integral over the upper semicircular arc equals πi for every R, so it does not vanish.)
+- For ∫ cos x/(x² + 1) dx, put cos z on the contour. (|cos z| grows like e^|y|/2 off the real axis, so the arc term blows up. Use e^{iz}, which has modulus at most 1 in the upper half-plane, and take the real part.)
+- A pole on the real axis counts like any other pole. (A pole on the contour breaks the residue theorem's hypotheses. It needs an indented contour or a principal-value treatment.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ Many difficult real integrals (improper integrals, trigonometric integrals) can 
 - question: "When evaluating ∫_{-∞}^{∞} p(x)/q(x) dx using the upper half-plane semicircular contour, you should sum the residues at nearly every pole of p(z)/q(z) in the entire complex plane."
   type: true-false
   answer: false
-  explanation: "The residue theorem counts only the residues at poles *inside* the closed contour. For the upper half-plane semicircle, this means only poles with strictly positive imaginary part (Im(z) > 0). Poles in the lower half-plane are outside the contour and do not appear in the calculation. Poles on the real axis lie on the contour itself and require special treatment (an indented contour that bypasses them). Summing all poles in the plane is a common error that yields a wrong answer — typically twice the correct answer if the function has symmetric poles above and below the real axis."
+  explanation: "The residue theorem counts only the residues at poles *inside* the closed contour. For the upper half-plane semicircle, this means only poles with strictly positive imaginary part (Im(z) > 0). Poles in the lower half-plane are outside the contour and do not appear in the calculation. Poles on the real axis lie on the contour itself and require special treatment (an indented contour that bypasses them). Summing all poles in the plane is a common error that yields a wrong answer — for a rational integrand with deg(q) ≥ deg(p) + 2, the residues at all poles sum to zero, so including every pole gives 0."
 
 - question: "For a trigonometric integral ∫₀^{2π} R(cosθ, sinθ) dθ evaluated via the substitution z = e^{iθ}, you sum the residues at all poles of the resulting function inside the unit circle |z| < 1."
   type: true-false
@@ -54,7 +63,7 @@ Many difficult real integrals (improper integrals, trigonometric integrals) can 
 
 - question: "Describe the three conditions that must hold for the standard upper half-plane semicircular contour method to successfully evaluate ∫_{-∞}^{∞} f(x) dx, and explain what goes wrong if each condition fails."
   type: short-answer
-  answer: "Condition 1: The contour must include the real integral as a segment. The contour runs along the real axis from −R to R, becoming the desired integral as R → ∞. Failure: if f has poles on the real axis, they lie on the contour itself — the residue theorem requires poles to be strictly inside. The fix is an indented contour that detours around real-axis poles via small semicircles, picking up half-residues.\n\nCondition 2: The closed contour must enclose identifiable poles with computable residues. The residue theorem applies only if f is meromorphic inside the contour with finitely many poles. Failure: infinitely many poles inside (e.g., f(z) = 1/sin(z)) makes the sum unmanageable and the method impractical.\n\nCondition 3: The integral over the large semicircular arc C_R must vanish as R → ∞. For rational f with deg(q) ≥ deg(p) + 2, the ML estimate guarantees this. Failure: if deg(q) = deg(p) + 1, the arc integral may not vanish. Jordan's lemma provides a workaround: for integrands of the form e^{iaz}·g(z) where g(z) → 0 uniformly as |z| → ∞ (a > 0), the arc integral still vanishes — enabling evaluation of Fourier-type integrals that the basic degree condition misses."
+  answer: "Condition 1: The contour must include the real integral as a segment. The contour runs along the real axis from −R to R, becoming the desired integral as R → ∞. Failure: if f has poles on the real axis, they lie on the contour itself — the residue theorem requires poles to be strictly inside. The fix is an indented contour that detours around real-axis poles via small semicircles, picking up half-residues at simple poles.\n\nCondition 2: The closed contour must enclose identifiable poles with computable residues. The residue theorem applies only if f is meromorphic inside the contour with finitely many poles. Failure: infinitely many poles inside (e.g., f(z) = 1/cosh(z), with poles at z = i(π/2 + kπ)) makes the sum unmanageable and the method impractical.\n\nCondition 3: The integral over the large semicircular arc C_R must vanish as R → ∞. For rational f with deg(q) ≥ deg(p) + 2, the ML estimate guarantees this. Failure: if deg(q) = deg(p) + 1, the arc integral may not vanish. Jordan's lemma provides a workaround: for integrands of the form e^{iaz}·g(z) where g(z) → 0 uniformly as |z| → ∞ (a > 0), the arc integral still vanishes — enabling evaluation of Fourier-type integrals that the basic degree condition misses."
   explanation: "Understanding these three conditions is what separates mechanical pattern-matching from genuine command of the technique. When a new integral resists the standard approach, diagnosing which condition fails points directly to the appropriate fix: indented contour for real-axis poles, a different contour geometry for slow decay, or Jordan's lemma for oscillatory integrands."
 ```
 

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 An isolated singularity of f at z₀ is classified by its Laurent expansion: a removable singularity has no negative powers (f extends analytically); a pole of order m has principal part with m terms (f ~ a₋ₘ/(z - z₀)^m near z₀); an essential singularity has infinitely many negative powers (f is wildly oscillating near z₀).
 
+## How It's Best Learned
+Classify four examples at 0 by writing out each Laurent series: sin z/z (removable), (1 − cos z)/z⁴ (pole of order 2), e^z/z³ (pole of order 3) and e^(1/z) (essential). Confirm each pole order by checking that z^m·f(z) has a finite nonzero limit. Then follow e^(1/z) along the positive real axis, the negative real axis and the imaginary axis to see three different behaviors.
+
+## Common Misconceptions
+- The order of the zero in the denominator is the order of the pole. (The numerator can cancel part of it. sin z/z³ has a pole of order 2, and (1 − cos z)/z² has a removable singularity.)
+- The residue is the coefficient of the leading negative power. (The residue is a₋₁, the coefficient of 1/(z − z₀). For a pole of order m ≥ 2, the leading coefficient is a₋ₘ, a different coefficient.)
+- Every singularity is isolated, so these three types cover them all. (1/sin(1/z) has poles at z = 1/(kπ) that pile up at 0, and Log z fails along a whole branch cut.)
+
 ## Questions
 
 ```yaml

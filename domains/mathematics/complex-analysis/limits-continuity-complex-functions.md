@@ -22,7 +22,15 @@ status: validated
 # Limits and Continuity of Complex Functions
 
 ## Core Idea
-A function f has limit L at z₀ if lim(z→z₀) f(z) = L means for every ε > 0 there exists δ > 0 such that |z - z₀| < δ implies |f(z) - L| < ε. A function is continuous at z₀ if lim(z→z₀) f(z) = f(z₀). Continuity is equivalent to each real part u and imaginary part v being continuous as functions from ℝ² to ℝ.
+A function f has limit L at z₀, written lim(z→z₀) f(z) = L, if for every ε > 0 there exists δ > 0 such that 0 < |z - z₀| < δ implies |f(z) - L| < ε. A function is continuous at z₀ if lim(z→z₀) f(z) = f(z₀). Continuity is equivalent to each real part u and imaginary part v being continuous as functions from ℝ² to ℝ.
+
+## How It's Best Learned
+Test f(z) = z̄/z near 0 along rays z = re^(iθ): the value is e^(−2iθ), which changes with θ, so no limit exists. Compare z̄²/z = re^(−3iθ), whose modulus r forces the limit 0. Then take f(x + iy) = xy²/(x² + y⁴). It tends to 0 along every straight line through the origin but equals 1/2 on the curve x = y², so checking lines is not enough.
+
+## Common Misconceptions
+- If the limit along the real axis equals the limit along the imaginary axis, the limit exists. (Every path must agree. f(z) = z̄²/z² equals 1 on both axes but −1 on the line y = x.)
+- If |f| is continuous at z₀, then f is. (Take f = 1 for Re z ≥ 0 and f = −1 otherwise. |f| = 1 everywhere, yet f jumps across the imaginary axis.)
+- If f is continuous in x for each fixed y and in y for each fixed x, it is continuous. (f = 2xy/(x² + y²) with f(0) = 0 passes that test at 0, yet equals 1 along y = x.)
 
 ## Questions
 
@@ -71,4 +79,4 @@ In real analysis, x can approach x₀ from only two directions: the left or the 
 
 A powerful consequence is the **component criterion**: f(z) = u(x,y) + iv(x,y) has limit L = a + ib at z₀ = x₀ + iy₀ if and only if u(x,y) → a and v(x,y) → b as (x,y) → (x₀,y₀) in ℝ². This reduces a complex limit to two real multivariable limits. Similarly, f is continuous at z₀ if and only if u and v are both continuous as real functions at (x₀,y₀). Continuity of the component functions is both necessary and sufficient — there is no extra "complex" condition beyond this pair of real conditions.
 
-The stricter path-independence requirement becomes essential in the next step of complex analysis: complex differentiability. A real function can have a derivative even if it approaches from only two directions; a complex function must behave consistently along every possible path to z₀ before it can be differentiated. This extra constraint turns out to force remarkably strong structure — functions that are differentiable in the complex sense (holomorphic functions) are infinitely differentiable and equal their Taylor series everywhere they are defined. The strictness you see here in limits and continuity is the first sign that complex analysis will be far more rigid and powerful than real analysis.
+The stricter path-independence requirement becomes essential in the next step of complex analysis: complex differentiability. A real function can have a derivative even if it approaches from only two directions; a complex function must behave consistently along every possible path to z₀ before it can be differentiated. This extra constraint turns out to force remarkably strong structure — functions that are differentiable in the complex sense (holomorphic functions) are infinitely differentiable and equal their Taylor series on every disk contained in their domain. The strictness you see here in limits and continuity is the first sign that complex analysis will be far more rigid and powerful than real analysis.
