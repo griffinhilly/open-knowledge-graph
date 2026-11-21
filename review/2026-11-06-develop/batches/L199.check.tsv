@@ -1,0 +1,38 @@
+domains/economics/macroeconomics/potential-output-and-capacity.md	mis	8	0	ok	Noted, not fixed: older How section sits after the Explainer (placement left to the commit script); its claim that the CBO gap "turned positive by 2022" was not verified.
+domains/economics/macroeconomics/price-level-measurement-indices.md	how	4	0	ok	Two-good example recomputed: old basket 20 to 30 (+50%), new basket 25 to 30 (+20%).
+domains/economics/macroeconomics/price-level-measurement-indices.md	mis	8	0	ok
+domains/economics/macroeconomics/price-level-measurement-indices.md	old:q:4:explanation	1	1	fixed	CPI-E "consistently shows higher inflation" overstated; it has run higher on average but not in every period (e.g. 2021-22 CPI-W ran above it). Changed to "has tended to show".
+domains/economics/macroeconomics/production-function-macroeconomics.md	how	5	0	ok	Recomputed: Y=2, 16^(1/3)=2.52, Y=4, MPK=1/12, MPK*K=2/3.
+domains/economics/macroeconomics/production-function-macroeconomics.md	mis	8	0	ok	Noted, not fixed: Explainer and q:3 say TFP explains "30-50%" of growth while sibling TFP files say "most"/"half to two-thirds"; estimates vary by study and by total vs per-worker growth.
+domains/economics/macroeconomics/production-function-macroeconomics.md	old:ex	1	1	fixed	Growth-accounting formula typo (1−α)(Ṁ/L) corrected to (1−α)(L̇/L).
+domains/economics/macroeconomics/real-interest-rate-and-fisher-equation.md	how	3	0	ok	Recomputed 1.06/1.05 − 1 = 0.952%.
+domains/economics/macroeconomics/real-interest-rate-and-fisher-equation.md	mis	8	0	ok
+domains/economics/macroeconomics/recession-definition-measurement-dating.md	how	4	0	ok
+domains/economics/macroeconomics/recession-definition-measurement-dating.md	mis	8	0	ok
+domains/economics/macroeconomics/sectoral-shifts-and-reallocation-unemployment.md	how	3	0	ok
+domains/economics/macroeconomics/sectoral-shifts-and-reallocation-unemployment.md	mis	8	0	ok
+domains/economics/macroeconomics/stagflation-and-conflicting-policy.md	how	4	0	ok	Sacrifice ratio 12/4 = 3 checked.
+domains/economics/macroeconomics/stagflation-and-conflicting-policy.md	mis	8	1	fixed	Bullet 2 correction overstated: "needs the supply shock to fade or inflation expectations to fall" omits other supply improvements (e.g. a productivity gain). Changed to "needs supply conditions to improve or inflation expectations to fall".
+domains/economics/macroeconomics/stagflation-and-conflicting-policy.md	old:q:3:explanation	1	1	fixed	Volcker disinflation "produced the deepest US recession since the Great Depression" is outdated (2007-09 and 2020 were deeper). Changed to "a deep recession, with unemployment peaking at 10.8% in late 1982".
+domains/economics/macroeconomics/steady-state-growth-path.md	how	4	0	ok	Recomputed 0.24/0.08 = 3, 0.32/0.08 = 4.
+domains/economics/macroeconomics/steady-state-growth-path.md	mis	8	0	ok
+domains/economics/macroeconomics/supply-shocks-aggregate-disruptions.md	how	2	0	ok
+domains/economics/macroeconomics/supply-shocks-aggregate-disruptions.md	mis	8	0	ok
+domains/economics/macroeconomics/supply-side-shocks-and-stagflation.md	how	5	0	ok
+domains/economics/macroeconomics/supply-side-shocks-and-stagflation.md	mis	8	0	ok
+domains/economics/macroeconomics/technological-progress-and-productivity.md	how	6	0	ok
+domains/economics/macroeconomics/technological-progress-and-productivity.md	mis	8	0	ok	Noted, not fixed: q:3 explanation says the residual "accounts for the majority of long-run growth"; defensible for per-worker growth, likely overstated for total growth, not certain enough to edit.
+domains/economics/macroeconomics/technological-progress-and-productivity.md	old:ex	1	1	fixed	"output quadruples from the same physical inputs" after doubling K and L is wrong (inputs doubled). Cut "from the same physical inputs".
+domains/economics/macroeconomics/tobin-q-theory-investment.md	how	5	0	ok	Recomputed 10/0.05 = 200, 200/160 = 1.25; 10/0.08 = 125, 125/160 = 0.78.
+domains/economics/macroeconomics/tobin-q-theory-investment.md	mis	8	0	ok
+domains/economics/macroeconomics/total-factor-productivity-and-growth-sources.md	how	3	0	ok	Recomputed 4 − 2.0 − 0.6 = 1.4 and 4 − 1.5 − 0.7 = 1.8.
+domains/economics/macroeconomics/total-factor-productivity-and-growth-sources.md	mis	8	0	ok	Noted, not fixed: Core Idea "most long-run growth comes from TFP" (see production-function note).
+domains/economics/macroeconomics/trend-and-cycle-decomposition.md	how	2	0	ok
+domains/economics/macroeconomics/trend-and-cycle-decomposition.md	mis	8	0	ok
+domains/economics/macroeconomics/trend-and-cycle-decomposition.md	old:core	1	1	fixed	Core Idea called the trend the output gap; the gap is the deviation of actual output from trend. Reworded that sentence.
+domains/economics/macroeconomics/twin-deficits-and-capital-flows.md	how	4	0	ok	Recomputed CA = −2, −6, −2, +6.
+domains/economics/macroeconomics/twin-deficits-and-capital-flows.md	mis	8	0	ok
+domains/economics/macroeconomics/twin-deficits-and-capital-flows.md	old:ex	2	2	fixed	(1) "borrowing from abroad to fund consumption rather than investment" overgeneralized and contradicted the Core Idea; cut the clause. (2) Inflows "show up on the capital account" changed to "financial account" (current balance-of-payments term, matches prereq capital-flows-and-financial-account).
+domains/economics/macroeconomics/twin-deficits-and-capital-flows.md	old:q:0:explanation	1	1	fixed	"capital account effects" changed to "financial account effects" for the same terminology reason.
+domains/economics/macroeconomics/wage-setting-equilibrium-unemployment.md	how	4	0	ok
+domains/economics/macroeconomics/wage-setting-equilibrium-unemployment.md	mis	8	0	ok

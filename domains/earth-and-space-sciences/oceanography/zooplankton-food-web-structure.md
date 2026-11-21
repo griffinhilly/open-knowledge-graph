@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Zooplankton are heterotrophic organisms (mainly copepods, krill, and invertebrate larvae) that feed on phytoplankton and transfer primary production up the food web to fish and marine mammals. Zooplankton abundance, body size, and community composition are sensitive to water temperature, phytoplankton food quality, and predation, making them important indicators of ecosystem change.
 
+## How It's Best Learned
+Sort a plankton tow sample, or a set of labeled images, by body length on a log scale: picoplankton under 2 µm, many diatoms at tens of micrometers, copepods at a few millimeters, krill at a few centimeters. Draw who-eats-whom arrows, noting that most grazers take prey much smaller than themselves. Then count how many links it takes to reach a fish starting from diatoms versus from picoplankton.
+
+## Common Misconceptions
+- Zooplankton are all tiny animals. (The group is defined by drifting and by eating rather than photosynthesizing. It includes single-celled protists such as ciliates and large drifters such as jellyfish and salps.)
+- Zooplankton cannot swim, so they go wherever the water takes them. (Many swim actively, and some migrate hundreds of meters up and down each day. They count as plankton because they cannot make headway against horizontal currents.)
+- If phytoplankton production stays the same, the fish catch it supports stays the same. (The size of the phytoplankton matters too. Small picoplankton usually pass through protists and small zooplankton before reaching fish, and each extra link loses most of the energy.)
+- Every zooplankter stays in the plankton for life. (Crab, sea urchin and fish larvae drift as zooplankton for weeks before they settle or grow into strong swimmers. Many copepods, by contrast, spend their whole life cycle in the plankton.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +43,7 @@ Zooplankton are heterotrophic organisms (mainly copepods, krill, and invertebrat
     - "Upwelling zones have shorter food chains, so more of the primary production energy reaches fish"
     - "Gyres have too many large predators that consume fish before they can be harvested"
   answer: 2
-  explanation: "Each trophic transfer loses roughly 80–90% of energy as metabolic heat. Upwelling zones support large diatoms eaten directly by large copepods and krill, which are then eaten by fish — only two or three steps from sunlight to harvestable fish. Subtropical gyres have longer chains: tiny picoplankton → microzooplankton → small copepods → larger zooplankton → fish, with each additional step multiplying the energy loss. Food chain length, not area, determines fish productivity."
+  explanation: "Each trophic transfer loses roughly 80–90% of energy as metabolic heat. Upwelling zones support large diatoms eaten directly by large copepods and krill, which are then eaten by fish — only two or three steps from sunlight to harvestable fish. Subtropical gyres have longer chains: tiny picoplankton → microzooplankton → small copepods → larger zooplankton → fish, with each additional step multiplying the energy loss. Upwelling waters also have higher primary production per unit area, so the two effects compound."
 
 - question: "A warming ocean causes a shift from large diatom-dominated phytoplankton to smaller picoplankton in a previously productive region. What would you predict for fish biomass at higher trophic levels?"
   type: multiple-choice
@@ -49,12 +58,12 @@ Zooplankton are heterotrophic organisms (mainly copepods, krill, and invertebrat
 - question: "Zooplankton diel vertical migration actively transports carbon from surface waters to the deep ocean."
   type: true-false
   answer: true
-  explanation: "During diel vertical migration, zooplankton feed on phytoplankton in the surface layer at night, then descend hundreds of meters at dawn to avoid visual predators. At depth, they metabolize, respire, and excrete the carbon they consumed at the surface. This physically carries carbon from the sunlit surface layer to the deep ocean — a process called the 'biological pump.' It is one reason this nightly migration has major consequences for ocean carbon cycling and climate."
+  explanation: "During diel vertical migration, zooplankton feed on phytoplankton in the surface layer at night, then descend hundreds of meters at dawn to avoid visual predators. At depth, they metabolize, respire, and excrete the carbon they consumed at the surface. This physically carries carbon from the sunlit surface layer to the deep ocean — part of the process called the 'biological pump.' It is one reason this nightly migration has major consequences for ocean carbon cycling and climate."
 
-- question: "Copepods are the dominant zooplankton in polar waters and serve as the primary food source for baleen whales."
+- question: "In the Southern Ocean around Antarctica, copepods are the primary food source for baleen whales."
   type: true-false
   answer: false
-  explanation: "Krill — small shrimp-like crustaceans 1–6 cm long — dominate polar waters and are the primary food of baleen whales, penguins, and many fish. Copepods (tiny crustaceans, 1–5 mm) are the most abundant zooplankton globally across most ocean regions, but in polar systems, krill fill that role at a larger body size. The distinction matters because krill's larger size makes them an efficient single-step link between phytoplankton and large marine mammals."
+  explanation: "Antarctic krill — small shrimp-like crustaceans 1–6 cm long — are the primary food of the Southern Ocean's baleen whales, penguins, and many fish. Copepods (tiny crustaceans, 1–5 mm) are the most abundant zooplankton in most ocean regions, including the Arctic. The distinction matters because krill's larger size makes them an efficient single-step link between phytoplankton and large marine mammals."
 
 - question: "Explain why food chain length matters for the amount of energy available to top marine predators like tuna and baleen whales."
   type: short-answer
@@ -66,7 +75,7 @@ Zooplankton are heterotrophic organisms (mainly copepods, krill, and invertebrat
 
 From your study of marine phytoplankton and primary production, you know that photosynthetic microorganisms in the surface ocean fix carbon and form the base of marine food webs. But phytoplankton cannot directly feed a whale or a tuna — that energy must be packaged and transferred upward through the food web. **Zooplankton** are the critical link that makes this transfer happen, and their community structure determines how efficiently solar energy captured by phytoplankton reaches fish, seabirds, and marine mammals.
 
-The term zooplankton covers an enormous diversity of organisms united by two traits: they are heterotrophic (they eat rather than photosynthesize) and they drift with currents rather than swimming strongly against them. The most abundant group is **copepods** — tiny crustaceans typically 1–5 mm long that dominate the zooplankton in nearly every ocean. A single copepod can filter thousands of phytoplankton cells per day using feathery appendages that create feeding currents. **Krill** (small shrimp-like crustaceans, 1–6 cm) are the dominant zooplankton in polar waters and the primary food of baleen whales, penguins, and many fish species. Other zooplankton include jellyfish, arrow worms (chaetognaths), salps, and the larval stages of organisms that become bottom-dwelling adults — crab larvae, sea urchin larvae, and fish larvae all spend weeks as zooplankton before settling.
+The term zooplankton covers an enormous diversity of organisms united by two traits: they are heterotrophic (they eat rather than photosynthesize) and they drift with currents rather than swimming strongly against them. The most abundant group is **copepods** — tiny crustaceans typically 1–5 mm long that dominate the zooplankton in nearly every ocean. A single copepod can filter thousands of phytoplankton cells per day using feathery appendages that create feeding currents. In the Southern Ocean around Antarctica, **krill** (small shrimp-like crustaceans, 1–6 cm) are the primary food of baleen whales, penguins, and many fish species. Other zooplankton include jellyfish, arrow worms (chaetognaths), salps, and the larval stages of organisms that become bottom-dwelling adults — crab larvae, sea urchin larvae, and fish larvae all spend weeks as zooplankton before settling.
 
 The structure of the zooplankton community profoundly affects how energy flows through the food web. A key concept is **food chain length**. In productive upwelling regions with large diatoms, large copepods and krill eat the phytoplankton directly, and fish eat the zooplankton — a short, efficient chain with only two or three steps between sunlight and a commercially harvested fish. In nutrient-poor subtropical gyres where tiny picoplankton dominate, the food chain is longer: picoplankton are eaten by microzooplankton (protists), which are eaten by small copepods, which are eaten by larger zooplankton, which are finally eaten by fish. Each transfer loses roughly 80–90% of the energy as metabolic heat, so a five-step chain delivers far less energy to top predators than a three-step chain. This is why highly productive upwelling zones support major fisheries while the vast subtropical gyres, despite their enormous area, support comparatively little harvestable fish biomass.
 
