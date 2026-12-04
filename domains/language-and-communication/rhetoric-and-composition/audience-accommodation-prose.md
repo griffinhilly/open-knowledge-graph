@@ -29,6 +29,12 @@ Academic and professional writing requires matching register (formality level) a
 ## How It's Best Learned
 Rewrite the same argument for two different audiences and identify specific vocabulary, structural, and stylistic choices that differ. Discuss why those choices serve each audience's expectations and knowledge.
 
+## Common Misconceptions
+- Formal, technical prose is the safe choice because it sounds credible to any reader. (Credibility depends on fit. Dense academic prose can lose a policy audience that expects short, direct claims and clear recommendations.)
+- Writing for non-experts means weakening or simplifying the argument. (Accommodation mainly changes context, vocabulary, and examples. The claims and the reasoning behind them can stay the same.)
+- Defining every technical term makes a piece clearer for everyone. (Experts can read definitions of familiar terms as condescending. How much to define depends on what this particular audience already knows.)
+- Register is only about word choice. (Register also shows in sentence length, how much background is supplied, how claims are hedged, and which structural conventions the genre expects.)
+
 ## Questions
 
 ```yaml

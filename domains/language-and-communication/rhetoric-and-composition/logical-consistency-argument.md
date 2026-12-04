@@ -30,6 +30,12 @@ An argument's internal logic must be sound: claims should not contradict each ot
 ## How It's Best Learned
 Outline an argument and trace the logical flow from premises to conclusion. Identify any claim that contradicts another or any unstated assumption. Revise to eliminate contradictions and make assumptions explicit.
 
+## Common Misconceptions
+- If every premise is true, the argument holds together. (True premises can still fail to support the conclusion, for example when the conclusion claims more than the premises show or a key term changes meaning partway through.)
+- Restating my claim in different words counts as support for it. (A premise that repeats the conclusion in new words gives no independent reason to accept it. This is begging the question.)
+- An argument that avoids the named fallacies is consistent. (Claims can still pull against each other, as when an essay calls a policy unnecessary in one paragraph and urgent in another.)
+- A bigger conclusion makes the argument more persuasive. (A conclusion that outruns its evidence invites readers to doubt the whole argument. Narrowing it to what the premises support usually makes the case stronger.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +62,7 @@ Outline an argument and trace the logical flow from premises to conclusion. Iden
 - question: "An argument in which nearly every premise is true is expected to be logically consistent."
   type: true-false
   answer: false
-  explanation: "True premises do not guarantee consistency. An argument can have all true premises and still be internally inconsistent if the conclusion exceeds the scope the premises establish, if premises subtly contradict each other, or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
+  explanation: "True premises do not guarantee consistency. An argument can have all true premises and still be internally inconsistent if the conclusion exceeds the scope the premises establish or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
 
 - question: "Equivocation undermines an argument's logical consistency because a key term shifts meaning between premise and conclusion, breaking the logical chain."
   type: true-false

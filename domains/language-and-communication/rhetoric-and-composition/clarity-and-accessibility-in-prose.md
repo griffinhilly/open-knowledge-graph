@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Clarity and accessibility are not the same as simplicity; complex ideas can be presented clearly, and simple ideas can be presented confusingly. Clarity requires understanding your idea thoroughly enough to explain it simply, organizing information logically, and choosing words that convey precise meanings. Accessibility means considering your specific audience's background knowledge and adjusting explanation accordingly. Both require revision: first drafts often prioritize getting ideas down over communicating them clearly. Clear, accessible prose respects readers' time and intelligence.
 
+## How It's Best Learned
+Give a paragraph from your own draft to a reader outside your field and ask them to state its main point in one sentence without looking back. Compare their version with what you meant. Each gap usually traces to an undefined term, an unsignaled jump between ideas, or a buried actor, so revise that spot and test again with a new reader.
+
+## Common Misconceptions
+- Clear writing just means short words and short sentences. (Short sentences still confuse readers when ideas are out of order or the links between them go unstated. Clarity depends on organization and on what the audience already knows.)
+- A complex topic has to produce hard-to-follow prose. (Complex ideas can be explained clearly through definitions, analogies, and a logical sequence matched to the reader's background.)
+- If I can follow my draft, readers will too. (Writers fill gaps from knowledge the reader lacks. Watching someone else read the draft shows where the text depends on what only the writer knows.)
+- Accessible writing explains everything. (Explaining what the audience already knows reads as condescending. Accessibility means bridging the specific gap between writer and reader.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,12 @@ Integrating counterarguments strengthens rather than weakens an argument by ackn
 ## How It's Best Learned
 Outline an argument, identify the strongest counterargument, draft a full refutation that concedes valid points where appropriate. Discuss how the refutation affects the strength of your original thesis.
 
+## Common Misconceptions
+- Raising a counterargument weakens my essay by giving the other side space. (Stating an objection and answering it usually builds credibility. Skeptical readers tend to notice when an obvious objection is missing.)
+- Answering a few easy objections shows I have considered other views. (Readers can tell when the strongest objection is skipped. Engaging the objection your most skeptical reader would raise does far more for the argument.)
+- Naming a fallacy in an objection defeats it. (A badly argued objection can still contain a real concern. Concede that concern, then correct the reasoning around it.)
+- If I cannot fully refute a counterargument, my thesis has failed. (Narrowing the thesis to what your evidence supports, and saying so, is often the strongest response.)
+
 ## Questions
 
 ```yaml

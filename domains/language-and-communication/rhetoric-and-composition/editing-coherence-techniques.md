@@ -31,6 +31,12 @@ Coherence is the logical connection between ideas within and between paragraphs,
 ## How It's Best Learned
 Highlight transitions and repeated key terms in a published essay. Mark what each pronoun refers to. Repeat with a weaker essay and identify missing connections. Discuss what coherence techniques the stronger piece uses more effectively.
 
+## Common Misconceptions
+- Adding more transition words makes a paragraph flow. (Transitions help when they name the actual relationship between ideas. A "however" with no real contrast, or a transition on every sentence, can confuse readers.)
+- Good style means swapping in synonyms instead of repeating a key term. (A new word can make readers wonder whether a new idea has appeared. Repeating the key term, or echoing it as "that investment," shows the link.)
+- If my reasoning is sound, the draft is coherent. (Coherence depends on whether readers can see the links. Valid reasoning still reads as jumpy when the connections stay in the writer's head.)
+- Editing for coherence is the same as proofreading. (Proofreading catches surface errors. Coherence editing checks whether each sentence and paragraph visibly follows from the one before it.)
+
 ## Questions
 
 ```yaml

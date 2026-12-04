@@ -24,6 +24,9 @@ status: validated
 ## Core Idea
 Ethos refers to the credibility, expertise, and moral character a writer or speaker projects, and it shapes whether an audience trusts the message before evaluating its content. Writers build ethos through demonstrated knowledge of the subject, fair treatment of opposing views, appropriate use of sources, and consistent tone. In written argument, ethos is partly inherited (who published this, what credentials does the author have) and partly constructed through the choices made on the page.
 
+## How It's Best Learned
+Write two versions of one opening paragraph for the same argument: one that brushes aside the opposing view, and one that states the strongest objection fairly before answering it. Ask readers which writer they would trust and which sentences decided it. Then read a published op-ed and mark each spot where your trust in the author rises or drops.
+
 ## Common Misconceptions
 - Ethos only matters for spoken persuasion; readers of written texts also form trust judgments within the first paragraph.
 - Citing many sources automatically establishes ethos; poor selection or misrepresentation of sources erodes it.

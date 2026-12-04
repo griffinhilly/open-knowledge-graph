@@ -1,0 +1,38 @@
+domains/language-and-communication/rhetoric-and-composition/audience-accommodation-prose.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/audience-context-and-adaptation.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/audience-context-and-adaptation.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/claim-hierarchy-emphasis.md	mis	6	0	ok
+domains/language-and-communication/rhetoric-and-composition/clarity-and-accessibility-in-prose.md	how	3	0	ok	"Buried actor" and "unsignaled jump" match the Explainer's own failure list.
+domains/language-and-communication/rhetoric-and-composition/clarity-and-accessibility-in-prose.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/conventions-and-innovation-in-writing.md	how	3	0	ok	Inverted pyramid and methods-before-results are real conventions. Last sentence ("the convention was not visible enough") is loose but fits the file's sonnet/backdrop logic.
+domains/language-and-communication/rhetoric-and-composition/conventions-and-innovation-in-writing.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/counterargument-integration-writing.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	mis	8	0	ok	Bullet 4 (conventions change and vary by venue) is correct and tempers the older passive-voice claims.
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	old:core	1	1	fixed	Writer flag 2. "why scientists use passive voice" stated a traditional convention as current; APA 7 and journals such as Nature and Science now prefer active voice with "we". Changed to "have traditionally used".
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	old:ex	1	1	fixed	Writer flag 2. Same claim in paragraph 2; changed to "have traditionally used" and added one sentence that many journals and the APA style guide now prefer the active voice with "we".
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	old:q:2:explanation	1	1	fixed	"Scientists use passive voice because..." changed to "traditionally used" to match the Core Idea and Explainer.
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	old:q:4:explanation	1	1	fixed	Deleted the sentence saying a first-person science report "violates style" and "obscures whether the findings are reproducible"; APA 7 and major journals accept first person, and voice does not affect reproducibility.
+domains/language-and-communication/rhetoric-and-composition/disciplinary-discourse-and-conventions.md	old:q:1	1	0	ok	Not fixed, flag only: stem says scientists "typically" write in passive voice. Still common in methods sections, so left; key and explanation give the standard rationale.
+domains/language-and-communication/rhetoric-and-composition/editing-coherence-techniques.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/ethos-and-credibility.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/ethos-and-credibility.md	old:mis	2	0	ok	Not fixed, flag only: older bullets use semicolon format, not "- belief. (correction)"; content correct.
+domains/language-and-communication/rhetoric-and-composition/evaluating-sources-writing.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/evaluating-sources-writing.md	old:format	1	0	ok	Not fixed, flag only: Explainer sits before Questions (pre-existing). tools/parse_topic.py splits sections by heading, so rendering is unaffected.
+domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md	mis	8	0	ok	Bullet 1 correctly avoids the "contradictory true premises" error in the older q:2 explanation.
+domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md	old:q:2:explanation	1	1	fixed	Writer flag 1. Said an argument with all true premises can be inconsistent because "premises subtly contradict each other"; contradictory premises cannot all be true. Deleted that clause.
+domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md	old:q:4	1	0	ok	Not fixed, flag only (writer flag 1): "a false argument" is non-standard (arguments are sound/unsound, statements true/false); the answer defines its own use, so left.
+domains/language-and-communication/rhetoric-and-composition/multimodal-composition.md	how	4	0	ok
+domains/language-and-communication/rhetoric-and-composition/multimodal-composition.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/organizational-patterns-argument.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/organizational-patterns-argument.md	old:ex	1	0	ok	Not fixed, flag only (writer flag 4): "anticlimactic order" for strongest-first is non-standard; "descending order of importance" is clearer. Terminology, not a clear factual error. Same term in q:0 and q:3.
+domains/language-and-communication/rhetoric-and-composition/paragraphing-strategy.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/paragraphing-strategy.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/paraphrase-synthesis-strategies.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/research-question-thesis-connection.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/research-question-thesis-connection.md	mis	8	0	ok
+domains/language-and-communication/rhetoric-and-composition/rhetorical-purpose-and-intention.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/rhetorical-purpose-and-intention.md	mis	6	0	ok
+domains/language-and-communication/rhetoric-and-composition/topic-sentence-thesis-coordination.md	how	3	0	ok
+domains/language-and-communication/rhetoric-and-composition/topic-sentence-thesis-coordination.md	mis	8	1	fixed	Bullet 3 belief "A topic sentence can be a plain background fact" is not false (the correction itself says "usually"). Reworded the belief to "A plain background fact works as well as a claim for a topic sentence."
+domains/language-and-communication/rhetoric-and-composition/topic-sentence-thesis-coordination.md	old:ex	1	0	ok	Not fixed, flag only (writer flag 3): the test "if this paragraph's claim were false, would the thesis fail?" fits linked arguments but misreads convergent ones. q:1 key still follows from the test as stated, so left.

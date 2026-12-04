@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Multimodal composition integrates text, image, sound, video, and other modes to create meaning and persuade audiences. Each mode has strengths: images convey information quickly and emotionally, video shows process and nuance, sound creates intimacy, text allows precision. Effective multimodal composition doesn't decorate text with images but strategically chooses modes based on what each communicates best. Understanding multimodal composition requires thinking about how modes interact, which often creates meaning that no single mode achieves alone. Context determines appropriate modes: a research paper might be primarily text with strategic images; a web article might integrate multiple modes equally.
 
+## How It's Best Learned
+Pair one photograph with two different captions and note how each caption changes what the image seems to show. Then redesign a one-page explainer you wrote, giving each passage to the mode that does its job best: a sequence of images or a short video for a process, a chart for scale, text for exact claims. Justify every non-text element in one sentence and cut any you cannot.
+
+## Common Misconceptions
+- Adding images makes any text more engaging and effective. (An image that does no communicative work is decoration. It takes the reader's attention without adding meaning.)
+- The meaning of a multimodal piece is the sum of what each mode says on its own. (Modes shape how each other is read. A caption can change what a photograph seems to show.)
+- Multimodal means digital or video. (A printed poster that combines image, layout, and text is multimodal. Spatial arrangement is itself a mode.)
+- Text is the neutral default, and other modes are add-ons. (Each mode has strengths and limits. A physical process or a difference in scale is often clearer in video or an image than in paragraphs.)
+
 ## Questions
 
 ```yaml

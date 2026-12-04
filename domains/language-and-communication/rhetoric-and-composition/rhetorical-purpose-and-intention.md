@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Beyond general purpose (to inform, persuade, entertain), sophisticated writing involves understanding your specific intention: what change do you want in your audience's thinking or behavior? What response will you consider success? How does this piece fit into a larger conversation? Being clear about purpose shapes every choice—what evidence to include, how much explanation, what counterarguments to address. Purpose sometimes shifts during writing as you discover what you actually want to argue; flexibility about purpose is more realistic than rigid predetermined goals.
 
+## How It's Best Learned
+Write a one-sentence intention for a draft that names the reader, where they stand now, and what you want them to think or do afterward. Mark each paragraph keep, cut, or change according to whether it serves that change. Midway through drafting, rewrite the sentence from memory and compare it with the original to catch a shift in purpose.
+
+## Common Misconceptions
+- "To persuade" or "to inform" is a complete statement of purpose. (These name a general mode. A usable intention names the reader's current position and the specific change you want in their thinking or behavior.)
+- If my purpose changes while I draft, I planned badly. (Purpose often shifts as drafting shows what you want to argue. The fix is to restate the intention and revise earlier sections to match.)
+- My purpose depends only on what I want to say. (A specific intention depends on where readers start. The same claim sets a different task when readers already agree than when they resist it.)
+
 ## Questions
 
 ```yaml

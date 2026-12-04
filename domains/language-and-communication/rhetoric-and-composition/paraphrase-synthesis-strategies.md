@@ -28,6 +28,12 @@ Paraphrasing translates a source's meaning into your own words at approximately 
 ## How It's Best Learned
 Select a complex paragraph and write three versions: a paraphrase at the same length in your words, a summary that's one-third the length, and a synthesis combining it with another source. Check each for accidental plagiarism.
 
+## Common Misconceptions
+- Changing a few words in each sentence turns a passage into my own paraphrase. (Swapping synonyms while keeping the original sentence structure is patchwriting, which can still count as plagiarism. A paraphrase rebuilds the idea in your own structure.)
+- A paraphrase in my own words does not need a citation. (The idea still comes from the source. Paraphrases and summaries need attribution just as quotations do.)
+- A summary should touch every point in the source, only more briefly. (Summary means choosing. It keeps the central claims and drops most examples and elaboration.)
+- Discussing several sources in one paragraph counts as synthesis. (Placing sources side by side is juxtaposition. Synthesis states how the sources relate and draws a claim from that relationship.)
+
 ## Questions
 
 ```yaml

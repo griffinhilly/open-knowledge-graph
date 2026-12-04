@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Effective writing requires adapting not just to individual readers but to the broader communication context: institutional settings, disciplinary conventions, cultural assumptions, and temporal urgency. Audiences are rarely monolithic; you may address multiple audiences with different needs. Adaptation doesn't mean dishonesty but rather emphasizing different aspects of your argument for different contexts. Understanding context means recognizing what others have said, what readers expect, and what gaps your writing fills. The same argument might require different organization, diction, evidence, and tone depending on context.
 
+## How It's Best Learned
+Take one argument you have written and adapt it for two audiences in the same institution, such as hospital administrators and frontline nurses. For each, list what they already know, what they will doubt, and what they accept as evidence. Then label each change as emphasis, diction, evidence, or order, and check that the core claim is the same in both versions.
+
+## Common Misconceptions
+- Adapting to an audience means changing my argument to please them. (Adaptation changes emphasis, diction, evidence, and organization. The core claim stays the same.)
+- A document has one audience. (Many documents reach several audiences with different needs. Executive summaries, subheadings, and layered sections let a single document serve them.)
+- Knowing who the readers are is enough to adapt. (Institutions and disciplines bring their own expectations about evidence, register, and what can be assumed. A memo to a legal team has to meet those conventions too.)
+- A logically sound argument works in any context. (A sound argument can still fail if it ignores what readers already know about the debate or treats contested premises as settled.)
+
 ## Questions
 
 ```yaml

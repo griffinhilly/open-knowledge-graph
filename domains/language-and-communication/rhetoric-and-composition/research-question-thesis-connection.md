@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A research question drives exploration and leads to a working thesis, which then guides writing and may be refined as research deepens. The strongest compositions often begin with a genuine question rather than a predetermined answer, allowing evidence to shape the argument. The thesis should answer the research question, making their relationship transparent to readers.
 
+## How It's Best Learned
+Write your research question at the top of a page and your working thesis beneath it. After each source, note in one line whether it confirms, complicates, or contradicts the working thesis, and revise the thesis when the notes call for it. Before submitting, check that the final thesis answers the exact question your introduction states.
+
+## Common Misconceptions
+- Changing my working thesis means my research failed. (A working thesis is a hypothesis to test. Revising it in light of evidence is how the final thesis becomes defensible.)
+- A research question is the same as a topic. (A topic such as "social media and teens" names an area. A research question asks something specific that evidence can answer, and the thesis is that answer.)
+- The research question must stay fixed from start to finish. (Questions often shift during research. If yours did, update the introduction so the question it states matches the thesis you reached.)
+- Any claim on the same subject can serve as the thesis. (The thesis should answer the question directly. A claim that answers a different question leaves readers unsure what the paper set out to find.)
+
 ## Questions
 
 ```yaml

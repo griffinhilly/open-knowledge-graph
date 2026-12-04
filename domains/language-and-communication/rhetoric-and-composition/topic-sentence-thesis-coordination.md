@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Topic sentences in body paragraphs should coordinate with the thesis—each topic sentence advances one part of the argument or addresses one facet of the thesis. A strong relationship between topic sentences and thesis shows readers that paragraphs are not digressing but systematically building the overall case. This coordination can be explicit through direct language overlap or implicit through demonstrable contribution to the thesis argument.
 
+## How It's Best Learned
+Copy your thesis onto a blank page and list each topic sentence beneath it in order. Reading only that list, label which part of the thesis each sentence advances. A sentence that maps to no part signals a digression, and two that map to the same part may need merging. Revise until the list reads as an outline of the argument.
+
+## Common Misconceptions
+- A topic sentence should repeat the thesis's wording to prove it is on track. (Echoing the thesis can help, but a topic sentence can also coordinate by stating, in its own terms, a claim the thesis needs. Restating the whole thesis in every paragraph adds no new step.)
+- Any topic sentence about the essay's subject is coordinated with the thesis. (Sharing a subject differs from advancing the claim. A topic sentence coordinates when it states a point the thesis depends on.)
+- A plain background fact works as well as a claim for a topic sentence. (A fact such as how many people use a platform gives the paragraph no claim to develop. In an argument, topic sentences usually make an arguable point in support of the thesis.)
+- Once the body paragraphs are drafted, the thesis is fixed. (If the paragraphs end up arguing something the thesis does not cover, the thesis may need revising to match what the essay shows.)
+
 ## Questions
 
 ```yaml

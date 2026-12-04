@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Conventions exist for good reasons—they help readers navigate expectations and communicate efficiently. However, conventions also constrain: genres can become stale, formats can obscure important information, traditions can exclude. Sophisticated writers know conventions well enough to follow or break them deliberately and effectively. Innovation within conventions (a narrative framing research, a scientific paper told as detective story) can be more powerful than complete rejection of form. The key is understanding what conventions communicate and what breaks them might achieve.
 
+## How It's Best Learned
+Pick a familiar form, such as the inverted pyramid of a news story or the methods-results order of a lab report, and list what each convention tells a reader. Then write two versions of one opening: one fully conventional, one that breaks a single convention on purpose. Ask a reader what the break signals. If they read it as a mistake, the convention was not visible enough to carry meaning.
+
+## Common Misconceptions
+- Following conventions means writing on autopilot. (Conventions help readers orient themselves and judge what matters. Choosing to follow one can be as deliberate as choosing to break one.)
+- Any break from convention counts as innovation. (A departure carries meaning when readers can see it as deliberate. Breaking a rule the writer does not know usually reads as an error.)
+- Conventions are neutral formatting rules. (Many conventions carry assumptions about what counts as knowledge and who speaks with authority. Following one without examining it means taking on those assumptions.)
+- Real innovation requires abandoning the form entirely. (Many effective innovations change one element while keeping the rest of the form, so readers still have a frame against which the change stands out.)
+
 ## Questions
 
 ```yaml

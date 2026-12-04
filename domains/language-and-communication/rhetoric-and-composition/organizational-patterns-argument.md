@@ -31,6 +31,12 @@ Beyond introduction-body-conclusion, arguments can be structured around problem-
 ## How It's Best Learned
 Collect three essays on the same topic using different organizational patterns. Discuss how each emphasizes different aspects of the issue and serves different rhetorical purposes. Experiment reordering an essay's main sections.
 
+## Common Misconceptions
+- Organization only decides where information goes, not how persuasive it is. (Order signals which points matter most and shapes which conclusion feels earned. The same paragraphs in a different order can persuade differently.)
+- Saving the strongest point for last is the best order for every argument. (Climactic order suits readers who will finish. For skeptical or busy readers who may stop early, leading with the strongest point can serve better.)
+- An essay has to follow exactly one pattern. (Longer arguments often combine patterns, such as a problem-solution frame with a cause-effect section that explains how the problem arose.)
+- Chronological order is a neutral, safe default. (Listing points in the order they happened, or the order you thought of them, can bury the most important one. Order should follow what the argument needs readers to accept first.)
+
 ## Questions
 
 ```yaml

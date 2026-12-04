@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Paragraphs are rhetorical units that bundle related ideas; strategic paragraphing groups evidence that works together and separates ideas needing distinct development. Paragraph length and structure communicate emphasis—short paragraphs stand out; long, intricate paragraphs signal complex thinking. Decisions about where to break paragraphs affect pacing and reader comprehension and are revisions worth making after drafting.
 
+## How It's Best Learned
+Take a page of your own draft and remove every paragraph break. Re-break it, writing in the margin the one idea each new paragraph develops. Where two paragraphs share an idea, merge them; where one carries two ideas, split it. Then compare your version with the original and look for one key claim that deserves a short paragraph of its own.
+
+## Common Misconceptions
+- A good paragraph has a set length, such as five sentences. (Length should follow the idea. A complex idea can need a long paragraph, and a key claim can stand alone in one sentence.)
+- One-sentence paragraphs are a mistake in academic writing. (Used sparingly, a one-sentence paragraph can emphasize a key claim through contrast with the longer paragraphs around it.)
+- Each new example needs a new paragraph. (Examples that support the same point from different angles belong together. A break should mark a new idea, not a new piece of evidence.)
+- Paragraph breaks are just visual rest stops. (Breaks do give visual relief, but readers also take each break as a sign that one idea has ended and another begins.)
+
 ## Questions
 
 ```yaml

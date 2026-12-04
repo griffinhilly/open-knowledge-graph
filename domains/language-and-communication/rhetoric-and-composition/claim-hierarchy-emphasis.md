@@ -28,6 +28,11 @@ Strong arguments organize claims along a hierarchy, with a central claim support
 ## How It's Best Learned
 Outline an argument and label each claim as central, major, or minor. Experiment by reordering major claims and discuss how position affects persuasiveness. Compare the effectiveness of different hierarchies.
 
+## Common Misconceptions
+- Every point that supports the thesis deserves its own full paragraph. (Minor claims and qualifications often fit in a clause or sentence inside a larger paragraph. Giving one a full paragraph tells readers it matters more than it does.)
+- More supporting points make a stronger argument. (A long run of loosely related points reads as a list. A few ranked claims that visibly build toward the thesis are easier to follow and harder to dismiss.)
+- Paragraph order does not matter as long as each paragraph supports the thesis. (Position shapes emphasis, and some claims only make sense once another claim is established. Order tells readers which claims carry the argument.)
+
 ## Questions
 
 ```yaml
