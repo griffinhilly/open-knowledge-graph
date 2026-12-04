@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Alexander the Great's conquests (336-323 BCE) spread Greek culture across Egypt, Persia, and India. After his death, his empire fragmented into Hellenistic kingdoms where Greek and local cultures blended. This synthesis created new artistic styles, philosophical schools, and cosmopolitan cities, extending Greek influence far beyond the Mediterranean.
 
+## How It's Best Learned
+Set two images side by side: a Ptolemaic king shown as pharaoh in an Egyptian temple relief and the same dynasty's Greek-style coin portrait. List what each borrows from which tradition and who its audience was. Then follow Alexandria through its Library, the Septuagint translation and its mixed population to see how the layers fit together in one city.
+
+## Common Misconceptions
+- Alexander's conquests wiped out local cultures. (Successor kings kept local temples and royal traditions, and Greek forms blended with Egyptian, Babylonian and other traditions.)
+- Hellenistic culture was classical Greek culture exported unchanged. (Greek culture changed too: art turned toward drama and emotion, and new philosophies such as Stoicism suited people without a fixed polis.)
+- Alexander left a single lasting empire. (After his death in 323 BCE his generals fought over it, and it split into successor kingdoms such as the Ptolemaic, Seleucid and Antigonid.)
+- Koine Greek replaced the local languages. (Greek became the common language of government, trade and learning, while local languages stayed in use.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +72,7 @@ Alexander the Great's conquests (336-323 BCE) spread Greek culture across Egypt,
 
 ## Explainer
 
-To understand the Hellenistic world, start from what you know about the **polis** — the Greek city-state as the defining unit of Greek political and cultural life. The polis was intimate and local: citizenship was tied to a specific city, political participation was face-to-face, religious observance was civic, and the *nous* (character) of the citizen was shaped by a particular community. When Alexander's conquests suddenly stretched from Greece to Egypt, Persia, Bactria (modern Afghanistan), and the Punjab, this polis-based framework became inadequate to govern or even conceptually contain the new reality. The Hellenistic period is the story of Greek culture adapting to empire, and of empires adapting to Greek culture.
+To understand the Hellenistic world, start from what you know about the **polis** — the Greek city-state as the defining unit of Greek political and cultural life. The polis was intimate and local: citizenship was tied to a specific city, political participation was face-to-face, religious observance was civic, and the *ēthos* (character) of the citizen was shaped by a particular community. When Alexander's conquests suddenly stretched from Greece to Egypt, Persia, Bactria (modern Afghanistan), and the Punjab, this polis-based framework became inadequate to govern or even conceptually contain the new reality. The Hellenistic period is the story of Greek culture adapting to empire, and of empires adapting to Greek culture.
 
 After Alexander's death in 323 BCE, his generals — the **Diadochi** ("successors") — fought for decades before the empire stabilized into successor kingdoms: the Ptolemaic kingdom in Egypt (lasting until Cleopatra VII's death in 30 BCE), the Seleucid empire across the former Persian territories, the Antigonid kingdom in Macedonia, and several smaller states. Each successor kingdom faced the same challenge: a Macedonian-Greek ruling class governing vast populations of Egyptians, Persians, Babylonians, Jews, and others. The solution was not forced cultural replacement but a layered synthesis. The Ptolemies presented themselves to Egyptian subjects as pharaohs, maintaining Egyptian temples and participating in traditional religious rites, while simultaneously building Alexandria as a Greek metropolis. Seleucid rulers similarly adopted elements of Babylonian royal tradition. Greek became the **lingua franca** of administration, trade, and intellectual life across the entire eastern Mediterranean and Near East — the same role that later passed to Latin, then Arabic, then French, then English. You could conduct business from Alexandria to Antioch to Persepolis in Greek.
 

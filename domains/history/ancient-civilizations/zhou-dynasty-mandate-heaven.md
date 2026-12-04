@@ -27,6 +27,12 @@ The Zhou Dynasty (1046–256 BCE) introduced the concept of the Mandate of Heave
 ## How It's Best Learned
 Compare the Mandate of Heaven to Egyptian pharaonic divinity and Mesopotamian divine kingship to see how different cultures legitimized rulership. Study how later dynasties invoked the Mandate to justify rebellion against their predecessors.
 
+## Common Misconceptions
+- The Mandate of Heaven ended hereditary rule. (The throne still passed by birth within a dynasty; the doctrine explained why one ruling house could replace another.)
+- Once a dynasty received the Mandate, it kept it for good. (The Mandate was conditional, and Heaven could withdraw it from a ruler who governed badly.)
+- The Mandate made Chinese rule a kind of democracy. (Heaven granted authority, not the people, and judging a ruler's virtue stayed in elite hands.)
+- Confucius invented the Mandate of Heaven. (It dates from the Zhou conquest of the Shang, centuries before Confucius, whose followers later built on it.)
+
 ## Questions
 
 ```yaml

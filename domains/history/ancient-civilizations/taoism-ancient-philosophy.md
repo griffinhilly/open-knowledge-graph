@@ -24,6 +24,12 @@ Taoism (Daoism) emerged as an alternative to Confucian hierarchy, emphasizing ha
 ## How It's Best Learned
 Read passages from the Daodejing and compare its imagery and philosophy to Confucian texts to understand their fundamental disagreements about how to live well. Study how Taoist aesthetics influenced Chinese painting and poetry.
 
+## Common Misconceptions
+- Wu-wei means doing nothing. (It means not forcing: acting with the grain of things, as water wears away stone without straining.)
+- Taoism rejects all government. (The Daodejing offers advice to rulers, favoring light rule with few laws and little coercion.)
+- A person had to choose between Taoism and Confucianism. (Many educated Chinese drew on Confucian ideas in public duties and Taoist ideas in private life and art.)
+- Laozi wrote the Daodejing as a single author. (The text is attributed to him, but it was likely compiled over time.)
+
 ## Questions
 
 ```yaml

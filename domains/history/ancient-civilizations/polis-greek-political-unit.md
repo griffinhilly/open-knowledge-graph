@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The polis (pl. poleis) was the fundamental unit of Greek political organization: an independent city-state combining urban center, surrounding farmland, and shared religious identity. Each polis developed distinct governance systems, from Athens' democracy to Sparta's oligarchy. The polis competed for land and prestige but shared cultural identity as 'Hellenic.'
 
+## How It's Best Learned
+Fill a table for Athens, Sparta and one smaller polis, with rows for who counted as a citizen, who made decisions, the main civic cult and the rough population. Then list what all three shared, such as language, the Olympic games and Delphi. A map showing hundreds of poleis helps fix how small most of them were.
+
+## Common Misconceptions
+- A polis was a city in the modern sense. (It was a self-governing community of citizens with an urban center, its farmland and its shared cults.)
+- Most Greek poleis were democracies like Athens. (Constitutions varied widely; Sparta had kings and a council of elders, and many poleis were oligarchies or ruled by tyrants at times.)
+- Ancient Greece was one country with a capital. (The poleis were independent states; they shared a culture and a sense of being Hellenes, not a government.)
+- Everyone who lived in a polis was a citizen. (In Athens, women, enslaved people and resident foreigners, called metics, had no political rights.)
+
 ## Questions
 
 ```yaml

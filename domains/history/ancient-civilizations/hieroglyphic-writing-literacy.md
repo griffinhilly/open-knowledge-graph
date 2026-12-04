@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Egyptian hieroglyphics combined logographic and alphabetic elements, allowing complex expression of both sounds and concepts. Literacy was restricted to scribes and elites, making writing a source of power and social distinction. The Rosetta Stone (196 BCE) preserved hieroglyphic, Demotic, and Greek texts, eventually allowing modern scholars to decipher the system.
 
+## How It's Best Learned
+Repeat a step of the decipherment yourself: compare the cartouches of Ptolemy and Cleopatra and find signs that appear in both names, such as those for p and l, to fix their sound values. Then take a short inscription and label each sign as a logogram, a phonogram or an unpronounced determinative.
+
+## Common Misconceptions
+- Each hieroglyph stands for a whole idea, like a picture. (Many signs stand for sounds, some for whole words, and determinatives mark meaning without being pronounced.)
+- Hieroglyphs record vowels the way the Greek alphabet does. (The sound signs write consonants; modern pronunciations of Egyptian words fill in vowels by convention.)
+- Egyptians used hieroglyphs for all their everyday writing. (Scribes wrote daily documents in cursive hieratic and later demotic; hieroglyphs were mainly for monuments and sacred texts.)
+- Once the Rosetta Stone was found, its Greek text let scholars read hieroglyphs right away. (It took until 1822, with Young's work on cartouches and Champollion's use of Coptic, to crack the system.)
+
 ## Questions
 
 ```yaml

@@ -20,7 +20,16 @@ status: validated
 # Roman Military System and the Legions
 
 ## Core Idea
-The Roman legion was the ancient world's most efficient military organization: professional, hierarchical, heavily disciplined, and tactically flexible. Legions combined heavy infantry (pilum and gladius), engineering expertise, and command structures that allowed commanders to adapt tactics in real time. This military superiority enabled Rome to conquer vast territories and maintain them against diverse enemies. The legion became the symbol of Roman power and remained largely unchanged for centuries.
+The Roman legion was the ancient world's most efficient military organization: increasingly professional, hierarchical, heavily disciplined, and tactically flexible. Legions combined heavy infantry (pilum and gladius), engineering expertise, and command structures that allowed commanders to adapt tactics in real time. This military superiority enabled Rome to conquer vast territories and maintain them against diverse enemies. The legion became the symbol of Roman power and remained central to Roman warfare for centuries, though its organization changed over time.
+
+## How It's Best Learned
+Draw a phalanx as one solid block and a legion as separate maniples with gaps between them. Then play out the same problems on each, such as a flank attack, broken ground or a need for reserves, and see which can respond. Finish by walking through the drilled sequence of pilum volley, advance and gladius work.
+
+## Common Misconceptions
+- Legions won through the personal courage of individual soldiers. (Their edge came from drill, modular units and experienced centurions, so the system worked without relying on heroes.)
+- The pilum was a long-range weapon for thinning enemy ranks. (It was thrown just before contact; its soft shank bent so it could not be thrown back and it dragged down enemy shields.)
+- Rome won its wars mainly by beating enemies in pitched battle. (Fortified camps, sieges and supply lines let legions win by attrition when open battle was unfavorable.)
+- A legion was made up of heavy infantry and nothing else. (Legions had small cavalry contingents and relied on allied or auxiliary troops for most cavalry, archers and light infantry.)
 
 ## Questions
 

@@ -21,7 +21,15 @@ status: validated
 # Ancient Polytheism and Religious Systems
 
 ## Core Idea
-All ancient civilizations were polytheistic, worshipping multiple gods associated with natural forces, human activities, and places. Religious systems provided explanations for natural events, justified social hierarchies, and organized calendrical rituals. Temples served economic, political, and religious functions, accumulating land and wealth while connecting society to the divine.
+Most ancient civilizations were polytheistic, worshipping multiple gods associated with natural forces, human activities, and places. Religious systems provided explanations for natural events, justified social hierarchies, and organized calendrical rituals. Temples served economic, political, and religious functions, accumulating land and wealth while connecting society to the divine.
+
+## How It's Best Learned
+Build a table of three pantheons (Mesopotamian, Egyptian, Greek) with rows for a storm or sky god, a harvest or fertility deity, and a city patron, then add what the main temples owned and managed. Use the table to test the claim that a pantheon maps the forces a community depended on. Finish by explaining one royal decree as both a political and a religious act.
+
+## Common Misconceptions
+- Polytheism was a loose pile of myths with no order. (Pantheons had ranks and assigned domains, often mirroring the royal court, and priests ran rituals on fixed calendars.)
+- Ancient people kept religion separate from politics and the economy. (Kings claimed divine backing, and temples owned land, stored grain and lent goods, so religious and material power ran together.)
+- Conquering empires usually stamped out the gods of the peoples they defeated. (More often they absorbed local gods into their own pantheon or matched them with their own gods, as the Romans did with Greek deities.)
 
 ## Questions
 

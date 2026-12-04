@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 From the 8th to 6th centuries BCE, Greek city-states established colonies throughout the Mediterranean and Black Sea coasts, spreading Greek culture to the Near East, North Africa, and Southern Italy. Colonization was driven by population pressure, factional conflicts, and economic opportunity. These colonies remained independent city-states but maintained cultural ties to their mother-cities, creating a network of Greek identity that transcended any single political entity and laid the groundwork for future Persian conflicts.
 
+## How It's Best Learned
+Read Herodotus's account of how Thera founded Cyrene and sort its details into push factors, pull factors and religious steps such as consulting Delphi. Then plot five colonies with their mother-cities on a map, for example Syracuse from Corinth and Massalia from Phocaea, and note what each site offered that Greece lacked.
+
+## Common Misconceptions
+- Greek colonies were provinces ruled by their mother-cities. (An apoikia was normally an independent polis with its own laws and magistrates; ties to the mother-city were mainly religious and cultural.)
+- A single Greek state planned and directed colonization. (Individual poleis sent out expeditions in response to their own pressures, so the process was decentralized.)
+- Colonists settled on empty land. (Many sites already had local inhabitants, and relations ranged from trade and intermarriage to warfare and displacement.)
+- Archaic colonization and the cities founded after Alexander were the same movement. (Archaic colonies were founded roughly 800–500 BCE by independent poleis; the later foundations came from Macedonian conquest and royal rule.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ From the 8th to 6th centuries BCE, Greek city-states established colonies throug
 - question: "The cultural network created by Greek colonization — shared language, religion, and games — made partial Greek cooperation against Persia possible even without a unified Greek political structure."
   type: true-false
   answer: true
-  explanation: "This is one of the most important consequences of colonization. The Panhellenic institutions — the Olympic games, the Pythian games, the Delphic oracle, the shared Homeric epics — created a sense of Greek identity that transcended any individual polis. When Persia invaded in 490 and 480 BCE, some (not all) Greek cities cooperated in resistance based on this shared cultural identity rather than any pre-existing political alliance. Colonization had distributed that cultural identity across the Mediterranean basin, ensuring that even distant cities like Syracuse in Sicily felt the Persian threat as a threat to Greek civilization rather than just to Aegean cities."
+  explanation: "This is one of the most important consequences of colonization. The Panhellenic institutions — the Olympic games, the Pythian games, the Delphic oracle, the shared Homeric epics — created a sense of Greek identity that transcended any individual polis. When Persia invaded in 490 and 480 BCE, some (not all) Greek cities cooperated in resistance based on this shared cultural identity rather than any pre-existing political alliance. Colonization had distributed that cultural identity across the Mediterranean basin, so the allied Greeks even sent envoys to Syracuse in Sicily to ask for help, though its ruler Gelon did not join them."
 
 - question: "What internal pressures drove Greek city-states to sponsor colonial expeditions, and why was the apoikia typically granted full political independence rather than remaining subject to its mother-city?"
   type: short-answer

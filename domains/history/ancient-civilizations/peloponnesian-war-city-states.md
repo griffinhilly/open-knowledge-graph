@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The Peloponnesian War (431–404 BCE) was a 27-year struggle between Athens (democratic naval power) and Sparta (militaristic land power) that devastated the Greek world. The conflict revealed fundamental incompatibilities between democratic Athens and oligarchic Sparta, and between their competing visions of Greek order. Athens' defeat ended its imperial dominance and demonstrated that no city-state could achieve lasting hegemony—a lesson that eventually enabled Macedonia's conquest of Greece.
 
+## How It's Best Learned
+Read Pericles' war plan in Thucydides with a map of Attica showing Athens, the Long Walls, Piraeus and the Spartan invasion routes. Then build a timeline in three phases (the Archidamian War, the Peace of Nicias and the Sicilian Expedition, and the final naval war) and note for each which side held the sea and who paid for the ships.
+
+## Common Misconceptions
+- The war was mainly a fight over democracy versus oligarchy. (Ideology mattered, but Thucydides traced the war to Spartan fear of growing Athenian power, and both sides backed whatever factions served them.)
+- Sparta won by beating Athens on land. (Athens' decisive losses came in Sicily and at sea; Sparta won after building a fleet with Persian money.)
+- The war was 27 years of continuous fighting. (It had distinct phases, including the Peace of Nicias in 421 BCE, which broke down.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +76,7 @@ The Peloponnesian War (431–404 BCE) was a 27-year struggle between Athens (dem
 
 To understand the Peloponnesian War, you need the two cities you've already studied. **Athens** under Pericles was a democracy that had transformed the Delian League — originally a mutual-defense alliance against Persia — into an Athenian empire, relocating the league's treasury to Athens and using allied tribute to fund the Parthenon and a formidable navy. **Sparta** was a rigidly hierarchical militaristic society whose power rested on a permanent army sustained by the labor of enslaved Helots, and whose foreign policy aimed to prevent any rival from dominating Greece. By 431 BCE, Athenian imperial expansion had alarmed Sparta's allies enough that Sparta felt compelled to act. The Corinthian call to war captured the structural dynamic: Athens was growing; if Sparta waited, the moment for action would pass.
 
-The war divided into recognizable phases. In the first decade (**Archidamian War**, 431–421 BCE), Sparta invaded Attica annually, burning farmland and attempting to provoke a land battle. Pericles' strategy was deliberate avoidance: Athens retreated behind its Long Walls, supplied by sea, and used its navy to raid the Peloponnesian coast. Neither side could deliver a knockout blow. The strategy worked militarily but produced a catastrophe: overcrowding behind the walls enabled the **Plague of Athens** (430–426 BCE, likely typhoid or typhus) to kill perhaps a quarter of the population, including Pericles himself. The **Peace of Nicias** (421 BCE) produced an uneasy truce, but unresolved tensions quickly destabilized it.
+The war divided into recognizable phases. In the first decade (**Archidamian War**, 431–421 BCE), Sparta invaded Attica annually, burning farmland and attempting to provoke a land battle. Pericles' strategy was deliberate avoidance: Athens retreated behind its Long Walls, supplied by sea, and used its navy to raid the Peloponnesian coast. Neither side could deliver a knockout blow. The strategy worked militarily but produced a catastrophe: overcrowding behind the walls enabled the **Plague of Athens** (430–426 BCE; its cause is still debated, with typhoid, typhus and smallpox among the candidates) to kill perhaps a quarter of the population, including Pericles himself. The **Peace of Nicias** (421 BCE) produced an uneasy truce, but unresolved tensions quickly destabilized it.
 
 The decisive turn came with Athens' ruinous **Sicilian Expedition** (415–413 BCE) — the most dramatic strategic miscalculation in ancient history. Alcibiades, a brilliant and reckless Athenian politician, persuaded the assembly to send a massive fleet and army to conquer Sicily and outflank Sparta economically. The enterprise was undermined from the start by domestic political crisis (the mutilation of the Herms on the eve of departure, blamed on Alcibiades, who defected to Sparta rather than face trial), then destroyed in Sicily by a combination of Syracusan resistance and Spartan intervention. Both the fleet and the army were annihilated; Athens lost perhaps 200 ships and 40,000 men. The loss was irreplaceable.
 

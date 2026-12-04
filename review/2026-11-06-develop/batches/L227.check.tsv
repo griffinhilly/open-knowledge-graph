@@ -1,0 +1,93 @@
+domains/history/ancient-civilizations/ancient-polytheism-religious-systems.md	how	3	0	ok
+domains/history/ancient-civilizations/ancient-polytheism-religious-systems.md	mis	6	0	ok
+domains/history/ancient-civilizations/ancient-polytheism-religious-systems.md	old:core	1	1	fixed	"All ancient civilizations were polytheistic" changed to "Most"; ancient Israel is the counterexample (writer flag)
+domains/history/ancient-civilizations/ancient-religions-and-worldviews.md	how	4	1	fixed	"Hammurabi receiving laws from Shamash" is a popular but contested reading of the stele relief (Shamash hands him the rod and ring; the laws are presented as Hammurabi's own); hedged to "Hammurabi shown before Shamash, god of justice, on his law stele"
+domains/history/ancient-civilizations/ancient-religions-and-worldviews.md	mis	8	0	ok
+domains/history/ancient-civilizations/ancient-religions-and-worldviews.md	old:explainer	2	2	fixed	Serapis: Apis was the Egyptian (Memphite) bull cult, not Greek; now "Egyptian Apis bull cult with Greek-style imagery" (writer flag). Same paragraph's "receiving the laws directly from Shamash" hedged to "shows Hammurabi before Shamash, god of justice"
+domains/history/ancient-civilizations/ancient-religions-and-worldviews.md	old:q:1:question	1	1	fixed	stem said the code "opens with Hammurabi receiving the laws from Shamash" (contested; the prologue opens with Anu and Enlil); hedged to the relief of Hammurabi before Shamash
+domains/history/ancient-civilizations/ancient-religions-and-worldviews.md	old:q:4:answer	1	1	fixed	"Legal codes received divine origin (Hammurabi from Shamash)" hedged to divine sanction shown on the stele
+domains/history/ancient-civilizations/ancient-slavery-systems-labor.md	how	6	0	ok
+domains/history/ancient-civilizations/ancient-slavery-systems-labor.md	mis	8	0	ok
+domains/history/ancient-civilizations/ancient-slavery-systems-labor.md	old:q:4:answer	1	1	fixed	model answer listed manumission as a difference from Atlantic slavery; manumission also existed there (common in Brazil and Spanish America); reworded to: both had it, but Roman formal manumission made freed slaves citizens with no racial line marking them afterward (writer flag)
+domains/history/ancient-civilizations/ancient-slavery-systems-labor.md	old:core	1	1	fixed	"Unlike later racial slavery, ancient slavery was not color-based and sometimes allowed for manumission" implied Atlantic slavery had none; split with a semicolon so the contrast covers race only
+domains/history/ancient-civilizations/ancient-world-trade-networks.md	how	3	0	ok
+domains/history/ancient-civilizations/ancient-world-trade-networks.md	mis	8	1	fixed	Buddhism bullet called its spread "a side effect of commerce"; monks spread it deliberately along the same routes; now "carried by monks and merchants, but unevenly"
+domains/history/ancient-civilizations/ancient-world-trade-networks.md	old:explainer	1	1	fixed	Pliny's 100 million sesterces (NH 12.84) is the drain to India, China and Arabia together; India alone is at least 50 million (NH 6.101) (writer flag)
+domains/history/ancient-civilizations/ancient-writing-systems-comparison.md	how	3	0	ok
+domains/history/ancient-civilizations/ancient-writing-systems-comparison.md	mis	8	0	ok
+domains/history/ancient-civilizations/ancient-writing-systems-comparison.md	old:explainer	1	1	fixed	"Classical Athens, with widespread alphabetic literacy": extent is debated (many estimates a minority); hedged to "much broader" than Old Kingdom Egypt (writer flag)
+domains/history/ancient-civilizations/dark-ages-greece-transition.md	how	3	0	ok
+domains/history/ancient-civilizations/dark-ages-greece-transition.md	mis	8	1	fixed	iron bullet stated the tin-shortage explanation as settled; it is a leading but debated hypothesis; hedged to "a leading explanation is"
+domains/history/ancient-civilizations/dark-ages-greece-transition.md	old:core	1	1	fixed	"tribal democracy replaced monarchies" changed to "local chiefs (basileis) replaced palace kings"; Dark Age communities were led by basileis, as the Explainer says (writer flag)
+domains/history/ancient-civilizations/dark-ages-greece-transition.md	old:explainer	1	1	fixed	oikos glossed as "small village community"; oikos means household; reworded to villages made up of households (oikoi) (writer flag)
+domains/history/ancient-civilizations/dark-ages-greece-transition.md	old:q:3:explanation	1	1	fixed	same oikos gloss ("small kin-based villages (oikos)"); now villages of kin-based households (oikoi)
+domains/history/ancient-civilizations/egyptian-pharaonic-divinity.md	mis	8	1	fixed	reliefs bullet implied every relief idealized the king; Amarna-period reliefs of Akhenaten break the strong-youthful standard; added "usually"
+domains/history/ancient-civilizations/egyptian-pharaonic-divinity.md	old:explainer	1	1	fixed	"always idealized in age and physique" changed to "usually" (same Amarna exception)
+domains/history/ancient-civilizations/greek-colonization-expansion.md	how	4	0	ok
+domains/history/ancient-civilizations/greek-colonization-expansion.md	mis	8	1	fixed	"Each apoikia was an independent polis" is an overstated absolute: Corinth sent annual magistrates to Potidaea (Thuc. 1.56); now "normally" independent with ties "mainly" religious and cultural
+domains/history/ancient-civilizations/greek-colonization-expansion.md	old:q:3:explanation	1	1	fixed	said even Syracuse felt the Persian threat as a threat to Greek civilization; per Herodotus 7.153-162 Gelon refused to join; now says the allies sent envoys to Syracuse but Gelon did not join (writer flag)
+domains/history/ancient-civilizations/hammurabi-code-justice-system.md	how	3	0	ok
+domains/history/ancient-civilizations/hammurabi-code-justice-system.md	mis	8	0	ok
+domains/history/ancient-civilizations/hammurabi-code-justice-system.md	old:explainer	3	3	fixed	mushkenum glossed as "freed slave" (it is a lower-ranking free person; exact category debated) (writer flag); stele "nearly 2.5 meters tall" changed to about 2.25 m, the Louvre figure, matching sibling hammurabi-code-law-society (writer flag); relief "Hammurabi receiving the laws from Shamash" hedged as a common but contested reading
+domains/history/ancient-civilizations/hammurabi-code-justice-system.md	old:q:1:explanation	1	1	fixed	same "freed slave (mushkenum)" gloss; now "lower-ranking free person (mushkenum)" (writer flag)
+domains/history/ancient-civilizations/hellenistic-cultural-fusion.md	how	3	0	ok
+domains/history/ancient-civilizations/hellenistic-cultural-fusion.md	mis	8	0	ok
+domains/history/ancient-civilizations/hellenistic-cultural-fusion.md	old:explainer	1	1	fixed	"nous (character)": nous means mind or intellect; the word for character is ethos; term swapped (writer flag)
+domains/history/ancient-civilizations/hieroglyphic-writing-literacy.md	how	2	0	ok
+domains/history/ancient-civilizations/hieroglyphic-writing-literacy.md	mis	8	0	ok
+domains/history/ancient-civilizations/indus-city-planning-standards.md	how	3	0	ok
+domains/history/ancient-civilizations/indus-city-planning-standards.md	mis	8	0	ok
+domains/history/ancient-civilizations/indus-city-planning-standards.md	old:explainer	1	1	fixed	"every excavated house had a latrine or bathroom" changed to "most" (writer flag)
+domains/history/ancient-civilizations/mandate-heaven-political-legitimacy.md	mis	8	0	ok
+domains/history/ancient-civilizations/mesopotamia-cradle-of-civilization.md	how	3	0	ok
+domains/history/ancient-civilizations/mesopotamia-cradle-of-civilization.md	mis	8	0	ok
+domains/history/ancient-civilizations/mesopotamia-cradle-of-civilization.md	old:explainer	1	1	fixed	Gilgamesh called "the world's oldest surviving literary work"; older Sumerian texts survive (Kesh Temple Hymn, Instructions of Shuruppak); now "one of the world's oldest" (writer flag)
+domains/history/ancient-civilizations/mesopotamian-religion-polytheism.md	how	4	0	ok
+domains/history/ancient-civilizations/mesopotamian-religion-polytheism.md	mis	8	1	fixed	statues "fed, washed and clothed each day": meals were daily, but dressing ceremonies were periodic; reworded to daily meals plus washing and clothing
+domains/history/ancient-civilizations/mesopotamian-religion-polytheism.md	old:explainer	1	1	fixed	temples said to be "built in the stepped-pyramid form called ziggurats"; ziggurats were stepped towers in some major temple precincts, not the temples themselves (writer flag)
+domains/history/ancient-civilizations/mesopotamian-religion-polytheism.md	old:q:0:question	1	1	fixed	stem "temples (ziggurats)" equated the two; gloss removed (writer flag)
+domains/history/ancient-civilizations/middle-kingdom-egypt.md	mis	8	0	ok
+domains/history/ancient-civilizations/mycenaean-greece-and-bronze-age.md	how	3	0	ok
+domains/history/ancient-civilizations/mycenaean-greece-and-bronze-age.md	mis	8	0	ok
+domains/history/ancient-civilizations/mycenaean-greece-and-bronze-age.md	old:explainer	2	2	fixed	Pylos listed among Cyclopean-walled citadels (its palace was largely unfortified in its final phase); Akrotiri listed as a Minoan palatial complex (it is a town on Thera with no identified palace); both removed (writer flag)
+domains/history/ancient-civilizations/nile-river-and-egyptian-society.md	mis	8	0	ok
+domains/history/ancient-civilizations/oracle-bones-divination-writing.md	how	2	0	ok
+domains/history/ancient-civilizations/oracle-bones-divination-writing.md	mis	8	0	ok
+domains/history/ancient-civilizations/oracle-bones-divination-writing.md	old:core	1	1	fixed	said questions were inscribed before heating; many specialists (e.g., Keightley) hold inscriptions were usually carved after the cracking; hedged (writer flag)
+domains/history/ancient-civilizations/oracle-bones-divination-writing.md	old:explainer	2	2	fixed	same carve-before-heating claim hedged; "east" graph given only the traditional Shuowen reading (sun behind tree), hedged with the tied-sack reading many paleographers prefer (writer flag)
+domains/history/ancient-civilizations/peloponnesian-war-city-states.md	how	3	0	ok
+domains/history/ancient-civilizations/peloponnesian-war-city-states.md	mis	6	0	ok
+domains/history/ancient-civilizations/peloponnesian-war-city-states.md	old:explainer	1	1	fixed	plague "likely typhoid or typhus" picks a side; cause is unresolved; now lists typhoid, typhus and smallpox as candidates (writer flag)
+domains/history/ancient-civilizations/pharaonic-legitimacy-divine-kingship.md	how	3	0	ok
+domains/history/ancient-civilizations/pharaonic-legitimacy-divine-kingship.md	mis	8	0	ok
+domains/history/ancient-civilizations/pharaonic-legitimacy-divine-kingship.md	old:explainer	1	1	fixed	"Every Egyptian temple depicted the pharaoh presenting ma'at": overstated; Ma'at-offering scenes are common mainly from the New Kingdom on (writer flag)
+domains/history/ancient-civilizations/polis-greek-political-unit.md	how	3	0	ok
+domains/history/ancient-civilizations/polis-greek-political-unit.md	mis	8	0	ok
+domains/history/ancient-civilizations/punic-wars-roman-expansion.md	how	3	0	ok
+domains/history/ancient-civilizations/punic-wars-roman-expansion.md	mis	8	1	fixed	"Rome avoided pitched battle there" overstated: Roman armies still met Hannibal after Cannae (e.g., Herdonea 210 BCE); now "mostly avoided pitched battle with him there"
+domains/history/ancient-civilizations/punic-wars-roman-expansion.md	old:q:3:explanation	1	1	fixed	Sicily said to be governed by proconsuls "rather than the republic's annual magistrates"; from 227 BCE it had an annually elected praetor; reworded (writer flag)
+domains/history/ancient-civilizations/punic-wars-roman-expansion.md	old:explainer	3	3	fixed	Carthage "controlled Sicily" changed to western Sicily (Syracuse stayed independent) (writer flag); provinces governed "with proconsuls rather than annual magistrates" changed to praetors and increasingly promagistrates (writer flag); "refused to ... meet Hannibal in pitched battle again" changed to "largely avoided"
+domains/history/ancient-civilizations/punic-wars-roman-expansion.md	old:q:1:explanation	1	1	fixed	same "refused to meet Hannibal again in pitched battle"; now "largely avoided"
+domains/history/ancient-civilizations/roman-engineering-infrastructure.md	how	3	0	ok
+domains/history/ancient-civilizations/roman-engineering-infrastructure.md	mis	6	0	ok
+domains/history/ancient-civilizations/roman-engineering-infrastructure.md	old:explainer	3	3	fixed	Golden Milestone as the point "from which all distances in the empire were officially measured" (it was largely symbolic; milestones counted from the city gates or local centers); dispatches "up to 75 km per day ... Rome to Alexandria in roughly two weeks" does not add up, clause cut and speed given as about 75 km/day; concrete "hardened ... to extreme compressive strength" (Roman concrete is weaker in compression than modern concrete; notable for durability) (writer flags)
+domains/history/ancient-civilizations/roman-engineering-infrastructure.md	old:q:2:answer	1	1	fixed	Golden Milestone T/F keyed true, but its claim that all imperial distances were measured from it is false; answer set to false (writer flag)
+domains/history/ancient-civilizations/roman-engineering-infrastructure.md	old:q:2:explanation	1	1	fixed	rewritten to match the corrected answer
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	how	3	0	ok
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	mis	6	1	fixed	Hadrian's Wall bullet stated taxing of traffic as fact; customs collection at the Wall is a likely inference, not attested; hedged with "probably"
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	old:explainer	3	3	fixed	"straight routing regardless of terrain" changed to "where terrain allowed"; "The Pont du Gard ... drops only 17 meters over 50 kilometers" conflated the bridge with the whole Nimes aqueduct (published drop figures run about 12-17 m), reworded; aqueduct "construction required the same legionary labor organization" changed to soldiers built some, especially for forts (writer flags)
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	old:q:3:question	1	1	fixed	T/F keyed true asserted legionaries built the Pont du Gard; its builders are not recorded; stem changed to "Roman legionaries built aqueducts as well as roads and forts" (still true) (writer flag)
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	old:q:3:explanation	1	1	fixed	rewritten to match; removed the bridge/aqueduct gradient conflation
+domains/history/ancient-civilizations/roman-military-engineering-infrastructure.md	old:q:2:explanation	1	1	fixed	stated toll revenue at Hadrian's Wall as fact; hedged with "probably" to match the mis fix
+domains/history/ancient-civilizations/roman-military-legions-and-tactics.md	how	3	0	ok
+domains/history/ancient-civilizations/roman-military-legions-and-tactics.md	mis	8	0	ok
+domains/history/ancient-civilizations/roman-military-legions-and-tactics.md	old:core	2	2	fixed	"professional" and "remained largely unchanged for centuries": republican legions were citizen levies, and organization moved from maniple to cohort (the Explainer says so); now "increasingly professional" and "though its organization changed over time" (writer flag)
+domains/history/ancient-civilizations/roman-republic-governmental-structure.md	how	3	0	ok
+domains/history/ancient-civilizations/roman-republic-governmental-structure.md	mis	8	0	ok
+domains/history/ancient-civilizations/roman-republic-governmental-structure.md	old:explainer	1	1	fixed	six-month dictator limit "held for centuries until Julius Caesar broke it": Sulla's dictatorship (82-81 BCE) broke it first (writer flag)
+domains/history/ancient-civilizations/spartan-militarism-and-society.md	how	3	0	ok
+domains/history/ancient-civilizations/spartan-militarism-and-society.md	mis	8	2	fixed	"men lived in messes": messes were dining groups and only men under 30 lived in barracks; reworded. Helot-revolt bullet gave a debated thesis as the whole cause; added "largely"
+domains/history/ancient-civilizations/spartan-militarism-and-society.md	old:explainer	2	2	fixed	"Sparta produced almost no literature, philosophy, or visual art" ignores archaic Sparta (Alcman, Tyrtaeus, Laconian bronzes and pottery), now limited to classical Sparta; 371 BCE (Leuctra) was a Theban victory and the Messenian helots were freed afterward, sentence reworded (writer flags)
+domains/history/ancient-civilizations/taoism-ancient-philosophy.md	mis	8	0	ok
+domains/history/ancient-civilizations/yellow-river-civilization-agriculture.md	how	3	0	ok
+domains/history/ancient-civilizations/yellow-river-civilization-agriculture.md	mis	6	0	ok

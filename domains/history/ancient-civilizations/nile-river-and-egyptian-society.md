@@ -28,6 +28,12 @@ The Nile River's annual flood cycle determined the rhythm of Egyptian life and a
 ## How It's Best Learned
 Compare geographic constraints of the Nile valley with those of Mesopotamia and the Indus to understand how environment shapes civilization. Study Egyptian irrigation technology and administrative records to see how the state managed agriculture.
 
+## Common Misconceptions
+- The Nile flood reached the same height every year. (It came in the same season, but its height varied; a low flood meant poor harvests, which is why officials measured it with Nilometers.)
+- The flood came from rain falling in Egypt. (The water came from summer rains in the Ethiopian highlands far upstream; Egypt itself gets very little rain.)
+- Egyptian farmers needed no water management because the flood did the work. (They built basin systems with earthen banks to hold floodwater on the fields longer.)
+- Egypt's deserts made it impossible to invade or divide. (Geography favored unity and defense, but Egypt split apart in the Intermediate Periods, and Hyksos, Assyrian and Persian rulers took control of all or part of it.)
+
 ## Questions
 
 ```yaml

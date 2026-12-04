@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Mycenaean civilization (c. 1600–1100 BCE) was mainland Greece's first advanced society, heavily influenced by and eventually dominating Minoan Crete. Mycenaean palaces were fortified, militaristic centers (unlike Minoan), ruled by warrior-kings. Evidence from Linear B tablets reveals a bureaucratic palace economy and social hierarchy. The Trojan War, immortalized in Homer's epics, likely reflects Mycenaean warfare. Mycenaean collapse around 1100 BCE, possibly due to invasions and climate change, led to Greece's Dark Ages.
 
+## How It's Best Learned
+Put site plans of Knossos and of Mycenae or Tiryns side by side and mark walls, gates, storerooms and courtyards. Then read a few translated Linear B tablets listing rations, livestock or bronze, and reconstruct who the palace fed, who worked for it and what it collected. Compare that economy with what Homer's poems describe.
+
+## Common Misconceptions
+- Linear B is still undeciphered. (Michael Ventris deciphered it in 1952 as an early form of Greek; the undeciphered script is the Minoan Linear A.)
+- Mycenaean palaces were open centers like those on Crete. (Major Mycenaean citadels such as Mycenae and Tiryns had massive Cyclopean walls and guarded gates.)
+- Homer's epics give an accurate picture of Mycenaean society. (The poems took shape centuries after the palaces fell and mix older memories with later customs; they do not describe the palace scribes and inventories seen in Linear B.)
+- Classical Greece grew directly out of Mycenaean palace society. (The palaces and their writing vanished in the collapse, and the polis developed after the Dark Ages.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +75,7 @@ Mycenaean civilization (c. 1600–1100 BCE) was mainland Greece's first advanced
 
 ## Explainer
 
-From Minoan civilization, you know that Bronze Age Crete developed a sophisticated maritime culture centered on unfortified palatial complexes — Knossos, Phaistos, Akrotiri — that served as economic redistribution hubs without obvious militarization. The Minoans wrote in **Linear A**, still undeciphered, and their art emphasizes flowing natural forms, athletic ritual, and maritime imagery. **Mycenaean Greece** emerges partly *from* this Minoan foundation — the mainland Greeks absorbed Minoan artistic conventions, trade networks, and administrative practices — but then developed in a strikingly different direction. Where Minoan palaces were open and unfortified, Mycenaean citadels at Mycenae, Tiryns, and Pylos are defined by massive **Cyclopean walls** (named by later Greeks who assumed only Cyclopes could have moved such stones) and heavily defended entrances. This architectural difference is a material record of a different social order.
+From Minoan civilization, you know that Bronze Age Crete developed a sophisticated maritime culture centered on unfortified palatial complexes such as Knossos and Phaistos that served as economic redistribution hubs without obvious militarization. The Minoans wrote in **Linear A**, still undeciphered, and their art emphasizes flowing natural forms, athletic ritual, and maritime imagery. **Mycenaean Greece** emerges partly *from* this Minoan foundation — the mainland Greeks absorbed Minoan artistic conventions, trade networks, and administrative practices — but then developed in a strikingly different direction. Where Minoan palaces were open and unfortified, Mycenaean citadels such as Mycenae and Tiryns are defined by massive **Cyclopean walls** (named by later Greeks who assumed only Cyclopes could have moved such stones) and heavily defended entrances. This architectural difference is a material record of a different social order.
 
 The best direct evidence for Mycenaean society comes from **Linear B tablets** — clay records fired accidentally in the destruction of palace archives, preserving what were mundane administrative documents. Linear B was deciphered by Michael Ventris in 1952 and proved to be an early form of Greek — the oldest attested Greek writing. The tablets record palace inventories: quantities of grain, livestock, bronze, cloth, and labor allocated across a territory controlled by the palace. They document the **wanax** (king), subordinate officials, landholdings, and specialized craft workers. What emerges is a **palace-centered redistributive economy** similar to other Bronze Age polities — the palace collected taxes in goods and labor, stored them centrally, and distributed rations to palace-dependent workers. This is not a market economy or a simple tribute system; it is a managed administrative economy in which the palace is the organizing institution of production.
 

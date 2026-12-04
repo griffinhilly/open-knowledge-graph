@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Chinese civilization developed along the Yellow River, where early peoples cultivated millet and later rice. The river's unpredictable floods and droughts required adaptive agricultural techniques. Early dynasties (Shang, Zhou) emerged in the Yellow River valley, with rulers claiming legitimacy through successful harvests and their relationship to heaven.
 
+## How It's Best Learned
+Put a map of the loess plateau beside one of the North China Plain and trace how the river carries yellow silt downstream, building up its bed until floods break out and change its course. Then make a table comparing the Yellow River and the Nile on flood timing, predictability and main crop, and predict the demands each placed on rulers.
+
+## Common Misconceptions
+- Early Chinese farming was based on rice. (In the Yellow River basin the first staple was millet, which tolerates dry loess soils; rice suited the wetter south.)
+- The Yellow River was a steady, helpful river like the Nile. (Its floods and course changes made it so destructive that it was called "China's Sorrow.")
+- Chinese civilization began in one place, the Yellow River valley. (Other Neolithic cultures, including rice farmers in the Yangtze valley, developed in parallel; the Yellow River valley became the core of the Shang and Zhou states.)
+
 ## Questions
 
 ```yaml

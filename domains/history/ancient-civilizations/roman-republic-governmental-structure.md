@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The Roman Republic (509-27 BCE) developed a complex system with consuls (chief executives), Senate (advisory body of aristocrats), and assemblies of citizens. This system aimed to balance power and prevent tyranny through checks and balances. The Republic expanded through military conquest while maintaining oligarchic control by aristocratic families.
 
+## How It's Best Learned
+Draw a chart with three boxes, the magistrates, the Senate and the assemblies, and arrows labeled elects, advises, passes laws and vetoes. Then trace one decision through it, such as a proposal to declare war moving from a consul to the Senate to the Centuriate Assembly, and mark where a tribune could block it.
+
+## Common Misconceptions
+- The Senate made Rome's laws. (Laws were passed by the assemblies; the Senate advised magistrates and steered finance and foreign affairs through its influence.)
+- Every citizen's vote counted equally in the assemblies. (Votes were counted by groups; in the Centuriate Assembly the wealthiest groups voted first and held a large share of the units, so decisions were often reached before the poorest citizens voted.)
+- A Roman dictator was a tyrant. (Dictator was a legal emergency office with a six-month limit until the late republic.)
+- Patricians were the rich and plebeians the poor. (They were hereditary orders; by the later republic many plebeian families were wealthy and held the consulship.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +57,7 @@ The Roman Republic (509-27 BCE) developed a complex system with consuls (chief e
 
 To understand the Roman Republic's government, it helps to start with the problem it was designed to solve. In 509 BCE, the Romans overthrew their last king, Tarquinius Superbus, and the trauma of monarchy shaped everything that followed. The central obsession of Roman republican government was preventing any one person from accumulating enough power to become a tyrant. Every major institution was designed with this principle in mind.
 
-The executive branch consisted of elected magistrates arranged in a hierarchy called the *cursus honorum* (course of honors). At the top were two consuls, who served for just one year and could veto each other. Below them were praetors (who handled judicial matters), aediles (public works and games), and quaestors (financial officers). The key design features were *collegiality* (multiple people sharing each office), *annuality* (one-year terms with no immediate re-election), and *accountability* (magistrates could be prosecuted after leaving office). In emergencies, the Republic could appoint a dictator with absolute power — but only for six months, a limit that held for centuries until Julius Caesar broke it.
+The executive branch consisted of elected magistrates arranged in a hierarchy called the *cursus honorum* (course of honors). At the top were two consuls, who served for just one year and could veto each other. Below them were praetors (who handled judicial matters), aediles (public works and games), and quaestors (financial officers). The key design features were *collegiality* (multiple people sharing each office), *annuality* (one-year terms with no immediate re-election), and *accountability* (magistrates could be prosecuted after leaving office). In emergencies, the Republic could appoint a dictator with absolute power — but only for six months, a limit that held for centuries until Sulla and then Julius Caesar broke it.
 
 The Senate was the Republic's most powerful institution, yet its authority was largely informal. Composed of former magistrates — overwhelmingly from aristocratic families — the Senate controlled state finances, directed foreign policy, assigned military commands, and advised magistrates. Its decrees were technically non-binding, but ignoring the Senate was politically dangerous. Think of it as a body whose power came from collective prestige and institutional continuity rather than constitutional mandate.
 

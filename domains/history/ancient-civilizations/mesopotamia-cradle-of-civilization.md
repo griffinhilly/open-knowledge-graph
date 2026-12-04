@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Mesopotamia, the region between the Tigris and Euphrates rivers, was home to humanity's first cities and complex civilizations. The periodic flooding of these rivers provided fertile soil but required coordinated irrigation systems, which drove urbanization and social organization. Mesopotamian innovations—writing, law codes, organized religion, and bureaucracy—became models for later civilizations.
 
+## How It's Best Learned
+Fill a comparison table for the Tigris–Euphrates and the Nile with rows for flood predictability, terrain and natural defenses, and predict what institutions each river would demand. Then look at an early Uruk-period tablet and pick out the number signs and the signs for goods, to see that writing began as accounting.
+
+## Common Misconceptions
+- Mesopotamia was one country with one government. (It was a region that held many rival city-states and was later ruled in turn by Akkadian, Babylonian, Assyrian and other powers.)
+- The Tigris and Euphrates flooded on a regular schedule, like the Nile. (Their floods were irregular and sometimes destructive, so farming depended on canals and levees built by organized labor.)
+- Writing was invented to record myths and history. (The earliest tablets are accounts of grain, livestock and labor; literary texts came later.)
+- Each new conqueror wiped out the culture before it. (Conquerors absorbed Sumerian and Akkadian religion, administration and literature and passed them on.)
+
 ## Questions
 
 ```yaml
@@ -75,4 +84,4 @@ The rivers were simultaneously essential and treacherous. Unlike the Nile's rela
 
 The political organization of Mesopotamian cities evolved over millennia, from temple-centered city-states in the Sumerian period, through the first empire under **Sargon of Akkad** (c. 2334 BCE), to the centralizing legal projects of the Old Babylonian period. **Hammurabi's law code** (c. 1754 BCE) is the most famous example: not the first law code in Mesopotamia (earlier examples exist), but the most complete surviving one. The code's 282 provisions cover commerce, property, family law, and physical harm, with punishments calibrated by social status. Its existence reveals that Mesopotamian civilization had developed the concept that a king's authority derived partly from providing predictable, publicly known legal rules—an idea that would echo through every subsequent legal tradition.
 
-Mesopotamia's open geography shaped it in ways that contrasted sharply with Egypt's relative isolation. The flat, fertile plains between the rivers were easily traversed and repeatedly conquered: Sumerians, Akkadians, Gutians, Ur III dynasty, Amorites, Babylonians, Kassites, Assyrians, Neo-Babylonians, Persians—the list of succeeding powers is long. This political turbulence did not erase Mesopotamian culture but instead disseminated it: each conquering group absorbed and adapted Sumerian/Akkadian religious, administrative, and literary traditions. The **Epic of Gilgamesh**, the world's oldest surviving literary work, traveled from Sumerian originals through Akkadian translation to reach copies across the ancient Near East. The instability that makes Mesopotamian political history complex to memorize was also the engine of its cultural influence—it was a crossroads civilization, permanently contested and permanently transmitting.
+Mesopotamia's open geography shaped it in ways that contrasted sharply with Egypt's relative isolation. The flat, fertile plains between the rivers were easily traversed and repeatedly conquered: Sumerians, Akkadians, Gutians, Ur III dynasty, Amorites, Babylonians, Kassites, Assyrians, Neo-Babylonians, Persians—the list of succeeding powers is long. This political turbulence did not erase Mesopotamian culture but instead disseminated it: each conquering group absorbed and adapted Sumerian/Akkadian religious, administrative, and literary traditions. The **Epic of Gilgamesh**, one of the world's oldest surviving literary works, traveled from Sumerian originals through Akkadian translation to reach copies across the ancient Near East. The instability that makes Mesopotamian political history complex to memorize was also the engine of its cultural influence—it was a crossroads civilization, permanently contested and permanently transmitting.

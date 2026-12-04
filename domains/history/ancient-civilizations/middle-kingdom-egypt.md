@@ -25,6 +25,12 @@ After a period of regional fragmentation (the First Intermediate Period), the Mi
 ## How It's Best Learned
 Read translations of Middle Kingdom literature (e.g., 'The Tale of Sinuhe') to understand the period's intellectual sophistication. Compare its cultural output to the Old Kingdom and New Kingdom to see how political stability enabled artistic flourishing.
 
+## Common Misconceptions
+- The Middle Kingdom restored the Old Kingdom unchanged. (Kings added a new image of themselves as shepherds responsible for their people, and the administration was reorganized.)
+- Middle Kingdom kings stopped building pyramids. (Many 12th Dynasty kings still built pyramids, though smaller ones, often with mud-brick cores.)
+- The First Intermediate Period was caused by foreign invasion. (The Old Kingdom's breakdown was mostly internal, involving powerful provincial governors and administrative failure; the Hyksos arrived much later.)
+- Egyptian literature consisted of religious spells and royal propaganda. (Middle Kingdom works such as the Tale of Sinuhe and the Eloquent Peasant explore exile, justice and personal feeling.)
+
 ## Questions
 
 ```yaml

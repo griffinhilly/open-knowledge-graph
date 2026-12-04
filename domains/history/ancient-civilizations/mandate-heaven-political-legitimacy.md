@@ -25,6 +25,12 @@ The Mandate of Heaven was a concept justifying rule: a virtuous ruler received h
 ## How It's Best Learned
 Examine records of three different dynasty transitions and identify how the Mandate of Heaven concept was invoked to explain each change.
 
+## Common Misconceptions
+- Because the Mandate could only be confirmed after a ruler fell, it had no force during a reign. (Floods, droughts and eclipses could be read as warnings while a ruler held power, giving officials grounds to criticize him.)
+- The Mandate of Heaven gave the people a right to choose their rulers. (It rested on Heaven's approval, not popular consent; the people's welfare was treated as evidence of Heaven's judgment.)
+- Heaven's favor went to the strongest ruler. (In theory it went to the virtuous one; military success was read after the fact as a sign of virtue, which is why victors portrayed the last ruler of the old dynasty as a tyrant.)
+- The idea faded once the Zhou dynasty ended. (Later dynasties kept using it to explain their own rise and their predecessors' fall.)
+
 ## Questions
 
 ```yaml
