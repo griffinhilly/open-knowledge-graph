@@ -20,6 +20,8 @@ prerequisites:
   type: soft
 - id: voltaire-enlightenment-religious-critique
   type: soft
+- id: rousseau-general-will-social-contract
+  type: soft
 builds-toward:
 - haitian-revolution
 tags:

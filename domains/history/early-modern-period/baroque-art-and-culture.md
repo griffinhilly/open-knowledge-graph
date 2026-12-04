@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: linear-perspective-mathematics-art
   type: soft
-builds-toward:
-- cultural-history-approach
+builds-toward: []
 tags:
 - art
 - culture

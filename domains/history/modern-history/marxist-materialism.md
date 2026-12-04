@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: marxism-and-socialism
   type: hard
+- id: utopian-socialism
+  type: soft
 builds-toward:
 - communist-state-dictatorship
 tags:

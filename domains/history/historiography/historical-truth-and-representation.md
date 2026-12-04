@@ -11,9 +11,7 @@ prerequisites:
 - id: postmodern-historiography
   type: soft
 builds-toward:
-- postmodern-historiography
 - historical-narrative-theory
-- hayden-white-linguistic-turn
 tags:
 - truth
 - representation

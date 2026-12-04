@@ -18,6 +18,8 @@ prerequisites:
   type: soft
 - id: pilgrimage-and-devotion
   type: soft
+- id: rise-of-islam
+  type: soft
 builds-toward:
 - medieval-trade-revival
 - mongol-empire

@@ -12,9 +12,7 @@ prerequisites:
   type: soft
 - id: historical-truth-and-representation
   type: soft
-builds-toward:
-- hayden-white-linguistic-turn
-- postmodern-historiography
+builds-toward: []
 tags:
 - narrative
 - authority

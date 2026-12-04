@@ -11,7 +11,6 @@ prerequisites:
 - id: historical-methodology-systems
   type: soft
 builds-toward:
-- digital-history-theory
 - quantitative-history-methods
 tags:
 - computational

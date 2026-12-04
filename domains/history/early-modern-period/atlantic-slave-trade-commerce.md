@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: joint-stock-corporations-trade
   type: soft
-builds-toward:
-- atlantic-racialized-slavery
+builds-toward: []
 tags:
 - slavery
 - atlantic-trade

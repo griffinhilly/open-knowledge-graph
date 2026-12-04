@@ -6,6 +6,8 @@ course: modern-history
 prerequisites:
 - id: enlightenment-origins
   type: hard
+- id: newtonian-synthesis-physics
+  type: soft
 builds-toward:
 - industrial-mechanization-factories
 - nationalism-political-ideology

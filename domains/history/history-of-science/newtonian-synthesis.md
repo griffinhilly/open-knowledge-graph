@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: cartesian-rationalism-method
   type: soft
+- id: copernican-revolution
+  type: soft
 
 builds-toward:
 - enlightenment-science

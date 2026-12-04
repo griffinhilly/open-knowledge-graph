@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: medieval-church-power
   type: soft
-builds-toward:
-- early-modern-witchcraft-persecutions
+builds-toward: []
 tags:
 - jewish
 - persecution

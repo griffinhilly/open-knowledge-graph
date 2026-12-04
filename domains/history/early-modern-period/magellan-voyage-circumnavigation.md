@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - columbian-exchange
-- global-history-approach
 tags:
 - exploration
 - circumnavigation

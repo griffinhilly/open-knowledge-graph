@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - historical-narrative-theory
-- postmodern-historiography
 tags:
 - truth
 - epistemology

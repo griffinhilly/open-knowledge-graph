@@ -9,7 +9,6 @@ prerequisites:
 - id: oral-history-theory
   type: soft
 builds-toward:
-- oral-history-theory
 - postcolonial-research-methods
 tags:
 - indigenous

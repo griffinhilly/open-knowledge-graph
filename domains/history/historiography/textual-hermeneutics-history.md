@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: quentin-skinner-contextualism
   type: soft
-builds-toward:
-  - intellectual-history-cambridge
+builds-toward: []
 tags:
 - hermeneutics
 - interpretation

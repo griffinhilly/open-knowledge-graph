@@ -11,7 +11,6 @@ prerequisites:
 
 builds-toward:
 - big-science-paradigm
-- computing-revolution-turing-von-neumann
 tags:
 - history
 - History Of Science

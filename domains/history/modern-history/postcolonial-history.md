@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: memory-and-commemoration
   type: soft
+- id: imperialism-and-colonialism
+  type: soft
 tags:
 - postcolonialism
 - historiography

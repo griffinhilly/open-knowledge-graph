@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: trench-warfare-static-war
   type: hard
-builds-toward:
-- world-war-ii-origins
+builds-toward: []
 tags:
 - military-strategy
 - technology

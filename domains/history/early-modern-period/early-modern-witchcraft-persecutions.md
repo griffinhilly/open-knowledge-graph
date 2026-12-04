@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: medieval-inquisition-religious-enforcement
   type: soft
-builds-toward:
-- gender-history
+builds-toward: []
 tags:
 - persecution
 - gender

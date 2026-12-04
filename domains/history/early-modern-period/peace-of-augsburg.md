@@ -8,8 +8,6 @@ prerequisites:
   type: hard
 - id: religious-wars-europe
   type: soft
-- id: edict-of-nantes
-  type: soft
 builds-toward:
 - edict-of-nantes
 tags:

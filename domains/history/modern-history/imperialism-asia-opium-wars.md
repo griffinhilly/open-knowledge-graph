@@ -6,8 +6,7 @@ course: modern-history
 prerequisites:
 - id: imperialism-european-expansion-africa
   type: hard
-builds-toward:
-- cold-war-bipolar-conflict
+builds-toward: []
 tags:
 - imperialism
 - asia

@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: rousseau-general-will-social-contract
   type: soft
+- id: thomas-hobbes-social-contract
+  type: soft
 builds-toward:
 - american-revolution
 - french-revolution-origins

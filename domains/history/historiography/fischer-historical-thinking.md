@@ -9,7 +9,6 @@ prerequisites:
 - id: historical-argument-structure
   type: soft
 builds-toward:
-- historical-argument-structure
 - historical-methodology-systems
 tags:
 - fischer

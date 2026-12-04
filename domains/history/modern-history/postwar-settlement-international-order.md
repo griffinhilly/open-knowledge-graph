@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - fascism-and-authoritarianism-rise
 - cold-war-bipolar-conflict
-- nuclear-weapons-and-deterrence
 tags:
 - post-wwi
 - versailles

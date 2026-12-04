@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: slave-rebellion-resistance-caribbean
   type: soft
+- id: american-revolution
+  type: soft
 tags:
 - Haiti
 - Saint-Domingue

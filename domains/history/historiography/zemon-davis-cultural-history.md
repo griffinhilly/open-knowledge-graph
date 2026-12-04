@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - cultural-history-approach
-- intellectual-history-cambridge
 - carlo-ginzburg-microhistory
 tags:
 - davis

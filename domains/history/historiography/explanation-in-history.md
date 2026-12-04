@@ -9,7 +9,6 @@ prerequisites:
 - id: historical-explanation-narrative
   type: soft
 builds-toward:
-- historical-causation-theory
 - comparative-historical-research
 tags:
 - explanation

@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: newton-laws-motion-gravity
   type: soft
+- id: copernican-heliocentric-cosmology
+  type: soft
 builds-toward:
 - enlightenment-reason-and-scientific-thought
 tags:

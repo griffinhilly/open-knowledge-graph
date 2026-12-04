@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: holocaust
   type: hard
-builds-toward:
-- nuclear-weapons-and-deterrence
+builds-toward: []
 tags:
 - holocaust
 - genocide

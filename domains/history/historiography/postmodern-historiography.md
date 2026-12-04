@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: linguistic-turn-historiography
   type: hard
+- id: objectivity-and-perspective
+  type: soft
 tags:
 - postmodern
 - theory

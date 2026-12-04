@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: comparative-historical-research
   type: soft
-builds-toward:
-- postcolonial-historiography
+builds-toward: []
 tags:
 - connected histories
 - entanglement

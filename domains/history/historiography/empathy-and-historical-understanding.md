@@ -9,7 +9,6 @@ prerequisites:
 - id: historical-interpretation-method
   type: soft
 builds-toward:
-- historical-interpretation-method
 - textual-hermeneutics-history
 tags:
 - empathy

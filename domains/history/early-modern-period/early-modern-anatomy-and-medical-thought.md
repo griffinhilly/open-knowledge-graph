@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: medieval-monasticism-communities
   type: soft
-builds-toward:
-- scientific-revolution
+builds-toward: []
 tags:
 - medicine
 - science

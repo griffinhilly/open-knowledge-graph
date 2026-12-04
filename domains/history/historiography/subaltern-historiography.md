@@ -17,8 +17,7 @@ prerequisites:
 - id: postcolonial-research-methods
   type: soft
 builds-toward:
-  - postcolonial-historiography
-  - indigenous-historiography
+- indigenous-historiography
 tags:
 - subaltern
 - postcolonial
