@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A strongly connected component (SCC) is a maximal subgraph where every vertex reaches every other vertex. Kosaraju's algorithm: DFS forward, DFS backward on transpose in reverse finish order. Tarjan's: single DFS with a stack, outputs SCCs on the fly. Both run in O(V + E).
 
+## How It's Best Learned
+Draw a directed graph of eight vertices with three SCCs, a 3-cycle, a 4-cycle and a lone vertex, linked in a chain: 3-cycle → 4-cycle → lone vertex. Run Kosaraju's by hand: record finish times, reverse every edge, and start the second pass from the largest finish time, circling each tree it builds. Then collapse each SCC to one node and confirm the result is a DAG.
+
+## Common Misconceptions
+- Two vertices joined by a directed path belong to the same SCC. (They share an SCC only if each can reach the other; a path in one direction is not enough.)
+- A vertex that lies on no cycle belongs to no SCC. (Every vertex belongs to exactly one SCC; a vertex on no cycle forms an SCC by itself.)
+- Kosaraju's second pass could run on the original graph in the same order. (On the original graph, a search from the highest finish time can run into other SCCs; reversing the edges turns that source component into a sink, so the search stays inside it.)
+- Tarjan's algorithm pops an SCC each time it finishes a vertex. (It pops one only when a finished vertex's low-link equals its own discovery index, which marks the root of an SCC; other vertices stay on the stack.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ A strongly connected component (SCC) is a maximal subgraph where every vertex re
   answer: true
   explanation: "By definition, an SCC is a maximal set of vertices where every vertex can reach every other vertex. If the entire graph is a single SCC, then for any two vertices u and v, there are directed paths from u to v and from v to u. The 'maximal' qualifier just means no additional vertices can be added — here there are none to add. A graph with exactly one SCC is called a strongly connected graph."
 
-- question: "Reversing most edges in a strongly connected graph produces a graph that is no longer strongly connected."
+- question: "Reversing every edge in a strongly connected graph produces a graph that is no longer strongly connected."
   type: true-false
   answer: false
   explanation: "The transpose (edge-reversal) of a strongly connected graph is still strongly connected. If there is a directed path u → ... → v in the original, there is a directed path v → ... → u in the transpose (traverse the reversed edges in reverse order). Since the original has directed paths in both directions between every pair of vertices, so does its transpose. This property is precisely what Kosaraju's algorithm exploits: SCCs are preserved under edge reversal, but cross-component edges change direction, turning sources into sinks."
@@ -69,4 +78,4 @@ From your work with DFS applications, you know that depth-first search reveals s
 
 **Tarjan's algorithm** accomplishes the same decomposition in a single DFS pass using a cleverly maintained stack. Each vertex is assigned a **discovery index** (when it was first visited) and a **low-link value** (the smallest discovery index reachable from it through the DFS subtree and back edges). As DFS explores, vertices are pushed onto a stack. When DFS finishes a vertex and its low-link value equals its own discovery index, that vertex is the **root** of an SCC — pop everything from the stack down to and including that vertex, and you have the complete SCC. The low-link value propagates upward through the DFS: if a descendant can reach back to an ancestor, the ancestor's low-link is updated, and the SCC won't be popped until the true root is finished.
 
-Both algorithms run in O(V + E) — linear in the size of the graph. Kosaraju's is often easier to understand and implement (two standard DFS passes), while Tarjan's is more elegant (single pass, no transpose construction) and can be preferred when memory or implementation simplicity matters. The SCC decomposition itself has wide applications: in a dependency graph, SCCs represent circular dependencies; in a web graph, they identify clusters of mutually linked pages; and condensing the graph to its **DAG of SCCs** enables efficient reachability queries using topological ordering.
+Both algorithms run in O(V + E) — linear in the size of the graph. Kosaraju's is often easier to understand and implement (two standard DFS passes), while Tarjan's is more elegant (single pass, no transpose construction) and can be preferred when memory matters. The SCC decomposition itself has wide applications: in a dependency graph, SCCs represent circular dependencies; in a web graph, they identify clusters of mutually linked pages; and condensing the graph to its **DAG of SCCs** enables efficient reachability queries using topological ordering.

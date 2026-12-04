@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Backtracking is a depth-first search strategy that explores solution space, undoing (backtracking) when a partial solution violates constraints. It's used to solve constraint satisfaction problems like N-Queens, Sudoku, and graph coloring by building solutions incrementally.
 
+## How It's Best Learned
+Solve 4-Queens by hand first: place one queen per row, try columns left to right, and draw the search tree, crossing out each branch at its first conflict. Every branch with the first queen in column 1 dies, and the first solution puts the queens in columns 2, 4, 1, 3. Then code the recursion with explicit choose, explore and undo steps, and check that it reproduces your hand trace.
+
+## Common Misconceptions
+- Backtracking is brute force under another name. (Brute force builds every complete assignment and then tests it; backtracking tests each partial assignment and drops it, with all its extensions, at the first violated constraint.)
+- At a dead end, the search starts over from the first variable. (Standard backtracking undoes only the most recent decision and tries that variable's next value; earlier choices stay until their own options run out.)
+- The order in which variables are assigned does not matter, because the same solutions exist either way. (The solutions are the same, but the order decides how early failures surface; assigning the most constrained variable first often shrinks the search tree sharply.)
+- Pruning makes backtracking run in polynomial time. (Pruning and heuristics often help a great deal in practice, but the worst case for general constraint satisfaction problems stays exponential.)
+
 ## Questions
 
 ```yaml

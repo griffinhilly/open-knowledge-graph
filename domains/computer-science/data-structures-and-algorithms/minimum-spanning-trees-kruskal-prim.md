@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 An MST connects all vertices with minimum total edge weight. Kruskal's uses union-find to add edges in sorted order, stopping at V-1 edges; Prim's grows the tree by always adding the cheapest edge leaving the current tree. Both run in O((V + E) log V) with efficient data structures.
 
+## How It's Best Learned
+Use one connected weighted graph of about six vertices and run both algorithms on it by hand. For Kruskal's, list the edges in sorted order and track the union-find components as you accept or skip each edge. For Prim's, shade the growing tree and circle the cheapest edge leaving it at each step. Check that both trees have the same total weight, even if they chose different edges.
+
+## Common Misconceptions
+- The MST contains the shortest path between any two vertices. (It minimizes the total weight of the whole tree; the tree path between two vertices can be much longer than their shortest path in the graph.)
+- A graph has exactly one minimum spanning tree. (When edge weights tie, several different trees can share the minimum total weight; the MST is unique when all edge weights are distinct.)
+- Kruskal's algorithm grows a single connected tree. (It grows a forest: accepted edges can sit in separate pieces that merge later. Prim's is the algorithm that keeps one connected tree at every step.)
+- Negative edge weights break Kruskal's and Prim's, as they break Dijkstra's. (Both algorithms rely on comparing edge weights, so negative weights cause no problem.)
+
 ## Questions
 
 ```yaml

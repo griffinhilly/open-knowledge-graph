@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Adjacency lists use O(V + E) space, fast for sparse graphs; adjacency matrices use O(V²) space, fast for edge lookups. Dense graphs (E ≈ V²) favor matrices; sparse graphs (E ≪ V²) favor lists. Representation choice affects algorithm complexity.
 
+## How It's Best Learned
+Draw a small undirected graph with 5 vertices and 6 edges, and build both representations side by side. Answer the same two questions with each: does edge (2, 4) exist, and what are vertex 2's neighbors? Count the cells or list entries you read. Then compare storage for 1,000 vertices and 3,000 edges: one million matrix cells against 1,000 list heads plus 6,000 neighbor entries.
+
+## Common Misconceptions
+- An adjacency matrix is faster for every graph algorithm because edge lookup is O(1). (Listing one vertex's neighbors costs O(V) in a matrix, so a full BFS or DFS costs O(V²) even when the graph has few edges.)
+- An undirected graph's adjacency list stores each edge once. (Edge (u, v) appears in u's list and again in v's list, so the lists hold 2E entries.)
+- In a weighted adjacency matrix, a 0 entry means "no edge." (If 0 is a legal weight, a 0 entry cannot tell a missing edge from an edge of weight 0; implementations often mark missing edges with infinity or a separate flag.)
+
 ## Questions
 
 ```yaml

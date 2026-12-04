@@ -30,6 +30,12 @@ A queue is a FIFO (First-In-First-Out) data structure supporting enqueue (insert
 ## How It's Best Learned
 Implement both array and linked-list queues. Trace enqueue and dequeue operations step-by-step. For circular arrays, understand modular arithmetic (index = (index + 1) % capacity). Compare performance and memory usage.
 
+## Common Misconceptions
+- A circular queue is full once rear reaches the last index. (If earlier dequeues freed slots at the front, rear wraps to index 0 through (rear + 1) % capacity and keeps filling.)
+- Dequeue has to shift the remaining elements toward index 0. (In a circular array, dequeue reads the value at front and advances front with wrap-around; no element moves, and a later enqueue reuses the slot.)
+- front == rear means the queue is empty. (Without a count, a wasted slot or a flag, the same test can also match a full queue, so the two states cannot be told apart.)
+- A linked-list queue needs only a head pointer. (With only a head pointer, each enqueue must walk the list to find the end, which costs O(n); a tail pointer makes enqueue O(1).)
+
 ## Questions
 
 ```yaml
@@ -37,7 +43,7 @@ Implement both array and linked-list queues. Trace enqueue and dequeue operation
   type: multiple-choice
   options:
     - "O(n) per dequeue due to shifting, where n is the current queue size — even if the queue is small, each shift still occurs"
-    - "O(1) per operation because the queue size stays bounded by 5"
+    - "O(1) per dequeue, because removing the front element never touches the other elements"
     - "O(log n) because the array shrinks as elements are removed"
     - "O(n) per enqueue only; dequeue is always O(1)"
   answer: 0

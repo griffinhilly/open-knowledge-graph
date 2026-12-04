@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Counting sort achieves O(n + k) time for keys in [0, k-1] by counting occurrences and rebuilding. Radix sort applies counting sort to each digit, sorting in O(d(n + b)) time for d digits and base b. Both break the comparison lower bound by exploiting key structure.
 
+## How It's Best Learned
+Sort [3, 1, 4, 1, 5] with counting sort by hand, then redo it with the prefix-sum version that scans the input from right to left and places each element at its counted position, which keeps equal keys in their original order. Next, radix-sort [170, 45, 75, 90, 802, 24, 2, 66] by ones, tens and hundreds digits, writing the list after each pass.
+
+## Common Misconceptions
+- Linear-time sorting disproves the Ω(n log n) lower bound. (The bound covers comparison sorts only; counting and radix sort use key values directly, so the bound does not apply to them.)
+- Counting sort is linear for any list of integers. (Its cost is O(n + k), so when the key range k is far larger than n, the count array dominates both time and memory.)
+- Any sorting method can serve as radix sort's per-digit pass. (Each pass must be stable, or it scrambles the order that earlier passes set up among keys with equal digits.)
+- Stable passes over the whole list can go from the most significant digit down. (Each later pass would override the earlier ones, leaving the list ordered mainly by the least significant digit; MSD-first radix sort instead sorts each bucket separately by recursion.)
+
 ## Questions
 
 ```yaml
@@ -48,10 +57,10 @@ Counting sort achieves O(n + k) time for keys in [0, k-1] by counting occurrence
   answer: true
   explanation: "True. The Ω(n log n) lower bound applies exclusively to comparison-based algorithms — any algorithm that determines order solely through pairwise comparisons requires at least n log n comparisons in the worst case. By counting occurrences or processing digit positions, counting sort and radix sort sidestep comparisons entirely and bypass the lower bound. The tradeoff is that they require structured, bounded keys."
 
-- question: "Radix sort achieves correct results by sorting from the most significant digit to the least significant digit."
+- question: "Radix sort that makes stable passes over the whole list achieves correct results by sorting from the most significant digit to the least significant digit."
   type: true-false
   answer: false
-  explanation: "False. Radix sort must process digits from least significant to most significant (LSD-first). Starting from the most significant digit would require a complex recursive or multiway partition approach. LSD-first works because each pass uses a stable sort: when you sort by a more significant digit, elements sharing the same value at that digit retain their relative order from the prior pass on the less significant digit — preserving the work already done."
+  explanation: "False. Whole-list passes must process digits from least significant to most significant (LSD-first). Starting from the most significant digit would require a complex recursive or multiway partition approach. LSD-first works because each pass uses a stable sort: when you sort by a more significant digit, elements sharing the same value at that digit retain their relative order from the prior pass on the less significant digit — preserving the work already done."
 
 - question: "Why is stability a requirement for radix sort to produce correct results?"
   type: short-answer
@@ -61,7 +70,7 @@ Counting sort achieves O(n + k) time for keys in [0, k-1] by counting occurrence
 
 ## Explainer
 
-You already know from the comparison-based sorting lower bound that any algorithm which sorts by comparing pairs of elements requires at least O(n log n) comparisons in the worst case. But what if you don't compare elements at all? **Counting sort** and **radix sort** bypass the lower bound entirely by exploiting the structure of the keys rather than comparing them pairwise.
+You already know from the comparison-based sorting lower bound that any algorithm which sorts by comparing pairs of elements requires Ω(n log n) comparisons in the worst case. But what if you don't compare elements at all? **Counting sort** and **radix sort** bypass the lower bound entirely by exploiting the structure of the keys rather than comparing them pairwise.
 
 **Counting sort** works when your keys are integers in a known range [0, k−1]. The idea is simple: create an array of k counters, scan the input, and tally how many times each value appears. Then walk through the counter array to reconstruct the sorted output. For example, if you have the input [3, 1, 4, 1, 5] with k = 6, you build counts [0, 2, 0, 1, 1, 1] — meaning zero 0s, two 1s, zero 2s, one 3, one 4, one 5 — and read them back out as [1, 1, 3, 4, 5]. The time is O(n + k): one pass to count, one pass to output. When k is small relative to n, this is linear in n. But if k is huge (say, sorting 100 integers that range up to a billion), the counter array becomes impractically large.
 

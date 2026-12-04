@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 BFS explores a graph level-by-level via a queue, visiting all distance-k neighbors before distance-(k+1). It finds shortest paths in unweighted graphs, connected components, and bipartiteness. Both run in O(V + E) time.
 
+## How It's Best Learned
+Run BFS by hand on a connected graph of about eight vertices, writing the queue and each vertex's distance and parent after every dequeue. Follow parent pointers back from a target to read off its shortest path. Then reuse the trace for bipartiteness: color even distances red and odd distances blue, add an edge between two red vertices, and rerun to see the color conflict appear.
+
+## Common Misconceptions
+- BFS finds shortest paths in any graph. (It minimizes the number of edges, so its paths are guaranteed shortest only when every edge has the same weight; weighted graphs with non-negative weights need a weighted method such as Dijkstra's algorithm.)
+- A vertex should be marked visited when it leaves the queue. (Marking it when it enters the queue keeps each vertex in the queue at most once; marking only on removal lets the same vertex be enqueued several times.)
+- DFS gives shortest paths too if you record each vertex's depth. (DFS can reach a vertex first along a long path; BFS's level-by-level order is what guarantees that the first arrival is the shortest in an unweighted graph.)
+- One BFS from a source visits every vertex. (It reaches only the vertices reachable from the source; finding all connected components means restarting BFS from each unvisited vertex.)
+
 ## Questions
 
 ```yaml

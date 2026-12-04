@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Chaining stores colliding keys in a linked list at each bucket. Search/insert/delete is O(1 + α) expected, where α = n/m is the load factor. High α increases average chain length; rehashing when α > threshold maintains performance.
 
+## How It's Best Learned
+By hand, insert 10, 17, 24, 5, 12 and 3 into a 7-bucket table with h(k) = k mod 7, adding each key at the front of its chain. Four keys land in bucket 3. Search for 24 and for 31, counting key comparisons, and compute α = 6/7. Then rehash into 14 buckets with k mod 14 and watch the longest chain drop from 4 keys to 2.
+
+## Common Misconceptions
+- Hash table operations take O(1) time no matter how many keys are stored. (Expected search time under chaining is O(1 + α); it stays constant only if the table grows to keep α bounded.)
+- A load factor above 1 makes a chained table overflow or lose keys. (Chains can grow without limit, so every key is still found; a high α slows search but does not break it.)
+- Rehashing copies each chain into the same bucket number in the bigger array. (A key's bucket depends on the table size, so every key's bucket index must be recomputed for the new array.)
+- Collisions mean the hash function is poorly designed. (Once there are more keys than buckets, collisions are certain, and they are likely well before that; a good hash function spreads keys evenly rather than preventing collisions.)
+
 ## Questions
 
 ```yaml

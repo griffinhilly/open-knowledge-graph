@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 DFS explores a graph deeply via recursion or an explicit stack, visiting unvisited neighbors. It finds connected components, detects cycles, computes finish times (for topological sort), and identifies strongly connected components.
 
+## How It's Best Learned
+Trace DFS by hand on a directed graph of about six vertices that contains one cycle, keeping a clock and writing each vertex's discovery and finish times as d/f beside it. Label every edge as tree, back, forward or cross from the trace. Then remove one edge of the cycle, rerun, and list the vertices by decreasing finish time to get a topological order you can check edge by edge.
+
+## Common Misconceptions
+- In a directed graph, any edge to an already-visited vertex means there is a cycle. (Only an edge to a vertex that is discovered but not yet finished, a back edge, proves a cycle; edges to finished vertices are forward or cross edges.)
+- Listing vertices in discovery order gives a topological sort. (Topological order comes from decreasing finish times; discovery order can put a vertex ahead of one that must come before it.)
+- A single DFS call from one start vertex covers the whole graph. (It reaches only vertices reachable from the start; a full DFS starts a new search from each unvisited vertex, which produces a DFS forest.)
+
 ## Questions
 
 ```yaml

@@ -1,0 +1,6 @@
+domains/computer-science/programming-fundamentals/array-indexing.md	how	2	0	ok	language-neutral ("run them in your language and compare"), so it holds in Python, Java, C and JavaScript
+domains/computer-science/programming-fundamentals/array-indexing.md	mis	8	0	ok
+domains/computer-science/programming-fundamentals/array-indexing.md	old:core	1	1	fixed	writer flag confirmed: "Accessing an out-of-bounds index causes an error" is false for C (unchecked, undefined behavior) and JavaScript (returns undefined); scoped to "In languages that check bounds, such as Python and Java"
+domains/computer-science/programming-fundamentals/array-indexing.md	old:ex	1	1	fixed	same overgeneralization in para 3; scoped to bounds-checked languages and added "(C does not check, and JavaScript returns undefined)"
+domains/computer-science/programming-fundamentals/array-indexing.md	old:q:0	1	1	fixed	writer flag confirmed: stem with arr.length keyed "out-of-bounds error", which is wrong in JavaScript; stem now says "A Java programmer"
+domains/computer-science/programming-fundamentals/array-indexing.md	old:q:1:explanation	1	0	ok	not fixed (minor): "nums[nums.length] would cause an out-of-bounds error" is language-unscoped (JavaScript returns undefined); does not affect the key

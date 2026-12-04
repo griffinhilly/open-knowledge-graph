@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Open addressing probes for an empty slot when collision occurs. Linear probing (i+1, i+2, ...) is simple but suffers clustering. Quadratic probing (i+1², i+2², ...) and double hashing (second hash function) reduce clustering. Load factor α must stay low (< 0.5–0.75).
 
+## How It's Best Learned
+On paper, use an 11-slot table with h(k) = k mod 11 and insert 22, 33, 44 and 13 with linear probing; they fill slots 0 to 3 as one run. Empty 33's slot, search for 44, and watch the search stop early at the hole. Redo the deletion with a tombstone. Then repeat the inserts with quadratic probing and note that 22, 33 and 44 still share one probe path.
+
+## Common Misconceptions
+- Deleting a key means emptying its slot. (An empty slot ends a search, so emptying it can hide keys that probed past it; the usual fix is a tombstone, and linear probing can instead shift later keys back into the gap.)
+- Quadratic probing removes clustering. (It removes primary clustering, but keys with the same initial hash still follow the same probe sequence, which is secondary clustering.)
+- Open addressing performs well until the table is completely full. (Expected probe counts climb steeply as α nears 1, so implementations resize at a threshold such as 0.5 to 0.75.)
+- Any second hash function works for double hashing. (h₂(k) must never be 0, and it should be relatively prime to the table size so the probe sequence can reach every slot.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +51,7 @@ Open addressing probes for an empty slot when collision occurs. Linear probing (
     - "Sort the stored keys so binary search can be used"
     - "Use longer keys to reduce hash collisions"
   answer: 1
-  explanation: "For linear probing, expected probes per successful search scales roughly as (1 + 1/(1-α)²)/2. At α=0.9, this is ~50 probes; at α=0.5, it's ~2.5 probes — a 20× improvement. The load factor is the dominant performance lever. A better hash function helps marginally with clustering but cannot overcome the fundamental explosion caused by a table that is 90% full. Sorting is inapplicable since the whole point of hashing is O(1) access, not binary search."
+  explanation: "For linear probing, expected probes per unsuccessful search scales roughly as (1 + 1/(1-α)²)/2. At α=0.9, this is ~50 probes; at α=0.5, it's ~2.5 probes — a 20× improvement. The load factor is the dominant performance lever. A better hash function helps marginally with clustering but cannot overcome the fundamental explosion caused by a table that is 90% full. Sorting is inapplicable since the whole point of hashing is O(1) access, not binary search."
 
 - question: "Double hashing eliminates both primary and secondary clustering, unlike linear or quadratic probing."
   type: true-false
@@ -68,4 +77,4 @@ From your study of hash functions and hash tables, you know that a hash function
 
 **Quadratic probing** addresses clustering by spacing out the probe sequence: try h(k)+1², h(k)+2², h(k)+3², and so on. Because the jumps grow larger, keys that collide at the same initial slot spread across the table rather than piling up in adjacent cells. This eliminates primary clustering but introduces **secondary clustering** — keys with the same hash value still follow the same probe sequence, so they compete with each other. **Double hashing** goes further by using a second, independent hash function to determine the probe step: the sequence is h₁(k), h₁(k)+h₂(k), h₁(k)+2·h₂(k), and so on. Since different keys (even those with the same h₁ value) will typically have different h₂ values, both primary and secondary clustering are eliminated. The probe sequences are effectively unique per key.
 
-The **load factor** α = n/m (number of stored keys divided by table size) is the critical performance parameter. For linear probing with a good hash function, the expected number of probes for a successful search is roughly (1 + 1/(1-α)²)/2. At α = 0.5, this is about 2.5 probes — fast. At α = 0.9, it jumps to about 50 probes — unacceptable. This is why open-addressing tables resize (typically doubling) when α exceeds a threshold, commonly 0.5 for linear probing or 0.75 for double hashing. Deletion is also tricky: you cannot simply empty a slot, because that would break probe sequences for keys that were inserted after and probed past that slot. Instead, deleted slots are marked with a **tombstone** sentinel value that tells searches to keep probing but allows insertions to reuse the space. Accumulating too many tombstones degrades performance, which is another reason periodic resizing (which eliminates tombstones) is important.
+The **load factor** α = n/m (number of stored keys divided by table size) is the critical performance parameter. For linear probing with a good hash function, the expected number of probes for an unsuccessful search or an insertion is roughly (1 + 1/(1-α)²)/2. At α = 0.5, this is about 2.5 probes — fast. At α = 0.9, it jumps to about 50 probes — unacceptable. This is why open-addressing tables resize (typically doubling) when α exceeds a threshold, commonly 0.5 for linear probing or 0.75 for double hashing. Deletion is also tricky: you cannot simply empty a slot, because that would break probe sequences for keys that were inserted after and probed past that slot. Instead, deleted slots are marked with a **tombstone** sentinel value that tells searches to keep probing but allows insertions to reuse the space. Accumulating too many tombstones degrades performance, which is another reason periodic resizing (which eliminates tombstones) is important.
