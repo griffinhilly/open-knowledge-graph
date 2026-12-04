@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 The morphology-syntax interface concerns how morphological and syntactic processes interact. Is morphology derived from syntax (words built by phrase-building operations), or separate? Modern approaches like Distributed Morphology argue morphosyntactic features are assigned syntactically, but actual word forms are determined at the phonological interface, unifying morphology and syntax under one derivational system.
 
+## How It's Best Learned
+Sort bound morphemes by what they attach to. Plural -s attaches to the head noun ("the kings of England"), but possessive 's attaches to the whole phrase ("the king of England's hat"). For each case, ask whether a Lexicalist or a non-lexicalist account handles it with less stipulation. Then apply the same question to Spanish agreement endings such as habla and hablamos.
+
+## Common Misconceptions
+- Lexicalist theories deny that morphology and syntax interact. (They accept interaction. Their claim is that syntax cannot build words or see inside them, but words still carry features, such as agreement, that syntax can check.)
+- Possessive 's is a suffix like plural -s. (It behaves as a clitic: it attaches to the end of a whole phrase, as in "the king of England's hat", so syntax rather than word formation decides where it goes.)
+- Inflection and derivation are separated by a sharp line that every theory accepts. (Where the line falls is contested. The Weak Lexicalist Hypothesis depends on it, while non-lexicalist approaches build both kinds of morphology with the same system.)
+
 ## Questions
 
 ```yaml

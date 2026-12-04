@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Language comprehension is actively predictive: comprehenders anticipate upcoming content based on semantic and syntactic constraints. When reading 'The detective examined the evidence,' readers predictively activate typical continuations. Eye-tracking and neuroimaging show that failed predictions ('The detective examined the... potatoes') cause processing difficulty, demonstrating that comprehension proceeds through prediction and confirmation, not purely reactive analysis.
 
+## How It's Best Learned
+Run a cloze test: give 10 to 20 people sentence frames cut before the last word ("The detective examined the ___") and tally their completions. The share of people who give a word is its cloze probability. Then rank possible endings and predict which should be read more slowly and draw a larger N400; both effects grow as cloze probability falls.
+
+## Common Misconceptions
+- Prediction means committing to one specific next word and getting lost when it is wrong. (Most accounts treat prediction as graded pre-activation of many candidates. An unexpected word slows processing but rarely derails comprehension.)
+- A large N400 means the word is ungrammatical. (The N400 tracks meaning and expectancy. Grammatical violations are more often linked to a later positive component, the P600.)
+- Listeners can anticipate a word only once they hear its first sounds. (Anticipation can start earlier. On hearing a verb like "eat", listeners tend to look at an edible object in a scene before its name begins.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ Language comprehension is actively predictive: comprehenders anticipate upcoming
   answer: 1
   explanation: "The sentence is grammatically correct, so the N400 cannot be a grammaticality signal. The N400 scales with the violation of semantic expectation — the degree to which the word conflicts with what was pre-activated. The brain already committed to likely continuations (evidence, witness, clues) before 'potatoes' arrived. The large N400 reflects the cost of updating a prior prediction. This is the key evidence that comprehension involves continuous prediction, not reactive word-by-word analysis."
 
-- question: "The N400 is an most-or-very little signal that fires primarily when a word is semantically anomalous or ungrammatical."
+- question: "The N400 is an all-or-nothing signal that fires primarily when a word is semantically anomalous or ungrammatical."
   type: true-false
   answer: false
   explanation: "The N400 is a graded signal, not binary. Its amplitude is inversely proportional to the predictability of a word in context — even highly predictable, perfectly acceptable words produce a smaller N400 than moderately unexpected but acceptable words. This grading shows that the brain is continuously tracking probability distributions over upcoming words, not just detecting errors. If it were binary, all acceptable words would produce no N400 at all."

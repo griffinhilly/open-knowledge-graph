@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Distributed Morphology treats morphological and syntactic structure as unified. Syntax builds complex structures with abstract morphosyntactic features; at the phonological interface, features are replaced with phonological exponents (affix forms). This explains morphological idiosyncrasy and suppletion (go/went), where different stems appear for the same feature bundle due to competition among available exponents.
 
+## How It's Best Learned
+Write a tiny Vocabulary and run insertion by hand. For English present-tense agreement, use -s for [3, sg] and Ø as the elsewhere item, then insert for I, you, she, we and they with "walk". Four of the five share Ø, which is syncretism through an underspecified item. Then do the same for "be", with am for [1, sg], is for [3, sg] and are as the elsewhere form.
+
+## Common Misconceptions
+- Distributed Morphology gets rid of stored items altogether. (It keeps lists: Vocabulary Items and Encyclopedia entries are stored. What it denies is a pre-syntactic lexicon that builds words before syntax.)
+- In Vocabulary Insertion, the item with the most features wins even if some of them do not match the node. (Under the Subset Principle an item is eligible only if its features are a subset of the node's features. Among eligible items the most specific wins, and an item with a feature the node lacks cannot be inserted.)
+- "Late Insertion" means affixes go at the end of the word. ("Late" refers to when phonological form is supplied in the derivation, after syntax, not to where a morpheme sits in the word.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Distributed Morphology treats morphological and syntactic structure as unified. 
 - question: "Distributed Morphology predicts that syncretism — when one phonological form expresses multiple distinct feature bundles — results from under-specification in Vocabulary Items."
   type: true-false
   answer: true
-  explanation: "Syncretism is a natural prediction of DM's architecture. A Vocabulary Item that is under-specified (matching multiple feature contexts) will insert in all those contexts, producing the same phonological form for what are structurally distinct feature bundles. For example, a VI matching [PAST] without specifying person or number would appear wherever those features are absent. This is a unified account of a phenomenon that Lexicalism treats as coincidental formal identity."
+  explanation: "Syncretism is a natural prediction of DM's architecture. A Vocabulary Item that is under-specified (matching multiple feature contexts) will insert in all those contexts, producing the same phonological form for what are structurally distinct feature bundles. For example, a VI matching [PAST] without specifying person or number would appear whatever the values of those features. This is a unified account of a phenomenon that Lexicalism treats as coincidental formal identity."
 
 - question: "How does DM's three-list architecture differ from the Lexicalist model, and what specific architectural feature does 'Late Insertion' contribute?"
   type: short-answer

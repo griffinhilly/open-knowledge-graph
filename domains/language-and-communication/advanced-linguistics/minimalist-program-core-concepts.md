@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Minimalist Program seeks the most parsimonious principles explaining universal grammar. It reduces core operations to Merge (binary combination) and Move (displacement), arguing that much linguistic complexity emerges from simple mechanisms interacting with interface systems. This program fundamentally reframes generative syntax toward parsimony and explanatory adequacy.
 
+## How It's Best Learned
+Derive "I wonder what you will read" bottom-up as sets. Merge "read" and "what" to get {read, what}, then merge "will", then "you", giving {you, {will, {read, what}}}. Re-merge "what" at the top to get {what, {you, {will, {read, what}}}} and pronounce the higher copy. Then compare the result with the X-bar tree for the same clause and note which X-bar labels Merge does not supply.
+
+## Common Misconceptions
+- The Minimalist Program is a single theory that one counterexample can refute. (It is a research program: a set of guiding questions about how far grammar can be reduced. Specific analyses within it can fail while the program continues.)
+- Merge puts words in order. (Merge forms unordered sets. Word order is fixed later, when the structure is passed to the sound interface.)
+- Movement leaves behind an empty trace symbol. (Under the copy theory, the moved item leaves a full copy that is usually silent. The lower copy can still affect interpretation.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ From your work with X-bar theory and syntactic movement, you have a rich toolkit
 
 That operation is Merge. Merge takes two syntactic objects — at the start of a derivation, these are lexical items drawn from the numeration — and combines them into a new set. This is binary and recursive: every syntactic structure, however complex, is built by iterating this one operation. What you analyzed as phrasal projections in X-bar theory — the NP dominating a head noun, the VP dominating verb and complement — are the output of repeated Merge operations. The hierarchical structure of sentences, which grammarians have described with tree diagrams since generative grammar began, falls out from a mechanism no more complex than set formation.
 
-Movement, which in earlier frameworks was a separate operation triggered by specific phrase-structure rules, gets a new analysis in minimalism. The key insight is that displacement — the fact that elements appear in positions different from where they are semantically interpreted — can be treated as Internal Merge: Merge applied to an object already present in the derivation. When a wh-phrase moves to the front of a question, it is not obeying a separate "move alpha" rule; it is being Merged again, from an already-internal position. This unification is a theoretical achievement because it reduces the primitive operations of the grammar from two to one.
+Movement, which in earlier frameworks was a separate operation carried out by transformational rules, gets a new analysis in minimalism. The key insight is that displacement — the fact that elements appear in positions different from where they are semantically interpreted — can be treated as Internal Merge: Merge applied to an object already present in the derivation. When a wh-phrase moves to the front of a question, it is not obeying a separate "move alpha" rule; it is being Merged again, from an already-internal position. This unification is a theoretical achievement because it reduces the primitive operations of the grammar from two to one.
 
 What drives movement in this framework is feature-checking. Lexical items carry uninterpretable formal features (like a wh-feature or a Case feature) that must be eliminated before the derivation can interface with phonology and semantics. Internal Merge positions an element where its features can be valued and deleted. This means syntactic computation is, in a sense, driven by the requirements of the two interfaces — the Phonological Form (PF) that sends structure to the articulatory-perceptual system, and the Logical Form (LF) that sends it to the conceptual-intentional system. The grammar is, on this view, a solution to the problem of connecting sound and meaning.
 

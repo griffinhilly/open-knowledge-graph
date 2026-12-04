@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Different constraint rankings produce different phonological systems. If MAX (preserve input material) dominates DEP (avoid extra elements), the language preserves input; if DEP dominates MAX, deletion is preferred. By systematically considering all possible rankings, OT predicts the set of possible languages and explains why certain patterns are universal while others never occur, providing formal typological predictions.
 
+## How It's Best Learned
+Build a small factorial typology by hand. Take the input /pat/, the candidates [pat], [pa] and [pa.ta], and the constraints NoCoda, Max and Dep, then evaluate all six rankings. They yield three outputs, two rankings each. This shows that rankings outnumber distinct languages, and that NoCoda changes the output only when it outranks at least one of Max and Dep.
+
+## Common Misconceptions
+- Each ranking defines a different language, so n constraints give n! languages. (Many rankings select the same winners. With NoCoda, Max and Dep, six rankings produce three patterns.)
+- A pattern that has never been found is ruled out by the theory. (Factorial typology rules out patterns that no ranking generates. A ranking can also predict a pattern nobody has found, and analysts then debate whether the gap is accidental or a sign the constraint set is wrong.)
+- The ranking of Max and Dep decides whether a language repairs codas. (Max and Dep decide which repair is used. A repair happens at all only if a markedness constraint such as NoCoda outranks at least one of them.)
+
 ## Questions
 
 ```yaml
@@ -53,10 +61,10 @@ Different constraint rankings produce different phonological systems. If MAX (pr
   answer: true
   explanation: "Strict domination is the defining formal property of OT ranking. Unlike weighted constraint systems (where many small violations might outweigh one large one), OT uses pure rank order: the highest-ranked constraint that distinguishes two candidates determines the winner, regardless of what happens lower in the hierarchy. This is what makes OT's typological predictions crisp and its factorial typology well-defined."
 
-- question: "How does OT constraint ranking explain harmonic typologies — the observation that certain phonological properties tend to co-occur across languages?"
+- question: "How does OT constraint ranking explain implicational universals — the observation that certain phonological properties tend to co-occur across languages?"
   type: short-answer
-  answer: "Harmonic typologies arise because the same high-ranked constraints that penalize one feature also penalize related features. A language that ranks NoCoda very high will tend to lack both syllable codas and complex onsets, because the same constraints that eliminate codas interact with consonant cluster constraints to disfavor complex onsets as well. These co-occurrences are not stipulated as separate universals — they emerge automatically from the constraint interaction logic. OT makes such correlations explanatory rather than merely descriptive."
-  explanation: "This unification is one of OT's theoretical strengths. Earlier rule-based phonology had to stipulate each co-occurrence pattern as a separate universal tendency. OT derives the co-occurrence from shared ranking: the property of being a 'simple syllable structure language' is not two independent facts (no codas AND no complex onsets) but one fact — the constraint ranking that produces one produces the other as a consequence of the same evaluation logic."
+  answer: "Implicational universals arise because related structures share constraint violations. A complex coda (CVCC) violates both NoCoda and *Complex-Coda, while a simple coda (CVC) violates only NoCoda. Any ranking that lets complex codas surface must rank faithfulness above both of these constraints, so it also lets simple codas surface: no ranking of these constraints produces complex codas without simple ones. These co-occurrences are not stipulated as separate universals — they emerge automatically from the constraint interaction logic. OT makes such correlations explanatory rather than merely descriptive."
+  explanation: "This unification is one of OT's theoretical strengths. Earlier rule-based phonology had to stipulate each co-occurrence pattern as a separate universal tendency. OT derives the implication from the shared constraint set: 'allows complex codas' and 'allows simple codas' are not two independent facts, because every ranking that produces the first also produces the second as a consequence of the same evaluation logic."
 ```
 
 ## Explainer
@@ -67,4 +75,4 @@ The key idea is **strict domination**: when two constraints conflict, the higher
 
 **Factorial typology** is what you get when you consider all possible orderings of a set of constraints. With two constraints, there are two possible rankings; with three, there are six; with ten, there are 3.6 million. Not all of these produce distinct languages — some rankings make identical predictions — but OT uses this space to characterize the range of attested and possible systems. A pattern that occurs in no ranking of universal constraints is predicted to be impossible — unattested because ungenerable by any grammar, not merely accidentally absent from the sample. This is a strong typological prediction, and testing it against cross-linguistic data is a major ongoing research program.
 
-The deepest payoff is explanatory: OT constraint ranking doesn't just describe individual languages but explains why certain properties cluster together across languages. If a language lacks codas, it will also lack complex onsets — because the same constraints that ban codas also penalize complex onsets when ranked high enough. These **harmonic typologies** — where certain properties always co-occur — follow automatically from the constraint interaction logic rather than from stipulated rules. This kind of unified explanation, derived from ranked universal constraints, is what makes OT a fundamentally different kind of phonological theory from its rule-based predecessors.
+The deepest payoff is explanatory: OT constraint ranking doesn't just describe individual languages but explains why certain properties cluster together across languages. If a language allows complex codas (CVCC), it will also allow simple codas (CVC). A complex coda violates both NoCoda and *Complex-Coda, while a simple coda violates only NoCoda, so with these constraints any ranking that lets complex codas surface also lets simple codas surface. These **implicational universals** — where one property implies another — follow automatically from the constraint interaction logic rather than from stipulated rules. This kind of unified explanation, derived from ranked universal constraints, is what makes OT a fundamentally different kind of phonological theory from its rule-based predecessors.

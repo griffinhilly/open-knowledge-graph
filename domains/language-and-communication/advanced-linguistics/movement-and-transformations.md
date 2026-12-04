@@ -22,7 +22,15 @@ status: validated
 # Movement and Transformations
 
 ## Core Idea
-Movement (transformations) relocates phrases from one structural position to another, explaining question formation ('What did you see?'), topicalization, and passive voice. Movement leaves a trace or copy linking the moved element to its original position, preserving thematic role assignment and explaining why 'What did you think [trace] Mary saw?' is ungrammatical (extraction from embedded clause).
+Movement (transformations) relocates phrases from one structural position to another, explaining question formation ('What did you see?'), topicalization, and passive voice. Movement leaves a trace or copy linking the moved element to its original position, preserving thematic role assignment and explaining why '*What did you see the man who bought?' is ungrammatical (extraction from a relative clause island).
+
+## How It's Best Learned
+Pair each displaced sentence with its source order and mark the gap, as in "Mary saw what" and "What did Mary see __?". Check that the gap is where the verb assigns the moved phrase its role. Then topicalize a constituent ("That book, Mary bought __") and a non-constituent ("*Bought that, Mary __ book") to see that the moved string has to be a constituent.
+
+## Common Misconceptions
+- Movement describes what speakers do in real time: they build the statement first, then shift words around. (Movement states a relation between two positions in the grammar. It makes no claim about the order of steps in speaking or understanding.)
+- A moved phrase takes on the role of its new position, so a passive subject becomes the Agent. (It keeps the role assigned in its starting position. In "The window was broken by the vandal", the window is still the Theme.)
+- A moved phrase leaves nothing behind in its old position. (The theory posits a trace or copy there, and it has visible effects. "Want to" can contract to "wanna" in "Who do you wanna see?" but not in "Who do you want to win?", where the gap sits between "want" and "to".)
 
 ## Questions
 

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Languages vary in how they mark core arguments. Nominative-accusative languages group the subject of transitives with intransitive subjects, aligning against objects. Ergative-absolutive languages group intransitive subjects and transitive objects, aligning against agents. This fundamental typological parameter has profound consequences for syntax, case marking, and agreement patterns, revealing that subject-hood is defined differently across languages.
 
+## How It's Best Learned
+Label every core argument S (the sole argument of an intransitive verb), A (the agent of a transitive) or O (the object of a transitive). Then take glossed sentence pairs from an ergative language such as Basque, for example "the man came" and "the man ate the bread", and mark which labels share a case form. Repeat the exercise for verb agreement, which in some languages follows a different alignment from case.
+
+## Common Misconceptions
+- The ergative case is the subject case of an ergative language. (In an ergative pattern the ergative marks A, the transitive agent. The intransitive subject S takes the same form as the object O, so no single case marks every subject.)
+- An ergative clause is really a passive. (The ergative transitive clause is the basic active transitive. Both core arguments remain, whereas a passive demotes the agent and reduces valency.)
+- A language with ergative case marking is ergative throughout its grammar. (Many languages mark case ergatively but treat S and A alike in agreement or in syntax, such as which argument can be left out in coordination. Ergativity that runs through the syntax is less common.)
+
 ## Questions
 
 ```yaml

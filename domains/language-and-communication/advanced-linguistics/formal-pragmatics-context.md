@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Formal pragmatics extends Montague's compositional semantics by incorporating context as a formal component. Meanings depend on contextual parameters (speaker, hearer, time, location). Indexicals like 'I' and 'here' have constant character (the rule for finding their referent) but varying content (the actual referent depending on context). This formalizes how context updates affect meaning dynamically.
 
+## How It's Best Learned
+Build a table with one row per context and columns for speaker, place, time and world. For "I am here now", compute the content in each row and check its truth there; it comes out true in every row. Then evaluate "Necessarily, I am here now" for one row. The content is false at worlds where that speaker is elsewhere, which shows character and content coming apart.
+
+## Common Misconceptions
+- "I" is ambiguous, with a different meaning for each speaker. (It has one character, "the speaker of the context", and that single rule yields a different content each time someone else speaks.)
+- Because "I am here now" is true whenever it is uttered, it states a necessary truth. (It is true at every context, but the proposition it expresses is contingent: the speaker could have been somewhere else at that moment.)
+- Context means the physical setting: who speaks, where and when. (Formal pragmatics also treats context as shared information, the context set, which each accepted assertion narrows.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ Formal pragmatics extends Montague's compositional semantics by incorporating co
   options:
     - "Contingently true — it happens to be true whenever someone utters it sincerely"
     - "Contingently false — speakers are sometimes not at their reported location"
-    - "Necessarily true in any coherent context of utterance"
+    - "True at every coherent context of utterance"
     - "Undefined — indexicals prevent truth-conditional evaluation"
   answer: 2
   explanation: "'I' picks out the speaker, 'here' picks out the speaker's location, 'now' picks out the time of utterance. By definition of what it is to be the speaker of an utterance, the speaker is at their location at the time of utterance. So the sentence cannot be false in any coherent context — it is trivially true whenever uttered. This explains its near-tautological feel despite its apparent informativeness."

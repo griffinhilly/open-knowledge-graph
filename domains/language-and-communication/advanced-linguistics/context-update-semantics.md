@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Context-update semantics views utterance meaning as how utterances change conversational context. Rather than assigning truth values relative to fixed context, it asks: what is the update effect of this utterance? This framework elegantly handles assertions, questions, and imperatives as different context-update types, explaining why presupposition is fundamentally about context change rather than truth-conditional semantics.
 
+## How It's Best Learned
+Model a context as a set of possible worlds, for example the four combinations of "raining" and "cold", and update it by hand: an assertion removes the worlds where it is false. Then add a presupposition. "Sam stopped smoking" can update a context only if every world in it has Sam smoking before. Compare "If Sam used to smoke, Sam stopped", where the "if" clause supplies that condition locally.
+
+## Common Misconceptions
+- Accepting an assertion makes the set of live possibilities larger. (Adding information shrinks the context set: the worlds where the assertion is false drop out.)
+- Presupposition failure means the sentence is false. (On this view the update is undefined, so the context cannot be updated at all. That is why "The King of France is not bald" runs into the same problem.)
+- A presupposition missing from the common ground blocks the update every time. (Hearers often repair the context first by accommodation, quietly adding an uncontroversial presupposition. If someone says "My sister is visiting" to a listener who did not know about the sister, the listener adds the sister and the update goes through.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ Context-update semantics views utterance meaning as how utterances change conver
   answer: 2
   explanation: "Context-update semantics distinguishes speech act types by how they change different dimensions of context. An assertion proposes adding a proposition to the common ground — an additive update. A question doesn't add a proposition; it transforms the common ground into an issue — an open set of possibilities the conversation must now resolve. The common ground shifts from settled knowledge to open inquiry. This framework unifies assertion and question under the single principle of context-change without reducing one to the other, and extends naturally to imperatives, which update the set of obligations on the addressee."
 
-- question: "In context-update semantics, most utterances update the same dimension of context — the propositional content of the common ground."
+- question: "In context-update semantics, all utterances update the same dimension of context — the propositional content of the common ground."
   type: true-false
   answer: false
   explanation: "This is false — the framework is explicitly multidimensional. Assertions update the propositional content of the common ground. Questions transform it into an issue (an open inquiry the discourse must resolve). Imperatives update a different dimension entirely: the set of obligations or commitments incumbent on the addressee. This multidimensional view is what allows context-update semantics to unify speech act theory with formal semantics through a single organizing principle: every utterance is a context-change instruction, but different utterance types target different dimensions of context and transform them in different ways."
@@ -66,6 +74,6 @@ From your work in discourse representation theory you know that meaning extends 
 
 The key technical notion is the **common ground** — the information mutually accepted by all participants in a conversation. Think of it as a shared whiteboard. When I assert "It's raining," I am not merely expressing a proposition; I am proposing to add that proposition to the whiteboard. If you accept the assertion, the common ground updates. If you reject it, the whiteboard stays the same. This move — treating assertion as a *proposal to update* rather than a *statement of fact* — solves a problem that classical truth-conditional semantics struggles with: it explains why assertion is a speech act, not just a display of information.
 
-**Presupposition** is where context-update semantics becomes particularly powerful. Your prerequisite work in formal pragmatics introduced presupposition as information the speaker takes for granted. In the context-update framework, a presupposition is a *precondition on successful update*: an assertion can only update the common ground if its presuppositions are already part of the common ground. "The King of France is bald" presupposes there is a King of France; if that information isn't on the whiteboard, the update operation fails — not because the proposition is false, but because it cannot even be processed. This explains **presupposition projection** (why presuppositions survive embedding under negation and questions) without any special stipulation.
+**Presupposition** is where context-update semantics becomes particularly powerful. Your prerequisite work in formal pragmatics introduced presupposition as information the speaker takes for granted. In the context-update framework, a presupposition is a *precondition on successful update*: an assertion can only update the common ground if its presuppositions are already part of the common ground. "The King of France is bald" presupposes there is a King of France; if that information isn't on the whiteboard, the update operation fails — not because the proposition is false, but because it cannot even be processed. This explains **presupposition projection** (why presuppositions survive embedding under negation and questions).
 
 Questions and imperatives fit naturally into the framework as distinct update types. A question does not add a proposition; it transforms the common ground into an *issue* — an open set of possibilities that the discourse is now tasked with resolving. An imperative updates a different dimension of context: the set of obligations on the addressee. This **multidimensional** view of context — tracking facts, issues, and commitments simultaneously — unifies speech act theory with formal semantics, explaining diverse utterance types through a single principle: every utterance is a context-change instruction, differing in *which* dimension of context it targets and *how* it transforms it.

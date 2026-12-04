@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Valency-changing operations like passivization, causativization, and applicatives alter predicate argument structure. Passivization demotes agents and promotes objects; causativization adds external causers; applicatives add beneficiaries. These operations are often expressed morphologically and illuminate the lexical-syntactic structure of predicates, showing that argument structure is not fixed but systematically transformable through dedicated operations.
 
+## How It's Best Learned
+Make a table for each sentence pair with three columns: participants, grammatical functions and verb form. Fill it for "The ice melted" / "She melted the ice", "The thief broke the window" / "The window was broken by the thief", and "She baked a cake for him" / "She baked him a cake". Count core arguments before and after, and mark what signals the change: an affix, an auxiliary, or word order alone.
+
+## Common Misconceptions
+- Valency is the number of participants in the event. (Valency counts the arguments the grammar requires. A passive keeps the agent in the event but makes it optional, so valency drops while the participants stay the same.)
+- A causative adds a new object. (It adds a new subject, the causer, and demotes the original subject. In "She melted the ice", the ice moves from subject to object.)
+- An applied argument is the same as an added prepositional phrase. (An applicative makes the new participant a core object. In many Bantu languages it can then become the subject of a passive or trigger object agreement, properties an oblique phrase usually lacks.)
+
 ## Questions
 
 ```yaml

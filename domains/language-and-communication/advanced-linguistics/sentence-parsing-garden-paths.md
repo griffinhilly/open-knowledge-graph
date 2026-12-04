@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Garden-path sentences like 'The horse raced past the barn fell' temporarily mislead comprehenders, who initially parse it as a main clause until 'fell' reveals a reduced relative clause structure. These sentences show that parsing uses incremental heuristics (minimal attachment) rather than considering all analyses simultaneously, and that comprehension involves reanalysis and recovery from initial misanalysis.
 
+## How It's Best Learned
+Read garden-path sentences one word at a time and mark where the first parse breaks: "fell" in "The horse raced past the barn fell" and "fell" in "While Mary was mending the sock fell off her lap". Draw both trees at that word, then name the heuristic that picked the wrong one: minimal attachment for the first sentence, late closure for the second.
+
+## Common Misconceptions
+- Garden-path sentences are ungrammatical or badly formed. (They are grammatical. Adding "that was" gives "The horse that was raced past the barn fell", which means the same thing and is easy to read.)
+- Garden paths come only from reduced relative clauses. (Other ambiguities produce them too, such as late-closure cases like "While Mary was mending the sock fell off her lap" and category ambiguities like "The old man the boat".)
+- Once readers reanalyze, they end up with the correct meaning. (The first parse can linger. After "While Anna dressed the baby played in the crib", readers often still answer yes to "Did Anna dress the baby?")
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Garden-path sentences like 'The horse raced past the barn fell' temporarily misl
     - "A parallel parser predicts stronger garden-path effects because maintaining multiple analyses overloads working memory."
     - "A serial parser predicts difficulty at the start of the sentence, while a parallel parser predicts difficulty at the end."
   answer: 0
-  explanation: "The garden-path effect is the key empirical test between these models. If the parser maintains all grammatically possible analyses in parallel, it always has the correct analysis available when the disambiguating word arrives — no reanalysis needed, no measurable slowdown. The serial model predicts difficulty precisely because the parser committed to the wrong analysis and must now discard it. Reading-time studies and ERP data showing processing disruption exactly at the disambiguation point support the serial model with reanalysis."
+  explanation: "The garden-path effect is the key empirical test between these models. If the parser maintains all grammatically possible analyses in parallel, it always has the correct analysis available when the disambiguating word arrives — no reanalysis needed, no measurable slowdown. The serial model predicts difficulty precisely because the parser committed to the wrong analysis and must now discard it. Reading-time studies and ERP data showing processing disruption exactly at the disambiguation point rule out a parallel parser that keeps every analysis equally active, though ranked parallel models also predict this disruption."
 
 - question: "The 'minimal attachment' heuristic in sentence parsing causes garden-path errors because it systematically favors syntactically simpler analyses, which happen to be wrong for sentences with reduced relative clauses."
   type: true-false
@@ -55,7 +63,7 @@ Garden-path sentences like 'The horse raced past the barn fell' temporarily misl
 - question: "Garden-path effects demonstrate a fundamental limitation of the human language-processing system: it can seldom handle sentences with reduced relative clauses."
   type: true-false
   answer: false
-  explanation: "Humans can and do understand garden-path sentences — they just require reanalysis and extra processing time. The garden-path effect reveals not a limitation but an architectural feature: the parser commits early to the most probable analysis (an efficient strategy for normal language) and recovers when that analysis fails. With re-reading or additional context, comprehenders always reach the correct interpretation. The difficulty is in the recovery cost, not an inability to process reduced relative clauses."
+  explanation: "Humans can and do understand garden-path sentences — they just require reanalysis and extra processing time. The garden-path effect reveals not a limitation but an architectural feature: the parser commits early to the most probable analysis (an efficient strategy for normal language) and recovers when that analysis fails. With re-reading or additional context, comprehenders usually reach the correct interpretation, though traces of the first parse can linger. The difficulty is in the recovery cost, not an inability to process reduced relative clauses."
 
 - question: "Why does the 'minimal attachment' heuristic cause processing errors in highly skilled readers, even though those readers know the grammar that would allow them to consider alternative analyses?"
   type: short-answer
@@ -71,4 +79,4 @@ Read this sentence slowly: *"The horse raced past the barn fell."* Most people g
 
 The principle behind the error is **minimal attachment**: when the parser encounters a structural ambiguity, it prefers the analysis that builds the simplest phrase structure — fewest nodes, most direct attachment. A main clause with "raced" as the main verb is structurally simpler than a relative clause modifying the subject; hence the default. **Late closure** is a related heuristic: new material is attached to the current phrase being built rather than starting a new one. These aren't flaws — they're efficient strategies that succeed the vast majority of the time. Most sentences don't have the ambiguous structure that produces garden paths; the heuristics are tuned to the statistics of normal language.
 
-The garden-path effect has important implications for parsing models. A **serial parser** that builds one analysis at a time (like the standard explanation above) predicts the garden-path effect naturally: you commit to one parse, and when it fails, you reanalyze. A **parallel parser** that maintains all analyses simultaneously would not predict difficulty — you'd just switch to the right analysis without effort. The evidence from reading time studies and ERP (brain wave) data strongly favors the serial model with subsequent reanalysis: comprehenders show measurable difficulty exactly at the point of disambiguating "fell," suggesting they really do build and then repair the wrong structure. The cost of reanalysis depends on how far the parser has committed and how much structure must be discarded — a useful window into the computational architecture of sentence comprehension.
+The garden-path effect has important implications for parsing models. A **serial parser** that builds one analysis at a time (like the standard explanation above) predicts the garden-path effect naturally: you commit to one parse, and when it fails, you reanalyze. A **parallel parser** that keeps all analyses equally active would not predict difficulty — you'd just switch to the right analysis without effort. Reading time studies and ERP (brain wave) data rule out that simple version: comprehenders show measurable difficulty exactly at the point of disambiguating "fell." A serial parser explains this as building and then repairing the wrong structure, but ranked parallel models, which keep the unlikely analysis only weakly active, also predict the slowdown, so the serial-versus-parallel question remains debated. The cost of reanalysis depends on how far the parser has committed and how much structure must be discarded — a useful window into the computational architecture of sentence comprehension.

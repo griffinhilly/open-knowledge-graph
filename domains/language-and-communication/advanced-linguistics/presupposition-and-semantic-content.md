@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Presuppositions are background assumptions that must be true for a sentence to have a truth value. 'The king of France is bald' presupposes a unique king of France exists; if false, the statement is neither true nor false. Presuppositions survive under negation, conditionals, and questions—a key test distinguishing them from assertions, revealing a fundamental division in linguistic content.
 
+## How It's Best Learned
+Run the family-of-sentences test. Put "John stopped smoking" in four frames (plain, negated, as a question, and as the "if" clause of a conditional) and check whether "John used to smoke" survives each time. Repeat with "know", "again" and an it-cleft. Then compare an entailment, such as "Kim killed the plant" leading to "the plant died", which disappears under negation.
+
+## Common Misconceptions
+- Presuppositions can never be cancelled. (Under negation they sometimes can: "The king of France isn't bald; there is no king of France" is coherent, though marked.)
+- A presupposition projects out of every conditional. (When the "if" clause supplies it, it is filtered out. "If John used to smoke, he has stopped" does not presuppose that John used to smoke.)
+- A presupposition must already be known to the hearer, or the sentence fails. (Speakers often present new information as presupposed, as in "Sorry I'm late, my car broke down" said to someone who did not know about the car. Hearers usually accommodate it without objection.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ Presuppositions are background assumptions that must be true for a sentence to h
 - question: "Presuppositions and conversational implicatures are both types of content that go beyond the literal semantic content of a sentence, so they behave similarly — both survive negation and are difficult to cancel."
   type: true-false
   answer: false
-  explanation: "Presuppositions and implicatures differ in a crucial way: implicatures are *defeasible* — they can be cancelled without contradiction. If I say 'Some students passed' and you ask if all did, I can add 'In fact, all of them did' without contradiction, cancelling the implicature that not all passed. But presuppositions resist cancellation: you cannot say 'John stopped smoking, but he never smoked' without contradiction (or at least radical pragmatic incoherence). This defeasibility test cleanly separates implicatures (pragmatic, cancellable) from presuppositions (semantic background, not cancellable)."
+  explanation: "Presuppositions and implicatures differ in a crucial way: implicatures are *defeasible* — they can be cancelled without contradiction. If I say 'Some students passed' and you ask if all did, I can add 'In fact, all of them did' without contradiction, cancelling the implicature that not all passed. But presuppositions resist cancellation: you cannot say 'John stopped smoking, but he never smoked' without contradiction (or at least radical pragmatic incoherence). This defeasibility test cleanly separates implicatures (pragmatic, cancellable) from presuppositions (semantic background, much harder to cancel)."
 
 - question: "What is 'presupposition projection,' and why does it serve as the key diagnostic test distinguishing presuppositions from ordinary entailments?"
   type: short-answer

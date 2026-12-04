@@ -20,7 +20,15 @@ status: validated
 # Implicature and Logical Form
 
 ## Core Idea
-Conversational implicatures arise from Grice's maxim violations and depend on logical form. 'Some students passed' conversationally implicates 'not all passed' (scalar implicature). Formal semantics distinguishes logical form (semantic content, where 'some' is existentially quantified) from pragmatic enrichment (why a speaker chose 'some' over 'all'). This distinction unifies semantic and pragmatic phenomena under a rigorous framework.
+Conversational implicatures arise from reasoning about Grice's maxims and depend on logical form. 'Some students passed' conversationally implicates 'not all passed' (scalar implicature). Formal semantics distinguishes logical form (semantic content, where 'some' is existentially quantified) from pragmatic enrichment (why a speaker chose 'some' over 'all'). This distinction unifies semantic and pragmatic phenomena under a rigorous framework.
+
+## How It's Best Learned
+Run three tests on "Some students passed". Cancel the inference ("Some passed; in fact, all did"), reinforce it ("Some, but not all, passed", which is not redundant), and embed it in an "if" clause ("If some students passed, the teacher will be pleased"), where the "not all" reading usually drops out. An entailment fails the first two tests, which is what separates it from an implicature.
+
+## Common Misconceptions
+- "Some" means "some but not all". (Its literal content is "at least one". The "not all" part is an implicature, which is why "Some passed; in fact, all did" is coherent.)
+- The implicature tells the hearer that the speaker knows not all passed. (Quantity reasoning alone yields "the speaker does not know that all passed". The stronger reading needs the extra assumption that the speaker is well informed.)
+- Any stronger statement the speaker could have made triggers a scalar implicature. (Only a limited set of alternatives counts, usually words on the same scale, such as "some" and "all". If every stronger statement counted, "some" would also compete with "some but not all", and the resulting inferences would contradict each other.)
 
 ## Questions
 
@@ -58,7 +66,7 @@ Conversational implicatures arise from Grice's maxim violations and depend on lo
 - question: "Explain what a Horn scale is and how it generates scalar implicatures through the maxim of quantity."
   type: short-answer
   answer: "A Horn scale is an ordered set of expressions ⟨weaker, stronger⟩ where each stronger expression asymmetrically entails all weaker ones (e.g., ⟨some, most, all⟩; ⟨possible, probable, certain⟩; ⟨or, and⟩). When a speaker uses a weaker expression from a scale, the maxim of quantity — 'be as informative as required' — implies she is not in a position to use a stronger one. A listener reasons: the speaker knows which expression applies; she chose 'some' rather than 'all'; if 'all' were true, she would have said 'all'; therefore she must believe 'all' is false. This reasoning generates the scalar implicature 'not all' from the use of 'some.'"
-  explanation: "The same logic applies across all Horn scales. 'It's possible he's home' implicates 'it's not certain he's home' because the speaker could have said 'certain' and didn't. 'I'll have coffee or tea' implicates 'I won't have both' because the speaker could have said 'and' and didn't. In each case, the choice of a weaker term from a scale of alternatives, combined with the assumption of cooperativity, licenses the inference that the stronger term does not hold. This generalizes Grice's informal notion of relevance into a formal, scale-based mechanism."
+  explanation: "The same logic applies across all Horn scales. 'It's possible he's home' implicates 'it's not certain he's home' because the speaker could have said 'certain' and didn't. 'I'll have coffee or tea' implicates 'I won't have both' because the speaker could have said 'and' and didn't. In each case, the choice of a weaker term from a scale of alternatives, combined with the assumption of cooperativity, licenses the inference that the stronger term does not hold. This generalizes Grice's informal maxim of quantity into a formal, scale-based mechanism."
 ```
 
 ## Explainer

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Montague semantics assigns denotations to natural language expressions compositionally using lambda calculus and higher-order logic. Every syntactic phrase receives a semantic translation, and sentence meaning is a function of parts and grammatical arrangement. It demonstrates that natural language has mathematically precise semantics despite apparent irregularities, unifying syntax and semantics.
 
+## How It's Best Learned
+Give "John sleeps" and "Every linguist sleeps" parallel derivations. Lift John to λP.P(j) so both subjects have type ⟨⟨e,t⟩,t⟩, apply each to λx.sleep(x), and check that the first reduces to sleep(j). Then ask why "John seeks a unicorn" can be true when no unicorns exist, which an extensional treatment of "a unicorn" cannot capture.
+
+## Common Misconceptions
+- Compositionality fails for ambiguous sentences, because one string has two meanings. (An ambiguous sentence gets more than one derivation, and each derivation is compositional. Montague's system gives "Every man loves a woman" two analyses, one for each scope reading.)
+- Montague semantics is the translation of English into logic. (The logical translation is a convenience. What matters is the model-theoretic interpretation, and Montague showed that the intermediate logical language can in principle be eliminated.)
+- Lifting a name to a quantifier type changes what the name refers to. (λP.P(j) holds of exactly the properties John has, so it carries the same information as j itself.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Montague semantics assigns denotations to natural language expressions compositi
   answer: 1
   explanation: "Compositionality (the Fregean principle) holds that sentence meaning is a function of sub-expression meanings and their mode of combination. This is what allows Montague semantics to give a recursive, rule-by-rule account of meaning rather than listing meanings for infinitely many sentences."
 
-- question: "In Montague semantics, a noun phrase like 'most student' and a proper name like 'John' both denote the same semantic type — they both pick out individual entities in the model."
+- question: "In Montague semantics, a noun phrase like 'every student' and a proper name like 'John' both denote the same semantic type — they both pick out individual entities in the model."
   type: true-false
   answer: false
   explanation: "Proper names like 'John' can be treated as denoting individuals (type e), but quantificational NPs like 'every student' denote generalized quantifiers — functions from sets to truth values (type <<e,t>,t>). One of Montague's key insights is that NPs must be assigned a uniform type, which requires lifting proper names to the generalized quantifier type as well."

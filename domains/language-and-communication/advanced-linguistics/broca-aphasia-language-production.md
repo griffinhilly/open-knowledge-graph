@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Broca's aphasia, from left inferior frontal damage, causes agrammatism: impaired production of function words and complex syntax, while lexical meaning and comprehension remain relatively preserved. This dissociation reveals distinct neural systems for grammar and lexicon, highlighting frontal regions' importance for syntactic structure building and explaining why grammatical versus semantic deficits can diverge in neural disease.
 
+## How It's Best Learned
+Compare transcripts of a Broca's speaker and a Wernicke's speaker describing the same scene, such as the Cookie Theft picture, and tag every word as content or function. Then test comprehension with reversible passives ("The cat was chased by the dog") and non-reversible ones ("The apple was eaten by the boy"). The first kind can be understood only through syntax, which is where agrammatic listeners slip.
+
+## Common Misconceptions
+- Broca's aphasia is a speech-motor problem: patients know their grammar but cannot get the words out. (Many patients do have motor speech difficulty, but agrammatism often also shows up in their writing and in their comprehension of reversible passives, which a motor deficit alone cannot explain.)
+- Comprehension is intact in Broca's aphasia. (It is relatively preserved for simple active sentences, but many patients misunderstand passives and object relatives, where the syntax is the only cue to who did what to whom.)
+- Broca's aphasia comes from damage confined to Broca's area. (Lesions that cause lasting Broca's aphasia usually extend beyond Broca's area into surrounding frontal cortex and the white matter beneath it. Damage limited to Broca's area tends to cause milder or shorter-lived deficits.)
+- Agrammatic speakers drop every function word and ending. (Omission is partial and varies across patients and languages. Where a bare stem is not a possible word, patients more often use a wrong inflection than leave it off.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +51,7 @@ Broca's aphasia, from left inferior frontal damage, causes agrammatism: impaired
   answer: 1
   explanation: "Broca's aphasics rely on a pragmatic heuristic: assign agent role to the first noun. This works for active sentences ('The girl rode the bicycle') where word order matches canonical agent-first structure, but fails for passives, where the first noun is the patient, not the agent. The patient interprets 'The bicycle was ridden by the girl' as 'bicycle acted on girl.' This shows that even comprehension in Broca's aphasia is impaired for syntactically complex structures — it is not fully preserved. Option D overstates the comprehension deficit; simple active sentences are understood."
 
-- question: "Broca's aphasics have fully intact comprehension for most sentence types, because Wernicke's area — responsible for language comprehension — is undamaged."
+- question: "Broca's aphasics have fully intact comprehension for all sentence types, because Wernicke's area — responsible for language comprehension — is undamaged."
   type: true-false
   answer: false
   explanation: "Comprehension is 'relatively' preserved in Broca's aphasia, not fully intact. For simple active sentences where word order provides an unambiguous cue to meaning, comprehension is adequate. But for syntactically complex sentences — passives, center-embedded clauses, object relative clauses — Broca's aphasics fail, because understanding these requires active grammatical parsing that depends on the damaged frontal region. The division of language into 'production = Broca's' and 'comprehension = Wernicke's' is an oversimplification."
@@ -50,7 +59,7 @@ Broca's aphasia, from left inferior frontal damage, causes agrammatism: impaired
 - question: "The double dissociation between Broca's and Wernicke's aphasia provides evidence that grammar and lexical semantics are neurally distinct systems."
   type: true-false
   answer: true
-  explanation: "A double dissociation is the strongest neurological evidence for distinct systems: Broca's patients show impaired grammar with relatively preserved lexical semantics; Wernicke's patients show impaired lexical semantics with fluent but grammatically intact (though meaningless) speech. If grammar and semantics were processed by a single unified system, damage would impair both equally. The pattern instead shows that the brain can lose one while preserving the other, implying they are implemented separately."
+  explanation: "A double dissociation is the strongest neurological evidence for distinct systems: Broca's patients show impaired grammar with relatively preserved lexical semantics; Wernicke's patients show impaired lexical semantics with fluent, largely well-formed (though often meaningless) speech. If grammar and semantics were processed by a single unified system, damage would impair both equally. The pattern instead shows that the brain can lose one while preserving the other, implying they are implemented separately."
 
 - question: "Why is the speech produced by Broca's aphasics described as 'telegraphic,' and what does this specific pattern of impairment reveal about how the brain organizes language?"
   type: short-answer
@@ -68,5 +77,5 @@ Why does this pattern occur? The leading explanation is that **Broca's area is s
 
 An important nuance: comprehension in Broca's aphasia is "relatively" preserved, not fully intact. For simple sentences, especially active constructions where word order makes meaning clear ("The dog chased the cat"), comprehension is adequate. But for syntactically complex sentences where grammatical structure carries the meaning — passives, object relatives ("The dog that the cat chased was brown") — Broca's aphasics often fail. They tend to default to **canonical role assignment**: interpreting the first noun as the agent, regardless of whether the syntax supports that reading. This tells us that their comprehension, too, relies partly on pragmatic heuristics rather than grammatical parsing.
 
-The broader significance is what Broca's aphasia reveals about the **architecture of language**. The double dissociation between Broca's and Wernicke's aphasia — Broca's patients produce agrammatic speech but understand reasonably; Wernicke's patients produce fluent but semantically incoherent speech and comprehend poorly — suggests that grammar and lexical semantics are not the same thing neurally. This is consistent with linguistic theories that distinguish syntactic computation from semantic interpretation, and it means that neurolinguistics and formal linguistics have been engaged in a productive mutual conversation: brain lesion data constrains theories of language structure, and linguistic theory provides precise vocabulary for describing what is impaired. Broca's aphasia was not just a medical curiosity; it was the first experimental evidence that the brain treats grammar as a separable, localizable function.
+The broader significance is what Broca's aphasia reveals about the **architecture of language**. The double dissociation between Broca's and Wernicke's aphasia — Broca's patients produce agrammatic speech but understand reasonably; Wernicke's patients produce fluent but semantically incoherent speech and comprehend poorly — suggests that grammar and lexical semantics are not the same thing neurally. This is consistent with linguistic theories that distinguish syntactic computation from semantic interpretation, and it means that neurolinguistics and formal linguistics have been engaged in a productive mutual conversation: brain lesion data constrains theories of language structure, and linguistic theory provides precise vocabulary for describing what is impaired. Broca's aphasia was not just a medical curiosity; it became a key line of evidence that the brain treats grammar as a separable, localizable function.
 

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Neural language models use deep learning to assign probabilities to word sequences. The transformer architecture, based on attention mechanisms, processes sequences in parallel by computing weighted combinations of all positions' representations. Large language models trained on billions of words achieve remarkable performance on generation and comprehension tasks, raising questions about the relationship between statistical pattern-matching and human linguistic knowledge.
 
+## How It's Best Learned
+Score minimal pairs with a small open model. Compare the probabilities of "are" and "is" after "The keys to the cabinet", then add more intervening nouns and clauses and watch how the preference holds up. Run the same test on a bigram model, which sees only "cabinet" and so is likely to favor "is", to see what attention over the whole prefix adds.
+
+## Common Misconceptions
+- A token is a word. (Most models split text into subword pieces, so a rare word may be several tokens that the model predicts one piece at a time.)
+- Language models copy sentences from their training data. (They assign probabilities to sequences never seen in training and can extend patterns such as agreement to new sentences, though how far this generalization goes is debated.)
+- Attention weights show why a model made its prediction. (Attention is one part of the computation. Feed-forward layers, multiple heads and multiple layers also shape the output, and researchers debate how much attention weights explain.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ Neural language models use deep learning to assign probabilities to word sequenc
 
 - question: "Why does the transformer's attention mechanism give it an advantage over step-by-step sequential processing for understanding language? Give an example of a sentence type where this advantage is particularly important."
   type: short-answer
-  answer: "In sequential architectures, information propagates one step at a time, so connecting a verb to its subject across a long embedded clause requires the model to maintain that information through every intervening word — it can fade or be overwritten. The attention mechanism allows any position to directly attend to any other position in a single step, regardless of distance. Example: in 'The lawyer who the journalist interviewed knew the senator,' the model must connect 'knew' to 'lawyer' as subject-verb pair, skipping over the embedded relative clause 'who the journalist interviewed.' With attention, the model can directly weight 'lawyer' highly when processing 'knew'; with sequential processing, the relationship must survive being threaded through five intervening words."
+  answer: "In sequential architectures, information propagates one step at a time, so connecting a verb to its subject across a long embedded clause requires the model to maintain that information through every intervening word — it can fade or be overwritten. The attention mechanism allows any position to directly attend to any other position in a single step, regardless of distance. Example: in 'The lawyer who the journalist interviewed knew the senator,' the model must connect 'knew' to 'lawyer' as subject-verb pair, skipping over the embedded relative clause 'who the journalist interviewed.' With attention, the model can directly weight 'lawyer' highly when processing 'knew'; with sequential processing, the relationship must survive being threaded through four intervening words."
   explanation: "Long-distance dependencies are a classic challenge for sequential architectures — often called the 'vanishing gradient' problem at its extreme. Attention's parallel structure sidesteps this by making distance in the sequence irrelevant to the directness of the connection, which is why transformers outperform sequential models on language tasks that require integrating information across long spans."
 ```
 
