@@ -28,6 +28,12 @@ Dialogue in fiction functions on two levels: what characters say (explicit meani
 ## How It's Best Learned
 Analyze a conversation where subtext contradicts speech. Notice how silences, interruptions, or evasions reveal more than direct statement.
 
+## Common Misconceptions
+- Subtext means a character is lying. (Subtext is any meaning carried beneath the words. A sincere speaker can convey feelings they cannot name or do not know they have.)
+- If the writer wants readers to grasp a feeling, a character should state it outright. (A stated feeling tells the reader an emotion. An implied one makes the reader infer it, which often lands with more force.)
+- Subtext lives in the words characters say. (Silence, interruption, a change of subject, or a non-answer can carry subtext as strongly as any line of speech.)
+- Subtext is whatever a reader chooses to read into a conversation. (Inference is anchored in the text: the context, the character's established patterns, and the gap between the question asked and the answer given all limit what can be read.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Fiction employs different modes of the unreal along a spectrum: realism with magical elements accepted without explanation (magical realism), secondary worlds with their own consistent logic (fantasy), and modes where the impossible violates realistic rules. Each mode creates different reader expectations and philosophical effects.
 
+## How It's Best Learned
+Place three texts on one spectrum: One Hundred Years of Solitude for magical realism, a secondary-world fantasy you know well, and The Turn of the Screw for Todorov's fantastic. Ask the same three questions of each: does the text explain the impossible, how do characters react to it, and what can this mode do that realism cannot? Then imagine The Turn of the Screw with the ghosts confirmed, and name what is lost.
+
+## Common Misconceptions
+- Any story with magic in it is fantasy. (The way the impossible enters the story matters. Fantasy typically builds a rule-governed secondary world, magical realism treats magic as ordinary and unexplained, and Todorov's fantastic keeps the reader unsure whether anything supernatural happened.)
+- Magical realism is fantasy set in the real world. (Magical realism is defined less by setting than by treatment. Its magic is not systematized and characters accept it as ordinary, so it reads as a cultural fact rather than a law of the world.)
+- Todorov's "fantastic" covers every story with supernatural events. (Todorov used the term for the hesitation between a natural and a supernatural explanation. When the text resolves that hesitation, the story becomes uncanny or marvelous in his terms.)
+- The choice of mode is a genre label with no effect on meaning. (The mode decides what the unreal can do: comment on the real, test consequences inside coherent rules, or unsettle the reader's sense of what is real.)
+
 ## Questions
 
 ```yaml

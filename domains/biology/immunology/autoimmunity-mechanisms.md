@@ -23,7 +23,15 @@ status: validated
 # Autoimmunity and Autoimmune Disease
 
 ## Core Idea
-Autoimmunity results from loss of self-tolerance through genetic predisposition (HLA associations), environmental triggers (infections, molecular mimicry), and breakdown of regulatory mechanisms (Treg deficiency, Breg dysfunction). Autoimmune diseases range from organ-specific (Type 1 diabetes, rheumatoid arthritis) to systemic (lupus). Diagnosis relies on detecting pathogenic autoantibodies and autoreactive T cells.
+Autoimmunity results from loss of self-tolerance through genetic predisposition (HLA associations), environmental triggers (infections, molecular mimicry), and breakdown of regulatory mechanisms (Treg deficiency, Breg dysfunction). Autoimmune diseases range from organ-specific (Type 1 diabetes, Hashimoto's thyroiditis) to systemic (lupus). Diagnosis relies on detecting pathogenic autoantibodies and autoreactive T cells.
+
+## How It's Best Learned
+Use a multi-hit worksheet. For one organ-specific disease, such as Type 1 diabetes, and one systemic disease, such as lupus, fill in four boxes: genetic risk, possible trigger, failed tolerance checkpoint and target antigen. Then explain why identical twins who share an HLA risk allele can differ in disease status. Rheumatic fever makes a clear worked example of molecular mimicry.
+
+## Common Misconceptions
+- Carrying an HLA risk allele means a person will develop the disease. (Most carriers of risk alleles do not develop the disease. It usually takes genetic risk, an environmental trigger and failed regulation together.)
+- Healthy people have no self-reactive lymphocytes. (Some self-reactive T and B cells escape central tolerance in healthy people as well. Peripheral mechanisms such as anergy and regulatory T cells normally keep them in check.)
+- Autoimmune diseases are caused by autoantibodies alone. (Many involve autoreactive T cells as well. In Type 1 diabetes, T cells drive much of the destruction of pancreatic β cells.)
 
 ## Questions
 

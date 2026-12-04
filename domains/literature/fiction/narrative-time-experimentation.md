@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Rather than following strict chronological order, experimental narratives disrupt, reverse, or collapse time. Flashbacks, flash-forwards, cyclical structures, and simultaneous timelines create meaning through temporal manipulation. This form reflects modernist interest in how consciousness actually experiences time—non-sequentially and associatively rather than chronologically.
 
+## How It's Best Learned
+Take a short story told out of order, such as Faulkner's "A Rose for Emily," which opens with its main character's funeral, and rebuild its fabula. List the main events in the order they happened, then number them in the order the story presents them. For each jump, ask what the reader knows at that point that chronological order would have withheld, or revealed too soon.
+
+## Common Misconceptions
+- The real story is the chronological one, and the scrambled order is decoration on top. (In experimental fiction the order of presentation produces meaning. Changing it changes what the reader knows at each point, and so what each scene means.)
+- Flashbacks are what make a narrative experimental. (Flashbacks are common in conventional fiction too. Experimental narratives use disrupted order as the structure itself, not as an occasional device.)
+- Starting with the ending ruins the suspense. (It moves the question from what will happen to how and why it happened, and creates dramatic irony as characters move toward an outcome the reader already knows.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Rather than following strict chronological order, experimental narratives disrup
 - question: "In experimental fiction, flashbacks and flash-forwards are primarily decorative techniques — emotional enhancements layered onto an essentially chronological narrative that could function without them."
   type: true-false
   answer: false
-  explanation: "In experimental fiction, temporal techniques are structural, not decorative. When Vonnegut's Slaughterhouse-Five opens 'Billy Pilgrim has come unstuck in time' and proceeds non-chronologically throughout, the structure enacts the novel's argument about how trauma disrupts the mind's capacity to sequence experience causally. Remove the temporal disruption and you don't have the same novel with a different style — you have a different novel with a different argument. The distinction between decorative (could be removed without changing meaning) and structural (is the meaning) is central to formal analysis of experimental fiction."
+  explanation: "In experimental fiction, temporal techniques are structural, not decorative. When Vonnegut's Slaughterhouse-Five announces 'Billy Pilgrim has come unstuck in time' and proceeds non-chronologically throughout, the structure enacts the novel's argument about how trauma disrupts the mind's capacity to sequence experience causally. Remove the temporal disruption and you don't have the same novel with a different style — you have a different novel with a different argument. The distinction between decorative (could be removed without changing meaning) and structural (is the meaning) is central to formal analysis of experimental fiction."
 
 - question: "Modernist interest in experimental narrative time reflects a philosophical investment in subjective, felt time — how memory and consciousness actually experience duration — rather than objective clock time."
   type: true-false
@@ -69,7 +77,7 @@ Rather than following strict chronological order, experimental narratives disrup
 
 From your study of narrative pacing, you know that a narrator controls not just what is shown but when and how fast. Experimental narrative time takes that control further: it abandons the default assumption that story events should be presented in the order they occurred. The result is that time itself becomes a formal element — not just a container for the story but a material the writer shapes.
 
-The most basic temporal technique is the **anachrony** — any departure from strict chronological order. A **flashback** (or *analepsis* in Gérard Genette's terminology) presents earlier events after later ones; a **flash-forward** (*prolepsis*) previews what is yet to come. These techniques exist in conventional fiction too — a character remembering their childhood is a flashback — but experimental fiction uses them structurally, not just decoratively. When *Slaughterhouse-Five* opens "Billy Pilgrim has come unstuck in time," the non-chronological structure is the novel's argument: that trauma destroys the mind's ability to sequence experience causally.
+The most basic temporal technique is the **anachrony** — any departure from strict chronological order. A **flashback** (or *analepsis* in Gérard Genette's terminology) presents earlier events after later ones; a **flash-forward** (*prolepsis*) previews what is yet to come. These techniques exist in conventional fiction too — a character remembering their childhood is a flashback — but experimental fiction uses them structurally, not just decoratively. When *Slaughterhouse-Five* announces "Billy Pilgrim has come unstuck in time," the non-chronological structure is the novel's argument: that trauma destroys the mind's ability to sequence experience causally.
 
 Your study of the psychological novel and stream-of-consciousness prepared you for the deeper motivation here. Modernist writers like Virginia Woolf, Marcel Proust, and William Faulkner were interested in how memory actually works. Memory does not proceed forward; it loops, intrudes, collapses the present into the past. Proust's *In Search of Lost Time* is structured around involuntary memory — the taste of a madeleine unlocks years of the past, and the novel follows that associative cascade rather than the calendar. Time in these novels is **subjective time**: felt duration, not clock duration. A childhood afternoon can occupy a hundred pages; years can pass in a paragraph.
 

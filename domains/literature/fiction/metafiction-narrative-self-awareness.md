@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Metafiction is fiction conscious of its own constructed, fictional nature: it breaks the fourth wall, acknowledges the narrator, comments on storytelling itself, or foregrounds narrative artificiality. Rather than creating illusion of reality, metafiction reveals and plays with the mechanics of fiction-making, often to philosophical or comic effect.
 
+## How It's Best Learned
+Sort moments of self-awareness by intensity: a narrator addressing the reader, a narrator admitting what they chose to leave out, and a character or author crossing the line between story and storyteller. The narrator's interruptions in Tristram Shandy make a good starting set. For each moment, ask why the break comes there and what it does to your trust in the narrator.
+
+## Common Misconceptions
+- Metafiction destroys the reader's emotional engagement. (It changes the kind of engagement rather than ending it. A text's self-awareness can be part of its emotional effect.)
+- Metafiction is a postmodern invention. (Self-conscious narration is much older. Don Quixote and Tristram Shandy, both written centuries before postmodernism, draw attention to their own construction.)
+- When a narrator admits the story is constructed, the narrator must be unreliable. (Acknowledging construction is different from deceiving the reader. A narrator can be candid about choosing what to tell.)
+- Metafiction is a clever trick with no purpose beyond itself. (Each break is a rhetorical act that can serve philosophical, comic, or critical ends. Analysis asks what it accomplishes at that moment.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +76,7 @@ Metafiction is fiction conscious of its own constructed, fictional nature: it br
 
 From your study of narrative structures, you know that fiction ordinarily creates an illusion — we accept characters as real, events as happening, and the narrator as a transparent window onto a story-world. Metafiction is what happens when a text refuses to maintain that illusion. It draws your attention to the fact that what you're reading is constructed, narrated, edited, and shaped by choices. The curtain is pulled back not to ruin the story but to make the mechanics of fiction-making part of the subject.
 
-Metafiction operates at different levels of intensity. At its lightest, it is a narrator who addresses the reader directly ("Dear reader, I married him") — a small acknowledgment that someone is telling this to someone else. At its most disorienting, a character discovers they are a character in a novel, or the author appears as a figure in their own text, or the narrative begins contradicting itself while commenting on why such contradictions are unavoidable. What connects all these variants is the same structural move: the text making its own construction visible.
+Metafiction operates at different levels of intensity. At its lightest, it is a narrator who addresses the reader directly ("Reader, I married him") — a small acknowledgment that someone is telling this to someone else. At its most disorienting, a character discovers they are a character in a novel, or the author appears as a figure in their own text, or the narrative begins contradicting itself while commenting on why such contradictions are unavoidable. What connects all these variants is the same structural move: the text making its own construction visible.
 
 The reasons a writer might choose metafiction are thematically significant. A postmodern novel might use it to question whether "true" stories exist at all — to suggest that all narrative is selection, arrangement, and interpretation. A comic novel might use it for playful self-deprecation. A novel about storytelling itself (like *Don Quixote* or *Tristram Shandy*) uses metafiction because the subject demands it — you cannot write about the power of fiction without occasionally standing outside fiction. Metafiction can be destabilizing or liberating, depending on what the text does with its own self-awareness.
 

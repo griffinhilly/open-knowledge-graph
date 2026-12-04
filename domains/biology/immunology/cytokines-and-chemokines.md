@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Cytokines are secreted signaling molecules that coordinate immune responses through receptor binding on target cells. Chemokines are a specialized class that directs cell migration along concentration gradients. Cytokines can be pro-inflammatory (TNF-α, IL-1, IL-6) or anti-inflammatory (IL-10, TGF-β), and their balance determines immune outcome.
 
+## How It's Best Learned
+Make a table of TNF-α, IL-1, IL-6, IL-10, TGF-β and chemokines as a group, with columns for main source, target cells, local or systemic action, and effect. Then follow a splinter wound from macrophage detection to neutrophil arrival, naming the signal at each step. Compare a cytokine with insulin to fix the difference between paracrine and endocrine signaling.
+
+## Common Misconceptions
+- Each cytokine has one specific job. (Many cytokines act on several cell types with different effects, and different cytokines can overlap in effect.)
+- Chemokines are a separate class of molecules from cytokines. (Chemokines are a subfamily of cytokines specialized for directing cell migration along gradients.)
+- Anti-inflammatory cytokines are harmful because they weaken defense. (IL-10 and TGF-β help end responses and support repair. Too little of them can contribute to chronic inflammation.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Cytokines are secreted signaling molecules that coordinate immune responses thro
   options:
     - "Cytokines are always produced exclusively by dedicated immune glands, while hormones come from any cell"
     - "Cytokines act only through the bloodstream on distant organs; hormones act locally"
-    - "Cytokines are produced transiently by many cell types, often acting locally on nearby cells; hormones are secreted continuously by dedicated glands and act systemically"
+    - "Cytokines are produced transiently by many cell types, often acting locally on nearby cells; hormones are typically secreted by dedicated glands and act systemically"
     - "Cytokines suppress immune responses, while hormones activate them"
   answer: 2
   explanation: "Classical hormones are produced by specialized glands (pancreas, adrenal cortex, thyroid) and travel through the bloodstream to distant targets. Cytokines, by contrast, can be produced by macrophages, T cells, endothelial cells, and many others — and they typically act in paracrine fashion on nearby cells, often within the local tissue environment. They are also produced transiently in response to specific threats rather than continuously. These differences reflect the immune system's need for rapid, localized coordination rather than systemic metabolic regulation."

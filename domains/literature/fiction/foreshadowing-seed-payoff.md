@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Foreshadowing is the strategic planting of details, dialogue, or events early in narrative that will resonate or gain significance later. Effective foreshadowing operates subtly—hidden in plain sight—so readers don't anticipate the payoff but recognize its rightness in retrospect, creating satisfaction and inevitability.
 
+## How It's Best Learned
+Reread a short story whose ending you already know and list every early detail the ending activates. For each seed, note where it sits in the plot and what it was disguised as on the first pass: atmosphere, a character quirk, or a throwaway line. Then rewrite one seed as an open warning and compare how the ending lands.
+
+## Common Misconceptions
+- Foreshadowing means hinting clearly at what will happen so readers can see it coming. (Heavy hints turn recognition into prediction. Effective seeds are disguised so the payoff feels surprising in the moment and inevitable in retrospect.)
+- Chekhov's gun means an important object should be pointed out to the reader. (Chekhov's principle concerns economy: a detail that is planted should be used. It does not call for drawing attention to the detail, and a conspicuous gun can spoil the payoff.)
+- A careful reader can spot every seed on the first reading. (Most seeds read as plain description until the payoff gives them their meaning. That is why rereading a novel after learning its ending changes the experience.)
+
 ## Questions
 
 ```yaml

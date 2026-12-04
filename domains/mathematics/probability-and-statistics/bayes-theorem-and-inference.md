@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Bayes' theorem: P(B_i|A)=P(A|B_i)P(B_i)/∑P(A|B_j)P(B_j). It enables updating prior beliefs P(B_i) to posterior beliefs P(B_i|A) given evidence A. This formula is foundational for statistical inference, machine learning, and decision-making under uncertainty.
 
+## How It's Best Learned
+Start from natural frequencies before the formula. Imagine 10,000 people, split them by the prior (1% sick), then split each group by the test's accuracy, and read off the share of positives who are sick. Redo it with 10% prevalence and watch the answer rise from about 16% to about 68%. Then match each branch of the tree to a term in Bayes' theorem.
+
+## Common Misconceptions
+- A 95%-accurate test means a positive result is 95% likely to be correct. (That confuses P(positive | disease) with P(disease | positive); with 1% prevalence and 95% sensitivity and specificity, the second is about 16%.)
+- The denominator P(A) can be dropped when you want the posterior probability. (Dropping it is fine for comparing hypotheses by ratio, but a posterior probability needs P(A) = ΣP(A|B_j)P(B_j) summed over every hypothesis in the partition.)
+- Once you have a posterior, the question is settled. (The posterior becomes the prior for the next piece of evidence; a second positive result from a test whose errors are independent of the first raises the probability of disease again.)
+
 ## Questions
 
 ```yaml
@@ -73,4 +81,4 @@ P(B|A) = P(A|B)P(B) / [P(A|B)P(B) + P(A|not-B)P(not-B)]
 
 Even with a highly accurate test, the positive predictive value is only 16% because the disease is rare. The low **prior** P(B) = 0.01 dominates. This example illustrates the fundamental structure: the **prior** P(B) encodes your pre-evidence belief; the **likelihood** P(A|B) encodes how probable the evidence is if the hypothesis is true; and the **posterior** P(B|A) is what you should believe *after* seeing the evidence.
 
-For statistical inference, the same logic applies with parameters instead of disease states. Suppose θ is a parameter (say, the bias of a coin) and x is observed data (say, 7 heads in 10 flips). Bayes' theorem gives: P(θ|x) ∝ P(x|θ) · P(θ). The **posterior distribution** over θ is proportional to the likelihood times the prior. This is the foundation of Bayesian statistics: instead of estimating a single point value for θ, you maintain and update an entire probability distribution over θ. Each new observation shifts the posterior, concentrating it around parameter values consistent with the data. The more data you observe, the less the prior matters and the more the likelihood dominates — in the limit, prior and posterior converge to the same answer, making Bayesian and frequentist methods agree asymptotically.
+For statistical inference, the same logic applies with parameters instead of disease states. Suppose θ is a parameter (say, the bias of a coin) and x is observed data (say, 7 heads in 10 flips). Bayes' theorem gives: P(θ|x) ∝ P(x|θ) · P(θ). The **posterior distribution** over θ is proportional to the likelihood times the prior. This is the foundation of Bayesian statistics: instead of estimating a single point value for θ, you maintain and update an entire probability distribution over θ. Each new observation shifts the posterior, concentrating it around parameter values consistent with the data. The more data you observe, the less the prior matters and the more the likelihood dominates — in the limit, posteriors from different reasonable priors converge to the same answer, making Bayesian and frequentist methods agree asymptotically.

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Regulatory T cells (Tregs) are specialized CD4+ cells that suppress immunity through IL-10 and TGF-β production, CTLA-4 ligation, and granzyme-mediated killing. Foxp3 is the master regulator of Treg development and function. Central tolerance (thymic negative selection) and peripheral tolerance (Treg-mediated suppression) together prevent autoimmunity.
 
+## How It's Best Learned
+Draw one Treg surrounded by its suppression tools: IL-10 and TGF-β, CTLA-4 competing for B7 on APCs, IL-2 consumption, and granzyme killing. For each, name the target cell and what it loses. Then read IPEX syndrome as a natural experiment: thymic selection appears normal, Foxp3 fails, and multi-organ autoimmunity follows. Finish by contrasting where and why thymic and peripheral Tregs form.
+
+## Common Misconceptions
+- Regulatory T cells are made in the thymus and nowhere else. (Thymic Tregs form there, but peripheral Tregs are induced from conventional CD4+ T cells, especially in the gut.)
+- Because the thymus deletes self-reactive T cells, Tregs are a minor backup. (Thymic deletion misses some self-reactive cells, and loss of Foxp3 causes severe autoimmunity even with apparently normal thymic selection.)
+- More Treg activity is always better for health. (Tumors can recruit Tregs to suppress antitumor immunity, which is one reason anti-CTLA-4 therapy can help some cancer patients.)
+
 ## Questions
 
 ```yaml

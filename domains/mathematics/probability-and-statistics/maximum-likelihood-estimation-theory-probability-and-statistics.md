@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 MLE θ̂ maximizes likelihood L(θ)=∏p(x_i|θ) or L(θ)=∏f(x_i|θ). Under regularity, MLEs are consistent, asymptotically normal, and efficient. Often found via log-likelihood ℓ(θ)=Σlog p(x_i|θ) by solving dℓ/dθ=0.
 
+## How It's Best Learned
+Plot the likelihood before differentiating. For 7 heads in 10 flips, graph L(θ) = θ⁷(1 − θ)³ on [0, 1] and see the peak at 0.7. Plot the log-likelihood, confirm the same peak, and derive θ̂ = k/n by setting dℓ/dθ = 0. Then repeat for an exponential sample, where the same steps give λ̂ = 1/x̄.
+
+## Common Misconceptions
+- The likelihood is the probability that θ is correct. (It is the probability of the observed data at each θ, read as a function of θ; it need not integrate to 1 over θ.)
+- MLEs are always unbiased. (Many are biased in finite samples; when the mean is also estimated, the MLE of a normal variance divides by n rather than n − 1 and so underestimates σ² on average.)
+- Setting the derivative to zero always finds the MLE. (The maximum can sit on a boundary or where the derivative does not exist; for a Uniform(0, θ) sample the MLE is the largest observation.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ MLE θ̂ maximizes likelihood L(θ)=∏p(x_i|θ) or L(θ)=∏f(x_i|θ). Under re
   answer: 1
   explanation: "MLE finds the θ̂ that maximizes L(θ) = C(10,7) θ⁷(1−θ)³. Taking the log-likelihood and differentiating gives θ̂ = 7/10 = 0.7. MLE makes no use of prior beliefs about whether the coin 'should' be fair — it answers only: which θ makes the data you observed most probable? A prior distribution is a Bayesian concept, not part of MLE."
 
-- question: "The likelihood function L(θ) is a probability distribution over the parameter θ and therefore integrates (or sums) to 1 over most possible values of θ."
+- question: "The likelihood function L(θ) is a probability distribution over the parameter θ and therefore integrates (or sums) to 1 over all possible values of θ."
   type: true-false
   answer: false
   explanation: "The likelihood function is not a probability distribution over θ. It doesn't integrate to 1 over θ and has no probabilistic interpretation as a distribution over parameter values. It is a function measuring the compatibility of the observed data with each value of θ. Treating it as a distribution over θ is the confusion that motivates Bayesian statistics — to get a proper distribution over θ you need a prior, which MLE does not use."
@@ -72,4 +80,4 @@ In practice, products of many small numbers are numerically unstable and analyti
 
 A worked example cements the idea. Suppose you flip a coin n times and observe k heads. The PMF is p(k|θ) = C(n,k) θᵏ(1−θ)ⁿ⁻ᵏ. The log-likelihood is ℓ(θ) = k log θ + (n−k) log(1−θ) plus a constant. Differentiating and solving gives θ̂ = k/n — the sample proportion. This is unsurprising, but it is exactly what MLE says: the proportion you observed is the value of θ that would have made what you saw most probable.
 
-Three asymptotic properties make MLE powerful beyond any single example. MLEs are **consistent** — as n → ∞, θ̂ converges to the true θ. They are **asymptotically normal** — the sampling distribution of θ̂ approaches a normal distribution, making inference tractable. And they are **efficient** — among all consistent estimators, MLEs achieve the smallest possible variance in the limit (the Cramér–Rao bound). These guarantees hold under "regularity conditions" — smoothness and identifiability constraints on the model — and they are the reason MLE is the workhorse of parametric estimation across statistics, machine learning, and econometrics.
+Three asymptotic properties make MLE powerful beyond any single example. MLEs are **consistent** — as n → ∞, θ̂ converges to the true θ. They are **asymptotically normal** — the sampling distribution of θ̂ approaches a normal distribution, making inference tractable. And they are **efficient** — their asymptotic variance attains the Cramér–Rao lower bound. These guarantees hold under "regularity conditions" — smoothness and identifiability constraints on the model — and they are the reason MLE is the workhorse of parametric estimation across statistics, machine learning, and econometrics.

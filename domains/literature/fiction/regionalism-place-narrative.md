@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Regional fiction treats geographical place as a character-shaping force. Distinct dialects, customs, landscapes, and social structures of a region determine character behavior and psychology. Regional literature often emphasizes local authenticity and specificity, resisting the homogenizing effects of national or cosmopolitan culture.
 
+## How It's Best Learned
+Run the transplant test on one regional work, such as Their Eyes Were Watching God. Imagine its characters moved to another region and list what would stop making sense: their speech, work, social rules, and beliefs. Then run the same test on a novel that is merely set somewhere specific. Finally, ask who frames the region in each book, and for what audience.
+
+## Common Misconceptions
+- Any story with a vivid, specific setting is regional fiction. (The mode treats place as a force that shapes characters. A setting that works as backdrop, however detailed, does not make a work regional.)
+- Dialect in regional fiction is local color added for flavor. (Dialect often marks how place shapes thought, and choices about how to render it raise the question of whose speech is treated as normal.)
+- Regional fiction is nostalgic writing about quaint places. (Some regional work sentimentalizes its subject, but the strongest shows local communities as alive, contradictory, and under real pressure.)
+
 ## Questions
 
 ```yaml

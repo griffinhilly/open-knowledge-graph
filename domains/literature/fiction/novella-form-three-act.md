@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The novella occupies a distinct formal space between short story and novel, allowing for character and plot development impossible in short stories while maintaining the intensity and focus of a single, concentrated arc. The form creates its own aesthetic possibilities and constraints through its particular length.
 
+## How It's Best Learned
+Read The Metamorphosis in one or two sittings and outline it scene by scene, marking any subplot or secondary storyline. Put that outline beside outlines of a short story and a novel you know, and compare how many arcs each one sustains. Then trace one recurring image, such as the dream of the farm in Of Mice and Men, and note what each return adds.
+
+## Common Misconceptions
+- A novella is defined by its word count. (Word count is a rough guide. The form is better identified by a single concentrated arc combined with room for sustained development.)
+- A novella is a short novel or a long short story. (It has its own logic: the focus of a short story with some of the developmental range of a novel, which gives it effects neither form reaches as easily.)
+- A good novella needs subplots to show the depth of a novel. (In many novellas, secondary characters serve the main arc rather than carrying their own storylines. Added subplots tend to dilute the concentrated pressure the form depends on.)
+
 ## Questions
 
 ```yaml

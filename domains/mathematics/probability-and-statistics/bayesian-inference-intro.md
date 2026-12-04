@@ -31,6 +31,11 @@ Bayesian inference uses Bayes' rule to update prior beliefs about parameters giv
 ## How It's Best Learned
 Apply Bayes' rule to simple problems with discrete parameters. Compare frequentist and Bayesian confidence/credible intervals. Choose sensible priors for familiar distributions. Recognize sensitivity of conclusions to prior specification.
 
+## Common Misconceptions
+- A flat prior means the analysis makes no assumptions. (A uniform prior is still a choice: a prior that is flat on θ is not flat on the log-odds of θ, and the likelihood model is an assumption too.)
+- The posterior mean lands on the observed proportion. (The posterior blends prior and data; with a Beta(2, 2) prior and 7 heads in 10 flips, the posterior Beta(9, 5) has mean 9/14 ≈ 0.64, between 0.5 and 0.7.)
+- Bayesian inference returns one best estimate of θ. (It returns a whole posterior distribution; the posterior mean, the mode and credible intervals are summaries read from it.)
+
 ## Questions
 
 ```yaml

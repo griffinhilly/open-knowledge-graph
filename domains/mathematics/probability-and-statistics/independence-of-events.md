@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Events A and B are independent if P(A|B)=P(A), equivalently P(A∩B)=P(A)P(B). Independence means information about one event provides no information about the other. Multiple independent events satisfy P(A₁∩...∩Aₙ)=P(A₁)⋯P(Aₙ).
 
+## How It's Best Learned
+Test independence with numbers on one die roll. Let A = "even" and B = "at most 4": P(A ∩ B) = 2/6 = 1/3 and P(A)P(B) = (1/2)(4/6) = 1/3, so they are independent. Change B to "at most 3" and the product rule fails (1/6 versus 1/4). Finish with the two-coin example of events that are pairwise but not mutually independent.
+
+## Common Misconceptions
+- Mutually exclusive events are independent. (If both have positive probability, learning that one occurred rules out the other, so they are strongly dependent.)
+- Events can be independent only if they come from physically separate experiments. (Independence is the numerical condition P(A ∩ B) = P(A)P(B); "even" and "at most 4" on a single die roll satisfy it.)
+- Checking every pair is enough to show that several events are mutually independent. (Pairwise independence does not imply mutual independence; every subset of the events must satisfy the product rule.)
+- After a run of heads, tails is due on the next independent flip. (Independent flips carry no memory, so a fair coin still lands tails with probability 1/2.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ Events A and B are independent if P(A|B)=P(A), equivalently P(A∩B)=P(A)P(B). I
   answer: true
   explanation: "By the product rule for independent events: P(A ∩ B) = P(A) · P(B) = 0.4 × 0.5 = 0.2. This is direct application of the definition. Note that this product rule is not valid for dependent events — if A and B were dependent, you would need P(A ∩ B) = P(A) · P(B | A), and P(B | A) ≠ P(B)."
 
-- question: "If three events are pairwise independent — most pair satisfies the product rule — then the three events are mutually independent."
+- question: "If three events are pairwise independent — every pair satisfies the product rule — then the three events are mutually independent."
   type: true-false
   answer: false
   explanation: "Pairwise independence does not imply mutual independence. Classic counterexample: flip a fair coin twice. Let A₁ = heads on flip 1, A₂ = heads on flip 2, A₃ = exactly one head total. Every pair is independent (P(Aᵢ ∩ Aⱼ) = P(Aᵢ)P(Aⱼ) for each pair). But P(A₁ ∩ A₂ ∩ A₃) = 0 (you can't have two heads AND exactly one head), while P(A₁)P(A₂)P(A₃) = 1/8 ≠ 0. Mutual independence requires all subsets — not just pairs — to satisfy the product rule."
@@ -62,7 +71,7 @@ Events A and B are independent if P(A|B)=P(A), equivalently P(A∩B)=P(A)P(B). I
 
 ## Explainer
 
-From conditional probability, you know that P(A|B) — the probability of A given that B occurred — generally differs from P(A). Learning that B happened updates your assessment of A's likelihood. **Independence** is the special case where it doesn't: P(A|B) = P(A). Knowing B gives you zero information about A. Using the multiplication rule P(A|B) = P(A∩B)/P(B), this becomes P(A∩B)/P(B) = P(A), which rearranges to P(A∩B) = P(A)·P(B). This **product rule** is the standard working definition of independence because it avoids division by P(B) and applies even when P(B) = 0.
+From conditional probability, you know that P(A|B) — the probability of A given that B occurred — generally differs from P(A). Learning that B happened updates your assessment of A's likelihood. **Independence** is the special case where it doesn't: P(A|B) = P(A). Knowing B gives you zero information about A. Using the definition of conditional probability P(A|B) = P(A∩B)/P(B), this becomes P(A∩B)/P(B) = P(A), which rearranges to P(A∩B) = P(A)·P(B). This **product rule** is the standard working definition of independence because it avoids division by P(B) and applies even when P(B) = 0.
 
 Concrete examples sharpen the intuition. Two fair coin flips are independent: P(H on flip 2 | H on flip 1) = 1/2 = P(H on flip 2). The outcome of the first flip tells you nothing about the second. In contrast, drawing two cards from a deck without replacement makes the draws dependent: P(2nd card is an ace | 1st card was an ace) = 3/51, not 4/52 = P(2nd card is an ace). The product rule fails, confirming dependence.
 

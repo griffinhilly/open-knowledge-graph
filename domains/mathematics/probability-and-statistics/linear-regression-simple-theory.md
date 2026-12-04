@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Fit Y=β₀+β₁X+ε by minimizing Σε². Least squares: β₁=Cov(X,Y)/Var(X)=r(s_Y/s_X), β₀=Ȳ−β₁X̄. Under normality, LS is MLE. R²=correlation² is proportion of Y variance explained. Residuals ê_i=y_i−ŷ_i should be random.
 
+## How It's Best Learned
+Fit a line by hand to five points: (1, 2), (2, 3), (3, 5), (4, 4), (5, 6). Compute x̄ = 3, ȳ = 4, Σ(x − x̄)(y − ȳ) = 9 and Σ(x − x̄)² = 10, giving slope 0.9 and intercept 1.3. Then check that the residuals sum to zero and that r² and 1 − SSRes/SSTotal both come out to 0.81.
+
+## Common Misconceptions
+- The slope equals the correlation. (The slope is r(s_Y/s_X), so it equals r when X and Y have the same standard deviation but not in general.)
+- Regressing X on Y gives the same line as regressing Y on X. (One line minimizes vertical distances and the other horizontal distances; the two lines coincide only when |r| = 1.)
+- A high R² means the linear model is correct. (R² measures variance explained; a curved relationship can give a high R² along with clearly patterned residuals.)
+
 ## Questions
 
 ```yaml

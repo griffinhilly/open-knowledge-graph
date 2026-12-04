@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Authors deliberately cross genre boundaries, creating hybrid forms that blend conventions of two or more genres. These works can be subversive (using genre expectations ironically) or expansive (using multiple genres to achieve effects unavailable to single genres). The collision of genres generates new meanings and reader experiences.
 
+## How It's Best Learned
+Before reading No Country for Old Men, list what the detective genre promises: a crime, a pursuit, an explanation, order restored. While reading, mark each place where the novel keeps or breaks one of those promises. For a hybrid such as The Handmaid's Tale, track which genre's logic governs each section and note where it shifts.
+
+## Common Misconceptions
+- A hybrid is two genres added together. (In an effective hybrid the meaning comes from how the genres interact, producing effects that neither parent genre has alone.)
+- A book that breaks its genre's rules has failed as a genre book. (The break is often deliberate. In No Country for Old Men, the refusal to restore order is the novel's statement.)
+- Readers who know genre conventions well will find hybrid texts harder to follow. (Genre knowledge is what lets a reader notice the breaks and substitutions. Without it, a hybrid tends to seem confusing rather than pointed.)
+- Mixing genres is a recent, postmodern invention. (Writers have mixed and parodied genres for centuries. Don Quixote, for example, sets chivalric romance against a realistic world.)
+
 ## Questions
 
 ```yaml

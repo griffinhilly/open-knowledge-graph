@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Cellular inflammation involves recruitment and activation of innate immune cells—macrophages, neutrophils, dendritic cells—through chemotactic signals and adhesion molecule expression. These cells produce additional cytokines and reactive oxygen species, amplifying the response. Endothelial cells increase permeability, allowing leukocyte extravasation into tissues.
 
+## How It's Best Learned
+Draw a venule beside infected tissue and label each step with an arrow: macrophage alarm, endothelial activation, selectin rolling, chemokine-triggered integrin activation, firm arrest, diapedesis and migration up the gradient. For each step, predict what blocking that molecule would do. Then add a time axis showing neutrophils arriving first and monocytes later.
+
+## Common Misconceptions
+- Swelling at an inflamed site is collateral damage and nothing more. (Leaked plasma carries complement proteins and antibodies into the tissue, so edema contributes to defense.)
+- Neutrophils and monocytes reach the site together. (Neutrophils arrive first, within minutes to hours. Monocytes follow over the next day or two and become macrophages in the tissue.)
+- Inflammation keeps building until drugs or the adaptive immune system stop it. (Resolution is built in: as the pathogen is cleared, anti-inflammatory cytokines rise and macrophages shift toward tissue repair.)
+
 ## Questions
 
 ```yaml

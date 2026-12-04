@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Vaccines induce protective immunity by mimicking natural infection without causing disease. Vaccine types include inactivated (killed pathogen), live-attenuated (weakened pathogen), subunit (purified antigen), and mRNA (encoding antigen). Effective vaccines elicit high-affinity, long-lived antibodies and memory T cells through germinal center reactions and drive appropriate Th differentiation.
 
+## How It's Best Learned
+Build a comparison table for live-attenuated, inactivated, subunit and mRNA vaccines, with rows for whether the antigen replicates, which arms of immunity it drives, whether it needs an adjuvant, and who should not receive it. Then work three cases: whether a child with SCID can receive a live measles vaccine, why a purified protein needs an adjuvant, and why a booster can raise antibody affinity.
+
+## Common Misconceptions
+- mRNA vaccines can change a person's DNA. (The mRNA is translated into protein by ribosomes in the cytoplasm and broken down within days. Altering DNA would require reverse transcription and entry into the nucleus, which the vaccine does not provide.)
+- A vaccine works by supplying ready-made antibodies. (Most vaccines train the body to make its own antibodies and memory cells. Giving ready-made antibodies is passive immunization, and its protection fades within weeks to months.)
+- Live-attenuated vaccines are safe for everyone because the pathogen is weakened. (In people with severely impaired immunity, such as SCID, the attenuated strain can replicate unchecked and cause disease, so live vaccines are contraindicated.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ Vaccines induce protective immunity by mimicking natural infection without causi
 - question: "mRNA vaccines introduce genetic material that can integrate into the patient's genome and permanently alter their DNA."
   type: true-false
   answer: false
-  explanation: "This is a widespread misconception. mRNA vaccines deliver messenger RNA, which is transcribed in the cytoplasm — it never enters the nucleus and therefore cannot interact with or integrate into chromosomal DNA. mRNA is also chemically unstable and is degraded by cellular ribonucleases within days. Integration requires reverse transcriptase (to convert RNA back to DNA) and integrase enzymes, which are not present in human cells outside of specific contexts. The protein antigen produced from the mRNA is displayed on the cell surface, triggering the immune response, and then cleared along with the mRNA itself."
+  explanation: "This is a widespread misconception. mRNA vaccines deliver messenger RNA, which is translated in the cytoplasm — it never enters the nucleus and therefore cannot interact with or integrate into chromosomal DNA. mRNA is also chemically unstable and is degraded by cellular ribonucleases within days. Integration requires reverse transcriptase (to convert RNA back to DNA) and integrase enzymes, which are not present in human cells outside of specific contexts. The protein antigen produced from the mRNA is displayed on the cell surface, triggering the immune response, and then cleared along with the mRNA itself."
 
 - question: "Live-attenuated vaccines typically produce stronger and more durable immune responses than inactivated vaccines, because the attenuated pathogen replicates and sustains antigen exposure over time."
   type: true-false

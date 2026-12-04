@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Joint PMF/PDF p(x,y) or f(x,y) specifies the probability of pairs. Marginal distributions sum or integrate out the other variable: p_X(x)=∑_y p(x,y). Two variables are independent iff joint factors into marginals: p(x,y)=p_X(x)p_Y(y).
 
+## How It's Best Learned
+Write a small joint table, with X taking the values 0 and 1 and Y taking 1, 2 and 3, and fill in six cell probabilities that add to 1. Sum across rows and down columns to get the two marginals. Then build a second table with the same marginals but different cells, and check p(x, y) = p_X(x)p_Y(y) cell by cell in both tables.
+
+## Common Misconceptions
+- The marginals determine the joint distribution. (Many joints share the same marginals; the joint also records how the two variables vary together.)
+- To get the joint, multiply the marginals. (The product equals the joint exactly when X and Y are independent; for dependent variables it gives the wrong table.)
+- Marginalizing over Y means setting Y to a typical value. (A marginal sums or integrates over every value of Y; evaluating the joint at one y gives a slice, not a marginal.)
+
 ## Questions
 
 ```yaml
@@ -49,14 +57,14 @@ Joint PMF/PDF p(x,y) or f(x,y) specifies the probability of pairs. Marginal dist
   answer: true
   explanation: "This is the defining operation for computing marginals from a joint distribution. By summing out y, you ask: regardless of what Y is doing, what is the probability that X = x? The result — p_X(x) = Σ_y p(x,y) — is the marginal distribution of X. For continuous variables, the analogous operation is integration: f_X(x) = ∫ f(x,y) dy. The marginal is literally the 'margin' of the joint table — what you'd get by collapsing the table into a single column."
 
-- question: "Two random variables with identical marginal distributions is expected to have the same joint distribution."
+- question: "Two pairs of random variables with identical marginal distributions must have the same joint distribution."
   type: true-false
   answer: false
   explanation: "This is the core misconception about marginals. Marginals describe each variable individually; the joint describes how they interact. Two entirely different dependency structures can produce identical marginals. For example, if X and Y are both uniform on {0,1}, you could have: (a) an independent joint where p(0,0)=p(0,1)=p(1,0)=p(1,1)=0.25, or (b) a perfectly correlated joint where p(0,0)=p(1,1)=0.5 and p(0,1)=p(1,0)=0. Both have uniform marginals, but completely different joints."
 
 - question: "Explain why you cannot reconstruct a joint distribution from its marginals alone. What does the joint tell you that the marginals do not?"
   type: short-answer
-  answer: "The marginals tell you the individual behavior of each variable separately, but say nothing about how the variables relate to each other. The joint distribution captures the dependency structure — whether high values of X tend to coincide with high or low values of Y, and how strongly. This relationship information is entirely absent from the marginals. To reconstruct the joint, you would need additional information such as the conditional distributions or the full covariance structure."
+  answer: "The marginals tell you the individual behavior of each variable separately, but say nothing about how the variables relate to each other. The joint distribution captures the dependency structure — whether high values of X tend to coincide with high or low values of Y, and how strongly. This relationship information is entirely absent from the marginals. To reconstruct the joint, you would need additional information such as the conditional distribution of one variable given the other."
   explanation: "The gap between 'marginals' and 'joint' is precisely the concept of statistical dependence. If X and Y are independent, the joint is completely determined by the marginals (it's their product). But in all other cases, knowing each variable individually gives you no information about their interaction. This is why joint distributions are the fundamental object in multivariate probability — all correlation, regression, and conditional reasoning stems from the additional information the joint contains beyond what the marginals show."
 ```
 

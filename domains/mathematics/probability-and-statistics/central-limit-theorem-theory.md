@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 CLT: For any population with finite mean μ and variance σ², the sample mean X̄ is approximately N(μ,σ²/n) for large n. This holds regardless of population shape, explaining the ubiquity of normal distributions in statistics and enabling valid inferences without knowing the population distribution.
 
+## How It's Best Learned
+Simulate it. Draw many samples of size n from a clearly skewed population, such as an exponential, compute each sample mean, and plot a histogram of the means for n = 1, 5, 30 and 100. Overlay the curve N(μ, σ²/n) each time. Then repeat with a Cauchy population, which has no finite variance, and see that the histogram of means keeps the same wide spread for every n.
+
+## Common Misconceptions
+- The CLT says the data become normal when the sample is large. (The population and the individual observations keep their shape; the theorem describes the distribution of the sample mean across repeated samples.)
+- A sample of 30 is enough in every case. (n ≥ 30 is a rule of thumb for moderately shaped populations; strongly skewed or heavy-tailed populations can need much larger samples, and without a finite variance the theorem does not apply.)
+- The CLT works the same way for any data. (The standard theorem assumes independent observations. When observations are correlated, for example repeated measurements on the same people, σ/√n can badly misstate the standard error.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ CLT: For any population with finite mean μ and variance σ², the sample mean X
 - question: "Why does the CLT not require the population to be normally distributed, and what two conditions on the population are actually required?"
   type: short-answer
   answer: "The CLT does not require normality because it is a theorem about the behavior of sums and averages of many independent random variables. By the law of large numbers, the average converges to the true mean; the CLT adds that the *fluctuations* around that mean become normally distributed as n grows. The two required conditions are: (1) finite mean μ — the population must have a well-defined expected value; and (2) finite variance σ² — the population must not have infinite spread (heavy-tailed distributions like Cauchy, with undefined variance, do not satisfy the CLT)."
-  explanation: "The technical proof uses characteristic functions: the characteristic function of the standardized sample mean converges pointwise to e^{−t²/2}, the characteristic function of N(0,1). This convergence holds whenever the population has finite variance. The independence requirement (i.i.d. draws) can be relaxed by the Lindeberg-Feller CLT, which allows non-identically distributed observations as long as no single observation dominates the total variance."
+  explanation: "The technical proof uses characteristic functions: the characteristic function of the standardized sample mean converges pointwise to e^{−t²/2}, the characteristic function of N(0,1). This convergence holds whenever the population has finite variance. The identical-distribution part of the i.i.d. requirement can be relaxed by the Lindeberg-Feller CLT, which allows independent but non-identically distributed observations as long as no single observation dominates the total variance."
 ```
 
 ## Explainer

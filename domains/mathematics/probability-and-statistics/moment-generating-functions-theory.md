@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 MGF M(t)=E[e^{tX}] uniquely determines a distribution (when it exists). The n-th moment is M^{(n)}(0)=E[X^n]. MGFs simplify finding moments, proving distribution properties, and establishing convergence. Matching MGFs implies identical distributions.
 
+## How It's Best Learned
+Derive one MGF from the definition and use it. For a Bernoulli(p) variable, M(t) = 1 − p + pe^t, so M′(0) = p and M″(0) = p, giving Var(X) = p − p². Then raise it to the nth power to get the binomial MGF (1 − p + pe^t)ⁿ, and differentiate once at 0 to recover the mean np.
+
+## Common Misconceptions
+- Every distribution has an MGF. (E[e^{tX}] is infinite for all t ≠ 0 for some distributions, such as the Cauchy; the characteristic function exists for every distribution.)
+- Matching all moments guarantees matching distributions. (Some distributions, such as the lognormal, share every moment with other distributions; the uniqueness theorem needs the MGF to exist on an open interval around 0.)
+- M(0) gives the mean. (M(0) = E[e⁰] = 1 for every distribution; the mean is the first derivative M′(0).)
+- The MGF of X + Y is the product of the two MGFs for any X and Y. (The factorization M_X(t)M_Y(t) is guaranteed when X and Y are independent; for dependent variables it can fail.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ MGF M(t)=E[e^{tX}] uniquely determines a distribution (when it exists). The n-th
     - "X and Y are independent of each other"
     - "X and Y are identically distributed only if they also have the same support"
   answer: 1
-  explanation: "The uniqueness theorem for MGFs states: if two random variables have the same MGF on an open interval containing zero, they have the same distribution — not just the same moments, but identical distributions. This is what gives MGFs their real power beyond moment computation: you can prove distributional equalities by comparing MGFs instead of density functions. Options A and D are wrong because matching all moments (encoded by the MGF) determines the full distribution, not just the first two moments."
+  explanation: "The uniqueness theorem for MGFs states: if two random variables have the same MGF on an open interval containing zero, they have the same distribution — not just the same moments, but identical distributions. This is what gives MGFs their real power beyond moment computation: you can prove distributional equalities by comparing MGFs instead of density functions. Options A and D are wrong because an MGF that exists on an open interval around zero determines the full distribution, not just the first two moments."
 
 - question: "How does the MGF formula M(t) = E[e^{tX}] encode the moments of a random variable X?"
   type: multiple-choice
@@ -45,7 +54,7 @@ MGF M(t)=E[e^{tX}] uniquely determines a distribution (when it exists). The n-th
   answer: 1
   explanation: "Expanding e^{tX} as a Taylor series gives 1 + tX + t²X²/2! + t³X³/3! + ⋯ Taking expectations term by term yields M(t) = 1 + tE[X] + t²E[X²]/2! + ⋯ The coefficient of t^n/n! is exactly E[X^n]. This is why differentiating M(t) n times and evaluating at t = 0 gives M^(n)(0) = E[X^n] — the derivative operation extracts the coefficient by canceling the factorial. All moments are simultaneously encoded in M(t), not just the first two."
 
-- question: "For any random variable X, the moment generating function M(t) = E[e^{tX}] typically exists and uniquely determines the distribution."
+- question: "For any random variable X, the moment generating function M(t) = E[e^{tX}] always exists and uniquely determines the distribution."
   type: true-false
   answer: false
   explanation: "The MGF does not always exist. For heavy-tailed distributions — most famously the Cauchy distribution — E[e^{tX}] is infinite for all t ≠ 0, so the MGF fails to exist. When the MGF doesn't exist, one must use the characteristic function φ(t) = E[e^{itX}], which always exists since |e^{itX}| = 1. The characteristic function has analogous uniqueness and moment properties but requires complex analysis. The existence caveat is important: MGF results apply only when the MGF exists on an open interval around zero."
@@ -53,7 +62,7 @@ MGF M(t)=E[e^{tX}] uniquely determines a distribution (when it exists). The n-th
 - question: "If X and Y are independent random variables, the MGF of X + Y equals the product of their individual MGFs."
   type: true-false
   answer: true
-  explanation: "M_{X+Y}(t) = E[e^{t(X+Y)}] = E[e^{tX} · e^{tY}]. By independence, E[e^{tX} · e^{tY}] = E[e^{tX}] · E[e^{tY}] = M_X(t) · M_Y(t). This multiplicative property is what allows MGF proofs of important results like the Central Limit Theorem: as you take sums of independent copies, their product MGFs converge to the MGF of the normal distribution, and by uniqueness the sums converge in distribution to normal. Without independence, the factorization fails."
+  explanation: "M_{X+Y}(t) = E[e^{t(X+Y)}] = E[e^{tX} · e^{tY}]. By independence, E[e^{tX} · e^{tY}] = E[e^{tX}] · E[e^{tY}] = M_X(t) · M_Y(t). This multiplicative property is what allows MGF proofs of important results like the Central Limit Theorem: as you take sums of independent copies, their product MGFs converge to the MGF of the normal distribution, and by uniqueness the sums converge in distribution to normal. Without independence, the factorization can fail."
 
 - question: "Explain why the n-th derivative of M(t) evaluated at t = 0 gives E[X^n], connecting this to the Taylor series expansion of e^{tX}."
   type: short-answer

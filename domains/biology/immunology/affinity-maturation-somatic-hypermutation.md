@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Somatic hypermutation (SHM) introduces point mutations into variable region genes at ~1 per 10³ base pairs per cell division, generating high-affinity variants. SHM is targeted to immunoglobulin genes by activation-induced deaminase (AID). High-affinity B cells are selected for survival in germinal centers through competition for antigen-antibody complexes on follicular dendritic cells.
 
+## How It's Best Learned
+Simulate it on paper. Start with ten B cell clones of equal affinity, roll a die for each clone to assign a mutation that lowers affinity (1–3), changes nothing (4–5) or raises it (6), then keep the better half and let the survivors divide. After four rounds, compare average affinity with the starting value. Finally, contrast SHM with V(D)J recombination by enzyme, timing and location.
+
+## Common Misconceptions
+- Somatic hypermutation targets changes that improve binding. (Mutations are random with respect to affinity, and most are neutral or harmful. The gain in affinity comes from selection of the rare better binders.)
+- Somatic hypermutation happens in the bone marrow while B cells develop. (It happens after antigen activation, mainly in germinal centers of secondary lymphoid organs. V(D)J recombination is the diversity step that happens in the bone marrow.)
+- Because the mutation rate is so high, SHM mutates genes throughout the B cell genome. (AID acts mainly on transcribed immunoglobulin variable-region genes, so the high rate is concentrated there rather than spread across the genome.)
+
 ## Questions
 
 ```yaml

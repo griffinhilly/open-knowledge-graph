@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Third-person limited narration maintains formal distance—the narrator is not a character—while accessing a character's interiority. This perspective enables psychological depth without autobiography, allowing the writer to withhold information and create dramatic irony where readers see what the character misses.
 
+## How It's Best Learned
+Take a passage from Austen's Emma and underline every sentence that renders Emma's thoughts. Beside each, write what Emma believes and what the reader can infer that she misses. Then rewrite two of those sentences in first person as Emma, and note which ironic signals disappear.
+
+## Common Misconceptions
+- Third-person limited is first person with "I" swapped for "she." (The narrator is a separate voice that can frame the focal character's thoughts with irony and with language the character would not use.)
+- In third-person limited, the reader can know only what the focal character knows. (The narration stays with the character's perceptions, but the narrator can arrange and phrase them so the reader understands more than the character does.)
+- When the narrator renders a character's thoughts without correcting them, the text endorses those thoughts. (Uncorrected thoughts can be ironic, and the reader is often invited to see past them, as with Emma's confident misreadings.)
+- Third-person limited must stay with one character for the whole book. (Many novels shift the focal character between chapters or sections while staying limited within each one.)
+
 ## Questions
 
 ```yaml

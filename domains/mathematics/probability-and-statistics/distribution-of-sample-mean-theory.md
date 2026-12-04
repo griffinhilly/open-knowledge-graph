@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 For random sample X₁,...,Xₙ with mean μ and variance σ²: E[X̄]=μ and Var(X̄)=σ²/n. Standard error SE(X̄)=σ/√n. If population is normal, X̄ is exactly normal; otherwise normal holds approximately for large n by CLT.
 
+## How It's Best Learned
+Take a tiny population you can list, such as {2, 4, 6, 8}, and write out all 16 samples of size 2 drawn with replacement. Compute each sample mean, then check that the 16 means average to μ = 5 and have variance σ²/2 = 2.5 (the population variance is 5). Repeat with n = 4 by simulation and compare the spread.
+
+## Common Misconceptions
+- The standard error σ/√n describes how spread out the individual data are. (σ measures the spread of individual observations; σ/√n measures how much the sample mean varies from sample to sample.)
+- A sample from a large population must be bigger to match the precision of one from a small population. (When the sample is a small fraction of the population, SE = σ/√n does not depend on population size.)
+- Var(X̄) = σ²/n holds for any sample. (It requires independent observations; positively correlated observations, such as measurements clustered within families, can make the true variance much larger.)
+
 ## Questions
 
 ```yaml
@@ -65,6 +73,6 @@ From sampling distributions, you know that a statistic is itself a random variab
 
 The variance formula is the deeper and more important result. Think about why it makes sense: if you average n independent observations, extreme values in individual observations partially cancel each other out. With more observations, there is more cancellation, so the average is less variable. The formula says the variance shrinks proportionally to 1/n. Since standard deviation is the square root of variance, the **standard error SE(X̄) = σ/√n** shrinks proportionally to 1/√n. To halve the standard error, you need four times as many observations — this square root law explains why collecting data has diminishing returns in reducing estimation uncertainty.
 
-The shape of X̄'s distribution depends on the population. If the population is exactly normal — X_i ~ N(μ, σ²) — then X̄ is exactly normal for any sample size n. This follows because the sum of independent normal random variables is normal, and dividing by n just rescales. In this case, X̄ ~ N(μ, σ²/n) exactly, which is the basis for exact z-tests and t-tests when σ is known. The t-distribution enters when σ must be estimated from the same sample — the extra uncertainty in estimating σ fattens the tails compared to the normal.
+The shape of X̄'s distribution depends on the population. If the population is exactly normal — X_i ~ N(μ, σ²) — then X̄ is exactly normal for any sample size n. This follows because the sum of independent normal random variables is normal, and dividing by n just rescales. In this case, X̄ ~ N(μ, σ²/n) exactly, which is the basis for exact z-tests when σ is known. The t-distribution enters when σ must be estimated from the same sample — the extra uncertainty in estimating σ fattens the tails compared to the normal.
 
 When the population is not normal, the exact distribution of X̄ is typically intractable. Here the **Central Limit Theorem** provides the rescue: for any population with finite mean μ and variance σ², the standardized sample mean (X̄ − μ)/(σ/√n) converges in distribution to the standard normal as n → ∞. In practice this approximation is reliable for n ≥ 30 for moderately skewed populations, though heavier-tailed distributions require larger n. The CLT is why the normal distribution appears throughout statistics: even if individual measurements are not normal, averages of many measurements tend to be, and statistics are almost always aggregates of many observations.

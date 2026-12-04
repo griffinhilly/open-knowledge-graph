@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 χ²(k): distribution of sum of k squared independent standard normals. E[χ²(k)]=k, Var[χ²(k)]=2k. Right-skewed. Arises in testing independence and goodness-of-fit. Critical values depend on degrees of freedom.
 
+## How It's Best Learned
+Build χ²(k) from its definition by simulation: generate k independent standard normals, square and add them, and repeat thousands of times for k = 1, 2, 5 and 20. Check that each histogram has mean near k and variance near 2k, and watch the right skew fade as k grows. Then compute a goodness-of-fit statistic for a die rolled 60 times and locate it on the χ²(5) curve.
+
+## Common Misconceptions
+- The degrees of freedom equal the sample size. (In a goodness-of-fit test they are the number of categories minus one, minus one more for each parameter estimated from the data; n affects the expected counts, not the degrees of freedom.)
+- A small chi-square statistic is evidence against the null hypothesis. (Goodness-of-fit and independence tests reject in the right tail; a statistic near 0 means observed counts sit close to what H₀ predicts.)
+- The statistic Σ(O − E)²/E has exactly a chi-square distribution. (It is approximately χ² under H₀, and the approximation needs large enough expected counts; the exact χ²(k) is the sum of k squared independent standard normals.)
+
 ## Questions
 
 ```yaml

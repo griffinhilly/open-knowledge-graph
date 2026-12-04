@@ -25,10 +25,18 @@ status: validated
 ## Core Idea
 Second-person narration addresses the reader as 'you,' creating unusual psychological effects. This rare mode can implicate readers in events, create disorientation, or establish complicity. The technique varies from intimate (as if the narrator knows you personally) to unsettling (telling you what you do, think, or feel).
 
+## How It's Best Learned
+Rewrite one paragraph of Bright Lights, Big City and one of If on a winter's night a traveler in first person. For each rewrite, list what is lost: the narrator's self-estrangement in McInerney, the reader-character's role in Calvino. Then decide who "you" refers to in each original.
+
+## Common Misconceptions
+- The "you" in second-person narration is the actual reader. (The "you" is a constructed position. It can be a narrator addressing themselves, a character, or a reader-figure inside the fiction.)
+- Any story that addresses "you" is in second person. (A first-person narrator who sometimes speaks to "you" is still narrating in first person. Second-person narration makes "you" the protagonist whose actions are narrated.)
+- Second person brings readers closer to the story than any other mode. (It can feel intimate and alienating at once, because the narrated "you" may not match the real reader's thoughts or actions.)
+
 ## Questions
 
 ```yaml
-- question: "In Jay McInerney's Bright Lights, Big City, the protagonist narrates his own self-destructive life in second person: 'You wake up, you make another bad choice.' A student argues this is a stylistic quirk — a fashionable 1980s technique with no deeper interpretive significance. What would a more sophisticated analysis conclude?"
+- question: "In Jay McInerney's Bright Lights, Big City, the protagonist narrates his own self-destructive life in second person, addressing himself as 'you.' A student argues this is a stylistic quirk — a fashionable 1980s technique with no deeper interpretive significance. What would a more sophisticated analysis conclude?"
   type: multiple-choice
   options:
     - "The student is correct: second-person in commercial literary fiction is primarily a marketing choice to create reader identification with a protagonist"

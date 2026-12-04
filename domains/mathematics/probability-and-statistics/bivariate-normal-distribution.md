@@ -30,6 +30,12 @@ The bivariate normal distribution is a joint distribution where both marginals a
 ## How It's Best Learned
 Simulate data from bivariate normal distributions with different correlations. Create scatterplots and contour plots. Compute marginals and conditionals algebraically. Relate the correlation parameter to the shape of the elliptical contours.
 
+## Common Misconceptions
+- If X and Y are each normal, the pair (X, Y) is bivariate normal. (Normal marginals do not guarantee joint normality. Take X ~ N(0, 1) and Y = SX, where S is an independent random sign: Y is normal, yet X + Y equals 0 with probability 1/2, which no bivariate normal allows.)
+- Zero correlation between two normal variables makes them independent. (That holds when the pair is jointly bivariate normal. In the sign-flip example, X and Y are uncorrelated normals, but |Y| = |X|, so they are dependent.)
+- The slope of the conditional mean of Y given X is ρ. (The slope is ρσ₂/σ₁, so it equals ρ when σ₁ = σ₂ but not in general.)
+- Knowing X cuts the variance of Y by a fraction ρ. (The conditional variance is σ₂²(1 − ρ²), so the reduction is ρ²; with ρ = 0.5 the variance falls by only a quarter.)
+
 ## Questions
 
 ```yaml

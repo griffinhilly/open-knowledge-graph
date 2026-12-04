@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Tests independence of categorical variables. χ²=Σ(Observed−Expected)²/Expected with (rows−1)(cols−1) df. Expected counts computed under independence. Requires all expected counts≥5. Large χ² indicates association.
 
+## How It's Best Learned
+Work a 2×2 table by hand before using software. Fill in the row and column totals, compute each expected count as row total × column total ÷ grand total, and confirm that the expected counts reproduce the same margins. Then compute each cell's (O − E)²/E, add them, and compare the sum with χ²(1). Finally, sketch a 3×4 table with fixed margins and count the cells you can fill freely: (3 − 1)(4 − 1) = 6.
+
+## Common Misconceptions
+- The degrees of freedom are the number of cells minus one. (Once both sets of margins are fixed, (r − 1)(c − 1) cells are free; a 3×4 table has 6 degrees of freedom, not 11.)
+- A significant result shows which cells drive the association. (The overall test says only that the table departs from independence; locating the departure needs follow-up, such as standardized residuals for each cell.)
+- The test can be run on percentages instead of counts. (The statistic must be computed from raw counts. Using percentages of the grand total rescales χ² by 100/n, so the result is too large or too small depending on n.)
+
 ## Questions
 
 ```yaml

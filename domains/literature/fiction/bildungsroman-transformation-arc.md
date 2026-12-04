@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The bildungsroman structures narrative around a protagonist's psychological, moral, or social development from youth toward maturity. The transformation is central, not incidental; plot events are chosen to illuminate how experience shapes identity.
 
+## How It's Best Learned
+Chart the protagonist of one bildungsroman, such as Pip in Great Expectations, at three points: the departure from innocence, the main confrontation with the world, and the ending. For each major event, write what the protagonist believed before it and after it. Then name the outside force behind each shift, such as class, family, a mentor, or a failed romance.
+
+## Common Misconceptions
+- Any novel with a young protagonist is a bildungsroman. (The genre requires that the plot be organized around the protagonist's development. A story with a young hero that is mainly about solving a crime or surviving a quest is not one.)
+- A bildungsroman ends with the protagonist happy and rewarded for growing up. (The usual ending is a hard-won accommodation with reality, often bought with disillusionment or loss.)
+- Growth in a bildungsroman comes from the protagonist's own willpower. (The genre stresses how family, class, education, and society press on the developing self, and how the protagonist responds to that pressure.)
+
 ## Questions
 
 ```yaml

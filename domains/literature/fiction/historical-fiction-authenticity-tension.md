@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Historical fiction navigates a fundamental tension: fidelity to historical fact and narrative freedom to imagine interiority and motivations. Successful historical fiction establishes credible historical setting without being enslaved to fact, recognizing that historical accuracy and compelling fiction sometimes require compromise.
 
+## How It's Best Learned
+Take one chapter of a historical novel and sort its content into three columns: what the record documents, what is plausible invention (minor characters, private scenes), and what is pure interiority (thoughts and feelings). Then check the third column for anachronism. Does any character think with a concept, such as "the Middle Ages," that people of that period did not use for themselves?
+
+## Common Misconceptions
+- The more accurate the material details, the better the historical novel. (Correct weapons, food, and clothing matter, but a character who thinks and feels like a modern person does more damage to the book.)
+- Inventing the thoughts of real historical figures is a kind of falsification. (The record mostly documents actions and seldom captures inner experience. Invention that stays consistent with the period's conditions is how the genre presents the past as lived rather than merely recorded.)
+- A historical novel is a reliable account of the past with dialogue added. (Novelists invent scenes, characters, and motives that the record does not contain. A reader should treat the book as a reconstruction, not as a source.)
+
 ## Questions
 
 ```yaml

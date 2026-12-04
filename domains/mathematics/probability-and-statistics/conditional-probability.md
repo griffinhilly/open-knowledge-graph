@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Conditional probability P(A|B) is the probability of event A given that event B has occurred. It is defined as P(A|B) = P(A ∩ B) / P(B) when P(B) > 0. Conditioning on new information updates the sample space to only those outcomes where the conditioning event occurred, rescaling probabilities accordingly.
 
+## How It's Best Learned
+Draw the 36 outcomes of two dice as a grid and shade the conditioning event B. Count the outcomes of A that fall inside B and divide by the size of B. For A = "sum is 8" and B = "first die is 3", this gives 1/6. Then shade A instead and compute P(B|A) = 1/5 the same way, to see that the two directions differ.
+
+## Common Misconceptions
+- P(A|B) equals P(B|A). (Both share the numerator P(A ∩ B) but divide by different probabilities; with two dice, P(sum 8 | first die 3) = 1/6 while P(first die 3 | sum 8) = 1/5.)
+- P(A|B) is the same as P(A and B). (The joint probability is measured against the whole sample space, while P(A|B) = P(A ∩ B)/P(B) is measured against B, so it is at least as large as P(A ∩ B).)
+- If P(A|B) is larger than P(A), then B causes A. (Conditional probability measures association within the restricted sample space; it does not say which event, if either, is a cause.)
+
 ## Questions
 
 ```yaml
@@ -40,10 +48,10 @@ Conditional probability P(A|B) is the probability of event A given that event B 
   answer: 1
   explanation: "After seeing the first ball is red, the sample space shrinks to all outcomes where that happened. Now 4 balls remain (2 red, 2 blue), so P(2nd red | 1st red) = 2/4 = 1/2. Using the formula: P(both red) = (3/5)(2/4) = 6/20, P(1st red) = 3/5 = 12/20, so P(A|B) = (6/20)/(12/20) = 1/2."
 
-- question: "For any two events A and B with P(A) > 0 and P(B) > 0, it is typically true that P(A|B) = P(B|A)."
+- question: "For any two events A and B with P(A) > 0 and P(B) > 0, it is always true that P(A|B) = P(B|A)."
   type: true-false
   answer: false
-  explanation: "P(A|B) = P(A∩B)/P(B) and P(B|A) = P(A∩B)/P(A). These are equal only when P(A) = P(B). Consider: P(ground is wet | it is raining) is very high, but P(it is raining | ground is wet) is lower because sprinklers or other causes can also wet the ground. This asymmetry is the core insight behind Bayes' theorem."
+  explanation: "P(A|B) = P(A∩B)/P(B) and P(B|A) = P(A∩B)/P(A). These are equal only when P(A) = P(B) or P(A∩B) = 0. Consider: P(ground is wet | it is raining) is very high, but P(it is raining | ground is wet) is lower because sprinklers or other causes can also wet the ground. This asymmetry is the core insight behind Bayes' theorem."
 
 - question: "Explain in your own words why the formula P(A|B) = P(A∩B)/P(B) divides by P(B)."
   type: short-answer

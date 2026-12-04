@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Toll-like receptors (TLRs) are the most well-characterized PRR family, with 10 functional human TLRs recognizing diverse PAMPs including lipopolysaccharides, peptidoglycans, and nucleic acids. TLRs signal through MyD88-dependent and TRIF-dependent pathways leading to activation of NF-κB and IRF transcription factors. This drives production of pro-inflammatory cytokines and type I interferons.
 
+## How It's Best Learned
+Draw a cell with each TLR where it sits: TLR1, 2, 4, 5 and 6 on the surface, TLR3, 7, 8 and 9 in endosomes. Label each with its ligand and its adaptor: MyD88 for most, TRIF for TLR3, both for TLR4. Then predict which infections trouble a MyD88-deficient patient, and explain how endosomal placement limits responses to self nucleic acids.
+
+## Common Misconceptions
+- Each TLR recognizes one particular pathogen. (Each TLR detects a molecular pattern shared by many microbes, such as LPS across Gram-negative bacteria.)
+- TLRs sit on the cell surface. (The nucleic-acid sensors, TLR3, 7, 8 and 9, sit in endosomal membranes, where viral genomes become exposed after uptake.)
+- Because TLRs respond to microbial molecules, they cannot contribute to autoimmunity. (Nucleic-acid TLRs can respond to self DNA or RNA that reaches endosomes, which can contribute to diseases such as lupus.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ Toll-like receptors (TLRs) are the most well-characterized PRR family, with 10 f
 - question: "The MyD88-dependent and TRIF-dependent TLR signaling pathways both ultimately activate NF-κB, which drives production of both pro-inflammatory cytokines and type I interferons."
   type: true-false
   answer: false
-  explanation: "The two pathways activate distinct transcription factors with distinct outputs. MyD88 activates NF-κB, driving pro-inflammatory cytokines (TNF-α, IL-1, IL-6). TRIF activates IRF3 and IRF7, driving type I interferons (IFN-α/β) — the antiviral cytokines that induce an antiviral state in neighboring cells. These are not the same response: one is inflammatory (recruiting immune cells), the other is antiviral (blocking viral replication). TLR4 is unique in activating both pathways, which is why LPS triggers both inflammation and an interferon response."
+  explanation: "The two pathways differ in the transcription factors that define their outputs. NF-κB, activated mainly through MyD88 (TRIF can also activate it), drives pro-inflammatory cytokines (TNF-α, IL-1, IL-6) but does not by itself drive type I interferons. TRIF activates IRF3 and IRF7, which drive type I interferons (IFN-α/β) — the antiviral cytokines that induce an antiviral state in neighboring cells. These are not the same response: one is inflammatory (recruiting immune cells), the other is antiviral (blocking viral replication). TLR4 is unique in activating both pathways, which is why LPS triggers both inflammation and an interferon response."
 
 - question: "TLR4 is uniquely potent as an immune stimulus in Gram-negative sepsis partly because it is the only TLR that activates both the MyD88 and TRIF signaling pathways simultaneously."
   type: true-false

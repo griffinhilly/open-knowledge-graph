@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Natural killer (NK) cells are innate lymphocytes that kill virus-infected or tumor cells without prior sensitization. NK cells detect absence of MHC-I (missing self hypothesis) or engagement of activating ligands via germline-encoded NK receptors. They release perforin and granzymes, mediating target cell apoptosis through granule exocytosis.
 
+## How It's Best Learned
+Draw the NK cell as a balance, with inhibitory receptors such as KIRs binding MHC-I on one side and activating receptors such as NKG2D binding stress ligands on the other. Score four targets: a healthy cell, a virus-infected cell that has lost MHC-I, a stressed cell that keeps MHC-I, and an antibody-coated cell engaging CD16. Then compare NK and CD8+ T cell recognition side by side.
+
+## Common Misconceptions
+- Losing MHC class I is by itself what makes a cell an NK target. (NK decisions depend on the net balance of signals. Loss of MHC-I removes inhibition, but activating input is generally also needed, and strong activating signals can override normal MHC-I.)
+- NK cells are a kind of T cell because they kill the same way. (NK cells lack rearranged antigen receptors and recognize targets through germline-encoded receptors. They share the perforin-granzyme machinery with CTLs but belong to the innate lymphoid cells.)
+- NK cells need prior exposure to a pathogen before they can kill. (They kill within hours without prior sensitization, which lets them act while T cell responses are still developing.)
+
 ## Questions
 
 ```yaml

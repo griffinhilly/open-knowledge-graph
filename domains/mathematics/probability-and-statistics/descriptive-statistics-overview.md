@@ -24,6 +24,11 @@ Descriptive statistics summarize a dataset using measures of center (mean, media
 ## How It's Best Learned
 Calculate all measures on real datasets. Compare how different measures respond to outliers and skewed data. Use software to compute and visualize these statistics for various datasets.
 
+## Common Misconceptions
+- The mean is the best measure of center for any dataset. (For skewed data or data with outliers, such as incomes, the median usually describes a typical value better.)
+- The range is a reliable measure of spread. (It depends on the two most extreme values, so one outlier can change it a lot; the interquartile range resists outliers.)
+- If the mean equals the median, the distribution is symmetric. (Equal mean and median are consistent with symmetry but do not prove it; some skewed distributions have mean and median that coincide.)
+
 ## Questions
 
 ```yaml

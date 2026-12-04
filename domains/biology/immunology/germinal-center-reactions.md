@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Germinal centers are microenvironments in secondary lymphoid organs where somatic hypermutation and affinity selection occur. Antigen-specific CD4+ T helper cells (Tfh) provide signals (CD40-CD40L, IL-21) necessary for B cell survival and proliferation. B cells with high-affinity BCRs that capture antigen-antibody complexes from follicular dendritic cells receive stronger activation signals and preferentially survive and differentiate.
 
+## How It's Best Learned
+Draw a germinal center with its dark and light zones and trace one B cell around the loop: proliferation and mutation in the dark zone, antigen capture from FDCs and presentation to a Tfh cell in the light zone, then one of four outcomes. Write the chain from higher affinity to survival as arrows, and test each link with an experiment that removes it, such as FDC depletion or blocked CD40L.
+
+## Common Misconceptions
+- Tfh cells sense the affinity of a B cell's receptor directly. (Tfh cells respond to how much peptide-MHC II the B cell presents. Affinity matters because better binders capture and present more antigen.)
+- Follicular dendritic cells are dendritic cells that present peptides to T cells. (FDCs are stromal cells that hold intact antigen as immune complexes for B cells to capture. They are distinct from classical dendritic cells.)
+- A high-affinity B cell will survive selection whatever help it gets. (Without Tfh signals such as CD40L and IL-21, even a high-affinity B cell dies by apoptosis.)
+
 ## Questions
 
 ```yaml

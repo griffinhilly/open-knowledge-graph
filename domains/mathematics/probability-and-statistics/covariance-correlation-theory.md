@@ -21,7 +21,15 @@ status: validated
 # Covariance and Correlation Coefficients
 
 ## Core Idea
-Covariance Cov(X,Y)=E[(X−μ_X)(Y−μ_Y)] measures linear association; equals 0 if independent but nonzero doesn't imply dependence. Correlation ρ=Cov(X,Y)/(σ_X σ_Y) ∈ [−1,1] is scale-invariant. Zero correlation means no linear association.
+Covariance Cov(X,Y)=E[(X−μ_X)(Y−μ_Y)] measures linear association; equals 0 if independent, but zero covariance doesn't imply independence. Correlation ρ=Cov(X,Y)/(σ_X σ_Y) ∈ [−1,1] is scale-invariant. Zero correlation means no linear association.
+
+## How It's Best Learned
+Compute a covariance by hand from a small joint PMF table, with X and Y each taking the values 0 and 1, using both E[(X − μ_X)(Y − μ_Y)] and E[XY] − E[X]E[Y]. Then multiply X by 100 and confirm that the covariance grows 100-fold while ρ stays the same. Finish with X uniform on {−1, 0, 1} and Y = X², where ρ = 0 even though Y is a function of X.
+
+## Common Misconceptions
+- A large covariance means a strong relationship. (Covariance carries the units of X times the units of Y, so its size depends on the measurement scale; correlation is the scale-free measure of linear strength.)
+- Zero correlation means X and Y are independent. (Correlation detects linear association; X uniform on [−1, 1] and Y = X² have ρ = 0 although Y is completely determined by X.)
+- A correlation of 0.8 is twice as strong as a correlation of 0.4. (Measured by the share of variance a linear fit explains, ρ² is 0.64 versus 0.16, a fourfold difference; ρ itself is not a proportion.)
 
 ## Questions
 

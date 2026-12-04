@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Antigen presentation pathways process antigens into peptides and load them onto MHC molecules. The MHC-I pathway (proteasomal degradation) handles intracellular antigens; the MHC-II pathway (endosomal degradation) handles exogenous antigens. Cross-presentation allows dendritic cells to present exogenous antigens on MHC-I, linking innate and adaptive responses.
 
+## How It's Best Learned
+Build a two-column flowchart, one column per MHC class, with matching rows: where the protein comes from, what degrades it, where it meets MHC, and which T cell reads the result. Run two cases through it: a virus-infected epithelial cell and a dendritic cell that has engulfed bacteria. Then mark the point where cross-presentation moves exogenous antigen into the class I column.
+
+## Common Misconceptions
+- MHC class I is found on antigen-presenting cells alone. (MHC-I is expressed on nearly all nucleated cells, so any infected cell can display viral peptides to CD8+ T cells. MHC-II is the class largely restricted to professional APCs.)
+- MHC molecules display whole proteins to T cells. (Proteins are first cut into short peptides, and the peptide sits in the MHC groove. T cells recognize the peptide-MHC combination.)
+- Whether a peptide goes to MHC-I or MHC-II depends on whether it is self or foreign. (The route depends on where the protein is in the cell: cytosolic proteins feed MHC-I and endocytosed material feeds MHC-II. Cells present self-peptides this way continuously.)
+
 ## Questions
 
 ```yaml

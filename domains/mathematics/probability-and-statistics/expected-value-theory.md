@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Expected value E[X]=∑xp(x) (discrete) or E[X]=∫xf(x)dx (continuous) is the long-run average. Linearity of expectation: E[aX+b]=aE[X]+b. For independent variables, E[XY]=E[X]E[Y]. Expected value is the center of a distribution.
 
+## How It's Best Learned
+Compute expected values from a PMF table first (a fair die gives 3.5). Then use indicator variables to see linearity at work: when 4 letters go into 4 envelopes at random, the expected number landing in their own envelope is 4 × 1/4 = 1, found without the joint distribution. Contrast this with a die roll X, where E[X²] = 91/6 while (E[X])² = 12.25.
+
+## Common Misconceptions
+- The expected value is the most likely outcome. (It is a probability-weighted average and may be an impossible outcome, like 3.5 for a die; the most likely value is the mode.)
+- Linearity of expectation needs independence. (E[X + Y] = E[X] + E[Y] holds for any X and Y; independence enters for products, where it guarantees E[XY] = E[X]E[Y].)
+- E[g(X)] = g(E[X]) for any function g. (This holds for linear functions aX + b but fails in general; for a die roll E[X²] = 91/6 ≈ 15.17, while (E[X])² = 12.25.)
+- Every random variable has a finite expected value. (Some heavy-tailed distributions, such as the Cauchy, have no expected value because the defining sum or integral does not converge.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ Expected value formalizes a simple intuition: if you repeat an experiment many t
 
 The most important property of expected value is linearity. If you scale a random variable by a constant a and shift it by b, the expected value scales and shifts the same way: E[aX + b] = aE[X] + b. More powerfully, E[X + Y] = E[X] + E[Y] for *any* X and Y — no independence assumption required. This lets you decompose complicated sums into manageable pieces. For example, the expected number of heads in 10 fair coin flips can be computed as the sum of 10 simple expectations (each 1/2), giving E = 5, without reasoning about the joint distribution at all.
 
-Independence matters for products, not sums. The product rule E[XY] = E[X]E[Y] holds only when X and Y are independent. If they are correlated — say X is the temperature and Y is ice cream sales — then the product expectation will differ from the product of the expectations. Distinguishing where independence is required versus where it is not is a recurring source of errors.
+Independence matters for products, not sums. The product rule E[XY] = E[X]E[Y] holds when X and Y are independent, and more generally whenever they are uncorrelated. If they are correlated — say X is the temperature and Y is ice cream sales — then the product expectation will differ from the product of the expectations. Distinguishing where independence is required versus where it is not is a recurring source of errors.
 
 Expected value is the first moment of a distribution and represents its center of mass. It is closely related to variance (the second central moment), which measures spread around the expected value. Understanding expected value deeply — especially linearity — is the foundation for almost everything in probability theory, statistics, and decision-making under uncertainty.
 

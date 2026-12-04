@@ -24,6 +24,11 @@ The marginal distribution of one variable is obtained by summing/integrating the
 ## How It's Best Learned
 Start with joint probability tables and compute marginals by summing rows or columns. For continuous distributions, practice computing marginals via integration. Recognize marginals in frequency tables.
 
+## Common Misconceptions
+- To get P(X = x), sum the joint over the values of X. (Fix x and sum over all values of y; summing over x instead gives the marginal of Y.)
+- The marginal of X is the conditional distribution of X at a typical value of Y. (The marginal is a weighted average of the conditionals, P(X = x) = Σ_y P(X = x | Y = y)P(Y = y), so it can differ from every individual conditional.)
+- If both marginals are uniform, X and Y must be independent. (Uniform marginals fit independent, perfectly correlated and many other joints, as the X = Y example shows.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +50,7 @@ Start with joint probability tables and compute marginals by summing rows or col
     - "Integrate over all values of y: f_X(x) = ∫ f(x, y) dy"
     - "Average over the range of x: f_X(x) = (1/(b−a)) ∫ₐᵇ f(x, y) dx"
   answer: 2
-  explanation: "Marginalization works by 'integrating out' the variable you don't care about. You fix x and integrate over all possible y values, weighting each by how likely that y value is — but since f(x,y) already encodes this, you simply integrate over y. The result is a function of x alone that sums up all the probability at x regardless of what y does. Setting y = 0 (option A) would give the density only along the x-axis, not the marginal. Option D is circular."
+  explanation: "Marginalization works by 'integrating out' the variable you don't care about. You fix x and integrate over all possible y values, weighting each by how likely that y value is — but since f(x,y) already encodes this, you simply integrate over y. The result is a function of x alone that sums up all the probability at x regardless of what y does. Setting y = 0 (option A) would give the density only along the x-axis, not the marginal. Option B gives the conditional density of X given Y = y, not the marginal, and option D integrates out x instead of y."
 
 - question: "If you know the marginal distributions of X and Y separately, you cannot in general reconstruct their joint distribution."
   type: true-false

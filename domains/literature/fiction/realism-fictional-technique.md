@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Literary realism is not mere documentation but a sophisticated technique: the creation of an illusion of truth through particular choices about detail, psychological depth, narrative distance, and representation of consciousness. Realist fiction constructs an effect of reality through craft, not by transparently reflecting it.
 
+## How It's Best Learned
+Take a descriptive passage from a realist novel such as Middlemarch and list every concrete detail in it. Ask what the narrator could have included but left out, and why these details made the cut. Then rewrite the passage with generic nouns, such as "food" where the text names a specific dish, and note how the effect of reality weakens.
+
+## Common Misconceptions
+- Realist writers record life as it is, without artistic choices. (Realism selects, omits, and frames. Its effect of reality comes from deliberate conventions such as specific detail, psychological depth, and consistent cause and effect.)
+- Round characters are more natural than flat ones. (Round characterization is a more elaborate convention, not an escape from convention. It imitates the complexity of real people through craft.)
+- Calling realism a technique means it is fake or less valuable. (Seeing the craft clarifies the achievement: an illusion convincing enough that readers take it for the default way fiction tells the truth.)
+
 ## Questions
 
 ```yaml

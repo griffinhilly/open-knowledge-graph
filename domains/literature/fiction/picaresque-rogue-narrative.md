@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The picaresque narrative follows a clever, morally ambiguous rogue through episodic adventures, often told in first person. The protagonist survives through wit and deception rather than virtue, moving through different social milieus and exposing society's hypocrisy. The form combines entertainment with social satire, questioning conventional morality.
 
+## How It's Best Learned
+Read the first three chapters of Lazarillo de Tormes and track each master Lázaro serves in a table: the master's social role, the face he shows the world, the hypocrisy or cruelty Lázaro exposes, and the trick Lázaro uses to survive. Then compare how Lázaro's first-person telling frames his own deceptions with how it frames his masters'.
+
+## Common Misconceptions
+- The pícaro is a villain with no moral sense. (The type is defined by social marginality and survival by wit. A pícaro can have real moral feelings, as Huck Finn does.)
+- The loose, episodic plot shows that picaresque writers could not build a unified story. (The episodes let the rogue cross social classes, and his constant movement shows that society has no stable place for him.)
+- Any story about a charming rogue is picaresque. (The form also involves episodic movement through different social worlds and satire of what the rogue finds there. A single heist with a likable thief is not enough.)
+
 ## Questions
 
 ```yaml

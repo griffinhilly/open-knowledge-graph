@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Setting functions not as mere backdrop but as active force: shaping character, embodying theme, creating mood, and sometimes operating as antagonist. In strong fiction, environment is inseparable from character and action; removing the setting would fundamentally alter the narrative.
 
+## How It's Best Learned
+Run the substitution test on two scenes: one on the moors in Wuthering Heights and one on a rainy city street in a thriller. Move each to a different setting and write what changes, only the mood or what can happen at all. Then apply the same test to a story you are reading now, and mark where the setting causes events rather than coloring them.
+
+## Common Misconceptions
+- A setting described in rich detail is an active setting. (Detail can create atmosphere and nothing more. A setting is active when the story depends on it, so that moving the scene would change what can happen.)
+- A symbolic setting and an active setting are the same thing. (A symbolic setting means something more, while an active setting causes something in the plot. A setting can do one without the other.)
+- A setting can be an antagonist only if it is portrayed as hostile or evil. (An indifferent environment, such as the cold in Jack London's Klondike stories, opposes characters without any intent.)
+
 ## Questions
 
 ```yaml

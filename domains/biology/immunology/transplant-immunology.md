@@ -23,7 +23,15 @@ status: validated
 # Transplant Immunology and Rejection
 
 ## Core Idea
-Transplant rejection occurs when the immune system attacks transplanted tissue. Acute rejection (hours to months) is mediated by T cells recognizing donor MHC-peptide (direct allorecognition) or recipient APCs presenting processed donor antigen (indirect allorecognition). Chronic rejection develops over years as antibodies and T cells target donor antigens. Immunosuppression prevents rejection but increases infection and malignancy risk.
+Transplant rejection occurs when the immune system attacks transplanted tissue. Acute rejection (days to months) is mediated by T cells recognizing donor MHC-peptide (direct allorecognition) or recipient APCs presenting processed donor antigen (indirect allorecognition). Chronic rejection develops over years as antibodies and T cells target donor antigens. Immunosuppression prevents rejection but increases infection and malignancy risk.
+
+## How It's Best Learned
+Draw direct and indirect allorecognition side by side: a recipient T cell touching intact donor MHC on a donor APC, and a recipient APC showing a donor-derived peptide on recipient MHC. Note which pathway dominates early and which grows later. Then place hyperacute, acute and chronic rejection on a timeline, with the main effector and the main preventive step for each.
+
+## Common Misconceptions
+- An organ graft provokes a T cell response about as large as a typical infection does. (Direct allorecognition can engage a much larger share of the T cell repertoire than a single conventional antigen, which is why alloresponses are so strong.)
+- Immunosuppressive drugs can be aimed at the T cells that attack the graft and spare the rest. (Current drugs act broadly on T cell activation and lymphocyte proliferation, so they also raise the risk of infections and some cancers.)
+- With a full HLA match, an organ will not be rejected. (Unless donor and recipient are identical twins, differences in other proteins, called minor histocompatibility antigens, can still drive rejection. HLA-matched recipients therefore generally still need immunosuppression.)
 
 ## Questions
 
@@ -51,7 +59,7 @@ Transplant rejection occurs when the immune system attacks transplanted tissue. 
 - question: "Direct allorecognition is immunologically unusual because it involves recipient T cells responding to intact, unprocessed MHC molecules on donor cells rather than the normal pattern of recognizing peptide-MHC complexes."
   type: true-false
   answer: true
-  explanation: "Under normal circumstances, T cells require two signals: a peptide fragment and self-MHC presenting it. In direct allorecognition, the donor MHC molecule itself functions as the stimulus, activating recipient T cells without any antigen processing step. This works because donor MHC molecules are structurally different enough from self-MHC that they effectively 'look like' the peptide-plus-self-MHC signal the T cell was trained to detect. The structural foreignness of the whole MHC molecule triggers the response, bypassing the normal requirement for peptide presentation."
+  explanation: "Under normal circumstances, a T cell recognizes a peptide fragment bound to a self-MHC molecule. In direct allorecognition, the donor MHC molecule itself functions as the stimulus, activating recipient T cells without any antigen processing step. This works because donor MHC molecules are structurally different enough from self-MHC that they effectively 'look like' the peptide-plus-self-MHC signal the T cell was trained to detect. The structural foreignness of the whole MHC molecule triggers the response, bypassing the normal requirement for peptide presentation."
 
 - question: "Immunosuppressive drugs used to prevent transplant rejection can be targeted specifically to suppress primarily anti-donor T cell responses, leaving most other immune functions intact."
   type: true-false

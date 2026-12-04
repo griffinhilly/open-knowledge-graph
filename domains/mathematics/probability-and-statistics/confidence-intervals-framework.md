@@ -31,6 +31,11 @@ A confidence interval is an interval estimate of a parameter with specified conf
 ## How It's Best Learned
 Simulate repeated sampling and construct CIs to verify coverage. Understand that confidence level is about the method, not the specific interval. Explore how sample size, confidence level, and variability affect interval width.
 
+## Common Misconceptions
+- There is a 95% probability that the parameter lies in this particular interval. (The 95% is the long-run coverage rate of the procedure; a computed interval either contains the fixed parameter or does not.)
+- A 95% confidence interval contains 95% of the data values. (It estimates a parameter such as the population mean; individual observations spread much more widely than an interval for the mean when n is large.)
+- If two 95% confidence intervals overlap, the difference between the estimates is not significant. (Two intervals can overlap a little while a test of the difference still rejects at the 5% level, because the standard error of a difference of independent estimates is smaller than the sum of their standard errors.)
+
 ## Questions
 
 ```yaml

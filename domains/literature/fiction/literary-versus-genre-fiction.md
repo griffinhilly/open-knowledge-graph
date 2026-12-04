@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The distinction between 'literary' and 'genre' fiction is historically and culturally contingent rather than essential. Broadly, literary fiction emphasizes innovation, psychological depth, and aesthetic ambition, while genre fiction emphasizes entertainment, plot, and genre conventions. The boundary is porous, contested, and changes across periods and cultures.
 
+## How It's Best Learned
+Read the opening chapters of The Name of the Rose beside those of a mainstream mystery. For each, list what it promises the reader and where it spends its pages: plot momentum, prose, or psychological depth. Judge each against its own contract first, then against the other's, and note which verdicts change.
+
+## Common Misconceptions
+- Literary fiction is better than genre fiction. (The categories describe a primary orientation and call for different criteria. A well-made thriller and a well-made literary novel succeed at different tasks.)
+- Every novel belongs to one category or the other. (Many works, such as The Name of the Rose, deliver genre satisfactions while pursuing literary ambitions, so the distinction works better as a spectrum.)
+- The line between literary and genre fiction comes from the texts themselves and stays fixed. (Critics, publishers, reviewers, and prize committees draw the line, and it shifts over time. Dickens wrote hugely popular serial fiction and is now part of the literary canon.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ The distinction between 'literary' and 'genre' fiction is historically and cultu
   answer: 2
   explanation: "Applying literary fiction's criteria (formal innovation, aesthetic ambition) to genre fiction misreads the implicit contract. Genre fiction's primary obligation is delivering the pleasures its genre promises — clues, tension, resolution in a mystery; emotional stakes and payoff in a romance; escalating danger in a thriller. A critic who faults a thriller for predictable plot structure is faulting it for doing exactly what it set out to do. The relevant evaluative question is whether it delivers its genre's satisfactions effectively, not whether it challenges its genre's conventions."
 
-- question: "Charles Dickens was enormously popular and considered a genre novelist in his own time; today he is studied as a canonical literary author. This most directly illustrates:"
+- question: "Charles Dickens wrote enormously popular serial fiction for a mass readership in his own time; today he is studied as a canonical literary author. This most directly illustrates:"
   type: multiple-choice
   options:
     - "Literary value is stable and objective — critics in Dickens' time simply failed to recognize what was always there"
@@ -47,7 +55,7 @@ The distinction between 'literary' and 'genre' fiction is historically and cultu
     - "Genre fiction can only achieve literary status after the death of the author"
     - "Popularity and literary merit always move in opposite directions over time"
   answer: 1
-  explanation: "The literary/genre distinction is not a fixed ontological category but a historically constructed one, shaped by critics, publishers, reviewers, and prize committees at different moments. What counts as 'literary' shifts across eras and cultures. Dickens' trajectory — popular genre novelist to canonical literary author — is a paradigm case of this contingency. It shows that the boundary is porous and changes, which is why applying contemporary category distinctions backward onto historical works requires care."
+  explanation: "The literary/genre distinction is not a fixed ontological category but a historically constructed one, shaped by critics, publishers, reviewers, and prize committees at different moments. What counts as 'literary' shifts across eras and cultures. Dickens' trajectory — popular serial novelist to canonical literary author — is a paradigm case of this contingency. It shows that the boundary is porous and changes, which is why applying contemporary category distinctions backward onto historical works requires care."
 
 - question: "A novel that delivers the satisfactions of its genre — a satisfying mystery plot — while also pursuing formally innovative structure and psychological depth cannot be considered literary fiction."
   type: true-false
@@ -69,7 +77,7 @@ The distinction between 'literary' and 'genre' fiction is historically and cultu
 
 You already know from your work on genre as contract that every genre makes implicit promises to its reader — a mystery promises a puzzle and a solution, a romance promises emotional stakes and resolution, a thriller promises escalating danger. **Genre fiction** keeps these promises as its primary obligation; readers pick up a genre novel partly to experience the satisfactions the contract defines. The genre conventions you have studied are not limitations but features: readers who enjoy mysteries want clues, red herrings, and a reveal.
 
-**Literary fiction** operates under a different, less codified contract. Rather than promising plot outcomes, it promises aesthetic and intellectual seriousness — but this contract is harder to define because "literary" is a category constructed by critics, publishers, reviewers, and prize committees over time. What counts as literary shifts across eras: Dickens was a popular genre novelist in his day; his work is now firmly in the literary canon. This historical contingency is why the boundary between the categories is porous and contested.
+**Literary fiction** operates under a different, less codified contract. Rather than promising plot outcomes, it promises aesthetic and intellectual seriousness — but this contract is harder to define because "literary" is a category constructed by critics, publishers, reviewers, and prize committees over time. What counts as literary shifts across eras: Dickens wrote hugely popular serial fiction for a mass readership in his day; his work is now firmly in the literary canon. This historical contingency is why the boundary between the categories is porous and contested.
 
 The useful distinction is not about quality but about primary orientation. Genre fiction primarily serves readers who want to experience the genre's satisfactions efficiently; literary fiction primarily serves readers who want to encounter original language, psychological complexity, or formal innovation. A literary mystery like *The Name of the Rose* or Tana French's Dublin Murder Squad novels does both — it delivers genre satisfactions while pursuing literary ambitions. Such works reveal the distinction as a spectrum rather than a binary.
 

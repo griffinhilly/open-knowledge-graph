@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 In romance fiction, the relationship between characters serves as the primary narrative driver: the development, obstacles, and resolution of romantic attachment provide structure and meaning. The emotional arc of the relationship is not secondary plot but primary concern.
 
+## How It's Best Learned
+Track two arcs of one romance novel in parallel columns: the external obstacles (rivals, separation, misunderstanding) and each protagonist's internal obstacle (fear, old wound, false belief). Mark the black moment and name the internal obstacle it exposes. Then ask whether the resolution follows from internal change or only from external problems clearing away.
+
+## Common Misconceptions
+- Because the ending is known, a romance has no suspense. (The suspense moves from whether the couple will end up together to how they will overcome what stands between them.)
+- Any novel with a central love story is a romance. (In genre terms, a romance also promises a happily-ever-after or happy-for-now ending. A love story that ends in separation belongs to another category.)
+- The main obstacles in a romance are external, such as rivals or disapproving families. (External obstacles give the plot texture, but the central work usually lies in each character's internal obstacle to intimacy.)
+
 ## Questions
 
 ```yaml

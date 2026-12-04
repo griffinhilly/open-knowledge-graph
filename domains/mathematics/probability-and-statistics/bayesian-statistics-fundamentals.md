@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Bayesian updating: posterior ∝ likelihood × prior. Posterior distribution of θ summarizes belief after seeing data. Credible intervals [a,b] satisfy P(θ∈[a,b]|data)=0.95, directly answering 'where is θ?' Unlike frequentist CIs, these are probability statements about θ.
 
+## How It's Best Learned
+Work one example by hand. Take a flat prior on a coin's heads probability θ, observe 7 heads in 10 flips, and multiply: the posterior is proportional to θ⁷(1−θ)³, the shape of a Beta(8, 4) density. Plot prior, likelihood and posterior on one axis. Then use software to read the posterior mean (8/12 ≈ 0.67) and a central 95% credible interval, and set it beside a confidence interval for the same data.
+
+## Common Misconceptions
+- A credible interval and a confidence interval are two names for the same thing. (A credible interval is a probability statement about θ given the data and prior; a confidence interval describes how often a procedure covers θ over repeated samples. The numbers can be close while the meanings differ.)
+- The posterior mean and the posterior mode are interchangeable. (They differ when the posterior is skewed; Beta(8, 4) has mean 8/12 ≈ 0.67 and mode 7/10 = 0.70.)
+- A strong prior means the data cannot change the conclusion. (Posterior ∝ likelihood × prior, so a sharp likelihood from enough data pulls the posterior away from even a tight prior; a strong prior slows the shift but does not stop it.)
+
 ## Questions
 
 ```yaml

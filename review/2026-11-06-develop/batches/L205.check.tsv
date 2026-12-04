@@ -1,0 +1,80 @@
+domains/mathematics/probability-and-statistics/bayes-theorem-and-inference.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/bayes-theorem-and-inference.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/bayes-theorem-and-inference.md	old:ex	1	1	fixed	Explainer said "in the limit, prior and posterior converge to the same answer"; the prior does not change. Changed to posteriors from different reasonable priors converging
+domains/mathematics/probability-and-statistics/bayesian-inference-intro.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/bayesian-statistics-fundamentals.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/bayesian-statistics-fundamentals.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/bivariate-normal-distribution.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/bivariate-normal-distribution.md	old:core	1	0	ok	Note only (writer flag): Core Idea reads as defining the family by normal marginals plus normal conditionals; not certain that combination fails to characterize it, so not edited. New bullet 1 covers normal marginals alone. Q0/Q2 explanations also say zero correlation implies independence "only for the bivariate normal" (overstated), not edited
+domains/mathematics/probability-and-statistics/central-limit-theorem-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/central-limit-theorem-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/central-limit-theorem-theory.md	old:q:4:explanation	1	1	fixed	Said the Lindeberg-Feller CLT relaxes "the independence requirement"; it keeps independence and relaxes identical distribution
+domains/mathematics/probability-and-statistics/chi-square-distribution-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/chi-square-distribution-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/chi-square-test-independence-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/chi-square-test-independence-theory.md	mis	6	1	fixed	Bullet 3 said using percentages rescales chi-square by 100/n; that holds only for percentages of the grand total (row or column percentages rescale differently). Added "of the grand total"
+domains/mathematics/probability-and-statistics/conditional-distributions-of-random-variables.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/conditional-distributions-of-random-variables.md	old:ex	1	1	fixed	Continuous-case sentence wrote "P(X = x | Y = y) / P(Y = y) would be 0/0"; numerator should be the joint P(X = x, Y = y) (writer flag)
+domains/mathematics/probability-and-statistics/conditional-distributions-of-random-variables.md	old:q:2	1	1	fixed	True-false "is typically well-defined for any value y" keyed false; the hedge made the key wrong. Restored "always" (writer flag)
+domains/mathematics/probability-and-statistics/conditional-distributions-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/conditional-distributions-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/conditional-distributions-theory.md	old:ex	1	1	fixed	Called P(Y=y | X=x) = P(X=x, Y=y)/P(X=x) "Bayes' rule"; it is the definition of conditional probability
+domains/mathematics/probability-and-statistics/conditional-probability.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/conditional-probability.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/conditional-probability.md	old:q:1	2	1	fixed	Stem "For any two events ... it is typically true" garbled; restored "always" (key false unchanged) (writer flag). Explanation said the two are equal "only when P(A) = P(B)"; they are also equal (both 0) when P(A∩B) = 0, added that case
+domains/mathematics/probability-and-statistics/confidence-intervals-framework.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/confidence-intervals-means-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/confidence-intervals-means-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/confidence-intervals-means-theory.md	old:ex	2	2	fixed	Called σ/√n the margin of error; it is the standard error and the margin is z·σ/√n. Said (X̄ − μ)/(s/√n) follows t(n−1) with no normality assumption; added "for a normal population" (writer flag)
+domains/mathematics/probability-and-statistics/confidence-intervals-proportions-theory.md	how	5	0	ok
+domains/mathematics/probability-and-statistics/confidence-intervals-proportions-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/covariance-correlation-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/covariance-correlation-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/covariance-correlation-theory.md	old:core	1	1	fixed	Core Idea said covariance "equals 0 if independent but nonzero doesn't imply dependence"; nonzero covariance does imply dependence. Changed to "zero covariance doesn't imply independence"
+domains/mathematics/probability-and-statistics/descriptive-statistics-overview.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/discrete-random-variables.md	how	5	0	ok
+domains/mathematics/probability-and-statistics/discrete-random-variables.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/discrete-random-variables.md	old:q:2	1	1	fixed	"can mainly take on a finite number" keyed false; hedge garbled the claim. Restored "only" (writer flag)
+domains/mathematics/probability-and-statistics/distribution-of-sample-mean-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/distribution-of-sample-mean-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/distribution-of-sample-mean-theory.md	old:ex	1	1	fixed	Said exact normality of X̄ is the basis for "exact z-tests and t-tests when σ is known"; t-tests are for unknown σ (next sentence says so). Removed "and t-tests" (writer flag). Writer's second point not edited: the "without any assumption" sentence is limited to population shape and the next paragraph assumes independent observations
+domains/mathematics/probability-and-statistics/expected-value-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/expected-value-theory.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/expected-value-theory.md	old:ex	1	1	fixed	"E[XY] = E[X]E[Y] holds only when X and Y are independent"; it holds whenever they are uncorrelated (X uniform on {−1, 0, 1}, Y = X²). Reworded (writer flag). Note only: q:1 explanation "Independence is only required for" E[XY] = E[X]E[Y] has the same overstatement, not edited
+domains/mathematics/probability-and-statistics/exponential-distribution-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/exponential-distribution-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/f-distribution-theory.md	how	2	0	ok
+domains/mathematics/probability-and-statistics/f-distribution-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/f-distribution-theory.md	old:ex	1	0	fixed	Imprecise rather than false: dividing a chi-square by its df gives expected value exactly 1, not "approximately 1". Changed to "exactly 1" (writer flag)
+domains/mathematics/probability-and-statistics/five-number-summary.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/five-number-summary.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/five-number-summary.md	old:core	2	2	fixed	Core Idea said the summary "is robust to outliers" (min and max are not; contradicted new bullet 2) and that it splits data into "four equal-sized groups" (only roughly). Edited both (writer flag). "complete picture of center, spread and asymmetry" left
+domains/mathematics/probability-and-statistics/five-number-summary.md	old:ex	2	2	fixed	"A single outlier can only move Q3 or the maximum — it cannot distort the middle three values" contradicts itself (Q3 is one of the middle three); changed to: moves the max or min directly, shifts quartiles and median only slightly. "25% of observations fall in each interval" changed to "about 25%" (writer flag)
+domains/mathematics/probability-and-statistics/five-number-summary.md	old:q:2	1	1	fixed	True-false keyed true said each interval holds the same number of points and "exactly 25%"; counts are only roughly equal and depend on n and the quartile convention. Stem now says "approximately the same number", explanation "about 25%" (writer flag)
+domains/mathematics/probability-and-statistics/five-number-summary.md	old:q:4:answer	1	1	fixed	"each interval contains the same number of data points" changed to "roughly the same number"
+domains/mathematics/probability-and-statistics/hypothesis-testing-framework-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/hypothesis-testing-framework-theory.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/independence-of-events.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/independence-of-events.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/independence-of-events.md	old:ex	1	1	fixed	Called P(A|B) = P(A∩B)/P(B) "the multiplication rule"; it is the definition of conditional probability (writer flag)
+domains/mathematics/probability-and-statistics/independence-of-events.md	old:q:3	1	1	fixed	"most pair satisfies the product rule" garbled the definition of pairwise independence; restored "every pair" (writer flag)
+domains/mathematics/probability-and-statistics/inference-in-linear-regression.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/inference-in-linear-regression.md	old:ex	2	2	fixed	"the y values are the fixed x values plus normal errors": each y is β₀ + β₁x plus an error; corrected. Assumption list omitted the normality of errors that the next sentence uses; added "normally distributed" (writer flag)
+domains/mathematics/probability-and-statistics/joint-marginal-distributions.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/joint-marginal-distributions.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/joint-marginal-distributions.md	old:q:3	1	1	fixed	Stem "Two random variables with identical marginal distributions is expected to have the same joint distribution" garbled; now "Two pairs of random variables with identical marginal distributions must have the same joint distribution" (key false unchanged) (writer flag)
+domains/mathematics/probability-and-statistics/joint-marginal-distributions.md	old:q:4:answer	1	1	fixed	Said the joint could be rebuilt from "the full covariance structure"; covariance does not determine a joint distribution in general. Kept the conditional distributions only (writer flag)
+domains/mathematics/probability-and-statistics/linear-regression-simple-theory.md	how	7	0	ok	Worked example recomputed: x̄ = 3, ȳ = 4, Sxy = 9, Sxx = 10, slope 0.9, intercept 1.3, residuals sum to 0, SSRes = 1.9, SSTotal = 10, r² = 0.81
+domains/mathematics/probability-and-statistics/linear-regression-simple-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/margin-of-error-and-sample-size.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/marginal-distributions-from-joint.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/marginal-distributions-from-joint.md	old:q:1:explanation	1	1	fixed	"Option D is circular": D integrates over x; B divides by f_Y(y) and gives the conditional density. Corrected both (writer flag)
+domains/mathematics/probability-and-statistics/maximum-likelihood-estimation-theory-probability-and-statistics.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/maximum-likelihood-estimation-theory-probability-and-statistics.md	mis	6	1	fixed	Bullet 1 said the likelihood "does not integrate to 1 over θ"; overstated (a normal-location likelihood does). Changed to "need not"
+domains/mathematics/probability-and-statistics/maximum-likelihood-estimation-theory-probability-and-statistics.md	old:ex	1	1	fixed	"among all consistent estimators, MLEs achieve the smallest possible variance in the limit"; superefficient consistent estimators exist. Changed to: under these conditions the MLE's asymptotic variance attains the Cramér–Rao lower bound (writer flag)
+domains/mathematics/probability-and-statistics/maximum-likelihood-estimation-theory-probability-and-statistics.md	old:q:2	1	1	fixed	"integrates (or sums) to 1 over most possible values of θ" garbled; restored "all" (writer flag). Note only: q:0 and q:2 explanations say the likelihood "doesn't integrate to 1 over θ" ("need not" is exact), not edited
+domains/mathematics/probability-and-statistics/moment-generating-functions-theory.md	how	5	0	ok
+domains/mathematics/probability-and-statistics/moment-generating-functions-theory.md	mis	8	1	fixed	Bullet 4 said the product M_X(t)M_Y(t) "needs" independence; independence is sufficient, not necessary (some dependent pairs have X + Y distributed as for independent copies). Reworded to "is guaranteed when ... independent; for dependent variables it can fail"
+domains/mathematics/probability-and-statistics/moment-generating-functions-theory.md	old:q:0:explanation	1	1	fixed	"matching all moments (encoded by the MGF) determines the full distribution" is false in general (lognormal) and contradicted new bullet 2. Changed to an MGF existing on an open interval around 0 (writer flag)
+domains/mathematics/probability-and-statistics/moment-generating-functions-theory.md	old:q:2	1	1	fixed	"typically exists and uniquely determines" keyed false; hedge made the key arguable. Restored "always" (writer flag)
+domains/mathematics/probability-and-statistics/moment-generating-functions-theory.md	old:q:3:explanation	1	1	fixed	"Without independence, the factorization fails"; it can hold for dependent pairs. Changed to "can fail"

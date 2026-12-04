@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Adventure fiction prioritizes action and exploration over psychological depth. Episodic plot structures allow a series of challenges and discoveries that test the protagonist's courage and resourcefulness. The appeal lies in movement, discovery, and the protagonist's ability to overcome obstacles through action and ingenuity rather than transformation.
 
+## How It's Best Learned
+Take the wanderings Odysseus recounts in the Odyssey and list each episode in a three-column table: the obstacle, the trait it tests, and how it resolves. Then test which episodes could swap places or be cut without breaking the story. Run the same test on a novel built around one rising conflict, where most scenes cannot move.
+
+## Common Misconceptions
+- An adventure hero who ends the book unchanged is a sign of weak writing. (In most adventure fiction the hero's steadiness is the point. Each episode tests and confirms the same courage and resourcefulness, so the hero may grow more seasoned without being remade.)
+- Episodic means the episodes are random and unconnected. (The episodes share a protagonist and often a quest or goal, and their accumulation builds a picture of both the hero and the world.)
+- Because adventure fiction favors action, it cannot carry serious meaning. (The episodic form makes its own claim about the world, for example that danger is continuous and survival has to be won again and again.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +76,7 @@ Adventure fiction prioritizes action and exploration over psychological depth. E
 
 ## Explainer
 
-You already know that narrative plots are typically organized around rising conflict, a climax, and resolution — the dramatic arc. Adventure fiction often loosens that arc into something more like a chain: a series of self-contained episodes, each presenting a new obstacle or discovery, linked by the same protagonist rather than by a single building tension. Think of the Odyssey, Robinson Crusoe, or a classic adventure series like Treasure Island. Each island, storm, or encounter stands largely on its own while still propelling the hero forward. This is **episodic structure** — plot organized as episodes rather than as a single rising action.
+You already know that narrative plots are typically organized around rising conflict, a climax, and resolution — the dramatic arc. Adventure fiction often loosens that arc into something more like a chain: a series of self-contained episodes, each presenting a new obstacle or discovery, linked by the same protagonist rather than by a single building tension. Think of the Odyssey, Robinson Crusoe, or a classic adventure novel like Treasure Island. Each island, storm, or encounter stands largely on its own while still propelling the hero forward. This is **episodic structure** — plot organized as episodes rather than as a single rising action.
 
 The episodic form exists for a reason beyond convenience. Adventure fiction prioritizes movement and exploration as its central pleasures. If every scene had to feed into one climactic showdown, the genre would sacrifice the freedom to roam — to new territories, new dangers, new tests. The episodic chain lets the protagonist encounter variety: here a chase, there a puzzle, there an ambush. The reader's satisfaction comes not from watching one problem deepen over hundreds of pages but from watching the same character prove themselves repeatedly, in different arenas.
 

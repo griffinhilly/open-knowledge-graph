@@ -1,0 +1,75 @@
+domains/literature/fiction/adventure-fiction-episodic.md	how	3	0	ok
+domains/literature/fiction/adventure-fiction-episodic.md	mis	6	0	ok
+domains/literature/fiction/adventure-fiction-episodic.md	old:ex	1	1	fixed	writer flag 1: "a classic adventure series like Treasure Island"; Treasure Island is a single novel, changed "series" to "novel". Its weakness as an episodic example is a judgment call, left as is.
+domains/literature/fiction/bildungsroman-transformation-arc.md	how	3	0	ok
+domains/literature/fiction/bildungsroman-transformation-arc.md	mis	6	0	ok
+domains/literature/fiction/characterization-motivation-believability.md	how	3	0	ok
+domains/literature/fiction/characterization-motivation-believability.md	mis	8	0	ok
+domains/literature/fiction/dialogue-subtext-meaning.md	mis	8	0	ok
+domains/literature/fiction/fantastic-and-magical-modes.md	how	3	0	ok
+domains/literature/fiction/fantastic-and-magical-modes.md	mis	8	1	fixed	bullet 1 correction stated "Fantasy builds a rule-governed secondary world" as an absolute; much fantasy is set in our world (low/urban fantasy). Hedged to "typically builds".
+domains/literature/fiction/fantastic-and-magical-modes.md	old:ex	1	0	ok	NOT FIXED (uncertain), writer flag 2: "a dead man's ghost returns and has long conversations with his widow" in One Hundred Years of Solitude. The certain long ghost conversations are Prudencio Aguilar with José Arcadio Buendía (his killer). I could not confirm or rule out a widow scene, so left it for the lead.
+domains/literature/fiction/foreshadowing-seed-payoff.md	how	2	0	ok
+domains/literature/fiction/foreshadowing-seed-payoff.md	mis	6	0	ok
+domains/literature/fiction/free-indirect-discourse.md	how	3	0	ok
+domains/literature/fiction/free-indirect-discourse.md	mis	6	0	ok
+domains/literature/fiction/free-indirect-discourse.md	old:ex	1	1	fixed	writer flag 3: quoted "Pride and Prejudice" passage ("In vain had she endeavoured... Jane's feelings had proved itself far too powerful") is ungrammatical and unverifiable; removed the quotation and described the technique without quoting.
+domains/literature/fiction/genre-boundary-crossing.md	how	2	0	ok
+domains/literature/fiction/genre-boundary-crossing.md	mis	8	0	ok
+domains/literature/fiction/genre-conventions-as-system.md	how	2	0	ok
+domains/literature/fiction/genre-conventions-as-system.md	mis	6	0	ok
+domains/literature/fiction/historical-fiction-authenticity-tension.md	how	2	0	ok
+domains/literature/fiction/historical-fiction-authenticity-tension.md	mis	6	1	fixed	bullet 2 correction "The record documents actions, not inner experience" is an overstated absolute (letters, diaries and memoirs record some inner experience). Changed to "mostly documents actions and seldom captures inner experience".
+domains/literature/fiction/historical-fiction-authenticity-tension.md	old:q:0	1	0	ok	NOT FIXED (defensible), writer flag 4: "The term 'Renaissance' was not coined until the 19th century". Vasari's "rinascita" (1550) predates it, but the period name "Renaissance" was a 19th-century coinage (Michelet 1855, Burckhardt 1860), so the claim is imprecise rather than clearly wrong. Lead may want "the period name 'Renaissance'".
+domains/literature/fiction/literary-versus-genre-fiction.md	how	2	0	ok
+domains/literature/fiction/literary-versus-genre-fiction.md	mis	6	0	ok
+domains/literature/fiction/literary-versus-genre-fiction.md	old:ex	1	1	fixed	writer flag 5: "Dickens was a popular genre novelist in his day" is anachronistic (the literary/genre split postdates him). Changed to "wrote hugely popular serial fiction for a mass readership".
+domains/literature/fiction/literary-versus-genre-fiction.md	old:q:1:question	1	1	fixed	writer flag 5: same Dickens "considered a genre novelist" claim in the stem; reworded to popular serial fiction. Answer key (index 1) still holds.
+domains/literature/fiction/literary-versus-genre-fiction.md	old:q:1:explanation	1	1	fixed	writer flag 5: "popular genre novelist" changed to "popular serial novelist".
+domains/literature/fiction/metafiction-narrative-self-awareness.md	how	2	0	ok
+domains/literature/fiction/metafiction-narrative-self-awareness.md	mis	8	0	ok
+domains/literature/fiction/metafiction-narrative-self-awareness.md	old:ex	1	1	fixed	writer flag 6: misquote "Dear reader, I married him"; Jane Eyre reads "Reader, I married him."
+domains/literature/fiction/multiperspectival-ensemble.md	how	3	0	ok
+domains/literature/fiction/multiperspectival-ensemble.md	mis	6	0	ok
+domains/literature/fiction/multiperspectival-ensemble.md	old:q:3:explanation	1	1	fixed	writer flag 7: listed Dilsey as one of four narrators of The Sound and the Fury; the fourth section is third-person narration centered on Dilsey. Reworded.
+domains/literature/fiction/mystery-narrative-clue-architecture.md	mis	8	0	ok
+domains/literature/fiction/narrative-pacing-duration-control.md	how	2	0	ok
+domains/literature/fiction/narrative-pacing-duration-control.md	mis	6	1	fixed	bullet 3 distinguished summary from ellipsis by acknowledgment ("summary reports that time passed... ellipsis skips without comment"). Genette counts "some years passed" / "two years later" as explicit ellipsis; the real difference is that summary narrates the period's events in condensed form and ellipsis narrates none. Rewrote the correction.
+domains/literature/fiction/narrative-pacing-duration-control.md	old:ex	2	2	fixed	writer flag 8: "Gérard Genette described five tempo categories"; Genette's canonical tempos are four (scene, summary, ellipsis, pause), stretch was added by Seymour Chatman. Also "ellipsis ... without acknowledgment" contradicts Genette's explicit ellipsis; reworded both.
+domains/literature/fiction/narrative-pacing-duration-control.md	old:q:1:question	1	1	fixed	writer flag 8: "Genette's five tempo categories" changed to "the five narrative tempo categories". Answer key (3, summary) unchanged.
+domains/literature/fiction/narrative-pacing-duration-control.md	old:q:1:explanation	1	1	fixed	"an ellipsis would skip the winter entirely without acknowledgment" changed to "without narrating it" (same Genette point).
+domains/literature/fiction/narrative-pacing-duration-control.md	old:q:2:explanation	1	1	fixed	explanation said summary and ellipsis "differ crucially in acknowledgment" and ellipsis has "no signal"; corrected to the narrated-vs-not-narrated distinction, noting ellipses may carry a bare marker like "two years later". Answer (false) unchanged.
+domains/literature/fiction/narrative-time-experimentation.md	how	3	0	ok
+domains/literature/fiction/narrative-time-experimentation.md	mis	6	0	ok
+domains/literature/fiction/narrative-time-experimentation.md	old:ex	1	1	fixed	found by checker: "When Slaughterhouse-Five opens 'Billy Pilgrim has come unstuck in time'"; the novel opens with chapter 1 ("All this happened, more or less"), the Billy Pilgrim line begins chapter 2. Changed "opens" to "announces".
+domains/literature/fiction/narrative-time-experimentation.md	old:q:2:explanation	1	1	fixed	found by checker: same "Slaughterhouse-Five opens" error; changed to "announces".
+domains/literature/fiction/novella-form-three-act.md	how	3	0	ok
+domains/literature/fiction/novella-form-three-act.md	mis	6	0	ok
+domains/literature/fiction/novella-form-three-act.md	old:title	0	0	ok	NOT FIXED (frontmatter), writer flag 12: id/title promise "three-act" but nothing in the file covers three acts. Writer flag 13 (prerequisite edge novella-form-three-act -> plot-vs-character-emphasis) not acted on per rules.
+domains/literature/fiction/omniscient-narrator-authority-effect.md	how	2	0	ok
+domains/literature/fiction/omniscient-narrator-authority-effect.md	mis	8	0	ok
+domains/literature/fiction/omniscient-narrator-authority-effect.md	old:ex	1	1	fixed	writer flag 9: quoted line "Mr. Casaubon had not had the breadth of culture that would have made him better company" cannot be verified in Middlemarch; removed the quotation and described the narrator's verdict on Casaubon's fears without quoting.
+domains/literature/fiction/omniscient-narrator-authority-effect.md	old:ex	1	0	ok	NOT FIXED (classification debate), writer flag 10: Explainer uses Emma Woodhouse as an omniscient-irony example while third-person-limited-narrative-perspective.md uses Emma as its model of limited narration. Emma is usually read as close third with FID plus occasional narratorial comment, so the files pull against each other. Also Q2 explanation's "'Mr. Casaubon secretly feared he had achieved nothing of lasting value'" is framed as "assertions like", i.e. illustrative, not a quotation; left.
+domains/literature/fiction/picaresque-rogue-narrative.md	how	3	0	ok
+domains/literature/fiction/picaresque-rogue-narrative.md	mis	6	0	ok
+domains/literature/fiction/plot-vs-character-emphasis.md	how	2	0	ok
+domains/literature/fiction/plot-vs-character-emphasis.md	mis	6	0	ok
+domains/literature/fiction/postmodern-metafictional-play.md	how	3	0	ok
+domains/literature/fiction/postmodern-metafictional-play.md	mis	6	0	ok
+domains/literature/fiction/postmodern-metafictional-play.md	old:ex	1	0	ok	NOT FIXED (minor), writer flag 11: "David Foster Wallace's footnotes that swallow the main text" (Explainer and Q2). Infinite Jest uses endnotes, but Wallace used heavy footnotes in essays and some fiction, so not clearly wrong.
+domains/literature/fiction/realism-fictional-technique.md	how	2	0	ok
+domains/literature/fiction/realism-fictional-technique.md	mis	6	0	ok
+domains/literature/fiction/regionalism-place-narrative.md	how	3	0	ok
+domains/literature/fiction/regionalism-place-narrative.md	mis	6	0	ok
+domains/literature/fiction/romance-emotional-narrative-arc.md	how	2	0	ok
+domains/literature/fiction/romance-emotional-narrative-arc.md	mis	6	0	ok
+domains/literature/fiction/science-fiction-speculation-extrapolation.md	how	3	0	ok
+domains/literature/fiction/science-fiction-speculation-extrapolation.md	mis	6	0	ok
+domains/literature/fiction/science-fiction-speculation-extrapolation.md	old:q:0:options	1	1	fixed	found by checker: typo "Word-building detail" in option 0; changed to "World-building detail" (matches the explanation).
+domains/literature/fiction/second-person-narration-you.md	how	3	0	ok
+domains/literature/fiction/second-person-narration-you.md	mis	6	0	ok
+domains/literature/fiction/second-person-narration-you.md	old:q:0:question	1	1	fixed	found by checker: stem quotes Bright Lights, Big City as "'You wake up, you make another bad choice.'"; not a verifiable line from the novel, looks invented. Removed the quotation; the stem now says he narrates in second person, addressing himself as 'you'.
+domains/literature/fiction/setting-environment-active-element.md	how	2	0	ok
+domains/literature/fiction/setting-environment-active-element.md	mis	6	0	ok
+domains/literature/fiction/third-person-limited-narrative-perspective.md	how	2	0	ok
+domains/literature/fiction/third-person-limited-narrative-perspective.md	mis	8	0	ok

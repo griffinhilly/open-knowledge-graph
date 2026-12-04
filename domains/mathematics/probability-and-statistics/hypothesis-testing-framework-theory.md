@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Test H₀ vs H₁. Compute test statistic under H₀. P-value=P(statistic this extreme or more|H₀ true). Reject H₀ if p<α; fail to reject otherwise. Significance level α controls Type I error. Logical structure: assume H₀ true, ask if data are surprising.
 
+## How It's Best Learned
+Run one test by hand with a coin. Take H₀: the coin is fair, and data of 9 heads in 10 flips. Compute the one-sided p-value P(X ≥ 9) = 11/1024 ≈ 0.011 from the binomial, then decide at α = 0.05. Next, simulate many fair coins tested the same way and check that the share of false rejections stays at or below α.
+
+## Common Misconceptions
+- The p-value is the probability that H₀ is true. (It is computed assuming H₀ is true: the probability of a result at least as extreme as the one observed. Getting P(H₀ | data) requires a prior.)
+- Failing to reject H₀ proves H₀. (It means the data were not surprising enough under H₀; a low-power study can miss a real effect.)
+- A smaller p-value means a larger effect. (The p-value depends on both effect size and sample size; a tiny effect in a huge sample can give a very small p-value.)
+- α is the probability that a rejected H₀ is actually true. (α is P(reject H₀ | H₀ true). The share of rejections that are false also depends on power and on how often the tested null hypotheses are true.)
+
 ## Questions
 
 ```yaml

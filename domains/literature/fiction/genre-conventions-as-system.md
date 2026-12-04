@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A literary genre is not merely a category but a formal contract between writer and reader: a set of conventions, expected plot structures, character types, and thematic concerns. Understanding genre as functional system—not just as label—enables both appreciation of how a work fulfills genre expectations and how it strategically violates them.
 
+## How It's Best Learned
+Write out one genre's contract as a short list, for example the detective novel: expected plot structure, character types, thematic concerns, and the promised ending. Read one work that keeps every term and one that breaks a term on purpose. Judge both at two levels: how well each executes the genre's functions, and how each positions itself toward them.
+
+## Common Misconceptions
+- Genre is a shelf label publishers use for marketing. (Genre conventions shape interpretation. The same device, such as a ticking clock, signals different things in a thriller and in a romance.)
+- A work that follows its genre's conventions is formulaic and unoriginal. (Execution is its own skill, and many of a genre's pleasures depend on its conventions being kept well.)
+- Breaking a convention is automatically a sign of sophistication. (A violation carries meaning only when readers know the contract well enough to feel the breach. Even then it can read as a failure rather than a statement.)
+
 ## Questions
 
 ```yaml

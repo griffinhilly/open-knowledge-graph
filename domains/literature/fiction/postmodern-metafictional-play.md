@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Advanced postmodern metafiction goes beyond simple self-awareness to openly embrace fragmentation, contradiction, and play. These novels may contain multiple contradictory narratives, direct address to the reader, impossible situations, or typographical experimentation, demonstrating that narrative itself is a constructed and contingent artifact.
 
+## How It's Best Learned
+Pick one device in a postmodern text, such as the second-person address in Calvino's If on a winter's night a traveler, and name the convention it breaks: here, that the reader stands outside the story. Then ask what the break reveals about that convention. Repeat with a second device, such as contradictory endings or footnotes that swallow the main text, and compare the arguments the two devices make.
+
+## Common Misconceptions
+- Postmodern play is random, so there is nothing to interpret. (Play works within rules and breaks specific conventions on purpose. The meaning comes from the relationship between the device and the convention it violates.)
+- Contradictory endings mean the author could not decide how the story ends. (In postmodern metafiction they often make a point about closure itself, presenting it as a convention rather than a feature of reality.)
+- Postmodern metafiction is any story that admits it is a story. (Basic metafiction acknowledges its construction while still telling a story. Postmodern play makes contradiction and fragmentation structural, so there may be no stable story underneath.)
+
 ## Questions
 
 ```yaml

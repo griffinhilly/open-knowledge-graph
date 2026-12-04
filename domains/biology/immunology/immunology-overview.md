@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Immunology studies how organisms protect themselves from pathogens and harmful substances through coordinated molecular and cellular mechanisms. The immune system balances protection against infection with preventing harmful reactions to self-tissues. Understanding immunology requires integrating concepts from cell biology, biochemistry, and genetics.
 
+## How It's Best Learned
+Before learning mechanisms, fill in a two-column table comparing innate and adaptive immunity on speed, specificity, memory and main cells, then fill it in again at the end of the course. Sort clinical problems onto one line running from too little response (immunodeficiency) to misdirected or excessive response (allergy, autoimmunity). Return to both as later topics add detail.
+
+## Common Misconceptions
+- The immune system's task is to attack anything foreign. (It also tolerates many harmless foreign materials, such as food and gut microbes, and it can attack the body's own abnormal cells, such as cancer cells.)
+- Innate immunity is a primitive backup that matters until adaptive immunity takes over. (Innate responses contain infection early and supply signals that activate adaptive immunity. The two arms depend on each other.)
+- Immune disease means the immune system is too weak. (Failure runs in both directions. Too little response causes immunodeficiency, while excessive or misdirected responses cause allergy and autoimmune disease.)
+
 ## Questions
 
 ```yaml
@@ -43,12 +51,12 @@ Immunology studies how organisms protect themselves from pathogens and harmful s
     - "Memory lymphocytes — long-lived B and T cells from the first response — persist after infection and can mount a faster, more robust adaptive response upon reencounter with the same antigen"
     - "Fever from the first infection permanently raises your baseline body temperature, creating a less hospitable environment for the pathogen"
   answer: 2
-  explanation: "After an adaptive immune response resolves a first infection, a subset of responding lymphocytes differentiates into long-lived memory cells rather than dying. These memory cells persist for years or decades and, upon reencounter with the same antigen, rapidly expand and respond — bypassing the slow naive activation phase of the first response. This is faster (days rather than weeks), stronger (more cells and antibodies), and the basis of vaccination: vaccines introduce antigen in a safe form to generate memory cells, so when the real pathogen arrives, memory cells are ready. Innate immunity does NOT improve with repeated exposure — it has no memory."
+  explanation: "After an adaptive immune response resolves a first infection, a subset of responding lymphocytes differentiates into long-lived memory cells rather than dying. These memory cells persist for years or decades and, upon reencounter with the same antigen, rapidly expand and respond — bypassing the slow naive activation phase of the first response. This is faster (days rather than weeks), stronger (more cells and antibodies), and the basis of vaccination: vaccines introduce antigen in a safe form to generate memory cells, so when the real pathogen arrives, memory cells are ready. Innate immunity does not generate memory B and T cells, so it cannot produce this kind of recall response."
 
 - question: "The innate immune system responds within minutes to hours after pathogen encounter and does not improve or become more specific with repeated exposure to the same pathogen."
   type: true-false
   answer: true
-  explanation: "Innate immunity is characterized by speed and breadth but NOT memory or specificity. Pattern recognition receptors like Toll-like receptors detect conserved microbial features — lipopolysaccharide, flagellin, double-stranded RNA — that are shared across entire classes of pathogens. This allows rapid response without prior exposure, but it means the second encounter with the same pathogen elicits the same innate response as the first. Memory and specificity belong exclusively to adaptive immunity. The contrast is the central organizing principle of immunology: innate = fast, broad, no memory; adaptive = slow initially, highly specific, has memory."
+  explanation: "Innate immunity is characterized by speed and breadth but NOT memory or specificity. Pattern recognition receptors like Toll-like receptors detect conserved microbial features — lipopolysaccharide, flagellin, double-stranded RNA — that are shared across entire classes of pathogens. This allows rapid response without prior exposure, but it means the second encounter with the same pathogen elicits the same innate response as the first. Long-lived memory B and T cells, and the fine specificity of their rearranged receptors, belong to adaptive immunity. The contrast is the central organizing principle of immunology: innate = fast, broad, no memory; adaptive = slow initially, highly specific, has memory."
 
 - question: "Adaptive immunity is typically superior to innate immunity for fighting infections; innate immunity is just a backup system that matters mainly when adaptive immunity has not yet responded."
   type: true-false

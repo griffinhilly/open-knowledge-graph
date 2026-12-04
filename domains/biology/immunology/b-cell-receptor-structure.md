@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The B cell receptor (BCR) is membrane-bound immunoglobulin plus CD19/CD21 coreceptors and Ig-α/Ig-β signaling chains. BCR engagement without costimulation leads to anergy; engagement plus toll-like receptor signaling or CD40 ligation activates the B cell. BCR crosslinking activates Src family kinases, leading to calcium release and transcription factor activation.
 
+## How It's Best Learned
+Sketch the BCR complex in two parts: the membrane immunoglobulin that binds antigen and the Igα/Igβ pair whose ITAMs signal. Trace one activation event in order: antigen clusters receptors, Lyn phosphorylates the ITAMs, Syk docks, calcium rises, and NF-κB and NFAT turn on genes. Then compare a C3d-tagged antigen engaging CD21 with a plain antigen to see why the coreceptor lowers the threshold.
+
+## Common Misconceptions
+- The immunoglobulin part of the BCR transmits the signal into the cell. (On naive B cells, the cytoplasmic tails of membrane IgM and IgD are about three amino acids long, too short to recruit signaling proteins. Signaling depends on the ITAMs of the associated Igα/Igβ chains.)
+- Antigen binding by itself fully activates a B cell. (BCR signaling without a second signal, such as CD40L from a helper T cell or a TLR ligand, tends to drive anergy rather than activation.)
+- A B cell cannot be activated without the CD19/CD21/CD81 coreceptor. (The coreceptor lowers the activation threshold, most strongly for complement-tagged antigen. A strong enough BCR signal can activate a B cell without it.)
+
 ## Questions
 
 ```yaml

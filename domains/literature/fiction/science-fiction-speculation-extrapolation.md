@@ -24,13 +24,21 @@ status: validated
 ## Core Idea
 Science fiction works by extrapolation: taking a present-day technological, social, or scientific possibility and extending it logically into the future or alternate present. The power of SF lies in disciplined speculation—asking 'what if' and then exploring consequences with rigor.
 
+## How It's Best Learned
+Write the premise of one SF novel as a single "what if" sentence and name the present-day trend it extends. List three consequences the book explores, and check whether each follows from the premise or is a convenient exception. Finish by naming what the novum makes strange about our own world, as Le Guin's The Left Hand of Darkness, set among people with no fixed sex, does for gender.
+
+## Common Misconceptions
+- Science fiction tries to predict the future. (Its novum works as a lens on the present, making familiar arrangements look contingent. Accuracy as prophecy is not the measure of its success.)
+- Science fiction is fiction with technology, and fantasy is fiction with magic. (In this framework the difference is method: SF disciplines its speculation by extrapolating from real trends. Some SF extrapolates social change with little technology at all.)
+- The more inventive the imagined world, the better the science fiction. (By the standard of rigorous SF, invention tied to no present trend lacks speculative authority. The genre's strength lies in following one premise through its consequences.)
+
 ## Questions
 
 ```yaml
 - question: "A novel imagines a future world where people live on floating sky-cities. The world is internally consistent, visually inventive, and emotionally compelling — but the sky-cities are never connected to any observable trend in architecture, energy, or urban planning. By the standards of rigorous SF, what is missing?"
   type: multiple-choice
   options:
-    - "Word-building detail — the setting needs more specific geography and culture"
+    - "World-building detail — the setting needs more specific geography and culture"
     - "Extrapolation — the premise has no grounding in a real present-day trajectory that is being extended"
     - "Conflict — the absence of tension makes the world feel implausible"
     - "Historical analogy — all good SF should mirror a historical moment"

@@ -25,6 +25,12 @@ Mystery fiction is fundamentally about the control and revelation of information
 ## How It's Best Learned
 Mark where each major clue appears in a mystery novel. Compare whether you solved the case before the reveal and which clues you missed or misinterpreted.
 
+## Common Misconceptions
+- Hiding a clue in a dull passage is cheating. (Fair play requires that a necessary clue be present and discoverable, not that it be prominent. Burying it in an ordinary scene is misdirection.)
+- Red herrings break the fair-play rule. (Fair play forbids withholding necessary clues. It does not forbid false leads, which keep the solution from being obvious.)
+- The best mystery is one the reader cannot possibly solve. (In a fair-play mystery the solution can be deduced from the text. If it could not have been worked out, the reveal feels arbitrary.)
+- Clues are physical evidence such as weapons, footprints, and timetables. (Behavioral and psychological details also work as clues, and they can matter as much as physical evidence to a convincing solution.)
+
 ## Questions
 
 ```yaml

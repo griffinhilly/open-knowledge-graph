@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 T cell activation requires two signals: TCR engagement with MHC-peptide (signal 1) and costimulation via CD28 binding CD80/CD86 on antigen-presenting cells (signal 2). Signal 1 alone leads to anergy (functional inactivation). Costimulation induces IL-2 production and IL-2 receptor upregulation, driving proliferation and differentiation.
 
+## How It's Best Learned
+Use a two-key lock diagram: signal 1 from the TCR on peptide-MHC, signal 2 from CD28 on CD80/CD86. Run four cases and predict IL-2 output and fate for each: both signals, signal 1 alone, signal 2 alone, and both signals while CTLA-4 competes for CD80/CD86. Then link the cases to drugs: CTLA-4-Ig blocks signal 2, and anti-CTLA-4 removes an inhibitory receptor's effect.
+
+## Common Misconceptions
+- Every cell that displays peptide-MHC can also provide costimulation. (CD80/CD86 are found mainly on professional APCs and rise during infection or inflammation. Most normal tissue cells lack them.)
+- A T cell that gets signal 1 without signal 2 stays naive and can be activated normally later. (Signal 1 alone tends to induce anergy, a state of unresponsiveness to later stimulation.)
+- CTLA-4 is a costimulatory receptor like CD28. (CTLA-4 binds the same CD80/CD86 ligands with higher affinity but dampens activation, partly by competing with CD28.)
+
 ## Questions
 
 ```yaml

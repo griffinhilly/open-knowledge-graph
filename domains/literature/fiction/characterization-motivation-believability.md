@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A character's actions must be motivated believably—rooted in personality, history, circumstance, and psychology. Readers accept surprising or even destructive choices if they understand the character's logic; unmotivated actions break the fictional contract. Psychological realism means making behavior comprehensible even when irrational.
 
+## How It's Best Learned
+Pick one shocking choice, such as Raskolnikov's murder of the pawnbroker in Crime and Punishment, and trace backward through earlier scenes for every detail that prepares it: poverty, pride, ideology. Then try the internal monologue test on a choice from another story: write the character's reasoning at the decision point in their own voice. If you cannot, the plot may be forcing the action.
+
+## Common Misconceptions
+- A believable character acts rationally and in their own interest. (Real people act against their interests and repeat destructive patterns. An irrational action is believable when it follows from the character's fears, history, and desires.)
+- If a character's choice surprises me, the writer has broken believability. (A well-prepared action can feel surprising in the moment and inevitable in retrospect.)
+- The author has to state a character's motive for it to be believable. (Many convincing characters act from motives they never state or even recognize. What matters is that the behavior stays consistent with what the reader has already seen.)
+- A label like "jealous" or "cold" is enough to motivate an action. (A label names a trait. It does not supply the history and circumstance that make one specific choice follow from it.)
+
 ## Questions
 
 ```yaml

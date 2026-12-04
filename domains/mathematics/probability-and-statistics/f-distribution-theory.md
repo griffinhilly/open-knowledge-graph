@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 F(k₁,k₂): ratio of independent χ²(k₁)/k₁ to χ²(k₂)/k₂. Right-skewed, positive. Used to test equality of variances and in ANOVA. Critical values depend on both numerator and denominator degrees of freedom.
 
+## How It's Best Learned
+Simulate the definition: draw independent χ²(k₁) and χ²(k₂) values, divide each by its degrees of freedom, and plot a histogram of the ratio for (2, 10), (5, 20) and (30, 30). Then square a t statistic with k degrees of freedom and confirm that its two-sided p-value matches the upper-tail p-value from F(1, k).
+
+## Common Misconceptions
+- The F-distribution has mean 1. (Its mean is k₂/(k₂ − 2) when k₂ > 2, which is above 1; it approaches 1 as k₂ grows.)
+- The order of the two variances in the ratio does not matter. (Swapping numerator and denominator turns F(k₁, k₂) into F(k₂, k₁), so the degrees of freedom and critical values must be swapped too.)
+- The F-test for equal variances is as robust to non-normal data as the ANOVA F-test for means. (The variance-ratio test is sensitive to non-normality; heavy-tailed data can produce false rejections even when the variances are equal.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ F(k₁,k₂): ratio of independent χ²(k₁)/k₁ to χ²(k₂)/k₂. Right-ske
 
 ## Explainer
 
-From the chi-square distribution, you know that if Z₁, Z₂, ..., Z_k are independent standard normal variables, then Z₁² + Z₂² + ··· + Z_k² follows a chi-square distribution with k degrees of freedom, written χ²(k). The chi-square distribution is right-skewed and defined only for positive values, because it is a sum of squares. It has expected value k and variance 2k. The **F-distribution** is built directly on top of the chi-square: take two independent chi-square random variables, divide each by its degrees of freedom (this "normalizes" both to have expected value approximately 1), and take their ratio. The result is F(k₁, k₂) = [χ²(k₁)/k₁] / [χ²(k₂)/k₂].
+From the chi-square distribution, you know that if Z₁, Z₂, ..., Z_k are independent standard normal variables, then Z₁² + Z₂² + ··· + Z_k² follows a chi-square distribution with k degrees of freedom, written χ²(k). The chi-square distribution is right-skewed and defined only for positive values, because it is a sum of squares. It has expected value k and variance 2k. The **F-distribution** is built directly on top of the chi-square: take two independent chi-square random variables, divide each by its degrees of freedom (this "normalizes" both to have expected value exactly 1), and take their ratio. The result is F(k₁, k₂) = [χ²(k₁)/k₁] / [χ²(k₂)/k₂].
 
 The F-distribution inherits its shape from its construction. Because it is a ratio of two non-negative quantities, it is defined only for positive values. Because the chi-square distributions are right-skewed, especially when degrees of freedom are small, the F-distribution is also right-skewed. As both k₁ and k₂ grow large, both chi-square variables approach their expected values (by the law of large numbers), so the ratio approaches 1 and the distribution becomes increasingly concentrated. The shape depends on both the **numerator degrees of freedom** k₁ and the **denominator degrees of freedom** k₂ — there is a whole family of F-distributions, one for each pair (k₁, k₂).
 

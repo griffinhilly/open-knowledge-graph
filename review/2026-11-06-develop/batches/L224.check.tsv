@@ -1,0 +1,64 @@
+domains/biology/immunology/adaptive-immunity-overview.md	how	3	0	ok
+domains/biology/immunology/adaptive-immunity-overview.md	mis	6	0	ok
+domains/biology/immunology/affinity-maturation-somatic-hypermutation.md	how	3	0	ok
+domains/biology/immunology/affinity-maturation-somatic-hypermutation.md	mis	6	0	ok
+domains/biology/immunology/antigen-presentation-mechanisms.md	how	3	0	ok
+domains/biology/immunology/antigen-presentation-mechanisms.md	mis	6	0	ok
+domains/biology/immunology/antigen-presentation-mechanisms.md	old:q:2:explanation	1	0	noted	"This ensures MHC-II only presents exogenous antigen" is overstated (autophagy delivers cytosolic proteins to MHC-II). Not edited.
+domains/biology/immunology/autoimmunity-mechanisms.md	how	3	0	ok
+domains/biology/immunology/autoimmunity-mechanisms.md	mis	6	0	ok
+domains/biology/immunology/autoimmunity-mechanisms.md	old:core	1	1	fixed	Core Idea listed rheumatoid arthritis as organ-specific; it is standardly classed as systemic and the file's own Q3 explanation calls it systemic. Replaced with Hashimoto's thyroiditis (the Explainer's organ-specific example). Not writer-flagged.
+domains/biology/immunology/b-cell-development-maturation.md	how	3	0	ok
+domains/biology/immunology/b-cell-development-maturation.md	mis	6	0	ok
+domains/biology/immunology/b-cell-development-maturation.md	old:ex	1	1	fixed	Said B cells are released from the marrow as mature naive IgM+IgD+ cells; they leave as transitional B cells and finish maturing (gaining IgD) mainly in the spleen. Reworded (writer flag 3)
+domains/biology/immunology/b-cell-development-maturation.md	old:q:2:question	1	1	fixed	T/F stem keyed true said IgM+IgD co-expression is present "when they exit the bone marrow"; removed that clause so the true key holds (writer flag 3)
+domains/biology/immunology/b-cell-receptor-structure.md	how	3	0	ok
+domains/biology/immunology/b-cell-receptor-structure.md	mis	6	1	fixed	Bullet 1 correction said the Ig cytoplasmic tail is about three amino acids with no qualifier; true for membrane IgM and IgD on naive B cells, but IgG and IgE BCR tails are longer (~28 aa) and contribute to signaling. Qualified to IgM/IgD on naive B cells.
+domains/biology/immunology/b-cell-receptor-structure.md	old:ex	1	0	noted	Explainer and Q1 give the ~3 aa tail as a property of "the BCR" in general; true for IgM/IgD only. Not edited.
+domains/biology/immunology/cd8-cytotoxic-t-cells.md	how	3	0	ok
+domains/biology/immunology/cd8-cytotoxic-t-cells.md	mis	6	0	ok
+domains/biology/immunology/complement-system-overview.md	how	3	0	ok
+domains/biology/immunology/complement-system-overview.md	mis	6	1	fixed	Bullet 1 correction said the classical pathway "needs" bound IgG or IgM; C1q can also be triggered by C-reactive protein or by binding some microbial surfaces directly. Changed to "is usually triggered by".
+domains/biology/immunology/cytokines-and-chemokines.md	how	3	0	ok
+domains/biology/immunology/cytokines-and-chemokines.md	mis	6	0	ok
+domains/biology/immunology/cytokines-and-chemokines.md	old:q:1:options	1	1	fixed	Keyed option said hormones "are secreted continuously"; many (insulin, cortisol, both named in the stem) are secreted in pulses or on demand. Changed to "are typically secreted by dedicated glands"; key unchanged (writer flag 9)
+domains/biology/immunology/germinal-center-reactions.md	how	3	0	ok
+domains/biology/immunology/germinal-center-reactions.md	mis	6	0	ok
+domains/biology/immunology/graft-rejection-mechanisms.md	q:4:explanation	1	0	ok
+domains/biology/immunology/graft-rejection-mechanisms.md	old:mis	1	1	fixed	Gave recurrence of the original disease as an immune-independent mechanism of chronic rejection; recurrence is a separate cause of graft loss, not rejection. Replaced with ischemia-reperfusion injury and drug toxicity (writer flag 8)
+domains/biology/immunology/graft-rejection-mechanisms.md	old:q:1:explanation	1	1	fixed	Same error: removed "recurrence of original disease" from the non-immune factors of chronic rejection (writer flag 8)
+domains/biology/immunology/graft-rejection-mechanisms.md	old:q:3:explanation	1	1	fixed	Same error: removed "recurrence of the original kidney disease" from the non-immune contributors (writer flag 8)
+domains/biology/immunology/graft-rejection-mechanisms.md	old:ex	1	1	fixed	Same error: removed "recurrence of the original disease" from the non-immune factors (writer flag 8)
+domains/biology/immunology/graft-rejection-mechanisms.md	old:how	1	0	noted	Existing How and Misconceptions are prose, not the required bullet format; out of scope, not edited.
+domains/biology/immunology/hypersensitivity-reactions.md	how	3	0	ok
+domains/biology/immunology/hypersensitivity-reactions.md	mis	6	0	ok
+domains/biology/immunology/immune-checkpoint-regulators.md	q:4:explanation	1	0	ok
+domains/biology/immunology/immune-checkpoint-regulators.md	old:how	1	0	noted	Existing How and Misconceptions are prose, not the required bullet format; out of scope, not edited.
+domains/biology/immunology/immunology-overview.md	how	2	0	ok
+domains/biology/immunology/immunology-overview.md	mis	6	0	ok
+domains/biology/immunology/immunology-overview.md	old:q:1:explanation	1	1	fixed	"Innate immunity does NOT improve with repeated exposure; it has no memory" contradicts the course's own NK file (NK memory) and trained immunity. Changed to: innate immunity does not generate memory B and T cells, so it cannot produce this kind of recall response (writer flag 5)
+domains/biology/immunology/immunology-overview.md	old:q:2:explanation	1	1	fixed	"Memory and specificity belong exclusively to adaptive immunity" overstated; changed to long-lived memory B and T cells and the fine specificity of their rearranged receptors belong to adaptive immunity. Stem ("does not improve ... with repeated exposure", keyed true), "elicits the same innate response" and the Explainer keep the classic no-memory simplification; noted, not edited (writer flag 5)
+domains/biology/immunology/inflammatory-response-cellular.md	how	3	0	ok
+domains/biology/immunology/inflammatory-response-cellular.md	mis	6	0	ok
+domains/biology/immunology/innate-immunity-overview.md	how	3	0	ok
+domains/biology/immunology/innate-immunity-overview.md	mis	6	0	ok
+domains/biology/immunology/natural-killer-cells.md	how	3	0	ok
+domains/biology/immunology/natural-killer-cells.md	mis	6	0	ok
+domains/biology/immunology/natural-killer-cells.md	old:ex	1	0	noted	"ILC2s produce IL-4 and IL-13": ILC2s are usually defined by IL-5 and IL-13, IL-4 is minor. Not false, so not edited (writer flag 4)
+domains/biology/immunology/regulatory-t-cells-immune-tolerance.md	how	3	0	ok
+domains/biology/immunology/regulatory-t-cells-immune-tolerance.md	mis	6	0	ok
+domains/biology/immunology/t-cell-activation-costimulation.md	how	3	0	ok
+domains/biology/immunology/t-cell-activation-costimulation.md	mis	6	0	ok
+domains/biology/immunology/t-cell-development-thymic-selection.md	how	3	0	ok
+domains/biology/immunology/t-cell-development-thymic-selection.md	mis	6	0	ok
+domains/biology/immunology/toll-like-receptors.md	how	3	0	ok
+domains/biology/immunology/toll-like-receptors.md	mis	6	0	ok
+domains/biology/immunology/toll-like-receptors.md	old:q:2:explanation	1	1	fixed	Said the two pathways "activate distinct transcription factors" with MyD88 -> NF-kB and TRIF -> IRF3/7; TRIF also activates NF-kB, so the explanation rejected a true clause of the stem. Reworded: NF-kB (mainly via MyD88, also via TRIF) does not by itself drive type I IFN, which needs IRF3/IRF7. Key (false) unchanged (writer flag 2)
+domains/biology/immunology/toll-like-receptors.md	old:ex	1	0	noted	Explainer's clean MyD88 = inflammatory / TRIF = interferon split omits TRIF-driven NF-kB and MyD88-IRF7 interferon in pDCs; simplified, not false. Not edited (writer flag 2)
+domains/biology/immunology/transplant-immunology.md	how	3	0	ok
+domains/biology/immunology/transplant-immunology.md	mis	6	0	ok
+domains/biology/immunology/transplant-immunology.md	old:core	1	1	fixed	"Acute rejection (hours to months)": hours is the hyperacute window; the file's Explainer and graft-rejection-mechanisms say days to months. Changed to "days to months" (writer flag 6)
+domains/biology/immunology/transplant-immunology.md	old:q:2:explanation	1	1	fixed	Called peptide plus self-MHC "two signals", clashing with the standard two-signal model (TCR + costimulation). Reworded to "a T cell recognizes a peptide fragment bound to a self-MHC molecule" (writer flag 7). Also noted, not edited: "bypassing the normal requirement for peptide presentation" oversimplifies, since donor MHC still carries peptides.
+domains/biology/immunology/vaccines-and-vaccination.md	how	3	0	ok
+domains/biology/immunology/vaccines-and-vaccination.md	mis	6	0	ok
+domains/biology/immunology/vaccines-and-vaccination.md	old:q:2:explanation	1	1	fixed	"messenger RNA, which is transcribed in the cytoplasm": mRNA is translated, not transcribed. Changed to "translated" (writer flag 1)

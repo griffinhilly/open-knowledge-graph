@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 CD8+ T cells recognize antigen-MHC-I and differentiate into cytotoxic T lymphocytes capable of killing infected or abnormal cells. CD8+ activation requires TCR engagement with MHC-I-peptide and costimulation, often provided by CD4+ T helper cells or innate signaling. CTLs kill via perforin-granzyme and Fas-FasL pathways, inducing target cell apoptosis.
 
+## How It's Best Learned
+Follow one CD8+ T cell through two scenes. In the lymph node, draw the dendritic cell, the CD4+ helper and the naive CD8+ cell, and label which signal each contributes. At the infected cell, draw the immunological synapse with granules released toward the target. Then compare CTL and NK cell killing, which share perforin and granzymes but recognize targets differently.
+
+## Common Misconceptions
+- CTLs kill by punching holes in the target until it bursts. (Perforin mainly provides a route for granzymes into the target, and granzymes trigger apoptosis, an orderly self-destruction. Fas-FasL signaling also triggers apoptosis.)
+- Perforin is toxic to infected cells but harmless to healthy ones. (Perforin can insert into ordinary membranes. Precision comes from directed release into the synapse with the target cell.)
+- TCR recognition of peptide-MHC-I is enough to turn a naive CD8+ T cell into a killer. (Naive CD8+ T cells also need costimulation, and many responses depend on CD4+ help that licenses the dendritic cell.)
+
 ## Questions
 
 ```yaml

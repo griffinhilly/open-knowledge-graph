@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Exponential(λ) with rate λ>0: f(x)=λe^{−λx}, x≥0. E[X]=1/λ, Var(X)=1/λ². Models lifetimes, service times, and waiting times between Poisson events. Only continuous distribution with memoryless property.
 
+## How It's Best Learned
+Start from a Poisson process with a concrete rate, such as 3 calls per hour. Compute P(no call in the next t hours) = e^{−3t} from the Poisson count and recognize it as the exponential survival function. Then check memorylessness with numbers: P(X > 1.5 | X > 1) = e^{−4.5}/e^{−3} = e^{−1.5}, which equals P(X > 0.5).
+
+## Common Misconceptions
+- A part that has lasted a long time is due to fail soon. (Under an exponential model the hazard rate is constant, so the chance of failing in the next hour does not depend on age; wear-out needs a model with an increasing hazard rate, such as some Weibull distributions.)
+- The parameter λ is the mean waiting time. (λ is the rate and the mean wait is 1/λ; a rate of 3 calls per hour gives a mean wait of 20 minutes.)
+- Half of all waiting times are shorter than the mean. (The distribution is right-skewed, so the median ln 2/λ ≈ 0.69/λ sits below the mean 1/λ, and about 63% of waits are shorter than the mean.)
+
 ## Questions
 
 ```yaml

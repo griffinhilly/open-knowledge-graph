@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Free indirect discourse merges the narrator's voice with a character's voice and perspective, creating ambiguity about who is speaking or thinking. This technique allows readers to experience a character's consciousness without explicit dialogue or interior monologue, creating psychological immediacy while maintaining narrative flexibility and ironic distance.
 
+## How It's Best Learned
+Write one thought three ways: direct (She thought, "This party is unbearable."), indirect (She thought that the party was unbearable.), and free indirect (This party was unbearable!). Then take a page of Pride and Prejudice and apply the substitution test: add "she thought" to each sentence and check whether it still sounds like the character. Label each sentence narrator, character, or blended.
+
+## Common Misconceptions
+- Free indirect discourse is interior monologue without quotation marks. (Interior monologue usually keeps the character's first person and present tense, as in "I can't stand this." Free indirect discourse shifts to the narrator's third person and past tense, as in "She couldn't stand this," while keeping the character's words and attitude.)
+- Any third-person sentence about a character's feelings is free indirect discourse. (A report such as "She felt annoyed" stays in the narrator's register. Free indirect discourse takes on the character's own vocabulary, emphasis, or exclamations.)
+- When the narrator voices a character's opinion, the author endorses it. (Free indirect discourse can voice a view in order to undercut it. Austen often uses it this way, letting a character's confident judgment sit against events that prove it wrong.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +77,7 @@ Free indirect discourse merges the narrator's voice with a character's voice and
 
 You already understand that **narrative voice** — the who-is-telling and how — shapes everything a reader experiences. You also know how **reported speech** works: direct speech quotes a character verbatim ("She thought, 'This is a disaster'"), and indirect speech paraphrases through the narrator ("She thought that it was a disaster"). **Free indirect discourse** sits in a third position: it adopts the character's words, rhythm, and perspective while retaining the narrator's third-person grammar. "This was a disaster" — no attribution, but clearly her thought.
 
-Jane Austen is the most famous practitioner. In *Pride and Prejudice*, you encounter passages like: "In vain had she endeavoured to check the rapidity of her sister's feelings. Jane's feelings had proved itself far too powerful." That "in vain" is Elizabeth's interior complaint, but it arrives in the narrator's voice without quotation marks or "she thought." The technique creates a dual layer: you are inside Elizabeth's frustration while the narrator remains technically outside it. This double perspective is what makes Austen's irony so precisely calibrated — the narrator can be subtly detached from the character's self-assessment even while voicing it.
+Jane Austen is the most famous practitioner. In *Pride and Prejudice*, many of Elizabeth's judgments and complaints arrive in the narrator's voice, without quotation marks or "she thought." The technique creates a dual layer: you are inside Elizabeth's view while the narrator remains technically outside it. This double perspective is what makes Austen's irony so precisely calibrated — the narrator can be subtly detached from the character's self-assessment even while voicing it.
 
 The practical test for free indirect discourse is substitution. Take a passage you suspect is FID and try to convert it to direct speech by adding "she thought" or "he said to himself." If it reads naturally as interior monologue — if the syntax, vocabulary, and emotional intensity sound like the character — it's probably FID. Contrast this with the narrator's own voice in surrounding passages: FID is often marked by exclamation points, colloquialisms, or emotional exaggeration that don't fit the narrator's register. "He was in love! Desperately, helplessly in love!" is a character's hyperbole filtered through the narrator's grammar.
 

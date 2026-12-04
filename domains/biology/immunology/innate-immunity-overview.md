@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The innate immune system provides immediate, non-specific defense through physical barriers, chemical factors, and specialized cells like macrophages and neutrophils. Pattern recognition receptors on these cells detect conserved molecular patterns on pathogens. The innate response activates within hours and shapes the direction of adaptive immunity.
 
+## How It's Best Learned
+Arrange the system in layers from the outside in: physical barriers, chemical defenses, phagocytes and NK cells, then soluble proteins such as complement. For each layer, name one pathogen it stops and how. Then follow bacteria entering a skin cut from the first minutes to a dendritic cell carrying antigen to a lymph node, marking where the work passes to adaptive immunity.
+
+## Common Misconceptions
+- Innate immunity responds the same way to every kind of pathogen. (Different pattern recognition receptors detect different broad classes of molecules, such as LPS from Gram-negative bacteria or double-stranded RNA from viruses, and the response differs accordingly.)
+- Innate immunity fights infection on its own and plays no part in adaptive immunity. (Dendritic cells and macrophages present antigen and release cytokines that start and direct the adaptive response.)
+- Physical barriers work by blocking entry and nothing else. (Barrier surfaces also deploy chemical defenses, such as antimicrobial peptides, and the stomach adds acid.)
+
 ## Questions
 
 ```yaml

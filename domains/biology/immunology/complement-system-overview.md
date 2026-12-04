@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The complement system is a cascade of serum proteins that amplify inflammation, tag pathogens for destruction (opsonization), and directly lyse cells via the membrane attack complex. Three activation pathways (classical, alternative, lectin) converge at C3 activation. Complement bridges innate and adaptive immunity by amplifying responses to antibodies and pathogen surfaces.
 
+## How It's Best Learned
+Draw the three activation pathways as three inputs feeding one box labeled C3 cleavage, with three outputs: C3b opsonization, C3a and C5a inflammation, and the C5b–C9 membrane attack complex. Label each input with its trigger and whether it needs antibody. Then test the map on regulator defects, such as loss of CD59 or of C1 inhibitor, predicting the result before checking it.
+
+## Common Misconceptions
+- Complement works only after antibodies have been made. (The classical pathway is usually triggered by bound IgG or IgM, but the lectin and alternative pathways activate on microbial surfaces without antibody.)
+- The membrane attack complex is how complement kills most pathogens. (C3b opsonization and recruitment of phagocytes do much of the work. Inherited loss of the terminal components mainly raises the risk of Neisseria infections.)
+- The three pathways produce different effects. (They converge on C3 cleavage and share the same downstream effectors from that point on.)
+
 ## Questions
 
 ```yaml

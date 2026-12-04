@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A discrete random variable takes on a countable (often finite) set of values. Its distribution is described by the probability mass function (PMF), p(x) = P(X = x), which specifies the probability of each possible value. The PMF must be non-negative and sum to 1. Discrete random variables model count data and outcomes from experiments with finitely many possibilities.
 
+## How It's Best Learned
+Build PMFs from experiments whose outcomes you can list: the sum of two dice (values 2 to 12, with p(7) = 6/36) and the number of flips until the first head (p(k) = (1/2)^k for k = 1, 2, 3, …). Draw each as a bar chart, check that the bars add to 1, and turn each one into a step-function CDF.
+
+## Common Misconceptions
+- A discrete random variable takes finitely many values. (Countably infinite sets count too; the number of flips until the first head can be any positive integer.)
+- Discrete means the values are whole numbers. (The values can be any countable set, such as 0.5, 1.5 and 2.5; what matters is that they can be listed.)
+- P(X < 3) and P(X ≤ 3) are the same, as they are for continuous variables. (For a discrete variable P(X = 3) can be positive, so the two differ by p(3).)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ A discrete random variable takes on a countable (often finite) set of values. It
   answer: 1
   explanation: "The event 1 ≤ X < 3 means X can equal 1 or 2 (since X is discrete and integer-valued, 'X < 3' means X ≤ 2). For discrete random variables, event probabilities are found by summing the PMF over all values in the event: p(1) + p(2) = 0.4 + 0.3 = 0.7. Option C is the classic error of treating the strict inequality as inclusive — X = 3 is excluded because 3 < 3 is false."
 
-- question: "A discrete random variable can mainly take on a finite number of distinct values."
+- question: "A discrete random variable can only take on a finite number of distinct values."
   type: true-false
   answer: false
   explanation: "False. A discrete random variable can take on countably infinitely many values. The standard example is the number of coin flips until the first heads: the possible values are {1, 2, 3, 4, …} with no upper bound, yet the values are still discrete (isolated, listable). 'Discrete' means the values form a countable set — not that the set must be finite."

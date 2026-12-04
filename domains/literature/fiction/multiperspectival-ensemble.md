@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Multiperspectival narratives deliberately shift between multiple narrators or viewpoints, giving equal or weighted authority to different perspectives. This form challenges the notion of a single narrative truth and reflects modernist and postmodern skepticism toward unified consciousness or objective reality.
 
+## How It's Best Learned
+Take a work in which several narrators tell the same event, such as Akutagawa's story "In a Grove," the main source for Kurosawa's Rashomon. Set the accounts side by side in a table and mark what each witness notices, omits, and claims. Then ask what the contradictions mean, and what a single narrator would have to give up to tell the same story.
+
+## Common Misconceptions
+- One of the narrators is telling the truth, and the reader's job is to find out which. (Many multiperspectival works leave the accounts unreconciled on purpose. The contradictions carry the meaning.)
+- Switching narrators every chapter makes a novel polyphonic. (In Bakhtin's sense, each voice must keep its own authority. If one framework absorbs and judges all the others, or every narrator sounds the same, the novel stays monologic.)
+- Several partial accounts add up to a complete, objective picture. (Accounts often contradict rather than combine. The reader assembles an understanding but may never settle what happened.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ Multiperspectival narratives deliberately shift between multiple narrators or vi
 - question: "Multiperspectival fiction places greater interpretive demand on the reader than single-narrator fiction, because the reader must synthesize competing accounts rather than receiving one authoritative version."
   type: true-false
   answer: true
-  explanation: "This is the formal consequence of distributing narrative authority across multiple voices. When a single omniscient narrator interprets events, the reader inherits that interpretation. When Faulkner gives four narrators in The Sound and the Fury — Benjy, Quentin, Jason, and Dilsey — each with radically different cognitive and moral access to the same events, the reader becomes the synthesizing intelligence. This is more demanding, but also more resonant: the reader's construction of meaning participates in the novel's argument about consciousness, memory, and truth."
+  explanation: "This is the formal consequence of distributing narrative authority across multiple voices. When a single omniscient narrator interprets events, the reader inherits that interpretation. When Faulkner tells The Sound and the Fury in four sections — narrated by Benjy, Quentin, and Jason, then a third-person section centered on Dilsey — each with radically different cognitive and moral access to the same events, the reader becomes the synthesizing intelligence. This is more demanding, but also more resonant: the reader's construction of meaning participates in the novel's argument about consciousness, memory, and truth."
 
 - question: "What is the difference between a polyphonic narrative and a monologic narrative, and what does this distinction reveal about the relationship between narrative authority and the representation of truth?"
   type: short-answer

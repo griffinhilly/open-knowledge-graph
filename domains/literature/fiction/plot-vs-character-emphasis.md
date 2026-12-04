@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Different prose fictions emphasize either external action (plot-driven) or internal development (character-driven). Plot-driven narratives organize around events, obstacles, and revelations; character-driven narratives organize around psychological or emotional transformation. This fundamental choice shapes how readers experience and interpret the narrative.
 
+## How It's Best Learned
+Find a conversation scene in a thriller and one in a character-driven novel. For each, write what changes because of it: the next event in the chain, or a character's understanding of themselves. Then imagine deleting each scene and name what breaks, the causal chain or the character's arc.
+
+## Common Misconceptions
+- Character-driven novels have no plot. (Events still happen, but they matter for what they reveal or change in a character. The climax may be emotional or perceptual rather than external.)
+- Plot-driven fiction is shallow and character-driven fiction is serious literature. (The distinction describes what organizes a narrative, not its quality. Either mode can be done well or badly.)
+- Every novel is either plot-driven or character-driven. (Most fiction sits on a spectrum, and novels such as Crime and Punishment braid intense external events with deep psychological change.)
+
 ## Questions
 
 ```yaml

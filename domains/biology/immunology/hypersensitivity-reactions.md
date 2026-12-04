@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Hypersensitivity reactions are excessive or inappropriate immune responses causing tissue damage. Type I (immediate, IgE-mediated, mast cells/basophils) manifests as allergies and anaphylaxis within minutes. Type II (cytotoxic, antibody-mediated) targets cell-surface antigens. Type III (immune complex) deposits complexes in tissues. Type IV (delayed, T cell-mediated) occurs without antibodies.
 
+## How It's Best Learned
+Build a four-row table with columns for effector, timing, a classic example and a matching treatment. Then classify unlabeled cases from their clues: anaphylaxis after a bee sting, an ABO transfusion reaction, glomerulonephritis after strep throat, and a positive tuberculin test. Spend extra time on the Type II versus Type III boundary, where both involve antibody but the antigen sits in different places.
+
+## Common Misconceptions
+- An allergic reaction happens the first time a person meets the allergen. (Type I reactions need prior sensitization: a first exposure induces IgE that arms mast cells, and symptoms appear on a later exposure. The first exposure may go unnoticed.)
+- Type II and Type III reactions are the same because both use antibodies. (In Type II, antibodies bind antigen fixed on cells or tissue. In Type III, soluble antigen-antibody complexes form and then deposit in tissues such as vessel walls and glomeruli.)
+- The delay in Type IV reactions comes from the time needed to make antibodies. (Type IV is T cell-mediated. The delay reflects the recruitment and activation of T cells and macrophages at the site.)
+
 ## Questions
 
 ```yaml

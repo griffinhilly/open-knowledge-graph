@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 T cell development in the thymus involves V(D)J recombination generating diverse TCRs, followed by positive selection (retention of TCRs that weakly bind self-MHC) and negative selection (deletion of TCRs that strongly bind self-MHC-peptide). This ensures T cells recognize self-MHC but tolerate self-antigens, preventing autoimmunity.
 
+## How It's Best Learned
+Track four imaginary thymocytes through the cortex and medulla: one whose TCR cannot bind self-MHC, one that binds self-MHC class I weakly, one that binds self-MHC class II weakly, and one that binds a self-peptide-MHC complex strongly. Predict each fate and lineage before checking. Then explain how AIRE lets the medulla test reactivity to a pancreatic protein such as insulin.
+
+## Common Misconceptions
+- Positive selection keeps T cells that recognize foreign antigens. (Thymocytes are selected on self-peptides bound to self-MHC. Positive selection keeps cells whose TCRs can bind self-MHC, which they need to recognize any peptide later.)
+- The thymus can test T cells against thymic proteins and nothing else. (AIRE drives expression of many tissue-specific proteins, such as insulin, in medullary epithelial cells, so T cells reactive to them can be deleted.)
+- Negative selection removes every self-reactive T cell. (Some self-reactive cells escape, and some moderately self-reactive cells become regulatory T cells. Peripheral tolerance handles the cells that escape.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Sample proportion p̂=X/n has approximately N(p, p(1−p)/n) distribution when np≥10 and n(1−p)≥10. CI: p̂±z_{α/2}√(p̂(1−p̂)/n). Exact methods (Clopper-Pearson) preferred when normality conditions fail.
 
+## How It's Best Learned
+Compute a Wald interval for a concrete poll, such as 520 "yes" answers out of 1,000: p̂ = 0.52, SE = √(0.52 × 0.48/1000) ≈ 0.0158, and the 95% margin is about 0.031. Then check np̂ ≥ 10 and n(1 − p̂) ≥ 10 for a small case like 3 out of 80, and compare the Wald and Clopper-Pearson intervals in software to see where they disagree.
+
+## Common Misconceptions
+- The Wald interval p̂ ± z√(p̂(1 − p̂)/n) works at any sample size. (When the expected numbers of successes or failures are small, its actual coverage can fall well below the nominal level, as with 3 successes in 80.)
+- The margin of error accounts for every source of error in a poll. (It covers random sampling variation; nonresponse, slanted question wording and an unrepresentative sampling frame are outside it.)
+- A bigger population needs a much bigger sample for the same margin of error. (The formula depends on n and p, not on population size; population size matters when the sample is a large fraction of it, through the finite-population correction.)
+
 ## Questions
 
 ```yaml

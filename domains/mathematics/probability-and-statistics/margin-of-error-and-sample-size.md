@@ -22,6 +22,12 @@ The margin of error is the half-width of a confidence interval: ME = (critical v
 ## How It's Best Learned
 Calculate required sample sizes for various scenarios. Verify that doubling sample size reduces margin of error by √2. Understand the tradeoff between sample size and precision in practice.
 
+## Common Misconceptions
+- The margin of error covers every kind of error in a survey. (It reflects random sampling variation; nonresponse, question wording and gaps in who could be sampled are outside it.)
+- A national poll needs a far larger sample than a city poll for the same margin of error. (When the sample is a small share of the population, the required n depends on the target margin, the confidence level and the variability, not on population size.)
+- The reported margin of error also applies to subgroups, such as voters under 30. (A subgroup has a smaller sample, so its margin of error is larger.)
+- The sample size formula's result can be rounded to the nearest whole number. (Round n up; rounding down gives a margin slightly larger than the target.)
+
 ## Questions
 
 ```yaml
