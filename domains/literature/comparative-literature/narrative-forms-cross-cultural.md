@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Narrative is not universal; storytelling conventions, temporal structures, the role of the narrator, and the relationship between teller and audience vary dramatically across cultures and historical periods. Comparative narrative study reveals how different traditions solve the problem of representing experience and meaning through temporality and voice.
 
+## How It's Best Learned
+Take a short oral narrative in a transcription that records the performance (audience responses, repetitions, the teller's asides) and a short story from the European realist tradition. Apply the same narratological terms to both: order, voice and the narrator's relation to the audience. Mark each place where a term fits easily and each place where it forces the oral text into a shape it does not have.
+
+## Common Misconceptions
+- Oral storytelling is a simpler, earlier stage of written fiction. (Oral traditions have their own complex devices, organized around collective memory, occasion and performance.)
+- Narratological terms are neutral and fit any narrative. (Terms such as analepsis assume linear chronology as the default, an assumption some traditions do not share.)
+- When a novelist like Achebe uses oral rhythms and proverbs, the novel is a transcription of oral literature. (The written form is being transformed so it can carry oral conventions, such as communal voice and proverb as argument.)
+- Every narrator is a stable voice addressing a silent reader. (In oral performance the audience responds, the text varies, and meaning depends partly on the occasion of telling.)
+
 ## Questions
 
 ```yaml

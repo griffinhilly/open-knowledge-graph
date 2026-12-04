@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 World literature is not a collection of important works from each nation, but a framework for studying texts that have crossed linguistic and national boundaries through translation and circulation. It emphasizes how texts acquire new meanings in new contexts and how reading across difference reshapes literary significance.
 
+## How It's Best Learned
+Pick a translated novel you have read and trace its route: original language, first translation into your language, publisher, and any prize or course that adopted it. Then compare two translations of its opening page and list the choices that differ. Finish by checking how many of the author's other books exist in your language, and ask what explains the gap.
+
+## Common Misconceptions
+- World literature means the greatest book from each country. (That is the canon model; the circulation model studies which texts cross linguistic and national boundaries, and under what conditions.)
+- The books that circulate most widely are the best ones. (Circulation also depends on the language of the original, the power of publishers and adoption by educational institutions.)
+- Reading in translation gives direct access to the original. (A translation is shaped by the translator's choices about diction, register, voice and cultural references.)
+- Reading other traditions only adds more examples to what you already know. (Meeting different conventions can make your own default assumptions visible, which changes how you read familiar texts too.)
+
 ## Questions
 
 ```yaml

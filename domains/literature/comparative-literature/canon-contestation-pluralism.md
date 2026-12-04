@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Marginalized, postcolonial, and feminist scholars have challenged the Western canon by proposing alternative canons and polycentric approaches. This contestation questions the very logic of canonicity and aesthetic judgment, not just adding new works but reimagining how literary value is determined.
 
+## How It's Best Learned
+Compare the tables of contents of two editions of a literature anthology published decades apart, and list the authors that were added. Then read each edition's preface for the reasons it gives for inclusion. Sort the changes into two kinds: new names admitted under the old standards, and changes to the standards themselves. This makes the difference between expanding a canon and contesting its logic concrete.
+
+## Common Misconceptions
+- Contesting the canon means throwing out Shakespeare and the other classics. (Much of the debate is about how literary value is assigned and who decides; many critics keep reading canonical works while asking how they became canonical.)
+- Adding women and non-Western writers to the syllabus settles the problem. (Expansion changes the list but can leave the criteria of value unchanged; deeper critiques, such as Baym's, target the criteria themselves.)
+- If the criteria of literary value are culturally shaped, then all judgments of quality are arbitrary. (Contestation argues that criteria carry particular assumptions and should be examined; it often proposes alternative values rather than giving up on evaluation.)
+- A polycentric approach replaces the Western center with a new center. (Polycentric study tries to work without a single center, treating several traditions as having their own histories, debates and criteria.)
+
 ## Questions
 
 ```yaml

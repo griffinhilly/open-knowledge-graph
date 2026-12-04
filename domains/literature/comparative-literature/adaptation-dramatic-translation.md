@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Adaptation is a complex rewriting practice that moves literature across media (novel to film), languages (source to target language), and performance contexts (page to stage). Adapting a play across languages or media involves not merely translating words but reimagining action, character, and meaning for new audiences and constraints. Studying adaptation reveals how literature transforms in contact with other media and how fidelity is not a fixed criterion but depends on the adapter's intentions and the new context.
 
+## How It's Best Learned
+Pick one short scene from a verse comedy, such as one by Molière, and set two English versions side by side: a literal prose translation and a rhymed verse translation. Read both aloud, noting where the jokes land and where lines are hard to say. List what each version keeps and loses, then ask "faithful to what?" before judging which would work better on stage.
+
+## Common Misconceptions
+- A good translation of a play is one that reads well on the page. (A stage translation must also be speakable at performance tempo and work for a live audience; a line that reads smoothly can be awkward to say or fall flat when spoken.)
+- Fidelity means keeping the same words. (A version can keep every word yet lose the rhythm, timing or satirical effect that made the play work, so fidelity has to be specified: faithful to plot, language, effect or cultural meaning.)
+- Moving a play to a new time or place distorts the original. (A transposition can activate the play's themes in a different social context; whether it succeeds depends on how well the adapter understands both the source context and the new one.)
+- Translation moves only words, and adaptation is the creative part. (Dramatic translation already involves interpretive choices about rhythm, register, gesture and audience, so the line between translating and adapting a play is a matter of degree.)
+
 ## Questions
 
 ```yaml

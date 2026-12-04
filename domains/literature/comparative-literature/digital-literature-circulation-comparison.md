@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Digital media have transformed how literature circulates, is read, and is studied comparatively. Online translation platforms, digital archives, and computational text analysis make global literary corpora more accessible while also raising new questions about representation and selection. Digital tools enable studying literature at scales (distant reading of thousands of texts) previously impossible. Digital literature itself—hypertext fiction, electronic literature, digital poetry—develops new formal possibilities that complicate the definition of literature and its media specificity.
 
+## How It's Best Learned
+Search one large digital archive, such as Project Gutenberg or HathiTrust, for nineteenth-century novels from a European tradition and from an African or South Asian one. Compare what turns up, in which languages, and with what metadata. Then read one short hypertext fiction twice, making different choices each time, and decide what you would call "the work."
+
+## Common Misconceptions
+- Digitization makes the world's literature equally available. (What gets digitized reflects existing canons, institutional funding and copyright status, so archives can reproduce and amplify existing hierarchies.)
+- A pattern found by distant reading tells you what it means. (A word-frequency difference may reflect genre, corpus selection or translation rather than culture; the pattern is a starting point that needs interpretation.)
+- The internet removed the gatekeepers of literary circulation. (It replaced some gatekeepers with new ones, such as platform algorithms, search rankings and paywalls, which shape what readers find.)
+- Electronic literature is print literature moved onto a screen. (Hypertext, interactive and generative works use features print lacks, such as reader choices that change the text, which unsettles the idea of a single stable work.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Genres operate across cultures (epic, lyric, tragedy, novel) yet take dramatically different formal and functional shapes in different traditions. Comparative genre analysis examines how genres emerge from specific historical conditions while revealing persistent formal concerns—how epic responds to questions of nation and heroism across Homer, Dante, and Brathwaite.
 
+## How It's Best Learned
+Make a three-column table for Homer, Dante and Brathwaite. In each row, put one epic convention, such as the voyage or descent, the hero, the supernatural frame or the community at stake, and note how each poet uses or changes it. Then write one sentence per poem on what its community needed the form to do. The changes, more than the shared features, show the method at work.
+
+## Common Misconceptions
+- A genre has a fixed set of features, so a work that changes them is not a true example. (Genres change as they travel, and comparative analysis treats those changes as evidence of what a community needed from the form.)
+- The novel's conventions, such as an individual protagonist, interior depth and a resolved plot, are natural features of all storytelling. (They developed under specific historical conditions; works such as *The Tale of Genji* or griot narratives organize narrative in other ways.)
+- Works that share a genre label do the same work in every culture. (Dante bends the epic form toward Christian cosmology and individual moral reckoning, a different project from Homer's heroic community.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Genres operate across cultures (epic, lyric, tragedy, novel) yet take dramatical
     - "The student is wrong because non-Western traditions have not yet developed sophisticated narrative forms"
     - "These conventions only apply to 18th-century European novels, not fiction generally"
   answer: 1
-  explanation: "This is the key defamiliarization that comparative genre analysis performs. What seems natural about the novel (interiority, individual arc, resolution) is inseparable from the cultural conditions of its emergence: print culture, the literate middle class, the ideology of the individual self. The Tale of Genji, written four centuries before the European novel, has psychological richness but utterly different formal logic. The comparative lens reveals the European novel's conventions as historical choices, freeing the reader to ask: why these conventions, here?"
+  explanation: "This is the key defamiliarization that comparative genre analysis performs. What seems natural about the novel (interiority, individual arc, resolution) is inseparable from the cultural conditions of its emergence: print culture, the literate middle class, the ideology of the individual self. The Tale of Genji, written in the early eleventh century, centuries before the European novel, has psychological richness but utterly different formal logic. The comparative lens reveals the European novel's conventions as historical choices, freeing the reader to ask: why these conventions, here?"
 
 - question: "A genre remains essentially the same across cultures because it addresses the same recurring human question wherever it appears."
   type: true-false

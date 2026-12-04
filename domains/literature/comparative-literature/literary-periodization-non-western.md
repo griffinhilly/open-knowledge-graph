@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The periods we use to organize literary history (Renaissance, Enlightenment, Romanticism, Modernism) are European-centered and do not fit other literary traditions. Chinese literary history, Japanese periodization, Arabic literary periods—these follow different temporal markers and organize literature by different principles. Comparative periodization requires either pluralizing periods (recognizing multiple periodization schemes) or developing new frameworks that can accommodate non-Western literary history without flattening it into European categories.
 
+## How It's Best Learned
+Lay a chart of Chinese dynastic periods next to the European sequence of Medieval, Renaissance and Romantic. For each place where a European label would land on a Chinese period, such as "Medieval" on the Tang, write down what the label implies and check it against what flourished in that period. Then repeat the exercise with the Nahda and Romanticism, and note where the overlap misleads.
+
+## Common Misconceptions
+- Dynastic periods are political labels, so they tell you nothing about literature. (Chinese literary scholarship uses dynasties to mark when forms flourished and changed, such as classical poetry in the Tang and vernacular fiction in the Ming and Qing.)
+- A European label applied with adjusted dates fits any tradition. (Labels such as "Medieval" or "Renaissance" carry interpretive content, and that content stays attached when the dates change.)
+- A movement that shares concerns with a European one is a local version of it. (The Nahda shared interests in revival, vernacular language and nation with Romanticism, but it was organized around Arabic classical heritage and its own political setting.)
+- Pluralizing periods means giving up on comparison. (Scholars can use each tradition's own categories within that tradition and still make more modest claims across traditions.)
+
 ## Questions
 
 ```yaml

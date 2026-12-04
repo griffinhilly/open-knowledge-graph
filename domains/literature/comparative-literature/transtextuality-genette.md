@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Gérard Genette expands intertextuality into a taxonomy of transtextual relations: hypertextuality (parody, pastiche), metatextuality (works discussing other works), and paratextuality (titles, prefaces). This systematic framework allows precise comparison of how writers across traditions reference, transform, and contest earlier texts.
 
+## How It's Best Learned
+Take one hypertext and its hypotext, such as Stoppard's *Rosencrantz and Guildenstern Are Dead* and *Hamlet*. Sort every connection you find into Genette's five types: quoted lines, the title and other framing material, commentary on the source, genre claims, and the overall transformation. Then describe that transformation on two scales: how much has changed, and for what purpose (mockery, tribute, competition or correction).
+
+## Common Misconceptions
+- Intertextuality and transtextuality mean the same thing. (In Genette's usage, transtextuality is the umbrella term, and intertextuality is the narrow case of actual co-presence through quotation, allusion or plagiarism.)
+- Any work that resembles an earlier one is its hypertext. (Hypertextuality requires derivation from a specific prior text; a relation to a genre is architextuality.)
+- Paratexts are packaging that sits outside the work. (Titles, prefaces and epigraphs frame how readers approach the text, so Genette treats them as part of the textual system that shapes interpretation.)
+- Each textual element belongs to exactly one category. (One element can fall under several; Stoppard's title is a paratext and also a quotation from *Hamlet*.)
+
 ## Questions
 
 ```yaml

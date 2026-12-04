@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Postcolonial literature comprises works by writers from colonized or formerly colonized regions addressing linguistic hybridity, cultural contestation, and the burden of representation. Postcolonial theory examines how these works simultaneously resist colonial legacies, appropriate metropolitan forms, and reimagine cultural identity.
 
+## How It's Best Learned
+Read a chapter of *Things Fall Apart* and mark each place where the English carries Igbo proverbs, speech rhythms or untranslated words. Then read Achebe's essay "The African Writer and the English Language" beside Ngũgĩ's *Decolonising the Mind* and set out how each answers the language question. Finish by testing a publisher's description of a postcolonial novel against the idea of the burden of representation.
+
+## Common Misconceptions
+- A postcolonial writer who writes in English or French has given in to the colonizer. (Many critics read this as appropriation, with the language bent to carry other rhythms and perspectives; Ngũgĩ's later turn to Gikuyu shows that writers disagree about the strategy.)
+- Bhabha's mimicry means the colonized successfully become like the colonizer. (Mimicry is "almost the same, but not quite," and that gap unsettles the colonizer's claim to natural authority.)
+- A postcolonial novel speaks for its whole nation or culture. (That expectation is the burden of representation, which treats the writer as a specimen; many writers resist it by insisting on the plurality of the cultures they write about.)
+- Hybridity is a confused in-between state that needs to be resolved. (Postcolonial theory treats it as a creative condition in which the tension between traditions is productive.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ Postcolonial literature comprises works by writers from colonized or formerly co
   answer: 1
   explanation: "The burden of representation is the expectation that postcolonial writers speak *for* their entire culture or nation, rather than as individuals. This logic reproduces colonialism's habit of treating colonized peoples as homogeneous, representative types rather than complex individuals. Western authors are never expected to represent their nation (Flaubert doesn't speak for France), but postcolonial writers are routinely asked to be cultural spokespersons. This expectation serves the interests of readers who want simplified access to 'authentic otherness,' not the interests of the writers or their cultures."
 
-- question: "Homi Bhabha's concept of 'mimicry' describes a form of successful cultural assimilation where colonized subjects adopt the colonizer's culture so mostly that the power differential between colonizer and colonized is neutralized."
+- question: "Homi Bhabha's concept of 'mimicry' describes a form of successful cultural assimilation where colonized subjects adopt the colonizer's culture so completely that the power differential between colonizer and colonized is neutralized."
   type: true-false
   answer: false
   explanation: "Bhabha's mimicry is precisely the opposite: it is 'almost the same, but not quite.' The colonized subject imitates the colonizer's culture, language, and behavior, but the imitation always falls slightly short of the original — not through failure, but because it comes from a different subject position, carries different history, and is received differently. This gap is where subversion occurs: the imitation exposes the original as an original without natural authority, making visible that what was presented as universal or natural is actually contingent and culturally specific."

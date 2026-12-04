@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Existentialism emerged as a philosophical and literary movement centered on Paris after World War II, with Sartre, Camus, and Beauvoir as key figures. Yet existential concerns—freedom, authenticity, absurdity, bad faith—manifested in literature worldwide, from Japanese authors to Latin American writers. Comparing existential literature across traditions reveals both Eurocentric biases in how existentialism is defined and genuine transnational conversations about meaning and human agency.
 
+## How It's Best Learned
+Read Camus's *The Stranger* alongside a novel from another tradition that deals with contingency and choice, for example a postwar Japanese or Latin American novel. For each, note where the character's crisis comes from: philosophy, war, colonial rule or rapid change. Then ask three questions of the pair: is there documented influence, could the concern have developed in parallel, and what does the label "existentialist" hide?
+
+## Common Misconceptions
+- Writers outside France who share existential themes must have been copying Sartre and Camus. (Similar concerns can arise from historical conditions such as war, colonial rule or rapid modernization, so influence has to be shown case by case.)
+- If an author read Sartre, calling the work existentialist explains it. (Documented influence accounts for one strand; the same writer may draw on local aesthetic traditions and histories that the label hides.)
+- Existentialist literature is gloomy writing about meaninglessness. (Its central concerns are freedom, choice and responsibility; for Camus, the absence of given meaning is the starting point for asking how to live.)
+- Comparative study exists to decide who counts as a real existentialist. (The comparative aim is to understand why existential concerns arise in different historical situations and to examine how the category itself was drawn.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +41,7 @@ Existentialism emerged as a philosophical and literary movement centered on Pari
     - "Ōe cannot be an existentialist because existentialism is by definition a European philosophical movement"
     - "Comparative analysis requires selecting a single authoritative tradition to anchor cross-cultural comparisons"
   answer: 1
-  explanation: "The explainer addresses Ōe directly: calling him an existentialist 'isn't wrong, but it flattens dimensions that only emerge when you read him within his own tradition' — mono no aware, the Meiji-era identity crisis, Japan's postwar condition. The comparativist move is not to reject the label but to ask what it obscures as well as what it illuminates. Knowing Sartre shapes one dimension; it doesn't exhaust the work. Option A assumes that documented influence settles the classification question; options C and D impose procedural constraints the method explicitly rejects."
+  explanation: "The explainer makes this point about Mishima Yukio, and it applies to Ōe as well: calling such a writer an existentialist 'isn't wrong, but it flattens dimensions that only emerge when you read him within his own tradition' — for Ōe, Japan's postwar condition among them. The comparativist move is not to reject the label but to ask what it obscures as well as what it illuminates. Knowing Sartre shapes one dimension; it doesn't exhaust the work. Option A assumes that documented influence settles the classification question; options C and D impose procedural constraints the method explicitly rejects."
 
 - question: "The central analytic goal of comparative existentialist study, according to this topic, is to:"
   type: multiple-choice

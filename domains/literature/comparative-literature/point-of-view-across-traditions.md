@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 How a narrative grants or restricts access to consciousness varies dramatically across literary traditions. Western traditions have developed sophisticated techniques for representing interiority (stream of consciousness, free indirect discourse), but other traditions may prioritize external action, dialogue, or omniscient commentary. Comparing approaches to perspective reveals different cultural concepts of selfhood, knowledge, and narrative authority, and shows that the apparently 'natural' techniques of Western fiction are culturally specific choices.
 
+## How It's Best Learned
+Take a passage of free indirect discourse from Austen and a passage from a classical Chinese novel such as *Romance of the Three Kingdoms*. Label every sentence in each as external action, dialogue, narrator commentary or access to thought, and compare the proportions. Then answer, for each passage, the question "what kind of knowledge does this narrator claim, and about what?"
+
+## Common Misconceptions
+- Free indirect discourse and stream of consciousness are the most advanced narrative techniques, so traditions without them lag behind. (These techniques suit a model that values individual interiority; other traditions make different choices about what is worth knowing.)
+- A narrative that shows no inner thoughts has flat characters. (Characters can be revealed through conduct, social role and dialogue, and a narrator can comment on moral patterns instead of private feelings.)
+- A narrator who reports supernatural events matter-of-factly must be unreliable. (In magical realism this can reflect a community whose line between natural and supernatural is drawn differently.)
+- The standard point-of-view toolkit fits any narrative. (It was developed mainly from European and American fiction; oral narratives, for example, foreground the teller's relation to the audience in ways it does not capture.)
+
 ## Questions
 
 ```yaml

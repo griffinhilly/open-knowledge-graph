@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Periodizing world literature is contested because different regions periodize their own literary history through different events and transformations. Comparative periodization must navigate between Eurocentric period names (Modern, Postmodern) dominating global discourse and local periodization schemes reflecting specific regional histories, revealing how period names embed particular assumptions.
 
+## How It's Best Learned
+Draw parallel timelines for Europe, Japan and Latin America from 1800 to 2000. On each, mark the event a local literary history uses to begin "the modern," such as the Meiji Restoration of 1868 for Japan. Then place a few formal features, such as fragmented time or multiple narrators, where they appear in each tradition, and test whether one period label fits all three timelines.
+
+## Common Misconceptions
+- Period names like "modern" and "postmodern" are neutral labels for stretches of time. (Each name bundles particular events as its markers, usually drawn from one region's history.)
+- A period term means the same thing in every language. (Spanish-American *modernismo*, associated with Rubén Darío in the late nineteenth century, is a different movement from English-language modernism.)
+- A non-European text with "postmodern" features written before World War II was ahead of its time. (That framing still uses the European timeline as the measure of when a feature belongs.)
+- The cure for Eurocentric periodization is to drop period names. (Comparison needs shared terms; a more workable response keeps period terms but names which location's events anchor them.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ Periodizing world literature is contested because different regions periodize th
     - "Postmodernism is too imprecise a term for any serious literary analysis and should be abandoned entirely"
     - "Non-European literature cannot be postmodern because postmodernism is defined by the experience of World War II"
   answer: 1
-  explanation: "'Postmodern' was coined to describe Euro-American literary developments after WWII. Retroactively applying it to earlier non-European writing either implies the non-European author was 'ahead of their time' (still using the European timeline as reference) or colonizes the local literary history with a foreign label. The productive response is not to abandon periodization but to acknowledge which location's events you are anchoring in."
+  explanation: "'Postmodern' became established as a label for Euro-American literary developments after WWII. Retroactively applying it to earlier non-European writing either implies the non-European author was 'ahead of their time' (still using the European timeline as reference) or colonizes the local literary history with a foreign label. The productive response is not to abandon periodization but to acknowledge which location's events you are anchoring in."
 
 - question: "Why does Japan dating its 'modernity' to the Meiji Restoration (1868) create a problem for applying European literary period names globally?"
   type: multiple-choice

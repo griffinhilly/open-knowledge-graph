@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Different literary traditions have developed different criteria for what makes literature valuable, beautiful, or worth reading. The aesthetic values privileged by European criticism (psychological depth, formal unity, lyric intensity) are not universal. Chinese literary tradition values different features; Islamic literary aesthetics emphasize different principles; oral literature operates by different evaluative standards. Comparative study of aesthetic values shows how judgment is culturally embedded and opens possibilities for new readings.
 
+## How It's Best Learned
+Take one short classical Chinese poem, such as Wang Wei's "Deer Park," in both a literal gloss and a polished translation. Evaluate it twice: first by European criteria such as psychological depth and the speaker's inner life, then by criteria from its own tradition such as precision of image and compression. Write a short verdict under each and compare what each set of criteria notices and misses.
+
+## Common Misconceptions
+- Psychological depth and formal unity are universal marks of good literature. (They are criteria with a specific European history; other traditions prize different qualities, such as imagistic precision and allusive density in classical Chinese poetry.)
+- If aesthetic criteria are culturally embedded, every judgment is equally valid. (Criteria can be applied rigorously within a tradition; the claim is that no single tradition's standards are universal, not that standards are groundless.)
+- Oral literature is a less developed stage of written literature. (Oral works are judged by performance, community function and adaptive improvisation, criteria that literacy-centered criticism has tended to undervalue.)
+- Recognizing other traditions' criteria means you can no longer prefer your own. (You may still prefer certain criteria; the difference is that the preference becomes a considered position rather than an unexamined assumption.)
+
 ## Questions
 
 ```yaml

@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Rather than viewing literary history as a series of individual influences (author A influenced author B), network-based thinking reveals complex, often invisible connections among writers across time, language, and geography. A writer may respond to predecessors through direct reading, through intermediaries, through shared literary forms, or through broader cultural circulation. Mapping these networks shows how literary traditions are interconnected rather than parallel, and how canonicity shapes what influences we recognize and celebrate.
 
+## How It's Best Learned
+Draw a network diagram for one case, such as the loop between Japanese haiku and Anglo-American imagism. Make writers and works the nodes, and use a different line style for each kind of edge: direct reading, a shared source, and an intermediary such as a translator or anthology. Then mark each node you can document only because someone later translated, edited or rediscovered it.
+
+## Common Misconceptions
+- Influence runs in a single line from earlier writers to later ones. (Influence can loop between traditions, as between Japanese haiku and imagism, and it can pass through shared sources rather than direct reading.)
+- Two writers with similar features must have read each other. (They may share a common source, such as the Bible or Homer, or a form that circulated widely.)
+- Translators and editors only pass texts along. (They decide what circulates and shape how it is read, so they act as agents in the network.)
+- A writer who appears as a hub in a mapped network must have been widely read in their own time. (Mapped networks partly reflect later critical attention; Benjamin became a hub after his writings were collected and translated.)
+
 ## Questions
 
 ```yaml

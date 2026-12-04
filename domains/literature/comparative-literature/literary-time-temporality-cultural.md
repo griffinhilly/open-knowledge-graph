@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Literature represents and structures time differently across cultures and periods. Western linear chronology is not universal: some traditions use circular time, others multiple timescales, others reject chronological ordering entirely. Concepts of past, present, and future vary; memory, prophecy, and causation are shaped by cultural frameworks. Studying time comparatively reveals how literature embeds temporal philosophy and how different cultures imagine history, narrative, and human experience in relation to time.
 
+## How It's Best Learned
+Draw the plot of a conventional novel as a line from start to end. Then try to draw a narrative from a cyclical tradition the same way, note where the line stops working, and redraw it as a circle or as stacked layers. Finish by setting Proust's madeleine passage beside a passage from the *Analects* that holds up the ancients as models, and ask what the past is relative to the present in each.
+
+## Common Misconceptions
+- Linear time is how stories naturally work, and other structures depart from it. (Linear time is one cultural framework; cyclical or layered time is a different starting assumption, not a variation on a linear baseline.)
+- Calling a narrative "non-linear" describes its sense of time. (The label still measures it against a linear norm; the task is to identify the concept of time the narrative assumes.)
+- A story that circles back to its beginning has failed to build to a climax. (In a cyclical framework, meaning lies in pattern and recurrence rather than in climax and resolution.)
+- Memory in literature is a flashback device that works the same way everywhere. (Proust's involuntary memory re-lives the past, while Confucian-influenced writing recalls the past as a moral standard for the present.)
+
 ## Questions
 
 ```yaml

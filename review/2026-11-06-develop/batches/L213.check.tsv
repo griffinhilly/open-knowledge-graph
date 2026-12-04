@@ -1,0 +1,85 @@
+domains/literature/comparative-literature/adaptation-dramatic-translation.md	how	3	0	ok
+domains/literature/comparative-literature/adaptation-dramatic-translation.md	mis	8	0	ok
+domains/literature/comparative-literature/canon-contestation-pluralism.md	how	4	0	ok
+domains/literature/comparative-literature/canon-contestation-pluralism.md	mis	8	0	ok
+domains/literature/comparative-literature/diaspora-literature-displacement.md	how	3	0	ok
+domains/literature/comparative-literature/diaspora-literature-displacement.md	mis	6	0	ok
+domains/literature/comparative-literature/digital-literature-circulation-comparison.md	how	3	0	ok
+domains/literature/comparative-literature/digital-literature-circulation-comparison.md	mis	8	0	ok
+domains/literature/comparative-literature/dramatic-traditions-comparative.md	how	3	0	ok
+domains/literature/comparative-literature/dramatic-traditions-comparative.md	mis	8	0	ok
+domains/literature/comparative-literature/dramatic-traditions-comparative.md	old:q:4:explanation	1	1	fixed	writer flag: "Sanskrit theorists working in the same historical period" as Aristotle contradicts the file's own dating of the Natyashastra (c. 200 BCE-200 CE); changed to "Sanskrit theorists of the ancient Natyashastra tradition"
+domains/literature/comparative-literature/existentialism-literature-comparative.md	how	3	0	ok
+domains/literature/comparative-literature/existentialism-literature-comparative.md	mis	8	0	ok
+domains/literature/comparative-literature/existentialism-literature-comparative.md	old:q:0:explanation	1	1	fixed	writer flag: said "the explainer addresses Oe directly" but the quoted passage is about Mishima; reworded to say the explainer makes the point about Mishima and it applies to Oe, and dropped the Mishima-specific list (mono no aware, Meiji crisis)
+domains/literature/comparative-literature/existentialism-literature-comparative.md	old:ex	1	0	ok	noted, not fixed: "Beauvoir's analysis of bad faith" is loose (bad faith is Sartre's term; Beauvoir applies it in The Second Sex), and "Mishima Yukio knew Sartre" is a weak example (Oe is the writer with documented Sartre study); neither certain enough to edit
+domains/literature/comparative-literature/existentialism-literature-comparative.md	old:core	1	0	ok	noted, not fixed: "emerged ... after World War II" is defensible for the named Paris movement, though Nausea (1938), The Stranger (1942) and Being and Nothingness (1943) predate the war's end
+domains/literature/comparative-literature/genre-analysis-comparative.md	how	4	0	ok
+domains/literature/comparative-literature/genre-analysis-comparative.md	mis	6	0	ok
+domains/literature/comparative-literature/genre-analysis-comparative.md	old:q:1:explanation	1	1	fixed	writer flag: "four centuries before the European novel" is wrong (Genji c. 1000-1010s; Don Quixote 1605, English novel 18th c.); changed to "written in the early eleventh century, centuries before the European novel"
+domains/literature/comparative-literature/literary-canonicity-power.md	how	4	0	ok
+domains/literature/comparative-literature/literary-canonicity-power.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-identity-nation-construction.md	how	4	0	ok
+domains/literature/comparative-literature/literary-identity-nation-construction.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-identity-nation-construction.md	old:ex	1	1	fixed	writer flag: Anderson explicitly separates "imagined" from "fabricated"/"false" (his critique of Gellner), so "a collective fiction" misstates him; changed to "a community that exists because its members imagine it" and "this shared imagining"
+domains/literature/comparative-literature/literary-identity-nation-construction.md	old:q:4:answer	1	1	fixed	same Anderson misattribution ("nations are collective fictions"); changed to "imagined communities" and "this shared imagining"
+domains/literature/comparative-literature/literary-influence-networks.md	how	3	0	ok
+domains/literature/comparative-literature/literary-influence-networks.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-influence-tradition.md	how	3	0	ok
+domains/literature/comparative-literature/literary-influence-tradition.md	mis	8	0	ok	"deliberate" misreading follows the file's Explainer and common glosses; Bloom treats misprision as partly unconscious, but not wrong enough to edit
+domains/literature/comparative-literature/literary-influence-tradition.md	old:q:3:explanation	1	1	fixed	writer flag: Rhys's Antoinette is a white Creole from a former slave-owning family, not "colonized"; changed "colonized Caribbean woman" to "Creole Caribbean woman" (Bronte also calls her a Creole)
+domains/literature/comparative-literature/literary-influence-tradition.md	old:ex	1	1	fixed	same: "the colonized woman" changed to "the Creole woman"
+domains/literature/comparative-literature/literary-periodization-global.md	how	3	0	ok
+domains/literature/comparative-literature/literary-periodization-global.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-periodization-global.md	old:q:0:explanation	1	1	fixed	writer flag: "'Postmodern' was coined to describe Euro-American literary developments after WWII" is false (Federico de Onis used "postmodernismo" in 1934 for Hispanic poetry); changed to "became established as a label for"
+domains/literature/comparative-literature/literary-periodization-non-western.md	how	3	0	ok
+domains/literature/comparative-literature/literary-periodization-non-western.md	mis	8	0	ok	"shared interests in ... vernacular language" is loose for the Nahda (its language program mainly modernized classical Arabic) but defensible and matches the file; left
+domains/literature/comparative-literature/literary-periodization-non-western.md	old:ex	1	0	ok	noted, not fixed: "prose in the Song" departs from the standard "Song ci" formula but the Song was a major age of guwen prose; "contemporaneous with European Romanticism" (Explainer and Q1 option C) overlaps only at the Nahda's start; neither certain enough to edit
+domains/literature/comparative-literature/literary-realism-comparative.md	how	3	0	ok
+domains/literature/comparative-literature/literary-realism-comparative.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-time-temporality-cultural.md	how	3	0	ok
+domains/literature/comparative-literature/literary-time-temporality-cultural.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-translation-theory.md	how	3	0	ok
+domains/literature/comparative-literature/literary-translation-theory.md	mis	8	0	ok
+domains/literature/comparative-literature/literary-translation-theory.md	old:ex	1	1	fixed	writer flag: "Nabokov spent pages explaining" toska overstates his Onegin note (about one paragraph); replaced with its known content, "Nabokov wrote that no single English word renders all its shades"
+domains/literature/comparative-literature/literary-value-aesthetics-comparative.md	how	3	0	ok
+domains/literature/comparative-literature/literary-value-aesthetics-comparative.md	mis	8	0	ok
+domains/literature/comparative-literature/literature-politics-ideology.md	q:4:explanation	1	0	ok
+domains/literature/comparative-literature/metaphor-cultural-embedding.md	how	3	0	ok
+domains/literature/comparative-literature/metaphor-cultural-embedding.md	mis	8	0	ok
+domains/literature/comparative-literature/metaphor-cultural-embedding.md	old:q:1:explanation	1	1	cut	writer flag: unsourced research claim "psycholinguistic research shows people process falling metaphors faster for love-related content" could not be verified; cut the clause
+domains/literature/comparative-literature/metaphor-cultural-embedding.md	old:q:4:question	1	1	fixed	"Why do the authors argue" referred to authors never named; changed to "Why does this topic argue"
+domains/literature/comparative-literature/modernism-non-western-centers.md	how	3	0	ok
+domains/literature/comparative-literature/modernism-non-western-centers.md	mis	8	0	ok	bullet 1 cites modernismo as earlier than high modernism (true), while periodization-global's new bullet calls modernismo a different movement; cross-file framing tension, not an error
+domains/literature/comparative-literature/modernism-non-western-centers.md	old:core	1	1	fixed	writer flag: "simultaneously and independently" overstates; Shinkankakuha drew on European avant-gardes and Japanese stream-of-consciousness writing drew on Joyce; changed to "simultaneously and not simply by imitation" (matches the Explainer)
+domains/literature/comparative-literature/modernism-non-western-centers.md	old:q:1:explanation	1	1	fixed	same: "independently of what Joyce was doing" and "not because of influence but because of analogous problems" denied documented influence; changed to "not simply in imitation of" and "through analogous problems as well as through influence"
+domains/literature/comparative-literature/modernism-non-western-centers.md	old:q:3:explanation	1	1	fixed	same: "independent responses" changed to "their own responses"
+domains/literature/comparative-literature/modernism-non-western-centers.md	old:ex	1	0	ok	noted, not fixed: modernismo "influenced" European high modernism is unsupported for Anglo-French modernism, though Dario did shape Spanish poetry; not certain enough to edit
+domains/literature/comparative-literature/myth-transformation-media.md	how	2	0	ok
+domains/literature/comparative-literature/myth-transformation-media.md	mis	6	0	ok
+domains/literature/comparative-literature/narrative-forms-cross-cultural.md	how	3	0	ok
+domains/literature/comparative-literature/narrative-forms-cross-cultural.md	mis	8	0	ok
+domains/literature/comparative-literature/narrative-structures-cross-cultural.md	how	3	0	ok
+domains/literature/comparative-literature/narrative-structures-cross-cultural.md	mis	8	0	ok
+domains/literature/comparative-literature/narrative-structures-cross-cultural.md	old:ex	1	1	fixed	writer flag: "no resolution in the Western sense - the stories must never end" is wrong; in most versions the frame resolves when the king spares Scheherazade; reworded to say the stories must keep coming and only the frame resolves
+domains/literature/comparative-literature/philosophy-literature-relationship.md	how	4	0	ok
+domains/literature/comparative-literature/philosophy-literature-relationship.md	mis	8	0	ok
+domains/literature/comparative-literature/point-of-view-across-traditions.md	how	3	0	ok
+domains/literature/comparative-literature/point-of-view-across-traditions.md	mis	8	0	ok
+domains/literature/comparative-literature/postcolonial-literature-theory.md	how	3	0	ok
+domains/literature/comparative-literature/postcolonial-literature-theory.md	mis	8	0	ok	bullet 4 "Postcolonial theory treats it as a creative condition" generalizes Bhabha's view (some critics, e.g. Ahmad and Parry, criticize hybridity) but matches the file; left
+domains/literature/comparative-literature/postcolonial-literature-theory.md	old:q:2:question	1	1	fixed	writer flag: garbled "so mostly that"; changed to "so completely that"
+domains/literature/comparative-literature/postcolonial-rewriting-canon.md	how	3	1	fixed	"Part Two of Wide Sargasso Sea, which the husband narrates": Part Two includes a section narrated by Antoinette (her visit to Christophine); changed to "mostly narrates"
+domains/literature/comparative-literature/postcolonial-rewriting-canon.md	mis	8	0	ok
+domains/literature/comparative-literature/postcolonial-rewriting-canon.md	old:ex	1	1	fixed	writer flag: Bronte already names her (Bertha Antoinetta Mason), so "Rhys gives her a name (Antoinette)" is wrong; changed to "gives her back her own name (Antoinette, which her husband replaces with Bertha)"
+domains/literature/comparative-literature/postcolonial-rewriting-canon.md	old:q:0:question	1	1	fixed	same error in the stem ("gives Bertha Mason ... a name"); changed to "her own name"
+domains/literature/comparative-literature/postcolonial-rewriting-canon.md	old:q:3:question	1	1	fixed	same error in the stem ("By giving Bertha Mason a name"); changed to "her own name"
+domains/literature/comparative-literature/symbolism-cultural-specific.md	how	3	0	ok
+domains/literature/comparative-literature/symbolism-cultural-specific.md	mis	8	0	ok
+domains/literature/comparative-literature/symbolism-cultural-specific.md	old:q:0:options	1	1	fixed	writer flag: option C said white in a classical Japanese poem "traditionally signifies death and mourning"; classical waka marks mourning with ink-black (sumizome) and uses white for snow, frost, blossom; changed to "white carries other associations, including death and mourning". Residual: white also means purity in Shinto usage, so the question premise stays weak and should be rewritten
+domains/literature/comparative-literature/symbolism-cultural-specific.md	old:ex	1	0	ok	noted, not fixed: defining a symbol as a sign whose link to its referent "is not arbitrary (like a road sign)" follows Saussure's usage of "symbol" but clashes with Peirce's and with the prerequisite's stress on conventional signs; also, many road signs are iconic
+domains/literature/comparative-literature/tragic-form-across-cultures.md	how	3	0	ok
+domains/literature/comparative-literature/tragic-form-across-cultures.md	mis	8	0	ok
+domains/literature/comparative-literature/tragic-form-across-cultures.md	old:ex	1	0	ok	noted, not fixed: Walcott's Ti-Jean and His Brothers (Explainer and Q1 explanation) is a folk fable in which Ti-Jean defeats the Devil, a weak example of postcolonial tragedy; swapping examples would add new claims
+domains/literature/comparative-literature/transtextuality-genette.md	how	3	0	ok
+domains/literature/comparative-literature/transtextuality-genette.md	mis	8	0	ok

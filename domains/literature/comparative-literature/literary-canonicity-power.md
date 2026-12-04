@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Canons are not natural collections of great works but products of institutional power, economic access, and historical contingency. What gets canonized depends on who controls publishing, education, and criticism. Understanding canonicity means examining which works, authors, and traditions get elevated to exemplary status and which remain marginal or invisible. Comparative literature challenges Western-centered canons by recovering non-Western traditions and questioning the criteria by which literary value is judged.
 
+## How It's Best Learned
+Choose one "great books" list or national school reading list. For three or four of its works, trace how each got there: the publisher, any prize or anthology that picked it up, and when it entered syllabi. Then find one comparable work that is missing and trace what access it lacked. Setting the two histories side by side separates aesthetic value from canonical status.
+
+## Common Misconceptions
+- If canons reflect power, then literary quality does not exist. (The critique examines how works are selected; a text can be both canonically powerful and aesthetically rich.)
+- Canonical works stay canonical because each generation re-judges them as the best. (Canonical status sustains itself partly through institutional inertia: critics are trained on the texts already taught, and new readers meet those texts first.)
+- Complexity and universality are neutral standards for measuring any literature. (These criteria were formalized by critics who already valued particular works, and they can favor texts that resemble European forms.)
+- A colonial canon loses its authority once colonial rule ends. (Canons are reproduced by schools and critics trained on them, so their authority can outlast the political conditions that created them.)
+
 ## Questions
 
 ```yaml

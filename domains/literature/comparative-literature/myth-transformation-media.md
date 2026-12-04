@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Myths circulate across cultures, languages, and media, changing shape in each iteration. The Prometheus myth, the flood narrative, the hero's journey—these appear in literature, visual art, film, and games with remarkable variations. Studying myth comparatively means tracing how stories are preserved and transformed, what elements persist across media and cultures, and what cultural work myths perform in different contexts. It means understanding myth not as timeless story but as a process of telling and retelling.
 
+## How It's Best Learned
+Pick one myth, such as Prometheus or Orpheus, and gather three versions in different media: an ancient text, a painting or film, and a modern novel or game. Fill a grid with one column per version and four rows: narrative (events kept, cut or added), symbolic (what key elements stand for), cultural function (what concern the telling answers) and medium (what the form can and cannot show).
+
+## Common Misconceptions
+- A myth has one authentic original that later retellings distort. (Myths exist as families of related tellings, and comparative study treats each retelling as a record of what its community needed the story to do.)
+- If the plot stays the same, the retelling means the same thing. (The cultural-functional layer changes most readily; the same Prometheus plot can celebrate human reason in one era and express anxiety about technology in another.)
+- The medium is a neutral container for the myth. (Each medium's formal properties shape meaning; a game that lets the player decide whether Orpheus looks back changes the myth's sense of tragic inevitability.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Realism is often presented as a European 19th-century movement, but realist techniques and projects emerged globally in response to different historical conditions. Japanese, Russian, Latin American, and African writers developed realism in conversation with European models but for their own purposes. Comparing realisms reveals what 'realistic representation' means in different contexts and shows how realism is not a transparent reflection of reality but an ideological project embedded in specific cultures.
 
+## How It's Best Learned
+Take one passage each from Flaubert, Tolstoy and a Meiji-era Japanese realist such as Futabatei Shimei. For each passage, list what is described in detail, what is left out, and what makes events happen. Comparing the three lists shows which conventions each tradition treats as "realistic," and it prepares you to read a magical realist passage with the same questions.
+
+## Common Misconceptions
+- Realism shows reality as it is. (Realism is a convention for producing the effect of reality, built by choosing what to include and what to leave out.)
+- Realism outside Europe is a copy of the European model. (Writers in Japan, Russia and Latin America worked in conversation with European models but adapted them to their own social conditions and questions.)
+- Supernatural elements automatically disqualify a work from realism. (What counts as real is culturally specific; where folk beliefs are part of lived experience, including them can be a realist choice about representation.)
+- European realism's focus on middle-class life was a neutral choice of the most important subject. (Centering one class presented that class's experience as the representative experience of modern life.)
+
 ## Questions
 
 ```yaml

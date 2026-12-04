@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 While Aristotle provided an influential definition of tragedy, tragic forms and tragic consciousness appear differently across cultures and periods. Japanese nō theatre, Sanskrit drama, and postcolonial tragedy do not follow Aristotelian rules but engage with tragic themes, catastrophe, and philosophical questions about human suffering. Comparing tragedies reveals different cultural assumptions about fate, character, and the meaning of suffering.
 
+## How It's Best Learned
+Make a table with Aristotle's criteria as rows (protagonist of stature, error or flaw, reversal, recognition, catharsis) and three columns: a Greek tragedy, a nō play such as *Atsumori*, and Soyinka's *The Bacchae of Euripides*. Mark each cell as fits, partly fits or misfits. For every misfit, write the assumption about the self, fate or the purpose of art that it exposes.
+
+## Common Misconceptions
+- A play counts as tragedy only if it meets Aristotle's criteria. (Aristotle built his definition from a corpus of Athenian plays; other traditions engage suffering and loss through different forms and aims.)
+- Nō aims at catharsis by different means. (Nō's dominant aim is yūgen, a melancholic beauty and awareness of transience, which is a different emotional target.)
+- Tragic catastrophe comes from the hero's own flaw. (In much postcolonial drama, catastrophe comes from structural conditions such as colonial rule, displacement or cultural destruction.)
+- A tradition that avoids catastrophic endings, as much Sanskrit drama does, has no sense of the tragic. (Sanskrit theory includes *karuna*, the sorrowful rasa, and plays handle separation, death and exile even when they resolve in reunion.)
+
 ## Questions
 
 ```yaml

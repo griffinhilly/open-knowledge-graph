@@ -26,7 +26,16 @@ status: validated
 # Modernism Beyond Europe: Decentralized Modernities
 
 ## Core Idea
-Western literary history often treats modernism as a European and North American phenomenon, but writers across the globe developed modernist innovations simultaneously and independently: Japanese modernism, Arabic modernism, Latin American modernism, and others. These traditions responded to similar pressures (industrialization, colonialism, media change) but in locally specific ways. Recognizing multiple modernisms means decentering Europe and understanding how formal innovation happens transnationally and unevenly.
+Western literary history often treats modernism as a European and North American phenomenon, but writers across the globe developed modernist innovations simultaneously and not simply by imitation: Japanese modernism, Arabic modernism, Latin American modernism, and others. These traditions responded to similar pressures (industrialization, colonialism, media change) but in locally specific ways. Recognizing multiple modernisms means decentering Europe and understanding how formal innovation happens transnationally and unevenly.
+
+## How It's Best Learned
+Read Akutagawa's "In a Grove" alongside a section of Woolf's *Mrs Dalloway*, two works from the same decade. For each, list the formal devices it uses, such as shifting perspective or fragmented consciousness, and the local pressures those devices answer. Then ask whether the shared devices come from influence, from similar conditions, or both, and what evidence would tell you which.
+
+## Common Misconceptions
+- Modernism started in London, Paris and New York and spread outward. (Writers in Japan, the Arab world and Latin America developed their own innovations, and Spanish-American *modernismo* came earlier than European high modernism.)
+- Similar techniques in two literatures prove that one copied the other. (Similar devices can answer similar conditions, such as rapid modernization or new media, so influence has to be shown rather than assumed.)
+- Decentering Europe means dismissing European modernism. (It means not using Europe as the measuring stick; European modernism stays in the comparison as one tradition among several.)
+- The modernist canon lists the most innovative works of the period. (The canon also reflects which institutions did the canonizing, which were concentrated in Europe and North America.)
 
 ## Questions
 
@@ -49,7 +58,7 @@ Western literary history often treats modernism as a European and North American
     - "They all responded to similar structural conditions — industrialization, colonialism, media change — that destabilized inherited cultural frameworks"
     - "They were all recognized as modernist movements by European critics in the early twentieth century"
   answer: 2
-  explanation: "The key is that non-Western modernisms share structural conditions, not stylistic imitation. Japan's rapid modernization after the Meiji Restoration, Arabic literature's encounter with colonial modernity, and Latin America's urban transformation all created pressure toward fragmentation, new subjectivity, and formal innovation — independently of what Joyce was doing in Trieste. Shared pressures produced convergent formal solutions, not because of influence but because of analogous problems. This is what makes the comparison intellectually meaningful rather than merely noting surface similarities."
+  explanation: "The key is that non-Western modernisms share structural conditions, not stylistic imitation. Japan's rapid modernization after the Meiji Restoration, Arabic literature's encounter with colonial modernity, and Latin America's urban transformation all created pressure toward fragmentation, new subjectivity, and formal innovation — not simply in imitation of what Joyce was doing in Trieste. Shared pressures produced convergent formal solutions, through analogous problems as well as through influence. This is what makes the comparison intellectually meaningful rather than merely noting surface similarities."
 
 - question: "The dominance of European works in the standard modernism canon reflects which institutions did the canonizing, not simply which texts were formally innovative."
   type: true-false
@@ -59,7 +68,7 @@ Western literary history often treats modernism as a European and North American
 - question: "Non-Western modernist traditions are best understood as derivative responses to European literary innovation, adapted for local audiences after a time lag."
   type: true-false
   answer: false
-  explanation: "False. This is the conventional narrative the decentralized modernities framework explicitly challenges. Non-Western modernisms developed from their own pressures and prior traditions — Japanese literary experiments grew from the shock of Meiji-era modernization; Arabic prose poetry responded to the encounter between classical Arabic tradition and colonial modernity. These are not latecomers catching up to Europe; they are independent responses to analogous problems. Some non-Western modernisms (Latin American modernismo) even predate European high modernism chronologically."
+  explanation: "False. This is the conventional narrative the decentralized modernities framework explicitly challenges. Non-Western modernisms developed from their own pressures and prior traditions — Japanese literary experiments grew from the shock of Meiji-era modernization; Arabic prose poetry responded to the encounter between classical Arabic tradition and colonial modernity. These are not latecomers catching up to Europe; they are their own responses to analogous problems. Some non-Western modernisms (Latin American modernismo) even predate European high modernism chronologically."
 
 - question: "Explain what it means to 'decenter Europe' in modernism studies, and what new analytical questions this opens up."
   type: short-answer

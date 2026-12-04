@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Drama is not a universal form but emerges differently across cultures: Greek theatre, Sanskrit drama, Chinese opera, West African performance, modern naturalism—each represents different relationships between actor, audience, text, and meaning. Comparing dramatic traditions reveals different conceptions of character, time, and dramatic action. Understanding theatre as culturally specific practice complicates the assumption that dramatic techniques are transhistorical or universal.
 
+## How It's Best Learned
+Build a comparison grid with one column each for Greek tragedy, Sanskrit drama, Chinese opera and a West African performance form. Use rows for the same questions: what theatre is for, how character is signaled, what the audience knows in advance, and where performers and audience stand. Watch a short recorded excerpt of each tradition where you can, since performance conventions are hard to grasp from a script alone.
+
+## Common Misconceptions
+- Every dramatic tradition is a version of the plot structure taught in Western drama classes: rising action, crisis, resolution. (That structure is one historical solution; Sanskrit drama, for example, organizes performance around evoking rasa in the audience rather than building to a tragic crisis.)
+- Audiences enjoy a play mainly because they do not know what will happen. (In Chinese opera the story is often familiar, and the pleasure lies in how well performers execute a codified form.)
+- Stylized makeup and gesture mean a tradition lacks depth of character. (Codified signs present character as type rather than individual psychology, which is a different conception of character rather than a lack of one.)
+- A theatre is a building where a silent audience faces a stage. (That arrangement encodes one social relationship; in many performance traditions the event is part of ritual or community life and the line between performer and audience is permeable.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ Drama is not a universal form but emerges differently across cultures: Greek the
 - question: "What does comparing Sanskrit drama's rasa theory with Greek tragedy's catharsis theory reveal about the assumptions each tradition makes regarding theatrical purpose and the audience's emotional role?"
   type: short-answer
   answer: "Greek tragedy, in the Aristotelian framework, uses suffering, recognition, and reversal to produce catharsis — a purgation or clarification of pity and fear. Emotional experience is instrumental: theatre produces it as a by-product of dramatic action, and its value is partly therapeutic or civic. Sanskrit rasa theory places the cultivation of specific aesthetic emotions — love, heroism, pathos, wonder, and others — as the direct and primary goal. The entire performance apparatus (actor's codified gesture, music, costume, staging) is a precision instrument for producing specific emotional states in a prepared audience. Character, plot, and action are means to this emotional end, not ends in themselves. Comparing the two reveals that neither framework is neutral: each embeds a theory of what emotions are for, what role theatre plays in emotional life, and whether the audience is primarily a witness or a participant."
-  explanation: "This comparison also reveals that Aristotle's catharsis theory — which can feel like a neutral description of what theatre does — is in fact a culturally specific theory that positions the audience as a container to be purged rather than a consciousness to be aesthetically cultivated. Sanskrit theorists working in the same historical period had a fully developed alternative that gave the audience a more active emotional role. Recognizing this opens questions that comparative study is designed to ask: what assumptions about emotion, community, and representation underlie each framework? The comparative method's payoff is not ranking traditions but sharpening understanding of what each takes for granted."
+  explanation: "This comparison also reveals that Aristotle's catharsis theory — which can feel like a neutral description of what theatre does — is in fact a culturally specific theory that positions the audience as a container to be purged rather than a consciousness to be aesthetically cultivated. Sanskrit theorists of the ancient Nāṭyaśāstra tradition had a fully developed alternative that gave the audience a more active emotional role. Recognizing this opens questions that comparative study is designed to ask: what assumptions about emotion, community, and representation underlie each framework? The comparative method's payoff is not ranking traditions but sharpening understanding of what each takes for granted."
 ```
 
 ## Explainer

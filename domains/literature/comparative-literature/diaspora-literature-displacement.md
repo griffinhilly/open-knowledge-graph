@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Diaspora literature—writing by displaced persons, exiles, migrants, and refugees—challenges the assumption that literature belongs to a single nation or tradition. Diasporic writers often write in colonial or dominant languages, occupy the position of outsider, and grapple with lost homelands, multiple identities, and border crossings. Their literature raises urgent questions about belonging, citizenship, and the politics of representation and voice in transnational contexts.
 
+## How It's Best Learned
+Pair two texts that come from different kinds of displacement, for example a story by a second-generation writer such as Jhumpa Lahiri and an exile or refugee narrative. For each, mark how the homeland is described and where it comes from: memory, family stories or a later return. Then mark passages where languages mix or chronology breaks, and ask what that form conveys that a plain statement could not.
+
+## Common Misconceptions
+- Diaspora literature is about migrants missing home. (Many texts mourn a homeland, but many also question it, demystify it or focus on life in the new place; the homeland is often a construction shaped by distance and present needs.)
+- All displaced writers share the same experience. (A refugee, an economic migrant and a professional who moves by choice stand in different relations to choice, power and belonging, and careful reading asks which kind of displacement is in play.)
+- A diaspora writer who writes in English has assimilated. (Writing in a colonial or dominant language is often shaped by education, publishing and reach, and many writers bend that language with untranslated words, other rhythms or code-switching.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Literature and philosophy address overlapping concerns—consciousness, ethics, identity, meaning—through different methods and forms. Comparative analysis examines how literary form itself constitutes thinking, how novels and poems engage philosophical problems through narrative, imagery, and ambiguity in ways that resist systematic philosophical treatment.
 
+## How It's Best Learned
+Practice bidirectional translation on one passage. Choose a scene from *Crime and Punishment* after the murder and state, in one sentence, the claim about guilt it seems to make. Then reread the scene and list what your sentence leaves out, such as timing, bodily detail and the character's contradictions. Repeat with a short Platonic dialogue, asking what the dialogue form shows that a summary of its argument loses.
+
+## Common Misconceptions
+- A novel with philosophical themes illustrates an argument the author already held. (Literary form can do philosophical work itself, rendering experience through particularity and ambiguity that a stated thesis would flatten.)
+- Philosophy is pure argument, so the form of a philosophical text does not matter. (Plato's dialogues, Kierkegaard's pseudonyms and Nietzsche's aphorisms are formal choices that carry philosophical points.)
+- Once you can state a novel's philosophical claim, you have captured what it says. (The gap between the summary and the text shows what the literary form contributes.)
+- Comparing philosophy and literature means deciding which is more rigorous. (The aim is to see what each form of inquiry can and cannot do.)
+
 ## Questions
 
 ```yaml
