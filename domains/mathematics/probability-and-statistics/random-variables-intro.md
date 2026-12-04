@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A random variable is a function that assigns a numerical value to each outcome in a sample space. The distribution of a random variable specifies the probability of each value it can take. Random variables transform abstract sample spaces into numerical quantities that we can analyze mathematically, and their distributions completely characterize their probabilistic behavior.
 
+## How It's Best Learned
+Take three flips of a fair coin and define two random variables on the same eight outcomes: X = number of heads and Y = 1 if the first flip is heads, 0 otherwise. Tabulate each outcome's values, then get each distribution by grouping outcomes. Finally, note that one die roll with W = 1 for an even number has the same distribution as Y.
+
+## Common Misconceptions
+- A random variable is something whose value keeps changing over time. (It is a fixed function on the sample space; only the outcome fed into it is uncertain.)
+- Two random variables with the same distribution must be the same variable. (Having the same distribution means having the same probabilities for every set of values; the variables can live on different sample spaces, like a coin's heads indicator and a die's even-number indicator.)
+- A random variable is just another name for a probability or an event. (A probability is one number and an event is a set of outcomes; a random variable assigns a number to every outcome, and many events, such as {X = 2}, are defined from it.)
+
 ## Questions
 
 ```yaml

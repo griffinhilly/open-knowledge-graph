@@ -24,6 +24,12 @@ Point estimators have properties including: unbiasedness (E[θ̂] = θ), consist
 ## How It's Best Learned
 Calculate bias and variance of simple estimators analytically. Compare sample mean and sample median as estimators of location. Examine how efficiency changes with sample size or distribution shape.
 
+## Common Misconceptions
+- An unbiased estimator gives the right answer in each sample. (Unbiasedness is about the average over all possible samples; a single estimate can still miss θ by a wide margin.)
+- An unbiased estimator is better than any biased one. (A biased estimator can have smaller mean squared error, which equals variance plus squared bias, if its variance is low enough.)
+- If an estimator is unbiased, it must also be consistent. (θ̂ = X₁ is unbiased for μ, but its variance stays σ² at every n, so it does not concentrate around μ as n grows.)
+- The sample median beats the sample mean because it ignores outliers. (The median is more robust, but for normal data with no outliers the mean has smaller variance and uses the data more efficiently.)
+
 ## Questions
 
 ```yaml

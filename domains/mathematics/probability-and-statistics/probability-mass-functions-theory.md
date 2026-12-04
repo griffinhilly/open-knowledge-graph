@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The PMF p(x)=P(X=x) of a discrete random variable assigns probability to each value in its range. Valid PMFs satisfy p(x)≥0 and ∑p(x)=1. The PMF completely characterizes the distribution and enables computing probabilities of events as sums of point probabilities.
 
+## How It's Best Learned
+Build a PMF by hand from a small experiment, such as X = number of heads in three fair coin flips. List the eight outcomes, group them to get p(0) = 1/8, p(1) = 3/8, p(2) = 3/8 and p(3) = 1/8, check that they sum to 1, and draw a bar chart. Then find an event probability by adding bars: P(X ≥ 2) = 1/2.
+
+## Common Misconceptions
+- Each value in a PMF gets the same probability. (Equal weights describe only the uniform case; the number of heads in three flips has p(1) = 3/8 but p(0) = 1/8.)
+- "At least 3" and "more than 3" give the same probability. (For a discrete variable P(X ≥ 3) includes p(3) and P(X > 3) does not, so endpoints matter.)
+- A variable with infinitely many possible values cannot have a PMF. (A discrete variable can take countably many values, such as the number of flips until the first head, with p(k) = (1/2)^k summing to 1.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ The PMF p(x)=P(X=x) of a discrete random variable assigns probability to each va
   answer: true
   explanation: "True. The two validity conditions for a PMF are p(x) ≥ 0 for all x and ∑p(x) = 1. Assigning p(x) = 0 to some values satisfies both conditions — a zero probability just means that outcome never occurs. For example, a die that never lands on 6 would have p(6) = 0 while still being a valid PMF."
 
-- question: "For a discrete random variable, most PMF values is expected to be equal — each outcome gets the same share of the probability budget."
+- question: "For a discrete random variable, most PMF values are expected to be equal — each outcome gets the same share of the probability budget."
   type: true-false
   answer: false
   explanation: "False. Equal probabilities (a uniform distribution) are a special case, not a requirement. A valid PMF only requires nonnegativity and that all values sum to 1. A loaded die, for example, might have p(6) = 0.5 and p(1) = p(2) = p(3) = p(4) = p(5) = 0.1 — a completely valid PMF where outcomes have unequal probabilities."

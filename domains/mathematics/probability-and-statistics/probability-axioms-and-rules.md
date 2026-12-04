@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Probability measures satisfy three axioms: P(S)=1 for sample space S, P(A)≥0 for any event A, and P(A∪B)=P(A)+P(B) for disjoint events. These axioms imply complement rule P(Aᶜ)=1−P(A) and general addition rule P(A∪B)=P(A)+P(B)−P(A∩B). All probability rules derive from these axioms.
 
+## How It's Best Learned
+Draw a Venn diagram for two overlapping events and put a probability in each region, such as 0.25 in A only, 0.15 in both, 0.35 in B only and 0.25 in neither. Read P(A ∪ B) = 0.75 off the picture, then confirm it equals P(A) + P(B) − P(A ∩ B) = 0.4 + 0.5 − 0.15. Next, derive the complement rule and P(∅) = 0 in writing, naming the axiom behind each line.
+
+## Common Misconceptions
+- P(A ∪ B) = P(A) + P(B) for any two events. (That holds when A and B are disjoint, or more generally when P(A ∩ B) = 0; otherwise subtract P(A ∩ B), which the sum counts twice.)
+- Disjoint events and independent events are the same thing. (Disjoint events with positive probabilities are never independent: if one occurs the other cannot, so P(A ∩ B) = 0 while P(A)P(B) > 0.)
+- Rules like the complement rule are extra assumptions added alongside the axioms. (They are consequences: each one can be derived from the three axioms, as the proof of P(Aᶜ) = 1 − P(A) shows.)
+
 ## Questions
 
 ```yaml

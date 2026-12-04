@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Normal(μ,σ²): PDF f(x)=(1/(σ√(2π)))exp(−(x−μ)²/(2σ²)). Symmetric and bell-shaped. E[X]=μ, Var(X)=σ². Central limit theorem makes it ubiquitous. Linear combinations of independent normals are normal.
 
+## How It's Best Learned
+Sketch N(0, 1), N(2, 1) and N(0, 4) on one axis and say in words what changing μ and changing σ² did to the curve. Check the 68–95–99.7 percentages for one of them against a table or software. Then work one sum by hand: if X ~ N(1, 9) and Y ~ N(2, 16) are independent, X + Y ~ N(3, 25), so its standard deviation is 5, not 7.
+
+## Common Misconceptions
+- If X and Y are normal, the standard deviation of X + Y is σ_X + σ_Y. (For independent normals the variances add, so the standard deviation of the sum is √(σ_X² + σ_Y²), which is smaller than σ_X + σ_Y when both are positive.)
+- Any symmetric, bell-shaped curve is a normal distribution. (The t-distribution is also symmetric and bell-shaped but has heavier tails; the normal is one specific formula.)
+- The height of the normal curve at x is the probability of getting x. (The curve is a density, and probabilities are areas under it; its peak height 1/(σ√(2π)) is above 1 whenever σ is less than about 0.4.)
+- Heights or test scores are exactly normally distributed. (A normal model gives positive probability to every interval of the real line, even intervals of negative values, so for such quantities it is an approximation, often a close one near the center.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Normal(μ,σ²): PDF f(x)=(1/(σ√(2π)))exp(−(x−μ)²/(2σ²)). Symmetric 
     - "Because measurements that arise as the sum of many small independent contributions inevitably approach the normal distribution"
     - "Because the normal distribution is the simplest possible continuous distribution and serves as the default assumption"
   answer: 2
-  explanation: "This is the content of the Central Limit Theorem, which you'll prove formally in a subsequent topic. Human height is determined by hundreds of genetic and environmental factors; measurement error is the sum of many small instrument and observer variations; test scores aggregate many individual question performances. In each case, the measured quantity is a sum of many independent contributions. The CLT guarantees convergence to normality regardless of the shape of each individual contribution — which is why the normal appears everywhere additive processes operate."
+  explanation: "This is the content of the Central Limit Theorem, which you'll prove formally in a subsequent topic. Human height is determined by hundreds of genetic and environmental factors; measurement error is the sum of many small instrument and observer variations; test scores aggregate many individual question performances. In each case, the measured quantity is a sum of many independent contributions. The CLT guarantees convergence to normality regardless of the shape of each individual contribution, provided each has finite variance and none dominates the sum — which is why the normal appears everywhere additive processes operate."
 
 - question: "Any normal random variable X ~ Normal(μ, σ²) can be converted to a standard normal Z ~ Normal(0, 1) by the transformation Z = (X − μ)/σ."
   type: true-false

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Standard normal N(0,1) has mean 0 and variance 1. Transform: Z=(X−μ)/σ converts any normal to standard normal. Z-scores measure standardized distance from mean, enabling comparison across scales and use of standard normal tables.
 
+## How It's Best Learned
+Use the z-table in both directions with a sketch each time. From value to probability: for X ~ N(100, 15²), P(X ≤ 115) = Φ(1) ≈ 0.84, so shade the area left of z = 1. From probability to value: the 97.5th percentile sits at z = 1.96, which is X = 100 + 1.96 × 15 ≈ 129.4. Then compare two scores from different tests by their z-scores.
+
+## Common Misconceptions
+- A z-score is a probability. (It is a distance from the mean in standard-deviation units; the probability comes from the area under the standard normal curve, such as Φ(1) ≈ 0.84 for z = 1.)
+- Converting to z-scores makes any distribution normal. (Z = (X − μ)/σ gives mean 0 and standard deviation 1 but keeps the original shape, so a skewed variable stays skewed.)
+- A negative z-score means the value itself is negative or bad. (It means the value is below the mean; a raw score of 60 on a test with mean 70 has a negative z-score.)
+
 ## Questions
 
 ```yaml

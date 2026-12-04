@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Uniform[a,b] has constant density f(x)=1/(b−a). E[X]=(a+b)/2, Var(X)=(b−a)²/12. Probabilities equal interval lengths. Used for inverse transform sampling and as baseline for model comparison.
 
+## How It's Best Learned
+Derive the mean and variance of Uniform[0, 1] by integration (1/2 and 1/12), then get Uniform[a, b] through X = a + (b − a)U. Next, try inverse transform sampling by hand: take a few uniform numbers U, compute X = −ln(1 − U) for the exponential with λ = 1, and compare a histogram of many such draws with the density e^(−x).
+
+## Common Misconceptions
+- Uniform values cluster near the middle of the interval. (Every subinterval of the same length has the same probability, so the middle is no more likely than the ends.)
+- The density 1/(b − a) is the probability of each value. (It is a density; each single value has probability 0, and 1/(b − a) is greater than 1 when the interval is shorter than 1.)
+- Doubling the width of the interval doubles the variance. (The variance is (b − a)²/12, so doubling the width multiplies it by four; it is the standard deviation that doubles.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Uniform[a,b] has constant density f(x)=1/(b−a). E[X]=(a+b)/2, Var(X)=(b−a)²
 
 - question: "What is the probability integral transform, and why does it make the uniform distribution the universal foundation of random simulation?"
   type: short-answer
-  answer: "The probability integral transform states: if X is any continuous random variable with CDF F, then U = F(X) ~ Uniform[0, 1]. Running this in reverse — if U ~ Uniform[0, 1], then X = F⁻¹(U) has CDF F — is the foundation of inverse transform sampling. To generate a random draw from any continuous distribution, you only need to: (1) generate a uniform pseudo-random number U, and (2) apply the inverse CDF. Every software function that draws from a normal, exponential, beta, or gamma distribution ultimately starts from uniform pseudo-random numbers and transforms them this way. The uniform distribution is thus the raw material from which all other continuous distributions are constructed in simulation."
+  answer: "The probability integral transform states: if X is any continuous random variable with CDF F, then U = F(X) ~ Uniform[0, 1]. Running this in reverse — if U ~ Uniform[0, 1], then X = F⁻¹(U) has CDF F — is the foundation of inverse transform sampling. To generate a random draw from any continuous distribution, you only need to: (1) generate a uniform pseudo-random number U, and (2) apply the inverse CDF. Every software function that draws from a normal, exponential, beta, or gamma distribution ultimately starts from uniform pseudo-random numbers and transforms them, by this method or by others such as the Box-Muller transform or rejection sampling. The uniform distribution is thus the raw material from which all other continuous distributions are constructed in simulation."
   explanation: "This is the deepest result in the topic. Students who know only the mean and variance formula have memorized facts; students who understand the probability integral transform understand why the uniform distribution occupies a foundational role in all of probability and statistics."
 ```
 

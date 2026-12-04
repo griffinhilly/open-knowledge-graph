@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The PDF f(x) of a continuous random variable satisfies P(a≤X≤b)=∫ₐᵇ f(x)dx. Valid PDFs satisfy f(x)≥0 and ∫f(x)dx=1. Unlike the PMF, f(x) is not a probability itself, and P(X=x)=0 for any single value. The PDF completely characterizes continuous distributions.
 
+## How It's Best Learned
+Start with one simple density, such as f(x) = 2x on [0, 1]. Check that it integrates to 1, shade the area for P(0.5 ≤ X ≤ 1) and compute it as 0.75, and note that f(1) = 2 is larger than 1. Then compare a density-scaled histogram of many simulated values to the curve, so density reads as probability per unit width.
+
+## Common Misconceptions
+- f(x) is the probability that X equals x. (For a continuous variable P(X = x) = 0; f(x) is probability per unit length near x, and probabilities come from integrating f over an interval.)
+- A valid density has to stay at or below 1. (The density must be nonnegative with total area 1, but its height is not capped; the uniform distribution on [0, 0.5] has f(x) = 2 across its whole support.)
+- If P(X = c) = 0, the value c cannot occur. (Every single value has probability 0, yet X takes some value on each trial, so probability 0 does not mean impossible here.)
+- Including or excluding the endpoints changes P(a ≤ X ≤ b). (For a continuous variable the endpoints carry zero probability, so P(a ≤ X ≤ b) = P(a < X < b).)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A random variable X is a function mapping outcomes in a sample space to real numbers. Discrete random variables have countable ranges; continuous random variables have uncountable ranges over intervals. Random variables enable probabilistic reasoning using numerical methods.
 
+## How It's Best Learned
+Write a random variable out as a table of outcomes and values. Toss two coins and let X = number of heads: HH → 2, HT → 1, TH → 1, TT → 0. Then sort a list of examples into discrete or continuous by the set of values X can take: counts are discrete, and measurements such as waiting times are continuous.
+
+## Common Misconceptions
+- A random variable is an unknown quantity that changes at random, like an algebra variable. (It is a fixed function from outcomes to real numbers; the randomness lies in which outcome occurs.)
+- Discrete means the sample space is small, and continuous means it is large. (The type depends on the set of values X can take; the number of flips until the first head is discrete even though it has infinitely many possible values.)
+- Any variable that takes decimal values is continuous. (A variable whose only values are 0.5, 1.0 and 1.5 is discrete; what matters is whether the possible values form a countable set.)
+- X and x mean the same thing. (Capital X is the function; lowercase x is one value it can produce, so P(X = x) asks how likely the function is to output x.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ A random variable X is a function mapping outcomes in a sample space to real num
 - question: "Whether a random variable is discrete or continuous depends on the size of the sample space — discrete random variables come from small sample spaces, and continuous ones from large sample spaces."
   type: true-false
   answer: false
-  explanation: "The discrete/continuous distinction is about the *range* of the function (the set of values X can take), not the size of the sample space. A discrete RV takes values in a countable set (even if the sample space is large). A continuous RV takes values in an uncountable interval (like all real numbers in [0, 1]). A coin flip has a tiny sample space, but the number of flips until the first head is discrete with an infinite range."
+  explanation: "The discrete/continuous distinction is about the *range* of the function (the set of values X can take), not the size of the sample space. A discrete RV takes values in a countable set (even if the sample space is large). A continuous RV takes values in an uncountable interval (like all real numbers in [0, 1]). For example, the sample space [0, 1] is uncountable, yet X(ω) = 1 if ω > 0.5 and X(ω) = 0 otherwise is a discrete random variable."
 
 - question: "Why does a continuous random variable assign probability 0 to individual values, and why does this not mean those values are 'impossible'?"
   type: short-answer

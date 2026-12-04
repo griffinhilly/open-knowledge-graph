@@ -1,0 +1,56 @@
+domains/mathematics/probability-and-statistics/normal-distribution-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/normal-distribution-theory.md	mis	8	1	fixed	Bullet 4 correction said a normal model "gives some probability to every real number", contradicting bullet 3 (single points have probability 0, probabilities are areas); changed to "positive probability to every interval of the real line".
+domains/mathematics/probability-and-statistics/normal-distribution-theory.md	old:q:1:explanation	1	1	fixed	Writer flag 13: "The CLT guarantees convergence to normality regardless of the shape of each individual contribution" needs finite variance and no dominant term; added that condition. Option text "inevitably approach" and Explainer "inevitable limit" left (both framed as many small contributions).
+domains/mathematics/probability-and-statistics/point-estimators-properties.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/prediction-intervals-regression-probability-and-statistics.md	how	4	0	ok	"Prediction band barely moves" holds for the h term; on a very small data set the drop in t* also narrows the PI noticeably. Left as is (the sentence frames the effect of h).
+domains/mathematics/probability-and-statistics/prediction-intervals-regression-probability-and-statistics.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/prediction-intervals-regression-probability-and-statistics.md	old:ex	1	1	fixed	Writer flag 8: "Near the center of the data, prediction intervals are roughly twice as wide as confidence intervals" is false; at x̄, h = 1/n so the width ratio is √(n + 1). Replaced. "often substantially so, especially for small samples" noted only (true for absolute width, false for the ratio).
+domains/mathematics/probability-and-statistics/probability-axioms-and-rules.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/probability-axioms-and-rules.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/probability-axioms-and-rules.md	old:core+ex	1	0	ok	Writer flag 17 noted, not fixed: third axiom given as finite additivity for two disjoint events; Kolmogorov's axiom is countable additivity. Simplification, not clearly wrong at this level.
+domains/mathematics/probability-and-statistics/probability-density-functions-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/probability-density-functions-theory.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/probability-mass-functions-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/probability-mass-functions-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/probability-mass-functions-theory.md	old:q:3:question	1	1	fixed	Writer flag 16: grammar "most PMF values is expected" changed to "are expected".
+domains/mathematics/probability-and-statistics/random-variables-definition-types.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/random-variables-definition-types.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/random-variables-definition-types.md	old:q:3:explanation	1	1	fixed	Writer flag 15: example put "flips until the first head" (infinite range) on a single coin flip's tiny sample space, which is impossible. Replaced with a discrete X defined on the uncountable sample space [0, 1].
+domains/mathematics/probability-and-statistics/random-variables-intro.md	how	2	0	ok
+domains/mathematics/probability-and-statistics/random-variables-intro.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/regression-diagnostics.md	how	2	0	ok	"leverage" here is the statistical term, not the banned verb.
+domains/mathematics/probability-and-statistics/regression-diagnostics.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/regression-inference-hypothesis-tests.md	how	5	0	ok	Checked: T = 2.5, t(28, 0.975) = 2.048, CI (0.081, 0.819), F = 6.25.
+domains/mathematics/probability-and-statistics/regression-inference-hypothesis-tests.md	mis	8	0	ok	"several standard errors from zero" is loose (the 5% cutoff is about 2 SE); left.
+domains/mathematics/probability-and-statistics/regression-inference-hypothesis-tests.md	old:ex	1	1	fixed	Writer flag 9: exact normality of β̂₁ listed assumptions without normal errors; changed "uncorrelated errors" to "independent, normally distributed errors".
+domains/mathematics/probability-and-statistics/sampling-distributions-theory.md	how	2	0	ok
+domains/mathematics/probability-and-statistics/sampling-distributions-theory.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/sampling-distributions-theory.md	old:core	1	1	fixed	Writer flag 11: deleted garbled sentence "Does not depend on sample size in the way many misconceive", which contradicts the Explainer (spread and shape depend on n).
+domains/mathematics/probability-and-statistics/standard-error-of-estimators.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/standard-error-of-estimators.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/standard-error-of-estimators.md	old:q:0:question	1	1	fixed	Writer flag 3: "triples their sample size from 100 to 900" is a ninefold increase; stem changed to "increases their sample size ninefold, from 100 to 900". Key (one-third) unchanged.
+domains/mathematics/probability-and-statistics/standard-normal-z-scores-theory.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/standard-normal-z-scores-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/t-distribution-theory.md	how	3	0	ok	Checked: t cutoffs 12.706, 2.571, 2.042.
+domains/mathematics/probability-and-statistics/t-distribution-theory.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/t-distribution-theory.md	old:ex	1	1	fixed	Writer flag 6: t with 1 df is exactly the standard Cauchy, not a limiting case.
+domains/mathematics/probability-and-statistics/t-distribution-theory.md	old:q:3:explanation	1	1	fixed	Writer flag 7: "exact correct distribution ... at any sample size" holds only for a normal population; added that condition in both places.
+domains/mathematics/probability-and-statistics/t-distribution-theory.md	old:q:1:explanation	1	0	ok	Writer flag 7 noted, not fixed: "regardless of whether the population is normal" describes practice (t is used whenever σ is estimated); the same explanation already says normality gives exact t-inference.
+domains/mathematics/probability-and-statistics/type-i-and-type-ii-errors.md	how	3	0	ok
+domains/mathematics/probability-and-statistics/type-i-and-type-ii-errors.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/type-i-and-type-ii-errors.md	old:q:2:answer	1	1	fixed	Writer flag 10: wrong answer key. "Increasing sample size is the only design lever ..." is false: more precise measurement, paired or blocked designs and covariate adjustment also shrink the standard error at fixed n. Key changed true to false; explanation rewritten to match.
+domains/mathematics/probability-and-statistics/type-i-and-type-ii-errors.md	old:q:1:explanation+q:4:answer+q:4:explanation+ex	1	1	fixed	Same "only larger n" overstatement in four places; minimal edits so the file agrees with the corrected Q3 key (with the design fixed, n is the lever; less noisy measurement or pairing also narrows the distributions).
+domains/mathematics/probability-and-statistics/uniform-distribution-theory.md	how	4	0	ok
+domains/mathematics/probability-and-statistics/uniform-distribution-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/uniform-distribution-theory.md	old:q:4:answer	1	1	fixed	Writer flag 14: "transforms them this way" (inverse CDF) is false for many generators; now says by this method or others such as Box-Muller or rejection sampling.
+domains/mathematics/probability-and-statistics/variance-standard-deviation.md	how	5	0	ok	Checked: 91/6 − 49/4 = 35/12; 35/3; 35/6.
+domains/mathematics/probability-and-statistics/variance-standard-deviation.md	mis	8	0	ok
+domains/mathematics/probability-and-statistics/variance-standard-deviation.md	old:q:1:explanation	1	1	fixed	Writer flag 1: claimed √25 = 5 "happens to equal σ_X + σ_Y = 3 + 4"; 3 + 4 = 7. Rewrote to "5, not σ_X + σ_Y = 3 + 4 = 7". Option A text left (it is a distractor).
+domains/mathematics/probability-and-statistics/variance-standard-deviation.md	old:q:4:answer	1	1	fixed	Writer flag 2: average deviation is zero for every distribution with a finite mean, not only symmetric ones.
+domains/mathematics/probability-and-statistics/weak-law-large-numbers.md	how	4	0	ok	Checked: Chebyshev bound 0.25/(n·0.0025) = 100/n.
+domains/mathematics/probability-and-statistics/weak-law-large-numbers.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/weak-law-large-numbers.md	old:q:1:explanation	1	1	fixed	Writer flag 4: "the law of averages" is option C, not option A.
+domains/mathematics/probability-and-statistics/weak-law-large-numbers.md	old:ex	1	1	fixed	Writer flag 5: removed "(that would be the strong law)"; the strong law does not say X̄ₙ equals μ exactly either.
+domains/mathematics/probability-and-statistics/z-test-t-test-means-theory.md	how	5	0	ok	Checked: SE = 1, t(15, 0.975) = 2.131.
+domains/mathematics/probability-and-statistics/z-test-t-test-means-theory.md	mis	6	0	ok
+domains/mathematics/probability-and-statistics/z-test-t-test-means-theory.md	old:ex	1	1	fixed	Writer flag 12: σ/√n comes from Var(X̄) = σ²/n for independent observations, not from the CLT.

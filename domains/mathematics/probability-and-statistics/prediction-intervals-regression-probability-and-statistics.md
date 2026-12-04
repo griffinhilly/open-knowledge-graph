@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 A prediction interval estimates where a new individual observation will fall; a confidence interval estimates the mean response. Prediction intervals are wider because they include both uncertainty in estimating the mean and natural variation around the mean.
 
+## How It's Best Learned
+Fit a line to a small data set and compute both intervals at one x*, using SE_mean² = s²·h and SE_pred² = s²(1 + h). Plot both bands across the range of x. Then picture four times as many points with the same scatter: h falls to about a quarter, so the confidence band roughly halves while the prediction band barely moves.
+
+## Common Misconceptions
+- A 95% confidence interval for the mean response shows where 95% of individual observations at that x will fall. (It locates the mean response μ_Y|x; individual observations scatter around that mean, so covering them takes the wider prediction interval.)
+- With enough data, a prediction interval shrinks to zero width like other intervals. (Its width levels off at a floor set by the error standard deviation σ, because new observations keep scattering around even a perfectly known line.)
+- A prediction interval can be trusted at any x once the model is fit. (Far outside the observed x range it assumes the straight line and constant error variance still hold there; the formula widens with leverage but cannot detect a bend.)
+- A prediction interval is as safe as a confidence interval when the errors are skewed. (The confidence interval rests on averages, which the central limit theorem pulls toward normal; a prediction interval concerns one new observation, so its coverage depends directly on the shape of the error distribution.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ Mathematically, the prediction interval at a given x* is ŷ* ± t* · SE_pred, w
 
 The practical lesson is to match the interval to the question. If you want to know the expected height of all 40-year-old men in a population, use a confidence interval for the mean. If you want to know where one specific 40-year-old man's height will fall, use a prediction interval. Confusing them leads to either false precision (using a confidence interval when you need a prediction interval) or unnecessary alarm (the opposite direction). The confidence interval tells you about the center of a distribution; the prediction interval tells you about the distribution itself.
 
-As x* moves away from x̄ (the center of your data), both interval types widen — leverage h increases the farther you extrapolate. But the prediction interval widens more slowly in relative terms because the "1" dominates when h is small. Near the center of the data, prediction intervals are roughly twice as wide as confidence intervals; far into extrapolation territory, both balloon together. This is why extrapolation with a prediction interval makes caution concrete: you can literally see how much uncertainty you're projecting onto a single future observation.
+As x* moves away from x̄ (the center of your data), both interval types widen — leverage h increases the farther you extrapolate. But the prediction interval widens more slowly in relative terms because the "1" dominates when h is small. At the center of the data, where h = 1/n, prediction intervals are about √(n + 1) times as wide as confidence intervals; far into extrapolation territory, both balloon together. This is why extrapolation with a prediction interval makes caution concrete: you can literally see how much uncertainty you're projecting onto a single future observation.

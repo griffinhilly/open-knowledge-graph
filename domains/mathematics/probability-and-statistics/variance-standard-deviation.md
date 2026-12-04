@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Variance σ²=Var(X)=E[(X−μ)²]=E[X²]−μ² measures spread. Standard deviation σ=√Var(X) is in original units. Var(aX+b)=a²Var(X). For independent variables, Var(X+Y)=Var(X)+Var(Y). Variance characterizes dispersion around the mean.
 
+## How It's Best Learned
+Compute the variance of one fair die both ways: E[(X − 3.5)²] and E[X²] − 3.5² = 91/6 − 49/4 both give 35/12. Then test the rules on the same die. Add 10 to every face and the variance stays 35/12; double every face and it becomes 35/3; add two independent dice and it becomes 35/6.
+
+## Common Misconceptions
+- Standard deviations add for independent variables. (Variances add; the standard deviation of X + Y is √(σ_X² + σ_Y²), so standard deviations of 2 and 3 give about 3.61, not 5.)
+- Adding a constant to every value increases the variance. (A shift moves the mean by the same amount, so every deviation, and the variance, stays the same.)
+- For independent X and Y, Var(X − Y) = Var(X) − Var(Y). (Var(X − Y) = Var(X) + Var(Y), because Var(−Y) = (−1)²Var(Y) = Var(Y).)
+- Variance is in the same units as the data. (It is in squared units, such as dollars squared; the standard deviation returns to the original units.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Variance σ²=Var(X)=E[(X−μ)²]=E[X²]−μ² measures spread. Standard devia
     - "25, summing the variances"
     - "12, taking the geometric mean"
   answer: 2
-  explanation: "For independent random variables, Var(X + Y) = Var(X) + Var(Y) = 9 + 16 = 25. Note that the standard deviation of X + Y is √25 = 5, which happens to equal σ_X + σ_Y = 3 + 4 in this case — but that's a coincidence of this specific example. In general, σ(X+Y) = √(σ_X² + σ_Y²) ≠ σ_X + σ_Y. This is precisely why variance (not standard deviation) is the fundamental object: it has the clean additivity property for independent variables."
+  explanation: "For independent random variables, Var(X + Y) = Var(X) + Var(Y) = 9 + 16 = 25. Note that the standard deviation of X + Y is √25 = 5, not σ_X + σ_Y = 3 + 4 = 7. In general, σ(X+Y) = √(σ_X² + σ_Y²) ≠ σ_X + σ_Y. This is precisely why variance (not standard deviation) is the fundamental object: it has the clean additivity property for independent variables."
 
 - question: "Squaring the deviations before averaging them — rather than taking the average of absolute deviations — means that large deviations from the mean are penalized proportionally more than small ones."
   type: true-false
@@ -57,7 +66,7 @@ Variance σ²=Var(X)=E[(X−μ)²]=E[X²]−μ² measures spread. Standard devia
 
 - question: "Why is variance defined using squared deviations from the mean rather than simply averaging the absolute deviations |X − μ|? What mathematical advantages does squaring provide?"
   type: short-answer
-  answer: "Squaring has two key advantages: (1) it eliminates the sign problem — without squaring, positive and negative deviations would cancel, and the average deviation would be zero for any symmetric distribution. (2) It produces mathematically tractable formulas — squared expressions are differentiable and lead cleanly to the additivity property Var(X+Y) = Var(X)+Var(Y) for independent variables, which absolute values do not satisfy. The mean absolute deviation is a valid measure of spread but loses these properties."
+  answer: "Squaring has two key advantages: (1) it eliminates the sign problem — without squaring, positive and negative deviations would cancel, and the average deviation would be zero for every distribution. (2) It produces mathematically tractable formulas — squared expressions are differentiable and lead cleanly to the additivity property Var(X+Y) = Var(X)+Var(Y) for independent variables, which absolute values do not satisfy. The mean absolute deviation is a valid measure of spread but loses these properties."
   explanation: "A third advantage of squaring is that it naturally emphasizes outliers more than absolute value does, which is often desirable. The tradeoff is that variance is in squared units (dollars² if X is in dollars), requiring the square root to restore interpretability as standard deviation. Mean absolute deviation (MAD) is more robust to outliers and interpretable directly, but it lacks the additivity and differentiability that make variance so useful in probability theory, estimation, and linear algebra."
 ```
 

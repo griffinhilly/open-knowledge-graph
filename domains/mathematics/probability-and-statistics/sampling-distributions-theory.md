@@ -17,7 +17,16 @@ status: validated
 # Sampling Distributions of Statistics
 
 ## Core Idea
-A sampling distribution is the probability distribution of a sample statistic (mean, proportion, variance) computed from repeated random samples. It describes how statistics vary from sample to sample—crucial for inference. Does not depend on sample size in the way many misconceive.
+A sampling distribution is the probability distribution of a sample statistic (mean, proportion, variance) computed from repeated random samples. It describes how statistics vary from sample to sample—crucial for inference.
+
+## How It's Best Learned
+Run a simulation from a skewed population: draw 1,000 samples of size 5 and 1,000 samples of size 50, compute each sample's mean, and plot a histogram of the means for each size. Place them beside a histogram of the population itself. Compare center, spread and shape, and check each histogram's spread against σ/√n.
+
+## Common Misconceptions
+- The sampling distribution is the spread of the data in my sample. (It is the distribution of a statistic, such as the mean, across all possible samples of the same size; the data in one sample show the population's variability, not the statistic's.)
+- A sampling distribution exists only if many samples are actually drawn. (It is a theoretical distribution fixed by the population and the sampling procedure; one sample gives one draw from it.)
+- Larger samples make the population less variable. (The population standard deviation σ stays the same; what shrinks is the spread of the sample mean, σ/√n.)
+- The sampling distribution of the mean has the same shape as the population. (With small samples it can keep much of the population's skew, but as n grows it moves toward a normal shape, as the central limit theorem describes.)
 
 ## Questions
 

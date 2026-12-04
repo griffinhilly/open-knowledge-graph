@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The weak law of large numbers states that the sample mean converges in probability to the true mean: for any ε > 0, P(|X̄ₙ - μ| > ε) → 0 as n → ∞. This justifies using sample averages to estimate population means.
 
+## How It's Best Learned
+Simulate fair coin flips and plot the running proportion of heads against n for several separate runs. Fix a margin, ε = 0.05, and estimate P(|X̄ₙ − 0.5| > 0.05) at n = 10, 100 and 1,000 by repeating runs. Compare the estimates with the Chebyshev bound 0.25/(nε²) = 100/n, which says nothing until n passes 100 but still falls to zero.
+
+## Common Misconceptions
+- After a run of heads, tails becomes more likely so the average can catch up. (The flips are independent; the average settles because new flips dilute an early excess, not because later flips make up for it.)
+- The law says the sample mean will eventually equal μ exactly. (It says the probability of missing μ by more than any fixed ε goes to zero; X̄ₙ does not have to hit μ at any n.)
+- The number of heads gets close to exactly half the number of flips. (The proportion of heads approaches 1/2, but the typical gap between the count of heads and n/2 grows, on the order of √n.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ The weak law of large numbers states that the sample mean converges in probabili
     - "The law of averages ensures extreme values become rarer in larger samples"
     - "Larger samples include a greater fraction of the population, making the sample more representative"
   answer: 1
-  explanation: "The variance of X̄ₙ = (X₁ + ⋯ + Xₙ)/n is Var(X̄ₙ) = σ²/n, which follows from independence and the scaling of variance. As n increases, σ²/n → 0, meaning the distribution of X̄ₙ becomes increasingly concentrated around μ. By Chebyshev's inequality, P(|X̄ₙ − μ| > ε) ≤ σ²/(nε²) → 0. This is the precise mechanism: random fluctuations cancel out via variance reduction. Option A ('the law of averages') is a common misconception suggesting that extreme values are 'due' to be compensated — but past observations don't influence future ones."
+  explanation: "The variance of X̄ₙ = (X₁ + ⋯ + Xₙ)/n is Var(X̄ₙ) = σ²/n, which follows from independence and the scaling of variance. As n increases, σ²/n → 0, meaning the distribution of X̄ₙ becomes increasingly concentrated around μ. By Chebyshev's inequality, P(|X̄ₙ − μ| > ε) ≤ σ²/(nε²) → 0. This is the precise mechanism: random fluctuations cancel out via variance reduction. Option C ('the law of averages') is a common misconception suggesting that extreme values are 'due' to be compensated — but past observations don't influence future ones."
 
 - question: "The weak law of large numbers applies for any fixed margin of error ε > 0, no matter how small, as long as the sample size is large enough."
   type: true-false
@@ -66,7 +74,7 @@ The weak law of large numbers states that the sample mean converges in probabili
 
 From your study of expected value, you know that E[X] = μ is the long-run average of a random variable — the center of mass of the distribution. But expected value is a theoretical quantity, computed from a probability model. In practice, you have data: a finite sample of observations X₁, X₂, …, Xₙ drawn from that distribution. The **sample mean** X̄ₙ = (X₁ + X₂ + … + Xₙ)/n is what you can actually compute. The weak law of large numbers is the theorem that says these two quantities — the theoretical mean and the sample mean — converge to each other as the sample grows.
 
-The precise statement uses a concept called **convergence in probability**. It does not say that X̄ₙ will equal μ exactly after enough observations (that would be the strong law). It says that for any tolerance ε > 0, no matter how small, the probability that X̄ₙ differs from μ by more than ε shrinks to zero as n grows. In symbols: P(|X̄ₙ - μ| > ε) → 0 as n → ∞. Think of it this way — fix a margin of error, say ε = 0.01. The WLLN guarantees that with enough observations, you can make the chance of being outside that margin as small as you like.
+The precise statement uses a concept called **convergence in probability**. It does not say that X̄ₙ will equal μ exactly after enough observations. It says that for any tolerance ε > 0, no matter how small, the probability that X̄ₙ differs from μ by more than ε shrinks to zero as n grows. In symbols: P(|X̄ₙ - μ| > ε) → 0 as n → ∞. Think of it this way — fix a margin of error, say ε = 0.01. The WLLN guarantees that with enough observations, you can make the chance of being outside that margin as small as you like.
 
 The intuition behind why this works comes from variance. Each observation Xᵢ has variance σ². Since the Xᵢ are independent, the variance of X̄ₙ is σ²/n — it shrinks as n grows. By Chebyshev's inequality (which you can derive directly from the definition of expected value), P(|X̄ₙ - μ| > ε) ≤ σ²/(nε²). The right side goes to zero as n → ∞ for any fixed ε. Averaging reduces noise: random fluctuations in individual observations tend to cancel out, and the cancellations become more reliable with more data.
 

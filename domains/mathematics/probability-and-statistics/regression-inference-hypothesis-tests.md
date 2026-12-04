@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Test H₀:β₁=0 using T=(β₁−0)/SE(β₁) with n−2 df. Confidence interval for β₁: β₁±t_{n-2,α/2}·SE(β₁). F-test for overall model. Prediction intervals widen with distance from X̄ and with increased residual variation.
 
+## How It's Best Learned
+Work one regression output line by line. With β̂₁ = 0.45, SE = 0.18 and n = 30, compute T = 2.5 on 28 degrees of freedom and the 95% interval 0.45 ± 2.05 × 0.18, about (0.08, 0.82). Confirm that the interval excludes zero, matching p < 0.05, and that the F-statistic for the model equals T² = 6.25.
+
+## Common Misconceptions
+- A p-value of 0.02 means a 2% chance that β₁ = 0. (It is the probability of a t-statistic at least this extreme if β₁ = 0; it is not the probability that the null hypothesis is true.)
+- A significant slope means X has a strong effect on Y. (Significance says the estimate is several standard errors from zero; with large n a tiny slope can be significant, and the test says nothing about causation.)
+- Failing to reject H₀: β₁ = 0 shows that X and Y are unrelated. (It means the data cannot rule out a zero slope; the relationship may be weak, nonlinear, or too small for this sample to detect.)
+- The slope test uses n − 1 degrees of freedom, like a one-sample t-test. (Simple regression estimates two parameters, the intercept and the slope, so the residual standard error and the test use n − 2.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Test H₀:β₁=0 using T=(β₁−0)/SE(β₁) with n−2 df. Confidence interv
 
 ## Explainer
 
-From simple linear regression you know how to compute β̂₁ — the OLS estimate of the slope — from a sample of n observations. But β̂₁ is a statistic, not a parameter. Every new sample would give a slightly different slope. The central insight of regression inference is that β̂₁ has its own **sampling distribution**: under standard assumptions (linearity, constant variance, uncorrelated errors), β̂₁ is normally distributed with mean equal to the true population slope β₁ and standard error SE(β̂₁) = s / √(Σ(xᵢ − x̄)²), where s is the residual standard error. We cannot observe β₁ directly, but we can reason probabilistically about where it lies.
+From simple linear regression you know how to compute β̂₁ — the OLS estimate of the slope — from a sample of n observations. But β̂₁ is a statistic, not a parameter. Every new sample would give a slightly different slope. The central insight of regression inference is that β̂₁ has its own **sampling distribution**: under standard assumptions (linearity, constant variance, independent and normally distributed errors), β̂₁ is normally distributed with mean equal to the true population slope β₁ and standard error SE(β̂₁) = s / √(Σ(xᵢ − x̄)²), where s is the residual standard error. We cannot observe β₁ directly, but we can reason probabilistically about where it lies.
 
 The most common question is whether the predictor matters at all — does X have a linear relationship with Y in the population? This is formalized as H₀: β₁ = 0. The **t-statistic** T = β̂₁ / SE(β̂₁) measures how many standard errors the estimate is from zero. Under H₀, T follows a t-distribution with n − 2 degrees of freedom (we lose two for estimating β₀ and β₁). A large |T| means the slope is far from zero relative to its sampling uncertainty, giving evidence against H₀. The p-value is the probability of observing a t-statistic at least as extreme, assuming H₀ is true. If p < α, we reject H₀ and conclude that X is a statistically significant linear predictor of Y.
 

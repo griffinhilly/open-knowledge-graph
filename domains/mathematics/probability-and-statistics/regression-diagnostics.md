@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Residuals (yᵢ - ŷᵢ) show departures from the fitted model. Diagnostic plots include: residuals vs. fitted (linearity, homoscedasticity), Q-Q plots (normality), scale-location (variance), and residuals vs. leverage (influential points). Influential observations and outliers require investigation.
 
+## How It's Best Learned
+Simulate data where you know what is wrong, then fit a straight line to each set: one with a curved relationship, one whose spread grows with x, and one with a single far-out point. Make the residuals-vs-fitted, Q-Q, scale-location and residuals-vs-leverage plots for each and match each pattern to the flaw you built in. Then read the same plots for a real data set.
+
+## Common Misconceptions
+- A high R² means the model's assumptions hold. (R² measures the share of variation explained; a curved relationship can give a high R² while the residual plot shows a clear bend.)
+- The response Y itself has to be normally distributed. (The normality assumption is about the errors around the line; Y can be skewed or have several peaks because x varies.)
+- Any high-leverage point should be removed. (Leverage is potential influence; a high-leverage point that follows the trend has a small residual and little effect on the estimates, so investigate before removing anything.)
+- Non-normal residuals mean the coefficient estimates are biased. (OLS estimates stay unbiased as long as the errors have mean zero given the predictors; non-normality mainly affects p-values and intervals, especially in small samples.)
+
 ## Questions
 
 ```yaml

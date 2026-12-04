@@ -23,10 +23,18 @@ status: validated
 ## Core Idea
 The standard error is the standard deviation of an estimator's sampling distribution. It quantifies the variability of estimates across samples. For the sample mean from N(μ,σ²): SE = σ/√n. Smaller SE indicates more precise estimation.
 
+## How It's Best Learned
+Compute standard errors for a few concrete cases. For a mean with σ = 20, n = 25, 100 and 400 give SE = 4, 2 and 1, so each fourfold increase in n halves the SE. For a proportion with p = 0.5 and n = 100, SE = √(0.25/100) = 0.05. Then compare one sample's standard deviation with its standard error to see which one shrinks as n grows.
+
+## Common Misconceptions
+- Standard error and standard deviation are two names for the same thing. (The standard deviation describes how individual observations vary; the standard error describes how an estimate such as x̄ varies across samples, and for the mean it equals σ/√n.)
+- Doubling the sample size halves the standard error. (SE falls with √n, so halving it takes four times as many observations; doubling n divides the SE by about 1.41.)
+- A small standard error means the estimate is close to the true value. (SE measures spread around the estimator's own average; a biased estimator can have a small SE and still miss the target.)
+
 ## Questions
 
 ```yaml
-- question: "A researcher triples their sample size from 100 to 900. What happens to the standard error of the sample mean?"
+- question: "A researcher increases their sample size ninefold, from 100 to 900. What happens to the standard error of the sample mean?"
   type: multiple-choice
   options:
     - "It triples — SE grows with sample size"

@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 T(k) has heavier tails than N(0,1) and is used when population SD is unknown. Arises when replacing σ with sample s. As k→∞, T(k)→N(0,1). More conservative than z-test, reflecting additional uncertainty from estimating σ.
 
+## How It's Best Learned
+Plot the t density for 1, 5 and 30 degrees of freedom over N(0, 1) and compare the tails. Tabulate the 97.5th-percentile critical values: about 12.71, 2.57 and 2.04, against 1.96 for the normal. Then simulate (X̄ − μ)/(s/√n) from many normal samples of size 5 and compare its histogram with the same ratio computed using the true σ.
+
+## Common Misconceptions
+- The t-distribution is used because the sample is small. (It is used because σ is replaced by the estimate s; sample size sets the degrees of freedom, and for large n the t and normal curves nearly coincide.)
+- The degrees of freedom equal the sample size. (For a one-sample mean, k = n − 1, because s is built from deviations around x̄ that must sum to zero.)
+- The t-distribution is shifted or skewed compared with the normal. (It is symmetric about 0 like N(0, 1); the difference is its heavier tails.)
+- Beyond 30 degrees of freedom the t-distribution is exactly normal. (It approaches N(0, 1) as k grows but differs at every finite k; at 30 degrees of freedom the 97.5th percentile is about 2.04, not 1.96.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ T(k) has heavier tails than N(0,1) and is used when population SD is unknown. Ar
 - question: "When the sample size is large enough, the t-distribution becomes indistinguishable from the standard normal, so there is no practical reason to use t over z for large samples."
   type: true-false
   answer: false
-  explanation: "While T(k) → N(0,1) as k → ∞, and the two are indeed very close for large k, there is a principled reason to prefer t: it is the exact correct distribution when σ is estimated, at any sample size. Using z when σ is unknown underclaims uncertainty, producing slightly anti-conservative (narrow) intervals and slightly liberal hypothesis tests. The t-distribution is not an approximation that happens to converge — it is the exact sampling distribution of the standardized mean when σ is replaced by s."
+  explanation: "While T(k) → N(0,1) as k → ∞, and the two are indeed very close for large k, there is a principled reason to prefer t: it is the exact correct distribution when σ is estimated from a normal population, at any sample size. Using z when σ is unknown underclaims uncertainty, producing slightly anti-conservative (narrow) intervals and slightly liberal hypothesis tests. The t-distribution is not an approximation that happens to converge — it is the exact sampling distribution of the standardized mean when σ is replaced by s and the population is normal."
 
 - question: "Why does replacing the known population standard deviation σ with the sample standard deviation s require switching from the z-distribution to the t-distribution?"
   type: short-answer
@@ -65,6 +74,6 @@ You already know the z-score: if X̄ is a sample mean drawn from a normal popula
 
 When you substitute s for σ, you introduce a second source of randomness. The numerator (X̄ − μ) is still random, but now the denominator (s/√n) is also random — s fluctuates across samples. The t-statistic is a ratio of a normal to a scaled **chi-squared** random variable: formally, T(k) = Z/√(χ²(k)/k) where Z ~ N(0,1) and χ²(k) is independent of Z. The chi-squared distribution in the denominator comes from the fact that (n−1)s²/σ² ~ χ²(n−1). Because you're dividing by something that itself varies, the tails of the resulting distribution are heavier than the standard normal — the occasional small values of the denominator produce large values of the ratio more often than the normal predicts.
 
-The degrees of freedom parameter k controls exactly how heavy those tails are. With k=1 (the Cauchy distribution as a limiting case), the tails are so heavy the mean doesn't even exist. As k increases, the extra uncertainty from estimating σ matters less — after all, with a large sample, s is a very good estimate of σ and its own variability becomes negligible. This is why **T(k) → N(0,1) as k→∞**: when the denominator's randomness vanishes, the t-statistic is indistinguishable from a z-score. In practice, many textbooks treat k > 30 as "close enough to normal," though the exact boundary depends on how conservative you need to be.
+The degrees of freedom parameter k controls exactly how heavy those tails are. With k=1 (exactly the standard Cauchy distribution), the tails are so heavy the mean doesn't even exist. As k increases, the extra uncertainty from estimating σ matters less — after all, with a large sample, s is a very good estimate of σ and its own variability becomes negligible. This is why **T(k) → N(0,1) as k→∞**: when the denominator's randomness vanishes, the t-statistic is indistinguishable from a z-score. In practice, many textbooks treat k > 30 as "close enough to normal," though the exact boundary depends on how conservative you need to be.
 
 The practical consequence is that **t-based inference is always more conservative than z-based inference**: t-critical values are larger than z-critical values for the same confidence level, so t-confidence intervals are wider and t-tests require more extreme statistics to reject the null. This conservatism is appropriate — you are acknowledging that you don't know σ precisely. The t-distribution is not a compromise or an approximation to something better; it is the exact correct distribution for this inferential situation, and the fact that it converges to the normal as n grows confirms that the extra conservatism gracefully disappears as the evidence accumulates.
