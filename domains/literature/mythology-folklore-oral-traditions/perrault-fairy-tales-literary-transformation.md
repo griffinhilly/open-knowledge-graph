@@ -21,7 +21,7 @@ status: draft
 # Perrault's Fairy Tales: Literary Salons and Moral Transformation
 
 ## Core Idea
-Charles Perrault published fairy tales in 17th-century France, deliberately reshaping oral tales for aristocratic salon audiences. Perrault refined language, added explicit morals, and emphasized elegance and civility. His tales differ markedly from oral versions: 'Cinderella' ends happily; 'Red Riding Hood' omits cannibalism. Perrault established the fairy tale as a respectable literary form for educated audiences, transforming rough folk narratives into polished salon literature.
+Charles Perrault published fairy tales in 17th-century France, deliberately reshaping oral tales for aristocratic salon audiences. Perrault refined language, added explicit morals, and emphasized elegance and civility. His tales differ markedly from oral versions: his Cinderella forgives her stepsisters; 'Red Riding Hood' omits cannibalism. Perrault established the fairy tale as a respectable literary form for educated audiences, transforming rough folk narratives into polished salon literature.
 
 ## How It's Best Learned
 Read Perrault's versions alongside oral and Grimm versions of the same tales, noting how Perrault's emphases and morals differ. Research 17th-century French salon culture and how it shaped literary norms.
@@ -40,7 +40,7 @@ Perrault simply recorded oral tales. (Perrault deliberately transformed folk mat
   - He translated them from other languages without altering content
   - He made them more violent and crude to appeal to peasant audiences
   answer: 1
-  explanation: Perrault was not a neutral recorder but an active transformer. He reshhaped rough folk narratives into polished salon literature. He refined the language to meet salon aesthetic standards, added explicit morals, and softened violent or crude elements. His 'Cinderella' has a happy ending arranged by a fairy godmother; oral versions often include darker elements.
+  explanation: Perrault was not a neutral recorder but an active transformer. He reshaped rough folk narratives into polished salon literature. He refined the language to meet salon aesthetic standards, added explicit morals, and softened violent or crude elements. His 'Cinderella' has a happy ending arranged by a fairy godmother; oral versions often include darker elements.
 
 - question: What significant difference appears between Perrault's 'Red Riding Hood' and many oral versions of the same tale?
   type: multiple-choice
@@ -64,7 +64,8 @@ Perrault simply recorded oral tales. (Perrault deliberately transformed folk mat
 
 - question: Explain how Perrault's transformation of fairy tales reflects the values and aesthetic preferences of 17th-century French aristocratic salon culture.
   type: short-answer
-  explanation: 'Salon culture valued refinement, civility, wit, and moral improvement. Perrault''s tales embody these values: language is polished rather than crude, morals are explicit rather than implicit, and narratives emphasize civility and social grace. Cinderella''s virtue is rewarded through elegance and beauty; Red Riding Hood''s disobedience is corrected. The tales become tools for moral instruction and aesthetic refinement. This reflects the salon''s function as a space where aristocratic men and women gathered to display wit, taste, and cultivated sensibility. Perrault elevated fairy tales from crude folk entertainment to respectable salon literature by infusing them with the salon''s own values. His transformation shows how literary forms are shaped by the social contexts and audiences they serve.'
+  answer: "Salon culture prized polish, wit, civility and moral refinement. Perrault's tales reflect this through elegant language, the removal of some crude or shocking elements, and explicit morals in verse at the end of the tales, turning folk material into a display of the taste his aristocratic readers valued."
+  explanation: 'Salon culture valued refinement, civility, wit, and moral improvement. Perrault''s tales embody these values: language is polished rather than crude, morals are explicit rather than implicit, and narratives emphasize civility and social grace. Cinderella''s virtue is rewarded through elegance and beauty; Red Riding Hood''s trust in a stranger is punished. The tales become tools for moral instruction and aesthetic refinement. This reflects the salon''s function as a space where aristocratic men and women gathered to display wit, taste, and cultivated sensibility. Perrault elevated fairy tales from crude folk entertainment to respectable salon literature by infusing them with the salon''s own values. His transformation shows how literary forms are shaped by the social contexts and audiences they serve.'
 ```
 
 ## Explainer

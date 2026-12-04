@@ -70,6 +70,7 @@ All underworld descents follow the Orpheus pattern (seeking a beloved's return).
 
 - question: Explain what an underworld descent narrative reveals about a culture's understanding of death and what it means to cross the boundary between life and death.
   type: short-answer
+  answer: "A descent narrative treats death as a place with its own geography, rulers and rules rather than as simple absence. What the hero must do to get there and back, such as obey a prohibition or pay a price, shows how the culture understands the finality of death and what it values in facing it."
   explanation: 'An underworld descent reveals that death is understood not simply as absence but as a realm with its own geography, governance, and inhabitants. The fact that a living person can descend, encounter the dead, and (sometimes) return suggests death is not an absolute, final boundary but a crossing into another place. The structure of the underworld—who governs it, what trials are present, what rules apply—reveals the culture''s beliefs about death''s nature and justice. The conditions for return reveal what the culture values: a prohibition teaches respect for limits; a price teaches that return has cost; success through cunning teaches that intelligence can overcome death''s barriers. By depicting descent and return, cultures work through anxiety about death at a narrative distance, allowing the living to contemplate the underworld without dying.'
 ```
 

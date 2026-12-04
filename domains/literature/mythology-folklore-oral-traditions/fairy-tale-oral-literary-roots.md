@@ -63,6 +63,7 @@ Grimm and Perrault tales are authentic folk traditions. (Both compilers heavily 
 - question: "Magic and supernatural elements in fairy tales serve to reward virtue and punish vice within the narrative logic."
   type: true-false
   answer: true
+  explanation: "In many fairy tales, magical help and good fortune come to characters who are kind, patient or clever, while cruelty and greed bring magical punishment. Magic is the means by which the story delivers its moral outcome, though not every tale uses it this way."
 
 - question: "Explain the significance of the transition from oral fairy tales to published literary versions. How did this transformation change the tales?"
   type: short-answer
@@ -80,3 +81,9 @@ Oral fairy tales are structured around magic and supernatural reward. Virtue is 
 Literary publication transformed oral tales. Editors standardized structure, emphasized moral lessons, modified content for print audiences, and removed elements considered inappropriate. Modern fairy tales are literary reconstructions, not unmediated folklore.
 
 The distinction matters for analysis. Understanding fairy tales requires recognizing both their folk origins and their literary transformation.
+
+The literary history starts well before the Grimms. In sixteenth-century Venice, Giovan Francesco Straparola included magic tales in his story collection *The Pleasant Nights*. Giambattista Basile's Neapolitan collection, published in the 1630s, contains early literary versions of tales such as Cinderella. Perrault's *Histoires ou contes du temps passé* appeared in 1697. The Grimms' *Children's and Household Tales* followed in 1812 and went through seven editions by 1857. Across those editions Wilhelm Grimm smoothed the style, added moral and Christian touches, and toned down sexual content. In the first edition, Rapunzel's remark that her clothes have grown tight reveals a pregnancy; later editions removed it.
+
+Little Red Riding Hood shows these layers side by side. In French oral versions recorded from the late nineteenth century onward, often called "The Story of Grandmother," the wolf tricks the girl into eating her grandmother's flesh, but she escapes by her own wit. Perrault's version ends with the wolf eating the girl, followed by a verse moral warning young women about smooth-talking "wolves." The Grimms added a huntsman who cuts the wolf open and rescues the girl and her grandmother. Because the oral versions were written down long after Perrault, scholars debate how far they preserve older tradition. Even so, the comparison shows one plot carrying three different lessons.
+
+The traffic also ran the other way. Printed tales circulated in cheap editions and were retold aloud, so some "oral" versions that collectors later recorded already show the influence of print. Tracing a fairy tale means following this back-and-forth rather than searching for one pure original.

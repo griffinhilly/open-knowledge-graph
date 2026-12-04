@@ -42,7 +42,7 @@ Legends are simply embellished history that can be stripped back to uncover fact
   - Legends are longer and more complex than myths
   - Legends never contain supernatural elements, whereas myths routinely do
   answer: 1
-  explanation: Legends maintain what scholars call a 'membrane of plausibility'—they claim historical grounding in real people or events, even as storytellers add magical feats, supernatural interventions, or amplify achievements far beyond evidence. This quasi-historical anchor distinguishes legends from myths, which may or may not claim historical referents.
+  explanation: Legends maintain a kind of 'membrane of plausibility'—they claim historical grounding in real people or events, even as storytellers add magical feats, supernatural interventions, or amplify achievements far beyond evidence. This quasi-historical anchor distinguishes legends from myths, which may or may not claim historical referents.
 
 - question: Why do different cultures often transmit divergent legendary accounts of the same historical event?
   type: multiple-choice
@@ -64,8 +64,9 @@ Legends are simply embellished history that can be stripped back to uncover fact
   answer: false
   explanation: 'Legends frequently incorporate supernatural elements: miraculous births, divine interventions, magical weapons. The distinction between legend and myth is not about the presence or absence of the supernatural, but about the type of narrative claim—legends claim quasi-historical grounding, myths often do not.'
 
-- question: Explain what scholars mean when they say a legend maintains a 'membrane of plausibility' and why this matters for understanding legend as a cultural form.
+- question: Explain what it means to say a legend maintains a 'membrane of plausibility' and why this matters for understanding legend as a cultural form.
   type: short-answer
+  answer: "It means a legend stays close enough to the believable, with a real place, a real person or a known event, that audiences can accept it as something that happened even while it adds marvels. This matters because that claim to truth lets legend tie a community's memory and identity to its figures in a way openly invented stories cannot."
   explanation: 'A ''membrane of plausibility'' refers to the legend''s strategy of remaining just barely credible—it stays within the realm of ''this could have happened'' even as it amplifies, invents, and incorporates impossible elements. This matters because it reveals legend''s social function: legends persuade audiences that extraordinary things happened to real people, anchoring collective memory to extraordinary figures. Unlike myths, which may not claim historical reference, legends ask audiences to believe ''yes, this person was real and this marvelous thing happened.'' That membrane allows the legend to be simultaneously historical claim and marvelous tale, serving both mnemonic and narrative-entertainment functions for cultures that depend on oral transmission.'
 ```
 

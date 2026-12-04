@@ -52,7 +52,7 @@ Sacred time is simply 'ancient times.' (Sacred time transcends historical durati
   - Rituals have no relationship to time
   - Rituals create a different kind of profane time
   answer: 1
-  explanation: Ritual functions to bridge sacred and profane time. When a culture performs a creation myth ritually, the performance temporarily brings sacred time into the present. The eternal mythic time overlaps with the present moment. Ritual thus allows communities to periodic ally reconnect with sacred time and reestablish cosmic order.
+  explanation: Ritual functions to bridge sacred and profane time. When a culture performs a creation myth ritually, the performance temporarily brings sacred time into the present. The eternal mythic time overlaps with the present moment. Ritual thus allows communities to periodically reconnect with sacred time and reestablish cosmic order.
 
 - question: All cultures conceive of time in the same way, with linear progression toward a defined future.
   type: true-false
@@ -66,6 +66,7 @@ Sacred time is simply 'ancient times.' (Sacred time transcends historical durati
 
 - question: Explain how the distinction between cyclical and linear time relates to how different cultures understand history, progress, and renewal.
   type: short-answer
+  answer: "Where time is seen as cyclical, as in Hindu cosmology's repeating ages, history repeats rather than progresses, and renewal comes through periodic destruction and re-creation. Where time is seen as linear, as in Abrahamic traditions, history moves once toward an end, so change has a direction and progress toward a final goal is possible."
   explanation: 'Cultures emphasizing cyclical time (like many Hindu and Indigenous traditions) understand time as eternally recurring: creation and destruction cycle indefinitely; what has been will be again; history does not progress toward an end but repeats. This produces a different ethics: one prepares for recurrence, works within cycles, accepts both destruction and renewal as necessary. Cultures emphasizing linear time (like Abrahamic traditions) understand time as progression toward an endpoint: creation is singular, history moves toward final judgment, progress is possible. This produces different ethics: one works toward a final goal, views change as directional, understands the future as open. Neither is universal; each reflects different cosmological assumptions about the nature of reality and time''s structure.'
 ```
 

@@ -66,6 +66,7 @@ Tricksters are amoral villains. (Tricksters operate within their own value syste
 
 - question: Explain what cultural work Trickster narratives accomplish by depicting boundary-crossing and taboo violation.
   type: short-answer
+  answer: "By showing a figure who breaks taboos and crosses boundaries, trickster tales let a culture examine its rules from a safe distance and ask why they exist. The tales can reinforce the rules when the trickster is punished, and they can also show that rule-breaking sometimes brings something new, such as fire or a useful skill."
   explanation: 'Trickster narratives allow cultures to explore questions about rules, boundaries, and the arbitrariness of social order. By depicting a figure who violates taboos and crosses boundaries, the narrative asks: Why do these rules exist? What happens when they''re broken? Are they necessary or arbitrary? This intellectual and emotional work happens at a safe narrative distance. The culture can contemplate violation without actual transgression. Moreover, trickster narratives often show that taboo-breaking has consequences—the trickster may be punished, or the violation may backfire—which reinforces the rule''s importance. Yet at the same time, trickster tales often show that rule-breaking reveals possibilities hidden by the rules themselves. A culture can thus hold both: rules are necessary, AND rule-breaking is potentially creative. This allows the culture to maintain order while acknowledging that order is human construction, not absolute necessity.'
 ```
 

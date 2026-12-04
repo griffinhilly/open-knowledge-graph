@@ -52,7 +52,7 @@ The quest succeeds when the hero obtains the object. (Many quests' real transfor
   - It means the object was worthless from the beginning
   - The hero has been deceived and the narrative is ending badly
   answer: 1
-  explanation: When a quest's payoff is disappointing—the Holy Grail brings no miraculous reward, the treasure is less valuable than imagined, the person sought is unavailable—the narrative suggests that the true transformation and value lay in the journey itself. The hero has changed through the seeking; that change is the real achievement, not the object.
+  explanation: When a quest's payoff is disappointing—the treasure is less valuable than imagined, the person sought is unavailable—the narrative suggests that the true transformation and value lay in the journey itself. The hero has changed through the seeking; that change is the real achievement, not the object.
 
 - question: All quest narratives follow an identical structure of hero, object sought, obstacles overcome, and successful attainment.
   type: true-false
@@ -66,12 +66,13 @@ The quest succeeds when the hero obtains the object. (Many quests' real transfor
 
 - question: Explain how the structure of a quest narrative can reveal that what the hero actually seeks is different from what they initially believe they're seeking.
   type: short-answer
+  answer: "The obstacles, companions and choices along the way change how the hero understands their own desire, so the goal named at the start often proves not to be what they need. By the time the hero reaches the object, it may matter less than what they learned or became while seeking it."
   explanation: 'A quest is often structured so that the obstacles the hero encounters and the companions met transform the hero''s understanding of their own desire. A knight seeking military glory may, through the quest, discover he seeks wisdom or peace. A seeker pursuing a magical object may discover what they really seek is self-knowledge. The obstacles are not merely impediments but teachers. When the hero finally encounters the object, they may realize it no longer matters, or that they''ve already found what they truly sought in the seeking itself. This structure reveals a psychological insight: what we think we seek and what we actually need are often different. The quest narrative structures a journey of realization about the self.'
 ```
 
 ## Explainer
 
-Quest narratives are among the oldest and most fundamental narrative structures in literature. From ancient epics like the Odyssey and the Quest for the Holy Grail to modern fantasy and adventure stories, quest narratives organize stories around a hero's pursuit of a specific goal or object across a sequence of obstacles and encounters. The structure is simple but endlessly variable and profound.
+Quest narratives are among the oldest and most fundamental narrative structures in literature. From ancient epics like the Odyssey and medieval romances like the Quest for the Holy Grail to modern fantasy and adventure stories, quest narratives organize stories around a hero's pursuit of a specific goal or object across a sequence of obstacles and encounters. The structure is simple but endlessly variable and profound.
 
 At its most basic, a quest narrative has a few essential elements: a hero with a desire or need, a specific object or goal to be achieved, a world full of obstacles, and a trajectory toward some resolution (success, failure, or transformation). But this simple structure can be elaborated in infinite ways, and the meaning of the quest shifts dramatically based on how these elements are configured.
 

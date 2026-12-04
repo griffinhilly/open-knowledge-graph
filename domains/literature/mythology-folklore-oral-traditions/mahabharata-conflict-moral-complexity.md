@@ -64,6 +64,7 @@ The Mahabharata is a straightforward war narrative. (The war is the frame; the e
 
 - question: Explain the concept of dharma in the Mahabharata and why the epic's central situation makes dharmic action impossible.
   type: short-answer
+  answer: "Dharma is duty or right order, and its demands differ by a person's role, station and circumstances. In the Mahabharata these duties collide: as a warrior Arjuna must fight, but as a kinsman he should not kill his cousins and elders, so any choice he makes breaks some dharmic obligation."
   explanation: Dharma is duty or righteous order—it is specific to one's station (varna), age, and circumstances. Different dharmas sometimes align, but in the Mahabharata's core situation they collide. Arjuna's dharma as a warrior (kshatriya) calls him to fight; his dharma as a relative calls him to protect family; his dharma as a subject calls him to support legitimate claims to the throne. Because all sides have legitimate dharmic claims and the conflict pits these claims against each other, Arjuna cannot satisfy all of them. He must choose which dharma to prioritize, and that choice means violating other dharmic duties. The epic's insight is that complex social realities can make simultaneous adherence to all dharmic duties structurally impossible.
 ```
 

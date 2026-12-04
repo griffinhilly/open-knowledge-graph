@@ -64,6 +64,7 @@ Myths are simply false stories or pre-scientific superstitions. (Actually, mythi
 
 - question: Explain how myths function as tools for justifying social hierarchies and transmitting values, and give an example of how a mythic narrative might serve this function.
   type: short-answer
+  answer: "Myths present a social arrangement as part of how the world was made, so it seems natural or divinely ordained rather than chosen by people. For example, the Rigvedic hymn of Purusha describes the four social classes (varnas) emerging from different parts of a primordial cosmic being, which presents social rank as built into creation."
   explanation: 'Myths establish certain social arrangements as natural, inevitable, or divinely ordained. They do this by embedding social relationships into cosmic narrative. For example, myths about gender often naturalize gender hierarchies: a creation myth in which women are created from men''s bodies (or secondary to men''s creation) encodes a subordination that appears cosmological rather than cultural. Or myths about caste systems in Hindu mythology embed social hierarchy into the cosmic body: different castes are said to have originated from different parts of the divine body, making hierarchy seem like natural order rather than human invention. The power of myth for value-transmission is that it makes chosen arrangements feel inevitable—''this is how the world is''—rather than contingent or chosen.'
 ```
 

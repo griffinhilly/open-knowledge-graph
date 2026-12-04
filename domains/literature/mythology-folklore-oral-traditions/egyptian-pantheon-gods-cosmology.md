@@ -64,7 +64,7 @@ Egyptian gods are completely alien to modern thought. (While culturally specific
 
 - question: "Explain how Egyptian polytheism—despite having many gods—structures a coherent cosmology."
   type: short-answer
-  answer: "Each god embodies a specific cosmic function or natural force systematically. Horus embodies kingship; Thoth embodies wisdom; Sekhmet embodies wrath; Osiris embodies renewal. Their relationships reflect cosmic order. The pantheon is not arbitrary but a systematic theology mapping natural forces and social functions onto divine figures. This systematicity is why Egyptian theology influenced later monotheistic conceptions."
+  answer: "Each god embodies a specific cosmic function or natural force systematically. Horus embodies kingship; Thoth embodies wisdom; Sekhmet embodies wrath; Osiris embodies renewal. Their relationships reflect cosmic order. The pantheon is not arbitrary but a systematic theology mapping natural forces and social functions onto divine figures."
   explanation: "Sophisticated theology is not compromised by polytheism if gods are systematically organized by function and relationship."
 ```
 
@@ -73,4 +73,12 @@ Egyptian gods are completely alien to modern thought. (While culturally specific
 
 The Egyptian pantheon is a systematically organized theology, not random mythology. Each god embodies a specific cosmic function or natural force: Horus embodies kingship; Thoth embodies wisdom and writing; Sekhmet embodies divine wrath and healing. The fundamental cosmic tension is between maat (order) and isfet (chaos), with gods working to maintain order.
 
-The pharaoh's status as a god is crucial: it establishes the pharaoh's functional role in maintaining cosmic order. The pharaoh is not personally divine but divinely positioned—responsible for sustaining maat through ritual and governance. This integrates political authority with cosmic responsibility.
+The pharaoh's status as a god establishes the pharaoh's functional role in maintaining cosmic order. Egyptologists debate how far the king himself was seen as divine; many distinguish the divine office of kingship from the human who held it. Either way, the pharaoh was responsible for sustaining maat through ritual and governance. This integrates political authority with cosmic responsibility.
+
+Egyptian theology never settled into one fixed system. Major cult centers told different creation accounts. At Heliopolis, the creator Atum produced the first divine pair, and from them came the Ennead, a family of nine gods. At Memphis, Ptah created the world by conceiving it in his heart and speaking it with his tongue. At Hermopolis, creation began with the Ogdoad, eight deities who personified the formless state before creation, such as darkness and the watery abyss. These accounts seem to have existed side by side rather than as rivals. Gods could also merge: as Thebes rose to power, its god Amun was joined with the sun god as Amun-Ra.
+
+The contest between maat and isfet played out as a repeating cycle. Each day the sun god crossed the sky, and each night he traveled through the underworld, the Duat, where the serpent Apophis tried to stop him. His rebirth at dawn renewed creation. Order was never won once and for all; it had to be restored again and again.
+
+The Osiris myth ties this cosmology to kingship. Set murders his brother Osiris, Isis restores him, and Osiris becomes ruler of the dead, while his son Horus defeats Set and takes the throne. The living king was identified with Horus and the dead king with Osiris, so each royal succession repeated the myth. Temple reliefs show the king offering a small figure of the goddess Maat to the other gods, a picture of his duty to give order back to them.
+
+When you meet an unfamiliar deity, three questions help place it: what force or principle does it embody, which city honored it most, and how is it linked to the king?

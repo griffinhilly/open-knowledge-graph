@@ -65,6 +65,7 @@ Myth's primary function is to explain natural phenomena. (Pre-scientific explana
 
 - question: Choose a well-known myth and explain how it operates simultaneously on cosmological, social, and psychological levels.
   type: short-answer
+  answer: "In the Prometheus myth, the theft of fire marks the boundary between gods and humans (cosmological), sets out human dependence on and defiance of divine power (social), and works through the desire for knowledge against the fear of punishment (psychological). One story does all three kinds of work at once."
   explanation: 'Consider the myth of Prometheus stealing fire for humans. Cosmologically, it establishes the relationship between divine order and human transgression—the stealing of fire marks a boundary between divine and human realms. Socially, it justifies hierarchy (gods control knowledge and power; humans are subordinate) while also justifying human aspiration and rebellion against oppressive limits. Psychologically, it processes the human desire for knowledge and autonomy against the fear of punishment and loss. The same myth encodes a cosmology, a social arrangement, and psychological conflict. Different audiences may emphasize different layers: ancient Greeks might foreground the cosmological boundary, while modern readers might emphasize psychological or social critique. This multivalence is what makes myths endure.'
 ```
 

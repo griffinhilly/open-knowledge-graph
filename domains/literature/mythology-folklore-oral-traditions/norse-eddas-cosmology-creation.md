@@ -65,6 +65,7 @@ Norse gods are creators and maintain stable order. (The Aesir are themselves cre
 
 - question: Explain how Norse cosmology differs fundamentally from cosmologies that present the gods as eternal maintainers of cosmic order.
   type: short-answer
+  answer: "In Norse cosmology the gods are themselves born from earlier primordial forces and hold order together only by constant effort against giants and chaos. They know through prophecy that Ragnarok will kill many of them and destroy their world, so the myths stress courage in a losing struggle rather than the security of an eternal divine order."
   explanation: Norse cosmology presents cosmic order as inherently unstable and destined to fail. The Aesir are not divine architects maintaining a perfect cosmos but struggling warriors holding back entropy. They know, from prophecy, that Ragnarok will come—the cosmos will burn, the stars will vanish, the earth will sink into the sea, and the gods themselves will be destroyed. This creates a fundamentally different tone and philosophy. Rather than asking 'how does the divine maintain eternal order?' Norse mythology asks 'how do we struggle and find meaning knowing destruction is inevitable?' This reflects a cultural worldview shaped by harsh climates, unpredictable natural forces, and the precariousness of settlement in Scandinavia—a view where survival requires constant struggle against forces that ultimately cannot be defeated.
 ```
 

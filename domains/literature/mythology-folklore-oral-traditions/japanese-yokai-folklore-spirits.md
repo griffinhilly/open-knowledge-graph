@@ -64,6 +64,7 @@ Yokai are demons or evil spirits. (While some yokai are dangerous, others are be
 
 - question: Explain why stories about humans accidentally entering yokai domains serve as a narrative exploration of boundary crossing in Japanese folklore.
   type: short-answer
+  answer: "These stories place a human on the far side of a boundary without the human knowing it, so the moment of discovery shows how thin the line between the human world and the yokai world is. The accidental crossing dramatizes the yokai principle that categories people treat as fixed are permeable."
   explanation: 'These stories dramatize what yokai fundamentally embody: the porousness of boundaries that humans assume are fixed. When a human unknowingly enters a yokai space (a forest that exists in two places, a shop that vanishes, a meeting that lasts centuries in one night), the narrative makes visible the yokai principle that the supernatural coexists with the human world, separated only by perception or circumstance. The transgression—the unintended crossing—shows boundaries as accident-prone rather than absolute, raising questions about what separates the safe human world from the unpredictable yokai realm.'
 ```
 
