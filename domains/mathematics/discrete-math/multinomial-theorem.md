@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The multinomial theorem generalizes the binomial theorem to (x₁ + x₂ + ⋯ + xₖ)^n. Multinomial coefficients n!/(n₁!n₂!⋯nₖ!) count the ways to partition n items into k labeled groups of specified sizes.
 
+## How It's Best Learned
+Expand (x + y + z)² by listing all 9 ordered products, one variable picked from each factor, then group equal terms: xy and yx combine to give the coefficient 2 = 2!/(1!1!0!). Next count the anagrams of BANANA as 6!/(3!2!1!) = 60. Link the two by reading each anagram as a record of which factor supplied which variable.
+
+## Common Misconceptions
+- The formula n!/(n₁!n₂!⋯nₖ!) also counts splits into groups that have no names. (It counts labeled groups. Splitting 4 people into Team A and Team B of 2 each gives 4!/(2!2!) = 6 ways, but splitting them into two unnamed pairs gives 6/2! = 3, because swapping the pair labels gives the same split.)
+- The expansion of (x₁ + ⋯ + xₖ)ⁿ has kⁿ terms. (kⁿ is the sum of the coefficients, found by setting every xᵢ = 1. The number of distinct terms is the number of exponent tuples that sum to n, which is C(n + k − 1, k − 1); (x + y + z)² has 6 terms, not 9.)
+- In (2x + y + z)³ the coefficient of x²y is the multinomial coefficient 3!/(2!1!0!) = 3. (The multinomial coefficient multiplies the whole product (2x)²y, so the coefficient of x²y is 3 · 2² = 12.)
+
 ## Questions
 
 ```yaml
@@ -68,8 +76,8 @@ The multinomial theorem generalizes the binomial theorem to (x₁ + x₂ + ⋯ +
 
 You already know the **binomial theorem**: (x + y)^n = Σ C(n,k) xᵏ yⁿ⁻ᵏ, where C(n,k) = n!/(k!(n−k)!). The coefficient C(n,k) counts the number of ways to choose k of the n factors to contribute an x, while the remaining n−k factors contribute a y. The multinomial theorem is the same idea with more than two choices.
 
-When you expand (x + y + z)^3, you are choosing — for each of the 3 factors — whether to pick x, y, or z. A term like x²yz¹ arises when exactly 2 factors contribute x, 1 contributes y, and 0 contribute z — wait, let's say the exponents are n₁ = 2, n₂ = 0, n₃ = 1 to be precise. The **multinomial coefficient** n!/(n₁!n₂!...nₖ!) counts the number of ways to assign roles to the n factors: it equals the number of ways to arrange n objects where n₁ are of type 1, n₂ of type 2, and so on. This is the same formula you use to count anagrams: the word MISSISSIPPI has 11 letters with 1 M, 4 I's, 4 S's, and 2 P's, so there are 11!/(1!4!4!2!) = 34,650 distinct arrangements.
+When you expand (x + y + z)^3, you are choosing — for each of the 3 factors — whether to pick x, y, or z. A term like x²y arises when exactly 2 factors contribute x, 1 contributes y, and 0 contribute z, so the exponents are n₁ = 2, n₂ = 1, n₃ = 0. The **multinomial coefficient** n!/(n₁!n₂!...nₖ!) counts the number of ways to assign roles to the n factors: it equals the number of ways to arrange n objects where n₁ are of type 1, n₂ of type 2, and so on. This is the same formula you use to count anagrams: the word MISSISSIPPI has 11 letters with 1 M, 4 I's, 4 S's, and 2 P's, so there are 11!/(1!4!4!2!) = 34,650 distinct arrangements.
 
 The full **multinomial theorem** states: (x₁ + x₂ + ⋯ + xₖ)^n = Σ [n!/(n₁!n₂!⋯nₖ!)] x₁^n₁ x₂^n₂ ⋯ xₖ^nₖ, where the sum runs over all tuples (n₁, n₂, ..., nₖ) of non-negative integers with n₁ + n₂ + ⋯ + nₖ = n. This is a direct extension of the binomial case with k = 2. As a check: setting x₁ = x₂ = ⋯ = xₖ = 1, the left side becomes kⁿ and the right side sums all multinomial coefficients — this gives a useful identity.
 
-Multinomial coefficients appear throughout combinatorics wherever you distribute n objects into labeled categories. They generalize the binomial coefficient's "n choose k" to "n divided into k groups of sizes n₁, n₂, ..., nₖ." Notice that C(n, k) is a special case: n!/(k!(n−k)!) is exactly the multinomial coefficient for k = 2 with group sizes k and n−k. When you proceed to the inclusion-exclusion principle, multinomial coefficients will appear again — the principle repeatedly counts and subtracts arrangements of items distributed across overlapping sets, which is precisely what multinomial coefficients measure.
+Multinomial coefficients appear throughout combinatorics wherever you distribute n objects into labeled categories. They generalize the binomial coefficient's "n choose k" to "n divided into k groups of sizes n₁, n₂, ..., nₖ." Notice that C(n, k) is a special case: n!/(k!(n−k)!) is exactly the multinomial coefficient for k = 2 with group sizes k and n−k.

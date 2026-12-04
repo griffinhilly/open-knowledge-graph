@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 A planar graph can be drawn on a plane without edge crossings. For any connected planar graph: V - E + F = 2 (Euler's formula, where V is vertices, E is edges, F is faces). Kuratowski's theorem: a graph is planar if and only if it contains no K₅ or K₃,₃ subdivisions.
 
+## How It's Best Learned
+Draw small connected planar graphs (a path on 3 vertices, a triangle, a square with a diagonal, K₄ with one vertex inside a triangle) and tabulate V, E and F for each, counting the outer face. Rebuild one drawing edge by edge from a spanning tree and watch V − E + F stay at 2. End by testing K₅ against E ≤ 3V − 6 and K₃,₃ against E ≤ 2V − 4.
+
+## Common Misconceptions
+- A graph that satisfies E ≤ 3V − 6 is planar. (The inequality is a necessary condition only. K₃,₃ has 9 ≤ 12 and is still non-planar.)
+- V − E + F = 2 holds for every planar graph. (It needs the graph to be connected. A planar graph with C components satisfies V − E + F = 1 + C.)
+- Kuratowski's theorem says every non-planar graph contains K₅ or K₃,₃ as a subgraph. (It guarantees a subdivision of one of them, in which edges may be replaced by paths through extra vertices.)
+
 ## Questions
 
 ```yaml

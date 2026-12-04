@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A partially ordered set (poset) is a set with a partial order relation that is reflexive, antisymmetric, and transitive. Hasse diagrams visually represent posets by showing covering relations, making it easy to see the structure of partial orders and identify maximal/minimal elements.
 
+## How It's Best Learned
+Draw the Hasse diagram of the divisors of 12 under divisibility: 1 at the bottom, 2 and 3 above it, 4 and 6 on the next level, 12 on top. List every pair related by divisibility and check that each one follows an upward path. Then draw the subsets of {a, b, c} under ⊆, which form a cube, and mark the incomparable pairs.
+
+## Common Misconceptions
+- A Hasse diagram should draw an edge for every related pair. (It draws only covering pairs. In the divisors of 12, the edge from 1 to 4 is left out because 2 lies between them.)
+- An element drawn higher is greater than every element drawn lower. (Order holds only along upward paths. In the divisors of 12, 3 sits below 4, yet 3 does not divide 4.)
+- A maximal element and a maximum element are the same thing. (A maximal element has nothing above it; a maximum is above every element. The poset {2, 3} under divisibility has two maximal elements and no maximum.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ A partially ordered set (poset) is a set with a partial order relation that is r
   answer: true
   explanation: "Covering relation is exactly what a Hasse diagram encodes. We say b covers a (written a ⋖ b) if a < b and there is no c with a < c < b. The diagram draws exactly these direct connections and nothing else. This is why the diagram is compact and readable: all transitive relationships are implicit, not drawn explicitly."
 
-- question: "Most finite poset should have at least one maximum element — an element that is greater than or equal to most others."
+- question: "Every finite poset has at least one maximum element — an element that is greater than or equal to all others."
   type: true-false
   answer: false
   explanation: "A finite poset is guaranteed to have at least one *maximal* element (by finiteness), but not necessarily a *maximum* element. Consider the poset {a, b} where a and b are incomparable — neither divides the other, for instance. Both a and b are maximal (nothing is above either), but neither is a maximum because they cannot be compared. A maximum exists only when there is a single element that sits above every other element in the poset."
@@ -70,4 +78,4 @@ A **Hasse diagram** is the standard tool for drawing posets. The key idea is to 
 
 To read a Hasse diagram: a **minimal element** has nothing below it; a **maximal element** has nothing above it. A **minimum** (or **least**) element is below everything else — it exists only if there's a unique minimal element. A **maximum** (or **greatest**) element sits above everything. In the divisibility poset on {1, 2, 3, 6}: 1 is the minimum, 6 is the maximum, and the diagram would show 1 at the bottom, 2 and 3 in the middle (both covering 1), and 6 at the top (covering both 2 and 3). The diagram instantly shows you the structure that would take paragraphs to describe in words.
 
-The power of Hasse diagrams becomes clear when you need to find **upper bounds** and **lower bounds**. Given two elements a and b, their **least upper bound** (lub or join) is the smallest element above both — the "meet point" of their upward paths in the diagram. Their **greatest lower bound** (glb or meet) is the largest element below both. When every pair of elements has both a lub and glb, the poset becomes a **lattice** — the structure you'll study next. Equivalence relations from your prerequisites connect here too: the equivalence classes of any equivalence relation form a poset under refinement, where one partition is "finer" than another if it subdivides its blocks further. Order theory and equivalence theory are different lenses on the same underlying mathematical landscape.
+The power of Hasse diagrams becomes clear when you need to find **upper bounds** and **lower bounds**. Given two elements a and b, their **least upper bound** (lub or join) is the smallest element above both — the "meet point" of their upward paths in the diagram. Their **greatest lower bound** (glb or meet) is the largest element below both. When every pair of elements has both a lub and glb, the poset becomes a **lattice** — the structure you'll study next. Equivalence relations from your prerequisites connect here too: the equivalence relations on a set (equivalently, its partitions) form a poset under refinement, where one partition is "finer" than another if it subdivides its blocks further. Order theory and equivalence theory are different lenses on the same underlying mathematical landscape.

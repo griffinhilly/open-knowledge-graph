@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A walk is a sequence of vertices where consecutive vertices are connected by edges. A trail is a walk with distinct edges. A path is a walk with distinct vertices. A cycle is a closed walk with no repeated vertices (except first and last). These distinctions are fundamental in analyzing graph structure.
 
+## How It's Best Learned
+Label a square with one diagonal (vertices a, b, c, d; edges ab, bc, cd, da, ac) and write these sequences on cards: a-b-a-c, a-b-c-a-d, a-b-c-d, a-b-c-a. Sort each card as walk, trail, path or cycle, naming what repeats. Then turn a walk into a path by cutting out the loop between two visits to the same vertex.
+
+## Common Misconceptions
+- A trail and a path are the same, since neither repeats an edge. (A trail forbids repeated edges only. A path also forbids repeated vertices, so a-b-c-a-d is a trail but not a path.)
+- Going out and back along one edge, as in a-b-a, makes a cycle of length 2. (In a simple graph a cycle needs at least 3 vertices. The sequence a-b-a reuses the edge ab, so it is a closed walk but not a cycle.)
+- A walk from u to v can exist when no path from u to v does. (Every walk from u to v contains a path from u to v, found by cutting out the repeated stretches.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ A walk is a sequence of vertices where consecutive vertices are connected by edg
 
 - question: "Why do the distinctions between walks, trails, and paths matter beyond terminology? Give a concrete example where the distinction changes what theorem or algorithm applies."
   type: short-answer
-  answer: "The distinctions determine which problems are easy and which are hard. An Eulerian trail — a trail that uses every edge exactly once — exists if and only if the graph has exactly 0 or 2 vertices of odd degree; this is checkable in linear time. A Hamiltonian path — a path that visits every vertex exactly once — has no known polynomial-time algorithm and is NP-complete in general. Both ask 'does a sequence of this type exist that covers everything?', but because one is a trail (edge-restriction) and the other is a path (vertex-restriction), the computational complexity differs enormously."
+  answer: "The distinctions determine which problems are easy and which are hard. An Eulerian trail — a trail that uses every edge exactly once — exists in a connected graph if and only if the graph has exactly 0 or 2 vertices of odd degree; this is checkable in linear time. A Hamiltonian path — a path that visits every vertex exactly once — has no known polynomial-time algorithm and is NP-complete in general. Both ask 'does a sequence of this type exist that covers everything?', but because one is a trail (edge-restriction) and the other is a path (vertex-restriction), the computational complexity differs enormously."
   explanation: "This is why precise vocabulary is not pedantry in graph theory — 'walk,' 'trail,' and 'path' are not synonyms for 'route through the graph.' They are distinct structural conditions, and theorems apply to one but not the others. Stating a theorem with the wrong term can make a true claim false or a hard problem sound easy."
 ```
 
@@ -69,6 +77,6 @@ From your study of graph connectivity, you know that two vertices are connected 
 
 A **walk** is the most permissive: a sequence of vertices v₀, v₁, …, vₖ where each consecutive pair is adjacent. Nothing is forbidden — you may traverse the same edge multiple times, visit the same vertex multiple times, anything goes. A **trail** adds one restriction: all edges must be distinct. You can still revisit a vertex, but you cannot travel the same edge twice. Think of a trail as "the roads I've driven with no repeated roads." A **path** is stricter still: all vertices must be distinct (which automatically means all edges are distinct too, since revisiting a vertex would require revisiting an incident edge or a self-loop). A path is the "road trip where I never enter the same city twice."
 
-A **cycle** is a closed path: you start and end at the same vertex, and all intermediate vertices are distinct. A closed trail (returning to start with no repeated edges but possibly repeated vertices) is called an **Eulerian circuit**, which is the subject of the next topic in your graph theory sequence. The hierarchy is clean: every path is a trail, every trail is a walk, but not every walk is a trail and not every trail is a path.
+A **cycle** is a closed path: you start and end at the same vertex, and all intermediate vertices are distinct. A closed trail (returning to start with no repeated edges but possibly repeated vertices) that uses every edge of the graph is called an **Eulerian circuit**, which is the subject of the next topic in your graph theory sequence. The hierarchy is clean: every path is a trail, every trail is a walk, but not every walk is a trail and not every trail is a path.
 
-Why do these distinctions matter? Many graph problems are stated as: "does there exist a walk/trail/path of type X?" and the answer can be radically different for each type. A graph has an **Eulerian trail** (traversing every edge exactly once) if and only if it has exactly 0 or 2 vertices of odd degree — a beautiful theorem that depends entirely on the "no repeated edges" requirement. By contrast, finding a **Hamiltonian path** (visiting every vertex exactly once) is NP-complete in general — a structurally similar question that is computationally intractable. The distinction between these two classical problems is precisely the distinction between trails and paths: same spirit, wildly different difficulty. Getting the vocabulary right is the prerequisite to stating these theorems precisely.
+Why do these distinctions matter? Many graph problems are stated as: "does there exist a walk/trail/path of type X?" and the answer can be radically different for each type. A connected graph has an **Eulerian trail** (traversing every edge exactly once) if and only if it has exactly 0 or 2 vertices of odd degree — a beautiful theorem that depends entirely on the "no repeated edges" requirement. By contrast, finding a **Hamiltonian path** (visiting every vertex exactly once) is NP-complete in general — a structurally similar question that is computationally intractable. The distinction between these two classical problems is precisely the distinction between trails and paths: same spirit, wildly different difficulty. Getting the vocabulary right is the prerequisite to stating these theorems precisely.

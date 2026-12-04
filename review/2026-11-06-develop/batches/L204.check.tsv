@@ -1,0 +1,70 @@
+domains/mathematics/discrete-math/multinomial-theorem.md	how	3	0	ok
+domains/mathematics/discrete-math/multinomial-theorem.md	mis	6	0	ok
+domains/mathematics/discrete-math/multiplicative-inverse-modular.md	how	3	0	ok
+domains/mathematics/discrete-math/multiplicative-inverse-modular.md	mis	6	0	ok
+domains/mathematics/discrete-math/network-flows-algorithm.md	how	4	0	ok
+domains/mathematics/discrete-math/network-flows-algorithm.md	mis	6	0	ok
+domains/mathematics/discrete-math/nonhomogeneous-recurrence-solutions.md	how	5	0	ok
+domains/mathematics/discrete-math/nonhomogeneous-recurrence-solutions.md	mis	6	0	ok	bullet 1 was contradicted by the old Q3 stem; the stem was fixed (see old line)
+domains/mathematics/discrete-math/parity-arguments-discrete.md	how	3	0	ok
+domains/mathematics/discrete-math/parity-arguments-discrete.md	mis	6	0	ok
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	how	3	0	ok
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	mis	6	0	ok
+domains/mathematics/discrete-math/planar-graphs-euler-formula.md	how	3	0	ok
+domains/mathematics/discrete-math/planar-graphs-euler-formula.md	mis	6	0	ok
+domains/mathematics/discrete-math/posets-and-hasse-diagrams.md	how	3	0	ok
+domains/mathematics/discrete-math/posets-and-hasse-diagrams.md	mis	6	0	ok
+domains/mathematics/discrete-math/probabilistic-method-counting.md	how	4	0	ok
+domains/mathematics/discrete-math/probabilistic-method-counting.md	mis	6	0	ok	bullet 1 was contradicted by the old Q3 explanation ("tight"); that explanation was fixed (see old line)
+domains/mathematics/discrete-math/propositional-logic-basics.md	how	2	0	ok
+domains/mathematics/discrete-math/propositional-logic-basics.md	mis	6	0	ok
+domains/mathematics/discrete-math/reflexive-transitive-closure.md	how	4	0	ok
+domains/mathematics/discrete-math/reflexive-transitive-closure.md	mis	6	0	ok
+domains/mathematics/discrete-math/shortest-paths-unweighted-graphs.md	how	3	0	ok
+domains/mathematics/discrete-math/shortest-paths-unweighted-graphs.md	mis	6	0	ok
+domains/mathematics/discrete-math/simultaneous-congruences-crt.md	how	3	0	ok
+domains/mathematics/discrete-math/simultaneous-congruences-crt.md	mis	8	0	ok	bullet 1 was inconsistent with the old Explainer and Q0 explanation ("uncontrolled"); those were fixed (see old lines)
+domains/mathematics/discrete-math/strongly-connected-components.md	how	3	0	ok
+domains/mathematics/discrete-math/strongly-connected-components.md	mis	6	0	ok
+domains/mathematics/discrete-math/topological-sorting.md	how	3	0	ok
+domains/mathematics/discrete-math/topological-sorting.md	mis	6	0	ok
+domains/mathematics/discrete-math/transitive-closure-relations.md	how	4	0	ok
+domains/mathematics/discrete-math/transitive-closure-relations.md	mis	6	0	ok	not an error: bullet 1 uses Q0's relation {(1,2),(2,3),(3,4)} and names (1,4), so it gives away Q0 even though the How avoids doing so
+domains/mathematics/discrete-math/trees-and-forests.md	how	3	0	ok
+domains/mathematics/discrete-math/trees-and-forests.md	mis	6	0	ok
+domains/mathematics/discrete-math/walks-paths-cycles.md	how	2	0	ok
+domains/mathematics/discrete-math/walks-paths-cycles.md	mis	6	0	ok
+domains/mathematics/discrete-math/multinomial-theorem.md	old:ex	1	1	fixed	writer flag 1: para 2 left a garbled self-correction ("x²yz¹ ... wait, let's say n₂ = 0, n₃ = 1"); now x²y with n = (2, 1, 0)
+domains/mathematics/discrete-math/multinomial-theorem.md	old:ex	1	1	fixed	writer flag 2: deleted the last sentence claiming inclusion-exclusion over overlapping sets is "precisely what multinomial coefficients measure"
+domains/mathematics/discrete-math/multiplicative-inverse-modular.md	old:q:2:question	1	1	fixed	writer flag 3: garbled "Most nonzero integer has" -> "Every nonzero integer has"; key false depends on the universal claim
+domains/mathematics/discrete-math/network-flows-algorithm.md	old:q:4:explanation	1	0	ok	writer flag 4 not fixed: König vertex cover is the usual certificate, but by the deficiency form of Hall (max matching = |L| - max(|S| - |N(S)|)) a maximum-deficiency set also certifies optimality, so "Hall's condition violation" is defensible
+domains/mathematics/discrete-math/nonhomogeneous-recurrence-solutions.md	old:q:3:question	1	1	fixed	writer flag 17: stem "initial conditions are applied only to aₕ" (key true) contradicted its own explanation and the new bullet; reworded to substitute into aₕ + aₚ, constants belong to aₕ; key true kept
+domains/mathematics/discrete-math/nonhomogeneous-recurrence-solutions.md	old:q:4:explanation	1	1	fixed	writer flag 17: ODE analog is multiplying the guess by x, not reduction of order
+domains/mathematics/discrete-math/parity-arguments-discrete.md	old:q:0	3	3	fixed	writer flag 5: keyed option began "No" but 0 heads is reachable (flip 3 heads x 5 moves); option A ("reach any configuration") was actually true here since 3-flips span all 2^15 states; rewrote options A, B, D and explanation as Yes/odd-moves; key stays 1
+domains/mathematics/discrete-math/parity-arguments-discrete.md	old:ex	2	2	fixed	writer flag 6: domino difference "changes by 1 each time" -> stays at 0; removed "target requires a different parity" (imbalances 0 and 2 are both even); now a color-count invariant
+domains/mathematics/discrete-math/parity-arguments-discrete.md	old:q:2:question	1	1	fixed	writer flag 7: "concluding most paths fail" -> "all paths fail"
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	old:core	1	1	fixed	writer flag 8: "contains ⌈m/n⌉ items" -> "contains at least ⌈m/n⌉ items"
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	old:q:0:explanation	1	1	fixed	writer flag 8: ⌈10/4⌉ = 3 is the generalized form, not the basic form; added "at least"
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	old:q:2:question	1	1	fixed	writer flag 8: "can primarily be applied" -> "can only be applied"
+domains/mathematics/discrete-math/pigeonhole-principle-discrete.md	old:ex	1	1	fixed	writer flag 8: "7 exam grades (A through F, plus one more)" miscounts; now "7 grade categories" (matches Q2 explanation)
+domains/mathematics/discrete-math/posets-and-hasse-diagrams.md	old:q:3:question	1	1	fixed	writer flag 9: garbled "Most finite poset should have ... most others" -> "Every finite poset has ... all others"
+domains/mathematics/discrete-math/posets-and-hasse-diagrams.md	old:ex	1	1	fixed	writer flag 9: refinement orders the equivalence relations (partitions) on a set, not the classes of one relation
+domains/mathematics/discrete-math/posets-and-hasse-diagrams.md	old:ex	1	0	ok	writer flag 9 not fixed: lub called the "meet point" of upward paths; informal and the sentence names it the join, so left as is
+domains/mathematics/discrete-math/probabilistic-method-counting.md	old:ex	1	1	fixed	writer flag 10: E[X] < 1 shows only that some tournament lacks a dominating vertex, not most (false at n = 3: P = 1/4)
+domains/mathematics/discrete-math/probabilistic-method-counting.md	old:q:3:explanation	1	1	fixed	writer flag 10: "tight / exactly the condition needed" -> sufficient but not necessary
+domains/mathematics/discrete-math/probabilistic-method-counting.md	old:q:0:question	1	1	fixed	not flagged by writer: premise was false; every 2-coloring of K₁₀₀ has a monochromatic K₅ since R(5,5) <= C(8,4) = 70; changed 5-clique -> 20-clique in stem and option B (C(100,20)·2^(1-190) < 1)
+domains/mathematics/discrete-math/simultaneous-congruences-crt.md	old:ex	1	1	fixed	writer flag 11: "infinitely many in an uncontrolled way" -> solution, when it exists, is unique modulo the lcm, not the product
+domains/mathematics/discrete-math/simultaneous-congruences-crt.md	old:q:0:explanation	1	1	fixed	writer flag 11: same fix; the Q0 system has x ≡ 1 (mod 12), not unique mod 24
+domains/mathematics/discrete-math/simultaneous-congruences-crt.md	old:ex	1	0	ok	writer flag 11 not fixed: "hash tables" as a CRT application is doubtful but not certainly wrong; Q2 explanation "not controlled by the product M" is accurate and left
+domains/mathematics/discrete-math/strongly-connected-components.md	old:ex	1	1	fixed	writer flag 12: trivial SCC "a vertex that can't reach itself" contradicted Q0 (length-0 path) -> "such as a vertex that lies on no cycle"; "clique of mutual accessibility" metaphor left
+domains/mathematics/discrete-math/strongly-connected-components.md	old:q:3:explanation	1	1	fixed	writer flag 12: edges both ways between every pair is a complete digraph, not a tournament
+domains/mathematics/discrete-math/topological-sorting.md	old:q:3:question	1	1	fixed	writer flag 13: "Most directed graph has" -> "Every directed graph has"
+domains/mathematics/discrete-math/topological-sorting.md	old:ex	2	2	fixed	writer flag 13: prepending finished vertices already gives the order, so "when the list is reversed" was wrong; removed "foundation of the next topic in this sequence" (no topic lists topological-sorting as a prerequisite)
+domains/mathematics/discrete-math/transitive-closure-relations.md	old:q:3:question	1	1	fixed	writer flag 14: "typically" made the false key arguable -> "always"
+domains/mathematics/discrete-math/transitive-closure-relations.md	old:ex	1	1	fixed	writer flag 14: chain-of-command direction reversed -> "where a reports to b, directly or indirectly"
+domains/mathematics/discrete-math/trees-and-forests.md	old:q:3:question	1	1	fixed	writer flag 15: "nearly every vertex" (true for paths) -> "every vertex"
+domains/mathematics/discrete-math/trees-and-forests.md	old:q:3:explanation	1	1	fixed	writer flag 15: "if a leaf had degree 2 or more" -> "if an endpoint had degree 2 or more"
+domains/mathematics/discrete-math/walks-paths-cycles.md	old:ex	1	1	fixed	writer flag 16: a closed trail is not by itself an Eulerian circuit; added "that uses every edge of the graph"
+domains/mathematics/discrete-math/walks-paths-cycles.md	old:ex	1	1	fixed	writer flag 16: Eulerian-trail degree condition needs "connected" (two disjoint triangles have 0 odd vertices and no Eulerian trail)
+domains/mathematics/discrete-math/walks-paths-cycles.md	old:q:4:answer	1	1	fixed	writer flag 16: same connectivity hypothesis added
+domains/mathematics/discrete-math/reflexive-transitive-closure.md	old:ex	1	0	ok	writer flag 18 not fixed: compiler variable-influence R* example is unverified but not certainly wrong

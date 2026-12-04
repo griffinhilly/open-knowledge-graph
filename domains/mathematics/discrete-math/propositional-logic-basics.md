@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Propositional logic uses simple statements (propositions) that are either true or false, combined with logical operators (AND, OR, NOT, IF-THEN). These form the foundation for mathematical reasoning and are used to analyze arguments, determine truth values, and construct formal proofs.
 
+## How It's Best Learned
+Build truth tables by hand for p → q, ¬p ∨ q and ¬q → ¬p side by side, and confirm the three columns match. Then test the rule "If a card shows a vowel, its other side shows an even number" on four cards showing E, K, 4 and 7. Decide which cards must be turned over to check the rule, and use the p → q truth table to justify the choice.
+
+## Common Misconceptions
+- "p → q" means p causes q. (The conditional depends only on truth values. It is true in every row except p true and q false, whether or not p and q are related.)
+- "p → q" and "q → p" say the same thing. (The converse can be false when the original is true. "If x = 2, then x² = 4" holds, but x = −2 makes "if x² = 4, then x = 2" false.)
+- "p or q" is false when p and q are both true. (In logic, ∨ is inclusive, so p ∨ q is true when both hold. Exclusive or is a separate connective.)
+
 ## Questions
 
 ```yaml

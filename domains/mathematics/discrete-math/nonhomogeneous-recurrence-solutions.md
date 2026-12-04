@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 For nonhomogeneous recurrences a(n) = c₁a(n-1) + ⋯ + f(n), the solution is the sum of the homogeneous solution and a particular solution. The particular solution has specific forms depending on f(n) (polynomial, exponential, trigonometric, etc.), determined by the method of undetermined coefficients.
 
+## How It's Best Learned
+Start with a(n) = 2a(n−1) + 1, a(0) = 0. Guess a constant A, get A = −1, add C·2ⁿ, and fit a(0) to reach a(n) = 2ⁿ − 1; check it against a(1) = 1, a(2) = 3, a(3) = 7 from the recurrence. Then try a(n) = 2a(n−1) + 2ⁿ, watch the guess A·2ⁿ collapse to 0 = 2ⁿ, and see that A·n·2ⁿ gives A = 1.
+
+## Common Misconceptions
+- You fit the initial conditions to the homogeneous solution first and add the particular solution afterward. (The constants must be fitted to the full sum aₕ(n) + aₚ(n). Fitting aₕ alone gives wrong constants whenever aₚ is nonzero at the starting terms.)
+- For f(n) = n², the guess An² is enough. (The guess needs every lower power too, An² + Bn + C, because the shifted terms such as a(n−1) produce n and constant terms. If 1 is a characteristic root, multiply that full polynomial by n.)
+- Any exponential forcing term needs the guess multiplied by n. (Multiply by n only when the base of f(n) is a characteristic root. For a(n) = 2a(n−1) + 3ⁿ the plain guess A·3ⁿ works and gives A = 3.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ For nonhomogeneous recurrences a(n) = c₁a(n-1) + ⋯ + f(n), the solution is t
   answer: false
   explanation: "The general solution is the *sum* of the homogeneous solution and the particular solution: a(n) = aₕ(n) + aₚ(n). The homogeneous part absorbs the initial conditions (its free constants are set by them); the particular part handles the forcing function. Subtracting would give a function that satisfies neither the recurrence nor the initial conditions correctly. This mirrors the structure of linear ODEs exactly."
 
-- question: "After finding the general solution a(n) = aₕ(n) + aₚ(n), the initial conditions are applied only to the homogeneous part aₕ(n) to determine its free constants."
+- question: "After finding the general solution a(n) = aₕ(n) + aₚ(n), the initial conditions are substituted into the full solution aₕ(n) + aₚ(n), and they determine only the free constants, all of which belong to the homogeneous part aₕ(n)."
   type: true-false
   answer: true
   explanation: "The particular solution aₚ(n) is a *specific* function with no free constants — it was fully determined by matching coefficients to the forcing function. The homogeneous solution aₕ(n) contains the free constants (e.g., C₁r₁ⁿ + C₂r₂ⁿ). You substitute the initial conditions into the full general solution a(n) = aₕ(n) + aₚ(n) to get equations for C₁, C₂, etc. The particular solution's contribution at those initial points is a known, fixed number."
@@ -56,7 +64,7 @@ For nonhomogeneous recurrences a(n) = c₁a(n-1) + ⋯ + f(n), the solution is t
 - question: "Why must you multiply your particular-solution guess by n when the natural guess has the same form as a homogeneous solution?"
   type: short-answer
   answer: "A homogeneous solution already satisfies the recurrence with right-hand side zero. If you plug a particular guess of the same form into the nonhomogeneous recurrence, both sides reduce the guess to zero (the homogeneous solution 'absorbs' it), making it impossible to match the nonzero forcing function f(n). Multiplying by n produces a function in the same family (e.g., n·αⁿ instead of αⁿ) that is linearly independent from the homogeneous solutions, so it does not cancel out when substituted, and its unknown coefficient can be determined by matching f(n)."
-  explanation: "This is the discrete analog of the identical situation in solving linear ODEs with constant coefficients — when the forcing function matches a homogeneous solution, reduction of order (or the analogous n-multiplication here) is required. The mathematical reason is always the same: the operator applied to a homogeneous solution gives zero, so you must step outside that solution space."
+  explanation: "This is the discrete analog of the identical situation in solving linear ODEs with constant coefficients — when the forcing function matches a homogeneous solution, the guess is multiplied by x (the continuous counterpart of the n-multiplication here). The mathematical reason is always the same: the operator applied to a homogeneous solution gives zero, so you must step outside that solution space."
 ```
 
 ## Explainer

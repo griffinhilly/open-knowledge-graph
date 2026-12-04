@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 The reflexive transitive closure adds both reflexive and transitive properties to a relation. It is the smallest relation containing the original relation, the identity relation, and all compositions. This is essential for modeling reachability with self-loops and finding strongly connected components.
 
+## How It's Best Learned
+Take R = {(1,2), (2,3)} on {1, 2, 3}. Draw its graph, add (1,3) to get R⁺, then add a loop at every vertex to get R*. Repeat with R = {(1,2), (2,1)} on the same set: here R⁺ already contains (1,1) and (2,2) through the cycle, so R* adds only (3,3). Writing each closure as a 3×3 boolean matrix makes the diagonal difference easy to see.
+
+## Common Misconceptions
+- R* is R with a loop added at every element. (That gives the reflexive closure. R* also needs every pair joined by a path, so it equals R⁺ plus the diagonal.)
+- R* adds a loop only at elements that lie on a cycle. (R* contains (a, a) for every element a. Cycles decide which loops are already in R⁺, not which are in R*.)
+- Taking the transitive closure first and then the reflexive closure gives a different result from the reverse order. (Both orders give R⁺ plus the diagonal. Order does matter for some other pairs of closures, such as symmetric and transitive.)
+
 ## Questions
 
 ```yaml

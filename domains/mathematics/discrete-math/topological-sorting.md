@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Topological sorting arranges vertices of a directed acyclic graph (DAG) in a linear order such that for every directed edge from u to v, u comes before v. This ordering is useful for scheduling tasks with dependencies, resolving symbol dependencies in compilers, and determining precedence.
 
+## How It's Best Learned
+Write a familiar dependency list, such as getting dressed (socks before shoes, shirt before jacket), as a digraph. Run Kahn's algorithm by hand: cross out an in-degree-0 vertex, lower its neighbors' in-degrees, and record the order. Then choose a different in-degree-0 vertex at one step and get a second valid order. Finally, add one edge that closes a cycle and watch the algorithm stall.
+
+## Common Misconceptions
+- A DAG has exactly one topological order. (Two vertices with no path between them can appear in either order, so many DAGs have several valid orders.)
+- Listing vertices from earliest to latest DFS finish time gives a topological order. (The earliest-finishing vertices have no unfinished successors, so they belong near the end. A topological order lists vertices by decreasing finish time.)
+- If u comes before v in a topological order, there is a path from u to v. (The order guarantees only that every edge points forward. Vertices with no path between them are still placed in some order.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Topological sorting arranges vertices of a directed acyclic graph (DAG) in a lin
   answer: true
   explanation: "A topological ordering requires that for every edge u → v, u appears before v in the sequence. In a cycle A → B → C → A, A must come before B, B before C, and C before A — which means A must come before itself. No linear sequence can satisfy this. The existence of any cycle makes topological sorting impossible, which is why topological sort is defined only for DAGs (directed acyclic graphs)."
 
-- question: "Most directed graph has at least one valid topological ordering."
+- question: "Every directed graph has at least one valid topological ordering."
   type: true-false
   answer: false
   explanation: "Only directed acyclic graphs (DAGs) admit a topological ordering. Any graph with a directed cycle has no valid topological ordering, because a cycle creates a requirement that some vertex appear before itself in the sequence — an impossibility. The existence of a topological ordering is equivalent to the graph being a DAG."
@@ -72,4 +80,4 @@ The key reason topological sorts only exist for DAGs is intuitive: if the graph 
 
 There are two standard algorithms. **Kahn's algorithm** works by repeatedly identifying vertices with no incoming edges (no remaining prerequisites) and removing them one at a time, adding each to the output sequence. Any vertex with in-degree 0 is "safe to go first" given what remains. When you remove a vertex, you decrement the in-degrees of its neighbors, potentially freeing them up next. If the graph is a DAG, this process empties it; if a cycle exists, some vertices will never reach in-degree 0.
 
-The second approach uses **depth-first search**: run DFS on the graph, and each time you *finish* exploring a vertex (all its descendants are done), prepend it to the output list. The result is a valid topological order because finishing u after all of u's successors means u naturally lands before all of them when the list is reversed. This DFS-based approach is the foundation of the next topic in this sequence and appears in many advanced graph algorithms. Both methods run in O(V + E) time, making topological sort efficient even on large dependency graphs.
+The second approach uses **depth-first search**: run DFS on the graph, and each time you *finish* exploring a vertex (all its descendants are done), prepend it to the output list. The result is a valid topological order because u finishes after all of its successors, so prepending puts u in front of all of them. This DFS-based approach appears in many advanced graph algorithms. Both methods run in O(V + E) time, making topological sort efficient even on large dependency graphs.

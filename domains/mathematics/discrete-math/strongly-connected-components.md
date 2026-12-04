@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A strongly connected component (SCC) is a maximal subset of vertices where every vertex is reachable from every other vertex following directed edges. Partitioning a digraph into SCCs reveals its underlying structure and identifies cycles.
 
+## How It's Best Learned
+Draw a digraph on 6 to 8 vertices made of two or three cycles joined by one-way edges. For each vertex, shade the set it can reach and the set that can reach it; the overlap is its SCC. Collapse each SCC to a single node and check that the result has no cycles. Then trace Kosaraju's two DFS passes on the same graph and match each second-pass tree to a shaded overlap.
+
+## Common Misconceptions
+- If the graph is connected when edge directions are ignored, it is strongly connected. (That is weak connectivity. A single one-way edge u → v is weakly connected but splits into two SCCs, {u} and {v}.)
+- A vertex that lies on no cycle belongs to no SCC. (Every vertex belongs to exactly one SCC. A vertex on no cycle forms an SCC by itself.)
+- SCCs can overlap when a vertex lies on two different cycles. (Mutual reachability is an equivalence relation, so the SCCs partition the vertices. Two cycles that share a vertex lie in the same SCC.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ A strongly connected component (SCC) is a maximal subset of vertices where every
 - question: "If vertices u and v are in the same strongly connected component, there should be a direct edge from u to v and from v to u."
   type: true-false
   answer: false
-  explanation: "SCCs require mutual reachability via directed *paths*, not direct edges. u and v can be in the same SCC if there is a directed path u → w₁ → w₂ → v and a separate path v → x₁ → u, even if no direct u↔v edges exist. Requiring direct edges would be a much stricter condition (essentially requiring a tournament-style structure), and most real SCCs involve multi-hop paths."
+  explanation: "SCCs require mutual reachability via directed *paths*, not direct edges. u and v can be in the same SCC if there is a directed path u → w₁ → w₂ → v and a separate path v → x₁ → u, even if no direct u↔v edges exist. Requiring direct edges would be a much stricter condition (it would need edges in both directions between every pair, a complete digraph), and most real SCCs involve multi-hop paths."
 
 - question: "Explain why the condensation of a digraph is always a DAG, and why this property is useful."
   type: short-answer
@@ -69,7 +77,7 @@ A strongly connected component (SCC) is a maximal subset of vertices where every
 
 From your prerequisite on directed graphs, you know that a digraph's edges have direction — getting from A to B doesn't mean you can get from B to A. This asymmetry creates a richer notion of connectivity than in undirected graphs. A **strongly connected component** (SCC) is a maximal group of vertices where mutual reachability holds: from any vertex in the group, you can follow directed edges to reach every other vertex in the group. "Maximal" means you can't add any more vertices to the group while preserving this mutual reachability.
 
-Think of a social network where edges represent "can directly contact." An SCC is a clique of mutual accessibility — a set of people who can all communicate with each other along the directed links. Vertices outside each other's SCCs have one-way or no reachability. A digraph always decomposes into SCCs, and this decomposition is unique: every vertex belongs to exactly one SCC (even if it's a trivial SCC of size 1, a vertex that can't reach itself).
+Think of a social network where edges represent "can directly contact." An SCC is a clique of mutual accessibility — a set of people who can all communicate with each other along the directed links. Vertices outside each other's SCCs have one-way or no reachability. A digraph always decomposes into SCCs, and this decomposition is unique: every vertex belongs to exactly one SCC (even if it's a trivial SCC of size 1, such as a vertex that lies on no cycle).
 
 The two classic algorithms — **Kosaraju's** and **Tarjan's** — both run in O(V+E) time using depth-first search from your graph connectivity background. Kosaraju's is conceptually clean: run DFS on the original graph, recording finish times; then run DFS on the *reversed* graph in decreasing finish-time order. Each DFS tree in the second pass is exactly one SCC. The key insight is that reversing all edges swaps "reachable from" with "can reach" — so the two passes together identify exactly the mutual-reachability clusters.
 

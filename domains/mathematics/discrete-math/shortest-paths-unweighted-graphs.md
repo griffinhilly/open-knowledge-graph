@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 In unweighted graphs, the shortest path between two vertices is the one with fewest edges. BFS directly computes shortest paths by tracking distances and parent pointers. This is the foundation for understanding shortest-path problems in more complex settings.
 
+## How It's Best Learned
+Run BFS by hand on a 4×4 grid of cells. As each cell is discovered, write its distance in it and draw an arrow to its parent. Pick a target cell, follow the arrows back to the start, and reverse the list to read the path. Then give one edge of that path a weight of 10 and find the cheaper three-edge detour around it that BFS ignores.
+
+## Common Misconceptions
+- BFS finds the shortest path only to the target you searched for. (One BFS run from the source gives shortest distances to every reachable vertex.)
+- If BFS reaches a vertex again later, its distance should be updated. (The first discovery already gives the shortest distance. Later discoveries come from the same level or a deeper one, so they are ignored.)
+- Depth-first search works just as well for shortest paths. (DFS can reach a vertex first along a long detour, so its discovery order does not follow distance.)
+
 ## Questions
 
 ```yaml

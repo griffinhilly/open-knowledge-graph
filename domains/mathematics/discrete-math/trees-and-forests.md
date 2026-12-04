@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A tree is a connected acyclic graph with n vertices and n-1 edges. A forest is a disjoint union of trees. A spanning tree of a graph is a subgraph that includes all vertices and is itself a tree. Trees are fundamental in computer science and have unique shortest paths between any two vertices.
 
+## How It's Best Learned
+Draw a connected graph with 6 vertices and 8 edges. Delete edges that lie on a cycle, one at a time, until no cycle remains, and count the 5 edges left. Repeat with a different deletion order to get a different spanning tree with the same edge count. Then add any one deleted edge back and trace the single cycle it creates.
+
+## Common Misconceptions
+- A graph with n vertices and n − 1 edges must be a tree. (It must also be connected or acyclic. A triangle plus an isolated vertex has 4 vertices and 3 edges but is not a tree.)
+- A tree must have a root at the top. (In graph theory a tree is any connected acyclic graph. A root is extra structure chosen for rooted trees, such as file systems.)
+- A connected graph has one spanning tree. (Any connected graph that contains a cycle has more than one; K₄ has 16.)
+
 ## Questions
 
 ```yaml
@@ -53,10 +61,10 @@ A tree is a connected acyclic graph with n vertices and n-1 edges. A forest is a
   answer: true
   explanation: "A forest's edge count follows the formula: edges = vertices − components = n − k. Here, 15 − 4 = 11. Each connected component is a tree with (vertices in component − 1) edges, and summing over all components yields n − k total edges. This generalizes the tree formula: a tree is just a forest with k = 1 component, giving n − 1 edges."
 
-- question: "In any tree with more than one vertex, nearly every vertex has degree at least 2."
+- question: "In any tree with more than one vertex, every vertex has degree at least 2."
   type: true-false
   answer: false
-  explanation: "Trees always have leaf nodes — vertices of degree 1. In fact, any tree with at least 2 vertices has at least 2 leaves. You can see this by considering the path between any two most-distant vertices: the endpoints of this longest path must be leaves (if a leaf had degree 2 or more, you could extend the path further, contradicting maximality). Claiming every vertex has degree ≥ 2 would imply the graph contains a cycle, which trees cannot."
+  explanation: "Trees always have leaf nodes — vertices of degree 1. In fact, any tree with at least 2 vertices has at least 2 leaves. You can see this by considering the path between any two most-distant vertices: the endpoints of this longest path must be leaves (if an endpoint had degree 2 or more, you could extend the path further, contradicting maximality). Claiming every vertex has degree ≥ 2 would imply the graph contains a cycle, which trees cannot."
 
 - question: "Why is there exactly one path between any two vertices in a tree? Explain the argument."
   type: short-answer

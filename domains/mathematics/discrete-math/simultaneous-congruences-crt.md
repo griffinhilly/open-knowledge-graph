@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Chinese Remainder Theorem (CRT) solves systems of linear congruences when moduli are pairwise coprime. The theorem guarantees a unique solution modulo the product of moduli and provides a constructive method for finding it, with applications in cryptography.
 
+## How It's Best Learned
+Solve the 3, 5, 7 puzzle by sieving before using the formula. List 3, 8, 13, … (the numbers ≡ 3 mod 5) and stop at 8, the first that is ≡ 2 mod 3. Then list 8, 23, 38, … in steps of 15 and stop at 23, which is ≡ 2 mod 7. Afterward, rebuild 23 with the Mᵢyᵢ formula and compare the two methods.
+
+## Common Misconceptions
+- A system whose moduli share a factor has no solution. (It may still have solutions. x ≡ 1 (mod 4) and x ≡ 1 (mod 6) is solved by every x ≡ 1 (mod 12). Solutions exist exactly when each pair of remainders agrees modulo the gcd of their moduli.)
+- Pairwise coprime moduli must be prime numbers. (Coprime means no two moduli share a factor greater than 1; 4, 9 and 25 are pairwise coprime, and none is prime.)
+- In the formula, yᵢ is the inverse of mᵢ. (yᵢ is the inverse of Mᵢ = M/mᵢ, taken modulo mᵢ.)
+- Since the solution is unique, 23 is the only number that solves the puzzle. (Uniqueness is modulo 105. Every number ≡ 23 (mod 105), such as 128 or −82, also works.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ The Chinese Remainder Theorem (CRT) solves systems of linear congruences when mo
     - "Yes — CRT applies to any system of linear congruences regardless of moduli"
     - "No — CRT only applies when there are three or more congruences in the system"
   answer: 1
-  explanation: "CRT requires pairwise coprime moduli — every pair must have gcd equal to 1. Here gcd(4, 6) = 2, so the coprimality condition fails. When moduli share a common factor, the system may have no solution or infinitely many solutions in an uncontrolled way. CRT does not apply and uniqueness is not guaranteed. The size of the moduli and the number of congruences are irrelevant to this requirement."
+  explanation: "CRT requires pairwise coprime moduli — every pair must have gcd equal to 1. Here gcd(4, 6) = 2, so the coprimality condition fails. When moduli share a common factor, the system may have no solution, and a solution, when one exists, is unique only modulo the lcm of the moduli (here 12), not modulo their product (24). CRT does not apply, and its uniqueness guarantee is lost. The size of the moduli and the number of congruences are irrelevant to this requirement."
 
 - question: "When the conditions of CRT are satisfied, what does the theorem guarantee about the solution?"
   type: multiple-choice
@@ -63,7 +72,7 @@ The Chinese Remainder Theorem (CRT) solves systems of linear congruences when mo
 
 ## Explainer
 
-From linear congruences, you know how to solve a single equation of the form ax ≡ b (mod m). The Chinese Remainder Theorem (CRT) lets you solve several such equations *simultaneously*. The classic ancient puzzle: find a number that leaves remainder 2 when divided by 3, remainder 3 when divided by 5, and remainder 2 when divided by 7. The **pairwise coprime** condition on the moduli (gcd of any two is 1) is what makes CRT work — when moduli share factors, the system may have no solution or infinitely many in an uncontrolled way.
+From linear congruences, you know how to solve a single equation of the form ax ≡ b (mod m). The Chinese Remainder Theorem (CRT) lets you solve several such equations *simultaneously*. The classic ancient puzzle: find a number that leaves remainder 2 when divided by 3, remainder 3 when divided by 5, and remainder 2 when divided by 7. The **pairwise coprime** condition on the moduli (gcd of any two is 1) is what makes CRT work — when moduli share factors, the system may have no solution, and when it has one, the solution is unique only modulo the lcm of the moduli, not their product.
 
 The theorem's guarantee is striking: if the moduli m₁, m₂, …, mₖ are pairwise coprime, then any system of congruences x ≡ aᵢ (mod mᵢ) has exactly one solution modulo M = m₁m₂⋯mₖ. This means the solution space is not just nonempty — it is precisely one residue class within a predictable range. The constructive proof turns this existence claim into an algorithm. For each i, let Mᵢ = M/mᵢ (the product of all moduli except mᵢ). Because mᵢ and Mᵢ are coprime, the modular inverse of Mᵢ modulo mᵢ exists — and this is exactly where the Euclidean algorithm from your prerequisites enters. Call that inverse yᵢ. Then x = Σ aᵢMᵢyᵢ (mod M) is the unique solution.
 

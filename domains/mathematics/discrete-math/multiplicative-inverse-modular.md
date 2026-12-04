@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 An integer a has a multiplicative inverse modulo n (written a⁻¹) if aa⁻¹ ≡ 1 (mod n). This exists if and only if gcd(a,n)=1. The extended Euclidean algorithm efficiently computes multiplicative inverses and is crucial for solving congruences and RSA cryptography.
 
+## How It's Best Learned
+List 3·1, 3·2, …, 3·6 mod 7 and spot the product equal to 1 (3·5 = 15 ≡ 1). Then get the same inverse from the extended Euclidean algorithm: 7 = 2·3 + 1 gives 1 = 7 − 2·3, so 3⁻¹ ≡ −2 ≡ 5 (mod 7). Finally, write out the multiplication table mod 6 and note which rows never contain a 1.
+
+## Common Misconceptions
+- Every nonzero residue has an inverse, as in ordinary arithmetic. (Only residues coprime to n have inverses; 2, 3 and 4 have none mod 6. When n is prime, every nonzero residue is invertible.)
+- A negative coefficient from the extended Euclidean algorithm means the inverse does not exist. (A negative coefficient is still an inverse. Add n to bring it into the range 0 to n − 1, so −2 mod 7 becomes 5.)
+- A common factor can be cancelled from both sides of a congruence, so 2x ≡ 2y (mod 6) gives x ≡ y (mod 6). (Cancelling 2 means multiplying by its inverse, and 2 has no inverse mod 6. The values x = 0 and y = 3 satisfy 2x ≡ 2y (mod 6), yet 0 ≢ 3.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ An integer a has a multiplicative inverse modulo n (written a⁻¹) if aa⁻¹ �
   answer: 1
   explanation: "From the equation 3 · 5 + 7 · (−2) = 1, taking both sides mod 7 gives 3 · 5 ≡ 1 (mod 7), so 3⁻¹ ≡ 5 (mod 7). To solve 3x ≡ 5 (mod 7), multiply both sides by 3⁻¹ = 5: x ≡ 5 · 5 = 25 ≡ 4 (mod 7). Verification: 3 · 4 = 12 = 7 + 5 ≡ 5 (mod 7). ✓ A common error is to use s and t from Bézout's identity without carefully identifying which coefficient goes with which modulus."
 
-- question: "Most nonzero integer has a multiplicative inverse modulo any positive integer n."
+- question: "Every nonzero integer has a multiplicative inverse modulo any positive integer n."
   type: true-false
   answer: false
   explanation: "This is false. The inverse of a mod n exists if and only if gcd(a, n) = 1. For example, 6 has no inverse mod 9, because gcd(6, 9) = 3 ≠ 1. An inverse exists for every nonzero element only when n is prime — then gcd(a, n) = 1 for all 1 ≤ a < n, giving every nonzero residue an inverse. This is one of the properties that makes prime moduli special in cryptography."

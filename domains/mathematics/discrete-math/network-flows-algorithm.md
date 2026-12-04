@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 In a flow network, edges have capacity constraints and carry flow values. A maximum flow is the largest total flow from source to sink. The max-flow min-cut theorem states that the maximum flow equals the minimum capacity of any cut separating source from sink.
 
+## How It's Best Learned
+Draw the network s→a, s→b, a→b, a→t, b→t, each with capacity 1. Send flow along s→a→b→t first and see that no forward path remains. Then draw the residual graph, find s→b→a→t through the backward edge, and reach flow 2. Finish by circling the cut {s} | {a, b, t}, whose capacity is also 2, to certify the answer.
+
+## Common Misconceptions
+- Ford-Fulkerson only adds flow along original edges, so a bad early choice of path is permanent. (Backward edges in the residual graph let a later augmenting path cancel earlier flow and reroute it.)
+- The capacity of a cut counts every edge between S and T in both directions. (Only edges from S to T count toward the capacity; edges from T back to S are left out.)
+- The maximum flow equals the smallest edge capacity on a route from s to t. (A bottleneck limits one path. The maximum flow equals the minimum cut capacity, which can add up edges from several parallel routes.)
+
 ## Questions
 
 ```yaml
