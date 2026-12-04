@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Stock splits and dividend announcements are corporate actions that can signal management expectations or mechanically affect share value. While stock splits should not affect firm value (they just increase share count), markets often react positively, suggesting they convey favorable information or affect trading dynamics. Dividend changes may signal confidence in future earnings.
 
+## How It's Best Learned
+Work a split by hand first: 200 shares at $90 become 400 shares at $45 after a 2-for-1 split, and the position is still worth $18,000. Then build a small signaling table. For a split, a regular dividend raise, a dividend cut and a special dividend, write what each commits management to and what it would cost a weak firm to fake.
+
+## Common Misconceptions
+- A stock split makes shareholders richer because they own more shares. (Each share is worth proportionally less, so the split leaves total market value unchanged; price gains around split announcements are usually attributed to signaling or trading effects.)
+- A dividend increase raises firm value because shareholders receive more cash. (The cash paid out leaves the firm, so value shifts from the firm to shareholders; the positive price reaction is usually explained by what the increase signals about future earnings.)
+- If a firm explains that it cut its dividend to fund good projects, the stock will not fall. (Investors often treat a cut as a sign of weaker earnings whatever the stated reason, since a struggling firm would offer the same explanation.)
+- A special dividend sends the same signal as an equal rise in the regular dividend. (A special dividend carries no promise of repetition, so it says much less about lasting earning power.)
+
 ## Questions
 
 ```yaml

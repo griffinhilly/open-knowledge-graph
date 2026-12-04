@@ -24,6 +24,12 @@ Residual income (net income − equity charge) captures value creation beyond th
 ## How It's Best Learned
 Calculate EVA for a company and compare to its market premium (market cap − book value). Use residual income projections to value high-growth and mature firms.
 
+## Common Misconceptions
+- A firm with positive net income is creating value for its shareholders. (Value is created when net income exceeds the equity charge, cost of equity times book equity; a firm earning 8% on equity with a 12% cost of equity has negative residual income.)
+- Residual income and EVA are the same measure under two names. (Residual income charges net income for the cost of equity on book equity; EVA charges after-tax operating profit for the WACC on all invested capital, debt included.)
+- A price-to-book ratio above 1 means the stock is overvalued. (In the residual income model, a premium over book value reflects expected positive residual income, so it is justified if the firm will earn more than its cost of equity.)
+- Because the model starts from book value, it leaves out growth. (Growth enters through the forecast residual incomes, and growth adds value only when new investment earns more than the cost of equity.)
+
 ## Questions
 
 ```yaml

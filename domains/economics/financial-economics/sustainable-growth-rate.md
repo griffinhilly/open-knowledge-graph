@@ -24,6 +24,11 @@ Sustainable growth rate = ROE × retention ratio; it is the maximum rate a firm 
 ## How It's Best Learned
 Calculate sustainable growth for several companies with different payout policies. Observe how retention and ROE interact to determine dividend policy feasibility.
 
+## Common Misconceptions
+- The firm with the higher ROE has the higher sustainable growth rate. (SGR is ROE times the retention ratio, so a high payout can outweigh a high ROE: 20% × 0.2 = 4% is below 15% × 0.6 = 9%.)
+- SGR is the fastest a firm can possibly grow. (It is the fastest growth that retained earnings can fund with financial ratios held constant; a firm can grow faster by issuing equity or raising its debt ratio.)
+- Growing at the sustainable rate means the growth creates value. (SGR shows what growth can be financed internally, not whether it is worth doing; growth funded by retention adds value when the new investment earns more than the cost of capital.)
+
 ## Questions
 
 ```yaml

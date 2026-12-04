@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Spot rates are today's interest rates for lending over specified periods, while forward rates are implicit rates for future lending periods derived from the term structure. No-arbitrage relationships lock in mathematical connections: forward rates must be consistent with spot rates to prevent riskless profit opportunities. These relationships form the foundation for pricing all fixed-income instruments.
 
+## How It's Best Learned
+Build a three-year example by hand. With spot rates of 3%, 4% and 5%, compute f(1,2) = (1.04)²/1.03 − 1 ≈ 5.01% and f(2,3) = (1.05)³/(1.04)² − 1 ≈ 7.03%. Check that rolling $1 through 3%, 5.01% and 7.03% gives the same $1.1576 as lending three years at 5%. Then quote a forward loan above the implied rate and lay out the arbitrage.
+
+## Common Misconceptions
+- The forward rate for year two is the average of the one- and two-year spot rates. (Compounding is multiplicative, so (1+s₁)(1+f(1,2)) must equal (1+s₂)²; with spot rates of 4% and 5%, the forward rate is about 6%, not 4.5%.)
+- A forward rate is the market's forecast of the future spot rate. (Forward rates also contain term premia and convexity effects, so they can differ from the spot rates investors expect.)
+- When the spot curve slopes upward, forward rates fall between the shorter and longer spot rates. (Each forward rate lies above the spot rate for its end date, because the added year must pull the multi-year average up.)
+
 ## Questions
 
 ```yaml

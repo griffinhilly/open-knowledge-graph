@@ -24,6 +24,12 @@ Technical analysis uses price and volume patterns to forecast returns. If market
 ## How It's Best Learned
 Test a simple technical trading rule (e.g., moving average crossover) on historical data. Calculate excess returns and assess statistical significance while controlling for look-ahead bias.
 
+## Common Misconceptions
+- A trading rule that made money in a backtest proves the market is inefficient. (When many rules are tested on the same data, some will look profitable by chance, and backtests often ignore costs and risk; results on fresh data are a stronger test.)
+- Weak-form efficiency means prices follow a perfect random walk. (It means past prices cannot be used to earn risk-adjusted profits after costs; small predictable patterns can exist without being exploitable.)
+- Momentum and long-run mean reversion contradict each other. (They work at different horizons, continuation over months and reversal over several years, so both can appear in the same data.)
+- Once an anomaly is published, investors can reliably profit from it. (Evidence suggests anomaly returns tend to shrink after publication, and trading costs and limits to arbitrage reduce what remains.)
+
 ## Questions
 
 ```yaml

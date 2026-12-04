@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Zero-coupon bonds make a single payment at maturity, making them the simplest fixed-income instruments to value. Their price equals the discounted present value of the face amount using the yield to maturity: P = FV / (1+y)^n. These bonds are particularly useful for studying term structure because each maturity has a single cash flow.
 
+## How It's Best Learned
+Price two zeros at two yields and compare. A $1,000 zero due in 10 years is worth about $614 at 5% and $508 at 7%, a drop of about 17%. A 2-year zero moves only from about $907 to $873, under 4%. Then invert the formula, y = (FV/P)^(1/n) − 1, to recover the yield from a quoted price.
+
+## Common Misconceptions
+- A zero-coupon bond pays no interest, so the investor earns nothing until maturity. (The return comes from buying below face value; if yields hold steady, the price rises toward face value as maturity approaches, and that accretion is the interest.)
+- A bond's yield is fixed by the issuer when it is sold. (Yield is solved from the current market price, so it changes whenever the price changes.)
+- The yield on a zero is the total gain divided by the price. (That gives the gain over the bond's whole life; yield to maturity is the compound annual rate, so a 3-year zero bought at $864 yields about 5% a year, not 15.7%.)
+- A zero carries less interest-rate risk than a coupon bond of the same maturity because it has no coupons to reinvest. (It has no reinvestment risk, but its price is more sensitive to rate changes, since its Macaulay duration equals its full maturity.)
+
 ## Questions
 
 ```yaml

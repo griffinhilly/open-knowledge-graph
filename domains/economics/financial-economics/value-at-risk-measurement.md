@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Value at Risk (VaR) quantifies the maximum portfolio loss over a given time horizon at a specified confidence level (e.g., 95% or 99%). VaR can be calculated parametrically (assuming normal returns), historically, or through Monte Carlo simulation. VaR is widely used in regulation and risk management but underestimates tail risk (extreme losses).
 
+## How It's Best Learned
+Compute VaR two ways for the same position. For a $10 million portfolio with 1% daily volatility and zero mean, parametric one-day 99% VaR is 2.326 × 0.01 × $10M ≈ $232,600. Then sort 500 daily returns, historical or simulated, and read the 99% VaR near the fifth-worst loss. Averaging the losses beyond that cutoff gives Expected Shortfall and shows what VaR leaves out.
+
+## Common Misconceptions
+- A one-day 99% VaR of $1 million is the most the portfolio can lose in a day. (It is a threshold that losses exceed on about 1% of days, and the losses on those days can be far larger.)
+- Two portfolios with the same VaR carry the same risk. (VaR says nothing about the size of losses beyond the threshold, so one portfolio can have much worse tail losses; Expected Shortfall measures that.)
+- Historical-simulation VaR makes no assumptions, so it can be trusted in any market. (It assumes the lookback window represents the future; if that window held no severe stress, the estimate will be too low.)
+- A 10-day VaR is ten times the one-day VaR. (It is often approximated as the one-day VaR times the square root of 10, about 3.16, which assumes independent returns with zero mean and constant volatility.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +64,7 @@ Value at Risk (VaR) quantifies the maximum portfolio loss over a given time hori
   answer: true
   explanation: "True. VaR is a single percentile — it identifies the threshold but says nothing about the distribution of losses beyond that threshold. A portfolio of vanilla bonds and a portfolio of short deep out-of-the-money options can have the same VaR threshold while the latter has catastrophically fat tails. This is precisely why Expected Shortfall (the average loss conditional on being in the worst 1%) was adopted in Basel III/IV: it penalizes fat tails that VaR ignores."
 
-- question: "A 99% VaR of $2 million means that the portfolio can seldom lose more than $2 million in a single day."
+- question: "A 99% VaR of $2 million means that the portfolio cannot lose more than $2 million in a single day."
   type: true-false
   answer: false
   explanation: "False. A 99% VaR of $2 million means that in 99% of trading days, the loss will be $2 million or less — equivalently, in 1% of days, the loss will EXCEED $2 million. VaR explicitly does not cap losses. In the tail (the worst 1% of days), actual losses could be $2.1 million or $200 million; VaR provides zero information about that range. Treating VaR as a maximum loss is among the most dangerous misinterpretations in risk management."
@@ -70,7 +79,7 @@ Value at Risk (VaR) quantifies the maximum portfolio loss over a given time hori
 
 You already know how to work with quantiles and probability distributions, and you know that portfolio diversification reduces variance. **Value at Risk (VaR)** puts those tools together into a single risk number: given a portfolio's return distribution, what is the threshold loss that will be exceeded only α% of the time over the next T days? A "one-day 99% VaR of $1 million" means: over the next trading day, there is a 1% probability of losing more than $1 million. Equivalently, the 1st percentile of the one-day loss distribution is $1 million.
 
-The most common calculation method is **parametric VaR**, which assumes portfolio returns are normally distributed. You need three inputs: the portfolio's expected return (often assumed to be zero for short horizons), its standard deviation σ, and the desired confidence level. For a 99% one-tailed VaR, the critical value from the standard normal distribution is z = 2.326. So parametric VaR = −(μ + z × σ) × Portfolio value, where μ is the expected return. For a $10 million portfolio with daily standard deviation of 1%, one-day 99% VaR = 2.326 × 0.01 × $10M = $232,600. The appeal is simplicity: if you can estimate covariance matrices, you can compute VaR for any portfolio.
+The most common calculation method is **parametric VaR**, which assumes portfolio returns are normally distributed. You need three inputs: the portfolio's expected return (often assumed to be zero for short horizons), its standard deviation σ, and the desired confidence level. For a 99% one-tailed VaR, the critical value from the standard normal distribution is z = 2.326. So parametric VaR = (z × σ − μ) × Portfolio value, where μ is the expected return. For a $10 million portfolio with daily standard deviation of 1%, one-day 99% VaR = 2.326 × 0.01 × $10M = $232,600. The appeal is simplicity: if you can estimate covariance matrices, you can compute VaR for any portfolio.
 
 **Historical simulation VaR** avoids the normality assumption entirely by using actual past returns. Take the last 500 (or 1,000) trading days of portfolio returns, sort them, and find the 1st percentile — that is your 99% VaR. No distributional assumption required. The drawback is that historical VaR is only as good as the historical record: if the tail events in the lookback window were mild, the estimated VaR will be too small. And it weights all historical days equally regardless of how relevant the market conditions were.
 

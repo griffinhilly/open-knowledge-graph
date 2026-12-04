@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Sharpe ratio = (return − risk-free rate) / volatility measures return per unit of total risk. Treynor ratio = (return − risk-free rate) / beta measures return per unit of systematic risk. Sharpe ratio ranks portfolios for investors with undiversified wealth; Treynor ranks for diversified investors.
 
+## How It's Best Learned
+Compute both ratios for two funds that rank differently. With a 2% risk-free rate, Fund X returns 10% with 10% volatility and beta 1.0; Fund Y returns 10% with 20% volatility and beta 0.5. X wins on Sharpe (0.8 vs 0.4) and Y wins on Treynor (0.16 vs 0.08). Then decide which fund suits a one-fund investor and which suits a sleeve of a diversified portfolio.
+
+## Common Misconceptions
+- The fund with the higher Sharpe ratio is the better choice for every investor. (Total volatility is the right risk measure when the fund is the investor's whole portfolio; for one sleeve of a diversified portfolio, beta is the relevant risk and the Treynor ratio fits better.)
+- The Sharpe and Treynor ratios measure the same thing, so they rank funds the same way. (Sharpe divides by standard deviation and Treynor by beta, so a fund with large firm-specific risk and a low beta can rank low on Sharpe and high on Treynor.)
+- A Treynor ratio of 0.08 can be compared directly with a Sharpe ratio of 0.8. (The denominators differ, so the numbers are on different scales; compare each ratio only with the same ratio for other portfolios.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,12 @@ Total risk = systematic risk (market-related, β) + unsystematic risk (firm-spec
 ## How It's Best Learned
 Regress stock returns on market returns; the slope is beta (systematic risk exposure). Calculate R² to see what fraction of risk is systematic versus unsystematic.
 
+## Common Misconceptions
+- A highly volatile stock must offer a high expected return. (Under CAPM only systematic risk is priced, so a volatile stock whose swings are mostly firm-specific can have a low expected return.)
+- Holding enough stocks removes all risk. (Diversification removes firm-specific risk but leaves market risk, which hits every stock at once.)
+- Systematic and unsystematic risk add up in standard deviations. (They add in variances, σ²ᵢ = β²ᵢσ²ₘ + σ²ε, so the two standard deviations do not add to the total.)
+- A low R² means the stock is low risk. (A low R² means most of the stock's variance is firm-specific; the stock can still be very volatile.)
+
 ## Questions
 
 ```yaml

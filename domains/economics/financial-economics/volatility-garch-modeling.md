@@ -25,6 +25,12 @@ GARCH models capture volatility clustering—the tendency for large price change
 ## How It's Best Learned
 Estimate GARCH parameters using actual return data and compare one-step-ahead volatility forecasts to realized volatility measures.
 
+## Common Misconceptions
+- GARCH predicts whether tomorrow's return will be up or down. (It models the size of returns through their variance; a large shock of either sign raises the next period's variance forecast.)
+- Volatility clustering means returns are predictable, so the market must be inefficient. (Clustering is autocorrelation in the size of returns, such as squared returns, while the returns themselves can be close to uncorrelated.)
+- A high β means a big shock today will make tomorrow's volatility spike. (The immediate reaction to a new shock is set by α; β sets how much of yesterday's variance carries forward, and the sum α + β governs how long high volatility lasts.)
+- A standard GARCH(1,1) captures the fact that falls raise volatility more than rises. (The basic model is symmetric because it uses the squared shock; extensions such as EGARCH and GJR-GARCH model that asymmetry.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +57,7 @@ Estimate GARCH parameters using actual return data and compare one-step-ahead vo
 - question: "In a GARCH(1,1) model, volatility is assumed constant across time, with shocks causing primarily temporary, single-period deviations before immediately reverting."
   type: true-false
   answer: false
-  explanation: "GARCH is explicitly designed to model time-varying volatility. The β term (typically 0.85–0.90 in equity markets) ensures shocks persist across multiple periods: a large ε²ₜ today raises σ²ₜ₊₁, which carries over into σ²ₜ₊₂, and so on. A constant-variance model (ARCH(0)) would assume all shocks die after one period. GARCH's improvement over constant variance is precisely capturing this multi-period clustering of volatility."
+  explanation: "GARCH is explicitly designed to model time-varying volatility. The β term (typically 0.85–0.90 in equity markets) ensures shocks persist across multiple periods: a large ε²ₜ today raises σ²ₜ₊₁, which carries over into σ²ₜ₊₂, and so on. A constant-variance model would ignore shocks entirely, giving every period the same variance. GARCH's improvement over constant variance is precisely capturing this multi-period clustering of volatility."
 
 - question: "The closer α + β is to 1 in a GARCH(1,1) model, the more persistent volatility is and the slower it reverts to its long-run average."
   type: true-false

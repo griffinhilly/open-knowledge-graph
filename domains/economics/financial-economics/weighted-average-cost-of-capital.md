@@ -24,6 +24,12 @@ WACC = (E/V)r_e + (D/V)r_d(1−T_c), where E and D are equity and debt market va
 ## How It's Best Learned
 Calculate WACC for a levered firm. Observe how increasing debt (while keeping business risk constant) initially lowers WACC due to tax deductibility of interest, but eventually raises it as financial distress risk increases.
 
+## Common Misconceptions
+- The weights in WACC come from the book values on the balance sheet. (WACC uses market values or target market-value weights; book values can differ widely from what each claim is worth today.)
+- The firm's WACC is the right discount rate for any project it takes on. (It fits projects with the same risk as the firm's existing business; a riskier or safer project needs a rate matched to its own risk.)
+- Debt is cheaper than equity, so adding debt keeps lowering WACC. (More debt raises the cost of equity and, at high debt levels, the cost of debt, so beyond some point WACC stops falling and can rise.)
+- WACC can be used to discount cash flows left after interest payments. (WACC belongs with unlevered free cash flows available to all capital providers; cash flows to equity are discounted at the cost of equity.)
+
 ## Questions
 
 ```yaml

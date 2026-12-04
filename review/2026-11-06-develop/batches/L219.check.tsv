@@ -1,0 +1,30 @@
+domains/economics/financial-economics/price-discovery-and-efficiency.md	how	3	0	ok
+domains/economics/financial-economics/price-discovery-and-efficiency.md	mis	6	0	ok
+domains/economics/financial-economics/residual-income-eva-valuation.md	mis	8	0	ok
+domains/economics/financial-economics/sharpe-ratio-treynor-ratio.md	how	3	0	ok	Sharpe 0.8/0.4 and Treynor 0.08/0.16 recomputed; stylized (beta 1.0 with 10% vol implies market vol at most 10%) but not wrong
+domains/economics/financial-economics/sharpe-ratio-treynor-ratio.md	mis	6	0	ok	bullet 3 (comparing a Treynor number with a Sharpe number) is a weak but plausible novice belief
+domains/economics/financial-economics/short-selling-mechanics-costs.md	mis	8	0	ok
+domains/economics/financial-economics/spot-forward-rate-relationships.md	how	4	0	ok	f(1,2)=5.01%, f(2,3)=7.03%, rollover 1.157625 recomputed
+domains/economics/financial-economics/spot-forward-rate-relationships.md	mis	6	0	ok	bullet 3 checked: s_n > s_(n-1) implies f(n-1,n) > s_n; also holds for multi-year forwards
+domains/economics/financial-economics/stock-split-dividend-announcement.md	how	2	0	ok	200x$90 = 400x$45 = $18,000 checked
+domains/economics/financial-economics/stock-split-dividend-announcement.md	mis	8	0	ok
+domains/economics/financial-economics/sustainable-growth-rate.md	mis	6	0	ok	20%x0.2=4%, 15%x0.6=9% checked
+domains/economics/financial-economics/systematic-unsystematic-risk.md	mis	8	0	ok
+domains/economics/financial-economics/technical-analysis-and-market-efficiency.md	mis	8	0	ok
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	mis	8	0	ok	bullet 3 threshold rho < sigma1/sigma2 derived from w* < 1
+domains/economics/financial-economics/value-at-risk-measurement.md	how	3	0	ok	2.326 x 0.01 x $10M = $232,600; 1% of 500 = 5 worst
+domains/economics/financial-economics/value-at-risk-measurement.md	mis	8	0	ok
+domains/economics/financial-economics/volatility-garch-modeling.md	mis	8	1	fixed	bullet 3 said beta alone "governs how long high volatility lasts"; decay rate of a shock is alpha+beta, as the file's own Explainer and Q3 say. Changed to "the sum alpha + beta governs"
+domains/economics/financial-economics/weighted-average-cost-of-capital.md	mis	8	0	ok
+domains/economics/financial-economics/zero-coupon-bond-valuation.md	how	4	0	ok	$613.91/$508.35 (10y) and $907.03/$873.44 (2y) recomputed; 17.2% and 3.7% drops
+domains/economics/financial-economics/zero-coupon-bond-valuation.md	mis	8	0	ok	(1000/864)^(1/3)-1 = 4.99%; 136/864 = 15.74% checked
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	old:ex	1	1	fixed	writer flag 4: "the lower the correlation, the higher the weight placed on the asset with lower absolute variance" is reversed; dw*/drho = s1 s2 (s2^2 - s1^2)/den^2 > 0, so lower rho shifts weight toward the higher-variance asset. Rewrote that clause
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	old:q:0	2	2	fixed	writer flag 5: with no rho given the "wrong" 0.02 is exactly right at rho=0, and option B said the omitted term "reduces variance when rho < 1" (it adds variance when rho > 0). Added rho = 0.5 to the premise, reworded option B, rewrote explanation (true variance 0.03, 17.3% vol)
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	old:q:3	2	2	fixed	writer flag 6: statement "below the variance of the higher-variance asset" is true at rho=1 when sigmas differ, so answer false was wrong; changed to "lower-variance asset" to match the explanation. Explanation said variance lies on a straight line; it is standard deviation. Fixed
+domains/economics/financial-economics/value-at-risk-measurement.md	old:ex	1	1	fixed	writer flag 1: "VaR = -(mu + z x sigma) x value" with z = +2.326 gives a negative number; changed to (z x sigma - mu) x value, which matches the $232,600 example
+domains/economics/financial-economics/value-at-risk-measurement.md	old:q:3	1	1	fixed	writer flag 2: "can seldom lose more than $2 million" is true for a 99% VaR (1% of days), so answer false was wrong; changed to "cannot lose more", which the explanation targets
+domains/economics/financial-economics/value-at-risk-measurement.md	old:core	1	0	noted	writer flag 3: Core Idea "maximum portfolio loss ... at a specified confidence level" is the standard textbook (Jorion) phrasing, not false with the qualifier; it sits uneasily beside the page's warnings that VaR is not a maximum. Left unchanged
+domains/economics/financial-economics/volatility-garch-modeling.md	old:q:2:explanation	1	1	fixed	writer flag 7: "A constant-variance model (ARCH(0)) would assume all shocks die after one period" is false; a constant-variance model ignores shocks. Replaced with that statement (did not use the writer's ARCH(1) wording, since in ARCH(1) expected variance still decays at rate alpha)
+domains/economics/financial-economics/technical-analysis-and-market-efficiency.md	old:q:0:explanation	1	0	noted	writer flag 8: "survivorship bias" used for only hearing about strategies that worked; strict finance usage is dropped firms/funds, but the loose usage is common. Not certain it is wrong. Left unchanged
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	old:q:2	2	2	fixed	not flagged by writer: statement gave the reason "you could achieve the same expected return with less risk", and the explanation offered "shift weight toward the minimum-variance point and get the same expected return with lower variance". With two assets, mu_p is linear in w, so each expected return maps to one portfolio; dominance is same risk, higher return (as the new misconception bullet 4 says). Fixed question wording and removed the false alternative from the explanation; answer true unchanged
+domains/economics/financial-economics/two-asset-portfolio-optimization.md	old:ex	1	1	fixed	not flagged by writer: Explainer last paragraph "you could get the same return with less risk, or more return with the same risk" has the same false first half for the two-asset curve; cut to "more return with the same risk"

@@ -25,6 +25,12 @@ Short selling involves borrowing and selling securities, profiting if prices fal
 ## How It's Best Learned
 Examine actual borrow availability and costs from brokers; see how short squeezes develop in heavily-shorted names.
 
+## Common Misconceptions
+- A short seller can lose at most the amount received from the sale. (The loss grows as the price rises, and the price has no upper limit, so the potential loss is unlimited.)
+- The short seller keeps the sale proceeds and can spend them. (The proceeds stay with the broker as collateral, and the seller must post additional margin on top of them.)
+- Borrowing shares costs nothing, so a correct bearish view is enough to profit. (The seller pays a borrow fee, which can be large for hard-to-borrow stocks, and owes any dividends paid while the position is open; if the price falls too slowly, these costs can erase the gain.)
+- High short interest means a stock is about to fall. (It shows many investors are bearish, but it also raises the risk of a short squeeze, in which a rising price forces shorts to buy back and pushes the price higher.)
+
 ## Questions
 
 ```yaml

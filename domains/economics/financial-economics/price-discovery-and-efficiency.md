@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Price discovery is the process by which new information is incorporated into prices through trading. Efficient markets require that prices quickly and accurately reflect all available information. However, frictions (transactions costs, information asymmetry, limits to arbitrage) can slow discovery and create mispricing opportunities.
 
+## How It's Best Learned
+Trace one piece of news through a simple market. Start with a stock quoted at $40, let one trader learn it is worth $50, and track how market makers revise their bid and ask after each buy order until trades settle near the new value. Then rerun the story for bad news when short selling is banned, and compare how quickly the price adjusts.
+
+## Common Misconceptions
+- If markets are efficient, prices jump to the right level the instant news exists, so price discovery takes no time. (Efficiency describes where prices end up; discovery is the trading process that gets them there, and it can take time when information is private or hard to interpret.)
+- The price moves toward the new value only when traders who have the news buy or sell. (Market makers and other traders infer information from the order flow and revise their quotes and beliefs, which moves the price too.)
+- A known mispricing is free money, so arbitrageurs will correct it at once. (Correcting it takes capital and carries risk, because the gap can widen before it closes; funding limits and short-sale constraints let mispricings persist.)
+
 ## Questions
 
 ```yaml
