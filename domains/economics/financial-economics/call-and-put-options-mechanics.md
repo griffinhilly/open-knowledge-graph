@@ -26,6 +26,11 @@ A call option gives the right (not obligation) to buy at a strike price; a put g
 ## How It's Best Learned
 Draw payoff diagrams for long/short calls and puts at various strikes. Calculate payoffs at different stock prices and understand when exercise is optimal.
 
+## Common Misconceptions
+- Buying a put obliges you to sell the stock. (The put buyer has the right to sell at K. The obligation sits with the put writer, who must buy if the holder exercises.)
+- The payoff max(S − K, 0) is the profit. (The payoff ignores the premium. Profit is payoff minus premium, so a call with K = $50 bought for $3 finishes in the money at S = $52 and still loses $1.)
+- A long put is the opposite position to a long call. (The opposite of a long call is a short call. A long put also gains when the stock falls, but its loss is capped at the premium, while a short call's loss has no cap.)
+
 ## Questions
 
 ```yaml
@@ -73,6 +78,6 @@ A **call option** gives you the right to buy an asset at a predetermined **strik
 
 A **put option** is the mirror image: the right to sell at strike K. If S = $30 and K = $50, you exercise by selling something worth $30 for $50 — a $20 gain. If S = $60, there is no point selling at $50 when you could sell in the market for $60, so you let the put expire. Payoff: max(K − S, 0). Puts increase in value when the underlying falls; calls increase in value when the underlying rises. This asymmetry is the defining feature of options: unlimited upside (for calls) or large downside protection (for puts), with losses capped at the premium paid.
 
-The **European versus American** distinction matters for when exercise can happen. European options can only be exercised at expiration; American options can be exercised at any point before expiration. For a non-dividend-paying stock, it is almost never optimal to exercise an American call early — the option has **time value** that you sacrifice by exercising before maturity. Early exercise of American puts can be optimal, however: if a stock collapses near zero, you might prefer the certainty of the K − S payoff now rather than waiting while time value decays.
+The **European versus American** distinction matters for when exercise can happen. European options can only be exercised at expiration; American options can be exercised at any point before expiration. For a non-dividend-paying stock, it is almost never optimal to exercise an American call early — the option has **time value** that you sacrifice by exercising before maturity. Early exercise of American puts can be optimal, however: if a stock collapses near zero, you might prefer the K − S payoff now, because the strike received today earns interest and the stock cannot fall below zero, which caps the gain from waiting.
 
 The payoff diagrams you drew in your prerequisite course encode a crucial point about who bears risk. The long call buyer has a limited loss (premium paid) and theoretically unlimited gain. The short call writer — the person on the other side — has limited gain (premium received) and unlimited potential loss. Long and short positions in the same option are perfect opposites in their risk profiles. This zero-sum structure at expiration is why options are central to hedging: for every risk-taker who wants exposure to a price move, there is a hedger who wants to transfer that exact risk away.

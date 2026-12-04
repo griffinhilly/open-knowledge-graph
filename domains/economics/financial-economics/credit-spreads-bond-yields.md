@@ -26,6 +26,12 @@ Credit spreads are the difference between a corporate bond's yield and a risk-fr
 ## How It's Best Learned
 Compare yields across bond issuers with different credit ratings and maturities. Track how spreads move during economic downturns versus expansions. Use credit spread data to infer market expectations about default probability.
 
+## Common Misconceptions
+- A bond's price moves only when interest rates change. (The issuer's credit spread can widen on its own news, which lowers the price while Treasury yields stay put.)
+- A 120-basis-point spread means a 1.2% chance of default each year. (The spread covers expected loss, which is default probability times the share lost, plus premiums for risk. With 40% recovery, a 120-point spread from defaults alone would imply about a 2% annual default rate, and the premiums mean the realized default rate is usually lower than that.)
+- Investment-grade bonds cannot default. (They default rarely, but they do default, and their spreads can still widen sharply in a downturn.)
+- A higher coupon means a wider spread. (The spread compares yields, which depend on price as well as coupon. A corporate bond trading below par can have a low coupon and a wide spread.)
+
 ## Questions
 
 ```yaml

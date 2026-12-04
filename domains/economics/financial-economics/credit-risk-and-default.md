@@ -26,6 +26,11 @@ Default probability (PD) and loss given default (LGD) are the core inputs to cre
 ## How It's Best Learned
 Extract implied default probabilities from bond yield spreads and compare to historical default rates for the same rating category. Examine how recovery rates vary by bond seniority.
 
+## Common Misconceptions
+- PD is the share of the debt that will be lost. (PD is the chance that default happens. The share lost if it does is LGD, and expected loss multiplies PD, LGD and the exposure.)
+- A 2% annual PD means a 2% chance of default over a 10-year bond's life. (Default chances build up year by year. With a constant 2% annual PD, the chance of default within 10 years is 1 − 0.98¹⁰, about 18%.)
+- A PD backed out of a credit spread is the real-world chance of default. (Spreads also pay for risk and liquidity, so PDs implied by spreads tend to exceed the default rates later observed.)
+
 ## Questions
 
 ```yaml

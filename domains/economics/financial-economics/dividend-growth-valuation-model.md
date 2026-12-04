@@ -24,6 +24,11 @@ The Gordon growth model prices stock as P = D₁ / (r − g), where D₁ is next
 ## How It's Best Learned
 Estimate sustainable growth rate from payout ratio and ROE. Compare model predictions to market prices and assess sensitivity to growth and return assumptions.
 
+## Common Misconceptions
+- Faster growth always raises the stock's value. (Growth funded by retained earnings adds value only when the return on the reinvested earnings exceeds the required return r. If that return (ROE) equals r, the price is E₁/r whatever the payout ratio.)
+- The numerator is the dividend just paid. (The formula uses next year's dividend, D₁ = D₀ × (1 + g). Plugging in D₀ understates the price by a factor of 1 + g.)
+- Any recent growth rate can serve as g. (g must be a rate the firm can sustain forever, which for a mature firm means at or below long-run nominal economic growth. A high recent rate belongs in the first stage of a two-stage model.)
+
 ## Questions
 
 ```yaml

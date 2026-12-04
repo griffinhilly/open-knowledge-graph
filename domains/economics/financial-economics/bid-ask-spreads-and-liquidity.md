@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The bid-ask spread is the transaction cost faced by traders, compensating dealers for order processing, inventory costs, and risk from adverse selection. Spreads widen when volatility or information asymmetry increases and narrow in liquid markets with many competitors. Liquidity varies significantly across assets and market conditions, affecting trading costs and execution strategy.
 
+## How It's Best Learned
+Work a two-outcome example that isolates adverse selection. A stock is worth $9 or $11 with equal odds, 20% of traders know which, and the rest are equally likely to buy or sell. Setting the ask equal to the expected value given a buy order gives $10.20, and the bid is $9.80. Raise the informed share to 40% and the spread doubles to $0.80.
+
+## Common Misconceptions
+- The spread is the market maker's profit. (Much of it covers costs: order processing, inventory risk and losses to better-informed traders. In a competitive market the market maker's economic profit can be close to zero.)
+- A narrow quoted spread means any size can trade at that price. (The quote holds only for the displayed depth. A large order uses up that depth and moves the price, so depth and resilience matter alongside the spread.)
+- Liquidity is a fixed property of an asset. (It changes with conditions. Spreads can widen sharply and depth can vanish within days during stress, as in March 2020.)
+
 ## Questions
 
 ```yaml

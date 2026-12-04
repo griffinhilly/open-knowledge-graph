@@ -27,6 +27,12 @@ The capital market line is the tangency line from the risk-free rate to the effi
 ## How It's Best Learned
 Plot the efficient frontier and identify the tangency portfolio. Show that the CML slope equals the Sharpe ratio of the market portfolio. Verify that all points on the CML offer better risk-return combinations than non-tangent portfolios.
 
+## Common Misconceptions
+- The CML and the efficient frontier are the same curve. (The frontier contains only risky assets. The CML is the straight line from the risk-free rate that touches the frontier at the tangency portfolio and lies above it everywhere else.)
+- Moving along the CML means changing which risky assets you hold. (Moving along it changes only the split between the risk-free asset and the same tangency portfolio. Points to the right of the tangency portfolio require borrowing.)
+- The CML gives the expected return of individual stocks. (The CML describes efficient portfolios and measures risk by total standard deviation. Individual stocks generally sit below it, and CAPM prices them with the security market line, which uses beta.)
+- Investors can borrow along the CML at the risk-free rate without limit. (The model assumes borrowing at the risk-free rate. Real investors usually borrow at a higher rate, which makes the line flatter beyond the tangency portfolio.)
+
 ## Questions
 
 ```yaml

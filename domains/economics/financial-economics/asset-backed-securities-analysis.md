@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Securitization pools cash-flowing assets (mortgages, auto loans, receivables) into tranched securities with different risk priorities. Senior tranches have priority in receiving payments and thus lower credit risk; junior and equity tranches absorb losses first. ABS valuation requires modeling prepayment risk, default rates, and recovery rates, which depend critically on macroeconomic conditions and portfolio composition.
 
+## How It's Best Learned
+Build a three-tranche waterfall on a $100 million pool: senior $80 million, mezzanine $15 million, equity $5 million. Apply pool losses of $3 million, $10 million and $25 million and record each tranche's loss. Only the $25 million case reaches the senior tranche, which loses $5 million. Then ask what kind of event could produce a 25% pool loss, which leads straight to default correlation.
+
+## Common Misconceptions
+- A AAA senior tranche is as safe as a AAA government bond. (The rating rests on model assumptions about default rates and correlation. Many AAA-rated subprime mortgage securities were downgraded in 2007–2008, and some took losses.)
+- Pooling many risky loans removes their risk. (Pooling spreads out borrower-specific risk, but a shared shock such as a national fall in house prices hits all borrowers at once. Tranching only reallocates the losses that remain.)
+- Falling interest rates are good news for every mortgage-backed security holder. (Lower rates bring refinancing, which returns principal early. Holders who paid a premium lose the future coupons they paid for and must reinvest at the lower rates.)
+
 ## Questions
 
 ```yaml

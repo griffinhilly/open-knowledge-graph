@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Dividend reinvestment plans automatically reinvest dividends into additional shares, enabling compounding without commission. For long-term investors, DRIPs can materially improve returns through compound growth. However, they create complex tax records (lot accounting, phantom gains) and do not change fundamental return—only the reinvestment mechanism relative to manually purchasing shares.
 
+## How It's Best Learned
+Track a DRIP for four quarters: 100 shares at a constant $50 with a $1 quarterly dividend. Each dividend buys more shares, ending at about 108.24 shares (100 × 1.02⁴). Record the four tax lots and the $412.16 of taxable dividends the investor received without any cash. Then let the price change each quarter to see lots with different cost bases.
+
+## Common Misconceptions
+- Reinvested dividends are not taxed until the shares are sold. (In a taxable U.S. account, reinvested dividends are taxed in the year they are paid, as if received in cash.)
+- A DRIP earns more than taking the cash and reinvesting it yourself. (At the same purchase price and with no costs, the results are identical. A DRIP helps by cutting costs, reinvesting automatically and sometimes offering a discount.)
+- Reinvested dividends raise the share count but not the cost basis. (Each reinvestment is a purchase that adds to cost basis. Leaving it out overstates the gain at sale, so the same money is taxed twice.)
+- A DRIP is a safe way to compound. (Reinvesting buys more of the same stock, which increases concentration in one company. The compounding is only as good as that company's returns.)
+
 ## Questions
 
 ```yaml

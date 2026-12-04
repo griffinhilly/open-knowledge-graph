@@ -27,6 +27,12 @@ Credit analysis evaluates the issuer's ability and willingness to repay debt, ex
 ## How It's Best Learned
 Analyze financial statements of bond issuers, calculate key metrics like debt/EBITDA and interest coverage ratios, and compare resulting credit opinions to market prices.
 
+## Common Misconceptions
+- A bond with a wider spread than its rating peers is a bargain. (The wider spread may reflect risks the rating misses. The bond is cheap only if independent analysis finds the credit stronger than the spread implies.)
+- The credit rating is the credit analysis. (Ratings change slowly and sort issuers into broad grades. Analysts form their own view from debt levels, interest coverage, liquidity, trends and covenants.)
+- Bondholders benefit from a company's success as much as shareholders do. (Bondholders receive at most their promised coupons and principal, so they gain little from strong results but can lose heavily in default. Credit analysis therefore concentrates on the downside.)
+- Strong current ratios mean a safe credit. (Ratios at a cyclical peak can flatter a company. Analysts check the trend and stress-test the ratios through a downturn.)
+
 ## Questions
 
 ```yaml
@@ -70,7 +76,7 @@ Analyze financial statements of bond issuers, calculate key metrics like debt/EB
 
 A corporate bond is a loan from the bondholder to the issuer, and the **credit spread** — the extra yield above the risk-free rate — is the market's price for the risk that the issuer won't repay. You've already learned that this spread compensates for expected default losses and a risk premium for uncertainty around those losses. Credit analysis is the fundamental work of deciding whether that spread is adequate compensation, too generous, or too stingy relative to the issuer's actual financial health. The goal is to form an independent view of creditworthiness and compare it to what the market implies.
 
-The analysis starts with the **issuer's financial structure**. The key question is: does this company generate enough cash to service its debt reliably, even under stress? The primary metrics are **leverage ratios** and **coverage ratios**. Debt/EBITDA (earnings before interest, taxes, depreciation, and amortization) measures how many years of operating cash flow it would take to pay off the debt — a ratio above 5x is typically considered high for most industries. The **interest coverage ratio** (EBITDA / interest expense) measures how comfortably operating earnings cover debt service — below 2x is a warning sign. These ratios must always be interpreted relative to the industry: capital-light software companies can sustain lower coverage ratios than utilities with predictable regulated revenue.
+The analysis starts with the **issuer's financial structure**. The key question is: does this company generate enough cash to service its debt reliably, even under stress? The primary metrics are **leverage ratios** and **coverage ratios**. Debt/EBITDA (earnings before interest, taxes, depreciation, and amortization) measures how many years of operating cash flow it would take to pay off the debt — a ratio above 5x is typically considered high for most industries. The **interest coverage ratio** (EBITDA / interest expense) measures how comfortably operating earnings cover debt service — below 2x is a warning sign. These ratios must always be interpreted relative to the industry: utilities with predictable regulated revenue can sustain lower coverage ratios than companies in more volatile industries.
 
 Beyond the numbers, credit analysis incorporates **qualitative factors**. Industry position matters: a market leader with durable competitive advantages can sustain more leverage than a commodity producer with volatile revenues. Management's track record with capital allocation is telling — have they historically used debt prudently, or have they repeatedly levered up for acquisitions? Covenant quality in the bond indenture constrains what management can do with bondholder money. **Bond selection** then uses this fundamental credit view to identify mispriced securities: if your analysis suggests a company deserves a BB rating but the market prices it like a B, the spread is too wide and the bond is cheap; if you think it deserves B but it's priced like BB, the spread is too tight and you avoid it or sell it.
 

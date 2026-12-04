@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Carry trades borrow in low-interest-rate currencies and lend in high-rate currencies, capturing interest rate differentials. Uncovered interest parity implies these excess returns should not exist if currencies adjust to equalize expected returns. However, persistent violations suggest risk premia or survey evidence of systematic currency forecast errors that traders exploit.
 
+## How It's Best Learned
+Work one year of a yen-to-real carry trade with interest rates of 1% and 10%. Per 100 borrowed, the profit is 110 × (1 + change in the real's value) − 101. That gives about +9 if the real holds steady, about 0 if it falls 8.2% (the UIP outcome), and −13 if it falls 20%. Comparing the cases shows how one sharp currency move can erase years of carry.
+
+## Common Misconceptions
+- The carry trade is a form of arbitrage. (Covered interest arbitrage hedges the currency risk with a forward; the carry trade leaves it open, so a fall in the target currency can wipe out the interest gain.)
+- Hedging the carry trade with a forward keeps the interest gain without the currency risk. (Under covered interest parity, the forward discount on the high-rate currency offsets the interest differential, so a fully hedged carry trade earns roughly nothing before costs.)
+- High-rate currencies depreciate by the interest gap, as UIP predicts. (In much of the historical data, high-rate currencies have depreciated less than the gap on average, and sometimes appreciated. This is the forward premium puzzle that carry trades exploit.)
+- Spreading the trade across many currency pairs removes crash risk. (A basket reduces risk specific to one currency, but carry crashes tend to hit target currencies together during global risk-off episodes.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +77,7 @@ Carry trades borrow in low-interest-rate currencies and lend in high-rate curren
 
 From your prerequisite on uncovered interest parity (UIP), you know the benchmark prediction: expected exchange rate depreciation should exactly offset the interest rate differential between two countries. If Brazil offers 10% annual interest and Japan offers 1%, UIP predicts the Brazilian real will depreciate 9% against the yen over the year, leaving investors indifferent between holding either currency's assets. The carry trade is a direct bet that UIP will fail — and historically, across many currency pairs and time periods, it has failed in a remarkably consistent direction.
 
-The mechanics are simple. A **carry trade** borrows in a low-yield **funding currency** (classically the Japanese yen or Swiss franc), converts to a high-yield **target currency** (Australian dollar, Brazilian real, Turkish lira), and invests in target-currency interest-bearing instruments. The gross profit is the **interest rate differential** — the "carry." If the exchange rate stays flat or depreciates less than UIP predicts, you pocket the spread. If the target currency appreciates (the opposite of UIP's prediction), you earn the carry plus a capital gain. The strategy pays off as long as UIP does not hold exactly.
+The mechanics are simple. A **carry trade** borrows in a low-yield **funding currency** (classically the Japanese yen or Swiss franc), converts to a high-yield **target currency** (Australian dollar, Brazilian real, Turkish lira), and invests in target-currency interest-bearing instruments. The gross profit is the **interest rate differential** — the "carry." If the exchange rate stays flat or depreciates less than UIP predicts, you pocket the spread. If the target currency appreciates (the opposite of UIP's prediction), you earn the carry plus a capital gain. The strategy pays off as long as the target currency does not depreciate by more than the interest rate differential.
 
 Why does UIP fail? The **forward premium puzzle** is the empirical finding that high-interest-rate currencies tend to appreciate, not depreciate, in the short run — the opposite of what UIP predicts. One framework interprets the carry premium as a **risk premium**: carry trades deliver small, steady gains most of the time but suffer large, sudden losses when **carry crashes** occur. This is the profile of selling insurance: you collect the premium repeatedly until the catastrophic event materializes. In 2008, as global risk appetite collapsed, carry traders simultaneously unwound positions — selling target currencies and buying yen — causing the yen to appreciate sharply and wiping out years of accumulated carry gains in weeks.
 

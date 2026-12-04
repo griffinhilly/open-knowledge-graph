@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Correlations between asset returns determine diversification benefits. Low or negative correlations reduce portfolio volatility; high correlations limit diversification gains. Covariance matrices are essential inputs to mean-variance optimization. Correlation instability across market regimes (correlation increases in crashes) complicates hedge strategies.
 
+## How It's Best Learned
+Build Σ for three assets with volatilities 10%, 20% and 20% and correlations 0.5 (assets 1 and 2), 0 (1 and 3) and −0.5 (2 and 3). With equal weights, w'Σw = 0.07/9, a volatility of about 8.8%, below the least volatile asset's. Then set the correlations to 0.9, 0.9 and −0.9 and show that weights (−1, 1, 1) give a negative variance.
+
+## Common Misconceptions
+- Covariance and correlation tell you the same thing. (Covariance carries the assets' units and volatilities; correlation divides them out. A large covariance can come from two very volatile assets with only modest correlation.)
+- Any table of pairwise correlations between −1 and 1 is a valid correlation matrix. (The entries must be jointly consistent, which means the matrix must be positive semi-definite. Correlations of 0.9, 0.9 and −0.9 among three assets fail that test.)
+- Correlations estimated in calm markets will hold in a crisis. (Correlations among many risky assets have risen sharply in past crises, so a matrix estimated in calm periods can overstate diversification.)
+- Adding more assets to the optimizer always improves the estimate. (With N assets there are N(N−1)/2 covariances to estimate, and the sample matrix is singular when observations do not exceed assets. Estimation noise then pushes the optimizer toward extreme weights.)
+
 ## Questions
 
 ```yaml

@@ -1,0 +1,81 @@
+domains/economics/financial-economics/american-option-exercise-decisions.md	mis	8	0	ok
+domains/economics/financial-economics/american-option-exercise-decisions.md	old:core	1	1	fixed	writer flag: "(time value exceeds intrinsic value)" is false for deep ITM calls; the reason is that the option is worth more than its intrinsic value (positive time value)
+domains/economics/financial-economics/american-vs-european-options.md	mis	8	0	ok
+domains/economics/financial-economics/american-vs-european-options.md	old:core	2	2	fixed	writer flag: "early exercise feature gives American options greater value" contradicts the file's own Q3/Q4 (equal for calls on non-dividend stocks) -> "can give"; "Closed-form pricing exists only for Europeans; Americans require numerical methods" -> "exists for Europeans; most Americans require" (perpetual American put has a closed form; American call on a non-dividend stock equals the European)
+domains/economics/financial-economics/asset-allocation-framework.md	mis	8	0	ok
+domains/economics/financial-economics/asset-allocation-framework.md	old:explainer	1	1	fixed	writer flag: "constraints OLS-style optimization ignores" -> "constraints that pure mean-variance optimization ignores"
+domains/economics/financial-economics/asset-allocation-framework.md	old:q:0	0	0	ok	Note only, not edited: Brinson-Hood-Beebower's ~90% is time-series variance within a fund, not cross-investor return differences (Ibbotson-Kaplan 2000 ~40% cross-sectionally). Q1's stem holds the same securities in both portfolios, so the key still stands; explanation and Explainer wording are loose
+domains/economics/financial-economics/asset-backed-securities-analysis.md	how	3	0	ok	waterfall verified: $3M equity only; $10M equity 5 + mezz 5; $25M equity 5 + mezz 15 + senior 5
+domains/economics/financial-economics/asset-backed-securities-analysis.md	mis	6	0	ok
+domains/economics/financial-economics/behavioral-biases-investor-psychology.md	mis	8	0	ok
+domains/economics/financial-economics/behavioral-biases-investor-psychology.md	old:q:4:answer	1	1	fixed	writer flag: long-term reversal credited to loss aversion and anchoring "underreacting to bad news"; underreaction produces drift (the file's own anchoring and disposition-effect paragraphs say so). Now credited to overreaction to long runs of news (De Bondt-Thaler)
+domains/economics/financial-economics/behavioral-biases-investor-psychology.md	old:explainer	1	1	fixed	same inconsistency in the final paragraph: now overconfidence, herding and anchoring-driven underreaction -> momentum; overreaction to long runs of news -> long-term mean reversion
+domains/economics/financial-economics/bid-ask-spreads-and-liquidity.md	how	4	0	ok	Glosten-Milgrom arithmetic verified: P(V=11|buy)=0.6 -> ask 10.20, bid 9.80; at 40% informed P=0.7 -> 10.40/9.60, spread 0.80
+domains/economics/financial-economics/bid-ask-spreads-and-liquidity.md	mis	6	0	ok
+domains/economics/financial-economics/binomial-option-pricing-model.md	mis	8	0	ok
+domains/economics/financial-economics/bond-convexity-price-effects.md	mis	8	0	ok
+domains/economics/financial-economics/bond-convexity-price-effects.md	old:core	1	1	fixed	writer flag: "ΔP ≈ -D × Δy + (C/2)(Δy)²" -> "ΔP/P ≈" (matches Q1 and Explainer)
+domains/economics/financial-economics/bond-convexity-price-effects.md	old:q:3:explanation	1	1	fixed	writer flag: (Δy)² for 10bp was 0.0001 and for 200bp 0.04; correct values 0.000001 and 0.0004 (400x ratio unchanged)
+domains/economics/financial-economics/bond-convexity-price-effects.md	old:explainer	1	1	fixed	writer flag: "200 basis point move, (Δy)² = 0.04" -> 0.0004
+domains/economics/financial-economics/bond-convexity-price-effects.md	old:q:4:answer	1	1	fixed	writer flag: garbled "with symmetric asymmetric benefit" -> "and the asymmetric benefit that comes with it"
+domains/economics/financial-economics/bond-convexity-price-effects.md	old:q:1:explanation	1	1	fixed	"Higher convexity is always preferable when holding duration constant" contradicts the priced-convexity point (Q3 explanation, new misconception 4); dropped "always preferable"
+domains/economics/financial-economics/bond-immunization-liability-matching.md	mis	8	0	ok
+domains/economics/financial-economics/bond-immunization-liability-matching.md	old:explainer	1	1	fixed	writer flag: duration matched to the horizon is Macaulay, not modified; "modified duration" -> "Macaulay duration"
+domains/economics/financial-economics/bond-immunization-strategies.md	mis	6	0	ok
+domains/economics/financial-economics/bond-immunization-strategies.md	old:core	1	1	fixed	writer flag: "Higher-order immunization (contingent immunization)" mislabels contingent immunization (active management with an immunization floor, as the Explainer says); parenthetical removed
+domains/economics/financial-economics/bond-immunization-strategies.md	old:explainer	1	1	fixed	writer flag: "modified duration of 8" -> "Macaulay duration of 8"
+domains/economics/financial-economics/bond-immunization-strategies.md	old:explainer	0	0	ok	Note only, not edited: "matches both the duration and the convexity" — Redington needs asset convexity at least equal to liability convexity; some texts do describe convexity matching, so left
+domains/economics/financial-economics/bond-portfolio-strategies.md	how	5	0	ok	verified with annual compounding: barbell durations 0.625x2 + 0.375x10 = 5; ±100bp leads 6.4c and 7.3c; twist +50bp 2y / -50bp 10y gives +$1.242
+domains/economics/financial-economics/bond-portfolio-strategies.md	mis	6	0	ok
+domains/economics/financial-economics/bond-portfolio-strategies.md	old:explainer	0	0	ok	Note only, not edited: "Barbells outperform bullets ... when it steepens from the short end" is doubtful (duration-matched barbells usually lag in steepeners); ladder "similar to the expectations hypothesis prediction" is loose
+domains/economics/financial-economics/call-and-put-options-mechanics.md	mis	6	0	ok
+domains/economics/financial-economics/call-and-put-options-mechanics.md	old:explainer	1	1	fixed	writer flag: early put exercise reason "rather than waiting while time value decays" -> strike received today earns interest and the stock cannot fall below zero
+domains/economics/financial-economics/capital-market-line.md	mis	8	0	ok
+domains/economics/financial-economics/carry-trade-currency-strategies.md	how	5	0	ok	verified: 110x1 - 101 = 9; UIP depreciation 1 - 1.01/1.10 = 8.18%; 110x0.8 - 101 = -13
+domains/economics/financial-economics/carry-trade-currency-strategies.md	mis	8	0	ok
+domains/economics/financial-economics/carry-trade-currency-strategies.md	old:explainer	1	1	fixed	writer flag: "pays off as long as UIP does not hold exactly" is false (loses if the target currency falls by more than the differential); now says exactly that
+domains/economics/financial-economics/carry-trade-currency-strategies.md	old:q:0+q:2	0	0	ok	Note only, not edited: "dominant modern view" / "broadly understood as a risk premium" overstate consensus; the Core Idea itself also cites forecast errors
+domains/economics/financial-economics/collateral-haircut-valuation.md	how	4	0	ok	verified: at 20% haircut, 95 - X <= 0.8(100 - X) gives X = 75; or add $15 equity
+domains/economics/financial-economics/collateral-haircut-valuation.md	mis	8	1	fixed	bullet 4 correction "Low haircuts reflect recent calm" overgeneralized: Treasury haircuts are low because of safety and depth, as the Explainer says; qualified to "Low haircuts on risky collateral can reflect recent calm rather than lasting safety"
+domains/economics/financial-economics/collateral-haircut-valuation.md	old:q:4:explanation	1	1	fixed	writer flag: MBS haircuts rose "nearly overnight"; the documented rise (IMF GFSR Apr 2007 vs Aug 2008; Gorton-Metrick haircut index) ran over 2007-2008; -> "Between 2007 and 2008"
+domains/economics/financial-economics/collateral-haircut-valuation.md	old:explainer	1	1	fixed	same "nearly overnight" -> "between 2007 and 2008"
+domains/economics/financial-economics/copula-joint-distribution-modeling.md	how	2	0	ok	plausible magnitudes: Gaussian rho=0.5 joint-1% ~0.12% (~120 of 100k); t(3) roughly 2x or more; count falls toward Gaussian as df rises
+domains/economics/financial-economics/copula-joint-distribution-modeling.md	mis	6	0	ok
+domains/economics/financial-economics/copula-joint-distribution-modeling.md	old:q:0:explanation	1	1	fixed	writer flag: "probability of both ... extreme losses is nearly zero" overstated; now "shrinks toward zero as the losses considered become more extreme"
+domains/economics/financial-economics/copula-joint-distribution-modeling.md	old:q:3:explanation	1	1	fixed	writer flag: "correlation 0.9 ... extreme losses are nearly independent" false at practical quantiles (P(joint 1% | one) ~0.5); now states zero tail dependence as a limit
+domains/economics/financial-economics/copula-joint-distribution-modeling.md	old:q:3	0	0	ok	Note only, not edited: keyed-false statement "simultaneous extreme losses ... highly probable" under a high-correlation Gaussian copula is debatable at practical quantiles; Core Idea "(correlations are low in extreme moves)" and Explainer "nearly independent" share the overstatement
+domains/economics/financial-economics/corporate-bond-credit-spreads.md	mis	8	0	ok
+domains/economics/financial-economics/corporate-bond-credit-spreads.md	old:how	2	2	fixed	writer flag: How section sat after the Explainer; moved to the canonical slot after Core Idea. "(spread × recovery-adjusted default probability)" was muddled; -> "spread-implied default rate (spread ÷ loss given default)"
+domains/economics/financial-economics/correlation-and-covariance-matrices.md	how	4	0	ok	verified: sum of Σ entries 0.09 - 0.02 = 0.07, /9 -> vol 8.82%; (-1,1,1) gives 0.09 - 0.144 = -0.054 (det of the 0.9/0.9/-0.9 matrix = -2.89)
+domains/economics/financial-economics/correlation-and-covariance-matrices.md	mis	8	0	ok
+domains/economics/financial-economics/correlation-and-covariance-matrices.md	old:q:0	0	0	ok	Note only, not edited: stem pairs equities with "bonds" at -0.2; stock-Treasury correlation fell in 2008 (flight to quality), so the key fits risky assets only; a fix needs a stem rewrite
+domains/economics/financial-economics/correlation-covariance-assets.md	mis	8	0	ok
+domains/economics/financial-economics/correlation-covariance-assets.md	old:explainer	1	1	fixed	writer flag: stocks-and-bonds correlations "spike toward +1 during crises" is false for stocks vs Treasuries; now "Correlations among risky assets, such as domestic and international equities, tend to rise sharply"
+domains/economics/financial-economics/cost-of-equity-capm.md	mis	8	0	ok
+domains/economics/financial-economics/cost-of-equity-capm.md	old:q:1:explanation	1	1	fixed	writer flag: "Both firms likely have high total volatility" is unlikely for a beta-0.4 utility; -> "Whatever each firm's total volatility"
+domains/economics/financial-economics/credit-analysis-bond-selection.md	mis	8	0	ok
+domains/economics/financial-economics/credit-analysis-bond-selection.md	old:explainer	1	1	fixed	writer flag: coverage comparison was reversed and contradicted Q1; -> "utilities with predictable regulated revenue can sustain lower coverage ratios than companies in more volatile industries"
+domains/economics/financial-economics/credit-risk-and-default.md	mis	6	0	ok	verified 1 - 0.98^10 = 18.3%
+domains/economics/financial-economics/credit-spreads-bond-yields.md	mis	8	0	ok
+domains/economics/financial-economics/currency-derivatives-and-hedging.md	how	3	0	ok	verified F = 1.155/1.03 = 1.121359; put 1.10M - 20k = 1,080,000; 1.25M - 20k = 1,230,000
+domains/economics/financial-economics/currency-derivatives-and-hedging.md	mis	6	0	ok
+domains/economics/financial-economics/currency-derivatives-and-hedging.md	old:questions	1	1	fixed	two ## Questions blocks merged into one yaml block. Before: 2 blocks, 5 + 5 = 10 items. After: 1 block, 10 items; 0 exact duplicates dropped (the two uncertain-amount put items and the two forward-not-a-forecast items differ in wording and polarity, so both kept). Sections now Core -> How -> Misconceptions -> Questions -> Explainer
+domains/economics/financial-economics/currency-derivatives-and-hedging.md	old:q:9:answer	1	1	fixed	writer flag: "home rate lower than foreign -> forward at a premium (the hedge costs something in expectation)" reversed under the file's F = S(1+r_d)/(1+r_f); now "the foreign currency trades at a forward discount (F below S), so selling it forward locks in less than today's spot rate"
+domains/economics/financial-economics/currency-derivatives-and-hedging.md	old:q:3	0	0	ok	Note only, not edited: "put is more valuable than a forward" (keyed true) is loose; a forward is worth zero at inception, so the comparison is trivially true
+domains/economics/financial-economics/default-recovery-modeling.md	how	4	0	ok	verified: 0.05x0.6x2M = 60k; 0.12x0.75x2M = 180k; 3%/0.6 = 5%
+domains/economics/financial-economics/default-recovery-modeling.md	mis	6	0	ok
+domains/economics/financial-economics/default-recovery-modeling.md	old:q:1:explanation	1	1	fixed	writer flag: banks "hold regulatory capital for" expected loss; under Basel IRB capital targets unexpected loss and EL is covered by provisions (the file's own Q5 says so); -> "set aside loan-loss provisions for it"
+domains/economics/financial-economics/default-recovery-modeling.md	old:explainer	1	1	fixed	same: "hold regulatory capital against it" -> "set aside loan-loss provisions for it"
+domains/economics/financial-economics/default-recovery-modeling.md	old:q:0+q:3	0	0	ok	Note only, not edited: Q1 stem calls a 3% spread-read PD an "overestimate" while ignoring LGD would understate the risk-neutral PD (5%); Q1/Q4 credit only the liquidity premium, omitting the default-risk premium
+domains/economics/financial-economics/diversification-benefits-correlated.md	mis	8	0	ok
+domains/economics/financial-economics/diversification-benefits-correlated.md	old:q:3:explanation	2	2	fixed	writer flag: "Only with negative or zero correlation can combining assets produce a portfolio less volatile than the lowest-volatility component" is false; true condition rho < σ_min/σ_max (e.g. 10%/30% vols, rho 0.2). Also "not to the level of the best single asset" -> "not necessarily". Keyed-false "usually" remains debatable
+domains/economics/financial-economics/diversification-benefits-correlated.md	old:how	1	1	fixed	writer flag: "negative correlation allows higher returns with lower total risk" contradicts new misconception 1 (correlation does not change expected return); -> "lower correlation reduces the risk of any mix that holds both assets, while each mix's expected return stays the same"
+domains/economics/financial-economics/dividend-growth-valuation-model.md	mis	6	0	ok	verified ROE = r gives P = E1(1-b)/(r - b·r) = E1/r
+domains/economics/financial-economics/dividend-growth-valuation-model.md	old:q:2	0	0	ok	Note only, not edited: keying "higher sustainable growth -> higher price, most else equal" as false is debatable; true with D1 fixed, depends on ROE vs r with retention-funded growth
+domains/economics/financial-economics/dividend-reinvestment-mechanics.md	how	3	0	ok	verified 100x1.02^4 = 108.24; dividends 100 + 102 + 104.04 + 106.12 = 412.16
+domains/economics/financial-economics/dividend-reinvestment-mechanics.md	mis	8	0	ok
+domains/economics/financial-economics/dividend-reinvestment-mechanics.md	old:core	0	0	ok	Note only, not edited: "DRIPs can materially improve returns through compound growth" sits uneasily with "do not change fundamental return" and the new misconception 2; ambiguous baseline, not clearly false
+domains/economics/financial-economics/earnings-multiple-valuation.md	mis	8	0	ok
+domains/economics/financial-economics/earnings-multiple-valuation.md	old:core	0	0	ok	Note only, not edited: Core Idea uses trailing form payout(1+g)/(r-g), Questions and Explainer use forward form payout/(r-g); neither labels which P/E
+domains/economics/financial-economics/efficient-frontier-construction.md	mis	8	0	ok
+domains/economics/financial-economics/efficient-frontier-construction.md	old:explainer	0	0	ok	Note only, not edited: "efficiency gains from optimization over equal-weighting can be substantial" holds in-sample; out-of-sample studies (DeMiguel-Garlappi-Uppal 2009) find 1/N hard to beat

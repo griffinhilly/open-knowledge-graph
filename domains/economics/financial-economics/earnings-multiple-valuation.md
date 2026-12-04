@@ -30,6 +30,12 @@ Earnings multiples (P/E, PEG, EV/EBITDA) provide simple relative valuation by co
 ## How It's Best Learned
 Compare valuation multiples across a peer group and create a simple model linking multiples to fundamentals like growth and ROE.
 
+## Common Misconceptions
+- A P/E below the peer average means the stock is cheap. (A lower P/E can reflect slower expected growth, higher risk or a lower payout. It points to mispricing only after those differences are ruled out.)
+- Enterprise value is market capitalization under another name. (Enterprise value adds debt and subtracts cash, so it measures the claims of all capital providers. That is why it is paired with EBITDA, which is earned before interest is paid.)
+- Any value measure can be divided by any earnings measure. (Numerator and denominator must belong to the same claimants: equity value with net income, enterprise value with EBITDA or EBIT. Mixing them, as in market cap over EBITDA, distorts comparisons between firms with different debt.)
+- A PEG ratio below 1 proves a stock is undervalued. (PEG is a rule of thumb. It ignores risk and how long growth will last, so two firms with the same PEG can deserve different multiples.)
+
 ## Questions
 
 ```yaml

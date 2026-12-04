@@ -32,6 +32,12 @@ The binomial model assumes stock price moves up (u) or down (d) in each period. 
 ## How It's Best Learned
 Value a one-period option by constructing a replicating portfolio. Then extend to multi-period binomial trees and verify that option value converges to Black-Scholes as time steps increase.
 
+## Common Misconceptions
+- The risk-neutral probability p* is the market's forecast that the stock will rise. (p* is the weight that makes the stock's expected return equal the risk-free rate. It is a pricing device and generally differs from the real-world probability.)
+- Discounting the real-world expected payoff at the risk-free rate gives the option price. (That shortcut works only with risk-neutral probabilities. With real-world probabilities the right discount rate would include a risk premium that is hard to pin down, which is why replication avoids probabilities altogether.)
+- The hedge ratio Δ is set once and held until expiration. (In a multi-period tree Δ is recomputed at each node, so the replicating portfolio must be rebalanced as the stock price moves.)
+- The model is unrealistic because the stock can take only two values. (That is true for one step. With many short steps the tree produces a wide range of prices, and the binomial price of a European option converges to the Black-Scholes price.)
+
 ## Questions
 
 ```yaml

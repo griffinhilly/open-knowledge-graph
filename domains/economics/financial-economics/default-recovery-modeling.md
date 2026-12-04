@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Default probability (PD) and loss given default (LGD, or recovery rate R = 1 - LGD) are critical parameters for credit risk management. Expected loss equals PD × LGD × Exposure, and bond yields must compensate for expected losses plus credit risk premium. Recovery rates vary substantially by seniority, collateral, and industry, requiring careful empirical estimation.
 
+## How It's Best Learned
+Start with a $2 million loan with a 5% PD and 40% recovery, so EL = 0.05 × 0.60 × $2 million = $60,000. Rerun it as a downturn with PD 12% and recovery 25%: EL rises to $180,000, three times as much, because both inputs worsen together. Then back out the PD implied by a 3% spread at 40% recovery (3% ÷ 0.6 = 5%) and list what else the spread might be paying for.
+
+## Common Misconceptions
+- Recovery rates are a fixed constant such as 40%. (Recovery varies with seniority, collateral and industry, and it tends to fall in downturns, when defaults are also highest.)
+- Expected loss is the most a lender should plan to lose. (Expected loss is an average. Losses in a bad year can far exceed it, which is why banks hold capital against unexpected loss.)
+- A high expected recovery makes a loan safe. (Recovery lowers the loss if default happens but leaves the chance of default unchanged. Expected loss depends on both.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Default probability (PD) and loss given default (LGD, or recovery rate R = 1 - L
     - "$40,000"
     - "$4,000"
   answer: 0
-  explanation: "Expected Loss = PD × LGD × EAD. LGD = 1 − recovery rate = 1 − 0.40 = 0.60. EL = 0.05 × 0.60 × $2,000,000 = $60,000. Note that option B ($100,000) is the result of using 5% × $2M, ignoring recovery — a common error that conflates PD with loss rate. Banks price this $60,000 expected loss into their lending spread and hold regulatory capital for it."
+  explanation: "Expected Loss = PD × LGD × EAD. LGD = 1 − recovery rate = 1 − 0.40 = 0.60. EL = 0.05 × 0.60 × $2,000,000 = $60,000. Note that option B ($100,000) is the result of using 5% × $2M, ignoring recovery — a common error that conflates PD with loss rate. Banks price this $60,000 expected loss into their lending spread and set aside loan-loss provisions for it."
 
 - question: "During a severe economic downturn, default rates and recovery rates tend to move in opposite directions — as defaults rise, recoveries fall — amplifying credit losses beyond what simple expected-loss calculations predict."
   type: true-false
@@ -71,6 +79,6 @@ From your study of credit risk and default, you know that lenders face two disti
 
 **Recovery rate (R)** is the fraction of face value recovered in default; **loss given default (LGD)** = 1 − R is the fraction permanently lost. Empirically, recovery rates vary enormously by position in the capital structure. Secured senior debt historically recovers 60–70 cents on the dollar; junior unsecured bonds recover 30–40 cents; equity recovers close to nothing. Collateral quality and industry matter too — asset-heavy industries like real estate have higher recoveries than service firms with few tangible assets. Crucially, recoveries tend to fall during systemic crises (fire-sale asset values), exactly when defaults are highest. This negative correlation between PD and recovery — both worsening together — means credit portfolios suffer more in downturns than simple averages suggest.
 
-The three components combine into **expected loss (EL) = PD × LGD × Exposure at Default (EAD)**. This formula is the foundation of bank credit risk management and regulatory capital requirements under the Basel accords. A $1 million loan with a 2% annual PD and 40% LGD has an expected annual loss of $8,000. Banks price this expected loss into their lending spreads and hold regulatory capital against it. The **unexpected loss** — the volatility around the expected loss — drives economic capital requirements and depends heavily on correlation: when many borrowers default simultaneously in a downturn, losses cluster and can far exceed the sum of individual expected losses.
+The three components combine into **expected loss (EL) = PD × LGD × Exposure at Default (EAD)**. This formula is the foundation of bank credit risk management and regulatory capital requirements under the Basel accords. A $1 million loan with a 2% annual PD and 40% LGD has an expected annual loss of $8,000. Banks price this expected loss into their lending spreads and set aside loan-loss provisions for it. The **unexpected loss** — the volatility around the expected loss — drives economic capital requirements and depends heavily on correlation: when many borrowers default simultaneously in a downturn, losses cluster and can far exceed the sum of individual expected losses.
 
 Credit spreads connect these parameters to observable bond prices. Under risk-neutral pricing, the credit spread approximately equals PD × LGD for short maturities. This allows you to back out market-implied PDs from bond prices given an assumed recovery rate. In practice, spreads also embed a liquidity premium, so market-implied PDs systematically overstate actual default probabilities — an important caveat when using spread data for empirical credit analysis.

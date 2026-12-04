@@ -24,6 +24,12 @@ Investors exhibit systematic biases: loss aversion (fear losses more than gains)
 ## How It's Best Learned
 Document examples of bias-driven trading (e.g., IPO bubbles, market crashes). Compare returns of contrarian strategies (betting against biases) to market indices over long horizons.
 
+## Common Misconceptions
+- Behavioral biases affect amateurs, while professionals trade rationally. (The disposition effect has also been documented among mutual fund managers and professional traders, and career risk gives fund managers a reason to herd.)
+- Loss aversion makes investors quick to sell losing stocks. (It tends to do the opposite. Investors hold losers to avoid realizing the loss and sell winners to lock in gains, the pattern called the disposition effect.)
+- Once a bias is widely known, the mispricing it causes disappears. (Correcting a mispricing takes capital willing to bear risk and costs, and betting against the crowd can lose money before prices converge, so some anomalies persist after they are documented.)
+- Overconfidence means expecting prices to rise. (Overconfidence means overrating the precision of one's own information or skill. Its clearest market sign is excessive trading, which can happen in rising or falling markets.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +65,7 @@ Document examples of bias-driven trading (e.g., IPO bubbles, market crashes). Co
 
 - question: "Why can both contrarian strategies (buying last year's losers) and momentum strategies (buying last year's winners) earn positive returns, even though they seem to contradict each other?"
   type: short-answer
-  answer: "The two strategies operate at different time horizons and exploit different biases. Momentum works over short horizons (3–12 months): overconfidence and herding amplify price trends as investors pile into recent winners, creating persistent short-term drift. Contrarian strategies work over long horizons (3–5 years): loss aversion and anchoring cause investors to underreact to bad news and hold losers too long, but eventually prices mean-revert as fundamentals reassert. The biases that generate short-term momentum are different from those that create long-term reversals, so both strategies can simultaneously exploit behavioral inefficiencies at their respective time scales."
+  answer: "The two strategies operate at different time horizons and exploit different biases. Momentum works over short horizons (3–12 months): overconfidence and herding amplify price trends as investors pile into recent winners, creating persistent short-term drift. Contrarian strategies work over long horizons (3–5 years): investors overreact to long runs of good or bad news and push prices too far, and eventually prices mean-revert as fundamentals reassert. The biases that generate short-term momentum are different from those that create long-term reversals, so both strategies can simultaneously exploit behavioral inefficiencies at their respective time scales."
   explanation: "This apparent paradox dissolves once you recognize that behavioral biases operate at different frequencies. The short-term world is dominated by trend-following and overconfidence; the long-term world corrects the errors those biases create. Both strategies require discipline to execute precisely when the biases are strongest — momentum requires buying what has just gone up (feels uncomfortable), while contrarian investing requires buying what everyone is fleeing (even more uncomfortable)."
 ```
 
@@ -75,6 +81,6 @@ From behavioral finance you already know that real investors systematically devi
 
 **Anchoring** is the cognitive tendency to rely heavily on the first piece of numerical information encountered when making estimates. Investors anchor on arbitrary reference points: the price they paid for a stock (the "purchase price anchor"), the 52-week high or low, or a recently published earnings estimate. This slows the incorporation of new information into prices, creating underreaction: after earnings surprises, prices drift gradually toward fair value over weeks or months rather than adjusting instantaneously as efficient market theory predicts. The post-earnings announcement drift anomaly — one of the most robust in empirical finance — is partly explained by anchoring on prior expectations.
 
-Understanding these biases collectively explains why **contrarian strategies** (buying last year's losers, selling last year's winners) and **momentum strategies** (doing the opposite over shorter horizons) can both earn positive returns in different time windows. Overconfidence and herding create short-term momentum; loss aversion and anchoring create long-term mean reversion. Exploiting these patterns requires disciplined rule-following precisely when the biases are strongest — which is also psychologically the hardest time to act against the crowd.
+Understanding these biases collectively explains why **contrarian strategies** (buying last year's losers, selling last year's winners) and **momentum strategies** (doing the opposite over shorter horizons) can both earn positive returns in different time windows. Overconfidence and herding, along with the underreaction that anchoring causes, create short-term momentum; overreaction to long runs of news creates long-term mean reversion. Exploiting these patterns requires disciplined rule-following precisely when the biases are strongest — which is also psychologically the hardest time to act against the crowd.
 
 

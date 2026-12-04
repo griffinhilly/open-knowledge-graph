@@ -22,10 +22,16 @@ status: validated
 # Optimal Exercise Decisions for American Options
 
 ## Core Idea
-American options' early exercise feature has value when receiving the intrinsic value immediately dominates holding the option. For calls on non-dividend-paying stocks, early exercise is never optimal (time value exceeds intrinsic value). For puts, deep in-the-money puts may warrant early exercise. Dividend-paying stocks complicate decisions: large upcoming dividends can make early call exercise optimal.
+American options' early exercise feature has value when receiving the intrinsic value immediately dominates holding the option. For calls on non-dividend-paying stocks, early exercise is never optimal (the option is worth more than its intrinsic value). For puts, deep in-the-money puts may warrant early exercise. Dividend-paying stocks complicate decisions: large upcoming dividends can make early call exercise optimal.
 
 ## How It's Best Learned
 Use binomial trees to solve the optimal exercise boundary and compare American and European option values under different scenarios.
+
+## Common Misconceptions
+- A deep in-the-money call should be exercised early to lock in the profit. (On a non-dividend-paying stock the call can be sold for at least its intrinsic value, so selling captures the gain and keeps the remaining time value that exercise throws away.)
+- Early exercise makes sense whenever little time value is left. (The test is a comparison at each node: exercise only when the immediate payoff beats the continuation value. For a call on a non-dividend-paying stock with positive interest rates, that does not happen before expiration.)
+- What holds for calls also holds for puts. (A deep in-the-money put can be worth exercising early, because the strike received now earns interest and the stock cannot fall below zero, which caps the gain from waiting.)
+- A coming dividend makes early exercise of a call worthwhile at any time before it is paid. (If early exercise is optimal at all, it is just before the ex-dividend date, and only when the dividend outweighs the time value given up.)
 
 ## Questions
 

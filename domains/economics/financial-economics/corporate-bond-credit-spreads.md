@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Credit spreads are the yield differences between corporate bonds and Treasury bonds of similar maturity, compensating investors for default risk, liquidity risk, and credit cycles. Spreads widen during economic stress and narrow during expansions, creating both risk and opportunity. Spread levels reflect market expectations of credit conditions.
 
+## How It's Best Learned
+Look up current investment-grade and high-yield spread indices (e.g., ICE BofA OAS indices) and chart them against recessions to see the cyclical pattern. Then compare the spread-implied default rate (spread ÷ loss given default) to actual historical default rates to understand how much of the spread is genuine default premium versus liquidity compensation.
+
+## Common Misconceptions
+- The credit spread equals the expected loss from default. (In many studies, expected default losses explain only part of the spread, especially for investment-grade bonds. The rest pays for liquidity, for the risk of spread widening and for bearing default risk itself.)
+- A bond that never defaults cannot lose its holder money. (If spreads widen, the bond's price falls, so a holder who sells before maturity can take a loss even though every payment is made.)
+- When Treasury yields fall, corporate yields fall with them. (In a flight to quality, Treasury yields can fall while corporate yields rise, so the spread widens from both sides.)
+- Rating changes drive spread moves. (Spreads often move before ratings change, and downgrades frequently follow market moves rather than lead them.)
+
 ## Questions
 
 ```yaml
@@ -74,6 +83,3 @@ The credit spread is simply the difference in yield-to-maturity between a corpor
 **Credit ratings** from agencies like Moody's, S&P, and Fitch provide shorthand for default risk. Investment-grade bonds (rated BBB-/Baa3 or above) carry relatively narrow spreads — historically 50–300 bps over Treasuries depending on the cycle. High-yield or "junk" bonds (rated BB+/Ba1 or below) carry much wider spreads — often 300–1000+ bps — reflecting meaningfully higher default probabilities. During the 2008–09 financial crisis, high-yield spreads exceeded 2,000 bps as markets priced near-certain defaults for many issuers.
 
 Spreads are not static — they move dramatically with the economic cycle. In expansions, corporate earnings are healthy, defaults are rare, and investors are risk-hungry: spreads compress as demand for corporate bonds rises and investors are willing to accept less compensation. In recessions or financial stress, defaults spike, liquidity dries up, and risk aversion surges: spreads widen sharply, causing corporate bond prices to fall even as Treasury prices rise (the classic "flight to quality"). This **spread widening** creates mark-to-market losses for holders, which is why credit spread risk is a distinct source of portfolio risk separate from interest rate risk — two bonds with identical durations can have very different price behavior in a credit crisis if one is a Treasury and the other is a corporate bond.
-
-## How It's Best Learned
-Look up current investment-grade and high-yield spread indices (e.g., ICE BofA OAS indices) and chart them against recessions to see the cyclical pattern. Then compare the implied default-loss rate (spread × recovery-adjusted default probability) to actual historical default rates to understand how much of the spread is genuine default premium versus liquidity compensation.

@@ -26,6 +26,12 @@ The efficient frontier is the set of portfolios that maximize return for a given
 ## How It's Best Learned
 Use historical returns to estimate covariance matrix. Solve for optimal weights across multiple assets subject to constraints (e.g., no short-selling). Plot the resulting efficient frontier and compare to naive portfolios.
 
+## Common Misconceptions
+- The efficient frontier names the one portfolio everyone should hold. (It lists every efficient risk-return combination. Which point suits an investor depends on that investor's risk tolerance, or on the tangency point once a risk-free asset is added.)
+- Every portfolio on the minimum-variance curve is efficient. (Only the upper part, from the global minimum-variance portfolio upward, is efficient. Points on the lower part are beaten by portfolios with the same risk and higher expected return.)
+- A frontier estimated from historical data is the true frontier. (It is built from estimated means and covariances, and small errors in expected returns can swing the optimal weights a lot. The estimated frontier therefore tends to look better than results achieved out of sample.)
+- Constraints such as no short selling can only make the portfolio worse. (They cannot raise the frontier computed from the inputs, but by ruling out extreme weights they can improve results once estimation error is counted.)
+
 ## Questions
 
 ```yaml

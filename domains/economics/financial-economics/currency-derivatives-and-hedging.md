@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Currency hedging protects against exchange rate fluctuations using forwards, futures, options, and swaps. Forward contracts lock in exchange rates using covered interest rate parity. Option-based hedges protect against adverse moves while preserving upside. The choice between hedging tools depends on cost, accounting treatment, and risk tolerance.
 
+## How It's Best Learned
+Price a one-year forward from a spot rate of 1.10 USD/EUR, a 5% dollar rate and a 3% euro rate: F = 1.10 × 1.05/1.03 ≈ 1.1214. Then tabulate a €1 million receivable at future spot rates of 1.00 and 1.25. The forward yields $1,121,359 in both cases. A 1.10-strike put costing $0.02 per euro yields $1,080,000 or $1,230,000 net of the premium.
+
+## Common Misconceptions
+- A forward hedge is free because no money changes hands at the start. (The forward costs nothing upfront, but it gives up any gain if the currency moves in the hedger's favor. An option keeps that gain and charges a premium for it.)
+- A hedged position will always turn out better than an unhedged one. (A forward fixes the outcome in advance. For an exporter who sold euros forward, a rise in the euro means the unhedged position would have done better.)
+- Futures and forwards are interchangeable hedges. (Futures are standardized and marked to market daily, so they create interim cash flows and may not match the exposure's amount or date, which leaves basis risk.)
+
 ## Questions
 
 ```yaml
@@ -63,11 +71,7 @@ Currency hedging protects against exchange rate fluctuations using forwards, fut
   type: short-answer
   answer: "CIP states that the return from investing domestically must equal the return from converting to a foreign currency, investing at the foreign rate, and locking in the exchange rate back via a forward contract. Algebraically: F = S × (1 + r_d)/(1 + r_f). If the forward rate deviated from this, arbitrageurs could earn a risk-free profit: borrow in the low-rate currency, invest in the high-rate currency, and use a forward contract to convert back, pocketing the difference with no risk. This arbitrage would immediately drive the forward rate back toward the CIP-implied price. The forward rate is therefore not a prediction of the future spot rate — it is the price at which arbitrage is unprofitable."
   explanation: "This no-arbitrage logic is fundamental to derivatives pricing. CIP violations have been documented empirically during the 2008 financial crisis and after, when counterparty risk and dollar funding constraints made arbitrage risky or impossible for a period. In normal markets, CIP holds to tight tolerances for major currency pairs."
-```
 
-## Questions
-
-```yaml
 - question: "A US importer must pay €1 million in 3 months. The spot rate is 1.10 USD/EUR; the 3-month forward rate is 1.08 USD/EUR. A bank analyst forecasts the euro will fall to 1.07. Should the importer enter the forward contract based on this forecast?"
   type: multiple-choice
   options:
@@ -100,7 +104,7 @@ Currency hedging protects against exchange rate fluctuations using forwards, fut
 
 - question: "Explain why a currency forward contract is said to 'transfer' currency risk rather than 'eliminate' it from the world, and what this means for the cost of hedging."
   type: short-answer
-  answer: "A forward contract shifts the currency risk from the hedger to the counterparty (typically a bank or another corporate with offsetting exposure). The uncertainty about the future spot rate still exists in the world — it is simply borne by someone else. The hedger converts an uncertain future foreign-currency cash flow into a certain domestic-currency amount. The 'cost' of this transfer is embedded in the forward-spot differential (determined by the interest rate differential via CIP) and any bid-ask spread. If the hedger's home currency interest rate is lower than the foreign rate, the forward rate will be at a premium (the hedge costs something in expectation); if higher, the forward is at a discount. This is not a fee but a fair price reflecting the opportunity cost of locking in versus remaining exposed."
+  answer: "A forward contract shifts the currency risk from the hedger to the counterparty (typically a bank or another corporate with offsetting exposure). The uncertainty about the future spot rate still exists in the world — it is simply borne by someone else. The hedger converts an uncertain future foreign-currency cash flow into a certain domestic-currency amount. The 'cost' of this transfer is embedded in the forward-spot differential (determined by the interest rate differential via CIP) and any bid-ask spread. If the hedger's home currency interest rate is lower than the foreign rate, the foreign currency trades at a forward discount (F below S), so selling it forward locks in less than today's spot rate; if higher, the foreign currency trades at a forward premium. This is not a fee but a fair price reflecting the opportunity cost of locking in versus remaining exposed."
   explanation: "Students often conflate 'hedging eliminates risk' with 'hedging destroys risk.' The distinction matters because it clarifies that forward pricing is not arbitrary — it is the equilibrium price at which someone else is willing to bear the risk the hedger no longer wants. This also explains why hedging is not free even when there is no explicit fee: the cost is embedded in the forward premium or discount."
 ```
 

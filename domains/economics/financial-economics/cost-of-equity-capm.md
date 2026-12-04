@@ -29,6 +29,12 @@ CAPM estimates the cost of equity as r_e = r_f + β(r_m − r_f), where r_f is r
 ## How It's Best Learned
 Estimate beta for a stock using regression. Then calculate cost of equity using historical and forward-looking risk premiums. Compare across industries to validate reasonableness.
 
+## Common Misconceptions
+- The cost of equity is the dividend yield. (It is the total return shareholders require, from dividends plus price growth. A firm that pays no dividend still has a positive cost of equity.)
+- Equity is free money because the firm owes shareholders no fixed payments. (Shareholders require a return for bearing risk, and that required return is usually higher than the firm's cost of debt.)
+- A highly volatile stock must have a high CAPM cost of equity. (CAPM prices only beta, the part of risk that moves with the market. A volatile stock with a low beta gets a low CAPM cost of equity.)
+- A regression beta is a precise number. (Estimated betas have wide error bands and shift with the sample period, market index and return frequency, which is why analysts often adjust them toward 1 or use industry averages.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +56,7 @@ Estimate beta for a stock using regression. Then calculate cost of equity using 
     - "Both 10% — CAPM applies the same market return to all equity"
     - "Utility: 4%, Tech: 4% — both earn the risk-free rate since equity risk can be diversified"
   answer: 1
-  explanation: "Utility: r_e = 4% + 0.4(6%) = 4% + 2.4% = 6.4%. Tech: r_e = 4% + 2.2(6%) = 4% + 13.2% = 17.2%. The 10.8 percentage point difference reflects systematic risk only — how much each stock's returns move with the overall market. The utility's revenues are stable regardless of economic cycles (low beta); the startup's returns are highly amplified by market conditions (high beta). Both firms likely have high total volatility, but investors in the utility face little undiversifiable risk. The CAPM cost of equity measures only the compensation for that undiversifiable portion."
+  explanation: "Utility: r_e = 4% + 0.4(6%) = 4% + 2.4% = 6.4%. Tech: r_e = 4% + 2.2(6%) = 4% + 13.2% = 17.2%. The 10.8 percentage point difference reflects systematic risk only — how much each stock's returns move with the overall market. The utility's revenues are stable regardless of economic cycles (low beta); the startup's returns are highly amplified by market conditions (high beta). Whatever each firm's total volatility, investors in the utility face little undiversifiable risk. The CAPM cost of equity measures only the compensation for that undiversifiable portion."
 
 - question: "Under CAPM, a stock with very high total return volatility but low beta should have a high cost of equity, because investors are exposed to substantial uncertainty."
   type: true-false

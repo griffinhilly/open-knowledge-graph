@@ -25,7 +25,13 @@ status: validated
 Portfolio risk decreases when assets are less than perfectly correlated. Perfect correlation (ρ = 1) offers no diversification benefit; negative correlation (ρ < 0) provides powerful risk reduction. The portfolio volatility formula reflects how correlation limits diversification gains.
 
 ## How It's Best Learned
-Construct two-asset portfolios with varying correlations and see how portfolio standard deviation changes as you adjust weights. Observe that negative correlation allows higher returns with lower total risk.
+Construct two-asset portfolios with varying correlations and see how portfolio standard deviation changes as you adjust weights. Observe that lower correlation reduces the risk of any mix that holds both assets, while each mix's expected return stays the same.
+
+## Common Misconceptions
+- Diversifying into uncorrelated assets raises the portfolio's expected return. (The expected return is the weighted average of the assets' expected returns whatever the correlation. Correlation changes only the portfolio's risk.)
+- Adding any extra asset reduces risk. (An asset highly correlated with existing holdings adds little diversification, and with ρ = 1 it adds none. A volatile, highly correlated addition can raise portfolio risk.)
+- Equal weights give the largest diversification benefit. (The risk-minimizing weights depend on the volatilities and the correlation. With ρ = −1, the zero-variance weight on A is σ_B/(σ_A + σ_B), which is 50% only when the two volatilities are equal.)
+- Diversification protects against a market-wide fall. (It reduces risk specific to each holding. Risk that all the assets share, such as a broad market decline, remains.)
 
 ## Questions
 
@@ -58,7 +64,7 @@ Construct two-asset portfolios with varying correlations and see how portfolio s
 - question: "Diversification usually reduces a portfolio's volatility below the volatility of the least-risky individual asset in the portfolio."
   type: true-false
   answer: false
-  explanation: "Diversification reduces portfolio volatility below the *weighted average* of individual volatilities (when ρ < 1), but not necessarily below the *minimum* individual volatility. When correlations are moderately positive — which is typical for most real-world assets — the diversification benefit reduces variance but not to the level of the best single asset. Only with negative or zero correlation can combining assets potentially produce a portfolio less volatile than the lowest-volatility component. The claim in the statement conflates 'reduces the weighted average' with 'reduces below the minimum.'"
+  explanation: "Diversification reduces portfolio volatility below the *weighted average* of individual volatilities (when ρ < 1), but not necessarily below the *minimum* individual volatility. When correlations are moderately positive — which is typical for most real-world assets — the diversification benefit reduces variance but not necessarily to the level of the best single asset. For two assets, a mix less volatile than the lower-volatility asset exists only when the correlation is below σ_min/σ_max, the ratio of the lower volatility to the higher one. The claim in the statement conflates 'reduces the weighted average' with 'reduces below the minimum.'"
 
 - question: "Explain why two assets with identical expected returns and identical individual volatilities are not necessarily equally valuable additions to a portfolio."
   type: short-answer

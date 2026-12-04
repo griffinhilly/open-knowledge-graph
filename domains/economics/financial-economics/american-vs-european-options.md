@@ -22,10 +22,16 @@ status: validated
 # American versus European Options
 
 ## Core Idea
-European options can only be exercised at maturity, while American options can be exercised at any time before expiration. The early exercise feature gives American options greater value, especially calls on dividend-paying stocks and puts when interest rates are high. Closed-form pricing exists only for Europeans; Americans require numerical methods.
+European options can only be exercised at maturity, while American options can be exercised at any time before expiration. The early exercise feature can give American options greater value, especially calls on dividend-paying stocks and puts when interest rates are high. Closed-form pricing exists for Europeans; most Americans require numerical methods.
 
 ## How It's Best Learned
 Compare American and European option prices on the same underlying using approximation formulas or binomial trees. Examine when early exercise is optimal (typically just before dividend payments for calls).
+
+## Common Misconceptions
+- American options trade in America and European options trade in Europe. (The names describe exercise rules and say nothing about where the option trades. Most U.S.-listed single-stock options are American style, while many index options, including some U.S. ones, are European style.)
+- An American option is always worth more than the matching European option. (It is worth at least as much. For a call on a non-dividend-paying stock the two are worth the same, because early exercise of that call is never optimal when interest rates are positive.)
+- If an option is in the money, the holder should exercise it. (Exercise yields only the intrinsic value. Selling the option also captures its time value, so exercising early is usually the worse choice unless a dividend or interest on the strike tips the balance.)
+- The Black-Scholes formula prices American puts as well as European ones. (Black-Scholes assumes exercise only at expiration, so it can understate an American put's value; American puts are usually priced with numerical methods such as binomial trees.)
 
 ## Questions
 

@@ -25,6 +25,12 @@ Covariance measures how two assets move together (positive = move in same direct
 ## How It's Best Learned
 Calculate correlations between stock returns and bond returns, then between two stocks. Observe how historical correlations vary across market regimes and asset types.
 
+## Common Misconceptions
+- Correlation tells you how far one asset moves when the other moves. (Correlation measures how consistently the two move together. The size of one asset's typical move per unit move in the other also depends on volatilities: the regression slope is ρ × σ_a / σ_b.)
+- Zero correlation means the two assets are unrelated. (Zero correlation rules out a linear relationship only. The returns can still be linked in other ways, for example by tending to fall together in extreme markets.)
+- Only negatively correlated assets diversify a portfolio. (With positive weights in both assets, any correlation below +1 brings portfolio volatility below the weighted average of the two volatilities. Negative correlation lowers it further.)
+- A correlation estimated from past returns is a fixed property of the pair. (Estimates change with the sample period and with market conditions, so a historical correlation is a noisy guide to the future.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +78,4 @@ Covariance has a scaling problem: its magnitude depends on the units of the retu
 
 The portfolio implications follow directly from the two-asset portfolio variance formula: σ²_p = w²_a σ²_a + w²_b σ²_b + 2 wₐ w_b Cov(Rₐ, R_b). Notice the covariance term: if correlation is negative, the third term subtracts from portfolio variance, reducing total risk below the weighted average of individual risks. This is the mathematical foundation of diversification. The lower the correlation between two assets, the greater the risk reduction from combining them — even if both assets are individually risky. A portfolio of two assets with ρ = −1 can, with the right weights, achieve zero variance. A portfolio of two perfectly correlated assets (ρ = +1) gets no risk reduction at all.
 
-This is why practitioners speak of correlation as the key input to portfolio construction. Expected returns tell you where you want to go; variances tell you the risk of each vehicle; correlations tell you how the vehicles interact. Historical correlations between asset classes like stocks and bonds, or domestic and international equities, are not stable — they tend to spike toward +1 during market crises, precisely when diversification is most needed. Understanding this instability of correlations under stress is one of the most important practical lessons that builds on the foundational mechanics you are learning here.
+This is why practitioners speak of correlation as the key input to portfolio construction. Expected returns tell you where you want to go; variances tell you the risk of each vehicle; correlations tell you how the vehicles interact. Historical correlations between asset classes like stocks and bonds, or domestic and international equities, are not stable. Correlations among risky assets, such as domestic and international equities, tend to rise sharply during market crises, precisely when diversification is most needed. Understanding this instability of correlations under stress is one of the most important practical lessons that builds on the foundational mechanics you are learning here.

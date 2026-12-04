@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Copulas separate dependence structure from marginal distributions, allowing modeling of non-linear relationships and tail dependence that constant correlations miss. Gaussian copulas assume tail independence (correlations are low in extreme moves), while student-t copulas allow tail dependence. The 2008 crisis revealed that assuming Gaussian structure underestimates joint tail risk.
 
+## How It's Best Learned
+Simulate 100,000 pairs from a Gaussian copula and from a Student-t copula with 3 degrees of freedom, both with correlation parameter 0.5, and map both onto the same marginals. Count the pairs in which both variables fall below their 1st percentile. The t copula gives clearly more joint crashes. Then raise its degrees of freedom and watch the count fall toward the Gaussian level.
+
+## Common Misconceptions
+- A correlation coefficient captures everything about how two assets move together. (Correlation measures average linear co-movement. Two pairs with the same correlation can differ sharply in how often they crash together, and that is what the copula describes.)
+- If each asset has fat tails, their joint behavior must have fat joint tails too. (Marginals and copula are separate. Each asset can have fat tails on its own while a Gaussian copula still gives zero tail dependence in the limit.)
+- Switching to a Student-t copula removes the model risk. (The t copula adds tail dependence, but it is symmetric between the upper and lower tails, and its parameters must still be estimated from scarce crisis data.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ Copulas separate dependence structure from marginal distributions, allowing mode
     - "The marginal distributions were incorrectly specified, not the dependence structure"
     - "Copulas cannot model mortgage-backed securities because they require symmetric distributions"
   answer: 1
-  explanation: "The Gaussian copula's critical flaw is tail independence: even with high average correlation, the copula implies that the probability of both assets simultaneously experiencing extreme losses is nearly zero. In reality, mortgage defaults have substantial tail dependence — when the housing market collapses, defaults cluster together. The copula was calibrated to normal-period data where correlations appeared moderate, but it structurally could not capture the crisis clustering. This is not a calibration error; it is a model specification error."
+  explanation: "The Gaussian copula's critical flaw is tail independence: even with high average correlation, the copula implies that the chance of one asset's extreme loss coinciding with the other's shrinks toward zero as the losses considered become more extreme. In reality, mortgage defaults have substantial tail dependence — when the housing market collapses, defaults cluster together. The copula was calibrated to normal-period data where correlations appeared moderate, but it structurally could not capture the crisis clustering. This is not a calibration error; it is a model specification error."
 
 - question: "What is the key advantage of modeling asset dependence with a copula rather than a single correlation coefficient?"
   type: multiple-choice
@@ -53,7 +61,7 @@ Copulas separate dependence structure from marginal distributions, allowing mode
 - question: "A Gaussian copula with high correlation between two assets implies that simultaneous extreme losses in both assets are also highly probable."
   type: true-false
   answer: false
-  explanation: "This is the key misconception that contributed to the 2008 crisis. The Gaussian copula implies tail independence regardless of the correlation level. Even if two assets have correlation 0.9, the Gaussian copula says their extreme losses are nearly independent — the joint tail probability approaches zero. High average correlation does not translate into high tail dependence under a Gaussian copula. The Student-t copula, by contrast, allows joint tails to remain thick, which is why it gives more realistic estimates of crisis-period joint losses."
+  explanation: "This is the key misconception that contributed to the 2008 crisis. The Gaussian copula implies tail independence regardless of the correlation level. Even if two assets have correlation 0.9, the Gaussian copula has zero tail dependence: the chance that one asset's extreme loss coincides with the other's shrinks toward zero as the losses considered become more extreme. High average correlation does not translate into high tail dependence under a Gaussian copula. The Student-t copula, by contrast, allows joint tails to remain thick, which is why it gives more realistic estimates of crisis-period joint losses."
 
 - question: "What is 'tail dependence,' and why does a Gaussian copula's assumption of tail independence make it potentially dangerous for financial risk modeling in crisis scenarios?"
   type: short-answer

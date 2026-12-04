@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Bond ladders hold bonds maturing at regular intervals, providing steady income and reinvestment opportunities; barbells concentrate holdings at short and long maturities, betting on yield curve movements. Each strategy offers different risk-return tradeoffs.
 
+## How It's Best Learned
+Build two duration-5 portfolios from zero-coupon bonds yielding 5%: $100 in a 5-year zero, or $62.50 in a 2-year plus $37.50 in a 10-year. After a parallel 1-point move either way, the barbell leads by 6 to 7 cents, the effect of convexity. Then raise the 2-year yield and cut the 10-year yield by half a point each: the barbell gains about $1.24 while the bullet holds still.
+
+## Common Misconceptions
+- Two portfolios with the same duration carry the same interest-rate risk. (Equal duration means similar sensitivity to small parallel shifts. A barbell and a bullet with equal duration respond differently to curve twists and to large moves.)
+- A barbell's extra convexity is free extra return. (Markets usually price convexity, so the barbell tends to yield less than the bullet. It comes out ahead when rates move enough or the curve reshapes in its favor.)
+- A ladder is a bet on where rates are going. (A ladder spreads maturities evenly so that a slice reinvests each period at whatever rates prevail. It is built to avoid relying on a rate forecast, while barbells and bullets express a view on the curve.)
+
 ## Questions
 
 ```yaml
