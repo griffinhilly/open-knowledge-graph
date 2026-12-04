@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 High-throughput screening (HTS) analyzes hundreds to thousands of samples using fully automated sample preparation, robotic liquid handling, and rapid instrumental methods (96-well plate assays, UPLC, time-of-flight MS). HTS enables rapid evaluation of large compound libraries, combinatorial chemistry optimization, massive epidemiological studies, and drug discovery screening; analytical instruments optimize for speed and sample capacity, sometimes sacrificing sensitivity or resolution compared to traditional single-sample methods.
 
+## How It's Best Learned
+Analyze a simulated 384-well plate. Map the raw signals as a heat map to spot edge effects, then score plate quality with the Z'-factor before calling hits. With positive controls at mean 1,000 (SD 50) and negative controls at 200 (SD 30), Z' = 1 − 3(50 + 30)/800 = 0.70. Then normalize sample wells to those controls.
+
+## Common Misconceptions
+- A strong signal in a well means the compound acts on the target. (Compounds that fluoresce, quench, aggregate, or react with assay components can give false signals, so counter-screens are used.)
+- A hit from the primary screen is a confirmed active. (Primary screens accept some false positives, so hits are retested, often across a range of concentrations, before being called active.)
+- High readings in the outer wells mean the plate reader is miscalibrated. (Perimeter wells often show edge effects from faster evaporation or temperature differences, which plate layout and data correction address.)
+
 ## Questions
 
 ```yaml

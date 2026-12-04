@@ -21,15 +21,23 @@ status: validated
 ## Core Idea
 Food analysis measures nutritional content (vitamins, minerals, macronutrients), additives, and contaminants (pesticides, heavy metals, mycotoxins). Methods must handle complex matrices and meet food safety regulatory thresholds for various analytes.
 
+## How It's Best Learned
+Work the melamine case as a calculation. Melamine is about 66% nitrogen, so with the dairy conversion factor of 6.38, 1 g of melamine reads as about 4 g of protein. Then plan a pesticide method for a fatty food: QuEChERS extraction, cleanup, and calibration in blank extract. Name the matrix problem each step handles.
+
+## Common Misconceptions
+- The Kjeldahl method measures protein directly. (It measures total nitrogen and multiplies by a conversion factor, so non-protein nitrogen such as melamine inflates the result.)
+- Standards in pure solvent work as well as matrix-matched ones. (Co-extracted fats, sugars, and pigments can raise or lower the instrument response, so solvent standards can bias results in either direction.)
+- Good recovery of a spike shows that the extraction works on naturally contaminated food. (A spike added just before extraction may come out more easily than residues bound in the food, so reference materials with incurred residues give a stronger test.)
+
 ## Questions
 
 ```yaml
-- question: "A lab technician prepares pesticide calibration standards in pure solvent and uses them to quantify residues in a fatty food extract by GC-MS. The reported concentrations are consistently lower than the true values. What is the most likely cause?"
+- question: "A lab technician prepares pesticide calibration standards in pure solvent and uses them to quantify residues in a fatty food extract by LC-MS/MS. The reported concentrations are consistently lower than the true values. What is the most likely cause?"
   type: multiple-choice
   options:
     - "The pesticide standards degraded during storage before analysis"
     - "The fatty matrix suppressed ionization in the mass spectrometer, making the food extract signal weaker than the pure-solvent standard signal at the same concentration"
-    - "GC-MS is not sensitive enough to detect pesticide residues at parts-per-billion levels"
+    - "LC-MS/MS is not sensitive enough to detect pesticide residues at parts-per-billion levels"
     - "The fatty acids co-eluted with and physically blocked the pesticide peaks"
   answer: 1
   explanation: "This is a classic matrix effect. The fatty food extract contains compounds that suppress ionization in the mass spectrometer. When the instrument measures the same pesticide concentration, the signal from the food extract is weaker than from the pure-solvent standard — so the analyst underestimates the true concentration. The fix is matrix-matched calibration: prepare standards in a blank version of the same food matrix so the suppression effect cancels out."
@@ -56,7 +64,7 @@ Food analysis measures nutritional content (vitamins, minerals, macronutrients),
 
 - question: "Why must pesticide calibration standards for food samples ideally be prepared in matrix-matched extracts rather than pure solvent, and what problem does this solve?"
   type: short-answer
-  answer: "Matrix-matched standards are prepared by spiking a blank version of the same food matrix (one confirmed to contain no pesticide residues) through the entire sample preparation procedure, then using this extract as the calibration solvent. This ensures that the co-extracted food compounds produce the same ionization suppression or enhancement in both the calibration standards and the unknowns. Because both are affected equally, the effect cancels out and the reported concentration accurately reflects the true analyte level. In pure-solvent standards, this suppression is absent, causing systematic underestimation (or overestimation) of the true concentration."
+  answer: "Matrix-matched standards are prepared by taking a blank version of the same food matrix (one confirmed to contain no pesticide residues) through the entire sample preparation procedure, then using this extract as the calibration solvent. This ensures that the co-extracted food compounds produce the same ionization suppression or enhancement in both the calibration standards and the unknowns. Because both are affected equally, the effect cancels out and the reported concentration accurately reflects the true analyte level. In pure-solvent standards, this suppression is absent, causing systematic underestimation (or overestimation) of the true concentration."
   explanation: "The core issue is that the food matrix itself — its fats, sugars, pigments, co-extracted compounds — alters how the analytical instrument responds to the target analyte. If calibration standards lack this matrix, the analyst is comparing an 'unaffected' signal to a 'suppressed' signal, and the result is biased. Matrix-matched calibration eliminates this mismatch by ensuring both standards and unknowns experience the same matrix environment."
 ```
 

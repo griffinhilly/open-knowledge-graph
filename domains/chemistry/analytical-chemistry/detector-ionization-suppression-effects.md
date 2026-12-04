@@ -21,7 +21,15 @@ status: validated
 # Detector Ionization Suppression Effects
 
 ## Core Idea
-Ion suppression (ionization suppression) occurs when co-eluting matrix components compete for available charge or ions in the ESI or APCI ion source, causing significantly reduced signal response for the target analyte and potential positive bias in quantitation. Suppression effects are highly matrix-dependent and method-dependent; mitigation strategies include improved chromatographic selectivity, stronger sample preparation for matrix removal, matrix-matched calibration standards, stable isotope-labeled internal standards, and instrumental configuration optimization.
+Ion suppression (ionization suppression) occurs when co-eluting matrix components compete for available charge or ions in the ESI or APCI ion source, causing significantly reduced signal response for the target analyte and potential negative bias in quantitation. Suppression effects are highly matrix-dependent and method-dependent; mitigation strategies include improved chromatographic selectivity, stronger sample preparation for matrix removal, matrix-matched calibration standards, stable isotope-labeled internal standards, and instrumental configuration optimization.
+
+## How It's Best Learned
+Read the trace from a post-column infusion run: analyte infused at a steady rate while a blank plasma extract is injected. Mark the dips, overlay the analyte's retention time, and judge whether it falls in a suppression zone. Then shift the gradient so the analyte elutes elsewhere, and compare a post-extraction spike with a neat standard to put a number on the effect.
+
+## Common Misconceptions
+- If the peak appears at the right retention time with the right m/z, the result is trustworthy. (Suppression shrinks the peak without changing its retention time or mass spectrum, so it shows up only in matrix-effect tests or through a suitable internal standard.)
+- A more selective mass analyzer will remove suppression. (Suppression happens in the ion source before mass analysis, so higher resolution or MS/MS selectivity cannot restore ions that were never formed.)
+- Any internal standard corrects for suppression. (Only a standard that co-elutes and ionizes like the analyte, such as a stable isotope-labeled version, sees the same suppression; heavy deuterium labeling can shift retention slightly and weaken the match.)
 
 ## Questions
 
@@ -34,7 +42,7 @@ Ion suppression (ionization suppression) occurs when co-eluting matrix component
     - "The mass spectrometer's detector is operating beyond its linear dynamic range at the expected concentration"
     - "The chromatographic column is retaining the analyte more strongly than expected, causing peak broadening and signal loss"
   answer: 1
-  explanation: "Ion suppression is the classic cause of systematic underestimation when calibration is performed in pure solvent but analysis is in a complex matrix like plasma. Co-eluting phospholipids and other surface-active compounds compete for the finite charge on ESI droplets, reducing the number of analyte ions formed. The peak appears at the correct retention time with the correct m/z — the signal is simply reduced. Because the calibration curve was built without matrix, it overestimates the concentration corresponding to the suppressed signal. Matrix-matched calibration or stable isotope-labeled internal standards would correct for this."
+  explanation: "Ion suppression is the classic cause of systematic underestimation when calibration is performed in pure solvent but analysis is in a complex matrix like plasma. Co-eluting phospholipids and other surface-active compounds compete for the finite charge on ESI droplets, reducing the number of analyte ions formed. The peak appears at the correct retention time with the correct m/z — the signal is simply reduced. Because the calibration curve was built without matrix, its slope is too high for plasma samples, so the suppressed signal is read as a lower concentration. Matrix-matched calibration or stable isotope-labeled internal standards would correct for this."
 
 - question: "A stable isotope-labeled internal standard (SIL-IS) corrects for ion suppression in LC-MS quantitation because:"
   type: multiple-choice

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 GC-MS couples chromatographic separation with mass spectrometric detection, providing both molecular weight and structural information. This powerful combination enables identification of unknowns through spectrum matching, analysis of trace compounds through selective ion monitoring (SIM), and confirmation of analyte identity alongside quantitation in environmental and forensic matrices.
 
+## How It's Best Learned
+Read one EI spectrum closely, such as toluene, with its molecular ion at m/z 92 and base peak at m/z 91 from loss of a hydrogen atom. Mark the molecular ion, the base peak, and the mass losses between major fragments. Then compare full-scan and SIM runs of the same trace standard: SIM gives better signal-to-noise, but its data cannot be searched against a library.
+
+## Common Misconceptions
+- The molecular ion is the largest peak in an EI spectrum. (EI at 70 eV fragments many molecules heavily, so the base peak is often a fragment and the molecular ion can be weak or absent.)
+- A high library match score proves identity. (Isomers and related compounds can give very similar spectra, so retention time against a reference standard or a retention index is also checked.)
+- Any compound can be run by GC-MS if the oven is hot enough. (Polar, large, or thermally labile compounds decompose before they vaporize, so they need derivatization or LC-MS instead.)
+
 ## Questions
 
 ```yaml

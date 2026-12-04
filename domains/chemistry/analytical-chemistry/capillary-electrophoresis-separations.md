@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Capillary electrophoresis separates charged analytes by applying high voltage across a narrow capillary, exploiting differences in charge-to-size ratio. CE offers high resolution, minimal sample requirements, and rapid analysis times.
 
+## How It's Best Learned
+Add mobilities to predict arrival order. With an EOF mobility of 5 and electrophoretic mobilities of +2 for a cation and −3 for an anion (same units), the apparent mobilities are 7 for the cation, 5 for a neutral, and 2 for the anion. Then lower the buffer pH so EOF drops to 1, and see that the anion now moves away from the detector.
+
+## Common Misconceptions
+- Anions cannot reach a detector at the cathode end. (In a bare silica capillary at moderate to high pH, EOF is usually strong enough to carry anions toward the cathode; they arrive last because their own migration opposes the flow.)
+- Neutral molecules separate from each other in capillary zone electrophoresis. (Neutrals have no electrophoretic mobility, so in CZE they all travel together with the EOF; MEKC adds micelles to separate them.)
+- Raising the voltage always gives a better separation. (Higher voltage shortens run time, but Joule heating rises with current and can broaden peaks or form bubbles if the heat is not removed.)
+
 ## Questions
 
 ```yaml

@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 A generating function encodes a sequence a₀, a₁, a₂, … as coefficients of a power series f(x) = a₀ + a₁x + a₂x² + ⋯. Generating functions transform combinatorial counting problems into algebraic manipulations of power series. They provide a systematic method for deriving formulas for complex sequences.
 
+## How It's Best Learned
+Start with a finite case: multiply (1 + x + x²)(1 + x + x² + x³) by hand and check that the coefficient of x³, which is 3, counts the ways to take 3 items when up to 2 come from one pile and up to 3 from another. Then multiply (1 − x)(1 + x + x² + ⋯) term by term to see why 1/(1 − x) = 1 + x + x² + ⋯.
+
+## Common Misconceptions
+- You get answers by plugging a number in for x. (The answers are the coefficients. Setting x = 1 in a polynomial gives the sum of its coefficients, but usually you read off the coefficient of xⁿ.)
+- A series like 1 + x + x² + ⋯ is meaningless unless |x| < 1. (In counting, it is a formal power series: (1 − x)(1 + x + x² + ⋯) = 1 holds coefficient by coefficient, with no convergence needed.)
+- Adding two generating functions models doing both processes. (Adding corresponds to choosing one option or the other; doing both independently corresponds to multiplying.)
+
 ## Questions
 
 ```yaml

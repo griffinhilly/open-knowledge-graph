@@ -1,0 +1,91 @@
+domains/chemistry/analytical-chemistry/analytical-method-equivalence-transfer.md	how	3	0	ok	90% CI / TOST logic and t-test contrast correct
+domains/chemistry/analytical-chemistry/analytical-method-equivalence-transfer.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/analytical-method-equivalence-transfer.md	q:4:explanation	1	0	ok
+domains/chemistry/analytical-chemistry/analytical-method-equivalence-transfer.md	old:core	1	0	noted	Writer flag 11: Core Idea and Explainer say ICH and FDA guidance supply the statistical transfer acceptance criteria; the main transfer chapter is USP <1224> and criteria are set in each transfer protocol. Likely misattribution but not certain; not edited.
+domains/chemistry/analytical-chemistry/analytical-standard-operating-procedures.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/analytical-standard-operating-procedures.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	mis	6	0	ok	40Ar35Cl+ on 75As (m/z 75) checked
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	old:core	1	1	fixed	"measure characteristic radiation from excited atoms" is wrong for AAS (absorption by ground-state atoms) and ICP-MS (counts ions); now "measure light absorbed or emitted by free atoms, or count the ions they form" (writer flag 3)
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	old:q:1:explanation	1	1	fixed	"m/z measurement effectively eliminates spectral interferences" contradicted the new misconception (ArCl+ on As); now says it avoids optical line overlaps but polyatomic and isobaric ions can still overlap some masses (writer flag 3)
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	old:q:2:explanation	1	1	fixed	"low parts-per-million (ug/L)" mixed units; ug/L is ppb, and the 1000x gap to ppt-level ICP-MS needs ppb; now "parts-per-billion (ug/L)" (writer flag 3)
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	old:q:4:answer	1	1	fixed	"6 orders of magnitude above the detection limit in either case" cannot hold when the two DLs differ by ~3 orders; now "far above the detection limit of either technique" (writer flag 3)
+domains/chemistry/analytical-chemistry/atomic-spectroscopy-analysis.md	old:ex	1	0	noted	"lead in blood" given as a routine flame AAS example; blood lead is usually done by GFAAS or ICP-MS. Writer flag 3, moderate confidence; not edited.
+domains/chemistry/analytical-chemistry/automated-and-high-throughput-analysis.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/automated-and-high-throughput-analysis.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/automated-and-high-throughput-analysis.md	old:ex	1	0	noted	Explainer and item 2 explanation say regulators "increasingly require automated methods"; unsupported claim, not certain enough to edit.
+domains/chemistry/analytical-chemistry/batch-and-sequence-optimization.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/batch-and-sequence-optimization.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/batch-and-sequence-optimization.md	old:q:1:explanation	1	1	fixed	"the samples collected between the two CCVs" -> "analyzed" (writer flag 14)
+domains/chemistry/analytical-chemistry/bioanalytical-methods-in-pharmacology.md	how	3	0	ok	Matuszewski A/B/C scheme (ME from neat vs post-spike, RE from post- vs pre-spike) correct
+domains/chemistry/analytical-chemistry/bioanalytical-methods-in-pharmacology.md	mis	6	1	fixed	bullet 1: "if its signal is also low, the loss comes from ion suppression ... not from poor recovery" overstated; a post-spike that is low but still above the pre-spike means both causes; "also low" -> "just as low"
+domains/chemistry/analytical-chemistry/bioanalytical-pharmacokinetic-studies.md	mis	6	0	ok	existing How section is generic (writer note); old text, not in scope
+domains/chemistry/analytical-chemistry/capillary-electrophoresis-separations.md	how	4	0	ok	apparent mobility arithmetic (7/5/2; -2 at EOF 1) checked
+domains/chemistry/analytical-chemistry/capillary-electrophoresis-separations.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/carryover-contamination-prevention.md	how	2	0	ok	300/2000 = 15% checked; consistent with the Explainer's 20%-of-lowest-calibrator criterion
+domains/chemistry/analytical-chemistry/carryover-contamination-prevention.md	mis	6	1	fixed	bullet 2: "found only by running blanks after high samples" overstated; a low QC or low sample after a high one also reveals it (item 0 uses that pattern); now "found by deliberately running blanks after high samples"
+domains/chemistry/analytical-chemistry/chemometrics-multivariate-analysis.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/chemometrics-multivariate-analysis.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	mis	6	0	ok	k/(1+k) = 0.67 and 0.91 checked; sqrt(2) = 1.4 checked
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:ex	1	1	fixed	"Doubling selectivity doubles resolution directly": the selectivity term is (alpha-1)/alpha, so doubling alpha (1.05 -> 2.10) raises Rs ~11x; now "A small rise in selectivity, such as alpha from 1.05 to 1.10, nearly doubles resolution" (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:0:options	1	1	fixed	keyed option B "giving a linear improvement in resolution" -> "resolution rises roughly in proportion to (alpha - 1)" (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:0:explanation	1	1	fixed	"linearly with selectivity ... if alpha doubles, resolution doubles" -> (alpha - 1) wording with 1.05 -> 1.10 example (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:1:options	1	1	fixed	keyed option C "improving resolution linearly" -> "roughly in proportion to (alpha - 1)" (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:1:explanation	1	1	fixed	"appears as a linear multiplier ... doubling alpha doubles resolution" -> enters as (alpha - 1)/alpha; 1.05 -> 1.10 nearly doubles Rs (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:2:explanation	1	1	fixed	"doubling alpha directly doubles resolution" -> "a small rise in alpha, such as 1.05 to 1.10, nearly doubles resolution" (writer flag 2)
+domains/chemistry/analytical-chemistry/chromatographic-resolution-and-selectivity.md	old:q:4:answer	1	1	fixed	same linear-in-alpha error; now (alpha - 1)/alpha wording (writer flag 2)
+domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md	how	3	0	ok	Westgard 1-3s and 2-2s rules stated correctly
+domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md	old:ex	1	1	fixed	"micromolar for hormones": most circulating hormones are nanomolar or lower; now "nanomolar or lower for most hormones" (writer flag 6)
+domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md	old:q:1:explanation	1	1	fixed	a true K+ of 4.0 read as 4.6 cannot "miss a real abnormality" (true value normal, 4.6 in range), and 3.4 "triggering a cardiac intervention" overstated; rewrote the clause: low reading falls below the range and could prompt needless treatment, and the same scatter can push a truly abnormal result back inside the range (writer flag 6)
+domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md	old:ex	1	0	noted	Westgard rules "specific to clinical chemistry" overstated (adapted from industrial SPC rules); writer flag 6; not edited.
+domains/chemistry/analytical-chemistry/confirmatory-testing-identification-methods.md	how	3	0	ok	40% ion-ratio deviation fails the Explainer's 20-30% tolerance
+domains/chemistry/analytical-chemistry/confirmatory-testing-identification-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/confirmatory-testing-identification-methods.md	old:ex	1	1	fixed	cited EU Commission Decision 2002/657/EC as a current framework; it was repealed and replaced by Commission Implementing Regulation (EU) 2021/808; now names 2021/808 "which replaced" 2002/657/EC (writer flag 9; from memory, no web tool allowed)
+domains/chemistry/analytical-chemistry/coulometric-titration.md	how	4	0	ok	Q = 1.20 C, 1.24e-5 mol e-, one OH- per electron checked
+domains/chemistry/analytical-chemistry/coulometric-titration.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/coulometric-titration.md	old:q:1:answer	1	1	fixed	answer 2 (current efficiency exceeds 100%) -> 1 (below 100%): results 3% high come from charge lost to side reactions, as the item's own explanation and the new misconception say (writer flag 1)
+domains/chemistry/analytical-chemistry/coulometric-titration.md	old:q:0:question	1	0	noted	stem says the compound "reacts with iodine", which coulometric KF does not fix; misleading premise rather than a false claim (writer flag 13); not edited.
+domains/chemistry/analytical-chemistry/data-integrity-regulatory-compliance.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/data-integrity-regulatory-compliance.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/data-integrity-regulatory-compliance.md	old:ex	1	1	fixed	Ranbaxy guilty plea and $500 million settlement were in 2013, not 2015; "2015" -> "2013" (writer flag 5)
+domains/chemistry/analytical-chemistry/derivatization-in-analytical-chemistry.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/detector-ionization-suppression-effects.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/detector-ionization-suppression-effects.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/detector-ionization-suppression-effects.md	old:core	1	1	fixed	"reduced signal response ... and potential positive bias": with solvent calibration, suppression gives low results (Explainer, items 0 and 4); "positive" -> "negative" (writer flag 4)
+domains/chemistry/analytical-chemistry/detector-ionization-suppression-effects.md	old:q:0:explanation	1	1	fixed	"the calibration curve ... overestimates the concentration corresponding to the suppressed signal" is reversed; the solvent curve's slope is too high, so the suppressed signal reads as a lower concentration; rewrote the clause
+domains/chemistry/analytical-chemistry/environmental-sample-analysis-methods.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/environmental-sample-analysis-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/field-portable-analytical-instruments.md	how	2	0	ok	450 +/- 15% = 383-518 checked
+domains/chemistry/analytical-chemistry/field-portable-analytical-instruments.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/fluorescence-spectroscopy-quantitative-analysis.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/fluorescence-spectroscopy-quantitative-analysis.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/food-composition-and-contaminant-analysis.md	how	4	0	ok	melamine 66.6% N x 6.38 = 4.25 g protein per g checked
+domains/chemistry/analytical-chemistry/food-composition-and-contaminant-analysis.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/food-composition-and-contaminant-analysis.md	old:q:0	1	1	fixed	stem used GC-MS but keyed ionization suppression; in GC-EI-MS the usual fatty-matrix effect is matrix-induced response enhancement (solvent standards read high); stem and option C now say LC-MS/MS, where ESI suppression is the classic cause; key unchanged (writer flag 7)
+domains/chemistry/analytical-chemistry/food-composition-and-contaminant-analysis.md	old:q:4:answer	1	1	fixed	"spiking a blank ... through the entire sample preparation procedure, then using this extract as the calibration solvent" mixed procedural and matrix-matched calibration; "spiking" -> "taking" (writer flag 7)
+domains/chemistry/analytical-chemistry/food-safety-pesticide-allergen-analysis.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/food-safety-pesticide-allergen-analysis.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/forensic-evidence-analytical-methods.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/forensic-evidence-analytical-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/forensic-evidence-analytical-methods.md	old:q:0:explanation	1	0	noted	"GC-MS alone is not sufficient" and Explainer "at least two independent instrumental techniques" are stronger than SWGDRUG (a Category A technique plus at least one other, not necessarily instrumental); writer flag 10; not edited.
+domains/chemistry/analytical-chemistry/forensic-evidence-analytical-methods.md	old:q:2:answer	1	0	noted	keyed false that the result "can still be presented as admissible"; in US courts chain-of-custody gaps usually go to weight rather than admissibility; legal nuance, not edited.
+domains/chemistry/analytical-chemistry/gas-chromatography-mass-spectrometry-gc-ms.md	how	4	0	ok	toluene M+ 92, base peak 91 checked
+domains/chemistry/analytical-chemistry/gas-chromatography-mass-spectrometry-gc-ms.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/gas-chromatography-method-development.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/gas-chromatography-method-development.md	old:q:0:explanation	1	1	fixed	said polar compounds on a nonpolar column "would all elute together"; they separate by boiling point, often with tailing (contradicted the new misconception bullet); rewrote the clause
+domains/chemistry/analytical-chemistry/green-and-sustainable-analytical-chemistry.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/green-and-sustainable-analytical-chemistry.md	old:ex	1	1	fixed	said NEMI and AGREE compare methods on sensitivity and precision; NEMI, AGREE and the analytical eco-scale score greenness only (waste, energy, hazard); now says those scores are weighed against sensitivity and precision from validation
+domains/chemistry/analytical-chemistry/green-and-sustainable-analytical-chemistry.md	old:q:2:explanation	1	1	fixed	"AGREE ... evaluate[s] ... analytical performance criteria" same error; now says greenness metrics such as AGREE score environmental impact only, so performance is judged from validation data
+domains/chemistry/analytical-chemistry/green-and-sustainable-analytical-chemistry.md	old:q:4:explanation	1	1	fixed	"eco-scale scoring evaluate[s] environmental metrics alongside sensitivity, precision, and selectivity" same error; now says eco-scale scores are weighed alongside validation data
+domains/chemistry/analytical-chemistry/green-and-sustainable-analytical-chemistry.md	old:ex	1	0	noted	"the environmental footprint shrinks by an order of magnitude" is an unsupported figure (writer flag 12); not edited.
+domains/chemistry/analytical-chemistry/high-throughput-analytical-screening.md	how	4	0	ok	Z' = 1 - 3(80)/800 = 0.70 checked
+domains/chemistry/analytical-chemistry/high-throughput-analytical-screening.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/hyphenated-analytical-techniques.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/hyphenated-analytical-techniques.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/hyphenated-chromatography-mass-spectrometry.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/hyphenated-chromatography-mass-spectrometry.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/hyphenated-chromatography-mass-spectrometry.md	old:q:0:explanation	1	1	fixed	ESI converts analytes to ions "without vaporizing the solvent": ESI depends on solvent evaporation from charged droplets; now "as charged solvent droplets evaporate, so the analyte never has to be vaporized by heating" (writer flag 8)
+domains/chemistry/analytical-chemistry/hyphenated-chromatography-mass-spectrometry.md	old:q:4:explanation	1	0	noted	"pressure drop of ~12 orders of magnitude": ~9 orders to a quadrupole at 1e-6 torr, ~13 to an Orbitrap or FT-ICR; analyzer-dependent, not edited (writer flag 8).
+domains/chemistry/analytical-chemistry/inductively-coupled-plasma-mass-spectrometry-icp-ms.md	how	4	0	ok	40Ar16O+ on 56Fe and 58Ni on 58Fe checked
+domains/chemistry/analytical-chemistry/inductively-coupled-plasma-mass-spectrometry-icp-ms.md	mis	6	0	ok

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Breadth-first search systematically explores a graph level by level, visiting all neighbors of a vertex before moving deeper. BFS uses a queue to process vertices, runs in O(V+E) time, and finds shortest paths in unweighted graphs.
 
+## How It's Best Learned
+Run BFS by hand on a graph of 7 or 8 vertices, keeping a table of the queue, the visited set, and each vertex's distance label after every step. Mark a vertex visited when you enqueue it. Afterward, draw the BFS tree and check that each vertex's depth equals its distance from the source. Then rerun with a stack and compare the visiting order.
+
+## Common Misconceptions
+- BFS finds shortest paths in any graph. (The guarantee holds when every edge counts the same, as in an unweighted graph. With unequal weights you need an algorithm such as Dijkstra's.)
+- It does not matter whether a vertex is marked visited when it is enqueued or when it is dequeued. (Marking on dequeue lets the same vertex enter the queue several times; marking on enqueue keeps each vertex in the queue at most once.)
+- One BFS run visits every vertex of the graph. (It reaches only the vertices connected to the source; to cover a disconnected graph, start a new BFS from each unvisited vertex.)
+
 ## Questions
 
 ```yaml

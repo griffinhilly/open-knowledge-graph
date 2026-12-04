@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A graph is bipartite if its vertex set can be partitioned into two independent sets (no edges within each set). A graph is bipartite if and only if it contains no odd-length cycles. Bipartite graphs are 2-colorable and arise naturally in matching problems.
 
+## How It's Best Learned
+Run the coloring test on paper: color a starting vertex red, then color outward in BFS layers, alternating red and blue. Try it on C₆ (it succeeds), C₅ (it fails), and a 3×3 grid (it succeeds). When the test fails, trace both ends of the bad edge back to their common ancestor in the BFS tree; those two paths plus the edge form an odd cycle.
+
+## Common Misconceptions
+- Any graph with a cycle is not bipartite. (Only odd cycles block a 2-coloring; even cycles such as C₄ and C₆ are bipartite.)
+- If the vertices can be split into two equal groups, the graph is bipartite. (Neither group may contain an edge. K₄ splits into two pairs, but each pair is joined by an edge.)
+- A disconnected graph is bipartite if one of its components is. (Every component must be 2-colorable; an odd cycle in any one component makes the whole graph non-bipartite.)
+
 ## Questions
 
 ```yaml

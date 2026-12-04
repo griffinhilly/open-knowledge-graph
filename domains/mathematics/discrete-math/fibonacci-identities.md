@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Fibonacci numbers satisfy numerous identities: Fₘ₊ₙ = FₘFₙ₊₁ + Fₘ₋₁Fₙ, F₁+F₂+...+Fₙ = Fₙ₊₂-1, and others. These identities reveal the deep structure of the sequence and are proven using induction, the Binet formula, or combinatorial arguments.
 
+## How It's Best Learned
+Check each identity numerically for n = 1 to 6 before proving it, using a table of F₀ through F₁₀. Prove the sum identity by induction. For Cassini's identity, compute M², M³ and M⁴ for M = [[1,1],[1,0]] by hand to confirm Mⁿ = [[Fₙ₊₁, Fₙ],[Fₙ, Fₙ₋₁]], then take determinants.
+
+## Common Misconceptions
+- Cassini's identity says Fₙ₋₁Fₙ₊₁ = Fₙ². (The two sides differ by exactly 1, with sign (−1)ⁿ; for n = 4, F₃F₅ = 10 while F₄² = 9.)
+- Checking an identity for several values of n proves it. (Numerical checks catch errors, but a proof by induction, matrices or counting is needed to cover every n.)
+- An identity stays the same whatever indexing you use. (Shifting the index changes the formula. With F₁ = F₂ = 1 the sum F₁ + ⋯ + Fₙ is Fₙ₊₂ − 1, but if the sequence starts 1, 2, 3, 5, the sum of its first n terms is its (n+2)-th term minus 2.)
+
 ## Questions
 
 ```yaml
@@ -44,10 +52,10 @@ Fibonacci numbers satisfy numerous identities: Fₘ₊ₙ = FₘFₙ₊₁ + F�
   answer: 2
   explanation: "The matrix M = [[1,1],[1,0]] has the property that Mⁿ = [[Fₙ₊₁, Fₙ],[Fₙ, Fₙ₋₁]]. The determinant of Mⁿ is (det M)ⁿ = (−1)ⁿ. Reading the determinant of the right-hand matrix directly gives Fₙ₊₁Fₙ₋₁ − Fₙ², so Cassini's identity follows immediately. This approach is most elegant because it reveals the identity as a consequence of matrix structure rather than a numerical curiosity."
 
-- question: "The general addition formula Fₘ₊ₙ = FₘFₙ₊₁ + Fₘ₋₁Fₙ reduces to the basic Fibonacci recurrence when m = 1."
+- question: "The general addition formula Fₘ₊ₙ = FₘFₙ₊₁ + Fₘ₋₁Fₙ reduces to the basic Fibonacci recurrence when m = 2."
   type: true-false
   answer: true
-  explanation: "Setting m = 1: F₁₊ₙ = F₁Fₙ₊₁ + F₀Fₙ. Since F₁ = 1 and F₀ = 0 (by convention), this gives Fₙ₊₁ = Fₙ₊₁, which is trivially the recurrence. More usefully, setting m = 2 gives F₂₊ₙ = F₂Fₙ₊₁ + F₁Fₙ = Fₙ₊₁ + Fₙ = Fₙ₊₂, which is exactly the definition. The general formula truly generalizes the recurrence."
+  explanation: "Setting m = 2 gives F₂₊ₙ = F₂Fₙ₊₁ + F₁Fₙ = Fₙ₊₁ + Fₙ, since F₂ = F₁ = 1. That is Fₙ₊₂ = Fₙ₊₁ + Fₙ, exactly the recurrence. (Setting m = 1 only gives Fₙ₊₁ = Fₙ₊₁, since F₁ = 1 and F₀ = 0.) The general formula truly generalizes the recurrence."
 
 - question: "Cassini's identity shows that for any n, the product Fₙ₋₁Fₙ₊₁ equals Fₙ² exactly — consecutive Fibonacci numbers are perfectly correlated."
   type: true-false
@@ -68,4 +76,4 @@ The most accessible identity is the summation formula: F₁ + F₂ + ⋯ + Fₙ 
 
 More surprising is **Cassini's identity**: Fₙ₋₁Fₙ₊₁ − Fₙ² = (−1)ⁿ. The product of two Fibonacci numbers flanking Fₙ differs from Fₙ² by exactly 1, alternating sign. This can be proven by induction, but it also emerges naturally from a **matrix representation**. Define the matrix M = [[1,1],[1,0]]. A remarkable fact is that Mⁿ = [[Fₙ₊₁, Fₙ],[Fₙ, Fₙ₋₁]]. Since det(Mⁿ) = (det M)ⁿ = (−1)ⁿ, and the determinant of the matrix on the right is Fₙ₊₁Fₙ₋₁ − Fₙ², Cassini's identity follows immediately. The matrix viewpoint unifies many identities at once.
 
-The general addition formula Fₘ₊ₙ = FₘFₙ₊₁ + Fₘ₋₁Fₙ also follows from the matrix approach: multiply Mᵐ and Mⁿ and read off the top-left entry. This identity generalizes the recurrence (which is the case m = 1) and has a beautiful combinatorial interpretation: it counts the number of ways to tile a (m+n−1)-length board with squares and dominoes, split at position m. Fibonacci identities thus form a landscape where algebra, induction, linear algebra, and combinatorics all converge — each method illuminates a different facet of the same underlying structure.
+The general addition formula Fₘ₊ₙ = FₘFₙ₊₁ + Fₘ₋₁Fₙ also follows from the matrix approach: multiply Mᵐ and Mⁿ and read off an off-diagonal entry. This identity generalizes the recurrence (which is the case m = 2) and has a beautiful combinatorial interpretation: it counts the number of ways to tile a (m+n−1)-length board with squares and dominoes, split at position m. Fibonacci identities thus form a landscape where algebra, induction, linear algebra, and combinatorics all converge — each method illuminates a different facet of the same underlying structure.

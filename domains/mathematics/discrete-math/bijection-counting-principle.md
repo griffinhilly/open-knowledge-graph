@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The bijection principle states that if a bijection exists between two sets, they have the same cardinality. In combinatorics, proving a bijection between two sets immediately proves they are equinumerous, often revealing why two counting expressions are equal.
 
+## How It's Best Learned
+Start with C(4,1) = C(4,3): list the four 1-element subsets of {1,2,3,4} beside their complements and draw lines pairing them. Then match the subsets of {1,…,n} with binary strings of length n, putting a 1 in position i when i is in the subset. For each map, write its inverse, since a working inverse proves the map is a bijection.
+
+## Common Misconceptions
+- A map that sends every element of A to some element of B proves |A| = |B|. (The map must also be one-to-one and onto. Exhibiting an inverse map, or checking both properties, is what proves the sets have equal size.)
+- A bijective proof is the same as double counting. (Double counting counts one set in two ways. A bijective proof pairs the elements of two different sets.)
+- You need to know both sizes before you can find a bijection. (The pairing proves the sets are the same size without counting either one, which is how bijections establish identities.)
+
 ## Questions
 
 ```yaml

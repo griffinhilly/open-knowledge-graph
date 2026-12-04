@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 For homogeneous linear recurrences a(n) = c₁a(n-1) + ⋯ + cₖa(n-k), the characteristic equation is xᵏ - c₁xᵏ⁻¹ - ⋯ - cₖ = 0. The general solution is a linear combination of terms r^n where r are roots of the characteristic equation. Repeated roots yield polynomial factors in the solution.
 
+## How It's Best Learned
+Solve a(n) = 5a(n−1) − 6a(n−2) with a(0) = 2, a(1) = 5 from start to finish: the roots are 2 and 3, and A + B = 2, 2A + 3B = 5 give A = B = 1, so a(n) = 2ⁿ + 3ⁿ. Check a(2) = 13 against the recurrence. Then work a repeated-root case such as a(n) = 4a(n−1) − 4a(n−2).
+
+## Common Misconceptions
+- A repeated root r contributes rⁿ twice. (Two copies leave one free constant instead of two; the second solution is n·rⁿ.)
+- The characteristic equation copies the recurrence's coefficients with their signs. (Moving the terms to one side flips them: a(n) = 5a(n−1) − 6a(n−2) gives x² − 5x + 6 = 0.)
+- The characteristic-root method solves any recurrence. (It applies to linear recurrences with constant coefficients; recurrences such as a(n) = n·a(n−1) or a(n) = a(n−1)² need other methods.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +39,7 @@ For homogeneous linear recurrences a(n) = c₁a(n-1) + ⋯ + cₖa(n-k), the cha
     - "x² + 5x − 6 = 0"
     - "5x² − x − 6 = 0"
   answer: 1
-  explanation: "Substitute a(n) = r^n into the recurrence: r^n = 5r^(n−1) − 6r^(n−2). Divide by r^(n−2) to get r² = 5r − 6, then rearrange: r² − 5r + 6 = 0. The characteristic polynomial is built by moving all terms to one side, with the coefficient of a(n) term (1) on the leading power and the coefficients of a(n−k) terms contributing with alternating sign. Option A is the equation before rearranging — it's equivalent but not in standard polynomial form. Options C and D have sign errors."
+  explanation: "Substitute a(n) = r^n into the recurrence: r^n = 5r^(n−1) − 6r^(n−2). Divide by r^(n−2) to get r² = 5r − 6, then rearrange: r² − 5r + 6 = 0. The characteristic polynomial is built by moving all terms to one side, with the coefficient of a(n) term (1) on the leading power and each coefficient of an a(n−k) term entering with its sign flipped. Option A is the equation before rearranging — it's equivalent but not in standard polynomial form. Options C and D have sign errors."
 
 - question: "The characteristic equation of a recurrence has r = 3 as a root of multiplicity 2. What is the general solution contributed by this root?"
   type: multiple-choice
@@ -56,7 +64,7 @@ For homogeneous linear recurrences a(n) = c₁a(n-1) + ⋯ + cₖa(n-k), the cha
 - question: "Why does guessing a(n) = r^n lead to a useful solution method for homogeneous linear recurrences?"
   type: short-answer
   answer: "Because substituting r^n into a linear recurrence with constant coefficients converts it from a functional equation over sequences to a polynomial equation in r. Dividing out a common factor of r^(n−k) leaves a polynomial whose roots are exactly the values of r that make a(n) = r^n a valid solution. Since the recurrence is linear, any linear combination of valid solutions is also valid, so the roots of the characteristic polynomial generate a full basis for the solution space."
-  explanation: "The key leverage is that r^n is an 'eigenfunction' of the shift operator — multiplying n by a constant shifts the sequence by a fixed ratio. This makes the coefficient structure of the recurrence become multiplicative in r rather than recursive in n, collapsing an infinite-dimensional recurrence to a finite-degree polynomial. This is the same reason exponentials are eigenfunctions of linear ODEs with constant coefficients."
+  explanation: "The key leverage is that r^n is an 'eigenfunction' of the shift operator — shifting n by one multiplies the sequence by the fixed ratio r. This makes the coefficient structure of the recurrence become multiplicative in r rather than recursive in n, collapsing an infinite-dimensional recurrence to a finite-degree polynomial. This is the same reason exponentials are eigenfunctions of linear ODEs with constant coefficients."
 ```
 
 ## Explainer

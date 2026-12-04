@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Environmental analysis addresses diverse matrices—water, soil, sediment, air—requiring tailored sample preparation and analyte-specific detection. Common targets include trace metals, organic pollutants, nutrients, and microcontaminants, each demanding distinct analytical strategies.
 
+## How It's Best Learned
+Pick three targets, such as dissolved lead in river water, benzene in groundwater, and PAHs in soil. For each, write the chain from bottle to instrument: container, field preservation, storage, extraction, and detector. Then add the QC samples each chain needs and name the failure each one catches, such as a field blank for contamination during collection.
+
+## Common Misconceptions
+- Mistakes made during sample collection can be fixed in the laboratory. (Analyte lost to evaporation, adsorption, or degradation before analysis cannot be recovered; field preservation is what protects it.)
+- Contamination in a field blank can be subtracted from the sample results. (Blank contamination makes the affected results suspect; under most regulatory methods the data are flagged or qualified rather than corrected by subtraction.)
+- One sample shows the concentration at a site. (Environmental concentrations vary with location, depth, season, and weather, so a sampling plan that covers that variation is needed to represent the site.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The Euclidean algorithm efficiently computes gcd(a,b) using repeated division: gcd(a,b) = gcd(b, a mod b), stopping when the remainder is 0. Time complexity is O(log(min(a,b))). The extended Euclidean algorithm finds integers x, y such that ax + by = gcd(a,b).
 
+## How It's Best Learned
+Write each step as a division line a = qb + r, stacked so the pairs shrink down the page. For gcd(252, 105): 252 = 2·105 + 42, 105 = 2·42 + 21, 42 = 2·21 + 0. Then work back up the lines to write 21 as a combination of 252 and 105, and check the result by multiplying out.
+
+## Common Misconceptions
+- The gcd is the remainder on the last line. (The last remainder is 0; the gcd is the last nonzero remainder.)
+- Finding a gcd requires factoring both numbers. (The algorithm uses only division with remainder, which is why it stays fast for large numbers that are hard to factor.)
+- The Bézout coefficients x and y are unique. (If ax + by = d with d = gcd(a, b), then x + b/d and y − a/d also work, so there are infinitely many pairs.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ The Euclidean algorithm efficiently computes gcd(a,b) using repeated division: g
   answer: true
   explanation: "Bézout's identity guarantees that ax + by = gcd(a, b). When gcd(a, n) = 1, this gives ax + ny = 1, so ax ≡ 1 (mod n) — meaning x is the multiplicative inverse of a modulo n. The extended Euclidean algorithm computes this inverse in O(log n) time. This is the core subroutine inside the Chinese Remainder Theorem and RSA, making the extended algorithm indispensable in number-theoretic cryptography."
 
-- question: "A naive algorithm for gcd(a, b) lists most divisors of both numbers and finds the largest shared one. The Euclidean algorithm is faster primarily because it checks fewer divisor pairs."
+- question: "A naive algorithm for gcd(a, b) lists all divisors of both numbers and finds the largest shared one. The Euclidean algorithm is faster primarily because it checks fewer divisor pairs."
   type: true-false
   answer: false
   explanation: "The Euclidean algorithm is faster because it achieves O(log(min(a, b))) time through repeated reduction — not by searching fewer divisors. Each step replaces the pair (a, b) with (b, a mod b), strictly shrinking the problem. In the worst case (consecutive Fibonacci numbers), the size roughly halves every two steps. For numbers with hundreds of digits, this is the difference between instant computation and impossibly slow enumeration. The algorithm avoids factoring entirely."

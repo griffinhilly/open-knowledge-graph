@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A directed acyclic graph (DAG) is a digraph with no directed cycles. DAGs are fundamental in computer science for modeling dependencies, partial orders, and data flow. The absence of cycles guarantees that topological orderings exist.
 
+## How It's Best Learned
+Draw a DAG for a task you know, such as getting dressed (socks before shoes, shirt before jacket). Find its sources and sinks, then build a topological order by repeatedly removing a source. Write two different valid orders to see that the order is often not unique. Then add one edge that creates a cycle and watch the removal process get stuck.
+
+## Common Misconceptions
+- A DAG is a kind of tree. (A vertex in a DAG can have several incoming edges, as in the diamond a→b, a→c, b→d, c→d, which is not a tree.)
+- A cycle found by ignoring edge directions means the graph is not a DAG. (Only directed cycles count; the diamond has an undirected cycle but no directed one.)
+- A DAG has exactly one topological order. (It has exactly one when some directed path passes through every vertex; otherwise several orders work.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ A directed acyclic graph (DAG) is a digraph with no directed cycles. DAGs are fu
   answer: true
   explanation: "This is the fundamental equivalence: the existence of a topological ordering is exactly equivalent to acyclicity. If a directed graph contains a cycle, no linear ordering can place every vertex before those it points to — some edge will always go 'backward.' Conversely, if there are no cycles, a DFS-based algorithm can produce a topological ordering by reading finish times in reverse. A DFS cycle check and a topological sort are essentially the same computation."
 
-- question: "A DAG can contain directed cycles, as long as those cycles don't include most vertex in the graph."
+- question: "A DAG can contain directed cycles, as long as those cycles don't include every vertex in the graph."
   type: true-false
   answer: false
   explanation: "By definition, a DAG contains NO directed cycles — not even partial ones. Even a single cycle involving just two or three vertices violates the acyclic property and destroys the guarantee of topological ordering. The name 'directed acyclic graph' means the entire graph is cycle-free, not just that cycles are limited in scope."

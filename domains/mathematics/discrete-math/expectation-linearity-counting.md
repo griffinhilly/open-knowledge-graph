@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Linearity of expectation states that E[X₁ + X₂ + ... + Xₙ] = E[X₁] + E[X₂] + ... + E[Xₙ], even when variables are dependent. This powerful tool in combinatorics simplifies counting problems by breaking them into indicator random variables and computing expected values.
 
+## How It's Best Learned
+Work the fixed-points example for n = 3 by listing all six permutations and counting fixed points: 3, 1, 1, 1, 0, 0, which average 1. Then get the same answer with indicators in one line. Next, apply indicators to a new count: in 10 coin flips, the expected number of adjacent heads-then-tails pairs is 9 · 1/4 = 9/4.
+
+## Common Misconceptions
+- Linearity of expectation needs the variables to be independent. (It holds for any random variables. Independence matters for adding variances, not expectations.)
+- Linearity also gives E[XY] = E[X]E[Y]. (That product rule needs the variables to be uncorrelated, such as independent ones; linearity covers sums and constant multiples.)
+- An expected value of 1 means the count is 1 in a typical trial. (An expectation is an average. A third of the permutations of 3 elements have no fixed point at all.)
+
 ## Questions
 
 ```yaml

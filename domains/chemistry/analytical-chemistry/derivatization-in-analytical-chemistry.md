@@ -22,6 +22,11 @@ Derivatization chemically modifies analytes to enhance detection sensitivity, se
 ## How It's Best Learned
 Study derivatization reagent reactivity and product properties; consider yield, selectivity, and side reactions when designing analytical derivatization schemes.
 
+## Common Misconceptions
+- Every derivatization is done to boost detection. (Silylation for GC mainly raises volatility and reduces adsorption on the column, while fluorescent tags such as OPA or dansyl chloride target detection.)
+- Traces of water in the sample do not matter for silylation. (Silylating reagents react readily with water, which uses up reagent and can leave the analyte only partly derivatized, so samples are usually dried first.)
+- A large excess of reagent has no downside. (Excess reagent helps drive the reaction to completion, but leftover reagent and its by-products can give peaks that interfere with the analyte.)
+
 ## Questions
 
 ```yaml

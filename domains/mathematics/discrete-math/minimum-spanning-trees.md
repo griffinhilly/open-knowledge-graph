@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A minimum spanning tree (MST) of a weighted graph is a spanning tree with minimum total edge weight. MSTs can be found using greedy algorithms like Kruskal's or Prim's algorithm. Every connected weighted graph has at least one MST.
 
+## How It's Best Learned
+Run Kruskal's and Prim's by hand on the same 6-vertex weighted graph, listing each edge as it is added. Give two edges equal weight so the runs may pick different trees with the same total. Then split the vertices into two groups and check that a cheapest edge crossing between them is in your tree.
+
+## Common Misconceptions
+- The MST contains the shortest path between any two vertices. (It minimizes total weight; the tree path between two vertices can be much longer than their shortest path.)
+- A weighted graph has exactly one MST. (With tied weights there can be several, all with the same total; distinct weights make it unique.)
+- Because greedy works for MSTs, picking the cheapest next edge works for similar network problems. (Greedy is correct here because of the cut property. For the traveling salesman tour, the nearest-neighbor rule can give a poor answer.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ A minimum spanning tree (MST) of a weighted graph is a spanning tree with minimu
 - question: "Kruskal's algorithm finds the MST by starting with the complete graph and repeatedly removing the most expensive edge that does not disconnect the graph."
   type: true-false
   answer: false
-  explanation: "This describes a valid but different method (reverse-delete). Kruskal's actually starts with all vertices isolated (no edges) and adds edges in increasing weight order, skipping any that would form a cycle. The approach grows from an empty forest toward a connected tree. The key operation is cycle detection via union-find when adding edges, not connectivity checking when removing them. Both methods produce the same MST, but Kruskal's is additive, not subtractive."
+  explanation: "This describes a valid but different method (reverse-delete). Kruskal's actually starts with all vertices isolated (no edges) and adds edges in increasing weight order, skipping any that would form a cycle. The approach grows from an empty forest toward a connected tree. The key operation is cycle detection via union-find when adding edges, not connectivity checking when removing them. Both methods produce a minimum spanning tree (the same one when all edge weights are distinct), but Kruskal's is additive, not subtractive."
 
 - question: "Why does the cut property guarantee that a greedy edge-selection strategy produces a globally optimal spanning tree rather than just a locally cheap one?"
   type: short-answer

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 a ≡ b (mod n) if and only if n divides a - b. Modular arithmetic obeys addition, subtraction, and multiplication rules like standard arithmetic. Congruences partition the integers into residue classes, and arithmetic can be performed within these classes.
 
+## How It's Best Learned
+Start with a clock face for mod 12, then build full addition and multiplication tables for mod 5 and mod 6. In the mod 6 table, find the zero products such as 2 · 3 = 0 and the rows with no 1 in them, which mark numbers without inverses. Then practice reducing before computing, as in 7¹⁰⁰ (mod 5) via 7 ≡ 2.
+
+## Common Misconceptions
+- a ≡ b (mod n) means b is the remainder of a. (It means n divides a − b, so both sides can be large; 25 ≡ 13 (mod 12) is true even though neither is a remainder.)
+- You can cancel a common factor from both sides, as in ordinary algebra. (Cancelling c from ac ≡ bc (mod n) is safe when gcd(c, n) = 1. 2 · 1 ≡ 2 · 4 (mod 6) holds, but 1 ≢ 4 (mod 6).)
+- You can reduce an exponent mod n just as you reduce the base. (2⁵ ≡ 2 (mod 5), but 2⁰ = 1. When n is a prime p that does not divide a, Fermat's theorem lets you reduce the exponent mod p − 1.)
+- A negative number's residue is negative. (Residues are usually taken from 0 to n − 1, so −3 ≡ 9 (mod 12); some programming languages return −3 for −3 % 12, which can cause bugs.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ a ≡ b (mod n) if and only if n divides a - b. Modular arithmetic obeys additio
 - question: "Why does the modular inverse of a (mod n) only exist when gcd(a, n) = 1? Give an example illustrating what goes wrong when gcd(a, n) > 1."
   type: short-answer
   answer: "The modular inverse of a is a number x such that ax ≡ 1 (mod n), meaning ax − 1 is divisible by n, i.e., ax − ny = 1 for some integer y. By Bézout's identity, this equation has integer solutions if and only if gcd(a, n) divides 1, which requires gcd(a, n) = 1. When gcd(a, n) = d > 1, every value of ax − ny is divisible by d, so it can never equal 1. Example: try to find x with 4x ≡ 1 (mod 6). Every multiple of 4 is even, and 1 + 6k is odd for all k, so 4x can never equal 1 + 6k. No inverse exists because gcd(4, 6) = 2."
-  explanation: "This is why cryptographic systems like RSA use prime moduli or carefully chosen composite moduli — the need for every nonzero element to have an inverse is essential for encryption and decryption to work. When the modulus is prime, gcd(a, p) = 1 for all nonzero a, so every element is invertible."
+  explanation: "This is why cryptographic systems such as RSA choose key values coprime to the modulus they are inverted in: RSA's decryption exponent d is the inverse of the encryption exponent e modulo φ(n), which exists only because gcd(e, φ(n)) = 1. When the modulus is prime, gcd(a, p) = 1 for all nonzero a, so every element is invertible."
 ```
 
 ## Explainer

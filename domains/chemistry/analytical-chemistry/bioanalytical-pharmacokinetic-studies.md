@@ -26,6 +26,11 @@ Bioanalytical methods quantify drugs, drug metabolites, and biomarkers in biolog
 ## How It's Best Learned
 Review FDA bioanalytical guidance documents. Analyze case studies of bioanalytical method failures and successes. Understand how matrix effects differ between plasma, serum, and other biological fluids.
 
+## Common Misconceptions
+- A method that performs well in buffer or solvent will perform the same in plasma. (Matrix effects, extraction recovery, and stability can all differ in real matrix, so validation is done in the same biological matrix as the study samples.)
+- A higher LLOQ only costs a few low data points. (Late samples in the terminal phase fall below it, so the elimination rate constant and half-life can be poorly estimated or not estimable.)
+- If a drug is stable in the freezer, it is stable through the whole handling process. (Bench-top, freeze-thaw, and long-term stability are tested separately, because each step can degrade the analyte or let unstable metabolites convert back to the parent drug.)
+
 ## Questions
 
 ```yaml

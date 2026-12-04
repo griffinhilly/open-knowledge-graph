@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Quantitative fluorescence spectroscopy exploits the high selectivity and sensitivity of molecular fluorescence for analyte determination. Applications include environmental contaminant analysis, pharmaceutical assays, and biomolecule detection using native fluorescence or fluorescent labels, with detection limits often 100-1000 times superior to absorption methods.
 
+## How It's Best Learned
+Build a calibration from dilute standards and extend it to higher concentrations until the line bends, then measure the absorbance of the standard where linearity is lost. Next, measure one standard of a long-lived fluorophore such as pyrene before and after sparging with nitrogen to see oxygen quenching. Finish by running a solvent blank to locate scatter and the solvent Raman band.
+
+## Common Misconceptions
+- Fluorescence intensity keeps rising in proportion to concentration. (Once absorbance passes roughly 0.05, the inner filter effect weakens the excitation beam, so the signal falls below the calibration line and can even decrease.)
+- A fluorescence reading can be compared directly across instruments. (Intensity depends on lamp power, slit widths, detector gain, and geometry, so quantitation needs standards run on the same instrument and settings.)
+- Every peak in the emission spectrum comes from the analyte. (Rayleigh scatter at the excitation wavelength and the solvent's Raman band also reach the detector, so a blank is needed to identify them.)
+
 ## Questions
 
 ```yaml

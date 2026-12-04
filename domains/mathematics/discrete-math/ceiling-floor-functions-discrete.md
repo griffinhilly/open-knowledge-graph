@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 The floor function ⌊x⌋ returns the greatest integer ≤ x, while the ceiling function ⌈x⌉ returns the least integer ≥ x. These functions are essential in discrete mathematics for rounding, analyzing algorithms, and counting problems where integer solutions are required.
 
+## How It's Best Learned
+Plot y = ⌊x⌋ and y = ⌈x⌉ from x = −3 to 3, marking the closed and open dot at each jump. Read negative values off the graph, such as ⌊−2.7⌋ = −3 and ⌈−2.7⌉ = −2. Then sort word problems into two kinds: how many full groups fit (floor) and how many groups cover everything (ceiling), starting with 100 days split into weeks.
+
+## Common Misconceptions
+- The floor of a number is found by dropping its decimal part. (That rule, truncation, matches floor for non-negative numbers but not for negative ones: ⌊−2.7⌋ = −3, while truncation gives −2.)
+- ⌈x⌉ is always ⌊x⌋ + 1. (That holds when x is not an integer. When x is an integer, ⌈x⌉ = ⌊x⌋ = x.)
+- Floor splits over sums, so ⌊x + y⌋ = ⌊x⌋ + ⌊y⌋. (This can fail: ⌊0.5 + 0.5⌋ = 1, but ⌊0.5⌋ + ⌊0.5⌋ = 0. It does hold when x or y is an integer.)
+
 ## Questions
 
 ```yaml

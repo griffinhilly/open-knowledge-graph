@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Coulometric titration generates titrant electrochemically and measures the charge (coulombs) required for quantitative analysis. This approach avoids standardization errors, enables in-situ titrant generation, and applies to species difficult to titrate conventionally (e.g., strong oxidizing agents, easily oxidizable species) by using Faraday's law of electrolysis.
 
+## How It's Best Learned
+Work one calculation end to end. A constant current of 10.0 mA that runs 120 s to the endpoint passes Q = 1.20 C, or 1.20 / 96,485 = 1.24 × 10⁻⁵ mol of electrons. Water reduction at the cathode gives one OH⁻ per electron, so this neutralizes 1.24 × 10⁻⁵ mol of a monoprotic acid. Then ask how the answer shifts if current efficiency is only 97%.
+
+## Common Misconceptions
+- Coulometric titration measures a volume of titrant that happens to be made electrically. (No titrant solution is dispensed; the amount comes from the charge, Q = I × t, converted to moles by Faraday's law.)
+- Side reactions at the generator electrode make the results come out low. (Charge spent on side reactions makes less titrant than Q/(nF) predicts, so more charge passes before the endpoint and the calculated amount of analyte comes out high.)
+- Measuring charge removes the need for endpoint detection. (Charge gives the amount of titrant made, but an indicator or an electrochemical sensor is still needed to tell when the analyte is used up.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ Coulometric titration generates titrant electrochemically and measures the charg
     - "The current efficiency is below 100% — some current is going toward side reactions rather than producing the intended titrant, so less titrant is generated than calculated from Q = I × t"
     - "The current efficiency exceeds 100% — some chemical oxidation is occurring at the electrode in addition to electrochemical generation"
     - "The endpoint detection is triggering too early, so the titration stops before all analyte has reacted"
-  answer: 2
+  answer: 1
   explanation: "100% current efficiency is the critical assumption in coulometric titration: every coulomb of charge must go toward producing exactly the intended titrant species. If side reactions consume some current (generating a different product at the electrode, or producing gas), less titrant is generated than Q/(nF) predicts. The calculation assumes all charge went to the intended reaction — if it didn't, you overestimate the titrant and therefore overestimate the analyte. This is why verifying 100% current efficiency is a mandatory part of method development for any new coulometric procedure."
 
 - question: "In coulometric titration, the amount of analyte is determined by measuring the volume of titrant solution delivered from a burette, just as in conventional titration — the main difference is that the titrant is generated electrochemically rather than prepared in advance."

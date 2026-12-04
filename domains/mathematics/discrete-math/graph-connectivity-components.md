@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A graph is connected if there exists a path between every pair of vertices. Connected components are maximal connected subgraphs. Vertex connectivity and edge connectivity measure how many vertices or edges must be removed to disconnect a graph.
 
+## How It's Best Learned
+Draw a graph with 10 vertices in two or three pieces and find the components by starting at an unvisited vertex, marking everything reachable, and repeating. For connectivity, compare the cycle C₆ with two triangles joined by one edge: find the fewest edges and the fewest vertices whose removal disconnects each, and check κ ≤ κ' ≤ δ in both.
+
+## Common Misconceptions
+- A graph with at least n − 1 edges is connected. (Edge count alone does not decide it; a triangle plus an isolated vertex has 3 edges on 4 vertices and is disconnected.)
+- Vertex connectivity and edge connectivity are the same number. (They can differ: two triangles sharing one vertex have κ = 1 but κ' = 2.)
+- Any connected piece of a graph is a component. (A component is maximal: it contains every vertex reachable from its members, so a smaller connected piece inside it is not a component.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ The useful structure inside a disconnected graph is its **connected components**
 
 Once you understand what connectivity means, the natural follow-up is: how *robust* is it? Two key measures capture this. **Edge connectivity** κ'(G) is the minimum number of edges you'd need to remove to disconnect the graph (or isolate a vertex). **Vertex connectivity** κ(G) is the minimum number of vertices whose removal disconnects the graph. Intuitively, a graph where you can sever it by removing just one edge (called a **bridge**) is fragile; a graph where you'd need to remove many edges is robust. These measures matter in network design — an internet router network needs high connectivity so that no single cable failure splits the network.
 
-There's a useful inequality relating these measures: κ(G) ≤ κ'(G) ≤ δ(G), where δ(G) is the minimum vertex degree. This says vertex connectivity is the hardest to achieve: removing vertices is strictly more powerful than removing edges (because removing a vertex also removes all its incident edges). A graph achieving κ(G) = δ(G), like the complete graph Kₙ, is as connected as theoretically possible given its minimum degree. These ideas feed directly into the study of Euler paths, which require specific connectivity conditions to exist.
+There's a useful inequality relating these measures: κ(G) ≤ κ'(G) ≤ δ(G), where δ(G) is the minimum vertex degree. This says vertex connectivity is the hardest to achieve: removing vertices is at least as powerful as removing edges (because removing a vertex also removes all its incident edges). A graph achieving κ(G) = δ(G), like the complete graph Kₙ, is as connected as theoretically possible given its minimum degree. These ideas feed directly into the study of Euler paths, which require specific connectivity conditions to exist.

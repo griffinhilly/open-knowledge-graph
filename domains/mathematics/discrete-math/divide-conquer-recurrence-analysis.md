@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Divide-and-conquer algorithms produce recurrences T(n) = aT(n/b) + f(n), where a subproblems of size n/b are solved plus f(n) work. The Master Theorem provides closed-form solutions by comparing f(n) to n^(log_b a).
 
+## How It's Best Learned
+Draw the recursion tree for T(n) = 2T(n/2) + n and label each level with its node count, subproblem size and total work; every level sums to n. Repeat for T(n) = 4T(n/2) + n, where level totals double, and T(n) = 2T(n/2) + n², where they halve. Then state the three cases and match each to one of these trees.
+
+## Common Misconceptions
+- n^(log_b a) is the work done at the root. (It counts the leaves of the recursion tree, so it measures leaf work; the root does f(n) work.)
+- Any difference between f(n) and n^(log_b a) puts the recurrence in Case 1 or Case 3. (Those cases need a gap of a polynomial factor n^ε. For T(n) = 2T(n/2) + n/log n, the gap is only a log factor and none of the three cases applies.)
+- The Master Theorem covers every divide-and-conquer recurrence. (It needs a subproblems that all have size n/b; a recurrence such as T(n) = T(n/3) + T(2n/3) + n falls outside it.)
+
 ## Questions
 
 ```yaml

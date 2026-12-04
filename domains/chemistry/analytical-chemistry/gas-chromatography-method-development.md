@@ -24,6 +24,11 @@ GC method development requires selection of column chemistry, temperature progra
 ## How It's Best Learned
 Use GC retention index systems and polarity matching between analyte and stationary phase to guide column selection, then optimize temperature and flow programing empirically.
 
+## Common Misconceptions
+- On a nonpolar column, compounds separate by polarity. (On a nonpolar phase such as 100% dimethylpolysiloxane, compounds elute mainly in order of boiling point.)
+- Raising the oven temperature improves any separation. (Higher temperature shortens retention but also squeezes peaks closer together, so early peaks can merge; the program balances speed against resolution.)
+- An FID detects everything that comes off the column. (The FID responds mainly to carbon-containing compounds that burn to form ions; water and permanent gases give little or no response and need a detector such as a TCD.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +40,7 @@ Use GC retention index systems and polarity matching between analyte and station
     - "Any column will work equally well; polarity matching only matters for selectivity, not resolution"
     - "A mid-polarity column, since using a column that is too polar will cause peak tailing"
   answer: 1
-  explanation: "The 'like dissolves like' principle governs column selection. Polar analytes interact strongly with a polar stationary phase, producing the differential retention needed for separation. On a nonpolar column (option A), polar compounds would all elute together with poor resolution because the phase cannot discriminate between their polarity differences. Options C and D misrepresent how stationary phase choice affects selectivity — polarity matching is the primary tool for separating compounds with similar boiling points."
+  explanation: "The 'like dissolves like' principle governs column selection. Polar analytes interact strongly with a polar stationary phase, producing the differential retention needed for separation. On a nonpolar column (option A), polar compounds would separate only by boiling point, often with tailing peaks, because the phase cannot discriminate between their polarity differences. Options C and D misrepresent how stationary phase choice affects selectivity — polarity matching is the primary tool for separating compounds with similar boiling points."
 
 - question: "A GC run at a single (isothermal) temperature resolves the early-eluting peaks well but the later-eluting heavy compounds produce broad, late peaks or don't elute at all within a reasonable time. The best fix is to:"
   type: multiple-choice

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A lattice is a poset where every two elements have a unique least upper bound (join) and greatest lower bound (meet). Boolean lattices are lattices of all subsets of a set under inclusion. Lattices provide a unified framework for order-theoretic and algebraic structures.
 
+## How It's Best Learned
+Draw the Hasse diagrams for the divisors of 12 and for the subsets of {1,2,3}, and find the join and meet of several pairs by tracing up and down to the first shared element. Then draw a poset that fails: a and b each below both c and d, with c and d incomparable. Here a and b have two minimal upper bounds and no least one.
+
+## Common Misconceptions
+- Every poset is a lattice. (A pair can have no upper bound at all, or several minimal upper bounds with no least one.)
+- A poset with a top and a bottom element is a lattice. (Take a and b both below c and d, with c and d incomparable, and add a top and a bottom; a and b still have no least upper bound.)
+- The join of two elements is the larger of the two. (That holds when they are comparable. When they are not, the join is a third element; in the divisor lattice, the join of 4 and 6 is 12.)
+
 ## Questions
 
 ```yaml

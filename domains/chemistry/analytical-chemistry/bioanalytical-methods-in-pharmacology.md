@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Bioanalytical methods quantify drugs and biomarkers in biological matrices (blood, plasma, urine) to support pharmacokinetics, bioavailability, and bioequivalence studies. LC-MS/MS is the gold standard owing to selectivity and sensitivity in complex matrices.
 
+## How It's Best Learned
+Work a matrix-effect experiment on paper with three peak areas: analyte in neat solvent, blank plasma extract spiked after extraction, and plasma spiked before extraction. The first two give the matrix effect; the last two give recovery. Then add a stable isotope-labeled internal standard and show that the area ratio holds steady when suppression changes.
+
+## Common Misconceptions
+- A lower signal in plasma than in solvent means the extraction lost analyte. (A post-extraction spike separates the two causes: if its signal is just as low, the loss comes from ion suppression by the matrix, not from poor recovery.)
+- Any internal standard corrects for matrix effects. (A structural analog may elute at a different time and see different suppression; a stable isotope-labeled analyte co-elutes and tracks the suppression much more closely.)
+- Because MRM is so selective, chromatographic separation hardly matters. (Matrix components with no MRM signal can still co-elute and suppress ionization, and some metabolites, such as glucuronides, can break apart in the source to give the parent drug's ion.)
+
 ## Questions
 
 ```yaml

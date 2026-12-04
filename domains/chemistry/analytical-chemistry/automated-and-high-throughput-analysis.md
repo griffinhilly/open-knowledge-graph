@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Automated analytical systems integrate sample preparation, separation, and detection with robotic handling to analyze hundreds of samples rapidly. High-throughput platforms are essential in pharmaceutical screening, clinical diagnostics, and quality control environments.
 
+## How It's Best Learned
+Trace one sample through an automated sequence and list each step a person would have done by hand. Mark which human errors the robot removes and which errors it would now repeat on every sample. Then take a liquid handler with a small systematic volume error and ask which QC sample in the run would expose it.
+
+## Common Misconceptions
+- A robot that gives reproducible results gives correct results. (Reproducibility shows precision; a systematic error such as a miscalibrated pipette repeats on every sample. Calibration standards and QC samples check accuracy.)
+- High throughput comes mainly from robots moving faster than people. (Most of the gain comes from miniaturized plates run in parallel, such as 384- or 1536-well formats read in seconds, combined with unattended operation.)
+- Carryover stops being a concern once sample handling is automated. (Shared probes, tips, and injection paths can carry analyte from a high sample into the next, so carryover is tested when the robotic steps are validated.)
+
 ## Questions
 
 ```yaml

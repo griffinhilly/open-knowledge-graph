@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Portable analytical instruments (hand-held X-ray fluorescence, Raman spectrometers, near-infrared spectrometers, electrochemical sensors) enable chemical analysis at remote sites and point-of-care locations without transporting samples to central laboratories. While portable instruments sacrifice sensitivity and spectral resolution compared to laboratory counterparts, they provide dramatically reduced time-to-result, enable real-time decision-making, and decrease sample contamination risk in environmental monitoring, field surveys, and first-responder applications.
 
+## How It's Best Learned
+Work a threshold case. A handheld XRF reads 450 ppm lead in soil against a 400 ppm action level; with a ±15% field uncertainty, the true value could lie anywhere from about 383 to 518 ppm. So the sample is flagged for laboratory confirmation rather than declared over the limit. Then list what the lab controls that the field reading cannot.
+
+## Common Misconceptions
+- A handheld instrument gives the same quality of result as its laboratory counterpart. (Portable versions trade sensitivity, resolution, and control of sample conditions for speed, so their results usually serve as screening data.)
+- A library match on a portable Raman spectrometer is a definitive identification. (It is a presumptive result; mixtures, sample fluorescence, and gaps in the library can mislead it, so legal cases usually need laboratory confirmation.)
+- A handheld XRF reading represents the whole sample. (XRF reads a thin surface layer, so coatings, moisture, particle size, and uneven mixing all affect the result.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Analytical batches are organized sequences of samples analyzed together with strategically positioned quality control samples (blanks, calibration standards, duplicate samples, reference materials, matrix-spiked controls) to monitor accuracy, precision, and instrumental drift in real-time. Optimal batch design balances analytical throughput with adequate QC frequency, distributes QC samples throughout the sequence to detect time-dependent trends, incorporates statistical process control charts to identify out-of-control conditions, and triggers corrective actions appropriately.
 
+## How It's Best Learned
+Lay out a 40-unknown sequence on paper: blank and calibration standards first, then a CCV and blank after every 10 unknowns, a laboratory control sample, a matrix spike pair, and a closing CCV. Suppose the third CCV fails and mark the unknowns that need re-analysis. Then redraw the batch with all QC at the start and count how many results lose support.
+
+## Common Misconceptions
+- QC samples at the start of a run show that the whole run was in control. (Opening QC shows the system was in control at that moment; drift later in the run goes unseen without QC spread through the sequence.)
+- A failing CCV can be averaged with the passing ones around it. (A CCV outside its limits means the system was out of control; the samples since the last passing CCV are re-analyzed after the problem is fixed.)
+- A QC result inside the ±3σ action limits means there is no problem. (Control-chart rules also flag patterns, such as a run of consecutive points on one side of the mean or a steady trend, which can signal drift before any single point fails.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Analytical batches are organized sequences of samples analyzed together with str
     - "Stop the run, recalibrate, then re-analyze all samples run since the last passing CCV"
     - "Dilute the remaining samples by 50% to bring analyte concentrations within the verified calibration range"
   answer: 2
-  explanation: "A failed CCV means the instrument's response has drifted outside acceptable limits since the last passing CCV. All results obtained between the last passing CCV and the failing one are suspect because the measurement system was out of control. The protocol is to stop, recalibrate to restore the instrument to a known state, and re-analyze the affected samples — which are the samples collected between the two CCVs. Averaging failing QC results or simply flagging them violates the principle that data must be supported by concurrent evidence of measurement quality."
+  explanation: "A failed CCV means the instrument's response has drifted outside acceptable limits since the last passing CCV. All results obtained between the last passing CCV and the failing one are suspect because the measurement system was out of control. The protocol is to stop, recalibrate to restore the instrument to a known state, and re-analyze the affected samples — which are the samples analyzed between the two CCVs. Averaging failing QC results or simply flagging them violates the principle that data must be supported by concurrent evidence of measurement quality."
 
 - question: "Placing quality control samples primarily at the beginning and end of an analytical batch provides adequate coverage for detecting instrumental drift throughout the sequence."
   type: true-false

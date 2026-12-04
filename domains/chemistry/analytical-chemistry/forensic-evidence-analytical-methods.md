@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Forensic analytical chemistry applies specialized analytical techniques to analyze physical evidence from crime scenes including controlled substances, explosives, biological materials, fibers, and gunshot residues. Forensic methods emphasize unequivocal confirmatory identification using multiple independent analytical techniques, rigorous chain-of-custody documentation, and strict adherence to legal standards of evidence to ensure admissibility in court proceedings.
 
+## How It's Best Learned
+Follow one seized powder from scene to report. Write the chain-of-custody entry for each transfer, then choose a presumptive test and two confirmatory techniques, noting what each one adds. Finally, remove one custody entry or one technique and argue, as defense counsel would, what the gap allows you to challenge.
+
+## Common Misconceptions
+- A positive color test identifies the drug. (Color tests are presumptive; many compounds give the same color, so instrumental confirmation follows.)
+- A scientifically sound result is admissible even if the handling record has gaps. (A broken chain of custody lets the defense question whether the evidence tested is the material collected, which can weaken or exclude the result.)
+- Running the same analysis a second time counts as confirmation. (A repeat checks reproducibility but shares the same blind spots; confirmation uses a technique based on a different principle.)
+
 ## Questions
 
 ```yaml

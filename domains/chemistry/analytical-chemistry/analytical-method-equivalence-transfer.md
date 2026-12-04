@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Method transfer assesses whether a thoroughly validated analytical method maintains metrological and performance equivalence when transferred to a different location, instrument platform, analyst, or regulatory laboratory. Method equivalence studies systematically compare precision, accuracy, and critical performance parameters (chromatographic resolution, detection sensitivity, carryover, analysis time) between the originating lab and receiving lab; ICH and FDA regulatory guidance provide predefined statistical criteria for acceptance of transferred methods.
 
+## How It's Best Learned
+Take a small data set of assay results from two labs and compute the difference in means with its 90% confidence interval. Check whether that interval sits inside a predefined acceptance margin, then run a t-test on the same data. Look for cases where the two disagree, such as a tiny, precise difference that the t-test calls significant but that falls well inside the margin.
+
+## Common Misconceptions
+- If a t-test finds no significant difference between the labs, the transfer has shown equivalence. (Failing to detect a difference is not proof of equivalence; noisy data can hide a large bias. Equivalence testing requires the confidence interval for the difference to fall inside a predefined margin.)
+- The acceptance criteria can be chosen after the comparison data are in. (Criteria belong in the transfer protocol before any samples are run; setting them afterward lets the data pick the standard.)
+- Matching the originating lab's mean is enough for a successful transfer. (A receiving lab can match the mean but show much more scatter, so precision and system suitability results are compared too.)
+
 ## Questions
 
 ```yaml
@@ -58,6 +66,7 @@ Method transfer assesses whether a thoroughly validated analytical method mainta
 - question: "Why is a predefined statistical acceptance framework essential for method transfer decisions, rather than relying on expert judgment after comparing the data?"
   type: short-answer
   answer: "Without predefined criteria, transfer decisions are vulnerable to both false acceptance and false rejection, and are not reproducible or defensible. Post-hoc expert judgment can miss systematic biases that fall within wide confidence intervals around the mean (accepting a non-equivalent method) or can flag normal inter-laboratory variability as a failure (rejecting an adequate method). Predefined equivalence testing or tolerance interval approaches establish before the transfer begins what level of difference is acceptable for the method's intended use. This makes the decision rule explicit and protects both labs: the originating lab is assured its results are not being corrupted in transfer, and the receiving lab is protected against failing for normal analytical variability. Regulatory agencies (ICH, FDA) require documented, statistically principled transfer decisions precisely because a method's regulatory standing depends on demonstrating that data from receiving labs are scientifically and legally interchangeable with originating lab data."
+  explanation: "Fixing the acceptance margin and the statistical procedure in advance makes the transfer decision a test that anyone can check and repeat. Judgment made after viewing the data is open to bias in both directions, and a plain comparison of means cannot show equivalence. A prospective equivalence or tolerance-interval criterion limits both false acceptance and false rejection and gives a documented basis for the decision."
 ```
 
 ## Explainer

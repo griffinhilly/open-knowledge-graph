@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 ICP-MS combines the multi-element capability and sensitivity of ICP with mass spectrometric detection, achieving ultra-trace detection limits (ng/L to pg/L) for most elements. Applications include isotope ratio determination, speciation analysis, and trace metal quantitation in biological, environmental, and geological samples with unprecedented sensitivity.
 
+## How It's Best Learned
+List the isotopes of one element, such as iron, and the species that land on each mass, such as ⁴⁰Ar¹⁶O⁺ on ⁵⁶Fe and ⁵⁸Ni on ⁵⁸Fe. Then choose a measurement isotope or a collision/reaction cell mode for each case. Finish with an isotope dilution exercise: spike a sample with enriched ⁶⁵Cu and use the measured ⁶³Cu/⁶⁵Cu ratio to find its copper content.
+
+## Common Misconceptions
+- ICP-MS is free of interferences because it sorts ions by mass. (Polyatomic ions such as ⁴⁰Ar¹⁶O⁺ and isobars such as ⁵⁸Ni on ⁵⁸Fe share nominal masses with analytes, so cells, high resolution, or alternate isotopes are needed.)
+- ICP-MS shows the chemical form an element is in. (The plasma breaks compounds down into atoms and ions, so ICP-MS alone reports total element; speciation needs a separation such as LC before the plasma.)
+- Samples high in dissolved salts can be run without dilution. (Dissolved solids deposit on the cones and suppress the signal, so such samples are usually diluted and internal standards are used to track drift.)
+
 ## Questions
 
 ```yaml

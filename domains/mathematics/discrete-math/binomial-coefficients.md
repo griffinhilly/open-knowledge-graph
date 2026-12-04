@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Binomial coefficients C(n,k) = n!/(k!(n-k)!) count the ways to choose k items from n items. These coefficients appear as entries in Pascal's triangle and satisfy the recursive property C(n,k) = C(n-1,k-1) + C(n-1,k). They also form the coefficients in the expansion of (a+b)^n.
 
+## How It's Best Learned
+Build Pascal's triangle to row 6 using only the addition rule, then check three entries against n!/(k!(n−k)!). Next, expand (a+b)³ as (a+b)(a+b)(a+b) by listing all eight letter strings, such as aab and aba; grouping them by the number of b's gives 1, 3, 3, 1. Then explain Pascal's identity by fixing one special object.
+
+## Common Misconceptions
+- (a+b)ⁿ expands to aⁿ + bⁿ. (The expansion has n + 1 terms, and the middle ones carry binomial coefficients; for example, (a+b)² = a² + 2ab + b².)
+- Row n of Pascal's triangle begins with C(n,1). (Rows and positions are counted from 0, so row 4 is 1, 4, 6, 4, 1, and its first entry is C(4,0).)
+- The addition rule in Pascal's triangle is just a number pattern. (Each entry counts subsets, and the rule follows from splitting the k-element subsets by whether they contain one fixed element.)
+
 ## Questions
 
 ```yaml

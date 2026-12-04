@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A linear congruence ax ≡ b (mod n) has solutions if and only if gcd(a,n) divides b. When solutions exist, there are exactly gcd(a,n) distinct solutions modulo n. These can be found using the extended Euclidean algorithm.
 
+## How It's Best Learned
+Before using the formula, solve 4x ≡ 2 (mod 6) by testing x = 0 to 5; x = 2 and x = 5 work. Then solve it by dividing a, b and n by gcd(4, 6) = 2 to get 2x ≡ 1 (mod 3), so x ≡ 2 (mod 3), which gives the same two residues mod 6. Finally, explain why 6x ≡ 4 (mod 9) has no solution.
+
+## Common Misconceptions
+- You can divide a and b by a common factor and keep the modulus. (Divide a, b and n by d = gcd(a, n) together. Dividing only a and b can lose solutions: 4x ≡ 2 (mod 6) has solutions, but 2x ≡ 1 (mod 6) has none.)
+- No solution exists unless gcd(a, n) = 1. (Solutions exist whenever gcd(a, n) divides b; the coprime case is the one with a unique solution modulo n.)
+- A solvable congruence has exactly one solution. (It has gcd(a, n) solutions modulo n; 4x ≡ 2 (mod 6) has two.)
+
 ## Questions
 
 ```yaml

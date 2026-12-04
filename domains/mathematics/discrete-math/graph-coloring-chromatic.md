@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 A proper vertex coloring assigns colors to vertices such that adjacent vertices receive different colors. The chromatic number χ(G) is the minimum number of colors needed. Graph coloring has applications in scheduling, register allocation, and map coloring.
 
+## How It's Best Learned
+Bracket χ(G) from both sides: a clique gives a lower bound and an explicit coloring gives an upper bound. On C₅ the largest clique is a single edge, yet 3 colors are needed. Then run greedy coloring on the path a–b–c–d in the order a, d, b, c: it uses 3 colors where 2 suffice, which shows that vertex order matters.
+
+## Common Misconceptions
+- The chromatic number equals the size of the largest clique. (A clique gives a lower bound only; C₅ has no triangle but needs 3 colors.)
+- Greedy coloring finds the chromatic number. (Its result depends on the vertex order and can exceed χ(G). Some order does reach χ(G), but finding such an order is hard in general.)
+- A vertex of high degree forces many colors. (Degree gives the upper bound Δ + 1, not a lower bound; a star with 100 leaves needs only 2 colors.)
+
 ## Questions
 
 ```yaml
@@ -41,7 +49,7 @@ A proper vertex coloring assigns colors to vertices such that adjacent vertices 
     - "5 — each task needs its own slot because the cycle has no independent set"
     - "4 — the maximum degree is 2, so Δ + 1 = 3 is insufficient"
   answer: 1
-  explanation: "A 5-cycle (odd cycle) cannot be properly 2-colored: starting with color 1 on A, alternating forces color 1 on both D and E, but A and E conflict. Three colors suffice: color A=1, B=2, C=1, D=2, E=3. The largest clique in C₅ has size 2 (any edge), so ω = 2, but χ = 3 — demonstrating that the chromatic number can exceed the clique number."
+  explanation: "A 5-cycle (odd cycle) cannot be properly 2-colored: starting with color 1 on A, alternating gives B=2, C=1, D=2, E=1, but A and E conflict. Three colors suffice: color A=1, B=2, C=1, D=2, E=3. The largest clique in C₅ has size 2 (any edge), so ω = 2, but χ = 3 — demonstrating that the chromatic number can exceed the clique number."
 
 - question: "The greedy coloring algorithm usually finds the minimum number of colors needed to properly color a graph."
   type: true-false

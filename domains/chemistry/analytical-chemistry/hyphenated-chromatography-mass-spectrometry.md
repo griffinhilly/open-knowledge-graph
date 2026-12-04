@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Hyphenated techniques couple chromatographic separation with mass spectrometric detection, providing both separation selectivity and structural identification via fragmentation patterns. GC-MS suits volatile compounds while LC-MS handles polar and non-volatile analytes.
 
+## How It's Best Learned
+Sort a short list of analytes, such as benzene, an organochlorine pesticide, a peptide, and a sugar phosphate, into GC-MS or LC-MS by asking two questions: will it vaporize, and will it survive heating? Then trace one LC-MS/MS transition for a drug through each stage: precursor ion selected, fragmented in the collision cell, product ion detected.
+
+## Common Misconceptions
+- ESI spectra can be searched against the same libraries as EI spectra. (ESI is a soft method that mainly gives intact molecular ions, and its spectra vary more between instruments, so the large EI libraries do not apply.)
+- LC-MS can replace GC-MS for any analyte. (Small, nonpolar, volatile compounds often ionize poorly by ESI and are usually better handled by GC-MS.)
+- Selected reaction monitoring rules out every possible interference. (Isomers or metabolites that share the same precursor and product masses can still interfere, which is why retention time and ion ratios are also checked.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Hyphenated techniques couple chromatographic separation with mass spectrometric 
     - "GC-MS, because blood samples must be vaporized before mass spectrometric analysis"
     - "LC-MS, because mass spectrometry cannot analyze any volatile compounds"
   answer: 1
-  explanation: "GC-MS requires analytes to be volatile and thermally stable — properties this metabolite lacks. LC-MS was specifically developed for polar, non-volatile, and thermally labile molecules; electrospray ionization converts dissolved analytes to gas-phase ions without vaporizing the solvent or heating the compound. Option A is the classic misconception: GC-MS fragmentation libraries are powerful, but only for analytes that survive vaporization."
+  explanation: "GC-MS requires analytes to be volatile and thermally stable — properties this metabolite lacks. LC-MS was specifically developed for polar, non-volatile, and thermally labile molecules; electrospray ionization converts dissolved analytes to gas-phase ions as charged solvent droplets evaporate, so the analyte never has to be vaporized by heating. Option A is the classic misconception: GC-MS fragmentation libraries are powerful, but only for analytes that survive vaporization."
 
 - question: "In an LC-MS/MS experiment using selected reaction monitoring (SRM), a target drug is quantified in blood plasma containing thousands of other compounds. What produces the extraordinary selectivity of this approach?"
   type: multiple-choice

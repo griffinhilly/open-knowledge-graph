@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A matching is a set of edges with no common vertices. A perfect matching covers all vertices. Hall's Marriage Theorem: a bipartite graph G = (X ∪ Y, E) has a matching covering all vertices in X if and only if for every subset S ⊆ X, |N(S)| ≥ |S|, where N(S) is the neighborhood of S.
 
+## How It's Best Learned
+Model a small assignment as a bipartite graph, such as 4 students and 4 projects with two or three edges each. Find a full matching by hand, then delete edges until none exists and locate a subset S with |N(S)| < |S|. On the same graph, practice augmenting paths to grow a partial matching one edge at a time.
+
+## Common Misconceptions
+- If |X| ≤ |Y| and every vertex in X has a neighbor, X can be fully matched. (Hall's condition must hold for every subset; three students who all list the same two projects block a full matching.)
+- Checking single vertices and the whole of X is enough to test Hall's condition. (A failing subset can have any size in between, so those checks can miss it.)
+- A matching that cannot be extended by adding an edge is as large as possible. (A matching can be stuck and still smaller than the maximum; an augmenting path can then increase it.)
+
 ## Questions
 
 ```yaml

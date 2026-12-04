@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A Hamiltonian path visits every vertex exactly once; a Hamiltonian cycle does so and returns to the start. Unlike Eulerian paths, no simple degree-based characterization exists. The Hamiltonian cycle problem is NP-complete, making it computationally hard in general.
 
+## How It's Best Learned
+Ask both questions of the same small graphs: can a route use every edge once, and can one visit every vertex once? The bowtie, two triangles sharing a vertex, has an Euler circuit but no Hamiltonian cycle. Then try to find a Hamiltonian cycle in K₃,₄ and explain why none exists by tracking how the cycle alternates between the two sides.
+
+## Common Misconceptions
+- Hamiltonian and Eulerian routes follow the same rules. (Eulerian routes use each edge once, and in a connected graph vertex degrees decide whether one exists. Hamiltonian routes visit each vertex once, and degrees alone cannot decide whether one exists.)
+- A graph that fails Dirac's condition has no Hamiltonian cycle. (Dirac's condition is sufficient, not necessary; the cycle C₁₀ has every degree equal to 2, below 10/2, yet is itself a Hamiltonian cycle.)
+- NP-complete means the problem cannot be solved. (It can be solved by checking vertex orderings; what is missing is a known polynomial-time algorithm for all graphs.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ A Hamiltonian path visits every vertex exactly once; a Hamiltonian cycle does so
 
 - question: "Explain why the Eulerian path problem is 'easy' (polynomial time) while the Hamiltonian path problem is 'hard' (NP-complete), even though both involve traversing graphs."
   type: short-answer
-  answer: "Eulerian paths are easy because they have a local, degree-based characterization: you only need to count vertex degrees to decide existence, and construction follows Hierholzer's algorithm. Hamiltonian paths require global structure — whether a path visiting every vertex exists cannot be determined by any local property like degree. No short certificate for the absence of a Hamiltonian path exists, and exhaustive search takes exponential time. The contrast shows that seemingly similar problems can have radically different computational complexities based on what structural information is needed."
+  answer: "Eulerian paths are easy because they have a local, degree-based characterization: you only need to count vertex degrees to decide existence, and construction follows Hierholzer's algorithm. Hamiltonian paths require global structure — whether a path visiting every vertex exists cannot be determined by any local property like degree. No short certificate for the absence of a Hamiltonian path is known, and exhaustive search takes exponential time. The contrast shows that seemingly similar problems can have radically different computational complexities based on what structural information is needed."
   explanation: "The difficulty gap between Eulerian and Hamiltonian problems is a clean illustration of why P ≠ NP (if true). Eulerian paths reduce to a local property (degree sequence), while Hamiltonian paths require checking a fundamentally global combinatorial structure. This is why NP-completeness proofs often reduce from Hamiltonian cycle — it is a canonical hard problem precisely because it lacks the local structure that makes other graph problems tractable."
 ```
 
@@ -66,6 +74,6 @@ From your study of walks, paths, and cycles, you know that a **path** visits ver
 
 The first thing to notice is how different Hamiltonian paths are from Eulerian paths, which traverse every edge exactly once. Eulerian paths have a clean degree-based characterization: a connected graph has an Eulerian path if and only if it has exactly zero or two vertices of odd degree. No analogous theorem exists for Hamiltonian paths. You cannot determine whether a Hamiltonian path exists just by looking at degree sequences. There are partial sufficient conditions — Dirac's theorem guarantees a Hamiltonian cycle if every vertex has degree ≥ n/2 — but no tight necessary-and-sufficient criterion based on local structure alone.
 
-This asymmetry has a deep reason: the **Hamiltonian cycle problem** is **NP-complete**. NP-completeness means that no known efficient (polynomial-time) algorithm solves it in the worst case, and moreover, it is at least as hard as every other problem in the class NP. In practical terms, deciding whether any given large graph has a Hamiltonian cycle requires, in the worst case, examining exponentially many possibilities. This is why the Travelling Salesman Problem — which asks for the shortest Hamiltonian cycle in a weighted graph — is one of the most famous hard problems in computer science.
+This asymmetry has a deep reason: the **Hamiltonian cycle problem** is **NP-complete**. NP-completeness means that no known efficient (polynomial-time) algorithm solves it in the worst case, and moreover, it is at least as hard as every other problem in the class NP. In practical terms, every known algorithm for deciding whether a large graph has a Hamiltonian cycle takes exponential time in the worst case. This is why the Travelling Salesman Problem — which asks for the shortest Hamiltonian cycle in a weighted graph — is one of the most famous hard problems in computer science.
 
 For small or structured graphs, special cases help. Bipartite graphs with unequal part sizes cannot have Hamiltonian cycles (a parity argument shows this). Complete graphs always have them. Graphs satisfying Dirac's or Ore's condition are guaranteed to have them. But in general, the lack of a degree-based shortcut means Hamiltonian problems require fundamentally different techniques from Eulerian ones — and are vastly harder to resolve algorithmically. The contrast between Eulerian paths (polynomial-time decidable) and Hamiltonian paths (NP-complete) is one of the cleanest illustrations in combinatorics of how subtly problem difficulty can vary.

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Food safety analysis detects and quantifies pesticide residues, food allergens, mycotoxins, and heavy metals in food and agricultural products using sensitive, selective methods like LC-MS, GC-MS, and immunoassays. These methods must accommodate complex food matrices, meet regulatory maximum residue limits (MRLs), provide rapid results enabling timely recall decisions, and reliably distinguish intentional fortification from unintentional contamination.
 
+## How It's Best Learned
+Lay out a tiered plan for a load of produce: a fast screen on every sample, chromatography-MS confirmation only for flagged ones, and a check of each confirmed residue against its MRL. Then plan testing for undeclared peanut in a cereal bar. Note that the decision there concerns presence rather than a residue limit, and choose ELISA or signature-peptide LC-MS/MS for each step.
+
+## Common Misconceptions
+- Any detected pesticide residue makes the food illegal. (Residues are judged against the maximum residue limit for that pesticide and commodity, and many detected residues fall below it.)
+- A negative ELISA result proves the allergen is absent. (Processing such as heating can change the proteins so the antibodies bind less well, and each kit has its own detection limit, so a negative means "not detected by this kit.")
+- A sensitive enough detector makes sample cleanup unnecessary. (Co-extracted fats and pigments still cause matrix effects and foul the instrument, so cleanup steps such as dSPE stay in the method.)
+
 ## Questions
 
 ```yaml

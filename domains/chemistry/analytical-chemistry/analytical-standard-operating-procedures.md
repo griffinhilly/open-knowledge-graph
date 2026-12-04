@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Standard operating procedures (SOPs) are comprehensive, documented instructions for performing analytical methods with consistency and reproducibility. Well-written SOPs include detailed instrument setup procedures, sample preparation steps, analytical parameters, expected results ranges, quality control requirements, data handling protocols, and troubleshooting guides, serving as the operational foundation for maintaining quality and enabling consistent results across time, analysts, and locations.
 
+## How It's Best Learned
+Take one section of a validated method write-up and turn it into numbered SOP steps in the imperative, each with its acceptance limit. Rewrite a passive line like "the sample is diluted" into "Pipette 1.00 mL of sample into a 25 mL volumetric flask and dilute to the mark." Then give the draft to someone who has not run the method and note every place they stop or guess.
+
+## Common Misconceptions
+- An SOP is a shorter copy of the validation report. (The validation report shows that the method works; the SOP tells an analyst how to run it and carries over the steps and limits needed for routine execution.)
+- Once an SOP is approved, it stays fixed. (SOPs are revised when instruments, reagents, or requirements change, and each revision is dated, approved, and distributed under version control.)
+- An experienced analyst may improve a step on the fly if it seems better. (Unrecorded changes break the link between results and the validated procedure; changes go through a documented deviation or a formal revision.)
+
 ## Questions
 
 ```yaml

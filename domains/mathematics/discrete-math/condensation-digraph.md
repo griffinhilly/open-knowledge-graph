@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 The condensation (or metagraph) of a digraph contracts each strongly connected component to a single vertex, creating a DAG. This transformation simplifies the structure of complex digraphs and reveals their layered organization. The condensation is unique and is itself a DAG.
 
+## How It's Best Learned
+Take a digraph of about eight vertices, find its strongly connected components by hand, and circle each one. Draw one node per circle and an arrow A → B whenever some edge runs from a vertex in A to a vertex in B. Then topologically sort the result and check that reachability between original vertices can be read off the condensation.
+
+## Common Misconceptions
+- The condensation keeps one arrow for each original edge between components. (Edges inside a component disappear, and parallel arrows between the same two components are usually merged into one.)
+- Collapsing components loses track of which vertices can reach which. (A vertex u reaches a vertex v exactly when u's component reaches v's component in the condensation.)
+- A strongly connected graph has an empty condensation. (It condenses to a single vertex with no edges.)
+
 ## Questions
 
 ```yaml

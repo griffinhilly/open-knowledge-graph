@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Chemometrics applies multivariate statistical and mathematical methods to extract maximum information from complex analytical data. Principal component analysis, calibration models, and classification algorithms enable pattern recognition and prediction in spectroscopic and chromatographic data.
 
+## How It's Best Learned
+Start with a toy data set in which two variables measure the same thing, such as height in inches and centimeters, and see PCA return one component with nearly all the variance. Then simulate 30 spectra as mixtures of two pure-component spectra in independently varying amounts, add noise, and check that two components dominate the scree plot.
+
+## Common Misconceptions
+- Each principal component is one wavelength that varies a lot. (A component is a weighted combination of all the variables; its loadings show which wavelengths contribute most.)
+- Adding latent variables keeps improving a PLS model. (Past a point, extra latent variables fit noise and prediction error on new samples rises; cross-validation is used to choose the number.)
+- PCA separates sample classes by design. (PCA uses no class labels and finds directions of greatest variance, which may come from baseline shifts or other nuisance sources; methods such as LDA and SIMCA use known classes.)
+
 ## Questions
 
 ```yaml

@@ -21,14 +21,22 @@ status: validated
 ## Core Idea
 The divisor function τ(n) counts the number of positive divisors of n, and σ(n) sums them. These are multiplicative functions: if gcd(a,b)=1, then f(ab)=f(a)f(b). Understanding these functions is essential for number-theoretic problems and factorization analysis.
 
+## How It's Best Learned
+List the divisors of 72 = 2³ · 3² in a grid with rows 1, 2, 4, 8 and columns 1, 3, 9, filling each cell with row times column. The 12 cells give τ(72) = 12, and the grid's sum factors as (1+2+4+8)(1+3+9) = 15 · 13 = 195 = σ(72). Then compare τ(4)τ(6) with τ(24) to see why coprimality matters.
+
+## Common Misconceptions
+- τ(mn) = τ(m)τ(n) for any m and n. (It needs gcd(m, n) = 1; τ(4)τ(6) = 12, but τ(24) = 8.)
+- τ(n) is the product of the exponents in the prime factorization. (Each exponent is increased by 1 first, because pᵃ has the a + 1 divisors 1, p, …, pᵃ.)
+- σ(n) adds up only the proper divisors. (σ(n) includes n itself. The proper divisors sum to σ(n) − n, which is why a perfect number has σ(n) = 2n.)
+
 ## Questions
 
 ```yaml
 - question: "What is τ(360)? (Note: 360 = 2³ × 3² × 5)"
   type: multiple-choice
   options:
-    - "10 — sum of the exponents plus one"
-    - "12 — product of the exponents"
+    - "9 — sum of each exponent plus one"
+    - "6 — product of the exponents"
     - "24 — product of each exponent plus one"
     - "15 — number of distinct prime factors times 5"
   answer: 2
@@ -44,7 +52,7 @@ The divisor function τ(n) counts the number of positive divisors of n, and σ(n
   answer: 2
   explanation: "Multiplicativity states: if gcd(a, b) = 1, then τ(ab) = τ(a)τ(b). The coprimality condition is essential — without it, shared prime factors cause divisors to be counted multiple times. For example, τ(4) = 3 and τ(6) = 4, but τ(24) = 8, not 12, because gcd(4, 6) = 2 ≠ 1. Option A is the classic error — blindly multiplying divisor counts without checking coprimality."
 
-- question: "τ(mn) = τ(m) × τ(n) is true for most positive integers m and n."
+- question: "τ(mn) = τ(m) × τ(n) is true for all positive integers m and n."
   type: true-false
   answer: false
   explanation: "This holds only when gcd(m, n) = 1. When m and n share common prime factors, their divisors interact and τ(mn) < τ(m)τ(n). Counterexample: τ(4) = 3 and τ(6) = 4, but τ(24) = 8, not 12. The multiplicativity property is powerful precisely because it applies across coprime factors — which is why the prime factorization (whose prime power components are always pairwise coprime) is the right framework for computing τ."

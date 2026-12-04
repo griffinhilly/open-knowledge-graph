@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Carryover contamination occurs when residual analyte from one sample remains in instrumental pathways and contaminates the subsequent sample, causing false positives and positive bias in results. Prevention requires appropriate instrument flush volumes and solvent strength progression, careful sample-to-sample ratio management, optimized sample introduction system design, and systematic carryover assessment. Carryover is particularly problematic in high-throughput screening and clinical applications where analyte concentrations vary widely.
 
+## How It's Best Learned
+Work a carryover test: inject the highest calibrator, then two blanks, and express the first blank's peak as a percent of the lowest calibrator's response. If the blank gives an area of 300 and the lowest calibrator gives 2,000, carryover is 15% of that level. Then change one variable, such as wash solvent strength, and compare the blank again.
+
+## Common Misconceptions
+- A larger wash volume will fix any carryover. (If the wash solvent cannot disrupt the analyte's adsorption to surfaces, extra volume does little; the solvent's chemistry matters more than its amount.)
+- Carryover shows itself through odd peaks or error flags. (A carryover peak has normal shape and retention time, so it is found by deliberately running blanks after high samples.)
+- A carryover check during validation settles the question for good. (Worn seals, needles, and valves or new sample types can change carryover, so blanks after high samples belong in routine sequences.)
+
 ## Questions
 
 ```yaml

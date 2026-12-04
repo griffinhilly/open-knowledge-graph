@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 If n₁, n₂, …, nₖ are pairwise coprime, the system x ≡ a₁ (mod n₁), x ≡ a₂ (mod n₂), … has a unique solution modulo n₁n₂⋯nₖ. The CRT enables efficient computation by reducing large moduli to smaller ones and has applications in cryptography and parallel computation.
 
+## How It's Best Learned
+Solve x ≡ 2 (mod 3), x ≡ 3 (mod 5) by listing 3, 8 and 13 (the numbers below 15 that leave remainder 3 mod 5) and testing each mod 3; 8 works. Redo it with the constructive formula, finding each inverse with the extended Euclidean algorithm. Then place 0 to 14 in a 3×5 table by their remainder pairs and see that each cell gets exactly one number.
+
+## Common Misconceptions
+- The moduli in CRT must be prime. (They need to be pairwise coprime; 4, 9 and 25 qualify even though none of them is prime.)
+- It is enough for the moduli to have no factor common to the whole set. (The condition is pairwise. 6, 10 and 15 have no factor common to all three, but each pair shares one, so the theorem does not apply.)
+- If two moduli share a factor, the system has no solution. (It can still have solutions, which are then unique modulo the lcm of the moduli. For example, x ≡ 3 (mod 4) and x ≡ 1 (mod 6) are both satisfied by x ≡ 7 (mod 12).)
+
 ## Questions
 
 ```yaml

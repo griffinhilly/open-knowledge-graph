@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The hockey stick identity (also called Pascal's identity summed) states Σ C(n+i, i) = C(n+r+1, r) for non-negative integers. It gets its name from the shape traced in Pascal's triangle and is proven using combinatorial arguments or induction.
 
+## How It's Best Learned
+Write Pascal's triangle to row 6 and shade C(2,2), C(3,2), C(4,2) and C(5,2); their sum, 20, sits at C(6,3). Next, list the 3-element subsets of {1,…,5} grouped by their largest element: maxima 3, 4 and 5 give groups of 1, 3 and 6 subsets. Those group sizes are the terms of the hockey stick sum for C(5,3) = 10.
+
+## Common Misconceptions
+- The diagonal sum can start anywhere and still give C(n+1, r+1). (That total needs the sum to start at C(r, r), the 1 on the edge. Starting at C(k, r) instead gives C(n+1, r+1) − C(k, r+1).)
+- The total sits on the same diagonal as the terms you added. (It sits one row down and one diagonal over, at C(n+1, r+1); that turn is the blade of the stick.)
+- The hockey stick identity is unrelated to Pascal's identity. (Applying Pascal's identity repeatedly to C(n+1, r+1) unrolls it into the hockey stick sum, which is why induction proves it quickly.)
+
 ## Questions
 
 ```yaml

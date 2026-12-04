@@ -25,6 +25,11 @@ Green analytical chemistry develops and implements environmentally benign analyt
 ## How It's Best Learned
 Compare conventional and green analytical methods for the same analyte, evaluating trade-offs in sensitivity, cost, and environmental burden.
 
+## Common Misconceptions
+- Green methods give poorer data than conventional ones. (Microextraction techniques such as SPME can concentrate analytes and lower detection limits while using little or no solvent.)
+- Swapping one solvent for a safer one makes a method green. (Greenness depends on the whole method, including reagent hazard, energy use, waste volume, and throughput, which tools such as AGREE score together.)
+- Green analytical chemistry is mainly about disposing of waste responsibly. (Its focus is preventing waste and hazard in the method itself, through miniaturization, direct analysis, and safer reagents.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +56,7 @@ Compare conventional and green analytical methods for the same analyte, evaluati
 - question: "A green analytical method that produces less chemical waste but gives less precise measurements than the conventional method represents a genuine advance in green analytical chemistry."
   type: true-false
   answer: false
-  explanation: "Green analytical chemistry does not accept a trade-off between environmental benefit and analytical quality. A method that generates less waste but yields unreliable data has not genuinely improved — poor precision may require more repeat analyses, generating as much or more total waste. Greenness assessment tools like the AGREE metric explicitly evaluate methods across both environmental dimensions and analytical performance criteria simultaneously."
+  explanation: "Green analytical chemistry does not accept a trade-off between environmental benefit and analytical quality. A method that generates less waste but yields unreliable data has not genuinely improved — poor precision may require more repeat analyses, generating as much or more total waste. Greenness metrics such as AGREE score environmental impact only, so analytical performance has to be judged separately from validation data."
 
 - question: "Miniaturized extraction techniques (like single-drop microextraction) often achieve lower detection limits than conventional bulk solvent extraction for the same analyte."
   type: true-false
@@ -61,7 +66,7 @@ Compare conventional and green analytical methods for the same analyte, evaluati
 - question: "Why is it important that green analytical methods meet the same performance standards as conventional methods, rather than being evaluated primarily on environmental metrics alone?"
   type: short-answer
   answer: "If a green method produces unreliable results, analysts must repeat measurements or revert to conventional methods, potentially generating more total waste than the conventional approach. Additionally, analytical measurements serve critical functions — environmental monitoring, clinical diagnostics, food safety — where inaccuracy has real consequences. Environmental virtue cannot compensate for compromised data quality. The goal of green analytical chemistry is to find methods that are simultaneously greener AND analytically sound, not to trade one for the other."
-  explanation: "This question targets the key tension in green analytical chemistry: sustainability goals must coexist with the fundamental requirement of valid measurements. Green methods must earn adoption by demonstrating equivalent or superior analytical performance, which is why tools like eco-scale scoring evaluate environmental metrics alongside sensitivity, precision, and selectivity."
+  explanation: "This question targets the key tension in green analytical chemistry: sustainability goals must coexist with the fundamental requirement of valid measurements. Green methods must earn adoption by demonstrating equivalent or superior analytical performance, which is why greenness scores such as the analytical eco-scale are weighed alongside validation data on sensitivity, precision, and selectivity."
 ```
 
 ## Explainer
@@ -72,4 +77,4 @@ The most impactful strategy is **miniaturization**. Techniques like solid-phase 
 
 Another powerful approach is moving the analysis **closer to the sample** rather than bringing the sample to the laboratory. Portable instruments, paper-based sensors, and smartphone-coupled detectors enable on-site measurements that eliminate the energy costs of sample transport and cold-chain logistics. When the entire analytical workflow — sampling, preparation, measurement, and data processing — happens in the field, the environmental footprint shrinks by an order of magnitude. Similarly, **direct analysis** techniques like attenuated total reflectance infrared spectroscopy and laser-induced breakdown spectroscopy can interrogate samples with minimal or no preparation, bypassing the extraction and digestion steps that generate most laboratory waste.
 
-The challenge is that green methods must meet the same performance standards as conventional ones. A method that produces less waste but gives unreliable results is not a genuine improvement. This is where the concept of **analytical eco-scale** and greenness assessment tools (like the National Environmental Methods Index or the AGREE metric) become valuable — they provide frameworks for comparing methods across multiple dimensions: sensitivity, precision, waste generation, energy consumption, and hazard profile. The goal is not to sacrifice analytical quality for environmental virtue, but to recognize that in many cases the greener approach is also the more elegant one — simpler, faster, and cheaper, while producing data of equal or superior quality.
+The challenge is that green methods must meet the same performance standards as conventional ones. A method that produces less waste but gives unreliable results is not a genuine improvement. This is where the concept of **analytical eco-scale** and greenness assessment tools (like the National Environmental Methods Index or the AGREE metric) become valuable — they provide frameworks for comparing methods on waste generation, energy consumption, and hazard profile, which are then weighed against sensitivity and precision from validation. The goal is not to sacrifice analytical quality for environmental virtue, but to recognize that in many cases the greener approach is also the more elegant one — simpler, faster, and cheaper, while producing data of equal or superior quality.

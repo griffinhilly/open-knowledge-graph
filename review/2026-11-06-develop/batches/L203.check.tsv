@@ -1,0 +1,93 @@
+domains/mathematics/discrete-math/bijection-counting-principle.md	how	3	0	ok
+domains/mathematics/discrete-math/bijection-counting-principle.md	mis	6	0	ok
+domains/mathematics/discrete-math/binomial-coefficients.md	how	3	0	ok
+domains/mathematics/discrete-math/binomial-coefficients.md	mis	6	0	ok
+domains/mathematics/discrete-math/bipartite-graphs-characterization.md	how	3	0	ok
+domains/mathematics/discrete-math/bipartite-graphs-characterization.md	mis	6	0	ok
+domains/mathematics/discrete-math/breadth-first-search-graphs.md	how	4	0	ok
+domains/mathematics/discrete-math/breadth-first-search-graphs.md	mis	6	0	ok
+domains/mathematics/discrete-math/carmichael-function-and-numbers.md	how	4	0	ok
+domains/mathematics/discrete-math/carmichael-function-and-numbers.md	mis	6	0	ok
+domains/mathematics/discrete-math/carmichael-function-and-numbers.md	old:q:0	2	2	fixed	writer flag 1: option B and explanation said 561 = 3 x 7 x 11 (= 231) and lambda(561) = lcm(2,6,10) = 30 (30 does not divide 560); now 3 x 11 x 17, lcm(2,10,16) = 80, 560 = 7 x 80; removed broken "(a^30)^(56/3)... more precisely" text
+domains/mathematics/discrete-math/carmichael-function-and-numbers.md	old:ex	2	2	fixed	writer flags 1-2: same 561 factorization and lambda error; Miller-Rabin described as "choosing bases adversarially" (bases are random or a fixed set); clause deleted
+domains/mathematics/discrete-math/carmichael-function-and-numbers.md	old:q:3:explanation	1	1	fixed	writer flag 2: "dense enough that Fermat testing is not reliable" is a false rationale (Carmichael numbers are sparse; the problem is they pass every coprime base); clause deleted
+domains/mathematics/discrete-math/ceiling-floor-functions-discrete.md	how	3	0	ok
+domains/mathematics/discrete-math/ceiling-floor-functions-discrete.md	mis	6	0	ok
+domains/mathematics/discrete-math/chinese-remainder-theorem.md	how	3	0	ok
+domains/mathematics/discrete-math/chinese-remainder-theorem.md	mis	6	0	ok
+domains/mathematics/discrete-math/chromatic-polynomial-computation.md	how	4	0	ok
+domains/mathematics/discrete-math/chromatic-polynomial-computation.md	mis	6	0	ok
+domains/mathematics/discrete-math/chromatic-polynomial-computation.md	old:ex	2	2	fixed	writer flag 3: chi(G) called the "smallest positive integer root" (it is the smallest positive integer that is NOT a root); recursion said to bottom out at "empty graphs (P = 1)" (edgeless graphs on n vertices give k^n)
+domains/mathematics/discrete-math/chromatic-polynomial-computation.md	old:q:2:explanation	1	1	fixed	writer flag 3: same "smallest positive integer root" error
+domains/mathematics/discrete-math/complexity-classes-bounds.md	how	3	0	ok
+domains/mathematics/discrete-math/complexity-classes-bounds.md	mis	8	0	ok
+domains/mathematics/discrete-math/complexity-classes-bounds.md	old:q:3:explanation	1	1	fixed	writer flag 4: 2^100 ~ 1.3e30 does not exceed ~1e80 atoms; changed n = 100 to n = 300 (2^300 ~ 2e90)
+domains/mathematics/discrete-math/complexity-classes-bounds.md	old:ex	1	1	fixed	writer flag 4: TSP by checking all routes listed as O(2^n); it is O(n!); moved to the factorial sentence
+domains/mathematics/discrete-math/complexity-classes-bounds.md	old:q:4:answer	1	1	fixed	writer flag 4: garbled "doubles an exponential algorithm's runtime squared"; now "squares an exponential algorithm's runtime"
+domains/mathematics/discrete-math/condensation-digraph.md	how	3	0	ok
+domains/mathematics/discrete-math/condensation-digraph.md	mis	6	0	ok	third bullet (strongly connected graph has empty condensation) is close to a strawman but kept as a plausible trivial-case confusion
+domains/mathematics/discrete-math/cycle-detection-directed-graphs.md	how	3	0	ok
+domains/mathematics/discrete-math/cycle-detection-directed-graphs.md	mis	6	0	ok
+domains/mathematics/discrete-math/cycle-detection-directed-graphs.md	old:ex	1	1	fixed	writer flag 13: "encounters a gray vertex through a forward edge, it has found a back edge" mixes edge classes; now "follows an edge to a gray vertex"
+domains/mathematics/discrete-math/cycle-detection-directed-graphs.md	old:q:3:explanation	1	1	fixed	not flagged: cross edge defined as going to "a completely separate DFS tree"; cross edges also run between branches of one tree (the diamond's c->d in the new How section); definition corrected
+domains/mathematics/discrete-math/dijkstra-algorithm.md	how	3	0	ok
+domains/mathematics/discrete-math/dijkstra-algorithm.md	mis	6	0	ok
+domains/mathematics/discrete-math/dijkstra-algorithm.md	old:ex	1	1	fixed	writer flag 10: road example had D reached via C (9) before the direct edge (10); D gets 10 when A is settled and drops to 9 when C is settled
+domains/mathematics/discrete-math/dijkstra-algorithm.md	old:ex	1	0	noted	style only: last paragraph has "not a minor technicality — it's load-bearing" (banned phrase and not-X-it's-Y); old text, not edited
+domains/mathematics/discrete-math/directed-acyclic-graphs-discrete-math.md	how	3	0	ok
+domains/mathematics/discrete-math/directed-acyclic-graphs-discrete-math.md	mis	6	0	ok
+domains/mathematics/discrete-math/directed-acyclic-graphs-discrete-math.md	old:q:3	1	1	fixed	not flagged: statement read "don't include most vertex in the graph" (broken); now "every vertex"
+domains/mathematics/discrete-math/divide-conquer-recurrence-analysis.md	how	4	0	ok
+domains/mathematics/discrete-math/divide-conquer-recurrence-analysis.md	mis	6	0	ok
+domains/mathematics/discrete-math/divisors-and-divisor-sums.md	how	4	0	ok
+domains/mathematics/discrete-math/divisors-and-divisor-sums.md	mis	6	0	ok
+domains/mathematics/discrete-math/divisors-and-divisor-sums.md	old:q:0:options	2	2	fixed	writer flag 14: distractor values did not match their labels for 360 = 2^3 3^2 5 (sum of exponent+1 is 9, product of exponents is 6, not 10 and 12); values corrected, key unchanged
+domains/mathematics/discrete-math/divisors-and-divisor-sums.md	old:q:2	1	1	fixed	not flagged: "true for most positive integers m and n" keyed false, but coprime pairs have density 6/pi^2 ~ 61%, so "most" makes it true; changed to "all" to match the key and explanation
+domains/mathematics/discrete-math/euclidean-algorithm-gcd.md	how	3	0	ok
+domains/mathematics/discrete-math/euclidean-algorithm-gcd.md	mis	6	0	ok
+domains/mathematics/discrete-math/euclidean-algorithm-gcd.md	old:q:3	1	1	fixed	not flagged: naive algorithm described as listing "most divisors"; it lists all (as the Explainer says)
+domains/mathematics/discrete-math/expectation-linearity-counting.md	how	3	0	ok
+domains/mathematics/discrete-math/expectation-linearity-counting.md	mis	6	0	ok
+domains/mathematics/discrete-math/fibonacci-identities.md	how	3	0	ok
+domains/mathematics/discrete-math/fibonacci-identities.md	mis	6	0	ok
+domains/mathematics/discrete-math/fibonacci-identities.md	old:q:2	1	1	fixed	writer flag 5: keyed true that the addition formula reduces to the recurrence at m = 1 (m = 1 gives the tautology F(n+1) = F(n+1)); statement changed to m = 2, explanation rewritten
+domains/mathematics/discrete-math/fibonacci-identities.md	old:ex	2	2	fixed	writer flag 5: recurrence said to be the case m = 1 (it is m = 2); "read off the top-left entry" (the stated form is an off-diagonal entry)
+domains/mathematics/discrete-math/fibonacci-sequence-properties.md	how	4	0	ok
+domains/mathematics/discrete-math/fibonacci-sequence-properties.md	mis	6	0	ok
+domains/mathematics/discrete-math/fibonacci-sequence-properties.md	old:q:1	2	2	fixed	writer flag 6: option D was also true (gcd(8,34) = 2), two correct options; D now says "are coprime" and explanation updated; "F_m | F_n iff m | n" fails for m = 2, now "for m >= 3"
+domains/mathematics/discrete-math/fibonacci-sequence-properties.md	old:ex	2	2	fixed	writer flag 6: same iff now "for n >= 3"; not flagged: sum identity said to come from an (n+2)-length board; it is the (n+1)-length board (F(n+2) tilings)
+domains/mathematics/discrete-math/fibonacci-sequence-properties.md	old:q:4:answer	1	1	fixed	writer flag 6: tiling proof summed over where "the last tile or domino ends" on a 1x(n+2) board (incoherent); replaced with last-domino argument on a 1x(n+1) board
+domains/mathematics/discrete-math/generating-functions-discrete.md	how	3	0	ok
+domains/mathematics/discrete-math/generating-functions-discrete.md	mis	6	0	ok
+domains/mathematics/discrete-math/graph-coloring-chromatic.md	how	4	0	ok
+domains/mathematics/discrete-math/graph-coloring-chromatic.md	mis	6	0	ok
+domains/mathematics/discrete-math/graph-coloring-chromatic.md	old:q:1:explanation	1	1	fixed	writer flag 7: "alternating forces color 1 on both D and E"; alternation gives D = 2, E = 1
+domains/mathematics/discrete-math/graph-coloring-chromatic.md	old:q:2	1	0	noted	"greedy usually finds the minimum" keyed false; the hedge "usually" makes the item debatable (explanation argues "not optimal in general"); not edited
+domains/mathematics/discrete-math/graph-connectivity-components.md	how	3	0	ok
+domains/mathematics/discrete-math/graph-connectivity-components.md	mis	6	0	ok
+domains/mathematics/discrete-math/graph-connectivity-components.md	old:ex	1	1	fixed	writer flag 8: "removing vertices is strictly more powerful" contradicts kappa = kappa' (cycles, K_n); now "at least as powerful"
+domains/mathematics/discrete-math/graph-matching-halls-theorem.md	how	3	0	ok
+domains/mathematics/discrete-math/graph-matching-halls-theorem.md	mis	6	0	ok
+domains/mathematics/discrete-math/graph-matching-halls-theorem.md	old:q:3	1	0	noted	"a perfect matching is very likely to exist" keyed false; explanation argues equal sizes are not sufficient, so the hedge makes the item ill-posed; not edited
+domains/mathematics/discrete-math/hamiltonian-paths-cycles.md	how	3	0	ok
+domains/mathematics/discrete-math/hamiltonian-paths-cycles.md	mis	6	1	fixed	bullet 1 said Eulerian routes "are decided by vertex degrees", the same degrees-alone claim it denies for Hamiltonian routes; connectivity is also needed; now "in a connected graph vertex degrees decide"
+domains/mathematics/discrete-math/hamiltonian-paths-cycles.md	old:q:4:answer	1	1	fixed	writer flag 12: "No short certificate for the absence of a Hamiltonian path exists" stated as fact (open; would imply NP != coNP); now "is known"
+domains/mathematics/discrete-math/hamiltonian-paths-cycles.md	old:ex	1	1	fixed	not flagged: deciding Hamiltonicity "requires ... exponentially many possibilities" stated as fact (unproven); now "every known algorithm ... takes exponential time in the worst case"
+domains/mathematics/discrete-math/hockey-stick-binomial-identity.md	how	3	0	ok
+domains/mathematics/discrete-math/hockey-stick-binomial-identity.md	mis	6	0	ok
+domains/mathematics/discrete-math/lattices-and-boolean-lattices.md	how	3	0	ok	failing-poset example (How and bullet 2) leaves implicit that a and b are incomparable; standard drawing, not edited
+domains/mathematics/discrete-math/lattices-and-boolean-lattices.md	mis	6	0	ok
+domains/mathematics/discrete-math/linear-congruences-discrete.md	how	4	0	ok
+domains/mathematics/discrete-math/linear-congruences-discrete.md	mis	6	0	ok
+domains/mathematics/discrete-math/linear-congruences-discrete.md	old:q:3	1	0	noted	"gcd(a, n) is expected to equal 1" keyed false; hedged wording ("must" intended); not edited
+domains/mathematics/discrete-math/linear-recurrence-solutions.md	how	4	0	ok
+domains/mathematics/discrete-math/linear-recurrence-solutions.md	mis	6	0	ok
+domains/mathematics/discrete-math/linear-recurrence-solutions.md	old:q:0:explanation	1	1	fixed	writer flag 11: "contributing with alternating sign"; every c_i enters with a minus sign; now "with its sign flipped"
+domains/mathematics/discrete-math/linear-recurrence-solutions.md	old:q:4:explanation	1	1	fixed	not flagged: "multiplying n by a constant shifts the sequence by a fixed ratio" is backwards; now "shifting n by one multiplies the sequence by the fixed ratio r"
+domains/mathematics/discrete-math/minimum-spanning-trees.md	how	3	0	ok
+domains/mathematics/discrete-math/minimum-spanning-trees.md	mis	6	0	ok
+domains/mathematics/discrete-math/minimum-spanning-trees.md	old:q:3:explanation	1	1	fixed	writer flag 15: reverse-delete and Kruskal said to give "the same MST"; only guaranteed with distinct weights; qualified
+domains/mathematics/discrete-math/modular-arithmetic-congruences.md	how	3	0	ok
+domains/mathematics/discrete-math/modular-arithmetic-congruences.md	mis	8	0	ok
+domains/mathematics/discrete-math/modular-arithmetic-congruences.md	old:q:4:explanation	1	1	fixed	writer flag 9: said RSA needs every nonzero element invertible; RSA's modulus n = pq has non-invertible elements; now explains d = e^-1 mod phi(n), which needs gcd(e, phi(n)) = 1
+domains/mathematics/discrete-math/modular-arithmetic-congruences.md	old:q:3:explanation	1	0	noted	writer flag 9 (minor): zero-product property called a "cancellation law"; the two are equivalent in commutative rings; not edited

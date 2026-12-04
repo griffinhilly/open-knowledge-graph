@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Cycle detection determines whether a directed graph contains any cycles. Algorithms like DFS-based backtracking identify cycles by marking vertices as visited, visiting, and done. Detecting cycles is essential for deadlock detection, dependency validation, and proving acyclicity.
 
+## How It's Best Learned
+Trace DFS by hand on two small digraphs, one with a cycle and one without, writing a white, gray or black label beside each vertex and the recursion stack after every step. Classify each edge as tree, back, forward or cross. The diamond a→b, a→c, b→d, c→d is a good test: d is reached twice, yet no edge points to a gray vertex.
+
+## Common Misconceptions
+- Reaching an already visited vertex means there is a cycle. (In a directed graph, a cycle appears when an edge leads to a gray vertex, one still on the recursion stack; an edge to a black vertex does not close a cycle.)
+- The cycle test for undirected graphs works for digraphs too. (In an undirected graph, any visited neighbor other than the parent signals a cycle. In a digraph, two paths can meet at one vertex without forming a cycle, as in the diamond.)
+- One DFS from a single start vertex checks the whole graph. (DFS must be restarted from each vertex that is still white, because a cycle may not be reachable from the first start.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Cycle detection determines whether a directed graph contains any cycles. Algorit
 - question: "If DFS encounters an edge to a fully-processed (black) vertex, this indicates a cycle exists in the directed graph."
   type: true-false
   answer: false
-  explanation: "Only gray vertices signal cycles. A black vertex has been fully explored — its entire reachable subgraph was processed without finding a cycle, and it has returned from its DFS recursion. An edge to a black vertex is either a forward edge (to a descendant finished before the current vertex) or a cross edge (to a vertex in a completely separate DFS tree). Neither creates a cycle. The three-color insight is that 'visited' must be split into two states to avoid this confusion."
+  explanation: "Only gray vertices signal cycles. A black vertex has been fully explored — its entire reachable subgraph was processed without finding a cycle, and it has returned from its DFS recursion. An edge to a black vertex is either a forward edge (to a descendant finished before the current vertex) or a cross edge (to a vertex that is neither an ancestor nor a descendant, in an earlier branch or an earlier DFS tree). Neither creates a cycle. The three-color insight is that 'visited' must be split into two states to avoid this confusion."
 
 - question: "Explain why encountering a gray vertex during DFS indicates a cycle, while encountering a black vertex does not, and why this distinction requires three colors rather than two."
   type: short-answer
@@ -66,7 +74,7 @@ Cycle detection determines whether a directed graph contains any cycles. Algorit
 
 A **cycle** in a directed graph is a path that starts and ends at the same vertex, following edge directions the whole way. If your prerequisite on directed graphs introduced the idea that edges have a "one-way" quality, cycles are the case where a sequence of one-way steps somehow loops back to the origin — like a set of task dependencies where A requires B, B requires C, and C requires A. Such a cycle makes the dependency impossible to satisfy.
 
-The standard algorithm for detecting cycles is a **depth-first search (DFS)** augmented with three vertex states, often called white, gray, and black (or unvisited, visiting, and done). When DFS begins exploring from a vertex, that vertex turns gray — it is "on the current path." When all its descendants have been fully explored, it turns black. The key insight: if DFS ever encounters a gray vertex through a forward edge, it has found a **back edge**, meaning the current path leads back to a vertex already on the current recursion stack. That is a cycle.
+The standard algorithm for detecting cycles is a **depth-first search (DFS)** augmented with three vertex states, often called white, gray, and black (or unvisited, visiting, and done). When DFS begins exploring from a vertex, that vertex turns gray — it is "on the current path." When all its descendants have been fully explored, it turns black. The key insight: if DFS ever follows an edge to a gray vertex, it has found a **back edge**, meaning the current path leads back to a vertex already on the current recursion stack. That is a cycle.
 
 Why does the three-color distinction matter? A black vertex has already been fully processed — following an edge to it does not create a cycle, because that vertex's subtree contained no cycle and the black vertex itself has already been resolved. Only gray vertices signal a cycle, because gray means "ancestor in the current DFS path." Two colors (visited/unvisited) would confuse finished subtrees with active ancestors. The three-color scheme solves this precisely.
 

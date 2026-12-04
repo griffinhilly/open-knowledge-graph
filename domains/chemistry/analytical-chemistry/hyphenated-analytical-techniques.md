@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Hyphenated techniques couple orthogonal separation or detection methods (LC-MS, GC-IR, HPLC with UV-Vis and refractive index detection) in sequence to provide complementary structural and quantitative information. Hyphenation dramatically improves analytical selectivity through physical separation combined with sensitive/specific detection, enables structure elucidation from spectral libraries during chromatographic analysis without additional sample manipulation, and reduces false identifications through cross-validation of multiple orthogonal data types, making them essential for complex forensic, pharmaceutical, and environmental analyses.
 
+## How It's Best Learned
+Take a GC-MS run in which two compounds co-elute and pull an extracted ion chromatogram for an ion unique to each; each compound then appears as its own trace. Then compare what a UV detector and a mass spectrometer would each tell you about the same peak, and decide which identification claim each one can support.
+
+## Common Misconceptions
+- Hyphenation means running two separate analyses one after the other. (The detector is coupled online at the column exit, so every point in the chromatogram carries spectral data from the same run.)
+- Once a mass spectrometer is attached, chromatographic separation no longer matters. (Co-eluting compounds can suppress each other's ionization, and isomers often give similar spectra, so retention still carries part of the identification.)
+- Any two techniques coupled together are orthogonal. (Orthogonality requires the two dimensions to depend on different properties; two similar columns tend to repeat the same co-elutions.)
+
 ## Questions
 
 ```yaml

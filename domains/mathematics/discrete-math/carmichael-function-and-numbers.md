@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The Carmichael function λ(n) is the exponent of the multiplicative group modulo n. Carmichael numbers are composite numbers n where aⁿ⁻¹ ≡ 1 (mod n) for all a coprime to n, making them pseudoprimes to all bases. Understanding them is essential for probabilistic primality testing.
 
+## How It's Best Learned
+Compute λ(n) and φ(n) side by side for small n. For n = 15, list the eight units and find the order of each: the largest order is 4 and every order divides it, so λ(15) = 4 while φ(15) = 8. Then apply Korselt's criterion to 1105 = 5 · 13 · 17 by checking that 4, 12 and 16 each divide 1104.
+
+## Common Misconceptions
+- λ(n) and φ(n) are the same function. (They agree when n is prime, but λ(n) can be a proper divisor of φ(n); for example, λ(15) = 4 while φ(15) = 8.)
+- A number that passes Fermat's test for many bases must be prime. (A Carmichael number passes for every base coprime to it, so testing more such bases cannot expose it.)
+- Any composite that fools base 2 is a Carmichael number. (A number that fools one base is a Fermat pseudoprime to that base. 341 = 11 · 31 fools base 2 but fails for base 3, so it is not a Carmichael number.)
+
 ## Questions
 
 ```yaml
@@ -28,11 +36,11 @@ The Carmichael function λ(n) is the exponent of the multiplicative group modulo
   type: multiple-choice
   options:
     - "The program computed the modular exponentiation incorrectly; 2^560 ≢ 1 (mod 561)"
-    - "561 = 3 × 7 × 11 is composite, and as a Carmichael number it satisfies Fermat's condition for every coprime base — not just base 2 — making single-base Fermat testing fundamentally unreliable"
+    - "561 = 3 × 11 × 17 is composite, and as a Carmichael number it satisfies Fermat's condition for every coprime base — not just base 2 — making single-base Fermat testing fundamentally unreliable"
     - "Fermat's test only applies to numbers that are products of exactly two primes; 561 has three prime factors so a different test is needed"
     - "The computation is correct and 561 is prime; Carmichael numbers are a theoretical curiosity with no real examples below 10,000"
   answer: 1
-  explanation: "561 = 3 × 7 × 11 is indeed composite, and 2^560 ≡ 1 (mod 561) is correct — it really does pass. The problem is that 561 passes for every base coprime to it, not just base 2. λ(561) = lcm(λ(3), λ(7), λ(11)) = lcm(2, 6, 10) = 30, and 30 | 560 = n−1, so a^560 = (a^30)^(56/3)... more precisely: since λ(561)|560, a^560 ≡ 1 for all a coprime to 561. Increasing the number of bases tested does not help — all pass. This is exactly the attack on Fermat's test that Miller-Rabin was designed to address."
+  explanation: "561 = 3 × 11 × 17 is indeed composite, and 2^560 ≡ 1 (mod 561) is correct — it really does pass. The problem is that 561 passes for every base coprime to it, not just base 2. λ(561) = lcm(λ(3), λ(11), λ(17)) = lcm(2, 10, 16) = 80, and 560 = n−1 = 7 × 80, so a^560 = (a^80)^7 ≡ 1 for all a coprime to 561. Increasing the number of bases tested does not help — all pass. This is exactly the attack on Fermat's test that Miller-Rabin was designed to address."
 
 - question: "Why is the Carmichael function λ(n) sometimes strictly less than Euler's totient φ(n)?"
   type: multiple-choice
@@ -52,7 +60,7 @@ The Carmichael function λ(n) is the exponent of the multiplicative group modulo
 - question: "Because Carmichael numbers are extremely rare among large integers, Fermat's primality test is considered a reliable probabilistic test for cryptographic purposes — Miller-Rabin offers no meaningful improvement in practice."
   type: true-false
   answer: false
-  explanation: "Infinitely many Carmichael numbers exist (proved by Alford, Granville, and Pomerance in 1994), and they are dense enough that probabilistic Fermat testing is not considered cryptographically reliable. More importantly, Fermat's test can be fooled by a single Carmichael number regardless of how many bases are tested — all coprime bases pass. Miller-Rabin closes this gap by checking additional conditions (whether n is a strong probable prime) that Carmichael numbers cannot satisfy for all bases. No Carmichael number can fool Miller-Rabin with all possible bases, making it the standard for probabilistic primality testing."
+  explanation: "Infinitely many Carmichael numbers exist (proved by Alford, Granville, and Pomerance in 1994). More importantly, Fermat's test can be fooled by a single Carmichael number regardless of how many bases are tested — all coprime bases pass. Miller-Rabin closes this gap by checking additional conditions (whether n is a strong probable prime) that Carmichael numbers cannot satisfy for all bases. No Carmichael number can fool Miller-Rabin with all possible bases, making it the standard for probabilistic primality testing."
 
 - question: "Explain why Carmichael numbers break Fermat's primality test, using the relationship between λ(n), φ(n), and the Fermat condition."
   type: short-answer
@@ -66,6 +74,6 @@ You already know Euler's totient function φ(n), which counts how many integers 
 
 Concretely, λ(n) is the least positive integer m such that a^m ≡ 1 (mod n) for every a coprime to n. For prime p, λ(p) = p−1 = φ(p), so nothing changes. For prime powers and composites, λ(n) can be a proper divisor of φ(n). For example, λ(12) = 2 even though φ(12) = 4, because every integer coprime to 12 satisfies a² ≡ 1 (mod 12). The formula for λ on prime powers is: λ(2) = 1, λ(4) = 2, λ(2^k) = 2^(k−2) for k ≥ 3, and λ(p^k) = p^(k−1)(p−1) for odd primes p. For composite n, λ(n) = lcm of λ over the prime-power factors.
 
-Carmichael numbers arise from a subtle flaw in Fermat's primality test. Fermat's little theorem says a^(p−1) ≡ 1 (mod p) for all a coprime to p — so if this congruence *fails*, p is definitely composite. The test checks this as a primality certificate. A **Carmichael number** is a composite n that passes this test for *every* base a coprime to n: a^(n−1) ≡ 1 (mod n) for all gcd(a,n) = 1. The smallest example is 561 = 3 × 7 × 11. Because λ(561) = lcm(2, 6, 10) = 30 divides 560 = n−1, every valid base satisfies the Fermat condition — despite 561 being composite.
+Carmichael numbers arise from a subtle flaw in Fermat's primality test. Fermat's little theorem says a^(p−1) ≡ 1 (mod p) for all a coprime to p — so if this congruence *fails*, p is definitely composite. The test checks this as a primality certificate. A **Carmichael number** is a composite n that passes this test for *every* base a coprime to n: a^(n−1) ≡ 1 (mod n) for all gcd(a,n) = 1. The smallest example is 561 = 3 × 11 × 17. Because λ(561) = lcm(2, 10, 16) = 80 divides 560 = n−1, every valid base satisfies the Fermat condition — despite 561 being composite.
 
-The **Korselt criterion** characterizes Carmichael numbers elegantly: a squarefree composite n is Carmichael if and only if (p−1) | (n−1) for every prime p dividing n. This directly connects the structure of Carmichael numbers to the Carmichael function: the condition guarantees λ(n) | (n−1). Infinitely many Carmichael numbers exist (proved by Alford, Granville, and Pomerance in 1994), which means Fermat's test alone is not a reliable primality test. Modern primality tests like Miller-Rabin specifically address this weakness by choosing bases adversarially and checking additional conditions that Carmichael numbers cannot satisfy for all bases.
+The **Korselt criterion** characterizes Carmichael numbers elegantly: a squarefree composite n is Carmichael if and only if (p−1) | (n−1) for every prime p dividing n. This directly connects the structure of Carmichael numbers to the Carmichael function: the condition guarantees λ(n) | (n−1). Infinitely many Carmichael numbers exist (proved by Alford, Granville, and Pomerance in 1994), which means Fermat's test alone is not a reliable primality test. Modern primality tests like Miller-Rabin specifically address this weakness by checking additional conditions that Carmichael numbers cannot satisfy for all bases.
