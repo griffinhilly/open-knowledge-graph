@@ -1,0 +1,55 @@
+domains/literature/world-literature/achebe-igbo-representation.md	q:4:answer	1	0	ok	Note (old text, not fixed): q2 explanation's "a common misconception that Achebe himself explicitly rejects" is unsupported but not certainly false.
+domains/literature/world-literature/achebe-igbo-representation.md	old:ex	1	1	fixed	"Chapters open with proverbs that frame the moral situation" is false for Things Fall Apart (proverbs run through dialogue, not chapter openings); changed to "Characters use proverbs to frame the moral situation." (writer flag)
+domains/literature/world-literature/adichie-narrative-perspectives.md	q:4:answer	1	0	ok
+domains/literature/world-literature/african-oral-literature-griot-tradition.md	q:4:answer	1	0	ok
+domains/literature/world-literature/african-postcolonial-fiction-nationalism-identity.md	q:4:answer	1	0	ok
+domains/literature/world-literature/african-postcolonial-fiction-nationalism-identity.md	old:q:1:explanation	1	1	fixed	"Adeyemi" matches no postcolonial-era novelist; replaced with Armah (named in the Explainer; The Beautyful Ones Are Not Yet Born critiques post-independence Ghana). (writer flag)
+domains/literature/world-literature/african-women-writers-gender-voice.md	q:4:answer	1	0	ok
+domains/literature/world-literature/allende-family-saga.md	q:4:answer	1	0	ok	Answers through women and the Pancha Garcia / Esteban Garcia peasant line and skips the question's "indigenous" half; defensible because indigenous content is thin in The House of the Spirits. Note (old text, not fixed): Core Idea, q0, q3, q4 explanation and Explainer stress indigenous knowledge systems; likely overstated but interpretive, so left.
+domains/literature/world-literature/arabian-nights-frame.md	q:4:answer	1	0	ok	Correctly gives the merchant-and-genie tales to the three old men.
+domains/literature/world-literature/arabian-nights-frame.md	old:q:0:explanation	1	1	fixed	Scheherazade made no plan for "1001 nights"; changed to "night after night". (writer flag) Note, not fixed: option 1 "keep the king engaged and alive" is muddled; "magical realism" in Core Idea is anachronistic.
+domains/literature/world-literature/arabian-nights-frame.md	old:ex	1	1	fixed	Explainer said the merchant tells the stories; in the tale three old men tell them, each buying back a share of his life. Fixed; this also removes a conflict with the new q4 answer.
+domains/literature/world-literature/arabic-modernism-nahda-cultural-renaissance.md	q:4:answer	1	0	ok
+domains/literature/world-literature/arabic-narrative-maqama-adab-tradition.md	q:4:answer	1	0	ok
+domains/literature/world-literature/arabic-narrative-maqama-adab-tradition.md	old:q:2:explanation	1	1	fixed	"maqama emerged by at least the 9th century" is wrong; al-Hamadhani (d. 1008) founded the genre in the late 10th century. (writer flag)
+domains/literature/world-literature/arabic-narrative-maqama-adab-tradition.md	old:q:3:explanation	1	1	fixed	"typically named Abi Zaid" replaced with the two real heroes: Abu al-Fath al-Iskandari (al-Hamadhani) and Abu Zayd al-Saruji (al-Hariri). (writer flag)
+domains/literature/world-literature/arabic-narrative-maqama-adab-tradition.md	old:ex	1	1	fixed	Same 9th-century date fixed; banned "In essence" removed from the edited sentence.
+domains/literature/world-literature/arabic-poetry-classical-forms-tradition.md	q:4:answer	1	0	ok
+domains/literature/world-literature/arabic-poetry-classical-forms-tradition.md	old:core	1	1	fixed	"The Quran itself was understood as poetry of a higher order" contradicts Islamic doctrine (Qur'an 36:69 and 69:41 deny Muhammad is a poet; i'jaz holds it surpasses poetry and prose). Rewritten: Qur'an held distinct from and above poetry, while classical poetry was studied as the benchmark of eloquence and a source for Qur'anic vocabulary. Typo "qaside" fixed. (writer flag)
+domains/literature/world-literature/arabic-poetry-classical-forms-tradition.md	old:q:1	1	1	fixed	The answer-key option rested on the same false premise; option rewritten to the accurate mechanism (answer index unchanged) and explanation rewritten. Typo "forbidden or forbidden" fixed.
+domains/literature/world-literature/arabic-poetry-classical-forms-tradition.md	old:q:4:explanation	1	1	fixed	Same "poetry of a transcendent order" premise removed.
+domains/literature/world-literature/arabic-poetry-classical-forms-tradition.md	old:ex	1	1	fixed	Same premise removed from the Explainer paragraph on the Qur'an.
+domains/literature/world-literature/basho-zen-haiku.md	q:4:answer	1	0	ok	Hedges the Zen link correctly.
+domains/literature/world-literature/basho-zen-haiku.md	old:core	1	1	fixed	Zen framing stated as settled fact though contested in scholarship; hedged, and added that "haiku" was then the hokku of haikai linked verse. Explainer and questions keep the Zen framing; left. (writer flag)
+domains/literature/world-literature/bengali-literature-renaissance-modernity.md	q:4:answer	1	0	ok
+domains/literature/world-literature/bengali-literature-renaissance-modernity.md	old:q:1:explanation	1	1	fixed	Overstated that Bengali was not recognized as a literary language before the Renaissance; it had a long verse tradition (Vaishnava lyrics, mangal-kavya). Narrowed to "little literary prose". Also removes a conflict with the bhakti prerequisite. (writer flag)
+domains/literature/world-literature/bengali-literature-renaissance-modernity.md	old:ex	1	1	fixed	Same overstatement ("often treated as a regional dialect") fixed in the Explainer.
+domains/literature/world-literature/bhakti-vernacular-poetry-devotion-tradition.md	q:4:answer	1	0	ok
+domains/literature/world-literature/bolano-postmodern-totality.md	q:4:answer	1	0	ok
+domains/literature/world-literature/bolano-postmodern-totality.md	old:ex	2	2	fixed	"what Bolano calls 'the archival impulse'" has no basis (the phrase is Hal Foster's); changed to "what might be called". "Characters speak Spanish, French, English, German... maintaining linguistic multiplicity" is false (the novels are written in Spanish); replaced with 2666's multinational cast. (writer flags)
+domains/literature/world-literature/borges-metafiction-labyrinth.md	q:4:answer	1	0	ok
+domains/literature/world-literature/bulgakov-satire-allegory.md	q:4:answer	1	0	ok
+domains/literature/world-literature/bulgakov-satire-allegory.md	old:ex	1	1	fixed	"allowed Bulgakov to evade censorship" / "it can survive censorship" / "a work that could survive censorship" are false: The Master and Margarita was unpublished in his lifetime and first appeared, censored, in 1966-67. Three sentences corrected. q0, q1, q3 and q4 explanations speak of censors hypothetically; left. (writer flag)
+domains/literature/world-literature/caribbean-diaspora-literature-displacement.md	q:4:answer	1	0	ok
+domains/literature/world-literature/chekhov-modern-drama.md	q:4:answer	1	0	ok
+domains/literature/world-literature/chekhov-modern-drama.md	old:q:4:explanation	1	1	fixed	Said Lopakhin hoped Ranevskaya ("she") might marry him; the play's unspoken proposal is Lopakhin's to Varya. (writer flag)
+domains/literature/world-literature/chinese-landscape-painting-poetry-synthesis.md	q:4:answer	1	0	ok
+domains/literature/world-literature/chinese-landscape-painting-poetry-synthesis.md	old:ex	1	1	fixed	"Daoist philosophy, where emptiness (kong)": kong is chiefly the Buddhist term; the Daoist terms are xu and wu. (writer flag)
+domains/literature/world-literature/chinese-literary-modernity-transition-vernacular.md	q:4:answer	1	0	ok
+domains/literature/world-literature/classical-chinese-poetry-aesthetics-tradition.md	q:4:answer	1	1	fixed	"leave no room for explanation" is an overstated absolute (Tang regulated poems often state feeling outright, e.g. in closing couplets); changed to "little room".
+domains/literature/world-literature/classical-chinese-poetry-aesthetics-tradition.md	old:core	1	1	fixed	"shi (regulated poetry)": shi is classical verse in general; regulated verse (lushi) is a Tang subtype, as the file's own q3 says. (writer flag)
+domains/literature/world-literature/classical-chinese-poetry-aesthetics-tradition.md	old:ex	2	2	fixed	Same shi / regulated-verse conflation fixed; "the Song dynasty developed ci" corrected: ci arose in the Tang and Five Dynasties and flourished in the Song. (writer flag)
+domains/literature/world-literature/coetzee-colonial-consciousness.md	q:4:answer	1	0	ok
+domains/literature/world-literature/danticat-diaspora-narrative.md	q:4:answer	1	0	ok
+domains/literature/world-literature/darwish-resistance-poetry.md	q:4:answer	1	0	ok
+domains/literature/world-literature/dostoevsky-existential-narrative.md	q:4:answer	1	0	ok
+domains/literature/world-literature/dream-of-red-chamber-form-aesthetic-significance.md	q:4:answer	1	0	ok
+domains/literature/world-literature/dream-of-red-chamber-form-aesthetic-significance.md	old:ex	1	1	fixed	"Lin Daiyu, dies pining for someone who cannot love her" is wrong; Baoyu loves her, and the family marries him to Baochai. (writer flag)
+domains/literature/world-literature/dream-red-chamber-family-narrative.md	q:4:answer	1	0	ok
+domains/literature/world-literature/dream-red-chamber-family-narrative.md	old:core	1	1	fixed	"influenced all subsequent East Asian fiction" is an overstated absolute; changed to "much later Chinese fiction". (writer flag)
+domains/literature/world-literature/edo-period-literature-popular-culture.md	q:4:answer	1	0	ok
+domains/literature/world-literature/garcia-marquez-magical-realism.md	q:4:answer	1	0	ok
+domains/literature/world-literature/garcia-marquez-magical-realism.md	old:core	1	1	fixed	"made magical realism the dominant form" overstates his role (contested); hedged. (writer flag)
+domains/literature/world-literature/garcia-marquez-magical-realism.md	old:ex	2	2	fixed	"Aurelio" corrected to "Aureliano". "development of magical realism" and "the dominant literary mode" hedged, noting that Roh (1925) and Carpentier (1949) came before him. (writer flag)
+domains/literature/world-literature/ghazal-urdu-emotion.md	q:4:answer	1	0	ok
+domains/literature/world-literature/ghazal-urdu-emotion.md	old:ex	2	2	fixed	Origin order reversed: the ghazal arose in Arabic and developed in Persian before Urdu. "every line ends with the same sound" contradicted the paragraph's own rule; after the matla only the second line of each couplet carries qafia and radif ("Every line participates" fixed the same way). (writer flag)

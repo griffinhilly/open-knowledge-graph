@@ -64,6 +64,7 @@ Oral literature is not 'less sophisticated' than written literature—griots pos
 
 - question: How does understanding the griot tradition change the way we define 'literature'? What does it suggest about the relationship between literature and writing?
   type: short-answer
+  answer: "It widens literature to include composed, performed verbal art that is never written down, such as the griots' epics, genealogies and praise poems. It suggests that writing is one medium for literature rather than its defining condition, since skill, form and transmission across generations can all exist in oral performance."
   explanation: 'The griot tradition challenges the assumption that literature requires writing. Griots create and perform sophisticated narratives within formal constraints—formulaic language, structural patterns, aesthetic conventions. They compose new performances within traditional frameworks. They command specialized knowledge and technique. If we expand the definition of literature to include oral traditions, we recognize that literature is fundamentally about structured language use for cultural transmission and aesthetic effect, not about the medium of writing. This has major implications: it means literature is not a European invention; it means many cultures developed literary systems independently; it means that ''pre-literate'' does not mean ''non-literary.'' Understanding griots as literary practitioners (rather than story-tellers or entertainers) reorganizes how we map the history of human literature globally.'
 ```
 

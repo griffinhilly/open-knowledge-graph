@@ -26,7 +26,7 @@ status: draft
 # Basho: Zen Philosophy and Haiku Form
 
 ## Core Idea
-Matsuo Basho (1644-1694) elevated haiku from popular entertainment to philosophical poetry by infusing it with Zen Buddhism and establishing concepts like *haikai no makoto* (truth of the everyday) and *karumi* (lightness). Basho recognized that the brief haiku form could capture the sudden moment of enlightenment central to Zen practice—the poem becoming not a vehicle for expressing ideas but an enactment of perception itself. His travel journals integrated haiku within prose, creating a new hybrid form.
+Matsuo Basho (1644-1694) elevated haiku (in his day, the hokku, or opening verse, of haikai linked verse) from popular entertainment to philosophical poetry, drawing on Zen Buddhism, which he studied, and establishing concepts like *haikai no makoto* (truth of the everyday) and *karumi* (lightness). Many readers hold that the brief form captures the sudden moment of enlightenment central to Zen practice, though some scholars think this Zen reading is overstated—the poem becoming not a vehicle for expressing ideas but an enactment of perception itself. His travel journals integrated haiku within prose, creating a new hybrid form.
 
 ## How It's Best Learned
 Study Basho's poems in relation to Zen Buddhist concepts; examine how the 'cutting word' and seasonal reference function to suspend linear time. Read his travel diaries to see how he theorized poetic practice through experience.
@@ -69,6 +69,7 @@ Basho's haiku are not 'about nature' in a simple way—they enact a moment of co
 
 - question: Explain how Basho's elevation of haiku involved changing what the form was 'for'—what was its purpose before Basho and how did he transform it?
   type: short-answer
+  answer: "Before Basho, haikai linked verse and its opening stanza (hokku) were largely a social game of puns, parody and wit. Basho made the hokku a serious art of attention, using seasonal words, the cutting word and lightness (karumi) to record a precise moment of perception in ordinary things, a practice many readers connect with Zen."
   explanation: Before Basho, haiku (or linked-verse poetry) was primarily entertainment and intellectual play—a form for clever wordplay, witty observations, and social enjoyment. It was popular poetry, not philosophical poetry. Basho transformed its purpose by demonstrating that the haiku form's brevity and compression could enact Zen philosophical insights. Rather than being entertainment, haiku became a technology of consciousness—a means to perceive directly, without the mediation of concept or emotional display. He did this through formal innovation (the cutting word), through philosophical guidance (*haikai no makoto*, *karumi*), and through demonstrating the form in practice. The haiku remained short and simple, but its meaning entirely changed. From entertainment to enlightenment, from clever technique to philosophical practice. This transformation shows how form and purpose are inseparable—by changing what the form aims to do, Basho changed what it could accomplish.
 ```
 
