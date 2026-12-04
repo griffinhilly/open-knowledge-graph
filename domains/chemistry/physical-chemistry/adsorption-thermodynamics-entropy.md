@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Adsorption is the accumulation of adsorbate molecules on a surface, driven by enthalpy reduction but opposed by entropy loss (adsorbate loses translational freedom). The Gibbs free energy for adsorption depends on temperature: at low T, ΔH dominates and adsorption is favorable; at high T, the -TΔS term dominates and desorption is favored. Surface coverage and desorption temperature depend on temperature and adsorbate pressure through thermodynamic relations.
 
+## How It's Best Learned
+Make a sign table for ΔH, ΔS and −TΔS, then compute ΔG° at two temperatures for one case. With ΔH = −40 kJ/mol and ΔS = −100 J/(mol·K), ΔG° is −10 kJ/mol at 300 K and +10 kJ/mol at 500 K, so the sign changes near 400 K. Then predict how coverage at fixed pressure trends across that range.
+
+## Common Misconceptions
+- Adsorption happens because the adsorbed molecules become more ordered. (Ordering lowers the adsorbate's entropy, which opposes adsorption; the driving force is the enthalpy released when the molecule binds to the surface.)
+- Heating a surface should raise coverage because molecules move faster and hit it harder. (Adsorption is almost always exothermic, so heating shifts the equilibrium toward desorption and coverage at fixed pressure falls.)
+- The surface that binds an intermediate most strongly makes the best catalyst. (Very strong binding keeps products and intermediates on the sites and blocks them; the Sabatier principle favors intermediate binding strength.)
+- Every adsorbate loses the same entropy when it lands. (A mobile adsorbate that keeps some motion along the surface loses less entropy than one locked to a fixed site.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ Adsorption is the accumulation of adsorbate molecules on a surface, driven by en
   answer: 1
   explanation: "Adsorption has ΔH < 0 (favorable) and ΔS < 0 (unfavorable, adsorbate loses translational freedom). At 200°C the enthalpy term dominates and ΔG is negative; at 600°C the −TΔS term is much larger, making ΔG positive, so desorption is thermodynamically favored. This is why catalytic surfaces 'clean themselves' at high temperatures."
 
-- question: "Gas A adsorbs with ΔH_ads = −20 kJ/mol and Gas B with ΔH_ads = −80 kJ/mol. At a fixed temperature and pressure, which gas has higher equilibrium surface coverage?"
+- question: "Gas A adsorbs with ΔH_ads = −20 kJ/mol and Gas B with ΔH_ads = −80 kJ/mol. Assuming both have similar entropies of adsorption, which gas has higher equilibrium surface coverage at a fixed temperature and pressure?"
   type: multiple-choice
   options:
     - "Gas A, because weaker binding allows faster equilibrium exchange with the gas phase"

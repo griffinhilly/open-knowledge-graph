@@ -26,6 +26,12 @@ The equity risk premium is the expected return on stocks minus the risk-free rat
 ## How It's Best Learned
 Compare historical equity risk premium (annualized stock returns minus Treasury returns) across decades. Estimate forward premium using dividend growth model or compare to current equity yields.
 
+## Common Misconceptions
+- The equity risk premium is a known number that can be looked up. (It is an expected excess return, which cannot be observed; historical and forward-looking methods give different estimates, and published estimates vary widely.)
+- A long record of high stock returns means the premium is high today. (Historical averages describe past realized returns; when prices are high relative to earnings or dividends, forward-looking estimates of the premium tend to be lower.)
+- The premium guarantees that stocks beat Treasury bills over long periods. (It is an expected reward for risk, not a promise; stocks have trailed safe assets over some periods of a decade or more, which is part of why investors demand a premium.)
+- Every stock should earn the same risk premium. (In the CAPM the ERP is the premium for one unit of market risk, and a stock's own premium is its beta times the ERP.)
+
 ## Questions
 
 ```yaml

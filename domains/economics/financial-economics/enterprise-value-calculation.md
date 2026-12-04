@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Enterprise value (EV) = market cap + debt − cash. EV/EBITDA, EV/Sales, and similar multiples normalize valuations across firms, enabling relative comparisons. These multiples are faster to calculate than DCF but require comparable company selection.
 
+## How It's Best Learned
+Give two firms the same EBITDA and the same total value, one debt-free and one partly debt-financed, and compute P/E and EV/EBITDA for each to see which ratio stays put. Then run comps backward: a peer median of 8x times $50M of EBITDA gives $400M of EV; subtract $120M of debt and add $20M of cash for $300M of equity, or $10 a share on 30M shares.
+
+## Common Misconceptions
+- Cash gets added to enterprise value because it is extra value the buyer receives. (Cash is subtracted: a buyer who pays for the equity and takes on the debt also gets the cash, which lowers the net price of the operating business.)
+- Enterprise value and equity value are two names for the same number. (Equity value is the shareholders' claim; EV adds debt and subtracts cash, so the two differ whenever net debt is not zero.)
+- Any value measure can be divided by any profit measure, such as EV over net income. (EV belongs to all capital providers, so it pairs with pre-interest measures like EBITDA or sales; equity value pairs with net income, which is after interest.)
+- A firm with a lower EV/EBITDA than its peers is undervalued. (A lower multiple can reflect slower growth, thinner margins, heavier capital needs or more risk, so the comparison means little unless the peers match on those drivers.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +46,7 @@ Enterprise value (EV) = market cap + debt − cash. EV/EBITDA, EV/Sales, and sim
     - "The analyst should use market cap directly, not P/E, when comparing levered and unlevered firms"
     - "P/E is always more accurate than EV/EBITDA; the analyst should trust the P/E comparison"
   answer: 1
-  explanation: "Interest expense is a financing cost, not an operating cost. Company B pays interest, which reduces its net income and raises its P/E (same business value, lower earnings denominator). But this reflects capital structure, not operating performance. EBITDA removes interest before computing the ratio, putting both companies on equal footing regardless of how they are financed. This is why EV/EBITDA is the standard for cross-company comparisons: it isolates the value of the operating business from financing choices."
+  explanation: "Interest expense is a financing cost, not an operating cost. Company B pays interest, which reduces its net income; its equity value is also lower, so its P/E differs from A's for reasons of financing alone. This reflects capital structure, not operating performance. EBITDA removes interest before computing the ratio, putting both companies on equal footing regardless of how they are financed. This is why EV/EBITDA is the standard for cross-company comparisons: it isolates the value of the operating business from financing choices."
 
 - question: "A company has a market capitalization of $800M, total debt of $300M, and $100M in cash. What is its enterprise value?"
   type: multiple-choice
@@ -69,7 +78,7 @@ Enterprise value (EV) = market cap + debt − cash. EV/EBITDA, EV/Sales, and sim
 
 From your DCF work, you know how to value a firm by discounting its free cash flows. **Enterprise value** captures the same idea but from the market's perspective — it is the price an acquirer would pay to buy the entire business, taking on its debt but pocketing its cash. The formula EV = market cap + net debt (where net debt = total debt − cash) reflects a simple insight: if you buy all the equity and then have to repay the debts, your total cost is market cap + debt. But the target's cash on hand offsets that cost because you now own it, so you subtract cash. The result is the price of the underlying operating business, stripped of capital structure.
 
-Why does capital structure need to be stripped out? Because two identical businesses that generate the same operating cash flows will have different **P/E ratios** if one is funded with debt and the other with equity — interest expense reduces the earnings of the levered firm, making its P/E higher even though the businesses are equally valuable. **EV/EBITDA** solves this: EBITDA (earnings before interest, taxes, depreciation, and amortization) measures operating profitability before financing costs, so the ratio compares business values to operating performance on an apples-to-apples basis across firms with different capital structures. The **EV/Sales** multiple goes further, useful for early-stage firms with negative EBITDA where profitability ratios are meaningless.
+Why does capital structure need to be stripped out? Because two identical businesses that generate the same operating cash flows will have different **P/E ratios** if one is funded with debt and the other with equity — interest expense reduces the earnings of the levered firm while debt shrinks its equity value, so its P/E can sit well above or below the unlevered firm's even though the businesses are equally valuable. **EV/EBITDA** solves this: EBITDA (earnings before interest, taxes, depreciation, and amortization) measures operating profitability before financing costs, so the ratio compares business values to operating performance on an apples-to-apples basis across firms with different capital structures. The **EV/Sales** multiple goes further, useful for early-stage firms with negative EBITDA where profitability ratios are meaningless.
 
 The mechanics of comparable company analysis — "comps" — require careful selection. The right peer group consists of firms that share not just an industry label but similar growth rates, margins, capital intensity, and geographic exposure. A high-growth software company and a mature enterprise software vendor are both "software" but have vastly different multiples because growth and margins differ. Once you select a peer group, you compute the median or mean EV/EBITDA (and other multiples) for the comps, then apply those multiples to the target's EBITDA to derive an implied EV. Add cash and subtract debt to get implied equity value; divide by shares outstanding to get implied share price.
 

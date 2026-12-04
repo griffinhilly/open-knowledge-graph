@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Density functional theory maps the complex many-electron problem onto an effective single-electron problem by expressing energy as a functional of electron density ρ(r) rather than the full wavefunction. The Kohn-Sham equations incorporate exchange-correlation effects through approximations like the local density approximation (LDA) and generalized gradient approximation (GGA). DFT is computationally efficient and remarkably accurate for many molecular properties including geometries, vibrational frequencies, and reaction barriers.
 
+## How It's Best Learned
+Set Hartree-Fock and Kohn-Sham side by side as the same self-consistent loop, with HF exchange replaced by an exchange-correlation potential. Then optimize one small molecule, such as water, with LDA, a GGA such as PBE, and a hybrid such as B3LYP. Compare the bond lengths and angle with experiment to see that the results change with the functional.
+
+## Common Misconceptions
+- DFT computes an approximate wavefunction. (DFT works with the electron density; the Kohn-Sham orbitals belong to a fictitious non-interacting system built to share that density.)
+- Because the Hohenberg-Kohn theorems are exact, DFT results are exact. (The theorems prove an exact functional exists, but its form is unknown, so every practical calculation uses an approximate exchange-correlation functional.)
+- A DFT energy is an upper bound to the true energy, like a variational wavefunction energy. (With approximate functionals the computed energy can fall below the exact value, so it carries no upper-bound guarantee.)
+- A higher rung on Jacob's ladder gives a better answer for every system. (Higher rungs tend to help on average, but for a given molecule or property a simpler functional can do better.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ Density functional theory maps the complex many-electron problem onto an effecti
 
 - question: "Why does DFT scale more favorably with molecular size than exact wavefunction-based methods like full configuration interaction?"
   type: short-answer
-  answer: "DFT works with the electron density — a function of only 3 spatial coordinates — rather than the N-electron wavefunction, which depends on 3N coordinates. The Kohn-Sham equations reduce the problem to N coupled one-electron equations, giving approximately O(N³) scaling. Full configuration interaction must account for all electron correlation explicitly, scaling exponentially with N. GGA and hybrid DFT functionals typically scale as O(N³), making calculations on hundreds of atoms feasible."
+  answer: "DFT works with the electron density — a function of only 3 spatial coordinates — rather than the N-electron wavefunction, which depends on 3N coordinates. The Kohn-Sham equations reduce the problem to N coupled one-electron equations, giving approximately O(N³) scaling. Full configuration interaction must account for all electron correlation explicitly, scaling exponentially with N. GGA functionals typically scale as about O(N³) and hybrid functionals, which include exact exchange, as about O(N⁴), making calculations on hundreds of atoms feasible."
   explanation: "The 3D density formulation is the key: no matter how many electrons a molecule has, the density is always a function of (x, y, z). This dimensional reduction is what makes DFT practical for large systems like drug molecules or extended solids, where wavefunction methods become computationally prohibitive."
 ```
 
@@ -71,4 +80,4 @@ This remarkable claim rests on the **Hohenberg-Kohn theorems** (1964). The first
 
 The practical implementation comes from the **Kohn-Sham scheme**. Instead of tackling the interacting many-electron system directly, you set up a fictitious system of non-interacting electrons that produces the same density as the real system. Each Kohn-Sham electron occupies its own orbital and moves in an effective potential that includes the nuclear attraction, classical electron-electron repulsion (Coulomb/Hartree term), and an **exchange-correlation functional** that captures everything else — the quantum mechanical exchange interaction and electron correlation effects. The Kohn-Sham equations look like one-electron Schrödinger equations and are solved self-consistently, much like the Hartree-Fock method you may have encountered, but with the exchange-correlation functional replacing the exact exchange operator.
 
-The catch is that the exact exchange-correlation functional is unknown. In practice, chemists use approximations arranged in a "Jacob's ladder" of increasing sophistication: the **local density approximation (LDA)** uses only the local value of ρ(r); **generalized gradient approximations (GGA)** like PBE and BLYP add dependence on the gradient ∇ρ; **hybrid functionals** like B3LYP mix in a fraction of exact Hartree-Fock exchange. Each rung generally improves accuracy but increases cost. For most molecular geometries and vibrational frequencies, GGA or hybrid functionals achieve errors comparable to much more expensive post-Hartree-Fock methods at a fraction of the computational cost — scaling as roughly N³ rather than N⁵ or worse. This favorable cost-accuracy tradeoff is why DFT dominates modern computational chemistry, from drug design to materials science.
+The catch is that the exact exchange-correlation functional is unknown. In practice, chemists use approximations arranged in a "Jacob's ladder" of increasing sophistication: the **local density approximation (LDA)** uses only the local value of ρ(r); **generalized gradient approximations (GGA)** like PBE and BLYP add dependence on the gradient ∇ρ; **hybrid functionals** like B3LYP mix in a fraction of exact Hartree-Fock exchange. Each rung generally improves accuracy but increases cost. For most molecular geometries and vibrational frequencies, GGA or hybrid functionals achieve errors comparable to much more expensive post-Hartree-Fock methods at a fraction of the computational cost — scaling as roughly N³ to N⁴ rather than N⁵ or worse. This favorable cost-accuracy tradeoff is why DFT dominates modern computational chemistry, from drug design to materials science.

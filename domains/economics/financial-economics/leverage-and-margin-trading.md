@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Leverage amplifies returns and losses by using borrowed capital to increase exposure beyond available funds. Margin requirements limit borrowing; marked-to-market margin calls force liquidation if losses exceed buffers. Leverage magnifies both gains in bull markets and losses in downturns, creating systemic fragility during stress periods.
 
+## How It's Best Learned
+Fill in a table for $10,000 of your own money at 1:1, 2:1 and 4:1, showing equity after the asset moves +10%, −10% and −25%. At 4:1 the 25% fall wipes out all equity. Then add a 25% maintenance margin: the 2:1 position, $20,000 of stock on a $10,000 loan, gets a call when the stock falls to about $13,333.
+
+## Common Misconceptions
+- Borrowing to invest pays off whenever the asset rises. (It adds to expected return only when the asset's expected return beats the borrowing rate, and it magnifies losses by the same factor as gains.)
+- Being right about long-run value protects a position bought on margin. (Margin is checked against current prices, so a temporary drop can force a sale before the value is realized.)
+- A 2:1 position that falls 10% loses 10% of your money. (Your equity absorbs the whole loss: a $20,000 position falling 10% takes $2,000 from your $10,000, a 20% loss.)
+- You cannot lose more than you put in. (A big enough fall, especially a sudden gap, can leave the position worth less than the loan, and the borrower still owes the difference.)
+
 ## Questions
 
 ```yaml

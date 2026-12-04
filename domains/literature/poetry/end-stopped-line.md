@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 An end-stopped line concludes with a grammatical pause (punctuation mark), often coinciding with the end of a clause or sentence. End-stopped lines create regularity, closure, and emphasis on line-level units, providing the structural counterpoint to enjambment.
 
+## How It's Best Learned
+Read a poem aloud and mark each line end as end-stopped (the clause or sentence completes there) or enjambed (the syntax runs on), then look at the pattern, not the count. Pope's couplets give a mostly end-stopped baseline to set beside a heavily enjambed modern poem. Rewriting one enjambed passage as end-stopped lines shows how much the pacing and emphasis change.
+
+## Common Misconceptions
+- Any line that ends with punctuation is end-stopped. (End-stopping also needs the syntax to pause at the line end; a comma can sit at a line end while the clause still runs on.)
+- End-stopped lines are less skilled than enjambed ones. (Neither is better; end-stopping gives weight, balance and finality, as in Pope's couplets.)
+- You can judge a line's effect without looking at its neighbors. (One end-stopped line after a run of enjambment lands with far more force than the same line in a poem that end-stops throughout.)
+
 ## Questions
 
 ```yaml

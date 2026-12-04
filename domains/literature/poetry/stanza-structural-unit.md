@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The stanza as a fundamental unit of poetic structure, where groupings of lines create visual, sonic, and semantic units analogous to paragraphs in prose. Stanza breaks function to organize thought, mark transitions, control rhythm and pacing, and create emphasis through white space. The choice of stanza form—couplets, tercets, quatrains, etc.—shapes how meaning accumulates and how the reader experiences the poem. Understanding stanza function reveals how poets use spatial and temporal arrangement to guide interpretation.
 
+## How It's Best Learned
+Retype a short poem as one unbroken block, read both versions aloud, and note where the stanza breaks made you pause or shift attention. Then survey several poems, recording lines per stanza and whether each break falls at the end of a sentence or in the middle of one. Mid-sentence breaks show how white space can create suspense.
+
+## Common Misconceptions
+- Stanza breaks are layout and add nothing to meaning. (The white space works as a pause and signals a shift; regrouping the same lines changes how the poem reads.)
+- Every stanza in a poem has to be the same length. (Many poems use regular stanzas, but others vary them, and a sudden change in length is often a deliberate effect.)
+- A stanza break comes at the end of a sentence. (Poets often break a stanza mid-sentence, which carries the thought across the white space.)
+
 ## Questions
 
 ```yaml

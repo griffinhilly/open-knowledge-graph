@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Arrhenius equation k = A exp(-Eₐ/RT) quantitatively relates rate constants to temperature through activation energy Eₐ. The pre-exponential factor A accounts for proper orientation and collision frequency. Plotting ln(k) vs 1/T gives a straight line, allowing experimental determination of Eₐ and A from kinetic data. Small changes in temperature cause exponential changes in rate constant, explaining how catalysts and temperature control reaction rates.
 
+## How It's Best Learned
+Build the Arrhenius plot by hand from four or five measured rate constants: tabulate ln k and 1/T, fit a line, multiply the slope by −R to get Eₐ, and exponentiate the intercept to get A. Then model a catalyst by cutting Eₐ by 10 kJ/mol at 300 K with A held fixed. The rate constant rises more than 50-fold.
+
+## Common Misconceptions
+- Doubling the absolute temperature doubles the rate constant. (k depends exponentially on 1/T, so doubling T can raise k by many orders of magnitude when Eₐ is large compared with RT.)
+- A catalyst pushes the equilibrium toward products by speeding up the forward reaction. (A catalyst lowers the barrier in both directions, so K and ΔG are unchanged; equilibrium is only reached sooner.)
+- The intercept ln A can be read off within the measured data. (The intercept sits at 1/T = 0, far outside any real temperature range, so A comes from a long extrapolation and carries large uncertainty.)
+- A curved Arrhenius plot means the data are bad. (Curvature can signal a change in mechanism or rate-limiting step, or a temperature-dependent A, and is worth investigating.)
+
 ## Questions
 
 ```yaml

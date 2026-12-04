@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Current in electrochemical cells depends on overpotential (applied potential minus equilibrium potential) through the Butler-Volmer equation, which combines forward and reverse electron-transfer rates. The equation shows exponential current-voltage behavior with transfer coefficient α reflecting the symmetry of energy barriers. This fundamental relation connects electrochemistry to transition-state theory and activation barriers for electron transfer.
 
+## How It's Best Learned
+Plot the anodic and cathodic terms of the Butler-Volmer equation separately, then their sum, for α = 0.5 and η from −200 to +200 mV. Replot the result as log|j| against η: the straight Tafel branches at large |η| extrapolate back to log j₀ at η = 0. Repeat with j₀ a hundred times smaller to see why a sluggish electrode needs a larger overpotential.
+
+## Common Misconceptions
+- The exchange current density is the current that flows at equilibrium. (Net current at equilibrium is zero; j₀ is the equal and opposite current in each direction, a measure of how fast electron transfer is.)
+- Current rises in proportion to overpotential at every η. (The response is linear only for |η| well below RT/F; at large overpotentials current grows exponentially, giving the Tafel region.)
+- A Tafel line keeps rising no matter how large the overpotential. (At high current, diffusion cannot supply reactant fast enough, and the current levels off at a mass-transport limit that Butler-Volmer alone does not include.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Current in electrochemical cells depends on overpotential (applied potential min
     - "Positive, because large j₀ means oxidation dominates at zero applied potential"
     - "Proportional to j₀ times the thermal voltage RT/F"
   answer: 0
-  explanation: "Exchange current density j₀ measures how rapidly electrons are transferring in BOTH directions at equilibrium — not the net current. At equilibrium, anodic and cathodic rates are equal, so net current is exactly zero regardless of j₀. A large j₀ means the interface is kinetically active (electrons transfer easily), but the transfers cancel. Option 1 is the most common misconception — students confuse j₀ with net current."
+  explanation: "Exchange current density j₀ measures how rapidly electrons are transferring in BOTH directions at equilibrium — not the net current. At equilibrium, anodic and cathodic rates are equal, so net current is exactly zero regardless of j₀. A large j₀ means the interface is kinetically active (electrons transfer easily), but the transfers cancel. Option B is the most common misconception — students confuse j₀ with net current."
 
 - question: "In the Tafel regime (large overpotential), current varies linearly with overpotential."
   type: true-false

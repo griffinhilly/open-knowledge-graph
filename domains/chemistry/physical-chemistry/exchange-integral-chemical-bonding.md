@@ -26,6 +26,11 @@ The exchange integral (resonance integral β) quantifies orbital overlap between
 ## How It's Best Learned
 Calculate exchange integrals for simple diatomic molecules (H₂, H₂⁺); plot how integral varies with internuclear distance. Observe the correlation between orbital overlap and bond strength.
 
+## Common Misconceptions
+- β is positive because it is the stabilizing term. (β is negative for a bonding interaction, which is what places the bonding orbital at (α + β)/(1 + S), below α.)
+- The bonding orbital drops by the same amount that the antibonding orbital rises. (With overlap included, the energies are (α + β)/(1 + S) and (α − β)/(1 − S), so the antibonding orbital is raised more than the bonding orbital is lowered.)
+- In Hückel theory, β is computed from first principles for each molecule. (In simple Hückel theory β is an empirical parameter, and the same value is used for every pair of adjacent carbon p orbitals.)
+
 ## Questions
 
 ```yaml

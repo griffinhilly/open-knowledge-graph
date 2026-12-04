@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 A pun exploits multiple meanings or similar-sounding words for effect—sometimes comic, sometimes serious. In poetry, puns allow a single word to sustain multiple layers of meaning simultaneously, increasing semantic density and creating productive ambiguity.
 
+## How It's Best Learned
+For each pun, write both meanings in two columns and say how each fits the line's context. Start with clear cases such as Mercutio's "you shall find me a grave man," then move to quieter ones in lyric poems. For each, ask what the line loses if you keep only one meaning.
+
+## Common Misconceptions
+- Puns are always jokes. (Puns can be serious; the dying Mercutio's "grave man" is both funny and grim.)
+- Context picks out the one meaning a pun intends. (A pun is built so that both meanings stay active at once.)
+- A pun needs two words that sound alike but are spelled differently. (Many puns turn on one word with two meanings, such as "grave," with no change of spelling.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ A pun exploits multiple meanings or similar-sounding words for effect—sometime
 
 Language is structurally ambiguous. Most words carry multiple meanings, and many words sound like other words. Usually, context resolves this ambiguity so efficiently that we don't notice it—we understand "bank" as a financial institution or a riverbank from the surrounding sentence without any conscious effort. A **pun** refuses this resolution. It activates two meanings at once, forcing both into awareness simultaneously, and the effect—comic, poignant, or unsettling—comes from holding both meanings at the same time rather than choosing one.
 
-There are two main types. A **homophonic pun** exploits words that sound alike but differ in spelling and meaning: "I used to be a banker, but I lost interest." The pun pivots on "interest"—financial interest and personal engagement—and the sentence means both simultaneously. A **semantic pun** exploits a single word with multiple meanings: "Time flies like an arrow; fruit flies like a banana" hinges on "flies" (moves swiftly vs. the insect) and "like" (in the manner of vs. enjoys). The humor in both cases comes from the sudden awareness that language has been double-dealing—that the sentence is really two sentences occupying the same words.
+There are two main types. A **homophonic pun** exploits words that sound alike but differ in spelling and meaning: the opening speech of Shakespeare's *Richard III* praises "this sun of York," playing on sun and son. A **semantic pun** exploits a single word with multiple meanings: "I used to be a banker, but I lost interest." The pun pivots on "interest"—financial interest and personal engagement—and the sentence means both simultaneously. "Time flies like an arrow; fruit flies like a banana" hinges on "flies" (moves swiftly vs. the insect) and "like" (in the manner of vs. enjoys). The humor in both cases comes from the sudden awareness that language has been double-dealing—that the sentence is really two sentences occupying the same words.
 
 In poetry, puns operate at greater **semantic density** than in prose. A poem's economy of language means every word is already doing more work than in ordinary speech; a pun doubles that load. When John Donne writes "Death, be not proud" and later calls death "slave to Fate, chance, kings, and desperate men," the pun on "desperate" (hopeless vs. reckless) amplifies the argument: Death serves those with nothing to lose, which is the least dignified company possible. The double meaning is not decoration—it is argument, compressed into a single word. Analyzing a pun means asking: what is each meaning, and how do both meanings contribute to the poem's larger effect?
 

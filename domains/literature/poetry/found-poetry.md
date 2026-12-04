@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Found poetry constructs poems from existing texts—newspaper articles, advertisements, overheard speech—by selecting, arranging, or erasing passages to create new meaning. Erasure poetry deliberately obscures parts of existing text, transforming it through strategic absence.
 
+## How It's Best Learned
+Choose a short non-literary text, such as a product label or a news paragraph, and make a found poem from it using only its words, adding line breaks and white space but no new language. Then make an erasure of a printed page by blacking out all but a few words. Setting source and result side by side shows what selection and lineation added.
+
+## Common Misconceptions
+- Found poetry takes no skill because the poet did not write the words. (The skill lies in selection, arrangement, lineation and omission, the same choices that shape any poem.)
+- A found poem is language that was already a poem in its source. (The source usually was not poetic in its first context; isolating and lineating the words is what gives them a new charge.)
+- Erasure throws the source text away. (The source often stays partly visible or known, and the tension between what was hidden and what remains is part of the poem's meaning.)
+
 ## Questions
 
 ```yaml

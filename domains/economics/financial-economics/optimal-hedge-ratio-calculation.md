@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The optimal hedge ratio minimizes the variance of a hedged position: h* = ρ(σ_spot/σ_futures) where ρ is the correlation between spot and futures price changes. Perfect hedges (ρ = 1, matched maturities) eliminate all price risk, while imperfect hedges leave basis risk. Calculating optimal ratios requires understanding the correlation between the asset being hedged and available derivatives.
 
+## How It's Best Learned
+Regress spot price changes on futures price changes: the slope is h* and the R² is the share of variance the hedge removes. Then work one case by hand. With σ_S = 10%, σ_F = 16% and ρ = 0.8, h* = 0.8 × 10/16 = 0.5. The hedged variance is 36 at h = 0.5 but 100 at h = 1, the same as no hedge.
+
+## Common Misconceptions
+- The best hedge is one futures contract per unit of exposure. (The variance-minimizing ratio is h* = ρσ_S/σ_F, which equals 1 only in special cases such as perfect correlation with equal volatilities.)
+- The hedge ratio equals the correlation. (Correlation is one input; it is scaled by the ratio of spot volatility to futures volatility.)
+- A cross-hedge removes all risk if you hold enough contracts. (With ρ below 1, a share 1 − ρ² of spot variance remains at the best ratio, and holding more contracts than h* adds risk.)
+- A hedge ratio estimated once stays valid. (Correlations and volatilities shift, so hedgers re-estimate h* on recent data and adjust the position.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +57,7 @@ The optimal hedge ratio minimizes the variance of a hedged position: h* = ρ(σ_
   answer: 0
   explanation: "Hedge effectiveness equals ρ², which is the R² from the regression of ΔS on ΔF. R² = 0.64 means the correlation is ρ = √0.64 = 0.80, and the hedge eliminates 64% of spot price variance. The remaining 36% is basis risk — the portion of spot price movement uncorrelated with futures — which cannot be eliminated regardless of the number of contracts held. R² values in the 0.6–0.8 range are common for cross-hedges and still represent meaningful risk reduction."
 
-- question: "A cross-hedge using crude oil futures to hedge jet fuel price exposure can eliminate most jet fuel price risk if enough futures contracts are held."
+- question: "A cross-hedge using crude oil futures to hedge jet fuel price exposure can eliminate all jet fuel price risk if enough futures contracts are held."
   type: true-false
   answer: false
   explanation: "No number of futures contracts eliminates all basis risk when the correlation ρ < 1. The minimum-variance hedge ratio is optimal — it reduces variance as much as the available instrument allows — but residual variance equal to (1 − ρ²) × Var(ΔS) remains. For a cross-hedge where two commodities are related but distinct, ρ < 1 always, so basis risk is unavoidable. The only way to eliminate all price risk is a perfect hedge: ρ = 1, matched maturity, and identical underlying."
@@ -56,7 +65,7 @@ The optimal hedge ratio minimizes the variance of a hedged position: h* = ρ(σ_
 - question: "If the futures contract used for hedging is more volatile than the spot asset being hedged, the optimal hedge ratio will be less than 1."
   type: true-false
   answer: true
-  explanation: "The formula h* = ρ × (σ_S / σ_F) shows this directly: when σ_F > σ_S, the ratio σ_S/σ_F < 1, and multiplying by ρ ≤ 1 only reduces it further. Intuitively, each futures contract moves more than one unit of spot exposure, so you need fewer contracts to offset a given spot position. Holding one-for-one would over-hedge, actually introducing more variance than the original unhedged position relative to the minimum-variance solution."
+  explanation: "The formula h* = ρ × (σ_S / σ_F) shows this directly: when σ_F > σ_S, the ratio σ_S/σ_F < 1, and multiplying by ρ ≤ 1 only reduces it further. Intuitively, each futures contract moves more than one unit of spot exposure, so you need fewer contracts to offset a given spot position. Holding one-for-one would over-hedge, leaving more variance than the minimum-variance hedge (and, when h* is below 0.5, more than no hedge at all)."
 
 - question: "Why is the optimal hedge ratio derived from a regression of spot price changes on futures price changes, and what does the R² of that regression tell you about the quality of the hedge?"
   type: short-answer

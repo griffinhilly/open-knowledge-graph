@@ -26,6 +26,11 @@ The quantum wavefunction ψ(x,t) describes the state of a particle; its squared 
 ## How It's Best Learned
 Examine simple wavefunctions (particle in a box, free particle) and plot |ψ|² to see probability distributions. Calculate probabilities by integrating |ψ|² over regions. Recognize that measuring the particle collapses the wavefunction to a definite state.
 
+## Common Misconceptions
+- |ψ(x)|² is the probability that the particle is exactly at x. (It is a probability density with units of inverse length. Probabilities come from integrating it over an interval, about |ψ|²dx for a small one.)
+- A probability density can never exceed 1, just like a probability. (Its integral must equal 1, but its value at a point can be large. A particle confined to 0.1 nm has |ψ|² of order 10 nm⁻¹.)
+- Where ψ is negative, the particle is less likely to be found. (The density depends on |ψ|², so ψ and −ψ give the same probability. The sign matters when ψ is added to another wavefunction.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +42,7 @@ Examine simple wavefunctions (particle in a box, free particle) and plot |ψ|² 
     - "Born's rule applies only after measurement, so the student's view is acceptable for pre-measurement states"
     - "The wavefunction encodes definite position but uncertain momentum, consistent with the student's view"
   answer: 1
-  explanation: "The student is describing a hidden-variable interpretation. Born's rule, and standard quantum mechanics, says something stronger: |ψ|² IS the complete description of the particle's state. The particle does not have a hidden definite position that we simply don't know — before measurement, there is no definite position to find. This is the conceptual break from classical physics. The probability is not about our ignorance; it is about what there is. This is why the measurement problem is philosophically deep, not just technical."
+  explanation: "The student is describing a hidden-variable interpretation. Born's rule, and standard quantum mechanics, says something stronger: ψ IS the complete description of the particle's state. The particle does not have a hidden definite position that we simply don't know — before measurement, there is no definite position to find. This is the conceptual break from classical physics. The probability is not about our ignorance; it is about what there is. This is why the measurement problem is philosophically deep, not just technical."
 
 - question: "Two quantum wavefunctions ψ₁ and ψ₂ overlap in the same region of space. What is the correct expression for the probability density of their superposition ψ₁ + ψ₂?"
   type: multiple-choice
@@ -73,4 +78,4 @@ The central interpretive rule is **Born's rule**: the probability of finding the
 
 The complex nature of ψ is not a technicality to be ignored — it is the source of quantum interference. When two wavefunctions overlap, their amplitudes add first: ψ_total = ψ₁ + ψ₂, and then you square. This gives |ψ₁ + ψ₂|² = |ψ₁|² + |ψ₂|² + 2Re(ψ₁*ψ₂). The cross term — the interference term — can be positive (constructive) or negative (destructive), depending on the relative phase. This is precisely what causes the bright and dark fringes in the electron diffraction pattern you studied. Classical probability distributions cannot produce interference; only wavefunctions can. The phase of ψ is physically real, even though ψ itself is never directly measured.
 
-A particle with a sharply peaked |ψ|² has a well-defined position but uncertain momentum; a particle with a broad, spread-out |ψ|² has uncertain position. When you measure the particle's position, the wavefunction collapses: the broad probability distribution instantly becomes a narrow spike at the observed location. Before measurement, the particle doesn't have a hidden definite position — the probability is all there is. This is the conceptual break from classical physics. The wavefunction is not our ignorance about where the particle "really" is; it is the complete description of the particle's state.
+A particle with a sharply peaked |ψ|² has a well-defined position but uncertain momentum; a particle with a broad, spread-out |ψ|² has uncertain position. When you measure the particle's position, the wavefunction collapses: the broad probability distribution instantly becomes a narrow spike at the observed location. In the standard interpretation, the particle doesn't have a hidden definite position before measurement — the probability is all there is. This is the conceptual break from classical physics. The wavefunction is not our ignorance about where the particle "really" is; it is the complete description of the particle's state.

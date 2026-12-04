@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Market microstructure examines the detailed mechanics of how financial markets function: order types, dealer behavior, information processing, and price formation. Spread levels reflect order processing, inventory, and adverse selection costs. Understanding microstructure is essential for low-latency trading, optimal execution, and liquidity analysis.
 
+## How It's Best Learned
+Build a small limit order book by hand: five sell orders at rising prices and five buy orders at falling prices, each with a size. Send in a large market buy order and record the average price paid as it works through the levels. Comparing that average with the starting ask shows price impact even before any information effect.
+
+## Common Misconceptions
+- A market order fills at the quoted price. (A market order takes the best prices available, and a large one can work through several levels of the book, paying more for later shares.)
+- A limit order is a safer kind of market order. (A limit order caps the price but may never fill, trading execution certainty for price certainty.)
+- Commissions are the main cost of trading. (For large orders, the spread and price impact are often far larger than the commission.)
+- New information enters prices instantly and at no cost. (It enters through trades and quote updates, a process with spreads, price impact and strategic behavior along the way.)
+
 ## Questions
 
 ```yaml

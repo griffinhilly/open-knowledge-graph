@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Metaphor asserts equivalence between unlike things ('the mind is a mansion'); simile compares them explicitly ('the mind is like a mansion'). In poetry, metaphor often works through compression and vivid juxtaposition, while simile allows for qualification and surprise.
 
+## How It's Best Learned
+For each figure, write down the tenor (the thing described), the vehicle (what it is compared to) and the qualities carried from one to the other. Rewrite a metaphor as a simile ("Juliet is like the sun") and note what changes. Then ask why the poet chose that vehicle over an obvious one, as with Eliot's evening "Like a patient etherized upon a table."
+
+## Common Misconceptions
+- A simile is a metaphor with "like" added, so the two work the same way. ("Like" keeps the two terms apart, which allows qualification and extension; a metaphor asserts identity and closes that gap.)
+- Any sentence with "like" or "as" is a simile. ("She looks like her mother" is a literal comparison of similar things; a simile compares unlike things, such as an evening and an anesthetized patient.)
+- Metaphors are always stronger than similes. (Neither wins by rule; metaphor gives commitment and shock, while simile allows elaboration, as in Homer's long similes.)
+
 ## Questions
 
 ```yaml

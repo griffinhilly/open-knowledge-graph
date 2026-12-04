@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Spacetime diagrams represent events in a coordinate system where time and space are plotted on orthogonal axes, allowing visual representation of relativity concepts. Worldlines—the paths of objects through spacetime—become straight or curved lines depending on acceleration. The Minkowski metric reveals that proper distances in spacetime are conserved across reference frames, providing geometric insight into Lorentz invariance.
 
+## How It's Best Learned
+On graph paper, draw ct up and x across with 45° light lines. Add the axes of a frame moving at v = 0.5c: the ct′ axis is the line ct = 2x and the x′ axis is the line ct = 0.5x. Mark the tick ct′ = 1 where the ct′ axis meets the hyperbola (ct)² − x² = 1. Then plot two events and read their times in both frames.
+
+## Common Misconceptions
+- A worldline shows the path an object takes through space. (It shows the object's position at every time. A stationary object traces a vertical line, not a single point.)
+- The moving frame's axes are rotated like ordinary axes and stay at right angles on the page. (Both the ct′ and x′ axes tilt toward the 45° light line by the same angle, so on the page they close like scissors.)
+- Equal lengths on the page mean equal spacetime intervals. (The page is Euclidean, but the interval is c²Δt² − Δx². Unit tick marks on a moving frame's axes sit farther apart on the page than those of the rest frame.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ Spacetime diagrams represent events in a coordinate system where time and space 
 
 You already know from kinematics that you can draw a position-time graph: horizontal axis is space, vertical axis is time, and a moving object traces a line whose slope is 1/v. A **spacetime diagram** (also called a Minkowski diagram) does exactly this, but it takes special relativity seriously. We conventionally plot *ct* on the vertical axis (so that light, traveling at speed c, always traces a 45° line) and *x* on the horizontal. Every physical event is a point on this diagram. Every object carves out a continuous path through spacetime called its **worldline** — a stationary object traces a vertical line; a moving object tilts its worldline; a light ray moves at exactly 45°.
 
-The postulates of special relativity — that light speed is the same in every inertial frame, and that no object travels faster than light — translate directly into a geometric constraint: **no worldline can be tilted more than 45° from vertical**. This gives rise to the **light cone**, the set of 45° lines emanating from any event. Events inside the cone (closer to vertical) are timelike-separated: they can causally influence each other. Events outside the cone are spacelike-separated: no signal can reach one from the other, which is why their temporal ordering is frame-dependent. The light cone is the boundary of causality, made visible.
+The postulate that light speed is the same in every inertial frame, together with the fact that no object travels faster than light (a consequence of relativity, not a separate postulate), translates directly into a geometric constraint: **no worldline can be tilted more than 45° from vertical**. This gives rise to the **light cone**, the set of 45° lines emanating from any event. Events inside the cone (closer to vertical) are timelike-separated: they can causally influence each other. Events outside the cone are spacelike-separated: no signal can reach one from the other, which is why their temporal ordering is frame-dependent. The light cone is the boundary of causality, made visible.
 
 The deeper geometry is encoded in the **Minkowski metric**: the spacetime interval s² = c²t² − x² (in one spatial dimension) is an invariant. Ordinary spatial distance is not conserved under Lorentz boosts — different observers disagree on lengths and times separately. But they all agree on s². This is the relativistic analogue of how spatial rotations change x and y individually, but preserve x² + y². Lorentz boosts are "rotations" in spacetime — hyperbolic rotations that mix the time and space coordinates while preserving s². A worldline with s² > 0 is **timelike** (can be traversed by a massive particle), s² = 0 is **lightlike** (photon), and s² < 0 is **spacelike** (cannot be traversed causally).
 

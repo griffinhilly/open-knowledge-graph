@@ -31,6 +31,11 @@ A sound device where the same word or phrase is repeated at the end of successiv
 ## How It's Best Learned
 Compare poems using epistrophe with those using anaphora to understand the different emotional effects of terminal vs. initial repetition. Notice how epistrophe often appears in refrains or closing lines. Experiment with how epistrophe creates emphasis and closure in your own work.
 
+## Common Misconceptions
+- Epistrophe is the same as anaphora. (Anaphora repeats words at the start of successive lines or clauses; epistrophe repeats them at the end.)
+- Epistrophe is a kind of rhyme. (Rhyme repeats a sound across different words; epistrophe repeats the same word or phrase.)
+- The repeated word matters less than its position. (Position gives the word emphasis, but its meaning sets the effect; lines ending on "alone" and lines ending on "free" make very different poems.)
+
 ## Questions
 
 ```yaml

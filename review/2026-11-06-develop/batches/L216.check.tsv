@@ -1,0 +1,68 @@
+domains/physics/modern-physics/photon-concept-quanta.md	how	4	0	ok
+domains/physics/modern-physics/photon-concept-quanta.md	mis	6	0	ok
+domains/physics/modern-physics/photon-concept-quanta.md	old:explainer	3	3	fixed	Writer flag 2 confirmed. Para 2 credited radiation pressure to Einstein (Maxwell predicted it; measured on mirrors around 1900) and called solar sails "proposed" (IKAROS and LightSail 2 have flown). Para 4 said classical atoms collapse in "nanoseconds"; changed to about 10^-11 s. Writer flag 3 (Q0 and Q4 say "no matter how intense"): left as the standard linear-regime idealization.
+domains/physics/modern-physics/photon-model.md	how	4	0	ok
+domains/physics/modern-physics/photon-model.md	old:misconceptions+q:1+explainer	3	3	fixed	Writer flag 1 confirmed. The file taught the absorb-and-re-emit story of light in glass as the correct account, in Misconception 1, Q1 and Explainer para 3. Rewrote Misconception 1 as the misconception with the forward-scattering correction; reworded the Q1 stem so its key (false) stays right and rewrote its explanation; fixed Explainer para 3.
+domains/physics/modern-physics/photon-particle-properties.md	how	5	0	ok
+domains/physics/modern-physics/photon-particle-properties.md	mis	6	0	ok
+domains/physics/modern-physics/photon-particle-properties.md	old:explainer	1	1	fixed	Writer flag 3. "No matter how intense the light, if hf < phi, no electrons are emitted — ever" is false (multiphoton photoemission with intense pulsed lasers). Changed to "ordinary light ejects no electrons, however bright it is".
+domains/physics/modern-physics/planck-quantization-hypothesis.md	how	5	0	ok
+domains/physics/modern-physics/planck-quantization-hypothesis.md	mis	6	0	ok
+domains/physics/modern-physics/probability-amplitude-interpretation.md	how	4	0	ok
+domains/physics/modern-physics/probability-amplitude-interpretation.md	mis	6	0	ok
+domains/physics/modern-physics/probability-amplitude-interpretation.md	old:q:3+explainer	2	2	fixed	Writer flag 14. The Q3 answer key (no definite position before measurement) depends on interpretation; Bohmian mechanics gives the same predictions with definite positions. Added "standard (Copenhagen) interpretation" to the Q3 stem and explanation and to Explainer para 4.
+domains/physics/modern-physics/quantum-mechanics-postulates-core.md	how	4	0	ok	Writer flag 14 (Q1) considered and left: "really in one definite eigenstate, we just don't know which" describes a mixture, which differs from a superposition in every interpretation, and the explanation already says "standard (Copenhagen) reading".
+domains/physics/modern-physics/quantum-mechanics-postulates-core.md	mis	6	0	ok
+domains/physics/modern-physics/quantum-numbers-spherical-harmonics.md	how	4	0	ok
+domains/physics/modern-physics/quantum-numbers-spherical-harmonics.md	mis	6	0	ok	New bullet 3 (period 3 has 8 elements) is right. The old Q4 answer that conflicted with it was wrong and is fixed (see old line).
+domains/physics/modern-physics/quantum-numbers-spherical-harmonics.md	old:q:4:answer	1	1	fixed	Writer flag 4 confirmed. Q4 answer said shell capacities 2, 8, 18 "directly match the periods of the periodic table". Period lengths are 2, 8, 8, 18, 18, 32, 32; period 3 has 8 because 4s fills before 3d. Rewrote the last sentence to separate shell capacity from period length.
+domains/physics/modern-physics/quantum-operators-observables.md	how	5	0	ok	Writer flag 14 (Q4) considered and left: for general observables, "measurement does not reveal a pre-existing value" is supported by Kochen-Specker contextuality, not only by one interpretation.
+domains/physics/modern-physics/quantum-operators-observables.md	mis	6	0	ok
+domains/physics/modern-physics/quantum-superposition-states.md	how	4	0	ok
+domains/physics/modern-physics/quantum-superposition-states.md	mis	6	0	ok
+domains/physics/modern-physics/quantum-superposition-states.md	old:q:1+explainer	2	2	fixed	Writer flag 5 confirmed. "Equal superposition of z-up and z-down is exactly the S_x eigenstate" holds only for relative phase 0 or pi; option B and explanation now say an axis in the xy-plane (x when the phase is 0 or pi). "Superposition of eigenstates of every non-commuting observable" is false (non-commuting operators can share eigenvectors); changed to "most other observables" in Q1 and Explainer para 4.
+domains/physics/modern-physics/relativistic-doppler-shift.md	how	5	0	ok
+domains/physics/modern-physics/relativistic-doppler-shift.md	mis	6	0	ok
+domains/physics/modern-physics/relativistic-doppler-shift.md	old:explainer+q:3	4	4	fixed	Writer flag 6 confirmed. Para 2 said the approach factor is "always larger than the classical prediction"; it lies between f(1+beta) and f/(1-beta). Para 3 called it the cosmological redshift formula for distant galaxies; rewrote to say galaxy redshifts come mainly from cosmic expansion (GR). Para 4 said "fast-moving atomic clocks"; now Ives and Stilwell 1938, fast hydrogen-ion beam. Same galaxy error in Q3 explanation fixed.
+domains/physics/modern-physics/relativistic-momentum-definition.md	how	5	0	ok
+domains/physics/modern-physics/relativistic-momentum-definition.md	mis	6	0	ok
+domains/physics/modern-physics/relativistic-momentum-definition.md	old:q:0+q:2+q:3+explainer	4	4	fixed	Writer flag 7 confirmed. Q0 option C, Q0 explanation and Explainer para 3 said resistance to acceleration grows by gamma (about 7 at 0.99c); for a force along the motion F = gamma^3 m a (about 350). Q2 explanation "effective inertia gamma m" reworded. Not flagged by writer: Q3 explanation said "an infinite force applied for finite time delivers finite impulse" (false); stem changed to "large enough force for long enough time" and sentence to "any finite force for any finite time gives finite impulse".
+domains/physics/modern-physics/relativistic-velocity-addition.md	how	5	0	ok
+domains/physics/modern-physics/relativistic-velocity-addition.md	old:misconceptions	2	2	fixed	Not flagged by writer. Both old bullets labeled true statements as misconceptions (a third observer does see a 1.8c closing speed; the 1D formula does apply only along the motion). Rewrote as real misconceptions with corrections: each rocket measures the other at about 0.994c; transverse components use u'_y = u_y/[gamma(1 + u_x v/c^2)].
+domains/physics/modern-physics/schrodinger-eigenvalue-problem.md	how	4	0	ok
+domains/physics/modern-physics/schrodinger-eigenvalue-problem.md	mis	6	0	ok
+domains/physics/modern-physics/schrodinger-equation-time-dependent.md	how	4	0	ok
+domains/physics/modern-physics/schrodinger-equation-time-dependent.md	mis	6	1	fixed	Bullet 2: literally dropping i gives the backward (anti-)diffusion equation, whose solutions do not "spread". Changed to "a diffusion-type equation with real coefficients, whose solutions grow or decay instead of keeping the total probability fixed".
+domains/physics/modern-physics/schrodinger-equation-time-dependent.md	old:explainer	1	1	fixed	Writer flag 11 confirmed. Para 4 said a packet "will develop position spread dx >= hbar/(2dp) over time"; the bound holds at every instant. Now: a free packet eventually widens at about dp/m, and the bound holds throughout.
+domains/physics/modern-physics/simultaneity-different-reference-frames.md	how	4	0	ok
+domains/physics/modern-physics/simultaneity-different-reference-frames.md	mis	8	0	ok
+domains/physics/modern-physics/simultaneity-different-reference-frames.md	old:core+explainer	2	2	fixed	Writer flag 12 confirmed. Core Idea and Explainer para 1 said any simultaneous events lose simultaneity in a moving frame; added "at different places along the direction of motion" so they agree with new bullet 4.
+domains/physics/modern-physics/spacetime-diagrams.md	how	4	0	ok
+domains/physics/modern-physics/spacetime-diagrams.md	mis	6	0	ok
+domains/physics/modern-physics/spacetime-diagrams.md	old:explainer	1	1	fixed	Writer flag 16 confirmed. Para 2 listed "no object travels faster than light" as a postulate; now a consequence of relativity, not a separate postulate.
+domains/physics/modern-physics/spectral-lines-transitions-wavelength.md	how	5	0	ok
+domains/physics/modern-physics/spectral-lines-transitions-wavelength.md	mis	6	0	ok
+domains/physics/modern-physics/spectral-lines-transitions-wavelength.md	old:q:1:explanation	1	1	fixed	Writer flag 10 confirmed. "Balmer series (n = 1 -> n = 2 transitions)" changed to "transitions from n = 2 upward".
+domains/physics/modern-physics/spin-orbit-fine-structure.md	how	5	0	ok
+domains/physics/modern-physics/spin-orbit-fine-structure.md	mis	6	0	ok
+domains/physics/modern-physics/spin-orbit-fine-structure.md	old:explainer	3	3	fixed	Writer flag 13 confirmed. Para 1 "dominant mechanism": in hydrogen the kinetic-energy and Darwin terms are the same order; reworded. Para 4 wrote xi(r) where the hydrogen-like expectation value <xi> is meant; fixed. Not flagged: para 4 said spin-orbit "dominates the level structure" of cesium (Cs 6p splitting is about 5% of the 6s-6p gap); removed cesium, kept lead.
+domains/physics/modern-physics/spontaneous-radioactive-decay.md	how	4	0	ok
+domains/physics/modern-physics/spontaneous-radioactive-decay.md	mis	8	0	ok
+domains/physics/modern-physics/strong-nuclear-force.md	how	5	0	ok
+domains/physics/modern-physics/strong-nuclear-force.md	mis	6	0	ok
+domains/physics/modern-physics/time-dilation-clock-rates.md	how	4	0	ok	Left as is: Explainer para 2 says GPS needs the correction for "centimeter-level" accuracy; standard GPS is meter-level, but not certain enough to call wrong.
+domains/physics/modern-physics/time-dilation-clock-rates.md	mis	6	0	ok
+domains/physics/modern-physics/time-dilation-clock-rates.md	old:q:1	3	3	fixed	Writer flag 8 confirmed. 2.2 us is the muon's mean lifetime, not its half-life (about 1.5 us). Option A said 2.3 us is "within its half-life" (false). The explanation said "the muon survives"; about e^(-2.3/2.2), roughly 35%, survive. Replaced half-life with mean lifetime throughout Q1 and gave the survival fraction.
+domains/physics/modern-physics/time-dilation-proper-time.md	how	4	0	ok
+domains/physics/modern-physics/time-dilation-proper-time.md	mis	6	0	ok
+domains/physics/modern-physics/uncertainty-principle-derivation.md	how	5	0	ok
+domains/physics/modern-physics/uncertainty-principle-derivation.md	mis	6	0	ok
+domains/physics/modern-physics/uncertainty-relation-measurements.md	how	5	0	ok	Left as is: Q0, Q2 and Q4 call the uncertainty principle "ontological" as settled fact (interpretation-dependent, same issue as writer flag 14).
+domains/physics/modern-physics/uncertainty-relation-measurements.md	mis	6	0	ok
+domains/physics/modern-physics/uncertainty-relation-measurements.md	old:explainer	2	2	fixed	Writer flag 9 confirmed. Para 2 called the energy-time relation a Robertson inequality; time is a parameter, not an operator, so it is now described separately. Para 4 said no joint eigenstate of L_x and L_y exists; l = 0 states are joint eigenstates. Now: no complete set of joint eigenstates.
+domains/physics/modern-physics/wave-particle-duality-observations.md	how	4	0	ok
+domains/physics/modern-physics/wave-particle-duality-observations.md	mis	6	0	ok
+domains/physics/modern-physics/wavefunction-probability-density.md	mis	6	0	ok
+domains/physics/modern-physics/wavefunction-probability-density.md	old:q:0:explanation+explainer	2	2	fixed	Not flagged: the Q0 explanation said "|psi|^2 IS the complete description of the particle's state"; |psi|^2 drops the phase, so changed to psi. Writer flag 14: added "in the standard interpretation" to Explainer para 4.
+domains/physics/modern-physics/wavefunctions-boundary-conditions.md	mis	6	0	ok
+domains/physics/modern-physics/wavefunctions-boundary-conditions.md	old:core+q:4:answer	2	2	fixed	Core Idea said wavefunctions "must vanish (or approach zero)" at potential barriers, which conflicts with new bullet 1; now: vanish at infinite walls, decay inside finite barriers. Writer flag 15 confirmed: the Q4 answer credited normalizability with forcing psi = 0 at the walls; now the infinite potential plus continuity.

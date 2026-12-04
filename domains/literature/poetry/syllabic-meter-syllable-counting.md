@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Syllabic verse is organized by the total number of syllables per line, regardless of stress. Haiku (5-7-5) and other syllabic forms emphasize visual and aural balance rather than accentual patterning, making syllabic meter useful in translation and languages with less distinct stress.
 
+## How It's Best Learned
+Count the syllables in a few lines of English haiku and mark the stresses as well, to see the count hold while the number and place of stresses vary. Then write a short poem with a fixed syllable count per line and note each choice the count forces, such as whether to keep or drop a "the," or whether "flower" has one syllable or two.
+
+## Common Misconceptions
+- Syllabic verse should have a regular beat you can hear. (Syllabic meter counts syllables, not stresses, so in English it often has no felt beat; the count shapes the writing more than the sound.)
+- Iambic pentameter is syllabic verse because its lines have ten syllables. (Iambic pentameter controls both the syllable count and where the stresses fall; syllabic verse controls only the count.)
+- An English haiku must be exactly 5-7-5 syllables. (Many English haiku poets use fewer, partly because Japanese counts morae, sound units shorter than English syllables.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Syllabic verse is organized by the total number of syllables per line, regardles
   answer: false
   explanation: "Syllabic meter deliberately ignores stress — it counts total syllables regardless of which are stressed or unstressed. English is stress-timed: listeners hear stressed syllables as rhythmic beats. A line organized only by syllable count therefore does not produce a predictable stress pattern, and does not sound regularly metered to the ear. This is the fundamental distinction from accentual-syllabic meter (like iambic pentameter), where both syllable count and stress placement are controlled to produce a felt beat."
 
-- question: "The formal value of syllabic constraint in poetry lies partly in the compositional micro-decisions it forces — such as choosing between 'a' and 'the,' or deciding whether 'evening' counts as one or two syllables — even when readers cannot consciously detect the count."
+- question: "The formal value of syllabic constraint in poetry lies partly in the compositional micro-decisions it forces — such as deciding whether to keep or drop a 'the,' or whether 'evening' counts as two syllables or three — even when readers cannot consciously detect the count."
   type: true-false
   answer: true
   explanation: "This is the key insight about why poets choose syllabic meter even when it is inaudible to readers. Constraint is generative at the level of making: it forces decisions that would otherwise be arbitrary, shaping word choice, syntax, and compression. Haiku's 17-syllable limit is so tight that there is almost no room for abstraction or explanation — every syllable must carry weight. The poet works within the constraint even if the reader never registers the count."
@@ -62,7 +70,7 @@ Syllabic verse is organized by the total number of syllables per line, regardles
 
 From your study of meter and rhythm in poetry, you know that metrical systems organize the sound of verse by imposing pattern on time. English accentual-syllabic meter — the iambic pentameter of Shakespeare and Milton — creates that pattern through the interplay of stressed and unstressed syllables. **Syllabic meter** works differently: it counts only the total number of syllables in a line, ignoring whether they are stressed or unstressed. A syllabic poem in English can sound quite irregular to the ear, because syllable count alone, without stress patterning, does not produce a strongly felt beat.
 
-Why would a poet choose a system that the ear may not even consciously register? The answer lies in what syllabic constraint *does* even when it is inaudible. It forces the poet to make micro-decisions — whether to use "the" or "a," whether "flower" is one syllable or two, whether to restructure a line — that accentual-syllabic meter would also force, but in a different register. Syllabic constraint is a *discipline of compression*, not a source of audible music. It shapes the poem at the level of construction even when the reader does not hear it as a beat.
+Why would a poet choose a system that the ear may not even consciously register? The answer lies in what syllabic constraint *does* even when it is inaudible. It forces the poet to make micro-decisions — whether to keep or drop a "the," whether "flower" is one syllable or two, whether to restructure a line — that accentual-syllabic meter would also force, but in a different register. Syllabic constraint is a *discipline of compression*, not a source of audible music. It shapes the poem at the level of construction even when the reader does not hear it as a beat.
 
 The clearest illustration is the **haiku**, with its 5-7-5 syllable structure across three lines. The 17 syllables create an extremely tight container — there is almost no room for abstraction or explanation. Every syllable must carry weight. This formal economy generates the haiku's characteristic effect: two concrete images or observations, often juxtaposed, that create meaning through their unexpected relationship rather than through discursive argument. Matsuo Bashō's famous frog poem — "old pond / a frog jumps in / sound of water" — contains nothing but physical perception, yet creates a striking experience of stillness and sudden disruption. The syllabic count enforces a discipline that the imagist concentration makes possible.
 

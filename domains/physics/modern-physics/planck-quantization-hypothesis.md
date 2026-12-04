@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Planck proposed that electromagnetic energy is emitted and absorbed in discrete quanta, each of energy E = hf, where h is Planck's constant and f is frequency. This hypothesis resolved the ultraviolet catastrophe by eliminating the classical prediction of infinite energy density in blackbody radiation. Quantization fundamentally changed our understanding of light-matter interaction.
 
+## How It's Best Learned
+Compare the average energy of one oscillator in the two theories. Classically it is k_BT at every frequency; with Planck's rule it is hf/(e^(hf/k_BT) − 1). Evaluate the ratio of the two at hf/k_BT = 0.1, 1 and 10 (about 0.95, 0.58 and 0.0005) and sketch it. The steep drop at high frequency is the cutoff that removes the ultraviolet catastrophe.
+
+## Common Misconceptions
+- The ultraviolet catastrophe was something observed: hot objects were seen giving off enormous ultraviolet radiation. (It was a failure of the theory. The classical prediction grew without limit at high frequency, while measured spectra fell toward zero.)
+- Quantization removes the high-frequency modes from the cavity. (The modes are still there. They are rarely excited because one quantum hf is much larger than the typical thermal energy k_BT.)
+- Planck's constant h is the energy of the smallest quantum. (h has units of joule-seconds. The energy of one quantum is hf, so it depends on the frequency.)
+
 ## Questions
 
 ```yaml

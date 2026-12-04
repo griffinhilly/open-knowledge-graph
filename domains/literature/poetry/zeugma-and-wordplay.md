@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Zeugma uses a single word in two or more parts of a sentence in grammatically or semantically different ways, creating semantic wit and unexpected meaning. Wordplay and puns exploit multiple meanings, sound similarities, or linguistic ambiguities to create humor, irony, or layered significance.
 
+## How It's Best Learned
+Underline the shared word in each example, then rewrite the sentence with that word repeated for each object, as in "stain her honor, or stain her new brocade," and note how its sense shifts between the two uses. Writing a zeugma of your own, with one verb governing a feeling and a thing, shows how the choice of objects controls the wit.
+
+## Common Misconceptions
+- Zeugma is a grammar mistake. (Used on purpose, it is a figure of wit; the shared word works on each part in a different way, and that mismatch is the point.)
+- Zeugma works like metaphor, by comparing two things. (Zeugma makes one word serve two parts of a sentence, and the effect comes from that double duty rather than from a figurative comparison.)
+- Any verb with two objects makes a zeugma. ("She bought bread and milk" uses "bought" the same way for both; zeugma needs the word to shift in sense or fit between them.)
+- Puns are cheap jokes. (Strong puns keep both meanings active and important, as in Mercutio's "grave man.")
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ Zeugma uses a single word in two or more parts of a sentence in grammatically or
 - question: "Zeugma and puns work by reaching outward from a word to compare it to something else, the same way metaphor does."
   type: true-false
   answer: false
-  explanation: "This is the key contrast the topic establishes. Metaphor reaches *outward* — it creates meaning by drawing in an external comparison (X is like Y). Zeugma and puns reach *inward*, exploiting multiple meanings already latent within a single word. The wit comes not from comparison but from the word's own semantic instability — its capacity to carry incompatible meanings simultaneously depending on grammatical function or context."
+  explanation: "This is the key contrast the topic establishes. Metaphor reaches *outward* — it creates meaning by drawing in an external comparison (X is Y). Zeugma and puns reach *inward*, exploiting multiple meanings already latent within a single word. The wit comes not from comparison but from the word's own semantic instability — its capacity to carry incompatible meanings simultaneously depending on grammatical function or context."
 
 - question: "The wit of zeugma and wordplay is never merely decorative — it is an invitation to see the same thing two ways at once, revealing language's semantic instability."
   type: true-false
@@ -64,7 +73,7 @@ Zeugma uses a single word in two or more parts of a sentence in grammatically or
 
 ## Explainer
 
-You've studied figurative language as a way of making comparisons — metaphor says X is like Y, personification treats the non-human as human. Zeugma and wordplay are different in kind: they exploit the internal structure of language itself, the way a single word can carry multiple meanings depending on grammatical function or semantic context. Where metaphor reaches outward to create meaning through comparison, zeugma and wordplay reach inward, finding multiple meanings already latent within words.
+You've studied figurative language as a way of making comparisons — metaphor says X is Y, personification treats the non-human as human. Zeugma and wordplay are different in kind: they exploit the internal structure of language itself, the way a single word can carry multiple meanings depending on grammatical function or semantic context. Where metaphor reaches outward to create meaning through comparison, zeugma and wordplay reach inward, finding multiple meanings already latent within words.
 
 **Zeugma** occurs when one word (usually a verb) governs two objects in grammatically parallel but semantically incompatible ways. Pope's line "Or stain her honor, or her new brocade" is the classic example: "stain" works literally with "brocade" but figuratively — and far more gravely — with "honor." The joke is that the two objects are treated as grammatically equivalent when they are morally incommensurable. The comic or ironic force comes from the gap between the parallel syntax and the wildly different stakes. Zeugma is typically used to expose false equivalences, satirize characters who treat the trivial as weighty (or the weighty as trivial), or create a kind of intellectual double-take. The single verb forced to serve both is doing too much — and that overloading is exactly the point.
 

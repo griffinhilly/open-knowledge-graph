@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The iamb (unstressed-stressed) and trochee (stressed-unstressed) are the most common metrical feet in English. Iambic meter feels rising and forward-driving, suiting speech-like verse; trochaic meter feels falling and emphatic, suiting marching or incantatory effects.
 
+## How It's Best Learned
+Sort spoken words by stress: "today," "begin" and "the cat" are iambs; "garden," "tiger" and "double" are trochees. Then tap the beats of "Tyger, Tyger, burning bright" and of a line of Shakespeare's blank verse. Finally, add one unstressed syllable to the start of Blake's line ("O Tyger, Tyger, burning bright") and hear it turn from falling to rising.
+
+## Common Misconceptions
+- A trochee is an iamb backwards, so the two sound the same in a poem. (The direction of stress changes the feel: iambs rise toward the stress and sit close to speech, while trochees start on the stress and sound more emphatic or chant-like.)
+- A line that begins with a stressed syllable must be trochaic. (Iambic lines often open with a trochee as a substitution; the base meter is judged across many lines, not from the first foot.)
+- Trochaic verse is rare or unnatural in English. (It is less common than iambic but appears in chants, spells and songs, such as the witches' "Double, double toil and trouble.")
+
 ## Questions
 
 ```yaml

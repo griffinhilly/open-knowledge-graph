@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 A metrical foot is a repeating unit of stressed and unstressed syllables. The four primary feet in English are the iamb (unstressed-stressed), trochee (stressed-unstressed), dactyl (stressed-unstressed-unstressed), and anapest (unstressed-unstressed-stressed). Different feet create different rhythmic and emotional effects.
 
+## How It's Best Learned
+Mark stresses with / for stressed and x for unstressed syllables, and draw a bar between feet. Start with one clear line per foot: "Because I could not stop for Death" (iamb), "Double, double, toil and trouble" (trochee), "This is the forest primeval" (dactyl), "And the sound of a voice that is still" (anapest). Say each line aloud while tapping the stresses before you mark them.
+
+## Common Misconceptions
+- A foot is the same as a word. (Feet often cut across words: in "Because I could not stop for Death," the first foot is the one word "because," but the second joins "I" and "could.")
+- Every foot in a metered poem must match the base foot. (Poets substitute other feet for emphasis or variety; a trochee at the start of an iambic line is a common example.)
+- Meter decides where the stresses go, so you can place the beat wherever the pattern wants. (Natural word stress comes first; "today" is stressed on its second syllable in any meter, and scansion records how the real stresses fit the pattern.)
+- A line's syllable count tells you its meter. (Ten syllables could be iambic pentameter or something else; the meter depends on where the stresses fall.)
+
 ## Questions
 
 ```yaml

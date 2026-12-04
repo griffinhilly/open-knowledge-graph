@@ -33,6 +33,12 @@ At thermal equilibrium, the population of energy state i follows N_i/N_total ∝
 ## How It's Best Learned
 Calculate population distributions for simple systems (two-level atoms, harmonic oscillators, rotors) at various temperatures. Observe how distributions broaden and shift as temperature increases.
 
+## Common Misconceptions
+- If k_BT equals the energy gap, the two levels are equally populated. (At k_BT = ε the excited-to-ground ratio is e^(−1) ≈ 0.37, not 1.)
+- At high enough temperature, an excited state ends up holding more molecules than the ground state. (At thermal equilibrium a higher nondegenerate state always holds fewer molecules than a lower one; populations only approach equality as T grows very large.)
+- The Boltzmann factor gives the population of an energy level. (It gives the weight of one state; a level with degeneracy g holds g times as much, which is why rotational populations peak above J = 0.)
+- Populations depend on the absolute energies of the levels. (Only energy differences matter: N_j/N_i = e^(−(E_j − E_i)/k_BT) for nondegenerate states, so shifting every level by the same amount changes nothing.)
+
 ## Questions
 
 ```yaml
@@ -56,10 +62,10 @@ Calculate population distributions for simple systems (two-level atoms, harmonic
   answer: 1
   explanation: "Low intensity at room temperature means the absorbing state (excited vibrational level) has very low population — the Boltzmann factor e^(-E/k_BT) is small, meaning E ≫ k_BT. As temperature rises, k_BT approaches the level spacing and more molecules populate the excited state, increasing absorption intensity. Option A would predict high population (and high intensity) at room temperature. Heating does not create molecules (C), and energy spacings are fixed by molecular structure (D)."
 
-- question: "At very high temperatures, all energy levels in a multi-level system approach equal population."
+- question: "At very high temperatures, all individual quantum states in a multi-level system approach equal population."
   type: true-false
   answer: true
-  explanation: "As T → ∞, k_BT becomes arbitrarily large compared to any finite energy spacing. Every Boltzmann factor e^(-E_i/k_BT) approaches e^0 = 1 regardless of E_i, so all levels carry equal weight. This is the high-temperature limit where thermal energy completely overwhelms energy level differences, and the distribution becomes uniform."
+  explanation: "As T → ∞, k_BT becomes arbitrarily large compared to any finite energy spacing. Every Boltzmann factor e^(-E_i/k_BT) approaches e^0 = 1 regardless of E_i, so all states carry equal weight. This is the high-temperature limit where thermal energy completely overwhelms energy level differences, and the distribution becomes uniform."
 
 - question: "In a two-level system, raising the temperature generally increases the fraction of molecules in the ground state."
   type: true-false

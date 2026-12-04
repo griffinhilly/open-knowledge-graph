@@ -28,6 +28,11 @@ In multi-electron atoms, electron-electron repulsion cannot be ignored; electron
 ## How It's Best Learned
 Compare Hartree-Fock and experimental ionization energies to quantify correlation energy. Build configuration interaction wave functions by mixing excited configurations and observe energy lowering.
 
+## Common Misconceptions
+- Correlation raises the energy because it adds another interaction between electrons. (Correlation lowers the energy: electrons that avoid each other spend less time close together, so their average repulsion falls below the mean-field value.)
+- A big enough basis set will remove Hartree-Fock's correlation error. (Even in a complete basis, Hartree-Fock stays above the exact energy; the correlation energy is defined at that complete-basis limit.)
+- Hartree-Fock contains no electron correlation of any kind. (The antisymmetric Slater determinant already keeps same-spin electrons apart, the Fermi hole; the correlation energy is the Coulomb avoidance HF still misses, largest for opposite-spin pairs.)
+
 ## Questions
 
 ```yaml

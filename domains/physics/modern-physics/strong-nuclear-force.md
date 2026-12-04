@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The strong nuclear force holds protons and neutrons together in nuclei, overcoming electrostatic repulsion among protons. It is the strongest known force but acts only at extremely short range (~1 fm). The strong force is charge-independent (protons and neutrons feel it equally) and exhibits saturation: binding energy per nucleon saturates (~8.8 MeV) as nuclei grow, indicating each nucleon binds primarily to its neighbors rather than all other nucleons.
 
+## How It's Best Learned
+Start from data. Plot measured binding energy per nucleon against A, then sketch what a long-range attraction would give: every pair bound, total binding growing like A², and B/A rising steadily with A. The flat measured curve points to short range. Then count pairs: Coulomb repulsion acts between all Z(Z − 1)/2 proton pairs, while strong attraction acts mainly between neighbors, which is why heavy nuclei need extra neutrons.
+
+## Common Misconceptions
+- The strong force pulls every nucleon toward every other nucleon in the nucleus, like gravity. (Beyond about 2–3 fm it is negligible, so each nucleon interacts mainly with its nearest neighbors.)
+- The strong force is attractive at every distance. (At very short separations, below about 0.5 fm, the nucleon-nucleon force turns repulsive, which keeps nucleons from collapsing into each other.)
+- Neutrons are a special glue that works differently from protons. (Neutrons and protons feel nearly the same strong force. Extra neutrons help because they add strong attraction without adding Coulomb repulsion.)
+
 ## Questions
 
 ```yaml

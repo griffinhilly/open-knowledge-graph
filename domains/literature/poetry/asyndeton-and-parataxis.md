@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Asyndeton is the deliberate omission of conjunctions between coordinate elements, while parataxis places independent clauses side by side without connectives. In poetry, these syntactic techniques create compression, speed, and ambiguity about logical relationships, forcing readers to infer connections and creating rhythmic or emotional impact.
 
+## How It's Best Learned
+Take "I came, I saw, I conquered" and add the conjunctions back ("I came, and I saw, and I conquered"), then read both versions aloud and compare the pace. Next rewrite the paratactic pair "The light faded. She felt afraid." with "because," "after" and "while," and note how each connective fixes one relationship. The bare version keeps all of them open.
+
+## Common Misconceptions
+- Dropping conjunctions only saves space. (The missing connective changes the meaning: without "because" or "then," the reader has to infer how the parts relate, and that inference is part of the effect.)
+- Asyndeton slows a line by adding pauses. (Removing conjunctions removes syllables, so the rhythm usually speeds up; any slowing comes from the reader's work of connecting the parts.)
+- Parataxis means the clauses have nothing to do with each other. (The clauses are still related; parataxis leaves the relation unstated, so cause, sequence or contrast must be inferred.)
+- Asyndeton and parataxis are two names for one device. (They overlap: asyndeton is the omission of conjunctions between coordinate items, which can be single words, while parataxis is the placing of clauses side by side without subordination. "I came, I saw, I conquered" shows both.)
+
 ## Questions
 
 ```yaml

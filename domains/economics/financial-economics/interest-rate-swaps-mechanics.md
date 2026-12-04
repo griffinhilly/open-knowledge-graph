@@ -29,6 +29,12 @@ Interest rate swaps exchange fixed-rate payments for floating-rate payments, all
 ## How It's Best Learned
 Value a plain-vanilla IRS by calculating the present value of fixed legs and floating legs separately, then verify the valuation matches market quotes.
 
+## Common Misconceptions
+- Because the notional is never exchanged, a swap has no value after it starts. (As rates move, the present values of the fixed and floating legs diverge, giving one side a positive value and the other an equal negative value.)
+- The floating leg cannot be valued because its future payments are unknown. (Treated as a floating-rate bond, the leg is worth par right after a reset, and its payments can also be valued using forward rates from today's curve.)
+- A fixed-rate receiver gains when rates rise. (Rising rates raise the floating payments the receiver owes while its fixed receipts stay the same, so the swap loses value for that side.)
+- Valuing a swap as two bonds and as a set of FRAs gives different answers. (Both methods discount the same expected cash flows off the same curve, so done consistently they agree.)
+
 ## Questions
 
 ```yaml
@@ -76,6 +82,6 @@ Think of a plain-vanilla interest rate swap as **two bonds**: the fixed-rate pay
 
 At inception, the swap is priced at zero: the **swap rate** (the fixed rate) is set so the present value of the fixed leg exactly equals the present value of the floating leg. Neither party pays to enter the contract. After inception, as interest rates move, the two legs diverge in value. If rates rise after you locked in as the fixed-rate payer, you are paying a below-market fixed rate and receiving higher floating payments — the swap has become an asset for you. The current market value is simply the net present value of remaining cash flow differences, discounted at prevailing rates.
 
-The **uses** of swaps map directly onto this structure. A corporation that issued fixed-rate bonds but now expects rates to fall can enter a swap as fixed-rate receiver — effectively converting its fixed-rate liability into a floating one, without refinancing its debt. A bank that makes floating-rate loans but funds itself with fixed-rate deposits can swap in the opposite direction to match asset and liability durations. Neither party needs to touch the original instruments; the swap overlays a new cash flow profile surgically. This separation of the interest rate exposure from the underlying funding structure is what makes swaps so flexible and so central to modern balance sheet management.
+The **uses** of swaps map directly onto this structure. A corporation that issued fixed-rate bonds but now expects rates to fall can enter a swap as fixed-rate receiver — effectively converting its fixed-rate liability into a floating one, without refinancing its debt. A bank that makes fixed-rate loans but funds itself with floating-rate deposits can swap in the opposite direction, paying fixed and receiving floating, to match asset and liability durations. Neither party needs to touch the original instruments; the swap overlays a new cash flow profile surgically. This separation of the interest rate exposure from the underlying funding structure is what makes swaps so flexible and so central to modern balance sheet management.
 
 Valuation via **forward rates** is an equivalent alternative approach. Each future floating payment can be approximated by the forward rate for that period, extracted from the current yield curve. The swap can then be valued as a portfolio of **forward rate agreements (FRAs)**, each representing a single net cash exchange on a future date. The present value of all FRAs combined equals the swap's current value. This approach makes explicit that the swap's value depends on the entire shape of the yield curve from today to maturity — a modest parallel shift in rates affects every cash flow, while a twist (short rates rise, long rates fall) affects fixed and floating legs differently and can produce non-obvious valuation changes.

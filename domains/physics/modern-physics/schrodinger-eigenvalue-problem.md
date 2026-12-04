@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The time-independent Schrödinger equation Ĥφ = Eφ determines allowed energies (eigenvalues) and stationary states (eigenfunctions). Solutions exist only for discrete energy levels in bound systems. Each eigenstate φₙ has a definite energy Eₙ and does not change shape over time (up to a global phase factor e^(−iEₙt/ℏ)).
 
+## How It's Best Learned
+Use the shooting method in a spreadsheet or short program. For a finite square well, pick a trial energy, step the equation outward from the center, and watch ψ run off toward +∞ or −∞ far from the well. Adjust E until the tail flips sign; each flip brackets an allowed energy. This shows quantization arising from the requirement that ψ stay finite.
+
+## Common Misconceptions
+- "Stationary state" means the particle is at rest. (The probability density is constant in time, but the particle still has kinetic energy. In a box, the ground-state energy is above zero.)
+- Any superposition of stationary states is itself stationary. (Components with different energies pick up phases at different rates, so the probability density of the superposition changes in time.)
+- Every Hamiltonian has a purely discrete set of energies. (Bound states have discrete energies, but unbound states, such as a free particle or an electron above the ionization energy, form a continuous spectrum.)
+
 ## Questions
 
 ```yaml

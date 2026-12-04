@@ -1,0 +1,20 @@
+domains/literature/poetry/tanka-form.md	mis	6	0	ok	section order (How/Misconceptions after Explainer) left for the commit-time script
+domains/literature/poetry/tanka-form.md	old:q:2:answer	0	0	ok	noted only: writer flag, haiku "developed from the upper verse of the tanka" skips the hokku/renga step (the Explainer mentions renga); a simplification, not certain enough to call false; left
+domains/literature/poetry/tercet-triplet-three-line-form.md	how	3	0	ok
+domains/literature/poetry/tercet-triplet-three-line-form.md	mis	6	0	ok
+domains/literature/poetry/tercet-triplet-three-line-form.md	old:ex	1	1	fixed	writer flag: AAA triplet "appears in terza rima only briefly per stanza"; terza rima tercets rhyme ABA and never AAA. Rewrote the sentence.
+domains/literature/poetry/terza-rima.md	how	3	0	ok
+domains/literature/poetry/terza-rima.md	mis	6	0	ok
+domains/literature/poetry/zeugma-and-wordplay.md	how	2	0	ok
+domains/literature/poetry/zeugma-and-wordplay.md	mis	8	1	fixed	bullet 2 correction "no comparison is involved" was an overstated absolute (zeugma's yoking does set its objects side by side, as the Pope example shows) -> "rather than from a figurative comparison"
+domains/literature/poetry/zeugma-and-wordplay.md	old:ex	1	1	fixed	writer flag: "metaphor says X is like Y" (simile form) -> "X is Y"
+domains/literature/poetry/zeugma-and-wordplay.md	old:q:2:explanation	1	1	fixed	"(X is like Y)" -> "(X is Y)"
+domains/literature/poetry/zeugma-semantic-yoking.md	mis	6	0	ok
+domains/literature/poetry/zeugma-semantic-yoking.md	old:how	1	1	fixed	writer flag: "lost her heart and diamond necklace" was a paraphrase in quotation marks; Pope's line is "Or lose her heart, or necklace, at a ball" -> quoted "lose her heart, or necklace, at a ball"
+domains/literature/poetry/zeugma-semantic-yoking.md	old:q:0:question	1	1	fixed	writer flag: Belinda "stained her honor" misquotes and misreports Pope; the line is "Or stain her honour, or her new brocade", one of the disasters that might befall her -> "imagines that Belinda might 'stain her honor, or her new brocade'"
+domains/literature/poetry/zeugma-semantic-yoking.md	old:q:0:explanation	1	1	fixed	said Pope's line is not two-sense zeugma while calling "stain" literal for one object and figurative for the other (self-contradiction; the line is the stock example of one word in two senses). Replaced the Option C sentence with a certain one: C names the mechanism, not the critical effect. Also "Stained" -> "Stain".
+domains/literature/poetry/zeugma-semantic-yoking.md	old:q:1:explanation	1	1	fixed	removed "(syllepsis)" label from the same-sense type; syllepsis standardly names one word used in two senses
+domains/literature/poetry/zeugma-semantic-yoking.md	old:q:2:explanation	1	1	fixed	quote "stained her honor" -> "stain her honor"
+domains/literature/poetry/zeugma-semantic-yoking.md	old:q:3:explanation	1	1	fixed	removed "(syllepsis)" label from the same-sense type
+domains/literature/poetry/zeugma-semantic-yoking.md	old:ex	2	2	fixed	quote "stained her honor" -> "might 'stain her honor'"; removed "(sometimes called syllepsis)" from the same-sense type
+domains/literature/poetry/zeugma-semantic-yoking.md	old:ex	0	0	ok	noted only: the file's syntactic/semantic split is non-standard and its Core Idea defines "syntactic" differently from the Explainer; reworking the taxonomy is beyond a minimal fix. Writer flag on near-duplicate with zeugma-and-wordplay also stands (not acted on).

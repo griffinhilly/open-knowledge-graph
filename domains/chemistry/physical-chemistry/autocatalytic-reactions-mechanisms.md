@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Autocatalytic reactions are accelerated by their own products, creating sigmoidal rate curves and often complex dynamics. Classic examples include the BZ reaction and the iodine-clock reaction. Autocatalysis can produce oscillations, traveling waves, and chaos—nonlinear phenomena absent in simple reactions. These reactions are important in oscillatory biochemical cycles, combustion, and understanding complex chemical behavior.
 
+## How It's Best Learned
+Integrate A + B → 2B step by step in a spreadsheet. Start with [A] = 1.0, [B] = 0.01, k = 1 and a time step of 0.1, and update both concentrations from rate = k[A][B] at each step. Plot [B] against time to see the S-curve, and check that the rate peaks where [A] = [B]. Then raise the starting [B] and watch the slow start shrink.
+
+## Common Misconceptions
+- Adding product to a reaction mixture slows the reaction. (In autocatalysis the product drives its own formation, so adding it early speeds the reaction up.)
+- Any reaction that speeds up over time is autocatalytic. (Acceleration can also come from self-heating in an exothermic reaction or from an intermediate building up; autocatalysis means a product takes part in making more of itself.)
+- Autocatalysis alone makes a reaction oscillate. (A + B → 2B by itself gives one S-shaped rise; oscillation needs autocatalysis coupled to inhibition or delayed feedback, and in a closed system the oscillations die out as it approaches equilibrium.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Autocatalytic reactions are accelerated by their own products, creating sigmoida
     - "The reaction rate is constant throughout, whereas first-order rate changes smoothly"
     - "The reaction slows monotonically as A is consumed, just faster than first-order decay"
   answer: 1
-  explanation: "A first-order reaction shows exponential decay — the rate starts highest and falls continuously as reactant is consumed. An autocatalytic reaction produces a sigmoidal profile: the rate is initially slow (because [B] is low), then accelerates rapidly as B accumulates (positive feedback), then slows as A is nearly depleted. This S-shaped curve is the kinetic signature of autocatalysis and is absent in all linear (non-autocatalytic) reaction systems."
+  explanation: "A first-order reaction shows exponential decay — the rate starts highest and falls continuously as reactant is consumed. An autocatalytic reaction produces a sigmoidal profile: the rate is initially slow (because [B] is low), then accelerates rapidly as B accumulates (positive feedback), then slows as A is nearly depleted. This S-shaped curve is the kinetic signature of autocatalysis and never appears in the reactant curve of a simple first-order decay."
 
 - question: "In autocatalytic reactions, the reaction rate is highest at the very beginning when the reactant concentration is at its maximum."
   type: true-false
@@ -57,7 +65,7 @@ Autocatalytic reactions are accelerated by their own products, creating sigmoida
 
 - question: "Why does the nonlinear rate law in autocatalytic reactions (e.g., rate = k[A][B]) produce qualitatively different behavior from the linear rate laws of conventional reactions?"
   type: short-answer
-  answer: "In a conventional first-order reaction, the rate depends only on reactant concentration, which falls monotonically as the reaction proceeds — the system has no memory of its own products and simply runs down to equilibrium. In autocatalysis, the rate depends on the product of reactant and product concentrations. Since the product is being created by the reaction, the system feeds back on itself: production of B accelerates the production of more B. This positive feedback means small perturbations are amplified rather than dampened, enabling behaviors — sigmoidal kinetics, bistability, oscillations, and chaos — that are impossible in systems governed by linear differential equations."
+  answer: "In a conventional first-order reaction, the rate depends only on reactant concentration, which falls monotonically as the reaction proceeds — the system has no memory of its own products and simply runs down to equilibrium. In autocatalysis, the rate depends on the product of reactant and product concentrations. Since the product is being created by the reaction, the system feeds back on itself: production of B accelerates the production of more B. This positive feedback means small perturbations are amplified rather than dampened, enabling behaviors — bistability, sustained oscillations, and chaos — that are impossible in systems governed by linear differential equations."
   explanation: "The mathematical core is that rate = k[A][B] gives a nonlinear ODE in which the solution depends on the product of two changing quantities. This nonlinearity opens the door to multiple steady states and limit cycles, which are the mathematical underpinnings of oscillatory and chaotic behavior. Linear ODEs, by contrast, have only one stable solution (equilibrium) per set of conditions."
 ```
 

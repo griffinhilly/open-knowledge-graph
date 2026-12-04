@@ -24,6 +24,12 @@ Proper valuation requires understanding balance sheet items, income statement qu
 ## How It's Best Learned
 Analyze income statements and balance sheets to compute operating margins, asset turnover, and return on equity. Reconcile net income to operating cash flow to assess earnings quality.
 
+## Common Misconceptions
+- Net income is the cash the company made in the period. (Accrual accounting records revenue when earned and expenses when incurred, so net income and operating cash flow can differ widely; the cash flow statement reconciles them.)
+- One-time gains and charges belong in the base for projecting future earnings. (They distort a single year, so analysts usually strip them out to get normalized earnings, while checking that "one-time" charges do not recur year after year.)
+- Fast-growing receivables are a sign of strong sales. (Receivables growing much faster than revenue can mean sales are booked before cash is collected, which lowers earnings quality.)
+- Capitalizing a cost instead of expensing it reduces the cash the firm spends. (It changes when the cost hits reported profit, through later depreciation or amortization, but the cash paid is the same.)
+
 ## Questions
 
 ```yaml

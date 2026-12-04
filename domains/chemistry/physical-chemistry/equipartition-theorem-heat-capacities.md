@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The equipartition theorem states that each quadratic degree of freedom (translational, rotational, vibrational) contributes ½kT to average energy, hence ½R to molar heat capacity. This classical result explains why C_V ≈ (5/2)R for diatomic gases at room temperature (3 translational + 2 rotational). Vibrational degrees of freedom only activate at high T when kT approaches vibrational quantization energy.
 
+## How It's Best Learned
+Count quadratic terms before using any formula. For linear CO₂, list 3 translations, 2 rotations and 4 vibrations, which give a classical C_V of (13/2)R. Compare that with the measured room-temperature value of about (7/2)R. Then ask which modes are frozen out and which, like the low-frequency bend, are partly active.
+
+## Common Misconceptions
+- Each vibrational mode adds ½R to the heat capacity. (A vibration has a kinetic and a potential quadratic term, so a fully active mode adds R; at room temperature many modes add much less because they are frozen out.)
+- Equipartition holds at every temperature. (It is a classical high-temperature limit; a mode follows it only when kT is large compared with that mode's energy spacing.)
+- A linear molecule has three rotational degrees of freedom. (Rotation about the molecular axis has a negligible moment of inertia and widely spaced levels, so linear molecules have two active rotations; nonlinear molecules have three.)
+
 ## Questions
 
 ```yaml

@@ -20,7 +20,15 @@ status: validated
 # Hartree-Fock Method and Self-Consistent Field Theory
 
 ## Core Idea
-The Hartree-Fock (HF) method treats each electron as moving in the average potential of all other electrons, avoiding explicit electron-electron repulsion calculations. The self-consistent field procedure iteratively refines orbital shapes until convergence. Although HF neglects electron correlation (causes ~1% error in molecular energies), it provides remarkably good geometries, vibrational frequencies, and properties. HF forms the basis for post-HF correlation methods.
+The Hartree-Fock (HF) method treats each electron as moving in the average potential of all other electrons, replacing instantaneous electron-electron repulsion with an averaged repulsion. The self-consistent field procedure iteratively refines orbital shapes until convergence. Although HF neglects electron correlation (causes ~1% error in molecular energies), it provides remarkably good geometries, vibrational frequencies, and properties. HF forms the basis for post-HF correlation methods.
+
+## How It's Best Learned
+Trace the SCF loop in a program's iteration output for a small molecule such as H₂O: initial guess, Fock matrix build, diagonalization, new density, and the energy and density changes each cycle until both fall below a threshold. Then compute the HF energy of H₂ in a series of larger basis sets and watch it level off at the HF limit, still above the exact energy.
+
+## Common Misconceptions
+- Hartree-Fock leaves out electron-electron repulsion. (HF includes repulsion through the Coulomb and exchange operators; what it misses is the instantaneous correlation of electron positions.)
+- A converged SCF calculation gives the true ground state. (Convergence means the orbitals are self-consistent within one determinant; the energy still lies above the exact value, and the SCF can even settle on an excited or symmetry-broken solution.)
+- The total energy is the sum of the orbital energies. (Each orbital energy includes the electron's repulsion with all the others, so summing them counts every electron-electron repulsion twice; the HF total energy corrects for this.)
 
 ## Questions
 
@@ -63,7 +71,7 @@ The Hartree-Fock (HF) method treats each electron as moving in the average poten
 
 ## Explainer
 
-The fundamental challenge of quantum chemistry is that electrons repel each other, and every electron's behavior depends on what all the others are doing simultaneously. For a molecule with N electrons, you would need to solve a 3N-dimensional Schrödinger equation where every electron's motion is coupled to every other's — a problem that is mathematically intractable for anything beyond hydrogen. The **Hartree-Fock method** cuts through this by making a powerful simplifying assumption: each electron moves independently in the average field created by all the other electrons, rather than responding to their instantaneous positions. This replaces the impossible N-body problem with N tractable one-electron problems.
+The fundamental challenge of quantum chemistry is that electrons repel each other, and every electron's behavior depends on what all the others are doing simultaneously. For a molecule with N electrons, you would need to solve a 3N-dimensional Schrödinger equation where every electron's motion is coupled to every other's — a problem that has no exact analytic solution for anything beyond one-electron systems such as hydrogen. The **Hartree-Fock method** cuts through this by making a powerful simplifying assumption: each electron moves independently in the average field created by all the other electrons, rather than responding to their instantaneous positions. This replaces the impossible N-body problem with N tractable one-electron problems.
 
 From the variational principle — your prerequisite — you know that any trial wavefunction gives an energy that is an upper bound to the true ground-state energy, and the best wavefunction within your chosen form is the one that minimizes the energy. In Hartree-Fock, the trial wavefunction takes the form of a **Slater determinant**: an antisymmetrized product of one-electron functions called molecular orbitals. The antisymmetry ensures that the Pauli exclusion principle is automatically satisfied. Each molecular orbital is expanded in a set of known functions (a **basis set**), and the task becomes finding the orbital coefficients that minimize the total energy.
 

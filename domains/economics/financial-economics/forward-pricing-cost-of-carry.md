@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Forward prices equal the spot price plus the cost of carry (financing, storage, convenience yield). The forward premium or discount reflects interest rates, dividends (equities), or commodity storage costs. Pricing deviations create cash-and-carry or reverse cash-and-carry arbitrage opportunities.
 
+## How It's Best Learned
+Build the replication before using the formula. Borrow $100 at 5% for one year and buy a stock that pays no dividend: at year-end you own the share and owe $105. So a forward priced above $105 lets you sell forward and lock in a riskless profit, and one below $105 invites the reverse trade. Then add a known dividend and redo the bookkeeping.
+
+## Common Misconceptions
+- The forward price is the market's forecast of the future spot price. (It is set by the cost of carrying the asset to delivery; for a stock with no dividends it equals spot compounded at the risk-free rate, whatever traders expect.)
+- A forward on a risky stock needs a risk premium added to its price. (The risk is already reflected in today's spot price; the forward price adds the net cost of carry and no separate risk premium.)
+- Dividends raise the forward price because the asset is worth more. (The forward buyer does not receive dividends paid before delivery, so known dividends lower the forward price.)
+- Forward prices are above spot prices. (A high convenience yield or a high dividend yield can push the forward below spot; for commodities this is called backwardation.)
+
 ## Questions
 
 ```yaml
@@ -41,10 +50,10 @@ Forward prices equal the spot price plus the cost of carry (financing, storage, 
   options:
     - "Forward > spot by 10%, because only the financing rate matters for commodities"
     - "Forward < spot, because the convenience yield ($5) exceeds storage costs ($2) plus financing (~$5), making backwardation likely"
-    - "Forward > spot by exactly $7, because storage and financing add while convenience yield subtracts"
+    - "Forward > spot by about $2, because financing (~$5) and storage ($2) add while the convenience yield ($5) subtracts"
     - "Forward equals spot — carrying costs always cancel convenience yield in equilibrium"
-  answer: 1
-  explanation: "Net carry cost = r × S + storage − convenience yield ≈ $5 + $2 − $5 = $2. The convenience yield of $5 exceeds storage costs of $2, which when combined with the financing of ~$5 produces a net positive carry. Actually: F = (S₀ + storage − convenience yield) × e^(rT) ≈ ($50 + $2 − $5) × 1.105 ≈ $51.68. This is close to spot but above it. However, the point is that high convenience yield (during supply shortages) can push F below S₀ (backwardation). Option B captures the key insight that convenience yield acts as a drag on the forward price, which can dominate."
+  answer: 2
+  explanation: "Net carry = financing (10% × $50 = $5) + storage ($2) − convenience yield ($5) = $2, so F ≈ $52, about $2 above spot. Option A ignores storage and the convenience yield. Option B gets the arithmetic wrong: the convenience yield ($5) is smaller than storage plus financing ($7), so this market is not in backwardation. Backwardation needs a convenience yield larger than financing and storage combined, as can happen during supply shortages. Option D is wrong because nothing forces the three terms to cancel."
 
 - question: "According to the cost-of-carry model, the forward price on a non-dividend-paying stock equals the current spot price compounded at the risk-free interest rate."
   type: true-false

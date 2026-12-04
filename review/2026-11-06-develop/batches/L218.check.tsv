@@ -1,0 +1,90 @@
+domains/economics/financial-economics/enterprise-value-calculation.md	how	2	0	ok	worked example verified: 8x*50=400; 400-120+20=300; /30M=$10
+domains/economics/financial-economics/enterprise-value-calculation.md	mis	8	0	ok
+domains/economics/financial-economics/enterprise-value-calculation.md	old:q:0:explanation	1	1	fixed	writer flag 19: "raises its P/E (same business value, lower earnings denominator)" ignores that levered equity value is also lower; leverage can raise or lower P/E
+domains/economics/financial-economics/enterprise-value-calculation.md	old:ex	1	1	fixed	same error in Explainer ("making its P/E higher"); now says P/E can sit above or below
+domains/economics/financial-economics/equity-risk-premium.md	mis	8	0	ok
+domains/economics/financial-economics/equity-valuation-multiples.md	how	3	0	ok
+domains/economics/financial-economics/equity-valuation-multiples.md	mis	8	0	ok
+domains/economics/financial-economics/equity-valuation-multiples.md	old:q:1:explanation	1	1	fixed	writer flag 19: "inflating P/E" for levered firm; equity value also falls, so direction is not fixed
+domains/economics/financial-economics/expected-shortfall-tail-risk.md	mis	8	0	ok
+domains/economics/financial-economics/expected-shortfall-tail-risk.md	old:q:0:question	1	1	fixed	writer flag 11: max loss alone does not determine ES, so option 3 was also defensible; stem now gives tail losses spread evenly to $12M vs $200M so the key is unambiguous
+domains/economics/financial-economics/expected-shortfall-tail-risk.md	old:ex	1	1	fixed	writer flag 11: formula used alpha as tail probability right after "alpha confidence level"; added "alpha = 0.01 is the tail probability"
+domains/economics/financial-economics/factor-models-multifactor-pricing.md	mis	8	0	ok
+domains/economics/financial-economics/factor-models-multifactor-pricing.md	old:ex	1	1	fixed	writer flag 12: 90%/70% are R-squared for diversified portfolio returns, not "cross-sectional return variation"
+domains/economics/financial-economics/factor-models-multifactor-pricing.md	old:q:2:explanation	1	1	fixed	same 90%/70% misattribution; statement and key (true) left as is
+domains/economics/financial-economics/factor-models-multifactor-pricing.md	old:q:3:explanation	1	0	noted	writer flag 12: key (false) is right but the explanation argues from historical averages, not the CAPM null (zero alpha, nonzero beta-implied return); muddled, not false; not edited
+domains/economics/financial-economics/financial-analysis-valuation-fundamentals.md	mis	8	0	ok
+domains/economics/financial-economics/financial-ratio-framework.md	mis	8	1	fixed	bullet 1: "ROE also rises with debt" overstated; leverage raises ROE only when return on assets beats the after-tax cost of debt; changed to "can also rise"
+domains/economics/financial-economics/financial-ratio-framework.md	old:ex	1	1	fixed	writer flag 25: ROA with net income (after interest) does not abstract from financing
+domains/economics/financial-economics/financial-system-interconnectedness.md	how	3	0	ok
+domains/economics/financial-economics/financial-system-interconnectedness.md	mis	8	0	ok
+domains/economics/financial-economics/floating-rate-bonds.md	how	3	0	ok	verified: 5/1.05+5/1.05^2+105/1.05^3 = 100.00; same at 6% = 100.00
+domains/economics/financial-economics/floating-rate-bonds.md	mis	6	0	ok	3 bullets
+domains/economics/financial-economics/floating-rate-bonds.md	old:ex	1	1	fixed	writer flag 18: banks that borrow short do not "issue floaters to match their liability structure"; banks with fast-repricing deposits buy floaters
+domains/economics/financial-economics/floating-rate-bonds.md	old:core	1	1	fixed	writer flag 18: Core Idea named LIBOR (discontinued 2023) as the benchmark; now "SOFR (formerly LIBOR)"
+domains/economics/financial-economics/forward-pricing-cost-of-carry.md	how	3	0	ok	annual compounding: $100 at 5% -> $105
+domains/economics/financial-economics/forward-pricing-cost-of-carry.md	mis	8	0	ok
+domains/economics/financial-economics/forward-pricing-cost-of-carry.md	old:q:1	1	1	fixed	writer flag 10: no correct option (F = 50+5+2-5 = 52 > spot; keyed option claimed 5 > 7; option C said +$7); option C rewritten to "about $2" and keyed; explanation rewritten (old one had drafting chatter "Actually:")
+domains/economics/financial-economics/futures-and-forward-contracts.md	how	3	0	ok
+domains/economics/financial-economics/futures-and-forward-contracts.md	mis	8	0	ok
+domains/economics/financial-economics/futures-and-forward-contracts.md	old:q:1:explanation	1	1	fixed	writer flag 24: daily settlement "eliminates" counterparty risk overstated; now "greatly reduce"
+domains/economics/financial-economics/futures-and-forward-contracts.md	old:ex	1	1	fixed	same overstatement ("eliminating"); now "largely removing"
+domains/economics/financial-economics/growth-vs-value-investing.md	how	3	0	ok	verified: g=6% 50D->33.3D (-33.3%); g=2% 16.67D->14.29D (-14.3%)
+domains/economics/financial-economics/growth-vs-value-investing.md	mis	8	0	ok
+domains/economics/financial-economics/growth-vs-value-investing.md	old:q:2:question	1	1	fixed	writer flag 13: "has been interpreted as evidence of market inefficiency" is literally true (behavioral reading) yet keyed false; statement now "is settled evidence of", which matches the key and explanation
+domains/economics/financial-economics/growth-vs-value-investing.md	old:q:3	1	1	fixed	writer flag 13: "predictable logic" / "can anticipate style rotations" / "confirmed" overclaim; softened
+domains/economics/financial-economics/growth-vs-value-investing.md	old:ex	1	1	fixed	writer flag 13: "exactly as theory predicts" overclaim; now "as the duration argument predicts"
+domains/economics/financial-economics/hedging-with-derivatives.md	how	3	0	ok	assumes futures converge to spot; $3.00-$0.50 gain and $2.00+$0.50 loss both net $2.50
+domains/economics/financial-economics/hedging-with-derivatives.md	mis	8	0	ok
+domains/economics/financial-economics/interest-rate-risk-management.md	how	3	0	ok
+domains/economics/financial-economics/interest-rate-risk-management.md	mis	8	0	ok
+domains/economics/financial-economics/interest-rate-risk-management.md	old:ex	1	1	fixed	writer flag 1: "zero-coupon bonds and bullet maturities maximize [convexity]" wrong at equal duration; barbell has more, zero least
+domains/economics/financial-economics/interest-rate-risk-management.md	old:core	1	1	fixed	writer flag 2: butterfly trades target curvature, not slope
+domains/economics/financial-economics/interest-rate-swap-contracts.md	how	3	0	ok	SOFR+1% loan + pay 3% fixed/receive SOFR = 4% fixed
+domains/economics/financial-economics/interest-rate-swap-contracts.md	mis	8	0	ok
+domains/economics/financial-economics/interest-rate-swaps-mechanics.md	mis	8	0	ok
+domains/economics/financial-economics/interest-rate-swaps-mechanics.md	old:ex	1	1	fixed	writer flag 17: floating-loan/fixed-deposit bank would receive fixed, same direction as the corporation, not "opposite"; bank example flipped to fixed loans/floating deposits (pays fixed)
+domains/economics/financial-economics/leverage-and-margin-trading.md	how	3	0	ok	verified: 4:1 $40k on $30k loan, -25% -> equity 0; 2:1 call at 10000/0.75 = $13,333
+domains/economics/financial-economics/leverage-and-margin-trading.md	mis	8	0	ok
+domains/economics/financial-economics/margin-requirements-and-lending.md	how	3	0	ok	verified: V = L/(1-m) = 5000/0.75 = $6,667
+domains/economics/financial-economics/margin-requirements-and-lending.md	mis	8	0	ok
+domains/economics/financial-economics/margin-requirements-and-lending.md	old:q:4:explanation	1	1	fixed	writer flag 16: higher margin requirements mean larger, not smaller, equity-to-debt ratios
+domains/economics/financial-economics/market-efficiency-weak-form.md	how	2	0	ok
+domains/economics/financial-economics/market-efficiency-weak-form.md	mis	8	0	ok
+domains/economics/financial-economics/market-efficiency-weak-form.md	old:core	1	0	noted	writer flag 22: Core Idea "Most evidence supports semi-strong" vs Explainer "weak-form is the baseline most evidence supports"; tension and contested, but neither clearly false; not edited
+domains/economics/financial-economics/market-maker-economics.md	how	3	0	ok	verified Glosten-Milgrom: mu=0.3 P(110|buy)=0.65 -> 103/97; mu=0.6 P=0.8 -> 106/94
+domains/economics/financial-economics/market-maker-economics.md	mis	8	0	ok
+domains/economics/financial-economics/market-maker-economics.md	old:ex	1	1	fixed	writer flag 3: lowering both quotes attracts buyers and discourages sellers (text had it reversed)
+domains/economics/financial-economics/market-maker-economics.md	old:q:4:explanation	1	1	fixed	writer flag 4: "spread equals twice the expected loss per unit traded with an informed counterparty" is not a Glosten-Milgrom result (mu=0.3 example: spread 6, loss per informed trade 7); replaced with ask=E[V|buy], bid=E[V|sell]
+domains/economics/financial-economics/market-microstructure-fundamentals.md	how	3	0	ok
+domains/economics/financial-economics/market-microstructure-fundamentals.md	mis	8	0	ok
+domains/economics/financial-economics/market-microstructure-fundamentals.md	old:q:0	1	0	noted	writer flag 23: "primarily" adverse selection is contestable (volume and volatility options also standard drivers); not edited
+domains/economics/financial-economics/merger-arbitrage-valuation.md	how	2	0	ok
+domains/economics/financial-economics/merger-arbitrage-valuation.md	mis	8	0	ok
+domains/economics/financial-economics/merger-arbitrage-valuation.md	old:ex	1	1	fixed	writer flag 15: "positively-skewed loss risk" contradicts Q1; merger arb is negatively skewed
+domains/economics/financial-economics/merger-arbitrage-valuation.md	old:q:2:explanation	1	1	fixed	writer flag 15: "The spread is precisely this" ignores time value and risk premium; now "Ignoring time value and risk premia"
+domains/economics/financial-economics/optimal-hedge-ratio-calculation.md	how	4	0	ok	verified: h*=0.5; var 100-128+64=36; h=1 100-256+256=100
+domains/economics/financial-economics/optimal-hedge-ratio-calculation.md	mis	8	0	ok
+domains/economics/financial-economics/optimal-hedge-ratio-calculation.md	old:q:2:question	1	1	fixed	writer flag 14: "eliminate most" keyed false, but rho=0.9 removes 81% (most); statement now "all", matching the explanation
+domains/economics/financial-economics/optimal-hedge-ratio-calculation.md	old:q:3:explanation	1	1	fixed	writer flag 14: one-for-one exceeds unhedged variance only when h* < 0.5 (Q0 numbers: 112 vs 144); fixed
+domains/economics/financial-economics/option-greeks-and-sensitivity.md	how	2	0	ok
+domains/economics/financial-economics/option-greeks-and-sensitivity.md	mis	8	0	ok
+domains/economics/financial-economics/option-greeks-and-sensitivity.md	old:ex	1	1	fixed	writer flag 9: theta written as dC/dT (positive, T = time to expiry) then called negative; now -dC/dT; "complete first-order description" listed gamma (second order); now "working description"
+domains/economics/financial-economics/option-greeks-and-sensitivity.md	old:q:3:explanation	1	1	fixed	writer flag 9: "always in opposition" false (deep ITM European puts can have positive theta); now "usually"
+domains/economics/financial-economics/option-greeks-delta-gamma-vega-theta.md	mis	8	0	ok
+domains/economics/financial-economics/option-greeks-delta-gamma-vega-theta.md	old:q:0:explanation	1	1	fixed	writer flag 7: long-call hedger must sell (not buy) more shares after a rise, and is long (not short) gamma
+domains/economics/financial-economics/option-intrinsic-and-time-value.md	mis	8	0	ok
+domains/economics/financial-economics/option-intrinsic-and-time-value.md	old:core	1	1	fixed	writer flag 5: intrinsic value is never negative for any call or put; removed "can be negative for an option to sell"
+domains/economics/financial-economics/option-intrinsic-and-time-value.md	old:how	1	1	fixed	writer flag 6: dollar time decay accelerates most for at-the-money options (sibling file agrees), not out-of-the-money
+domains/economics/financial-economics/option-intrinsic-and-time-value.md	old:ex	1	1	fixed	writer flag 6: same; now ATM loses most dollars per day, OTM loses nearly all of what is left
+domains/economics/financial-economics/option-trading-strategies.md	how	3	0	ok	verified: 50/55 bull call cost 2.50, max gain 2.50, break-even 52.50
+domains/economics/financial-economics/option-trading-strategies.md	mis	8	0	ok
+domains/economics/financial-economics/option-trading-strategies.md	old:q:4:explanation	1	1	fixed	writer flag 26: stock downside is bounded at zero, not unlimited
+domains/economics/financial-economics/options-greeks-trading-applications.md	mis	8	0	ok
+domains/economics/financial-economics/options-greeks-trading-applications.md	old:ex	1	1	fixed	writer flag 8: labels reversed; after a rise the short hedge is too small (net long), after a fall too large (net short)
+domains/economics/financial-economics/portfolio-insurance-strategy.md	mis	8	0	ok
+domains/economics/financial-economics/portfolio-insurance-strategy.md	old:ex	1	1	fixed	writer flag 21: CPPI is a distinct rule, not a name for put-replicating synthetic insurance; removed "or CPPI"
+domains/economics/financial-economics/portfolio-rebalancing-strategies.md	how	2	0	ok	verified: 78/118 = 66.1%
+domains/economics/financial-economics/portfolio-rebalancing-strategies.md	mis	8	1	fixed	bullet 3: "withdrawals can be steered toward underweight assets" is backwards (withdrawals come from overweight assets); dropped withdrawals from the bullet
+domains/economics/financial-economics/portfolio-rebalancing-strategies.md	old:ex	1	1	fixed	writer flag 20: 60/40 with equities +20%, bonds +2% gives 72/112.8 = 63.8%, not "65% or 68%"
+domains/economics/financial-economics/portfolio-rebalancing-strategies.md	old:q:1:explanation	1	0	noted	writer flag 20: "bonus arises specifically from the contrarian trades, not from volatility reduction" is contested (variance reduction yields a rebalancing return even without mean reversion), so option C is also defensible; fixing needs option restructuring; not edited

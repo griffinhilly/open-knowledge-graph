@@ -21,10 +21,15 @@ status: validated
 # Wavefunctions and Boundary Conditions
 
 ## Core Idea
-Wavefunctions must be continuous, single-valued, and normalizable; at potential barriers they must vanish (or approach zero). These boundary conditions arise from the physical requirement that the wavefunction represents probability and from continuity of the probability current. Boundary conditions quantize energy levels: only certain discrete energies satisfy both the Schrödinger equation and the boundary conditions.
+Wavefunctions must be continuous, single-valued, and normalizable; at infinite potential walls they must vanish, and inside finite barriers they decay toward zero. These boundary conditions arise from the physical requirement that the wavefunction represents probability and from continuity of the probability current. Boundary conditions quantize energy levels: only certain discrete energies satisfy both the Schrödinger equation and the boundary conditions.
 
 ## How It's Best Learned
 Solve the particle-in-a-box problem explicitly, deriving the quantization condition from boundary conditions. Visualize low-energy wavefunctions to see how nodes emerge.
+
+## Common Misconceptions
+- The wavefunction must be zero at any potential barrier. (It must vanish where the potential is infinite. At a finite barrier ψ continues into the barrier and decays exponentially, which is what allows tunneling.)
+- At the walls of an infinite well, the slope of ψ must also be zero. (ψ itself vanishes there, but the slope is generally nonzero. For A sin(nπx/L), the slope at x = 0 is nπA/L.)
+- A finite well has no quantized energies because ψ does not vanish at its edges. (Matching ψ and dψ/dx to decaying exponentials outside the well still allows a discrete set of bound-state energies. A one-dimensional finite well has at least one bound state.)
 
 ## Questions
 
@@ -61,7 +66,7 @@ Solve the particle-in-a-box problem explicitly, deriving the quantization condit
 
 - question: "Why must a wavefunction be both continuous and normalizable, and how do these requirements together produce energy quantization in a confined system?"
   type: short-answer
-  answer: "Normalizability requires that ∫|ψ|² dx = 1 (finite), so ψ cannot diverge anywhere and must go to zero at infinity (or at hard walls). Continuity is required because |ψ|² represents probability density, and a jump discontinuity in ψ would imply a delta-function-like spike in probability current, which is unphysical. Together, these constraints act as selection filters on the solutions to the Schrödinger equation: inside a box, the general solution is A sin(kx) + B cos(kx) for any k. Normalizability forces ψ = 0 at the walls; continuity forces the solution to match smoothly. Only discrete values of k satisfy both: those for which the sinusoidal solution completes an integer number of half-wavelengths and vanishes at both walls. Each allowed k corresponds to a discrete energy, producing the quantized spectrum."
+  answer: "Normalizability requires that ∫|ψ|² dx = 1 (finite), so ψ cannot diverge anywhere and must go to zero at infinity (or at hard walls). Continuity is required because |ψ|² represents probability density, and a jump discontinuity in ψ would imply a delta-function-like spike in probability current, which is unphysical. Together, these constraints act as selection filters on the solutions to the Schrödinger equation: inside a box, the general solution is A sin(kx) + B cos(kx) for any k. The infinite potential makes ψ = 0 outside the box, and continuity then forces ψ = 0 at the walls. Only discrete values of k satisfy both: those for which the sinusoidal solution completes an integer number of half-wavelengths and vanishes at both walls. Each allowed k corresponds to a discrete energy, producing the quantized spectrum."
   explanation: "The key conceptual insight is that differential equations always have families of solutions, and physical interpretation narrows this family dramatically. Continuity and normalizability are not independent axioms — they follow from interpreting |ψ|² as a probability density. The boundary conditions that express these requirements in specific geometries are what convert a continuous family of solutions into a discrete spectrum."
 ```
 

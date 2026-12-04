@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Bimolecular collisions are characterized by impact parameter b and collision cross-section σ. Trajectory calculations solve classical equations of motion on the potential energy surface to predict reaction probability as a function of energy and orientation. Successful reactions require the collision to deliver sufficient energy in the right direction to reach the transition state.
 
+## How It's Best Learned
+Start with hard spheres: two spheres of diameter d touch only when the impact parameter b is less than d, which gives σ = πd². Then run a collinear A + BC trajectory simulation drawn on a contour map of the potential energy surface. Hold the total energy fixed while shifting it between translation and vibration, and record which runs cross the barrier.
+
+## Common Misconceptions
+- Any collision with enough total energy will react. (Trajectory studies show that the outcome also depends on impact parameter, orientation, and how the energy is split between translation and vibration.)
+- The reaction cross-section equals the geometric size of the molecules. (πb²_max is often smaller than the hard-sphere value because many contacts are too glancing or misoriented; strong long-range attraction can make it larger.)
+- Classical trajectories give an exact picture of the reaction. (They move the nuclei by Newton's laws, so they miss quantum effects such as tunneling and zero-point energy, which matter most for light atoms like hydrogen.)
+
 ## Questions
 
 ```yaml
@@ -42,12 +50,12 @@ Bimolecular collisions are characterized by impact parameter b and collision cro
     - "The largest perpendicular offset between molecule centers at which a collision still has a nonzero probability of leading to reaction at a given energy"
     - "The equilibrium bond length of the transition state complex"
   answer: 2
-  explanation: "b_max is the critical cutoff: collisions with impact parameter b > b_max are too glancing to deliver energy to the reactive bond, so they scatter without reaction. Collisions with b ≤ b_max have a geometry that can reach the transition state. The reaction cross-section σ_r = πb²_max represents the effective target area — the disk of approach geometries that can lead to reaction. This is why the steric factor in collision theory is less than one: b_max is smaller than the total collision cross-section."
+  explanation: "b_max is the critical cutoff: collisions with impact parameter b > b_max are too glancing to deliver energy to the reactive bond, so they scatter without reaction. Collisions with b ≤ b_max have a geometry that can reach the transition state. The reaction cross-section σ_r = πb²_max represents the effective target area — the disk of approach geometries that can lead to reaction. This is why the steric factor in collision theory is usually less than one: πb²_max is usually smaller than the hard-sphere collision cross-section."
 
 - question: "The steric factor in simple collision theory accounts for the fact that not all collision orientations can lead to a successful reaction, even when energy is sufficient."
   type: true-false
   answer: true
-  explanation: "The steric factor p (always ≤ 1) is the fraction of collisions that have the correct geometry to reach the transition state. Simple collision theory introduces p as a correction factor without explaining its microscopic origin. Trajectory analysis provides that explanation: only collisions with b ≤ b_max AND the right molecular orientation deliver energy to the reactive bond. This is why p can be very small for reactions requiring a specific approach geometry."
+  explanation: "The steric factor p (usually ≤ 1, though harpoon reactions such as K + Br₂ exceed 1) is the fraction of collisions that have the correct geometry to reach the transition state. Simple collision theory introduces p as a correction factor without explaining its microscopic origin. Trajectory analysis provides that explanation: only collisions with b ≤ b_max AND the right molecular orientation deliver energy to the reactive bond. This is why p can be very small for reactions requiring a specific approach geometry."
 
 - question: "According to trajectory analysis, translational energy and vibrational energy in the reactant molecules are equally effective at promoting any bimolecular reaction."
   type: true-false

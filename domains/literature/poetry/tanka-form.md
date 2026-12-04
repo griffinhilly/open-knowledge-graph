@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The tanka is a classical Japanese five-line form (5-7-5-7-7 syllables) that extends the haiku with two longer lines to develop image, emotion, or argument more fully. While related to haiku, tanka allows for narrative progression, dialogue, or intellectual complication beyond the single moment of the haiku.
 
+## How It's Best Learned
+Read tanka from classical anthologies alongside contemporary English practitioners. Identify the pivot between upper and lower verse in each poem. Practice writing both halves separately, then connecting them, to feel how the relationship between the two parts generates the poem's meaning.
+
+## Common Misconceptions
+- A tanka is a haiku with two lines tacked on. (Tanka is the older form, and its two parts work as a pair: the 5-7-5 upper verse presents, and the 7-7 lower verse turns or responds.)
+- The 5-7-5-7-7 pattern counts English syllables. (Japanese counts morae, shorter sound units, so English tanka often use fewer syllables or a looser count.)
+- Tanka are nature poems in the way people expect haiku to be. (Classical tanka are often love poems, laments or poems of parting, and they can state personal feeling directly.)
+
 ## Questions
 
 ```yaml
@@ -72,6 +80,3 @@ The two additional lines fundamentally change the tanka's relationship to time a
 **Syllable counting** in Japanese tanka counts *mora* (phonological units) rather than English syllables, so tanka translated into English often stretch the form or approximate it loosely. Contemporary English tanka poets take different approaches: strict syllable counting, loose approximation, or using the structural logic (two-part movement, image-then-reflection) without rigid syllabic constraint. When writing or reading tanka in translation, it is more productive to ask whether the structural pivot between upper and lower verse is working than to count syllables mechanically.
 
 The tanka's relationship to other Japanese forms clarifies its logic. The **renga** (linked verse) was built by alternating tanka-halves between poets — one poet writes the upper 5-7-5, another adds the lower 7-7, and so on in a chain. This collaborative origin reveals something important: the tanka form already contains within it the idea of a call and response. The upper verse poses; the lower resolves or complicates. The haiku emerged when Japanese poets isolated the upper verse and treated its incompleteness as its own kind of completeness. Knowing this, you can understand the haiku not as a simpler form but as a more extreme one — it bets everything on the single image and the space around it, refusing the tanka's option of explanation. Working in tanka means understanding when the image needs that second movement, and when restraint is the more powerful choice.
-
-## How It's Best Learned
-Read tanka from classical anthologies alongside contemporary English practitioners. Identify the pivot between upper and lower verse in each poem. Practice writing both halves separately, then connecting them, to feel how the relationship between the two parts generates the poem's meaning.

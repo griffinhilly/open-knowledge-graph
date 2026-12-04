@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Terza rima is a three-line stanza form (tercet) with interlocking rhyme scheme (aba bcb cdc...), creating a linked chain of stanzas that propels narrative or argument forward. The form's overlapping rhymes create both closure and continuity, making it ideal for sustained meditative or narrative poetry.
 
+## How It's Best Learned
+Chart the rhymes of a passage in terza rima by writing a letter after each line, then draw an arrow from each middle rhyme to the two lines that pick it up in the next stanza. Shelley's "Ode to the West Wind" is a good English example. Writing three linked tercets of your own shows how each middle line commits you to the next stanza.
+
+## Common Misconceptions
+- Each terza rima stanza is complete in itself. (Each tercet's middle rhyme is picked up by the next stanza, so the stanzas form a chain.)
+- Terza rima can stop on a plain ABA tercet. (That would leave the last middle rhyme unmatched, so poets usually close with a single line or a couplet that picks up that rhyme.)
+- Terza rima is defined by its meter. (It is defined by its interlocking rhyme; English poets usually write it in iambic pentameter, while Dante used eleven-syllable Italian lines.)
+
 ## Questions
 
 ```yaml

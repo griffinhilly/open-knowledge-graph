@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The canonical ensemble describes a system at constant temperature, volume, and number of particles. The partition function Z sums Boltzmann factors over all accessible microstates and encodes all thermodynamic information: average energy, heat capacity, entropy, and free energy can be derived from Z and its derivatives. Molecular partition functions decompose into translational, rotational, vibrational, and electronic contributions.
 
+## How It's Best Learned
+Start with a two-level system: write Z = 1 + e^(−ε/kT), then get ⟨E⟩ and C_V by differentiating ln Z. Plot C_V against kT/ε to see that it rises from zero, peaks, and falls again. Repeat with the vibrational partition function q_vib = 1/(1 − e^(−hν/kT)) and watch its heat capacity climb from 0 toward R per mole.
+
+## Common Misconceptions
+- In the canonical ensemble the system's energy is fixed. (Temperature, volume and particle number are fixed; the energy fluctuates as the system exchanges heat with the bath.)
+- For N gas molecules, Z is simply q^N. (For indistinguishable, non-interacting molecules Z = q^N/N!; leaving out N! gives wrong entropies and free energies.)
+- The partition function counts how many states a molecule has. (It sums states weighted by Boltzmann factors; with energies measured from the ground state, it estimates how many states are thermally accessible and grows with temperature.)
+- Every vibrational mode adds R to the molar heat capacity. (That classical value is reached only when kT is large compared with hν; at room temperature many vibrations are frozen out and add close to nothing.)
+
 ## Questions
 
 ```yaml

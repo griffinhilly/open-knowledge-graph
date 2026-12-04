@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Three quantum numbers label hydrogen atom states: n (principal, energy), ℓ (orbital angular momentum, shape), and m_ℓ (magnetic, orientation). Additionally, m_s = ±1/2 describes electron spin. Angular parts of wavefunctions are spherical harmonics Y_ℓ^m_ℓ(θ,φ), which determine orbital shapes. The quantum number n ranges from 1 to ∞, ℓ from 0 to n−1, and m_ℓ from −ℓ to +ℓ, giving multiple degenerate states at each energy level.
 
+## How It's Best Learned
+Count states by hand for n = 1, 2 and 3: list every allowed (ℓ, m_ℓ) pair, confirm the count is n², then double it for spin. Next find the angular nodes of Y₁⁰ ∝ cos θ (the xy-plane) and of Y₂⁰ ∝ 3cos²θ − 1 (a double cone at θ ≈ 54.7° and 125.3°). Matching these nodes to orbital pictures ties ℓ to shape.
+
+## Common Misconceptions
+- Each p orbital has its own m_ℓ, so p_x has m_ℓ = +1 and p_y has m_ℓ = −1. (p_x and p_y are real combinations of the m_ℓ = +1 and −1 states. Of the three familiar p orbitals, p_z alone has a single m_ℓ value, 0.)
+- When m_ℓ = ℓ, the angular momentum vector points straight along the z-axis. (The magnitude is ℏ√(ℓ(ℓ+1)), which is larger than the largest L_z = ℓℏ for any ℓ > 0, so L cannot line up fully with z.)
+- Because the n = 3 shell holds 18 electrons, the third row of the periodic table has 18 elements. (In neutral atoms the 3d subshell fills after 4s, so the third period has 8 elements. Shell capacity 2n² and period length are different counts.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ Three quantum numbers label hydrogen atom states: n (principal, energy), ℓ (or
 
 - question: "How do the four quantum numbers (n, ℓ, m_ℓ, m_s) together with the Pauli exclusion principle produce the shell structure of the periodic table?"
   type: short-answer
-  answer: "For each n, ℓ can range from 0 to n−1 (n values). For each ℓ, m_ℓ ranges from −ℓ to +ℓ (2ℓ+1 values). Summing over all ℓ gives n² spatial states per shell. With two spin states (m_s = ±1/2), each shell holds 2n² electrons. Pauli forbids any two electrons from sharing all four quantum numbers, so electrons fill these distinct slots sequentially. This yields 2 for n=1, 8 for n=2, 18 for n=3 — directly matching the periods of the periodic table."
+  answer: "For each n, ℓ can range from 0 to n−1 (n values). For each ℓ, m_ℓ ranges from −ℓ to +ℓ (2ℓ+1 values). Summing over all ℓ gives n² spatial states per shell. With two spin states (m_s = ±1/2), each shell holds 2n² electrons. Pauli forbids any two electrons from sharing all four quantum numbers, so electrons fill these distinct slots sequentially. This yields shell capacities of 2 for n=1, 8 for n=2 and 18 for n=3. Period lengths are a different count (2, 8, 8, 18, 18, 32, 32), because subshells fill in order of energy rather than shell by shell; for example, 4s fills before 3d, so period 3 has 8 elements."
   explanation: "The counting is not arbitrary: it follows necessarily from the mathematical constraints that generate each quantum number. Understanding the derivation makes the periodic table's structure predictable from first principles rather than a memorized pattern."
 ```
 

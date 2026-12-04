@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Monorhyme is the practice of using a single rhyme sound throughout an entire poem or section, as in the ghazal or certain traditional forms. This demanding technique creates hypnotic musicality and forces semantic ingenuity as the poet must find new and surprising words for each line-end.
 
+## How It's Best Learned
+Pick a rhyme sound such as "-ight," list every word you can find that rhymes on it, and try to write ten lines that all end on that sound. Note where the list runs thin and which unexpected words the search turns up. Then read an English ghazal and track how one rhyme sound returns through every couplet.
+
+## Common Misconceptions
+- Monorhyme is a long run of rhyming couplets. (In AABB the rhyme changes every two lines; in monorhyme one sound runs through the whole poem or section, so its effect builds.)
+- Monorhyme is as easy in English as in any other language. (Languages with many shared word endings, such as Arabic, make long monorhymes much easier to sustain than English does.)
+- Ending every line on the same word counts as monorhyme. (Monorhyme uses different words that share a rhyme sound; repeating one word at line ends is a refrain or epistrophe.)
+
 ## Questions
 
 ```yaml

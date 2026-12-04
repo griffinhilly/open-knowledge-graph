@@ -20,7 +20,15 @@ status: validated
 # Electron Correlation and Computational Approximations
 
 ## Core Idea
-Electron correlation refers to the instantaneous repulsion between electrons that causes their positions to be interdependent. Mean-field methods (Hartree-Fock, DFT) neglect dynamic correlation, leading to systematic errors. Configuration interaction, coupled cluster, and perturbation theory methods recover correlation at increasing computational cost. Understanding when approximations are valid is crucial for accurate chemical predictions.
+Electron correlation refers to the instantaneous repulsion between electrons that causes their positions to be interdependent. The mean-field Hartree-Fock method neglects this correlation, leading to systematic errors; DFT includes it only approximately, through its exchange-correlation functional. Configuration interaction, coupled cluster, and perturbation theory methods recover correlation at increasing computational cost. Understanding when approximations are valid is crucial for accurate chemical predictions.
+
+## How It's Best Learned
+Run CISD on one H₂ molecule and on two H₂ molecules placed far apart, in the same basis set. For a single H₂, CISD equals full CI, yet the pair's energy comes out above twice that value because the pair calculation omits simultaneous double excitations on both molecules. Repeat with CCSD, which gives exactly twice the single-molecule energy.
+
+## Common Misconceptions
+- Correlation energy is about 1% of the total, so chemistry can ignore it. (Correlation energies are comparable to bond energies and barrier heights, so leaving them out can change which product or isomer is predicted.)
+- CISD is safe for comparing molecules of different size because it is variational. (Being variational does not make it size-consistent; truncated CI recovers a shrinking fraction of the correlation energy as the system grows.)
+- A higher-level method such as CCSD(T) is reliable for any molecule. (MP2 and CCSD(T) build on a single-determinant reference, so they can fail for stretched bonds or diradicals, where multireference methods are needed.)
 
 ## Questions
 
@@ -69,4 +77,4 @@ The simplest post-Hartree-Fock approach is **Møller-Plesset perturbation theory
 
 **Coupled cluster theory** (CC) solves the size-consistency problem by using an exponential ansatz: Ψ = exp(T)|Φ_HF⟩, where T is a cluster operator that generates excitations. The exponential structure automatically includes disconnected higher excitations (e.g., products of double excitations) even when T is truncated. CCSD(T) — coupled cluster with singles, doubles, and perturbative triples — is often called the "gold standard" of quantum chemistry because it recovers ~99% of the correlation energy for well-behaved single-reference systems. Its computational cost scales as N⁷, limiting it to molecules with roughly a few dozen heavy atoms, but it serves as the benchmark against which cheaper methods are calibrated.
 
-The practical challenge is choosing the right method for the right problem. DFT with modern functionals captures much of the correlation energy at low cost (N³–N⁴ scaling) and is the workhorse for large systems, but its accuracy depends on the functional chosen and it can fail unpredictably for dispersion interactions, transition states, or strongly correlated systems. MP2 is reliable for weak interactions but overkills simple geometries. CCSD(T) is the arbiter of accuracy but is too expensive for routine use on large molecules. The art of computational chemistry lies in matching the level of theory to the question being asked — using cheap methods for screening and expensive methods for definitive answers on the quantities that matter most.
+The practical challenge is choosing the right method for the right problem. DFT with modern functionals captures much of the correlation energy at low cost (N³–N⁴ scaling) and is the workhorse for large systems, but its accuracy depends on the functional chosen and it can fail unpredictably for dispersion interactions, transition states, or strongly correlated systems. MP2 handles many weak interactions reasonably well but tends to overbind dispersion-bound complexes such as π-stacked dimers. CCSD(T) is the arbiter of accuracy but is too expensive for routine use on large molecules. The art of computational chemistry lies in matching the level of theory to the question being asked — using cheap methods for screening and expensive methods for definitive answers on the quantities that matter most.

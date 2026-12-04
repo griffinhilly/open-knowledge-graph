@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 A tercet (or triplet) is a three-line stanza, often with a single rhyme (AAA) or alternating pattern (ABA). Tercets create movement and a sense of incompleteness—odd parity can suggest opening or instability—and are used in terza rima and villanelle.
 
+## How It's Best Learned
+Write three tercets on one subject, one rhymed AAA, one ABA and one unrhymed, then read them aloud and compare where each feels finished. Next chart the rhymes of a few stanzas of terza rima (ABA BCB CDC) and the two refrains in a villanelle such as Dylan Thomas's "Do not go gentle into that good night."
+
+## Common Misconceptions
+- A tercet has to rhyme. (Tercets can rhyme AAA or ABA or not rhyme at all; the term names any three-line stanza.)
+- Terza rima is a series of separate ABA tercets. (Its tercets interlock: the middle rhyme of each becomes the outer rhyme of the next.)
+- Tercets feel unsettled because they are too short. (The odd count is what matters: three lines cannot split into even pairs, so the stanza tends to lean forward or stay open.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +71,7 @@ A tercet (or triplet) is a three-line stanza, often with a single rhyme (AAA) or
 
 From your study of poetic lineation, you know that how lines are grouped shapes rhythm, pacing, and meaning. The **tercet** — a three-line stanza — has a particular feeling that comes directly from its odd count. The couplet (two lines) offers balance and closure; it completes itself. The quatrain (four lines) has weight and symmetry. The tercet does neither: it always has one line more than balance, or one line short of completion, creating a restlessness that pushes the poem forward.
 
-The basic **triplet** uses a single rhyme: AAA. Three lines ending on the same sound create a cumulative, incantatory pressure — the repeated rhyme feels insistent, almost incapable of stopping. This pattern appears in terza rima only briefly per stanza, but the effect there is different, as the interlinking pulls meaning across stanzas rather than closing within them. The **ABA** pattern (interleaved rhyme) is the more common tercet form: the first and third lines rhyme, bracketing the middle line. This creates a kind of framing, where the center line stands apart, held between two echoing end-sounds.
+The basic **triplet** uses a single rhyme: AAA. Three lines ending on the same sound create a cumulative, incantatory pressure — the repeated rhyme feels insistent, almost incapable of stopping. Terza rima does not use this pattern: its tercets rhyme ABA, and the interlinking pulls meaning across stanzas rather than closing within them. The **ABA** pattern (interleaved rhyme) is the more common tercet form: the first and third lines rhyme, bracketing the middle line. This creates a kind of framing, where the center line stands apart, held between two echoing end-sounds.
 
 **Terza rima** — the form Dante used in the *Commedia* — chains tercets together through interlocking rhyme: ABA BCB CDC. The middle line of each stanza becomes the rhyme of the first and third lines of the *next* stanza. This creates perpetual forward motion: no stanza fully closes, because its unresolved middle rhyme always requires completion in what follows. It is one of the great formal inventions in Western poetry for conveying journey, descent, forward movement through something vast. The form itself enacts what it describes.
 

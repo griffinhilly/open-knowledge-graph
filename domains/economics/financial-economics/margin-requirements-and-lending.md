@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Margin accounts allow investors to borrow money from brokers to finance security purchases, amplifying both gains and losses. Maintenance margin requirements ensure the account equity remains above a minimum percentage of securities value; falling below this threshold triggers a margin call requiring cash infusion or forced liquidation. Understanding leverage mechanics is critical for risk management.
 
+## How It's Best Learned
+Derive the trigger yourself. With the loan L fixed, the call comes when (V − L)/V equals the maintenance margin m, so V = L/(1 − m). For $10,000 of stock bought with a $5,000 loan and m = 25%, V ≈ $6,667. Then redo it with m = 30%, and again with a 60% initial margin, to see how each rule moves the trigger.
+
+## Common Misconceptions
+- A margin call comes when equity falls below the initial margin. (Initial margin applies when the position is opened; calls are triggered by the lower maintenance margin.)
+- A 25% maintenance margin means a call after a 25% price drop. (The threshold applies to equity as a share of current value; with 50% initial margin and 25% maintenance, the price must fall about 33% before a call.)
+- The broker has to wait for you to add cash before selling. (Margin agreements typically let the broker sell securities to restore the required equity, sometimes without notice.)
+- The loan shrinks as the stock falls. (The loan balance stays fixed, plus interest, so the whole decline comes out of the investor's equity.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ Margin accounts allow investors to borrow money from brokers to finance security
 - question: "Why can a broad decline in asset prices trigger a cascade of margin calls that amplifies the decline beyond what the fundamental news would warrant?"
   type: short-answer
   answer: "When prices fall, leveraged investors' equity (assets minus fixed loan balance) shrinks as a percentage of asset value. If equity falls below the maintenance margin threshold, the broker demands additional cash or will liquidate the position. Since many leveraged investors face calls simultaneously during a broad decline, they are all forced to sell — regardless of their own judgment about fair value. This coordinated forced selling depresses prices further, pushing more leveraged accounts below their maintenance thresholds and triggering another wave of calls. The spiral continues until enough positions are liquidated to restore solvency. This is not a market efficiently repricing assets; it is a mechanical feedback loop driven by the structure of leveraged lending."
-  explanation: "This systemic dimension — the 'deleveraging spiral' — is why margin regulation is treated as a tool for financial stability, not just credit management. Higher margin requirements mean less leverage, smaller equity-to-debt ratios, and fewer accounts at risk of forced liquidation during a market stress event."
+  explanation: "This systemic dimension — the 'deleveraging spiral' — is why margin regulation is treated as a tool for financial stability, not just credit management. Higher margin requirements mean less leverage, larger equity-to-debt ratios, and fewer accounts at risk of forced liquidation during a market stress event."
 ```
 
 ## Explainer

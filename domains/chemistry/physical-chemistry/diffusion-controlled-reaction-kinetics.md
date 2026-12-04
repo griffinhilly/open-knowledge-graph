@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Diffusion-controlled reactions reach a rate limit when reactants meet by diffusion before reacting; the measured rate is controlled by how fast reactants can approach, not their intrinsic reactivity. This limit depends on diffusion coefficients and viscosity via the Stokes-Einstein relation. Very fast reactions approach or achieve diffusion-controlled rates.
 
+## How It's Best Learned
+Substitute Stokes-Einstein into the Smoluchowski expression for two reactants of equal radius r: the radii cancel and k_diff = 8RT/(3η). For water at 25 °C (η ≈ 0.89 mPa·s) this gives about 7 × 10⁹ M⁻¹s⁻¹ after converting m³ to dm³. Then repeat for a more viscous solvent and compare with measured rate constants.
+
+## Common Misconceptions
+- A diffusion-controlled reaction has no barrier, so temperature does not affect its rate. (The rate still rises with temperature, mainly because solvent viscosity falls, giving a small apparent activation energy.)
+- Bigger molecules react more slowly under diffusion control because they move more slowly. (A larger radius lowers D but enlarges the target by the same factor, so for equal-sized reactants k_diff is nearly independent of size.)
+- No rate constant in water can exceed about 10¹⁰ M⁻¹s⁻¹. (Attraction between oppositely charged ions raises the encounter rate; H⁺ + OH⁻ recombination is measured above 10¹¹ M⁻¹s⁻¹.)
+
 ## Questions
 
 ```yaml

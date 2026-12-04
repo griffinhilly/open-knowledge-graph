@@ -27,6 +27,12 @@ Delta (∂C/∂S) measures price sensitivity to stock changes; gamma (∂²C/∂
 ## How It's Best Learned
 Calculate Greeks for an option using Black-Scholes. Construct a delta-hedged portfolio and verify that it is insensitive to small stock price moves. Observe gamma and theta tradeoffs: short gamma (negative gamma) profits from low realized volatility but loses on large moves.
 
+## Common Misconceptions
+- Delta is the probability that the option finishes in the money. (Delta is the option's price sensitivity to the stock; in Black-Scholes a call's delta is N(d1), while the risk-neutral probability of finishing in the money is N(d2).)
+- Theta takes the same bite out of an option every day. (Time decay speeds up as expiration nears, most sharply for at-the-money options.)
+- Deep in-the-money options have the highest gamma because they track the stock most closely. (Their delta sits near 1 and barely changes; gamma is highest for options near the money and close to expiration.)
+- Selling options is a low-risk way to collect steady income. (Short options earn theta but are short gamma and vega, so a large move or a jump in implied volatility can cost far more than the premium collected.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +44,7 @@ Calculate Greeks for an option using Black-Scholes. Construct a delta-hedged por
     - "No — the hedge should have used put options rather than short shares"
     - "Yes — delta-hedging is exact for moves of any size"
   answer: 1
-  explanation: "Delta-hedging is only instantaneously correct for infinitesimally small moves. Gamma measures how quickly delta changes with stock price — for a call, as the stock rises toward and past the strike, delta increases toward 1. After a $5 rise, the option's delta might be 0.55, meaning the hedge (still 40 shares) is now too small to neutralize the exposure. To remain delta-neutral, the trader must buy more shares. This continuous rebalancing requirement is the cost of being short gamma."
+  explanation: "Delta-hedging is only instantaneously correct for infinitesimally small moves. Gamma measures how quickly delta changes with stock price — for a call, as the stock rises toward and past the strike, delta increases toward 1. After a $5 rise, the option's delta might be 0.55, meaning the hedge (still 40 shares) is now too small to neutralize the exposure. To remain delta-neutral, the trader must sell more shares. This continuous rebalancing is what a long-gamma position requires."
 
 - question: "An options trader says: 'I'm selling volatility.' Which position does this most accurately describe?"
   type: multiple-choice

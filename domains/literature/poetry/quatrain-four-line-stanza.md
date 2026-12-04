@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A quatrain is a four-line stanza with various rhyme schemes (AABB, ABAB, ABCB, etc.). The quatrain is the most flexible stanzaic unit in English, balancing closure with openness and serving as the foundation for ballads, hymns, and most lyric verse.
 
+## How It's Best Learned
+Write the same four-line idea twice, once rhymed AABB and once ABAB, and read both aloud to hear where each pauses. Then label the rhyme schemes in a ballad, a hymn such as "Amazing Grace," and a poem by Dickinson. Recognizing ABCB as the ballad stanza helps you hear which tradition a poem draws on.
+
+## Common Misconceptions
+- A quatrain has one correct rhyme scheme. (Quatrains use many schemes, including AABB, ABAB, ABBA and ABCB, and some do not rhyme at all.)
+- In an ABCB stanza, the unrhymed first and third lines are failed rhymes. (ABCB is the ballad stanza, a long-standing deliberate form in folk song and hymns.)
+- All four-line stanzas feel alike whatever the rhyme. (AABB closes in two couplets, while ABAB delays each rhyme and pulls the reader through the stanza.)
+
 ## Questions
 
 ```yaml

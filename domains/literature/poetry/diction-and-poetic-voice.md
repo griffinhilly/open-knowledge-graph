@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The distinctive use of word choice, vocabulary level, syntax, and idiom to create a unique poetic voice and establish the speaker's identity, authority, and tone. Poetic diction ranges from elevated and archaic to colloquial and vernacular, with each choice inflecting meaning and emotional resonance. Voice emerges through consistent patterns of word choice and syntax that reveal the speaker's perspective, education, emotional state, or cultural position. Diction is a primary tool for creating the speaker's presence and for establishing the poem's relationship to its subject and audience.
 
+## How It's Best Learned
+Analyze diction choices in poems from different historical periods and cultural contexts. Compare how two poets treat the same subject with different diction. Draft poems using deliberately restricted or expanded vocabularies to understand voice's connection to word choice.
+
+## Common Misconceptions
+- Diction means using fancy or "poetic" words. (Diction is the whole pattern of word choice; a poem written in everyday words has diction as deliberate as one written in Latinate vocabulary.)
+- Words with the same dictionary meaning are interchangeable in a poem. ("Crimson," "red" and "scarlet" name nearly the same color but differ in connotation, sound and history, so swapping them changes the line.)
+- Voice comes from vocabulary alone. (Voice also comes from syntax, register and habits of phrasing; Hopkins and Williams both use concrete words, yet their sentences sound nothing alike.)
+- A clash between register and subject is a mistake. (A mismatch can be the point, as when Dickinson describes Death in the polite language of a social call.)
+
 ## Questions
 
 ```yaml
@@ -64,9 +73,6 @@ The distinctive use of word choice, vocabulary level, syntax, and idiom to creat
   answer: "Vocabulary level only locates words on a formality scale from high to low. Register is richer: it captures the social context and positioning a word carries — clinical, liturgical, domestic, legal, street-level — which is often more analytically important than formality alone. Register mismatch generates meaning when the social positioning of a word clashes with the poem's subject, creating irony, surprise, or reframing. When Dickinson uses polite-social register for death, the mismatch domesticates mortality, producing an unsettling psychological insight no direct statement could achieve. When Hopkins applies elevated theological diction to a falcon in flight, the register enacts the poem's claim that ordinary created things participate in the divine — the register is the argument, not just ornamentation."
   explanation: "A useful exercise is to substitute a word of similar formality but different register and observe what is lost. 'He graciously stopped for me' preserves formality level but loses the specific social-call connotation that makes Dickinson's version work. This substitution test reveals what register is carrying."
 ```
-
-## How It's Best Learned
-Analyze diction choices in poems from different historical periods and cultural contexts. Compare how two poets treat the same subject with different diction. Draft poems using deliberately restricted or expanded vocabularies to understand voice's connection to word choice.
 
 ## Explainer
 

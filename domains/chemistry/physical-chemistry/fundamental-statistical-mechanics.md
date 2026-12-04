@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Statistical mechanics bridges microscopic molecular properties (positions, velocities, energy levels) and macroscopic observables (temperature, pressure, entropy) through ensembles. The microcanonical, canonical, and grand-canonical ensembles formalize the connection; macroscopic properties emerge as statistical averages over microstates weighted by Boltzmann factors. This is the conceptual foundation for understanding chemical equilibrium, kinetics, and phase behavior.
 
+## How It's Best Learned
+Count microstates for four distinguishable two-level particles, each at energy 0 or ε: the macrostates with 0 to 4 quanta have W = 1, 4, 6, 4, 1. Then let two such systems share 4 quanta. The products W₁W₂ for the five possible splits are 1, 16, 36, 16, 1, so the even split dominates. Scaling up the particle count shows why equilibrium becomes overwhelmingly likely.
+
+## Common Misconceptions
+- Every microstate is equally likely in any system. (Equal probability is the postulate for an isolated system at fixed energy; in the canonical ensemble a microstate's probability falls off as e^(−E/k_BT).)
+- The equilibrium state is the single most probable microstate. (In an isolated system no microstate is favored; the equilibrium macrostate wins because it contains by far the most microstates.)
+- An ensemble is a real collection of many systems in the lab. (It is an imagined set of copies used to compute averages; for a system at equilibrium the ensemble average is assumed to equal the long-time average of the one real system.)
+
 ## Questions
 
 ```yaml

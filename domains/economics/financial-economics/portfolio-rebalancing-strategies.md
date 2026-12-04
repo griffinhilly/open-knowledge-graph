@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Rebalancing realigns portfolio weights to target allocations, either on a fixed calendar schedule or when weights drift beyond tolerance bands. Rebalancing enforces buy-low, sell-high discipline and manages drift from changing market values. The frequency and trigger rules balance transaction costs against drift risk.
 
+## How It's Best Learned
+Simulate a 60/40 portfolio over ten years of returns three ways: never rebalanced, rebalanced every year, and rebalanced only when a weight drifts more than 5 points. Track the equity weight, the number of trades and the ending value. One year shows the drift: with stocks up 30% and bonds flat, the mix moves to about 66/34.
+
+## Common Misconceptions
+- Rebalancing is mainly a way to raise returns. (Its main job is keeping risk near the target; any return benefit depends on how the assets behave, and in a long trend it can trim the asset that keeps winning.)
+- More frequent rebalancing is better. (Each trade has costs and may realize taxable gains, so past some point tighter tracking costs more than it saves.)
+- Rebalancing requires selling. (New contributions and dividends can be steered toward underweight assets, which restores weights without realizing gains in a taxable account.)
+- Calendar rebalancing keeps the portfolio near target. (Between dates, a big market move can push weights far off target, which is what tolerance bands are meant to catch.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +74,7 @@ Rebalancing realigns portfolio weights to target allocations, either on a fixed 
 
 ## Explainer
 
-From your asset allocation work, you know that a portfolio's risk-return profile depends critically on how assets are weighted. A target of 60% equities and 40% bonds reflects a deliberate choice about expected return, volatility, and downside risk. But markets do not hold still. If equities return 20% while bonds return 2%, the equity weight drifts upward — perhaps to 65% or 68% — making the portfolio more aggressive than intended. The investor's actual risk exposure has changed simply due to market movements, without any active decision being made. **Rebalancing** is the discipline of restoring the original intended weights by selling what has grown above target and buying what has fallen below.
+From your asset allocation work, you know that a portfolio's risk-return profile depends critically on how assets are weighted. A target of 60% equities and 40% bonds reflects a deliberate choice about expected return, volatility, and downside risk. But markets do not hold still. If equities return 20% while bonds return 2%, the equity weight drifts upward — to about 64% — making the portfolio more aggressive than intended. The investor's actual risk exposure has changed simply due to market movements, without any active decision being made. **Rebalancing** is the discipline of restoring the original intended weights by selling what has grown above target and buying what has fallen below.
 
 The mechanical consequence of systematic rebalancing is a **contrarian discipline**: it forces you to sell recent winners and buy recent losers at regular intervals. This is behaviorally difficult — selling an asset that just performed well feels like leaving money on the table, and buying an underperformer feels uncomfortable. But across long time horizons with mean-reverting assets, this systematic contrarianism has historically added incremental return (the "rebalancing bonus"), particularly in portfolios with volatile, uncorrelated asset classes. The intuition from your diversification background: when two assets have low or negative correlation, they take turns outperforming, and rebalancing captures this by harvesting the out-performer's gains and repositioning into the laggard before the cycle reverses.
 

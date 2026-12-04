@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Transitions between energy levels emit or absorb photons with frequency f = ΔE/h. For hydrogen, wavelengths are given by 1/λ = R(1/n₁² − 1/n₂²) (Rydberg formula). Each series (Lyman, Balmer, Paschen) corresponds to transitions ending on a specific level. Spectral analysis reveals atomic energy level structure directly.
 
+## How It's Best Learned
+Draw hydrogen's level ladder to scale using E_n = −13.6 eV/n², and add arrows for transitions ending on n = 1, 2 and 3. Then compute one line by hand: for 3 → 2, ΔE = 13.6 eV × (1/4 − 1/9) ≈ 1.89 eV, and λ = (1240 eV·nm)/ΔE ≈ 656 nm, the red Hα line. Repeat for 2 → 1 (10.2 eV, about 122 nm) to see why Lyman lines are ultraviolet.
+
+## Common Misconceptions
+- A line's wavelength is set by the level the electron starts from. (It is set by the energy difference between the two levels. The same upper level gives different lines depending on where the electron lands.)
+- An atom can absorb any photon with at least the transition energy and keep the extra. (Between bound levels the photon energy must match ΔE within the narrow line width. A photon above the ionization energy can be absorbed, with the excess going into the freed electron's kinetic energy.)
+- Absorption lines are dark because the absorbed light is never re-emitted. (Excited atoms do re-emit, but in all directions, so much less of that light continues along the original line of sight.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ Transitions between energy levels emit or absorb photons with frequency f = ΔE/
     - "A continuous spectrum with dark absorption lines at Lyman-series wavelengths, because ground-state electrons absorb photons matching those transitions"
     - "A continuous spectrum with dark lines at Balmer-series wavelengths, because the visible photons are selectively absorbed"
   answer: 2
-  explanation: "At normal temperatures, nearly all hydrogen atoms are in the ground state (n = 1). Photons that match Lyman-series energies (transitions from n = 1 to higher levels) are absorbed, producing dark absorption lines in the continuous stellar spectrum. The Balmer series (n = 1 → n = 2 transitions) would only be absorbed by atoms already in n = 2, which is negligible at room temperature — so Balmer absorption requires hot gas. The key principle: absorption lines appear at exactly the same wavelengths as emission lines for the same transitions."
+  explanation: "At normal temperatures, nearly all hydrogen atoms are in the ground state (n = 1). Photons that match Lyman-series energies (transitions from n = 1 to higher levels) are absorbed, producing dark absorption lines in the continuous stellar spectrum. The Balmer series (transitions from n = 2 upward) would only be absorbed by atoms already in n = 2, which is negligible at room temperature — so Balmer absorption requires hot gas. The key principle: absorption lines appear at exactly the same wavelengths as emission lines for the same transitions."
 
 - question: "The Balmer series of hydrogen spectral lines falls in the ultraviolet, because transitions to n = 2 involve large energy differences that produce high-frequency photons."
   type: true-false

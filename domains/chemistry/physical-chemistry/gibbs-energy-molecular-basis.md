@@ -20,7 +20,15 @@ status: validated
 # Gibbs Free Energy and Molecular Basis
 
 ## Core Idea
-Gibbs free energy G = H - TS reflects competing effects: negative enthalpy (H) favors reaction; positive entropy (S) also favors reaction. Spontaneity (G < 0) balances both factors; at high temperature, entropy dominates; at low temperature, enthalpy dominates. The molecular origin is that G < 0 indicates the system can increase total disorder (system + surroundings) by reacting.
+Gibbs free energy G = H - TS reflects competing effects: a negative enthalpy change (ΔH) favors reaction; a positive entropy change (ΔS) also favors reaction. Spontaneity (ΔG < 0) balances both factors; at high temperature, entropy dominates; at low temperature, enthalpy dominates. The molecular origin is that ΔG < 0 indicates the system can increase total disorder (system + surroundings) by reacting.
+
+## How It's Best Learned
+Tie ΔG to the entropy of the universe with one worked case: ΔH = −60 kJ/mol and ΔS_sys = −150 J/(mol·K). At 298 K, ΔS_surr = −ΔH/T ≈ +201 J/(mol·K), so ΔS_total ≈ +51 J/(mol·K) and ΔG = −TΔS_total ≈ −15 kJ/mol. At 500 K the total turns negative (−30 J/(mol·K)) and ΔG becomes +15 kJ/mol.
+
+## Common Misconceptions
+- A negative ΔG means the reaction will happen quickly. (ΔG says whether a process can proceed, not how fast; diamond is less stable than graphite at room conditions yet converts immeasurably slowly.)
+- Enthalpy and entropy are unrelated drivers of spontaneity. (The enthalpy term is also an entropy effect: heat released at constant T and P raises the surroundings' entropy by −ΔH/T.)
+- A negative ΔG° means the reaction runs to completion. (ΔG° fixes the equilibrium constant through ΔG° = −RT ln K; the mixture stops changing where ΔG = 0, which usually leaves both reactants and products present.)
 
 ## Questions
 
@@ -58,7 +66,7 @@ Gibbs free energy G = H - TS reflects competing effects: negative enthalpy (H) f
 - question: "Explain in molecular terms why the melting of ice is spontaneous above 273 K but freezing is spontaneous below 273 K, using the concept of competing microstate contributions."
   type: short-answer
   answer: "Above 273 K, the liquid state has far more accessible microstates (translational and rotational freedom of water molecules) than the crystal. The entropy gain of the system (TΔS, with large T) exceeds the energy cost of breaking hydrogen bonds (ΔH). ΔG < 0, so melting is spontaneous. Below 273 K, T is small enough that TΔS no longer outweighs ΔH — the energy released to the surroundings by forming hydrogen bonds (increasing surroundings' microstates) dominates. At exactly 273 K, ΔH = TΔS, so ΔG = 0 and the two phases coexist in equilibrium."
-  explanation: "The crossover at 273 K is not arbitrary — it is the temperature at which the two entropy contributions (system disorder vs surroundings' thermal modes) exactly balance. The Gibbs energy packages this competition into a single number: G < 0 for the phase that wins at each temperature. This is why every substance has a characteristic melting point: it is the temperature at which ΔG_fusion = 0."
+  explanation: "The crossover at 273 K is not arbitrary — it is the temperature at which the two entropy contributions (system disorder vs surroundings' thermal modes) exactly balance. The Gibbs energy packages this competition into a single number: the phase with the lower G wins at each temperature. This is why every substance has a characteristic melting point: it is the temperature at which ΔG_fusion = 0."
 ```
 
 ## Explainer

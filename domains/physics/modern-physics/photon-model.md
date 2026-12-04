@@ -27,8 +27,11 @@ status: validated
 ## Core Idea
 A photon is the quantum of the electromagnetic field — a discrete packet carrying energy E = hf = hc/λ and momentum p = h/λ = E/c. Photons have zero rest mass and always travel at c. Despite behaving as particles in interactions (absorption, emission, scattering), they exhibit wave interference and diffraction. The photon picture unifies the results of blackbody radiation and the photoelectric effect and is the foundation for quantum electrodynamics.
 
+## How It's Best Learned
+Compute photon energies for real sources: a red laser photon at 650 nm carries about 1.9 eV and a blue one at 450 nm about 2.8 eV. Then divide a 1 mW beam's power by each photon energy to get photons per second (about 3.3 × 10¹⁵ red, 2.3 × 10¹⁵ blue). Equal power carried by fewer blue photons separates energy per photon from intensity.
+
 ## Common Misconceptions
-- Photons travel at different speeds in different media — the speed in a medium is c/n, but individual photons are absorbed and re-emitted; the photon itself always moves at c between interactions.
+- Light slows in glass because each photon is absorbed and re-emitted by atoms, moving at c in between. (The light drives the electrons in the material, and the waves they radiate combine with the incoming wave into one wave that travels at c/n. Literal absorption and re-emission would send light off in random directions.)
 - Higher intensity means higher photon energy — more intense light means more photons per second, not more energetic ones (at fixed frequency).
 
 ## Questions
@@ -40,10 +43,10 @@ A photon is the quantum of the electromagnetic field — a discrete packet carry
   answer: 2
   explanation: "Photon energy depends on frequency: E = hf. Blue light has higher frequency than red, so each blue photon carries more energy. But intensity is total power per area — if the blue beam delivers the same power with higher-energy photons, it must emit fewer photons per second to compensate. This directly targets the misconception that intensity determines per-photon energy."
 
-- question: "When light travels through glass (apparent speed c/n), each individual photon is slowing down from c to c/n inside the glass."
+- question: "Light travels through glass at c/n because each photon is absorbed by an atom, held briefly, and re-emitted, moving at c between atoms."
   type: true-false
   answer: false
-  explanation: "Photons always travel at c in vacuum between interactions. The apparent slowing in a medium results from photons being absorbed and re-emitted by atoms in the material. The light pulse as a whole travels at c/n, but each individual photon moves at c between those absorption/re-emission events."
+  explanation: "The slowing comes from the light's field driving the electrons in the glass. The waves those electrons radiate add to the incoming wave, and the combined wave travels at c/n. If light were literally absorbed and re-emitted, the re-emitted light would leave in random directions, and glass would scatter light instead of passing a clear image."
 
 - question: "Explain why the classical wave model of light was insufficient to explain the photoelectric effect, and what the photon model adds."
   type: short-answer
@@ -57,7 +60,7 @@ By the early 1900s, two experiments had stubborn results that classical physics 
 
 The energy formula E = hf is the cornerstone of the photon model. Frequency — not intensity — determines how much energy each photon carries. A blue photon (high frequency) carries more energy than a red photon (low frequency). When you double the intensity of a laser, you double the number of photons arriving per second, but each photon still carries exactly the same energy as before. This distinction explains why only high-frequency light can eject electrons in the photoelectric effect: no amount of dim-but-frequent low-frequency photons compensates for each one individually lacking the energy to overcome the work function.
 
-Photons also carry momentum, given by p = h/λ = E/c. Despite having zero rest mass, a photon has both energy and momentum — a feature you will need when studying Compton scattering, where photons collide with electrons like billiard balls and transfer measurable momentum. Photons always travel at c in vacuum; in a medium, the apparent speed is reduced because photons are repeatedly absorbed and re-emitted by atoms, but each individual photon travels at c between those interactions.
+Photons also carry momentum, given by p = h/λ = E/c. Despite having zero rest mass, a photon has both energy and momentum — a feature you will need when studying Compton scattering, where photons collide with electrons like billiard balls and transfer measurable momentum. Photons always travel at c in vacuum. In a medium, light travels at c/n because the light drives the electrons in the material, and the waves they radiate combine with the incoming wave into a slower wave.
 
 The strange and essential feature of photons is that they do not fit neatly into "wave" or "particle" categories. They interfere with themselves through double slits — a wave behavior — yet they deposit energy at discrete points on a detector — a particle behavior. This wave-particle duality is not a paradox to resolve but a feature of quantum reality to accept. The wavelength λ determines energy and momentum; the intensity determines the rate of photon arrival. Both descriptions are necessary.
 

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Systemic risk arises from interconnectedness among financial institutions and markets. When one institution fails, contagion spreads through credit exposures, asset fire sales, and funding channels. Macroprudential policies and regulation aim to reduce systemic fragility, but interconnectedness-risk tradeoffs remain fundamentally unresolved.
 
+## How It's Best Learned
+Draw five banks as nodes with interbank loans as weighted arrows, give each a capital buffer, and let one bank fail. Write down which lenders lose more than their capital, and let those fail in turn. Then add a fire-sale round in which every bank's holding of a shared asset loses 10%, and compare how far losses spread with and without that channel.
+
+## Common Misconceptions
+- If every bank is sound on its own, the system is safe. (Each bank's safety also depends on its counterparties and on the prices of assets it shares with others, so a correlated shock can sink banks that look sound in isolation.)
+- Contagion travels only through direct loans between institutions. (Fire sales spread losses through prices to anyone holding similar assets, and funding runs hit any institution lenders see as risky, with or without a direct link.)
+- Systemic importance is mostly a matter of size. (A mid-size institution tied to hundreds of counterparties can pose more systemic risk than a larger one with fewer, transparent exposures.)
+- Cutting the links between institutions is a pure gain. (The same links that spread losses also share risk and supply liquidity in normal times, so reducing them has real costs.)
+
 ## Questions
 
 ```yaml

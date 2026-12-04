@@ -28,6 +28,12 @@ Portfolio insurance uses options or dynamic rebalancing to establish a floor on 
 ## How It's Best Learned
 Compare the costs and outcomes of put protection versus dynamic rebalancing strategies under different market scenarios.
 
+## Common Misconceptions
+- Dynamic replication gives the same protection as a put, minus the premium. (It avoids the upfront premium but relies on trading at fair prices as markets move; in October 1987 many programs could not, and the promised floors were breached.)
+- The time to buy puts is after the market has fallen. (After a sharp fall, implied volatility usually jumps, so puts tend to be most expensive just when protection is in demand.)
+- A protective put caps your upside. (It leaves the upside open, less the premium; a collar, which adds a short call, is what caps gains.)
+- If every investor buys insurance, the whole market is insured. (Insurance moves risk to someone else, and the market as a whole cannot shed the risk of a broad decline; many investors following the same selling rule can deepen the fall.)
+
 ## Questions
 
 ```yaml
@@ -73,7 +79,7 @@ From your prerequisite on option strategies, you know the payoff structure of a 
 
 The practical cost of explicit put protection depends critically on option pricing. Put premiums increase with volatility, time to expiration, and the gap between the current price and the strike. After a market crash, when implied volatility spikes, puts are expensive precisely when demand for protection is highest. Long-dated puts covering multi-year horizons may not exist in liquid markets at all. This **procyclical cost problem** — insurance being most expensive when most needed — motivated the development of synthetic alternatives that replicate put payoffs without paying an upfront premium.
 
-**Dynamic rebalancing** — also called synthetic insurance or CPPI (Constant Proportion Portfolio Insurance) — replicates the protective put payoff by continuously shifting between stocks and bonds as prices move. The intuition follows from option delta: a put option's delta (sensitivity to the underlying price) increases as the stock falls, meaning the hedge requires progressively more short exposure to the stock. Synthetic insurance replicates this by selling stocks and buying bonds when prices fall, and buying stocks and selling bonds when prices rise. No upfront premium is paid; the cost manifests as transaction costs from frequent rebalancing and the losses from selling into falling markets and buying into rising ones.
+**Dynamic rebalancing** — also called synthetic insurance — replicates the protective put payoff by continuously shifting between stocks and bonds as prices move. The intuition follows from option delta: a put option's delta (sensitivity to the underlying price) increases as the stock falls, meaning the hedge requires progressively more short exposure to the stock. Synthetic insurance replicates this by selling stocks and buying bonds when prices fall, and buying stocks and selling bonds when prices rise. No upfront premium is paid; the cost manifests as transaction costs from frequent rebalancing and the losses from selling into falling markets and buying into rising ones.
 
 The fatal flaw in dynamic insurance was demonstrated in the **1987 market crash**. Large institutional investors running computerized portfolio insurance strategies all held similar portfolios and received the same signal simultaneously: prices are falling, sell stocks. This selling pressure accelerated the decline, which triggered more sell signals, which caused more selling — a feedback loop. The strategy assumes continuous, liquid prices, the same assumption underlying Black-Scholes delta hedging. When liquidity evaporated on October 19, the strategies could not rebalance at reasonable prices, and the promised floors were breached. What appeared at the individual institution level as a hedging strategy was, at the systemic level, an accelerant.
 

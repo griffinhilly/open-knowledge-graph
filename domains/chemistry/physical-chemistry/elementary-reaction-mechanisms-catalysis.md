@@ -27,7 +27,16 @@ status: validated
 # Elementary Reaction Mechanisms and Catalysis
 
 ## Core Idea
-Complex reactions proceed through sequences of elementary steps (unimolecular or bimolecular), each with its own rate constant and activation energy. Rate laws are derived from mechanisms via steady-state or pre-equilibrium approximations. Catalysts lower activation energy by providing alternative paths; enzyme kinetics (Michaelis-Menten), homogeneous catalysis, and heterogeneous catalysis all obey mechanistic principles.
+Complex reactions proceed through sequences of elementary steps (mostly unimolecular or bimolecular; termolecular steps are rare), each with its own rate constant and activation energy. Rate laws are derived from mechanisms via steady-state or pre-equilibrium approximations. Catalysts lower activation energy by providing alternative paths; enzyme kinetics (Michaelis-Menten), homogeneous catalysis, and heterogeneous catalysis all obey mechanistic principles.
+
+## How It's Best Learned
+Derive one rate law two ways for A + B ⇌ X (k₁, k₋₁) followed by X → C (k₂). The steady-state approximation gives rate = k₁k₂[A][B]/(k₋₁ + k₂); the pre-equilibrium approximation gives rate = (k₁k₂/k₋₁)[A][B]. Show that the first reduces to the second when k₂ ≪ k₋₁. Then add a catalytic cycle and check that the catalyst cancels from the overall equation.
+
+## Common Misconceptions
+- The rate law can be read from the overall balanced equation. (Only elementary steps have rate laws set by their stoichiometry; an overall rate law comes from experiment or from a mechanism.)
+- A mechanism that reproduces the measured rate law is proven correct. (Agreement shows only that the mechanism is consistent with the data; different mechanisms can give the same rate law.)
+- An intermediate and a transition state are the same thing. (An intermediate sits in an energy minimum and can sometimes be detected; a transition state is the maximum along the path and exists only fleetingly.)
+- A catalyst takes no part in the reaction because it comes out unchanged. (The catalyst forms bonds and intermediates within the mechanism and is regenerated at the end of each cycle.)
 
 ## Questions
 
@@ -70,7 +79,7 @@ Complex reactions proceed through sequences of elementary steps (unimolecular or
 
 ## Explainer
 
-You know from your study of reaction mechanisms that overall balanced equations often hide a sequence of simpler steps, and from activation energy concepts that every reaction must cross an energy barrier to proceed. Here we bring those ideas together: every complex reaction is a sequence of **elementary steps**, each involving one molecule (unimolecular) or two molecules (bimolecular) colliding and reacting in a single event. The crucial feature of elementary steps is that their rate laws can be written directly from stoichiometry — a bimolecular elementary step A + B → products has rate = k[A][B], no exceptions. This is not true for overall reactions, which is precisely why we decompose them into elementary steps.
+You know from your study of reaction mechanisms that overall balanced equations often hide a sequence of simpler steps, and from activation energy concepts that every reaction must cross an energy barrier to proceed. Here we bring those ideas together: every complex reaction is a sequence of **elementary steps**, each involving one molecule (unimolecular), two molecules (bimolecular) or, rarely, three (termolecular) colliding and reacting in a single event. The crucial feature of elementary steps is that their rate laws can be written directly from stoichiometry — a bimolecular elementary step A + B → products has rate = k[A][B], no exceptions. This is not true for overall reactions, which is precisely why we decompose them into elementary steps.
 
 When a mechanism has multiple steps, one is typically the **rate-determining step** — the slowest step that acts as a bottleneck for the overall reaction. The observed rate law reflects this bottleneck. But extracting the rate law from a proposed mechanism requires careful reasoning. The **steady-state approximation** assumes that reactive intermediates (species that form and are consumed during the reaction but do not appear in the overall equation) reach a constant, low concentration quickly, so their rate of formation equals their rate of consumption. The **pre-equilibrium approximation** applies when a fast, reversible step precedes the slow step — the fast step reaches equilibrium, and you can use the equilibrium constant to express intermediate concentrations in terms of reactant concentrations. Both techniques let you eliminate intermediate concentrations from the rate law and express it purely in terms of observable species.
 

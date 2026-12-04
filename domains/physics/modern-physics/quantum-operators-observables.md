@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Physical observables (position, momentum, energy) are represented by Hermitian operators acting on wavefunctions. Position operator: x̂ψ = xψ. Momentum operator: p̂ψ = −iℏ∂ψ/∂x. Hamiltonian Ĥ represents total energy. Eigenvalues of operators are the possible measurement outcomes; eigenfunctions are states of definite value.
 
+## How It's Best Learned
+Apply p̂ = −iℏ d/dx to test functions and see which ones come back as a multiple of themselves. The plane wave e^(ikx) gives ℏk·e^(ikx), so it is an eigenfunction; sin(kx) gives −iℏk·cos(kx), so it is not. Write sin(kx) as an equal mix of e^(ikx) and e^(−ikx) to see its two possible momenta. Finally, apply x̂p̂ − p̂x̂ to a test function f and get iℏf.
+
+## Common Misconceptions
+- Applying an operator to ψ is the same as measuring the observable. (Âψ is a mathematical operation that generally produces a different function. A measurement returns an eigenvalue, with probabilities given by the Born rule.)
+- The eigenvalue equation Âψ = aψ holds for any state, with a as the measured value. (It holds for eigenstates. A general state is a superposition of eigenstates and has no single value of A.)
+- Operators can be multiplied in any order, like numbers. (x̂p̂ and p̂x̂ act differently on a wavefunction, and their difference is iℏ. This non-commuting order is the source of the position-momentum uncertainty relation.)
+
 ## Questions
 
 ```yaml

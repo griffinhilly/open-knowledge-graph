@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Merger arbitrage involves buying an acquisition target at a discount to deal price, betting the deal closes. The discount compensates for deal completion risk (regulatory rejection, financing failure, renegotiation). Target stocks trade below deal price by an amount reflecting deal risk premium, completion probability, and time to closing. Arbitrageurs profit by accurately estimating risk and pricing it.
 
+## How It's Best Learned
+Take a past cash deal and collect three numbers: the target's price after the announcement, the offer price and a likely break price. Solve p = (price − break)/(offer − break) for the implied completion probability, compare it with your own read of the regulatory and financing risks, and annualize the spread using the expected closing date.
+
+## Common Misconceptions
+- Merger arbitrage is riskless because the deal price is public. (Deals can fail, and when they do the target often falls back toward its pre-deal price, a loss several times the size of the spread.)
+- A wide spread means the target is a bargain. (A wide spread can reflect real doubt about approval or financing, a long wait to closing, or a low break price; whether it is cheap depends on how your probability estimate compares with the one the price implies.)
+- In a stock-for-stock deal, the spread is fixed at announcement. (The deal value moves with the acquirer's share price, so arbitrageurs typically short the acquirer's shares in proportion to the exchange ratio to lock in the spread.)
+- The arbitrageur's main job is valuing the target's business. (The main task is judging whether and when the deal will close: antitrust review, financing, shareholder votes and MAC clauses.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Merger arbitrage involves buying an acquisition target at a discount to deal pri
 - question: "The merger spread — the gap between the target's current stock price and the announced deal price — reflects the market's aggregate estimate of the probability that the deal will not close."
   type: true-false
   answer: true
-  explanation: "The spread is precisely this: V = p × deal_price + (1-p) × break_price. If you observe the current price and know the deal price and a reasonable break price, you can back out the implied completion probability p. A wider spread implies lower market confidence in deal completion; a narrow spread (stock near deal price) implies high confidence. Arbitrageurs compare their own probability estimate against the market's implied probability — if they believe the deal is more likely to close than the spread implies, there is an edge to exploit."
+  explanation: "Ignoring time value and risk premia, the price follows V = p × deal_price + (1-p) × break_price. If you observe the current price and know the deal price and a reasonable break price, you can back out the implied completion probability p. A wider spread implies lower market confidence in deal completion; a narrow spread (stock near deal price) implies high confidence. Arbitrageurs compare their own probability estimate against the market's implied probability — if they believe the deal is more likely to close than the spread implies, there is an edge to exploit."
 
 - question: "Experienced merger arbitrageurs spend most of their time on fundamental equity valuation of the target company to assess whether the deal price is fair."
   type: true-false
@@ -74,4 +83,4 @@ When a company announces it will acquire another at $50 per share, the target's 
 
 Formally, if *p* is the probability the deal closes, and the closing price is $50 while the break price (stock price if deal fails) is $32, then the fair value of the target today is: V = p × $50 + (1 - p) × $32. If the market sets the price at $47, we can back out the implied probability: $47 = p × $50 + (1 - p) × $32 → p = ($47 - $32) / ($50 - $32) ≈ 83%. The arbitrageur who thinks the actual completion probability is higher than 83% should buy; one who thinks it is lower should avoid or short the spread. Enterprise value calculation is central here — in a stock-for-stock deal, the "deal price" moves with the acquirer's stock price, and the arbitrageur must also model the acquirer's value to assess the real spread.
 
-The main deal risks to assess are: **regulatory risk** (antitrust and sector-specific approvals, which are public and quantifiable via regulatory timelines), **financing risk** (debt-financed deals can fail if credit markets seize), **shareholder vote risk** (especially for the acquirer in stock deals), and **material adverse change (MAC) clauses** (which allow the acquirer to walk away if the target's business deteriorates significantly before closing). Experienced merger arbitrageurs develop expertise in reading regulatory precedent and financing documentation rather than primarily in fundamental equity analysis — the valuation work was done when the deal was announced; the arbitrage is a bet on execution. The strategy earns persistent positive returns as compensation for bearing the concentrated, positively-skewed loss risk that other investors prefer to avoid.
+The main deal risks to assess are: **regulatory risk** (antitrust and sector-specific approvals, which are public and quantifiable via regulatory timelines), **financing risk** (debt-financed deals can fail if credit markets seize), **shareholder vote risk** (especially for the acquirer in stock deals), and **material adverse change (MAC) clauses** (which allow the acquirer to walk away if the target's business deteriorates significantly before closing). Experienced merger arbitrageurs develop expertise in reading regulatory precedent and financing documentation rather than primarily in fundamental equity analysis — the valuation work was done when the deal was announced; the arbitrage is a bet on execution. The strategy earns persistent positive returns as compensation for bearing the concentrated, negatively skewed loss risk that other investors prefer to avoid.

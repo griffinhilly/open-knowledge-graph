@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Unstable nuclei decay spontaneously to reach the stability curve, releasing energy via particle or photon emission. The decay rate follows exponential law N(t) = N₀ exp(−λt), where λ is the decay constant and half-life t₁/₂ = (ln 2)/λ. The three main decay modes are alpha (⁴He emission), beta (electron emission), and gamma (photon emission). Q-value (energy released) determines whether a decay is energetically allowed.
 
+## How It's Best Learned
+Simulate decay with dice. Start with 100 dice, roll them, remove every six, record the survivors, and repeat. Plot survivors against roll number: each die has a 1/6 chance per roll, so the count falls exponentially, with a "half-life" of about 3.8 rolls. Then derive N(t) = N₀e^(−λt) from dN = −λN dt and compare the curve with your data.
+
+## Common Misconceptions
+- After two half-lives the sample is completely gone. (Each half-life halves what remains, so a quarter is left after two half-lives and an eighth after three.)
+- The electron emitted in beta-minus decay comes from the atom's electron cloud. (It is created in the nucleus when a neutron turns into a proton, together with an antineutrino.)
+- Gamma decay turns the nucleus into a different element. (Gamma emission leaves Z and A unchanged. The nucleus drops from an excited state to a lower-energy state of the same nuclide.)
+- Heating or chemical reactions can noticeably speed up or slow down decay. (Nuclear energies are about a million times larger than chemical energies, so these conditions leave decay rates almost unchanged.)
+
 ## Questions
 
 ```yaml

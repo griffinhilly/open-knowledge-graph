@@ -26,6 +26,12 @@ Multifactor models extend CAPM by adding risk factors beyond market return. The 
 ## How It's Best Learned
 Regress stock returns on Fama-French factors. Compare model R² and explanatory power to single-factor CAPM. Interpret factor exposures as systematic risks.
 
+## Common Misconceptions
+- A positive alpha in a three-factor regression proves the manager has skill. (Alpha is measured against the factors included, so returns from factors left out, such as momentum or profitability, can show up as alpha.)
+- A stock's factor loadings are its CAPM beta split into parts. (Each loading is a separate slope estimated jointly with the others, and the market loading can differ from the CAPM beta; a small value stock can have a market beta below 1 and still load positively on SMB and HML.)
+- A factor that paid a premium in past data will keep paying it. (Persistence depends partly on whether the premium rewards risk or reflects mispricing that trading can erase, and the size and value premiums have looked weaker in many later samples.)
+- Adding more factors makes a model better. (More factors raise in-sample fit, but many published factors may be products of data mining, so a new factor needs to hold up out of sample.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +58,7 @@ Regress stock returns on Fama-French factors. Compare model R² and explanatory 
 - question: "The Fama-French 3-factor model explains a higher proportion of cross-sectional return variation than single-factor CAPM."
   type: true-false
   answer: true
-  explanation: "Empirically, the Fama-French 3-factor model explains roughly 90% of cross-sectional return variation across diversified portfolios, compared to about 70% for CAPM. The addition of SMB and HML factors captures systematic return patterns — the size premium and value premium — that CAPM's single market factor cannot explain. This improvement motivated the entire multifactor empirical asset pricing research program."
+  explanation: "Empirically, the Fama-French 3-factor model explains roughly 90% of the return variation of diversified portfolios, compared to about 70% for CAPM. The addition of SMB and HML factors captures systematic return patterns — the size premium and value premium — that CAPM's single market factor cannot explain. This improvement motivated the entire multifactor empirical asset pricing research program."
 
 - question: "SMB and HML are long-short portfolios with zero expected return under the null hypothesis that CAPM fully describes expected returns."
   type: true-false
@@ -69,7 +75,7 @@ Regress stock returns on Fama-French factors. Compare model R² and explanatory 
 
 CAPM tells you that a stock's expected return depends on one thing: its beta with the market portfolio. But the CAPM prediction fails systematically in the data — small-cap stocks earn higher returns than their market beta predicts, and stocks with high book-to-market ratios ("value" stocks) outperform growth stocks even after controlling for market risk. These patterns are too persistent and too large to dismiss as noise. From your study of Arbitrage Pricing Theory, you know the theoretical framework that allows multiple factors: APT says that if multiple sources of systematic risk exist that cannot be arbitraged away, expected returns should be linear in exposure to each one. Fama-French turned this theory into an empirical program, asking: which factors actually matter in the data?
 
-The **Fama-French 3-factor model** adds two long-short portfolio returns to the market excess return: **SMB** (Small Minus Big — the return of small-cap stocks minus large-cap stocks) and **HML** (High Minus Low — the return of value stocks minus growth stocks, where value/growth is measured by book-to-market ratio). A stock's expected return is then: E[Rᵢ] = Rf + βᵢ,mkt · (Rm - Rf) + βᵢ,SMB · E[SMB] + βᵢ,HML · E[HML]. Each β is estimated by regressing the stock's excess returns on the three factors. A small-cap value stock will have positive loadings on both SMB and HML, predicting a higher expected return than CAPM alone would assign. The model explains about 90% of cross-sectional return variation — dramatically better than single-factor CAPM's 70%.
+The **Fama-French 3-factor model** adds two long-short portfolio returns to the market excess return: **SMB** (Small Minus Big — the return of small-cap stocks minus large-cap stocks) and **HML** (High Minus Low — the return of value stocks minus growth stocks, where value/growth is measured by book-to-market ratio). A stock's expected return is then: E[Rᵢ] = Rf + βᵢ,mkt · (Rm - Rf) + βᵢ,SMB · E[SMB] + βᵢ,HML · E[HML]. Each β is estimated by regressing the stock's excess returns on the three factors. A small-cap value stock will have positive loadings on both SMB and HML, predicting a higher expected return than CAPM alone would assign. The model explains about 90% of the return variation of diversified portfolios, compared with about 70% for single-factor CAPM.
 
 The deeper question is *why* these factor premiums exist. Two interpretations compete. The **risk-based view** holds that small and value stocks are riskier in some dimension that CAPM's market beta misses — perhaps they're more distressed, more sensitive to economic downturns, or harder to hold during liquidity crises. Investors who bear this risk earn a premium as compensation. The **behavioral view** holds that size and value premiums reflect mispricing: investors systematically undervalue beaten-down value stocks and overpay for glamour growth stocks, and patient arbitrageurs earn returns by correcting these mispricings. The distinction matters for whether the premiums will persist (if risk-based, they should; if behavioral, smart money may eventually arbitrage them away) and for how to interpret a positive alpha (genuine outperformance, or just unpriced risk exposure?).
 

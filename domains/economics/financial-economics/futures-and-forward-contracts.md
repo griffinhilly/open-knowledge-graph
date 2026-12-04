@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Futures are standardized exchange-traded contracts obligating delivery of an asset at a future date at an agreed-upon price. Forwards are OTC equivalents. Both lock in prices but differ in standardization, liquidity, and margin requirements. Futures enable hedging, speculation, and arbitrage in commodity, stock, and interest rate markets.
 
+## How It's Best Learned
+Follow one futures position through five days of settlement prices. Start with the initial margin, add or subtract each day's price change, and mark the day a maintenance margin call would come. Then settle the same trade as a forward, once at the end. The total gain matches, ignoring interest, but the futures cash arrives and leaves day by day.
+
+## Common Misconceptions
+- Entering a forward or futures contract means paying for the asset up front. (A forward has no cash flow until delivery, and a futures position needs only a margin deposit, which is collateral rather than a purchase price.)
+- Futures and forwards are the same contract traded in different places. (Their exposure is similar, but futures are standardized, cleared through a clearinghouse and settled daily, which cuts counterparty risk and creates daily cash flows.)
+- Most futures contracts end with the asset being delivered. (Many positions are closed before expiry with an offsetting trade, and some contracts settle in cash.)
+- Speculators add nothing but volatility. (They take the other side of hedgers' trades and add liquidity, which makes it easier for hedgers to find counterparties.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ Futures are standardized exchange-traded contracts obligating delivery of an ass
     - "Futures contracts mark to market daily, transferring gains and losses between accounts each day; forwards settle only at maturity"
     - "Futures contracts cannot be used for hedging, only for speculation"
   answer: 2
-  explanation: "The key mechanical difference is daily mark-to-market settlement. Futures exchanges transfer gains and losses between accounts each day as prices move. The economic exposure is the same as a forward, but the timing of cash transfers differs fundamentally — you may pay or receive margin daily, while a forward has no cash flow until delivery. This daily settlement also eliminates counterparty credit risk (the exchange backstops each trade), unlike forwards which are bilateral."
+  explanation: "The key mechanical difference is daily mark-to-market settlement. Futures exchanges transfer gains and losses between accounts each day as prices move. The economic exposure is the same as a forward, but the timing of cash transfers differs fundamentally — you may pay or receive margin daily, while a forward has no cash flow until delivery. Daily settlement and central clearing also greatly reduce counterparty credit risk (the clearinghouse backstops each trade), unlike forwards which are bilateral."
 
 - question: "Speculators in futures markets are harmful because they cause price volatility without contributing anything productive."
   type: true-false
@@ -67,7 +76,7 @@ Futures are standardized exchange-traded contracts obligating delivery of an ass
 
 Start with the simplest version of the problem. Imagine you are a wheat farmer who will harvest 10,000 bushels in six months. The current price is $5 per bushel, but you don't know what the price will be at harvest. If prices fall to $3, your revenue collapses. You want certainty. A grain elevator operator faces the opposite risk: they need to buy wheat at harvest but worry prices will rise. Both parties have a problem that the other can solve. A **forward contract** is the bilateral agreement that resolves this: you agree today to sell 10,000 bushels in six months at $4.80 — a price you both can live with. No money changes hands now; the obligation is settled at delivery. You have locked in revenue; they have locked in cost.
 
-A **futures contract** achieves the same economic goal but is engineered for liquidity and scale. Futures are standardized by exchanges: the contract specifies exact quantity, quality, delivery location, and settlement date. Because contracts are identical, they are tradeable — a farmer can exit their position before harvest by selling the contract to someone else, without negotiating with the original counterparty. The exchange also interposes itself as buyer to every seller and seller to every buyer, eliminating counterparty credit risk. To enforce this guarantee, both parties post **initial margin** (a good-faith deposit) and daily **mark-to-market** settlement transfers gains and losses between accounts as prices move. This daily cash flow is the key mechanical difference from forwards, which settle only at maturity.
+A **futures contract** achieves the same economic goal but is engineered for liquidity and scale. Futures are standardized by exchanges: the contract specifies exact quantity, quality, delivery location, and settlement date. Because contracts are identical, they are tradeable — a farmer can exit their position before harvest by selling the contract to someone else, without negotiating with the original counterparty. The exchange also interposes itself as buyer to every seller and seller to every buyer, largely removing counterparty credit risk. To enforce this guarantee, both parties post **initial margin** (a good-faith deposit) and daily **mark-to-market** settlement transfers gains and losses between accounts as prices move. This daily cash flow is the key mechanical difference from forwards, which settle only at maturity.
 
 Your prerequisite — present value and discounting — underlies the pricing of both instruments. The **cost-of-carry model** says the fair forward price F is approximately F = S × (1 + r)^T, where S is today's spot price and r is the risk-free rate over the period T. The intuition: if you could buy the asset today and store it until the delivery date, your total cost would be the spot price plus financing costs (and storage, insurance, etc.). The forward price must equal that cost-to-carry; otherwise arbitrage profits would be available. If F > S(1+r)^T, you buy the asset spot, sell a forward, and pocket the difference. Competitive arbitrage drives the price back to fair value.
 

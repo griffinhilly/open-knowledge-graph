@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Moving clocks run slow compared to stationary clocks by a factor of γ = 1/√(1 − v²/c²)—the Lorentz factor. This effect is symmetric: each observer sees the other's clock running slow. Time dilation is not an illusion but a fundamental feature of spacetime; proper time measured along an object's worldline is invariant across frames.
 
+## How It's Best Learned
+Derive the factor from a light clock: a photon bounces between mirrors a distance L apart. In the clock's frame one round trip takes 2L/c. In a frame where the clock moves at v, the photon travels along diagonals, and the Pythagorean theorem gives 2γL/c. Then work the muon example twice, once in Earth's frame and once in the muon's frame, and confirm that both give the same fraction of muons surviving.
+
+## Common Misconceptions
+- A moving observer feels their own time running slowly. (Each observer's own clock ticks normally for them. Time dilation is a comparison of one frame's clock against clocks in another frame.)
+- Time dilation is what you see when you watch a moving clock. (What you see also includes the changing light travel time. A clock approaching at 0.6c looks as if it runs twice as fast; time dilation is what remains after removing that Doppler effect.)
+- Time dilation affects mechanical clocks but not biological aging or particle decay. (Every process in the moving frame slows by the same factor γ. If some processes did not, an observer could detect their own motion, which the first postulate rules out.)
+
 ## Questions
 
 ```yaml
@@ -39,15 +47,15 @@ Moving clocks run slow compared to stationary clocks by a factor of γ = 1/√(1
   answer: 1
   explanation: "In special relativity there is no preferred frame — 'in motion' is a frame-dependent description. From Alice's perspective, she is at rest and Bob is moving at 0.6c in the opposite direction. By the same time dilation formula, she observes Bob's clock running at 80% of her own rate. Both Bob's and Alice's observations are correct within their respective frames. This is not a contradiction; it reflects the frame-dependence of simultaneity. Each is comparing clock readings at different pairs of events, and those pairs are not the same."
 
-- question: "A muon created in the upper atmosphere has a half-life of 2.2 μs in its rest frame, but reaches Earth's surface (roughly 15 km away) in large numbers. Which calculation correctly uses the Lorentz factor?"
+- question: "A muon created in the upper atmosphere has a mean lifetime of 2.2 μs in its rest frame, but muons reach Earth's surface (roughly 15 km away) in large numbers. Which calculation correctly uses the Lorentz factor?"
   type: multiple-choice
   options:
-    - "The muon travels 15 km in about 50 μs of Earth time; with γ ≈ 22, only 50/22 ≈ 2.3 μs of proper time elapses on the muon — within its half-life"
-    - "The muon's half-life increases in the Earth frame by factor γ; with γ ≈ 22, the effective half-life is 2.2 × 22 ≈ 48 μs — long enough to reach the surface"
+    - "The muon travels 15 km in about 50 μs of Earth time; with γ ≈ 22, only 50/22 ≈ 2.3 μs of proper time elapses on the muon — about one mean lifetime"
+    - "The muon's mean lifetime increases in the Earth frame by factor γ; with γ ≈ 22, the dilated lifetime is 2.2 × 22 ≈ 48 μs — comparable to the trip time, so many muons reach the surface"
     - "Both A and B describe the same physical fact: the muon ages more slowly, consistent with γ ≈ 22, whether calculated as less proper time or longer lab-frame half-life"
     - "Time dilation only applies to artificial clocks, not to decay rates of elementary particles"
   answer: 2
-  explanation: "Both option A and B are correct descriptions of the same physical reality from different frames — which is why option C is the best answer. In the Earth frame, time dilation extends the muon's lab-frame half-life by γ ≈ 22, giving ~48 μs to traverse the ~15 km. In the muon's rest frame, length contraction reduces the 15 km to ~680 m, which takes only ~2.3 μs of proper time — within the half-life. Both calculations give the same answer (the muon survives) because proper time is invariant. This is the canonical experimental confirmation of relativistic time dilation."
+  explanation: "Both option A and B are correct descriptions of the same physical reality from different frames — which is why option C is the best answer. In the Earth frame, time dilation extends the muon's mean lifetime by γ ≈ 22, to ~48 μs, comparable to the ~50 μs needed to traverse the ~15 km. In the muon's rest frame, length contraction reduces the 15 km to ~680 m, which takes only ~2.3 μs of proper time, about one mean lifetime. Both calculations give the same answer (about e^(−2.3/2.2) ≈ 35% of the muons survive, instead of essentially none) because proper time is invariant. This is the canonical experimental confirmation of relativistic time dilation."
 
 - question: "If Alice observes Bob's clock running slow, and Bob simultaneously observes Alice's clock running slow, then one of them should be making an error."
   type: true-false

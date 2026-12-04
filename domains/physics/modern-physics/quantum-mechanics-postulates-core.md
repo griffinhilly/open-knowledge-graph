@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Quantum mechanics is built on five key postulates: (1) A quantum system is described by a state vector in Hilbert space, (2) Observables correspond to Hermitian operators, (3) Measurement outcomes are eigenvalues of operators, (4) Measurement collapses the state into an eigenstate, (5) Time evolution is governed by the Schrödinger equation. These postulates form the mathematical foundation for all quantum mechanical calculations and predictions.
 
+## How It's Best Learned
+Run all five postulates on the smallest example, a spin-1/2 particle, where states are two-component vectors and observables are 2×2 matrices. Write S_z and S_x, find their eigenvalues (±ℏ/2) and eigenvectors, compute Born probabilities for a chosen state, apply the collapse rule, and evolve the state in a magnetic field with the Schrödinger equation. The whole cycle fits on one page.
+
+## Common Misconceptions
+- The state vector is a wave moving through ordinary three-dimensional space. (It lives in an abstract Hilbert space. For two or more particles, the position wavefunction depends on all their coordinates at once, so it is not a wave in 3D space.)
+- Quantum mechanics is random at every step. (Between measurements the state evolves deterministically under the Schrödinger equation. Randomness enters through measurement outcomes.)
+- A single measurement can return the expectation value, or any value between the eigenvalues. (Each measurement returns one eigenvalue of the operator. The expectation value is an average over many runs and need not be a possible outcome.)
+
 ## Questions
 
 ```yaml

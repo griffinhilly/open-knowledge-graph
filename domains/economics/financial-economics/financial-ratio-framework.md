@@ -27,6 +27,12 @@ Financial ratios distill accounting information into dimensionless measures for 
 ## How It's Best Learned
 Build a financial ratio spreadsheet for a peer group of companies, calculate historical trends, and correlate ratios to stock returns.
 
+## Common Misconceptions
+- A high ROE shows a strong business. (ROE can also rise with debt, because debt shrinks the equity base; DuPont decomposition shows whether a high ROE comes from margins, asset turnover or a thin equity base.)
+- A ratio can be judged good or bad on its own. (A ratio needs a benchmark, such as peers and the firm's own history; a 12% ROE reads differently for a utility than for a software company.)
+- Ratios from different firms can be compared as reported. (Different accounting choices, one-time items and capital structures distort reported figures, so analysts often adjust the statements before comparing.)
+- A P/B above 1 means the stock is overpriced. (A P/B above 1 can mean the market expects the firm to earn more than its cost of capital, or that book value leaves out intangible assets.)
+
 ## Questions
 
 ```yaml
@@ -70,7 +76,7 @@ Build a financial ratio spreadsheet for a peer group of companies, calculate his
 
 Raw accounting numbers — $4 billion in net income, $80 billion in assets — tell you little on their own. Is $4 billion impressive? It depends on how much capital was deployed to generate it and how the figure compares to competitors. **Financial ratios** convert these absolute numbers into dimensionless measures that are comparable across firms of different sizes and across time. Building on the valuation fundamentals you already know, ratios are the working toolkit of equity analysts, credit officers, and corporate strategists.
 
-The ratio landscape organizes naturally into four families. **Profitability ratios** measure how efficiently the firm converts resources into earnings. Return on Equity (ROE = net income / equity) tells shareholders how much profit was generated per dollar they own. Return on Assets (ROA = net income / total assets) abstracts from financing to measure operational efficiency. Net margin (net income / revenue) tells you what fraction of each revenue dollar survives as profit. These ratios are meaningless in isolation; a 12% ROE is outstanding in regulated utilities but mediocre in software. Comparison to peers and to the firm's own history is essential.
+The ratio landscape organizes naturally into four families. **Profitability ratios** measure how efficiently the firm converts resources into earnings. Return on Equity (ROE = net income / equity) tells shareholders how much profit was generated per dollar they own. Return on Assets (ROA = net income / total assets) measures profit per dollar of assets; because net income is after interest, analysts who want a measure free of financing add back after-tax interest. Net margin (net income / revenue) tells you what fraction of each revenue dollar survives as profit. These ratios are meaningless in isolation; a 12% ROE is outstanding in regulated utilities but mediocre in software. Comparison to peers and to the firm's own history is essential.
 
 **Leverage ratios** measure financial risk — how much of the firm's assets are financed by debt rather than equity. Debt-to-equity (total debt / equity) and interest coverage (EBIT / interest expense) reveal whether the firm can service its obligations. High leverage amplifies both returns and risk: a firm with 50% debt/capital magnifies equity returns in good times and magnifies losses in downturns. Credit analysts focus heavily on interest coverage because a ratio below 1.5x signals the firm may struggle to meet interest payments. **Efficiency ratios** measure how productively the firm uses its assets — asset turnover (revenue / assets) measures sales generated per dollar of assets, while receivables days (accounts receivable / daily sales) measures how quickly customers pay.
 

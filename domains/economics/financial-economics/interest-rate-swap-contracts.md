@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 An interest rate swap exchanges fixed-rate cash flows for floating-rate (or vice versa), allowing firms to adjust their interest rate exposure without restructuring debt. Swaps are priced using bond pricing principles and the term structure. They are the most liquid OTC derivatives and widely used for asset-liability management and speculation.
 
+## How It's Best Learned
+Draw a box diagram with three arrows: the firm's loan payment to its lender, its fixed payment to the swap dealer, and the dealer's floating payment back. Cancel the matching floating legs and read off the net rate. A loan at SOFR + 1% combined with a swap paying 3% fixed for SOFR nets to 4% fixed. Then redraw it for fixed-rate bonds and a receive-fixed swap.
+
+## Common Misconceptions
+- The notional principal is exchanged when the swap starts. (Only interest payments change hands, usually netted; the notional sets their size.)
+- A swap replaces the firm's loan. (The loan stays in place; the swap is a separate contract whose payments combine with the loan's to change the net rate.)
+- A fixed payer locked in below current market rates is in a losing position. (If rates rise after the swap starts, the fixed payer pays a below-market rate while receiving higher floating payments, so the swap has gained value for that side.)
+- One side pays a premium to enter a swap. (A swap struck at the market swap rate starts with zero value to both sides; value appears as rates move.)
+
 ## Questions
 
 ```yaml

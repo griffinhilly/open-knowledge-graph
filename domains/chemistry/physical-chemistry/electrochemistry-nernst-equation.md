@@ -20,7 +20,15 @@ status: validated
 # Electrochemistry and the Nernst Equation
 
 ## Core Idea
-The Nernst equation E = E° - (RT/nF) ln(Q) relates electrochemical cell potential to the reaction quotient Q, showing how electrode potential varies with concentration. Standard cell potentials (E°) are linked to Gibbs free energy through ΔG° = -nFE°, connecting electrochemistry to thermodynamics. At equilibrium (E = 0), the equation determines the equilibrium constant. The Nernst equation explains how battery voltage drops under load and how pH affects redox potentials.
+The Nernst equation E = E° - (RT/nF) ln(Q) relates electrochemical cell potential to the reaction quotient Q, showing how electrode potential varies with concentration. Standard cell potentials (E°) are linked to Gibbs free energy through ΔG° = -nFE°, connecting electrochemistry to thermodynamics. At equilibrium (E = 0), the equation determines the equilibrium constant. The Nernst equation explains how a battery's open-circuit voltage falls as it discharges and how pH affects redox potentials.
+
+## How It's Best Learned
+Work the Daniell cell (Zn + Cu²⁺ → Zn²⁺ + Cu, E° = 1.10 V, n = 2) at 25 °C. With [Zn²⁺]/[Cu²⁺] equal to 0.01, 1 and 100, E is about 1.16 V, 1.10 V and 1.04 V, so each tenfold change in Q shifts E by only about 30 mV. Then set E = 0 to find K and see why it is enormous.
+
+## Common Misconceptions
+- Doubling every coefficient in the cell reaction doubles the cell potential. (Potential is intensive: doubling the reaction doubles n and squares Q, so (RT/nF) ln Q and E stay the same.)
+- A positive E° means the reaction runs forward under any conditions. (Direction depends on E, not E°; when Q is large enough, E turns negative and the reaction runs in reverse.)
+- Concentration changes shift the cell potential by large amounts. (Because the dependence is logarithmic, a tenfold change in Q moves E by only 59.16/n mV at 25 °C.)
 
 ## Questions
 
@@ -69,4 +77,4 @@ The equation is E = E° − (RT/nF) ln Q, where R is the gas constant, T is abso
 
 The deep connection here is thermodynamic: the Nernst equation is really just **ΔG = ΔG° + RT ln Q** rewritten in electrical terms, using the relationship ΔG = −nFE. At standard conditions (Q = 1), E equals E° and ΔG equals ΔG°. At equilibrium (Q = K), E = 0 and ΔG = 0, which gives the powerful result E° = (RT/nF) ln K — the standard cell potential directly determines the equilibrium constant. A cell with E° = +0.50 V and n = 2 has K ≈ 10¹⁷, meaning the reaction overwhelmingly favors products. This bridges the gap between the voltage you measure with a multimeter and the thermodynamic favorability of the underlying chemistry.
 
-A particularly important application is pH-dependent electrochemistry. Many half-reactions involve H⁺ ions, so their potentials shift with pH. The hydrogen electrode potential, for instance, changes by −0.05916 V per unit increase in pH at 25°C. This is the basis of pH meters — they are simply electrochemical cells whose voltage varies linearly with hydrogen ion concentration. The Nernst equation also explains concentration cells, where two identical electrodes dipped in solutions of different concentration generate a voltage purely from the concentration difference, with no net chemical change at standard conditions.
+A particularly important application is pH-dependent electrochemistry. Many half-reactions involve H⁺ ions, so their potentials shift with pH. The hydrogen electrode potential, for instance, changes by −0.05916 V per unit increase in pH at 25°C. This is the basis of pH meters — they are simply electrochemical cells whose voltage varies linearly with pH, the negative logarithm of hydrogen ion activity. The Nernst equation also explains concentration cells, where two identical electrodes dipped in solutions of different concentration generate a voltage purely from the concentration difference; E° is zero because the two half-reactions are the same.

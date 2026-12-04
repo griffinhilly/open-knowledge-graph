@@ -20,7 +20,15 @@ status: validated
 # Character Tables and Spectroscopic Selection Rules
 
 ## Core Idea
-Character tables encode how molecular orbitals, vibrational modes, and electronic states transform under point group operations, using irreducible representations (irreps). By matching symmetry properties of initial states, operators, and final states, character tables determine which transitions are symmetry-allowed and predict relative intensities. This is the computational heart of understanding IR, Raman, and UV-Vis spectroscopy.
+Character tables encode how molecular orbitals, vibrational modes, and electronic states transform under point group operations, using irreducible representations (irreps). By matching symmetry properties of initial states, operators, and final states, character tables determine which transitions are symmetry-allowed (though not how intense the allowed ones are). This is the computational heart of understanding IR, Raman, and UV-Vis spectroscopy.
+
+## How It's Best Learned
+Work water (C₂ᵥ) by hand: build the reducible representation for its 9 atomic displacements, reduce it, and remove translations and rotations to leave three vibrations (two A₁ and one B₁ or B₂, depending on axis convention). Read each mode's IR and Raman activity from the function columns. Then compare CO₂, whose symmetric stretch is Raman-only and whose other modes are IR-only.
+
+## Common Misconceptions
+- A totally symmetric (A₁) mode is IR-active in every molecule. (A mode is IR-active only if its irrep matches x, y or z; in centrosymmetric groups the totally symmetric irrep contains no dipole component, so such modes are IR-inactive.)
+- A character is the value or energy of a property under an operation. (A character is the trace of the matrix for that operation; in a group like C₂ᵥ it is +1 or −1, showing whether a function is unchanged or reversed.)
+- The number of IR peaks equals the number of vibrational modes. (A degenerate pair such as an E mode gives one band, inactive modes give none, and overtones or combination bands can add weak extra peaks.)
 
 ## Questions
 
@@ -48,12 +56,12 @@ Character tables encode how molecular orbitals, vibrational modes, and electroni
 - question: "In a molecule with an inversion center (such as CO₂ or benzene), no single vibrational mode can be both IR-active and Raman-active."
   type: true-false
   answer: true
-  explanation: "This is the mutual exclusion rule, and it follows directly from the character table. In centrosymmetric point groups (Dₙₕ, Dₙd, Cᵢ, etc.), the dipole components (x, y, z) all belong to ungerade (u) irreps, while the polarizability components (x², xy, etc.) belong to gerade (g) irreps. A vibrational mode can only belong to one irrep — either gerade or ungerade — so it can match either dipole components or polarizability components, but never both. This mutual exclusion is a powerful tool for distinguishing centrosymmetric from non-centrosymmetric structures."
+  explanation: "This is the mutual exclusion rule, and it follows directly from the character table. In centrosymmetric point groups (Dₙₕ with even n, Dₙd with odd n, D∞ₕ, Cᵢ, etc.), the dipole components (x, y, z) all belong to ungerade (u) irreps, while the polarizability components (x², xy, etc.) belong to gerade (g) irreps. A vibrational mode can only belong to one irrep — either gerade or ungerade — so it can match either dipole components or polarizability components, but never both. This mutual exclusion is a powerful tool for distinguishing centrosymmetric from non-centrosymmetric structures."
 
 - question: "The characters in a character table represent the energy eigenvalues of molecular orbitals under each symmetry operation."
   type: true-false
   answer: false
-  explanation: "Characters are not energies. A character is the trace of the matrix that represents a symmetry operation acting on a given irreducible representation. For one-dimensional irreps, the character is simply +1 (the property is unchanged by the operation), −1 (the property is reversed), or 0. For multi-dimensional irreps, it is the sum of diagonal matrix elements. Characters encode how a molecular property transforms under symmetry — which is what determines spectroscopic selection rules — not its energy."
+  explanation: "Characters are not energies. A character is the trace of the matrix that represents a symmetry operation acting on a given irreducible representation. For one-dimensional irreps, the character is simply +1 (the property is unchanged by the operation) or −1 (the property is reversed) in groups such as C₂ᵥ. For multi-dimensional irreps, it is the sum of diagonal matrix elements. Characters encode how a molecular property transforms under symmetry — which is what determines spectroscopic selection rules — not its energy."
 
 - question: "Why do chemists need to know the irreducible representation (irrep) of a vibrational mode, rather than just its frequency, to predict whether it will appear in an IR spectrum?"
   type: short-answer

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A quantum system can exist in a superposition of multiple eigenstates simultaneously, with relative amplitudes and phases determining the overall wavefunction ψ = Σ cₙφₙ. Measurement projects the system into one eigenstate with probability |cₙ|². Superposition is fundamentally different from classical uncertainty; it is an ontological feature of quantum reality.
 
+## How It's Best Learned
+Work in a two-level system with ψ = (1/√2)(φ₁ + e^(iθ)φ₂). Measured in the φ basis, each outcome has probability ½ for any θ. Now rewrite ψ in the basis φ± = (φ₁ ± φ₂)/√2: the probabilities become cos²(θ/2) and sin²(θ/2). The phase that is invisible in one basis decides the outcome in the other.
+
+## Common Misconceptions
+- A system in superposition is rapidly switching between its component states. (Nothing switches. The state is one vector, and the relative phase between its components produces interference that switching could not.)
+- An equal superposition of two states and a 50/50 random mixture of them are the same thing. (They give identical statistics in one basis but differ in others, where the superposition's relative phase changes the probabilities.)
+- Being a superposition is a fixed property of a state. (It depends on the basis. Spin-up along x is an eigenstate of S_x and an equal superposition of the two S_z eigenstates.)
+
 ## Questions
 
 ```yaml
@@ -42,11 +50,11 @@ A quantum system can exist in a superposition of multiple eigenstates simultaneo
   type: multiple-choice
   options:
     - "Yes — an eigenstate is by definition not a superposition, so both cannot be correct simultaneously"
-    - "No — the same state can be an eigenstate of one observable (spin-x) and a superposition of eigenstates of another (spin-z); whether a state 'is in superposition' depends entirely on the measurement basis"
+    - "No — the same state can be an eigenstate of one observable (spin along an axis in the xy-plane, such as x) and a superposition of eigenstates of another (spin-z); whether a state 'is in superposition' depends entirely on the measurement basis"
     - "Yes — only one correct decomposition of a quantum state exists at any time"
     - "No — all quantum states are simultaneously eigenstates of every observable"
   answer: 1
-  explanation: "An equal superposition of z-spin-up and z-spin-down is exactly the eigenstate of spin along the x-axis. Physicist A is measuring spin along z; physicist B is measuring spin along x. They are both correct, relative to their chosen basis. This is the deep insight: 'being in superposition' is not an intrinsic property of a state but a relationship between the state and a choice of observable. Every state is an eigenstate of some observable and a superposition of eigenstates of every non-commuting observable. Asking 'is this state in superposition?' without specifying the basis is not well-posed."
+  explanation: "An equal superposition of z-spin-up and z-spin-down is an eigenstate of spin along an axis in the xy-plane (the x-axis when the relative phase is 0 or π). Physicist A is measuring spin along z; physicist B is measuring spin along that axis in the xy-plane. They are both correct, relative to their chosen basis. This is the deep insight: 'being in superposition' is not an intrinsic property of a state but a relationship between the state and a choice of observable. Every state is an eigenstate of some observable and a superposition of eigenstates of most other observables. Asking 'is this state in superposition?' without specifying the basis is not well-posed."
 
 - question: "Measurement collapses a quantum superposition, projecting the system onto one eigenstate and destroying the superposition."
   type: true-false
@@ -72,4 +80,4 @@ The critical conceptual leap is understanding what this superposition *means* be
 
 **Measurement** collapses the superposition. Before you measure, the system evolves as a superposition, with each component φₙ carrying its own time evolution e^{-iEₙt/ℏ}. The relative phases between terms oscillate, driving interference phenomena like the beating between energy levels. When you perform a measurement of the observable whose eigenstates are {φₙ}, the wavefunction instantaneously projects onto one eigenstate φₙ with probability |cₙ|². After measurement, the other terms are gone — the superposition is destroyed. This is why repeated measurements of the same state (before re-preparation) do not yield a distribution: the first measurement collapses the state.
 
-The deeper lesson is that the basis matters. An electron in a superposition of spin-up and spin-down along the z-axis is simultaneously in a definite eigenstate of spin along some other axis. "Is the electron in a superposition?" is not a well-posed question without specifying: superposition of *which* observable's eigenstates? Every quantum state is an eigenstate of some observable and a superposition of eigenstates of every non-commuting observable. Superposition is not a special condition of a state — it is the generic condition, relative to most measurement bases.
+The deeper lesson is that the basis matters. An electron in a superposition of spin-up and spin-down along the z-axis is simultaneously in a definite eigenstate of spin along some other axis. "Is the electron in a superposition?" is not a well-posed question without specifying: superposition of *which* observable's eigenstates? Every quantum state is an eigenstate of some observable and a superposition of eigenstates of most other observables. Superposition is not a special condition of a state — it is the generic condition, relative to most measurement bases.

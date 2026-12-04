@@ -20,7 +20,15 @@ status: validated
 # Chain Reactions and Explosion Limits
 
 ## Core Idea
-Chain reactions proceed via initiation (rare event creating radical), propagation (radical generates another radical), and termination (radicals are removed). When propagation exceeds termination, a chain branching explosion occurs—reaction rate increases explosively. Explosion limits define regions in the temperature-pressure diagram where explosions occur. Understanding chain reactions is crucial for combustion control, industrial safety, and atmospheric chemistry.
+Chain reactions proceed via initiation (rare event creating radical), propagation (radical generates another radical), and termination (radicals are removed). When branching outpaces termination, a chain branching explosion occurs—reaction rate increases explosively. Explosion limits define regions in the temperature-pressure diagram where explosions occur. Understanding chain reactions is crucial for combustion control, industrial safety, and atmospheric chemistry.
+
+## How It's Best Learned
+Write out the H₂/O₂ mechanism and label each step as initiation, propagation, branching or termination, counting radicals in and out. Then move up the pressure axis of the explosion-limit diagram at a fixed temperature. Name what wins in each region: wall termination below the first limit, gas-phase branching between the first and second, and three-body formation of HO₂ above the second.
+
+## Common Misconceptions
+- Any chain reaction can run away into an explosion. (A linear chain keeps the radical count constant and runs at a steady rate; explosion needs branching that outpaces termination, or heat that builds faster than it escapes.)
+- Raising the pressure always makes a fuel mixture more dangerous. (In H₂/O₂, raising the pressure past the second limit can stop an explosion, because three-body collisions turn reactive H atoms into much less reactive HO₂.)
+- The vessel is just a container and does not affect the kinetics. (Near the first limit, radicals are destroyed at the walls, so vessel size and wall surface shift where the limit lies.)
 
 ## Questions
 

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Weak-form efficiency: past prices don't predict future returns (rules out technical analysis). Semi-strong: public information is instantly priced (rules out fundamental analysis for excess returns). Strong-form: all information (public and private) is priced (rare empirically). Most evidence supports semi-strong efficiency.
 
+## How It's Best Learned
+Test the weak form on real data: compute daily returns for an index, check the correlation between each day's return and the next, then backtest a moving-average crossover against buy-and-hold after a realistic trading cost. Then sort strategies by the information they use (past prices, public news, private news) to match each with the form of efficiency it would contradict.
+
+## Common Misconceptions
+- Efficient markets mean prices do not move much. (Efficiency means prices respond quickly to new information, so they can move sharply; what it rules out is predictable, exploitable moves.)
+- Weak-form efficiency means all analysis is useless. (The weak form rules out profits only from past prices and volume; it says nothing about public fundamentals or private information.)
+- Evidence against strong-form efficiency also refutes the weaker forms. (The forms are nested the other way: semi-strong implies weak, but insider trading profits, which violate the strong form, do not by themselves violate the weaker forms.)
+- An efficient market prices every stock at its true value. (Efficiency means no one can reliably profit from available information after costs; prices can still be wrong, as long as the errors cannot be predicted and exploited.)
+
 ## Questions
 
 ```yaml

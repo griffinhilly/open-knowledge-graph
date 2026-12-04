@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Hedging uses derivatives to offset or reduce exposure to unwanted risks (interest rate, currency, commodity, or equity price risk). Perfect hedges reduce risk to zero; imperfect hedges reduce but do not eliminate risk. The cost of hedging (option premiums or forward discounts) must be weighed against the benefit of reduced uncertainty.
 
+## How It's Best Learned
+Lay out an airline's fuel bill in a two-column table. Futures are bought at $2.50 a gallon, and spot ends at $3.00 in one column and $2.00 in the other. Unhedged, the airline pays $3.00 or $2.00. Hedged, a $0.50 futures gain or loss brings both to $2.50. Then swap in a cross-hedge that moves only partly with jet fuel and watch the two columns drift apart.
+
+## Common Misconceptions
+- A hedge that loses money on the derivative was a mistake. (The aim is to cut uncertainty; when prices move favorably, the derivative loss offsets the gain on the exposure, which is the hedge working as designed.)
+- A hedge removes all risk. (Basis risk remains when the derivative's asset, location or date differs from the exposure, and a poorly sized hedge leaves residual risk.)
+- Firms should hedge every risk they face. (Shareholders can diversify many risks themselves; firm-level hedging adds most value when swings in cash flow could cause costly distress or force the firm to pass up good projects.)
+- Hedging with futures is free because no premium is paid. (Futures give up gains from favorable moves and require margin, and options charge an explicit premium; either way, certainty has a price.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Multiples-based valuation (P/E, P/B, EV/EBITDA, PEG) values a company by comparing it to similar firms' market prices relative to earnings or book value. These methods are faster than DCF but assume relative valuation accuracy. Multiples must be adjusted for differences in growth rates, risk, and capital structure.
 
+## How It's Best Learned
+Build the multiples table yourself for five peers: P/E, P/B, EV/EBITDA and PEG for each, then the median of each column. Apply the median P/E to a target's EPS and the median EV/EBITDA to its EBITDA, convert the second result to equity value, and compare the two. When they disagree, trace the gap to growth, debt or accounting differences before trusting either.
+
+## Common Misconceptions
+- A low P/E means a stock is cheap. (A low P/E can reflect slow expected growth, high risk or earnings expected to fall; it points to cheapness once those differences are accounted for.)
+- A stock trading at the peer median multiple is fairly valued. (Multiples measure value relative to peers, so if the whole peer group is overpriced, a target at the median is overpriced too.)
+- A PEG below 1 reliably marks an undervalued stock. (PEG assumes P/E rises in step with growth and ignores risk and how long the growth will last, so it works as a rough screen rather than a verdict.)
+- P/B is equally useful in every industry. (Book value is a fair anchor for firms whose assets are mostly financial, such as banks, but it understates value where brands, software and other intangibles drive earnings.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +56,7 @@ Multiples-based valuation (P/E, P/B, EV/EBITDA, PEG) values a company by compari
     - "Because EV/EBITDA is calculated from market data while P/E requires accounting earnings, which can be manipulated"
     - "Because P/E only works for companies that pay dividends, while EV/EBITDA works for all companies"
   answer: 1
-  explanation: "P/E compares equity market cap to net earnings (post-interest). A highly leveraged firm pays more interest, reducing net earnings and inflating P/E — making it look expensive even if its underlying business is equally productive. EV (enterprise value = market cap + net debt) captures the value of the whole business to all capital providers. EBITDA is pre-interest, so it represents operating cash flow before financing decisions. Together, EV/EBITDA lets you compare how the market values underlying business operations independent of financing choices — essential when capital structures differ."
+  explanation: "P/E compares equity market cap to net earnings (post-interest). A highly leveraged firm pays more interest, which reduces net earnings while its equity value is also lower, so its P/E can look high or low for reasons of financing alone, even if its underlying business is equally productive. EV (enterprise value = market cap + net debt) captures the value of the whole business to all capital providers. EBITDA is pre-interest, so it represents operating cash flow before financing decisions. Together, EV/EBITDA lets you compare how the market values underlying business operations independent of financing choices — essential when capital structures differ."
 
 - question: "If every company in a sector has its P/E ratio inflated by speculative enthusiasm, using comps-based valuation will still show a target company as 'fairly valued' relative to its peers, even though it may be expensive in absolute terms."
   type: true-false

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The uncertainty principle Δx Δp ≥ ℏ/2 emerges from the canonical commutation relations and represents a fundamental limit on simultaneous precision. The product of uncertainties is minimized for Gaussian states. This is not a limitation of measurement apparatus but a consequence of the wave nature of quantum objects; it reflects the quantum state itself, not observational error.
 
+## How It's Best Learned
+Do the Robertson proof once in full for general Â and B̂, then specialize to x̂ and p̂. Check the bound on a Gaussian ψ(x) ∝ e^(−x²/4σ²): Δx = σ and, from its Fourier transform, Δp = ℏ/(2σ), so the product is exactly ℏ/2. Repeat for the particle-in-a-box ground state, where ΔxΔp ≈ 0.57ℏ, above the bound.
+
+## Common Misconceptions
+- Every state sits exactly at ΔxΔp = ℏ/2. (The relation is a lower bound. Gaussian wavepackets reach it, and other states give a larger product.)
+- Two operators that do not commute force both uncertainties above zero in every state. (The bound ½|⟨[Â, B̂]⟩| depends on the state. For L_x and L_y it is (ℏ/2)|⟨L_z⟩|, which is zero in an ℓ = 0 state, where both have the exact value 0.)
+- The derivation shows that measuring x disturbs p. (The Robertson proof uses only the state and the commutator. No measurement or disturbance enters the argument.)
+
 ## Questions
 
 ```yaml

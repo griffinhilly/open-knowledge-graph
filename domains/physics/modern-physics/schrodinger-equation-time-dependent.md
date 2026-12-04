@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The time-dependent Schrödinger equation, iℏ ∂ψ/∂t = Ĥψ, describes how a quantum state evolves in time. The Hamiltonian operator Ĥ contains the kinetic and potential energy of the system. Solutions are wavefunctions ψ(r,t) whose squared magnitude |ψ|² gives the probability density for finding the particle at position r at time t.
 
+## How It's Best Learned
+Build a two-state superposition and watch it move. Take the first two box states, ψ = (φ₁e^(−iE₁t/ℏ) + φ₂e^(−iE₂t/ℏ))/√2, and plot |ψ|² at several times. The density sloshes from one side of the box to the other with period h/(E₂ − E₁). Then plot a single eigenstate the same way and see that its density does not change.
+
+## Common Misconceptions
+- The phase factor e^(−iEt/ℏ) makes the probability density of an energy eigenstate oscillate. (The factor has magnitude 1 and drops out of |ψ|². The density changes in time only when two or more different energies are present.)
+- The i in the equation is a convenience that could be dropped. (Without i the equation becomes a diffusion-type equation with real coefficients, whose solutions grow or decay instead of keeping the total probability fixed. The i gives wave-like evolution that conserves probability.)
+- The equation tells you where the particle is at each moment. (It gives the evolution of ψ, from which you get the probabilities of where the particle will be found. It does not give a trajectory.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +80,4 @@ The equation iℏ ∂ψ/∂t = Ĥψ has a remarkable structure. The left side in
 
 For energy eigenstates — states where Ĥψ = Eψ — the time-dependent equation has a clean solution: ψ(r,t) = ψ(r,0) e^{−iEt/ℏ}. This **phase factor** e^{−iEt/ℏ} oscillates in time but never changes the probability distribution |ψ|², since |e^{−iEt/ℏ}| = 1. This is why energy eigenstates are called **stationary states** — their measurable properties don't evolve. The frequency of oscillation is f = E/h, connecting quantum energy to the Einstein relation E = hf you know from photons.
 
-The real power of the time-dependent equation appears for superposition states. A **wavepacket** — a localized quantum particle — is built from a continuous distribution of energy eigenstates, each oscillating at its own frequency E/ℏ. As these components interfere constructively and destructively over time, the packet spreads and moves. This spreading is not a flaw but the quantum prediction: a particle with momentum spread Δp will develop position spread Δx ≥ ℏ/(2Δp) over time, consistent with the uncertainty principle. The TDSE governs all of this evolution exactly, from the simplest two-state oscillation to the complex dynamics of many-body systems.
+The real power of the time-dependent equation appears for superposition states. A **wavepacket** — a localized quantum particle — is built from a continuous distribution of energy eigenstates, each oscillating at its own frequency E/ℏ. As these components interfere constructively and destructively over time, the packet spreads and moves. This spreading is not a flaw but the quantum prediction: a free packet with momentum spread Δp eventually widens at a rate of about Δp/m, so a packet that starts narrow (large Δp) spreads fast. The uncertainty bound Δx ≥ ℏ/(2Δp) holds at every instant along the way. The TDSE governs all of this evolution exactly, from the simplest two-state oscillation to the complex dynamics of many-body systems.

@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Alliteration repeats initial consonant sounds across words, creating acoustic texture, emphasis, and mnemonic effect. In poetry, alliteration can bind lines together musically, highlight important concepts, or create particular emotional tones through phonetic repetition.
 
+## How It's Best Learned
+Read a line aloud as written, then again with the alliterating words swapped for synonyms that start with different sounds, and note what is lost. Group examples by consonant type, such as stops (/p/, /k/), fricatives (/s/, /f/) and nasals (/m/), and say each group aloud to feel how the mouth makes them. Then ask whether the repeated sound supports or works against the line's meaning.
+
+## Common Misconceptions
+- Alliteration means words that start with the same letter. (It depends on sound: "city" and "cat" share a first letter but not a first sound, while "phone" and "fish" alliterate.)
+- Alliterating words have to sit side by side. (Alliteration can link stressed words spread across a line; in Old English verse it ties together stressed syllables on both sides of the mid-line pause.)
+- Naming the alliteration finishes the analysis. (The analysis starts there and asks what the particular repeated consonant does and whether it supports, counters or ironizes the meaning.)
+- A given sound carries the same effect everywhere, so /s/ always suggests snakes or secrecy. (The effect depends on context; the same /s/ can sound stealthy in one line and soft or soothing in another.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Alliteration repeats initial consonant sounds across words, creating acoustic te
     - "It indicated which lines were composed by different scops or oral poets contributing to the tradition"
     - "It enforced a strict syllable count within each half-line of the alliterative meter"
   answer: 0
-  explanation: "Before rhyme became dominant in English verse (a relatively late historical development), alliteration was the structural backbone. Old English alliterative meter organized four-stress lines so that at least three stressed syllables in each line shared an initial consonant — not as decoration, but as the mechanism that held the line together and made it recognizable as verse. Understanding this historical context shows why alliteration is so deeply embedded in English: it predates rhyme as a formal device and persists in proverbs, headlines, and poetry as a structural and aesthetic resource."
+  explanation: "Before rhyme became dominant in English verse (a relatively late historical development), alliteration was the structural backbone. Old English alliterative meter organized four-stress lines so that two or three of the four stressed syllables in each line shared an initial consonant — not as decoration, but as the mechanism that held the line together and made it recognizable as verse. Understanding this historical context shows why alliteration is so deeply embedded in English: it predates rhyme as a formal device and persists in proverbs, headlines, and poetry as a structural and aesthetic resource."
 
 - question: "Phonaesthesia refers to cases where the acoustic quality of repeated consonants reinforces or complements the semantic meaning of the words — for instance, hissing /s/ sounds in a passage describing stealth or deception."
   type: true-false
@@ -70,7 +79,7 @@ Alliteration repeats initial consonant sounds across words, creating acoustic te
 
 ## Explainer
 
-From your study of sound devices in poetry, you know that poetry is an art of both meaning and sound — that the auditory surface of a poem carries expressive weight alongside its semantic content. **Alliteration** is the oldest and most pervasive of the sound devices in English: the repetition of initial consonant sounds across adjacent or nearby words. Before rhyme became the dominant organizing principle of English verse (a relatively late development), alliteration was the structural backbone. Old English poetry — *Beowulf*, for instance — is built on four-stress alliterative lines in which at least three stressed syllables in each line share an initial consonant. The technique is so deeply embedded in English that it persists everywhere from poetry to proverb ("sink or swim," "do or die") to headlines.
+From your study of sound devices in poetry, you know that poetry is an art of both meaning and sound — that the auditory surface of a poem carries expressive weight alongside its semantic content. **Alliteration** is the oldest and most pervasive of the sound devices in English: the repetition of initial consonant sounds across adjacent or nearby words. Before rhyme became the dominant organizing principle of English verse (a relatively late development), alliteration was the structural backbone. Old English poetry — *Beowulf*, for instance — is built on four-stress alliterative lines in which two or three of the four stressed syllables in each line share an initial consonant. The technique is so deeply embedded in English that it persists everywhere from poetry to proverb ("sink or swim," "do or die") to headlines.
 
 The acoustic effect of alliteration depends on which consonant is repeated. Your background in articulatory phonetics gives you the tools to understand why. Hard stops like /k/, /t/, and /p/ produce percussive, emphatic effects — "crack, clap, clatter" — because the airflow is fully blocked and released. Fricatives like /s/, /f/, and /sh/ produce smoother, more sinuous or hissing effects. Liquids like /l/ and /r/ feel flowing and graceful. When Keats writes of "season of mists and mellow fruitfulness," the /m/ sounds are labial and resonant, contributing to the warmth and fullness the poem describes. When Gerard Manley Hopkins writes "I caught this morning morning's minion," the insistent /m/ creates an incantatory, almost obsessive intensity. The poet chooses the consonant in part for what it does in the mouth and ear.
 

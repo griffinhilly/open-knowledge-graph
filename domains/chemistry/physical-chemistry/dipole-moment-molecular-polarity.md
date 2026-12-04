@@ -22,7 +22,16 @@ status: validated
 # Dipole Moment and Molecular Polarity
 
 ## Core Idea
-Dipole moment μ measures charge separation in a molecule (μ = q·r) and determines polarity and reactivity. Individual bond dipoles add vectorially; molecular geometry determines whether bond dipoles cancel (nonpolar) or sum (polar). Dipole moments can be calculated from electronegativity differences or measured spectroscopically. Molecular polarity predicts solubility, boiling point, reactivity, and intermolecular interactions.
+Dipole moment μ measures charge separation in a molecule (μ = q·r) and determines polarity and reactivity. Individual bond dipoles add vectorially; molecular geometry determines whether bond dipoles cancel (nonpolar) or sum (polar). Dipole moments can be roughly estimated from electronegativity differences and geometry, or measured spectroscopically. Molecular polarity predicts solubility, boiling point, reactivity, and intermolecular interactions.
+
+## How It's Best Learned
+Draw bond dipoles as arrows on the 3D structure and resolve each into components along the symmetry axis. For water, two O–H dipoles at 104.5° add to 2μ_OH cos(52.25°). Then compare pairs that differ in one feature: CO₂ against bent SO₂, CCl₄ against CHCl₃, and NH₃ against NF₃, where lone pairs change the result.
+
+## Common Misconceptions
+- A molecule with polar bonds must be polar. (Symmetric arrangements such as linear CO₂ or tetrahedral CCl₄ cancel the bond dipoles to zero.)
+- The electronegativity difference alone sets the molecular dipole. (Geometry and lone pairs also contribute, which is why NF₃ has a much smaller dipole than NH₃ even though N–F bonds are more polar.)
+- A nonpolar molecule has no charge separation anywhere. (CO₂ has zero net dipole but polar bonds and a quadrupole moment, and any molecule gains an induced dipole in an electric field.)
+- The dipole arrow points the same way in every textbook. (Chemists often draw the arrow toward the negative end, while the physics dipole vector points from negative to positive charge.)
 
 ## Questions
 

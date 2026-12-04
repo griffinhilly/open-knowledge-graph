@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Time intervals measured in a moving frame are longer than proper time (the time measured in the frame where events occur at the same location). The relationship is Δt = γΔt₀, where Δt₀ is proper time. This time dilation is real and measurable, not a mere perceptual effect—muon decay in the upper atmosphere provides direct experimental confirmation.
 
+## How It's Best Learned
+For each problem, name the two events first, then find the frame in which they happen at the same place; a clock in that frame measures Δt₀. Practice on the muon (creation and arrival at the ground) and on a ship passing two Earth beacons. Then work a twin trip with numbers: at 0.6c to a star 3 light-years away and back, Earth clocks show 10 years and the traveler's clock shows 8.
+
+## Common Misconceptions
+- "Proper time" means the correct time, and other frames measure it wrongly. ("Proper" here means "own": it is the time read by a clock present at both events. Coordinate times in other frames are equally valid measurements.)
+- Δt = γΔt₀ can be used with either observer's interval as Δt₀. (Δt₀ must be the interval between two events at the same place in some frame. If neither observer sees the events at one place, neither measures proper time, and the full Lorentz transformation is needed.)
+- Because proper time is the minimum interval, the straight inertial path between two events has the least proper time. (Among worldlines joining the same two events, the inertial one has the most proper time. Proper time is the minimum when compared with the coordinate times that other inertial frames assign to the same pair of events.)
+
 ## Questions
 
 ```yaml

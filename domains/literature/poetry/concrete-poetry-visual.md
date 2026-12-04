@@ -30,6 +30,11 @@ Poetry where the visual appearance and spatial arrangement of words on the page 
 ## How It's Best Learned
 Study visual concrete poems (e.g., by Eugen Gomringer, Dieter Rot) and consider how meaning emerges from spatial arrangement. Practice creating simple visual poems where shape and pattern carry semantic weight. Experiment with typography, orientation, and negative space.
 
+## Common Misconceptions
+- A concrete poem is a poem shaped like the thing it describes. (Some are, but many use grids, gaps, repetition or typography instead of a picture; Gomringer's "silencio" is a rectangle of words around an empty space.)
+- The words in a concrete poem are decoration, so their meaning does not matter. (The words still carry meaning; the effect comes from how their sense interacts with their arrangement on the page.)
+- A concrete poem keeps its meaning when read aloud or retyped as ordinary lines. (Much of its meaning sits in layout and white space, which disappear in a reading or a plain-text copy.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Internal rhyme occurs when words within a single line or across adjacent lines (rather than at line ends) rhyme with one another. Internal rhyme creates tightness, speed, and circularity, often emphasizing particular phrases and accelerating the reader's movement.
 
+## How It's Best Learned
+Read a few stanzas of Poe's "The Raven" aloud and underline each rhyme that falls before the end of a line, then do the same with a poem that rhymes only at line ends. For each internal rhyme, write the two words it pairs and what the pairing connects. Writing a line with one internal rhyme, then two, shows when the device starts to feel forced.
+
+## Common Misconceptions
+- Rhyme only counts when it falls at the end of a line. (Rhyme can link words inside one line, or a word inside a line with a word in the next; that is internal rhyme.)
+- Internal rhyme is decoration with no bearing on meaning. (Linking two words by sound invites the reader to link them in sense, as "room" and "doom" are joined in "In the moon-lit room I found my doom.")
+- Internal rhyme follows a fixed scheme the way end rhyme does. (Some poems, such as "The Raven," place it regularly, but in many poems it appears locally and irregularly, which helps it stand out.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ Internal rhyme occurs when words within a single line or across adjacent lines (
 
 From your study of rhyme scheme, you know that end rhyme — matching sounds at the close of lines — creates a kind of formal punctuation. It marks the boundary of the poetic unit and pulls lines into relationship with each other across the white space between them. **Internal rhyme** works differently because it operates *within* the line rather than at its edges, creating sonic knots that tighten individual phrases rather than binding lines together across breaks.
 
-The most immediate effect of internal rhyme is speed. When two words within the same line rhyme, the ear connects them instantly, and the rhythmic energy of the line accelerates. Edgar Allan Poe's *The Raven* exploits this to compulsive effect: "Once upon a midnight dreary, while I pondered, weak and weary" packs rhyme so densely — *dreary/weary* as end rhymes, but also the internal patterning — that the line feels driven forward by its own sonic momentum. The technique suits content involving obsession, momentum, or inescapability: the form enacts the meaning by making the line feel like it cannot stop.
+The most immediate effect of internal rhyme is speed. When two words within the same line rhyme, the ear connects them instantly, and the rhythmic energy of the line accelerates. Edgar Allan Poe's *The Raven* exploits this to compulsive effect: "Once upon a midnight dreary, while I pondered, weak and weary" packs rhyme so densely — *dreary* at the mid-line pause rhyming with *weary* at the line's end — that the line feels driven forward by its own sonic momentum. The technique suits content involving obsession, momentum, or inescapability: the form enacts the meaning by making the line feel like it cannot stop.
 
 Internal rhyme also creates **emphasis by proximity**. When two words within a single phrase rhyme, they pull toward each other semantically as well as sonically — the rhyme implies a connection between the concepts, inviting readers to ask what they share. "In the moon-lit room I found my doom" uses the rhyme to draw room and doom into relationship. The line does not need to argue for that connection explicitly; the sonic link does the interpretive work. This makes internal rhyme a tool for compression: it encodes associations that prose would need several sentences to establish.
 

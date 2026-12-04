@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 A couplet is two consecutive lines, typically rhymed (AA, BB, etc.). Couplets create closure and epigrammatic compression; the rhyming couplet enforces syntactic completeness and is the foundation of many closed forms and the heroic couplet tradition.
 
+## How It's Best Learned
+Read a run of Pope's heroic couplets aloud and, for each pair, write one word for what the second line does to the first: confirms, qualifies, reverses or deflates. Then read a Shakespearean sonnet and compare its closing couplet with the twelve lines before it. Writing a few couplets of your own shows how the rhyme pushes a thought to finish within two lines.
+
+## Common Misconceptions
+- Any two lines that rhyme make a couplet. (A couplet is two consecutive lines working as a unit; in an ABAB stanza, lines 1 and 3 rhyme but do not form a couplet.)
+- A couplet has to rhyme. (Most English couplets do, and the heroic couplet does by definition, but a two-line stanza without rhyme is also called a couplet.)
+- Every couplet is a closed, self-contained statement. (Many heroic couplets close at the rhyme, but poets also write open couplets whose sentences run on into the next pair.)
+- A sonnet's final couplet only needs to restate the theme. (The closing couplet conventionally turns, sums up or reframes the poem; when it only repeats, readers tend to feel it as flat.)
+
 ## Questions
 
 ```yaml
@@ -63,7 +72,7 @@ A couplet is two consecutive lines, typically rhymed (AA, BB, etc.). Couplets cr
 
 You've learned how rhyme schemes work — how poets organize the pattern of end sounds in a poem (ABAB, ABBA, and so on). The couplet is the smallest rhyme unit: just two lines sharing a rhyme. But that compactness is what makes it powerful. Two lines that rhyme complete a thought and close it. The rhyme is not just sound — it is **closure**.
 
-A **couplet** (AA) is the most basic formal unit in English poetry, and it is also one of the most demanding. Because the unit is so short, every word carries enormous weight. There is no room for setup: the couplet must arrive, deliver, and conclude. This constraint generates the **epigrammatic** quality that the couplet is famous for — dense, quotable, statement-like. Think of Pope's "To err is human, to forgive divine": the balance of the two lines, the parallel structure, and the final rhyme combine to make an observation feel like a law.
+A **couplet** (AA) is the most basic formal unit in English poetry, and it is also one of the most demanding. Because the unit is so short, every word carries enormous weight. There is no room for setup: the couplet must arrive, deliver, and conclude. This constraint generates the **epigrammatic** quality that the couplet is famous for — dense, quotable, statement-like. Think of Pope's "To err is human, to forgive, divine," the line that closes a couplet in *An Essay on Criticism*: the balance of the line's two halves, the parallel structure, and the closing rhyme combine to make an observation feel like a law.
 
 The **heroic couplet** — iambic pentameter rhyming AA BB CC — is the dominant form of English verse from the late seventeenth to the early nineteenth century. Dryden, Pope, and Johnson used it for satire, argument, translation, and narrative. The form rewards compression and wit. The first line often introduces a proposition or situation; the second line turns, qualifies, or punctures it. That slight surprise in the second line — the **turn** that the rhyme closes — is where the energy lives. Reading heroic couplets well means expecting that turn and asking: in what direction did the second line shift, and what does that shift mean?
 

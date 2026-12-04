@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When molecules absorb photons, electrons transition from lower to higher energy levels, creating excited states with different electronic configurations. Excited states have different geometries, polarities, and chemical reactivity compared to ground states. Relaxation occurs through radiative (fluorescence, phosphorescence) or non-radiative (internal conversion, intersystem crossing) pathways. Understanding excited state dynamics is essential for photochemistry, photosynthesis, and photovoltaics.
 
+## How It's Best Learned
+Draw a Jablonski diagram and label every arrow with its process and typical timescale, from absorption (about 10⁻¹⁵ s) to phosphorescence (microseconds to seconds). Then overlay the absorption and fluorescence spectra of a rigid aromatic such as anthracene to see the Stokes shift and the near mirror-image shapes. Finally, use an orbital diagram to show how formaldehyde's n→π* excitation weakens the C=O bond.
+
+## Common Misconceptions
+- An excited molecule is the same molecule with extra energy, so it keeps its ground-state shape. (The new electron configuration gives a new potential energy surface; formaldehyde's n→π* state is non-planar with a longer C=O bond.)
+- Every absorbed photon comes back out as emitted light. (Internal conversion and intersystem crossing compete with emission, so many molecules return to the ground state without emitting.)
+- Fluorescence comes from whichever excited state the photon reached. (In most molecules fast relaxation brings the population to S₁ before emission, known as Kasha's rule, so the emission spectrum barely depends on excitation wavelength.)
+
 ## Questions
 
 ```yaml

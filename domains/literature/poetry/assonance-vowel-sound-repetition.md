@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Assonance repeats vowel sounds within a line or passage, creating internal harmony and reinforcing emotional tone. Unlike rhyme, assonance need not occur at line ends and can subtly bind entire stanzas through sonic echo.
 
+## How It's Best Learned
+Read a passage aloud and underline the stressed vowel sound in each important word, then group the words by sound, not spelling. Pairs like "rain/reign/rein" (one vowel, three spellings) and "bread/bead" (similar spelling, different vowels) train the ear to ignore the page. Then compare a line heavy in long open vowels with one heavy in short vowels and note which moves faster.
+
+## Common Misconceptions
+- Assonance is a kind of rhyme that has to fall at the ends of lines. (Assonance can occur anywhere in a line or passage, and it matches only the vowel sound, while full rhyme also matches the consonants that follow it.)
+- Words that share a vowel letter share assonance. (Assonance is about sound: "cow" and "crow" share the letters "ow" but not the vowel sound, while "blue" and "through" share a vowel sound with different spellings.)
+- Any vowels close together create assonance. (The vowel sounds have to match or nearly match, as in "time" and "fine"; "could" and "stop" sit close but share no vowel sound.)
+
 ## Questions
 
 ```yaml

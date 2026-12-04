@@ -1,0 +1,104 @@
+domains/chemistry/physical-chemistry/adsorption-isotherms-kinetics.md	how	3	0	ok
+domains/chemistry/physical-chemistry/adsorption-isotherms-kinetics.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/adsorption-thermodynamics-entropy.md	how	3	0	ok
+domains/chemistry/physical-chemistry/adsorption-thermodynamics-entropy.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/adsorption-thermodynamics-entropy.md	old:q:1:question	1	1	fixed	writer flag 3: stem gave only ΔH, so option D (cannot tell without entropy) was defensible; added "assuming both have similar entropies of adsorption" so key B is unambiguous
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	how	3	0	ok
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	old:explainer	2	2	fixed	writer flags 1-2: simple Hückel gives square cyclobutadiene zero delocalization energy (4α+4β = two ethylenes), so the destabilization is now attributed to real cyclobutadiene, not the Hückel diagram; n=2 examples "naphthalene and the cyclodecapentaenyl system" replaced ([10]annulene is non-aromatic) with the cyclooctatetraene dianion and naphthalene as a fused-ring extension
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	old:q:1:options	1	1	fixed	writer flag 2: distractor "Cyclodecapentaene with 8 π electrons" is self-contradictory (cyclodecapentaene has 10); changed to the dication, and matched the explanation
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	old:q:2:explanation	1	1	fixed	writer flag 1: claimed the Hückel diagram shows cyclobutadiene less stable than isolated double bonds; simple Hückel gives zero delocalization energy
+domains/chemistry/physical-chemistry/aromaticity-huckel-rule-pi-system.md	old:q:4:answer	1	1	fixed	same Hückel error as q:2; now says simple Hückel gives zero delocalization energy and real cyclobutadiene is higher in energy
+domains/chemistry/physical-chemistry/arrhenius-equation-temperature-dependence.md	how	3	0	ok
+domains/chemistry/physical-chemistry/arrhenius-equation-temperature-dependence.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/arrhenius-equation-temperature-dependence.md	old:explainer	1	1	fixed	writer flag 6: unimolecular A "10⁸–10¹³ s⁻¹" lower bound far too low; now "often around 10¹³ s⁻¹ for gas-phase unimolecular reactions"
+domains/chemistry/physical-chemistry/arrhenius-equation-temperature-dependence.md	old:q:4:explanation	1	0	noted	"roughly quadruple" for Ea = 100 kJ/mol; actual factor 300-310 K is about 3.6 (How section). Loose, not changed
+domains/chemistry/physical-chemistry/arrhenius-rate-constants-temperature.md	how	3	0	ok
+domains/chemistry/physical-chemistry/arrhenius-rate-constants-temperature.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/arrhenius-rate-constants-temperature.md	old:explainer	1	0	noted	writer flag 7: "double or triple" for Ea 50-100 kJ/mol; at 100 kJ/mol the factor is about 3.6. Loose, not changed
+domains/chemistry/physical-chemistry/autocatalytic-reactions-mechanisms.md	how	3	0	ok
+domains/chemistry/physical-chemistry/autocatalytic-reactions-mechanisms.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/autocatalytic-reactions-mechanisms.md	old:q:1:explanation	1	1	fixed	"S-shaped curve ... absent in all linear (non-autocatalytic) reaction systems" is false (product of consecutive A→I→P is sigmoidal; contradicts the new misconception bullet 2); now limited to the reactant curve of a simple first-order decay
+domains/chemistry/physical-chemistry/autocatalytic-reactions-mechanisms.md	old:q:4:answer	1	1	fixed	listed "sigmoidal kinetics" among behaviors impossible in linear ODE systems; removed it and said "sustained oscillations"
+domains/chemistry/physical-chemistry/autocatalytic-reactions-mechanisms.md	old:core	1	0	noted	writer flag 5: iodine clock as a classic autocatalytic example; common variants are scavenger-depletion clocks, some (Landolt) have autocatalytic steps. Not certain enough to change
+domains/chemistry/physical-chemistry/bimolecular-collision-dynamics-trajectory.md	how	2	0	ok
+domains/chemistry/physical-chemistry/bimolecular-collision-dynamics-trajectory.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/bimolecular-collision-dynamics-trajectory.md	old:q:1:explanation	1	1	fixed	writer flag 4: compared length b_max with an area and said p is less than one without exception; now "usually less than one: πb²_max is usually smaller than the hard-sphere collision cross-section"
+domains/chemistry/physical-chemistry/bimolecular-collision-dynamics-trajectory.md	old:q:2:explanation	1	1	fixed	writer flag 4: "steric factor p (always ≤ 1)" false; harpoon reactions such as K + Br₂ have p > 1
+domains/chemistry/physical-chemistry/boltzmann-distribution-molecular-populations.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/boltzmann-distribution-molecular-populations.md	old:q:2	1	1	fixed	"all energy levels approach equal population" is false for degenerate levels (and contradicts the new state-vs-level bullet); question and explanation now say quantum states
+domains/chemistry/physical-chemistry/brunnauer-emmett-teller-bET-theory.md	how	4	0	ok
+domains/chemistry/physical-chemistry/brunnauer-emmett-teller-bET-theory.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/brunnauer-emmett-teller-bET-theory.md	old:q:1:explanation	1	1	fixed	writer flag 8: micropores fill by micropore filling, not capillary condensation (a mesopore process)
+domains/chemistry/physical-chemistry/brunnauer-emmett-teller-bET-theory.md	old:q:1:explanation	1	0	noted	"physically meaningless as surface area" overstated; IUPAC treats microporous BET values as an apparent area (as the new bullet 4 says). Not changed
+domains/chemistry/physical-chemistry/brunnauer-emmett-teller-bET-theory.md	old:frontmatter	1	0	noted	writer flag 8: topic ID misspells Brunauer as "brunnauer"; frontmatter not touched
+domains/chemistry/physical-chemistry/canonical-ensemble-physical-chemistry.md	how	4	0	ok
+domains/chemistry/physical-chemistry/canonical-ensemble-physical-chemistry.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/chain-reactions-explosion-limits.md	how	3	0	ok
+domains/chemistry/physical-chemistry/chain-reactions-explosion-limits.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/chain-reactions-explosion-limits.md	old:core	1	1	fixed	writer flag 9: "When propagation exceeds termination" changed to branching; linear propagation alone does not explode
+domains/chemistry/physical-chemistry/character-tables-spectroscopic-applications.md	how	4	0	ok
+domains/chemistry/physical-chemistry/character-tables-spectroscopic-applications.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/character-tables-spectroscopic-applications.md	old:core	1	1	fixed	writer flag 11: character tables do not predict relative intensities; now "(though not how intense the allowed ones are)"
+domains/chemistry/physical-chemistry/character-tables-spectroscopic-applications.md	old:q:2:explanation	1	1	fixed	writer flag 10: Dₙₕ and Dₙd are centrosymmetric only for even n and odd n respectively (D₃ₕ, D₂d are not); list corrected
+domains/chemistry/physical-chemistry/character-tables-spectroscopic-applications.md	old:q:3:explanation	1	1	fixed	said a 1-D irrep character can be 0; a 1×1 representation matrix cannot be 0. Removed "or 0" and scoped ±1 to groups such as C₂ᵥ
+domains/chemistry/physical-chemistry/chemical-potential-thermodynamics.md	how	4	0	ok
+domains/chemistry/physical-chemistry/chemical-potential-thermodynamics.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/chemical-potential-thermodynamics.md	old:core	1	1	fixed	writer flag 12: "total chemical potential must be minimized" changed to total Gibbs energy minimized at constant T and P
+domains/chemistry/physical-chemistry/chemical-potential-thermodynamics.md	old:q:4:answer	1	1	fixed	writer flag 13: cooling raises both μ values (∂μ/∂T = −S); now says the liquid's μ rises faster than the solid's until they meet
+domains/chemistry/physical-chemistry/density-functional-theory-molecules.md	how	3	0	ok
+domains/chemistry/physical-chemistry/density-functional-theory-molecules.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/density-functional-theory-molecules.md	old:q:4:answer	1	1	fixed	writer flag 15: hybrids include exact exchange and scale formally about N⁴, not N³
+domains/chemistry/physical-chemistry/density-functional-theory-molecules.md	old:explainer	1	1	fixed	same scaling error for "GGA or hybrid"; now "roughly N³ to N⁴"
+domains/chemistry/physical-chemistry/density-functional-theory-molecules.md	old:core	1	0	noted	writer flag 14: "remarkably accurate for ... reaction barriers" overstated (GGAs underestimate barriers; good hybrids do better). Not changed
+domains/chemistry/physical-chemistry/diffusion-coefficients-molecular-kinetics.md	how	6	0	ok
+domains/chemistry/physical-chemistry/diffusion-coefficients-molecular-kinetics.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/diffusion-coefficients-molecular-kinetics.md	old:explainer	1	1	fixed	writer flag 16: σ defined as collision cross-section (an area) but formula used σ²; now D ∝ T^(3/2)/(Pσ√m), matching the Core Idea
+domains/chemistry/physical-chemistry/diffusion-coefficients-molecular-kinetics.md	old:q:1:explanation	1	1	fixed	same σ² error with σ called a cross-section; now σ
+domains/chemistry/physical-chemistry/diffusion-coefficients-molecular-kinetics.md	old:q:4:answer	1	1	fixed	writer flag 17: "increases the mean free path slightly through reduced density at fixed volume" wrong; T^(3/2) holds at fixed P, where n = P/kT falls and λ ∝ T
+domains/chemistry/physical-chemistry/diffusion-controlled-reaction-kinetics.md	how	3	0	ok
+domains/chemistry/physical-chemistry/diffusion-controlled-reaction-kinetics.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/dipole-moment-molecular-polarity.md	how	4	0	ok
+domains/chemistry/physical-chemistry/dipole-moment-molecular-polarity.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/dipole-moment-molecular-polarity.md	old:core	1	1	fixed	writer flag 31: dipoles "can be calculated from electronegativity differences" changed to "roughly estimated from electronegativity differences and geometry" (matches new bullet 2)
+domains/chemistry/physical-chemistry/einstein-coefficients-light-absorption-emission.md	how	3	0	ok
+domains/chemistry/physical-chemistry/einstein-coefficients-light-absorption-emission.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/einstein-coefficients-light-absorption-emission.md	old:q:0:explanation	1	1	fixed	writer flag 18: glowing in the dark after light exposure is phosphorescence, not fluorescence
+domains/chemistry/physical-chemistry/electrochemistry-nernst-equation.md	how	4	0	ok
+domains/chemistry/physical-chemistry/electrochemistry-nernst-equation.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/electrochemistry-nernst-equation.md	old:core	1	1	fixed	writer flag 19: voltage drop "under load" is mainly IR and overpotential; now "open-circuit voltage falls as it discharges"
+domains/chemistry/physical-chemistry/electrochemistry-nernst-equation.md	old:explainer	2	2	fixed	writer flag 20: pH meter voltage is linear in pH, not in [H⁺]; concentration-cell clause "no net chemical change at standard conditions" replaced with "E° is zero because the two half-reactions are the same"
+domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md	how	3	0	ok
+domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md	old:q:1:explanation	1	1	fixed	"Option 1 is the most common misconception" read 1-based (as q:0 uses "option 3") points at the correct answer; changed to "Option B"
+domains/chemistry/physical-chemistry/electron-correlation-approximations.md	how	3	0	ok
+domains/chemistry/physical-chemistry/electron-correlation-approximations.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/electron-correlation-approximations.md	old:core	1	1	fixed	writer flag 21: DFT does not neglect correlation (own Explainer says it captures much of it); now HF neglects it and DFT includes it approximately via the XC functional
+domains/chemistry/physical-chemistry/electron-correlation-approximations.md	old:explainer	1	1	fixed	writer flag 22: "MP2 is reliable for weak interactions but overkills simple geometries" replaced; MP2 tends to overbind dispersion-bound complexes such as π-stacked dimers
+domains/chemistry/physical-chemistry/electron-correlation-multi-electron-atoms.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/electronic-transitions-excited-states.md	how	4	0	ok
+domains/chemistry/physical-chemistry/electronic-transitions-excited-states.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/electronic-transitions-excited-states.md	old:q:0:explanation	1	0	noted	writer flag 23: treats a 300→600 nm shift as diagnostic of phosphorescence; ESIPT, exciplex or CT emission can also do it. Keyed answer is still the best option; not changed
+domains/chemistry/physical-chemistry/elementary-reaction-mechanisms-catalysis.md	how	4	0	ok
+domains/chemistry/physical-chemistry/elementary-reaction-mechanisms-catalysis.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/elementary-reaction-mechanisms-catalysis.md	old:core	1	1	fixed	writer flag 24: elementary steps listed as only uni- or bimolecular; termolecular steps exist (H + O₂ + M); now "mostly ...; termolecular steps are rare"
+domains/chemistry/physical-chemistry/elementary-reaction-mechanisms-catalysis.md	old:explainer	1	1	fixed	same omission of termolecular steps
+domains/chemistry/physical-chemistry/equipartition-theorem-heat-capacities.md	how	4	0	ok
+domains/chemistry/physical-chemistry/equipartition-theorem-heat-capacities.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/exchange-integral-chemical-bonding.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/exchange-integral-chemical-bonding.md	old:core+explainer	1	0	noted	writer flag 25: title/Core/Explainer call β the "exchange integral" and say "(β or K)"; β = H_AB is usually the resonance integral (older texts did call it exchange) and K is the HF two-electron exchange integral. Needs a retitle-level decision; not changed
+domains/chemistry/physical-chemistry/exchange-integral-chemical-bonding.md	old:q:4+explainer	1	0	noted	writer flag 26: bonding attributed to lower kinetic energy from delocalization; total KE rises at R_e (virial theorem) and the KE account is Ruedenberg's contested interpretation. Not changed
+domains/chemistry/physical-chemistry/fluorescence-quantum-yield-lifetime.md	how	5	0	ok
+domains/chemistry/physical-chemistry/fluorescence-quantum-yield-lifetime.md	mis	8	0	ok
+domains/chemistry/physical-chemistry/fluorescence-quantum-yield-lifetime.md	old:core	1	1	fixed	writer flag 27: "long lifetimes require fast radiative decay" contradicts τ = 1/(k_r + k_nr) and the file's own q:2; now high yield needs k_r fast relative to k_nr, long lifetime needs both slow
+domains/chemistry/physical-chemistry/fundamental-statistical-mechanics.md	how	4	0	ok
+domains/chemistry/physical-chemistry/fundamental-statistical-mechanics.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/gibbs-energy-molecular-basis.md	how	5	0	ok
+domains/chemistry/physical-chemistry/gibbs-energy-molecular-basis.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/gibbs-energy-molecular-basis.md	old:core	1	1	fixed	writer flag 28: G, H, S used where ΔG, ΔH, ΔS meant ("Spontaneity (G < 0)")
+domains/chemistry/physical-chemistry/gibbs-energy-molecular-basis.md	old:q:4:explanation	1	1	fixed	"G < 0 for the phase that wins" changed to "the phase with the lower G wins"
+domains/chemistry/physical-chemistry/hartree-fock-self-consistent-field.md	how	3	0	ok
+domains/chemistry/physical-chemistry/hartree-fock-self-consistent-field.md	mis	6	0	ok
+domains/chemistry/physical-chemistry/hartree-fock-self-consistent-field.md	old:core	1	1	fixed	writer flag 29: HF does compute Coulomb and exchange integrals; "avoiding explicit electron-electron repulsion calculations" changed to "replacing instantaneous electron-electron repulsion with an averaged repulsion" (matches new bullet 1)
+domains/chemistry/physical-chemistry/hartree-fock-self-consistent-field.md	old:explainer	1	1	fixed	writer flag 30: "mathematically intractable for anything beyond hydrogen" overstated (helium is solved numerically to high precision); now "no exact analytic solution beyond one-electron systems"
+domains/chemistry/physical-chemistry/hartree-fock-self-consistent-field.md	old:core+explainer+q:3	1	0	noted	writer flag 30: "reliable vibrational frequencies"; HF harmonic frequencies run about 10% high and are routinely scaled. Judgment call; not changed

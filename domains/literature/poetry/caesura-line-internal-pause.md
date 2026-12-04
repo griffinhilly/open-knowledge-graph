@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A caesura is a pause or break within a poetic line, often (but not always) marked by punctuation. Caesuras create breathing points, separate syntactic units, and occur at fixed positions in classical meters or freely in modern verse.
 
+## How It's Best Learned
+Read a passage aloud slowly and mark a double slash (//) wherever your voice pauses inside a line, then check which pauses have punctuation and which do not. Compare the fixed mid-line break in Old English verse, which editors print as a gap in each line, with the shifting breaks in a Shakespeare soliloquy. Then move the pause in a line of your own and hear the emphasis change.
+
+## Common Misconceptions
+- A caesura has to be marked by punctuation. (Many caesuras are unmarked; any point where the syntax or sense makes a reader pause inside the line can be one.)
+- A caesura always falls in the middle of the line. (Some meters fix it near the middle, as Old English verse does, but in most modern English verse it can fall early, late or centrally.)
+- A caesura is the same as a line break. (A line break ends the line; a caesura is a pause inside it, after which the same line continues.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ A caesura is a pause or break within a poetic line, often (but not always) marke
 
 From your study of the poetic line, you know that lines have two kinds of endings: those that stop (end-stopped) and those that carry forward (enjambed). The caesura introduces a third kind of moment — a pause that is neither of these, because it occurs *inside* the line. It breaks the line without ending it. This seemingly small addition to your toolkit opens up an entire dimension of how rhythm, meaning, and breath interact in a poem.
 
-**The caesura** (the word comes from the Latin for "cutting") is most simply a pause enforced by syntax or punctuation within a line. In the Old English tradition and in much classical verse, the caesura was structural and fixed — the line was built around it, with a set number of stressed syllables on each side. In Anglo-Saxon alliterative poetry like *Beowulf*, the caesura is the central seam of every line: "So. The Spear-Danes in days gone by // and the kings who ruled them had courage and greatness." The double slash marks where the reader breathes; the alliteration (Spear, days; kings, courage) ties the two halves together across the break. The caesura creates balance and counterbalance, a structural argument built into the rhythm.
+**The caesura** (the word comes from the Latin for "cutting") is most simply a pause enforced by syntax or punctuation within a line. In the Old English tradition and in much classical verse, the caesura was structural and fixed — the line was built around it, with a set number of stressed syllables on each side. In Anglo-Saxon alliterative poetry like *Beowulf*, the caesura is the central seam of every line: "So. The Spear-Danes // in days gone by" (the first line of Seamus Heaney's translation). The double slash marks where the reader breathes; the alliteration (Danes, days) ties the two halves together across the break. The caesura creates balance and counterbalance, a structural argument built into the rhythm.
 
 In modern and contemporary verse, the caesura is typically free — placed wherever the line's syntax creates a natural pause. Because it is not metrically obligatory, its placement is a choice, and choices carry meaning. Compare how these two versions of a line feel: "I waited. She never came." vs. "I waited, she never came." The punctuation creates a caesura in the first version that doesn't exist in the second. In the first, the pause after "waited" enacts the experience of waiting — the line itself stalls. The second flows continuously, making the absence more matter-of-fact. This is the caesura's expressive power: it can slow, emphasize, divide, contrast, or dramatize simply by inserting a pause between the line's two movements.
 

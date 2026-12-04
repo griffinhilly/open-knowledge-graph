@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Accentual verse counts only stressed syllables per line, disregarding the number of unstressed syllables between them. Common in Old English alliterative verse and modern folk poetry, accentual meter is more flexible than quantitative meter and suits natural speech rhythms.
 
+## How It's Best Learned
+Clap the beats of a nursery rhyme while chanting it. "HICKory DICKory DOCK" and "the MOUSE ran UP the CLOCK" each take three claps, though the first line has seven syllables and the second has six. Then mark only the stressed syllables in a few lines of a ballad and count the unstressed syllables between beats. The beat count holds while the syllable count shifts.
+
+## Common Misconceptions
+- Accentual verse has no real meter because the syllable count changes from line to line. (The meter is the number of stressed syllables per line; that count stays steady while the unstressed syllables vary.)
+- Scanning accentual verse means dividing each line into iambs, trochees and other feet. (Accentual verse counts beats rather than feet: mark the stressed syllables, count them, and let the unstressed syllables fall between.)
+- Accentual verse began with Hopkins as a modern experiment. (Old English poetry such as Beowulf is accentual; Hopkins revived the principle in the nineteenth century as sprung rhythm.)
+
 ## Questions
 
 ```yaml

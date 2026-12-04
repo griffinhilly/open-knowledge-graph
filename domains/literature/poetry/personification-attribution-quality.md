@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Personification attributes human characteristics to non-human entities (objects, animals, abstract concepts). In poetry, personification animates the inanimate, making internal states observable and giving abstract ideas emotional presence and agency.
 
+## How It's Best Learned
+Pick a non-human subject and list verbs that could personify it, such as wind that "sighs," "howls," "whispers" or "complains," then write one sentence on what each implies. Next find a personified abstraction, such as Death in Dickinson's "Because I could not stop for Death," and note which human traits it is given and what those traits suggest.
+
+## Common Misconceptions
+- Any vivid description counts as personification. (Personification gives human traits, actions or feelings to something non-human; vivid sensory detail without that is imagery.)
+- Personification only applies to objects. (It also applies to animals and to abstractions such as justice, time or death.)
+- Spotting a personification finishes the analysis. (The meaning lies in which human quality is given; trees that "whisper" and trees that "scream" make very different claims.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +68,7 @@ Personification attributes human characteristics to non-human entities (objects,
 
 ## Explainer
 
-You've already studied figurative language — the broader family that includes simile, metaphor, and other forms of non-literal comparison. Personification is a specific kind of metaphor: it applies human characteristics to something that is not human. The logical structure is the same as metaphor (A is like B), but the direction is fixed — the non-human thing is compared to a person. "The wind sighed" applies a human action to air. "Justice is blind" gives an abstract concept a physical human attribute.
+You've already studied figurative language — the broader family that includes simile, metaphor, and other forms of non-literal comparison. Personification is a specific kind of metaphor: it applies human characteristics to something that is not human. The logical structure is the same as metaphor (A is spoken of as B), but the direction is fixed — the non-human thing is compared to a person. "The wind sighed" applies a human action to air. "Justice is blind" gives an abstract concept a physical human attribute.
 
 The deeper question is *why* this move is so common and so powerful. Human beings have strong, automatic social cognition — we are wired to read intentions and feel empathy for other agents. When a poet personifies something, they borrow the reader's social intelligence and redirect it toward the non-human subject. "The sun beat down mercilessly" doesn't just describe heat; it makes the sun an agent with (lack of) mercy, which makes the heat feel hostile rather than merely uncomfortable. The emotion is triggered by the human-like attribution, not by the meteorological fact.
 

@@ -29,6 +29,11 @@ A figure that combines contradictory or paradoxical terms—'living death,' 'dar
 ## How It's Best Learned
 Identify oxymorons in literature and consider what truth or emotion they express that ordinary language cannot. Practice creating oxymorons that convey genuine paradox rather than mere contradiction. Understand when oxymoron is profound vs. merely clever or clichéd.
 
+## Common Misconceptions
+- Oxymoron and paradox are the same thing. (An oxymoron is a compressed phrase that joins opposed terms, such as "darkness visible"; a paradox is a whole statement that seems to contradict itself, such as "Death, thou shalt die.")
+- An oxymoron is a slip in logic. (Used well, it names a state that holds two opposite qualities at once, as "sweet sorrow" does for a parting.)
+- Every oxymoron has equal force. (Overused ones such as "deafening silence" have lost their tension; the strongest still make readers feel both terms at once.)
+
 ## Questions
 
 ```yaml
@@ -72,7 +77,7 @@ Identify oxymorons in literature and consider what truth or emotion they express
 
 From your study of figurative language, you know that figures of speech use indirect or non-literal expression to say things that literal language cannot capture efficiently — metaphor maps two domains, personification lends human qualities to non-human things. The **oxymoron** works differently: instead of mapping unlike things, it *holds contradictory terms together* within a single compressed expression. "Living death," "darkness visible," "sweet sorrow" — each phrase contains its own negation. The words should cancel each other out. Instead, they generate a third meaning that neither word carries alone.
 
-The mechanism is **semantic friction**. When you read "bitter sweet," your mind expects the two terms to resolve: one must be more true than the other, or one must modify the other into something coherent. But the genuine oxymoron resists that resolution. The contradiction doesn't collapse; it sustains. And in that sustained contradiction, an emotional or philosophical truth emerges that ordinary adjective-noun phrasing cannot achieve. "Sweet sorrow" (Shakespeare's Romeo, parting from Juliet) expresses a state where the sweetness and the sorrow are not sequential or partial but simultaneous and inseparable — the parting is exactly as sweet as it is sorrowful, because love and loss are the same feeling in this moment.
+The mechanism is **semantic friction**. When you read "bitter sweet," your mind expects the two terms to resolve: one must be more true than the other, or one must modify the other into something coherent. But the genuine oxymoron resists that resolution. The contradiction doesn't collapse; it sustains. And in that sustained contradiction, an emotional or philosophical truth emerges that ordinary adjective-noun phrasing cannot achieve. "Sweet sorrow" (Shakespeare's Juliet, parting from Romeo) expresses a state where the sweetness and the sorrow are not sequential or partial but simultaneous and inseparable — the parting is exactly as sweet as it is sorrowful, because love and loss are the same feeling in this moment.
 
 The power of oxymoron is **compression of paradox**: it names in two words an emotional or existential state that would take paragraphs to describe analytically. Milton's "darkness visible" in *Paradise Lost* describes Hell's light — a light that illuminates not clarity but the full horror of damnation. The phrase is philosophically precise: light that makes darkness *more* visible, not less. The contradictory terms create a concept that has no single-word name in English. From your work on imagery in poetry, you know that images can charge emotional content; oxymoron achieves a similar charge through logical rather than sensory means.
 

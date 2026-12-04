@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Light and matter exhibit wave and particle properties depending on how they are observed: in some experiments they behave as localized particles, in others as extended waves. The photoelectric effect and Compton scattering reveal particle behavior (photons), while double-slit and diffraction experiments reveal wave behavior. This complementarity is a fundamental principle of quantum mechanics—neither wave nor particle description alone is complete.
 
+## How It's Best Learned
+Sort the evidence into two columns: particle behavior (photoelectric threshold, Compton shift, single detector clicks) and wave behavior (double-slit fringes, electron diffraction). Then study the single-particle double-slit build-up frame by frame, where both columns appear in one experiment: individual dots accumulate into fringes. Finish by predicting what a which-path detector does to the pattern.
+
+## Common Misconceptions
+- In the one-at-a-time double-slit experiment, the fringes come from electrons interfering with each other. (The pattern still builds up when one electron at a time is in the apparatus, so each electron's amplitude interferes with itself.)
+- Wave-particle duality applies to light, while electrons are ordinary particles. (Electrons, neutrons, atoms and even molecules show diffraction, with wavelength λ = h/p.)
+- A which-path detector either destroys the pattern completely or leaves it untouched. (Partial which-path information reduces the fringe contrast partway. Full which-path knowledge and full-contrast fringes cannot coexist, but intermediate trade-offs are observed.)
+
 ## Questions
 
 ```yaml

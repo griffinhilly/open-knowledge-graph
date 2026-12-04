@@ -1,0 +1,80 @@
+domains/literature/poetry/accentual-stress-verse.md	how	3	0	ok
+domains/literature/poetry/accentual-stress-verse.md	mis	6	0	ok
+domains/literature/poetry/alliteration-poetic-effect.md	how	3	0	ok
+domains/literature/poetry/alliteration-poetic-effect.md	mis	8	0	ok
+domains/literature/poetry/alliteration-poetic-effect.md	old:ex	1	1	fixed	writer flag: "at least three stressed syllables" in Old English lines -> "two or three of the four" (fourth stress normally does not alliterate)
+domains/literature/poetry/alliteration-poetic-effect.md	old:q:1:explanation	1	1	fixed	same "at least three" rule error -> "two or three of the four"
+domains/literature/poetry/assonance-vowel-sound-repetition.md	how	3	0	ok
+domains/literature/poetry/assonance-vowel-sound-repetition.md	mis	6	1	fixed	bullet 1 correction said internal placement "is what separates it from end rhyme"; overstated, the defining difference is that full rhyme also matches the following consonants. Rewrote that clause.
+domains/literature/poetry/asyndeton-and-parataxis.md	how	3	0	ok
+domains/literature/poetry/asyndeton-and-parataxis.md	mis	8	0	ok
+domains/literature/poetry/caesura-line-internal-pause.md	how	3	0	ok
+domains/literature/poetry/caesura-line-internal-pause.md	mis	6	0	ok
+domains/literature/poetry/caesura-line-internal-pause.md	old:ex	1	1	fixed	Beowulf example joined two separate lines of Heaney's translation with // as if one line, and paired "Spear, days" as alliterating. Now quotes Heaney's first line only, split at its seam, alliteration (Danes, days).
+domains/literature/poetry/concrete-poetry-visual.md	mis	6	0	ok
+domains/literature/poetry/consonance-internal-consonant-patterns.md	how	3	0	ok
+domains/literature/poetry/consonance-internal-consonant-patterns.md	mis	6	0	ok
+domains/literature/poetry/couplet-two-line-form.md	how	3	0	ok
+domains/literature/poetry/couplet-two-line-form.md	mis	8	0	ok
+domains/literature/poetry/couplet-two-line-form.md	old:ex	1	1	fixed	writer flag: "To err is human, to forgive, divine" is one line (second line of a couplet in An Essay on Criticism), not "two lines". Now says the balance of the line's two halves.
+domains/literature/poetry/couplet-two-line-form.md	old:q:2:explanation	0	0	ok	noted only: cites the same line as "lines like"; usage is loose but not false, left as is
+domains/literature/poetry/diction-and-poetic-voice.md	mis	8	0	ok	section order (How/Misconceptions after Questions) left for the commit-time script
+domains/literature/poetry/end-stopped-line.md	how	3	0	ok
+domains/literature/poetry/end-stopped-line.md	mis	6	0	ok
+domains/literature/poetry/epistrophe-terminal-repetition.md	mis	6	0	ok
+domains/literature/poetry/epistrophe-terminal-repetition.md	old:ex	0	0	ok	noted only: writer flag on Du Bois closing successive paragraphs with the same phrase in The Souls of Black Folk; could not confirm or refute, left as is (needs a source check)
+domains/literature/poetry/eye-rhyme-homographic-rhyme.md	how	3	0	ok
+domains/literature/poetry/eye-rhyme-homographic-rhyme.md	mis	6	0	ok
+domains/literature/poetry/found-poetry.md	how	3	0	ok
+domains/literature/poetry/found-poetry.md	mis	6	0	ok
+domains/literature/poetry/iambic-and-trochaic-feet.md	how	3	0	ok
+domains/literature/poetry/iambic-and-trochaic-feet.md	mis	6	0	ok
+domains/literature/poetry/iambic-and-trochaic-feet.md	old:q:2:explanation	0	0	ok	noted only: writer flag, "go TO sleep now" is a strained contrast (unnatural stress), weak example but not a factual error; left
+domains/literature/poetry/internal-rhyme-within-lines.md	how	3	0	ok
+domains/literature/poetry/internal-rhyme-within-lines.md	mis	6	0	ok
+domains/literature/poetry/internal-rhyme-within-lines.md	old:ex	1	1	fixed	writer flag: "dreary/weary as end rhymes"; in The Raven "dreary" falls mid-line, so the pair is itself an internal rhyme. Reworded.
+domains/literature/poetry/metaphor-simile-poetic-comparison.md	how	3	0	ok
+domains/literature/poetry/metaphor-simile-poetic-comparison.md	mis	6	0	ok
+domains/literature/poetry/metaphor-simile-poetic-comparison.md	old:ex	0	0	ok	noted only: writer flag on Donne's compass "from mathematics and navigation"; it is a drawing compass, but dividers of that kind were also navigation tools, so not certain it is wrong; left
+domains/literature/poetry/metrical-foot-basic-unit.md	how	4	0	ok
+domains/literature/poetry/metrical-foot-basic-unit.md	mis	8	0	ok
+domains/literature/poetry/metrical-variation-substitution.md	how	2	0	ok
+domains/literature/poetry/metrical-variation-substitution.md	mis	6	0	ok
+domains/literature/poetry/metrical-variation-substitution.md	old:q:1:question	1	1	fixed	writer flag: "Tyger, Tyger, burning bright" was given as a trochaic inversion in an otherwise iambic poem; the line is the poem's trochaic base meter. Example replaced with Milton's "Better to reign in Hell than serve in Heav'n" (initial trochee, iambic poem).
+domains/literature/poetry/metrical-variation-substitution.md	old:q:1:explanation	1	1	fixed	removed the sentence treating Blake's line as opening trochees in an iambic context
+domains/literature/poetry/metrical-variation-substitution.md	old:ex	1	1	fixed	removed the same Blake-as-inversion sentence from the trochaic-inversion paragraph; Milton example kept
+domains/literature/poetry/monorhyme.md	how	3	0	ok
+domains/literature/poetry/monorhyme.md	mis	6	0	ok
+domains/literature/poetry/nocturne-night-poem.md	mis	8	0	ok
+domains/literature/poetry/oxymoron-paradox-juxtaposition.md	mis	6	0	ok
+domains/literature/poetry/oxymoron-paradox-juxtaposition.md	old:ex	1	1	fixed	"Sweet sorrow" was attributed to Romeo; Juliet speaks "parting is such sweet sorrow" (2.2). Now "Shakespeare's Juliet, parting from Romeo".
+domains/literature/poetry/pantoum-form.md	how	3	0	ok
+domains/literature/poetry/pantoum-form.md	mis	6	0	ok
+domains/literature/poetry/pantoum-form.md	old:ex	1	1	fixed	writer flag: closing stanza returns the first stanza's lines 3 and 1 (ending on line 1), not "the poem's very first two lines"
+domains/literature/poetry/pantoum-form.md	old:q:3:explanation	1	1	fixed	same closing-stanza error -> "lines 1 and 3 of the first stanza"
+domains/literature/poetry/paradox-logical-contradiction.md	how	3	0	ok
+domains/literature/poetry/paradox-logical-contradiction.md	mis	6	0	ok
+domains/literature/poetry/personification-attribution-quality.md	how	2	0	ok
+domains/literature/poetry/personification-attribution-quality.md	mis	6	0	ok
+domains/literature/poetry/personification-attribution-quality.md	old:ex	1	1	fixed	writer flag: metaphor glossed as "A is like B" (the simile form) -> "A is spoken of as B"
+domains/literature/poetry/poetic-diction-and-register.md	how	2	0	ok
+domains/literature/poetry/poetic-diction-and-register.md	mis	6	0	ok
+domains/literature/poetry/poetic-diction-and-register.md	old:ex	2	2	fixed	writer flag: Eliot's Thames refrain quotes Spenser's "Sweet Thames, run softly", not "ancient Greek tragedy" (file's own Q1 explanation says Spenser); Gray misquote "lowing herds" -> "the lowing herd"
+domains/literature/poetry/pun-wordplay-multiple-meaning.md	how	2	0	ok
+domains/literature/poetry/pun-wordplay-multiple-meaning.md	mis	6	0	ok
+domains/literature/poetry/pun-wordplay-multiple-meaning.md	old:ex	1	1	fixed	writer flag: banker/"interest" example was labeled a homophonic pun but is one word, two senses. Moved it under semantic pun; homophonic example is now Richard III's "this sun of York" (sun/son).
+domains/literature/poetry/quatrain-four-line-stanza.md	how	3	0	ok
+domains/literature/poetry/quatrain-four-line-stanza.md	mis	6	0	ok
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	how	3	0	ok
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	mis	6	0	ok
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	old:core	1	1	fixed	writer flag: "soul/sole" are homophones (identical rhyme), not slant rhyme -> "sit/set"
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	old:ex	2	2	fixed	writer flags: "make/lake" is a perfect rhyme, not assonance -> "lake/fate"; Owen does not use slant rhyme throughout "Dulce et Decorum Est" (mostly full rhyme) -> "Strange Meeting" with pararhymes escaped/scooped, groined/groaned
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	old:q:1:explanation	1	1	fixed	"make/lake" -> "lake/fate"
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	old:q:3:explanation	1	1	fixed	"Dulce et Decorum Est" -> "Strange Meeting" with escaped/scooped
+domains/literature/poetry/slant-rhyme-imperfect-rhyme.md	old:ex	0	0	ok	noted only: Explainer lists eye rhyme as a type of slant rhyme, which conflicts with eye-rhyme-homographic-rhyme.md Q3; some handbooks do class it under imperfect rhyme, so left
+domains/literature/poetry/stanza-structural-unit.md	how	3	0	ok
+domains/literature/poetry/stanza-structural-unit.md	mis	6	0	ok
+domains/literature/poetry/syllabic-meter-syllable-counting.md	how	3	1	fixed	"'the' versus 'a'" as a choice the syllable count forces; both are one syllable, so the count cannot decide between them -> "whether to keep or drop a 'the'"
+domains/literature/poetry/syllabic-meter-syllable-counting.md	mis	6	0	ok
+domains/literature/poetry/syllabic-meter-syllable-counting.md	old:ex	1	1	fixed	same "the" or "a" non-example -> "whether to keep or drop a 'the'"
+domains/literature/poetry/syllabic-meter-syllable-counting.md	old:q:3:question	2	2	fixed	same "a"/"the" non-example; "evening" counted as "one or two syllables" (it is two or three) -> fixed both

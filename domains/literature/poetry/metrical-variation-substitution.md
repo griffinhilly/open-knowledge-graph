@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Poets vary metrical patterns by substituting different feet (e.g., a spondee or pyrrhic in place of an iamb) to create emphasis, break monotony, or reinforce meaning. Substitution is essential to how meter actually functions—perfect regularity becomes sing-songy and loses force.
 
+## How It's Best Learned
+Scan a sonnet you know well and circle each foot that breaks the iambic pattern, then label it (trochee, spondee or pyrrhic) and note the word it falls on. Shakespeare's Sonnet 73 is a good start, since "Bare ruin'd choirs" opens with heavy stresses. Then reread each circled spot aloud and ask whether the change in pace fits what the words say.
+
+## Common Misconceptions
+- Any foot that breaks the base meter is an error. (Substitutions are usually deliberate, and verse with no variation at all tends to sound sing-song.)
+- One substituted foot changes the poem's meter. (A trochee or spondee does not make an iambic poem trochaic; the base meter is set by the pattern across many lines.)
+- A substitution has the same effect wherever it falls. (Position matters: an opening trochee is common and puts weight on the first word, while the same inversion in the last foot of an iambic line is much rarer and tends to jar.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +40,7 @@ Poets vary metrical patterns by substituting different feet (e.g., a spondee or 
   answer: 1
   explanation: "Metrical substitution is expressive, not accidental. A spondee (DUM-DUM) in an iambic line is a deliberate departure that forces the reader to slow down and hit both stresses — slowing the pace and adding weight. In context, ask: what words receive these unexpected stresses? Does that emphasis reinforce the poem's meaning? In Shakespeare's 'Bare ruin'd choirs, where late the sweet birds sang,' the opening spondees ('Bare ruin'd') slow the line and create weight that regular iambic feet would not achieve. The analyst's job is to read substitution as a meaningful signal, not to correct it or dismiss it."
 
-- question: "A trochaic inversion appears at the start of a line in an otherwise iambic poem: 'TY-ger, TY-ger, burn-ing bright.' What is the typical expressive effect of this opening reversal?"
+- question: "A trochaic inversion appears at the start of a line in Milton's otherwise iambic Paradise Lost: 'BET-ter to REIGN in HELL than SERVE in HEAV'N.' What is the typical expressive effect of this opening reversal?"
   type: multiple-choice
   options:
     - "It creates a smooth, gliding opening that draws the reader gently into the poem"
@@ -40,7 +48,7 @@ Poets vary metrical patterns by substituting different feet (e.g., a spondee or 
     - "It signals a shift to a lighter, more playful tone because trochees are inherently less serious than iambs"
     - "It indicates the poet lost control of the meter in the opening line and corrected it in subsequent lines"
   answer: 1
-  explanation: "A trochaic inversion (DUM-da instead of da-DUM) at the start of an iambic line creates immediate percussive emphasis. The stress falls on the first syllable rather than the second, which drives the line forward with a sense of urgency or insistence. Blake's 'Tyger, Tyger, burning bright' uses opening trochees to create an almost incantatory insistence. Milton uses initial trochees at moments of heightened emotion or strong argument ('Better to reign in Hell than serve in Heaven'). The reversal is rarely accidental — it marks the line as doing something expressively significant."
+  explanation: "A trochaic inversion (DUM-da instead of da-DUM) at the start of an iambic line creates immediate percussive emphasis. The stress falls on the first syllable rather than the second, which drives the line forward with a sense of urgency or insistence. Milton uses initial trochees at moments of heightened emotion or strong argument ('Better to reign in Hell than serve in Heaven'). The reversal is rarely accidental — it marks the line as doing something expressively significant."
 
 - question: "Perfect metrical regularity throughout a poem — nearly every foot matching the base pattern with no substitutions — is a sign of technical mastery and formal achievement."
   type: true-false
@@ -64,7 +72,7 @@ From your study of iambic and trochaic feet, you know the basic units of English
 
 The key insight is that **meter works through the interplay between expectation and deviation**. Once a poem establishes its base meter — say, iambic pentameter — the reader's ear internalizes that rhythm as a background pulse. Departures from the pulse are heard as departures, which gives them expressive weight that identical syllables in prose would not carry. A **spondaic substitution** (replacing an iamb with a spondee: two stressed syllables) forces the reader to slow down and hit both beats. When Shakespeare writes "Bare ruin'd choirs, where late the sweet birds sang" in Sonnet 73, the opening spondees ("Bare ruin'd") slow the line and create weight that the word "bare" alone, in a regular iamb, would not achieve. The substitution earns its emphasis from the metrical context.
 
-A **trochaic inversion** at the start of a line is one of the most common substitutions in English iambic poetry. Starting with DUM-da instead of da-DUM creates a sense of abruptness, urgency, or emphasis on the first word. "Tyger, Tyger, burning bright" begins with trochees — the reversed stress pattern drives the opening forward with an almost percussive insistence. In Milton's iambic verse, initial trochees frequently mark moments of heightened speech or strong emotion. "Better to reign in Hell than serve in Heaven" opens with a reversed foot that throws the argumentative weight forward.
+A **trochaic inversion** at the start of a line is one of the most common substitutions in English iambic poetry. Starting with DUM-da instead of da-DUM creates a sense of abruptness, urgency, or emphasis on the first word. In Milton's iambic verse, initial trochees frequently mark moments of heightened speech or strong emotion. "Better to reign in Hell than serve in Heaven" opens with a reversed foot that throws the argumentative weight forward.
 
 A **pyrrhic substitution** (two unstressed syllables) creates the opposite effect: a momentary lightening, a rush of unstressed syllables that accelerates the pace before the next stressed beat. Pyrrhics often appear in pairs with spondees — the light and the heavy in sequence — giving lines a rocking, wave-like rhythm. When scanning poetry, whenever you encounter a line that seems to "lurch" or feel rhythmically bumpy, look for spondaic weight around pyrrhic lightness. The unevenness is usually expressive rather than accidental.
 

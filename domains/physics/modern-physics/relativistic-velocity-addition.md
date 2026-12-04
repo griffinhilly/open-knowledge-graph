@@ -22,9 +22,12 @@ status: validated
 ## Core Idea
 When two velocities are combined in special relativity, the result is not simply u + v but u′ = (u + v)/(1 + uv/c²). This formula ensures that no combination of velocities less than c can ever exceed c, and that adding any velocity to c still yields c. It reduces to the classical u + v when both speeds are small compared to c.
 
+## How It's Best Learned
+Derive the formula yourself. Write the probe's motion in the ship's frame as x = ut, apply the Lorentz transformation to get its position and time in Earth's frame, and divide one by the other. Then test the result: 0.5c + 0.5c gives 0.8c, 0.9c + 0.9c gives about 0.994c, and c + 0.8c gives exactly c. Watching the result stay at or below c builds trust in the denominator.
+
 ## Common Misconceptions
-- If both objects move at 0.9c in opposite directions, a third observer sees them approaching at 1.8c — that is the closing speed in a single frame; neither object moves faster than c in any frame.
-- The formula only applies to motion along one axis — for transverse components additional γ factors appear in the full 3D version.
+- If two objects move at 0.9c in opposite directions, each one measures the other approaching at 1.8c. (Each measures the other at about 0.994c. The 1.8c figure is the closing speed in the third observer's frame, where neither object moves faster than c.)
+- The same addition formula applies to every velocity component. (It applies to the component along the direction of relative motion. Transverse components transform differently: u′_y = u_y/[γ(1 + u_x v/c²)].)
 
 ## Questions
 

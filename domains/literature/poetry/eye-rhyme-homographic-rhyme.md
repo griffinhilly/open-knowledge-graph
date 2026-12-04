@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Eye rhyme occurs when words look like they rhyme (identical spelling pattern) but sound different, such as 'have/brave' or 'cough/through'. Eye rhyme plays with the gap between visual and sonic form, often used for ironic or comic effect.
 
+## How It's Best Learned
+Make two columns for end-word pairs taken from poems, one for how they look and one for how they sound read aloud, and sort each pair as perfect, slant or eye rhyme. Include pairs such as "love/prove," "cough/through" and "wood/blood." For poems written before about 1700, check a note on historical pronunciation before deciding a pair was meant only for the eye.
+
+## Common Misconceptions
+- Eye rhyme is a near rhyme where the words sound almost the same. (Eye rhyme is about spelling: the words look alike but can sound quite different, as "cough" and "through" do; slant rhyme is the device based on similar sound.)
+- Every apparent eye rhyme in an older poem was meant for the eye. (Pronunciation has changed over the centuries, so some pairs that look like eye rhymes today may have rhymed by ear when the poem was written.)
+- Eye rhyme is a sign of careless rhyming. (Poets can use the gap between page and voice on purpose, for irony or to suggest a promise that is not kept.)
+
 ## Questions
 
 ```yaml

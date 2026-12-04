@@ -23,7 +23,16 @@ status: validated
 # Fluorescence Quantum Yield and Excited State Lifetime
 
 ## Core Idea
-Fluorescence quantum yield Φ_f = (radiative rate k_r) / (total decay rate k_r + k_nr) quantifies the fraction of absorbed photons re-emitted as fluorescence. Excited state lifetime τ = 1/(k_r + k_nr) determines how long molecules spend in excited states before relaxation. High quantum yields and long lifetimes require fast radiative decay and slow non-radiative processes.
+Fluorescence quantum yield Φ_f = (radiative rate k_r) / (total decay rate k_r + k_nr) quantifies the fraction of absorbed photons re-emitted as fluorescence. Excited state lifetime τ = 1/(k_r + k_nr) determines how long molecules spend in excited states before relaxation. A high quantum yield requires radiative decay that is fast relative to non-radiative decay, while a long lifetime requires both rates to be slow.
+
+## How It's Best Learned
+Solve one data set both ways. For Φ_f = 0.40 and τ = 4.0 ns, k_r = Φ_f/τ = 1.0 × 10⁸ s⁻¹ and k_nr = (1 − Φ_f)/τ = 1.5 × 10⁸ s⁻¹. Then add a quencher that doubles k_nr: Φ_f falls to 0.25 and τ to 2.5 ns, both by the same factor. Drawing the decay arrows with lengths scaled to each rate constant makes the competition visible.
+
+## Common Misconceptions
+- A high quantum yield means a long lifetime. (Φ_f = k_r/(k_r + k_nr) and τ = 1/(k_r + k_nr), so a molecule with a large k_r can have a high yield and a short lifetime.)
+- A molecule that absorbs strongly will fluoresce brightly. (Brightness depends on both absorption strength and quantum yield; a strong absorber with fast non-radiative decay can be nearly dark.)
+- Quantum yield is the fraction of incident light that is re-emitted. (It is the fraction of absorbed photons emitted as fluorescence; light that passes through unabsorbed does not count.)
+- The lifetime is the time after which every excited molecule has decayed. (For first-order decay, τ is the time for the excited population to fall to 1/e, about 37%, of its starting value.)
 
 ## Questions
 

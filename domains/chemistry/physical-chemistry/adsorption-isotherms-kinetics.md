@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Langmuir, Freundlich, and BET isotherms model how adsorbate coverage changes with pressure or concentration at constant T. Langmuir assumes monolayer adsorption with a single binding site type; BET extends to multilayers. Kinetics involve forward adsorption (collision/activation limited) and reverse desorption (Arrhenius-like). Together, isotherms and kinetics characterize adsorbent capacity, selectivity, and rates for separations and catalysis.
 
+## How It's Best Learned
+Derive the Langmuir isotherm yourself first: set the adsorption rate k_ads·P·(1 − θ) equal to the desorption rate k_des·θ and solve for θ. Then test real coverage data two ways. A plot of P/θ against P is a straight line for Langmuir behavior, with slope 1 and intercept 1/K. A plot of log θ against log P is the matching test for Freundlich behavior.
+
+## Common Misconceptions
+- At equilibrium, molecules stop adsorbing and desorbing. (Both processes continue at equal rates; coverage stays constant because the two rates balance.)
+- A good straight-line Langmuir plot proves the surface has identical, independent sites. (A fit is consistent with the model but does not prove its assumptions; other surfaces can give near-linear plots over a limited pressure range.)
+- A surface that binds the gas strongly will also take it up quickly. (Binding strength mainly sets equilibrium coverage and the desorption rate; the adsorption rate depends on collision flux and sticking probability, which an activation barrier can make small.)
+- BET is an improved Langmuir model that fits every system better. (BET adds multilayer stacking, which suits physisorption near the gas's condensation point; chemisorption usually stops at one layer, where the Langmuir picture fits better.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,12 @@ A poem of or about night, darkness, and the associated moods of introspection, m
 ## How It's Best Learned
 Observe night in different settings (urban, rural, during different seasons and weather) to note its varied qualities. Read nocturnes from different traditions and periods. Notice how night imagery functions both as literal setting and as metaphor for psychological or emotional states in your reading.
 
+## Common Misconceptions
+- Any poem that mentions night is a nocturne. (A passing reference is not enough; in a nocturne the night sets the mood and shapes the poem's thinking.)
+- Nocturnes are gloomy by definition. (Night can stand for freedom, intimacy or revelation as well as fear or grief; Keats's "Ode to a Nightingale" finds the dark appealing.)
+- The nocturne is a fixed form like the sonnet. (It is defined by subject and mood, not by a set number of lines, meter or rhyme scheme.)
+- The darkness in a nocturne is only a setting. (It usually works on two levels at once, as literal night and as a figure for a state of mind.)
+
 ## Questions
 
 ```yaml

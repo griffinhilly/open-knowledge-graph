@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Brunauer-Emmett-Teller (BET) theory extends the Langmuir model to multilayer adsorption by assuming each adsorbed layer exhibits properties of bulk liquid (except the first layer, which binds to surface). This allows calculation of surface area from nitrogen adsorption isotherms, a standard characterization technique for porous materials and catalysts. BET surface area differs from geometric surface area when pores are present.
 
+## How It's Best Learned
+Work one nitrogen isotherm from data to area. Compute P/[V(P₀ − P)] for points with P/P₀ between about 0.05 and 0.35, fit a line against P/P₀, and recover Vm = 1/(slope + intercept) and C = slope/intercept + 1. Convert Vm to a number of molecules and multiply by 0.162 nm² per N₂ molecule.
+
+## Common Misconceptions
+- BET measures the outer surface you could see under a microscope. (It counts all surface that nitrogen can reach, including internal pore walls, so porous solids can have BET areas far larger than their external area.)
+- The BET equation describes the whole isotherm. (The linear BET plot usually holds only over a limited relative-pressure range, roughly 0.05 to 0.35; outside it, surface heterogeneity and pore condensation cause deviations.)
+- Every adsorbed layer binds with the surface's adsorption energy. (Only the first layer binds to the surface; BET gives the second and higher layers the energy of liquefaction.)
+- A BET number for a microporous solid is its true surface area. (In micropores nitrogen fills the pore volume instead of stacking in layers, so the result is best treated as an apparent area for comparison.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ The Brunauer-Emmett-Teller (BET) theory extends the Langmuir model to multilayer
     - "Zeolites are too dense for nitrogen gas to penetrate, so no adsorption occurs in the pores"
     - "The BET linear range requires P/P₀ between 0.35 and 0.7, a range zeolites never reach"
   answer: 1
-  explanation: "BET theory assumes adsorption proceeds as stacked layers on an essentially flat surface. In micropores — cavities only 1–2 nm wide — the pore walls are so close together that pore filling occurs via capillary condensation, not layered adsorption. You cannot physically stack layers of nitrogen molecules when the pore is only a few molecular diameters across. BET still returns a number, but it is physically meaningless as 'surface area' in these materials."
+  explanation: "BET theory assumes adsorption proceeds as stacked layers on an essentially flat surface. In micropores — cavities only 1–2 nm wide — the pore walls are so close together that the pores fill by micropore filling at low relative pressure, not by layered adsorption. You cannot physically stack layers of nitrogen molecules when the pore is only a few molecular diameters across. BET still returns a number, but it is physically meaningless as 'surface area' in these materials."
 
 - question: "BET theory assumes the first adsorbed layer has a stronger binding energy than all subsequent layers."
   type: true-false

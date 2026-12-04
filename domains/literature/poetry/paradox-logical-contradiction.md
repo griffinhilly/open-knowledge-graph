@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 A paradox presents seemingly contradictory statements that may both be true ('less is more'). In poetry, paradox captures emotional and philosophical complexity that linear logic cannot, forcing readers to hold contradictions in mind simultaneously.
 
+## How It's Best Learned
+Collect a few short paradoxes, such as "less is more" and Donne's "Death, thou shalt die." For each, write the two claims that seem to clash and a sentence saying how both could hold, then compare that paraphrase with the original to see what it loses. Sorting further examples into paradox, oxymoron and irony sharpens the distinctions.
+
+## Common Misconceptions
+- A paradox is a false statement dressed up to sound clever. (A paradox seems self-contradictory but points to something true, as "less is more" does about restraint.)
+- Paradox and oxymoron are the same. (An oxymoron joins two opposed words in a phrase, such as "living death"; a paradox is a whole statement or idea that seems to contradict itself.)
+- Paradox and irony are the same. (Irony says one thing and implies another; a paradox means what it says, and what it says seems contradictory.)
+
 ## Questions
 
 ```yaml

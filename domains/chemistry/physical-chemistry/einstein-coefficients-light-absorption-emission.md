@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Einstein coefficients A₂₁ (spontaneous emission), B₂₁ (stimulated emission), and B₁₂ (absorption) relate rates of quantum transitions to photon density. These coefficients connect microscopic quantum mechanics to macroscopic phenomena like molar absorptivity. The relation A₂₁/B₂₁ = 8πhν³/c³ emerges from thermodynamic equilibrium arguments.
 
+## How It's Best Learned
+Write the three rate expressions for a two-level system, set the upward and downward rates equal, and insert the Boltzmann ratio N₂/N₁ = e^(−hν/kT). Solving for ρ(ν) and matching it to Planck's law gives B₁₂ = B₂₁ and A₂₁/B₂₁ = 8πhν³/c³. Then compare a microwave and an ultraviolet transition: a 10⁵ ratio in frequency makes A₂₁/B₂₁ 10¹⁵ times larger.
+
+## Common Misconceptions
+- Absorption beats stimulated emission because B₁₂ is larger than B₂₁. (For nondegenerate levels the two coefficients are equal; absorption wins in ordinary samples because the lower level holds more molecules.)
+- Heating a sample enough will create a population inversion. (At thermal equilibrium a higher nondegenerate level always holds fewer molecules than a lower one; inversion needs pumping away from equilibrium.)
+- The measured fluorescence lifetime equals the radiative lifetime 1/A₂₁. (The observed lifetime is shorter when non-radiative decay competes; 1/A₂₁ is the lifetime only if spontaneous emission were the sole decay path.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ Einstein coefficients A₂₁ (spontaneous emission), B₂₁ (stimulated emissi
     - "Absorption — the molecule can absorb another photon from the vacuum fluctuations in the enclosure"
     - "Neither emission nor absorption — all three Einstein processes require an external photon field to function"
   answer: 0
-  explanation: "Spontaneous emission (coefficient A₂₁) is the only Einstein process that does not require an external radiation field. Its rate equals A₂₁·N₂ — proportional only to the number of molecules in the excited state, with no dependence on radiation density ρ(ν). Stimulated emission (B₂₁) and absorption (B₁₂) both have rate expressions containing ρ(ν) and therefore require photons to be present. The everyday phenomenon of fluorescence — objects glowing in the dark after prior light exposure — is precisely spontaneous emission operating with no external radiation field."
+  explanation: "Spontaneous emission (coefficient A₂₁) is the only Einstein process that does not require an external radiation field. Its rate equals A₂₁·N₂ — proportional only to the number of molecules in the excited state, with no dependence on radiation density ρ(ν). Stimulated emission (B₂₁) and absorption (B₁₂) both have rate expressions containing ρ(ν) and therefore require photons to be present. The everyday phenomenon of phosphorescence — objects glowing in the dark after prior light exposure — is precisely spontaneous emission operating with no external radiation field."
 
 - question: "Why is achieving X-ray laser operation far more technologically difficult than visible-light laser operation, even when population inversion can in principle be created at both wavelengths?"
   type: multiple-choice

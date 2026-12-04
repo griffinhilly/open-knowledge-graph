@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Consonance repeats consonant sounds within or at the end of words (distinct from alliteration's initial position), creating harshness, closure, or rhythmic disruption. Consonance often produces density and weight in verses, subtly shaping their acoustic character.
 
+## How It's Best Learned
+Write out a line and circle each consonant sound that recurs inside or at the end of words, setting aside first sounds, which belong to alliteration. Sort the repeats into stops (p, t, k), fricatives (f, s, sh), nasals (m, n) and liquids (l, r), then read the line aloud. Comparing "black, cracked, thick, struck" with "lull, murmur, limb, elm" makes the difference in texture easy to hear.
+
+## Common Misconceptions
+- Consonance is alliteration under another name. (Alliteration repeats first consonant sounds; consonance repeats consonant sounds inside or at the ends of words, so "black silk" has consonance without alliteration.)
+- Consonance is a sloppy form of rhyme. (Rhyme matches the stressed vowel and everything after it; consonance matches consonants while the vowels differ, as in "stopped/stripped," and it can occur anywhere in a line.)
+- Consonance is about repeated letters. (It is about sounds: "cough" and "rough" both end in an /f/ sound with no letter f, while the "th" in "this" and "thin" stands for two different sounds.)
+
 ## Questions
 
 ```yaml

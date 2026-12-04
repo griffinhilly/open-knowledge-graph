@@ -20,7 +20,15 @@ status: validated
 # Chemical Potential and Thermodynamic Equilibrium
 
 ## Core Idea
-Chemical potential μᵢ represents the partial molar free energy of component i and determines the direction and extent of chemical reactions and phase changes. At equilibrium, chemical potentials of a substance in different phases are equal. Chemical potentials also explain colligative properties, osmotic pressure, and ion distribution in ionic solutions. The fundamental thermodynamic equilibrium condition is that the total chemical potential must be minimized.
+Chemical potential μᵢ represents the partial molar free energy of component i and determines the direction and extent of chemical reactions and phase changes. At equilibrium, chemical potentials of a substance in different phases are equal. Chemical potentials also explain colligative properties, osmotic pressure, and ion distribution in ionic solutions. The fundamental thermodynamic equilibrium condition at constant temperature and pressure is that the total Gibbs energy must be minimized.
+
+## How It's Best Learned
+Sketch μ against T for the solid, liquid and gas of one substance as near-straight lines with slope −S_m, steepest for the gas. Read the melting and boiling points where the lines cross. Then lower only the liquid line by RT ln x_solvent and watch the boiling point rise and the freezing point fall from that one shift.
+
+## Common Misconceptions
+- At equilibrium, a substance has the same concentration in every phase. (Equilibrium requires equal chemical potentials; concentrations can differ greatly, as with liquid water and the vapor above it.)
+- Chemical potential is just the potential energy of a molecule. (It is the change in Gibbs energy per mole added at constant T, P and other amounts, so it includes entropy as well as energy.)
+- A dissolved solute raises the solvent's chemical potential, which is why the solution boils at a higher temperature. (A solute lowers the solvent's chemical potential; the boiling point rises because a higher temperature is needed for the liquid and vapor values to meet.)
 
 ## Questions
 
@@ -57,7 +65,7 @@ Chemical potential μᵢ represents the partial molar free energy of component i
 
 - question: "Why does dissolving any solute in a solvent lower the solvent's vapor pressure, raise its boiling point, and depress its freezing point — all from the same underlying cause?"
   type: short-answer
-  answer: "All three colligative properties arise because the solute lowers the chemical potential of the solvent. The mole fraction of the solvent is less than 1 in any solution, so μ_solvent = μ_solvent° + RT ln x_solvent is reduced below the pure solvent's value. Vapor pressure drops because equilibrium between liquid and vapor requires equal chemical potentials — the lower liquid μ is matched at a lower vapor pressure (Raoult's law). Boiling point rises because you must heat the solution to bring the liquid μ back up to meet the vapor's μ. Freezing point drops because the liquid's lower μ now falls below the solid's μ at the normal freezing point, so cooling is needed to bring the solid's μ down to match. The solute's specific identity doesn't matter — only how much it lowers x_solvent."
+  answer: "All three colligative properties arise because the solute lowers the chemical potential of the solvent. The mole fraction of the solvent is less than 1 in any solution, so μ_solvent = μ_solvent° + RT ln x_solvent is reduced below the pure solvent's value. Vapor pressure drops because equilibrium between liquid and vapor requires equal chemical potentials — the lower liquid μ is matched at a lower vapor pressure (Raoult's law). Boiling point rises because you must heat the solution to bring the liquid μ back up to meet the vapor's μ. Freezing point drops because the liquid's lower μ now falls below the solid's μ at the normal freezing point, so cooling is needed: on cooling, the liquid's μ rises faster than the solid's (the liquid has the larger molar entropy) until the two meet at a lower temperature. The solute's specific identity doesn't matter — only how much it lowers x_solvent."
   explanation: "This is the power of the chemical potential framework: one equation (μᵢ = μᵢ° + RT ln xᵢ for ideal solutions) explains an entire class of phenomena without invoking different physical mechanisms for each. The chemical potential is the thermodynamic 'pressure' driving all spontaneous transfer, and its modification by concentration is the single upstream cause of all colligative effects."
 ```
 

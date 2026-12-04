@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Multi-option strategies (spreads, straddles, strangles, collars, butterflies) combine calls and puts with different strikes and maturities to create customized payoff profiles. Each strategy expresses a specific directional or volatility view with controlled risk and cost. Strategies can reduce premium costs, limit losses, or isolate specific risk exposures.
 
+## How It's Best Learned
+Draw each strategy's expiration payoff by stacking single-option diagrams on one grid. For a bull call spread, buy the $50 call for $4 and sell the $55 call for $1.50: the net cost is $2.50, the maximum gain is $2.50 at any price above $55, and break-even is $52.50. Then mark each strategy's profit zone and name the view it expresses.
+
+## Common Misconceptions
+- A straddle is a bet that the stock will rise. (A straddle profits from a large move either way and loses if the stock stays near the strike; it bets that realized volatility will beat what the options price in.)
+- A spread beats a single option because it costs less. (The lower cost comes from selling an option, which caps the gain; above the upper strike the single call keeps gaining and the spread does not.)
+- A zero-cost collar gives free protection. (The put is paid for by giving up gains above the call strike, so the cost shows up as lost upside.)
+- A butterfly profits from big moves. (A long butterfly pays most when the stock ends near the middle strike; a large move either way leaves it at its maximum loss, the net premium paid.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Multi-option strategies (spreads, straddles, strangles, collars, butterflies) co
 - question: "Describe the three positions that constitute a collar and explain the economic tradeoff it represents for an equity holder."
   type: short-answer
   answer: "A collar involves: (1) holding the underlying stock, (2) buying a put option below the current price to establish a floor on losses, and (3) selling a call option above the current price, using the premium received to offset the put's cost. The tradeoff is that you give up upside participation above the call strike in exchange for downside protection below the put strike. If strikes are chosen so call premium ≈ put premium, the collar can be structured at near-zero net cost."
-  explanation: "Collars are popular for hedging large equity positions (e.g., an executive with concentrated company stock) because they provide meaningful protection at low net cost. The payoff diagram of the combined position shows a horizontal line below the put strike (loss is floored), a rising diagonal between the strikes, and another horizontal line above the call strike (gain is capped). The collar converts unlimited upside and unlimited downside into a bounded range of outcomes."
+  explanation: "Collars are popular for hedging large equity positions (e.g., an executive with concentrated company stock) because they provide meaningful protection at low net cost. The payoff diagram of the combined position shows a horizontal line below the put strike (loss is floored), a rising diagonal between the strikes, and another horizontal line above the call strike (gain is capped). The collar converts the stock's unlimited upside and its downside, which runs all the way to zero, into a bounded range of outcomes."
 ```
 
 ## Explainer
