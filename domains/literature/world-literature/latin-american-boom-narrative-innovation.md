@@ -54,6 +54,7 @@ The Boom is not purely technical experimentation; formal innovation serves polit
 
 - question: How did Boom writers use formal narrative innovation to address Latin American political and historical realities?
   type: short-answer
+  answer: "Boom writers used multiple perspectives to show competing versions of history, fragmented time to express historical disruption and trauma, and metafiction to question how history is told and who tells it. These techniques let them challenge plain realist accounts that could make political domination seem natural."
   explanation: 'Boom writers used experimental narrative forms to represent the complexity of Latin American history and politics. Multiple perspectives could represent competing versions of history; fragmented temporality could express historical discontinuity and trauma; metafiction could address questions about how history and reality are represented. The formal innovations thus served political purposes: they enabled sophisticated exploration of Latin American experience and challenged simple realist representation that might naturalize political domination.'
 ```
 

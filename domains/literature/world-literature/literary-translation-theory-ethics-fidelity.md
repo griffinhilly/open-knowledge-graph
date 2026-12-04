@@ -20,6 +20,18 @@ status: draft
 
 # Literary Translation: Theory, Ethics, and Questions of Fidelity
 
+## Core Idea
+Literary translation raises profound questions about the relationship between form and meaning, between languages and cultures, and about the ethics of representation. Theorists debate whether translation should prioritize fidelity to original language, replication of aesthetic effect, or cultural adaptation. The choice of translation strategy shapes which literatures circulate globally and how non-English-language literatures are understood.
+
+## How It's Best Learned
+Translate one idiom-rich sentence twice. French "Il pleut des cordes" becomes "It's raining ropes" when rendered word for word and "It's pouring" when rendered for sense; note what each version keeps and loses. Then set two published translations of the same short poem side by side and name what each translator chose to preserve: sense, sound, form, or foreignness.
+
+## Common Misconceptions
+- A faithful translation is a word-for-word one. (Word-for-word rendering often distorts meaning, tone, and idiom. A translator can be faithful to sense, to form, or to the effect on the reader, and these often pull in different directions.)
+- A good translation should read as if it had been written in the target language. (That is one strategy, often called domestication. Other translators deliberately keep foreign features, a strategy called foreignization, so readers feel the text's cultural difference.)
+- Every text has one correct translation. (Different translators make different defensible choices, which is why major works are retranslated and why versions of the same poem can differ widely.)
+- If a poem cannot be fully translated, translating it is pointless. (Loss is partial. Translators often compensate by recreating an effect, such as a pun or rhyme, at a different point in the text.)
+
 ## Questions
 
 ```yaml
@@ -45,6 +57,7 @@ status: draft
 
 - question: How does translation enable world literature while also potentially distorting or appropriating source texts?
   type: short-answer
+  answer: "Translation lets works cross language barriers and reach readers who could not otherwise read them, which is what makes world literature possible. Yet every translation involves interpretation and loss, so a translator's choices can flatten, distort, or reshape a text, especially when it moves from a less widely read language into a dominant one."
   explanation: Translation makes world literature possible by enabling cross-cultural literary circulation. Yet translation also involves loss, interpretation, and potential distortion. Translators make choices that inevitably shape how texts appear. Understanding this double dimension—translation as enabling and as potentially limiting or distorting—reveals translation's complex cultural and ethical significance.
 ```
 
@@ -57,6 +70,3 @@ The central paradox of translation is that perfect fidelity is impossible. Langu
 Translation ethics involves questions about what translators owe: fidelity to source texts, accessibility for target readers, respect for both languages, cultural translation not just linguistic conversion. Different translation theories offer different answers. Some prioritize source language and form; others prioritize target language readability. Some emphasize translating meaning; others emphasize equivalence of aesthetic effect. These different approaches reflect different value commitments.
 
 Translation also has broad cultural and political implications. Which texts get translated into which languages shapes what literature people can access. Translation shapes how cultures understand each other: translated literature is often the primary access non-specialists have to other literary traditions. Thus translation choices affect not only literary reception but intercultural understanding. The existence of literary translation makes world literature possible; yet translation also necessarily involves loss, interpretation, and potential appropriation or distortion. Understanding translation's complexity requires recognizing both its enabling power and its inevitable limitations and distortions.
-
-## Core Idea
-Literary translation raises profound questions about the relationship between form and meaning, between languages and cultures, and about the ethics of representation. Theorists debate whether translation should prioritize fidelity to original language, replication of aesthetic effect, or cultural adaptation. The choice of translation strategy shapes which literatures circulate globally and how non-English-language literatures are understood.

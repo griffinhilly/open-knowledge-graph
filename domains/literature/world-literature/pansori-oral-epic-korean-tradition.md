@@ -23,6 +23,15 @@ status: draft
 ## Core Idea
 Pansori is a Korean oral performance tradition where a vocalist-narrator tells epic stories through song and spoken narrative, accompanied by a percussion musician. This tradition combines music, narrative, and audience interaction in a form that can last for hours. Pansori maintains pre-modern narrative forms and cultural values while remaining a living art, demonstrating how oral traditions persist and evolve in modern contexts.
 
+## How It's Best Learned
+Watch a subtitled recording of one scene, such as the Love Song (Sarangga) from *Chunhyangga*. On a timeline, mark each switch between sung passages (sori) and spoken narration (aniri), each change in the drum rhythm, and each shout of chuimsae from the drummer or audience. Then read a translation of the same scene and note what the page loses.
+
+## Common Misconceptions
+- The drummer only keeps time. (The drummer, or gosu, sets and shifts the rhythmic cycles and calls out chuimsae, short shouts of encouragement that support and spur the singer.)
+- The audience should listen in silence, as at a Western concert. (Listeners are expected to call out chuimsae such as "eolssigu" or "jota" at moving moments, and that response is part of the performance.)
+- Pansori is a kind of opera with costumed singers acting different roles. (One singer voices the narrator and every character, using a folding fan and sometimes a handkerchief as the only props. The staged, multi-singer form, changgeuk, developed from pansori in the early twentieth century.)
+- Each pansori story is a fixed text memorized word for word. (Each of the five works still performed exists in versions passed from master to student, and singers of different schools sing the same story differently.)
+
 ## Questions
 
 ```yaml
@@ -58,6 +67,7 @@ Pansori is a Korean oral performance tradition where a vocalist-narrator tells e
 
 - question: Explain how pansori's combination of 'music, narrative, and audience interaction' creates a unified performance form. Why cannot pansori be understood as primarily music OR primarily narrative?
   type: short-answer
+  answer: "Music gives the story its emotional intensity and momentum, the narrative gives the music its meaning and characters, and the audience's responses make it a shared event. Sung and spoken passages do different work, and the drummer and singer respond to each other. Because each element depends on the others, treating pansori as only music or only narrative misses how it makes meaning."
   explanation: 'Pansori''s power comes from the integration of all three elements working together. The narrator is not a musician who happens to tell a story; nor a storyteller who happens to sing. Instead, the form requires all three—music, narrative, and audience interaction—to accomplish its purposes. The music creates emotional intensity and rhythmic momentum that drives the narrative forward. The narrative provides the content and meaning; without it, the music would be abstract. The audience interaction—the rhythm of response, the energy of engagement, the shared temporal experience—creates the communal character of the performance. A pansori performance without music would lose its emotional power and rhythmic propulsion. A performance without narrative content would be mere sound. A performance with no audience engagement would lose its communal and interactive quality. Each element enables and completes the others. Understanding pansori requires attending to this integration: how the music and narrative dialogue, how the tempo and emotional arc of the music corresponds to narrative climaxes, how the audience''s energy affects the performer''s intensity. This integrated form reveals how oral traditions combine multiple performance modes—speech, music, movement, audience participation—in ways that create meanings unavailable to any single mode alone. This has implications for how we understand narrative and performance: they are not separate domains but can be deeply integrated. The music does not illustrate the narrative; the narrative does not simply provide content for music. Instead, they create a unified experience where neither mode makes complete sense in isolation.'
 ```
 

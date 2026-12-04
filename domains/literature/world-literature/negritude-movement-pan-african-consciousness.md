@@ -22,6 +22,15 @@ status: draft
 ## Core Idea
 The Negritude movement (1930s-1950s), articulated by writers like Aimé Césaire and Léopold Senghor, asserted Black African and Caribbean cultural identity and aesthetic value against colonial denigration and racism. Writers used poetry and essays to celebrate African heritage, oral traditions, and ways of knowing, claiming Blackness as source of literary authority and philosophical insight.
 
+## How It's Best Learned
+Read the opening sections of Aimé Césaire's *Notebook of a Return to the Native Land* (1939) beside Léopold Senghor's poem "Black Woman" ("Femme noire"). Compare Césaire's anger, surreal imagery, and focus on Martinique's poverty with Senghor's rhythmic praise of Africa. Then test both against a critic of the movement, such as Wole Soyinka, who quipped that a tiger does not proclaim its tigritude.
+
+## Common Misconceptions
+- Negritude was one shared doctrine. (Its founders differed. Césaire's version was angry, historical, and shaped by surrealism, while Senghor described a distinct African sensibility rooted in emotion and rhythm, a view later critics called essentialist.)
+- African and Caribbean writers broadly embraced Negritude. (Many criticized it. Frantz Fanon questioned it in *Black Skin, White Masks* (1952), and Anglophone writers such as Wole Soyinka mocked its self-celebration.)
+- Negritude writers wrote in African languages to reject French. (Its founding texts were written in French by writers educated in Paris, who reshaped the colonizer's language from within.)
+- Negritude and Pan-Africanism are the same movement. (Pan-Africanism was a broader political movement for African unity and liberation, organized from around 1900. Negritude was a French-language literary and cultural current that shared its goal of Black solidarity.)
+
 ## Questions
 
 ```yaml
@@ -57,6 +66,7 @@ The Negritude movement (1930s-1950s), articulated by writers like Aimé Césaire
 
 - question: Explain how Negritude writers addressed the psychological and cultural wounds of colonialism through their assertion of African identity. How did the movement attempt to repair colonial damage?
   type: short-answer
+  answer: "Colonialism taught colonized people that their cultures were primitive, and many came to believe it. Negritude writers countered this by affirming the value and sophistication of African and Caribbean traditions, aesthetics, and ways of knowing, aiming to restore cultural self-respect. They treated this psychological recovery as a foundation for political liberation."
   explanation: 'Colonialism did not merely extract resources or impose political control; it damaged colonized people''s self-understanding. Colonialism told African people that their cultures were primitive, their traditions barbaric, their knowledge systems inferior, their ways of being less civilized than European civilization. This psychological colonization meant many colonized people internalized these hierarchies, coming to believe that European culture was inherently superior. Decolonization required not just political independence but psychological and cultural recovery. Negritude writers addressed this directly by asserting the value, sophistication, and beauty of African culture. This was not mere celebration but necessary psychological and cultural work. By claiming African traditions as sources of wisdom, by demonstrating that African ways of knowing were sophisticated philosophical systems, by showing that African aesthetic principles could inspire and shape modern art, Negritude writers helped colonized people recognize the value of their own cultures. They said: We do not need European approval. Our traditions are not backward; they are different and valuable. Our ways of knowing are not inferior; they are sources of insight. This psychological revaluation was essential to decolonization. If colonized people did not believe in their own cultures, how could they sustain the confidence to claim independence? Negritude was thus both literary and psychological work—rebuilding colonized people''s sense of cultural worth and human dignity as a foundation for political liberation.'
 ```
 

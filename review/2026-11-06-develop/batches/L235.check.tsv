@@ -1,0 +1,73 @@
+domains/literature/world-literature/hafez-ghazal-lyric.md	q:4:answer	3	1	fixed	Said the ghazal's "shared rhyme and refrain" bind the poem; the radif (refrain) is common but optional in the Persian ghazal. Now "the shared rhyme, often joined by a refrain".
+domains/literature/world-literature/hafez-ghazal-lyric.md	old:q:2:explanation	1	1	fixed	Writer flag 5: ended "the Sufi vision that divides them", contradicting the whole item; now "unites them".
+domains/literature/world-literature/hafez-ghazal-lyric.md	old:core	1	1	fixed	Writer flag 6: "Hafiz (1320-1389)" gave exact dates; birth year is uncertain (c. 1315 or c. 1325), death 1389/90. Hedged to "born c. 1315–1325, died 1389/90".
+domains/literature/world-literature/han-kang-existential-form.md	q:4:answer	3	0	ok
+domains/literature/world-literature/heian-monogatari-tale-narrative-form.md	q:4:answer	3	0	ok
+domains/literature/world-literature/heian-monogatari-tale-narrative-form.md	old:explainer	1	1	fixed	Writer flag 7: "The genre was largely developed by women writers" is contested (early tales such as Taketori are anonymous). Hedged: Genji, the most celebrated work, is by Murasaki Shikibu; early tales anonymous.
+domains/literature/world-literature/hindi-literature-vernacular-tradition-modernity.md	q:4:answer	3	0	ok	"vernacular Hindi" for bhakti verse uses the broad sense standard in Hindi literary history (Braj, Awadhi); writer flag 8b noted, not changed.
+domains/literature/world-literature/hindi-literature-vernacular-tradition-modernity.md	old:explainer	1	1	fixed	Writer flag 8: presented Hindi as the model that showed Bengali, Tamil etc. could support modern literature; modern Bengali fiction (Bankim, from 1865; Tagore) preceded modern Hindi fiction. Rewritten as a parallel development.
+domains/literature/world-literature/indigenous-americas-oral-literature-transformation.md	q:4:answer	3	0	ok
+domains/literature/world-literature/indigenous-oral-persistence.md	q:4:answer	3	0	ok
+domains/literature/world-literature/indigenous-oral-persistence.md	old:explainer	1	1	fixed	Writer flag 2: called Bruce Chatwin an anthropologist; now "the travel writer Bruce Chatwin ... in The Songlines (1987)".
+domains/literature/world-literature/japanese-aesthetic-philosophy-wabi-sabi-ma.md	q:4:answer	3	0	ok
+domains/literature/world-literature/japanese-aesthetic-philosophy-wabi-sabi-ma.md	old:explainer	1	1	fixed	Writer flag 9: "17 syllables organized in three lines"; Japanese haiku count 17 on in 5-7-5 and are traditionally written in one line.
+domains/literature/world-literature/japanese-aesthetic-philosophy-wabi-sabi-ma.md	old:q:0:explanation	1	0	fixed	Typo "incompl ete" (writer flag 9).
+domains/literature/world-literature/japanese-modernism-consciousness-technique.md	q:4:answer	2	0	ok
+domains/literature/world-literature/kalidasa-sanskrit-drama.md	q:4:answer	3	0	ok
+domains/literature/world-literature/kalidasa-sanskrit-drama.md	old:explainer	1	1	fixed	Writer flag 1: listed Malati-Madhava (by Bhavabhuti) as Kalidasa's play; removed, and the 18th-century European translation now credited to Shakuntala alone. Also grammar "what verse meters appropriate" -> "suit" (style only).
+domains/literature/world-literature/kalidasa-sanskrit-drama.md	old:core	1	1	fixed	Called the Sanskrit/Prakrit split Kalidasa's "innovation"; the convention predates him (Natyashastra, Bhasa). Now "His plays synthesized".
+domains/literature/world-literature/kawabata-minimalism-essence.md	q:4:answer	3	0	ok
+domains/literature/world-literature/kincaid-colonial-voice.md	q:4:answer	3	0	ok
+domains/literature/world-literature/kincaid-colonial-voice.md	old:explainer	1	1	fixed	Writer flag 14: said Kincaid does not adopt the "colonizer's language", though she writes in English; removed "language and", and "other postcolonial writers" -> "some".
+domains/literature/world-literature/korean-literary-modernity-colonial-postcolonial.md	q:3:answer	3	0	ok
+domains/literature/world-literature/latin-american-boom-narrative-innovation.md	q:3:answer	3	0	ok
+domains/literature/world-literature/latin-american-poetry-social-commitment.md	how	3	0	ok
+domains/literature/world-literature/latin-american-poetry-social-commitment.md	mis	6	0	ok
+domains/literature/world-literature/latin-american-poetry-social-commitment.md	q:3:answer	2	0	ok
+domains/literature/world-literature/literary-translation-theory-ethics-fidelity.md	how	2	0	ok	Core Idea still sits at file end; left for the commit-time script as instructed.
+domains/literature/world-literature/literary-translation-theory-ethics-fidelity.md	mis	8	0	ok
+domains/literature/world-literature/literary-translation-theory-ethics-fidelity.md	q:3:answer	3	0	ok
+domains/literature/world-literature/lu-xun-modern-chinese-voice.md	q:4:answer	3	0	ok
+domains/literature/world-literature/magical-realism-form-aesthetics-latin-america.md	how	3	0	ok	Core Idea still sits at file end; left for the commit-time script as instructed.
+domains/literature/world-literature/magical-realism-form-aesthetics-latin-america.md	mis	6	0	ok
+domains/literature/world-literature/magical-realism-form-aesthetics-latin-america.md	q:3:answer	3	0	ok
+domains/literature/world-literature/magical-realism-form-aesthetics-latin-america.md	old:q:1:question	1	1	fixed	Writer flag 11: "Magical realism is a Latin American form" is contested (term from Franz Roh, 1925, on German painting; mode used worldwide). Hedged to "as practiced by Latin American writers"; answer stays true.
+domains/literature/world-literature/mahfouz-egyptian-realism.md	q:4:answer	3	0	ok
+domains/literature/world-literature/maori-literature-oral-written-tradition.md	how	2	0	ok
+domains/literature/world-literature/maori-literature-oral-written-tradition.md	mis	8	0	ok
+domains/literature/world-literature/maori-literature-oral-written-tradition.md	q:4:answer	2	1	fixed	"broke the oral transmission of culture" overstated it and contradicted the new Misconceptions bullet saying oral forms remain active; now "disrupted".
+domains/literature/world-literature/maori-literature-oral-written-tradition.md	old:explainer	1	1	fixed	Writer flag 3: said Māori first wrote "largely in English"; 19th-century Māori literacy was largely in te reo (letters, newspapers, manuscript books); English-language Māori fiction came mainly in the 1960s-70s.
+domains/literature/world-literature/maori-literature-oral-written-tradition.md	old:q:0:explanation	1	1	fixed	Writer flag 3: same error ("initially often forced into English"); reworded.
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	how	4	0	ok
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	mis	6	0	ok
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	q:4:answer	3	0	ok
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	old:q:0	1	1	fixed	Writer flag 10a: answer option and explanation said naturalism required genbun-itchi, but genbun-itchi experiments (1887) came about two decades before Japanese naturalism; now "realist fiction".
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	old:explainer	1	1	fixed	Same chronology error in paragraph 2 (naturalism encountered, then language obstacle); now "first realism and later French naturalism". Flag 10b (Ōgai, Sōseki stood apart from Naturalism) noted only: the Explainer does not call them naturalists.
+domains/literature/world-literature/meiji-literary-modernity-naturalism-genbun-itchi.md	old:q:1:explanation	1	1	fixed	Writer flag 10c: said a Japanese naturalist novel kept "suggestion over explicit statement"; the movement is known for frank confession (Futon) and contradicts the new Misconceptions bullet. Sentence deleted.
+domains/literature/world-literature/mishima-beauty-death-aesthetics.md	q:4:answer	3	0	ok
+domains/literature/world-literature/mishima-beauty-death-aesthetics.md	old:core	1	0	fixed	Typo "sea of Fertility" -> "Sea of Fertility".
+domains/literature/world-literature/mo-yan-rural-modernism.md	q:4:answer	3	0	ok
+domains/literature/world-literature/mo-yan-rural-modernism.md	old:explainer	1	1	fixed	Writer flag 15: framed his work as "particularly the Cultural Revolution"; his major novels range across the century (Red Sorghum is set in the war against Japan). Broadened.
+domains/literature/world-literature/mo-yan-rural-modernism.md	old:q:0:explanation	1	1	fixed	Writer flag 15: same framing; broadened to "from the war against Japan to the Cultural Revolution and its aftermath".
+domains/literature/world-literature/multilingual-reading-cultural-specificity-context.md	how	3	0	ok
+domains/literature/world-literature/multilingual-reading-cultural-specificity-context.md	mis	8	0	ok
+domains/literature/world-literature/multilingual-reading-cultural-specificity-context.md	q:4:answer	3	0	ok
+domains/literature/world-literature/murakami-surrealism-japan.md	q:4:answer	2	0	ok
+domains/literature/world-literature/murakami-surrealism-japan.md	old:explainer	1	0	fixed	Typo "A educated" -> "An educated".
+domains/literature/world-literature/negritude-movement-pan-african-consciousness.md	how	4	0	ok
+domains/literature/world-literature/negritude-movement-pan-african-consciousness.md	mis	8	0	ok
+domains/literature/world-literature/negritude-movement-pan-african-consciousness.md	q:4:answer	3	0	ok
+domains/literature/world-literature/neruda-political-poetry.md	q:4:answer	3	0	ok
+domains/literature/world-literature/ngugi-decolonial-language.md	q:4:answer	3	0	ok	Literary-present "argues" kept; it describes his argument, not him as living.
+domains/literature/world-literature/ngugi-decolonial-language.md	old:core	1	1	fixed	Writer flag 4 and lead: "(b. 1938)"; Ngũgĩ died 28 May 2025. Now "(1938–2025)".
+domains/literature/world-literature/ngugi-decolonial-language.md	old:explainer	1	1	fixed	Same: "(b. 1938)" -> "(1938–2025)".
+domains/literature/world-literature/ngugi-decolonial-language.md	old:how	1	0	fixed	Grammar "how language shape literature" -> "shapes".
+domains/literature/world-literature/oral-performance-theatre-mask-ritual-african.md	how	3	0	ok
+domains/literature/world-literature/oral-performance-theatre-mask-ritual-african.md	mis	8	0	ok
+domains/literature/world-literature/oral-performance-theatre-mask-ritual-african.md	q:4:answer	3	0	ok
+domains/literature/world-literature/oral-performance-theatre-mask-ritual-african.md	old:q:0	1	1	fixed	Writer flag 12: "European theatre traditions (from Greek drama onward) developed as an art form—something separate from daily life"; Greek tragedy was staged at religious festivals of Dionysus. Option and explanation hedged to modern European theatre. The older text still generalizes "African theatre" throughout; noted only.
+domains/literature/world-literature/pansori-oral-epic-korean-tradition.md	how	3	0	ok
+domains/literature/world-literature/pansori-oral-epic-korean-tradition.md	mis	8	0	ok
+domains/literature/world-literature/pansori-oral-epic-korean-tradition.md	q:4:answer	3	0	ok
+domains/literature/world-literature/pansori-oral-performance.md	q:4:answer	2	0	ok	Drummer "shapes the pacing" follows the file; in practice singer and drummer share tempo, and rhythmic-cycle changes are set by the song.
+domains/literature/world-literature/pansori-oral-performance.md	old:explainer	1	1	fixed	Writer flag 13: named the pansori works by their prose-tale titles (Chunhyangjeon, Heungbujeon); now Chunhyangga, Heungboga.

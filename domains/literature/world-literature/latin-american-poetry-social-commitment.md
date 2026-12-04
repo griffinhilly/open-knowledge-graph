@@ -22,6 +22,14 @@ status: draft
 ## Core Idea
 Latin American poetry of the twentieth century often explicitly engaged political struggle, colonialism, and social justice, with poets like Neruda claiming poetry as a tool for social transformation. This tradition asserts poetry's public role and social responsibility, rejecting aestheticism and claiming emotional and political truth as inseparable. Latin American poetry demonstrates how avant-garde formal innovation can serve rather than evade political commitment.
 
+## How It's Best Learned
+Read a section of Neruda's "The Heights of Macchu Picchu," from *Canto General*, and write a one-sentence prose summary of its political claim. Compare the two and list what the poem does that the summary cannot, such as its images of the ruins and its call to the dead laborers to speak through the poet. Then read an earlier Neruda poem and note which techniques carry over.
+
+## Common Misconceptions
+- Political poetry is propaganda with line breaks, so committed poets gave up craft. (Many poems in this tradition make their case through image, rhythm, and myth. Neruda's call to the dead builders of Macchu Picchu makes a political claim through a meditation on ruins rather than a slogan.)
+- Every major Latin American poet of the century wrote committed verse. (The tradition was strong but not universal. Jorge Luis Borges, for example, wrote largely philosophical poetry outside it, and poets argued among themselves about what poetry owed to politics.)
+- Avant-garde experiment and political poetry belong to separate camps. (César Vallejo published the radically experimental *Trilce* in 1922 and later wrote poems on the Spanish Civil War, collected in *España, aparta de mí este cáliz*.)
+
 ## Questions
 
 ```yaml
@@ -47,6 +55,7 @@ Latin American poetry of the twentieth century often explicitly engaged politica
 
 - question: How does politically committed Latin American poetry challenge the distinction between aesthetic and political poetry? What does this reveal about poetry's social functions?
   type: short-answer
+  answer: "These poets reject the idea that a poem must choose between artistic quality and political purpose, and they write poems that are both formally inventive and politically engaged. This suggests that poetry always has a social dimension, even when it claims to stand apart, and that open political engagement need not lower artistic quality."
   explanation: Politically committed poets rejected the premise that aesthetics and politics are separate concerns. They demonstrated that aesthetically sophisticated poetry could simultaneously be politically engaged and that political commitment could enhance rather than diminish aesthetic achievement. This challenges the assumption that art should be autonomous from politics. It reveals that poetry has always been social and political, even when claiming to be apolitical, and that explicit engagement with politics need not reduce artistic quality. The tradition shows that poetry can serve human liberation while remaining artistically sophisticated.
 ```
 

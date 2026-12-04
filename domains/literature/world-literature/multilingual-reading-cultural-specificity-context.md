@@ -20,6 +20,15 @@ status: draft
 ## Core Idea
 Reading literature in translation necessarily involves loss and interpretation, with readers dependent on translators' decisions about rendering cultural specificity, wordplay, and allusional density. Understanding a text's cultural and linguistic context—its allusions, untranslatable words, formal conventions—requires ongoing interpretive work. World literature reading should cultivate awareness of translation's mediation, the specificity of literary traditions, and the limits of cross-cultural interpretation.
 
+## How It's Best Learned
+Take Bashō's haiku "furuike ya / kawazu tobikomu / mizu no oto," glossed as "old pond / frog jumps in / sound of water," and set three published English translations beside the gloss. Mark where they differ, such as one frog or many, an added rhyme, or how each handles the cutting word *ya*. Name what each translator kept or lost, then list the context you would need to judge between them.
+
+## Common Misconceptions
+- An "untranslatable" word cannot be understood by outsiders. (It lacks a single-word equivalent, but its meaning can be conveyed with phrases, examples, and context. Untranslatable means no neat match, not inexpressible.)
+- A foreign word left unglossed in a translation is the translator's failure. (Translators and authors often leave words untranslated on purpose, to signal cultural specificity and keep the reader aware of where the text comes from.)
+- Because outsiders miss so much, only readers from the source culture can interpret a text. (Context deepens a reading, but outside readers can still interpret well, and sometimes notice what insiders take for granted, if they hold their readings as provisional.)
+- If a translation is good, it does not matter who made it. (Translators favor different things, such as readability, form, or cultural texture, so knowing who translated a text and how helps a reader judge what they are reading.)
+
 ## Questions
 
 ```yaml
@@ -55,6 +64,7 @@ Reading literature in translation necessarily involves loss and interpretation, 
 
 - question: Explain what the concept of 'untranslatable words' reveals about the relationship between language, culture, and literature. How does this shape how readers should approach world literature?
   type: short-answer
+  answer: "Untranslatable words, such as Russian toska or Japanese ma, have no single equivalent because their meaning is bound up with a culture's history and ways of thinking. They show that a language is shaped by its culture rather than being a neutral container for meaning. Readers should treat such words as signals to seek context and to stay aware of what a translation cannot carry."
   explanation: Untranslatable words are terms that have no single equivalent in another language because their meaning is bound to specific cultural, historical, or linguistic context. Examples include the Russian word 'toska' (a deep spiritual anguish with no English equivalent), the German 'Sehnsucht' (longing with overtones specific to German Romantic tradition), or Japanese 'ma' (the meaningful space or silence in art and design). These words are not 'untranslatable' because translators are incompetent but because the concepts themselves are embedded in culture. They often carry historical resonance, philosophical weight, or aesthetic meaning that cannot be reduced to a simple English equivalent. The existence of untranslatable words reveals that languages are not neutral vehicles for pre-existing meanings but are themselves shaped by culture. How a culture understands emotion, time, space, beauty, ethics gets embedded in language. Literature in that language draws on these culturally-specific meanings. For readers, untranslatable words should inspire humility about cross-cultural reading. They mark places where translation breaks down, where the reader cannot fully access the original experience. Rather than seeing this as a problem to be solved, readers should see it as an invitation to deeper engagement—to seek context, to sit with unfamiliarity, to recognize what they don't understand. This stance transforms reading world literature from consumption into dialogue—an engagement with genuine cultural difference, not an attempt to assimilate all literature into a universal understanding.
 ```
 

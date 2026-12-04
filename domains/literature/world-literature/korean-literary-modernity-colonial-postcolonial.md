@@ -53,6 +53,7 @@ Korean literature is not simply response to trauma; it is creative literature en
 
 - question: How did Korean literature establish autonomy and national consciousness under colonialism and division? What role did literature play in Korean cultural and political identity?
   type: short-answer
+  answer: "Under Japanese rule, writing modern literature in Korean was itself a claim that the language and culture had value while political independence was denied. After the 1945 division, literature kept alive a sense of national wholeness and addressed the trauma of separation. Literature thus became one of the main places where Korean identity was asserted and preserved."
   explanation: 'Korean literature became a crucial site for asserting national identity when political autonomy was denied. Under colonialism, creating Korean literature in the Korean language was an act of resistance and cultural assertion. After division, literature became a way of maintaining consciousness of national wholeness and addressing the trauma of separation. Literature served functions beyond entertainment: it asserted that Korea had a distinctive literary tradition, that Korean language and culture had value, that Koreans could create modernist literature addressing contemporary consciousness. This made literature politically significant without being propaganda. The very existence of distinctive Korean modernist literature was an assertion of Korean identity and autonomy.'
 ```
 
