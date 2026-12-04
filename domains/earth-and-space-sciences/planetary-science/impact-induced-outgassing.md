@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - thermal-evolution-terrestrial-planets
-- habitable-zone-boundaries-constraints
 tags:
 - impacts
 - outgassing

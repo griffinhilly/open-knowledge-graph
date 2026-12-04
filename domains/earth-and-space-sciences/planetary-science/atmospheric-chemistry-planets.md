@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: acid-base-chemistry
   type: soft
+- id: planetary-atmospheres-composition-structure
+  type: soft
 builds-toward:
 - biosignatures-exoplanet-atmospheres
 tags:

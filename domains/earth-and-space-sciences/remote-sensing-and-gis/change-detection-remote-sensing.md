@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: image-preprocessing-remote-sensing
   type: hard
+- id: vegetation-indices-ndvi
+  type: soft
 builds-toward:
 - land-use-land-cover-mapping
 - disaster-monitoring-remote-sensing

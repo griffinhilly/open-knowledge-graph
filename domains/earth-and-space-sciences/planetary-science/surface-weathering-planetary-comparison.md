@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: planetary-tectonics-comparative
   type: soft
+- id: aeolian-processes-planetary-atmospheres
+  type: soft
 builds-toward:
 - habitable-zone-boundaries-constraints
 - volatile-inventory-and-escape-evolution

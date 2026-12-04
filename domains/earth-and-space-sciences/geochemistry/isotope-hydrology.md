@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: aqueous-geochemistry
   type: soft
+- id: stable-isotope-fractionation
+  type: soft
 builds-toward: []
 tags:
 - isotope-hydrology

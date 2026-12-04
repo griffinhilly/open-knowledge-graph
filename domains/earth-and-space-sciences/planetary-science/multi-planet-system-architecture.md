@@ -12,8 +12,9 @@ prerequisites:
   type: soft
 - id: planetary-formation-core-accretion
   type: soft
-builds-toward:
-- habitable-zone-boundaries-constraints
+- id: planetary-migration-mechanisms
+  type: soft
+builds-toward: []
 tags:
 - system-architecture
 - orbital-dynamics

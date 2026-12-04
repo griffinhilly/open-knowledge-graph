@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: radioactive-decay
   type: hard
+- id: geothermal-gradient-crustal-heat-flow
+  type: soft
 tags:
 - thermochronology
 - cooling-ages

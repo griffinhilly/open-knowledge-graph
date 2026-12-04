@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: digital-elevation-models
   type: soft
-builds-toward:
-- land-use-land-cover-mapping
+builds-toward: []
 tags:
 - photogrammetry
 - stereo-imagery

@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - multi-planet-system-architecture
-- n-body-planetary-dynamics
 tags:
 - giant-planets
 - formation

@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: orbital-resonance-capture
   type: soft
-builds-toward:
-- habitable-zone-boundaries-constraints
-- thermal-evolution-terrestrial-planets
+builds-toward: []
 tags:
 - resonance-heating
 - tidal-heating

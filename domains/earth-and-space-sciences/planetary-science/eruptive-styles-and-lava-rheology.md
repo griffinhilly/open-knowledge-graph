@@ -12,7 +12,6 @@ prerequisites:
   type: hard
 builds-toward:
 - volatile-inventory-and-escape-evolution
-- habitable-zone-boundaries-constraints
 tags:
 - volcanism
 - lava

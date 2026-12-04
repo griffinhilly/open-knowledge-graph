@@ -6,8 +6,7 @@ course: geophysics
 prerequisites:
 - id: thermochronology-and-cooling-ages
   type: hard
-builds-toward:
-- lithospheric-thermal-evolution
+builds-toward: []
 tags:
 - thermobarometry
 - pt-path

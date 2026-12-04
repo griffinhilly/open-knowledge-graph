@@ -13,7 +13,6 @@ prerequisites:
 - id: satellite-tidal-evolution
   type: soft
 builds-toward:
-- thermal-evolution-terrestrial-planets
 - resonance-heating-icy-bodies
 tags:
 - tidal-heating
