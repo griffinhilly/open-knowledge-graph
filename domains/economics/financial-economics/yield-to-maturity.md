@@ -6,6 +6,8 @@ course: financial-economics
 prerequisites:
 - id: bond-pricing
   type: hard
+- id: bond-basics
+  type: hard
 builds-toward:
 - term-structure-of-interest-rates
 - risk-and-return-tradeoff

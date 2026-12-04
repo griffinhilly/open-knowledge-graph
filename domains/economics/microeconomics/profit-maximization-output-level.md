@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: marginal-analysis-cost-benefit
   type: soft
+- id: short-run-cost-fixed-variable
+  type: soft
 builds-toward:
 - shutdown-condition-firm-loss
 - supply-competitive-firm

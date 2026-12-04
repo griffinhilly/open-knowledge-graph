@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: commonly-confused-words
   type: soft
-builds-toward:
-- academic-writing-conventions
+builds-toward: []
 tags:
 - editing
 - proofreading

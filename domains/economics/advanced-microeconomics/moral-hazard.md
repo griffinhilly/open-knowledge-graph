@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: incentive-compatibility-constraints
   type: hard
-builds-toward:
-- screening-contracts
+builds-toward: []
 tags:
 - contract-theory
 - hidden-action

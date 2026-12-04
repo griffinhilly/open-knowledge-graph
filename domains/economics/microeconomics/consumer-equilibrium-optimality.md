@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: budget-constraint-affordability
   type: hard
+- id: utility-consumer-preferences
+  type: soft
 builds-toward:
 - effects-income-substitution-price-change
 - demand-curve-individual-consumer

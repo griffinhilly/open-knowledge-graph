@@ -6,6 +6,8 @@ course: grammar-and-syntax
 prerequisites:
 - id: verb-phrases
   type: hard
+- id: verbs-intro
+  type: hard
 builds-toward:
 - tense-consistency
 - complex-sentence-construction

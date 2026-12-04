@@ -9,7 +9,6 @@ prerequisites:
 - id: quotation-integration-writing
   type: soft
 builds-toward:
-- evidence-integration-analysis
 - analytical-writing
 tags:
 - evidence

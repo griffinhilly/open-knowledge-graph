@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: price-elasticity-of-demand
   type: soft
+- id: supply-and-demand-basics
+  type: soft
 builds-toward:
 - price-controls-and-deadweight-loss
 - price-discrimination

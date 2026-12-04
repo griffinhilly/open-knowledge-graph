@@ -14,9 +14,7 @@ prerequisites:
   type: soft
 - id: speaker-memory-systems
   type: soft
-builds-toward:
-- repetition-devices-emphasis
-- discourse-coherence-spoken
+builds-toward: []
 tags:
 - coherence
 - repetition

@@ -13,7 +13,6 @@ prerequisites:
 - id: appeal-integration-persuasion
   type: soft
 builds-toward:
-- genre-and-register
 - grammatical-register-and-style
 tags:
 - register

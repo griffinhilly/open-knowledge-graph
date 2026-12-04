@@ -30,6 +30,10 @@ prerequisites:
   type: hard
 - id: optimization-multivariable-basics
   type: soft
+- id: mean-variance-optimization
+  type: hard
+- id: risk-and-return-tradeoff
+  type: soft
 builds-toward:
 - arbitrage-pricing-theory
 - risk-adjusted-performance-measures

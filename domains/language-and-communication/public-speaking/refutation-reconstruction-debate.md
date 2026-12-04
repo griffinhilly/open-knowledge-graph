@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: refuting-counterarguments-persuasion
   type: soft
-builds-toward:
-- debate-rebuttal-technique
+builds-toward: []
 tags:
 - debate
 - refutation

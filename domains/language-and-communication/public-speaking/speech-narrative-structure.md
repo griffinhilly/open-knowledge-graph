@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: narrative-persuasion-structure
   type: soft
-builds-toward:
-- emotional-connection-pathos
+builds-toward: []
 tags:
 - narrative
 - storytelling

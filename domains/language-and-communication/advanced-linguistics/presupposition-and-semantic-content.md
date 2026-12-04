@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: context-update-semantics
   type: soft
-builds-toward:
-- formal-pragmatics-context
+builds-toward: []
 tags:
 - semantics
 - pragmatics

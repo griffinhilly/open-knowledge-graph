@@ -6,6 +6,8 @@ course: grammar-and-syntax
 prerequisites:
 - id: pronoun-agreement
   type: hard
+- id: pronouns-intro
+  type: hard
 builds-toward:
 - paragraph-structure
 tags:

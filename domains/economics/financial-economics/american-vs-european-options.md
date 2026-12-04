@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: options-payoff-diagrams
   type: hard
-builds-toward:
-- option-trading-strategies
+builds-toward: []
 tags:
 - options
 - american

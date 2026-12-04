@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: big-push-industrialization-model
   type: soft
-builds-toward:
-- comparative-advantage-and-trade
+builds-toward: []
 tags:
 - industrialization
 - technology

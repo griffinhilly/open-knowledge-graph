@@ -6,6 +6,8 @@ course: linguistics
 prerequisites:
 - id: lexical-semantics
   type: hard
+- id: selectional-restrictions
+  type: soft
 builds-toward:
 - lexical-access-word-recognition
 tags:

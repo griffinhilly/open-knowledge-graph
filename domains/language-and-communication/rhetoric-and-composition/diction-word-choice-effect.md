@@ -15,7 +15,6 @@ prerequisites:
 - id: synonyms-antonyms-shades-of-meaning
   type: soft
 builds-toward:
-- rhetorical-devices-in-prose
 - revision-strategies
 tags:
 - style

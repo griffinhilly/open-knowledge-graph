@@ -6,6 +6,8 @@ course: microeconomics
 prerequisites:
 - id: shutdown-condition-firm-loss
   type: hard
+- id: profit-maximization-output-level
+  type: hard
 builds-toward:
 - equilibrium-perfect-competition
 tags:

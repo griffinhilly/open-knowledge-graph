@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - paraphrase-synthesis-strategies
-- source-integration-strategies
 tags:
 - quotation
 - integration

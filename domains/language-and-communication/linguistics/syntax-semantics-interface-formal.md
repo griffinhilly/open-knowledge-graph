@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: phrase-structure-rules
   type: hard
-builds-toward:
-- principles-and-parameters-theory
+builds-toward: []
 tags:
 - syntax
 - semantics

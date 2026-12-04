@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - synthesizing-multiple-sources
-- academic-writing-conventions
 tags:
 - quoting
 - paraphrasing

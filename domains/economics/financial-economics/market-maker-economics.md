@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: margin-requirements-and-lending
   type: soft
-builds-toward:
-- market-microstructure-fundamentals
+builds-toward: []
 tags:
 - market-microstructure
 - liquidity

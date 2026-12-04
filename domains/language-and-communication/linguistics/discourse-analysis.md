@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: essay-organization
   type: soft
+- id: linguistic-pragmatics
+  type: soft
 tags:
 - discourse
 - coherence

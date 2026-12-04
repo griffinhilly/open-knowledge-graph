@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: context-adaptation-speaking
   type: soft
-builds-toward:
-- context-adaptation-speaking
+builds-toward: []
 tags:
 - timing
 - context

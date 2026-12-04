@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - topic-sentence-thesis-coordination
-- claim-hierarchy-emphasis
 tags:
 - paragraphing
 - structure

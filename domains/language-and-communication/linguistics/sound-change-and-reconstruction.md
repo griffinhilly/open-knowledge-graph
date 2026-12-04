@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: historical-linguistics
   type: hard
+- id: phonological-systems
+  type: soft
 builds-toward:
 - linguistic-typology
 tags:

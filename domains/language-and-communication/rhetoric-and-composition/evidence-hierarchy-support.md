@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: evaluating-sources-writing
   type: soft
-builds-toward:
-  - evidence-integration-analysis
+builds-toward: []
 tags:
 - evidence
 - support

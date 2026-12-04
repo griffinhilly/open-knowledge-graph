@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: acoustic-phonetics
   type: soft
-builds-toward:
-- computational-pragmatics
+builds-toward: []
 tags:
 - intonation
 - pitch

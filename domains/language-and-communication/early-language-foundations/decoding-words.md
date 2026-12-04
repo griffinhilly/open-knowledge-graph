@@ -6,6 +6,8 @@ course: early-language-foundations
 prerequisites:
 - id: letter-sound-correspondence
   type: hard
+- id: decoding-cvc-words
+  type: soft
 builds-toward:
 - reading-fluency
 - spelling-patterns

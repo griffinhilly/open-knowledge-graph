@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - credit-risk-and-default
-- hedging-with-derivatives
 tags:
 - bonds
 - credit

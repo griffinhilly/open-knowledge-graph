@@ -6,9 +6,7 @@ course: rhetoric-and-composition
 prerequisites:
 - id: logos-and-logical-reasoning
   type: soft
-builds-toward:
-- thesis-statement-development
-- claim-evidence-connection
+builds-toward: []
 tags:
 - invention
 - brainstorming

@@ -16,9 +16,7 @@ prerequisites:
   type: soft
 - id: counterargument-integration-writing
   type: soft
-builds-toward:
-- logical-fallacies
-- counterargument-and-rebuttal
+builds-toward: []
 tags:
 - logic
 - reasoning

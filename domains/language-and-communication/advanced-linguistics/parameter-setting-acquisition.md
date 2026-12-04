@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: language-acquisition
   type: hard
+- id: universal-grammar-hypothesis
+  type: hard
 tags:
 - acquisition
 - parameters

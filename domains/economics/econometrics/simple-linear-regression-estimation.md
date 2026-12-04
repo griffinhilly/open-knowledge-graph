@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - normal-linear-regression-model
-- coefficient-interpretation-regression
 tags:
 - ols
 - estimation

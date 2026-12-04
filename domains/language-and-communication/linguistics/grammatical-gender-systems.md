@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: morphological-structure
   type: hard
-builds-toward:
-- case-systems-typology
+builds-toward: []
 tags:
 - typology
 - morphology

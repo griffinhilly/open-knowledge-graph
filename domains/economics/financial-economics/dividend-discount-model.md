@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: geometric-series
   type: soft
+- id: present-value-and-discounting
+  type: hard
 builds-toward:
 - price-earnings-valuation
 - capital-asset-pricing-model

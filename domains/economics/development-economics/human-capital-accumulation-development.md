@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - conditional-cash-transfers-cct
-- randomized-experiments-development
 tags:
 - human-capital
 - education

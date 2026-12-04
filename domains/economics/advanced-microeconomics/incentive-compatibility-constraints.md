@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - moral-hazard
-- mechanism-design-basics
 tags:
 - contract-theory
 - mechanism-design

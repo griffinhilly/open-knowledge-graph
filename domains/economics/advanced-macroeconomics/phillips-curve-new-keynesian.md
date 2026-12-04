@@ -12,6 +12,8 @@ prerequisites:
   type: hard
 - id: output-gap-and-potential-output
   type: hard
+- id: new-keynesian-framework
+  type: soft
 builds-toward:
 - dsge-models
 - monetary-policy-transmission

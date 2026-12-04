@@ -16,6 +16,8 @@ prerequisites:
   type: hard
 - id: linear-programming
   type: soft
+- id: portfolio-diversification
+  type: soft
 builds-toward:
 - capital-asset-pricing-model
 - risk-adjusted-performance-measures

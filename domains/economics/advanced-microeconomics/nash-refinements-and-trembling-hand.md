@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: nash-equilibrium-refinements
   type: soft
-builds-toward:
-- bayesian-games
+builds-toward: []
 tags:
 - game-theory
 - equilibrium-selection

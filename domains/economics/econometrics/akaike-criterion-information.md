@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: hausman-test-fe-versus-re
   type: soft
-builds-toward:
-- quasi-maximum-likelihood-estimation
+builds-toward: []
 tags:
 - model-selection
 - information-criteria

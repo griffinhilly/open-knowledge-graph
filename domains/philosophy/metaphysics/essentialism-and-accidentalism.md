@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: universals-and-particulars
   type: soft
-builds-toward:
-- possible-worlds-semantics
+builds-toward: []
 tags:
 - essentialism
 - essence

@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: assumption-and-inference
   type: soft
-builds-toward:
-- writing-modes-overview
+builds-toward: []
 tags:
 - genre
 - form

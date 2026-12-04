@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: direct-quotation-punctuation-dialogue
   type: hard
-builds-toward:
-- complex-sentence-construction
+builds-toward: []
 tags:
 - reported-speech
 - quotation

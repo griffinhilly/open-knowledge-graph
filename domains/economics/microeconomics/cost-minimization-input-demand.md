@@ -9,7 +9,6 @@ prerequisites:
 - id: lagrange-multipliers
   type: soft
 builds-toward:
-- returns-to-scale-analysis
 - long-run-cost-structure
 tags:
 - producer theory

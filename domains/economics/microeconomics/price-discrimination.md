@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: monopoly-output-and-pricing
   type: hard
+- id: price-elasticity-of-demand
+  type: soft
 builds-toward:
 - welfare-analysis-microeconomics
 tags:

@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: monetary-policy-transmission
   type: soft
-builds-toward:
-- hyperinflation-and-money-dynamics
+builds-toward: []
 tags:
 - deflation
 - zero-bound

@@ -12,8 +12,7 @@ prerequisites:
   type: hard
 - id: economies-of-scale-long-run
   type: soft
-builds-toward:
-- market-equilibrium
+builds-toward: []
 tags:
 - perfect-competition
 - firm

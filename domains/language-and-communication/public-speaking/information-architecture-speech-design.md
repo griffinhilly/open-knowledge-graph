@@ -14,9 +14,7 @@ prerequisites:
   type: soft
 - id: cognitive-coherence-spoken-language
   type: soft
-builds-toward:
-- speech-structure-and-organization
-- organizational-patterns-speeches
+builds-toward: []
 tags:
 - structure
 - organization

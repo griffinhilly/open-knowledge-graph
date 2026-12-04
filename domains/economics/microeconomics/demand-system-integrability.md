@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: slutsky-equation-decomposition
   type: hard
+- id: utility-function-representation
+  type: soft
 tags:
 - demand
 - integrability

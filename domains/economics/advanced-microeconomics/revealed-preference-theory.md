@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: budget-constraint
   type: hard
-builds-toward:
-- consumer-duality-and-expenditure-function
+builds-toward: []
 tags:
 - consumer-theory
 - choice-theory

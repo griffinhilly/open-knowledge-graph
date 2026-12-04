@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: vocabulary-building
   type: soft
-builds-toward:
-- paragraph-writing-intro
+builds-toward: []
 tags:
 - writing
 - description

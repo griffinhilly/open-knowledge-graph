@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: price-earnings-valuation
   type: soft
+- id: behavioral-biases-investor-psychology
+  type: soft
 builds-toward:
 - risk-adjusted-performance-measures
 tags:

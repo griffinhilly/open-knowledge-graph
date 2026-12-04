@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: constrained-optimization
   type: soft
-builds-toward:
-- ak-model-endogenous-growth
+builds-toward: []
 tags:
 - growth
 - human-capital

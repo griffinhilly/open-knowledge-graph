@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: hyperbole-understatement-restraint
   type: soft
-builds-toward:
-- rhetorical-devices-in-prose
+builds-toward: []
 tags:
 - rhetoric
 - devices

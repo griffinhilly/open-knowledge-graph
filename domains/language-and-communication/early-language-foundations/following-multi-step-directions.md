@@ -6,8 +6,7 @@ course: early-language-foundations
 prerequisites:
 - id: listening-comprehension-skills
   type: hard
-builds-toward:
-- listening-comprehension
+builds-toward: []
 tags:
 - listening
 - comprehension

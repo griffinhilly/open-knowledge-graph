@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: informative-explanation-techniques
   type: soft
-builds-toward:
-- informative-explanation-techniques
+builds-toward: []
 tags:
 - informative
 - explanation

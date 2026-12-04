@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - land-tenure-security
-- institutions-economic-development
 tags:
 - property-rights
 - incentives

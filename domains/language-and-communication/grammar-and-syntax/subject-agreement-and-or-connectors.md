@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: subject-verb-agreement-complex
   type: soft
-builds-toward:
-- subject-verb-agreement-complex
+builds-toward: []
 tags:
 - agreement
 - conjunctions

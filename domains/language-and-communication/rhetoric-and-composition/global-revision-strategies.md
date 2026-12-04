@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: essay-organization
   type: soft
-builds-toward:
-- academic-writing-conventions
+builds-toward: []
 tags:
 - revision
 - global revision

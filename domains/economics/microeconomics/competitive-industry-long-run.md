@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: market-equilibrium
   type: hard
+- id: long-run-cost-structure
+  type: hard
 builds-toward:
 - long-run-equilibrium-zero-profit
 tags:

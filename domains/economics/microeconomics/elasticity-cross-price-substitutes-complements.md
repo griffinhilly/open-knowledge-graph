@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: substitutes-complements-cross-elasticity
   type: soft
-builds-toward:
-- substitutes-complements-cross-elasticity
+builds-toward: []
 tags:
 - elasticity
 - cross-price

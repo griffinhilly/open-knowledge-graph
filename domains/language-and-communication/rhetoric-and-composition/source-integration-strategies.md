@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - evidence-integration-analysis
-- academic-writing-conventions
 tags:
 - research
 - sources

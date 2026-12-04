@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: production-function-microeconomics
   type: hard
+- id: input-substitution-elasticity
+  type: soft
 tags:
 - producer-theory
 - factor-markets

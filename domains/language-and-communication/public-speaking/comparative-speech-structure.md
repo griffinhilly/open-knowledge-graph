@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: compare-and-contrast-writing
   type: hard
-builds-toward:
-- debate-rebuttal-technique
+builds-toward: []
 tags:
 - organization
 - structure

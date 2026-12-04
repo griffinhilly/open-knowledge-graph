@@ -10,9 +10,7 @@ prerequisites:
   type: hard
 - id: differential-equations-intro
   type: soft
-builds-toward:
-- endogenous-growth-lucas
-- ak-model-endogenous-growth
+builds-toward: []
 tags:
 - growth
 - endogenous

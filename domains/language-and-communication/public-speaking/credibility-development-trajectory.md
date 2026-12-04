@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: oral-citation-technique
   type: soft
-builds-toward:
-- speaker-credibility-building
+builds-toward: []
 tags:
 - ethos
 - credibility

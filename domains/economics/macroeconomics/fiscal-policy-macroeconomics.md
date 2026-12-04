@@ -14,6 +14,10 @@ prerequisites:
   type: soft
 - id: output-gap-macroeconomic
   type: soft
+- id: aggregate-demand
+  type: soft
+- id: gdp-components
+  type: soft
 builds-toward:
 - fiscal-multiplier
 - is-lm-model

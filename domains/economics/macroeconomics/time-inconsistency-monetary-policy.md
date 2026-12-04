@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: stagflation-and-conflicting-policy
   type: soft
-builds-toward:
-- central-bank-credibility-expectations
+builds-toward: []
 tags:
 - time-inconsistency
 - inflation-bias

@@ -6,8 +6,7 @@ course: early-language-foundations
 prerequisites:
 - id: reading-comprehension-strategies-early
   type: hard
-builds-toward:
-- reading-comprehension-basics
+builds-toward: []
 tags:
 - comprehension
 - inference

@@ -13,7 +13,6 @@ prerequisites:
 - id: investment-and-capital-formation
   type: soft
 builds-toward:
-- aggregate-demand
 - supply-shocks-aggregate-disruptions
 tags:
 - demand-shocks

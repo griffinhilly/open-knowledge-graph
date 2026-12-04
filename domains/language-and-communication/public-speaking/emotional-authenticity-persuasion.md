@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: emotional-connection-pathos
   type: soft
-builds-toward:
-- pathos-and-emotional-appeal
+builds-toward: []
 tags:
 - persuasion
 - emotion

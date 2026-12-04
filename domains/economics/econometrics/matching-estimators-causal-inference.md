@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: treatment-effect-estimation
   type: hard
-builds-toward:
-- difference-in-differences
+builds-toward: []
 tags:
 - causal-inference
 - matching

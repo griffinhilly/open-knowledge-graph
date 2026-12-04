@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: hypothesis-testing-fundamentals
   type: soft
+- id: multiple-regression-model
+  type: hard
 builds-toward:
 - r-squared-and-model-fit
 tags:

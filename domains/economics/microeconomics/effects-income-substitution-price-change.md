@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: income-and-substitution-effects
   type: soft
+- id: budget-constraint-affordability
+  type: soft
 builds-toward:
 - demand-curve-derivation
 tags:

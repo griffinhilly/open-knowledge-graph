@@ -12,9 +12,10 @@ prerequisites:
   type: soft
 - id: phonological-awareness-segmenting
   type: soft
+- id: listening-comprehension-skills
+  type: soft
 builds-toward:
 - predicting-and-inferring
-- reading-comprehension-basics
 tags:
 - comprehension
 - reading-strategies

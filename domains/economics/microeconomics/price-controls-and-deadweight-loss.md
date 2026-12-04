@@ -8,6 +8,14 @@ prerequisites:
   type: hard
 - id: tax-incidence-and-elasticity
   type: soft
+- id: market-equilibrium
+  type: hard
+- id: price-elasticity-of-demand
+  type: soft
+- id: price-elasticity-of-supply
+  type: soft
+- id: supply-and-demand-basics
+  type: soft
 builds-toward:
 - welfare-analysis-microeconomics
 - externalities-and-market-failure

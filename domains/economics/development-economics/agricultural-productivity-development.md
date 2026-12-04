@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: agricultural-extension-and-information
   type: soft
+- id: technology-adoption-constraints
+  type: soft
 builds-toward:
 - agricultural-credit-markets
 - green-growth-development

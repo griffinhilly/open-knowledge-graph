@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: risk-and-return-tradeoff
   type: soft
-builds-toward:
-- risk-and-return-tradeoff
+builds-toward: []
 tags:
 - risk-management
 - var

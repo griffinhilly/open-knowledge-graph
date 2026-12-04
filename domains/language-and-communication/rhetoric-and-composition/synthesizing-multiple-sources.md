@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: finding-and-evaluating-sources
   type: soft
-builds-toward:
-- academic-writing-conventions
+builds-toward: []
 tags:
 - synthesis
 - multiple sources

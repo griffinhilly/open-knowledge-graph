@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: spot-forward-rate-relationships
   type: soft
-builds-toward:
-- market-anomalies-and-puzzles
+builds-toward: []
 tags:
 - m&a
 - arbitrage

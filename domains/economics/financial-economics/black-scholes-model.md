@@ -22,6 +22,8 @@ prerequisites:
   type: hard
 - id: fundamental-theorem-of-calculus-part-1
   type: hard
+- id: options-basics-financial
+  type: hard
 tags:
 - black-scholes
 - options-pricing

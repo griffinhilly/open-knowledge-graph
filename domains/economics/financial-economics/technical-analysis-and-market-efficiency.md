@@ -6,8 +6,7 @@ course: financial-economics
 prerequisites:
 - id: market-efficiency-weak-form
   type: hard
-builds-toward:
-- behavioral-biases-investor-psychology
+builds-toward: []
 tags:
 - technical-analysis
 - market-efficiency

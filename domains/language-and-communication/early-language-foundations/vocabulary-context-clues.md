@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: predicting-and-inferring
   type: soft
-builds-toward:
-- vocabulary-building
+builds-toward: []
 tags:
 - vocabulary
 - comprehension

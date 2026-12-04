@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - game-theory-basics-microeconomics
-- nash-equilibrium-microeconomics
 tags:
 - oligopoly
 - interdependence

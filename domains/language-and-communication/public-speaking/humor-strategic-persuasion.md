@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: language-register-strategic-choice
   type: soft
-builds-toward:
-- stylistic-emphasis-devices-speech
+builds-toward: []
 tags:
 - humor
 - persuasion

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: syllable-types-reading
   type: soft
+- id: decoding-cvc-words
+  type: soft
 builds-toward:
 - reading-comprehension-strategies-early
 tags:

@@ -13,7 +13,6 @@ prerequisites:
 - id: discernment-same-different
   type: soft
 builds-toward:
-- simple-sentence-understanding
 - listening-comprehension
 - vocabulary-from-context
 tags:

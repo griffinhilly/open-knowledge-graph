@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: audience-cultural-values-persuasion
   type: soft
-builds-toward:
-- persuasive-speech-design
+builds-toward: []
 tags:
 - persuasion
 - values

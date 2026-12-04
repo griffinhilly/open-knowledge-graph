@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: economic-development-definition
   type: soft
-builds-toward:
-- poverty-traps-and-development-thresholds
+builds-toward: []
 tags:
 - poverty
 - measurement

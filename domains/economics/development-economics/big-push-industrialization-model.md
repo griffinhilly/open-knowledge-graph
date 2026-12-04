@@ -9,7 +9,6 @@ prerequisites:
 - id: production-function-microeconomics
   type: soft
 builds-toward:
-- lewis-model-structural-transformation
 - industrial-catch-up-growth
 tags:
 - big-push

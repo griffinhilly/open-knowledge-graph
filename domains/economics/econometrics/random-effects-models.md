@@ -6,6 +6,8 @@ course: econometrics
 prerequisites:
 - id: fixed-effects-models
   type: hard
+- id: panel-data-basics
+  type: hard
 tags:
 - random-effects
 - GLS

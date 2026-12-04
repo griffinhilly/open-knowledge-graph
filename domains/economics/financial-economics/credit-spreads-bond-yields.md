@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: yield-to-maturity
   type: hard
-builds-toward:
-- bond-portfolio-strategies
+builds-toward: []
 tags:
 - fixed-income
 - credit-risk

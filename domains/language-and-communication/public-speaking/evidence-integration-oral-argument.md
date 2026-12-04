@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: oral-citation-technique
   type: soft
-builds-toward:
-- oral-citation-technique
+builds-toward: []
 tags:
 - evidence
 - argument

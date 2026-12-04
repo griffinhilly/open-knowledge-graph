@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: hausman-test-fe-versus-re
   type: soft
-builds-toward:
-- information-criteria-model-selection
+builds-toward: []
 tags:
 - model-comparison
 - model-selection

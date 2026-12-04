@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - sentence-level-editing
-- academic-writing-conventions
 tags:
 - concision
 - clarity

@@ -12,7 +12,6 @@ prerequisites:
   type: hard
 builds-toward:
 - ricardian-equivalence
-- government-budget-and-debt
 tags:
 - fiscal-policy
 - crowding-out

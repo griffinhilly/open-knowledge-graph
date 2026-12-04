@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: marginal-analysis-cost-benefit
   type: soft
+- id: consumer-surplus-microeconomics
+  type: soft
 builds-toward:
 - public-goods-and-common-resources
 tags:

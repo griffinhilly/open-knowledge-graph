@@ -6,8 +6,7 @@ course: financial-economics
 prerequisites:
 - id: dividend-policy-and-valuation
   type: hard
-builds-toward:
-- dividend-discount-model
+builds-toward: []
 tags:
 - dividends
 - reinvestment

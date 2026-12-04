@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: coordinating-conjunctions
   type: hard
+- id: sentence-structure-basics
+  type: hard
 builds-toward:
 - complex-sentence-construction
 - semicolons-and-colons

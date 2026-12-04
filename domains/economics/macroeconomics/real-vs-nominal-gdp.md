@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: percent-increase-decrease
   type: hard
+- id: gdp-and-national-income
+  type: hard
 builds-toward:
 - cpi-and-inflation-measurement
 - economic-growth-theory

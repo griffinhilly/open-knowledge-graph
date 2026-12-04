@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: conjunction-types-overview
   type: soft
+- id: correlative-conjunctions-pairs
+  type: soft
 builds-toward:
 - sentence-variety-and-rhythm
 tags:

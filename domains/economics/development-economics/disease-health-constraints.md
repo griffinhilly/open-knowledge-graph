@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: human-capital-accumulation-development
   type: soft
-builds-toward:
-- human-capital-accumulation-development
+builds-toward: []
 tags:
 - health
 - disease

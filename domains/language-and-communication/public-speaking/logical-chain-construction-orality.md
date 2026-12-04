@@ -11,7 +11,6 @@ prerequisites:
 - id: evidence-integration-oral-argument
   type: soft
 builds-toward:
-- logos-and-logical-reasoning
 - oral-argument-development-dynamics
 tags:
 - logic

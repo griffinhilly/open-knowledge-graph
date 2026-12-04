@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: morphological-structure
   type: hard
-builds-toward:
-- modal-semantics-necessity-possibility
+builds-toward: []
 tags:
 - pragmatics
 - morphology

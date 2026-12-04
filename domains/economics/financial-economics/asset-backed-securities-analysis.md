@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: credit-risk-and-default
   type: soft
-builds-toward:
-- default-recovery-modeling
+builds-toward: []
 tags:
 - securitization
 - abs

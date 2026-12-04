@@ -10,9 +10,10 @@ prerequisites:
   type: soft
 - id: long-run-cost-structure
   type: soft
+- id: factor-demand-input-cost
+  type: soft
 builds-toward:
 - profit-maximization-output-level
-- equilibrium-perfect-competition
 tags:
 - long-run
 - average-cost

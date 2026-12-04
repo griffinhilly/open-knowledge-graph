@@ -10,9 +10,7 @@ prerequisites:
   type: hard
 - id: attention-management-throughout-speech
   type: soft
-builds-toward:
-- appeal-integration-persuasion
-- audience-engagement-techniques
+builds-toward: []
 tags:
 - delivery
 - introduction

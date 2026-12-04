@@ -1,0 +1,162 @@
+DROP	endogenous-growth-lucas	ak-model-endogenous-growth	-	high	AK is the simpler model and only name-checks Lucas as later microfoundation; Lucas already reaches AK via endogenous-growth-theory.
+DROP	endogenous-growth-romer	ak-model-endogenous-growth	-	high	AK is the simpler model and only name-checks Romer as later microfoundation; Romer already reaches AK via endogenous-growth-theory.
+DROP	mundell-fleming-open-economy	balance-of-payments-capital-flows	-	high	BoP is accounting framed from exchange-rate-dynamics, never mentions Mundell-Fleming; MF already an ancestor via exchange-rate-dynamics.
+ADD	new-keynesian-model-baseline	dsge-models	soft	medium	DSGE explainer walks the canonical three-block NK model; overlaps the existing hard new-keynesian-framework prereq.
+DROP	endogenous-growth-romer	endogenous-growth-lucas	-	high	Sibling endogenous-growth models; Lucas is framed against Ramsey-Cass-Koopmans and never draws on Romer.
+DROP	carry-trade-currency-strategies	exchange-rate-dynamics	-	high	Carry trade is a downstream application; exchange-rate-dynamics never mentions carry trades or the forward premium.
+DROP	endogenous-growth-theory	human-capital-accumulation	-	high	Would create a cycle: human-capital-accumulation -> endogenous-growth-lucas -> endogenous-growth-theory already exists.
+DROP	dsge-models	monetary-policy-transmission	-	medium	Transmission channels are framed from NK baseline and Taylor rule; DSGE machinery is not used.
+ADD	phillips-curve-new-keynesian	monetary-policy-transmission	soft	medium	The expectations channel relies on forward-looking NKPC pricing, though NK baseline already covers it.
+DROP	money-multiplier-dynamics	monetary-policy-transmission	-	medium	Modern transmission channels (rates, credit, exchange rate, expectations) do not use the money multiplier; never mentioned.
+ADD	new-keynesian-framework	phillips-curve-new-keynesian	soft	high	NKPC derivation rests on the framework's monopolistic competition and sticky prices; already transitive via calvo-pricing-sticky-prices.
+ADD	central-bank-credibility-expectations	phillips-curve-new-keynesian	soft	medium	NKPC body and questions lean heavily on credibility; already transitive via inflation-expectations-formation.
+ADD	inflation-dynamics-and-persistence	phillips-curve-new-keynesian	soft	medium	NKPC is defined against backward-looking inflation inertia, which this topic covers.
+ADD	supply-shock-stagflation-effects	phillips-curve-new-keynesian	soft	medium	NKPC core idea and questions use supply-shock stagflation as a key application.
+ADD	crowding-out-and-fiscal-effects	ricardian-equivalence	soft	high	Ricardian equivalence is taught as the contrast to crowding out; the topic's own questions name crowding out as the rival mechanism.
+JUDGE	solow-growth-model	steady-state-analysis-growth	-	medium	Adding makes a 2-cycle with the existing soft steady-state-analysis-growth -> solow edge; the dominant direction is arguably Solow first, so a human should pick which edge stays.
+DROP	nash-refinements-and-trembling-hand	bayesian-games	-	high	Bayesian games need only Nash equilibrium and Bayes' rule, not trembling-hand perfection.
+DROP	revealed-preference-theory	consumer-duality-and-expenditure-function	-	high	Duality is built from utility maximization and Lagrangians, not from revealed preference.
+ADD	input-substitution-elasticity	factor-demands-and-elasticity	soft	high	B extends the intro elasticity of substitution to Allen partial elasticities, though it re-derives sigma itself.
+DROP	consumer-surplus-deadweight-loss-policy	first-welfare-theorem	-	medium	FWT is a Pareto-efficiency result on Walrasian equilibrium; surplus and deadweight loss are not used.
+DROP	incentive-compatibility-constraints	mechanism-design-basics	-	high	Would create a cycle: mechanism-design-basics -> individual-rationality-mechanism -> incentive-compatibility-constraints already exists.
+DROP	incentive-compatibility	mechanism-design-basics	-	high	Would create a cycle: incentive-compatibility already descends from mechanism-design-basics via the IR and IC-constraints topics.
+ADD	nash-equilibrium-refinements	perfect-bayesian-equilibrium	soft	medium	The refinements survey frames PBE as one refinement; PBE stands on subgame perfection and Bayesian games regardless.
+DROP	slutsky-equation	revealed-preference-axioms	-	medium	WARP/SARP/GARP are built from choices and budget sets; Slutsky is a parallel consumer-theory result, not an input.
+DROP	moral-hazard	screening-contracts	-	high	Screening is an adverse-selection design problem; the topic never mentions moral hazard.
+ADD	nash-equilibrium-refinements	subgame-perfect-equilibrium	soft	medium	The refinements survey motivates SPE as the first refinement; SPE is learnable from Nash plus extensive form alone.
+ADD	technology-adoption-constraints	agricultural-productivity-development	soft	high	B says seed gains need complements and that technology adoption needs infrastructure, which is A's subject.
+DROP	health-and-economic-development	demographic-transition-model	-	medium	The transition already draws on health-outcomes-and-development; A's health-productivity channel is not used.
+DROP	disease-health-constraints	human-capital-accumulation-development	-	high	Would create a cycle: disease-health-constraints already lists human-capital-accumulation-development as a prerequisite.
+ADD	poverty-traps-and-development-thresholds	human-capital-accumulation-development	soft	medium	B frames conditional cash transfers as breaking a human-capital poverty trap, but its core needs no trap theory.
+DROP	dual-economy-agricultural-industrial	industrial-catch-up-growth	-	medium	Catch-up uses the labor-shift idea from its existing Lewis prereq; its substance is technology adoption, not dual-economy mechanics.
+DROP	geographic-resource-endowments	institutions-economic-development	-	medium	Institutions is the more basic topic (resource curse usually runs through institutions); B only contrasts geography in distractors.
+DROP	property-rights-and-incentives	institutions-economic-development	-	high	Would create a cycle: property-rights-and-incentives already lists institutions-economic-development as a prerequisite.
+DROP	big-push-industrialization-model	lewis-model-structural-transformation	-	high	Would create a cycle: lewis -> poverty-traps-and-development-thresholds -> big-push already exists.
+ADD	credit-constraints-poverty	microfinance-and-microcredit	soft	high	Microfinance exists to relax the credit constraints of the poor; complements the existing credit-constraints-and-borrowing prereq.
+DROP	poverty-traps-and-development-thresholds	microfinance-and-microcredit	-	medium	B never invokes poverty traps and stresses consumption smoothing; the trap link would run via credit-constraints-poverty anyway.
+DROP	multidimensional-poverty-measurement	poverty-traps-and-development-thresholds	-	high	Poverty traps are a dynamic threshold mechanism; measurement indices are not used.
+DROP	human-capital-accumulation-development	randomized-experiments-development	-	high	RCT methodology rests on causal inference and statistics, not on human capital theory.
+DROP	prediction-intervals-regression	arima-models-forecasting	-	high	Would create a cycle: prediction-intervals-regression already lists arima-models-forecasting as a prerequisite.
+DROP	simple-linear-regression-estimation	coefficient-interpretation-regression	-	high	Would create a cycle: coefficient-interpretation -> interaction-terms-regression -> simple-linear-regression-estimation already exists.
+ADD	natural-experiments	difference-in-differences	soft	medium	DiD is a design for exploiting natural experiments; A's explainer already introduces DiD in that role.
+DROP	matching-estimators-causal-inference	difference-in-differences	-	high	DiD rests on parallel trends and fixed effects; matching is a separate identification strategy.
+DROP	breusch-godfrey-test	dynamic-panel-gmm	-	medium	B uses the Arellano-Bond AR(2) test, which needs the serial-correlation idea, not Breusch-Godfrey itself.
+DROP	feasible-generalized-least-squares-fgls	dynamic-panel-gmm	-	medium	B never mentions GLS or weighting matrices; it builds on IV and Arellano-Bond.
+DROP	time-series-cross-section	dynamic-panel-models	-	medium	Arellano-Bond dynamic panels build on panel FE and IV; Beck-Katz TSCS is a parallel tradition B never uses.
+ADD	gauss-markov-theorem-ols	estimator-consistency-unbiasedness	soft	medium	B's explainer cites Gauss-Markov (OLS is BLUE) as known when discussing efficiency.
+ADD	multiple-regression-model	f-test-joint-significance	hard	high	Joint tests of several coefficients need a multiple regression; already transitive via hypothesis-testing-regression.
+DROP	adjusted-r-squared-model-comparison	information-criteria-model-selection	-	high	Would create a 2-cycle: adjusted-r-squared-model-comparison already lists information-criteria-model-selection as a soft prereq.
+ADD	omitted-variable-bias	instrumental-variables	soft	high	OVB is the standard motivation for IV; already transitive via the hard endogeneity prereq.
+DROP	interaction-terms-regression	nonlinear-models-interpretation	-	medium	B is about marginal effects in logit/probit and never mentions interaction terms.
+DROP	akaike-criterion-information	quasi-maximum-likelihood-estimation	-	high	QMLE is about robust inference under misspecified likelihoods; AIC is never used.
+DROP	hypothesis-testing-regression	r-squared-and-model-fit	-	medium	R-squared is a descriptive fit measure; testing is not needed and is already linked via the soft f-test prereq.
+ADD	panel-data-basics	random-effects-models	hard	high	Random effects is a panel estimator and cannot be understood without panel structure; already transitive via fixed-effects-models.
+ADD	natural-experiments	synthetic-control-methods	soft	medium	Synthetic control is a design for single-unit policy natural experiments; A supplies the framing.
+JUDGE	arima-models-forecasting	vector-autoregression-models	-	medium	Adding makes a 2-cycle with the existing soft VAR -> ARIMA edge, which ARIMA never uses; a human should drop or reverse that edge.
+DROP	growth-vs-value-investing	asset-allocation-framework	-	medium	Asset allocation builds on the efficient frontier and CAPM across asset classes; equity style choice is not used.
+DROP	technical-analysis-and-market-efficiency	behavioral-biases-investor-psychology	-	high	Biases are the more basic topic (they are used to explain technical patterns); B rests on behavioral-finance-intro only.
+ADD	options-basics-financial	black-scholes-model	hard	high	Pricing an option needs knowing what calls and puts are; already transitive via options-payoff-diagrams.
+DROP	credit-spreads-bond-yields	bond-portfolio-strategies	-	high	Ladders, barbells and bullets are about maturity and duration structure; B never mentions credit.
+ADD	interest-rate-risk-duration	bond-portfolio-strategies	soft	high	Barbell-versus-bullet analysis is built on equal-duration comparisons; duration also arrives via bond-immunization.
+ADD	mean-variance-optimization	capital-asset-pricing-model	hard	high	CAPM assumes all investors hold mean-variance efficient portfolios; already transitive via efficient-frontier-portfolio-theory.
+ADD	risk-and-return-tradeoff	capital-asset-pricing-model	soft	high	CAPM formalizes the price of systematic risk; already transitive via efficient-frontier-portfolio-theory.
+DROP	asset-backed-securities-analysis	default-recovery-modeling	-	high	Default and recovery estimation rests on credit risk and spreads; securitization is a downstream application.
+DROP	dividend-reinvestment-mechanics	dividend-discount-model	-	high	Would create a cycle: dividend-discount-model -> dividend-policy-and-valuation -> dividend-reinvestment-mechanics already exists.
+DROP	net-present-value	dividend-discount-model	-	medium	DDM is a present value of dividends, not a net-of-cost project rule; NPV already reaches DDM via stock-valuation-fundamentals.
+ADD	present-value-and-discounting	dividend-discount-model	hard	high	DDM is literally the present value of future dividends; already transitive via annuities-and-perpetuities.
+ADD	correlation-covariance-assets	efficient-frontier-construction	hard	high	Building the frontier requires the asset covariance matrix; already transitive via two-asset-portfolio-optimization.
+ADD	diversification-benefits-correlated	efficient-frontier-construction	soft	high	B explains that low-correlation assets cut portfolio risk, A's subject; already transitive via two-asset-portfolio-optimization.
+ADD	portfolio-diversification	efficient-frontier-portfolio-theory	soft	high	The frontier is the set of best-diversified portfolios; already transitive via mean-variance-optimization.
+DROP	financial-ratio-framework	equity-valuation-growth-phases	-	medium	Multi-stage valuation is built on DDM and growth-phase cash flows; B never uses financial ratios.
+DROP	copula-joint-distribution-modeling	expected-shortfall-tail-risk	-	high	Expected shortfall extends VaR to the tail average; copula dependence modeling is not needed.
+DROP	dividend-policy-and-valuation	growth-vs-value-investing	-	medium	B's P/E = (1-b)/(r-g) comes from constant-growth valuation; dividend policy only appears as a distractor.
+ADD	earnings-models-and-forecasting	growth-vs-value-investing	soft	medium	B defines growth and value through expected earnings growth and P/E; forecasting earnings helps.
+DROP	corporate-bond-credit-spreads	hedging-with-derivatives	-	high	B is about futures, forwards, hedge ratios and cross-hedges; credit spreads are never used.
+DROP	interest-rate-swap-contracts	hedging-with-derivatives	-	medium	B already lists the near-duplicate interest-rate-swaps-mechanics; its body does not use swaps further.
+DROP	option-greeks-and-sensitivity	hedging-with-derivatives	-	medium	B's body is futures-centered and never uses the Greeks; A already reaches B via options-greeks-trading-applications.
+DROP	option-trading-strategies	hedging-with-derivatives	-	medium	B treats options only as a premium-paying alternative to futures; collars and spreads are not used.
+ADD	behavioral-biases-investor-psychology	market-anomalies-and-puzzles	soft	high	B explains anomalies through underreaction, overconfidence and herding, which are A's biases.
+DROP	merger-arbitrage-valuation	market-anomalies-and-puzzles	-	high	B covers return anomalies versus EMH and CAPM; merger arbitrage is never mentioned.
+DROP	stock-split-dividend-announcement	market-anomalies-and-puzzles	-	high	B never mentions splits or announcement effects; it rests on EMH, CAPM and behavioral finance.
+DROP	market-maker-economics	market-microstructure-fundamentals	-	high	Would create a 2-cycle: market-maker-economics already lists market-microstructure-fundamentals as a prerequisite.
+ADD	option-intrinsic-and-time-value	option-greeks-delta-gamma-vega-theta	soft	high	B explains theta as the erosion of time value, A's concept.
+DROP	american-vs-european-options	option-trading-strategies	-	high	Spreads, straddles and collars do not depend on exercise style.
+DROP	option-greeks-and-sensitivity	option-trading-strategies	-	medium	B teaches strategies through payoff diagrams and implied volatility; it never uses the Greeks.
+DROP	american-option-exercise-decisions	options-greeks-trading-applications	-	high	Delta hedging and vol trading never touch early exercise; B never mentions American options.
+DROP	risk-and-return-tradeoff	portfolio-diversification	-	medium	Diversification rests on variance and correlation; both topics are siblings feeding efficient-frontier-portfolio-theory.
+DROP	optimal-hedge-ratio-calculation	portfolio-insurance-strategy	-	medium	B is about protective puts and their cost; futures hedge ratios are never mentioned.
+DROP	expected-shortfall-tail-risk	risk-and-return-tradeoff	-	high	Would create a 2-cycle: expected-shortfall-tail-risk already lists risk-and-return-tradeoff as a prerequisite.
+ADD	bond-basics	term-structure-of-interest-rates	soft	high	The yield curve is built from bond yields; already transitive via bond-pricing and yield-to-maturity.
+DROP	credit-risk-and-default	value-at-risk-measurement	-	high	B is a market-risk quantile measure built on volatility and distributions; credit risk is never used.
+DROP	hedging-with-derivatives	value-at-risk-measurement	-	medium	VaR measures a portfolio's loss quantile; it does not need hedging and never mentions it.
+DROP	leverage-and-margin-trading	value-at-risk-measurement	-	medium	B never mentions leverage or margin; VaR rests on portfolio variance and quantiles.
+DROP	options-implied-volatility-extraction	volatility-garch-modeling	-	medium	GARCH models volatility from return history; B never mentions implied volatility.
+ADD	bond-basics	yield-to-maturity	hard	high	YTM is a bond's internal rate of return and needs the bond concept; already transitive via bond-pricing.
+DROP	demand-shocks-and-multipliers	aggregate-demand	-	high	Would create a cycle: aggregate-demand -> as-ad-model -> demand-shocks-and-multipliers already exists.
+DROP	types-of-unemployment	as-ad-model	-	medium	AS-AD works with output, price level and potential output; B never uses unemployment types or the natural rate.
+DROP	accelerator-principle-investment	business-cycles	-	high	Would create a 2-cycle: accelerator-principle-investment already lists business-cycles as a prerequisite.
+DROP	investment-function-accelerator	business-cycles	-	medium	B explains the accelerator itself in a sentence; its near-duplicate accelerator-principle-investment already sits downstream of business-cycles.
+DROP	tobin-q-theory-investment	business-cycles	-	high	Would create a cycle: business-cycles -> accelerator-principle-investment -> tobin-q-theory-investment already exists.
+DROP	savings-investment-identity	capital-flows-equilibrium	-	medium	B is framed by uncovered interest parity and return equalization; the S - I identity is never used.
+DROP	time-inconsistency-monetary-policy	central-bank-credibility-expectations	-	high	Would create a cycle: credibility -> inflation-expectations-formation -> expectations-augmented-phillips-curve-modern -> stagflation-and-conflicting-policy -> time-inconsistency.
+ADD	aggregate-demand	fiscal-policy-macroeconomics	soft	high	Fiscal policy works by shifting aggregate demand; already transitive via as-ad-model.
+ADD	gdp-components	fiscal-policy-macroeconomics	soft	high	Fiscal policy acts on G and, through taxes, on C; already transitive via government-budget-and-debt.
+ADD	circular-flow-model	gdp-components	soft	high	The C + I + G + NX split is the circular flow's spending streams; already transitive via gdp-and-national-income.
+DROP	crowding-out-and-fiscal-effects	government-budget-and-debt	-	high	Would create a cycle: government-budget-and-debt -> fiscal-policy-macroeconomics -> crowding-out-and-fiscal-effects already exists.
+DROP	labor-force-participation-macro	growth-accounting-decomposition	-	medium	Growth accounting needs only labor-input growth from the production function; B never mentions participation.
+DROP	deflation-dynamics-and-zero-bound	hyperinflation-and-money-dynamics	-	high	Hyperinflation rests on the quantity theory and money creation; the zero lower bound is the opposite regime and unused.
+DROP	investment-function-accelerator	investment-demand-interest-sensitivity	-	medium	B is about interest-rate sensitivity via NPV; the accelerator appears only as a contrasting distractor.
+ADD	inflation-dynamics-and-persistence	natural-rate-of-unemployment-nairu	soft	medium	The NAIRU is defined by when inflation accelerates, which is A's inflation-dynamics material.
+ADD	labor-force-participation-macro	okuns-law-output-unemployment	soft	medium	B repeatedly explains the Okun coefficient through participation exits, hours and productivity.
+DROP	natural-rate-of-unemployment-nairu	okuns-law-output-unemployment	-	medium	Okun needs only u* as a reference point (types-of-unemployment covers it); NAIRU's inflation link is unused and sits two stages higher.
+ADD	natural-rate-of-unemployment-nairu	output-gap-and-potential-output	soft	medium	B defines potential output as output at the natural rate consistent with stable inflation, the NAIRU idea.
+ADD	okuns-law-output-unemployment	output-gap-and-potential-output	soft	medium	B reads the gap from unemployment and combines output with unemployment data, the Okun relationship, though it never names it.
+DROP	cpi-and-inflation-measurement	phillips-curve	-	medium	B uses inflation as a rate from its existing inflation-and-price-level prereq; CPI construction is not needed.
+ADD	demand-shock-output-inflation-effects	phillips-curve	soft	medium	The short-run Phillips tradeoff is the co-movement that demand shocks create, A's subject.
+DROP	monetary-policy-tools	phillips-curve	-	medium	B discusses central banks exploiting the tradeoff, but specific policy instruments are never needed.
+ADD	unemployment-measurement	phillips-curve	soft	high	The curve plots the unemployment rate; already transitive via types-of-unemployment.
+ADD	money-and-its-functions	quantity-theory-of-money	soft	high	B's explainer opens from knowing money is a medium of exchange and store of value.
+DROP	loanable-funds-equilibrium	real-interest-rate-and-fisher-equation	-	medium	The Fisher equation needs only nominal rates and inflation; how the loanable-funds market sets the rate is not used.
+ADD	gdp-and-national-income	real-vs-nominal-gdp	hard	high	Real versus nominal GDP cannot be understood without GDP itself; already transitive via gdp-components.
+DROP	okuns-law-output-unemployment	recession-definition-measurement-dating	-	medium	B tracks unemployment as a lagging indicator but never uses Okun's output-unemployment mapping.
+ADD	supply-shocks-aggregate-disruptions	recession-definition-measurement-dating	soft	medium	B distinguishes supply-side recessions (1970s oil shocks) from demand collapses and their policy responses.
+DROP	demand-shocks-and-multipliers	supply-shocks-aggregate-disruptions	-	medium	B's demand-shock contrast is basic AS-AD material; multiplier mechanics are never used.
+DROP	technological-progress-and-productivity	supply-shocks-aggregate-disruptions	-	medium	B uses a productivity surge only as an example of a positive shock; TFP measurement and growth theory are not needed.
+DROP	steady-state-growth-path	technological-progress-and-productivity	-	medium	B uses only the Solow no-growth steady state (reached via endogenous-growth-theory); the balanced-growth path builds on TFP, not the reverse.
+ADD	supply-shocks-aggregate-disruptions	trend-and-cycle-decomposition	soft	medium	B's central case is a supply shock that permanently lowers trend output versus a cyclical gap.
+DROP	industrial-catch-up-growth	comparative-advantage-and-trade	-	high	Comparative advantage is a foundational idea built on opportunity cost and the PPF; catch-up growth is a downstream application.
+DROP	income-and-cross-price-elasticity	comparative-statics	-	high	Would create a cycle: comparative-statics -> price-elasticity-of-demand -> income-and-cross-price-elasticity already exists.
+ADD	long-run-cost-structure	competitive-industry-long-run	hard	high	B's equilibrium is P = minimum LRAC, and its body cannot be followed without long-run cost curves.
+ADD	utility-consumer-preferences	consumer-equilibrium-optimality	soft	high	Utility maximization needs a utility representation of preferences; already transitive via marginal-rate-substitution-indifference.
+ADD	monopoly-pricing-markup	consumer-surplus-deadweight-loss-policy	soft	medium	B lists monopoly output restriction as one of its deadweight-loss sources alongside taxes, controls and externalities.
+DROP	scarcity-and-opportunity-cost	consumer-surplus-microeconomics	-	medium	Surplus is willingness to pay minus price over a demand curve; scarcity is only a distant ancestor via market-equilibrium.
+ADD	supply-and-demand-basics	consumer-surplus-microeconomics	soft	high	Surplus is measured as areas between supply, demand and price; already transitive via market-equilibrium.
+DROP	effects-income-substitution-price-change	demand-curve-derivation	-	medium	Near-duplicate of B's existing income-and-substitution-effects prereq; adds nothing new.
+DROP	consumer-equilibrium-optimality	demand-curve-individual-consumer	-	medium	B is an intro demand schedule (prereq only scarcity-choice) and never uses utility maximization.
+ADD	utility-function-representation	demand-system-integrability	soft	high	Integrability asks when demand can be traced back to a utility function, so A's representation idea is the target.
+ADD	budget-constraint-affordability	effects-income-substitution-price-change	soft	high	The decomposition pivots and shifts the budget line; already transitive via consumer-equilibrium-optimality.
+DROP	long-run-average-cost	equilibrium-perfect-competition	-	high	B covers short-run competitive equilibrium and explicitly defers the long-run zero-profit case to a later topic.
+ADD	consumer-surplus-microeconomics	externalities-and-market-failure	soft	high	Externality deadweight loss is measured in surplus terms; already transitive via price-controls-and-deadweight-loss.
+ADD	tax-incidence-and-elasticity	externalities-and-market-failure	soft	medium	Pigouvian correction is a tax whose effects A analyzes; already transitive via price-controls-and-deadweight-loss.
+DROP	substitutes-complements-cross-elasticity	income-and-cross-price-elasticity	-	medium	B already lists the near-duplicate elasticity-cross-price-substitutes-complements, which itself builds on A.
+ADD	budget-constraint	income-and-substitution-effects	hard	high	The Hicks/Slutsky decomposition is a budget-line pivot; already transitive via consumer-optimum.
+ADD	indifference-curves	income-and-substitution-effects	hard	high	The substitution effect is a move along an indifference curve; already transitive via consumer-optimum.
+ADD	price-consumption-curve-demand-derivation	income-and-substitution-effects	soft	medium	The price-consumption curve shows the total price effect that B then splits into two parts.
+ADD	factor-demand-input-cost	long-run-average-cost	soft	high	LRAC is the envelope of cost-minimizing input choices; already transitive via short-run-cost-fixed-variable.
+DROP	perfect-competition-firm-and-industry	market-equilibrium	-	high	Market equilibrium is the more basic topic, built on supply and demand; perfect competition is a later application.
+ADD	economies-of-scale-long-run	monopoly-market-power-barriers	soft	high	B names economies of scale (natural monopoly) as a main barrier to entry.
+DROP	oligopoly-and-strategic-behavior	nash-equilibrium-microeconomics	-	high	Nash equilibrium is a general game-theory concept; B never mentions oligopoly or Cournot.
+ADD	market-equilibrium	price-controls-and-deadweight-loss	hard	high	Ceilings and floors are defined relative to the equilibrium price; already transitive via consumer-surplus-microeconomics.
+ADD	price-elasticity-of-demand	price-controls-and-deadweight-loss	soft	high	Shortage size and deadweight loss depend on demand elasticity; already transitive via tax-incidence-and-elasticity.
+ADD	price-elasticity-of-supply	price-controls-and-deadweight-loss	soft	high	Shortage size and deadweight loss depend on supply elasticity; already transitive via tax-incidence-and-elasticity.
+ADD	supply-and-demand-basics	price-controls-and-deadweight-loss	soft	high	Price controls are analyzed on the supply-demand diagram; already transitive via consumer-surplus-microeconomics.
+ADD	price-elasticity-of-demand	price-discrimination	soft	high	B's rule MR = P(1 - 1/|e|) charges the less elastic segment more; already transitive via monopoly-microeconomics.
+ADD	demand-curve-individual-consumer	price-elasticity-of-demand	soft	medium	Elasticity measures movement along a demand curve, the quantity-demanded distinction A teaches.
+DROP	market-clearing-equilibrium-price	price-elasticity-of-demand	-	medium	Elasticity is a property of the demand curve alone; equilibrium already reaches B via comparative-statics.
+ADD	short-run-cost-fixed-variable	profit-maximization-output-level	soft	high	The output rule and shutdown point use marginal and variable cost; already transitive via long-run-average-cost.
+DROP	cost-minimization-input-demand	returns-to-scale-analysis	-	high	Returns to scale is a production-function property built on isoquants; cost minimization is a sibling, not an input.
+DROP	elasticity-cross-price-substitutes-complements	substitutes-complements-cross-elasticity	-	high	Would create a 2-cycle: elasticity-cross-price-substitutes-complements already lists substitutes-complements-cross-elasticity as a prerequisite.
+ADD	profit-maximization-output-level	supply-competitive-firm	hard	high	The firm supply curve is the P = MC profit-maximizing rule above shutdown; already transitive via shutdown-condition-firm-loss.
+ADD	firm-output-decision-competitive	supply-curve-individual-firm	soft	medium	B derives supply as the MC curve above the variable-cost point, which is A's output-decision rule.
+DROP	elasticity-supply-responsiveness	tax-incidence-and-elasticity	-	medium	Near-duplicate of B's existing price-elasticity-of-supply prereq; A already reaches B via price-elasticity-of-demand.
+DROP	price-elasticity-demand-microeconomics	tax-incidence-and-elasticity	-	medium	Near-duplicate of B's existing price-elasticity-of-demand prereq; adds nothing new.

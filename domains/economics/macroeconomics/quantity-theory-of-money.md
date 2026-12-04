@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: inflation-and-price-level
   type: hard
+- id: money-and-its-functions
+  type: soft
 builds-toward:
 - monetary-policy-tools
 - phillips-curve

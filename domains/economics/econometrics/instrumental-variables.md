@@ -20,6 +20,8 @@ prerequisites:
   type: soft
 - id: linear-transformation-matrix-representation
   type: soft
+- id: omitted-variable-bias
+  type: soft
 builds-toward:
 - two-stage-least-squares
 tags:

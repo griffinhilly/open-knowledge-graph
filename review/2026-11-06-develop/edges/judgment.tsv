@@ -1907,3 +1907,187 @@ ADD	jobs-long-ago-vs-today	comparing-time-periods	soft	medium	A concrete then-an
 ADD	schools-long-ago-vs-today	comparing-time-periods	soft	medium	A concrete then-and-now comparison gives B a worked case; helpful but not required.
 ADD	transportation-then-and-now	comparing-time-periods	soft	medium	A concrete then-and-now comparison gives B a worked case; helpful but not required.
 ADD	holidays-and-traditions	national-symbols-and-landmarks	soft	medium	National holidays commemorate the events and values that symbols and landmarks stand for.
+DROP	movement-and-transformations	c-command-and-binding	-	medium	C-command is a basic structural relation defined on trees; binding theory uses it without needing movement (movement draws on c-command, not the reverse).
+ADD	corpus-linguistics-methodology	computational-parsing-algorithms	soft	medium	Statistical and neural parsers are trained and benchmarked on annotated corpora (treebanks), so corpus method helps.
+ADD	locality-constraints-movement	feature-agreement-checking	soft	medium	B's Agree search is explicitly bounded by locality, and movement is triggered when locality blocks in-situ checking.
+DROP	multilingual-processing	language-and-artificial-intelligence	-	medium	B is about LLMs, structure vs statistics and meaning; bilingual human processing is not drawn on.
+DROP	null-subject-parameter	parameter-setting-acquisition	-	medium	Would create a cycle (B -> parameter-learning-acquisition -> A); null subjects are an example, not a requirement.
+DROP	phonological-awareness-blending	letter-sound-correspondence	-	medium	Mapping single letters to sounds does not require blending; blending is drawn on later in decoding, which already lists both.
+JUDGE	writing-complete-sentences	paragraph-writing-intro	-	medium	B really draws on complete sentences, but writing-complete-sentences already lists B as a prereq; a human should decide whether to reverse that edge.
+DROP	capitalization-conventions-english	punctuation-basics	-	medium	B covers end marks and list commas; it does not draw on capitalization conventions.
+ADD	sight-word-recognition	reading-comprehension-strategies-early	soft	medium	Automatic word recognition frees attention for comprehension strategies; already implied via reading-fluency-basics.
+DROP	syllable-types-reading	reading-comprehension-strategies-early	-	medium	Comprehension strategies do not draw on syllable-type knowledge; the link to decoding runs through fluency already.
+ADD	consonant-blends-reading	reading-fluency-basics	soft	medium	Fluent reading needs automatic decoding of blends; already implied via syllable-types-reading.
+ADD	vowel-teams-reading	reading-fluency-basics	soft	medium	Fluent reading needs automatic decoding of vowel teams; already implied via syllable-types-reading.
+ADD	consonant-blends-reading	syllable-types-reading	soft	medium	Closed syllables often contain blends; already implied via vowel-teams-reading.
+DROP	commas-with-introductory-dependent-clauses	complex-sentence-construction	-	medium	B builds complex sentences from clauses; the comma rule applies complex-sentence knowledge, not the reverse.
+DROP	relative-adverbs-where-when-why	complex-sentence-construction	-	medium	B draws on dependent clauses generally; relative adverbs are a later specific case.
+DROP	sentence-types	complex-sentence-construction	-	medium	Declarative/interrogative/imperative/exclamatory is a functional classification that B does not draw on.
+DROP	verb-complements-basic	complex-sentence-construction	-	medium	B is about joining independent and dependent clauses; object and complement patterns are not drawn on.
+DROP	nominalization-and-derived-nouns	gerunds-and-infinitives	-	medium	Gerunds and infinitives are taught directly from verb phrases; the general theory of nominalization is not needed.
+DROP	periodic-sentence-structure	grammatical-register-and-style	-	medium	B is about formality markers (contractions, voice, complexity); periodic sentences are a rhetorical device, not a register marker.
+DROP	writer-voice-development	grammatical-register-and-style	-	medium	Voice builds on register (A already lists tone-and-register-in-writing), not the reverse.
+DROP	complex-sentence-construction	paragraph-structure	-	medium	Paragraph organization does not draw on complex sentences; it already reaches them via sentence-combining.
+DROP	sentence-variety-and-rhythm	paragraph-structure	-	medium	Topic sentence, support and transition do not draw on sentence rhythm.
+DROP	copular-and-linking-verbs	passive-voice	-	medium	Passive voice is built from be + past participle on transitive verbs; linking-verb knowledge is not needed.
+JUDGE	pronoun-antecedent-identification	pronoun-agreement	-	medium	B draws on finding the antecedent, but adding creates a cycle (A -> pronoun-types-and-usage -> pronoun-reference-clarity -> B); a human must pick the edge to cut.
+DROP	double-subject-pronouns-avoidance	pronoun-reference-clarity	-	medium	Reference clarity is about ambiguous antecedents; double-subject errors are a separate usage point.
+DROP	possessive-pronouns-mine-yours-theirs	pronoun-reference-clarity	-	medium	Reference clarity does not draw on possessive pronoun forms.
+DROP	pronoun-case	pronoun-reference-clarity	-	medium	Reference clarity is about antecedents, not subjective/objective case.
+DROP	question-formation-inverted-word-order	relative-adverbs-where-when-why	-	medium	Relative adverbs do not draw on subject-auxiliary inversion; the question-word link already runs via interrogative pronouns in relative-clauses.
+ADD	prepositional-phrases	sentence-combining	soft	medium	Combining often reduces a sentence to an embedded phrase, including prepositional phrases.
+DROP	active-voice-rhetorical-effect	sentence-variety-and-rhythm	-	medium	B is about varying sentence length and structure for rhythm; voice choice is a separate axis.
+DROP	adverb-placement-and-scope	sentence-variety-and-rhythm	-	medium	A is about how placement changes meaning (scope); B does not draw on it.
+DROP	colons-dashes-parentheses	sentence-variety-and-rhythm	-	medium	B works through sentence length and structure, not punctuation marks.
+DROP	conjunction-types-overview	sentence-variety-and-rhythm	-	medium	B already reaches coordination and subordination through complex-sentence-construction and sentence-combining.
+DROP	noun-phrase-modification	sentence-variety-and-rhythm	-	medium	B does not draw on noun-phrase expansion specifically.
+DROP	parallel-structure	sentence-variety-and-rhythm	-	medium	B is about contrast in length and structure; parallelism is a separate grammatical rule.
+ADD	participial-and-absolute-phrases	sentence-variety-and-rhythm	soft	medium	Participial and absolute phrases are standard tools for varying sentence openings and length.
+DROP	relative-clauses	sentence-variety-and-rhythm	-	medium	B already reaches subordination via complex-sentence-construction and sentence-combining.
+ADD	word-order-variation-emphasis	sentence-variety-and-rhythm	soft	medium	Inversion and fronting vary structure and direct emphasis, which B names as a goal.
+DROP	antithesis-chiasmus-balance	sentence-variety-and-rhythm	-	medium	B does not draw on rhetorical figures of balance.
+ADD	periodic-sentence-structure	sentence-variety-and-rhythm	soft	medium	Loose versus periodic structure is a standard dimension of sentence variety and pacing.
+DROP	copular-and-linking-verbs	subject-verb-agreement	-	medium	Basic subject-verb agreement does not draw on linking verbs.
+DROP	phrasal-verbs-verb-particles	verb-complements-basic	-	medium	B covers objects and complements; it does not draw on verb particles.
+ADD	derivation-vs-generation	constraint-based-phonology-formal	soft	medium	B is defined by replacing ordered derivational rules with constraints, the exact contrast A teaches.
+ADD	symbolic-representation-linguistics	derivation-vs-generation	soft	medium	Derivations rewrite symbolic structures, so familiarity with symbolic grammar notation helps.
+ADD	formal-linguistics-overview	formal-phonotactics	soft	medium	The overview frames the formal-rule and constraint notations that B uses for phonotactics.
+ADD	typed-feature-structures	lexical-functional-grammar	soft	medium	LFG f-structures are attribute-value matrices combined by unification; feature-structure knowledge helps (B already lists HPSG).
+DROP	fixed-idioms-and-expressions	lexical-semantics	-	medium	Sense, reference and sense relations do not draw on idioms; idioms draw on lexical semantics.
+ADD	lexical-semantics	linguistic-pragmatics	soft	medium	Pragmatics studies meaning beyond literal content, so word-level sense and reference help.
+DROP	morphology-phonology-interface	linguistic-typology-formal	-	medium	Cross-linguistic typology of word order and case does not draw on morpho-phonological cyclicity.
+ADD	model-theoretic-semantics	syntax-semantics-interface-formal	soft	high	B translates trees into logical forms whose truth conditions are model-theoretic.	[would create cycle]
+ADD	formal-linguistics-overview	typed-feature-structures	soft	medium	Already implied via symbolic-representation-linguistics; the overview frames formal grammar objects.
+DROP	audience-heterogeneity-adaptation	audience-cultural-values-persuasion	-	medium	B is about cultural value systems; mixed-audience tactics are a sibling skill, not a prerequisite.
+DROP	appeal-integration-persuasion	counterargument-speech-integration	-	medium	B draws on counterargument and persuasive design (already listed), not on appeal balancing.
+DROP	appeal-integration-persuasion	emotional-connection-pathos	-	medium	B is a pathos-specific skill; integrating all three appeals draws on pathos, not the reverse.
+DROP	ceremonial-register-and-language	emotional-connection-pathos	-	medium	Emotional connection through story and sensory language does not draw on ceremonial register.
+DROP	audience-engagement-techniques	group-dynamics-panel-speaking	-	medium	B is about turn-taking and coherence among panelists, not audience interaction.
+ADD	debate-rebuttal-technique	logical-fallacy-detection-debate	soft	medium	B uses fallacy naming to refute opponents, which builds on general rebuttal technique.
+ADD	extemporaneous-speaking	question-and-answer-management	soft	medium	B asks for prepared accuracy with impromptu fluency, the same middle ground extemporaneous speaking trains.
+DROP	persuasive-speech-design	refutation-in-debate	-	medium	B draws on argument analysis (logos, counterargument), not on persuasive speech design; already implied transitively.
+DROP	debate-strategic-concession	refutation-reconstruction-debate	-	medium	B exposes flaws inside the opponent's own logic; strategic concession is a separate tactic.
+DROP	appeal-integration-persuasion	speaker-credibility-building	-	medium	B is ethos-specific (competence, trust, likability); it does not draw on integrating all three appeals.
+DROP	cohesive-transitions-spoken	speech-narrative-structure	-	medium	A story's setup-conflict-resolution arc does not draw on spoken transition devices.
+ADD	spoken-pacing-and-rhythm	vocal-emphasis-and-stress	soft	medium	B's emphasis uses duration and pausing, which pacing control supplies.
+ADD	analytical-writing	academic-writing-conventions	soft	medium	Evidence-backed interpretive claims are the core academic genre whose conventions (hedging, evidence density) B describes.
+ADD	citation-formats-mla-apa	academic-writing-conventions	soft	medium	B's evidence-dense, attributed prose presupposes knowing how sources are cited.
+DROP	conclusion-writing	academic-writing-conventions	-	medium	B covers hedging, evidence, register and engaging other views; conclusion craft is not drawn on.
+DROP	finding-and-evaluating-sources	academic-writing-conventions	-	medium	B is about conventions of scholarly prose; locating sources is a research skill it does not draw on.
+DROP	introduction-writing	academic-writing-conventions	-	medium	B covers hedging, evidence, register and engaging other views; introduction craft is not drawn on.
+ADD	plagiarism-and-citation-ethics	academic-writing-conventions	soft	medium	B frames conventions as the values of scholarly communities, of which attribution ethics is central.
+DROP	conclusion-strategies-purposes	analytical-writing	-	medium	B is about interpretive claims and the so-what step; conclusion strategies are not drawn on.
+ADD	evidence-types-in-writing	analytical-writing	soft	medium	B supports an interpretive claim through evidence-based reasoning, so knowing kinds of evidence helps.
+ADD	inductive-and-deductive-reasoning	analytical-writing	soft	medium	B's pattern identification and drawing of conclusions is inductive and deductive reasoning applied to a text.
+DROP	conclusion-writing	argumentative-essay-structure	-	medium	B is about decisions beyond the intro-body-conclusion frame (already reached via essay-organization).
+ADD	counterargument-integration-writing	argumentative-essay-structure	soft	medium	B's core decision of concession versus outright refutation is exactly A's subject.
+DROP	deliberative-rhetoric-policy	argumentative-essay-structure	-	medium	Essay structure does not draw on the Aristotelian genre of policy argument.
+DROP	forensic-rhetoric-judgment	argumentative-essay-structure	-	medium	Essay structure does not draw on the Aristotelian genre of judicial argument.
+DROP	introduction-writing	argumentative-essay-structure	-	medium	B is about decisions beyond the intro-body-conclusion frame (already reached via essay-organization).
+DROP	logical-consistency-argument	argumentative-essay-structure	-	medium	B is about arranging claim, counterargument and points, not about internal contradiction.
+DROP	logical-fallacies	argumentative-essay-structure	-	medium	Structural arrangement of an argumentative essay does not draw on fallacy knowledge.
+DROP	rhetorical-analysis	argumentative-essay-structure	-	medium	Analyzing published essays is a learning activity for B, not a concept B draws on.
+DROP	rhetorical-devices-in-prose	argumentative-essay-structure	-	medium	B does not draw on figures such as anaphora or chiasmus.
+DROP	integrating-rhetorical-appeals	audience-accommodation-prose	-	medium	B matches register and vocabulary to audience; it does not draw on balancing appeals (already reached via audience-context-and-adaptation).
+DROP	stasis-theory	claim-evidence-connection	-	medium	B is about warranting claims with evidence; stasis classification is not needed.
+ADD	advanced-thesis-development	claim-hierarchy-emphasis	soft	medium	B says claim hierarchy is linked to thesis strength; a well-developed thesis is the top of the hierarchy.
+DROP	stasis-theory	counterargument-and-rebuttal	-	medium	B's moves (steel-man, concede, rebut) do not draw on stasis classification.
+DROP	rhetorical-analysis	evidence-integration-analysis	-	medium	Integrating and analyzing evidence does not draw on analyzing a text's rhetorical strategy.
+ADD	topic-sentences-and-unity	expository-writing	soft	medium	Explanatory paragraphs are organized around topic sentences; already implied via essay-organization.
+DROP	peer-review-and-feedback	global-revision-strategies	-	medium	B is the writer's own step-back evaluation of thesis and structure; peer review is a separate input.
+DROP	pathos-and-emotional-appeal	narrative-writing	-	medium	Storytelling structure does not draw on pathos as a persuasive appeal.
+DROP	prewriting-and-idea-generation	paragraphing-strategy	-	medium	Paragraph development and division do not draw on idea-generation techniques.
+ADD	quotation-integration-writing	paraphrase-synthesis-strategies	soft	medium	B is about choosing the right source technique; quoting is the alternative against which paraphrase is chosen.
+DROP	revision-planning-multiple-passes	peer-review-and-feedback	-	medium	Giving and receiving feedback does not draw on planning multiple revision passes.
+DROP	conclusion-strategies-purposes	persuasive-writing	-	medium	B's appeals and arrangement do not draw on conclusion strategies specifically.
+DROP	counterargument-integration-writing	persuasive-writing	-	medium	B already lists counterargument-and-rebuttal; A's deeper strategies build on persuasion, not the reverse.
+DROP	deliberative-rhetoric-policy	persuasive-writing	-	medium	Persuasive writing does not draw on the Aristotelian genre of policy argument.
+ADD	integrating-rhetorical-appeals	persuasive-writing	soft	medium	B's core idea is combining ethos, pathos and logos in one piece of writing.
+DROP	kairos-and-timeliness	persuasive-writing	-	medium	B's appeals and arrangements do not draw on kairos.
+ADD	logical-consistency-argument	precision-vocabulary-argument	soft	medium	B warns against conflating concepts and loose terms, which cause equivocation; already implied via assumption-and-inference.
+DROP	evaluating-sources-writing	research-question-thesis-connection	-	medium	B is about a question leading to a working thesis; source evaluation is not drawn on.
+DROP	paraphrase-synthesis-strategies	research-question-thesis-connection	-	medium	B is about question-to-thesis alignment; paraphrase and summary techniques are not drawn on.
+DROP	diction-word-choice-effect	revision-strategies	-	medium	The revision process does not draw on diction specifically.
+DROP	writer-voice-development	revision-strategies	-	medium	The revision process does not draw on voice development.
+DROP	allusion-and-literary-reference	rhetorical-devices-in-prose	-	medium	B covers parallelism, antithesis, anaphora and chiasmus; allusion is not drawn on.
+DROP	rhetorical-situation-analysis	rhetorical-devices-in-prose	-	medium	B explains devices as language patterns; it does not draw on situation analysis.
+DROP	tone-and-register-in-writing	rhetorical-devices-in-prose	-	medium	B explains devices as language patterns; it does not draw on tone and register.
+DROP	editing-coherence-techniques	sentence-construction-emphasis	-	medium	Placing emphasis within a sentence does not draw on coherence editing across sentences.
+DROP	precision-vocabulary-argument	sentence-construction-emphasis	-	medium	Sentence-level emphasis does not draw on argumentative diction.
+DROP	direct-quotation-punctuation-dialogue	sentence-level-editing	-	medium	B is about clarity, variety and precision; quotation punctuation is a narrow mechanics item.
+DROP	editing-coherence-techniques	stylistic-analysis-and-imitation	-	medium	Analyzing and imitating a style does not draw on coherence editing.
+ADD	compare-and-contrast-writing	synthesizing-multiple-sources	soft	medium	B requires showing where sources agree, disagree or complement each other, a comparative skill.
+DROP	double-negatives-standard-usage	tone-and-register-in-writing	-	medium	Tone and register do not draw on double-negative usage.
+ADD	claim-hierarchy-emphasis	topic-sentence-thesis-coordination	soft	medium	Each topic sentence carries one subordinate claim of the hierarchy; already implied via paragraphing-strategy.
+ADD	new-keynesian-model-baseline	dsge-models	soft	medium	DSGE explainer walks the canonical three-block NK model; overlaps the existing hard new-keynesian-framework prereq.
+DROP	dsge-models	monetary-policy-transmission	-	medium	Transmission channels are framed from NK baseline and Taylor rule; DSGE machinery is not used.
+ADD	phillips-curve-new-keynesian	monetary-policy-transmission	soft	medium	The expectations channel relies on forward-looking NKPC pricing, though NK baseline already covers it.
+DROP	money-multiplier-dynamics	monetary-policy-transmission	-	medium	Modern transmission channels (rates, credit, exchange rate, expectations) do not use the money multiplier; never mentioned.
+ADD	central-bank-credibility-expectations	phillips-curve-new-keynesian	soft	medium	NKPC body and questions lean heavily on credibility; already transitive via inflation-expectations-formation.
+ADD	inflation-dynamics-and-persistence	phillips-curve-new-keynesian	soft	medium	NKPC is defined against backward-looking inflation inertia, which this topic covers.
+ADD	supply-shock-stagflation-effects	phillips-curve-new-keynesian	soft	medium	NKPC core idea and questions use supply-shock stagflation as a key application.
+JUDGE	solow-growth-model	steady-state-analysis-growth	-	medium	Adding makes a 2-cycle with the existing soft steady-state-analysis-growth -> solow edge; the dominant direction is arguably Solow first, so a human should pick which edge stays.
+DROP	consumer-surplus-deadweight-loss-policy	first-welfare-theorem	-	medium	FWT is a Pareto-efficiency result on Walrasian equilibrium; surplus and deadweight loss are not used.
+ADD	nash-equilibrium-refinements	perfect-bayesian-equilibrium	soft	medium	The refinements survey frames PBE as one refinement; PBE stands on subgame perfection and Bayesian games regardless.
+DROP	slutsky-equation	revealed-preference-axioms	-	medium	WARP/SARP/GARP are built from choices and budget sets; Slutsky is a parallel consumer-theory result, not an input.
+ADD	nash-equilibrium-refinements	subgame-perfect-equilibrium	soft	medium	The refinements survey motivates SPE as the first refinement; SPE is learnable from Nash plus extensive form alone.
+DROP	health-and-economic-development	demographic-transition-model	-	medium	The transition already draws on health-outcomes-and-development; A's health-productivity channel is not used.
+ADD	poverty-traps-and-development-thresholds	human-capital-accumulation-development	soft	medium	B frames conditional cash transfers as breaking a human-capital poverty trap, but its core needs no trap theory.
+DROP	dual-economy-agricultural-industrial	industrial-catch-up-growth	-	medium	Catch-up uses the labor-shift idea from its existing Lewis prereq; its substance is technology adoption, not dual-economy mechanics.
+DROP	geographic-resource-endowments	institutions-economic-development	-	medium	Institutions is the more basic topic (resource curse usually runs through institutions); B only contrasts geography in distractors.
+DROP	poverty-traps-and-development-thresholds	microfinance-and-microcredit	-	medium	B never invokes poverty traps and stresses consumption smoothing; the trap link would run via credit-constraints-poverty anyway.
+ADD	natural-experiments	difference-in-differences	soft	medium	DiD is a design for exploiting natural experiments; A's explainer already introduces DiD in that role.
+DROP	breusch-godfrey-test	dynamic-panel-gmm	-	medium	B uses the Arellano-Bond AR(2) test, which needs the serial-correlation idea, not Breusch-Godfrey itself.
+DROP	feasible-generalized-least-squares-fgls	dynamic-panel-gmm	-	medium	B never mentions GLS or weighting matrices; it builds on IV and Arellano-Bond.
+DROP	time-series-cross-section	dynamic-panel-models	-	medium	Arellano-Bond dynamic panels build on panel FE and IV; Beck-Katz TSCS is a parallel tradition B never uses.
+ADD	gauss-markov-theorem-ols	estimator-consistency-unbiasedness	soft	medium	B's explainer cites Gauss-Markov (OLS is BLUE) as known when discussing efficiency.
+DROP	interaction-terms-regression	nonlinear-models-interpretation	-	medium	B is about marginal effects in logit/probit and never mentions interaction terms.
+DROP	hypothesis-testing-regression	r-squared-and-model-fit	-	medium	R-squared is a descriptive fit measure; testing is not needed and is already linked via the soft f-test prereq.
+ADD	natural-experiments	synthetic-control-methods	soft	medium	Synthetic control is a design for single-unit policy natural experiments; A supplies the framing.
+JUDGE	arima-models-forecasting	vector-autoregression-models	-	medium	Adding makes a 2-cycle with the existing soft VAR -> ARIMA edge, which ARIMA never uses; a human should drop or reverse that edge.
+DROP	growth-vs-value-investing	asset-allocation-framework	-	medium	Asset allocation builds on the efficient frontier and CAPM across asset classes; equity style choice is not used.
+DROP	net-present-value	dividend-discount-model	-	medium	DDM is a present value of dividends, not a net-of-cost project rule; NPV already reaches DDM via stock-valuation-fundamentals.
+DROP	financial-ratio-framework	equity-valuation-growth-phases	-	medium	Multi-stage valuation is built on DDM and growth-phase cash flows; B never uses financial ratios.
+DROP	dividend-policy-and-valuation	growth-vs-value-investing	-	medium	B's P/E = (1-b)/(r-g) comes from constant-growth valuation; dividend policy only appears as a distractor.
+ADD	earnings-models-and-forecasting	growth-vs-value-investing	soft	medium	B defines growth and value through expected earnings growth and P/E; forecasting earnings helps.
+DROP	interest-rate-swap-contracts	hedging-with-derivatives	-	medium	B already lists the near-duplicate interest-rate-swaps-mechanics; its body does not use swaps further.
+DROP	option-greeks-and-sensitivity	hedging-with-derivatives	-	medium	B's body is futures-centered and never uses the Greeks; A already reaches B via options-greeks-trading-applications.
+DROP	option-trading-strategies	hedging-with-derivatives	-	medium	B treats options only as a premium-paying alternative to futures; collars and spreads are not used.
+DROP	option-greeks-and-sensitivity	option-trading-strategies	-	medium	B teaches strategies through payoff diagrams and implied volatility; it never uses the Greeks.
+DROP	risk-and-return-tradeoff	portfolio-diversification	-	medium	Diversification rests on variance and correlation; both topics are siblings feeding efficient-frontier-portfolio-theory.
+DROP	optimal-hedge-ratio-calculation	portfolio-insurance-strategy	-	medium	B is about protective puts and their cost; futures hedge ratios are never mentioned.
+DROP	hedging-with-derivatives	value-at-risk-measurement	-	medium	VaR measures a portfolio's loss quantile; it does not need hedging and never mentions it.
+DROP	leverage-and-margin-trading	value-at-risk-measurement	-	medium	B never mentions leverage or margin; VaR rests on portfolio variance and quantiles.
+DROP	options-implied-volatility-extraction	volatility-garch-modeling	-	medium	GARCH models volatility from return history; B never mentions implied volatility.
+DROP	types-of-unemployment	as-ad-model	-	medium	AS-AD works with output, price level and potential output; B never uses unemployment types or the natural rate.
+DROP	investment-function-accelerator	business-cycles	-	medium	B explains the accelerator itself in a sentence; its near-duplicate accelerator-principle-investment already sits downstream of business-cycles.
+DROP	savings-investment-identity	capital-flows-equilibrium	-	medium	B is framed by uncovered interest parity and return equalization; the S - I identity is never used.
+DROP	labor-force-participation-macro	growth-accounting-decomposition	-	medium	Growth accounting needs only labor-input growth from the production function; B never mentions participation.
+DROP	investment-function-accelerator	investment-demand-interest-sensitivity	-	medium	B is about interest-rate sensitivity via NPV; the accelerator appears only as a contrasting distractor.
+ADD	inflation-dynamics-and-persistence	natural-rate-of-unemployment-nairu	soft	medium	The NAIRU is defined by when inflation accelerates, which is A's inflation-dynamics material.
+ADD	labor-force-participation-macro	okuns-law-output-unemployment	soft	medium	B repeatedly explains the Okun coefficient through participation exits, hours and productivity.
+DROP	natural-rate-of-unemployment-nairu	okuns-law-output-unemployment	-	medium	Okun needs only u* as a reference point (types-of-unemployment covers it); NAIRU's inflation link is unused and sits two stages higher.
+ADD	natural-rate-of-unemployment-nairu	output-gap-and-potential-output	soft	medium	B defines potential output as output at the natural rate consistent with stable inflation, the NAIRU idea.
+ADD	okuns-law-output-unemployment	output-gap-and-potential-output	soft	medium	B reads the gap from unemployment and combines output with unemployment data, the Okun relationship, though it never names it.
+DROP	cpi-and-inflation-measurement	phillips-curve	-	medium	B uses inflation as a rate from its existing inflation-and-price-level prereq; CPI construction is not needed.
+ADD	demand-shock-output-inflation-effects	phillips-curve	soft	medium	The short-run Phillips tradeoff is the co-movement that demand shocks create, A's subject.
+DROP	monetary-policy-tools	phillips-curve	-	medium	B discusses central banks exploiting the tradeoff, but specific policy instruments are never needed.
+DROP	loanable-funds-equilibrium	real-interest-rate-and-fisher-equation	-	medium	The Fisher equation needs only nominal rates and inflation; how the loanable-funds market sets the rate is not used.
+DROP	okuns-law-output-unemployment	recession-definition-measurement-dating	-	medium	B tracks unemployment as a lagging indicator but never uses Okun's output-unemployment mapping.
+ADD	supply-shocks-aggregate-disruptions	recession-definition-measurement-dating	soft	medium	B distinguishes supply-side recessions (1970s oil shocks) from demand collapses and their policy responses.
+DROP	demand-shocks-and-multipliers	supply-shocks-aggregate-disruptions	-	medium	B's demand-shock contrast is basic AS-AD material; multiplier mechanics are never used.
+DROP	technological-progress-and-productivity	supply-shocks-aggregate-disruptions	-	medium	B uses a productivity surge only as an example of a positive shock; TFP measurement and growth theory are not needed.
+DROP	steady-state-growth-path	technological-progress-and-productivity	-	medium	B uses only the Solow no-growth steady state (reached via endogenous-growth-theory); the balanced-growth path builds on TFP, not the reverse.
+ADD	supply-shocks-aggregate-disruptions	trend-and-cycle-decomposition	soft	medium	B's central case is a supply shock that permanently lowers trend output versus a cyclical gap.
+ADD	monopoly-pricing-markup	consumer-surplus-deadweight-loss-policy	soft	medium	B lists monopoly output restriction as one of its deadweight-loss sources alongside taxes, controls and externalities.
+DROP	scarcity-and-opportunity-cost	consumer-surplus-microeconomics	-	medium	Surplus is willingness to pay minus price over a demand curve; scarcity is only a distant ancestor via market-equilibrium.
+DROP	effects-income-substitution-price-change	demand-curve-derivation	-	medium	Near-duplicate of B's existing income-and-substitution-effects prereq; adds nothing new.
+DROP	consumer-equilibrium-optimality	demand-curve-individual-consumer	-	medium	B is an intro demand schedule (prereq only scarcity-choice) and never uses utility maximization.
+ADD	tax-incidence-and-elasticity	externalities-and-market-failure	soft	medium	Pigouvian correction is a tax whose effects A analyzes; already transitive via price-controls-and-deadweight-loss.
+DROP	substitutes-complements-cross-elasticity	income-and-cross-price-elasticity	-	medium	B already lists the near-duplicate elasticity-cross-price-substitutes-complements, which itself builds on A.
+ADD	price-consumption-curve-demand-derivation	income-and-substitution-effects	soft	medium	The price-consumption curve shows the total price effect that B then splits into two parts.
+ADD	demand-curve-individual-consumer	price-elasticity-of-demand	soft	medium	Elasticity measures movement along a demand curve, the quantity-demanded distinction A teaches.
+DROP	market-clearing-equilibrium-price	price-elasticity-of-demand	-	medium	Elasticity is a property of the demand curve alone; equilibrium already reaches B via comparative-statics.
+ADD	firm-output-decision-competitive	supply-curve-individual-firm	soft	medium	B derives supply as the MC curve above the variable-cost point, which is A's output-decision rule.
+DROP	elasticity-supply-responsiveness	tax-incidence-and-elasticity	-	medium	Near-duplicate of B's existing price-elasticity-of-supply prereq; A already reaches B via price-elasticity-of-demand.
+DROP	price-elasticity-demand-microeconomics	tax-incidence-and-elasticity	-	medium	Near-duplicate of B's existing price-elasticity-of-demand prereq; adds nothing new.

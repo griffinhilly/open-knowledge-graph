@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: household-optimization-consumption-savings
   type: hard
+- id: crowding-out-and-fiscal-effects
+  type: soft
 builds-toward:
 - government-debt-fiscal-sustainability
 tags:

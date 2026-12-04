@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: informative-conceptual-scaffolding
   type: soft
-builds-toward:
-- metaphor-analogy-rhetorical-strategy
-- figurative-language-speaking
+builds-toward: []
 tags:
 - metaphor
 - explanation

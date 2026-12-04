@@ -16,7 +16,6 @@ prerequisites:
   type: hard
 builds-toward:
 - exchange-rate-dynamics
-- balance-of-payments-capital-flows
 tags:
 - mundell-fleming
 - open-economy

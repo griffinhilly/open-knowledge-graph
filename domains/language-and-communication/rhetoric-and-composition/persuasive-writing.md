@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: writing-modes-overview
   type: soft
+- id: ethos-and-credibility
+  type: soft
 builds-toward:
 - synthesis-in-writing
 tags:

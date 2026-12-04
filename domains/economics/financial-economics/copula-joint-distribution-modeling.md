@@ -6,8 +6,7 @@ course: financial-economics
 prerequisites:
 - id: expected-return-and-variance-of-assets
   type: hard
-builds-toward:
-- expected-shortfall-tail-risk
+builds-toward: []
 tags:
 - dependence
 - correlation

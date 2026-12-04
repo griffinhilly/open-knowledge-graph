@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: bond-immunization-liability-matching
   type: soft
+- id: interest-rate-risk-duration
+  type: soft
 tags:
 - fixed-income
 - portfolio-management

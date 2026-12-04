@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: design-features-of-language
   type: soft
-builds-toward:
-- language-and-cognition-interfaces
+builds-toward: []
 tags:
 - sign-language
 - linguistics

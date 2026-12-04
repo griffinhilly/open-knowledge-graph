@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: duration-and-convexity
   type: soft
+- id: bond-basics
+  type: soft
 builds-toward:
 - risk-and-return-tradeoff
 tags:

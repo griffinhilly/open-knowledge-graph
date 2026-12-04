@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: copular-and-linking-verbs
   type: hard
-builds-toward:
-- subject-verb-agreement
+builds-toward: []
 tags:
 - linking-verbs
 - complements

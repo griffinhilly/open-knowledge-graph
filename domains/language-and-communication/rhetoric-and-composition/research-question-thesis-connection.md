@@ -11,7 +11,6 @@ prerequisites:
 - id: topic-sentence-thesis-coordination
   type: soft
 builds-toward:
-- argumentative-essay-structure
 - argument-synthesis-from-sources
 tags:
 - research-question

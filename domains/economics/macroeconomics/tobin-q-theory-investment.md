@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: investment-and-capital-formation
   type: soft
-builds-toward:
-- business-cycles
+builds-toward: []
 tags:
 - investment
 - asset-pricing

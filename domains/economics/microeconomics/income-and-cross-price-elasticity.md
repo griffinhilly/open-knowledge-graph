@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - consumer-theory-utility
-- comparative-statics
 tags:
 - income elasticity
 - cross-price elasticity

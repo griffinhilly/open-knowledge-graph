@@ -12,9 +12,7 @@ prerequisites:
   type: soft
 - id: classification-and-division-writing
   type: soft
-builds-toward:
-- argumentative-essay-structure
-- persuasive-writing
+builds-toward: []
 tags:
 - organization
 - structure

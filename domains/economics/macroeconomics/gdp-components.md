@@ -6,6 +6,8 @@ course: macroeconomics
 prerequisites:
 - id: gdp-and-national-income
   type: hard
+- id: circular-flow-model
+  type: soft
 builds-toward:
 - aggregate-demand
 - fiscal-policy-macroeconomics

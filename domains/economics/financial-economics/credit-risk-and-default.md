@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: corporate-bond-credit-spreads
   type: hard
-builds-toward:
-- value-at-risk-measurement
+builds-toward: []
 tags:
 - credit
 - default

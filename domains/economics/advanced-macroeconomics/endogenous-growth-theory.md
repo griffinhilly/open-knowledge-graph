@@ -18,7 +18,6 @@ prerequisites:
   type: hard
 builds-toward:
 - romer-growth-model
-- human-capital-accumulation
 - ak-model-endogenous-growth
 tags:
 - growth-models

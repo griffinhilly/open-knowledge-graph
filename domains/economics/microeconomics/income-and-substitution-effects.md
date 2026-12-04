@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: income-and-cross-price-elasticity
   type: soft
+- id: budget-constraint
+  type: hard
+- id: indifference-curves
+  type: hard
 builds-toward:
 - demand-curve-derivation
 tags:

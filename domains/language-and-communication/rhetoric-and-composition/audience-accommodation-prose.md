@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: clarity-and-accessibility-in-prose
   type: soft
-builds-toward:
-- academic-writing-conventions
-- persuasive-writing
+builds-toward: []
 tags:
 - audience
 - register

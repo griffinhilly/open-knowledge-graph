@@ -9,7 +9,6 @@ prerequisites:
 - id: incentive-compatibility-constraints
   type: soft
 builds-toward:
-- mechanism-design-basics
 - screening-contracts
 tags:
 - mechanism-design

@@ -6,8 +6,7 @@ course: financial-economics
 prerequisites:
 - id: dividend-policy-and-valuation
   type: hard
-builds-toward:
-- market-anomalies-and-puzzles
+builds-toward: []
 tags:
 - corporate-actions
 - dividends

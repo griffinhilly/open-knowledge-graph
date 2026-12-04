@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: syntactic-choice-and-effect
   type: soft
-builds-toward:
-- pathos-and-emotional-appeal
+builds-toward: []
 tags:
 - rhetoric
 - devices

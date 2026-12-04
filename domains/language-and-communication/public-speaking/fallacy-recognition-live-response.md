@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: logical-fallacies
   type: soft
-builds-toward:
-- logical-fallacy-detection-debate
+builds-toward: []
 tags:
 - debate
 - fallacy

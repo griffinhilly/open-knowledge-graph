@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: claim-evidence-connection
   type: soft
+- id: logos-and-logical-reasoning
+  type: soft
 builds-toward:
 - persuasive-writing
 tags:

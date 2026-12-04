@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: causal-reasoning-in-writing
   type: hard
-builds-toward:
-- argumentative-essay-structure
+builds-toward: []
 tags:
 - cause and effect
 - causal chain

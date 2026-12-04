@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: spot-forward-rate-relationships
   type: soft
-builds-toward:
-- exchange-rate-dynamics
+builds-toward: []
 tags:
 - currencies
 - arbitrage

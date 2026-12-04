@@ -6,6 +6,8 @@ course: microeconomics
 prerequisites:
 - id: monopoly-microeconomics
   type: hard
+- id: economies-of-scale-long-run
+  type: soft
 builds-toward:
 - price-discrimination
 tags:

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: option-intrinsic-and-time-value
   type: soft
-builds-toward:
-- options-greeks-trading-applications
+builds-toward: []
 tags:
 - options
 - exercise

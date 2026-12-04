@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: business-cycles
   type: soft
-builds-toward:
-- business-cycles
+builds-toward: []
 tags:
 - investment
 - output

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: quantifier-scope-ambiguity
   type: hard
+- id: montague-semantics
+  type: soft
 tags:
 - semantics
 - quantification

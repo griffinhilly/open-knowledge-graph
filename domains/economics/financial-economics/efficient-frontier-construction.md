@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: efficient-frontier-portfolio-theory
   type: soft
+- id: correlation-covariance-assets
+  type: hard
+- id: diversification-benefits-correlated
+  type: soft
 builds-toward:
 - capital-market-line
 tags:

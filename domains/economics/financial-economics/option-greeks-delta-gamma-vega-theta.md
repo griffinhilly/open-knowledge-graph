@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: option-greeks-and-sensitivity
   type: soft
+- id: option-intrinsic-and-time-value
+  type: soft
 tags:
 - options
 - risk-sensitivity

@@ -6,6 +6,8 @@ course: development-economics
 prerequisites:
 - id: credit-constraints-and-borrowing
   type: hard
+- id: credit-constraints-poverty
+  type: soft
 builds-toward:
 - group-lending-mechanisms
 tags:

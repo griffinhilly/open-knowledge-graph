@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: verbal-signposting
   type: soft
-builds-toward:
-- context-adaptation-speaking
+builds-toward: []
 tags:
 - technical
 - clarity

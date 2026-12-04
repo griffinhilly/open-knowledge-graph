@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: inference-in-linear-regression
   type: hard
-builds-toward:
-- arima-models-forecasting
+builds-toward: []
 tags:
 - forecasting
 - prediction

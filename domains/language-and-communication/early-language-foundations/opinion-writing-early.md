@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: descriptive-writing-early
   type: soft
-builds-toward:
-- paragraph-writing-intro
+builds-toward: []
 tags:
 - writing
 - opinion

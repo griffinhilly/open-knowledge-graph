@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: scatterplots-and-correlation
   type: soft
+- id: unemployment-measurement
+  type: soft
 builds-toward: []
 tags:
 - Phillips-curve
