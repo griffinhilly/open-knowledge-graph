@@ -27,6 +27,11 @@ When chemical shift differences are small compared to coupling constant J, first
 ## How It's Best Learned
 Simulate and measure ABX or AA'BB' spectra; calculate full Hamiltonian eigenvalues and eigenvectors. Observe how spectral appearance transitions from first-order to second-order as shift and coupling parameters change.
 
+## Common Misconceptions
+- In an AB quartet, each chemical shift sits at the center of its doublet. (The true shifts lie closer together, nearer the taller inner lines. With the four lines ν₁ to ν₄ in order, Δν = √[(ν₁ − ν₄)(ν₂ − ν₃)].)
+- Second-order effects depend on the shift difference in ppm, so a stronger magnet cannot help. (What matters is Δν in Hz compared with J. Δν in Hz grows with field strength while J does not, so a higher-field spectrum is often closer to first order.)
+- Chemically equivalent protons are also magnetically equivalent, so they give simple first-order patterns. (In a para-disubstituted benzene, two equivalent protons couple differently to the same neighbor, ortho to one and para to the other. That is what produces the second-order AA'BB' pattern.)
+
 ## Questions
 
 ```yaml
@@ -45,10 +50,10 @@ Simulate and measure ABX or AA'BB' spectra; calculate full Hamiltonian eigenvalu
   options:
     - "The two doublets merge into a singlet as the signals approach each other in frequency"
     - "The coupling constant J decreases proportionally to Δν, preserving the equal-intensity doublet pattern"
-    - "The inner lines of each doublet grow at the expense of the outer lines (roofing), and the apparent line positions shift so that naive measurement of the doublet splitting no longer gives the true J value"
+    - "The inner lines of each doublet grow at the expense of the outer lines (roofing), and the line positions shift so that the true chemical shifts no longer lie at the doublet centers"
     - "Additional peaks appear due to long-range coupling pathways that become active at small Δν"
   answer: 2
-  explanation: "As Δν/J decreases, the system transitions from an AX pattern (first-order, equal-intensity doublets) toward an AB pattern (second-order). The key changes are: (1) roofing — inner lines gain intensity, outer lines lose it; (2) the peak positions shift inward from the true chemical shifts; (3) the spacing between the lines in each doublet no longer equals J directly (naive measurement overestimates J). This is why second-order spectra require simulation with the full spin Hamiltonian rather than simple first-order analysis: the chemical shifts and J values cannot be read directly from the spectrum."
+  explanation: "As Δν/J decreases, the system transitions from an AX pattern (first-order, equal-intensity doublets) toward an AB pattern (second-order). The key changes are: (1) roofing — inner lines gain intensity, outer lines lose it; (2) the peak positions shift inward from the true chemical shifts; (3) the spacing between the lines in each doublet still equals J, but the chemical shifts no longer sit at the doublet centers. This is why second-order spectra require simulation with the full spin Hamiltonian rather than simple first-order analysis: the chemical shifts cannot be read directly from the spectrum."
 
 - question: "Roofing in an NMR spectrum is not just a visual distortion — it can be used to identify which signals are mutually coupled."
   type: true-false

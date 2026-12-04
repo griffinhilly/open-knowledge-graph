@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Solid-phase extraction uses sorbent cartridges to isolate analytes from complex matrices through selective adsorption and elution. SPE is faster and generates less solvent waste than traditional liquid-liquid extraction for many applications.
 
+## How It's Best Learned
+Spike a known amount of analyte, then collect the load effluent, the wash and the eluate and analyze each one separately. If 100 ng is loaded and 5, 15 and 75 ng turn up in those fractions, recovery is 75%. The wash removed 15 ng and should be weakened, and the missing 5 ng may still be on the sorbent.
+
+## Common Misconceptions
+- A larger cartridge always gives better recovery. (More sorbent helps when capacity was the limit. It also needs more elution solvent, which dilutes the extract, and it can hold on to more interferences.)
+- Recovery near 100% means the extract is clean. (Recovery measures the analyte, not the cleanup. Co-extracted matrix can still suppress ionization in LC-MS, so matrix effects need a separate check.)
+- Sample pH does not matter on a reversed-phase cartridge. (Ionizable analytes are retained much better in their neutral form, so the sample is often adjusted to a pH where the analyte is uncharged before loading.)
+
 ## Questions
 
 ```yaml
@@ -27,11 +35,11 @@ Solid-phase extraction uses sorbent cartridges to isolate analytes from complex 
   type: multiple-choice
   options:
     - "The wash solvent was too strong and stripped the analytes prematurely"
-    - "The sorbent surface chemistry reset when it dried, destroying the binding sites needed for retention"
+    - "The bonded phase dewetted when it dried, so the sample could no longer reach the binding sites needed for retention"
     - "The elution step could not release analytes from a dry sorbent"
     - "Drying the sorbent is standard practice and was not the cause of poor recovery"
   answer: 1
-  explanation: "Allowing the sorbent to dry between conditioning and loading is the most common SPE failure in practice. Conditioning wets the sorbent and activates its binding sites; if the cartridge dries out, the surface chemistry resets and analytes pass through without being retained. This is why maintaining a continuous liquid layer through all steps (condition → load → wash → elute) without interruption is critical. Option D is wrong — keeping the sorbent wet is an explicit requirement, not optional."
+  explanation: "Allowing the sorbent to dry between conditioning and loading is the most common SPE failure in practice. Conditioning wets the sorbent and activates its binding sites; if a silica-based cartridge dries out, the bonded phase dewets and analytes pass through without being retained (water-wettable polymeric sorbents are designed to tolerate drying). This is why maintaining a continuous liquid layer through all steps (condition → load → wash → elute) without interruption is critical. Option D is wrong — keeping the sorbent wet is an explicit requirement, not optional."
 
 - question: "During the wash step of a reversed-phase SPE method for a moderately polar drug compound, which solvent choice is most appropriate?"
   type: multiple-choice
@@ -63,7 +71,7 @@ Solid-phase extraction uses sorbent cartridges to isolate analytes from complex 
 
 You already understand the theory of solid-phase extraction — how analytes selectively adsorb onto a sorbent and are eluted with an appropriate solvent. Putting SPE into practice means mastering the four-step workflow and learning to troubleshoot when real-world samples behave differently from textbook examples. The four steps are **conditioning**, **loading**, **washing**, and **elution**, and each one has specific failure modes that you need to anticipate.
 
-**Conditioning** prepares the sorbent by wetting it with solvent (typically methanol for reversed-phase cartridges) followed by a buffer or water that matches your sample matrix. If the sorbent dries out between conditioning and loading, the surface chemistry resets and retention drops dramatically — this is the single most common SPE failure in practice. Think of conditioning as activating the sorbent's binding sites; skipping it is like trying to stick a Post-it note to a dusty wall.
+**Conditioning** prepares the sorbent by wetting it with solvent (typically methanol for reversed-phase cartridges) followed by a buffer or water that matches your sample matrix. If a silica-based sorbent dries out between conditioning and loading, the bonded phase dewets and retention drops dramatically — this is the single most common SPE failure in practice. Think of conditioning as activating the sorbent's binding sites; skipping it is like trying to stick a Post-it note to a dusty wall.
 
 During **loading**, your sample passes through the cartridge and analytes adsorb while most of the matrix flows through. Flow rate matters: too fast and analytes don't have time to interact with the sorbent, leading to breakthrough. A good rule of thumb is 1–2 mL per minute for a standard 3 mL cartridge. After loading, the **wash** step removes loosely bound interferences using a solvent that is strong enough to displace contaminants but too weak to strip your analytes. Choosing the right wash solvent requires understanding your analyte's affinity for the sorbent relative to the interferences — this is where your knowledge of polarity and intermolecular interactions pays off.
 

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Analytical method optimization systematically adjusts instrumental and chemical parameters to maximize sensitivity, selectivity, and resolution while minimizing analysis time and cost. Approaches range from one-factor-at-a-time to factorial and response surface designs.
 
+## How It's Best Learned
+Work a two-factor example on paper. Take resolution values of 1.2 (low pH, low T), 1.4 (high pH, low T), 1.9 (low pH, high T) and 1.3 (high pH, high T). Starting at low T, OFAT picks high pH, finds that raising T then lowers resolution, and stops at 1.4. The full 2² design finds 1.9 and shows a pH × temperature interaction effect of −0.4.
+
+## Common Misconceptions
+- Optimizing one response, such as resolution, gives the best method. (Resolution, run time and sensitivity often conflict. Analysts combine them with explicit trade-off rules or desirability functions.)
+- The optimum a response surface model predicts can be trusted anywhere. (The fitted polynomial is reliable only inside the region tested. An optimum predicted at or past the edge needs confirmation runs.)
+- A fractional factorial gives the same information as a full factorial in fewer runs. (The saving comes from aliasing, so some effects cannot be told apart from certain interactions. That suits screening but not detailed mapping of interactions.)
+
 ## Questions
 
 ```yaml

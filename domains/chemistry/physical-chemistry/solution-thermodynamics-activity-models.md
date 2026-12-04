@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Real solutions deviate from Raoult's law due to molecular interactions; activity coefficients γᵢ correct chemical potentials and equilibrium constants. Models like Regular Solution theory (symmetric) and NRTL/UNIQUAC (asymmetric, molecular-scale) predict γ from intermolecular forces, without quantum calculation. Accurate γ values are essential for phase equilibrium calculations, solubility predictions, and industrial separation processes.
 
+## How It's Best Learned
+Work the simplest model by hand: with G^E/RT = A x₁x₂, ln γ₁ = A x₂² and ln γ₂ = A x₁². Take A = 1, tabulate γ₁ and γ₂ across composition, and check the limits (γ₁ → 1 as x₁ → 1, γ₁ → e as x₁ → 0). Compute P_i = x_iγ_iP_i* and plot against the Raoult lines to see positive deviation. Then repeat with A = −1.
+
+## Common Misconceptions
+- An activity coefficient is a fixed property of a substance. (γᵢ depends on composition, temperature, the other component and the chosen reference state. The same solute can be close to ideal in one solvent and far from it in another.)
+- γᵢ approaches 1 as component i becomes very dilute. (With the Raoult reference state, γᵢ → 1 as xᵢ → 1. At infinite dilution γᵢ tends to a limiting value that can be far from 1, which is why a Henry's-law reference state is used for dilute solutes.)
+- Regular solution theory allows for molecules clustering with preferred neighbors. (It assumes random mixing and zero excess entropy, so all non-ideality comes from enthalpy. NRTL and UNIQUAC were built to model non-random local compositions.)
+- Any positive deviation from Raoult's law produces an azeotrope. (An azeotrope forms only when the deviation is large compared with the gap between the pure-component vapor pressures. Many non-ideal mixtures have none.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +43,7 @@ Real solutions deviate from Raoult's law due to molecular interactions; activity
   options:
     - "The student is correct — positive deviation means lower vapor pressure than ideal"
     - "Positive deviation means higher vapor pressure than Raoult's law predicts, because unlike interactions are weaker than like interactions, so molecules escape solution more easily"
-    - "Positive deviation means the Gini coefficients of the activity are greater than 1, which lowers vapor pressure"
+    - "Positive deviation means the activity coefficients are greater than 1, which lowers vapor pressure"
     - "Positive deviation occurs only when the mixture forms azeotropes, not due to interaction differences"
   answer: 1
   explanation: "Positive deviation means vapor pressures are *higher* than Raoult's law predicts, corresponding to γᵢ > 1. This occurs when the unlike molecule interactions (benzene-ethanol) are weaker than the like interactions (benzene-benzene, ethanol-ethanol). Molecules in this mixture 'prefer their own kind' and escape solution more readily than in an ideal mixture, raising the vapor pressure above the Raoult prediction. The student reversed the direction: a higher activity coefficient means the component acts as if it is more concentrated — it wants to escape."
@@ -54,7 +63,7 @@ Real solutions deviate from Raoult's law due to molecular interactions; activity
   answer: false
   explanation: "γᵢ < 1 corresponds to *negative* deviation from Raoult's law, meaning the component's vapor pressure is *lower* than the Raoult prediction. When γᵢ < 1, the component is stabilized in solution — unlike interactions are stronger than like interactions, so molecules are less inclined to escape. The chloroform-acetone system is the classic example: a weak hydrogen bond forms between components, stabilizing each in the mixture and reducing vapor pressure below the ideal value."
 
-- question: "Activity coefficients approach 1 as a solution becomes more dilute in a given component, reflecting ideal (Raoult's law) behavior at infinite dilution for the solvent."
+- question: "The solvent's activity coefficient approaches 1 as the solution becomes more dilute in the solute, reflecting ideal (Raoult's law) behavior for the solvent at infinite dilution of the solute."
   type: true-false
   answer: true
   explanation: "By definition, Raoult's law holds for the solvent in the limit of high concentration (the solvent approaches its pure state). As a component's mole fraction approaches 1, its local environment consists mainly of like molecules, the unlike interactions become negligible, and γᵢ → 1. This is the Raoult's law limit. At the other extreme (infinite dilution), a component surrounded entirely by unlike molecules may have γᵢ very different from 1, described by Henry's law. Activity coefficient models must correctly capture both limits."

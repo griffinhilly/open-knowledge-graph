@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Mass spectrometry ionizes molecules and measures mass-to-charge ratios of resulting fragments. Fragmentation patterns reflect molecular structure and bonding through preferential cleavage at weak bonds. The molecular ion peak (M⁺) provides molecular weight; fragment peaks reveal functional groups and connectivity. Understanding fragmentation mechanisms allows prediction of MS patterns and vice versa—structure determination from spectra.
 
+## How It's Best Learned
+Predict a spectrum before you read one. Take 2-pentanone (M = 86): predict its two alpha-cleavage acylium ions (m/z 43 and 71) and its McLafferty ion (m/z 58), then check them against a library EI spectrum. While assigning peaks, keep a table of common neutral losses (15, 18, 28, 29, 31, 45) and work from the gaps between peaks.
+
+## Common Misconceptions
+- The tallest peak is the molecular ion. (The base peak is the most abundant ion, which is often a stable fragment. For some compounds, such as many tertiary alcohols, M⁺• is weak or missing in EI spectra.)
+- The neutral pieces lost in fragmentation also appear as peaks. (Only ions reach the detector. Neutral losses are inferred from the mass gaps between ion peaks.)
+- Every fragment is a piece cut straight from the drawn structure. (Rearrangements such as the McLafferty transfer a hydrogen within the ion during fragmentation, so some ions have no matching piece in the original connectivity.)
+- Which fragments are abundant depends only on which bond is weakest. (Product stability matters too. Cleavages that give a resonance-stabilized cation, such as an acylium ion, tend to dominate.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Mass spectrometry ionizes molecules and measures mass-to-charge ratios of result
     - "2-pentanone (methyl propyl ketone), which has a propyl chain providing a gamma hydrogen"
     - "An aromatic ketone where the phenyl ring is directly attached to the carbonyl"
   answer: 2
-  explanation: "The McLafferty rearrangement requires three structural elements: a carbonyl (or C=C), a gamma hydrogen (on the carbon three bonds from the carbonyl oxygen), and a beta bond that can cleave. It proceeds through a six-membered cyclic transition state. Acetone has no gamma carbon (only alpha carbons), so it cannot rearrange. 2-Pentanone has a propyl chain: the propyl group's terminal CH₃ provides gamma hydrogens, enabling the rearrangement. The aromatic ring in option D is rigid and cannot adopt the required geometry."
+  explanation: "The McLafferty rearrangement requires three structural elements: a carbonyl (or C=C), a gamma hydrogen (on the carbon three bonds from the carbonyl carbon), and a beta bond that can cleave. It proceeds through a six-membered cyclic transition state. Acetone has no gamma carbon (only alpha carbons), so it cannot rearrange. 2-Pentanone has a propyl chain: the propyl group's terminal CH₃ provides gamma hydrogens, enabling the rearrangement. The ring in option D cannot supply a gamma hydrogen, so an aryl ketone rearranges only if its other side carries a chain with one (butyrophenone does; acetophenone does not)."
 
 - question: "The most abundant ion in a mass spectrum (the base peak) is typically the molecular ion."
   type: true-false
@@ -67,7 +76,7 @@ From your earlier study of mass spectrometry, you know the basic workflow: molec
 
 **Fragmentation** occurs because the molecular ion has excess internal energy from the ionization process. This energy redistributes through the molecule's vibrational modes, and bonds break at the weakest points. The resulting fragment ions are detected (neutral fragments are not), and their m/z values tell you the masses of the pieces. The key analytical tool is the **mass difference**: if you see the molecular ion at m/z 120 and a prominent fragment at m/z 105, the difference of 15 mass units corresponds to loss of a CH₃ group. Common neutral losses are diagnostic: loss of 18 = H₂O (alcohols, carboxylic acids), loss of 28 = CO (carbonyls, phenols) or C₂H₄ (ethyl groups), loss of 31 = OCH₃ (methyl esters), loss of 45 = OC₂H₅ (ethyl esters).
 
-The fragmentation of a molecule follows predictable rules rooted in thermodynamic stability and radical cation chemistry. **Alpha-cleavage** (cleavage of the bond adjacent to the radical cation site) is the most common mechanism — it produces a resonance-stabilized cation. For example, ketones fragment by alpha-cleavage on either side of the carbonyl, producing acylium ions (RC≡O⁺, which appear as strong peaks). **McLafferty rearrangement** is a six-membered transition state process where a gamma hydrogen transfers to the radical cation site with simultaneous beta-cleavage, producing a neutral alkene and a radical cation fragment. This rearrangement is diagnostic for carbonyl compounds with a gamma hydrogen and produces characteristic even-mass fragments from odd-mass molecular ions.
+The fragmentation of a molecule follows predictable rules rooted in thermodynamic stability and radical cation chemistry. **Alpha-cleavage** (cleavage of the bond adjacent to the radical cation site) is the most common mechanism — it produces a resonance-stabilized cation. For example, ketones fragment by alpha-cleavage on either side of the carbonyl, producing acylium ions (RC≡O⁺, which appear as strong peaks). **McLafferty rearrangement** is a six-membered transition state process where a gamma hydrogen transfers to the radical cation site with simultaneous beta-cleavage, producing a neutral alkene and a radical cation fragment. This rearrangement is diagnostic for carbonyl compounds with a gamma hydrogen and produces characteristic even-mass fragments from the even-mass molecular ions of nitrogen-free compounds.
 
 The **nitrogen rule** is a powerful shortcut: molecules with an even number of nitrogen atoms (including zero) have even molecular weights, while those with an odd number have odd molecular weights. This applies to molecular ions and can help you decide whether a fragment has retained or lost a nitrogen atom. Similarly, the **isotope pattern** at the molecular ion reveals elements like chlorine (M and M+2 in roughly 3:1 ratio) and bromine (M and M+2 in roughly 1:1 ratio).
 

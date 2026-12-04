@@ -21,7 +21,15 @@ status: validated
 # Nuclear Magnetic Resonance: Quantitative Analysis
 
 ## Core Idea
-Quantitative NMR (qNMR) determines analyte concentration from NMR peak integrals using internal or external standards. ¹H and ¹³C NMR provide structural information simultaneous with quantitation, making qNMR powerful for organic compound analysis and purity determination without requiring matrix-specific calibration or expensive instrumentation.
+Quantitative NMR (qNMR) determines analyte concentration from NMR peak integrals using internal or external standards. ¹H and ¹³C NMR provide structural information simultaneous with quantitation, making qNMR powerful for organic compound analysis and purity determination without requiring matrix-specific calibration.
+
+## How It's Best Learned
+Work one purity calculation by hand. Take 10.0 mg of a pure standard (M = 100 g/mol) whose 2H signal integrates to 1.00, and 20.0 mg of analyte (M = 200 g/mol) whose 1H signal integrates to 0.48. Per proton, the analyte signal is 0.96 times the standard's, so the analyte is 0.96 × 0.100 mmol = 0.096 mmol, or 19.2 mg and 96% purity. Then measure T₁ before choosing the relaxation delay.
+
+## Common Misconceptions
+- Any compound with a known structure can serve as the qNMR standard. (The standard needs certified purity, a signal clear of the analyte's, stability in the solvent and no reaction with the sample. Its weighed mass enters the result directly, so a weighing error carries straight through.)
+- The integration range only needs to cover the main peak. (A ¹H signal from a proton on carbon has small ¹³C satellite peaks on either side, together about 1% of its area. Analyte and standard ranges must treat the satellites the same way.)
+- A routine ¹³C spectrum can be integrated like a ¹H spectrum. (Standard proton decoupling gives uneven nuclear Overhauser enhancement, and many carbons relax slowly. Quantitative ¹³C needs inverse-gated decoupling and long delays.)
 
 ## Questions
 

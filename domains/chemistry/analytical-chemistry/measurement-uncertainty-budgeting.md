@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 Uncertainty budgeting systematically identifies, categorizes, and quantifies all significant sources of measurement uncertainty including calibration uncertainty, repeatability, matrix effects, sampling variation, gravimetric measurement errors, and detector response variations. Following ISO GUM (Guide to the Expression of Uncertainty in Measurement) framework, combined uncertainty budgets determine absolute and relative uncertainty of final analytical results, enabling defensible reporting with appropriate significant figures and uncertainty intervals suitable for regulatory and contractual applications.
 
+## How It's Best Learned
+Build a budget by hand for one simple result, with each source in a table row as a relative standard uncertainty. With contributions of 0.3%, 0.4% and 1.2%, the combined value is √(0.09 + 0.16 + 1.44) = 1.3%. Delete the 0.3% row and recompute: the total only drops to about 1.26%. That shows why effort belongs on the largest term.
+
+## Common Misconceptions
+- A tolerance from a certificate, such as ±0.04 mL, can be entered directly as a standard uncertainty. (A Type B limit is first converted to a standard uncertainty, for example by dividing by √3 for a rectangular distribution, or by the coverage factor the certificate states.)
+- Relative and absolute uncertainties can go into the same root-sum-of-squares. (Combine relative uncertainties for products and quotients and absolute uncertainties for sums and differences. Mixing units in one sum gives a meaningless number.)
+- The standard deviation of replicate injections is the uncertainty of the result. (Replicate injections capture only part of the random variation. Calibration, standard purity, glassware and sample preparation add further components.)
+- Every pair of sources can be combined as if independent. (Root-sum-of-squares assumes independence. When two inputs share a cause, such as two dilutions made with the same pipette, a covariance term is needed.)
+
 ## Questions
 
 ```yaml

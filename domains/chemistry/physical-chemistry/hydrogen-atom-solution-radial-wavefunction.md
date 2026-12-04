@@ -29,6 +29,12 @@ The hydrogen atom Schrödinger equation separates into radial and angular parts;
 ## How It's Best Learned
 Solve the radial Schrödinger equation explicitly for hydrogen; plot radial probability density for 1s, 2s, and 2p orbitals to visualize nodes and shells. Compare with angular parts to understand complete orbital shapes.
 
+## Common Misconceptions
+- The radial wavefunction R(r) and the radial probability P(r) peak at the same distance. (P(r) = r²|R(r)|² includes the shell-volume factor r². For 1s, R(r) is largest at the nucleus, while P(r) peaks at a₀.)
+- An orbital with higher l at the same n has more radial nodes because its shape is more complex. (Radial nodes number n − l − 1, so raising l removes radial nodes. The total of radial plus angular nodes stays at n − 1.)
+- A 2s electron is trapped in either the inner lobe or the outer lobe, since it cannot cross the radial node. (The 2s state is one wavefunction that spans both lobes. The node is a surface where the probability density is zero, not a wall the electron must pass through.)
+- In hydrogen, 2s lies below 2p because 2s penetrates closer to the nucleus. (In the nonrelativistic hydrogen atom, energy depends only on n, so 2s and 2p are degenerate. Penetration lowers 2s only in many-electron atoms, where inner electrons shield the outer ones.)
+
 ## Questions
 
 ```yaml

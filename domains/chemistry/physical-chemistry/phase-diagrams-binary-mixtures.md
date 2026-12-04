@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Binary phase diagrams (T-x, P-x) map equilibrium regions (vapor, liquid, solid) and show key features: eutectic points (lowest-melting mixtures), peritectic points, azeotropes (same liquid and vapor composition), and immiscibility regions. These are derived from Gibbs-Duhem relations and activity models. Understanding phase diagrams is essential for distillation, crystallization, and alloy design.
 
+## How It's Best Learned
+Use a near-ideal T-x diagram, such as benzene–toluene, and pick a feed composition and a temperature inside the two-phase region. Draw the tie line, read off the liquid and vapor compositions, and use the lever rule to get how much of each phase is present. Then step through two or three equilibrium stages to watch the vapor enrich, and repeat on a diagram with an azeotrope to see where enrichment stops.
+
+## Common Misconceptions
+- Fractional distillation can separate any binary mixture into its pure components. (When an azeotrope exists, distillation approaches it instead. With a minimum-boiling azeotrope, the distillate tends toward the azeotrope and only the component present in excess of the azeotropic composition can be recovered pure.)
+- At a point inside a two-phase region, each phase has the overall composition of the system. (The ends of the tie line give the compositions of the coexisting phases. The overall composition lies between them, and the lever rule gives how much of each phase is present.)
+- A eutectic solid is a compound with a fixed formula. (It is an intimate mixture of two separate solid phases. It melts sharply at one temperature, which is why it can look like a pure substance.)
+- An azeotrope keeps the same composition at every pressure. (Azeotropic composition and temperature shift with pressure, and pressure-swing distillation exploits that shift.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ Binary phase diagrams (T-x, P-x) map equilibrium regions (vapor, liquid, solid) 
     - "The two components have identical vapor pressures at all compositions"
     - "The mixture violates Raoult's Law by having a higher mole fraction in the vapor than in the liquid"
   answer: 1
-  explanation: "A maximum-boiling azeotrope arises from negative deviations from Raoult's Law: A–B interactions are stronger than A–A and B–B interactions. This reduces the escaping tendency (vapor pressure) of both components below the ideal Raoult's Law prediction, lowering the total vapor pressure and raising the boiling point. The ethanol–water system and HCl–water system are examples. Contrast this with a minimum-boiling azeotrope (e.g., ethanol–hexane), where A–B interactions are weaker, vapor pressure is elevated, and boiling point is depressed."
+  explanation: "A maximum-boiling azeotrope arises from negative deviations from Raoult's Law: A–B interactions are stronger than A–A and B–B interactions. This reduces the escaping tendency (vapor pressure) of both components below the ideal Raoult's Law prediction, lowering the total vapor pressure and raising the boiling point. The HCl–water system is an example. Contrast this with a minimum-boiling azeotrope (e.g., ethanol–water or ethanol–hexane), where A–B interactions are weaker, vapor pressure is elevated, and boiling point is depressed."
 
 - question: "An azeotropic mixture can be separated into its pure components by standard fractional distillation."
   type: true-false
@@ -43,7 +52,7 @@ Binary phase diagrams (T-x, P-x) map equilibrium regions (vapor, liquid, solid) 
 - question: "What is the eutectic point in a binary solid-liquid phase diagram, and why is it useful in materials processing?"
   type: short-answer
   answer: "The eutectic point is the unique composition and temperature at which a binary mixture has the lowest possible melting point — at this point, two solid phases are in equilibrium with the liquid simultaneously. Below the eutectic temperature, the entire system is solid; above it, a liquid phase exists. The eutectic mixture melts and solidifies sharply (like a pure compound) rather than over a range, and at a lower temperature than either pure component."
-  explanation: "This is useful in materials processing because eutectic compositions can be melted and cast at lower temperatures (saving energy), solidify with a fine microstructure (rapid simultaneous solidification of both phases), and can be designed with specific melting temperatures. Classic applications include lead-tin solder (eutectic at 183°C), aluminum-silicon casting alloys, and pharmaceutical co-crystals designed for precise dissolution behavior."
+  explanation: "This is useful in materials processing because eutectic compositions can be melted and cast at lower temperatures (saving energy), solidify with a fine microstructure (rapid simultaneous solidification of both phases), and can be designed with specific melting temperatures. Classic applications include lead-tin solder (eutectic at 183°C), aluminum-silicon casting alloys, and pharmaceutical eutectic mixtures designed for precise dissolution behavior."
 ```
 
 ## Explainer

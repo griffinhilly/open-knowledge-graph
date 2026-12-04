@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Multiplex analytical methods simultaneously quantify multiple analytes (10 to 100+) in a single analysis using tandem mass spectrometry, immunoassay arrays, or chromatographic separation with multi-wavelength detection. Multianalyte panels dramatically reduce analysis time and required sample volume per analyte compared to individual methods; challenges include ensuring selectivity and accuracy for all analytes, managing potential cross-talk interference, correcting for matrix suppression effects affecting each analyte differently, and maintaining adequate dynamic range.
 
+## How It's Best Learned
+Score a small panel of six analytes with different acid-base character under two candidate conditions, such as pH 3 and pH 9. Pick the condition where the worst analyte is still acceptable. Then work out dwell time: with a 0.5 s cycle, 200 transitions monitored together get 2.5 ms each, while scheduled windows with 20 active at once give 25 ms each.
+
+## Common Misconceptions
+- Once every analyte has its own MRM transition, chromatography no longer matters. (Isomers such as morphine and hydromorphone can share transitions and must be separated in time. Co-eluting matrix also still suppresses ionization.)
+- Validating the panel as a whole covers each analyte in it. (Acceptance criteria apply analyte by analyte. A panel can pass overall while some analytes fail and must be reported as qualitative or dropped.)
+- Adding one more analyte to a running panel costs nothing. (Each added transition takes dwell time from the others and can add interference, so detection limits for existing analytes can get worse.)
+- Each antibody in a multiplex immunoassay responds only to its intended target. (Cross-reactivity with structurally similar compounds is common, so positive screens are usually confirmed by a more specific method such as LC-MS/MS.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Multiplex analytical methods simultaneously quantify multiple analytes (10 to 10
   answer: true
   explanation: "True. The instrument's duty cycle is a finite resource — the more transitions monitored simultaneously, the less dwell time per transition, which reduces signal-to-noise and sensitivity. By scheduling transitions into retention time windows, the instrument spends its dwell time only on transitions relevant to the compounds expected to be present at that moment in the run. This is essential for large panels (100+ analytes) where monitoring all transitions simultaneously would make many analytes undetectable."
 
-- question: "Because most analytes in a multianalyte panel share the same chromatographic and ionization conditions, a well-designed panel achieves fully quantitative accuracy for most analyte on the panel."
+- question: "Because most analytes in a multianalyte panel share the same chromatographic and ionization conditions, a well-designed panel achieves fully quantitative accuracy for every analyte on the panel."
   type: true-false
   answer: false
   explanation: "False. The compromise conditions required to cover all analytes mean that some analytes inevitably perform less well than others. Reporting frameworks for multianalyte panels often distinguish between fully quantitative analytes (with validated accuracy at every concentration level) and semi-quantitative or qualitative screen results (presence/absence above a cutoff). No single set of conditions can be optimal for every analyte across a large panel."

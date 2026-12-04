@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Osmotic pressure Π = MRT is the pressure that must be applied to prevent solvent flow into a solution across a semipermeable membrane. Osmotic pressure is a colligative property depending only on solute concentration, not its identity. The van't Hoff equation reveals that osmotic pressure arises because dissolved solute particles disrupt solvent organization, reducing solvent activity. Osmotic pressure is important in cells, desalination, and biochemistry.
 
+## How It's Best Learned
+Draw a U-tube with a membrane at the bottom and mark the extra height on the solution side that Π balances. Then work one number with units: 0.100 M glucose at 298 K gives Π = (0.100)(0.08206)(298) ≈ 2.45 atm, roughly a 25 m column of water. Finally, run it backward: from a measured Π for a dilute protein solution, solve for molarity and then molar mass.
+
+## Common Misconceptions
+- Osmotic pressure pushes solute through the membrane. (The solute cannot cross. Solvent flows into the solution, and Π is the pressure applied to the solution side that stops this flow.)
+- Equal molarity gives equal osmotic pressure for any solute. (Electrolytes dissociate, so Π = iMRT. A 0.1 M NaCl solution gives nearly twice the Π of 0.1 M glucose, a little less because of ion interactions.)
+- Water moves toward the solution because the solute attracts it. (Solvent flows because its chemical potential, or activity, is lower in the solution. In dilute solutions this depends on how many solute particles are present, not on how strongly they attract water.)
+- Π = MRT holds at any concentration. (It is a dilute-solution limit. Concentrated solutions need activity corrections, which is why protein molar masses come from extrapolating Π/c to zero concentration.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +57,7 @@ Osmotic pressure Π = MRT is the pressure that must be applied to prevent solven
 - question: "Osmotic pressure is the most sensitive colligative property for determining the molar mass of a large protein such as hemoglobin, even at very low concentrations."
   type: true-false
   answer: true
-  explanation: "Even a dilute 1 g/L solution of a protein with molar mass ~64,000 g/mol has a molarity of about 1.5 × 10⁻⁵ M. This produces a boiling point elevation of only ~0.00003°C — unmeasurable — but an osmotic pressure of about 0.4 mmHg, which is detectable with an osmometer. Osmotic pressure scales with MRT, and M does not depend on the molar mass of the solute."
+  explanation: "Even a dilute 1 g/L solution of a protein with molar mass ~64,000 g/mol has a molarity of about 1.5 × 10⁻⁵ M. This produces a boiling point elevation of only ~0.000008°C — unmeasurable — but an osmotic pressure of about 0.3 mmHg, which is detectable with an osmometer. Osmotic pressure scales with MRT."
 
 - question: "Adding the same mass (in grams) of glucose and NaCl to separate equal volumes of water produces solutions with equal osmotic pressures, since the same amount of solute was added."
   type: true-false

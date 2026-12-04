@@ -1,0 +1,104 @@
+domains/chemistry/analytical-chemistry/infrared-spectroscopy-quantitative-analysis.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/infrared-spectroscopy-quantitative-analysis.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/ion-chromatography-analysis.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/ion-chromatography-analysis.md	mis	8	1	fixed	bullet 1 said cations need a column "with its own eluent and suppressor"; non-suppressed cation IC is common, so suppressor made "often"; "two channels in parallel" softened to "usually"
+domains/chemistry/analytical-chemistry/ion-chromatography-analysis.md	old:ex	1	1	fixed	"monovalent ions with smaller hydrated radii elute before divalent ions" implied small hydrated radius means early elution (within a charge class it means stronger retention) and stated monovalent-first as universal (iodide, thiocyanate, perchlorate can elute after sulfate); clause removed and "generally" added
+domains/chemistry/analytical-chemistry/iso-iec-17025-laboratory-accreditation.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/iso-iec-17025-laboratory-accreditation.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/iso-iec-17025-laboratory-accreditation.md	old:q:3	1	1	fixed	key true for "every measurement result be accompanied by an estimate of MU" overstates 17025:2017 (7.6 requires evaluation; 7.8.3.1 requires MU on test reports only where relevant; 7.8.4.1 always on calibration certificates); stem now "evaluate", explanation states when reporting is required
+domains/chemistry/analytical-chemistry/iso-iec-17025-laboratory-accreditation.md	old:ex	3	3	fixed	"two pillars" and "corrective and preventive actions" describe the 2005 edition (2017 uses clauses 4-8 and risk-based actions); "every instrument must be calibrated" (6.4.6 covers equipment affecting validity or traceability); "every result must be accompanied" by MU (same as q3)
+domains/chemistry/analytical-chemistry/iso-iec-17025-laboratory-accreditation.md	old:core	1	0	noted	"metrologically traceable to SI units": 17025 6.5.3 allows traceability to CRMs or reference methods where SI traceability is not technically possible. Not edited.
+domains/chemistry/analytical-chemistry/kinetic-methods-analytical-chemistry.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/kinetic-methods-analytical-chemistry.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/liquid-chromatography-method-development.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/liquid-chromatography-method-development.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/liquid-chromatography-method-development.md	old:q:0:explanation	2	2	fixed	"below 5.5 (fully neutral) or above 9.5 (fully ionized)" assumes an acid (reversed for a base); pH 9.5 is outside conventional silica range, conflicting with the new misconception; labels removed and high-pH column caveat added
+domains/chemistry/analytical-chemistry/liquid-chromatography-method-development.md	old:q:4:explanation	1	1	fixed	"at pH = pKa ± 2 the compound is >99% in one state": exactly 2 units gives 99.0%; now "about 99%"
+domains/chemistry/analytical-chemistry/liquid-chromatography-method-development.md	old:q:2:explanation	1	0	noted	"Skipping robustness testing is the most common reason QC methods fail after transfer" is unsupported. Not edited.
+domains/chemistry/analytical-chemistry/measurement-uncertainty-budgeting.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/measurement-uncertainty-budgeting.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/measurement-uncertainty-budgeting.md	old:q:4:explanation	1	0	noted	"typically 80-90% of combined uncertainty comes from one or two sources" is an unsourced figure. Not edited.
+domains/chemistry/analytical-chemistry/metals-alloy-analysis-methods.md	how	2	0	ok
+domains/chemistry/analytical-chemistry/metals-alloy-analysis-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/metals-alloy-analysis-methods.md	old:ex	1	1	fixed	typo "alkalite flux" -> "alkaline flux"
+domains/chemistry/analytical-chemistry/metals-alloy-analysis-methods.md	old:q:1	2	2	fixed	explanation said "Increasing acid aggressiveness will not dissolve refractory materials"; titanium alloys dissolve routinely in HF-containing mixtures; stem "the standard next step" -> "a standard next step" (HF is not offered), explanation now names HF as the other route
+domains/chemistry/analytical-chemistry/metals-alloy-analysis-methods.md	old:q:1	1	0	noted	lithium metaborate fusion is mainly for oxides; fusing a metal directly can attack platinum crucibles. Q1/q2/Explainer treat XRF as screening only, though lab WDXRF and spark OES are routine for alloy production control. Not edited.
+domains/chemistry/analytical-chemistry/method-robustness-stability-assessment.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/method-robustness-stability-assessment.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/method-robustness-stability-assessment.md	old:q:2:explanation	1	1	fixed	"Accreditation standards like ISO/IEC 17025 require that system suitability criteria be justified": system suitability is a pharmacopeial/ICH term; now cites ICH Q2's link from robustness evaluation to system suitability parameters
+domains/chemistry/analytical-chemistry/method-robustness-stability-assessment.md	old:ex	1	1	fixed	"accreditation bodies like ISO/IEC 17025": 17025 is a standard, not a body
+domains/chemistry/analytical-chemistry/method-validation-and-acceptance-criteria.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/method-validation-and-acceptance-criteria.md	old:ex	1	1	fixed	"correlation coefficient (r²)": r² is the coefficient of determination; 0.999 figure tied to pharmaceutical assays to match q0's "no universal r² requirement"
+domains/chemistry/analytical-chemistry/method-validation-and-acceptance-criteria.md	old:q:2:explanation	1	1	fixed	"ICH Q2 pharmaceutical assay methods typically require 98–102%": ICH Q2 sets no numeric acceptance criteria; ICH attribution removed
+domains/chemistry/analytical-chemistry/method-validation-and-acceptance-criteria.md	old:q:3	1	0	noted	explanation places robustness inside the validation study; ICH Q2 places robustness evaluation in development, and method-robustness-stability-assessment frames it as testing "a validated method". The two files should be reconciled. Existing How is thin and generic. Not edited.
+domains/chemistry/analytical-chemistry/molecular-spectroscopy-structure-determination.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/molecular-spectroscopy-structure-determination.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/multianalyte-panel-determination.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/multianalyte-panel-determination.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/multianalyte-panel-determination.md	old:q:3	1	1	fixed	stem "fully quantitative accuracy for most analyte on the panel" (key false) contradicted its own explanation and was ungrammatical; restored to "every analyte"
+domains/chemistry/analytical-chemistry/multivariate-calibration-pls-pcr.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/multivariate-calibration-pls-pcr.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/multivariate-calibration-pls-pcr.md	old:ex	1	1	fixed	"PLS ignores spectral variation that is unrelated to the analyte": PLS gives it lower priority, but its components still carry interferent variance (needed to correct for interferents, as the new misconception says)
+domains/chemistry/analytical-chemistry/multivariate-calibration-pls-pcr.md	old:q:0:explanation	1	1	fixed	"ignores albumin variation" -> "gives lower priority to albumin variation"
+domains/chemistry/analytical-chemistry/nuclear-magnetic-resonance-quantitative.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/nuclear-magnetic-resonance-quantitative.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/nuclear-magnetic-resonance-quantitative.md	old:core	1	1	fixed	"without requiring ... expensive instrumentation": NMR spectrometers are among the costliest lab instruments; clause removed
+domains/chemistry/analytical-chemistry/nuclear-magnetic-resonance-quantitative.md	old:q:0	1	0	noted	DMSO as the reference standard is unusual (hygroscopic, not a common certified qNMR standard; dimethyl sulfone is). Point of the item still holds. Not edited.
+domains/chemistry/analytical-chemistry/optimization-of-analytical-method-parameters.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/optimization-of-analytical-method-parameters.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/outlier-detection-statistical-methods.md	how	5	0	ok
+domains/chemistry/analytical-chemistry/outlier-detection-statistical-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/outlier-detection-statistical-methods.md	old:q:3:explanation	1	1	fixed	"Regulatory authorities (GLP, FDA, ISO 17025) require": GLP and ISO 17025 are not authorities; now "Regulators and quality standards ... expect"
+domains/chemistry/analytical-chemistry/outlier-detection-statistical-methods.md	old:q:2	1	0	noted	q2 explanation and Explainer treat a passed outlier test as grounds to exclude a result; FDA's OOS guidance says outlier tests should not be used to invalidate chemical assay results in GMP testing. Not edited.
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	old:ex	3	3	fixed	ICH Q3A(R2) at ≤2 g/day: identification 0.10% or 1.0 mg/day and qualification 0.15% or 1.0 mg/day, whichever lower, so at 2 g/day both are 0.05% (text said 0.10%/0.15% at 2 g/day; now "up to 2 g/day" with the mg caps); "tighten for lower-dose drugs" reversed to higher-dose; "workaround method" -> "workhorse method"
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	old:q:1	2	2	fixed	stem gave the Q3A reporting threshold as 0.10% (it is 0.05% at ≤2 g/day; 0.10% is identification) and applied Q3A to a tablet; now a drug substance at 500 mg/day with the impurity at 0.04% (option B updated)
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	old:q:1	1	0	noted	nitrosamines are an ICH M7 "cohort of concern" excluded from the 1.5 µg/day TTC and get compound-specific limits (lower); option A's "≤1.5 µg/day" still holds. Not edited.
+domains/chemistry/analytical-chemistry/pharmaceutical-impurity-related-substances.md	old:q:4:answer	1	1	fixed	"Lower-dose drugs have tighter percentage thresholds" is backwards (its own 2 g vs 5 mg example implies higher-dose); now "Higher-dose"
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	old:ex	3	3	fixed	Q3A thresholds "at 2 g/day" wrong as in the impurity file (now "up to 2 g/day" with mg caps, drug substance); acetaminophen "475-525 mg (95-105%)" not verified against USP (believed 90.0-110.0%), numbers removed and point kept; "use that method exactly" ignored USP <621> allowed adjustments
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	old:q:0	2	2	fixed	at 1 g/day Q3A qualification threshold is min(0.15%, 1.0 mg/day = 0.10%) = 0.10%, so 0.12% needs qualification and key B was wrong; also Q3A applies to drug substances, not "a drug product"; stem now a drug substance at 500 mg/day (identification 0.10%, qualification 0.15%), explanation corrected
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	old:q:1	1	1	fixed	key required formal equivalence validation for a different vendor's C18; USP names packing by L-designation and a same-designation column meeting system suitability is acceptable; stem now a change of packing type (C18 to phenyl), which is outside <621> adjustments, so key C holds; explanation's last sentence corrected
+domains/chemistry/analytical-chemistry/pharmaceutical-quality-analysis.md	old:q:3:explanation	1	1	fixed	"tighter specifications (e.g., 90–110% or even narrower)": 90-110% is wider than 95-105%; example removed
+domains/chemistry/analytical-chemistry/potentiometry-ph-and-ion-measurement.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/potentiometry-ph-and-ion-measurement.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/potentiometry-ph-and-ion-measurement.md	old:q:0	1	0	noted	attributes the direct-ISE vs AAS gap purely to activity vs concentration; clinical direct-ISE analyzers report concentration-equivalent values and the known direct/indirect discrepancy is mainly the electrolyte exclusion (plasma water) effect. Textbook simplification; not edited.
+domains/chemistry/analytical-chemistry/process-analytical-technology-real-time.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/process-analytical-technology-real-time.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/process-analytical-technology-real-time.md	old:q:1:explanation	1	1	fixed	"closed-loop design space concept": an ICH Q8 design space is a proven range of inputs, not closed-loop control; now "closed-loop control concept"
+domains/chemistry/analytical-chemistry/process-analytical-technology-real-time.md	old:q:2	1	0	noted	stem "eliminates the need for laboratory analysis of finished product mostly, since..." is garbled (likely a softened "entirely"); key false still holds via the accuracy clause. Not edited.
+domains/chemistry/analytical-chemistry/quality-control-and-quality-assurance.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/quality-control-and-quality-assurance.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/quality-control-and-quality-assurance.md	old:q:0	2	2	fixed	"seven or more consecutive results on one side" attributed to Westgard (his multirule uses 10x); "probability less than 1%" wrong for seven (2 × 0.5^7 ≈ 1.6%); item now uses ten in a row, the 10x rule, ≈0.2%
+domains/chemistry/analytical-chemistry/quality-control-and-quality-assurance.md	old:ex	1	1	fixed	seven-in-a-row presented as one of the patterns the Westgard rules formalize; now notes seven is used in some rule sets and Westgard's original multirule uses ten
+domains/chemistry/analytical-chemistry/quantitative-analysis-by-spectrophotometry.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/quantitative-analysis-by-spectrophotometry.md	old:ex	1	1	fixed	"The correlation coefficient (r²)": r² is the coefficient of determination. Existing How is generic (noted, not edited).
+domains/chemistry/analytical-chemistry/raman-spectroscopy-analytical-methods.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/raman-spectroscopy-analytical-methods.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/reference-material-traceability.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/reference-material-traceability.md	mis	8	0	ok
+domains/chemistry/analytical-chemistry/reference-material-traceability.md	old:core	1	1	fixed	"national metrological institutes (NIST, LGC Proficiency Testing)": LGC PT is a PT provider, not an NMI; now "such as NIST or BAM" (matching the Explainer)
+domains/chemistry/analytical-chemistry/reference-material-traceability.md	old:q:0	1	1	fixed	reasoning blamed calibrated balances ("what was that something checked against?"), but traceably calibrated balances and glassware are SI-traceable; the missing link is the copper's purity with a stated uncertainty; option B and explanation reworded, key unchanged
+domains/chemistry/analytical-chemistry/reference-material-traceability.md	old:q:2	1	0	noted	"back to SI units through national metrological institutes ... precisely the definition" is narrower than the VIM definition (any stated reference via documented calibrations). Not edited.
+domains/chemistry/analytical-chemistry/reference-standards-and-calibration-materials.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/reference-standards-and-calibration-materials.md	old:q:3:explanation	1	1	fixed	"defined precisely this way in metrology (ISO/IEC 17511 ...)": ISO 17511 covers IVD calibrators; the general definition is the VIM (JCGM 200). Existing How is generic (noted).
+domains/chemistry/analytical-chemistry/sample-preparation-automation-systems.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/sample-preparation-automation-systems.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/separation-science-fundamentals.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/separation-science-fundamentals.md	old:how	1	0	noted	existing How is generic study advice. Not edited.
+domains/chemistry/analytical-chemistry/solid-phase-extraction-practice.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/solid-phase-extraction-practice.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/solid-phase-extraction-practice.md	old:q:0	1	1	fixed	keyed option said drying "reset" surface chemistry and destroyed binding sites; bonded silica phases dewet (reversible), and water-wettable polymeric sorbents tolerate drying; option B, explanation and Explainer reworded. "Single most common SPE failure" is unsupported (noted, not edited).
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	how	4	0	ok
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	old:q:2:explanation	1	1	fixed	"Environmental regulations set separate legal limits for each form": US federal and EU drinking-water limits are for total chromium; now "Some regulations set limits specifically for Cr(VI)" (same fix in Explainer)
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	old:q:3:explanation	1	1	fixed	methylmercury "bioaccumulates in lipid tissues": it binds protein thiols and accumulates in muscle
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	old:ex	1	1	fixed	"arsenite (As³⁺)": arsenite is an As(III) oxyanion, not a free cation; now As(III); q4 answer "As³⁺ vs As⁵⁺" -> "As(III) vs As(V)"
+domains/chemistry/analytical-chemistry/speciation-analysis-oxidation-states.md	old:q:2	1	0	noted	"Cr(III) is an essential nutrient" stated as settled; EFSA (2014) found no convincing evidence of essentiality. q3 key false is debatable: most Hg in tuna is methylmercury and total Hg is widely used as a conservative proxy. Not edited.
+domains/chemistry/analytical-chemistry/trace-metals-ultra-low-concentration.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/trace-metals-ultra-low-concentration.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/ultraviolet-visible-spectroscopy-quantitative.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/ultraviolet-visible-spectroscopy-quantitative.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/ultraviolet-visible-spectroscopy-quantitative.md	old:q:1	1	1	fixed	two correct options (C flat peak, D highest sensitivity, which the explanation concedes); stem now asks for the advantage apart from sensitivity, explanation adjusted

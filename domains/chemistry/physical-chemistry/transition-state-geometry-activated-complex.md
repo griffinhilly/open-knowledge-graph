@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The transition state is a saddle point on the potential energy surface where the system has maximum energy along the reaction coordinate but minimum energy perpendicular to it. The activated complex's geometry determines E_a and the reaction mechanism; slight changes in structure drastically alter rate. Transition state theory assumes the system crosses through this single critical point.
 
+## How It's Best Learned
+Work on a surface you can see. Take a contour plot for the collinear H + H₂ exchange, find the saddle point, and trace the minimum-energy path through it. At the saddle, check the curvature both ways: negative along the path, positive across it. Then open the output of a transition-state calculation, find its single imaginary frequency, and animate that mode.
+
+## Common Misconceptions
+- The transition state is the highest point on the energy surface. (It is the lowest point on the ridge between the reactant and product valleys. It is a maximum only along the reaction coordinate and a minimum in every other direction.)
+- The transition state always sits halfway between reactants and products in structure. (By the Hammond postulate, a strongly exothermic step tends to have an early, reactant-like transition state, and a strongly endothermic step a late, product-like one.)
+- A more exothermic reaction is a faster reaction. (Rate depends on the energy of the transition state relative to the reactants. A very exothermic reaction can still be slow if its transition state lies high.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ The transition state is a saddle point on the potential energy surface where the
 - question: "The activated complex can be isolated and studied spectroscopically if the reaction mixture is cooled rapidly to cryogenic temperatures."
   type: true-false
   answer: false
-  explanation: "The activated complex is not an intermediate — it exists only at the saddle point on the potential energy surface, with a lifetime of approximately one vibrational period (~10⁻¹³ s). There is no energy minimum to trap it; it either advances to products or retreats to reactants immediately. Cooling can sometimes trap reactive intermediates (which sit in energy minima), but it cannot stabilize a species at an energy maximum. The activated complex can only be studied indirectly through kinetic measurements or computationally."
+  explanation: "The activated complex is not an intermediate — it exists only at the saddle point on the potential energy surface, with a lifetime of approximately one vibrational period (~10⁻¹³ s). There is no energy minimum to trap it; it either advances to products or retreats to reactants immediately. Cooling can sometimes trap reactive intermediates (which sit in energy minima), but it cannot stabilize a species at an energy maximum. The activated complex is studied through kinetic measurements, computation, or femtosecond spectroscopy that probes molecules as they pass through the transition region."
 
 - question: "Why does the rate of a chemical reaction depend on the geometry of the activated complex rather than on the stability of reactants or products?"
   type: short-answer

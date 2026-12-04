@@ -22,6 +22,11 @@ Reference materials with certified purity and traceability to national or intern
 ## How It's Best Learned
 Understand certification procedures, uncertainty budgets of reference materials, and storage requirements to maintain traceability throughout an analytical campaign.
 
+## Common Misconceptions
+- Solid NaOH can be weighed out to make a standard of known concentration. (Solid NaOH absorbs water and carbon dioxide from the air, so its mass does not reflect its NaOH content. Its solutions are standardized against a primary standard such as KHP.)
+- A primary standard can be weighed straight from the bottle. (Many primary standards must first be dried under the conditions their certificate states. Absorbed moisture adds mass that is not the standard, so the amount of standard is overstated.)
+- Measuring the same CRM used to calibrate the method checks its accuracy. (If a material calibrates the method, measuring it again mainly checks precision. An independent reference material is needed for a real accuracy check.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +58,7 @@ Understand certification procedures, uncertainty budgets of reference materials,
 - question: "Metrological traceability requires each step in the measurement hierarchy to be linked by an unbroken chain of comparisons to national or international standards, with each link having a stated uncertainty."
   type: true-false
   answer: true
-  explanation: "Traceability is defined precisely this way in metrology (ISO/IEC 17511 and related standards). It is not sufficient to claim your results are 'accurate' — you must be able to demonstrate, through documented comparisons, that your measurement connects back through a chain of calibrations to a recognized national standard (like NIST or PTB) or international standard (like SI units). Each link in the chain must have an associated uncertainty, so that the total uncertainty of a measurement can be estimated by propagating uncertainties through the entire chain."
+  explanation: "Traceability is defined this way in metrology (the International Vocabulary of Metrology, JCGM 200). It is not sufficient to claim your results are 'accurate' — you must be able to demonstrate, through documented comparisons, that your measurement connects back through a chain of calibrations to a recognized national standard (like NIST or PTB) or international standard (like SI units). Each link in the chain must have an associated uncertainty, so that the total uncertainty of a measurement can be estimated by propagating uncertainties through the entire chain."
 
 - question: "Why does using an expired or improperly stored reference standard 'break the traceability chain' and potentially invalidate an entire set of analytical results?"
   type: short-answer

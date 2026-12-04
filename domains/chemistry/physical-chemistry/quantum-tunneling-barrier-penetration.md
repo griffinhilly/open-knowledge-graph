@@ -20,10 +20,16 @@ status: validated
 # Quantum Tunneling and Barrier Penetration
 
 ## Core Idea
-The wave function has non-zero amplitude in classically forbidden regions where E < V; particles can tunnel through energy barriers with probability determined by barrier width and height. Tunneling enables processes like alpha decay, enzymatic hydrogen transfer, and low-temperature reaction rates. The tunneling probability decays exponentially with barrier width, making it very sensitive to molecular size.
+The wave function has non-zero amplitude in classically forbidden regions where E < V; particles can tunnel through energy barriers with probability determined by barrier width and height. Tunneling enables processes like alpha decay, enzymatic hydrogen transfer, and low-temperature reaction rates. The tunneling probability decays exponentially with barrier width and with the square root of particle mass, making it very sensitive to both.
 
 ## How It's Best Learned
 Solve the Schrödinger equation for a rectangular barrier and calculate transmission coefficient. Examine how transmission varies with energy, barrier height, and width to understand chemical tunneling.
+
+## Common Misconceptions
+- Lowering the barrier height is the main way to increase tunneling. (In the rectangular-barrier result, the exponent grows linearly with width but only as the square root of V₀ − E. Narrowing the barrier usually has the larger effect.)
+- A particle that tunnels loses energy inside the barrier and comes out slower. (When the potential is the same on both sides, the transmitted wave has the same energy and wavelength as the incoming one. Only its amplitude is smaller.)
+- Tunneling matters for electrons but not for atoms. (Hydrogen atoms tunnel measurably in many reactions, which shows up as unusually large H/D kinetic isotope effects.)
+- Tunneling becomes more important at higher temperature because molecules have more energy. (Tunneling's share of the rate is largest at low temperature, where few molecules can cross the barrier classically. That is why it can dominate in cold interstellar chemistry.)
 
 ## Questions
 

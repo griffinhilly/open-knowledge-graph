@@ -23,10 +23,16 @@ status: validated
 # Spin-Orbit Coupling and Fine Structure
 
 ## Core Idea
-The nuclear magnetic field interacts with orbital angular momentum L and electron spin S, creating spin-orbit coupling proportional to L·S. This relativistic effect splits energy levels into closely-spaced components (fine structure); splitting increases dramatically with atomic number. Spin-orbit coupling enables intersystem crossing and affects spectroscopic term symbols.
+The electron's spin magnetic moment interacts with the magnetic field produced by its orbital motion relative to the nucleus, creating spin-orbit coupling proportional to L·S. This relativistic effect splits energy levels into closely-spaced components (fine structure); splitting increases dramatically with atomic number. Spin-orbit coupling enables intersystem crossing and affects spectroscopic term symbols.
 
 ## How It's Best Learned
 Calculate spin-orbit coupling constant for representative atoms; observe how fine-structure splitting increases with nuclear charge. Examine spectroscopic data (X-ray or atomic spectra) showing resolved fine structure.
+
+## Common Misconceptions
+- Spin-orbit coupling comes from the magnetic moment of the nucleus's own spin. (It comes from the field the electron experiences because the charged nucleus moves relative to it in the electron's frame. Coupling to the nuclear spin is a separate, much smaller effect called hyperfine structure.)
+- Every level with an unpaired electron shows spin-orbit splitting. (An s electron has l = 0 and no orbital angular momentum, so it has no spin-orbit splitting. Sodium's 3s level is single, while its 3p level splits into ²P₁/₂ and ²P₃/₂.)
+- The level with the lowest J always lies lowest. (That holds for subshells less than half full. For subshells more than half full the highest J lies lowest, as in fluorine's ²P₃/₂ ground level.)
+- Valence splittings grow as Z⁴ all the way up from hydrogen. (The Z⁴ law holds for one-electron ions. In many-electron atoms, screening lowers the charge that valence electrons feel, so their splittings grow far more slowly, as the hydrogen-to-sodium comparison shows.)
 
 ## Questions
 
@@ -41,7 +47,7 @@ Calculate spin-orbit coupling constant for representative atoms; observe how fin
   answer: 2
   explanation: "Spin-orbit coupling energy scales approximately as Z⁴, where Z is the atomic number. Going from hydrogen (Z=1) to sodium (Z=11) means a factor of 11⁴ ≈ 14,600 increase in coupling strength — far larger than the observed 45× ratio, because other factors (orbital size, screening) partially compensate. The key insight is that this steep Z-dependence makes spin-orbit coupling negligible for light atoms but dominant for heavy ones."
 
-- question: "An organic dye molecule composed only of carbon, hydrogen, and nitrogen shows almost no phosphorescence at room temperature. A chemist replaces a single nitrogen atom with an iridium atom. What change in photophysical behavior would the Lewis model predict, and why?"
+- question: "An organic dye molecule composed only of carbon, hydrogen, and nitrogen shows almost no phosphorescence at room temperature. A chemist replaces a single nitrogen atom with an iridium atom. What change in photophysical behavior would you predict, and why?"
   type: multiple-choice
   options:
     - "No change — phosphorescence depends on molecular geometry and conjugation, not on atomic mass"
@@ -64,7 +70,7 @@ Calculate spin-orbit coupling constant for representative atoms; observe how fin
 - question: "Why does spin-orbit coupling allow phosphorescence to occur in molecules containing heavy atoms, when the spin selection rule would otherwise forbid the singlet-to-triplet transition?"
   type: short-answer
   answer: "The spin selection rule (ΔS = 0) holds strictly only when spin angular momentum is perfectly conserved. Spin-orbit coupling mixes spin and orbital angular momentum together, so pure spin states (singlet, triplet) are no longer exact eigenstates — each state acquires a small admixture of the opposite multiplicity. This mixing makes the singlet-to-triplet transition partially allowed. The heavier the atom, the stronger the coupling, the greater the mixing, and the faster the intersystem crossing rate."
-  explanation: "Without spin-orbit coupling, a molecule in the singlet excited state cannot transition to the triplet state because it would require a spin flip, which is forbidden by angular momentum conservation. With spin-orbit coupling — especially from heavy atoms like Ir or Pt — the singlet and triplet states are no longer pure. The excited state has both singlet and triplet character, making the radiative transition to the triplet ground state (phosphorescence) allowed. This is quantified by the intersystem crossing rate constant, which scales with the square of the spin-orbit coupling matrix element."
+  explanation: "Without spin-orbit coupling, a molecule in the singlet excited state cannot transition to the triplet state because it would require a spin flip, which is forbidden by angular momentum conservation. With spin-orbit coupling — especially from heavy atoms like Ir or Pt — the singlet and triplet states are no longer pure. The excited state has both singlet and triplet character, making the radiative transition from the triplet state to the singlet ground state (phosphorescence) allowed. This is quantified by the intersystem crossing rate constant, which scales with the square of the spin-orbit coupling matrix element."
 ```
 
 ## Explainer

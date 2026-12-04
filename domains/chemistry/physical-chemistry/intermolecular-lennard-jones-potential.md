@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Intermolecular forces arise from electrostatic interactions (ionic, dipole-dipole, hydrogen bonding) and dispersion forces (London forces from induced dipoles). The Lennard-Jones potential V(r) = -A/r⁶ + B/r¹² combines attractive r⁻⁶ dispersion with repulsive r⁻¹² hard-sphere repulsion, describing van der Waals interactions. This simple model explains real gas behavior, phase transitions, and physical properties like boiling points.
 
+## How It's Best Learned
+Start in reduced units: plot V/ε against r/σ from about 0.9 to 3, then plot the r⁻¹² and r⁻⁶ terms separately on the same axes. Set dV/dr = 0 to derive r_min = 2^(1/6)σ and V(r_min) = −ε yourself. Then convert to the −A/r⁶ + B/r¹² form (A = 4εσ⁶, B = 4εσ¹²) so both notations read as one model.
+
+## Common Misconceptions
+- σ is the equilibrium distance between the two molecules. (σ is where V = 0. The minimum lies slightly farther out, at 2^(1/6)σ ≈ 1.12σ.)
+- The r⁻¹² repulsion comes from quantum mechanics in the same way the r⁻⁶ attraction does. (The r⁻⁶ dispersion term has a perturbation-theory basis, but the exponent 12 is a convenient choice. Real overlap repulsion is closer to exponential in r.)
+- Dispersion forces act only between nonpolar molecules. (Dispersion acts between all molecules. In polar molecules it adds to dipole-dipole and hydrogen-bond attraction and is often a large share of the total.)
+- At the minimum the forces cancel, so the potential energy there is zero. (At r_min the net force is zero, but the energy is −ε, its lowest value. V equals zero at r = σ and approaches zero at large r.)
+
 ## Questions
 
 ```yaml

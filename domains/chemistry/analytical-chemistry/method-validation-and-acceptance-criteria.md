@@ -25,6 +25,12 @@ Method validation ensures analytical methods reliably produce accurate, precise 
 ## How It's Best Learned
 Review ICH Q2 guidelines and compare validation approaches across different analytical techniques and regulatory contexts.
 
+## Common Misconceptions
+- A high r² proves the response is linear. (A calibration with clear curvature can still give r² above 0.99. A residual plot that shows no pattern is a better check of linearity.)
+- Spike recovery near 100% proves the method is accurate for real samples. (Analyte added to a prepared sample may not behave like analyte bound in the native matrix. Certified reference materials or comparison with a reference method give a stronger check.)
+- Good repeatability means another lab will get the same results. (Repeatability covers one analyst, one instrument and a short time. Results vary more across days, analysts and labs, which is why intermediate precision and reproducibility are assessed separately.)
+- A method validated in one lab is ready for use in any lab. (A receiving lab must verify or formally transfer the method, showing it meets the same criteria with its own analysts, instruments and samples.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +57,7 @@ Review ICH Q2 guidelines and compare validation approaches across different anal
 - question: "A pharmaceutical assay method and an environmental screening method for trace-level pollutants in river water may legitimately have different accuracy acceptance criteria, even when measuring the same compound."
   type: true-false
   answer: true
-  explanation: "Acceptance criteria are derived from regulatory context and intended use, not from the analyte itself. ICH Q2 pharmaceutical assay methods typically require 98–102% accuracy because drug potency determinations demand tight control. Environmental screening methods for trace analytes in complex matrices may accept 70–130% recovery because lower concentrations, variable matrices, and different risk tolerances make tighter limits impractical."
+  explanation: "Acceptance criteria are derived from regulatory context and intended use, not from the analyte itself. Pharmaceutical assay methods typically require 98–102% accuracy because drug potency determinations demand tight control. Environmental screening methods for trace analytes in complex matrices may accept 70–130% recovery because lower concentrations, variable matrices, and different risk tolerances make tighter limits impractical."
 
 - question: "Robustness testing is performed after the main validation study is complete, as a final sign-off before the method enters routine use."
   type: true-false
@@ -68,7 +74,7 @@ Review ICH Q2 guidelines and compare validation approaches across different anal
 
 From your earlier study of method validation fundamentals and detection limits, you understand that an analytical method must be tested to prove it works before it can be trusted for routine use. Method validation and acceptance criteria take this concept to its rigorous conclusion: they define exactly *what* must be tested, *how* the testing must be performed, and *what numbers* constitute a pass or fail. Without predefined acceptance criteria, validation becomes subjective — a scientist could unconsciously cherry-pick favorable results or declare a method "good enough" without evidence. The acceptance criteria transform validation from an opinion into a decision rule.
 
-The core **validation parameters** are selectivity, linearity, accuracy, precision, range, detection and quantitation limits, and robustness. You have encountered most of these individually, but validation requires evaluating all of them systematically within a single study. **Selectivity** demonstrates that the method measures only the target analyte and not interferences. **Linearity** establishes the range of concentrations over which detector response is proportional to analyte concentration, typically requiring a correlation coefficient (r²) of 0.999 or better. **Accuracy** — how close the measured value is to the true value — is assessed through spike-and-recovery experiments or comparison with a reference method. **Precision** — how reproducible the results are — is evaluated at three levels: repeatability (same analyst, same day), intermediate precision (different analysts, different days), and reproducibility (different laboratories).
+The core **validation parameters** are selectivity, linearity, accuracy, precision, range, detection and quantitation limits, and robustness. You have encountered most of these individually, but validation requires evaluating all of them systematically within a single study. **Selectivity** demonstrates that the method measures only the target analyte and not interferences. **Linearity** establishes the range of concentrations over which detector response is proportional to analyte concentration, for pharmaceutical assays often requiring a coefficient of determination (r²) of 0.999 or better. **Accuracy** — how close the measured value is to the true value — is assessed through spike-and-recovery experiments or comparison with a reference method. **Precision** — how reproducible the results are — is evaluated at three levels: repeatability (same analyst, same day), intermediate precision (different analysts, different days), and reproducibility (different laboratories).
 
 **Acceptance criteria** are the numerical thresholds that each parameter must meet. These are not arbitrary — they come from regulatory guidelines (ICH Q2 for pharmaceuticals, EPA methods for environmental, ISO 17025 for testing labs) or from the intended use of the data. For example, a pharmaceutical assay method might require accuracy within 98–102% of label claim, precision with RSD ≤ 2%, and linearity with r² ≥ 0.999 over 80–120% of the target concentration. An environmental screening method for trace pollutants might accept wider accuracy limits (70–130% recovery) because the concentrations are much lower and the matrix more variable. The criteria must be established *before* validation begins — setting them after seeing the data is scientific misconduct.
 

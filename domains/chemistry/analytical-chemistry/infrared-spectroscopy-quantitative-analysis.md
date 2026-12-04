@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Quantitative IR spectroscopy measures functional group concentrations from characteristic absorption bands. Advanced applications include attenuated total reflectance (ATR) for solids without sample preparation, chemometric modeling of complex spectra, and in-situ monitoring of chemical processes where IR provides real-time kinetic and structural information.
 
+## How It's Best Learned
+Start with standard spectra of one analyte and a single band, such as a carbonyl stretch. Draw a tangent baseline between the two minima on either side of the band, then plot baseline-corrected absorbance against concentration. Make the same plot with uncorrected heights and compare the intercept and linearity. Then look at a mixture where every candidate band overlaps another, to see why full-spectrum PLS models are needed.
+
+## Common Misconceptions
+- Percent transmittance can be plotted directly against concentration to build a calibration. (Beer's Law is linear in absorbance, A = −log T. Convert transmittance to absorbance before fitting.)
+- The strongest band in the spectrum is the best one for quantitation. (A very intense band can run past the linear range and often overlaps its neighbors. A moderately strong, isolated band usually gives a better calibration.)
+- ATR measures the bulk composition of the sample. (The evanescent wave reaches only a few micrometers into the surface pressed on the crystal, so surface layers, poor contact or an uneven sample change the result.)
+- An ATR spectrum matches a transmission spectrum, so calibrations transfer between them directly. (ATR penetration depth grows with wavelength, so low-wavenumber bands appear relatively stronger. Build the calibration in the same sampling mode used for the samples.)
+
 ## Questions
 
 ```yaml

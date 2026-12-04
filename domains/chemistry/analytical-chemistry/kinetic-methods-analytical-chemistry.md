@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Kinetic methods measure reaction rate to determine analyte concentration, exploiting zero-order or pseudo-first-order kinetics in the presence of excess reagent. Applications include enzyme assays and catalytic methods for metal ion determination.
 
+## How It's Best Learned
+Record absorbance against time for three standards and take the slope of the first, nearly straight part of each trace. If 1, 2 and 4 µM standards give initial slopes of 0.010, 0.020 and 0.040 absorbance units per minute, an unknown with a slope of 0.030 per minute is 3 µM. Then compare a standard run at two temperatures to see how much the slope moves.
+
+## Common Misconceptions
+- Since the method measures a rate, small temperature differences between standards and samples do not matter. (Rate constants change strongly with temperature, so standards and samples must be run at the same controlled temperature. Clinical analyzers hold enzyme assays at a fixed temperature for this reason.)
+- Any reagent amount above the stoichiometric ratio gives pseudo-first-order conditions. (The reagent must be in large enough excess that its concentration barely changes during the measurement window. With only a slight excess, the rate drifts as reagent is used up.)
+- An enzyme activity in U/L is the concentration of enzyme molecules. (Activity is the rate of substrate conversion under stated assay conditions. The same amount of enzyme gives a different U/L value if pH, temperature or substrate change.)
+
 ## Questions
 
 ```yaml

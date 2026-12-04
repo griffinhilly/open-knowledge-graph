@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Process analytical technology (PAT) applies real-time analytical monitoring during manufacturing using in-situ instrumentation (spectroscopy, particle sizing, moisture analysis, temperature sensors) to ensure product quality without waiting for traditional laboratory analysis. PAT enables process optimization, early detection of parameter deviations, reduced batch rejections, and regulatory compliance through continuous data-driven quality assurance, representing a fundamental shift from end-product testing to in-process control.
 
+## How It's Best Learned
+Sketch one PAT loop for a single step, such as NIR moisture control in a fluid-bed dryer. Label the probe position, the model that turns spectra into moisture, the target and control limits, and the action the system takes. Then list what could make the prediction wrong, such as probe fouling or a raw material outside the calibration set, and how each would be detected.
+
+## Common Misconceptions
+- In-line, on-line and at-line measurement mean the same thing. (In-line probes sit in the process stream. On-line analyzers take a diverted sample stream that may return to the process. At-line analysis removes a sample and tests it close to the process.)
+- A probe reading represents the whole batch. (A probe window sees only the material close to it, so poorly mixed regions elsewhere can go unseen. Probe position and sampled volume need justification.)
+- Once validated, a PAT model needs no further attention. (Changes in raw materials or equipment, and probe fouling, can make predictions drift. Models need ongoing performance checks and periodic updates.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +52,7 @@ Process analytical technology (PAT) applies real-time analytical monitoring duri
     - "End-product testing with faster turnaround"
     - "Process monitoring without control, because no physical intervention occurs"
   answer: 1
-  explanation: "The defining feature of this architecture is the feedback loop: measure → model → compare to target → act. The probe is in-situ (inline), the model converts spectra to a meaningful quality attribute, and the process continues or stops based on that output. This is exactly the closed-loop design space concept at the heart of PAT — quality is built in by continuous monitoring and response, not verified afterward."
+  explanation: "The defining feature of this architecture is the feedback loop: measure → model → compare to target → act. The probe is in-situ (inline), the model converts spectra to a meaningful quality attribute, and the process continues or stops based on that output. This is exactly the closed-loop control concept at the heart of PAT — quality is built in by continuous monitoring and response, not verified afterward."
 
 - question: "PAT eliminates the need for laboratory analysis of finished product mostly, since in-process measurements are more accurate than lab tests."
   type: true-false

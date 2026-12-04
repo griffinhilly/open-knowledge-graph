@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Analytical uncertainty combines contributions from sampling, sample preparation, calibration, instrumentation, and environmental factors. Quantifying uncertainty through error budgets and propagation provides confidence in reported results and regulatory compliance.
 
+## How It's Best Learned
+Draw results with their uncertainty bars against a limit line. With a 10 ppb limit, 9 ± 3 ppb straddles it and 6 ± 1 ppb does not. Then take standard uncertainties of 2.0 ppb for sampling and 1.0 ppb for analysis, which combine to √5 ≈ 2.2 ppb. Halving the analytical part gives about 2.06 ppb; halving the sampling part gives about 1.41 ppb.
+
+## Common Misconceptions
+- Uncertainty and error mean the same thing. (Error is the unknown difference between a result and the true value. Uncertainty describes how well the value is known, so a result can have a small error and a large uncertainty, or the reverse.)
+- A known bias should be added to the uncertainty instead of corrected. (The GUM approach corrects known significant systematic effects. The uncertainty of the correction then goes into the budget.)
+- Repeat measurements on one sample capture the sampling uncertainty. (Repeats on a single prepared sample capture only analytical variation. Sampling uncertainty needs separate field samples, such as duplicate samples taken from the same site or lot.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ Analytical uncertainty combines contributions from sampling, sample preparation,
   answer: 1
   explanation: "The whole point of reporting uncertainty is to communicate the range within which the true value plausibly lies. A result of 9 ± 3 ppb means the true value could be as high as 12 ppb — well above the 10 ppb limit. Reporting only the central estimate and comparing it to the limit, while ignoring uncertainty, gives a false sense of precision. Regulatory frameworks specifically require uncertainty estimation so that borderline results are not falsely certified as compliant. The laboratory cannot certify compliance without reducing its measurement uncertainty."
 
-- question: "A laboratory's error budget analysis shows that 78% of its total measurement uncertainty comes from the field sampling step. What is the most effective way to reduce the total uncertainty?"
+- question: "A laboratory's error budget analysis shows that 78% of its total measurement variance (the combined uncertainty squared) comes from the field sampling step. What is the most effective way to reduce the total uncertainty?"
   type: multiple-choice
   options:
     - "Purchase a higher-precision analytical instrument, since instrument noise is often the dominant error source"
@@ -53,10 +61,10 @@ Analytical uncertainty combines contributions from sampling, sample preparation,
   answer: true
   explanation: "A single number like '15 ppb' could represent a result reproducible to ±0.1 ppb or one reproducible only to ±5 ppb — you cannot tell from the number alone. Uncertainty quantifies the range within which the true value plausibly lies, given all sources of error in the measurement process. Without this range, the result cannot be used for regulatory compliance, quality control, or scientific comparison. The GUM framework exists precisely to standardize how this uncertainty is estimated and reported, making results interpretable by anyone who receives them."
 
-- question: "Reducing the uncertainty of each individual source in an error budget by 50% will reduce the total combined uncertainty by approximately 50%."
+- question: "Reducing the uncertainty of any one source in an error budget by 50% will reduce the total combined uncertainty by approximately 50%."
   type: true-false
   answer: false
-  explanation: "Uncertainty sources combine as root-sum-of-squares (for independent contributions), not as a simple sum. If one source dominates — say, contributing 80% of the total variance — then reducing all other sources to zero reduces total uncertainty by only about 10%, because the dominant source still determines the bulk of the combined value. Conversely, halving the dominant source reduces total uncertainty much more than halving a minor source. The nonlinear nature of RSS combination means that targeted reduction of the largest contributor is far more effective than across-the-board reductions."
+  explanation: "Uncertainty sources combine as root-sum-of-squares (for independent contributions), not as a simple sum, so halving one source halves the total only when that source is essentially the only contributor. (Halving every source would halve the total, because each term scales by the same factor.) If one source dominates — say, contributing 80% of the total variance — then reducing all other sources to zero reduces total uncertainty by only about 10%, because the dominant source still determines the bulk of the combined value. Conversely, halving the dominant source reduces total uncertainty much more than halving a minor source. The nonlinear nature of RSS combination means that effort spent on the largest contributor pays off far more than effort spent on minor ones."
 
 - question: "Why is a measurement result without an associated uncertainty considered incomplete, and how does an error budget help a laboratory improve its results?"
   type: short-answer

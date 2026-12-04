@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Rotational energy levels scale as E_J = BJ(J+1) where J is the angular momentum quantum number and B is the rotational constant proportional to 1/I (moment of inertia). Rotational transitions follow ΔJ = ±1 selection rule. Microwave spectroscopy directly measures closely-spaced rotational levels and yields precise bond lengths via moment of inertia.
 
+## How It's Best Learned
+Use HCl, with B ≈ 10.6 cm⁻¹. List E_J for J = 0 to 5, draw the ladder, and label each J → J+1 arrow with its energy (2B, 4B, 6B, ...) to see why uneven levels give evenly spaced lines. Then run it backward: from the 2B spacing, get I = h/(8π²cB) and r = √(I/μ), which should come out near 127 pm.
+
+## Common Misconceptions
+- Rotational levels are evenly spaced, since the spectral lines are. (The gaps between levels grow as 2B(J+1). The lines are evenly spaced because each allowed transition climbs one rung, and successive transition energies differ by 2B.)
+- Like vibration, rotation has a zero-point energy, so the J = 0 level still carries rotational energy. (For J = 0 both the energy and the angular momentum are zero. A free rotor has no confining potential, so it has no rotational zero-point energy.)
+- The angular momentum of level J has magnitude Jħ. (Its magnitude is √(J(J+1))ħ. Only its projection on a chosen axis, M_Jħ, comes in whole multiples of ħ.)
+- A larger rotational constant means a heavier molecule. (B = ℏ²/2I, so a larger B means a smaller moment of inertia: lighter atoms, a shorter bond, or both.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ Rotational energy levels scale as E_J = BJ(J+1) where J is the angular momentum 
 - question: "Molecular nitrogen (N₂) does not produce a pure rotational microwave spectrum because it lacks a permanent electric dipole moment."
   type: true-false
   answer: true
-  explanation: "True. To absorb microwave radiation, a molecule must have a permanent dipole moment that can interact with the oscillating electric field of the photon. N₂ is a homonuclear diatomic — its electron distribution is symmetric and there is no permanent dipole. The same applies to O₂, H₂, and Cl₂. Heteronuclear diatomics like HCl, CO, and HF do have permanent dipoles and show rich rotational spectra. The distinction is critical: microwave spectroscopy is inherently limited to polar molecules."
+  explanation: "True. To absorb microwave radiation, a molecule must have a permanent dipole moment that can interact with the oscillating electric field of the photon. N₂ is a homonuclear diatomic — its electron distribution is symmetric and there is no permanent dipole. The same applies to H₂ and Cl₂. Heteronuclear diatomics like HCl, CO, and HF do have permanent dipoles and show rich rotational spectra. The distinction is critical: microwave spectroscopy is inherently limited to polar molecules."
 
 - question: "Why do successive absorption lines in a pure rotational spectrum appear at equally spaced frequencies, and what quantity does this spacing directly measure?"
   type: short-answer
@@ -70,4 +79,4 @@ The **rotational constant B** equals ℏ²/(2I), where I is the moment of inerti
 
 The **selection rule ΔJ = ±1** means that a molecule can only jump one rotational level at a time when it absorbs or emits a photon. This restriction comes from the conservation of angular momentum: a photon carries one unit of angular momentum, so the molecule must gain or lose exactly one quantum of rotational angular momentum. In absorption spectroscopy (ΔJ = +1), the absorbed frequencies form a pattern: ν = 2B, 4B, 6B, 8B, ... — a series of equally spaced lines separated by 2B. This beautifully regular pattern in the microwave spectrum is how rotational constants are measured in practice. Each line in the spectrum corresponds to a specific J → J+1 transition, and the uniform spacing 2B is the hallmark of a rigid rotor.
 
-There is one additional subtlety from rotational spectroscopy that connects here: not every molecule has a pure rotational spectrum. A molecule must possess a permanent dipole moment to interact with the oscillating electric field of microwave radiation. Homonuclear diatomics like N₂ and O₂ are rotationally invisible in microwave spectroscopy because they lack a dipole moment, while heteronuclear diatomics like CO and HCl produce textbook rotational spectra. The degeneracy of each level also matters — each J level has (2J+1) degenerate states corresponding to different spatial orientations of the angular momentum vector, which affects the relative intensities of spectral lines through the Boltzmann distribution.
+There is one additional subtlety from rotational spectroscopy that connects here: not every molecule has a pure rotational spectrum. A molecule must possess a permanent dipole moment to interact with the oscillating electric field of microwave radiation. Homonuclear diatomics like N₂ and H₂ are rotationally invisible in microwave spectroscopy because they lack a dipole moment, while heteronuclear diatomics like CO and HCl produce textbook rotational spectra. The degeneracy of each level also matters — each J level has (2J+1) degenerate states corresponding to different spatial orientations of the angular momentum vector, which affects the relative intensities of spectral lines through the Boltzmann distribution.

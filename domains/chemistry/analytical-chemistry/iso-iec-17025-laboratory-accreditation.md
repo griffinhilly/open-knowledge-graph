@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 ISO/IEC 17025 is the international standard specifying requirements for laboratory competence in testing and calibration, covering management systems, technical competence, equipment calibration, personnel training, method validation, quality assurance, and proficiency testing. Accreditation to ISO 17025 by national accrediting bodies provides third-party independent verification that laboratory results are reliable, metrologically traceable to SI units, and suitable for regulatory, contractual, and liability decision-making.
 
+## How It's Best Learned
+Trace one reported result backward through the system. For a lead-in-water value, list the records an assessor would ask to see: the analyst's authorization, the method validation file, the calibration standard's certificate, the instrument calibration log, the uncertainty estimate and recent proficiency-testing results. Then read a published scope of accreditation and sort a lab's test list into covered and not covered.
+
+## Common Misconceptions
+- ISO/IEC 17025 accreditation is the same as ISO 9001 certification. (ISO 9001 certifies a quality management system. ISO/IEC 17025 accreditation also assesses technical competence to produce valid results for specific tests.)
+- Buying a certified reference material makes every result traceable. (Traceability needs a documented, unbroken chain, including how standards were prepared and instruments calibrated, with uncertainty stated at each step. The certified material is one link in that chain.)
+- Once granted, accreditation lasts without further checks. (Accreditation bodies carry out surveillance visits and periodic reassessments, and the lab must keep taking part in proficiency testing. Accreditation can be suspended or withdrawn.)
+- An accredited lab's results are guaranteed to be correct. (Accreditation shows the lab is competent and has controls in place. Each result still carries uncertainty and can still be wrong.)
+
 ## Questions
 
 ```yaml
@@ -58,10 +67,10 @@ ISO/IEC 17025 is the international standard specifying requirements for laborato
   answer: false
   explanation: "Accreditation is strictly scope-limited. Accrediting bodies grant approval for specific test methods on specific sample matrices, as listed in the laboratory's scope of accreditation. Tests performed outside this scope are not covered by accreditation, even if the laboratory's general quality system is strong."
 
-- question: "ISO/IEC 17025 requires that every measurement result be accompanied by an estimate of measurement uncertainty."
+- question: "ISO/IEC 17025 requires a laboratory to evaluate the measurement uncertainty of its results."
   type: true-false
   answer: true
-  explanation: "Measurement uncertainty is a core technical requirement of ISO/IEC 17025. A result without an uncertainty estimate cannot be fully interpreted — it is unclear how confident anyone should be in the number. The standard requires laboratories to have procedures for estimating uncertainty and to report it alongside results, especially for calibration work and testing with regulatory or contractual significance."
+  explanation: "Measurement uncertainty is a core technical requirement of ISO/IEC 17025. A result without an uncertainty estimate cannot be fully interpreted — it is unclear how confident anyone should be in the number. The standard requires laboratories to evaluate uncertainty. Calibration certificates must always state it; test reports must state it when it is relevant to the validity or use of the result, when the client asks for it, or when it affects a decision against a specification limit."
 
 - question: "What is metrological traceability, and why is it central to ISO/IEC 17025 accreditation?"
   type: short-answer
@@ -73,7 +82,7 @@ ISO/IEC 17025 is the international standard specifying requirements for laborato
 
 From your work with quality control and quality assurance, you understand that analytical laboratories need systematic approaches to ensure their results are reliable — control charts, reference materials, proficiency testing, and documented procedures. From method validation, you know how to demonstrate that a specific analytical method performs within defined specifications. **ISO/IEC 17025** is the international framework that pulls all of these elements together into a single, auditable standard for laboratory competence. When a laboratory achieves accreditation to ISO 17025, it means an independent third party has verified that the laboratory has the technical competence, management systems, and quality infrastructure to produce reliable results.
 
-The standard is organized around two pillars: **management requirements** and **technical requirements**. The management side covers what you might expect from a quality system — document control, corrective and preventive actions, internal audits, management reviews, and complaint handling. But the technical requirements are where ISO 17025 becomes specific to laboratories. These include requirements for personnel competence (analysts must be trained, assessed, and authorized for each method they perform), equipment calibration (every instrument must be calibrated against traceable standards on a defined schedule, with records maintained), method validation (each method must be demonstrated fit for its intended purpose before use on real samples), **measurement uncertainty** estimation (every result must be accompanied by a statement of how confident the laboratory is in that result), and sample handling procedures that maintain sample integrity from receipt through disposal.
+The standard's requirements fall into two broad kinds: **management requirements** and **technical requirements**. The management side covers what you might expect from a quality system — document control, corrective actions, actions to address risks and opportunities, internal audits, management reviews, and complaint handling. But the technical requirements are where ISO 17025 becomes specific to laboratories. These include requirements for personnel competence (analysts must be trained, assessed, and authorized for each method they perform), equipment calibration (instruments that affect the validity of results must be calibrated against traceable standards on a defined schedule, with records maintained), method validation (each method must be demonstrated fit for its intended purpose before use on real samples), **measurement uncertainty** estimation (the laboratory must evaluate how uncertain its results are, and report that uncertainty on calibration certificates and wherever it matters for using a test result), and sample handling procedures that maintain sample integrity from receipt through disposal.
 
 A concept central to ISO 17025 is **metrological traceability** — the idea that every measurement result can be linked, through an unbroken chain of calibrations, back to a recognized standard, ultimately to the International System of Units (SI). When a laboratory reports that a water sample contains 15.3 μg/L of lead, traceability means it can show that its calibration standards were prepared from certified reference materials, that those reference materials are traceable to national metrology institutes, and that its instruments were calibrated against those standards on a documented schedule. Without traceability, a measurement is just a number — with it, the number carries a defined meaning that is comparable across laboratories and over time.
 

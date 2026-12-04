@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Entropy fundamentally counts the number of accessible microstates: S = k_B ln(Ω). This molecular view explains why entropy increases (more states become accessible), why heat spreads out (distributing energy maximizes accessible states), and connects to information theory. The second law emerges naturally as systems evolve toward maximum probability (most microstates).
 
+## How It's Best Learned
+Count microstates by hand. Use Ω = (q + N − 1)!/[q!(N − 1)!] for q quanta in N oscillators and confirm the 5 and 35 from the explainer. Then put two 3-oscillator solids in contact with 6 quanta in total and tabulate Ω_A × Ω_B for every split. The products run 28, 63, 90, 100, 90, 63, 28, so the even split is the most likely.
+
+## Common Misconceptions
+- A system's entropy can never decrease. (The second law applies to the total entropy of an isolated system. Water freezing in a freezer loses entropy, while its surroundings gain more.)
+- Ω counts every state the system could ever be in. (Ω counts the microstates consistent with the macrostate, meaning the given energy, volume and particle number. States at other energies do not count.)
+- Doubling the number of microstates doubles the entropy. (S depends on ln Ω, so doubling Ω adds only k_B ln 2.)
+- A spontaneous drop in entropy is impossible in principle. (It is possible but, for about 10²³ particles, so improbable that it is not observed in practice. In very small systems, brief entropy-lowering fluctuations do occur.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +48,7 @@ Entropy fundamentally counts the number of accessible microstates: S = k_B ln(Ω
   answer: 1
   explanation: "Entropy counts accessible microstates (S = k_B ln Ω), not spatial arrangement. The hot crystal has an enormous number of vibrational energy microstates available at 800 K, giving it high entropy despite its spatial regularity. The cold gas, though spatially disordered, has very few thermally accessible states at 10 K. 'Disorder' in the everyday visual sense is a poor proxy for entropy — microstate count is what matters."
 
-- question: "Two gas molecules start confined to the left half of a sealed box. When a partition is removed, they spontaneously spread throughout the full volume. The best explanation for this behavior is:"
+- question: "A mole of gas molecules starts confined to the left half of a sealed box. When a partition is removed, they spontaneously spread throughout the full volume. The best explanation for this behavior is:"
   type: multiple-choice
   options:
     - "The molecules repel each other and spread to maximize their mutual distances"
@@ -47,7 +56,7 @@ Entropy fundamentally counts the number of accessible microstates: S = k_B ln(Ω
     - "Expansion is driven by a decrease in the molecules' internal energy as they move to regions of lower potential energy"
     - "The molecules move toward regions of lower pressure until equilibrium is reached"
   answer: 1
-  explanation: "No force drives the expansion — the molecules are not repelling each other or decreasing their energy. The full volume simply offers far more microstates (positions and momenta configurations) for the two molecules than the half-volume does. With 10²³ particles, the probability of all molecules spontaneously returning to one half is so astronomically small that it is effectively impossible. The second law emerges from this probabilistic argument, not from any directed force."
+  explanation: "No force drives the expansion — the molecules are not repelling each other or decreasing their energy. The full volume simply offers far more microstates (positions and momenta configurations) for the molecules than the half-volume does. With 10²³ particles, the probability of all molecules spontaneously returning to one half is so astronomically small that it is effectively impossible. The second law emerges from this probabilistic argument, not from any directed force."
 
 - question: "According to S = k_B ln(Ω), combining two identical, independent systems doubles the total entropy because the total microstate count doubles."
   type: true-false

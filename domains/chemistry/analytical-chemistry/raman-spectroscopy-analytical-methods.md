@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Raman spectroscopy measures inelastic light scattering to determine molecular structure and concentration. Unlike IR, Raman excels for non-polar bonds and aqueous solutions (water is weak in Raman), and surface-enhanced Raman scattering (SERS) provides ultra-sensitive detection, making it valuable for environmental, pharmaceutical, and forensic analysis.
 
+## How It's Best Learned
+Predict before you look. For CO₂, use dipole and polarizability changes to predict that the symmetric stretch appears only in Raman, while the asymmetric stretch and the bend appear only in IR. Check the prediction against reference spectra. Then compare a Raman spectrum and an IR spectrum of the same aqueous solution, and note how much of each is taken up by water.
+
+## Common Misconceptions
+- The Raman shift of a band changes when a different laser is used. (The shift in cm⁻¹ is set by the vibration and stays the same for any excitation wavelength. Only the absolute wavelength of the scattered light moves.)
+- More laser power always gives a better Raman spectrum. (Higher power can heat or burn the sample, and fluorescence from the sample or impurities can swamp the Raman bands. A longer excitation wavelength, such as 785 or 1064 nm, often reduces fluorescence.)
+- SERS gives the same enhancement for any analyte and any spot. (Enhancement depends on the analyte sitting on or very near the metal and on the local nanostructure. It varies between substrates and between spots, which makes SERS quantitation difficult.)
+
 ## Questions
 
 ```yaml

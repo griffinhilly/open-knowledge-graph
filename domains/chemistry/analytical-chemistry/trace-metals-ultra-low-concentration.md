@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Trace metal analysis determines elemental concentrations at ultra-low levels (parts per billion to parts per trillion) using ICP-MS, graphite furnace atomic absorption, or electrochemical methods. Achieving ppb/ppt sensitivity and accuracy requires eliminating contamination from reagents and laboratory glassware, using ultrapure solvents, implementing pre-concentration techniques, correcting for spectral interferences, and establishing appropriate method blanks as critical quality control steps.
 
+## How It's Best Learned
+Build a contamination budget before touching a sample. List every input to the procedure, such as acid, water, vessels, pipette tips and air, and estimate what each adds. If 1 mL of acid that contains 1 µg/L of lead is diluted to 50 mL, it adds 20 ng/L of lead to every sample, four times a 5 ng/L analyte. Then measure real procedural blanks to check the estimates.
+
+## Common Misconceptions
+- Subtracting the blank removes the contamination problem. (Subtraction works only when the blank is small and steady. A large or variable blank adds uncertainty and raises the detection limit, so the source must be reduced.)
+- ICP-MS has no interferences at trace levels because it detects by mass. (Polyatomic ions such as ⁴⁰Ar³⁵Cl⁺ at m/z 75, which overlaps arsenic, and doubly charged ions can give false signals. Collision or reaction cells and correction equations deal with them.)
+- Pre-concentration lowers detection limits at no cost. (It also concentrates contamination from the resin and reagents, and incomplete recovery biases results low. Blanks and spike recoveries must pass through the same step.)
+
 ## Questions
 
 ```yaml

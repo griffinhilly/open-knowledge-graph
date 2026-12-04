@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Perturbation theory expresses corrections to energy and wave functions as a series in the perturbation strength. For weak perturbations, first-order corrections usually suffice; higher orders provide increasingly accurate results. The method applies when the system is close to a solvable reference case and builds corrections from the known solution.
 
+## How It's Best Learned
+Start with cases you can check by hand. In a particle in a box, a constant H' = V₀ across the box gives E⁽¹⁾ = V₀, which is exact. Then put V₀ over the left half only: since each |ψₙ|² has half its probability there, E⁽¹⁾ = V₀/2 for every n. Compare with a numerical solution as V₀ grows to see where first order fails.
+
+## Common Misconceptions
+- The first-order energy correction needs the corrected wave function. (E⁽¹⁾ = ⟨ψ⁽⁰⁾|H'|ψ⁽⁰⁾⟩ uses only the unperturbed state. The first-order wave function is needed starting with the second-order energy.)
+- If the first-order correction is zero, the perturbation has no effect. (Symmetry can make E⁽¹⁾ vanish, as for hydrogen's ground state in a uniform electric field. The energy shift then appears at second order.)
+- A second-order correction can raise or lower the ground-state energy. (For a nondegenerate ground state, every energy denominator is negative and every numerator is a squared magnitude, so the second-order correction cannot be positive.)
+- Like the variational method, perturbation theory gives an upper bound on the energy. (Only E⁽⁰⁾ + E⁽¹⁾ for the ground state is a bound, because it equals ⟨ψ⁽⁰⁾|H|ψ⁽⁰⁾⟩. Higher-order sums give no bound and can land above or below the exact energy.)
+
 ## Questions
 
 ```yaml
@@ -41,13 +50,13 @@ Perturbation theory expresses corrections to energy and wave functions as a seri
   type: multiple-choice
   options:
     - "The perturbation series converges faster when levels are close, making first-order corrections exact"
-    - "The energy denominators in the wave function correction terms become very large, causing the expansion to blow up and become unreliable"
+    - "The energy denominators in the wave function correction terms become very small, causing the expansion to blow up and become unreliable"
     - "The zeroth-order wave functions for close-lying levels become non-orthogonal, violating the method's assumptions"
     - "The expectation value ⟨ψ⁽⁰⁾|H'|ψ⁽⁰⁾⟩ becomes imaginary when energy gaps are small"
   answer: 1
   explanation: "The first-order wave function correction involves a sum over all other states with terms proportional to ⟨ψₖ⁽⁰⁾|H'|ψₙ⁽⁰⁾⟩ / (Eₙ⁽⁰⁾ − Eₖ⁽⁰⁾). When two levels are nearly degenerate (Eₙ ≈ Eₖ), the denominator approaches zero and the correction term diverges — the series breaks down. This is why degenerate perturbation theory must be used instead, diagonalizing H' within the degenerate subspace before applying the standard expansion."
 
-- question: "To apply first-order perturbation theory, you is expected to solve the full perturbed Schrödinger equation to obtain corrected wave functions before computing energy corrections."
+- question: "To apply first-order perturbation theory, you must solve the full perturbed Schrödinger equation to obtain corrected wave functions before computing energy corrections."
   type: true-false
   answer: false
   explanation: "This is exactly what perturbation theory avoids. The first-order energy correction E⁽¹⁾ = ⟨ψ⁽⁰⁾|H'|ψ⁽⁰⁾⟩ uses only the unperturbed wave function — no new differential equation is solved. You compute an integral using the solution you already know. This is the central practical value of perturbation theory: you can estimate energy shifts without solving an intractable new problem, as long as the perturbation is genuinely small."

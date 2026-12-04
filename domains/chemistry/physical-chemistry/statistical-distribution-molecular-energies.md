@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 At thermal equilibrium, molecular energies follow the Boltzmann distribution: the fraction of molecules in state i is proportional to exp(-Eᵢ/kT). This distribution predicts what fraction of molecules have sufficient energy for reaction (explains temperature dependence of rates), which rotational/vibrational levels are populated (explains spectra), and macroscopic thermodynamic properties. The Boltzmann distribution is the bridge between microscopic quantum states and macroscopic thermodynamics.
 
+## How It's Best Learned
+Compute populations on real energy ladders. At 298 K, kT ≈ 207 cm⁻¹, so the first excited level of a 2000 cm⁻¹ vibration holds about 6 × 10⁻⁵ of the ground-state population, while a 200 cm⁻¹ vibration gives about 0.38. Then repeat for rotational levels with the (2J+1) degeneracy included, and find the J where population peaks.
+
+## Common Misconceptions
+- The population of an energy level is set by exp(−E/kT) alone. (That factor applies to each state. A level with g states has population proportional to g·exp(−E/kT), which is why rotational populations peak above J = 0.)
+- At a high enough temperature, excited states become more populated than the ground state. (At any positive temperature, each higher-energy state holds fewer molecules than each lower one. A population inversion, as in a laser, is not thermal equilibrium.)
+- Doubling the temperature doubles the fraction of molecules above Ea. (The fraction goes roughly as exp(−Ea/kT). When Ea is many times kT, doubling T multiplies that fraction by a very large factor.)
+
 ## Questions
 
 ```yaml
@@ -44,10 +52,10 @@ At thermal equilibrium, molecular energies follow the Boltzmann distribution: th
   options:
     - "Doubling the number of molecules in the container"
     - "Doubling the absolute temperature T, because kT doubles and the Boltzmann factor exp(−E_a/kT) increases substantially"
-    - "Cutting the activation energy E_a in half has no more effect than doubling T"
+    - "Lowering the activation energy E_a by 1 kJ/mol"
     - "Increasing pressure at constant temperature, because higher pressure compresses the distribution"
   answer: 1
-  explanation: "The fraction of molecules exceeding E_a scales as exp(−E_a/kT). Doubling T halves E_a/kT in the exponent, dramatically increasing this fraction. For E_a = 50 kJ/mol at 300 K: exp(−50/2.49) ≈ 1.3 × 10⁻⁹. At 600 K: exp(−50/4.99) ≈ 3.6 × 10⁻⁵ — a 27,000-fold increase. This exponential sensitivity to T is why small temperature increases cause large rate accelerations."
+  explanation: "The fraction of molecules exceeding E_a scales as exp(−E_a/kT). Doubling T halves E_a/kT in the exponent, dramatically increasing this fraction. For E_a = 50 kJ/mol at 300 K: exp(−50/2.49) ≈ 2.0 × 10⁻⁹. At 600 K: exp(−50/4.99) ≈ 4.4 × 10⁻⁵ — a more than 20,000-fold increase. This exponential sensitivity to T is why small temperature increases cause large rate accelerations."
 
 - question: "The partition function Z = Σ exp(−Eᵢ/kT) is merely a normalization constant that ensures probabilities sum to 1."
   type: true-false
@@ -69,7 +77,7 @@ At thermal equilibrium, molecular energies follow the Boltzmann distribution: th
 
 From your work on the Maxwell-Boltzmann distribution, you already know that molecules in a gas do not all move at the same speed — there is a spread of velocities described by a characteristic bell-shaped curve that shifts and broadens with temperature. The **Boltzmann distribution** generalizes this idea from molecular speeds to any form of energy: translational, rotational, vibrational, or electronic. The central claim is deceptively simple: at thermal equilibrium, the probability of a molecule occupying a quantum state with energy Eᵢ is proportional to exp(−Eᵢ/kT), where k is Boltzmann's constant and T is absolute temperature.
 
-The exponential factor exp(−Eᵢ/kT) is the heart of the distribution and deserves careful intuition. It says that higher-energy states are always less probable than lower-energy states, but the ratio depends on how the energy compares to kT. If Eᵢ is much smaller than kT, the exponential is close to 1 and the state is nearly as populated as the ground state. If Eᵢ is much larger than kT, the exponential is vanishingly small and essentially no molecules reach that state. The quantity kT acts as a **thermal energy scale** — at room temperature (298 K), kT ≈ 2.5 kJ/mol, which is enough to populate many rotational levels but far too small to excite most vibrational modes. This is why molecules rotate freely at room temperature but vibrate only when heated significantly.
+The exponential factor exp(−Eᵢ/kT) is the heart of the distribution and deserves careful intuition. It says that higher-energy states are always less probable than lower-energy states, but the ratio depends on how the energy compares to kT. If Eᵢ is much smaller than kT, the exponential is close to 1 and the state is nearly as populated as the ground state. If Eᵢ is much larger than kT, the exponential is vanishingly small and essentially no molecules reach that state. The quantity kT acts as a **thermal energy scale** — at room temperature (298 K), kT ≈ 2.5 kJ/mol, which is enough to populate many rotational levels but far too small to excite most vibrational modes. This is why many rotational levels are populated at room temperature, while most molecules stay in the vibrational ground state until heated significantly.
 
 To get the actual fraction of molecules in a particular state, you divide by the **partition function** Z = Σ exp(−Eᵢ/kT), which sums the Boltzmann factors over all accessible states. The partition function is a normalization constant, but it is far more than bookkeeping — it encodes all the thermodynamic information about the system. Once you know Z, you can derive the average energy, entropy, heat capacity, and free energy through straightforward calculus. For example, the average energy is simply ⟨E⟩ = kT² × (∂ ln Z/∂T), and the entropy is S = k ln Z + ⟨E⟩/T. The partition function is the single most important quantity in statistical mechanics.
 

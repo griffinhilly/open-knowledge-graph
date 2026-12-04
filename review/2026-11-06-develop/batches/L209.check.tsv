@@ -1,0 +1,9 @@
+domains/chemistry/analytical-chemistry/uncertainty-in-analytical-measurement.md	how	5	0	ok
+domains/chemistry/analytical-chemistry/uncertainty-in-analytical-measurement.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/uncertainty-in-analytical-measurement.md	old:q:3	2	2	fixed	stem "reducing each individual source by 50%" keyed false, but under root-sum-of-squares halving every source halves the total exactly; stem now "any one source"; explanation's "far more effective than across-the-board reductions" also false and reworded
+domains/chemistry/analytical-chemistry/uncertainty-in-analytical-measurement.md	old:q:1	1	1	fixed	stem said 78% of "uncertainty" while the explanation treats 78% as a share of variance; stem now says variance (combined uncertainty squared)
+domains/chemistry/analytical-chemistry/voltammetry-and-electrochemical-stripping.md	how	3	0	ok
+domains/chemistry/analytical-chemistry/voltammetry-and-electrochemical-stripping.md	mis	6	0	ok
+domains/chemistry/analytical-chemistry/voltammetry-and-electrochemical-stripping.md	old:q:2	1	1	fixed	stem "generally improves sensitivity" keyed false, but its own explanation and the Explainer say longer deposition improves sensitivity; stem now "always" so the saturation/intermetallic caveat makes false correct
+domains/chemistry/analytical-chemistry/voltammetry-and-electrochemical-stripping.md	old:ex	1	1	fixed	"routinely achieving detection limits that rival or exceed those of ICP-MS": ICP-MS reaches lower limits for most elements; now "for metals such as lead and cadmium, can approach those of ICP-MS"
+domains/chemistry/analytical-chemistry/voltammetry-and-electrochemical-stripping.md	old:core	1	0	noted	"stripping at a controlled potential" can read as a fixed potential; stripping uses a potential sweep or pulse waveform under potentiostatic control. Not edited.

@@ -24,7 +24,13 @@ status: validated
 Quantum vibrational states are quantized: E_v = ℏω(v + 1/2) where v = 0, 1, 2,... IR-active transitions require Δv = ±1 and a change in dipole moment along the vibration. Overtones (Δv = ±2, ±3,...) are typically forbidden or very weak. Hot bands from thermally populated excited states appear at lower frequency than fundamental transitions.
 
 ## How It's Best Learned
-Measure IR spectrum of a diatomic or small polyatomic molecule; identify fundamental, overtone, and hot band transitions. Relate intensities to Franck-Condon factors and dipole moment derivatives.
+Measure IR spectrum of a diatomic or small polyatomic molecule; identify fundamental, overtone, and hot band transitions. Relate intensities to dipole moment derivatives and anharmonicity.
+
+## Common Misconceptions
+- In the v = 0 state, the molecule sits still at its equilibrium bond length. (The ground state has energy ½ℏω and a spread of bond lengths, so the molecule does not sit at rest at the minimum.)
+- A molecule with no permanent dipole has no IR-active vibrations. (What matters is whether the dipole changes during the vibration. CO₂ has no permanent dipole, yet its antisymmetric stretch and bend are IR active.)
+- Overtones appear at exact multiples of the fundamental frequency. (Anharmonicity shrinks the level spacing at higher v, so the first overtone falls a little below twice the fundamental.)
+- An IR-inactive vibration cannot be seen by any spectroscopy. (Modes that leave the dipole unchanged can still appear in Raman spectra if they change the polarizability, as CO₂'s symmetric stretch does.)
 
 ## Questions
 

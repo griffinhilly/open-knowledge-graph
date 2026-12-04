@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Combined IR, NMR, and UV-Vis spectroscopy enables unambiguous structural determination of organic compounds through functional group identification, connectivity mapping, and confirmation of conjugation and aromatic character.
 
+## How It's Best Learned
+Work unknowns in a fixed order from a given molecular formula: degrees of unsaturation, then IR functional groups, then NMR fragments, then a UV-Vis check. For C₄H₈O, the formula gives one degree of unsaturation. A band at 1715 cm⁻¹ plus ¹H signals of a 3H singlet, a 2H quartet and a 3H triplet fit butanone. Then explain why butanal does not fit.
+
+## Common Misconceptions
+- A band near 1715 cm⁻¹ identifies a ketone. (Aldehydes, esters and carboxylic acids also absorb in the carbonyl region. Other IR bands and the ¹H NMR spectrum are needed to tell them apart.)
+- The number of ¹H NMR peaks equals the number of hydrogens. (Peaks count distinct hydrogen environments. Integration gives how many hydrogens sit in each.)
+- A signal is split by every hydrogen nearby, including equivalent ones. (Equivalent hydrogens do not split one another. O–H protons often show no splitting because they exchange quickly.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,12 @@ Molecular orbitals are classified by symmetry labels (σ, π, δ) and point grou
 ## How It's Best Learned
 Classify orbitals for small molecules (N₂, CO₂, H₂O) using point group operations. Construct MO diagrams using symmetry constraints and compare with ab initio calculations.
 
+## Common Misconceptions
+- Two orbitals that are close in energy will mix even if their symmetries differ. (Overlap between orbitals of different irreducible representations is zero by symmetry, so they do not mix at any energy gap. Energy closeness sets how much orbitals of matching symmetry mix.)
+- A central-atom orbital mixes with each outer-atom orbital one at a time. (The outer-atom orbitals are first combined into symmetry-adapted linear combinations. Each central-atom orbital mixes only with combinations of its own symmetry, such as the H 1s difference combination in water.)
+- The labels σ, π and δ apply to the orbitals of any molecule. (They are full symmetry labels only for linear molecules. Nonlinear molecules use the irreducible representation labels of their point group, such as a₁, b₂ or e.)
+- Orbitals of the same symmetry can cross freely as the geometry changes. (Same-symmetry orbitals interact and push apart, giving an avoided crossing. Only orbitals of different symmetry can cross on a correlation or Walsh diagram.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +75,7 @@ Classify orbitals for small molecules (N₂, CO₂, H₂O) using point group ope
 
 From group theory you know how to assign a molecule to its point group and work with symmetry operations, and from molecular orbital theory you know that atomic orbitals combine to form bonding and antibonding molecular orbitals. This topic connects the two: symmetry labels tell you which atomic orbitals are *allowed* to combine and which are forbidden from mixing, turning MO construction from guesswork into a systematic procedure.
 
-The core principle is the **symmetry matching rule**: only atomic orbitals (or symmetry-adapted linear combinations of atomic orbitals) that belong to the same **irreducible representation** of the molecular point group can have nonzero overlap and therefore combine into molecular orbitals. Consider water (C₂ᵥ point group). The oxygen 2pz orbital transforms as the b₂ irreducible representation, and so does a specific combination of the two hydrogen 1s orbitals (their difference). Because they share the same symmetry label, they can mix to form a bonding MO and an antibonding MO. The oxygen 2px orbital transforms as b₁ — no hydrogen combination has that symmetry, so it remains a nonbonding lone pair. Symmetry alone, without any calculation, tells you which interactions are possible and which are zero by symmetry.
+The core principle is the **symmetry matching rule**: only atomic orbitals (or symmetry-adapted linear combinations of atomic orbitals) that belong to the same **irreducible representation** of the molecular point group can have nonzero overlap and therefore combine into molecular orbitals. Consider water (C₂ᵥ point group). The oxygen 2py orbital transforms as the b₂ irreducible representation, and so does a specific combination of the two hydrogen 1s orbitals (their difference). Because they share the same symmetry label, they can mix to form a bonding MO and an antibonding MO. The oxygen 2px orbital transforms as b₁ — no hydrogen combination has that symmetry, so it remains a nonbonding lone pair. Symmetry alone, without any calculation, tells you which interactions are possible and which are zero by symmetry.
 
 The familiar labels **σ**, **π**, and **δ** are themselves symmetry classifications for linear molecules. A σ orbital is symmetric with respect to rotation about the bond axis (it belongs to the totally symmetric representation of the C∞ᵥ or D∞ₕ point group). A π orbital has a single nodal plane containing the bond axis and changes sign under 180° rotation — it belongs to a doubly degenerate representation. A δ orbital has two nodal planes and appears in transition metal complexes. For nonlinear molecules, you replace these simple labels with the irreducible representation labels of the appropriate point group (a₁, b₂, e, t₂, etc.), but the underlying logic is identical: the symmetry label tells you the orbital's behavior under every symmetry operation of the molecule.
 

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Voltammetry and stripping methods apply controlled-potential electrochemistry to measure electroactive analytes. Anodic/cathodic stripping analysis provides trace metal determination (ppb to ppt levels) by concentrating the analyte through electrodeposition followed by stripping at a controlled potential while measuring current, dramatically improving sensitivity.
 
+## How It's Best Learned
+Work a standard-addition ASV determination of lead. Plot stripping peak current against added lead and extrapolate the line to the x-axis. Peaks of 2.0, 4.0 and 6.0 µA after adding 0, 5 and 10 µg/L give a slope of 0.4 µA per µg/L, so the sample holds 2.0 ÷ 0.4 = 5 µg/L. Then compare peaks at two deposition times.
+
+## Common Misconceptions
+- ASV measures the total amount of metal in the sample. (It responds mainly to the labile fraction that can reach the electrode and be reduced. Metal held in strong complexes or particles may not deposit unless the sample is digested first.)
+- Each metal strips at one fixed potential in any solution. (Peak potentials shift with the electrolyte, pH, complexing agents and electrode material. Peaks are identified against standards run in the same medium.)
+- Dissolved oxygen does not affect the measurement. (Oxygen is reduced at the electrode and adds a large background current. Solutions are usually purged with nitrogen or argon before deposition.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Voltammetry and stripping methods apply controlled-potential electrochemistry to
   answer: 1
   explanation: "ASV works in two phases: (1) deposition — holding a sufficiently negative potential reduces dissolved metal cations (e.g., Pb²⁺ → Pb⁰) and plates them onto the electrode; (2) stripping — sweeping the potential in the positive (anodic) direction oxidizes the deposited metal back into solution. The resulting oxidation current peak identifies the metal (via its characteristic stripping potential) and quantifies it (via peak height or area)."
 
-- question: "A longer deposition time in stripping analysis generally improves sensitivity because more analyte accumulates on the electrode."
+- question: "A longer deposition time in stripping analysis always improves sensitivity because more analyte accumulates on the electrode."
   type: true-false
   answer: false
   explanation: "While longer deposition time does increase analyte accumulation — improving sensitivity — it can also lead to electrode saturation or, when multiple metals are present, to intermetallic compound formation between co-deposited metals. Intermetallics shift or distort stripping peaks, degrading selectivity. In practice, deposition time must be optimized rather than simply maximized."
@@ -70,4 +78,4 @@ The technique works in two phases. During the **deposition step**, you hold the 
 
 **Anodic stripping voltammetry (ASV)** deposits metal cations by reduction and then strips them by anodic (oxidizing) sweep — ideal for metals like lead, cadmium, copper, and zinc. **Cathodic stripping voltammetry (CSV)** works in reverse, depositing an insoluble compound on the electrode surface during oxidation and stripping it cathodically — useful for anions like halides and sulfide. The choice depends on the electrochemistry of the target analyte. In both cases, the stripping peak potential identifies the metal, and the peak area or height is proportional to its concentration.
 
-Practical considerations connect to electrochemical kinetics. Deposition time, stirring rate, electrode material, and solution composition all affect how efficiently analyte accumulates. Longer deposition times improve sensitivity but can lead to electrode saturation or intermetallic compound formation when multiple metals co-deposit. Modern variants like **square-wave** and **differential-pulse stripping** further enhance sensitivity by discriminating against capacitive background current. The result is one of the most sensitive methods available for trace metal analysis — routinely achieving detection limits that rival or exceed those of ICP-MS, using equipment that is portable and inexpensive.
+Practical considerations connect to electrochemical kinetics. Deposition time, stirring rate, electrode material, and solution composition all affect how efficiently analyte accumulates. Longer deposition times improve sensitivity but can lead to electrode saturation or intermetallic compound formation when multiple metals co-deposit. Modern variants like **square-wave** and **differential-pulse stripping** further enhance sensitivity by discriminating against capacitive background current. The result is one of the most sensitive methods available for trace metal analysis — with detection limits that, for metals such as lead and cadmium, can approach those of ICP-MS, using equipment that is portable and inexpensive.

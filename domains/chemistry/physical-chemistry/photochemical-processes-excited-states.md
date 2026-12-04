@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Photochemical reactions are initiated when molecules absorb photons and reach excited electronic states with different chemical properties than ground states. Excited states can undergo unimolecular decomposition, bimolecular reactions, or isomerization with rate constants often orders of magnitude different from ground state. Key photochemical processes include photosynthesis, vision, photopolymerization, and atmospheric chemistry. Understanding excited state reactivity requires knowledge of potential energy surfaces and radiationless decay pathways.
 
+## How It's Best Learned
+Sketch ground- and excited-state potential energy curves for one bond, once with a bound excited state and once with a repulsive one. Follow the molecule after a vertical absorption on each. Then compute a quantum yield from scratch: convert absorbed light power and exposure time into moles of photons using E = hc/λ, and divide moles of product by moles of photons.
+
+## Common Misconceptions
+- An excited molecule is the same molecule with extra energy, like a hot one. (It has a different electron configuration, so its bond strengths, geometry and reactivity can differ. Heating keeps molecules on the ground-state surface.)
+- Any light with enough energy can drive a photoreaction. (Only absorbed light can act, which is the Grotthuss-Draper law. The photon energy has to fall within an absorption band of the molecule, or of a sensitizer that passes the energy on.)
+- A quantum yield above 1 means one photon excited several molecules at once. (Each primary step uses one photon. Yields above 1 come from secondary reactions, such as radical chains, that consume more molecules after the primary step.)
+- Every absorbed photon leads to reaction. (Excited states also lose energy by fluorescence, internal conversion and intersystem crossing, so the quantum yield of a photoreaction is often well below 1.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Photochemical reactions are initiated when molecules absorb photons and reach ex
     - "The measurement overcounts photon absorption by a factor of 1,000 due to scattering"
     - "The reaction rate is 1,000 times faster than predicted from activation energy alone"
   answer: 1
-  explanation: "Quantum yield = (number of molecules undergoing a process) / (number of photons absorbed). A value greater than 1.0 is possible only for chain reactions: the primary photochemical step consumes exactly one photon per molecule (Stark-Einstein law), but that one event can initiate a cascade of thermal chain reactions. Quantum yields in the hundreds to thousands are observed in photoinitiated radical chain reactions like HCl synthesis from H₂ and Cl₂."
+  explanation: "Quantum yield = (number of molecules undergoing a process) / (number of photons absorbed). A value greater than 1.0 requires secondary reactions after the primary step, and large values come from chain reactions: the primary photochemical step consumes exactly one photon per molecule (Stark-Einstein law), but that one event can initiate a cascade of thermal chain reactions. Quantum yields in the hundreds to thousands are observed in photoinitiated radical chain reactions like HCl synthesis from H₂ and Cl₂."
 
 - question: "According to the Stark-Einstein law, the primary photochemical step requires exactly one photon per molecule that undergoes the primary process."
   type: true-false
@@ -59,7 +68,7 @@ Photochemical reactions are initiated when molecules absorb photons and reach ex
 - question: "Why can a photon sometimes enable a chemical reaction that high temperatures cannot bring about, even when the thermal energy available would be comparable in magnitude?"
   type: short-answer
   answer: "Temperature determines the energy distribution of molecules on the ground-state potential energy surface. No matter how high the temperature, molecules remain on that same surface — they simply have more kinetic energy along it. A photon does something different: it promotes the molecule to a completely different excited-state potential energy surface where the bonding structure, barrier heights, and reaction pathways are entirely different. A reaction that has a prohibitive barrier on the ground-state surface may have no barrier at all on the excited-state surface, making the reaction spontaneous once the photon is absorbed."
-  explanation: "This is the core insight of photochemistry: photons provide access to new potential energy surfaces, not just more energy on the old one. The ozone photodissociation example illustrates it clearly — O₃ is thermally stable but photodissociates readily under UV because the excited state lands on a repulsive surface with no barrier to dissociation. Heating O₃ does not achieve the same result because the ground-state surface has a significant dissociation barrier."
+  explanation: "This is the core insight of photochemistry: photons provide access to new potential energy surfaces, not just more energy on the old one. The ozone photodissociation example illustrates it — O₃ photodissociates readily under UV because the excited state lands on a repulsive surface with no barrier to dissociation, while thermal dissociation must climb the full O₂–O bond energy on the ground-state surface."
 ```
 
 ## Explainer
@@ -70,4 +79,4 @@ The fate of an excited molecule is governed by a competition between several pro
 
 Two foundational laws frame all photochemistry. The **Grotthuss-Draper law** states that only absorbed light can cause a chemical change — photons that pass through or scatter off a sample do nothing. The **Stark-Einstein law** (the law of photochemical equivalence) states that each molecule that undergoes a photochemical primary process absorbs exactly one photon. The **quantum yield** then measures efficiency: it is the number of molecules that undergo a particular process divided by the number of photons absorbed. Quantum yields can exceed 1.0 for chain reactions (where one photon-initiated radical triggers many subsequent thermal reactions) but the primary photochemical step itself consumes exactly one photon per molecule.
 
-Consider a concrete example: the photodissociation of ozone in the atmosphere. An O₃ molecule absorbs an ultraviolet photon, reaching an excited state where the O–O bond is dramatically weakened compared to the ground state. The excited molecule slides along a repulsive potential energy surface and dissociates into O₂ and an oxygen atom — a reaction that would require enormous thermal energy but happens readily with UV light. This single process is responsible for the protective function of the ozone layer. Similar logic applies to vision (photoisomerization of retinal), photosynthesis (charge separation in chlorophyll), and photopolymerization (radical generation from photoinitiators). In each case, the photon provides not just energy but *access to an entirely different potential energy surface* where new chemistry becomes possible.
+Consider a concrete example: the photodissociation of ozone in the atmosphere. An O₃ molecule absorbs an ultraviolet photon, reaching an excited state where the O–O bond is dramatically weakened compared to the ground state. The excited molecule slides along a repulsive potential energy surface and dissociates into O₂ and an oxygen atom. This single process is responsible for the protective function of the ozone layer. Similar logic applies to vision (photoisomerization of retinal), photosynthesis (charge separation in chlorophyll), and photopolymerization (radical generation from photoinitiators). In each case, the photon provides not just energy but *access to an entirely different potential energy surface* where new chemistry becomes possible.

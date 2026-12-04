@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Surface and interfacial tension γ arise from unbalanced intermolecular forces at boundaries. The Gibbs adsorption equation (dγ = −Σ Γᵢ dμᵢ) relates surface tension to surface excess (Gibbs surface concentration). Thermodynamic analysis of interfaces predicts wetting, capillarity, and spontaneous adsorption, underpinning colloid stability, detergency, and material design.
 
+## How It's Best Learned
+Get a surface excess from data. Plot γ against ln c for a nonionic surfactant below its critical micelle concentration and apply Γ = −(1/RT)(dγ/d ln c). At 298 K, a slope of −0.010 N/m gives Γ ≈ 4.0 × 10⁻⁶ mol/m², about 0.41 nm² per adsorbed molecule. Then derive Young's equation by moving a contact line a small distance and summing the interfacial energy changes.
+
+## Common Misconceptions
+- The surface excess is the concentration of solute in the surface layer. (Γ is measured relative to a reference where bulk concentrations hold right up to a dividing surface. It can be negative, as for many inorganic salts, which raise the surface tension of water.)
+- Surface tension keeps falling as more surfactant is added. (Above the critical micelle concentration, added surfactant mostly forms micelles, and γ levels off.)
+- Whether a liquid wets a surface depends on the liquid alone. (The contact angle depends on all three interfacial tensions, so the same liquid can spread on one solid and bead up on another.)
+- Surface tension is a fixed property of a liquid. (It falls as temperature rises and reaches zero at the critical point, where liquid and vapor become indistinguishable.)
+
 ## Questions
 
 ```yaml

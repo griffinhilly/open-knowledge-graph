@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Quantitative UV-Vis spectroscopy applies Beer's law to measure analyte concentration from light absorption at specific wavelengths. Advanced topics include handling non-linear responses at high absorbance, derivative spectroscopy for overlapping bands, and multi-wavelength analysis using chemometrics to improve selectivity in complex pharmaceutical and biological samples.
 
+## How It's Best Learned
+Solve a two-component mixture by hand. In a 1 cm cell, let X and Y have ε values of 1000 and 200 L mol⁻¹ cm⁻¹ at λ₁, and 100 and 800 at λ₂. A mixture that reads A = 0.580 at λ₁ and A = 0.370 at λ₂ gives two equations. Their solution is 5.0 × 10⁻⁴ M X and 4.0 × 10⁻⁴ M Y.
+
+## Common Misconceptions
+- Absorbances in a mixture add up even when the species react with each other. (Additivity holds only when the species do not interact. Complex formation or an acid-base reaction between them changes which species absorb.)
+- A cloudy sample can be read as long as it looks only slightly hazy. (Particles scatter light away from the detector, which the instrument records as extra absorbance. Samples are filtered or centrifuged, or a scatter correction is applied.)
+- Derivative spectra improve the signal with no cost. (Differentiation sharpens features and removes broad baselines, but it also amplifies noise. Smoothing and a careful choice of derivative order are needed.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ Quantitative UV-Vis spectroscopy applies Beer's law to measure analyte concentra
   answer: 1
   explanation: "At A ≈ 1.9, real deviations from Beer's law are almost certain: solute-solute interactions alter the effective molar absorptivity, stray light creates a false floor on transmittance readings, and detector response may be nonlinear. Extrapolating beyond the calibration range compounds these errors. The correct approach is to dilute the sample until its absorbance falls within the validated linear range (typically 0.1–0.9), then read its concentration from the calibration curve. The linear calibration is not valid outside the range where linearity was verified."
 
-- question: "Why is λ_max the preferred measurement wavelength in quantitative UV-Vis spectroscopy?"
+- question: "Apart from sensitivity, what makes λ_max the preferred measurement wavelength in quantitative UV-Vis spectroscopy?"
   type: multiple-choice
   options:
     - "The molar absorptivity ε is always known at λ_max, eliminating the need for calibration standards"
@@ -46,7 +54,7 @@ Quantitative UV-Vis spectroscopy applies Beer's law to measure analyte concentra
     - "The absorption band is flattest at its peak, so small errors in the wavelength setting cause minimal errors in the measured absorbance"
     - "λ_max guarantees the highest sensitivity: the largest change in absorbance per unit concentration change"
   answer: 2
-  explanation: "λ_max is chosen primarily for precision, not just sensitivity. At the peak of an absorption band, the slope of absorbance vs. wavelength is near zero — so if the monochromator drifts slightly or is set imprecisely, the resulting absorbance error is minimal. On the steep sides of the band, the same wavelength error causes a large absorbance error, degrading reproducibility. Sensitivity (option D) is maximized at λ_max, but that benefit is secondary to the precision advantage. Options A and B are false: calibration standards are still required, and Beer's law applies at any wavelength."
+  explanation: "λ_max is chosen for precision as well as sensitivity. At the peak of an absorption band, the slope of absorbance vs. wavelength is near zero — so if the monochromator drifts slightly or is set imprecisely, the resulting absorbance error is minimal. On the steep sides of the band, the same wavelength error causes a large absorbance error, degrading reproducibility. Sensitivity (option D) is also maximized at λ_max, but the question asks for the other advantage. Options A and B are false: calibration standards are still required, and Beer's law applies at any wavelength."
 
 - question: "Beer's law predicts a perfectly linear relationship between absorbance and concentration at any concentration level."
   type: true-false

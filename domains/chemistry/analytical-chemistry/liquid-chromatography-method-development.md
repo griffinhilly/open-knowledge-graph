@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 HPLC method development involves selecting stationary phase chemistry (C18, phenyl, ion-exchange), mobile phase composition, pH, and flow rate to achieve baseline separation of target analytes. Success relies on understanding analyte ionization and hydrophobic character.
 
+## How It's Best Learned
+Use a two-compound test mix: a neutral compound and a carboxylic acid with a pKa near 4.5. Run the same 5–95% organic scouting gradient at pH 3 and at pH 7. The neutral peak barely moves, while the acid elutes much earlier at pH 7 because it is now ionized. Then change one variable at a time and log its effect on resolution of the closest pair.
+
+## Common Misconceptions
+- Changing the organic percentage moves all peaks earlier or later but keeps their order. (Solvent strength can change selectivity, and peaks of different chemical types can swap places. Switching from acetonitrile to methanol changes selectivity even more.)
+- A longer column or a shallower gradient will fix any pair of co-eluting peaks. (These raise efficiency or spread the peaks, but resolution grows only with the square root of plate number. If the two compounds behave almost the same on the phase, changing the column chemistry, pH or organic solvent is usually more effective.)
+- Mobile-phase pH can be set wherever the separation looks best. (Conventional silica-based columns tolerate a limited pH range, often about 2 to 8. Outside it the bonded phase hydrolyzes or the silica dissolves, unless the column is built for wider pH.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ HPLC method development involves selecting stationary phase chemistry (C18, phen
     - "The flow rate is too fast for the column"
     - "The organic solvent percentage is too high"
   answer: 1
-  explanation: "When mobile phase pH is near the analyte's pKa, the compound exists as a mixture of ionized and neutral forms simultaneously. These two forms have different interactions with the stationary phase and therefore different retention, producing broad, distorted peaks. The fix is to move the pH at least 2 units from the pKa — below 5.5 (fully neutral) or above 9.5 (fully ionized) — to ensure a single, reproducible form. The other options can cause peak problems but don't explain the specific pattern caused by mixed ionization."
+  explanation: "When mobile phase pH is near the analyte's pKa, the compound exists as a mixture of ionized and neutral forms simultaneously. These two forms have different interactions with the stationary phase and therefore different retention, producing broad, distorted peaks. The fix is to move the pH at least 2 units from the pKa — below 5.5 or above 9.5 (which side gives the neutral form depends on whether the compound is an acid or a base, and pH 9.5 needs a column rated for high pH) — to ensure a single, reproducible form. The other options can cause peak problems but don't explain the specific pattern caused by mixed ionization."
 
 - question: "In HPLC method development, what is the primary purpose of a gradient scouting run (e.g., 5–95% organic solvent over 15–20 minutes)?"
   type: multiple-choice
@@ -60,7 +68,7 @@ HPLC method development involves selecting stationary phase chemistry (C18, phen
 - question: "Why does setting the mobile phase pH at least 2 units away from an analyte's pKa improve peak shape and retention reproducibility?"
   type: short-answer
   answer: "When pH is within 2 units of the pKa, the analyte exists as a mixture of ionized and neutral forms. These forms have different affinities for the stationary phase, producing different retention times and effectively broadening or splitting the peak. At pH ≥2 units from the pKa, the analyte is essentially 100% in one form (fully ionized or fully neutral), giving a single, well-defined interaction with the stationary phase and a sharp, reproducible peak."
-  explanation: "This is the Henderson-Hasselbalch relationship applied practically: at pH = pKa ± 2, the compound is >99% in one ionization state. The result is both better peak shape (single-form chromatography) and better reproducibility (small pH drifts don't shift the ionization ratio). This is why method developers 'bracket' the pKa by a large margin rather than working near it."
+  explanation: "This is the Henderson-Hasselbalch relationship applied practically: at pH = pKa ± 2, the compound is about 99% in one ionization state. The result is both better peak shape (single-form chromatography) and better reproducibility (small pH drifts don't shift the ionization ratio). This is why method developers 'bracket' the pKa by a large margin rather than working near it."
 ```
 
 ## Explainer

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Phase diagrams map equilibrium regions for solid, liquid, and gas phases as functions of temperature and pressure. The Clausius-Clapeyron equation quantitatively describes how phase boundaries shift with temperature based on enthalpy and entropy of phase transitions. Triple points, critical points, and phase boundaries reveal fundamental information about molecular interactions and thermodynamic stability. Phase diagrams predict what form a substance will take under any given conditions.
 
+## How It's Best Learned
+Plot ln P against 1/T for one liquid's vapor-pressure data. The slope is −ΔH_vap/R, so a straight-line fit gives ΔH_vap. Then use the Clapeyron form, dP/dT = ΔH/(TΔV), to sketch each boundary on a P-T diagram. Check that the solid-liquid line comes out steep because ΔV is small, and that water's tilts left because its ΔV of melting is negative.
+
+## Common Misconceptions
+- The integrated Clausius-Clapeyron equation works for every phase boundary. (It assumes an ideal vapor whose volume dwarfs the condensed phase, and a roughly constant ΔH. That fits liquid-gas and solid-gas lines, but solid-liquid lines need dP/dT = ΔH/(TΔV).)
+- A substance's boiling point is a fixed property. (A liquid boils where its vapor pressure equals the outside pressure, so the boiling point moves along the liquid-gas line. The normal boiling point is the value at 1 atm.)
+- A large ΔH_vap means vapor pressure changes slowly with temperature. (A larger ΔH_vap makes ln P rise more steeply with T. A high boiling point and a steep vapor-pressure curve are separate features.)
+- Enough pressure will condense any gas into a liquid. (Above the critical temperature no liquid-gas boundary exists. Compression gives a supercritical fluid without a phase transition.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +44,7 @@ Phase diagrams map equilibrium regions for solid, liquid, and gas phases as func
     - "Hydrogen bonds in liquid water are stronger than in ice, making the liquid thermodynamically preferred"
     - "The critical point for water occurs at an exceptionally high temperature and pressure"
   answer: 1
-  explanation: "For most substances the solid is denser than the liquid, so increasing pressure favors the solid phase and the solid-liquid line slopes right (positive slope). Water is anomalous because ice is less dense than liquid water — pressure therefore favors the denser liquid, and the melting point actually decreases as pressure rises, producing a negative slope. This is why ice melts under the blade of an ice skate."
+  explanation: "For most substances the solid is denser than the liquid, so increasing pressure favors the solid phase and the solid-liquid line slopes right (positive slope). Water is anomalous because ice is less dense than liquid water — pressure therefore favors the denser liquid, and the melting point actually decreases as pressure rises, producing a negative slope."
 
 - question: "A substance has a large positive enthalpy of vaporization (ΔH_vap). Compared to a substance with a small ΔH_vap, how will its vapor pressure respond to a given temperature increase?"
   type: multiple-choice
@@ -69,6 +78,6 @@ A **phase diagram** is a map of matter's preferred state. The axes are temperatu
 
 Three special features anchor every phase diagram. The **triple point** is the unique temperature-pressure combination where solid, liquid, and gas all coexist simultaneously — for water, this occurs at 0.01°C and 611 Pa. The **critical point** marks the end of the liquid-gas boundary line; above this temperature and pressure, the distinction between liquid and gas disappears entirely, producing a **supercritical fluid**. The slope of each boundary line tells you how the equilibrium shifts with changing conditions. For most substances, the solid-liquid line slopes to the right (higher pressure favors the denser solid phase), but water is famously anomalous — its solid-liquid line slopes slightly left because ice is less dense than liquid water.
 
-The **Clausius-Clapeyron equation** is what makes these boundary lines quantitative rather than qualitative. You already know the basic form from your prerequisite work: dP/dT = ΔH/(TΔV), which relates the slope of any phase boundary to the enthalpy change and volume change of the transition. For liquid-gas and solid-gas transitions, where the vapor volume is much larger than the condensed phase volume, this simplifies to the integrated form: ln(P₂/P₁) = −ΔH_vap/R × (1/T₂ − 1/T₁). This equation lets you calculate the boiling point at any pressure if you know the enthalpy of vaporization and one reference boiling point. For example, knowing water boils at 100°C at 1 atm and that ΔH_vap = 40.7 kJ/mol, you can predict that water boils at roughly 93°C in Denver (elevation ~1600 m, pressure ~0.83 atm).
+The **Clausius-Clapeyron equation** is what makes these boundary lines quantitative rather than qualitative. You already know the basic form from your prerequisite work: dP/dT = ΔH/(TΔV), which relates the slope of any phase boundary to the enthalpy change and volume change of the transition. For liquid-gas and solid-gas transitions, where the vapor volume is much larger than the condensed phase volume, this simplifies to the integrated form: ln(P₂/P₁) = −ΔH_vap/R × (1/T₂ − 1/T₁). This equation lets you calculate the boiling point at any pressure if you know the enthalpy of vaporization and one reference boiling point. For example, knowing water boils at 100°C at 1 atm and that ΔH_vap = 40.7 kJ/mol, you can predict that water boils at roughly 95°C in Denver (elevation ~1600 m, pressure ~0.83 atm).
 
 The power of combining phase diagrams with the Clausius-Clapeyron equation is that you move from reading a map to calculating the map's contours from thermodynamic data. Every phase boundary encodes a competition between enthalpy (which favors the lower-energy phase) and entropy (which favors the more disordered phase). At low temperatures, enthalpy wins and the ordered phase is stable; at high temperatures, the TΔS term dominates and the disordered phase prevails. The Clausius-Clapeyron equation captures exactly where this balance tips as a function of pressure, giving you predictive control over phase behavior in applications from freeze-drying to supercritical extraction.

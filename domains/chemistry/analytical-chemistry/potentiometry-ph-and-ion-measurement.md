@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Potentiometric measurements (pH, ion concentration) use the Nernst equation to relate electrode potential to analyte activity. Ion-selective electrodes (ISEs) for specific ions (K⁺, Ca²⁺, NO₃⁻, etc.) provide rapid, non-destructive analysis in complex matrices including biological fluids and environmental samples without reagent consumption.
 
+## How It's Best Learned
+Calibrate a pH electrode with pH 4.00 and 7.00 buffers and compute the slope. Readings of +171 mV and −6 mV give 177 mV over 3 pH units, or 59.0 mV per unit, about 99.7% of the theoretical 59.2 mV at 25 °C. Then read the same fluoride standard made up in water and in a salty matrix, with and without ionic strength adjustment buffer, and compare.
+
+## Common Misconceptions
+- A pH electrode calibrated at 25 °C reads correctly at any temperature. (The Nernst slope is proportional to absolute temperature, about 54 mV per pH unit at 0 °C and about 61.5 mV at 37 °C. Meters need temperature compensation, and buffer pH values also shift with temperature.)
+- Every ISE gives about 59 mV per tenfold change in activity. (The slope is 59.2/n mV per decade at 25 °C, so a Ca²⁺ electrode gives about 29.6 mV per decade. A given voltage error then means a larger concentration error.)
+- A glass pH electrode responds only to H⁺. (At high pH with much Na⁺ present, many glass electrodes also respond to Na⁺ and read lower than the true pH. This is called the alkaline or sodium error.)
+
 ## Questions
 
 ```yaml

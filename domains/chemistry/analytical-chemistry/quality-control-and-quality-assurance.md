@@ -25,18 +25,26 @@ status: validated
 ## Core Idea
 Quality assurance and quality control programs ensure analytical laboratories deliver reliable, defensible results through method validation, analyst training, equipment maintenance, and statistical monitoring. Control charts and proficiency testing verify ongoing performance and identify drift.
 
+## How It's Best Learned
+Build a Levey-Jennings chart from 20 control results, with lines at the mean and at ±2 and ±3 standard deviations. Then plot a new sequence that contains one point beyond 3 SD, two consecutive points beyond 2 SD on the same side, and a long run on one side of the mean. For each pattern, name the rule it breaks and whether it points to random or systematic error.
+
+## Common Misconceptions
+- Control limits should come from the method's specification or a regulatory limit. (Control limits come from the lab's own measured variability on the control material. Specification limits say what a result must meet, which is a different question.)
+- Re-running a failed control until it passes solves the problem. (Repeating until a pass hides the cause and lets bad runs through. A rule violation calls for an investigation before results are released.)
+- A clean method blank proves no sample in the batch is contaminated. (The blank shows the reagents and procedure added no analyte. Problems tied to one sample, such as its container or carryover from a high sample run before it, need other checks.)
+
 ## Questions
 
 ```yaml
-- question: "A laboratory analyzes a control sample alongside every batch. The last eight consecutive control results have all fallen on the same side of the mean — but none have exceeded the ±2 standard deviation warning limit. According to Westgard rules, what should the analyst do?"
+- question: "A laboratory analyzes a control sample alongside every batch. The last ten consecutive control results have all fallen on the same side of the mean — but none have exceeded the ±2 standard deviation warning limit. According to Westgard rules, what should the analyst do?"
   type: multiple-choice
   options:
     - "Accept the batch — all results are within warning limits so the system is in statistical control"
-    - "Reject the batch immediately — seven or more consecutive results on one side signals systematic drift requiring investigation"
+    - "Reject the batch immediately — ten consecutive results on one side (the 10x rule) signals systematic drift requiring investigation"
     - "Re-analyze only the control sample to confirm the pattern is real"
     - "Document the pattern and continue until a result exceeds the action limit"
   answer: 1
-  explanation: "Westgard rules include pattern-based triggers, not just threshold-based ones. A run of seven or more consecutive results on one side of the mean — even within ±2σ — indicates systematic drift (a shift in the method's baseline) rather than random variation. The probability of this occurring by chance is less than 1%, so it signals a real problem such as reagent degradation or instrument drift. Accepting the batch because 'no result exceeded the warning limit' misses this. This is the classic mistake of checking only individual rules while ignoring run patterns."
+  explanation: "Westgard rules include pattern-based triggers, not just threshold-based ones. A run of ten consecutive results on one side of the mean (the 10x rule) — even within ±2σ — indicates systematic drift (a shift in the method's baseline) rather than random variation. The chance of ten in a row on either side is about 0.2%, so it signals a real problem such as reagent degradation or instrument drift. Accepting the batch because 'no result exceeded the warning limit' misses this. This is the classic mistake of checking only individual rules while ignoring run patterns."
 
 - question: "A laboratory processes a real groundwater sample spiked with a known concentration of lead alongside unspiked samples. Recovery is 78%. What is the most accurate interpretation?"
   type: multiple-choice
@@ -68,7 +76,7 @@ Quality assurance and quality control programs ensure analytical laboratories de
 
 An analytical result is only useful if the people who rely on it can trust it. **Quality assurance** (QA) is the system of policies, procedures, and documentation that ensures a laboratory consistently produces reliable data, while **quality control** (QC) refers to the specific technical checks performed during and alongside each batch of analyses to verify that the system is working correctly at the time of measurement. From your study of quality assurance principles and statistical methods, you understand that individual measurements contain both random and systematic error. The QA/QC system is how a laboratory detects, quantifies, and controls those errors in routine operation.
 
-The backbone of QC in an analytical laboratory is the **control chart**. In its simplest form (the Levey-Jennings chart), you analyze a control sample — a stable, well-characterized material at a known concentration — alongside every batch of real samples. You plot each control result on a chart with the established mean at center and warning limits at ±2 standard deviations and action limits at ±3 standard deviations. As long as control results fall randomly within the warning limits, the system is in statistical control. Patterns that signal trouble include a single result beyond the action limits, two consecutive results beyond a warning limit on the same side, or a run of seven or more consecutive results on one side of the mean (indicating a systematic drift). The **Westgard rules** formalize these patterns into a decision framework that tells the analyst when to accept the batch, investigate, or reject the results and re-analyze.
+The backbone of QC in an analytical laboratory is the **control chart**. In its simplest form (the Levey-Jennings chart), you analyze a control sample — a stable, well-characterized material at a known concentration — alongside every batch of real samples. You plot each control result on a chart with the established mean at center and warning limits at ±2 standard deviations and action limits at ±3 standard deviations. As long as control results fall randomly within the warning limits, the system is in statistical control. Patterns that signal trouble include a single result beyond the action limits, two consecutive results beyond a warning limit on the same side, or a long run of consecutive results on one side of the mean (indicating a systematic drift; some rule sets use seven, while Westgard's original multirule uses ten). The **Westgard rules** formalize these patterns into a decision framework that tells the analyst when to accept the batch, investigate, or reject the results and re-analyze.
 
 Beyond control charts, a complete QC program includes several additional elements. **Method blanks** (processing a sample with no analyte through the entire procedure) verify that the reagents and equipment are not contributing contamination. **Duplicate analyses** assess precision for that specific batch. **Spiked samples** (adding a known amount of analyte to a real sample and measuring recovery) check for matrix effects and systematic bias. **Certified reference materials** (CRMs) provide an independent accuracy check because their composition has been established by authoritative bodies using multiple independent methods. Each of these QC elements targets a different failure mode: blanks catch contamination, duplicates catch precision problems, spikes catch bias, and CRMs catch systematic method errors.
 

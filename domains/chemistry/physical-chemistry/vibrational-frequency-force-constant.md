@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The vibrational frequency ν = (1/2π)√(k/μ) where k is the force constant and μ is reduced mass. Stronger bonds have larger force constants and thus higher frequencies; heavier atoms vibrate more slowly. IR spectroscopy directly measures frequencies and forces; Raman scattering accesses frequencies of symmetric vibrations. Force constants correlate with bond strength and polarity.
 
+## How It's Best Learned
+Compute k from a real spectrum. For H³⁵Cl, the fundamental near 2886 cm⁻¹ and μ ≈ 0.980 u give k = 4π²c²ν̃²μ ≈ 480 N/m. Then predict the D³⁵Cl band by multiplying by √(μ_H/μ_D), which gives about 2070 cm⁻¹, and compare with the observed band near 2091 cm⁻¹. The small gap comes from anharmonicity, which the harmonic formula leaves out.
+
+## Common Misconceptions
+- A higher stretching frequency means a stronger bond. (Frequency depends on both k and μ. C−H stretches near 3000 cm⁻¹ while the stronger C=O bond absorbs near 1700 cm⁻¹, because hydrogen is so light.)
+- The force constant is the bond dissociation energy. (k is the curvature of the potential at its minimum, and dissociation energy is the depth of the well. They often trend together but are different quantities.)
+- Vibrational frequency depends mostly on the heavier atom's mass. (It depends on the reduced mass, which is dominated by the lighter atom. Changing HCl to HBr barely changes μ, while changing H to D nearly doubles it.)
+- IR and Raman give different frequencies for the same vibration. (When a mode is active in both, it appears at the same frequency, since frequency depends only on k and μ.)
+
 ## Questions
 
 ```yaml

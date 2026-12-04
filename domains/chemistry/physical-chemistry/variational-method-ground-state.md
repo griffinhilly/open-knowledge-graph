@@ -27,6 +27,11 @@ The variational principle states that for any trial wave function, the calculate
 ## How It's Best Learned
 Use simple trial functions (e.g., exponential with adjustable decay constant) for hydrogen-like systems; minimize energy with respect to parameters and compare with exact solutions. Understand why this approach always works.
 
+## Common Misconceptions
+- An energy below the exact ground-state value means the trial function is very good. (For a normalized trial function and the correct Hamiltonian, the variational energy cannot fall below E₀. A result below E₀ signals an error, such as a normalization mistake.)
+- The variational principle bounds excited-state energies the same way it bounds the ground state. (Unconstrained minimization slides toward the ground state. An excited-state bound needs a trial function kept orthogonal to lower states, or a linear variation calculation, where the k-th root bounds the k-th exact level.)
+- A trial function has to satisfy the Schrödinger equation to be usable. (It needs only to be well-behaved and obey the boundary conditions. The method then finds the lowest-energy member of the family you chose.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +42,7 @@ Use simple trial functions (e.g., exponential with adjustable decay constant) fo
     - "ψ_A is the better approximation because it is closer to zero"
     - "ψ_B is the better approximation because it gives a lower energy, even though it is below the true value"
     - "Neither result is valid; both should be recomputed with larger basis sets"
-  answer: 2
+  answer: 0
   explanation: "The variational principle guarantees that for any trial wave function, the calculated energy is ≥ E₀. Here E₀ = −13.6 eV, so any valid result must be at or above −13.6 eV. ψ_A gives −13.2 eV (above E₀, valid upper bound) and ψ_B gives −13.8 eV — which is BELOW the true ground state energy. This means either ψ_B is not properly normalized, or a computational error occurred. Option C would be correct only if both results were valid upper bounds; since −13.8 eV is below the true energy, ψ_B has violated the theorem. The lower result is not automatically better — it signals an error."
 
 - question: "A researcher adds a second adjustable parameter to a trial wave function and re-minimizes the energy. How does this affect the result?"
@@ -63,7 +68,7 @@ Use simple trial functions (e.g., exponential with adjustable decay constant) fo
 - question: "Why does the variational principle transform the quantum mechanical problem from an unsolvable differential equation into an optimization problem, and why is this useful?"
   type: short-answer
   answer: "The variational principle shows that the energy of any trial wave function is always ≥ the true ground state energy, with equality only when the trial function is exact. This means you can parameterize a trial function, compute the energy as a function of those parameters, and minimize it — without ever solving the Schrödinger equation. The minimum energy found is the best approximation available with that functional form. This is useful because optimization problems (find the minimum of E(α, β, ...)) are computationally tractable even when the differential equation is not."
-  explanation: "The key insight is that 'lower energy = better approximation' is not just a heuristic — it is a mathematical guarantee. This converts an impossible analytical problem (solving the many-electron Schrödinger equation) into a tractable numerical one (minimizing a function). Virtually all of computational quantum chemistry — Hartree-Fock, DFT, coupled cluster — rests on this foundation."
+  explanation: "The key insight is that 'lower energy = better approximation' is not just a heuristic — it is a mathematical guarantee. This converts an impossible analytical problem (solving the many-electron Schrödinger equation) into a tractable numerical one (minimizing a function). Virtually all of computational quantum chemistry — Hartree-Fock, DFT, configuration interaction — rests on this foundation."
 ```
 
 ## Explainer

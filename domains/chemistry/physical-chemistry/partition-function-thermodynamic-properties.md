@@ -24,7 +24,15 @@ status: validated
 # Partition Function and Thermodynamic Properties
 
 ## Core Idea
-The partition function Z sums all energy states weighted by Boltzmann factors: Z = Σ e^(-βE_i). All thermodynamic properties derive from Z: internal energy U = -(∂ ln Z / ∂β), entropy S = (∂ ln Z / ∂T), Helmholtz free energy A = -k_B T ln Z. The partition function is the bridge between quantum mechanics and thermodynamics.
+The partition function Z sums all energy states weighted by Boltzmann factors: Z = Σ e^(-βE_i). All thermodynamic properties derive from Z: internal energy U = -(∂ ln Z / ∂β), entropy S = k_B ln Z + k_BT(∂ ln Z / ∂T)_V, Helmholtz free energy A = -k_B T ln Z. The partition function is the bridge between quantum mechanics and thermodynamics.
+
+## How It's Best Learned
+Carry the two-level system through every formula before tackling the oscillator. From Z = 1 + e^(−βε), derive U = ε/(e^(βε) + 1), then C_V, and plot both against k_BT/ε to see the heat-capacity peak. Then check the limits from S = (U − A)/T: S → 0 as T → 0 and S → k_B ln 2 as T → ∞.
+
+## Common Misconceptions
+- Z is the number of states the system has. (Z is a Boltzmann-weighted sum, so high-energy states count for less. With the ground state at zero energy, Z estimates how many states are thermally accessible and reaches the full count only as T → ∞.)
+- Changing the zero of energy changes all the thermodynamic results. (Shifting every level by c multiplies Z by e^(−βc). That shifts U and A by c but leaves S, C_V and P unchanged.)
+- For N gas molecules, the system partition function is q^N. (That holds for distinguishable particles, such as atoms fixed in a crystal. For identical gas molecules Z = q^N/N!, and dropping the N! gives an entropy that does not scale with system size.)
 
 ## Questions
 
@@ -57,7 +65,7 @@ The partition function Z sums all energy states weighted by Boltzmann factors: Z
 - question: "The partition function Z generally equals the total number of quantum states available to the system."
   type: true-false
   answer: false
-  explanation: "Z = Σ e^{−βE_i} is a Boltzmann-weighted sum — high-energy states are exponentially suppressed. Only in the limit T → ∞ (β → 0) do all factors equal 1, making Z equal to the number of states. At any finite temperature, Z is less than the total number of states and represents the 'effective number of thermally accessible states.' A better description is that Z is a generating function, not a counter. For a harmonic oscillator with infinitely many energy levels, Z is finite at any finite temperature even though the number of states is infinite — because high levels are exponentially excluded."
+  explanation: "Z = Σ e^{−βE_i} is a Boltzmann-weighted sum — high-energy states are exponentially suppressed. Only in the limit T → ∞ (β → 0) do all factors equal 1, making Z equal to the number of states. With the ground state set to zero energy, Z at any finite temperature is less than the total number of states and represents the 'effective number of thermally accessible states.' A better description is that Z is a generating function, not a counter. For a harmonic oscillator with infinitely many energy levels, Z is finite at any finite temperature even though the number of states is infinite — because high levels are exponentially excluded."
 
 - question: "Explain why the partition function can be called a 'generating function' for thermodynamics, and what role ln Z specifically plays in extracting thermodynamic properties."
   type: short-answer

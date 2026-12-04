@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Statistical outlier detection methods (Grubbs test, Dixon's Q-test, z-score analysis, Huber robust estimation) systematically identify anomalous measurements that deviate significantly from expected data distributions. Outliers may indicate instrumental malfunction, analyst error, or genuine extreme variation; defensible outlier rejection requires pre-defined statistical acceptance criteria documented in methods SOPs, rather than ad hoc removal that can mask underlying systemic problems.
 
+## How It's Best Learned
+Start from the data set {4.52, 4.56, 4.55, 4.53, 4.87} and test 4.87 three ways: Dixon's Q, Grubbs' G and a median-based robust z-score. Then add a second high value, 4.85, and repeat. Q drops to about 0.06 and Grubbs no longer flags either value, while the median-based score still flags both. This shows masking directly.
+
+## Common Misconceptions
+- A 95% confidence level means a flagged value is 95% certain to be an error. (It means a value that extreme would appear by chance in about 5% of normal data sets of that size. The test does not give the probability that the value is wrong.)
+- An outlier test can be run again and again until no outliers remain. (Each removal shrinks the spread and makes the next value look extreme, so repeated testing discards good data. Many procedures limit the number of rejections or switch to robust methods.)
+- Dixon's and Grubbs' tests work for any distribution. (Both assume the valid data are roughly normal. With skewed data, such as trace results near a detection limit, a valid high value can be flagged.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Statistical outlier detection methods (Grubbs test, Dixon's Q-test, z-score anal
 - question: "Pre-specifying outlier rejection criteria in a method SOP before any data are collected is a defensible practice requirement, not just a procedural formality."
   type: true-false
   answer: true
-  explanation: "This is the central principle of defensible outlier treatment. Specifying criteria in advance prevents the most common form of inadvertent data manipulation: choosing a test, confidence level, or threshold after seeing which value would be eliminated. Regulatory authorities (GLP, FDA, ISO 17025) require documented, pre-specified criteria precisely because post-hoc decisions — even well-intentioned ones — cannot be distinguished from selective data removal."
+  explanation: "This is the central principle of defensible outlier treatment. Specifying criteria in advance prevents the most common form of inadvertent data manipulation: choosing a test, confidence level, or threshold after seeing which value would be eliminated. Regulators and quality standards (FDA, GLP, ISO 17025) expect documented, pre-specified criteria precisely because post-hoc decisions — even well-intentioned ones — cannot be distinguished from selective data removal."
 
 - question: "Why is it insufficient to simply run a statistical outlier test when a suspicious measurement appears? What additional step is required, and why does it matter?"
   type: short-answer

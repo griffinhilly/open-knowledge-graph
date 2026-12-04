@@ -26,6 +26,11 @@ Separations exploit differences in analyte properties—size, charge, polarity, 
 ## How It's Best Learned
 Compare retention mechanisms across different chromatographic modes and extraction methods to understand how selectivity depends on phase properties.
 
+## Common Misconceptions
+- A longer column improves selectivity. (A longer column adds plates and so improves efficiency. It does not change how differently the phases treat two analytes; selectivity changes come from phase chemistry, mobile phase or temperature.)
+- Band broadening comes only from a poorly packed column. (Diffusion along the column, slow mass transfer between phases, uneven flow paths and extra volume in tubing and detector cells all add to broadening.)
+- Size exclusion separates molecules by molar mass. (It separates by size in solution. Two molecules of the same mass but different shape, such as a compact protein and an extended polymer chain, elute at different volumes.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Maxwell-Boltzmann speed distribution f(v) = 4π(m/2πkT)^(3/2) v² exp(−mv²/2kT) gives the probability density for molecular speeds in an ideal gas. From this, one derives average speed ⟨v⟩, root-mean-square speed v_rms, and most probable speed v_p, each showing characteristic T and M dependence. This distribution underpins kinetic theory predictions for viscosity, diffusion, and collision rates.
 
+## How It's Best Learned
+Work numbers for one gas before the formulas blur. For N₂ at 300 K, use v = √(cRT/M) with c = 2, 8/π and 3 to get v_p ≈ 422, ⟨v⟩ ≈ 476 and v_rms ≈ 517 m/s. Then plot f(v) at 300 K and 1200 K, and for H₂ beside N₂, to see T and m reshape the curve. Derive v_p yourself by setting df/dv = 0.
+
+## Common Misconceptions
+- Raising the temperature makes every molecule faster by the same amount. (The whole distribution broadens and flattens. The peak speed scales as √T, while the fraction of very fast molecules rises much more steeply.)
+- The most probable speed and the average speed are the same thing. (The curve is skewed toward high speeds, so v_p < ⟨v⟩ < v_rms. For any ideal gas, ⟨v⟩ ≈ 1.13 v_p and v_rms ≈ 1.22 v_p.)
+- Heavier molecules move more slowly because they have less kinetic energy at the same temperature. (Average translational kinetic energy is 3/2 k_BT for every ideal gas at that temperature. Heavier molecules carry the same energy at lower speed.)
+- f(v) is the fraction of molecules moving at exactly speed v. (f(v) is a probability density. The fraction with speeds between v and v + dv is f(v)dv, and the fraction at one exact speed is zero.)
+
 ## Questions
 
 ```yaml

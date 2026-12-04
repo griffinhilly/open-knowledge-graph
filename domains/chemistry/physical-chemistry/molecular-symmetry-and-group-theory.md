@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Group theory describes the symmetry properties of molecules through point groups, which classify symmetry operations (rotations, reflections, inversions) that leave molecular geometry unchanged. Each point group has associated character tables that encode how molecular orbitals and vibrations transform under symmetry operations. This mathematical framework is essential for predicting allowed spectroscopic transitions and molecular properties.
 
+## How It's Best Learned
+Hold a model (physical or on-screen) of H₂O, NH₃, BF₃ and CH₄, find each symmetry element on it, and follow the flowchart to the point group. Then, with water in the yz plane, build the reducible representation of its 9 Cartesian displacements (characters 9, −1, 1, 3) and reduce it. Subtracting translations and rotations should leave 2A₁ + B₂ for the vibrations.
+
+## Common Misconceptions
+- Molecules with the same formula type, such as AB₃, share a point group. (Point group depends on geometry. Planar BF₃ is D₃h, while pyramidal NH₃ is C₃v.)
+- The identity operation E is trivial and can be left out. (Every group must contain the identity. Its character also gives the dimension of each representation, which the reduction formula needs.)
+- An S_n axis exists only when the molecule also has a C_n axis and a horizontal mirror plane. (An improper rotation can be a symmetry element when neither part is one on its own. Methane has S₄ axes but no C₄ axis and no σh.)
+- B₁ and B₂ are fixed labels, so every C₂v text labels the same mode the same way. (The labels swap depending on whether the molecular plane is taken as xz or yz. Water's antisymmetric stretch is B₂ in one convention and B₁ in the other.)
+
 ## Questions
 
 ```yaml

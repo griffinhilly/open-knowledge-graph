@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Automated sample preparation systems use robotics and integrated software to perform repetitive tasks (extraction, filtration, evaporation, derivatization, liquid-liquid extraction) with minimal human intervention. Automation increases analytical throughput, reduces human error and solvent consumption, ensures high reproducibility, and enables processing of very large sample batches in pharmaceutical, forensic, and environmental laboratories.
 
+## How It's Best Learned
+Take a written manual protocol, such as a protein precipitation, and rewrite each step as an instruction a robot could follow: volume, speed, time and the condition for moving on. Circle every phrase that relies on judgment, such as "mix gently" or "until clear". Then plan the comparison: the same spiked samples prepared both ways, with recovery and RSD compared.
+
+## Common Misconceptions
+- A liquid handler dispenses every liquid accurately on default settings. (Viscous, volatile or foaming liquids, such as serum, methanol or detergent solutions, need adjusted aspiration speeds, air gaps or liquid-class settings. Defaults can give volume errors.)
+- Automation guarantees correct results. (A robot repeats its program exactly, including any mistakes in it. A wrong volume or step is applied consistently to every sample.)
+- Automated systems cannot cross-contaminate samples. (Washed or reused tips and shared lines can carry analyte from one sample to the next. Carryover needs testing, for example with a blank run after a high sample.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Intermolecular interactions are quantified by pair potential functions U(r), which combine attractive terms (London dispersion, dipole-dipole, hydrogen bonding) and repulsive core interactions. The Lennard-Jones potential U(r) = 4ε[(σ/r)¹² − (σ/r)⁶] exemplifies this competition; the balance determines equilibrium intermolecular distance and intermolecular binding energy. These potentials are inputs to molecular dynamics simulations and solution models.
 
+## How It's Best Learned
+Learn to read bulk properties off one curve. Sketch a Lennard-Jones U(r) and label ε, σ and r_min. Then mark the feature behind each property: well depth for boiling point, the steep inner wall for incompressibility, and the lopsided well for thermal expansion. Finally, overlay an exponential-repulsion (Buckingham) curve with the same minimum to see where models disagree.
+
+## Common Misconceptions
+- A deeper well pulls molecules closer, so raising ε shortens the equilibrium distance. (In the LJ form r_min = 2^(1/6)σ depends only on σ. Changing ε deepens the well without moving it.)
+- Molecules in a liquid sit at r_min, the bottom of the well. (Molecules oscillate within the well. Because the inner wall is steeper than the outer side, warming shifts the average separation outward, which is thermal expansion.)
+- Adding up pair potentials gives the exact energy of a dense liquid. (Pair sums leave out many-body effects, such as one molecule being polarized by several neighbors at once. Simulation potentials often absorb these into effective parameters fitted to bulk data.)
+- One U(r) function with one set of parameters works for any pair of molecules. (Each pair of species needs its own ε and σ, and polar or charged species need added electrostatic terms.)
+
 ## Questions
 
 ```yaml
@@ -47,12 +56,12 @@ Intermolecular interactions are quantified by pair potential functions U(r), whi
     - "London dispersion forces from instantaneous dipole-induced dipole interactions"
     - "Hydrogen bonding between electronegative atoms and hydrogen"
   answer: 2
-  explanation: "The r⁻⁶ dependence is well-grounded in quantum mechanical perturbation theory: London dispersion forces (instantaneous dipole-induced dipole) fall off exactly as 1/r⁶. This makes the attractive term the most physically justified part of the LJ potential. The repulsive term (r⁻¹²) is chosen for computational convenience, not from first principles. Options A, B, and D describe real intermolecular forces, but none of them produce a 1/r⁶ distance dependence; the LJ potential is specifically designed for nonpolar systems where dispersion is the dominant attractive interaction."
+  explanation: "The r⁻⁶ dependence is well-grounded in quantum mechanical perturbation theory: London dispersion forces (instantaneous dipole-induced dipole) fall off exactly as 1/r⁶. This makes the attractive term the most physically justified part of the LJ potential. The repulsive term (r⁻¹²) is chosen for computational convenience, not from first principles. Options A, B, and D describe real intermolecular forces, but the LJ potential is specifically designed for nonpolar systems where dispersion is the dominant attractive interaction."
 
 - question: "In the Lennard-Jones potential, the repulsive exponent 12 was derived from quantum mechanical calculations of Pauli repulsion between overlapping electron clouds."
   type: true-false
   answer: false
-  explanation: "The exponent 12 was chosen for computational convenience — it is exactly the square of 6, meaning the repulsive term is simply the square of the attractive term and requires no additional computation. The physically accurate description of Pauli repulsion involves an exponential function (e^{−αr}), as used in the Buckingham potential. The LJ r⁻¹² form overestimates repulsion at short range and underestimates it at very short range compared to ab initio calculations. Its practical advantage is speed in molecular dynamics simulations, not physical accuracy."
+  explanation: "The exponent 12 was chosen for computational convenience — it is exactly the square of 6, meaning the repulsive term is simply the square of the attractive term and requires no additional computation. The physically accurate description of Pauli repulsion involves an exponential function (e^{−αr}), as used in the Buckingham potential. The LJ r⁻¹² form overestimates repulsion at very short range compared to ab initio calculations. Its practical advantage is speed in molecular dynamics simulations, not physical accuracy."
 
 - question: "As temperature increases, molecules in a Lennard-Jones liquid move further apart on average, even though the equilibrium distance is at the potential energy minimum, because the LJ well is asymmetric — steeper on the repulsive side than the attractive side."
   type: true-false

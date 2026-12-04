@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Method robustness testing systematically assesses how much a validated method's performance degrades when minor variations occur in operating conditions (pH ±0.2, column lot changes, solvent source variation, temperature ±5°C). Robustness studies identify critical parameters and acceptable operating ranges, ensuring methods remain reliable when transferred to different laboratories, different instruments, or used by different analysts over extended time periods.
 
+## How It's Best Learned
+Plan a small robustness study for one HPLC assay. Pick five or six parameters with realistic ranges, such as pH ±0.2 and column temperature ±5 °C, and lay them out in an eight-run Plackett-Burman design. Estimate each effect on critical-pair resolution as the mean at the high level minus the mean at the low level. Turn the largest effect into a system suitability limit.
+
+## Common Misconceptions
+- Running the method many times under the same conditions shows it is robust. (Repeats under fixed conditions measure precision. Robustness needs deliberate changes to parameters and a measure of their effect.)
+- A parameter that showed no significant effect can be changed freely. (The study shows tolerance only within the tested range. A larger change can still produce an effect.)
+- A Plackett-Burman screen shows how parameters interact. (Screening designs estimate main effects, and interactions are mixed into those estimates. A follow-up design is needed if interactions are suspected.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Method robustness testing systematically assesses how much a validated method's 
 - question: "System suitability criteria — the checks run before each batch of samples — should be based on empirically established limits from robustness data, not arbitrary thresholds set by the analyst."
   type: true-false
   answer: true
-  explanation: "Robustness testing empirically identifies the boundaries within which the method performs acceptably. For example, if resolution drops below 1.5 when pH falls below 3.8, then the system suitability test for resolution is grounded in that finding. Without robustness data, limits are guesses. Accreditation standards like ISO/IEC 17025 require that system suitability criteria be justified — robustness data provides that justification."
+  explanation: "Robustness testing empirically identifies the boundaries within which the method performs acceptably. For example, if resolution drops below 1.5 when pH falls below 3.8, then the system suitability test for resolution is grounded in that finding. Without robustness data, limits are guesses. ICH Q2 states that one consequence of evaluating robustness should be a set of system suitability parameters (such as a resolution test) — robustness data provides that justification."
 
 - question: "A method that successfully passes robustness testing — showing stable performance across most deliberate variations — is expected to produce reliable results indefinitely without stability assessment."
   type: true-false
@@ -75,4 +83,4 @@ You have already learned the core validation parameters — accuracy, precision,
 
 The output of a robustness study is a map of **critical parameters** and their **acceptable operating ranges**. If resolution between the analyte peak and the nearest impurity drops below 1.5 when pH falls below 3.8, then pH 3.8 is a boundary that must be controlled. If changing the column lot has no measurable effect on peak shape or retention, then column lot is not critical and does not need special control. This information feeds directly into the method's **system suitability criteria** — the checks run before every batch of samples to confirm the method is performing within validated limits. Without robustness data, system suitability criteria are arbitrary guesses; with it, they are empirically grounded boundaries.
 
-**Stability assessment** extends robustness into the time dimension. Solutions degrade, reagents expire, columns age, and instrument performance drifts over weeks and months. Stability testing determines how long prepared standards, mobile phases, and sample solutions remain usable, and how frequently instruments need recalibration. Together, robustness and stability data transform a validated method from a laboratory demonstration into a production-ready procedure that can be deployed reliably across sites, analysts, and time — which is exactly what accreditation bodies like ISO/IEC 17025 require before a laboratory can report results to clients.
+**Stability assessment** extends robustness into the time dimension. Solutions degrade, reagents expire, columns age, and instrument performance drifts over weeks and months. Stability testing determines how long prepared standards, mobile phases, and sample solutions remain usable, and how frequently instruments need recalibration. Together, robustness and stability data transform a validated method from a laboratory demonstration into a production-ready procedure that can be deployed reliably across sites, analysts, and time — which is exactly what accreditation standards like ISO/IEC 17025 require before a laboratory can report results to clients.
