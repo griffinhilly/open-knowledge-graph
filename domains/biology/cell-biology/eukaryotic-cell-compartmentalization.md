@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Eukaryotic cells segregate incompatible metabolic processes into distinct membrane-bound compartments, each maintaining unique ionic composition, pH, and enzymatic environment. This compartmentalization enables simultaneous execution of contradictory reactions and precise regulation of biochemistry. The nuclear envelope physically separates transcription from translation, while the endomembrane system (ER, Golgi, vesicles) enables selective sorting and directional transport of lipids and proteins.
 
+## How It's Best Learned
+List each major compartment with the condition it keeps that the cytosol cannot: the acidic lysosome (pH 4.5–5.0), the oxidizing ER lumen, the proton gradient across the inner mitochondrial membrane, and the nucleus holding RNA until it is processed. For each, predict what fails if the membrane is breached. Then compare a bacterium, where ribosomes start translating RNA that is still being transcribed.
+
+## Common Misconceptions
+- Compartments exist mainly to speed reactions by crowding enzymes together. (The main payoff is chemical isolation, which lets incompatible conditions, such as an acidic lysosome and a neutral cytosol, exist side by side.)
+- If lysosomal enzymes leak out, they digest the cytoplasm at full speed. (At a cytosolic pH near 7.2 the acid hydrolases are much less active, though leakage can still damage the cell.)
+- The nuclear envelope only protects DNA. (It also separates transcription from translation, so RNA can be spliced, capped and polyadenylated before ribosomes reach it, which makes alternative splicing possible.)
+
 ## Questions
 
 ```yaml

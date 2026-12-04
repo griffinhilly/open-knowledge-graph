@@ -23,7 +23,15 @@ status: validated
 # Nuclear Organization and Three-Dimensional Chromosome Architecture
 
 ## Core Idea
-The nucleus is a highly organized structure with distinct chromatin domains: euchromatin (transcriptionally active, decondensed), heterochromatin (silent, condensed), and focal structures like the nucleolus. Chromosomes occupy distinct territories in three-dimensional space, organized into topologically independent domains (TADs) that constrain DNA-DNA interactions and regulate gene accessibility. The nuclear envelope contains ~3,000 pore complexes that selectively transport RNA and proteins.
+The nucleus is a highly organized structure with distinct chromatin domains: euchromatin (transcriptionally active, decondensed), heterochromatin (silent, condensed), and focal structures like the nucleolus. Chromosomes occupy distinct territories in three-dimensional space, organized into topologically associating domains (TADs) that constrain DNA-DNA interactions and regulate gene accessibility. The nuclear envelope contains ~3,000 pore complexes that selectively transport RNA and proteins.
+
+## How It's Best Learned
+Learn to read a Hi-C contact map: the genome runs along both axes, and the dark squares along the diagonal are TADs. Draw a gene, an enhancer and a CTCF boundary on a line, then fold the line into a loop that brings the enhancer to the gene. Move or delete the boundary and predict which genes the enhancer can now reach.
+
+## Common Misconceptions
+- DNA floats randomly in the nucleus like loose spaghetti. (Each chromosome occupies its own territory, chromatin within it folds into TADs, and gene-poor regions tend to sit near the nuclear lamina.)
+- An enhancer can act only on genes right next to it in the DNA sequence. (Looping can bring an enhancer far along the sequence into contact with its target, while a TAD boundary can keep nearby sequences apart.)
+- The nucleolus and other nuclear bodies are wrapped in membranes like organelles. (They have no membrane; they form as condensates that concentrate specific proteins and RNA.)
 
 ## Questions
 
@@ -60,8 +68,8 @@ The nucleus is a highly organized structure with distinct chromatin domains: euc
 
 - question: "Why is the three-dimensional organization of chromosomes in the nucleus considered a layer of gene regulation rather than just structural packaging of DNA?"
   type: short-answer
-  answer: "Three-dimensional organization directly controls which regulatory elements (enhancers, silencers) can physically contact which genes. TADs confine these interactions to local domains, ensuring that an enhancer activates its intended target gene and not a gene in a neighboring domain. The position of a gene relative to the nuclear periphery (repressive) or interior (permissive) determines its baseline accessibility. When this organization is disrupted — through rearrangements, boundary mutations, or developmental repositioning — gene expression changes accordingly. The 3D architecture is therefore not passive packaging but an active, heritable regulatory system that operates independently of the DNA sequence itself."
-  explanation: "The distinction from 'mere packaging' is that 3D organization has functional consequences: the same DNA sequence is expressed differently depending on where it sits in three-dimensional nuclear space. This is why chromosome conformation capture technologies (Hi-C, ChIP-seq) have transformed our understanding of gene regulation — they revealed that enhancers separated by megabases on the linear genome can be physically adjacent in 3D space, and that this proximity determines transcriptional activity."
+  answer: "Three-dimensional organization directly controls which regulatory elements (enhancers, silencers) can physically contact which genes. TADs confine these interactions to local domains, ensuring that an enhancer activates its intended target gene and not a gene in a neighboring domain. The position of a gene relative to the nuclear periphery (repressive) or interior (permissive) determines its baseline accessibility. When this organization is disrupted — through rearrangements, boundary mutations, or developmental repositioning — gene expression changes accordingly. The 3D architecture is therefore not passive packaging but an active, heritable regulatory system layered on top of the DNA sequence itself."
+  explanation: "The distinction from 'mere packaging' is that 3D organization has functional consequences: the same DNA sequence is expressed differently depending on where it sits in three-dimensional nuclear space. This is why chromosome conformation capture technologies (such as Hi-C) have transformed our understanding of gene regulation — they revealed that enhancers separated by megabases on the linear genome can be physically adjacent in 3D space, and that this proximity determines transcriptional activity."
 ```
 
 ## Explainer

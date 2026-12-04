@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Apoptosis is a genetically programmed form of cell death initiated by extracellular signals (Fas ligand, TNF) or internal stress (DNA damage, ER stress), activating caspase cascades. Initiator caspases (caspase-8, -9) activate executioner caspases (caspase-3, -7), which systematically dismantle the cell: chromatin condenses and DNA fragments, the nuclear lamina disintegrates, and the cell breaks into apoptotic bodies. These bodies are phagocytosed without leaking contents, preventing inflammation. Apoptosis dysregulation contributes to cancer (insufficient apoptosis) and neurodegenerative diseases (excessive apoptosis).
 
+## How It's Best Learned
+Draw the extrinsic and intrinsic pathways as two branches that meet at caspase-3 and caspase-7. Label where Fas ligand, DNA damage, Bcl-2, Bax/Bak, cytochrome c and the apoptosome act. Then sketch an apoptotic cell next to a necrotic one and note, for each, whether the membrane stays intact and whether inflammation follows.
+
+## Common Misconceptions
+- Apoptosis means something has gone wrong in the body. (It is a normal program: it removes the webbing between developing fingers and eliminates self-reactive T cells, as well as clearing damaged cells.)
+- Apoptosis and necrosis look the same to the surrounding tissue. (An apoptotic cell is packaged into membrane-bound bodies that phagocytes engulf without inflammation; a necrotic cell ruptures, and its spilled contents trigger inflammation.)
+- Bcl-2 is a death protein because the whole family is named after it. (Bcl-2 itself is anti-apoptotic: it blocks Bax and Bak from forming pores in the outer mitochondrial membrane. The family has both pro-survival and pro-death members.)
+- Overactive Bcl-2 promotes cancer by making cells divide faster. (Its main effect is survival: cells that should die, such as those with DNA damage, live on and can accumulate further mutations.)
+
 ## Questions
 
 ```yaml

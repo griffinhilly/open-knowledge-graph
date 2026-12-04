@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Cells adhere to each other and the extracellular matrix through adhesion molecules: cadherins mediate calcium-dependent, homophilic cell-cell contacts and are critical for tissue integrity; integrins are heterodimeric receptors that bind matrix proteins (collagen, fibronectin, laminin) and couple the matrix to the cytoskeleton. Adhesion is not passive; signals from the matrix (through integrins) and cell-cell contacts (through cadherins) regulate gene expression, cell survival, and proliferation. Loss of adhesion is a hallmark of metastatic cancer; restoration of adhesion is a goal of therapeutic intervention.
 
+## How It's Best Learned
+Make a two-column table comparing cadherins and integrins, with rows for binding partner, calcium need, type of binding, cytoskeletal link and signals sent. Then use the table on two cases: EDTA dissociating an epithelium, and a white blood cell that suddenly sticks to an inflamed vessel wall. Name the protein family and the signaling direction that explain each.
+
+## Common Misconceptions
+- Adhesion molecules are glue and do nothing else. (Integrins and cadherins also signal; matrix binding through integrins activates focal adhesion kinase and supports survival, and cells that lose matrix contact often die by anoikis.)
+- Any cadherin will stick to any other cadherin. (Cadherins bind mainly homophilically, E-cadherin to E-cadherin, and different tissues express different cadherins, which helps like cells sort together during development.)
+- An integrin's grip on the matrix is fixed once the protein is made. (Inside-out signaling switches integrins between a bent, low-affinity shape and an extended, high-affinity shape, so a cell can change its adhesiveness quickly.)
+
 ## Questions
 
 ```yaml

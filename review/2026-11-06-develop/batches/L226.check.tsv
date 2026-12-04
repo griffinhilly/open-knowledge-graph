@@ -1,0 +1,77 @@
+domains/biology/cell-biology/apoptosis-cell-death.md	how	3	0	ok
+domains/biology/cell-biology/apoptosis-cell-death.md	mis	8	0	ok
+domains/biology/cell-biology/cell-adhesion-tissue.md	how	3	0	ok
+domains/biology/cell-biology/cell-adhesion-tissue.md	mis	6	0	ok
+domains/biology/cell-biology/cell-cycle-checkpoints-cancer.md	how	3	0	ok
+domains/biology/cell-biology/cell-cycle-checkpoints-cancer.md	mis	6	0	ok
+domains/biology/cell-biology/cell-cycle-checkpoints-cancer.md	old:ex	1	1	fixed	Cited "Knudson's two-hit hypothesis" for multiple checkpoint losses; Knudson's hypothesis is two hits to both alleles of one tumor suppressor (RB1). Removed the parenthetical (writer flag)
+domains/biology/cell-biology/cell-cycle-checkpoints-cancer.md	old:q:4:explanation	1	1	fixed	"Knudson's multi-hit model" misattributes the multi-step model of carcinogenesis; changed to "The multi-hit model of cancer" (writer flag)
+domains/biology/cell-biology/cell-cycle-checkpoints-cancer.md	old:q:0:explanation	1	1	fixed	"Senescence (A) requires p53 signaling to initiate" is overstated (p16-Rb can also trigger it); changed to: senescence is an arrest response p53 helps trigger, so losing p53 makes it less likely (writer flag)
+domains/biology/cell-biology/cell-differentiation-lineage.md	how	3	0	ok
+domains/biology/cell-biology/cell-differentiation-lineage.md	mis	6	0	ok
+domains/biology/cell-biology/cell-differentiation-lineage.md	old:q:0:explanation	1	1	fixed	"Every somatic cell carries the complete genome": red blood cells lack nuclei and lymphocytes delete DNA in V(D)J recombination; changed to "Nearly every" (writer flag)
+domains/biology/cell-biology/cell-differentiation-lineage.md	old:q:2:explanation	1	1	fixed	Same overstatement ("All somatic cells retain the complete genome"); changed to "Nearly all"
+domains/biology/cell-biology/cell-migration-motility.md	how	2	0	ok
+domains/biology/cell-biology/cell-migration-motility.md	mis	6	0	ok
+domains/biology/cell-biology/cell-polarity-asymmetry.md	how	3	0	ok
+domains/biology/cell-biology/cell-polarity-asymmetry.md	mis	6	1	fixed	Bullet 3 belief ("PAR complex converts basolateral proteins into apical ones") is a strawman copied from the old Q3 stem; reworded the belief to "builds apical identity only by gathering apical proteins" and kept the exclusion correction
+domains/biology/cell-biology/centrosome-microtubule-organization.md	how	3	0	ok
+domains/biology/cell-biology/centrosome-microtubule-organization.md	mis	8	0	ok
+domains/biology/cell-biology/chromatin-remodeling-accessibility.md	how	4	0	ok
+domains/biology/cell-biology/chromatin-remodeling-accessibility.md	mis	6	0	ok
+domains/biology/cell-biology/chromatin-remodeling-accessibility.md	old:q:0:explanation	1	1	fixed	"exactly the mechanism implicated in ~20% of human cancers" overstates: ~20% is the SWI/SNF mutation frequency, not proof that promoter blocking is the mechanism; hedged to "a mechanism proposed for cancers with SWI/SNF mutations, which occur in ~20%" (writer flag)
+domains/biology/cell-biology/chromatin-remodeling-accessibility.md	old:q:4:explanation	1	1	fixed	Same overstatement ("This cancer mechanism occurs in ~20% of tumors"); changed to SWI/SNF subunits being mutated in ~20% of tumors
+domains/biology/cell-biology/cilia-flagella-function.md	how	3	0	ok
+domains/biology/cell-biology/cilia-flagella-function.md	mis	8	2	fixed	Bullet 4: Kartagener syndrome is by definition PCD with situs inversus, so "about half of Kartagener patients have situs inversus" is wrong; reframed belief to PCD and named Kartagener as the situs-inversus subset. Bullet 1: "share the same axoneme" overgeneralized to all flagella; bacterial flagella are unrelated rotary motors; qualified as eukaryotic
+domains/biology/cell-biology/cilia-flagella-function.md	old:q:3	1	1	fixed	Stem and explanation said situs inversus occurs in ~50% of Kartagener syndrome; Kartagener syndrome is the PCD subset that has situs inversus, so the false key was wrong for that term. Changed to primary ciliary dyskinesia in stem and explanation
+domains/biology/cell-biology/cilia-flagella-function.md	old:ex	1	1	fixed	Called polycystin-1 and polycystin-2 "mechanosensitive calcium channels" opened by flow; PC1 is not itself a channel and the ciliary calcium flow-sensing model has been contested; reworded as a proposed model involving the PC1/PC2 complex (writer flag)
+domains/biology/cell-biology/dna-damage-checkpoint-responses.md	how	4	0	ok
+domains/biology/cell-biology/dna-damage-checkpoint-responses.md	mis	8	0	ok
+domains/biology/cell-biology/dna-damage-checkpoint-responses.md	old:core	1	1	fixed	Core Idea said ATR responds to "single-strand breaks"; ATR responds to RPA-coated single-stranded DNA (as the Explainer and new bullet say); changed wording (writer flag)
+domains/biology/cell-biology/endomembrane-system-integration.md	how	3	0	ok
+domains/biology/cell-biology/endomembrane-system-integration.md	mis	6	0	ok
+domains/biology/cell-biology/eukaryotic-cell-compartmentalization.md	how	5	0	ok
+domains/biology/cell-biology/eukaryotic-cell-compartmentalization.md	mis	6	0	ok
+domains/biology/cell-biology/gametogenesis-sexual-reproduction.md	how	3	0	ok
+domains/biology/cell-biology/gametogenesis-sexual-reproduction.md	mis	8	0	ok
+domains/biology/cell-biology/gametogenesis-sexual-reproduction.md	old:q:1:explanation	1	1	fixed	Said the prophase I oocyte is "haploid in its chromosome content (though technically still in a tetraploid state)"; it is diploid (2n, 4C DNA); corrected (writer flag)
+domains/biology/cell-biology/gametogenesis-sexual-reproduction.md	old:q:2:explanation	1	1	fixed	"essentially anucleate cells ... They carry a haploid nucleus" contradicts itself; removed "essentially anucleate" and said they carry a haploid chromosome set (writer flag)
+domains/biology/cell-biology/gametogenesis-sexual-reproduction.md	old:ex	1	1	fixed	"A diploid spermatogonium undergoes meiosis I and II": spermatogonia divide by mitosis; primary spermatocytes undergo meiosis; corrected (writer flag)
+domains/biology/cell-biology/gap-junctions-communication.md	how	3	0	ok
+domains/biology/cell-biology/gap-junctions-communication.md	mis	6	0	ok
+domains/biology/cell-biology/gap-junctions-communication.md	old:core	1	1	fixed	Listed Brugada syndrome / SUNDS as caused by gap junction dysfunction; Brugada is mainly an SCN5A sodium-channel disorder; removed it and softened "causes cardiac arrhythmias" to "contributes to" (writer flag)
+domains/biology/cell-biology/gap-junctions-communication.md	old:ex	1	1	fixed	"connexin 43 mutations produce lethal cardiac arrhythmias" overstated (GJA1 mutations mainly cause oculodentodigital dysplasia); changed to loss or disorganization of Cx43 in heart muscle being linked to arrhythmias (writer flag)
+domains/biology/cell-biology/histone-modifications-epigenetic.md	how	4	0	ok
+domains/biology/cell-biology/histone-modifications-epigenetic.md	mis	8	0	ok
+domains/biology/cell-biology/histone-modifications-epigenetic.md	old:q:2:question	1	1	fixed	Stem said daughters "maintain different gene expression patterns from their parent cell", but the true key and explanation describe keeping the parent's pattern; changed stem to "maintain their parent cell's gene expression pattern" (writer flag)
+domains/biology/cell-biology/ion-channels-selectivity.md	how	4	0	ok
+domains/biology/cell-biology/ion-channels-selectivity.md	mis	6	0	ok
+domains/biology/cell-biology/ion-channels-selectivity.md	old:core	1	1	fixed	"composed of four to six subunits" overgeneralizes (CLC dimers, P2X trimers, MscS heptamers); changed to "usually built from several subunits arranged around a central pore" (writer flag)
+domains/biology/cell-biology/meiotic-recombination-crossing-over.md	how	3	0	ok
+domains/biology/cell-biology/meiotic-recombination-crossing-over.md	mis	8	0	ok
+domains/biology/cell-biology/meiotic-recombination-crossing-over.md	old:ex	1	1	fixed	"Once paired, Spo11 introduces DSBs" reverses the order in yeast and mammals, where Spo11 breaks form before synapsis and are needed for it (and contradicts the file's own Q3 explanation); reworded (writer flag)
+domains/biology/cell-biology/meiotic-recombination-crossing-over.md	old:core	0	0	ok	noted only: Core Idea lists synapsis before Spo11 breaks, which implies the same order, but does not state it; left
+domains/biology/cell-biology/mitotic-spindle-checkpoint.md	how	3	0	ok
+domains/biology/cell-biology/mitotic-spindle-checkpoint.md	mis	6	0	ok
+domains/biology/cell-biology/mitotic-spindle-checkpoint.md	old:q:0:question	1	1	fixed	"46 chromosome pairs" in a human cell; humans have 46 chromosomes (23 pairs); changed to "46 chromosomes" (options already say 45 of 46 chromosomes) (writer flag)
+domains/biology/cell-biology/mitotic-spindle-checkpoint.md	old:q:0:explanation	1	1	fixed	"one ... kinetochore out of all 46 in a human cell": a mitotic human cell has 92 kinetochores (46 chromosomes); changed "kinetochore" to "chromosome"
+domains/biology/cell-biology/nuclear-organization-architecture.md	how	3	0	ok
+domains/biology/cell-biology/nuclear-organization-architecture.md	mis	6	0	ok
+domains/biology/cell-biology/nuclear-organization-architecture.md	old:core	1	1	fixed	"topologically independent domains (TADs)"; standard term is topologically associating domains, as the Explainer says (writer flag)
+domains/biology/cell-biology/nuclear-organization-architecture.md	old:q:4:explanation	1	1	fixed	Listed ChIP-seq as a chromosome conformation capture technology; it is not; changed to "such as Hi-C" (writer flag)
+domains/biology/cell-biology/nuclear-organization-architecture.md	old:q:4:answer	1	1	fixed	"operates independently of the DNA sequence itself" overstated; CTCF boundary binding depends on sequence; changed to "layered on top of the DNA sequence" (writer flag)
+domains/biology/cell-biology/osmotic-water-balance.md	q:4:explanation	5	0	ok
+domains/biology/cell-biology/osmotic-water-balance.md	old:mis	0	0	ok	noted only: writer flag that the old misconception section and Q0 key teach the contested "water diffuses down its own concentration gradient" account and call osmotic pressure misleading; the concern is reasonable but fixing needs a rewrite of Q0 and the section, not a minimal edit; needs expert review
+domains/biology/cell-biology/prokaryotic-cell-structural-features.md	how	3	0	ok
+domains/biology/cell-biology/prokaryotic-cell-structural-features.md	mis	8	0	ok
+domains/biology/cell-biology/prokaryotic-cell-structural-features.md	old:q:0:explanation	1	1	fixed	Used cyanobacteria as the example of inner-membrane invagination into thylakoid-like sheets; cyanobacteria have true thylakoids, generally a separate membrane system; purple bacteria are the standard invagination example; swapped the example (writer flag)
+domains/biology/cell-biology/prokaryotic-cell-structural-features.md	old:ex	1	1	fixed	Same cyanobacteria "thylakoid-like sheets" claim in the Explainer; changed to purple bacteria with internal membrane sheets
+domains/biology/cell-biology/protein-trafficking-secretion.md	how	6	0	ok
+domains/biology/cell-biology/protein-trafficking-secretion.md	mis	6	0	ok
+domains/biology/cell-biology/protein-trafficking-secretion.md	old:q:2:explanation	1	1	fixed	"fully-synthesized cytosolic proteins cannot be imported into the ER" overstated; post-translational ER import exists (Sec62/63, tail-anchored GET/TRC); changed to "most ... cannot be imported efficiently" (writer flag)
+domains/biology/cell-biology/protein-trafficking-secretion.md	old:q:4:answer	1	1	fixed	Same absolute in the model answer ("would fold in the cytosol and could not be translocated"); added "usually"
+domains/biology/cell-biology/receptor-mediated-endocytosis.md	how	3	0	ok
+domains/biology/cell-biology/receptor-mediated-endocytosis.md	mis	8	0	ok
+domains/biology/cell-biology/stem-cells-pluripotency.md	how	3	0	ok
+domains/biology/cell-biology/stem-cells-pluripotency.md	mis	8	0	ok
+domains/biology/cell-biology/stem-cells-pluripotency.md	old:q:2:explanation	1	1	fixed	"Yamanaka's 2006 demonstration ... into adult skin or liver cells": the 2006 study used mouse fibroblasts; liver-cell reprogramming came in 2008; changed to "mouse fibroblasts" (writer flag)

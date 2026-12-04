@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Cell migration depends on dynamic remodeling of the actin cytoskeleton and microtubules. At the leading edge, Arp2/3 complex nucleates actin polymerization, creating branched filaments that polymerize against the membrane, generating lamellipodial protrusions. Myosin-II motors in the cell body contract actin bundles (stress fibers), generating pulling force. Focal adhesions link the cytoskeleton to the extracellular matrix through integrin receptors. Cells sense extracellular gradients (chemokines, matrix stiffness, adhesion ligands) and migrate toward or away from signals, fundamental to development, immunity, and wound healing.
 
+## How It's Best Learned
+Act out the four-step cycle with your hand on a table: reach forward, grip the surface, pull your body toward the hand, then release the rear grip. Match each move to its molecular driver: Arp2/3 actin polymerization, integrin focal adhesions, myosin-II contraction and adhesion disassembly at the rear. Then predict which step fails when each driver is blocked.
+
+## Common Misconceptions
+- Motor proteins at the front pull the leading edge forward. (Protrusion is driven by actin polymerization pushing on the membrane; myosin-II works in the cell body and at the rear.)
+- Stronger adhesion makes a cell move faster. (Migration needs balanced adhesion: if rear adhesions do not release, the tail stays stuck, and if adhesions are too weak, there is no traction.)
+- A chemical signal pulls the cell toward its source. (The cell senses the gradient and polarizes, with Rac1 active at the front and RhoA at the rear, and then generates its own forces in that direction.)
+
 ## Questions
 
 ```yaml

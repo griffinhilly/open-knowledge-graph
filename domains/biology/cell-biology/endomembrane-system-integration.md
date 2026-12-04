@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The ER, Golgi, and transport vesicles form an integrated secretory-endocytic pathway where proteins are synthesized in the ER, modified in the Golgi, and transported to their destination by COPII and COPI vesicles. Vesicle budding recruits specific coat proteins (clathrin, COPII, COPI) that deform the membrane and package cargo; fusion at the target membrane is mediated by SNARE proteins. This system continuously recycles membrane components while accurately delivering proteins to organelles and the plasma membrane.
 
+## How It's Best Learned
+Draw the cell as a transit map with the ER, Golgi, plasma membrane, endosomes and lysosome as stations. Label each vesicle route with its coat: COPII from ER to Golgi, COPI from Golgi back to ER, clathrin from the trans-Golgi network and the plasma membrane. Then follow a secreted protein and an escaped ER-resident protein, marking where coats, Rabs and SNAREs act.
+
+## Common Misconceptions
+- SNARE proteins make vesicles bud. (Coat proteins drive budding and cargo selection, Rab GTPases help direct vesicles to targets, and SNAREs drive fusion at the target membrane.)
+- COPI and COPII both carry cargo forward from the ER to the Golgi. (COPII carries cargo forward from the ER; COPI returns escaped ER proteins from the Golgi and moves material backward between Golgi cisternae.)
+- The secretory pathway runs one way, so membrane flows out and never returns. (Retrograde transport and endocytosis bring membrane back, which keeps each compartment's size and composition stable.)
+
 ## Questions
 
 ```yaml

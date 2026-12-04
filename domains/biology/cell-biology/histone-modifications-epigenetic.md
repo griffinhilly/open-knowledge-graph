@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Histone tails undergo post-translational modifications (acetylation by HATs, methylation by HMTs, phosphorylation, ubiquitination) that alter nucleosome stability, recruit co-regulatory proteins, and regulate transcription. These modifications form an 'epigenetic code' that is maintained through cell divisions, providing cellular memory independent of DNA sequence. H3K9ac and H3K4me3 mark active promoters; H3K27me3 marks Polycomb-repressed genes. Dysregulation of histone modifying enzymes drives cancer and developmental disease; these enzymes are now major therapeutic targets.
 
+## How It's Best Learned
+Make a reference card of a few marks and their usual meaning: H3K4me3 and H3K9ac at active promoters, H3K27me3 at Polycomb-repressed genes, H3K9me3 in constitutive heterochromatin. Practice reading each name in parts, such as H3K27me3 as histone H3, lysine 27, three methyl groups. Then predict the expression state of a gene from the marks on its promoter.
+
+## Common Misconceptions
+- Histone methylation always silences genes. (The effect depends on the residue: H3K4me3 marks active promoters, while H3K27me3 and H3K9me3 mark repressed chromatin.)
+- Histone methylation and DNA methylation are the same thing. (DNA methylation adds methyl groups to cytosines in the DNA itself; histone methylation adds them to amino acids on histone tails, using different enzymes.)
+- Acetylation activates genes by adding positive charge to histones. (Acetylation neutralizes the positive charge on lysine, which weakens histone contact with negatively charged DNA and also creates binding sites for regulatory proteins.)
+- Epigenetic changes are changes to the DNA sequence. (Epigenetic marks alter how a sequence is read and can be passed through cell division while the sequence itself stays the same.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Histone tails undergo post-translational modifications (acetylation by HATs, met
   answer: 1
   explanation: "Lysine residues on histone tails are positively charged, creating a strong electrostatic attraction to the negatively charged DNA backbone, which compacts chromatin. When HATs add an acetyl group, they neutralize this positive charge, weakening the histone-DNA grip and producing more open (euchromatin) chromatin that transcription machinery can access. This is why HAT activity correlates with gene activation, and HDAC (deacetylase) activity correlates with silencing."
 
-- question: "Two daughter cells produced by mitosis can maintain different gene expression patterns from their parent cell without any change to their DNA sequence, because histone modification patterns can be copied onto newly assembled nucleosomes during replication."
+- question: "Two daughter cells produced by mitosis can maintain their parent cell's gene expression pattern without any change to their DNA sequence, because histone modification patterns can be copied onto newly assembled nucleosomes during replication."
   type: true-false
   answer: true
   explanation: "This is the essence of epigenetic inheritance. When a cell divides, histone-modifying enzymes are recruited to newly assembled nucleosomes and re-establish the parent cell's modification pattern. This allows liver cells to keep producing liver-specific proteins and neurons to maintain neuron-specific expression, even though both cell types carry identical DNA. Cellular identity is maintained through this molecular memory without any change to the genetic sequence."

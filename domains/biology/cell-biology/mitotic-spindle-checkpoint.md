@@ -22,10 +22,18 @@ status: validated
 ## Core Idea
 The spindle assembly checkpoint (SAC) monitors kinetochore attachment to spindle microtubules, preventing anaphase until all chromosomes are bi-oriented (one sister chromatid pulled to each pole). Unattached or improperly attached kinetochores recruit Mad1/Mad2 complexes, which inhibit Cdc20 and prevent activation of the anaphase-promoting complex (APC), blocking cyclin B degradation and mitotic exit. Once all kinetochores are attached, Cdc20 is released, APC ubiquitinates cyclin B and securin, and anaphase proceeds with accurate chromosome segregation.
 
+## How It's Best Learned
+Write the pathway as a chain: unattached kinetochore, active Mad2, Cdc20 held, APC/C off, securin and cyclin B kept, separase blocked and Cdk1 active. Then change one link at a time, such as deleting Mad2 or adding a securin that cannot be degraded, and predict whether sister chromatids separate. Tracking each inhibition step by step keeps the double negatives straight.
+
+## Common Misconceptions
+- The checkpoint lets anaphase start once most chromosomes are attached. (A single unattached kinetochore can hold the whole cell in metaphase, because its signal is catalytic and spreads through the cytoplasm.)
+- The checkpoint blocks separase directly. (It acts on Cdc20; APC/C then cannot destroy securin, and securin is the protein that inhibits separase.)
+- Any microtubule attachment to a kinetochore satisfies the checkpoint. (Attachments without tension, such as both sister kinetochores bound to the same pole, are destabilized and corrected, so the cell keeps waiting while the error is fixed.)
+
 ## Questions
 
 ```yaml
-- question: "A human cell is in metaphase with 46 chromosome pairs. 45 are properly bi-oriented; one chromosome has both kinetochores attached to microtubules from the same spindle pole. What does the spindle assembly checkpoint predict?"
+- question: "A human cell is in metaphase with 46 chromosomes. 45 are properly bi-oriented; one chromosome has both kinetochores attached to microtubules from the same spindle pole. What does the spindle assembly checkpoint predict?"
   type: multiple-choice
   options:
     - "The cell proceeds to anaphase since 45 out of 46 chromosomes are correctly attached"
@@ -33,7 +41,7 @@ The spindle assembly checkpoint (SAC) monitors kinetochore attachment to spindle
     - "The cell halts at metaphase — even a single improperly attached kinetochore generates a catalytic inhibitory signal that blocks all anaphase"
     - "The cell arrests permanently and triggers apoptosis after detecting the misattachment"
   answer: 2
-  explanation: "The SAC is exquisitely sensitive: one unattached or improperly attached kinetochore out of all 46 in a human cell is sufficient to block anaphase entirely. The unattached kinetochore catalytically converts inactive Mad2 to active Mad2, which diffuses throughout the cytoplasm and sequesters Cdc20. Without Cdc20, APC/C cannot activate, and anaphase cannot proceed. The 'voting' metaphor captures this: every kinetochore must signal 'attached' before the checkpoint clears."
+  explanation: "The SAC is exquisitely sensitive: one unattached or improperly attached chromosome out of all 46 in a human cell is sufficient to block anaphase entirely. The unattached kinetochore catalytically converts inactive Mad2 to active Mad2, which diffuses throughout the cytoplasm and sequesters Cdc20. Without Cdc20, APC/C cannot activate, and anaphase cannot proceed. The 'voting' metaphor captures this: every kinetochore must signal 'attached' before the checkpoint clears."
 
 - question: "The catalytic nature of the spindle assembly checkpoint signal means that:"
   type: multiple-choice

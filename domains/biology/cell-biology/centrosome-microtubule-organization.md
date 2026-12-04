@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The centrosome, containing two centrioles and pericentriolar material (γ-TuRC: gamma-tubulin ring complex), acts as the cell's main microtubule-organizing center (MTOC), nucleating minus-end-anchored microtubules that radiate outward. During S phase, the centrosome duplicates; the two centrosomes separate during mitosis to become spindle poles, ensuring proper chromosome segregation. Centrosome amplification (more than two) causes multipolar spindles and chromosomal instability; it is associated with genomic instability and cancer.
 
+## How It's Best Learned
+Sketch a centrosome with its two centrioles and surrounding pericentriolar material, then draw microtubules radiating out with minus ends at γ-TuRC and plus ends at the cell edge. Follow the centrosome through one cycle: one in G1, duplication in S, two by G2, two spindle poles in mitosis. Then redraw the cell with four centrosomes and predict the spindle's shape.
+
+## Common Misconceptions
+- The centrioles themselves nucleate the microtubules. (Nucleation happens mainly in the pericentriolar material, where γ-TuRC provides the template; the centrioles act as a scaffold that organizes it.)
+- Microtubules grow by adding subunits at the end attached to the centrosome. (γ-TuRC caps the minus end there, so growth happens at the free plus end extending outward.)
+- Duplication builds two brand-new centrosomes and discards the old centrioles. (Duplication is semi-conservative: each old centriole templates one new one, so each centrosome carries one old and one new centriole.)
+- A cell with extra centrosomes dies at its next division. (Many such cells cluster the extra centrosomes into two poles and survive, but clustering causes attachment errors that lead to chromosomal instability.)
+
 ## Questions
 
 ```yaml

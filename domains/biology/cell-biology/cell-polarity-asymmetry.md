@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Epithelial cells establish distinct apical (exposed to lumen) and basolateral (facing blood) domains with different lipid and protein compositions. PAR proteins (Par3, Par6, PKCζ, Par1) create an apical domain and exclude basolateral proteins; tight junctions (claudins, occludin, JAMs) seal the epithelium and maintain domain separation. Distinct delivery of vesicles to each domain via motility, and selective retention of domain-specific proteins, maintains asymmetry. Cell polarity is essential for proper tissue function; loss of polarity is associated with developmental defects and cancer progression.
 
+## How It's Best Learned
+Draw one epithelial cell in a sheet, color the apical and basolateral membranes differently, and place tight junctions at the boundary. Add arrows showing aPKC excluding Par1 and Lgl from the apical side and Par1 excluding Par3 from the basolateral side. Then remove one element at a time, such as aPKC activity or the tight junction fence, and predict what mixes.
+
+## Common Misconceptions
+- Once polarity is set up, it stays in place without further effort. (Polarity is maintained by continuous mutual antagonism among PAR proteins; blocking aPKC activity in a polarized cell lets the domains mix.)
+- Tight junctions only stop molecules from leaking between cells. (They also act as a fence that keeps apical and basolateral membrane proteins from diffusing into each other's domains.)
+- The PAR complex builds apical identity only by gathering apical proteins in one place. (It also excludes basolateral determinants: aPKC phosphorylates Par1 and Lgl, which removes them from the apical zone.)
+
 ## Questions
 
 ```yaml

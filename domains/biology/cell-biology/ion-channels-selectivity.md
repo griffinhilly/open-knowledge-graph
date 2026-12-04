@@ -29,7 +29,15 @@ status: validated
 # Ion Channels and Selective Permeability Mechanisms
 
 ## Core Idea
-Ion channels are selective pores composed of four to six subunits that allow specific cations (K+, Na+, Ca2+) or anions (Cl−) to cross the lipid bilayer at rates reaching 10^6-10^7 ions per second. Selectivity emerges from the channel's narrow selectivity filter, which coordinates ions based on size and charge distribution; gating (opening/closing) is controlled by transmembrane voltage, ligand binding, or mechanical stretch. Ion channel dysfunction causes inherited disorders affecting heart, brain, and muscle function.
+Ion channels are selective pores, usually built from several subunits arranged around a central pore, that allow specific cations (K+, Na+, Ca2+) or anions (Cl−) to cross the lipid bilayer at rates reaching 10^6-10^7 ions per second. Selectivity emerges from the channel's narrow selectivity filter, which coordinates ions based on size and charge distribution; gating (opening/closing) is controlled by transmembrane voltage, ligand binding, or mechanical stretch. Ion channel dysfunction causes inherited disorders affecting heart, brain, and muscle function.
+
+## How It's Best Learned
+Compare a channel and a pump side by side: what drives the ions, whether ATP is used, and rough rates (about 10⁶–10⁷ ions per second for a channel against about a thousand or fewer for the Na⁺/K⁺-ATPase). Then sketch K⁺ and the smaller Na⁺ inside a filter lined with carbonyl oxygens spaced for K⁺, and explain why the smaller ion pays an energy cost to enter.
+
+## Common Misconceptions
+- Ion channels use ATP to move ions, like pumps do. (Channels are passive: ions move down their electrochemical gradient, which is why channels are much faster than pumps.)
+- A channel lets through any ion small enough to fit. (Selectivity depends on how well the filter replaces the ion's water shell; the K⁺ channel passes K⁺ and largely excludes the smaller Na⁺.)
+- An open channel keeps passing ions until the concentrations on both sides are equal. (Net flow stops when the electrochemical gradient is zero; for a charged ion this happens at its equilibrium potential, while the concentrations are still unequal.)
 
 ## Questions
 

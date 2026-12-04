@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Cell differentiation is progressive specialization of cell form and function through differential gene expression. Lineage-specific transcription factors (TFs) activate batteries of genes encoding tissue-specific proteins while silencing proliferation genes. Differentiation is enforced by epigenetic changes (chromatin remodeling, histone modifications, DNA methylation) that 'lock in' the differentiated state and make reversing differentiation difficult. Dedifferentiation or transdifferentiation can occur under specific conditions, revealing differentiation is not absolutely irreversible but highly stable.
 
+## How It's Best Learned
+Start from the MyoD experiment, where one transcription factor added to fibroblasts switches on muscle genes. Then draw the blood-cell lineage tree from hematopoietic stem cell through myeloid and lymphoid branches, and mark at each fork which gene programs open and which close. End by asking what iPSC reprogramming shows about where cell identity is stored.
+
+## Common Misconceptions
+- Cells specialize by deleting the genes they no longer need. (Most differentiated cells keep the full genome; specialization comes from which genes are expressed, set by transcription factors and held in place by epigenetic marks.)
+- A differentiated cell needs the original signal to keep its identity. (Epigenetic marks are copied when the cell divides, so daughter cells keep the same expression pattern without that signal.)
+- Differentiation can never be reversed. (The differentiated state is very stable, but it can be reversed experimentally, as in iPSC reprogramming, and some animals such as salamanders dedifferentiate cells during regeneration.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Cell differentiation is progressive specialization of cell form and function thr
     - "The liver cell has fewer total genes, having irreversibly deleted unused developmental genes during differentiation"
     - "The muscle cell has amplified copies of myosin and actin genes to support their high expression"
   answer: 1
-  explanation: "Differentiation operates entirely through differential gene expression, not by changing DNA sequence. Every somatic cell carries the complete genome. Muscle cells express myosin and actin not because they have extra copies, but because lineage-specific transcription factors (like MyoD) activated those genes and epigenetic marks keep their chromatin open, while genes for alternative fates are silenced. This is the fundamental insight of differentiation biology, and Yamanaka's iPSC experiments confirm it: the complete developmental program remains encoded in differentiated cells."
+  explanation: "Differentiation operates entirely through differential gene expression, not by changing DNA sequence. Nearly every somatic cell carries the complete genome. Muscle cells express myosin and actin not because they have extra copies, but because lineage-specific transcription factors (like MyoD) activated those genes and epigenetic marks keep their chromatin open, while genes for alternative fates are silenced. This is the fundamental insight of differentiation biology, and Yamanaka's iPSC experiments confirm it: the complete developmental program remains encoded in differentiated cells."
 
 - question: "A researcher introduces the transcription factor MyoD into cultured skin fibroblasts. According to the logic of master regulatory transcription factors, what is the most likely result?"
   type: multiple-choice
@@ -50,7 +58,7 @@ Cell differentiation is progressive specialization of cell form and function thr
 - question: "As a cell differentiates, it permanently loses the DNA sequences encoding genes needed for alternative cell fates."
   type: true-false
   answer: false
-  explanation: "Differentiation does not involve genetic loss. All somatic cells retain the complete genome. Genes needed for alternative fates are silenced through epigenetic mechanisms — DNA methylation, repressive histone marks (like H3K27me3), and chromatin condensation — not deleted. This distinction is critical: it explains why Yamanaka could reprogram differentiated adult cells back to pluripotency by introducing four transcription factors. If genes had been deleted, reprogramming would be impossible. The genome retains all developmental instructions; differentiation is a regulatory state layered on top of an unchanged sequence."
+  explanation: "Differentiation does not involve genetic loss. Nearly all somatic cells retain the complete genome. Genes needed for alternative fates are silenced through epigenetic mechanisms — DNA methylation, repressive histone marks (like H3K27me3), and chromatin condensation — not deleted. This distinction is critical: it explains why Yamanaka could reprogram differentiated adult cells back to pluripotency by introducing four transcription factors. If genes had been deleted, reprogramming would be impossible. The genome retains all developmental instructions; differentiation is a regulatory state layered on top of an unchanged sequence."
 
 - question: "The epigenetic marks that enforce a cell's differentiated state are heritable: when a differentiated cell divides, its daughter cells inherit the same chromatin state and continue expressing the same specialized genes."
   type: true-false

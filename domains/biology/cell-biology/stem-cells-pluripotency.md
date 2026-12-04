@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Pluripotent stem cells (embryonic stem cells, induced pluripotent stem cells) can both self-renew (divide to produce more stem cells) and differentiate into any cell type. Pluripotency is maintained by a network of transcription factors (Oct4, Sox2, Nanog) that activate pluripotency genes, silence differentiation genes, and maintain open chromatin architecture. Breaking this network (via withdrawal of cytokines like LIF, or forced expression of differentiation TFs) triggers lineage commitment. Understanding stem cell biology enables regenerative medicine and reveals how reprogramming occurs in cancer cells.
 
+## How It's Best Learned
+Draw the Oct4, Sox2 and Nanog circuit as three nodes with arrows activating each other and blunt arrows repressing differentiation genes. Then run two perturbations on paper: withdraw LIF from mouse embryonic stem cells, and add the four Yamanaka factors to a fibroblast, and trace which way each cell moves. Finish by ranking a zygote, an embryonic stem cell, a hematopoietic stem cell and a fibroblast by potency.
+
+## Common Misconceptions
+- Pluripotent and totipotent mean the same thing. (A totipotent cell such as the zygote can also form extraembryonic tissues like the placenta; pluripotent stem cells form the cell types of the body's three germ layers.)
+- All stem cells are pluripotent. (Adult stem cells, such as hematopoietic stem cells, are usually multipotent and give rise to a limited set of cell types.)
+- Pluripotency is a fixed property a cell carries, like a gene. (It is a state held up by a self-reinforcing transcription factor network; when that network is disrupted, the cell begins to differentiate.)
+- Adding the reprogramming factors turns most treated cells into iPSCs. (Reprogramming is inefficient, and most treated cells fail to become pluripotent, which reflects how stable the differentiated state is.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Pluripotent stem cells (embryonic stem cells, induced pluripotent stem cells) ca
 - question: "When a stem cell differentiates into a specialized cell type, it permanently deletes the genes required for most other cell fates from its genome."
   type: true-false
   answer: false
-  explanation: "Differentiation involves epigenetic silencing, not genetic deletion. Differentiated cells contain the same complete genome as the fertilized egg from which they descended. Genes for irrelevant cell types are silenced through DNA methylation and repressive histone modifications, but the underlying DNA sequences are preserved. The proof is Yamanaka's 2006 demonstration: introducing just four transcription factors (Oct4, Sox2, Klf4, c-Myc) into adult skin or liver cells reprogrammed them to iPSCs with broad differentiation potential — impossible if the genes had been physically removed."
+  explanation: "Differentiation involves epigenetic silencing, not genetic deletion. Differentiated cells contain the same complete genome as the fertilized egg from which they descended. Genes for irrelevant cell types are silenced through DNA methylation and repressive histone modifications, but the underlying DNA sequences are preserved. The proof is Yamanaka's 2006 demonstration: introducing just four transcription factors (Oct4, Sox2, Klf4, c-Myc) into mouse fibroblasts reprogrammed them to iPSCs with broad differentiation potential — impossible if the genes had been physically removed."
 
 - question: "The ability to reprogram differentiated adult cells back to a pluripotent state by introducing transcription factors demonstrates that the differentiated state is maintained by regulatory controls, not by irreversible changes to the DNA sequence."
   type: true-false

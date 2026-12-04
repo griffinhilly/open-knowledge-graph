@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Secreted and membrane proteins bear signal sequences that direct them to the rough ER, where the Signal Recognition Particle (SRP) recognizes them and directs them to the ER translocon for co-translational translocation. Proteins traverse the secretory pathway (ER → Golgi → secretory vesicles), where they are modified (glycosylation, phosphorylation, proteolytic cleavage) and sorted to their destination by coat proteins and adaptors. Misfolded proteins are retained in the ER and targeted for degradation via the proteasome.
 
+## How It's Best Learned
+Follow one protein, such as insulin, through a single drawing: the signal peptide emerges, SRP pauses translation and docks at the ER, the signal peptide is cleaved, disulfide bonds form, COPII carries the protein to the Golgi, the trans-Golgi network sorts it into dense-core granules, and proinsulin is cut to insulin. Then delete one step, such as the signal peptide, and predict where the protein ends up.
+
+## Common Misconceptions
+- Secretory proteins are made first and then shipped into the ER. (Most enter during translation: SRP pauses the ribosome and brings it to the translocon, so the chain is threaded in as it is made.)
+- Misfolded proteins are digested inside the ER. (They are moved back to the cytosol by ER-associated degradation and destroyed by the proteasome.)
+- Every protein leaving the Golgi goes to the cell surface. (The trans-Golgi network sorts cargo to lysosomes, to regulated secretory granules or to constitutive secretion, based on signals such as mannose-6-phosphate.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ Secreted and membrane proteins bear signal sequences that direct them to the rou
 - question: "Translation of secretory proteins is completed in the cytosol before the signal peptide is recognized by SRP and the protein is imported into the ER."
   type: true-false
   answer: false
-  explanation: "Translocation into the ER is co-translational: it occurs simultaneously with translation. As soon as the signal peptide emerges from the ribosome (~20 amino acids in), SRP binds it and pauses further translation. The ribosome-SRP complex then docks with the SRP receptor on the rough ER membrane, and translation resumes with the growing polypeptide threaded directly into the translocon as it is synthesized. This co-translational mechanism is critical because fully-synthesized cytosolic proteins cannot be imported into the ER — they would fold prematurely and be too large for the translocon."
+  explanation: "Translocation into the ER is co-translational: it occurs simultaneously with translation. As soon as the signal peptide emerges from the ribosome (~20 amino acids in), SRP binds it and pauses further translation. The ribosome-SRP complex then docks with the SRP receptor on the rough ER membrane, and translation resumes with the growing polypeptide threaded directly into the translocon as it is synthesized. This co-translational mechanism is critical because most secretory proteins, once fully synthesized in the cytosol, cannot be imported into the ER efficiently — they would fold prematurely and be too large for the translocon (post-translational routes exist for some small and tail-anchored proteins)."
 
 - question: "Misfolded proteins that fail ER quality control are destroyed within the ER lumen by ER-resident proteases."
   type: true-false
@@ -56,7 +64,7 @@ Secreted and membrane proteins bear signal sequences that direct them to the rou
 
 - question: "What is the role of the Signal Recognition Particle (SRP), and why is it functionally important that it acts co-translationally rather than after translation is complete?"
   type: short-answer
-  answer: "SRP is a ribonucleoprotein complex that recognizes the hydrophobic signal peptide as it emerges from the ribosome, pauses translation, and escorts the ribosome-nascent chain complex to the SRP receptor on the rough ER membrane, where translation resumes and the polypeptide is threaded into the translocon. Co-translational action is essential because proteins destined for the ER must be unfolded as they pass through the narrow translocon channel. If translation were allowed to complete first, the protein would fold in the cytosol and could not be translocated. Pause-then-dock ensures the protein is threaded in while it is still an unstructured, elongating chain."
+  answer: "SRP is a ribonucleoprotein complex that recognizes the hydrophobic signal peptide as it emerges from the ribosome, pauses translation, and escorts the ribosome-nascent chain complex to the SRP receptor on the rough ER membrane, where translation resumes and the polypeptide is threaded into the translocon. Co-translational action is essential because proteins destined for the ER must be unfolded as they pass through the narrow translocon channel. If translation were allowed to complete first, the protein would usually fold in the cytosol and could not then be translocated. Pause-then-dock ensures the protein is threaded in while it is still an unstructured, elongating chain."
   explanation: "This co-translational mechanism is also energetically efficient: the ribosome's own translation energy drives the polypeptide through the translocon, coupling two processes that would otherwise require separate energy inputs."
 ```
 

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 DNA wrapped around histone octamers in nucleosomes occludes transcription factor binding sites and represses genes. ATP-dependent chromatin-remodeling complexes (SWI/SNF, ISWI, CHD, INO80 families) use energy from ATP hydrolysis to slide, eject, or restructure nucleosomes, exposing DNA and enabling transcription factor access. This remodeling is dynamic and reversible, allowing cells to rapidly alter gene expression. Mutations in chromatin-remodeling genes are found in ~20% of human cancers, highlighting their importance in gene regulation.
 
+## How It's Best Learned
+Model a nucleosome with string wound about one and two-thirds turns around a spool, and mark a transcription factor site on the wound part. Act out the three things a remodeler can do: slide the spool along the string, remove it, or swap in a variant histone. For each, ask whether the site is now exposed, then compare SWI/SNF with ISWI, which tend to push chromatin in opposite directions.
+
+## Common Misconceptions
+- Chromatin remodelers turn genes on or off by changing the DNA sequence. (They use ATP to slide, eject or restructure nucleosomes; the sequence stays the same and the change can be reversed.)
+- Every remodeling complex opens chromatin. (The families differ: SWI/SNF often clears nucleosomes from promoters, while ISWI tends to space nucleosomes evenly and favor more compact chromatin.)
+- Chromatin remodeling and histone modification are the same process. (Remodelers physically move or replace nucleosomes using ATP; histone-modifying enzymes add or remove chemical groups on histone tails. The two interact, as when CHD complexes read histone marks.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ DNA wrapped around histone octamers in nucleosomes occludes transcription factor
     - "A deletion of the gene's exons"
     - "A stop codon introduced by a point mutation"
   answer: 1
-  explanation: "Chromatin remodeling explains how a gene with an intact DNA sequence can be silenced. If nucleosomes are positioned over the promoter, transcription factors cannot bind even though the sequence is correct — this is exactly the mechanism implicated in ~20% of human cancers through SWI/SNF mutations. The other answers all require changes to the DNA sequence itself, which the premise rules out. Chromatin accessibility is a regulatory layer independent of sequence."
+  explanation: "Chromatin remodeling explains how a gene with an intact DNA sequence can be silenced. If nucleosomes are positioned over the promoter, transcription factors cannot bind even though the sequence is correct — this is one mechanism proposed for cancers with SWI/SNF mutations, which occur in ~20% of human cancers. The other answers all require changes to the DNA sequence itself, which the premise rules out. Chromatin accessibility is a regulatory layer independent of sequence."
 
 - question: "A cell needs to rapidly activate a gene in response to a signaling event. What characteristic of chromatin remodeling makes it suited for this role?"
   type: multiple-choice
@@ -58,7 +66,7 @@ DNA wrapped around histone octamers in nucleosomes occludes transcription factor
 - question: "Why does a mutation in a SWI/SNF chromatin-remodeling subunit lead to tumor suppressor gene silencing even when that gene's DNA sequence is intact?"
   type: short-answer
   answer: "SWI/SNF remodeling complexes are responsible for opening chromatin at gene promoters so transcription factors can bind. If a subunit is mutated and the complex cannot function, it fails to expose the tumor suppressor gene's promoter — the gene is silenced even though its sequence is undamaged. The cell loses the brake on proliferation not because the brake pedal is broken, but because a physical barrier is blocking access to it."
-  explanation: "This cancer mechanism occurs in ~20% of tumors. The genome has two separable levels: sequence information and packaging (accessibility) that determines whether the sequence is used. Both can fail independently. SWI/SNF mutations don't destroy the gene; they prevent the cell from accessing it. Recognizing that gene expression failures can result from packaging defects — not just sequence mutations — is a major conceptual shift in understanding cancer biology."
+  explanation: "SWI/SNF subunits are mutated in ~20% of tumors. The genome has two separable levels: sequence information and packaging (accessibility) that determines whether the sequence is used. Both can fail independently. SWI/SNF mutations don't destroy the gene; they prevent the cell from accessing it. Recognizing that gene expression failures can result from packaging defects — not just sequence mutations — is a major conceptual shift in understanding cancer biology."
 ```
 
 ## Explainer

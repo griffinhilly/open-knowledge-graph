@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Prokaryotic cells lack membrane-bound organelles but achieve sophisticated organization through protein complexes, DNA supercoiling, and compartmentalization via protein sheets and inclusion bodies. The bacterial cell wall, composed of peptidoglycan in bacteria and different polymers in archaea, provides structural rigidity and defines cell shape. Prokaryotes accomplish metabolic specialization through inner membrane invaginations (in photosynthetic and chemosynthetic bacteria) and multi-protein assemblies rather than membrane-enclosed compartments.
 
+## How It's Best Learned
+Make a table of four jobs (organizing DNA, running photosynthesis, fixing carbon, storing nutrients) with one column for the eukaryotic solution and one for the prokaryotic solution. Fill the prokaryotic column with the nucleoid, internal membrane sheets, carboxysomes and inclusion bodies. Then draw Gram-positive and Gram-negative envelopes in cross-section and explain which one keeps crystal violet and why.
+
+## Common Misconceptions
+- Prokaryotes have no internal organization because they lack organelles. (They organize their interiors with a nucleoid, protein-shelled microcompartments, internal membranes and inclusion bodies.)
+- Prokaryotic cells have no cytoskeleton. (Bacteria have cytoskeletal proteins related to tubulin and actin that help set cell shape and guide division.)
+- Gram-negative bacteria have no peptidoglycan. (They have a thin peptidoglycan layer between the inner and outer membranes; the stain result reflects wall thickness and the outer membrane.)
+- Archaea are a kind of bacteria with the same cell wall. (Archaea lack the peptidoglycan of bacteria and build their walls from other polymers, such as pseudopeptidoglycan or S-layer proteins.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ Prokaryotic cells lack membrane-bound organelles but achieve sophisticated organ
     - "It assembles the photosynthetic machinery in the nucleoid region alongside DNA"
     - "It expels photosynthetic enzymes into the periplasmic space between membranes"
   answer: 1
-  explanation: "Photosynthetic bacteria such as cyanobacteria fold their inner membrane into elaborate internal structures (analogous to thylakoids) that concentrate the photosynthetic machinery. This is membrane invagination rather than membrane-bounded compartmentalization. The key insight is that prokaryotes achieve metabolic specialization not by building separate organelles but by remodeling the plasma membrane itself. Some bacteria also use protein-shell microcompartments (like carboxysomes) for other metabolic functions."
+  explanation: "Photosynthetic bacteria such as purple bacteria fold their inner membrane into elaborate internal structures (analogous to thylakoids) that concentrate the photosynthetic machinery. This is membrane invagination rather than membrane-bounded compartmentalization. The key insight is that prokaryotes achieve metabolic specialization not by building separate organelles but by remodeling the plasma membrane itself. Some bacteria also use protein-shell microcompartments (like carboxysomes) for other metabolic functions."
 
 - question: "What does the Gram stain test reveal about bacterial cell structure?"
   type: multiple-choice
@@ -69,4 +78,4 @@ The most prominent structural feature is the **cell wall**, which surrounds the 
 
 Inside the cell, the chromosome is not floating freely. The **nucleoid** is a defined region where the circular chromosome is compacted by supercoiling and DNA-binding proteins (such as HU and IHF in bacteria) into organized loops. This compaction is essential — the chromosome of *E. coli* is about 1.6 mm long when uncoiled, roughly 1,000 times the length of the cell itself. Surrounding the nucleoid, the cytoplasm is crowded with ribosomes (smaller 70S ribosomes, distinct from the 80S ribosomes of eukaryotes), metabolic enzymes, and **inclusion bodies** that store nutrients like glycogen, polyphosphate, or sulfur granules.
 
-Where prokaryotes need specialized metabolic environments, they create them by invaginating the plasma membrane rather than building separate organelles. Photosynthetic bacteria like cyanobacteria fold their inner membrane into extensive **thylakoid-like sheets** that house the photosynthetic machinery. Nitrifying bacteria create similar membrane stacks to concentrate the enzymes of nitrogen metabolism. Some bacteria even have protein-shelled **microcompartments** — polyhedral structures enclosed by a protein shell rather than a lipid membrane — that sequester specific metabolic pathways, such as carbon fixation in carboxysomes. These structures show that compartmentalization does not require lipid bilayers; proteins alone can create functionally distinct internal spaces.
+Where prokaryotes need specialized metabolic environments, they create them by invaginating the plasma membrane rather than building separate organelles. Photosynthetic bacteria like purple bacteria fold their inner membrane into extensive **internal membrane sheets** that house the photosynthetic machinery. Nitrifying bacteria create similar membrane stacks to concentrate the enzymes of nitrogen metabolism. Some bacteria even have protein-shelled **microcompartments** — polyhedral structures enclosed by a protein shell rather than a lipid membrane — that sequester specific metabolic pathways, such as carbon fixation in carboxysomes. These structures show that compartmentalization does not require lipid bilayers; proteins alone can create functionally distinct internal spaces.

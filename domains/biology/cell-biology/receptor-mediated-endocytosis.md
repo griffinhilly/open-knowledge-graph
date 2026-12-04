@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Receptor-mediated endocytosis selectively internalizes ligand-bound receptors by recruiting adaptor proteins (AP2) that stabilize clathrin, a trimeric protein that polymerizes into a polyhedral lattice. This lattice deforms the membrane into a vesicle; dynamin proteins pinch off the vesicle. Clathrin rapidly uncoats (removed by auxilin and Hsp70), and the uncoated vesicle fuses with early endosomes, where cargo is sorted: receptors are recycled or degraded, and internalized ligands are processed or degraded.
 
+## How It's Best Learned
+Follow one LDL receptor through a full cycle on a timeline: LDL binds, AP2 links the receptor tail to clathrin, the lattice curves the pit, dynamin pinches the neck, the coat comes off, the acidic endosome releases LDL, the receptor returns to the surface, and LDL goes on to lysosomes. Then contrast an EGF receptor tagged with ubiquitin that is sent for degradation instead.
+
+## Common Misconceptions
+- Dynamin bends the membrane into a pit. (The clathrin lattice curves the membrane; dynamin acts later at the neck and uses GTP hydrolysis to pinch off the vesicle.)
+- Receptor-mediated endocytosis takes in whatever fluid is nearby. (It concentrates ligands bound to specific receptors; nonselective fluid uptake is mainly handled by other routes, such as macropinocytosis.)
+- A receptor is used once and destroyed after it is internalized. (Many, such as the LDL receptor, release their ligand in the acidic endosome and return to the surface for many more rounds.)
+- Internalization ends a receptor's signaling. (Some receptors keep signaling from endosomes; signaling ends when the receptor is sorted for degradation or the ligand is removed.)
+
 ## Questions
 
 ```yaml

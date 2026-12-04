@@ -20,7 +20,16 @@ status: validated
 # DNA Damage Detection and Checkpoint Responses
 
 ## Core Idea
-DNA damage (double-strand breaks, single-strand breaks, base modifications) is detected by sensor kinases ATM (responding to DSBs) and ATR (responding to single-strand breaks and replication fork stalling). These kinases phosphorylate p53, stabilizing it and enabling its function as a transcription factor that activates DNA repair genes, cell cycle inhibitors (p21), and pro-apoptotic genes (Bax). This allows time for repair; if damage is irreparable, p53 triggers apoptosis or senescence, preventing transmission of mutations.
+DNA damage (double-strand breaks, single-strand breaks, base modifications) is detected by sensor kinases ATM (responding to DSBs) and ATR (responding to RPA-coated single-stranded DNA, as at stalled replication forks). These kinases phosphorylate p53, stabilizing it and enabling its function as a transcription factor that activates DNA repair genes, cell cycle inhibitors (p21), and pro-apoptotic genes (Bax). This allows time for repair; if damage is irreparable, p53 triggers apoptosis or senescence, preventing transmission of mutations.
+
+## How It's Best Learned
+Draw two input chains: double-strand break, MRN, ATM; and stalled fork, RPA-coated single-stranded DNA, ATRIP, ATR. Join them at Chk1/Chk2 and p53, then branch p53's outputs into p21 arrest, repair genes, and apoptosis (Bax, PUMA, Noxa) or senescence. Trace two cases through the diagram: ionizing radiation, and a bulky DNA adduct that stalls replication.
+
+## Common Misconceptions
+- p53 is made only after DNA damage occurs. (p53 is made continuously, but MDM2 tags it for degradation; damage-induced phosphorylation disrupts that interaction, so p53 accumulates.)
+- ATM and ATR are interchangeable alarms for any kind of damage. (ATM responds mainly to double-strand breaks through the MRN complex; ATR responds to RPA-coated single-stranded DNA, such as at stalled replication forks.)
+- Activated p53 kills the damaged cell right away. (For repairable damage p53 first induces p21 arrest and repair genes; apoptosis or senescence follows when damage persists.)
+- The DNA damage checkpoint acts only at G1/S. (Chk1 and Chk2 inactivate Cdc25 phosphatases, so damage can also slow S phase and block entry into mitosis.)
 
 ## Questions
 
