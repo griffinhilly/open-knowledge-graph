@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Phrasal verbs combine a base verb with an adverbial particle (usually a preposition like up, down, in, out, on, off) to create a meaning that is often quite different from the individual words. For example, 'look up' means to search for information, 'put off' means to postpone, and 'give up' means to surrender. Many phrasal verbs are essential for natural English communication, especially in informal speech.
 
+## How It's Best Learned
+Learn phrasal verbs in families that share a particle and a loose meaning, such as eat up, use up and fill up for completion. Test separability with a pronoun: "turn it off" works, but "look it after" fails, so "look after" is inseparable. Record each new phrasal verb in a full example sentence, with its type and a formal one-word equivalent where one exists, such as put off = postpone.
+
+## Common Misconceptions
+- A pronoun object can go after the particle, just like a noun object, as in "She turned off it." (With a separable phrasal verb, a pronoun object goes between the verb and the particle: "She turned it off.")
+- Every phrasal verb can be split by its object. (Inseparable ones keep the verb and particle together: "look after the children," "run into an old friend.")
+- Every phrasal verb has an unpredictable meaning. (Some keep a literal meaning, as in "sit down," and others follow loose patterns, such as "up" for completion in "use up.")
+- A phrasal verb has a single meaning. (Many have several: "take off" can mean remove clothing, leave the ground, or become popular quickly.)
+
 ## Questions
 
 ```yaml

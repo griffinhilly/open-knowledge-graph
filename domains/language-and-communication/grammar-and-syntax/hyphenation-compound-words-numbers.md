@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Hyphens are used in compound adjectives before nouns (a well-known author, a thirty-year-old person) and compound numbers from twenty-one to ninety-nine (forty-five, ninety-nine). Some compound nouns are hyphenated (mother-in-law, merry-go-round), while others have become single words (baseball, textbook) or two words (ice cream). Different style guides have slightly different rules, but the goal is always to clarify meaning and improve readability.
 
+## How It's Best Learned
+Start with pairs where the hyphen changes the meaning: "a man-eating shark" versus "a man eating shark," and "twenty-odd students" versus "twenty odd students." Then move each compound modifier after a linking verb ("a well-known author," "the author is well known") and compare. For numbers, write 21, 45, 100 and 125 in words and mark which parts take a hyphen.
+
+## Common Misconceptions
+- Every two-word modifier before a noun needs a hyphen, as in "a highly-skilled worker." (Adverbs ending in -ly are not hyphenated to the word they modify, because the -ly already shows how the words group: "a highly skilled worker.")
+- Every number written in words takes a hyphen, as in "one-hundred." (The hyphen joins tens and units from twenty-one to ninety-nine. "One hundred" is open, and "one hundred twenty-five" hyphenates only "twenty-five.")
+- A hyphen and a dash are the same mark. (A hyphen joins words or parts of words. The en dash and em dash are longer marks, used for ranges and for breaks in a sentence.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ Hyphens are used in compound adjectives before nouns (a well-known author, a thi
   answer: true
   explanation: "This is the core position-dependency rule for compound modifiers. Before the noun, 'well-known' functions as a single compound adjective and needs a hyphen to signal that the words form a unit modifying 'fact.' After a linking verb like 'is' (predicate position), 'well known' modifies the subject from a distance, and there is no risk that 'well' will be read as modifying something else — so the hyphen is unnecessary. This applies broadly: 'a high-quality product' but 'the product is high quality.'"
 
-- question: "Whether a compound noun is written as two separate words, with a hyphen, or as a single solid word is mostly arbitrary and depends primarily on tradition, not on any underlying principle."
+- question: "Whether a compound noun is written as two separate words, with a hyphen, or as a single solid word is entirely arbitrary and depends only on tradition, not on any underlying principle."
   type: true-false
   answer: false
   explanation: "Compound noun spelling follows a general pattern of consolidation over time: new compounds start as two words (web site), gain a hyphen as they become established (web-site), and often merge into a single word as the compound becomes widely used (website). This reflects the underlying principle that spelling tracks conceptual fusion — the more fully two words have merged into a single concept, the more their spelling reflects that merger. The current stage for any specific word should still be verified in a current dictionary."

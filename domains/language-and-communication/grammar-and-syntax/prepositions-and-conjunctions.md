@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Prepositions express relationships of time, place, or direction between elements of a sentence (in, on, under, before, after). Conjunctions join words, phrases, or clauses, and come in coordinating (for, and, nor, but, or, yet, so), subordinating (because, although, when), and correlative (either…or) varieties. These function words are the connective tissue of English syntax.
 
+## How It's Best Learned
+Take a short paragraph and sort its connecting words into three bins: prepositions (followed by a noun phrase), coordinating conjunctions (joining equal parts) and subordinating conjunctions (followed by a clause that cannot stand alone). Then compare pairs that reuse a word, such as "after lunch" and "after we ate lunch," and decide which job the word does in each.
+
+## Common Misconceptions
+- Words like "before," "after" and "since" are always prepositions. (The same word can be a preposition before a noun phrase, as in "before lunch," and a subordinating conjunction before a clause, as in "before we ate." Check what follows it.)
+- A sentence cannot begin with "and" or "but." (Starting a sentence with a coordinating conjunction is grammatical and common in edited prose, though some formal styles avoid it.)
+- A sentence cannot end with a preposition. (English allows a preposition at the end, as in "What are you looking at?" or "the person I spoke to." "The person to whom I spoke" is a more formal option, not the only correct one.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ Prepositions express relationships of time, place, or direction between elements
 
 - question: "What is the key difference between a coordinating conjunction and a subordinating conjunction?"
   type: short-answer
-  answer: "A coordinating conjunction joins two elements of equal grammatical rank — both can stand alone as independent clauses. A subordinating conjunction makes its clause dependent (subordinate), meaning that clause can no longer stand alone and must attach to a main clause to be complete."
+  answer: "A coordinating conjunction joins two elements of equal grammatical rank, such as two words, two phrases or two independent clauses. A subordinating conjunction makes its clause dependent (subordinate), meaning that clause can no longer stand alone and must attach to a main clause to be complete."
   explanation: "The hierarchy is the key. 'She studied, and she passed' — both halves are independent; 'and' just links them. 'Because she studied, she passed' — the 'because' clause is dependent; remove the main clause and the sentence is incomplete. This distinction matters for punctuation, sentence combining, and understanding how complex sentences create logical relationships between ideas."
 ```
 

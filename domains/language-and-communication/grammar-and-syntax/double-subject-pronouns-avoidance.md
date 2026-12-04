@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A common error is placing a pronoun immediately after a noun subject, as in 'My friend, he is coming' or 'The students, they finished early.' In Standard English, once you have named the subject with a noun, you do not repeat it with a pronoun. The correct forms are 'My friend is coming' or 'The students finished early.' This error often appears in spoken English or informal writing but should be avoided in formal contexts.
 
+## How It's Best Learned
+Find the main verb and ask who or what does it. If both a noun phrase and a pronoun answer, cross one out. Practice on sentences with long subjects, such as "The woman who sold us the house, she called today," where an extra pronoun is tempting. Mix in correct sentences like "My sister called, and she left a message" so the test does not flag a pronoun that starts a new clause.
+
+## Common Misconceptions
+- Any pronoun after a noun subject is a double subject, so "My sister called, and she left a message" is wrong. (Here "she" is the subject of a second clause with its own verb. The error is a pronoun that repeats the subject of the same verb.)
+- A long subject needs a pronoun to remind the reader what it was. (In formal writing, the long noun phrase takes the verb directly. If the sentence is hard to follow, shorten the subject or split the sentence.)
+- "My brother himself fixed it" is a double subject. (An intensive pronoun like "himself" adds emphasis and is standard. The error is a second subject pronoun, such as "he" or "they," that restates the subject.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Indirect quotations report what someone said without using their exact words and without quotation marks. When converting direct speech to reported speech, the tense of the verb typically shifts back one tense ('I love this book' becomes 'He said that he loves this book' or 'He said that he loved this book'). Personal pronouns also change to reflect the new speaker (I → he/she, you → I, we → they). Reported speech sounds more formal and is used when exact wording is not important.
 
+## How It's Best Learned
+Convert a short line of direct speech in a fixed order: pronouns, then tense, then time and place words, then word order for questions. She said, "I'm leaving tomorrow." becomes She said she was leaving the next day. A timeline marking when the words were spoken and when they are reported shows why "am" becomes "was." Then compare "She says she is tired" with "She said she was tired."
+
+## Common Misconceptions
+- A reported question keeps question word order and a question mark, as in "She asked where was the station?" (An indirect question uses statement order and ends with a period: "She asked where the station was.")
+- "Say" and "tell" work the same way, as in "He said me that he was tired." ("Tell" takes the listener as its object: "He told me that he was tired." "Say" does not: "He said that he was tired" or "He said to me that he was tired.")
+- The tense shifts back every time speech is reported. (Backshift follows a past reporting verb. With a present reporting verb there is no shift: "She says she is tired.")
+
 ## Questions
 
 ```yaml
@@ -45,12 +53,12 @@ Indirect quotations report what someone said without using their exact words and
   answer: 2
   explanation: "Yes/no questions in reported speech use 'whether' or 'if' plus normal statement word order (no inversion) and tense backshift. 'Are you ready?' becomes 'whether we were ready' — the inversion disappears, 'you' shifts to 'we', and 'are' shifts to 'were'. Option A lacks a conjunction and retains inverted order. Option B uses 'that' (used for statements, not questions) and skips backshift. Option D skips backshift and shifts to future incorrectly."
 
-- question: "Tense backshift in reported speech is typically required, even when the reported information is still currently true at the time of reporting."
+- question: "Tense backshift in reported speech is always required, even when the reported information is still currently true at the time of reporting."
   type: true-false
   answer: false
   explanation: "Tense backshift is the default but not an absolute rule. When the reported information remains currently true, both the shifted and unshifted forms are acceptable. 'She said she is a doctor' and 'She said she was a doctor' are both grammatically valid. The backshift is required when the reporting verb is past and the statement describes a past state of affairs that no longer necessarily holds — but for timeless or still-true facts, speakers have flexibility."
 
-- question: "In reported speech, time expressions like 'tomorrow' and 'here' must shift to 'the following day' and 'there' because the original speaker's time and place are now viewed from the reporter's perspective."
+- question: "When speech is reported on a later day and in a different place, words like 'tomorrow' and 'here' must shift (for example, to 'the following day' and 'there') because the original speaker's time and place are now viewed from the reporter's perspective."
   type: true-false
   answer: true
   explanation: "This is exactly right. Reported speech re-anchors all deictic expressions — words whose reference depends on the speaker's position in time and space — to the reporter's here-and-now. The original speaker's 'tomorrow' is, from the reporter's standpoint, 'the following day' (or 'the next day'). 'Here' becomes 'there', 'now' becomes 'then', 'today' becomes 'that day'. These shifts are not optional stylistic choices; they are necessary to preserve accurate meaning when the reporting context differs from the original utterance."

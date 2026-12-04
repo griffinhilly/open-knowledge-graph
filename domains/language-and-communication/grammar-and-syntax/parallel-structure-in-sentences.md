@@ -24,6 +24,11 @@ Parallel structure (parallelism) means using the same grammatical form for items
 ## How It's Best Learned
 In sentences with lists or paired items, check that each item has the same grammatical form. Revise sentences that lack parallel structure.
 
+## Common Misconceptions
+- Parallel items must have the same number of words. (They need the same grammatical form, not the same length: "to rest, to read, and to walk along the old harbor" is parallel.)
+- Parallelism applies only to lists of three or more. (Pairs joined by "and" or "or," correlative pairs, and comparisons also need matching forms: "Skiing is more fun than snowboarding," not "than to snowboard.")
+- Correlative words can sit anywhere as long as both appear, as in "She either wants tea or coffee." (Each half should come right before the matching element: "She wants either tea or coffee.")
+
 ## Questions
 
 ```yaml

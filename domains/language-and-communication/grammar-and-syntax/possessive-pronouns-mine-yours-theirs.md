@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Possessive pronouns (mine, yours, his, hers, its, ours, theirs) show ownership and stand alone as the complete predicate or object, without a following noun. They differ from possessive determiners (my, your, his, her, its, our, their) which must come before a noun. For example, 'That book is mine' uses the possessive pronoun 'mine', while 'That is my book' uses the possessive determiner 'my'.
 
+## How It's Best Learned
+Set the pairs side by side in a two-column table: my/mine, your/yours, his/his, her/hers, our/ours, their/theirs. Practice the noun-removal test by rewriting "That is my bike" as "That bike is mine" and "This is their house" as "This house is theirs." Then trade classroom objects with a partner and say who owns what: "This pen is yours, and that one is mine."
+
+## Common Misconceptions
+- Possessive pronouns take an apostrophe, as in "your's," "her's" or "their's." (None of these forms uses an apostrophe: yours, hers, ours, theirs, its. "It's" means "it is" or "it has.")
+- "Mine" follows the same pattern as "yours" and "hers," so the form is "mines." ("Mines" appears in some dialects, but the standard form is "mine.")
+- A possessive pronoun can only come after "is." (It can also be a subject, as in "Mine is the blue one," or an object, as in "Can I borrow yours?")
+
 ## Questions
 
 ```yaml

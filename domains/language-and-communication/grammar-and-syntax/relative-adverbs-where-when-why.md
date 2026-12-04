@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Relative adverbs (where, when, why) introduce relative clauses that modify nouns by providing additional information about a place, time, or reason. 'Where' modifies nouns referring to places ('the park where we played'), 'when' modifies time expressions ('the day when we met'), and 'why' modifies reasons ('the reason why I left'). These adverbs serve a dual function: they connect the relative clause to the main clause and function as adverbs within the relative clause itself.
 
+## How It's Best Learned
+Rewrite each relative adverb as a preposition plus "which": "the city where I was born" becomes "the city in which I was born," "the day when we met" becomes "the day on which we met," and "the reason why she left" becomes "the reason for which she left." Then try "where" in "the house that we bought" and watch it fail, because "bought" needs an object, not a place.
+
+## Common Misconceptions
+- Every "where" or "when" in a sentence is a relative adverb. (They also begin questions, as in "Where do you live?", and clauses that modify a verb, as in "Call me when you arrive." A relative adverb follows a noun and modifies it.)
+- "Where" and "which" are interchangeable after a place noun. ("Where" fills an adverb slot, so it works in "the house where I grew up." If the clause needs a subject or object, use "which" or "that": "the house that we bought.")
+- "The reason why" is ungrammatical. (It is standard grammar. Some editors trim it to "the reason" or "the reason that," and both of those are also correct.)
+
 ## Questions
 
 ```yaml

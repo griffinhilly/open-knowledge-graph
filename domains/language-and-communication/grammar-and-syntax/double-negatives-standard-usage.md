@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 In Standard English grammar, two negative words in the same clause create a double negative, which is grammatically incorrect. For example, 'I don't want no ice cream' is a double negative; the correct form is either 'I don't want any ice cream' or 'I want no ice cream.' While double negatives appear in some dialects and historically existed in English, they are not acceptable in formal writing or standard speech.
 
+## How It's Best Learned
+Build a two-column table that pairs each negative word with its neutral partner: nothing/anything, nobody/anybody, nowhere/anywhere, never/ever, no/any. Fix each double negative two ways: keep "not" and switch to the neutral word ("She doesn't go anywhere"), or drop "not" and keep the negative word ("She goes nowhere"). Learners who know Spanish can compare "No quiero nada," where both negatives are required.
+
+## Common Misconceptions
+- "I don't want no help" means the speaker wants help, since two negatives cancel. (Listeners understand it as a refusal of help. In dialects with negative concord, the second negative adds emphasis instead of reversing the meaning.)
+- "I can't hardly see" is fine because "hardly" is not a negative word. (Standard English treats "hardly," "barely" and "scarcely" as negatives, so the standard form is "I can hardly see.")
+- Phrases like "not unusual" are double-negative errors. (These pair "not" with a negative prefix on purpose. The two cancel to give a mild positive, and Standard English accepts them.)
+
 ## Questions
 
 ```yaml

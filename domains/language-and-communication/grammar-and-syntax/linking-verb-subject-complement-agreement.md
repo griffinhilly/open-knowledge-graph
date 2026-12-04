@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Linking verbs (be, seem, appear, become, taste, smell, feel, look, sound) connect the subject to a subject complement, which is a word or phrase that renames or describes the subject. The subject complement can be a noun (Mary is a teacher), an adjective (The soup tastes salty), or a noun phrase (She became the team captain). Unlike action verbs, linking verbs do not show action; instead, they show a state of being or a change in state.
 
+## How It's Best Learned
+Run the "be" test on pairs that use the same verb both ways. "The soup tasted salty" becomes "The soup was salty," so "tasted" links. "The chef tasted the soup" becomes "The chef was the soup," which fails, so "tasted" is an action. Draw an equals sign between each subject and its complement. For agreement, cover the complement and pick the verb from the subject alone: "Our main export is bananas."
+
+## Common Misconceptions
+- A linking verb takes an adverb, as in "The soup tastes deliciously." (The complement describes the subject, so it is an adjective: "The soup tastes delicious." The soup is not doing any tasting.)
+- "Be" is the only linking verb. (Seem, become, appear and sensory verbs such as taste, look and feel can also link a subject to a complement.)
+- A sensory verb is a linking verb in every sentence. (The same verb can be an action verb elsewhere: in "She felt the fabric," "felt" names an action and "the fabric" is a direct object.)
+- The verb agrees with the noun after it, so "Our main export are bananas." (The verb agrees with the subject, "export," which is singular: "Our main export is bananas.")
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ Linking verbs (be, seem, appear, become, taste, smell, feel, look, sound) connec
     - "The long delays is the biggest problem in the approval process."
     - "The long delays are becoming the biggest problem, which are growing worse."
   answer: 1
-  explanation: "In a sentence with a linking verb, the verb agrees with the *subject*, not the predicate nominative (subject complement). The subject is 'The biggest problem' (singular), so the verb is 'is' even though 'delays' (plural) appears immediately before the verb. Option A represents the classic error: hearing the plural 'delays' and incorrectly shifting to 'are.' Option C makes the opposite error — using the predicate as the grammatical subject. Option D has a relative clause error ('which are' when 'which' refers to the singular 'problem')."
+  explanation: "In a sentence with a linking verb, the verb agrees with the *subject*, not the predicate nominative (subject complement). The subject is 'The biggest problem' (singular), so the verb is 'is' even though 'delays' (plural) follows the verb. Option A represents the classic error: hearing the plural 'delays' and incorrectly shifting to 'are.' Option C makes the opposite error — using the predicate as the grammatical subject. Option D has a relative clause error ('which are' when 'which' refers to the singular 'problem')."
 
 - question: "In the sentence 'She felt the velvet,' what grammatical role does 'the velvet' play?"
   type: multiple-choice
@@ -67,6 +76,6 @@ You already know that **copular and linking verbs** work differently from action
 
 The two types of subject complement operate differently. A **predicate nominative** (also called a predicate noun) renames the subject as a different noun: *Mary is a teacher* — "a teacher" renames "Mary." A **predicate adjective** describes a quality the subject has: *The soup tastes salty* — "salty" describes "the soup." The linking verb in both cases acts as an equals sign, connecting subject to complement without absorbing either into its own action.
 
-This structure creates a subtle agreement challenge that trips up careful writers: when the subject and predicate nominative differ in number, the verb agrees with the **subject**, not the complement. *The biggest problem is the long delays.* "Problem" is singular and governs the verb, even though "delays" (plural) comes right before the end. Native speakers sometimes hear the plural noun and incorrectly shift to *are*, but grammatically, the verb always tracks the subject that precedes it. Testing whether a verb is linking (rather than action) is the first diagnostic step: can you substitute a form of *be* without changing the basic meaning? *The soup tastes salty* → *The soup is salty*. If yes, it is a linking verb, and the word following it is a complement, not an object.
+This structure creates a subtle agreement challenge that trips up careful writers: when the subject and predicate nominative differ in number, the verb agrees with the **subject**, not the complement. *The biggest problem is the long delays.* "Problem" is singular and governs the verb, even though "delays" (plural) comes right before the end. Native speakers sometimes hear the plural noun and incorrectly shift to *are*, but grammatically, the verb always tracks the subject. Testing whether a verb is linking (rather than action) is the first diagnostic step: can you substitute a form of *be* without changing the basic meaning? *The soup tastes salty* → *The soup is salty*. If yes, it is a linking verb, and the word following it is a complement, not an object.
 
 Not all uses of these verbs are linking uses. *She felt the fabric* is an action sentence — "the fabric" is an object being touched, not a complement describing "she." *She felt tired* is linking — "tired" describes her state. The distinction matters because only the linking use creates a complement, and only complements participate in the agreement and case patterns described here. Learning to identify linking versus action usage in context is the transferable skill this topic develops — it applies across all the verbs in the linking-verb family, not just *be*.

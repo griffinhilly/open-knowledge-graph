@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Idioms are fixed expressions whose meanings cannot be understood from the meanings of the individual words. For example, 'raining cats and dogs' means raining very heavily, 'break the ice' means to start a conversation or social interaction, and 'cost an arm and a leg' means to be very expensive. Native speakers learn idioms through exposure, and they are essential for natural communication and understanding native speech.
 
+## How It's Best Learned
+Keep idioms in groups by meaning, such as "reveal a secret: spill the beans, let the cat out of the bag," each with one full example sentence. Write the literal reading beside the idiomatic one. Then test what each idiom tolerates: change the tense ("she spilled the beans"), then swap a word ("spill the lentils"), and notice that the idiom survives the first change but not the second.
+
+## Common Misconceptions
+- If you know every word in an idiom, you can work out its meaning. (Idioms are non-compositional. Knowing "kick" and "bucket" does not reveal that "kick the bucket" means to die.)
+- An idiom must appear in exactly the form a dictionary lists. (The verb takes normal tense and agreement, as in "she broke the ice." What resists change is the choice of key words: "spill the beans" cannot become "spill the lentils.")
+- An idiom can be translated word for word into another language. (A literal translation usually loses the idiomatic meaning, and other languages often use different images for the same idea. French describes heavy rain with "il pleut des cordes," literally "it's raining ropes.")
+
 ## Questions
 
 ```yaml

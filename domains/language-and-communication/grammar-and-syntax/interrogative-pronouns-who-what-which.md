@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Interrogative pronouns (who, whom, what, which, whose) introduce questions and ask for information about people, things, or possession. 'Who' and 'whom' ask about people ('Who is that?' 'Whom did you see?'), 'what' asks about things ('What is that?'), 'which' asks for a choice ('Which one do you prefer?'), and 'whose' asks about possession ('Whose book is this?'). Each interrogative pronoun has a specific function and cannot be substituted for another.
 
+## How It's Best Learned
+Answer each question aloud with a full sentence and look at the pronoun that fills the gap: "Who called?" gets "He called," and "Whom did you call?" gets "You called him." Sort a set of questions into open-answer ones that take "what" and choose-from-a-set ones that take "which." Write "Whose coat is this?" next to "Who's coming?" and expand "who's" to "who is" to check.
+
+## Common Misconceptions
+- The first word of a question is its subject, so "who" is right in "Who did you see?" because it comes first. (Position does not set the role. The answer "You saw him" shows the pronoun is the object of "see," which is why formal English uses "whom.")
+- "Whom" is the more formal choice, so it fits anywhere, as in "Whom is at the door?" (Whom is the object form. Here the pronoun is the subject of "is," so the correct form is "who.")
+- "Who's" and "whose" are two spellings of the same word. ("Who's" is a contraction of "who is" or "who has." "Whose" asks about ownership.)
+- "Which" works only when there are exactly two options. (It works with any limited set, as in "Which of the five routes is shortest?")
+
 ## Questions
 
 ```yaml
