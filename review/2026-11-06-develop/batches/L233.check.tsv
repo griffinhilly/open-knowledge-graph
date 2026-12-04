@@ -1,0 +1,58 @@
+domains/language-and-communication/public-speaking/audience-engagement-techniques.md	how	3	0	ok
+domains/language-and-communication/public-speaking/audience-engagement-techniques.md	mis	6	0	ok
+domains/language-and-communication/public-speaking/audience-engagement-techniques.md	old:questions	1	1	fixed	writer flag 6: q1 keyed option and explanation said "research on attention curves shows" attention degrades in a 3-5 minute window; no established finding supports that window (lecture attention-span figures are contested); reworded as attention drift, with 3-5 minutes as a rule of thumb
+domains/language-and-communication/public-speaking/audience-engagement-techniques.md	old:explainer	1	1	fixed	same research claim in the Explainer; removed "research on attention curves shows", kept the rule as a heuristic
+domains/language-and-communication/public-speaking/audience-heterogeneity-adaptation.md	how	3	0	ok
+domains/language-and-communication/public-speaking/audience-heterogeneity-adaptation.md	mis	8	0	ok	note: file has Explainer before Questions (pre-existing order; parse_topic.py finds Questions by regex, so order does not break parsing); new sections correctly follow Core Idea; not moved
+domains/language-and-communication/public-speaking/ceremonial-register-and-language.md	how	3	0	ok
+domains/language-and-communication/public-speaking/ceremonial-register-and-language.md	mis	6	0	ok
+domains/language-and-communication/public-speaking/ceremonial-register-and-language.md	old:explainer	2	2	fixed	flag 2: "great" was called a diminutive modifier (it is a vague evaluative adjective); flag 3: "Mismatches almost always go in one direction" is an unsupported absolute, softened to "most often"
+domains/language-and-communication/public-speaking/ceremonial-register-and-language.md	old:questions	2	2	fixed	flag 3: q3 stem garbled ("almost typically") -> "usually"; q3 explanation "almost always go in the direction of informality" softened to "more often"
+domains/language-and-communication/public-speaking/cognitive-coherence-spoken-language.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/cohesive-transitions-spoken.md	how	3	0	ok
+domains/language-and-communication/public-speaking/cohesive-transitions-spoken.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/comparative-speech-structure.md	how	3	0	ok
+domains/language-and-communication/public-speaking/comparative-speech-structure.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/comparative-speech-structure.md	old:core	1	1	fixed	flag 5: Core Idea said the structures serve "different audience sizes"; the Explainer and every question base the choice on audience prior knowledge and comparison complexity; reworded to match
+domains/language-and-communication/public-speaking/context-adaptation-speaking.md	how	3	0	ok
+domains/language-and-communication/public-speaking/context-adaptation-speaking.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/context-adaptation-speaking.md	old:questions	1	1	fixed	flag 12: q2 stem "in most context" garbled (its explanation says "across all contexts"); changed to "in every context"
+domains/language-and-communication/public-speaking/counterargument-speech-integration.md	how	3	0	ok
+domains/language-and-communication/public-speaking/counterargument-speech-integration.md	mis	6	1	fixed	bullet 1: belief said an unanswered mention "earns credibility" but the correction is about persuasiveness; two-sided-message meta-analyses find nonrefutational messages persuade less than one-sided ones, but their credibility effect is mixed (positive in advertising), so the belief was not clearly a misconception; reworded belief to "helps my case"
+domains/language-and-communication/public-speaking/debate-rebuttal-technique.md	how	2	0	ok
+domains/language-and-communication/public-speaking/debate-rebuttal-technique.md	mis	6	0	ok
+domains/language-and-communication/public-speaking/debate-strategic-concession.md	mis	6	0	ok
+domains/language-and-communication/public-speaking/evidence-integration-oral-argument.md	mis	8	1	fixed	bullet 3: belief "a precise number is persuasive by itself" is partly true (precise figures are often judged more credible) and the correction was about meaning, not persuasiveness; reworded belief to "needs no explanation". Note, not changed: q0's "APA 2023 workforce survey, 17% clinical-level burnout" may be an invented figure presented as real; could not verify with allowed tools
+domains/language-and-communication/public-speaking/fallacy-recognition-live-response.md	how	2	0	ok
+domains/language-and-communication/public-speaking/fallacy-recognition-live-response.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/fallacy-recognition-live-response.md	old:explainer	1	1	fixed	flag 10: "any argument that redirects attention from the claim to the claimant's personal attributes has failed to engage the argument" is false when the claim rests on the claimant's own testimony; qualified, which also removes the clash with new bullet 3
+domains/language-and-communication/public-speaking/fallacy-recognition-live-response.md	old:q:1:explanation	1	1	fixed	same overbroad principle restated in q1 explanation; same qualifier
+domains/language-and-communication/public-speaking/figurative-language-speaking.md	how	3	0	ok
+domains/language-and-communication/public-speaking/figurative-language-speaking.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/group-dynamics-panel-speaking.md	how	3	0	ok
+domains/language-and-communication/public-speaking/group-dynamics-panel-speaking.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/group-dynamics-panel-speaking.md	old:q:3:explanation	1	1	fixed	flag 7: "Audience research on panel discussions consistently shows..." cites a research base that cannot be identified; removed the research claim, kept a hedged "tend to come across better"
+domains/language-and-communication/public-speaking/group-dynamics-panel-speaking.md	old:explainer	1	1	fixed	flag 7: same "consistently receive better evaluations" claim in the Explainer; hedged the same way
+domains/language-and-communication/public-speaking/information-architecture-speech-design.md	mis	8	0	ok	flag 11 noted, not changed: q2 (keyed true) and its explanation say the three-point convention exists because of working-memory limits; a plausible rationale, not an established finding, but not clearly false
+domains/language-and-communication/public-speaking/kairos-opportune-moment.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/language-register-strategic-choice.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/logical-chain-construction-orality.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/logical-fallacy-detection-debate.md	how	2	0	ok
+domains/language-and-communication/public-speaking/logical-fallacy-detection-debate.md	mis	6	0	ok
+domains/language-and-communication/public-speaking/logical-fallacy-detection-debate.md	old:explainer	1	1	fixed	flag 9: defined appeal to authority as using "expert consensus as a substitute for evidence"; citing relevant expert consensus is legitimate evidence; now "treats an authority's say-so as settling the question", consistent with new bullet 2 and the Explainer's own caveat
+domains/language-and-communication/public-speaking/metaphor-conceptual-transformation.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/metaphor-conceptual-transformation.md	old:q:2:explanation	1	1	fixed	flag 4: "Lakoff and Johnson's conceptual blending theory"; blending theory is Fauconnier and Turner's, Lakoff and Johnson's is conceptual metaphor theory; corrected the theory name
+domains/language-and-communication/public-speaking/metaphor-conceptual-transformation.md	old:explainer	1	1	fixed	flag 4: "the only mental tools we have for grasping abstractions" overclaims; now "the primary mental tools", matching the Explainer's own previous sentence and q4. The unattributed "Conceptual blending" paragraph left as is
+domains/language-and-communication/public-speaking/narrative-persuasion-structure.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/narrative-persuasion-structure.md	old:questions	2	2	fixed	flag 8: q0 keyed a vivid child-death story as "most likely to overcome" vaccine skepticism as a real-world fact; Nyhan et al. 2014 (Pediatrics) found a dramatic narrative about an infant with measles did not raise parents' intent to vaccinate; stem now asks what narrative persuasion theory predicts. q4 explanation said a durability advantage is "documented across persuasion research" with "stronger" attitude change than argument; meta-analyses comparing narrative and statistical evidence (Allen and Preiss 1997; Zebregs et al. 2015) do not consistently favor narrative; hedged
+domains/language-and-communication/public-speaking/persuasion-value-alignment.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/refutation-reconstruction-debate.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/refutation-reconstruction-debate.md	old:explainer	1	1	fixed	grammar: "Are the logical form valid" -> "Is the logical form valid"
+domains/language-and-communication/public-speaking/repetition-devices-emphasis.md	how	4	0	ok
+domains/language-and-communication/public-speaking/repetition-devices-emphasis.md	mis	8	0	ok	flag 13 noted, not changed: "Parallel structure (your prerequisite)": parallelism is taught in the hard prerequisite rhetorical-devices-in-prose (tagged there), so the reference is loose but not false
+domains/language-and-communication/public-speaking/technical-presentation-speaking.md	how	3	0	ok
+domains/language-and-communication/public-speaking/technical-presentation-speaking.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/vocal-emphasis-and-stress.md	how	3	0	ok
+domains/language-and-communication/public-speaking/vocal-emphasis-and-stress.md	mis	8	0	ok
+domains/language-and-communication/public-speaking/vocal-emphasis-and-stress.md	old:explainer	1	1	fixed	flag 1: "I said she should *leave*, not that you should" put the contrastive stress on "leave" while the contrast is she vs. you; changed to "I said *she* should leave" with the stress on "she"
+domains/language-and-communication/public-speaking/evidence-integration-oral-argument.md	old:q:0	1	1	fixed	lead (checker flag): unverifiable "APA 2023 workforce survey, 17% clinical burnout" attribution made generic ("a national psychology association's 2023 survey") in options + explanation

@@ -28,6 +28,12 @@ Persuasion works fundamentally by aligning proposed action with audience values 
 ## How It's Best Learned
 Before giving a persuasive speech, interview audience members to identify the core values underlying their current position. Frame your proposal to align with those values and test whether this value-centered approach increases receptiveness.
 
+## Common Misconceptions
+- Value alignment means changing the proposal to match what the audience wants. (The proposal stays the same; what changes is which of its real benefits the speaker puts first. The link to the audience's values has to be true.)
+- If people reject strong evidence, they must not understand it. (Often they understand it but weigh it against a value the proposal seems to threaten. More evidence does not settle that conflict.)
+- My audience shares my values, so I can argue from them. (Values that feel universal to a speaker may rank differently for listeners. Audience analysis should find what this audience puts first.)
+- Leaving a value conflict unmentioned keeps attention off it. (An unaddressed conflict can quietly argue against the proposal. Naming it and showing how the proposal respects that value is usually stronger.)
+
 ## Questions
 
 ```yaml

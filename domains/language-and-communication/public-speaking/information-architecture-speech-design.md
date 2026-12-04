@@ -33,6 +33,12 @@ Information architecture in speech differs fundamentally from writing. Spoken fo
 ## How It's Best Learned
 Outline speeches and compare how information should be sequenced for spoken delivery versus essay format. Notice how repetition, explicit transitions, and preview-present-review structures compensate for the linear, non-revisable nature of speech.
 
+## Common Misconceptions
+- A well-organized essay can be read aloud as a speech. (An essay can delay its thesis, branch into footnotes, and rely on re-reading. A speech needs an early thesis and a single path.)
+- More main points make a speech more thorough. (Listeners can hold only a few items in active attention. Extra top-level points tend to push out earlier ones unless the speaker stops to consolidate.)
+- Previews and summaries are padding. (Each pass does different work: the preview gives a frame, the body delivers, and the review consolidates and lets drifted listeners rejoin.)
+- An interesting tangent adds value, as a footnote does. (Listeners cannot skip an aside. A tangent should either join the main line or be cut.)
+
 ## Questions
 
 ```yaml

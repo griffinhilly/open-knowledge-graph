@@ -31,6 +31,12 @@ Strategic shifts in language formality—moving between formal and conversationa
 ## How It's Best Learned
 Observe how speakers shift formality levels within a single speech; assess how register changes affect audience perception of credibility and connection. Experiment with the same content delivered in different registers and gather feedback on how the register choice affected understanding.
 
+## Common Misconceptions
+- A polished speaker holds one register from start to finish. (A deliberate shift, from formal to conversational or the reverse, can mark a moment as especially important.)
+- Informal language builds rapport in every situation. (On serious or high-stakes content, informality can make a speaker seem unprepared. It works best as a contrast against an established formal baseline.)
+- Register is a matter of word choice alone. (Register also includes sentence structure, directness, and the relationship the speaker signals with the audience.)
+- Any mix of registers will read as a deliberate shift. (A shift reads as purposeful when it is marked and placed at a key moment. Scattered, unmarked mixing reads as inconsistency.)
+
 ## Questions
 
 ```yaml

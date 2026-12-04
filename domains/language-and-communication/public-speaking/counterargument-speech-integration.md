@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Acknowledging and refuting opposing views in persuasive speeches strengthens rather than weakens the case. Integrating counterarguments demonstrates intellectual honesty, preempts audience skepticism, and allows speakers to control the framing of objections.
 
+## How It's Best Learned
+Pick a position you hold and write the strongest objection to it in one sentence that someone who holds the objection would accept as fair. Then draft three versions of the speech: objection answered first, answered inside the relevant main point, and answered near the end. Try them on listeners who hold the objection and ask which version felt fairest and most convincing.
+
+## Common Misconceptions
+- Mentioning the other side helps my case even if I don't answer it. (Persuasion research on two-sided messages suggests that raising an objection and leaving it unanswered tends to persuade less than a one-sided speech. The benefit comes from the refutation.)
+- Raising objections plants doubts the audience did not have. (On contested topics, many listeners arrive with objections already. Leaving them unanswered lets listeners argue silently against you during the speech.)
+- Calling critics "uninformed" is an efficient way to deal with them. (Listeners who hold the view hear a strawman and tend to resist harder. Stating the objection at its strongest before answering it builds credibility.)
+
 ## Questions
 
 ```yaml

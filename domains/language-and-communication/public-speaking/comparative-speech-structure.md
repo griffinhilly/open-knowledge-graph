@@ -22,7 +22,16 @@ status: validated
 # Comparative Structure in Speech Organization
 
 ## Core Idea
-Comparison structures in speeches organize ideas by showing similarities and differences between options or approaches. Point-by-point comparison alternates between items on each criterion; block comparison covers all of one item, then all of another—each structure serves different purposes for different audience sizes.
+Comparison structures in speeches organize ideas by showing similarities and differences between options or approaches. Point-by-point comparison alternates between items on each criterion; block comparison covers all of one item, then all of another—each structure serves different purposes depending on the audience's prior knowledge and the complexity of the comparison.
+
+## How It's Best Learned
+Choose two options you know well, such as two phones, and three criteria, such as price, battery life, and camera. Outline the comparison twice, once in block form and once point by point, and deliver each to a listener. Ask which version made the differences easier to state, then try a hybrid: a short overview of each option followed by the criteria one at a time.
+
+## Common Misconceptions
+- Point-by-point is the correct structure for every comparison speech. (Block structure works when the audience already knows one item well or when the items differ so much that the contrast is obvious.)
+- In block form, listeners will make the comparison themselves. (They must hold all of the first item in memory while hearing the second. Without comparison sentences between the blocks, many will not connect the two.)
+- Alternating between items keeps listeners oriented without extra help. (Frequent switching can blur which item is under discussion. A signpost at each switch, such as "On cost, Option A...", keeps the structure clear.)
+- The criteria will be obvious once the comparisons begin. (Naming the items and the criteria in the introduction tells listeners how to organize what they are about to hear.)
 
 ## Questions
 

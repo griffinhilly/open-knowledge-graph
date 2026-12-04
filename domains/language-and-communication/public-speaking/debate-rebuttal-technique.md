@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Effective rebuttal requires three steps: accurately representing the opponent's argument, identifying its logical or evidential weakness, and presenting a compelling counter-argument with supporting evidence. Rebuttals that acknowledge the opposing view before dismantling it appear more intellectually honest and persuasive.
 
+## How It's Best Learned
+Take a recorded constructive speech and write a three-line rebuttal for each argument: a one-sentence restatement the opponent would accept, the type of weakness (logic, evidence, or relevance), and your counter-claim with its evidence. Deliver two of them under a time limit while a partner checks whether each restatement was fair and each attack matched the weakness you named.
+
+## Common Misconceptions
+- Naming the weakness completes the rebuttal. (Judges still need something to believe instead. A full rebuttal ends with a counter-claim supported by evidence.)
+- Restating the opponent's argument in a weaker form makes it easier to beat. (That is a straw man. The opponent can reply "that isn't what I argued," and the real argument is left standing.)
+- Any attack will work against any weak argument. (A logical flaw calls for showing that the inference fails. A gap in evidence calls for counter-evidence or a showing that the evidence is insufficient. An attack of the wrong type misses.)
+
 ## Questions
 
 ```yaml

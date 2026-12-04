@@ -29,6 +29,12 @@ Building logical chains in speech requires explicit connection-making at every s
 ## How It's Best Learned
 Deliver logical arguments to live listeners and ask them to paraphrase your reasoning; gaps in explicit connection-making become immediately apparent. Compare how implicit logical steps work in writing (where readers can infer) versus speech (where listeners need explicit signaling).
 
+## Common Misconceptions
+- Connectives like "therefore" are unnecessary when the logic is valid. (Listeners hear the argument once. Without spoken connectives, many will hear a list of claims instead of a chain.)
+- If I know my argument well, I won't skip steps. (Speakers who know an argument well tend to skip links that feel obvious to them. Having a newcomer paraphrase it reveals the gaps.)
+- Any transition phrase signals the logic. (A phrase like "and another thing" adds a point without naming the relationship. Phrases like "this means" or "as a result" state the inference.)
+- A well-written argument works unchanged as a script. (On the page, readers can re-read to fill implicit links. Spoken aloud, those same gaps go unheard.)
+
 ## Questions
 
 ```yaml

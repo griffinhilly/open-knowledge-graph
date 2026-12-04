@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Ceremonial speaking (eulogies, award presentations, dedications) employs formal register and elevated diction that honor the occasion's solemnity. Appropriate tone and word choice signal respect for the context; mismatched register can undermine the entire event's emotional resonance.
 
+## How It's Best Learned
+Rewrite a casual tribute, such as "She was a great boss who always had our backs," in ceremonial register: raise the diction, build a fuller sentence, and open with a set formula. One version: "It is my honor to recognize a leader who stood behind every member of this team." Read both aloud and check that the formal version keeps the personal detail of the original.
+
+## Common Misconceptions
+- Formal register means leaving out personal stories and emotion. (Register governs how something is said. A eulogy can be full of personal detail delivered in elevated diction.)
+- Swapping in formal vocabulary is enough to set the register. (Register also covers sentence structure and set phrases. Formal words in clipped, casual sentences still read as mixed register.)
+- Every ceremonial occasion calls for the same level of formality. (A eulogy or a formal dedication usually calls for a higher register than a wedding or retirement toast, where some warmth and humor are expected.)
+
 ## Questions
 
 ```yaml
@@ -52,10 +60,10 @@ Ceremonial speaking (eulogies, award presentations, dedications) employs formal 
   answer: false
   explanation: "Ceremonial register governs *how* language is used, not *what* is said. Personal anecdotes and emotional content are entirely appropriate — often essential — in ceremonial speeches like eulogies and award presentations. The register shapes the diction and structure through which those personal details are expressed. 'He exemplified the kind of quiet generosity that transforms communities' uses a personal insight in formal register. Register and emotional content are independent dimensions of a speech."
 
-- question: "Register mismatches in ceremonial speaking almost typically go in the direction of excessive formality, because speakers over-prepare and produce overly stiff language."
+- question: "Register mismatches in ceremonial speaking usually go in the direction of excessive formality, because speakers over-prepare and produce overly stiff language."
   type: true-false
   answer: false
-  explanation: "Register mismatches almost always go in the direction of *informality*, because conversational speech is most people's default mode. Under pressure or inadequate preparation, speakers slip into casual diction — 'he was a great guy,' 'she really helped everyone out' — rather than maintaining elevated ceremonial language. Excessive stiffness is a less common failure mode and is generally less damaging than inappropriate informality, because stiff language at least honors the occasion's gravity."
+  explanation: "Register mismatches more often go in the direction of *informality*, because conversational speech is most people's default mode. Under pressure or inadequate preparation, speakers slip into casual diction — 'he was a great guy,' 'she really helped everyone out' — rather than maintaining elevated ceremonial language. Excessive stiffness is a less common failure mode and is generally less damaging than inappropriate informality, because stiff language at least honors the occasion's gravity."
 
 - question: "Why does mismatched register in ceremonial speaking undermine a speech's effectiveness, even when the content is sincere and heartfelt?"
   type: short-answer
@@ -69,6 +77,6 @@ You already know that ceremonial speeches — eulogies, toasts, award presentati
 
 **Register** is not just vocabulary — it is a complete set of coordinated choices across grammar, syntax, diction, and rhetorical structure. Formal ceremonial register tends toward longer sentences with subordination and balanced constructions; it favors Latinate vocabulary (demonstrate over show, endeavor over try, depart over leave); it employs traditional formulas and ritualized phrases ("We are gathered here today," "It is my honor to present"); and it uses constructions that carry a weight of formality, sometimes even a slight archaism. These features are not accidents — they are signals to listeners that this is not casual speech. The register itself communicates: *what is happening here matters*.
 
-**Diction** is the most noticeable element, and the easiest place to get wrong. Consider the difference between "he was a great guy who helped everyone out" and "he exemplified generosity in every dimension of his life." Both could describe the same person, but only one belongs in a eulogy. The formal version uses a nominalization (generosity), a Latinate verb (exemplified), and an elevated construction (in every dimension of his life). The informal version uses slang (guy), a colloquial idiom (helped everyone out), and a diminutive modifier (great). This mismatch — too-casual language in a formal ceremonial context — jars listeners because it breaks the implicit contract of the occasion. Audiences expect elevated language at ceremonial events, and its absence feels careless or disrespectful.
+**Diction** is the most noticeable element, and the easiest place to get wrong. Consider the difference between "he was a great guy who helped everyone out" and "he exemplified generosity in every dimension of his life." Both could describe the same person, but only one belongs in a eulogy. The formal version uses a nominalization (generosity), a Latinate verb (exemplified), and an elevated construction (in every dimension of his life). The informal version uses slang (guy), a colloquial idiom (helped everyone out), and a vague, all-purpose modifier (great). This mismatch — too-casual language in a formal ceremonial context — jars listeners because it breaks the implicit contract of the occasion. Audiences expect elevated language at ceremonial events, and its absence feels careless or disrespectful.
 
-The key skill is **register awareness**: the ability to catch yourself when your language has slipped from formal to casual, and to correct it before delivery. Mismatches almost always go in one direction — toward informality — because casual speech is the default for most people. Building a working vocabulary of elevated synonyms and ceremonial formulas, and practicing them until they feel natural rather than strained, is what separates a memorable ceremonial address from a well-intentioned but tonally inconsistent one.
+The key skill is **register awareness**: the ability to catch yourself when your language has slipped from formal to casual, and to correct it before delivery. Mismatches most often go in one direction — toward informality — because casual speech is the default for most people. Building a working vocabulary of elevated synonyms and ceremonial formulas, and practicing them until they feel natural rather than strained, is what separates a memorable ceremonial address from a well-intentioned but tonally inconsistent one.

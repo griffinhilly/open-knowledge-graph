@@ -28,6 +28,12 @@ In oral argument, evidence must be immediately intelligible and integrated into 
 ## How It's Best Learned
 Practice presenting different evidence types (statistics, anecdotes, expert quotes, examples) in speeches and notice which require explanation or context-setting. Ask listeners what evidence they remember and whether they understood its connection to your argument.
 
+## Common Misconceptions
+- Reading out a name and year after a statistic gives listeners the attribution they need. (A tag at the end arrives after listeners have already judged the claim. Naming the source and its credentials before the evidence lets listeners weigh the claim as they hear it.)
+- Strong evidence speaks for itself. (Listeners often cannot work out the link between evidence and claim in real time. The speaker has to state the connection.)
+- A precise number needs no explanation. (A statistic needs its unit, its scale, and what was measured in whom before listeners can judge what it means.)
+- A longer anecdote makes stronger evidence. (An anecdote that runs long can take over the speech. Keep it brief and tie it back to the claim.)
+
 ## Questions
 
 ```yaml
@@ -35,11 +41,11 @@ Practice presenting different evidence types (statistics, anecdotes, expert quot
   type: multiple-choice
   options:
     - "'A study shows about one in six workers experiences burnout' — removes the source for simplicity"
-    - "'According to the American Psychological Association's 2023 workforce survey, 17% of working adults reported clinical-level burnout symptoms' — attribution before the statistic"
-    - "'17% of working adults experienced burnout (APA, 2023)' — parenthetical citation format"
-    - "'Clinical burnout affects 17% of adults. You can verify this in the APA's 2023 report.' — attribution offered as optional follow-up"
+    - "'According to a national psychology association's 2023 workforce survey, 17% of working adults reported clinical-level burnout symptoms' — attribution before the statistic"
+    - "'17% of working adults experienced burnout (association survey, 2023)' — parenthetical citation format"
+    - "'Clinical burnout affects 17% of adults. You can verify this in the association's 2023 report.' — attribution offered as optional follow-up"
   answer: 1
-  explanation: "In oral argument, the audience needs credibility context before the data lands. Front-loading attribution — 'According to the APA's 2023 workforce survey...' — tells the audience the source is authoritative before the statistic arrives, priming them to receive it with appropriate weight. Attribution trailing after evidence (options C and D) arrives too late: the listener has already accepted or dismissed the claim without a credibility anchor. Parenthetical citation formats work in writing where readers can pause; in speech, they are nearly inaudible and invisible."
+  explanation: "In oral argument, the audience needs credibility context before the data lands. Front-loading attribution — 'According to the association's 2023 workforce survey...' — tells the audience the source is authoritative before the statistic arrives, priming them to receive it with appropriate weight. Attribution trailing after evidence (options C and D) arrives too late: the listener has already accepted or dismissed the claim without a credibility anchor. Parenthetical citation formats work in writing where readers can pause; in speech, they are nearly inaudible and invisible."
 
 - question: "A student argues: 'We need stricter food labeling laws. The CDC reports that 42% of American adults are obese. Therefore, we need stricter food labeling laws.' What is the critical problem with this evidence integration?"
   type: multiple-choice

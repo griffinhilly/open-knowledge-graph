@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Engagement transforms audiences from passive listeners into active participants. Speakers create engagement through rhetorical questions, direct address, call-and-response patterns, and interactive elements that build psychological investment and improve memory retention.
 
+## How It's Best Learned
+Take a ten-minute talk you have already written and mark where each engagement move will go: a rhetorical question, a show of hands, a line of direct address. Use a different type each time. Deliver it to a few listeners and note what each move told you about the room, such as how many hands went up, and one adjustment you could have made in response.
+
+## Common Misconceptions
+- If nobody answers out loud, the engagement technique failed. (A rhetorical question or a line of direct address works when listeners answer in their heads. That internal response is the engagement.)
+- Engagement is a warm-up trick for the start of a talk. (Attention fades over a long talk, so engagement moves are spread through it. Each one also tells the speaker how the room is responding.)
+- Once a technique works, keep repeating it. (A move used the same way every time becomes predictable and stops drawing a response. Varying the type keeps it working.)
+
 ## Questions
 
 ```yaml
@@ -42,11 +50,11 @@ Engagement transforms audiences from passive listeners into active participants.
   type: multiple-choice
   options:
     - "Audiences become suspicious if a speaker goes longer than 5 minutes without taking a break"
-    - "Research on attention curves shows sustained attention degrades in that window, so engagement refreshes it before it fully lapses"
+    - "Attention to a single unchanging stimulus tends to drift, so engagement at regular intervals refreshes it before it fully lapses"
     - "Legal standards for accessibility require regular participation opportunities in presentations over 20 minutes"
     - "Longer stretches of uninterrupted speaking damage a speaker's vocal cords"
   answer: 1
-  explanation: "The cognitive basis of the 3-5 minute rule is attention degradation. Without a change in stimulus or a demand for response, sustained attention on a single speaker begins to decline in roughly that window. Engagement techniques — questions, activities, direct address — serve as reset mechanisms that refresh attention before it fully lapses. This is why varying the type of engagement also matters: using the same technique every 3 minutes eventually becomes predictable enough to tune out."
+  explanation: "The rationale for the 3-5 minute rule is attention drift. Without a change in stimulus or a demand for response, attention on a single speaker tends to wander; the 3-5 minute figure is a rule of thumb, not a measured threshold. Engagement techniques — questions, activities, direct address — serve as reset mechanisms that refresh attention before it fully lapses. This is why varying the type of engagement also matters: using the same technique every 3 minutes eventually becomes predictable enough to tune out."
 
 - question: "Audience engagement techniques like rhetorical questions and call-and-response patterns function primarily as rapport-building tools with no diagnostic function for the speaker."
   type: true-false
@@ -70,6 +78,6 @@ Your prerequisite work in **audience analysis** taught you to think about who is
 
 The simplest and most versatile engagement tool is the **rhetorical question**. Asking "How many of you have ever..." and pausing does not require a verbal answer — the audience members answer internally, and that internal response creates a moment of personal investment in what comes next. The question signals: *this is about you, not just about me*. Direct address ("consider this from your perspective," "you may have experienced...") achieves the same effect by grammatically positioning the audience as participants rather than observers. Both techniques are cheap to use and can be inserted into almost any presentation without disrupting its structure.
 
-**Call-and-response patterns** escalate engagement further. A simple "Raise your hand if you've ever..." or "Say it with me..." or a live poll creates a social moment — the audience can observe each other responding, which both validates individual reactions and raises the energy in the room. The 3-5 minute rule is a useful heuristic for interactive elements: research on attention curves shows that sustained attention without a change of stimulus or activity begins to degrade in roughly that window, so deploying an engagement technique at that cadence refreshes attention before it fully lapses. In longer talks, varying the type of engagement (question → activity → direct address → question) prevents the techniques themselves from becoming predictable and tuned out.
+**Call-and-response patterns** escalate engagement further. A simple "Raise your hand if you've ever..." or "Say it with me..." or a live poll creates a social moment — the audience can observe each other responding, which both validates individual reactions and raises the energy in the room. The 3-5 minute rule is a useful heuristic for interactive elements: sustained attention without a change of stimulus or activity tends to drift, so deploying an engagement technique at that cadence refreshes attention before it fully lapses. In longer talks, varying the type of engagement (question → activity → direct address → question) prevents the techniques themselves from becoming predictable and tuned out.
 
 Interactive speaking is also a feedback channel. When you ask a rhetorical question and watch whether the audience nods, or when you ask for a show of hands and see how many go up, you are gathering live information about where your audience is. A skilled speaker uses this information in real time — adjusting the depth of explanation, adding an example, or skipping a section they can tell the audience already understands. This is the connection back to audience analysis: engagement techniques are not just rapport-building tools; they are diagnostic instruments that let you continue the audience analysis process during the talk, not just before it.

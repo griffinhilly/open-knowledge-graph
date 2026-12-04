@@ -29,6 +29,12 @@ Speech coherence depends on matching information structure to listeners' cogniti
 ## How It's Best Learned
 Design speeches on the same topic for different audience knowledge levels and test them with actual listeners; ask them to recall main points and to identify where they lost coherence. Compare your understanding of a complex spoken explanation to how you process written explanation of the same topic.
 
+## Common Misconceptions
+- If my argument is logically sound, listeners will be able to follow it. (Sound logic is necessary but not sufficient. Listeners also need short spans between subject and verb, spoken connectives, and familiar information placed before new.)
+- Reading a well-written paper aloud gives a clear talk. (Written prose relies on the reader's ability to re-read. Long embedded clauses and implicit links that work on the page can overload a listener's working memory.)
+- Repeating a key term is as clumsy in speech as in an essay. (In speech, returning to a key term refreshes the listener's sense of the topic, since they cannot glance back up the page.)
+- A coherent talk is coherent for any audience. (Coherence depends on whether listeners have the background to make each link. The same talk can hold together for experts and fall apart for newcomers.)
+
 ## Questions
 
 ```yaml

@@ -28,6 +28,11 @@ Strategic concession—acknowledging valid opponent points while maintaining you
 ## How It's Best Learned
 Watch advanced debate tournaments and identify moments where concessions strengthened the speaker's position versus moments where the speaker tried to argue around obvious truths and lost credibility. Practice building cases where you concede minor points to focus attack on major arguments.
 
+## Common Misconceptions
+- Every concession signals weakness to the judge. (Denying something the judge knows is true costs more credibility than admitting it. A concession paired with a pivot can strengthen the rest of the case.)
+- A concession does its job on its own. (Without a pivot that explains why the conceded point does not decide the round, a concession just gives up ground.)
+- The points to concede are the ones that are hard to answer. (Conceding an argument that decides the round loses the round. Concede points that are true, minor, or outside your core case.)
+
 ## Questions
 
 ```yaml

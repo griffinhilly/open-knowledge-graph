@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Transitions in spoken language must be more explicit and frequent than in writing because listeners cannot reread. Effective transitions use verbal signposting, strategic vocal pauses, and structural repetition to guide audiences through complex argument development and prevent confusion.
 
+## How It's Best Learned
+Convert a short written essay into a spoken version. At each paragraph break, write a spoken transition that recaps the last point and names the next one: "So we've seen that X; now let's look at Y." Deliver the original to one listener and the converted version to another, and ask each to list the main points they heard.
+
+## Common Misconceptions
+- A single "however" or "therefore" works as well aloud as on the page. (Readers can re-read to confirm the link. Listeners often need a fuller transition, a pause, or a short recap to catch the shift.)
+- Recapping the last point before moving on wastes time. (A brief recap serves as both a transition and a memory refresh, and it lets listeners who drifted rejoin.)
+- Transitions are made only of words. (A pause or a change in pace or pitch also marks a boundary between sections.)
+- If the structure is clear to me, it is clear to the audience. (The speaker already knows the plan. Listeners hear it once, so the connections need to be flagged out loud.)
+
 ## Questions
 
 ```yaml

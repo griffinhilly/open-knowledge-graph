@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Panel discussions require managing unequal speaking time, avoiding interruptions, building on others' points, and maintaining coherence across multiple speakers. Effective panelists listen actively, respect turn-taking, and contribute without dominating.
 
+## How It's Best Learned
+Run a mock panel of three or four people on one question, with an observer who times each speaker and tallies how often each panelist names or builds on someone else's point. Review the tally together. Then rerun the panel with a rule that each turn must link to something said earlier, and compare how connected the two rounds felt.
+
+## Common Misconceptions
+- A strong panel answer is a polished mini-speech. (Strong answers that never connect leave the audience with a set of separate talks. Tie your point to what others have said.)
+- Disagreeing with a co-panelist is rude. (Respectful, substantive disagreement is often what makes a panel worth hearing. The problem is disagreement aimed at winning rather than at advancing the question.)
+- Balancing speaking time is the moderator's job alone. (Panelists can keep answers short, yield the floor, and invite a quieter colleague in.)
+- To get a turn, you have to interrupt. (Leaning forward and catching the moderator's eye can signal readiness without cutting anyone off.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Panel discussions require managing unequal speaking time, avoiding interruptions
 - question: "A panelist who explicitly acknowledges and extends a co-panelist's contribution will typically be evaluated more positively by audiences than one who makes equally strong but independent points."
   type: true-false
   answer: true
-  explanation: "Audience research on panel discussions consistently shows that panelists who make each other look good receive higher evaluations than those who compete for attention or ignore their colleagues. This is because audiences experience a panel as collaborative inquiry — they are watching a group think together, not a series of individuals perform. Explicit acknowledgment ('what Maria said connects to something I've observed in practice...') signals both intellectual engagement and the generosity that audiences interpret as competence and confidence."
+  explanation: "Panelists who make each other look good tend to come across better than those who compete for attention or ignore their colleagues. This is because audiences experience a panel as collaborative inquiry — they are watching a group think together, not a series of individuals perform. Explicit acknowledgment ('what Maria said connects to something I've observed in practice...') signals both intellectual engagement and the generosity that audiences interpret as competence and confidence."
 
 - question: "What distinguishes an 'excellent' panelist from a merely 'competent' one? What specific behavior captures this distinction?"
   type: short-answer
@@ -67,7 +76,7 @@ Panel speaking differs from solo presenting in a fundamental way: you are not th
 
 The core challenge of any panel is **unequal contribution**: some panelists speak too much, others too little, and the imbalance usually emerges not from formal allocation but from informal dominance cues — who speaks first, who speaks most confidently, who interrupts, and who tolerates being interrupted. You've studied nonverbal communication, so you know that eye contact, body orientation, and posture signal who holds the floor. These same signals govern turn-taking on panels. A panelist who wants to contribute without interrupting can lean slightly forward, make eye contact with the moderator, and lift a hand — signaling readiness without seizing the floor. A panelist who wants to cede a turn can settle back and shift eye contact toward another speaker. These are small moves with significant group effects.
 
-**Building on others' contributions** is the behavior that distinguishes excellent panelists from merely competent ones. When you explicitly acknowledge and extend what a co-panelist said — "Maria's point about the data gap connects directly to what I've seen in practice..." — you create a richer, more coherent discussion for the audience, and you signal intellectual generosity rather than competition. This matters because audiences perceive panels as collaborative inquiry, not debate tournaments. Panelists who make each other look good consistently receive better evaluations than those who ignore or subtly undermine their colleagues. The skill is genuine engagement: listen closely enough to what others say that you can actually respond to it.
+**Building on others' contributions** is the behavior that distinguishes excellent panelists from merely competent ones. When you explicitly acknowledge and extend what a co-panelist said — "Maria's point about the data gap connects directly to what I've seen in practice..." — you create a richer, more coherent discussion for the audience, and you signal intellectual generosity rather than competition. This matters because audiences perceive panels as collaborative inquiry, not debate tournaments. Panelists who make each other look good tend to come across better than those who ignore or subtly undermine their colleagues. The skill is genuine engagement: listen closely enough to what others say that you can actually respond to it.
 
 **Coherence across multiple speakers** is a group-level property that individual panelists can influence. If each speaker treats their turn as a mini-solo-presentation with no reference to what came before, the audience experiences a fragmented series of talks rather than a conversation. The moderator carries primary responsibility for coherence, but each panelist can reinforce it by threading their contribution back to a running theme, a prior question, or a running point of disagreement. Disagreement is not a problem to avoid — a panel in which all panelists agree completely has little value for the audience. Respectful, substantive disagreement ("I'd push back on that slightly — in my experience...") is one of the most valuable things a panel can produce. The key word is *respectful*: the goal is to advance thinking, not to perform dominance.
 

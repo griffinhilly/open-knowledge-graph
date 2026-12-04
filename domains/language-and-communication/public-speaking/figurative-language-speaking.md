@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Metaphor, simile, and analogy in speeches make abstract ideas concrete and memorable by mapping unfamiliar concepts onto familiar ones. Extended metaphors sustained throughout a section create thematic coherence; mixed or contradictory metaphors confuse audiences and undermine credibility.
 
+## How It's Best Learned
+Take one abstract idea from a speech you are writing and choose a single source domain for it, such as a voyage. Extend it across three or four sentences and read them aloud, marking any phrase that slips into another frame, like a ship that suddenly needs a foundation. Then test it on a listener: can they say what the metaphor implied?
+
+## Common Misconceptions
+- More metaphors make a speech more vivid. (Each switch of source domain makes listeners rebuild the picture. One sustained frame usually lands better than a string of unrelated images.)
+- Metaphor is decoration added after the argument is written. (A metaphor carries inferences from its source domain, so it shapes how listeners understand the point.)
+- Any familiar image will make a good metaphor. (The source has to share structure with the idea. A poor match brings in inferences that mislead.)
+- A clever, unusual metaphor works as well spoken as in print. (Listeners cannot pause to unpack it. Spoken metaphors work best when the mapping is clear right away.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Repetition in speeches—anaphora (repeated word/phrase at clause starts), epistrophe (repeated endings), and parallel structures—creates rhythm, emphasis, and memorability. Repetition strengthens emotional appeals through accumulation, making ideas stick in audience memory long after the speech ends.
 
+## How It's Best Learned
+Mark the repeated opening in Churchill's "we shall fight on the beaches, we shall fight on the landing grounds" and the repeated ending in Lincoln's "of the people, by the people, for the people." Then write a three-clause anaphora for a claim of your own. Deliver it twice, once flat and once building volume with a pause before each repeat, and ask a listener which version stayed with them.
+
+## Common Misconceptions
+- "Government of the people, by the people, for the people" is anaphora. (The repeated words come at the end of each phrase, which makes it epistrophe. Anaphora repeats the opening words.)
+- Any repeated word in a speech counts as anaphora. (Anaphora repeats a word or phrase at the start of successive clauses. A word that recurs at scattered points is a different kind of repetition.)
+- Deliberate repetition is padding that a good speaker cuts. (In speech, a repeated frame helps listeners who cannot re-read, and each repeat can carry new content.)
+- The more repetitions, the stronger the effect. (A long run can start to sound mechanical if the clauses add nothing new. A shorter run in which each clause adds something often does more.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The same core speech adapted for different contexts (in-person versus virtual, large auditorium versus intimate setting) requires significant adjustments in eye contact, pacing, physical movement, and nonverbal communication based on how physical and technological constraints shape audience perception.
 
+## How It's Best Learned
+Plan one five-minute talk for three settings: a large hall, a seminar table of eight, and a video call. For each, write down what the setting takes away and the delivery change it calls for, such as gesture size, pace, or where to look. Record the video version and check whether you looked at the lens or at the faces on screen.
+
+## Common Misconceptions
+- Changing my delivery for each room means being fake. (Adaptation changes delivery tools such as gesture size and pace, while the message and values stay the same. Unadapted delivery is what keeps an authentic message from landing.)
+- Looking at the faces on screen counts as eye contact on a video call. (To remote viewers, that gaze looks downward or off to the side. Looking into the camera lens reads as eye contact.)
+- With a close microphone, I should still project as I would in a large hall. (A lapel or headset microphone picks up a normal speaking voice. Full projection through it can sound harsh or strained.)
+- High energy and big gestures are more engaging everywhere. (Delivery that fills an auditorium can feel theatrical in a room of eight people.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ The same core speech adapted for different contexts (in-person versus virtual, l
   answer: 0
   explanation: "In a video call, eye contact is created by looking at the camera lens, not at the faces on screen. Looking at the faces (the natural instinct) makes you appear to look downward to remote viewers. This is the key technological mediation: the camera angle replaces physical gaze direction. The other options reflect misconceptions — microphones in video calls are close to the speaker, pacing needs vary by individual not by medium, and visual aids are often easier to share remotely."
 
-- question: "A speaker who delivers the same speech with identical energy, pacing, and gesture in most context is demonstrating consistency — a mark of a polished public speaker."
+- question: "A speaker who delivers the same speech with identical energy, pacing, and gesture in every context is demonstrating consistency — a mark of a polished public speaker."
   type: true-false
   answer: false
   explanation: "Identical delivery across all contexts is a sign of inattentiveness, not polish. What reads as engaging in one environment actively fails in another: auditorium energy overwhelms an intimate room, conversational pacing disappears in a large hall. Good speakers diagnose each context's constraints and adapt delivery accordingly. Their voice and message remain consistent; the delivery tools change to ensure the message lands as intended."

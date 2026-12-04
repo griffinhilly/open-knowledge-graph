@@ -27,6 +27,12 @@ Kairos—the opportune moment—requires recognizing when an audience is psychol
 ## How It's Best Learned
 Watch speakers adapt to audience reactions in real time; notice when they sense receptivity and accelerate versus when they sense resistance and shift strategy. Practice delivering the same argument to audiences in different states of readiness and reflect on what adjustments were needed.
 
+## Common Misconceptions
+- Kairos is a talent for improvising in the moment. (It depends on preparation. A speaker needs alternative angles, concessions, and examples ready before the moment arrives.)
+- When resistance rises, pressing harder with the same argument shows conviction. (Repeating an argument to a resistant room tends to deepen resistance. Shifting angle or acknowledging a concern gives the audience a way back in.)
+- One listener's crossed arms show that the argument is failing. (A single cue is ambiguous; people cross their arms when cold or comfortable. Look for several signals together, or a change right after a specific claim.)
+- Kairos is only about choosing the right day or occasion for a speech. (It also covers timing within a speech, such as letting laughter crest before moving to the next point.)
+
 ## Questions
 
 ```yaml

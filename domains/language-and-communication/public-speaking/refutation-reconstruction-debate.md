@@ -30,6 +30,12 @@ Effective refutation in debate doesn't merely attack or deny; it reconstructs th
 ## How It's Best Learned
 Practice refutation in structured debates and study how skilled debaters reframe opponent arguments to demonstrate internal weakness. Analyze cases where direct denial failed versus reconstruction succeeded in shifting the frame.
 
+## Common Misconceptions
+- Restating the opponent's argument fairly concedes it. (The faithful restatement is setup. It shows you understood the argument and heads off a straw man charge before you show where it fails.)
+- Showing that an argument fails on its own terms proves its conclusion false. (It shows that this argument does not establish the conclusion. The conclusion might still be supported in other ways.)
+- "Reconstruction" here means rebuilding your own case after it has been attacked. (In many debate formats, rebuilding does refer to defending your own arguments. In this technique, reconstruction means restating the opponent's argument precisely so you can expose its gap from inside.)
+- Reconstruction is the better choice against every argument. (When a premise is plainly false, challenging it directly is often the right tool. Reconstruction is strongest when the premises are acceptable but the inference is weak.)
+
 ## Questions
 
 ```yaml
@@ -77,4 +83,4 @@ The approach begins with charitable, precise restatement of the opponent's argum
 
 The contrast with direct denial is instructive. Direct denial — "that study is flawed," "that claim is false" — requires the audience to adjudicate between two competing assertions. They must choose whose credibility to trust. Reconstruction places the burden differently: you are showing the audience that the opponent's own argument, followed to its logical conclusion, fails to support what they want it to support. The audience doesn't have to choose between competing claims; they just have to follow the reasoning you lay out. This is why skilled debaters describe strong refutation as "turning the argument" — redirecting the opponent's case so it points against them rather than for them.
 
-The practical skill is learning to identify which structural feature of an argument to attack. Are the logical form valid but the premises doubtful? Challenge the premises directly. Are the premises acceptable but the inference weak? Attack the reasoning step. Does the evidence establish something weaker than the claim requires? Point to the gap between what was proven and what was asserted. Choosing the right point of attack is an analytical skill that develops with practice — and the habit of reconstructing before refuting, rather than jumping straight to denial, is what separates debaters who win on substance from those who win only on energy and volume.
+The practical skill is learning to identify which structural feature of an argument to attack. Is the logical form valid but the premises doubtful? Challenge the premises directly. Are the premises acceptable but the inference weak? Attack the reasoning step. Does the evidence establish something weaker than the claim requires? Point to the gap between what was proven and what was asserted. Choosing the right point of attack is an analytical skill that develops with practice — and the habit of reconstructing before refuting, rather than jumping straight to denial, is what separates debaters who win on substance from those who win only on energy and volume.

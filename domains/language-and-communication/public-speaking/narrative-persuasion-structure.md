@@ -31,10 +31,16 @@ Narratives persuade by creating identification with characters and situations. S
 ## How It's Best Learned
 Analyze speeches that use personal narrative and identify elements of setup, conflict, and resolution that drive persuasion. Write and deliver the same argument in propositional form versus as a narrative and compare persuasive impact.
 
+## Common Misconceptions
+- A moving story persuades by itself. (Listeners can take many lessons from one story. Stating the insight that links it to your claim steers them toward the one you intend.)
+- To identify with a character, listeners need someone like them in age, job, or background. (Identification can rest on a shared concern, such as fairness or belonging, even when the character's circumstances differ.)
+- Stories persuade because they make listeners reason more carefully. (Research on narrative transportation suggests that absorbed listeners tend to counterargue less, which is also why stories can be used to manipulate.)
+- Telling a story means setting evidence aside. (A story can open listeners to a claim, and evidence can then support it.)
+
 ## Questions
 
 ```yaml
-- question: "A public health speaker wants to persuade a skeptical audience to vaccinate their children. Which approach is most likely to overcome resistance?"
+- question: "A public health speaker wants to persuade a skeptical audience to vaccinate their children. According to narrative persuasion theory, which approach is most likely to overcome resistance?"
   type: multiple-choice
   options:
     - "Presenting peer-reviewed statistics on vaccine efficacy, because facts overcome skepticism more reliably than emotional appeals"
@@ -67,7 +73,7 @@ Analyze speeches that use personal narrative and identify elements of setup, con
 - question: "What is 'transportation' in narrative persuasion theory, and why does persuasion acquired through transportation tend to be more durable than persuasion through argument?"
   type: short-answer
   answer: "Transportation is the psychological state of being absorbed in a narrative: attention narrows to the story world, emotional responses track the character's experience, and the impulse to counterargue is suspended. Beliefs acquired in this low-resistance, emotionally engaged state are encoded as felt experience rather than abstract propositions. Argument-based persuasion can be 'undone' by counterarguments — each step in the inference chain can be challenged. Narrative-based beliefs are tied to vivid episodic memory and resist rebuttal because they feel like personal experience rather than claims that could be disputed."
-  explanation: "The durability advantage of narrative is documented across persuasion research: transported listeners show stronger and more persistent attitude change than those given equivalent information as argument. When a transported listener later encounters a counterargument, they recall the story's emotional reality ('but I know what happened to that child') rather than a logical inference chain they can walk back. This is why moral values, cultural beliefs, and behavioral norms are transmitted through narrative across human history — stories encode beliefs at the experiential level where they are most resistant to revision. The speaker's task is to design transportation, supply the insight, and then layer in supporting evidence while the audience is primed to receive it."
+  explanation: "Some persuasion research supports a durability advantage for narrative, though findings are mixed: transported listeners can show persistent attitude change, while studies comparing narrative with statistical evidence do not consistently favor narrative. When a transported listener later encounters a counterargument, they recall the story's emotional reality ('but I know what happened to that child') rather than a logical inference chain they can walk back. This is why moral values, cultural beliefs, and behavioral norms are transmitted through narrative across human history — stories encode beliefs at the experiential level where they are most resistant to revision. The speaker's task is to design transportation, supply the insight, and then layer in supporting evidence while the audience is primed to receive it."
 ```
 
 ## Explainer

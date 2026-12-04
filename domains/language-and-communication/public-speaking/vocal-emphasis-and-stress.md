@@ -41,6 +41,15 @@ status: validated
 ## Core Idea
 Emphasis in spoken delivery combines vocal stress (changes in pitch, loudness, and duration) with linguistic strategies (strategic repetition, intonation patterns). Different stress patterns create different meanings: 'I DID it' (accomplished despite doubt) versus 'I did IT' (completed the specific object).
 
+## How It's Best Learned
+Read "I didn't say she stole the money" several times, stressing a different word each time, and have a partner say what each version implies. Then take a paragraph from your own speech, underline the one or two words that carry a contrast, and record it. Play it back and check that the stress lands where you marked it.
+
+## Common Misconceptions
+- Emphasis means saying a word louder. (Loudness is one cue. A pitch change and a longer duration also mark stress, and a pause before a word can set it apart.)
+- Stressing more words makes a speech more emphatic. (Emphasis works by contrast with unstressed words. When many words are stressed, none stands out.)
+- Moving the stress changes the feeling of a sentence but not its meaning. (Stress placement changes what is asserted or denied. "I didn't say SHE stole it" and "I didn't say she STOLE it" deny different things.)
+- Questions end with rising pitch. (Yes/no questions in English often rise, but questions such as "Where did you put it?" commonly fall at the end.)
+
 ## Questions
 
 ```yaml
@@ -86,6 +95,6 @@ From vocal delivery techniques, you know that the voice is a dynamic instrument 
 
 The physical mechanism of stress involves three acoustic properties working together: **pitch** (the perceived frequency of the sound — higher or lower), **loudness** (amplitude — how much air is moved), and **duration** (how long a syllable or word is held). Any one of these can signal emphasis, but the most powerful emphasis combines all three: a word that is spoken higher, louder, and held slightly longer stands out from its surroundings the way a spotlight isolates a figure on a dark stage. Conversely, a speaker who delivers every word at the same pitch, volume, and speed creates a monotone that quickly loses the audience — not because the content is uninteresting, but because the vocal channel provides no signal about what matters.
 
-**Contrastive stress** is the most linguistically precise form of emphasis: stressing a word to signal that it contrasts with an alternative the listener might have assumed. "I said she should *leave*, not that you should" uses contrastive stress on "leave" to exclude the wrong inference. The famous example from your Core Idea illustrates this: "I DID it" stresses the auxiliary verb to counter a doubt about whether it happened; "I did IT" stresses the object to specify what was accomplished; "*I* did it" stresses the subject to clarify who acted. Same words, three different contrastive meanings, produced entirely by stress placement. Controlling this is the difference between a speaker who communicates with precision and one who leaves meaning to chance.
+**Contrastive stress** is the most linguistically precise form of emphasis: stressing a word to signal that it contrasts with an alternative the listener might have assumed. "I said *she* should leave, not that you should" uses contrastive stress on "she" to exclude the wrong inference. The famous example from your Core Idea illustrates this: "I DID it" stresses the auxiliary verb to counter a doubt about whether it happened; "I did IT" stresses the object to specify what was accomplished; "*I* did it" stresses the subject to clarify who acted. Same words, three different contrastive meanings, produced entirely by stress placement. Controlling this is the difference between a speaker who communicates with precision and one who leaves meaning to chance.
 
 **Intonation patterns** — the rise and fall of pitch across a phrase — carry meaning beyond individual word stress. A falling intonation at the end of a statement signals completion and certainty; a rising intonation signals a question or uncertainty; a rise-fall pattern signals emphasis or special significance. In speeches, deliberate intonation shaping on key phrases — particularly at the end of a section or the climax of an argument — creates the rhythmic sense of arrival that audiences find satisfying and memorable. The strategic pause before or after a stressed phrase amplifies its effect by surrounding the emphasized word with silence, forcing the audience's attention onto it.

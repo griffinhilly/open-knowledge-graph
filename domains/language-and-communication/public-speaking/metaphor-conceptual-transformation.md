@@ -29,6 +29,12 @@ Effective metaphors in speech work by creating cognitive alignment between known
 ## How It's Best Learned
 Study how speakers use extended metaphors to explain complex topics—metaphors for the mind, the market, disease, etc. Assess which metaphors clarify understanding and which introduce confusion by highlighting non-analogous features.
 
+## Common Misconceptions
+- A well-chosen metaphor clarifies without distorting. (Every metaphor highlights some features and hides others. Honest use means knowing, and saying, where the mapping breaks down.)
+- A metaphor is a neutral description. (A source domain carries connotations, so calling the same movement of people a "flood" or a "stream" frames it differently before any evidence appears.)
+- An extended metaphor just repeats one comparison. (Each new application draws a further inference from the same source domain, so the frame builds as the argument develops.)
+- Metaphors belong only to poetic or decorative language. (Everyday talk about abstractions relies on them, as in "the argument collapsed" or "her career took off.")
+
 ## Questions
 
 ```yaml
@@ -55,7 +61,7 @@ Study how speakers use extended metaphors to explain complex topics—metaphors 
 - question: "When a speaker uses a metaphor, the audience's prior knowledge of the source domain does cognitive work that the speaker does not have to provide explicitly."
   type: true-false
   answer: true
-  explanation: "This is the key efficiency of metaphor as described by Lakoff and Johnson's conceptual blending theory. If you frame economic inequality as a 'rising tide,' the audience instantly transfers their intuitive knowledge of tides — indifference, inexorability, the way hull depth determines survival — to the economic domain. The speaker doesn't need to explain these properties; the metaphor unlocks them from the audience's existing knowledge. A well-chosen source domain does explanatory work for free."
+  explanation: "This is the key efficiency of metaphor as described by Lakoff and Johnson's conceptual metaphor theory. If you frame economic inequality as a 'rising tide,' the audience instantly transfers their intuitive knowledge of tides — indifference, inexorability, the way hull depth determines survival — to the economic domain. The speaker doesn't need to explain these properties; the metaphor unlocks them from the audience's existing knowledge. A well-chosen source domain does explanatory work for free."
 
 - question: "A well-chosen metaphor clarifies a concept substantially without introducing any distortion, since distortion indicates the metaphor was poorly chosen."
   type: true-false
@@ -70,7 +76,7 @@ Study how speakers use extended metaphors to explain complex topics—metaphors 
 
 ## Explainer
 
-You already know that metaphor is a rhetorical device — a comparison that illuminates meaning by linking the unfamiliar to the familiar. But the deeper theory of metaphor, developed by cognitive linguists Lakoff and Johnson, holds that metaphors aren't merely decorative comparisons added to otherwise literal ideas. They are the primary mechanism through which abstract thought is structured. When we say an argument "collapsed," a relationship "broke down," or a career "took off," we're not reaching for poetic language — we're using the only mental tools we have for grasping abstractions: **conceptual mappings** from physical and relational domains we already understand.
+You already know that metaphor is a rhetorical device — a comparison that illuminates meaning by linking the unfamiliar to the familiar. But the deeper theory of metaphor, developed by cognitive linguists Lakoff and Johnson, holds that metaphors aren't merely decorative comparisons added to otherwise literal ideas. They are the primary mechanism through which abstract thought is structured. When we say an argument "collapsed," a relationship "broke down," or a career "took off," we're not reaching for poetic language — we're using the primary mental tools we have for grasping abstractions: **conceptual mappings** from physical and relational domains we already understand.
 
 **Conceptual blending** is what happens when a metaphor fires: two mental domains are temporarily merged, and the audience's prior knowledge of the source domain gets transferred to the target domain. If you frame economic inequality as a "rising tide that lifts all boats" (or, pointedly, one that "swamps the smallest ones"), you're inviting your audience to apply everything they intuitively know about tides — their inevitability, their indifference, the way depth of a hull determines your outcome — to a complex economic phenomenon. The cognitive work of the explanation is done by the audience's pre-existing knowledge; the metaphor is the key that unlocks it. A well-chosen source domain does explanatory work for free.
 

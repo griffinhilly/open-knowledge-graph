@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Technical presentations to mixed-expertise audiences demand balancing accuracy with accessibility. Speakers must simplify without condescending, define specialized terms strategically, use visual aids to supplement complex explanations, and provide sufficient context for unfamiliar concepts.
 
+## How It's Best Learned
+Pick one technical term from your field and write a three-part introduction for it: the term, a one-sentence plain definition, and a concrete example, as in "latency is the delay between a request and a response, like the pause after you click a link." Then set a knowledge floor and ceiling for a real audience and test the talk on one expert and one newcomer.
+
+## Common Misconceptions
+- Avoiding technical terms makes a talk accessible. (Dropping all terms can make experts doubt your rigor. Defining each term and pairing it with an example serves both groups.)
+- Every simplification costs accuracy. (What counts is the understanding the listener ends up with. A simplification that leaves a correct picture can be more accurate in effect than precise wording that is misunderstood.)
+- Admitting a simplification will cost credibility with experts. (Saying "I'm simplifying here" tends to keep expert trust and invites follow-up questions.)
+- A clear diagram explains itself. (Experts may read a dense diagram at a glance, but newcomers need an orienting sentence, labels, and a guided walk through it.)
+
 ## Questions
 
 ```yaml
