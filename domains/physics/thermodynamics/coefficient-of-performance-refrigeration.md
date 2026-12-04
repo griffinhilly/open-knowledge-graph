@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Heat pumps and refrigerators transfer heat from cold to hot, requiring work input. Their efficiency is measured by coefficient of performance (COP): COP_heat = Q_H/W, COP_ref = Q_C/W. The Carnot COP limit is COP_heat = T_H/(T_H − T_C), reflecting the second law's constraints on reversed cycles.
 
+## How It's Best Learned
+Draw the reversed-engine energy diagram with arrows for Q_C, W and Q_H, and mark which arrow is the useful output for a refrigerator and which for a heat pump. Then compute Carnot limits in kelvin. Between 273 K outdoors and 293 K indoors, COP_heat = 293/20 ≈ 14.7 and COP_ref = 273/20 ≈ 13.7. Repeat with 253 K outdoors and watch COP_heat fall to about 7.3.
+
+## Common Misconceptions
+- A COP above 1 means the device puts out more energy than it uses. (It moves heat instead of converting work into heat. Energy is still conserved: Q_H = Q_C + W.)
+- A refrigerator and a heat pump between the same two temperatures have the same COP. (COP_heat = COP_ref + 1, because the heat pump counts the work input as part of its useful output.)
+- The Carnot COP formula works with Celsius temperatures. (It needs absolute temperatures. For 22°C indoors and 10°C outdoors, 22/12 ≈ 1.8 is wrong; the correct limit is 295/12 ≈ 24.6.)
+- A heat pump performs equally well whatever the outdoor temperature. (The Carnot COP T_H/(T_H − T_C) falls as the indoor-outdoor gap grows, so colder days need more work per joule delivered.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +69,7 @@ Heat pumps and refrigerators transfer heat from cold to hot, requiring work inpu
 - question: "Why can the COP of a heat pump exceed 1, even though no energy conversion device can be more than 100% efficient?"
   type: short-answer
   answer: "A heat pump does not convert work into heat — it uses work to move heat from one place to another. The work input plus the heat drawn from the cold reservoir both end up delivered to the warm space. 'Efficiency' (output/input of the same energy form) caps at 1; COP measures a different ratio — useful heat delivered per unit of work — which can exceed 1 because the system harvests heat from the environment."
-  explanation: "This is the key conceptual shift from heat engines. An electric resistance heater converts work to heat at COP = 1 (exactly). A heat pump uses the same work to leverage free environmental heat, delivering far more total heat. COP > 1 is not magic — it reflects the second law: moving heat from a warmer reservoir to an even warmer one requires relatively little work when the temperature difference is small."
+  explanation: "This is the key conceptual shift from heat engines. An electric resistance heater converts work to heat at COP = 1 (exactly). A heat pump uses the same work to draw in free environmental heat, delivering far more total heat. COP > 1 is not magic — it reflects the second law: moving heat from a cold reservoir to a slightly warmer one requires relatively little work when the temperature difference is small."
 ```
 
 ## Explainer

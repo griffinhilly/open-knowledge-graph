@@ -26,7 +26,16 @@ status: validated
 # Wage Determination and Labor Market Equilibrium
 
 ## Core Idea
-In competitive labor markets, equilibrium wage equals the marginal revenue product of labor (MRPL): the additional revenue from hiring one more worker. Firms hire workers until w = MRPL; workers supply until w = reservation wage. Shifts in labor demand (from productivity or final-good demand) or supply (from preferences or population) change equilibrium wages. Wage differentials reflect differences in worker productivity, training costs, job risk, and discrimination.
+In competitive labor markets, equilibrium wage equals the marginal revenue product of labor (MRPL): the additional revenue from hiring one more worker. Firms hire workers until w = MRPL; workers enter the market when w exceeds their reservation wage and supply hours until w equals the marginal value of their leisure. Shifts in labor demand (from productivity or final-good demand) or supply (from preferences or population) change equilibrium wages. Wage differentials reflect differences in worker productivity, training costs, job risk, and discrimination.
+
+## How It's Best Learned
+Solve a small labor market. Let labor demand (the MRPL schedule) be w = 40 − 0.5L and labor supply be w = 10 + 0.5L, which gives w = 25 and L = 30. Raise MRPL by $10 at every L, so demand becomes w = 50 − 0.5L, and solve again: w = 30 and L = 40. Then compare two jobs with the same MRPL where one is dangerous, and explain why it must pay more.
+
+## Common Misconceptions
+- Higher productivity lowers wages because firms need fewer workers. (Higher productivity raises MRPL, which shifts labor demand right and, with supply unchanged, raises the competitive wage.)
+- A dangerous job pays more because its workers are more skilled. (Part of the premium can be a compensating differential: extra pay needed to attract workers to risk or discomfort even at the same skill level.)
+- Every wage gap between groups is evidence of discrimination. (Gaps can also come from differences in productivity, training and job conditions; separating these sources is a central task of labor market analysis.)
+- Wages are set by what employers consider fair. (In a competitive market the wage is set where labor supply meets labor demand, and labor demand reflects the marginal revenue product of labor.)
 
 ## Questions
 
@@ -56,10 +65,10 @@ In competitive labor markets, equilibrium wage equals the marginal revenue produ
   answer: true
   explanation: "Higher productivity raises MRPL for all workers. Labor demand shifts right (firms want more workers at every wage because each worker now generates more revenue). With labor supply unchanged, the new equilibrium wage is higher. This is the fundamental link between productivity and wages in competitive markets."
 
-- question: "In labor market theory, wages typically and mainly reflect a worker's marginal revenue product — other factors cannot cause wages to deviate from MRPL."
+- question: "In labor market theory, wages always reflect a worker's marginal revenue product exactly — other factors cannot cause wages to deviate from MRPL."
   type: true-false
   answer: false
-  explanation: "Wages can deviate from MRPL for several reasons. Compensating differentials add a premium for unpleasant jobs (wages exceed MRPL of a reference worker). Discrimination can depress wages below MRPL for affected groups. Human capital investment can raise MRPL, creating a positive gap between educated and uneducated workers doing similar tasks. The w = MRPL condition is the competitive ideal, not a universal law."
+  explanation: "Wages can deviate from MRPL for several reasons. Compensating differentials add a premium for unpleasant jobs (wages exceed MRPL of a reference worker). Discrimination can depress wages below MRPL for affected groups. Employers with monopsony power can pay wages below MRPL. The w = MRPL condition is the competitive ideal, not a universal law."
 
 - question: "Why does the labor demand curve slope downward, and exactly where does a profit-maximizing firm choose to operate on it?"
   type: short-answer

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The total wavefunction for identical fermions (electrons) must be antisymmetric under particle exchange: ψ(1,2) = −ψ(2,1). This is embodied in the Slater determinant. The Pauli exclusion principle (no two electrons in the same quantum state) follows as a consequence: if two electrons occupied the same state, the wavefunction would vanish.
 
+## How It's Best Learned
+Write the two-electron Slater determinant for states φ_a and φ_b, swap labels 1 and 2, and confirm the sign flips. Then set a = b and watch the wavefunction vanish. Repeat with the symmetric, plus-sign combination used for bosons and note that two bosons can share a state.
+
+## Common Misconceptions
+- The exclusion principle is a repulsive force between electrons. (It comes from the antisymmetry of the wavefunction rather than from any interaction, and it applies to uncharged fermions such as neutrons too.)
+- Two electrons can never share an orbital. (Two electrons can share a spatial orbital if their spins are opposite; what is excluded is an identical full set of quantum numbers.)
+- Swapping two identical electrons must leave the wavefunction unchanged. (Indistinguishability requires |ψ|² to stay the same; for fermions the wavefunction itself changes sign.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 When a good's price changes, the total effect on quantity demanded can be decomposed into two components: the substitution effect (the change in quantity due to the good becoming relatively more or less expensive, holding utility constant) and the income effect (the change in quantity due to the change in purchasing power). The substitution effect always moves in the opposite direction to the price change, while the income effect's direction depends on whether the good is normal or inferior.
 
+## How It's Best Learned
+Do the decomposition on a diagram. After a price fall, draw a line with the new slope and slide it back until it just touches the original indifference curve. The move from the old bundle to that tangency is the substitution effect; the move from there to the new optimum is the income effect. Repeat for an inferior good and watch the second arrow point the other way.
+
+## Common Misconceptions
+- The substitution effect and the income effect happen one after the other. (They are an analytical split of a single move from the old bundle to the new one; the consumer makes one choice.)
+- The income effect comes from a change in the consumer's money income. (Money income stays the same; the income effect comes from the change in purchasing power caused by the price change.)
+- When the price of an inferior good falls, people buy less of it. (Usually they still buy more, because the substitution effect outweighs the opposing income effect; a Giffen good is the case where the total reverses.)
+- Every inferior good is a Giffen good. (A Giffen good is an inferior good whose income effect is strong enough to outweigh the substitution effect; most inferior goods still have downward-sloping demand.)
+
 ## Questions
 
 ```yaml

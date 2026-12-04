@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A competitive firm facing a constant market price maximizes profit by producing where marginal cost equals price (P = MC). In the short run, the firm will shut down if price falls below minimum average variable cost. The firm's supply curve is its marginal cost curve above the shutdown point, showing how quantity supplied responds to price. Long-run supply requires price to cover average cost.
 
+## How It's Best Learned
+Build a cost table for a small firm with fixed cost, variable cost, AVC, ATC and MC at outputs 0 to 10. For a price above min ATC, one between min AVC and min ATC, and one below min AVC, pick the output where P = MC, compute profit, and compare it with the loss from shutting down (the fixed cost). Plot the chosen quantities against price to trace the supply curve.
+
+## Common Misconceptions
+- A firm that is losing money should shut down right away. (In the short run it should keep operating as long as price covers average variable cost, because fixed costs must be paid either way.)
+- The short-run supply curve is the MC curve above minimum ATC. (It is the MC curve above minimum AVC; minimum ATC is the long-run threshold.)
+- A competitive firm can raise its price to cover higher costs. (A price-taker faces a flat demand curve at the market price, so charging more would lose its sales to rivals.)
+- Producing more is profitable as long as price is above average cost. (The output rule compares price with marginal cost; once MC exceeds P, extra units lower profit even if P is still above ATC.)
+
 ## Questions
 
 ```yaml

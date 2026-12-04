@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A triangle is a shape with three sides and three corners. Triangles can point in any direction. Children recognize triangles in pictures, objects, and the environment.
 
+## How It's Best Learned
+On a geoboard, have children stretch a rubber band around any three pegs that are not in a line, then compare the tall, flat and lopsided triangles they made. Turn the board so some triangles point down or sideways. Then sort cards that mix triangles with near-misses: a shape with a curved side, one with a gap, and a triangle with one corner snipped off.
+
+## Common Misconceptions
+- A real triangle points up. (A triangle can point in any direction and is still a triangle.)
+- A triangle needs three equal sides, so a lopsided one does not count. (Any closed shape with three straight sides is a triangle, whatever the side lengths.)
+- Any shape with a pointy tip, like a teardrop, is a triangle. (A point alone does not make a triangle. It needs three straight sides that join to close the shape.)
+
 ## Questions
 
 ```yaml

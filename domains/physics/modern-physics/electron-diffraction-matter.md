@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Electrons diffract through crystal lattices or slits, producing interference patterns identical to those of light, with spacing inversely proportional to electron momentum. Double-slit experiments with electrons demonstrate that individual electrons do not take definite paths but exist in superposition. This confirms that matter possesses genuine wave properties that affect its propagation.
 
+## How It's Best Learned
+Compute λ = h/√(2meV) for electrons accelerated through 100 V and compare it with atomic spacings of about 0.1 to 0.5 nm. Then watch a recording or simulation of single electrons arriving one dot at a time until fringes appear. Before checking, predict how the pattern changes when a which-path detector is added at the slits.
+
+## Common Misconceptions
+- The fringes come from electrons in the beam interacting with each other. (The pattern still forms when electrons pass through one at a time, so each electron interferes with itself.)
+- An electron spreads out like a water wave and lands as a smear. (Each electron is detected at a single point; the wave sets the probability of where it lands.)
+- A which-path detector destroys the fringes because it knocks the electron off course. (The fringes vanish when the two paths become distinguishable in principle, whatever the detector's mechanism.)
+
 ## Questions
 
 ```yaml

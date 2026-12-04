@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 An atom absorbs a photon if its energy matches the difference between two energy levels: hf = E_upper − E_lower. The electron is excited to the upper level; de-excitation emits an identical photon. For hydrogen, the Rydberg formula ν = R(1/n_lower² − 1/n_upper²) predicts all observed lines. Selection rules (Δℓ = ±1) govern which transitions are allowed, explaining why certain lines appear and others vanish.
 
+## How It's Best Learned
+Draw hydrogen's levels to scale and test photon energies of 10.2 eV, 11.0 eV and 12.09 eV against the gaps above n = 1; the first and third are absorbed. Then trace every emission path from n = 3 back to n = 1, list the photon energies, and check that each cascade adds up to 12.09 eV.
+
+## Common Misconceptions
+- An atom can absorb part of a photon's energy and let the rest pass. (A photon is absorbed whole or not at all; for a jump between bound levels, its energy must match the gap.)
+- An excited atom returns to the ground state in a single jump. (It can cascade through intermediate levels, emitting several photons whose energies add up to the total gap.)
+- Dark absorption lines mean the absorbed light is destroyed. (Excited atoms mostly re-emit, but in random directions, so less light at those frequencies continues toward an observer looking through the gas.)
+
 ## Questions
 
 ```yaml
@@ -29,11 +37,11 @@ An atom absorbs a photon if its energy matches the difference between two energy
   type: multiple-choice
   options:
     - "The photon with energy closest to any energy level, since partial absorption is possible"
-    - "Only a photon whose energy exactly matches the gap between n=1 and an allowed upper level (e.g., 10.2 eV for the n=1→n=2 transition)"
+    - "Only a photon whose energy exactly matches the gap between n=1 and an allowed upper level (e.g., 10.2 eV for the n=1→n=2 transition), or a photon above 13.6 eV, which can ionize the atom"
     - "Any photon with energy greater than 13.6 eV, since that exceeds all bound-state energies"
     - "The highest-energy photon, since more energetic photons are more likely to interact with electrons"
   answer: 1
-  explanation: "Energy conservation is exact — the photon's energy must precisely match an energy level gap (hf = E_upper − E_lower) for absorption to occur. There is no such thing as partial absorption of a photon. A photon with energy slightly above or below 10.2 eV will simply pass through without interacting. This selectivity is the direct cause of line spectra: atoms absorb and emit at specific discrete frequencies, not across a continuous range."
+  explanation: "Energy conservation is exact — for a jump between bound levels, the photon's energy must precisely match an energy level gap (hf = E_upper − E_lower). Above the 13.6 eV ionization energy, the photon can instead be absorbed by ejecting the electron, which carries off the leftover energy as kinetic energy; option C names only this case and misses the bound-level lines. There is no such thing as partial absorption of a photon. A photon with energy slightly above or below 10.2 eV will simply pass through without interacting. This selectivity is the direct cause of line spectra: atoms absorb and emit at specific discrete frequencies, not across a continuous range."
 
 - question: "Which of the following hydrogen transitions is 'forbidden' by the electric dipole selection rule (Δℓ = ±1)?"
   type: multiple-choice
@@ -57,13 +65,13 @@ An atom absorbs a photon if its energy matches the difference between two energy
 
 - question: "Why do atoms produce line spectra — discrete frequencies — rather than continuously absorbing and emitting across all frequencies?"
   type: short-answer
-  answer: "Because atomic energy levels are quantized — electrons can only occupy specific allowed energies. A photon is absorbed only if its energy exactly matches the gap between two energy levels (hf = E_upper − E_lower); photons with other energies don't interact with the atom. De-excitation emits photons at exactly those same gap frequencies. The result is a set of discrete bright or dark lines, each corresponding to a specific transition between specific energy levels."
-  explanation: "This is the direct observational consequence of quantized energy levels. A classical electron orbiting continuously could absorb and emit any frequency — leading to continuous spectra and the spiral collapse of the electron into the nucleus (the ultraviolet catastrophe for atoms). Quantization resolves both: it explains discrete spectra and stable ground states. The exact photon-matching condition is both the constraint that produces line spectra and the tool that makes spectroscopy so powerful for identifying atomic composition."
+  answer: "Because atomic energy levels are quantized — electrons can only occupy specific allowed energies. Below the ionization energy, a photon is absorbed only if its energy exactly matches the gap between two energy levels (hf = E_upper − E_lower); photons with other energies are not absorbed. De-excitation emits photons at exactly those same gap frequencies. The result is a set of discrete bright or dark lines, each corresponding to a specific transition between specific energy levels."
+  explanation: "This is the direct observational consequence of quantized energy levels. A classical electron orbiting continuously could absorb and emit any frequency — leading to continuous spectra and the spiral collapse of the electron into the nucleus. Quantization resolves both: it explains discrete spectra and stable ground states. The exact photon-matching condition is both the constraint that produces line spectra and the tool that makes spectroscopy so powerful for identifying atomic composition."
 ```
 
 ## Explainer
 
-From the Planck-Einstein relation, you know that photons carry energy E = hf proportional to their frequency. From hydrogen's energy levels, you know the allowed energies are E_n = −13.6 eV/n², a discrete ladder extending from n = 1 (ground state) upward to n = ∞ (ionization). These two pieces of knowledge combine in a single organizing principle: an atom and a photon interact only when the photon's energy *exactly* matches an energy gap between two atomic levels. The atom cannot absorb a photon with the wrong energy — energy conservation forbids it. This selectivity is why atoms produce **line spectra** rather than continuous absorption or emission across all frequencies.
+From the Planck-Einstein relation, you know that photons carry energy E = hf proportional to their frequency. From hydrogen's energy levels, you know the allowed energies are E_n = −13.6 eV/n², a discrete ladder extending from n = 1 (ground state) upward to n = ∞ (ionization). These two pieces of knowledge combine in a single organizing principle: an atom absorbs a photon only when the photon's energy *exactly* matches an energy gap between two atomic levels, or exceeds the energy needed to ionize the atom. Below the ionization energy, the atom cannot absorb a photon with the wrong energy — energy conservation forbids it. This selectivity is why atoms produce **line spectra** rather than continuous absorption or emission across all frequencies.
 
 **Absorption** excites the electron from a lower level to a higher one. Pass white light through a cool gas and the gas removes precisely those frequencies matching its level gaps; what you see is a continuous spectrum with dark absorption lines at those frequencies — the **Fraunhofer lines** in the solar spectrum are exactly this. **Emission** is the reverse: an excited electron drops to a lower level, releasing a photon whose energy equals the gap. Hot gas glows with bright emission lines at those same frequencies. The spectral lines of hydrogen are grouped into named series: the Lyman series (transitions to n = 1, in the UV), the Balmer series (transitions to n = 2, visible light), and the Paschen series (transitions to n = 3, infrared). The Rydberg formula ν = R_H(1/n_f² − 1/n_i²) predicts all lines, with R_H ≈ 3.29×10¹⁵ Hz.
 

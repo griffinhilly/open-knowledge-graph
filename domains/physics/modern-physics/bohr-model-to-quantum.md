@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Bohr's model explained hydrogen's line spectrum by quantizing angular momentum (L = nℏ) and assuming discrete circular orbits without radiation loss. However, Bohr's model failed for multi-electron atoms and rested on ad hoc assumptions. Quantum mechanics explains the same phenomena more fundamentally: electrons are described by wavefunctions in potential wells, with energy levels emerging from boundary conditions, without assuming orbits or radiation suppression.
 
+## How It's Best Learned
+Set the two pictures side by side for hydrogen's n = 2 level: Bohr's single circle of radius 4a₀ against the 2s and 2p orbitals. Then check that de Broglie's standing-wave condition, nλ = 2πr with λ = h/mv, gives Bohr's rule L = nℏ. Finish by comparing what each model says about the ground state's angular momentum.
+
+## Common Misconceptions
+- Quantum mechanics is Bohr's model with more precise numbers. (It replaces orbits with wavefunctions; the electron has no definite path, so asking which orbit it is on has no answer.)
+- Since Bohr's energies are right, his ground state must be right in every respect. (Bohr gives the ground state angular momentum ℏ, while quantum mechanics gives the 1s state zero orbital angular momentum.)
+- Quantum mechanics still has to add quantization as a rule, as Bohr did. (Discrete energies follow from requiring the wavefunction to be normalizable in the Coulomb potential.)
+
 ## Questions
 
 ```yaml

@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Objects contract by a factor of √(1 − v²/c²) in the direction of motion when measured in a frame where they are moving. Contraction occurs only along the direction of motion; transverse dimensions are unchanged. As with time dilation, this is reciprocal and frame-dependent, not a physical deformation of the object.
 
+## How It's Best Learned
+Draw a spacetime diagram of the rod's two ends as parallel slanted worldlines in your frame. Mark the two endpoint events on one horizontal line of constant t, then draw the rod frame's tilted line of simultaneity through one of them. Apply x′ = γ(x − vt) to both events with t = 0 to show L₀ = γL.
+
+## Common Misconceptions
+- The moving rod is physically squeezed. (In its own rest frame the rod keeps its full length; contraction describes what another frame measures.)
+- If Alice measures Bob's rod as short, Bob must measure Alice's rod as long. (Each measures the other's rod as contracted, because each uses their own frame's simultaneity.)
+- A moving object contracts in every direction. (Only the length along the motion contracts; transverse dimensions are unchanged.)
+
 ## Questions
 
 ```yaml

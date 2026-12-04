@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Energy and mass are interchangeable according to Einstein's equation E = mc², where a small amount of mass contains enormous energy. The rest energy of any object is E₀ = mc², and the total relativistic energy is E = γmc². This explains nuclear binding energy, matter-antimatter annihilation, and why particle accelerators must accelerate particles to relativistic speeds to create new particles.
 
+## How It's Best Learned
+Compute a mass defect from a table of atomic masses: add the masses of two hydrogen-1 atoms and two neutrons, subtract the mass of a helium-4 atom, and convert with 931.5 MeV per atomic mass unit to get about 28 MeV. Then compare it with a chemical bond energy of a few eV to see why mass changes in chemistry go unnoticed.
+
+## Common Misconceptions
+- In nuclear reactions, mass is destroyed and turned into energy. (Total energy is conserved; rest energy decreases while kinetic energy and radiation increase by the same amount.)
+- E = mc² gives the total energy of a moving object. (mc² is the rest energy; a moving object has total energy γmc².)
+- An object's mass grows as it speeds up. (The invariant mass m is the same in every frame; energy and momentum grow with γ.)
+- Mass changes only in nuclear reactions. (Any change in a system's internal energy changes its mass by ΔE/c², including in chemical reactions, but there the change is far too small to notice by weighing.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +74,7 @@ Energy and mass are interchangeable according to Einstein's equation E = mc², w
 
 From your prerequisite on relativistic momentum and energy, you know that Newton's expression p = mv fails at high speeds and must be replaced by the relativistic momentum **p⃗ = γm v⃗**, where **γ = 1/√(1 − v²/c²)** is the Lorentz factor. You also know that the total relativistic energy of a particle is **E = γmc²**. The famous equation E = mc² is the special case of this when v = 0: a particle at rest (γ = 1) still has energy E₀ = mc², called the **rest energy**. Mass is not merely something that has energy stored in it — mass is a form of energy, and energy has inertia (resistance to acceleration) proportional to E/c².
 
-The magnitude of the rest energy is staggering. One kilogram of matter at rest contains E = (1)(3 × 10⁸)² = 9 × 10¹⁶ joules — roughly the energy released by two million tons of TNT. The factor c² ≈ 9 × 10¹⁶ m²/s² acts as a conversion constant between mass units and energy units. Most physical processes — chemical reactions, heating, mechanical deformation — convert only a minuscule fraction of rest mass into other energy forms. Nuclear reactions are different: a uranium fission event converts roughly 0.1% of rest mass to kinetic energy of fragments, which is why nuclear fuel is millions of times more energy-dense than chemical fuel.
+The magnitude of the rest energy is staggering. One kilogram of matter at rest contains E = (1)(3 × 10⁸)² = 9 × 10¹⁶ joules — roughly the energy released by 21 million tons of TNT. The factor c² ≈ 9 × 10¹⁶ m²/s² acts as a conversion constant between mass units and energy units. Most physical processes — chemical reactions, heating, mechanical deformation — convert only a minuscule fraction of rest mass into other energy forms. Nuclear reactions are different: a uranium fission event converts roughly 0.1% of rest mass to kinetic energy of fragments, which is why nuclear fuel is millions of times more energy-dense than chemical fuel.
 
 The full relativistic energy-momentum relation, **E² = (pc)² + (mc²)²**, is worth examining carefully. For a massive particle at rest (p = 0), it reduces to E = mc². For a photon, which has m = 0, it gives E = pc — consistent with the photon relation E = hf and p = hf/c you know from wave-particle duality. This unified equation covers both massive and massless particles and is Lorentz invariant: the quantity E² − (pc)² = (mc²)² has the same value in every inertial frame. The mass m in this equation is the **invariant mass** (or rest mass), a Lorentz scalar — not the outdated "relativistic mass" mγ that some older texts use.
 

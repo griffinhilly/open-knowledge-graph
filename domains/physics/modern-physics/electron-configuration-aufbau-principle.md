@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Electrons fill atomic orbitals in order of increasing energy (aufbau = build-up). Each orbital (n, ℓ, mℓ) holds at most 2 electrons with opposite spins (spin-up and spin-down). The filling order is 1s, 2s, 2p, 3s, 3p, 4s, 3d, ... determined by effective nuclear charge and electron-electron repulsion. Shell and subshell structure derives from quantum number constraints.
 
+## How It's Best Learned
+Write configurations for Z = 1 to 30 in order, using the n + ℓ rule to choose each next subshell, and check each against its block in the periodic table. Then look up the two exceptions in this range, chromium ([Ar]3d⁵4s¹) and copper ([Ar]3d¹⁰4s¹), and note that each ends up with a half-filled or full 3d subshell.
+
+## Common Misconceptions
+- Subshells fill strictly in order of n, so 3d fills before 4s. (In multi-electron atoms energy depends on both n and ℓ, and 4s fills first.)
+- Since 4s fills before 3d, transition-metal ions lose their 3d electrons first. (They lose 4s electrons first; iron is [Ar]3d⁶4s², while Fe²⁺ is [Ar]3d⁶.)
+- Two electrons in one orbital can have the same spin. (An orbital holds at most two electrons, and they must have opposite spins.)
+
 ## Questions
 
 ```yaml

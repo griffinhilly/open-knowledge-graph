@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The compressibility factor Z = PV/(nRT) measures deviation from ideal behavior: Z = 1 for ideal gases, Z < 1 for attractive forces, Z > 1 for repulsive forces. Reduced properties (T_r = T/T_c, P_r = P/P_c) are dimensionless; many gases follow the same Z(T_r, P_r) correlation (law of corresponding states).
 
+## How It's Best Learned
+Practice the full lookup by hand. For nitrogen at 300 K and 10 MPa (T_c = 126.2 K, P_c = 3.39 MPa), compute T_r ≈ 2.38 and P_r ≈ 2.95, read Z from a generalized compressibility chart, and compare V = ZnRT/P with the ideal-gas volume. Then repeat for a gas near T_r = 1 and P_r = 1, where Z drops furthest below 1.
+
+## Common Misconceptions
+- A gas with Z > 1 is being pulled together by strong attractions. (Z > 1 means the gas takes up more volume than an ideal gas would, a sign that repulsion and molecular size dominate. Attraction gives Z < 1.)
+- The law of corresponding states is exact for every gas. (It is an approximation that works best for simple, nonpolar molecules. Light quantum gases such as H₂ and He need adjusted critical constants.)
+- Z is a fixed number for each gas. (Z depends on both temperature and pressure, and every gas approaches Z = 1 as pressure falls toward zero.)
+- Reduced temperature can be computed from Celsius readings. (T_r = T/T_c is a ratio and needs absolute temperatures; P and P_c must also be in the same units.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 In the short run, a firm continues operating even at a loss if it covers its variable costs (P ≥ AVC), because fixed costs are sunk. The firm shuts down when price falls below average variable cost (P < AVC), because continuing would increase losses. The breakeven point occurs where P = ATC, and the shutdown point occurs where P = AVC. This distinction between sunk fixed costs and variable costs is critical for understanding firm behavior during downturns.
 
+## How It's Best Learned
+Compare two totals, holding output at 100 units for simplicity. With a fixed cost of $500 and AVC of $6, a price of $8 means operating loses $500 − ($8 − $6) × 100 = $300, against $500 if shut. At $5, operating loses $500 + ($6 − $5) × 100 = $600, so shutting down is better. Then try $6 and see the two choices tie.
+
+## Common Misconceptions
+- A firm that is losing money should close at once. (In the short run it should keep operating if price covers average variable cost, because shutting down still leaves the fixed costs to pay.)
+- The shutdown point and the breakeven point are the same. (Shutdown is at minimum AVC; breakeven is at minimum ATC, which is higher.)
+- Shutting down in the short run means leaving the industry. (A short-run shutdown stops production while the firm keeps its fixed commitments; exit is a long-run decision made when price stays below ATC.)
+- Money already spent on equipment should decide whether to keep producing. (Sunk costs are the same whether the firm produces or not, so they do not change the comparison.)
+
 ## Questions
 
 ```yaml

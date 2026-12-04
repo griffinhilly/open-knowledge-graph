@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Atomic spectra consist of discrete lines at specific frequencies corresponding to transitions between quantized energy levels. Emission spectra show lines where atoms emit photons; absorption spectra show dark lines where photons are absorbed. Line positions reveal energy level spacings; relative intensities reflect transition probabilities and populations. Spectral series (Lyman, Balmer, Paschen, etc.) group transitions ending at the same lower level, appearing as regular patterns that beautifully confirm the quantized energy level picture.
 
+## How It's Best Learned
+View a hydrogen or neon discharge tube through a handheld diffraction grating, next to an incandescent bulb, and compare the separate lines with the continuous band. Then compute the first three Balmer wavelengths from E = 13.6 eV × (1/4 − 1/n²) for n = 3, 4 and 5, and match them to the red, blue-green and violet lines.
+
+## Common Misconceptions
+- An element's absorption lines fall at different frequencies from its emission lines. (Both come from the same level differences, so they fall at the same frequencies.)
+- Heating a gas moves its lines to new positions. (The level spacings stay fixed; temperature changes which levels are populated and so which lines are bright.)
+- Every Balmer line is visible. (The series converges toward a limit near 365 nm in the near ultraviolet, so its higher lines lie beyond the violet.)
+- A brighter line means a larger energy gap. (The gap sets a line's position; its brightness depends mainly on how many atoms occupy the upper level and on the transition probability.)
+
 ## Questions
 
 ```yaml
@@ -28,11 +37,11 @@ Atomic spectra consist of discrete lines at specific frequencies corresponding t
   type: multiple-choice
   options:
     - "High temperatures destroy the hydrogen atoms before they can emit light"
-    - "Even at high temperatures, hydrogen atoms can only emit photons at frequencies corresponding to specific transitions between quantized energy levels — no continuous spectrum arises unless the gas is fully ionized"
+    - "Even at high temperatures, bound hydrogen atoms can only emit photons at frequencies corresponding to specific transitions between quantized energy levels; continuous emission comes mainly from free electrons once the gas is partly ionized"
     - "High temperatures broaden spectral lines slightly, but the lines remain discrete — only broad-band sources like blackbody radiators produce truly continuous spectra"
     - "The prediction is actually correct — sufficiently hot hydrogen gas does emit a continuous spectrum"
   answer: 1
-  explanation: "The discreteness of atomic spectra is a fundamental consequence of quantized energy levels — not a low-temperature approximation. Energy levels are fixed by quantum mechanics (E_n = −13.6 eV/n² for hydrogen), and photons can only be emitted at frequencies f = ΔE/h corresponding to exact level differences. No amount of thermal energy changes these level spacings. What high temperature does is populate higher excited states (more atoms in n=3, 4, … levels), producing more spectral series and brighter high-series lines — but all still discrete. Continuous emission from hot gas occurs only in dense plasmas where pressure-broadening merges lines, not in thin gas. Option B is the sophisticated correct answer: discreteness is intrinsic, not temperature-dependent."
+  explanation: "The discreteness of atomic spectra is a fundamental consequence of quantized energy levels — not a low-temperature approximation. Energy levels are fixed by quantum mechanics (E_n = −13.6 eV/n² for hydrogen), and photons can only be emitted at frequencies f = ΔE/h corresponding to exact level differences. No amount of thermal energy changes these level spacings. What high temperature does is populate higher excited states (more atoms in n=3, 4, … levels), producing more spectral series and brighter high-series lines — but all still discrete. Hot thin gas does emit a weak continuum, but it comes mainly from free electrons in ionized gas (recombination and free-free emission), not from bound atoms; dense gas can also merge lines by pressure broadening. Option C fails because ionized gas, not only blackbody radiators, produces continuous emission. Option B is the sophisticated correct answer: discreteness is intrinsic, not temperature-dependent."
 
 - question: "Astronomers observe dark lines in a star's spectrum at precisely the same wavelengths as hydrogen's Balmer series emission lines. What is the correct interpretation?"
   type: multiple-choice

@@ -17,7 +17,16 @@ status: validated
 # General Equilibrium and Existence of Walrasian Equilibrium
 
 ## Core Idea
-A Walrasian equilibrium is a price vector where quantity demanded equals quantity supplied in all markets. Existence requires convex preferences, continuous demand, and market-clearing at some price vector. The fixed-point theorems (Brouwer, Kakutani) guarantee existence under these conditions. Equilibrium prices convey information allowing decentralized trade without central planning. Uniqueness and stability (tatonnement convergence) depend on demand elasticities and substitutability.
+A Walrasian equilibrium is a price vector where quantity demanded equals quantity supplied in all markets. Existence requires convex preferences, continuous demand, and prices normalized to a compact set (the unit simplex). The fixed-point theorems (Brouwer, Kakutani) guarantee existence under these conditions. Equilibrium prices convey information allowing decentralized trade without central planning. Uniqueness and stability (tatonnement convergence) depend on demand elasticities and substitutability.
+
+## How It's Best Learned
+Start with the one-dimensional case. In a two-good exchange economy, set p₁ + p₂ = 1 and plot the excess demand for good 1 as p₁ runs from 0 to 1. Under standard assumptions it is positive near p₁ = 0 and negative near p₁ = 1, so a continuous curve must cross zero. That is the intermediate value theorem doing in one dimension what Brouwer's theorem does in many.
+
+## Common Misconceptions
+- Proving that an equilibrium exists shows how markets reach it. (A fixed-point argument shows that at least one market-clearing price vector exists; it says nothing about whether tâtonnement or any real process finds it.)
+- If an equilibrium exists, it is the only one. (The existence assumptions allow several equilibrium price vectors; uniqueness needs extra conditions such as gross substitutes.)
+- Convex preferences are a technical convenience with no economic content. (Convexity keeps demand from jumping as prices change, and without it an equilibrium can fail to exist.)
+- Equilibrium prices are particular dollar amounts. (Demand depends on relative prices, which is why prices can be scaled to sum to one and placed on the unit simplex.)
 
 ## Questions
 

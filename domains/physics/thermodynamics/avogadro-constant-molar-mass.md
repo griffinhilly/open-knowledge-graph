@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Avogadro's number (6.022 × 10²³) is the number of molecules in one mole of any substance. The molar mass (in g/mol) numerically equals the molecular mass (in amu). These constants bridge microscopic atomic properties with macroscopic measurable quantities.
 
+## How It's Best Learned
+Drill the conversion chain: mass divided by molar mass gives moles, and moles times N_A gives molecules. Start with 36 g of water: 36 g ÷ 18 g/mol = 2 mol, or about 1.2 × 10²⁴ molecules. Then run the chain backward to find the mass of one water molecule, 18 g ÷ (6.022 × 10²³) ≈ 3.0 × 10⁻²³ g. Finish by checking that k_B × N_A reproduces R ≈ 8.31 J/(mol·K).
+
+## Common Misconceptions
+- A mole is a fixed mass, so a mole of hydrogen gas weighs the same as a mole of lead. (A mole is a fixed number of particles, about 6.022 × 10²³. Its mass depends on the substance: about 2 g for H₂ and about 207 g for lead.)
+- You can count the molecules in a sample by multiplying its mass in grams by Avogadro's number. (Divide the mass by the molar mass first to get moles, then multiply by N_A.)
+- The molar mass in grams is the mass of one molecule. (Molar mass is the mass of N_A molecules. One water molecule has a mass of about 3.0 × 10⁻²³ g, while a mole of water has a mass of about 18 g.)
+- R and k_B describe different physics. (R = N_A k_B. PV = nRT counts in moles and PV = Nk_BT counts in molecules; they are the same law.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +47,7 @@ Avogadro's number (6.022 × 10²³) is the number of molecules in one mole of an
   options:
     - "Because 32 is a round number conveniently close to the element's true mass in grams"
     - "Because the gram and the amu were independently derived from the same underlying mass standard"
-    - "Because the mole is defined as the number of atoms in 12 grams of carbon-12, which makes the amu and g/mol scales numerically identical by construction"
+    - "Because the mole was defined (until 2019) as the number of atoms in 12 grams of carbon-12, which makes the amu and g/mol scales numerically identical by construction"
     - "Because Avogadro's number happens to equal 6.022 × 10²³, which creates this numerical equality by coincidence"
   answer: 2
   explanation: "The equality is deliberate design, not coincidence. The mole was defined so that one mole of carbon-12 (atomic mass 12 amu) weighs exactly 12 grams, which fixes the conversion: 1 amu = 1 g/mol ÷ N_A. Every other element's molar mass in g/mol then equals its atomic mass in amu by the same construction. Option D gets causation exactly backward — Avogadro's number was chosen to produce this equality, not the other way around."
@@ -61,7 +70,7 @@ Avogadro's number (6.022 × 10²³) is the number of molecules in one mole of an
 
 ## Explainer
 
-Matter is made of atoms, but atoms are fantastically small — a single hydrogen atom has a mass of about 1.67 × 10⁻²⁷ kg. Working with individual atoms would make everyday chemistry impossibly cumbersome. The **mole** is chemistry's accounting unit: one mole is defined as exactly 6.02214076 × 10²³ entities (atoms, molecules, or whatever particle you are counting). This number, **Avogadro's number** N_A, was chosen so that one mole of any element has a mass in grams numerically equal to its atomic mass in atomic mass units (amu). Carbon-12 has an atomic mass of exactly 12 amu, so one mole of carbon-12 weighs exactly 12 grams.
+Matter is made of atoms, but atoms are fantastically small — a single hydrogen atom has a mass of about 1.67 × 10⁻²⁷ kg. Working with individual atoms would make everyday chemistry impossibly cumbersome. The **mole** is chemistry's accounting unit: one mole is defined as exactly 6.02214076 × 10²³ entities (atoms, molecules, or whatever particle you are counting). This number, **Avogadro's number** N_A, was chosen so that one mole of any element has a mass in grams numerically equal to its atomic mass in atomic mass units (amu). Carbon-12 has an atomic mass of exactly 12 amu, so one mole of carbon-12 weighs 12 grams (exactly, before the 2019 SI redefinition; now to within about one part in a billion).
 
 The bridge between microscopic and macroscopic is straightforward: if you know the **molar mass** M (in g/mol) of a substance, then a sample of mass m grams contains n = m/M moles, and therefore N = n × N_A = (m/M) × N_A individual molecules. Going the other way, if you know the mass of one molecule m_molecule (in kg), then M = m_molecule × N_A (converted to g). This is why the atomic mass unit itself is defined as 1 amu = 1 g/mol ÷ N_A ≈ 1.66 × 10⁻²⁷ kg. The numerical equality between atomic mass in amu and molar mass in g/mol is a deliberate design feature, not a coincidence.
 

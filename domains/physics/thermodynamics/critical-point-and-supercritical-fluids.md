@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The critical point is the endpoint of the liquid-vapor boundary on a phase diagram (T_c, P_c). Above the critical temperature, liquid and gas become indistinguishable (supercritical fluid). The critical point is characterized by (∂P/∂V)_T = 0 and (∂²P/∂V²)_T = 0.
 
+## How It's Best Learned
+Plot van der Waals isotherms below, at and above T_c and watch the wiggle shrink into a flat inflection point. Then derive the critical constants yourself by setting (∂P/∂V)_T = 0 and (∂²P/∂V²)_T = 0; you should get V_c = 3b, T_c = 8a/(27Rb) and P_c = a/(27b²). Finally, trace a path on a P-T diagram that takes a liquid to a gas by going around the critical point.
+
+## Common Misconceptions
+- A supercritical fluid is an ordinary gas squeezed to high pressure. (It can reach liquid-like densities while keeping a low, gas-like viscosity, which is why supercritical CO₂ works as a solvent.)
+- Changing a liquid into a gas always requires boiling. (A path that goes around the critical point turns a liquid into a gas-like fluid with no boiling and no latent heat.)
+- Enough pressure can liquefy any gas at any temperature. (Above T_c, compression makes the fluid steadily denser but never produces a separate liquid phase.)
+- The critical point is just the last point on the boiling curve, with nothing special happening there. (Near it the compressibility diverges and density fluctuations grow large enough to scatter light, producing critical opalescence.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +40,7 @@ The critical point is the endpoint of the liquid-vapor boundary on a phase diagr
   type: multiple-choice
   options:
     - "The liquid evaporates completely into steam — a normal phase transition occurs"
-    - "The distinction between liquid and gas disappears — the system is supercritical, and no phase boundary is crossed regardless of further pressure or temperature changes"
+    - "The distinction between liquid and gas disappears — the system is supercritical, and no liquid-vapor boundary is crossed as long as it stays above T_c"
     - "The water remains liquid indefinitely because high pressure prevents evaporation"
     - "A new type of phase boundary appears above T_c separating supercritical fluid from gas"
   answer: 1
@@ -55,7 +64,7 @@ The critical point is the endpoint of the liquid-vapor boundary on a phase diagr
 - question: "A supercritical fluid is simply a gas that has been compressed to high pressure — it behaves like an ordinary gas and can be described by the ideal gas law with corrections."
   type: true-false
   answer: false
-  explanation: "Supercritical fluids are qualitatively different from ordinary gases. They combine liquid-like densities (making them effective solvents) with gas-like transport properties (diffusivity and viscosity comparable to gases, allowing penetration into porous materials). This combination — not available in either the liquid or gas phase — is what makes supercritical CO₂ industrially valuable for extraction and decaffeination. The ideal gas law fails severely at liquid-like densities. A supercritical fluid is a distinct thermodynamic state, not merely a compressed gas."
+  explanation: "Supercritical fluids are qualitatively different from ordinary gases. They combine liquid-like densities (making them effective solvents) with good transport properties (gas-like viscosity and diffusivity far higher than a liquid's, allowing penetration into porous materials). This combination — not available in either the liquid or gas phase — is what makes supercritical CO₂ industrially valuable for extraction and decaffeination. The ideal gas law fails severely at liquid-like densities. A supercritical fluid is a distinct thermodynamic state, not merely a compressed gas."
 
 - question: "Explain why, approaching the critical point from below, the density difference between the liquid and vapor phases shrinks to zero, and what happens to the P-V isotherm at exactly the critical temperature."
   type: short-answer
@@ -69,6 +78,6 @@ From phase diagrams and the Clausius-Clapeyron equation, you know that the liqui
 
 The mathematical signature of the critical point is that the P-V isotherm develops an inflection point with zero slope: (∂P/∂V)_T = 0 and (∂²P/∂V²)_T = 0 simultaneously. On the van der Waals equation, these two conditions uniquely determine T_c = 8a/27Rb and P_c = a/27b², giving the critical point in terms of the intermolecular interaction parameters a and b. Below T_c, isotherms have a "swaybacked" region where the van der Waals equation predicts (∂P/∂V)_T > 0 — a mechanically unstable region that resolves into the coexisting liquid and vapor phases via the Maxwell construction. Above T_c, isotherms are monotonically decreasing and no phase separation occurs.
 
-A **supercritical fluid** exists above T_c and P_c. Because liquid and gas become indistinguishable at the critical point, you can continuously transform liquid into gas above T_c without ever crossing a phase boundary — by going around the critical point. A supercritical fluid shares properties of both phases: it has the density of a liquid but the diffusivity and viscosity of a gas, making it an excellent solvent and transport medium. Supercritical CO₂ (T_c = 304 K, P_c = 73 atm) is industrially important for decaffeination, pharmaceutical extraction, and dry cleaning precisely because it has liquid-like solvating power with gas-like penetration into porous materials.
+A **supercritical fluid** exists above T_c and P_c. Because liquid and gas become indistinguishable at the critical point, you can continuously transform liquid into gas above T_c without ever crossing a phase boundary — by going around the critical point. A supercritical fluid shares properties of both phases: it can have the density of a liquid with the viscosity of a gas and a diffusivity between the two, making it an excellent solvent and transport medium. Supercritical CO₂ (T_c = 304 K, P_c = 73 atm) is industrially important for decaffeination, pharmaceutical extraction, and dry cleaning precisely because it has liquid-like solvating power with gas-like penetration into porous materials.
 
 Near the critical point, something physically dramatic occurs: **critical opalescence**. Density fluctuations grow over length scales comparable to the wavelength of visible light, scattering it strongly and making the fluid appear milky. This is a signature that the system has no preferred length scale — fluctuations occur at all scales simultaneously. The compressibility (∂V/∂P)_T diverges as T → T_c because the usual resistance to compression vanishes: at the critical point, it costs almost no energy to rearrange matter between liquid-like and gas-like density. These diverging fluctuations near the critical point are the entry point to the much deeper subject of critical phenomena and universal scaling.

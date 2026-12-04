@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Firms minimize costs for a given output level by choosing an input combination where the isoquant is tangent to the isocost line (MRTS = w/r, where w and r are input prices). The resulting input quantities form factor demand curves that show how input usage responds to input price changes. Cost minimization underlies the firm's long-run production decisions and determines its cost structure.
 
+## How It's Best Learned
+Fix one isoquant and draw isocost lines tangent to it at w/r = 1, 2 and 4, holding r fixed. Mark each tangency, then plot the labor used at each tangency against the wage to get the factor demand curve for that output level. Before drawing, practice the direction of adjustment on the case from the questions: MPL/MPK = 3 with w/r = 2 means shifting toward labor.
+
+## Common Misconceptions
+- When the wage rises, the firm keeps the same input mix and pays more. (With smooth isoquants, a steeper isocost line moves the tangency toward more capital and less labor, so the firm substitutes away from labor.)
+- The isocost line is a fixed budget the firm cannot exceed. (The firm can reach any isocost line; cost minimization picks the lowest one that still touches the target isoquant.)
+- Cost minimization tells the firm how much output to produce. (It finds the cheapest input mix for a given output; the output choice comes from comparing MR and MC.)
+- Firms demand labor for its own sake. (Labor demand is derived from the demand for the output that labor helps produce.)
+
 ## Questions
 
 ```yaml

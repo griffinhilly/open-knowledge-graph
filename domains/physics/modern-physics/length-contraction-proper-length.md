@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Objects moving relative to an observer appear contracted in the direction of motion by a factor of 1/γ. The proper length (length measured in the object's rest frame) is the maximum; all other observers measure shorter lengths. Proper length is an invariant property defined only in the object's rest frame.
 
+## How It's Best Learned
+Work one example both ways: a rod with proper length 10 m moving at 0.866c, so γ = 2. Find its length in the lab, then find the length of a 10 m lab ruler as measured from the rod's frame. Both come out 5 m, which shows the effect is reciprocal while each proper length stays fixed.
+
+## Common Misconceptions
+- A moving object is measured as longer than at rest. (L = L₀/γ with γ ≥ 1, so other frames measure it shorter, or equal when v = 0.)
+- Proper length is the true length, and contracted lengths are illusions. (Each frame's measured length is real in that frame; proper length is singled out because it is the rest-frame value every observer agrees on.)
+- Length contraction is a separate postulate of relativity. (It follows from the relativity of simultaneity through the Lorentz transformation.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Objects moving relative to an observer appear contracted in the direction of mot
   answer: 1
   explanation: "L = L₀/γ = 10/2 = 5 m. The contraction is by a factor of 1/γ, not γ, so L < L₀. The proper length is the maximum; all other observers measure shorter. Critically, contraction affects *only the dimension parallel to the velocity* — a cube moving at 0.866c becomes a flat slab (5 m deep, 10 m tall and wide) in the direction of travel. The transverse dimensions are unchanged because the Lorentz transformation only mixes the coordinate along the motion with time."
 
-- question: "Length contraction affects most three spatial dimensions of a moving object equally."
+- question: "Length contraction affects all three spatial dimensions of a moving object equally."
   type: true-false
   answer: false
   explanation: "Length contraction applies only to the dimension parallel to the direction of motion. Dimensions perpendicular to the velocity are unchanged — a consequence of how the Lorentz transformation works. It mixes only the spatial coordinate along the motion with the time coordinate; transverse coordinates transform trivially (no mixing). So a sphere moving at relativistic speed becomes an oblate ellipsoid — flattened in the direction of travel, unchanged in cross-section."
@@ -69,4 +77,4 @@ Here is the argument made concrete. Imagine a rod of **proper length** L₀ at r
 
 Notice that γ ≥ 1 always, so L = L₀/γ ≤ L₀. The proper length is always the *maximum* — all other observers, moving relative to the rod, measure shorter lengths. Also notice: contraction occurs *only in the direction of motion*. The rod's width and height are unchanged; only the dimension parallel to **v** is contracted. A cube moving at relativistic speed becomes a flat slab in the direction of travel, but its cross-section perpendicular to the motion remains square. This asymmetry traces directly to how the Lorentz transformation mixes space and time coordinates: only the coordinate along the motion is transformed, not the transverse coordinates.
 
-The concept of **proper length** is what makes the physics invariant even though measured lengths are not. Every inertial observer agrees on what the proper length is — it is an intrinsic property of the object — even though they disagree on its coordinate length in their own frame. Similarly, **proper time** (your earlier prerequisite) is the time measured in the object's rest frame: the maximum time between two events on its worldline. Length contraction and time dilation are not contradictions or paradoxes; they are different facets of the same geometric fact about spacetime — that different inertial observers slice the same four-dimensional spacetime structure along different spatial and temporal hyperplanes.
+The concept of **proper length** is what makes the physics invariant even though measured lengths are not. Every inertial observer agrees on what the proper length is — it is an intrinsic property of the object — even though they disagree on its coordinate length in their own frame. The time counterpart is **proper time**, the time between two events on the object's worldline measured in its rest frame; every other inertial frame measures a longer interval (Δt = γΔτ). Length contraction and time dilation are not contradictions or paradoxes; they are different facets of the same geometric fact about spacetime — that different inertial observers slice the same four-dimensional spacetime structure along different spatial and temporal hyperplanes.

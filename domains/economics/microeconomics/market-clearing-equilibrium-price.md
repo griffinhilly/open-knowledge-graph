@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Market equilibrium occurs where quantity demanded equals quantity supplied. At this price (equilibrium price), there is neither shortage nor surplus, and the market clears. If price is above equilibrium, surplus pressures prices down; if below, shortage pressures prices up. Equilibrium is the natural resting point of a market.
 
+## How It's Best Learned
+Solve a pair of schedules, such as Qd = 100 − 2P and Qs = 20 + 2P, to get P = 20 and Q = 60. Then check P = 25 (a surplus of 20 units) and P = 15 (a shortage of 20 units), and describe what buyers and sellers would do at each price. A classroom trading game, where students buy and sell with private values written on cards, lets learners watch prices move toward the predicted level.
+
+## Common Misconceptions
+- At equilibrium, buyers and sellers are both happy with the price. (Buyers would still like to pay less and sellers to charge more; equilibrium means there is no pressure for the price to move.)
+- A shortage means the good is physically scarce. (A shortage means quantity demanded exceeds quantity supplied at the current price, and it disappears when the price rises to equilibrium.)
+- Sellers facing a surplus raise prices to make up for lost sales. (Unsold stock gives sellers a reason to cut prices, which moves the market down toward equilibrium.)
+
 ## Questions
 
 ```yaml

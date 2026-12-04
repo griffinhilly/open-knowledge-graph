@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 "Beside" and "next to" describe horizontal spatial relationships—objects that are side by side. Learning these words helps children describe location and follow directions.
 
+## How It's Best Learned
+Have a child place a toy beside a block, then move it on top, under, in front and behind, with the class calling out "beside" only for the side-by-side spots. Place the toy on the block's left and then on its right to show that both count as beside. Then let pairs give each other directions with "next to," such as "Put the crayon next to the cup."
+
+## Common Misconceptions
+- "Beside" means one particular side, such as the right. (An object on the left or the right of another thing is beside it.)
+- "Next to" means anywhere close, so an eraser on top of a pencil is next to it. (Next to means side by side. An eraser stacked on a pencil is on top of it.)
+- Something can only be beside one other thing. (A child in the middle of a row is beside two classmates, one on each side.)
+
 ## Questions
 
 ```yaml

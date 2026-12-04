@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Convection transfers heat through the motion of a fluid (liquid or gas). Natural convection arises from density differences due to heating; forced convection uses external means (fans, pumps). The heat transfer rate is proportional to surface area and temperature difference, characterized by a convection coefficient h.
 
+## How It's Best Learned
+Start with Newton's law of cooling and typical h values. A 0.5 m² plate at 60°C in 20°C air loses about 10 × 0.5 × 40 = 200 W with h ≈ 10 W/(m²·K) in still air, and about 2000 W with h ≈ 100 W/(m²·K) under a fan. Then sort everyday cases (a radiator, a hair dryer, a cooling cup of coffee) by what drives the flow: buoyancy or an external device.
+
+## Common Misconceptions
+- The convection coefficient h is a property of the fluid, like thermal conductivity. (h depends on flow velocity, surface geometry and flow regime as well as fluid properties, so air alone has no single h.)
+- In natural convection, the temperature difference pushes the fluid directly. (The temperature difference changes the fluid's density, and buoyancy in a gravitational field drives the motion. Without gravity, buoyancy-driven flow does not occur.)
+- Doubling the air speed doubles the heat transfer. (In common forced-convection correlations, Nu ∝ Re^m with m below 1, so h grows more slowly than velocity.)
+- Convection replaces conduction at the surface. (The fluid touching the wall is at rest, so heat crosses a thin boundary layer by conduction before the flow carries it away.)
+
 ## Questions
 
 ```yaml

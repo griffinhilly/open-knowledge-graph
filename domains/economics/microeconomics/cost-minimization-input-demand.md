@@ -23,7 +23,16 @@ status: validated
 # Cost Minimization and Conditional Input Demand
 
 ## Core Idea
-Firms minimize the cost of producing a target output by choosing input quantities where the price ratio equals the marginal rate of technical substitution (w/r = MRTS). Conditional input demands x*(w,r,y) show how many inputs to use at given prices and output. The cost function c(w,r,y) gives minimum cost for each output level; its properties (homogeneity, concavity) derive from technology.
+Firms minimize the cost of producing a target output by choosing input quantities where the price ratio equals the marginal rate of technical substitution (w/r = MRTS). Conditional input demands x*(w,r,y) show how many inputs to use at given prices and output. The cost function c(w,r,y) gives minimum cost for each output level; its homogeneity of degree one and concavity in input prices follow from cost minimization itself and hold for any technology.
+
+## How It's Best Learned
+Solve one case by hand. With y = L^0.5·K^0.5, wage w = 4, rental rate r = 1 and target y = 10, the tangency MRTS = K/L = 4 gives K = 4L, so L = 5, K = 20 and cost is 40. Double both prices and confirm the input mix stays the same while cost doubles. Then check Shephard's lemma: here c = 2y√(wr), and ∂c/∂w = y√(r/w) = 5 = L*.
+
+## Common Misconceptions
+- If the MRTS is above w/r, the firm should use more capital. (MRTS = MP_L/MP_K above w/r means labor gives more output per dollar, so the firm should shift toward labor.)
+- Conditional input demands tell the firm how much to produce. (They take output y as given and choose the cheapest input mix; the output level comes from a separate profit-maximization step.)
+- Minimizing cost means using as much of the cheaper input as possible. (It means choosing the mix where each input's marginal product per dollar is equal, which usually involves some of both inputs.)
+- The Lagrange multiplier in the cost problem is a technical device with no economic meaning. (It equals marginal cost: the extra minimum cost of producing one more unit of output.)
 
 ## Questions
 

@@ -17,7 +17,15 @@ status: validated
 # Moral Hazard and Optimal Contracting
 
 ## Core Idea
-Moral hazard arises when an agent's hidden actions (effort, risk-taking) are unobservable to a principal who bears the cost. The principal cannot condition payment on effort, so must use output-based contracts to incentivize. Optimal contracts balance incentive provision (high-powered) against risk imposition on risk-averse agents (low-powered). Insurance, employment, and debt contracts exemplify this tradeoff: full insurance eliminates incentive; no insurance removes the principal's control.
+Moral hazard arises when an agent's hidden actions (effort, risk-taking) are unobservable to a principal who bears the cost. The principal cannot condition payment on effort, so must use output-based contracts to incentivize. Optimal contracts balance incentive provision (high-powered) against risk imposition on risk-averse agents (low-powered). Insurance, employment, and debt contracts exemplify this tradeoff: full insurance eliminates incentive; no insurance loads all the risk onto the agent.
+
+## How It's Best Learned
+Work a two-outcome case. Output is high with probability 0.8 if the agent works and 0.4 if not, and effort costs the agent $10. A flat wage gives no reason to work. A bonus b paid on high output makes working worthwhile for a risk-neutral agent when 0.4b ≥ 10, so b must be at least $25. Then ask how much extra base pay a risk-averse agent would need to accept that bonus risk.
+
+## Common Misconceptions
+- Moral hazard means the agent is dishonest. (It describes a predictable response to incentives when actions are hidden; an honest person may still take less care once fully insured.)
+- The best contract ties pay as tightly as possible to output. (Stronger pay-for-performance also loads more risk onto a risk-averse agent, who must be paid extra to bear it, so the optimum usually lies between flat pay and pure commission.)
+- Even when effort is observable, the principal needs performance pay. (With observable effort, a fixed wage tied to the agreed effort level gives both efficient effort and full insurance.)
 
 ## Questions
 
@@ -32,7 +40,7 @@ Moral hazard arises when an agent's hidden actions (effort, risk-taking) are uno
   answer: 1
   explanation: "This is the core risk-vs-incentives tradeoff. A fixed salary provides perfect insurance to the risk-averse agent but breaks the link between effort and pay — the agent bears no cost from low output. Pure commission creates strong incentives (pay rises with sales) but forces the agent to bear outcome risk that partly reflects luck, not just effort. A salesperson who has a bad quarter due to a recession bears 100% of that loss under pure commission, which is inefficient from an insurance perspective. The optimal contract combines some fixed pay (insurance) with some performance component (incentives), accepting some inefficiency on each dimension to reduce inefficiency on the other."
 
-- question: "A firm is deeply insolvent — its debt exceeds the value of its assets. The shareholders (equity holders) are considering a high-risk project that has a 20% chance of a $200M payoff and an 80% chance of losing an additional $50M. The project has a negative expected value. Why might shareholders take it anyway?"
+- question: "A firm is deeply insolvent — its debt exceeds the value of its assets. The shareholders (equity holders) are considering a high-risk project that has a 20% chance of a $200M payoff and an 80% chance of losing an additional $60M. The project has a negative expected value. Why might shareholders take it anyway?"
   type: multiple-choice
   options:
     - "Shareholders are irrational and do not correctly calculate expected values"
@@ -40,14 +48,14 @@ Moral hazard arises when an agent's hidden actions (effort, risk-taking) are uno
     - "Regulators require insolvent firms to pursue high-risk strategies to attempt recovery"
     - "The project's high variance reduces the firm's risk as a whole through diversification"
   answer: 1
-  explanation: "This is the 'gambling for resurrection' moral hazard problem in debt contracts. When the firm is already insolvent, equity value is zero in the bad state regardless of whether the firm loses another $50M or $0 — creditors absorb that loss. But in the 20% success scenario, equity captures the gain. Shareholders face a payoff structure like a call option: heads they win, tails creditors lose. This asymmetry gives them incentive to take negative-expected-value gambles that transfer wealth from creditors to equity. This is why debt covenants restrict high-risk activities and why creditors demand collateral: to reduce this moral hazard."
+  explanation: "This is the 'gambling for resurrection' moral hazard problem in debt contracts. When the firm is already insolvent, equity value is zero in the bad state regardless of whether the firm loses another $60M or $0 — creditors absorb that loss. But in the 20% success scenario, equity captures the gain. Shareholders face a payoff structure like a call option: heads they win, tails creditors lose. This asymmetry gives them incentive to take negative-expected-value gambles that transfer wealth from creditors to equity. This is why debt covenants restrict high-risk activities and why creditors demand collateral: to reduce this moral hazard."
 
 - question: "When effort is fully observable (first-best contracting), the optimal contract for a risk-averse agent pays a fixed wage in exchange for a specified effort level, providing both efficient effort and perfect insurance."
   type: true-false
   answer: true
   explanation: "True. Under full information, the principal can write a forcing contract: 'If you exert effort e*, I pay you W; if you exert anything less, you get your outside option.' The agent is indifferent between exerting e* at wage W and their outside option, so they comply. Because the wage is fixed, the agent bears no income risk — all output variability falls on the principal, who is better positioned to absorb it (risk-neutral or diversified). The first-best achieves both incentive efficiency (correct effort level) and risk efficiency (optimal insurance) simultaneously. Moral hazard only arises when effort is hidden and this forcing contract is unavailable."
 
-- question: "The optimal contract under moral hazard provides the agent with full insurance against most income risk."
+- question: "The optimal contract under moral hazard provides the agent with full insurance against all income risk."
   type: true-false
   answer: false
   explanation: "False. Full insurance (a fixed wage) eliminates all income risk for the agent but also eliminates all effort incentives — the agent receives the same pay regardless of outcome and therefore has no reason to work hard. The optimal second-best contract deliberately imposes some income risk on the agent by making pay partially dependent on output. This is less efficient than full insurance from a pure risk-sharing perspective, but it recovers some incentive to exert effort. The optimal contract accepts some welfare loss from risk imposition to gain the benefit of higher effort, trading off the two sources of inefficiency to minimize total loss."

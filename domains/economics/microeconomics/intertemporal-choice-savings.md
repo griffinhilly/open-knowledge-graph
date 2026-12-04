@@ -21,7 +21,16 @@ status: validated
 # Intertemporal Choice and Consumption-Savings Decisions
 
 ## Core Idea
-Households optimize consumption across periods: maximizing lifetime utility subject to a lifetime budget constraint. The marginal rate of intertemporal substitution (consumption tradeoff between periods) equals the real interest rate in optimum. Higher interest rates induce substitution (save more now) but also income effects (savers are better off). The Euler equation links current and future marginal utility: MU_t = β(1+r) MU_{t+1}. Life-cycle consumption depends on lifetime income, not current income.
+Households optimize consumption across periods: maximizing lifetime utility subject to a lifetime budget constraint. The marginal rate of intertemporal substitution (consumption tradeoff between periods) equals one plus the real interest rate (1 + r) in optimum. Higher interest rates induce substitution (save more now) but also income effects (savers are better off). The Euler equation links current and future marginal utility: MU_t = β(1+r) MU_{t+1}. Life-cycle consumption depends on lifetime income, not current income.
+
+## How It's Best Learned
+Draw the two-period budget line with numbers. With Y₁ = 50, Y₂ = 55 and r = 10%, lifetime wealth is 50 + 55/1.1 = 100, so the household can consume 100 now or 110 later. Pick an optimum on the line, then raise r and pivot the line through the endowment point (50, 55). Trace the substitution and income effects for a household that saves and for one that borrows.
+
+## Common Misconceptions
+- A higher interest rate makes people save more. (For a saver, the income effect of a higher rate pushes toward more consumption now, so the net effect on saving is ambiguous.)
+- A higher interest rate helps every household. (It makes savers better off but borrowers worse off, so the direction of the income effect depends on which side of the market the household is on.)
+- Consumption should track each period's income. (The model predicts consumption follows lifetime wealth, so borrowing when young and drawing down savings when old can both be optimal.)
+- A one-time bonus and a permanent raise of the same size this year should change consumption by the same amount. (The permanent raise adds far more to lifetime wealth, so the model predicts a much larger consumption response to it.)
 
 ## Questions
 
@@ -34,7 +43,7 @@ Households optimize consumption across periods: maximizing lifetime utility subj
     - "Consumption is unaffected — only permanent income changes consumption"
     - "Consumption should fall, because rational households always save windfalls"
   answer: 1
-  explanation: "A one-time bonus is a small, temporary income shock relative to lifetime wealth. Rational households smooth consumption across their lifetimes, so they distribute the windfall over all remaining periods. If a worker has 40 years of remaining life, the bonus raises lifetime wealth by roughly 1/40th per year — a small fraction of the total bonus. This is the permanent income insight: temporary shocks have small consumption effects; permanent shocks (like a permanent raise) shift consumption by the full present-value increment."
+  explanation: "A one-time bonus is a small, temporary income shock relative to lifetime wealth. Rational households smooth consumption across their lifetimes, so they distribute the windfall over all remaining periods. If a worker has 40 years of remaining life, the bonus raises each year's consumption by roughly 1/40th of the bonus — a small fraction of the total bonus. This is the permanent income insight: temporary shocks have small consumption effects; permanent shocks (like a permanent raise) shift consumption by the full present-value increment."
 
 - question: "Interest rates rise from 3% to 6%. A household that was previously saving 15% of income is now deciding how much to save. The net effect on their savings is:"
   type: multiple-choice
@@ -59,7 +68,7 @@ Households optimize consumption across periods: maximizing lifetime utility subj
 - question: "What is the key difference between a temporary and a permanent income shock in the intertemporal framework, and why does it matter for consumption behavior?"
   type: short-answer
   answer: "A temporary shock (like a one-time bonus) adds a small amount to lifetime wealth — spread over all remaining periods, it justifies only a tiny increase in current consumption. A permanent shock (like a permanent raise) shifts every future period's income, adding much more to lifetime wealth and justifying a proportionally larger immediate increase in consumption. The distinction matters because it predicts that consumers will be relatively unresponsive to transitory fluctuations (unemployment benefits, tax rebates) but highly responsive to permanent changes in earning capacity."
-  explanation: "This is one of the most empirically powerful predictions of the intertemporal framework. It underlies debates about fiscal stimulus: if consumers treat a one-time tax rebate as temporary, consumption effects will be small. Evidence from stimulus checks and tax refunds broadly supports this — households save much of a windfall rather than spending it fully — consistent with consumption-smoothing over lifetime wealth."
+  explanation: "This is one of the most empirically powerful predictions of the intertemporal framework. It underlies debates about fiscal stimulus: if consumers treat a one-time tax rebate as temporary, consumption effects will be small. Evidence from stimulus checks and tax refunds is mixed: in surveys many households say they mostly saved a rebate or paid down debt, but studies of US tax rebates find more short-run spending than pure consumption smoothing predicts."
 ```
 
 ## Explainer

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 In a reversible isothermal expansion of an ideal gas, temperature (and internal energy) remain constant, so Q = W = nRT ln(V_f/V_i) = nRT ln(P_i/P_f). The gas does maximum work for a given pressure drop. This process is reversible because the system remains infinitesimally close to equilibrium.
 
+## How It's Best Learned
+Compare three ways to expand 1 mol of ideal gas at 300 K from 10 L to 20 L, shading each work area on a P-V diagram: reversibly (RT ln 2 ≈ 1729 J), in one step against a constant external pressure equal to the final pressure (RT/2 ≈ 1247 J), and freely into a vacuum (0 J). Since ΔU = 0 every time, Q equals W in each case.
+
+## Common Misconceptions
+- Isothermal means no heat flows. (Heat must flow in to keep T constant while the gas does work. The process with Q = 0 is adiabatic.)
+- The heat absorbed raises the gas's internal energy. (For an ideal gas at constant T, ΔU = 0, and all the absorbed heat leaves as work.)
+- W = nRT ln(V_f/V_i) applies to any isothermal expansion. (It holds for the reversible path. Faster expansions against a lower external pressure do less work between the same states.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ In a reversible isothermal expansion of an ideal gas, temperature (and internal 
   answer: false
   explanation: "For an ideal gas, internal energy depends only on temperature. If the process is isothermal (constant T), then ΔU = 0 — internal energy does not change, regardless of how much heat flows in. The absorbed heat Q is entirely converted to work W (by Q = W from the first law with ΔU = 0). This surprises students who expect that adding heat must raise energy, but that is only true if temperature rises. Here the gas absorbs heat and immediately does an equal amount of work, keeping T (and U) constant."
 
-- question: "A reversible isothermal expansion produces the maximum possible work for any expansion between the same two equilibrium states."
+- question: "A reversible isothermal expansion produces the maximum possible work for any isothermal expansion between the same two equilibrium states."
   type: true-false
   answer: true
   explanation: "The reversible path is the theoretical maximum work output for an expansion. Any irreversibility (finite pressure differences, friction, unresisted expansion) reduces the work extracted below nRT ln(V_f/V_i). In the extreme of free expansion into vacuum, W = 0 for the same change in volume. The reversible path achieves the maximum by maintaining the system at every instant in equilibrium with the largest possible opposing force, extracting work at every step rather than letting any pressure differential go to waste as thermal dissipation."

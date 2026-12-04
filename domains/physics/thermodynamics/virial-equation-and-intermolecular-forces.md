@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The virial equation (PV = nRT(1 + B/V + C/V² + ...)) corrects for deviations from ideal behavior. The virial coefficients (B, C, ...) depend on temperature and account for intermolecular forces. For modest pressures and densities, the B term dominates; it becomes more important as pressure increases.
 
+## How It's Best Learned
+Work with the series truncated after B, Z ≈ 1 + B/V_m, using sample values: B = −100 cm³/mol at V_m = 2000 cm³/mol gives Z ≈ 0.95, a 5% shortfall from ideal. Halve V_m and the correction doubles to 10%. Then sketch B against temperature, negative at low T and rising through zero at the Boyle temperature, and label which force dominates in each region.
+
+## Common Misconceptions
+- Virial coefficients are fixed constants for each gas. (They depend on temperature; B changes sign at the Boyle temperature.)
+- At the Boyle temperature a gas is ideal at every pressure. (Only B vanishes there. C and higher terms still matter at high density, so the ideal law holds to first order at low and moderate pressure.)
+- A negative B means the molecules repel each other. (Negative B means attraction dominates and Z < 1 at moderate pressure. Repulsion gives positive B.)
+
 ## Questions
 
 ```yaml

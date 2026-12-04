@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 In monopolistic competition, many firms sell differentiated products and face downward-sloping demand curves, giving each firm some pricing power. In the long run, free entry erodes above-normal profits, and equilibrium occurs where the demand curve is tangent to the average cost curve (price equals average cost, economic profit is zero). Unlike perfect competition, firms produce different products and charge different prices. Equilibrium involves excess capacity: firms produce below minimum ATC, reflecting the cost of product differentiation.
 
+## How It's Best Learned
+Draw one firm's downward-sloping demand curve with its MR, MC and ATC curves. Start with demand above ATC and mark the profit rectangle, then shift demand left and make it flatter, step by step, until it just touches ATC. At that tangency, check three things on the graph: P = ATC, MR = MC at the same quantity, and output to the left of minimum ATC. Then compare with a competitive firm's flat demand line.
+
+## Common Misconceptions
+- Zero economic profit means the firm charges a price equal to marginal cost. (At the tangency P = ATC, but P is above MC because the firm still faces a downward-sloping demand curve.)
+- Excess capacity comes from barriers to entry, as in monopoly. (Entry is free here; excess capacity follows from a downward-sloping demand curve touching ATC to the left of its minimum.)
+- Because each firm has some pricing power, it can keep earning profit in the long run. (Pricing power does not stop entry, and new varieties pull customers away until profit falls to zero.)
+- Excess capacity proves that monopolistic competition is wasteful. (The higher average cost pays for product variety that consumers value, so the welfare verdict depends on how much that variety is worth.)
+
 ## Questions
 
 ```yaml

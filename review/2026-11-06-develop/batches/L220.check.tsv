@@ -1,0 +1,87 @@
+domains/economics/microeconomics/adverse-selection-equilibrium.md	how	4	0	ok	uniform $0-$10,000 seller values, buyers value 1.5x: $10,000 -> offer $7,500 -> offer $5,625, falling toward zero; recomputed
+domains/economics/microeconomics/adverse-selection-equilibrium.md	mis	6	0	ok
+domains/economics/microeconomics/asset-valuation-and-returns.md	how	5	0	ok	$1,050/1.04 = $1,009.6 and /1.08 = $972.2; 20%/0% in opposite equally likely states gives 10% in both for a 50/50 mix
+domains/economics/microeconomics/asset-valuation-and-returns.md	mis	8	0	ok	bullet 3 "without lowering expected return" follows the file's own Core Idea framing
+domains/economics/microeconomics/competitive-industry-long-run.md	how	3	0	ok
+domains/economics/microeconomics/competitive-industry-long-run.md	mis	8	0	ok	new sections placed correctly after Core Idea; the file's Explainer sits before Questions (pre-existing order, see old:format line)
+domains/economics/microeconomics/cost-minimization-input-demand.md	how	6	0	ok	MRTS = K/L = 4 gives L = 5, K = 20, cost 40; c = 2y sqrt(wr) = 40; dc/dw = y sqrt(r/w) = 5 = L*
+domains/economics/microeconomics/cost-minimization-input-demand.md	mis	8	0	ok
+domains/economics/microeconomics/demand-system-integrability.md	how	4	0	ok	S12 = S21 = a(1-a)m/(p1 p2); S11 = -a(1-a)m/p1^2 < 0; with two goods Sp = 0 and p'S = 0 force S12 = S21
+domains/economics/microeconomics/demand-system-integrability.md	mis	6	0	ok
+domains/economics/microeconomics/duality-consumer-preferences.md	how	5	0	ok	V = m/(2 sqrt(px py)), e = 2u sqrt(px py); de/dpx = u sqrt(py/px) returns m/(2px) at u = V
+domains/economics/microeconomics/duality-consumer-preferences.md	mis	6	0	ok
+domains/economics/microeconomics/effects-income-substitution-price-change.md	how	4	0	ok
+domains/economics/microeconomics/effects-income-substitution-price-change.md	mis	8	0	ok
+domains/economics/microeconomics/elasticity-income-superior-inferior-goods.md	how	3	0	ok	-10% / +10% = -1 checked
+domains/economics/microeconomics/elasticity-income-superior-inferior-goods.md	mis	8	0	ok	bullet 3 (income vs price elasticity mix-up) is a weak but plausible novice belief
+domains/economics/microeconomics/equilibrium-monopolistic-competition-tangency.md	how	4	0	ok
+domains/economics/microeconomics/equilibrium-monopolistic-competition-tangency.md	mis	8	0	ok
+domains/economics/microeconomics/exchange-economy-efficiency.md	how	4	0	ok
+domains/economics/microeconomics/exchange-economy-efficiency.md	mis	8	0	ok
+domains/economics/microeconomics/factor-demand-input-cost.md	how	2	0	ok
+domains/economics/microeconomics/factor-demand-input-cost.md	mis	8	0	ok	bullet 4 (labor demanded for its own sake) is weak but plausible
+domains/economics/microeconomics/firm-output-decision-competitive.md	how	3	0	ok
+domains/economics/microeconomics/firm-output-decision-competitive.md	mis	8	0	ok
+domains/economics/microeconomics/fixed-variable-costs-short-run.md	mis	8	0	ok
+domains/economics/microeconomics/general-equilibrium-existence-microeconomics.md	how	4	0	ok	z1 > 0 near p1 = 0 and z1 < 0 near p1 = 1 under monotone preferences and Walras' law; IVT crossing
+domains/economics/microeconomics/general-equilibrium-existence-microeconomics.md	mis	8	0	ok
+domains/economics/microeconomics/human-capital-and-earnings.md	how	2	0	ok	PV cost about $74k-$78k; 30-year gain $111k-$117k; 10-year gain $56k-$59k at 5%, either timing convention
+domains/economics/microeconomics/human-capital-and-earnings.md	mis	8	0	ok
+domains/economics/microeconomics/input-substitution-elasticity.md	how	4	0	ok	share 1.1/(1.1 + 2.2) = 1/3; 1.1/(1.1 + 2.04) = 0.350
+domains/economics/microeconomics/input-substitution-elasticity.md	mis	8	0	ok
+domains/economics/microeconomics/intertemporal-choice-savings.md	how	3	0	ok	50 + 55/1.1 = 100 now or 110 later
+domains/economics/microeconomics/intertemporal-choice-savings.md	mis	8	0	ok	bullet 2 "borrowers worse off" holds for a borrower who stays a borrower (standard textbook framing)
+domains/economics/microeconomics/isoquant-factor-substitution.md	how	4	0	ok	all four bundles give Q = 10; MRTS = K/L = 100, 4, 1, 0.25
+domains/economics/microeconomics/isoquant-factor-substitution.md	mis	8	0	ok
+domains/economics/microeconomics/labor-supply-household-decisions.md	how	3	0	ok
+domains/economics/microeconomics/labor-supply-household-decisions.md	mis	8	0	ok
+domains/economics/microeconomics/long-run-cost-structure.md	how	3	0	ok
+domains/economics/microeconomics/long-run-cost-structure.md	mis	6	0	ok
+domains/economics/microeconomics/long-run-equilibrium-zero-profit.md	how	3	0	ok	50,000/1,000 = 50 and 60,000/1,000 = 60 bakeries (constant-cost case)
+domains/economics/microeconomics/long-run-equilibrium-zero-profit.md	mis	8	0	ok
+domains/economics/microeconomics/marginal-rate-substitution-indifference.md	how	3	0	ok	MRS = y/x = 6, 1.5, 0.67 on xy = 24
+domains/economics/microeconomics/marginal-rate-substitution-indifference.md	mis	8	0	ok
+domains/economics/microeconomics/marginal-rate-technical-substitution.md	mis	8	0	ok
+domains/economics/microeconomics/marginal-revenue-product-factor.md	how	4	0	ok	MRP 150/120/90/60/30 vs $70 wage: 3 workers; at $10 price: 2; MP +50%: 4
+domains/economics/microeconomics/marginal-revenue-product-factor.md	mis	8	0	ok
+domains/economics/microeconomics/market-clearing-equilibrium-price.md	how	4	0	ok	P = 20, Q = 60; surplus 20 at $25, shortage 20 at $15
+domains/economics/microeconomics/market-clearing-equilibrium-price.md	mis	6	0	ok
+domains/economics/microeconomics/monopoly-output-and-pricing.md	how	6	0	ok	Q = 40, P = 60; competitive Q = 80; DWL 800; Lerner 2/3 = 1/1.5
+domains/economics/microeconomics/monopoly-output-and-pricing.md	mis	6	0	ok	bullet 3 belief wording ("push price up into the inelastic part") is loose, but the correction is right
+domains/economics/microeconomics/moral-hazard-contracting.md	how	3	0	ok	(0.8 - 0.4)b >= 10 gives b >= $25
+domains/economics/microeconomics/moral-hazard-contracting.md	mis	6	0	ok
+domains/economics/microeconomics/price-consumption-curve-demand-derivation.md	mis	6	0	ok	Cobb-Douglas y = (1-a)m/py, independent of px, checked
+domains/economics/microeconomics/price-regulation-natural-monopoly.md	how	5	0	ok	P = MC: Q = 500, loss $1,000; P = AC: Q^2 - 500Q + 10,000 = 0 gives Q = 479.1, P = 12.09; MR = MC: Q = 250, P = 35
+domains/economics/microeconomics/price-regulation-natural-monopoly.md	mis	8	0	ok
+domains/economics/microeconomics/production-technology-and-isoquants.md	how	4	0	ok	(4,2) is the corner of min(L, 2K); MRTS 0.5 for L + 2K and K/L = 0.5 for Cobb-Douglas
+domains/economics/microeconomics/production-technology-and-isoquants.md	mis	6	0	ok
+domains/economics/microeconomics/adverse-selection-equilibrium.md	old:ex	1	1	fixed	writer flag: screening menu designed by "an informed party (an insurer, employer, or lender)"; the screener is the uninformed side. Changed to "uninformed party"
+domains/economics/microeconomics/asset-valuation-and-returns.md	old:q:4:explanation	1	1	fixed	writer flag: threshold "less than var(X)·var(Y)" should be the product of standard deviations (next sentence uses cov = σₓσᵧ). Changed to σₓσᵧ
+domains/economics/microeconomics/cost-minimization-input-demand.md	old:core	1	1	fixed	writer flag: "its properties (homogeneity, concavity) derive from technology"; homogeneity of degree one and concavity in input prices follow from cost minimization for any technology. Rewrote the clause
+domains/economics/microeconomics/general-equilibrium-existence-microeconomics.md	old:core	1	1	fixed	writer flag: "market-clearing at some price vector" listed as a requirement for existence is the conclusion; replaced with prices normalized to a compact set (unit simplex), as the Explainer lists
+domains/economics/microeconomics/intertemporal-choice-savings.md	old:core	1	1	fixed	writer flag: intertemporal MRS "equals the real interest rate"; it equals 1 + r, as the Explainer says. Changed
+domains/economics/microeconomics/intertemporal-choice-savings.md	old:q:4:explanation	1	1	fixed	writer flag: "Evidence from stimulus checks and tax refunds broadly supports this". Surveys (Shapiro-Slemrod) find most households report saving or paying down debt, but Johnson-Parker-Souleles (2001 rebates) and Parker et al. (2008 payments) find sizable short-run spending. Replaced with a mixed-evidence sentence
+domains/economics/microeconomics/intertemporal-choice-savings.md	old:q:0:explanation	1	1	fixed	not flagged: "the bonus raises lifetime wealth by roughly 1/40th per year"; it raises lifetime wealth by the full bonus and each year's consumption by about 1/40 of it. Changed. Left as loose: "permanent shocks shift consumption by the full present-value increment"
+domains/economics/microeconomics/isoquant-factor-substitution.md	old:q:3	1	1	fixed	writer flag: softened wording "constant at most point" garbled; restored "at every point" (answer false unchanged)
+domains/economics/microeconomics/isoquant-factor-substitution.md	old:q:4:answer	1	1	fixed	writer flag: "concave-to-origin curvature" contradicts the convex shape the same answer describes. Changed to convex
+domains/economics/microeconomics/isoquant-factor-substitution.md	old:q:4:explanation	1	1	fixed	partly writer flag: "if marginal products don't diminish, you get straight-line isoquants" is false (Q = LK has non-diminishing MPs and convex isoquants); changed to "if the MRTS never changes". Left the textbook line "convexity is a consequence of diminishing marginal products" (simplification, low priority)
+domains/economics/microeconomics/long-run-cost-structure.md	old:q:3	1	1	fixed	writer flag: garbled "most its inputs" -> "all its inputs"; answer false unchanged
+domains/economics/microeconomics/long-run-cost-structure.md	old:core	1	0	noted	writer flag: LAC falls "when increasing returns ... allow spreading fixed costs". Spreading setup or indivisible costs is a standard source of scale economies (the Explainer lists it); not certain it is wrong. Left
+domains/economics/microeconomics/long-run-equilibrium-zero-profit.md	old:ex	1	1	fixed	writer flag: "three equalities" for P = min LRATC = min SRATC = SRMC = LRMC; the chain has four. Changed
+domains/economics/microeconomics/long-run-equilibrium-zero-profit.md	old:q:3:explanation	1	1	fixed	writer flag: "five equalities" (twice); changed to four
+domains/economics/microeconomics/marginal-rate-technical-substitution.md	old:q:3	1	1	fixed	writer flag: softened statement "typically use positive quantities of most available input" is mostly true, so the false key no longer matched. Restored "always ... every available input", which the corner-solution explanation targets
+domains/economics/microeconomics/marginal-revenue-product-factor.md	old:q:1	2	1	fixed	writer flag: "each worker generates exactly $80 in MRP" plus "no worker is worth their cost" implies firing everyone (option D's action) while the key is "reduce". Premise now "the 20th worker"; explanation now about workers near the margin. Answer unchanged
+domains/economics/microeconomics/marginal-revenue-product-factor.md	old:q:3	1	1	fixed	writer flag: garbled "generated by most workers" -> "by its workers"; answer false unchanged
+domains/economics/microeconomics/marginal-revenue-product-factor.md	old:q:3:explanation	1	1	fixed	writer flag: "would systematically under-hire" is reversed; the total-revenue rule keeps hiring workers with MRP below the wage until inframarginal surplus is used up, so it over-hires. Rewrote that sentence
+domains/economics/microeconomics/marginal-revenue-product-factor.md	old:ex	1	1	fixed	writer flag: product-market monopolist "pays lower wages than a competitive industry producing the same output level"; in a competitive labor market it takes the wage as given (lower wages come from monopsony), and "same output level" contradicts lower labor demand. Changed to "hires less labor at any given wage than a competitive industry would"
+domains/economics/microeconomics/exchange-economy-efficiency.md	old:q:3	1	1	fixed	writer flag: "hardly anyone can be made better off" misstates the Pareto definition; changed to "no one"; answer false unchanged
+domains/economics/microeconomics/elasticity-income-superior-inferior-goods.md	old:q:2	1	1	fixed	writer flag: garbled "when they can seldom afford" -> "when they cannot afford"; answer false unchanged
+domains/economics/microeconomics/elasticity-income-superior-inferior-goods.md	old:q:3:explanation	1	0	noted	writer flag: Engel curves "bend backward" for inferior goods is right with income on the vertical axis (the usual drawing), though the Explainer frames spending as a function of income. Minor; left
+domains/economics/microeconomics/moral-hazard-contracting.md	old:q:1	1	1	fixed	writer flag: 0.2 x $200M - 0.8 x $50M = 0, not negative. Changed the loss to $60M (EV = -$8M) in the question and the explanation
+domains/economics/microeconomics/moral-hazard-contracting.md	old:core	1	1	fixed	writer flag: "no insurance removes the principal's control" does not match the risk-vs-incentives tradeoff in the Explainer. Changed to "no insurance loads all the risk onto the agent"
+domains/economics/microeconomics/moral-hazard-contracting.md	old:q:3	1	1	fixed	writer flag: garbled "against most income risk" -> "all income risk"; answer false unchanged
+domains/economics/microeconomics/monopoly-output-and-pricing.md	old:core	1	1	fixed	writer flag: "earns economic profit in long run" overstated; possible behind barriers but not guaranteed. Changed to "can earn"
+domains/economics/microeconomics/price-consumption-curve-demand-derivation.md	old:q:1	2	2	fixed	writer flag: keyed option said Leontief demand is perfectly inelastic. With x = y, x = m/(px + py), which falls as px rises; elasticity -px/(px + py), inelastic but not perfectly. Rewrote option B (still the key) and the explanation
+domains/economics/microeconomics/price-consumption-curve-demand-derivation.md	old:ex	1	1	fixed	writer flag: ready substitution described as "indifference curves with high curvature"; it goes with little curvature. Changed
+domains/economics/microeconomics/price-regulation-natural-monopoly.md	old:core	1	1	fixed	writer flag: "cap-and-trade prices" is emissions trading; changed to "price caps"
+domains/economics/microeconomics/competitive-industry-long-run.md	old:format	0	0	noted	Explainer sits before Questions (pre-existing); not reordered

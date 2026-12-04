@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Fourier's law states that the heat flow rate through a material is proportional to the temperature gradient and the cross-sectional area, inversely proportional to thickness: Q̇ = −kA(dT/dx). The constant k (thermal conductivity) is a material property indicating how readily heat diffuses through it.
 
+## How It's Best Learned
+Treat a layered wall as resistors in series. For 1 m² of 0.10 m brick (take k = 0.7 W/(m·K)) plus 0.05 m of foam (k = 0.04 W/(m·K)), R_th = 0.14 + 1.25 ≈ 1.39 K/W, so a 20 K difference drives about 14 W. Then find the temperature drop across each layer: nearly 18 K of the 20 K falls across the foam.
+
+## Common Misconceptions
+- A metal railing feels colder than a wooden bench because it is at a lower temperature. (Left in the same place, both reach the same temperature. The metal's much higher k draws heat from your hand faster.)
+- Heat flows from the object with more thermal energy to the one with less. (Heat flows down the temperature gradient, from higher to lower temperature, whatever each object's total energy.)
+- The minus sign in Fourier's law is only a bookkeeping convention. (It states the physics: heat flows toward lower temperature.)
+- Each extra centimeter of insulation cuts the heat loss by the same amount. (Q̇ = ΔT/R_th and R_th grows in proportion to thickness, so each added layer saves less than the one before.)
+
 ## Questions
 
 ```yaml

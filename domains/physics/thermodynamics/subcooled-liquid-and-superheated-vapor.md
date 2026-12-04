@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Subcooled liquid is a liquid below its saturation temperature at a given pressure; it is compressed slightly from the saturated state. Superheated vapor is a vapor above its saturation temperature; it is further from the two-phase boundary. Both regions contain single-phase substances with unique properties that depend on temperature and pressure.
 
+## How It's Best Learned
+Drill one fixed procedure with a steam table: look up T_sat at the given pressure, compare it with the actual temperature, then choose the table. Run it on water at 250°C and three pressures: 10 MPa (T_sat ≈ 311°C, compressed liquid), 1 MPa (T_sat ≈ 180°C, superheated vapor) and about 3.97 MPa (saturated, so quality is needed).
+
+## Common Misconceptions
+- Water above 100°C must be steam. (100°C is the saturation temperature only at 1 atm. At 10 MPa, water stays liquid up to about 311°C.)
+- Superheated steam is a mix of vapor and hot droplets. (Superheated vapor is a single phase above T_sat. A vapor-droplet mixture lies inside the two-phase region.)
+- Compressed-liquid properties should be read from the saturated table at the same pressure. (Use saturated-liquid values at the same temperature; liquids are nearly incompressible, so pressure changes them little.)
+- Temperature alone tells you whether a substance is liquid or vapor. (You need the pressure too, since the state depends on how T compares with T_sat(P).)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 An asset's value equals the discounted present value of expected future cash flows: V = Σ [CF_t / (1+r)^t]. The discount rate r reflects time preference and risk. Assets yielding higher returns than safer alternatives must offer a risk premium. Portfolio equilibrium requires equal expected returns adjusted for risk across assets. Capital investment (firms choosing projects) uses NPV rule: invest if net present value > 0. Risk diversification reduces portfolio variance without reducing expected return.
 
+## How It's Best Learned
+Value one project at two discount rates. $1,050 received in a year is worth about $1,010 today at 4% but about $972 at 8%, so a $1,000 cost gives a positive NPV at the first rate and a negative one at the second. Then take two assets that return 20% or 0% in opposite, equally likely states. Each averages 10%, and a half-and-half portfolio earns 10% in both states.
+
+## Common Misconceptions
+- A project that earns a positive return is worth doing. (The benchmark is the return on comparable-risk alternatives, so a 5% return loses value when similar investments pay 8%.)
+- Every kind of risk earns investors a premium. (Firm-specific risk can be diversified away, so in equilibrium it earns no premium; the premium compensates for systematic, market-wide risk.)
+- Diversification works by picking safer assets. (It works by combining assets that do not move together perfectly, which lowers portfolio variance without lowering expected return.)
+- A higher expected return means the risky asset will pay more than a safe bond. (The risk premium raises the average return, but in any given period the risky asset can still do worse than the safe one.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ An asset's value equals the discounted present value of expected future cash flo
 - question: "Why does diversification reduce portfolio risk without reducing expected portfolio return? What is the mathematical and intuitive reason?"
   type: short-answer
   answer: "Expected portfolio return is the weighted average of individual expected returns — combining assets doesn't change this. Portfolio variance, however, depends not just on individual variances but on covariances between assets. When assets are imperfectly correlated (covariance < product of standard deviations), the variance of their combination is less than the weighted average of their individual variances. Intuitively: when one asset has a bad year, another may have a good year, and these offsetting movements reduce the portfolio's overall swings without affecting the average outcome."
-  explanation: "The formula var(aX + bY) = a²var(X) + b²var(Y) + 2ab·cov(X,Y) shows that if cov(X,Y) is negative or even less than var(X)·var(Y), the portfolio variance is below the weighted average variance. Perfect correlation (cov = σₓσᵧ) would mean no benefit from diversification; negative correlation provides the maximum benefit. This is why mixing a domestic stock fund with an international or bond fund reduces volatility — not because expected returns change, but because correlations are less than 1."
+  explanation: "The formula var(aX + bY) = a²var(X) + b²var(Y) + 2ab·cov(X,Y) shows that if cov(X,Y) is negative or even less than σₓσᵧ, the portfolio variance is below the weighted average variance. Perfect correlation (cov = σₓσᵧ) would mean no benefit from diversification; negative correlation provides the maximum benefit. This is why mixing a domestic stock fund with an international or bond fund reduces volatility — not because expected returns change, but because correlations are less than 1."
 ```
 
 ## Explainer

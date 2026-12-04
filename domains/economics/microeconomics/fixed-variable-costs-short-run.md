@@ -24,6 +24,12 @@ In the short run, some inputs (capital, premises) are fixed, while others (labor
 ## How It's Best Learned
 Examine a firm's budget: rent is fixed, wages and materials are variable. See how total cost = fixed cost (unchanged) + variable cost (rising with output).
 
+## Common Misconceptions
+- Fixed costs are costs that never change. (They do not vary with output in the short run; rent can still rise next year, and in the long run every cost becomes variable.)
+- Labor is a variable cost and equipment is a fixed cost by nature. (It depends on commitments and the time frame: a manager on a long contract is a fixed cost, while equipment rented by the day is a variable one.)
+- Average fixed cost stays the same as output rises. (Total fixed cost stays the same, so average fixed cost falls as output rises because that total is spread over more units.)
+- Fixed costs belong in the decision to keep producing this month. (They are owed either way, so the short-run shutdown decision compares revenue with variable cost alone.)
+
 ## Questions
 
 ```yaml

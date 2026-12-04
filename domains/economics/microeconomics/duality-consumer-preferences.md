@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The primal problem (maximize utility subject to budget) and dual problem (minimize expenditure to achieve a utility level) yield equivalent information about consumer behavior. The expenditure function e(p,u) is the minimum cost to achieve utility u at prices p, and it contains the same information as the utility function but expressed differently. This duality allows economists to work with whichever function is more convenient.
 
+## How It's Best Learned
+Solve both problems for u = x^0.5·y^0.5. The primal gives x = m/(2pₓ) and indirect utility V = m/(2√(pₓp_y)). The dual gives e(p, u) = 2u√(pₓp_y). Check that solving V = u for m returns e, then differentiate e with respect to pₓ and substitute u = V to get back x = m/(2pₓ).
+
+## Common Misconceptions
+- Hicksian and Marshallian demand predict different purchases at the same prices. (When ū is the utility the consumer reaches with income m, the two give the same bundle; they differ in what they hold fixed when prices change.)
+- The expenditure function is the consumer's budget. (It is the minimum spending needed to reach utility ū at prices p, so it depends on prices and a utility level, not on a given income.)
+- Shephard's lemma gives Marshallian demand. (Differentiating the expenditure function with respect to a price gives Hicksian demand; Roy's identity, applied to the indirect utility function, gives Marshallian demand.)
+
 ## Questions
 
 ```yaml

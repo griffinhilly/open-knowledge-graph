@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Joule-Thomson coefficient μ_JT = (∂T/∂P)_H describes temperature change during throttling (isenthalpic) expansion. For ideal gases, μ_JT = 0; real gases deviate. Gases cool (μ_JT > 0) if attractive forces dominate, or heat (μ_JT < 0) if repulsive forces dominate. This is the principle behind refrigeration cycles.
 
+## How It's Best Learned
+Derive H₁ = H₂ yourself with the two-piston picture: one piston pushes a fixed parcel of gas through the plug at P₁ while a second piston retreats at P₂, and the net work P₁V₁ − P₂V₂ equals the change in U. Then read lines of constant H on a T-P chart, mark where their slope changes sign, and relate that inversion curve to the T_inv values for nitrogen and hydrogen.
+
+## Common Misconceptions
+- Every gas cools when it expands through a valve. (A gas cools only where μ_JT > 0, below its inversion temperature. Hydrogen and helium warm when throttled from room temperature.)
+- An ideal gas cools on throttling because it does work as it expands. (For an ideal gas H depends only on T, so an isenthalpic expansion leaves T unchanged. Real-gas cooling comes from intermolecular forces.)
+- Throttling is a reversible, isentropic expansion. (Throttling is irreversible and raises the entropy even though H stays fixed. An isentropic expansion that does work, as in a turbine, cools a gas more for the same pressure drop.)
+- Isenthalpic means the internal energy stays constant. (H = U + PV is what stays fixed. For a real gas PV changes during throttling, so U generally changes too.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ The Joule-Thomson coefficient μ_JT = (∂T/∂P)_H describes temperature change
   answer: 1
   explanation: "For an ideal gas, internal energy U depends only on temperature (no intermolecular interactions), and PV = nRT also depends only on T. Therefore H = U + PV depends only on T. Throttling conserves H. If H is conserved and H depends only on T, then T cannot change — μ_JT = 0 exactly. Real gases deviate because intermolecular interactions make U depend on molecular separation (volume), so expansion changes the balance of kinetic and potential energy."
 
-- question: "Throttling typically cools a gas, which is why it is used in refrigeration."
+- question: "Throttling cools any gas, whatever its starting temperature."
   type: true-false
   answer: false
   explanation: "Throttling only cools gases that are below their inversion temperature, where attractive intermolecular forces dominate. Above the inversion temperature, throttling heats the gas. This is why gases with low inversion temperatures — like hydrogen (T_inv ≈ 205 K) and helium (T_inv ≈ 40 K) — must be pre-cooled below their inversion temperatures before throttling can be used to liquefy them. Nitrogen (T_inv ≈ 620 K) can be throttled at room temperature to produce cooling."
@@ -69,4 +78,4 @@ The **throttling process** is analyzed by energy balance, not by assuming a spec
 
 For an **ideal gas**, internal energy depends only on temperature, and PV = nRT, so H = U + PV depends only on T. If H is conserved and H depends only on T, temperature cannot change: μ_JT = 0 for ideal gases. Real gases deviate because intermolecular interactions make U depend on volume (intermolecular separation) as well as temperature. When gas expands, molecules move apart — doing work against their mutual **attractive forces** (negative potential energy becomes less negative), converting kinetic energy to potential energy, lowering temperature. If **repulsive forces** dominate (high temperature, high density), expansion lets molecules move apart *more freely*, reducing the repulsive contribution to potential energy, releasing kinetic energy, and *raising* temperature. The crossover between these regimes is the **inversion temperature** T_inv, where μ_JT changes sign. Below T_inv, throttling cools; above it, throttling heats.
 
-The practical implications are large. Nitrogen has T_inv ≈ 620 K, well above room temperature, so throttling a nitrogen cylinder at room conditions produces useful cooling — the basis of the **Linde process** for industrial air liquefaction. Hydrogen (T_inv ≈ 205 K) and helium (T_inv ≈ 40 K) must be pre-cooled below their inversion temperatures before throttling will cool them further; this is why liquid nitrogen is used as a pre-cooler stage before liquefying hydrogen, and liquid hydrogen before helium. Refrigerators and air conditioners use the same principle in reverse: a refrigerant gas is compressed, cooled by rejecting heat at high pressure, then throttled through an expansion valve to drop to low temperature, where it absorbs heat from the refrigerated space before returning to the compressor. The choice of refrigerant is partly driven by where its inversion temperature and μ_JT values fall relative to the operating temperature range.
+The practical implications are large. Nitrogen has T_inv ≈ 620 K, well above room temperature, so throttling a nitrogen cylinder at room conditions produces useful cooling — the basis of the **Linde process** for industrial air liquefaction. Hydrogen (T_inv ≈ 205 K) and helium (T_inv ≈ 40 K) must be pre-cooled below their inversion temperatures before throttling will cool them further; this is why liquid nitrogen is used as a pre-cooler stage before liquefying hydrogen, and liquid hydrogen before helium. Refrigerators and air conditioners also use a throttling valve: refrigerant vapor is compressed, condensed to liquid by rejecting heat at high pressure, then throttled through an expansion valve, where part of the liquid flashes to vapor and the mixture drops to low temperature. It then absorbs heat from the refrigerated space before returning to the compressor.

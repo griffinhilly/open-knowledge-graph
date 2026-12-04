@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The canonical commutation relation [x̂,p̂] = iℏ states that position and momentum operators do not commute. This non-commutativity reflects the fundamental structure of quantum mechanics and directly implies that position and momentum cannot be simultaneously diagonalized (measured with arbitrary precision).
 
+## How It's Best Learned
+Check [x̂, p̂] = iℏ on a test function such as ψ = e^(−x²): apply x̂p̂ and p̂x̂ separately, use the product rule, and subtract. Then feed the result into the general inequality ΔAΔB ≥ |⟨[A,B]⟩|/2 to get ΔxΔp ≥ ℏ/2. Contrast with x̂ and ŷ, which commute and carry no such limit.
+
+## Common Misconceptions
+- The uncertainty principle means measuring devices disturb the particle too much. (It limits the spreads of position and momentum in any quantum state, however gentle the measurement.)
+- Because the commutator contains i, position or momentum must have imaginary eigenvalues. (Both operators are Hermitian with real eigenvalues; the commutator of two Hermitian operators is anti-Hermitian, which is why it carries a factor of i.)
+- Every pair of quantum operators fails to commute. (Many pairs commute, such as x̂ and ŷ, or x̂ and p̂_y; [q̂ᵢ, p̂ⱼ] = iℏδᵢⱼ is nonzero for a coordinate and its own conjugate momentum.)
+
 ## Questions
 
 ```yaml
@@ -59,6 +67,7 @@ The canonical commutation relation [x̂,p̂] = iℏ states that position and mom
 - question: "Explain why the canonical commutation relation [x̂, p̂] = iℏ is considered the defining postulate that distinguishes quantum mechanics from classical mechanics, and what would follow if the commutator were zero instead."
   type: short-answer
   answer: "In classical mechanics, position and momentum are ordinary numbers (not operators), and their product always commutes: xp = px. The canonical commutation relation [x̂,p̂] = iℏ ≠ 0 is the precise mathematical statement that position and momentum are incompatible observables in quantum theory — their operators do not share eigenstates, so no quantum state can have simultaneously definite values for both. If [x̂,p̂] = 0, the uncertainty principle ΔxΔp ≥ ℏ/2 would collapse to ΔxΔp ≥ 0 — trivially satisfied — and position and momentum could be simultaneously sharp. Wavefunctions would be unnecessary; particles could have definite trajectories; and the theory would reduce to classical mechanics. The nonzero commutator is what forces the probabilistic structure of quantum mechanics and the wave-particle duality it entails."
+  explanation: "Two Hermitian operators share a complete set of eigenstates exactly when they commute, so a nonzero commutator rules out states that are sharp in both x and p. The Robertson inequality ΔAΔB ≥ |⟨[A,B]⟩|/2 turns [x̂,p̂] = iℏ into ΔxΔp ≥ ℏ/2; a zero commutator would make the bound zero and remove that limit. The relation replaces the classical Poisson bracket {q,p} = 1, which is why it is taken as the defining step from classical to quantum mechanics."
 ```
 
 ## Explainer

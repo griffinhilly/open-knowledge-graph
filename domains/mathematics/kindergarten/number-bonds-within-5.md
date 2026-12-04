@@ -28,6 +28,12 @@ Children discover all the ways to partition a number (e.g., 5 = 2+3 = 4+1, etc.)
 ## How It's Best Learned
 Use five-frames or objects. Show 5 objects split into different groups (2 and 3, 4 and 1, etc.). Draw or record the combinations with drawings.
 
+## Common Misconceptions
+- The two parts of 5 should be the same size. (Parts can be different sizes, such as 4 and 1. Five objects cannot be split into two equal groups without cutting one.)
+- Zero cannot be a part. (0 and 5 is a number bond: all five objects go on one side and none on the other.)
+- There is one right way to split 5. (Five can be split as 1 and 4, 2 and 3, or 0 and 5, plus the same pairs swapped.)
+- Splitting 5 into two groups changes how many there are. (Moving objects into groups does not add or remove any, so the two parts still make 5 together.)
+
 ## Questions
 
 ```yaml

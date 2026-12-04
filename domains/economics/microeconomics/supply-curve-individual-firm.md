@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A supply curve shows the relationship between the price of a good and the quantity a firm is willing to produce and sell, holding input prices and technology constant. Supply curves typically slope upward: higher prices make production more profitable, incentivizing greater output. Supply reflects firms' production and pricing decisions.
 
+## How It's Best Learned
+Build a supply schedule from a marginal cost table. Give a bakery marginal costs of $1, $1.50, $2, $3 and $4.50 for its first through fifth batch of loaves, then ask how many batches it makes at prices of $1.50, $2.50 and $4 (two, three and four). Plot price against quantity and compare it with the MC column. Then raise every MC by $0.50 and redraw.
+
+## Common Misconceptions
+- A higher price for the good shifts the supply curve to the right. (A change in the good's own price moves the firm along its supply curve; shifts come from input prices, technology and other non-price factors.)
+- Higher input costs move the firm up along its supply curve. (Higher input costs raise marginal cost at every output, which shifts the whole supply curve to the left.)
+- Supply slopes upward because firms want bigger margins at higher prices. (The slope comes from rising marginal cost: at a higher price, units that cost more to make become worth producing.)
+
 ## Questions
 
 ```yaml

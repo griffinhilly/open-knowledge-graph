@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Enthalpy (H = U + PV) combines internal energy with flow work. It is the appropriate state function for processes at constant pressure, where the heat absorbed equals the enthalpy change: Q_p = ΔH. Enthalpy is particularly useful in engineering for open systems like compressors and turbines.
 
+## How It's Best Learned
+Work one case with every term written out. Heat 1 mol of monatomic ideal gas by 10 K at constant pressure: ΔU = (3/2)RΔT ≈ 125 J, the gas pushes back its surroundings with PΔV = RΔT ≈ 83 J, and Q_p = ΔH ≈ 208 J. Then write the steady-flow balance for an insulated turbine, w = h_in − h_out, and identify the flow work contained in each h.
+
+## Common Misconceptions
+- Enthalpy is the heat stored in a system. (H = U + PV is a state function, while heat is energy in transit. ΔH equals the heat absorbed in a constant-pressure process with no work besides PV work.)
+- Enthalpy is useful only when pressure stays constant. (In turbines, compressors and nozzles the pressure changes, yet the steady-flow energy balance is written with h because h includes flow work.)
+- The PV term is energy stored inside the substance. (PV is the flow work needed to push the substance into place against the surrounding pressure.)
+- A salt that makes water cold as it dissolves has released heat. (The cooling shows the process absorbs energy, so ΔH_dissolution > 0 and the process is endothermic.)
+
 ## Questions
 
 ```yaml
@@ -28,11 +37,11 @@ Enthalpy (H = U + PV) combines internal energy with flow work. It is the appropr
   type: multiple-choice
   options:
     - "The bomb calorimeter is more accurate; both should be reported as ΔH_combustion"
-    - "The open flame value (890 kJ/mol) is ΔH — it includes the PΔV expansion work done against the atmosphere, while the bomb calorimeter measures ΔU at constant volume"
+    - "The open flame value (890 kJ/mol) is ΔH — it includes the PΔV work exchanged with the atmosphere as the gas volume changes, while the bomb calorimeter measures ΔU at constant volume"
     - "The bomb calorimeter measures ΔH; the open flame value is distorted by convective heat loss to the surroundings"
     - "The values measure the same quantity — the difference is experimental error from the two setups"
   answer: 1
-  explanation: "At constant pressure (open flame), Q_p = ΔH — the heat released includes both the change in internal energy and the expansion work done against the atmosphere (PΔV). At constant volume (bomb calorimeter), no expansion work occurs and Q_v = ΔU. Since combustion produces gas, volume increases, and PΔV > 0, so |ΔH| > |ΔU|. ΔH_combustion refers to the constant-pressure measurement, which is what 'heat of combustion' means in standard thermochemistry tables."
+  explanation: "At constant pressure (open flame), Q_p = ΔH — the heat released includes both the change in internal energy and the PΔV work exchanged with the atmosphere. At constant volume (bomb calorimeter), no expansion work occurs and Q_v = ΔU. In CH₄ + 2O₂ → CO₂ + 2H₂O(l), 3 moles of gas become 1, so the volume shrinks and PΔV < 0: the atmosphere does work on the system, which leaves as extra heat. ΔH = ΔU + PΔV is therefore more negative than ΔU, so |ΔH| > |ΔU|. ΔH_combustion refers to the constant-pressure measurement, which is what 'heat of combustion' means in standard thermochemistry tables."
 
 - question: "An engineer writing a steady-state energy balance for a steam turbine should use which energy quantity for the steam entering and leaving, and why?"
   type: multiple-choice

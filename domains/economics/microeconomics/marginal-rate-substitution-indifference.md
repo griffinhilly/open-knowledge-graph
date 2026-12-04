@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The marginal rate of substitution (MRS) measures the rate at which a consumer is willing to trade one good for another while maintaining the same level of utility. Graphically, it equals the slope of the indifference curve. Consumers with strong preferences for one good over another have high MRS values along their indifference curves, while the MRS typically decreases as consumers have more of one good (diminishing marginal rate of substitution).
 
+## How It's Best Learned
+Use u = x·y and the indifference curve xy = 24. At (2, 12), (4, 6) and (6, 4), compute MRS = MU_x/MU_y = y/x, which gives 6, 1.5 and about 0.67, and compare each with the slope between nearby points on the curve. Then find the point on this curve where the MRS equals a price ratio of 1.5.
+
+## Common Misconceptions
+- The MRS is the slope of the budget line. (The MRS is the slope of the indifference curve; the budget line's slope is the price ratio, and the two match at an interior optimum.)
+- A consumer's MRS is one fixed number. (It changes along the indifference curve; with diminishing MRS it falls as the consumer holds more X and less Y.)
+- Convex indifference curves are a drawing convention. (Convexity expresses diminishing MRS: the more X a consumer has, the less Y they will give up for another unit of X.)
+- Since utility is ordinal, the MRS has no real meaning. (MRS = MU_X/MU_Y is unchanged by any increasing transformation of the utility function, so it describes a real willingness to trade.)
+
 ## Questions
 
 ```yaml

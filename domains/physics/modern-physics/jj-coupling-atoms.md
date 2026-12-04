@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 In light atoms, LS coupling (Russell-Saunders) couples individual orbital and spin angular momenta to form total L and S, then couple to J. Heavy atoms show jj coupling where spin-orbit interaction dominates, coupling each electron's ℓ and s to jᵢ before summing over electrons. The crossover between schemes reflects changing relative strengths of Coulomb repulsion and spin-orbit coupling.
 
+## How It's Best Learned
+Take a two-electron np n′s configuration and build its states both ways. In LS coupling, combine to ¹P₁ and ³P₀, ³P₁, ³P₂; in jj coupling, give the p electron j = 1/2 or 3/2 and couple it to the s electron's j = 1/2. Check that both lists contain the same J values, then compare how each scheme groups the levels.
+
+## Common Misconceptions
+- LS and jj coupling predict different numbers of states for the same configuration. (Both give the same set of J values; they differ in how the levels group and how far apart they lie.)
+- In heavy atoms L and S are still good labels, just less convenient. (When spin-orbit coupling dominates, L and S are not conserved, so LS term symbols do not describe the states well.)
+- Every atom fits pure LS or pure jj coupling. (Many atoms, especially of intermediate Z, show intermediate coupling, where neither scheme fits cleanly.)
+
 ## Questions
 
 ```yaml

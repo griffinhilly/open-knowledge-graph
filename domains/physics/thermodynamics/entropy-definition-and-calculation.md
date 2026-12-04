@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 For a reversible process, entropy change is defined as dS = dQ_rev / T. For an ideal gas expanding isothermally, ΔS = nR ln(V_f/V_i). Entropy is a state function—it depends only on the current state, not the path. This definition provides a rigorous connection between heat, temperature, and microscopic disorder.
 
+## How It's Best Learned
+For each problem, sketch the actual process, then build a reversible path between the same two states and integrate dQ_rev/T along it. Start with heating 1 kg of water from 293 K to 353 K: dQ_rev = mc dT, so ΔS = mc ln(T₂/T₁) ≈ 4186 J/K × ln(353/293) ≈ 780 J/K. Then treat free expansion with an isothermal path, which gives nR ln(V_f/V_i).
+
+## Common Misconceptions
+- If no heat flows, entropy cannot change. (In free expansion Q = 0, yet ΔS = nR ln(V_f/V_i) > 0. The heat that counts is the heat along a reversible path.)
+- ΔS = Q/T works with the actual heat of any process. (That holds along a reversible path. For an irreversible process, the actual heat divided by the reservoir temperature gives less than ΔS, as the Clausius inequality states.)
+- The system's entropy change depends on whether the path was reversible. (Entropy is a state function, so the system's ΔS is the same for any path between the same states. The surroundings' entropy change is what differs.)
+- Celsius temperatures can go into dQ/T or ln(T₂/T₁). (Both need absolute temperatures.)
+
 ## Questions
 
 ```yaml

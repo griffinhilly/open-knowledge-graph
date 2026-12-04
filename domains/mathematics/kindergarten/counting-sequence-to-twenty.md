@@ -21,10 +21,16 @@ status: validated
 # Counting Sequence: One to Twenty
 
 ## Core Idea
-Counting to twenty extends children's range and introduces them to the teen numbers, which are the first instance of two-digit numbers. This is typically challenging because the names don't follow a consistent pattern.
+Counting to twenty extends children's range and introduces them to the teen numbers, the first two-digit numbers after ten. This is typically challenging because the names don't follow a consistent pattern.
 
 ## How It's Best Learned
 Use a number line visible in the classroom. Point to each number as you count. Use song and rhythm to help remember the sequence. Practice the teen numbers (11-19) with extra emphasis.
+
+## Common Misconceptions
+- After nineteen comes "tenteen." (After nineteen comes twenty, which starts a new pattern: twenty, twenty-one, twenty-two.)
+- Eleven and twelve should be "oneteen" and "twoteen," like the other teen numbers. (Eleven and twelve have their own names that do not follow the "-teen" pattern, so they have to be memorized.)
+- Thirteen is "threeteen" and fifteen is "fiveteen." (Thirteen and fifteen change the sound of three and five, so they are easy to say wrong or skip.)
+- Being able to say the numbers to twenty means I can count twenty objects. (Saying the words in order is one skill. Matching each word to exactly one object is another, and counting objects needs both.)
 
 ## Questions
 

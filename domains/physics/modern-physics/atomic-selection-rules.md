@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Not all transitions are equally probable; selection rules constrain allowed transitions. For electric dipole radiation: Δℓ = ±1 and Δmℓ = 0, ±1. These arise from conservation of angular momentum and the tensor properties of the dipole operator. Forbidden transitions can occur via weaker mechanisms (magnetic dipole, quadrupole), producing forbidden lines in spectra.
 
+## How It's Best Learned
+Draw hydrogen's n = 1 to 3 levels in separate columns for s, p and d, then draw every downward arrow that changes l by ±1. Note the missing arrows, such as 2s → 1s and 3d → 1s. Then give each state the parity (−1)^l and check that every allowed arrow connects states of opposite parity.
+
+## Common Misconceptions
+- A forbidden transition can never occur. (It cannot occur by electric dipole radiation, but magnetic dipole, electric quadrupole or two-photon processes can still drive it, much more slowly.)
+- Δℓ = ±1 means the principal quantum number must also change by one. (The rule restricts ℓ; n can change by any amount, so 4p → 1s is allowed.)
+- Forbidden lines cannot appear in real spectra. (In very low-density gas such as nebulae, atoms in metastable states radiate before collisions de-excite them, and forbidden lines can be among the brightest.)
+
 ## Questions
 
 ```yaml

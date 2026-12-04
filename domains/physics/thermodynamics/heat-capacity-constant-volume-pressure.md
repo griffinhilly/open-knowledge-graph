@@ -19,7 +19,16 @@ status: validated
 # Heat Capacity at Constant Volume and Pressure
 
 ## Core Idea
-Heat capacity is the amount of heat required to raise temperature by one unit. At constant volume (Cv), all heat goes into internal energy: Q_v = nCvΔT. At constant pressure (Cp), heat also does flow work: Q_p = nCpΔT. These are different for the same substance and relate through the gas constant.
+Heat capacity is the amount of heat required to raise temperature by one unit. At constant volume (Cv), all heat goes into internal energy: Q_v = nCvΔT. At constant pressure (Cp), heat also does expansion work: Q_p = nCpΔT. These are different for the same substance and relate through the gas constant.
+
+## How It's Best Learned
+Picture two cylinders side by side, one with a locked piston and one with a free piston at constant pressure, each holding 1 mol of N₂ near room temperature. Raise both by 10 K: Q_V = (5/2)R(10 K) ≈ 208 J and Q_P = (7/2)R(10 K) ≈ 291 J. Then show that the 83 J gap equals the work PΔV = RΔT done pushing the free piston.
+
+## Common Misconceptions
+- At constant pressure, the extra heat raises the gas's internal energy more. (For an ideal gas, ΔU = nC_VΔT is the same in both cases. The extra heat leaves as expansion work.)
+- The difference between C_P and C_V matters as much for solids as for gases. (Solids expand very little when heated, so their C_P and C_V are close. For an ideal gas they differ by R per mole.)
+- γ = C_P/C_V is the same for all gases. (It is 5/3 for monatomic gases, 7/5 for diatomic gases near room temperature, and smaller when more modes are active.)
+- Q = nC_PΔT gives the heat for any process. (It applies at constant pressure. Constant volume uses C_V, and other paths need the first law directly.)
 
 ## Questions
 

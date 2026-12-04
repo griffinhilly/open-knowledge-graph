@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 A production function exhibits constant returns to scale if f(tK, tL) = t·f(K, L) for any t > 0 (doubling inputs doubles output), increasing returns if the multiplier exceeds t, and decreasing returns if less than t. Returns to scale affect long-run costs: constant returns yield flat long-run average cost, increasing returns yield declining, and decreasing returns yield rising long-run average cost.
 
+## How It's Best Learned
+Test scale by direct substitution. For Q = K^0.3·L^0.3, Q = K^0.5·L^0.5 and Q = K^0.6·L^0.6, double both inputs and compute the output multiplier: 2^0.6 ≈ 1.52, 2^1 = 2 and 2^1.2 ≈ 2.30. Then, in the constant-returns case, hold K fixed and add labor alone to see diminishing marginal returns inside constant returns to scale.
+
+## Common Misconceptions
+- Diminishing marginal returns to labor imply decreasing returns to scale. (Diminishing returns hold one input fixed, while returns to scale change all inputs together; K^0.5·L^0.5 has diminishing returns to each input and constant returns to scale.)
+- Increasing returns to scale mean each input's marginal product rises. (A function can have increasing returns to scale while each marginal product still diminishes, as K^0.6·L^0.6 does.)
+- Constant returns to scale mean average cost is flat in every situation. (Constant returns give a flat long-run average cost when input prices are fixed; short-run average cost can still be U-shaped because some inputs are fixed.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ A production function exhibits constant returns to scale if f(tK, tL) = t·f(K, 
 
 - question: "What is the difference between diminishing marginal returns to an input and decreasing returns to scale? Why does this distinction matter for understanding long-run costs?"
   type: short-answer
-  answer: "Diminishing marginal returns applies when only one input increases while others are held constant — it describes movement along a single isoquant's slope getting flatter. Decreasing returns to scale applies when all inputs increase proportionally — it describes how far apart isoquants are. A firm can have both diminishing marginal returns (a short-run concept) and constant returns to scale (a long-run concept) simultaneously. The distinction matters for costs because decreasing returns to scale implies rising long-run average cost (each unit becomes more expensive as the scale of all inputs grows), while diminishing marginal returns explains rising short-run marginal cost (as you add labor to a fixed factory). Misidentifying one as the other leads to incorrect predictions about whether large firms have cost advantages over small ones."
+  answer: "Diminishing marginal returns applies when only one input increases while others are held constant — each added unit of that input raises output by less than the one before. Decreasing returns to scale applies when all inputs increase proportionally — it describes how far apart isoquants are. A firm can have both diminishing marginal returns (a short-run concept) and constant returns to scale (a long-run concept) simultaneously. The distinction matters for costs because decreasing returns to scale implies rising long-run average cost (each unit becomes more expensive as the scale of all inputs grows), while diminishing marginal returns explains rising short-run marginal cost (as you add labor to a fixed factory). Misidentifying one as the other leads to incorrect predictions about whether large firms have cost advantages over small ones."
   explanation: "The long-run vs. short-run framing is key: short-run analysis holds some inputs fixed and observes diminishing returns to the variable input. Long-run analysis varies all inputs proportionally. Returns to scale is inherently a long-run concept about the technology, while diminishing marginal returns describes short-run constraints."
 ```
 

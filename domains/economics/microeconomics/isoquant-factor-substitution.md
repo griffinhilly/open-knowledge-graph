@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 An isoquant is a curve showing all combinations of inputs that produce the same level of output. The marginal rate of technical substitution (MRTS) is the rate at which one input can substitute for another while keeping output constant, equal to the ratio of marginal products (MRTS = MP_L / MP_K). Isoquants that are far apart from the origin represent higher output levels, while the shape of isoquants reflects the degree of input substitutability.
 
+## How It's Best Learned
+Take Q = L^0.5·K^0.5 and draw the Q = 10 isoquant through (L, K) = (1, 100), (5, 20), (10, 10) and (20, 5). Compute MRTS = K/L at each point (100, 4, 1 and 0.25) and watch it fall as labor replaces capital. Then draw a straight-line isoquant and an L-shaped isoquant through (10, 10) and compare how each one bends.
+
+## Common Misconceptions
+- Isoquant levels are as arbitrary as utility levels. (Output is measurable, so the Q = 100 isoquant means a specific quantity, while utility levels are ordinal.)
+- Straight-line isoquants describe fixed-proportion (Leontief) technology. (Straight lines mean perfect substitutes with a constant MRTS; Leontief technology gives right-angle isoquants.)
+- Isoquants farther from the origin show inputs that substitute more easily. (Distance from the origin shows higher output; substitutability shows up in the shape of each isoquant.)
+- The MRTS tells you how much output rises when you add a worker. (MRTS = MP_L/MP_K is the amount of capital one extra unit of labor can replace with output held fixed.)
+
 ## Questions
 
 ```yaml
@@ -55,15 +64,15 @@ An isoquant is a curve showing all combinations of inputs that produce the same 
   answer: true
   explanation: "Moving along an isoquant from upper-left (lots of capital, little labor) to lower-right (lots of labor, little capital), the MRTS decreases. This is because diminishing marginal product applies to both inputs: as you add more labor, each additional worker contributes less to output (MP_L falls); as you remove capital, each remaining unit becomes more scarce and more productive (MP_K rises). Since MRTS = MP_L/MP_K, both forces push MRTS downward. The result is an isoquant that gets flatter as you move right — a convex curve bowing toward the origin."
 
-- question: "If the MRTS is constant at most point along an isoquant, this indicates the technology uses fixed input proportions — a Leontief production function."
+- question: "If the MRTS is constant at every point along an isoquant, this indicates the technology uses fixed input proportions — a Leontief production function."
   type: true-false
   answer: false
   explanation: "Constant MRTS indicates perfect substitutes, not fixed proportions. A constant MRTS produces straight-line isoquants: the substitution rate between inputs never changes. Leontief (fixed-proportion) technology is the opposite extreme, producing right-angle isoquants: the MRTS is zero along horizontal segments (adding labor does nothing) and undefined/infinite along vertical segments (adding capital does nothing). These are two distinct extreme cases. Leontief isoquants have a kink, not a constant slope."
 
 - question: "What does it mean for an isoquant to bow inward (be convex to the origin), and why does this shape arise naturally from diminishing marginal products of both inputs?"
   type: short-answer
-  answer: "A convex isoquant means the MRTS diminishes as you substitute more labor for capital along the curve. Geometrically, the isoquant gets flatter as you move right (more labor, less capital). This shape arises because diminishing marginal product acts on both inputs simultaneously. As you add more labor along the isoquant, each additional worker produces less (diminishing MP_L), so you get progressively less output from each unit of additional labor. At the same time, as capital becomes scarcer, each remaining unit of capital is more productive (rising MP_K due to scarcity). Since MRTS = MP_L/MP_K, falling MP_L and rising MP_K both drive MRTS downward as you move down the isoquant — producing the characteristic concave-to-origin curvature."
-  explanation: "The convexity of isoquants is not an assumption arbitrarily imposed — it is a consequence of diminishing marginal products. This is why economists use it to characterize 'normal' production technologies. At the extremes, if marginal products don't diminish, you get straight-line isoquants (perfect substitutes). If adding one input without the other does literally nothing, you get right-angle isoquants (perfect complements). The convex isoquant sits between: substitution is possible, but at an increasingly costly rate."
+  answer: "A convex isoquant means the MRTS diminishes as you substitute more labor for capital along the curve. Geometrically, the isoquant gets flatter as you move right (more labor, less capital). This shape arises because diminishing marginal product acts on both inputs simultaneously. As you add more labor along the isoquant, each additional worker produces less (diminishing MP_L), so you get progressively less output from each unit of additional labor. At the same time, as capital becomes scarcer, each remaining unit of capital is more productive (rising MP_K due to scarcity). Since MRTS = MP_L/MP_K, falling MP_L and rising MP_K both drive MRTS downward as you move down the isoquant — producing the characteristic convex-to-origin curvature."
+  explanation: "The convexity of isoquants is not an assumption arbitrarily imposed — it is a consequence of diminishing marginal products. This is why economists use it to characterize 'normal' production technologies. At the extremes, if the MRTS never changes, you get straight-line isoquants (perfect substitutes). If adding one input without the other does literally nothing, you get right-angle isoquants (perfect complements). The convex isoquant sits between: substitution is possible, but at an increasingly costly rate."
 ```
 
 ## Explainer

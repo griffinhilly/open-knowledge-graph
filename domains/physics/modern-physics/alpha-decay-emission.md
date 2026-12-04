@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In alpha decay, a nucleus emits an alpha particle (⁴₂He nucleus), transforming into a lighter nucleus. Alpha particles are highly stable due to strong binding energy, making alpha emission favorable for heavy nuclei. The process occurs via quantum tunneling through the Coulomb barrier; the alpha particle's existence inside the nucleus is unstable due to electrostatic repulsion.
 
+## How It's Best Learned
+Sketch the alpha particle's potential energy against distance from the center of the nucleus: a well inside, a Coulomb peak at the surface, and a 1/r fall-off outside. Draw a horizontal line at the decay energy Q and shade the forbidden region between the surface and the outer turning point. Redraw it for U-238 (Q ≈ 4.3 MeV) and Po-212 (Q ≈ 9 MeV) to see how a larger Q thins the barrier.
+
+## Common Misconceptions
+- The alpha particle escapes by gaining enough energy to climb over the Coulomb barrier. (Its energy stays well below the barrier top; it leaves by tunneling through the classically forbidden region.)
+- If Q is positive, a heavy nucleus should emit its alpha particle right away. (A positive Q makes the decay allowed, but tunneling through the barrier can be extremely unlikely, so U-238 has a half-life of about 4.5 billion years.)
+- A small change in decay energy should cause a small change in half-life. (The tunneling probability depends exponentially on the barrier integral, so Q-values of about 4 to 9 MeV span half-lives from billions of years to fractions of a microsecond.)
+
 ## Questions
 
 ```yaml

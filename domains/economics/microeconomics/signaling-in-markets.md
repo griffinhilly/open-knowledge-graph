@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 When informed parties (high-quality sellers, productive workers) can take costly actions observable to uninformed parties (buyers, employers), they can signal their type by choosing separating actions that low-type parties don't mimic. Equilibrium requires the separating action to be incentive-compatible: beneficial for high-types, expensive for low-types. Education signals worker productivity; warranties signal product quality. Excessive signaling (relative to information value) is socially wasteful.
 
+## How It's Best Learned
+Work a two-type Spence model. Over a career, high-ability workers produce $100,000 and low-ability workers $50,000, and each year of schooling costs high types $10,000 and low types $20,000. If employers pay $100,000 to anyone with at least y years, high types signal when y ≤ 5 and low types stay out when y ≥ 2.5. Any y in that range separates, and anything above 2.5 years is extra waste.
+
+## Common Misconceptions
+- A degree can signal ability only if it makes people more productive. (In Spence's model a signal works when it is cheaper for high-ability people to obtain, even if it adds nothing to productivity.)
+- Any costly action signals quality. (The cost has to differ by type; an action that costs everyone the same would be copied by low types and would not separate them.)
+- Signaling fixes asymmetric information at no cost. (The resources spent on signals are used up, so a separating equilibrium leaves society worse off than if ability were directly observable.)
+- In a pooling equilibrium, everyone is paid as a high type. (Employers who cannot tell types apart pay the average productivity of the pool.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ When informed parties (high-quality sellers, productive workers) can take costly
   answer: true
   explanation: "This is the core of Spence's model. If education is pure signaling with no productivity effect, the separating equilibrium still holds if the cost differential is right. The signal is privately valuable (it earns a wage premium) but socially wasteful (it consumes resources without creating the underlying productivity gap it reveals). The market produces a credible signal, but the resources spent are a deadweight cost from a social perspective — sorting happens, but through waste rather than value creation."
 
-- question: "In a pooling equilibrium where most workers get college degrees, employers cannot distinguish high-ability from low-ability workers, so most workers earn the high-ability wage."
+- question: "In a pooling equilibrium where all workers get college degrees, employers cannot distinguish high-ability from low-ability workers, so all workers earn the high-ability wage."
   type: true-false
   answer: false
   explanation: "In a pooling equilibrium, the signal conveys no information — employers observe that everyone holds a degree but cannot infer type from it. Rational employers will offer a wage equal to the expected productivity of the average worker in the population, not the high-ability wage. High-ability workers are actually worse off than in a separating equilibrium (they earn an average wage rather than a high-type wage), which is one reason high types may have an incentive to deviate to a more costly signal that low types cannot afford."

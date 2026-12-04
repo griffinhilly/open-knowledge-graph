@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The correspondence principle states that quantum mechanics must reduce to classical mechanics in the limit of large quantum numbers or large action (ℏ → 0). Expectation values of quantum operators should reproduce classical equations of motion; energy eigenvalues should become quasi-continuous and classically behaved. This principle constrains quantum theory and shows that classical physics is an emergent large-scale limit of quantum mechanics.
 
+## How It's Best Learned
+Use E_n = −13.6 eV/n² to compute the gap between neighboring hydrogen levels at n = 2, 10 and 100, and watch it shrink roughly as 1/n³. Then plot |ψ|² for a particle in a box at n = 1, 5 and 50 beside the flat classical distribution. Finish with Ehrenfest's theorem for a narrow wavepacket in a smooth potential.
+
+## Common Misconceptions
+- Quantum mechanics stops applying above some size, where classical mechanics takes over. (Quantum mechanics applies at every scale; classical mechanics is the limit it approaches when the action is much larger than ℏ.)
+- Ehrenfest's theorem means a quantum particle follows a classical trajectory. (It describes expectation values; ⟨x⟩ tracks the classical path when the potential varies little across the wavepacket.)
+- At large n, the particle-in-a-box probability density becomes flat at every point. (|ψ|² still oscillates between zero and a maximum; its average over a small region approaches the flat classical distribution.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Households allocate time between work and leisure to maximize utility subject to a time constraint and budget constraint. Higher wages create a substitution effect (work more) and income effect (work less). Labor supply elasticity depends on which effect dominates. Reservation wage is the minimum wage inducing market work. Individual labor supply curves can bend backward at high wages (income effect dominates) while aggregate labor supply typically slopes upward.
 
+## How It's Best Learned
+Draw the budget line in leisure-consumption space. With 100 available hours and a $20 wage, it runs from 100 hours of leisure and $0 to no leisure and $2,000. Raise the wage to $30, pivot the line around the 100-hour point, and split the move into substitution and income effects. Then add $500 of nonlabor income to see why, with leisure a normal good, the reservation wage rises.
+
+## Common Misconceptions
+- A higher wage makes everyone choose to work more. (The income effect of a raise pushes toward more leisure, and for some workers at high wages it outweighs the substitution effect.)
+- The reservation wage is the wage at which a person works the most hours. (It is the lowest wage at which the person chooses to work at all.)
+- If individual labor supply curves bend backward, the market supply curve must bend backward too. (As wages rise, new workers enter once the wage passes their reservation wages, which tends to keep market supply upward sloping.)
+- Leisure means doing nothing. (In this model leisure is all time not spent in paid work, including sleep, childcare and home production.)
+
 ## Questions
 
 ```yaml

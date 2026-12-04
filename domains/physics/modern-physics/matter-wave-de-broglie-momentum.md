@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 All particles, including electrons and atoms, possess an associated wavelength λ = h/p. This de Broglie wavelength decreases as momentum increases. Matter waves are not classical mechanical waves but rather a manifestation of quantum superposition; the wavelength relates to the uncertainty in a particle's position through the uncertainty principle.
 
+## How It's Best Learned
+Compute λ = h/p for three objects: an electron at 10⁶ m/s, a neutron at 2,000 m/s and a 0.15 kg baseball at 40 m/s. Place each result on a length scale beside atomic spacings and the size of a nucleus. Then turn the photon relation p = h/λ around to see that de Broglie's formula is the same equation read the other way.
+
+## Common Misconceptions
+- A matter wave is the particle wiggling from side to side as it moves. (The wavelength belongs to the wavefunction, whose squared amplitude gives probability; the particle does not oscillate along its path.)
+- Only tiny particles have a de Broglie wavelength. (Every object with momentum has one; for everyday objects it is far too small to detect.)
+- A slower particle has a shorter wavelength. (λ = h/p, so lower momentum gives a longer wavelength.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ All particles, including electrons and atoms, possess an associated wavelength �
     - "Both equally, because the formula λ = h/p applies to all matter without distinction"
     - "Neither, because wave behavior is exclusive to photons and massless particles"
   answer: 1
-  explanation: "The de Broglie relation applies to all matter, but observable wave behavior (diffraction, interference) only occurs when λ is comparable to the scale of the physical interaction. The electron's wavelength (~0.7 nm at 10⁶ m/s) is close to atomic spacings (~0.1–0.5 nm), so electrons diffract from crystal lattices — exactly what Davisson and Germer demonstrated. The dust particle's wavelength would be enormous compared to atomic spacings in the other direction... actually, let's compute: λ = h/mv = 6.6×10⁻³⁴/(10⁻¹⁵ × 0.01) = 6.6×10⁻¹⁷ m — far smaller than an atomic nucleus. Its wave character is utterly undetectable. The formula applies universally; detectability depends on relative scale."
+  explanation: "The de Broglie relation applies to all matter, but observable wave behavior (diffraction, interference) only occurs when λ is comparable to the scale of the physical interaction. The electron's wavelength (~0.7 nm at 10⁶ m/s) is close to atomic spacings (~0.1–0.5 nm), so electrons diffract from crystal lattices — exactly what Davisson and Germer demonstrated. The dust particle's wavelength is λ = h/mv = 6.6×10⁻³⁴/(10⁻¹⁵ × 0.01) = 6.6×10⁻¹⁷ m — far smaller than an atomic nucleus. Its wave character is utterly undetectable. The formula applies universally; detectability depends on relative scale."
 
 - question: "A particle is prepared so that its momentum is known exactly (Δp = 0). The de Broglie relation assigns it a precise wavelength λ = h/p. What does this imply about the particle's position?"
   type: multiple-choice
@@ -70,6 +78,6 @@ You know from the photon concept that light carries both energy E = hf and momen
 
 The formula λ = h/p = h/mv makes an immediate, testable prediction about where wave behavior will be observable. An electron moving at a few percent of the speed of light has a de Broglie wavelength on the order of 0.1 nm — comparable to the spacing between atoms in a crystal lattice. This is in the X-ray range, and just as X-rays diffract from crystal planes, so should electrons with this wavelength. A baseball, by contrast, has a mass of 0.15 kg and a typical speed of 40 m/s, giving λ ≈ 10^(−34) m — roughly 20 orders of magnitude smaller than an atomic nucleus. Its wave character is utterly undetectable by any physical measurement. The larger the momentum, the shorter the wavelength, and the less observable the wave behavior.
 
-The phrase "matter wave" must be interpreted carefully. The de Broglie wavelength is not a sound wave or a pressure wave — it is the spatial period of the quantum **wavefunction** ψ(x). For a particle with definite momentum p, the wavefunction is a plane wave ψ ∝ e^{ipx/ℏ} oscillating with wavelength h/p spread uniformly throughout space. Since |ψ|² gives the probability density for finding the particle, a plane wave corresponds to completely indefinite position — the particle is equally likely to be anywhere. This is the uncertainty principle in action: definite momentum (Δp = 0) implies infinite positional uncertainty (Δx → ∞), and ΔxΔp ≥ ℏ/2 is satisfied with equality for a pure plane wave.
+The phrase "matter wave" must be interpreted carefully. The de Broglie wavelength is not a sound wave or a pressure wave — it is the spatial period of the quantum **wavefunction** ψ(x). For a particle with definite momentum p, the wavefunction is a plane wave ψ ∝ e^{ipx/ℏ} oscillating with wavelength h/p spread uniformly throughout space. Since |ψ|² gives the probability density for finding the particle, a plane wave corresponds to completely indefinite position — the particle is equally likely to be anywhere. This is the uncertainty principle in action: definite momentum (Δp = 0) implies infinite positional uncertainty (Δx → ∞), consistent with ΔxΔp ≥ ℏ/2. (Gaussian wavepackets, not plane waves, are the states that reach equality.)
 
 The experimental confirmation came from the Davisson-Germer experiment, where electrons scattered from a crystal lattice produced diffraction maxima at precisely the angles predicted by Bragg's law using λ = h/p. This was a decisive test: only a wave phenomenon can produce diffraction, yet the electrons were unambiguously particles arriving one at a time at the detector. Today, neutron diffraction uses the same principle to determine protein structures, and atom interferometry uses matter waves to measure gravitational acceleration and fundamental constants with extraordinary precision. The de Broglie relation λ = h/p is the entry point into the full quantum mechanical framework: it is the first clue that the language of physics at small scales is not position and velocity, but wavefunctions and probability amplitudes.

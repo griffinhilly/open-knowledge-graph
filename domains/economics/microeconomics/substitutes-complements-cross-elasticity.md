@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Goods are substitutes if an increase in the price of one raises demand for the other (coffee and tea); they are complements if an increase in price of one reduces demand for the other (hot dogs and buns). Cross-price elasticity measures this relationship quantitatively. Understanding these relationships is crucial for firms' pricing strategies and market analysis.
 
+## How It's Best Learned
+Compute cross-price elasticities from short scenarios, writing out each sign. Coffee's price up 10% and tea quantity up 8% gives +0.8; chip price down 20% and salsa quantity up 10% gives −0.5. Then sort pairs such as Coke and Pepsi, cars and gasoline, and salt and shoes by sign and size, and say what each value means for a pricing decision.
+
+## Common Misconceptions
+- Goods are complements if people buy them on the same shopping trip. (The test is how the quantity of one responds to the price of the other; a negative cross-price elasticity marks complements.)
+- The cross-price elasticity is the same in both directions. (The response of X to Y's price can differ in size from the response of Y to X's price, so ε_XY and ε_YX need not be equal.)
+- A large positive cross-price elasticity means the two goods have similar prices. (It means buyers switch readily between them when relative prices change, whatever their price levels.)
+
 ## Questions
 
 ```yaml

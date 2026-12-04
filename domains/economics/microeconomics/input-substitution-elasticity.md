@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The elasticity of substitution σ measures how easily a firm can substitute between inputs when their price ratio changes. It quantifies the percentage change in input ratio relative to percentage change in price ratio. σ = 0 means inputs are complements (no substitution), σ = 1 for Cobb-Douglas, σ = ∞ for perfect substitutes. Higher elasticity means firms have more flexibility in factor adjustment.
 
+## How It's Best Learned
+Work it with numbers. If w/r rises 10% (from 1 to 1.1) and the firm's K/L rises from 2 to 2.2, then σ = 10% ÷ 10% = 1, and labor's cost share wL/(wL + rK) stays at one third. If K/L rises only to 2.04, σ = 0.2 and labor's share climbs to about 35%. Then sketch the isoquant shape that goes with each value of σ.
+
+## Common Misconceptions
+- The elasticity of substitution is the slope of the isoquant. (The slope is the MRTS at a point; σ measures how fast the input ratio changes as the MRTS changes, which is a matter of curvature.)
+- A wage increase lowers labor's share of income. (Holding the rental rate fixed, labor's share rises when σ < 1, stays constant when σ = 1 and falls when σ > 1.)
+- σ = 0 means the firm uses no labor or no capital. (It means the inputs are used in fixed proportions, so the input ratio does not respond to prices.)
+- A higher σ means the inputs are more productive. (σ measures how easily one input replaces another, not how much output either input produces.)
+
 ## Questions
 
 ```yaml

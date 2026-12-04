@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Education and training increase worker productivity (human capital), raising earnings through higher MRPL. Individuals invest in schooling if present value of lifetime earnings gains exceeds present value of costs (tuition, forgone income). Optimal schooling depends on individual ability, parental resources, and expected returns. Wage-experience profiles show rising earnings from accumulating on-the-job capital. Signaling and screening models suggest education may partly reveal rather than create ability.
 
+## How It's Best Learned
+Set up schooling as an investment. Suppose two years of study cost $40,000 a year in tuition plus forgone wages, and then raise earnings by $8,000 a year. At a 5% discount rate, the earnings gain is worth more than the cost over a 30-year career but less over a 10-year one. Then ask how a signaling account would explain the same wage premium.
+
+## Common Misconceptions
+- The cost of college is mainly tuition. (Forgone earnings during study are often as large as tuition or larger, and human capital theory counts both.)
+- A wage premium for graduates proves that college makes people more productive. (The premium could also reflect ability that the degree reveals; how much comes from each channel is a contested empirical question.)
+- Earnings rise with experience mainly because of seniority rules. (Human capital theory explains the rising profile by skills learned on the job, with growth fastest early in a career.)
+- If education is a signal, getting a degree does not pay for the individual. (Under signaling a degree can raise a person's wage a lot; the return that may be low is the social one.)
+
 ## Questions
 
 ```yaml

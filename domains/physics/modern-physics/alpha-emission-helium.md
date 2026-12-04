@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Alpha decay (A → A−4 + ⁴He) occurs in heavy nuclei where emission of a ⁴He nucleus (alpha particle) reaches the stability curve. Alpha particles are tightly bound (high binding energy), making alpha emission energetically favorable. The Q-value α-decay = (M_parent − M_daughter − M_He)c² provides recoil kinetic energies split between daughter nucleus and alpha particle (inverse mass ratio). Alpha decay competes with beta and spontaneous fission.
 
+## How It's Best Learned
+Work one decay from a table of atomic masses: for U-238 → Th-234 + He-4, find Q from the mass difference. Then split Q between the alpha and the daughter using equal and opposite momenta; the alpha takes about 234/238 of it, roughly 98%. Compare this single sharp energy with the broad beta spectrum to see the signature of a two-body decay.
+
+## Common Misconceptions
+- Emitting four separate nucleons would release about as much energy as emitting an alpha particle. (The He-4 nucleus is bound by about 28.3 MeV, so emitting it as one unit can release energy when emitting the same nucleons one by one would require energy.)
+- The alpha particle and the daughter nucleus share the released energy equally. (They recoil with equal and opposite momenta, so kinetic energy divides in the inverse mass ratio and the light alpha carries nearly all of Q.)
+- A positive Q-value means the alpha particle can leave the nucleus classically. (The Coulomb barrier is tens of MeV high while alpha energies are about 4 to 9 MeV, so the alpha has to tunnel out.)
+
 ## Questions
 
 ```yaml

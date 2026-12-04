@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 In classical mechanics, the laws of physics appear identical in all inertial reference frames moving at constant velocity relative to each other. This Galilean invariance means that mechanical experiments give equivalent results when velocities are transformed between frames. However, electromagnetic phenomena and light propagation revealed that this classical framework is incomplete.
 
+## How It's Best Learned
+Work one scene in two frames: a ball thrown forward at 10 m/s inside a train moving at 20 m/s. Find the ball's velocity in the ground frame with u = u′ + v, then show both observers measure the same acceleration once a ball is dropped. Finally, apply the same rule to a light pulse to see why it predicts c + v.
+
+## Common Misconceptions
+- A careful enough mechanical experiment could tell whether you are truly at rest. (No mechanical experiment distinguishes rest from uniform motion; acceleration is what can be detected.)
+- Velocities are the same in every inertial frame, like accelerations. (Velocities differ by the relative velocity of the frames; accelerations agree because that relative velocity is constant.)
+- A frame that is moving cannot be inertial. (Any frame moving at constant velocity relative to an inertial frame is itself inertial; accelerating frames are the ones that need fictitious forces.)
+- Galilean relativity covers light as well as mechanics. (Maxwell's equations do not keep their form under the Galilean transformation, and light's measured speed does not follow Galilean velocity addition.)
+
 ## Questions
 
 ```yaml

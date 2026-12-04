@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Heat engine efficiency is η = W_net / Q_in. The Carnot engine, operating between two thermal reservoirs, achieves maximum efficiency: η_Carnot = 1 − T_C/T_H. No real engine can exceed this; it is an upper bound set by the second law. This shows the fundamental limit imposed by thermodynamics.
 
+## How It's Best Learned
+Check engine claims with an entropy ledger as well as the formula. A claim of 450 J of work from 1000 J of heat between 500 K and 300 K means 550 J rejected, so ΔS = −1000/500 + 550/300 ≈ −0.17 J/K, which the second law forbids. Starting from η_C = 40%, compare raising T_H by 100 K (η_C = 50%) with lowering T_C by 100 K (η_C = 60%).
+
+## Common Misconceptions
+- A frictionless, perfectly built engine could reach 100% efficiency. (Even a reversible engine is limited to 1 − T_C/T_H. Rejecting heat to the cold reservoir is required by the second law.)
+- Celsius temperatures work in the Carnot formula. (It needs kelvin. Between 300 K and 600 K the limit is 50%, but plugging in 27°C and 327°C would give a false 92%.)
+- The Carnot limit depends on the working fluid. (All reversible engines between the same two reservoirs have the same efficiency, whatever the substance.)
+- A Carnot engine is a practical design that power plants try to build. (It is an idealized limit. Its heat transfers would have to happen across vanishing temperature differences, so it would run infinitely slowly and deliver no power.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ The answer comes from the second law of thermodynamics. In any cyclic process, t
 
 Carnot's theorem states this more directly: no engine operating between two thermal reservoirs can be more efficient than a reversible engine operating between those same two reservoirs. All reversible engines operating between T_H and T_C achieve exactly η_C, regardless of their working substance or cycle details. Any irreversible engine achieves less. This is not an engineering limitation waiting to be overcome with better materials — it is a consequence of the second law of thermodynamics, as fundamental as energy conservation.
 
-The practical implications are sobering. A coal power plant operating between a flame at roughly 800 K and the environment at 300 K faces a Carnot limit of 1 − 300/800 ≈ 62.5%. Real plants achieve 35–45% due to irreversibilities. A car engine operating between combustion temperatures (~2000 K) and ambient (~300 K) has a Carnot limit near 85%, but real engines achieve 25–35%. The gap between ideal and actual efficiency is the engineer's challenge, but the ceiling itself is set by T_C / T_H — which is why industrial processes burn fuel as hot as possible and exhaust heat as cold as possible. The efficiency formula η_C = 1 − T_C / T_H also shows that η_C → 1 only when T_C → 0 (absolute zero) or T_H → ∞, neither of which is achievable in practice.
+The practical implications are sobering. A coal power plant operating between steam at roughly 800 K and the environment at 300 K faces a Carnot limit of 1 − 300/800 ≈ 62.5%. Real plants achieve 35–45% due to irreversibilities. A car engine operating between combustion temperatures (~2000 K) and ambient (~300 K) has a Carnot limit near 85%, but real engines achieve 25–35%. The gap between ideal and actual efficiency is the engineer's challenge, but the ceiling itself is set by T_C / T_H — which is why industrial processes burn fuel as hot as possible and exhaust heat as cold as possible. The efficiency formula η_C = 1 − T_C / T_H also shows that η_C → 1 only when T_C → 0 (absolute zero) or T_H → ∞, neither of which is achievable in practice.

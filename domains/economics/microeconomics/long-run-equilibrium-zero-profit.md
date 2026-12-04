@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Free entry drives competitive firms to zero economic profit in long-run equilibrium: price equals long-run average cost, leaving only normal (zero above-normal) profit. If short-run profit appears, new entrants are attracted, expanding industry supply and lowering price until profit disappears. Conversely, losses trigger exit, contracting supply and raising price. This dynamic process ensures efficient resource allocation without regulation.
 
+## How It's Best Learned
+Follow one demand shock with numbers. Each bakery's minimum average cost is $3 per loaf at 1,000 loaves a day, and market demand at $3 is 50,000 loaves, so 50 bakeries operate. Demand at $3 rises to 60,000: the price jumps in the short run, then entry continues until the price is back at $3 with 60 bakeries. Then list an owner's implicit costs to see why zero economic profit is a normal return.
+
+## Common Misconceptions
+- Zero economic profit means the owner takes home nothing. (Economic profit subtracts the owner's opportunity costs, so at zero the owner earns what their time and capital would earn elsewhere.)
+- Firms earning zero economic profit will leave for better opportunities. (Zero economic profit means the alternatives pay no more, so there is no reason to exit.)
+- After a permanent rise in demand, the price stays higher in the long run. (In a constant-cost industry, entry pushes price back to minimum average cost; it stays higher when input prices rise as the industry grows.)
+- Entry and exit happen instantly. (They take time, which is why short-run profits and losses can last for a while before the long-run equilibrium is reached.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Free entry drives competitive firms to zero economic profit in long-run equilibr
 - question: "In long-run competitive equilibrium, price equals minimum short-run average total cost but may exceed minimum long-run average total cost if the firm has economies of scale."
   type: true-false
   answer: false
-  explanation: "In long-run competitive equilibrium, five equalities hold simultaneously: P = minimum LRATC = minimum SRATC = SRMC = LRMC. The firm is at its efficient scale — the very bottom of the long-run average cost curve — and the short-run cost curve is tangent to the LRATC at that point. Price cannot exceed minimum LRATC in equilibrium: any positive economic profit would attract entry, expanding supply and driving price back down until all five equalities are restored."
+  explanation: "In long-run competitive equilibrium, four equalities hold simultaneously: P = minimum LRATC = minimum SRATC = SRMC = LRMC. The firm is at its efficient scale — the very bottom of the long-run average cost curve — and the short-run cost curve is tangent to the LRATC at that point. Price cannot exceed minimum LRATC in equilibrium: any positive economic profit would attract entry, expanding supply and driving price back down until all four equalities are restored."
 
 - question: "Explain why zero economic profit is the inevitable long-run destination of a competitive market, using the entry-exit mechanism."
   type: short-answer
@@ -66,6 +75,6 @@ Start with **economic profit**, not accounting profit. A firm earning zero econo
 
 The **entry-exit dynamic** is self-correcting. Suppose a shock to demand raises the market price above each firm's minimum average cost. Existing firms are now earning positive economic profit. Outside firms notice this and enter. As they do, industry supply expands, shifting the supply curve rightward and pushing price back down. Entry continues until the price falls back to minimum LRATC — the point where each firm earns exactly zero economic profit. The reverse happens after a negative demand shock: losses trigger exit, supply contracts, price rises, until losses are eliminated. The endpoint in both cases is the same: price = minimum LRATC.
 
-At this long-run equilibrium, three equalities hold simultaneously for each firm: **P = minimum LRATC = minimum SRATC = SRMC = LRMC**. This means the firm is producing at the bottom of its long-run average cost curve — the most efficient scale — and charging just enough to cover costs. From society's perspective, this is a remarkable outcome: without any regulator, competition forces firms to produce at the lowest possible cost per unit and charges consumers only that cost. The **long-run supply curve** in a constant-cost industry is therefore horizontal at this price — the industry can supply any quantity demanded at P = minimum LRATC, with adjustment happening through entry and exit rather than through price changes.
+At this long-run equilibrium, four equalities hold simultaneously for each firm: **P = minimum LRATC = minimum SRATC = SRMC = LRMC**. This means the firm is producing at the bottom of its long-run average cost curve — the most efficient scale — and charging just enough to cover costs. From society's perspective, this is a remarkable outcome: without any regulator, competition forces firms to produce at the lowest possible cost per unit and charges consumers only that cost. The **long-run supply curve** in a constant-cost industry is therefore horizontal at this price — the industry can supply any quantity demanded at P = minimum LRATC, with adjustment happening through entry and exit rather than through price changes.
 
 

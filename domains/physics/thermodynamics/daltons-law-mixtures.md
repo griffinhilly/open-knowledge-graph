@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Dalton's law states that the total pressure exerted by a mixture of ideal gases equals the sum of the partial pressures each gas would exert if it occupied the volume alone. This implies gases in a mixture behave independently and each obeys the ideal gas law with its own mole fraction.
 
+## How It's Best Learned
+Sketch a box holding 6 N₂ and 2 O₂ molecules. At a given temperature each molecule adds the same average share, kT/V, to the pressure whatever its mass, so the pressure splits 0.75 to 0.25, matching the mole fractions. Then work a gas-collected-over-water problem: at 25°C water's vapor pressure is about 3.2 kPa, so with 101.3 kPa total the collected gas supplies about 98.1 kPa.
+
+## Common Misconceptions
+- Heavier gas molecules contribute more of the pressure. (At a given temperature each mole of ideal gas contributes RT/V whatever its molar mass. Heavier molecules move more slowly, which offsets their larger mass.)
+- Partial pressures are split according to the mass of each gas. (They follow mole fraction: Pᵢ = xᵢP_total.)
+- Dalton's law holds for any gas mixture. (It holds for non-reacting ideal gases. At high pressure, interactions between different molecules make the partial pressures stop adding independently.)
+- Only the total pressure of the air matters for breathing and diving. (Effects such as oxygen toxicity and nitrogen narcosis depend on the partial pressure of each gas.)
+
 ## Questions
 
 ```yaml
@@ -69,6 +78,6 @@ The **partial pressure** of species i is defined as Pᵢ = nᵢRT/V — the pres
 
 Dalton's law simplifies many practical calculations. When collecting a gas over water (a common lab technique), the collected gas is saturated with water vapor. The total pressure is P_gas + P_water vapor. Knowing the saturation vapor pressure at the collection temperature (from tables), you subtract it to find the partial pressure of the collected gas, then use PV = nRT to find the moles. Similarly, in respiratory physiology, scuba diving, and industrial gas handling, tracking partial pressures is essential — oxygen toxicity and nitrogen narcosis are partial-pressure effects, independent of whether other gases are present.
 
-Dalton's law fails when the ideal gas approximation breaks down: at high pressures where molecular volumes and intermolecular attractions become significant, or when the gases react chemically. At high pressure, the molecules of different species do interact — through van der Waals forces or steric repulsion — and the partial pressures no longer add independently. Real gas equations of state (van der Waals, Peng-Robinson) introduce correction terms that capture these deviations. Dalton's law also cannot apply to gases that react, since the resulting mixture is chemically different from the components. But for ideal or nearly-ideal gases at moderate conditions, it is exact and extremely useful.
+Dalton's law fails when the ideal gas approximation breaks down: at high pressures where molecular volumes and intermolecular attractions become significant, or when the gases react chemically. At high pressure, the molecules of different species do interact — through van der Waals forces or steric repulsion — and the partial pressures no longer add independently. Real gas equations of state (van der Waals, Peng-Robinson) introduce correction terms that capture these deviations. Dalton's law also cannot apply to gases that react, since the resulting mixture is chemically different from the components. But it is exact for ideal gases, a close approximation for real gases at moderate conditions, and extremely useful.
 
 

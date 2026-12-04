@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Income elasticity of demand measures how quantity demanded responds to changes in consumer income, expressed as the percentage change in quantity divided by the percentage change in income. Normal goods have positive income elasticity (demand rises with income), while inferior goods have negative income elasticity (demand falls as income rises). This distinction explains consumption patterns across different income levels.
 
+## How It's Best Learned
+Compute the elasticity from two data points. If income rises from $40,000 to $44,000 and weekly bus trips fall from 10 to 9, the elasticity is −10% ÷ 10% = −1, so bus trips are an inferior good for this household. Then sort a list of household purchases by the sign and size of their elasticities, and sketch an Engel curve for a necessity, a luxury and an inferior good.
+
+## Common Misconceptions
+- Inferior goods are low-quality goods. (In economics, "inferior" means demand falls as income rises; it is not a quality rating.)
+- A luxury good is anything expensive. (A luxury good has an income elasticity above 1, so its quantity rises proportionally faster than income; its price level is not the test.)
+- Income elasticity is another name for price elasticity. (Price elasticity changes price with income fixed; income elasticity changes income with prices fixed, and its sign can be positive or negative.)
+- A good is either normal or inferior for everyone. (The same good can be normal at low incomes and inferior at higher incomes.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Income elasticity of demand measures how quantity demanded responds to changes i
   answer: 2
   explanation: "Income elasticity = %ΔQ / %ΔY = 20%/10% = 2.0. Any income elasticity greater than 1 classifies a good as a luxury (or superior) good: demand rises more than proportionally with income. This is a subset of normal goods (positive elasticity), with the additional condition that elasticity exceeds 1. Inferior goods have negative elasticity; perfectly inelastic goods have elasticity of zero."
 
-- question: "An 'inferior good' is inferior because consumers dislike it — they buy it mainly when they can seldom afford anything better."
+- question: "An 'inferior good' is inferior because consumers dislike it — they buy it mainly when they cannot afford anything better."
   type: true-false
   answer: false
   explanation: "'Inferior' in economics is a technical term describing the income-demand relationship, not product quality or consumer preference. Bus rides and instant noodles are genuinely useful goods that consumers choose rationally given their budget. They are classified as inferior only because rising income leads consumers to substitute toward more preferred alternatives when they can afford to. The good doesn't change — the available options do. Confusing the economic classification with a quality judgment is the most common misconception about inferior goods."

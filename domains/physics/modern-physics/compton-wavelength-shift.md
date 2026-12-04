@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When a photon scatters off a free electron, the photon loses energy and its wavelength increases (redshifts). The wavelength shift is Δλ = λ' − λ = (h/mₑc)(1 − cos θ), independent of incident wavelength and depending only on scattering angle. This effect demonstrates that photons carry momentum and act like particles in collisions, not like classical waves.
 
+## How It's Best Learned
+Work the collision yourself: write energy conservation using the relativistic energy of the recoiling electron, write momentum conservation as a vector triangle, and eliminate the electron's direction with the law of cosines to reach Δλ = (h/mₑc)(1 − cos θ). Then evaluate Δλ at 0°, 90° and 180°, and compare it with a 50 pm X-ray and a 500 nm visible photon.
+
+## Common Misconceptions
+- Shorter incident wavelengths give a larger wavelength shift. (Δλ depends on the scattering angle alone; what grows for short wavelengths is the fractional shift Δλ/λ.)
+- The scattered photon has a longer wavelength because it travels more slowly after the collision. (Photons move at c in vacuum; the scattered photon has less energy, so its frequency is lower and its wavelength longer.)
+- Compton scattering proves light is a particle and not a wave. (It shows photons carry momentum p = h/λ in collisions; the same light still diffracts and interferes, and the formula itself is written in wavelengths.)
+
 ## Questions
 
 ```yaml
@@ -59,8 +67,8 @@ When a photon scatters off a free electron, the photon loses energy and its wave
 
 - question: "Why did Compton use X-rays rather than visible light in his experiment, and why does deriving the Compton formula require relativistic mechanics?"
   type: short-answer
-  answer: "Compton used X-rays because the wavelength shift Δλ = λ_C(1 − cos θ) is a fixed value (at most ~4.86 pm). For visible light (λ ~ 500 nm), this shift is less than 0.001% of the wavelength — far too small to measure. For X-rays (λ ~ 10–100 pm), the shift is a significant fraction of the wavelength and measurable. Relativistic mechanics is required because the recoiling electron can gain kinetic energy comparable to its rest mass energy (mₑc² ≈ 0.511 MeV) for energetic photons, and the relativistic energy-momentum relation E² = (pc)² + (mₑc²)² must be used for the electron. Non-relativistic treatment gives incorrect results."
-  explanation: "The choice of X-rays was not arbitrary — it was dictated by the scale of the effect. The Compton wavelength λ_C = h/mₑc ≈ 2.43 pm sets the natural scale; the effect is only measurable when the incident wavelength is comparable to λ_C. The relativistic requirement is a deeper point: it shows that even 'low-energy' photon scattering can impart relativistic recoil velocities to electrons, making Compton scattering one of the earliest phenomena demanding special relativity for its explanation."
+  answer: "Compton used X-rays because the wavelength shift Δλ = λ_C(1 − cos θ) is a fixed value (at most ~4.86 pm). For visible light (λ ~ 500 nm), this shift is less than 0.001% of the wavelength — far too small to measure. For X-rays (λ ~ 10–100 pm), the shift is a significant fraction of the wavelength and measurable. Relativistic mechanics is required because the recoiling electron can gain kinetic energy comparable to its rest mass energy (mₑc² ≈ 0.511 MeV) for energetic photons, and the relativistic energy-momentum relation E² = (pc)² + (mₑc²)² must be used for the electron. A non-relativistic treatment is accurate only when the recoil is slow and fails at gamma-ray energies."
+  explanation: "The choice of X-rays was not arbitrary — it was dictated by the scale of the effect. The Compton wavelength λ_C = h/mₑc ≈ 2.43 pm sets the natural scale; the effect is only measurable when the incident wavelength is comparable to λ_C. The relativistic treatment gives the formula exactly at every energy. For Compton's X-rays (about 17 keV) the electron recoils at under a tenth of c, so a non-relativistic electron gives almost the same shift; for gamma rays the recoil energy becomes comparable to mₑc² and relativity is required."
 ```
 
 ## Explainer

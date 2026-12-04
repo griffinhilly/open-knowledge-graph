@@ -21,7 +21,15 @@ status: validated
 # Identifying Circles
 
 ## Core Idea
-A circle is a closed curved shape with no corners or straight edges. Children learn to recognize circles in different sizes and orientations, and to distinguish them from other shapes.
+A circle is a closed shape that is perfectly round, with no corners or straight edges. Children learn to recognize circles in different sizes and orientations, and to distinguish them from other shapes.
+
+## How It's Best Learned
+Have children run a finger around circular objects such as jar lids and coins, then around near-misses such as an oval tray and a half-circle cutout, saying "straight" or "corner" whenever the finger hits one. Use a shape-sorter board: a circle drops into its hole however it is turned, while an oval fits only when lined up with its hole. Finish by sorting cards of big and small circles mixed with ovals and half-circles.
+
+## Common Misconceptions
+- An oval or egg shape is a circle because it is round and has no corners. (A circle is the same width across in every direction. An oval is longer one way than the other, so it is a different shape.)
+- A big circle and a small circle are different shapes. (Size does not change the shape. A button and a wheel are both circles.)
+- A ball is a circle. (A ball is a solid shape called a sphere. A circle is flat, like the outline you get by tracing around the bottom of a can.)
 
 ## Questions
 
@@ -70,4 +78,4 @@ Circles are everywhere in the world around us. A clock face is a circle. The sun
 
 The size of a circle does not change what shape it is. A tiny button and a big wheel are both circles — one is just smaller. A circle lying on its side is still a circle. No matter how you turn a circle, it looks the same because it has no top, bottom, or corners to give it a direction. This is different from a triangle, which can point in many ways depending on how you hold it.
 
-To check if a shape is a circle, look for two things: no corners (places where edges meet at a point), and no straight parts. Squares and rectangles have straight edges and corners — not circles. Triangles have straight edges and corners — not circles. If a shape is all curves and never has any corners or flat sides, and it is completely closed with no gaps, it is a circle.
+To check if a shape is a circle, look for two things: no corners (places where edges meet at a point), and no straight parts. Squares and rectangles have straight edges and corners — not circles. Triangles have straight edges and corners — not circles. If a shape is all curves and never has any corners or flat sides, is completely closed with no gaps, and is perfectly round rather than stretched like an oval, it is a circle.

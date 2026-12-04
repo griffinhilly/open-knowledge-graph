@@ -24,6 +24,12 @@ The Marginal Rate of Technical Substitution (MRTS) is the rate at which a firm c
 ## How It's Best Learned
 Compute MP for each input, then calculate MRTS = MP_L / MP_K. Verify it equals the slope of the isoquant.
 
+## Common Misconceptions
+- MRTS = MP_L/MP_K is the number of workers needed to replace one unit of capital. (It is the units of capital one extra worker can replace; the workers needed to replace one unit of capital is the inverse, MP_K/MP_L.)
+- The MRTS is set by input prices. (The MRTS is a technical rate that comes from the production function; the input price ratio w/r is the market rate it is compared with.)
+- If the firm is producing the right amount of output, its input mix is fine even when MRTS differs from w/r. (When MRTS ≠ w/r at an interior point, another input mix produces the same output for less.)
+- Every technology has a well-defined MRTS at the firm's chosen input mix. (With perfect complements the firm operates at the corner of an L-shaped isoquant, where the MRTS is undefined.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +58,7 @@ Compute MP for each input, then calculate MRTS = MP_L / MP_K. Verify it equals t
   answer: false
   explanation: "MRTS = MP_L / MP_K declines as the firm adds labor and removes capital precisely because of *diminishing* marginal product of labor (MP_L falls) and *rising* marginal product of capital (MP_K rises as capital becomes scarcer). The numerator falls and the denominator rises, causing MRTS to decline. The statement reverses the logic — labor is becoming less productive at the margin, not more, which is why additional substitution toward labor becomes increasingly costly."
 
-- question: "A firm that minimizes cost will typically use positive quantities of most available input."
+- question: "A firm that minimizes cost will always use positive quantities of every available input."
   type: true-false
   answer: false
   explanation: "Corner solutions are possible. When inputs are perfect substitutes in production (constant MRTS), the firm compares the fixed MRTS to w/r. If w/r < MRTS, the firm uses all labor and no capital; if w/r > MRTS, it uses all capital and no labor. Interior solutions (positive quantities of all inputs) require strictly diminishing MRTS — the isoquant must be strictly convex. When MRTS is constant or the boundary conditions dominate, a corner solution minimizes cost."

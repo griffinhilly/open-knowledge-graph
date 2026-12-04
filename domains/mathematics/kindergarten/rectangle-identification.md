@@ -21,7 +21,15 @@ status: validated
 # Identifying Rectangles
 
 ## Core Idea
-A rectangle is a shape with four sides and four corners, where opposite sides are equal in length. Squares are special rectangles. Children learn to spot rectangles in many everyday objects like doors, windows, and books.
+A rectangle is a shape with four sides and four square corners, where opposite sides are equal in length. Squares are special rectangles. Children learn to spot rectangles in many everyday objects like doors, windows, and books.
+
+## How It's Best Learned
+Give children an index card to test corners: a square corner fits the card's corner exactly. Have them test paper shapes that include tall, wide, tilted and square rectangles, plus slanted four-sided shapes that fail the corner test. Then fold a paper rectangle in half each way to show that opposite sides land on top of each other.
+
+## Common Misconceptions
+- A rectangle has to be wider than it is tall. (A tall rectangle like a door, or a tilted one, is still a rectangle.)
+- A square is not a rectangle. (A square has four sides, four square corners and equal opposite sides, so it is a special kind of rectangle.)
+- Any shape with four sides is a rectangle. (A four-sided shape with slanted corners is not a rectangle. All four corners must be square.)
 
 ## Questions
 
@@ -46,7 +54,7 @@ A rectangle is a shape with four sides and four corners, where opposite sides ar
   answer: 1
   explanation: "The correct rule is: 4 sides, 4 square corners, and opposite sides equal. Option A is wrong because it excludes squares. Option C describes common rectangles but is not a definition. Option D describes squares only."
 
-- question: "Most rectangle is also a square."
+- question: "Every rectangle is also a square."
   type: true-false
   answer: false
   explanation: "A rectangle only needs opposite sides to be equal — the two long sides match and the two short sides match, but they don't all need to be the same length. A door shape is a rectangle but not a square. Only rectangles where ALL four sides are equal qualify as squares."

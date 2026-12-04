@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 An isoquant shows all input combinations producing the same output level. The rate at which a firm can substitute one input for another while maintaining output (marginal rate of technical substitution, MRTS) depends on the marginal products of inputs. Isoquant shape reflects technological substitutability: perfect complements have right angles, perfect substitutes have straight lines, and Cobb-Douglas has smooth curvature.
 
+## How It's Best Learned
+Draw one isoquant for each of three technologies: Q = min(L, 2K), Q = L + 2K and Q = L^0.5·K^0.5. Mark the input bundle (L, K) = (4, 2) on each and compute the MRTS there: undefined at the fixed-proportions corner, and 0.5 for the other two. The last two share a slope at that point but bend differently, which shows why isoquant shape matters.
+
+## Common Misconceptions
+- An isoquant shows input combinations that cost the same. (That is an isocost line; an isoquant shows input combinations that produce the same output.)
+- The MRTS equals one marginal product, such as MP_K. (It is the ratio MP_L/MP_K, the amount of capital one more unit of labor can replace with output unchanged.)
+- Isoquants reflect what the firm prefers. (They describe technology: the output that physical processes allow from each input mix.)
+
 ## Questions
 
 ```yaml

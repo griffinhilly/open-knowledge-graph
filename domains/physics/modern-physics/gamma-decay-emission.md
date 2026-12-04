@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Gamma decay is the emission of a high-energy photon from an excited nucleus without changing Z or A. The nucleus transitions between energy levels, releasing the excess energy as a photon. Gamma rays are typically produced following alpha or beta decay when the daughter nucleus is left in an excited state. Gamma decay is electromagnetically mediated and does not change nuclear composition.
 
+## How It's Best Learned
+Draw the level diagram for cobalt-60, which beta-decays to an excited state of nickel-60 about 2.5 MeV above its ground state. That state emits two gamma rays in cascade, at about 1.17 and 1.33 MeV; check that they add up to the excitation energy. Then compare this MeV scale with hydrogen's eV-scale levels.
+
+## Common Misconceptions
+- Gamma decay turns the nucleus into a different element. (Z and A stay the same; the nucleus loses internal energy and may change its spin.)
+- Gamma rays and X-rays are different kinds of radiation. (Both are photons; the names mark their origin in the nucleus or in the atom's electrons, and their energy ranges overlap.)
+- Because the gamma photon carries energy away, the mass number drops. (A counts nucleons, and no nucleon leaves; the mass lost, E_γ/c², is tiny.)
+- A nucleus can emit gamma rays at any energy. (Nuclear levels are quantized, so each nuclide emits gamma rays at sharp, characteristic energies.)
+
 ## Questions
 
 ```yaml

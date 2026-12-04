@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 Children describe 2D shapes by counting and naming their sides (straight lines) and corners (points where sides meet). Understanding attributes helps classify and compare shapes.
 
+## How It's Best Learned
+Have children build shapes from straws joined with balls of clay, counting the straws as sides and the clay balls as corners. Then play a feely-bag game: a child feels a hidden shape and describes it only by its sides and corners while others guess. Include a circle so children meet a shape with zero sides and zero corners.
+
+## Common Misconceptions
+- A corner is the pointy top of a shape. (Every place where two sides meet is a corner. A triangle has three, including the two at the bottom.)
+- A bigger shape has more sides or corners. (Size does not change the count. A tiny triangle and a huge triangle each have 3 sides and 3 corners.)
+- Turning a shape changes its sides or corners. (A turned square still has 4 sides and 4 corners.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ Children describe 2D shapes by counting and naming their sides (straight lines) 
   answer: true
   explanation: "In any closed flat shape, corners occur wherever two straight sides meet and change direction. A shape with 3 sides has exactly 3 direction changes, so exactly 3 corners. For all standard polygons, the number of sides equals the number of corners."
 
-- question: "Two shapes that look different can seldom have the same number of sides and corners."
+- question: "Two shapes that look different cannot have the same number of sides and corners."
   type: true-false
   answer: false
   explanation: "A square and a rectangle look different (one has all equal sides, the other may not) yet both have exactly 4 sides and 4 corners. Two shapes can share the same attribute count while differing in other ways, like side length. This is why attributes are useful — they help us see both similarities and differences that aren't obvious from appearance alone."

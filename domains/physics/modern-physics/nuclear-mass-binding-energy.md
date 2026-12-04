@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The nuclear binding energy is the energy released when nucleons (protons and neutrons) combine to form a nucleus: BE = (Zmp + Nmn − Mnucleus)c². Binding energy per nucleon peaks at iron-56, reflecting the strong nuclear force's strength and range. Nuclei lighter or heavier than iron are energetically unfavorable, driving fusion and fission processes.
 
+## How It's Best Learned
+Calculate binding energies from a mass table for deuterium, iron-56 and uranium-238, divide each by A, and place the three points on a sketch of the binding energy per nucleon curve. Then use the curve to predict whether fusing two light nuclei or splitting a heavy one releases energy, and check the prediction with the mass difference.
+
+## Common Misconceptions
+- A bound nucleus weighs more than its parts because binding energy has been added. (Binding energy is released when the nucleus forms, so the nucleus is lighter than its separated nucleons.)
+- The nucleus with the most total binding energy is the most tightly bound. (Total binding energy grows with A; binding energy per nucleon is the measure used to compare nuclei.)
+- Heavy nuclei are less tightly bound because the strong force weakens as nucleons are added. (The strong force acts over short distances, while Coulomb repulsion acts across the whole nucleus and grows roughly as Z²; that competition lowers BE/A for heavy nuclei.)
+
 ## Questions
 
 ```yaml
@@ -31,18 +39,18 @@ The nuclear binding energy is the energy released when nucleons (protons and neu
   options:
     - "Absorbs energy — combining nuclei always costs energy"
     - "Releases energy — both carbon and magnesium are lighter than iron on the binding energy curve, so moving toward iron releases energy"
-    - "Releases energy — magnesium has a higher total binding energy than two separate carbon nuclei"
+    - "Releases energy — combining any two nuclei always releases energy, because nuclear forces are attractive"
     - "Absorbs energy — the product has more protons, increasing Coulomb repulsion"
   answer: 1
-  explanation: "The key is binding energy *per nucleon*, not total binding energy. Both carbon and magnesium lie on the rising portion of the BE/A curve below the iron-56 peak. Fusing them moves the products closer to iron — up the curve — which releases energy equal to the mass difference times c². Option C tempts students who correctly note that Mg has more total binding energy, but the *reason* this releases energy is the per-nucleon gain, not just the total."
+  explanation: "The key is binding energy *per nucleon*, not total binding energy. Both carbon and magnesium lie on the rising portion of the BE/A curve below the iron-56 peak. Fusing them moves the products closer to iron — up the curve — which releases energy equal to the mass difference times c². Option C is wrong because fusing nuclei beyond the iron peak absorbs energy rather than releasing it."
 
-- question: "A student says 'uranium-238 is more stable than helium-4 because it has a much larger total binding energy.' What is wrong with this reasoning?"
+- question: "A student says 'uranium-238 is more stable than iron-56 because it has a much larger total binding energy.' What is wrong with this reasoning?"
   type: multiple-choice
   options:
     - "Nothing — total binding energy is the correct measure of nuclear stability"
-    - "Total binding energy grows with mass number, so it cannot distinguish stability; binding energy per nucleon shows that helium-4 is actually more tightly bound per nucleon than uranium-238"
+    - "Total binding energy grows with mass number, so it cannot distinguish stability; binding energy per nucleon shows that iron-56 is actually more tightly bound per nucleon than uranium-238"
     - "Uranium is actually more stable per nucleon because the strong force acts on more nucleons"
-    - "The comparison is invalid because uranium and helium are in different decay chains"
+    - "The comparison is invalid because uranium and iron are in different decay chains"
   answer: 1
   explanation: "Total binding energy always increases with the number of nucleons — a uranium nucleus has 238 nucleons contributing. But stability depends on how tightly bound *each* nucleon is on average. Uranium-238 has a BE/A of about 7.6 MeV/nucleon, while helium-4 has about 7.1 MeV/nucleon and iron-56 has the maximum at 8.8 MeV/nucleon. The binding energy *curve* (BE/A vs. A) is the correct measure, and iron-56 sits at its peak."
 

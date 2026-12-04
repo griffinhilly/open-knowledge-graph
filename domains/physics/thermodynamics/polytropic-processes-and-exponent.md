@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 A polytropic process follows PV^n = constant, where n is the polytropic index. Special cases: n = 0 (isobaric), n = 1 (isothermal), n = γ (isentropic/adiabatic), n = ∞ (isochoric). Real compressors and turbines often behave polytropically with n between 1 and γ, representing intermediate behavior between isothermal and adiabatic.
 
+## How It's Best Learned
+Plot processes on log P versus log V axes, where PV^n = constant becomes a straight line of slope −n. Fit n from two measured states: compressing air from 100 kPa and 1.0 L to 800 kPa and 0.2 L gives n = ln 8 / ln 5 ≈ 1.29. Then compute the work done by the gas, (P₁V₁ − P₂V₂)/(n − 1) ≈ −205 J, where the negative sign marks compression.
+
+## Common Misconceptions
+- The n in PV^n is the number of moles. (It is the polytropic index, a dimensionless exponent. The n in PV = nRT is the amount of gas, a different quantity that happens to share the letter.)
+- n = 0 describes a constant-volume process. (PV⁰ = P = constant is isobaric. Constant volume is the limit n → ∞.)
+- If heat flows into a gas, its temperature must rise. (In an ideal-gas polytropic expansion with 1 < n < γ, the gas absorbs heat Q = W(γ − n)/(γ − 1) while its temperature falls, because the work it does exceeds the heat it takes in.)
+
 ## Questions
 
 ```yaml

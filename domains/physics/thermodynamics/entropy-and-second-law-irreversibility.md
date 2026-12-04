@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The second law can be stated as: dS_universe ≥ 0. For any real (irreversible) process, entropy of the universe increases: ΔS_total = ΔS_system + ΔS_surroundings > 0. This quantifies irreversibility; reversible processes are the limiting case where entropy generation is zero.
 
+## How It's Best Learned
+Keep an entropy ledger that lists every part involved and the total. For 1000 J flowing directly from a 400 K reservoir to a 300 K reservoir, the entries are −2.5 J/K and +3.33 J/K, so σ ≈ +0.83 J/K. Repeat for 1 mol of ideal gas doubling its volume, first by free expansion (σ = R ln 2 ≈ 5.8 J/K) and then by reversible isothermal expansion (σ = 0).
+
+## Common Misconceptions
+- A system's entropy can never decrease. (The second law limits the total. A hot object's entropy falls as it cools, while the surroundings gain at least as much.)
+- A process that conserves energy must be reversible. (Free expansion conserves energy yet generates entropy. Reversibility requires zero entropy generation.)
+- An irreversible process is one whose reverse would break the laws of motion. (The microscopic laws allow the reverse. It is overwhelmingly improbable for a system with very many particles.)
+- Running a process slowly is enough to make it reversible. (Slowness is required, but friction or heat flow across a finite temperature difference still generates entropy.)
+
 ## Questions
 
 ```yaml

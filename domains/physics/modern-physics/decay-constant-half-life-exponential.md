@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Radioactive decay follows the exponential law N(t) = N₀e^(−λt), where λ is the decay constant. The half-life t₁/₂ = (ln 2)/λ is the time for half the nuclei to decay and is independent of the sample size or initial amount. Different isotopes have vastly different half-lives (from nanoseconds to billions of years), determined by nuclear structure and the competing decay modes.
 
+## How It's Best Learned
+Simulate decay with 100 coins: toss them all, remove the heads, and repeat with the survivors, recording the count each round. Plot the count against round number, then plot ln N; the second plot is close to a straight line with slope −ln 2 per round. Then derive t₁/₂ = ln 2/λ by setting N₀e^(−λt) equal to N₀/2.
+
+## Common Misconceptions
+- After two half-lives, the sample has completely decayed. (Each half-life removes half of what remains, so one quarter is left after two half-lives.)
+- A nucleus that has survived a long time is due to decay soon. (Decay is memoryless; each nucleus has the same probability per unit time of decaying however long it has existed.)
+- A larger sample has a longer half-life because there is more to use up. (The half-life depends only on λ; a larger sample has more decays per second, but the same fraction of it decays per second.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ Radioactive decay follows the exponential law N(t) = N₀e^(−λt), where λ is
 - question: "Why does the half-life of a radioactive isotope remain constant regardless of sample size, temperature, or how old the nuclei are?"
   type: short-answer
   answer: "Because radioactive decay is a probabilistic, memoryless quantum process. Each nucleus has an intrinsic, fixed probability per unit time (λ) of decaying, determined solely by nuclear structure. This probability does not change with time (no memory), is unaffected by neighboring nuclei (no collective effect), and is independent of temperature or pressure (no classical trigger needed). The half-life t₁/₂ = ln2/λ depends only on λ, which is a property of the isotope. Since all nuclei of a given isotope share the same λ, the half-life is the same regardless of how many there are, how old they are, or what conditions they are in."
-  explanation: "This contrasts with macroscopic processes like chemical reactions, where temperature and concentration dramatically affect rates. Radioactive decay is governed by quantum mechanics (tunneling through the nuclear potential barrier), not classical thermodynamics. The only way to change a nucleus's decay rate is to change its nuclear structure — which is why chemical or thermal manipulation cannot speed or slow nuclear decay, a fact that was once considered deeply surprising."
+  explanation: "This contrasts with macroscopic processes like chemical reactions, where temperature and concentration dramatically affect rates. Radioactive decay is governed by nuclear forces and quantum mechanics (in alpha decay, tunneling through the Coulomb barrier), not classical thermodynamics. Because the rate is set inside the nucleus, chemical or thermal manipulation cannot measurably speed or slow most nuclear decays, a fact that was once considered deeply surprising. Electron capture, which uses the atom's own inner electrons, is a small exception: its rate shifts slightly with chemical environment."
 ```
 
 ## Explainer

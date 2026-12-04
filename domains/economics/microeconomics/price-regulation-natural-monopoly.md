@@ -20,7 +20,16 @@ status: validated
 # Price Regulation and Natural Monopoly
 
 ## Core Idea
-Natural monopolies (declining AC due to scale economies) create a dilemma: free competition is impossible, but unregulated monopoly is inefficient. Price regulation can set P = MC (marginal cost pricing, allocatively efficient but creates losses if AC > MC) or P = AC (average cost pricing, covers costs but is not allocatively efficient). Incentive regulation (cap-and-trade prices) encourages efficiency while protecting firm viability.
+Natural monopolies (declining AC due to scale economies) create a dilemma: free competition is impossible, but unregulated monopoly is inefficient. Price regulation can set P = MC (marginal cost pricing, allocatively efficient but creates losses if AC > MC) or P = AC (average cost pricing, covers costs but is not allocatively efficient). Incentive regulation (price caps) encourages efficiency while protecting firm viability.
+
+## How It's Best Learned
+Work one numeric case. Let total cost be C = 1,000 + 10Q and demand P = 60 − 0.1Q, so MC = 10 and AC = 10 + 1,000/Q falls at every output. At P = MC, Q = 500 and the loss equals the $1,000 fixed cost. At P = AC, solving 60 − 0.1Q = 10 + 1,000/Q gives Q ≈ 479 and P ≈ 12.1. Compare both with the unregulated MR = MC outcome, Q = 250 and P = 35.
+
+## Common Misconceptions
+- Setting price equal to marginal cost fixes any monopoly. (For a natural monopoly with falling average cost, P = MC is below average cost, so the firm loses money unless it is subsidized.)
+- Average cost pricing removes the deadweight loss. (Price still sits above marginal cost, so a smaller deadweight loss remains.)
+- Rate-of-return regulation rewards a utility for cutting costs. (When allowed prices follow reported costs, savings pass to customers and padded costs are recovered; a price cap lets the firm keep savings until the cap is reset.)
+- A natural monopoly is any market with a single seller. (The term describes cost conditions: one firm can serve the whole market at lower cost than two or more firms could.)
 
 ## Questions
 

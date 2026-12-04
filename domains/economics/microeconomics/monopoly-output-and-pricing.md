@@ -20,7 +20,15 @@ status: validated
 # Monopoly Output and Pricing Decisions
 
 ## Core Idea
-A monopolist faces the downward-sloping market demand and maximizes profit by setting output where marginal revenue equals marginal cost, then charging the corresponding demand price. Since MR < P for a monopolist, equilibrium output is lower and price higher than competitive level. The monopolist earns economic profit in long run (no entry threat), and can maintain barriers to entry through patents, scale economies, or control of inputs.
+A monopolist faces the downward-sloping market demand and maximizes profit by setting output where marginal revenue equals marginal cost, then charging the corresponding demand price. Since MR < P for a monopolist, equilibrium output is lower and price higher than competitive level. The monopolist can earn economic profit in the long run (no entry threat), and can maintain barriers to entry through patents, scale economies, or control of inputs.
+
+## How It's Best Learned
+Work a linear example. Demand P = 100 − Q gives MR = 100 − 2Q; with MC = 20, MR = MC at Q = 40, and the demand curve gives P = 60. Compare with the competitive outcome P = MC = 20 at Q = 80, and compute the deadweight loss triangle, ½ × 40 × 40 = 800. Then check the Lerner index: (60 − 20)/60 = 2/3, which equals 1/|ε| with |ε| = 1.5 at that point.
+
+## Common Misconceptions
+- A monopolist charges the highest price anyone will pay. (It picks the quantity where MR = MC and charges what demand allows at that quantity; a higher price would sell fewer units and lower profit.)
+- A monopolist sets price equal to marginal revenue. (MR = MC sets the quantity; the price is read off the demand curve above that point, and it is higher than MR.)
+- A monopolist can push price up into the inelastic part of demand. (With positive marginal cost, a profit-maximizing monopolist produces where demand is elastic, because MR is negative where demand is inelastic.)
 
 ## Questions
 

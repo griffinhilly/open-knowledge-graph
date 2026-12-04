@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Latent heat is energy absorbed or released during a phase transition without temperature change. The heat of vaporization (L_v) is energy to convert liquid to gas; the heat of fusion (L_f) is energy to convert solid to liquid. These are intensive properties (per unit mass) and critically important in calorimetry and engineering.
 
+## How It's Best Learned
+Compute all five terms for taking 50 g of ice at −10°C to steam at 120°C, then draw the heating curve with heat added on the horizontal axis. The phase changes appear as flat plateaus of very different length: vaporization alone (50 g × 2260 J/g = 113 kJ) takes about three quarters of the total, against about 17 kJ for melting.
+
+## Common Misconceptions
+- Heat added during boiling is wasted because the temperature does not rise. (It separates molecules and raises their potential energy, and the same energy is released when the vapor condenses.)
+- Turning up the burner makes boiling water hotter. (At fixed pressure the extra power makes the water boil away faster, while its temperature stays at the boiling point.)
+- Melting and boiling take about the same energy per gram. (For water, L_v ≈ 2260 J/g is about 6.8 times L_f ≈ 334 J/g.)
+- Latent heat is absorbed in phase changes but never given back. (Freezing and condensation release the same latent heat that melting and vaporization absorb, which is why steam burns are severe.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Latent heat is energy absorbed or released during a phase transition without tem
 
 - question: "Explain at the molecular level why temperature stays constant during a phase change, and give one practical example that demonstrates the importance of this effect."
   type: short-answer
-  answer: "Temperature reflects average molecular kinetic energy. During a phase change, added energy goes into overcoming intermolecular attractive forces — breaking lattice bonds in melting, or fully separating molecules in vaporization — rather than increasing molecular speed. Until the structural reorganization is complete, no energy is available to increase kinetic energy, so temperature stays flat. Practically: sweating exploits water's large latent heat of vaporization (≈2260 J/g). Each gram of water evaporating from skin carries away 2260 J without any temperature rise — far more cooling per gram than any sensible-heat mechanism over a few degrees."
+  answer: "Temperature reflects average molecular kinetic energy. During a phase change, added energy goes into overcoming intermolecular attractive forces — breaking lattice bonds in melting, or fully separating molecules in vaporization — rather than increasing molecular speed. Until the structural reorganization is complete, no energy is available to increase kinetic energy, so temperature stays flat. Practically: sweating exploits water's large latent heat of vaporization (≈2260 J/g). Each gram of water evaporating from skin carries away about 2400 J (L_v is a little larger at skin temperature than at 100°C) without any temperature rise — far more cooling per gram than any sensible-heat mechanism over a few degrees."
   explanation: "The plateau on a heating curve is a direct experimental signature of latent heat. If you plot temperature vs. time for a constant heat input, you will see a flat line at the melting point and another at the boiling point — the energy is being absorbed without any temperature change during both phase transitions."
 ```
 
@@ -69,4 +78,4 @@ The molecular picture makes the mechanism clear. In a solid, molecules are locke
 
 Your prerequisite on phase transitions established that phase boundaries represent thermodynamic equilibrium between two coexisting phases. At the melting or boiling point, adding heat converts one phase into the other at constant temperature while both phases coexist. If you have studied enthalpy, the connection is immediate: at constant pressure, latent heat equals the enthalpy change of the transition, ΔH_fus or ΔH_vap. The enthalpy perspective clarifies why the temperature is constant: all the heat input at constant pressure goes into changing the system's enthalpy (bond energy and PV work against atmospheric pressure), with no increase in internal kinetic energy and therefore no temperature rise.
 
-Calorimetry problems involving phase changes require careful bookkeeping that distinguishes two types of heat transfer. **Sensible heat** (q = mcΔT) describes heat that changes temperature within a single phase. **Latent heat** (q = mL) describes heat exchanged at a phase boundary at constant temperature. When a substance passes through a phase transition, both contributions must be added: for example, converting 50 g of ice at −10°C to steam at 120°C requires heat for warming the ice, melting it, warming the liquid, vaporizing it, and then superheating the steam — five separate terms. Treating the phase transition as just another temperature step is the most common calorimetry error. Practically, water's enormous L_v is why sweating cools so effectively: each gram of water that evaporates from skin carries away 2260 J, far more than any sensible-heat mechanism over a few degrees of temperature difference.
+Calorimetry problems involving phase changes require careful bookkeeping that distinguishes two types of heat transfer. **Sensible heat** (q = mcΔT) describes heat that changes temperature within a single phase. **Latent heat** (q = mL) describes heat exchanged at a phase boundary at constant temperature. When a substance passes through a phase transition, both contributions must be added: for example, converting 50 g of ice at −10°C to steam at 120°C requires heat for warming the ice, melting it, warming the liquid, vaporizing it, and then superheating the steam — five separate terms. Treating the phase transition as just another temperature step is the most common calorimetry error. Practically, water's enormous L_v is why sweating cools so effectively: each gram of water that evaporates from skin carries away about 2400 J, far more than any sensible-heat mechanism over a few degrees of temperature difference.

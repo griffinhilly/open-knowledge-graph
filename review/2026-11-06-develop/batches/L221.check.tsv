@@ -1,0 +1,27 @@
+domains/economics/microeconomics/production-with-two-variable-inputs.md	how	3	0	ok	LK = 36 bundles; capital per extra worker 27/3 = 9, 5/5 = 1, 3/27 = 0.11
+domains/economics/microeconomics/production-with-two-variable-inputs.md	mis	8	0	ok
+domains/economics/microeconomics/returns-to-scale-analysis.md	how	4	0	ok	2^0.6 = 1.516, 2^1.2 = 2.297
+domains/economics/microeconomics/returns-to-scale-analysis.md	mis	6	0	ok	K^0.6 L^0.6: second derivative in L negative, degree 1.2; checked
+domains/economics/microeconomics/shutdown-condition-firm-loss.md	how	3	0	ok	$300 vs $500 at $8; $600 vs $500 at $5; tie at $6
+domains/economics/microeconomics/shutdown-condition-firm-loss.md	mis	8	0	ok
+domains/economics/microeconomics/signaling-in-markets.md	how	4	0	ok	high types: 100k - 10k y >= 50k gives y <= 5; low types: 100k - 20k y <= 50k gives y >= 2.5
+domains/economics/microeconomics/signaling-in-markets.md	mis	8	0	ok
+domains/economics/microeconomics/slutsky-equation-decomposition.md	how	6	0	ok	x = 50, dx/dp = -50, x dx/dm = 25, substitution -25; h = u sqrt(py/px) with u = 50 has slope -25
+domains/economics/microeconomics/slutsky-equation-decomposition.md	mis	6	0	ok
+domains/economics/microeconomics/substitutes-complements-cross-elasticity.md	how	2	0	ok	8/10 = +0.8; 10/-20 = -0.5
+domains/economics/microeconomics/substitutes-complements-cross-elasticity.md	mis	6	0	ok
+domains/economics/microeconomics/supply-curve-individual-firm.md	how	3	0	ok	MC <= P gives 2, 3, 4 batches at $1.50, $2.50, $4
+domains/economics/microeconomics/supply-curve-individual-firm.md	mis	6	0	ok
+domains/economics/microeconomics/wage-equilibrium-labor-markets.md	how	3	0	ok	w = 25, L = 30; w = 30, L = 40. "Same MRPL" read as the same demand schedule, so the dangerous job's higher supply curve gives the higher wage
+domains/economics/microeconomics/wage-equilibrium-labor-markets.md	mis	8	0	ok
+domains/economics/microeconomics/zero-profit-long-run-entry.md	mis	8	0	ok
+domains/economics/microeconomics/returns-to-scale-analysis.md	old:q:4:answer	1	1	fixed	writer flag: diminishing marginal returns described as "movement along a single isoquant's slope getting flatter" (that is diminishing MRTS; adding one input moves across isoquants). Replaced with "each added unit of that input raises output by less than the one before"
+domains/economics/microeconomics/slutsky-equation-decomposition.md	old:ex	1	1	fixed	writer flag: Explainer called the income effect "positive for normal goods ... negative for inferior goods", opposite to Q0 (+2 for an inferior good) and Q3 (-x·dx/dm negative for normal). Restated in terms of the -x·(dx/dm) term
+domains/economics/microeconomics/production-with-two-variable-inputs.md	old:ex	2	2	fixed	writer flag: "give up a lot of capital to release just one unit of labor" and "each additional unit of labor released requires surrendering less capital" garble the direction. Changed to "give up a lot of capital in exchange for just one more unit of labor" and "lets the firm give up less and less capital"
+domains/economics/microeconomics/production-with-two-variable-inputs.md	old:q:0:explanation	1	1	fixed	writer flag: same "unit of labor released" wording; fixed the same way
+domains/economics/microeconomics/production-with-two-variable-inputs.md	old:q:4:explanation	1	1	fixed	writer flag: "If inputs had increasing marginal products, isoquants would be concave" is false (Q = L^2 K^2 has rising MPs and convex isoquants). Replaced with a note that convexity also depends on cross effects and that Cobb-Douglas isoquants are convex
+domains/economics/microeconomics/production-with-two-variable-inputs.md	old:q:4:answer	1	1	fixed	not flagged: "constant MRTS ... would require no diminishing returns" is false (Q = (L + K)^0.5 has constant MRTS and diminishing MPs). Cut that clause. Left the textbook "convex because of diminishing marginal product" framing
+domains/economics/microeconomics/wage-equilibrium-labor-markets.md	old:core	1	1	fixed	writer flag: "workers supply until w = reservation wage"; the reservation wage governs participation, hours are set where the wage equals the marginal value of leisure. Rewrote the clause
+domains/economics/microeconomics/wage-equilibrium-labor-markets.md	old:q:3	1	1	fixed	writer flag: garbled "typically and mainly reflect ... other factors cannot cause wages to deviate"; restored "always reflect ... exactly", which the false key and explanation target
+domains/economics/microeconomics/wage-equilibrium-labor-markets.md	old:q:3:explanation	1	1	fixed	writer flag: "Human capital investment can raise MRPL" listed as a reason wages deviate from MRPL; raising MRPL keeps w = MRPL. Replaced with monopsony (employers with monopsony power pay below MRPL)
+domains/economics/microeconomics/signaling-in-markets.md	old:q:3	1	1	fixed	writer flag: garbled "most workers get degrees ... most workers earn the high-ability wage" -> "all"; answer false unchanged

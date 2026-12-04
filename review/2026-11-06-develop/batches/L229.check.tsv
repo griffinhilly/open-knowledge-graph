@@ -1,0 +1,33 @@
+domains/mathematics/kindergarten/abc-repeating-patterns.md	how	3	0	ok
+domains/mathematics/kindergarten/abc-repeating-patterns.md	mis	6	0	ok	section order note: file has Explainer before Questions (pre-existing); new sections correctly placed after Core Idea; parser is order-agnostic, left as is
+domains/mathematics/kindergarten/abc-repeating-patterns.md	old:explainer	2	2	fixed	writer flags 2-3: "boom-clap-clap" is an ABB rhythm, not ABC (now boom-clap-snap); "Traffic lights cycle red-yellow-green" gives the US cycle backwards (now green-yellow-red). Not changed: "days of the week" (a 7-cycle) is listed among ABC examples; the sentence itself is true
+domains/mathematics/kindergarten/circle-identification.md	how	3	0	ok	minor: the finger test cannot catch the oval tray (no straight part or corner), but the next sentence's shape-sorter test does
+domains/mathematics/kindergarten/circle-identification.md	mis	6	0	ok
+domains/mathematics/kindergarten/circle-identification.md	old:core	1	1	fixed	writer flag 1: Core Idea "closed curved shape with no corners or straight edges" also fits an oval; added "perfectly round" (matches Q0 and Q4 explanation)
+domains/mathematics/kindergarten/circle-identification.md	old:explainer	1	1	fixed	writer flag 1: last sentence said any closed all-curve shape with no corners is a circle (an oval passes); added "is perfectly round rather than stretched like an oval"
+domains/mathematics/kindergarten/coin-recognition.md	mis	6	0	ok
+domains/mathematics/kindergarten/coin-recognition.md	old:explainer	1	1	fixed	writer flag 4: penny reverse shown as "a memorial"; the Lincoln Memorial reverse ran 1959-2008 and pennies since 2010 carry the union shield; now names both
+domains/mathematics/kindergarten/counting-sequence-to-twenty.md	mis	8	0	ok
+domains/mathematics/kindergarten/counting-sequence-to-twenty.md	old:core	1	1	fixed	writer flag 5: teen numbers called "the first instance of two-digit numbers"; 10 is two-digit and in the prerequisite range; now "the first two-digit numbers after ten"
+domains/mathematics/kindergarten/extending-patterns.md	mis	6	0	ok
+domains/mathematics/kindergarten/extending-patterns.md	old:q:2:question	1	1	fixed	writer flag 7: garbled stem "can primarily be extended if" (absolute softened); restored "can only be extended if" so the false key and explanation make sense. Writer flag 8 (Q3 "not guessing" vs Explainer "making a prediction") noted only: mild tension, not an error
+domains/mathematics/kindergarten/number-bonds-within-5.md	mis	8	0	ok
+domains/mathematics/kindergarten/numeral-recognition-11-20.md	how	3	0	ok
+domains/mathematics/kindergarten/numeral-recognition-11-20.md	mis	6	0	ok
+domains/mathematics/kindergarten/numeral-recognition-11-20.md	old:explainer	2	2	fixed	writer flag 6: "letter by letter" now "digit by digit"; also (found in check) "20 is the first number where the right digit is 0" is false (10), now "first number after 10". Not changed: "This is something new" framing of two digits, though 10 is already known
+domains/mathematics/kindergarten/numeral-recognition-11-20.md	old:q:1:explanation	1	1	fixed	found in check: claimed 20 is the first number with right digit 0 and introduces a zero place, both already true of 10; qualified to "after 10" and "Like 10"
+domains/mathematics/kindergarten/numeral-recognition-11-20.md	old:q:4:explanation	1	1	fixed	found in check: "teen numbers are the first time students encounter two-digit numerals" ignores 10; now "After 10, the teen numbers are the first two-digit numerals". Not changed: Q3 keys 11 and 12 as "definitely" teen numbers; some sources limit teen to 13-19, but 11-19 is the usual K-math convention
+domains/mathematics/kindergarten/positional-vocabulary-beside.md	how	3	0	ok
+domains/mathematics/kindergarten/positional-vocabulary-beside.md	mis	6	0	ok	bullet 3 (beside only one thing) is the weakest misconception but plausible. Writer flag 9 (old text defines beside as same height, nothing in between) noted only: narrower than ordinary English, not certain enough to rewrite across Core/Explainer/5 questions
+domains/mathematics/kindergarten/rectangle-identification.md	how	3	0	ok
+domains/mathematics/kindergarten/rectangle-identification.md	mis	6	0	ok
+domains/mathematics/kindergarten/rectangle-identification.md	old:core	1	1	fixed	found in check: Core Idea definition (four sides, four corners, opposite sides equal) fits any parallelogram and contradicts the new bullet "all four corners must be square"; now "four square corners"
+domains/mathematics/kindergarten/rectangle-identification.md	old:q:2:question	1	1	fixed	writer flag 7: garbled stem "Most rectangle is also a square."; restored "Every rectangle is also a square." (key false stands)
+domains/mathematics/kindergarten/shape-attributes-2d.md	how	3	0	ok
+domains/mathematics/kindergarten/shape-attributes-2d.md	mis	6	0	ok
+domains/mathematics/kindergarten/shape-attributes-2d.md	old:q:3:question	1	1	fixed	writer flag 7: garbled stem "can seldom have"; restored "cannot have" (key false stands)
+domains/mathematics/kindergarten/square-identification.md	how	4	0	ok	checked: corner-to-corner fold separates square from long rectangle but not from a rhombus, which is why the index-card corner test follows; sequence is sound
+domains/mathematics/kindergarten/square-identification.md	mis	6	0	ok
+domains/mathematics/kindergarten/square-identification.md	old:q:3:question	1	1	fixed	writer flag 7: garbled stem "it is expected to be a square"; restored "it must be a square" (key false stands; explanation says necessary but not sufficient)
+domains/mathematics/kindergarten/triangle-identification.md	how	3	0	ok
+domains/mathematics/kindergarten/triangle-identification.md	mis	6	0	ok

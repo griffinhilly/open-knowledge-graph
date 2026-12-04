@@ -1,0 +1,93 @@
+domains/physics/modern-physics/alpha-decay-emission.md	how	4	0	ok
+domains/physics/modern-physics/alpha-decay-emission.md	mis	6	0	ok
+domains/physics/modern-physics/alpha-emission-helium.md	how	3	0	ok
+domains/physics/modern-physics/alpha-emission-helium.md	mis	6	0	ok
+domains/physics/modern-physics/atomic-orbitals-shapes-nodes.md	how	3	0	ok
+domains/physics/modern-physics/atomic-orbitals-shapes-nodes.md	mis	8	0	ok	file has Explainer before Questions (pre-existing order); new sections correctly follow Core Idea
+domains/physics/modern-physics/atomic-selection-rules.md	how	3	0	ok
+domains/physics/modern-physics/atomic-selection-rules.md	mis	6	0	ok
+domains/physics/modern-physics/beta-decay-emission.md	how	3	0	ok
+domains/physics/modern-physics/beta-decay-emission.md	mis	6	0	ok
+domains/physics/modern-physics/beta-emission-weak-force.md	how	4	0	ok
+domains/physics/modern-physics/beta-emission-weak-force.md	mis	8	0	ok
+domains/physics/modern-physics/binding-energy-stability-curve.md	mis	8	0	ok
+domains/physics/modern-physics/bohr-model-to-quantum.md	how	3	0	ok
+domains/physics/modern-physics/bohr-model-to-quantum.md	mis	6	0	ok
+domains/physics/modern-physics/canonical-commutation-relations.md	how	3	0	ok
+domains/physics/modern-physics/canonical-commutation-relations.md	mis	6	0	ok
+domains/physics/modern-physics/canonical-commutation-relations.md	q:4:explanation	4	0	ok
+domains/physics/modern-physics/classical-limit-correspondence.md	how	3	0	ok
+domains/physics/modern-physics/classical-limit-correspondence.md	mis	6	0	ok
+domains/physics/modern-physics/compton-wavelength-shift.md	how	3	0	ok
+domains/physics/modern-physics/compton-wavelength-shift.md	mis	6	0	ok
+domains/physics/modern-physics/decay-constant-half-life-exponential.md	how	3	0	ok
+domains/physics/modern-physics/decay-constant-half-life-exponential.md	mis	6	0	ok
+domains/physics/modern-physics/electron-configuration-aufbau-principle.md	how	3	0	ok
+domains/physics/modern-physics/electron-configuration-aufbau-principle.md	mis	6	0	ok
+domains/physics/modern-physics/electron-diffraction-matter.md	how	2	0	ok
+domains/physics/modern-physics/electron-diffraction-matter.md	mis	6	0	ok
+domains/physics/modern-physics/galilean-relativity-classical.md	how	3	0	ok
+domains/physics/modern-physics/galilean-relativity-classical.md	mis	8	0	ok
+domains/physics/modern-physics/gamma-decay-emission.md	how	3	0	ok
+domains/physics/modern-physics/gamma-decay-emission.md	mis	8	0	ok
+domains/physics/modern-physics/gamma-emission-nuclear-transitions.md	how	3	0	ok
+domains/physics/modern-physics/gamma-emission-nuclear-transitions.md	mis	8	0	ok	file has Explainer before Questions (pre-existing order)
+domains/physics/modern-physics/hydrogen-quantum-energy-levels.md	how	3	0	ok
+domains/physics/modern-physics/hydrogen-quantum-energy-levels.md	mis	6	0	ok
+domains/physics/modern-physics/hydrogen-quantum-mechanics.md	how	2	0	ok
+domains/physics/modern-physics/hydrogen-quantum-mechanics.md	mis	8	0	ok
+domains/physics/modern-physics/jj-coupling-atoms.md	how	3	0	ok
+domains/physics/modern-physics/jj-coupling-atoms.md	mis	6	0	ok
+domains/physics/modern-physics/length-contraction-measurement.md	how	2	0	ok
+domains/physics/modern-physics/length-contraction-measurement.md	mis	6	0	ok
+domains/physics/modern-physics/length-contraction-proper-length.md	how	3	0	ok
+domains/physics/modern-physics/length-contraction-proper-length.md	mis	6	0	ok
+domains/physics/modern-physics/line-spectra-discrete-frequencies.md	how	2	0	ok
+domains/physics/modern-physics/line-spectra-discrete-frequencies.md	mis	8	0	ok
+domains/physics/modern-physics/mass-energy-equivalence-relativity.md	how	2	0	ok
+domains/physics/modern-physics/mass-energy-equivalence-relativity.md	mis	8	0	ok
+domains/physics/modern-physics/matter-wave-de-broglie-momentum.md	how	2	0	ok
+domains/physics/modern-physics/matter-wave-de-broglie-momentum.md	mis	6	0	ok
+domains/physics/modern-physics/nuclear-magnetic-moments.md	how	3	0	ok
+domains/physics/modern-physics/nuclear-magnetic-moments.md	mis	6	0	ok
+domains/physics/modern-physics/nuclear-mass-binding-energy.md	how	2	0	ok
+domains/physics/modern-physics/nuclear-mass-binding-energy.md	mis	6	0	ok
+domains/physics/modern-physics/pauli-exclusion-antisymmetry.md	how	3	0	ok
+domains/physics/modern-physics/pauli-exclusion-antisymmetry.md	mis	6	0	ok
+domains/physics/modern-physics/periodic-table-electronic-structure.md	how	2	0	ok
+domains/physics/modern-physics/periodic-table-electronic-structure.md	mis	6	0	ok	file has Explainer before Questions (pre-existing order)
+domains/physics/modern-physics/photon-absorption-emission.md	how	3	0	ok
+domains/physics/modern-physics/photon-absorption-emission.md	mis	6	0	ok
+domains/physics/modern-physics/beta-decay-emission.md	old:explainer	1	1	fixed	writer flag 6: "beta decay is much slower than alpha decay (which proceeds via the strong force)" is false in general (alpha half-lives run from <1 us to ~1e19 yr); comparison removed, lifetime range kept
+domains/physics/modern-physics/beta-decay-emission.md	old:q:3:explanation	1	1	fixed	writer flag 6: same "so much slower than alpha decay" claim removed
+domains/physics/modern-physics/beta-emission-weak-force.md	old:explainer	2	2	fixed	writer flag 4: quark step described beta-plus (u -> d + W+) under beta-minus; now d -> u + W-, W- -> e- + anti-nu_e. Dropped muddled "Beta decay is responsible for the stability of most ordinary matter"
+domains/physics/modern-physics/beta-emission-weak-force.md	old:q:3:explanation	1	1	fixed	writer flag 5: "indirect thermodynamic argument" -> "indirect conservation argument" (argument is energy/momentum kinematics)
+domains/physics/modern-physics/beta-emission-weak-force.md	old:q:4:explanation	1	1	fixed	writer flag 5: "indirect thermodynamic evidence" -> "indirect kinematic evidence"
+domains/physics/modern-physics/binding-energy-stability-curve.md	old:q:2:explanation	1	1	fixed	writer flag 7: Bi-209 alpha-decays (t1/2 ~2e19 yr); heaviest stable nucleus is Pb-208 (82 p, 126 n)
+domains/physics/modern-physics/compton-wavelength-shift.md	old:q:4:answer	1	1	fixed	writer flag 16: "Non-relativistic treatment gives incorrect results" overstated; now accurate only for slow recoil, fails at gamma-ray energies
+domains/physics/modern-physics/compton-wavelength-shift.md	old:q:4:explanation	1	1	fixed	writer flag 16: "even low-energy photon scattering can impart relativistic recoil velocities" false; ~17 keV X-rays give recoil < 0.1c (max ~0.07c); rewritten
+domains/physics/modern-physics/decay-constant-half-life-exponential.md	old:q:4:explanation	2	2	fixed	writer flag 18: all decay attributed to tunneling (true of alpha only); "cannot speed or slow" overstated (electron-capture rates shift slightly with chemistry, e.g. Be-7); both softened
+domains/physics/modern-physics/gamma-emission-nuclear-transitions.md	old:explainer	1	1	fixed	writer flag 8: "nuclear spin must change by at least dJ = 1" wrong; now |Ji-Jf| <= L <= Ji+Jf with L >= 1, dJ = 0 (2+ -> 2+) allowed, only 0 -> 0 forbidden
+domains/physics/modern-physics/gamma-emission-nuclear-transitions.md	old:explainer	0	0	noted	writer flag 8b: internal conversion "favored when transition energy is close to an electron binding energy" is imprecise (standard criteria: low energy, high Z, high multipolarity) but ICC does peak just above shell thresholds; not certain enough to change
+domains/physics/modern-physics/hydrogen-quantum-energy-levels.md	old:explainer	1	1	fixed	writer flag 15: n=10 -> 11 gap is 13.6(1/100 - 1/121) = 0.0236 eV; "about 0.03" -> "about 0.024"
+domains/physics/modern-physics/length-contraction-proper-length.md	old:explainer	2	2	fixed	writer flag 9: proper time called the "maximum" (contradicts Q4: minimum, dt = gamma*dtau) and called a prerequisite (it is not listed); sentence rewritten
+domains/physics/modern-physics/length-contraction-proper-length.md	old:q:2:question	1	1	fixed	garbled stem "affects most three spatial dimensions" -> "all three"; key (false) unchanged
+domains/physics/modern-physics/line-spectra-discrete-frequencies.md	old:q:0:options	1	1	fixed	writer flag 12: keyed option B said no continuum "unless the gas is fully ionized"; partly ionized thin gas emits recombination/free-free continuum. B now says continuum comes mainly from free electrons once partly ionized
+domains/physics/modern-physics/line-spectra-discrete-frequencies.md	old:q:0:explanation	1	1	fixed	writer flag 12: "continuous emission occurs only in dense plasmas" false; rewritten, and added why option C fails (so C is no longer defensible)
+domains/physics/modern-physics/mass-energy-equivalence-relativity.md	old:explainer	1	1	fixed	writer flag 3: 9e16 J / 4.184e9 J per ton = 2.15e7 t; "two million tons" -> "21 million tons"
+domains/physics/modern-physics/matter-wave-de-broglie-momentum.md	old:q:0:explanation	1	1	fixed	writer flag 10: drafting artifact ("would be enormous ... in the other direction... actually, let's compute:") removed; number 6.6e-17 m checked
+domains/physics/modern-physics/matter-wave-de-broglie-momentum.md	old:explainer	1	1	fixed	writer flag 10: "dx dp >= hbar/2 satisfied with equality for a pure plane wave" false (dx infinite); Gaussian wavepackets reach equality
+domains/physics/modern-physics/nuclear-magnetic-moments.md	old:explainer	1	1	fixed	writer flag 13: moment written "mu_N = g_N mu_N I/hbar" (mu_N used for both); now mu = g_N mu_N I/hbar, matching Q3
+domains/physics/modern-physics/nuclear-magnetic-moments.md	old:core	1	1	fixed	writer flag 13: hyperfine splitting called "energy level doublets"; Explainer gives 2 min(I,J)+1 levels; now "closely spaced sublevels (a doublet when I or J is 1/2)"
+domains/physics/modern-physics/nuclear-magnetic-moments.md	old:q:2:explanation	1	1	fixed	writer flag 13: fine structure called "optical-frequency (THz)"; fine-structure splittings run ~10 GHz (H n=2) to THz, not optical; now "larger fine-structure splittings (GHz to THz)"
+domains/physics/modern-physics/nuclear-magnetic-moments.md	old:q:1,q:4,explainer	3	3	noted	writer flag 13: NOT FIXED, needs item rewrite. Q1 key and Q4 answer claim the small nuclear moment "enhances" chemical-shift sensitivity because it is "comparable in scale" to environmental fields. Wrong: the chemical shift is a fractional field change from electron shielding, independent of moment size; the small moment mainly lowers signal strength (narrow lines come from weak coupling/slow relaxation). Explainer's last sentence repeats the claim. Q1 distractor C (sharper lines) is arguably closer to right
+domains/physics/modern-physics/nuclear-mass-binding-energy.md	old:q:1	1	1	fixed	writer flag 1: keyed option said He-4 is more tightly bound per nucleon than U-238 (7.1 < 7.6 MeV, false). Stem, option B and distractor D now compare U-238 with Fe-56 (8.8 MeV)
+domains/physics/modern-physics/nuclear-mass-binding-energy.md	old:q:0	1	1	fixed	writer flag 2: option C (Mg-24 has more total BE than 2 x C-12) was also correct at fixed nucleon number; replaced with "combining any two nuclei always releases energy", explanation updated
+domains/physics/modern-physics/nuclear-mass-binding-energy.md	old:core	0	0	noted	writer flag 17: "BE/A peaks at iron-56" (Ni-62 is marginally higher, 8.795 vs 8.790 MeV); common simplification repeated across file; left
+domains/physics/modern-physics/periodic-table-electronic-structure.md	old:q:1:answer	1	1	fixed	writer flag 14: "element 9 in the d-block" wrong; Co is the 7th period-4 d-block element (Sc..Co), in group 9
+domains/physics/modern-physics/periodic-table-electronic-structure.md	old:explainer	2	2	fixed	writer flag 14: row widths 2/6/10/14 called "number of orbitals" (they are electron capacities); H listed among group 1 "alkali metals" (removed from the list)
+domains/physics/modern-physics/photon-absorption-emission.md	old:q:0	1	1	fixed	writer flag 11: key said ground-state H absorbs "only" a gap-matching photon, ignoring photoionization (>13.6 eV); option B and explanation now include ionization and say why C is incomplete
+domains/physics/modern-physics/photon-absorption-emission.md	old:q:4:answer	1	1	fixed	same photoionization gap: "photons with other energies don't interact" -> "below the ionization energy ... are not absorbed"
+domains/physics/modern-physics/photon-absorption-emission.md	old:q:4:explanation	1	1	fixed	writer flag 11: classical spiral collapse mislabeled "the ultraviolet catastrophe for atoms" (term refers to blackbody radiation); label removed
+domains/physics/modern-physics/photon-absorption-emission.md	old:explainer	1	1	fixed	"atom and photon interact only when energy exactly matches a gap" ignores photoionization; now "absorbs ... or exceeds the energy needed to ionize"
+domains/physics/modern-physics/electron-configuration-aufbau-principle.md	old:q:2	0	0	noted	writer flag 19: keys 4s lower than 3d in multi-electron atoms as true; holds for K/Ca, not for transition-metal atoms/ions; textbook simplification, left

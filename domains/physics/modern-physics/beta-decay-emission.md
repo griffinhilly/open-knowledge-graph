@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 In beta-minus decay, a neutron converts to a proton, emitting an electron (beta particle) and an antineutrino: n → p + e⁻ + ν̄ₑ. The energy is shared stochastically between the electron and antineutrino, explaining the continuous electron energy spectrum. Beta decay occurs in neutron-rich nuclei to increase the proton-neutron ratio toward stability.
 
+## How It's Best Learned
+Put an alpha energy spectrum next to a beta spectrum: one sharp line against a broad curve that ends near Q. Work the kinematics of a hypothetical two-body decay n → p + e⁻ to show the electron energy would be fixed. Then add the antineutrino and check lepton number on both sides of n → p + e⁻ + ν̄ₑ.
+
+## Common Misconceptions
+- The emitted electron was inside the nucleus before the decay. (The electron and antineutrino are created at the moment a neutron turns into a proton.)
+- Every beta electron from a given isotope should carry the full Q-value. (Q is shared among the electron, the antineutrino and the recoiling nucleus, so the electron's energy ranges from near zero up to about Q.)
+- Whether a neutrino or an antineutrino is emitted is a naming convention. (Lepton number conservation requires a particle with L = −1 to accompany the electron, and that particle is an electron antineutrino.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ In beta-minus decay, a neutron converts to a proton, emitting an electron (beta 
 - question: "Beta-minus decay is driven by the strong nuclear force, which is responsible for converting a neutron into a proton within the nucleus."
   type: true-false
   answer: false
-  explanation: "False. Beta decay is mediated exclusively by the weak nuclear force. The strong force binds nucleons together and governs alpha decay (via tunneling), but it cannot change quark flavor—which is precisely what happens in beta decay: a down quark in the neutron converts to an up quark, changing it into a proton. Only the weak force (via W⁻ boson exchange) mediates this flavor-changing process. This is why beta decay is so much slower than alpha decay: the weak interaction has a very short range and small coupling constant, producing lifetimes ranging from milliseconds to billions of years depending on the nucleus."
+  explanation: "False. Beta decay is mediated exclusively by the weak nuclear force. The strong force binds nucleons together and governs alpha decay (via tunneling), but it cannot change quark flavor—which is precisely what happens in beta decay: a down quark in the neutron converts to an up quark, changing it into a proton. Only the weak force (via W⁻ boson exchange) mediates this flavor-changing process. The weak interaction has a very short range and small coupling constant, and beta-decay lifetimes range from milliseconds to billions of years depending on the nucleus."
 
 - question: "Explain why the electron energy spectrum in beta decay is continuous rather than discrete, and why this observation historically appeared to violate a fundamental conservation law."
   type: short-answer
@@ -70,4 +78,4 @@ The process n → p + e⁻ + ν̄_e produces three particles in the final state.
 
 The **antineutrino** ν̄_e is required by lepton number conservation. The initial nucleus contains no leptons (lepton number L = 0). An electron carries L = +1, so to balance the books, a particle with L = −1 must be emitted: an electron antineutrino. The antineutrino has nearly zero mass and interacts only through the weak force, so it escapes the detector essentially without trace — yet its existence is proved by the continuous spectrum. The "missing" energy and momentum are carried by the invisible antineutrino.
 
-Beta decay is mediated by the **weak nuclear force** — neither the strong force, electromagnetic force, nor gravity can convert a neutron to a proton. This is why beta decay is much slower than alpha decay (which proceeds via the strong force) and produces a range of lifetimes from milliseconds to billions of years depending on the nucleus. Nuclei to the neutron-rich side of the valley of nuclear stability undergo beta-minus decay; those to the proton-rich side undergo beta-plus decay (p → n + e⁺ + ν_e) or electron capture. Both are driven by the same weak interaction and move the nucleus toward the stable valley.
+Beta decay is mediated by the **weak nuclear force** — neither the strong force, electromagnetic force, nor gravity can convert a neutron to a proton. Beta-decay lifetimes range from milliseconds to billions of years depending on the nucleus. Nuclei to the neutron-rich side of the valley of nuclear stability undergo beta-minus decay; those to the proton-rich side undergo beta-plus decay (p → n + e⁺ + ν_e) or electron capture. Both are driven by the same weak interaction and move the nucleus toward the stable valley.

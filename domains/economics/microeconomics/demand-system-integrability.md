@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Not all demand functions can come from maximizing a utility function; they must satisfy integrability conditions (Slutsky symmetry, negative semi-definiteness). These conditions ensure the demand system is consistent with optimization. Testing whether observed demand satisfies integrability reveals whether consumer behavior is rational without knowing preferences.
 
+## How It's Best Learned
+Compute a Slutsky matrix by hand for Cobb-Douglas demands, x₁ = a·m/p₁ and x₂ = (1−a)·m/p₂. Both cross terms come out to a(1−a)m/(p₁p₂), and each own-price term is negative. Then see why a real symmetry test needs three or more goods: with two goods, budget balance and homogeneity of degree zero force the matrix to be symmetric on their own.
+
+## Common Misconceptions
+- Slutsky symmetry says the ordinary cross-price effects are equal. (Symmetry applies to compensated effects; the uncompensated derivatives ∂x_i/∂p_j and ∂x_j/∂p_i can differ because of income effects.)
+- Downward-sloping demand curves are enough to show that demand comes from utility maximization. (Integrability needs the whole Slutsky matrix to be symmetric and negative semi-definite, which downward-sloping demands do not guarantee.)
+- Negative semi-definiteness means every compensated cross-price effect is negative. (It requires the own-price terms to be non-positive and the matrix to have no positive eigenvalues; cross terms can be positive, as they are for substitutes.)
+
 ## Questions
 
 ```yaml

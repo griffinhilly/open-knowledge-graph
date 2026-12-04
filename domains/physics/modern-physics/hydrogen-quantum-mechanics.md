@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The quantum mechanical hydrogen atom reproduces Bohr's energy levels En = −13.6 eV/n² without assuming circular orbits. Solutions yield three quantum numbers: n (principal, determines energy), ℓ (orbital angular momentum), and mℓ (z-component of angular momentum). Wavefunctions describe probability clouds (orbitals), not trajectories. This approach extends naturally to multi-electron atoms and molecules.
 
+## How It's Best Learned
+Follow the separation of variables step by step: substitute ψ = R(r)Y_ℓ^m(θ,φ) into the Schrödinger equation and note which condition produces each quantum number, such as single-valuedness in φ giving integer m_ℓ. Then count states for n = 1, 2 and 3 by summing 2ℓ + 1 over the allowed ℓ, and confirm the totals 1, 4 and 9.
+
+## Common Misconceptions
+- Quantum mechanics keeps Bohr's orbits of radius a₀n². (The electron has a probability distribution over many radii, not an orbit.)
+- The 1s state carries one unit of angular momentum, as in Bohr's model. (The 1s state has ℓ = 0, so its orbital angular momentum is zero.)
+- The magnitude of the orbital angular momentum is ℓℏ. (The magnitude is ℏ√(ℓ(ℓ+1)); ℓℏ is the largest z-component.)
+- The n² degeneracy follows from spherical symmetry alone. (Spherical symmetry gives the (2ℓ + 1)-fold degeneracy in m_ℓ; equal energies across different ℓ come from an extra symmetry of the 1/r potential.)
+
 ## Questions
 
 ```yaml

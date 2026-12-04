@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Molecular degrees of freedom include translational (3), rotational (2 for linear, 3 for nonlinear), and vibrational (2 per mode). The equipartition theorem states each quadratic degree of freedom contributes (1/2)kT to average energy. This predicts heat capacity: Cv = (f/2)R for f degrees of freedom.
 
+## How It's Best Learned
+Make a counting table for He, N₂ and H₂O with columns for translational, rotational and vibrational quadratic terms, and predict each gas's fully classical C_V. Then set N₂'s prediction of (7/2)R beside its measured room-temperature value of about (5/2)R, and explain the gap by comparing kT with the energy spacing of each mode.
+
+## Common Misconceptions
+- A vibrational mode adds (1/2)R to C_V, the same as a rotation. (A vibration has both kinetic and potential energy terms, so a fully active mode adds R per mole.)
+- Equipartition holds for every mode at every temperature. (It applies only when kT is large compared with a mode's energy spacing. N₂'s vibration stays frozen at room temperature.)
+- A diatomic molecule has three rotational degrees of freedom. (Rotation about the bond axis has a negligible moment of inertia, so its energy levels are too widely spaced to excite. Only two rotations count.)
+- The number of degrees of freedom is three times the number of atoms. (3N counts coordinates. For equipartition, each vibrational mode supplies two quadratic terms, so a fully active diatomic has f = 7 rather than 6.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Molecular degrees of freedom include translational (3), rotational (2 for linear
   answer: 0
   explanation: "Heat capacity C_V = (f/2)R, where f is the number of active degrees of freedom. A monatomic gas has f = 3, so C_V = (3/2)R. A diatomic gas with active translation and rotation has f = 5, so C_V = (5/2)R. Since the diatomic gas requires more energy per mole per degree of temperature rise, the same amount of heat produces a smaller temperature increase in the diatomic gas. The monatomic gas, with fewer modes to distribute energy into, heats up faster."
 
-- question: "According to the equipartition theorem, a diatomic gas at very high temperature (where vibrational modes are fully active) should have C_V = (7/2)R at most temperatures."
+- question: "A diatomic gas such as N₂ has C_V = (7/2)R at most ordinary temperatures, because its vibrational mode adds two quadratic degrees of freedom."
   type: true-false
   answer: false
   explanation: "C_V = (7/2)R only when all 7 degrees of freedom (3 translational, 2 rotational, 2 vibrational) are active. But degrees of freedom freeze out at low temperatures — a quantum effect. At room temperature, vibrational modes are frozen (kT ≪ ℏω_vib), giving C_V ≈ (5/2)R. Only at high temperatures where kT ≫ ℏω_vib does the full (7/2)R emerge. Classical physics predicts (7/2)R at all temperatures; the observed staircase in C_V vs. T requires quantum mechanics."
@@ -70,4 +79,4 @@ For a **monatomic ideal gas** (He, Ne, Ar), the only motion is translation in th
 
 For a **diatomic molecule** (N₂, O₂, HCl), the molecule can also rotate. A dumbbell-shaped molecule has 2 independent rotation axes (perpendicular to the bond) — rotation about the bond axis has negligible moment of inertia and is quantum mechanically frozen out at ordinary temperatures. Each rotation contributes ½kT (rotational kinetic energy only, no potential term), adding 2 × ½kT. So at moderate temperatures, C_V = (3/2 + 2/2)R = **(5/2)R**. At high temperatures, the two atoms also vibrate along the bond. A vibration has both kinetic energy (½μẋ²) and potential energy (½kx²), contributing 2 × ½kT — so each vibrational mode adds a full kT. With vibration active, C_V = (5/2 + 2/2)R = **(7/2)R**.
 
-The crucial experimental observation is that **degrees of freedom freeze out** at low temperatures. This is a quantum effect: if kT ≪ ℏω for a given mode (where ω is the mode's characteristic frequency), the mode stays in its quantum ground state and contributes nothing to the heat capacity. Vibrational modes have the highest frequencies (ℏω_vib ~ 0.1–0.5 eV), so they freeze out first — room temperature N₂ has C_V ≈ (5/2)R, not (7/2)R, because 300 K is too cold to excite vibrations. Rotational modes freeze out at much lower temperatures (ℏω_rot ~ 10⁻³ eV), so they are always active for diatomic gases above ~100 K. This stepwise activation of degrees of freedom, seen as a staircase in C_V vs. temperature plots, was a puzzle for classical physics and required quantum mechanics to explain.
+The crucial experimental observation is that **degrees of freedom freeze out** at low temperatures. This is a quantum effect: if kT ≪ ℏω for a given mode (where ω is the mode's characteristic frequency), the mode stays in its quantum ground state and contributes nothing to the heat capacity. Vibrational modes have the highest frequencies (ℏω_vib ~ 0.1–0.5 eV), so they freeze out first — room temperature N₂ has C_V ≈ (5/2)R, not (7/2)R, because 300 K is too cold to excite vibrations. Rotational modes freeze out at much lower temperatures (ℏω_rot ~ 10⁻³ eV), so they are active for most diatomic gases above ~100 K (hydrogen, the lightest, needs closer to room temperature). This stepwise activation of degrees of freedom, seen as a staircase in C_V vs. temperature plots, was a puzzle for classical physics and required quantum mechanics to explain.

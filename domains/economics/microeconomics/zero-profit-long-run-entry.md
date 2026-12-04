@@ -23,6 +23,12 @@ In the long run with free entry and exit, firms earning positive profits attract
 ## How It's Best Learned
 Trace the adjustment process: start with positive (or negative) profits, observe entry (or exit), and follow how supply shifts until zero-profit equilibrium is reached. Examine how industry size responds to shifts in demand or technology.
 
+## Common Misconceptions
+- Zero economic profit means the firm earns no money. (Economic profit subtracts the opportunity cost of the owner's time and capital, so accounting profit is usually positive when economic profit is zero.)
+- A permanent rise in demand keeps the price higher in a constant-cost industry. (Entry brings the price back to minimum ATC; the industry grows through more firms, not a higher price.)
+- Each firm grows larger when the industry expands. (In a constant-cost industry each firm still produces at minimum ATC, and the added output comes from new firms, N = Q*/q*.)
+- Free entry means anyone can enter instantly at no cost. (It means no barriers stop new firms from entering over time; entrants still pay the same costs as incumbents.)
+
 ## Questions
 
 ```yaml

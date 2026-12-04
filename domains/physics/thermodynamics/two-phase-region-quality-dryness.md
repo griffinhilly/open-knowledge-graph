@@ -23,15 +23,13 @@ status: validated
 ## Core Idea
 The two-phase region on a phase diagram contains a mixture of liquid and vapor at saturation conditions. Quality (x), or dryness fraction, is the fraction by mass that is vapor: x = m_vapor / m_total. Intensive properties in the two-phase region are weighted averages: u = u_f + x·u_fg.
 
-## Explainer
+## How It's Best Learned
+Mark a state inside the dome on a T-v diagram and read quality as a lever: x = (v − v_f)/(v_g − v_f). For water at 200 kPa (v_f ≈ 0.00106 and v_g ≈ 0.886 m³/kg) with v = 0.5 m³/kg, x ≈ 0.56. Then compute the share of the volume that is vapor: about 99.9%, although vapor is only 56% of the mass.
 
-The two-phase region sits inside the dome-shaped area on a phase diagram, bounded by the saturated liquid line (subscript f) and the saturated vapor line (subscript g). From your study of phase diagrams and latent heat, you know that crossing a phase boundary at constant pressure requires absorbing latent heat with no temperature change. The two-phase region is precisely that plateau: inside the dome, temperature and pressure are not independent — fixing one fixes the other. The state of the mixture cannot be described by temperature or pressure alone, because two systems at the same temperature and pressure can have completely different proportions of liquid and vapor.
-
-**Quality**, x (also called the **dryness fraction**), fills this gap: x = m_vapor / m_total. A quality of 0 means saturated liquid — every bit of the substance is liquid, just at the threshold of beginning to boil. A quality of 1 means saturated vapor — fully evaporated, at the boundary of the vapor region. A quality of 0.8 means 80% of the mass is vapor and 20% is liquid, both phases coexisting at the saturation temperature for that pressure. Quality is therefore a second coordinate you need alongside temperature (or pressure) to fully specify any state inside the dome.
-
-With quality defined, any **intensive property** of the mixture is calculated as a weighted average between the saturated-liquid value and the saturated-vapor value. The general form is: property = property_f + x · property_fg, where the subscript fg denotes the difference (g minus f) across the phase transition. For internal energy: u = u_f + x · u_fg. The same formula applies to enthalpy h, entropy s, and specific volume v. The subscript fg is a bookkeeping shortcut — u_fg is not a separate physical quantity, just the span from liquid to vapor that quality scales along.
-
-The practical significance of quality appears immediately in steam power cycles. A steam turbine expands high-pressure steam into the two-phase region; the work produced depends on the enthalpy drop, which requires knowing the exit quality. Wet steam at low quality (say x = 0.70) means large droplets of liquid impinging on turbine blades at high velocity, causing erosion and reducing efficiency. Engineers design turbines to maintain exit quality above roughly 0.85–0.90. The concept you just learned — that quality encodes what fraction of the mass has completed the phase transition — is exactly what connects the thermodynamic calculations to the physical reality of what is happening inside the machine.
+## Common Misconceptions
+- Quality is the fraction of the volume taken up by vapor. (It is a mass fraction. Vapor can fill almost all of the volume while making up well under half the mass.)
+- Quality also describes superheated vapor and compressed liquid. (x is defined only inside the two-phase region, where it runs from 0 to 1.)
+- Temperature and pressure together fix the state of a wet mixture. (Inside the dome they are linked, so a second independent property such as x, v or h is needed.)
 
 ## Questions
 
@@ -56,3 +54,13 @@ The practical significance of quality appears immediately in steam power cycles.
   answer: "Inside the two-phase dome, temperature and pressure are not independent — each pressure has exactly one saturation temperature. Knowing both T and P still leaves the quality unknown. A mixture at the same T and P could be anywhere from saturated liquid (x=0) to saturated vapor (x=1), so a third property (quality, or any one intensive property) is needed to fix the state."
   explanation: "This is unlike the superheated or compressed-liquid regions, where T and P together uniquely specify the state. The two-phase region is the exception, and quality is the variable that resolves the ambiguity."
 ```
+
+## Explainer
+
+The two-phase region sits inside the dome-shaped area on a phase diagram, bounded by the saturated liquid line (subscript f) and the saturated vapor line (subscript g). From your study of phase diagrams and latent heat, you know that crossing a phase boundary at constant pressure requires absorbing latent heat with no temperature change. The two-phase region is precisely that plateau: inside the dome, temperature and pressure are not independent — fixing one fixes the other. The state of the mixture cannot be described by temperature or pressure alone, because two systems at the same temperature and pressure can have completely different proportions of liquid and vapor.
+
+**Quality**, x (also called the **dryness fraction**), fills this gap: x = m_vapor / m_total. A quality of 0 means saturated liquid — every bit of the substance is liquid, just at the threshold of beginning to boil. A quality of 1 means saturated vapor — fully evaporated, at the boundary of the vapor region. A quality of 0.8 means 80% of the mass is vapor and 20% is liquid, both phases coexisting at the saturation temperature for that pressure. Quality is therefore a second coordinate you need alongside temperature (or pressure) to fully specify any state inside the dome.
+
+With quality defined, any **intensive property** of the mixture is calculated as a weighted average between the saturated-liquid value and the saturated-vapor value. The general form is: property = property_f + x · property_fg, where the subscript fg denotes the difference (g minus f) across the phase transition. For internal energy: u = u_f + x · u_fg. The same formula applies to enthalpy h, entropy s, and specific volume v. The subscript fg is a bookkeeping shortcut — u_fg is not a separate physical quantity, just the span from liquid to vapor that quality scales along.
+
+The practical significance of quality appears immediately in steam power cycles. A steam turbine expands high-pressure steam into the two-phase region; the work produced depends on the enthalpy drop, which requires knowing the exit quality. Wet steam at low quality (say x = 0.70) means large droplets of liquid impinging on turbine blades at high velocity, causing erosion and reducing efficiency. Engineers design turbines to maintain exit quality above roughly 0.85–0.90. The concept you just learned — that quality encodes what fraction of the mass has completed the phase transition — is exactly what connects the thermodynamic calculations to the physical reality of what is happening inside the machine.

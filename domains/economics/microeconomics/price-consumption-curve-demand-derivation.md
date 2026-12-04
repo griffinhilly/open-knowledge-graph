@@ -26,6 +26,11 @@ The price consumption curve (or price expansion path) shows how a consumer's opt
 ## How It's Best Learned
 Rotate the budget line by changing the price of one good; find new optimum each time; plot the resulting price-quantity points to see the demand curve emerge.
 
+## Common Misconceptions
+- The price consumption curve and the demand curve are the same graph. (The PCC lies in goods space, with X and Y on the axes; the demand curve plots the price of X against the quantity of X, using points read from the PCC.)
+- The price consumption curve and the income consumption curve show the same thing. (The PCC varies one price with income fixed; the income consumption curve varies income with prices fixed and leads to Engel curves.)
+- When the price of X falls, the consumer must buy less Y. (The quantity of Y can rise, fall or stay the same depending on preferences; with Cobb-Douglas preferences it stays the same.)
+
 ## Questions
 
 ```yaml
@@ -43,11 +48,11 @@ Rotate the budget line by changing the price of one good; find new optimum each 
   type: multiple-choice
   options:
     - "The demand curve is perfectly elastic — they are infinitely sensitive to price"
-    - "The demand curve is perfectly inelastic — quantity demanded does not change with price"
+    - "The demand curve slopes downward but is inelastic — with no substitution effect, quantity responds to price only through the income effect"
     - "The demand curve slopes upward — lower prices mean they buy less X to maintain the ratio"
     - "The demand curve cannot be derived using the price consumption curve method"
   answer: 1
-  explanation: "L-shaped indifference curves mean the consumer always consumes X and Y in a fixed ratio regardless of relative prices. When the price of X falls, the budget line rotates but the optimal ratio doesn't change — only total spending adjusts. The quantity of X consumed stays constant: perfectly inelastic demand. The preference geometry directly determines demand curve shape."
+  explanation: "L-shaped indifference curves mean the consumer always consumes X and Y in a fixed ratio regardless of relative prices, so x = y = m/(pₓ + p_y). When the price of X falls, the budget line rotates but the optimal ratio doesn't change, so there is no substitution effect; the consumer buys more of both goods only because real income rises. The price elasticity is −pₓ/(pₓ + p_y), which is below 1 in absolute value: demand is inelastic, but not perfectly inelastic. The preference geometry directly determines demand curve shape."
 
 - question: "The shape of a consumer's demand curve reflects the shape of their underlying indifference curves."
   type: true-false
@@ -73,4 +78,4 @@ Start with a concrete setup: a consumer choosing between coffee (good X) and oth
 
 Deriving the **demand curve** is a direct translation. Each point on the PCC tells you the price of coffee and the optimal quantity of coffee at that price. Plot these (price, quantity) pairs on a separate graph with price on the vertical axis and quantity on the horizontal. The resulting curve *is* the demand curve. This derivation matters because it reveals that demand curves are not arbitrary—they are the observable consequence of utility maximization under a budget constraint. The shape of the demand curve reflects the shape of the underlying indifference curves.
 
-The PCC also reveals how preference structure drives demand elasticity. If indifference curves are L-shaped (perfect complements, like left and right shoes), the consumer always buys the goods in fixed proportions regardless of price—the demand curve is inelastic. If the consumer readily substitutes coffee for other goods when its price rises (indifference curves with high curvature), the demand curve will be more elastic. The connection between the geometry of preferences and the slope of the demand curve is one of the deeper insights this construction provides.
+The PCC also reveals how preference structure drives demand elasticity. If indifference curves are L-shaped (perfect complements, like left and right shoes), the consumer always buys the goods in fixed proportions regardless of price—the demand curve is inelastic. If the consumer readily substitutes coffee for other goods when its price rises (indifference curves with little curvature), the demand curve will be more elastic. The connection between the geometry of preferences and the slope of the demand curve is one of the deeper insights this construction provides.

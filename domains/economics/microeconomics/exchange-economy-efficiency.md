@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 In pure exchange, Pareto efficiency requires marginal rates of substitution equal across all consumers at each good (no mutually beneficial trades remain). The contract curve in an Edgeworth box traces Pareto-efficient allocations. Competitive equilibrium allocations are Pareto efficient (first welfare theorem), and any Pareto-efficient allocation is a competitive equilibrium for some endowment distribution (second welfare theorem). Efficiency doesn't guarantee equity.
 
+## How It's Best Learned
+Draw an Edgeworth box with a starting endowment off the contract curve. Shade the lens between the two indifference curves through that point, then draw a price line through the endowment and find where each person's best bundle on it lies. Adjust the price until the two choices match, and check that the curves are tangent there. Repeat from another endowment and see the market land on a different point of the contract curve.
+
+## Common Misconceptions
+- A Pareto-efficient allocation is a fair one. (An allocation that gives one person almost everything can still be Pareto efficient; efficiency says nothing about distribution.)
+- There is one Pareto-efficient allocation, the best one. (The contract curve contains many efficient allocations, and choosing among them takes a judgment about distribution.)
+- Moving from an inefficient allocation to any efficient one makes everyone better off. (Some efficient allocations leave a person worse off than at the starting point; the efficient points that help both people lie on the part of the contract curve inside the lens.)
+- The second welfare theorem says markets will reach whatever allocation society wants. (It says an efficient allocation can be reached as a competitive equilibrium after a suitable lump-sum redistribution of endowments; without that redistribution, markets reach the point the starting endowments lead to.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ In pure exchange, Pareto efficiency requires marginal rates of substitution equa
   answer: true
   explanation: "This is the key mechanism behind the First Welfare Theorem. Every utility-maximizing consumer sets their MRS equal to the price ratio (MRS_xy = p_x/p_y), since that is the condition for an interior optimum. Because all consumers face the same price ratio, they all set MRS equal to the same number — MRS values are equalized across all consumers without anyone needing to know others' preferences. This is the formal content of the claim that competitive markets achieve Pareto efficiency automatically."
 
-- question: "A Pareto-efficient allocation is typically the most desirable outcome because hardly anyone can be made better off without harming another."
+- question: "A Pareto-efficient allocation is typically the most desirable outcome because no one can be made better off without harming another."
   type: true-false
   answer: false
   explanation: "Pareto efficiency says nothing about who gets what — it only rules out wasteful allocations where mutual improvements are possible. The contract curve contains many Pareto-efficient allocations, ranging from extremely egalitarian to highly concentrated. An allocation where one person has everything and everyone else has nothing can be Pareto efficient (no improvement is possible without harming the person with everything). Equity and efficiency are orthogonal concepts: 'efficient' does not mean 'fair,' and 'most desirable' depends on distributional values that Pareto efficiency does not capture."

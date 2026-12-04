@@ -25,6 +25,12 @@ The binding energy BE = (Z·m_p + N·m_n − M)c² is the energy released in ass
 ## How It's Best Learned
 Calculate binding energies for a few nuclei using atomic mass tables. Plot binding energy per nucleon versus mass number to visualize the curve.
 
+## Common Misconceptions
+- A nucleus with more total binding energy is always more stable. (Total binding energy grows with A, so comparisons use binding energy per nucleon, which peaks near iron and nickel.)
+- Binding energy is extra energy stored in the nucleus, so it makes the nucleus heavier. (Binding energy is released when the nucleus forms; a larger binding energy means a larger mass defect and a lighter nucleus.)
+- Splitting any nucleus costs energy, since you must overcome its binding. (Splitting a heavy nucleus releases energy when the fragments have higher binding energy per nucleon than the parent.)
+- Stable heavy nuclei have equal numbers of protons and neutrons, as light ones do. (Stable heavy nuclei have more neutrons than protons; the extra neutrons add strong-force binding without adding Coulomb repulsion.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +57,7 @@ Calculate binding energies for a few nuclei using atomic mass tables. Plot bindi
 - question: "Heavy stable nuclei (like lead or bismuth) have roughly equal numbers of protons and neutrons, just as light nuclei like helium-4 do."
   type: true-false
   answer: false
-  explanation: "For light nuclei, N ≈ Z is stable. But for heavier nuclei, the stability curve curves above the N = Z line: heavy stable nuclei have more neutrons than protons. The reason is electrostatic repulsion: as Z increases, the cumulative proton-proton repulsion becomes substantial and destabilizes the nucleus. Extra neutrons provide additional strong-force binding without adding to the Coulomb repulsion, diluting the proton density. Bismuth-209 (the heaviest stable nucleus) has 83 protons and 126 neutrons. Nuclei on the N = Z line at high mass number are unstable and undergo beta-plus decay or proton emission."
+  explanation: "For light nuclei, N ≈ Z is stable. But for heavier nuclei, the stability curve curves above the N = Z line: heavy stable nuclei have more neutrons than protons. The reason is electrostatic repulsion: as Z increases, the cumulative proton-proton repulsion becomes substantial and destabilizes the nucleus. Extra neutrons provide additional strong-force binding without adding to the Coulomb repulsion, diluting the proton density. Lead-208 (the heaviest stable nucleus) has 82 protons and 126 neutrons. Nuclei on the N = Z line at high mass number are unstable and undergo beta-plus decay or proton emission."
 
 - question: "The binding energy of a nucleus represents the energy that must be supplied to completely disassemble it into free, separated protons and neutrons."
   type: true-false

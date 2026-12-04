@@ -1,0 +1,94 @@
+domains/physics/thermodynamics/avogadro-constant-molar-mass.md	how	4	0	ok
+domains/physics/thermodynamics/avogadro-constant-molar-mass.md	mis	8	0	ok
+domains/physics/thermodynamics/avogadro-constant-molar-mass.md	old:ex	1	1	fixed	"one mole of carbon-12 weighs exactly 12 grams": exact only before the 2019 SI redefinition; added that it is now 12 g to within about one part in a billion (writer flag)
+domains/physics/thermodynamics/avogadro-constant-molar-mass.md	old:q:1:options	1	1	fixed	Keyed option C said the mole "is defined" by 12 g of carbon-12; changed to "was defined (until 2019)" to match the Explainer and Q3 (writer flag). Also noted only: Explainer says the amu "is defined as" 1 g/mol / N_A; it is defined as 1/12 of a C-12 atom; left
+domains/physics/thermodynamics/chemical-potential-thermodynamic.md	how	3	0	ok
+domains/physics/thermodynamics/chemical-potential-thermodynamic.md	mis	8	1	fixed	Bullet 1 used osmosis to refute "matter flows from high to low concentration", but in osmosis water still moves down its own concentration gradient, so it is no counterexample; replaced with liquid-vapor equilibrium (equal mu, very unequal concentrations), which the file's Q2 already states
+domains/physics/thermodynamics/chemical-potential-thermodynamic.md	old:q:4:explanation	0	0	ok	noted only: says osmotic flow is "against the concentration gradient"; true for the solute gradient, not water's; loose rather than false; left
+domains/physics/thermodynamics/coefficient-of-performance-refrigeration.md	how	4	0	ok
+domains/physics/thermodynamics/coefficient-of-performance-refrigeration.md	mis	8	0	ok
+domains/physics/thermodynamics/coefficient-of-performance-refrigeration.md	old:q:4:explanation	1	1	fixed	"moving heat from a warmer reservoir to an even warmer one" -> "from a cold reservoir to a slightly warmer one" (writer flag); also replaced banned word "leverage" in the same sentence
+domains/physics/thermodynamics/compressibility-factor-and-reduced-properties.md	how	4	0	ok
+domains/physics/thermodynamics/compressibility-factor-and-reduced-properties.md	mis	8	0	ok
+domains/physics/thermodynamics/convection-natural-and-forced.md	how	4	0	ok
+domains/physics/thermodynamics/convection-natural-and-forced.md	mis	8	0	ok
+domains/physics/thermodynamics/critical-point-and-supercritical-fluids.md	how	3	0	ok
+domains/physics/thermodynamics/critical-point-and-supercritical-fluids.md	mis	8	0	ok
+domains/physics/thermodynamics/critical-point-and-supercritical-fluids.md	old:q:0:options	1	1	fixed	Keyed option B said no phase boundary is crossed "regardless of further pressure or temperature changes"; cooling below T_c at low pressure crosses one. Now "no liquid-vapor boundary is crossed as long as it stays above T_c", matching the explanation (writer flag)
+domains/physics/thermodynamics/critical-point-and-supercritical-fluids.md	old:q:3:explanation	1	1	fixed	Said diffusivity is "comparable to gases"; supercritical diffusivity is typically about 100x below a gas and 10-100x above a liquid. Now "gas-like viscosity and diffusivity far higher than a liquid's" (writer flag)
+domains/physics/thermodynamics/critical-point-and-supercritical-fluids.md	old:ex	1	1	fixed	Same diffusivity error ("the diffusivity and viscosity of a gas"); now gas-like viscosity with diffusivity between liquid and gas (writer flag)
+domains/physics/thermodynamics/daltons-law-mixtures.md	how	3	0	ok
+domains/physics/thermodynamics/daltons-law-mixtures.md	mis	8	0	ok
+domains/physics/thermodynamics/daltons-law-mixtures.md	old:ex	1	1	fixed	"for ideal or nearly-ideal gases ... it is exact": exact only for ideal gases; now "exact for ideal gases, a close approximation for real gases at moderate conditions" (writer flag)
+domains/physics/thermodynamics/degrees-of-freedom-and-heat-capacity.md	how	3	0	ok
+domains/physics/thermodynamics/degrees-of-freedom-and-heat-capacity.md	mis	8	0	ok
+domains/physics/thermodynamics/degrees-of-freedom-and-heat-capacity.md	old:q:2:question	1	1	fixed	Statement was self-contradictory ("at very high temperature (where vibration is fully active) ... at most temperatures") and, as written, classical equipartition does predict 7/2 R, so the false key was unsound. Reworded to "A diatomic gas such as N2 has C_V = (7/2)R at most ordinary temperatures..."; key false and explanation unchanged (writer flag)
+domains/physics/thermodynamics/degrees-of-freedom-and-heat-capacity.md	old:ex	1	1	fixed	Rotation "always active for diatomic gases above ~100 K": H2's rotational contribution is not fully on until near room temperature; now "most diatomic gases", with the hydrogen exception (writer flag)
+domains/physics/thermodynamics/enthalpy-definition-and-significance.md	how	4	0	ok
+domains/physics/thermodynamics/enthalpy-definition-and-significance.md	mis	8	0	ok
+domains/physics/thermodynamics/enthalpy-definition-and-significance.md	old:q:0:explanation	1	1	fixed	Said combustion "produces gas, volume increases, PdV > 0, so |dH| > |dU|"; CH4 + 2O2 -> CO2 + 2H2O(l) takes 3 mol gas to 1, so PdV < 0 and that is why dH is more negative. Rewrote that sentence (writer flag)
+domains/physics/thermodynamics/enthalpy-definition-and-significance.md	old:q:0:options	1	1	fixed	Keyed option B said dH "includes the PdV expansion work done against the atmosphere"; now "PdV work exchanged with the atmosphere as the gas volume changes" (writer flag)
+domains/physics/thermodynamics/entropy-and-second-law-irreversibility.md	how	4	0	ok
+domains/physics/thermodynamics/entropy-and-second-law-irreversibility.md	mis	8	0	ok
+domains/physics/thermodynamics/entropy-definition-and-calculation.md	how	3	0	ok
+domains/physics/thermodynamics/entropy-definition-and-calculation.md	mis	8	0	ok
+domains/physics/thermodynamics/heat-capacity-constant-volume-pressure.md	how	3	0	ok
+domains/physics/thermodynamics/heat-capacity-constant-volume-pressure.md	mis	8	0	ok
+domains/physics/thermodynamics/heat-capacity-constant-volume-pressure.md	old:core	1	1	fixed	"heat also does flow work": a closed gas at constant pressure does expansion (boundary) work; flow work is the open-system term. Changed to "expansion work" (writer flag)
+domains/physics/thermodynamics/heat-engine-efficiency-and-carnot.md	how	3	0	ok
+domains/physics/thermodynamics/heat-engine-efficiency-and-carnot.md	mis	8	0	ok
+domains/physics/thermodynamics/heat-engine-efficiency-and-carnot.md	old:ex	1	1	fixed	"between a flame at roughly 800 K": coal flames are far hotter; ~800 K is the steam temperature, which is the relevant T_H. Changed "a flame" to "steam" (writer flag)
+domains/physics/thermodynamics/heat-transfer-conduction-fourier.md	how	4	0	ok
+domains/physics/thermodynamics/heat-transfer-conduction-fourier.md	mis	8	0	ok
+domains/physics/thermodynamics/heat-transfer-conduction-fourier.md	old:q:3:answer	0	0	ok	noted only: true-false keyed true that wet clothing feels colder "primarily" because of water's conductivity; evaporative cooling also matters, so "primarily" is debatable but not certainly wrong; left (writer flag)
+domains/physics/thermodynamics/heat-transfer-conduction-fourier.md	old:q:4:explanation	0	0	ok	noted only: calls Fourier's law "integral calculus"; it is a differential law that is integrated to get R_th; loose, left (writer flag)
+domains/physics/thermodynamics/heat-transfer-convection.md	how	2	0	ok
+domains/physics/thermodynamics/heat-transfer-convection.md	old:mis	2	2	fixed	Bullet 1 listed a true statement ("convection requires a fluid ... cannot occur in a solid or vacuum", keyed true in Q3) as a misconception; rewritten as the belief that convection can cross a solid or vacuum, with correction. Bullet 2 was not in belief/correction form; reformatted, content kept (writer flag)
+domains/physics/thermodynamics/heat-transfer-convection.md	old:ex	1	1	fixed	"When Ra exceeds a critical threshold (~10^3), convection becomes vigorous": the critical Rayleigh number (~1708) marks the onset of convection; changed to "convection sets in" (writer flag)
+domains/physics/thermodynamics/joule-thomson-coefficient-and-throttling.md	how	3	0	ok
+domains/physics/thermodynamics/joule-thomson-coefficient-and-throttling.md	mis	8	0	ok
+domains/physics/thermodynamics/joule-thomson-coefficient-and-throttling.md	old:q:2:question	1	1	fixed	"Throttling typically cools a gas, which is why it is used in refrigeration" keyed false; most common gases (N2, O2, Ar, CO2) are below their inversion temperatures at room temperature and do cool, so the statement is true. Reworded to "Throttling cools any gas, whatever its starting temperature" so the false key and existing explanation hold (writer flag)
+domains/physics/thermodynamics/joule-thomson-coefficient-and-throttling.md	old:ex	1	1	fixed	Described a vapor-compression fridge as throttling a "refrigerant gas" and said refrigerant choice depends on inversion temperature; the refrigerant is condensed to liquid and cools by partial flash evaporation. Rewrote that sentence and cut the inversion-temperature claim (writer flag). Core Idea "principle behind refrigeration cycles" left as loose
+domains/physics/thermodynamics/latent-heat-and-phase-change.md	how	4	0	ok
+domains/physics/thermodynamics/latent-heat-and-phase-change.md	mis	8	0	ok
+domains/physics/thermodynamics/latent-heat-and-phase-change.md	old:q:4:answer	1	1	fixed	Sweat "carries away 2260 J" per gram: 2260 J/g is L_v at 100 C; at skin temperature it is about 2400 J/g. Now "about 2400 J" with a short reason (writer flag)
+domains/physics/thermodynamics/latent-heat-and-phase-change.md	old:ex	1	1	fixed	Same 2260 J sweat figure; now "about 2400 J" (writer flag)
+domains/physics/thermodynamics/mayer-relation-cp-cv-difference.md	how	3	0	ok
+domains/physics/thermodynamics/mayer-relation-cp-cv-difference.md	mis	8	0	ok
+domains/physics/thermodynamics/mayer-relation-cp-cv-difference.md	old:core	1	1	fixed	Called the PdV term "flow work"; for a closed gas it is expansion work. Now "the work the gas does as it expands at constant pressure" (writer flag)
+domains/physics/thermodynamics/mayer-relation-cp-cv-difference.md	old:ex	2	2	fixed	"Cp is always larger than Cv for any substance": general relation gives Cp >= Cv, equal where thermal expansion is zero (water near 4 C); fixed. "add 1 mole of heat" unit error (twice) -> "add heat Q to 1 mole of gas" (writer flag)
+domains/physics/thermodynamics/mayer-relation-cp-cv-difference.md	old:q:4:explanation	1	1	fixed	"Cp > Cv for any substance" -> "Cp >= Cv" (writer flag)
+domains/physics/thermodynamics/phase-equilibrium-coexistence.md	q:4:explanation	1	0	ok
+domains/physics/thermodynamics/phase-equilibrium-coexistence.md	old:ex	2	2	fixed	Triple point "defines the kelvin on the International Temperature Scale": outdated since 2019; now "defined the kelvin until the 2019 SI redefinition and remains a fixed point of the ITS". "This is why ice skating is possible": skate pressure lowers the melting point by only a fraction of a degree; replaced with that caveat (writer flag)
+domains/physics/thermodynamics/phase-equilibrium-coexistence.md	old:q:2:explanation	1	1	fixed	Same ice-skating attribution; cut the clause (writer flag). Old How and Misconceptions (generic, not in bullet format) are out of scope; left
+domains/physics/thermodynamics/polytropic-processes-and-exponent.md	how	3	0	ok
+domains/physics/thermodynamics/polytropic-processes-and-exponent.md	mis	6	0	ok
+domains/physics/thermodynamics/radiation-heat-transfer-stefan-boltzmann.md	how	3	0	ok
+domains/physics/thermodynamics/radiation-heat-transfer-stefan-boltzmann.md	mis	8	0	ok
+domains/physics/thermodynamics/radiation-heat-transfer-stefan-boltzmann.md	old:ex	3	3	fixed	(1) Radiation "negligible" at room temperature: a black surface near 300 K has h_rad ~6 W/(m2 K), comparable to natural convection (the new How gets 106 W); now "comparable to or smaller than". (2) Selective coatings are used on solar thermal collectors, not PV panels; fixed. (3) "entire system of stellar classification rests on these two blackbody results" overstated (spectral types rest on absorption lines); clause cut (writer flag)
+domains/physics/thermodynamics/radiation-heat-transfer-stefan-boltzmann.md	old:q:0:explanation	1	1	fixed	Same "negligible near room temperature" claim; now "comparable to or smaller than" (writer flag)
+domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md	how	4	0	ok
+domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md	mis	6	0	ok
+domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md	old:ex	1	1	fixed	"these two entropy-changing tendencies exactly cancel": in a reversible adiabatic process both are zero; now "both entropy sources vanish" (writer flag)
+domains/physics/thermodynamics/reversible-isothermal-expansion.md	how	4	0	ok
+domains/physics/thermodynamics/reversible-isothermal-expansion.md	mis	6	0	ok
+domains/physics/thermodynamics/reversible-isothermal-expansion.md	old:q:3:question	1	1	fixed	Keyed true that the reversible isothermal path gives maximum work "for any expansion between the same two states"; a path using a hotter reservoir can do more. Now "for any isothermal expansion", matching the Explainer (writer flag)
+domains/physics/thermodynamics/subcooled-liquid-and-superheated-vapor.md	how	4	0	ok
+domains/physics/thermodynamics/subcooled-liquid-and-superheated-vapor.md	mis	8	0	ok
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	how	3	0	ok
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	mis	6	0	ok
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	old:core	1	1	fixed	"Conductivity typically increases with temperature in metals" contradicted the file's own Q2 (keyed false) and Explainer; pure metals and crystalline insulators near/above room temperature usually fall with T. Rewrote that sentence (writer flag)
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	old:ex	2	2	fixed	Electron mean free path "hundreds of nanometers" at room temperature: copper's is about 40 nm; now "tens of nanometers (about 40 nm in copper)". Phonon conductors "10-100x lower than metals": diamond beats copper and glass is ~400x lower; now "most insulators far lower ... diamond conducts better than copper" (writer flag)
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	old:q:0:explanation	1	1	fixed	Same "hundreds of nanometers" mean free path; now "tens of nanometers at room temperature" (writer flag)
+domains/physics/thermodynamics/thermal-conductivity-coefficient.md	old:q:4:answer	1	1	fixed	Same "hundreds of nanometers" mean free path; now "tens of nanometers" (writer flag)
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	how	4	0	ok
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	mis	6	0	ok
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	old:core	1	1	fixed	"The triple point is used as the definition of the Kelvin temperature scale": outdated since 2019 (the Explainer says so); now "defined the kelvin until the 2019 SI redefinition" (writer flag)
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	old:q:0:explanation	1	1	fixed	"every substance has exactly one triple point": substances with several solid phases (water, sulfur) have several; now "a solid-liquid-vapor triple point is a single fixed point" (writer flag)
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	old:q:3:explanation	1	1	fixed	"exactly 273.16 K and 611.7 Pa": no longer exact after 2019 and 611.7 Pa is rounded; dropped "exactly" (writer flag)
+domains/physics/thermodynamics/triple-point-and-phase-coexistence.md	old:ex	1	1	fixed	"Every substance has exactly one triple point"; now "Each triple point is a single (T, P) coordinate" (writer flag)
+domains/physics/thermodynamics/two-phase-region-quality-dryness.md	how	4	0	ok
+domains/physics/thermodynamics/two-phase-region-quality-dryness.md	mis	6	0	ok
+domains/physics/thermodynamics/two-phase-region-quality-dryness.md	old:format	0	0	ok	noted only: pre-existing order is Explainer before Questions; new sections sit correctly after Core Idea. parse_topic.py finds Questions by regex, so order does not break the build; not moved
+domains/physics/thermodynamics/virial-equation-and-intermolecular-forces.md	how	3	0	ok
+domains/physics/thermodynamics/virial-equation-and-intermolecular-forces.md	mis	6	0	ok

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Chemical potential μ = (∂G/∂n)_{T,P} is the molar Gibbs free energy of adding one mole to a large system. In equilibrium, chemical potentials of a substance in different phases are equal. Partial molar properties generalize intensive properties to mixtures: V̄ = (∂V/∂n)_{T,P}, H̄ = (∂H/∂n)_{T,P}.
 
+## How It's Best Learned
+List the conjugate pairs (T with S, P with V, μ with N); an imbalance in each intensive variable drives a transfer of its partner until the two sides match. Treat the pure substance, where μ = G/n, before mixtures. Then imagine adding ethanol in small amounts to a fixed amount of water at fixed T and P, plotting total volume against moles of ethanol added: the slope at each point is ethanol's partial molar volume.
+
+## Common Misconceptions
+- Matter always flows from high concentration to low concentration. (It flows from high μ to low μ. At liquid-vapor equilibrium the liquid is far more concentrated than the vapor, yet no net transfer occurs because the two chemical potentials are equal.)
+- Two phases at the same temperature and pressure are automatically in equilibrium. (When matter can move between them, their chemical potentials must also be equal. Otherwise matter transfers until they match or one phase is used up.)
+- A component's partial molar volume equals its molar volume as a pure liquid. (Interactions in the mixture change it. Mixing water and ethanol gives a total volume smaller than the sum of the two pure volumes.)
+- μ is the total Gibbs free energy of the system. (μ is intensive: G per mole for a pure substance, or ∂G/∂nᵢ at fixed T, P and other amounts for a component of a mixture.)
+
 ## Questions
 
 ```yaml

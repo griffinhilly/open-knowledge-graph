@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A square is a shape with four equal sides and four corners (right angles). All sides are the same length. Children learn to find and identify squares in the world around them.
 
+## How It's Best Learned
+Give children paper squares, long rectangles and slanted diamond shapes to test two ways. First fold each shape corner to corner: a square's halves match exactly, while a long rectangle's do not. Then check each corner with the corner of an index card, which the diamond fails. Turn a square onto its point and repeat both tests to show it is still a square.
+
+## Common Misconceptions
+- A square turned onto its point becomes a diamond, a different shape. (Turning does not change the sides or corners, so it is still a square.)
+- Any shape with four equal sides is a square. (A slanted diamond shape can have four equal sides with corners that are not square.)
+- A shape with sides that look about the same is a square. (Close is not enough. All four sides must be the same length.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ A square is a shape with four equal sides and four corners (right angles). All s
   answer: true
   explanation: "Size does not determine whether a shape is a square. As long as all four sides remain equal to each other and all four corners are right angles, the shape is a square — no matter how large or small. A postage stamp and a floor tile can both be squares."
 
-- question: "If a shape has four equal sides, it is expected to be a square."
+- question: "If a shape has four equal sides, it must be a square."
   type: true-false
   answer: false
   explanation: "Four equal sides are necessary but not sufficient. A rhombus (like a diamond shape) also has four equal sides, but its corners are NOT right angles — they come in two angles (acute and obtuse). A square requires BOTH conditions together: four equal sides AND four right-angle corners. Just checking one condition can lead to misidentifying shapes."
