@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0439	RESTORE	-	medium	'generally' arguable: within guideline rates faster loading does raise throughput; explanation rebuts the absolute
+G0440	RESTORE	-	high	'most measurements' garbles the logic; original 'all' is the point being refuted
+G0441	RESTORE	-	high	garbled grammar: 'chemists is expected to choose'
+G0442	RESTORE	-	high	'seldom intermediate' clashes with 'sharp boundary'; original absolute is the claim refuted
+G0443	RESTORE	-	high	'primarily' weakens a true premise; 'generally ... exactly' is awkward
+G0444	KEEP	-	medium	still false: equal molality need not give equal elevation; explanation fits
+G0445	RESTORE	-	medium	'mainly' clashes with 'a shared anion has no effect'; original cleaner
+G0446	KEEP	-	high	still reverses the meaning of Kf; explanation fits
+G0447	RESTORE	-	high	softened claim arguable: dilute aqueous solutions, the usual case, have near-equal values
+G0448	RESTORE	-	high	'mainly shared in the sense' garbles the 'only' contrast; original clear
+G0449	RESTORE	-	medium	'most' is a counting claim the explanation does not address; original cleanly false
+G0450	RESTORE	-	high	'most of the solute that can dissolve' garbles the saturation premise
+G0451	KEEP	-	high	still false: Hund's rule says the opposite; explanation fits
+G0452	RESTORE	-	high	'primarily need ... no other information is required' is self-contradictory
+G0453	RESTORE	-	high	softened claim arguably true: most lab endothermic reactions feel cold; explanation says 'not necessarily'
+G0454	RESTORE	-	high	'should typically' garbled; arguably true for isolated systems
+G0455	KEEP	-	high	still false: pure solids are omitted from K; 'should' reads fine
+G0456	REWRITE	If 5 L of gas A is mixed with 5 L of gas B at the same temperature and pressure and the reaction goes to completion, then the balanced equation must have a 1:1 mole ratio of A to B.	medium	original arguably true (both fully consumed implies 1:1); softened 'react mostly' garbled
+G0457	KEEP	-	medium	still false: spontaneity says nothing about rate; explanation fits
+G0458	KEEP	-	medium	still false: Henry's law uses partial, not total, pressure; explanation fits
+G0459	KEEP	-	medium	still false: Hess's law rests on a state function, not condition-independence
+G0460	KEEP	-	medium	still false: Hess's law holds for any path; explanation fits
+G0461	RESTORE	-	high	garbled: 'half-lives are most equal'
+G0462	KEEP	-	medium	still false: dips occur in nearly every period; explanation fits
+G0463	KEEP	-	high	still false: Maxwell-Boltzmann speed distribution; explanation fits
+G0464	KEEP	-	high	still false: the central atom is generally the least electronegative
+G0465	RESTORE	-	high	softened arguable: in 1:1 reactions smallest moles is limiting; explanation rebuts the rule
+G0466	KEEP	-	high	still false: mass alone cannot set the limiting reagent
+G0467	RESTORE	-	high	softened arguable: many common molecules have no lone pairs on the central atom
+G0468	RESTORE	-	high	'decayed to zero ... largely gone' is contradictory; 87.5% gone is largely gone
+G0469	RESTORE	-	high	softened arguable: everyday oxidations often involve O2; explanation rebuts 'always'
+G0470	RESTORE	-	high	garbled: 'does not change its pH at most'
+G0471	RESTORE	-	medium	'depends mainly on ΔEN' is arguably true; original 'only' is the refuted claim
+G0472	RESTORE	-	medium	'should' readable as 'usually is', which is arguably true; original 'must' cleanly false
+G0473	KEEP	-	high	still false: orders come from experiment, not coefficients
+G0474	KEEP	-	high	still false: Ea and ΔH are independent; explanation fits
+G0475	RESTORE	-	high	softened arguable: many reactions are first order; explanation rebuts the absolute
+G0476	KEEP	-	medium	still false: sigma is stronger than pi; 'mainly one' is harmless
+G0477	RESTORE	-	medium	'generally' is meaningless for a fixed numeric comparison; original reads cleaner
+G0478	RESTORE	-	high	softened arguably true: holds for same-stoichiometry salts; explanation rebuts the absolute
+G0479	RESTORE	-	high	softened arguable: many dissolutions are exothermic; explanation rebuts 'always'
+G0480	RESTORE	-	high	garbled: 'can seldom dissolve any ... under any circumstances'
+G0481	RESTORE	-	high	garbled: 'can seldom meaningfully be used'
+G0482	RESTORE	-	high	softened arguable: 'most acids are dangerous' is a fair claim; explanation rebuts 'all'
+G0483	RESTORE	-	high	softened 'most bases are safe' arguable; explanation rebuts universal safety
+G0484	JUDGE	-	high	softened is true (most known isotopes are radioactive); restore, but explanation's 'most isotopes are stable' is wrong
+G0485	RESTORE	-	high	softened arguable: solid particles are nearly fixed; explanation rebuts 'completely still'
+G0486	RESTORE	-	medium	'generally refers' arguable in everyday class usage; original 'always' cleanly false
+G0487	RESTORE	-	high	softened arguable; explanation gives the condition and rebuts 'always'
+G0488	RESTORE	-	high	softened arguable: water dissolves many substances; explanation rebuts 'all'
+G0489	RESTORE	-	medium	'usually identify' arguable via main-chain convention; explanation rebuts 'always'
+G0490	RESTORE	-	high	softened true per explanation itself: basicity and nucleophilicity 'often correlate'
+G0491	RESTORE	-	high	softened arguably true: two of three alkylation steps raise aqueous basicity
+G0492	RESTORE	-	high	softened arguable: peak count loosely tracks carbon count; explanation rebuts 'always'
+G0493	RESTORE	-	high	softened arguable: methyl shifts are the common textbook case
+G0494	RESTORE	-	high	softened true: CH, CH2 and CH3 all give peaks; only quaternary carbons vanish
+G0495	KEEP	-	high	still false: E and Z are distinct compounds; explanation fits
+G0496	RESTORE	-	high	garbled agreement: 'hydrogen and the leaving group is expected'
+G0497	RESTORE	-	high	softened arguable; explanation argues against 'always overrides Zaitsev'
+G0498	RESTORE	-	medium	'should be chiral' readable as 'usually is', arguably true; original 'must' cleanly false
+G0499	KEEP	-	high	still false: basic epoxide opening goes to the less substituted carbon
+G0500	KEEP	-	high	still false: ether and alcohol reactivity differ; explanation fits
+G0501	KEEP	-	medium	still false: the tetrahedral intermediate is a true intermediate; explanation fits
+G0502	RESTORE	-	high	softened arguably true for common disubstituted alkenes; explanation rebuts 'always'
+G0503	JUDGE	-	medium	restore original; explanation's claim that older IUPAC rules favored the triple bond looks wrong
+G0504	RESTORE	-	medium	softened arguable: in protic solvents halide nucleophilicity and leaving ability correlate
+G0505	RESTORE	-	high	softened arguable (aromatics often give an M+ base peak); explanation rebuts 'always'
+G0506	RESTORE	-	high	softened arguable; explanation rebuts 'always' for the base peak
+G0507	KEEP	-	medium	still false: achirality is conformation-independent; explanation fits
+G0508	RESTORE	-	high	softened true: the two gauche conformers are equal in energy, 2 of 3 staggered forms
+G0509	RESTORE	-	high	softened arguably true: basicity and nucleophilicity often correlate
+G0510	RESTORE	-	high	garbled: 'water primarily slowly decomposes'
+G0511	KEEP	-	high	still false: no link between R/S and the sign of rotation
+G0512	RESTORE	-	high	softened half-true per explanation: more good contributors do add stability
+G0513	KEEP	-	high	still false: disconnections are logical, not reagent-specific
+G0514	KEEP	-	medium	still false: real SN1 gives slight excess inversion; explanation fits
+G0515	RESTORE	-	high	softened arguable: explanation concedes the two track together in aprotic solvents
+G0516	JUDGE	-	medium	softened arguable; explanation's higher/lower priority logic is muddled, rank position decides the label
+G0517	RESTORE	-	high	softened arguably true: most molecules without internal symmetry have 2^n
+G0518	KEEP	-	high	still false: SN2 dominates on primary substrates with hydroxide
+G0519	RESTORE	-	high	softened arguable: label usually flips when the nucleophile takes the leaving group's rank
+G0520	REWRITE	In Williamson ether synthesis, the alkoxide nucleophile must be derived from a primary alcohol, because hindered alkoxides cannot attack the alkyl halide.	medium	both versions arguably true: the hindered partner as alkoxide is the standard heuristic
+G0521	RESTORE	-	high	garbled: 'can seldom be used'
+G0522	KEEP	-	high	still false: Sabatier principle; explanation fits
+G0523	KEEP	-	medium	still false: a non-aromatic category exists; explanation fits
+G0524	RESTORE	-	medium	clumsy double hedge 'typically approximately'; original clean
+G0525	KEEP	-	high	still false: heating lowers the ground-state fraction
+G0526	RESTORE	-	high	softened arguable: explanation concedes Jacob's ladder gives general improvement
+G0527	RESTORE	-	medium	'can primarily be overcome' is awkward; original clean
+G0528	RESTORE	-	high	softened arguable: bond dipole size loosely predicts net dipole; explanation rebuts 'always'
+G0529	REWRITE	At a real electrode, raising the overpotential will always keep increasing the current without limit, as the Butler-Volmer equation predicts.	medium	both versions arguable: pure Butler-Volmer does predict unbounded current; rewrite targets mass transport
+G0530	RESTORE	-	high	garbled: 'most activities = 1' and 'is expected to be used'
+G0531	RESTORE	-	high	garbled: 'ignores ... largely'; HF includes repulsion as a mean field
+G0532	RESTORE	-	high	garbled: 'ignores ... mostly'; HF includes repulsion as a mean field
+G0533	KEEP	-	medium	still false: lines do not change equally; explanation fits
+G0534	REWRITE	Two orbitals on neighboring atoms always give a large exchange integral β and a strong covalent bond, regardless of the symmetry or spatial orientation of the orbitals involved.	medium	explanation concedes larger β means stronger interaction, so both versions are arguably true
+G0535	RESTORE	-	high	'primarily delay' garbled; 'most emit' arguable for fluorophores
+G0536	RESTORE	-	high	garbled: 'should most appear'
+G0537	RESTORE	-	medium	'complete Hamiltonian with most terms' is self-contradictory; Hückel neglects repulsion entirely
+G0538	KEEP	-	high	still false: radial nodes decrease; explanation fits
+G0539	RESTORE	-	high	softened arguable: such pairs often do hydrogen-bond; explanation rebuts 'always'
+G0540	RESTORE	-	high	softened arguable for some compound classes; explanation rebuts 'always'
+G0541	RESTORE	-	medium	'lower Km usually means tighter binding' arguable; explanation rebuts 'always'
+G0542	RESTORE	-	high	softened arguably true: explanation calls bond order a rough guide
+G0543	RESTORE	-	high	softened arguable: many p orbitals do combine; explanation rebuts 'all'
+G0544	RESTORE	-	high	softened arguable: explanation concedes geometry changes can enable interactions
+G0545	JUDGE	-	medium	restore original; but explanation's examples (BF3/NF3, H2O2/H2O) are not same-formula pairs
+G0546	RESTORE	-	medium	'typically' arguable for macromolecules beyond the T1 minimum; explanation rebuts 'always'
+G0547	RESTORE	-	high	softened arguable: impurities are a common cause; explanation rebuts 'always'
+G0548	KEEP	-	high	still false: Z counts states only as T approaches infinity
+G0549	KEEP	-	high	still false: photochemical and thermal paths differ
+G0550	RESTORE	-	medium	softened arguable: many thermally forbidden reactions are photochemically allowed
+G0551	KEEP	-	medium	still false: tunneling is not negligible in ordinary proton transfer
+G0552	KEEP	-	high	still false: heating depopulates J = 0
+G0553	RESTORE	-	high	'mostly absent' arguable since overtones are weak; explanation rebuts 'completely'
+G0554	KEEP	-	high	still false: negative ΔmixG does not imply ideality
+G0555	KEEP	-	medium	still false: heavy atoms use j-j coupling; explanation fits
+G0556	KEEP	-	medium	still false: a and b are substance-specific
+G0557	KEEP	-	high	still false: variational energy is always at or above the true energy
+G0558	KEEP	-	medium	still false: group theory decides IR activity without wavefunctions
+G0559	KEEP	-	high	still false: glycerol has stronger intermolecular forces
+G0560	KEEP	-	high	still false: normalization fixes the integral, not the maximum
+G0561	KEEP	-	medium	still false: matter is conserved, not destroyed
+G0562	KEEP	-	high	still false: the best material matches properties, not price
+G0563	RESTORE	-	high	softened arguable: many heavy objects do sink
+G0564	RESTORE	-	high	garbled grammar: 'Most solid will dissolve'
+G0565	RESTORE	-	high	garbled: 'can mainly happen when'
+G0566	RESTORE	-	high	softened arguable; explanation says some spring back, rebutting 'all'
+G0567	RESTORE	-	high	softened arguable and odd: 'the hardest material is typically'
+G0568	KEEP	-	high	still false: most metals are not magnetic; explanation fits
+G0569	RESTORE	-	high	explanation argues against 'always' ('neither type is always better')
+G0570	RESTORE	-	high	softened arguably true: sight is the main sense for observation
+G0571	RESTORE	-	high	softened arguably true: explanation concedes many physical changes reverse easily
+G0572	RESTORE	-	medium	'very little inside' arguable since air is light; original 'nothing' cleanly false
+G0573	KEEP	-	medium	still false: intermediate observations matter as much; explanation fits
+G0574	KEEP	-	high	still false: both objects are at the same temperature
+G0575	RESTORE	-	high	softened arguable: many thin materials let light through
+G0576	RESTORE	-	medium	'is expected to be visible ... in order to' reads awkwardly; original clean
+G0577	RESTORE	-	high	garbled: 'can primarily be applied'
+G0578	KEEP	-	medium	still false: backtracking search is complete; explanation fits
+G0579	RESTORE	-	high	softened arguable: non-descendants are often most of the variables
+G0580	RESTORE	-	high	softened arguable: loopy BP often converges; explanation rebuts 'guaranteed'
+G0581	KEEP	-	medium	still false: the goal is total error, not bias alone
+G0582	RESTORE	-	high	softened arguable; explanation rebuts 'guaranteed'
+G0583	RESTORE	-	high	softened arguable; explanation rebuts 'always'
+G0584	KEEP	-	medium	still false: 'universally improves' remains; explanation fits

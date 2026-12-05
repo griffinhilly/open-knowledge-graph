@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G0439	RESTORE	-	Y	'generally improves' arguable; explanation rebuts the absolute
+G0440	RESTORE	-	Y	'most measurements' garbles the premise
+G0441	RESTORE	-	Y	garbled agreement: 'chemists is expected'
+G0442	RESTORE	-	Y	'sharp ... seldom intermediate' is self-contradictory
+G0443	RESTORE	-	Y	'generally ... exactly' awkward; original cleanly false
+G0444	KEEP	-	Y	still false: i matters; NaCl vs glucose counterexample fits 'should'
+G0445	RESTORE	-	Y	'mainly' clashes with 'shared anion has no effect'
+G0446	KEEP	-	Y	still reverses the meaning of Kf
+G0447	RESTORE	-	Y	softened arguable for dilute solutions
+G0448	RESTORE	-	Y	'mainly shared in the sense' garbles the contrast
+G0449	RESTORE	-	Y	'most' counting claim not addressed by explanation
+G0450	RESTORE	-	Y	'most of the solute' garbles saturation premise
+G0451	KEEP	-	Y	still false: Hund's rule says the opposite
+G0452	RESTORE	-	Y	'primarily need ... no other information' self-contradictory
+G0453	RESTORE	-	Y	softened arguably true; explanation says 'not necessarily'
+G0454	RESTORE	-	Y	'should typically' garbled; explanation rebuts 'always'
+G0455	KEEP	-	Y	still false: pure solids omitted from K
+G0456	REWRITE	If 5 L of gas A is mixed with 5 L of gas B at the same temperature and pressure and the reaction goes to completion, then the balanced equation must have a 1:1 mole ratio of A to B.	Y	rewrite false for the excess-reagent reason the explanation gives
+G0457	KEEP	-	Y	still false: spontaneity says nothing about rate
+G0458	KEEP	-	Y	still false: Henry's law uses partial pressure
+G0459	KEEP	-	Y	still false: path-independence, not condition-independence
+G0460	KEEP	-	Y	still false: Hess's law holds for any path
+G0461	RESTORE	-	Y	garbled: 'half-lives are most equal'
+G0462	RESTORE	-	N	explanation shows dips only in periods 2 and 3, refuting 'every', not 'nearly every'; hedge clashes with 'without exception'
+G0463	KEEP	-	Y	still false: Maxwell-Boltzmann distribution
+G0464	KEEP	-	Y	still false: central atom is least electronegative
+G0465	RESTORE	-	Y	softened arguable for 1:1 reactions
+G0466	KEEP	-	Y	still false: mass alone cannot set limiting reagent
+G0467	RESTORE	-	Y	softened arguable: many molecules lack central lone pairs
+G0468	RESTORE	-	Y	'zero ... largely gone' contradictory
+G0469	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0470	RESTORE	-	Y	garbled: 'pH at most'
+G0471	RESTORE	-	Y	'depends mainly on ΔEN' arguably true
+G0472	RESTORE	-	Y	'should' readable as 'usually is', arguably true
+G0473	KEEP	-	Y	still false: orders are experimental
+G0474	KEEP	-	Y	still false: Ea and ΔH independent
+G0475	RESTORE	-	Y	softened arguable; explanation rebuts the absolute
+G0476	KEEP	-	Y	still false: sigma stronger than pi
+G0477	RESTORE	-	Y	'generally' meaningless for fixed numbers
+G0478	RESTORE	-	Y	softened true for same-stoichiometry salts
+G0479	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0480	RESTORE	-	Y	garbled: 'can seldom ... under any circumstances'
+G0481	RESTORE	-	Y	garbled: 'can seldom meaningfully be used'
+G0482	RESTORE	-	Y	'most acids are dangerous' arguable
+G0483	RESTORE	-	Y	softened arguable; explanation rebuts universal safety
+G0484	JUDGE	-	Y	restore stem; explanation's 'most isotopes are stable' is wrong (most known nuclides are radioactive)
+G0485	RESTORE	-	Y	'substantially still' arguable
+G0486	RESTORE	-	Y	'generally refers' arguable in everyday usage
+G0487	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0488	RESTORE	-	Y	'dissolves most substances' arguable
+G0489	RESTORE	-	Y	'usually identify' arguable; explanation rebuts 'always'
+G0490	RESTORE	-	Y	explanation concedes basicity and nucleophilicity often correlate
+G0491	RESTORE	-	Y	softened arguably true for first two alkylations
+G0492	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0493	RESTORE	-	Y	methyl shifts are the common textbook case
+G0494	RESTORE	-	Y	softened true: only quaternary carbons vanish
+G0495	KEEP	-	Y	still false: E and Z are distinct compounds
+G0496	RESTORE	-	Y	garbled agreement: 'hydrogen and leaving group is expected'
+G0497	RESTORE	-	Y	explanation argues against 'always overrides Zaitsev'
+G0498	RESTORE	-	Y	'should be chiral' arguably true for most such molecules
+G0499	KEEP	-	Y	still false: basic opening hits less substituted carbon
+G0500	KEEP	-	Y	still false: ether and alcohol reactivity differ
+G0501	KEEP	-	Y	still false: tetrahedral species is a true intermediate
+G0502	RESTORE	-	Y	softened true for common disubstituted alkenes
+G0503	JUDGE	-	Y	restore stem; double-bond tiebreak predates current rules, so 'older IUPAC rules' claim looks wrong
+G0504	RESTORE	-	Y	softened arguable in protic solvents
+G0505	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0506	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0507	KEEP	-	Y	still false: achirality is conformation-independent
+G0508	RESTORE	-	Y	softened true: two gauche forms are equal, 2 of 3
+G0509	RESTORE	-	Y	softened arguably true
+G0510	RESTORE	-	Y	garbled: 'primarily slowly decomposes'
+G0511	KEEP	-	Y	still false: R/S unrelated to sign of rotation
+G0512	RESTORE	-	Y	softened half-true per explanation
+G0513	KEEP	-	Y	still false: disconnections are logical, not reagents
+G0514	KEEP	-	Y	still false: ion pairing gives excess inversion in practice
+G0515	RESTORE	-	Y	explanation concedes tracking in aprotic solvents
+G0516	JUDGE	-	Y	restore stem; explanation's higher/lower priority rule is wrong, rank position decides the label
+G0517	RESTORE	-	Y	softened arguably true for most molecules
+G0518	KEEP	-	Y	still false: SN2 dominates on primary with hydroxide
+G0519	RESTORE	-	Y	softened arguable: label usually flips
+G0520	REWRITE	In Williamson ether synthesis, the alkoxide nucleophile must be derived from a primary alcohol, because hindered alkoxides cannot attack the alkyl halide.	Y	original is the standard heuristic; rewrite false for explanation's reason
+G0521	RESTORE	-	Y	garbled: 'can seldom be used'
+G0522	KEEP	-	Y	still false: Sabatier principle
+G0523	KEEP	-	Y	still false: non-aromatic category exists
+G0524	RESTORE	-	Y	clumsy 'typically approximately'
+G0525	KEEP	-	Y	still false: heating lowers ground-state fraction
+G0526	RESTORE	-	Y	explanation concedes general improvement up the ladder
+G0527	RESTORE	-	Y	'can primarily be overcome' awkward
+G0528	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0529	REWRITE	At a real electrode, raising the overpotential will always keep increasing the current without limit, as the Butler-Volmer equation predicts.	Y	matches topic misconception line; false for mass-transport reason
+G0530	RESTORE	-	Y	garbled: 'most activities = 1'
+G0531	RESTORE	-	Y	garbled: 'ignores ... largely'
+G0532	RESTORE	-	Y	garbled: 'ignores ... mostly'
+G0533	RESTORE	-	N	explanation says 'not all lines equally', rebutting original 'all'; 'most lines become equally more intense' reads oddly
+G0534	REWRITE	Two orbitals on neighboring atoms always give a large exchange integral β and a strong covalent bond, regardless of the symmetry or spatial orientation of the orbitals involved.	Y	explanation concedes larger β means stronger; rewrite targets symmetry-zero overlap
+G0535	RESTORE	-	Y	'primarily delay' garbled; 'most emit' arguable
+G0536	RESTORE	-	Y	garbled: 'should most appear'
+G0537	RESTORE	-	Y	'complete Hamiltonian with most terms' contradictory
+G0538	KEEP	-	Y	still false: radial nodes decrease
+G0539	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0540	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0541	RESTORE	-	Y	'usually' arguable; explanation rebuts 'always'
+G0542	RESTORE	-	Y	explanation calls bond order a rough guide
+G0543	RESTORE	-	Y	softened arguable; explanation rebuts 'all'
+G0544	RESTORE	-	Y	explanation concedes geometry changes can enable interactions
+G0545	JUDGE	-	Y	restore stem; explanation's examples are not same-formula pairs
+G0546	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0547	RESTORE	-	Y	impurities are a common cause; arguable
+G0548	KEEP	-	Y	still false: Z counts states only as T→∞
+G0549	KEEP	-	Y	still false: different electronic surfaces
+G0550	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0551	KEEP	-	Y	still false: 'negligible for ordinary reactions' remains
+G0552	KEEP	-	Y	still false: heating depopulates J = 0
+G0553	RESTORE	-	Y	'mostly absent' arguable since overtones are weak
+G0554	KEEP	-	Y	still false: negative ΔmixG does not imply ideality
+G0555	KEEP	-	Y	still false: heavy atoms use j-j coupling
+G0556	KEEP	-	Y	still false: a and b are substance-specific
+G0557	KEEP	-	Y	still false: inequality reversed
+G0558	KEEP	-	Y	still false: group theory bypasses wavefunctions
+G0559	KEEP	-	Y	still false: glycerol has stronger forces
+G0560	KEEP	-	Y	still false: normalization fixes the integral
+G0561	KEEP	-	Y	still false: matter is conserved, not destroyed
+G0562	KEEP	-	Y	still false: properties, not price, decide
+G0563	RESTORE	-	Y	softened arguable: many heavy objects sink
+G0564	RESTORE	-	Y	garbled: 'Most solid will dissolve'
+G0565	RESTORE	-	Y	garbled: 'can mainly happen when'
+G0566	RESTORE	-	Y	softened arguable; explanation rebuts 'all'
+G0567	RESTORE	-	Y	softened arguable and odd
+G0568	KEEP	-	Y	still false: most metals are not magnetic
+G0569	RESTORE	-	Y	explanation argues against 'always'
+G0570	RESTORE	-	Y	sight is arguably the primary sense
+G0571	RESTORE	-	Y	explanation concedes many reverse easily
+G0572	RESTORE	-	Y	'very little inside' arguable
+G0573	KEEP	-	Y	still false: intermediate observations matter equally
+G0574	KEEP	-	Y	still false: same temperature
+G0575	RESTORE	-	Y	softened arguable
+G0576	RESTORE	-	Y	'is expected to be visible ... in order to' awkward
+G0577	RESTORE	-	Y	garbled: 'can primarily be applied'
+G0578	KEEP	-	Y	still false: backtracking is complete
+G0579	RESTORE	-	Y	softened arguable: non-descendants often most variables
+G0580	RESTORE	-	Y	softened arguable; explanation rebuts 'guaranteed'
+G0581	KEEP	-	Y	still false: goal is total error
+G0582	RESTORE	-	Y	softened arguable; explanation rebuts 'guaranteed'
+G0583	RESTORE	-	Y	softened arguable; explanation rebuts 'always'
+G0584	KEEP	-	Y	still false: 'universally improves' remains

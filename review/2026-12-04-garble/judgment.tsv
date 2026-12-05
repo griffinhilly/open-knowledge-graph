@@ -1,1 +1,5 @@
 G0297	GB03	without translation 3-4 does form; explanation's 'no default' is debatable, needs a human
+G0484	GB04	restore stem; explanation's 'most isotopes are stable' is wrong (most known nuclides are radioactive)
+G0503	GB04	restore stem; double-bond tiebreak predates current rules, so 'older IUPAC rules' claim looks wrong
+G0516	GB04	restore stem; explanation's higher/lower priority rule is wrong, rank position decides the label
+G0545	GB04	restore stem; explanation's examples are not same-formula pairs
