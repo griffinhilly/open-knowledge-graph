@@ -22,6 +22,13 @@ status: validated
 ## Core Idea
 ACT is based on acceptance (allowing thoughts and feelings without struggle) and commitment to values-aligned action. It uses mindfulness, metaphor, and experiential exercises to increase psychological flexibility—the ability to be present with difficult experiences while pursuing meaningful goals.
 
+## How It's Best Learned
+Start with a defusion exercise on yourself: say a self-critical thought such as "I'm a failure," then say "I'm having the thought that I'm a failure," and notice how its pull changes. Next, map one client vignette onto the six hexaflex processes and mark which ones look stuck. Writing a CBT formulation of the same vignette beside it makes the different theories of change concrete.
+
+## Common Misconceptions
+- ACT does not mean passive resignation; acceptance of difficult feelings is paired with committed action toward valued goals, not withdrawal from life.
+- ACT is not incompatible with CBT — cognitive defusion shares conceptual ground with cognitive restructuring, but targets the credibility of thoughts rather than their accuracy.
+
 ## Questions
 
 ```yaml
@@ -70,7 +77,3 @@ The engine of ACT is **psychological flexibility**, which the model decomposes i
 The other three processes drive action. **Values clarification** involves identifying what genuinely matters to the client — not goals or obligations, but directions of life that feel intrinsically meaningful. **Committed action** means taking behavioral steps consistent with those values even when distressing thoughts and feelings show up. **The observing self** is the metacognitive stance of noticing experience from a perspective that cannot itself be threatened — the "you" that watches anxiety come and go. ACT uses vivid metaphors to teach these processes: the "passengers on the bus" metaphor illustrates how clients can drive toward their values even while difficult passengers (thoughts, emotions) make noise in the back.
 
 The clinical implication is that ACT's case conceptualization focuses on **experiential avoidance** — the tendency to suppress, escape, or control unwanted inner experiences — as the core maintaining mechanism. Unlike exposure-based treatments that aim to reduce the fear, ACT aims to reduce the client's motivation to avoid it. When a client stops spending energy fighting anxiety, more energy becomes available for values-aligned living. This reframe is particularly useful for clients who have tried to "fix" their thinking without success, or whose primary presenting problem is the struggle against their own mental states rather than the states themselves.
-
-## Common Misconceptions
-- ACT does not mean passive resignation; acceptance of difficult feelings is paired with committed action toward valued goals, not withdrawal from life.
-- ACT is not incompatible with CBT — cognitive defusion shares conceptual ground with cognitive restructuring, but targets the credibility of thoughts rather than their accuracy.

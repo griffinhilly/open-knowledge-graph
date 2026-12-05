@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Bipolar I Disorder involves distinct manic episodes with abnormally elevated or irritable mood, decreased sleep need, racing thoughts, and risky behavior, paired with major depressive episodes. Manic episodes cause significant impairment and may include psychotic features. Treatment requires mood-stabilizing pharmacotherapy and psychosocial support.
 
+## How It's Best Learned
+Make a side-by-side chart of a manic episode, a hypomanic episode and a major depressive episode, with columns for minimum duration, required symptoms, impairment and psychotic features. Then classify short vignettes against the chart. Include one patient with a single manic episode and no history of depression, which tests the rule that Bipolar I needs only one manic episode.
+
+## Common Misconceptions
+- Bipolar I requires both mania and depression. (A single full manic episode is enough for the diagnosis. Depressive episodes are common but not required.)
+- Mania is extreme happiness. (Mood can be irritable rather than elevated, and mania brings marked impairment, poor judgment and sometimes psychosis.)
+- People with bipolar disorder switch moods many times a day. (The diagnosis rests on distinct episodes: a manic episode lasts at least a week, or less if hospitalization is needed. Brief mood swings within a day do not by themselves meet the criteria.)
+
 ## Questions
 
 ```yaml
@@ -50,10 +58,10 @@ Bipolar I Disorder involves distinct manic episodes with abnormally elevated or 
   answer: false
   explanation: "This is a common and clinically important misconception. Bipolar I requires only a full manic episode — depressive episodes are common and add to burden of illness, but they are not required by DSM-5 criteria. It is Bipolar II that explicitly requires both hypomanic and major depressive episodes. Confusing the two can lead to missed diagnoses in patients who present first with mania."
 
-- question: "The grandiosity and risky behavior in mania reflect pathological hyperactivation of dopaminergic reward circuits, not simply extreme happiness."
+- question: "A leading hypothesis holds that the grandiosity and risky behavior in mania reflect pathological hyperactivation of dopaminergic reward circuits, not simply extreme happiness."
   type: true-false
   answer: true
-  explanation: "Mania involves dysregulation of the mesolimbic dopamine pathway — the system underlying goal-directed motivation and reward anticipation. The result is a pathologically inflated sense of goal importance, compressed risk perception, and reduced fatigue. Manic patients engage in catastrophically unwise behaviors because their reward system signals that goals are supremely important and risks are trivially small. This neurobiological framing distinguishes mania from normal happiness and explains the severe impairment."
+  explanation: "This is a leading hypothesis rather than an established mechanism. On this account, mania involves dysregulation of the mesolimbic dopamine pathway — the system underlying goal-directed motivation and reward anticipation. The result is a pathologically inflated sense of goal importance, compressed risk perception, and reduced fatigue. Manic patients engage in catastrophically unwise behaviors because their reward system signals that goals are supremely important and risks are trivially small. This neurobiological framing distinguishes mania from normal happiness and explains the severe impairment."
 
 - question: "Why is treating bipolar depression with antidepressant monotherapy potentially harmful in a way that does not apply to treating unipolar depression?"
   type: short-answer

@@ -17,7 +17,15 @@ status: validated
 # Anxiolytics: Clinical Application and Limitations
 
 ## Core Idea
-Benzodiazepines provide rapid anxiety relief through GABA-A agonism but carry abuse potential and tolerance risk, limiting long-term use. Short-term application with psychotherapy integration is evidence-based practice.
+Benzodiazepines provide rapid anxiety relief through positive allosteric modulation of GABA-A receptors but carry abuse potential and tolerance risk, limiting long-term use. Short-term application with psychotherapy integration is evidence-based practice.
+
+## How It's Best Learned
+Draw a time chart for a patient starting anxiety treatment: benzodiazepine relief within minutes to hours, SSRI benefit over several weeks, CBT gains over weeks to months. Mark where the benzodiazepine should be tapered as the slower treatments take hold. Then add a long half-life agent and a short half-life agent to the chart to see why rebound anxiety and dependence risk differ between them.
+
+## Common Misconceptions
+- Benzodiazepines are the best long-term treatment for anxiety because they work fastest. (Speed suits acute use. For ongoing anxiety disorders, SSRIs, SNRIs and CBT are first-line, because benzodiazepines bring tolerance, dependence and withdrawal risk.)
+- A short-acting benzodiazepine is safer because it leaves the body quickly. (Short half-life agents such as alprazolam tend to cause more rebound anxiety between doses and carry a higher dependence risk.)
+- Taking a benzodiazepine before every feared situation helps therapy along. (Relying on the drug to get through feared situations can work like a safety behavior and may weaken the learning that exposure-based CBT depends on.)
 
 ## Questions
 

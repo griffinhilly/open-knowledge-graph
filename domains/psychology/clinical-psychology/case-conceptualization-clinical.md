@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Case formulation translates assessment data into a coherent narrative explaining a client's difficulties, integrating biological, psychological, and social factors. It serves as the foundation for individualized, theoretically-grounded treatment planning.
 
+## How It's Best Learned
+Write a 4 Ps formulation for a short vignette, such as the client who became depressed after a job loss, sorting each fact into predisposing, precipitating, perpetuating or protective. Draw an arrow from each perpetuating factor to a treatment target. Then rewrite the same case through a second theoretical lens and compare which targets change.
+
+## Common Misconceptions
+- The diagnosis already explains the client's problem. (A diagnosis names the category. The formulation explains why this person developed the problem now and what keeps it going.)
+- Once written, the formulation is settled. (A formulation is a working hypothesis and should be revised when new information emerges or treatment stalls.)
+- A good formulation records everything known about the client. (A formulation selects and links the facts that explain the problem and point to treatment. A long history without that explanation is a case summary.)
+
 ## Questions
 
 ```yaml

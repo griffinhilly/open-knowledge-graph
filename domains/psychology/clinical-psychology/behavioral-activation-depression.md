@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Behavioral Activation addresses the depression cycle where withdrawal prevents positive reinforcement and worsens mood. Treatment involves identifying values-aligned activities and gradually increasing engagement despite depressed mood. BA recognizes that motivation follows action; individuals act consistent with values, and improved mood follows engagement.
 
+## How It's Best Learned
+Try a week of activity monitoring on yourself: log what you did each hour and rate your mood from 0 to 10. Look for links between particular activities and mood shifts. Then schedule two small, concrete activities tied to a value, such as a ten-minute walk on Tuesday at 9am, and rate mood before and after each. The ratings test the claim that action can come before motivation.
+
+## Common Misconceptions
+- BA means telling depressed people to cheer up and keep busy. (BA is a structured treatment: activities are drawn from the client's values, graded by difficulty, scheduled concretely, and barriers are planned for in advance.)
+- The scheduled activities have to be fun to help. (Activities tied to the client's values or that bring a sense of accomplishment count too, and they often don't feel appealing beforehand.)
+- BA is a stripped-down CBT that only suits mild depression. (In clinical trials BA has performed about as well as cognitive therapy, including for more severe depression.)
+
 ## Questions
 
 ```yaml

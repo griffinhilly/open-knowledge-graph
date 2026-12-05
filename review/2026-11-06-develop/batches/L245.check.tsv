@@ -1,0 +1,104 @@
+domains/psychology/clinical-psychology/acceptance-commitment-therapy.md	how	3	0	ok
+domains/psychology/clinical-psychology/acceptance-commitment-therapy.md	old:mis	2	0	noted	Existing Common Misconceptions sits after the Explainer (out of canonical order) and its bullets lack the "(correction)" format. Older text; not moved or reformatted.
+domains/psychology/clinical-psychology/acute-stress-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/acute-stress-disorder.md	mis	8	0	ok
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:core	1	1	fixed	"PTSD-like symptoms plus dissociation" implied dissociation is required (the DSM-IV rule). Now "PTSD-like symptoms, which can include dissociation".
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:q:0	3	3	fixed	Stem asked for the decisive "symptom"; option B and explanation made depersonalization decisive and said DSM-5 requires 3 of 5 dissociative symptoms. Now: timing is decisive at day 14; DSM-5 needs 9 of 14 symptoms from five categories and does not require dissociation. Key unchanged (B).
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:q:2:explanation	1	1	fixed	Example of missing full ASD criteria was "without the dissociative symptom cluster"; now "with fewer than the nine symptoms DSM-5 requires".
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:q:3:explanation	1	1	fixed	Said ASD requires at least three dissociative symptoms. Rewritten: DSM-5 ASD uses a pooled 9-of-14 list with no required category, PTSD uses per-cluster minimums; DSM-IV dissociation rule given as history. Answer (false) still holds.
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:q:4	3	3	fixed	Question premise, answer and explanation made dissociation the defining feature that separates ASD from PTSD. Question reframed to the DSM-IV vs DSM-5 change; answer keeps the circuit-breaker hypothesis and adds why DSM-5 dropped the requirement.
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:ex	2	2	fixed	"adds a required dissociative dimension" and "The DSM-5 requires at least three of five dissociative symptoms" were the DSM-IV rule. Now DSM-IV given as history and DSM-5 9-of-14 rule stated; circuit-breaker claim hedged ("thought to reflect").
+domains/psychology/clinical-psychology/addiction-neurobiology-dopamine.md	how	3	0	ok
+domains/psychology/clinical-psychology/addiction-neurobiology-dopamine.md	mis	6	0	ok
+domains/psychology/clinical-psychology/addiction-neurobiology.md	how	3	0	ok
+domains/psychology/clinical-psychology/addiction-neurobiology.md	mis	6	0	ok
+domains/psychology/clinical-psychology/adhd-clinical-assessment.md	how	3	1	fixed	"impairment in two or more settings": DSM-5 criterion C is several symptoms present in two or more settings (impairment is a separate criterion). Now "symptoms in two or more settings".
+domains/psychology/clinical-psychology/adhd-clinical-assessment.md	mis	6	0	ok
+domains/psychology/clinical-psychology/adhd-clinical-assessment.md	q:4:explanation	1	0	ok
+domains/psychology/clinical-psychology/adhd-clinical-assessment.md	old:q:1	2	2	fixed	Same settings error in option C ("impairment across multiple settings") and explanation ("impairment in two or more settings"); both now "symptoms". Key unchanged.
+domains/psychology/clinical-psychology/alcohol-use-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/alcohol-use-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/alcohol-use-disorder.md	old:ex	1	1	fixed	Writer flag: liver "metabolizes roughly 80% of ingested alcohol"; the usual figure is over 90% of absorbed alcohol. Figure removed: "metabolizes most ingested alcohol, mainly via alcohol dehydrogenase".
+domains/psychology/clinical-psychology/alcohol-use-disorder.md	old:q:3:explanation	1	1	fixed	Writer flag: delirium tremens "mortality of up to 5-15% if untreated" understates historical untreated figures (cited up to about a third). Now "can be fatal, and the risk is highest when it goes untreated".
+domains/psychology/clinical-psychology/anorexia-nervosa.md	how	3	0	ok
+domains/psychology/clinical-psychology/anorexia-nervosa.md	mis	6	0	ok
+domains/psychology/clinical-psychology/anorexia-nervosa.md	old:ex	1	1	fixed	Writer flag: "The highest mortality rate among psychiatric disorders" is contested (some meta-analyses find comparable or higher ratios for substance use disorders). Hedged to "One of the highest".
+domains/psychology/clinical-psychology/antidepressant-medications.md	how	3	0	ok
+domains/psychology/clinical-psychology/antidepressant-medications.md	mis	6	0	ok
+domains/psychology/clinical-psychology/antidepressant-medications.md	old:ex	1	1	fixed	Writer flag: serotonergic vs noradrenergic/dopaminergic subtype response stated as fact. Hedged as a hypothesis with no validated test.
+domains/psychology/clinical-psychology/antidepressant-medications.md	old:q:1:explanation	1	1	fixed	Same subtype claim given as the cause of non-response. Now "thought to reflect" CYP450 variation "and possibly" monoamine/subtype differences.
+domains/psychology/clinical-psychology/antidepressant-medications.md	old:core	2	0	noted	Writer flag: ~60% response rate (high end; STAR*D first-step response under 50%) and 4-6 week lag vs 2-4 weeks in the sibling file. Both within commonly cited ranges and wired into Q1, Q2 and Q4; not edited.
+domains/psychology/clinical-psychology/antidepressants-clinical-applications.md	how	3	0	ok
+domains/psychology/clinical-psychology/antidepressants-clinical-applications.md	mis	6	0	ok
+domains/psychology/clinical-psychology/antidepressants-clinical-applications.md	old:q:1	2	2	fixed	Writer flag: option B and explanation said noradrenergic enhancement "specifically targets"/"has particular efficacy for" fatigue, concentration and pain. SNRI evidence is for some chronic pain conditions; symptom-matched choice is weakly supported. Hedged; key unchanged (SNRI).
+domains/psychology/clinical-psychology/antidepressants-clinical-applications.md	old:ex	2	1	fixed	Same claim in the Explainer ("respond particularly well to norepinephrine enhancement"); hedged. Noted, not edited: "When SSRIs and SNRIs fail... clinicians turn to alternative classes" understates that guidelines (e.g. CANMAT) also list bupropion and mirtazapine as first-line options.
+domains/psychology/clinical-psychology/antipsychotic-medications.md	how	3	1	fixed	"The map turns the main side effects into predictions from anatomy" overstated: the dopamine-pathway map does not predict the metabolic side effects of atypicals. Now "the movement and prolactin side effects".
+domains/psychology/clinical-psychology/antipsychotic-medications.md	mis	6	0	ok
+domains/psychology/clinical-psychology/antipsychotic-medications.md	old:core	2	2	fixed	Writer flag: "Atypicals treat positive and negative symptoms" overstated negative-symptom benefit (sibling file: "do little"); "Long-term use is essential for maintaining remission" was absolute. Now "at most modest benefit for negative symptoms" and "greatly lowers relapse risk".
+domains/psychology/clinical-psychology/antipsychotic-medications.md	old:ex	2	2	fixed	Writer flag: "psychosis causes neurobiological damage" stated as fact; hedged as debated (antipsychotic exposure is also linked to volume change). "meaningful improvement in negative symptoms and cognition" now "may also produce modest improvement".
+domains/psychology/clinical-psychology/antipsychotics-clinical-applications.md	how	3	0	ok
+domains/psychology/clinical-psychology/antipsychotics-clinical-applications.md	mis	6	0	ok
+domains/psychology/clinical-psychology/antipsychotics-clinical-applications.md	old:ex	1	1	fixed	Writer flag: clozapine "mandatory weekly blood monitoring"; weekly applies to the first months only, then less often. Now "regular blood monitoring (weekly at first, then less often)".
+domains/psychology/clinical-psychology/antipsychotics-clinical-applications.md	old:q:4:answer	1	1	fixed	Long-acting injectables "every 2-4 weeks" is outdated (2-, 3- and 6-monthly formulations exist). Now "at intervals from every two weeks to every few months".
+domains/psychology/clinical-psychology/antisocial-personality-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/antisocial-personality-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/antisocial-personality-disorder.md	old:q:0:explanation	1	1	fixed	Said psychopathy is associated with "reduced reactive aggression"; research links psychopathy to elevated instrumental aggression without reduced reactive aggression. Now "distinguished by elevated instrumental (predatory) aggression".
+domains/psychology/clinical-psychology/anxiety-disorders-overview.md	how	3	0	ok
+domains/psychology/clinical-psychology/anxiety-disorders-overview.md	mis	6	0	ok
+domains/psychology/clinical-psychology/anxiety-disorders-overview.md	old:core	1	1	fixed	Writer flag: OCD listed within the anxiety disorders; DSM-5 moved it to Obsessive-Compulsive and Related Disorders. Now noted as formerly classed there and sharing features. Frontmatter builds-toward untouched.
+domains/psychology/clinical-psychology/anxiolytic-benzodiazepines.md	how	3	1	fixed	"a GABA-A receptor with two binding sites, one for GABA and one for the benzodiazepine": the receptor has two GABA sites plus one benzodiazepine site. Now "its GABA binding sites and a separate benzodiazepine site".
+domains/psychology/clinical-psychology/anxiolytic-benzodiazepines.md	mis	6	0	ok
+domains/psychology/clinical-psychology/anxiolytics-clinical-applications.md	how	3	0	ok
+domains/psychology/clinical-psychology/anxiolytics-clinical-applications.md	mis	6	0	ok
+domains/psychology/clinical-psychology/anxiolytics-clinical-applications.md	old:core	1	1	fixed	Writer flag: "GABA-A agonism"; benzodiazepines are positive allosteric modulators (the file's own Q2 and Explainer say so). Now "positive allosteric modulation of GABA-A receptors".
+domains/psychology/clinical-psychology/behavioral-activation-depression.md	how	3	0	ok
+domains/psychology/clinical-psychology/behavioral-activation-depression.md	mis	6	0	ok
+domains/psychology/clinical-psychology/behavioral-therapy-exposure.md	how	3	0	ok
+domains/psychology/clinical-psychology/behavioral-therapy-exposure.md	mis	6	0	ok
+domains/psychology/clinical-psychology/behavioral-therapy-exposure.md	old:q:0:explanation	1	1	fixed	Writer flag: required anxiety to decrease (habituate) within the session. Contested; hedged to give both the habituation account and the inhibitory learning model. Key unchanged.
+domains/psychology/clinical-psychology/behavioral-therapy-exposure.md	old:q:4:explanation	1	1	fixed	"the brain needs to experience the full arc of anxiety rising, plateauing, and coming down": same habituation claim; hedged the same way.
+domains/psychology/clinical-psychology/behavioral-therapy-exposure.md	old:ex	1	1	fixed	"must stay with the feared stimulus until anxiety decreases": same claim; hedged. ERP paragraph's "allows anxiety to rise and then naturally habituate" left as a description of the usual course.
+domains/psychology/clinical-psychology/binge-eating-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/binge-eating-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/binge-eating-disorder.md	old:q:4	2	2	fixed	Writer flag: answer and explanation argued lisdexamfetamine response shows BED is a reward-circuit disorder ("would not be the effective treatment" otherwise). Drug response does not establish cause, the drug also suppresses appetite, and the addiction framing is debated. Rewritten conservatively; CBT kept as main psychological treatment.
+domains/psychology/clinical-psychology/binge-eating-disorder.md	old:ex	2	2	fixed	"BED shows dysregulation... similar to other behavioral addictions" and "not coincidental... reinforces the view of BED as a disorder of reward circuitry" stated as settled. Hedged ("studies report", "some researchers liken"; drug response cannot establish cause).
+domains/psychology/clinical-psychology/bipolar-i-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/bipolar-i-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/bipolar-i-disorder.md	old:q:3	2	2	fixed	Writer flag: true-false stem stated dopaminergic hyperactivation as the established cause of manic grandiosity. Stem now "A leading hypothesis holds that..." (answer true still holds); explanation opens by labeling it a hypothesis.
+domains/psychology/clinical-psychology/bipolar-ii-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/bipolar-ii-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/body-dysmorphic-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/body-dysmorphic-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/body-dysmorphic-disorder.md	old:core	1	1	fixed	Writer flag: "It reflects disturbances in visual processing" stated as settled while the Explainer hedges. Now "Research links it to...".
+domains/psychology/clinical-psychology/body-dysmorphic-disorder.md	old:q:3:explanation	1	1	fixed	Writer flag: called the parallel with OCD "precise" and the preoccupation "unwanted" like ego-dystonic obsessions; BDD insight is often poor or absent (DSM-5 specifier). Now "close, though not exact" with the insight caveat. Answer (true) unchanged.
+domains/psychology/clinical-psychology/body-dysmorphic-disorder.md	old:ex	1	1	fixed	"Like OCD, BDD involves intrusive, ego-dystonic thoughts": same overstatement. Now "intrusive, distressing thoughts", adding that insight is often poorer than in OCD.
+domains/psychology/clinical-psychology/borderline-personality-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/borderline-personality-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/borderline-personality-disorder.md	old:ex	2	2	fixed	Writer flag: DBT "is the reason this disorder's prognosis improved dramatically" and DBT's effectiveness "is strong evidence that the biosocial model captures the right mechanisms". Now DBT "helped overturn the view that BPD is untreatable"; effectiveness "consistent with" the model, which it cannot prove; other structured therapies also help.
+domains/psychology/clinical-psychology/borderline-personality-disorder.md	old:q:4:explanation	1	1	fixed	Same inference ("evidence for the model's accuracy"; "purely cognitive approaches tend to fail"). Hedged the same way; kept the model's warning against confrontational approaches.
+domains/psychology/clinical-psychology/bulimia-nervosa.md	how	3	0	ok
+domains/psychology/clinical-psychology/bulimia-nervosa.md	mis	6	0	ok
+domains/psychology/clinical-psychology/case-conceptualization-clinical.md	how	3	0	ok
+domains/psychology/clinical-psychology/case-conceptualization-clinical.md	mis	6	0	ok
+domains/psychology/clinical-psychology/case-formulation-and-treatment-planning.md	how	2	0	ok
+domains/psychology/clinical-psychology/case-formulation-and-treatment-planning.md	mis	6	0	ok
+domains/psychology/clinical-psychology/clinical-assessment-and-diagnosis.md	how	3	0	ok
+domains/psychology/clinical-psychology/clinical-assessment-and-diagnosis.md	mis	6	0	fixed	Precision only, not counted: third bullet's "Structured interviews such as the SCID" now notes the SCID is semi-structured, to agree with the corrected Explainer.
+domains/psychology/clinical-psychology/clinical-assessment-and-diagnosis.md	old:q:0	2	2	fixed	Writer flag: PHQ-9 "score of 28" is impossible (range 0-27); now 24 (severe range 20-27). Explanation's "normative comparison data" now "symptom severity against fixed cutoffs". Key unchanged.
+domains/psychology/clinical-psychology/clinical-assessment-and-diagnosis.md	old:ex	3	3	fixed	Same PHQ-9 score of 28; "meaningful only relative to a normative population... normal distribution" wrong for the PHQ-9 (fixed cutoffs 5/10/15/20), now contrasted with norm-referenced tests like the MMPI-2. SCID "each follow-up question dictated by the protocol" now semi-structured with clinician judgment; CIDI given as fully structured.
+domains/psychology/clinical-psychology/clinical-assessment-interview-methods.md	how	3	0	ok
+domains/psychology/clinical-psychology/clinical-assessment-interview-methods.md	mis	6	0	ok
+domains/psychology/clinical-psychology/clinical-assessment-interview-methods.md	old:q:2	2	2	fixed	Writer flag: "A fully structured diagnostic interview like the SCID" and "fixed decision-tree script... leaving little room for clinician judgment". SCID is semi-structured; DIS and CIDI are the fully structured examples. Stem and explanation corrected; answer (true) holds.
+domains/psychology/clinical-psychology/clinical-assessment-interview-methods.md	old:ex	1	1	fixed	"Structured interviews like the SCID... follow a fixed decision-tree script": same error. Now DIS/CIDI as fully structured, SCID as semi-structured despite its name.
+domains/psychology/clinical-psychology/clinical-assessment-interview-methods.md	old:q:1:explanation	1	1	fixed	Listed beta-blockers as triggering depression; the link is contested (a 2002 JAMA meta-analysis found no significant association). Removed; corticosteroids and some antibiotics kept.
+domains/psychology/clinical-psychology/clinical-assessment-overview.md	how	2	0	ok
+domains/psychology/clinical-psychology/clinical-assessment-overview.md	mis	6	0	ok
+domains/psychology/clinical-psychology/clinical-interviewing-diagnostic-process.md	how	3	0	ok
+domains/psychology/clinical-psychology/clinical-interviewing-diagnostic-process.md	mis	8	0	ok
+domains/psychology/clinical-psychology/clinical-interviewing-diagnostic-process.md	old:q:2:question	1	1	fixed	Writer flag: "Structured clinical interviews (like the SCID) follow fixed question sequences". Now "Standardized clinical interviews (like the SCID) follow a set protocol of questions". Answer (false) holds.
+domains/psychology/clinical-psychology/clinical-interviewing-diagnostic-process.md	old:ex	2	2	fixed	SCID given as the example of fixed question sequences; now DIS/CIDI fully structured, SCID semi-structured. Writer flag: "an acute stress reaction does not" (have a duration rule) was misleading; now "acute stress disorder is diagnosed only from 3 days to 1 month after a trauma".
+domains/psychology/clinical-psychology/cluster-a-odd-eccentric.md	how	3	0	ok
+domains/psychology/clinical-psychology/cluster-a-odd-eccentric.md	mis	8	0	ok
+domains/psychology/clinical-psychology/cluster-a-odd-eccentric.md	old:core	1	1	fixed	Writer flag: "These disorders involve real or perceived deficits in reality-testing" does not fit schizoid PD. Now social withdrawal for all three, distorted interpretations for paranoid and schizotypal PD.
+domains/psychology/clinical-psychology/cluster-a-odd-eccentric.md	old:ex	1	1	fixed	Writer flag: "all personality disorders share... and are ego-syntonic" overgeneralized (e.g. avoidant PD is often distressing). Now "tend to be ego-syntonic".
+review/2026-11-06-develop/batches/L245.report.md	old:prereq	0	0	noted	Writer prerequisite and near-duplicate flags (antipsychotic-medications -> addiction-neurobiology-dopamine; cluster-b -> cluster-a direction; missing benzodiazepine prereq for anxiolytics-clinical-applications; 5 near-duplicate pairs) recorded only, per instructions. No frontmatter touched.

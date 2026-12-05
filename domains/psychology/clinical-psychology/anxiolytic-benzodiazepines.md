@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Benzodiazepines enhance GABAergic (inhibitory) neurotransmission, rapidly reducing anxiety and promoting sedation. While effective for acute anxiety, benzodiazepines carry risks of dependence, tolerance, and cognitive impairment. Current practice emphasizes short-term use for acute anxiety or insomnia, with SSRIs or psychotherapy as primary treatments for anxiety disorders.
 
+## How It's Best Learned
+Draw a GABA-A receptor with its GABA binding sites and a separate benzodiazepine site, and show the channel opening more often only when GABA is bound. Draw the same receptor population again after months of daily use, with fewer or less sensitive receptors, and a third time on the day the drug is stopped. The three drawings connect the calming effect, tolerance and withdrawal.
+
+## Common Misconceptions
+- Benzodiazepines only cause psychological dependence. (Regular use over weeks can produce physical dependence, and stopping abruptly can cause rebound anxiety, insomnia and, in severe cases, seizures.)
+- Benzodiazepines act like extra GABA. (They bind a separate site and make the channel open more often when GABA is present. On their own they do not open the channel.)
+- Because benzodiazepines have a ceiling effect, an overdose can't be dangerous. (Alone they have a wider safety margin than barbiturates, but combined with alcohol or opioids they can cause dangerous or fatal breathing suppression.)
+
 ## Questions
 
 ```yaml

@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Antidepressants increase synaptic monoamine availability through various mechanisms. SSRIs and SNRIs are first-line agents; other classes are used for treatment-resistant cases or specific comorbidities.
 
+## How It's Best Learned
+Practice matching drug to patient with short cases. For each case, list the symptom profile, comorbidities, prior trials and side-effect concerns, then choose among an SSRI, an SNRI, bupropion and mirtazapine and give one reason tied to mechanism or side effects. Good first cases are a patient with insomnia and weight loss, and a patient troubled by sexual side effects on an SSRI.
+
+## Common Misconceptions
+- If the first antidepressant didn't work, medication won't work for me. (Non-response to one drug is common, and many patients respond after a dose change, a switch to another drug, or augmentation.)
+- Once I feel better, I can stop taking it. (Stopping soon after improvement raises the risk of relapse. Guidelines generally advise continuing for months after recovery and then tapering rather than stopping abruptly.)
+- No improvement in the first weeks means the drug is doing nothing. (The drug acts at the synapse within hours. The delay reflects slower downstream changes that the early effect sets in motion.)
+
 ## Questions
 
 ```yaml
@@ -37,11 +45,11 @@ Antidepressants increase synaptic monoamine availability through various mechani
   type: multiple-choice
   options:
     - "SSRI — serotonin is the primary neurotransmitter in all depressive presentations"
-    - "SNRI — noradrenergic enhancement specifically targets fatigue, concentration difficulties, and pain comorbidities"
+    - "SNRI — SNRIs have evidence for some chronic pain conditions, and their added noradrenergic action may help fatigue and concentration"
     - "MAOI — broadest mechanism ensures coverage of all symptom types"
     - "Mirtazapine — its sedating effect helps address fatigue"
   answer: 1
-  explanation: "SNRIs block both SERT and NET (norepinephrine transporter), and norepinephrine enhancement has particular efficacy for fatigue, cognitive symptoms, and pain. When the presenting picture is dominated by these noradrenergic symptoms rather than classic anhedonia and low mood, an SNRI rationally targets the relevant neurotransmitter system. Option D confuses sedation (useful for insomnia) with energy restoration. Medication selection means matching the drug's mechanism to the patient's symptom profile — not applying one formula to all depressions."
+  explanation: "SNRIs block both SERT and NET (norepinephrine transporter). Duloxetine and venlafaxine have evidence for some chronic pain conditions, and noradrenergic enhancement is often thought to help fatigue and cognitive symptoms, though evidence for choosing an antidepressant by symptom profile is limited. When pain is prominent alongside fatigue and poor concentration, an SNRI is a reasonable mechanism-based choice. Option D confuses sedation (useful for insomnia) with energy restoration. Medication selection means matching the drug's mechanism to the patient's symptom profile — not applying one formula to all depressions."
 
 - question: "The 2–4 week delay before antidepressant benefit suggests that simply increasing synaptic serotonin concentration is not the complete mechanism of antidepressant action."
   type: true-false
@@ -63,7 +71,7 @@ Antidepressants increase synaptic monoamine availability through various mechani
 
 You already understand from the DSM-5 framework that major depressive disorder is diagnosed based on a constellation of symptoms—depressed mood, anhedonia, sleep disturbances, cognitive impairment—meeting specified duration and severity thresholds. Antidepressants don't target a single brain deficit but push multiple neurobiological systems in ways that, over weeks, shift the clinical picture. Understanding the mechanisms helps explain both why these drugs work and why they take so long to work.
 
-The leading framework is that depression involves insufficient monoamine neurotransmission—particularly serotonin, norepinephrine, and to a lesser extent dopamine. **Selective serotonin reuptake inhibitors (SSRIs)**—fluoxetine, sertraline, escitalopram—block the serotonin transporter (SERT), preventing serotonin from being pumped back into the presynaptic neuron after release. More serotonin stays in the synapse longer, increasing activation of postsynaptic serotonin receptors. **Serotonin-norepinephrine reuptake inhibitors (SNRIs)** like venlafaxine and duloxetine block both SERT and the norepinephrine transporter (NET), making them useful when noradrenergic symptoms predominate—fatigue, concentration problems, and pain comorbidities respond particularly well to norepinephrine enhancement.
+The leading framework is that depression involves insufficient monoamine neurotransmission—particularly serotonin, norepinephrine, and to a lesser extent dopamine. **Selective serotonin reuptake inhibitors (SSRIs)**—fluoxetine, sertraline, escitalopram—block the serotonin transporter (SERT), preventing serotonin from being pumped back into the presynaptic neuron after release. More serotonin stays in the synapse longer, increasing activation of postsynaptic serotonin receptors. **Serotonin-norepinephrine reuptake inhibitors (SNRIs)** like venlafaxine and duloxetine block both SERT and the norepinephrine transporter (NET), making them a common choice when noradrenergic symptoms predominate—they have evidence for some chronic pain conditions and are often thought to help fatigue and concentration problems, though evidence for matching antidepressants to symptoms is limited.
 
 The clinical puzzle is that SERT blockade happens within hours, but patients typically don't feel better for 2–4 weeks. This delay has driven revision of the simple "monoamine deficiency" account. The more complete picture involves downstream changes: SSRIs increase BDNF (brain-derived neurotrophic factor) expression over weeks, promote hippocampal neurogenesis, and normalize dysregulated stress-axis (HPA) function. These neuroplastic changes take time to accumulate. This means the acute synaptic effect is likely the trigger, while the therapeutic effect depends on weeks of adaptive changes in receptor sensitivity and neural circuit remodeling. Patients should be counseled to expect a lag before benefit emerges.
 

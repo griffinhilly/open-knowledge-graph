@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Attention-Deficit/Hyperactivity Disorder is a neurodevelopmental disorder characterized by inattention and/or hyperactivity-impulsivity affecting functioning or development. ADHD involves executive function dysregulation and impaired impulse control. Often undetected in adults and girls, ADHD frequently co-occurs with mood and anxiety disorders.
 
+## How It's Best Learned
+Practice differential diagnosis on vignettes. Take three adults with the same complaint of poor concentration, one each from ADHD, depression and chronic sleep loss, and ask what history, informants and records would tell them apart. Checking each case against onset before age 12 and symptoms in two or more settings shows why a symptom checklist cannot settle the question.
+
+## Common Misconceptions
+- ADHD is a childhood disorder that people grow out of. (Symptoms often persist into adulthood, though hyperactivity tends to become less visible with age and inattention may dominate.)
+- A good response to a stimulant confirms that the person has ADHD. (Many people without ADHD also focus better on stimulants, so treatment response cannot replace a proper assessment.)
+- If nobody diagnosed it in childhood, an adult cannot have ADHD. (DSM-5 requires that several symptoms were present before age 12, not that anyone diagnosed them then. Many girls and adults with mostly inattentive symptoms were missed as children.)
+
 ## Questions
 
 ```yaml
@@ -40,10 +48,10 @@ Attention-Deficit/Hyperactivity Disorder is a neurodevelopmental disorder charac
   options:
     - "ADHD cannot be diagnosed in adults — it is strictly a childhood disorder"
     - "Stimulant medications are not approved for college-age patients"
-    - "Inattention and poor concentration are nonspecific symptoms produced by many conditions — anxiety, depression, sleep disorders, trauma, and learning disabilities — all of which require ruling out; a valid ADHD diagnosis also requires evidence of onset before age 12 and impairment across multiple settings"
+    - "Inattention and poor concentration are nonspecific symptoms produced by many conditions — anxiety, depression, sleep disorders, trauma, and learning disabilities — all of which require ruling out; a valid ADHD diagnosis also requires evidence of onset before age 12 and symptoms across multiple settings"
     - "The clinician should have used neuroimaging before making a diagnosis"
   answer: 2
-  explanation: "The core problem is diagnostic specificity. Inattentive symptoms are not unique to ADHD — they are a common feature of anxiety, depression, sleep deprivation, trauma, and learning disabilities. A proper ADHD assessment integrates multiple informants, multiple methods (structured interview + rating scales + records review), rules out differential diagnoses, and verifies DSM-5 criteria including onset before age 12 and impairment in two or more settings. Prescribing stimulants without this rigor risks treating secondary symptoms while missing the primary condition — or correctly identifying a stimulant responder who nonetheless doesn't have ADHD."
+  explanation: "The core problem is diagnostic specificity. Inattentive symptoms are not unique to ADHD — they are a common feature of anxiety, depression, sleep deprivation, trauma, and learning disabilities. A proper ADHD assessment integrates multiple informants, multiple methods (structured interview + rating scales + records review), rules out differential diagnoses, and verifies DSM-5 criteria including onset before age 12 and symptoms in two or more settings. Prescribing stimulants without this rigor risks treating secondary symptoms while missing the primary condition — or correctly identifying a stimulant responder who nonetheless doesn't have ADHD."
 
 - question: "According to DSM-5 criteria, ADHD cannot be diagnosed in an adult who reports no clear symptoms or functional impairment before age 12."
   type: true-false
@@ -58,6 +66,7 @@ Attention-Deficit/Hyperactivity Disorder is a neurodevelopmental disorder charac
 - question: "Why is a symptom checklist alone insufficient for an ADHD diagnosis, and what does a proper clinical assessment need to establish?"
   type: short-answer
   answer: "Inattention, distractibility, and impulsivity are nonspecific symptoms that occur across many conditions — anxiety, depression, sleep disorders, trauma, learning disabilities, and others. A symptom checklist cannot distinguish primary ADHD from attentional difficulties secondary to these conditions, which require different interventions. A proper ADHD assessment must: (1) use multiple informants (self-report plus collateral reports from parents, partners, or teachers) to verify impairment across settings; (2) use multiple methods including structured diagnostic interviews and standardized rating scales; (3) review historical records to establish onset before age 12; (4) systematically rule out differential diagnoses. The DSM-5 requires symptoms in two or more settings and significant functional impairment. This rigor is necessary to avoid over-diagnosing context-specific problems and to avoid missing genuine ADHD masked by comorbidities."
+  explanation: "A checklist counts symptoms, but it cannot show why they are present, whether they began in childhood, or whether they impair functioning across settings. Because many conditions produce inattention, only an assessment that combines informants, methods and records and rules out alternatives can separate primary ADHD from attention problems with another cause, and those call for different treatment."
 ```
 
 ## Explainer

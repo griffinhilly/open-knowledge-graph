@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Anorexia Nervosa is characterized by severe food restriction, intense fear of weight gain, and body image disturbance resulting in significantly low weight. The restrictive type involves caloric restriction and exercise; the binge-eating/purging type involves compensatory behaviors (self-induced vomiting, laxative abuse). Anorexia has serious medical sequelae (cardiac arrhythmias, bone loss, electrolyte imbalance) and the highest mortality rate of eating disorders.
 
+## How It's Best Learned
+Draw the self-reinforcing loop from the Explainer (fear of weight gain, restriction, weight loss, sharper distortion, more fear) and mark where each part of treatment breaks into it. Then compare a statement from a patient with anorexia, who values the restriction, with one from a patient with OCD, who wants the intrusive thoughts gone. The contrast shows why motivation for treatment differs so much.
+
+## Common Misconceptions
+- People with anorexia have lost their appetite. (Many people with anorexia feel strong hunger and restrict in spite of it. The name, which means "loss of appetite," is misleading.)
+- Anorexia is a diet taken too far. (In ordinary dieting, reaching a goal weight brings relief. In anorexia, the fear of weight gain persists or grows as weight falls.)
+- Once weight is restored, the person has recovered. (Weight restoration is necessary, but the beliefs about weight, shape and self-worth often persist and need direct treatment, or relapse risk stays high.)
+
 ## Questions
 
 ```yaml
@@ -65,6 +73,6 @@ Building on your overview of eating disorders, anorexia nervosa stands apart fro
 
 The diagnostic triad is worth understanding individually. **Caloric restriction** or compensatory behaviors (purging, excessive exercise) are the behavioral expressions. **Intense fear of weight gain** persists even as the person becomes dangerously underweight — the fear does not diminish as weight falls, which differentiates this from rational caloric management. **Body image disturbance** means the person genuinely perceives their body as larger, fatter, or less acceptable than it appears to others; this is a perceptual and cognitive distortion, not conscious lying. Together, these three features create a self-reinforcing system: the fear motivates restriction, the restriction produces weight loss, the weight loss intensifies the cognitive distortion, and the distortion amplifies the fear.
 
-The medical consequences escalate as the disorder progresses and are directly caused by starvation physiology. The body, depleted of glycogen and fat stores, breaks down muscle for fuel — including cardiac muscle. **Bradycardia** (abnormally slow heart rate) and **arrhythmias** reflect cardiac compromise. Bone density falls due to estrogen loss and cortisol elevation. Most critically, **electrolyte imbalances** — particularly low potassium (hypokalemia) from purging — can trigger fatal cardiac events. The highest mortality rate among psychiatric disorders reflects not only suicide risk but direct medical mortality from starvation.
+The medical consequences escalate as the disorder progresses and are directly caused by starvation physiology. The body, depleted of glycogen and fat stores, breaks down muscle for fuel — including cardiac muscle. **Bradycardia** (abnormally slow heart rate) and **arrhythmias** reflect cardiac compromise. Bone density falls due to estrogen loss and cortisol elevation. Most critically, **electrolyte imbalances** — particularly low potassium (hypokalemia) from purging — can trigger fatal cardiac events. One of the highest mortality rates among psychiatric disorders reflects not only suicide risk but direct medical mortality from starvation.
 
 Treatment is accordingly complex. Medical stabilization (refeeding) is often the first priority, but refeeding itself carries risks (**refeeding syndrome**: a dangerous shift of phosphate and other electrolytes as the starving body resumes processing carbohydrates). Weight restoration is necessary but not sufficient — the cognitive distortions that drive the behavior persist after weight recovery if not directly targeted. This is why evidence-based approaches combine nutritional rehabilitation with psychotherapy aimed at the distorted beliefs about weight, body, and self-worth, and why family-based treatment (particularly for adolescents) has the strongest evidence base: restructuring the eating behavior environment while the patient's own motivation to change remains compromised.

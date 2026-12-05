@@ -20,7 +20,16 @@ status: validated
 # Cluster A Personality Disorders: Odd and Eccentric
 
 ## Core Idea
-Cluster A includes Paranoid (pervasive distrust, suspicion, bearers of grudges), Schizoid (social detachment, restricted affect, minimal social interest), and Schizotypal (magical thinking, unusual perceptions, social anxiety, odd speech/behavior) personality disorders. These disorders involve real or perceived deficits in reality-testing and marked social withdrawal. Schizotypal PD shares genetic vulnerability with schizophrenia spectrum but manifests as personality traits rather than overt psychosis.
+Cluster A includes Paranoid (pervasive distrust, suspicion, bearers of grudges), Schizoid (social detachment, restricted affect, minimal social interest), and Schizotypal (magical thinking, unusual perceptions, social anxiety, odd speech/behavior) personality disorders. These disorders involve marked social withdrawal, and paranoid and schizotypal PD also involve distorted interpretations of other people or of reality. Schizotypal PD shares genetic vulnerability with schizophrenia spectrum but manifests as personality traits rather than overt psychosis.
+
+## How It's Best Learned
+Build a table with the three disorders as rows and columns for why the person keeps apart from others, whether they want connection, their typical style of thinking, and any link to schizophrenia. Then sort vignettes of socially isolated adults into the table, including one with depression and one with social anxiety that belong outside it. Asking why the person is alone does most of the sorting.
+
+## Common Misconceptions
+- Cluster A disorders are mild forms of schizophrenia. (Of the three, only schizotypal PD is placed on the schizophrenia spectrum. Paranoid and schizoid PD do not involve the perceptual oddities of schizotypal PD and are not classed as spectrum disorders in DSM-5.)
+- Schizoid and schizotypal describe the same pattern. (A schizoid person has little interest in relationships, while a schizotypal person often wants connection but is kept apart by odd beliefs, odd behavior and social anxiety.)
+- Paranoid personality disorder means the person is delusional. (People with paranoid PD are pervasively suspicious, but the suspicion stops short of the fixed false beliefs of a psychotic disorder.)
+- Anyone who prefers to be alone has schizoid PD. (Many people prefer solitude without any disorder. Schizoid PD is a pervasive pattern of detachment and restricted emotion that causes distress or impairment.)
 
 ## Questions
 
@@ -63,7 +72,7 @@ Cluster A includes Paranoid (pervasive distrust, suspicion, bearers of grudges),
 
 ## Explainer
 
-From your overview of personality disorders, you know that all personality disorders share certain features: inflexible, enduring patterns of inner experience and behavior that deviate from cultural norms, cause distress or functional impairment, and are ego-syntonic — meaning the person often experiences their traits as simply "who they are" rather than as symptoms. Cluster A groups three disorders under the theme of **social withdrawal and distorted thinking**, but the three disorders differ importantly in the nature of that distortion and in what drives the withdrawal.
+From your overview of personality disorders, you know that all personality disorders share certain features: inflexible, enduring patterns of inner experience and behavior that deviate from cultural norms, cause distress or functional impairment, and tend to be ego-syntonic — meaning the person often experiences their traits as simply "who they are" rather than as symptoms. Cluster A groups three disorders under the theme of **social withdrawal and distorted thinking**, but the three disorders differ importantly in the nature of that distortion and in what drives the withdrawal.
 
 **Paranoid Personality Disorder** centers on **pervasive distrust and suspiciousness**. The individual chronically interprets others' motives as malicious — reading ambiguous social cues as threatening, harboring grudges, doubting the loyalty of friends and partners. Critically, this is a trait-level distortion, not psychosis: the person does not have systematized delusions (as in delusional disorder) but rather a hair-trigger suspicion that organizes social experience. Think of it as a defensive hypervigilance baked into the personality structure. These individuals often appear hostile or guarded in clinical settings, making alliance-building particularly challenging.
 

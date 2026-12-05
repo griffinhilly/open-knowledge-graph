@@ -31,7 +31,15 @@ status: validated
 # Anxiety Disorders: Overview and Classification
 
 ## Core Idea
-Anxiety disorders share excessive, persistent fear or worry but differ in triggers, focus, and manifestations. The spectrum includes generalized anxiety, panic, social anxiety, phobias, and OCD—each with distinct diagnostic criteria and presentations. Shared neurobiological mechanisms (amygdala reactivity, prefrontal underactivation) and psychological processes (threat bias, avoidance conditioning) underlie the group; differential diagnosis requires attention to specific symptom patterns.
+Anxiety disorders share excessive, persistent fear or worry but differ in triggers, focus, and manifestations. The spectrum includes generalized anxiety, panic, social anxiety, and phobias—each with distinct diagnostic criteria and presentations. OCD, classed as an anxiety disorder until DSM-5 moved it to its own chapter (Obsessive-Compulsive and Related Disorders), shares many of these features. Shared neurobiological mechanisms (amygdala reactivity, prefrontal underactivation) and psychological processes (threat bias, avoidance conditioning) underlie the group; differential diagnosis requires attention to specific symptom patterns.
+
+## How It's Best Learned
+Make a grid with one row per disorder and columns for the trigger, the feared outcome, the form the fear takes, and what the person avoids. Then write one short exposure task for each row. Seeing that a spider phobia, panic disorder and GAD each call for a different exposure makes clear what the disorders share and where they differ.
+
+## Common Misconceptions
+- Anyone who feels anxious a lot has an anxiety disorder. (Anxiety is a normal response to threat. A disorder requires fear or worry that is out of proportion to the situation, persists, and causes distress or impaired functioning.)
+- Avoiding what you fear is a sensible way to manage anxiety. (Avoidance brings quick relief but blocks fear extinction, so the fear tends to persist or grow.)
+- Having a panic attack means you have panic disorder. (Panic attacks occur across many anxiety disorders and in people with no disorder. Panic disorder requires recurrent unexpected attacks followed by lasting worry about more attacks or changes in behavior to avoid them.)
 
 ## Questions
 

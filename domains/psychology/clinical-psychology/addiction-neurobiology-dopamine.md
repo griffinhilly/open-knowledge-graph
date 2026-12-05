@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Addiction hijacks the dopamine reward system, which normally reinforces adaptive behaviors. Repeated substance use causes dopaminergic neurons to show sensitization to drug cues and tolerance to natural rewards, driving compulsive seeking. Long-term neuroadaptations occur in prefrontal regions (self-control, decision-making), limbic regions (emotion/salience assignment), and striatum (habit formation), explaining loss of control and vulnerability to relapse.
 
+## How It's Best Learned
+Draw the three-region model on one page: prefrontal cortex for control, amygdala and insula for cue and stress reactivity, striatum for habit. Then trace one relapse case, such as a person passing a corner where they once bought drugs, through each region in turn. Pairing this with the difference between "wanting" and "liking" explains why craving can grow while pleasure from the drug shrinks.
+
+## Common Misconceptions
+- People with addiction keep using because the drug still feels great. (Tolerance often dulls the high while cue-triggered craving grows, so many people keep using a drug they no longer enjoy much.)
+- Dopamine is the brain's pleasure chemical, so addiction is about chasing pleasure. (In this system dopamine signals prediction errors and motivational importance more than pleasure itself. Drugs distort what the brain treats as worth pursuing.)
+- Once withdrawal is over, the brain is back to normal. (Changes in prefrontal control, cue reactivity and habit circuits can last months or years after use stops, which is why relapse risk stays high long after detox.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Case formulation integrates diagnostic and historical information into a coherent narrative explaining symptom development and maintenance. Treatment planning translates the formulation into specific, measurable goals and evidence-based interventions. The formulation is dynamic, evolving as new information emerges.
 
+## How It's Best Learned
+Take one formulation statement, such as the socially anxious client whose belief leads to avoidance, and turn it into a plan: one SMART goal for each perpetuating factor, the intervention aimed at it, and the measure you will track. Then add a new disclosure in session four and revise the formulation and the plan together, noting what changed and why.
+
+## Common Misconceptions
+- Treatment planning means picking the standard protocol for the diagnosis. (The plan should target the mechanisms the formulation identifies, so two clients with the same diagnosis can get different plans.)
+- A goal like "feel less anxious" is specific enough. (Goals work best when they are specific and measurable, such as attending one social event a week, so client and clinician can track progress.)
+- A new disclosure means the original formulation was wrong and should be thrown out. (Formulations are expected to change. The clinician updates the existing model and keeps what still fits.)
+
 ## Questions
 
 ```yaml

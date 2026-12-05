@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Addiction involves dysregulation of the reward system where substances hijack dopamine signaling, creating powerful motivation to use. Tolerance develops through neural adaptations that reduce drug responsivity; withdrawal reflects homeostatic changes. Conditioning associates environmental cues with use, triggering intense craving and relapse risk despite abstinence motivation.
 
+## How It's Best Learned
+Treat tolerance, withdrawal and conditioned craving as three separate mechanisms: the first two come from the brain adapting to the drug, the third from Pavlovian learning. Work through one case, such as a person a year into recovery who returns to an old neighborhood, and label which mechanism drives each symptom. Then match each mechanism to the treatment aimed at it.
+
+## Common Misconceptions
+- Tolerance happens because the body clears the drug faster. (Faster metabolism contributes for some drugs, but much of the tolerance in addiction comes from adaptations in the brain, such as reduced reward-circuit sensitivity.)
+- Withdrawal is just the drug leaving the body. (Withdrawal symptoms come from the brain's compensating adaptations, which are left unopposed once the drug is gone. This is why withdrawal often looks like the opposite of the drug's effects.)
+- Craving after a year of abstinence means the person has decided to use again. (Cues paired with past use can trigger craving automatically through conditioning, long after the drug has left the body.)
+
 ## Questions
 
 ```yaml

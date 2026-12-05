@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Bulimia Nervosa involves recurrent binge-eating episodes (consuming objectively large quantities with loss of control) followed by compensatory behaviors (purging via vomiting, laxatives, diuretics; fasting; excessive exercise). Individuals are typically normal weight or overweight. The binge-purge cycle is maintained by the temporary reduction in negative affect following purging, which reinforces the behavior despite its aversive physical and psychological consequences.
 
+## How It's Best Learned
+Draw the cycle as a loop: rigid dieting rules, a trigger, a binge, guilt and fear, purging, brief relief, renewed restriction. Label which link is kept going by negative reinforcement and which by deprivation. Then plan the first CBT steps for a case, starting with regular meals and a record of binges and their triggers, and note which link each step targets.
+
+## Common Misconceptions
+- You can spot bulimia because the person is very thin. (Most people with bulimia are of normal weight or above, which is one reason it often goes unnoticed.)
+- Purging gets rid of the calories from a binge. (Vomiting removes only part of what was eaten, and laxatives act mostly after calories have been absorbed.)
+- Only vomiting counts as compensation. (Fasting, excessive exercise, and misuse of laxatives or diuretics are also compensatory behaviors in the diagnosis.)
+
 ## Questions
 
 ```yaml

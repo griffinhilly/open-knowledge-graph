@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Clinical assessment integrates information from interviews, tests, observations, and collateral sources to understand a client's presenting problems, history, and functioning. Reliable assessment requires understanding measurement principles and clinician bias; assessment guides diagnosis but is not diagnosis itself. Validity depends on instrument selection, interpretation accuracy, and integration across methods.
 
+## How It's Best Learned
+Take one referral question, such as whether a struggling 10-year-old has a learning disability, and plan an assessment: which interviews, tests, observations and collateral sources you would use and what each one adds. Then write down one way your first impression could bias the plan, and add one measure chosen to test an alternative explanation.
+
+## Common Misconceptions
+- The test result is the diagnosis. (Tests produce data. Diagnosis is a clinical judgment that weighs data from several methods, rules out alternatives and considers context.)
+- Once you have a likely diagnosis, pick tests that will confirm it. (Choosing tests only to confirm a hunch invites confirmation bias. Good assessment also checks the alternative explanations.)
+- A test that works well in one population works equally well in any other. (A test validated in one population can mislead when used with people from groups underrepresented in its norms.)
+
 ## Questions
 
 ```yaml

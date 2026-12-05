@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Bipolar II Disorder features recurrent major depressive episodes and hypomanic episodes lasting at least 4 days with less severe impairment than mania and no psychotic features. Bipolar II is often misdiagnosed as major depression. Careful history-taking is essential since clients may minimize hypomanic periods.
 
+## How It's Best Learned
+Practice the interview that catches it. Write probing questions about past elevated periods (less sleep without tiredness, unusual confidence, impulsive spending) phrased as questions about good times, then use them on a vignette of a patient presenting with depression. Finish with a table comparing hypomania and mania on duration, impairment, psychotic features and hospitalization.
+
+## Common Misconceptions
+- Bipolar II is a milder form of Bipolar I. (Hypomanic episodes are less severe than mania, but Bipolar II often involves more time spent depressed and significant suicide risk.)
+- If a depressed patient mentions no highs, bipolar disorder is ruled out. (Hypomania often feels like a good period, so patients rarely volunteer it. The clinician has to ask directly.)
+- Hypomania is a good mood and nothing more. (Hypomania is a distinct change from the person's usual behavior lasting at least 4 days, noticeable to others, with symptoms such as reduced need for sleep and impulsive decisions.)
+
 ## Questions
 
 ```yaml

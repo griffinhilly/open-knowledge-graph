@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Antisocial Personality Disorder involves persistent violation of others' rights, deceitfulness, impulsivity, and lack of remorse. Psychopathic traits (callousness, superficial charm) overlap with but differ from ASPD. The disorder involves genetic predisposition combined with adverse development.
 
+## How It's Best Learned
+Draw two overlapping circles, one for the behavioral criteria of ASPD and one for the affective and interpersonal traits of psychopathy, and place short case examples in each region. Then trace the developmental path from childhood conduct problems to adult diagnosis, marking where callous-unemotional traits come in. Comparing a reactive assault with a planned, predatory one shows why the distinction matters for risk.
+
+## Common Misconceptions
+- ASPD and psychopathy are the same thing. (ASPD is a broad behavioral diagnosis. Psychopathy adds affective and interpersonal traits, and only a minority of people with ASPD score high on psychopathy measures.)
+- "Antisocial" means unsociable or shy. (In clinical use, antisocial means acting against others and their rights. Avoiding people is a different pattern, seen for example in avoidant personality disorder.)
+- People with ASPD are violent criminals. (Violence and arrests are common in ASPD but not required. The diagnosis can rest on deceit, irresponsibility, impulsivity and lack of remorse without any violent crime.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +39,7 @@ Antisocial Personality Disorder involves persistent violation of others' rights,
     - "Most individuals with psychopathy meet criteria for ASPD, but only about one-third of those with ASPD score highly on psychopathy measures"
     - "Psychopathy is a subtype of ASPD defined by greater impulsivity and aggression"
   answer: 2
-  explanation: "ASPD is a broad behavioral diagnosis requiring persistent violations of others' rights with a history of conduct disorder. Psychopathy (PCL-R) additionally requires affective and interpersonal features: callousness, shallow affect, grandiosity, superficial charm. The overlap is asymmetric: most psychopaths meet ASPD criteria, but only ~30% of those with ASPD are also psychopathic. Option D inverts the picture — psychopathy is actually associated with reduced reactive aggression and increased predatory behavior alongside an affective deficit, not simply 'more impulsive.'"
+  explanation: "ASPD is a broad behavioral diagnosis requiring persistent violations of others' rights with a history of conduct disorder. Psychopathy (PCL-R) additionally requires affective and interpersonal features: callousness, shallow affect, grandiosity, superficial charm. The overlap is asymmetric: most psychopaths meet ASPD criteria, but only ~30% of those with ASPD are also psychopathic. Option D inverts the picture — psychopathy is distinguished by elevated instrumental (predatory) aggression alongside an affective deficit, not simply by being 'more impulsive.'"
 
 - question: "Research on the neurobiology of psychopathy most clearly points to which primary deficit?"
   type: multiple-choice
