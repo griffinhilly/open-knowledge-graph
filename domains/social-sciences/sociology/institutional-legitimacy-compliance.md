@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Institutions persist largely through legitimacy—the belief that their rules and decisions are rightful—rather than through coercion alone. Weber identified three bases: rational-legal authority based on codified rules, traditional authority based on custom, and charismatic authority based on personal magnetism. Legitimacy explains why people comply without constant force.
 
+## How It's Best Learned
+Take three cases of compliance: stopping at a red light on an empty road, obeying a village elder, and following a movement leader. Label each with Weber's type and name what would make people stop complying in each case. Then compare a legitimacy account with a fear-of-punishment account by asking what each predicts when no one is watching.
+
+## Common Misconceptions
+- People obey institutions mainly because they fear punishment. (Coercion plays a part, but much everyday compliance rests on the belief that rules and decisions are rightful, which is why it continues when no one is watching.)
+- Legitimate means morally right or just. (In Weber's sense, legitimacy is the belief, held by those under an authority, that it is rightful. An institution can be widely seen as legitimate and still act unjustly.)
+- Charismatic authority is the strongest and most lasting kind. (Weber saw it as unstable because it depends on one person's perceived gifts. To outlast the leader, it has to be routinized into traditional or rational-legal form.)
+- Once an institution has legitimacy, it keeps it. (Legitimacy has to be maintained. It can erode through selective application of rules, overreach, or visible failure at the institution's core task.)
+
 ## Questions
 
 ```yaml
@@ -54,10 +63,10 @@ Institutions persist largely through legitimacy—the belief that their rules an
   answer: false
   explanation: "Weber argued the opposite: charismatic authority is the MOST UNSTABLE form because it depends entirely on a specific individual's personal qualities and perceived gifts. When the charismatic leader dies or fails, the authority must either dissolve or be 'routinized' — converted into traditional or rational-legal authority to survive. Rational-legal authority, which operates through impersonal offices and codified rules, is the dominant and most stable form in modern bureaucratic societies."
 
-- question: "A minor procedural violation by an institution — such as a judge taking a bribe — can cause legitimacy damage disproportionate to its immediate harm, because it reveals that the institution's authority is conditional rather than inherent."
+- question: "A single violation by one official — such as a judge taking a bribe — can cause legitimacy damage disproportionate to its immediate harm, because it reveals that the institution's authority is conditional rather than inherent."
   type: true-false
   answer: true
-  explanation: "Legitimacy operates by making compliance feel like obligation rather than calculation. This taken-for-granted quality depends on the institution appearing to operate within its recognized scope and according to its stated rules. A procedural violation — even a small one by a single actor — disrupts this by revealing that the rules are applied selectively, suggesting that compliance is not grounded in rightful authority but in power that could be used arbitrarily. The legitimacy infrastructure that enables the institution to function at scale is damaged."
+  explanation: "Legitimacy operates by making compliance feel like obligation rather than calculation. This taken-for-granted quality depends on the institution appearing to operate within its recognized scope and according to its stated rules. A violation — even by a single actor — disrupts this by revealing that the rules are applied selectively, suggesting that compliance is not grounded in rightful authority but in power that could be used arbitrarily. The legitimacy infrastructure that enables the institution to function at scale is damaged."
 
 - question: "Why does legitimacy allow institutions to extract compliance more efficiently than coercion alone, and what happens to institutions that lose it?"
   type: short-answer

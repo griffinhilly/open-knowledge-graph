@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Applied sociology uses sociological knowledge, research methods, and theory to address real-world social issues. Program evaluation research asks whether interventions achieve their intended goals and for whom. Applied sociologists often work collaboratively with communities and organizations, conducting needs assessments and evaluating outcomes.
 
+## How It's Best Learned
+Pick one real program, such as a job-training course, and draw its logic model: inputs, activities, outputs, and intended outcomes. Write one question for each evaluation type: needs assessment, process, outcome, and impact. For the impact question, name the comparison group you would use and the main reason participants might differ from it.
+
+## Common Misconceptions
+- If participants improved after the program, the program worked. (Outcomes can improve because of time trends, maturation, or regression to the mean. Attributing the change to the program needs a credible comparison group.)
+- A statistically significant effect is large enough to justify a program. (Significance says data like these would be unlikely if the true effect were zero. Whether it is worth funding depends on its size, the baseline, the cost, and other uses of the money.)
+- A program that runs exactly as planned must be effective. (Process evaluation checks delivery, not effect. A well-run program can still produce no impact if the theory behind it is wrong.)
+- Applied sociology uses different, looser methods than academic sociology. (It uses the same research methods. What changes is the purpose, the audience, and who the researcher answers to.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Applied sociology uses sociological knowledge, research methods, and theory to a
     - "Whether a 1.2-arrest reduction is practically meaningful and cost-effective relative to alternative uses of the funds"
     - "Whether the program used a randomized controlled trial or a quasi-experimental design"
   answer: 2
-  explanation: "Statistical significance tells you only that the effect is unlikely to be zero — it says nothing about whether the effect is large enough to matter in practice or justify the cost. A 1.2-arrest reduction per 100 participants might be transformative or trivial depending on baseline rates, severity of those arrests, and what $8,000 per participant could achieve through alternative programs. Applied evaluation requires translating effect sizes into concrete, actionable terms and comparing them against costs and alternatives — the gap between statistical and practical significance is a core professional judgment in applied sociology."
+  explanation: "Statistical significance tells you only that a result like this would be unlikely if the true effect were zero — it says nothing about whether the effect is large enough to matter in practice or justify the cost. A 1.2-arrest reduction per 100 participants might be transformative or trivial depending on baseline rates, severity of those arrests, and what $8,000 per participant could achieve through alternative programs. Applied evaluation requires translating effect sizes into concrete, actionable terms and comparing them against costs and alternatives — the gap between statistical and practical significance is a core professional judgment in applied sociology."
 
 - question: "A randomized controlled trial (RCT) is the gold standard for impact evaluation, but it is often infeasible or ethically problematic in social program settings, leading applied sociologists to use quasi-experimental designs."
   type: true-false

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Organizations increasingly resemble one another not because one form is most efficient, but through coercive pressures (legal mandates), mimetic processes (copying successful models), and normative pressures (professional standards). This institutional isomorphism reduces organizational variation, even when variation might be more appropriate for specific contexts.
 
+## How It's Best Learned
+Collect the websites or organization charts of five organizations in one field, such as five universities or five hospitals, and list the features they share. For each shared feature, decide whether it most likely came from a mandate (coercive), from copying under uncertainty (mimetic), or from professional training (normative). Then ask what evidence would show that the feature improves performance.
+
+## Common Misconceptions
+- Organizations look alike because they have all found the most efficient form. (DiMaggio and Powell argued that convergence often reflects pressure for legitimacy, through mandates, copying, and professional norms, more than proven efficiency.)
+- Copying a successful organization's practice will bring its success. (Its success may come from other factors, and the practice may not fit the copier's size, culture, or technology.)
+- Isomorphism happens only when the law forces it. (Coercive pressure is one of three mechanisms. Mimetic copying and professional norms produce convergence without any mandate.)
+- Conforming for legitimacy is irrational. (For a single organization, matching expectations can secure funding, approval, and trust. The cost shows up across the field as lost variety.)
+
 ## Questions
 
 ```yaml

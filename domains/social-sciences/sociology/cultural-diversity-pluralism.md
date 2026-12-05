@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Multicultural or plural societies contain multiple distinct cultural groups with different values and practices. How these groups integrate takes different forms: assimilation (minorities adopt dominant culture), cultural pluralism (multiple cultures coexist), or official multiculturalism as state policy. These different modes have different outcomes for cultural preservation, inequality, and social cohesion.
 
+## How It's Best Learned
+Take one immigrant group in one country and describe its situation three ways: under assimilation, under cultural pluralism, and under official multiculturalism. For each, ask who is expected to change, what the state does, and what happens to the home language at school. Then pull apart two questions the debate often mixes: how culturally different the groups are, and how unequal their positions are.
+
+## Common Misconceptions
+- Assimilation is a two-way blending in which every group gives a little. (In practice, assimilation usually asks minority and immigrant groups to adopt the dominant culture, which itself changes far less.)
+- Cultural pluralism and official multiculturalism are the same thing. (Pluralism describes distinct groups coexisting within a shared civic framework. Official multiculturalism is a state policy that recognizes and may fund minority cultures, as Canada and Australia did from the 1970s.)
+- A group that adopts the dominant culture will gain full acceptance. (Cultural and structural assimilation can come apart. Racialized minorities can face barriers to inclusion even after their practices converge with the dominant group's.)
+- Research has settled that diversity lowers social trust. (Putnam's finding of lower trust in diverse neighborhoods is debated. Critics argue it may reflect segregation and inequality rather than cultural difference itself.)
+
 ## Questions
 
 ```yaml

@@ -23,7 +23,16 @@ status: validated
 # The Meritocracy Myth and Educational Sorting
 
 ## Core Idea
-The meritocracy myth claims success derives from individual talent and effort rather than inherited advantage. Educational systems systematically advantage already-privileged groups through cultural capital, social networks, and subtle selection mechanisms. Schools claim to identify merit but actually sort students by class background, perpetuating privilege across generations.
+The meritocracy myth claims success derives from individual talent and effort rather than inherited advantage. Educational systems systematically advantage already-privileged groups through cultural capital, social networks, and subtle selection mechanisms. Schools claim to identify merit but also sort students by class background, perpetuating privilege across generations.
+
+## How It's Best Learned
+Pick one result that looks purely merit-based, such as a test score or a place in an advanced track, and list every input behind it: tutoring, school quality, time free from paid work, and parents' knowledge of how the system works. Mark each input as economic, cultural, or social capital. Then ask which inputs the people reading the score can see, and which get read as talent.
+
+## Common Misconceptions
+- The critique says talent and effort do not matter. (It argues that they matter, but that they are rewarded more when they come with a privileged background, and that class advantages get read as individual ability.)
+- If everyone takes the same test under the same rules, selection is fair. (Equal rules can still produce unequal results when students arrive with unequal preparation, resources, and familiarity with what schools reward.)
+- Critiquing the meritocracy myth means rejecting merit as a principle. (The critique mainly disputes the claim that actual institutions live up to the principle, not the principle itself.)
+- Ability tracking only reflects differences students already have. (Placement often correlates with class background, and higher tracks tend to get richer curricula and higher expectations, so tracking can widen gaps over time.)
 
 ## Questions
 
@@ -51,7 +60,7 @@ The meritocracy myth claims success derives from individual talent and effort ra
 - question: "The meritocracy myth is ideologically powerful precisely because it converts structural advantage into apparent personal achievement, making inequality appear self-justifying."
   type: true-false
   answer: true
-  explanation: "This is the crucial ideological function Bourdieu and other sociologists identify. In a caste system, inequality requires no justification beyond tradition. In a meritocratic system, inequality is self-legitimating: those at the top deserve to be there (they earned it), those at the bottom deserve to be there (they didn't perform), and the process that sorted them is fair. This makes meritocracy more powerful as an ideology than explicit hereditary privilege — it recruits the participants in the system to validate its outcomes as just."
+  explanation: "This is the crucial ideological function Bourdieu and other sociologists identify. In a caste system, inequality requires no justification beyond tradition. In a meritocratic system, inequality is self-legitimating: those at the top deserve to be there (they earned it), those at the bottom deserve to be there (they didn't perform), and the process that sorted them is fair. This can make meritocracy more powerful as an ideology than explicit hereditary privilege — it recruits the participants in the system to validate its outcomes as just."
 
 - question: "Sociologists who critique meritocracy argue that individual talent and effort play no role in educational and occupational outcomes."
   type: true-false

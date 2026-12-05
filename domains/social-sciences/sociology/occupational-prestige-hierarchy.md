@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Occupations rank in a hierarchy of prestige and rewards based on income, education required, and social esteem. Prestige rankings are relatively stable and reflect cultural values. This hierarchy shapes identity, lifestyle, and access to opportunity.
 
+## How It's Best Learned
+Rank ten occupations by "general social standing," then rank the same ten by typical income and by education required. Mark where the three lists disagree, such as clergy or skilled trades, and explain each gap. Then compare your standing ranking with a classmate's to see how much of the order you share and where you differ.
+
+## Common Misconceptions
+- Prestige is another word for income. (Prestige, income, and education usually move together but can diverge. Clergy, for example, rank higher in prestige than in income.)
+- Stable rankings show that society values each job by its true social worth. (Stability can reflect shared patterns of power, credentials, and recognized skill. Some necessary work, such as childcare, ranks low.)
+- Prestige only affects how people feel about their jobs. (It shapes social networks, how strangers and institutions treat people, and the settings in which their children grow up.)
+- Prestige rankings vary widely from one society to another. (Surveys have found broadly similar rankings across very different societies, and this stability is the field's anchoring finding.)
+
 ## Questions
 
 ```yaml

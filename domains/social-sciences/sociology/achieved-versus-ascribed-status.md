@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Ascribed statuses like race, gender, and nationality are assigned at birth, while achieved statuses like occupation and education are earned through effort. Modern societies legitimize achieved status, yet ascribed statuses continue to shape life chances through discrimination and differential socialization.
 
+## How It's Best Learned
+List ten statuses you hold and sort each into ascribed, achieved, or mixed. Items like "college student" or "religion" force a discussion of where the line blurs. Then take one achieved status, such as a law degree, and trace how ascribed traits like family income, parents' education, and race affected access at each step: schooling, admission, and hiring.
+
+## Common Misconceptions
+- Ascribed status only means traits you are born with. (It also covers positions a person moves into without choosing them, such as being a teenager or a senior citizen. Age statuses change, but not through effort.)
+- If a status was earned through effort, ascribed traits played no part in it. (Ascribed traits shape the starting conditions for achievement, such as school quality and family networks, and can affect how the same achievement is rewarded.)
+- In a society that values achievement, ascribed status has stopped mattering. (Modern societies legitimize achieved status, but ascribed statuses such as race and gender still shape life chances through discrimination and differential socialization.)
+- Every status fits cleanly into one category. (Many are mixed. Religion is usually assigned at birth but can be changed, and class at birth is ascribed while adult class position is partly achieved.)
+
 ## Questions
 
 ```yaml

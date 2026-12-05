@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Organizations develop distinctive cultures—shared norms, values, and symbols—that persist across members and shape behavior. Members are socialized into organizational roles and identities, often internalizing organizational values. Subcultures within organizations may resist or reinterpret dominant norms.
 
+## How It's Best Learned
+Pick an organization you belong to and sort what you notice into Schein's three levels: artifacts (dress, office layout, how meetings run), espoused values (what it says it stands for), and basic assumptions (what everyone takes for granted). Then find one place where an espoused value and actual behavior disagree, and infer the assumption that explains the behavior.
+
+## Common Misconceptions
+- An organization's culture is what its mission statement says. (Stated values are one level. The basic assumptions that drive behavior can differ from them and are harder to see.)
+- Changing the logo, the office, or the slogan changes the culture. (These work at the level of artifacts and espoused values. Lasting change means shifting the basic assumptions reproduced in everyday practice.)
+- A strong culture is good for an organization. (Strong identification can raise commitment and performance, but it can also suppress dissent and the critical distance needed to catch bad decisions.)
+- Every organization has one unified culture. (Large organizations contain subcultures by occupation, team, or location, which may support, coexist with, or resist the dominant culture.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Organizations develop distinctive cultures—shared norms, values, and symbols�
     - "Role conflict — employees are uncertain which expectations to follow when they conflict"
     - "Cultural fragmentation — multiple competing subcultures are producing inconsistent norms"
   answer: 1
-  explanation: "Strong organizational identification is a double-edged mechanism. When members internalize organizational values as their own — when firm goals feel personally meaningful — they commit more deeply and perform exceptionally. But this same identification can disable the critical distance required to question whether those goals or methods are appropriate. Members rationalize violations, suppress dissent, and stay in exploitative situations because defection threatens their sense of self. Enron's 'smartest guys in the room' culture is the canonical example: the shared identity that drove performance also made the firm collectively blind to its own fraud."
+  explanation: "Strong organizational identification is a double-edged mechanism. When members internalize organizational values as their own — when firm goals feel personally meaningful — they commit more deeply and perform exceptionally. But this same identification can disable the critical distance required to question whether those goals or methods are appropriate. Members rationalize violations, suppress dissent, and stay in exploitative situations because defection threatens their sense of self. Enron's 'smartest guys in the room' culture is the canonical example: the shared identity that drove performance also discouraged employees from challenging the fraud that senior executives were carrying out."
 
 - question: "Basic assumptions — the deepest level of organizational culture in Schein's model — are largely invisible to members who have been thoroughly socialized into the organization."
   type: true-false

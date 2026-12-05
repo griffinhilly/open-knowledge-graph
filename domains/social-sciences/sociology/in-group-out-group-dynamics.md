@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 People distinguish between in-groups and out-groups, often viewing their own group more favorably. This boundary-marking serves identity functions but can fuel intergroup conflict, prejudice, and the basis for systematic discrimination and inequality.
 
+## How It's Best Learned
+Recreate a minimal-group setup on paper: split a class by a trivial preference, such as which of two abstract paintings people like, then ask each person to divide points between an unnamed member of each group. See whether the splits favor the in-group. Then trace how a real boundary, such as an informal hiring network, can turn a small preference into unequal outcomes.
+
+## Common Misconceptions
+- In-group favoritism only arises when groups compete for something real. (In minimal group experiments, people favored their in-group even when groups were formed on trivial or arbitrary grounds with no material stakes.)
+- Favoring your own group is the same as hostility toward other groups. (Much in-group bias takes the form of extra warmth or reward for insiders. Prejudice and hostility toward outsiders are a further step, more likely under threat or competition.)
+- Discrimination requires a prejudiced person doing it. (Structural arrangements, such as hiring through segregated networks, can produce unequal outcomes without anyone acting from hostility.)
+- In-groups and out-groups are fixed categories like race or nationality. (Groups can form around trivial or temporary categories, and a person can be an insider in one setting and an outsider in another.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +43,7 @@ People distinguish between in-groups and out-groups, often viewing their own gro
     - "Is learned from parents and cultural socialization rather than being psychological"
     - "Only occurs when group members interact face-to-face over time"
   answer: 1
-  explanation: "The minimal group paradigm was designed to strip away all the usual explanations for intergroup bias — shared history, material competition, face-to-face interaction — to find the minimum condition that produces favoritism. The finding that even trivial, arbitrary categorization generates resource allocation favoring the in-group suggests that social identity itself — the part of self-concept derived from group membership — is sufficient motivation. This challenges resource-competition theories of prejudice and points to identity processes as the root cause."
+  explanation: "The minimal group paradigm was designed to strip away all the usual explanations for intergroup bias — shared history, material competition, face-to-face interaction — to find the minimum condition that produces favoritism. The finding that even trivial, arbitrary categorization generates resource allocation favoring the in-group suggests that social identity itself — the part of self-concept derived from group membership — is sufficient motivation. This shows that competition for resources is not necessary for bias and points to identity processes as one important source of it."
 
 - question: "Which scenario best illustrates how discrimination can persist in a society without requiring individual hostility toward out-group members?"
   type: multiple-choice
@@ -58,13 +67,13 @@ People distinguish between in-groups and out-groups, often viewing their own gro
 
 - question: "What does the minimal group paradigm demonstrate about the psychological basis of in-group favoritism, and why is this finding theoretically important for understanding prejudice and intergroup conflict?"
   type: short-answer
-  answer: "The minimal group paradigm shows that the mere act of being categorized into a group — even arbitrarily, with no shared history, material stakes, or interaction — is sufficient to produce favoritism toward in-group members. This means that social identity itself (the part of self-concept derived from group membership) is the fundamental psychological driver, not resource competition or accumulated grievance. The theoretical importance is that it rules out purely material explanations for prejudice: intergroup bias can emerge wherever social categories exist, regardless of whether groups actually compete. This implies that reducing competition alone is insufficient to eliminate prejudice — the identity processes underlying categorization must also be addressed."
+  answer: "The minimal group paradigm shows that the mere act of being categorized into a group — even arbitrarily, with no shared history, material stakes, or interaction — is sufficient to produce favoritism toward in-group members. This suggests that social identity itself (the part of self-concept derived from group membership) can drive favoritism on its own, without resource competition or accumulated grievance. The theoretical importance is that it rules out purely material explanations for prejudice: intergroup bias can emerge wherever social categories exist, regardless of whether groups actually compete. This implies that reducing competition alone may be insufficient to eliminate prejudice — the identity processes underlying categorization must also be addressed."
   explanation: "The finding has direct implications for interventions. If favoritism requires only categorization, then any context that makes group boundaries salient (uniforms, team names, demographic labels) can activate intergroup bias. Interventions that work only on material inequalities leave the identity-based mechanism intact. Social identity theory, built largely on this finding, suggests that recategorization (creating superordinate shared identities) or individuation (reducing the salience of group categories) may be more effective than resource redistribution alone."
 ```
 
 ## Explainer
 
-Your prerequisite — reference groups and social comparison — established that people evaluate themselves by comparing to others. In-group and out-group dynamics extend this: rather than just comparing individual to individual, people compare group to group, and they do so with a systematic bias. The **in-group** is the group one identifies with; the **out-group** is everyone outside it. The basic finding, replicated across cultures and contexts, is that people tend to evaluate their in-group more favorably, attribute positive outcomes to in-group members' character and negative outcomes to circumstance, and reverse this pattern for out-group members. This asymmetry has significant consequences for how inequality and conflict are sustained.
+Your prerequisite — reference groups and social comparison — established that people evaluate themselves by comparing to others. In-group and out-group dynamics extend this: rather than just comparing individual to individual, people compare group to group, and they do so with a systematic bias. The **in-group** is the group one identifies with; the **out-group** is everyone outside it. The basic finding, replicated across cultures and contexts, is that people tend to evaluate their in-group more favorably. Many studies also find that people attribute positive outcomes to in-group members' character and negative outcomes to circumstance, and reverse this pattern for out-group members, though evidence for this attribution pattern is more mixed. This asymmetry has significant consequences for how inequality and conflict are sustained.
 
 One of the most striking demonstrations of in-group favoritism comes from the **minimal group paradigm**, developed by Henri Tajfel. In these experiments, participants were assigned to arbitrary groups — sometimes on obviously trivial grounds like preference for one abstract painter over another — and then given the opportunity to allocate resources. Even with no prior history, no face-to-face interaction, and no material stake in the group distinction, participants favored in-group members. This finding suggests that **social identity** itself — the part of self-concept derived from group membership — motivates intergroup favoritism, not competition for resources or historical grievance. People favor their in-group partly because doing so affirms a positive social identity.
 

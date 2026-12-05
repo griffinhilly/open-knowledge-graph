@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 New practices, ideas, and organizations become institutionalized when widely adopted and taken for granted as 'the way things are done.' This institutionalization through diffusion and habituation makes institutions resistant to change and gives them social power independent of their original purpose. Once routinized, institutions function as constraints on both individual behavior and future choices.
 
+## How It's Best Learned
+Recall a rule that began as an agreement in a group you belong to, such as where people sit or who speaks first in meetings. Describe it at three points: when it was agreed, when it became habit, and when newcomers met it as "how things are done." At each point, ask what it would take to change the rule and who would object.
+
+## Common Misconceptions
+- Institutions last because they are the best solution available. (They often persist because they are taken for granted and confer legitimacy, even after their original rationale is gone.)
+- Showing that a practice is inefficient is enough to end it. (A deeply institutionalized practice is often not weighed against alternatives at all. Change usually needs something that breaks its taken-for-granted status, such as a crisis, a scandal, or outsiders.)
+- People who follow an institution's routines have consciously chosen to accept them. (Routinized practices are performed without deliberation, and newcomers meet them as external facts rather than as agreements open to renegotiation.)
+- Routinization here means the same as Weber's routinization of charisma. (Weber's phrase describes charismatic authority being turned into traditional or rational-legal structure. Here it means practices performed by habit. Both describe something becoming part of everyday structure.)
+
 ## Questions
 
 ```yaml

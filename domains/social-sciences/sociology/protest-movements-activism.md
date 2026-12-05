@@ -20,7 +20,16 @@ status: validated
 # Protest Movements and Social Activism
 
 ## Core Idea
-Protest movements mobilize people around grievances and demands for social change through collective action. Successful movements require organizational structure, leadership, strategic framing, and resources. Activists often build shared identity and community within movements, transforming both participants and society.
+Protest movements mobilize people around grievances and demands for social change through collective action. Successful movements usually draw on organizational structure, leadership, strategic framing, and resources. Activists often build shared identity and community within movements, transforming both participants and society.
+
+## How It's Best Learned
+Pick one campaign, such as the Montgomery bus boycott, and trace how it handled four problems: free riders, framing, sustaining itself over time, and turning protest into policy. For each problem, name the specific organization, frame, or tactic involved. Then run the same analysis on a protest that faded quickly, and compare where the two diverged.
+
+## Common Misconceptions
+- Intense, widespread anger is enough to win change. (Anger can spark protest, but sustaining a campaign and turning it into policy usually takes organization, resources, framing, and leaders who can negotiate.)
+- People join movements only because they want the movement's goal. (Because the goal benefits nonparticipants too, selective benefits such as belonging, identity, and moral satisfaction help explain why people bear the costs.)
+- Nonviolence is purely a moral stance. (For many activists it is a moral commitment, but it also has strategic effects. Met with repression, it can make that repression visible and costly to the state.)
+- Framing is public-relations spin. (Framing names the problem, assigns responsibility, proposes solutions, and motivates action, and opponents contest it with frames of their own.)
 
 ## Questions
 
@@ -48,7 +57,7 @@ Protest movements mobilize people around grievances and demands for social chang
 - question: "Protest movements succeed primarily through spontaneous, emotional outpourings of public anger — the more intense and widespread the anger, the more likely a movement is to win lasting policy change."
   type: true-false
   answer: false
-  explanation: "Sociological analysis consistently shows that spontaneous anger is insufficient for lasting policy change. Without organizational infrastructure — membership organizations, trained organizers, communication networks, financial resources, and strategic capacity — movements fragment under pressure, cannot sustain campaigns over time, and lack the recognized leadership needed to convert protest into policy negotiation. Sociology distinguishes between collective behavior (crowds, riots, spontaneous gatherings) and social movements (organized, sustained, goal-directed collective action with social structure)."
+  explanation: "Most sociological analysis finds that spontaneous anger alone is insufficient for lasting policy change. Without organizational infrastructure — membership organizations, trained organizers, communication networks, financial resources, and strategic capacity — movements fragment under pressure, cannot sustain campaigns over time, and lack the recognized leadership needed to convert protest into policy negotiation. Sociology distinguishes between collective behavior (crowds, riots, spontaneous gatherings) and social movements (organized, sustained, goal-directed collective action with social structure)."
 
 - question: "Participation in protest movements can help solve the free rider problem partly because belonging, moral satisfaction, and identity affirmation are selective benefits available only to those who actually participate."
   type: true-false
@@ -69,6 +78,6 @@ The classic puzzle is the **free rider problem**: any benefit won by a social mo
 
 **Framing** is the movement's communicative work: how grievances are packaged, who is named as responsible, and what solutions are proposed. Effective frames are **diagnostic** (this is the problem and here is who caused it), **prognostic** (here is what we should do), and **motivational** (you should join us and here is why). Framing contests are real conflicts: opponents of a movement actively counter-frame, and media gatekeepers shape which frames reach which audiences. The civil rights movement's success was partly a framing achievement — making visible the contradiction between American democratic ideals and the reality of Jim Crow, in ways that resonated with Northern white moderates who had previously been indifferent. Tactics are often chosen for their framing consequences as much as their direct pressure — nonviolent discipline, for instance, often serves to make state repression visible and morally costly.
 
-Successful protest movements are never simply spontaneous expressions of anger. Behind the visible demonstrations lies **organizational infrastructure**: membership organizations with finances, trained organizers, communication networks, and strategic capacity. Movements that lack infrastructure fragment under pressure, cannot sustain campaigns across time, and struggle to convert protest into tangible policy change. The transition from protest to policy requires negotiating with institutional targets, which requires recognized leadership and organizational accountability. The insight your prerequisite study built up — that movements have social-structural properties, not just emotional ones — is what separates sociological analysis of activism from journalism: movements are organized systems of collective action embedded in opportunity structures, with logics that can be analyzed, explained, and compared across cases.
+Successful protest movements are rarely simply spontaneous expressions of anger. Behind the visible demonstrations usually lies **organizational infrastructure**: membership organizations with finances, trained organizers, communication networks, and strategic capacity. Movements that lack infrastructure fragment under pressure, cannot sustain campaigns across time, and struggle to convert protest into tangible policy change. The weight of formal organization is still debated: Frances Fox Piven and Richard Cloward argued that for poor people's movements, mass disruption won more than formal organization did. The transition from protest to policy requires negotiating with institutional targets, which requires recognized leadership and organizational accountability. The insight your prerequisite study built up — that movements have social-structural properties, not just emotional ones — is what separates sociological analysis of activism from journalism: movements are organized systems of collective action embedded in opportunity structures, with logics that can be analyzed, explained, and compared across cases.
 
 

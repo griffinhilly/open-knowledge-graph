@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Groups maintain their status through boundary work—defining symbolic boundaries that separate them from lower-status groups. These cultural distinctions in taste, language, education, and lifestyle become markers of group membership. Professional groups use credentials and technical language, while social classes employ refined taste. Boundary work is ongoing labor required to maintain status distinctions.
 
+## How It's Best Learned
+Pick a familiar group, such as a profession, a fan community, or a school clique, and list the markers members use to tell insiders from outsiders: vocabulary, dress, tastes, credentials. For each marker, ask whether it tracks a real skill or mainly signals membership, and whether it controls access to anything. A medical license and a taste for fine wine make a useful contrast.
+
+## Common Misconceptions
+- Once a group gains high status, the status holds itself in place. (Groups have to keep drawing and defending their boundaries. Boundary work is ongoing labor, and a marker loses its value as a signal once outsiders can easily copy it.)
+- High-status tastes count as "good taste" because they are better. (In Bourdieu's account, these tastes are learned through class socialization and get coded as refined because the people who hold them also hold social power.)
+- A credential that certifies real competence cannot also be a boundary mechanism. (A credential can do both at once: certify knowledge and restrict entry in ways that protect the group's position.)
+- Only elites draw status boundaries. (Groups throughout the hierarchy draw symbolic boundaries, though what they draw them around varies by group and by culture.)
+
 ## Questions
 
 ```yaml

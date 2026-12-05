@@ -25,7 +25,16 @@ status: validated
 # Labeling Theory and Secondary Deviance
 
 ## Core Idea
-Labeling theory argues that deviance is not an intrinsic property of an act but a consequence of social labeling and reaction. Once labeled as deviant, individuals may internalize this identity and commit secondary deviance—acts committed as a response to being labeled. This creates a self-fulfilling prophecy where labeling increases the very behavior it aims to control.
+Labeling theory argues that deviance is not an intrinsic property of an act but a consequence of social labeling and reaction. Once labeled as deviant, individuals may internalize this identity and commit secondary deviance—acts committed as a response to being labeled. This can create a self-fulfilling prophecy where labeling increases the very behavior it aims to control.
+
+## How It's Best Learned
+Draw a timeline for a teenager caught shoplifting once, with two branches. In one, the act goes unnoticed or is handled quietly at home. In the other, it leads to arrest, a record, and detention. At each step on the second branch, note what changes in opportunities, relationships, and self-image. Then ask what a deterrence account would predict for the same arrest.
+
+## Common Misconceptions
+- Labeling theory says deviant acts do not really happen or do not matter. (It accepts that norm violations occur. Its claim is that the social reaction to them, more than the act itself, shapes whether a stable deviant identity forms.)
+- Labeling theory says every labeled person becomes a career deviant. (It describes a risk. A label can push toward secondary deviance by closing opportunities and reshaping identity, but many labeled people do not take on a deviant identity.)
+- Secondary deviance means a second offense. (It means deviance that follows from taking on the label, once identity and circumstances reorganize around it. Repeated violations without that change are still primary deviance.)
+- More arrests for minor offenses can only reduce crime. (Labeling theory predicts that widening the net draws in people who would have desisted and pushes some toward secondary deviance. Deterrence theory predicts the opposite, and the balance is an empirical question.)
 
 ## Questions
 

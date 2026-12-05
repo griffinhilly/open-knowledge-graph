@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Sociology operates at multiple levels: micro-sociology examines face-to-face interactions and small groups, while macro-sociology studies large-scale social structures and institutions. Each level reveals different patterns—interpersonal dynamics versus systemic organization—and both are necessary for complete understanding.
 
+## How It's Best Learned
+Take one topic, such as unemployment, and write a micro question (what happens in a job interview) and a macro question (how unemployment rates track deindustrialization). Then link them in four steps: a macro condition, how it shapes one person's situation, what that person does, and how many such actions add up to a macro outcome. Where you can, name the organization or network that carries each link.
+
+## Common Misconceptions
+- Micro means small topics and macro means big topics. (The level is set by the unit of explanation. Durkheim studied suicide, an individual act, but explained its rates by social integration, which makes the analysis macro.)
+- Using statistics makes a study macro, and using interviews makes it micro. (Method and level are separate questions. Survey data can answer micro questions, and interviews can trace macro processes.)
+- One level is the real one, and the other can be reduced to it. (Interactions build structures and structures shape interactions, so many sociologists treat the levels as linked rather than reducible.)
+- Social structures exist apart from what people do. (Structures persist through people's ongoing interactions, though they outlast any one person and can constrain people who are unaware of them.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Sociology operates at multiple levels: micro-sociology examines face-to-face int
 - question: "Macro-sociological explanations are ultimately reducible to micro-level individual psychology, since society is just the aggregate of individual actions."
   type: true-false
   answer: false
-  explanation: "This is methodological individualism — the claim that social facts reduce to individual psychology. Sociological theory, especially in the Durkheimian tradition, explicitly rejects this. Social structures have emergent properties: they constrain individuals in ways that cannot be read off from individual motivations, they persist across generations of individuals, and they produce regularities (like suicide rates, crime rates, class mobility patterns) that individual psychology cannot explain. Durkheim's concept of 'social facts' — his prerequisite to this topic — establishes exactly this point: society is a reality sui generis, with properties irreducible to individual psychology. Reduction to psychology would erase what is distinctively sociological."
+  explanation: "This is psychological reductionism — the claim that social facts reduce to individual psychology. Much sociological theory, especially in the Durkheimian tradition, explicitly rejects this. (Methodological individualism, as in Weber or Coleman, is a different position: it explains social outcomes through individuals' actions and interactions without reducing them to psychology.) Social structures have emergent properties: they constrain individuals in ways that cannot be read off from individual motivations, they persist across generations of individuals, and they produce regularities (like suicide rates, crime rates, class mobility patterns) that individual psychology cannot explain. Durkheim's concept of 'social facts' establishes exactly this point: society is a reality sui generis, with properties irreducible to individual psychology. Reduction to psychology would erase what is distinctively sociological."
 
 - question: "Why has 'meso-level' analysis become productive in sociology, and what gap does it fill between micro and macro approaches?"
   type: short-answer
