@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Vaught's theorem constrains the number of countable models of a complete theory: there is no complete theory with exactly 2 countable models. Other counts do occur: 1 (ℵ₀-categorical), any finite n ≥ 3 (Ehrenfeucht's example has exactly 3), ℵ₀, and 2^ℵ₀. This surprising rigidity reflects the discreteness of first-order logic and is a key result in counting models.
 
+## How It's Best Learned
+Work through Ehrenfeucht's example by hand: a dense linear order without endpoints, with constants c₀ < c₁ < c₂ < ⋯. Describe its three countable models (the constants unbounded, the constants with a least upper bound, the constants bounded with no least upper bound). Then decide which one is prime, which is saturated, and which is the prime model over an element above every cₙ.
+
+## Common Misconceptions
+- Vaught's theorem says a complete theory has either 1 or infinitely many countable models. (Among finite counts it excludes only 2. Ehrenfeucht's example has exactly 3, and variants give every finite number from 3 up.)
+- The theorem holds for any theory, complete or not. (Completeness is needed. The theory of an infinite set with two constants c and d does not decide whether c = d, and it has exactly 2 countable models.)
+- Vaught's theorem and Vaught's conjecture say the same thing. (The theorem, which is proved, rules out exactly 2 countable models. The conjecture, still open in general, says the number is at most ℵ₀ or exactly 2^ℵ₀.)
+
 ## Questions
 
 ```yaml

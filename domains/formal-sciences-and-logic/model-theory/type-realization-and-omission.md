@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A model M realizes a type p if there exists an n-tuple a in M such that every formula in p is satisfied by a; it omits p if no such n-tuple exists. Realizability measures how 'complete' a model is: saturated models realize many types. Omitting types allows construction of models with prescribed gaps. The tension between realization and omission drives the study of saturation.
 
+## How It's Best Learned
+Work one example from start to finish. For p(x) = {x > n : n ∈ ℕ} in the language of arithmetic, check by hand that each finite subset is satisfied in ℕ. Then add a new constant c to Th(ℕ) with the axioms c > n and apply compactness to get a model where c realizes p. Contrast this with the type of the number 2, isolated by x = S(S(0)), which every model of the theory realizes.
+
+## Common Misconceptions
+- If a type is consistent with T, every model of T realizes it. (Consistency guarantees that some model of T realizes it. The standard model ℕ omits the type of an element above every numeral, while nonstandard models realize it.)
+- A model omits p as soon as some element fails some formula of p. (Omitting means that no tuple satisfies all the formulas of p at once. A model can satisfy each finite part of p and still omit p.)
+- Models of the same complete theory realize the same types. (Completeness settles every sentence but leaves open which types a model realizes. ℕ and a nonstandard model of Th(ℕ) satisfy the same sentences but differ on the type above every numeral.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +78,4 @@ The intuition from arithmetic is vivid. In the standard model ℕ of Peano arith
 
 **Saturated models** are models that realize as many types as possible. A model M is κ-saturated if it realizes every type over every parameter set A of cardinality less than κ that is consistent with the theory. Saturated models are the "richest" models — they contain witnesses for every consistent description. In a saturated real closed field, for instance, every consistent type about an element's ordering relationships with parameters is realized by some element of the field. Saturation gives enormous flexibility: automorphisms can be built from finite partial maps, and any two saturated models of the same complete theory and the same cardinality are isomorphic.
 
-Omitting types is just as useful as realizing them — it lets you construct models with deliberate absences. The **Omitting Types Theorem** states that if a type p is not isolated (no single formula implies p), then there is a countable model of the theory that omits p entirely. This is the tool for building "small" or "thin" models that avoid particular elements. The construction uses a Henkin-style argument, arranging witnesses at each stage to avoid realizing the unwanted type. Together, realization and omission give a fine-grained vocabulary for classifying models: which types they contain is a primary axis along which models of the same theory differ.
+Omitting types is just as useful as realizing them — it lets you construct models with deliberate absences. The **Omitting Types Theorem** states that if T is a consistent theory in a countable language and a type p is not isolated (no formula consistent with T implies p), then there is a countable model of T that omits p entirely. This is the tool for building "small" or "thin" models that avoid particular elements. The construction uses a Henkin-style argument, arranging witnesses at each stage to avoid realizing the unwanted type. Together, realization and omission give a fine-grained vocabulary for classifying models: which types they contain is a primary axis along which models of the same theory differ.

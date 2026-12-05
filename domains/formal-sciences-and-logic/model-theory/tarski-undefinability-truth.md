@@ -22,7 +22,15 @@ status: validated
 # Tarski's Undefinability Theorem and Truth
 
 ## Core Idea
-Tarski's undefinability theorem shows that the set of true sentences of a model cannot be defined within the language of that model itself. Even though satisfaction can be defined in meta-mathematics, there is no formula in the object language expressing truth in the model. This fundamental limitation constrains what logical definability can achieve.
+Tarski's undefinability theorem shows that the set of true sentences of a structure that can code its own syntax, such as the natural numbers with + and ·, cannot be defined within the language of that structure itself. Even though satisfaction can be defined in meta-mathematics, there is no formula in the object language expressing truth in the model. This fundamental limitation constrains what logical definability can achieve.
+
+## How It's Best Learned
+Run the Liar paradox in English first, then redo it with a hypothetical formula True(x) and the diagonal lemma, marking the one step that uses the assumption that True(x) defines truth. Then compare with relations arithmetic can define, such as "x codes a proof of y". For each fixed n, truth for Σₙ sentences is definable in arithmetic, so the theorem bites only when one formula must cover every sentence.
+
+## Common Misconceptions
+- Tarski's theorem is Gödel's first incompleteness theorem in different words. (Gödel's theorem concerns what a consistent, recursively axiomatized theory can prove. Tarski's theorem in its basic form says the set of true arithmetic sentences is not definable in ℕ and mentions no proofs; both rest on the diagonal lemma.)
+- The Liar argument shows that arithmetic is inconsistent. (The contradiction falls on the assumption that a formula True(x) exists. Arithmetic itself is untouched; what the argument refutes is the hypothetical formula.)
+- Undefinable just means uncomputable. (Truth is uncomputable, but so is the halting set, and a single arithmetic formula defines the halting set. Tarski's theorem says no arithmetic formula at all defines truth, which is a stronger claim.)
 
 ## Questions
 

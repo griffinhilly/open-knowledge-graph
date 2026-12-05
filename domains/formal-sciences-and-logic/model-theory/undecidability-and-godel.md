@@ -28,6 +28,11 @@ By the completeness theorem and Church-Turing unsolvability, many natural theori
 ## How It's Best Learned
 Study the undecidability of Peano arithmetic and first-order theory of groups. Understand the reduction from Diophantine problems.
 
+## Common Misconceptions
+- An undecidable theory is one with an undecidable sentence. (A sentence that T neither proves nor refutes shows that T is incomplete; a theory is undecidable when no algorithm determines which sentences it proves. True arithmetic, Th(ℕ), is complete yet undecidable.)
+- If a theory is undecidable, every theory with more axioms is undecidable too. (The theory of groups is undecidable, yet adding commutativity gives the decidable theory of abelian groups. PA is different, because every consistent extension of PA is undecidable.)
+- PA's undecidability means some questions about numbers can never be answered. (It means no single algorithm settles PA-provability for every sentence. Individual sentences can still be proved or refuted, some in PA and others in stronger theories.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +54,7 @@ Study the undecidability of Peano arithmetic and first-order theory of groups. U
     - "T cannot be consistent, by Gödel's second incompleteness theorem"
     - "T must be an extension of Peano arithmetic"
   answer: 1
-  explanation: "A complete, recursively axiomatizable theory is decidable: to decide whether T ⊢ σ, enumerate all proofs of T in order. Since T is complete, either σ or ¬σ has a proof, and the enumeration will find it in finite time. This is why undecidable theories are necessarily incomplete — they cannot be both complete and recursive. PA is undecidable precisely because it is incomplete: there exist sentences that PA neither proves nor refutes, corresponding to sentences true in the standard model but unprovable."
+  explanation: "A complete, recursively axiomatizable theory is decidable: to decide whether T ⊢ σ, enumerate all proofs of T in order. Since T is complete, either σ or ¬σ has a proof, and the enumeration will find it in finite time. This is why a recursively axiomatizable theory that is undecidable is necessarily incomplete — it cannot be both complete and recursively axiomatizable. So PA, being undecidable, must be incomplete: there exist sentences that PA neither proves nor refutes, such as sentences true in the standard model but unprovable. The implication does not run the other way: the theory of abelian groups is incomplete yet decidable."
 
 - question: "Gödel's incompleteness theorems apply only to sufficiently expressive formal systems — for instance, they do not apply to a complete theory like the first-order theory of real closed fields."
   type: true-false
@@ -64,6 +69,7 @@ Study the undecidability of Peano arithmetic and first-order theory of groups. U
 - question: "Why does the expressive power of Peano arithmetic — specifically, its ability to talk about addition and multiplication over natural numbers — imply that PA is undecidable?"
   type: short-answer
   answer: "Because within PA's language, you can encode any Turing machine computation as an arithmetic statement. The question 'does this program halt on this input?' translates into a PA sentence about natural numbers. If PA were decidable — if there were an algorithm that, given any sentence, determined whether PA proves it — that algorithm could solve the halting problem. Since the halting problem is provably unsolvable, PA cannot be decidable. PA's undecidability is not a weakness but a consequence of its strength: it is powerful enough to simulate computation, and that power imports the undecidability of the halting problem."
+  explanation: "The answer is a reduction. The sentence 'program e halts on input n' says that some number codes a finished run, which makes it a Σ₁ sentence. PA proves every true Σ₁ sentence, and since its axioms hold in ℕ it proves no false one, so PA proves the halting sentence exactly when the program halts. An algorithm deciding PA-provability would therefore decide the halting problem, which no algorithm can do."
 ```
 
 ## Explainer
@@ -72,6 +78,6 @@ You already know that **decidability** asks whether a Turing machine can determi
 
 The standard strategy for showing a theory T is undecidable is **reduction from a known undecidable problem**. The halting problem, Hilbert's tenth problem (Diophantine equation solvability), and other benchmarks all serve this role. To show Peano arithmetic (PA) is undecidable, you show that if you could decide all PA sentences, you could decide the halting problem. The key ingredient is that PA is **expressive enough**: within the language of addition and multiplication over the natural numbers, you can encode computation. The question "does this program halt on this input?" translates into an arithmetic sentence, and if PA were decidable, halting would be too — a contradiction.
 
-**Gödel's incompleteness theorems** reveal something deeper. The first theorem says that any consistent, sufficiently expressive axiom system cannot be both consistent and complete — there exist true sentences that cannot be proved. The second says such a system cannot prove its own consistency. These results are not merely about provability gaps; they explain why undecidability is inevitable. If PA were decidable, we could enumerate all proofs and check every sentence, but Gödel shows there will always be sentences beyond any fixed axiom system's reach.
+**Gödel's incompleteness theorems** reveal something deeper. The first theorem says that any consistent, recursively axiomatized system expressive enough for basic arithmetic is incomplete — there exist true sentences that it cannot prove. The second says such a system cannot prove its own consistency. The coding of syntax in arithmetic that drives these results also drives undecidability. The logical link runs one way: a complete, recursively axiomatized theory is decidable, so an undecidable, recursively axiomatized theory must be incomplete. Incompleteness alone does not make a theory undecidable.
 
-The model-theoretic perspective reframes undecidability in terms of variety among models. If a theory T is complete, its models are all elementarily equivalent, and completeness plus axiomatizability implies decidability. Undecidable theories are necessarily incomplete — they have models satisfying σ and other models satisfying ¬σ. PA is undecidable because it has **non-standard models** of arithmetic: structures satisfying all PA axioms but containing "infinite" elements beyond the standard natural numbers, leading to sentences that are true in the standard model but unprovable from the axioms. The connection between undecidability, incompleteness, and model diversity is one of the deepest results in logic.
+The model-theoretic perspective reframes undecidability in terms of variety among models. If a theory T is complete, its models are all elementarily equivalent, and completeness plus axiomatizability implies decidability. Undecidable theories that are recursively axiomatized are necessarily incomplete — they have models satisfying σ and other models satisfying ¬σ. PA is such a theory, and it has **non-standard models** of arithmetic: structures satisfying all PA axioms but containing "infinite" elements beyond the standard natural numbers. A sentence that is true in the standard model but unprovable from the axioms fails in some non-standard model. The connection between undecidability, incompleteness, and model diversity is one of the deepest results in logic.

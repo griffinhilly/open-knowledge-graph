@@ -22,10 +22,16 @@ status: validated
 # Transcendence Degree and Algebraic Independence
 
 ## Core Idea
-Transcendence degree measures the dimension of algebraic structures in model theory, generalizing the classical notion to arbitrary theories. In stable theories with non-forking independence, transcendence degree becomes a dimension function classifying models. In ACF, transcendence degree coincides with the algebraic transcendence degree.
+Transcendence degree measures the dimension of algebraic structures in model theory, generalizing the classical notion to arbitrary theories. In strongly minimal theories, where non-forking independence comes from algebraic closure, transcendence degree becomes a dimension function classifying models. Stable theories in general have non-forking independence, but their models need not be classified by one dimension. In ACF, transcendence degree coincides with the algebraic transcendence degree.
 
 ## How It's Best Learned
-Study transcendence degree in ACF and compare with the rank functions in stable theories. Verify that non-forking independence gives a matroid structure.
+Study transcendence degree in ACF and compare with the rank functions in stable theories. Verify that in a strongly minimal theory such as ACF, non-forking independence gives a matroid structure.
+
+## Common Misconceptions
+- If a and b are each transcendental over k, then {a, b} is algebraically independent over k. (π and π + 1 are both transcendental over ℚ, but the nonzero polynomial Y − X − 1 vanishes at (π, π + 1), so the pair is dependent.)
+- Transcendence degree depends on which transcendence basis you pick. (Any two transcendence bases of L over k have the same cardinality, by the exchange property, just as all bases of a vector space have the same size.)
+- Algebraically closed fields with the same transcendence degree are isomorphic. (They must also have the same characteristic, with the degree taken over the prime field. An algebraically closed field of characteristic 0 is never isomorphic to one of characteristic p.)
+- In model theory, acl(A) always means adjoining roots of polynomials. (That reading is right in ACF. In a general structure, acl(A) is the set of elements satisfying some formula over A that has only finitely many solutions, and no polynomials need be involved.)
 
 ## Questions
 
@@ -40,7 +46,7 @@ Study transcendence degree in ACF and compare with the rank functions in stable 
   answer: 1
   explanation: "The fundamental classification theorem for ACF states that two algebraically closed fields of the same characteristic are isomorphic if and only if they have the same transcendence degree over their prime subfield. Transcendence degree 5 vs. 7 means different dimension — they are non-isomorphic. Having the same characteristic is necessary but not sufficient; equal transcendence degree is the additional condition that determines isomorphism. This is the model-theoretic result in action: transcendence degree is the single numerical isomorphism invariant in strongly minimal theories."
 
-- question: "In stable model theory, what structure does the non-forking independence relation satisfy, and why does this matter for classification theory?"
+- question: "In a strongly minimal theory such as ACF, what structure does the non-forking independence relation satisfy, and why does this matter for classifying models?"
   type: multiple-choice
   options:
     - "It satisfies the axioms of a group, allowing algebraic operations on independent sets"
@@ -48,7 +54,7 @@ Study transcendence degree in ACF and compare with the rank functions in stable 
     - "It satisfies the axioms of a partial order, enabling comparison of model sizes by containment"
     - "It satisfies the axioms of a topology, enabling continuity arguments for model extensions"
   answer: 1
-  explanation: "Non-forking independence in stable theories satisfies the matroid axioms: symmetry, transitivity, finite character, and existence of bases. A matroid is precisely an abstract 'linear independence' structure — the same axioms underlying linear independence in vector spaces and algebraic independence in field extensions. Because non-forking is a matroid, transcendence degree (the size of a maximal independent set) is well-defined and finite for each model, making it a valid dimension invariant. This is why stable model theory can classify models by a single cardinal."
+  explanation: "In a strongly minimal theory, non-forking independence is independence with respect to algebraic closure, and acl has the exchange property, so independence satisfies the matroid axioms. A matroid is precisely an abstract 'linear independence' structure — the same axioms underlying linear independence in vector spaces and algebraic independence in field extensions. Because of this, all bases of a model have the same cardinality, so transcendence degree (the size of a maximal independent set, which may be infinite) is well-defined, making it a valid dimension invariant. This is why models of a strongly minimal theory are classified by a single cardinal. In general stable theories non-forking independence need not come from a matroid, and many stable theories have models that no single cardinal classifies."
 
 - question: "Transcendence degree in model theory is defined exactly the same way as in classical field theory — it counts elements not satisfying any polynomial equation over the base."
   type: true-false
@@ -72,7 +78,7 @@ From classical algebra, you may know that real numbers like π and e are **trans
 
 Your prerequisite on **definable algebraic closure** provides the model-theoretic lens. In any structure, the algebraic closure acl(A) of a set A is the set of elements satisfying a formula over A with only finitely many solutions. Independence of an element b from A means b ∉ acl(A): no finite formula over A pins down b. This generalizes algebraic independence from fields to arbitrary structures. In the theory **ACF** (algebraically closed fields), acl agrees with the field-theoretic algebraic closure, and independence in the model-theoretic sense matches the algebraic one exactly.
 
-The deeper generalization, via your optional prerequisite on **forking**, works in stable theories. Forking independence captures when a type over a larger set is "no more complicated" than the same type over a smaller base — the type doesn't fork over its base. In this setting, the non-forking independence relation satisfies the axioms of a **matroid**: symmetry, transitivity, finite character, and existence of bases. A matroid is precisely an abstract "linear independence" structure, so stable model theory is, in a real sense, doing abstract linear algebra over first-order structures.
+The deeper generalization, via your optional prerequisite on **forking**, works in stable theories. Forking independence captures when a type over a larger set is "no more complicated" than the same type over a smaller base — the type doesn't fork over its base. In this setting, the non-forking independence relation satisfies symmetry, transitivity, finite character and extension, axioms modeled on linear independence. In a strongly minimal theory it is exactly independence with respect to algebraic closure, which satisfies the axioms of a **matroid** (an abstract "linear independence" structure). In general stable theories non-forking independence need not come from a matroid, but stable model theory still does a kind of abstract linear algebra over first-order structures.
 
 **Transcendence degree** in this general setting is the size of a maximal independent set (a basis) in a model over a base. Two models of a strongly minimal theory (like ACF) are isomorphic over a common base if and only if they have the same transcendence degree. This is exactly the field-theoretic fact that two algebraically closed fields of the same characteristic are isomorphic if and only if they have the same transcendence degree over their prime subfield — but now it holds for a vast class of structures. Transcendence degree becomes the single numerical invariant that classifies models up to isomorphism.
 
