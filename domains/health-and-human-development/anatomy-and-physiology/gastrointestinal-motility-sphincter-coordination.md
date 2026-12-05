@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 GI motility is coordinated by the enteric nervous system with extrinsic autonomic modulation. The migrating motor complex propels content during fasting; meals trigger receptive relaxation and propulsive contractions. Sphincters (lower esophageal, pyloric, ileocecal) remain normally closed and open reflexively in response to appropriate signals. Smooth muscle contraction is modulated by acetylcholine (excitation) and nitric oxide/VIP (relaxation); loss of this coordination produces dysmotility and obstruction.
 
+## How It's Best Learned
+Draw a short gut segment with a bolus in it. Mark contraction behind the bolus (acetylcholine) and relaxation ahead of it (nitric oxide and VIP). Then make a table for the lower esophageal, pyloric and ileocecal sphincters: what keeps each closed and what opens it. Test the drawing on achalasia and Hirschsprung's disease, where loss of inhibitory neurons leaves a segment that cannot relax.
+
+## Common Misconceptions
+- Sphincters are relaxed by default and squeeze shut when needed. (They hold tonic closure at rest and relax to let content through.)
+- The brain drives every gut contraction through the vagus nerve. (The enteric nervous system can run peristalsis and segmentation on its own. Extrinsic nerves adjust its activity.)
+- Peristalsis and segmentation are the same movement. (Segmentation mixes content back and forth with enzymes and against the mucosa. Peristalsis moves content forward.)
+- Achalasia is a kind of acid reflux. (The two are opposite failures. In achalasia the lower esophageal sphincter cannot relax, while in reflux disease it does not stay closed well enough.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ GI motility is coordinated by the enteric nervous system with extrinsic autonomi
 - question: "The enteric nervous system can coordinate peristalsis and sphincter function without any input from the brain or spinal cord, making it functionally semi-autonomous."
   type: true-false
   answer: true
-  explanation: "The ENS contains roughly 500 million neurons in two layers (myenteric and submucosal plexuses) and can orchestrate the full range of GI motility — peristalsis, segmentation, the MMC, and sphincter regulation — entirely on its own. Experiments on isolated gut segments deprived of vagal and sympathetic input demonstrate this autonomy. The vagus nerve and sympathetic fibers modulate the ENS (increasing or decreasing activity, affecting secretion) but do not drive the fundamental motor programs. This is why GI motility largely continues in spinal cord injury patients and why the gut is sometimes called 'the second brain.'"
+  explanation: "The ENS contains an estimated 200–600 million neurons in two layers (myenteric and submucosal plexuses) and can orchestrate the full range of GI motility — peristalsis, segmentation, the MMC, and sphincter regulation — entirely on its own. Experiments on isolated gut segments deprived of vagal and sympathetic input demonstrate this autonomy. The vagus nerve and sympathetic fibers modulate the ENS (increasing or decreasing activity, affecting secretion) but do not drive the fundamental motor programs. This is why GI motility largely continues in spinal cord injury patients and why the gut is sometimes called 'the second brain.'"
 
 - question: "Why does Hirschsprung's disease cause a functional bowel obstruction in the affected segment, and which specific neural element is absent?"
   type: short-answer
@@ -62,7 +71,7 @@ GI motility is coordinated by the enteric nervous system with extrinsic autonomi
 
 ## Explainer
 
-From your study of digestive anatomy, you know the GI tract is a muscular tube moving content from mouth to anus. But what actually coordinates those contractions moment to moment? The answer is the **enteric nervous system (ENS)** — a network of roughly 500 million neurons embedded in two layers of the gut wall (the myenteric plexus and submucosal plexus). The ENS can orchestrate peristalsis, segmentation, and sphincter control entirely on its own, even when severed from the central nervous system. The vagus nerve and sympathetic fibers modulate but do not drive GI motility; the ENS is genuinely semi-autonomous. From your study of neural anatomy, you recognize this as an unusual arrangement — the gut is the only visceral organ with its own fully functioning local nervous system.
+From your study of digestive anatomy, you know the GI tract is a muscular tube moving content from mouth to anus. But what actually coordinates those contractions moment to moment? The answer is the **enteric nervous system (ENS)** — a network of an estimated 200–600 million neurons embedded in two layers of the gut wall (the myenteric plexus and submucosal plexus). The ENS can orchestrate peristalsis, segmentation, and sphincter control entirely on its own, even when severed from the central nervous system. The vagus nerve and sympathetic fibers modulate but do not drive GI motility; the ENS is genuinely semi-autonomous. From your study of neural anatomy, you recognize this as an unusual arrangement — the gut is the only visceral organ with its own fully functioning local nervous system.
 
 The two fundamental motility programs serve different physiological states. During fasting, the gut runs the **migrating motor complex (MMC)**: a wave of coordinated contraction that sweeps from stomach to terminal ileum approximately every 90–120 minutes, driven by the hormone motilin. The MMC acts as a "housekeeping" sweep, clearing residual food particles, desquamated cells, and bacteria. This is why your stomach growls when empty — those are MMC contractions. When you eat, the MMC is immediately suppressed. In its place, **receptive relaxation** allows the stomach to expand and accommodate a meal without a large pressure rise, and then coordinated antral contractions grind solid food against the closed pylorus, reducing particle size before gastric emptying. In the small intestine, **segmentation contractions** mix content with digestive enzymes and bring it into contact with absorptive mucosa; **peristaltic contractions** then propel the bolus distally.
 

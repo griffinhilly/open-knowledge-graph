@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Blood pH is maintained between 7.35–7.45 by three mechanisms: buffering by bicarbonate and phosphate, respiratory regulation of CO₂ elimination, and renal regulation of HCO₃⁻ reabsorption and H⁺ excretion. Respiratory compensation occurs within minutes; renal compensation takes hours to days. Primary acid-base disorders are metabolic (altered HCO₃⁻) or respiratory (altered pCO₂), with compensatory responses that are predictable and measurable.
 
+## How It's Best Learned
+Use the Henderson-Hasselbalch equation to relate pH, pCO₂, and HCO₃⁻. Analyze primary disorders by identifying which variable changed first, then determine if appropriate compensation has occurred.
+
+## Common Misconceptions
+- A low pCO₂ in a patient with metabolic acidosis means a second, respiratory disorder is also present. (Falling pCO₂ is the expected respiratory compensation. Suspect a second disorder only when the measured pCO₂ lies outside the range predicted for that HCO₃⁻.)
+- Good compensation brings pH all the way back to 7.40. (Compensation usually moves pH toward normal without reaching it. A fully normal pH with clearly abnormal pCO₂ and HCO₃⁻ should make you look for a mixed disorder.)
+- The kidneys do not respond to respiratory disorders. (In respiratory acidosis the kidneys retain HCO₃⁻ and excrete more acid, and in respiratory alkalosis they excrete HCO₃⁻; this renal compensation builds over hours to days.)
+- The lungs and kidneys correct a pH change at about the same speed. (Ventilation changes within minutes, while renal changes take hours to days, so an acute respiratory disorder shows only a small change in HCO₃⁻.)
+
 ## Questions
 
 ```yaml
@@ -60,16 +69,13 @@ Blood pH is maintained between 7.35–7.45 by three mechanisms: buffering by bic
 - question: "With adequate respiratory compensation, the lungs can fully normalize blood pH to exactly 7.40 in a patient with metabolic acidosis."
   type: true-false
   answer: false
-  explanation: "Compensatory responses are always partial — they cannot fully normalize pH. If the lungs fully corrected pH to 7.40, the respiratory drive from acidosis would disappear, and breathing would return to normal, allowing CO₂ to rise and pH to fall again. Full normalization would be self-defeating. Compensation reaches a new steady state where pH is improved but still abnormal, providing just enough signal to maintain the compensatory drive. This is why persistent full normalization of pH suggests either resolution of the primary disorder or a second primary disorder in the opposite direction — not successful compensation."
+  explanation: "Respiratory compensation for metabolic acidosis is partial — it does not fully normalize pH. If the lungs fully corrected pH to 7.40, the respiratory drive from acidosis would disappear, and breathing would return to normal, allowing CO₂ to rise and pH to fall again. Full normalization would be self-defeating. Compensation reaches a new steady state where pH is improved but still abnormal, providing just enough signal to maintain the compensatory drive. This is why persistent full normalization of pH suggests either resolution of the primary disorder or a second primary disorder in the opposite direction — not successful compensation."
 
 - question: "Why is respiratory compensation faster than renal compensation, and why does this difference in timescale matter clinically when interpreting arterial blood gas results?"
   type: short-answer
   answer: "The lungs respond within minutes because ventilation is controlled by chemoreceptors in the brainstem that continuously sense blood CO₂ and pH. Adjusting breathing rate and depth is a rapid motor response requiring no new protein synthesis or cellular reorganization. The kidneys respond over hours to days because renal compensation requires changes in H⁺ secretion, HCO₃⁻ reabsorption, and ammonium production — processes that involve upregulating transport proteins and adjusting tubular cell metabolism. Clinically, this timescale difference tells you which compensation has had time to develop. An acute respiratory acidosis (sudden hypoventilation) will show high pCO₂ with HCO₃⁻ only slightly elevated — renal compensation has not had time to respond. A chronic respiratory acidosis of several days will show more substantially elevated HCO₃⁻ because the kidneys have adapted. Knowing whether a disorder is acute or chronic helps interpret whether the compensation seen is appropriate and consistent with the clinical timeline."
   explanation: "This also explains why a patient's ABG must be interpreted in the context of time: the same ABG values can represent an acute simple disorder (early, with little compensation) or a chronic disorder with full compensation (where both values are abnormal but the ratio is nearly corrected). The clinical history — how long symptoms have been present — is essential information that the numbers alone cannot provide."
 ```
-
-## How It's Best Learned
-Use the Henderson-Hasselbalch equation to relate pH, pCO₂, and HCO₃⁻. Analyze primary disorders by identifying which variable changed first, then determine if appropriate compensation has occurred.
 
 ## Explainer
 

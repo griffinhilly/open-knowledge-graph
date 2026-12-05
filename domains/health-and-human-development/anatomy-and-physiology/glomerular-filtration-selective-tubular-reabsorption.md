@@ -38,6 +38,12 @@ The kidney produces urine through glomerular filtration driven by Starling force
 ## How It's Best Learned
 Calculate glomerular filtration pressure using Starling forces. Map each nephron segment to its specific transport mechanisms (active, passive, osmotic). Use clearance equations to quantify filtration and reabsorption.
 
+## Common Misconceptions
+- The glomerulus filters out only the waste. (It filters plasma by size and charge, so glucose, amino acids and salts enter the filtrate with the wastes. The tubule then reclaims what the body needs.)
+- Glucose in the urine means the kidney is damaged. (In uncontrolled diabetes, filtered glucose exceeds what the proximal tubule can reabsorb, so a healthy kidney still lets the excess spill into urine.)
+- Most water is reabsorbed in the collecting duct under ADH control. (The proximal tubule and loop of Henle reabsorb most filtered water. ADH adjusts the smaller fraction that reaches the collecting duct.)
+- A rise in blood pressure raises GFR by the same proportion. (Autoregulation by the myogenic response and tubuloglomerular feedback keeps GFR fairly stable across a wide range of arterial pressures.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +55,7 @@ Calculate glomerular filtration pressure using Starling forces. Map each nephron
     - "Mass filtration followed by selective reabsorption is more physiologically efficient than selective filtering because small solutes cannot be specifically targeted at the glomerulus, but specific transporters can reclaim desired solutes in the tubule"
     - "Filtering large volumes is necessary to maintain osmotic balance with the surrounding medullary tissue"
   answer: 2
-  explanation: "The glomerular filtration barrier separates based on size and charge — it passes everything below about 70 kDa (excluding proteins and cells) regardless of whether it is waste or essential. Selective filtering at the inlet would require specific receptors for every waste molecule, which is mechanistically impractical. Instead, the kidney filters nearly everything, then uses specific transporters in the tubule to reclaim glucose, amino acids, and other essentials. This 'filter everything, reclaim what's needed' architecture allows precise, regulated recovery of diverse solutes using dedicated tubular transport proteins."
+  explanation: "The glomerular filtration barrier separates based on size and charge — it passes small solutes freely and holds back cells and most proteins (albumin, at about 66 kDa, is largely retained), regardless of whether a small solute is waste or essential. Selective filtering at the inlet would require specific receptors for every waste molecule, which is mechanistically impractical. Instead, the kidney filters nearly everything, then uses specific transporters in the tubule to reclaim glucose, amino acids, and other essentials. This 'filter everything, reclaim what's needed' architecture allows precise, regulated recovery of diverse solutes using dedicated tubular transport proteins."
 
 - question: "The ascending limb of the loop of Henle actively pumps Na+ and Cl- into the medullary interstitium but is impermeable to water. Why is this impermeability to water essential for building the medullary osmotic gradient?"
   type: multiple-choice
@@ -69,7 +75,7 @@ Calculate glomerular filtration pressure using Starling forces. Map each nephron
 - question: "Under normal physiological conditions, glucose appears in urine because the proximal tubule only partially reabsorbs filtered glucose, allowing the excess to pass into the final urine."
   type: true-false
   answer: false
-  explanation: "Under normal conditions, virtually all filtered glucose is reabsorbed in the proximal convoluted tubule via sodium-glucose cotransporters (SGLT1 and SGLT2) on the apical membrane. The proximal tubule has sufficient transport capacity to reclaim 100% of the approximately 180 g of glucose filtered daily. Glucose appears in urine (glucosuria) only when plasma glucose exceeds the tubular transport maximum (~180–200 mg/dL in most individuals), overwhelming the transporter capacity. This is the physiological basis of glucosuria in uncontrolled diabetes mellitus."
+  explanation: "Under normal conditions, virtually all filtered glucose is reabsorbed in the proximal convoluted tubule via sodium-glucose cotransporters (SGLT1 and SGLT2) on the apical membrane. The proximal tubule has sufficient transport capacity to reclaim 100% of the approximately 180 g of glucose filtered daily. Glucose appears in urine (glucosuria) only when plasma glucose exceeds the renal threshold (~180–200 mg/dL in most individuals), the level at which filtered glucose begins to exceed the transporters' maximum rate (the tubular transport maximum). This is the physiological basis of glucosuria in uncontrolled diabetes mellitus."
 
 - question: "Explain why the kidney's 'filter everything, then selectively reclaim' strategy is physiologically superior to attempting to selectively filter only waste products at the glomerulus."
   type: short-answer

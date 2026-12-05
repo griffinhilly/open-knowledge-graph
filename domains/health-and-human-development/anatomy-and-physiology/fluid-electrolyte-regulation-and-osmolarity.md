@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Total body water is divided into intracellular and extracellular compartments separated by semipermeable membranes. Osmolarity—determined primarily by sodium, potassium, and glucose—drives water movement. ADH (antidiuretic hormone) regulates water reabsorption in the collecting duct, with osmoreceptors in the hypothalamus sensing plasma osmolarity. Aldosterone regulates sodium reabsorption in the distal tubule, indirectly affecting water balance.
 
+## How It's Best Learned
+Draw two separate loops. In the osmolarity loop, hypothalamic osmoreceptors drive ADH, which sets collecting duct water permeability. In the volume loop, renal perfusion drives renin, angiotensin II and aldosterone, which set sodium reabsorption. Run four cases through both loops: drinking 3 L of water, heavy sweating in heat, SIADH and diabetes insipidus. For each, predict ADH, aldosterone, urine concentration and plasma sodium.
+
+## Common Misconceptions
+- Low plasma sodium means the body has lost sodium. (Often it means too much water relative to sodium. In SIADH, total body sodium is roughly normal and the sodium is diluted.)
+- Aldosterone is the main hormone that sets plasma osmolarity. (ADH sets osmolarity by adjusting water reabsorption. Aldosterone adjusts sodium content, and with it extracellular volume.)
+- Diabetes insipidus is a form of diabetes mellitus with high blood sugar. (The two share a name because both produce large urine volumes. Diabetes insipidus is a failure of ADH production or response, and the urine is dilute, not sugary.)
+
 ## Questions
 
 ```yaml

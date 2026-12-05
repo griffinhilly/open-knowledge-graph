@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Arteries have thick muscular walls to withstand high pressure; veins have thin compliant walls for low-pressure return; capillaries have thin single-cell walls for exchange. The three-layered structure (tunica intima, media, adventitia) in arteries and veins reflects their different functions in the circulation.
 
+## How It's Best Learned
+Look at a micrograph of a muscular artery beside its companion vein. Label the three tunics in each, then compare the thick media and round lumen of the artery with the thinner wall and often flattened lumen of the vein. Link each difference to the pressure the vessel handles, and test the rule on the pulmonary artery, which carries deoxygenated blood under ventricular pressure.
+
+## Common Misconceptions
+- Arteries carry oxygen-rich blood and veins carry oxygen-poor blood. (Vessels are named by direction: arteries carry blood away from the heart and veins carry it toward the heart. The pulmonary arteries carry oxygen-poor blood.)
+- Most of the blood is in the arteries, since that is where the pressure is. (At rest, roughly 60–70% of blood volume sits in the thin-walled, compliant veins.)
+- Capillaries have the same three layers as other vessels, only thinner. (A capillary wall is a single layer of endothelium on a basement membrane, with no muscular media or adventitia.)
+- The large arteries are the main site of resistance to blood flow. (Arterioles, with a thick smooth muscle layer relative to their size, are the main site of resistance and of flow control.)
+
 ## Questions
 
 ```yaml

@@ -34,6 +34,12 @@ Lymphocytes circulate between blood, lymph, and lymphoid tissues in a continuous
 ## How It's Best Learned
 Study adhesion molecule pairs (selectins, integrins, addressins) that direct lymphocyte trafficking. Trace lymphocyte movement from bone marrow development through circulation and secondary lymphoid organs. Understand how tissue-specific homing enables both systemic and mucosal immunity.
 
+## Common Misconceptions
+- Lymphocytes stay in the lymph node where they live. (Lymphocytes develop in the bone marrow and thymus, then circulate continually between blood, lymphoid organs and lymph.)
+- A naive T cell enters a lymph node because it senses its antigen there. (Entry depends on homing molecules, such as L-selectin binding PNAd on high endothelial venules, and on chemokines. The cell enters to search for antigen.)
+- Lymph carries effector cells out of the lymph node to the infected tissue. (Lymph flows from tissues toward nodes and then into the blood. Effector cells reach tissues through the bloodstream, guided by their homing receptors.)
+- Every memory cell waits in a lymph node until it is needed. (Some memory cells take up residence in tissues such as the gut and skin, where they can respond quickly at the site of re-exposure.)
+
 ## Questions
 
 ```yaml
@@ -60,7 +66,7 @@ Study adhesion molecule pairs (selectins, integrins, addressins) that direct lym
 - question: "Memory lymphocytes are stored centrally in lymph nodes after infection is cleared, from where they rapidly migrate to re-infection sites — this central storage explains why secondary immune responses are faster than primary responses."
   type: true-false
   answer: false
-  explanation: "Memory cells are not stored centrally — they are distributed and pre-positioned in peripheral tissues likely to re-encounter the original antigen. Gut-primed memory T cells (expressing α4β7 and CCR9) reside in intestinal tissue; skin-primed cells reside near skin. Pre-positioning eliminates the transit time required for central memory cells to travel to the infection site, enabling recall responses within hours. If memory cells were all stored in lymph nodes, the advantage over a primary response would be smaller — the key acceleration comes from tissue-resident memory at the exposure frontier."
+  explanation: "Memory cells are not stored only centrally. Central memory T cells do recirculate through lymph nodes, but other memory cells are distributed and pre-positioned in peripheral tissues likely to re-encounter the original antigen. Gut-primed memory T cells (expressing α4β7 and CCR9) reside in intestinal tissue; skin-primed cells reside near skin. Pre-positioning eliminates the transit time required for central memory cells to travel to the infection site, enabling recall responses within hours. Faster recall also reflects the much larger number of antigen-specific memory cells compared with naive precursors and their lower activation threshold; tissue-resident memory adds speed at the exposure frontier."
 
 - question: "The tissue specificity of memory T cells — gut-homing cells expressing α4β7 integrin, skin-homing cells expressing CLA — is determined by molecular imprinting that occurs during the primary immune response, not by random redistribution after the infection clears."
   type: true-false

@@ -24,10 +24,18 @@ status: validated
 ## Core Idea
 Cardiac muscle is striated like skeletal muscle but involuntary like smooth muscle. Intercalated disks contain gap junctions that allow rapid electrical coupling, making the heart act as a functional syncytium. This anatomical feature enables coordinated contraction necessary for efficient pumping.
 
+## How It's Best Learned
+Put micrographs of skeletal, cardiac and smooth muscle side by side and compare striations, number and position of nuclei, branching and cell junctions. Find the intercalated disks as dark lines crossing the cardiac fibers. Then draw a short chain of cardiomyocytes joined by gap junctions, trace a depolarization along it, and predict what changes if the gap junctions close.
+
+## Common Misconceptions
+- The heart beats because the brain sends a signal for each beat. (Pacemaker cells in the SA node fire on their own. Autonomic nerves speed up or slow down the rate.)
+- Cardiac muscle is fused into one giant cell, like a skeletal muscle fiber. (Cardiomyocytes are separate cells, usually with one or two nuclei. They act as a unit because gap junctions link them electrically.)
+- Intercalated disks are only for passing electrical signals. (They also contain desmosomes and adherens junctions that hold cells together, so force passes from one cell to the next.)
+
 ## Questions
 
 ```yaml
-- question: "A pharmacological compound selectively and completely blocks gap junctions in cardiac muscle cells. What is the most likely consequence for heart function?"
+- question: "A pharmacological compound selectively blocks most of the gap junctions in cardiac muscle cells. What is the most likely consequence for heart function?"
   type: multiple-choice
   options:
     - "The heart stops beating because it loses the ability to generate action potentials"
@@ -35,7 +43,7 @@ Cardiac muscle is striated like skeletal muscle but involuntary like smooth musc
     - "Ventricular fibrillation occurs because action potentials can no longer propagate rapidly across the ventricular mass, destroying coordinated contraction"
     - "Contraction becomes weaker but coordinated because the mechanical connections (desmosomes) remain intact"
   answer: 2
-  explanation: "Gap junctions are the channels through which action potentials propagate from one cardiomyocyte to the next. They make the heart a functional syncytium — electrically, it behaves as one large cell. Block these channels and each cell must wait for extracellular signals that are too slow to coordinate simultaneous activation. Different regions of the ventricle fire at different times, producing uncoordinated twitches (fibrillation) rather than a unified squeeze. Option A is wrong because the SA node can still fire and cells can still generate their own action potentials — the problem is propagation, not generation."
+  explanation: "Gap junctions are the channels through which action potentials propagate from one cardiomyocyte to the next. They make the heart a functional syncytium — electrically, it behaves as one large cell. With most of these channels blocked, excitation spreads slowly and unevenly from cell to cell, which favors chaotic re-entrant activation. Different regions of the ventricle fire at different times, producing uncoordinated twitches (fibrillation) rather than a unified squeeze. Option A is wrong because the SA node can still fire and cells can still generate their own action potentials — the problem is propagation, not generation."
 
 - question: "A transplanted heart — with all nervous connections to the body severed — continues to beat. What anatomical and physiological feature of cardiac muscle explains this?"
   type: multiple-choice

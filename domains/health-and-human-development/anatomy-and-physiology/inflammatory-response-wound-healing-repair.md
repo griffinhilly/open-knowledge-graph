@@ -33,6 +33,14 @@ status: validated
 ## Core Idea
 Wound healing progresses through hemostasis, inflammation (neutrophil and macrophage recruitment), proliferation (fibroblast collagen deposition and angiogenesis), and remodeling (collagen maturation). Growth factors (VEGF, FGF, PDGF, TGF-β) released during each phase recruit and activate specific cell types. The transition between phases is tightly regulated; disruption by infection, hypoxia, or malnutrition impairs healing and promotes chronic wounds or excessive scarring.
 
+## How It's Best Learned
+Build a timeline for a clean skin cut, from minutes to months. Give each phase a row listing its main cells, its signals and what you would see: clot, redness and swelling, pink granulation tissue, then a scar that flattens and pales. Then place a non-healing diabetic ulcer on the same timeline, mark where it stalls and name the failed handoff.
+
+## Common Misconceptions
+- Inflammation is harmful and should be stopped for a wound to heal. (Inflammation clears debris and microbes and releases signals that start repair. Healing suffers when it fails to resolve.)
+- Once a wound has closed, healing is finished. (Remodeling continues for months to years, as type III collagen is replaced by type I and the matrix reorganizes.)
+- A healed scar is as strong as the skin it replaced. (Scar tissue reaches roughly 70–80% of the original strength, even after remodeling.)
+
 ## Questions
 
 ```yaml

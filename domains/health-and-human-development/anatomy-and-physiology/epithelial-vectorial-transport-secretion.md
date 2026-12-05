@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Epithelial cells transport solutes directionally through selective apical and basolateral transporter expression. The Na⁺-K⁺-ATPase on the basolateral membrane establishes ion gradients that drive secondary active transport. Tight junctions seal the paracellular pathway, forcing transport through transcellular routes. Coordinated apical and basolateral transporter opening controls both rate and direction of net transport for secretion or absorption.
 
+## How It's Best Learned
+Draw one intestinal cell with its apical and basolateral faces, and place SGLT1, the Na⁺-K⁺-ATPase and GLUT2 where they belong. Trace one glucose molecule and one Na⁺ ion from lumen to blood, marking the step where ATP is spent. Then redraw it as an airway cell that secretes Cl⁻ through apical CFTR, and predict what happens in cystic fibrosis.
+
+## Common Misconceptions
+- SGLT1 uses ATP to pull glucose into the cell. (SGLT1 does not use ATP directly. It harnesses the Na⁺ gradient that the basolateral Na⁺-K⁺-ATPase maintains.)
+- Glucose leaves the cell on the blood side by active transport too. (It exits through GLUT2 by facilitated diffusion, down its concentration gradient.)
+- Tight junctions make every epithelium completely watertight. (Tightness varies. Leaky epithelia such as the proximal tubule allow substantial flow of water and ions between cells.)
+- Epithelial cells pump water across the sheet. (No pump moves water directly. Water follows the osmotic gradient set up by transported solutes.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ Epithelial cells transport solutes directionally through selective apical and ba
 
 From your study of tissue types, you know that epithelial cells form sheets that line and cover body surfaces, and that their defining feature is **polarity** — the apical surface faces a lumen or exterior while the basolateral surface faces the underlying tissue and blood supply. This polarity is not just anatomical; it is functional. The two faces of an epithelial cell carry completely different sets of transport proteins, and it is this asymmetry that gives epithelia their remarkable ability to move substances in a controlled direction — a property called **vectorial transport**.
 
-The engine driving nearly all epithelial transport is the **Na⁺-K⁺-ATPase**, which sits exclusively on the basolateral membrane and continuously pumps three Na⁺ out of the cell in exchange for two K⁺ in, using ATP. This creates a low intracellular Na⁺ concentration and a negative interior charge — an electrochemical gradient that acts like a battery. Transporters on the apical membrane exploit this gradient through **secondary active transport**: for example, SGLT1 in the intestine co-transports glucose inward along with Na⁺ moving down its gradient. The cell doesn't spend energy directly on pulling glucose in — it spends energy maintaining the Na⁺ gradient, and glucose hitchhikes. Once inside the cell, glucose exits across the basolateral membrane via GLUT2, a facilitated transporter, down a concentration gradient into the bloodstream.
+The engine driving nearly all epithelial transport is the **Na⁺-K⁺-ATPase**, which in most epithelia sits on the basolateral membrane (the choroid plexus is an exception, with apical pumps) and continuously pumps three Na⁺ out of the cell in exchange for two K⁺ in, using ATP. This creates a low intracellular Na⁺ concentration and a negative interior charge — an electrochemical gradient that acts like a battery. Transporters on the apical membrane exploit this gradient through **secondary active transport**: for example, SGLT1 in the intestine co-transports glucose inward along with Na⁺ moving down its gradient. The cell doesn't spend energy directly on pulling glucose in — it spends energy maintaining the Na⁺ gradient, and glucose hitchhikes. Once inside the cell, glucose exits across the basolateral membrane via GLUT2, a facilitated transporter, down a concentration gradient into the bloodstream.
 
 **Tight junctions** are the structural partner to this scheme. These protein complexes — built from claudins, occludin, and scaffolding proteins — form a continuous seal around each epithelial cell where neighboring cells meet. They do two things: they prevent the cell's apical and basolateral membrane proteins from diffusing into each other's domains (maintaining polarity), and they block paracellular transport — movement of ions and solutes through the spaces between cells. By sealing the paracellular route, tight junctions ensure that absorbed material must pass through the transcellular pathway, where it is subjected to the cell's transport machinery. The tightness of these junctions varies by tissue: the kidney proximal tubule is "leaky," allowing substantial paracellular flow of water and ions, while the urinary bladder epithelium is extremely tight, preventing any back-diffusion of urine.
 

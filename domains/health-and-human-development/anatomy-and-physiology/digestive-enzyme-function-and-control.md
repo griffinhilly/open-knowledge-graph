@@ -25,7 +25,16 @@ status: validated
 # Digestive Enzyme Function and Control
 
 ## Core Idea
-Digestion is controlled by hormonal and neural signals that coordinate enzyme secretion with food arrival. Salivary amylase initiates starch digestion; pepsin in the acidic stomach hydrolyzes protein; pancreatic enzymes (trypsin, amylase, lipase) in the small intestine complete carbohydrate, protein, and fat digestion. Cholecystokinin and secretin coordinate gallbladder contraction with pancreatic secretion and bile flow.
+Digestion is controlled by hormonal and neural signals that coordinate enzyme secretion with food arrival. Salivary amylase initiates starch digestion; pepsin in the acidic stomach hydrolyzes protein; pancreatic enzymes (trypsin, amylase, lipase) in the small intestine carry out most carbohydrate, protein, and fat digestion, and brush-border enzymes complete carbohydrate and protein digestion. Cholecystokinin and secretin coordinate gallbladder contraction with pancreatic secretion and bile flow.
+
+## How It's Best Learned
+Draw the tract as a strip from mouth to jejunum and label each region with its pH, the enzymes present, their substrates and how each is activated. Then run starch, protein and fat through the strip one at a time. Test the map with three faults: no enteropeptidase, blocked bile flow and suppressed stomach acid, and predict what each one disrupts.
+
+## Common Misconceptions
+- Most digestion happens in the stomach. (The stomach starts protein digestion, but most chemical digestion happens in the small intestine.)
+- Pancreatic proteases are active inside the pancreas and switched off later. (They are made and secreted as inactive zymogens. Trypsinogen is first activated by enteropeptidase in the duodenum.)
+- Salivary amylase digests most of the starch before food is swallowed. (Food stays in the mouth only briefly. Pancreatic amylase in the small intestine does most of the starch digestion.)
+- All digestive enzymes work best at the same pH. (Pepsin works best in strong acid, while pancreatic enzymes need the near-neutral pH that bicarbonate creates in the duodenum.)
 
 ## Questions
 

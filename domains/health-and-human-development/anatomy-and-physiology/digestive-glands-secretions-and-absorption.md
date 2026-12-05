@@ -22,10 +22,19 @@ status: validated
 ## Core Idea
 Salivary glands, gastric glands, pancreas, and liver secrete enzymes and other substances that break down food into absorbable molecules. The small intestine absorbs monosaccharides, amino acids, and fatty acids through epithelial cells into blood. The large intestine absorbs water and electrolytes. Liver regulates nutrient distribution to tissues.
 
+## How It's Best Learned
+Make a table with one row per gland (salivary glands, gastric glands, pancreas, liver with gallbladder) and columns for what it secretes, what triggers it and what the secretion does. Then follow a meal of bread, egg and butter. Track the starch, protein and fat to the form that is absorbed and the route it takes: portal blood or lymphatic lacteals.
+
+## Common Misconceptions
+- The gallbladder makes bile. (The liver makes bile continuously. The gallbladder stores and concentrates it, then releases it after a meal.)
+- Bile is an enzyme that breaks down fat. (Bile salts emulsify fat into small droplets. Pancreatic lipase breaks the chemical bonds.)
+- Every absorbed nutrient goes to the liver first. (Monosaccharides and amino acids travel in portal blood to the liver, but most dietary fat leaves in chylomicrons through the lymph and reaches the systemic circulation first.)
+- The large intestine absorbs most of the water that passes through the gut. (The small intestine absorbs most of the fluid, including large volumes of digestive secretions. The colon absorbs much of what is left.)
+
 ## Questions
 
 ```yaml
-- question: "A patient has their gallbladder removed and now absorbs significantly less fat-soluble vitamins (A, D, E, K). Which digestive process is most directly impaired?"
+- question: "A gallstone blocks a patient's common bile duct, so no bile reaches the intestine, and the patient now absorbs significantly less fat-soluble vitamins (A, D, E, K). Which digestive process is most directly impaired?"
   type: multiple-choice
   options:
     - "Enzymatic hydrolysis of fat by gastric lipase in the stomach"
@@ -33,7 +42,7 @@ Salivary glands, gastric glands, pancreas, and liver secrete enzymes and other s
     - "Active transport of fatty acids across intestinal epithelial cells"
     - "Packaging of triglycerides into chylomicrons in the lymphatic lacteals"
   answer: 1
-  explanation: "Bile, stored in the gallbladder, acts as a biological detergent that emulsifies fat into tiny droplets, vastly increasing the surface area accessible to pancreatic lipase. Without bile, lipase can only act on the surface of large fat globules, leaving most fat undigested and unabsorbed. Enzymatic hydrolysis (option A) is impaired as a downstream consequence, but the direct defect is the lack of emulsification. Chylomicron packaging (option D) cannot occur if the fat was never digested in the first place."
+  explanation: "Bile, stored in the gallbladder, acts as a biological detergent that emulsifies fat into tiny droplets, vastly increasing the surface area accessible to pancreatic lipase. Without bile, lipase can only act on the surface of large fat globules, leaving much of the fat undigested and unabsorbed. Hydrolysis by pancreatic lipase is impaired as a downstream consequence, but the direct defect is the lack of emulsification (option A's gastric lipase acts in the stomach, before bile is involved). Chylomicron packaging (option D) cannot occur if the fat was never digested in the first place."
 
 - question: "After absorption, where do the products of fat digestion travel, and why does this differ from carbohydrates and amino acids?"
   type: multiple-choice
@@ -43,7 +52,7 @@ Salivary glands, gastric glands, pancreas, and liver secrete enzymes and other s
     - "Into the hepatic vein directly, skipping the portal circulation entirely"
     - "Into the large intestine for fermentation before being absorbed into blood"
   answer: 1
-  explanation: "Fatty acids and monoglycerides reassemble into triglycerides inside intestinal epithelial cells, are packaged into chylomicrons, and enter the lymphatic lacteals — not the capillaries. This is a critical distinction: glucose and amino acids enter portal capillaries and travel directly to the liver; fat takes the lymphatic route (thoracic duct → subclavian vein) and reaches systemic circulation before the liver. This routing difference has clinical significance — fat-soluble drugs absorbed via lacteals avoid first-pass liver metabolism."
+  explanation: "Fatty acids and monoglycerides reassemble into triglycerides inside intestinal epithelial cells, are packaged into chylomicrons, and enter the lymphatic lacteals — not the capillaries. This is a critical distinction: glucose and amino acids enter portal capillaries and travel directly to the liver; fat takes the lymphatic route (thoracic duct → subclavian vein) and reaches systemic circulation before the liver. This routing difference has clinical significance — some highly lipophilic drugs absorbed via lacteals partly avoid first-pass liver metabolism."
 
 - question: "Bile is a digestive enzyme that breaks the chemical bonds in fat molecules."
   type: true-false
@@ -67,6 +76,6 @@ From your study of gastrointestinal tract anatomy and motility, you know that fo
 
 **Salivary glands** launch the process in the mouth, contributing salivary amylase to begin starch hydrolysis and mucus to lubricate the bolus. The stomach's **gastric glands** — embedded in the stomach wall — secrete hydrochloric acid (dropping luminal pH to 1.5–2) and **pepsinogen**, which the acid converts to the active protease pepsin. This acidic environment is both a digestive tool and a sterilization step: most ingested pathogens are destroyed before reaching the small intestine. The stomach also produces **intrinsic factor**, essential for vitamin B₁₂ absorption downstream.
 
-The critical chemical transformation occurs in the small intestine, where two accessory organs deliver the bulk of digestive enzymes. The **pancreas** secretes a bicarbonate-rich juice that neutralizes acid chyme arriving from the stomach, along with a full suite of enzymes: pancreatic amylase (carbohydrates), lipase (fats), and proteases including trypsin and chymotrypsin (proteins). The **liver** secretes **bile**, concentrated and stored in the gallbladder, which acts as a biological detergent — **emulsifying** fats into tiny droplets to vastly increase the surface area accessible to lipase. Fat digestion is uniquely dependent on liver and gallbladder function; without bile, dietary fat passes largely unabsorbed.
+The critical chemical transformation occurs in the small intestine, where two accessory organs deliver the bulk of digestive enzymes. The **pancreas** secretes a bicarbonate-rich juice that neutralizes acid chyme arriving from the stomach, along with a full suite of enzymes: pancreatic amylase (carbohydrates), lipase (fats), and proteases including trypsin and chymotrypsin (proteins). The **liver** secretes **bile**, concentrated and stored in the gallbladder, which acts as a biological detergent — **emulsifying** fats into tiny droplets to vastly increase the surface area accessible to lipase. Fat digestion is uniquely dependent on liver and gallbladder function; without bile, much of the dietary fat passes unabsorbed.
 
 Absorption occurs across the specialized epithelium of the small intestine. Monosaccharides and amino acids enter intestinal cells via active transport driven by sodium gradients, then exit into capillaries of the portal circulation, traveling directly to the liver. Fatty acids and monoglycerides reassemble into **triglycerides** inside epithelial cells, are packaged into **chylomicrons**, and enter the **lymphatic lacteals** — bypassing the portal vein entirely and draining into systemic circulation via the thoracic duct. The large intestine absorbs water and electrolytes from remaining undigested material. The liver, receiving portal blood rich with absorbed nutrients, acts as a gatekeeper: storing glucose as glycogen, processing amino acids and lipids, and regulating what reaches peripheral tissues.

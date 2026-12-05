@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Alveoli are tiny air sacs where oxygen diffuses from air into pulmonary capillary blood and carbon dioxide diffuses from blood into the alveolar space. The respiratory membrane consists of alveolar epithelium, basement membranes, and capillary endothelium—a thin barrier optimized for rapid gas exchange.
 
+## How It's Best Learned
+Write Fick's law for the lung: diffusion rate rises with surface area, partial pressure difference and solubility, and falls with membrane thickness. Sketch the three layers of the respiratory membrane beside it. Then change one term at a time with a real case: emphysema (area), fibrosis (thickness) and high altitude (gradient). Add a pulmonary embolism to see a problem of perfusion, not diffusion.
+
+## Common Misconceptions
+- Oxygen is actively pumped from the alveoli into the blood. (Both O₂ and CO₂ cross by passive diffusion down their partial pressure gradients. No transporter moves them across the membrane.)
+- Air in the alveoli is the same as the air we breathe in. (Inhaled air is humidified and mixed with air left from the previous breath, so alveolar PO₂ is about 100 mmHg, against about 160 mmHg in dry room air at sea level.)
+- Dead space and shunt are two names for the same problem. (Dead space is ventilation without perfusion. A shunt is perfusion without ventilation.)
+- CO₂ crosses the membrane easily because its pressure gradient is larger. (Its gradient is about 5 mmHg, against about 60 mmHg for O₂. It crosses easily because it is about 20 times more soluble.)
+
 ## Questions
 
 ```yaml

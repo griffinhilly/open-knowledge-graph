@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The hypothalamic thermoregulatory center maintains core temperature at ~37°C through precise balance of heat production and dissipation. Peripheral and central thermoreceptors provide feedback. Heat production occurs via basal metabolism, muscle contraction (shivering), and brown adipose tissue thermogenesis. Heat loss occurs through radiation, evaporation, conduction, and convection. Thyroid hormones and catecholamines modulate metabolic rate in response to temperature changes.
 
+## How It's Best Learned
+Write a heat budget: heat gained from metabolism minus heat lost by radiation, conduction, convection and evaporation. Then trace two cases through the hypothalamic loop, stepping into cold water and running on a hot, humid day. For each, list the effectors recruited and the budget term each one changes. Finish by explaining the chills at fever onset with the same loop and a raised set point.
+
+## Common Misconceptions
+- A fever means the body's thermostat has broken. (In fever the set point is raised, and the body uses its normal heat-gaining responses, such as shivering and skin vasoconstriction, to reach it.)
+- Sweating cools the body even if the sweat never evaporates. (The cooling comes from evaporation. Sweat that drips off, or stays on the skin in very humid air, removes little heat.)
+- Shivering is the body's main source of heat. (At rest, basal metabolism supplies most of the heat. Shivering and brown fat are added when core temperature falls.)
+- Brown fat makes heat by producing extra ATP. (UCP1 lets protons leak back into the mitochondrial matrix, so the gradient's energy is released as heat instead of driving ATP synthesis.)
+
 ## Questions
 
 ```yaml

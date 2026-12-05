@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Bone is a composite of collagen (flexibility) and mineral salts like calcium phosphate (hardness). Osteocytes maintain the matrix; osteoblasts build new bone; osteoclasts resorb old bone. Bone continuously remodels in response to stress and hormonal signals, maintaining strength and providing mineral storage.
 
+## How It's Best Learned
+Compare two chicken bones: one soaked in vinegar until it bends, one baked until it turns brittle. Use the pair to tie collagen to flexibility and mineral to hardness. Then sketch a remodeling unit, with osteoclasts cutting ahead and osteoblasts filling in behind, and predict how bed rest, menopause and a drug that blocks osteoclasts each shift the balance.
+
+## Common Misconceptions
+- Once bone is formed, it is dead, inert material. (Bone is living tissue with cells and a blood supply, and old matrix is resorbed and replaced throughout life.)
+- The mineral makes bone strong, and collagen is just filler. (Mineral resists compression, while collagen gives tensile strength and some flexibility. Bone with its collagen destroyed becomes brittle.)
+- Postmenopausal osteoporosis happens because the body stops making bone. (Formation continues, but resorption outpaces it, so the remodeling balance tips toward net loss.)
+- Osteocytes are leftover cells with no further job. (Osteocytes are osteoblasts embedded in the matrix. They sense mechanical load and send signals that steer remodeling.)
+
 ## Questions
 
 ```yaml

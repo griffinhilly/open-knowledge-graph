@@ -34,6 +34,14 @@ status: validated
 ## Core Idea
 Blood pressure is regulated by rapid neural mechanisms (baroreceptor reflex) and slower hormonal mechanisms (renin-angiotensin-aldosterone system, vasopressin). The baroreceptor reflex responds within seconds to pressure changes through sympathetic and parasympathetic adjustments to heart rate and vascular resistance. Long-term regulation involves renal sodium and water handling through hormonal control.
 
+## How It's Best Learned
+Start from mean arterial pressure = cardiac output × total peripheral resistance, and tag each mechanism with the term it changes and how fast it acts. Then build a timeline for a hemorrhage: seconds (baroreceptor reflex), minutes to hours (RAAS and vasopressin), and days (sodium and water retention restoring volume). Run the same timeline for someone who stands up quickly, where only the fast reflex has time to act.
+
+## Common Misconceptions
+- The baroreceptor reflex sets a person's long-term blood pressure. (Baroreceptors reset to a sustained pressure within days. The kidney's handling of sodium and water sets the chronic level.)
+- Renin raises blood pressure directly. (Renin is an enzyme that converts angiotensinogen to angiotensin I. The pressure effects come mainly from angiotensin II and the aldosterone it releases.)
+- Vasopressin only matters for water balance and responds only to plasma concentration. (A large fall in blood pressure or volume also triggers its release, and at high levels it constricts blood vessels.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ Blood pressure is regulated by rapid neural mechanisms (baroreceptor reflex) and
     - "Vasopressin is released first to cause vasoconstriction, then baroreceptors reset to a lower set point"
     - "The body cannot compensate for blood loss exceeding 15%, so no meaningful regulatory response occurs"
   answer: 1
-  explanation: "Blood pressure regulation is layered by timescale. The baroreceptor reflex detects the pressure drop within seconds: reduced stretch in the carotid sinus decreases afferent firing, the medullary center dials up sympathetic outflow, heart rate climbs, vessels constrict, and cardiac output rises. This provides rapid stabilization. Over the following hours, reduced renal perfusion activates RAAS: renin → angiotensin II → aldosterone, causing sodium and water retention that gradually restores the actual volume deficit. The two mechanisms operate in sequence, not simultaneously from the start."
+  explanation: "Blood pressure regulation is layered by timescale. The baroreceptor reflex detects the pressure drop within seconds: reduced stretch in the carotid sinus decreases afferent firing, the medullary center dials up sympathetic outflow, heart rate climbs, vessels constrict, and cardiac output rises. This provides rapid stabilization. Over the following hours, reduced renal perfusion activates RAAS: renin → angiotensin II → aldosterone, causing sodium and water retention that gradually restores the actual volume deficit. The two mechanisms overlap: renin release begins within minutes, but RAAS needs hours to restore volume, so the reflex dominates the first response."
 
 - question: "Angiotensin II is released during RAAS activation. Which of the following is NOT a direct effect of angiotensin II?"
   type: multiple-choice

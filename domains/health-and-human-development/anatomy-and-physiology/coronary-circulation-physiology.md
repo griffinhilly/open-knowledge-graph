@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The coronary circulation supplies oxygen-rich blood to the myocardium. Coronary flow is restricted during systolic compression of vessels and primarily occurs in diastole when ventricular pressure drops. Metabolic autoregulation ensures coronary flow matches the heart's metabolic demand for oxygen, which increases with contractility, heart rate, and wall stress.
 
+## How It's Best Learned
+Sketch left coronary flow under the aortic and left ventricular pressure curves for one beat, and mark where flow peaks. Then compute diastolic time per minute, assuming systole stays near 0.3 s. At 60 bpm that is 60 × 0.7 s = 42 s. At 120 bpm it is 120 × 0.2 s = 24 s. Use the drop to explain why tachycardia cuts supply while raising demand.
+
+## Common Misconceptions
+- The heart muscle takes its oxygen from the blood passing through its chambers. (The ventricular wall is supplied mainly by the coronary arteries. Chamber blood reaches only a thin inner layer.)
+- Coronary arteries fill mostly during systole, when the heart pushes blood out hardest. (Left coronary flow is mostly diastolic, because contraction squeezes the vessels inside the wall.)
+- When demand rises, the heart can pull more oxygen out of each unit of blood. (Myocardial oxygen extraction is already high at rest, so extra demand must be met mainly by increasing coronary flow.)
+- A narrowed coronary artery will show up as reduced flow at rest. (Downstream vessels dilate to keep resting flow near normal, so the narrowing often shows only when demand rises and the flow reserve is used up.)
+
 ## Questions
 
 ```yaml

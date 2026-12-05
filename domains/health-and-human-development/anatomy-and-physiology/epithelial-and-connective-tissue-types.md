@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Epithelial tissues form barriers and perform absorption/secretion, with variations (simple squamous, stratified, cuboidal, columnar) matched to function. Connective tissues (loose, dense, cartilage, bone, blood) provide support and bind other tissues. Tissue type determines organ function.
 
+## How It's Best Learned
+Study micrographs in pairs that differ in one feature: simple squamous (alveolus) against stratified squamous (esophagus), and dense regular (tendon) against dense irregular (dermis). Name each tissue from its layers, cell shape or fiber direction, then state the job that design suits. Finish by predicting the tissue at an unfamiliar site, such as a kidney tubule, from what that site has to do.
+
+## Common Misconceptions
+- In a stratified epithelium, every layer has the shape in the tissue's name. (The name comes from the surface layer. Stratified squamous epithelium has rounder, cuboidal cells in its deeper layers.)
+- Epithelia have their own blood vessels. (Epithelia are avascular. They get nutrients by diffusion from vessels in the connective tissue beneath the basement membrane.)
+- Connective tissue is only packing material between organs. (The group includes bone, cartilage, tendons and blood, and its matrix provides support, resists tension and carries substances.)
+
 ## Questions
 
 ```yaml

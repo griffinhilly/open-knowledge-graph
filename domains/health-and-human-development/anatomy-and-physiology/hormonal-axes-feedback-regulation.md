@@ -28,6 +28,11 @@ Endocrine axes are hierarchical feedback systems: the hypothalamus releases rele
 ## How It's Best Learned
 Draw out each major axis and label all hormones and feedback sites. Compare how feedback strength changes with physiological state (e.g., thyroid hormone feedback during high metabolic demand versus rest).
 
+## Common Misconceptions
+- If a target-gland hormone is low, the pituitary hormone that drives it will be low too. (That depends on where the fault lies. When the thyroid fails, TSH rises because feedback is lost. Low TSH with low thyroid hormone points to the pituitary or hypothalamus.)
+- Negative feedback shuts an axis off completely. (Feedback reduces secretion as the effector hormone rises, so output settles within a range instead of stopping.)
+- Endocrine axes run on negative feedback alone. (The midcycle LH surge is driven by positive feedback, when high estrogen stimulates the pituitary instead of inhibiting it.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +74,7 @@ Draw out each major axis and label all hormones and feedback sites. Compare how 
 
 ## Explainer
 
-You already know that hormones are chemical messengers released by endocrine glands and that they act on target cells via receptors. What you are now learning is how the *secretion* of those hormones is itself controlled. The answer is a hierarchical command structure with built-in error correction — the **endocrine axis**. The hypothalamus sits at the top, receiving signals from the brain about the body's needs. It releases small peptide **releasing hormones** (or inhibiting hormones) that travel through the **hypothalamic-pituitary portal blood system** — a short, specialized blood vessel system that delivers these signals directly to the anterior pituitary. The pituitary responds by releasing **trophic hormones** into the general circulation, which then stimulate target endocrine glands to produce the final **effector hormones** that act on tissues throughout the body.
+You already know that hormones are chemical messengers released by endocrine glands and that they act on target cells via receptors. What you are now learning is how the *secretion* of those hormones is itself controlled. The answer is a hierarchical command structure with built-in error correction — the **endocrine axis**. The hypothalamus sits at the top, receiving signals from the brain about the body's needs. It releases **releasing hormones** (or inhibiting hormones), mostly small peptides (dopamine, the main prolactin-inhibiting hormone, is an exception), that travel through the **hypothalamic-pituitary portal blood system** — a short, specialized blood vessel system that delivers these signals directly to the anterior pituitary. The pituitary responds by releasing **trophic hormones** into the general circulation, which then stimulate target endocrine glands to produce the final **effector hormones** that act on tissues throughout the body.
 
 The three major axes follow this same template. In the **HPA axis** (hypothalamic-pituitary-adrenal): CRH (corticotropin-releasing hormone) → ACTH (adrenocorticotropic hormone) → cortisol. In the **HPT axis** (hypothalamic-pituitary-thyroid): TRH → TSH → T3/T4. In the **HPG axis** (hypothalamic-pituitary-gonadal): GnRH → LH and FSH → estrogen/testosterone. Each axis controls a fundamentally different physiological domain — stress response, metabolism and development, and reproduction — but all three share the same three-tiered architecture.
 

@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Total body water (~60% of weight) partitions into intracellular (2/3) and extracellular (1/3) fluid. These compartments maintain osmotic equilibrium because water freely crosses membranes while osmotically active solutes are compartmentalized. Vasopressin adjusts collecting duct permeability to preserve plasma osmolarity (~290 mOsm/L), while sodium content determines extracellular volume. Disturbances in either osmolarity or sodium alter water distribution and cellular function.
 
+## How It's Best Learned
+Work through a 70 kg adult: about 42 L of body water, 28 L inside cells and 14 L outside. Add 1 L of solute-free water and then 1 L of isotonic saline, and work out where each ends up. The water spreads in proportion to the compartments, so about 670 mL enters cells. The saline stays outside cells, which shows why volume and concentration are separate problems.
+
+## Common Misconceptions
+- A low plasma sodium means the body is short of sodium. (Plasma [Na⁺] mostly reflects water relative to sodium. A patient with hyponatremia can have low, normal or high total body sodium.)
+- Any fluid that adds water to the body expands blood volume about equally. (Solute-free water spreads across all compartments, with about two-thirds entering cells. Isotonic saline stays in the extracellular fluid, so more of it remains in the circulation.)
+- Cells pump water in or out to control their volume. (Water moves passively, following osmotic gradients. Pumps such as the Na⁺/K⁺-ATPase move solutes, and water follows.)
+- Vasopressin and aldosterone do the same job. (Vasopressin adjusts water retention to correct osmolarity. Aldosterone adjusts sodium retention, which sets extracellular volume.)
+
 ## Questions
 
 ```yaml
@@ -76,5 +85,5 @@ The intracellular compartment (about 40% of body weight, or two-thirds of total 
 
 The body regulates osmolarity and volume through separate but interacting systems. **Vasopressin** (antidiuretic hormone, ADH) is released by the posterior pituitary when osmoreceptors in the hypothalamus detect plasma osmolarity rising above ~290 mOsm/L. It inserts aquaporin water channels into the collecting duct of the kidney, allowing more water to be reabsorbed and diluting the plasma back to normal. This is a pure osmolarity-correction mechanism — it moves water without moving sodium. **Volume regulation**, by contrast, is governed primarily by sodium balance: aldosterone promotes renal sodium (and thus water) retention when blood pressure falls. Understanding this distinction is crucial — a patient who is both hypovolemic and hyponatremic has two separate problems requiring different treatments.
 
-Electrolytes do more than set osmotic pressure. Potassium's intracellular dominance sets the resting membrane potential of excitable cells (neurons, muscle). Calcium ions trigger muscle contraction and neurotransmitter release. Phosphate buffers intracellular pH and is the backbone of ATP. **Hypokalemia** flattens the resting membrane potential, making cells hyper-excitable (cardiac arrhythmias); **hyperkalemia** depolarizes cells to the point of inexcitability (cardiac arrest). These clinical consequences flow directly from the biophysics of ionic gradients you already know from cell membrane structure and colligative properties — the body is simply running those same principles at physiological scale, with hormonal feedback loops keeping the system within tight tolerances.
+Electrolytes do more than set osmotic pressure. Potassium's intracellular dominance sets the resting membrane potential of excitable cells (neurons, muscle). Calcium ions trigger muscle contraction and neurotransmitter release. Phosphate buffers intracellular pH and is the backbone of ATP. **Hypokalemia** hyperpolarizes the resting membrane potential, which causes muscle weakness, and delays cardiac repolarization, which promotes arrhythmias; **hyperkalemia** depolarizes cells to the point of inexcitability (cardiac arrest). These clinical consequences flow directly from the biophysics of ionic gradients you already know from cell membrane structure and colligative properties — the body is simply running those same principles at physiological scale, with hormonal feedback loops keeping the system within tight tolerances.
 

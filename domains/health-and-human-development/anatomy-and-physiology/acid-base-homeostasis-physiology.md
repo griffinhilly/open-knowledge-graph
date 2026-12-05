@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Blood pH is maintained near 7.4 through three mechanisms: the bicarbonate buffer system (H⁺ + HCO₃⁻ ↔ H₂CO₃ ↔ CO₂ + H₂O), respiratory compensation (CO₂ elimination), and renal compensation (bicarbonate reabsorption and acid secretion). Respiratory compensation occurs within minutes; renal compensation takes hours to days. Metabolic acidosis triggers hyperventilation to eliminate CO₂; metabolic alkalosis triggers hypoventilation to retain CO₂.
 
+## How It's Best Learned
+Write CO₂ + H₂O ↔ H₂CO₃ ↔ H⁺ + HCO₃⁻ on one line, with the lungs at the CO₂ end and the kidneys at the HCO₃⁻ end. Then run three cases through it: ketoacidosis, repeated vomiting and hypoventilation. For each, mark where the disturbance enters, which way the equilibrium shifts and which organ compensates. Check each prediction against a blood gas showing pH, pCO₂ and HCO₃⁻.
+
+## Common Misconceptions
+- The bicarbonate system is the main blood buffer because its pKa matches blood pH. (Its pKa of about 6.1 is well below 7.4. Its strength comes from being open: the lungs set CO₂ and the kidneys set HCO₃⁻.)
+- Fast, deep breathing in a patient with ketoacidosis means the lungs are the problem. (It is usually the expected compensation. Blowing off CO₂ pulls the equilibrium toward CO₂ and water, which consumes H⁺ and raises pH.)
+- Respiratory compensation can overshoot and make a patient with metabolic acidosis alkalotic. (The drive to breathe harder fades as pH approaches normal, so compensation stops short. An alkaline pH in such a patient points to a second primary disorder.)
+
 ## Questions
 
 ```yaml
@@ -51,12 +59,12 @@ Blood pH is maintained near 7.4 through three mechanisms: the bicarbonate buffer
     - "Bicarbonate is present in higher concentrations than any other buffer in plasma"
     - "It is the only buffer system that directly neutralizes strong acids without producing any byproducts"
   answer: 1
-  explanation: "The key advantage is that the bicarbonate system is open: CO₂ is a volatile gas regulated by ventilation rate, and HCO₃⁻ is regulated by renal reabsorption and secretion. Controlling both sides independently gives the body far greater buffering range than a closed system. Options A and C are factually incorrect (bicarbonate's pKa of 6.1 is actually suboptimal for 7.4, yet the system is powerful precisely because it is open). Option D is wrong — the neutralization products include CO₂ and water."
+  explanation: "The key advantage is that the bicarbonate system is open: CO₂ is a volatile gas regulated by ventilation rate, and HCO₃⁻ is regulated by renal reabsorption and secretion. Controlling both sides independently gives the body far greater buffering range than a closed system. Option A is factually incorrect (bicarbonate's pKa of 6.1 is actually suboptimal for 7.4, yet the system is powerful precisely because it is open). Option C is true, since bicarbonate is the most abundant plasma buffer, but abundance is not what sets it apart from a closed buffer. Option D is wrong — the neutralization products include CO₂ and water."
 
 - question: "Respiratory compensation for metabolic acidosis acts faster than renal compensation."
   type: true-false
   answer: true
-  explanation: "Respiratory compensation via altered ventilation rate begins within minutes of a pH change, as the brainstem's chemoreceptors rapidly detect rising CO₂ and falling pH. Renal compensation — increasing H⁺ secretion and bicarbonate reabsorption — requires hours to days to achieve maximal effect. This difference in timescale is clinically important: in acute metabolic acidosis, the respiratory system acts first as a bridge while the slower but more complete renal correction catches up."
+  explanation: "Respiratory compensation via altered ventilation rate begins within minutes of a pH change, as chemoreceptors, chiefly the peripheral carotid bodies, rapidly detect the falling pH. Renal compensation — increasing H⁺ secretion and bicarbonate reabsorption — requires hours to days to achieve maximal effect. This difference in timescale is clinically important: in acute metabolic acidosis, the respiratory system acts first as a bridge while the slower but more complete renal correction catches up."
 
 - question: "In metabolic acidosis, if respiratory compensation is working effectively, the patient's blood pH will return completely to 7.4."
   type: true-false

@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 The cell membrane selectively controls what enters and exits the cell. The nucleus contains DNA; mitochondria generate ATP for energy; the endoplasmic reticulum and Golgi synthesize and package proteins; lysosomes digest waste. Understanding organelle structure explains how cells perform their specific functions.
 
+## How It's Best Learned
+Take three specialized cells: a pancreatic acinar cell, a skeletal muscle fiber and a red blood cell. For each, predict from its job which organelles will be abundant or missing, then check against electron micrographs. Finish by tracing one secreted digestive enzyme from gene to release: nucleus, ribosome on the rough ER, Golgi, secretory vesicle, plasma membrane.
+
+## Common Misconceptions
+- All proteins are made on the rough ER. (Free ribosomes in the cytosol make proteins that stay in the cytosol or go to the nucleus and mitochondria. The rough ER makes proteins for secretion, membranes and lysosomes.)
+- Every human cell has one nucleus. (Mature red blood cells lose their nucleus during development, and skeletal muscle fibers have many nuclei.)
+- The cell membrane is a rigid wall around the cell. (It is a fluid bilayer in which lipids and many proteins move sideways, and it pinches off vesicles during endocytosis and fuses with them during exocytosis.)
+
 ## Questions
 
 ```yaml
