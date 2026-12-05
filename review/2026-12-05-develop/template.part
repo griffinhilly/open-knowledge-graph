@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OKG Content Run, Dec 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+{{STYLE}}
+</head>
+<body>
+<main>
+<header style="display:grid;gap:10px">
+  <p class="eyebrow">Open Knowledge Graph · Dec 5, 2026 · local work, nothing pushed since your Dec 4 OK</p>
+  <h1>OKG Content Run, Dec 5</h1>
+  <p class="lede">You said: run the garble sweep, then the non-core lessons. The sweep is done, and so are four smaller repair passes it led to. The non-core lessons are under way. I also found and fixed a quiz bug that sent about one explanation in five to the wrong answer. Three decisions below.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>{{GB_TOTAL}}</b><span>true/false stems judged in the garble sweep; {{GB_RESTORE}} restored</span></div>
+  <div class="stat"><b>{{N_TOPICS}}</b><span>topics given new lessons today ({{N_BATCHES}} batches)</span></div>
+  <div class="stat"><b>{{N_OLD}}</b><span>older errors fixed by today's lesson checkers</span></div>
+  <div class="stat"><b>{{MINE}}</b><span>local commits of mine waiting for your OK to push</span></div>
+</div>
+
+<section>
+  <h2>Decisions</h2>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 1</p>
+    <h3>Push today's work, and how to leave the explainers out?</h3>
+    <p>Waiting locally: {{MINE}} commits of mine. They hold the garble sweep, the repair passes, the quiz fix and today's lesson batches. In the same branch sit {{THEIRS}} commits from the okg-explainers session ({{THEIRS_LIST}}): the 24 interactive explainers, which you have not approved. Each sits under some of my newer commits, so a plain push would ship them too. Both sessions have agreed not to push or reorder until you answer.</p>
+    <div class="opts">
+      <div class="opt"><h4>A. Reorder, then push mine only<span class="tag">recommended</span></h4>
+        <p class="pro"><b>For:</b> the explainers stay local until you review them. The two sets of commits touch different files, so the reorder has no conflicts.</p>
+        <p class="con"><b>Against:</b> the reorder rewrites my local commit hashes. I pause commits, okg-explainers reorders, and I remap the hashes in my logs (about 10 minutes).</p></div>
+      <div class="opt"><h4>B. Approve the explainers and push everything</h4>
+        <p class="pro"><b>For:</b> no history rewrite; one push.</p>
+        <p class="con"><b>Against:</b> ships 24 pages you have not looked at. Their review page is from the okg-explainers session.</p></div>
+    </div>
+    <p class="pro"><b>Checks that passed:</b> every commit passed the scoped validator with 0 warnings. Every fix had an independent checker; model-theory and robotics key changes had a second one. The quiz fix was tested in Chrome on all 28,575 multiple-choice questions.</p>
+    <p class="con"><b>What they cannot see:</b> the full CI build and deploy. Older text still holds {{N_NOTED}} problems today's checkers noted but did not fix, because they were not certain.</p>
+    <p class="reply">Reply <b>A</b>, <b>B</b> or <b>hold</b>.</p>
+  </div>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 2</p>
+    <h3>How fast should the rest of the non-core lessons run?</h3>
+    <p>Weekly usage is {{USAGE}}% with about {{DAYS_LEFT}} days to the reset; even pace now would be {{EVEN}}%. This evening one lesson batch cost about 0.5 points. {{LEFT}} batches ({{LEFT_TOPICS}} topics) are not yet written, so the rest is roughly {{LEFT_COST}} points.</p>
+    <div class="opts">
+      <div class="opt"><h4>A. Full speed</h4>
+        <p class="pro"><b>For:</b> done in about a day.</p>
+        <p class="con"><b>Against:</b> ends near {{FULL_END}}% for the week, leaving little for other projects.</p></div>
+      <div class="opt"><h4>B. About 10 points a day<span class="tag">recommended</span></h4>
+        <p class="pro"><b>For:</b> finishes in about {{THROTTLE_DAYS}} days and leaves room for other work. The pacing tool stays quiet.</p>
+        <p class="con"><b>Against:</b> the fixes reach the site later.</p></div>
+      <div class="opt"><h4>C. Pause until the reset</h4>
+        <p class="pro"><b>For:</b> keeps the whole remaining week free.</p>
+        <p class="con"><b>Against:</b> a week's delay on errors already live.</p></div>
+    </div>
+    <p class="note">Until you answer, I finish the batches in flight, then run at option B's pace.</p>
+    <p class="reply">Reply <b>A</b>, <b>B</b> or <b>C</b>.</p>
+  </div>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 3</p>
+    <h3>Feature geometry: universal tree or language-specific?</h3>
+    <p><code>feature-geometry-phonology.md</code> presents the feature tree as different in each language. Classic feature geometry (Clements 1985; Clements &amp; Hume 1995) proposed one universal tree. Later work argues features emerge per language (for example Mielke 2008). Every section of the topic leans on the language-specific reading, so a checker could not fix it with a minimal edit.</p>
+    <p class="rec">Recommendation: rewrite the topic around the universal tree as the classic claim, then present the emergent-features view as the main later critique.</p>
+    <p class="reply">Reply <b>rewrite</b> or <b>leave</b>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Quiz bug: shuffled options broke explanations</h2>
+  <p>The quiz page shuffles each question's options, to defeat the bank's position bias. It did not update the text. About one multiple-choice explanation in five cites an option by letter ("Option B is wrong", "(C)"), so after a shuffle the letter pointed at the wrong choice about three times in four. "All of the above" options could also land first.</p>
+  <p>Fix (<code>{{QUIZ_SHA}}</code>, <code>tools/generate_quiz_page.py</code> only): letters in the stem, options and explanation now follow the shuffle, and "all/none of the above" stays in place. A bare "(B)" is left alone when the question uses capital letters as names (notes, sets, alleles). Test in Chrome: all 28,575 current multiple-choice questions, rendered twice each, with 16,752 letter references checked. Every one pointed at the right option, and every answer key survived. okg-explainers confirmed it does not use this file.</p>
+  <p class="note">Topic pages do not shuffle, so their letters were already right. The fix reaches the live quiz with the next push.</p>
+</section>
+
+<section>
+  <h2>Garble sweep: done</h2>
+  <p>A March rewrite softened absolute words in true/false stems ("cannot" became "can seldom"), which often made a false statement half true. Agents judged {{GB_TOTAL}} stems in {{GB_COMMITS}} commits; a second agent checked each verdict. {{GB_RESTORE}} stems got their original wording back and {{GB_REWRITE}} were rewritten, across {{GB_FILES}} topic files. {{GB_KEEP}} hedges were natural English and stayed. {{GB_JUDGE}} needed more than a stem change; they went to the explanation-fix pass below.</p>
+</section>
+
+<section>
+  <h2>Repair passes the sweep led to</h2>
+  <p>Each pass: a fixer per batch, then an independent checker on the fixer's exact diff.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Pass</th><th>Items</th><th>OK</th><th>Checker fixed</th><th>No change</th><th>For you</th><th>Local commits</th></tr>
+    {{PASS_ROWS}}
+  </table></div>
+  <ul>
+    <li><b>Contemporary art and new media:</b> 24 of 29 Core Ideas were placeholders, and its Explainers named artists and works that do not exist. The repair replaced the placeholders and removed or corrected the invented names; a checker reviewed all 29 topics.</li>
+    <li><b>Self-correction leftovers:</b> lines where the generator thought aloud ("Hmm, this doesn't match the options, let me recalculate") often carried a wrong key too. Three keys were wrong (Noether normalization, borrowed chords, insurance premiums).</li>
+    <li><b>Numbered options:</b> pages show A–D, but some explanations said "Option 0". The fixers mapped each one by content, because some counted from 1.</li>
+    <li><b>One web check:</b> the synthetic-control topic gave wrong state weights for "synthetic California". They now match Table 2 of Abadie, Diamond and Hainmueller (2010) (<code>{{SYNTH_SHA}}</code>).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Non-core lessons today</h2>
+  <p>{{N_BATCHES}} batches, {{N_TOPICS}} topics. Checkers read {{N_CLAIMS}} new claims; {{N_WRONG}} ({{PCT_WRONG}}%) were wrong and all were fixed. They fixed {{N_OLD}} older errors ({{OLD_PER10}} per 10 topics). {{N_SECOND}} batches had a second checker on changed keys (marked ² below).</p>
+  <h3>Where the older text is weakest</h3>
+  <p>Older errors fixed per 10 topics, for courses with 10 or more topics done today. Hover a bar for the counts.</p>
+  <div class="chartbox" id="old">{{OLD_CHART}}</div>
+  <h3>Patterns worth knowing</h3>
+  <ul>
+    <li><b>Model theory</b> had the worst older text: about 22 wrong answer keys, and false main claims (Vaught's conjecture misstated, "prime models always exist", "complete iff decidable", preservation run backwards). 71 of its 74 topics are now checked twice.</li>
+    <li><b>Robotics:</b> all 23 first-question explanations belonged to deleted questions. They were rewritten and checked twice.</li>
+    <li><b>Clinical psychology</b> stated DSM-IV criteria as current; fixed to DSM-5 where touched.</li>
+    <li><b>Engineering</b> older text reversed signs and directions (moment transport, turbine enthalpy, polytropic exponents). Art history overstated "firsts" and stated contested readings as fact; checkers hedged those.</li>
+    <li>Writers' new text stays clean: {{PCT_WRONG}}% of new claims were wrong before checking.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Follow-up leads ({{N_LEADS}})</h2>
+  <p>Problems checkers saw outside their scope and did not fix. A later pass can take them.</p>
+  <ul>{{LEAD_ITEMS}}</ul>
+</section>
+
+<section>
+  <h2>Today's lesson batches</h2>
+  <p>{{PENDING}}</p>
+  <div class="tablewrap"><table>
+    <tr><th>Batch</th><th>Course</th><th>Topics</th><th>Local commit</th><th>New claims</th><th>Wrong</th><th>Older fixes</th></tr>
+    {{BATCH_ROWS}}
+  </table></div>
+</section>
+</main>
+
+<script>
+document.querySelectorAll('.chartbox').forEach(box => {
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; box.appendChild(tip);
+  box.querySelectorAll('.mark').forEach(m => {
+    m.addEventListener('mousemove', e => { const r = box.getBoundingClientRect();
+      tip.textContent = m.dataset.tip; tip.hidden = false;
+      tip.style.left = Math.min(e.clientX - r.left + 12, r.width - 290) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; });
+    m.addEventListener('mouseleave', () => { tip.hidden = true; });
+  });
+});
+</script>
+</body>
+</html>
