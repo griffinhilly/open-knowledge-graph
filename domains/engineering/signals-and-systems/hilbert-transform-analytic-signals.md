@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The Hilbert transform H[x(t)] produces output whose spectrum is the original spectrum multiplied by –j·sgn(f). The analytic signal z(t) = x(t) + j·H[x(t)] suppresses negative frequencies, enabling instantaneous amplitude and phase extraction. Phase unwrapping recovers instantaneous frequency as dφ/dt.
 
+## How It's Best Learned
+Start with x(t) = cos(ω₀t): its Hilbert transform is sin(ω₀t), so z(t) = e^(jω₀t), with |z| = 1 and phase ω₀t. Then build the AM test signal (1 + 0.5cos(2π·5t))·cos(2π·100t), form the analytic signal with an FFT by zeroing the negative-frequency bins and doubling the positive ones, and plot |z(t)| over x(t). It traces 1 + 0.5cos(2π·5t). Then try a chirp and differentiate the unwrapped phase.
+
+## Common Misconceptions
+- The Hilbert transform moves a signal into the frequency domain, like the Fourier transform. (It maps a time signal to another time signal with the same frequencies, each component shifted by 90°.)
+- The analytic signal gives a meaningful envelope and frequency for any signal. (Those quantities are easiest to interpret for narrowband signals; for two well-separated tones, |z(t)| beats and the instantaneous frequency can swing outside both tone frequencies.)
+- For m(t)·cos(2πf_c t), |z(t)| always returns m(t). (It returns |m(t)|, and that result relies on m(t) being bandlimited below f_c; if m(t) changes sign, as in suppressed-carrier AM, the envelope folds.)
+- A Hilbert transformer can be built exactly as a short causal filter. (The ideal impulse response 1/(πt) is noncausal and infinitely long; practical versions are truncated FIR approximations that work poorly near 0 Hz and add delay.)
+
 ## Questions
 
 ```yaml

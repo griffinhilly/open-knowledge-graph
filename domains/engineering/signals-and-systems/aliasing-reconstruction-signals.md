@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Aliasing occurs when sampling violates the Nyquist criterion, causing high-frequency components to 'fold back' into the passband as spurious low-frequency signals. Anti-aliasing filters remove high frequencies before sampling; reconstruction filters (interpolation) convert discrete signals back to continuous form while suppressing alias images.
 
+## How It's Best Learned
+Work the folding rule by hand first. With f_s = 2000 Hz, find where 1100, 1900, 2100 and 3100 Hz land (900, 100, 100 and 900 Hz). Then sample a 1100 Hz cosine and a 900 Hz cosine at 2000 Hz and overlay the sample points: they match exactly. Finally, sketch the spectrum of the sampled signal with its images at multiples of f_s, and mark where the anti-aliasing and reconstruction filters must cut.
+
+## Common Misconceptions
+- The sampler just drops frequencies above f_s/2. (They are not removed; they reappear at a lower frequency between 0 and f_s/2, where they look like real signal.)
+- A digital lowpass filter after the ADC can clean up aliasing. (After sampling, an alias has the same samples as a genuine tone at that frequency, so no filter can separate them; the anti-aliasing filter must act on the analog signal before the sampler.)
+- Sampling at exactly twice the highest frequency is enough in practice. (Real filters need a transition band, so practical systems sample faster than 2f_max; a sine at exactly f_s/2 can even be sampled at its zero crossings and vanish.)
+- Reconstruction means joining the samples with straight lines or holding each value. (Those are rough approximations; exact reconstruction of a bandlimited signal uses sinc interpolation, which is an ideal lowpass filter that removes the images at multiples of f_s.)
+
 ## Questions
 
 ```yaml

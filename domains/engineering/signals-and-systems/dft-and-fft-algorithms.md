@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 The DFT X[k] = Σ x[n]e^(-j2πkn/N) computes the frequency content of a finite-length sequence, with O(N²) operations. The FFT (Cooley-Tukey algorithm) reduces this to O(N log N), making real-time spectral analysis practical. FFT is the foundation of digital signal processing.
 
+## How It's Best Learned
+Compute a 4-point DFT of x = [1, 2, 3, 4] by hand: X = [10, −2 + 2j, −2, −2 − 2j]. Check that X[0] is the sum and X[3] is the conjugate of X[1]. Then redo it as two 2-point DFTs, of the evens [1, 3] and the odds [2, 4], giving [4, −2] and [6, −2], and join them with one butterfly stage using W = −j. That is the radix-2 FFT in miniature.
+
+## Common Misconceptions
+- Bin k is at k Hz. (Bin k sits at k·f_s/N Hz, so the bin spacing depends on both the sampling rate and the number of points.)
+- Zero-padding improves frequency resolution. (Padding samples the same underlying spectrum more densely; the ability to separate two close tones is set by the length of real data.)
+- A pure tone always lands in a single DFT bin. (The DFT treats the N samples as one period of a periodic sequence, so a tone that does not fit a whole number of cycles leaks into nearby bins.)
+- The bins above N/2 are frequencies above the Nyquist frequency. (They are negative frequencies; for real input they are complex conjugates of the bins below N/2.)
+
 ## Questions
 
 ```yaml
@@ -75,4 +84,4 @@ The formula X[k] = Σₙ x[n] · e^(−j2πkn/N) says that each output X[k] is a
 
 The computational problem with this approach is cost. Computing all N outputs requires, naively, N multiplications for each of the N outputs — N² complex multiplications total. For N = 1024, that is about one million operations. For N = 65536 (typical in audio processing), it is over four billion. The **Fast Fourier Transform** (FFT), specifically the Cooley-Tukey algorithm, reduces this to O(N log₂ N) by exploiting the algebraic structure of the twiddle factors. The key insight: W^(kn) is periodic with period N in both k and n, so many of the N² multiplications produce identical twiddle factors and their contributions can be combined rather than recomputed. The algorithm recursively splits the N-point DFT into two N/2-point DFTs (one for even-indexed inputs, one for odd-indexed inputs), each of which splits further, until the base case of 1-point DFTs (trivially equal to the input itself). After log₂(N) levels of splitting, the results are combined bottom-up using small **butterfly** operations. For N = 65536, this reduces four billion operations to about one million — a 4000× speedup.
 
-Interpreting DFT output correctly requires knowing what each index k means. X[0] is the **DC component** — the average of the entire sequence. X[1] corresponds to exactly one complete cycle across the N samples (the fundamental frequency). X[k] at k = N/2 is the **Nyquist frequency** — the highest resolvable frequency, equal to half the sampling rate. For a real-valued input signal (which most physical signals are), the spectrum is **conjugate symmetric**: X[N−k] = X[k]*, meaning the second half of the DFT output mirrors the first half. Only the first N/2 values carry unique frequency information. When you see a spectrum plotted showing only the positive frequencies, this symmetry is why: the negative-frequency half is redundant for real signals and is typically discarded or folded.
+Interpreting DFT output correctly requires knowing what each index k means. X[0] is the **DC component** — the sum of the entire sequence, N times its average. X[1] corresponds to exactly one complete cycle across the N samples (the fundamental frequency). X[k] at k = N/2 is the **Nyquist frequency** — the highest resolvable frequency, equal to half the sampling rate. For a real-valued input signal (which most physical signals are), the spectrum is **conjugate symmetric**: X[N−k] = X[k]*, meaning the second half of the DFT output mirrors the first half. Only the first N/2 + 1 values (bins 0 through N/2) carry unique frequency information. When you see a spectrum plotted showing only the positive frequencies, this symmetry is why: the negative-frequency half is redundant for real signals and is typically discarded or folded.

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 First-order systems H(s) = ω_n/(s + ω_n) have a single pole at s = -ω_n. Time-domain response includes exponential approach to steady state with time constant τ = 1/ω_n. Frequency response has -20 dB/decade rolloff above the corner frequency ω_n; -45° phase shift at ω_n.
 
+## How It's Best Learned
+Measure or simulate one RC lowpass both ways. With R = 10 kΩ and C = 1 µF, τ = 10 ms and ω_n = 100 rad/s (about 15.9 Hz). Read τ where the step response reaches 63%. Then drive it with sinusoids at 1.59, 15.9 and 159 Hz and read gain and phase: about 0.995 and −6°, 0.707 and −45°, and 0.0995 and −84°.
+
+## Common Misconceptions
+- Above the corner frequency the output disappears. (The corner is the −3 dB point; above it the gain falls gradually, to about 0.1 at ten times ω_n, rather than cutting off.)
+- The step response is finished after one time constant. (After one τ it has reached 63% of its final value; it takes about five τ to get within 1%.)
+- The phase lag means every frequency is delayed by the same time. (The lag runs from near 0° at low frequency toward −90° at high frequency, so the time delay it implies changes with frequency.)
+
 ## Questions
 
 ```yaml

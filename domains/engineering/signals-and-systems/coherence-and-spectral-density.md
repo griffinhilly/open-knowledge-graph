@@ -20,7 +20,15 @@ status: validated
 # Coherence and Cross-Spectral Density
 
 ## Core Idea
-Cross-spectral density Sxy(f) = FT[Rxy(τ)] describes frequency-domain correlation between signals. Coherence Cxy(f) = |Sxy(f)|²/(Sxx(f)·Syy(f)) normalizes to [0,1], indicating linear dependence strength at each frequency. Coherence 1 indicates perfect correlation; coherence 0 indicates independence. High coherence in narrow bands reveals channel coupling or shared noise sources.
+Cross-spectral density Sxy(f) = FT[Rxy(τ)] describes frequency-domain correlation between signals. Coherence Cxy(f) = |Sxy(f)|²/(Sxx(f)·Syy(f)) normalizes to [0,1], indicating linear dependence strength at each frequency. Coherence 1 indicates perfect correlation; coherence 0 indicates no linear relationship at that frequency. High coherence in narrow bands reveals channel coupling or shared noise sources.
+
+## How It's Best Learned
+Simulate it. Let x be white noise and let y be x passed through a lowpass filter plus independent white noise, then estimate coherence with Welch averaging. Coherence is high in the passband and falls where the filtered part drops below the added noise. Add a fixed delay to y and check that it adds a straight-line slope to the unwrapped phase of Sxy across the passband. Finally, use a single segment and watch coherence read 1 everywhere.
+
+## Common Misconceptions
+- High coherence means both signals are strong at that frequency. (Coherence divides by both PSDs, so two weak signals can be fully coherent and two strong ones nearly incoherent.)
+- An estimated coherence near 1 proves a strong relationship. (With few averaged segments the estimate is biased upward, and with one segment it equals 1 at every frequency; it needs many averages before a high value means much.)
+- High coherence shows that x drives y. (Coherence is symmetric in x and y, and a third source driving both can make it high when neither signal causes the other.)
 
 ## Questions
 
@@ -53,7 +61,7 @@ Cross-spectral density Sxy(f) = FT[Rxy(τ)] describes frequency-domain correlati
 - question: "A coherence of exactly 1.0 between two measured signals at a given frequency proves that one signal is the sole linear cause of the other, with no noise or third-party influences at that frequency."
   type: true-false
   answer: false
-  explanation: "False. Coherence of 1.0 means the two signals are perfectly linearly related at that frequency — but it does not identify causality or rule out a common third source driving both. If a third unobserved variable causes both x and y at 60 Hz in a perfectly linear way, coherence will be 1.0 even though neither signal causes the other. Additionally, in practice, coherence estimates with finite data never reach exactly 1.0 due to statistical variability; the apparent ceiling depends on the number of spectral averages used."
+  explanation: "False. Coherence of 1.0 means the two signals are perfectly linearly related at that frequency — but it does not identify causality or rule out a common third source driving both. If a third unobserved variable causes both x and y at 60 Hz in a perfectly linear way, coherence will be 1.0 even though neither signal causes the other. Additionally, finite-data coherence estimates are biased upward when few segments are averaged (a single segment gives exactly 1 at every frequency), so a high estimate means little without many averages behind it."
 
 - question: "Why is coherence more useful for diagnosing the relationship between two signals than simply examining the magnitude of the cross-spectral density?"
   type: short-answer
@@ -67,6 +75,6 @@ From your study of cross-correlation and power spectral density, you know two th
 
 The cross-spectral density Sxy(f) is in general complex-valued. Its magnitude |Sxy(f)| captures how strongly x and y are related at frequency f. Its phase arg(Sxy(f)) captures the time delay or phase shift between the two signals at that frequency — if one signal leads the other by a constant delay, the phase of Sxy(f) increases linearly with frequency. This phase information is what distinguishes cross-spectral analysis from simply multiplying the two PSDs: the PSD product Sxx(f)·Syy(f) loses the phase relationship entirely.
 
-**Coherence** Cxy(f) = |Sxy(f)|² / (Sxx(f)·Syy(f)) normalizes the cross-spectral density to lie between 0 and 1. Think of it as a frequency-resolved squared correlation coefficient — exactly like R² in linear regression, but evaluated at each frequency independently. Coherence equal to 1 at frequency f means x and y are perfectly linearly related at that frequency (one can be expressed as a linear filter applied to the other). Coherence equal to 0 means they are completely uncorrelated at that frequency. In practice, coherence estimates are computed with finite data and therefore never exactly reach 1 even for perfectly correlated signals; the effective lower bound for coherence significance depends on the number of averages used.
+**Coherence** Cxy(f) = |Sxy(f)|² / (Sxx(f)·Syy(f)) normalizes the cross-spectral density to lie between 0 and 1. Think of it as a frequency-resolved squared correlation coefficient — exactly like R² in linear regression, but evaluated at each frequency independently. Coherence equal to 1 at frequency f means x and y are perfectly linearly related at that frequency (one can be expressed as a linear filter applied to the other). Coherence equal to 0 means they are completely uncorrelated at that frequency. In practice, coherence estimates are computed with finite data and are biased upward when few segments are averaged; the level above which a coherence value is significant depends on the number of averages used.
 
 The practical diagnostic power of coherence is substantial. If you are analyzing an acoustic measurement at a microphone and you want to know which portion of the noise at 500 Hz is causally related to a specific machine vibration, coherence between the vibration sensor and the microphone gives a direct answer. Frequencies where coherence is high are dominated by the source you are measuring; frequencies where coherence is low are contaminated by independent noise or other uncorrelated sources. Similarly, in structural dynamics, coherence between an excitation force and a measured response is checked before estimating a frequency response function — low coherence warns that the FRF estimate at that frequency is unreliable, perhaps due to nonlinearity, extraneous noise, or signal clipping.

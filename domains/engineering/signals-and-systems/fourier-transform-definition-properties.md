@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The Fourier Transform X(f) = ∫ x(t)e^(-j2πft) dt converts aperiodic signals from the time domain to the frequency domain. Key properties include linearity, time shift, frequency shift, scaling, and duality, which simplify analysis of complex signals and systems.
 
+## How It's Best Learned
+Derive the transform of a rectangular pulse of height 1 and width T centered at t = 0: X(f) = sin(πfT)/(πf), with peak T at f = 0 and first zeros at f = ±1/T. Halve T and see the main lobe double in width while the peak halves. Then delay the pulse by t₀ and check that |X(f)| is unchanged while the phase gains −2πft₀. Finally, use duality to predict the spectrum of a sinc pulse.
+
+## Common Misconceptions
+- A short pulse has a narrow spectrum. (Compressing a signal in time widens its spectrum; a narrow pulse spreads over a wide band of frequencies.)
+- Negative frequencies are a math artifact with no meaning. (They pair with positive frequencies to build real signals, since cos(2πf₀t) is half e^(j2πf₀t) plus half e^(−j2πf₀t); for a real signal, X(−f) is the complex conjugate of X(f).)
+- The phase spectrum can be ignored because |X(f)| shows what frequencies are present. (Two signals with the same |X(f)| but different phase can look very different in time; the phase carries the timing of each component.)
+
 ## Questions
 
 ```yaml
@@ -40,7 +48,7 @@ The Fourier Transform X(f) = ∫ x(t)e^(-j2πft) dt converts aperiodic signals f
 - question: "Why is the Fourier Transform more appropriate than the Fourier Series for analyzing aperiodic signals such as a single rectangular pulse?"
   type: short-answer
   answer: "The Fourier Series represents a signal as a sum of harmonics with a discrete set of frequencies, but this requires the signal to repeat periodically forever. An aperiodic signal like a single pulse has a continuous spectrum — energy is spread across all frequencies — and the Fourier Transform captures this as a continuous function X(f), rather than a discrete set of Fourier coefficients."
-  explanation: "The Fourier Series can be viewed as the limit of a Fourier Transform when the period T → ∞: the discrete harmonic frequencies 1/T, 2/T, ... become a continuum and the sum becomes an integral. This connection shows that the Fourier Transform is the natural generalization of the Fourier Series to aperiodic signals."
+  explanation: "The Fourier Transform can be viewed as the limit of a Fourier Series when the period T → ∞: the discrete harmonic frequencies 1/T, 2/T, ... become a continuum and the sum becomes an integral. This connection shows that the Fourier Transform is the natural generalization of the Fourier Series to aperiodic signals."
 ```
 
 ## Explainer

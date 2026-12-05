@@ -20,7 +20,16 @@ status: validated
 # Elementary Signals: Impulse, Step, and Exponential Functions
 
 ## Core Idea
-The impulse (Dirac delta), unit step, and exponential signals are fundamental building blocks for representing and analyzing arbitrary signals. The impulse response of a system completely characterizes its input-output behavior for any input signal.
+The impulse (Dirac delta), unit step, and exponential signals are fundamental building blocks for representing and analyzing arbitrary signals. The impulse response of a linear time-invariant (LTI) system completely characterizes its input-output behavior for any input signal.
+
+## How It's Best Learned
+Start with the discrete versions, where nothing is infinite: δ[n] is 1 at n = 0, u[n] is 1 for n ≥ 0, and δ[n] = u[n] − u[n − 1]. Then build the continuous impulse as a rectangle of width ε and height 1/ε and let ε shrink. Use the sifting property to check that ∫ cos(t)·δ(t − π) dt = −1. Finally, plot the real part of e^(st) for s = −1, s = j2 and s = −0.5 + j2.
+
+## Common Misconceptions
+- δ(t) equals 1 at t = 0, the way δ[n] does. (The discrete impulse is an ordinary sequence with value 1 at n = 0, but the continuous impulse has no finite value there; only its area of 1 and its effect inside integrals are defined.)
+- An impulse produces output only at the instant it arrives. (It excites the system's natural modes, which keep responding afterward; an RC circuit's impulse response is a decaying exponential.)
+- A complex exponential e^(st) is a math trick with no physical meaning. (Its real part, e^(σt)·cos(ωt), is a sinusoid with a growing or shrinking envelope, which is how a damped spring or RLC circuit rings.)
+- Compressing time leaves an impulse unchanged. (δ(at) = δ(t)/|a|, because squeezing the narrow pulse also shrinks its area.)
 
 ## Questions
 

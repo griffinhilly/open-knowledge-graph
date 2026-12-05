@@ -22,7 +22,16 @@ status: validated
 # Discrete-Time Fourier Transform (DTFT)
 
 ## Core Idea
-The DTFT X(e^(jω)) = Σ x[n]e^(-jωn) is the Fourier transform of a discrete-time signal, relating discrete-time signals to periodic continuous frequency responses. Unlike the Z-transform (valid on the unit circle), the DTFT is defined only for |z|=1.
+The DTFT X(e^(jω)) = Σ x[n]e^(-jωn) is the Fourier transform of a discrete-time signal, relating discrete-time signals to periodic continuous frequency responses. Unlike the Z-transform (defined over its region of convergence), the DTFT is defined only on the unit circle |z| = 1.
+
+## How It's Best Learned
+Compute the DTFT of the 3-point average h[n] = [1, 1, 1]/3 by hand: H(e^(jω)) = e^(−jω)(1 + 2cos ω)/3. Plot |H| from −π to π, then from −3π to 3π to see it repeat. Check that it is 1 at ω = 0, zero at ω = 2π/3 and 1/3 at ω = π. Then plot 1/(1 − a·e^(−jω)), the DTFT of aⁿu[n], for a = 0.9 and a = −0.9 to see a lowpass and a highpass.
+
+## Common Misconceptions
+- The DTFT gives values at a list of frequencies, like the DFT. (The DTFT is a continuous function of ω; the DFT samples it at N points.)
+- A larger ω always means faster oscillation. (Digital frequency matters only modulo 2π; the fastest oscillation is at ω = π, where the samples alternate in sign, and ω = 2π looks the same as ω = 0.)
+- ω is measured in hertz. (ω is in radians per sample; converting to hertz needs the sampling rate, f = ω·f_s/(2π).)
+- Setting z = e^(jω) in any Z-transform gives the DTFT. (That works only when the unit circle lies in the region of convergence; 1.5ⁿu[n] has a Z-transform for |z| > 1.5 but no DTFT.)
 
 ## Questions
 

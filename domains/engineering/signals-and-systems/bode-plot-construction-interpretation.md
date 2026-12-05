@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Bode plots display magnitude (in dB) and phase (in degrees) on logarithmic frequency scales. Asymptotic approximations allow rapid hand sketching by breaking the transfer function into simple factors (poles, zeros, gains). Bode plots reveal system bandwidth, resonance, and stability margins.
 
+## How It's Best Learned
+Sketch one example by hand before using software, such as H(s) = 10(1 + s/10)/[(1 + s)(1 + s/100)]. Draw each factor's straight-line asymptote and add them: 20 dB flat to ω = 1, falling 20 dB/decade to 0 dB at ω = 10, flat to ω = 100, then falling again. Overlay the exact curve to see the 3 dB errors at the corners, then build the phase plot factor by factor.
+
+## Common Misconceptions
+- Past a pole's corner frequency, the magnitude drops off a cliff. (Above the corner a first-order pole falls at 20 dB per decade, and at the corner itself the true curve sits about 3 dB below the asymptote.)
+- Zeros only change phase. (A zero of the form (1 + s/ω₀) raises the magnitude slope by 20 dB/decade above its corner, along with adding up to +90° of phase.)
+- Phase margin is the phase reading at the 0 dB crossing. (It is 180° plus that phase, so a phase of −150° at crossover gives a 30° margin.)
+- The straight-line asymptotes are accurate near a resonance. (Near a lightly damped pole pair the true curve peaks above the asymptote, by about −20·log₁₀(2ζ) dB at ω_n, so a small damping ratio ζ can put the peak many dB higher.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +74,7 @@ Bode plots display magnitude (in dB) and phase (in degrees) on logarithmic frequ
 
 From frequency response analysis, you know that a linear system responds to a sinusoidal input at frequency ω with a sinusoidal output at the same frequency — scaled by the magnitude |H(jω)| and shifted in phase by ∠H(jω). The challenge is that these two quantities vary across many orders of magnitude in frequency, making linear-scale plots nearly unreadable. **Bode plots** solve this by using a logarithmic frequency axis and expressing magnitude in decibels (dB = 20 log₁₀|H(jω)|). The transformation turns multiplicative combinations of factors into additive contributions, which enables a powerful technique: constructing the plot piece by piece from simple building blocks.
 
-Every rational transfer function H(s) can be written as a product of four types of factors: a constant gain K, poles and zeros at the origin (s^n), first-order poles and zeros of the form (1 + s/ωₙ), and second-order resonant pairs. The **asymptotic approximation** for a first-order factor (1 + jω/ω₀) is simple: below the **corner frequency** ω₀ the magnitude is 0 dB (flat), above ω₀ the magnitude rises at +20 dB/decade (for a zero) or falls at −20 dB/decade (for a pole). The phase contribution transitions from 0° to ±90° across a decade centered on ω₀. To construct a Bode magnitude plot by hand: draw the straight-line asymptotes for each factor individually, sum them, then smooth the corners (each corner introduces a ±3 dB error at the break frequency itself). This decomposition — impossible to visualize on a linear scale — becomes graphical addition on log-log axes.
+Every rational transfer function H(s) can be written as a product of four types of factors: a constant gain K, poles and zeros at the origin (s^n), first-order poles and zeros of the form (1 + s/ωₙ), and second-order resonant pairs. The **asymptotic approximation** for a first-order factor (1 + jω/ω₀) is simple: below the **corner frequency** ω₀ the magnitude is 0 dB (flat), above ω₀ the magnitude rises at +20 dB/decade (for a zero) or falls at −20 dB/decade (for a pole). The phase contribution transitions from 0° to ±90° across the two decades from 0.1ω₀ to 10ω₀. To construct a Bode magnitude plot by hand: draw the straight-line asymptotes for each factor individually, sum them, then smooth the corners (each corner introduces a ±3 dB error at the break frequency itself). This decomposition — impossible to visualize on a linear scale — becomes graphical addition on log-log axes.
 
 The **bandwidth** of a system is conventionally the frequency at which the magnitude drops 3 dB below its low-frequency value. Reading it from a Bode magnitude plot is immediate: find where the curve crosses the −3 dB line. **Resonance** appears as a peak in the magnitude plot; its height and sharpness indicate the damping ratio of the second-order poles. A sharp, tall resonance peak (small damping ratio) means the system oscillates vigorously at that frequency, often a warning of potential instability or problematic ringing in a controlled system.
 

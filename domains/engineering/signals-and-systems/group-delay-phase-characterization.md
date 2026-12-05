@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Phase response φ(ω) = arg[H(e^jω)] describes phase shift as a function of frequency. Group delay τg(ω) = –dφ/dω represents delay of signal components at each frequency. Linear-phase filters have constant group delay, avoiding signal distortion. Non-constant group delay disperses frequency components at different rates, causing waveform degradation.
 
+## How It's Best Learned
+Work one case by hand. For H(s) = 1/(s + 1), φ(ω) = −arctan ω, so τ_g = 1/(1 + ω²): 1 s at DC and 0.5 s at ω = 1. Compare the phase delay −φ/ω, which is about 0.785 s at ω = 1, to see that the two measures differ. Then simulate a narrowband tone burst through the filter and check that its envelope peak arrives about τ_g late.
+
+## Common Misconceptions
+- A large group delay means large distortion. (Distortion comes from how much the group delay changes across the band; a large but constant group delay only delays the signal.)
+- Jumps in a plotted phase curve are real changes in delay. (Plotted phase is often wrapped to ±180°; unwrap it before differentiating, or each 360° jump produces a false spike in the computed group delay.)
+- Group delay variation matters at every frequency. (What matters is the group delay across the band the signal occupies; variation in the stopband, where little signal passes, does little harm.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Phase response φ(ω) = arg[H(e^jω)] describes phase shift as a function of fre
 - question: "Group delay is calculated as the phase shift φ(ω) divided by frequency ω — that is, τ_g(ω) = φ(ω)/ω."
   type: true-false
   answer: false
-  explanation: "Group delay is τ_g(ω) = −dφ/dω, the negative derivative (slope) of the phase response with respect to frequency — not φ/ω. The quantity φ/ω is called 'phase delay,' a different measure. For a linear phase system φ(ω) = −ωτ₀, both are equal: group delay = phase delay = τ₀. But for non-linear phase responses they diverge significantly. The distinction matters because group delay (the derivative) captures how the delay changes across frequencies — which is what determines whether different-frequency components drift apart in time. Phase delay describes the total phase shift at each frequency without revealing the frequency-dependence of the delay."
+  explanation: "Group delay is τ_g(ω) = −dφ/dω, the negative derivative (slope) of the phase response with respect to frequency — not φ/ω. The quantity −φ/ω is called 'phase delay,' a different measure. For a linear phase system φ(ω) = −ωτ₀, both are equal: group delay = phase delay = τ₀. But for non-linear phase responses they diverge significantly. The distinction matters because group delay (the derivative) captures how the delay changes across frequencies — which is what determines whether different-frequency components drift apart in time. Phase delay describes the total phase shift at each frequency without revealing the frequency-dependence of the delay."
 
 - question: "Explain why non-constant group delay causes waveform distortion, and describe a real-world system where this distortion has serious practical consequences."
   type: short-answer
@@ -68,6 +76,6 @@ From your study of frequency response and Bode plots, you are familiar with char
 
 **Group delay** is the tool that quantifies this effect. It is defined as τ_g(ω) = −dφ/dω — the negative derivative of the phase response with respect to frequency. The intuition: if φ(ω) = −ωτ₀ (phase changes linearly with frequency), then all components are delayed by the same amount τ₀, and the output waveform is just a time-shifted copy of the input — no distortion, just a constant delay. Group delay in this case is constant: τ_g(ω) = τ₀ everywhere. Deviations from constant group delay indicate that some frequency components are delayed more than others, causing them to "drift apart" in time. A frequency component at ω₁ is delayed by τ_g(ω₁) seconds; a component at ω₂ is delayed by τ_g(ω₂) seconds. If these differ, the reconstructed signal is distorted.
 
-A filter with **linear phase** (φ(ω) = −ωτ₀ + constant) has constant group delay and introduces no waveform distortion. **FIR filters with symmetric coefficients** have exactly linear phase — this is one of their key advantages over IIR designs. The symmetry of the impulse response guarantees that the phase response is linear, hence group delay is constant across all frequencies. IIR filters (Butterworth, Chebyshev, elliptic) have non-linear phase and non-constant group delay, which is why they are problematic in applications that cannot tolerate waveform distortion.
+A filter with **linear phase** (φ(ω) = −ωτ₀) has constant group delay and introduces no waveform distortion. **FIR filters with symmetric coefficients** have exactly linear phase — this is one of their key advantages over IIR designs. The symmetry of the impulse response guarantees that the phase response is linear, hence group delay is constant across all frequencies. IIR filters (Butterworth, Chebyshev, elliptic) have non-linear phase and non-constant group delay, which is why they are problematic in applications that cannot tolerate waveform distortion.
 
 **Dispersion** is the phenomenon that results from non-constant group delay. In optical fibers, different wavelengths of light travel at different group velocities (group velocity v_g(ω) = 1/τ_g(ω) in appropriate units), so a pulse that starts as a clean Gaussian broadens and smears as it propagates — limiting the data rate of fiber links. In audio, non-constant group delay across the audible band is sometimes audible as a smearing of transients (the sharp "attack" of a drum strike). In data communications, intersymbol interference occurs when symbols spread into adjacent symbol periods due to group delay variation. Measuring group delay with a vector network analyzer, and then compensating it with an **all-pass filter** (which adds phase shift without changing magnitude), is a standard technique in RF system design.

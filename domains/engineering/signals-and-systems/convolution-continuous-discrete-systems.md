@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Convolution y(t) = ∫ x(τ)h(t−τ)dτ (continuous) or y[n] = Σ x[k]h[n−k] (discrete) computes the output of an LTI system by sliding and multiplying the impulse response with the input. Convolution is commutative, associative, and distributive over addition.
 
+## How It's Best Learned
+Do one discrete case by hand with a flip-and-slide table: x = [1, 2, 3] and h = [1, 1]. Write h reversed under x, shift it one step at a time, and multiply and add to get y = [1, 3, 5, 3]. Check the length rule (3 + 2 − 1 = 4) and that swapping x and h gives the same output. Then convolve two unit-width rectangular pulses in continuous time, region by region, to get a triangle.
+
+## Common Misconceptions
+- Convolution means multiplying x(t) by h(t) point by point. (Each output value is an integral or sum over every overlapping pair, with h flipped and shifted; pointwise multiplication is a different operation.)
+- The flip in h(t − τ) can be skipped. (Without the flip you get cross-correlation, which matches convolution only when h is symmetric about zero.)
+- The output is as long as the input. (For finite sequences of lengths N and M the output has N + M − 1 samples; the extra samples are the tail of the response.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +73,7 @@ Convolution y(t) = ∫ x(τ)h(t−τ)dτ (continuous) or y[n] = Σ x[k]h[n−k] 
 
 ## Explainer
 
-You know from your prerequisite on LTI systems that any linear time-invariant system is completely characterized by its **impulse response** h(t) — the output when the input is a unit impulse δ(t). Convolution answers the natural follow-up question: if you know h(t), how do you compute the output for *any* arbitrary input x(t)? The answer rests on two properties you already rely on: linearity (superposition holds) and time-invariance (a delayed input produces a proportionally delayed output).
+You know from your prerequisite on LTI systems that any linear time-invariant system is completely characterized by its **impulse response** h(t) — the output when the input is a unit impulse δ(t). Convolution answers the natural follow-up question: if you know h(t), how do you compute the output for *any* arbitrary input x(t)? The answer rests on two properties you already rely on: linearity (superposition holds) and time-invariance (a delayed input produces an equally delayed output).
 
 The key insight is that any input signal can be decomposed into a continuum of scaled, shifted impulses. Think of x(t) as a stack of infinitesimally thin slices, each a scaled impulse at a different time: x(t) ≈ Σ x(τ)·δ(t−τ)·dτ. By linearity, the output is the sum of the system's responses to each of these elementary inputs. By time-invariance, the response to a shifted impulse δ(t−τ) is the shifted impulse response h(t−τ). Therefore the total output is the sum (integral) of scaled, shifted impulse responses: y(t) = ∫ x(τ)·h(t−τ)dτ. This is the **convolution integral** — not an arbitrary formula, but a direct consequence of LTI properties.
 

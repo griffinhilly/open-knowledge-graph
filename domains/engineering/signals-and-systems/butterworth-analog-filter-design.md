@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Butterworth filters maximize passband flatness by placing poles on a circle in the s-plane with monotonic magnitude response. The order determines rolloff rate (20 dB/decade per order) and passband ripple (zero). Pole locations follow standard normalized tables, and designs scale easily to any cutoff frequency or implementation topology.
 
+## How It's Best Learned
+Work N = 2 by hand at ω_c = 1 rad/s: place the poles at 135° and 225° on the unit circle, multiply out to s² + √2·s + 1, and check that |H(j1)|² = 1/2. Then use |H|² = 1/(1 + (ω/ω_c)^(2N)) to find the order that gives 60 dB at ten times the cutoff (N = 3). Finally, scale the prototype poles by 2π·1000 for a 1 kHz design.
+
+## Common Misconceptions
+- Raising the order moves the −3 dB point. (At every order the gain at ω_c is exactly 1/√2; the order sets how fast the response falls beyond ω_c.)
+- A flat passband means the gain stays at exactly 1 up to the cutoff. (The gain starts falling from DC and is 3 dB down at ω_c; "maximally flat" means it departs from 1 as slowly as possible near ω = 0.)
+- All 2N points on the Butterworth circle are poles of the filter. (Those 2N points are the poles of H(s)H(−s); the filter keeps only the N in the left half-plane so that it is stable.)
+- No ripple means no phase distortion. (The magnitude is monotonic, but the phase is nonlinear; for orders above one the group delay peaks near the cutoff.)
+
 ## Questions
 
 ```yaml
@@ -75,4 +84,4 @@ The resulting magnitude response is |H(jω)|² = 1 / (1 + (ω/ω_c)^(2N)). At ω
 
 The rolloff rate follows directly from the mathematics: |H(jω)| ≈ (ω_c/ω)^N for ω ≫ ω_c. Each decade of frequency above ω_c attenuates by a factor of 10^N, which is 20N dB/decade. A first-order Butterworth gives −20 dB/decade; second order −40 dB/decade; and so on. This is why filter order is a design variable: if your stopband attenuation requirement is 80 dB at one decade above the cutoff, you need at least a fourth-order filter. From your Bode plot knowledge, you can also recognize this as N poles clustered near ω_c all contributing approximately −20 dB/decade each in the rolloff region.
 
-The design procedure is standardized through **normalized prototype tables**. The normalized Butterworth lowpass prototype has ω_c = 1 rad/s; its pole locations for order N are s_k = e^(jπ(2k+N−1)/2N) for k = 1, 2, ..., N (only the left-half plane poles are used). For N = 2, the poles are at ±j·e^(jπ/4) = (−1/√2) ± j(1/√2), giving the familiar second-order transfer function with Q = 1/√2 ≈ 0.707 (the Butterworth Q). To design a filter for a different cutoff frequency, you scale the prototype poles by ω_c. To implement in hardware (an op-amp active filter or an LC ladder network), you map the pole locations to component values using standard topologies like Sallen-Key or multiple-feedback. To convert to a digital filter, you apply the bilinear transform — which you'll encounter as a follow-on topic. The prototype-then-scale workflow makes Butterworth filters among the most routinely implemented analog filter designs in instrumentation and audio engineering.
+The design procedure is standardized through **normalized prototype tables**. The normalized Butterworth lowpass prototype has ω_c = 1 rad/s; its pole locations for order N are s_k = e^(jπ(2k+N−1)/2N) for k = 1, 2, ..., N (only the left-half plane poles are used). For N = 2, the poles are at e^(±j3π/4) = (−1/√2) ± j(1/√2), giving the familiar second-order transfer function with Q = 1/√2 ≈ 0.707 (the Butterworth Q). To design a filter for a different cutoff frequency, you scale the prototype poles by ω_c. To implement in hardware (an op-amp active filter or an LC ladder network), you map the pole locations to component values using standard topologies like Sallen-Key or multiple-feedback. To convert to a digital filter, you apply the bilinear transform — which you'll encounter as a follow-on topic. The prototype-then-scale workflow makes Butterworth filters among the most routinely implemented analog filter designs in instrumentation and audio engineering.

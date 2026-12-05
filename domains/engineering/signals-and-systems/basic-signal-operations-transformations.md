@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Signals can be scaled, shifted in time, reflected, and combined through addition and multiplication. These operations are essential for modeling system inputs and understanding how signal transformations propagate through systems.
 
+## How It's Best Learned
+Use a lopsided test signal, such as a ramp x(t) = t on 0 ≤ t ≤ 1 and zero elsewhere, so that reversal and stretching show up. Sketch x(t − 2), x(2t), x(−t) and x(2t − 4). For each, find where the edges land by setting the argument to 0 and then 1; for x(2t − 4) that gives t = 2 and t = 2.5. Then apply a shift and a scale in both orders and compare.
+
+## Common Misconceptions
+- x(t − 3) moves the signal left because of the minus sign. (Subtracting inside the argument delays the signal: what happened at t = 0 now happens at t = 3, so the graph moves right.)
+- In x(2t − 6), the shift is 6. (Factor it as x(2(t − 3)); the shift is 3, because the scale factor also acts on the offset.)
+- x(2t) is twice as long as x(t). (A factor greater than 1 compresses: x(2t) runs through its pattern in half the time.)
+- Shifting and scaling give the same result in either order. (Scaling by 2 and then delaying by 3 gives x(2(t − 3)) = x(2t − 6), but delaying by 3 and then scaling by 2 gives x(2t − 3).)
+
 ## Questions
 
 ```yaml
@@ -57,7 +66,7 @@ Signals can be scaled, shifted in time, reflected, and combined through addition
 
 - question: "A signal is given as y(t) = x(3t + 6). Describe step-by-step how y(t) relates to x(t) — what transformations have been applied and in what order?"
   type: short-answer
-  answer: "Rewrite: x(3t + 6) = x(3(t + 2)). This reveals two transformations: (1) time shift by −2 (since the form is t − t₀ with t₀ = −2, the signal is advanced — shifted LEFT by 2 units); (2) time compression by factor 3 (the signal runs through its pattern 3× faster). Applying in the natural order: first shift x(t) left by 2 to get x(t + 2), then compress by 3 to get x(3t + 6). The resulting signal is both earlier (shifted left) and faster (compressed)."
+  answer: "Rewrite: x(3t + 6) = x(3(t + 2)). This reveals two transformations: (1) time shift by −2 (since the form is t − t₀ with t₀ = −2, the signal is advanced — shifted LEFT by 2 units); (2) time compression by factor 3 (the signal runs through its pattern 3× faster). Applying in the natural order: first compress x(t) by 3 to get x(3t), then shift left by 2 to get x(3(t + 2)) = x(3t + 6). The resulting signal is both earlier (shifted left) and faster (compressed)."
   explanation: "The factoring step — rewriting x(at + b) as x(a(t + b/a)) — is the key mechanical skill. Students who apply shifts and scales without factoring first will consistently get the wrong effective shift when a ≠ 1. The question also tests understanding of direction: adding inside the argument shifts left (advances), subtracting shifts right (delays)."
 ```
 
@@ -67,7 +76,7 @@ From signal classification, you know that a signal is simply a function — a ma
 
 **Time shifting** replaces t with t − t₀, producing x(t − t₀). If t₀ > 0, the signal is delayed — the event that occurred at time 0 now occurs at time t₀. If t₀ < 0, the signal is advanced (occurs earlier). Physically, a delayed signal might represent a sound wave arriving t₀ seconds late after traveling a distance, or a sensor with processing delay. The key rule is: to delay a signal by t₀, replace t with (t − t₀) everywhere in the signal's expression. Students often get confused about direction — subtracting inside the function shifts right (later), adding shifts left (earlier).
 
-**Time scaling** replaces t with at, producing x(at). If a > 1, the signal is **compressed** — it runs through its entire pattern in less time (higher playback speed). If 0 < a < 1, the signal is **stretched** (slower playback). If a = −1, you get **time reversal**: x(−t), the signal reflected about the time axis. In discrete time, only integer downsampling and upsampling are valid, making time scaling more constrained. **Amplitude scaling** multiplies the entire signal by a constant: A·x(t). This scales the signal's magnitude without touching its timing — amplification (A > 1) or attenuation (0 < A < 1).
+**Time scaling** replaces t with at, producing x(at). If a > 1, the signal is **compressed** — it runs through its entire pattern in less time (higher playback speed). If 0 < a < 1, the signal is **stretched** (slower playback). If a = −1, you get **time reversal**: x(−t), the signal reflected about t = 0. In discrete time, only integer downsampling and upsampling are valid, making time scaling more constrained. **Amplitude scaling** multiplies the entire signal by a constant: A·x(t). This scales the signal's magnitude without touching its timing — amplification (A > 1) or attenuation (0 < A < 1).
 
 The operations combine. x(at − t₀) is both scaled and shifted — but order matters. Evaluate carefully: x(at − b) = x(a(t − b/a)), so the effective time shift is b/a, not b. Getting this wrong is the most common mistake when working with transformed signals. The right mental model is: first write the transformation as x(a(t − t₀)), then you can read off the scale factor a and the time shift t₀ independently.
 

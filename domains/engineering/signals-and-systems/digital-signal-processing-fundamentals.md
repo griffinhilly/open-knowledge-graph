@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Digital signal processing applies mathematical operations to discrete-time signals using digital hardware or software. It encompasses filtering, spectral estimation, modulation, and audio/image processing. DSP is enabled by fast sampling rates, the FFT algorithm, and efficient computational structures.
 
+## How It's Best Learned
+Trace one chain end to end with numbers. Sample a 1 kHz tone at 8 kHz and show that a 9 kHz interferer would land exactly on 1 kHz without the analog anti-aliasing filter. Then filter the samples with y[n] = (x[n] + x[n−1])/2, a lowpass. Flip one sign to get a highpass, and compare 64-point FFTs before and after. Only the coefficients changed.
+
+## Common Misconceptions
+- Digital processing is exact, so a DSP system adds no error. (ADC quantization, finite word length in coefficients and arithmetic, and the analog filters at each end all add error; the digital part is repeatable rather than perfect.)
+- DSP removes the need for analog circuits. (A DSP chain that takes in and puts out real-world signals still needs analog parts at its edges, including the anti-aliasing filter before the ADC and the reconstruction filter after the DAC.)
+- A digital filter acts instantly. (Filtering generally delays the signal, and block methods such as FFT processing add buffering latency; a linear-phase FIR filter of length N delays the signal by (N − 1)/2 samples.)
+
 ## Questions
 
 ```yaml

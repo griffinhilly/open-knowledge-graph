@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Cross-correlation Rxy(τ) = ∫ x(t)·y(t+τ) dt measures similarity between two signals as a function of delay τ. The peak indicates the time lag that best aligns the signals, enabling time-delay estimation for target location and synchronization. Normalized cross-correlation removes amplitude effects. In noise, matched filtering and phase-based methods improve robustness.
 
+## How It's Best Learned
+Compute one by hand. Take a template x = [1, 2, −1] and a received signal y = [0, 0, 0, 1, 2, −1, 0, 0], then slide x along y and sum the products at each lag. The peak is 6, the energy of x, at lag 3. Next, add noise to y and see the peak survive. Then use a sine as the template and see several equal peaks, one per period.
+
+## Common Misconceptions
+- Cross-correlation is the same as convolution. (Correlation slides one signal past the other without flipping it; it equals convolution with a time-reversed copy of one signal.)
+- The height of the raw peak shows how alike the shapes are. (The raw peak also grows with both signals' energy; the normalized form ρxy, bounded by ±1, isolates shape.)
+- Rxy(τ) and Ryx(τ) are the same function. (For real signals, Ryx(τ) = Rxy(−τ), so swapping the order flips the sign of the estimated delay.)
+- The highest peak marks the true delay. (With narrowband or periodic signals several peaks can be nearly equal, and noise can lift the wrong one; broadband signals give a single sharp peak.)
+
 ## Questions
 
 ```yaml
@@ -29,7 +38,7 @@ Cross-correlation Rxy(τ) = ∫ x(t)·y(t+τ) dt measures similarity between two
   type: multiple-choice
   options:
     - "By measuring the amplitude of Rxy(τ) at τ = 0, which represents the signal energy remaining after transmission loss over distance."
-    - "By finding the lag τ where Rxy(τ) is maximized — this equals the round-trip delay τ₀, and multiplying by wave propagation speed gives range."
+    - "By finding the lag τ where Rxy(τ) is maximized — this equals the round-trip delay τ₀, and multiplying half of it by wave propagation speed gives range."
     - "By subtracting the noise floor from Rxy(τ) and dividing by the signal bandwidth to extract timing information."
     - "By integrating Rxy(τ) over all lags, since the integral equals the total signal power, which decays with distance."
   answer: 1
@@ -65,7 +74,7 @@ Cross-correlation Rxy(τ) = ∫ x(t)·y(t+τ) dt measures similarity between two
 
 From your study of autocorrelation and power spectral density, you know that the autocorrelation function Rxx(τ) = ∫ x(t)·x(t+τ) dt measures how similar a signal is to a shifted version of itself. It peaks at τ = 0 because a signal always matches itself perfectly with zero lag, and it decays as the shift grows. **Cross-correlation** extends this idea to *two different signals*: instead of comparing x to itself, you compare x to y, sliding one past the other and measuring their overlap at each lag. The result is a function of delay that tells you how similar the signals are as a function of time offset.
 
-The value of cross-correlation becomes clear through a concrete example. Suppose a sonar system emits a sound pulse x(t) and receives an echo y(t) = x(t − τ₀) + noise, where τ₀ is the round-trip travel time to a target. The received signal looks like a delayed, noisy version of the transmitted signal. Computing Rxy(τ) = ∫ x(t)·y(t+τ) dt and finding where it peaks gives you the value of τ that best aligns x with y — which is precisely τ₀, the delay. Multiplying the delay by the wave speed gives target range. This is the operating principle of radar, sonar, ultrasonic flow meters, and GPS: they all estimate time delays by cross-correlating a reference signal with a received version of it.
+The value of cross-correlation becomes clear through a concrete example. Suppose a sonar system emits a sound pulse x(t) and receives an echo y(t) = x(t − τ₀) + noise, where τ₀ is the round-trip travel time to a target. The received signal looks like a delayed, noisy version of the transmitted signal. Computing Rxy(τ) = ∫ x(t)·y(t+τ) dt and finding where it peaks gives you the value of τ that best aligns x with y — which is precisely τ₀, the delay. Multiplying half the delay by the wave speed gives target range. This is the operating principle of radar, sonar, ultrasonic flow meters, and GPS: they all estimate time delays by cross-correlating a reference signal with a received version of it.
 
 The **normalized cross-correlation** divides by the product of the signal energies: ρxy(τ) = Rxy(τ) / √(Rxx(0) · Ryy(0)). This bounds the result between −1 and +1, removing dependence on signal amplitude. A peak near +1 at some lag means the two signals are nearly identical up to that time shift; near −1 means they are inverted copies; near 0 means they are uncorrelated. The normalized form is especially useful in pattern matching — finding a known template within a longer signal — because it responds only to the *shape* similarity, not the amplitude.
 

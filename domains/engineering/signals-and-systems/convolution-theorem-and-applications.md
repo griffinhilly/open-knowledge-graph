@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Convolution in time is equivalent to multiplication in the frequency domain: y(t) = x(t) * h(t) ⟺ Y(f) = X(f)H(f). This theorem greatly simplifies system analysis and is the basis for fast filtering algorithms and spectral methods.
 
+## How It's Best Learned
+Check the theorem on short sequences. Convolve x = [1, 2, 3] with h = [1, −1] directly to get [1, 1, 1, −3]. Then zero-pad both to 4 points, take DFTs, multiply, and inverse-transform to get the same four numbers. Repeat with 3-point DFTs: the last sample wraps onto the first and gives [−2, 1, 1], which is circular convolution.
+
+## Common Misconceptions
+- Multiplying two DFTs gives the ordinary (linear) convolution. (It gives circular convolution; zero-padding both sequences to at least N + M − 1 points makes the two results equal.)
+- FFT convolution is faster at any filter length. (For short filters, direct convolution can be cheaper because the transforms carry fixed overhead; the FFT advantage grows with length.)
+- Filtering by Y(f) = X(f)H(f) can add frequencies that were not in the input. (An LTI system only scales and phase-shifts the frequencies already present, so Y(f) is zero wherever X(f) is zero; new frequencies need a nonlinear or time-varying system.)
+- The theorem only runs from time to frequency. (The dual also holds: multiplying two signals in time convolves their spectra, which is why windowing and modulation spread or shift a spectrum.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Nonparametric spectral estimation makes minimal assumptions about signal structure, relying on Fourier-based methods. Periodogram, Welch method, and multitaper method are common; each involves tradeoffs between spectral leakage (windowing), resolution (segment length), variance (averaging), and computational cost. These methods are robust but have lower resolution than parametric approaches.
 
+## How It's Best Learned
+Simulate white noise, whose true PSD is flat, and compute periodograms with N = 1024 and N = 16,384: both scatter about equally around the flat line. Then run Welch on the longer record with 16 non-overlapping segments of 1024 and see the scatter shrink, by about a factor of 4 in standard deviation. Finally, add two close sinusoids and shorten the segments until their peaks merge.
+
+## Common Misconceptions
+- A longer record gives a smoother periodogram. (It gives more closely spaced bins, but each bin stays about as noisy; smoothing comes from averaging, as in Welch or multitaper.)
+- Applying a window reduces the periodogram's variance. (A window controls leakage; a single windowed periodogram is about as noisy as an unwindowed one.)
+- With 50% overlap, Welch averages twice as many independent estimates. (Overlapping segments share data, so they are correlated, and the variance falls by less than the number of segments suggests.)
+- Nonparametric means the method assumes nothing about the signal. (These methods still assume the signal is stationary over the record, and the choice of window and segment length shapes the estimate.)
+
 ## Questions
 
 ```yaml

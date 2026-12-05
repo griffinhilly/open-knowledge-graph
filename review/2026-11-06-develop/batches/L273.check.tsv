@@ -1,0 +1,117 @@
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	how	4	0	ok
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	mis	8	1	fixed	bullet 4: normalized LMS does not cure eigenvalue spread (its convergence still depends on it); cut NLMS, kept RLS
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	old:core	1	1	fixed	update rule had a minus sign while the Explainer defines e = d − ŷ and uses +; now w + μ·e·x with e defined (writer flag 6)
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	old:ex	1	1	fixed	"Convergence requires μ < 1/(N·λ_max)" is only a conservative sufficient bound; mean convergence for the 2μ form needs 0 < μ < 1/λ_max (flag 7)
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	old:ex	1	1	fixed	"only N multiplications ... regardless of filter length" contradicted itself; now about 2N multiplications and 2N additions, linear in length (flag 8)
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	old:q:2:explanation	1	1	fixed	weight update called an outer product; it is a scaled vector addition (flag 9)
+domains/engineering/signals-and-systems/adaptive-filtering-lms.md	old:ex	1	0	noted	not edited: noise-cancelling headphone example muddles reference and error microphones; needs a rewrite, not a minimal fix
+domains/engineering/signals-and-systems/aliasing-reconstruction-signals.md	how	3	0	ok	folds 1100/1900/2100/3100 Hz to 900/100/100/900 Hz rechecked; cos(1.1πn) = cos(0.9πn)
+domains/engineering/signals-and-systems/aliasing-reconstruction-signals.md	mis	8	0	ok
+domains/engineering/signals-and-systems/aliasing-reconstruction-signals.md	old:ex	1	0	noted	not edited (flag 30): "reconstructs exactly at the Nyquist rate" is ambiguous rather than certainly wrong; "most common source of spurious content" unsupported
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	how	5	1	fixed	H(s) = (s − a)/(s + a) is −1 at DC, so its phase is 180° − 2·arctan(ω/a), falling from 180° to 0°, not 0° to −180°; group delay 2a/(a² + ω²) correct
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	mis	6	0	ok
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	old:q:1:explanation	1	1	fixed	said zero contributes +arctan and pole −arctan, totalling −2arctan (arithmetic does not add up); zero at +a contributes 180° − arctan(ω/a); total 180° − 2arctan(ω/a)
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	old:ex	1	1	fixed	same phase error as Q1 explanation; same fix
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	old:q:3:explanation	1	1	fixed	bandwidth limit is roughly the RHP zero's frequency, not "the inverse of the RHP zero location" (flag 31)
+domains/engineering/signals-and-systems/all-pass-filters-phase-shaping.md	old:core	1	0	noted	not edited: "nonlinear phase" ignores the pure delay (an all-pass with linear phase); true of every rational all-pass section
+domains/engineering/signals-and-systems/basic-signal-operations-transformations.md	how	3	0	ok	x(2t − 4) edges at t = 2 and 2.5 rechecked
+domains/engineering/signals-and-systems/basic-signal-operations-transformations.md	mis	8	0	ok	both orders in bullet 4 rechecked: x(2(t − 3)) and x(2t − 3)
+domains/engineering/signals-and-systems/basic-signal-operations-transformations.md	old:q:4:answer	1	1	fixed	shift left 2 then compress 3 gives x(3t + 2), not x(3t + 6); reordered to compress by 3 then shift left by 2 (flag 3)
+domains/engineering/signals-and-systems/basic-signal-operations-transformations.md	old:ex	1	1	fixed	x(−t) reflects about t = 0, not "about the time axis" (that would be −x(t)) (flag 4)
+domains/engineering/signals-and-systems/bilinear-transform-digital-filters.md	how	5	0	ok	rechecked: 16000·tan(π/8) = 6627.4; H(z) = 0.2929(1 + z⁻¹)/(1 − 0.4142z⁻¹); unwarped cutoff 952.9 Hz. File order Core, How, Mis, Explainer, Questions is pre-existing
+domains/engineering/signals-and-systems/bilinear-transform-digital-filters.md	mis	6	0	ok
+domains/engineering/signals-and-systems/bilinear-transform-digital-filters.md	old:ex	1	1	fixed	"small circle near z = 1" is backward Euler; forward Euler z = 1 + sT maps the LHP to Re(z) < 1, which extends outside the unit circle (flag 5)
+domains/engineering/signals-and-systems/bilinear-transform-digital-filters.md	old:q:0:answer	1	1	fixed	same backward/forward Euler mix-up; answer contradicted itself (a disk inside the circle cannot send poles outside it) (flag 5)
+domains/engineering/signals-and-systems/bilinear-transform-digital-filters.md	old:q:1:answer	1	1	fixed	16000 × 0.4142 = 6627.2 (exact 6627.4), not 6628; now matches the new How
+domains/engineering/signals-and-systems/bode-plot-construction-interpretation.md	how	4	0	ok	asymptotes 20 dB to ω = 1, 0 dB at 10, flat to 100 rechecked; corner errors ≈ 2.9–3.0 dB
+domains/engineering/signals-and-systems/bode-plot-construction-interpretation.md	mis	8	0	ok
+domains/engineering/signals-and-systems/bode-plot-construction-interpretation.md	old:ex	1	1	fixed	straight-line phase spans two decades, 0.1ω₀ to 10ω₀, not one decade centred on ω₀ (flag 29)
+domains/engineering/signals-and-systems/butterworth-analog-filter-design.md	how	4	0	ok	N = 3 gives 60.0 dB at 10ω_c (N = 2 gives 40 dB)
+domains/engineering/signals-and-systems/butterworth-analog-filter-design.md	mis	8	0	ok	N = 2 group delay peaks at 0.64ω_c (1.71 vs 1.41 s at DC); "near the cutoff" accepted
+domains/engineering/signals-and-systems/butterworth-analog-filter-design.md	old:ex	1	1	fixed	±j·e^(jπ/4) puts one pole in the right half-plane; poles are e^(±j3π/4) (flag 10)
+domains/engineering/signals-and-systems/cepstral-analysis-homomorphic.md	how	3	0	ok	100 Hz pitch → 10 ms = 80 samples at 8 kHz
+domains/engineering/signals-and-systems/cepstral-analysis-homomorphic.md	mis	8	0	ok	8 ms ↔ 125 Hz rechecked
+domains/engineering/signals-and-systems/cepstral-analysis-homomorphic.md	old:ex	1	1	fixed	"the most robust method for pitch detection ... even in the presence of noise" is false (cepstral pitch degrades in noise); now "a classic method" (flag 32)
+domains/engineering/signals-and-systems/cepstral-analysis-homomorphic.md	old:ex	1	0	noted	not edited: MFCCs as "the dominant feature representation" is dated, not certainly wrong
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	how	5	0	ok	ε² = 0.2589, T_3(2) = 26, 10·log10(1 + 0.2589·676) = 22.46 dB rechecked
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	mis	6	0	ok
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	old:q:0:question+options+explanation	1	1	fixed	keyed option claimed 5th-order Cheb (3 dB) meets 60 dB at 2ω_c; it gives 51.15 dB (ε² = 0.9953, T_5(2) = 362); Butterworth N = 5 gives 30.1 dB not 40, N = 8 gives 48.2 dB, so no option was right. Spec changed to 50 dB, stem to "about 30 dB", option B to "50 dB spec", option D to "30 dB point", explanation to "about 51 dB" plus one line that 8th-order Butterworth reaches only 48 dB. Key B now uniquely right (cascade C reaches 60 dB but with 10 poles and −6 dB at cutoff) (flag 1)
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	old:ex	1	1	fixed	"40 dB ... 60 dB or more" → about 30 dB and about 51 dB (flag 1)
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	old:ex	1	1	fixed	optimality holds among all-pole filters (elliptic of the same order beats Chebyshev I); growth property is among polynomials bounded by 1 on [−1, 1], not monic ones (flag 2, part)
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	old:q:4:answer	1	1	fixed	same two errors as the Explainer (all-pole; bounded not monic)
+domains/engineering/signals-and-systems/chebyshev-type-i-filters.md	old:ex	1	0	noted	not edited: "touching both bounds exactly N times" is defensible if the band-edge touch is excluded (N stationary points on [0, ω_p]); flag 2 part
+domains/engineering/signals-and-systems/coherence-and-spectral-density.md	how	3	1	fixed	"unwrapped phase of Sxy lies on a straight line" is false with a generic (nonlinear-phase) lowpass in the path; now the delay adds a straight-line slope across the passband
+domains/engineering/signals-and-systems/coherence-and-spectral-density.md	mis	6	0	ok
+domains/engineering/signals-and-systems/coherence-and-spectral-density.md	old:core	1	1	fixed	zero coherence means no linear relationship at that frequency, not independence (flag 25)
+domains/engineering/signals-and-systems/coherence-and-spectral-density.md	old:ex	1	1	fixed	"estimates never exactly reach 1 even for perfectly correlated signals" is false (one segment, or a noise-free linear relation, gives exactly 1) and contradicted new Mis 2; now biased upward with few averages
+domains/engineering/signals-and-systems/coherence-and-spectral-density.md	old:q:3:explanation	1	1	fixed	same false "never reach 1.0 / apparent ceiling" sentence; replaced with upward-bias statement
+domains/engineering/signals-and-systems/convolution-continuous-discrete-systems.md	how	4	0	ok	[1,2,3]*[1,1] = [1,3,5,3] rechecked
+domains/engineering/signals-and-systems/convolution-continuous-discrete-systems.md	mis	6	0	ok
+domains/engineering/signals-and-systems/convolution-continuous-discrete-systems.md	old:ex	1	1	fixed	time invariance gives an equally delayed output, not a "proportionally" delayed one (flag 34)
+domains/engineering/signals-and-systems/convolution-theorem-and-applications.md	how	3	0	ok	[1,2,3]*[1,−1] = [1,1,1,−3]; 3-point circular [−2,1,1] rechecked
+domains/engineering/signals-and-systems/convolution-theorem-and-applications.md	mis	8	0	ok
+domains/engineering/signals-and-systems/cross-correlation-signals.md	how	3	0	ok	peak 6 at lag 3; neighbouring lags 0, 0, −1, −1
+domains/engineering/signals-and-systems/cross-correlation-signals.md	mis	8	0	ok	Ryx(τ) = Rxy(−τ) rechecked for the file's definition
+domains/engineering/signals-and-systems/cross-correlation-signals.md	old:ex	1	1	fixed	τ₀ is defined as round-trip, so range is half the delay times wave speed (flag 11)
+domains/engineering/signals-and-systems/cross-correlation-signals.md	old:q:0:options	1	1	fixed	keyed option B also multiplied the round-trip delay by speed for range; now "half of it", matching the explanation's /2
+domains/engineering/signals-and-systems/dft-and-fft-algorithms.md	how	5	0	ok	X = [10, −2+2j, −2, −2−2j]; evens [4,−2], odds [6,−2], W = −j butterfly rechecked
+domains/engineering/signals-and-systems/dft-and-fft-algorithms.md	mis	8	1	fixed	bullet 3 called "a snippet with nothing outside it" a misconception, but the DFT equals the sampled DTFT of that zero-extended snippet (the file's own Explainer view); belief changed to "A pure tone always lands in a single DFT bin", correction kept
+domains/engineering/signals-and-systems/dft-and-fft-algorithms.md	old:ex	1	1	fixed	X[0] is the sum, N times the average, as Q4 says (flag 13)
+domains/engineering/signals-and-systems/dft-and-fft-algorithms.md	old:ex	1	1	fixed	unique bins for real input are N/2 + 1 (0 through N/2), matching Q1's key of 513 (flag 12)
+domains/engineering/signals-and-systems/digital-signal-processing-fundamentals.md	how	3	0	ok	9 kHz at f_s = 8 kHz aliases to 1 kHz
+domains/engineering/signals-and-systems/digital-signal-processing-fundamentals.md	mis	6	1	fixed	bullet 2 "Every DSP chain still needs analog parts" is an overstated absolute (file-to-file processing has none); limited to chains that take in and put out real-world signals
+domains/engineering/signals-and-systems/digital-signal-processing-fundamentals.md	old:ex	1	0	noted	not edited (flag 35, low confidence): MAC units doing a butterfly "in a single clock cycle" overstates; a complex multiply takes several real MACs
+domains/engineering/signals-and-systems/digital-spectral-analysis-nonparametric.md	how	4	0	ok	16 segments of 1024 → variance /16 → std /4
+domains/engineering/signals-and-systems/digital-spectral-analysis-nonparametric.md	mis	8	0	ok
+domains/engineering/signals-and-systems/discrete-time-fourier-transform.md	how	5	0	ok	H = e^(−jω)(1 + 2cos ω)/3: 1 at 0, 0 at 2π/3, 1/3 at π rechecked
+domains/engineering/signals-and-systems/discrete-time-fourier-transform.md	mis	8	0	ok
+domains/engineering/signals-and-systems/discrete-time-fourier-transform.md	old:core	1	1	fixed	"Unlike the Z-transform (valid on the unit circle)" garbled; now the Z-transform is defined over its ROC and the DTFT only on |z| = 1 (flag 20)
+domains/engineering/signals-and-systems/elementary-signals-impulse-step-exponential.md	how	4	0	ok	∫cos(t)δ(t − π)dt = −1
+domains/engineering/signals-and-systems/elementary-signals-impulse-step-exponential.md	mis	8	0	ok	δ(at) = δ(t)/|a| rechecked
+domains/engineering/signals-and-systems/elementary-signals-impulse-step-exponential.md	old:core	1	1	fixed	impulse response characterizes only LTI systems; added "linear time-invariant (LTI)" (flag 33)
+domains/engineering/signals-and-systems/elliptic-filter-design.md	how	2	0	ok	spec (1 kHz/0.5 dB, 1.2 kHz/60 dB) gives minimum orders Butterworth 44, Chebyshev I 14, elliptic 8 by the standard formulas (elliptic: N ≥ ln(16D)/ln(1/q) = 18.69/2.61 = 7.16); the How states no orders, so nothing to correct
+domains/engineering/signals-and-systems/elliptic-filter-design.md	mis	6	0	ok
+domains/engineering/signals-and-systems/elliptic-filter-design.md	old:q:1:explanation	1	1	fixed	jω-axis zero pairs give a real factor (ω0² − ω²), so they add only 180° jumps and no group delay; passband-edge phase distortion comes from the high-Q poles (flag 26)
+domains/engineering/signals-and-systems/elliptic-filter-design.md	old:q:3:explanation	1	1	fixed	same zeros-cause-group-delay error; now the high-Q poles (flag 26)
+domains/engineering/signals-and-systems/elliptic-filter-design.md	old:q:4:explanation	1	1	fixed	same error; now "a strongly nonlinear phase response, set by the high-Q poles near the passband edge" (flag 26)
+domains/engineering/signals-and-systems/elliptic-filter-design.md	old:ex	1	1	fixed	same error in the Explainer's tradeoff paragraph (flag 26)
+domains/engineering/signals-and-systems/elliptic-filter-design.md	old:q:3:explanation	1	0	noted	not edited (flag 27, low confidence): "audio crossovers" as an elliptic application; crossovers usually use Butterworth/Linkwitz-Riley
+domains/engineering/signals-and-systems/filter-classification-design-basics.md	how	3	0	ok	orders rechecked: Butterworth N ≥ 4.587/0.602 = 7.62 → 8; Chebyshev I N ≥ arccosh(196.5)/arccosh(2) = 5.974/1.317 = 4.54 → 5; elliptic N ≥ ln(16·38617)/ln(1/0.01797) = 13.334/4.019 = 3.32 → 4
+domains/engineering/signals-and-systems/filter-classification-design-basics.md	mis	6	0	ok
+domains/engineering/signals-and-systems/filter-classification-design-basics.md	old:ex	1	1	fixed	−20N dB/decade holds for all-pole filters only; elliptic and Chebyshev II have finite zeros (flag 28)
+domains/engineering/signals-and-systems/fir-filter-design-realization.md	how	3	0	ok	h[4] = ω_c/π = 1/4; symmetric 9-tap delay 4 samples
+domains/engineering/signals-and-systems/fir-filter-design-realization.md	mis	6	0	ok
+domains/engineering/signals-and-systems/fir-filter-design-realization.md	old:ex	1	1	fixed	Hamming ≈41 dB is the window's own side lobe; on the same basis as Hann 44 and Blackman 74 (filter stopband) Hamming gives ≈53 dB (flag 14)
+domains/engineering/signals-and-systems/fir-filter-design-realization.md	old:ex	1	1	fixed	pre-ringing belongs to linear-phase filters, not phase distortion; removed from the list (flag 15)
+domains/engineering/signals-and-systems/first-order-systems-frequency-response.md	how	6	0	ok	RC = 10 ms, 15.92 Hz; gains/phases 0.9950/−5.7°, 0.707/−45°, 0.0995/−84.3° rechecked
+domains/engineering/signals-and-systems/first-order-systems-frequency-response.md	mis	6	0	ok	1% reached at 4.6τ, so "about five τ" fine
+domains/engineering/signals-and-systems/fourier-series-representation.md	how	3	0	ok	quarter-period shift gives cos, −cos 3x, cos 5x ... (alternating) rechecked
+domains/engineering/signals-and-systems/fourier-series-representation.md	mis	8	0	ok
+domains/engineering/signals-and-systems/fourier-series-representation.md	old:ex	1	1	fixed	for a real signal the nth harmonic amplitude is 2|cₙ|, not |cₙ| (flag 22)
+domains/engineering/signals-and-systems/fourier-transform-definition-properties.md	how	5	0	ok
+domains/engineering/signals-and-systems/fourier-transform-definition-properties.md	mis	6	0	ok
+domains/engineering/signals-and-systems/fourier-transform-definition-properties.md	old:q:2:explanation	1	1	fixed	limit was reversed; the transform is the T → ∞ limit of the series (flag 21)
+domains/engineering/signals-and-systems/frequency-response-magnitude-phase.md	how	5	0	ok	|H| = 1, 5, 0.330; phases 0°, −90°, −172.4°; poles −1 ± j9.950; distance product 1.001 × 19.975 = 20.0. File order Core, How, Mis, Explainer, Questions is pre-existing
+domains/engineering/signals-and-systems/frequency-response-magnitude-phase.md	mis	8	0	ok	π/2 ÷ 10 = 0.157 s, ÷ 100 = 0.0157 s
+domains/engineering/signals-and-systems/frequency-shift-keying-modulation.md	how	5	0	ok	T = 1 ms: Δf = 500 and 1000 Hz integrate to 0, 250 Hz does not; 90° shift makes 500 Hz nonzero, 1000 Hz stays 0 (sum terms vanish too) rechecked
+domains/engineering/signals-and-systems/frequency-shift-keying-modulation.md	mis	6	0	ok
+domains/engineering/signals-and-systems/frequency-shift-keying-modulation.md	old:q:3:explanation	1	1	fixed	non-coherent penalty for binary orthogonal FSK is ~1.1 dB at 1e-3 and ~0.75 dB at 1e-5 (12.6 vs 13.35 dB), not 3 dB; now "about 1 dB or less" (flag 16)
+domains/engineering/signals-and-systems/frequency-shift-keying-modulation.md	old:ex	1	1	fixed	same 3 dB claim in the Explainer; same fix (flag 16)
+domains/engineering/signals-and-systems/group-delay-phase-characterization.md	how	5	0	ok	τ_g = 1/(1 + ω²); phase delay at ω = 1 is π/4 = 0.785 s
+domains/engineering/signals-and-systems/group-delay-phase-characterization.md	mis	6	0	ok
+domains/engineering/signals-and-systems/group-delay-phase-characterization.md	old:ex	1	1	fixed	a nonzero phase constant (other than 0 or π) does change the waveform; dropped "+ constant" so the no-distortion claim holds (flag 23)
+domains/engineering/signals-and-systems/group-delay-phase-characterization.md	old:q:3:explanation	1	1	fixed	phase delay is −φ/ω, not φ/ω (flag 24)
+domains/engineering/signals-and-systems/hilbert-transform-analytic-signals.md	how	4	0	ok
+domains/engineering/signals-and-systems/hilbert-transform-analytic-signals.md	mis	8	0	ok	two-tone instantaneous frequency can leave [f1, f2] when cos Δ = −1 rechecked
+domains/engineering/signals-and-systems/iir-filter-design-realization.md	how	3	0	ok
+domains/engineering/signals-and-systems/iir-filter-design-realization.md	mis	6	0	ok
+domains/engineering/signals-and-systems/iir-filter-design-realization.md	old:q:4:answer	1	1	fixed	biquad poles are not "far from the unit circle" (sharp filters put them close); the gain is lower coefficient sensitivity of second-order roots (flag 17)
+domains/engineering/signals-and-systems/iir-filter-design-realization.md	old:ex	1	1	fixed	same claim in the Explainer; same fix (flag 17)
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	how	6	0	ok	pole e^(−1) = 0.368; DC gain 1/(1 − e^(−1)) = 1.582 and 0.1/(1 − e^(−0.1)) = 1.051 rechecked
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	mis	8	0	ok
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	old:ex	1	1	fixed	with h[n] = T·h_a(nT) the T cancels the 1/T, so H(e^{jω}) = Σ H_a(j(ω − 2πk)/T) with no 1/T (flag 18)
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	old:q:0:explanation	1	1	fixed	same spurious (1/T) factor; removed (flag 18)
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	old:core	1	1	fixed	"Unlike bilinear transform, it does not preserve stability for poles outside the LHP" implied bilinear does; neither makes an unstable pole stable; rewritten (flag 19)
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	old:q:2:explanation	1	1	fixed	last sentence quoted the old Core Idea wording; replaced with "neither method can map an unstable analog pole to a stable digital pole"
+domains/engineering/signals-and-systems/convolution-theorem-and-applications.md	prereq	0	0	noted	writer flag 36 recorded, not edited: convolution-theorem -> convolution-continuous-discrete-systems (hard) looks reversed (the latter lists the theorem as a prereq and as builds-toward)
+domains/engineering/signals-and-systems/impulse-invariance-discretization.md	prereq	0	0	noted	writer flag 37 recorded, not edited: soft prereqs fir-filter-design-realization and iir-filter-design-realization look weak or reversed (low confidence)
