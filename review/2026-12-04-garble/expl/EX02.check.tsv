@@ -1,0 +1,24 @@
+item	final	note
+X02-01	OK	New false stem sound: a comma category of small categories is small; Set/1 ≅ Set example and misconception bullet correct.
+X02-02	OK	Every equalizer is monic (uniqueness of factorization); Top converse example correct; misconception bullet and short-answer explanation consistent.
+X02-03	OK	Covariant C^op → D^op is just covariant C → D, so the new stem is false; explanation agrees.
+X02-04	OK	ℤ[1/p] is not divisible; ℤ[1/p]/ℤ is the Prüfer p-group, injective in Ab. Stem restored correctly.
+X02-05	OK	Graded vector spaces carry plain and Koszul symmetries; Br has a set of objects and no symmetry. Correct.
+X02-06	OK	Effective topos not Grothendieck; G-sets correct. Lead fixed: T/F stem, explanation, Explainer now tie excluded middle to Ω ≅ 1+1 (Set×Set counterexample); AC = epis split.
+X02-07	OK	Stem sound. Lead fixed: APTIME T/F now says "unless P = PSPACE"; short answer and Explainer collapse PH to level k, not "into PSPACE".
+X02-08	OK	NP ⊆ BPP is open; explanation now says so and keeps the rare-certificate point. Correct.
+X02-09	OK	NP ∩ co-NP = P is open; factoring decision version is a correct example; AKS 2002 correct.
+X02-10	OK	Proper 2-colorings number 0 or 2^components; #2SAT is #P-complete (Valiant 1979). Correct.
+X02-11	OK	Parity (EVEN) is the standard P property not LFP-definable without order; connectivity is LFP-definable. Correct.
+X02-12	OK	Savitch takes n^O(log n) time; NL ⊆ P via configuration-graph search. Lead fixed: Explainer's L example now undirected reachability (Reingold 2005).
+X02-13	OK	P vs PSPACE is open; the "It has been proven" stem is correctly false.
+X02-14	OK	Medium checked: P (odd positions) is implicitly defined on finite linear orders; FO cannot define parity, so Beth fails there. Sound.
+X02-15	OK	ACF0 example correct. Lead fixed: garbled independence T/F, Core Idea, Explainer now give the acl criterion for strongly minimal theories; stable forking is finer.
+X02-16	OK	Ring-language example correct. Lead fixed: MC1/Explainer now "every nonzero element"; also positive formulas preserved under surjective homomorphisms only (T/F, Core Idea, Explainer).
+X02-17	OK	ACF0 has one countable model per transcendence degree 0..ℵ0; downward Löwenheim–Skolem rules out none. Correct.
+X02-18	OK	Th(ℕ) has 2^ℵ0 types; ACF0/DLO countable saturated; GCH gives regular κ>|T|. Lead fixed: Core Idea, Explainer no longer claim ZFC saturated models generally.
+X02-19	OK	Forking symmetric in simple theories. Lead fixed: stability definition (some λ), MC2 option now "arbitrarily large", order-property gloss, Core Idea examples, Morley "ω-categorical" slip.
+X02-20	OK	Baldwin–Lachlan characterization correct; an ω-stable equivalence relation with two infinite classes is not ℵ1-categorical.
+X02-21	OK	PA is incomplete; Th(ℕ) is complete with nonstandard models realizing new types. Both explanations consistent.
+X02-22	OK	Medium checked: MC2 key 3 = "Exactly 2"; third-model proof right. Lead fixed: types-iff-isomorphism sentence; Vaught's conjecture proved for ω-stable, o-minimal, not NIP.
+X02-23	OK	4 is the only perfect square in {2, 4, 7, 8}; the wrong straight-segment example is gone. Correct.

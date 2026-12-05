@@ -38,7 +38,7 @@ Study the proof of Morley's theorem, focusing on the construction of indiscernib
     - "T is categorical in ℵ₂ but the theorem gives no information about larger cardinalities without further argument"
     - "Categoricity in one uncountable cardinal gives no information about categoricity at other cardinalities"
   answer: 1
-  explanation: "Morley's theorem states that categoricity in any one uncountable cardinality implies categoricity in all uncountable cardinalities. However, it says nothing about the countable case — a theory can be categorical in all uncountable cardinalities while having many non-isomorphic countably infinite models (or even none). The theorem establishes a strong propagation across uncountable sizes but does not bridge the gap to ℵ₀."
+  explanation: "Morley's theorem states that categoricity in any one uncountable cardinality implies categoricity in all uncountable cardinalities. However, it says nothing about the countable case — a theory can be categorical in all uncountable cardinalities while having many non-isomorphic countably infinite models (though, by downward Löwenheim–Skolem, at least one). The theorem establishes a strong propagation across uncountable sizes but does not bridge the gap to ℵ₀."
 
 - question: "Why are indiscernible sequences central to the proof of Morley's categoricity theorem?"
   type: multiple-choice
@@ -55,10 +55,10 @@ Study the proof of Morley's theorem, focusing on the construction of indiscernib
   answer: true
   explanation: "This is the defining property of indiscernibles: for any two k-element subsequences (a_{i₁}, ..., a_{iₖ}) and (a_{j₁}, ..., a_{jₖ}) with i₁ < ... < iₖ and j₁ < ... < jₖ, they satisfy the same formulas. The elements have no distinguishing first-order properties — they are 'generic' instances of the same type. This uniformity is what makes them useful as structural coordinates."
 
-- question: "Morley's categoricity theorem states that if a theory T is categorical in some uncountable cardinality, then T has exactly one model in nearly every infinite cardinality, including the countably infinite case."
+- question: "Morley's categoricity theorem states that if a theory T is categorical in some uncountable cardinality, then T has exactly one model in every infinite cardinality, including the countably infinite case."
   type: true-false
   answer: false
-  explanation: "This is the most common misstatement of Morley's theorem. The theorem applies only to uncountable cardinalities: categorical in one uncountable cardinal implies categorical in all uncountable cardinals. The countably infinite case (ℵ₀) is not covered. A theory can be uncountably categorical (e.g., the theory of algebraically closed fields of characteristic 0) while having many non-isomorphic countably infinite models, or no countable models, or a unique countable model — each case is possible independently."
+  explanation: "This is the most common misstatement of Morley's theorem. The theorem applies only to uncountable cardinalities: categorical in one uncountable cardinal implies categorical in all uncountable cardinals. The countably infinite case (ℵ₀) is not covered. A countable theory can be uncountably categorical while having many non-isomorphic countably infinite models: the theory of algebraically closed fields of characteristic 0 has one for each transcendence degree 0, 1, 2, …, ℵ₀. Or it can have a unique countable model, as the theory of an infinite set with no structure does. It cannot have none: downward Löwenheim–Skolem always gives a countable model."
 
 - question: "Why is Morley's categoricity theorem considered surprising, and what does it reveal about the internal structure of categorical theories?"
   type: short-answer

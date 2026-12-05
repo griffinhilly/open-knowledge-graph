@@ -34,7 +34,7 @@ Start with the slice category C/X (comma category of Id_C ↓ const_X): objects 
 ## Common Misconceptions
 - The comma category is not the same as the product category; morphisms in the comma category must satisfy a commutativity condition.
 - Slice and coslice categories are special cases of comma categories, not independent constructions.
-- Comma categories can be large even when A, B, and C are small, because the morphism sets in C can be arbitrarily large.
+- Comma categories of small categories are small: when A, B, and C are small, the objects (a, b, f) and morphisms (h, k) are drawn from sets. A comma category can be large when A or B is large, as in the slice Set/1 ≅ Set.
 
 ## Questions
 
@@ -64,10 +64,10 @@ Start with the slice category C/X (comma category of Id_C ↓ const_X): objects 
   answer: true
   explanation: "Setting A = C, F = Id_C, B = 1 (one-object category), and G = const_X recovers C/X exactly. Objects of C/X are morphisms A→X in C (triples (A, *, f: A→X) with the B-component trivial), and morphisms are commutative triangles over X. This makes C/X a special case of the comma construction, not an independent concept. The coslice category X/C is the dual, recovering objects under X."
 
-- question: "The comma category (F↓G) is generally a small category whenever A, B, and C are small categories."
+- question: "Even when A, B, and C are all small categories, the comma category (F↓G) can be large, because the morphisms f: F(a)→G(b) in C may form a proper class."
   type: true-false
   answer: false
-  explanation: "This is false. Even when A, B, and C are small, the comma category (F↓G) can be large because its objects include a morphism f: F(a)→G(b) in C for each pair (a,b), and the collection of such morphisms can be a proper class if the morphism sets in C are large. Smallness of a comma category requires additional conditions beyond the smallness of A, B, and C individually."
+  explanation: "This is false. If A, B, and C are small, then (F↓G) is small. Its objects are triples (a, b, f) with a drawn from the set of objects of A, b from the set of objects of B, and f from the set Hom_C(F(a), G(b)); its morphisms are pairs (h, k) drawn from the morphism sets of A and B. Collections built this way from sets are sets. (It is enough that A and B are small and C is locally small.) A comma category can be large when a source category is large: for example, the slice category Set/1 is isomorphic to Set itself."
 
 - question: "Why are comma categories the natural setting for adjunctions? Explain the connection between initial objects in a comma category and the left adjoint of a functor."
   type: short-answer

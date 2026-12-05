@@ -34,7 +34,7 @@ A symmetric monoidal category is a monoidal category equipped with a braiding—
 Study symmetry in abelian groups and vector spaces via the canonical swap isomorphism. Compare with non-symmetric examples by examining what happens when the hexagon axioms or self-inverse property fails. Verify that derived functors preserve symmetric monoidal structure.
 
 ## Common Misconceptions
-Symmetry is not just the existence of an isomorphism X ⊗ Y → Y ⊗ X; it requires specific coherence axioms (hexagon). Not every monoidal category admits a symmetric structure—non-commutativity is fundamental in some settings. Symmetric monoidal structure is unique if it exists, but may not exist at all.
+Symmetry is not just the existence of an isomorphism X ⊗ Y → Y ⊗ X; it requires specific coherence axioms (hexagon). Not every monoidal category admits a symmetric structure—non-commutativity is fundamental in some settings. Symmetric monoidal structure may not exist at all, and when it exists it need not be unique: graded vector spaces carry both the plain swap and the Koszul sign-rule swap.
 
 ## Questions
 
@@ -59,10 +59,10 @@ Symmetry is not just the existence of an isomorphism X ⊗ Y → Y ⊗ X; it req
   answer: 1
   explanation: "Knot invariants arise in braided categories precisely because τ_{B,A} ∘ τ_{A,B} ≠ id: a positive crossing (A over B) is genuinely different from a negative crossing (B over A), and their composition is not trivial. This asymmetry allows braided categories to detect Reidemeister move II violations and construct polynomial invariants like the Jones polynomial. In a symmetric category, the self-inverse condition identifies positive and negative crossings — they are the same morphism. Every knot diagram is automatically trivial because any crossing can be undone without cost. The price of full commutativity (τ² = id) is insensitivity to topology."
 
-- question: "Most monoidal category can be equipped with a symmetric monoidal structure, as long as the objects form a set rather than a proper class."
+- question: "Every monoidal category can be equipped with a symmetric monoidal structure, as long as the objects form a set rather than a proper class."
   type: true-false
   answer: false
-  explanation: "Symmetric monoidal structure is an additional datum that may or may not exist — it cannot always be added. The braid groupoid Br and certain module categories over noncommutative rings are monoidal but do not admit symmetric structures because genuine commutativity of the tensor product would contradict the underlying algebraic structure. Non-commutativity is fundamental in these settings. Even when a symmetric structure exists, it is essentially unique (up to coherent isomorphism) — there is at most one symmetric monoidal structure compatible with a given monoidal structure, not a family of choices."
+  explanation: "Symmetric monoidal structure is an additional datum that may or may not exist — it cannot always be added. The braid groupoid Br and certain module categories over noncommutative rings are monoidal but do not admit symmetric structures because genuine commutativity of the tensor product would contradict the underlying algebraic structure. Non-commutativity is fundamental in these settings, and size does not help: the objects of Br are just the natural numbers, a set. Nor is a symmetric structure unique when it exists. Graded vector spaces carry two different symmetries: the plain swap v ⊗ w ↦ w ⊗ v and the Koszul sign-rule swap v ⊗ w ↦ (−1)^(|v||w|) w ⊗ v."
 
 - question: "MacLane's coherence theorem for symmetric monoidal categories guarantees that any two morphisms built from the structural isomorphisms (associators, unitors, braidings) that have the same source and target are equal."
   type: true-false

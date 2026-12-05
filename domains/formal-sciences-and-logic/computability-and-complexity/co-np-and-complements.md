@@ -52,10 +52,10 @@ Start with examples of NP problems (satisfiability, clique existence) and their 
   answer: 1
   explanation: "P is closed under complementation: if L ∈ P, then its complement L̄ ∈ P (just flip accept/reject). This means P ⊆ NP ∩ co-NP. If P = NP, then NP = P = co-NP, so NP = co-NP follows. But the converse fails: NP = co-NP says both 'yes' and 'no' instances have short certificates, but says nothing about efficiently FINDING solutions — which is what P = NP would require. PRIMES is in NP ∩ co-NP (both primality and compositeness have short certificates) yet was not known to be in P for decades, illustrating the real gap between having certificates and having efficient algorithms."
 
-- question: "If a problem L is in NP ∩ co-NP — meaning both 'yes' and 'no' instances have polynomial-size certificates verifiable in polynomial time — then L must also be in P."
+- question: "It has been proven that if a problem L is in NP ∩ co-NP — meaning both 'yes' and 'no' instances have polynomial-size certificates verifiable in polynomial time — then L must also be in P."
   type: true-false
   answer: false
-  explanation: "NP ∩ co-NP contains problems believed to be outside P. PRIMES (is n prime?) is in NP ∩ co-NP: a Pratt certificate proves primality, and a factorization proves compositeness — both verifiable efficiently. Yet PRIMES was long thought to likely be outside P, and the AKS algorithm (2002) proving PRIMES ∈ P was a celebrated result precisely because this was not obvious. Having certificates for both answer types does not provide an efficient decision procedure; we believe P ⊊ NP ∩ co-NP ⊊ NP."
+  explanation: "False: no such theorem exists. Whether NP ∩ co-NP = P is an open question, and NP ∩ co-NP contains problems believed to be outside P, such as the decision version of integer factoring (does n have a nontrivial factor ≤ k?). PRIMES (is n prime?) shows how wide the gap can be. It is in NP ∩ co-NP: a Pratt certificate proves primality, and a factorization proves compositeness — both verifiable efficiently. Yet PRIMES was not known to be in P until the AKS algorithm (2002), a celebrated result precisely because the certificates had not yielded an efficient algorithm. Having certificates for both answer types does not by itself provide an efficient decision procedure; we believe P ⊊ NP ∩ co-NP ⊊ NP."
 
 - question: "UNSAT — determining whether a Boolean formula has no satisfying assignment — is in co-NP because the complement of UNSAT is SAT, which is in NP."
   type: true-false
