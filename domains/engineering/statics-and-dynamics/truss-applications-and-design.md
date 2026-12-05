@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Trusses are used in bridges, roofs, towers, and structures requiring high strength-to-weight ratios. Analysis using joint and section methods identifies critical members under maximum stress and determines internal force magnitudes. Geometric optimization, member selection, and material specification rely on this force analysis to meet strength, stability, and economic criteria.
 
+## How It's Best Learned
+Load a simply supported truss at its bottom joints and cut a panel near a support. With horizontal chords, the diagonal's vertical component must equal the panel shear, so its force is that shear divided by sin θ, where θ is the diagonal's angle above horizontal. With diagonals sloping down toward midspan (Pratt) it is in tension; flipped (Howe) it is in compression. Then check the longest compression member for both yielding and buckling.
+
+## Common Misconceptions
+- The member with the largest force governs the design. (A long compression member with a smaller force can govern, because its Euler buckling load, π²EI/(KL)², falls with the square of its effective length.)
+- Making a member larger changes the forces in the truss. (In a statically determinate truss, member forces come from equilibrium alone, so resizing changes them only through the added self-weight. In an indeterminate truss, stiffer members do attract more load.)
+- Real truss joints are frictionless pins, so members carry no bending. (Bolted or welded gusset plates resist some rotation, so members also carry secondary bending stresses. The pin model works because, for slender members loaded at the joints, these are usually small next to the axial stresses.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Trusses are used in bridges, roofs, towers, and structures requiring high streng
     - "The truss becomes redundant, providing an additional margin of safety"
     - "Only the members adjacent to the failed member are affected; the rest remain stable"
   answer: 1
-  explanation: "A statically determinate truss has exactly the minimum number of members to maintain rigidity (m = 2j − 3). Remove one member and it has m − 1 = 2j − 4 members — one too few for a stable structure. It becomes a mechanism, meaning it can undergo finite motion (collapse) without stretching any members. This is the core tradeoff of determinacy: the analysis is simple (pure equilibrium), but there is no redundancy. Indeterminate (redundant) trusses have extra members that provide alternative load paths — if one fails, others absorb the load. Real bridge trusses are typically designed with redundancy for exactly this reason."
+  explanation: "A statically determinate truss has exactly the minimum number of members to maintain rigidity (m = 2j − 3). Remove one member and it has m − 1 = 2j − 4 members — one too few for a stable structure. It becomes a mechanism, meaning it can undergo finite motion (collapse) without stretching any members. This is the core tradeoff of determinacy: the analysis is simple (pure equilibrium), but there is no redundancy. Indeterminate (redundant) trusses have extra members that provide alternative load paths — if one fails, others absorb the load. Redundancy guards against exactly this failure, though many existing truss bridges lack it."
 
 - question: "Trusses achieve structural efficiency because their members carry loads through a combination of bending and axial forces."
   type: true-false
@@ -58,7 +66,7 @@ Trusses are used in bridges, roofs, towers, and structures requiring high streng
 - question: "Why do truss members carry loads more efficiently than a solid beam of the same span and material, and what structural principle enables this?"
   type: short-answer
   answer: "Truss members carry load in pure axial tension or compression — no bending. In a solid beam, the material near the neutral axis is nearly stress-free while material at the top and bottom flanges carries the full bending stress; most material is underutilized. In a truss member under axial load, the full cross-section is stressed uniformly, so every unit of material is doing useful work. This means a truss can be much lighter than a solid beam spanning the same distance, which is why trusses dominate long-span applications (bridges, roofs) where self-weight is a significant fraction of the total load."
-  explanation: "The underlying principle is that triangular geometry constrains all deformation to axial deformation in members, eliminating the rotational freedom that produces bending. As long as loads are applied only at joints (nodes), no member experiences a transverse force along its length, so no bending moment develops. This assumption — pinned joints, loads at joints — is the idealization that makes simple truss analysis possible and that truss geometries are designed to approximate in practice."
+  explanation: "The underlying principle is that triangulation makes the framework rigid, so it resists load by stretching and shortening its members rather than by changing shape at the joints. As long as loads are applied only at joints (nodes), no member experiences a transverse force along its length, so no bending moment develops. This assumption — pinned joints, loads at joints — is the idealization that makes simple truss analysis possible and that truss geometries are designed to approximate in practice."
 ```
 
 ## Explainer

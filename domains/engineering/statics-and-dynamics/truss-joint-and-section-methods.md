@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Trusses are frameworks of straight two-force members connected at pin joints. The method of joints examines equilibrium at each pin, solving for member forces sequentially; the method of sections cuts through members to expose internal forces, allowing efficient analysis of selected members. Both rely on the principle that two-force members carry pure tension or compression.
 
+## How It's Best Learned
+Find the reactions from the whole truss first, then mark zero-force members by inspection. For a chord force, cut a section and take moments about the joint where the other two cut members meet. With a 15 kN left reaction, no loads in between, and that top joint 4 m from the support on a 3 m deep truss, the bottom chord carries 15 × 4 / 3 = 20 kN tension. Check one member by joints.
+
+## Common Misconceptions
+- On a joint's free-body diagram, a tension member's force arrow points into the joint. (A tension member pulls on the joint, so its arrow points away from the joint along the member. Draw every unknown as tension; a negative answer then means compression.)
+- Each joint gives three equations, including a moment balance. (All forces at a pin pass through one point, so the moment equation about it is satisfied automatically. A joint gives two useful equations.)
+- A zero-force member does nothing and could be removed. (It carries no force only under this loading. Other load cases can load it, and it often braces a compression member against buckling.)
+
 ## Questions
 
 ```yaml

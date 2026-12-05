@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Work done by a force is W = ∫ F · dr, the integral of force component along the displacement path. Power is the rate of work: P = dW/dt = F · v. Kinetic energy is KE = ½mv². The work-energy theorem states that net work equals the change in kinetic energy: W_net = ΔKE. These concepts provide energy-based solutions to dynamics problems.
 
+## How It's Best Learned
+Plot force against position and read work as the area under the curve. For a spring with k = 400 N/m, the first 0.1 m of stretch takes 2 J, but stretching from 0.1 m to 0.2 m takes 6 J. Then compute power as F·v: lifting 500 kg at a steady 2 m/s takes about 9.8 kW.
+
+## Common Misconceptions
+- Holding a heavy box still does work on it. (With no displacement, no work is done on the box, even though your muscles tire. That effort goes into processes inside the muscles.)
+- A more powerful motor always delivers more energy. (Power is the rate of energy transfer. A 1 kW motor running 2 hours transfers 2 kWh, more than a 5 kW motor running 10 minutes.)
+- Doubling the speed doubles the kinetic energy. (KE grows with v², so doubling the speed quadruples it. Under a constant braking force, the stopping distance also quadruples.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +80,4 @@ Newton's second law (F = ma) is powerful, but it gives you acceleration at each 
 
 **Kinetic energy** KE = ½mv² is the mechanical energy stored in a moving mass. The work-energy theorem states W_net = ΔKE: the net work done by all forces equals the change in kinetic energy. This is independent of the path taken — only the starting and ending speeds matter (and whatever work was done between them). When you apply this theorem, you never need to know what forces did at intermediate moments: only their total cumulative contribution (work) matters.
 
-**Power** P = dW/dt = F · v is the rate at which work is done. A car engine with high torque at low speed has the same power as one with low torque at high speed if the product F·v matches. This connects back to your kinematics prerequisite: speed v appears directly in both power and kinetic energy, so power and energy are deeply linked. A constant-power engine accelerates a vehicle in a characteristic way — fast at low speeds where kinetic energy grows quickly, slow at high speeds where air resistance absorbs the same power output. These fundamentals directly enable the principle of conservation of mechanical energy and the analysis of conservative force systems you will encounter next.
+**Power** P = dW/dt = F · v is the rate at which work is done. A car engine with high torque at low speed has the same power as one with low torque at high speed if the product F·v matches. This connects back to your kinematics prerequisite: speed v appears directly in both power and kinetic energy, so power and energy are deeply linked. A constant-power engine accelerates a vehicle in a characteristic way — fast at low speeds, where the driving force P/v is large, and slow at high speeds, where the force is small and air resistance absorbs a growing share of the power. These fundamentals directly enable the principle of conservation of mechanical energy and the analysis of conservative force systems you will encounter next.

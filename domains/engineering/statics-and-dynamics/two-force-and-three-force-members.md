@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A two-force member in equilibrium has forces acting at only two points, which must be equal, opposite, and collinear (along the line connecting the two points). A three-force member has forces at three points that must either be concurrent (meet at a point) or parallel. These geometric constraints greatly simplify analysis of trusses and frames.
 
+## How It's Best Learned
+Work a wall bracket. A horizontal beam AB, 4 m long, is pinned to a wall at A, held at B by a cable to a point 3 m above A, and loaded with 600 N at midspan. The beam is a three-force member: the cable and load lines meet 2 m out and 1.5 m above A, so the pin force points there. A force triangle gives 500 N in the cable and 500 N at the pin.
+
+## Common Misconceptions
+- Any member pinned at both ends is a two-force member. (Only if nothing else loads it: no force between the pins and a negligible own weight. A pinned link with a load at its middle is a three-force member.)
+- A two-force member has to be straight. (A curved or bent link loaded only at its two pins is still a two-force member. Its force acts along the straight line between the pins, not along the member's shape.)
+- The point where a three-force member's forces meet lies on the member. (It can lie well off the body. For a beam held by a cable and a wall pin, it sits above the beam.)
+
 ## Questions
 
 ```yaml
