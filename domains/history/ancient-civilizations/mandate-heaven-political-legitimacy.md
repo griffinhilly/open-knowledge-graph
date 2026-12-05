@@ -54,7 +54,7 @@ Examine records of three different dynasty transitions and identify how the Mand
   answer: 1
   explanation: "In the Mandate of Heaven framework, cosmic events — floods, droughts, earthquakes, eclipses — were not merely natural disasters but political signals. They were interpreted as Heaven communicating displeasure with the ruler's governance. A ruler who experienced repeated calamities faced growing political pressure: officials and rivals could plausibly argue that Heaven was withdrawing its mandate, lending moral and religious legitimacy to criticism or even rebellion. This made natural disasters politically dangerous beyond their immediate material effects."
 
-- question: "The Mandate of Heaven made Chinese rulers accountable by requiring them to govern virtuously, but it also made political change impractical without overt revolution."
+- question: "The Mandate of Heaven made Chinese rulers accountable for virtuous rule, but it offered no way to legitimize overthrowing a ruling dynasty."
   type: true-false
   answer: false
   explanation: "The Mandate of Heaven actually legitimized political change without requiring a theory of revolution in the Western sense. A new dynasty did not need to claim popular sovereignty or natural rights — it claimed that Heaven had mandated the transfer of power. This made dynastic change ideologically palatable within the existing cosmological framework. The old dynasty's fall was reframed not as illegitimate overthrow but as the natural consequence of lost virtue. The concept thus operated simultaneously as stabilizing ideology (legitimizing current rule) and as a mechanism for accepting change (legitimizing overthrow of failed rulers)."

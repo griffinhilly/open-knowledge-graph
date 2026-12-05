@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1753	RESTORE	-	high	"eliminated mostly" is garbled; explanation argues underreporting is structural, not removable
+G1754	RESTORE	-	high	explanation says only non-differential consistently biases to null; "typically" is arguable
+G1755	RESTORE	-	high	"usually biases toward null" is arguable; explanation argues against the absolute
+G1756	RESTORE	-	medium	"most covariates" invites argument that a right subset works; explanation targets adjusting for all
+G1757	KEEP	-	medium	explanation says they diverge in the common real-world case, so "typically same" is false
+G1758	RESTORE	-	high	"primarily through" misstates the exclusion restriction, which requires "only through"
+G1759	RESTORE	-	high	"seldom drops below" is garbled for a monotone curve; explanation targets "never reaches 0.5"
+G1760	RESTORE	-	high	"more mostly" is garbled English
+G1761	RESTORE	-	high	"generally biases toward null" is arguable; explanation argues against a universal rule
+G1762	RESTORE	-	high	"typically removes" is arguable; standard regression works when assumptions hold
+G1763	RESTORE	-	high	"can seldom be prevented" is garbled
+G1764	RESTORE	-	high	"most studies estimating the same effect" is awkward; explanation targets identical true effects
+G1765	RESTORE	-	high	"random subset of most observations" is garbled
+G1766	RESTORE	-	high	"usually improves confounding control" is arguable; explanation argues against the absolute
+G1767	RESTORE	-	high	softened claim is arguably true: all else equal, lower NNT is more significant
+G1768	RESTORE	-	high	"generally ... in any clinical setting" is contradictory and arguable
+G1769	RESTORE	-	medium	"usually reduces" is arguable since large studies are less biased; original is clean
+G1770	RESTORE	-	high	"generally be preferred" for higher AUC is arguably true
+G1771	RESTORE	-	high	"generally a valid substitute" is arguable; OR approximates RR for rare disease
+G1772	RESTORE	-	high	"mainly when essentially most" is garbled
+G1773	RESTORE	-	high	"22 out of most 1,000 people" is garbled
+G1774	KEEP	-	high	still false: no single donor unit is needed; explanation fits
+G1775	KEEP	-	high	still false: MSMs reweight rather than condition on covariates; explanation fits
+G1776	RESTORE	-	medium	"mainly burn" is ambiguous on rate vs total; explanation ends arguing against "only"
+G1777	KEEP	-	high	still false: explanation says most bacteria are not germs
+G1778	KEEP	-	medium	still false: explanation says help-seeking is appropriate at any level of difficulty
+G1779	KEEP	-	high	still false: explanation says systems communicate continuously
+G1780	RESTORE	-	high	"primarily need water when thirsty" is arguably true
+G1781	RESTORE	-	high	carbohydrates are arguably primarily in sweet or starchy foods
+G1782	RESTORE	-	high	"can mainly help ... because of a placebo" is garbled
+G1783	KEEP	-	high	still false: CNS is only brain and spinal cord; explanation fits
+G1784	RESTORE	-	medium	explanation argues against complete avoidance and "all challenges"
+G1785	RESTORE	-	high	"can seldom be infected" is garbled and arguably true
+G1786	KEEP	-	high	"should" equals "must" here; still false and explanation fits
+G1787	RESTORE	-	high	"primarily helps them" is arguably true
+G1788	RESTORE	-	high	"primarily helps your muscles" is arguable; explanation argues against "only"
+G1789	RESTORE	-	high	"most your feelings" is garbled
+G1790	KEEP	-	medium	still false: explanation says taste does not indicate healthiness
+G1791	KEEP	-	high	still false: muscles are all over the body
+G1792	KEEP	-	high	still false: weight gain is a normal part of growth
+G1793	KEEP	-	high	still false: safety cannot be judged by appearance
+G1794	RESTORE	-	high	"mainly need water when thirsty" is arguably true
+G1795	KEEP	-	medium	still false via "highest dose" and "no beneficial function"; explanation fits
+G1796	RESTORE	-	high	"can mainly reduce" is garbled
+G1797	RESTORE	-	high	"lower GI foods are generally better choices" is arguably true
+G1798	RESTORE	-	medium	"most ... and the rest" is internally inconsistent; explanation targets "only trypsinogen"
+G1799	RESTORE	-	high	"usually been at that weight" is garbled
+G1800	RESTORE	-	high	"generally fully oxidized" under normal circumstances is arguably true
+G1801	RESTORE	-	high	"generally eliminates the risk" is arguably true for infection-type pathogens
+G1802	RESTORE	-	high	"generally reduces absorption" is arguably true; explanation calls it an oversimplification
+G1803	KEEP	-	medium	still false: a 2% deficit is not clinically dangerous; explanation fits
+G1804	RESTORE	-	high	"most absorbed molecule is expected" is garbled
+G1805	RESTORE	-	high	"usually" is arguable; explanation argues against a universal rule
+G1806	RESTORE	-	high	softened claim is true: explanation says inversely related on average
+G1807	KEEP	-	medium	still false: explanation says supplementation is the more common context
+G1808	RESTORE	-	high	Mediterranean diet for "most" chronic diseases is arguably true; explanation argues against "all"
+G1809	RESTORE	-	high	"reliable in most patients" is arguably true
+G1810	RESTORE	-	high	"most four ABCD components" is garbled
+G1811	RESTORE	-	high	"can mainly be detected" is garbled and arguably true in practice
+G1812	RESTORE	-	high	"most five criteria" is garbled
+G1813	RESTORE	-	high	"is expected to have adequate" is arguably true; explanation argues against a guarantee
+G1814	KEEP	-	high	still false: not the same machinery; explanation fits
+G1815	RESTORE	-	high	"generally resolves mostly" is garbled
+G1816	RESTORE	-	high	softened claim is true: explanation says basal autophagy is generally protective
+G1817	KEEP	-	medium	still false via "including neurons and cardiac myocytes"; explanation fits
+G1818	KEEP	-	high	still false: MAC is not the main defense against pneumococcus or H. influenzae
+G1819	RESTORE	-	high	"mainly occurs with atherosclerosis" is arguable; explanation argues against exclusivity
+G1820	RESTORE	-	high	"can seldom mount" is garbled
+G1821	RESTORE	-	high	"usually presents with low oxygen" is arguably true on room air
+G1822	RESTORE	-	medium	"mainly in clinical settings" weakens the definition of white-coat hypertension
+G1823	JUDGE	-	medium	explanation claims brief ischemia plus reperfusion can out-damage longer ischemia; dubious, and original may be true
+G1824	RESTORE	-	high	explanation says necrosis is the primary trigger, so "generally indicates" is arguably true
+G1825	RESTORE	-	high	"most their cells" is garbled
+G1826	RESTORE	-	high	"most patient with cirrhosis has" is garbled
+G1827	KEEP	-	medium	still false: pressure is not transmitted uniformly; explanation fits
+G1828	RESTORE	-	high	"most forms follow UIP" is arguable; explanation argues against "all"
+G1829	KEEP	-	medium	still false: epilepsy is not defined by any seizure; explanation fits
+G1830	RESTORE	-	medium	explanation quotes "always reduce inflammation"; "typically" mismatches it
+G1831	RESTORE	-	high	"most three components" is garbled
+G1832	RESTORE	-	high	"can seldom spread" is garbled
+G1833	RESTORE	-	high	explanation argues against adjusting for "all associated variables"
+G1834	RESTORE	-	high	"most communicable diseases" is arguable; explanation argues against "all"
+G1835	RESTORE	-	high	"higher R0 generally spreads faster" is arguably true
+G1836	RESTORE	-	medium	"most human populations" is awkward; original is clean
+G1837	RESTORE	-	high	"universally to most" is contradictory
+G1838	RESTORE	-	medium	explanation says "many" overlap, so "most follow clean sequence" is not clearly false
+G1839	KEEP	-	high	still false: ranking is for internal, not external, validity
+G1840	RESTORE	-	high	"most types" is arguable; explanation argues neither frame dominates universally
+G1841	KEEP	-	medium	still false: host and environment interventions are often more effective
+G1842	RESTORE	-	high	"generally indicates greater burden" is arguable
+G1843	RESTORE	-	medium	"generally targets highest-risk" is arguable; original is clean
+G1844	KEEP	-	medium	still false: control and investigation run concurrently
+G1845	KEEP	-	high	still false: DiD rests on parallel trends; explanation fits
+G1846	RESTORE	-	high	"usually larger PAR" is arguable
+G1847	RESTORE	-	high	"typically prefer voluntary ... seldom impose mandates" is arguably true
+G1848	RESTORE	-	high	"eliminate largely ... to achieve eradication" is garbled
+G1849	RESTORE	-	high	"can seldom harbor" is garbled
+G1850	KEEP	-	medium	still false: formally freed slaves became citizens; explanation fits
+G1851	RESTORE	-	high	"most practical respect" is garbled and arguably true for early iron
+G1852	KEEP	-	medium	still false: historians reject a common sequence; explanation fits
+G1853	RESTORE	-	high	"was primarily later adapted" is garbled
+G1854	KEEP	-	high	still false: Dark Ages were transformative; explanation fits
+G1855	RESTORE	-	high	"complete break ... replacing them mostly" is contradictory
+G1856	RESTORE	-	high	"most scripts will be deciphered" is arguable; explanation argues against "all"
+G1857	RESTORE	-	high	"can seldom draw" is garbled
+G1858	REWRITE	The Mandate of Heaven made Chinese rulers accountable for virtuous rule, but it offered no way to legitimize overthrowing a ruling dynasty.	medium	original arguably true since change came by revolt; explanation says the Mandate legitimized overthrow
+G1859	KEEP	-	medium	still false: omens gave real-time leverage against reigning rulers
+G1860	RESTORE	-	medium	"first civilization predating most others" is internally inconsistent
+G1861	RESTORE	-	high	"most poleis were democracies" is arguable
+G1862	RESTORE	-	high	"most rational beings" misstates ius naturale
+G1863	RESTORE	-	high	"equal representation of most citizens" is garbled
+G1864	RESTORE	-	medium	"doing very little" is a defensible gloss of wu-wei
+G1865	RESTORE	-	high	"generally ... by definition" is contradictory
+G1866	RESTORE	-	high	softening misquotes the Declaration as "most men are created equal"
+G1867	RESTORE	-	high	"exclusively ... primarily" is contradictory and arguably true
+G1868	RESTORE	-	high	"ultimately impractical" garbles the claim about knowledge being impossible
+G1869	RESTORE	-	high	explanation says Copernicus reduced epicycles significantly, so "most" is arguably true
+G1870	KEEP	-	medium	still false via "produced no significant positive developments"; explanation fits
+G1871	RESTORE	-	high	"is expected to ... can seldom" is garbled
+G1872	KEEP	-	medium	still false: norms were applied unevenly; explanation fits
+G1873	RESTORE	-	medium	"most French subjects possessed equal freedom" is awkward; original is clean
+G1874	RESTORE	-	high	"universal rights for most" is contradictory
+G1875	KEEP	-	high	still false: Locke held rights pre-exist the contract
+G1876	KEEP	-	high	still false: it revived classical antiquity; explanation fits
+G1877	RESTORE	-	high	"can seldom be constructed" is garbled
+G1878	KEEP	-	high	"should" equals "must" here; still false and explanation fits
+G1879	KEEP	-	high	still false: mercantilism saw trade as zero-sum
+G1880	RESTORE	-	medium	"destroyed most forms" is arguable; explanation argues against "all"
+G1881	RESTORE	-	high	"on mainly a handful" is garbled
+G1882	RESTORE	-	medium	Deist Voltaire arguably did think most revealed faiths irrational
+G1883	RESTORE	-	medium	"mostly lost" is arguably true for the Greek corpus
+G1884	RESTORE	-	medium	"excluded from most significant positions" is arguably true
+G1885	RESTORE	-	medium	"most silences carry the same significance" is awkward; original is clean
+G1886	KEEP	-	medium	still false: finding aids guarantee nothing; explanation fits
+G1887	KEEP	-	high	still false: context shapes meaning; explanation fits
+G1888	RESTORE	-	high	"universal laws ... across most contexts" is contradictory
+G1889	RESTORE	-	high	shared meanings held by "most members" is arguably true
+G1890	RESTORE	-	medium	"most researchers equally" is awkward; original is clean
+G1891	RESTORE	-	medium	"reliably converts most" is arguable for printed text
+G1892	RESTORE	-	high	a thesis "most historians" accept is arguably good
+G1893	RESTORE	-	medium	explanation quotes "all interpretations are equally valid"
+G1894	RESTORE	-	medium	"reduces most explanation to class conflict" is arguable
+G1895	RESTORE	-	high	"impractical" garbles the claim that explanation is impossible
+G1896	KEEP	-	medium	still false: fiction's value lies in what it reveals; explanation fits
+G1897	RESTORE	-	high	"can seldom reveal" is garbled
+G1898	RESTORE	-	high	"primarily ... primarily" is garbled
