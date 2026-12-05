@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Transcranial magnetic stimulation (TMS) uses magnetic coils to induce electrical currents in specific cortical regions, temporarily disrupting or facilitating neural activity. Unlike passive imaging, TMS establishes causal relationships: if disrupting region X impairs behavior Y, X is necessary for Y. This allows functional mapping of brain regions and testing predictions from brain imaging studies about which regions are critical for cognition.
 
+## How It's Best Learned
+Walk through a motor threshold session: move the coil over the hand area of motor cortex until a finger twitch is largest, then lower the intensity until about half of the pulses give a measurable MEP. Then plan a study over occipital cortex, where a pulse about 100 ms after a briefly flashed letter can make the letter hard to identify, and add a control site and a sham condition.
+
+## Common Misconceptions
+- The magnetic field itself acts on neurons. (Neurons respond to the electric current that a rapidly changing field induces in tissue. A steady magnetic field, like the one in an MRI scanner, does not trigger neurons this way.)
+- A TMS virtual lesion switches a region off like a real lesion. (A pulse briefly disrupts or adds noise to activity in part of a region. Effects are often modest, such as slower reaction times, rather than a total failure of the task.)
+- The motor threshold sets an equal dose for every brain region. (It is a practical reference. The distance from scalp to cortex and local excitability differ across regions, so the same intensity may stimulate another area more or less strongly.)
+
 ## Questions
 
 ```yaml

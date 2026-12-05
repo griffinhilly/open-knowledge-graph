@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The posterior parietal cortex, particularly intraparietal sulcus (IPS), encodes the location of attended objects and integrates sensory information with motor plans for attention shifts. Right-hemisphere parietal damage produces contralateral spatial neglect—patients fail to orient toward or report stimuli in the contralesional field—demonstrating parietal cortex's role in directing spatial attention and awareness. Parietal neurons show multiplicative gain modulation encoding attention state.
 
+## How It's Best Learned
+Try the bedside tests on paper. Draw lines of several lengths and a sheet of scattered short marks, then predict where a neglect patient would bisect each line and which marks they would cross out. Then work the gain example: responses of 10, 20, and 40 spikes become 20, 40, and 80 under ×2 gain but 20, 30, and 50 under +10, so compare the ratios in each case.
+
+## Common Misconceptions
+- To attend to a location, you have to look at it. (Attention can shift covertly, without eye movements, and IPS activity rises for the covertly attended location.)
+- Neglect affects only the left half of the visual field. (It can affect the left side of each object wherever it lies, the left side of the patient's own body, and even the left side of a scene imagined from memory. It is a disorder of spatial representation.)
+- Information on the neglected side is lost completely. (Neglected stimuli can still be processed without awareness. One patient judged two drawings of a house to be identical, though one had flames on its left side, yet preferred to live in the house without flames.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ The posterior parietal cortex, particularly intraparietal sulcus (IPS), encodes 
 
 - question: "Explain why hemispatial neglect is not simply blindness in the contralesional visual field. What is the actual nature of the deficit, and what clinical evidence demonstrates the distinction?"
   type: short-answer
-  answer: "Hemispatial neglect is a failure of spatial representation and attentional orienting, not a sensory deficit. Primary visual pathways (retina → LGN → V1) may be entirely intact. Under forced-choice conditions, neglect patients can detect that something appeared on their neglected side — the information reaches early visual cortex. What fails is the parietal-driven attentional process that would orient awareness toward that location. Clinical evidence: neglect patients copy only the right half of drawings even when instructed to copy the whole figure; they cross out marks only on the right side of a page with uniformly distributed marks; they can sometimes describe neglected objects under strong prompting. A truly blind patient would show none of these directional asymmetries — they simply would not see on either side."
+  answer: "Hemispatial neglect is a failure of spatial representation and attentional orienting, not a sensory deficit. Primary visual pathways (retina → LGN → V1) may be entirely intact. Under forced-choice conditions, neglect patients can detect that something appeared on their neglected side — the information reaches early visual cortex. What fails is the parietal-driven attentional process that would orient awareness toward that location. Clinical evidence: neglect patients copy only the right half of drawings even when instructed to copy the whole figure; they cross out marks only on the right side of a page with uniformly distributed marks; they can sometimes describe neglected objects under strong prompting. A patient with hemianopia (blindness in one half of the visual field) behaves differently: they are usually aware of the loss, move their eyes to compensate, and tend to bisect lines toward the blind side, the opposite of the neglect pattern."
   explanation: "The distinction between not seeing (blindness) and not attending (neglect) is fundamental to understanding parietal function. Neglect reveals that conscious perception requires not just sensory input but an active attentional mechanism that selects spatial locations for awareness — and that mechanism is mediated by the parietal cortex."
 ```
 

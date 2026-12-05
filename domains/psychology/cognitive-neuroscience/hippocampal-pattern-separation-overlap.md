@@ -24,10 +24,15 @@ status: validated
 # Hippocampal Pattern Separation and Orthogonalization
 
 ## Core Idea
-The hippocampus, particularly CA3, performs pattern separation—converting overlapping input patterns into sparse, orthogonal representations. This transformation minimizes interference between similar experiences and creates distinct episodic memories. CA3's recurrent connectivity and rapid plasticity enable this function, allowing individual episodes to be stored as separate memory traces despite sharing common features.
+The hippocampus, particularly the dentate gyrus and its projection to CA3, performs pattern separation—converting overlapping input patterns into sparse, orthogonal representations. This transformation minimizes interference between similar experiences and creates distinct episodic memories. Sparse firing in the dentate gyrus and rapid plasticity enable this function, allowing individual episodes to be stored as separate memory traces despite sharing common features, while CA3's recurrent connections support the complementary process of pattern completion.
 
 ## How It's Best Learned
 Study computational models of hippocampal pattern separation alongside electrophysiological recordings showing sparse, decorrelated CA3 place cell firing. Examine behavioral evidence for pattern separation in humans and rodents, including interference and generalization paradigms.
+
+## Common Misconceptions
+- Pattern separation is the behavioral ability to tell two similar things apart. (In neuroscience the term names a computation: turning overlapping input patterns into less overlapping stored patterns. Tests that ask people to tell studied items from similar lures measure it indirectly, and performance on them can depend on other processes too.)
+- More pattern separation always makes memory better. (Too much separation would block pattern completion, so a partial cue could not bring back a stored episode and related experiences could not support generalization. The circuit has to balance the two.)
+- Pattern separation happens later, during sleep, after a memory is stored. (It acts at encoding, as incoming activity is recoded into a sparse, distinct pattern before storage. Sleep-related processes work on memories that are already stored.)
 
 ## Questions
 
@@ -65,6 +70,7 @@ Study computational models of hippocampal pattern separation alongside electroph
 - question: "Why is sparseness of neural coding essential to pattern separation, and what would happen to episodic memory if each experience activated a large fraction of hippocampal neurons?"
   type: short-answer
   answer: "Sparseness ensures that the neural populations representing different memories are nearly non-overlapping by chance. If memory A activates 2% of dentate neurons and memory B activates a different 2%, the probability of significant overlap is extremely low — the representations are geometrically orthogonal. If instead each memory activated 50% of neurons, any two memories would share ~25% of their active population, meaning retrieval of one would constantly co-activate parts of the other, producing widespread interference, confabulation between distinct episodes, and inability to distinguish similar events. The dentate gyrus maintains this sparseness through strong feed-forward inhibition, ensuring only the most contextually appropriate neurons fire. Without sparseness, the hippocampus would lose its capacity to store distinct episodic memories — similar experiences would blur into a single averaged representation rather than separating into individually retrievable traces."
+  explanation: "The answer rests on chance overlap. If each memory activates a random fraction p of neurons, two memories are expected to share about p × p of the population: 0.02 × 0.02 = 0.0004 for a sparse code, versus 0.5 × 0.5 = 0.25 for a dense one. Seen from one memory's active set, about 2% of its neurons also belong to the other memory under sparse coding, versus about half under dense coding. Less shared activity means a cue for one episode reactivates less of the other, so similar episodes stay separately retrievable."
 ```
 
 ## Explainer

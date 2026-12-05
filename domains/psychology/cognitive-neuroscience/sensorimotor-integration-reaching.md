@@ -19,7 +19,15 @@ status: validated
 # Sensorimotor Integration and Reaching
 
 ## Core Idea
-Reaching for an object requires transforming visual information about object location into motor commands. Posterior parietal cortex converts retinocentric (eye-centered) visual coordinates into body-centered coordinates, while premotor cortex further transforms these into muscle commands. Neural populations maintain multiple coordinate frames simultaneously, implementing coordinate transformations flexibly. Motor learning involves calibration of these sensorimotor transformations, explaining why reaching accuracy improves with practice and how reaching can be re-learned after brain damage.
+Reaching for an object requires transforming visual information about object location into motor commands. Posterior parietal cortex converts retinocentric (eye-centered) visual coordinates into body-centered coordinates, while premotor cortex further transforms these into movement plans that primary motor cortex turns into muscle commands. Neural populations maintain multiple coordinate frames simultaneously, implementing coordinate transformations flexibly. Motor learning involves calibration of these sensorimotor transformations, explaining why reaching accuracy improves with practice and how reaching can be re-learned after brain damage.
+
+## How It's Best Learned
+Work a coordinate problem on paper. A target sits 10° right of where the eyes point, and the eyes point 20° left of the head's midline, so with the head facing forward the target is 10° left of the trunk's midline. Now keep the same retinal position and eye angle but turn the head 30° right: the same retinal image now means a target 20° right of the trunk.
+
+## Common Misconceptions
+- An object's position on the retina tells you where it is relative to your body. (The same retinal position matches different body-centered locations depending on where the eyes and head point. That is why parietal cortex combines retinal signals with eye- and head-position signals.)
+- Optic ataxia is a problem with seeing or with moving the arm. (Patients can see and name the object and can move the arm normally. The deficit is in using vision to guide the reach, and it is often worst for targets away from where they are looking.)
+- A reach works by watching the hand and steering it onto the target the whole way. (A fast reach is largely planned before the hand moves, from the target's location and the felt position of the arm. Vision then supports quick corrections, and people can reach toward a briefly flashed target in the dark, though less precisely.)
 
 ## Questions
 
@@ -38,7 +46,7 @@ Reaching for an object requires transforming visual information about object loc
   type: multiple-choice
   options:
     - "Reaches will be immediately accurate again, because the original motor program is restored"
-    - "Reaches will overshoot to the left, because the internal sensorimotor transformation was recalibrated and now applies a 15-degree correction to normal vision"
+    - "Reaches will overshoot to the left, because the internal sensorimotor transformation was recalibrated and now applies a leftward correction to normal vision"
     - "Reaches will still go to the right, because the arm muscles were trained to move rightward"
     - "Reaches will be random, because removing the goggles confuses the visual system"
   answer: 1
@@ -70,4 +78,4 @@ The second transformation runs from PPC to **premotor cortex**. The body-centere
 
 A crucial insight is that the brain maintains **multiple coordinate frames simultaneously** rather than converting sequentially through a single chain. Neural population recordings show that PPC neurons carry mixed selectivity — they encode information about gaze direction, limb position, and target location in a distributed, overlapping code. This redundancy makes the system flexible: reaching from a different starting arm position, or with the gaze directed elsewhere, doesn't require a completely new computation — the existing population activity can be recombined to produce the correct output.
 
-**Motor learning in reaching** is best understood as **calibration** of the internal model that implements these coordinate transformations. The classic demonstration is the **prism adaptation** paradigm: when you wear goggles that shift the visual field 15 degrees to the right, your initial reaches miss to the right. With practice, reaches become accurate again — but if you remove the goggles, you now reach 15 degrees to the left (the **aftereffect**). The aftereffect shows that the internal transformation itself was updated, not just muscle outputs: the new "correct" transformation overshoots when applied to the undistorted visual world. This same recalibration mechanism underlies how stroke patients regain reaching accuracy through rehabilitation — the brain relearns the correct sensorimotor mapping to compensate for the changed neural circuitry.
+**Motor learning in reaching** is best understood as **calibration** of the internal model that implements these coordinate transformations. The classic demonstration is the **prism adaptation** paradigm: when you wear goggles that shift the visual field 15 degrees to the right, your initial reaches miss to the right. With practice, reaches become accurate again — but if you remove the goggles, you now reach to the left of the target (the **aftereffect**), usually by less than the full 15 degrees. The aftereffect shows that the internal transformation itself was updated, not just muscle outputs: the new "correct" transformation overshoots when applied to the undistorted visual world. This same recalibration mechanism underlies how stroke patients regain reaching accuracy through rehabilitation — the brain relearns the correct sensorimotor mapping to compensate for the changed neural circuitry.

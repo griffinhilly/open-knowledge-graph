@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Medial superior temporal area (MST), receiving input from MT, processes global optic flow patterns that signal self-motion during navigation. MST neurons integrate local motion signals to extract heading direction and self-motion parameters. This computation enables perception of heading and guides smooth pursuit eye movements and heading-directed behavior during self-motion.
 
+## How It's Best Learned
+Draw optic flow fields by hand: arrows radiating out from the heading point for walking forward, arrows converging for walking backward, and arrows circling the center for rotation about the line of sight. Then add the same small leftward arrow to every vector in the forward-walk field, as an eye rotation would, and find the new point where the arrows vanish. It no longer sits at the heading point.
+
+## Common Misconceptions
+- The focus of expansion on the retina always marks where you are heading. (This holds for straight-line travel with steady gaze. When the eyes rotate, for example while tracking an object during a walk, the retinal flow mixes translation and rotation and the expansion point shifts. The brain uses eye-movement signals and the structure of the flow to recover heading.)
+- MST builds a map of where you are, like hippocampal place cells. (MST signals moment-to-moment self-motion, such as heading direction. Location in a remembered environment is coded by place and grid cells in the hippocampal-entorhinal system.)
+- You can feel yourself moving only when your body actually moves. (A large moving visual scene alone can produce vection, the illusion of self-motion, as when a train next to yours pulls away and your own train seems to move.)
+
 ## Questions
 
 ```yaml

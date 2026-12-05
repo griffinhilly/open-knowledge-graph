@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Theory of mind—attributing mental states to others—depends on medial prefrontal cortex, temporoparietal junction, and superior temporal sulcus. These regions represent others' beliefs, desires, and intentions. Activity increases when reasoning about mental states versus physical properties, and damage produces theory of mind deficits. This mentalizing network allows predicting behavior based on mental state models, essential for cooperation, competition, and social understanding.
 
+## How It's Best Learned
+Act out the Sally-Anne task with two containers and a marble, then write three columns: where the marble is, where Sally thinks it is, and what you know. Next, compare paired sentences such as "John moved the ball" and "John believed the ball was moved," and mark which ones require attributing a mental state. Finally, build a second-order version: what Anne thinks Sally thinks.
+
+## Common Misconceptions
+- Children switch on theory of mind at age 4. (False-belief performance improves gradually, and later skills, such as reasoning about what one person thinks another thinks or understanding sarcasm, keep developing through middle childhood.)
+- Autistic people lack theory of mind. (Many autistic people pass explicit false-belief tasks. Differences tend to appear in fast, spontaneous mentalizing during everyday interaction, which can make social interaction more effortful.)
+- Mentalizing is the same as reading facial expressions. (Faces, gaze, and voice feed into mentalizing, but beliefs can be inferred from words alone, as in story-based false-belief tasks with no faces at all.)
+
 ## Questions
 
 ```yaml
@@ -32,7 +40,7 @@ Theory of mind—attributing mental states to others—depends on medial prefron
     - "The hippocampus only, because episodic memory is needed to understand past beliefs"
     - "No additional regions — belief and action descriptions activate the same networks"
   answer: 1
-  explanation: "The mentalizing network (mPFC, TPJ) activates specifically for mental state content, not for social or action content generally. A physical action description activates action-processing regions; adding mental state content ('believed') additionally recruits mPFC and TPJ. This double dissociation — physical vs. mental state reasoning — is one of the key neuroimaging findings that defined the mentalizing network as a distinct system."
+  explanation: "The mentalizing network (mPFC, TPJ) activates specifically for mental state content, not for social or action content generally. A physical action description activates action-processing regions; adding mental state content ('believed') additionally recruits mPFC and TPJ. This contrast — physical vs. mental state reasoning — is one of the key neuroimaging findings that defined the mentalizing network as a distinct system."
 
 - question: "A patient with TPJ damage is asked to judge what a character in a story knows. The patient consistently reports what *they themselves* know, not what the character could know. What does this illustrate?"
   type: multiple-choice
@@ -47,7 +55,7 @@ Theory of mind—attributing mental states to others—depends on medial prefron
 - question: "The mentalizing network activates broadly for any social content, including watching other people perform physical actions."
   type: true-false
   answer: false
-  explanation: "This is the key misconception. The mentalizing network activates specifically for mental state content — beliefs, desires, intentions — not for social content generally. Watching someone perform a physical action activates action-observation networks (including mirror neuron areas), but does not additionally recruit mPFC and TPJ unless a mental state is being attributed. The double dissociation between physical and mental state descriptions is one of the foundational findings in this area."
+  explanation: "This is the key misconception. The mentalizing network activates specifically for mental state content — beliefs, desires, intentions — not for social content generally. Watching someone perform a physical action activates action-observation networks (including mirror neuron areas), but does not additionally recruit mPFC and TPJ unless a mental state is being attributed. The contrast between physical and mental state descriptions is one of the foundational findings in this area."
 
 - question: "The mentalizing network can be recruited when thinking about fictional characters or abstract entities like corporations, not only when reasoning about real individual people."
   type: true-false
@@ -66,7 +74,7 @@ From your study of theory of mind development, you know the behavioral story: by
 
 The core **mentalizing network** comprises three regions. The **medial prefrontal cortex (mPFC)**, particularly its anterior portions, represents self-referential information and the beliefs and intentions of others — it is active whenever you are thinking about a mental state, whether your own or someone else's. The **temporoparietal junction (TPJ)**, at the meeting point of the temporal and parietal lobes, is the most reliably activated region in false-belief tasks and appears specifically tuned to representing that another agent holds a belief that differs from one's own or from reality. The **superior temporal sulcus (STS)** processes biological motion and gaze direction — it extracts social signals from the visual environment that feed into higher-level mental state attribution. Together, these regions form a circuit that takes perceptual input (someone's face, gaze, movement) and generates a model of what that person knows, wants, and intends.
 
-A key insight from neuroimaging is that this network activates for mental state content specifically, not for social content generally. Seeing a physical description of an action ("John moved the ball") activates action-processing regions; seeing a mental state description ("John believed the ball was there") activates mPFC and TPJ additionally. This double dissociation — physical vs. mental state reasoning — mirrors the developmental dissociation between understanding physics and understanding minds. The mentalizing network is also recruited for thinking about *oneself in the past or future*, *fictional characters*, and even *abstract intentional agents* like corporations or countries — any context requiring the attribution of beliefs, desires, or intentions to an entity.
+A key insight from neuroimaging is that this network activates for mental state content specifically, not for social content generally. Seeing a physical description of an action ("John moved the ball") activates action-processing regions; seeing a mental state description ("John believed the ball was there") activates mPFC and TPJ additionally. This contrast — physical vs. mental state reasoning — mirrors the developmental dissociation between understanding physics and understanding minds. The mentalizing network is also recruited for thinking about *oneself in the past or future*, *fictional characters*, and even *abstract intentional agents* like corporations or countries — any context requiring the attribution of beliefs, desires, or intentions to an entity.
 
 Damage or disruption to this network is instructive. Lesions to TPJ impair the ability to track another's belief when it conflicts with one's own — patients show an "egocentric bias," defaulting to their own perspective instead of modeling the other person's. The autism spectrum provides another case study: while not a simple deficit in this network, autistic individuals show altered patterns of mentalizing network activation and a greater reliance on explicit, deliberate reasoning about mental states rather than the fast, automatic mentalizing typical of neurotypical cognition. This helps explain why social interaction can be more effortful and less intuitive — the automatic simulation of others' minds runs less smoothly, requiring compensatory conscious inference.
 

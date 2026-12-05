@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Spatial attention enhances neural responses at attended locations through top-down modulation. Frontal eye fields send attention-directing signals that amplify sensory processing in posterior visual areas, sharpening receptive fields and suppressing unattended information. Parietal cortex transforms attention-related spatial signals into sensorimotor coordinates. Temporal attention similarly enhances processing of expected stimulus onset times, revealing that attention operates across multiple dimensions.
 
+## How It's Best Learned
+Match each claim to an experiment. For baseline shifts, use an fMRI design in which a cue says "attend left" and nothing appears for several seconds. For FEF as a source, use a monkey study in which stimulation of FEF too weak to move the eyes boosts V4 responses at the matching location. For temporal attention, use a rhythmic stream of flashes with targets on or off the beat.
+
+## Common Misconceptions
+- Attention changes only what we report, not what we see. (In some studies, attention changed appearance itself: an attended pattern looked higher in contrast than an identical unattended one.)
+- Attention effects appear only in high-level visual areas. (Effects are found as early as V1, though they are usually larger in later areas such as V4.)
+- Attention is only a spotlight on a location. (Attention can also select a feature, such as all red items, or a whole object. Feature-based attention boosts neurons tuned to the attended feature even at unattended locations.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Spatial attention enhances neural responses at attended locations through top-do
 - question: "Unattended visual locations are merely processed with lower priority than attended ones — the brain allocates fewer resources to them but does not actively suppress them."
   type: true-false
   answer: false
-  explanation: "The Explainer explicitly states that unattended locations are not merely deemphasized — they are actively suppressed, particularly when they contain distractors. This active suppression is distinct from simply allocating fewer resources. At attended locations, receptive fields effectively shrink and sharpen; at unattended locations (especially those with competing stimuli), neural responses are actively driven down. This active suppression is part of what makes spatial attention effective at filtering distractors rather than merely amplifying targets."
+  explanation: "Unattended locations are not merely deemphasized — they are actively suppressed, particularly when they contain distractors. This active suppression is distinct from simply allocating fewer resources. At attended locations, receptive fields effectively shrink and sharpen; at unattended locations (especially those with competing stimuli), neural responses are actively driven down. This active suppression is part of what makes spatial attention effective at filtering distractors rather than merely amplifying targets."
 
 - question: "Explain how temporal attention and spatial attention reveal the same underlying principle about how the brain handles sensory input."
   type: short-answer

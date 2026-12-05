@@ -21,7 +21,15 @@ status: validated
 # Systems Consolidation and Offline Memory Processing
 
 ## Core Idea
-Systems consolidation gradually transfers episodic memories from hippocampus to cortex, making them independent of the hippocampus and resistant to interference. During sleep and quiet rest, hippocampal replay of recent experiences reactivates cortical patterns, strengthening relevant cortical synapses through repeated reactivation. This process transforms recent, detailed memories into stable, schema-based knowledge over hours to weeks.
+Systems consolidation gradually transfers episodic memories from hippocampus to cortex, making them independent of the hippocampus and resistant to interference. During sleep and quiet rest, hippocampal replay of recent experiences reactivates cortical patterns, strengthening relevant cortical synapses through repeated reactivation. This process transforms recent, detailed memories into stable, schema-based knowledge over days to years: weeks in rodents, and up to years in humans, judging by temporal gradients in amnesia.
+
+## How It's Best Learned
+Follow a rodent replay experiment step by step. Record place cells A, B, C, and D firing in order as a rat runs a track, then look for the same order compressed into a single ripple during later sleep: if the run took 2 seconds and the replay took 100 ms, replay ran 20 times faster. Then design the disruption test, with a control group stimulated at random times outside ripples.
+
+## Common Misconceptions
+- Offline memory processing happens only during sleep. (Replay also occurs during quiet waking rest, and in some studies a few minutes of quiet rest after learning improved later recall compared with doing another task.)
+- Replay is an exact, real-time rerun of the experience. (Replay is compressed in time and often fragmentary. Sequences can run in reverse order or link paths the animal never took.)
+- Every recent memory gets the same consolidation. (Consolidation seems to favor some memories over others. In several studies, sleep helped material that people expected to be tested on, or that was linked to reward, more than other material.)
 
 ## Questions
 

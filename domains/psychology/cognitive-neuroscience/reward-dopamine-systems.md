@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Dopamine neurons in ventral tegmental area signal reward prediction errors—the discrepancy between expected and actual reward—that update value estimates. These error signals train downstream regions (striatum, prefrontal cortex) to predict and pursue rewarding outcomes. Dopamine's role extends beyond reward to motivation, attention, and learning, explaining dopamine dysfunction in addiction (sensitized reward system), depression (reduced motivation), and schizophrenia (aberrant predictions).
 
+## How It's Best Learned
+Compute prediction errors by hand with the rule V ← V + α(r − V). Start with V = 0, a reward r = 1 on each trial, and α = 0.5: the errors are 1, 0.5, and 0.25 as V climbs to 0.875. Then omit the reward and get an error of −0.875. Compare these numbers with recorded dopamine bursts and dips, and note that the burst's shift to the cue needs a temporal-difference version of the rule.
+
+## Common Misconceptions
+- Dopamine is the brain's pleasure chemical. (Evidence suggests dopamine is tied more to learning and to wanting rewards than to enjoying them. Rats with their dopamine depleted still show normal "liking" facial reactions to sweet tastes, though they stop seeking out food.)
+- A dip in dopamine firing means the outcome was bad. (It means the outcome was worse than expected. Getting a small reward when a large one was predicted can also produce a dip.)
+- All dopamine neurons send the same reward signal. (Dopamine neurons differ. Some also respond to salient or aversive events, and neurons in the VTA and substantia nigra project to different targets, such as the ventral and dorsal striatum.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ Dopamine neurons in ventral tegmental area signal reward prediction errors—the
 - question: "In addiction, drugs of abuse can sensitize the dopamine prediction error system to assign enormous value to drug-related cues, even as natural rewards like food and social connection lose their ability to activate the system effectively."
   type: true-false
   answer: true
-  explanation: "Drugs of abuse produce dopamine surges far larger than natural rewards — often 5–10× the normal signal. This massive 'prediction error' trains the system to assign enormous value to drug-related cues (paraphernalia, environments, people associated with drug use). Meanwhile, the system's baseline recalibrates such that natural rewards, which produce much smaller dopamine signals, appear to generate insufficient prediction errors to sustain motivation — the neural substrate of anhedonia and the compulsive focus on drug-seeking over natural pleasures."
+  explanation: "Many drugs of abuse produce dopamine surges larger than those from natural rewards, by an amount that varies widely across drugs. On prediction-error accounts, this drug-driven 'prediction error' trains the system to assign enormous value to drug-related cues (paraphernalia, environments, people associated with drug use). Meanwhile, the system's baseline recalibrates such that natural rewards, which produce much smaller dopamine signals, appear to generate insufficient prediction errors to sustain motivation — the neural substrate of anhedonia and the compulsive focus on drug-seeking over natural pleasures."
 
 - question: "Why does dopamine fire at a conditioned stimulus rather than at the reward itself after learning is complete, and what would happen to dopamine activity if the expected reward were suddenly and permanently omitted?"
   type: short-answer

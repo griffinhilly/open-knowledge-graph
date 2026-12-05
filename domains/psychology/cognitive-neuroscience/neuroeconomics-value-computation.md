@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 The brain computes subjective values—the desirability of options adjusted for personal preferences and probability—in ventromedial prefrontal cortex. This common currency representation allows comparing options across domains. Decision-making integrates value signals with temporal discounting (striatum), risk evaluation (insula), and goal representation (lateral prefrontal cortex). Neural value signals predict economic choices, while value computation failures in addiction and psychiatric illness explain maladaptive decisions.
 
+## How It's Best Learned
+Use a concrete choice task: participants first state how much they would pay for each of several snacks, then choose between pairs while scanned. Work out how the bids give each item a subjective value, and predict that vmPFC activity should rise with the value of the chosen item. Then delay one option and compute its discounted value with V = A/(1 + kD): with A = $20, k = 0.1 per day, and D = 10 days, V = $10.
+
+## Common Misconceptions
+- The region whose activity tracks value is where the decision is made. (vmPFC value signals are one stage. Comparing options and selecting an action also involve lateral prefrontal, parietal, and striatal regions, and a correlation with value does not show that a region does the choosing.)
+- Value signals in the brain can read out a person's choices exactly. (They predict choices better than chance across many trials, but the prediction is noisy and varies from person to person.)
+- Neuroeconomics shows that the brain implements expected utility theory. (Neural value signals also reflect departures from that theory, such as loss aversion and framing effects. The field studies whatever computations produce real choices, rational or not.)
+
 ## Questions
 
 ```yaml

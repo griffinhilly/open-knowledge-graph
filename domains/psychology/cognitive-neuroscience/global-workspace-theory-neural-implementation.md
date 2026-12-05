@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Global workspace theory proposes that conscious contents correspond to information represented in a 'workspace' of broadly distributed prefrontal and parietal neurons that broadcast information globally across the brain. This contrasts with unconscious information confined to specialized modules. The theory explains consciousness's limited capacity, flexible availability, and association with widespread cortical activation.
 
+## How It's Best Learned
+Work through a masking or attentional blink experiment as GWT reads it. Plot two event-related potentials for the same stimulus, one for trials reported as seen and one for unseen trials, and mark the early sensory components they share and the late (>300 ms) widespread activity that the seen trials add. Then sketch modular processors around a frontoparietal broadcast network and trace which ones gain access after ignition.
+
+## Common Misconceptions
+- The global workspace is one spot in the brain where conscious contents are displayed. (GWT places the workspace in a distributed set of neurons with long-range connections, mostly in prefrontal and parietal cortex, that broadcast information to many other regions. No single site acts as a screen.)
+- On GWT, strong activity in visual cortex is enough for a stimulus to be seen. (Early sensory activity also occurs for masked stimuli that people report not seeing. GWT holds that a stimulus becomes conscious when it triggers late, sustained ignition that spreads across frontoparietal networks.)
+- The ignition findings have settled how consciousness arises in the brain. (Rival theories read the same data differently. Recurrent processing theory, for example, proposes that local feedback within sensory cortex can support experience, and some researchers argue that late frontal activity partly reflects reporting the stimulus.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The ventromedial prefrontal cortex (vmPFC) and dorsolateral prefrontal cortex regulate amygdala responses to threat and emotional information through top-down inhibition and reappraisal. Successful emotion regulation involves vmPFC-amygdala connectivity, with stronger connectivity predicting better regulatory capacity. This circuit supports both automatic habituation and deliberate reappraisal strategies for emotion modification.
 
+## How It's Best Learned
+Compare two lab designs side by side. In fear extinction, a tone once paired with a mild shock now plays alone many times; in reappraisal, people view negative pictures while told either to look or to reinterpret them. For each, list the instruction, the prefrontal region expected to engage, and the expected amygdala change. Then predict what happens when the extinguished tone plays the next day in a new room.
+
+## Common Misconceptions
+- The dlPFC reaches down and directly shuts off the amygdala. (The dlPFC has few direct connections to the amygdala. Its effect during reappraisal is thought to run through other regions, such as ventrolateral and ventromedial prefrontal cortex, and through changes in how the situation is interpreted.)
+- Extinction erases the original fear memory. (Extinction creates a new memory that competes with the old one. Fear can return with the passage of time, in a new context, or after the shock is given again on its own; these are called spontaneous recovery, renewal, and reinstatement.)
+- Regulating an emotion means hiding it. (Suppressing facial expression is a different strategy from reappraisal. In many studies, suppression reduces visible expression but does less to reduce felt emotion, and it can raise physiological arousal.)
+
 ## Questions
 
 ```yaml
@@ -72,5 +80,5 @@ The **ventromedial prefrontal cortex (vmPFC)** exerts top-down inhibitory contro
 
 The **dorsolateral prefrontal cortex (dlPFC)** plays a different but complementary role through **cognitive reappraisal** — the deliberate strategy of reinterpreting the meaning of a situation to change its emotional impact. When you reframe a stressful job interview as an interesting challenge rather than a threat, dlPFC-mediated working memory and executive processing modulate the semantic content fed into the emotional appraisal system, altering what the amygdala "sees" as threat. Neuroimaging studies consistently show that successful reappraisal is associated with increased dlPFC activation and decreased amygdala activation. The two regulatory pathways — vmPFC inhibition and dlPFC reappraisal — can be thought of as automatic and deliberate regulation respectively, with both converging on reducing amygdala output.
 
-The clinical implications are direct. In depression, anxiety disorders, and PTSD, this circuit shows characteristic dysfunction: reduced vmPFC-amygdala connectivity, amygdala hyperresponsivity, and impaired reappraisal. Treatments that work appear to restore circuit function — CBT increases vmPFC activity, antidepressants can normalize amygdala response thresholds, and mindfulness training strengthens the anterior cingulate cortex's regulatory influence. Understanding this circuit transforms emotion regulation from a vague concept ("control your feelings") into a tractable neuroscientific problem with measurable mechanisms and specific intervention targets.
+The clinical implications are direct. In depression, anxiety disorders, and PTSD, this circuit shows characteristic dysfunction: reduced vmPFC-amygdala connectivity, amygdala hyperresponsivity, and impaired reappraisal. Treatments that work appear to restore circuit function — studies have reported that CBT can increase prefrontal activity, that antidepressants can normalize amygdala responses, and that mindfulness training can strengthen the anterior cingulate cortex's regulatory influence, though these findings vary across studies. Understanding this circuit transforms emotion regulation from a vague concept ("control your feelings") into a tractable neuroscientific problem with measurable mechanisms and specific intervention targets.
 
