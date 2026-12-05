@@ -778,6 +778,24 @@ function shuffle(arr) {
   return arr;
 }
 
+// Option letters cited in question text: "Option B", "options A and C", "choices B, C or D", "answer (C)",
+// and a bare "(D)" after a word. Remapped after a shuffle; perm[old index] = new index.
+const OPTION_REF = /\b(Options?|options?|Choices?|choices?|Answers?|answers?)((?:\s*(?:,|and|or|nor|&|\/)?\s*\(?[A-F]\b\)?)+)/g;
+const PAREN_REF = /(^|[\s"'])\(([A-F])\)(?=[\s.,;:!?)]|$)/g;
+const PINNED_OPTION = /\b(all|none|both|neither) of the above\b/i;
+// One pass over both forms, so "answer (A)" is remapped once, not twice.
+const ANY_REF = new RegExp(OPTION_REF.source + '|' + PAREN_REF.source, 'g');
+// A bare "(B)" is only trusted as an option when the question never uses capital letters as names
+// (musical notes "the third (B)", sets "domain (A)", alleles, A/S/O roles); otherwise it is left alone.
+// The test runs on stem, options and explanation with the option references themselves removed.
+const LETTER_NAME = /\b(?![AI]\b)[A-Z]\b/;
+function remapOptionLetters(s, perm, n, parens) {
+  const L = 'ABCDEF';
+  const m = c => { const i = L.indexOf(c); return (i >= 0 && i < n) ? L[perm[i]] : c; };
+  return s.replace(ANY_REF, (all, word, list, pre, c) =>
+    word ? word + list.replace(/[A-F]/g, m) : parens ? pre + '(' + m(c) + ')' : all);
+}
+
 // ============================================================
 // Build 24-question stratified seed queue
 // ============================================================
@@ -1298,11 +1316,28 @@ function renderQuestionCard(q, onAnswer) {
   // position bias (~64% correct at position B, 95% at B/C combined).
   // Shuffle in-place on first render so no position is gameable;
   // cache via _shuffled so re-renders of the same question don't reshuffle.
+  // About a fifth of explanations cite options by letter ("Option B is wrong", "(C)"),
+  // so letters in the stem, options and explanation are remapped to the shuffled order,
+  // and "all/none of the above" options keep their place.
   if (q.type === 'multiple-choice' && Array.isArray(q.options) && !q._shuffled) {
-    const pairs = q.options.map((opt, i) => ({opt, wasCorrect: i === q.answer}));
-    shuffle(pairs);
-    q.options = pairs.map(p => p.opt);
-    q.answer = pairs.findIndex(p => p.wasCorrect);
+    const n = q.options.length;
+    const free = [];
+    for (let i = 0; i < n; i++) if (!PINNED_OPTION.test(String(q.options[i]))) free.push(i);
+    const dest = shuffle(free.slice());
+    const perm = [];                       // perm[old index] = new index
+    for (let i = 0; i < n; i++) perm[i] = i;
+    free.forEach((oldI, k) => { perm[oldI] = dest[k]; });
+    // A stem that names its own "Option A" / "(A)" alternatives uses letters as names, not positions.
+    // (search, not test: these regexes are global, and test would carry lastIndex between questions)
+    const stem = String(q.question || '');
+    const parens = !LETTER_NAME.test([stem, ...q.options, q.explanation || ''].map(s => String(s).replace(ANY_REF, ' ')).join(' '));
+    const relabel = stem.search(OPTION_REF) >= 0 || stem.search(PAREN_REF) >= 0
+      ? (s => s) : (s => remapOptionLetters(s, perm, n, parens));
+    const opts = new Array(n);
+    for (let i = 0; i < n; i++) opts[perm[i]] = relabel(String(q.options[i]));
+    q.options = opts;
+    if (Number.isInteger(q.answer) && q.answer >= 0 && q.answer < n) q.answer = perm[q.answer];
+    if (q.explanation) q.explanation = relabel(String(q.explanation));
     q._shuffled = true;
   }
   const answerHandler = onAnswer;
