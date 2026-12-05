@@ -57,7 +57,7 @@ Make a table of R = (r − 1)/(r + 1) and the reflected power fraction R² for i
   answer: true
   explanation: "When Z₂ < Z₁, the reflection coefficient R = (Z₂ − Z₁)/(Z₂ + Z₁) is negative. A negative R means the reflected wave is inverted in phase relative to the incident wave. Here R describes the force (or pressure) wave. For a string's displacement the sign is reversed: at a fixed wall (Z₂ → ∞, R = +1) the displacement reflects inverted, and at a free end (Z₂ = 0, R = −1) it reflects upright."
 
-- question: "Perfect impedance matching (Z₁ = Z₂) is very difficult to achieve in practice, so reflection can mainly be minimized but rarely eliminated."
+- question: "Perfect impedance matching (Z₁ = Z₂) is impossible to achieve in practice, so reflection can only be minimized but never eliminated."
   type: true-false
   answer: false
   explanation: "Impedance matching can be exact. Two cable sections with identical characteristic impedance have zero reflection at their junction. Optical coatings and electrical matching networks can also achieve near-zero reflection. The formula R = (Z₂ − Z₁)/(Z₂ + Z₁) shows R = 0 exactly when Z₁ = Z₂, which is an achievable condition."

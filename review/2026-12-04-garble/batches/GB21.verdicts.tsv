@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2921	KEEP	-	high	still false: non-chord tones are deliberate decoration; explanation fits 'usually'
+G2922	KEEP	-	medium	parallel consequent reuses opening material, so 'largely new' is still false
+G2923	KEEP	-	medium	cadence hierarchy makes it false; 'purely melodic, not harmonic' clause carries the error
+G2924	RESTORE	-	high	'most should be four bars' arguable given four-bar norm; explanation targets a rule
+G2925	RESTORE	-	high	garbled 'can seldom use'
+G2926	RESTORE	-	medium	'typically the same' arguable for simple songs; explanation contrasts the two concepts
+G2927	RESTORE	-	high	garbled 'most seven scale degrees'
+G2928	KEEP	-	high	still false: every adjacent key pair is a semitone; explanation fits
+G2929	RESTORE	-	high	'is expected to' arguable since literal da capo returns are common; explanation targets a requirement
+G2930	KEEP	-	high	still false: suspensions fall on strong beats; explanation fits
+G2931	RESTORE	-	high	garbled grammar and now true: six of seven diatonic triads are major or minor
+G2932	RESTORE	-	high	'nearly every voice moves' half-true; explanation targets requiring every voice to move
+G2933	RESTORE	-	high	garbled 'most voice ... most chord change'
+G2934	RESTORE	-	high	'forbidden in most Western contexts' arguable; explanation says the rule is tradition-specific
+G2935	RESTORE	-	high	softened claim true: explanation itself says most white-key pairs are whole steps
+G2936	KEEP	-	medium	main claim unchanged and still false; softening touched only the supporting clause
+G2937	KEEP	-	high	automatic transfer without deliberate effort still false; explanation fits
+G2938	KEEP	-	high	'by definition a utilitarian framework' still false; explanation fits
+G2939	RESTORE	-	high	'expected to produce a positive outcome' is technically true of a positive-EV bet
+G2940	RESTORE	-	medium	'typically laziness' arguable; explanation's 'often accurate' answers 'always'
+G2941	RESTORE	-	medium	'most opposing views' muddles claim; explanation targets equalizing across all positions
+G2942	RESTORE	-	high	garbled 'can seldom have confident knowledge'
+G2943	RESTORE	-	high	garbled 'most conceivable failure mode'
+G2944	KEEP	-	high	steelmanning does not require agreement; explanation fits 'should'
+G2945	REWRITE	A risk with positive expected value but a catastrophic, irreversible downside in the tail (such as a leveraged position in a fat-tailed market) should always be accepted by a rational agent, since positive expected value is sufficient.	medium	original arguably true by definition of an EV maximizer; rewrite targets rational agents per explanation
+G2946	RESTORE	-	high	'mostly unbiased' arguable; explanation argues against complete debiasing
+G2947	KEEP	-	medium	'the two conditions are equivalent' keeps it false; explanation fits
+G2948	KEEP	-	medium	bootstrapping objection denies the inference outright; 'typically' does not rescue it
+G2949	KEEP	-	high	still false: infallibility applies only to basic beliefs; explanation fits
+G2950	JUDGE	-	medium	original arguably true (explanation concedes validity); explanation wrongly says contextualism breaks closure; needs human
+G2951	RESTORE	-	high	garbled 'credences is expected to'
+G2952	KEEP	-	medium	'forces skepticism' still false; 'hardly anyone' slightly odd but sound
+G2953	KEEP	-	medium	defeater need not be known; 'should be aware' still a false requirement
+G2954	RESTORE	-	high	'mainly requires ... if' garbled; explanation argues against 'only'
+G2955	RESTORE	-	medium	'most logically possible worlds' garbles the definition of omniscience
+G2956	RESTORE	-	high	garbled 'generally mostly eliminates'
+G2957	KEEP	-	high	truth does not imply knowledge; 'nearly every agent' still false
+G2958	RESTORE	-	high	'usually classify identically' arguable; divergence shown only on special cases
+G2959	KEEP	-	medium	Bayesian credences are not binary; still false though 'is expected to' is clunky
+G2960	KEEP	-	high	fallibilist foundationalism exists; 'should be certain' still false
+G2961	RESTORE	-	high	garbled 'without any justification at most'
+G2962	RESTORE	-	high	'blocks most' arguable; explanation only shows some cases escape
+G2963	KEEP	-	high	'agree on what justification is' still false; explanation fits
+G2964	JUDGE	-	high	explanation wrong: isolation objection standardly targets coherentism (sibling topics agree); stem true in both versions
+G2965	RESTORE	-	high	'should be true' reads as 'likely true', arguable since justification is truth-conducive
+G2966	RESTORE	-	high	'should be true' arguable as the norm of belief; explanation targets factivity
+G2967	KEEP	-	medium	rejecting luminosity leaves introspection generally reliable; still false
+G2968	KEEP	-	medium	meta-memory not required; 'should have' still a false requirement
+G2969	KEEP	-	medium	failed conditions inform the condition, not the method; still false
+G2970	RESTORE	-	high	'handles most Gettier cases' half-true; explanation concedes a significant class
+G2971	RESTORE	-	high	'very difficult' and 'generally unmediated' muddle; partly true of direct realism
+G2972	RESTORE	-	high	garbled 'you is expected to'
+G2973	RESTORE	-	high	garbled 'can seldom supply'
+G2974	RESTORE	-	high	'typically yield knowledge' arguable; explanation argues against a guarantee
+G2975	RESTORE	-	high	garbled 'doubting most your beliefs'
+G2976	KEEP	-	high	ordinary knowledge claims are true in ordinary contexts; explanation fits
+G2977	RESTORE	-	high	garbled 'can seldom be analyzed'
+G2978	RESTORE	-	high	garbled 'Most serious philosophical response'; 'very difficult' replaces 'impossible'
+G2979	RESTORE	-	high	garbled 'can seldom know'
+G2980	KEEP	-	high	'unconditionally' keeps it false: anti-reductionism posits a defeasible default
+G2981	RESTORE	-	high	'primarily in epistemology' half-true; explanation argues against 'only'
+G2982	RESTORE	-	high	'generally transmit' arguably true; transmission failure is a special exception
+G2983	RESTORE	-	high	'primarily ... can possess' muddled; explanation argues against 'only'
+G2984	RESTORE	-	high	'usually agree' arguably true for everyday actions
+G2985	RESTORE	-	medium	double hedge 'generally ... most' clumsy; explanation targets 'always ... all'
+G2986	RESTORE	-	high	'typically point the same direction' arguably true; explanation argues against 'always'
+G2987	RESTORE	-	high	'forbids most harmful actions' arguable; many harms are rights violations
+G2988	KEEP	-	high	identical treatment still false; explanation fits
+G2989	RESTORE	-	medium	'include most people equally' muddles impartiality
+G2990	KEEP	-	high	Kant ascribes intrinsic value; 'should be respected' still false
+G2991	RESTORE	-	high	garbled 'mainly genuinely binding if'
+G2992	KEEP	-	medium	pure promotion requires optimal acts, so 'seldom requires' still false
+G2993	RESTORE	-	medium	'very few people' misstates the basic argument's universal conclusion
+G2994	RESTORE	-	high	'generally sufficient' arguable; explanation shows only that it can fail
+G2995	RESTORE	-	high	garbled 'eliminated from moral reasoning mostly'
+G2996	KEEP	-	high	exemplars are tested by difficulty; explanation fits
+G2997	RESTORE	-	high	garbled 'nearly most'
+G2998	RESTORE	-	medium	'equally toward most people' muddled; explanation targets equal concern
+G2999	RESTORE	-	high	'typically perform' arguable; explanation argues against 'always'
+G3000	RESTORE	-	high	garbled 'can seldom be observed'
+G3001	RESTORE	-	high	garbled 'mainly personal preference'
+G3002	RESTORE	-	high	'very little' misdefines nihilism, which says nothing is right or wrong
+G3003	RESTORE	-	high	'should be true' reads as probable; disagreement as evidence is arguable
+G3004	RESTORE	-	high	'can seldom be held responsible' arguably true; ignorance often excuses
+G3005	RESTORE	-	medium	'equal to most other beings' muddles; explanation targets equal status
+G3006	RESTORE	-	high	garbled 'judgments is expected to'
+G3007	RESTORE	-	high	garbled 'most or most'
+G3008	KEEP	-	high	is-ought fallacy; 'most humans' leaves it false
+G3009	RESTORE	-	high	garbled 'most moral obligation'; softened claim arguably true
+G3010	KEEP	-	high	'mainly terminologically' still false; explanation shows substantive differences
+G3011	KEEP	-	medium	RE is coherentist; 'foundationalist approach' clause keeps it false
+G3012	RESTORE	-	high	Stoics did seek freedom from most passions; 'most' arguable
+G3013	RESTORE	-	high	'typically outweigh' arguable on Mill; explanation argues against 'all calculations'
+G3014	KEEP	-	medium	incommensurability still threatens consequentialism; explanation fits
+G3015	RESTORE	-	high	'typically true' arguable on IBE; explanation only gives a counterexample
+G3016	RESTORE	-	high	'mainly affects' muddles; explanation argues against 'only'
+G3017	RESTORE	-	high	'expected at the end' arguable; sibling question G3018 keys the same idea true
+G3018	JUDGE	-	high	key true with rewritten explanation; RESTORE would mismatch key; 'generally at end' contestable vs topic misconception
+G3019	RESTORE	-	high	softened claim true: recall ease generally tracks frequency; explanation concedes this
+G3020	RESTORE	-	high	garbled 'can seldom disprove'
+G3021	KEEP	-	high	charity does not require agreement; explanation fits
+G3022	RESTORE	-	high	garbled 'can seldom be reasoning'
+G3023	RESTORE	-	high	first clause true by definition of composition; half-true
+G3024	KEEP	-	medium	converse is logically independent; 'is expected to' clunky but still false
+G3025	RESTORE	-	high	'nearly every' arguable; explanation argues against 'all'
+G3026	KEEP	-	high	dialectic and debate differ in goal; still false
+G3027	RESTORE	-	high	holding firm against most weak objections is defensible; explanation targets compelling ones
+G3028	KEEP	-	high	synonyms do not create equivocation; still false
+G3029	RESTORE	-	high	garbled 'mainly a fallacy if'
+G3030	KEEP	-	medium	a fallacy does not make the conclusion likely false; explanation fits
+G3031	RESTORE	-	high	garbled 'most its premises'
+G3032	RESTORE	-	high	'generally stronger' arguably true other things equal
+G3033	KEEP	-	high	complexity alone does not make a question loaded; explanation fits
+G3034	RESTORE	-	high	'is expected to be true for the statement to be true' garbled
+G3035	KEEP	-	medium	a true conclusion does not make an argument valid; still false
+G3036	KEEP	-	medium	middle term needs distribution in one premise; 'should' still false
+G3037	KEEP	-	medium	confuses necessity with sufficiency; still false
+G3038	KEEP	-	medium	most self-reference is harmless; explanation's condition answers 'usually'
+G3039	RESTORE	-	high	'preserves most of the meaning' arguably true of good paraphrase
+G3040	KEEP	-	high	P(E|H) and P(H|E) generally differ; explanation fits
+G3041	RESTORE	-	high	'Most A are B' changes the subject; explanation discusses 'All A are B'
+G3042	RESTORE	-	high	garbled 'mainly valid if'
+G3043	KEEP	-	medium	irrelevance does not show the conclusion false; still false
+G3044	RESTORE	-	high	'primarily a fallacy when' muddled; explanation argues against 'only'
+G3045	RESTORE	-	high	'usually stronger' arguably true other things equal
+G3046	RESTORE	-	high	garbled 'most its premises is expected'
+G3047	RESTORE	-	high	'typically valid' not refuted by one counterexample; explanation argues against 'always'
+G3048	RESTORE	-	high	garbled 'can seldom fly' changes the quoted proposition
+G3049	RESTORE	-	medium	'usually eliminated' arguable in technical contexts; explanation argues against 'always'
+G3050	RESTORE	-	high	garbled 'most its premises is expected'
+G3051	RESTORE	-	high	'hardly anything' and 'most times' misstate B-theory
+G3052	RESTORE	-	medium	'should deny' arguable: Field's fictionalism denies literal truth; 'must' is cleaner
+G3053	RESTORE	-	high	garbled 'can primarily be said to exist if'
+G3054	RESTORE	-	high	'agree on most substantive questions' arguably true; half-true
+G3055	KEEP	-	medium	still a reversal of causal closure; double hedge clunky but sound
+G3056	RESTORE	-	medium	'mainly forward' describes observed processes; muddles the time-symmetry claim
+G3057	RESTORE	-	high	'very little' misstates nihilism, which keeps the simples
+G3058	RESTORE	-	high	garbled 'no objects exist at most'
+G3059	RESTORE	-	high	garbled 'primarily real ... mainly fragile'
+G3060	RESTORE	-	medium	'largely on its own, without any stimulus' self-contradictory
+G3061	RESTORE	-	high	'agree on most substantive questions' arguably true; half-true
+G3062	RESTORE	-	medium	'rarely real' muddles; explanation targets presenting eliminability as settled
+G3063	RESTORE	-	high	garbled 'most their properties'
+G3064	RESTORE	-	high	'primary virtue' arguably true of conservatives; half-true
+G3065	RESTORE	-	high	'primarily artifacts' half-true; explanation argues against 'only'
+G3066	RESTORE	-	high	garbled 'most their ... they is expected to'

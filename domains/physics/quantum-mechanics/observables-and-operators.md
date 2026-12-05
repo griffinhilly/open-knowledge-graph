@@ -61,7 +61,7 @@ Work with the 2×2 matrices for spin components first. Find the eigenvalues and 
   answer: 1
   explanation: "Two physical requirements force Hermiticity. First, measurement outcomes must be real numbers — a complex energy or position is physically meaningless. Hermitian operators guarantee real eigenvalues. Second, any quantum state must be expressible as a combination of measurement outcomes — the spectral theorem guarantees that Hermitian operators' eigenstates form a complete orthonormal basis for the Hilbert space. Option A is wrong: Hermitian operators do not necessarily commute; commuting Hermitian operators can be simultaneously measured, but Hermiticity alone does not require commutativity."
 
-- question: "If two observables A and B have commuting operators ([Â, B̂] = 0), it is very difficult to simultaneously know the exact values of both."
+- question: "If two observables A and B have commuting operators ([Â, B̂] = 0), it is impossible to simultaneously know the exact values of both."
   type: true-false
   answer: false
   explanation: "The opposite is true: when operators commute, they share a common eigenbasis, meaning a state can simultaneously be an eigenstate of both. This allows both observables to have definite values at once. It is non-commuting operators ([Â, B̂] ≠ 0) that lack a common eigenbasis, giving rise to uncertainty relations. For position and momentum ([X̂, P̂] = iℏ, a nonzero multiple of the identity) no state has definite values of both; for some other non-commuting pairs a few special states can still be eigenstates of both (L_x and L_y both give zero on an l = 0 state)."

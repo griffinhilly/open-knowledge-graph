@@ -48,7 +48,7 @@ Start from E² = (pc)² + (mc²)² and make the operator substitutions yourself 
   answer: false
   explanation: "The negative-energy solutions are physically meaningful — they predict the existence of antiparticles. Dirac originally resolved them via the 'Dirac sea' (all negative-energy states are filled), but the modern understanding via quantum field theory reinterprets them: in the field operator, negative-energy modes multiply antiparticle creation operators, so they describe positive-energy antiparticles. The positron, discovered in 1932, directly confirmed this prediction. What appeared to be a defect was a profound physical insight — every particle has an antiparticle with equal mass and opposite charge."
 
-- question: "The Klein-Gordon equation successfully resolves most relativistic problems with the Schrödinger equation for spin-½ particles like electrons."
+- question: "The Klein-Gordon equation successfully resolves all relativistic problems with the Schrödinger equation for spin-½ particles like electrons."
   type: true-false
   answer: false
   explanation: "The Klein-Gordon equation is Lorentz covariant and works for spin-0 particles (like pions), but it fails for spin-½ particles for two reasons: the conserved current density can be negative (seemingly implying negative probability), and it does not naturally describe spin. The Dirac equation was constructed specifically to remedy these problems by being linear in all derivatives and producing a four-component spinor that naturally incorporates spin-½ and gives a positive-definite probability current."

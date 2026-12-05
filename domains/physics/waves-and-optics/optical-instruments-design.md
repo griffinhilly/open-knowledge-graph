@@ -59,7 +59,7 @@ Compare two telescopes on paper, with 70 mm and 200 mm objectives, both of focal
   answer: true
   explanation: "Both capabilities scale with aperture diameter D. Light-gathering scales as D² (area of the aperture). Resolving power follows the Rayleigh criterion: minimum resolvable angle θ ≈ 1.22λ/D — a larger D yields a smaller minimum angle, meaning finer detail can be distinguished. This is why large professional telescopes are built as large as engineering allows: aperture governs what can be seen, not just how bright."
 
-- question: "In a compound microscope, using a higher-power eyepiece usually reveals finer structural detail that a lower-power eyepiece would miss."
+- question: "In a compound microscope, using a higher-power eyepiece always reveals finer structural detail that a lower-power eyepiece would miss."
   type: true-false
   answer: false
   explanation: "The eyepiece is a magnifying glass applied to the intermediate image formed by the objective. It can only magnify what the objective already resolved — it cannot add new information. If the objective lens has already reached its diffraction limit, a more powerful eyepiece produces 'empty magnification': a larger but equally blurry image. Resolution is set by the wavelength of light and the objective's numerical aperture (NA = n sin θ, where θ is the half-angle of the cone of light the objective accepts), not by the eyepiece."

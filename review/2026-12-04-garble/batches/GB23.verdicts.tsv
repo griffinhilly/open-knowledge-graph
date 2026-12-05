@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G3213	KEEP	-	medium	still false: Gaussian surface is imaginary; 'is expected to' reads acceptably
+G3214	RESTORE	-	high	'purely reactive ... mainly capacitors and inductors' is contradictory
+G3215	RESTORE	-	high	arguable: most everyday fields are electrostatic; explanation argues 'only conservative'
+G3216	KEEP	-	high	still false: larger R shortens tau = L/R; explanation fits
+G3217	RESTORE	-	high	'generally' arguable; explanation says it depends on what is held fixed
+G3218	RESTORE	-	high	'substantially fixes' is true and clashes with 'unique pair'
+G3219	RESTORE	-	high	garbled: 'most else being equal'
+G3220	RESTORE	-	high	garbled: 'most four of the equations'
+G3221	RESTORE	-	high	half-true: Ohm's law does hold for many materials under usual conditions
+G3222	RESTORE	-	high	garbled: 'universally to most materials'
+G3223	RESTORE	-	high	half-true: Ohm's law does apply to most metallic conductors
+G3224	KEEP	-	high	still false: larger area increases capacitance; explanation fits
+G3225	RESTORE	-	medium	'any current ... usually oppose' inconsistent; 'usually oppose current' arguable for AC
+G3226	KEEP	-	high	still false: added series resistance always lowers voltage across existing parts
+G3227	RESTORE	-	medium	explanation's 'two jobs' argues against 'only'; 'primarily' blurs the point
+G3228	RESTORE	-	high	'exists primarily when a test charge is present' is muddled; explanation targets 'only'
+G3229	RESTORE	-	high	garbled: 'can seldom be detected'
+G3230	KEEP	-	high	still false: electrostatic circulation is always zero; explanation fits
+G3231	KEEP	-	medium	still false: E.B is invariant; 'should exist' reads as inference
+G3232	KEEP	-	high	still false: E2 angular distribution differs; explanation fits
+G3233	RESTORE	-	high	garbled: 'can seldom use a more distant enclosing surface'
+G3234	KEEP	-	high	still false: EM waves carry momentum; radiation pressure is exact
+G3235	RESTORE	-	high	'generally' arguable (true when Q is nonzero); clashes with 'regardless'
+G3236	RESTORE	-	high	'uniformly in most directions' is incoherent
+G3237	RESTORE	-	high	garbled: 'is expected to be postulated', 'can seldom be derived'
+G3238	RESTORE	-	medium	explanation contrasts all versus discrete frequencies; 'most' weakens waveguide parallel
+G3239	RESTORE	-	high	garbled: 'isotropically, equally in most directions'
+G3240	RESTORE	-	high	garbled: 'can seldom propagate'
+G3241	RESTORE	-	high	half-true: free-electron model does treat conduction electrons as largely freed
+G3242	RESTORE	-	high	arguable: a perfect absorber at room temperature is expected to look black
+G3243	KEEP	-	medium	still false: QM derives the levels; 'should be postulated' reads acceptably
+G3244	KEEP	-	high	still false: failure is physical, not arithmetic
+G3245	KEEP	-	medium	still false: predictions are never strictly identical
+G3246	RESTORE	-	high	'c in most inertial frames' inserts a wrong physics claim
+G3247	KEEP	-	high	still false: slower always means longer wavelength
+G3248	RESTORE	-	high	garbled: 'very unlikely, but not very difficult, to be found'
+G3249	RESTORE	-	medium	'as in hydrogen, most subshells' misdescribes hydrogen; explanation targets 'all'
+G3250	KEEP	-	medium	still false: spin-orbit coupling is relativistic; 'no connection' unchanged
+G3251	RESTORE	-	high	garbled: 'that is expected to each be checked'
+G3252	RESTORE	-	high	garbled: 'very few of the original radioactive material remains'
+G3253	KEEP	-	high	still false: a0 is the most probable radius only for 1s
+G3254	RESTORE	-	medium	'most contribute equally' sophistically true: p, d, f all contribute zero
+G3255	RESTORE	-	high	'depends primarily on t' arguable at everyday speeds
+G3256	RESTORE	-	high	'created from very little' muddled; explanation targets 'from nothing'
+G3257	RESTORE	-	medium	'applies primarily to nuclear' arguable; explanation argues against 'only'
+G3258	KEEP	-	high	still false: strong force is not inverse-square
+G3259	RESTORE	-	high	arguable: heavier nuclei do have higher BE per nucleon up to iron
+G3260	RESTORE	-	high	garbled: 'can seldom produce anything more stable'
+G3261	RESTORE	-	high	arguable: BE per nucleon rises with A up to iron
+G3262	JUDGE	-	high	explanation wrong: PET localizes by arrival time, not energy asymmetry; positrons mostly thermalize first
+G3263	KEEP	-	high	still false: no two elements share a full configuration
+G3264	RESTORE	-	high	arguable: Balmer lines dominate visible observations
+G3265	RESTORE	-	high	'mostly specify' vague and arguable: n fixes the energy
+G3266	RESTORE	-	medium	'generally preserved' makes it arguable for elastic collisions
+G3267	RESTORE	-	medium	'very difficult' understates impossibility; original false for explanation's exact reason
+G3268	REWRITE	The effective Rydberg constant for hydrogen's spectral lines has exactly the same value for protium, deuterium and tritium, so their lines coincide.	medium	original true: R-infinity itself is isotope-independent; stem must target isotope-specific R
+G3269	KEEP	-	medium	still false: quantization follows from boundary conditions
+G3270	RESTORE	-	medium	'composed mostly' misdescribes a two-term superposition of eigenstates
+G3271	RESTORE	-	high	'most frames' blurs the claim; explanation argues against absolute simultaneity
+G3272	RESTORE	-	high	'most frames' blurs the claim; explanation targets simultaneity in all frames
+G3273	RESTORE	-	high	'generally ... regardless' arguable: unpolarized beams do split equally
+G3274	KEEP	-	medium	still false: symmetric time dilation is consistent
+G3275	KEEP	-	high	still false: no state has sharp x and p
+G3276	KEEP	-	medium	still false: psi is complex; 'is expected to' reads acceptably
+G3277	RESTORE	-	high	garbled: 'is expected to be continuous should hold'
+G3278	KEEP	-	medium	still false: size does not predict density
+G3279	KEEP	-	medium	still false: most metals are not attracted; explanation fits
+G3280	RESTORE	-	high	half-true: distance is needed, along with time
+G3281	RESTORE	-	medium	'mainly exists on Earth' is vague; explanation targets 'only'
+G3282	KEEP	-	medium	still false: j ranges from |j1-j2| to j1+j2
+G3283	KEEP	-	high	still false: quantization follows from ladder algebra
+G3284	RESTORE	-	high	garbled: 'can seldom be in the same place'
+G3285	KEEP	-	medium	still false: cross section is an effective area
+G3286	RESTORE	-	high	'physically equivalent ... most experiments' contradictory and arguable
+G3287	RESTORE	-	medium	'solved most of the problems' arguable: KG is Lorentz invariant
+G3288	KEEP	-	high	still false: entangled states are never product states
+G3289	KEEP	-	medium	still false: Pauli forbids fermions crowding into one state
+G3290	RESTORE	-	high	'mainly ... most central potentials' clashes with 'universal'
+G3291	RESTORE	-	high	'should be derived' is arguable advice: one can derive it that way
+G3292	KEEP	-	medium	still false: commuting observables share eigenstates
+G3293	KEEP	-	medium	still false: |+x> is pure with 50/50 outcomes
+G3294	RESTORE	-	medium	'nearly every' wrongly implies the raising operator fails on some eigenstate
+G3295	KEEP	-	medium	still false: negative-energy solutions predict antiparticles
+G3296	RESTORE	-	high	'resolves most problems' arguable: KG does fix Lorentz covariance
+G3297	RESTORE	-	high	softened claim true: explanation says second order is most crucial when first vanishes
+G3298	KEEP	-	medium	still false: Slater determinant is not exact; misses correlation
+G3299	KEEP	-	medium	still false: spin can be half-integer
+G3300	KEEP	-	medium	still false: Bogoliubov handles only quadratic Hamiltonians
+G3301	RESTORE	-	high	garbled: 'can seldom occur in an ideal gas'
+G3302	RESTORE	-	high	garbled: 'exactly fixed at most times'
+G3303	RESTORE	-	high	arguable: negative enthalpy ensures spontaneity at low temperatures
+G3304	RESTORE	-	medium	'most wavelengths' clashes with 'flat dispersion'
+G3305	RESTORE	-	medium	'typically fixed N' arguable; explanation argues against 'always'
+G3306	RESTORE	-	high	garbled: 'can seldom ... absolutely forbidden'
+G3307	KEEP	-	medium	still false: microscopic laws are time-symmetric
+G3308	RESTORE	-	high	arguable: many spontaneous processes do lower U
+G3309	KEEP	-	high	still false: Pauli exclusion forbids it
+G3310	RESTORE	-	high	softened claim true at low T: energy does win below T_c
+G3311	RESTORE	-	high	garbled: 'you is expected to'
+G3312	KEEP	-	high	still false: (3/2)kT is only the mean
+G3313	RESTORE	-	high	garbled: 'misses the transition mostly'
+G3314	KEEP	-	medium	still false: Z cancels in the acceptance ratio
+G3315	RESTORE	-	high	'most accessible microstates' misstates the postulate
+G3316	RESTORE	-	medium	'is expected to enumerate most' awkward; explanation targets 'all'
+G3317	RESTORE	-	high	'g(r)=1 for most r' is true of any fluid at large r
+G3318	RESTORE	-	medium	'mainly ... diverges' muddled; explanation targets 'only'
+G3319	RESTORE	-	high	'most k' and 'mainly' arguable; explanation targets 'all k'
+G3320	RESTORE	-	medium	'should use the canonical ensemble' is sound advice; explanation targets 'must'
+G3321	RESTORE	-	medium	'same for most isotopes' muddled; explanation targets 'all'
+G3322	RESTORE	-	high	arguable: larger C(0) does generally raise the integral
+G3323	KEEP	-	high	still false: closed integral of dQ/T is negative for irreversible cycles
+G3324	KEEP	-	high	still false: no liquefaction above T_c
+G3325	KEEP	-	medium	still false: engineers rely on enthalpy for flow systems
+G3326	RESTORE	-	high	'very difficult' is true: reversal is merely improbable
+G3327	KEEP	-	medium	still false: modes freeze out at low temperature
+G3328	RESTORE	-	high	arguable: hotter bodies usually do hold more internal energy
+G3329	KEEP	-	high	still false: speeds follow a broad distribution
+G3330	RESTORE	-	high	arguable: most spontaneous processes are exothermic
+G3331	RESTORE	-	high	'usually increase' arguable within the knock limit
+G3332	KEEP	-	medium	still false: polytropic relation unifies them
+G3333	RESTORE	-	high	arguable: radiation dominates at high temperatures
+G3334	RESTORE	-	high	'mostly determines' arguable: pressure fixes temperature
+G3335	KEEP	-	medium	still false: metal conductivity falls with T at room temperature and above
+G3336	RESTORE	-	high	'convert most input heat' can be true for large temperature ratios
+G3337	KEEP	-	medium	still false: chemical equilibrium is also required
+G3338	RESTORE	-	medium	'most pressures' arguable: van der Waals is decent at low pressure
+G3339	RESTORE	-	high	arguable: common gases do have Z<1 at ordinary conditions
+G3340	KEEP	-	medium	still false: work is path-dependent
+G3341	RESTORE	-	high	softened claim true: explanation says negligible at macroscopic scales
+G3342	RESTORE	-	high	arguable: depends on crystal; 'usually' invites debate
+G3343	RESTORE	-	high	arguable: higher-power objectives usually have higher NA
+G3344	KEEP	-	high	still false: energy is redistributed, not destroyed
+G3345	KEEP	-	high	still false: core must have the higher index
+G3346	RESTORE	-	medium	'pure tone containing primarily' is self-contradictory
+G3347	RESTORE	-	high	softened claim arguably true in practice
+G3348	RESTORE	-	high	arguable: typical two-lens systems do magnify more
+G3349	RESTORE	-	high	arguable: converging lenses usually form real images
+G3350	RESTORE	-	high	arguable: for a converging lens, m>0 means enlarged
+G3351	KEEP	-	high	still false: main difference is oscillation direction
+G3352	KEEP	-	medium	still false; explanation directly addresses 'largely' ('not most of it')
+G3353	RESTORE	-	high	arguable: higher eyepiece helps below useful magnification
+G3354	RESTORE	-	high	arguable: more magnification helps until the eye limit
+G3355	RESTORE	-	high	arguable: true when both rays share a medium
+G3356	KEEP	-	medium	still false: particles pause at crests and troughs
+G3357	RESTORE	-	high	garbled: 'cancel each other largely'
+G3358	RESTORE	-	high	garbled: 'having primarily the two crossed polarizers'
