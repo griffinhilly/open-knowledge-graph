@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Poisson regression models count outcomes (number of infections, hospital admissions, deaths) by relating the log of the expected count to a linear combination of predictors: log(mu) = beta_0 + beta_1*x_1 + ... + beta_k*x_k. The log link ensures predicted counts are always positive. When subjects contribute different amounts of observation time, an offset term log(person-time) is included, effectively modeling incidence rates rather than raw counts. Exponentiated coefficients represent incidence rate ratios. The key assumption is equidispersion — that the variance equals the mean — which is frequently violated in practice (overdispersion), requiring extensions like negative binomial regression or robust standard errors.
 
+## How It's Best Learned
+Fit a Poisson model to grouped data, such as deaths and person-years by age group, first without and then with the log(person-years) offset, and compare the coefficients. Then check dispersion by dividing the Pearson chi-square (or residual deviance) by its degrees of freedom; if the ratio is well above 1, refit with negative binomial regression or robust standard errors and compare.
+
+## Common Misconceptions
+- exp(β) is the number of extra events per unit of the predictor. (It is a multiplicative rate ratio; exp(0.15) ≈ 1.16 means about 16% more expected events per unit.)
+- Raw counts can be compared across groups followed for different lengths of time. (Without an offset for person-time, groups observed longer or with more people have more events at the same rate.)
+- Overdispersion biases the Poisson coefficients. (If the mean model is right, the coefficients stay consistent; the problem is standard errors that are too small.)
+- The offset is another covariate whose coefficient the model estimates. (Its coefficient is fixed at 1, which is what turns a model of counts into a model of rates.)
+
 ## Questions
 
 ```yaml

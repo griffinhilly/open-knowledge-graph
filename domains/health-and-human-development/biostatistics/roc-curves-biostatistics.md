@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A Receiver Operating Characteristic (ROC) curve plots sensitivity (true positive rate) against 1 - specificity (false positive rate) across all possible classification thresholds for a continuous diagnostic test or prediction model. Each point on the curve represents a different threshold, tracing the tradeoff between detecting true positives and generating false positives. The Area Under the ROC Curve (AUC) summarizes overall discriminative ability: AUC = 0.5 indicates no discrimination (equivalent to random guessing), AUC = 1.0 indicates perfect discrimination. AUC has a concordance interpretation — it equals the probability that a randomly chosen diseased individual has a higher test value than a randomly chosen non-diseased individual. ROC analysis separates discrimination (can the model distinguish cases from non-cases?) from calibration (are the predicted probabilities accurate?).
 
+## How It's Best Learned
+Build an ROC curve by hand from four cases and six non-cases with test scores: sort by score, lower the threshold one patient at a time, and plot (1 − specificity, sensitivity) at each step. Then count how many of the 24 case–non-case pairs have the case scored higher; that fraction (ties counted as half) equals the area under the step curve.
+
+## Common Misconceptions
+- The model with the higher AUC is better at the threshold we will use. (ROC curves can cross, so check sensitivity and specificity at the clinical threshold itself.)
+- A high AUC means the predicted risks are accurate. (AUC measures ranking; calibration, whether predicted risks match observed rates, has to be checked separately.)
+- An AUC of 0.85 means 85% of patients are classified correctly. (It is the probability that a random case scores higher than a random non-case; accuracy depends on the threshold and on prevalence.)
+
 ## Questions
 
 ```yaml

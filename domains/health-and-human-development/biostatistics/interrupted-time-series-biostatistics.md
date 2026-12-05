@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Interrupted time series (ITS) analysis evaluates the impact of an intervention at a known time point by modeling the outcome trend before and after the intervention. The approach uses segmented regression with four key parameters: the pre-intervention level, the pre-intervention trend (slope), the immediate level change at the intervention point, and the change in trend after the intervention. Unlike DiD, ITS can be applied with a single group (no control series needed), relying instead on the pre-intervention trend to project the counterfactual trajectory that would have occurred without the intervention. The deviation of the observed post-intervention trajectory from this counterfactual provides the estimated intervention effect. ITS must account for autocorrelation in the time series (observations close in time are correlated) and is most convincing when the pre-intervention series is long enough to establish a stable trend.
 
+## How It's Best Learned
+Build the segmented regression design by hand for a short monthly series: columns for time, a post-intervention indicator, and time since the intervention (zero before it). Fit it, extend the pre-intervention trend as a dashed line, and read the level change as the jump and the trend change as the bend. Then check residual autocorrelation before trusting the standard errors.
+
+## Common Misconceptions
+- Any drop after the intervention shows an effect. (The comparison is with the projected pre-intervention trend; if the outcome was already falling, a continued decline may mean no effect.)
+- A single-group ITS rules out other changes that happened at the same time. (Co-interventions at the same date are the main threat; a control series helps rule them out.)
+- Ordinary least squares standard errors are fine for monthly data. (Positive autocorrelation makes them too small; Newey-West errors, GLS with autoregressive errors, or ARIMA models address this.)
+- A few points before and after the intervention are enough. (A short pre-period gives an unstable trend to project, and seasonal swings can be mistaken for an effect.)
+
 ## Questions
 
 ```yaml

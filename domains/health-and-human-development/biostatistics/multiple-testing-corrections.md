@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 When multiple statistical tests are performed simultaneously, the probability that at least one test produces a false positive increases rapidly — with 20 independent tests at alpha = 0.05, the probability of at least one false positive is approximately 64%. Multiple testing corrections adjust significance thresholds or p-values to control this inflated error rate. The two main frameworks are family-wise error rate (FWER) control, which limits the probability of any false positive (e.g., Bonferroni correction), and false discovery rate (FDR) control, which limits the expected proportion of false positives among rejected hypotheses (e.g., Benjamini-Hochberg procedure). FWER methods are conservative and appropriate for confirmatory studies; FDR methods are less conservative and better suited to exploratory, high-dimensional settings like genomics.
 
+## How It's Best Learned
+Run both procedures by hand on ten sorted p-values: 0.001, 0.004, 0.012, 0.020, 0.030, 0.045, 0.10, 0.25, 0.50, 0.80. Bonferroni at 0.05/10 = 0.005 keeps two. Benjamini-Hochberg at q = 0.05 compares the k-th p-value with k × 0.005 and keeps four. Then simulate 20 null tests many times and count how often at least one comes out significant.
+
+## Common Misconceptions
+- An FDR of 5% means each significant result has a 5% chance of being false. (FDR is an expected proportion across the whole set of rejections; a given finding may be much more or less likely to be false.)
+- Bonferroni is valid only when the tests are independent. (It controls the family-wise error rate under any dependence; with correlated tests it is more conservative than needed.)
+- A result that fails after correction has been shown to be null. (Correction raises the bar for evidence; a result that misses it may still be a real effect the study could not confirm.)
+- Correcting for multiple tests reduces false positives at no cost. (Each test then needs stronger evidence, which lowers power to detect real effects.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +58,7 @@ When multiple statistical tests are performed simultaneously, the probability th
     - "Bonferroni assumes tests are perfectly correlated, which is rarely true"
     - "Bonferroni increases the Type I error rate with more tests"
   answer: 1
-  explanation: "Bonferroni controls the family-wise error rate — the probability of even one false positive — by dividing alpha by m. When m is large, the per-test threshold becomes extremely small, and the power to detect real effects plummets. This is why FDR-controlling procedures like Benjamini-Hochberg are preferred in high-dimensional settings: they accept some false positives in exchange for much better power to detect true effects. Bonferroni is also conservative (not anti-conservative) because it assumes worst-case independence; correlated tests make it even more conservative."
+  explanation: "Bonferroni controls the family-wise error rate — the probability of even one false positive — by dividing alpha by m. When m is large, the per-test threshold becomes extremely small, and the power to detect real effects plummets. This is why FDR-controlling procedures like Benjamini-Hochberg are preferred in high-dimensional settings: they accept some false positives in exchange for much better power to detect true effects. Bonferroni is also conservative (not anti-conservative) because it rests on the union bound, which holds under any dependence among the tests; correlated tests make it even more conservative."
 
 - question: "The Benjamini-Hochberg procedure controls the false discovery rate rather than the family-wise error rate, making it identical to having no correction at all but with a different label."
   type: true-false

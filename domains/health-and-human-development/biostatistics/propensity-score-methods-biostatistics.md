@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The propensity score is the probability of receiving treatment given observed covariates: e(X) = P(Treatment = 1 | X). Rosenbaum and Rubin (1983) proved that conditioning on the propensity score balances all observed covariates between treatment groups, reducing a high-dimensional confounding adjustment problem to a single dimension. Propensity scores can be used via matching (pairing treated and control subjects with similar scores), stratification (grouping subjects into propensity score strata), inverse probability of treatment weighting (IPTW, weighting each subject by the inverse of their probability of receiving their actual treatment), or covariate adjustment. All approaches assume no unmeasured confounding (strongly ignorable treatment assignment): after conditioning on observed covariates, treatment assignment is independent of potential outcomes. This assumption is untestable and is the primary limitation of all propensity score methods.
 
+## How It's Best Learned
+Estimate propensity scores with logistic regression, then make a table of standardized mean differences for each covariate before and after matching or weighting, and plot the score distributions for treated and untreated patients to check overlap. Computing IPTW weights for four patients (treated with e = 0.9 or 0.1, untreated with e = 0.9 or 0.1) shows how extreme scores create weights of 10.
+
+## Common Misconceptions
+- Good balance after matching means confounding is solved. (Balance covers measured covariates only; unmeasured confounders can still bias the estimate.)
+- Matching and inverse probability weighting estimate the same effect. (Matching treated patients to controls usually targets the effect in the treated, while standard IPTW targets the average effect in the whole population.)
+- The propensity model should predict treatment as accurately as possible. (Its job is to balance confounders; adding variables that affect treatment but not the outcome can increase variance and amplify bias from unmeasured confounding.)
+
 ## Questions
 
 ```yaml

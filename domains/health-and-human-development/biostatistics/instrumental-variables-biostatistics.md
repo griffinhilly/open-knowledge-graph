@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Instrumental variables (IV) in biostatistics provide causal estimates when unmeasured confounding is present — the situation where propensity scores fail. An instrument Z must satisfy three conditions: (1) relevance — Z is associated with the treatment X, (2) independence — Z is not associated with unmeasured confounders, and (3) the exclusion restriction — Z affects the outcome Y only through X. In biostatistics, the most prominent application is Mendelian randomization, which uses genetic variants as instruments: genetic variants are randomly allocated at conception (natural randomization), are generally not confounded by lifestyle or socioeconomic factors, and affect outcomes only through the biological pathway they influence. IV estimates a Local Average Treatment Effect (LATE) — the causal effect for "compliers" whose treatment is shifted by the instrument, not for the entire population.
 
+## How It's Best Learned
+Start with the Wald estimator for a binary instrument: the difference in outcomes between instrument groups divided by the difference in treatment rates. If an encouragement raises treatment uptake from 20% to 60% and the outcome rate differs by 4 percentage points, the IV estimate is 4/40 = 0.10, a 10-point effect among compliers. Then draw the DAG and mark the arrow the exclusion restriction rules out.
+
+## Common Misconceptions
+- A strong instrument-treatment correlation shows the instrument is valid. (Strength checks only relevance; independence and the exclusion restriction also have to hold, and the first-stage F-statistic cannot test them.)
+- Mendelian randomization rules out confounding because genes are assigned at random. (Pleiotropy can break the exclusion restriction, and population stratification or dynastic effects can break independence.)
+- The IV estimate is the average effect for the whole population. (Under the usual monotonicity assumption it is a local average treatment effect for compliers, whose response may differ from other people's.)
+- A weak instrument only makes the estimate less precise. (Weak instruments also bias two-stage least squares toward the confounded ordinary regression estimate.)
+
 ## Questions
 
 ```yaml

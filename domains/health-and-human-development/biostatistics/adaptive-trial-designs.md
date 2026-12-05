@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Adaptive trial designs allow pre-specified modifications to the trial design based on accumulating data, without undermining the validity of statistical inference. Adaptations include sample size re-estimation (increasing enrollment if the effect is smaller than anticipated), response-adaptive randomization (allocating more patients to the arm performing better), biomarker-driven enrichment (restricting enrollment to the subpopulation showing benefit), and arm dropping (removing ineffective treatment arms in multi-arm trials). Platform trials extend this concept by testing multiple treatments within a perpetual infrastructure, adding and dropping arms as evidence accumulates. The key distinction from unplanned design changes is pre-specification: all possible adaptations and decision rules are defined before the trial begins, preserving Type I error control and inferential validity.
 
+## How It's Best Learned
+Start from a fixed two-arm design and add one adaptation at a time, writing out its pre-specified rule, such as "at half enrollment, drop any arm that crosses a futility boundary." Then simulate a scenario where no arm works and count how often the design declares a winner, with and without the rule. A diagram of a platform trial's shared control beside four separate trials shows where the savings come from.
+
+## Common Misconceptions
+- Adaptive means investigators can change the trial whenever the interim data disappoint. (Every adaptation and the data that trigger it must be written into the protocol before enrollment; unplanned changes can inflate Type I error by an unknown amount.)
+- Response-adaptive randomization makes a trial both more ethical and more statistically efficient. (Tilting allocation toward the better arm usually leaves the groups unequal in size, which costs power; the ethical gain is traded against efficiency.)
+- Raising the sample size after a disappointing interim look has no statistical cost. (The interim data drive the decision and also enter the final test, so a naive analysis can inflate Type I error; combination tests and related methods keep it controlled.)
+- Dropping an arm for futility proves the drug does not work. (It shows the arm was unlikely to meet the trial's success criterion at that point; a smaller benefit, or a benefit in a subgroup, has not been ruled out.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The log-rank test is a nonparametric hypothesis test that compares the survival distributions of two or more groups. At each observed event time, it compares the number of events in each group to the number expected under the null hypothesis that the survival curves are identical. The test statistic sums these observed-minus-expected differences across all event times and follows an approximate chi-squared distribution under the null. The log-rank test gives equal weight to all time points and is most powerful when the hazard ratio between groups is approximately constant over time (proportional hazards). When survival curves cross, the log-rank test may fail to detect a difference even when the groups clearly differ.
 
+## How It's Best Learned
+Compute the statistic by hand for a small two-group data set. At each event time record the number at risk in each group, the events, and group A's expected events (total events × A's share of the risk set). Sum observed minus expected, square the sum, and divide by the summed hypergeometric variances. Then try a pair of crossing curves and watch the contributions cancel.
+
+## Common Misconceptions
+- A non-significant log-rank test shows the survival curves are the same. (The test may lack power, and when curves cross, early and late differences can cancel.)
+- Expected events in each group are half of the total. (They are proportional to each group's share of the risk set at each event time.)
+- Comparing survival at one year is the same as a log-rank test. (The log-rank test uses every event time in follow-up; a one-year comparison is a separate, single-time analysis.)
+- The log-rank test adjusts for covariates such as age. (It compares groups without covariate adjustment, apart from its stratified version; adjusting for several covariates calls for a Cox model.)
+
 ## Questions
 
 ```yaml
@@ -49,13 +58,13 @@ The log-rank test is a nonparametric hypothesis test that compares the survival 
 
 - question: "The log-rank test requires the proportional hazards assumption — that the ratio of hazard rates between groups remains constant over time."
   type: true-false
-  answer: true
-  explanation: "The log-rank test is most powerful under proportional hazards because it gives equal weight to all event times. When the hazard ratio is constant, the cumulative difference between observed and expected events grows consistently over time, maximizing the test statistic. If hazards cross (one group has higher early hazard, the other higher late hazard), the contributions at different times cancel, reducing power. The log-rank test is valid under non-proportional hazards (the Type I error rate is still controlled), but it may fail to detect real differences — it is a question of power, not validity."
+  answer: false
+  explanation: "False as stated: the log-rank test does not require proportional hazards, but it is most powerful under them because it gives equal weight to all event times. When the hazard ratio is constant, the cumulative difference between observed and expected events grows consistently over time, maximizing the test statistic. If hazards cross (one group has higher early hazard, the other higher late hazard), the contributions at different times cancel, reducing power. The log-rank test is valid under non-proportional hazards (the Type I error rate is still controlled), but it may fail to detect real differences — it is a question of power, not validity."
 
 - question: "Explain what the log-rank test statistic measures and why it follows a chi-squared distribution."
   type: short-answer
-  answer: "The test statistic sums the squared differences between observed and expected events in each group, divided by the variance of the expected events, across all event times. Under the null hypothesis that survival is identical across groups, the observed-minus-expected differences at each event time are approximately independent with known variance (from the hypergeometric distribution). By the central limit theorem, the sum of many such standardized differences converges to a chi-squared distribution with degrees of freedom equal to the number of groups minus one."
-  explanation: "The construction is analogous to a Pearson chi-squared test applied repeatedly at each event time and summed. With two groups, the test statistic has 1 degree of freedom. With k groups, it has k-1 degrees of freedom. The hypergeometric distribution at each event time reflects the fact that the allocation of events to groups, given the total events and the risk set sizes, follows this distribution under the null."
+  answer: "The test statistic sums the differences between observed and expected events in one group across all event times, squares that sum, and divides by the summed variance. Under the null hypothesis that survival is identical across groups, the observed-minus-expected difference at each event time has mean zero and a known variance (from the hypergeometric distribution). By the central limit theorem, the sum is approximately normal, so its square divided by its variance is approximately chi-squared with 1 degree of freedom; the k-group version uses a vector of such sums and has k - 1 degrees of freedom."
+  explanation: "The construction is analogous to the Mantel-Haenszel test: observed-minus-expected counts from the table formed at each event time are summed first and squared afterward. With two groups, the test statistic has 1 degree of freedom. With k groups, it has k-1 degrees of freedom. The hypergeometric distribution at each event time reflects the fact that the allocation of events to groups, given the total events and the risk set sizes, follows this distribution under the null."
 ```
 
 ## Explainer

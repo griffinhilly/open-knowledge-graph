@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Mixed-effects models (also called hierarchical or multilevel models) handle data with natural grouping structures — repeated measurements on the same patient, patients nested within hospitals, or students within schools. They include both fixed effects (population-average effects of predictors, the same for everyone) and random effects (subject-specific deviations that account for the correlation among observations within the same cluster). A random intercept allows each subject's baseline to differ; a random slope allows each subject's response to a predictor to differ. By explicitly modeling the within-cluster correlation, mixed-effects models produce correct standard errors (unlike ordinary regression, which treats all observations as independent), efficiently borrow strength across clusters, and provide subject-specific predictions that are shrunk toward the population mean.
 
+## How It's Best Learned
+Fit one blood-pressure data set three ways: ordinary regression ignoring patient, a random-intercept model, and a random intercept-and-slope model. Compare the standard error of a patient-level predictor such as treatment group across the fits. Then plot each patient's raw mean against their predicted value (BLUP): patients with two readings move toward the overall mean more than patients with six.
+
+## Common Misconceptions
+- Shrinkage is a bias that should be removed. (It trades a little bias for lower variance and reduces prediction error, most for subjects with few observations.)
+- A random intercept lets each patient have their own rate of change. (A random intercept shifts each patient's baseline; differing rates of change need a random slope.)
+- Treating hospital as a fixed effect or a random effect answers the same question. (Fixed effects describe only the hospitals in the data; random effects treat them as a sample, estimate between-hospital variance and can predict for new hospitals.)
+- Adding random slopes for every predictor is the safest choice. (A random slope only makes sense for a predictor that varies within a cluster; such slopes can guard against standard errors that are too small, but complex structures often fail to converge with limited data and can cost power.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Joint models simultaneously model a longitudinal biomarker process (e.g., repeated PSA measurements) and a time-to-event outcome (e.g., death or disease recurrence), linked through shared random effects. The longitudinal submodel (typically a mixed-effects model) captures the subject's true biomarker trajectory, while the survival submodel (typically a Cox-type model) relates the hazard to the current true biomarker value. The shared random effects create the dependence between the two processes: subjects whose biomarkers deteriorate faster also have higher hazard. Joint modeling solves two problems that simpler approaches cannot: (1) it handles informative dropout (subjects who die cannot provide further biomarker measurements, biasing the longitudinal analysis) and (2) it avoids the bias of naively inserting error-prone, irregularly measured biomarker values as time-varying covariates in a Cox model.
 
+## How It's Best Learned
+Start from the two separate analyses on one data set: a mixed model for repeated PSA and a Cox model with last-observed PSA as a time-varying covariate. List what each gets wrong. Then sketch one patient's noisy PSA readings, the fitted subject-specific trajectory m_i(t), and the hazard it implies, and update that patient's predicted survival after each new reading.
+
+## Common Misconceptions
+- Putting the latest measured biomarker value into a time-varying Cox model does the same job as a joint model. (Measured values carry error and are carried forward between visits, which tends to weaken the estimated association; the joint model uses the estimated true trajectory.)
+- Patients who die and stop providing measurements can be ignored in the biomarker analysis. (Their dropout is informative, so later averages describe healthier survivors; the joint model links dropout to the trajectory.)
+- A joint model removes the need for modeling assumptions. (It depends on both submodels being reasonably specified, including how the trajectory is linked to the hazard, such as through its current value or its slope.)
+
 ## Questions
 
 ```yaml

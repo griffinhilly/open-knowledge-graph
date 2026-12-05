@@ -24,10 +24,18 @@ status: validated
 ## Core Idea
 Network meta-analysis (NMA) extends standard pairwise meta-analysis to simultaneously compare multiple treatments by combining direct evidence (from head-to-head trials) with indirect evidence (inferred through common comparators). If Treatment A has been compared to placebo and Treatment B has been compared to the same placebo, NMA estimates the A-vs-B difference indirectly through the shared comparator — even without a direct A-vs-B trial. The network of all available comparisons is modeled simultaneously, producing a coherent set of relative treatment effects and enabling ranking of all treatments. The critical assumption is **consistency** (also called coherence): direct and indirect evidence for a given comparison agree. Inconsistency suggests that the treatment effects depend on which comparator was used, potentially indicating effect modification, heterogeneity across study populations, or violation of the transitivity assumption.
 
+## How It's Best Learned
+Compute one indirect comparison by hand on the log scale. If A versus placebo has log OR 0.69 (OR 2.0) and B versus placebo has log OR 0.41 (OR 1.5), each with standard error 0.20, then A versus B is about 0.29 (OR ≈ 1.33) with standard error √(0.04 + 0.04) ≈ 0.28. Then draw the network of treatments and trials and check that every pair is connected.
+
+## Common Misconceptions
+- An indirect comparison is as good as a head-to-head trial. (It carries the uncertainty of each link and depends on transitivity, the trials being similar enough in population and design.)
+- The treatment with the highest probability of being best is clearly the best choice. (Rankings can be driven by imprecise estimates from small trials and can hide trivial differences; the effect estimates and their intervals say more.)
+- Disagreement between direct and indirect estimates is just noise. (Inconsistency can signal effect modifiers or differences between the trials behind each estimate, and should be investigated.)
+
 ## Questions
 
 ```yaml
-- question: "Five antidepressants have been studied: A vs. placebo (3 trials), B vs. placebo (2 trials), A vs. B (1 trial), C vs. A (1 trial), and D vs. B (1 trial). No trial directly compared C to D. Can NMA estimate the C vs. D effect, and what is the evidence pathway?"
+- question: "Four antidepressants have been studied: A vs. placebo (3 trials), B vs. placebo (2 trials), A vs. B (1 trial), C vs. A (1 trial), and D vs. B (1 trial). No trial directly compared C to D. Can NMA estimate the C vs. D effect, and what is the evidence pathway?"
   type: multiple-choice
   options:
     - "No — NMA requires at least one direct comparison between all treatment pairs"

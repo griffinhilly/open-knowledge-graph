@@ -1,0 +1,84 @@
+domains/health-and-human-development/biostatistics/adaptive-trial-designs.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/adaptive-trial-designs.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/bayesian-biostatistics.md	how	4	0	ok	reworked: Beta(8,14) mean 0.364; Beta(9,21) mean 0.300; at 14/40 means 0.357 vs 0.320, so closer
+domains/health-and-human-development/biostatistics/bayesian-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/causal-inference-methods-biostatistics.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/causal-inference-methods-biostatistics.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/clinical-trial-design-intro.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/clinical-trial-design-intro.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/competing-risks-analysis-biostatistics.md	how	3	0	ok	reworked: 1-KM = 1 - (3/4)(1/2) = 0.625; CIF = 1/4 + (1/2)(1/2) = 0.50; cancer CIF 0.25, overall 0.75 checks
+domains/health-and-human-development/biostatistics/competing-risks-analysis-biostatistics.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/cox-proportional-hazards-detailed.md	how	3	0	ok	reworked: 2/(1+2+3) = 1/3
+domains/health-and-human-development/biostatistics/cox-proportional-hazards-detailed.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/diagnostic-test-evaluation.md	how	4	0	ok	reworked: 1% prev 95 TP, 495 FP, PPV 95/590 = 16.1%; 20% prev 1,900 TP, 400 FP, PPV 1900/2300 = 82.6%
+domains/health-and-human-development/biostatistics/diagnostic-test-evaluation.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/difference-in-differences-biostatistics.md	how	3	0	ok	reworked: (40-50)-(27-30) = -7
+domains/health-and-human-development/biostatistics/difference-in-differences-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/generalized-estimating-equations.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/generalized-estimating-equations.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/group-sequential-methods.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/group-sequential-methods.md	mis	8	0	ok	0.14 for five looks at nominal 0.05 matches Armitage-McPherson-Rowe (0.142)
+domains/health-and-human-development/biostatistics/instrumental-variables-biostatistics.md	how	3	0	ok	reworked: Wald 4/40 = 0.10
+domains/health-and-human-development/biostatistics/instrumental-variables-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/interrupted-time-series-biostatistics.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/interrupted-time-series-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/joint-longitudinal-survival-models.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/joint-longitudinal-survival-models.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/log-rank-test.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/log-rank-test.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/logistic-regression-biostatistics.md	how	4	0	ok	reworked: exp(0.08) = 1.083; 0.10 -> 0.1074 (+0.74 pt); 0.50 -> 0.5200 (+2.0 pt)
+domains/health-and-human-development/biostatistics/logistic-regression-biostatistics.md	mis	6	0	ok	exp(0.8) = 2.23
+domains/health-and-human-development/biostatistics/meta-analysis-biostatistics.md	how	4	0	ok	reworked: FE 42.5/150 = 0.283; RE weights 20/12.5/12.5, 15.25/45 = 0.339 (tau^2 = 0.04 is posited, not estimated; DL would give about 0.003)
+domains/health-and-human-development/biostatistics/meta-analysis-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/mixed-effects-models-biostatistics.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/mixed-effects-models-biostatistics.md	mis	8	1	fixed	bullet 4 treated a contested choice (maximal vs parsimonious random effects; Barr et al. 2013 vs Matuschek et al. 2017) as a settled misconception; correction now says slopes need within-cluster variation and gives both sides
+domains/health-and-human-development/biostatistics/multiple-imputation.md	how	3	0	ok	Rubin's rules (1 + 1/m) factor correct
+domains/health-and-human-development/biostatistics/multiple-imputation.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/multiple-testing-corrections.md	how	4	0	ok	reworked: Bonferroni 0.005 keeps 0.001, 0.004; BH thresholds 0.005/0.010/0.015/0.020 keep four (0.020 <= 0.020), 0.030 > 0.025
+domains/health-and-human-development/biostatistics/multiple-testing-corrections.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/network-meta-analysis.md	how	4	0	ok	reworked: ln2 - ln1.5 = 0.288, OR 1.33; SE sqrt(0.08) = 0.283
+domains/health-and-human-development/biostatistics/network-meta-analysis.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	how	3	0	ok	[-9,-1] vs margin -10 is non-inferior
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/poisson-regression-biostatistics.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/poisson-regression-biostatistics.md	mis	8	0	ok	exp(0.15) = 1.162
+domains/health-and-human-development/biostatistics/power-and-sample-size.md	how	4	0	ok	reworked: 2.80^2 = 7.84; 2 x 7.84 x 100/25 = 62.7 -> 63; /6.25 = 250.9 -> 251; ratio 4
+domains/health-and-human-development/biostatistics/power-and-sample-size.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/propensity-score-methods-biostatistics.md	how	3	0	ok	reworked: weights 1/0.9 = 1.11, 1/0.1 = 10, 1/(1-0.9) = 10, 1/(1-0.1) = 1.11
+domains/health-and-human-development/biostatistics/propensity-score-methods-biostatistics.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/roc-curves-biostatistics.md	how	3	0	ok	4 x 6 = 24 pairs; "step curve" is exact only without case/non-case ties (ties give a diagonal segment), left as is
+domains/health-and-human-development/biostatistics/roc-curves-biostatistics.md	mis	6	0	ok
+domains/health-and-human-development/biostatistics/study-design-biostatistics.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/study-design-biostatistics.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/survival-analysis-kaplan-meier.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/survival-analysis-kaplan-meier.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/time-varying-covariates.md	how	3	0	ok
+domains/health-and-human-development/biostatistics/time-varying-covariates.md	mis	8	0	ok
+domains/health-and-human-development/biostatistics/competing-risks-analysis-biostatistics.md	old:q:1:explanation	1	1	fixed	writer flag 1 confirmed: cutting cardiac hazard or raising cancer hazard both lower cardiac CIF, so the cardiac subdistribution HR shows more benefit, not less; replaced with the two textbook cases (competing hazard only lowers the cardiac SHR; cardiac-only benefit can raise the cancer SHR)
+domains/health-and-human-development/biostatistics/competing-risks-analysis-biostatistics.md	old:explainer	1	1	fixed	para 4 same backwards example; rewritten as cardiac-only treatment raising the cancer subdistribution hazard with no cancer cause-specific effect
+domains/health-and-human-development/biostatistics/log-rank-test.md	old:q:2:answer	1	1	fixed	writer flag 2 confirmed: "requires PH" keyed true while its own explanation says valid without PH; key set to false and explanation now opens "False as stated"
+domains/health-and-human-development/biostatistics/log-rank-test.md	old:q:3:answer	1	1	fixed	writer flag 3 confirmed: statistic sums O-E then squares the sum; CLT makes the sum normal and its standardized square chi-squared (1 df, k-1 for k groups)
+domains/health-and-human-development/biostatistics/log-rank-test.md	old:q:3:explanation	1	1	fixed	"Pearson chi-squared at each event time and summed" has the same sum-of-squares error; now the Mantel-Haenszel analogy (sum first, square after)
+domains/health-and-human-development/biostatistics/group-sequential-methods.md	old:explainer	3	3	fixed	writer flag 4 confirmed: 23% assumed independent looks, conflicting with the Core Idea's 14%; both now given with the reason. Pocock is a constant nominal level about 0.016 for 5 looks, not alpha/k = 0.01. Lan-DeMets OBF-type and Pocock-type functions approximate, not reproduce, the fixed boundaries
+domains/health-and-human-development/biostatistics/bayesian-biostatistics.md	old:q:2:explanation	1	1	fixed	contested (likelihood principle vs operating characteristics); key left true, explanation hedged: posterior meaning is unaffected by looks, but a posterior-threshold stopping rule has a frequentist false-positive rate that rises with looks and regulators ask for simulations
+domains/health-and-human-development/biostatistics/bayesian-biostatistics.md	old:explainer	2	2	fixed	para 4 "does not suffer from multiple testing penalties" hedged the same way; "becoming standard in oncology" softened to "increasingly used"
+domains/health-and-human-development/biostatistics/clinical-trial-design-intro.md	old:explainer	1	1	fixed	blinding "eliminates the placebo effect" -> makes it equal across arms
+domains/health-and-human-development/biostatistics/clinical-trial-design-intro.md	old:q:1:explanation	1	0	fixed	"triple-blinding" usage varies; hedged to "sometimes called"
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	old:core	1	1	fixed	contested: "per-protocol is typically primary" hedged to PP carrying at least equal weight, with guidelines asking for NI in both (ICH E9 says the full analysis set is generally not conservative in NI; EMA/CONSORT/FDA ask for both)
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	old:q:1:explanation	1	1	fixed	same hedge; adds that PP has its own selection bias; key false kept (ITT is not simply primary as in superiority trials)
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	old:q:2:explanation	1	1	fixed	"a process called constancy assumption analysis" -> constancy is an assumption (control's effect in the new trial matches its historical effect)
+domains/health-and-human-development/biostatistics/non-inferiority-trials.md	old:explainer	1	1	fixed	para 4 "per-protocol is the primary analysis" hedged as in Core Idea
+domains/health-and-human-development/biostatistics/power-and-sample-size.md	old:q:1:explanation	1	1	fixed	50% power -> expected z 1.96; x sqrt2 = 2.77; power Phi(0.81) = 0.79; "roughly 70%" -> "roughly 80%"
+domains/health-and-human-development/biostatistics/multiple-testing-corrections.md	old:q:1:explanation	1	1	fixed	Bonferroni "assumes worst-case independence" -> rests on the union bound, valid under any dependence
+domains/health-and-human-development/biostatistics/diagnostic-test-evaluation.md	old:core	1	1	fixed	"intrinsic properties" hedged: prevalence-independent but can shift with disease spectrum
+domains/health-and-human-development/biostatistics/diagnostic-test-evaluation.md	old:explainer	1	1	fixed	"remain the same regardless of who is being tested" -> do not depend on prevalence but can shift with disease spectrum
+domains/health-and-human-development/biostatistics/multiple-imputation.md	old:core	1	1	fixed	"MCAR required by complete-case analysis" -> "generally needs"
+domains/health-and-human-development/biostatistics/multiple-imputation.md	old:q:0:explanation	1	1	fixed	"unbiased only under MCAR" -> guaranteed in general only under MCAR, plus the covariate-dependent-missingness exception for regression coefficients; key (MCAR) kept as best option
+domains/health-and-human-development/biostatistics/multiple-imputation.md	old:explainer	1	1	fixed	para 2 same hedge
+domains/health-and-human-development/biostatistics/survival-analysis-kaplan-meier.md	old:explainer	1	1	fixed	administrative censoring and loss to follow-up were contrasted as if only the latter were right-censoring; now "Both kinds are right-censored"
+domains/health-and-human-development/biostatistics/survival-analysis-kaplan-meier.md	old:q:3:answer	1	1	fixed	"ignore censored subjects (treating missing data as events)" -> "count censored subjects as deaths"
+domains/health-and-human-development/biostatistics/meta-analysis-biostatistics.md	old:q:1:explanation	1	0	fixed	key (publication bias) kept; added that real small-study effects or chance also cause asymmetry, matching the new misconception bullet
+domains/health-and-human-development/biostatistics/meta-analysis-biostatistics.md	old:explainer	1	0	ok	para 3 narrow diamond with scattered studies holds for a fixed-effect diamond; true as a conditional description, not changed
+domains/health-and-human-development/biostatistics/generalized-estimating-equations.md	old:q:0:explanation	1	1	fixed	not flagged by writer: marginal OR is not the "difference in average log-odds" (averaging subject log-odds returns the conditional coefficient); now "log-odds of the population-average risk"
+domains/health-and-human-development/biostatistics/generalized-estimating-equations.md	old:explainer	1	1	fixed	para 3 same error, same fix
+domains/health-and-human-development/biostatistics/network-meta-analysis.md	old:q:0:question	1	1	fixed	not flagged by writer: stem said "Five antidepressants" but lists A, B, C, D plus placebo; now "Four"

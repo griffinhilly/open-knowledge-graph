@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Study design is the architecture of a research question — the plan that determines what data are collected, from whom, and in what structure. The fundamental distinction is between experimental designs (where the investigator assigns exposure, as in randomized trials) and observational designs (where exposure occurs naturally, as in cohort, case-control, and cross-sectional studies). Each design trades off internal validity, external validity, feasibility, and ethical constraints. Choosing the wrong design for a research question guarantees that no amount of sophisticated analysis can rescue the conclusions.
 
+## How It's Best Learned
+Take one question, such as whether smoking causes lung cancer, and sketch how each design would answer it: who is sampled, when exposure and outcome are measured, and which measure results. A table with columns for design, direction in time, measure of association and main bias makes the tradeoffs visible. Then classify a few published abstracts by design.
+
+## Common Misconceptions
+- Case-control studies cannot estimate any measure of association because they start from the outcome. (They estimate odds ratios, which approximate risk ratios when the disease is rare.)
+- A cross-sectional association shows which variable came first. (Exposure and outcome are measured together, so reverse causation cannot be ruled out.)
+- Every cohort study is prospective. (Retrospective cohorts use existing records to define exposure in the past and follow participants forward through the records to outcomes.)
+- Observational studies cannot support causal conclusions. (Cohort and case-control studies supplied strong causal evidence where randomization was impossible, as for smoking and lung cancer, though they need careful handling of confounding and bias.)
+
 ## Questions
 
 ```yaml

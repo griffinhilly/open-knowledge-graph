@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Statistical power is the probability of correctly rejecting a false null hypothesis — equivalently, the probability of detecting a real effect when one exists. Power depends on four interconnected quantities: the significance level (alpha), the sample size (n), the effect size (the magnitude of the true difference), and the variability of the outcome. Sample size calculations performed before a study begins determine how many subjects are needed to achieve adequate power (conventionally 80% or higher) for a clinically meaningful effect size. An underpowered study wastes resources by being unable to detect effects that matter; an overpowered study wastes resources by enrolling more subjects than necessary and potentially detecting effects too small to be clinically relevant.
 
+## How It's Best Learned
+Use the normal-approximation formula for comparing two means: n per group ≈ 2(1.96 + 0.84)²σ²/Δ² for two-sided α = 0.05 and 80% power. With σ = 10 mmHg and Δ = 5 mmHg, n = 2 × 7.84 × 100/25 ≈ 63 per group. Halve Δ to 2.5 mmHg and n rises to about 251, four times as many. Then vary σ and α to see how each moves n.
+
+## Common Misconceptions
+- A non-significant result from a well-powered study proves there is no effect. (With 80% power there is still a 20% chance of missing the planned effect; the confidence interval shows which effects remain plausible.)
+- Doubling the sample size doubles the power. (The test statistic grows with √n, and power climbs along an S-shaped curve toward 1.)
+- Post-hoc power computed from the observed effect explains a null result. (It is determined by the p-value and adds no new information.)
+- Assuming a larger effect is a harmless way to make a study affordable. (If the true effect is smaller, the study will be underpowered, because the required n scales with 1/Δ².)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Statistical power is the probability of correctly rejecting a false null hypothe
 - question: "Holding alpha, effect size, and variability constant, doubling the sample size will double the statistical power of a study."
   type: true-false
   answer: false
-  explanation: "Power does not scale linearly with sample size. Power depends on the square root of n (because standard errors decrease proportionally to 1/sqrt(n)), so doubling n increases the test statistic by a factor of sqrt(2) ≈ 1.41, not 2. If a study at n = 50 has 50% power, doubling to n = 100 might raise power to roughly 70%, not 100%. The relationship is nonlinear, and the marginal gain from additional subjects diminishes as power approaches 100%."
+  explanation: "Power does not scale linearly with sample size. Power depends on the square root of n (because standard errors decrease proportionally to 1/sqrt(n)), so doubling n increases the test statistic by a factor of sqrt(2) ≈ 1.41, not 2. If a study at n = 50 has 50% power, doubling to n = 100 might raise power to roughly 80%, not 100%. The relationship is nonlinear, and the marginal gain from additional subjects diminishes as power approaches 100%."
 
 - question: "A researcher calculates that she needs 200 subjects per group to detect a 10-point difference with 80% power. She can only recruit 100 per group. Rather than reducing the study, she decides to increase alpha from 0.05 to 0.10 to compensate. Is this a valid strategy?"
   type: multiple-choice

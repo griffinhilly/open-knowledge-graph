@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Survival analysis studies time-to-event outcomes — time to death, disease recurrence, or hospital readmission. The defining challenge is censoring: some subjects have not yet experienced the event when observation ends, so their true event times are unknown but known to exceed the censored time. The Kaplan-Meier estimator is a nonparametric method that estimates the survival function S(t) — the probability of surviving beyond time t — by computing the cumulative product of conditional survival probabilities at each observed event time. It produces the characteristic step-function survival curve that declines at each event, properly accounting for censored observations by removing them from the risk set without treating them as events.
 
+## How It's Best Learned
+Compute a Kaplan-Meier curve by hand for about eight patients with a mix of deaths and censoring. Write one row per event time with the number at risk, the deaths, (n − d)/n and the running product, then draw the step curve with tick marks at censoring times. Compare it with the naive answer from dropping censored patients.
+
+## Common Misconceptions
+- Censored patients should be dropped from the analysis. (They are known to have survived up to their censoring time, and KM keeps them in the risk set until then.)
+- Two KM curves that look far apart show a significant difference. (KM is descriptive; a test such as the log-rank test is needed to judge chance.)
+- The right-hand end of a KM curve is as reliable as the start. (Few patients remain at risk late in follow-up, so late estimates have wide intervals and a flat tail may reflect small numbers.)
+- Median survival is the average of the observed survival times. (It is the time at which the KM curve falls to 0.5; averaging observed times ignores censoring.)
+
 ## Questions
 
 ```yaml
@@ -53,13 +62,13 @@ Survival analysis studies time-to-event outcomes — time to death, disease recu
 
 - question: "Why does the Kaplan-Meier estimator use a product of conditional probabilities rather than simply dividing the number of survivors by the total number of subjects at each time point?"
   type: short-answer
-  answer: "Censoring changes the number of subjects at risk over time. A simple proportion (survivors / total enrolled) would either ignore censored subjects (underestimating survival by treating missing data as events) or count them as alive (overestimating survival by assuming they all survived). The product-limit approach computes the conditional probability of surviving each event time given survival up to that point, using only subjects still at risk. Multiplying these conditional probabilities gives the cumulative survival probability that correctly accounts for the changing risk set."
+  answer: "Censoring changes the number of subjects at risk over time. A simple proportion (survivors / total enrolled) would either count censored subjects as deaths (underestimating survival) or count them as alive (overestimating survival by assuming they all survived). The product-limit approach computes the conditional probability of surviving each event time given survival up to that point, using only subjects still at risk. Multiplying these conditional probabilities gives the cumulative survival probability that correctly accounts for the changing risk set."
   explanation: "At each event time t_i, the KM estimator computes (n_i - d_i)/n_i, where n_i is the number at risk (alive and uncensored just before t_i) and d_i is the number of events at t_i. The cumulative product S(t) = product of all these conditional survival probabilities up to time t. Censored subjects reduce n_i at the time of censoring but never appear in d_i. This product-limit formula was proposed by Kaplan and Meier in 1958 and remains the standard nonparametric survival estimator."
 ```
 
 ## Explainer
 
-Standard statistical methods assume you observe the outcome for every subject, but time-to-event data violates this assumption. In a 5-year clinical trial, some patients die (the event of interest), some are still alive when the trial ends (administratively censored), and some are lost to follow-up before the trial ends (right-censored). You know these censored patients survived at least until they were last observed, but you do not know their true event time. Ignoring censored observations — either by excluding them or by treating them as events — introduces serious bias. Survival analysis methods exist precisely to handle this incomplete information.
+Standard statistical methods assume you observe the outcome for every subject, but time-to-event data violates this assumption. In a 5-year clinical trial, some patients die (the event of interest), some are still alive when the trial ends (administratively censored), and some are lost to follow-up before the trial ends. Both kinds are right-censored. You know these censored patients survived at least until they were last observed, but you do not know their true event time. Ignoring censored observations — either by excluding them or by treating them as events — introduces serious bias. Survival analysis methods exist precisely to handle this incomplete information.
 
 The **Kaplan-Meier estimator** constructs the survival function S(t) — the probability of surviving beyond time t — without assuming any particular distributional form. At each observed event time, it computes the conditional probability of surviving past that time given survival up to it: (number at risk - number of events) / number at risk. The cumulative survival probability is the product of all these conditional probabilities up to time t. The resulting **step function** starts at S(0) = 1 and decreases at each event time. Censored observations reduce the risk set (the denominator) at the censoring time but do not cause a step down — they contribute information about survival up to the moment they were last observed.
 

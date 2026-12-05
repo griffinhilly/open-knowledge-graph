@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Causal inference in biostatistics formalizes the question "does X cause Y?" using the potential outcomes framework (Rubin causal model): each subject has a potential outcome under treatment Y(1) and under control Y(0), but only one is observed — the fundamental problem of causal inference. The average treatment effect (ATE) is E[Y(1) - Y(0)]. In randomized trials, randomization ensures that observed treatment groups estimate potential outcomes without bias. In observational studies, confounding (common causes of treatment and outcome) prevents direct causal interpretation. Causal inference methods — propensity scores, instrumental variables, difference-in-differences, regression discontinuity — each address confounding under different assumptions. Directed acyclic graphs (DAGs) provide a visual language for encoding causal assumptions and identifying what must be adjusted for to estimate causal effects.
 
+## How It's Best Learned
+Draw the DAG before touching the data. For exercise and heart disease, add nodes for socioeconomic status (confounder), blood pressure (mediator) and hospital admission (collider), list every path from exercise to heart disease, and mark each open or blocked. Then write a potential-outcomes table for six imaginary patients with both Y(1) and Y(0) filled in, and hide one value per row to see what real data show.
+
+## Common Misconceptions
+- Adjusting for more variables always reduces bias. (Adjusting for a collider opens a spurious path, and adjusting for a mediator removes part of the effect being estimated.)
+- The average treatment effect tells you how each patient responds. (The ATE is a population average of Y(1) − Y(0); individual effects can vary and are never observed directly.)
+- A method such as propensity scores or instrumental variables removes the need for assumptions. (Each method rests on its own untestable assumption: no unmeasured confounding, a valid instrument, or parallel trends.)
+
 ## Questions
 
 ```yaml

@@ -31,6 +31,14 @@ status: validated
 ## Core Idea
 The Cox proportional hazards model relates the hazard (instantaneous event rate) to covariates without specifying the baseline hazard function: h(t|X) = h_0(t) × exp(beta_1*x_1 + ... + beta_k*x_k). This semi-parametric structure separates the time dependence (absorbed into the unspecified h_0(t)) from the covariate effects (the exponential term). Exponentiated coefficients exp(beta_j) are hazard ratios — the multiplicative change in the instantaneous event rate per unit increase in x_j. The proportional hazards assumption requires that these hazard ratios remain constant over time: the curves for different covariate values can never cross on the hazard scale. Estimation uses partial likelihood, which depends only on the ordering of event times and eliminates h_0(t), making the model remarkably flexible yet powerful.
 
+## How It's Best Learned
+Work the partial likelihood for a tiny risk set. If three patients are at risk when the first death occurs and their relative hazards exp(Xβ) are 1, 2 and 3, the chance the death belongs to the second patient is 2/(1+2+3) = 1/3, whatever h_0(t) is. Then fit a Cox model to a real survival data set and plot each covariate's Schoenfeld residuals against time.
+
+## Common Misconceptions
+- A hazard ratio of 0.75 means a 25% lower chance of dying during the study. (It is a ratio of instantaneous event rates; turning it into a survival probability or a median survival time requires the baseline hazard.)
+- The Cox model makes no assumptions because the baseline hazard is left unspecified. (It assumes each covariate multiplies the hazard by a factor that is constant over time and that the log-hazard is linear in the covariates as entered.)
+- A non-significant test of proportional hazards confirms the assumption. (With few events the test has little power; plots of Schoenfeld residuals or log-log curves should be inspected as well.)
+
 ## Questions
 
 ```yaml

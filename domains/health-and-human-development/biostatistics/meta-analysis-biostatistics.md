@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Meta-analysis statistically combines the results of multiple independent studies addressing the same research question to produce a single, more precise summary estimate. It weights each study inversely proportional to its variance (larger, more precise studies get more weight) and produces a pooled effect size with a narrower confidence interval than any individual study. The critical choice is between a fixed-effect model (assumes all studies estimate the same true effect) and a random-effects model (assumes study-specific true effects drawn from a distribution, with between-study heterogeneity). The I-squared statistic quantifies the proportion of total variability due to heterogeneity rather than sampling error. Meta-analyses are threatened by publication bias (studies with positive results are more likely to be published) and require systematic review methodology to identify all relevant studies, not just the convenient ones.
 
+## How It's Best Learned
+Pool three studies by hand: estimates 0.2, 0.5 and 0.4 with standard errors 0.1, 0.2 and 0.2. Inverse-variance weights of 100, 25 and 25 give a fixed-effect estimate of about 0.28. Adding a between-study variance of 0.04 changes the weights to 20, 12.5 and 12.5 and the estimate to about 0.34, which shows random effects evening out the weights.
+
+## Common Misconceptions
+- I² measures how much the true effects differ. (I² is the share of observed variability due to heterogeneity and depends on study precision; the between-study variance τ² describes the spread of true effects on the effect scale.)
+- A random-effects model solves heterogeneity. (It widens the uncertainty to reflect heterogeneity, but the pooled mean may still be a poor summary; subgroup analysis or meta-regression should look for its sources.)
+- An asymmetric funnel plot proves publication bias. (Asymmetry shows small studies reporting different effects; publication bias is one cause, but real differences between small and large studies, or chance, can also produce it.)
+- Pooling more studies gives a more trustworthy answer. (Pooling a biased or selectively published set gives a precise estimate of a biased quantity; a systematic search matters as much as the arithmetic.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ Meta-analysis statistically combines the results of multiple independent studies
     - "The treatment is more effective in small studies"
     - "The meta-analysis included too many studies"
   answer: 1
-  explanation: "A symmetric funnel plot is expected when published studies represent all conducted studies: small studies scatter widely around the pooled estimate, and large studies cluster tightly. Asymmetry — particularly an absence of small studies with small or negative effects — suggests publication bias: those studies were conducted but their results were not published because they were not statistically significant or were perceived as uninteresting. Statistical tests (Egger's test, Begg's test) and trim-and-fill methods can assess and partially adjust for this bias."
+  explanation: "A symmetric funnel plot is expected when published studies represent all conducted studies: small studies scatter widely around the pooled estimate, and large studies cluster tightly. Asymmetry — particularly an absence of small studies with small or negative effects — suggests publication bias: those studies were conducted but their results were not published because they were not statistically significant or were perceived as uninteresting. Statistical tests (Egger's test, Begg's test) and trim-and-fill methods can assess and partially adjust for this bias. Asymmetry can also come from a real small-study effect (for example, smaller trials enrolling higher-risk patients or using weaker methods) or from chance, so it suggests publication bias without proving it."
 
 - question: "A fixed-effect meta-analysis assumes all studies share a single true effect size, while a random-effects model assumes study-specific true effects drawn from a distribution. When there is substantial heterogeneity, the fixed-effect model gives too much weight to large studies."
   type: true-false

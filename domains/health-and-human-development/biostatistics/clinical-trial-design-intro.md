@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 A clinical trial is a prospective experiment in which an investigator assigns an intervention (drug, device, behavioral strategy) to human subjects and measures the effect on a health outcome. The gold standard is the randomized controlled trial (RCT), which uses randomization to ensure treatment groups are comparable, blinding to prevent bias in assessment, and pre-specified endpoints to prevent data-driven hypothesis selection. Trials proceed through phases: Phase I (safety/dosing), Phase II (efficacy signals), and Phase III (confirmatory efficacy). Key design elements include the intention-to-treat principle (analyzing subjects by assigned group regardless of compliance), equipoise (genuine uncertainty about which treatment is better), and pre-registration of the analysis plan to prevent p-hacking.
 
+## How It's Best Learned
+Read the CONSORT flow diagram of one published randomized trial and mark where randomization, allocation, loss to follow-up and analysis happen. Then say which patients the intention-to-treat and per-protocol analyses would include, and why the groups compared in the per-protocol analysis may no longer be comparable. A one-line summary of each phase (question asked, typical endpoint) completes the picture.
+
+## Common Misconceptions
+- Randomization guarantees the groups are identical at baseline. (It balances them on average; chance imbalances occur in any single trial, which is why baseline characteristics are reported in Table 1.)
+- Patients who stopped the drug should be dropped because they never got the treatment. (Dropping them breaks the randomization, since people who stop often differ from those who continue; intention-to-treat keeps them in their assigned group.)
+- Blinding matters only for the patient. (Clinicians and outcome assessors who know the assignment can change co-treatment, monitoring and judgment of subjective outcomes.)
+- A positive Phase II trial shows the drug works. (Phase II gives preliminary efficacy signals and dose information; confirmatory evidence usually comes from larger Phase III trials.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ A clinical trial is a prospective experiment in which an investigator assigns an
     - "It prevents the physician from giving the active drug to sicker patients"
     - "It reduces the sample size needed for adequate power"
   answer: 0
-  explanation: "An unblinded physician may unconsciously provide more careful monitoring, additional treatments, or more optimistic outcome assessments to patients in the active group — or may set a lower threshold for detecting side effects. These differential behaviors bias the comparison. Blinding the outcome assessor (triple-blinding) adds another layer of protection when outcomes involve subjective judgment (e.g., a radiologist reading scans should not know which group the patient is in)."
+  explanation: "An unblinded physician may unconsciously provide more careful monitoring, additional treatments, or more optimistic outcome assessments to patients in the active group — or may set a lower threshold for detecting side effects. These differential behaviors bias the comparison. Blinding the outcome assessor (sometimes called triple-blinding, though usage of that term varies) adds another layer of protection when outcomes involve subjective judgment (e.g., a radiologist reading scans should not know which group the patient is in)."
 
 - question: "Randomization in a clinical trial ensures that treatment groups will be exactly identical in all baseline characteristics."
   type: true-false
@@ -70,6 +79,6 @@ Clinical trials are the most powerful tool for establishing whether a medical in
 
 The **phases** of clinical development reflect an increasing investment of resources matched to increasing confidence. **Phase I** trials enroll small numbers of healthy volunteers (or patients with no other options, in oncology) to establish safety, tolerability, and dosing. **Phase II** trials test the drug in patients with the target condition to assess preliminary efficacy and refine the dose. **Phase III** trials are the confirmatory step: large, randomized, usually multi-center studies designed to provide definitive evidence of efficacy. Only after a successful Phase III trial does a drug typically receive regulatory approval. Phase IV trials (post-marketing surveillance) monitor for rare adverse effects in broader populations after approval.
 
-**Blinding** prevents bias in treatment administration and outcome assessment. In a double-blind trial, neither the patient nor the treating physician knows the assignment. This eliminates the placebo effect (patient expectations improving outcomes) and assessment bias (physicians interpreting ambiguous outcomes more favorably for the treatment they believe in). When blinding is impossible (surgical trials, behavioral interventions), blinded outcome assessment by independent evaluators provides partial protection.
+**Blinding** prevents bias in treatment administration and outcome assessment. In a double-blind trial, neither the patient nor the treating physician knows the assignment. This makes the placebo effect (patient expectations improving outcomes) equal across arms and eliminates assessment bias (physicians interpreting ambiguous outcomes more favorably for the treatment they believe in). When blinding is impossible (surgical trials, behavioral interventions), blinded outcome assessment by independent evaluators provides partial protection.
 
 The **intention-to-treat** (ITT) principle requires analyzing every randomized patient in the group to which they were assigned, regardless of whether they actually received or completed the treatment. This seems counterintuitive — why include patients who never took the drug? — but it preserves the randomization that makes the trial valid. Patients who discontinue treatment differ systematically from those who continue (they may be sicker, less motivated, or experiencing side effects). Excluding them creates selection bias that undoes the benefit of randomization. ITT estimates the real-world effect of a treatment policy ("offer this drug to patients") rather than the idealized effect ("give this drug to patients who tolerate it perfectly"), and the former is what clinicians and patients actually need to know.

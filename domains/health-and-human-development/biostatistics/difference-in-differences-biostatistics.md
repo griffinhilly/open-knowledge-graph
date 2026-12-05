@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Difference-in-differences (DiD) estimates causal effects by comparing the change in outcomes over time between a group affected by a treatment or policy (treatment group) and a group not affected (control group). The treatment effect is the difference in the before-to-after change between groups: (Y_treatment_after - Y_treatment_before) - (Y_control_after - Y_control_before). DiD removes both time-invariant group differences (the treatment group may have been sicker all along) and common time trends (both groups may have been improving). The critical assumption is **parallel trends**: in the absence of treatment, both groups would have experienced the same change over time. DiD is widely used in health policy evaluation — assessing the effects of smoking bans, Medicaid expansions, or new hospital regulations — because these policies create natural experiments where randomization is impossible.
 
+## How It's Best Learned
+Build a 2×2 table of group means and subtract twice. If ED visits per 1,000 go from 50 to 40 in expansion states and from 30 to 27 in non-expansion states, DiD = (40 − 50) − (27 − 30) = −7. Then plot several pre-policy years for both groups and check whether the lines ran parallel before the change.
+
+## Common Misconceptions
+- Parallel trends means the two groups must start at the same level. (Levels can differ; the assumption is that their changes over time would have matched without the policy.)
+- Parallel pre-policy trends prove the assumption holds. (They support it, but the assumption concerns the unobserved post-policy counterfactual and cannot be tested directly.)
+- A before-after change in the treated group alone estimates the policy effect. (That change mixes the policy with secular trends; the control group's change estimates the trend to subtract.)
+- With staggered adoption, a standard two-way fixed effects regression gives a clean average effect. (When adoption is staggered and effects change over time, that regression can use already-treated units as controls and give a misleading average; estimators built for staggered adoption avoid this.)
+
 ## Questions
 
 ```yaml

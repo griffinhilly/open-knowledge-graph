@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Logistic regression models binary outcomes (disease/no disease, death/survival) by relating the log-odds of the outcome to a linear combination of predictors: log(p/(1-p)) = beta_0 + beta_1*x_1 + ... + beta_k*x_k. The logit transformation maps probabilities from the bounded [0,1] interval to the unbounded real line, making linear modeling appropriate. Each coefficient beta_j represents the change in log-odds per unit increase in x_j, and exp(beta_j) gives the adjusted odds ratio — the multiplicative change in odds of the outcome for a one-unit increase in the predictor, holding all other variables constant. Logistic regression is estimated by maximum likelihood rather than least squares, and it is the workhorse model for binary health outcomes throughout clinical research and epidemiology.
 
+## How It's Best Learned
+Take one coefficient, such as 0.08 per BMI unit, and express it three ways: a log-odds change of 0.08, an odds ratio of exp(0.08) ≈ 1.083, and a change in predicted probability. From a baseline probability of 0.10, one BMI unit adds about 0.7 percentage points; from 0.50 it adds about 2.0. The gap shows why coefficients are read on the odds scale.
+
+## Common Misconceptions
+- The coefficient is the change in probability per unit of the predictor. (It is the change in log-odds; the change in probability depends on the starting probability.)
+- An odds ratio of 2 means the outcome is twice as likely. (The odds ratio approximates the risk ratio only when the outcome is rare; for common outcomes it lies further from 1 than the risk ratio.)
+- A coefficient near zero means a weak effect. (Its size depends on the predictor's units; 0.08 per BMI unit becomes 0.8 on the log-odds scale across 10 units, an odds ratio of about 2.2.)
+
 ## Questions
 
 ```yaml
