@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2483	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2484	RESTORE	-	high	'can seldom' garbled; explanation shows a closed form exists
+G2485	RESTORE	-	high	softened claim arguably true: generic weights give a unique MST
+G2486	RESTORE	-	high	'mainly when most exponents' garbled
+G2487	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2488	RESTORE	-	high	softened claim arguably true: method mostly taught for second order
+G2489	RESTORE	-	high	'should' ambiguous; explanation argues against requiring direct edges
+G2490	RESTORE	-	high	'should' reads as advice, arguably true; explanation argues against 'must'
+G2491	RESTORE	-	high	'typically congruent regardless' is muddled; explanation argues against 'always'
+G2492	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2493	RESTORE	-	medium	'generally' hedge arguable; explanation argues against 'always'
+G2494	RESTORE	-	high	'set of most points' garbled
+G2495	KEEP	-	medium	still clearly false: corresponding angles are congruent; explanation fits
+G2496	RESTORE	-	high	softened claim true: dilations with k not 1 generally change position
+G2497	REWRITE	In an isosceles triangle, the 'base angles' are always the two angles that appear at the bottom of the drawn figure.	medium	original true given its premise (vertex angle on top); rewrite drops the premise
+G2498	RESTORE	-	high	'most eight angles' garbled
+G2499	RESTORE	-	medium	'generally' hedge arguable; explanation argues against 'always'
+G2500	RESTORE	-	high	softened claim arguable: circumcenter is inside for every acute triangle
+G2501	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2502	RESTORE	-	high	'most sides equal (equilateral)' garbled
+G2503	RESTORE	-	high	'can seldom' garbled and arguably true: only squares qualify
+G2504	RESTORE	-	high	'primarily ... hardly anything else' garbled
+G2505	RESTORE	-	high	'you is expected to ... most three pairs' garbled
+G2506	RESTORE	-	high	'most corresponding sides' garbled
+G2507	RESTORE	-	high	'the sides is expected to' garbled
+G2508	RESTORE	-	high	'universal truth ... in most geometries' is self-contradictory
+G2509	RESTORE	-	high	'most three pairs' garbled
+G2510	RESTORE	-	high	'the triangles is expected to' garbled
+G2511	RESTORE	-	high	'most conditions ... very likely' changes claim; explanation argues against 'all'
+G2512	RESTORE	-	high	'nearly every graph' arguably true under Brooks; explanation targets 'every' and 'exactly'
+G2513	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2514	RESTORE	-	high	'should ... for most k' garbles the claim
+G2515	RESTORE	-	high	softened claim arguable; explanation argues against 'always'
+G2516	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2517	RESTORE	-	high	'mainly two possible values' garbled: Vizing gives exactly two
+G2518	KEEP	-	high	still clearly false: bipartite graphs never need Δ+1; explanation fits
+G2519	RESTORE	-	medium	'typically' hedge arguable; explanation argues against 'always'
+G2520	RESTORE	-	high	'mainly at k = 1 and k = n' garbled
+G2521	RESTORE	-	high	'can seldom' garbled
+G2522	RESTORE	-	high	'most graphs' arguable; explanation argues it holds only for bipartite graphs
+G2523	RESTORE	-	high	'usually' hedge arguable; explanation argues against 'always'
+G2524	RESTORE	-	high	'very difficult to avoid most bad events' garbled; explanation argues against 'impossible'
+G2525	RESTORE	-	medium	'both is expected to' garbled; note explanation's path example is muddled
+G2526	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2527	RESTORE	-	medium	'primarily' hedge arguable; explanation argues against 'only'
+G2528	RESTORE	-	high	'at most vertex' garbled
+G2529	RESTORE	-	high	'counts most possible colorings' garbled
+G2530	RESTORE	-	high	softened claim roughly true: bigger objects are generally longer
+G2531	RESTORE	-	high	softened claim true: big objects are generally heavier
+G2532	RESTORE	-	high	'is expected to recount' ambiguous; explanation argues against 'must'
+G2533	RESTORE	-	high	softened claim roughly true; explanation argues against 'always'
+G2534	RESTORE	-	high	'should weigh more' arguably true as an expectation
+G2535	KEEP	-	medium	still false: 'automatically' remains; explanation on separate skills fits
+G2536	RESTORE	-	high	softened claim arguably true; 'very little' garbles the reason
+G2537	RESTORE	-	medium	'typically' hedge arguable; explanation argues against 'always'
+G2538	KEEP	-	medium	still false: count is not the key need; explanation fits
+G2539	RESTORE	-	high	'generally ... no matter what' garbled
+G2540	RESTORE	-	high	'count most of them' garbled
+G2541	RESTORE	-	medium	'complete most of the steps' muddles claim; explanation is about order
+G2542	KEEP	-	medium	still clearly false; explanation on unequal groups fits
+G2543	KEEP	-	medium	still clearly false; orientation is not part of the definition
+G2544	RESTORE	-	high	softened claim true: large objects are generally heavier
+G2545	KEEP	-	high	first clause unchanged and false; explanation fits
+G2546	RESTORE	-	high	'typically preferable for large systems' arguably true; explanation argues against 'always'
+G2547	KEEP	-	high	still clearly false: QR is preferable; explanation fits
+G2548	KEEP	-	high	still clearly false: QR or SVD preferred; explanation fits
+G2549	RESTORE	-	high	'typically exists for any' garbled and arguably true for generic matrices
+G2550	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2551	RESTORE	-	medium	'typically' hedge arguable; explanation uses edge cases against 'always'
+G2552	RESTORE	-	high	'Most linearly independent set' garbled
+G2553	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2554	KEEP	-	medium	still false: orthogonal diagonalizability needs symmetry; explanation fits
+G2555	RESTORE	-	high	'most real eigenvalues is expected to' garbled
+G2556	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2557	KEEP	-	medium	still false: 'essentially the same' remains; explanation fits
+G2558	RESTORE	-	high	'can seldom' garbled
+G2559	RESTORE	-	high	'measure on most subsets' arguable; explanation argues against 'all'
+G2560	RESTORE	-	high	'collection of most subsets' garbled
+G2561	RESTORE	-	high	'supremum over most x' garbles uniform convergence
+G2562	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2563	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2564	RESTORE	-	high	'expected to be the main one' garbled
+G2565	RESTORE	-	high	softened claim arguably true: constructive proofs are usually preferred
+G2566	KEEP	-	high	codomain clause unchanged and false; explanation fits
+G2567	RESTORE	-	high	'true primarily when exactly one' garbled
+G2568	RESTORE	-	high	'should be tautologies (true in most circumstances)' garbled
+G2569	RESTORE	-	high	'holds for most n' garbles the claim
+G2570	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2571	RESTORE	-	high	'Most' changes the quantifier; explanation is about negating 'all'
+G2572	RESTORE	-	high	'nearly every pair ... should hold' garbled
+G2573	RESTORE	-	high	'deny most ... say most lack' garbles the quantifier claim
+G2574	RESTORE	-	high	'should' reads as advice; explanation argues against 'must'
+G2575	RESTORE	-	high	'should' reads as advice; explanation argues against 'must'
+G2576	JUDGE	-	high	original true since 0 is even; explanation self-contradicts ('wait — actually'); needs new stem and explanation
+G2577	RESTORE	-	high	'nearly every' arguable; explanation argues against 'every'
+G2578	RESTORE	-	high	'Most transitive relation' garbled
+G2579	RESTORE	-	high	softened claim arguably true: strong induction can be far more convenient
+G2580	RESTORE	-	medium	explanation contrasts 'every observed case'; softened 'nearly every' mismatches
+G2581	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2582	RESTORE	-	high	'primarily ... most satisfying P' garbled
+G2583	JUDGE	-	high	original arguably true: many cases give heuristic evidence; explanation's 'no evidence' claim is contestable
+G2584	RESTORE	-	high	'nearly every element of the empty set' garbled
+G2585	RESTORE	-	high	'should' reads as convention, arguably true; explanation argues against 'must'
+G2586	RESTORE	-	high	'generally ... regardless' garbled
+G2587	RESTORE	-	high	'over most of ℝ²' garbled
+G2588	RESTORE	-	high	softened claim arguable: common transformations have positive Jacobian
+G2589	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2590	RESTORE	-	high	'at most point ... very likely' garbled
+G2591	RESTORE	-	high	'is expected to' is vague; explanation argues against 'guaranteed'
+G2592	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2593	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2594	RESTORE	-	high	'along most straight line' garbled
+G2595	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2596	RESTORE	-	high	'Most critical point ... most point' garbled
+G2597	RESTORE	-	high	'generally' hedge arguable; explanation argues against 'always'
+G2598	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2599	RESTORE	-	high	'can primarily be' garbled
+G2600	RESTORE	-	high	'most point ... nearly every point' changes and garbles the claim
+G2601	RESTORE	-	high	'can mainly be used in one direction' arguable; explanation argues against 'only'
+G2602	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2603	RESTORE	-	high	'vectors ... is expected to' garbled
+G2604	RESTORE	-	medium	'largely ... interior is irrelevant' is self-contradictory
+G2605	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2606	RESTORE	-	high	softened claim true: explanation says virtually all Hessians are symmetric
+G2607	RESTORE	-	medium	'generally' claim true for nearly all functions; explanation argues against 'always'
+G2608	RESTORE	-	medium	'primarily the variable labels change' garbled
+G2609	RESTORE	-	high	'over most of ℝ²' garbled
+G2610	RESTORE	-	high	'nearly every straight line' garbled; explanation argues every line is insufficient
+G2611	RESTORE	-	high	softened claim true: mixed partials are typically equal
+G2612	RESTORE	-	high	'along most straight line' garbled
+G2613	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2614	RESTORE	-	high	'nearly every direction' garbled
+G2615	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2616	RESTORE	-	high	'should' ambiguous; explanation argues against 'must'
+G2617	RESTORE	-	high	'mostly separate ... no relationship' is self-contradictory
+G2618	RESTORE	-	high	'generally non-negative' arguable; explanation argues against 'always'
+G2619	RESTORE	-	high	'very likely' arguably true; explanation argues against 'guaranteed'
+G2620	RESTORE	-	high	'most prime p ... most positive integer n' garbled
+G2621	RESTORE	-	high	'substantially multiplicative ... primarily when' garbled
+G2622	KEEP	-	medium	still false even for every prime; explanation fits
+G2623	RESTORE	-	high	'generally holds' arguable; explanation argues against 'always'
+G2624	RESTORE	-	high	'is expected to' is vague; explanation argues against 'must'
+G2625	RESTORE	-	high	'nearly every progression ... primarily' garbled
+G2626	RESTORE	-	high	'mainly finitely many ... primes is expected to' garbled
+G2627	RESTORE	-	medium	'defined primarily for positive integers' arguable in elementary texts
+G2628	RESTORE	-	high	softened claim true: about 61% of pairs are coprime

@@ -57,7 +57,7 @@ Write the two parts under separate headings for a small claim such as "there is 
   answer: false
   explanation: "This is the key misconception about uniqueness proofs. You do not assume uniqueness — you prove it. The standard technique begins by assuming the opposite: suppose x and y are both solutions (possibly equal, possibly not). Then you derive x = y. If any two solutions must be equal, the solution is unique. Starting by assuming uniqueness would be circular; the proof works precisely because it makes no such assumption upfront."
 
-- question: "A proof that establishes existence automatically establishes uniqueness — if you can construct a specific object, it is expected to be the main one."
+- question: "A proof that establishes existence automatically establishes uniqueness — if you can construct a specific object, it must be the only one."
   type: true-false
   answer: false
   explanation: "Existence and uniqueness are entirely independent. Existence says 'at least one solution exists'; uniqueness says 'at most one solution exists.' A construction can yield one of many possible solutions. For example, x² = 4 has two real solutions (x = 2 and x = −2) — existence is trivial, but uniqueness fails. You can construct x = 2 without that being the only solution. This is why existence-and-uniqueness proofs require both components separately."
