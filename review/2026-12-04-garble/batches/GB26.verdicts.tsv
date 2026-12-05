@@ -1,0 +1,123 @@
+gid	verdict	new_stem	confidence	reason
+G3651	KEEP	-	high	still reversed: pluralistic ignorance is private doubt with public compliance; explanation fits
+G3652	RESTORE	-	high	'mainly genuine if' garbles the definition; explanation targets the strict 'only' criterion
+G3653	RESTORE	-	high	softened claim matches Festinger's similarity hypothesis; explanation argues against 'always'
+G3654	RESTORE	-	high	'generally improve' is arguable for simple tasks; explanation argues against universal improvement
+G3655	KEEP	-	medium	'equally strong' still false; favoritism outweighs hostility per explanation
+G3656	KEEP	-	medium	still false: effectiveness does not depend on requester intent; explanation fits
+G3657	RESTORE	-	high	'expected to harbor' is arguable given modest implicit-explicit correlation; explanation targets 'must'
+G3658	RESTORE	-	high	softening garbled the technique name to 'that's-not-most'
+G3659	RESTORE	-	high	'uniformly to most members regardless of gender' is muddled; original already hedged with 'typically'
+G3660	RESTORE	-	medium	'primarily' remote societies is historically arguable; explanation targets 'only'
+G3661	RESTORE	-	high	softened claim is arguably true; explanation argues against an absolute fast/slow split
+G3662	RESTORE	-	high	'most cultures' is arguable; explanation argues against assuming separation as universal
+G3663	RESTORE	-	medium	'universal scale on most societies' is incoherent; original reads cleanly
+G3664	RESTORE	-	medium	'single universal sequence' with 'most societies' is self-contradictory
+G3665	RESTORE	-	high	'rarely justified' is arguable; explanation argues against foreclosing all moral judgment
+G3666	RESTORE	-	high	'most societies' clashes with 'this cross-cultural universality'; explanation assumes universality
+G3667	RESTORE	-	high	garbled grammar: 'most society ultimately classifies'
+G3668	RESTORE	-	high	garbled 'can seldom think' mangles the strong Sapir-Whorf definition
+G3669	RESTORE	-	high	explanation argues against blanket 'accept everything', i.e. the 'all' wording
+G3670	RESTORE	-	medium	'mainly practical, not symbolic' becomes a weighting claim; explanation says material culture covers all objects
+G3671	RESTORE	-	medium	'automatically and largely ... most' is clumsy; explanation partly argues against complete understanding
+G3672	RESTORE	-	medium	'universal feature ... across most societies' is self-contradictory
+G3673	RESTORE	-	medium	'universal sequence that most societies pass through' is self-contradictory
+G3674	RESTORE	-	high	'mainly meaningful if' garbles the claim; explanation targets 'only'
+G3675	RESTORE	-	high	'universal ... in most societies' is contradictory and arguable (Murdock); explanation targets universality
+G3676	RESTORE	-	high	garbled grammar: 'replacing them most with'
+G3677	RESTORE	-	high	'generally empowering' is arguable; explanation only says resilience framing can obscure power
+G3678	RESTORE	-	high	explanation calls it a general tendency mistaken for a universal rule; softened version is true
+G3679	RESTORE	-	medium	'usually near markets' is arguable; explanation argues against a universal market preference
+G3680	RESTORE	-	high	'people of most genders' is odd; original already hedged and clearly false
+G3681	KEEP	-	medium	'no real influence' and 'no material basis' still false; explanation fits
+G3682	RESTORE	-	medium	'generally locate at transport minimum' is arguably true of Weber; original isolates the labor-cost error
+G3683	RESTORE	-	medium	'most poor countries equally' is awkward; original states the even-distribution error cleanly
+G3684	KEEP	-	medium	landscapes are not neutral before interpretation; still false and explanation fits
+G3685	RESTORE	-	medium	'generally more complete' is arguable; explanation argues against larger scale being better
+G3686	RESTORE	-	high	'universal description of how most cities' is self-contradictory
+G3687	RESTORE	-	high	garbled: 'playing mainly a minor supporting role'
+G3688	RESTORE	-	high	garbled: 'can mainly be properly understood at one scale'
+G3689	RESTORE	-	high	'typically preferable' is arguable; explanation says 'always preferable' is too strong
+G3690	RESTORE	-	high	softened claim is roughly what bargaining theory says; key now wrong
+G3691	RESTORE	-	medium	'irrelevant' then 'mainly ideas' is incoherent; original states the misreading cleanly
+G3692	RESTORE	-	high	'would typically find a settlement' is true under the bargaining model
+G3693	KEEP	-	medium	main claim (anocracies more peaceful than autocracies) still false; explanation fits
+G3694	RESTORE	-	high	garbled: 'mainly genuinely constrain'; explanation targets the 'only' realist position
+G3695	RESTORE	-	high	'typically a sign of lost control' is arguable; explanation says escalation is not inherently irrational
+G3696	RESTORE	-	medium	'irrelevant' then 'primarily ideas' is incoherent; original states the misreading cleanly
+G3697	RESTORE	-	high	softened claim is true: free trade generally benefits most participants
+G3698	RESTORE	-	high	garbled 'can seldom achieve'; softened claim is arguable
+G3699	KEEP	-	medium	'unlimited sovereignty' still false; non-refoulement is binding per explanation
+G3700	KEEP	-	medium	linkage still presented as cooperation-enabling, not fragile; explanation fits
+G3701	RESTORE	-	medium	'usually translate into more power' is arguably true; statement now half-true
+G3702	RESTORE	-	high	'rarely cooperate' is arguable; explanation argues cooperation is not impossible
+G3703	RESTORE	-	high	garbled: 'meets most four criteria'
+G3704	RESTORE	-	high	'generally produces better outcomes' is arguable; explanation frames a tradeoff
+G3705	RESTORE	-	high	voting is arguably the main form; explanation targets 'only'
+G3706	RESTORE	-	high	softened claim is true: most constitutional democracies have judicial review
+G3707	KEEP	-	medium	explanation says states routinely negotiate over positions; 'generally' still false
+G3708	RESTORE	-	high	garbled grammar: 'they is expected to do'
+G3709	RESTORE	-	high	softened claim is true for realists: cooperation under anarchy is very difficult
+G3710	RESTORE	-	high	softened claim is true: most modern democracies have constitutional review
+G3711	RESTORE	-	high	softened claim is close to commercial liberalism: interdependence raises war's cost
+G3712	RESTORE	-	medium	'share mainly a name' is unidiomatic; original 'share only a name' reads correctly
+G3713	KEEP	-	medium	'fully compatible' still false; explanation fits
+G3714	RESTORE	-	medium	'weak discipline across most periods' is arguably true historically
+G3715	RESTORE	-	high	garbled: 'one where mainly 20% are women'
+G3716	RESTORE	-	high	'generally coercive' is arguable; explanation argues against reducing all power to force
+G3717	RESTORE	-	high	'usually proceeds sequentially' is arguable; explanation argues against 'always'
+G3718	RESTORE	-	high	garbled: 'at most costs'
+G3719	RESTORE	-	high	'most traditions agree' is arguable; explanation cites one exception against 'all'
+G3720	RESTORE	-	medium	'typically correspond' is arguable; explanation argues against 'always'
+G3721	RESTORE	-	medium	'typically cheapest' becomes an arguable empirical claim; original states the conceptual error
+G3722	RESTORE	-	high	explanation argues against 'all language use'; 'most' is arguable
+G3723	RESTORE	-	medium	'ensure most perspectives are explored' is an odd goal; original reads cleanly
+G3724	RESTORE	-	high	garbled 'can seldom capture'; explanation targets 'qualitative only'
+G3725	RESTORE	-	medium	'ensures most topics are covered' is odd for a detailed guide; original reads cleanly
+G3726	RESTORE	-	medium	'generally preferable' is arguable; explanation says R-squared does not settle causal inference
+G3727	KEEP	-	high	qualitative research does not rely on significance thresholds; still false
+G3728	RESTORE	-	medium	'fairly across most subgroups' muddles the claim; explanation targets unequal subgroup error rates
+G3729	RESTORE	-	high	softened claim is arguably true: more studies generally improve precision
+G3730	RESTORE	-	high	'averaged across most values of M' is garbled; explanation targets the average interpretation
+G3731	RESTORE	-	high	'typically safe' is arguable; explanation argues against 'always safe'
+G3732	RESTORE	-	high	'usually most important' is arguable; explanation argues degree is not universally best
+G3733	RESTORE	-	high	'most forms' is arguable; explanation argues fixed effects is not a cure for all
+G3734	RESTORE	-	high	garbled 'can seldom generalize'; softened claim is arguable
+G3735	RESTORE	-	high	'could primarily have been produced' garbles the smoking-gun definition
+G3736	RESTORE	-	high	'typically biased' is arguable; explanation argues against blanket 'always'
+G3737	RESTORE	-	high	'usually more accurate' is arguable; explanation says neither extreme is always better
+G3738	KEEP	-	medium	'prevents any analyses beyond those specified' still false; explanation fits
+G3739	RESTORE	-	high	'typically more biased' is arguable; explanation argues against 'always'
+G3740	RESTORE	-	medium	'can primarily be detected' is awkward; original states the claim cleanly
+G3741	RESTORE	-	high	'most variation' clashes with 'without discarding any'; arguable since within-unit variation may dominate
+G3742	RESTORE	-	high	'mostly self-contained' approximates semi-autonomy and contradicts 'fully autonomous'
+G3743	KEEP	-	high	'should' still false: positivism does not prescribe quantitative methods
+G3744	RESTORE	-	high	'impractical' is arguable; explanation says mobility is possible but costly
+G3745	RESTORE	-	medium	'primarily ... primarily' repeats awkwardly; original reads cleanly
+G3746	RESTORE	-	high	softened claim is arguable; explanation targets 'nothing to say'
+G3747	RESTORE	-	medium	'primarily authoritarian' is arguable; original states the misconception cleanly
+G3748	KEEP	-	medium	relativist conclusion still false; explanation fits
+G3749	KEEP	-	medium	'directly and immediately' causation still false; explanation fits
+G3750	KEEP	-	medium	RCT is analytic not psychological; 'nearly every' still false
+G3751	RESTORE	-	high	'largely unreflexive' is arguable; Giddens contrasts degrees of reflexivity
+G3752	RESTORE	-	high	'same way in most settings' is arguable; explanation argues against uniformity
+G3753	RESTORE	-	high	garbled: 'can seldom be evaluated'
+G3754	KEEP	-	medium	'no material consequences' still false; explanation fits
+G3755	RESTORE	-	high	garbled: 'playing primarily a secondary role'
+G3756	KEEP	-	medium	rigid uniform transmission still produces brittleness; explanation fits
+G3757	RESTORE	-	high	'universal baseline ... across most societies' is self-contradictory
+G3758	KEEP	-	medium	75% conformed at least once; 'mainly weak-willed' still false
+G3759	RESTORE	-	medium	'treat most groups equally' is odd; original states the claim cleanly
+G3760	RESTORE	-	high	'most societies' is arguable given the public/domestic universality debate; explanation targets 'all'
+G3761	RESTORE	-	high	garbled: 'can seldom simultaneously benefit'
+G3762	KEEP	-	medium	biological-maturation driver still false; explanation fits
+G3763	RESTORE	-	medium	'income produces most other advantages' is arguable; original states the reductive claim cleanly
+G3764	RESTORE	-	high	garbled: 'you can mainly compare yourself'; explanation targets 'only'
+G3765	KEEP	-	medium	proportional wellbeing regardless of distribution still false; explanation fits
+G3766	RESTORE	-	medium	'uniquely ... primarily' contradicts itself
+G3767	RESTORE	-	high	'substantially free of constraints' is arguable; explanation targets 'completely free'
+G3768	RESTORE	-	high	'impractical' is arguable and awkward; explanation targets 'impossible'
+G3769	RESTORE	-	high	'generally more valid' is arguable for random samples; explanation argues against 'always'
+G3770	RESTORE	-	high	'bottom of most dimensions' implies some inconsistency, muddling Lenski's contrast
+G3771	RESTORE	-	medium	'inherently ... primarily' contradicts itself
+G3772	RESTORE	-	medium	'mostly passive' is arguable; statement now half-true
