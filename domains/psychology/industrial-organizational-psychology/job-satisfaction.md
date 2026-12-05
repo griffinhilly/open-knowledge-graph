@@ -20,7 +20,16 @@ status: validated
 # Job Satisfaction
 
 ## Core Idea
-Job satisfaction is an evaluative judgment about one's job — an attitude reflecting the degree to which people like or dislike their work. It can be measured globally (overall satisfaction) or as a profile of facet satisfactions (satisfaction with pay, supervision, coworkers, the work itself, promotion opportunities). The relationship between job satisfaction and job performance is positive but modest (r ≈ .30), debunking the simple "happy worker = productive worker" hypothesis while confirming that the relationship is real. Satisfaction has stronger relationships with withdrawal behaviors — absenteeism, turnover, and turnover intentions — making it practically important for retention.
+Job satisfaction is an evaluative judgment about one's job — an attitude reflecting the degree to which people like or dislike their work. It can be measured globally (overall satisfaction) or as a profile of facet satisfactions (satisfaction with pay, supervision, coworkers, the work itself, promotion opportunities). The relationship between job satisfaction and job performance is positive but modest (r ≈ .30), debunking the simple "happy worker = productive worker" hypothesis while confirming that the relationship is real. Satisfaction also predicts withdrawal behaviors — absenteeism, turnover, and especially turnover intentions — making it practically important for retention.
+
+## How It's Best Learned
+Rate a job you know on five facets (pay, supervision, coworkers, the work itself, promotion), then give one overall rating. Check which facets your overall rating seems to track. For each low facet, ask whether a job characteristic or your own disposition better explains it. Then decide what a manager could change based on this profile that a single overall score would not show.
+
+## Common Misconceptions
+- A happy worker is a productive worker. (Satisfaction and performance are positively related, but only modestly, at about r = .30, and the causal direction likely runs both ways.)
+- Satisfaction depends only on the job itself. (Stable traits such as negative affectivity also predict satisfaction, and people's satisfaction shows some consistency when they change jobs.)
+- High overall satisfaction means every part of the job is fine. (An employee can be satisfied overall but dissatisfied with one facet, such as pay, which is why facet measures are more diagnostic.)
+- Dissatisfied employees quit. (Whether they leave depends on available alternatives and accumulated investments, and many departures follow a specific shock rather than a gradual decline.)
 
 ## Questions
 

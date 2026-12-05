@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Personnel selection is the process of choosing individuals for employment based on their predicted job performance. It involves identifying relevant predictors (tests, interviews, work samples), measuring candidates on those predictors, and making hiring decisions using some combination rule. Effective selection requires that predictors are both valid (actually related to job performance) and legally defensible (based on job-relevant criteria established through job analysis). The core challenge is prediction under uncertainty: using limited information gathered before hiring to forecast performance that will unfold over months and years.
 
+## How It's Best Learned
+Design a selection system for one job, such as a firefighter or a call-center agent. Start from the job's main KSAOs, choose three predictors that measure different constructs, and decide whether to combine them with a compensatory rule or multiple hurdles. Then name the criterion you would collect after hiring to check whether the system actually predicts performance.
+
+## Common Misconceptions
+- A skilled interviewer can tell from a free-flowing conversation who will perform well. (Meta-analyses find unstructured interviews predict performance less well than structured interviews, work samples or cognitive ability tests.)
+- Adding more tests improves prediction. (A new predictor helps only if it has incremental validity, capturing performance variance the others miss; a second test of the same construct adds little.)
+- Years of experience is a strong guide to future performance. (Meta-analyses find experience predicts performance much more weakly than work samples or structured interviews.)
+- Validity is the only thing that matters when choosing a predictor. (Organizations also weigh adverse impact, cost, applicant reactions and legal defensibility.)
+
 ## Questions
 
 ```yaml
@@ -62,7 +71,7 @@ Personnel selection sits at the intersection of measurement science and practica
 
 The predictor-criterion framework organizes all of selection psychology. Predictors are the assessments administered to candidates: cognitive ability tests, personality inventories, structured interviews, work samples, assessment centers, biographical data, and more. Criteria are the outcomes the organization cares about: job performance ratings, sales figures, tenure, counterproductive behavior, and other indicators of success. The validation question is whether predictor scores actually predict criterion scores — and how well.
 
-Different predictors have different validity profiles. Meta-analyses by Schmidt and Hunter (1998) and subsequent updates have established a rough hierarchy: general cognitive ability (GCA) is the single strongest predictor of job performance across nearly all jobs, with validity coefficients around .50-.65 for complex jobs. Structured interviews, work sample tests, and integrity tests also show strong validity. Unstructured interviews, years of experience, and graphology perform much worse. But validity is only one consideration — organizations also care about applicant reactions, adverse impact (differential selection rates across demographic groups), cost, and legal defensibility.
+Different predictors have different validity profiles. Meta-analyses by Schmidt and Hunter (1998) established a rough hierarchy in which general cognitive ability (GCA) was the single strongest predictor of job performance across nearly all jobs, with validity coefficients around .50-.65 for complex jobs. A 2022 reanalysis by Sackett and colleagues, using different corrections for range restriction, estimated lower validities and ranked structured interviews above GCA, so the exact ordering is debated. Structured interviews, work sample tests, and integrity tests also show strong validity. Unstructured interviews, years of experience, and graphology perform much worse. But validity is only one consideration — organizations also care about applicant reactions, adverse impact (differential selection rates across demographic groups), cost, and legal defensibility.
 
 A critical concept is incremental validity: the extent to which a new predictor improves prediction beyond what existing predictors already provide. Because many predictors are correlated with each other (cognitive ability correlates with work sample performance, for instance), adding a second predictor does not simply add its validity to the first. The gain depends on how much unique variance it captures. This is why optimal selection batteries typically combine predictors that tap different constructs — for example, cognitive ability plus conscientiousness plus a structured interview — rather than stacking similar measures.
 

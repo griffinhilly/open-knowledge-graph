@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Workplace diversity refers to the representation of differences in demographic characteristics (race, gender, age, disability), deep-level attributes (values, personality, cognitive styles), and functional backgrounds within an organization. Research shows that diversity's effects on performance depend critically on context: diversity can enhance decision-making and creativity through broader information pools, but it can also increase conflict and reduce cohesion through intergroup bias and coordination difficulties. The key moderators are inclusion practices, task type (diversity benefits complex, creative tasks more than routine ones), and psychological safety. The shift from diversity to "diversity and inclusion" reflects the recognition that representation alone is insufficient — organizations must also create environments where all members can contribute fully.
 
+## How It's Best Learned
+Take one team decision, such as drawing up a hiring shortlist, and write out what the information/decision-making perspective and the social categorization perspective each predict will happen. List the moderators present: task type, inclusion climate, psychological safety and time spent working together. Decide which mechanism is likely to dominate, then propose one practice that would strengthen the information benefits.
+
+## Common Misconceptions
+- Diverse teams always outperform homogeneous ones. (Meta-analyses find small and variable average effects, because information benefits compete with social categorization costs depending on the task and climate.)
+- Hiring a diverse workforce is enough to get diversity's benefits. (Without inclusion, minority members may self-censor or be left out, so a demographically diverse group can function like a homogeneous one.)
+- Diversity means visible demographic differences. (It also covers deep-level attributes such as values, personality and knowledge, which tend to matter more as teams work together over time.)
+- Any diversity training reduces bias. (Heavy-handed training can provoke backlash, so effects depend on how the training is designed and delivered.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Organizational development (OD) is a planned, systematic approach to improving organizational effectiveness through the application of behavioral science knowledge. Rooted in Lewin's action research model and his three-stage change framework (unfreezing → changing → refreezing), OD uses diagnostic data to identify problems, designs interventions at the individual, group, or organizational level, and evaluates their effects. Key OD interventions include team building, survey feedback, process consultation, appreciative inquiry, and large-scale organizational redesign. The field rests on humanistic values — participation, empowerment, collaboration — and is distinguished from other approaches to organizational change by its emphasis on process, employee involvement, and systematic diagnosis.
 
+## How It's Best Learned
+Run a small survey feedback cycle with a group you belong to. Ask three anonymous questions about how the group works, share the results with everyone, and agree on one change together. A few weeks later, ask the same questions again. Mapping each step onto the action research cycle of diagnosis, intervention and evaluation shows why participation is built into OD.
+
+## Common Misconceptions
+- OD means any kind of organizational change. (OD is a specific approach: planned, based on behavioral science and systematic diagnosis, and built on employee participation; top-down restructuring without these features is a different approach.)
+- In OD, consultants diagnose the problem and hand down the solution. (In action research, organization members help collect and interpret data and design interventions, and the cycle repeats as evaluation feeds new diagnosis.)
+- OD interventions work only at the level of the whole organization. (Interventions range across levels, from individual coaching to team building to survey feedback and structural redesign.)
+
 ## Questions
 
 ```yaml

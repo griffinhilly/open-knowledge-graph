@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Team dynamics encompasses the psychological and behavioral processes that emerge when people work interdependently toward shared goals. Key phenomena include social loafing (reduced effort in groups), groupthink (premature consensus driven by cohesion pressure), process loss (coordination and motivation decrements that prevent teams from reaching their potential), and process gain (synergies where team output exceeds individual capabilities). The IPO (Input-Process-Output) model and its successors frame team effectiveness as a function of team composition and structure (inputs), interaction processes (communication, conflict, coordination), and emergent states (cohesion, trust, shared mental models) that collectively determine outcomes like performance, member satisfaction, and viability.
 
+## How It's Best Learned
+Map a team you know onto the IPO model: list its inputs (members, task, context), its processes and emergent states, and its outputs. Find one example of process loss and one of process gain, and name the input or process behind each. Then pick one groupthink safeguard, such as a devil's advocate, and predict how it would change the team's next big decision.
+
+## Common Misconceptions
+- A more cohesive team makes better decisions. (Cohesion can help coordination, but highly cohesive groups with directive leaders and little outside input are vulnerable to groupthink.)
+- Bigger teams get more done because they have more people. (Coordination costs and social loafing grow with team size, so larger teams often lose more to process loss.)
+- Social loafing happens because some people are lazy. (It arises largely when individual contributions are hard to identify, and it shrinks when contributions are made identifiable and the task feels meaningful.)
+- Diverse teams perform better by default. (Cognitive diversity supplies the raw material for process gain, but without good communication and psychological safety it can raise conflict without improving performance.)
+
 ## Questions
 
 ```yaml

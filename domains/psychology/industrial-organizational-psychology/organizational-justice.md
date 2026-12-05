@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Organizational justice is employees' perception of fairness in the workplace. Research distinguishes four dimensions: distributive justice (fairness of outcomes — pay, promotions, recognition), procedural justice (fairness of decision-making processes — consistency, accuracy, voice, correctability), interpersonal justice (treatment with dignity and respect), and informational justice (adequacy of explanations for decisions). Justice perceptions powerfully predict employee attitudes and behaviors: perceived injustice is associated with reduced commitment, increased withdrawal, counterproductive work behavior, and even retaliatory aggression. A key insight is that procedural justice often matters more than distributive justice — people can accept unfavorable outcomes if they believe the process was fair.
 
+## How It's Best Learned
+Take one decision, such as a denied promotion, and write four versions of how it was handled, each violating a different justice dimension while the other three stay fair. Predict how the employee would react to each, and whether the anger would target the supervisor or the organization. Then audit a real procedure, such as a course grading policy, against Leventhal's six rules.
+
+## Common Misconceptions
+- Fairness is about whether you got a good outcome. (People also judge the process and how they were treated, and procedural, interpersonal and informational justice each shape reactions apart from the outcome.)
+- A bad outcome will upset employees no matter how it was reached. (Under the fair process effect, unfavorable outcomes are much better tolerated when the procedure was consistent, accurate and gave people a voice.)
+- A fair distribution means everyone gets the same amount. (Equality is one allocation rule; equity, which ties outcomes to contributions, and need are others, and which one seems fair depends on the setting.)
+- If a decision is fair, explaining it does not matter. (Adequate, truthful explanations form a separate dimension, informational justice, which shapes reactions especially toward the decision-maker.)
+
 ## Questions
 
 ```yaml

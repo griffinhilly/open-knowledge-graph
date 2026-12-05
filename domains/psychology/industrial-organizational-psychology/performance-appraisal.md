@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Performance appraisal is the systematic evaluation of employee job performance against defined criteria. It serves both administrative purposes (pay, promotion, termination decisions) and developmental purposes (feedback, goal-setting, identifying training needs). The central measurement challenge is that job performance is a latent construct that must be inferred from observable indicators — and human raters introduce systematic biases (halo, leniency, central tendency, recency) that contaminate those measurements. Decades of research have focused on designing rating formats, training raters, and structuring appraisal processes to minimize these biases while maximizing the accuracy and utility of performance information.
 
+## How It's Best Learned
+Watch a short recorded work sample, such as a two-minute customer service call, and rate it on three dimensions using a plain 1–5 scale. Then build a simple BARS by writing a specific behavior for the low, middle and high anchor of each dimension, and rate the call again. Compare your ratings with another rater's under both formats and check each set for halo.
+
+## Common Misconceptions
+- Supervisor ratings are an objective record of performance. (Ratings are inferences about a latent construct and are open to halo, leniency, central tendency and recency errors.)
+- Teaching raters about rating errors makes their ratings accurate. (Rater error training can change error patterns without improving accuracy; frame-of-reference training, which gives raters a shared standard for each performance level, works better.)
+- One appraisal can serve pay decisions and development equally well. (When pay or promotion is at stake, raters tend to inflate ratings and employees become defensive, which undermines honest developmental feedback.)
+- Replacing annual reviews with frequent check-ins solves the problems of appraisal. (More frequent feedback can help, but the difficulty of observing and remembering behavior accurately remains.)
+
 ## Questions
 
 ```yaml

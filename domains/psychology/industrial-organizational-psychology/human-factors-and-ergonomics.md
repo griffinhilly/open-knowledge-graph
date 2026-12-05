@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Human factors and ergonomics (HFE) is the scientific discipline concerned with understanding human capabilities and limitations and applying that understanding to the design of systems, equipment, tasks, and environments to optimize human well-being and overall system performance. The field spans physical ergonomics (biomechanics, workstation design, musculoskeletal disorders), cognitive ergonomics (mental workload, decision-making, human-computer interaction), and organizational ergonomics (work system design, communication, teamwork). A central principle is that systems should be designed to fit human users rather than requiring humans to adapt to poorly designed systems — because when the design does not match human capabilities, errors, injuries, and inefficiency are the predictable result.
 
+## How It's Best Learned
+Pick a device people often misuse, such as a stove whose four knobs do not line up with its four burners. Watch a few people use it, classify each error as a slip, a lapse or a mistake, and propose a design change for each. Then compare your redesign with the usual alternatives of more training or a warning label.
+
+## Common Misconceptions
+- Most errors happen because workers are careless, so the fix is more training or discipline. (Human factors finds that most errors arise from designs that make them likely, and redesigning the system usually works better than demanding more vigilance.)
+- Ergonomics is about chairs and desks. (Physical ergonomics is one branch; cognitive ergonomics covers displays, workload and decisions, and organizational ergonomics covers work systems and teamwork.)
+- A design built for the average person will fit most people. (Few people are average on several body dimensions at once, so designers use adjustability or cover a range of users, such as the 5th to 95th percentile.)
+- Lower mental workload means better performance. (Performance also drops when demands are too low, as in long monitoring tasks where vigilance fades.)
+
 ## Questions
 
 ```yaml

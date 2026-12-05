@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Compensation and benefits psychology examines how pay structures, incentive systems, and non-monetary benefits affect employee motivation, satisfaction, performance, and retention. While economics treats compensation primarily as a market-clearing price for labor, I-O psychology focuses on the psychological processes through which compensation influences behavior. Key findings include: pay level matters less for satisfaction than pay fairness (distributive and procedural justice); variable pay (bonuses, commissions) can increase performance on simple tasks but may undermine intrinsic motivation and creativity on complex tasks; pay secrecy often backfires by allowing employees to imagine larger inequities than actually exist; and benefits (health insurance, retirement plans, flexible work) function differently from cash compensation because they signal organizational care and address specific employee needs. The design of compensation systems is fundamentally a psychological challenge, not just an economic one.
 
+## How It's Best Learned
+Design two pay packages for one job at the same total cost: one all cash, one mixing base salary, a bonus and benefits. Predict an employee's reaction to each using equity theory and perceived organizational support. Then redo the analysis for a commissioned sales role and a research role, and note where variable pay fits the task and where it may backfire.
+
+## Common Misconceptions
+- Paying people more will make them satisfied with their pay. (Above a moderate level, much research finds that perceived fairness, relative to referent others and in how pay is set, predicts pay satisfaction better than the absolute amount.)
+- Bonuses and commissions raise performance in any kind of job. (Incentives tend to raise output on simple, measurable tasks, but on complex or creative work they can narrow attention and may undermine intrinsic motivation.)
+- A benefit is worth exactly its cash cost, so employees should be indifferent between the two. (Benefits can signal that the organization cares and can meet needs people underfund on their own, so they may build commitment in ways equivalent cash does not.)
+- Keeping pay secret prevents comparison and resentment. (Employees still compare, and secrecy can lead them to imagine larger inequities than actually exist.)
+
 ## Questions
 
 ```yaml

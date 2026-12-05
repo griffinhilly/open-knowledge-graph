@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Organizational citizenship behaviors (OCBs) are discretionary, extra-role behaviors that contribute to organizational functioning but are not formally required or directly rewarded by the compensation system. Organ (1988) defined five dimensions: altruism (helping specific individuals), conscientiousness (going beyond minimum role requirements), sportsmanship (tolerating inconveniences without complaint), courtesy (preventing work-related problems for others), and civic virtue (responsible participation in organizational governance). OCBs are predicted by job satisfaction, organizational justice, and commitment, and they collectively contribute to organizational effectiveness by lubricating the social machinery — filling gaps that formal role descriptions and incentive systems cannot cover.
 
+## How It's Best Learned
+For one week, log every helpful act in a team you belong to that nobody was required to do. Code each act with Organ's five dimensions, then re-sort the list into acts aimed at a person (OCB-I) and acts aimed at the organization (OCB-O). Mark any act that felt expected rather than voluntary, and discuss whether it still counts as citizenship.
+
+## Common Misconceptions
+- OCB means doing your assigned job well. (OCB refers to discretionary behaviors beyond formal requirements that the pay system does not directly reward, such as helping a struggling colleague.)
+- Citizenship behavior always benefits the person who performs it. (It can earn better performance ratings, but heavy OCB can also lead to role overload and citizenship fatigue, especially when it is expected rather than freely chosen.)
+- A given behavior is either OCB or in-role in every workplace. (The line between required and extra-role work varies across organizations, jobs and cultures, so what one employer treats as citizenship another treats as part of the job.)
+
 ## Questions
 
 ```yaml

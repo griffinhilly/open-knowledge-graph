@@ -1,0 +1,71 @@
+domains/psychology/industrial-organizational-psychology/compensation-and-benefits-psychology.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/compensation-and-benefits-psychology.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/counterproductive-work-behavior.md	how	3	0	ok	Target-by-severity grid matches Robinson & Bennett's typology; stressor-emotion model correct.
+domains/psychology/industrial-organizational-psychology/counterproductive-work-behavior.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/employee-engagement.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/employee-engagement.md	mis	6	0	ok	Writer prereq flags 13-14 (work-design and occupational-stress as soft prereqs) recorded only, not acted on.
+domains/psychology/industrial-organizational-psychology/employee-recruitment.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/employee-recruitment.md	mis	8	0	ok	Writer prereq flag 12 (personnel-selection prereq looks backwards) recorded only, not acted on.
+domains/psychology/industrial-organizational-psychology/employee-recruitment.md	old:q:0:explanation	1	1	fixed	Writer flag 1: the same numbers appear as "d = .06-.12" here and as "around 6-12%" turnover reductions in the Explainer; they cannot both be right. Removed the parenthetical figure; "modest but consistent" kept.
+domains/psychology/industrial-organizational-psychology/employee-recruitment.md	old:ex	1	1	fixed	Writer flag 1: removed "(around 6-12%)" for the same reason; "small but reliable reductions in turnover" kept.
+domains/psychology/industrial-organizational-psychology/human-factors-and-ergonomics.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/human-factors-and-ergonomics.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/job-analysis.md	how	3	0	ok
+domains/psychology/industrial-organizational-psychology/job-analysis.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/job-satisfaction.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/job-satisfaction.md	mis	8	0	ok	r = .30 matches Judge et al. (2001).
+domains/psychology/industrial-organizational-psychology/job-satisfaction.md	old:core	1	1	fixed	Writer flag 2: "stronger relationships with withdrawal behaviors" than the r = .30 with performance is false for actual absenteeism and turnover (meta-analytic r roughly -.1 to -.25); only turnover intentions are stronger. Now "also predicts withdrawal behaviors ... and especially turnover intentions".
+domains/psychology/industrial-organizational-psychology/leadership-theories.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/leadership-theories.md	mis	8	1	fixed	Bullet 3 belief was normative ("a good leader treats every member the same way"), but the correction is descriptive, and LMX's own prescriptive work urges high-quality exchanges with all followers. Belief recast as "a leader has one style that every team member experiences in the same way", which the correction does refute.
+domains/psychology/industrial-organizational-psychology/leadership-theories.md	old:ex	1	1	fixed	Writer flag 3: "(path-goal has fared better than Fiedler's model)" unsupported (Fiedler got partial meta-analytic support; path-goal mixed, Wofford & Liska 1993). Hedged to "have received mixed empirical support".
+domains/psychology/industrial-organizational-psychology/occupational-stress.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/occupational-stress.md	mis	8	1	fixed	Bullet 3 correction said evidence shows primary interventions work better. Contested: meta-analyses (van der Klink et al. 2001; Richardson & Rothstein 2008) found larger effects for individual cognitive-behavioral programs and small or non-significant ones for organizational interventions. Hedged: workshops leave stressors in place, so many researchers recommend pairing them with primary interventions.
+domains/psychology/industrial-organizational-psychology/occupational-stress.md	old:ex	1	1	fixed	Not flagged by writer: "Research consistently shows that primary interventions are most effective" overstated for the same reason; now "Many researchers argue that...".
+domains/psychology/industrial-organizational-psychology/occupational-stress.md	old:q:2:explanation	1	1	fixed	Not flagged by writer: same "research consistently shows" overstatement; now "many researchers argue".
+domains/psychology/industrial-organizational-psychology/occupational-stress.md	old:q:2:answer	1	1	fixed	Not flagged by writer: "are more effective because they target the source" stated a contested claim as settled; now "are widely considered more effective".
+domains/psychology/industrial-organizational-psychology/organizational-change-management.md	how	2	0	ok	Armenakis's five beliefs listed correctly.
+domains/psychology/industrial-organizational-psychology/organizational-change-management.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-change-management.md	old:core	1	1	fixed	Writer flag 4: "(estimates range from 50-70% failure rates)" presented a popular figure as an estimate; Hughes (2011) found no valid empirical basis. Now "figures of 50-70% are widely repeated, though their empirical basis is weak".
+domains/psychology/industrial-organizational-psychology/organizational-change-management.md	old:q:2:explanation	1	1	fixed	Writer flag 4: "The 50-70% failure rate ... reflects" removed; now "Failed changes are often attributed to organizations skipping these steps...".
+domains/psychology/industrial-organizational-psychology/organizational-citizenship-behavior.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-citizenship-behavior.md	mis	6	1	fixed	Bullet 2 belief "Citizenship behavior is good for the person who performs it" is largely true (OCB is often rewarded in ratings, as the file's own Q1 says), so it was not a misconception. Now "always benefits", and the correction notes the ratings benefit before the costs.
+domains/psychology/industrial-organizational-psychology/organizational-commitment.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-commitment.md	mis	6	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-culture.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-culture.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-culture.md	old:q:0:explanation	1	0	ok	Writer flag 10 noted, not fixed: "the underlying assumptions always win" is absolute, but it restates Schein's model, in which behavior reflects assumptions, so it is not certainly wrong.
+domains/psychology/industrial-organizational-psychology/organizational-development.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-development.md	mis	6	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-justice.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-justice.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/organizational-justice.md	old:ex	1	0	ok	Noted, not fixed: "later split into interpersonal and informational components by Colquitt". Greenberg (1993) proposed the split and Colquitt (2001) validated the four-factor model; common textbook shorthand, not certainly wrong.
+domains/psychology/industrial-organizational-psychology/performance-appraisal.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/performance-appraisal.md	mis	8	0	ok	RET vs FOR matches Woehr & Huffcutt (1994).
+domains/psychology/industrial-organizational-psychology/personnel-selection.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/personnel-selection.md	mis	8	0	ok	Unstructured-interview and experience bullets hold under both Schmidt & Hunter (1998) and Sackett et al. (2022) estimates.
+domains/psychology/industrial-organizational-psychology/personnel-selection.md	old:ex	1	1	fixed	Writer flag 5: "Schmidt and Hunter (1998) and subsequent updates have established ... GCA is the single strongest predictor" no longer holds. Sackett, Zhang, Berry & Lievens (2022) re-estimated range-restriction corrections, got lower validities and ranked structured interviews above GCA. Reworded as S&H's hierarchy plus the 2022 reanalysis; ordering now called debated.
+domains/psychology/industrial-organizational-psychology/selection-validity.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/selection-validity.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/selection-validity.md	old:ex	1	1	fixed	Writer flag 11: "content-valid on its face" conflates face validity with content validity on a page that teaches the difference; now "a classic example of a content-valid test".
+domains/psychology/industrial-organizational-psychology/structured-interviews.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/structured-interviews.md	mis	6	0	ok
+domains/psychology/industrial-organizational-psychology/talent-management.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/talent-management.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/talent-management.md	old:q:1:explanation	1	1	fixed	Writer flag 6: others' expectations shaping outcomes (labeled HiPos given more resources) is the Pygmalion effect, not the Galatea effect (self-expectations). Term corrected.
+domains/psychology/industrial-organizational-psychology/team-dynamics.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/team-dynamics.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/training-and-development.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/training-and-development.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/training-and-development.md	old:q:2:answer	1	1	fixed	Writer flag 7: "Research estimates that only 10-40% ... is ever applied" presented speculation (Georgenson 1982) as measurement; Ford, Yelon & Billington (2011) critiqued it. Now "Widely cited estimates claim ... though these figures rest on weak evidence".
+domains/psychology/industrial-organizational-psychology/transformational-leadership.md	how	3	1	fixed	Rating one leader on the four I's cannot show an intercorrelation, which is a statistic across leaders; similar scores could just mean a uniformly strong leader. Now rate three or four leaders and check whether high on one I goes with high on the others.
+domains/psychology/industrial-organizational-psychology/transformational-leadership.md	mis	6	0	ok
+domains/psychology/industrial-organizational-psychology/transformational-leadership.md	old:core	1	1	fixed	Writer flag 8: "more strongly than transactional leadership (contingent reward ...)" overstated; Judge & Piccolo (2004) found contingent reward (.39) close to transformational (.44) and stronger on several criteria. Now: adds to the prediction from transactional leadership, though contingent reward predicts some outcomes about as well or better.
+domains/psychology/industrial-organizational-psychology/work-design-job-characteristics.md	how	3	0	ok	MPS example checked: (3+4+3)/3 x 2 x 5 = 33.3.
+domains/psychology/industrial-organizational-psychology/work-design-job-characteristics.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/work-life-balance.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/work-life-balance.md	mis	8	1	fixed	Bullet 4 "Policies help only if employees feel safe using them" overstated absolute; policy availability itself relates to job attitudes (Butts, Casper & Yang 2013), and the file's Q2 says availability has weaker, not zero, effects. Now "help most when", and stigma "can undercut" rather than "cancel" benefits.
+domains/psychology/industrial-organizational-psychology/work-motivation-theories.md	how	3	0	ok	Arithmetic checked: 0.9 x 0.2 x 0.8 = 0.144.
+domains/psychology/industrial-organizational-psychology/work-motivation-theories.md	mis	8	0	ok
+domains/psychology/industrial-organizational-psychology/work-motivation-theories.md	old:q:1:explanation	1	0	ok	Writer flag 9 noted, not fixed: "outperform 'do your best' instructions by 10-25%" is unsourced and could not be verified; meta-analyses usually report d of about .4-.8. Not certainly wrong.
+domains/psychology/industrial-organizational-psychology/workplace-diversity.md	how	2	0	ok
+domains/psychology/industrial-organizational-psychology/workplace-diversity.md	mis	8	0	ok

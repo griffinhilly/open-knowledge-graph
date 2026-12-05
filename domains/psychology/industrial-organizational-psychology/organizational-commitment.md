@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Organizational commitment is the psychological bond between an employee and their organization. Meyer and Allen's three-component model distinguishes affective commitment (emotional attachment — wanting to stay), continuance commitment (perceived cost of leaving — needing to stay), and normative commitment (felt obligation — feeling one ought to stay). These components have different antecedents and different consequences: affective commitment is the strongest predictor of desirable outcomes like performance and citizenship behavior, while continuance commitment is often unrelated or negatively related to performance because employees who stay only due to switching costs may be disengaged.
 
+## How It's Best Learned
+Write three short employee profiles: one who wants to stay, one who needs to stay and one who feels obliged to stay. For each, predict their performance, their citizenship behavior and their response to a better-paying outside offer. Then name one retention practice aimed at each component and judge which builds the kind of commitment most linked to performance.
+
+## Common Misconceptions
+- Any committed employee is a good employee. (Commitment based on the cost of leaving is weakly or even negatively related to performance; affective commitment is the component most linked to performance and citizenship.)
+- Commitment and job satisfaction are the same attitude. (Satisfaction is directed at the job and commitment at the organization; they correlate but are distinct, so one can be high while the other is low.)
+- Golden handcuffs build loyalty. (Pensions, unvested stock and similar ties raise continuance commitment, which can reduce turnover but does little to make employees engaged.)
+
 ## Questions
 
 ```yaml

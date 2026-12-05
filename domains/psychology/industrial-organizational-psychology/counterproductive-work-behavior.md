@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Counterproductive work behaviors (CWBs) are intentional employee behaviors that harm or intend to harm the organization or its stakeholders. They range from mild (tardiness, social loafing, spreading rumors) to severe (theft, sabotage, workplace violence) and are directed either at the organization (CWB-O: theft, wasting resources, damaging property) or at individuals (CWB-I: harassment, verbal abuse, undermining). CWBs are predicted by perceived injustice, job dissatisfaction, negative emotions, situational constraints, and individual differences (low conscientiousness, low agreeableness, narcissism). They represent the dark side of the employee-organization relationship and are conceptually distinct from (though negatively correlated with) organizational citizenship behaviors.
 
+## How It's Best Learned
+Sort a list of incidents (repeated lateness, taking office supplies, spreading a rumor, belittling a coworker, sabotaging equipment) into a grid of target (organization or individual) by severity (minor or serious). Then trace one incident through the stressor-emotion model: name the stressor, the emotion and the behavior. Finally, ask which traits, such as low self-control, would make that path more likely.
+
+## Common Misconceptions
+- CWB comes from a few bad apples, so better hiring would solve it. (Personality explains only part of CWB; situational factors such as injustice, poor supervision and organizational constraints matter at least as much, and the two interact.)
+- An employee who helps coworkers cannot also be engaging in CWB. (CWB and OCB are negatively correlated but distinct, so one person can show both, for example helping colleagues while padding expense reports.)
+- CWB means serious acts like theft or violence. (It also covers minor intentional acts such as lateness, wasting resources and spreading rumors.)
+- Tighter surveillance and punishment are the best way to reduce CWB. (Monitoring can deter some acts but may increase resentment; reducing the injustice and stressors that trigger CWB is generally seen as more effective prevention.)
+
 ## Questions
 
 ```yaml

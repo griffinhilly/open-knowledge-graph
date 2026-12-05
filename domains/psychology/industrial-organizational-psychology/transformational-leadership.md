@@ -20,7 +20,15 @@ status: validated
 # Transformational Leadership
 
 ## Core Idea
-Transformational leadership, articulated by Burns (1978) and operationalized by Bass (1985), describes leaders who inspire followers to transcend self-interest for the good of the organization by appealing to higher ideals and values. It is defined by four components: idealized influence (modeling integrity and earning trust), inspirational motivation (articulating a compelling vision), intellectual stimulation (encouraging innovation and questioning assumptions), and individualized consideration (attending to each follower's development needs). Meta-analyses show transformational leadership predicts follower performance, satisfaction, commitment, and organizational citizenship behavior more strongly than transactional leadership (contingent reward and management-by-exception), making it one of the most empirically supported leadership constructs.
+Transformational leadership, articulated by Burns (1978) and operationalized by Bass (1985), describes leaders who inspire followers to transcend self-interest for the good of the organization by appealing to higher ideals and values. It is defined by four components: idealized influence (modeling integrity and earning trust), inspirational motivation (articulating a compelling vision), intellectual stimulation (encouraging innovation and questioning assumptions), and individualized consideration (attending to each follower's development needs). Meta-analyses show transformational leadership predicts follower performance, satisfaction, commitment, and organizational citizenship behavior, making it one of the most empirically supported leadership constructs; it adds to the prediction from transactional leadership (contingent reward and management-by-exception), though contingent reward predicts some outcomes about as well or better.
+
+## How It's Best Learned
+Write two short scripts of a manager launching the same new project. The first uses only transactional behaviors, such as clear goals and promised rewards; the second adds the four I's. Label each sentence with the component it shows. Then rate three or four leaders you know on each of the four I's and check whether a leader rated high on one I tends to be rated high on the others, which shows the intercorrelation critique firsthand.
+
+## Common Misconceptions
+- Transformational leadership replaces transactional leadership. (Bass argued that it augments transactional leadership; contingent reward remains an effective behavior, and transformational leadership adds to its effects.)
+- Transformational leadership is the same thing as charisma. (Charisma fits most closely with idealized influence and inspirational motivation, while intellectual stimulation and individualized consideration involve challenging and developing followers.)
+- When followers rate their leader as transformational, that proves the leader caused their success. (Most studies are cross-sectional, with followers rating both the leader and their own outcomes, so good results may lead followers to see their leader as transformational.)
 
 ## Questions
 

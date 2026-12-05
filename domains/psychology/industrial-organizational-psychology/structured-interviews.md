@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Structured interviews standardize the interview process by using predetermined, job-related questions asked consistently of all candidates, with responses evaluated against anchored rating scales. This contrasts with unstructured interviews, where questions vary across candidates and evaluation is impressionistic. Meta-analyses consistently show that structured interviews are substantially more valid (r ≈ .44-.57) than unstructured interviews (r ≈ .20-.33) for predicting job performance. The two main formats — behavioral description interviews (asking about past behavior) and situational interviews (asking about hypothetical future behavior) — both outperform unstructured approaches because structure reduces the cognitive biases, irrelevant information processing, and inconsistency that plague unstructured evaluation.
 
+## How It's Best Learned
+Turn one job requirement, such as calming an angry customer, into a pair of questions: one behavioral description question and one situational question. For each, write an anchored example of a poor, an adequate and an excellent answer. Then score two practice answers with a partner, first by gut feeling and then with your anchors, and compare how closely your scores agree.
+
+## Common Misconceptions
+- An experienced interviewer can read people better without a script. (Unstructured interviews are prone to first impressions, confirmation bias and similar-to-me bias, and meta-analyses find they predict performance less well than structured ones.)
+- Asking every candidate the same questions is all that structure means. (Structure also includes questions built from job analysis, anchored rating scales, trained interviewers and systematic scoring.)
+- Hypothetical "what would you do" questions are less rigorous than questions about past behavior. (Situational interviews also show substantial validity and can suit candidates who lack relevant past experience.)
+
 ## Questions
 
 ```yaml

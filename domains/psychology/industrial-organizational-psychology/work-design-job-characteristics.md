@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 Work design is the deliberate structuring of job content, methods, and relationships to influence motivation, satisfaction, and performance. The Job Characteristics Model (JCM) by Hackman and Oldham (1976) identifies five core job dimensions — skill variety, task identity, task significance, autonomy, and feedback — that produce three critical psychological states (experienced meaningfulness, experienced responsibility, knowledge of results) which in turn drive motivation and satisfaction. Jobs high on these characteristics produce higher internal work motivation, satisfaction, and quality of work. The model also specifies individual moderators: employees high in growth need strength respond more positively to enriched jobs. Beyond top-down design, job crafting recognizes that employees proactively reshape their own work — altering task boundaries, relationships, and the cognitive meaning of their role — to better fit their motives and strengths. Work design bridges motivation theory (which explains why people are motivated) and organizational intervention (which specifies how to change work to increase motivation).
 
+## How It's Best Learned
+Score two jobs, such as a fast-food line cook and a wedding planner, from 1 to 7 on the five core dimensions. Compute MPS = ((SV + TI + TS) / 3) × A × F for each; a cook rated 3, 4, 3, 2 and 5 gets (10 / 3) × 2 × 5 ≈ 33. Raise the weaker job's lowest dimension with one redesign. Then describe one task, one relational and one cognitive craft its worker could make.
+
+## Common Misconceptions
+- Making a job more meaningful is enough to make it motivating. (In the MPS formula, meaningfulness is multiplied by autonomy and feedback, so a job with zero autonomy or zero feedback scores zero however significant it is.)
+- Enriched jobs motivate everyone equally. (The model predicts that employees high in growth need strength respond most positively to enrichment.)
+- Only managers can redesign a job. (Through job crafting, employees reshape their tasks, their relationships and the meaning they give their work, often within the same formal job.)
+- Low motivation is a problem with the employee. (Work design shifts the question to the job, since adding autonomy, significance and feedback can raise the motivation of the same person.)
+
 ## Questions
 
 ```yaml

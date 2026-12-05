@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Work-life balance refers to the degree to which individuals effectively manage the demands and responsibilities of both their work and personal lives without one domain excessively undermining the other. Research has shifted from a simple "balance" concept to studying work-family conflict (where demands in one domain interfere with participation in the other), work-family enrichment (where experiences in one domain improve functioning in the other), and boundary management (how individuals segment or integrate work and personal domains). Work-family conflict operates bidirectionally — work can interfere with family, and family can interfere with work — and is associated with reduced job satisfaction, poorer physical and mental health, increased turnover intentions, and diminished family well-being.
 
+## How It's Best Learned
+Keep a two-week log of moments when work or school collided with personal life. Code each entry by direction (work into family, or family into work) and by form (time, strain or behavior), and note any moment when one role helped the other. Then place yourself on the segmentation-integration continuum and ask whether your current setting fits that preference.
+
+## Common Misconceptions
+- Work-life conflict means work intruding on family life. (Conflict runs both ways, and family-to-work interference has different causes, such as caregiving demands, than work-to-family interference.)
+- Work and family can only compete for time and energy. (Enrichment research shows that skills, mood and confidence gained in one role can improve functioning in the other.)
+- Keeping work and home strictly separate is the healthiest strategy. (Neither segmentation nor integration is better in general; problems arise when a person's preference does not fit what the job demands.)
+- Offering flexible schedules and parental leave solves work-life problems. (Policies help most when employees feel safe using them, and flexibility stigma or an unsupportive supervisor can undercut their benefits.)
+
 ## Questions
 
 ```yaml

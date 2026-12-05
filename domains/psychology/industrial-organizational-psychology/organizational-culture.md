@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Organizational culture is the pattern of shared assumptions, values, and beliefs that governs how people behave in an organization. Schein's model identifies three levels: artifacts (visible structures, rituals, dress codes), espoused values (stated strategies and philosophies), and basic underlying assumptions (unconscious, taken-for-granted beliefs that actually drive behavior). Culture differs from climate — climate is how employees perceive and describe their work environment; culture is the deeper system of meaning that produces those perceptions. Culture is resistant to change because its deepest elements operate below conscious awareness, making it one of the most powerful yet difficult-to-manage aspects of organizational life.
 
+## How It's Best Learned
+Analyze an organization you know at all three of Schein's levels. List five artifacts, copy two espoused values from its website or handbook, then infer one underlying assumption from how people actually behave, such as who speaks in meetings or what gets rewarded. Where a behavior conflicts with a stated value, ask which assumption explains the gap.
+
+## Common Misconceptions
+- An organization's culture is what its mission statement says. (A mission statement shows espoused values; the assumptions that drive behavior can differ from what is stated.)
+- Culture and climate are the same thing. (Climate is employees' shared perception of policies and practices; culture is the deeper system of assumptions and values that produces those perceptions.)
+- You can read a culture from what you see on a visit. (Artifacts such as office layout are easy to observe but hard to interpret; an open-plan office could reflect collaboration or surveillance.)
+- There is one best culture that every organization should adopt. (Effectiveness depends on the fit between culture and strategy, so an innovation-driven tech firm and a nuclear power plant need different cultures.)
+
 ## Questions
 
 ```yaml

@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Job analysis is the systematic process of collecting information about a job's tasks, responsibilities, required knowledge, skills, abilities, and other characteristics (KSAOs). It serves as the foundation for virtually every I-O psychology function — from personnel selection and performance appraisal to training design and compensation. Without a rigorous job analysis, organizations risk building HR systems that are legally indefensible and practically ineffective because they are not grounded in what the job actually requires.
 
+## How It's Best Learned
+Choose a familiar job, such as a barista, and write five task statements, each with an action, an object and a purpose. Derive the KSAOs each task requires. Then ask someone who does the job to review your list, and note what watching the job for an hour would miss, such as rare but critical tasks. Linking every KSAO to a task shows how job analysis supports selection.
+
+## Common Misconceptions
+- An HR job description is the same thing as a job analysis. (A job analysis is a systematic study using interviews, observation and questionnaires; a job description is one product of it, and an old one may not match the current work.)
+- Job analysis only lists tasks. (Worker-oriented approaches identify the KSAOs a person needs, and most analyses combine task-oriented and worker-oriented information.)
+- Incumbents give the most accurate picture of their job. (Incumbents may inflate the importance or difficulty of their work, so analysts cross-check with supervisors, observation and documents.)
+- A job analysis stays valid once it is done. (Jobs change with technology and team structures, so analyses need updating, and some researchers favor competency modeling for fast-changing roles.)
+
 ## Questions
 
 ```yaml

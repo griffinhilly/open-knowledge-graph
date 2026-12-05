@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Work motivation theories explain why employees exert effort, sustain effort, and direct effort toward particular goals. The field distinguishes need theories (Maslow, Herzberg) that identify what motivates from process theories (expectancy, equity, goal-setting) that explain how motivation operates. Modern I-O psychology emphasizes process theories for their superior empirical support. Vroom's expectancy theory frames motivation as a function of expectancy (can I do it?), instrumentality (will performance lead to outcomes?), and valence (do I value those outcomes?). Locke and Latham's goal-setting theory — the most empirically supported motivation theory — shows that specific, difficult goals consistently produce higher performance than vague or easy goals, provided commitment, feedback, and adequate ability are present.
 
+## How It's Best Learned
+Diagnose one unmotivated worker, real or imagined, with each theory in turn. Rate expectancy, instrumentality and valence from 0 to 1 and multiply them: 0.9 × 0.2 × 0.8 = 0.144, so one weak link drags motivation down. Then rewrite the worker's vague goal as a specific, difficult one, and check whether their comparison with a referent peer signals inequity.
+
+## Common Misconceptions
+- Telling people to "do your best" is the most motivating instruction. (Goal-setting research finds that specific, difficult goals lead to higher performance than "do your best," provided people are committed and get feedback.)
+- Maslow's hierarchy is a proven account of work motivation. (It remains popular, but the claim that lower needs must be met before higher ones emerge has not been convincingly validated.)
+- Any reward increases motivation. (Rewards for an already interesting task can undermine intrinsic motivation, especially when they feel controlling rather than informational.)
+- A raise will make an employee more motivated. (Under equity theory, a raise smaller than a comparable peer's can feel like underpayment and reduce motivation.)
+
 ## Questions
 
 ```yaml

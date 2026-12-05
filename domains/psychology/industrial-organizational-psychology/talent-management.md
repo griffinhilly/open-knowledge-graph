@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Talent management is the integrated approach to attracting, developing, retaining, and deploying employees with the skills and potential to drive organizational performance. It encompasses workforce planning, recruitment, selection, development, succession planning, and retention — viewing these traditionally separate HR functions as interconnected elements of a strategic system. A defining feature is the identification and differential investment in "high-potential" employees (those with the greatest capacity for future leadership), which raises both strategic questions (does disproportionate investment yield disproportionate returns?) and ethical questions (is it fair to allocate development resources unequally?). Talent management bridges I-O psychology and strategic HR management.
 
+## How It's Best Learned
+Pick one critical role, such as a hospital's head nurse, and trace its talent pipeline from workforce planning through recruitment, selection, development and retention. Note what information each stage passes to the next. Then write the criteria the organization might use to name a "high-potential" successor, and check each criterion for bias and for confusing current performance with future potential.
+
+## Common Misconceptions
+- Talent management is a new name for HR administration. (It treats recruitment, selection, development, succession and retention as one connected system tied to strategy, rather than as separate functions.)
+- Today's top performers are tomorrow's high-potentials. (Current performance and future potential are different, and nominations that confuse them, or that favor people similar to the nominator, can misidentify potential.)
+- A succession plan is a list of names for key roles. (Without active development through stretch assignments, mentoring and rotation, a list of successors does not build the ability to fill the role.)
+- Concentrating investment on top talent costs the rest of the workforce nothing. (Neglecting the solid performers who make up most of the workforce can lower overall capability, and the high-potential label can become a self-fulfilling prophecy.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Talent management is the integrated approach to attracting, developing, retainin
 - question: "The practice of identifying and differentially investing in 'high-potential' employees is universally accepted as fair and evidence-based in I-O psychology."
   type: true-false
   answer: false
-  explanation: "The high-potential (HiPo) identification practice faces several challenges. Criteria for identifying HiPos often lack empirical validation — organizations may rely on subjective manager nominations that confound potential with current performance, similarity to the nominator, or political considerations. The practice can create a self-fulfilling prophecy (Galatea effect) where labeled HiPos receive more development resources and therefore advance, while unlabeled employees are denied opportunities. There are also equity concerns about whether the identification process systematically advantages certain demographic groups."
+  explanation: "The high-potential (HiPo) identification practice faces several challenges. Criteria for identifying HiPos often lack empirical validation — organizations may rely on subjective manager nominations that confound potential with current performance, similarity to the nominator, or political considerations. The practice can create a self-fulfilling prophecy (Pygmalion effect) where labeled HiPos receive more development resources and therefore advance, while unlabeled employees are denied opportunities. There are also equity concerns about whether the identification process systematically advantages certain demographic groups."
 
 - question: "What is the strategic rationale for succession planning, and why do many organizations fail at it despite its obvious importance?"
   type: short-answer

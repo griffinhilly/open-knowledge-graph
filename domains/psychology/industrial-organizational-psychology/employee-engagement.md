@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Employee engagement is a positive, fulfilling, work-related state of mind characterized by vigor (high energy and mental resilience), dedication (strong involvement and sense of significance), and absorption (full concentration and happy engrossment in work). Kahn (1990) conceptualized engagement as the harnessing of employees' full selves — physical, cognitive, and emotional — to their work roles. Engagement differs from satisfaction (which is more passive and evaluative) and from motivation (which focuses on goal-directed effort). Meta-analyses link engagement to higher performance, customer satisfaction, profitability, and lower turnover and absenteeism at the business-unit level, making it one of the most commercially influential constructs in contemporary I-O psychology.
 
+## How It's Best Learned
+Write one survey item each for vigor, dedication and absorption, then one job-satisfaction item and one item about working conditions. Sort the five: which describe active investment in the work, which describe an evaluation of the job, and which describe a cause of engagement? The exercise shows the construct's dimensions and the main measurement critique at once.
+
+## Common Misconceptions
+- An engaged employee is the same as a satisfied employee. (Satisfaction is a more passive evaluation of the job, while engagement is an active, energized investment of oneself in the work; a satisfied employee can be content but coasting.)
+- Engagement is a fixed personality trait that only hiring can change. (Personality contributes, but job resources such as autonomy, feedback and social support are major drivers, so work design and management can raise engagement.)
+- An engagement survey score measures engagement itself. (Some widely used practitioner surveys include items about working conditions, which are causes of engagement, so the score can mix the state with its antecedents.)
+
 ## Questions
 
 ```yaml
