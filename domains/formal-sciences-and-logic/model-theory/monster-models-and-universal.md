@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A monster model (or universal-homogeneous model) of a complete theory T is a sufficiently large model that is both universal (every model of T embeds into it) and homogeneous (partial elementary maps extend to automorphisms). Monster models serve as the canonical working universe for stability theory analysis, providing a stage where all types and their interactions can be studied.
 
+## How It's Best Learned
+Rehearse the monster-model habits in a small setting first. In (ℚ, <) with A = {0}, check that 1/2 and 5 have the same type over A, and write down an automorphism fixing 0 that sends one to the other, such as x ↦ 10x. Then take an argument you know about several small models of a theory and rewrite each "there is a model in which" as "there is a tuple in 𝕄 for which."
+
+## Common Misconceptions
+- Once the monster model is fixed, the other models of the theory no longer matter. (They still exist and are still studied. Each model of size less than κ sits inside 𝕄 as an elementary substructure, which is why arguments about it can be run there.)
+- Saturation and homogeneity of 𝕄 apply to any subset of 𝕄, including 𝕄 itself. (They cover small sets, of size less than κ. In a monster model of DLO, the set of formulas x > a for every a in 𝕄 is finitely satisfiable but has no realization in 𝕄.)
+- Every subset of 𝕄 fixed by all automorphisms that fix A is definable over A. (Invariance gives a union of complete types over A, which need not be cut out by one formula. In a monster model of the theory of the real field, the infinitesimals form a set fixed by every automorphism, yet no formula defines it.)
+
 ## Questions
 
 ```yaml

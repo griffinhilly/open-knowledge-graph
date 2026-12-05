@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Two structures M and N are isomorphic if there exists a bijection f: M → N that preserves all atomic formulas. Isomorphic structures are essentially identical from a first-order perspective—they satisfy exactly the same sentences. Isomorphism is the strongest notion of structural equivalence in model theory.
 
+## How It's Best Learned
+Check one isomorphism symbol by symbol. The map x ↦ eˣ from (ℝ, +, 0) to the positive reals under multiplication with 1 is a bijection with e^(a+b) = eᵃ · eᵇ and e⁰ = 1, so the two structures are isomorphic. Then compare (ℚ, <) with (ℝ, <): both are dense linear orders without endpoints and satisfy the same sentences, yet no bijection exists between them.
+
+## Common Misconceptions
+- A structure cannot be isomorphic to a proper part of itself. (Infinite structures often are. The map x ↦ 2x is an isomorphism from (ℤ, +) onto the even integers (2ℤ, +), a proper subgroup.)
+- Any bijection between structures of the same size is an isomorphism. (The bijection has to respect every constant, function and relation. (ℕ, <) and (ℤ, <) are both countable, but they are not isomorphic, since ℕ has a least element and ℤ does not.)
+- Isomorphic structures must be built from the same elements. (Only the pattern has to match. An isomorphism may pair each element with a different object, as x ↦ eˣ pairs 0 with 1 and 1 with e.)
+
 ## Questions
 
 ```yaml

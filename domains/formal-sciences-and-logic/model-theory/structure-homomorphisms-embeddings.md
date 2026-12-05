@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 A homomorphism between two structures is a map that respects the interpretation: constants map to constants, functions commute (f(φ(a)) = φ(f(a))), and positive relations are preserved. Embeddings are injective homomorphisms that also preserve all relations, not just positive ones. These maps generalize familiar group and ring homomorphisms to arbitrary relational structures.
 
+## How It's Best Learned
+Classify maps between small graphs, with E as the edge relation. Folding a 4-cycle onto a single edge sends adjacent vertices to adjacent vertices, so it is a homomorphism, though not injective. Including the path a–b–c into the triangle on a, b, c is injective and preserves edges, yet a and c become adjacent, so it is not an embedding. Including an induced subgraph is an embedding.
+
+## Common Misconceptions
+- An injective homomorphism is always an embedding. (With relation symbols it may not be. Including the path a–b–c into the triangle on a, b, c is injective and preserves edges, but the image gains an edge between a and c. For signatures with only function and constant symbols, such as groups, injective homomorphisms are embeddings.)
+- A bijective homomorphism is an isomorphism. (Its inverse may fail to preserve relations. The identity map from the two-vertex graph with no edge to the two-vertex graph with one edge is a bijective homomorphism but not an isomorphism.)
+- Homomorphisms preserve every true sentence. (They preserve positive existential sentences. Folding a 4-cycle onto a single edge is a homomorphism, yet "there are four distinct vertices" holds in the 4-cycle and fails in the edge, because distinctness uses negation.)
+
 ## Questions
 
 ```yaml
@@ -44,11 +52,11 @@ A homomorphism between two structures is a map that respects the interpretation:
   type: multiple-choice
   options:
     - "Any homomorphism φ: M → N"
-    - "An injective homomorphism (embedding) φ: M → N"
+    - "An embedding (an injective homomorphism that also reflects relations) φ: M → N"
     - "A surjective homomorphism φ: M → N"
     - "Any map φ: M → N between structures with the same cardinality"
   answer: 1
-  explanation: "An embedding is an injective homomorphism that also reflects relations: R^M holds on a tuple if and only if R^N holds on the image tuple. The two-way preservation plus injectivity ensures the image φ(M) is an isomorphic copy of M — no relational facts are lost or gained, and no two elements of M collapse to the same image element. A mere homomorphism might be non-injective (collapsing elements) or fail to reflect relations, so its image need not mirror M's structure. Surjectivity (option C) produces an isomorphism of the whole of M to N, not a substructure relationship."
+  explanation: "An embedding is an injective homomorphism that also reflects relations: R^M holds on a tuple if and only if R^N holds on the image tuple. The two-way preservation plus injectivity ensures the image φ(M) is an isomorphic copy of M — no relational facts are lost or gained, and no two elements of M collapse to the same image element. A mere homomorphism might be non-injective (collapsing elements) or fail to reflect relations, so its image need not mirror M's structure. A surjective homomorphism (option C) can collapse elements and add relations, so it need not make N, or any part of it, a copy of M."
 
 - question: "If φ: M → N is a homomorphism and R^N holds on (φ(a), φ(b)), then R^M must hold on (a, b) in M."
   type: true-false
@@ -70,7 +78,7 @@ A homomorphism between two structures is a map that respects the interpretation:
 
 From your study of structures and formal languages, you know that a structure M for a signature σ interprets each symbol: constants become elements, function symbols become functions on the domain, and relation symbols become subsets of Cartesian powers. A map between two σ-structures must respect all of these interpretations to be considered structure-preserving. The different strengths of preservation correspond to different types of map, each capturing a different notion of "sameness" between structures.
 
-A **homomorphism** φ: M → N is the weakest condition: for each constant symbol c, φ(c^M) = c^N; for each n-ary function symbol f, φ(f^M(a_1,...,a_n)) = f^N(φ(a_1),...,φ(a_n)); and for each n-ary relation symbol R, if R^M(a_1,...,a_n) holds in M then R^N(φ(a_1),...,φ(a_n)) holds in N. Notice that relations are only required to be preserved in the *forward* direction: the map cannot "create" a relation that was absent in M, but it may "destroy" one — if R does not hold in M on some tuple, the image of that tuple might still satisfy R in N. This is exactly the analogue of group homomorphisms, where φ(ab) = φ(a)φ(b) but φ need not be injective.
+A **homomorphism** φ: M → N is the weakest condition: for each constant symbol c, φ(c^M) = c^N; for each n-ary function symbol f, φ(f^M(a_1,...,a_n)) = f^N(φ(a_1),...,φ(a_n)); and for each n-ary relation symbol R, if R^M(a_1,...,a_n) holds in M then R^N(φ(a_1),...,φ(a_n)) holds in N. Notice that relations are only required to be preserved in the *forward* direction: the map cannot "destroy" a relation that holds in M, but it may "create" one — if R does not hold in M on some tuple, the image of that tuple might still satisfy R in N. This is exactly the analogue of group homomorphisms, where φ(ab) = φ(a)φ(b) but φ need not be injective.
 
 An **embedding** is an injective homomorphism that also **reflects** relations: R^M(a_1,...,a_n) holds if and only if R^N(φ(a_1),...,φ(a_n)) holds. The two-way preservation means the image of M inside N is an isomorphic copy of M — no relation is lost or gained. An embedding lets you think of M as literally living inside N as a substructure. An **isomorphism** is a surjective embedding, so φ is a bijection that perfectly mirrors both structures. Note the hierarchy: isomorphism → embedding → homomorphism, each strictly weaker in requirements.
 

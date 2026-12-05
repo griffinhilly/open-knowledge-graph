@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Imaginary elements are equivalence classes of tuples under definable equivalence relations. The imaginary extension M^eq of a model M adds all such quotient objects as new sorts, creating a richer structure. Imaginary elements capture definable structure that real elements cannot represent and are essential for category-theoretic properties of model theory.
 
+## How It's Best Learned
+Work one example by hand. In an algebraically closed field, call two pairs (x, y) and (x′, y′), neither equal to (0, 0), equivalent when xy′ = x′y; the classes are the points of the projective line. Write a definable map that depends only on the class, such as (1, y/x) when x ≠ 0 and (0, 1) when x = 0, and check that two pairs get the same value exactly when they are equivalent. This is what coding an imaginary by a real tuple means.
+
+## Common Misconceptions
+- Passing to M^eq changes the original structure, so formulas about M can take on new meanings. (M stays as the home sort with the same interpretations. A subset of Mⁿ that is definable in M^eq is already definable in M, so the new sorts add objects without adding new definable sets of real tuples.)
+- Because the relation E is definable, each of its classes is already a named object of M. (Defining E lets formulas say that two tuples are equivalent, but a class is a set of tuples. M has no element standing for it unless the theory eliminates imaginaries, and that gap is what M^eq fills.)
+- Imaginary elements are fictional and have no mathematical content. (They are ordinary objects such as cosets of a definable subgroup or points of a projective line. The name only records that they lie outside the original domain.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ Imaginary elements are equivalence classes of tuples under definable equivalence
 - question: "A theory 'eliminates imaginaries' if every imaginary element is interdefinable with a real tuple — meaning the structure M^eq adds no genuinely new objects beyond those already nameable in M."
   type: true-false
   answer: true
-  explanation: "Elimination of imaginaries says: for every definable equivalence relation E on M^n, there is a definable function f: M^n → M^k such that E(ā, b̄) iff f(ā) = f(b̄). In other words, every equivalence class is coded by a real tuple, so no new sort is needed. Algebraically closed fields and strongly minimal theories eliminate imaginaries, which is part of why they have such clean geometric structure — all the definable quotients are already visible within the original model."
+  explanation: "Elimination of imaginaries says: for every definable equivalence relation E on M^n, there is a definable function f: M^n → M^k such that E(ā, b̄) iff f(ā) = f(b̄). In other words, every equivalence class is coded by a real tuple, so no new sort is needed. Algebraically closed fields eliminate imaginaries (a theorem of Poizat), which is part of why they have such clean geometric structure — all the definable quotients are already visible within the original model. Strongly minimal theories need not: in an infinite set with no structure, an unordered pair {a, b} has no code among the real tuples."
 
 - question: "Adding imaginary elements to a model typically makes the theory more complex and harder to work with, which is why most model theorists avoid M^eq when possible."
   type: true-false
@@ -71,5 +79,5 @@ An **imaginary element** is an equivalence class [a⃗]_E where E is a definable
 
 Why bother? In many situations, the most natural "points" are not elements of the base structure but quotient objects. In the theory of algebraically closed fields, the coset space G/H (where H is a definable subgroup of a definable group G) is a natural object of study, but its elements are cosets, not field elements. By passing to M^{eq}, these cosets become genuine elements and can be directly quantified over, named by parameters, and handled by the model-theoretic machinery (types, definability, independence). Without imaginaries, one must constantly work around this gap with awkward coding tricks.
 
-The central technical result is that well-behaved theories (specifically, those that **eliminate imaginaries**) have the property that every imaginary element is interdefinable with a real tuple — the new sorts add no genuinely new information, and the quotient structure is already "visible" in the original model. Strongly minimal theories and algebraically closed fields eliminate imaginaries, which is a key reason these theories have such clean geometric structure (the subject of strongly minimal sets and their geometries). Theories that fail to eliminate imaginaries have definable structure that cannot be reduced to real elements, indicating a richer and more complex geometry of types.
+The central technical result is that well-behaved theories (specifically, those that **eliminate imaginaries**) have the property that every imaginary element is interdefinable with a real tuple — the new sorts add no genuinely new information, and the quotient structure is already "visible" in the original model. Algebraically closed fields eliminate imaginaries (Poizat), which is a key reason their geometry is so clean (the subject of strongly minimal sets and their geometries). Strong minimality alone is not enough: in an infinite set with no structure, an unordered pair {a, b} has no real code. Theories that fail to eliminate imaginaries have definable structure that cannot be reduced to real elements, indicating a richer and more complex geometry of types.
 

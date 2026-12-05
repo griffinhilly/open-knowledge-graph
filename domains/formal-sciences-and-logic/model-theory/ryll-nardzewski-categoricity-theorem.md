@@ -25,7 +25,15 @@ status: validated
 # Ryll-Nardzewski Theorem: Syntactic Characterization of Categoricity
 
 ## Core Idea
-A countably infinite complete theory T is κ-categorical (has exactly one model of cardinality κ) if and only if for every n, T has only finitely many complete n-types. This theorem provides a syntactic characterization of categoricity in terms of type spaces and is a precursor to Morley's more general categoricity theorem.
+A complete theory T in a countable language, with infinite models, is ω-categorical (has exactly one countable model up to isomorphism) if and only if for every n, T has only finitely many complete n-types. This theorem provides a syntactic characterization of categoricity in terms of type spaces and is a precursor to Morley's more general categoricity theorem.
+
+## How It's Best Learned
+Count types in small examples before reading the proof. In DLO, the 2-types are x₁ < x₂, x₁ = x₂ and x₂ < x₁, each isolated by that formula. In the theory of (ℤ, <), the formulas "y lies exactly n steps above x" give infinitely many 2-types. Matching that, ℤ and two copies of ℤ placed end to end are non-isomorphic countable models of the same theory.
+
+## Common Misconceptions
+- Finitely many 1-types is enough for ω-categoricity. (The condition must hold for every n. The theory of (ℤ, <) has a single 1-type over the empty set but infinitely many 2-types, and it is not ω-categorical.)
+- Finitely many types means the models are finite. (The count is of complete types, which describe how tuples can behave. DLO has finitely many n-types for each n, yet every model of DLO is infinite.)
+- The countable model of an ω-categorical theory is so constrained that it has few automorphisms. (Its automorphism group has only finitely many orbits on n-tuples for each n, so it moves elements widely. In (ℚ, <), any element can be sent to any other.)
 
 ## Questions
 
@@ -48,7 +56,7 @@ A countably infinite complete theory T is κ-categorical (has exactly one model 
     - "DLO has no complete types because all its models are infinite"
     - "The Stone topology on S₃(DLO) is compact, so it has finitely many points"
   answer: 0
-  explanation: "For any n-tuple of distinct rationals, the complete type is fully determined by the linear order among them — which of the n! orderings applies. For n=3 there are 6 permutations, giving at most 6 distinct 3-types (fewer if ties are allowed, but DLO excludes equality). This finite count is exactly why DLO satisfies the Ryll-Nardzewski condition. ℚ is infinite, compactness of the Stone space alone does not imply finiteness (an infinite compact space can still have infinitely many points), and 'no complete types' is wrong."
+  explanation: "For any n-tuple of distinct rationals, the complete type is fully determined by the linear order among them — which of the n! orderings applies. For n=3 there are 6 orderings of three distinct elements. Tuples with repeated entries also have types: counting the patterns with ties (such as x₁ = x₂ < x₃) gives 13 complete 3-types in all, still a finite number. This finite count is exactly why DLO satisfies the Ryll-Nardzewski condition. ℚ is infinite, compactness of the Stone space alone does not imply finiteness (an infinite compact space can still have infinitely many points), and 'no complete types' is wrong."
 
 - question: "If a complete theory T is ω-categorical, then every complete n-type over ∅ is isolated — that is, there exists a single formula that uniquely determines the entire type."
   type: true-false

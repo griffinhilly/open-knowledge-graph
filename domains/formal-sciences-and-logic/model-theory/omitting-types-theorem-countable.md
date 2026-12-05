@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 The Omitting Types Theorem asserts that for a complete countable theory and a countable set of countable non-principal types, there exists a countable model omitting all types in the set. This result shows models can be constructed with 'sparse' type-realizations, avoiding prescribed types. It provides a method for controlling model structure by selecting which types to realize.
 
+## How It's Best Learned
+Start from a model that already omits a type and see why the type is non-principal. In the theory of (ℕ, <), let p(x) say, for every n, that x has at least n predecessors. A formula isolating p would have a solution in ℕ, yet no natural number realizes p, so p is non-principal. Then follow the Henkin proof, writing down at each stage the formula that keeps one constant from realizing p.
+
+## Common Misconceptions
+- If a model omits a type, the theory proves that the type is never realized. (Omission is a fact about one model. The type p of an element with infinitely many predecessors is omitted in ℕ and realized in every non-standard model of the theory of (ℕ, <).)
+- A type is non-principal because it contains infinitely many formulas. (Principal types also contain infinitely many formulas. What matters is whether a single formula consistent with T implies all of them modulo T.)
+- The theorem can omit a non-principal type in a model of any size. (It produces a countable model, and larger models may be forced to realize the type. Every uncountable model of the theory of (ℕ, <) realizes p, because only countably many elements can have finitely many predecessors.)
+
 ## Questions
 
 ```yaml

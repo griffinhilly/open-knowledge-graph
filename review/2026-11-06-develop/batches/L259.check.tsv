@@ -1,0 +1,115 @@
+domains/formal-sciences-and-logic/model-theory/homogeneous-models-realization.md	mis	6	0	ok	bullet 3 contradicted the old Core Idea definition of universal (no size bound); the Core Idea was wrong, fixed under old:core
+domains/formal-sciences-and-logic/model-theory/imaginary-elements-extension.md	how	3	0	ok	projective-line coding checked, including the x = 0 class
+domains/formal-sciences-and-logic/model-theory/imaginary-elements-extension.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/indiscernibles-and-morley-theorem.md	mis	8	0	ok	bullet 1 contradicted the old Core Idea definition; Core Idea was wrong, fixed under old:core
+domains/formal-sciences-and-logic/model-theory/isomorphism-and-structural-equivalence.md	how	2	0	ok
+domains/formal-sciences-and-logic/model-theory/isomorphism-and-structural-equivalence.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/joint-embedding-property.md	mis	6	1	fixed	bullet 1 called amalgamation the "stronger demand"; AP does not imply JEP in general (fields have AP but not JEP, the file's own bullet 2 example), so "stronger" dropped
+domains/formal-sciences-and-logic/model-theory/los-theorem-and-preservation.md	how	3	0	ok	1/√n witness and cofinite-set step checked
+domains/formal-sciences-and-logic/model-theory/los-theorem-and-preservation.md	mis	6	0	ok	bullet 3 contradicted the old Explainer ("including all of real analysis"); Explainer fixed under old:explainer
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-downward.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-downward.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-theorems-overview.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-theorems-overview.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-upward.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-upward.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/many-sorted-logic-and-structures.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/model-interpretation-and-satisfaction.md	how	2	0	ok
+domains/formal-sciences-and-logic/model-theory/model-interpretation-and-satisfaction.md	mis	8	0	ok
+domains/formal-sciences-and-logic/model-theory/models-of-arithmetic-peano.md	mis	8	0	ok	bullet 3 contradicted the old Explainer's last sentence; Explainer fixed under old:explainer
+domains/formal-sciences-and-logic/model-theory/monster-models-and-universal.md	how	2	0	ok	x ↦ 10x checked
+domains/formal-sciences-and-logic/model-theory/monster-models-and-universal.md	mis	6	0	ok	infinitesimals: invariant, not definable (o-minimality, no sup) checked
+domains/formal-sciences-and-logic/model-theory/morley-rank-and-degree.md	how	4	0	ok	xy = 0 rank 1 degree 2 checked
+domains/formal-sciences-and-logic/model-theory/morley-rank-and-degree.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/morleys-uncountable-categoricity.md	how	4	0	ok
+domains/formal-sciences-and-logic/model-theory/morleys-uncountable-categoricity.md	mis	6	0	ok	two-class equivalence relation: exactly 2 models of size ℵ₁ checked
+domains/formal-sciences-and-logic/model-theory/o-minimality-and-tame-geometry.md	how	3	0	ok	x³ − x > 0 on (−1, 0) ∪ (1, ∞) checked
+domains/formal-sciences-and-logic/model-theory/o-minimality-and-tame-geometry.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/omitting-types-theorem-countable.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/omitting-types-theorem-countable.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/order-property-instability.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/order-property-instability.md	mis	6	0	ok	bullet 1 contradicted the old Core Idea's "dense linear order" parenthetical; Core Idea fixed under old:core
+domains/formal-sciences-and-logic/model-theory/prime-models-and-minimality.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/quantifier-elimination-decidability.md	how	3	0	ok	quadratic elimination checked, a = 0 case included
+domains/formal-sciences-and-logic/model-theory/quantifier-elimination-decidability.md	mis	6	0	ok	Presburger QE holds in {+, 0, 1, <, D_n} without subtraction
+domains/formal-sciences-and-logic/model-theory/rcf-real-closed-fields-applications.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/ryll-nardzewski-categoricity-theorem.md	how	4	0	ok	3 two-types of DLO (with equality) is right; old Q2 explanation conflicted and was fixed under old:questions
+domains/formal-sciences-and-logic/model-theory/ryll-nardzewski-categoricity-theorem.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/saturated-models-and-realization.md	how	4	0	ok
+domains/formal-sciences-and-logic/model-theory/saturated-models-and-realization.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/skolem-functions-and-witnesses.md	how	3	0	ok	"uses the axiom of choice" conflicted with the old Core Idea's "constructively"; Core Idea fixed under old:core
+domains/formal-sciences-and-logic/model-theory/skolem-functions-and-witnesses.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/spectrum-and-number-of-models.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/stability-and-instability-dividing-line.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/stability-and-instability-dividing-line.md	mis	6	0	ok	bullet 1 contradicted old Q1 (3-element ladder); Q1 fixed under old:questions
+domains/formal-sciences-and-logic/model-theory/stability-theory-introduction.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/stability-theory-introduction.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/strongly-minimal-and-geometry.md	how	4	0	ok
+domains/formal-sciences-and-logic/model-theory/strongly-minimal-and-geometry.md	mis	6	0	ok	bullet 1 contradicted old Q1 option ("D cannot belong to a strongly minimal structure"); Q1 option fixed under old:questions
+domains/formal-sciences-and-logic/model-theory/structure-homomorphisms-embeddings.md	how	3	0	ok
+domains/formal-sciences-and-logic/model-theory/structure-homomorphisms-embeddings.md	mis	6	0	ok	bullet 1 contradicted old Q2 option ("injective homomorphism (embedding)"); Q2 fixed under old:questions
+domains/formal-sciences-and-logic/model-theory/structures-and-formal-languages.md	how	2	0	ok
+domains/formal-sciences-and-logic/model-theory/structures-and-formal-languages.md	mis	6	0	ok
+domains/formal-sciences-and-logic/model-theory/joint-embedding-property.md	old:questions	2	2	fixed	Q2 key "JEP gives a complete theory" false (all linear orders have JEP, theory incomplete); option B now conditions on model completeness, explanation rewritten. Q3 explanation "every AP class has JEP" false (fields: AP, no JEP); hedged to "when some member embeds into every member"
+domains/formal-sciences-and-logic/model-theory/joint-embedding-property.md	old:explainer	1	1	fixed	"JEP is equivalent to the theory of the limit being complete" replaced with the model-complete version plus the linear-order counterexample
+domains/formal-sciences-and-logic/model-theory/spectrum-and-number-of-models.md	old:core	2	2	fixed	Vaught's conjecture misstated as "countable or ℵ₁" (now countable or 2^ℵ₀, with Morley's ℵ₀/ℵ₁/2^ℵ₀ bound); "stable theories have polynomially growing spectra" replaced with Shelah: unstable gives 2^κ, only some superstable theories have fewer
+domains/formal-sciences-and-logic/model-theory/spectrum-and-number-of-models.md	old:questions	4	4	fixed	Q1 had two correct options (B and D both state the conjecture); D replaced with a false distractor, B no longer says "cannot equal ℵ₁" outright (wrong under CH). Q2 key "only 0, 1 or 2^κ" false (two-class equivalence relation has 2 models of size ℵ₁); option A rewritten as the correct answer, key 1→0. Q4 key false→true (stable non-superstable theories have 2^κ models). Q5 explanation "Borel-but-non-analytic" incoherent; now analytic-not-Borel via Silver's theorem
+domains/formal-sciences-and-logic/model-theory/spectrum-and-number-of-models.md	old:explainer	3	3	fixed	"only 0, 1 or 2^κ at uncountable κ" false; "stable spectra bounded by a polynomial in the cofinality" false; "1, n (for small n)" now "any finite n ≥ 3 (never 2)"
+domains/formal-sciences-and-logic/model-theory/prime-models-and-minimality.md	old:core	2	2	fixed	"prime models exist for every countable complete theory" false (exist iff isolated types are dense); "embeds" now "embeds elementarily"
+domains/formal-sciences-and-logic/model-theory/prime-models-and-minimality.md	old:questions	1	1	fixed	Q3 explanation "you cannot remove any element" equates prime with minimal; (ℚ, <) has proper elementary submodel ℚ ∩ (0, 1)
+domains/formal-sciences-and-logic/model-theory/prime-models-and-minimality.md	old:explainer	1	1	fixed	same prime-vs-minimal conflation ("you cannot take anything away")
+domains/formal-sciences-and-logic/model-theory/stability-and-instability-dividing-line.md	old:core	1	1	fixed	"stable theories are categorical in all sufficiently large cardinals" false; parenthetical deleted
+domains/formal-sciences-and-logic/model-theory/stability-and-instability-dividing-line.md	old:questions	4	4	fixed	Q1 stem used a 3-element ladder, which does not witness OP (conflicted with new bullet 1); stem now infinite sequences, key B kept. Q2 bound |T|^ℵ₀ + |A| wrong, now |A|^|T|. Q3 key true→false ("< 2^|A| types over every A" fails for finite A in ACF₀ and for countable A in stable non-ω-stable theories). Q5 answer "a type for each subset of the index set" is IP, not OP; now "for each cut"
+domains/formal-sciences-and-logic/model-theory/stability-and-instability-dividing-line.md	old:explainer	2	2	fixed	type bound |T|^ℵ₀ + |A| corrected to |A|^|T|; "ω-stable theories (categorical in ℵ₁)" reversed, now "which include every countable theory categorical in ℵ₁"
+domains/formal-sciences-and-logic/model-theory/indiscernibles-and-morley-theorem.md	old:core	1	1	fixed	definition "elements that realize the same type" wrong (it is the misconception in new bullet 1); now increasing n-tuples have the same type
+domains/formal-sciences-and-logic/model-theory/indiscernibles-and-morley-theorem.md	old:questions	3	3	fixed	Q2 key option said indiscernibles "characterize models up to isomorphism"; rewritten to the real role (EM models realize few types, so categoricity forces ω-stability), explanation rewritten. Q5 answer same misdescription removed, and "propagates to all larger sizes" now "all uncountable sizes" (matches new bullet 4)
+domains/formal-sciences-and-logic/model-theory/indiscernibles-and-morley-theorem.md	old:explainer	3	3	fixed	"extract an indiscernible subsequence" false ((ℤ, <), 0, 1, 2, …); proof steps (2)-(3) misdescribed the proof; "categorical anywhere are categorical everywhere" contradicted Q4; "propagates everywhere" narrowed to uncountable sizes
+domains/formal-sciences-and-logic/model-theory/morley-rank-and-degree.md	old:questions	1	1	fixed	Q3 key true→false: y = x² is irreducible of degree 2 with Morley degree 1; explanation rewritten (old one contradicted itself)
+domains/formal-sciences-and-logic/model-theory/morley-rank-and-degree.md	old:explainer	1	1	fixed	"degree-d polynomial curve has Morley degree d" replaced with the component count
+domains/formal-sciences-and-logic/model-theory/morley-rank-and-degree.md	old:core	2	2	fixed	"rank 1 if infinitely many disjoint rank-0 subsets" now "rank at least 1"; "degree counts maximal independent families" now pairwise disjoint top-rank subsets
+domains/formal-sciences-and-logic/model-theory/skolem-functions-and-witnesses.md	old:questions	1	1	fixed	Q1 key B (R(c, g(c))) wrong; Skolem normal form of ∃x∃y R gives two constants; key 1→0, option A rationale and explanation fixed
+domains/formal-sciences-and-logic/model-theory/skolem-functions-and-witnesses.md	old:core	1	1	fixed	"eliminating quantifiers constructively" false (needs choice in general)
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-theorems-overview.md	old:questions	1	1	fixed	Q3 (true) omitted the countable-language condition; stem now says countable language, explanation gives the uncountably-many-constants counterexample
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-theorems-overview.md	old:core	1	1	fixed	downward statement now requires a countable language (Core Idea and Explainer)
+domains/formal-sciences-and-logic/model-theory/ryll-nardzewski-categoricity-theorem.md	old:core	1	1	fixed	"κ-categorical" should be ω-categorical
+domains/formal-sciences-and-logic/model-theory/ryll-nardzewski-categoricity-theorem.md	old:questions	1	1	fixed	Q2 explanation "fewer if ties allowed, DLO excludes equality" wrong and conflicted with new How (x₁ = x₂ is a 2-type); now 13 complete 3-types counting ties
+domains/formal-sciences-and-logic/model-theory/order-property-instability.md	old:core	1	1	fixed	"(φ defines a dense linear order)" wrong, conflicted with new bullet 1; now states the i < j pattern
+domains/formal-sciences-and-logic/model-theory/order-property-instability.md	old:explainer	1	1	fixed	"NIP theories have OP" false for stable ones; now only unstable NIP theories have OP
+domains/formal-sciences-and-logic/model-theory/order-property-instability.md	old:questions	1	1	fixed	Q5 "2ⁿ subsets vs n! orderings" wrong arithmetic (n! > 2ⁿ for n ≥ 4); now 2ⁿ subsets vs the n + 1 cut patterns OP needs
+domains/formal-sciences-and-logic/model-theory/rcf-real-closed-fields-applications.md	old:how	2	2	fixed	existing How: RCF definable sets are semialgebraic, not piecewise linear; ACF definable sets are constructible, not "transcendentally complex"
+domains/formal-sciences-and-logic/model-theory/rcf-real-closed-fields-applications.md	old:core	2	2	fixed	"Shelah's o-minimality framework" misattributed (van den Dries, Pillay, Steinhorn); "every definable set" now "every definable subset of the line"
+domains/formal-sciences-and-logic/model-theory/rcf-real-closed-fields-applications.md	old:explainer	2	2	fixed	"ACF is also o-minimal" contradicted Q4 (now strongly minimal, not o-minimal); cells "open, diffeomorphic to open boxes" wrong for lower-dimensional cells (also fixed in Q2 explanation)
+domains/formal-sciences-and-logic/model-theory/quantifier-elimination-decidability.md	old:questions	1	1	fixed	Q1 explanation "QE is the precise diagnostic" false (any theory gains QE by adding a relation per formula)
+domains/formal-sciences-and-logic/model-theory/quantifier-elimination-decidability.md	old:explainer	2	2	fixed	"difference lies precisely in whether QE holds" overstated; "ordered field axioms with completeness" are not the RCF axioms
+domains/formal-sciences-and-logic/model-theory/morleys-uncountable-categoricity.md	old:explainer	1	1	fixed	"these two regimes are not independent" contradicted Q1-Q3
+domains/formal-sciences-and-logic/model-theory/o-minimality-and-tame-geometry.md	old:core	1	1	fixed	"and the theory is decidable" false (expansion by a constant coding an undecidable set stays o-minimal)
+domains/formal-sciences-and-logic/model-theory/o-minimality-and-tame-geometry.md	old:explainer	1	1	fixed	tame-topology program credited to Grothendieck, Pillay, Steinhorn only; van den Dries added
+domains/formal-sciences-and-logic/model-theory/los-theorem-and-preservation.md	old:explainer	2	2	fixed	compactness sketch used an ultrafilter of cofinite sets ({S : φ ∈ S} is not cofinite); "including all of real analysis" contradicted new bullet 3
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-downward.md	old:explainer	1	1	fixed	"any property that fails in some countable structure cannot be expressed" false (density, DLO)
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-downward.md	old:questions	1	1	fixed	Q2 explanation "cannot control cardinality from above" reversed; now "cannot force its infinite models to be large"
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-upward.md	old:explainer	1	1	fixed	Skolem's paradox attributed to the upward theorem; now the downward theorem
+domains/formal-sciences-and-logic/model-theory/homogeneous-models-realization.md	old:core	1	1	fixed	universal defined with no size bound (contradicted new bullet 3 and the Explainer)
+domains/formal-sciences-and-logic/model-theory/imaginary-elements-extension.md	old:questions	1	1	fixed	Q3 explanation "strongly minimal theories eliminate imaginaries" false (pure infinite set, unordered pairs); ACF claim kept, credited to Poizat
+domains/formal-sciences-and-logic/model-theory/imaginary-elements-extension.md	old:explainer	1	1	fixed	same strongly-minimal elimination-of-imaginaries claim
+domains/formal-sciences-and-logic/model-theory/many-sorted-logic-and-structures.md	old:questions	2	2	fixed	Q5 called Z3 a proof assistant; Q4 explanation misused "definitional extension"
+domains/formal-sciences-and-logic/model-theory/many-sorted-logic-and-structures.md	old:explainer	1	1	fixed	"the logical foundation behind the type systems" overstated (Lean and Coq rest on dependent type theory)
+domains/formal-sciences-and-logic/model-theory/models-of-arithmetic-peano.md	old:core	1	1	fixed	"densely ordered structure of infinitely large elements": the ℤ-blocks are densely ordered, the elements are not
+domains/formal-sciences-and-logic/model-theory/models-of-arithmetic-peano.md	old:questions	1	1	fixed	Q4 explanation quantifier order: each consistent r.a. extension misses some truth, not one truth missed by all
+domains/formal-sciences-and-logic/model-theory/models-of-arithmetic-peano.md	old:explainer	1	1	fixed	"non-standard models disagree with ℕ on some unprovable truths" false for models of true arithmetic (contradicted new bullet 3)
+domains/formal-sciences-and-logic/model-theory/structure-homomorphisms-embeddings.md	old:explainer	1	1	fixed	"cannot create a relation but may destroy one" reversed
+domains/formal-sciences-and-logic/model-theory/structure-homomorphisms-embeddings.md	old:questions	2	2	fixed	Q2 key option "injective homomorphism (embedding)" equated the two (contradicted new bullet 1); explanation "surjectivity produces an isomorphism" false
+domains/formal-sciences-and-logic/model-theory/strongly-minimal-and-geometry.md	old:core	1	1	fixed	definition omitted "in every elementary extension" (that defines minimal; (ℕ, <) is minimal, not strongly minimal); also fixed in Explainer and Q5 answer
+domains/formal-sciences-and-logic/model-theory/strongly-minimal-and-geometry.md	old:questions	1	1	fixed	Q1 key option "D cannot belong to a strongly minimal structure" false for D ⊆ K² (contradicted new bullet 1); now "D is not strongly minimal"
+domains/formal-sciences-and-logic/model-theory/strongly-minimal-and-geometry.md	old:explainer	1	1	fixed	finitely many roots attributed to the Nullstellensatz
+domains/formal-sciences-and-logic/model-theory/stability-theory-introduction.md	old:core	1	1	fixed	"elementary extensions exist" listed as a stable-theory property (true of every theory with infinite models); deleted
+domains/formal-sciences-and-logic/model-theory/stability-theory-introduction.md	old:questions	1	1	fixed	Q3 explanation "every definable set is finite or cofinite" in ACF; now subsets of the field itself (y = x in K² is not); also fixed in Explainer
+domains/formal-sciences-and-logic/model-theory/structures-and-formal-languages.md	old:explainer	1	1	fixed	"satisfied by the rationals, the reals, and no-other familiar structure" garbled
+domains/formal-sciences-and-logic/model-theory/saturated-models-and-realization.md	old:questions	1	1	fixed	Q2 explanation gave automorphism extension from κ-saturation alone; now requires a saturated model (κ = |M|)
+domains/formal-sciences-and-logic/model-theory/morleys-uncountable-categoricity.md	old:questions	0	0	ok	noted only: Q5 answer and Explainer describe the proof as "back-and-forth using Morley rank"; loose (the isomorphism is a back-and-forth between saturated models), not certain enough to call false
+domains/formal-sciences-and-logic/model-theory/rcf-real-closed-fields-applications.md	old:questions	0	0	ok	noted only: Q2 distractors A and D are true statements; the question asks for the "most important" consequence, so key B stands
+domains/formal-sciences-and-logic/model-theory/o-minimality-and-tame-geometry.md	old:questions	0	0	ok	noted only: Q1 key calls cells "smooth", which needs an expansion of a field (minor)
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-theorems-overview.md	old:questions	0	0	ok	noted only: Q1 explanation "not categorical below 2^ℵ₀" is true but odd (minor)
+domains/formal-sciences-and-logic/model-theory/imaginary-elements-extension.md	old:core	0	0	ok	noted only: "essential for category-theoretic properties" is vague (minor)
+domains/formal-sciences-and-logic/model-theory/lowenheim-skolem-upward.md	prereq	0	0	ok	recorded only, not edited: upward -> downward soft edge looks reversed (writer flag 56)
+domains/formal-sciences-and-logic/model-theory/indiscernibles-and-morley-theorem.md	prereq	0	0	ok	recorded only, not edited: indiscernibles -> ryll-nardzewski soft edge looks backward (writer flag 57)
+domains/formal-sciences-and-logic/model-theory/prime-models-and-minimality.md	prereq	0	0	ok	recorded only, not edited: missing type-realization-and-omission prerequisite (writer flag 58)

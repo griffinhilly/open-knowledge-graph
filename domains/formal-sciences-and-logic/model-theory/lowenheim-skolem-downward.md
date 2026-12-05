@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The Downward Löwenheim-Skolem Theorem states: if a countable set of first-order sentences has an infinite model, then it has a countable model. This surprising result means no first-order axiomatization can force uncountability. Every countable first-order theory with an infinite model has a countable model, revealing a fundamental limitation of first-order expressiveness.
 
+## How It's Best Learned
+Run the closure argument on a familiar structure. In the ordered field ℝ, start from {0, 1} and keep adding a witness for each true existential formula, such as ∃y (y · y = 1 + 1) or ∃y (y · y · y + y = 1). Every witness needed can be taken from the real algebraic numbers, a countable set that forms an elementary substructure of ℝ. Then read Skolem's paradox as the same construction applied to a model of ZFC.
+
+## Common Misconceptions
+- Any countable substructure of M will serve as the countable model. (An arbitrary substructure can fail sentences that M satisfies. ℚ is a countable subfield of ℝ, but ∃y (y · y = 1 + 1) is true in ℝ and false in ℚ, which is why the theorem produces an elementary substructure.)
+- The theorem gives a countable model for any theory with an infinite model, whatever its language. (The countable version needs a countable language. A theory with uncountably many constant symbols, all required to be distinct, has infinite models but no countable one.)
+- The countable model of ZFC shows that the real numbers are countable after all. (The model's version of ℝ is countable only from outside, and the model contains no bijection between it and its own ω. The real numbers themselves remain uncountable.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ The Downward Löwenheim-Skolem Theorem states: if a countable set of first-order
     - "No — the Downward Löwenheim-Skolem theorem guarantees any such theory with an infinite model also has a countable model"
     - "No — but only because first-order logic has no quantifiers that range over sets"
   answer: 2
-  explanation: "First-order logic cannot express 'there are uncountably many elements' as a first-order sentence — cardinality conditions of this kind lie beyond first-order expressibility. Downward LS makes this precise: any countable first-order theory that has any infinite model must also have a countable model. So you cannot rule out countable models using first-order axioms alone. This is a fundamental limitation of first-order logic: it cannot control the cardinality of its models from above."
+  explanation: "First-order logic cannot express 'there are uncountably many elements' as a first-order sentence — cardinality conditions of this kind lie beyond first-order expressibility. Downward LS makes this precise: any countable first-order theory that has any infinite model must also have a countable model. So you cannot rule out countable models using first-order axioms alone. This is a fundamental limitation of first-order logic: it cannot force its infinite models to be large."
 
 - question: "The Downward Löwenheim-Skolem theorem states that every first-order theory has a countable model."
   type: true-false
@@ -73,4 +81,4 @@ The proof is constructive and illuminating. Starting from any model M, you use *
 
 The philosophical punchline is **Skolem's paradox**. Zermelo-Fraenkel set theory (ZFC) proves the existence of uncountable sets — the theorem is right there in the axioms. But by Downward Löwenheim-Skolem, if ZFC is consistent, it has a countable model. How can a model of ZFC be countable if ZFC proves uncountable sets exist? The resolution is that "uncountable" is relative: inside the countable model, the set of real numbers appears uncountable because there is no bijection to the naturals *within the model*. The bijection exists in the real world (the set is only countably infinite when viewed from outside), but the model cannot see it. Uncountability is not an absolute property — it is always relative to a universe of sets.
 
-The deeper lesson is about the **expressive limitations of first-order logic**. No matter how many axioms you write, you cannot use first-order sentences alone to guarantee that your models are large. Any property that fails in some countable structure cannot be expressed by a first-order theory with only infinite models. This is why mathematicians working with uncountable structures — measure theory, analysis, higher set theory — cannot fully capture their intended meanings in first-order terms. The theorem pairs with the Compactness Theorem to delineate exactly what first-order logic can and cannot say about size.
+The deeper lesson is about the **expressive limitations of first-order logic**. No matter how many axioms you write, you cannot use first-order sentences alone to guarantee that your models are large. A countable first-order theory with an infinite model cannot rule out countable models. This is why mathematicians working with uncountable structures — measure theory, analysis, higher set theory — cannot fully capture their intended meanings in first-order terms. The theorem pairs with the Compactness Theorem to delineate exactly what first-order logic can and cannot say about size.

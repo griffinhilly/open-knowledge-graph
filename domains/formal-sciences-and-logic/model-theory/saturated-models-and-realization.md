@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A model M is κ-saturated if every type over a set of size < κ is realized in M. κ-saturated models contain 'no missing witnesses' and are highly homogeneous. Every complete theory has κ-saturated models for every κ, constructed via ultraproducts or elementary chains; fully saturated models (κ-saturated of size κ) exist in arbitrarily large sizes for stable theories, but for unstable theories they need set-theoretic assumptions. Saturated models are crucial for studying limiting behavior and appear in proofs of categoricity and stability.
 
+## How It's Best Learned
+Test the definition on dense linear orders. Over a finite parameter set, a 1-type in DLO only says where x falls relative to the parameters, so (ℚ, <) and (ℝ, <) both realize every such type and are ω-saturated. Then show neither is ℵ₁-saturated: in ℝ the type {x > n : n ∈ ℕ} uses countably many parameters and has no realization, and in ℚ the cut at √2 plays the same role.
+
+## Common Misconceptions
+- A saturated model realizes every consistent type, including types over the whole model. (No infinite model realizes all types over itself. The formulas x ≠ m for every m in M form a consistent type that M omits, so the parameter set has to be smaller than κ.)
+- κ-saturated and saturated mean the same thing. (A saturated model is κ-saturated for κ equal to its own size. (ℝ, <) is ω-saturated but has size 2^ℵ₀ and is not saturated.)
+- Saturation is a property of a theory, so either all its models are saturated or none are. (It belongs to individual models. Among countable algebraically closed fields of characteristic 0, the one of transcendence degree ℵ₀ is saturated, while the field of algebraic numbers omits the type of an element transcendental over ℚ.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ A model M is κ-saturated if every type over a set of size < κ is realized in M
     - "Saturated models are always isomorphic to each other, regardless of cardinality"
     - "Every element in a saturated model has the same type over the empty set, making all elements interchangeable"
   answer: 1
-  explanation: "Saturation implies homogeneity: because every consistent type over a small parameter set is realized, any partial map that preserves types can be extended to an automorphism of the whole model. Two elements that satisfy the same formulas over any parameter set of size < κ are interchangeable — there is an automorphism sending one to the other. This homogeneity is why saturated models are ideal for proofs: you can pick 'representative' elements of each type, knowing they are structurally indistinguishable. Option C is close but incorrect: saturated models of different cardinalities need not be isomorphic; they are isomorphic only if they have the same cardinality and the theory is complete."
+  explanation: "For a saturated model (one that is κ-saturated with κ = |M|), saturation implies homogeneity: because every consistent type over a small parameter set is realized, a back-and-forth argument extends any type-preserving partial map of size < κ to an automorphism of the whole model. A κ-saturated model larger than κ only guarantees that such a map extends by one more element at a time. Two elements that satisfy the same formulas over any parameter set of size < κ are interchangeable — there is an automorphism sending one to the other. This homogeneity is why saturated models are ideal for proofs: you can pick 'representative' elements of each type, knowing they are structurally indistinguishable. Option C is close but incorrect: saturated models of different cardinalities need not be isomorphic; they are isomorphic only if they have the same cardinality and the theory is complete."
 
 - question: "A κ-saturated model is required to realize all types over parameter sets of size strictly less than κ, but may fail to realize types over parameter sets of exactly size κ."
   type: true-false

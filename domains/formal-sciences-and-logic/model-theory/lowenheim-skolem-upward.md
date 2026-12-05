@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The Upward Löwenheim-Skolem Theorem states: if a set of first-order sentences has an infinite model, it has models of arbitrarily large cardinality. Combined with the downward direction, this creates a complete spectrum—for most countable theories, models exist in every infinite cardinality.
 
+## How It's Best Learned
+Write the compactness proof out for a concrete theory, such as the complete theory of (ℕ, +, ·). Add constants c_α for α < ℵ₁ and the sentences c_α ≠ c_β, then check that any finite set of these sentences holds in ℕ once its finitely many constants name distinct numbers. The resulting model has at least ℵ₁ elements; the downward theorem, applied in the enlarged language, cuts it to exactly ℵ₁.
+
+## Common Misconceptions
+- The new elements of a larger model can be arbitrary extra points with no structure. (Every new element must satisfy every sentence of the theory together with the old ones. In a large model of the theory of (ℕ, +, ·), each new element is still even or odd and still has a successor.)
+- Compactness alone gives a model of exactly the target size κ. (It gives at least κ elements, since the new constants are distinct. Reaching exactly κ takes the downward theorem as well.)
+- Theories with only finite models also grow to every infinite size. (The theorem needs an infinite model to start from. The sentence saying there are exactly three elements has no infinite model at all.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +76,7 @@ The Upward Löwenheim-Skolem Theorem states: if a set of first-order sentences h
 
 You have already studied the Downward Löwenheim-Skolem theorem (which shrinks large models down to countable ones) and the Compactness Theorem (which builds models by satisfying infinite families of sentences). The Upward theorem runs in the other direction: any first-order theory with an infinite model has models of *every* infinite cardinality. The proof strategy uses compactness directly. Take an infinite model M of theory T. Add a fresh set of constant symbols {c_α : α < κ} for any target cardinality κ, together with the sentences c_α ≠ c_β for all α ≠ β. Every finite subset of this expanded theory is satisfiable (just interpret finitely many new constants as distinct elements of M). Compactness gives a model where all the new constants are interpreted distinctly — a model of cardinality at least κ.
 
-The philosophical consequence is striking: **first-order logic cannot pin down the cardinality of an infinite structure**. If your theory has a model of size ℵ₀, it has one of size ℵ₁, ℵ₂, and every infinite cardinal beyond. This is the content of the **Löwenheim-Skolem paradox**: set theory, expressed in first-order logic, has a countable model — even though it proves that uncountable sets exist. The resolution is that "uncountable" in the model means "not bijectable with ℕ *within* the model's universe." The bijection exists outside the model, but the model cannot see it.
+The philosophical consequence is striking: **first-order logic cannot pin down the cardinality of an infinite structure**. If your theory has a model of size ℵ₀, it has one of size ℵ₁, ℵ₂, and every infinite cardinal beyond. The downward theorem gives the companion **Löwenheim-Skolem paradox**: set theory, expressed in first-order logic, has a countable model — even though it proves that uncountable sets exist. The resolution is that "uncountable" in the model means "not bijectable with ℕ *within* the model's universe." The bijection exists outside the model, but the model cannot see it.
 
 Together, the downward and upward directions create what model theorists call the **cardinality spectrum** of a theory. A countable theory has models in every infinite cardinality from ℵ₀ upward. This raises a deeper question: for which cardinalities does the theory have *exactly one* model (up to isomorphism)? A theory that has exactly one model of some infinite cardinality κ is called **κ-categorical**. Morley's theorem shows that if a countable theory is κ-categorical for any uncountable κ, it is categorical in all uncountable cardinals — a deep structural result that launched the modern field of stability theory.
 

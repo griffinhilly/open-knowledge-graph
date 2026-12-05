@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 A theory T admits quantifier elimination (QE) if every formula is logically equivalent to a quantifier-free formula within T. Theories with QE have drastically simplified model theory: complexity reduces to the quantifier-free fragment. If the quantifier-free theory is decidable, the full first-order theory is decidable.
 
+## How It's Best Learned
+Eliminate quantifiers by hand before studying a general algorithm. In DLO, ∃y (x₁ < y ∧ y < x₂ ∧ y ≠ x₃) reduces to x₁ < x₂. Over the reals, ∃y (ay² + by + c = 0) is equivalent to (a ≠ 0 ∧ b² − 4ac ≥ 0) ∨ (a = 0 ∧ (b ≠ 0 ∨ c = 0)). Working out the case a = 0 shows why elimination procedures branch on which coefficients vanish.
+
+## Common Misconceptions
+- Quantifier elimination is a property of a structure, whatever symbols the language has. (It depends on the language. The theory of (ℤ, +, 0, 1, <) lacks it, but adding a predicate for "divisible by n" for each n gives a theory that has it, as Presburger showed.)
+- If a theory has quantifier elimination, it is complete. (QE does not settle sentences that are already quantifier-free. The theory of algebraically closed fields has QE yet leaves 1 + 1 = 0 undecided, since it holds in characteristic 2 and fails in characteristic 0.)
+- Eliminating a quantifier just deletes it and keeps the original atomic formulas. (The equivalent formula usually contains new atomic formulas in the remaining variables. For ∃y (ay² + by + c = 0), the condition b² − 4ac ≥ 0 appears, which the original formula never mentions.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ A theory T admits quantifier elimination (QE) if every formula is logically equi
     - "Real-number sentences have no existential quantifiers, making them trivially decidable"
     - "Tarski's axioms for real closed fields are simpler and fewer than Peano's axioms"
   answer: 1
-  explanation: "Tarski proved that the theory of real closed fields (RCF) admits quantifier elimination: every first-order sentence about the reals is equivalent to a quantifier-free Boolean combination of polynomial equalities and inequalities, which is decidable. The integers lack this property — Gödel's incompleteness theorem shows that no consistent, recursively axiomatizable extension of Peano arithmetic can decide all first-order sentences. The presence or absence of QE is the precise diagnostic for this boundary between decidable and undecidable arithmetic."
+  explanation: "Tarski proved that the theory of real closed fields (RCF) admits quantifier elimination: every first-order sentence about the reals is equivalent to a quantifier-free Boolean combination of polynomial equalities and inequalities, which is decidable. The integers lack this property — Gödel's incompleteness theorem shows that no consistent, recursively axiomatizable extension of Peano arithmetic can decide all first-order sentences. QE is the route Tarski used here, but it is not the dividing line in general: any theory gains QE once a relation symbol is added for each formula, and that alone decides nothing."
 
 - question: "A logician applies quantifier elimination to the formula ∃y (y² = x ∧ y > 0) in the theory of real closed fields. The result is a quantifier-free formula equivalent to x > 0. What does this demonstrate?"
   type: multiple-choice
@@ -72,7 +80,7 @@ From your study of complete first-order theories, you know that a theory is **co
 
 A theory T **admits quantifier elimination (QE)** if for every first-order formula φ(x̄) — which may contain existential and universal quantifiers — there is a quantifier-free formula ψ(x̄) that is logically equivalent to φ in every model of T. "Quantifier-free" means built from atomic formulas (equalities, inequalities, function applications) and Boolean connectives, with no ∃ or ∀. The claim is dramatic: all the complexity of nested quantifiers collapses to something elementary.
 
-The canonical example is the **theory of real closed fields (RCF)** — the first-order theory of the real numbers with +, ·, < and 0, 1. Every formula in this language, no matter how deeply nested its quantifiers, is equivalent in RCF to a Boolean combination of polynomial equalities and inequalities like p(x₁, …, xₙ) ≥ 0. This is Tarski's theorem (1948), and it has a surprising consequence: the **first-order theory of the reals is decidable**. An algorithm exists that takes any first-order sentence about real-number arithmetic and outputs "true" or "false." Note the contrast with number theory over ℤ, where Gödel's incompleteness and undecidability results apply — the difference lies precisely in whether QE holds. The ordered field axioms with completeness over ℝ admit QE; Peano arithmetic does not.
+The canonical example is the **theory of real closed fields (RCF)** — the first-order theory of the real numbers with +, ·, < and 0, 1. Every formula in this language, no matter how deeply nested its quantifiers, is equivalent in RCF to a Boolean combination of polynomial equalities and inequalities like p(x₁, …, xₙ) ≥ 0. This is Tarski's theorem (1948), and it has a surprising consequence: the **first-order theory of the reals is decidable**. An algorithm exists that takes any first-order sentence about real-number arithmetic and outputs "true" or "false." Note the contrast with number theory over ℤ, where Gödel's incompleteness and undecidability results apply — here the difference comes from QE in a language whose quantifier-free sentences are easy to check. The real closed field axioms admit QE; Peano arithmetic does not.
 
 The proof strategy for QE typically proceeds by induction on formula complexity. The key step is eliminating a single block of existential quantifiers: given ∃y φ(x̄, y) where φ is already quantifier-free, find an equivalent quantifier-free formula in x̄ alone. For real closed fields, this is done via **cylindrical algebraic decomposition** or older elimination-of-quantifiers algorithms. For simpler theories — like the theory of dense linear orders without endpoints (the rationals with <) — the elimination is almost immediate: ∃y (a < y ∧ y < b) is equivalent to a < b.
 

@@ -22,7 +22,15 @@ status: validated
 # Morley Rank and Degree: Dimension in Strongly Minimal Sets
 
 ## Core Idea
-Morley rank is a notion of dimension for definable sets in strongly minimal theories. A definable set has rank 0 if it is finite, rank 1 if it has infinitely many disjoint definable subsets of rank 0, etc. Morley degree counts maximal independent families of sets of the same rank. These notions allow algebraic-like dimension theory in any structure satisfying strong minimality.
+Morley rank is a notion of dimension for definable sets in strongly minimal theories. A definable set has rank 0 if it is finite, rank at least 1 if it has infinitely many disjoint definable subsets of rank 0, etc. Morley degree counts the largest number of pairwise disjoint definable subsets of the same top rank. These notions allow algebraic-like dimension theory in any structure satisfying strong minimality.
+
+## How It's Best Learned
+Compute small cases in an algebraically closed field K. The line K has rank 1. The plane K² has rank at least 2, because the vertical lines {a} × K are infinitely many disjoint subsets of rank 1. The set defined by xy = 0 has rank 1 and degree 2: it splits into the two coordinate axes, with the origin assigned to one of them, and no further. Match each answer with algebraic dimension and irreducible components.
+
+## Common Misconceptions
+- Any set of Morley rank 1 is strongly minimal. (Strongly minimal means rank 1 and degree 1. The set xy = 0 in an algebraically closed field has rank 1 but degree 2, since it is the union of two axes.)
+- Morley degree counts the pieces in any partition of a set. (It counts pieces of the top rank only. The line K can be cut into a finite set and a cofinite set, but only the cofinite piece has rank 1, so the degree stays 1.)
+- Every definable set has an ordinal Morley rank. (In theories that are not ω-stable, some definable sets have no ordinal rank. In DLO, every open interval contains infinitely many disjoint open intervals, so the rank of the line exceeds every ordinal.)
 
 ## Questions
 
@@ -49,8 +57,8 @@ Morley rank is a notion of dimension for definable sets in strongly minimal theo
 
 - question: "In algebraically closed fields, a definable set corresponding to a degree-d polynomial (viewed over an algebraically closed field) has Morley degree d, so Morley degree directly generalizes algebraic degree."
   type: true-false
-  answer: true
-  explanation: "This is precisely the connection that makes Morley rank and degree feel like a genuine generalization of algebraic geometry. In ACF, the zero set of an irreducible polynomial of degree d has Morley degree d — it splits into d irreducible algebraic components in the appropriate sense. The Morley rank of a curve (a one-dimensional algebraic set) is 1, and the Morley degree counts its 'algebraic multiplicity.' This parallel motivates why the model-theoretic machinery recovers genuine geometric intuition in the algebraic setting."
+  answer: false
+  explanation: "False. In ACF, Morley rank matches algebraic dimension, and Morley degree counts the irreducible components of top dimension, not the degree of the polynomial. The curve y = x² is the zero set of an irreducible polynomial of degree 2, yet it has Morley rank 1 and Morley degree 1. The curve xy = 0 also has polynomial degree 2, and it has Morley degree 2 because it is the union of two lines. The model-theoretic notion recovers geometric intuition, but the intuition is about components, not algebraic degree."
 
 - question: "Morley rank is a measure of the cardinality of a definable set — a set with more elements always has higher Morley rank."
   type: true-false
@@ -69,6 +77,6 @@ In algebraic geometry, the dimension of a variety measures how many independent 
 
 **Morley rank** is defined by ordinal induction. A definable set X has **rank 0** (written MR(X) = 0) if X is finite. It has **rank ≥ 1** if there exist infinitely many pairwise disjoint definable subsets of X each of rank ≥ 0 — that is, if X contains infinitely many distinct finite pieces (which means X is infinite). More generally, MR(X) ≥ α + 1 if there exist infinitely many pairwise disjoint definable subsets of X each with Morley rank ≥ α. In a strongly minimal structure, the universe D has rank exactly 1: it is infinite (rank ≥ 1), but you cannot find infinitely many disjoint infinite definable pieces (by strong minimality, each would have to be cofinite, which is impossible). So MR(D) = 1.
 
-**Morley degree** (MD) captures multiplicity within a given rank. Once you know MR(X) = α, MD(X) is the maximum number of pairwise disjoint definable subsets of X that each have rank exactly α. Degree 1 means X is "irreducible" at its rank level — analogous to an irreducible variety. Degree 2 means X splits into exactly two rank-α pieces. In algebraically closed fields, a definable set corresponding to a degree-d polynomial curve has Morley degree d.
+**Morley degree** (MD) captures multiplicity within a given rank. Once you know MR(X) = α, MD(X) is the maximum number of pairwise disjoint definable subsets of X that each have rank exactly α. Degree 1 means X is "irreducible" at its rank level — analogous to an irreducible variety. Degree 2 means X splits into exactly two rank-α pieces. In algebraically closed fields, the Morley degree of a curve is its number of irreducible components, so xy = 0 has degree 2 while y = x² has degree 1.
 
 The power of rank and degree is that they turn model-theoretic questions about definable sets into something that behaves like algebraic dimension theory. You can add ranks (MR of a product is the sum of ranks), compare definable sets by dimension, and classify types by their rank. In the strongly minimal setting, a type p ∈ S(A) has a well-defined Morley rank (the rank of the definable set it "concentrates on"), and rank 1 types over algebraically closed sets are the "generic" types — the model-theoretic analogues of generic points on a variety. This machinery is the foundation for Morley's categoricity theorem and the broader stability program.

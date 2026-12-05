@@ -34,6 +34,14 @@ status: validated
 ## Core Idea
 A signature specifies the vocabulary of a formal language by listing constant symbols, function symbols with specified arities, and relation symbols with specified arities. A structure over a signature assigns concrete meaning by providing a non-empty domain and interpretations of all symbols in the language. This separation of abstract syntax from concrete semantics is foundational to model-theoretic analysis.
 
+## How It's Best Learned
+Fix one small signature and build several structures for it. With a binary function symbol · and a constant e, try (ℤ, +, 0), (ℤ, ×, 1) and ({0, 1}, max, 0). Evaluate ∀x ∃y (x · y = e) in each: it holds in the first and fails in the other two. The exercise shows that the signature supplies symbols while each structure supplies their meaning.
+
+## Common Misconceptions
+- Choosing a signature such as {·, e} already makes every structure for it a group. (A signature carries no axioms. Any non-empty set with a binary function and a chosen element is a structure for {·, e}; ({0, 1}, max, 0) is one, and it is not a group.)
+- A function symbol can be interpreted by a partial function. (An n-ary function symbol needs a total function on |M|ⁿ. Division on ℝ is not a valid interpretation of a binary function symbol unless some value is assigned for division by 0.)
+- Any set, including the empty set, can be the domain of a structure. (The standard definition requires a non-empty domain, and each constant symbol must name an element of it.)
+
 ## Questions
 
 ```yaml
@@ -62,6 +70,6 @@ A *signature* (sometimes called a vocabulary or language type) specifies the bui
 
 A *structure* gives the signature meaning. A structure M over a signature σ consists of two things: a non-empty set |M| called the *domain* or *universe*, and an *interpretation* that assigns to each constant symbol a specific element of |M|, to each n-ary function symbol a specific function |M|ⁿ → |M|, and to each n-ary relation symbol a specific subset of |M|ⁿ. Once you have a structure, every closed formula (sentence) in the language of σ has a determinate truth value in M.
 
-The same signature can be interpreted by many different structures, and this multiplicity is the point. The signature of ordered fields — {0, 1, +, ·, <} — is satisfied by the rationals, the reals, and no-other familiar structure (there are non-standard models too). Group theory uses a smaller signature {·, e}, satisfied by integers under addition, nonzero rationals under multiplication, symmetric groups, and countless others. Model theory studies what all these structures have in common (the consequences of the shared axioms), how they differ (distinguishing properties), and what maps between them preserve (homomorphisms, embeddings, isomorphisms).
+The same signature can be interpreted by many different structures, and this multiplicity is the point. The signature of ordered fields — {0, 1, +, ·, <} — is interpreted by the rationals, the reals, the real algebraic numbers and many other ordered fields, including non-Archimedean ones with infinitesimals. Group theory uses a smaller signature {·, e}, satisfied by integers under addition, nonzero rationals under multiplication, symmetric groups, and countless others. Model theory studies what all these structures have in common (the consequences of the shared axioms), how they differ (distinguishing properties), and what maps between them preserve (homomorphisms, embeddings, isomorphisms).
 
 This syntax-semantics separation — signature as vocabulary, structure as meaning — is what allows a single formal language to serve as a universal tool for mathematics. When you move to model-interpretation-and-satisfaction, you will make precise what it means for a formula to be *true in* a structure using the satisfaction relation ⊨. Everything in that account rests on the definitions introduced here.

@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Morley's Categoricity Theorem states: if a countable theory is categorical in some uncountable cardinality, then it is categorical in all uncountable cardinalities. This major breakthrough suggests categoricity in high cardinalities forces highly constrained structure. The theorem motivates stability theory: countable theories categorical in some uncountable cardinality are provably ω-stable.
 
+## How It's Best Learned
+Build a table of model counts by cardinality for two theories. For algebraically closed fields of characteristic 0, a model is fixed up to isomorphism by its transcendence degree, which equals κ for any model of uncountable size κ. So each uncountable size has one model, while the countable models have degrees 0, 1, 2, …, ℵ₀. Set this beside dense linear orders, which reverse the pattern.
+
+## Common Misconceptions
+- A categorical theory has only one model. (Categoricity is relative to a cardinal. A countable theory with an infinite model has models of every infinite size, so even a theory categorical in every uncountable cardinal has one model per uncountable size, and possibly many countable ones.)
+- Every ω-stable theory is categorical in uncountable cardinals. (ω-stability is necessary but not sufficient. An equivalence relation with exactly two classes, both infinite, gives an ω-stable theory with two non-isomorphic models of size ℵ₁: one with class sizes ℵ₀ and ℵ₁, and one with both classes of size ℵ₁.)
+- The theorem holds in the same form for uncountable languages. (Morley's proof uses a countable language. For a language of size λ, Shelah later showed that categoricity in one cardinal above λ transfers to all cardinals above λ.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +73,7 @@ Morley's Categoricity Theorem states: if a countable theory is categorical in so
 
 ## Explainer
 
-From your study of categorical theories, you know that a theory T is **κ-categorical** if it has exactly one model of cardinality κ up to isomorphism. The two cleanest examples at countable cardinalities are the theory of dense linear orders without endpoints (DLO), which is ℵ₀-categorical (by a back-and-forth argument), and the theory of algebraically closed fields of characteristic p (ACF_p), which is κ-categorical for every *uncountable* κ but not for ℵ₀. Morley's theorem says these two regimes are not independent: uncountable categoricity is an all-or-nothing affair for countable theories.
+From your study of categorical theories, you know that a theory T is **κ-categorical** if it has exactly one model of cardinality κ up to isomorphism. The two cleanest examples at countable cardinalities are the theory of dense linear orders without endpoints (DLO), which is ℵ₀-categorical (by a back-and-forth argument), and the theory of algebraically closed fields of characteristic p (ACF_p), which is κ-categorical for every *uncountable* κ but not for ℵ₀. The two regimes are independent of each other, and Morley's theorem concerns the second: uncountable categoricity is an all-or-nothing affair for countable theories.
 
 The theorem's content is that uncountable cardinalities are not independent witnesses to structure. If a countable first-order theory T is categorical in some uncountable cardinality κ, then T is categorical in *every* uncountable cardinality. The proof, which Morley gave in 1965 and which inaugurated modern model theory, works by showing that such theories have a very constrained type space: they are **ω-stable**, meaning that for every countable set of parameters A, the space of complete types over A is itself countable. ω-stability prevents the theory from having "too many" types over countable sets, and this rigidity propagates to force unique models at all uncountable cardinalities.
 

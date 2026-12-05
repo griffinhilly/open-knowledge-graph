@@ -26,7 +26,15 @@ status: validated
 # O-Minimality and Tame Geometry
 
 ## Core Idea
-A structure with a linear order is o-minimal if every definable set in one variable is a finite union of intervals and points. O-minimality is an extremely strong tameness condition: definable sets have controlled geometric structure, cell decomposition holds, and the theory is decidable. O-minimal structures include (ℝ, <, +, ·) and expansions with analytic functions.
+A structure with a linear order is o-minimal if every definable set in one variable is a finite union of intervals and points. O-minimality is an extremely strong tameness condition: definable sets have controlled geometric structure, and cell decomposition holds. O-minimal structures include (ℝ, <, +, ·) and expansions with analytic functions.
+
+## How It's Best Learned
+Test the definition on explicit sets in (ℝ, <, +, ·). The set where x³ − x > 0 is (−1, 0) ∪ (1, ∞), a finite union of intervals. Decompose the unit circle into cells by hand: two points over x = ±1 and two graphs y = ±√(1 − x²) over (−1, 1). Then see why adding the sine function breaks o-minimality: its zero set is the infinite discrete set πℤ.
+
+## Common Misconceptions
+- Adding any smooth function to the real field keeps it o-minimal. (Smoothness is not enough. The sine function is analytic, yet its zero set πℤ is definable, infinite and discrete. Exponentiation, and analytic functions restricted to a closed box, do preserve o-minimality.)
+- O-minimal structures have to be expansions of the real field. (Any ordered structure qualifies if its definable subsets of the line are finite unions of points and intervals. The dense order on ℚ is o-minimal, by quantifier elimination for dense linear orders.)
+- Definable functions in an o-minimal structure are continuous. (By the monotonicity theorem, a definable function of one variable is continuous except at finitely many points, and it can jump at those points. The sign function is definable in the real field and jumps at 0.)
 
 ## Questions
 
@@ -75,4 +83,4 @@ The condition is imposed only on one-variable definable sets, but it propagates 
 
 The canonical o-minimal structure is **(ℝ, <, +, ·)** — the real closed field. Here o-minimality follows from quantifier elimination for real closed fields (Tarski-Seidenberg): every definable set is semi-algebraic, and a semi-algebraic subset of ℝ is always a finite union of intervals and points. More exotic o-minimal structures include (ℝ, <, +, ·, exp) where exp is the real exponential function — this is the content of Wilkie's theorem (1996), a deep result showing that the expansion of the reals by exp remains o-minimal, even though exp is transcendental. This allows definable sets to include graphs of exponential, logarithmic, and power functions while still maintaining the cell decomposition and tameness properties.
 
-O-minimality matters for **tame geometry**: a program, largely due to Grothendieck, Pillay, and Steinhorn, of replacing ad hoc tameness conditions in analysis and topology with the single structural assumption of o-minimality. Classical results like the Morse lemma, triangulation of manifolds, and finiteness of topological types all generalize cleanly to o-minimal structures. From the model-theoretic perspective, o-minimality is a form of **stability-adjacent tameness** — it is not a stability condition (o-minimal structures are generally unstable because of the linear order) but it achieves comparable structural control through geometric rather than combinatorial means. If stability theory is about algebraic tameness, o-minimality is about geometric tameness.
+O-minimality matters for **tame geometry**: a program, proposed by Grothendieck and developed through o-minimality by van den Dries, Pillay, Steinhorn and others, of replacing ad hoc tameness conditions in analysis and topology with the single structural assumption of o-minimality. Classical results like the Morse lemma, triangulation of manifolds, and finiteness of topological types all generalize cleanly to o-minimal structures. From the model-theoretic perspective, o-minimality is a form of **stability-adjacent tameness** — it is not a stability condition (o-minimal structures are generally unstable because of the linear order) but it achieves comparable structural control through geometric rather than combinatorial means. If stability theory is about algebraic tameness, o-minimality is about geometric tameness.

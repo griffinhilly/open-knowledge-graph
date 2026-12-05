@@ -23,20 +23,28 @@ status: validated
 # Skolem Functions and Witness Functions
 
 ## Core Idea
-For each existential quantification ∃x φ(x, y), a Skolem function f(y) assigns a witness such that f(y) satisfies φ(f(y), y) whenever such a witness exists. Skolem functions systematically convert existential statements into functional dependencies, eliminating quantifiers constructively. They are central to proofs of Löwenheim-Skolem and compactness.
+For each existential quantification ∃x φ(x, y), a Skolem function f(y) assigns a witness such that f(y) satisfies φ(f(y), y) whenever such a witness exists. Skolem functions systematically convert existential statements into functional dependencies, eliminating existential quantifiers; in general, choosing them needs the axiom of choice. They are central to proofs of Löwenheim-Skolem and compactness.
+
+## How It's Best Learned
+Skolemize short sentences and choose witnesses by hand. In (ℕ, <), ∀x ∃y (x < y) becomes ∀x (x < f(x)), and f(x) = x + 1 interprets f. For ∀x ∀z ∃y (x < y ∧ z < y), the witness depends on both universal variables, so the Skolem function is binary, for instance max(x, z) + 1. In general many functions work, which is why the construction uses the axiom of choice.
+
+## Common Misconceptions
+- The Skolem function for a formula is uniquely determined. (Any function that picks a witness will do. For ∀x ∃y (x < y) in (ℕ, <), both x + 1 and x + 2 qualify, and they give different expansions of the same structure.)
+- A Skolemized sentence is logically equivalent to the original. (The Skolem form implies the original, but the converse fails, since ∀x (x < f(x)) is false in a structure that interprets f badly. The two are equisatisfiable, and Skolemization adds no new consequences in the original language.)
+- A Skolem function must already be definable in the structure. (It is a new symbol that any witnessing function can interpret. In (ℚ, <), no definable function picks a point between x and z when x < z, because automorphisms fixing x and z move every such point; the expansion can still use the midpoint.)
 
 ## Questions
 
 ```yaml
-- question: "A theory T contains the sentence ∃x∃y R(x, y). When we Skolemize this, we introduce two function symbols. Which of the following correctly captures the dependency structure?"
+- question: "A theory T contains the sentence ∃x∃y R(x, y). When we put this sentence in Skolem normal form, we introduce two function symbols. Which of the following correctly captures the dependency structure?"
   type: multiple-choice
   options:
-    - "Two 0-ary constants c₁ and c₂, because neither quantifier has free variables"
+    - "Two 0-ary constants c₁ and c₂, because no universal quantifier precedes either existential quantifier"
     - "A constant c for x and a unary function g(c) for y, because y's witness may depend on the choice of x"
     - "Two unary functions f(x) and g(y), because each witness depends on the other"
     - "A single binary function f(x, y) covering both quantifiers simultaneously"
-  answer: 1
-  explanation: "The outer ∃x has no free variables, so its witness is a constant c. But the inner ∃y is within the scope of x, so y's witness may depend on which x was chosen — it needs a unary function g(x). The Skolem form is R(c, g(c)). Option A misses the dependency; options C and D misrepresent how Skolemization works one quantifier at a time."
+  answer: 0
+  explanation: "In Skolem normal form, each existentially quantified variable is replaced by a function of the universally quantified variables that precede it. No universal quantifier precedes x or y, so both are replaced by constants, and the Skolem form is R(c₁, c₂). Option B treats y as depending on x, but once x is replaced by the constant c₁ there is a single choice to make for y, so a constant witness suffices. Options C and D misrepresent how Skolemization works one quantifier at a time."
 
 - question: "You have a model M of a Skolemized theory T* and a countable set A ⊆ M. You form the Skolem hull of A. What does this give you?"
   type: multiple-choice

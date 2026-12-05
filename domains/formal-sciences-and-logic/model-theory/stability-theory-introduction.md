@@ -24,7 +24,15 @@ status: validated
 # Stability Theory: Introduction
 
 ## Core Idea
-A theory T is stable if no formula encodes an infinite linear order on a sequence of elements (the order property), so its 'combinatorial complexity' is bounded. Stability theory, developed by Shelah, classifies complete theories by complexity. Stable theories have good properties: elementary extensions exist, saturated models exist in arbitrarily large cardinalities, and model-theoretic study simplifies dramatically. Many 'natural' theories (ACF, modules, differentially closed fields) are stable.
+A theory T is stable if no formula encodes an infinite linear order on a sequence of elements (the order property), so its 'combinatorial complexity' is bounded. Stability theory, developed by Shelah, classifies complete theories by complexity. Stable theories have good properties: saturated models exist in arbitrarily large cardinalities, and model-theoretic study simplifies dramatically. Many 'natural' theories (ACF, modules, differentially closed fields) are stable.
+
+## How It's Best Learned
+Count types in two small theories before meeting the abstract definition. For an equivalence relation with infinitely many infinite classes, a 1-type over a countable set A only records whether x equals some a ∈ A, lies outside A in the class of some a ∈ A, or lies in a new class, so there are countably many. For (ℚ, <) over A = ℚ, every Dedekind cut gives a different type. Then identify the formula x < y as the source of the extra types.
+
+## Common Misconceptions
+- A theory is stable as long as it defines no infinite linear order. (The order property needs only a formula that orders two sequences. The random graph defines no infinite linear order, yet its edge relation has the order property, so it is unstable.)
+- Theories that come from algebra are all stable. (The field of real numbers is unstable. Its order is definable from the field operations, since x ≤ y holds exactly when ∃z (x + z · z = y).)
+- Stable, superstable and ω-stable are unrelated labels. (For a countable theory they are nested: ω-stable implies superstable, which implies stable. ACF is ω-stable and so belongs to all three classes.)
 
 ## Questions
 
@@ -52,7 +60,7 @@ A theory T is stable if no formula encodes an infinite linear order on a sequenc
 - question: "The theory ACF of algebraically closed fields is stable because every definable subset of a model is either finite or cofinite — a property called strong minimality."
   type: true-false
   answer: true
-  explanation: "ACF is the standard example of a strongly minimal theory, which is the bottom rung of the stability hierarchy. In ACF, every definable set is either finite or cofinite (by quantifier elimination, definable sets over an algebraically closed field are Boolean combinations of zero sets of polynomials, which are always finite unless the polynomial is identically zero). Strong minimality implies ω-stability, which implies superstability, which implies stability — ACF is stable by the most stringent criterion. This makes algebraically closed fields one of the most amenable structures in model theory."
+  explanation: "ACF is the standard example of a strongly minimal theory, which is the bottom rung of the stability hierarchy. In ACF, every definable subset of the field itself is either finite or cofinite (by quantifier elimination, such sets are Boolean combinations of zero sets of one-variable polynomials, which are always finite unless the polynomial is identically zero). Subsets of K² need not be: the line y = x is infinite with infinite complement. Strong minimality implies ω-stability, which implies superstability, which implies stability — ACF is stable by the most stringent criterion. This makes algebraically closed fields one of the most amenable structures in model theory."
 
 - question: "An unstable theory has no interesting model-theoretic structure and cannot be studied systematically using the tools of classification theory."
   type: true-false
@@ -73,5 +81,5 @@ A theory T is **stable** if for some infinite cardinal λ, the number of types o
 
 The payoff for stability is substantial. In a stable theory, the type space S(A) is compact and relatively small, which means you can analyze models systematically. **Saturated models** — models that realize all types over small subsets — exist in arbitrarily large cardinalities without extra set-theoretic assumptions (in every uncountable cardinality for ω-stable theories). The theory of **prime** and **saturated** models is clean: a saturated model of a given size is unique up to isomorphism, giving a level of control over model structure unavailable in unstable theories. Elementary submodel relationships become tractable, and you can meaningfully talk about "the" model of size κ in a categorical way.
 
-Examples help calibrate intuition. The theory **ACF** of algebraically closed fields is stable — in fact, it is **strongly minimal**, the lowest rung of the stability hierarchy, where every definable set is either finite or cofinite. The complete theory of the integers under successor is **superstable** (a stronger form of stability). The theory of dense linear orders without endpoints is **unstable** — it has the order property. The theory of the random graph (the Rado graph) is a **simple** theory, which generalizes stability: forking stays symmetric, but nonforking extensions are no longer unique. Understanding where a theory sits in this landscape — stable, superstable, ω-stable, strongly minimal — tells you which model-theoretic tools apply and how complex the definable geometry of the structure is.
+Examples help calibrate intuition. The theory **ACF** of algebraically closed fields is stable — in fact, it is **strongly minimal**, the lowest rung of the stability hierarchy, where every definable subset of the field itself is either finite or cofinite. The complete theory of the integers under successor is **superstable** (a stronger form of stability). The theory of dense linear orders without endpoints is **unstable** — it has the order property. The theory of the random graph (the Rado graph) is a **simple** theory, which generalizes stability: forking stays symmetric, but nonforking extensions are no longer unique. Understanding where a theory sits in this landscape — stable, superstable, ω-stable, strongly minimal — tells you which model-theoretic tools apply and how complex the definable geometry of the structure is.
 

@@ -24,10 +24,16 @@ status: validated
 # Models of Peano Arithmetic and Non-Standard Models
 
 ## Core Idea
-Peano arithmetic (PA) has non-standard models: countably infinite models satisfying all PA axioms but containing infinite integers beyond all standard numerals. Every non-standard model contains a copy of the standard natural numbers followed by a densely ordered structure of infinitely large elements. Non-standard models demonstrate that first-order logic cannot axiomatize arithmetic uniquely.
+Peano arithmetic (PA) has non-standard models: countably infinite models satisfying all PA axioms but containing infinite integers beyond all standard numerals. Every non-standard model contains a copy of the standard natural numbers followed by infinitely large elements, which come in copies of ℤ arranged in a dense order. Non-standard models demonstrate that first-order logic cannot axiomatize arithmetic uniquely.
 
 ## How It's Best Learned
 Construct a non-standard model using the compactness theorem by adding a constant c and axioms c > n for all numerals n. Study the structure of the infinite part.
+
+## Common Misconceptions
+- A non-standard element c behaves like infinity, so c − 1 does not exist or equals c. (PA proves that every nonzero element has a predecessor, so c − 1 exists, is smaller than c, and is also non-standard.)
+- Inside a non-standard model, some formula picks out exactly the standard numbers. (No formula does, even with parameters. Such a formula would hold of 0 and pass from each element to its successor, so the induction axiom would make it hold of every element, including the non-standard ones.)
+- Every non-standard model disagrees with ℕ on some sentence. (Models of true arithmetic, the set of all sentences true in ℕ, include non-standard ones. They agree with ℕ on every sentence and still are not isomorphic to ℕ.)
+- Non-standard numbers lack ordinary arithmetic properties such as parity or primality. (Anything PA proves holds for them too. Every element is even or odd, and since PA proves there is a prime above every number, a non-standard model contains non-standard primes.)
 
 ## Questions
 
@@ -60,7 +66,7 @@ Construct a non-standard model using the compactness theorem by adding a constan
 - question: "Non-standard models of Peano Arithmetic satisfy all theorems provable in PA, but they may disagree with ℕ on sentences that are true in ℕ but unprovable from PA."
   type: true-false
   answer: true
-  explanation: "A model of PA, by definition, satisfies every consequence of the PA axioms — including every provable theorem. Non-standard models are models, so they satisfy everything PA proves. The disagreement with ℕ occurs precisely on the sentences that PA cannot prove or disprove: unprovable truths of ℕ. Gödel's incompleteness theorem guarantees such sentences exist (in fact, there are true sentences of ℕ that no consistent recursively axiomatizable extension of PA can prove). Non-standard models witness this incompleteness — they are alternative models where those unprovable sentences happen to be false."
+  explanation: "A model of PA, by definition, satisfies every consequence of the PA axioms — including every provable theorem. Non-standard models are models, so they satisfy everything PA proves. The disagreement with ℕ occurs precisely on the sentences that PA cannot prove or disprove: unprovable truths of ℕ. Gödel's incompleteness theorem guarantees such sentences exist (in fact, every consistent recursively axiomatizable extension of PA fails to prove some true sentence of ℕ). Non-standard models witness this incompleteness — they are alternative models where those unprovable sentences happen to be false."
 
 - question: "Why can't the induction schema in Peano Arithmetic rule out non-standard models? What limitation of first-order logic does this expose?"
   type: short-answer
@@ -76,4 +82,4 @@ The construction of a non-standard model is a direct application of the **compac
 
 The structure of the non-standard part is illuminating. Every non-standard element z satisfies z > n for all standard n, yet z − 1, z − 2, ... are also elements of M, stretching infinitely in both directions within the non-standard region. The non-standard elements form a **densely ordered collection of copies of ℤ** — each "block" is isomorphic to the integers, and the blocks themselves have no least or greatest element. This contrasts sharply with the discrete, well-ordered structure of the standard naturals. PA's induction schema does not rule this out, because first-order induction only quantifies over properties *expressible in first-order logic* — and first-order logic cannot single out the standard model from among all its non-standard cousins.
 
-The philosophical consequence is profound: **first-order logic cannot categorically axiomatize arithmetic**. No matter what first-order sentences you add to PA (as long as they are all true in ℕ), the resulting theory will still have non-standard models. This follows from the Löwenheim-Skolem theorem and compactness: any first-order theory with an infinite model has models of every infinite cardinality, and even among countable models, non-standard ones exist. The "true arithmetic" — the set of all first-order sentences true in ℕ — is not recursively axiomatizable (by Gödel's incompleteness theorem), and non-standard models witness exactly this gap: they satisfy every provable sentence but disagree with ℕ on some unprovable truths.
+The philosophical consequence is profound: **first-order logic cannot categorically axiomatize arithmetic**. No matter what first-order sentences you add to PA (as long as they are all true in ℕ), the resulting theory will still have non-standard models. This follows from the Löwenheim-Skolem theorem and compactness: any first-order theory with an infinite model has models of every infinite cardinality, and even among countable models, non-standard ones exist. The "true arithmetic" — the set of all first-order sentences true in ℕ — is not recursively axiomatizable (by Gödel's incompleteness theorem), and non-standard models witness this gap: they all satisfy every provable sentence, and for each unprovable truth some non-standard model of PA makes it false. (Non-standard models of true arithmetic itself agree with ℕ on every sentence.)

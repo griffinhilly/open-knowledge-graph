@@ -30,10 +30,15 @@ status: validated
 # Homogeneous and Universal Models
 
 ## Core Idea
-A model M is homogeneous if any partial elementary map between finite substructures extends to an automorphism of M. A model is universal for a theory T if every model of T embeds into it. Homogeneous universal models are canonical objects that realize all types and embed all models, serving as the primary stage for stability-theoretic analysis.
+A model M is homogeneous if any partial elementary map between finite substructures extends to an automorphism of M. A model is universal for a theory T if every model of T of appropriate cardinality (no larger than the model itself) embeds into it. Homogeneous universal models are canonical objects that realize all types and embed all models, serving as the primary stage for stability-theoretic analysis.
 
 ## How It's Best Learned
 Study homogeneous universal models in the theory of dense linear orders (the rationals). Use the back-and-forth method to construct extensions and automorphisms.
+
+## Common Misconceptions
+- A homogeneous model realizes every type, so homogeneity is another name for saturation. (Homogeneity is about symmetry and forces no type to be realized. The field of algebraic numbers is homogeneous as a model of ACF₀, yet it contains no element transcendental over ℚ.)
+- Two finite tuples ordered the same way can always be swapped by an automorphism. (The partial map has to be elementary, preserving every formula. In (ℤ, <) the pairs (0, 1) and (0, 2) are ordered alike, but no automorphism maps one to the other, because 1 is the successor of 0 and 2 is not.)
+- A universal model contains a copy of every model of its theory, whatever the size. (Universality comes with a size bound. A model can only hold copies of models no larger than itself, so the definition asks only for models of the appropriate cardinality.)
 
 ## Questions
 

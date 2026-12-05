@@ -31,7 +31,15 @@ status: validated
 # Löwenheim-Skolem Theorems: Overview and Unification
 
 ## Core Idea
-The Löwenheim-Skolem theorems describe the spectrum of model sizes: (1) downward: if there is an infinite model, there is a countable model; (2) upward: if there is an infinite model, there are models of every larger cardinality. Together, these results show first-order logic cannot distinguish between infinite cardinalities, constraining its expressive power.
+The Löwenheim-Skolem theorems describe the spectrum of model sizes: (1) downward: if a theory in a countable language has an infinite model, it has a countable model; (2) upward: if there is an infinite model, there are models of every larger cardinality. Together, these results show first-order logic cannot distinguish between infinite cardinalities, constraining its expressive power.
+
+## How It's Best Learned
+Follow one theory in both directions. For the theory of the ordered field ℝ, the real algebraic numbers form a countable elementary submodel, which is the downward theorem at work. For the upward theorem, add constants c_α for α < κ with axioms c_α ≠ c_β, check that every finite subset can be satisfied in ℝ, and apply compactness. Writing both proofs side by side shows that one cuts a model down while the other forces new elements.
+
+## Common Misconceptions
+- First-order logic cannot pin down any size at all. (Finite sizes can be fixed: a single sentence says there are exactly five elements. The Löwenheim–Skolem theorems concern infinite models.)
+- Since a theory has models of every infinite size, it has the same number of models at each size. (The theorems guarantee existence only. DLO has exactly one countable model up to isomorphism but many non-isomorphic models of size 2^ℵ₀.)
+- Shrinking a model with the downward theorem could leave a finite model. (An elementary substructure of an infinite model is infinite, because for each n the sentence "there are at least n elements" is first-order and true in the larger model.)
 
 ## Questions
 
@@ -56,10 +64,10 @@ The Löwenheim-Skolem theorems describe the spectrum of model sizes: (1) downwar
   answer: 2
   explanation: "Uncountability is a relative concept: a set S is uncountable within a model M when no bijection from ℕ to S exists *inside M*. The countable model of ZFC is countable from the outside, but internally it lacks any bijection between ℕ and its 'uncountable' sets — so from the model's own perspective, those sets are uncountable. This is not a contradiction but an illustration that first-order properties are always interpreted within a model."
 
-- question: "The downward Löwenheim-Skolem theorem guarantees that any theory with an infinite model has a countable model that is an elementary substructure — satisfying exactly the same first-order sentences."
+- question: "The downward Löwenheim-Skolem theorem guarantees that any theory in a countable language with an infinite model has a countable model that is an elementary substructure — satisfying exactly the same first-order sentences."
   type: true-false
   answer: true
-  explanation: "This is precisely the downward theorem. 'Elementary substructure' (not just 'substructure') is crucial: every first-order sentence true in the large model remains true in the countable model when the same parameters are used. The construction — closing under witnesses for existential formulas — ensures this elementarity property, not just ordinary substructure."
+  explanation: "This is precisely the downward theorem. The countable language matters: a theory with uncountably many constant symbols, all required to be distinct, has infinite models but no countable one. 'Elementary substructure' (not just 'substructure') is crucial: every first-order sentence true in the large model remains true in the countable model when the same parameters are used. The construction — closing under witnesses for existential formulas — ensures this elementarity property, not just ordinary substructure."
 
 - question: "The upward Löwenheim-Skolem theorem shows that first-order logic can express statements that are true in arbitrarily large models, proving that infinite structures come in many distinct sizes."
   type: true-false
@@ -76,7 +84,7 @@ The Löwenheim-Skolem theorems describe the spectrum of model sizes: (1) downwar
 
 You know from your work on cardinality that infinite sets come in genuinely different sizes—ℕ is countable while ℝ is uncountable, and Cantor's theorem generates an endless tower of strictly larger infinities. The Löwenheim-Skolem theorems reveal that first-order logic is powerless to enforce these distinctions: no matter what first-order theory you write, if it has any infinite model it has models of *every* infinite cardinality. First-order logic cannot pin down the size of its intended structures.
 
-The **downward Löwenheim-Skolem theorem** states: if a theory T has an infinite model M, it has a countable elementary submodel M′ satisfying exactly the same first-order sentences as M. The construction works by closing under witnesses: for every existential formula ∃y φ(a,y) that holds in M with parameters from a chosen countable set, add one witness to the set. This closure process is iterated, and the resulting countable set carries an elementarily equivalent structure. The key word is *elementary*: M′ is not just a substructure but an **elementary substructure**, meaning every first-order sentence with parameters from M′ has the same truth value in M′ as in M.
+The **downward Löwenheim-Skolem theorem** states: if a theory T in a countable language has an infinite model M, it has a countable elementary submodel M′ satisfying exactly the same first-order sentences as M. The construction works by closing under witnesses: for every existential formula ∃y φ(a,y) that holds in M with parameters from a chosen countable set, add one witness to the set. This closure process is iterated, and the resulting countable set carries an elementarily equivalent structure. The key word is *elementary*: M′ is not just a substructure but an **elementary substructure**, meaning every first-order sentence with parameters from M′ has the same truth value in M′ as in M.
 
 The **upward Löwenheim-Skolem theorem** states: if T has an infinite model, it has models of every infinite cardinality κ ≥ |T|. The proof adds κ many new constants to the language, asserts they are pairwise distinct, and applies compactness: any finite subset of these assertions is satisfiable (the existing infinite model has enough elements), so the whole enlarged theory is satisfiable. The resulting model has cardinality at least κ, and the downward theorem can trim it to exactly κ.
 

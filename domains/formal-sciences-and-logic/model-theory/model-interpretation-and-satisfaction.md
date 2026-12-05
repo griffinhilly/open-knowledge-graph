@@ -38,6 +38,15 @@ status: validated
 ## Core Idea
 Satisfaction formalizes what it means for a formula to be true in a structure through recursive definition: atomic formulas are satisfied by checking the actual interpretation; logical connectives and quantifiers are evaluated inductively. A model of a set of sentences is a structure in which all sentences are satisfied. This Tarskian framework unifies logic and mathematics under a single unified notion of truth.
 
+## How It's Best Learned
+Evaluate formulas by hand in a small finite structure. Take the domain {1, 2, 3} with < read as the usual order. List the values of x that satisfy ∃y (y < x), which gives {2, 3}, then check that ∀x ∃y (x < y) fails because x = 3 has no witness. At each step, note which clause of the definition you used and what the variable assignment was.
+
+## Common Misconceptions
+- A formula with free variables is true or false in a structure. (Its truth depends on the assignment. In {1, 2, 3} with the usual order, ∃y (y < x) holds when x is 2 and fails when x is 1; only sentences get a truth value from the structure alone.)
+- The symbol < always means the usual order. (A symbol has no meaning until a structure interprets it. The sentence ∃x ∀y (x < y ∨ x = y) is true in ℕ when < is the usual order and false when < is interpreted as "greater than.")
+- M ⊨ φ means that φ can be proved. (⊨ between a structure and a sentence is about truth in that one structure, while provability from axioms is the separate relation ⊢. By Gödel's first incompleteness theorem, some sentences true in (ℕ, +, ·) cannot be proved in Peano arithmetic.)
+- Checking ∀x φ means checking the elements that the language can name. (Quantifiers range over the whole domain. In (ℝ, +, ·, 0, 1), closed terms name only natural numbers, yet ∀x checks every real.)
+
 ## Questions
 
 ```yaml

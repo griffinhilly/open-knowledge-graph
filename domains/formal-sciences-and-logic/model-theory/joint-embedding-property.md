@@ -27,6 +27,11 @@ A class of structures has the joint embedding property if any two structures in 
 ## How It's Best Learned
 Study the class of finite linear orders: verify joint embedding and amalgamation properties, then identify the Fraïssé limit as (Q, <).
 
+## Common Misconceptions
+- Joint embedding requires the two structures to be glued along a shared part. (That demand is the amalgamation property. JEP only asks for some member of the class that contains a copy of each, with no control over how the copies overlap.)
+- Every class has JEP, since one can always take a disjoint union. (The union often leaves the class. A field of characteristic 2 and a field of characteristic 3 embed into no common field, so the class of all fields lacks JEP.)
+- The common extension given by JEP is unique. (Usually many work. Two copies of the two-element order embed into the two-element order itself, with the copies coinciding, or into a four-element order where they are disjoint.)
+
 ## Questions
 
 ```yaml
@@ -44,16 +49,16 @@ Study the class of finite linear orders: verify joint embedding and amalgamation
   type: multiple-choice
   options:
     - "Every model in the class is isomorphic to every other model"
-    - "The theory of the class is complete — no sentence can be true in one model and false in another"
+    - "If the theory of the class is model complete, it is also complete — no sentence can be true in one model and false in another"
     - "The class has a unique countable model up to isomorphism"
     - "Every model in the class is a substructure of a single universal model"
   answer: 1
-  explanation: "JEP is equivalent to completeness of the theory (when the class is axiomatizable). If any two models must fit into a common larger model, they cannot disagree on any sentence: if φ were true in one model and false in another, both cannot embed into a common model satisfying some consistent theory. This is why JEP is called a coherence condition — it ensures all structures in the class are compatible at the logical level, pointing toward the same complete theory. Without JEP, two models could be logically incompatible, living in different 'branches' of the theory."
+  explanation: "In a model-complete theory every embedding between models is elementary. So if two models M and N both embed into a common model C, then M ≡ C ≡ N, and no sentence can be true in one model and false in the other: the theory is complete. Without model completeness this fails. The class of all linear orders has JEP (place one order after the other), yet its theory is not complete, since some linear orders have a least element and others do not. This is why JEP is called a coherence condition. Options A, C and D claim far more than JEP gives."
 
 - question: "A class 𝒦 that satisfies the joint embedding property automatically satisfies the amalgamation property, since JEP is the stronger condition."
   type: true-false
   answer: false
-  explanation: "AP is strictly stronger than JEP, not the other way around. Amalgamation requires embedding over a specified shared substructure — given A ← C → B, find D with embeddings from A and B that agree on C. JEP makes no such demand: it only asks for a common host for any two structures, ignoring shared substructures. Every class satisfying AP satisfies JEP (take C to be the empty structure), but the converse fails. A class can have JEP without AP if two structures sharing a common substructure cannot be extended compatibly over that substructure, even though they can always be jointly embedded when you don't need to respect the sharing."
+  explanation: "JEP is not the stronger condition, and it does not imply AP. Amalgamation requires embedding over a specified shared substructure — given A ← C → B, find D with embeddings from A and B that agree on C. JEP makes no such demand: it only asks for a common host for any two structures, ignoring shared substructures. AP gives JEP when the class has a member that embeds into every member, such as the empty structure in a relational language (take C to be it), but not in general: the class of fields has AP yet lacks JEP, since fields of different characteristic embed into no common field. A class can have JEP without AP if two structures sharing a common substructure cannot be extended compatibly over that substructure, even though they can always be jointly embedded when you don't need to respect the sharing."
 
 - question: "The joint embedding property alone (without the amalgamation property) is sufficient to guarantee the existence of a Fraïssé limit for a countable class of finitely generated structures."
   type: true-false
@@ -74,4 +79,4 @@ The classic example is the class of finite linear orders. Given any two finite l
 
 For finite linear orders, the Fraïssé limit is **(ℚ, <)**, the rationals with their standard order. Every finite linear order embeds into ℚ (just pick any finite increasing sequence of rationals), and ℚ is homogeneous: any order-preserving bijection between two finite subsets of ℚ extends to a full automorphism. The JEP is what ensures the limit is **universal** — it can absorb every structure in the class. The AP is what ensures **homogeneity** — any partial isomorphism between finite substructures extends globally. These two properties together, with JEP providing the "no orphans" guarantee, produce the unique canonical limit.
 
-JEP also has a semantic meaning: it is equivalent to saying the theory of the limit is **complete**. If any two models of a theory 𝒦 can be jointly embedded into a common model, then 𝒦 cannot have two models with contradictory complete theories — no sentence can be true in one model and false in another when both must fit into a common host. This is why JEP is sometimes described as a coherence condition: it ensures that all structures in the class are "compatible" at the logical level, pointing toward the same limit.
+JEP also has a semantic meaning. In a model-complete theory, every embedding between models is elementary, so if any two models can be jointly embedded into a common model, no sentence can be true in one and false in the other, and the theory is **complete**. Without model completeness this fails: the class of all linear orders has JEP, yet some linear orders have a least element and others do not. This is why JEP is sometimes described as a coherence condition: it ensures that all structures in the class are "compatible", pointing toward the same limit.
