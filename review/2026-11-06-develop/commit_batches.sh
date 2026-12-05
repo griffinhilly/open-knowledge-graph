@@ -22,7 +22,7 @@ bash $D/validate_scoped.sh --list $LIST
 # another session may have its own files staged in this repo (2026-12-04, okg-explainers).
 LIST2=$D/.commit_files2.txt
 cp $LIST $LIST2
-for b in "$@"; do for s in tsv report.md check.tsv; do [ -f $D/batches/$b.$s ] && echo "$D/batches/$b.$s" >> $LIST2; done; done
+for b in "$@"; do for s in tsv report.md check.tsv check2.tsv q0check.tsv; do [ -f $D/batches/$b.$s ] && echo "$D/batches/$b.$s" >> $LIST2; done; done
 [ -f $D/oldtext_ok_batches.txt ] && git ls-files --error-unmatch $D/oldtext_ok_batches.txt >/dev/null 2>&1 && echo "$D/oldtext_ok_batches.txt" >> $LIST2
 git add --pathspec-from-file=$LIST2
 git commit -q --pathspec-from-file=$LIST2 -F - <<MSG
