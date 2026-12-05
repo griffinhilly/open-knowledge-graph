@@ -34,6 +34,14 @@ status: validated
 ## Core Idea
 Mood disorders involve dysregulation in multiple neurotransmitter systems (serotonin, dopamine, norepinephrine), the hypothalamic-pituitary-adrenal (HPA) axis, and inflammatory markers. Genetic vulnerability interacts with environmental stress to shape these systems; critical periods in early development (trauma, attachment disruption) have lasting effects. Neuroimaging reveals structural and functional abnormalities in prefrontal and limbic regions, though causality and directionality remain unclear.
 
+## How It's Best Learned
+Build one causal diagram that links four layers: monoamine signaling, the cAMP-CREB-BDNF cascade, the HPA axis with its hippocampal feedback loop, and prefrontal-limbic circuits. Place the weeks-long delay in antidepressant response on the diagram and trace which arrows could explain it. Then mark which links are well supported and which are still debated.
+
+## Common Misconceptions
+- Depression is a chemical imbalance, a shortage of serotonin. (The deficiency model does not explain the weeks-long delay in antidepressant response or why lowering monoamines does not reliably cause depression in healthy people. Current models involve several interacting systems.)
+- Differences seen in brain scans of depressed people must be caused by the depression. (Some changes may follow from stress and illness, while others may exist before onset and raise risk. The direction of causation is still unclear.)
+- Cortisol is harmful to the brain. (In acute stress, cortisol is adaptive and mobilizes energy. The problem in some mood disorders is a stress response that stays switched on, with a blunted daily rhythm and weakened feedback.)
+
 ## Questions
 
 ```yaml

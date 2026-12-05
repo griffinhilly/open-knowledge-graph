@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Cluster B includes Borderline (unstable relationships, fear of abandonment, impulsive, self-harm), Narcissistic (grandiosity, need for admiration, lack of empathy), Histrionic (dramatic, attention-seeking, shallow relationships), and Antisocial (disregard for others' rights, deceitfulness, impulsivity) personality disorders. These show high emotional reactivity and interpersonal dysfunction. Borderline and Antisocial PDs present particular challenges for treatment engagement and outcome.
 
+## How It's Best Learned
+Compare the four disorders on the same three questions: what the person is seeking or avoiding (closeness without abandonment, admiration, attention, personal gain), how the person views their own pattern, and who is most distressed by it. Then take one event, such as a friend cancelling plans at the last minute, and write how each of the four might react. The contrasts show what the cluster shares and where it splits.
+
+## Common Misconceptions
+- Splitting in borderline personality disorder is a calculated way to control people. (It reflects a real shift in how the person sees others, driven by intense emotion and fear of abandonment. Treating it as manipulation tends to damage the treatment relationship.)
+- Antisocial personality disorder and psychopathy are the same thing. (ASPD is diagnosed from a pattern of behavior, while psychopathy also requires a callous, unemotional interpersonal style. Many people with ASPD do not meet criteria for psychopathy.)
+- Narcissistic grandiosity reflects high, secure self-esteem. (Clinical accounts describe self-esteem in NPD as fragile: it depends on admiration from others, and criticism can trigger shame or rage.)
+- Histrionic and narcissistic PD are the same because both seek attention. (NPD centers on grandiosity and a sense of superiority. Histrionic PD involves shifting, theatrical emotion and a need for approval without that grandiosity.)
+
 ## Questions
 
 ```yaml

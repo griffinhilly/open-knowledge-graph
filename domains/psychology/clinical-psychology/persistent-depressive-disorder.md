@@ -21,7 +21,15 @@ status: validated
 # Persistent Depressive Disorder (Dysthymia)
 
 ## Core Idea
-Persistent Depressive Disorder is chronic depression lasting at least 2 years with fewer symptoms than major depression but greater chronicity. Individuals often incorporate depression into identity. Treatment addresses both chronic baseline symptoms and superimposed major depressive episodes.
+Persistent Depressive Disorder is chronic depression lasting at least 2 years, with a lower minimum symptom count than major depression but greater chronicity; DSM-5 also places chronic major depression lasting 2 years or more under this diagnosis. Individuals often incorporate depression into identity. Treatment addresses both chronic baseline symptoms and superimposed major depressive episodes.
+
+## How It's Best Learned
+Draw two mood timelines over five years. One shows recurrent major depression, with clear episodes and returns to a normal baseline. The other shows PDD: a low line that rarely lifts, with a major episode dipping below it (double depression). Write what treating only the dip would leave behind, and how a patient's remark "this is just how I am" fits the second line.
+
+## Common Misconceptions
+- Dysthymia is mild depression, so it matters less. (Its symptom count can be lower, but its long course often affects work, relationships and self-image, and major depressive episodes often occur on top of it.)
+- Lifelong low mood is part of a person's personality. (Chronic low mood can feel like a trait, but PDD is a treatable disorder, and recognizing it as one is often an early step in treatment.)
+- Recovering from a major episode means the patient is well. (In double depression, recovery from the episode can leave the person at a chronic baseline that is still depressed and needs its own treatment.)
 
 ## Questions
 
@@ -64,7 +72,7 @@ Persistent Depressive Disorder is chronic depression lasting at least 2 years wi
 
 ## Explainer
 
-From your work on DSM-5 diagnostic criteria, you know that mental disorders are classified by the presence, duration, severity, and clustering of symptoms. **Persistent Depressive Disorder (PDD)** — formerly called dysthymia — is defined primarily by duration rather than severity: depressed mood present most of the day, more days than not, for at least 2 years. The symptom threshold is modest — only two additional symptoms are required from a list including poor appetite, insomnia or hypersomnia, low energy, low self-esteem, poor concentration, and hopelessness. Compare this with **Major Depressive Disorder**, which requires five or more symptoms but only for 2 weeks. PDD trades severity for chronicity: it is less intense but far more persistent.
+From your work on DSM-5 diagnostic criteria, you know that mental disorders are classified by the presence, duration, severity, and clustering of symptoms. **Persistent Depressive Disorder (PDD)** — formerly called dysthymia — is defined primarily by duration rather than severity: depressed mood present most of the day, more days than not, for at least 2 years. The symptom threshold is modest — only two additional symptoms are required from a list including poor appetite, insomnia or hypersomnia, low energy, low self-esteem, poor concentration, and hopelessness. Compare this with **Major Depressive Disorder**, which requires five or more symptoms but only for 2 weeks. PDD trades a lower symptom threshold for chronicity: it can be less intense than MDD but is far more persistent. DSM-5 also folds chronic major depression lasting 2 years or more into PDD, so a PDD diagnosis does not rule out full MDD-level symptoms.
 
 The 2-year threshold matters clinically because it changes the patient's relationship to their depression. People with PDD often present not as acutely suffering but as reporting "this is just how I am." Because the depressive state has persisted since before they can remember feeling otherwise, they frequently **incorporate it into their sense of identity** — "I've always been a pessimistic person," "I'm just not someone who feels happy." This normalization of a pathological state is itself a core therapeutic target: the patient must first recognize that their chronic low mood is a treatable condition, not an immutable personality trait, before they can engage meaningfully with treatment.
 

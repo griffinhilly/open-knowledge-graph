@@ -18,6 +18,14 @@ status: validated
 ## Core Idea
 Comorbidity—the co-occurrence of multiple mental disorders—is the norm in clinical practice. Comorbid presentations complicate diagnosis, case formulation, and treatment, requiring integrated conceptualization of how disorders interact. Understanding common comorbidity patterns informs treatment priorities and sequencing.
 
+## How It's Best Learned
+Take one complex case, such as PTSD, depression and alcohol use disorder, and draw it as a map. Each diagnosis is a box, and each arrow says how one problem feeds another, such as drinking to blunt nightmares or drinking that blocks trauma processing. Then use the map to decide what to treat first, what to treat together, and what may ease once its driver is treated.
+
+## Common Misconceptions
+- A patient with several diagnoses has several separate problems to treat one after another. (The disorders often maintain each other, and a formulation that links them shows which to treat first and which to treat together.)
+- The disorder that started first is the one to treat first. (Order of onset is one clue among several. Safety concerns such as acute suicide risk come first, and disorders that maintain each other may need treatment at the same time.)
+- Treating the substance use will clear up the other problems. (If drinking began as a way to manage trauma or anxiety symptoms, those symptoms remain after sobriety and can drive relapse.)
+
 ## Questions
 
 ```yaml

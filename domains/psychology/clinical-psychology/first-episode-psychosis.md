@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 First Episode Psychosis (FEP) is the initial manifestation of psychotic illness, typically in late adolescence or early adulthood. Early intervention during this period significantly modifies prognosis, reducing hospitalization and improving outcomes. Comprehensive treatment combines antipsychotics, psychoeducation, family support, and vocational services.
 
+## How It's Best Learned
+Follow one hypothetical case along a timeline: the prodrome (withdrawal, slipping grades, odd beliefs), the first episode, the weeks before treatment begins, and the first year of care. Mark the stretch counted as the duration of untreated psychosis. At each later point, list which part of coordinated specialty care is acting: medication, therapy, family education, or supported education and employment.
+
+## Common Misconceptions
+- A first psychotic episode means the person has schizophrenia. (Psychosis occurs in several conditions, including bipolar disorder, depression with psychotic features, substance-induced psychosis and brief psychotic disorder. The diagnosis often becomes clear over time.)
+- It is safer to wait for a firm diagnosis before starting treatment. (Longer untreated psychosis is linked to worse outcomes, so care usually begins while the diagnosis is still uncertain.)
+- Once the psychotic symptoms are controlled, recovery is complete. (Psychosis often begins as people are finishing school and starting work, so recovery also means returning to education, work and relationships.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ From your study of schizophrenia-spectrum disorders, you know that psychosis inv
 
 The typical trajectory begins before the first psychotic break. Most people experience a **prodromal phase** — a period of months or years in which functioning gradually declines before frank psychosis emerges. Social withdrawal, odd beliefs below the threshold of delusion, perceptual disturbances, declining school or work performance, and deteriorating hygiene often precede the first episode. This prodromal window is an intervention opportunity: some early intervention programs specifically target ultra-high-risk individuals to delay or prevent full psychosis onset. Once the first episode occurs, the brain enters a period of particular vulnerability.
 
-The concept of **duration of untreated psychosis (DUP)** captures why timing matters so dramatically. The longer psychosis goes untreated, the worse the long-term outcome — in terms of symptom severity, functional recovery, and relapse rate. The neural mechanisms are debated, but converging evidence suggests that active psychosis involves excitotoxic processes and progressive gray matter changes in prefrontal and temporal regions. Early antipsychotic treatment appears to interrupt these processes. Studies consistently show that individuals who receive treatment within weeks of onset have better outcomes than those who wait months or years, and this difference persists even after controlling for severity at presentation.
+The concept of **duration of untreated psychosis (DUP)** captures why timing matters so dramatically. The longer psychosis goes untreated, the worse the long-term outcome — in terms of symptom severity, functional recovery, and relapse rate. The neural mechanisms are debated. One hypothesis holds that active psychosis involves excitotoxic processes and progressive gray matter changes in prefrontal and temporal regions, and that early antipsychotic treatment interrupts them; critics note that antipsychotic exposure itself has been linked to gray matter loss. Studies consistently show that individuals who receive treatment within weeks of onset have better outcomes than those who wait months or years, and this difference persists even after controlling for severity at presentation.
 
 Coordinated Specialty Care (CSC) models — like the NAVIGATE program in the US — represent the evidence-based FEP treatment framework. They combine **low-dose antipsychotic medication** (first-episode patients often require and tolerate lower doses than chronic patients), **individual psychotherapy**, **family education and support**, **supported education and employment**, and **case management** — all coordinated by an interdisciplinary team. The rationale is that psychosis disrupts development precisely during the years when people are forming adult identities, completing education, and entering careers; treating only psychosis while ignoring these functional domains produces symptomatic recovery without life recovery.
 

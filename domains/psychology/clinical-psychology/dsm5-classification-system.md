@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The DSM-5 provides standardized diagnostic criteria for mental disorders using a dimensional approach integrated with categorical thresholds. It replaced the multiaxial system and refined criteria based on empirical research and clinical utility. Understanding DSM-5 structure and evolution is foundational for diagnosis, treatment planning, and research communication across professions.
 
+## How It's Best Learned
+Make a before-and-after table of DSM-IV and DSM-5. Put the five axes beside the single integrated diagnosis, and the old anxiety chapter beside the new chapters for obsessive-compulsive and trauma-related disorders. For each change, write the stated reason and one clinical consequence, such as which body of treatment evidence a clinician turns to for a patient with OCD.
+
+## Common Misconceptions
+- DSM-5 dropped personality disorders when it removed Axis II. (Personality disorders are still diagnosed. They are now listed with other disorders instead of on a separate axis.)
+- Moving OCD out of the anxiety chapter means OCD does not involve anxiety. (Anxiety is common in OCD. The move reflects evidence about differences in features and mechanisms, not an absence of anxiety.)
+- Specifiers are extra diagnoses. (Specifiers such as "with anxious distress" or "severe" refine a diagnosis by recording severity or features. They do not add a new disorder.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ The DSM-5 provides standardized diagnostic criteria for mental disorders using a
 - question: "The clinical significance criterion — requiring that symptoms cause significant distress or functional impairment — is essential to preventing the DSM from pathologizing normal human variation."
   type: true-false
   answer: true
-  explanation: "Correct. Without the clinical significance criterion, meeting a symptom count alone could diagnose normal grief, situational sadness, or normal anxiety as mental disorders. The requirement that symptoms produce significant distress or impairment in work, social life, or other domains ensures that diagnosis reflects genuine dysfunction, not statistical deviation from average. For example, a person experiencing profound sadness for two weeks after a major loss may meet symptom criteria for major depression but fail the clinical significance criterion if functioning is preserved and the response is proportionate."
+  explanation: "Correct. Without the clinical significance criterion, meeting a symptom count alone could diagnose normal grief, situational sadness, or normal anxiety as mental disorders. The requirement that symptoms produce significant distress or impairment in work, social life, or other domains ensures that diagnosis reflects genuine dysfunction, not statistical deviation from average. For example, someone whose low mood, poor sleep and low energy cause little distress and no impairment would not meet the clinical significance criterion. Either marked distress or impairment is enough to meet it, so profound sadness after a major loss usually does; DSM-5 leaves the call between grief and depression to clinical judgment."
 
 - question: "Why does the DSM-5's reorganization of disorder groupings — moving OCD and PTSD into separate chapters — matter clinically, beyond just being a cosmetic classification change?"
   type: short-answer

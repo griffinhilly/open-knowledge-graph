@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Evidence-Based Practice integrates the best available research evidence with clinical expertise and client values to guide treatment decisions. Empirically-supported treatments have demonstrated efficacy in rigorous studies. Clinical practice guidelines synthesize research to provide recommendations for specific disorders. Understanding research methodology is essential for critically evaluating evidence.
 
+## How It's Best Learned
+Take one trial report and work through three questions: is the result statistically significant, how large is the effect (an effect size or number needed to treat), and how closely do the study's patients and setting match yours? Then write a short treatment decision for one client that names the evidence, a judgment from clinical expertise, and the client's stated preference.
+
+## Common Misconceptions
+- A statistically significant result means patients will notice the benefit. (With large samples, very small effects can reach significance. Effect size and clinical meaningfulness must be judged separately.)
+- Evidence-based practice means choosing the treatment with the most trials behind it. (EBP combines research evidence with clinical expertise and the client's values and preferences.)
+- A treatment that works in RCTs will work as well in everyday practice. (Efficacy trials often use selected patients and closely supervised therapists. Results in routine care, the subject of effectiveness research, can be smaller.)
+
 ## Questions
 
 ```yaml

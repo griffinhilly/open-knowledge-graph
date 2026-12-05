@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Exposure therapy involves repeated, prolonged contact with feared stimuli to facilitate fear extinction. Interoceptive, in-vivo, and imaginal exposures are tailored to specific anxiety disorders.
 
+## How It's Best Learned
+Match each exposure type to a disorder with one concrete exercise: in vivo for spider phobia (standing a meter from a spider in a jar), imaginal for PTSD (retelling the trauma memory aloud), and interoceptive for panic disorder (breathing through a thin straw). For each, write the feared outcome the exposure tests and one safety behavior to remove.
+
+## Common Misconceptions
+- If anxiety drops during the session, the exposure worked. (Anxiety can drop because of safety behaviors or distraction. The inhibitory learning view puts more weight on whether the feared outcome was tested and did not occur.)
+- Exposure therapy erases the fear. (Extinction builds a competing memory, so the original fear can return after time away, in a new context, or after a new aversive event.)
+- Imaginal exposure is a fallback for therapists who cannot arrange the real situation. (For some fears, such as a trauma memory in PTSD, there is no real situation to arrange. Imaginal exposure is the main method there and has strong research support.)
+
 ## Questions
 
 ```yaml

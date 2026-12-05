@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Panic Disorder involves recurrent, unexpected panic attacks accompanied by fear of future attacks and catastrophic misinterpretation of bodily sensations. Agoraphobia develops when individuals avoid places or situations where escape might be difficult or panic might occur. The interoceptive fear model explains how misinterpretation of normal sensations (palpitations, dizziness) becomes conditioned to panic responses, maintaining the cycle through avoidance.
 
+## How It's Best Learned
+Draw the panic loop as a circle: a sensation (a faster heartbeat after climbing stairs), the catastrophic thought, sympathetic arousal, stronger sensations, and a stronger thought. Then, if it is safe for you, spin in a chair for 30 seconds and rate the dizziness and your fear separately. Mark where cognitive restructuring, interoceptive exposure and situational exposure each break the loop.
+
+## Common Misconceptions
+- A panic attack can cause a heart attack or make you faint. (Panic symptoms feel like a medical emergency but are not harmful in themselves. Fainting is uncommon because blood pressure tends to rise during panic, though new chest pain still deserves a medical check.)
+- Agoraphobia means fear of open spaces. (Open spaces are one of several feared situations. The core fear is being somewhere escape would be hard or help unavailable if panic symptoms struck, such as on public transport, in crowds, or away from home alone.)
+- Anyone who has a panic attack has panic disorder. (Panic attacks are fairly common and occur in many conditions. Panic disorder requires recurrent unexpected attacks followed by at least a month of persistent worry about more attacks or a change in behavior to avoid them.)
+- Avoiding places where attacks happened is a sensible way to manage panic. (Avoidance brings short-term relief but keeps the fear from being tested, and the list of avoided places tends to grow.)
+
 ## Questions
 
 ```yaml

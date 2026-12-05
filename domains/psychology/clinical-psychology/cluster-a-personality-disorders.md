@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Cluster A disorders (Paranoid, Schizoid, Schizotypal) involve odd, eccentric, or detached patterns of relating with social/occupational difficulties. They reflect maladaptive ways of perceiving relationships and processing social information.
 
+## How It's Best Learned
+Build a table with one row per disorder and three columns: the core pattern, the condition it is most often confused with, and one question that separates them. Paranoid PD against a delusional disorder: does the belief bend when the person is pressed? Schizoid PD against avoidant PD: does the person want close relationships? Schizotypal PD against schizophrenia: are there frank hallucinations or fixed delusions? Then sort short vignettes into the table.
+
+## Common Misconceptions
+- Schizoid ≠ schizophrenic: schizoid personality involves social detachment and flat affect, not psychosis.
+- Paranoid PD involves suspicion without delusions; paranoid schizophrenia involves fixed, false, often bizarre beliefs that are not amenable to reality-testing.
+- These disorders are among the hardest to treat because affected individuals often do not seek help — the ego-syntonic quality of their patterns means they rarely experience their personality as a problem.
+
 ## Questions
 
 ```yaml
@@ -31,7 +39,7 @@ Cluster A disorders (Paranoid, Schizoid, Schizotypal) involve odd, eccentric, or
     - "Paranoid schizophrenia — because she persistently interprets others' motives as malevolent"
     - "Schizoid PD — because she has difficulty relating to coworkers"
   answer: 1
-  explanation: "Paranoid PD is characterized by pervasive distrust and suspicion — over-inferences from ambiguous social information — without fixed delusions. The key feature is that these are over-inferences (reading too much into neutral cues), not bizarre, fixed beliefs that resist reality-testing. When challenged, the person with Paranoid PD can acknowledge some uncertainty. Paranoid schizophrenia involves fixed, often bizarre delusions that are not amenable to reality-testing — a qualitatively different (psychotic) condition. Schizotypal is the closer neighbor, but lacks the specific profile of suspicious, litigious, grudge-holding interpersonal style."
+  explanation: "Paranoid PD is characterized by pervasive distrust and suspicion — over-inferences from ambiguous social information — without fixed delusions. The key feature is that these are over-inferences (reading too much into neutral cues), not bizarre, fixed beliefs that resist reality-testing. When challenged, the person with Paranoid PD can acknowledge some uncertainty. Paranoid schizophrenia (an older subtype label; DSM-5 dropped all schizophrenia subtypes) involves fixed, often bizarre delusions that are not amenable to reality-testing — a qualitatively different (psychotic) condition. Schizotypal is the closer neighbor, but lacks the specific profile of suspicious, litigious, grudge-holding interpersonal style."
 
 - question: "What most clearly distinguishes Schizoid Personality Disorder from Avoidant Personality Disorder?"
   type: multiple-choice
@@ -51,7 +59,7 @@ Cluster A disorders (Paranoid, Schizoid, Schizotypal) involve odd, eccentric, or
 - question: "Schizotypal Personality Disorder is classified in DSM-5 both as a personality disorder and as part of the schizophrenia spectrum, reflecting strong genetic and phenomenological continuity with schizophrenia."
   type: true-false
   answer: true
-  explanation: "Schizotypal PD is unique among personality disorders in having this dual classification. DSM-5 lists it in both the personality disorders chapter and in Section III's schizophrenia spectrum, reflecting robust evidence: first-degree relatives of people with schizophrenia have elevated rates of schizotypal PD, and schizotypal features (magical thinking, ideas of reference, odd speech, paranoid ideation) represent attenuated versions of schizophrenia symptoms. It is the Cluster A disorder closest to psychosis — approaching but not crossing the threshold into frank delusions or hallucinations."
+  explanation: "Schizotypal PD is unique among personality disorders in having this dual classification. DSM-5 lists it in both the personality disorders chapter and the schizophrenia spectrum chapter, reflecting robust evidence: first-degree relatives of people with schizophrenia have elevated rates of schizotypal PD, and schizotypal features (magical thinking, ideas of reference, odd speech, paranoid ideation) represent attenuated versions of schizophrenia symptoms. It is the Cluster A disorder closest to psychosis — approaching but not crossing the threshold into frank delusions or hallucinations."
 
 - question: "Why are Cluster A personality disorders particularly difficult to treat, and what specific clinical obstacle does each disorder present?"
   type: short-answer
@@ -67,9 +75,4 @@ From your DSM-5 training, you know that personality disorders are diagnosed when
 
 **Schizoid Personality Disorder** presents a different picture: a genuine preference for solitude and emotional detachment rather than fearful avoidance of it. These individuals neither desire nor enjoy close relationships, are indifferent to praise or criticism, and present as emotionally cold. Importantly, they do not experience distress from their isolation — this distinguishes them from the **avoidant** personality (Cluster C), who desperately wants connection but fears rejection. Schizoid individuals are often described as "loners by choice." Their inner world is not necessarily impoverished — some have rich fantasy lives — but it is private and self-sufficient.
 
-**Schizotypal Personality Disorder** is the most diagnostically significant of the three because of its clear spectrum relationship to schizophrenia. These individuals show **magical thinking** (believing thoughts can influence events), **ideas of reference** (interpreting coincidences as personally meaningful), odd speech, and perceptual disturbances (not frank hallucinations, but "sensing a presence" or illusions). Social anxiety is prominent but stems from paranoid fears rather than low self-esteem. Schizotypal PD is actually listed as a schizophrenia spectrum condition in DSM-5 Section III, reflecting the strong genetic and phenomenological continuity with schizophrenia. The three disorders thus represent a gradient: Paranoid anchors the suspicious-hostile pole, Schizoid the detached-cold pole, and Schizotypal the cognitively-distorted pole that approaches psychosis without crossing into it.
-
-## Common Misconceptions
-- Schizoid ≠ schizophrenic: schizoid personality involves social detachment and flat affect, not psychosis.
-- Paranoid PD involves suspicion without delusions; paranoid schizophrenia involves fixed, false, often bizarre beliefs that are not amenable to reality-testing.
-- These disorders are among the hardest to treat because affected individuals often do not seek help — the ego-syntonic quality of their patterns means they rarely experience their personality as a problem.
+**Schizotypal Personality Disorder** is the most diagnostically significant of the three because of its clear spectrum relationship to schizophrenia. These individuals show **magical thinking** (believing thoughts can influence events), **ideas of reference** (interpreting coincidences as personally meaningful), odd speech, and perceptual disturbances (not frank hallucinations, but "sensing a presence" or illusions). Social anxiety is prominent but stems from paranoid fears rather than low self-esteem. Schizotypal PD is also listed in the DSM-5 chapter on schizophrenia spectrum disorders, reflecting the strong genetic and phenomenological continuity with schizophrenia. The three disorders thus represent a gradient: Paranoid anchors the suspicious-hostile pole, Schizoid the detached-cold pole, and Schizotypal the cognitively-distorted pole that approaches psychosis without crossing into it.

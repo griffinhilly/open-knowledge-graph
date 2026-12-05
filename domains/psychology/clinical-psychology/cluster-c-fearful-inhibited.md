@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Cluster C includes Avoidant (social inhibition, feelings of inadequacy, hypersensitivity to criticism), Dependent (submissiveness, fear of separation, excessive need for reassurance), and Obsessive-Compulsive (preoccupation with order/control, perfectionism, workaholism, rigidity) personality disorders. These are characterized by anxiety-driven avoidance and cognitive rigidity. Rumination and safety-seeking behaviors maintain these patterns.
 
+## How It's Best Learned
+Draw one maintenance loop for each disorder with four parts: the core fear, the safety behavior, the short-term relief, and the experience the behavior prevents. For dependent PD: fear of coping alone, asking others to decide, relief, and no chance to learn that one can decide. Then set the OCPD loop beside an OCD loop and mark where ego-syntonic and ego-dystonic experience split them.
+
+## Common Misconceptions
+- OCPD is a milder form of OCD. (They are separate diagnoses. OCPD is a rigid perfectionism the person sees as correct, while OCD involves unwanted intrusive thoughts and compulsions, and a person can have both.)
+- Avoidant personality disorder is extreme shyness or introversion. (Shyness and introversion are normal traits. AvPD is a pervasive pattern of social inhibition, feelings of inadequacy and fear of criticism that causes marked distress or impairment.)
+- Reassuring a person with dependent PD will help them become independent. (Reassurance often works as another safety behavior. It eases anxiety for a moment but leaves the belief that they cannot cope alone untested.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Cluster C includes Avoidant (social inhibition, feelings of inadequacy, hypersen
     - "Both have the same condition — avoidance behavior is the diagnostic criterion, not the cognitive content"
     - "Client B's beliefs are delusional and indicate a psychotic disorder"
   answer: 1
-  explanation: "The diagnostic distinction between social anxiety disorder and AvPD lies in the cognitive content and depth. Client A's fear is situational — fear of performance and judgment — and she retains a positive self-concept that desires connection. Client B's avoidance is rooted in a core identity belief: she is fundamentally defective. This schema-level conviction means treatment must go beyond exposure (which addresses fear) to challenge the underlying belief about being inherently undesirable. Missing this distinction leads to undertreatment."
+  explanation: "The two conditions overlap heavily, but the distinction usually drawn between social anxiety disorder and AvPD lies in the cognitive content and depth. Client A's fear is situational — fear of performance and judgment — and she retains a positive self-concept that desires connection. Client B's avoidance is rooted in a core identity belief: she is fundamentally defective. This schema-level conviction means treatment must go beyond exposure (which addresses fear) to challenge the underlying belief about being inherently undesirable. Missing this distinction leads to undertreatment."
 
 - question: "A patient with OCPD tells a therapist: 'I'm not bothered by my need for rules and lists — the problem is my coworkers, who can't follow basic procedures.' This illustrates which diagnostic feature central to OCPD?"
   type: multiple-choice
@@ -65,9 +73,9 @@ Cluster C includes Avoidant (social inhibition, feelings of inadequacy, hypersen
 
 ## Explainer
 
-Having studied the personality disorder framework, you know that personality disorders represent inflexible, pervasive patterns that cause significant distress or impairment across contexts. Cluster C groups three disorders united by the theme of anxiety and fear — not the acute panic of Cluster A's odd/eccentric presentations or the dramatic dysregulation of Cluster B, but a chronic, low-grade anxiety that shapes entire behavioral repertoires around avoidance and control.
+Having studied the personality disorder framework, you know that personality disorders represent inflexible, pervasive patterns that cause significant distress or impairment across contexts. Cluster C groups three disorders united by the theme of anxiety and fear — not the odd, eccentric thinking of Cluster A or the dramatic dysregulation of Cluster B, but a chronic, low-grade anxiety that shapes entire behavioral repertoires around avoidance and control.
 
-**Avoidant Personality Disorder (AvPD)** is often confused with social anxiety disorder, and the distinction matters for treatment. Both involve intense fear of negative evaluation and social withdrawal. The key difference is that in AvPD, the pervasive feelings of inadequacy and the belief that one is fundamentally undesirable are core identity features — not just situational fears about performance. A person with social anxiety wants desperately to connect but fears judgment; a person with AvPD often believes connection is impossible because they are inherently defective. The safety behavior is the same (avoidance of social situations) but the cognitive content runs deeper. This means treatment requires not just exposure to reduce fear but schema-level work challenging core beliefs about self-worth.
+**Avoidant Personality Disorder (AvPD)** is often confused with social anxiety disorder, and the distinction matters for treatment. Both involve intense fear of negative evaluation and social withdrawal. The two overlap heavily, and many researchers treat AvPD as a more severe form of generalized social anxiety. The difference usually drawn is that in AvPD, the pervasive feelings of inadequacy and the belief that one is fundamentally undesirable are core identity features — not just situational fears about performance. A person with social anxiety wants desperately to connect but fears judgment; a person with AvPD often believes connection is impossible because they are inherently defective. The safety behavior is the same (avoidance of social situations) but the cognitive content runs deeper. This means treatment requires not just exposure to reduce fear but schema-level work challenging core beliefs about self-worth.
 
 **Dependent Personality Disorder (DPD)** is the complementary pattern: instead of withdrawing from relationships, these individuals cling to them. The core fear is of being alone and unable to function autonomously. This produces submissiveness (agreeing with others to avoid conflict), difficulty making independent decisions, and a desperate need for reassurance and guidance. When one relationship ends, there is urgent, panicked effort to find another caretaker. The paradox is that the behaviors designed to secure attachment — excessive agreeableness, self-subordination — often drive others away over time. DPD should be understood against the backdrop of attachment theory: these are individuals with intensely anxious attachment styles that have crystallized into rigid behavioral patterns.
 

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Cognitive-Behavioral Therapy integrates cognitive theory (thoughts influence emotion and behavior) with behavioral principles (reinforcement, extinction, exposure). CBT is short-term, structured, goal-directed, and collaborative. It is the most empirically supported psychotherapy across diverse disorders. Core techniques include cognitive restructuring, behavioral activation, graded exposure, and skills training tailored to specific mechanisms.
 
+## How It's Best Learned
+Work through one thought record from start to finish: the situation (a colleague's brief hello), the automatic thought ("they don't like me"), the emotion and its strength from 0 to 100, the evidence for and against, and a balanced alternative. Then turn the alternative into a behavioral experiment, such as starting a short conversation with that colleague, so the cognitive and behavioral halves of CBT meet in one exercise.
+
+## Common Misconceptions
+- CBT is positive thinking: swap bad thoughts for happy ones. (Cognitive restructuring aims for accurate, balanced appraisals based on evidence. A balanced thought can still be negative when the evidence supports it.)
+- Changing thoughts is enough, so the behavioral work is optional. (Exposure and behavioral activation produce real-world experiences that test beliefs and restore rewarding activity, and they often make cognitive change last.)
+- CBT ignores a person's past and feelings. (CBT focuses on what keeps a problem going now, but case formulations draw on early experiences that shaped core beliefs, and emotions are a main target of treatment.)
+- CBT is one technique applied the same way to every disorder. (It is a framework adapted to each disorder's maintaining processes, such as misread bodily sensations in panic disorder or neutralizing rituals in OCD.)
+
 ## Questions
 
 ```yaml

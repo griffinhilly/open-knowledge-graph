@@ -1,0 +1,93 @@
+domains/psychology/clinical-psychology/cluster-a-personality-disorders.md	how	4	0	ok
+domains/psychology/clinical-psychology/cluster-a-personality-disorders.md	old:q:3	1	1	fixed	Writer flag 2: explanation put schizotypal PD in "Section III's schizophrenia spectrum". It sits in the Section II schizophrenia spectrum chapter (criteria in the PD chapter); Section III holds the alternative PD model. Now "the schizophrenia spectrum chapter". Key (true) unchanged.
+domains/psychology/clinical-psychology/cluster-a-personality-disorders.md	old:ex	1	1	fixed	Same Section III error in the Explainer; now "listed in the DSM-5 chapter on schizophrenia spectrum disorders".
+domains/psychology/clinical-psychology/cluster-a-personality-disorders.md	old:q:0	1	1	fixed	"Paranoid schizophrenia" used as a current diagnosis; DSM-5 dropped all schizophrenia subtypes. Added that note once in the Q0 explanation. The term still appears in Q0 option C, Q2 and the old Misconceptions bullets (descriptive use); not rewritten. Old Misconceptions section left after the Explainer as instructed.
+domains/psychology/clinical-psychology/cluster-b-dramatic-emotional.md	how	3	0	ok
+domains/psychology/clinical-psychology/cluster-b-dramatic-emotional.md	mis	8	0	ok
+domains/psychology/clinical-psychology/cluster-b-personality-disorders.md	how	3	0	ok
+domains/psychology/clinical-psychology/cluster-b-personality-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/cluster-c-fearful-inhibited.md	how	3	0	ok
+domains/psychology/clinical-psychology/cluster-c-fearful-inhibited.md	mis	6	0	ok
+domains/psychology/clinical-psychology/cluster-c-fearful-inhibited.md	old:ex	2	2	fixed	Writer flag 3: "the acute panic of Cluster A's odd/eccentric presentations" is wrong; now "the odd, eccentric thinking of Cluster A". AvPD vs social anxiety framed as a clean split; hedged with "overlap heavily, and many researchers treat AvPD as a more severe form of generalized social anxiety" and "the difference usually drawn".
+domains/psychology/clinical-psychology/cluster-c-fearful-inhibited.md	old:q:0	1	1	fixed	Same contested split in the Q0 explanation; hedged ("overlap heavily, but the distinction usually drawn"). Key unchanged.
+domains/psychology/clinical-psychology/cluster-c-personality-disorders.md	how	4	0	ok
+domains/psychology/clinical-psychology/cluster-c-personality-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/cluster-c-personality-disorders.md	old:q:3	1	1	fixed	Writer flag 4: "OCD is an anxiety disorder" is DSM-IV; now "OCD, which DSM-5 places in its own obsessive-compulsive and related disorders chapter". Noted, not edited: "ERP for OCPD is clinically inappropriate" is strong.
+domains/psychology/clinical-psychology/cognitive-behavioral-therapy.md	how	3	0	ok
+domains/psychology/clinical-psychology/cognitive-behavioral-therapy.md	mis	8	0	ok
+domains/psychology/clinical-psychology/comorbidity-complex-presentations.md	how	3	0	ok
+domains/psychology/clinical-psychology/comorbidity-complex-presentations.md	mis	6	0	ok
+domains/psychology/clinical-psychology/comorbidity-mental-disorders.md	how	3	0	ok
+domains/psychology/clinical-psychology/comorbidity-mental-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/comorbidity-mental-disorders.md	old:ex	1	1	fixed	Writer flag 13: "comorbid depression, substance use disorder, and somatic symptoms are nearly universal" in PTSD; now "most people with PTSD meet criteria for at least one other disorder, often depression or a substance use disorder".
+domains/psychology/clinical-psychology/comorbidity-mental-disorders.md	old:q:2	1	1	fixed	"PTSD rarely presents without comorbid depression and substance use" overstated; now "without a comorbid disorder such as depression or substance use". Noted, not edited: Q1 claim that alcohol directly interferes with SSRI mechanisms is loosely supported.
+domains/psychology/clinical-psychology/comorbidity-mental-health.md	how	3	0	ok
+domains/psychology/clinical-psychology/comorbidity-mental-health.md	mis	6	0	ok
+domains/psychology/clinical-psychology/comorbidity-mental-health.md	old:ex	2	2	fixed	Writer flag 12: negative emotionality "linked to genetic variants in the serotonin and HPA systems" (candidate-gene claim that has not replicated); now "a substantially heritable temperament trait". Avoidance "maintains all anxiety disorders" softened to "a common engine that maintains anxiety disorders".
+domains/psychology/clinical-psychology/complex-ptsd-developmental-trauma.md	how	3	0	ok
+domains/psychology/clinical-psychology/complex-ptsd-developmental-trauma.md	mis	8	0	ok	Writer's note: the ICD-11/DSM-5 bullet is not in the file elsewhere but is correct (DSM-5 PTSD criterion D2 covers negative beliefs about oneself).
+domains/psychology/clinical-psychology/complex-ptsd-developmental-trauma.md	old:ex	1	1	fixed	Writer flag 5: DBT "was originally developed precisely for this population" is wrong; now "developed for chronically suicidal people with borderline personality disorder, a group with high rates of early trauma".
+domains/psychology/clinical-psychology/complex-ptsd-developmental-trauma.md	old:q:1	1	1	fixed	Phased treatment called "the recommended approach"; contested (trials of early trauma-focused therapy). Hedged: "widely recommended ... although some trials suggest trauma-focused therapy can begin without a long stabilization phase". Key unchanged (option says "may be harmful").
+domains/psychology/clinical-psychology/complex-ptsd-developmental-trauma.md	old:q:4	1	1	fixed	Short-answer premise treats phasing as required; added one hedging sentence to the explanation that the length of the first phase is debated. Stem and answer unchanged.
+domains/psychology/clinical-psychology/dialectical-behavior-therapy.md	how	3	0	ok
+domains/psychology/clinical-psychology/dialectical-behavior-therapy.md	mis	6	0	ok
+domains/psychology/clinical-psychology/dsm-5-diagnostic-criteria-and-classification.md	how	4	0	ok
+domains/psychology/clinical-psychology/dsm-5-diagnostic-criteria-and-classification.md	mis	6	1	fixed	Bullet 1 correction "DSM-5 describes syndromes without naming causes" is an overstated absolute (PTSD, substance-induced and medical-condition diagnoses name causes); now "Most DSM-5 diagnoses describe syndromes without naming a cause".
+domains/psychology/clinical-psychology/dsm-5-diagnostic-criteria-and-classification.md	old:ex	1	1	fixed	Writer flag 16: criteria "often organized as A (core symptoms), B (duration), C/D (exclusions and clinical significance)" is wrong for most disorders; now lettered criteria covering those jobs, lettering varies by disorder (MDD: duration in A, clinical significance in B).
+domains/psychology/clinical-psychology/dsm-5-diagnostic-framework.md	how	3	0	ok	How states the rule correctly (at least five, including depressed mood or loss of interest).
+domains/psychology/clinical-psychology/dsm-5-diagnostic-framework.md	mis	6	1	fixed	Bullet 1 correction "DSM-5 diagnoses ... do not name causes" overstated as an absolute; now "Most DSM-5 diagnoses, schizophrenia among them, describe symptom patterns without naming causes".
+domains/psychology/clinical-psychology/dsm-5-diagnostic-framework.md	old:q:0	3	3	fixed	Writer flag 1: stem gave each patient only 4 symptoms (below the 5-symptom threshold); each now has 5, sharing only thoughts of death. Explanation's "plus four or more from seven others" (wrong when both core symptoms present) now "at least five of nine, at least one depressed mood or anhedonia"; "as few as two" now "as few as one". Key unchanged.
+domains/psychology/clinical-psychology/dsm-5-diagnostic-framework.md	old:q:3	2	2	fixed	T/F stem "might share as few as two symptoms" (keyed true) had the wrong minimum; stem now "two patients with major depressive disorder might share as few as one symptom", key true kept; explanation now shows the 4+4 > 7 arithmetic.
+domains/psychology/clinical-psychology/dsm-5-diagnostic-framework.md	old:ex	2	2	fixed	Same two errors in the Explainer ("four or more from seven others"; "as few as two"); now five of nine with one core symptom, and "as few as one". Noted, not edited: Q4 explanation "two clinicians now usually agree" overstates DSM reliability (DSM-5 field-trial kappas were mixed).
+domains/psychology/clinical-psychology/dsm5-classification-system.md	how	3	0	ok
+domains/psychology/clinical-psychology/dsm5-classification-system.md	mis	6	0	ok
+domains/psychology/clinical-psychology/dsm5-classification-system.md	old:q:3	1	1	fixed	Writer flag 17: profound sadness after loss said to "fail the clinical significance criterion if functioning is preserved"; the criterion is met by distress or impairment. Example replaced with low-distress, no-impairment symptoms, plus a note that distress alone meets it and DSM-5 leaves grief vs depression to clinical judgment. Key unchanged. Noted, not edited: Q1 "classification by mechanism ... is the DSM-5's guiding logic" is overstated; Explainer grief example is hedged ("may not meet criteria") and left.
+domains/psychology/clinical-psychology/eating-disorders.md	how	3	0	ok
+domains/psychology/clinical-psychology/eating-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/eating-disorders.md	old:q:4	1	1	fixed	Writer flag 6: psychosis listed among disorders whose patients "recognize their symptoms as alien"; limited insight is common in psychosis. Removed psychosis; "most psychiatric disorders" now "many".
+domains/psychology/clinical-psychology/eating-disorders.md	old:q:1	1	1	fixed	"Highest mortality rate of any psychiatric disorder" is contested (opioid use disorder SMRs are higher). Stem now "highest mortality rate, one of the highest of any psychiatric disorder"; explanation "highest of the eating disorders and one of the highest of any psychiatric disorder". Key unchanged.
+domains/psychology/clinical-psychology/eating-disorders.md	old:ex	1	1	fixed	Same mortality claim in the Explainer; now "one of the highest mortality rates".
+domains/psychology/clinical-psychology/evidence-based-treatment-practice.md	how	3	0	ok
+domains/psychology/clinical-psychology/evidence-based-treatment-practice.md	mis	6	0	ok
+domains/psychology/clinical-psychology/exposure-therapy-and-cbt.md	how	4	0	ok
+domains/psychology/clinical-psychology/exposure-therapy-and-cbt.md	mis	8	0	ok
+domains/psychology/clinical-psychology/exposure-therapy-and-cbt.md	old:core	2	2	fixed	Writer flag 15: ERP called gold standard for "OCD and anxiety disorders" (ERP is the OCD form of exposure); now gold standard for OCD with the same exposure logic underlying first-line anxiety treatments. "Until anxiety naturally decreases through habituation" contradicted the file's inhibitory-learning text; now anxiety often declines but need not fully subside. Noted, not edited: Q2 (keyed true) leans on the habituation account; Q4 "even occasional compulsion performance will seriously undermine treatment" is strong.
+domains/psychology/clinical-psychology/exposure-therapy-techniques.md	how	4	0	ok
+domains/psychology/clinical-psychology/exposure-therapy-techniques.md	mis	6	0	ok
+domains/psychology/clinical-psychology/first-episode-psychosis.md	how	3	0	ok
+domains/psychology/clinical-psychology/first-episode-psychosis.md	mis	6	0	ok
+domains/psychology/clinical-psychology/first-episode-psychosis.md	old:ex	1	1	fixed	Writer flag 14: "converging evidence suggests" excitotoxic gray-matter loss that "early antipsychotic treatment appears to interrupt" stated a contested hypothesis as near-fact; now framed as one hypothesis, with critics noting antipsychotic exposure has itself been linked to gray matter loss.
+domains/psychology/clinical-psychology/generalized-anxiety-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/generalized-anxiety-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/major-depressive-disorder.md	how	4	0	ok
+domains/psychology/clinical-psychology/major-depressive-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/major-depressive-disorder.md	old:q:2	1	1	fixed	Writer flag 11: T/F keyed false on "MDD differs from sadness in degree rather than kind", a contested question (taxometric work mostly finds a continuum). Stem rewritten to a defensible false claim ("differs only in intensity of low mood; no symptoms beyond the mood"); explanation now states the kind-vs-degree debate and drops the unsupported "shared biological mechanisms explain the cluster" claim. Key false kept.
+domains/psychology/clinical-psychology/major-depressive-disorder.md	old:q:4	1	1	fixed	"Genetic polymorphisms affecting serotonin signaling and HPA reactivity" (candidate genes that failed to replicate); now "genetic risk spread across many variants of small effect".
+domains/psychology/clinical-psychology/major-depressive-disorder.md	old:ex	4	4	fixed	Same candidate-gene claim; "MDD is not sadness amplified ... cohere because they share neurobiological mechanisms" hedged as debated; "add any four from seven" (wrong when both core symptoms present) now "the other symptoms needed to reach five can come from the second gatekeeper or seven further symptoms"; "significant functional impairment" now "clinically significant distress or impairment". Noted, not edited: Q3 glucocorticoid neurotoxicity and "each episode may cause progressive hippocampal changes" stated strongly.
+domains/psychology/clinical-psychology/mental-status-examination.md	how	3	0	ok
+domains/psychology/clinical-psychology/mental-status-examination.md	mis	8	0	ok
+domains/psychology/clinical-psychology/mental-status-examination.md	old:ex	1	1	fixed	Writer flag 18: "intent (plan to act)" blurred intent with plan; now "intent (intention to act)".
+domains/psychology/clinical-psychology/mindfulness-based-interventions.md	how	3	0	ok
+domains/psychology/clinical-psychology/mindfulness-based-interventions.md	mis	6	0	ok
+domains/psychology/clinical-psychology/mood-disorder-neurobiology.md	how	3	0	ok
+domains/psychology/clinical-psychology/mood-disorder-neurobiology.md	mis	6	0	ok
+domains/psychology/clinical-psychology/mood-stabilizers-anxiolytics.md	how	3	0	ok
+domains/psychology/clinical-psychology/mood-stabilizers-anxiolytics.md	mis	6	0	ok
+domains/psychology/clinical-psychology/mood-stabilizers-anxiolytics.md	old:ex	1	1	fixed	Writer flag 10: lithium toxicity listed as "renal and thyroid effects at toxic doses"; those are long-term effects at therapeutic levels. Now toxicity = coarse tremor, vomiting, confusion, unsteadiness, and long-term use can impair kidney and thyroid function.
+domains/psychology/clinical-psychology/mood-stabilizers-clinical-applications.md	how	3	0	ok
+domains/psychology/clinical-psychology/mood-stabilizers-clinical-applications.md	mis	8	0	ok
+domains/psychology/clinical-psychology/mood-stabilizers-clinical-applications.md	old:q:3	2	2	fixed	Writer flag 9: keyed-true stem asserted lamotrigine's mechanism "disproportionately targets the neural hyperexcitability associated with depressive states" (unsupported); stem now says why the mechanism yields the asymmetry is not well understood, key true kept. Explanation's "evidence is clear ... treating bipolar depression" now "modest evidence for acute bipolar depression", strongest for preventing depressive episodes.
+domains/psychology/clinical-psychology/mood-stabilizers-clinical-applications.md	old:q:1	1	1	fixed	"Strong efficacy for bipolar depression" overstated (acute trials mostly negative individually); now modest acute efficacy, strongest evidence for preventing depressive relapse. Noted, not edited: valproate "preferred for rapid cycling" (Q1, Q2, Explainer) describes practice but rests on weak evidence.
+domains/psychology/clinical-psychology/mood-stabilizers.md	how	3	0	ok	Old Misconceptions section left after the Explainer as instructed.
+domains/psychology/clinical-psychology/mood-stabilizers.md	old:ex	1	1	fixed	Writer flag 8: "All three require slow titration" (valproate can be loaded in acute mania); now "Lamotrigine requires slow titration, and all three require sustained monitoring". Noted, not edited: Q0-Q3 explanations quote "the Explainer" and "explicitly listed as a Common Misconception" (page-internal references; accurate but read oddly on a quiz page).
+domains/psychology/clinical-psychology/opioid-use-disorder.md	how	4	0	ok	"Tolerance as receptors downregulate" is a simplification (desensitization dominates for many agonists) but matches the file; not counted.
+domains/psychology/clinical-psychology/opioid-use-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/opioid-use-disorder.md	old:q:0	1	1	fixed	Writer flag 19: "tolerance to respiratory depression ... is lost faster during abstinence" is poorly established; now respiratory tolerance "is thought to develop more slowly" and tolerance of all kinds fades during abstinence. Key unchanged.
+domains/psychology/clinical-psychology/opioid-use-disorder.md	old:q:4	1	1	fixed	Same "lost faster" claim in the short-answer answer; removed, differential development hedged with "is thought to". Stem unchanged.
+domains/psychology/clinical-psychology/opioid-use-disorder.md	old:ex	2	2	fixed	Same "quickly lost" claim hedged; "brainstem circuits ... euphoric sedation" misplaced euphoria (mesolimbic, described just before); now "brainstem and spinal circuits ... pain relief and sedation".
+domains/psychology/clinical-psychology/panic-disorder-agoraphobia.md	how	3	0	ok
+domains/psychology/clinical-psychology/panic-disorder-agoraphobia.md	mis	8	0	ok	Noted, not edited: file frames agoraphobia only as a sequel of panic; DSM-5 made it a separate diagnosis that can occur without panic disorder.
+domains/psychology/clinical-psychology/persistent-depressive-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/persistent-depressive-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/persistent-depressive-disorder.md	old:core	1	1	fixed	Writer flag 7: "with fewer symptoms than major depression" is DSM-IV dysthymia; DSM-5 PDD also covers chronic MDD. Now "a lower minimum symptom count ... DSM-5 also places chronic major depression lasting 2 years or more under this diagnosis". Q0 option B "requires fewer symptoms" read as the minimum threshold; key unchanged.
+domains/psychology/clinical-psychology/persistent-depressive-disorder.md	old:ex	1	1	fixed	"PDD trades severity for chronicity: it is less intense" now "can be less intense", plus a sentence that DSM-5 folds chronic MDD into PDD.

@@ -23,7 +23,16 @@ status: validated
 # Exposure and Response Prevention for Anxiety and OCD
 
 ## Core Idea
-Exposure and Response Prevention (ERP) is the gold-standard treatment for OCD and anxiety disorders, involving exposure to obsession or fear triggers while preventing compulsions. Individuals remain in contact with anxiety-provoking situations until anxiety naturally decreases through habituation. Prevention of compulsions breaks the negative reinforcement cycle.
+Exposure and Response Prevention (ERP) is the gold-standard psychological treatment for OCD, and the same exposure logic underlies first-line treatments for anxiety disorders. ERP involves exposure to obsession or fear triggers while preventing compulsions. Individuals remain in contact with anxiety-provoking situations without escaping; anxiety often declines, though inhibitory-learning accounts hold that it need not fully subside for new learning to occur. Prevention of compulsions breaks the negative reinforcement cycle.
+
+## How It's Best Learned
+Build a fear hierarchy for one case, such as contamination OCD, with eight to ten items rated 0 to 100, and pair each exposure with the compulsion to be prevented, such as touching a doorknob and then not washing. Start in the middle range. After each exposure, record what the person predicted would happen and what did happen.
+
+## Common Misconceptions
+- Exposure is enough even if the person performs the ritual afterward. (Performing the compulsion restores the relief that keeps the cycle going. Response prevention is the half of ERP that breaks the negative reinforcement.)
+- An exposure has failed if anxiety does not fall to zero by the end. (Under the inhibitory learning view, new learning can occur without full anxiety reduction, as long as the person stays in contact without the compulsion.)
+- Only visible rituals need to be prevented. (Mental rituals, such as reviewing or silently undoing a thought, and reassurance-seeking also work as compulsions and are targets of response prevention.)
+- ERP means forcing people into their worst fear on day one. (Treatment usually starts with moderately feared items on a hierarchy built with the patient, who agrees to each step.)
 
 ## Questions
 

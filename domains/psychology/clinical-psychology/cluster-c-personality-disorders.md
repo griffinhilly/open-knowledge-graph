@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Cluster C disorders (Avoidant, Dependent, Obsessive-Compulsive Personality) involve anxious, fearful patterns with excessive worry or avoidance. They reflect anxiety and avoidance as core personality organization.
 
+## How It's Best Learned
+Line up avoidant PD against its two neighbors with one question each. Against schizoid PD: does the person want close relationships? Against social anxiety disorder: does the fear reach across nearly all social settings and into the person's sense of self? Then plan one behavioral experiment per Cluster C disorder, such as an OCPD client sending a report with one small known flaw, and write down the predicted outcome first.
+
+## Common Misconceptions
+- Avoidant and schizoid personality disorder are the same, since both lead to isolation. (Avoidant individuals want close relationships but hold back out of fear of rejection. Schizoid individuals show little desire for close relationships.)
+- A person with OCPD will see their perfectionism as the problem. (OCPD traits are usually ego-syntonic: the person sees their standards as correct and tends to blame others for falling short.)
+- Cluster C disorders are mild because the people who have them are anxious rather than disruptive. (They can cause serious impairment, such as staying in an abusive relationship to avoid being alone in dependent PD, or losing jobs and relationships through rigidity in OCPD.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ Cluster C disorders (Avoidant, Dependent, Obsessive-Compulsive Personality) invo
 - question: "OCD and OCPD are different severity levels of the same underlying disorder — OCD represents a more severe, disabling form of the obsessive-compulsive spectrum."
   type: true-false
   answer: false
-  explanation: "OCD and OCPD are fundamentally distinct, not points on a severity spectrum. OCD is an anxiety disorder involving ego-dystonic intrusive thoughts (obsessions) and repetitive behaviors (compulsions) that the person recognizes as unwanted and alien. OCPD is a personality disorder involving ego-syntonic preoccupation with orderliness, perfectionism, and control that the person typically experiences as appropriate and correct. They can co-occur, but neither causes nor is a milder version of the other. Treating OCPD as if it were subclinical OCD (e.g., with exposure and response prevention) is clinically inappropriate."
+  explanation: "OCD and OCPD are fundamentally distinct, not points on a severity spectrum. OCD, which DSM-5 places in its own obsessive-compulsive and related disorders chapter, involves ego-dystonic intrusive thoughts (obsessions) and repetitive behaviors (compulsions) that the person recognizes as unwanted and alien. OCPD is a personality disorder involving ego-syntonic preoccupation with orderliness, perfectionism, and control that the person typically experiences as appropriate and correct. They can co-occur, but neither causes nor is a milder version of the other. Treating OCPD as if it were subclinical OCD (e.g., with exposure and response prevention) is clinically inappropriate."
 
 - question: "Explain how avoidance in Avoidant Personality Disorder is paradoxically self-defeating — and how this relates to the broader pattern seen across all three Cluster C disorders."
   type: short-answer

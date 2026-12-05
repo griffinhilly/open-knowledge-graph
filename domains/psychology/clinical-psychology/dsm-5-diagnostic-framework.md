@@ -24,10 +24,18 @@ status: validated
 ## Core Idea
 DSM-5 provides standardized diagnostic criteria organized by symptom clusters, severity specifiers, and dimensional features. It reflects a shift toward dimensional assessment while maintaining categorical thresholds for clinical utility.
 
+## How It's Best Learned
+List the nine MDD symptoms, then build two patients who both meet criteria while sharing as few symptoms as possible. Each needs at least five, including depressed mood or loss of interest. Working it out shows how wide a single label can be. Then describe the same two patients with severity ratings and specifiers, and compare what the category and the dimensional description each record.
+
+## Common Misconceptions
+- A diagnosis explains the symptoms: the patient hears voices because of schizophrenia. (Most DSM-5 diagnoses, schizophrenia among them, describe symptom patterns without naming causes, so using the label as the explanation is circular.)
+- Two people with the same diagnosis have mostly the same symptoms. (Polythetic criteria let people qualify through different combinations, so two patients with one label can look quite different.)
+- If clinicians agree on a diagnosis, the diagnosis must mark a real, natural category. (Clinicians can apply a label consistently even if it groups people with different causes. Reliability and validity are separate properties.)
+
 ## Questions
 
 ```yaml
-- question: "Two patients both receive a diagnosis of Major Depressive Disorder. Patient A has depressed mood, insomnia, fatigue, and poor concentration. Patient B has anhedonia, weight loss, psychomotor retardation, and worthlessness. They share only the MDD diagnosis. What explains this?"
+- question: "Two patients both receive a diagnosis of Major Depressive Disorder. Patient A has depressed mood, insomnia, fatigue, poor concentration, and recurrent thoughts of death. Patient B has anhedonia, weight loss, psychomotor retardation, worthlessness, and recurrent thoughts of death. Apart from thoughts of death, their symptoms do not overlap. What explains this?"
   type: multiple-choice
   options:
     - "The clinicians made a diagnostic error — MDD requires identical symptom profiles"
@@ -35,7 +43,7 @@ DSM-5 provides standardized diagnostic criteria organized by symptom clusters, s
     - "MDD has two distinct subtypes corresponding to each patient's profile"
     - "DSM-5 requires all nine MDD symptoms to be present for a valid diagnosis"
   answer: 1
-  explanation: "DSM-5 uses polythetic criteria for MDD: patients need depressed mood or anhedonia as an anchor, plus four or more from a list of seven other symptoms. This means two patients can share as few as two symptoms and still both qualify. This design choice prioritizes coverage (capturing the real-world diversity of depression presentations) over homogeneity (ensuring all diagnosed patients are biologically or symptomatically similar). It is a known limitation: the same diagnostic label may encompass quite different underlying conditions."
+  explanation: "DSM-5 uses polythetic criteria for MDD: patients need at least five of nine symptoms, and at least one must be depressed mood or anhedonia. This means two patients can share as few as one symptom and still both qualify. This design choice prioritizes coverage (capturing the real-world diversity of depression presentations) over homogeneity (ensuring all diagnosed patients are biologically or symptomatically similar). It is a known limitation: the same diagnostic label may encompass quite different underlying conditions."
 
 - question: "A clinician says: 'This patient's DSM-5 diagnosis of schizophrenia explains why they are experiencing hallucinations.' What is the key error in this statement?"
   type: multiple-choice
@@ -52,10 +60,10 @@ DSM-5 provides standardized diagnostic criteria organized by symptom clusters, s
   answer: false
   explanation: "DSM-5 criteria are operational definitions based on observable symptoms, their duration, frequency, and functional impact — not on biological markers. This is one of its most significant limitations: despite decades of neuroscience research, no reliable biological test distinguishes depression from anxiety, or schizophrenia from bipolar disorder with psychotic features. Alternative frameworks like the NIMH's RDoC (Research Domain Criteria) are specifically designed to link psychopathology to measurable neurobiological dimensions, but DSM-5 itself remains symptom-based."
 
-- question: "Under DSM-5's polythetic criteria, two patients with the same diagnosis might share as few as two symptoms."
+- question: "Under DSM-5's polythetic criteria, two patients with major depressive disorder might share as few as one symptom."
   type: true-false
   answer: true
-  explanation: "For MDD, the two mandatory anchor symptoms (depressed mood or anhedonia — one per patient) can be the only shared symptoms if each patient meets the remaining threshold with entirely different items from the list. This is not a bug but a deliberate design choice: it allows the diagnostic system to capture the full clinical diversity of a condition. The tradeoff is diagnostic heterogeneity — patients grouped under the same label may respond differently to the same treatment because their symptom profiles reflect different underlying processes."
+  explanation: "MDD requires at least five of nine symptoms, at least one of them depressed mood or anhedonia. If one patient has depressed mood and the other has anhedonia, each needs four more from the remaining seven. Four plus four is eight, one more than seven, so they must share at least one symptom, and one is enough. This is not a bug but a deliberate design choice: it allows the diagnostic system to capture the full clinical diversity of a condition. The tradeoff is diagnostic heterogeneity — patients grouped under the same label may respond differently to the same treatment because their symptom profiles reflect different underlying processes."
 
 - question: "What does it mean to say DSM-5 criteria are 'operational definitions,' and what is the primary limitation this creates?"
   type: short-answer
@@ -67,7 +75,7 @@ DSM-5 provides standardized diagnostic criteria organized by symptom clusters, s
 
 From your work on clinical assessment, you know that diagnosis begins with systematic information gathering. The DSM-5 is the framework that converts that information into a standardized, communicable label — but understanding *how* it works reveals both its power and its limitations. The DSM does not explain disorders or identify causes; it describes them. Its criteria are **operational definitions** based on observable symptoms and their duration, frequency, and functional impact — not on biology or etiology. Two patients with completely different life histories, brain chemistry, and vulnerabilities can receive the same diagnosis because their symptoms match the same checklist.
 
-Most DSM-5 diagnoses use **polythetic criteria**: you need a minimum number from a symptom list, but not every symptom. A patient with major depressive disorder (MDD) must have depressed mood *or* anhedonia as anchor symptoms, plus four or more from a list of seven others (sleep change, appetite change, fatigue, concentration difficulty, psychomotor changes, guilt/worthlessness, suicidal ideation). This means two people who both qualify for MDD may share as few as two symptoms — which raises important questions about diagnostic homogeneity and treatment matching. The polythetic structure trades precision for coverage, capturing real-world clinical diversity within a single diagnostic category.
+Most DSM-5 diagnoses use **polythetic criteria**: you need a minimum number from a symptom list, but not every symptom. A patient with major depressive disorder (MDD) must have at least five of nine symptoms, and at least one must be depressed mood *or* anhedonia. The other seven are sleep change, appetite or weight change, fatigue, concentration difficulty, psychomotor changes, guilt/worthlessness, and thoughts of death or suicide. This means two people who both qualify for MDD may share as few as one symptom — which raises important questions about diagnostic homogeneity and treatment matching. The polythetic structure trades precision for coverage, capturing real-world clinical diversity within a single diagnostic category.
 
 DSM-5 introduced more explicit **dimensional and severity specifiers** compared to its predecessors. Rather than simply diagnosing depression, clinicians now specify: mild, moderate, or severe; with or without psychotic features; with anxious distress; in partial or full remission; with peripartum onset; and so on. **Cross-cutting symptom measures** — brief questionnaires covering sleep, anxiety, substance use, suicidality, and psychosis across all disorders — allow clinicians to capture clinically important features that don't fit into any specific diagnosis. Together, these additions represent a partial move toward **dimensional thinking**: the idea that psychopathology is better understood on continua than as discrete categories.
 

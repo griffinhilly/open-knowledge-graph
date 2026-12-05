@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Cluster B disorders (Narcissistic, Borderline, Histrionic, Antisocial) involve dramatic, emotional, or erratic patterns with impulsivity and interpersonal volatility. Despite surface differences, they share difficulties with emotion regulation, identity, and empathy.
 
+## How It's Best Learned
+Make a grid with the four disorders as rows and three shared difficulties as columns: emotion regulation, sense of identity, and empathy or mentalizing. Fill each cell with how that difficulty shows up in that disorder, such as intact cognitive empathy but weak affective empathy in NPD. Then read a short case and mark which cells it touches before you name a diagnosis.
+
+## Common Misconceptions
+- Disorders grouped in the same cluster share a single cause. (DSM groups the clusters by descriptive resemblance and notes that the grouping has not been consistently validated. Shared difficulties such as emotion dysregulation do not show a shared cause.)
+- People with NPD cannot tell what others think or feel. (Research suggests many retain cognitive empathy, the ability to read others' mental states. The deficit lies mainly in affective empathy, feeling with others, especially when that conflicts with their self-image.)
+- The dramatic behavior in Cluster B is put on for an audience. (Much of it reflects intense emotion that is hard to regulate. In BPD, impulsive acts such as self-harm often serve to end unbearable feelings quickly.)
+
 ## Questions
 
 ```yaml

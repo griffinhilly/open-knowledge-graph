@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 The DSM-5 provides standardized diagnostic criteria for mental health conditions, integrating categorical and dimensional approaches. Each disorder specifies required symptoms, duration, severity, and exclusion criteria. Understanding DSM-5 is foundational to clinical practice, enabling systematic diagnosis and communication with other providers.
 
+## How It's Best Learned
+Pick one entry, such as major depressive disorder, and label each criterion by its job: core symptoms and count, duration, clinical significance, and exclusions. Then run two short cases through it: five days of low mood after a job loss, and a month of the full symptom picture caused by an untreated thyroid condition. Name the criterion at which each case stops.
+
+## Common Misconceptions
+- A DSM-5 diagnosis explains what caused the problem. (Most DSM-5 diagnoses describe syndromes without naming a cause, and two people with the same diagnosis may have reached it by different routes.)
+- If someone has enough symptoms, they have the disorder. (The criteria also require a minimum duration, clinically significant distress or impairment, and that the symptoms are not better explained by a substance, a medical condition or another disorder.)
+- DSM-5 replaced categories with a dimensional system. (It kept named categories and added dimensional tools such as severity specifiers and cross-cutting symptom measures.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ The DSM-5 provides standardized diagnostic criteria for mental health conditions
 
 You learned in abnormal psychology that mental disorders are defined not just by unusual behavior, but by distress, dysfunction, and deviation that cannot be fully explained by cultural norms or expected life circumstances. The DSM-5 is the operational tool that translates that framework into clinical practice: it specifies, for each recognized disorder, exactly what a clinician should look for, for how long, and under what conditions a diagnosis is appropriate.
 
-Each DSM-5 entry follows a consistent structure. The **diagnostic criteria** list specific symptoms, often organized as "A criteria" (core symptoms), "B criteria" (duration thresholds), and "C/D criteria" (exclusions and clinical significance). Exclusion criteria are particularly important — they ensure that a depressive episode caused by a thyroid disorder, or anxiety driven by caffeine intoxication, is not mistaken for a primary psychiatric condition. The clinical significance criterion requires that symptoms cause meaningful distress or functional impairment, preventing the manual from pathologizing normal variation in mood or behavior.
+Each DSM-5 entry follows a consistent structure. The **diagnostic criteria** list specific symptoms as lettered criteria (A, B, C and so on) covering core symptoms, duration, clinical significance and exclusions; which letter holds which requirement varies by disorder (for major depression, duration sits in criterion A and clinical significance in criterion B). Exclusion criteria are particularly important — they ensure that a depressive episode caused by a thyroid disorder, or anxiety driven by caffeine intoxication, is not mistaken for a primary psychiatric condition. The clinical significance criterion requires that symptoms cause meaningful distress or functional impairment, preventing the manual from pathologizing normal variation in mood or behavior.
 
 The DSM-5 made a deliberate effort to integrate **dimensional thinking** alongside the traditional categorical system. Earlier editions treated each diagnosis as a discrete category — you either had it or you didn't. But research showed that symptoms exist on continua, that disorders frequently co-occur, and that severity matters for treatment planning. DSM-5 responds by adding cross-cutting symptom measures, severity specifiers, and dimensional assessments within certain categories (notably autism spectrum disorder and intellectual disability). Categories are retained for clinical communication and insurance coding, but the system now acknowledges that boundaries between disorders are often fuzzy.
 

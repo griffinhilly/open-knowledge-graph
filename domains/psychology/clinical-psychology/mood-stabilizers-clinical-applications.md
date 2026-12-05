@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Mood stabilizers (lithium, valproate, lamotrigine) work through distinct mechanisms to reduce mood cycling and are essential for bipolar management. Lithium requires monitoring of renal and thyroid function.
 
+## How It's Best Learned
+Make a decision table for lithium, valproate and lamotrigine with rows for best-supported use, main risk, required monitoring, and a key caution such as pregnancy or titration speed. Then apply it to three patients: one with bipolar II and frequent depressions, one with a past suicide attempt, and one planning a pregnancy.
+
+## Common Misconceptions
+- Lamotrigine's slow start can be sped up when a patient needs quick relief. (Fast dose escalation raises the risk of Stevens-Johnson syndrome, a severe and potentially fatal skin reaction.)
+- Lamotrigine is a good choice for acute mania. (Its evidence is strongest for preventing depressive episodes, and trials have not shown it to work well for acute mania.)
+- Valproate is a safe default for anyone with bipolar disorder. (Valproate can cause neural tube defects and later cognitive problems in children exposed before birth, so it is avoided or used only after careful counseling in people who could become pregnant.)
+- Lithium blood tests are just to confirm the dose is high enough. (Monitoring also guards against toxicity, which a small rise in blood level can cause, and tracks long-term effects on kidney and thyroid function.)
+
 ## Questions
 
 ```yaml
@@ -45,17 +54,17 @@ Mood stabilizers (lithium, valproate, lamotrigine) work through distinct mechani
     - "Lamotrigine — its efficacy is strongest for the depressive pole, making it especially valuable in bipolar II"
     - "All three are equally effective across the full mood spectrum; the choice depends only on tolerability"
   answer: 2
-  explanation: "Lamotrigine's clinical profile is distinct from lithium and valproate: it has weak to no efficacy for acute mania but strong efficacy for bipolar depression and depressive relapse prevention. In bipolar II disorder, where depressive episodes dominate and full manic episodes are absent by definition, lamotrigine is often the preferred maintenance agent. Lithium has strong evidence for mania and suicide prevention. Valproate is preferred for acute mania, mixed states, and rapid cycling. The three are not interchangeable — the polarity of the predominant episode is a key factor in agent selection."
+  explanation: "Lamotrigine's clinical profile is distinct from lithium and valproate: it has weak to no efficacy for acute mania, modest efficacy for acute bipolar depression, and its strongest evidence for preventing depressive relapse. In bipolar II disorder, where depressive episodes dominate and full manic episodes are absent by definition, lamotrigine is often the preferred maintenance agent. Lithium has strong evidence for mania and suicide prevention. Valproate is preferred for acute mania, mixed states, and rapid cycling. The three are not interchangeable — the polarity of the predominant episode is a key factor in agent selection."
 
 - question: "Lithium, valproate, and lamotrigine are clinically interchangeable mood stabilizers; the choice among them depends primarily on patient preference and insurance coverage."
   type: true-false
   answer: false
   explanation: "The three agents have distinct mechanisms, efficacy profiles, and risk profiles that make clinical selection a substantive decision, not merely one of preference. Lithium has unique antisuicidal properties and is the first choice for mania prevention; it requires renal and thyroid monitoring. Valproate is preferred for rapid cycling, mixed episodes, and comorbid seizure disorders, but is contraindicated or requires very careful counseling for people of childbearing potential due to teratogenicity. Lamotrigine is preferred for depressive-predominant illness but has little efficacy for mania and requires slow titration due to SJS risk. These differences shape clinical decision-making at every stage of bipolar management."
 
-- question: "Lamotrigine is typically more useful for the depressive pole of bipolar disorder than for acute mania because its mechanism — sodium channel stabilization that reduces glutamate release — disproportionately targets the neural hyperexcitability associated with depressive states."
+- question: "Lamotrigine is typically more useful for the depressive pole of bipolar disorder than for acute mania, although it is not well understood why its mechanism (sodium channel stabilization that reduces glutamate release) produces this asymmetry."
   type: true-false
   answer: true
-  explanation: "Lamotrigine works primarily by stabilizing sodium channels on presynaptic neurons, reducing glutamate (the main excitatory neurotransmitter) release. Its efficacy in bipolar depression may relate to modulating glutamatergic transmission in mood circuits. Regardless of the precise mechanism, the clinical evidence is clear: lamotrigine is effective at preventing depressive episodes and treating bipolar depression, but clinical trials have not demonstrated robust efficacy for acute mania. This asymmetric profile — strong for depression, weak for mania — is the key clinical fact that guides its use."
+  explanation: "Lamotrigine works primarily by stabilizing sodium channels on presynaptic neurons, reducing glutamate (the main excitatory neurotransmitter) release. Its efficacy in bipolar depression may relate to modulating glutamatergic transmission in mood circuits. Regardless of the precise mechanism, the clinical evidence is clearer: lamotrigine is effective at preventing depressive episodes and has modest evidence for treating acute bipolar depression, but clinical trials have not demonstrated robust efficacy for acute mania. This asymmetric profile — stronger for depression, weak for mania — is the key clinical fact that guides its use."
 
 - question: "Why does lithium require regular monitoring of renal and thyroid function, and what clinical benefit justifies accepting this management burden?"
   type: short-answer

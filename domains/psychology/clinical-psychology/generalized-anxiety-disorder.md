@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Generalized Anxiety Disorder is characterized by persistent, excessive, difficult-to-control worry about multiple life domains lasting at least six months. Individuals experience hyperarousal, difficulty concentrating, sleep disturbance, and muscle tension. GAD often co-occurs with depression; core cognitive factors include threat overestimation and intolerance of uncertainty. Treatment addresses both worry content and the metacognitive processes maintaining it.
 
+## How It's Best Learned
+Keep a worry log for a few days, or work from a sample one. For each worry, note the topic, whether it is a current solvable problem or a hypothetical one, and the belief that keeps it going, such as "worrying keeps me ready." Then sort those beliefs into intolerance of uncertainty, positive beliefs about worry, and negative beliefs about worry.
+
+## Common Misconceptions
+- Anyone who worries a lot has GAD. (GAD requires excessive, hard-to-control worry about several areas on more days than not for at least six months, with physical symptoms and distress or impairment.)
+- Worrying is a form of problem-solving, so more worry means better preparation. (Worry in GAD seldom produces a plan. It brings brief relief from uncertainty, which keeps the cycle going.)
+- GAD has no specific trigger, so exposure cannot help. (CBT for GAD often uses graded exposure to uncertainty, such as sending an email without rereading it, and may include imaginal exposure to the feared worst case.)
+
 ## Questions
 
 ```yaml

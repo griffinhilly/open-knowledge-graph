@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Dialectical Behavior Therapy integrates CBT with dialectical philosophy (accepting paradox), mindfulness, and validation. DBT includes individual therapy, skills training, phone coaching, and therapist consultation for emotion dysregulation and self-harm. The dialectical balance between acceptance and change is central. Originally developed for Borderline Personality Disorder, DBT is adapted for many disorders.
 
+## How It's Best Learned
+Practice the central dialectic on one client statement, such as "I cut because nobody cares." Write three replies: pure acceptance, pure change, and one that holds both. Then follow a single self-harm episode through a week of the full DBT program and say what each mode does with it: individual therapy, the skills group, phone coaching, and the therapist consultation team.
+
+## Common Misconceptions
+- Validation means agreeing that the client's behavior is acceptable. (In DBT, validation communicates that a response makes sense given the person's history and situation. The therapist can validate the feeling while working to change the behavior.)
+- DBT is a skills class. (Skills training is one of four modes. The full program also includes individual therapy, phone coaching between sessions, and a consultation team for the therapists.)
+- DBT is useful for borderline personality disorder alone. (It was developed for BPD, and adapted versions are used with adolescents and with eating disorders, substance use and other problems driven by emotion dysregulation.)
+
 ## Questions
 
 ```yaml

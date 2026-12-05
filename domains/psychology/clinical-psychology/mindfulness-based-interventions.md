@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Mindfulness-based interventions (MBSR, MBCT) teach non-judgmental awareness of present-moment experience to reduce rumination and increase emotional regulation. They show efficacy across depression, anxiety, and chronic pain.
 
+## How It's Best Learned
+Try a short practice before reading the theory: three minutes of noticing thoughts, labeling each one "thinking," and returning attention to the breath. Then compare two responses to one thought, such as "I always mess things up": a CBT thought record that weighs the evidence, and a decentered response such as "I'm having the thought that I always mess things up."
+
+## Common Misconceptions
+- Mindfulness is a relaxation technique. (Practice often means turning attention toward discomfort. The proposed mechanism is decentering from thoughts rather than calm or distraction.)
+- Mindfulness means emptying the mind of thoughts. (Thoughts keep arising during practice. The skill is noticing them and returning attention without judging oneself for drifting.)
+- MBCT helps anyone with depression to the same degree. (It was designed for people in remission from recurrent depression, and trials found its relapse-prevention benefit mainly in people with three or more past episodes.)
+
 ## Questions
 
 ```yaml
