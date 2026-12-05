@@ -1,0 +1,83 @@
+domains/health-and-human-development/health-economics/adverse-selection-insurance.md	how	3	0	ok	pool arithmetic checked: mean 4,000; 4,000+12,500 -> 8,250; then 12,500
+domains/health-and-human-development/health-economics/adverse-selection-insurance.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/behavioral-health-economics.md	how	4	0	ok	beta-delta checked: 0.5*0.9*15=6.75<10; ahead 0.5*0.81*15=6.08 vs 0.5*0.9*10=4.5
+domains/health-and-human-development/health-economics/behavioral-health-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/behavioral-health-economics.md	old:q:1:question	1	1	fixed	stem said organ "donation rates" are dramatically higher under opt-out; Johnson and Goldstein (2003), cited in the explanation, measured consent rates, and actual donation rates differ far less; stem now says "donation consent rates"
+domains/health-and-human-development/health-economics/behavioral-health-economics.md	old:ex	1	0	noted	"Automatic enrollment in employer health plans increases coverage from ~60% to ~95%" looks borrowed from 401(k) auto-enrollment findings; no source for health plans. Core Idea also lists retirement-savings defaults as health policy. Not certain enough to edit.
+domains/health-and-human-development/health-economics/burden-of-disease.md	how	3	0	ok	1,000*(85-75)=10,000 YLL; 200,000*0.1=20,000 YLD
+domains/health-and-human-development/health-economics/burden-of-disease.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/burden-of-disease.md	old:q:1:explanation	1	1	fixed	"GBD has consistently ranked depression among the top 5 causes of DALYs globally" is false for IHME's GBD (all-age DALY rank about 11th in GBD 2010, 13th in GBD 2019); depressive disorders rank near the top for YLDs; reworded to "leading causes of years lived with disability"
+domains/health-and-human-development/health-economics/burden-of-disease.md	old:ex	2	1	fixed	"84 risk factors" (GBD 2017) mixed with "204 countries" (GBD 2019+); "updated annually" overstates (rounds 2010, 2013, 2015-17, 2019, 2021...). Now "more than 80 risk factors" and "updated in periodic rounds"
+domains/health-and-human-development/health-economics/causal-inference-health-economics.md	how	2	0	ok
+domains/health-and-human-development/health-economics/causal-inference-health-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/causal-inference-health-economics.md	old:q:2:question	1	1	fixed	true-false stem asserted distance "has been proposed as an instrument" and was keyed false, while the explanation argues it is an invalid instrument (exclusion restriction); key contradicted a historical claim. Stem now asserts distance "is a valid instrument", keyed false, matching the explanation
+domains/health-and-human-development/health-economics/causal-inference-health-economics.md	old:ex	1	0	noted	RAND HIE "2,000 families" may be low (RAND's summary gives about 2,750 families, 7,700 people; the fee-for-service arm alone was smaller). Not edited.
+domains/health-and-human-development/health-economics/cost-benefit-analysis-health.md	how	3	0	ok	100*10M-500M=+500M; 100*4M-500M=-100M; 10,000*1,000=10M
+domains/health-and-human-development/health-economics/cost-benefit-analysis-health.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/cost-benefit-analysis-health.md	old:q:1:question	1	1	fixed	"will always show larger net benefits" keyed true, but the explanation says most agencies use a single VSL, under which the claim is false; stem now conditions on income-differentiated VSLs and "all else equal"
+domains/health-and-human-development/health-economics/cost-effectiveness-analysis-health-econ.md	how	4	0	ok	100,000/2=50,000 per life-year
+domains/health-and-human-development/health-economics/cost-effectiveness-analysis-health-econ.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/cost-utility-analysis.md	how	4	0	ok	2*0.6=1.2; 3*(0.9-0.5)=1.2
+domains/health-and-human-development/health-economics/cost-utility-analysis.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/economic-evaluation-methods.md	how	3	0	ok
+domains/health-and-human-development/health-economics/economic-evaluation-methods.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/equity-in-healthcare.md	how	3	0	ok
+domains/health-and-human-development/health-economics/equity-in-healthcare.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/global-health-financing.md	how	2	0	ok	12% * 15% = 1.8% of GDP
+domains/health-and-human-development/health-economics/global-health-financing.md	mis	6	0	ok
+domains/health-and-human-development/health-economics/global-health-financing.md	old:q:2	2	2	fixed	keyed false on "political will is the primary obstacle", picking a side in a contested debate; explanation also said a 12%-revenue country "cannot allocate 15% of a small budget", which does not follow for a share target. Stem now "the only obstacle" (false with certainty); explanation hedged and notes that meeting the target would still give only ~1.8% of GDP
+domains/health-and-human-development/health-economics/global-health-financing.md	old:ex	1	1	fixed	"DAH peaked at approximately $40 billion" is out of date: about $40B was the pre-COVID level and DAH rose well above it in 2020-21 with pandemic funding; reworded
+domains/health-and-human-development/health-economics/grossman-model.md	how	4	0	ok
+domains/health-and-human-development/health-economics/grossman-model.md	mis	6	0	ok
+domains/health-and-human-development/health-economics/grossman-model.md	old:core	1	1	fixed	"healthcare spending rises with age, income, and education": in Grossman (1972) more efficient (educated) producers demand more health but less medical care when the MEC elasticity is below one, the same condition behind the age result; now "why health and healthcare use vary with age, income, and education"
+domains/health-and-human-development/health-economics/grossman-model.md	old:ex	1	1	fixed	"U-shaped age-expenditure profile" while the parenthetical and the model describe a rising profile; now "rising"
+domains/health-and-human-development/health-economics/grossman-model.md	old:q:2	1	0	noted	keyed true that rising depreciation "directly explains" rising expenditure with age; in the model this holds when the MEC elasticity is below one. Standard textbook reading; not edited.
+domains/health-and-human-development/health-economics/health-insurance-design.md	how	3	0	ok	3,000+0.2*5,000=4,000; 500+0.2*7,500=2,000
+domains/health-and-human-development/health-economics/health-insurance-design.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/health-system-performance.md	how	3	0	ok
+domains/health-and-human-development/health-economics/health-system-performance.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/health-technology-assessment.md	how	3	0	ok	10,000*1M=10B
+domains/health-and-human-development/health-economics/health-technology-assessment.md	mis	8	1	fixed	bullet 3 said NICE "can accept higher ICERs ... after a price discount"; a discount lowers the ICER rather than letting NICE accept a higher one; reworded
+domains/health-and-human-development/health-economics/health-technology-assessment.md	old:q:0:question	1	1	fixed	3-month median survival gain at $150,000 per patient cannot give $200,000/QALY (that needs ~0.75 QALY gained); removed the per-patient cost so the stated ICER stands
+domains/health-and-human-development/health-economics/health-technology-assessment.md	old:q:0:explanation	1	1	fixed	described NICE end-of-life criteria in the present tense; NICE replaced them with a severity modifier (QALY weights 1.2 or 1.7) in 2022; explanation now dates the 2009 criteria and adds the 2022 change
+domains/health-and-human-development/health-economics/health-workforce-economics.md	how	3	0	ok
+domains/health-and-human-development/health-economics/health-workforce-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/health-workforce-economics.md	old:q:1:explanation	2	2	fixed	"their doctoral programs (DNP)": most NPs enter practice with a master's; now "graduate programs (master's or DNP)". "Opposition ... is primarily a turf issue" stated a contested view as fact; now attributed to critics and noted as disputed
+domains/health-and-human-development/health-economics/health-workforce-economics.md	old:q:1:explanation	1	0	noted	"landmark 2011 RAND study" could not be verified; the 2018 Cochrane review is real. Not edited.
+domains/health-and-human-development/health-economics/healthcare-financing.md	how	3	0	ok
+domains/health-and-human-development/health-economics/healthcare-financing.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/healthcare-financing.md	old:ex	1	0	noted	Beveridge model "salaried physicians": UK GPs are mostly independent contractors (hospital doctors are salaried). Minor; not edited.
+domains/health-and-human-development/health-economics/healthcare-market-structure.md	how	2	0	ok
+domains/health-and-human-development/health-economics/healthcare-market-structure.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/healthcare-regulation-quality-incentives.md	how	3	0	ok
+domains/health-and-human-development/health-economics/healthcare-regulation-quality-incentives.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/hospital-economics.md	how	3	0	ok	10,000-8,000=+2,000; 10,000-(8,000+3,000)=-1,000
+domains/health-and-human-development/health-economics/hospital-economics.md	mis	6	1	fixed	bullet 2 called "more hospital competition lowers prices" a misconception, but current evidence finds more competition lowers negotiated private prices, and the bullet's own merger clause confirms it; rewritten as patients vs insurer competition (quality and amenities for patients, price in insurer negotiations)
+domains/health-and-human-development/health-economics/hospital-economics.md	old:q:1:explanation	1	1	fixed	"consistently ... increase prices by 20-40%" overstates; estimates vary widely (about 6% for nearby-hospital mergers in Cooper et al. 2019, 20%+ in several case studies); magnitude hedged, direction kept
+domains/health-and-human-development/health-economics/hospital-economics.md	old:ex	1	1	fixed	"by 20-40% on average": same overstatement; hedged
+domains/health-and-human-development/health-economics/long-term-care-economics.md	how	3	0	ok	(150,000-2,000)/100,000 = ~1.5 years
+domains/health-and-human-development/health-economics/long-term-care-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/long-term-care-economics.md	old:ex	1	1	fixed	"about 50% of 65-year-olds will need some form of LTC" understates common US estimates (about 70% any LTSS; about half need high-level care); now "half or more"
+domains/health-and-human-development/health-economics/managed-care-economics.md	how	2	0	ok
+domains/health-and-human-development/health-economics/managed-care-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/mental-health-economics.md	how	3	0	ok
+domains/health-and-human-development/health-economics/mental-health-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/mental-health-economics.md	old:core	1	1	fixed	"adverse selection is acute because individuals with mental health histories face coverage restrictions" describes insurer underwriting, not adverse selection; now: people expecting to use mental health care seek generous plans, giving insurers a reason to restrict those benefits
+domains/health-and-human-development/health-economics/moral-hazard-health-insurance.md	how	2	0	ok
+domains/health-and-human-development/health-economics/moral-hazard-health-insurance.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/out-of-pocket-spending.md	how	3	0	ok	600/5,000=12%; 600/50,000=1.2%
+domains/health-and-human-development/health-economics/out-of-pocket-spending.md	mis	6	0	ok
+domains/health-and-human-development/health-economics/out-of-pocket-spending.md	old:ex	1	1	fixed	extreme poverty line "$2.15/day" was replaced by $3.00/day (2021 PPP) in 2025; now labeled "at 2017 prices"
+domains/health-and-human-development/health-economics/pharmaceutical-economics.md	how	3	0	ok
+domains/health-and-human-development/health-economics/pharmaceutical-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/pharmaceutical-economics.md	old:q:1:explanation	1	1	fixed	keyed-true claim that markets become "highly competitive" after patent expiry overgeneralizes; added that drugs with only one or two generic makers see much smaller price drops
+domains/health-and-human-development/health-economics/physician-incentives.md	how	3	1	fixed	final claim that the table shows which method rewards selection and which rewards neither fails as set up: with panel size fixed, swapping complex for healthy patients leaves income unchanged and cuts workload under both capitation and salary; added a panel-growth case and restated the result
+domains/health-and-human-development/health-economics/physician-incentives.md	mis	6	0	ok
+domains/health-and-human-development/health-economics/physician-incentives.md	old:ex	1	1	fixed	supplier-induced-demand evidence called "compelling"; it is contested (e.g. Clemens and Gottlieb 2014 find physicians supply more care when fees rise); hedged
+domains/health-and-human-development/health-economics/physician-incentives.md	old:ex	1	0	noted	"Fee-for-service is the most common payment method globally" is unsourced; not edited.
+domains/health-and-human-development/health-economics/universal-health-coverage-economics.md	how	2	0	ok
+domains/health-and-human-development/health-economics/universal-health-coverage-economics.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/universal-health-coverage-economics.md	old:ex	3	3	fixed	Thailand UCS: "47 million previously uninsured" conflates total UCS membership (~47M, absorbing earlier schemes) with the ~30% previously uninsured; "$75 per capita" is not the launch capitation (~1,200 baht, under $30); "virtually eliminating" catastrophic spending overstates a sharp fall. Reworded and figure removed
+domains/health-and-human-development/health-economics/willingness-to-pay-health.md	how	2	0	ok
+domains/health-and-human-development/health-economics/willingness-to-pay-health.md	mis	8	0	ok
+domains/health-and-human-development/health-economics/willingness-to-pay-health.md	old:q:0:explanation	1	1	fixed	said a wealthier country's next-best use of funds "may already be quite effective (high opportunity cost)", which would imply a lower threshold and contradicts the keyed option; now: rich systems have already funded the most cost-effective care, so displaced marginal care yields little health per dollar

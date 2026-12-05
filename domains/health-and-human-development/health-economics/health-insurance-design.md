@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Health insurance design involves structuring the financial relationship between the insurer and the insured to balance risk protection (the reason insurance exists), moral hazard control (reducing overconsumption of low-value care), and administrative feasibility. Key design elements include deductibles (patient pays the first N dollars), copayments (fixed dollar amount per service), coinsurance (patient pays a percentage of cost), and out-of-pocket maximums (caps total patient exposure). High-deductible health plans (HDHPs) reduce premiums and moral hazard but increase financial risk and may deter necessary care. Value-based insurance design (VBID) sets cost-sharing based on clinical value rather than cost — reducing barriers to high-value care while maintaining barriers to low-value care. Every design parameter trades off competing goals; the optimal design depends on the population's health, income, and the clinical value distribution of available services.
 
+## How It's Best Learned
+Work one year of bills under two plans, each with 20% coinsurance after the deductible. With $8,000 of care, a $3,000-deductible plan costs the patient $3,000 + $1,000 = $4,000, and a $500-deductible plan costs $500 + $1,500 = $2,000. Repeat for a patient with $600 of care, then add each plan's premium to see which design suits which patient.
+
+## Common Misconceptions
+- A copay and coinsurance are the same thing. (A copay is a fixed dollar amount per service; coinsurance is a percentage of the cost, so it grows with the price of the service.)
+- Higher cost-sharing cuts out unnecessary care and leaves needed care alone. (Blunt cost-sharing reduces both low-value and high-value care, which is why VBID sets cost-sharing by clinical value.)
+- The deductible is the most a patient can pay in a year. (The out-of-pocket maximum caps annual spending; after the deductible, copays and coinsurance still apply until that cap is reached.)
+- The plan with the lowest premium is the cheapest. (Total cost to the enrollee is premium plus expected cost-sharing, so a low-premium high-deductible plan can cost more for someone with high, predictable bills.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Willingness to pay (WTP) in health economics refers to the maximum amount an individual or society would pay for a unit of health improvement (typically a QALY). At the individual level, WTP is elicited through stated preference methods (contingent valuation surveys, discrete choice experiments) to value specific health states or interventions. At the societal level, the WTP threshold is the cost-effectiveness benchmark that determines which interventions are funded — interventions with ICERs below the threshold are considered good value for money. The threshold is sometimes derived empirically (from observed past decisions, displaced spending analysis) or set normatively (reflecting what society should be willing to pay). The appropriate level of the WTP threshold is one of the most consequential and debated parameters in health economics — it determines the boundary between funded and unfunded healthcare.
 
+## How It's Best Learned
+Run a short discrete choice exercise with a few classmates: offer pairs of treatments that differ in cost, chance of cure and side effects, record the choices, and infer how much cost people accept per unit of benefit. Then switch to the societal view: list funded interventions by ICER and find where the budget runs out, which marks the threshold implied by opportunity cost.
+
+## Common Misconceptions
+- The threshold is the true value of a year of healthy life. (It is a decision rule for a budget; one view sets it at the cost per QALY of the care that would be displaced.)
+- A higher threshold means more health for the population. (If the threshold exceeds the cost-effectiveness of displaced care, funding new treatments at that level reduces total population health.)
+- What people say they would pay matches what they would actually pay. (Stated-preference answers show hypothetical bias, anchoring and weak sensitivity to the size of the benefit.)
+- Individual WTP and the societal threshold are the same number. (Individual WTP comes from surveys of personal valuations; the societal threshold reflects a budget and the opportunity cost of spending, and the two can differ widely.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +44,7 @@ Willingness to pay (WTP) in health economics refers to the maximum amount an ind
     - "The threshold should equal GDP per capita in all countries"
     - "Thresholds are arbitrary and should be abolished"
   answer: 1
-  explanation: "The threshold represents the opportunity cost — the health forgone by other patients when resources are allocated to the new intervention. In a wealthier country with a larger health budget, the next best use of funds may already be quite effective (high opportunity cost), while in a poorer country, there may be highly cost-effective interventions still unfunded. The threshold should ideally reflect the marginal cost-effectiveness of current spending — the health gained by the last intervention currently funded. This varies by country wealth and health system efficiency."
+  explanation: "The threshold represents the opportunity cost — the health forgone by other patients when resources are allocated to the new intervention. In a wealthier country with a larger health budget, the most cost-effective interventions are already funded, so the care displaced at the margin yields relatively little health per dollar; in a poorer country, highly cost-effective interventions may still be unfunded, so each dollar diverted carries a high health opportunity cost. The threshold should ideally reflect the marginal cost-effectiveness of current spending — the health gained by the last intervention currently funded. This varies by country wealth and health system efficiency."
 
 - question: "A contingent valuation survey asks people: 'What is the maximum you would pay per month for a treatment that reduces your risk of a heart attack by 50%?' The average response is $200/month. This estimate reliably reflects the true value people place on heart attack prevention."
   type: true-false

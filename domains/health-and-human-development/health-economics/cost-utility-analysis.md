@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Cost-utility analysis (CUA) is a specialized form of cost-effectiveness analysis that measures health outcomes in quality-adjusted life-years (QALYs), combining length of life and quality of life into a single metric. One QALY equals one year lived in perfect health; a year lived with a disability or chronic condition is weighted by a utility value between 0 (death) and 1 (perfect health). QALYs enable comparison across diseases and interventions — a cancer drug that extends life by 2 years at utility 0.6 produces 1.2 QALYs, comparable to a joint replacement that improves quality from 0.5 to 0.9 for 3 years (1.2 QALYs). DALYs (disability-adjusted life-years) invert the metric: they measure years of healthy life lost to disease. Both metrics operationalize the intuition that extending a miserable life is worth less than extending a good one, enabling resource allocation that accounts for quality, not just quantity.
 
+## How It's Best Learned
+Draw quality of life against time for two treatments and shade the area under each curve; the area is the QALYs. Use the Core Idea's pair: 2 years at 0.6 gives 1.2 QALYs, and raising utility from 0.5 to 0.9 for 3 years adds 1.2 QALYs. Then describe a health state on the five EQ-5D dimensions to see what a single utility weight summarizes.
+
+## Common Misconceptions
+- A QALY gained by a 20-year-old counts more than one gained by an 80-year-old. (Standard QALYs count each QALY equally whoever gains it; weighting by age or severity is a separate and debated choice.)
+- A utility of 0.5 means a person is half as happy. (It is a preference weight anchored at 0 for death and 1 for full health, and some states are valued below 0.)
+- QALYs and DALYs are the same number with opposite signs. (They are conceptual inverses, but they use different weights and reference points, so a DALY averted is close to a QALY gained without being identical.)
+- Standard QALY weights come from patients rating their own condition. (Many HTA bodies use general-public valuations, partly because patients who have adapted to a condition often rate it higher.)
+
 ## Questions
 
 ```yaml

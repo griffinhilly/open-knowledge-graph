@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Healthcare markets systematically violate the assumptions of perfect competition in ways that make standard market outcomes inefficient. Kenneth Arrow's seminal 1963 paper identified the fundamental sources of market failure: pervasive information asymmetry (patients cannot evaluate treatment quality), uncertainty (illness is unpredictable and catastrophic), barriers to entry (licensure, training requirements), externalities (vaccination benefits others, infectious disease harms others), and the absence of a complete set of markets (you cannot buy insurance against every possible health contingency). These failures justify the extensive government intervention and third-party payment systems observed in every developed country — not as distortions of an otherwise efficient market, but as responses to inherent structural problems.
 
+## How It's Best Learned
+Test each of Arrow's features against a market you know, such as buying a phone. For information, uncertainty, entry barriers, externalities and missing markets, write how phone buying works and how a decision about knee surgery differs. Then match each failure to the policy it justifies, such as licensure, insurance or vaccine subsidies.
+
+## Common Misconceptions
+- Healthcare is a market failure because it is expensive. (Market failure refers to conditions such as information asymmetry, uncertainty and externalities that keep a market from reaching efficient outcomes; a high price alone does not show failure.)
+- Online research closes the information gap between patients and doctors. (Patients often cannot judge the quality of care even after receiving it, which makes healthcare a credence good.)
+- Insurance solves the uncertainty problem with no side effects. (Insurance pools risk but creates moral hazard and adverse selection, which call for further policy responses.)
+- Government involvement in healthcare distorts an otherwise efficient market. (Arrow's analysis treats many interventions as responses to structural failures; whether a given rule improves outcomes is a separate empirical question.)
+
 ## Questions
 
 ```yaml

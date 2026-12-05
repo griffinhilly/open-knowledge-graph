@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Managed care organizations (MCOs) integrate the financing and delivery of healthcare to control costs while maintaining quality. Unlike traditional indemnity insurance (which pays any provider any amount), MCOs use provider networks (selective contracting with physicians and hospitals at negotiated rates), gatekeeping (requiring primary care referrals for specialist access), utilization review (prior authorization, concurrent review, retrospective audit of clinical decisions), and financial incentives (capitation, risk-sharing) to manage the volume and cost of care. HMOs (Health Maintenance Organizations) use the tightest controls (closed networks, mandatory gatekeeping, capitation). PPOs (Preferred Provider Organizations) offer broader networks and direct specialist access at higher cost-sharing. The managed care revolution of the 1990s slowed US healthcare cost growth but generated a political backlash driven by perceived restrictions on patient choice and physician autonomy.
 
+## How It's Best Learned
+Follow one patient's path to a knee MRI under an indemnity plan, a PPO and an HMO: who must approve it, which providers are covered, and what the patient pays. Put the answers in a table with rows for network, gatekeeping, utilization review and provider payment. Then add ACOs and narrow exchange networks to the same table to see which tools they reuse.
+
+## Common Misconceptions
+- Managed care means lower-quality care. (The evidence is mixed, and large comparisons found similar outcomes for most conditions; the 1990s backlash centered on limits to choice.)
+- HMOs and PPOs are the same thing under different names. (HMOs use closed networks, gatekeeping and often capitation; PPOs allow out-of-network care and direct specialist access at higher cost-sharing.)
+- Managed care ended with the 1990s backlash. (Its tools continue in ACOs, narrow networks, prior authorization and value-based contracts.)
+- Provider networks exist mainly to limit patient choice. (Selective contracting gives the plan bargaining power to win lower prices from providers in exchange for patient volume.)
+
 ## Questions
 
 ```yaml

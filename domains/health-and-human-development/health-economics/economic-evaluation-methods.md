@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Economic evaluation in health encompasses the set of analytical methods used to compare the costs and consequences of alternative health interventions. The three primary types — cost-effectiveness analysis (CEA), cost-utility analysis (CUA), and cost-benefit analysis (CBA) — share a common analytical framework but differ in how outcomes are measured. All economic evaluations require defining the perspective (whose costs and benefits count?), the comparator (what is the alternative?), the time horizon (how far into the future?), and the discount rate (how are future costs and benefits valued relative to present ones?). Decision-analytic models — decision trees for short-term outcomes and Markov models for chronic diseases — project costs and outcomes beyond the trial period using the best available evidence. Sensitivity analysis tests whether conclusions are robust to uncertainty in key parameters.
 
+## How It's Best Learned
+Build a three-state Markov model (well, sick, dead) in a spreadsheet with annual cycles for two strategies. Start 1,000 people as well, apply transition probabilities, attach a cost and a utility to each state, discount at 3%, and sum to get an ICER. Then vary one input at a time, and next draw all inputs at random, to see one-way and probabilistic sensitivity analysis.
+
+## Common Misconceptions
+- CEA, CUA and CBA are separate techniques with unrelated rules. (They share one framework of perspective, comparator, time horizon and discounting, and differ mainly in how outcomes are measured.)
+- Comparing a new drug with placebo is good enough. (The comparator should be current practice; a placebo comparison can make a drug look far better than its real added value.)
+- A trial's results cover the time horizon that matters. (Trials last months or a few years; decision models extend costs and outcomes beyond the trial, which matters most for chronic diseases.)
+- A single base-case ICER settles the question. (Sensitivity analysis shows whether the conclusion holds when uncertain inputs change, and PSA states the probability that the intervention is cost-effective.)
+
 ## Questions
 
 ```yaml

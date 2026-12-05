@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Health workforce economics examines how labor markets for physicians, nurses, and other health professionals function — and why they persistently deviate from competitive market predictions. The supply of physicians is artificially constrained by lengthy training requirements (4 years medical school plus 3-7 years residency), limited medical school and residency slots (partly funded by Medicare GME payments in the US), and licensing barriers. Demand for health workers is derived demand — it depends on the population's demand for healthcare, which is itself shaped by insurance coverage, demographics, disease burden, and technology. Key policy questions include whether physician shortages are real or reflect maldistribution (too many specialists, too few primary care doctors; too many in cities, too few in rural areas), how scope-of-practice regulations for nurse practitioners and physician assistants affect access and cost, and whether training subsidies produce an adequate return on public investment.
 
+## How It's Best Learned
+Draw the physician pipeline as a funnel (applicants, medical school seats, residency slots, practice) with the number passing each stage, and find the narrowest point. Use it to predict what happens when medical schools expand while funded residency slots stay capped. Then compare specialist and primary care incomes and ask how training debt shapes specialty choice.
+
+## Common Misconceptions
+- A physician shortage means the country needs more doctors in total. (Much of the problem can be distribution across specialties and regions, and adding doctors without changing incentives can leave rural and primary care gaps.)
+- Physician supply responds quickly to demand. (In the US, training takes 11 to 15 years after high school, so supply adjusts slowly.)
+- Higher pay by itself will draw doctors to rural areas. (Location choices also depend on a spouse's career, schools, peer networks and where the doctor trained, which pay does not fully offset.)
+- Licensing rules exist purely to protect quality. (Licensing screens for competence, but strict rules also limit entry and can raise incomes; economists debate how much each effect matters.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Health workforce economics examines how labor markets for physicians, nurses, an
 - question: "Expanding scope-of-practice laws to allow nurse practitioners (NPs) to practice independently (without physician supervision) would necessarily reduce the quality of primary care."
   type: true-false
   answer: false
-  explanation: "Multiple systematic reviews and large observational studies (including a landmark 2011 RAND study and a 2018 Cochrane review) have found that NP-provided primary care produces comparable patient outcomes, satisfaction, and in some studies superior preventive care and chronic disease management compared to physician-provided care, for the conditions within their training scope. NPs have different, not inferior, training — their doctoral programs (DNP) emphasize clinical protocols and patient-centered care. The evidence supports that for primary care, NPs are safe independent providers. The economic case for independent NP practice rests on their lower training costs, lower compensation, and greater willingness to practice in underserved areas. Opposition from physician organizations is primarily a scope-of-practice turf issue, not an evidence-based quality concern."
+  explanation: "Multiple systematic reviews and large observational studies (including a landmark 2011 RAND study and a 2018 Cochrane review) have found that NP-provided primary care produces comparable patient outcomes, satisfaction, and in some studies superior preventive care and chronic disease management compared to physician-provided care, for the conditions within their training scope. NPs have different, not inferior, training — their graduate programs (master's or DNP) emphasize clinical protocols and patient-centered care. The evidence supports that for primary care, NPs are safe independent providers. The economic case for independent NP practice rests on their lower training costs, lower compensation, and greater willingness to practice in underserved areas. Critics argue that opposition from physician organizations is mainly a scope-of-practice turf issue rather than an evidence-based quality concern, a view physician groups dispute."
 
 - question: "Explain the geographic maldistribution problem in physician supply and why market forces alone have not solved it."
   type: short-answer

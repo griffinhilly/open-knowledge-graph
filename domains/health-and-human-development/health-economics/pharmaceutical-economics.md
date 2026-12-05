@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Pharmaceutical markets have a distinctive economic structure: extremely high fixed costs of R&D ($1-2 billion average per approved drug) combined with near-zero marginal costs of production once the drug is developed. Patents grant temporary monopoly pricing power (typically 20 years from filing) to allow innovators to recoup R&D investment, creating a fundamental tension between dynamic efficiency (incentivizing future innovation through high prices) and static efficiency (maximizing access through low prices). Generic entry after patent expiry typically reduces prices by 80-90%. The economics of pharmaceuticals involves unique features including price discrimination across countries (reference pricing), formulary management (tiered drug lists), direct-to-consumer advertising, and the disconnect between the prescriber (physician) and the payer (insurer/patient).
 
+## How It's Best Learned
+Build a payoff sheet for one drug: $1.5 billion to develop, pennies per pill to make, a monopoly price during exclusivity, and an 80% price drop after generic entry. Find the sales volume needed to recover the investment before exclusivity ends. Then add a second, poorer market at a lower price and check whether selling there still adds profit.
+
+## Common Misconceptions
+- A price far above manufacturing cost proves price gouging. (Prices above marginal cost recover large fixed R&D costs, including failed candidates; whether a given price is excessive depends on more than production cost.)
+- A drug patent lasts 20 years from the day the drug reaches the market. (The 20-year term runs from filing, which comes years before approval, so effective exclusivity after approval is shorter.)
+- Patients choose drugs the way they choose other products. (The physician prescribes, the insurer pays and the patient takes the drug, so ordinary price competition is weak.)
+- Charging different prices in different countries can only harm patients. (Differential pricing can widen access in poorer countries while still recovering fixed costs; its welfare effect depends on the alternative.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +51,7 @@ Pharmaceutical markets have a distinctive economic structure: extremely high fix
 - question: "After a brand-name drug's patent expires, generic entry typically reduces the price by 80-90% within a few years. This demonstrates that pharmaceutical markets become highly competitive once patent protection ends."
   type: true-false
   answer: true
-  explanation: "Generic drugs contain the same active ingredient, dosage, and bioavailability as the original. Once the patent barrier is removed, multiple manufacturers can produce the drug at near-marginal cost, and price competition drives prices down dramatically. The US generic market has dozens of competitors for popular drugs, with prices sometimes falling to pennies per dose. This confirms that the high brand-name price reflects monopoly rents from patent protection, not inherent production costs. However, some strategies (pay-for-delay settlements, patent evergreening, complex formulations) can delay generic entry beyond the original patent term."
+  explanation: "Generic drugs contain the same active ingredient, dosage, and bioavailability as the original. Once the patent barrier is removed, multiple manufacturers can produce the drug at near-marginal cost, and price competition drives prices down dramatically. The US generic market has dozens of competitors for popular drugs, with prices sometimes falling to pennies per dose. Competition is weaker for drugs with only one or two generic makers, where price drops are much smaller. This confirms that the high brand-name price reflects monopoly rents from patent protection, not inherent production costs. However, some strategies (pay-for-delay settlements, patent evergreening, complex formulations) can delay generic entry beyond the original patent term."
 
 - question: "Explain why pharmaceutical companies charge different prices for the same drug in different countries, and whether this price discrimination improves or reduces global welfare."
   type: short-answer

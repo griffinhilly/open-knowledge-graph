@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Equity in healthcare encompasses two distinct principles: horizontal equity (equal treatment for equal need — people with the same health condition should receive the same care regardless of income, race, or geography) and vertical equity (appropriately unequal treatment for unequal need — sicker people should receive more care). Health inequity is the systematic, avoidable, and unjust difference in health outcomes or healthcare access between population groups. Health economics measures equity through concentration indices (plotting the cumulative share of health or healthcare against the cumulative share of the population ranked by income), benefit incidence analysis (who actually receives publicly funded healthcare?), and decomposition of health inequalities into contributing factors. The distinction between inequality (any observable difference) and inequity (differences that are unfair and avoidable) is normative — it requires a value judgment about what differences are unjust.
 
+## How It's Best Learned
+Plot a concentration curve from a small table: rank the population into income quintiles, list each quintile's share of doctor visits, and plot cumulative visits against cumulative population. A curve above the diagonal shows use concentrated among the poor. Then add a column for each quintile's share of need and ask whether use tracks need, which is the horizontal equity test.
+
+## Common Misconceptions
+- Equity means giving everyone the same amount of care. (Horizontal equity asks for equal treatment for equal need, and vertical equity calls for more care for people with greater need.)
+- Every health difference between groups is an inequity. (Inequality describes any measured difference; calling it an inequity adds a judgment that it is avoidable and unfair.)
+- A negative concentration index for use proves the poor are well served. (If the poor have greater need, pro-poor use can still fall short of need; need-adjusted indices answer that question.)
+- Equity and efficiency point in the same direction. (Maximizing total health can favor groups that are cheaper to treat, so serving disadvantaged groups can cost some efficiency.)
+
 ## Questions
 
 ```yaml

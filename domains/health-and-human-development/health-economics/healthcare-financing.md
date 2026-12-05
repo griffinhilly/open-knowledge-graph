@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Healthcare financing addresses three questions: how money is raised (taxation, social insurance contributions, private premiums, out-of-pocket payments), how it is pooled (risk pooling across populations to protect individuals from catastrophic costs), and how providers are paid (fee-for-service, capitation, salary, DRG-based payments). Major financing models include the Beveridge model (tax-funded, government-provided, e.g., UK's NHS), the Bismarck model (employer-employee social insurance with regulated private providers, e.g., Germany, France), the National Health Insurance model (tax-funded but private providers, e.g., Canada), and the market-based model (employer-sponsored private insurance with safety-net programs, e.g., US). Each model reflects different tradeoffs between equity, efficiency, choice, and cost control, and no country uses a pure model — all are hybrids with elements of multiple systems.
 
+## How It's Best Learned
+Fill a grid with one row each for the UK, Germany, Canada and the US and three columns for the financing functions: how revenue is raised, how risk is pooled, and how providers are paid. Then mark hybrid features, such as UK private insurance and US Medicare. Finish by comparing what share of income a high earner pays under a capped payroll contribution versus a progressive income tax.
+
+## Common Misconceptions
+- Single-payer means the government runs the hospitals. (In the National Health Insurance model, such as Canada's, a public payer funds care that private providers deliver; government-owned delivery is the Beveridge model.)
+- Each country follows one pure model. (Systems are hybrids: the UK has private insurance alongside the NHS, and the US runs Medicare alongside private coverage.)
+- Payroll-based social insurance is more progressive than tax funding. (Payroll contributions are typically proportional up to a ceiling, so high earners pay a smaller share of income above the cap, while progressive income taxes take a larger share from them.)
+- High US spending comes mainly from Americans using more care. (International comparisons point mainly to higher prices for the same services.)
+
 ## Questions
 
 ```yaml

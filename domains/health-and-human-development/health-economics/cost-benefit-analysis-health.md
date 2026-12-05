@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Cost-benefit analysis (CBA) in health converts both costs and health outcomes into monetary terms, enabling a direct comparison: if the monetized benefits exceed the costs, the intervention increases social welfare. Unlike CEA (which produces a ratio requiring a threshold for interpretation), CBA produces a net benefit in dollars — a positive net benefit means the intervention is worth doing. The key challenge is assigning a monetary value to health outcomes, particularly life itself. The Value of a Statistical Life (VSL) — derived from observed tradeoffs people make between money and mortality risk (wage-risk studies, consumer behavior) — is the standard approach, with current US estimates around $10-12 million. CBA is the standard framework in environmental and transportation policy but is controversial in health because of discomfort with explicitly pricing life and because the VSL varies with income, raising equity concerns.
 
+## How It's Best Learned
+Run one regulation through CBA at two VSLs. Preventing 100 deaths at a cost of $500 million gives a net benefit of $500 million with a $10 million VSL, and a net loss of $100 million with a $4 million VSL. Then derive a VSL yourself: 10,000 people each paying $1,000 for a 1-in-10,000 cut in annual risk imply $10 million per statistical life.
+
+## Common Misconceptions
+- The VSL is the price of a particular person's life. (It sums what many people would pay for small cuts in risk, so it values one expected death avoided across a large group.)
+- A positive net benefit means everyone is better off. (Net benefit adds gains and losses across people, so some can lose while the total is positive.)
+- Cost-effectiveness analysis avoids putting a money value on health. (A CEA threshold such as $50,000 per QALY is an implicit money value; CBA states the value openly.)
+- CBA and CEA give the same answer in different units. (CBA can say whether a program is worth doing at all; CEA ranks programs by cost per unit of health and needs a threshold for a yes-or-no verdict.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +48,7 @@ Cost-benefit analysis (CBA) in health converts both costs and health outcomes in
   answer: 1
   explanation: "Monetized benefit = 100 statistical lives × $10 million = $1 billion. Cost = $500 million. Net benefit = $1 billion - $500 million = $500 million. The regulation passes the CBA test. The VSL does not mean each life is 'worth' $10 million — it reflects the aggregate willingness of the affected population to pay for small reductions in mortality risk. The $10 million figure comes from observing that people accept approximately $1,000 in additional annual income for a 1/10,000 increase in annual mortality risk (1,000 × 10,000 = $10M)."
 
-- question: "CBA's reliance on the VSL means that health interventions benefiting wealthier populations will always show larger net benefits, because higher-income individuals have higher VSL (they are willing to pay more for risk reduction)."
+- question: "If CBA uses income-differentiated VSLs, health interventions benefiting wealthier populations will show larger net benefits, all else equal, because higher-income individuals have higher VSL (they are willing to pay more for risk reduction)."
   type: true-false
   answer: true
   explanation: "This is the most serious equity critique of CBA in health. VSL is derived from willingness-to-pay, which is constrained by ability-to-pay. A wealthy person's VSL may be $15 million while a low-income person's is $5 million — not because the rich person's life is more valuable, but because they have more resources to trade for safety. Using income-differentiated VSLs would systematically favor interventions for the wealthy. Most regulatory agencies use a single VSL for all populations to avoid this inequity, but this is an ethical choice, not an economic one."

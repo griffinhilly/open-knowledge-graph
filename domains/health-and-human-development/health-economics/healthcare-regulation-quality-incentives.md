@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Healthcare markets are among the most heavily regulated in any economy, reflecting pervasive market failures: asymmetric information (patients cannot evaluate clinical quality), externalities (infectious disease, antibiotic resistance), moral hazard (insurance reduces cost sensitivity), and the life-or-death stakes that make caveat emptor unacceptable. Regulation takes multiple forms — licensure (controlling who can practice), facility standards (what conditions providers must meet), payment regulation (how much insurers pay), and quality measurement (publicly reporting performance metrics). A central challenge in health economics is designing incentive systems that reward quality rather than volume. Fee-for-service payment encourages overtreatment; capitation encourages undertreatment; pay-for-performance attempts to reward measurable quality but risks teaching to the test, gaming metrics, and neglecting unmeasured dimensions of care. The shift from volume-based to value-based payment is the dominant regulatory transformation in contemporary healthcare.
 
+## How It's Best Learned
+Design a pay-for-performance contract for diabetes care and then try to game it. Reward one metric, the share of patients with HbA1c below 7%, and list ways a practice could raise the score without better care: avoiding sicker patients, intensifying treatment for those near the cutoff, or neglecting unmeasured tasks. Then revise the contract and compare its incentives with fee-for-service and capitation.
+
+## Common Misconceptions
+- Regulation reliably improves quality. (Some rules, such as certificate-of-need laws, can protect incumbents from competition; regulation can fail just as markets can.)
+- A better score on a reported measure means care got better. (When a measure becomes a target, providers can raise it while unmeasured parts of care stay the same or decline.)
+- Public reporting works mainly because patients switch to better hospitals. (Evidence suggests most patients do not use the reports, and much of the effect comes from providers responding to their public reputation.)
+- Value-based payment removes perverse incentives. (Each model shifts incentives: capitation and bundled payments reward doing less within the payment, and outcome measures can be gamed.)
+
 ## Questions
 
 ```yaml

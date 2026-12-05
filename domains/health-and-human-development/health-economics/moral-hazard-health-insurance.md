@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Moral hazard in health insurance occurs when insurance coverage increases healthcare utilization because patients pay less than the full cost of care at the point of service. When the out-of-pocket price falls from the market price to a copayment or zero, patients consume care whose value to them is below its cost to produce — care that they would not have purchased at full price. The RAND Health Insurance Experiment (1974-1982), the most important experiment in health economics, demonstrated that cost-sharing significantly reduces utilization: patients assigned to free care used 25-30% more services than those with substantial cost-sharing. Critically, much of the additional utilization under free care was of low clinical value, though some was clinically important. The welfare implications are ambiguous: moral hazard generates deadweight loss (inefficient overconsumption), but cost-sharing may also deter valuable care, particularly among low-income and chronically ill populations.
 
+## How It's Best Learned
+Draw a demand curve for specialist visits with the full cost at $500 and a $20 copay. Visits added as the price falls from $500 to $20 form a triangle between the $500 cost line and the demand curve; its area is the deadweight loss. Then bring in the RAND finding that cost-sharing cut useful care too, and ask what the triangle misses.
+
+## Common Misconceptions
+- Moral hazard means insured people behave recklessly. (In health insurance it mostly refers to using more care because the price at the point of service is lower; reduced precaution, ex-ante moral hazard, is usually considered smaller.)
+- Extra care used by insured people is waste. (In the RAND experiment, free care improved some health measures for the poorest and sickest participants, so some induced care has real value.)
+- Patients facing cost-sharing cut mainly unnecessary care. (In RAND, cost-sharing reduced effective and less effective care at similar rates.)
+- Moral hazard is a form of dishonesty. (It is a predictable response to a lower price and involves no deception.)
+
 ## Questions
 
 ```yaml

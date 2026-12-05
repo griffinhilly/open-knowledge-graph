@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Health system performance measurement evaluates how well a health system achieves its goals: improving population health, ensuring financial protection, responding to patient expectations, and distributing these outcomes equitably. The WHO framework (2000) organized these into three intrinsic goals (health, responsiveness, fair financing) and assessed 191 countries, sparking both influential policy debates and methodological criticism. Performance measurement faces fundamental challenges: attribution (is health determined by the health system or by socioeconomic conditions?), measurement (what data exist, and are they comparable across countries?), and weighting (how much does access matter relative to quality, or equity relative to efficiency?). Despite these challenges, performance measurement is essential because it makes explicit the tradeoffs that every system navigates — between cost and access, equity and efficiency, and quality and sustainability.
 
+## How It's Best Learned
+Build a small dashboard for three countries with one indicator per WHO goal: life expectancy for health, a patient-reported measure such as waiting time for responsiveness, and the rate of catastrophic spending for fair financing. Then collapse it into one score with two different sets of weights and watch the ranking change. This shows why composite rankings drew criticism.
+
+## Common Misconceptions
+- Life expectancy shows how good a country's health system is. (Population health also reflects income, behavior, environment and social conditions, so attributing outcomes to the health system takes careful adjustment.)
+- A single ranking can summarize system performance fairly. (Composite scores depend on chosen weights and uncertain estimates, and small rank differences may fall within the margin of error.)
+- Good average outcomes mean good performance. (The WHO framework counts distribution as well as level, so a system with high averages and wide gaps performs poorly on equity.)
+- Spending more guarantees better health outcomes. (High spending can coexist with weak population health; how the money is spent and factors outside the health system both matter.)
+
 ## Questions
 
 ```yaml

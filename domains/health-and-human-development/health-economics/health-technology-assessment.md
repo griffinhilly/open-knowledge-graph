@@ -26,10 +26,19 @@ status: validated
 ## Core Idea
 Health technology assessment (HTA) is the systematic evaluation of a health technology's (drug, device, procedure, or program) clinical effectiveness, cost-effectiveness, and broader impact to inform coverage, reimbursement, and pricing decisions. HTA bodies like the UK's NICE, Australia's PBAC, and Canada's CADTH review manufacturer-submitted evidence and independent analyses to determine whether a technology provides sufficient value for money to warrant public funding. The HTA process integrates clinical evidence (does it work?), economic evaluation (is the ICER acceptable?), budget impact analysis (can we afford it?), and broader considerations (equity, innovation incentives, patient preferences). HTA institutionalizes the economic principle that healthcare resources are scarce and allocation decisions should be informed by systematic evidence assessment rather than political lobbying or marketing.
 
+## How It's Best Learned
+Walk one drug through the four HTA components on a single worksheet: clinical benefit and its certainty, ICER against a threshold, budget impact, and broader considerations. Choose numbers that split the verdicts, such as an ICER of $30,000 per QALY for a drug costing $10,000 per patient with 1 million eligible patients. It looks cost-effective, but treating everyone eligible costs $10 billion.
+
+## Common Misconceptions
+- Regulatory approval means a drug will be paid for. (FDA or EMA approval certifies safety and efficacy; HTA judges whether public funds should cover it at its price.)
+- Cost-effective means affordable. (A low ICER can still come with a budget impact the system cannot absorb when many patients are eligible.)
+- An ICER above the threshold means automatic rejection. (NICE treats its threshold range as a guide; it can accept higher ICERs under explicit criteria, and a confidential price discount can bring the ICER down.)
+- HTA looks at cost per QALY and nothing else. (It also weighs the quality of the clinical evidence, budget impact, equity and effects on innovation.)
+
 ## Questions
 
 ```yaml
-- question: "A pharmaceutical company submits evidence to NICE showing that its new cancer drug extends median survival by 3 months at a cost of $150,000 per patient. The ICER is $200,000/QALY, well above NICE's standard threshold of £20,000-30,000/QALY. Under what circumstances might NICE still recommend the drug?"
+- question: "A pharmaceutical company submits evidence to NICE showing that its new cancer drug extends median survival by 3 months. The ICER is $200,000/QALY, well above NICE's standard threshold of £20,000-30,000/QALY. Under what circumstances might NICE still recommend the drug?"
   type: multiple-choice
   options:
     - "Never — if the ICER exceeds the threshold, the drug is rejected"
@@ -37,7 +46,7 @@ Health technology assessment (HTA) is the systematic evaluation of a health tech
     - "Only if the manufacturer lobbies Parliament successfully"
     - "If patient advocacy groups generate sufficient media pressure"
   answer: 1
-  explanation: "NICE uses modified criteria for end-of-life treatments: if the condition is terminal (life expectancy < 24 months), the treatment extends life by ≥ 3 months, and the patient population is small, NICE may weight QALYs gained by up to 1.7×, effectively allowing ICERs up to about £50,000/QALY. Additionally, confidential patient access schemes (managed access, outcome-based contracts) can reduce the effective price. The process is flexible within principled boundaries — it does not mechanically reject everything above threshold, but any exception must be justified through explicit criteria."
+  explanation: "NICE's 2009 end-of-life criteria applied when the condition is terminal (life expectancy < 24 months), the treatment extends life by ≥ 3 months, and the patient population is small; NICE could then weight QALYs gained by up to 1.7×, effectively allowing ICERs up to about £50,000/QALY. In 2022 NICE replaced the end-of-life criteria with a severity modifier that weights QALYs by up to 1.7× for the most severe conditions. Additionally, confidential patient access schemes (managed access, outcome-based contracts) can reduce the effective price. The process is flexible within principled boundaries — it does not mechanically reject everything above threshold, but any exception must be justified through explicit criteria."
 
 - question: "HTA bodies evaluate the same drug and reach different conclusions in different countries (e.g., approved in the UK but rejected in Canada). This inconsistency proves that HTA is arbitrary."
   type: true-false

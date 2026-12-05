@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Behavioral health economics applies insights from psychology and behavioral economics to understand why people systematically deviate from the health-maximizing choices that standard economic models predict. The Grossman model assumes individuals rationally invest in health capital by weighing present costs against future benefits. In practice, people exhibit present bias (overweighting immediate gratification relative to future health), status quo bias (failing to switch to better insurance plans or healthier behaviors), optimism bias (underestimating their personal disease risk), and limited attention (ignoring preventive care until symptoms appear). These biases create a role for "choice architecture" — structuring the decision environment to make healthy choices easier without restricting options. Default enrollment in retirement savings plans, automatic scheduling of preventive screenings, front-of-package nutrition labels, and tobacco taxation all reflect behavioral insights applied to health policy.
 
+## How It's Best Learned
+Work a beta-delta example with δ = 0.9 and β = 0.5, where β is an extra discount applied to every future period. Exercise costs 10 now and pays 15 next period. In the moment the person skips (0.5 × 0.9 × 15 = 6.75, below 10), yet planning one period ahead they choose to exercise (6.08 against 4.5). Then match each bias in the Core Idea to a tool aimed at it: defaults, commitment devices, reminders.
+
+## Common Misconceptions
+- Present bias means people do not understand the health risks. (A present-biased person can know the risks well and still give too much weight to immediate costs and rewards at the moment of choice.)
+- A nudge takes options away. (Choice architecture changes how options are presented or which one is the default; people can still choose otherwise.)
+- Behavioral economics throws out the Grossman model. (It adds systematic biases to the Grossman investment logic, and the two are used together, as in explaining the education-health gradient.)
+- Whatever people choose shows what is best for them. (With time-inconsistent preferences, a choice made in the moment can conflict with the person's own earlier plan, so observed choices are a weaker guide to welfare.)
+
 ## Questions
 
 ```yaml
@@ -40,7 +49,7 @@ Behavioral health economics applies insights from psychology and behavioral econ
   answer: 1
   explanation: "Present bias (also called hyperbolic discounting) is the dominant behavioral explanation for persistent unhealthy behaviors. A smoker may genuinely believe that smoking will shorten their life by 10 years and still be unable to quit because the craving is immediate and certain while the health damage is years away and probabilistic. This is not ignorance or irrationality in the loose sense — it is a systematic, predictable deviation from the exponential discounting assumed in standard economic models. The person's 'planning self' wants to quit; their 'experiencing self' reaches for the cigarette. This dual-self conflict is why commitment devices (paying a penalty for relapse, removing cigarettes from the house) can be effective — they give the planning self tools to constrain the experiencing self."
 
-- question: "Organ donation rates in countries with opt-out (presumed consent) defaults are dramatically higher than in countries with opt-in defaults, even when the effort to change one's status is minimal in both systems."
+- question: "Organ donation consent rates in countries with opt-out (presumed consent) defaults are dramatically higher than in countries with opt-in defaults, even when the effort to change one's status is minimal in both systems."
   type: true-false
   answer: true
   explanation: "Johnson and Goldstein's (2003) landmark study showed that organ donation consent rates in European countries with opt-out defaults (Austria, Belgium, France, Hungary) ranged from 85-100%, while opt-in countries (Denmark, UK, Germany, Netherlands) ranged from 4-28%. The effort to change one's status was minimal in both types — check a box on a form. The enormous gap reflects default effects: people tend to stick with whatever option is pre-selected, due to a combination of inertia (effort required to act), implicit recommendation (the default is perceived as the socially endorsed option), and loss aversion (switching from the default feels like giving something up). This is arguably the most powerful finding in behavioral economics and has been widely applied in health policy — default enrollment in health insurance plans, automatic appointment scheduling for preventive care, and default inclusion of healthy options in cafeteria layouts all exploit the same mechanism."

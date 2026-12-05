@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Adverse selection in health insurance occurs when individuals have private information about their health risk that insurers cannot fully observe. Sicker people, knowing their expected costs are high, are more willing to purchase comprehensive coverage, while healthier people, knowing their expected costs are low, may forgo coverage or choose minimal plans. This self-sorting raises the average cost of the insured pool above the population average, forcing premiums up. Higher premiums drive out the next-healthiest group, further raising average costs — a feedback loop called the "death spiral" that can cause the insurance market to collapse. Adverse selection is the primary theoretical justification for the individual mandate, community rating (banning price discrimination based on health status), and risk adjustment mechanisms that underpin universal health coverage systems.
 
+## How It's Best Learned
+Build a five-person risk pool by hand with expected annual costs of $500, $1,000, $2,000, $4,000 and $12,500. Set the premium at the pool average ($4,000), drop anyone whose expected cost is below it, and recompute (ignore risk aversion for now). The premium climbs to $8,250 and then $12,500 as the pool shrinks to one person. Rerun it with a mandate to see the spiral stop.
+
+## Common Misconceptions
+- Adverse selection and moral hazard are two names for the same problem. (Adverse selection concerns who buys coverage, driven by hidden risk before the contract; moral hazard concerns how use of care changes after a person is insured.)
+- The death spiral happens because insurers raise prices out of greed. (Premiums rise because the remaining pool is sicker and costs more per person; an insurer aiming only to break even would still have to raise them.)
+- Community rating by itself solves adverse selection. (Banning risk-based premiums keeps coverage affordable for the sick but makes waiting until illness more attractive for the healthy, so it is usually paired with a mandate or subsidies and with risk adjustment.)
+- Adverse selection requires people to hide or lie about their health. (Honest buyers acting on what they know about their own risk produce it whenever the premium does not reflect that risk.)
+
 ## Questions
 
 ```yaml

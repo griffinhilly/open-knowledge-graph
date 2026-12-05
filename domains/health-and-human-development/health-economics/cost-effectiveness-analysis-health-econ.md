@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Cost-effectiveness analysis (CEA) compares the costs and health outcomes of alternative interventions by computing the incremental cost-effectiveness ratio (ICER): the additional cost per additional unit of health outcome (e.g., life-year gained, infection prevented, blood pressure point reduced). ICER = (Cost_new - Cost_comparator) / (Effect_new - Effect_comparator). An intervention is cost-effective if its ICER falls below a decision threshold representing the maximum amount society is willing to pay for one unit of health outcome. CEA informs resource allocation by identifying which interventions produce the most health per dollar spent, enabling comparison across different diseases and treatment areas. It explicitly does not tell you what to do — it provides information about tradeoffs that decision-makers must weigh alongside equity, political feasibility, and other values.
 
+## How It's Best Learned
+Plot options on the cost-effectiveness plane, with incremental effect on the x-axis and incremental cost on the y-axis, and draw the threshold as a line through the origin. Compute one ICER by hand: $100,000 more for 2 extra life-years is $50,000 per life-year, below a $100,000 threshold. Then place a dominant and a dominated option to see which quadrants need no ratio.
+
+## Common Misconceptions
+- A cost-effective intervention is a cheap one. (It can cost more than the alternative; it is judged by the extra cost per extra unit of health against a threshold.)
+- Comparing each option's average cost per outcome is the right test. (Decisions turn on the incremental ratio between alternatives, because averages hide what the extra spending buys.)
+- A negative ICER means the new option is good. (A negative ratio arises both when the new option dominates, being cheaper and better, and when it is dominated, being costlier and worse, so the quadrant must be checked.)
+- CEA tells decision-makers what to fund. (It reports tradeoffs; decision-makers still weigh equity, budget and feasibility alongside it.)
+
 ## Questions
 
 ```yaml
