@@ -23,7 +23,15 @@ status: validated
 # Artificial Potential Field Methods
 
 ## Core Idea
-Potential field methods treat motion planning as a navigation problem in a artificial force field where the goal exerts attractive force and obstacles exert repulsive forces. The robot moves downhill in the potential function, computed as U(q) = U_attractive(q) + U_repulsive(q). The attractive field grows with distance from the goal (quadratic or conic); the repulsive field decreases with distance from obstacles (inverse squared or exponential decay). The gradient -∇U points downhill toward the goal and away from obstacles. A simple control law moves the robot in the direction of steepest descent. This approach is computationally efficient and naturally handles real-time reactive navigation. However, potential fields suffer from local minima: the robot can become trapped in a valley of the potential function, unable to escape to reach the goal despite a feasible path existing. This is a fundamental trade-off: computational simplicity versus the risk of suboptimal solutions or failures.
+Potential field methods treat motion planning as a navigation problem in an artificial force field where the goal exerts attractive force and obstacles exert repulsive forces. The robot moves downhill in the potential function, computed as U(q) = U_attractive(q) + U_repulsive(q). The attractive field grows with distance from the goal (quadratic or conic); the repulsive field decreases with distance from obstacles (inverse squared or exponential decay). The gradient -∇U points downhill toward the goal and away from obstacles. A simple control law moves the robot in the direction of steepest descent. This approach is computationally efficient and naturally handles real-time reactive navigation. However, potential fields suffer from local minima: the robot can become trapped in a valley of the potential function, unable to escape to reach the goal despite a feasible path existing. This is a fundamental trade-off: computational simplicity versus the risk of suboptimal solutions or failures.
+
+## How It's Best Learned
+Compute the field by hand, then plot it. With U_att = ½‖q − q_goal‖², the attractive part of −∇U is q_goal − q, an arrow pointing at the goal whose length is the distance to it. Add a repulsive term, draw −∇U as arrows on a grid, and trace a few starting points downhill. Put a U-shaped obstacle between start and goal to watch a local minimum form inside the U.
+
+## Common Misconceptions
+- The robot can get stuck only when it runs into an obstacle. (It stops wherever the total gradient is zero, which can be in open space, for example inside a U-shaped obstacle where attraction and repulsion cancel.)
+- Making the repulsive field stronger removes local minima. (Rescaling the repulsion moves minima around but does not remove their cause, which is that attraction and repulsion can cancel away from the goal; stronger repulsion can even block narrow gaps that lead to the goal.)
+- A potential field plans the whole route in advance. (The basic method looks only at the gradient at the current position, so it is a local, reactive controller; that is why it is usually paired with a global planner.)
 
 ## Questions
 
@@ -36,7 +44,7 @@ Potential field methods treat motion planning as a navigation problem in a artif
     - "The exact direction requires computing -∇U, balancing both attractive and repulsive gradients; it depends on the relative magnitudes of the gradients at this location"
     - "The robot cannot move because the attractive and repulsive forces are in conflict"
   answer: 2
-  explanation: "This reflects the fundamental design trade-off in robotics: simple, fast local methods (potential fields) versus slower, complete global methods (RRT, PRM, grid-based A*). Modern systems typically layer them — global planner provides waypoints, local potential field controller reactively guides between waypoints while avoiding immediate obstacles. This hybrid approach gets computational speed of potential fields with the completeness of global planning."
+  explanation: "The robot moves along -∇U, the vector sum of the two terms at this point. The attractive term is q_goal - q = [1, 1], about 1.4 long and pointing at the goal; the repulsive term has magnitude 1/d^3 = 8 at d = 0.5 m and points away from the obstacle, whose direction the problem does not give. So repulsion is far from negligible, the robot is not frozen unless the two terms cancel exactly, and the direction has to be computed from the sum. The away-then-toward option describes a two-stage path, but the gradient gives one direction at each instant."
 ```
 
 ## Explainer
@@ -45,7 +53,7 @@ Imagine a robot navigating a cluttered room. The goal exerts an attractive force
 
 The potential function is defined as U(q) = U_attractive(q) + U_repulsive(q), where q is the robot configuration. The attractive potential typically grows with distance from the goal: U_attractive = ½ * ||q - q_goal||^2 (quadratic) or ||q - q_goal|| (linear distance). The repulsive potential decreases sharply as the robot approaches obstacles, typically U_repulsive = (1/2) * (1/d_obs)^2, where d_obs is the distance to the nearest obstacle. This inverse-squared decay creates a barrier that becomes infinitely strong as the robot touches an obstacle.
 
-The robot's control law is to move in the direction of steepest descent: u = -∇U. The gradient ∇U points downhill; the negative gradient points uphill. By moving opposite the gradient, the robot flows downhill toward lower-potential regions, naturally avoiding obstacles (repulsive gradient pushes away) and moving toward the goal (attractive gradient pulls toward). This requires only local computation — evaluate the potential and its gradient at the robot's current position — making potential fields real-time feasible for reactive control.
+The robot's control law is to move in the direction of steepest descent: u = -∇U. The gradient ∇U points uphill; the negative gradient points downhill. By moving opposite the gradient, the robot flows downhill toward lower-potential regions, naturally avoiding obstacles (repulsive gradient pushes away) and moving toward the goal (attractive gradient pulls toward). This requires only local computation — evaluate the potential and its gradient at the robot's current position — making potential fields real-time feasible for reactive control.
 
 **Computational Efficiency**: Computing U and ∇U is O(number_of_obstacles) for distance calculation plus a few arithmetic operations. No graph search, no roadmap construction, no sampling. A robot can run potential field control at 100+ Hz on modest hardware. This is why potential fields are used for low-level obstacle avoidance in many commercial robots.
 

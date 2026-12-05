@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Imitation learning (learning from demonstrations, LfD) trains a robot to mimic expert behavior from demonstrations, avoiding the sample inefficiency of learning from scratch via reinforcement learning. The robot observes an expert (human, simulation, or another robot) and learns to reproduce the expert's actions given similar states. Behavioral cloning applies supervised learning directly: treat demonstrations as (state, action) pairs and train a neural network to predict actions from states. This is simple and fast but suffers from distribution shift: small errors compound over time as the robot deviates from the expert's trajectory, encountering states the expert never demonstrated. Inverse reinforcement learning (IRL) infers the reward function from demonstrations, then solves for a policy that maximizes that reward. This is more robust to distribution shift because the learned reward generalizes. Practical systems often combine imitation (warm-start policy) with reinforcement learning (fine-tuning), achieving rapid learning with safety.
 
+## How It's Best Learned
+Use a small simulated car that must follow a lane. Record an expert who stays near the center, train a cloned policy on those (state, action) pairs, then start it off center and plot where it goes. Next run DAgger: let the learned policy drive, have the expert label the states it reached, retrain, and repeat. The two runs show distribution shift and its repair side by side.
+
+## Common Misconceptions
+- Collecting more perfect demonstrations will cure compounding errors. (More expert data lowers the per-step error but still contains no examples of recovering from the learner's own mistakes; DAgger adds expert labels for the states the learned policy actually visits.)
+- Inverse reinforcement learning recovers the expert's true reward function. (Many rewards explain the same demonstrations, so IRL methods add assumptions, such as maximum entropy, to pick one; the result is a reward consistent with the data, which may differ from the expert's real goals.)
+- Behavioral cloning learns the goal of the task, so it will improve on a clumsy demonstrator. (It learns to reproduce the demonstrated actions, including the demonstrator's habits and mistakes; improving on the teacher needs a reward signal, as in reinforcement-learning fine-tuning.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Imitation learning (learning from demonstrations, LfD) trains a robot to mimic e
     - "Distribution shift: small deviations push the robot into states unseen during training. The learned policy has no experience recovering from such states, so errors compound over time"
     - "The robot's actuators are imprecise"
   answer: 2
-  explanation: "This is the standard industrial approach: use imitation learning for fast initialization (avoiding RL sample inefficiency), then refine with RL (for robustness and optimality). This hybrid strategy is used in robot manipulation at companies like DeepMind, OpenAI, and Boston Dynamics, achieving impressive real-world results by combining the speed of behavioral cloning with the robustness of learned rewards."
+  explanation: "Behavioral cloning trains only on states the human visited, so once the hand drifts slightly left the robot is in states its training data never covered. Its actions there are unreliable, each error moves it further from the demonstrations, and the deviations compound until the water misses the cup. Poor demonstrations, low network accuracy or imprecise actuators could add error, but they do not explain why a small early slip grows into a total failure."
 ```
 
 ## Explainer
@@ -54,7 +62,7 @@ Why is this better? The reward function is abstract and generalizes. If the infe
 
 Trade-offs: IRL is computationally expensive (requires solving an RL problem inside the inference loop). The inferred reward is not unique; multiple rewards could explain the same demonstrations. And IRL still depends on the demonstrations actually being near-optimal for some reward, which may not hold if the human is suboptimal.
 
-**Hybrid Approaches (Most Practical):** Real-world robotics systems combine multiple methods. Start with behavioral cloning (fast, few demonstrations needed) to get a working policy. Then fine-tune with RL (improving optimality and robustness) or DAgger (handling distribution shift). This gives the speed of imitation with the robustness of RL. Companies like OpenAI and DeepMind use this formula: behavioral cloning for 1-100 demonstrations, then RL fine-tuning for 10,000-100,000 simulated interactions, then real-world validation and adaptation. This is dramatically more sample-efficient than RL alone while avoiding behavioral cloning's brittleness.
+**Hybrid Approaches (Most Practical):** Real-world robotics systems combine multiple methods. Start with behavioral cloning (fast, few demonstrations needed) to get a working policy. Then fine-tune with RL (improving optimality and robustness) or DAgger (handling distribution shift). This gives the speed of imitation with the robustness of RL. A common pattern is behavioral cloning from a modest set of demonstrations, then RL fine-tuning (often in simulation), then real-world validation and adaptation. This is dramatically more sample-efficient than RL alone while avoiding behavioral cloning's brittleness.
 
 **When Imitation Learning Excels:** Imitation is best for tasks where (1) expert demonstrations are easy to obtain (human can show the robot), (2) the task is primarily reactive (state → action) rather than requiring long-term planning, and (3) performance near expert level is acceptable (don't need superhuman optimization). It's ideal for manipulation (grasping, in-hand manipulation), locomotion (learning walking or jumping gaits), and navigation (following human driving). It's poor for tasks requiring discovering novel solutions beyond the expert's demonstrations or long-horizon planning, where RL excels.
 

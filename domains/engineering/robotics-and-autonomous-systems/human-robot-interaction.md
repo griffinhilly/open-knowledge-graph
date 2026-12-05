@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Collaborative robots (cobots) work alongside humans in shared workspaces, requiring fundamentally different safety, control, and interface design than traditional industrial robots that are isolated behind fences. Safety in HRI is ensured through force/torque limits (robots stop if forces exceed thresholds to prevent injury), compliant motion control (forces are bounded), quick emergency stop systems, and speed/power limits. Beyond safety, effective HRI requires intuitive interfaces (demonstrative learning, gesture recognition, natural language commands), understanding human intent (learning from human corrections), and predicting human actions to avoid collisions. HRI is an interdisciplinary field spanning robotics, ergonomics, cognitive science, and HCI. Applications include manufacturing (assembly, inspection), healthcare (surgery assistance, rehabilitation), and domestic service (care robots, household assistants). The challenge is building robots that are safe, predictable, and easy for non-experts to operate and supervise.
 
+## How It's Best Learned
+Start with energy rather than force. An arm with 10 kg of effective moving mass at 1 m/s carries ½mv² = 5 J; at 0.25 m/s it carries about 0.31 J, sixteen times less, and that energy is still there when contact is detected. Then sort sample tasks into the four collaborative modes (safety-rated monitored stop, hand guiding, speed and separation monitoring, power and force limiting) and name the sensing each needs.
+
+## Common Misconceptions
+- A cobot is safe by design, so any task done with one is safe. (Safety belongs to the whole application: a sharp tool, a heavy payload or a pinch point against a fixture can make a cobot cell dangerous, so each installation needs its own risk assessment.)
+- If the robot cuts power the moment contact force passes a limit, the person cannot be hurt. (The arm keeps moving briefly after detection because of its momentum and braking time, so speed limits matter as much as the force threshold.)
+- Collaborative robots are just slower industrial robots. (They differ in hardware and control: lighter arms, torque, force or motor-current sensing to detect contact, compliant control, and interfaces such as hand guiding meant for people who are not robot programmers.)
+
 ## Questions
 
 ```yaml
@@ -33,14 +41,14 @@ Collaborative robots (cobots) work alongside humans in shared workspaces, requir
     - "Yes, if the force limit is combined with slow speeds (< 0.5 m/s)"
     - "No, because 80 N is arbitrary and different body parts have different injury thresholds"
   answer: 1
-  explanation: "This shift from physical separation to force-limited interaction is why collaborative robots are a distinct category. Traditional industrial arms can be 500 N impact forces; cobots are designed to be <220 N. This changes hardware (lighter, compliant designs), software (force control loops, compliance), and operational procedures (speed limits, no hard tools). The safety model is fundamentally different — prevention of injury through controlled interaction, not prevention of contact through physical barriers."
+  explanation: "A force threshold only reacts after contact has begun. When power is cut, the arm still carries momentum and needs time to brake, so it keeps moving and the contact force can climb past 80 N before it stops. That is why force limits are paired with speed limits and light, compliant arms rather than used alone. Permitted forces do differ by body region, but that does not fix this overshoot, and the 'Yes' options treat a threshold or a speed cap as settling safety without a risk assessment."
 ```
 
 ## Explainer
 
 For decades, industrial robots operated in cages, separated from human workers by fences and interlocks. Robots were fast, powerful, and dangerous — a collision could break bones or cause crush injuries. Humans entered only when the robot was safely parked and locked. But this model doesn't scale to factories with space constraints, flexible manufacturing, and tasks requiring human judgment and dexterity alongside robotic precision. Collaborative robots (cobots) promise to change this: robots working alongside humans, sharing workspaces, and collaborating on tasks.
 
-**Safety as a Core Design Principle:** Collaborative robots cannot achieve safety through physical separation — the whole point is shared workspaces. Safety must be built into the robot's interaction with humans. ISO/TS 15066 and related standards specify maximum force and power limits for different types of contact. For a collision with the robot's arm: max 220 N. For sustained contact with the hand: max 140 W power. These limits are determined from biomechanics studies of human injury thresholds. Exceeding them can cause bruising, fractures, or severe trauma. Cobots are designed mechanically and controlled to respect these limits.
+**Safety as a Core Design Principle:** Collaborative robots cannot achieve safety through physical separation — the whole point is shared workspaces. Safety must be built into the robot's interaction with humans. ISO/TS 15066 and related standards specify maximum force and pressure limits for each body region and type of contact, with lower limits for sensitive regions such as the face. For quasi-static (clamping) contact with the hands and fingers, the force limit is 140 N. These limits are determined from biomechanics studies of human injury thresholds. Exceeding them can cause bruising, fractures, or severe trauma. Cobots are designed mechanically and controlled to respect these limits.
 
 **Mechanical Compliance:** Cobots use lighter materials, smaller actuators, and flexible joints compared to traditional industrial robots. Some designs include series elastic actuators (SEA): a spring between the motor and the end-effector allows force measurement and compliance. Others use purely software compliance via impedance control. The goal is that a cobot "feels soft" when touched — it yields, not rigidly resists.
 

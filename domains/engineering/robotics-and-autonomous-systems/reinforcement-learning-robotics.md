@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Reinforcement learning (RL) enables robots to learn control policies by trial-and-error interaction with an environment, maximizing cumulative reward without requiring expert demonstrations or hand-designed controllers. The robot learns a policy π(s) or π(a|s) that maps states (or state observations) to actions, optimized to maximize expected discounted reward. Core algorithms include Q-learning and policy gradient methods (actor-critic, PPO). A fundamental challenge is **sample efficiency**: learning in the real world is expensive (time, wear on hardware, safety risks). Solutions include (1) simulation pre-training followed by real-world fine-tuning, (2) off-policy methods like Q-learning that reuse past experience, (3) exploration strategies balancing known-good actions with discovery of better ones, and (4) reward shaping to guide learning. RL is transforming robot capabilities for manipulation, locomotion, and adaptation to new tasks, though sample efficiency and sim-to-real transfer remain critical bottlenecks.
 
+## How It's Best Learned
+Train a policy on a small simulated task, such as a two-link arm reaching a target, and change one reward term at a time: sparse success only, then distance to target, then an added penalty on joint torque. Compare the learning curves and the motions each reward produces. Then convert training steps to robot time: one million steps at a 20 Hz control rate is about 14 hours.
+
+## Common Misconceptions
+- A more detailed reward always makes learning better. (Extra shaping terms can speed learning but can also be exploited: the policy may collect the shaping reward without finishing the task. Potential-based shaping is a form shown not to change the optimal policy.)
+- Deep Q-networks handle continuous joint torques directly. (DQN picks actions by taking a maximum over a discrete set; continuous control usually uses actor-critic methods such as DDPG, SAC or PPO, or discretizes the actions.)
+- A policy that succeeds in simulation is ready for the real robot. (Unmodeled friction, delays and sensor noise often break it; transfer typically needs domain randomization, system identification or fine-tuning on hardware.)
+
 ## Questions
 
 ```yaml
@@ -39,7 +47,7 @@ Reinforcement learning (RL) enables robots to learn control policies by trial-an
     - "Reduce the discount factor γ so the network focuses only on immediate rewards, ignoring long-term consequences"
     - "Increase the learning rate so the network updates faster and learns from fewer examples"
   answer: 1
-  explanation: "Domain randomization is a practical success in robotics RL, enabling real-world manipulation learning by leveraging cheap simulation training. Companies like OpenAI and DeepMind have published results where policies trained on massively randomized simulators transfer directly to real robotic hardware with minimal fine-tuning. The key insight is that robustness to simulation artifacts is achievable through deliberate, broad variation — the same principle underlying robust statistics."
+  explanation: "A penalty proportional to grip force gives the robot a signal on every grasp, so it can learn to grip gently before anything breaks; the penalty has to be weighed against the grasp reward, or the robot may learn to grip too loosely. A large penalty only at breakage is sparse: the robot must break objects to learn from it, and it says nothing about grips that come close. Shrinking the discount factor makes the robot weigh later outcomes less, and a higher learning rate changes how fast it learns, not what it is rewarded for."
 ```
 
 ## Explainer
@@ -62,15 +70,15 @@ Policy gradient is more natural for continuous control (commands like joint velo
 
 1. **Pre-training in Simulation**: Learn a policy in a fast, safe simulator (physics engine like PyBullet, MuJoCo), then transfer to real hardware. This saves real-world interaction.
 
-2. **Off-Policy Learning**: Methods like Q-learning can learn from any past experience via importance sampling, enabling reuse of old data. On-policy methods like REINFORCE must discard data when the policy changes.
+2. **Off-Policy Learning**: Methods like Q-learning can learn from experience collected by earlier versions of the policy (one-step Q-learning needs no importance-sampling correction), enabling reuse of old data. On-policy methods like REINFORCE must discard data when the policy changes.
 
 3. **Exploration Strategies**: Intelligent exploration (curiosity-driven learning, upper-confidence-bound exploration) finds rewarding regions faster than random exploration.
 
-4. **Reward Shaping**: Adding intermediate rewards guides learning. Penalizing force in grasping tasks steers the robot toward gentle grasps without waiting for object breakage. This reduces sample complexity by orders of magnitude.
+4. **Reward Shaping**: Adding intermediate rewards guides learning. Penalizing force in grasping tasks steers the robot toward gentle grasps without waiting for object breakage. This can reduce sample complexity substantially.
 
 5. **Demonstrations**: Imitation learning (learning from human demonstrations) provides a good initial policy, then RL fine-tunes. This is more sample-efficient than learning from scratch.
 
-**The Sim-to-Real Gap:** This is robotics' hardest RL problem. Simulators are abstractions; they ignore friction variations, actuator latency, sensor noise, and unmodeled dynamics. A policy optimal in simulation can fail spectacularly in the real world. Domain randomization addresses this: during training, randomize simulation parameters (friction, object sizes, dynamics) to increase distribution mismatch. This forces the policy to learn robust control, not brittle tricks exploiting simulation artifacts. If real-world parameters fall within the randomized range during training, the policy generalizes. This has enabled impressive results: robotic hands learning dexterous manipulation via large-scale simulation training and then direct transfer to hardware.
+**The Sim-to-Real Gap:** This is robotics' hardest RL problem. Simulators are abstractions; they ignore friction variations, actuator latency, sensor noise, and unmodeled dynamics. A policy optimal in simulation can fail spectacularly in the real world. Domain randomization addresses this: during training, randomize simulation parameters (friction, object sizes, dynamics) to widen the training distribution so that the real world is likely to fall inside it. This forces the policy to learn robust control, not brittle tricks exploiting simulation artifacts. If real-world parameters fall within the randomized range during training, the policy generalizes. This has enabled impressive results: robotic hands learning dexterous manipulation via large-scale simulation training and then direct transfer to hardware.
 
 **Current State:** RL is transforming robotics for manipulation (grasping, insertion, dexterous control) and locomotion (walking, jumping, swimming). Sample efficiency and sim-to-real remain the limiting factors. Robots that learn in the real world are still rare for complex tasks; most successful systems combine simulation pre-training with minimal real-world adaptation. Future improvements (meta-learning, model-based RL, better simulators) will push the boundary of what's learnable in realistic time and safety budgets.
 

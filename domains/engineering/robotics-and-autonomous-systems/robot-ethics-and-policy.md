@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 As robots and autonomous systems deploy into society (autonomous vehicles, surgical robots, warehouse robots, drones, weapons systems), they raise ethical and policy questions that go beyond engineering: who is responsible when an autonomous vehicle causes a collision? Should robots have legal personhood? What labor displacement will occur as robots automate jobs? How should deadly autonomous weapons be governed? These are not technical questions but societal ones, requiring input from ethicists, legal experts, and policy makers alongside engineers. Robot ethics addresses the moral design of systems: ensuring robots don't discriminate, respect privacy, and operate transparently. Robot policy addresses governance: regulations for safe deployment, liability frameworks, labor standards, and international agreements on autonomous weapons. Unlike traditional engineering ethics (professional responsibility, conflicts of interest), robot ethics is broader: it asks how society should relate to increasingly autonomous agents and what constraints should apply to their design and use.
 
+## How It's Best Learned
+Take one published investigation of a real automated-vehicle crash and map it: who designed, tested, operated and regulated the system, and which decision by each could have prevented the harm. Then ask who would be liable under strict product liability and under a reasonable-care standard. Repeat the map for a warehouse automation layoff and an autonomous weapon to see which principles carry across.
+
+## Common Misconceptions
+- Robot ethics is mostly about programming the right choice in trolley-problem crashes. (Such dilemmas are rare; most practical issues, such as biased training data, untested operating conditions, privacy and labor effects, arise in ordinary operation.)
+- If an autonomous machine made the decision, no person is responsible. (Legal systems generally hold people and organizations liable, not the machine; the open questions are how to divide responsibility among designers, makers, operators and deployers, and what happens when no one could foresee the behavior.)
+- A system that meets every regulation is ethically acceptable. (Rules often lag behind technology and set minimums; a legal design can still impose unfair risks or costs on people who had no say.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ As robots and autonomous systems deploy into society (autonomous vehicles, surgi
     - "Ethics and engineering are completely separate; they don't interact"
     - "The pedestrian is ethically responsible for the failure because they should avoid rainy weather"
   answer: 1
-  explanation: "This is a normative ethical question where reasonable people disagree. The discussion benefits from engagement with the concepts (autonomy, responsibility, personhood) rather than a 'correct' answer. The point is recognizing that robots raise new questions about how we organize society and that these questions merit serious deliberation."
+  explanation: "Choosing training data and deciding which conditions to validate are engineering decisions that determine who is put at risk. Rain is a foreseeable condition, so deploying without testing in it, or without stating the system's operating limits, exposes people to avoidable harm; that makes the failure an ethical problem as well as a technical one. The options that wall ethics off from engineering ignore this link, and blaming the pedestrian shifts responsibility onto the person harmed, who had no say in the design."
 ```
 
 ## Explainer

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Most robotic manipulation assumes position control: command the robot's end-effector to move to a specific location, and it gets there. This works well when the environment is perfectly known and rigid (pick up a block, place it elsewhere). In reality, the environment is partially unknown or compliant (soft), and the robot must interact gently with it (insertion tasks, assembly, surgery). In these cases, position-only control fails: if you command the robot to move 100 mm but encounter a surface at 50 mm, a rigid position controller drives hard against the surface, potentially damaging it. **Compliant manipulation** addresses this by controlling both position and force. Instead of rigidly commanding "move to X," the robot modulates compliance (stiffness/damping in different directions) and can interact with the environment with controlled force rather than uncontrolled displacement. **Hybrid position/force control** is a foundational technique: in constrained directions (touching a surface), control force; in unconstrained directions, control position. **Impedance control** is a generalization: the robot behaves like a spring-damper system with commanded stiffness, so it naturally yields to external forces while maintaining desired behavior. This is how surgeons work (pushing gently, feeling tissue resistance) and how assembly robots succeed despite imperfect part alignment.
 
+## How It's Best Learned
+Simulate one axis of impedance control first. Command a point mass toward x_d = 100 mm with F = K(x_d − x) − B·ẋ, and place a rigid wall at 50 mm. At rest against the wall the robot pushes with K × 0.05 m: 50 N at K = 1000 N/m, 5 N at K = 100 N/m. Then label each axis of a peg-in-hole task as force-controlled or position-controlled.
+
+## Common Misconceptions
+- Impedance control and force control are the same thing. (Force control regulates the contact force to a target value; impedance control sets the relation between motion and force, like a programmable spring and damper, so the force that results depends on the environment.)
+- Lower stiffness is always safer and better. (A soft setting yields gently on contact but tracks position poorly under gravity, friction and disturbances; stiffness is chosen per direction to match the task.)
+- Hybrid control can command both a position and a force along the same direction. (Along any one direction the contact decides one of them: against a rigid surface the robot cannot choose its position, and in free space it cannot build up contact force. Hybrid control picks one per direction.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Most robotic manipulation assumes position control: command the robot's end-effe
     - "Force control is irrelevant; the issue is just imprecise positioning"
     - "Force control only works for soft materials, not hard parts"
   answer: 1
-  explanation: "This conceptual unification is why impedance control is taught as a foundational abstraction. Rather than learning separate position-control and force-control algorithms, a student learns impedance control and understands that both position and force control are special cases. This abstraction has power: it simplifies algorithm design and enables robots to switch between behaviors by just changing stiffness parameters."
+  explanation: "A pure position controller cannot tell that the peg is pressing on the hole's edge, so it keeps driving toward a slightly wrong target and the peg jams. Force feedback measures the sideways contact force, and the controller moves or yields in the direction that reduces it, guiding the peg into the hole. Force control does not mean pushing harder, and it works with rigid parts as well as soft ones. Imprecise positioning is the problem it compensates for, so it is far from irrelevant."
 ```
 
 ## Explainer

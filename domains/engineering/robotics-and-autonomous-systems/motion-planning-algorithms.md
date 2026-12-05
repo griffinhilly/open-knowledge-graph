@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Motion planning is the problem of computing a collision-free trajectory from a robot's current configuration to a goal configuration. The core algorithmic approach is to represent the robot's position and orientation as a point in configuration space (C-space), where each dimension is a degree of freedom. Obstacles become forbidden regions in this space. The problem becomes: find a path from the start point to the goal point in C-space that avoids forbidden regions. Classic algorithms include Dijkstra's shortest path (for discretized grids), A* (informed search with heuristics), and Breadth-First Search (for unweighted graphs). The choice of planning algorithm depends on whether the workspace is discretized into a grid, whether the robot has constraints (like bounded curvature), and whether optimal or merely feasible paths are needed.
 
+## How It's Best Learned
+Build a configuration space by hand. For a disk robot on a grid, grow every obstacle by the robot's radius so the robot becomes a point. Run Dijkstra and A* on the same small 4-connected grid, using Manhattan distance as the A* heuristic, and count the cells each expands. Then try a rectangular robot and draw C-space slices at two orientations to see the grown obstacles change.
+
+## Common Misconceptions
+- Configuration space is the floor plan with the robot drawn as a dot. (For a robot with size, obstacles must be grown by the robot's shape; for a robot that can rotate, C-space gains an orientation axis, and the grown obstacles differ at each orientation.)
+- Any estimate of distance to the goal works as an A* heuristic. (If the heuristic overestimates the true remaining cost, A* can return a path that is not the shortest; an admissible heuristic such as straight-line distance keeps the optimality guarantee.)
+- The shortest path on a grid is the shortest path in the real space. (Grid paths are limited to the grid's moves, so they can be longer than the true shortest path, and a coarse grid can miss passages narrower than a cell.)
+
 ## Questions
 
 ```yaml
@@ -33,11 +41,11 @@ Motion planning is the problem of computing a collision-free trajectory from a r
   type: multiple-choice
   options:
     - "The doorway in C-space is also 1 meter wide, because only position matters"
-    - "The doorway in C-space is narrower than 1 meter because the robot's radius must be subtracted, and wider for some orientations if the robot is wider than it is long"
+    - "The doorway in C-space is narrower than 1 meter because the robot's size must be subtracted, and for a robot that is not round, how much narrower depends on its orientation"
     - "The doorway is not visible in 3D C-space; it can only be analyzed in 2D by fixing θ to a particular value"
     - "The doorway in C-space expands to multiple meters wide because rotation freedom adds more configurations"
   answer: 1
-  explanation: "A* elegantly balances exploration and exploitation. Exploring too much (Dijkstra) is wasteful; exploiting the heuristic too greedily (greedy best-first) can miss optimal paths. A* combines g(node) (proven cost from start) with h(node) (estimated cost to goal) so that the first path found is guaranteed optimal if h is admissible. In robotics, spatial heuristics from the C-space metric (Euclidean distance, Manhattan distance) are easy to compute and admissible, making A* the dominant choice for discrete planning."
+  explanation: "In C-space the robot is a point, so each side of the doorway is grown by the robot's extent and the free gap shrinks; for a round robot of radius r it becomes 1 - 2r meters wide at every orientation. For a robot that is not round, the growth depends on which way it faces, so the gap is wider at some values of θ than at others. The doorway does not keep its full width or widen to several meters, and it is fully present in the 3D space; fixing θ only takes one slice of it."
 ```
 
 ## Explainer

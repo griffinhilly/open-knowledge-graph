@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Simulators are invaluable for robot learning because they enable fast, safe, cheap data generation. But simulators are approximations of reality: they ignore friction variations, actuator backlash, sensor noise, modeling errors in dynamics, and effects like contact instability. A policy learned perfectly in simulation can fail catastrophically on real hardware. The sim-to-real gap is the performance drop when moving from simulation to reality. Domain randomization mitigates this by training in simulation with randomized environment parameters (friction, mass, shape, sensor noise, actuator delays). By exposing the learned policy to parameter variations during training, it becomes robust to the real-world distribution. System identification and domain adaptation further refine the approach: measure actual real-world parameters and adapt the policy, or learn a model of the sim-to-real discrepancy. The goal is to learn policies that transfer to hardware with minimal or no real-world retraining.
 
+## How It's Best Learned
+Make a sim-to-sim gap before touching hardware. Train a cart-pole or pendulum policy with one fixed pole mass, then test it in copies of the simulator with the mass changed in steps from −50% to +50%, and plot success against mass. Retrain with the mass randomized over a range and test again, including one value outside the range, to see what randomization buys and where it stops.
+
+## Common Misconceptions
+- Wider randomization ranges always give better transfer. (Very wide ranges make the task harder to learn and can push the policy toward overly cautious behavior; ranges are chosen to cover plausible real values, sometimes widened gradually during training.)
+- A sufficiently accurate simulator removes the need for randomization. (Some real effects stay unmodeled or vary between units and over time, so policies still need robustness; system identification narrows the gap but rarely closes it.)
+- The sim-to-real gap is a matter of physics alone. (For policies that use camera images, differences in texture, lighting and camera noise matter too, and randomizing visual appearance in simulation is one common remedy.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Simulators are invaluable for robot learning because they enable fast, safe, che
     - "The real hardware has broken sensors"
     - "The learning algorithm (RL) is inappropriate for real robots"
   answer: 1
-  explanation: "Domain randomization is a major success story in applied robotics. Google, OpenAI, and others have published results where policies trained on heavily randomized simulation transfer to real hardware with high success rates on dexterous manipulation, navigation, and other tasks. The insight — that robustness to parameter variation is more important than parametric accuracy — has been validated empirically many times and has become standard practice."
+  explanation: "With the same hand and objects, a drop from 95% to 30% points to a mismatch between simulated and real physics. Dexterous manipulation depends on contact, and variable friction, slipping or sticking contacts, and actuator latency and backlash are exactly what simulators simplify, so a policy tuned to the simulator's version of these effects breaks on hardware. An overfitting network, broken sensors or an unsuitable algorithm could also hurt performance, but the scenario gives no sign of them, while contact modeling is a known weak point of simulators."
 ```
 
 ## Explainer
@@ -62,7 +70,7 @@ The learned policy is forced to handle a diverse distribution of dynamics. It ca
 
 **System Identification and Refinement:** To improve transfer further, measure real-world parameters via system identification. Apply forces, measure responses, and invert dynamics models to infer friction, mass, actuator time constants, etc. Update the simulation with these parameters and fine-tune the policy on the updated simulator. This isn't a substitute for randomization — there are always unmodeled effects — but it reduces the gap.
 
-**Real-World Fine-Tuning:** After transfer, the policy typically underperforms in reality. Fine-tuning with RL on real data (1,000-10,000 real interactions) improves performance by 5-15% without requiring retraining from scratch. The randomization-trained policy is a good initialization; fine-tuning optimizes for hardware-specific parameters.
+**Real-World Fine-Tuning:** After transfer, the policy typically underperforms in reality. Fine-tuning with RL on a limited amount of real data can improve performance without retraining from scratch. The randomization-trained policy is a good initialization; fine-tuning optimizes for hardware-specific parameters.
 
 **Practical State-of-the-Art:** Modern robot learning combines domain randomization with fine-tuning. Meta-learning and curriculum learning further help by training the policy to adapt quickly to new parameters. The result: policies learned in simulation that transfer to real hardware with high success rates, especially for manipulation (grasping, in-hand manipulation) and reaching tasks.
 

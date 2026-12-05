@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Particle filtering is a non-parametric Bayesian method for robot localization that represents the robot's belief about its position as a weighted cloud of samples (particles) drawn from the posterior probability distribution. Unlike Kalman filters which assume Gaussian distributions, particle filters can represent arbitrary multimodal distributions and handle highly nonlinear motion and sensor models. The algorithm cycles through: (1) motion update — propagate particles forward using odometry; (2) weight update — reweight particles based on sensor measurements; (3) resampling — eliminate low-weight particles and duplicate high-weight ones. When properly tuned, the particle cloud converges around the true robot position even under global localization uncertainty or kidnapped robot scenarios.
 
+## How It's Best Learned
+Run a 1-D filter by hand before coding: a robot in a corridor with three unevenly spaced doors, a door detector, and about 20 particles spread evenly. After the first "door" reading, resampling leaves three clusters; after the robot moves to the next door and sees it, the uneven spacing means one cluster lines up. Then code a 2-D version, shrink the particle count, and move the robot by hand to see when the filter fails.
+
+## Common Misconceptions
+- The average of all particles is the robot's estimated pose. (When the cloud has several clusters, the mean can fall between them, even inside a wall; report the strongest cluster or keep the full distribution.)
+- Resampling after every measurement always improves the estimate. (Resampling discards diversity and adds random noise, so many implementations resample only when the effective sample size drops below a threshold.)
+- A converged filter can recover from any error by itself. (If no particles remain near the true pose, as after the robot is picked up and moved, new measurements cannot pull the cloud back; recovery usually relies on injecting some particles at random poses across the map.)
+
 ## Questions
 
 ```yaml
@@ -35,7 +43,7 @@ Particle filtering is a non-parametric Bayesian method for robot localization th
     - "Weight computation because each particle must compare its expected LiDAR scan (ray-cast through a map) against the actual measured scan, requiring ray-casting for each particle"
     - "Normalizing weights because normalizing 1,000 floating-point values is inherently slow"
   answer: 2
-  explanation: "This three-step structure (predict, weight, resample) is the core of sequential importance resampling (SIR). The motion model pushes uncertainty outward (particles spread); the measurement pulls uncertainty inward (particles concentrate); resampling focuses computational resources on promising hypotheses. The algorithm is named 'particle filter' because it filters out bad hypotheses and concentrates particles around good ones, asymptotically converging to the true posterior as the number of particles increases."
+  explanation: "For each of the 1,000 particles, the filter must predict the scan that pose would produce, by casting many beams through the map, and compare it with the real scan. That adds up to a very large number of ray casts per update, far more work than adding noise to each particle's motion, resampling (systematic resampling runs in linear time with no sorting), or normalizing 1,000 numbers. This is why practical systems subsample beams or use precomputed likelihood maps."
 ```
 
 ## Explainer

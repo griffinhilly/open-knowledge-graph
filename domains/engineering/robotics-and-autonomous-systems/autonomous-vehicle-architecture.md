@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 An autonomous vehicle is a real-time distributed system that must perceive its environment, make driving decisions under uncertainty, and execute control commands safely and reliably at highway speeds and in complex traffic. The architecture orchestrates perception (camera, lidar, radar), localization (GPS, IMU, wheel odometry fusion), prediction (where will other vehicles go?), planning (what path should we follow?), and control (steer, accelerate, brake angles). Each module runs on real-time constraints and must handle sensor failures, communication latency, and algorithmic uncertainty. The system must prioritize safety: when uncertainty is high or behavior is ambiguous, the system must detect degraded conditions and hand control to a human or safely stop rather than attempt risky decisions. Modern architectures separate the decision stack into distinct, testable layers: perception produces object detections; localization fuses multiple position sensors; planning reasons about feasible paths; control executes the planned path. This layering enables independent testing and modularity, though it can also mask dependencies and propagate errors from one layer to the next.
 
+## How It's Best Learned
+Trace one scene through the whole stack on paper, such as a cyclist ahead at dusk. For each module, write what it receives, what it outputs, how often it runs, and what uncertainty it passes on. Then break one input, for example by blinding the camera or losing GPS, and follow how uncertainty should grow downstream and which module should trigger a slowdown or a safe stop.
+
+## Common Misconceptions
+- If every module passes its own tests, the assembled vehicle is safe. (Errors cross module boundaries: a missed detection becomes a planning error, and a planner tested on clean inputs can fail on real detections. Integration and closed-loop testing are needed as well.)
+- Losing GPS means the vehicle no longer knows where it is. (Localization fuses GPS with IMU, wheel odometry and often map matching; without GPS the estimate continues, but its uncertainty grows as drift accumulates.)
+- The modules run one after another, once per decision, like a single function call. (They usually run concurrently at different rates, each using the latest output of the modules upstream, so timing and stale data have to be managed explicitly.)
+- A safe fallback means handing control back to a human. (A driver may be absent or slow to re-engage, so systems also plan minimal-risk maneuvers such as slowing down and stopping in a safe place.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +47,7 @@ An autonomous vehicle is a real-time distributed system that must perceive its e
     - "The vehicle should request that the human driver resume control immediately, regardless of traffic conditions"
     - "The vehicle should switch to dead reckoning until GPS returns, with no effect on localization confidence"
   answer: 1
-  explanation: "This modular architecture is the industry standard for autonomous vehicles (used by Waymo, Tesla, Cruise, Uber ATG) because it balances theoretical optimality (joint optimization would be ideal) against practical constraints (testability, modularity, real-time performance). It is the engineering choice that makes safety engineering feasible."
+  explanation: "Without GPS, the localization filter can keep estimating position from IMU and wheel odometry, but its uncertainty grows as small errors accumulate. The vehicle can keep driving while that uncertainty stays within what the planner needs, and should move to a takeover request or a safe stop once it does not. Stopping at once is unnecessary and can itself be risky in traffic, and demanding an immediate takeover regardless of conditions ignores that the driver may not be ready. Dead reckoning with unchanged confidence is wrong because the estimate degrades the longer GPS is missing."
 ```
 
 ## Explainer
