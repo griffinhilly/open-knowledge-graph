@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1169	RESTORE	-	high	softened claim arguable: value premium suggests low P/E stocks typically outperform; explanation argues against 'always'
+G1170	RESTORE	-	high	'is expected to have' is ungrammatical with plural subject and vaguer than 'must'
+G1171	RESTORE	-	high	softened claim arguably true: diversification removes most of a single stock's risk
+G1172	RESTORE	-	high	softened claim arguable; explanation argues 'better' depends on context, against 'always'
+G1173	RESTORE	-	high	'should have made a calculation error' is garbled
+G1174	RESTORE	-	high	softened claim arguably true under expectations theory; explanation argues against 'always'
+G1175	KEEP	-	medium	'volatility assumed constant' stays false; explanation still fits
+G1176	REWRITE	Increasing government spending always raises real GDP by more than the initial increase, regardless of how close the economy is to full employment.	medium	original true inside the simple Keynesian model; explanation concedes the simple model ignores constraints
+G1177	RESTORE	-	high	'exactly' plus 'most' is incoherent; explanation argues against 'all income' cycling back
+G1178	RESTORE	-	medium	explanation argues deflation 'can' harm, against 'always'; benign deflation makes 'typically' arguable
+G1179	KEEP	-	high	main claim (complete crowding out normal) unchanged and false; explanation fits
+G1180	RESTORE	-	high	explanation calls it genuinely debated and argues 'not every deficit'; softened claim arguable
+G1181	RESTORE	-	high	softened claim arguable; explanation argues deficits can reflect investment, against 'always'
+G1182	RESTORE	-	high	'guarantees ... generally' is garbled and the softened claim is arguable
+G1183	RESTORE	-	medium	'generally stable' arguable as loosely true; 'always' is the clean false claim
+G1184	RESTORE	-	high	'does hardly anything' is awkward; explanation is about doing nothing
+G1185	RESTORE	-	high	softened claim arguably true: nominal cuts usually lower real rates short run
+G1186	RESTORE	-	high	softened claim arguably true in textbook model; explanation argues 'often not binding'
+G1187	KEEP	-	medium	'fixed constant' stays false; explanation shows multiplier varies with behavior
+G1188	RESTORE	-	high	'maximum output if most resources utilized' is incoherent
+G1189	RESTORE	-	high	'maximum output if most workers/most factories' is incoherent
+G1190	KEEP	-	high	CPI and PCE regularly diverge, so 'generally identical' is clearly false
+G1191	RESTORE	-	medium	'applies mainly to traded goods' is arguable and clashes with 'explicitly excludes'
+G1192	RESTORE	-	high	'can seldom be changed' is garbled
+G1193	RESTORE	-	high	softened claim arguably true; explanation argues against 'always'
+G1194	KEEP	-	medium	surplus still below full information; main claim false, explanation fits
+G1195	REWRITE	A country that is significantly more efficient at producing every good can hold comparative advantage in all of them against the same partner.	medium	original 'multiple goods' is possible with many goods; explanation argues against comparative advantage in all goods
+G1196	RESTORE	-	high	softened claim true: interior tangency is the general case; explanation argues exception
+G1197	RESTORE	-	high	'expected to be consistent' is vague and arguable; explanation argues against guarantee
+G1198	RESTORE	-	high	'most firm that grows' is ungrammatical
+G1199	RESTORE	-	high	'mainly slightly' and 'can seldom' are garbled
+G1200	RESTORE	-	high	'guarantees that most firms' is muddled; explanation argues against 'all'
+G1201	RESTORE	-	high	softened claim arguable; explanation argues shut down only if P < AVC
+G1202	RESTORE	-	high	'expected to reach' is vague; explanation argues against a guarantee
+G1203	RESTORE	-	high	softened claim arguable; explanation argues slope differs across income ranges
+G1204	KEEP	-	medium	false part ('primarily because of diminishing marginal utility') unchanged; explanation fits
+G1205	RESTORE	-	high	softened claim arguably true; explanation argues entry barriers do not guarantee profit
+G1206	KEEP	-	high	monopolists do not typically charge max willingness to pay; explanation fits
+G1207	KEEP	-	medium	main claim (maximize markup) unchanged and false; explanation fits
+G1208	KEEP	-	medium	full insurance still not optimal under moral hazard; explanation fits
+G1209	RESTORE	-	high	'Most Nash equilibrium is' is ungrammatical
+G1210	RESTORE	-	high	softened claim arguably true: AC pricing removes most monopoly deadweight loss
+G1211	RESTORE	-	high	'primarily when they can seldom afford' is garbled
+G1212	RESTORE	-	high	'generally tend toward collusion' arguable; explanation argues against 'always'
+G1213	RESTORE	-	high	'most of the alternatives' is muddled; explanation argues against summing all alternatives
+G1214	RESTORE	-	high	'no preferences at most' is garbled
+G1215	RESTORE	-	high	softened claim arguable; explanation says effect depends on output change
+G1216	RESTORE	-	high	softened claim arguably true at the same point; explanation argues against 'always'
+G1217	RESTORE	-	high	'most inefficiency' and 'most resource' are garbled
+G1218	RESTORE	-	medium	'which is expected to be offset' is awkward; original reads cleanly
+G1219	RESTORE	-	high	'is expected to be earning' is garbled and vague
+G1220	RESTORE	-	high	'is expected to also exhibit' is vague and arguable
+G1221	KEEP	-	medium	'shut down whenever earning negative profits' unchanged and false; explanation fits
+G1222	RESTORE	-	high	'most bundle' is ungrammatical
+G1223	RESTORE	-	medium	'RE provides most stabilization' is half-true; explanation argues neither alone suffices
+G1224	RESTORE	-	high	softened claim arguably true at equal voltage; explanation argues against 'always'
+G1225	KEEP	-	high	current leaving a resistor is never less; still clearly false
+G1226	KEEP	-	high	voltage source never sets the current; still clearly false
+G1227	RESTORE	-	medium	'cancel substantially' giving zero impedance is incoherent; original is cleaner
+G1228	KEEP	-	medium	main claim (AND/OR fundamental in CMOS) unchanged and false; explanation fits
+G1229	RESTORE	-	high	'most aspect' is ungrammatical
+G1230	KEEP	-	high	active RC filters are generally preferred below MHz; explanation fits
+G1231	RESTORE	-	high	softened 'most frequencies' arguably true above the corner; explanation argues against 'all'
+G1232	KEEP	-	high	susceptance and reactance always have opposite signs; still clearly false
+G1233	RESTORE	-	high	'you is expected to' is ungrammatical
+G1234	KEEP	-	high	maximum power occurs at R_L = R_th; still clearly false
+G1235	RESTORE	-	high	'wires is expected to cross' is ungrammatical
+G1236	RESTORE	-	high	softened claim true: signals well below cutoff pass largely unattenuated
+G1237	JUDGE	-	high	explanation wrong: passive RLC at resonance gives voltage gain Q above 1, only power gain impossible
+G1238	RESTORE	-	medium	'should be recalculated' changes meaning to advice; explanation argues against 'must'
+G1239	RESTORE	-	high	'usually cancel ... for any AC circuit' is muddled; explanation argues against universal cancellation
+G1240	RESTORE	-	high	softened claim true: phasor holds amplitude and phase, most of the information
+G1241	RESTORE	-	medium	'usually ... with no drawbacks' arguable; explanation argues against 'always'
+G1242	RESTORE	-	high	softened claim arguable; explanation argues it depends on application
+G1243	RESTORE	-	high	'Increasing primarily the capacitance' is garbled
+G1244	REWRITE	An underdamped RLC circuit's oscillations keep the same amplitude forever, so its response never settles toward a steady-state value.	medium	original arguably true mathematically; explanation concedes decay never reaches exactly zero
+G1245	RESTORE	-	high	'very likely to remain stable' arguable; explanation argues against a guarantee
+G1246	RESTORE	-	high	softened claim arguable; explanation argues noise tradeoff, against 'always'
+G1247	REWRITE	A complex conjugate pole pair always gives a magnitude response identical to two real poles at ωn, with no resonant peak at any damping ratio.	medium	original slope claim conceded by explanation; 'usually exactly' garbled; falsity lies in the resonant peak
+G1248	KEEP	-	medium	zeros add phase lead; 'usually increases lag' stays false
+G1249	RESTORE	-	medium	'very likely stable' arguable; original false because PM could be negative
+G1250	KEEP	-	medium	feedforward alone cannot handle model variations; still false and explanation fits
+G1251	RESTORE	-	high	softened claim arguable: high gain reduces sensitivity; explanation argues against 'always'
+G1252	KEEP	-	high	improper transfer functions are never realizable; still clearly false
+G1253	KEEP	-	high	higher gain typically reduces phase margin; still clearly false
+G1254	RESTORE	-	high	'can seldom correct' is garbled
+G1255	RESTORE	-	high	'is expected to be addressed' is garbled
+G1256	RESTORE	-	high	softened claim arguably true up to a point; explanation argues against 'always'
+G1257	KEEP	-	high	higher gain reduces stability margins; 'generally improves both' clearly false
+G1258	RESTORE	-	high	softened claim arguably true within the stable range; explanation argues against 'always'
+G1259	KEEP	-	medium	'measure the same aspect' unchanged and false; explanation fits
+G1260	RESTORE	-	high	'P-primarily controller' is garbled
+G1261	KEEP	-	high	approximation is worst at the corner; 'exact at corner' still false
+G1262	RESTORE	-	high	'very likely to remain stable' arguable; explanation argues against a guarantee
+G1263	KEEP	-	medium	false reason ('depend on the specific transfer function') unchanged; explanation fits
+G1264	RESTORE	-	high	softened claim arguable: generic systems are both controllable and observable
+G1265	KEEP	-	medium	'no effect on performance' unchanged and false; explanation fits
+G1266	RESTORE	-	high	softened claim arguable; explanation argues feedback can destabilize, against 'always'
+G1267	RESTORE	-	high	softened claim arguably true; explanation argues against universal benefit
+G1268	RESTORE	-	high	softened claim arguable; explanation argues against unconditional accuracy
+G1269	RESTORE	-	high	'is expected to be jointly optimized' is ungrammatical
+G1270	RESTORE	-	high	softened claim can be true: 'most poles' allows a right-half-plane pole
+G1271	RESTORE	-	high	softened claim arguable; explanation argues against sampling as fast as possible always
+G1272	RESTORE	-	high	softened claim arguable; explanation argues against 'always'
+G1273	RESTORE	-	medium	'rarely overshoot' is factually off; explanation says overdamped systems never overshoot
+G1274	KEEP	-	high	critical damping is faster than overdamped; main claim still false
+G1275	RESTORE	-	high	'is expected to meet' arguable; explanation argues against a guarantee
+G1276	RESTORE	-	high	'most positive coefficients ... most its roots' is garbled
+G1277	RESTORE	-	high	softened claim arguably true for ζ below 1; explanation argues against 'always'
+G1278	RESTORE	-	high	'exactly at nearly every frequency' is garbled and factually wrong
+G1279	RESTORE	-	medium	'most frequencies ... everywhere' is muddled; explanation argues against all frequencies
+G1280	KEEP	-	medium	separation fails for nonlinear systems, so 'most dynamical systems' is false; explanation fits
+G1281	RESTORE	-	high	'mainly gives an approximation' is garbled
+G1282	RESTORE	-	medium	'reconstructs mainly the unmeasured states' is muddled; explanation contrasts with 'only'
+G1283	KEEP	-	medium	'exactly one valid set' unchanged and false; explanation fits
+G1284	RESTORE	-	high	softened claim arguably true: identical input-output behavior in most conditions
+G1285	RESTORE	-	medium	'typically unstable' arguable; explanation argues marginal stability exception
+G1286	KEEP	-	high	gain cannot eliminate SSE without integrators; still clearly false
+G1287	RESTORE	-	high	softened claim arguably true; explanation argues against 'regardless of input'
+G1288	KEEP	-	high	no finite gain gives zero step error for Type 0; still false
+G1289	KEEP	-	high	cancellation by e^(+sτ) is non-causal; main claim unchanged and false
+G1290	KEEP	-	medium	suspension bridges are not generally best; explanation fits
+G1291	KEEP	-	medium	strength alone is not generally the deciding property; explanation fits
+G1292	KEEP	-	high	thick glue makes weaker joints; still clearly false
+G1293	KEEP	-	high	meshing gears spin in opposite directions; still clearly false
+G1294	RESTORE	-	medium	'typically start at the edge' arguable since many rulers zero at the edge
+G1295	RESTORE	-	high	'mainly one-fifth of the work' is garbled
+G1296	RESTORE	-	high	'created from hardly anything' is garbled
+G1297	KEEP	-	medium	'not for simple tools' unchanged and false; explanation fits
+G1298	RESTORE	-	high	softened claim arguable; explanation concedes shock is unlikely
+G1299	KEEP	-	high	most engineers work without a PE license; still false
+G1300	RESTORE	-	high	'meets most regulations' muddles the point; explanation is about codes as minimums
+G1301	RESTORE	-	high	softened claim arguable; explanation says the better choice depends
+G1302	RESTORE	-	high	'is expected to also increase speed' is garbled
+G1303	RESTORE	-	high	softened claim arguably true on performance; explanation argues against 'always'
+G1304	RESTORE	-	high	'can seldom be tested' is garbled
+G1305	RESTORE	-	high	'by definition usually' and 'should counteract' are garbled
+G1306	RESTORE	-	high	softened claim arguable; explanation argues relationship is not monotonic
+G1307	RESTORE	-	high	softened claim arguably true for streamlined bodies; explanation argues against 'always'
+G1308	RESTORE	-	high	softened claim arguably true: f never rises with Re on Moody chart
+G1309	RESTORE	-	high	'should be turbulent' is garbled
+G1310	RESTORE	-	high	'mainly liquids' arguable; explanation argues against 'only'
+G1311	KEEP	-	high	denser fluid always gives smaller height; still clearly false
+G1312	RESTORE	-	high	'expected to be ... in most respects' arguable; explanation argues ALL groups must match
+G1313	RESTORE	-	high	'guarantees ... is expected to' is garbled
+G1314	RESTORE	-	medium	softened claim arguable: for gases Pr near 1 makes lengths roughly equal

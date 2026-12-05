@@ -56,7 +56,7 @@ Start from b = 80%, r = 4% and g = 2% and iterate bₜ₊₁ = bₜ(1 + r)/(1 + 
   answer: 1
   explanation: "The primary surplus (or deficit) excludes interest payments because interest is determined by past borrowing decisions and bond market conditions — it cannot be changed by this year's policy choices. The primary balance is what policymakers can actually control through spending and tax decisions. A government can run a primary surplus (spending < revenue, excluding interest) while still running an overall deficit if interest payments are large enough. This distinction is crucial for assessing fiscal effort versus inherited debt burden."
 
-- question: "A government that runs a perfectly balanced budget (total spending equals total revenues) will generally keep its debt-to-GDP ratio stable."
+- question: "A government that runs a perfectly balanced budget (total spending equals total revenues) will always keep its debt-to-GDP ratio stable."
   type: true-false
   answer: false
   explanation: "A 'balanced budget' in the overall sense (including interest payments) is different from a zero primary deficit. If the overall budget balances, interest payments are being covered by current revenues — meaning the government is running a primary surplus equal to its interest payments. However, even with a zero primary deficit (excluding interest), if r > g, the debt-to-GDP ratio still rises via the snowball effect. The common confusion is equating 'balanced budget' with 'stable debt'. With an overall balance the debt stock stays fixed, so the ratio falls whenever nominal GDP grows; it is a zero primary balance that holds the ratio steady, and only when r = g."

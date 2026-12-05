@@ -7,3 +7,7 @@ G0738	GB06	confirmed: duration-greedy picks B then C (no overlap), also 2; stem 
 G0883	GB07	explanation's 'Partition has no PTAS' is wrong for the min-larger-part version, which has an FPTAS; stem still false
 G1396	GB10	explanation wrong: equal masses, one at rest loses half KE; restore stem after fix
 G1431	GB10	explanation doubtful: equal fractional loss on larger turbine work cuts net work more
+G1237	GB09	explanation wrong: series RLC can give voltage gain about Q at resonance; only power gain impossible
+G1276	GB09	restore stem; explanation wrong: s⁴+s³+2s²+s+1 = (s²+1)(s²+s+1) has imaginary-axis roots, not RHP
+G1277	GB09	restore stem; explanation wrong: fastest 2% settling is near ζ≈0.78, not ζ=1; contradicts G1273
+G1285	GB09	restore stem; explanation wrong: marginally stable systems are not BIBO stable; resonant input gives unbounded output

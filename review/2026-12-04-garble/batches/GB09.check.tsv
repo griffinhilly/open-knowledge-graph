@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G1169	RESTORE	-	Y	'typically better' arguable via value premium; explanation argues against 'always'
+G1170	RESTORE	-	Y	'is expected to have' garbled; original 'must' false per C − P = S − PV(K)
+G1171	RESTORE	-	Y	diversification does remove most single-stock risk; softened arguably true
+G1172	RESTORE	-	Y	'generally better' arguable; explanation argues context-dependence
+G1173	RESTORE	-	Y	'should have made' garbled
+G1174	RESTORE	-	Y	'typically' arguably true; explanation argues against 'always'
+G1175	KEEP	-	Y	constant-volatility claim still false; explanation fits
+G1176	REWRITE	Increasing government spending always raises real GDP by more than the initial increase, regardless of how close the economy is to full employment.	Y	original true inside simple model; rewrite false for explanation's capacity reason
+G1177	RESTORE	-	Y	'exactly ... because most' incoherent
+G1178	RESTORE	-	Y	explanation argues deflation 'can' harm; softened arguable
+G1179	KEEP	-	Y	complete crowding out as normal outcome still false
+G1180	RESTORE	-	Y	explanation calls it debated; softened arguable
+G1181	RESTORE	-	Y	explanation argues against 'always'; softened arguable
+G1182	RESTORE	-	Y	'guarantees ... generally' garbled
+G1183	RESTORE	-	Y	original cleanly false; softened loosely arguable
+G1184	RESTORE	-	Y	'does hardly anything' awkward; explanation is about doing nothing
+G1185	RESTORE	-	Y	softened arguably true in the short run
+G1186	RESTORE	-	Y	softened arguably true in textbook model
+G1187	KEEP	-	Y	'fixed constant' still false; explanation fits
+G1188	RESTORE	-	Y	'maximum output if most resources' incoherent
+G1189	RESTORE	-	Y	'maximum output if most workers' incoherent
+G1190	KEEP	-	Y	CPI and PCE regularly diverge; clearly false
+G1191	RESTORE	-	Y	'mainly traded goods' arguable
+G1192	RESTORE	-	Y	'can seldom' garbled
+G1193	RESTORE	-	Y	softened arguably true
+G1194	KEEP	-	Y	surplus still below full-information level; explanation fits
+G1195	REWRITE	A country that is significantly more efficient at producing every good can hold comparative advantage in all of them against the same partner.	Y	original possible with many goods; rewrite matches explanation
+G1196	RESTORE	-	Y	tangency is the general case; softened true
+G1197	RESTORE	-	Y	'expected to be consistent' vague; explanation argues against guarantee
+G1198	RESTORE	-	Y	'most firm' ungrammatical
+G1199	RESTORE	-	Y	'mainly slightly' and 'can seldom' garbled
+G1200	RESTORE	-	Y	'guarantees that most' muddled
+G1201	RESTORE	-	Y	'usually shut down' arguable
+G1202	RESTORE	-	Y	'expected to reach' vague
+G1203	RESTORE	-	Y	'most income levels' arguable
+G1204	KEEP	-	Y	false reason (diminishing marginal utility) unchanged
+G1205	RESTORE	-	Y	'generally earn profit' arguably true
+G1206	KEEP	-	Y	clearly false; explanation fits
+G1207	KEEP	-	Y	maximizing markup still false; explanation fits
+G1208	KEEP	-	Y	full insurance still not optimal under moral hazard
+G1209	RESTORE	-	Y	'Most Nash equilibrium is' ungrammatical
+G1210	RESTORE	-	Y	'eliminates most deadweight loss' arguably true
+G1211	RESTORE	-	Y	'primarily when they can seldom' garbled
+G1212	RESTORE	-	Y	'generally tend toward collusion' arguable
+G1213	RESTORE	-	Y	'most of the alternatives' muddled
+G1214	RESTORE	-	Y	'no preferences at most' garbled
+G1215	RESTORE	-	Y	'usually harms' arguable
+G1216	RESTORE	-	Y	softened arguably true at the same point
+G1217	RESTORE	-	Y	'most resource' garbled
+G1218	RESTORE	-	Y	'is expected to be offset' awkward
+G1219	RESTORE	-	Y	'is expected to be earning' garbled
+G1220	RESTORE	-	Y	'is expected to also exhibit' vague
+G1221	KEEP	-	Y	'shut down whenever negative profits' still false
+G1222	RESTORE	-	Y	'most bundle' ungrammatical
+G1223	RESTORE	-	Y	'most of the stabilization' half-true; explanation says neither alone suffices
+G1224	RESTORE	-	Y	softened arguably true at equal voltage
+G1225	KEEP	-	Y	current is conserved; clearly false
+G1226	KEEP	-	Y	source never sets current; clearly false
+G1227	RESTORE	-	Y	'usually zero ... cancel substantially' incoherent
+G1228	KEEP	-	Y	AND/OR not CMOS primitives; explanation fits
+G1229	RESTORE	-	Y	'most aspect' ungrammatical
+G1230	KEEP	-	Y	active RC generally preferred below MHz; clearly false
+G1231	RESTORE	-	Y	'most frequencies' arguable on log axis
+G1232	KEEP	-	Y	signs always opposite; clearly false
+G1233	RESTORE	-	Y	'you is expected to' ungrammatical
+G1234	KEEP	-	Y	maximum at R_L = R_th; clearly false
+G1235	RESTORE	-	Y	'wires is expected to' ungrammatical
+G1236	RESTORE	-	Y	'largely unattenuated' true well below cutoff
+G1237	JUDGE	-	Y	explanation wrong: series RLC can give voltage gain about Q at resonance; only power gain impossible
+G1238	RESTORE	-	Y	'should' turns claim into advice
+G1239	RESTORE	-	Y	'usually cancel ... for any AC circuit' muddled
+G1240	RESTORE	-	Y	'most of the information' true
+G1241	RESTORE	-	Y	'usually reduces' hedges the part explanation affirms
+G1242	RESTORE	-	Y	'generally better' arguable
+G1243	RESTORE	-	Y	'Increasing primarily the capacitance' garbled
+G1244	REWRITE	An underdamped RLC circuit's oscillations keep the same amplitude forever, so its response never settles toward a steady-state value.	Y	original arguably true; rewrite false for explanation's decay reason
+G1245	RESTORE	-	Y	'very likely' arguable
+G1246	RESTORE	-	Y	'typically improves' arguable
+G1247	REWRITE	A complex conjugate pole pair always gives a magnitude response identical to two real poles at ωn, with no resonant peak at any damping ratio.	Y	explanation concedes slope; rewrite false via resonant peak
+G1248	KEEP	-	Y	zeros add phase lead; still false
+G1249	RESTORE	-	Y	'very likely stable' arguable
+G1250	KEEP	-	Y	feedforward cannot handle model variations; still false
+G1251	RESTORE	-	Y	'generally more robust' arguable
+G1252	KEEP	-	Y	improper TF never realizable; clearly false
+G1253	KEEP	-	Y	higher gain typically cuts phase margin; still false
+G1254	RESTORE	-	Y	'can seldom correct' garbled
+G1255	RESTORE	-	Y	'is expected to be addressed' garbled
+G1256	RESTORE	-	Y	'usually improves' arguable
+G1257	KEEP	-	Y	gain does not improve stability; still false
+G1258	RESTORE	-	Y	'usually improves' arguable
+G1259	KEEP	-	Y	'measure the same aspect' still false
+G1260	RESTORE	-	Y	'P-primarily' garbled
+G1261	KEEP	-	Y	largest error at corner; still false
+G1262	RESTORE	-	Y	'very likely' arguable
+G1263	KEEP	-	Y	false reason (contours depend on plant) unchanged
+G1264	RESTORE	-	Y	'very likely observable' arguable
+G1265	KEEP	-	Y	'no effect on performance' still false
+G1266	RESTORE	-	Y	'generally improves stability' arguable
+G1267	RESTORE	-	Y	'usually improves' arguable
+G1268	RESTORE	-	Y	'generally more accurate' arguable
+G1269	RESTORE	-	Y	'is expected to be jointly optimized' ungrammatical
+G1270	RESTORE	-	Y	'most poles' allows an RHP pole; softened can be true
+G1271	RESTORE	-	Y	'generally improves' arguable
+G1272	RESTORE	-	Y	'generally improves' arguable
+G1273	RESTORE	-	Y	'rarely overshoot' wrong; explanation says never
+G1274	KEEP	-	Y	critical damping faster than overdamped; still false
+G1275	RESTORE	-	Y	'expected to meet' arguable
+G1276	JUDGE	-	N	restore stem; explanation wrong: s⁴+s³+2s²+s+1 = (s²+1)(s²+s+1) has imaginary-axis roots, not RHP
+G1277	JUDGE	-	N	restore stem; explanation wrong: fastest 2% settling is near ζ≈0.78, not ζ=1; contradicts G1273
+G1278	RESTORE	-	Y	'exactly at nearly every frequency' garbled
+G1279	RESTORE	-	Y	'most frequencies ... everywhere' muddled
+G1280	RESTORE	-	N	explanation argues 'not a universal truth', against 'all'; 'most ... linear, nonlinear' list reads muddled
+G1281	RESTORE	-	Y	'mainly gives an approximation' garbled
+G1282	RESTORE	-	Y	'mainly the unmeasured' muddled
+G1283	KEEP	-	Y	'exactly one valid set' still false
+G1284	RESTORE	-	Y	'most operating conditions' arguably true
+G1285	JUDGE	-	N	restore stem; explanation wrong: marginally stable systems are not BIBO stable; resonant input gives unbounded output
+G1286	KEEP	-	Y	gain alone cannot eliminate SSE; clearly false
+G1287	RESTORE	-	Y	'generally improve' arguable
+G1288	KEEP	-	Y	no finite gain gives zero error; still false
+G1289	KEEP	-	Y	e^(+sτ) non-causal; main claim still false
+G1290	KEEP	-	Y	suspension not generally best; explanation fits
+G1291	KEEP	-	Y	strongest not generally best; explanation fits
+G1292	KEEP	-	Y	thick glue weakens joints; still false
+G1293	KEEP	-	Y	meshing gears spin opposite; still false
+G1294	RESTORE	-	Y	'typically start at edge' arguable
+G1295	RESTORE	-	Y	'mainly one-fifth' garbled
+G1296	RESTORE	-	Y	'from hardly anything' garbled
+G1297	RESTORE	-	N	'mainly important for power tools' arguably true; explanation 'All tools can cause injuries' argues against 'only'
+G1298	RESTORE	-	Y	'mostly safe' arguable; explanation concedes shock unlikely
+G1299	KEEP	-	Y	most engineers lack a PE; still false
+G1300	RESTORE	-	Y	'most regulations' muddles the point
+G1301	RESTORE	-	Y	'typically' arguable; explanation says it depends
+G1302	RESTORE	-	Y	'is expected to also increase' garbled
+G1303	RESTORE	-	Y	'typically worse' arguable
+G1304	REWRITE	A design requirement that cannot be tested is still a well-written requirement, as long as it states the design goal clearly.	N	original arguably true: explanation concedes untestable items can serve as goals; 'can seldom' garbled
+G1305	RESTORE	-	Y	'usually ... should counteract' garbled
+G1306	RESTORE	-	Y	'generally' arguable; explanation says non-monotonic
+G1307	RESTORE	-	Y	'typically' arguably true for streamlined bodies
+G1308	RESTORE	-	Y	'generally decreases' arguably true
+G1309	RESTORE	-	Y	'should be turbulent' garbled
+G1310	RESTORE	-	Y	'mainly liquids' arguable
+G1311	KEEP	-	Y	denser fluid gives smaller height; clearly false
+G1312	RESTORE	-	Y	'most relevant respects' arguable; explanation demands all groups
+G1313	RESTORE	-	Y	'guarantees ... is expected to' garbled
+G1314	RESTORE	-	Y	'generally equal' arguable for gases with Pr near 1

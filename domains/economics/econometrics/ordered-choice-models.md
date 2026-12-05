@@ -59,7 +59,7 @@ Draw the latent density of y* with the thresholds marked as vertical lines, so e
   answer: true
   explanation: "This is exactly the parallel regression (proportional odds) assumption: the β coefficients are constant across all thresholds. Intuitively, a one-unit increase in x shifts the latent propensity by β regardless of whether you're comparing 'category 1 vs. 2+' or 'categories 1–4 vs. 5.' Only the intercepts (threshold values μ) differ across comparisons. When this assumption fails — when the effect of a predictor changes depending on which transition you're examining — you need a generalized ordered logit with threshold-specific slopes."
 
-- question: "In ordered logit, a variable with a positive coefficient generally increases the probability of the highest outcome category."
+- question: "In ordered logit, a variable with a positive coefficient always increases the probability of the highest outcome category."
   type: true-false
   answer: true
   explanation: "True. The probability of the top category is P(y = J) = 1 − F(μ_{J−1} − x'β), which rises whenever x'β rises, so a positive coefficient always raises it. By the same logic it always lowers the probability of the lowest category. The ambiguity is in the middle categories: a positive shift in the latent index can raise or lower the probability of an intermediate category, depending on where the index sits relative to that category's thresholds. Always compute category-specific marginal effects for those."

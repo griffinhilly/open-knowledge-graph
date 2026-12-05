@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1023	RESTORE	-	high	softened claim true: magnetosphere mostly protects; explanation argues against 'completely'
+G1024	KEEP	-	high	still false: no single gas typically confirms life; explanation fits
+G1025	RESTORE	-	medium	arguable: large craters skew older; explanation's counterexample targets 'always'
+G1026	RESTORE	-	high	'usually' arguable since gradient tracks heat flow; explanation rebuts 'always'
+G1027	RESTORE	-	medium	'should' readable as 'probably do'; explanation rebuts necessity ('must')
+G1028	RESTORE	-	high	'mainly rainfall can produce' awkward; explanation argues against 'only'
+G1029	RESTORE	-	high	garbled: 'mainly a minor role'
+G1030	RESTORE	-	medium	'greenhouse effect impractical' reads oddly; original clean
+G1031	RESTORE	-	high	'most large impacts net contributors' arguable; explanation rebuts 'all'
+G1032	RESTORE	-	high	'seldom had ... early' garbled; explanation rebuts 'never'
+G1033	RESTORE	-	medium	'usually' arguable; explanation shows only that phase changes can also cause them
+G1034	RESTORE	-	high	garbled: 'is expected to therefore have'
+G1035	RESTORE	-	high	softened claim arguable: many resonances do stabilize
+G1036	RESTORE	-	high	'substantially stable' is true; explanation argues against 'completely'
+G1037	REWRITE	A planet with a higher average albedo than another planet will always have the lower surface temperature of the two.	medium	both versions arguably true: topic itself computes equilibrium temperature falling as albedo rises
+G1038	RESTORE	-	medium	'generally' lower for a similar planet is arguably true; explanation rebuts 'always'
+G1039	RESTORE	-	high	garbled: 'primary significant process'
+G1040	RESTORE	-	high	softened claim true: most asteroids are undifferentiated
+G1041	REWRITE	All terrestrial planets (Earth, Mars, Venus, Mercury) have Earth-like interiors, with similar relative core sizes and similar present-day interior activity.	medium	original arguably true: explanation concedes all share core-mantle-crust layering
+G1042	RESTORE	-	high	'generally' arguable; explanation rebuts 'always'
+G1043	RESTORE	-	high	'expected to remain stable' arguable; explanation rebuts a guarantee
+G1044	RESTORE	-	high	garbled: 'can primarily form if'
+G1045	RESTORE	-	high	softened claim arguably true; explanation rebuts 'always'
+G1046	KEEP	-	high	still false: tidal heating falls with distance
+G1047	RESTORE	-	high	softened claim true: most moons migrate outward
+G1048	RESTORE	-	high	garbled: 'would seldom reach zero'
+G1049	KEEP	-	medium	still false: outgassing rate is not constant; explanation fits
+G1050	RESTORE	-	medium	'should' readable as 'probably is'; explanation rebuts necessity
+G1051	KEEP	-	high	false part (variance vs covariance) untouched; 'should offer' reads fine
+G1052	RESTORE	-	high	'typically a warning sign' arguable; explanation rebuts 'always'
+G1053	RESTORE	-	high	'is expected to ... most future periods' muddled
+G1054	RESTORE	-	high	'mostly captured ... with no spillover' self-contradictory; 'mostly' arguably true
+G1055	RESTORE	-	medium	'irrelevant at most horizons' muddles the short-run versus long-run contrast
+G1056	KEEP	-	medium	still false: rate channel is highly uneven across categories
+G1057	KEEP	-	high	still false: 'fixed constant' contradicted by large variation
+G1058	RESTORE	-	medium	explanation rebuts a guarantee; 'very likely' vaguer, saddle-path convergence arguable
+G1059	KEEP	-	high	still false: on-the-job search disperses wages
+G1060	RESTORE	-	high	garbled: 'exhausted most its policy tools'
+G1061	KEEP	-	high	still false: standard open-market operations lose traction at the ZLB
+G1062	KEEP	-	medium	still false: 'regardless of risk preferences and correlation' carries the error
+G1063	KEEP	-	high	still false: players never observe others' types
+G1064	RESTORE	-	high	garbled: 'most three measures'
+G1065	REWRITE	Conditional factor demand and Marshallian (unconditional) input demand answer the same question, so they give the same input quantities at every output level.	medium	original arguably true: the two coincide at the profit-maximizing optimum
+G1066	RESTORE	-	high	'most points are Pareto efficient' misstates the definition
+G1067	RESTORE	-	high	garbled: 'can seldom be derived'
+G1068	KEEP	-	medium	still false: rule ignores input prices
+G1069	KEEP	-	high	still false: duality means identical information
+G1070	RESTORE	-	high	'mostly separate' arguable; explanation rebuts separateness
+G1071	KEEP	-	medium	still false: convexity in u is not the property; explanation fits
+G1072	REWRITE	In a game of perfect information, every information set contains exactly one node, so every Nash equilibrium of its normal form is also subgame perfect.	medium	original true: extensive and normal form share Nash equilibria; explanation is about SPE
+G1073	RESTORE	-	high	'mainly relevant' arguable; explanation rebuts 'only'
+G1074	KEEP	-	high	still false: mechanisms exist; 'no mechanism' remains
+G1075	KEEP	-	high	still false: NSD does not constrain cross effects
+G1076	RESTORE	-	medium	explanation rebuts 'only'; 'mainly sellers ... willing' awkward
+G1077	KEEP	-	medium	still false: seller self-selection defeats average pricing
+G1078	RESTORE	-	high	'nearly every' vague and arguable; explanation rebuts the universal claim
+G1079	RESTORE	-	high	garbled: 'Most Nash equilibrium ... is'
+G1080	RESTORE	-	high	'seldom reached' sets have positive probability, so softened claim is true
+G1081	RESTORE	-	high	'typically more efficient' arguable; explanation says neither dominates
+G1082	RESTORE	-	medium	'generally' and 'most ... purely' muddle; explanation rebuts 'always'
+G1083	KEEP	-	medium	still false: price exceeds marginal cost in the long run
+G1084	KEEP	-	medium	still false: weighting underweights probabilities above about one third
+G1085	RESTORE	-	high	'typically' arguable: WARP suffices with two goods
+G1086	KEEP	-	medium	still false: the principle makes no practicality claim
+G1087	KEEP	-	medium	still false: no distortion at the top
+G1088	RESTORE	-	high	garbled: 'total combined payoffs for most players'
+G1089	RESTORE	-	high	garbled: 'in most pairwise comparison'
+G1090	RESTORE	-	high	garbled: 'most player's strategy ... nearly every decision node'
+G1091	RESTORE	-	high	'typically ... for any' contradictory; explanation rebuts 'always'
+G1092	RESTORE	-	high	'most markets clear' misstates Walrasian equilibrium
+G1093	KEEP	-	high	still false: 'unambiguously welfare-improving' remains
+G1094	KEEP	-	high	still false: higher rates worsen adverse selection
+G1095	RESTORE	-	high	softened claim arguably true: GDP correlates with human development
+G1096	RESTORE	-	high	'typically more credible' arguably true
+G1097	RESTORE	-	high	garbled: 'most five commodity prices'
+G1098	KEEP	-	medium	still false: aid raises spending only 30-50 cents per dollar
+G1099	RESTORE	-	high	'most forms' arguable; explanation rebuts 'all'
+G1100	RESTORE	-	medium	'most major MFIs' claim arguable; explanation says 'false on both counts'
+G1101	RESTORE	-	high	garbled: 'exactly 50% of most income'
+G1102	KEEP	-	medium	still false: Kuznets support is weak, not strong
+G1103	RESTORE	-	high	'usually ... most members' arguable; explanation rebuts 'all'
+G1104	RESTORE	-	medium	'typically converge' arguable; explanation rebuts 'always'
+G1105	RESTORE	-	medium	'rarely develops' near the truncation idea; explanation rebuts 'never'
+G1106	RESTORE	-	high	softened claim true: adjusted R² is typically between 0 and 1
+G1107	RESTORE	-	high	'generally gets closer' arguable; explanation rebuts 'always'
+G1108	RESTORE	-	medium	'should' as advice arguably true; explanation rebuts 'must'
+G1109	RESTORE	-	high	softened claim true: including k-1 dummies is fine
+G1110	RESTORE	-	high	'generally better' arguable; explanation rebuts 'always'
+G1111	KEEP	-	high	still false: a near-1 p-value signals a weak test
+G1112	RESTORE	-	high	garbled: 'believe primarily a sparse subset'
+G1113	KEEP	-	medium	still false: consistency does not imply unbiasedness; 'should' keeps the inference
+G1114	KEEP	-	high	still false: F-test can reject despite insignificant t-tests
+G1115	RESTORE	-	high	'generally more efficient' arguable; explanation rebuts 'always'
+G1116	KEEP	-	medium	still false: 'not just time-invariant' keeps the error
+G1117	RESTORE	-	medium	'most forms' arguable; explanation rebuts 'all'
+G1118	RESTORE	-	high	garbled: 'most efficient among most unbiased estimators'
+G1119	KEEP	-	medium	still false: just-identified GMM needs no weighting step
+G1120	RESTORE	-	high	'usually better' arguable; explanation rebuts 'always'
+G1121	KEEP	-	high	still false: logit marginal effects vary with p
+G1122	RESTORE	-	medium	'typically a critical problem' arguable; explanation rebuts 'always'
+G1123	RESTORE	-	high	'typically improves' arguable; explanation rebuts 'always'
+G1124	KEEP	-	medium	still false: AME and MEM differ in every logit or probit model
+G1125	RESTORE	-	high	key is true; explanation says 'always raises it', matching the original
+G1126	KEEP	-	high	still false: J-test cannot prove exclusion
+G1127	RESTORE	-	high	'typically more precise' arguable; explanation rebuts 'always'
+G1128	RESTORE	-	medium	'most sources' arguable; explanation rebuts 'all'
+G1129	RESTORE	-	medium	'usually better' vague; explanation rebuts 'always'
+G1130	RESTORE	-	high	'expected to be unbiased' muddled; explanation rebuts a guarantee
+G1131	RESTORE	-	high	garbled: 'mainly consistent if'
+G1132	RESTORE	-	high	garbled: 'most else equal'
+G1133	RESTORE	-	high	'typically more accurate' arguable; explanation rebuts 'always'
+G1134	RESTORE	-	high	softened claim matches explanation: robust SEs tend to be larger
+G1135	KEEP	-	medium	still false: large datasets do not eliminate selection bias
+G1136	RESTORE	-	high	explanation itself says clustered SEs are typically larger
+G1137	RESTORE	-	high	'is expected to be first-differenced' awkward; explanation rebuts 'must'
+G1138	KEEP	-	medium	still false: J-test cannot fully verify validity
+G1139	RESTORE	-	medium	'most horizons' arguable; explanation rebuts 'all horizons'
+G1140	KEEP	-	medium	still false: 'whether or not ... change over time' keeps the error
+G1141	KEEP	-	high	still false: the calls are worth exactly the same
+G1142	KEEP	-	high	still false: early exercise right is worth zero
+G1143	RESTORE	-	medium	'is expected to be used' awkward; original clean
+G1144	KEEP	-	medium	still false: spreads never reach zero
+G1145	RESTORE	-	high	garbled: 'can seldom default'
+G1146	RESTORE	-	high	garbled: 'most else equal'
+G1147	KEEP	-	medium	still false: no protection from large or nonparallel shifts
+G1148	KEEP	-	medium	still false: same-duration portfolios diverge when the curve twists
+G1149	KEEP	-	high	still false: equal only at par
+G1150	KEEP	-	medium	still false: idiosyncratic risk earns no premium
+G1151	KEEP	-	medium	still false: correlations spike in crashes
+G1152	KEEP	-	medium	still false: beta is not total variability
+G1153	RESTORE	-	high	'typically preferable' arguable; explanation says neither is superior
+G1154	RESTORE	-	high	'mainly default probability' arguable; explanation rebuts 'only'
+G1155	RESTORE	-	high	'usually' arguable; explanation rebuts 'always'
+G1156	REWRITE	In the Gordon Growth Model, a firm that raises its growth rate by retaining more of its earnings will always command a higher stock price.	medium	original arguably true under 'all else equal'; explanation concedes this
+G1157	RESTORE	-	high	'usually reduces' arguable; explanation rebuts 'always'
+G1158	KEEP	-	medium	still false: identical VaR says nothing about tails
+G1159	RESTORE	-	high	garbled: 'mainly a minor effect ... mainly affects'
+G1160	KEEP	-	high	still false: only zero-coupon duration equals maturity
+G1161	KEEP	-	medium	still false: no upfront payment at inception
+G1162	KEEP	-	medium	still false: the curve's shape changes
+G1163	KEEP	-	medium	still false: 'no further risk management is required' remains
+G1164	REWRITE	In real markets, all options on the same underlying asset with the same expiration date trade at the same implied volatility, as Black-Scholes assumes.	medium	both versions true per Black-Scholes theory; explanation concedes this, then refutes practice
+G1165	RESTORE	-	high	'typically increases' arguable; explanation rebuts 'always'
+G1166	RESTORE	-	high	'generally' arguable; explanation rebuts 'always'
+G1167	RESTORE	-	medium	'mainly needs' muddled; explanation rebuts 'only'
+G1168	RESTORE	-	high	garbled: 'generally exactly'

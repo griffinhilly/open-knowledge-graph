@@ -63,7 +63,7 @@ Start with surface-to-volume ratio, 3/R for a sphere. Mars (R ≈ 3,390 km) has 
   answer: false
   explanation: "Magma can still rise through a single rigid lid, so stagnant-lid planets can keep erupting and outgassing. Mars is thought to have had a stagnant lid for most of its history, yet its large volcanoes erupted long after the lid formed. What the transition ends is the recycling of the lithosphere. Outgassing then tends to weaken as the interior cools, rather than stopping at once. The Moon and Mercury show the end state: they cooled early and have little or no geologically recent volcanism."
 
-- question: "The Moon and Mars are in stagnant-lid convective regimes today because they seldom had sufficient internal heat to drive mantle convection early in their histories."
+- question: "The Moon and Mars are in stagnant-lid convective regimes today because they never had sufficient internal heat to drive mantle convection early in their histories."
   type: true-false
   answer: false
   explanation: "Both the Moon and Mars did have vigorous convection and volcanic activity early in solar system history — evidence includes ancient volcanic terrain on Mars and the lunar maria formed by early basaltic flooding. They are in stagnant-lid regimes today not because they lacked initial heat, but because they cooled faster than Earth due to their smaller size. The transition from mobile-lid to stagnant-lid is a natural evolutionary outcome of planetary cooling, not evidence of never having convected."
