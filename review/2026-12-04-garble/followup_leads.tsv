@@ -1,0 +1,5 @@
+alternation-in-turing-machines.md	Core Idea notation garbled: "Sigma_k(DTIME(n^k)) = ATIME(n^k) with k-1 alternations"
+definable-closure-independence.md	MC1 keys "acl but not dcl" for b among 3 solutions; b could be in dcl(A) via another formula (stem underspecified)
+equalizers-and-coequalizers.md	Explainer: in Grp the cokernel is B over the normal closure of im(phi), not B/im(phi)
+symmetric-monoidal-categories.md	unverified claim about module categories over noncommutative rings
+PATTERN: "double dissociation"	29 files mention it; older text in cognitive neuroscience misused it for single dissociations or imaging contrasts in 5 files (L248/L249 checkers). Review the rest in a pattern pass.
