@@ -56,7 +56,7 @@ Draw a transcription factor as two separate blocks, a DNA-binding domain and an 
   answer: 1
   explanation: "This is the central insight of combinatorial control. If n transcription factors can each be present or absent, 2^n distinct combinations are possible — far more combinations than the number of factors themselves. Each combination activates a distinct gene expression profile. A liver cell and a neuron carry identical DNA but express different sets of transcription factors, which in turn activate different target genes through their combinatorial interactions at enhancers and promoters. This principle explains how developmental complexity scales without requiring a unique protein for every cell fate."
 
-- question: "A master regulator like MyoD directly activates nearly every muscle-specific gene by independently binding the promoter of each gene and recruiting RNA polymerase."
+- question: "A master regulator like MyoD directly activates every muscle-specific gene by independently binding the promoter of each gene and recruiting RNA polymerase."
   type: true-false
   answer: false
   explanation: "Master regulators do not act alone at each target. MyoD binds E-boxes directly at many muscle genes, but it binds as a heterodimer with E proteins, and it also switches on downstream transcription factors such as myogenin and MEF2, which then join MyoD at many target genes in feed-forward circuits. This layered organization lets a single master regulator coordinate hundreds of genes, many of them with the help of factors it induced."

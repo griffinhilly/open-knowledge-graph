@@ -56,7 +56,7 @@ Predict four lake tanks in order: algae alone, then add zooplankton, then fish t
   answer: 1
   explanation: "The 'ecology of fear' component of trophic cascades is often underappreciated. Even when total predator-caused mortality is modest, prey animals shift habitat use to reduce predation risk. At Yellowstone, elk that previously grazed freely along open riverbanks began avoiding these exposure-prone areas when wolves returned, even at times and locations where wolf density was low. Early studies credited this behavioral shift with much of the vegetation recovery; later work suggests the effect is weaker and more variable, and its size is still debated."
 
-- question: "Trophic cascades demonstrate that direct predator-prey feeding interactions are the primary meaningful pathway through which top predators structure ecosystems."
+- question: "Trophic cascades demonstrate that direct predator-prey feeding interactions are the only meaningful pathway through which top predators structure ecosystems."
   type: true-false
   answer: false
   explanation: "The Yellowstone example shows that behavioral effects — changes in where and how prey animals use habitat in response to predation risk — can be as ecologically significant as direct population reduction. Some researchers also argue that cascades can extend into physical ecosystem structure, for example that wolf restoration changed river channels through vegetation, bank stabilization, and beaver recolonization, though this claim is disputed."

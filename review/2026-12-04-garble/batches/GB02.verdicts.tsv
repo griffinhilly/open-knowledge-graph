@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0147	RESTORE	-	high	garbled: 'can seldom be changed without' muddles the claim
+G0148	KEEP	-	medium	still false: failure is often kinetic; explanation's 'often kinetic' fits 'expected'
+G0149	RESTORE	-	high	'primarily amplifiers' is arguable; 'can seldom integrate' garbled
+G0150	RESTORE	-	high	garbled: 'primarily a minor supporting role'
+G0151	KEEP	-	high	still false: pyrimidines never yield uric acid; explanation fits
+G0152	RESTORE	-	high	'requires primarily two cofactors' awkward; explanation argues all five are indispensable
+G0153	RESTORE	-	high	arguable: Pol II alone transcribes most RNA types
+G0154	RESTORE	-	high	garbled: 'can seldom synthesize it under any circumstances'
+G0155	RESTORE	-	high	arguable: many methylation marks are repressive; explanation argues against 'always'
+G0156	RESTORE	-	high	softened claim is true: active transport usually moves solutes up concentration gradients
+G0157	KEEP	-	medium	still false: APC/C held inactive until checkpoint satisfied; explanation fits
+G0158	KEEP	-	high	still false: carriers never form an open pathway; explanation fits
+G0159	KEEP	-	medium	still false via 'without influencing behavior or fate'; explanation fits
+G0160	KEEP	-	high	still false: CDKs constitutively present, not absent by phase
+G0161	KEEP	-	high	still false: CDK levels constant; explanation fits
+G0162	RESTORE	-	high	garbled: 'can seldom be altered under any circumstances'
+G0163	RESTORE	-	high	'preventing most transport' is true and clashes with 'absolute'
+G0164	RESTORE	-	high	garbled: 'cells that is expected to function'
+G0165	RESTORE	-	high	arguable: cholesterol does rigidify membranes at physiological temperatures
+G0166	RESTORE	-	medium	arguable: IP3 and other intracellular receptors bind internally made signals
+G0167	RESTORE	-	high	softened claim arguable: aerobic respiration is typically preferred
+G0168	RESTORE	-	medium	'mostly new centrosomes' is half-true and muddles the claim
+G0169	KEEP	-	high	still false: Calvin cycle needs ATP and NADPH from light reactions
+G0170	KEEP	-	medium	still false: compartmentalization serves many purposes; explanation fits
+G0171	KEEP	-	medium	still false: p53 first induces arrest; apoptosis only if irreparable
+G0172	RESTORE	-	high	garbled grammar ('proteins is expected') and arguable
+G0173	RESTORE	-	high	arguable: most eukaryotic cells do have a nucleus and mitochondria
+G0174	RESTORE	-	high	arguable: many methylation marks are repressive; explanation argues against 'always'
+G0175	KEEP	-	medium	still false: oxaloacetate regenerated each turn; 'should' keeps the meaning
+G0176	RESTORE	-	high	arguable: autophagy is induced mainly by starvation; explanation argues against 'only'
+G0177	KEEP	-	high	still false via 'no effect' of 3D position; explanation fits
+G0178	RESTORE	-	high	explanation argues 'can differ', countering 'always' not 'usually'
+G0179	KEEP	-	high	still false: Calvin cycle runs mainly in daylight
+G0180	KEEP	-	medium	still false: membrane is not uniformly fluid; explanation fits
+G0181	RESTORE	-	medium	'affecting primarily a handful' awkward; original 'only' is cleaner
+G0182	KEEP	-	medium	still false: SER present in all cells, not absent in most
+G0183	RESTORE	-	medium	'affects primarily a small fraction' awkward; original is cleaner
+G0184	KEEP	-	high	still false: differentiation silences genes and deletes none
+G0185	KEEP	-	medium	still false: constitutive secretion is the default in all cells
+G0186	KEEP	-	high	still false: error rate is 1 in 10,000, not 1 in 100
+G0187	RESTORE	-	high	explanation argues against 'only waste storage'; 'primarily' is arguable
+G0188	RESTORE	-	high	garbled: 'at most three positions' makes the claim trivially true
+G0189	RESTORE	-	high	garbled: 'can seldom radiate' after 'necessary condition'
+G0190	RESTORE	-	high	arguable: for many short-lived species juvenile survival matters more
+G0191	RESTORE	-	high	garbled: 'can mainly occur'
+G0192	RESTORE	-	high	explanation argues 'can differ dramatically', countering 'always' not 'generally'
+G0193	KEEP	-	medium	still false: different selective pressures; explanation fits
+G0194	RESTORE	-	high	arguable: classic coevolution examples are pairwise
+G0195	RESTORE	-	high	arguable: many studies support a diversity-stability link
+G0196	RESTORE	-	high	arguable: from high disturbance, reduction raises diversity; explanation counters 'always'
+G0197	RESTORE	-	high	garbled: 'presence-primarily' breaks the technical term 'presence-only'
+G0198	RESTORE	-	high	'is expected to defend' awkward; explanation speaks of complete separation
+G0199	RESTORE	-	high	explanation gives counterexamples to 'always', not to 'typically'
+G0200	RESTORE	-	high	garbled: 'Most ecosystem'
+G0201	RESTORE	-	medium	'fully described' by cataloging 'most' species reads as incoherent
+G0202	RESTORE	-	high	arguable: softened view fits stress-gradient limits on facilitation
+G0203	RESTORE	-	high	arguable: selection often drives differentiation; explanation counters 'always'
+G0204	KEEP	-	medium	still false: discordant gene trees are not errors; explanation fits
+G0205	KEEP	-	high	still false: drift is fitness-blind
+G0206	RESTORE	-	high	garbled: 'few can occur'
+G0207	KEEP	-	medium	still false: invaders are often ordinary at home (enemy release)
+G0208	RESTORE	-	high	garbled: 'most real speciation event'
+G0209	RESTORE	-	high	explanation says neither automatically trumps; 'generally' is arguable
+G0210	KEEP	-	high	true-key row coherent: 'generally smaller' matches explanation; restoring 'always' would break it
+G0211	KEEP	-	high	still false: Bayesian yields a posterior tree set and is slower than ML
+G0212	KEEP	-	medium	still false: r and K are strategies, not a fitness ranking
+G0213	KEEP	-	medium	still false: density and total count are independent
+G0214	RESTORE	-	high	garbled: 'can seldom go extinct'; also arguably true
+G0215	RESTORE	-	high	arguable: energy is a leading explanation; explanation counters 'only'
+G0216	KEEP	-	medium	still false: direction is reversed; explanation fits
+G0217	KEEP	-	medium	still false: explanation says removal alone typically leads to re-invasion
+G0218	RESTORE	-	high	garbled 'can primarily'; most cases may indeed be allopatric
+G0219	RESTORE	-	high	explanation says sinks 'can' be denser; counters 'always' not 'generally'
+G0220	KEEP	-	medium	still false: looks do not define species under the BSC
+G0221	RESTORE	-	high	first clause true: parasitism typically harms hosts
+G0222	KEEP	-	medium	still false: cascade strength varies with food web complexity
+G0223	RESTORE	-	high	arguable; explanation says behavioral effects 'can be as' significant
+G0224	RESTORE	-	high	garbled: 'loses primarily about twice'
+G0225	KEEP	-	high	still false: selection is a local hill-climber; no inevitable global peak
+G0226	KEEP	-	medium	still false: only one copy diverges
+G0227	RESTORE	-	high	true in large populations; explanation counters 'always'
+G0228	RESTORE	-	high	arguable: directional and purifying selection typically reduce variation
+G0229	RESTORE	-	high	arguable: many inversions spread neutrally; explanation counters 'never'
+G0230	RESTORE	-	high	arguable: most synonymous changes have tiny effects; 'can seldom' awkward
+G0231	RESTORE	-	medium	arguable: distant similarity often is convergent; explanation counters 'must'
+G0232	RESTORE	-	high	explanation argues 'do not block all change', against 'all'
+G0233	RESTORE	-	medium	'rarely plateaus' arguable for typical comparisons; explanation says it always saturates
+G0234	RESTORE	-	high	arguable: high recombination generally correlates with diversity
+G0235	RESTORE	-	high	arguable: selection typically dominates in large populations
+G0236	KEEP	-	medium	still false: modules share toolkit genes
+G0237	KEEP	-	medium	still false: an ESS is invasion-stable, not group-optimal
+G0238	RESTORE	-	high	arguable: many hold selection primary; explanation counters 'only'
+G0239	RESTORE	-	high	garbled: 'is expected to generally be' and 'can seldom be'
+G0240	KEEP	-	medium	still false: simultaneous maximization is impossible; explanation fits
+G0241	RESTORE	-	high	garbled: 'survive mainly briefly'
+G0242	KEEP	-	high	still false: exaptation is pervasive; minor wording change
+G0243	KEEP	-	medium	still false: mass extinctions are selective
+G0244	KEEP	-	medium	still false: selection reaches local, not global, optima
+G0245	RESTORE	-	high	garbled: 'virtually very likely'
+G0246	RESTORE	-	high	arguable: the majority of loci often match the species tree
+G0247	RESTORE	-	high	garbled: 'most else being equal'
+G0248	RESTORE	-	high	garbled: 'can seldom transfer'
+G0249	RESTORE	-	high	garbled: 'essentially most animals'
+G0250	RESTORE	-	high	garbled: 'most its relatives'
+G0251	RESTORE	-	high	garbled 'can mainly exist'; softened claim is true
+G0252	RESTORE	-	high	garbled and arguable: 'very likely ... across most topologies'
+G0253	KEEP	-	medium	still false: rates vary among genes and lineages
+G0254	RESTORE	-	high	softened claim true: selection mostly eliminates it; 'eliminate it mostly' awkward
+G0255	KEEP	-	high	still false: polyploidy isolates instantly in sympatry
+G0256	RESTORE	-	high	garbled: 'most locus'
+G0257	RESTORE	-	high	garbled grammar: 'differences ... is expected to arise'
+G0258	KEEP	-	medium	still false: both mutations can be neutral or beneficial
+G0259	KEEP	-	medium	still false: s = 1 means zero fitness, not death
+G0260	KEEP	-	medium	still false: alternative splicing makes proteome complexity differ
+G0261	RESTORE	-	medium	softened premise true: most carcinogens are mutagenic; muddies the question
+G0262	KEEP	-	medium	still false: remodelers are targeted, not global
+G0263	KEEP	-	high	still false: explanation says carriers typically have normal phenotypes
+G0264	RESTORE	-	high	arguable: linked loci do yield mainly parental gametes, as explanation notes
+G0265	RESTORE	-	high	arguable: barcodes match most morphological species; explanation addresses cryptic species
+G0266	KEEP	-	high	still false: GCU and GCC both encode alanine
+G0267	KEEP	-	medium	still false: enhancers work in any position or strand
+G0268	RESTORE	-	high	garbled grammar: 'Enhancers is expected'
+G0269	KEEP	-	high	still false: all downstream codons shift
+G0270	KEEP	-	medium	still false: enhancers work at a distance
+G0271	RESTORE	-	high	softened claim true: third-position changes are usually silent
+G0272	RESTORE	-	high	garbled: 'absolutely identical in most living organism'
+G0273	RESTORE	-	medium	arguable: many CFTR alleles cause classic CF; explanation counters 'always'
+G0274	RESTORE	-	high	arguable: 50% usually does reflect different chromosomes; explanation counters 'always'
+G0275	KEEP	-	high	still false: many gene functions remain unknown
+G0276	RESTORE	-	medium	arguable: meiosis adds DMC1, SPO11 and other specific machinery
+G0277	RESTORE	-	high	arguable: far-apart syntenic genes assort independently
+G0278	RESTORE	-	medium	arguable: HR is unavailable in G1, where NHEJ mainly works
+G0279	RESTORE	-	medium	awkward: 'removes primarily the single damaged nucleotide'
+G0280	KEEP	-	high	still false: defined-length products dominate
+G0281	RESTORE	-	high	arguable: nonsense mutations are on average more damaging
+G0282	RESTORE	-	high	arguable; explanation counters 'all' with fertile even-ploidy examples
+G0283	KEEP	-	high	still false: regulatory effects are harder to predict
+G0284	KEEP	-	high	still false: initiator tRNA is structurally distinct
+G0285	KEEP	-	medium	still false: CTD is phosphorylated during elongation
+G0286	RESTORE	-	high	arguable: active form often is the MFE; explanation says it 'may' differ
+G0287	KEEP	-	high	still false: introns have regulatory functions
+G0288	RESTORE	-	high	arguable: RNA often adopts its MFE structure; explanation counters 'always'
+G0289	RESTORE	-	high	garbled: 'generally have exactly 50%'
+G0290	KEEP	-	medium	still false: many GWAS hits are noncoding
+G0291	RESTORE	-	medium	'binary switches, mostly silencing' incoherent; explanation counters 'completely'
+G0292	RESTORE	-	high	arguable: S-phase damage has least repair time before replication

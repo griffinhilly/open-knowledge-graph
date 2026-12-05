@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0293	KEEP	-	medium	still false: deviations generally reflect linkage or chance, as explanation says
+G0294	RESTORE	-	high	softening garbled: 'should unwind', 'primarily fully exposed'
+G0295	RESTORE	-	medium	'nearly every' muddies the claim; MyoD does bind many muscle genes directly
+G0296	RESTORE	-	high	garbled: 'most its target genes'
+G0297	JUDGE	-	medium	terminator arguably is the default (no ribosome: 1-2 and 3-4 pair); explanation's 'no default' debatable
+G0298	RESTORE	-	medium	'mainly on APCs' arguable since APCs express more MHC-I; explanation argues against 'only'
+G0299	KEEP	-	medium	still false: peripheral tolerance is not a rarely needed backup; explanation fits
+G0300	RESTORE	-	high	softened claim broadly true: most complement deficiencies raise infection risk
+G0301	RESTORE	-	high	garbled: 'can primarily contribute'; explanation argues against 'only'
+G0302	KEEP	-	high	still false: equal efficiency and irrelevance of DC subsets both wrong
+G0303	RESTORE	-	high	'usually promotes inflammation' is arguably true for IL-6
+G0304	KEEP	-	high	still false: immature DCs cannot activate naive T cells; explanation fits
+G0305	KEEP	-	high	still false: Tfh help is competitive, not equal; explanation fits
+G0306	KEEP	-	medium	still false: peripheral tolerance is not redundant; explanation fits
+G0307	RESTORE	-	medium	'typically superior' is arguable; original absolute reads cleanly
+G0308	RESTORE	-	high	softened claim broadly true: higher titers usually correlate with protection
+G0309	RESTORE	-	high	'is expected to be suppressed' garbles the 'must' claim
+G0310	RESTORE	-	high	garbled: 'can seldom respond', 'is expected to be activated'
+G0311	KEEP	-	medium	still false: commonest PID (IgA deficiency) is mild; age-2 reclassification wrong
+G0312	KEEP	-	medium	still false: current drugs suppress broadly, cannot target anti-donor cells
+G0313	RESTORE	-	high	'usually result in destruction' arguably true; clashes with 'uniformly'
+G0314	RESTORE	-	high	softened claim arguable: live vaccines generally give stronger responses
+G0315	RESTORE	-	high	explanation's counterexamples refute 'all', not 'most'
+G0316	RESTORE	-	high	'Mainly animal cells contain' is awkward; explanation argues against 'only'
+G0317	KEEP	-	medium	still false: dominance is unrelated to frequency; explanation fits
+G0318	KEEP	-	high	still false: interconnected webs are resilient; explanation fits
+G0319	KEEP	-	high	still false: fossilization is extremely rare; explanation fits
+G0320	KEEP	-	medium	still false: fever is a helpful immune response; explanation fits
+G0321	RESTORE	-	high	garbled: 'mainly job'
+G0322	RESTORE	-	high	explanation lists consumer types, does not refute 'most'
+G0323	KEEP	-	high	still false: only a small fraction of bacteria cause disease; explanation fits
+G0324	RESTORE	-	high	'can primarily be used' is garbled and arguable
+G0325	RESTORE	-	high	garbled: 'uses mainly one lens'
+G0326	RESTORE	-	high	'primarily the living organisms' arguable; explanation argues against 'only'
+G0327	RESTORE	-	medium	softened claim arguably true (most animal species lack parental care); explanation's 'most need parents' shaky
+G0328	KEEP	-	high	still false: most animals hatch from eggs; explanation fits
+G0329	KEEP	-	medium	still false: insects, fish, reptiles also lay eggs; explanation fits
+G0330	RESTORE	-	high	explanation argues against 'all' ('Some do'); 'most' is arguable
+G0331	RESTORE	-	high	'mainly with your hands' arguable; explanation argues against 'only'
+G0332	KEEP	-	high	still false: flowers mainly serve reproduction; explanation fits
+G0333	RESTORE	-	high	garbled: 'can seldom walk or talk'
+G0334	RESTORE	-	high	garbled: 'A site largely'
+G0335	RESTORE	-	medium	'most' arguable; explanation argues diversity against universal conservation
+G0336	KEEP	-	high	still false: different processes, not two names; explanation fits
+G0337	RESTORE	-	high	garbled: 'mainly role'
+G0338	RESTORE	-	high	'should penetrate' garbles 'must penetrate'
+G0339	KEEP	-	high	still false: vast majority cannot form endospores; explanation fits
+G0340	KEEP	-	high	still false: mechanisms entirely unrelated; explanation fits
+G0341	KEEP	-	high	still false: most pili mediate adhesion, not locomotion; explanation fits
+G0342	RESTORE	-	medium	'doing very little metabolically significant' is awkward English
+G0343	RESTORE	-	high	softened claim arguably true: most pili and fimbriae are adhesins
+G0344	KEEP	-	high	still false: virulence factors are regulated, not maximal; explanation fits
+G0345	RESTORE	-	high	'rarely in a biofilm' garbles the comparison group
+G0346	KEEP	-	high	still false: dispersal is active and regulated; explanation fits
+G0347	RESTORE	-	high	'should consume' garbles 'must consume'
+G0348	RESTORE	-	medium	'fail-safe' clashes with 'typically'; original reads cleanly
+G0349	RESTORE	-	high	softened claim arguably true: most fungal species are filamentous
+G0350	KEEP	-	medium	still false: dimorphic fungi are geographically restricted; explanation fits
+G0351	KEEP	-	high	still false: outer membrane is LPS-asymmetric; explanation fits
+G0352	KEEP	-	medium	still false: 'lack any spatial organization' kept; explanation fits
+G0353	RESTORE	-	high	garbled: 'most their catabolic enzymes'
+G0354	RESTORE	-	medium	explanation argues competence is not universal, aimed at 'all'
+G0355	KEEP	-	high	still false: wall is not static between divisions; explanation fits
+G0356	RESTORE	-	high	garbled: 'bacteria is expected to touch'
+G0357	RESTORE	-	high	garbled: 'precisely and mostly'
+G0358	RESTORE	-	high	softened claim near the textbook definition; arguably true
+G0359	KEEP	-	high	still false: error rate, not capsid, limits RNA genome size
+G0360	RESTORE	-	high	'mostly by viral gene products' arguable; explanation says both matter
+G0361	RESTORE	-	high	'Most viruses should kill' is garbled
+G0362	RESTORE	-	high	explanation cites one exception, refuting 'all' not 'most'
+G0363	KEEP	-	high	still false: ART does not touch latent provirus; explanation fits
+G0364	RESTORE	-	high	softened claim arguably true: ACh is mostly excitatory
+G0365	RESTORE	-	high	garbled 'essentially most'; softened claim roughly true
+G0366	KEEP	-	medium	still false: calcium rises are normal signaling; explanation fits
+G0367	RESTORE	-	medium	'most neocortex' is a factual slip; explanation says all neocortex shares the plan
+G0368	RESTORE	-	high	'mostly rigid' is true and clashes with 'no plasticity of any kind'
+G0369	RESTORE	-	high	garbled: 'mainly function'
+G0370	KEEP	-	medium	still false: microglia come from yolk-sac myeloid precursors; explanation fits
+G0371	KEEP	-	medium	still false: equal concentrations give 0 mV; explanation fits
+G0372	KEEP	-	high	still false: Gβγ is an active signaling module; explanation fits
+G0373	RESTORE	-	high	softened claim arguably true: most LGIC types are excitatory cation channels
+G0374	KEEP	-	medium	still false: LTP does occur in cerebellum; explanation fits
+G0375	KEEP	-	medium	still false: myelinated axons are fast via myelin, not diameter
+G0376	RESTORE	-	high	softened first clause is true; explanation says multipolar is most common
+G0377	KEEP	-	high	still false: Mg block is at rest, relieved by depolarization
+G0378	KEEP	-	high	still false: ADHD drugs optimize, not maximize, NE tone
+G0379	KEEP	-	medium	answer true matches softened 'generally'; explanation opens 'true for most mature neurons'
+G0380	RESTORE	-	high	'most' arguable; explanation argues diversity against 'all'
+G0381	RESTORE	-	high	'universal rule across most' self-contradictory; 'generally' true at excitatory synapses
+G0382	RESTORE	-	high	garbled: 'half of most initial synapses'
+G0383	RESTORE	-	high	softened claim roughly true in healthy people
+G0384	RESTORE	-	high	softened claim true: higher heart rate generally raises output
+G0385	RESTORE	-	high	softened claim true: arteries typically carry oxygenated blood
+G0386	RESTORE	-	high	'begins primarily after' is awkward; explanation argues against 'only after'
+G0387	RESTORE	-	high	'largely sympathetic' arguable; explanation argues against 'entirely'
+G0388	KEEP	-	high	still false: anticoagulants confine clotting locally; explanation fits
+G0389	RESTORE	-	high	'generally pathological' arguable; some texts call positive feedback usually harmful
+G0390	RESTORE	-	high	softened claim arguable: normal high compliance is beneficial
+G0391	RESTORE	-	high	'is expected to continuously send' garbles 'must'
+G0392	KEEP	-	medium	still false: rate coding does raise force; explanation fits
+G0393	RESTORE	-	high	'mainly active during emergencies' arguable; explanation argues against 'only'
+G0394	RESTORE	-	medium	'purely' clashes with 'mainly'; postsynaptic dominance arguably true
+G0395	RESTORE	-	high	garbled 'essentially most'; first clause now true
+G0396	KEEP	-	medium	still false: left shift impairs unloading; explanation fits
+G0397	KEEP	-	medium	still false: 'inherently pathological' kept; explanation fits
+G0398	KEEP	-	high	still false: mechanisms differ, not just severity
+G0399	RESTORE	-	medium	softened claim roughly true for useful solutes like glucose
+G0400	KEEP	-	high	still false: dilution flattens the endpoint; explanation fits
+G0401	RESTORE	-	medium	'usually...regardless' is arguable and self-conflicting
+G0402	KEEP	-	high	still false: detection limits vary enormously; explanation fits
+G0403	KEEP	-	high	still false: ICP-OES has matrix effects; explanation fits
+G0404	KEEP	-	high	still false: flame AAS is single-element; explanation fits
+G0405	KEEP	-	medium	still false: automation does not remove need for QC; explanation fits
+G0406	KEEP	-	high	still false: bookend QC misses mid-batch drift; explanation fits
+G0407	RESTORE	-	high	garbled: 'can seldom detect'
+G0408	KEEP	-	medium	still false: bracketing blanks check carryover, not MDL
+G0409	RESTORE	-	high	'typically improves' arguable; explanation argues against 'always'
+G0410	RESTORE	-	high	'usually improves' and 'generally beneficial' arguable
+G0411	RESTORE	-	high	garbled: 'you is expected to collect'
+G0412	KEEP	-	high	still false: conductance is minimum at equivalence
+G0413	KEEP	-	high	still false: coulometry measures charge, no burette
+G0414	RESTORE	-	high	garbled: 'can seldom be used'
+G0415	RESTORE	-	high	garbled: 'Most four branches'
+G0416	RESTORE	-	high	softened claim arguably true; explanation concedes more plates
+G0417	RESTORE	-	high	softened claim true: explanation says area is generally preferred
+G0418	RESTORE	-	high	softened claim arguably true: positive error is the common case
+G0419	RESTORE	-	high	'can primarily be applied' garbled; explanation argues against 'only'
+G0420	RESTORE	-	high	softened claim arguable: an ISTD does correct many listed errors
+G0421	KEEP	-	high	still false: accreditation is strictly scope-limited
+G0422	RESTORE	-	high	'eliminates most sources' arguably true; explanation argues against 'all'
+G0423	KEEP	-	high	still false: kinetic methods measure before equilibrium
+G0424	RESTORE	-	high	softened claim arguable: ESI suits most LC-MS analytes
+G0425	KEEP	-	medium	still false: robustness testing still required; explanation fits
+G0426	RESTORE	-	medium	'typically D >= K' arguable; explanation argues against 'always'
+G0427	KEEP	-	medium	still false: 'minimized by any means' is wrong; explanation fits
+G0428	KEEP	-	medium	still false: stability assessment still needed; explanation fits
+G0429	KEEP	-	high	still false: OFAT misses parameter interactions
+G0430	RESTORE	-	high	explanation concedes test gives grounds for exclusion; 'generally' arguable
+G0431	RESTORE	-	high	garbled: 'universally to most'
+G0432	KEEP	-	medium	still false: activity differs from concentration at real ionic strength
+G0433	RESTORE	-	high	garbled: 'of finished product mostly'
+G0434	KEEP	-	medium	still false: control proves consistency, not accuracy
+G0435	KEEP	-	medium	still false: single in-limit result does not prove control
+G0436	KEEP	-	high	still false: RSM finds a local optimum within the design region
+G0437	RESTORE	-	high	'generally improves completeness' arguably true
+G0438	RESTORE	-	high	'typically improves accuracy' arguable; explanation argues against 'always'

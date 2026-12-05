@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G0293	KEEP	-	Y	still false: deviations are the main evidence for linkage, not error
+G0294	RESTORE	-	Y	garbled: 'should unwind', 'primarily fully exposed'
+G0295	RESTORE	-	Y	'nearly every' muddies the claim; original false via 'independently'
+G0296	RESTORE	-	Y	garbled: 'most its target genes'
+G0297	JUDGE	-	Y	without translation 3-4 does form; explanation's 'no default' is debatable, needs a human
+G0298	RESTORE	-	Y	explanation argues against 'only'; 'primarily these cells' garbled
+G0299	RESTORE	-	N	explanation opens arguing central tolerance is incomplete, which rebuts 'all', not 'most'
+G0300	RESTORE	-	Y	softened claim broadly true: most complement deficiencies raise infection risk
+G0301	RESTORE	-	Y	garbled 'can primarily contribute'; explanation argues against 'only'
+G0302	KEEP	-	Y	still false: equal efficiency is wrong; explanation fits
+G0303	RESTORE	-	Y	'usually promotes inflammation' arguably true for IL-6
+G0304	KEEP	-	Y	still false: 'at any point' kept; immature DCs lack costimulation
+G0305	KEEP	-	Y	still false: Tfh help is competitive, not equal
+G0306	RESTORE	-	N	explanation opens 'inherently incomplete... not every self-antigen', rebutting 'all', not 'most'
+G0307	RESTORE	-	Y	'typically superior' arguable
+G0308	RESTORE	-	Y	softened claim broadly true: higher titers usually mean better protection
+G0309	RESTORE	-	Y	'is expected to be suppressed' garbles 'must'
+G0310	RESTORE	-	Y	garbled: 'can seldom respond', 'is expected to be activated'
+G0311	KEEP	-	Y	still false: commonest PID is mild; age-2 reclassification wrong
+G0312	KEEP	-	Y	still false: current drugs suppress broadly
+G0313	RESTORE	-	Y	'usually destroys' arguably true; clashes with 'uniformly'
+G0314	RESTORE	-	Y	softened claim arguable
+G0315	RESTORE	-	Y	explanation's counterexamples refute 'all', not 'most'
+G0316	RESTORE	-	Y	'Mainly animal cells' awkward; explanation argues against 'only'
+G0317	KEEP	-	Y	still false: dominance unrelated to frequency; explanation says so directly
+G0318	KEEP	-	Y	still false: interconnected webs are resilient
+G0319	KEEP	-	Y	still false: fossilization is extremely rare
+G0320	KEEP	-	Y	still false: fever is a helpful immune response; only very high fevers dangerous
+G0321	RESTORE	-	Y	garbled: 'mainly job'
+G0322	RESTORE	-	Y	explanation lists consumer types, does not refute 'most'
+G0323	KEEP	-	Y	still false: only a small fraction cause disease
+G0324	RESTORE	-	Y	'can primarily be used' garbled and arguable
+G0325	RESTORE	-	Y	garbled: 'uses mainly one lens'
+G0326	RESTORE	-	Y	'primarily living' arguable; explanation argues against 'only'
+G0327	RESTORE	-	Y	softened claim arguably true by species count; original clearly false
+G0328	KEEP	-	Y	still false: explanation says mammals are the main live-bearing group
+G0329	RESTORE	-	N	explanation argues 'not just in birds', aimed at 'all'; never says birds are a minority
+G0330	RESTORE	-	Y	explanation opens 'Some do', arguing against 'all'
+G0331	RESTORE	-	Y	'mainly with your hands' arguable
+G0332	KEEP	-	Y	still false: flowers mainly serve seed-making
+G0333	RESTORE	-	Y	garbled: 'can seldom walk or talk'
+G0334	RESTORE	-	Y	garbled: 'A site largely'
+G0335	RESTORE	-	Y	'most' arguable; explanation argues diversity against 'all'
+G0336	KEEP	-	Y	still false: two different processes
+G0337	RESTORE	-	Y	garbled: 'mainly role'
+G0338	RESTORE	-	Y	'should penetrate' garbles 'must'
+G0339	KEEP	-	Y	still false: vast majority cannot form endospores
+G0340	KEEP	-	Y	still false: mechanisms unrelated
+G0341	KEEP	-	Y	still false: most pili mediate adhesion
+G0342	RESTORE	-	Y	'doing very little metabolically significant' awkward
+G0343	RESTORE	-	Y	softened claim arguably true: most pili are adhesins
+G0344	KEEP	-	Y	still false: virulence factors are regulated
+G0345	RESTORE	-	Y	'rarely in a biofilm' garbles the comparison group
+G0346	KEEP	-	Y	still false: dispersal is active and regulated
+G0347	RESTORE	-	Y	'should consume' garbles 'must'
+G0348	RESTORE	-	Y	'typically' clashes with 'fail-safe'
+G0349	RESTORE	-	Y	softened claim arguably true: most fungal species are filamentous
+G0350	KEEP	-	Y	still false: endemic to specific regions
+G0351	KEEP	-	Y	still false: outer membrane is LPS-asymmetric
+G0352	KEEP	-	Y	still false: 'lack any spatial organization' kept
+G0353	RESTORE	-	Y	garbled: 'most their catabolic enzymes'
+G0354	RESTORE	-	Y	explanation argues 'not universal', aimed at 'all'
+G0355	RESTORE	-	N	explanation says 'not just at division', rebutting 'only'; 'mainly at division' arguable for cocci
+G0356	RESTORE	-	Y	garbled: 'bacteria is expected to touch'
+G0357	RESTORE	-	Y	garbled: 'precisely and mostly'
+G0358	RESTORE	-	Y	softened claim near textbook definition
+G0359	KEEP	-	Y	still false: error rate, not capsid, limits size
+G0360	RESTORE	-	Y	'mostly viral gene products' arguable
+G0361	RESTORE	-	Y	'Most viruses should kill' garbled
+G0362	RESTORE	-	Y	explanation cites one exception, refuting 'all'
+G0363	KEEP	-	Y	still false: ART does not touch latent provirus
+G0364	RESTORE	-	Y	softened claim arguably true
+G0365	RESTORE	-	Y	garbled: 'essentially most... should'
+G0366	RESTORE	-	N	sustained 'elevated' calcium arguably signals stress; explanation's magnitude/duration point rebuts 'always'
+G0367	RESTORE	-	Y	'most neocortex' is a factual slip
+G0368	RESTORE	-	Y	'mostly rigid' clashes with 'no plasticity of any kind'
+G0369	RESTORE	-	Y	garbled: 'mainly function'
+G0370	KEEP	-	Y	still false: microglia are not neurally derived
+G0371	KEEP	-	Y	still false: equal concentrations give 0 mV
+G0372	KEEP	-	Y	still false: Gbg is an active signaling module
+G0373	RESTORE	-	Y	softened claim arguably true
+G0374	RESTORE	-	N	'most plasticity via PF-PC LTD' arguable; explanation's 'not only cortex' rebuts 'all'
+G0375	RESTORE	-	N	explanation's 'two distinct strategies' rebuts 'only'; 'primary strategy' alone is arguable
+G0376	RESTORE	-	Y	softened first clause true
+G0377	KEEP	-	Y	still false: Mg block is at rest
+G0378	KEEP	-	Y	still false: drugs optimize, not maximize
+G0379	KEEP	-	Y	answer true fits softened 'generally'; restoring 'always' would break the key
+G0380	RESTORE	-	Y	explanation argues diversity against 'all'
+G0381	RESTORE	-	Y	'universal rule across most' self-contradictory
+G0382	RESTORE	-	Y	garbled: 'half of most initial synapses'
+G0383	RESTORE	-	Y	softened claim roughly true in healthy people
+G0384	RESTORE	-	Y	softened claim true
+G0385	RESTORE	-	Y	softened claim true
+G0386	RESTORE	-	Y	'begins primarily after' awkward; explanation argues against 'only'
+G0387	RESTORE	-	Y	'largely sympathetic' arguable
+G0388	KEEP	-	Y	still false: anticoagulants confine clotting
+G0389	RESTORE	-	Y	'generally pathological' arguable
+G0390	RESTORE	-	Y	softened claim arguable
+G0391	RESTORE	-	Y	'is expected to send' garbles 'must'
+G0392	RESTORE	-	N	'main way' arguable; explanation's 'second mechanism' rebuts 'only way'
+G0393	RESTORE	-	Y	'mainly during emergencies' arguable
+G0394	RESTORE	-	Y	'purely' clashes with 'mainly'
+G0395	RESTORE	-	Y	garbled 'essentially most'
+G0396	KEEP	-	Y	still false: left shift impairs unloading
+G0397	KEEP	-	Y	still false: 'inherently pathological' kept
+G0398	KEEP	-	Y	still false: different mechanisms
+G0399	REWRITE	All substances that pass through the glomerular filter are eventually reabsorbed by the tubule, because the kidney's primary function is conservation.	N	explanation concedes useful solutes are fully reabsorbed; its inulin, creatinine, PAH examples refute 'all substances'
+G0400	KEEP	-	Y	still false: dilution flattens the endpoint
+G0401	RESTORE	-	Y	'usually... regardless' arguable and self-conflicting
+G0402	KEEP	-	Y	still false: detection limits vary enormously
+G0403	KEEP	-	Y	still false: ICP-OES has matrix effects
+G0404	KEEP	-	Y	still false: flame AAS is single-element
+G0405	KEEP	-	Y	still false: automation still needs QC
+G0406	RESTORE	-	N	'primarily' implies some mid-batch QC; explanation says bookends 'reveal nothing' in between
+G0407	RESTORE	-	Y	garbled: 'can seldom detect'
+G0408	KEEP	-	Y	still false: bracketing blanks check carryover
+G0409	RESTORE	-	Y	'typically improves' arguable
+G0410	RESTORE	-	Y	'usually improves' arguable
+G0411	RESTORE	-	Y	garbled: 'you is expected to collect'
+G0412	KEEP	-	Y	still false: conductance minimum at equivalence
+G0413	KEEP	-	Y	still false: coulometry measures charge, no burette
+G0414	RESTORE	-	Y	garbled: 'can seldom be used'
+G0415	RESTORE	-	Y	garbled: 'Most four branches'
+G0416	RESTORE	-	Y	softened claim arguable; explanation concedes more plates
+G0417	RESTORE	-	Y	softened claim true per explanation
+G0418	RESTORE	-	Y	softened claim arguably true
+G0419	RESTORE	-	Y	'can primarily be applied' garbled
+G0420	RESTORE	-	Y	softened claim arguable
+G0421	KEEP	-	Y	still false: accreditation is scope-limited
+G0422	RESTORE	-	Y	'eliminates most sources' arguably true
+G0423	KEEP	-	Y	still false: kinetic methods measure before equilibrium
+G0424	RESTORE	-	Y	softened claim arguable
+G0425	KEEP	-	Y	still false: robustness testing still required
+G0426	RESTORE	-	Y	explanation argues against 'always'
+G0427	KEEP	-	Y	still false: 'by any means' kept
+G0428	KEEP	-	Y	still false: 'indefinitely without stability assessment' kept
+G0429	RESTORE	-	N	explanation says OFAT misses optimum 'whenever' interactions exist, rebutting a guarantee; 'expected to' is arguable
+G0430	RESTORE	-	Y	explanation concedes grounds for exclusion
+G0431	RESTORE	-	Y	garbled: 'universally to most'
+G0432	KEEP	-	Y	still false: activity differs at real ionic strength
+G0433	RESTORE	-	Y	garbled: 'of finished product mostly'
+G0434	KEEP	-	Y	still false: control proves consistency, not accuracy
+G0435	KEEP	-	Y	still false: one in-limit result does not prove control
+G0436	KEEP	-	Y	still false: RSM finds a local optimum
+G0437	RESTORE	-	Y	'generally improves completeness' arguably true
+G0438	RESTORE	-	Y	'typically improves accuracy' arguable
