@@ -1,0 +1,31 @@
+item	verdict	what_changed	confidence	basis
+S01-01	NO-CHANGE	none	high	"cascading error correction" is the biological term for proofreading stages; explanation is clean and the multiplied rates (10^-5 x 10^-2 x 10^-3) are consistent with the answer.
+S01-02	NO-CHANGE	none	high	"block and wait" describes 2PC blocking; key (block indefinitely) is correct.
+S01-03	FIXED	Option 2 changed from "R_1 ≈ 2.2, R_2 ≈ 1.0" to "R_1 ≈ 1.4 bits, R_2 ≈ 0.2 bits" (key 2 kept); explanation rewritten with the superposition formulas and the drop-the-interference slip.	high	Worked from the stem with the file's own formulas: R_2 = 0.5*log2(1 + 4/(6+4)) = 0.24, R_1 = 0.5*log2(1 + 6/1) = 1.40. No original option matched; old explanation also omitted the interference term. Other three options remain wrong.
+S01-04	NO-CHANGE	none	high	"hold-and-wait" is the deadlock condition name.
+S01-05	NO-CHANGE	none	high	"hold-and-wait" is the deadlock condition name.
+S01-06	NO-CHANGE	none	high	"hold-and-wait" is the deadlock condition name.
+S01-07	NO-CHANGE	none	high	"power factor correction" is the engineering term; voltage-leads-current = inductive is correct.
+S01-08	NO-CHANGE	none	high	"overcorrection" describes feedback instability; answer false is correct.
+S01-09	FIXED	Explanation only: replaced "V² doubling ... wait — f halves while V² doubles" with f halves, V² quadruples, h_f = (f/2)(L/D)(4V²/2g) = 2x; added that laminar h_f is proportional to V (Hagen-Poiseuille).	high	f = 64/Re halves when V doubles; V² rises 4x; net h_f doubles. Key 1 (f halves, head loss doubles) was already correct.
+S01-10	NO-CHANGE	none	high	"Kirchhoff correction" is the standard term; answer true is correct.
+S01-11	NO-CHANGE	none	high	"the parser does not wait" is the intended teaching point about incremental parsing.
+S01-12	FIXED	Stem changed from Maya counting '9, 8, 7, 6' and answering 6 to counting '9, 8, 7' and answering 7; explanation rewritten (start is a position, she took only two steps, four steps would land on 5).	high	Old stem described the correct method and the correct answer (9 − 3 = 6), so there was no error to diagnose, contradicting key 1. New stem shows the start-counted-as-step error the key names (the file's listed misconception).
+S01-13	FIXED	Option 1 changed from "integral extension of k[x]" to "integral extension of k[z] with z = x + y ... x² - zx + 1 = 0 over k[z]" (key 1 kept); explanation rewritten.	high	A = k[x,x⁻¹] is not integral over k[x] (k[x] is integrally closed, x⁻¹ not in it), so the old key was false; the file's own How It's Best Learned gives z = x + y with x² - zx + 1 = 0. A is free over k[z] with basis {1, x}. Other options (field, iso with k[x,y], extension of k[x,y]) remain false.
+S01-14	FIXED	Explanation only: removed the "wait, let's be precise" restart; now one clean two-way computation of vᵀAw.	high	vᵀA = (Aᵀv)ᵀ = (Av)ᵀ = λvᵀ by symmetry, and vᵀAw = μvᵀw, so λ ≠ μ forces vᵀw = 0. Key 1 correct.
+S01-15	FIXED	Explanation only: removed the mislabeled "(odd terms ...) wait —" opening; now even terms 1 + 1/n → 1, odd terms −1 + 1/n → −1.	high	limsup = 1, liminf = −1 for (−1)ⁿ + 1/n; key 0 correct.
+S01-16	FIXED	Stem changed from "(iv, ♭VI, ♭VII)" to "two of the most common borrowed chords ..., iv and ♭VI" (answer true kept); explanation rewritten, noting ♭VII (B♭–D–F) borrows ♭7, not ♭6.	high	♭VII in C is B♭–D–F and has no A♭, so the original statement was false while keyed true. Restricting to iv and ♭VI makes it true.
+S01-17	NO-CHANGE	none	high	"distributed error-correction" is a metaphor in a clean explanation; answer false is correct.
+S01-18	NO-CHANGE	none	high	"Wait — you have a sister?" is quoted example speech for denying a presupposition.
+S01-19	FIXED	Match itself ("and wait —") is legitimate, but the next clause was a garbled tautology ("the alternative to a flawed paradigm is not no paradigm, but no paradigm at all"); replaced with "rejecting one paradigm without putting another in its place would mean giving up on doing science at all".	high	Kuhn, Structure ch. VIII: to reject one paradigm without substituting another is to reject science itself. Answer false unchanged. Logged FIXED rather than NO-CHANGE because the sentence was nonsense on a public page.
+S01-20	NO-CHANGE	none	high	"self-correction" is the Rousseau concept being taught.
+S01-21	NO-CHANGE	none	high	"The Newtonian correction" answers the stem's own phrase.
+S01-22	NO-CHANGE	none	high	"reduced-mass correction" is the physics term; answer false is correct.
+S01-23	NO-CHANGE	none	high	"relativistic kinetic energy correction" is the physics term; key 1 correct.
+S01-24	NO-CHANGE	none	high	"multiplicative correction" describes Z; answer true is correct.
+S01-25	NO-CHANGE	none	high	"bread that can wait" is ordinary English in the stem.
+S01-26	FIXED	Stem: coworker's premium changed from $450 to $300/month (key 1, coworker pays less, kept); explanation rewritten with full totals ($8,400 vs $8,100) and the cap-gap vs premium-gap comparison.	high	At $450 the coworker pays $4,500 + $5,400 = $9,900 vs Maria $6,000 + $2,400 = $8,400, so key 1 was wrong and no option stated "Maria pays less" with a true reason. At $300: coworker $4,500 + $3,600 = $8,100 < $8,400. Both plans hit their caps ($7,440 and $6,240 uncapped). Grep found no other $450 in the file.
+S01-27	NO-CHANGE	none	high	"actually lets you buy more shares" is ordinary emphasis, not self-correction; answer false is correct.
+S01-28	NO-CHANGE	none	high	"metacognitive correction" is the concept being taught.
+S01-29	NO-CHANGE	none	high	"awareness enables correction" describes the misattribution account; answer true is correct.
+S01-30	NO-CHANGE	none	high	"'hmm, this seems biased'" is a quoted hypothetical inner signal, part of the teaching point.

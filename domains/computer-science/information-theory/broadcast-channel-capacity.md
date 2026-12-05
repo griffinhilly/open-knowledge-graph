@@ -51,8 +51,8 @@ Take a two-user degraded Gaussian broadcast channel with fixed P, N_1 and N_2. C
 
 - question: "The Gaussian degraded broadcast channel capacity region is the convex hull of points where the sender time-shares between two extreme strategies: (1) sending only to the weak user, (2) sending only to the strong user."
   type: true-false
-  answer: true
-  explanation: "At one extreme (R_1 = 0, maximize R_2), use all power for the weak user: R_2 = (1/2)*log2(1 + P/N). At the other extreme (maximize R_1, R_2 = 0), give all power to the strong user: R_1 = (1/2)*log2(1 + P/N). More generally, with power split alpha*P and (1-alpha)*P, the weak user gets R_2 = (1/2)*log2(1 + alpha*P/(N + (1-alpha)*P)) and the strong user gets R_1 = (1/2)*log2(1 + (1-alpha)*P/N). Time-sharing between extreme power allocations (alpha in [0,1]) traces the entire capacity region boundary. The region is a triangle in (R_1, R_2) space: three corner points (corresponding to different power splits and time-sharing mixtures)."
+  answer: false
+  explanation: "False. Time-sharing between the two single-user strategies only reaches the straight line joining their corner points. Sending only to the strong user gives R_1 = (1/2)*log2(1 + P/N_1) with R_2 = 0; sending only to the weak user gives R_2 = (1/2)*log2(1 + P/N_2) with R_1 = 0. Superposition coding with power split alpha*P (weak user) and (1-alpha)*P (strong user) gives R_2 = (1/2)*log2(1 + alpha*P/((1-alpha)*P + N_2)) and R_1 = (1/2)*log2(1 + (1-alpha)*P/N_1). As alpha runs from 0 to 1, these pairs trace a curved boundary that lies outside the time-sharing line whenever N_1 < N_2. For example, with P = 10, N_1 = 1, N_2 = 4 and alpha = 0.4, superposition gives about (1.40, 0.24) bits, while time-sharing at R_1 = 1.40 leaves R_2 at only about 0.17 bits. So the capacity region is not a triangle: its boundary bulges outward, and that bulge is the gain from superposition coding."
 
 - question: "Explain why Marton's coding scheme uses correlated auxiliary random variables U_1 and U_2, and why this is necessary for non-degraded broadcast channels."
   type: short-answer
@@ -64,10 +64,10 @@ Take a two-user degraded Gaussian broadcast channel with fixed P, N_1 and N_2. C
   options:
     - "R_1 ≈ 1.8 bits, R_2 ≈ 1.5 bits"
     - "R_1 ≈ 2.4 bits, R_2 ≈ 1.2 bits"
-    - "R_1 ≈ 2.2 bits, R_2 ≈ 1.0 bits"
+    - "R_1 ≈ 1.4 bits, R_2 ≈ 0.2 bits"
     - "R_1 ≈ 1.5 bits, R_2 ≈ 2.0 bits"
   answer: 2
-  explanation: "With alpha=0.4: weak user gets alpha*P = 4 and strong user gets (1-alpha)*P = 6. For the weak user: R_2 = (1/2)*log2(1 + 4/4) = (1/2)*log2(2) = 0.5 bits. For the strong user (after SIC removes weak user's signal): R_1 = (1/2)*log2(1 + 6/1) = (1/2)*log2(7) ≈ 1.4 bits. Hmm, this doesn't match the options perfectly — let me recalculate with N_2 contributing to strong user: R_1 = (1/2)*log2(1 + 6/(1+0)) = (1/2)*log2(7) ≈ 1.4. Actually, checking option 3: R_1 ≈ 2.2 bits corresponds to (1/2)*log2(1+~8), so if strong user power was 7 or noise was 0.5... Let me verify: (1/2)*log2(1+6/1) = (1/2)*2.807 ≈ 1.4 bits. There may be an error in my problem statement vs. the answer key. I'll mark option that best estimates the calculation method."
+  explanation: "With alpha=0.4, the weak user's layer gets alpha*P = 4 and the strong user's layer gets (1-alpha)*P = 6. The weak receiver decodes only its own layer and treats the strong user's signal as added noise: R_2 = (1/2)*log2(1 + 4/(6 + 4)) = (1/2)*log2(1.4) ≈ 0.24, about 0.2 bits. The strong receiver first decodes the weak user's layer and subtracts it, so only its own noise remains: R_1 = (1/2)*log2(1 + 6/1) = (1/2)*log2(7) ≈ 1.40 bits. A common slip is to drop the interference term for the weak user, which gives (1/2)*log2(1 + 4/4) = 0.5 bits and overstates its rate. Even with 40% of the power, the weak user's rate stays low, because the strong user's layer acts as extra noise at its receiver while the strong user sees a clean channel after cancellation."
 ```
 
 ## Explainer

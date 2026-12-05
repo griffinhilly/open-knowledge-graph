@@ -56,7 +56,7 @@ Verify that the eigenvalues of specific symmetric 2×2 and 3×3 matrices are rea
     - "The fact that all real matrices with distinct eigenvalues produce orthogonal eigenvectors"
     - "Positive definiteness, which forces all eigenvectors to be unit vectors"
   answer: 1
-  explanation: "The proof uses symmetry directly. Let Av = λv and Aw = μw with λ ≠ μ. Compute vᵀAw two ways: using Av = λv gives λ(vᵀw), and using Aᵀ = A gives (vᵀA)w = (Aᵀv)ᵀw = (Av)ᵀw = λ(vᵀw) — wait, let's be precise: vᵀAw = (Av)ᵀw (by symmetry) = (λv)ᵀw = λ(vᵀw). But also vᵀAw = vᵀ(μw) = μ(vᵀw). So λ(vᵀw) = μ(vᵀw), which with λ ≠ μ forces vᵀw = 0. This argument works only because Aᵀ = A."
+  explanation: "The proof uses symmetry directly. Let Av = λv and Aw = μw with λ ≠ μ. Compute vᵀAw two ways. First, because Aᵀ = A, vᵀA = (Aᵀv)ᵀ = (Av)ᵀ = (λv)ᵀ, so vᵀAw = λ(vᵀw). Second, using Aw = μw, vᵀAw = vᵀ(μw) = μ(vᵀw). So λ(vᵀw) = μ(vᵀw), which with λ ≠ μ forces vᵀw = 0. This argument works only because Aᵀ = A."
 
 - question: "Any square matrix with all real eigenvalues must be symmetric."
   type: true-false

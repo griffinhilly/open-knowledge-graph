@@ -35,7 +35,7 @@ The Darcy-Weisbach equation h_f = f(L/D)(V²/2g) relates head loss to friction f
     - "Friction factor halves and head loss also halves"
     - "Friction factor is unchanged since it only depends on pipe roughness"
   answer: 1
-  explanation: "In laminar flow, f = 64/Re. Doubling velocity doubles Re, so f halves. Head loss h_f = f(L/D)(V²/2g): with f halving and V² doubling, h_f = (f/2)(4V²/2g)... wait — f halves while V² doubles, so h_f doubles overall. This is counterintuitive: faster flow halves the friction factor, but head loss still increases because the velocity-squared term grows faster than f shrinks. Option D is wrong: in laminar flow f depends on Re (and thus on velocity), not roughness."
+  explanation: "In laminar flow, f = 64/Re. Doubling velocity doubles Re, so f halves. Head loss h_f = f(L/D)(V²/2g): f falls by a factor of 2 while V² rises by a factor of 4, so the new head loss is (f/2)(L/D)(4V²/2g), twice the original. In laminar flow, head loss is therefore proportional to V, which matches the Hagen-Poiseuille result. This is counterintuitive: faster flow halves the friction factor, but head loss still increases because the velocity-squared term grows faster than f shrinks. Option D is wrong: in laminar flow f depends on Re (and thus on velocity), not roughness."
 
 - question: "At very high Reynolds numbers in a rough pipe, what primarily determines the friction factor?"
   type: multiple-choice

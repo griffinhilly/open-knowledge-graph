@@ -58,7 +58,7 @@ Examine historical cases: the shift from Ptolemaic to Copernican astronomy, from
 - question: "Once enough anomalies accumulate under a reigning paradigm, a paradigm shift will occur automatically, even without a viable alternative paradigm available."
   type: true-false
   answer: false
-  explanation: "Kuhn explicitly argues that crisis alone does not produce revolution. Scientists can sustain extraordinary commitment to a failing paradigm — they will accept mounting anomalies, acknowledge things are 'in a mess,' and wait — because the alternative to a flawed paradigm is not no paradigm, but no paradigm at all. Only when a concrete alternative is available to attract converts does the community begin transitioning. The availability of a new paradigm is a necessary condition for revolution, not just crisis."
+  explanation: "Kuhn explicitly argues that crisis alone does not produce revolution. Scientists can sustain extraordinary commitment to a failing paradigm — they will accept mounting anomalies, acknowledge things are 'in a mess,' and wait — because rejecting one paradigm without putting another in its place would mean giving up on doing science at all. Only when a concrete alternative is available to attract converts does the community begin transitioning. The availability of a new paradigm is a necessary condition for revolution, not just crisis."
 
 - question: "Why, according to Kuhn, is choosing between paradigms more like conversion than rational demonstration?"
   type: short-answer

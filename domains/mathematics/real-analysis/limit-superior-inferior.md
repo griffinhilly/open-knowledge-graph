@@ -45,7 +45,7 @@ Use the root test on a series whose ratios misbehave. Let aₙ = 2⁻ⁿ for eve
     - "limsup and liminf do not exist because the sequence does not converge"
     - "limsup = 2, liminf = 0"
   answer: 0
-  explanation: "The sequence oscillates between values near +1 (odd terms: −1 + 1/n → −1) wait — even terms give +1 + 1/n → 1, odd terms give −1 + 1/n → −1. So the sequence approaches 1 and −1 infinitely often. limsup = 1 (the largest accumulation point) and liminf = −1 (the smallest). Since limsup ≠ liminf, the sequence diverges. Option C reflects the common misconception that limsup/liminf require convergence — they are defined precisely for sequences that do *not* converge. Option B wrongly concludes convergence from the values."
+  explanation: "The sequence oscillates between values near +1 and −1: even terms are 1 + 1/n, which decrease toward 1, and odd terms are −1 + 1/n, which decrease toward −1. So the sequence comes arbitrarily close to 1 and to −1 infinitely often. limsup = 1 (the largest accumulation point) and liminf = −1 (the smallest). Since limsup ≠ liminf, the sequence diverges. Option C reflects the common misconception that limsup/liminf require convergence — they are defined precisely for sequences that do *not* converge. Option B wrongly concludes convergence from the values."
 
 - question: "A bounded sequence has limsup aₙ = liminf aₙ = 5. What can you conclude?"
   type: multiple-choice

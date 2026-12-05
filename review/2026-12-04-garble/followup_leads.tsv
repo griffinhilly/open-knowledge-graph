@@ -3,3 +3,7 @@ definable-closure-independence.md	MC1 keys "acl but not dcl" for b among 3 solut
 equalizers-and-coequalizers.md	Explainer: in Grp the cokernel is B over the normal closure of im(phi), not B/im(phi)
 symmetric-monoidal-categories.md	unverified claim about module categories over noncommutative rings
 PATTERN: "double dissociation"	29 files mention it; older text in cognitive neuroscience misused it for single dissociations or imaging contrasts in 5 files (L248/L249 checkers). Review the rest in a pattern pass.
+broadcast-channel-capacity.md	Q1 key says weak user rate is roughly independent of strong user power, contradicting its own formula; "cloud cloud" line ~83; doubtful Bergmans duality credit line ~85
+borrowing-parallel-modes.md	line ~73 calls Fm the iv of G major (it is Cm); Core Idea says "vi" where flat-VI is meant
+subtraction-strategies-counting-back.md	misconception line ~37 contradicts the Core Idea
+synthetic-control (social sciences)	synthetic California weights listed as Colorado 58.9%; Abadie et al. 2010 weights are Utah ~.334, Nevada ~.234, Montana ~.199, Colorado ~.164, Connecticut ~.069 (verify on the web before editing)

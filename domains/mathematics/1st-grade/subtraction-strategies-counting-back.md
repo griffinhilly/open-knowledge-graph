@@ -41,7 +41,7 @@ Begin with subtracting 1, 2, or 3. Use a number line, fingers, or physical movem
 ## Questions
 
 ```yaml
-- question: "To solve 9 − 3, Maya starts counting: '9, 8, 7, 6' and says the answer is 6. What error did she make?"
+- question: "To solve 9 − 3, Maya starts counting: '9, 8, 7' and says the answer is 7. What error did she make?"
   type: multiple-choice
   options:
     - "She used the wrong starting number — she should have started at 3"
@@ -49,7 +49,7 @@ Begin with subtracting 1, 2, or 3. Use a number line, fingers, or physical movem
     - "She counted forward instead of backward"
     - "She subtracted one too few — she needed to count four steps back"
   answer: 1
-  explanation: "The critical rule in counting back is that the starting number is your position, not your first count. Maya said '9, 8, 7, 6' — that's four words, but '9' was just her starting position. Her three backward steps were 8, 7, 6. She counted correctly! Wait — actually 9 − 3 = 6, so she got the right answer, but by the standard interpretation the worry is when students say '9' counts as step one. If Maya meant '9' as step one, she would have stopped at 7 instead of 6. The correct method is: say '9' as your position, then count three steps: '8, 7, 6.' Land on 6."
+  explanation: "The critical rule in counting back is that the starting number is your position, not your first count. Maya said three numbers, '9, 8, 7', and treated '9' as her first step. That means she really moved only two steps back, from 9 to 8 and from 8 to 7, so she stopped one too high. She did not need four steps back (that would land on 5); she needed three real steps. The correct method is: say '9' as your position, then count three steps: '8, 7, 6.' Land on 6, because 9 − 3 = 6."
 
 - question: "Which subtraction problem is BEST suited for the counting back strategy?"
   type: multiple-choice

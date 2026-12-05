@@ -1,0 +1,31 @@
+item	final	note
+S01-01	CORRECTED	Match "cascading error correction" is legitimate. Spot-checked: answer and explanation true (10^-5 x 10^-2 x 10^-3 = 10^-10). Fixed a garble in the same question's answer: "the 3'→5' exonuclease proofs" -> "proofreads". Minor leftover: answer says ~1 in 10^4 slip through, then multiplies by 10^-5 (both inside the stem's 10^4-10^5 range; left as is).
+S01-02	NO-CHANGE	Spot-checked: "block and wait" is the 2PC blocking problem; key 2 (block indefinitely) correct.
+S01-03	OK	Re-solved: R_2 = 0.5*log2(1 + 4/(6+4)) = 0.243, R_1 = 0.5*log2(7) = 1.404; new option 2 (1.4, 0.2) matches, other options wrong; explanation clean and true; quoting intact. ALSO FIXED (lead-authorized) the true/false at line 52: time-sharing does not trace the degraded Gaussian BC region and it is not a triangle (with P=10, N_1=1, N_2=4, alpha=0.4 superposition gives (1.40, 0.24) vs time-sharing R_2 = 0.17 at R_1 = 1.40). Kept the stem (it states the file's first Common Misconception), flipped key true -> false, rewrote explanation with correct N_1/N_2 corner points. NOT FIXED, for a human: question 1 (line 42) keys an option saying the weak user's rate is "roughly independent of the strong user's power allocation", but its own explanation's formula has (1-alpha)*P in the denominator; Explainer line 83 says "cloud cloud" and line 85 credits the BC-MAC duality to Bergmans.
+S01-04	NO-CHANGE	"hold-and-wait" is the deadlock condition name.
+S01-05	NO-CHANGE	"hold-and-wait" is the deadlock condition name.
+S01-06	NO-CHANGE	"hold-and-wait" is the deadlock condition name.
+S01-07	NO-CHANGE	Spot-checked: voltage leads current = inductive, so false is correct; "power factor correction" is the term.
+S01-08	NO-CHANGE	"overcorrection" describes feedback instability.
+S01-09	OK	Re-solved: f = 64/Re halves, V² rises 4x, h_f doubles (laminar h_f proportional to V, Hagen-Poiseuille); key 1 correct; no self-correction left.
+S01-10	NO-CHANGE	"Kirchhoff correction" is the standard term.
+S01-11	NO-CHANGE	"the parser does not wait" is the teaching point about incremental parsing.
+S01-12	OK	Re-solved: saying '9, 8, 7' with 9 counted as a step is only two moves, answer 7, one too high; key 1 (counted the start as a step) now matches; option 3 stays wrong; consistent with the file's 11 − 2 item. Not fixed, outside the questions: Common Misconceptions line 37 calls "saying 12, 11, 10, 9" the error, but the Core Idea gives that exact count as the correct method.
+S01-13	OK	Re-solved: k[x,y]/(xy-1) = k[x,x⁻¹] is not integral over k[x]; with z = x + y, x² - zx + 1 = 0 is monic, so the ring is k[z]·1 + k[z]·x (free, dimension 1); new option 1 true, options 0, 2, 3 false; x + 1 is not a unit, so not a field; explanation clean.
+S01-14	OK	vᵀA = (Aᵀv)ᵀ = (Av)ᵀ = λvᵀ and vᵀAw = μvᵀw, so vᵀw = 0; key 1 correct; restart removed.
+S01-15	OK	Even terms 1 + 1/n → 1, odd terms −1 + 1/n → −1; limsup 1, liminf −1; key 0 correct; restart removed.
+S01-16	OK	Re-solved: Fm (F–A♭–C) and A♭ (A♭–C–E♭) contain A♭; B♭–D–F does not; restricted stem keyed true is correct; explanation clean (♭6 a half step above the dominant). ALSO FIXED (lead-authorized) Explainer line 75: "they all borrow the flatted sixth" -> iv and bVI share the flatted sixth, bVII borrows the flatted seventh. NOT FIXED, for a human: Explainer line 73 says "Blackbird" uses "a minor iv (Fm) inside G major" (iv of G is Cm); Core Idea line 25 lists "vi" where ♭VI is meant.
+S01-17	NO-CHANGE	"distributed error-correction" is a metaphor in a clean explanation.
+S01-18	NO-CHANGE	"Wait — you have a sister?" is quoted example speech.
+S01-19	OK	Matched "and wait —" is legitimate; fixer's replacement for the garbled tautology matches Kuhn (rejecting a paradigm without a substitute is rejecting science itself); key false correct.
+S01-20	NO-CHANGE	"self-correction" is the Rousseau concept being taught.
+S01-21	NO-CHANGE	"The Newtonian correction" answers the stem's phrase.
+S01-22	NO-CHANGE	Spot-checked: heavier nucleus -> larger reduced mass -> larger R -> shorter wavelengths; Urey 1932; false correct.
+S01-23	NO-CHANGE	"relativistic kinetic energy correction" is the physics term.
+S01-24	NO-CHANGE	"multiplicative correction" describes Z.
+S01-25	NO-CHANGE	"bread that can wait" is ordinary English.
+S01-26	OK	Re-solved at $300/month: Maria min(1,800 + 0.2×28,200 = 7,440, 6,000) + 2,400 = 8,400; coworker min(300 + 0.2×29,700 = 6,240, 4,500) + 3,600 = 8,100; key 1 (coworker pays less) correct, options 0, 2, 3 false; the $1,500 cap gap vs $1,200 premium gap is right; quoting intact.
+S01-27	NO-CHANGE	Spot-checked: "actually lets you buy more shares" is emphasis; false correct.
+S01-28	NO-CHANGE	"metacognitive correction" is the concept being taught.
+S01-29	NO-CHANGE	"awareness enables correction" describes the misattribution account.
+S01-30	NO-CHANGE	"'hmm, this seems biased'" is a quoted hypothetical inner signal.

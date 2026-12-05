@@ -38,11 +38,11 @@ Normalize the hyperbola A = k[x, y]/(xy - 1) by hand. A is not integral over k[x
   type: multiple-choice
   options:
     - "An integral extension of k, because k[x, y]/(xy - 1) is a field"
-    - "An integral extension of k[x], because the ring has Krull dimension 1 and x is algebraically independent modulo the relation"
+    - "An integral extension of k[z] with z = x + y, because the ring has Krull dimension 1 and x satisfies the monic equation x² - zx + 1 = 0 over k[z]"
     - "An isomorphism with k[x, y], because removing the relation doesn't change the structure"
     - "An integral extension of k[x, y], because no normalization is needed"
   answer: 1
-  explanation: "The ring k[x, y]/(xy - 1) ≅ k[x, x⁻¹] is the ring of Laurent polynomials. It has Krull dimension 1 (the chain (0) ⊂ (x - a) gives height 1). The element x is algebraically independent, and y = x⁻¹ satisfies xy - 1 = 0, i.e., y is integral over k[x] (satisfying the monic polynomial t·x - 1 = 0... wait, this isn't monic in y). Actually, y satisfies the equation y - x⁻¹ = 0, but we need integrality over k[x]. Since k[x, x⁻¹] is not integral over k[x] (x⁻¹ is not integral), we need a change of variables. Taking z = x, the ring is k[z, z⁻¹] which is a localization, not an integral extension. The correct normalization might require a coordinate change. In fact, k[x,y]/(xy-1) is integral over k[x] in the sense needed: d=1 and we get a module-finite extension of a polynomial ring in one variable."
+  explanation: "The ring k[x, y]/(xy - 1) ≅ k[x, x⁻¹] is the ring of Laurent polynomials, the coordinate ring of the hyperbola. It has Krull dimension 1 and is not a field (x + 1 is not a unit), so Noether normalization makes it a module-finite extension of a polynomial ring in one variable. The obvious choice k[x] fails: y = x⁻¹ is not integral over k[x], because k[x] is integrally closed in k(x) and x⁻¹ is not in k[x]. A change of variables fixes this. Set z = x + y. Then x(z - x) = xy = 1, so x² - zx + 1 = 0, a monic equation in x over k[z], and y = z - x. Hence the ring equals k[z]·1 + k[z]·x, a finitely generated k[z]-module, and z is algebraically independent because the ring has dimension 1. Geometrically, projecting the hyperbola to the x-axis misses x = 0, while the map to the z-coordinate is finite."
 
 - question: "What is the geometric meaning of Noether normalization for the variety V(y² - x³) ⊂ k²?"
   type: multiple-choice

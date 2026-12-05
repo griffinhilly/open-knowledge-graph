@@ -39,7 +39,7 @@ Compare two real plan options side by side — a high-deductible and a low-deduc
 ## Questions
 
 ```yaml
-- question: "Maria has a high-deductible health plan (HDHP) with a $1,800 deductible, 20% coinsurance, and a $6,000 out-of-pocket maximum, with a monthly premium of $200. Her coworker has a low-deductible plan with a $300 deductible, 20% coinsurance, $4,500 out-of-pocket max, and a $450 monthly premium. Maria has surgery that results in $30,000 in covered medical bills. Who pays less in total annual costs?"
+- question: "Maria has a high-deductible health plan (HDHP) with a $1,800 deductible, 20% coinsurance, and a $6,000 out-of-pocket maximum, with a monthly premium of $200. Her coworker has a low-deductible plan with a $300 deductible, 20% coinsurance, $4,500 out-of-pocket max, and a $300 monthly premium. Maria has surgery that results in $30,000 in covered medical bills. Who pays less in total annual costs?"
   type: multiple-choice
   options:
     - "Maria pays less — her HDHP has lower monthly premiums, so she always saves money"
@@ -47,7 +47,7 @@ Compare two real plan options side by side — a high-deductible and a low-deduc
     - "They pay the same — both plans have similar coinsurance rates, so costs equalize on large bills"
     - "Maria pays less — her out-of-pocket maximum is lower than her coworker's"
   answer: 1
-  explanation: "With $30,000 in bills, both plans quickly hit their out-of-pocket maximums. Maria pays $1,800 deductible + $4,200 coinsurance = $6,000 OOP max, plus $2,400 in premiums ($200 × 12) = $8,400 total. Her coworker pays $300 deductible + $4,200 coinsurance = $4,500 OOP max, plus $5,400 in premiums ($450 × 12) = $9,900 total. Wait — actually Maria pays less total ($8,400 vs $9,900). This illustrates that the HDHP wins even in a bad year if the premium savings are large enough. The key insight is that you must calculate TOTAL costs — premiums plus out-of-pocket — not just focus on one number. Option A is stated for a different reason (just 'lower premiums always wins') which is the misconception; the actual math sometimes still favors the HDHP even with major use."
+  explanation: "With $30,000 in bills, both plans hit their out-of-pocket maximums. Maria's $1,800 deductible plus 20% of the remaining $28,200 would be $7,440, so her share stops at the $6,000 cap; adding $2,400 in premiums ($200 × 12) gives $8,400 total. Her coworker's $300 deductible plus 20% of the remaining $29,700 would be $6,240, so it stops at the $4,500 cap; adding $3,600 in premiums ($300 × 12) gives $8,100 total. The coworker pays $300 less, because the $1,500 gap between the out-of-pocket caps outweighs the $1,200 Maria saved on premiums. The key insight is that you must calculate TOTAL costs — premiums plus out-of-pocket — not just focus on one number. Option A is the misconception that lower premiums always win; if the yearly premium gap were larger than $1,500, the HDHP would come out ahead even in this bad year. Option D is wrong because Maria's out-of-pocket maximum is higher, not lower."
 
 - question: "You have met your annual deductible for the year and have now also reached your out-of-pocket maximum. Your doctor orders an additional in-network procedure. What do you owe for the procedure?"
   type: multiple-choice

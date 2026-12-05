@@ -1,0 +1,148 @@
+diff --git a/domains/computer-science/information-theory/broadcast-channel-capacity.md b/domains/computer-science/information-theory/broadcast-channel-capacity.md
+index e34283144..ba17cc623 100644
+--- a/domains/computer-science/information-theory/broadcast-channel-capacity.md
++++ b/domains/computer-science/information-theory/broadcast-channel-capacity.md
+@@ -64,10 +64,10 @@ Take a two-user degraded Gaussian broadcast channel with fixed P, N_1 and N_2. C
+   options:
+     - "R_1 ≈ 1.8 bits, R_2 ≈ 1.5 bits"
+     - "R_1 ≈ 2.4 bits, R_2 ≈ 1.2 bits"
+-    - "R_1 ≈ 2.2 bits, R_2 ≈ 1.0 bits"
++    - "R_1 ≈ 1.4 bits, R_2 ≈ 0.2 bits"
+     - "R_1 ≈ 1.5 bits, R_2 ≈ 2.0 bits"
+   answer: 2
+-  explanation: "With alpha=0.4: weak user gets alpha*P = 4 and strong user gets (1-alpha)*P = 6. For the weak user: R_2 = (1/2)*log2(1 + 4/4) = (1/2)*log2(2) = 0.5 bits. For the strong user (after SIC removes weak user's signal): R_1 = (1/2)*log2(1 + 6/1) = (1/2)*log2(7) ≈ 1.4 bits. Hmm, this doesn't match the options perfectly — let me recalculate with N_2 contributing to strong user: R_1 = (1/2)*log2(1 + 6/(1+0)) = (1/2)*log2(7) ≈ 1.4. Actually, checking option 3: R_1 ≈ 2.2 bits corresponds to (1/2)*log2(1+~8), so if strong user power was 7 or noise was 0.5... Let me verify: (1/2)*log2(1+6/1) = (1/2)*2.807 ≈ 1.4 bits. There may be an error in my problem statement vs. the answer key. I'll mark option that best estimates the calculation method."
++  explanation: "With alpha=0.4, the weak user's layer gets alpha*P = 4 and the strong user's layer gets (1-alpha)*P = 6. The weak receiver decodes only its own layer and treats the strong user's signal as added noise: R_2 = (1/2)*log2(1 + 4/(6 + 4)) = (1/2)*log2(1.4) ≈ 0.24, about 0.2 bits. The strong receiver first decodes the weak user's layer and subtracts it, so only its own noise remains: R_1 = (1/2)*log2(1 + 6/1) = (1/2)*log2(7) ≈ 1.40 bits. A common slip is to drop the interference term for the weak user, which gives (1/2)*log2(1 + 4/4) = 0.5 bits and overstates its rate. Even with 40% of the power, the weak user's rate stays low, because the strong user's layer acts as extra noise at its receiver while the strong user sees a clean channel after cancellation."
+ ```
+ 
+ ## Explainer
+diff --git a/domains/engineering/fluid-mechanics/friction-factor-darcy-weisbach-equation.md b/domains/engineering/fluid-mechanics/friction-factor-darcy-weisbach-equation.md
+index a7e619d9b..229411803 100644
+--- a/domains/engineering/fluid-mechanics/friction-factor-darcy-weisbach-equation.md
++++ b/domains/engineering/fluid-mechanics/friction-factor-darcy-weisbach-equation.md
+@@ -35,7 +35,7 @@ The Darcy-Weisbach equation h_f = f(L/D)(V²/2g) relates head loss to friction f
+     - "Friction factor halves and head loss also halves"
+     - "Friction factor is unchanged since it only depends on pipe roughness"
+   answer: 1
+-  explanation: "In laminar flow, f = 64/Re. Doubling velocity doubles Re, so f halves. Head loss h_f = f(L/D)(V²/2g): with f halving and V² doubling, h_f = (f/2)(4V²/2g)... wait — f halves while V² doubles, so h_f doubles overall. This is counterintuitive: faster flow halves the friction factor, but head loss still increases because the velocity-squared term grows faster than f shrinks. Option D is wrong: in laminar flow f depends on Re (and thus on velocity), not roughness."
++  explanation: "In laminar flow, f = 64/Re. Doubling velocity doubles Re, so f halves. Head loss h_f = f(L/D)(V²/2g): f falls by a factor of 2 while V² rises by a factor of 4, so the new head loss is (f/2)(L/D)(4V²/2g), twice the original. In laminar flow, head loss is therefore proportional to V, which matches the Hagen-Poiseuille result. This is counterintuitive: faster flow halves the friction factor, but head loss still increases because the velocity-squared term grows faster than f shrinks. Option D is wrong: in laminar flow f depends on Re (and thus on velocity), not roughness."
+ 
+ - question: "At very high Reynolds numbers in a rough pipe, what primarily determines the friction factor?"
+   type: multiple-choice
+diff --git a/domains/mathematics/1st-grade/subtraction-strategies-counting-back.md b/domains/mathematics/1st-grade/subtraction-strategies-counting-back.md
+index 849fab861..11e61383e 100644
+--- a/domains/mathematics/1st-grade/subtraction-strategies-counting-back.md
++++ b/domains/mathematics/1st-grade/subtraction-strategies-counting-back.md
+@@ -41,7 +41,7 @@ Begin with subtracting 1, 2, or 3. Use a number line, fingers, or physical movem
+ ## Questions
+ 
+ ```yaml
+-- question: "To solve 9 − 3, Maya starts counting: '9, 8, 7, 6' and says the answer is 6. What error did she make?"
++- question: "To solve 9 − 3, Maya starts counting: '9, 8, 7' and says the answer is 7. What error did she make?"
+   type: multiple-choice
+   options:
+     - "She used the wrong starting number — she should have started at 3"
+@@ -49,7 +49,7 @@ Begin with subtracting 1, 2, or 3. Use a number line, fingers, or physical movem
+     - "She counted forward instead of backward"
+     - "She subtracted one too few — she needed to count four steps back"
+   answer: 1
+-  explanation: "The critical rule in counting back is that the starting number is your position, not your first count. Maya said '9, 8, 7, 6' — that's four words, but '9' was just her starting position. Her three backward steps were 8, 7, 6. She counted correctly! Wait — actually 9 − 3 = 6, so she got the right answer, but by the standard interpretation the worry is when students say '9' counts as step one. If Maya meant '9' as step one, she would have stopped at 7 instead of 6. The correct method is: say '9' as your position, then count three steps: '8, 7, 6.' Land on 6."
++  explanation: "The critical rule in counting back is that the starting number is your position, not your first count. Maya said three numbers, '9, 8, 7', and treated '9' as her first step. That means she really moved only two steps back, from 9 to 8 and from 8 to 7, so she stopped one too high. She did not need four steps back (that would land on 5); she needed three real steps. The correct method is: say '9' as your position, then count three steps: '8, 7, 6.' Land on 6, because 9 − 3 = 6."
+ 
+ - question: "Which subtraction problem is BEST suited for the counting back strategy?"
+   type: multiple-choice
+diff --git a/domains/mathematics/commutative-algebra/ca-noether-normalization.md b/domains/mathematics/commutative-algebra/ca-noether-normalization.md
+index e65ba6bed..d201fe011 100644
+--- a/domains/mathematics/commutative-algebra/ca-noether-normalization.md
++++ b/domains/mathematics/commutative-algebra/ca-noether-normalization.md
+@@ -38,11 +38,11 @@ Normalize the hyperbola A = k[x, y]/(xy - 1) by hand. A is not integral over k[x
+   type: multiple-choice
+   options:
+     - "An integral extension of k, because k[x, y]/(xy - 1) is a field"
+-    - "An integral extension of k[x], because the ring has Krull dimension 1 and x is algebraically independent modulo the relation"
++    - "An integral extension of k[z] with z = x + y, because the ring has Krull dimension 1 and x satisfies the monic equation x² - zx + 1 = 0 over k[z]"
+     - "An isomorphism with k[x, y], because removing the relation doesn't change the structure"
+     - "An integral extension of k[x, y], because no normalization is needed"
+   answer: 1
+-  explanation: "The ring k[x, y]/(xy - 1) ≅ k[x, x⁻¹] is the ring of Laurent polynomials. It has Krull dimension 1 (the chain (0) ⊂ (x - a) gives height 1). The element x is algebraically independent, and y = x⁻¹ satisfies xy - 1 = 0, i.e., y is integral over k[x] (satisfying the monic polynomial t·x - 1 = 0... wait, this isn't monic in y). Actually, y satisfies the equation y - x⁻¹ = 0, but we need integrality over k[x]. Since k[x, x⁻¹] is not integral over k[x] (x⁻¹ is not integral), we need a change of variables. Taking z = x, the ring is k[z, z⁻¹] which is a localization, not an integral extension. The correct normalization might require a coordinate change. In fact, k[x,y]/(xy-1) is integral over k[x] in the sense needed: d=1 and we get a module-finite extension of a polynomial ring in one variable."
++  explanation: "The ring k[x, y]/(xy - 1) ≅ k[x, x⁻¹] is the ring of Laurent polynomials, the coordinate ring of the hyperbola. It has Krull dimension 1 and is not a field (x + 1 is not a unit), so Noether normalization makes it a module-finite extension of a polynomial ring in one variable. The obvious choice k[x] fails: y = x⁻¹ is not integral over k[x], because k[x] is integrally closed in k(x) and x⁻¹ is not in k[x]. A change of variables fixes this. Set z = x + y. Then x(z - x) = xy = 1, so x² - zx + 1 = 0, a monic equation in x over k[z], and y = z - x. Hence the ring equals k[z]·1 + k[z]·x, a finitely generated k[z]-module, and z is algebraically independent because the ring has dimension 1. Geometrically, projecting the hyperbola to the x-axis misses x = 0, while the map to the z-coordinate is finite."
+ 
+ - question: "What is the geometric meaning of Noether normalization for the variety V(y² - x³) ⊂ k²?"
+   type: multiple-choice
+diff --git a/domains/mathematics/linear-algebra/symmetric-matrices.md b/domains/mathematics/linear-algebra/symmetric-matrices.md
+index 5d15d3808..33d7e445e 100644
+--- a/domains/mathematics/linear-algebra/symmetric-matrices.md
++++ b/domains/mathematics/linear-algebra/symmetric-matrices.md
+@@ -56,7 +56,7 @@ Verify that the eigenvalues of specific symmetric 2×2 and 3×3 matrices are rea
+     - "The fact that all real matrices with distinct eigenvalues produce orthogonal eigenvectors"
+     - "Positive definiteness, which forces all eigenvectors to be unit vectors"
+   answer: 1
+-  explanation: "The proof uses symmetry directly. Let Av = λv and Aw = μw with λ ≠ μ. Compute vᵀAw two ways: using Av = λv gives λ(vᵀw), and using Aᵀ = A gives (vᵀA)w = (Aᵀv)ᵀw = (Av)ᵀw = λ(vᵀw) — wait, let's be precise: vᵀAw = (Av)ᵀw (by symmetry) = (λv)ᵀw = λ(vᵀw). But also vᵀAw = vᵀ(μw) = μ(vᵀw). So λ(vᵀw) = μ(vᵀw), which with λ ≠ μ forces vᵀw = 0. This argument works only because Aᵀ = A."
++  explanation: "The proof uses symmetry directly. Let Av = λv and Aw = μw with λ ≠ μ. Compute vᵀAw two ways. First, because Aᵀ = A, vᵀA = (Aᵀv)ᵀ = (Av)ᵀ = (λv)ᵀ, so vᵀAw = λ(vᵀw). Second, using Aw = μw, vᵀAw = vᵀ(μw) = μ(vᵀw). So λ(vᵀw) = μ(vᵀw), which with λ ≠ μ forces vᵀw = 0. This argument works only because Aᵀ = A."
+ 
+ - question: "Any square matrix with all real eigenvalues must be symmetric."
+   type: true-false
+diff --git a/domains/mathematics/real-analysis/limit-superior-inferior.md b/domains/mathematics/real-analysis/limit-superior-inferior.md
+index f9b104caf..be7637b15 100644
+--- a/domains/mathematics/real-analysis/limit-superior-inferior.md
++++ b/domains/mathematics/real-analysis/limit-superior-inferior.md
+@@ -45,7 +45,7 @@ Use the root test on a series whose ratios misbehave. Let aₙ = 2⁻ⁿ for eve
+     - "limsup and liminf do not exist because the sequence does not converge"
+     - "limsup = 2, liminf = 0"
+   answer: 0
+-  explanation: "The sequence oscillates between values near +1 (odd terms: −1 + 1/n → −1) wait — even terms give +1 + 1/n → 1, odd terms give −1 + 1/n → −1. So the sequence approaches 1 and −1 infinitely often. limsup = 1 (the largest accumulation point) and liminf = −1 (the smallest). Since limsup ≠ liminf, the sequence diverges. Option C reflects the common misconception that limsup/liminf require convergence — they are defined precisely for sequences that do *not* converge. Option B wrongly concludes convergence from the values."
++  explanation: "The sequence oscillates between values near +1 and −1: even terms are 1 + 1/n, which decrease toward 1, and odd terms are −1 + 1/n, which decrease toward −1. So the sequence comes arbitrarily close to 1 and to −1 infinitely often. limsup = 1 (the largest accumulation point) and liminf = −1 (the smallest). Since limsup ≠ liminf, the sequence diverges. Option C reflects the common misconception that limsup/liminf require convergence — they are defined precisely for sequences that do *not* converge. Option B wrongly concludes convergence from the values."
+ 
+ - question: "A bounded sequence has limsup aₙ = liminf aₙ = 5. What can you conclude?"
+   type: multiple-choice
+diff --git a/domains/music/composition/borrowing-parallel-modes.md b/domains/music/composition/borrowing-parallel-modes.md
+index 20a55d20c..00de9147c 100644
+--- a/domains/music/composition/borrowing-parallel-modes.md
++++ b/domains/music/composition/borrowing-parallel-modes.md
+@@ -55,10 +55,10 @@ Compose phrases in a major key, then introduce one borrowed chord to observe its
+   answer: false
+   explanation: "This is the central misconception about modal borrowing. A borrowed chord is a temporary color — it reaches into the parallel minor for one chord without establishing that key or abandoning the original tonic. Modulation requires establishing a new tonal center, typically through a cadence in the new key. Borrowing is specifically defined by its lack of modulation: the original tonic is maintained throughout."
+ 
+-- question: "The flatted sixth scale degree is the characteristic note shared by the most common borrowed chords (iv, ♭VI, ♭VII) from the parallel minor in major-key writing."
++- question: "The flatted sixth scale degree is the characteristic note shared by two of the most common borrowed chords from the parallel minor, iv and ♭VI, in major-key writing."
+   type: true-false
+   answer: true
+-  explanation: "All three of these chords contain the flatted sixth scale degree of the parallel minor. In C major, that means A♭: iv is Fm (F–A♭–C), ♭VI is A♭ major (A♭–C–E♭), and ♭VII is B♭ major (B♭–D–F, but this chord borrows the ♭VII — actually ♭VII borrows the b7, not the b6). Let me refine: iv and ♭VI both contain the b6. The b6 is the most characteristic borrowed pitch — it is the one most foreign to the major key and most responsible for the modal darkening."
++  explanation: "Both chords contain the flatted sixth scale degree of the parallel minor. In C major, that note is A♭: iv is Fm (F–A♭–C) and ♭VI is A♭ major (A♭–C–E♭). A third common borrowed chord, ♭VII (B♭–D–F in C), does not contain it; it borrows the flatted seventh instead. The ♭6 is a strong marker of mode mixture: it sits a half step above the dominant and pulls down toward it, which gives iv and ♭VI much of their modal darkening."
+ 
+ - question: "What is the difference between borrowing a chord from the parallel minor and modulating to the parallel minor? Why does the distinction matter musically?"
+   type: short-answer
+diff --git a/domains/philosophy/philosophy-of-science/thomas-kuhn-paradigm-shifts.md b/domains/philosophy/philosophy-of-science/thomas-kuhn-paradigm-shifts.md
+index 8fd80db33..ebc5148ed 100644
+--- a/domains/philosophy/philosophy-of-science/thomas-kuhn-paradigm-shifts.md
++++ b/domains/philosophy/philosophy-of-science/thomas-kuhn-paradigm-shifts.md
+@@ -58,7 +58,7 @@ Examine historical cases: the shift from Ptolemaic to Copernican astronomy, from
+ - question: "Once enough anomalies accumulate under a reigning paradigm, a paradigm shift will occur automatically, even without a viable alternative paradigm available."
+   type: true-false
+   answer: false
+-  explanation: "Kuhn explicitly argues that crisis alone does not produce revolution. Scientists can sustain extraordinary commitment to a failing paradigm — they will accept mounting anomalies, acknowledge things are 'in a mess,' and wait — because the alternative to a flawed paradigm is not no paradigm, but no paradigm at all. Only when a concrete alternative is available to attract converts does the community begin transitioning. The availability of a new paradigm is a necessary condition for revolution, not just crisis."
++  explanation: "Kuhn explicitly argues that crisis alone does not produce revolution. Scientists can sustain extraordinary commitment to a failing paradigm — they will accept mounting anomalies, acknowledge things are 'in a mess,' and wait — because rejecting one paradigm without putting another in its place would mean giving up on doing science at all. Only when a concrete alternative is available to attract converts does the community begin transitioning. The availability of a new paradigm is a necessary condition for revolution, not just crisis."
+ 
+ - question: "Why, according to Kuhn, is choosing between paradigms more like conversion than rational demonstration?"
+   type: short-answer
+diff --git a/domains/practical-life-skills/financial-literacy/health-insurance-basics.md b/domains/practical-life-skills/financial-literacy/health-insurance-basics.md
+index ee891e246..2553f25fc 100644
+--- a/domains/practical-life-skills/financial-literacy/health-insurance-basics.md
++++ b/domains/practical-life-skills/financial-literacy/health-insurance-basics.md
+@@ -39,7 +39,7 @@ Compare two real plan options side by side — a high-deductible and a low-deduc
+ ## Questions
+ 
+ ```yaml
+-- question: "Maria has a high-deductible health plan (HDHP) with a $1,800 deductible, 20% coinsurance, and a $6,000 out-of-pocket maximum, with a monthly premium of $200. Her coworker has a low-deductible plan with a $300 deductible, 20% coinsurance, $4,500 out-of-pocket max, and a $450 monthly premium. Maria has surgery that results in $30,000 in covered medical bills. Who pays less in total annual costs?"
++- question: "Maria has a high-deductible health plan (HDHP) with a $1,800 deductible, 20% coinsurance, and a $6,000 out-of-pocket maximum, with a monthly premium of $200. Her coworker has a low-deductible plan with a $300 deductible, 20% coinsurance, $4,500 out-of-pocket max, and a $300 monthly premium. Maria has surgery that results in $30,000 in covered medical bills. Who pays less in total annual costs?"
+   type: multiple-choice
+   options:
+     - "Maria pays less — her HDHP has lower monthly premiums, so she always saves money"
+@@ -47,7 +47,7 @@ Compare two real plan options side by side — a high-deductible and a low-deduc
+     - "They pay the same — both plans have similar coinsurance rates, so costs equalize on large bills"
+     - "Maria pays less — her out-of-pocket maximum is lower than her coworker's"
+   answer: 1
+-  explanation: "With $30,000 in bills, both plans quickly hit their out-of-pocket maximums. Maria pays $1,800 deductible + $4,200 coinsurance = $6,000 OOP max, plus $2,400 in premiums ($200 × 12) = $8,400 total. Her coworker pays $300 deductible + $4,200 coinsurance = $4,500 OOP max, plus $5,400 in premiums ($450 × 12) = $9,900 total. Wait — actually Maria pays less total ($8,400 vs $9,900). This illustrates that the HDHP wins even in a bad year if the premium savings are large enough. The key insight is that you must calculate TOTAL costs — premiums plus out-of-pocket — not just focus on one number. Option A is stated for a different reason (just 'lower premiums always wins') which is the misconception; the actual math sometimes still favors the HDHP even with major use."
++  explanation: "With $30,000 in bills, both plans hit their out-of-pocket maximums. Maria's $1,800 deductible plus 20% of the remaining $28,200 would be $7,440, so her share stops at the $6,000 cap; adding $2,400 in premiums ($200 × 12) gives $8,400 total. Her coworker's $300 deductible plus 20% of the remaining $29,700 would be $6,240, so it stops at the $4,500 cap; adding $3,600 in premiums ($300 × 12) gives $8,100 total. The coworker pays $300 less, because the $1,500 gap between the out-of-pocket caps outweighs the $1,200 Maria saved on premiums. The key insight is that you must calculate TOTAL costs — premiums plus out-of-pocket — not just focus on one number. Option A is the misconception that lower premiums always win; if the yearly premium gap were larger than $1,500, the HDHP would come out ahead even in this bad year. Option D is wrong because Maria's out-of-pocket maximum is higher, not lower."
+ 
+ - question: "You have met your annual deductible for the year and have now also reached your out-of-pocket maximum. Your doctor orders an additional in-network procedure. What do you owe for the procedure?"
+   type: multiple-choice
