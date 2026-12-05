@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Still life emerged as a distinct genre in 16th-century Europe, initially dismissed as a 'lower' genre before gaining prestige in 17th-century Dutch and Spanish painting. Still life compositions are never merely neutral representations—they encode meanings through symbolic associations (wilting flowers suggesting mortality) and display cultural values (exotic goods displaying wealth). The still life tradition reveals what cultures valued, preserved, and celebrated in visual form.
 
+## How It's Best Learned
+Make an inventory of one Dutch pronkstilleven: list each object, where it came from, and whether it reads as wealth, as transience or as both. Then compare it with a Spanish bodegón by Juan Sánchez Cotán and a Cézanne still life, asking of each what the painter used the objects to think about.
+
+## Common Misconceptions
+- Each object in a still life has one fixed symbolic meaning. (Meanings depend on context: a lemon or a watch can signal luxury, transience or both, and scholars debate how far to read symbols into particular pictures.)
+- Still life is easy because the objects hold still. (Rendering glass, metal, fabric and peeled fruit convincingly demanded great skill, and arranging objects to carry meaning took planning.)
+- A flower piece shows a real bouquet painted from life. (Many combine flowers that bloom in different seasons, assembled from separate studies into an ideal arrangement.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Still life emerged as a distinct genre in 16th-century Europe, initially dismiss
     - "Still life painters always worked from memory, never from direct observation, because fresh flowers wilted before a painting could be completed"
     - "The combination of colors would be considered aesthetically impossible in Dutch painting conventions"
   answer: 1
-  explanation: "Roses and tulips bloom in spring; morning glories in summer; chrysanthemums in autumn. No painter could have observed all four fresh simultaneously. These constructed bouquets are botanical catalogues — idealized assemblages that compress multiple seasons into one vase, often drawn from separate botanical drawings or specimens collected across months. This reveals that still life is not documentary representation but deliberate construction. Understanding that the composition is built, not found, is the first step to reading the choices the painter made."
+  explanation: "Tulips bloom in spring; roses mostly in early summer; morning glories in summer; chrysanthemums in autumn. No painter could have observed all four fresh simultaneously. These constructed bouquets are botanical catalogues — idealized assemblages that compress multiple seasons into one vase, often drawn from separate botanical drawings or specimens collected across months. This reveals that still life is not documentary representation but deliberate construction. Understanding that the composition is built, not found, is the first step to reading the choices the painter made."
 
 - question: "Still life was considered the lowest-ranking genre in the 17th-century academic hierarchy of painting — below history painting, portraiture, genre scenes, and landscape."
   type: true-false

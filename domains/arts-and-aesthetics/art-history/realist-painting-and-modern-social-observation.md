@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Nineteenth-century Realism abandoned academic idealization to depict contemporary life, ordinary people, and visible material reality with unflinching detail. As a democratic challenge to academic subject-matter hierarchies, Realism positioned artists as critical observers of industrial modernity rather than servants of aristocratic taste.
 
+## How It's Best Learned
+Look at Courbet's A Burial at Ornans alongside the agricultural fair scene in Flaubert's Madame Bovary, and list which details of provincial life each one chooses to show. Then study a Daumier lithograph satirizing lawyers or politicians, and ask how a cheap, widely circulated caricature criticizes society differently from a huge Salon canvas.
+
+## Common Misconceptions
+- Realism was only about rural peasants. (Realists also observed cities and institutions; Daumier, for example, satirized the urban bourgeoisie, lawyers and politicians.)
+- Realist painters recorded the world without taking any point of view. (Choosing which subjects to show, at what scale and how, expressed a stance, as Daumier's caricatures make plain.)
+- Realism was a painting movement cut off from other fields. (It ran parallel to realist fiction by writers such as Balzac and Flaubert, in a climate that prized observation and empirical evidence.)
+
 ## Questions
 
 ```yaml
@@ -48,7 +56,7 @@ Nineteenth-century Realism abandoned academic idealization to depict contemporar
   answer: 2
   explanation: "By giving monumental gravity to peasants at work — subjects that the academic hierarchy classified as low genre — Millet made a democratic claim: these people and this labor are worth the same serious artistic attention as the grand subjects of history painting. Conservatives found this threatening precisely because elevating the dignity of manual laborers carried revolutionary implications in the political climate of 19th-century France."
 
-- question: "Courbet's declaration 'Show me an angel and I'll paint one' was a challenge to the academic tradition's preference for idealized subjects drawn from mythology and religion."
+- question: "Courbet's reported declaration 'Show me an angel and I'll paint one' was a challenge to the academic tradition's preference for idealized subjects drawn from mythology and religion."
   type: true-false
   answer: true
   explanation: "Courbet's statement was a direct attack on the subject-matter hierarchy enforced by the French Academy. History painting — which depicted religious figures, angels, mythological heroes, and grand historical events — sat at the top of the hierarchy. By saying he would only paint what he could actually observe, Courbet rejected the legitimacy of idealizing subjects that don't exist in visible, material reality. This was both an aesthetic and a political position."
@@ -68,7 +76,7 @@ Nineteenth-century Realism abandoned academic idealization to depict contemporar
 
 Before Realism, the official art world operated under a strict hierarchy of subjects. **History painting** — depicting scenes from the Bible, classical mythology, or great historical events — sat at the top, followed by portraiture, genre scenes, landscape, and still life at the bottom. The French Academy enforced this hierarchy through its Salon system, where paintings were accepted, rejected, and ranked according to how well they conformed to established ideals of noble subjects rendered in a polished, idealized style. A peasant could appear in an academic painting, but only as a picturesque figure in a pastoral scene — cleaned up, sentimentalized, and subordinated to a larger narrative.
 
-Gustave Courbet shattered these conventions in the 1850s. His monumental painting *A Burial at Ornans* (1849–50) depicted an ordinary village funeral at the heroic scale previously reserved for history painting — life-sized figures of plain-looking farmers, priests, and mourners arranged without dramatic composition or ennobling sentiment. The art establishment was scandalized not because the painting was poorly executed but because it treated common people and everyday death as worthy of the grandest artistic treatment. Courbet declared, "Show me an angel and I'll paint one" — insisting that art's proper subject was the visible, material world as it actually appeared, not idealized visions of what it should look like.
+Gustave Courbet shattered these conventions in the 1850s. His monumental painting *A Burial at Ornans* (1849–50) depicted an ordinary village funeral at the heroic scale previously reserved for history painting — life-sized figures of plain-looking farmers, priests, and mourners arranged without dramatic composition or ennobling sentiment. The art establishment was scandalized not because the painting was poorly executed but because it treated common people and everyday death as worthy of the grandest artistic treatment. Courbet reportedly declared, "Show me an angel and I'll paint one" — insisting that art's proper subject was the visible, material world as it actually appeared, not idealized visions of what it should look like.
 
 This was a profoundly political gesture. By giving monumental dignity to laborers, laundresses, and stone breakers, Realist painters made a democratic claim: ordinary life deserves the same serious artistic attention as the deeds of kings and gods. **Jean-François Millet** painted peasants at work in the fields with a gravity that alarmed conservatives who saw revolutionary implications in dignifying manual labor. **Honoré Daumier** turned his sharp eye on the urban bourgeoisie, lawyers, and politicians with a satirical precision that functioned as social criticism. The Realist painter was no longer a craftsman serving aristocratic taste or religious devotion — the artist became an independent observer and critic of modern society.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Postmodern and contemporary art (1960s onward) abandoned modernist universality and purity in favor of multiplicity, quotation, non-Western references, and identity-based practice. Expanding what counts as art through conceptualism, appropriation, and institutional critique, artists questioned art's autonomy, challenged canonical narratives, and repositioned cultural authority.
 
+## How It's Best Learned
+Set Sherrie Levine's After Walker Evans beside the Evans photographs it copies, and ask what changes when only the name and date change. Then study one Hans Haacke work that exposes an institution's finances or politics. For any contemporary work after that, answer three questions: what conversation it joins, what assumption it challenges, and whose experience it centers.
+
+## Common Misconceptions
+- Postmodern art means anything goes, with no standards. (Works are judged by criteria suited to their aims, such as how sharply an appropriation exposes an assumption, rather than by one universal standard.)
+- Appropriation art is plagiarism. (Artists like Levine copied openly to raise questions about authorship and originality; the meaning lies in the act of re-presenting the image.)
+- Postmodern artists abandoned painting. (Painting continued alongside installation, performance and video; it lost its standing as the default medium.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Postmodern and contemporary art (1960s onward) abandoned modernist universality 
     - "To make Evans's socially important work more accessible to contemporary audiences"
     - "To show that photographic reproductions can match original prints in technical quality"
   answer: 1
-  explanation: "Appropriation in postmodern art is a strategy of institutional critique: by re-photographing Evans's photographs, Levine forced viewers to confront what concepts like 'authorship,' 'originality,' and 'artistic genius' actually do — specifically, who gets to invoke them and why. If the same image is 'great art' when attributed to Evans but 'plagiarism' when attributed to Levine, what exactly is the difference, and who has the authority to decide? This is precisely the question postmodern appropriation asks. Option C reduces a conceptual intervention to a curatorial decision, missing the critical thrust entirely."
+  explanation: "Appropriation in postmodern art is a critical strategy, related to institutional critique: by re-photographing Evans's photographs, Levine forced viewers to confront what concepts like 'authorship,' 'originality,' and 'artistic genius' actually do — specifically, who gets to invoke them and why. If the same image is 'great art' when attributed to Evans but 'plagiarism' when attributed to Levine, what exactly is the difference, and who has the authority to decide? This is precisely the question postmodern appropriation asks. Option C reduces a conceptual intervention to a curatorial decision, missing the critical thrust entirely."
 
 - question: "Contemporary art's lack of a single dominant style — encompassing oil painting, community gardens, digital work, and performance simultaneously — represents a failure to consolidate into a coherent movement."
   type: multiple-choice
@@ -66,7 +74,7 @@ Postmodern and contemporary art (1960s onward) abandoned modernist universality 
 
 ## Explainer
 
-If geometric abstraction and minimalism represented modernism's drive toward purity — stripping art down to its essential formal properties — then postmodern art is what happened when artists asked: pure according to whom? The postmodern turn, gaining momentum from the 1960s onward, rejected the modernist claim that art history was a single progressive narrative moving toward ever-greater formal reduction. Instead, postmodern artists embraced **plurality**: multiple valid traditions, hybrid forms, borrowed imagery, and the deliberate mixing of high and low culture. The critic who grasped this shift most sharply was the very tradition of postmodern aesthetics you already know — the critique of grand narratives applied directly to the art world.
+If geometric abstraction and minimalism represented modernism's drive toward purity — stripping art down to its essential formal properties — then postmodern art is what happened when artists asked: pure according to whom? The postmodern turn, gaining momentum from the 1960s onward, rejected the modernist claim that art history was a single progressive narrative moving toward ever-greater formal reduction. Instead, postmodern artists embraced **plurality**: multiple valid traditions, hybrid forms, borrowed imagery, and the deliberate mixing of high and low culture. The framework that grasped this shift most sharply is the postmodern aesthetics you already know: the critique of grand narratives, applied directly to the art world.
 
 **Appropriation** became a central strategy. Artists like Sherrie Levine photographed existing photographs by Walker Evans and exhibited them as her own work, forcing viewers to confront questions about originality, authorship, and the mythology of artistic genius. Jeff Koons elevated kitsch objects — balloon dogs, porcelain figurines — to gallery scale, collapsing the boundary between commercial culture and fine art. These were not gestures of laziness or cynicism; they were targeted critiques of the institutions and assumptions that determined what counted as legitimate art. **Institutional critique**, practiced by artists like Hans Haacke and Andrea Fraser, turned the museum and gallery system itself into subject matter, exposing the economic interests, power structures, and ideological assumptions embedded in how art is displayed, funded, and canonized.
 

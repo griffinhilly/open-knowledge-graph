@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 19th-century Realism rejected Romantic idealization and academic convention to depict everyday subjects—workers, peasants, urban scenes—with unflinching observation and contemporary relevance. Artists like Courbet and Millet insisted on the artistic and moral dignity of ordinary, contemporary life, directly challenging the hierarchy of genres that privileged history and mythological subjects.
 
+## How It's Best Learned
+Compare Courbet's A Burial at Ornans with a large Salon history painting from just before it, such as Couture's Romans of the Decadence, noting canvas size, subject and composition. Then look at Millet's The Gleaners and list what the picture leaves out (narrative, drama, a moral label) and what remains. Read a contemporary critic's attack on either work to see what it was taken to threaten.
+
+## Common Misconceptions
+- Realism means painting as accurately as possible, like a photograph. (The movement was defined by ordinary contemporary subjects treated seriously; Courbet's paint handling is often broad and visible.)
+- "Realism" means any realistic-looking art. (The capitalized term names a specific 19th-century movement centered in France; Dutch genre scenes, for example, are realistic in style without belonging to it.)
+- Realism came after Impressionism. (Realism came first, around mid-century, and helped make Impressionism's modern-life subjects possible.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ status: validated
 - question: "Realist artists like Courbet and Millet were primarily driven by a socialist political agenda, and their work should be understood as propaganda for working-class causes."
   type: true-false
   answer: false
-  explanation: "The Realists' stated commitment was observational, not ideological: the artist's job was to look honestly at the world as it actually was. Courbet insisted on depicting contemporary reality; Millet painted agricultural labor with gravity but not political prescription. Political readings were drawn by viewers — from both left and right — rather than programmed into the works as propaganda. The Realist principle was that contemporary life deserves serious artistic attention, not that art should serve a particular party."
+  explanation: "Courbet was openly political: he was close to the anarchist thinker Proudhon and later took part in the 1871 Paris Commune. But the Realist program centered on observation, the artist's job being to look honestly at the world as it actually was, and Millet painted agricultural labor with gravity but not political prescription. Many political readings were drawn by viewers — from both left and right — rather than programmed into the works as propaganda. The Realist principle was that contemporary life deserves serious artistic attention, not that art should serve a particular party."
 
 - question: "What was the 'hierarchy of genres' in academic art, and why did Realism's challenge to it constitute more than just a change in subject matter?"
   type: short-answer
@@ -73,6 +81,6 @@ To understand why Realism was revolutionary, you need to know what it was revolt
 
 **Gustave Courbet** shattered this framework in the 1850s with works like *A Burial at Ornans* and *The Stone Breakers*. What made these paintings scandalous was not their technique but their subject matter and scale. Courbet painted ordinary people — provincial mourners, laborers breaking rocks by a roadside — at the monumental size traditionally reserved for history painting. By giving peasants and workers the same visual weight and compositional dignity as saints and kings, he made a claim that the academic establishment found both aesthetically and politically threatening: contemporary life deserves the same artistic seriousness as antiquity.
 
-**Jean-François Millet** approached similar territory from a rural perspective, painting peasants sowing, gleaning, and praying with a gravity that transformed agricultural labor into something almost sacred — but pointedly not through classical or biblical framing. His *The Gleaners* shows three women bent over a harvested field, gathering leftover grain. There is no drama, no narrative climax, no idealization of their posture. The power comes from the directness of observation: this is what labor looks like, and it is worthy of sustained attention. Critics on both sides read political messages into these works — some saw dangerous socialism, others saw noble conservatism — but the Realist commitment was fundamentally observational rather than ideological. The artist's job was to look honestly at the world as it actually was.
+**Jean-François Millet** approached similar territory from a rural perspective, painting peasants sowing, gleaning, and praying with a gravity that transformed agricultural labor into something almost sacred — but pointedly not through classical or biblical framing. His *The Gleaners* shows three women bent over a harvested field, gathering leftover grain. There is no drama, no narrative climax, no idealization of their posture. The power comes from the directness of observation: this is what labor looks like, and it is worthy of sustained attention. Critics on both sides read political messages into these works — some saw dangerous socialism, others saw noble conservatism — and Courbet himself was openly political (he later took part in the 1871 Paris Commune), while Millet's politics were far less explicit. What the Realists shared was a commitment to observation: the artist's job was to look honestly at the world as it actually was.
 
 Realism's legacy extends far beyond painting. Its insistence that art should engage with contemporary social reality — that the present moment is as valid a subject as any historical or mythological scene — opened the door to Impressionism, Naturalism in literature, documentary photography, and virtually every subsequent movement that took modern life as its subject. The Realists established a principle that remains foundational: art does not require elevated subjects to achieve greatness. The courage to look without flinching at ordinary experience is itself an artistic and moral act.

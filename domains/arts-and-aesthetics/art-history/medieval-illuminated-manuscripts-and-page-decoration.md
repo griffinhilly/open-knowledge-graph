@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Medieval manuscripts combined sacred text with ornamental imagery, using gold leaf, brilliant pigments, and intricate borders to create precious devotional objects that functioned simultaneously as spiritual vessels and displays of monastic skill and royal prestige—blending functionality with aesthetic transcendence.
 
+## How It's Best Learned
+Open one page of a book of hours in a library's digitized collection and sort it into parts: text block, red rubrics, decorated or historiated initials, borders and any miniature. Then reconstruct the order of work (scribe, then rubricator, then illuminator) and look in other manuscripts for blank spaces where an initial was planned but never painted.
+
+## Common Misconceptions
+- Monks working alone in monasteries made all medieval manuscripts. (Monastic scriptoria dominated early production, but from around the 13th century much work was done in towns by lay professionals, often teams of specialists.)
+- The creatures and jokes in the margins are random doodles unrelated to the text. (Many drolleries respond to, play on or parody the nearby text and images, though scholars debate how to read individual examples.)
+- Every handwritten medieval book is an illuminated manuscript. (Many were plain working copies with little or no painted decoration; in the strict sense, "illuminated" means decorated with gold or silver that catches the light.)
+
 ## Questions
 
 ```yaml

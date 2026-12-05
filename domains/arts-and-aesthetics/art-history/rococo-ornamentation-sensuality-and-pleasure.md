@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Rococo (1730s–1770s) departed from Baroque monumentality to privilege ornamental surfaces, playful eroticism, pastel color, and intimate scale. Reflecting aristocratic leisure culture and Enlightenment sensory philosophy, Rococo appeared across painting, interior design, furniture, and decorative arts as a celebration of pleasure and refined taste.
 
+## How It's Best Learned
+Compare the Hall of Mirrors at Versailles with the Salon de la Princesse in the Hôtel de Soubise in Paris, noting scale, symmetry, color and how ornament spreads across walls and ceiling. Then read Fragonard's The Swing closely, tracing the diagonals, the gazes and the flying shoe to see how the composition stages flirtation.
+
+## Common Misconceptions
+- Rococo is a bigger, fancier version of the Baroque. (It turned away from Baroque grandeur toward intimate rooms, asymmetry and pastel color.)
+- Rococo was mainly a style of painting. (It shaped interiors, furniture, porcelain, silver and other decorative arts, often coordinated within a single room.)
+- "Rococo" was the artists' own name for their style. (The name came into use later, often as mockery, and derives from rocaille, the shell-like ornament.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Rococo (1730s–1770s) departed from Baroque monumentality to privilege ornament
     - "Stoicism — the elaborate ornament embodied disciplined restraint of emotional excess"
     - "Materialism — the art celebrated economic wealth as the primary social good"
   answer: 1
-  explanation: "Rococo reflected early Enlightenment sensationalist philosophy, particularly associated with thinkers like Condillac, which held that all knowledge and experience enter through the senses. If the senses are the gateway to understanding, then designing environments that richly engage touch, sight, and smell is not shallow indulgence but a serious intellectual and aesthetic project. Rococo interiors were total aesthetic environments — furniture, wall panels, ceiling paintings, textiles, and porcelain all coordinated — precisely because the goal was unified, immersive sensory experience. Dismissing this as 'mere decoration' misunderstands its philosophical ambition."
+  explanation: "Rococo is often read as reflecting the sensationalist current in Enlightenment philosophy, running from Locke to Condillac, which held that all knowledge and experience enter through the senses. The link is interpretive: Condillac's main treatise appeared in 1754, after the style had formed. If the senses are the gateway to understanding, then designing environments that richly engage touch, sight, and smell is not shallow indulgence but a serious intellectual and aesthetic project. Rococo interiors were total aesthetic environments — furniture, wall panels, ceiling paintings, textiles, and porcelain all coordinated — precisely because the goal was unified, immersive sensory experience. Dismissing this as 'mere decoration' misunderstands its philosophical ambition."
 
 - question: "What primarily drove the decline of Rococo in the 1760s and its replacement by Neoclassicism?"
   type: multiple-choice
@@ -53,7 +61,7 @@ Rococo (1730s–1770s) departed from Baroque monumentality to privilege ornament
   answer: false
   explanation: "Rococo was an explicit departure from Baroque, not an extension. Where Baroque was monumental, symmetrical, and designed to overwhelm — suited to palace halls projecting state power — Rococo traded grand scale for intimacy, heavy symmetry for playful asymmetry, dark chiaroscuro for pastel palettes, and imposing interiors for private rooms designed for conversation and pleasure. The shift reflected a social change: as the rigid formality of Louis XIV's court gave way to the relaxed salons of the Regency and Louis XV, art moved from projecting power to enabling refined private life."
 
-- question: "Rococo's decline after the French Revolution was driven by ideological associations with aristocratic luxury and frivolity, not merely changing aesthetic preferences."
+- question: "Rococo's decline, under way decades before the French Revolution, was driven by ideological associations with aristocratic luxury and frivolity, not merely changing aesthetic preferences."
   type: true-false
   answer: true
   explanation: "The timing and rhetoric of Rococo's fall confirm the ideological dimension. Diderot's attacks in his Salon reviews predated the Revolution and framed Rococo in explicitly moral and political terms: it was the art of a corrupt class. After 1789, the association became direct — Rococo interiors were literally the interiors of aristocratic and royal residences being dismantled. Neoclassicism's republican references to Rome and Greece were chosen as ideological counter-statements. The rejection of Rococo was as much a political act as an aesthetic one."
@@ -66,10 +74,10 @@ Rococo (1730s–1770s) departed from Baroque monumentality to privilege ornament
 
 ## Explainer
 
-If the Baroque was a thunderclap — grand, dramatic, designed to overwhelm — then **Rococo** was the champagne that followed. Emerging in France in the 1730s as the rigid formality of Louis XIV's court gave way to the more relaxed salons of the Regency and Louis XV, Rococo traded monumental scale for intimacy, heavy symmetry for playful asymmetry, and dark chiaroscuro for pastel palettes of pink, gold, pale blue, and cream. The shift was not just stylistic but social: art moved from palace halls designed to project state power into private rooms designed for conversation, flirtation, and pleasure.
+If the Baroque was a thunderclap — grand, dramatic, designed to overwhelm — then **Rococo** was the champagne that followed. Emerging in France in the early eighteenth century as the rigid formality of Louis XIV's court gave way to the more relaxed salons of the Regency and Louis XV, Rococo traded monumental scale for intimacy, heavy symmetry for playful asymmetry, and dark chiaroscuro for pastel palettes of pink, gold, pale blue, and cream. The shift was not just stylistic but social: art moved from palace halls designed to project state power into private rooms designed for conversation, flirtation, and pleasure.
 
 The visual vocabulary of Rococo is unmistakable. **Rocaille** — the shell-like, scrolling ornamental forms that gave the style its name — appear everywhere: on furniture legs, mirror frames, ceiling moldings, and porcelain. Curves replace straight lines. Surfaces are encrusted with decoration rather than left bare. In painting, artists like Jean-Antoine Watteau, François Boucher, and Jean-Honoré Fragonard depicted **fêtes galantes** (elegant outdoor gatherings), mythological scenes charged with eroticism, and intimate boudoir moments. Fragonard's *The Swing* captures the Rococo spirit perfectly: a young woman kicks off her shoe mid-swing while a hidden lover gazes up at her from the bushes below — lighthearted, sensual, and deliberately unconcerned with moral gravity.
 
-Rococo was not merely decorative frivolity, though its critics — then and now — often dismissed it as such. It reflected genuine philosophical currents of the early Enlightenment, particularly **sensationalism**, the idea that knowledge and pleasure both originate in sensory experience. If the senses are the gateway to understanding, then cultivating refined sensory pleasure is not shallow but intellectually serious. Rococo interiors were designed as total environments — the furniture, wall panels, ceiling paintings, textiles, and porcelain all coordinated to create a unified aesthetic experience that engaged touch, sight, and even smell through fresh flowers and perfumed air.
+Rococo was not merely decorative frivolity, though its critics — then and now — often dismissed it as such. It has been linked to philosophical currents of the early Enlightenment, particularly **sensationalism**, the idea that knowledge and pleasure both originate in sensory experience. If the senses are the gateway to understanding, then cultivating refined sensory pleasure is not shallow but intellectually serious. Rococo interiors were designed as total environments — the furniture, wall panels, ceiling paintings, textiles, and porcelain all coordinated to create a unified aesthetic experience that engaged touch, sight, and even smell through fresh flowers and perfumed air.
 
 The style's decline was as ideologically driven as its rise. By the 1760s, Enlightenment thinkers like Denis Diderot attacked Rococo as the decadent art of a corrupt aristocracy. The rising middle class preferred the moral seriousness and classical restraint of **Neoclassicism**, which Rococo's own excesses helped provoke. After the French Revolution, Rococo became a symbol of everything the old regime represented — luxury, frivolity, aristocratic indulgence. Yet its influence persists wherever design prioritizes sensory delight, ornamental richness, and the idea that beauty need not justify itself through moral instruction.

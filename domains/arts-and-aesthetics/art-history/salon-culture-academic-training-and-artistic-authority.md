@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The European salon system (18th–19th centuries) established artistic legitimacy through institutional training, selective exhibition, and critical validation, creating hierarchies of acceptable subjects and styles. The salon's gatekeeping function triggered avant-garde artists to develop alternative exhibition venues and markets, fundamentally disrupting traditional sources of artistic authority.
 
+## How It's Best Learned
+Follow one academic student through the curriculum: copying engravings, drawing plaster casts, life drawing, then composing a history painting for a prize. Then compare Cabanel's The Birth of Venus, a success at the Salon of 1863, with Manet's Le Déjeuner sur l'herbe from that year's Salon des Refusés. List how each treats the jury's expectations for finish, subject and the nude.
+
+## Common Misconceptions
+- The Salon rejected anything new or experimental. (It accepted thousands of works a year in a range of manners, and Manet, among other later avant-garde figures, exhibited there.)
+- Academic painters were conservatives who lacked real skill. (Academic training produced highly skilled draftsmen; the dispute with the avant-garde was over authority and values more than ability.)
+- After 1874 the Impressionists stopped submitting to the Salon. (Several, including Renoir and Monet, still sent work to the Salon at times after the independent exhibitions began.)
+
 ## Questions
 
 ```yaml
