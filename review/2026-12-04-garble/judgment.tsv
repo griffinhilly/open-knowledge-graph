@@ -21,3 +21,22 @@ G1696	GB12	restore stem; explanation wrongly says reordering a 3-element set cha
 G1699	GB12	explanation wrong: successor (regular) cardinals are not outnumbered by singulars; original key shaky
 G1706	GB12	restore stem; example wrong: proper subset on P(ℕ) not well-founded, and ∅ is a global minimum
 G1747	GB12	restore stem; explanation includes an impossible 120% AR example before self-correcting
+G1474	GB11	original is true: comma category of small categories is small; explanation is wrong
+G1481	GB11	original is true: equalizers are monic in every category; explanation is wrong
+G1488	GB11	original is true (C to D^op); explanation concedes it
+G1493	GB11	restore stem; explanation lists ℤ[1/p] as divisible/injective, but it is not (likely meant Prüfer group)
+G1510	GB11	restore stem; explanation wrongly says symmetric structure is unique (graded vector spaces admit two)
+G1511	GB11	restore stem; explanation wrongly calls the effective topos a Grothendieck topos; it is elementary, not Grothendieck
+G1527	GB11	restore stem; counting 2-colorings is easy (0 or 2^components), not #P-complete
+G1528	GB11	restore stem; connectivity is LFP-definable without order; parity is the standard example
+G1537	GB11	Savitch gives NL ⊆ SPACE(log² n), not P; stem premise and explanation both wrong
+G1567	GB11	restore stem; explanation dubious: full second-order logic has Craig interpolation trivially, since ∃P φ is an interpolant
+G1576	GB11	"restore stem; ℂ has no order, so the ""non-negative"" example is ill-formed"
+G1582	GB11	"restore stem; explanation wrongly allows ""no countable models""; downward Löwenheim-Skolem gives one for countable T"
+G1593	GB11	restore stem; explanation details wrong: ACF₀ has a countable saturated model, so κ ≥ 2^|T| is not required
+G1594	GB11	restore stem; forking is symmetric in simple theories; explanation says simple theories relax it
+G1595	GB11	restore stem; uncountable categoricity is not equivalent to ω-stability (needs no Vaughtian pairs too)
+G1599	GB11	restore stem; explanation wrongly calls PA complete; Th(ℕ) would fit the argument
+G1603	GB11	explanation wrong: Vaught rules out exactly 2 countable models only; Ehrenfeucht's example has 3
+G2219	GB16	explanation's last sentence says repeated element stays exact, which supports the stem; key contested
+G2248	GB16	digit count is reliable for whole numbers; explanation is shaky and key questionable

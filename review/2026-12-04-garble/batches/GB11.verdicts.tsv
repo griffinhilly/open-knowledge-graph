@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1461	RESTORE	-	high	garbled grammar "Most additive category ... is"
+G1462	RESTORE	-	high	garbled grammar "Most Ab-enriched category ... is"
+G1463	RESTORE	-	medium	"nearly every" hedge; explanation argues the theorem never covers all abelian categories
+G1464	RESTORE	-	high	garbled "existence has been very likely"
+G1465	RESTORE	-	medium	"is expected to be" makes core claim vague; explanation rebuts "must"
+G1466	RESTORE	-	high	garbled "Most category that has ... necessarily"
+G1467	RESTORE	-	high	"typically equal to identity" arguable: true in symmetric categories; explanation rebuts a requirement
+G1468	RESTORE	-	high	"most finite products ... most exponential objects" garbles the claim
+G1469	KEEP	-	medium	still false: C and C^op are generally not equivalent, as explanation says
+G1470	RESTORE	-	high	garbled "In most category, nearly every morphism should"
+G1471	RESTORE	-	high	"nearly every ... generally has" arguable; explanation says closure is never automatic
+G1472	RESTORE	-	high	garbled "Most monoidal category is"
+G1473	KEEP	-	medium	still false: explanation says naive composites are generally not dinatural
+G1474	JUDGE	-	high	original is true: comma category of small categories is small; explanation is wrong
+G1475	RESTORE	-	medium	"most morphisms ... most paths" muddles the claim; original is clean
+G1476	RESTORE	-	medium	explanation argues "not always"; "nearly every" hedge muddles the absolute
+G1477	RESTORE	-	high	garbled "most quasi-isomorphism is"
+G1478	KEEP	-	high	core claim (value depends on resolution) unchanged and false; "should" reads fine
+G1479	RESTORE	-	high	"mainly works in concrete categories" is arguably true of element chasing
+G1480	RESTORE	-	high	garbled "mainly one path between most pairs"
+G1481	JUDGE	-	high	original is true: every equalizer is monic in any category; explanation is wrong
+G1482	RESTORE	-	high	"nearly every position" contradicts the "(i.e., any two consecutive)" gloss
+G1483	RESTORE	-	medium	"is expected to be" makes core claim vague; explanation rebuts "must"
+G1484	RESTORE	-	high	garbled "has mainly one element"
+G1485	RESTORE	-	high	garbled "most object in D is"
+G1486	KEEP	-	medium	gloss "if F(A) = F(B) then A = B" stays absolute and false; explanation fits
+G1487	RESTORE	-	high	"associative mainly up to" garbled; original is clean
+G1488	JUDGE	-	high	original is true (contravariant = covariant C to D^op); explanation itself concedes this
+G1489	RESTORE	-	high	"most of the fiber categories ... primarily" muddles; explanation rebuts "only"
+G1490	KEEP	-	medium	still false: explanation calls representability rare, rebutting "nearly every"
+G1491	RESTORE	-	medium	"is expected to be trivial — most chain groups" vague and garbled
+G1492	RESTORE	-	medium	"should be isomorphic" makes core claim normative; original "must" is clean
+G1493	RESTORE	-	high	garbled "most abelian category ... reversing most arrows"
+G1494	RESTORE	-	high	garbled "values should be at most object"
+G1495	RESTORE	-	high	"maps to nearly every node" garbles the definition
+G1496	KEEP	-	medium	still false: explanation says well-understood results are the exception, not the rule
+G1497	RESTORE	-	high	garbled "Most functor applied"
+G1498	RESTORE	-	medium	"generally the same" ambiguous; explanation argues against always coinciding
+G1499	RESTORE	-	high	"nearly every object" changes why it fails; explanation is about naturality
+G1500	RESTORE	-	medium	"is expected to" makes core claim vague; original "must" is clean
+G1501	RESTORE	-	high	garbled "In most category"
+G1502	RESTORE	-	high	"nearly every" clashes with "universally available"; explanation argues against "every"
+G1503	RESTORE	-	high	garbled "reversing most arrows ... typically yields"
+G1504	KEEP	-	medium	still false: explanation says many such subcategories are not reflective
+G1505	KEEP	-	medium	still false: explanation says most functors are not representable
+G1506	KEEP	-	high	still false: one uniform theorem covers all limits; "should" reads fine
+G1507	RESTORE	-	high	garbled "sections is expected to glue ... mainly the existence part"
+G1508	RESTORE	-	high	"most E^∞ terms" changes the claim; explanation is about extension problems
+G1509	RESTORE	-	high	garbled "most differentials ... most E² entries"
+G1510	JUDGE	-	medium	restore stem; but explanation wrongly says symmetric structure is unique (graded vector spaces admit two)
+G1511	RESTORE	-	high	garbled "Most Grothendieck topos arises"
+G1512	KEEP	-	high	still false: rotation axiom keeps triangles distinguished; explanation fits
+G1513	RESTORE	-	high	garbled "most 2-cells should be invertible"
+G1514	RESTORE	-	high	"nearly every presheaf" contradicts "is an equivalence"; original is clean
+G1515	RESTORE	-	high	"primarily holds" arguable; explanation says it holds for any F
+G1516	RESTORE	-	medium	"doing very little" is an odd softening; original "doing nothing" is clean
+G1517	RESTORE	-	medium	"typically" arguable (true for k=1); note key rests on non-collapse of PH
+G1518	RESTORE	-	high	garbled "they are most equally difficult"
+G1519	RESTORE	-	medium	"most NP-hard problems are equally hard" muddles the premise; original is clean
+G1520	RESTORE	-	medium	"nearly every" clashes with "BPP ⊇ NP"; note key rests on a conjecture
+G1521	RESTORE	-	high	garbled "can seldom solve at most"
+G1522	RESTORE	-	medium	"should" weakens core claim; note NP ∩ co-NP = P is open, not proven false
+G1523	RESTORE	-	high	garbled "can seldom be solved in O(n) time"
+G1524	RESTORE	-	high	garbled "can seldom solve"
+G1525	RESTORE	-	medium	"should be undecidable" makes core claim normative; original "must" is clean
+G1526	RESTORE	-	high	garbled "most #P counting problem has"
+G1527	JUDGE	-	medium	restore stem; explanation wrongly says counting 2-colorings is #P-complete (it is 2^components)
+G1528	JUDGE	-	high	restore stem; explanation example wrong: connectivity is LFP-definable; parity is the standard counterexample
+G1529	RESTORE	-	high	garbled "most (state, symbol) pair"; explanation says δ must be total
+G1530	RESTORE	-	high	garbled "compute most and primarily the computable functions"
+G1531	RESTORE	-	high	"cover most possible inputs" no longer states the misconception; original is clean
+G1532	RESTORE	-	high	gloss "terminates on most inputs" misdefines total functions
+G1533	RESTORE	-	high	"most programs ... extremely difficult" arguable; explanation rebuts "every program"
+G1534	RESTORE	-	high	garbled "most NP-hard problem is"
+G1535	RESTORE	-	high	garbled "can seldom be defined"
+G1536	RESTORE	-	high	garbled "most RE languages ... primarily a minor restriction"
+G1537	JUDGE	-	high	Savitch gives NL ⊆ SPACE(log² n), not P; stem premise and explanation both wrong
+G1538	RESTORE	-	high	"nearly every ... nearly every input" garbles totality
+G1539	REWRITE	It has been proven that an NTM running in polynomial time can always be simulated by a DTM in polynomial time.	medium	original asserts P ≠ NP as fact; explanation says the answer is unknown
+G1540	RESTORE	-	medium	"most problems in NP are believed" arguable; explanation rebuts "all"
+G1541	RESTORE	-	high	"very difficult to solve" is true and clashes with "no algorithm exists"
+G1542	KEEP	-	medium	still false: lead clause stays absolute; halting-problem counterexample fits
+G1543	RESTORE	-	high	garbled "can seldom be resolved"
+G1544	RESTORE	-	high	garbled "can seldom be solved"
+G1545	RESTORE	-	medium	"nearly every" arguable; many partial functions do have total recursive extensions
+G1546	RESTORE	-	high	garbled "most natural number input is expected to be"
+G1547	RESTORE	-	medium	"could solve most instances" arguable; explanation rebuts "all instances"
+G1548	RESTORE	-	high	garbled "may typically fail"
+G1549	RESTORE	-	high	"most NFA can be converted" makes the true first clause false; garbled
+G1550	RESTORE	-	medium	"nearly every RE language" arguable and vague; original is clean
+G1551	RESTORE	-	medium	"it follows ... that RE is expected to" garbled; original "must" is clean
+G1552	RESTORE	-	medium	"should also be undecidable" makes core claim normative; original is clean
+G1553	KEEP	-	medium	still false: "fundamentally useless" conclusion unchanged; explanation targets it
+G1554	RESTORE	-	medium	"most properties" arguable for semantic ones; explanation says scope is only semantic
+G1555	RESTORE	-	medium	"is expected to be NP-complete" vague; original "must" is clean
+G1556	RESTORE	-	medium	"is expected to be using" vague; original "must" is clean
+G1557	RESTORE	-	medium	"generally" arguable; note P = PSPACE is open, key rests on belief
+G1558	RESTORE	-	medium	"mainly an approximation" garbled; original is clean
+G1559	RESTORE	-	high	garbled "you is expected to construct"
+G1560	RESTORE	-	high	"contains most computable problems" garbles the true first clause
+G1561	KEEP	-	medium	still false: "linearly ordered set" stays absolute; Friedberg-Muchnik fits
+G1562	RESTORE	-	high	"primarily ... generally decidable" arguably true; explanation rebuts "only/always"
+G1563	RESTORE	-	high	"most infinite cardinalities" is true (all uncountable); clashes with colon clause
+G1564	RESTORE	-	high	garbled "most element can be mapped to nearly every other"
+G1565	RESTORE	-	high	garbled "In most model ... most A-parameter formulas"
+G1566	RESTORE	-	high	"typically respond" garbles the game condition; original is clean
+G1567	RESTORE	-	medium	"most logical systems" arguable; explanation says many extensions fail
+G1568	RESTORE	-	high	"nearly every finite subset" changes the hypothesis; explanation is about finiteness
+G1569	RESTORE	-	medium	"most of its models are isomorphic" vague, arguable for ω-categorical theories
+G1570	RESTORE	-	high	garbled "primarily ... can seldom be extended"
+G1571	RESTORE	-	medium	"usually coincide" arguable (equal in DLO); explanation argues against "always"
+G1572	RESTORE	-	high	garbled "nearly every infinite cardinal ... most models"
+G1573	RESTORE	-	high	garbled "most first-order sentences"
+G1574	RESTORE	-	high	"nearly every n ... should be" garbles hypothesis and claim
+G1575	RESTORE	-	medium	"should be isomorphic" makes core claim normative; original "must" is clean
+G1576	JUDGE	-	medium	restore stem; explanation example ill-formed: ℂ has no order, so "non-negative" is undefined
+G1577	RESTORE	-	high	"can typically be extended within N" arguable; explanation rebuts "always"
+G1578	RESTORE	-	high	garbled "can seldom have ... mainly describe"
+G1579	RESTORE	-	high	garbled "for most other formula"
+G1580	KEEP	-	medium	still false: "the same property" stays absolute; explanation fits
+G1581	KEEP	-	high	still false: explanation says M^eq typically makes analysis easier
+G1582	RESTORE	-	high	"nearly every infinite cardinality" is true (all uncountable); muddles the claim
+G1583	RESTORE	-	high	garbled "Two structures ... is expected to be"
+G1584	RESTORE	-	high	softened is true: φ holds on a U-large set, i.e. nearly every index
+G1585	RESTORE	-	high	"nearly every theory" arguable; explanation lists precise conditions against "every"
+G1586	RESTORE	-	high	garbled "most embedding ... most its models"
+G1587	RESTORE	-	high	garbled "Most model of Peano Arithmetic is"
+G1588	RESTORE	-	medium	"usually has higher rank" arguable (finite sets rank 0, infinite rank at least 1)
+G1589	RESTORE	-	medium	"is expected to be" vague; original "must" is clean
+G1590	RESTORE	-	medium	"is expected to" vague; original "must" is clean
+G1591	KEEP	-	medium	still false: explanation says they coincide only in degenerate cases
+G1592	RESTORE	-	high	garbled "nearly every uncountable cardinality ... mainly finitely many"
+G1593	RESTORE	-	high	garbled "Nearly every ... nearly every infinite cardinality"
+G1594	JUDGE	-	medium	restore stem; explanation wrongly says simple theories relax forking symmetry (forking is symmetric there)
+G1595	JUDGE	-	medium	restore stem; explanation wrongly equates uncountable categoricity with ω-stability
+G1596	RESTORE	-	medium	"is expected to hold" vague; original "must" is clean
+G1597	RESTORE	-	high	garbled "can seldom be rigorously defined"
+G1598	RESTORE	-	high	"covers sentences at most levels" garbled; explanation says no level covers all
+G1599	JUDGE	-	high	restore stem; explanation wrongly calls PA complete; Th(ℕ) would fit the argument
+G1600	RESTORE	-	medium	"is expected to have" vague; original "must" is clean
+G1601	RESTORE	-	medium	"is expected to also hold" vague; original "must" is clean
+G1602	RESTORE	-	high	"most countable models" clashes with "copies of everything"
+G1603	JUDGE	-	high	explanation wrong: Vaught rules out exactly 2 countable models only; Ehrenfeucht's example has 3
+G1604	KEEP	-	medium	still false: sequence does not generally imply cause; explanation fits
+G1605	RESTORE	-	high	"usually more useful" arguable; explanation argues "not always"
+G1606	RESTORE	-	high	"typically solved by guessing" arguable; explanation concedes it sometimes works

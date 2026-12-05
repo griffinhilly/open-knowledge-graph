@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2045	RESTORE	-	high	rising question pitch in "most" languages is arguably true; explanation argues "not universal"
+G2046	RESTORE	-	medium	explanation says UG "does not claim all languages are the same"; "most" muddies the misconception
+G2047	RESTORE	-	high	garbled: "most-or-hardly anything", "does not belong at most"
+G2048	RESTORE	-	high	"most languages share nearly every property, leaving no room for variation" is self-contradictory
+G2049	RESTORE	-	high	"universal: most languages" is contradictory; explanation argues against uniform universality
+G2050	RESTORE	-	medium	explanation refutes necessity; "should" is a weaker, ambiguous modal
+G2051	RESTORE	-	high	softened claim arguably true: explanation concedes many derivational morphemes change category
+G2052	RESTORE	-	high	"after most operations" garbles the late-application model the explanation describes
+G2053	RESTORE	-	high	garbled: "two sounds ... is expected to be", "in most language"
+G2054	RESTORE	-	high	"mostly voiced or substantially voiceless, with no gradient" is incoherent
+G2055	RESTORE	-	high	"typically mirrors word order" arguable for simple sentences; explanation argues against "always"
+G2056	RESTORE	-	high	explanation analyzes "Every student read a book" and its formula; softened stem says "Nearly every"
+G2057	RESTORE	-	medium	"found in primarily a handful" is awkward English; original is clean and false
+G2058	RESTORE	-	high	explanation argues against identical behavior in all languages; hedged claim is arguable
+G2059	RESTORE	-	medium	needless change; explanation's example "Every student runs" matches the original
+G2060	KEEP	-	high	still false: no dialect is linguistically inferior; explanation fits
+G2061	RESTORE	-	high	"most stress patterns" arguable for quantity-insensitive languages; explanation targets "all"
+G2062	RESTORE	-	high	suppletion arguably is most common in verbs; explanation argues "not restricted to verbs"
+G2063	RESTORE	-	high	surface order often does set preferred scope; "usually" is arguable
+G2064	RESTORE	-	high	"usually succeeds" is arguably true; explanation argues well-typedness is not sufficient
+G2065	RESTORE	-	high	explanation says "not that it never worked"; "rarely applied" mismatches
+G2066	KEEP	-	medium	still false: explanation says form alone is useless for directionality
+G2067	RESTORE	-	high	garbled: "can seldom answer" distorts the original "cannot answer"
+G2068	KEEP	-	medium	still false: cultural profiles are statistical, not predictions for nearly every individual
+G2069	RESTORE	-	high	"typically meet expectations" is arguably true; explanation argues against "always"
+G2070	RESTORE	-	high	"typically more effective" is arguable for receptive audiences; explanation targets overreach
+G2071	KEEP	-	medium	still false: explanation says anecdotes and emotion are appropriate, often essential
+G2072	RESTORE	-	high	"typically weaker" is arguable; explanation says no universally correct answer
+G2073	KEEP	-	high	still false: synthesis beats detailed summary; explanation fits
+G2074	RESTORE	-	high	"typically signals greater credibility" is arguable; explanation argues against inherent superiority
+G2075	RESTORE	-	high	"generally risk undermining" is arguable; explanation argues emotion and logic are not opponents
+G2076	RESTORE	-	high	"seldom connects" changes meaning; explanation says the explicit connection is not optional
+G2077	RESTORE	-	high	garbled: "write out most word"
+G2078	RESTORE	-	high	hedged "generally appear fake ... should be spontaneous" is arguable; explanation targets "always"
+G2079	KEEP	-	medium	still false: PREP aims at coherence, not rigor or strong evidence
+G2080	KEEP	-	medium	still false: definitions without grounding in prior concepts fail; explanation fits
+G2081	RESTORE	-	medium	"primarily objective facts" is half-true; original isolates the misconception
+G2082	RESTORE	-	medium	"equally well for most audiences" is arguable; explanation argues metaphors are not culturally neutral
+G2083	KEEP	-	high	still false: every metaphor distorts; explanation fits
+G2084	RESTORE	-	high	"is expected to closely resemble" is a garbled modal; explanation refutes a requirement
+G2085	RESTORE	-	high	garbled: "can seldom see your lower body"
+G2086	RESTORE	-	high	"most contexts" is arguable; explanation says neither register is inherently superior
+G2087	RESTORE	-	medium	"eliminate nervousness largely through" is ambiguous; explanation targets eliminating it entirely
+G2088	RESTORE	-	high	"is expected to be personal" is a garbled modal; explanation says personal stories are not required
+G2089	RESTORE	-	medium	explanation says a thesis "does not preview every sub-argument"; original matches
+G2090	RESTORE	-	medium	"most readers, regardless of background" reads oddly; original is clean and false
+G2091	RESTORE	-	high	covering "most significant features" is arguably good practice; explanation argues selectivity
+G2092	RESTORE	-	high	"usually at the end" is arguable (Classical arrangement); explanation says no universal rule
+G2093	KEEP	-	medium	still false: assumptions are audience-relative; explanation fits
+G2094	RESTORE	-	high	"generally the safest register" is arguable; explanation argues register must fit audience
+G2095	RESTORE	-	medium	explanation glosses temporal precedence as "A always before B"; original matches
+G2096	RESTORE	-	high	"typically improves concision" is arguably true; explanation argues against "always"
+G2097	KEEP	-	medium	still false: new evidence belongs in the body; explanation fits
+G2098	RESTORE	-	high	"should rarely introduce new ideas" is arguably true; explanation attacks the absolute rule
+G2099	RESTORE	-	medium	"rarely studied" weakens the ignorant-versus-deliberate contrast the explanation draws
+G2100	RESTORE	-	high	"generally more vivid" is arguable; explanation argues against "always"
+G2101	RESTORE	-	high	"mainly applies in fiction" is arguably true; explanation argues against "only"
+G2102	RESTORE	-	high	garbled: "most limitation and counterargument"
+G2103	RESTORE	-	high	"typically the strongest" is arguable; explanation says evidence hierarchy is claim-relative
+G2104	RESTORE	-	high	garbled: "Most appeal ... is"; also arguable
+G2105	RESTORE	-	high	"avoided mostly during research" is awkward and arguable
+G2106	RESTORE	-	high	"generally more free outside genre" is arguable; explanation targets "always"
+G2107	RESTORE	-	high	"should be true" is ambiguous; explanation refutes "must be true"
+G2108	RESTORE	-	high	"mainly useful for inexperienced writers" is arguable; explanation argues against "only"
+G2109	RESTORE	-	medium	garbled modal and "nearly every"; note explanation uses the topic's broad sense of consistency
+G2110	RESTORE	-	high	"is expected to be false" is a garbled modal; explanation refutes "must"
+G2111	RESTORE	-	high	"nearly every premise ... is expected to be valid" is garbled
+G2112	RESTORE	-	medium	explanation says combined meaning "can be" different, countering "always"; "generally" is arguable
+G2113	RESTORE	-	high	"should typically appear as final paragraph" is arguably true
+G2114	RESTORE	-	high	"usually signal stronger thinking" is arguable; explanation targets the absolute
+G2115	RESTORE	-	high	"avoid pathos largely, rely mainly on logic" is arguably true for academic writing
+G2116	RESTORE	-	high	"should rarely be used" is arguably true; explanation attacks "never"
+G2117	KEEP	-	medium	still false: experienced writers still separate revision passes; explanation fits
+G2118	RESTORE	-	high	"generally a logical fallacy" is arguable; explanation argues appeal is not inherently illegitimate
+G2119	RESTORE	-	high	"usually more precise" is arguable; explanation says neither length is inherently superior
+G2120	RESTORE	-	medium	explanation says announcement is "never required"; "should" is a weaker modal
+G2121	RESTORE	-	high	garbled: "agree with most its sources"
+G2122	KEEP	-	high	still false: explanation says thesis typically ends the introduction
+G2123	RESTORE	-	high	"concept is very difficult" is garbled and arguable
+G2124	RESTORE	-	medium	"universal ... identically across most cultures" is self-contradictory
+G2125	RESTORE	-	medium	"mainly texts that survive ... can be considered" is awkward; original is clean
+G2126	KEEP	-	medium	still false: diaspora literature insists on distinctions between displacements
+G2127	RESTORE	-	medium	explanation says "across all of them"; "universal grammar ... most" is contradictory
+G2128	RESTORE	-	high	garbled: "can primarily be meaningfully described"
+G2129	RESTORE	-	medium	"most texts are aesthetically equal" is semantically odd; original states the relativism confusion
+G2130	KEEP	-	medium	still false: abandoning period names is not the solution; explanation fits
+G2131	RESTORE	-	high	"universal ... most traditions" is contradictory and arguable
+G2132	RESTORE	-	high	"most temporal variation" via linear baseline is arguable; explanation targets the absolute
+G2133	KEEP	-	medium	still false: literal translation is not synonymous with faithfulness
+G2134	RESTORE	-	high	"comparison is very difficult" is arguably true
+G2135	RESTORE	-	high	"typically more ideologically charged" is arguable; explanation says apolitical texts often do more
+G2136	RESTORE	-	high	"universal ... most mature traditions" is contradictory and arguable
+G2137	RESTORE	-	high	"universal ... most traditions" is contradictory and arguable
+G2138	RESTORE	-	medium	"mostly different topics" is arguable; explanation counters "entirely different"
+G2139	KEEP	-	medium	still false: explanation says self-translations typically diverge
+G2140	RESTORE	-	high	"universal ... most traditions" is contradictory and arguable
+G2141	RESTORE	-	high	"translation is very difficult" is arguably true
+G2142	KEEP	-	medium	still false: domestication substitutes rather than preserves; explanation fits
+G2143	RESTORE	-	high	Venuti arguably does generally prefer foreignizing; explanation targets "always"
+G2144	RESTORE	-	medium	"best works typically find global readers" is half-true; explanation targets the absolute
+G2145	RESTORE	-	medium	"transcends national context mostly" is awkward and weaker; original is clean
+G2146	RESTORE	-	high	"largely abandons, primarily focuses on response" is arguable for affect criticism
+G2147	RESTORE	-	medium	"typically serving to reproduce" is arguably Althusser's view; explanation counters "always"
+G2148	RESTORE	-	high	garbled: "they most reduce"
+G2149	KEEP	-	medium	still false: explanation says intention is irrelevant to mythological function
+G2150	RESTORE	-	high	"substantially expelled ... largely outside power" is arguable; explanation counters total exclusion
+G2151	RESTORE	-	high	"meaning is very difficult" is garbled and arguable
+G2152	RESTORE	-	medium	"most interpretations equally valid" is vague and arguable; misconception is "all"
+G2153	RESTORE	-	medium	"seldom reaches" misstates unlimited semiosis, which never reaches a stable end
+G2154	RESTORE	-	high	garbled: "preserving most its ideas"
+G2155	RESTORE	-	high	explanation says theory "does not say all readings are equal"
+G2156	RESTORE	-	high	garbled: "most possible axis", "most reading"
+G2157	KEEP	-	medium	still false: phenomenological criticism treats bodily response as relevant
+G2158	RESTORE	-	high	garbled: "no meaning at most"
+G2159	RESTORE	-	medium	"most readings equally valid" is vague and arguable; misconception is "all"
+G2160	KEEP	-	medium	still false: structuralism does not deny texts have meaning
+G2161	RESTORE	-	medium	"applies primarily ... are exempt" is incoherent; original is clean
+G2162	KEEP	-	medium	still false: absurdist theatre is highly crafted; explanation fits
+G2163	RESTORE	-	high	explanation says Aristotle "does not require" death; "should" is weaker
+G2164	KEEP	-	high	"mandated ... should" carries force of "must"; still false, explanation fits
+G2165	RESTORE	-	high	"generally more significant" is arguable; explanation targets "always"
+G2166	RESTORE	-	medium	"typically a single human character" is arguably true; explanation says not necessarily a person
+G2167	RESTORE	-	high	"generally a mistake ... seldom legitimate" is arguably true
+G2168	RESTORE	-	high	garbled: "most playwright should pursue"
+G2169	RESTORE	-	medium	"hardly anyone shouting" in a two-person scene reads oddly; original is clean
+G2170	RESTORE	-	high	"should learn" changes meaning; original says audiences must learn the convention
+G2171	RESTORE	-	medium	explanation refutes a requirement; "should" is a weaker modal
+G2172	RESTORE	-	high	"expected to show most conflicts resolved" is arguably true
+G2173	RESTORE	-	high	"generally more tension" is arguable; explanation says "sometimes" knowing more
+G2174	RESTORE	-	high	"generally disrupts immersion" is arguable; explanation targets "always"
+G2175	RESTORE	-	high	"typically accurate" is arguable; explanation says chorus is "sometimes wrong"
+G2176	RESTORE	-	medium	"very little happens" is a common, arguable view; original is clean
+G2177	RESTORE	-	high	"generally the most violent scene" is arguable; explanation targets "always"
+G2178	RESTORE	-	high	garbled: "definitive, mainly legitimate interpretation"
+G2179	RESTORE	-	high	"primarily experimental" is arguable for modern theatre; explanation counters "only"
+G2180	RESTORE	-	medium	"replacing old conventions mostly" is awkward and weakens "clean break"
+G2181	RESTORE	-	high	"usually refers to a flaw" is arguable as popular usage; explanation targets "always"
+G2182	KEEP	-	medium	still false: the withheld secret is the engine of the well-made play
+G2183	RESTORE	-	high	"is expected to explain" is a garbled modal; explanation refutes a requirement
+G2184	RESTORE	-	high	"climax is expected near the end" is arguably true
+G2185	RESTORE	-	high	"should generally come early" is arguable; explanation targets "always"
+G2186	RESTORE	-	high	"should explain most rules" is arguable; explanation refutes a requirement
+G2187	RESTORE	-	high	"can primarily report" is garbled and arguable; explanation counters "only"
+G2188	RESTORE	-	high	"generally a sign of sophistication" is arguable; explanation targets "always"
+G2189	RESTORE	-	high	"typically more intimate" is arguable; "complete access to most" is awkward
+G2190	RESTORE	-	high	"typically more effective" is arguable; explanation targets "always"

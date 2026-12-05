@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G1461	RESTORE	-	Y	-
+G1462	RESTORE	-	Y	-
+G1463	RESTORE	-	Y	-
+G1464	RESTORE	-	Y	-
+G1465	RESTORE	-	Y	-
+G1466	RESTORE	-	Y	-
+G1467	RESTORE	-	Y	-
+G1468	RESTORE	-	Y	-
+G1469	KEEP	-	Y	explanation opens with "generally not equivalent", which rebuts "typically"
+G1470	RESTORE	-	Y	-
+G1471	RESTORE	-	Y	-
+G1472	RESTORE	-	Y	-
+G1473	KEEP	-	Y	explanation says naive composite is generally not dinatural; fits "generally"
+G1474	JUDGE	-	Y	original is true: comma category of small categories is small; explanation is wrong
+G1475	RESTORE	-	Y	-
+G1476	RESTORE	-	Y	-
+G1477	RESTORE	-	Y	-
+G1478	KEEP	-	Y	core claim (value depends on resolution) is false either way
+G1479	RESTORE	-	Y	-
+G1480	RESTORE	-	Y	-
+G1481	JUDGE	-	Y	original is true: equalizers are monic in every category; explanation is wrong
+G1482	RESTORE	-	Y	-
+G1483	RESTORE	-	Y	-
+G1484	RESTORE	-	Y	-
+G1485	RESTORE	-	Y	-
+G1486	KEEP	-	Y	gloss "if F(A) = F(B) then A = B" stays absolute and false
+G1487	RESTORE	-	Y	-
+G1488	JUDGE	-	Y	original is true (C to D^op); explanation concedes it
+G1489	RESTORE	-	Y	-
+G1490	KEEP	-	Y	explanation calls representability rare; rebuts "nearly every"
+G1491	RESTORE	-	Y	-
+G1492	RESTORE	-	Y	-
+G1493	JUDGE	-	N	restore stem; explanation lists ℤ[1/p] as divisible/injective, but it is not (likely meant Prüfer group)
+G1494	RESTORE	-	Y	-
+G1495	RESTORE	-	Y	-
+G1496	KEEP	-	Y	explanation says well-understood results are the exception, not the rule
+G1497	RESTORE	-	Y	-
+G1498	RESTORE	-	Y	-
+G1499	RESTORE	-	Y	-
+G1500	RESTORE	-	Y	-
+G1501	RESTORE	-	Y	-
+G1502	RESTORE	-	Y	-
+G1503	RESTORE	-	Y	-
+G1504	KEEP	-	Y	explanation says many such subcategories are not reflective; FinSet example checks out
+G1505	KEEP	-	Y	explanation says most functors are not representable
+G1506	KEEP	-	Y	"each require a distinct argument" stays false; one uniform theorem
+G1507	RESTORE	-	Y	-
+G1508	RESTORE	-	Y	-
+G1509	RESTORE	-	Y	-
+G1510	JUDGE	-	Y	restore stem; explanation wrongly says symmetric structure is unique (graded vector spaces admit two)
+G1511	JUDGE	-	N	restore stem; explanation wrongly calls the effective topos a Grothendieck topos; it is elementary, not Grothendieck
+G1512	KEEP	-	Y	rotation axiom keeps triangles distinguished; "generally no longer" is false
+G1513	RESTORE	-	Y	-
+G1514	RESTORE	-	Y	-
+G1515	RESTORE	-	Y	-
+G1516	RESTORE	-	Y	-
+G1517	RESTORE	-	Y	key rests on non-collapse of PH, which the explanation states as an assumption
+G1518	RESTORE	-	Y	-
+G1519	RESTORE	-	Y	-
+G1520	RESTORE	-	Y	-
+G1521	RESTORE	-	Y	-
+G1522	RESTORE	-	Y	key rests on an open question; PRIMES example is weak since PRIMES is in P
+G1523	RESTORE	-	Y	-
+G1524	RESTORE	-	Y	-
+G1525	RESTORE	-	Y	-
+G1526	RESTORE	-	Y	-
+G1527	JUDGE	-	Y	restore stem; counting 2-colorings is easy (0 or 2^components), not #P-complete
+G1528	JUDGE	-	Y	restore stem; connectivity is LFP-definable without order; parity is the standard example
+G1529	RESTORE	-	Y	-
+G1530	RESTORE	-	Y	-
+G1531	RESTORE	-	Y	-
+G1532	RESTORE	-	Y	-
+G1533	RESTORE	-	Y	-
+G1534	RESTORE	-	Y	-
+G1535	RESTORE	-	Y	-
+G1536	RESTORE	-	Y	-
+G1537	JUDGE	-	Y	Savitch gives NL ⊆ SPACE(log² n), not P; stem premise and explanation both wrong
+G1538	RESTORE	-	Y	-
+G1539	REWRITE	It has been proven that an NTM running in polynomial time can always be simulated by a DTM in polynomial time.	Y	rewrite is clearly false and matches "the answer is unknown"
+G1540	RESTORE	-	Y	-
+G1541	RESTORE	-	Y	-
+G1542	KEEP	-	Y	lead clause "NP-hardness implies membership in NP" stays absolute and false
+G1543	RESTORE	-	Y	-
+G1544	RESTORE	-	Y	-
+G1545	RESTORE	-	Y	-
+G1546	RESTORE	-	Y	-
+G1547	RESTORE	-	Y	-
+G1548	RESTORE	-	Y	-
+G1549	RESTORE	-	Y	-
+G1550	RESTORE	-	Y	-
+G1551	RESTORE	-	Y	-
+G1552	RESTORE	-	Y	-
+G1553	KEEP	-	Y	"fundamentally useless" conclusion stays false; explanation targets it
+G1554	RESTORE	-	Y	-
+G1555	RESTORE	-	Y	-
+G1556	RESTORE	-	Y	-
+G1557	RESTORE	-	Y	key rests on P ≠ PSPACE belief; explanation hedges accordingly
+G1558	RESTORE	-	Y	-
+G1559	RESTORE	-	Y	-
+G1560	RESTORE	-	Y	-
+G1561	KEEP	-	Y	"linearly ordered set" stays absolute; Friedberg-Muchnik fits
+G1562	RESTORE	-	Y	-
+G1563	RESTORE	-	Y	-
+G1564	RESTORE	-	Y	-
+G1565	RESTORE	-	Y	-
+G1566	RESTORE	-	Y	-
+G1567	JUDGE	-	N	restore stem; explanation dubious: full second-order logic has Craig interpolation trivially, since ∃P φ is an interpolant
+G1568	RESTORE	-	Y	-
+G1569	RESTORE	-	Y	-
+G1570	RESTORE	-	Y	-
+G1571	RESTORE	-	Y	-
+G1572	RESTORE	-	Y	-
+G1573	RESTORE	-	Y	-
+G1574	RESTORE	-	Y	-
+G1575	RESTORE	-	Y	-
+G1576	JUDGE	-	Y	restore stem; ℂ has no order, so the "non-negative" example is ill-formed
+G1577	RESTORE	-	Y	-
+G1578	RESTORE	-	Y	-
+G1579	RESTORE	-	Y	-
+G1580	KEEP	-	Y	"the same property" stays absolute and false
+G1581	KEEP	-	Y	explanation says M^eq typically makes analysis easier; rebuts "typically"
+G1582	JUDGE	-	N	restore stem; explanation wrongly allows "no countable models"; downward Löwenheim-Skolem gives one for countable T
+G1583	RESTORE	-	Y	-
+G1584	RESTORE	-	Y	-
+G1585	RESTORE	-	Y	-
+G1586	RESTORE	-	Y	-
+G1587	RESTORE	-	Y	-
+G1588	RESTORE	-	Y	-
+G1589	RESTORE	-	Y	-
+G1590	RESTORE	-	Y	-
+G1591	KEEP	-	Y	explanation says they coincide only in degenerate cases; rebuts "typically"
+G1592	RESTORE	-	Y	-
+G1593	JUDGE	-	N	restore stem; explanation details wrong: ACF₀ has a countable saturated model, so κ ≥ 2^|T| is not required
+G1594	JUDGE	-	Y	restore stem; forking is symmetric in simple theories; explanation says simple theories relax it
+G1595	JUDGE	-	Y	restore stem; uncountable categoricity is not equivalent to ω-stability (needs no Vaughtian pairs too)
+G1596	RESTORE	-	Y	-
+G1597	RESTORE	-	Y	-
+G1598	RESTORE	-	Y	-
+G1599	JUDGE	-	Y	restore stem; explanation wrongly calls PA complete; Th(ℕ) would fit the argument
+G1600	RESTORE	-	Y	-
+G1601	RESTORE	-	Y	-
+G1602	RESTORE	-	Y	-
+G1603	JUDGE	-	Y	explanation wrong: Vaught rules out exactly 2 countable models only; Ehrenfeucht's example has 3
+G1604	KEEP	-	Y	sequence does not generally imply cause; explanation rebuts "generally means"
+G1605	RESTORE	-	Y	-
+G1606	RESTORE	-	Y	-

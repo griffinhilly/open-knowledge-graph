@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G2191	RESTORE	-	Y	"can seldom" garbled; explanation rebuts "cannot"
+G2192	RESTORE	-	Y	"should" reads as advice; explanation rebuts necessity
+G2193	RESTORE	-	Y	garbled grammar
+G2194	RESTORE	-	Y	"typically failures" arguable
+G2195	RESTORE	-	Y	"usually" arguable; original cleanly false
+G2196	RESTORE	-	Y	garbled: "most five senses"
+G2197	RESTORE	-	Y	softened claim is conventional wisdom; arguable
+G2198	RESTORE	-	Y	"typically more tense" arguable
+G2199	KEEP	-	Y	"vast majority should not appear" refutes "most"
+G2200	RESTORE	-	Y	garbled hedge
+G2201	RESTORE	-	Y	explanation rebuts total opposition
+G2202	RESTORE	-	Y	"focus primarily on the words" is true of close reading
+G2203	RESTORE	-	Y	"mostly unresolved" clashes with "no reconciliation"
+G2204	KEEP	-	Y	still false; explanation fits
+G2205	KEEP	-	Y	"never neutral" refutes "generally neutral"
+G2206	KEEP	-	Y	explanation rejects ranking diction by prestige
+G2207	RESTORE	-	Y	"most conventions without subverting any" muddled
+G2208	KEEP	-	Y	still false; explanation fits
+G2209	KEEP	-	Y	still false; explanation fits
+G2210	RESTORE	-	Y	sarcasm as main form is arguable
+G2211	RESTORE	-	N	"primarily" concedes exceptions that "on its own, it merely delays" denies; original is coherent
+G2212	RESTORE	-	Y	"typically reliable" arguably true
+G2213	RESTORE	-	Y	conventional associations make softened claim half-true
+G2214	KEEP	-	Y	"single central message" still false; explanation fits
+G2215	RESTORE	-	Y	garbled: "mainly one correct theme"
+G2216	RESTORE	-	Y	garbled: "can seldom be grounded"
+G2217	KEEP	-	Y	still false: they differ in what they count
+G2218	RESTORE	-	Y	"usually reinforces" arguably true
+G2219	JUDGE	-	Y	explanation's last sentence says repeated element stays exact, which supports the stem; key contested
+G2220	RESTORE	-	Y	"most iterations" clashes with "any variation undermines"
+G2221	RESTORE	-	Y	explanation concedes frequent co-occurrence
+G2222	RESTORE	-	Y	"can mainly be identified" garbled
+G2223	RESTORE	-	Y	"eliminate abstract ... rely mostly" muddled and arguable
+G2224	KEEP	-	Y	still false: form's defining trait is unawareness
+G2225	RESTORE	-	Y	"is expected to" reads as convention; arguable
+G2226	KEEP	-	Y	still false: eye rhyme is visual
+G2227	RESTORE	-	Y	"generally present as poetry" awkward
+G2228	KEEP	-	Y	still false: regularity tends toward mechanical verse
+G2229	RESTORE	-	Y	"usually stronger" arguable
+G2230	RESTORE	-	N	"usually direct" arguable: standard definitions call lyric direct personal emotion; original "always" cleanly false
+G2231	RESTORE	-	Y	"is expected to have 10 syllables" half-true
+G2232	RESTORE	-	Y	"nearly every ... no substitutions" self-contradictory
+G2233	RESTORE	-	Y	"most lines" misdescribes monorhyme
+G2234	KEEP	-	Y	"universally" clause still false; explanation fits
+G2235	RESTORE	-	Y	garbled: "can seldom be considered"
+G2236	RESTORE	-	Y	"generally autobiographical" arguable
+G2237	RESTORE	-	Y	"generally poor craft" arguable
+G2238	RESTORE	-	Y	"should" breaks the "no longer functioning" logic
+G2239	RESTORE	-	Y	garbled: "mainly perfect end-rhymes qualify"
+G2240	RESTORE	-	Y	garbled grammar: "words is expected to"
+G2241	RESTORE	-	Y	"should follow CDECDE" arguable
+G2242	RESTORE	-	Y	explanation says "always" makes it false
+G2243	RESTORE	-	Y	garbled grammar
+G2244	RESTORE	-	Y	"should typically add" arguably true
+G2245	RESTORE	-	Y	"usually" arguable
+G2246	RESTORE	-	Y	"very little to add" garbles the reason
+G2247	RESTORE	-	Y	softened claim often true
+G2248	JUDGE	-	Y	digit count is reliable for whole numbers; explanation is shaky and key questionable
+G2249	KEEP	-	Y	still false: symbol opens toward larger number
+G2250	RESTORE	-	Y	"should look at both" reads as harmless advice
+G2251	RESTORE	-	Y	"mostly new pattern" awkward
+G2252	RESTORE	-	Y	softened claim is true
+G2253	KEEP	-	Y	still false: never add part and whole
+G2254	RESTORE	-	Y	garbled hedges
+G2255	RESTORE	-	Y	"generally the longest" arguable
+G2256	RESTORE	-	Y	"should have made" ambiguous
+G2257	RESTORE	-	Y	"is expected to be longer" awkward and arguable
+G2258	RESTORE	-	Y	"best for most problems" arguable
+G2259	RESTORE	-	Y	explanation rebuts requirement
+G2260	RESTORE	-	Y	"is expected to memorize" awkward
+G2261	RESTORE	-	Y	"mainly useful for addition" arguable
+G2262	KEEP	-	Y	"unrelated" still false; explanation fits
+G2263	KEEP	-	Y	explanation says counting back is error-prone
+G2264	RESTORE	-	Y	garbled and arguable
+G2265	RESTORE	-	Y	softened claim often true
+G2266	RESTORE	-	Y	"should usually use addition" arguably true
+G2267	RESTORE	-	Y	"should split both" reads as advice
+G2268	RESTORE	-	Y	"usually means add" arguably true
+G2269	RESTORE	-	Y	garbled: "most three digits"
+G2270	RESTORE	-	Y	"should look" reads as advice
+G2271	KEEP	-	Y	still false: number always gets larger
+G2272	KEEP	-	Y	still false: same quotient always
+G2273	RESTORE	-	Y	"primarily useful" arguable
+G2274	RESTORE	-	Y	garbled hedge
+G2275	RESTORE	-	Y	garbled: "not most of the same size"
+G2276	RESTORE	-	N	explanation's "does not need to start at zero" rebuts "must"; "should" reads as advice, arguable
+G2277	KEEP	-	Y	still false: meter count always smaller
+G2278	KEEP	-	Y	still false: tens and ones never change
+G2279	RESTORE	-	Y	garbled strategy quote
+G2280	RESTORE	-	Y	"usually ... regardless" muddled
+G2281	RESTORE	-	Y	garbled: "count most unit"
+G2282	RESTORE	-	Y	"should also have" reads as likely; arguable
+G2283	RESTORE	-	Y	"typically ... regardless" muddled
+G2284	RESTORE	-	Y	"mainly need to carry" garbled
+G2285	RESTORE	-	Y	explanation concedes true for whole numbers over 1
+G2286	KEEP	-	Y	still false: scaling reduces symbol count
+G2287	KEEP	-	Y	still false: same operation
+G2288	RESTORE	-	Y	garbled: "most problem"
+G2289	KEEP	-	Y	still false: same logic, one more column
+G2290	RESTORE	-	Y	"generally ... any" muddled
+G2291	RESTORE	-	Y	garbled grammar: "you is expected to"
+G2292	RESTORE	-	Y	"because" clause now true
+G2293	RESTORE	-	Y	"should be" ambiguous
+G2294	RESTORE	-	Y	"should also increase" arguable
+G2295	RESTORE	-	Y	counterexample rebuts "always" only
+G2296	RESTORE	-	Y	"usually greater area" arguable
+G2297	RESTORE	-	Y	"should typically split" is reasonable advice
+G2298	RESTORE	-	Y	"is expected to equal" awkward
+G2299	RESTORE	-	Y	"mainly works" garbled and arguable
+G2300	RESTORE	-	Y	"mainly applies" muddled
+G2301	RESTORE	-	Y	garbled grammar
+G2302	RESTORE	-	Y	"primarily that one" awkward and arguable
+G2303	KEEP	-	Y	still false: not a separate set
+G2304	RESTORE	-	Y	"typically round up" arguable
+G2305	RESTORE	-	Y	softened claim true for within-hour problems
+G2306	RESTORE	-	Y	"seldom smaller" muddled
+G2307	KEEP	-	Y	still false: 4 lines vs 2
+G2308	RESTORE	-	Y	"usually bigger number" arguable
+G2309	RESTORE	-	Y	"typically use any unit" half-true
+G2310	RESTORE	-	Y	"usually exactly two steps" arguable
+G2311	KEEP	-	Y	still false: multiples never smaller
+G2312	KEEP	-	Y	still false: four sentences
+G2313	KEEP	-	Y	still false: inverse operations
+G2314	RESTORE	-	Y	garbled: "is most you really need"
+G2315	KEEP	-	Y	still false: fluency is retrieval
+G2316	RESTORE	-	Y	"main reliable way" arguable
+G2317	RESTORE	-	Y	"typically larger area" arguable
+G2318	RESTORE	-	Y	"usually ... regardless of the scale" muddled
+G2319	RESTORE	-	Y	"generally round up" arguable
+G2320	RESTORE	-	Y	garbled: "very difficult or too difficult"
+G2321	RESTORE	-	Y	"most rectangles have 4 equal angles" is false
+G2322	RESTORE	-	Y	"mainly a fast way" arguable
+G2323	RESTORE	-	Y	garbled: "most tick mark"
+G2324	KEEP	-	Y	still false: hour hand moves continuously
+G2325	RESTORE	-	Y	"typically less than 1" arguable at this level
+G2326	RESTORE	-	Y	garbled: "primarily a right angle when"
+G2327	RESTORE	-	Y	"nearly every digit" true here: three of four examined
+G2328	RESTORE	-	Y	"mainly need to multiply" garbled
+G2329	RESTORE	-	Y	"usually ... regardless" muddled
+G2330	RESTORE	-	Y	counterexample rebuts "always" only
+G2331	RESTORE	-	Y	"should usually be less than 1" arguable
+G2332	RESTORE	-	Y	garbled: "can seldom be larger"
+G2333	RESTORE	-	Y	garbled: "most type of number"
+G2334	KEEP	-	Y	still false: equal priority, left to right
+G2335	KEEP	-	Y	explanation says vast majority not perpendicular
+G2336	RESTORE	-	Y	garbled: "list most 19 terms"

@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2191	RESTORE	-	high	"can seldom" garbled; explanation argues against "cannot"
+G2192	RESTORE	-	high	softened "should" reads as advice; explanation argues against "must"
+G2193	RESTORE	-	high	garbled grammar: "actions is expected to"
+G2194	RESTORE	-	high	"typically failures" arguable; explanation allows accidental ambiguity to fail
+G2195	RESTORE	-	medium	"usually" arguable; original "always" is cleanly false
+G2196	RESTORE	-	high	garbled: "most five senses"
+G2197	RESTORE	-	high	softened claim is conventional wisdom, arguably true; explanation argues against "always"
+G2198	RESTORE	-	high	"typically more tense" arguable; explanation only says pacing and tension are separable
+G2199	KEEP	-	medium	still false: explanation says vast majority of research should stay off the page
+G2200	RESTORE	-	high	garbled: "mainly the fantasy novelist should invent"
+G2201	RESTORE	-	high	explanation argues against opposition in "every" way
+G2202	RESTORE	-	high	softened "focus primarily on the words" is true of close reading
+G2203	RESTORE	-	high	"mostly unresolved" clashes with "no reconciliation"; explanation targets complete non-resolution
+G2204	KEEP	-	medium	still false: absence of obstacle conceals values; explanation fits
+G2205	KEEP	-	medium	explanation's "never neutral" directly refutes "generally neutral"
+G2206	KEEP	-	medium	still false: explanation says colloquial diction is equally significant
+G2207	RESTORE	-	medium	"most conventions without subverting any" is muddled; explanation cites fully conventional text
+G2208	KEEP	-	high	still false: pluralism does not imply most readings are equally valid
+G2209	KEEP	-	high	still false: explanation says multiplicity increases rigor
+G2210	RESTORE	-	high	softened claim arguable: sarcasm may be the commonest verbal irony
+G2211	KEEP	-	medium	second clause still false; explanation says slow pacing works independently
+G2212	RESTORE	-	high	softened claim arguably true: most omniscient narrators are reliable
+G2213	RESTORE	-	high	"darkness generally represents evil" is conventionally true; half-true
+G2214	KEEP	-	medium	"single central message" still false; explanation fits
+G2215	RESTORE	-	high	garbled: "can have mainly one correct theme"
+G2216	RESTORE	-	high	garbled: "can seldom be grounded"
+G2217	KEEP	-	high	still false: they differ in what they count; explanation fits
+G2218	RESTORE	-	high	"usually reinforces" is arguably true; explanation argues against "always"
+G2219	JUDGE	-	medium	explanation contradicts itself: says repeated element varies, then says variation is only in what follows
+G2220	RESTORE	-	high	"identical across most iterations" clashes with "any variation undermines"
+G2221	RESTORE	-	high	explanation says they frequently co-occur, so "typically appear together" is true
+G2222	RESTORE	-	high	"can mainly be identified" garbled and arguable
+G2223	RESTORE	-	high	"rely mostly on concrete imagery" is arguably true; half-true
+G2224	KEEP	-	high	still false: speaker is not fully aware; explanation fits
+G2225	RESTORE	-	high	"is expected to" reads as convention, arguably true; original "must" is clean
+G2226	KEEP	-	high	still false: eye rhyme is visual, not sonic
+G2227	RESTORE	-	medium	"what was generally present as poetry" is awkward; original is cleaner
+G2228	KEEP	-	medium	still false: explanation says perfect regularity tends to sound mechanical
+G2229	RESTORE	-	medium	"usually stronger" arguable; explanation rebuts "always" with restraint argument
+G2230	KEEP	-	medium	still false: lyric characteristically works through indirection
+G2231	RESTORE	-	high	"is expected to have 10 syllables" is true as a baseline; half-true
+G2232	RESTORE	-	high	garbled: "nearly every foot ... with no substitutions" contradicts itself
+G2233	RESTORE	-	high	"most lines" is factually wrong: monorhyme spans all lines
+G2234	KEEP	-	medium	still false: nocturnes span a wide emotional range; "universally" remains
+G2235	RESTORE	-	high	garbled: "can seldom be considered"
+G2236	RESTORE	-	high	"generally autobiographical" is arguable for lyric poetry
+G2237	RESTORE	-	high	"generally poor craft" arguable; explanation rebuts "always" by example
+G2238	RESTORE	-	medium	"should" no longer supports "no longer functioning"; original "must" is coherent
+G2239	RESTORE	-	high	garbled: "because mainly perfect end-rhymes qualify"
+G2240	RESTORE	-	high	garbled grammar: "words is expected to repeat"
+G2241	RESTORE	-	high	"should follow CDECDE" arguable; explanation calls it one common pattern
+G2242	RESTORE	-	high	explanation says "always" makes it false; "generally" is true
+G2243	RESTORE	-	high	garbled: "is expected to be memorized", "mostly different way"
+G2244	RESTORE	-	high	"should typically add" is arguably true
+G2245	RESTORE	-	high	"usually" arguable; explanation calls keywords a helpful starting clue
+G2246	RESTORE	-	high	"very little to add" garbles the reason; zero means nothing
+G2247	RESTORE	-	high	softened claim is often true in practice
+G2248	JUDGE	-	high	original is true; digit count is reliable for whole numbers, so explanation is shaky
+G2249	KEEP	-	high	still false: symbol always opens toward the larger number
+G2250	RESTORE	-	medium	"should look at both" reads as advice; explanation rebuts necessity
+G2251	RESTORE	-	high	"should learn a mostly new pattern" awkward; original is clean
+G2252	RESTORE	-	high	softened claim is true: most fact families have four equations
+G2253	KEEP	-	medium	still false: you never add the part and the whole
+G2254	RESTORE	-	high	garbled: "can primarily be divided ... primarily be cut"
+G2255	RESTORE	-	high	"generally the longest" arguable; explanation rebuts "always"
+G2256	RESTORE	-	high	"should have made an error" ambiguous; explanation rebuts "must"
+G2257	RESTORE	-	high	"is expected to be longer" awkward; original "must" is clean
+G2258	RESTORE	-	high	"best for most problems" arguable; explanation rebuts "all"
+G2259	RESTORE	-	high	explanation says strategy does not require finger-counting; rebuts "must"
+G2260	RESTORE	-	high	"is expected to memorize" awkward; original is clean
+G2261	RESTORE	-	high	"mainly useful for addition" arguable; explanation rebuts "only"
+G2262	KEEP	-	high	still false: the operations are related; explanation fits
+G2263	KEEP	-	medium	still false: explanation says counting back is error-prone
+G2264	RESTORE	-	high	"mainly need to know what the digit is" garbled and arguable
+G2265	RESTORE	-	high	softened claim is often true in everyday experience
+G2266	RESTORE	-	high	"should usually use addition" is arguably true
+G2267	RESTORE	-	high	"should split both" reads as advice; explanation rebuts requirement
+G2268	RESTORE	-	high	"usually means add" is arguably true
+G2269	RESTORE	-	high	garbled: "most three digits"
+G2270	RESTORE	-	medium	"should look" reads as advice; original "must" matches explanation
+G2271	KEEP	-	high	still false: meters to centimeters always gives a larger number
+G2272	KEEP	-	high	still false: both models always give the same quotient
+G2273	RESTORE	-	high	"primarily useful without a ruler" arguable; explanation rebuts "only"
+G2274	RESTORE	-	high	garbled: "can primarily be cut into halves"
+G2275	RESTORE	-	high	garbled: "not most of the same size"
+G2276	KEEP	-	high	still false: explanation says line need not start at zero
+G2277	KEEP	-	high	still false: the meter count is always smaller
+G2278	KEEP	-	high	still false: adding 300 changes only the hundreds digit
+G2279	RESTORE	-	high	garbled quote: "mainly change the tens digit" strategy
+G2280	RESTORE	-	high	"usually use it, regardless" muddled; original is clean
+G2281	RESTORE	-	high	garbled: "count most unit from 0"
+G2282	RESTORE	-	high	"should also have larger perimeter" reads as likely; arguable
+G2283	RESTORE	-	high	"typically ... regardless of where" muddled
+G2284	RESTORE	-	high	"mainly need to carry when exactly 10" garbled
+G2285	RESTORE	-	high	explanation concedes it is true for whole numbers over 1
+G2286	KEEP	-	high	still false: scaling reduces the symbol count
+G2287	KEEP	-	medium	still false: same operation; explanation fits
+G2288	RESTORE	-	high	garbled: "most problem"
+G2289	KEEP	-	medium	still false: same logic plus one more column
+G2290	RESTORE	-	high	"generally ... any" muddled and arguable
+G2291	RESTORE	-	high	garbled grammar: "you is expected to"
+G2292	RESTORE	-	high	"because" clause is now true; half-true
+G2293	RESTORE	-	medium	"should be a two-step problem" ambiguous; original "must" is clean
+G2294	RESTORE	-	high	"should also increase" reads as likely; arguable
+G2295	RESTORE	-	medium	explanation uses a counterexample, which rebuts "always" but not "usually"
+G2296	RESTORE	-	high	"usually greater area" arguably true across shapes
+G2297	RESTORE	-	high	"should typically split" is reasonable advice; half-true
+G2298	RESTORE	-	high	"is expected to equal" awkward; original is clean
+G2299	RESTORE	-	high	"mainly works" garbled and arguable
+G2300	RESTORE	-	medium	"mainly applies to multiplication in 3rd grade" muddled
+G2301	RESTORE	-	high	garbled: "is expected to be memorized largely"
+G2302	RESTORE	-	high	"helps with primarily that one" awkward and arguable
+G2303	KEEP	-	medium	still false: division facts are not a separate set
+G2304	RESTORE	-	high	"typically round up" arguable; explanation rebuts "always"
+G2305	RESTORE	-	high	softened claim is true for within-hour problems
+G2306	RESTORE	-	high	"seldom smaller" muddled; explanation rebuts "always round up"
+G2307	KEEP	-	medium	still false: square has 4 lines, rectangle 2
+G2308	RESTORE	-	high	"usually bigger number" arguable when units match
+G2309	RESTORE	-	high	"typically use any unit" is technically true; half-true
+G2310	RESTORE	-	high	"usually exactly two steps" arguable for 3rd-grade problems
+G2311	KEEP	-	high	still false: multiples are never smaller
+G2312	KEEP	-	high	still false: a fact family has four sentences
+G2313	KEEP	-	high	still false: operations are inverses; explanation fits
+G2314	RESTORE	-	high	garbled: "is most you really need"
+G2315	KEEP	-	high	still false: fluency means retrieval, not reconstruction
+G2316	RESTORE	-	high	"main reliable way" awkward and arguable; explanation rebuts "only"
+G2317	RESTORE	-	high	"typically larger area" arguably true; counterexample rebuts "always" only
+G2318	RESTORE	-	high	"usually ... regardless of the scale" muddled
+G2319	RESTORE	-	high	"generally round up" arguable; explanation rebuts "always"
+G2320	RESTORE	-	high	garbled: "very difficult or too difficult"
+G2321	RESTORE	-	high	garbled: "most rectangles have 4 equal angles" is false
+G2322	RESTORE	-	high	"mainly a fast way" arguable; first clause half-true
+G2323	RESTORE	-	high	garbled: "most tick mark ... most mark"
+G2324	KEEP	-	medium	still false: the hour hand moves continuously
+G2325	RESTORE	-	high	"typically less than 1" arguably true at this level
+G2326	RESTORE	-	high	garbled: "primarily a right angle when"
+G2327	RESTORE	-	high	"nearly every digit" arguably true: three of four digits are examined
+G2328	RESTORE	-	high	"mainly need to multiply 5 by 20" garbled
+G2329	RESTORE	-	high	"usually ... regardless" muddled; explanation rebuts "always"
+G2330	RESTORE	-	medium	counterexample explanation rebuts "always", not "typically"
+G2331	RESTORE	-	high	"should usually be less than 1" weakens the reason; arguable
+G2332	RESTORE	-	high	garbled: "can seldom be larger"
+G2333	RESTORE	-	high	garbled: "most type of number"
+G2334	KEEP	-	medium	still false: equal priority, evaluated left to right
+G2335	KEEP	-	high	explanation says the vast majority are not perpendicular
+G2336	RESTORE	-	high	garbled: "list most 19 terms"
