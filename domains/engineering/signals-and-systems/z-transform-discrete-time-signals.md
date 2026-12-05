@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 The Z-Transform X(z) = Σ x[n]z^(-n) is the discrete-time analog of the Laplace transform, mapping discrete sequences into the complex z-plane. It converts difference equations to algebraic equations and is essential for analyzing and designing digital filters and discrete-time systems.
 
+## How It's Best Learned
+Derive two transforms from the definition before using a table. For x[n] = aⁿu[n], the sum is a geometric series in az⁻¹, giving 1/(1 − az⁻¹) with ROC |z| > |a|. Repeat for −aⁿu[−n−1]: the same fraction appears, with ROC |z| < |a|. Sketch both on a z-plane with the unit circle drawn, then use z = e^(sT), with T the sampling period, to see the s-plane's left half land inside that circle.
+
+## Common Misconceptions
+- A causal sequence has an ROC inside a circle around the origin. (For n ≥ 0 the terms are x[n]z^(−n), so a larger |z| shrinks them; a causal sequence's ROC is the outside of a circle, |z| > r.)
+- In the z-plane, as in the s-plane, the imaginary axis is the stability boundary. (For a causal system the boundary is the unit circle |z| = 1, which is where z = e^(sT) sends the s-plane's imaginary axis.)
+- A pole at z = 0 is like a pole at s = 0, an integrator on the edge of stability. (z = 0 is the center of the unit circle, and a pole there comes from a pure delay, since z⁻¹ = 1/z. The point matching s = 0 is z = 1, where the accumulator's pole sits.)
+
 ## Questions
 
 ```yaml
@@ -55,10 +63,10 @@ The Z-Transform X(z) = Σ x[n]z^(-n) is the discrete-time analog of the Laplace 
   answer: 2
   explanation: "For a causal LTI discrete-time system, BIBO stability requires all poles to lie strictly inside the unit circle (|z| < 1). Both poles here satisfy this: |0.9| < 1 and |−0.5| < 1. This is the discrete-time analog of the Laplace stability condition (all poles with negative real part). The zeros of H(z) do not affect stability — only poles do. Closeness to the unit circle affects the filter's frequency response shape but does not by itself cause instability as long as the pole is strictly inside."
 
-- question: "A causal digital system is stable if and only if most its poles lie exactly on the unit circle (|z| = 1)."
+- question: "A causal digital system is stable if and only if all its poles lie exactly on the unit circle (|z| = 1)."
   type: true-false
   answer: false
-  explanation: "Poles on the unit circle (|z| = 1) make a causal system marginally stable, not stable. A pole at z = 1 corresponds to an accumulator — a bounded nonzero input produces an output that grows without bound. Stability requires all poles to lie *strictly inside* the unit circle (|z| < 1). The distinction between 'on' and 'inside' is critical: a pole at z = e^(jω) on the unit circle produces an undamped oscillation in the impulse response, which grows unboundedly for certain inputs."
+  explanation: "Poles on the unit circle (|z| = 1) make a causal system marginally stable, not stable. A pole at z = 1 corresponds to an accumulator — a constant nonzero input produces an output that grows without bound. Stability requires all poles to lie *strictly inside* the unit circle (|z| < 1). The distinction between 'on' and 'inside' is critical: a pole at z = e^(jω) on the unit circle produces an undamped oscillation in the impulse response, which grows unboundedly for certain inputs."
 
 - question: "Evaluating the Z-transform X(z) on the unit circle (z = e^(jω)) yields the discrete-time Fourier transform (DTFT) of the sequence x[n]."
   type: true-false
@@ -77,6 +85,6 @@ The Z-transform is to discrete-time signals what the Laplace transform is to con
 
 The key to building intuition is understanding what z represents geometrically. Just as s = σ + jω in the Laplace transform, z is a complex variable living in the complex z-plane. When you evaluate the Z-transform on the **unit circle** — z = e^(jω) — you recover the discrete-time Fourier transform (DTFT). This mirrors the Laplace-to-Fourier connection exactly: evaluating on |z| = 1 corresponds to the imaginary axis in the s-plane. The **region of convergence (ROC)** is the set of z-values for which the series converges; it must always be specified alongside X(z) because the same algebraic expression can represent multiple different time-domain sequences depending on the ROC. Carrying the ROC is not a formality — it determines causality and stability.
 
-The **poles and zeros** of X(z) are the fundamental diagnostic tool. A system's stability hinges on pole locations: for a causal system, stability holds if and only if all poles lie strictly inside the unit circle |z| < 1. This is the discrete analog of the Laplace stability condition requiring all poles to have negative real part. An accumulator (running sum), y[n] = y[n−1] + x[n], has transfer function H(z) = 1/(1 − z^{−1}), with a pole at z = 1 — exactly on the unit circle — making it marginally stable. That matches intuition: summing a bounded nonzero input indefinitely produces an unbounded output.
+The **poles and zeros** of X(z) are the fundamental diagnostic tool. A system's stability hinges on pole locations: for a causal system, stability holds if and only if all poles lie strictly inside the unit circle |z| < 1. This is the discrete analog of the Laplace stability condition requiring all poles to have negative real part. An accumulator (running sum), y[n] = y[n−1] + x[n], has transfer function H(z) = 1/(1 − z^{−1}), with a pole at z = 1 — exactly on the unit circle — making it marginally stable. That matches intuition: summing a constant nonzero input indefinitely produces an unbounded output.
 
 Perhaps the most practically important application is **digital filter design**. The transfer function H(z) = Y(z)/X(z) encapsulates everything about a linear, time-invariant discrete system. By placing poles and zeros at strategic locations in the z-plane, engineers design filters with prescribed frequency responses — low-pass, high-pass, band-pass, notch. The Z-transform converts the filter specification into a difference equation that a processor executes sample-by-sample. This computational core underlies everything from audio equalizers to communications receivers to medical-device signal chains.
