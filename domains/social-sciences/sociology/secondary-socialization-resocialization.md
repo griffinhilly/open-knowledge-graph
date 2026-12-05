@@ -18,7 +18,16 @@ status: validated
 # Secondary Socialization and Resocialization in Adulthood
 
 ## Core Idea
-While primary socialization in childhood is foundational, secondary socialization continues throughout adulthood as individuals enter new roles and institutions. Adults learn new norms, values, and identities through occupational socialization, marriage, parenthood, and major life transitions. Resocialization is intense secondary socialization in total institutions, requiring significant identity change.
+While primary socialization in childhood is foundational, secondary socialization continues throughout adulthood as individuals enter new roles and institutions. Adults learn new norms, values, and identities through occupational socialization, marriage, parenthood, and major life transitions. Resocialization is a more intense process requiring significant identity change, seen most sharply in total institutions.
+
+## How It's Best Learned
+Interview someone about their first year in an occupation such as nursing, teaching or police work. Ask what they learned that no training manual covered and how they now see clients or the public differently, then sort the answers into skills, norms and self-concept. Compare their story with Goffman's admission procedures to locate where secondary socialization ends and resocialization begins.
+
+## Common Misconceptions
+- Socialization is finished by the end of childhood. (Adults keep acquiring norms, values and identities each time they enter a new institution, such as a university, a profession or a marriage. This is secondary socialization.)
+- Once adults are socialized into a job, they only play the role and stay the same inside. (Deep occupational socialization, as in medical or military training, can reorganize values, perceptions and self-concept.)
+- Secondary socialization and resocialization are two names for the same process. (Secondary socialization adds new roles to an existing self. Resocialization deliberately strips the prior identity and builds a new one, most intensely in total institutions.)
+- If adults can change, childhood socialization stops mattering. (Primary socialization sets the dispositions through which later experience is filtered, and later learning builds on it.)
 
 ## Questions
 
@@ -31,7 +40,7 @@ While primary socialization in childhood is foundational, secondary socializatio
     - "Secondary socialization — the officer is acquiring norms, values, and identity associated with a new institutional role"
     - "Desocialization — the officer is shedding prior civilian values to enter the professional world"
   answer: 2
-  explanation: "Secondary socialization occurs when adults enter new institutions and internalize the norms, values, and occupational identity associated with those roles. The officer is not just learning procedures — they are absorbing an occupational culture that reorganizes their perceptions and self-concept. This is secondary (not primary) socialization because it occurs in adulthood through a specific institution. It is not resocialization because there is no deliberate dismantling of the existing identity — the officer retains their prior self while adding a professional identity on top of it. Resocialization requires the extreme context of a total institution."
+  explanation: "Secondary socialization occurs when adults enter new institutions and internalize the norms, values, and occupational identity associated with those roles. The officer is not just learning procedures — they are absorbing an occupational culture that reorganizes their perceptions and self-concept. This is secondary (not primary) socialization because it occurs in adulthood through a specific institution. It is not resocialization because there is no deliberate dismantling of the existing identity — the officer retains their prior self while adding a professional identity on top of it. Resocialization is seen most sharply in the extreme context of a total institution."
 
 - question: "What is the first stage of resocialization in a total institution, according to Goffman?"
   type: multiple-choice

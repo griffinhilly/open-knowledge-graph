@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Social mobility refers to movement between social classes across generations. Life chances—access to education, jobs, and health—are distributed unequally by class, race, and family background. Myths of meritocracy often obscure how structural barriers shape mobility.
 
+## How It's Best Learned
+Fill in a 3×3 mobility table with parents' class in the rows and children's class in the columns, using made-up counts. The diagonal shows who stayed in their parents' class, and the cells off it show movement up or down. Then separate absolute mobility (earning more than your parents) from relative mobility (changing rank), since economic growth can raise the first without the second.
+
+## Common Misconceptions
+- If most children earn more than their parents did, the society has high mobility. (That measures absolute mobility, which economic growth can raise even if everyone keeps the same rank. Relative mobility asks how strongly parents' position predicts children's position.)
+- The Great Gatsby Curve proves that inequality causes low mobility. (The curve is a correlation across countries. Researchers still debate the direction of cause and the mechanisms behind it, such as unequal schooling or neighborhoods.)
+- A few rags-to-riches stories show that the system is open. (Mobility is measured in rates across many people. Some individuals beating long odds is consistent with low mobility for most children from the same background.)
+
 ## Questions
 
 ```yaml

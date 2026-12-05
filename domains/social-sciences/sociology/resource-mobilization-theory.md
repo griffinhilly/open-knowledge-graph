@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Resource mobilization theory explains how social movements succeed: they require money, volunteers, communication networks, and access to media and political institutions. Movements that mobilize resources effectively are more likely to achieve goals, highlighting that collective action is organized and strategic rather than merely spontaneous emotion.
 
+## How It's Best Learned
+Choose one movement you know and inventory its resources in a table: money, paid staff, volunteers, communication channels, allies in power, and the formal organizations involved. Fill the same table for a group with a similar grievance that did not build a lasting movement. Comparing the tables shows the theory's logic, and listing what the tables miss, such as emotion, identity and framing, sets up the theories that followed.
+
+## Common Misconceptions
+- Resource mobilization theory says grievances do not matter. (It treats grievances as widespread and therefore poor at explaining which movements form and when. A movement still needs a grievance to organize around.)
+- A social movement and a social movement organization are the same thing. (An SMO such as the Sierra Club is one formal organization with staff and a budget. The wider movement also includes other organizations, unaffiliated supporters and informal networks.)
+- If most people in a group support a goal, they will join the effort to win it. (The benefits of success usually reach non-participants too, so each person has a reason to free-ride. Organizations recruit with selective incentives, solidarity and moral appeals to overcome this.)
+- More professional staff and outside money make a movement stronger in every way. (They add capacity, but they can pull an organization away from its grassroots members, which the theory treats as a real tension.)
+
 ## Questions
 
 ```yaml

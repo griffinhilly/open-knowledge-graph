@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 Social change refers to shifts in social structures and cultural patterns over time. Modernization theory traces change from traditional to modern societies, involving urbanization, industrialization, and rationalization. However, not all change is linear progress—change can reverse or take different forms. What counts as 'modern' is culturally contingent; different societies have different conceptions and follow different pathways.
 
+## How It's Best Learned
+Take one former colony and tell its twentieth-century economic history twice. First tell it as modernization theory would, as movement up a single ladder of stages. Then tell it as dependency theory would, starting from colonial trade and extraction. Compare what each story names as the cause of poverty and what policy each one recommends.
+
+## Common Misconceptions
+- Modernizing means becoming like the West. (Industry, cities and bureaucracy have developed alongside very different religions, family systems and political orders, which is why many scholars speak of multiple paths to modernity.)
+- Social change moves steadily in one direction, toward progress. (Change can stall, reverse or take new forms, and calling a change progress is a value judgment made from a particular vantage point.)
+- Poor countries are poor because they are at an earlier stage of the path rich countries took. (Dependency theorists argue that colonial extraction and unequal trade helped produce underdevelopment. How much weight these factors deserve, compared with domestic institutions and policy, is still debated.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ Social change refers to shifts in social structures and cultural patterns over t
     - "They lack the prerequisites for modernization, primarily educational attainment"
     - "They are on a parallel developmental path that will eventually converge with Western modernity"
   answer: 1
-  explanation: "The 'active' in 'actively underdeveloped' is the key word. It shifts causation: underdevelopment is not a condition these societies started in but one that was produced through extraction, trade structures designed to benefit colonial powers, institutional arrangements imposed from outside, and the suppression of indigenous developmental pathways. Walter Rodney's 'How Europe Underdeveloped Africa' is the canonical formulation. The policy implication is fundamentally different: if underdevelopment was produced by the global system, the solution cannot be simply replicating the same global system that produced it."
+  explanation: "The 'active' in 'actively underdeveloped' is the key word. It shifts causation: underdevelopment is not a condition these societies started in but one that was produced through extraction, trade structures designed to benefit colonial powers, institutional arrangements imposed from outside, and the suppression of indigenous developmental pathways. Andre Gunder Frank's 'The Development of Underdevelopment' (1966) and Walter Rodney's 'How Europe Underdeveloped Africa' (1972) are classic statements. The policy implication is fundamentally different: if underdevelopment was produced by the global system, the solution cannot be simply replicating the same global system that produced it."
 
 - question: "Modernization theory holds that different societies can modernize along different pathways, each reflecting their unique history and cultural starting point."
   type: true-false

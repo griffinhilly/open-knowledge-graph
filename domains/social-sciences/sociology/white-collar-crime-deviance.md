@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 White-collar crime involves violations by respectable professionals or organizations—fraud, embezzlement, environmental violations. It is often invisible compared to street crime and prosecuted lightly, revealing how deviance and social control operate differently across social classes and power positions.
 
+## How It's Best Learned
+Compare a street robbery and a corporate fraud side by side. For each, list how the harm was discovered, which agency enforced the law, whether the penalty was civil or criminal, and how many victims there were. Then sort embezzlement, price-fixing, insider trading and selling a product known to be unsafe into occupational crime and organizational crime.
+
+## Common Misconceptions
+- White-collar crime does less harm than street crime because nobody is physically hurt. (Unsafe products, workplace safety violations and pollution can injure and kill people, and a single fraud can take savings from many victims at once.)
+- Any crime committed by a wealthy person is white-collar crime. (Sutherland tied the term to crimes committed by respectable, high-status people in the course of their occupation, so a wealthy person's assault on a neighbor falls outside it.)
+- Corporate crime happens only when one executive decides to break the law. (Harm can emerge from many employees each following their role, which spreads responsibility and makes a single culpable decision-maker hard to find.)
+- Few prosecutions mean white-collar crime is rare. (Official crime statistics count what agencies detect and record. White-collar offenses happen inside private organizations, are rarely reported, and often go to civil regulators instead of police.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ White-collar crime involves violations by respectable professionals or organizat
 - question: "White-collar crime is primarily committed by individuals acting alone for personal financial gain; Sutherland's framework does not address crimes committed by organizations pursuing organizational goals."
   type: true-false
   answer: false
-  explanation: "Sutherland's framework encompasses both occupational crime (individuals using their position for personal gain) and organizational crime (corporations committing violations in pursuit of organizational goals). The organizational form is particularly analytically significant: when deviance is embedded in organizational processes, responsibility diffuses across roles and no single actor is identifiably culpable. Price-fixing, systematic consumer fraud, and environmental dumping are organizational crimes that Sutherland explicitly included in his analysis. Restricting white-collar crime to individual actors misses its most sociologically interesting cases."
+  explanation: "Sutherland's framework encompasses both occupational crime (individuals using their position for personal gain) and organizational crime (corporations committing violations in pursuit of organizational goals). The organizational form is particularly analytically significant: when deviance is embedded in organizational processes, responsibility diffuses across roles and no single actor is identifiably culpable. Sutherland's 1949 study of large corporations documented organizational violations such as restraint of trade, misleading advertising, patent and trademark infringement, and unfair labor practices. Restricting white-collar crime to individual actors misses its most sociologically interesting cases."
 
 - question: "The bureaucratic structure of corporations can enable organizational deviance because it diffuses responsibility — harmful outcomes emerge from aggregate organizational behavior without any single actor having made 'the' decision."
   type: true-false

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Economic sociology studies the social structures and institutions that shape economic behavior and outcomes. Markets are not natural, self-regulating mechanisms but are embedded in social norms, networks, trust relations, and power dynamics. What counts as economic value and how exchange happens are socially determined.
 
+## How It's Best Learned
+Trace one real purchase, such as hiring a plumber or buying a used car, and note every point where something other than price decided the outcome: a friend's referral, a review, a warranty law, a sense of what is fair to charge. Then compare a good almost everyone accepts as a commodity with a contested one, such as blood or human organs, and ask who draws that boundary.
+
+## Common Misconceptions
+- Embeddedness means people in markets behave irrationally. (Relying on trusted contacts is often a sensible way to manage risks that price does not reveal, such as whether a seller will deliver what was promised.)
+- Economic sociology rejects prices and incentives. (It accepts that people respond to prices and incentives. It adds that relationships, norms and law shape which exchanges happen and on what terms.)
+- A market is what remains once government and culture step aside. (Markets depend on property rights, enforceable contracts, money and shared rules about what may be sold, and these rest on formal and informal institutions.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ Economic sociology studies the social structures and institutions that shape eco
 
 ## Explainer
 
-From your prerequisite on social institutions, you know that economic arrangements — property rights, contracts, currency — are institutions: humanly created rule systems that coordinate behavior and distribute resources. Economic sociology pushes this insight further. Markets are not natural phenomena that operate independently of social organization; they are institutional constructions that require trust, enforcement, cultural legitimacy, and networks of relationships to function at all. This is what Karl Polanyi meant when he argued that markets are always **embedded** in social relations — the foundational claim of the field.
+From your prerequisite on social institutions, you know that economic arrangements — property rights, contracts, currency — are institutions: humanly created rule systems that coordinate behavior and distribute resources. Economic sociology pushes this insight further. Markets are not natural phenomena that operate independently of social organization; they are institutional constructions that require trust, enforcement, cultural legitimacy, and networks of relationships to function at all. This idea of **embeddedness**, the foundational claim of the field, comes from Karl Polanyi, who argued that economies are embedded in social relations. Scholars still debate whether he thought the nineteenth-century self-regulating market actually disembedded the economy or only tried to.
 
 The contrast is with the standard economic picture: rational individuals maximizing utility, prices coordinating supply and demand, equilibrium emerging spontaneously from decentralized decisions. Economic sociology does not deny that price signals matter or that people respond to incentives. It adds that economic behavior happens *through* relationships, not despite them. Mark Granovetter's **embeddedness thesis** showed that whether you trust a trading partner depends less on formal contract enforcement and more on whether you have mutual contacts who can vouch for their reputation. This is why markets embedded in high-trust social networks often function better than markets relying purely on legal mechanisms — social structure substitutes for costly formal enforcement.
 

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Political sociology examines how social structures shape political behavior, institutions, and power. Rather than treating politics as a separate sphere, it integrates it with social analysis by asking how class, gender, race, organizational membership, and social movements intersect with political participation and outcomes.
 
+## How It's Best Learned
+Take one recent national election and break turnout or vote choice down by class, education, race and union membership, using published survey tables. For each gap, ask whether it reflects different preferences or different resources for taking part, such as time, organizations and being contacted. Then compare a pluralist and a power-elite account of one policy decision and list the evidence each cites.
+
+## Common Misconceptions
+- Political sociology says individuals have no real political choice. (The field studies how class, race, organizations and networks pattern political choices. People still decide for themselves, but their decisions cluster in ways their social position helps predict.)
+- Class voting works today the way it did in the mid-twentieth century. (In many rich democracies the old link between working-class voters and left parties has weakened, and new divides around education, place and cultural identity now cut across it.)
+- Low turnout in a group shows that its members do not care about politics. (Turnout also depends on resources and mobilization, such as free time, money, organizational ties and being asked to vote, so a group can vote less without caring less.)
+
 ## Questions
 
 ```yaml

@@ -21,7 +21,15 @@ status: validated
 # Status, Honor, and Prestige Systems
 
 ## Core Idea
-Status systems rank individuals and groups by honor and prestige based on culturally valued characteristics. Unlike economic resources or power, prestige is not zero-sum and depends entirely on collective agreement about what deserves respect. Different societies value different characteristics, creating culturally distinct status hierarchies that shape behavior and identity.
+Status systems rank individuals and groups by honor and prestige based on culturally valued characteristics. Prestige rests on collective agreement about what deserves respect, and scholars disagree about how far it is zero-sum. Different societies value different characteristics, creating culturally distinct status hierarchies that shape behavior and identity.
+
+## How It's Best Learned
+Choose a setting you know well, such as a school, a profession or a neighborhood, and list who receives deference and why. Then sort the status markers into those money can buy quickly, such as a car or a house, and those that take years or an upbringing to acquire, such as accent, taste and manners. The slow markers show where status and class come apart.
+
+## Common Misconceptions
+- Status is another word for wealth. (Weber separated class, a position in the market, from status, a ranking by social honor. They often go together but can split, as when a newly rich family is kept out of old-family social circles.)
+- Honor and prestige mean the same thing. (Honor is a code that must be actively defended when it is challenged. Prestige is deference earned through position, achievement and display, and it carries no duty to answer insults.)
+- Good taste and manners are natural personal qualities. (Bourdieu argued that taste is learned largely through upbringing and schooling and is unevenly spread across classes, so treating it as natural refinement hides how it is passed on.)
 
 ## Questions
 

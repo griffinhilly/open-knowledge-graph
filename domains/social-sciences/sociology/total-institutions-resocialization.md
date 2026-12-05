@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Total institutions like prisons, military barracks, and asylums maintain comprehensive control over residents' daily lives and deliberately restructure individual identity. Goffman described the mortification of self—a systematic stripping of prior identity and reconstruction according to institutional demands. These settings reveal how identity is not fixed but socially constructed and maintained through institutional practices.
 
+## How It's Best Learned
+List each of Goffman's admission procedures, such as stripping clothes and possessions, issuing a uniform and number, and suspending outside roles, next to the identity support it removes. Then list secondary adjustments you have seen in a school, hospital, camp or workplace. Comparing the two lists shows both the reach of institutional control and its limits.
+
+## Common Misconceptions
+- Total institutions are basically prisons. (Goffman's category also includes psychiatric hospitals, military barracks, convents and boarding schools. What they share is round-the-clock life in one place under one authority.)
+- Mortification of the self is a feeling of shame or depression. (It names the institution's practices, beginning with admission procedures such as removing possessions, issuing uniforms and suspending outside roles, that strip away the supports of the prior identity.)
+- Resocialization in a total institution erases the old self for good. (Inmates keep a backstage self through secondary adjustments, and many take up former roles after release, though often with difficulty.)
+
 ## Questions
 
 ```yaml
@@ -45,11 +53,11 @@ Total institutions like prisons, military barracks, and asylums maintain compreh
   type: multiple-choice
   options:
     - "The psychological depression and grief inmates experience upon losing their freedom"
-    - "The systematic stripping of prior identity supports through admission procedures, role dispossession, and degradation ceremonies"
+    - "The systematic stripping of prior identity supports through admission procedures, role dispossession, and forced deference"
     - "The physical punishment used to enforce compliance with institutional rules"
     - "The gradual forgetting of life before the institution over long periods of confinement"
   answer: 1
-  explanation: "Mortification is a specific process, not a mood state. It refers to the admission phase: stripping of personal clothing and possessions, issuing a uniform and number, suspending prior social roles (parent, professional, community member), forced sharing of intimate spaces, loss of privacy, and deference rituals that mark subordinate status. The combined effect is not punishment but identity de-anchoring — loosening the inmate's grip on their prior self to render them available for institutional reconstruction. Goffman's insight is that all of these procedures work because identity depends on exactly these supports."
+  explanation: "Mortification is a specific process, not a mood state. It begins in the admission phase and continues through the stay: stripping of personal clothing and possessions, issuing a uniform and number, suspending prior social roles (parent, professional, community member), forced sharing of intimate spaces, loss of privacy, and deference rituals that mark subordinate status. The combined effect is not punishment but identity de-anchoring — loosening the inmate's grip on their prior self to render them available for institutional reconstruction. Goffman's insight is that all of these procedures work because identity depends on exactly these supports."
 
 - question: "Goffman found that inmates in total institutions are entirely passive and have no capacity for resistance — the institution fully absorbs their identity."
   type: true-false
@@ -71,7 +79,7 @@ Total institutions like prisons, military barracks, and asylums maintain compreh
 
 Your study of deviance and social control established that societies define and enforce norms, and that deviation from those norms triggers responses ranging from informal disapproval to formal legal sanction. **Total institutions** are a specific and extreme case of formal social control: settings where a large group of people lives under the authority of a small supervisory staff, conducting all aspects of daily life in the same place and under the same set of rules. Erving Goffman's *Asylums* (1961) identified prisons, psychiatric hospitals, military barracks, convents, and boarding schools as instances of this type. What they share is not just physical enclosure but a comprehensive claim over time, space, and identity.
 
-What makes total institutions analytically important is the extreme visibility they give to processes of **identity formation** that normally happen invisibly and gradually in ordinary social life. When you enter a total institution, Goffman observed, you are systematically stripped of the supports that ordinarily maintain your sense of self. This **mortification of the self** takes several forms: admission procedures (stripped of clothes, possessions, and name — issued a uniform and a number), **role dispossession** (your prior roles as parent, professional, neighbor are temporarily or permanently suspended), **contaminating exposure** (forced sharing of intimate spaces, loss of control over personal information and body), and **degradation ceremonies** (deference rituals that mark your subordinate status). The combined effect is to loosen your grip on your prior identity and render you available for reconstruction.
+What makes total institutions analytically important is the extreme visibility they give to processes of **identity formation** that normally happen invisibly and gradually in ordinary social life. When you enter a total institution, Goffman observed, you are systematically stripped of the supports that ordinarily maintain your sense of self. This **mortification of the self** takes several forms: admission procedures (stripped of clothes, possessions, and name — issued a uniform and a number), **role dispossession** (your prior roles as parent, professional, neighbor are temporarily or permanently suspended), **contaminating exposure** (forced sharing of intimate spaces, loss of control over personal information and body), and **forced deference** (rituals of humility, such as asking permission for small things, that mark your subordinate status). The combined effect is to loosen your grip on your prior identity and render you available for reconstruction.
 
 The reconstruction phase — **resocialization** — involves the systematic inculcation of a new identity appropriate to the institutional role. In a military boot camp, this is explicit and intense: recruits are stripped of civilian identity and rebuilt as soldiers, with a shared vocabulary, physical discipline, unit loyalty, and a redefined sense of honor and duty. In a prison, the institutional identity of "inmate" is imposed, with its own hierarchies, codes, and survival demands. The sociological insight is that neither the stripping nor the reconstruction is simply psychological — they are accomplished through **social practices**: routines, interactions, rewards, punishments, rituals, and the responses of other institutional members. Identity is not inside you; it is continuously produced in interaction.
 

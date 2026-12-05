@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Resocialization is learning new roles and identities in adulthood—becoming a parent, entering a profession, adapting to illness or incarceration. It involves unlearning old roles and adopting new norms and self-concepts, often guided by mentors, institutions, or deliberate programs designed to remake identity.
 
+## How It's Best Learned
+Pick one adult transition, such as becoming a parent or entering a profession. List the people, routines and objects that confirmed the old identity, then those that confirm the new one, and mark any anticipatory socialization that began before the role started. Then compare boot camp, where the institution removes the old supports all at once and controls the new ones.
+
+## Common Misconceptions
+- Resocialization happens only in prisons, boot camps and other locked institutions. (Those total institutions are the most intense case. Adults also rebuild identity in chosen transitions, such as entering a profession or joining a religious community, usually with less coercion.)
+- A sincere decision to change is enough to make a new identity stick. (Identity is kept up by the people and routines around a person. Returning to the old friends and settings brings back pressure toward the old self, whatever the person intended.)
+- Taking on a new role wipes out the old self. (Old habits and self-concepts usually persist and compete with the new role for some time. Even in total institutions, people keep parts of their prior self through small private routines.)
+
 ## Questions
 
 ```yaml
