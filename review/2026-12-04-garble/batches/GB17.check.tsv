@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G2337	RESTORE	-	Y	'most odd numbers are prime' arguable among small numbers; explanation rebuts 'all'
+G2338	RESTORE	-	Y	garbled 'you is expected to'; original false (LCD is 12)
+G2339	RESTORE	-	Y	garbled 'you is expected to'
+G2340	RESTORE	-	Y	garbled 'most four sides equal'
+G2341	RESTORE	-	Y	'primarily belong' muddled; explanation rebuts 'only'
+G2342	RESTORE	-	Y	garbled 'mainly slightly greater'
+G2343	RESTORE	-	Y	explanation rebuts 'always' by counterexample
+G2344	KEEP	-	Y	larger unit never gives a larger number; explanation fits
+G2345	RESTORE	-	Y	garbled 'guarantees ... will seldom be lower'
+G2346	RESTORE	-	Y	quantifiers muddled; explanation rebuts 'always convert at the end'
+G2347	RESTORE	-	Y	garbled 'you is expected to generally'
+G2348	RESTORE	-	Y	softened arguably true for positive numbers; explanation rebuts 'always'
+G2349	RESTORE	-	Y	'typically' frequency claim; explanation rebuts fixed M-before-D rule
+G2350	KEEP	-	Y	volume and surface area rarely equal; explanation says 'rarely', fits
+G2351	RESTORE	-	Y	'should be cyclic' hedges necessity; explanation rebuts 'must'
+G2352	RESTORE	-	Y	garbled 'highly probable inverses'
+G2353	RESTORE	-	Y	garbled 'most element ... should have'
+G2354	RESTORE	-	Y	garbled 'Most set equipped'
+G2355	RESTORE	-	Y	'guarantees that nearly every group' muddled; theorem covers every group
+G2356	RESTORE	-	Y	'nearly every' vague; explanation rebuts 'every ... cyclic'
+G2357	RESTORE	-	Y	'should be cyclic' hedges necessity
+G2358	RESTORE	-	Y	garbled 'mainly 6 elements', 'most groups of order 6'
+G2359	RESTORE	-	Y	'nearly every' arguable (finite domains are fields); explanation rebuts 'every'
+G2360	RESTORE	-	Y	'nearly every' arguable; explanation rebuts 'every'
+G2361	RESTORE	-	Y	'should have' weakens the axiom claim; 'must' is the precise false claim
+G2362	RESTORE	-	Y	garbled 'most element ... from most other'
+G2363	RESTORE	-	Y	garbled 'nearly every ... for most elements'
+G2364	RESTORE	-	Y	'depends mainly' degree claim; explanation rebuts 'only'
+G2365	RESTORE	-	Y	'is expected to contain' hedges necessity
+G2366	KEEP	-	Y	both theorems follow from the First Isomorphism Theorem; explanation fits
+G2367	RESTORE	-	Y	'nearly every' arguable; explanation rebuts 'every'
+G2368	RESTORE	-	Y	garbled 'most values of x'
+G2369	RESTORE	-	Y	'mainly need to change' garbles misconception; explanation rebuts 'only'
+G2370	RESTORE	-	Y	'is expected to be positive' garbles 'must'
+G2371	RESTORE	-	Y	'generally has at least one solution' arguably true
+G2372	RESTORE	-	Y	garbled 'factoring a polynomial largely', 'primarily need'
+G2373	RESTORE	-	Y	'should represent' hedges necessity; explanation rebuts 'must'
+G2374	RESTORE	-	Y	'generally decrease' vague; explanation rebuts 'always'
+G2375	RESTORE	-	Y	'most parabolas open upward' arguable; 'generally represents' garbled
+G2376	KEEP	-	Y	range is all reals when m ≠ 0; explanation fits
+G2377	RESTORE	-	Y	garbled 'nearly every letter', 'can seldom isolate'
+G2378	RESTORE	-	Y	garbled 'can seldom be simplified'
+G2379	RESTORE	-	Y	softened true: equals 1 for all x except −7
+G2380	RESTORE	-	N	'main irrational part' wrongly implies others; original 'only' is accurate and stem stays false
+G2381	KEEP	-	Y	subtraction never flips the sign; explanation fits
+G2382	RESTORE	-	Y	garbled 'set of most points'
+G2383	RESTORE	-	Y	garbled 'you is expected to usually'
+G2384	RESTORE	-	Y	'very little' changes misconception; explanation addresses 'nothing' as empty product
+G2385	KEEP	-	Y	composition not commutative in general; explanation fits
+G2386	KEEP	-	Y	leading x³ term sends ends opposite ways; explanation fits
+G2387	RESTORE	-	Y	'largely decayed' half-true (75% gone); explanation rebuts 'completely'
+G2388	RESTORE	-	Y	'nearly every' vague; explanation rebuts 'every'
+G2389	RESTORE	-	Y	'typically exactly 5' arguable; explanation rebuts 'always'
+G2390	RESTORE	-	Y	'generally has two' arguable; explanation rebuts 'always'
+G2391	RESTORE	-	Y	softened true: interior point can beat most corners
+G2392	KEEP	-	Y	AB ≠ BA in general; explanation fits
+G2393	RESTORE	-	Y	garbled 'arrange most 5 books'
+G2394	RESTORE	-	Y	'nearly every' vague; explanation rebuts 'every'
+G2395	RESTORE	-	Y	'generally has exactly 4' arguable; explanation rebuts 'always'
+G2396	RESTORE	-	Y	garbled 'is expected to be memorized', 'can seldom be derived'
+G2397	RESTORE	-	Y	garbled 'can seldom cross'; explanation rebuts 'never'
+G2398	RESTORE	-	Y	garbled 'most polynomial'
+G2399	RESTORE	-	Y	'is expected to start at 1' arguable as convention
+G2400	RESTORE	-	Y	'preserves most solutions' muddled: squaring keeps all solutions
+G2401	KEEP	-	Y	sign does not identify extraneous solutions; explanation fits
+G2402	RESTORE	-	Y	'usually two points' arguable; explanation rebuts 'always'
+G2403	RESTORE	-	Y	softened arguably true: generic systems have unique solutions
+G2404	RESTORE	-	Y	'generally correct' arguable; explanation rebuts 'always'
+G2405	RESTORE	-	Y	'generally needed' arguably true; explanation rebuts 'always'
+G2406	RESTORE	-	Y	'mainly needed' arguable; explanation rebuts 'only'
+G2407	RESTORE	-	Y	garbled 'nearly every ... is expected to be continuous'
+G2408	RESTORE	-	Y	'is expected to have' hedges 'must'
+G2409	RESTORE	-	Y	'usually equals' arguable; explanation rebuts 'always'
+G2410	RESTORE	-	Y	'generally valid' arguably true; explanation rebuts 'always'
+G2411	RESTORE	-	Y	'nearly every' arguable; explanation rebuts 'every'
+G2412	RESTORE	-	Y	garbled 'you is expected to'
+G2413	RESTORE	-	Y	'generally equals' arguably true; explanation rebuts 'always'
+G2414	RESTORE	-	Y	garbled 'Most rational function'
+G2415	RESTORE	-	Y	'mainly useful ... substantially unknown' muddled; explanation rebuts 'only'
+G2416	RESTORE	-	Y	'most position variables' muddles the error
+G2417	RESTORE	-	Y	garbled 'most three hypotheses'
+G2418	RESTORE	-	N	explanation's 'away from L at individual points' rebuts 'all x', not 'most x'
+G2419	KEEP	-	Y	equality only for straight segments; explanation fits
+G2420	RESTORE	-	Y	'for most n ... should' garbles the comparison-test claim
+G2421	RESTORE	-	Y	softened true: division fails only where g(y) = 0
+G2422	RESTORE	-	Y	'should also diverge' hedges 'must'
+G2423	RESTORE	-	Y	'is expected to' hedges 'must'
+G2424	RESTORE	-	Y	garbled 'Most Maclaurin series converges for most'
+G2425	RESTORE	-	Y	'is expected to converge' hedges 'must'
+G2426	RESTORE	-	Y	softened true: series converges on the open interval
+G2427	RESTORE	-	Y	'is expected to converge' hedges 'must'
+G2428	RESTORE	-	Y	'should converge' hedges 'must'
+G2429	RESTORE	-	Y	garbled 'valid mainly', 'converges mainly on'
+G2430	RESTORE	-	Y	'usually' arguably true; explanation rebuts 'always'
+G2431	RESTORE	-	Y	garbled 'determines most its interior values'
+G2432	RESTORE	-	Y	garbled 'generally returns', 'typically evaluates'
+G2433	RESTORE	-	Y	'is expected to be bounded' garbles the Liouville claim
+G2434	RESTORE	-	Y	'nearly every pole ... in the entire plane' muddled
+G2435	RESTORE	-	Y	garbled 'nearly every ... should be constant'
+G2436	RESTORE	-	Y	'nearly every' arguable; explanation rebuts 'every'
+G2437	RESTORE	-	Y	garbled 'nearly every ... is expected to achieve'
+G2438	KEEP	-	Y	only constants extend holomorphically; explanation fits
+G2439	RESTORE	-	Y	garbled 'on most of ℝ should be constant'
+G2440	RESTORE	-	Y	'defined for most z, including z = −d/c' muddled
+G2441	RESTORE	-	Y	garbled 'most positive real number'
+G2442	RESTORE	-	Y	garbled 'most real x', 'smooth on most of ℝ'
+G2443	RESTORE	-	Y	'is expected to tend' hedges 'must'
+G2444	RESTORE	-	Y	garbled 'Most closed subset'
+G2445	RESTORE	-	Y	'typically stable' arguable; explanation rebuts 'always'
+G2446	RESTORE	-	Y	softened true: explanation itself says small changes typically give small changes
+G2447	KEEP	-	Y	solutions are functions, not numbers; explanation fits
+G2448	KEEP	-	Y	direction field holds a family of solutions; explanation fits
+G2449	RESTORE	-	Y	garbled 'can seldom be applied'
+G2450	KEEP	-	Y	extension must encode boundary conditions; explanation fits
+G2451	KEEP	-	Y	nonzero real part gives an envelope; explanation fits
+G2452	KEEP	-	Y	linearization is local only; explanation fits
+G2453	RESTORE	-	Y	'generally faster' arguably true from underdamped; explanation rebuts 'always'
+G2454	KEEP	-	Y	wave equation has finite speed; explanation fits
+G2455	RESTORE	-	Y	'typically slower in practice' arguably true; explanation rebuts 'always'
+G2456	REWRITE	An O(n²) algorithm is always slower than an O(n log n) algorithm, no matter how small the input.	Y	explanation concedes original true for large n; rewrite matches its small-n argument
+G2457	KEEP	-	Y	Big-O is a bound, not an exact count; explanation fits
+G2458	RESTORE	-	Y	'can primarily be verified' awkward; explanation rebuts 'only'
+G2459	RESTORE	-	Y	garbled 'nearly every ... should exist'
+G2460	RESTORE	-	Y	garbled 'most vertex', 'very likely'
+G2461	RESTORE	-	Y	'most paths' muddles the misconception
+G2462	RESTORE	-	Y	garbled 'most natural numbers', 'primarily half'
+G2463	RESTORE	-	Y	'generally rounds toward zero' true for positives
+G2464	REWRITE	The Chinese Remainder Theorem guarantees a unique solution modulo n₁n₂···nₖ only when the moduli are all distinct prime numbers.	Y	original true (distinct primes suffice); rewrite targets necessity, as explanation does
+G2465	RESTORE	-	Y	garbled 'nearly every pair' in the definition
+G2466	REWRITE	If a task can be done in one of m ways or in one of n other ways, but not both, the total number of options is m × n.	Y	original true (multiplication principle); stem reworded for grammar, same claim
+G2467	RESTORE	-	N	explanation rebuts 'always' ('may be positive, negative, or zero'), not 'generally'
+G2468	RESTORE	-	Y	garbled '1 is a divisor of most integers'
+G2469	RESTORE	-	Y	garbled 'nearly every vertex'
+G2470	KEEP	-	Y	expectation linearity needs no independence; explanation fits
+G2471	RESTORE	-	Y	'primarily when exactly one ... not when both' muddled
+G2472	RESTORE	-	Y	garbled 'mainly one way'
+G2473	RESTORE	-	Y	'usually finds' arguable; explanation rebuts 'always'
+G2474	RESTORE	-	Y	'generally equal' arguable (perfect graphs); explanation rebuts 'always'
+G2475	RESTORE	-	Y	garbled 'nearly every vertex ... should be connected'
+G2476	RESTORE	-	Y	garbled 'can seldom be isomorphic'
+G2477	RESTORE	-	Y	'very likely to exist' arguable; explanation rebuts a guarantee
+G2478	RESTORE	-	Y	'should also equal' hedges 'must'
+G2479	RESTORE	-	Y	'should be different' hedges 'must'
+G2480	KEEP	-	Y	both are O(V+E) in the worst case; explanation fits
+G2481	RESTORE	-	Y	'should also contain' hedges 'must'
+G2482	RESTORE	-	Y	'mainly applies' degree claim; explanation rebuts 'only'

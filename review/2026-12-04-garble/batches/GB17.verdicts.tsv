@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2337	RESTORE	-	high	explanation's counterexamples rebut 'all', not 'most'; small-number students could call 'most' true
+G2338	RESTORE	-	high	garbled 'you is expected to'
+G2339	RESTORE	-	high	garbled 'you is expected to'
+G2340	RESTORE	-	high	garbled 'most four sides equal'
+G2341	RESTORE	-	high	'primarily belong to one category' muddled; explanation rebuts 'only'
+G2342	RESTORE	-	high	garbled 'mainly slightly greater than 90°'
+G2343	RESTORE	-	high	'generally greater' is a frequency claim; explanation rebuts 'always' by counterexample
+G2344	KEEP	-	high	still false: a larger unit never gives a larger number; explanation fits
+G2345	RESTORE	-	high	garbled 'guarantees ... will seldom be lower'
+G2346	RESTORE	-	high	'typically ... most units ... most calculations' muddled; explanation rebuts 'always'
+G2347	RESTORE	-	high	garbled 'you is expected to generally'
+G2348	RESTORE	-	high	softened arguably true for positive numbers; explanation rebuts 'always'
+G2349	RESTORE	-	medium	'typically' makes a frequency claim; explanation rebuts a fixed M-before-D rule
+G2350	KEEP	-	high	still false: volume and surface area rarely equal; explanation fits
+G2351	RESTORE	-	medium	'should be cyclic' readable as 'likely is'; explanation rebuts necessity
+G2352	RESTORE	-	high	garbled 'highly probable inverses'
+G2353	RESTORE	-	high	garbled 'most element ... should have'
+G2354	RESTORE	-	high	garbled 'Most set equipped'
+G2355	RESTORE	-	medium	'guarantees that nearly every group' muddled; explanation says theorem covers every group
+G2356	RESTORE	-	high	'nearly every' vague (order-p groups all cyclic); explanation rebuts 'must be cyclic'
+G2357	RESTORE	-	medium	'should be cyclic' readable as 'likely is'; explanation rebuts necessity
+G2358	RESTORE	-	high	garbled 'mainly 6 elements'; 'most groups of order 6' muddled
+G2359	RESTORE	-	high	'nearly every' vague and arguable; explanation rebuts 'every'
+G2360	RESTORE	-	high	'nearly every' vague and arguable; explanation rebuts 'every'
+G2361	RESTORE	-	medium	'should have' weakens the axiom claim; original 'must' is the precise false claim
+G2362	RESTORE	-	high	garbled 'most element ... from most other'
+G2363	RESTORE	-	high	garbled 'nearly every ... for most elements'
+G2364	RESTORE	-	medium	'depends mainly' makes a degree claim; explanation rebuts 'only'
+G2365	RESTORE	-	high	'is expected to contain' hedged; explanation rebuts necessity
+G2366	KEEP	-	medium	still false: both theorems follow from the First Isomorphism Theorem; explanation fits
+G2367	RESTORE	-	high	'nearly every' vague and arguable; explanation rebuts 'every'
+G2368	RESTORE	-	high	garbled 'most values of x'
+G2369	RESTORE	-	high	'mainly need to change' garbles the misconception; explanation rebuts 'only'
+G2370	RESTORE	-	high	'is expected to be positive' garbles 'must'
+G2371	RESTORE	-	high	softened arguably true: most 'and' inequalities met in class have solutions
+G2372	RESTORE	-	high	garbled 'factoring a polynomial largely', 'primarily need'
+G2373	RESTORE	-	medium	'should represent' weakens the necessity claim; explanation rebuts 'must'
+G2374	RESTORE	-	high	'generally decrease' vague; explanation rebuts 'always'
+G2375	RESTORE	-	high	'Most parabolas open upward' arguable; 'generally represents' garbled
+G2376	KEEP	-	medium	still false: range is all reals when m ≠ 0; explanation fits
+G2377	RESTORE	-	high	garbled 'nearly every letter', 'can seldom isolate'
+G2378	RESTORE	-	high	garbled 'can seldom be simplified'
+G2379	RESTORE	-	high	softened true: expression equals 1 for all x except −7
+G2380	KEEP	-	medium	still false: needs the full conjugate, not √2/√2; explanation fits
+G2381	KEEP	-	medium	still false: subtraction never flips the sign; 'should' reads as an instruction
+G2382	RESTORE	-	high	garbled 'set of most points'
+G2383	RESTORE	-	high	garbled 'you is expected to usually'
+G2384	RESTORE	-	high	'very little' changes the misconception; explanation addresses 'nothing' as the empty product
+G2385	KEEP	-	high	still false: composition not commutative in general; explanation fits 'generally'
+G2386	KEEP	-	medium	still false: leading x³ term sends ends opposite ways; explanation fits
+G2387	RESTORE	-	high	'largely decayed' half-true (75% gone); explanation rebuts 'completely'
+G2388	RESTORE	-	high	'nearly every' vague; explanation rebuts 'every'
+G2389	RESTORE	-	high	'typically exactly 5' arguable; explanation rebuts 'always'
+G2390	RESTORE	-	high	'generally has two' arguable; explanation rebuts 'always'
+G2391	RESTORE	-	high	softened true: an interior point can beat most (not all) corners
+G2392	KEEP	-	high	still false: AB ≠ BA in general; explanation fits
+G2393	RESTORE	-	high	garbled 'arrange most 5 books'
+G2394	RESTORE	-	medium	'nearly every' vague; explanation's counterexample rebuts 'every'
+G2395	RESTORE	-	high	'generally has exactly 4' arguable; explanation rebuts 'always'
+G2396	RESTORE	-	high	garbled 'is expected to be memorized', 'can seldom be derived'
+G2397	RESTORE	-	high	garbled 'can seldom cross', arguably true; explanation rebuts 'never'
+G2398	RESTORE	-	high	garbled 'most polynomial'
+G2399	RESTORE	-	high	'is expected to start at 1' arguable as convention; explanation rebuts 'must'
+G2400	RESTORE	-	high	'preserves most solutions' muddled: squaring keeps all solutions
+G2401	KEEP	-	medium	still false: sign does not identify extraneous solutions; explanation fits
+G2402	RESTORE	-	high	'usually two points' arguable; explanation rebuts 'always'
+G2403	RESTORE	-	high	softened arguably true: generic 3-variable systems have unique solutions
+G2404	RESTORE	-	high	'generally correct' arguable; explanation rebuts 'always'
+G2405	RESTORE	-	high	'generally needed' arguably true; explanation rebuts 'always'
+G2406	RESTORE	-	high	'mainly needed' arguable; explanation rebuts 'only'
+G2407	RESTORE	-	high	garbled 'nearly every ... is expected to be continuous'
+G2408	RESTORE	-	high	'is expected to have' hedged; explanation rebuts 'must'
+G2409	RESTORE	-	high	'usually equals' arguable; explanation rebuts 'always'
+G2410	RESTORE	-	high	'generally valid' arguably true; explanation rebuts 'always'
+G2411	RESTORE	-	high	'nearly every' arguable; explanation rebuts 'every'
+G2412	RESTORE	-	high	garbled 'you is expected to'
+G2413	RESTORE	-	high	'generally equals' arguably true; explanation rebuts 'always'
+G2414	RESTORE	-	high	garbled 'Most rational function'
+G2415	RESTORE	-	high	'mainly useful ... substantially unknown' muddled; explanation rebuts 'only'
+G2416	RESTORE	-	medium	'most position variables' muddles the error; explanation rebuts substituting any before differentiating
+G2417	RESTORE	-	high	garbled 'most three hypotheses'
+G2418	KEEP	-	medium	still false: squeeze theorem concerns the limit, not values; explanation fits
+G2419	KEEP	-	high	still false: equality only for straight segments; explanation fits
+G2420	RESTORE	-	high	'most n' and 'should' garble the comparison-test statement
+G2421	RESTORE	-	high	softened arguably true: division fails only where g(y) = 0
+G2422	RESTORE	-	medium	'should also diverge' readable as 'likely does'; explanation rebuts 'must'
+G2423	RESTORE	-	high	'is expected to' hedged; explanation rebuts 'must'
+G2424	RESTORE	-	high	garbled 'Most Maclaurin series converges for most'
+G2425	RESTORE	-	high	'is expected to converge' hedged; explanation rebuts 'must'
+G2426	RESTORE	-	high	softened true: series converges on the open interval, i.e. most of it
+G2427	RESTORE	-	high	'is expected to converge' hedged; explanation rebuts 'must'
+G2428	RESTORE	-	medium	'should converge' readable as 'likely does'; explanation rebuts 'must'
+G2429	RESTORE	-	high	garbled 'valid mainly', 'converges mainly on'
+G2430	RESTORE	-	high	'usually' arguably true; explanation rebuts 'always'
+G2431	RESTORE	-	high	garbled 'determines most its interior values'
+G2432	RESTORE	-	high	garbled 'generally returns', 'typically evaluates'
+G2433	RESTORE	-	high	'is expected to be bounded' garbles the Liouville claim
+G2434	RESTORE	-	high	garbled 'nearly every pole ... in the entire complex plane'
+G2435	RESTORE	-	high	garbled 'nearly every ... should be constant'
+G2436	RESTORE	-	high	'nearly every' arguable; explanation rebuts 'every'
+G2437	RESTORE	-	high	garbled 'nearly every ... is expected to achieve'
+G2438	KEEP	-	medium	still false: only constants extend holomorphically; explanation fits
+G2439	RESTORE	-	high	garbled 'on most of ℝ should be constant'
+G2440	RESTORE	-	high	'defined for most z, including z = −d/c' muddled
+G2441	RESTORE	-	high	garbled 'most positive real number'
+G2442	RESTORE	-	high	garbled 'most real x', 'smooth on most of ℝ'
+G2443	RESTORE	-	high	'is expected to tend' hedged; explanation rebuts 'must'
+G2444	RESTORE	-	high	garbled 'Most closed subset'
+G2445	RESTORE	-	high	'typically stable' arguable; explanation rebuts 'always'
+G2446	RESTORE	-	high	softened true: explanation itself says small changes typically give small changes
+G2447	KEEP	-	high	still false: solutions are functions, not numbers; explanation fits
+G2448	KEEP	-	medium	still false: a direction field holds a family of solutions; explanation fits
+G2449	RESTORE	-	high	garbled 'can seldom be applied'
+G2450	KEEP	-	medium	still false: extension must encode boundary conditions; explanation fits
+G2451	KEEP	-	medium	still false: nonzero real part gives an envelope; explanation fits
+G2452	KEEP	-	medium	still false: linearization is local only; explanation fits
+G2453	RESTORE	-	high	softened arguably true from underdamped; explanation rebuts 'always'
+G2454	KEEP	-	medium	still false: wave equation has finite speed; explanation fits
+G2455	RESTORE	-	high	softened arguably true; explanation rebuts 'always'
+G2456	REWRITE	An O(n²) algorithm is always slower than an O(n log n) algorithm, no matter how small the input.	medium	softened true; original's 'large inputs' clashes with explanation's small-n argument
+G2457	KEEP	-	high	still false: Big-O is a bound, not an exact count; explanation fits
+G2458	RESTORE	-	medium	'can primarily be verified' awkward; explanation rebuts 'only'
+G2459	RESTORE	-	high	garbled 'nearly every ... should exist'
+G2460	RESTORE	-	high	garbled 'most vertex', 'very likely'
+G2461	RESTORE	-	medium	'most paths' muddles the misconception; original reads cleanly
+G2462	RESTORE	-	high	garbled 'most natural numbers', 'primarily half'
+G2463	RESTORE	-	high	'generally rounds toward zero' arguably true for positives
+G2464	REWRITE	The Chinese Remainder Theorem guarantees a unique solution modulo n₁n₂···nₖ only when the moduli are all distinct prime numbers.	high	original is true (distinct primes suffice); rewrite targets 'primes required', as explanation does
+G2465	RESTORE	-	high	garbled 'nearly every pair' in the definition
+G2466	REWRITE	If you can do a task either one of m ways or one of n other ways, but not both, the total number of options is m × n.	medium	original arguably true (multiplication principle); explanation's point is adding for exclusive alternatives
+G2467	KEEP	-	medium	still false: positive a, b never have both coefficients positive; explanation fits
+G2468	RESTORE	-	high	garbled '1 is a divisor of most integers'
+G2469	RESTORE	-	high	garbled 'nearly every vertex'
+G2470	KEEP	-	medium	still false: expectation linearity needs no independence; explanation fits
+G2471	RESTORE	-	medium	'primarily when exactly one ... not when both' muddled
+G2472	RESTORE	-	high	garbled 'mainly one way'
+G2473	RESTORE	-	high	'usually finds' arguable; explanation rebuts 'always'
+G2474	RESTORE	-	high	'generally equal' arguable (perfect graphs); explanation rebuts 'always'
+G2475	RESTORE	-	high	garbled 'nearly every vertex ... should be connected'
+G2476	RESTORE	-	high	garbled 'can seldom be isomorphic'
+G2477	RESTORE	-	high	'very likely to exist' arguable; explanation rebuts a guarantee
+G2478	RESTORE	-	medium	'should also equal' readable as 'likely does'; explanation rebuts necessity
+G2479	RESTORE	-	medium	'should be different' readable as 'likely are'; explanation rebuts 'must'
+G2480	KEEP	-	medium	still false: both are O(V+E) in the worst case; explanation fits
+G2481	RESTORE	-	medium	'should also contain' readable as 'likely does'; explanation rebuts 'must'
+G2482	RESTORE	-	medium	'mainly applies' is a degree claim; explanation rebuts a restriction ('only')
