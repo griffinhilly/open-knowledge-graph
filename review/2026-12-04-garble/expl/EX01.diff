@@ -1,0 +1,541 @@
+diff --git a/domains/arts-and-aesthetics/visual-elements-and-principles/pattern-and-rhythm-distinction-integration.md b/domains/arts-and-aesthetics/visual-elements-and-principles/pattern-and-rhythm-distinction-integration.md
+index 30f434f35..00d0b964c 100644
+--- a/domains/arts-and-aesthetics/visual-elements-and-principles/pattern-and-rhythm-distinction-integration.md
++++ b/domains/arts-and-aesthetics/visual-elements-and-principles/pattern-and-rhythm-distinction-integration.md
+@@ -74,7 +74,7 @@ Using the terms interchangeably; believing pattern requires perfect regularity,
+ 
+ - question: "Why does pure pattern without rhythmic variation risk becoming visually monotonous, and what quality does rhythm add to rescue the composition?"
+   type: short-answer
+-  answer: "Pure pattern — identical elements at identical intervals — is maximally predictable. The eye quickly extracts the repeating unit and stops actively engaging because there is nothing new to discover. This is the 'wallpaper effect.' Rhythm rescues this by introducing variation in some element of the repetition (spacing, size, color, value), which creates surprise and keeps the eye engaged. The underlying pattern still provides structural expectation; the rhythmic variation introduces just enough unpredictability to sustain interest. Too much variation without pattern is chaotic; too much pattern without rhythm is inert."
++  answer: "Pure pattern — identical elements at identical intervals — is maximally predictable. The eye quickly extracts the repeating unit and stops actively engaging because there is nothing new to discover. This is the 'wallpaper effect.' Rhythm rescues this by introducing variation in some element of the repetition (spacing, size, color, value), which creates surprise and keeps the eye engaged. The underlying pattern still provides structural expectation; the rhythmic variation introduces just enough unpredictability to sustain interest. Too much variation without pattern is chaotic; too much pattern without variation is inert."
+   explanation: "This tension between predictability and surprise is the core design principle at work. Music provides the analogy: a steady beat (pattern) provides framework, while syncopation and dynamic variation (rhythm) provide life. The ideal visual composition manages both — enough structure to be readable, enough variation to be engaging."
+ ```
+ 
+@@ -82,7 +82,7 @@ Using the terms interchangeably; believing pattern requires perfect regularity,
+ 
+ You are familiar with pattern as the repetition of visual elements and with rhythm as the sense of movement or flow in a composition. This topic sharpens the distinction between them and shows how they work together. The simplest way to think about it: **pattern is structure**, **rhythm is motion**. Pattern answers the question "what repeats?" Rhythm answers the question "how does the repetition feel as you move through it?"
+ 
+-Imagine a row of evenly spaced black dots on a white background. That is a pattern — identical elements at identical intervals. Now imagine the same dots but with the spacing gradually increasing from left to right. You still have a pattern (repeating dots), but now there is also rhythm — the acceleration of spacing creates a sense of movement, of visual energy shifting across the composition. The dots seem to be speeding up or slowing down. That dynamic quality — the felt sense of pacing and tempo — is what rhythm adds to pattern.
++Imagine a row of evenly spaced black dots on a white background. That is a pattern — identical elements at identical intervals — with the simplest, regular rhythm. Now imagine the same dots but with the spacing gradually increasing from left to right. You still have a pattern (repeating dots), but now the rhythm is progressive — the acceleration of spacing creates a sense of movement, of visual energy shifting across the composition. The dots seem to be speeding up or slowing down. That dynamic quality — the felt sense of pacing and tempo — is what rhythm adds to pattern.
+ 
+ **Regular rhythm** uses consistent intervals (like a metronome: tick, tick, tick) and creates stability, order, and calm. **Progressive rhythm** changes an element systematically — growing larger, shifting in color, or spacing out gradually — and creates directional energy, suggesting growth or movement toward something. **Alternating rhythm** switches between two or more elements or intervals (like a waltz: ONE-two-three, ONE-two-three) and creates a more complex, engaging visual experience. Each type produces a distinct emotional effect, and identifying which rhythm you want is a key compositional decision.
+ 
+diff --git a/domains/arts-and-aesthetics/visual-elements-and-principles/rhythm-through-repetition-and-variation.md b/domains/arts-and-aesthetics/visual-elements-and-principles/rhythm-through-repetition-and-variation.md
+index 984afd546..e4b64b951 100644
+--- a/domains/arts-and-aesthetics/visual-elements-and-principles/rhythm-through-repetition-and-variation.md
++++ b/domains/arts-and-aesthetics/visual-elements-and-principles/rhythm-through-repetition-and-variation.md
+@@ -24,7 +24,7 @@ status: validated
+ # Rhythm: Repetition with Variation
+ 
+ ## Core Idea
+-Rhythm is created when visual elements (line, shape, color, texture, value) repeat in a structured pattern but with deliberate variation. Repetition alone feels mechanical and monotonous; variation alone feels chaotic and incoherent. The combination of consistent repetition with meaningful variation creates visual rhythm that moves the viewer's eye and creates unity without boredom.
++Rhythm is created when visual elements (line, shape, color, texture, value) repeat in a structured pattern, and it comes alive with deliberate variation. Repetition alone gives a regular rhythm that feels mechanical and monotonous; variation alone feels chaotic and incoherent. The combination of consistent repetition with meaningful variation creates visual rhythm that moves the viewer's eye and creates unity without boredom.
+ 
+ ## How It's Best Learned
+ Create a series of marks, shapes, or patterns with perfectly consistent repetition, then add variation and observe how it transforms a mechanical pattern into something alive and interesting. Analyze existing artworks and patterns to identify the underlying rhythm structure.
+@@ -35,7 +35,7 @@ Rhythm requires perfectly regular repetition. Adding variation to repetition dis
+ ## Questions
+ 
+ ```yaml
+-- question: "A textile designer creates a pattern using a single circle repeated in perfectly uniform rows and columns at equal intervals. A critic says the pattern 'has no visual rhythm.' What change would most effectively introduce rhythm?"
++- question: "A textile designer creates a pattern using a single circle repeated in perfectly uniform rows and columns at equal intervals. A critic says the pattern's rhythm feels 'flat and mechanical.' What change would most effectively enliven the rhythm?"
+   type: multiple-choice
+   options:
+     - "Replace all circles with squares to create visual variety"
+@@ -43,7 +43,7 @@ Rhythm requires perfectly regular repetition. Adding variation to repetition dis
+     - "Keep the repeating circle structure but introduce controlled variation — such as making every third circle larger — to create a secondary pattern within the repetition"
+     - "Remove half the circles to create asymmetry and unpredictability"
+   answer: 2
+-  explanation: "The uniform grid has regularity but no rhythm because there's no variation to give the repetition pulse or interest. Simply replacing circles with squares destroys the repetition structure entirely. Making spacing completely irregular removes the predictable pattern the viewer needs to track. The correct approach is to preserve the repeating structure (so the eye has something to follow) while introducing controlled variation (so the eye has something to notice). Every-third-larger creates alternating rhythm — a secondary grouping pattern layered on the base repetition."
++  explanation: "The uniform grid has only a flat, regular rhythm because there's no variation to give the repetition accent or interest. Simply replacing circles with squares destroys the repetition structure entirely. Making spacing completely irregular removes the predictable pattern the viewer needs to track. The correct approach is to preserve the repeating structure (so the eye has something to follow) while introducing controlled variation (so the eye has something to notice). Every-third-larger creates alternating rhythm — a secondary grouping pattern layered on the base repetition."
+ 
+ - question: "A calligraphic composition repeats a brushstroke at consistent intervals, but every third stroke is thicker and bolder than the others. This is best described as what type of rhythm?"
+   type: multiple-choice
+@@ -55,10 +55,10 @@ Rhythm requires perfectly regular repetition. Adding variation to repetition dis
+   answer: 3
+   explanation: "Alternating rhythm occurs when a secondary pattern is layered over a consistent base repetition, creating a grouped structure. Here: thin-thin-thick, thin-thin-thick — the base interval is consistent (regular), but the variation in weight creates a grouping of three that gives the rhythm a secondary beat. This is distinct from progressive rhythm (where each element changes in a directional sequence, creating acceleration or deceleration) and regular rhythm (which has no variation at all)."
+ 
+-- question: "Adding variation to a repeating visual pattern usually disrupts the rhythm and makes the composition feel chaotic and incoherent."
++- question: "Adding variation to a repeating visual pattern always disrupts the rhythm and makes the composition feel chaotic and incoherent."
+   type: true-false
+   answer: false
+-  explanation: "This reverses the actual relationship. Variation within a repeating structure is precisely what creates visual rhythm — it is not the enemy of rhythm but its partner. Pure repetition without variation produces mechanical regularity (wallpaper), which has pattern but lacks rhythm. Variation introduces the accents, surprises, and points of interest that give the pattern a sense of movement and energy. The condition for chaos is variation WITHOUT repetition — no underlying structure for the eye to track. Controlled variation within clear repetition is the definition of rhythm."
++  explanation: "This reverses the actual relationship. Variation within a repeating structure is what turns flat, regular repetition into lively rhythm — it is not the enemy of rhythm but its partner. Pure repetition without variation produces only regular rhythm: mechanical regularity (wallpaper) that the eye soon stops attending to. Variation introduces the accents, surprises, and points of interest that give the pattern a sense of movement and energy. The condition for chaos is variation WITHOUT repetition — no underlying structure for the eye to track. Controlled variation within clear repetition is what gives rhythm its energy."
+ 
+ - question: "A row of identical, evenly spaced circles creates a completely predictable regular rhythm that the eye can follow — but this predictability also makes it feel mechanical and monotonous without variation."
+   type: true-false
+diff --git a/domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md b/domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md
+index 0fb4cb220..d3559981f 100644
+--- a/domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md
++++ b/domains/biology/genetics-and-molecular-biology/genetic-heterogeneity-locus.md
+@@ -20,14 +20,14 @@ status: validated
+ # Genetic Heterogeneity and Locus Heterogeneity
+ 
+ ## Core Idea
+-Genetic heterogeneity means different genes can produce the same phenotype (locus heterogeneity) or the same gene can produce different phenotypes (allelic heterogeneity). Examples: retinitis pigmentosa caused by mutations in >90 genes, and CFTR mutations ranging from severe cystic fibrosis to mild pancreatic disease. Recognizing genetic heterogeneity complicates genetic counseling and explains why families with the same diagnosis may have different mutations and prognoses.
++Genetic heterogeneity means different genes can produce the same phenotype (locus heterogeneity) or many different mutations in the same gene can cause the condition (allelic heterogeneity), sometimes with quite different phenotypes. Examples: retinitis pigmentosa caused by mutations in >90 genes, and CFTR mutations ranging from severe cystic fibrosis to mild pancreatic disease. Recognizing genetic heterogeneity complicates genetic counseling and explains why families with the same diagnosis may have different mutations and prognoses.
+ 
+ ## How It's Best Learned
+ Run the deaf-parents cross twice on paper. First give both parents recessive mutations in the same gene (aa × aa) and show every child is affected. Then put the mutations in different genes (aaBB × AAbb) and show every child is AaBb and hears. Then sort examples into locus heterogeneity (retinitis pigmentosa, hearing loss) and allelic heterogeneity (CFTR).
+ 
+ ## Common Misconceptions
+ - Two people with the same diagnosis have the same genetic cause. (Under locus heterogeneity, the same disease can come from mutations in different genes, which may differ in inheritance pattern and recurrence risk.)
+-- Different mutations in the same gene cause the same disease. (Under allelic heterogeneity, mutations in one gene can cause very different outcomes. CFTR mutations range from classic cystic fibrosis to male infertility alone.)
++- Different mutations in the same gene always produce the same phenotype. (Allelic heterogeneity means one gene carries many different disease mutations, and they can cause very different outcomes. CFTR mutations range from classic cystic fibrosis to male infertility alone.)
+ - A negative test for the most common gene rules out a genetic cause. (If other genes can cause the condition, a single-gene test leaves them unchecked, so a gene panel or exome sequencing may be needed.)
+ - Two parents with recessive deafness can have only deaf children. (If their mutations are in different genes, each child receives a working copy of both genes and can hear.)
+ 
+@@ -42,7 +42,7 @@ Run the deaf-parents cross twice on paper. First give both parents recessive mut
+     - "Allelic heterogeneity — both parents have mutations in the same gene, but different alleles that cancel out"
+     - "The mutations are dominant negative in each parent but recessive when inherited together"
+   answer: 1
+-  explanation: "This is the classic complementation test for locus heterogeneity. Each parent is homozygous for a recessive mutation in a different gene. Their children inherit a mutant allele from each parent's respective locus, but also inherit a wild-type allele from the other parent — so both genes are functional and hearing is normal. If both parents had mutations in the same gene, all children would be deaf. Option C misunderstands allelic heterogeneity, which refers to different clinical outcomes from different mutations in the same gene, not alleles that 'cancel out.'"
++  explanation: "This is the classic complementation test for locus heterogeneity. Each parent is homozygous for a recessive mutation in a different gene. Their children inherit a mutant allele from each parent's respective locus, but also inherit a wild-type allele from the other parent — so both genes are functional and hearing is normal. If both parents had mutations in the same gene, all children would be deaf. Option C misunderstands allelic heterogeneity, which refers to different mutations in the same gene (whose clinical outcomes may match or differ), not alleles that 'cancel out.'"
+ 
+ - question: "Two families both receive a diagnosis of 'familial retinitis pigmentosa.' Genetic testing reveals Family A has a mutation in RHODOPSIN and Family B has a mutation in RPGR. A genetic counselor tells Family A that carriers of one RHODOPSIN mutation are at elevated risk. Is this advice applicable to Family B's unaffected relatives?"
+   type: multiple-choice
+@@ -62,7 +62,7 @@ Run the deaf-parents cross twice on paper. First give both parents recessive mut
+ - question: "Allelic heterogeneity means that people with different mutations in the same gene will always show the same clinical phenotype, since they share the same underlying genetic locus."
+   type: true-false
+   answer: false
+-  explanation: "Allelic heterogeneity is precisely the phenomenon where different mutations in the same gene produce different clinical outcomes. CFTR is the textbook case: the ΔF508 mutation causes severe cystic fibrosis with lung disease and pancreatic insufficiency, while other CFTR mutations cause only male infertility or chronic pancreatitis. The clinical spectrum maps onto residual protein function — mutations that prevent the protein from reaching the cell surface at all produce severe disease; those that allow a partially functional channel produce milder phenotypes. 'Same gene, same disease' is the misconception."
++  explanation: "Allelic heterogeneity means that many different mutations exist in the same gene. They often cause the same disease, but nothing guarantees the same clinical outcome; when the outcomes differ sharply, this is also called phenotypic or clinical heterogeneity. CFTR is the textbook case: the ΔF508 mutation causes severe cystic fibrosis with lung disease and pancreatic insufficiency, while other CFTR mutations cause only male infertility or chronic pancreatitis. The clinical spectrum maps onto residual protein function — mutations that prevent the protein from reaching the cell surface at all produce severe disease; those that allow a partially functional channel produce milder phenotypes. 'Same gene, always the same phenotype' is the misconception."
+ 
+ - question: "Explain why locus heterogeneity complicates genetic linkage studies, and what strategy researchers can use to overcome this problem."
+   type: short-answer
+@@ -72,10 +72,10 @@ Run the deaf-parents cross twice on paper. First give both parents recessive mut
+ 
+ ## Explainer
+ 
+-From Mendelian genetics and non-Mendelian inheritance, you understand that a single gene can determine a trait, and that some traits deviate from simple dominant-recessive patterns. Genetic heterogeneity adds another layer of complexity: the same clinical phenotype can arise from mutations in entirely different genes, and the same gene can produce different clinical outcomes depending on which mutation it carries. These two phenomena — **locus heterogeneity** and **allelic heterogeneity** — are not exotic exceptions but the norm for most genetic conditions.
++From Mendelian genetics and non-Mendelian inheritance, you understand that a single gene can determine a trait, and that some traits deviate from simple dominant-recessive patterns. Genetic heterogeneity adds another layer of complexity: the same clinical phenotype can arise from mutations in entirely different genes, and many different mutations in the same gene can cause it, sometimes with different clinical outcomes depending on which mutation it carries. These two phenomena — **locus heterogeneity** and **allelic heterogeneity** — are not exotic exceptions but the norm for most genetic conditions.
+ 
+ **Locus heterogeneity** means that mutations in different genes can produce the same disease or trait. Think about it in terms of biochemical pathways: if a phenotype depends on a multi-step pathway (say, the synthesis of a pigment), then a loss-of-function mutation at *any* enzymatic step can block the pathway and produce the same end result (no pigment). Hereditary deafness is a classic example — over 100 different genes can cause nonsyndromic hearing loss, because hearing requires the coordinated function of hair cells, ion channels, structural proteins, and gap junctions in the inner ear. A defect in any one of these components can disrupt hearing. The practical consequence is striking: two deaf parents who each carry autosomal recessive deafness mutations can have hearing children if their mutations are in *different* genes, because each parent supplies a functional copy of the gene the other parent lacks. This **complementation** is a direct test for locus heterogeneity and explains inheritance patterns that would be puzzling under a single-gene model.
+ 
+-**Allelic heterogeneity** is the flip side: different mutations within the *same* gene produce different phenotypes. The CFTR gene provides the textbook example. The ΔF508 mutation (a deletion of phenylalanine at position 508) causes classic severe cystic fibrosis with lung disease, pancreatic insufficiency, and male infertility. But other CFTR mutations produce milder phenotypes — some cause only congenital bilateral absence of the vas deferens (male infertility) with normal lung function, and others cause only chronic pancreatitis. The reason is that different mutations impair the CFTR chloride channel to different degrees: ΔF508 prevents the protein from reaching the cell surface at all, while milder mutations allow a partially functional channel to reach the membrane. The clinical spectrum from severe to mild maps onto the residual function of the mutant protein.
++**Allelic heterogeneity** is the other half: many different mutations within the *same* gene cause the condition, and they need not produce the same phenotype (when the outcomes are clearly different, this is also called phenotypic or clinical heterogeneity). The CFTR gene provides the textbook example. The ΔF508 mutation (a deletion of phenylalanine at position 508) causes classic severe cystic fibrosis with lung disease, pancreatic insufficiency, and male infertility. But other CFTR mutations produce milder phenotypes — some cause only congenital bilateral absence of the vas deferens (male infertility) with normal lung function, and others cause only chronic pancreatitis. The reason is that different mutations impair the CFTR chloride channel to different degrees: ΔF508 prevents the protein from reaching the cell surface at all, while milder mutations allow a partially functional channel to reach the membrane. The clinical spectrum from severe to mild maps onto the residual function of the mutant protein.
+ 
+ Recognizing genetic heterogeneity has direct consequences for genetic counseling, diagnosis, and research. In genetic counseling, two families with "the same disease" may carry mutations in different genes, meaning their recurrence risks and inheritance patterns can differ. In molecular diagnosis, a negative test for one gene does not rule out the condition if other causal genes exist — comprehensive panel testing or whole-exome sequencing may be needed. In research, genetic heterogeneity can obscure linkage studies: if a disease maps to different chromosomal locations in different families, pooling all families together will dilute the signal and the disease gene may never be found. Stratifying families by clinical subtype or by complementation group is often the key to successful gene discovery.
+diff --git a/domains/biology/genetics-and-molecular-biology/trp-operon-attenuation.md b/domains/biology/genetics-and-molecular-biology/trp-operon-attenuation.md
+index 33538aef4..d6cabf3d1 100644
+--- a/domains/biology/genetics-and-molecular-biology/trp-operon-attenuation.md
++++ b/domains/biology/genetics-and-molecular-biology/trp-operon-attenuation.md
+@@ -27,7 +27,7 @@ Draw the leader sequence and practice predicting secondary structures under diff
+ 
+ ## Common Misconceptions
+ - Thinking attenuation is the only trp operon control (negative feedback via repressor also operates).
+-- Assuming the terminator hairpin always forms (it requires fast leader peptide synthesis).
++- Assuming the terminator hairpin always forms (a ribosome stalled at the Trp codons blocks it; it forms when the leader peptide is made quickly, or not translated at all).
+ - Confusing attenuation with translation-based regulation of other genes.
+ 
+ ## Questions
+@@ -58,10 +58,10 @@ Draw the leader sequence and practice predicting secondary structures under diff
+   answer: true
+   explanation: "The repressor provides coarse control: when tryptophan (acting as co-repressor) binds the trp repressor, it binds the operator and blocks transcription initiation. Attenuation adds fine-grained, proportional control: as tryptophan levels vary, the probability of ribosome stalling varies continuously, modulating how much initiated transcription reaches the structural genes. The two mechanisms multiply their effects. Neither alone achieves the full regulatory range — repressor knockout leaves attenuation; attenuation-deficient mutants leave only repressor. Together they give the operon the dynamic range needed for a metabolically costly biosynthesis pathway."
+ 
+-- question: "In the trp operon leader sequence, the terminator hairpin (regions 3-4) forms by default and is disrupted primarily when tryptophan is absent."
++- question: "In the trp operon leader sequence, the terminator hairpin (regions 3-4) forms when tryptophan is scarce, because the stalled ribosome leaves region 3 free to pair with region 4."
+   type: true-false
+   answer: false
+-  explanation: "Neither hairpin is a default state — the outcome depends on ribosome position, which depends on tryptophan availability. When tryptophan is abundant, fast ribosome translation covers region 2, freeing region 3 to pair with region 4 (terminator). When tryptophan is scarce, the ribosome stalls and exposes region 2, which pairs with region 3 (antiterminator), preventing the terminator. The leader sequence is a conditional molecular switch: the ribosome's physical position determines which of two mutually exclusive secondary structures forms. There is no default — the structure is determined dynamically by aminoacyl-tRNA availability."
++  explanation: "This reverses the switch. The outcome depends on ribosome position, which depends on tryptophan availability. When tryptophan is abundant, fast ribosome translation covers region 2, freeing region 3 to pair with region 4 (terminator). When tryptophan is scarce, the ribosome stalls at the Trp codons in region 1 and exposes region 2, which pairs with region 3 (antiterminator), preventing the terminator. The leader sequence is a conditional molecular switch: the ribosome's physical position determines which of two mutually exclusive secondary structures forms. (If no ribosome translates the leader at all, regions 1-2 and 3-4 pair, so transcription also terminates.)"
+ 
+ - question: "Why is attenuation described as 'analog' control while repressor-based regulation is described as 'binary,' and why does having both matter?"
+   type: short-answer
+diff --git a/domains/biology/living-things/animal-babies-and-parents.md b/domains/biology/living-things/animal-babies-and-parents.md
+index a5e3d1a02..47d327bb4 100644
+--- a/domains/biology/living-things/animal-babies-and-parents.md
++++ b/domains/biology/living-things/animal-babies-and-parents.md
+@@ -49,7 +49,7 @@ Match pictures of baby animals to their parents. Look at how puppies look like t
+ - question: "All baby animals can take care of themselves as soon as they are born."
+   type: true-false
+   answer: false
+-  explanation: "Most baby animals need their parents to take care of them. Baby birds need their parents to bring them food. Baby mammals drink their mother's milk. Some baby animals, like sea turtles, are more independent, but most need help from their parents to survive."
++  explanation: "Many baby animals need their parents to take care of them. Baby birds need their parents to bring them food. Baby mammals drink their mother's milk. Some baby animals, like sea turtles, are on their own from the start, but many others need help from their parents to survive."
+ 
+ - question: "Name one way that an animal parent takes care of its baby."
+   type: short-answer
+@@ -63,6 +63,6 @@ One of the most important things living things do is have **babies**. Dogs have
+ 
+ Baby animals look like their **parents**, but not exactly. A puppy might have its mother's brown fur but its father's floppy ears. A kitten might have its father's stripes but its mother's green eyes. Babies get features from both parents, which is why brothers and sisters can look a little different from each other even though they have the same mom and dad.
+ 
+-Most baby animals need their parents to **take care of them**. Mammal mothers feed their babies **milk** from their own bodies. Bird parents sit on their **eggs** to keep them warm and then fly back and forth bringing food to the hungry chicks. **Kangaroo** mothers carry their tiny babies in a pouch on their belly. **Gorilla** mothers hold their babies close and carry them everywhere they go.
++Many baby animals need their parents to **take care of them**. Mammal mothers feed their babies **milk** from their own bodies. Bird parents sit on their **eggs** to keep them warm and then fly back and forth bringing food to the hungry chicks. **Kangaroo** mothers carry their tiny babies in a pouch on their belly. **Gorilla** mothers hold their babies close and carry them everywhere they go.
+ 
+-Some animals are more independent when they are born. Baby **sea turtles** hatch from eggs buried in sand and make their way to the ocean all by themselves. Baby **horses** can stand up and walk within an hour of being born. But even they stay near their mothers for protection and milk. Being born is just the beginning — growing up takes time, and most baby animals need their parents' help to make it.
++Some animals are more independent when they are born. Baby **sea turtles** hatch from eggs buried in sand and make their way to the ocean all by themselves. Baby **horses** can stand up and walk within an hour of being born. But even they stay near their mothers for protection and milk. Being born is just the beginning — growing up takes time, and many baby animals need their parents' help to make it.
+diff --git a/domains/chemistry/introductory-chemistry/isotopes-intro.md b/domains/chemistry/introductory-chemistry/isotopes-intro.md
+index 068830c82..481f07c61 100644
+--- a/domains/chemistry/introductory-chemistry/isotopes-intro.md
++++ b/domains/chemistry/introductory-chemistry/isotopes-intro.md
+@@ -27,7 +27,7 @@ Build model atoms (using beads or drawings) of two isotopes of the same element,
+ 
+ ## Common Misconceptions
+ - Isotopes are not different elements — they have the same atomic number and nearly identical chemical behavior.
+-- "Isotope" does not mean "radioactive" — most isotopes are perfectly stable (like carbon-12 and carbon-13). Only certain isotopes are radioactive.
++- "Isotope" does not mean "radioactive" — many isotopes are perfectly stable (like carbon-12 and carbon-13), and stable isotopes make up most of the matter around us. Radioactivity belongs to specific unstable isotopes.
+ - The mass number is not the same as the atomic number — mass number = protons + neutrons, while atomic number = protons only.
+ - The atomic mass shown on the periodic table is not a whole number because it is a weighted average of all naturally occurring isotopes of that element.
+ 
+@@ -40,10 +40,10 @@ Build model atoms (using beads or drawings) of two isotopes of the same element,
+   answer: 2
+   explanation: "Isotopes of the same element have the same number of protons (that is what makes them the same element) and the same number of electrons in a neutral atom. They differ only in the number of neutrons, which changes the mass but not the chemical identity."
+ 
+-- question: "Most isotopes of an element are radioactive."
++- question: "All isotopes of an element are radioactive."
+   type: true-false
+   answer: false
+-  explanation: "Most isotopes are stable and not radioactive at all. For example, carbon-12 and carbon-13 are both stable isotopes of carbon. Only certain isotopes (like carbon-14) are radioactive, meaning their nuclei are unstable and break down over time."
++  explanation: "Many isotopes are stable and not radioactive at all. For example, carbon-12 and carbon-13 are both stable isotopes of carbon. Other isotopes (like carbon-14) are radioactive, meaning their nuclei are unstable and break down over time. Some elements, such as technetium and uranium, have no stable isotope at all, but most elements found in nature do."
+ 
+ - question: "An atom has 6 protons and 8 neutrons. What is its mass number?"
+   type: short-answer
+@@ -58,6 +58,6 @@ Take carbon as an example. Every carbon atom has exactly 6 protons — that is w
+ 
+ The number after the element name is called the **mass number**. It equals the total count of protons plus neutrons in the nucleus. The mass number is different from the atomic number, which counts only protons. So carbon always has an atomic number of 6, but its mass number can be 12, 13, or 14 depending on the isotope.
+ 
+-A common misunderstanding is that "isotope" means "radioactive." In reality, most isotopes are completely stable. Carbon-12 and carbon-13 are stable isotopes that make up almost all the carbon on Earth. Carbon-14, on the other hand, is **radioactive** — its nucleus is unstable and slowly breaks apart over time. Scientists use the steady decay of carbon-14 to date ancient artifacts and fossils, a technique called radiocarbon dating. But the radioactivity is a property of specific unstable isotopes, not of isotopes in general.
++A common misunderstanding is that "isotope" means "radioactive." In reality, many isotopes are completely stable, and stable isotopes make up most of the matter around us. Carbon-12 and carbon-13 are stable isotopes that make up almost all the carbon on Earth. Carbon-14, on the other hand, is **radioactive** — its nucleus is unstable and slowly breaks apart over time. Scientists use the steady decay of carbon-14 to date ancient artifacts and fossils, a technique called radiocarbon dating. But the radioactivity is a property of specific unstable isotopes, not of isotopes in general.
+ 
+ If you look at the periodic table, you will notice that the atomic mass listed for each element is usually not a whole number. For example, carbon's atomic mass is about 12.01, not exactly 12. That is because the listed mass is a **weighted average** of all the naturally occurring isotopes of that element, accounting for how common each isotope is. Carbon-12 is by far the most abundant, so the average is very close to 12, but the small contributions of carbon-13 push it slightly above 12. This averaging explains why atomic masses on the periodic table often have decimal values.
+diff --git a/domains/chemistry/organic-chemistry/iupac-nomenclature-alkynes.md b/domains/chemistry/organic-chemistry/iupac-nomenclature-alkynes.md
+index 71cb6e7ba..cf3f42092 100644
+--- a/domains/chemistry/organic-chemistry/iupac-nomenclature-alkynes.md
++++ b/domains/chemistry/organic-chemistry/iupac-nomenclature-alkynes.md
+@@ -23,13 +23,13 @@ status: validated
+ # IUPAC Nomenclature of Alkynes and Conjugated Systems
+ 
+ ## Core Idea
+-Alkynes are named with the -yne suffix, prioritizing the triple bond in chain numbering above double bonds. Conjugated dienes and cumulated systems are named by position numbers for each unsaturation. The presence of both C≡C and C=C in the same molecule requires careful priority assignment.
++Alkynes are named with the -yne suffix; when a chain has both kinds of multiple bond, the double and triple bonds together get the lowest locants, and a tie goes to the double bond. Conjugated dienes and cumulated systems are named by position numbers for each unsaturation. The presence of both C≡C and C=C in the same molecule requires careful priority assignment.
+ 
+ ## How It's Best Learned
+ Name progressively complex alkynes and conjugated dienes, ensuring the triple bond receives the lowest number. Identify cumulated (allenes) versus conjugated diene systems.
+ 
+ ## Common Misconceptions
+-- Misassigning priority when triple bonds and double bonds compete for the lowest number (triple bond takes precedence in older IUPAC rules, but careful numbering is always needed).
++- Misassigning priority when triple bonds and double bonds compete for the lowest number (the triple bond has no inherent precedence: give the lowest locant set to both bonds together, and break a tie in favor of the double bond).
+ - Confusing allenes (cumulated C=C=C) with conjugated dienes in nomenclature.
+ 
+ ## Questions
+@@ -43,7 +43,7 @@ Name progressively complex alkynes and conjugated dienes, ensuring the triple bo
+     - "pent-1-yne-4-ene — suffixes are listed alphabetically"
+     - "pent-2-en-4-yne — number from the other end to give the lowest individual locant"
+   answer: 1
+-  explanation: "Under current IUPAC recommendations for -en-yne compounds, when numbering from either end produces the same set of locant sums, the double bond receives the lower number. Here, numbering gives locants {1,4} either way, so the double bond wins the tiebreak: pent-1-en-4-yne is correct. The student's error — assuming triple bonds always get priority — reflects an older convention that has been superseded. Option C is wrong because IUPAC does not list suffixes alphabetically."
++  explanation: "Under current IUPAC recommendations for -en-yne compounds, when numbering from either end produces the same set of locant sums, the double bond receives the lower number. Here, numbering gives locants {1,4} either way, so the double bond wins the tiebreak: pent-1-en-4-yne is correct. The student's error — assuming triple bonds always get priority — is a common misconception; IUPAC rules have long given the double bond the tiebreak. Option C is wrong because IUPAC does not list suffixes alphabetically."
+ 
+ - question: "Which statement correctly distinguishes buta-1,3-diene from buta-1,2-diene?"
+   type: multiple-choice
+@@ -55,10 +55,10 @@ Name progressively complex alkynes and conjugated dienes, ensuring the triple bo
+   answer: 1
+   explanation: "Conjugated dienes (C=C–C=C) have four coplanar carbons with overlapping p-orbitals across all four, giving special stability (resonance delocalization) and unique reactivity like Diels-Alder reactions. Allenes (C=C=C, cumulated) have two double bonds sharing a central carbon with perpendicular π-systems — one set of p-orbitals is rotated 90° relative to the other. This makes allenes less stable than conjugated dienes and gives them a unique property: the molecule can be chiral even without a traditional stereocenter."
+ 
+-- question: "In naming a compound with both a double bond and a triple bond (-en-yne), the triple bond generally receives the lower locant."
++- question: "In naming a compound with both a double bond and a triple bond (-en-yne), the triple bond always receives the lower locant."
+   type: true-false
+   answer: false
+-  explanation: "This was true under older IUPAC rules but not under current recommendations. For -en-yne compounds, both unsaturations are given the lowest possible set of locants together. When there is a tie (both ends give the same set of numbers), the double bond receives the lower locant. For example, the correct name is pent-1-en-4-yne, not pent-4-en-1-yne, because the double bond wins the tiebreak. Always apply the lowest locant set rule first; only invoke the double-bond tiebreak when a genuine tie exists."
++  explanation: "IUPAC rules give the triple bond no inherent priority; the double-bond tiebreak has been part of the rules for decades, not a recent change. For -en-yne compounds, both unsaturations are given the lowest possible set of locants together. When there is a tie (both ends give the same set of numbers), the double bond receives the lower locant. For example, the correct name is pent-1-en-4-yne, not pent-4-en-1-yne, because the double bond wins the tiebreak. Always apply the lowest locant set rule first; only invoke the double-bond tiebreak when a genuine tie exists."
+ 
+ - question: "Allene (buta-1,2-diene or propadiene) can be chiral even though it lacks a traditional stereocenter bearing four different groups."
+   type: true-false
+diff --git a/domains/chemistry/organic-chemistry/sn2-reaction.md b/domains/chemistry/organic-chemistry/sn2-reaction.md
+index a28b0d449..7316f0b44 100644
+--- a/domains/chemistry/organic-chemistry/sn2-reaction.md
++++ b/domains/chemistry/organic-chemistry/sn2-reaction.md
+@@ -55,10 +55,10 @@ Draw the transition state explicitly (trigonal bipyramidal, partial bonds to bot
+   answer: 3
+   explanation: "SN2 reactivity is methyl > primary > secondary >> tertiary, because the nucleophile must approach the backside of the electrophilic carbon through a trigonal bipyramidal transition state. Methyl bromide (CH₃Br) has no alkyl substituents blocking the backside, making it the most accessible. Tert-butyl bromide has three methyl groups flanking the reactive carbon, creating severe steric crowding that essentially prevents backside attack — SN2 at tertiary centers is so slow as to be negligible."
+ 
+-- question: "In an SN2 reaction at a stereocenter, inversion of the spatial arrangement of substituents generally results in a change from R to S configuration (or vice versa)."
++- question: "In an SN2 reaction at a stereocenter, inversion of the spatial arrangement of substituents always results in a change from R to S configuration (or vice versa)."
+   type: true-false
+   answer: false
+-  explanation: "Backside attack always causes Walden inversion — the spatial arrangement of the three non-leaving substituents is flipped like an umbrella turning inside out. However, whether the R/S label changes depends on the CIP priority ranking of the incoming nucleophile relative to the other substituents. If the nucleophile has lower priority than the leaving group, the inversion of geometry coincides with an R→S or S→R change. But if the new substituent has higher priority than what it replaced, the spatial inversion can appear to leave the R/S designation unchanged, because the priority ranking that determines the label has also changed."
++  explanation: "Backside attack always causes Walden inversion — the spatial arrangement of the three non-leaving substituents is flipped like an umbrella turning inside out. However, whether the R/S label changes depends on the CIP priority ranking of the incoming nucleophile relative to the other substituents. If the nucleophile takes the same place in the CIP ranking that the leaving group held, the inversion of geometry coincides with an R→S or S→R change. But if the substitution reorders the ranking (the nucleophile ranks differently against the other three substituents than the leaving group did), the spatial inversion can leave the R/S designation unchanged, because the priority ranking that determines the label has also changed."
+ 
+ - question: "Why does SN2 rate depend on the concentration of both the nucleophile and the substrate, while SN1 rate depends only on the substrate concentration?"
+   type: short-answer
+diff --git a/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md b/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
+index f4940339a..7f42237ae 100644
+--- a/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
++++ b/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
+@@ -60,10 +60,10 @@ Hold a model (physical or on-screen) of H₂O, NH₃, BF₃ and CH₄, find each
+   answer: true
+   explanation: "Both molecules have 3 atoms and 3 vibrational modes. For C₂v, the character table shows that the irreducible representations of vibrational modes for both molecules are 2A₁ + B₂ (the same symmetry species). In C₂v, A₁ transforms like z, and B₂ transforms like y — both are translational symmetry species, so all three modes are IR active. This illustrates the predictive power of point groups: knowing the point group immediately tells you the spectroscopic activity without computing any integrals."
+ 
+-- question: "The point group of a molecule is determined primarily by the number and types of atoms it contains, so two molecules with the same molecular formula typically belong to the same point group."
++- question: "The point group of a molecule is determined primarily by the number and types of atoms it contains, so two molecules with the same molecular formula always belong to the same point group."
+   type: true-false
+   answer: false
+-  explanation: "Point group is determined by the complete set of symmetry operations the molecule possesses — its rotation axes, mirror planes, inversion center, and improper axes — which depend critically on molecular geometry, not just composition. BF₃ (trigonal planar) belongs to D₃h, while NF₃ (trigonal pyramidal) belongs to C₃v, even though both have 4 atoms. Similarly, H₂O₂ (C₂) and H₂O (C₂v) share a formula class but differ in symmetry. Molecular geometry, not atom count, determines the point group."
++  explanation: "Point group is determined by the complete set of symmetry operations the molecule possesses — its rotation axes, mirror planes, inversion center, and improper axes — which depend critically on molecular geometry, not just composition. BF₃ (trigonal planar) belongs to D₃h, while NF₃ (trigonal pyramidal) belongs to C₃v, even though both are AB₃ molecules with 4 atoms. Isomers with an identical formula make the point sharper: cis-1,2-dichloroethene (C₂H₂Cl₂) is C₂v, while trans-1,2-dichloroethene, with the same formula, is C₂h. Molecular geometry, not atom count, determines the point group."
+ 
+ - question: "Explain how group theory allows a chemist to determine whether a vibrational mode is IR active without computing the dipole transition integral."
+   type: short-answer
+diff --git a/domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md b/domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md
+index 8958b28e8..5092b6a3e 100644
+--- a/domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md
++++ b/domains/computer-science/artificial-intelligence/sequence-to-sequence-models.md
+@@ -58,7 +58,7 @@ Work a two-step decode by hand. The first token is A with probability 0.6 or B w
+ - question: "In a seq2seq model without attention, the decoder can only use information about the first few input tokens because LSTM hidden states decay over time."
+   type: true-false
+   answer: false
+-  explanation: "This conflates two issues. In a standard seq2seq model, the decoder uses the encoder's final hidden state — which ideally summarizes the entire input, not just the early tokens. The problem is not that early tokens are forgotten but that the final hidden state is a fixed-size vector that must encode everything, and very long sequences overload this fixed capacity. Attention solves a different problem: it lets the decoder actively query specific positions at each generation step, rather than relying solely on one summary vector."
++  explanation: "This conflates two issues. In a standard seq2seq model, the decoder uses the encoder's final hidden state — which ideally summarizes the entire input, not just the early tokens. The stem also gets the direction backward: if anything, the final hidden state leans toward the most recent tokens, and early tokens are the ones most likely to be diluted (which is why Sutskever et al. reversed the source sentence). The root problem is that the final hidden state is a fixed-size vector that must encode everything, and very long sequences overload this fixed capacity. Attention solves a different problem: it lets the decoder actively query specific positions at each generation step, rather than relying solely on one summary vector."
+ 
+ - question: "With attention, the decoder can place different amounts of focus on different input positions at each generation step, rather than being restricted to a single fixed context vector."
+   type: true-false
+diff --git a/domains/computer-science/data-structures-and-algorithms/greedy-activity-selection.md b/domains/computer-science/data-structures-and-algorithms/greedy-activity-selection.md
+index 9ce7141c9..73ab3bee7 100644
+--- a/domains/computer-science/data-structures-and-algorithms/greedy-activity-selection.md
++++ b/domains/computer-science/data-structures-and-algorithms/greedy-activity-selection.md
+@@ -50,10 +50,10 @@ Trace the greedy algorithm by hand on a small activity set. Prove optimality via
+   answer: 2
+   explanation: "The greedy-choice property says the earliest-finishing activity a₁ is always in some optimal solution. The proof is an exchange argument: if an optimal solution uses some other activity a' instead of a₁, you can swap a' for a₁ without creating new conflicts (since a₁ finishes no later than a'), producing a valid solution of the same size. This swap argument is what makes the greedy approach provably correct — not just heuristically sensible. Option B (earliest start) is a common trap; it is not provably optimal."
+ 
+-- question: "Sorting activities by shortest duration usually maximizes the number of non-overlapping activities selected."
++- question: "Sorting activities by shortest duration always maximizes the number of non-overlapping activities selected."
+   type: true-false
+   answer: false
+-  explanation: "This is a common misconception. A short activity positioned in the middle of the timeline can block two longer activities that together would have increased the total count. For example, given activities A(1–8), B(3–4), C(5–9), sorting by duration selects B(duration 1) first, then nothing else fits around it. Sorting by end time selects B(ends 4), then C(ends 9), giving 2 activities. Only end-time ordering is provably optimal."
++  explanation: "This is a common misconception. A short activity positioned in the middle of the timeline can block two longer activities that together would have increased the total count. For example, given activities A(1–5), B(4–7), C(6–10), sorting by duration selects B (duration 3) first, and then A and C both overlap it, giving 1 activity. Sorting by end time selects A (ends 5), then C (starts 6), giving 2 activities. Only end-time ordering is provably optimal."
+ 
+ - question: "The activity selection problem can be solved optimally in O(n log n) time, with the sort dominating and the selection pass requiring only O(n)."
+   type: true-false
+diff --git a/domains/computer-science/databases/isolation-level-repeatable-read.md b/domains/computer-science/databases/isolation-level-repeatable-read.md
+index 64cad7717..0b39c415a 100644
+--- a/domains/computer-science/databases/isolation-level-repeatable-read.md
++++ b/domains/computer-science/databases/isolation-level-repeatable-read.md
+@@ -61,7 +61,7 @@ Demonstrate that re-reading a row in a transaction returns the same values even
+ - question: "REPEATABLE READ is sufficient to prevent phantom reads in all SQL database systems."
+   type: true-false
+   answer: false
+-  explanation: "REPEATABLE READ prevents phantom reads in some implementations (notably MySQL/InnoDB, which uses gap locks to block inserts into ranges you've queried), but this is implementation-specific, not guaranteed by the SQL standard. The SQL standard defines REPEATABLE READ as allowing phantom reads — they are only prevented at the SERIALIZABLE level. PostgreSQL's REPEATABLE READ implementation uses snapshot isolation, which happens to prevent some but not all phantom scenarios. You should not rely on phantom protection from REPEATABLE READ if your application requires it; use SERIALIZABLE to guarantee that the set of matching rows is stable across re-queries."
++  explanation: "REPEATABLE READ prevents phantom reads in some implementations (notably MySQL/InnoDB, which uses gap locks to block inserts into ranges you've queried), but this is implementation-specific, not guaranteed by the SQL standard. The SQL standard defines REPEATABLE READ as allowing phantom reads — they are only prevented at the SERIALIZABLE level. PostgreSQL's REPEATABLE READ implementation uses snapshot isolation, so a re-run query never shows newly committed rows (its documentation lists phantoms as not possible at this level), but it still allows other anomalies such as write skew. You should not rely on phantom protection from REPEATABLE READ if your application requires it; use SERIALIZABLE to guarantee that the set of matching rows is stable across re-queries."
+ 
+ - question: "Explain the difference between a non-repeatable read and a phantom read, and why REPEATABLE READ prevents one but not the other."
+   type: short-answer
+diff --git a/domains/computer-science/databases/sql-common-table-expressions-with.md b/domains/computer-science/databases/sql-common-table-expressions-with.md
+index 7a1038f7b..38d2ea42b 100644
+--- a/domains/computer-science/databases/sql-common-table-expressions-with.md
++++ b/domains/computer-science/databases/sql-common-table-expressions-with.md
+@@ -25,7 +25,7 @@ CTEs, defined with the WITH clause, create named intermediate result sets that c
+ Refactor a complex nested subquery into a CTE, then add a second CTE to build a more sophisticated query.
+ 
+ ## Common Misconceptions
+-CTEs are not materialized by default—they are expanded at query time. Multiple references to the same CTE are re-executed unless the database optimizes them away.
++CTEs are not guaranteed to be materialized—many engines expand them at query time. Multiple references to the same CTE may be re-executed unless the database materializes or optimizes them away.
+ 
+ ## Questions
+ 
+@@ -38,7 +38,7 @@ CTEs are not materialized by default—they are expanded at query time. Multiple
+     - "Correct, but only in PostgreSQL databases where CTEs are optimized automatically"
+     - "Incorrect — CTEs always execute more times than subqueries due to parsing overhead"
+   answer: 1
+-  explanation: "CTEs are primarily a readability and maintainability tool, not a performance optimization. Most databases treat a CTE like an inline view — substituting its definition wherever it is referenced and optimizing the combined query. Referencing a CTE three times may cause the underlying query to execute three times. For true materialization (compute once, reuse result), you need an explicit MATERIALIZED hint (PostgreSQL 12+), a temporary table, or a materialized view. The common misconception — that CTEs automatically cache results — can lead to serious performance problems on expensive computations."
++  explanation: "CTEs are primarily a readability and maintainability tool, not a performance optimization. Most databases treat a CTE like an inline view — substituting its definition wherever it is referenced and optimizing the combined query. Referencing a CTE three times may cause the underlying query to execute three times. To guarantee materialization (compute once, reuse result), use an explicit MATERIALIZED hint (PostgreSQL 12+), a temporary table, or a materialized view. The common misconception — that CTEs automatically cache results — can lead to serious performance problems on expensive computations."
+ 
+ - question: "What is the primary advantage of using a CTE over an equivalent nested subquery?"
+   type: multiple-choice
+@@ -58,7 +58,7 @@ CTEs are not materialized by default—they are expanded at query time. Multiple
+ - question: "Using a CTE is always preferable to creating a temporary table when an intermediate result needs to be referenced multiple times in a query."
+   type: true-false
+   answer: false
+-  explanation: "For performance-critical work involving large intermediate results referenced multiple times, a temporary table is often better because it is explicitly materialized — computed once and stored. Since CTEs are typically re-executed on each reference, a CTE referenced three times over a large dataset may be three times more expensive than a temporary table. CTEs win on simplicity and readability for moderately complex queries; temporary tables win when materialization matters for performance or when intermediate results must be indexed."
++  explanation: "For performance-critical work involving large intermediate results referenced multiple times, a temporary table is often better because it is explicitly materialized — computed once and stored. Whether a CTE is computed once or re-executed on each reference depends on the engine (SQL Server, for example, re-evaluates it per reference, while PostgreSQL 12+ materializes a CTE referenced more than once), so a CTE referenced three times over a large dataset may be up to three times more expensive than a temporary table. CTEs win on simplicity and readability for moderately complex queries; temporary tables win when materialization matters for performance or when intermediate results must be indexed."
+ 
+ - question: "Explain the difference between a CTE and a subquery. In what scenario would you prefer a CTE even if their performance is identical?"
+   type: short-answer
+diff --git a/domains/computer-science/theory-of-computation/partition-subset-sum-problems.md b/domains/computer-science/theory-of-computation/partition-subset-sum-problems.md
+index 26d44fba6..41435ff11 100644
+--- a/domains/computer-science/theory-of-computation/partition-subset-sum-problems.md
++++ b/domains/computer-science/theory-of-computation/partition-subset-sum-problems.md
+@@ -24,7 +24,7 @@ status: validated
+ # Partition and Subset Sum Problems
+ 
+ ## Core Idea
+-Partition asks: can a set of integers be divided into two subsets with equal sum? Subset sum asks: given a set and target, does a subset sum to the target? Both are NP-complete but admit pseudo-polynomial algorithms via dynamic programming in O(n·S) time where S is the sum. This illustrates how NP-complete problems vary: partition has no PTAS (polynomial-time approximation scheme), but knapsack does. These problems show hardness is nuanced—NP-completeness is not the end of analysis.
++Partition asks: can a set of integers be divided into two subsets with equal sum? Subset sum asks: given a set and target, does a subset sum to the target? Both are NP-complete but admit pseudo-polynomial algorithms via dynamic programming in O(n·S) time where S is the sum. This illustrates how NP-complete problems vary: knapsack has an FPTAS (fully polynomial-time approximation scheme), but Partition posed as minimizing the difference between the halves has no constant-factor approximation unless P = NP. These problems show hardness is nuanced—NP-completeness is not the end of analysis.
+ 
+ ## How It's Best Learned
+ Fill the subset-sum table by hand for {3, 1, 4, 2} with target 5, tracking the reachable sums up to 5 after each item: {0, 3}, then {0, 1, 3, 4}, then {0, 1, 3, 4, 5}, then {0, 1, 2, 3, 4, 5}. The total is 10, so this also solves Partition: {1, 4} against {3, 2}. Then multiply every number by 1000. The table grows 1000-fold while each number gains about ten bits.
+@@ -63,10 +63,10 @@ Fill the subset-sum table by hand for {3, 1, 4, 2} with target 5, tracking the r
+   answer: true
+   explanation: "Partition asks: can we split a set into two subsets with equal total? If the full set has total T, we need each half to sum to T/2. This is exactly Subset Sum with target T/2. Because Partition reduces to Subset Sum, and Subset Sum reduces to Partition (Partition can encode any Subset Sum instance with padding), the two problems are equivalent in complexity. Both are NP-complete, both admit O(n·S) pseudo-polynomial DP, and both are weakly NP-complete."
+ 
+-- question: "Since Partition and the 0-1 Knapsack problem are both NP-complete, they have the same approximability — any approximation scheme that works for one should work for the other."
++- question: "Since Partition and the 0-1 Knapsack problem are both NP-complete, they have the same approximability — any approximation scheme that works for one must work for the other."
+   type: true-false
+   answer: false
+-  explanation: "NP-completeness is a coarse classification that says nothing about approximability. Knapsack (with values and a capacity) admits a fully polynomial-time approximation scheme (FPTAS): you can get within any (1−ε) factor of optimal in polynomial time. Partition has no polynomial-time approximation scheme (PTAS) unless P = NP — even getting close to the optimal split is hard. Two NP-complete problems with nearly identical descriptions can inhabit completely different parts of the approximation hierarchy. This is one of the deepest lessons from the study of these problems."
++  explanation: "NP-completeness is a coarse classification that says nothing about approximability. Knapsack (with values and a capacity) admits a fully polynomial-time approximation scheme (FPTAS): you can get within any (1−ε) factor of optimal in polynomial time. Partition's approximability depends on what you measure. Minimizing the larger half also has an FPTAS, but minimizing the difference between the halves admits no approximation within any constant factor unless P = NP, because a perfect split has difference zero and finding one is the NP-complete Partition problem itself. Two NP-complete problems with nearly identical descriptions can inhabit completely different parts of the approximation hierarchy. This is one of the deepest lessons from the study of these problems."
+ 
+ - question: "What does it mean for a problem to be 'weakly NP-complete' rather than 'strongly NP-complete,' and why does this distinction matter practically?"
+   type: short-answer
+@@ -82,4 +82,4 @@ From your study of NP-completeness, you know that NP-complete problems are the h
+ 
+ Why does this matter? Because it means the hardness of these problems depends on how large the numbers are, not just how many items you have. If your integers are bounded by some polynomial in *n* (say, each number fits in a few digits), the DP algorithm runs in genuinely polynomial time. It is only when the numbers are exponentially large relative to *n* that the problem becomes truly intractable. This is why Subset Sum and Partition are called **weakly NP-complete** — their hardness vanishes when numbers are small. Contrast this with **strongly NP-complete** problems like 3-SAT or graph coloring, which remain hard regardless of the magnitudes involved.
+ 
+-The approximation landscape adds another layer of nuance. The closely related Knapsack problem (which generalizes Subset Sum by adding values and a capacity constraint) admits a **fully polynomial-time approximation scheme** (FPTAS): for any desired accuracy ε, you can find a solution within a (1−ε) factor of optimal in time polynomial in both *n* and 1/ε. Partition, on the other hand, has no PTAS unless P = NP. This means two problems that look almost identical — both involve choosing subsets to hit numeric targets — have fundamentally different approximability. The lesson is that NP-completeness is a coarse classification. To understand what you can actually do with a hard problem, you must look deeper: at pseudo-polynomial algorithms, at weak versus strong NP-completeness, and at the approximation hierarchy. These distinctions are what separate theoretical impossibility from practical solvability.
++The approximation landscape adds another layer of nuance. The closely related Knapsack problem (which generalizes Subset Sum by adding values and a capacity constraint) admits a **fully polynomial-time approximation scheme** (FPTAS): for any desired accuracy ε, you can find a solution within a (1−ε) factor of optimal in time polynomial in both *n* and 1/ε. Partition, on the other hand, depends on the objective: minimizing the larger half also has an FPTAS, but minimizing the difference between the halves admits no constant-factor approximation unless P = NP, since a perfect split has difference zero. This means two problems that look almost identical — both involve choosing subsets to hit numeric targets — have fundamentally different approximability. The lesson is that NP-completeness is a coarse classification. To understand what you can actually do with a hard problem, you must look deeper: at pseudo-polynomial algorithms, at weak versus strong NP-completeness, and at the approximation hierarchy. These distinctions are what separate theoretical impossibility from practical solvability.
+diff --git a/domains/earth-and-space-sciences/astronomy/stellar-fusion-proton-proton-chain.md b/domains/earth-and-space-sciences/astronomy/stellar-fusion-proton-proton-chain.md
+index 7bd0a121e..e49f08940 100644
+--- a/domains/earth-and-space-sciences/astronomy/stellar-fusion-proton-proton-chain.md
++++ b/domains/earth-and-space-sciences/astronomy/stellar-fusion-proton-proton-chain.md
+@@ -38,7 +38,7 @@ The proton-proton (pp) chain is the dominant nuclear fusion mechanism in stars l
+ Draw the reaction diagram showing each step, calculate the energy released per helium nucleus produced (26.7 MeV), and trace the paths that neutrinos and positrons take in stellar interiors.
+ 
+ ## Common Misconceptions
+-The pp chain does not produce carbon or heavier elements directly—only helium-4. The CNO cycle, not the pp chain, dominates in more massive stars. Neutrinos are not produced in every pp chain reaction; they appear only in the first step.
++The pp chain does not produce carbon or heavier elements directly—only helium-4. The CNO cycle, not the pp chain, dominates in more massive stars. Neutrinos are not produced in every pp chain reaction; they appear only in the weak-interaction steps: the first step (p + p → deuterium), plus beryllium-7 electron capture in the pp II branch and boron-8 decay in the pp III branch.
+ 
+ ## Questions
+ 
+@@ -68,10 +68,10 @@ The pp chain does not produce carbon or heavier elements directly—only helium-
+   answer: true
+   explanation: "The Sun's core temperature is about 15 million Kelvin. Classically, protons at this temperature lack enough kinetic energy to overcome the Coulomb barrier (electrostatic repulsion) between two positively charged nuclei. Quantum tunneling allows protons to penetrate the Coulomb barrier with some probability even when their kinetic energy is below the classical threshold. Without this quantum effect, protons would need a temperature orders of magnitude higher than 15 million K to fuse, and the Sun as we know it could not exist."
+ 
+-- question: "Neutrinos are produced at nearly every step of the proton-proton chain, and they carry away a significant fraction of the total energy produced."
++- question: "Neutrinos are produced at every step of the proton-proton chain, and they carry away a significant fraction of the total energy produced."
+   type: true-false
+   answer: false
+-  explanation: "Neutrinos are produced only in the first step of the pp chain, where one proton undergoes inverse beta decay to become a neutron, releasing a positron and a neutrino. Subsequent steps (deuterium + proton → helium-3, then two helium-3 → helium-4) do not produce neutrinos. The neutrino from the first step carries away about 2% of the reaction energy and escapes the star almost immediately. This 2% is permanently lost as starlight energy, which is why solar neutrino detection gives direct insight into the core fusion rate."
++  explanation: "Neutrinos are produced only in the weak-interaction steps. In the main pp I branch, that is just the first step, where one proton undergoes inverse beta decay to become a neutron, releasing a positron and a neutrino; the side branches add a few more (electron capture on beryllium-7 in pp II, boron-8 decay in pp III). The helium-building steps (deuterium + proton → helium-3, then two helium-3 → helium-4) do not produce neutrinos. The neutrino from the first step carries away about 2% of the reaction energy and escapes the star almost immediately. This 2% is permanently lost as starlight energy, which is why solar neutrino detection gives direct insight into the core fusion rate."
+ 
+ - question: "Explain why the rate-limiting step of the proton-proton chain is the first step (p + p → deuterium), and what this implies about the Sun's energy output over its lifetime."
+   type: short-answer
+diff --git a/domains/economics/microeconomics/monopoly-market-power-barriers.md b/domains/economics/microeconomics/monopoly-market-power-barriers.md
+index 87ac1f23d..855d7c1dc 100644
+--- a/domains/economics/microeconomics/monopoly-market-power-barriers.md
++++ b/domains/economics/microeconomics/monopoly-market-power-barriers.md
+@@ -61,7 +61,7 @@ Analyze industries with one dominant firm: utilities (natural monopoly), pharmac
+ - question: "Monopolists always earn positive economic profit in the long run because they face no competition."
+   type: true-false
+   answer: false
+-  explanation: "Monopoly status prevents *competitor* entry but does not guarantee profit. A monopolist faces the market demand curve, and if demand is weak (inelastic at low quantities, or consumers simply don't value the product enough), the profit-maximizing price and quantity may still yield negative economic profit. A monopolist with high fixed costs and low demand can run losses indefinitely — it just can't be displaced by a competitor who notices those losses. Entry barriers protect market position, not profitability."
++  explanation: "Monopoly status prevents *competitor* entry but does not guarantee profit. A monopolist faces the market demand curve, and if demand is weak (consumers simply don't value the product enough to cover its costs), the profit-maximizing price and quantity may yield zero or negative economic profit. A monopolist whose demand curve just touches its average-cost curve earns zero economic profit and stays; one that cannot cover its costs at any price will exit in the long run rather than run losses indefinitely. Entry barriers protect market position, not profitability."
+ 
+ - question: "Why does identifying the source of a monopoly's entry barriers matter for policy decisions, rather than simply declaring all monopolies harmful and breaking them up?"
+   type: short-answer
+diff --git a/domains/engineering/circuits-and-electronics/passive-filter-design.md b/domains/engineering/circuits-and-electronics/passive-filter-design.md
+index 22dcc5980..e032c7759 100644
+--- a/domains/engineering/circuits-and-electronics/passive-filter-design.md
++++ b/domains/engineering/circuits-and-electronics/passive-filter-design.md
+@@ -38,7 +38,7 @@ Design filters by specifying the cutoff frequency first, then choosing component
+ ## Common Misconceptions
+ - Treating the cutoff frequency as an absolute boundary — real filters have gradual roll-offs into the stopband.
+ - Ignoring loading effects: attaching a load resistance modifies the frequency response unless the load impedance is much larger than the filter's output impedance.
+-- Assuming passive filters can provide signal gain — passive components can only attenuate; active filters using op-amps are required for gain.
++- Assuming passive filters can provide power gain — passive components cannot add energy (a resonant RLC circuit can step up voltage, by about Q at resonance, but never power); active filters using op-amps are required for power gain.
+ 
+ ## Questions
+ 
+@@ -68,10 +68,10 @@ Design filters by specifying the cutoff frequency first, then choosing component
+   answer: false
+   explanation: "This describes the common misconception of a 'brick-wall' filter. Real passive filters have a gradual transition, not an abrupt cutoff. At the cutoff frequency ωc = 1/RC, the gain is 1/√2 ≈ 0.707 (-3 dB) — not zero. Below the cutoff, the signal is progressively less attenuated as frequency decreases; above the cutoff, it is progressively more attenuated. The roll-off rate for a first-order RC filter is -20 dB/decade — for every factor-of-10 increase in frequency beyond the cutoff, the gain drops by a factor of 10. Only an ideal (mathematical) filter has an instantaneous transition; real filters have a gradual passband-to-stopband transition whose steepness depends on filter order."
+ 
+-- question: "A passive filter using primarily resistors, capacitors, and inductors can provide signal gain greater than unity at the resonant frequency of an RLC circuit."
++- question: "A passive filter using only resistors, capacitors, and inductors can deliver more power to its load at the resonant frequency of an RLC circuit than it draws from the source."
+   type: true-false
+   answer: false
+-  explanation: "Passive components can only attenuate — they cannot amplify. The maximum gain a passive filter can achieve is unity (0 dB), which occurs in the passband when the signal passes through essentially unchanged. Although a series RLC circuit can exhibit a resonant peak in the frequency response that *approaches* unity for a lightly damped circuit, it cannot exceed it. The apparent 'peaking' in high-Q RLC filters means the response near resonance is less attenuated than at other frequencies — but still ≤ 1. To achieve gain > 1, active elements (op-amps, transistors) are required. This is a fundamental distinction between passive and active filters."
++  explanation: "Passive components cannot add energy, so a passive filter can never have power gain greater than unity. It can, however, have voltage gain above unity: in a series RLC circuit at resonance, the voltage across the capacitor (or the inductor) is about Q times the input voltage, which is the resonant peak seen in lightly damped second-order low-pass filters. That voltage step-up comes from energy stored and exchanged between L and C, not from added power — the load still receives no more power than the source supplies. To achieve power gain, active elements (op-amps, transistors) are required. This is a fundamental distinction between passive and active filters."
+ 
+ - question: "Why does a capacitor block low-frequency (DC) signals but pass high-frequency signals, and how does this property produce a low-pass filter when the output is taken across the capacitor?"
+   type: short-answer
+diff --git a/domains/engineering/control-systems/routh-hurwitz-criterion.md b/domains/engineering/control-systems/routh-hurwitz-criterion.md
+index ebb7108d4..f01ca4337 100644
+--- a/domains/engineering/control-systems/routh-hurwitz-criterion.md
++++ b/domains/engineering/control-systems/routh-hurwitz-criterion.md
+@@ -52,7 +52,7 @@ Build Routh arrays by hand for polynomials of degree 2 through 5, deliberately g
+     - "No — a third-order system with all positive coefficients always has at least one right-half-plane root"
+     - "Yes for this specific polynomial, but not in general — degree-3 systems are a special exception where positive coefficients are sufficient"
+   answer: 1
+-  explanation: "All positive coefficients is a necessary condition for stability (any negative or zero coefficient immediately implies an unstable root), but it is not sufficient for polynomials of degree 3 or higher. A degree-4 polynomial like s⁴ + s³ + 2s² + s + 1 has all positive coefficients yet is unstable. The Routh array must be completed and the first column checked for sign changes. For this specific polynomial (s³ + 6s² + 11s + 6 = (s+1)(s+2)(s+3)), it happens to be stable, but the student cannot know that from coefficients alone without building the array."
++  explanation: "All positive coefficients is a necessary condition for stability (any negative or zero coefficient immediately implies an unstable root), but it is not sufficient for polynomials of degree 3 or higher. A cubic like s³ + s² + s + 6 = (s + 2)(s² − s + 3) has all positive coefficients yet has two right-half-plane roots. The Routh array must be completed and the first column checked for sign changes. For this specific polynomial (s³ + 6s² + 11s + 6 = (s+1)(s+2)(s+3)), it happens to be stable, but the student cannot know that from coefficients alone without building the array."
+ 
+ - question: "While constructing a Routh array, you find that the first-column entry in row 3 is zero, but the row contains other nonzero entries. What is the correct next step?"
+   type: multiple-choice
+@@ -64,10 +64,10 @@ Build Routh arrays by hand for polynomials of degree 2 through 5, deliberately g
+   answer: 1
+   explanation: "A zero in the first column (with other nonzero entries in the same row) requires the ε substitution. You cannot directly divide by zero in the next row calculation, so replace the first-column zero with ε > 0, complete the array, then examine the sign of the resulting expressions as ε → 0⁺. If sign changes occur in the limit, there are right-half-plane roots. The auxiliary polynomial method (option C) is used when an ENTIRE row is zero, which indicates a different special case — symmetric root distribution. Options A and D are wrong: a first-column zero is ambiguous without completing the array."
+ 
+-- question: "A polynomial with most positive coefficients is very likely to be a stable characteristic polynomial — meaning most its roots have negative real parts."
++- question: "A polynomial with all positive coefficients is guaranteed to be a stable characteristic polynomial — meaning all its roots have negative real parts."
+   type: true-false
+   answer: false
+-  explanation: "This is the most common misconception when first learning Routh-Hurwitz. Positive coefficients are necessary for stability (a negative or missing coefficient immediately implies instability) but are not sufficient for degree 3 or higher. The classic counterexample is s⁴ + s³ + 2s² + s + 1, which has all positive coefficients but contains right-half-plane roots (verifiable by the Routh array). The Routh-Hurwitz criterion exists precisely because the coefficient sign test is insufficient — you need the full array to determine whether the more subtle stability conditions are satisfied."
++  explanation: "This is the most common misconception when first learning Routh-Hurwitz. Positive coefficients are necessary for stability (a negative or missing coefficient immediately implies instability) but are not sufficient for degree 3 or higher. A simple counterexample is s³ + s² + s + 6 = (s + 2)(s² − s + 3), which has all positive coefficients but two right-half-plane roots: its Routh first column is 1, 1, −5, 6, with two sign changes. The Routh-Hurwitz criterion exists precisely because the coefficient sign test is insufficient — you need the full array to determine whether the more subtle stability conditions are satisfied."
+ 
+ - question: "An all-zero row appearing in the Routh array during a gain-sweep problem typically means the system has become marginally stable at that gain value — meaning the closed-loop poles are on the imaginary axis."
+   type: true-false
+diff --git a/domains/engineering/control-systems/second-order-system-damping-ratio.md b/domains/engineering/control-systems/second-order-system-damping-ratio.md
+index 25c6801a8..6652b2f42 100644
+--- a/domains/engineering/control-systems/second-order-system-damping-ratio.md
++++ b/domains/engineering/control-systems/second-order-system-damping-ratio.md
+@@ -53,10 +53,10 @@ Second-order systems are characterized by natural frequency ωₙ and damping ra
+   answer: true
+   explanation: "Critical damping (ζ = 1) is the boundary condition that achieves the fastest possible settling without any overshoot. For ζ > 1, the two poles are real and widely separated; the slower pole pulls the response out, making settling take longer. This is counterintuitive because people often assume 'more damping = faster settling,' but beyond the critical point, damping slows the response. The critically damped case is the unique optimal: any less damping introduces overshoot, any more damping slows the response."
+ 
+-- question: "Increasing the damping ratio ζ generally reduces (improves) settling time for a second-order system."
++- question: "Increasing the damping ratio ζ always reduces (improves) settling time for a second-order system."
+   type: true-false
+   answer: false
+-  explanation: "This is the most common misconception about damping. Settling time T_s ≈ 4/(ζωₙ), which decreases as ζ increases — but only up to ζ = 1. For ζ > 1, the formula changes because the system is overdamped and no longer oscillates; the dominant real pole slows the response. Increasing ζ from 0.5 to 1 improves settling, but increasing it from 1 to 2 makes settling slower. Maximum settling speed (for a given ωₙ) occurs at ζ = 1, not at the highest possible ζ."
++  explanation: "This is the most common misconception about damping. The approximation T_s ≈ 4/(ζωₙ) suggests settling always speeds up as ζ increases, but it only describes the decay envelope of an underdamped response. The actual 2% settling time is shortest near ζ ≈ 0.78, where the overshoot just equals 2%, so the response enters the band once and stays. Above that, the response creeps toward its final value more slowly; for ζ > 1 the system is overdamped and the dominant slow real pole drags the response out. Increasing ζ from 0.5 to about 0.8 improves settling, but increasing it from 1 to 2 makes settling slower. Maximum settling speed (for a given ωₙ) occurs near ζ ≈ 0.78, not at the highest possible ζ; ζ = 1 is only the fastest response without any overshoot."
+ 
+ - question: "Explain the 'clean separation' design principle: why does percent overshoot depend only on ζ, while settling time depends on both ζ and ωₙ?"
+   type: short-answer
+diff --git a/domains/engineering/control-systems/state-transition-matrix-solution-computation.md b/domains/engineering/control-systems/state-transition-matrix-solution-computation.md
+index ac4e15ee2..aa77ff01b 100644
+--- a/domains/engineering/control-systems/state-transition-matrix-solution-computation.md
++++ b/domains/engineering/control-systems/state-transition-matrix-solution-computation.md
+@@ -52,10 +52,10 @@ The state transition matrix Φ(t) = eAt solves the homogeneous state equation 
+   answer: true
+   explanation: "Each eigenvalue λᵢ of A contributes a mode eλᵢt to Φ(t). Real negative eigenvalues → exponential decay. Real positive eigenvalues → exponential growth (unstable). Complex pairs σ ± jω → oscillation at frequency ω with growth/decay rate σ. Purely imaginary pairs → undamped oscillation. So reading the eigenvalues directly tells you the qualitative behavior of all modes without computing the full matrix exponential. This is why stability analysis focuses on eigenvalue locations in the complex plane."
+ 
+-- question: "A linear system whose state transition matrix Φ(t) does not decay to zero is typically unstable and will produce unbounded output for any input."
++- question: "A linear system whose state transition matrix Φ(t) does not decay to zero is always unstable and will produce unbounded output for any input."
+   type: true-false
+   answer: false
+-  explanation: "A system with purely imaginary eigenvalues (e.g., λ = ±jω) has a transition matrix that oscillates at constant amplitude — Φ(t) does not decay to zero, but the system is marginally stable, not unstable. For bounded inputs, outputs remain bounded (BIBO stable in some formulations). Only when eigenvalues have strictly positive real parts does Φ(t) grow without bound and produce unbounded outputs. The distinction between asymptotic stability (all eigenvalues strictly in left half-plane), marginal stability (eigenvalues on imaginary axis), and instability (any eigenvalue in right half-plane) is critical for control design."
++  explanation: "A system with purely imaginary eigenvalues (e.g., λ = ±jω) has a transition matrix that oscillates at constant amplitude — Φ(t) does not decay to zero, but the system is marginally stable, not unstable: its zero-input response stays bounded. It is not BIBO stable, though: a bounded input at the resonant frequency ω can drive the output without bound. Other inputs, such as zero input, still give bounded outputs, so 'unbounded output for any input' is also wrong. Φ(t) itself grows without bound only when some eigenvalue has a positive real part, or an imaginary-axis eigenvalue is repeated with a Jordan block. The distinction between asymptotic stability (all eigenvalues strictly in left half-plane), marginal stability (imaginary-axis eigenvalues without Jordan blocks, none in the right half-plane), and instability (any eigenvalue in right half-plane) is critical for control design."
+ 
+ - question: "Why does computing eAt by diagonalization require A to have distinct eigenvalues, and what method must be used when eigenvalues repeat?"
+   type: short-answer
+diff --git a/domains/engineering/statics-and-dynamics/collision-energy-analysis.md b/domains/engineering/statics-and-dynamics/collision-energy-analysis.md
+index e03f0a700..46b3d9557 100644
+--- a/domains/engineering/statics-and-dynamics/collision-energy-analysis.md
++++ b/domains/engineering/statics-and-dynamics/collision-energy-analysis.md
+@@ -53,10 +53,10 @@ Collisions are classified by the coefficient of restitution e, which relates rel
+   answer: true
+   explanation: "Momentum conservation applies to ALL collisions because the internal forces between colliding objects are equal and opposite (Newton's third law), contributing zero net impulse to the system. External forces (gravity, friction) also act during a collision, but the collision duration is so brief that their impulse is negligible. Momentum conservation is exact and universal for collisions. Kinetic energy conservation, by contrast, only holds for perfectly elastic collisions (e = 1) — it is the special case, not the rule."
+ 
+-- question: "In a perfectly inelastic collision, most kinetic energy is lost."
++- question: "In a perfectly inelastic collision, all kinetic energy is lost."
+   type: true-false
+   answer: false
+-  explanation: "A perfectly inelastic collision (e = 0) means the objects move together after impact — maximum deformation and maximum kinetic energy loss for given initial conditions. However, unless one object was already stationary in the center of mass frame, the combined mass is still moving, and some kinetic energy remains. Total energy is conserved (thermodynamics), but it's redistributed: the kinetic energy that disappears becomes heat, sound, and deformation energy. Only in the special case where both objects have equal mass and one is initially stationary does all kinetic energy convert to other forms."
++  explanation: "A perfectly inelastic collision (e = 0) means the objects move together after impact — maximum deformation and maximum kinetic energy loss for given initial conditions. However, unless the total momentum is zero (the center of mass at rest), the combined mass is still moving, and some kinetic energy remains. Total energy is conserved (thermodynamics), but it's redistributed: the kinetic energy that disappears becomes heat, sound, and deformation energy. Only in the special case of zero total momentum — for example, equal masses approaching each other at equal speeds — does all kinetic energy convert to other forms. With equal masses and one initially stationary, exactly half is lost."
+ 
+ - question: "Why is the coefficient of restitution needed in addition to momentum conservation to solve a two-body collision problem?"
+   type: short-answer
+diff --git a/domains/engineering/thermodynamics-engineering/brayton-cycle-gas-turbine.md b/domains/engineering/thermodynamics-engineering/brayton-cycle-gas-turbine.md
+index bf75789b9..3f03e4059 100644
+--- a/domains/engineering/thermodynamics-engineering/brayton-cycle-gas-turbine.md
++++ b/domains/engineering/thermodynamics-engineering/brayton-cycle-gas-turbine.md
+@@ -65,10 +65,10 @@ Use ideal gas property relations (T₂/T₁ = (P₂/P₁)^((γ-1)/γ)) for isent
+   answer: true
+   explanation: "The ideal Brayton efficiency is η = 1 − (P₁/P₂)^((γ−1)/γ) = 1 − 1/r_p^((γ−1)/γ). Since the exponent (γ−1)/γ is positive (≈ 0.286 for air with γ ≈ 1.4), r_p^((γ−1)/γ) increases monotonically with pressure ratio, so the subtracted term decreases and η increases. Real engines have a practical optimum because compressor irreversibilities grow at high pressure ratios and turbine inlet temperature is materials-limited — but these are departures from the ideal, not contradictions of it."
+ 
+-- question: "In a real Brayton cycle, turbine irreversibilities are more damaging to net work output than compressor irreversibilities of the same fractional magnitude, because the turbine produces most of the useful work."
++- question: "In a real Brayton cycle, compressor irreversibilities are more damaging to net work output than turbine irreversibilities of the same fractional magnitude, because the back work ratio is so large."
+   type: true-false
+   answer: false
+-  explanation: "Compressor irreversibilities are typically more damaging in practice, precisely because of the large back work ratio. A 10% increase in compressor work (due to irreversibility) on a baseline of 400 kJ/kg cuts net work by 40 kJ/kg. Additionally, compressor fouling from airborne particles is a common real-world degradation mechanism. The claim that turbine irreversibilities are worse confuses gross output with net output — the compressor's large fraction of turbine work means the multiplied effect of compressor inefficiency is severe, and it is often the tighter design constraint."
++  explanation: "Turbine irreversibilities do more damage, because turbine work is the larger quantity. Take 900 kJ/kg of turbine work and 405 kJ/kg of compressor work (a back work ratio of 45%). A turbine that delivers 10% less work cuts net work by 90 kJ/kg; a compressor that needs 10% more work cuts it by only about 40 kJ/kg. The compressor would be worse only if the back work ratio approached 1. The large back work ratio still matters: it makes net output far more sensitive to compressor efficiency than in a Rankine cycle, and compressor fouling from airborne particles is a common real-world degradation mechanism. But for the same fractional loss, the larger turbine work means turbine losses cost more net work."
+ 
+ - question: "Explain why the back work ratio in the Brayton cycle is so much larger than in the Rankine cycle, and what consequence this has for how sensitive gas turbine net output is to compressor isentropic efficiency."
+   type: short-answer

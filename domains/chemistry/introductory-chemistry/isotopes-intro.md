@@ -27,7 +27,7 @@ Build model atoms (using beads or drawings) of two isotopes of the same element,
 
 ## Common Misconceptions
 - Isotopes are not different elements — they have the same atomic number and nearly identical chemical behavior.
-- "Isotope" does not mean "radioactive" — most isotopes are perfectly stable (like carbon-12 and carbon-13). Only certain isotopes are radioactive.
+- "Isotope" does not mean "radioactive" — many isotopes are perfectly stable (like carbon-12 and carbon-13), and stable isotopes make up most of the matter around us. Radioactivity belongs to specific unstable isotopes.
 - The mass number is not the same as the atomic number — mass number = protons + neutrons, while atomic number = protons only.
 - The atomic mass shown on the periodic table is not a whole number because it is a weighted average of all naturally occurring isotopes of that element.
 
@@ -40,10 +40,10 @@ Build model atoms (using beads or drawings) of two isotopes of the same element,
   answer: 2
   explanation: "Isotopes of the same element have the same number of protons (that is what makes them the same element) and the same number of electrons in a neutral atom. They differ only in the number of neutrons, which changes the mass but not the chemical identity."
 
-- question: "Most isotopes of an element are radioactive."
+- question: "All isotopes of an element are radioactive."
   type: true-false
   answer: false
-  explanation: "Most isotopes are stable and not radioactive at all. For example, carbon-12 and carbon-13 are both stable isotopes of carbon. Only certain isotopes (like carbon-14) are radioactive, meaning their nuclei are unstable and break down over time."
+  explanation: "Many isotopes are stable and not radioactive at all. For example, carbon-12 and carbon-13 are both stable isotopes of carbon. Other isotopes (like carbon-14) are radioactive, meaning their nuclei are unstable and break down over time. Some elements, such as technetium and uranium, have no stable isotope at all, but most elements found in nature do."
 
 - question: "An atom has 6 protons and 8 neutrons. What is its mass number?"
   type: short-answer
@@ -58,6 +58,6 @@ Take carbon as an example. Every carbon atom has exactly 6 protons — that is w
 
 The number after the element name is called the **mass number**. It equals the total count of protons plus neutrons in the nucleus. The mass number is different from the atomic number, which counts only protons. So carbon always has an atomic number of 6, but its mass number can be 12, 13, or 14 depending on the isotope.
 
-A common misunderstanding is that "isotope" means "radioactive." In reality, most isotopes are completely stable. Carbon-12 and carbon-13 are stable isotopes that make up almost all the carbon on Earth. Carbon-14, on the other hand, is **radioactive** — its nucleus is unstable and slowly breaks apart over time. Scientists use the steady decay of carbon-14 to date ancient artifacts and fossils, a technique called radiocarbon dating. But the radioactivity is a property of specific unstable isotopes, not of isotopes in general.
+A common misunderstanding is that "isotope" means "radioactive." In reality, many isotopes are completely stable, and stable isotopes make up most of the matter around us. Carbon-12 and carbon-13 are stable isotopes that make up almost all the carbon on Earth. Carbon-14, on the other hand, is **radioactive** — its nucleus is unstable and slowly breaks apart over time. Scientists use the steady decay of carbon-14 to date ancient artifacts and fossils, a technique called radiocarbon dating. But the radioactivity is a property of specific unstable isotopes, not of isotopes in general.
 
 If you look at the periodic table, you will notice that the atomic mass listed for each element is usually not a whole number. For example, carbon's atomic mass is about 12.01, not exactly 12. That is because the listed mass is a **weighted average** of all the naturally occurring isotopes of that element, accounting for how common each isotope is. Carbon-12 is by far the most abundant, so the average is very close to 12, but the small contributions of carbon-13 push it slightly above 12. This averaging explains why atomic masses on the periodic table often have decimal values.

@@ -61,7 +61,7 @@ Analyze industries with one dominant firm: utilities (natural monopoly), pharmac
 - question: "Monopolists always earn positive economic profit in the long run because they face no competition."
   type: true-false
   answer: false
-  explanation: "Monopoly status prevents *competitor* entry but does not guarantee profit. A monopolist faces the market demand curve, and if demand is weak (inelastic at low quantities, or consumers simply don't value the product enough), the profit-maximizing price and quantity may still yield negative economic profit. A monopolist with high fixed costs and low demand can run losses indefinitely — it just can't be displaced by a competitor who notices those losses. Entry barriers protect market position, not profitability."
+  explanation: "Monopoly status prevents *competitor* entry but does not guarantee profit. A monopolist faces the market demand curve, and if demand is weak (consumers simply don't value the product enough to cover its costs), the profit-maximizing price and quantity may yield zero or negative economic profit. A monopolist whose demand curve just touches its average-cost curve earns zero economic profit and stays; one that cannot cover its costs at any price will exit in the long run rather than run losses indefinitely. Entry barriers protect market position, not profitability."
 
 - question: "Why does identifying the source of a monopoly's entry barriers matter for policy decisions, rather than simply declaring all monopolies harmful and breaking them up?"
   type: short-answer

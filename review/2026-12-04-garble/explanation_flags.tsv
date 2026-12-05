@@ -1,0 +1,63 @@
+G0117/G0120	pattern-and-rhythm-distinction-integration vs rhythm-through-repetition-and-variation	two topics disagree whether pure repetition is rhythm
+G0273	genetic-heterogeneity-locus.md:23,30	allelic heterogeneity defined as same gene/different phenotypes; standard usage is different alleles/same phenotype
+G0297	trp attenuation	explanation "there is no default" debatable; 3-4 terminator forms without translation
+G0327	baby animals (early childhood)	"most baby animals need their parents" shaky across species
+G0484	isotopes	explanation says most isotopes are stable; most known nuclides are radioactive
+G0503	en-yne locants	explanation says double-bond tiebreak is new; 1979 rules had it
+G0516	SN2 R/S	explanation's priority logic muddled; rank position decides
+G0545	point groups	examples do not share a molecular formula
+G0616	seq2seq	explanation says early tokens not forgotten without attention; debatable
+G0738	greedy activity selection	counterexample wrong; [1,5],[4,7],[6,10] works
+G0772	PostgreSQL REPEATABLE READ	explanation says some phantoms possible; PG docs say none
+G0789	CTEs	"typically re-executed on each reference"; PG 12+ materializes multiply-referenced CTEs
+G0904	solar neutrinos (pp chain)	explanation says neutrinos come only from first pp step; ignores pep, ppII, ppIII
+G0981	magnetic-field-reduction-pole.md:57	question-form stem filed as true-false; rewritten to a statement, check explanation still fits
+G1237	passive-filter-design.md:71	explanation says passive RLC never gives gain >1; series RLC at resonance gives voltage gain Q>1 (only power gain is capped); key may be wrong
+G1396	collision-energy-analysis.md:56	explanation says all KE lost for equal masses one stationary (perfectly inelastic); exactly half is lost; all only when total momentum is zero
+G1431	brayton-cycle-gas-turbine.md:68	explanation turbine-vs-compressor loss arithmetic doubtful (back work ratio ~0.5); key needs expert check
+G0883	Partition approximability	explanation says Partition has no PTAS; min-larger-part Partition has an FPTAS (weakly NP-hard)
+G1276	Routh-Hurwitz counterexample	s^4+s^3+2s^2+s+1 = (s^2+1)(s^2+s+1): roots on imaginary axis, not RHP
+G1277	second-order settling time	explanation says fastest settling at zeta=1; 2% settling time is shortest near zeta~0.78; contradicts G1273
+G1285	marginal stability	explanation says marginally stable system is BIBO bounded; resonant input gives unbounded output
+G1205	monopoly losses	explanation says loss-making monopolist can run losses indefinitely; would exit in long run
+G1517/G1520/G1522/G1557	complexity conjectures	key false rests on open conjectures (PH collapse, NP in BPP, NP cap coNP = P, P = PSPACE); rewrite as "It has been proven that..." or key on known results
+G1571	DLO dcl vs acl	explanation calls DLO clearest example of dcl != acl; in DLO they are equal
+G1823	ischemia-reperfusion	explanation (and misconceptions line 37) says brief ischemia+reperfusion can do more total damage than longer ischemia; doubtful
+G1965	intensionality-possible-worlds	explanation conflates a posteriori with contingent; says Kripke argued some identities are contingent (he argued the opposite: name identities are necessary a posteriori)
+G2248	comparing-and-ordering-numbers-to-20.md:68	original stem true (fewer digits = smaller holds for whole numbers); question needs a new premise
+G2219	anaphora-and-epistrophe.md:60 (+ misconceptions line 30)	explanation contradicts itself on varying the repeated element; misconceptions bullet garbled
+G1493	injective abelian groups	explanation lists Z[1/p] as divisible; it is not (probably meant Pruefer group)
+G1511	effective topos	explanation calls it a Grothendieck topos; it is elementary only
+G1567	second-order Craig interpolation	explanation says SOL fails interpolation; full SOL has it trivially (checker fairly sure, not certain)
+G1582	uncountable categoricity	explanation says such a theory can have no countable models; downward LS rules that out for countable T
+G1593	saturated models	explanation says saturated needs kappa >= 2^|T|; ACF0 has a countable saturated model
+G2109	logical-consistency-argument.md	explanation says true premises need not be consistent; formally wrong (topic uses a broad rhetorical sense)
+G1960	event semantics (Davidson)	false key disputable in both wordings (statives and event arguments)
+G1962	feature-geometry-phonology.md	classic feature geometry did propose a universal tree; false key doubtful; topic framing
+G2576	proving-by-cases	original stem true (0 is even); explanation contradicts itself mid-text ("wait - actually they do cover all")
+G2583	universal-quantifier-introduction	original "strong evidence but not a complete proof" arguably true; key may be wrong
+G2920	note-durations-and-rests.md (lines 37, 43-51, T/F explanation)	whole note confused with whole rest: says a whole note lasts a full measure (3 beats in 3/4); MC question keyed "three beats" is WRONG (whole note = 4 quarter beats)
+G2688	Cramer-Rao / MLE	original stem may be true (efficient unbiased estimator is the MLE in regular cases); key looks wrong
+G2729	connectedness in R	original stem true (relatively closed vs open splitting equivalent); needs new stem and explanation
+G3018	arguments-premises-and-conclusions.md:44	key already changed to TRUE to fit softened stem; "generally at the end" conflicts with topic misconception and G3017
+G2964	justification-structures-and-hierarchies.md:59	explanation says isolation objection targets foundationalism; it targets coherentism (sibling topics agree)
+G2950	closure-principles-formalized.md:56	explanation concedes original logic valid; says contextualism breaks closure (it usually keeps it)
+G3163	sufficientarianism.md:55	original (no justice objections above threshold) is Frankfurt negative thesis and matches topic Core Idea; false key doubtful
+G3210	energy-stored-capacitors.md:61	original key debatable: any of the three formulas works if variables tracked; explanation is about convenience
+G2626	bounded prime gaps	explanation says Zhang (2013) proved gap <= 246; Zhang proved 70 million; 246 is Polymath8b (2014) after Maynard
+G2625	Dirichlet L(1,chi) != 0	explanation says it requires complex analysis; Dirichlet and Apostol proofs use real analysis
+G2525	graph isomorphism (path graph)	explanation example muddled ("both have different sizes")
+G2570	continuity vs differentiability	explanation last sentence does not follow
+G2604	Green theorem	explanation frames boundary as consequence of interior; loose
+G3148	Hobbes true liberties	explanation and Explainer say Hobbes allows one exception; Leviathan ch. 21 lists several true liberties
+G3155	Rawls hypothetical contract critique	explanation credits Nozick; the hypothetical-contract critique is Dworkin
+G3187	pendulum small-angle error	explanation says ~4.5% at 45 degrees; it is ~4.0%
+G3199	ladder networks	explanation calls ladder networks irreducible; they reduce by series-parallel steps
+G3262	pair-annihilation-creation-threshold.md:58	PET locates site by arrival-time difference, not energy asymmetry; most positrons annihilate near rest
+G3052	nominalism / philosophy of math	explanation says no nominalist strategy declares mathematics false; Field fictionalism denies literal truth (loose)
+G2958	safety vs sensitivity	explanation example of conditions coming apart on necessary truths is imprecise
+G3060	dispositions	explanation says every disposition needs a partner; ignores spontaneous dispositions (radioactive decay)
+G3273	Stern-Gerlach	explanation has two contradictory "only" sentences about when beams split equally
+G3581	psychology (GB25)	explanation weak: calls the false claim logic "broadly correct"
+G3699	international refugee law	explanation calls refugee law "international humanitarian law" (loose labels)
+G3581	twins raised apart (behavioral genetics)	explanation calls developmental noise "non-environmental"; behavioral genetics counts it as nonshared environment

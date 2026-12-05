@@ -25,7 +25,7 @@ CTEs, defined with the WITH clause, create named intermediate result sets that c
 Refactor a complex nested subquery into a CTE, then add a second CTE to build a more sophisticated query.
 
 ## Common Misconceptions
-CTEs are not materialized by default—they are expanded at query time. Multiple references to the same CTE are re-executed unless the database optimizes them away.
+CTEs are not guaranteed to be materialized—many engines expand them at query time. Multiple references to the same CTE may be re-executed unless the database materializes or optimizes them away.
 
 ## Questions
 
@@ -34,11 +34,11 @@ CTEs are not materialized by default—they are expanded at query time. Multiple
   type: multiple-choice
   options:
     - "Correct — CTEs are always materialized and their results cached for reuse within the query"
-    - "Incorrect — CTEs are typically not materialized; each reference may re-execute the underlying query"
-    - "Correct, but only in PostgreSQL databases where CTEs are optimized automatically"
+    - "Incorrect — CTEs are not guaranteed to be materialized; each reference may re-execute the underlying query"
+    - "Incorrect — a CTE can be referenced only once in the main query, so the query will fail"
     - "Incorrect — CTEs always execute more times than subqueries due to parsing overhead"
   answer: 1
-  explanation: "CTEs are primarily a readability and maintainability tool, not a performance optimization. Most databases treat a CTE like an inline view — substituting its definition wherever it is referenced and optimizing the combined query. Referencing a CTE three times may cause the underlying query to execute three times. For true materialization (compute once, reuse result), you need an explicit MATERIALIZED hint (PostgreSQL 12+), a temporary table, or a materialized view. The common misconception — that CTEs automatically cache results — can lead to serious performance problems on expensive computations."
+  explanation: "CTEs are primarily a readability and maintainability tool, not a performance optimization. Many databases (SQL Server, for example) treat a CTE like an inline view — substituting its definition wherever it is referenced and optimizing the combined query. Referencing a CTE three times may cause the underlying query to execute three times. Some engines do compute a CTE referenced more than once just once (PostgreSQL 12+ does by default), but SQL does not guarantee it. To guarantee materialization (compute once, reuse result), use an explicit MATERIALIZED hint (PostgreSQL 12+), a temporary table, or a materialized view. Option C is wrong because a CTE may be referenced any number of times in its query. The common misconception — that CTEs automatically cache results — can lead to serious performance problems on expensive computations."
 
 - question: "What is the primary advantage of using a CTE over an equivalent nested subquery?"
   type: multiple-choice
@@ -58,7 +58,7 @@ CTEs are not materialized by default—they are expanded at query time. Multiple
 - question: "Using a CTE is always preferable to creating a temporary table when an intermediate result needs to be referenced multiple times in a query."
   type: true-false
   answer: false
-  explanation: "For performance-critical work involving large intermediate results referenced multiple times, a temporary table is often better because it is explicitly materialized — computed once and stored. Since CTEs are typically re-executed on each reference, a CTE referenced three times over a large dataset may be three times more expensive than a temporary table. CTEs win on simplicity and readability for moderately complex queries; temporary tables win when materialization matters for performance or when intermediate results must be indexed."
+  explanation: "For performance-critical work involving large intermediate results referenced multiple times, a temporary table is often better because it is explicitly materialized — computed once and stored. Whether a CTE is computed once or re-executed on each reference depends on the engine (SQL Server, for example, re-evaluates it per reference, while PostgreSQL 12+ materializes a CTE referenced more than once), so a CTE referenced three times over a large dataset may be up to three times more expensive than a temporary table. CTEs win on simplicity and readability for moderately complex queries; temporary tables win when materialization matters for performance or when intermediate results must be indexed."
 
 - question: "Explain the difference between a CTE and a subquery. In what scenario would you prefer a CTE even if their performance is identical?"
   type: short-answer
@@ -74,4 +74,4 @@ Here is the structural pattern. You write `WITH cte_name AS (SELECT ...)` follow
 
 CTEs become especially valuable when you need to reference the same intermediate result multiple times. A subquery forces you to duplicate the entire nested SELECT in each location, creating maintenance headaches and potential inconsistencies. A CTE lets you define the computation once and use its name wherever needed. You can also chain multiple CTEs by separating them with commas: `WITH step1 AS (...), step2 AS (SELECT ... FROM step1), step3 AS (SELECT ... FROM step2) SELECT ... FROM step3`. Each step can reference any previously defined CTE, building a pipeline of transformations.
 
-One important caveat: CTEs are typically *not* materialized. The database treats a CTE like an inline view — it substitutes the CTE's definition wherever it is referenced and optimizes the combined query. This means referencing a CTE three times may execute its underlying query three times, not once. Some databases (like PostgreSQL 12+) let you control this with `MATERIALIZED` and `NOT MATERIALIZED` hints, but the default behavior varies. CTEs are primarily a readability and maintainability tool rather than a performance optimization. For the performance dimension, materialized views or temporary tables are more explicit choices.
+One important caveat: CTEs are *not* guaranteed to be materialized. Many databases treat a CTE like an inline view — it substitutes the CTE's definition wherever it is referenced and optimizes the combined query. This means referencing a CTE three times may execute its underlying query three times, not once. Some databases (like PostgreSQL 12+) let you control this with `MATERIALIZED` and `NOT MATERIALIZED` hints, but the default behavior varies. CTEs are primarily a readability and maintainability tool rather than a performance optimization. For the performance dimension, materialized views or temporary tables are more explicit choices.

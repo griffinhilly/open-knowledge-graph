@@ -27,7 +27,7 @@ Draw the leader sequence and practice predicting secondary structures under diff
 
 ## Common Misconceptions
 - Thinking attenuation is the only trp operon control (negative feedback via repressor also operates).
-- Assuming the terminator hairpin always forms (it requires fast leader peptide synthesis).
+- Assuming the terminator hairpin always forms (a ribosome stalled at the Trp codons blocks it; it forms when the leader peptide is made quickly, or not translated at all).
 - Confusing attenuation with translation-based regulation of other genes.
 
 ## Questions
@@ -58,10 +58,10 @@ Draw the leader sequence and practice predicting secondary structures under diff
   answer: true
   explanation: "The repressor provides coarse control: when tryptophan (acting as co-repressor) binds the trp repressor, it binds the operator and blocks transcription initiation. Attenuation adds fine-grained, proportional control: as tryptophan levels vary, the probability of ribosome stalling varies continuously, modulating how much initiated transcription reaches the structural genes. The two mechanisms multiply their effects. Neither alone achieves the full regulatory range — repressor knockout leaves attenuation; attenuation-deficient mutants leave only repressor. Together they give the operon the dynamic range needed for a metabolically costly biosynthesis pathway."
 
-- question: "In the trp operon leader sequence, the terminator hairpin (regions 3-4) forms by default and is disrupted primarily when tryptophan is absent."
+- question: "In the trp operon leader sequence, the terminator hairpin (regions 3-4) forms when tryptophan is scarce, because the stalled ribosome leaves region 3 free to pair with region 4."
   type: true-false
   answer: false
-  explanation: "Neither hairpin is a default state — the outcome depends on ribosome position, which depends on tryptophan availability. When tryptophan is abundant, fast ribosome translation covers region 2, freeing region 3 to pair with region 4 (terminator). When tryptophan is scarce, the ribosome stalls and exposes region 2, which pairs with region 3 (antiterminator), preventing the terminator. The leader sequence is a conditional molecular switch: the ribosome's physical position determines which of two mutually exclusive secondary structures forms. There is no default — the structure is determined dynamically by aminoacyl-tRNA availability."
+  explanation: "This reverses the switch. The outcome depends on ribosome position, which depends on tryptophan availability. When tryptophan is abundant, fast ribosome translation covers region 2, freeing region 3 to pair with region 4 (terminator). When tryptophan is scarce, the ribosome stalls at the Trp codons in region 1 and exposes region 2, which pairs with region 3 (antiterminator), preventing the terminator. The leader sequence is a conditional molecular switch: the ribosome's physical position determines which of two mutually exclusive secondary structures forms. (If no ribosome translates the leader at all, regions 1-2 and 3-4 pair, so transcription also terminates.)"
 
 - question: "Why is attenuation described as 'analog' control while repressor-based regulation is described as 'binary,' and why does having both matter?"
   type: short-answer

@@ -38,7 +38,7 @@ Design filters by specifying the cutoff frequency first, then choosing component
 ## Common Misconceptions
 - Treating the cutoff frequency as an absolute boundary — real filters have gradual roll-offs into the stopband.
 - Ignoring loading effects: attaching a load resistance modifies the frequency response unless the load impedance is much larger than the filter's output impedance.
-- Assuming passive filters can provide signal gain — passive components can only attenuate; active filters using op-amps are required for gain.
+- Assuming passive filters can provide power gain — passive components cannot add energy (a resonant RLC circuit can step up voltage, by about Q at resonance, but never power); active filters using op-amps are required for power gain.
 
 ## Questions
 
@@ -68,10 +68,10 @@ Design filters by specifying the cutoff frequency first, then choosing component
   answer: false
   explanation: "This describes the common misconception of a 'brick-wall' filter. Real passive filters have a gradual transition, not an abrupt cutoff. At the cutoff frequency ωc = 1/RC, the gain is 1/√2 ≈ 0.707 (-3 dB) — not zero. Below the cutoff, the signal is progressively less attenuated as frequency decreases; above the cutoff, it is progressively more attenuated. The roll-off rate for a first-order RC filter is -20 dB/decade — for every factor-of-10 increase in frequency beyond the cutoff, the gain drops by a factor of 10. Only an ideal (mathematical) filter has an instantaneous transition; real filters have a gradual passband-to-stopband transition whose steepness depends on filter order."
 
-- question: "A passive filter using primarily resistors, capacitors, and inductors can provide signal gain greater than unity at the resonant frequency of an RLC circuit."
+- question: "A passive filter using only resistors, capacitors, and inductors can deliver more power to its load at the resonant frequency of an RLC circuit than it draws from the source."
   type: true-false
   answer: false
-  explanation: "Passive components can only attenuate — they cannot amplify. The maximum gain a passive filter can achieve is unity (0 dB), which occurs in the passband when the signal passes through essentially unchanged. Although a series RLC circuit can exhibit a resonant peak in the frequency response that *approaches* unity for a lightly damped circuit, it cannot exceed it. The apparent 'peaking' in high-Q RLC filters means the response near resonance is less attenuated than at other frequencies — but still ≤ 1. To achieve gain > 1, active elements (op-amps, transistors) are required. This is a fundamental distinction between passive and active filters."
+  explanation: "Passive components cannot add energy, so a passive filter can never have power gain greater than unity. It can, however, have voltage gain above unity: in a series RLC circuit at resonance, the voltage across the capacitor (or the inductor) is about Q times the input voltage, which is the resonant peak seen in lightly damped second-order low-pass filters. That voltage step-up comes from energy stored and exchanged between L and C, not from added power — the load still receives no more power than the source supplies. To achieve power gain, active elements (op-amps, transistors) are required. This is a fundamental distinction between passive and active filters."
 
 - question: "Why does a capacitor block low-frequency (DC) signals but pass high-frequency signals, and how does this property produce a low-pass filter when the output is taken across the capacitor?"
   type: short-answer

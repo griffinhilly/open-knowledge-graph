@@ -1,0 +1,24 @@
+item	final	note
+X01-01	OK	Explainer and short-answer now treat even spacing as regular rhythm; matches TF key and Q65; no scope or YAML issues.
+X01-02	OK	MC1 reframed as flat rhythm, key C still right; Core Idea and TF explanation agree with partner topic; restored "always" stem is false.
+X01-03	OK	Allelic heterogeneity = many mutations at one locus, phenotypes may differ; matches standard texts; CFTR example kept; stem false.
+X01-04	OK	New false stem (terminator forms when Trp scarce) is a clean reversal; explanation's no-translation note (1-2, 3-4 pair) is correct.
+X01-05	OK	"Many" babies need parents is true across species; sea turtle example fine; stem "All" remains false.
+X01-06	OK	Restored "All isotopes" stem false; Tc and U have no stable isotope, 80 of ~94 natural elements do; stable nuclides dominate matter.
+X01-07	CORRECTED	Fixer edits right (1979 rules had double-bond tiebreak); also fixed How It's Best Learned, which still said the triple bond gets the lowest number.
+X01-08	OK	Explanation hedged ("can leave unchanged"); same-rank case flips label; correct. Log's "iff" basis overstates (3-cycle reorder still flips) but file text is fine.
+X01-09	OK	cis-1,2-dichloroethene C2v, trans C2h, same formula; BF3/NF3 correctly framed as AB3; stem "always" false.
+X01-10	CORRECTED	Recency point right; softened "which is why Sutskever et al. reversed" to "one reason reversing helped", since their paper credits short-term dependencies.
+X01-11	OK	Checked by hand: duration-greedy picks B(4-7), blocks A and C, gets 1; end-time picks A then C, gets 2.
+X01-12	OK	PostgreSQL docs: phantoms "allowed, but not in PG" at Repeatable Read; write skew still possible; explanation now accurate.
+X01-13	CORRECTED	Fixer's TF fix right. Also replaced arguable MC1 option C, reworded B to "not guaranteed", fixed "Most databases" claim and Explainer "typically not materialized".
+X01-14	OK	Confirmed: min-larger-part Partition (P2||Cmax) has an FPTAS; min-difference has no multiplicative approximation unless P = NP (OPT = 0 decides Partition).
+X01-15	CORRECTED	Fixer's TF fix right; misconception list read as exhaustive, so added the rare pep and hep neutrino reactions.
+X01-16	NO-CHANGE	Confirmed line 57 is already a declarative false statement; RTP explanation (induced-only assumption, remanence) fits it.
+X01-17	OK	Long-run loss-making monopolist exits; tangency case gives zero profit; explanation now correct.
+X01-18	OK	New false stem on power gain is sound; series RLC gives V_C = Q·V_in at resonance, no power gain; misconception matches.
+X01-19	OK	Verified (s+2)(s²−s+3) = s³+s²+s+6; Routh column 1, 1, −5, 6; roots (1±j√11)/2 in RHP.
+X01-20	OK	Overshoot = 2% at ζ ≈ 0.78; recomputed ωₙTs ≈ 3.6 there vs 5.8 at ζ = 1; consistent with "ζ = 1 fastest without overshoot" items.
+X01-21	CORRECTED	Fixer's BIBO fix right; tightened "repeated with a Jordan block"/"without Jordan blocks" to Jordan blocks larger than 1×1 / only 1×1.
+X01-22	OK	Equal masses, one at rest: half KE lost; all lost only at zero total momentum; matches file's 36 J to 18 J MC.
+X01-23	CORRECTED	New false stem sound. Fixed "worse only if BWR approached 1" (losses only equal at BWR 1); fixed Explainer 30% to about 14% and removed "tighter constraint".

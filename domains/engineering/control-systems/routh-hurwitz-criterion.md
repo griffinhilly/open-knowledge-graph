@@ -52,7 +52,7 @@ Build Routh arrays by hand for polynomials of degree 2 through 5, deliberately g
     - "No — a third-order system with all positive coefficients always has at least one right-half-plane root"
     - "Yes for this specific polynomial, but not in general — degree-3 systems are a special exception where positive coefficients are sufficient"
   answer: 1
-  explanation: "All positive coefficients is a necessary condition for stability (any negative or zero coefficient immediately implies an unstable root), but it is not sufficient for polynomials of degree 3 or higher. A degree-4 polynomial like s⁴ + s³ + 2s² + s + 1 has all positive coefficients yet is unstable. The Routh array must be completed and the first column checked for sign changes. For this specific polynomial (s³ + 6s² + 11s + 6 = (s+1)(s+2)(s+3)), it happens to be stable, but the student cannot know that from coefficients alone without building the array."
+  explanation: "All positive coefficients is a necessary condition for stability (any negative or zero coefficient immediately implies an unstable root), but it is not sufficient for polynomials of degree 3 or higher. A cubic like s³ + s² + s + 6 = (s + 2)(s² − s + 3) has all positive coefficients yet has two right-half-plane roots. The Routh array must be completed and the first column checked for sign changes. For this specific polynomial (s³ + 6s² + 11s + 6 = (s+1)(s+2)(s+3)), it happens to be stable, but the student cannot know that from coefficients alone without building the array."
 
 - question: "While constructing a Routh array, you find that the first-column entry in row 3 is zero, but the row contains other nonzero entries. What is the correct next step?"
   type: multiple-choice
@@ -64,10 +64,10 @@ Build Routh arrays by hand for polynomials of degree 2 through 5, deliberately g
   answer: 1
   explanation: "A zero in the first column (with other nonzero entries in the same row) requires the ε substitution. You cannot directly divide by zero in the next row calculation, so replace the first-column zero with ε > 0, complete the array, then examine the sign of the resulting expressions as ε → 0⁺. If sign changes occur in the limit, there are right-half-plane roots. The auxiliary polynomial method (option C) is used when an ENTIRE row is zero, which indicates a different special case — symmetric root distribution. Options A and D are wrong: a first-column zero is ambiguous without completing the array."
 
-- question: "A polynomial with most positive coefficients is very likely to be a stable characteristic polynomial — meaning most its roots have negative real parts."
+- question: "A polynomial with all positive coefficients is guaranteed to be a stable characteristic polynomial — meaning all its roots have negative real parts."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception when first learning Routh-Hurwitz. Positive coefficients are necessary for stability (a negative or missing coefficient immediately implies instability) but are not sufficient for degree 3 or higher. The classic counterexample is s⁴ + s³ + 2s² + s + 1, which has all positive coefficients but contains right-half-plane roots (verifiable by the Routh array). The Routh-Hurwitz criterion exists precisely because the coefficient sign test is insufficient — you need the full array to determine whether the more subtle stability conditions are satisfied."
+  explanation: "This is the most common misconception when first learning Routh-Hurwitz. Positive coefficients are necessary for stability (a negative or missing coefficient immediately implies instability) but are not sufficient for degree 3 or higher. A simple counterexample is s³ + s² + s + 6 = (s + 2)(s² − s + 3), which has all positive coefficients but two right-half-plane roots: its Routh first column is 1, 1, −5, 6, with two sign changes. The Routh-Hurwitz criterion exists precisely because the coefficient sign test is insufficient — you need the full array to determine whether the more subtle stability conditions are satisfied."
 
 - question: "An all-zero row appearing in the Routh array during a gain-sweep problem typically means the system has become marginally stable at that gain value — meaning the closed-loop poles are on the imaginary axis."
   type: true-false

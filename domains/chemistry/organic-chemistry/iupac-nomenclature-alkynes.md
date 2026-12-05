@@ -23,13 +23,13 @@ status: validated
 # IUPAC Nomenclature of Alkynes and Conjugated Systems
 
 ## Core Idea
-Alkynes are named with the -yne suffix, prioritizing the triple bond in chain numbering above double bonds. Conjugated dienes and cumulated systems are named by position numbers for each unsaturation. The presence of both C≡C and C=C in the same molecule requires careful priority assignment.
+Alkynes are named with the -yne suffix; when a chain has both kinds of multiple bond, the double and triple bonds together get the lowest locants, and a tie goes to the double bond. Conjugated dienes and cumulated systems are named by position numbers for each unsaturation. The presence of both C≡C and C=C in the same molecule requires careful priority assignment.
 
 ## How It's Best Learned
-Name progressively complex alkynes and conjugated dienes, ensuring the triple bond receives the lowest number. Identify cumulated (allenes) versus conjugated diene systems.
+Name progressively complex alkynes and conjugated dienes, ensuring the multiple bonds together receive the lowest locants (a tie goes to the double bond). Identify cumulated (allenes) versus conjugated diene systems.
 
 ## Common Misconceptions
-- Misassigning priority when triple bonds and double bonds compete for the lowest number (triple bond takes precedence in older IUPAC rules, but careful numbering is always needed).
+- Misassigning priority when triple bonds and double bonds compete for the lowest number (the triple bond has no inherent precedence: give the lowest locant set to both bonds together, and break a tie in favor of the double bond).
 - Confusing allenes (cumulated C=C=C) with conjugated dienes in nomenclature.
 
 ## Questions
@@ -43,7 +43,7 @@ Name progressively complex alkynes and conjugated dienes, ensuring the triple bo
     - "pent-1-yne-4-ene — suffixes are listed alphabetically"
     - "pent-2-en-4-yne — number from the other end to give the lowest individual locant"
   answer: 1
-  explanation: "Under current IUPAC recommendations for -en-yne compounds, when numbering from either end produces the same set of locant sums, the double bond receives the lower number. Here, numbering gives locants {1,4} either way, so the double bond wins the tiebreak: pent-1-en-4-yne is correct. The student's error — assuming triple bonds always get priority — reflects an older convention that has been superseded. Option C is wrong because IUPAC does not list suffixes alphabetically."
+  explanation: "Under current IUPAC recommendations for -en-yne compounds, when numbering from either end produces the same set of locant sums, the double bond receives the lower number. Here, numbering gives locants {1,4} either way, so the double bond wins the tiebreak: pent-1-en-4-yne is correct. The student's error — assuming triple bonds always get priority — is a common misconception; IUPAC rules have long given the double bond the tiebreak. Option C is wrong because IUPAC does not list suffixes alphabetically."
 
 - question: "Which statement correctly distinguishes buta-1,3-diene from buta-1,2-diene?"
   type: multiple-choice
@@ -55,10 +55,10 @@ Name progressively complex alkynes and conjugated dienes, ensuring the triple bo
   answer: 1
   explanation: "Conjugated dienes (C=C–C=C) have four coplanar carbons with overlapping p-orbitals across all four, giving special stability (resonance delocalization) and unique reactivity like Diels-Alder reactions. Allenes (C=C=C, cumulated) have two double bonds sharing a central carbon with perpendicular π-systems — one set of p-orbitals is rotated 90° relative to the other. This makes allenes less stable than conjugated dienes and gives them a unique property: the molecule can be chiral even without a traditional stereocenter."
 
-- question: "In naming a compound with both a double bond and a triple bond (-en-yne), the triple bond generally receives the lower locant."
+- question: "In naming a compound with both a double bond and a triple bond (-en-yne), the triple bond always receives the lower locant."
   type: true-false
   answer: false
-  explanation: "This was true under older IUPAC rules but not under current recommendations. For -en-yne compounds, both unsaturations are given the lowest possible set of locants together. When there is a tie (both ends give the same set of numbers), the double bond receives the lower locant. For example, the correct name is pent-1-en-4-yne, not pent-4-en-1-yne, because the double bond wins the tiebreak. Always apply the lowest locant set rule first; only invoke the double-bond tiebreak when a genuine tie exists."
+  explanation: "IUPAC rules give the triple bond no inherent priority; the double-bond tiebreak has been part of the rules for decades, not a recent change. For -en-yne compounds, both unsaturations are given the lowest possible set of locants together. When there is a tie (both ends give the same set of numbers), the double bond receives the lower locant. For example, the correct name is pent-1-en-4-yne, not pent-4-en-1-yne, because the double bond wins the tiebreak. Always apply the lowest locant set rule first; only invoke the double-bond tiebreak when a genuine tie exists."
 
 - question: "Allene (buta-1,2-diene or propadiene) can be chiral even though it lacks a traditional stereocenter bearing four different groups."
   type: true-false

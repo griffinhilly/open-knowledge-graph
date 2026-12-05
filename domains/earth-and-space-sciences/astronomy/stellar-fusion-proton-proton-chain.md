@@ -38,7 +38,7 @@ The proton-proton (pp) chain is the dominant nuclear fusion mechanism in stars l
 Draw the reaction diagram showing each step, calculate the energy released per helium nucleus produced (26.7 MeV), and trace the paths that neutrinos and positrons take in stellar interiors.
 
 ## Common Misconceptions
-The pp chain does not produce carbon or heavier elements directly—only helium-4. The CNO cycle, not the pp chain, dominates in more massive stars. Neutrinos are not produced in every pp chain reaction; they appear only in the first step.
+The pp chain does not produce carbon or heavier elements directly—only helium-4. The CNO cycle, not the pp chain, dominates in more massive stars. Neutrinos are not produced in every pp chain reaction; they appear only in the weak-interaction steps: the first step (p + p → deuterium), plus beryllium-7 electron capture in the pp II branch, boron-8 decay in the pp III branch, and the rare pep and hep reactions.
 
 ## Questions
 
@@ -68,10 +68,10 @@ The pp chain does not produce carbon or heavier elements directly—only helium-
   answer: true
   explanation: "The Sun's core temperature is about 15 million Kelvin. Classically, protons at this temperature lack enough kinetic energy to overcome the Coulomb barrier (electrostatic repulsion) between two positively charged nuclei. Quantum tunneling allows protons to penetrate the Coulomb barrier with some probability even when their kinetic energy is below the classical threshold. Without this quantum effect, protons would need a temperature orders of magnitude higher than 15 million K to fuse, and the Sun as we know it could not exist."
 
-- question: "Neutrinos are produced at nearly every step of the proton-proton chain, and they carry away a significant fraction of the total energy produced."
+- question: "Neutrinos are produced at every step of the proton-proton chain, and they carry away a significant fraction of the total energy produced."
   type: true-false
   answer: false
-  explanation: "Neutrinos are produced only in the first step of the pp chain, where one proton undergoes inverse beta decay to become a neutron, releasing a positron and a neutrino. Subsequent steps (deuterium + proton → helium-3, then two helium-3 → helium-4) do not produce neutrinos. The neutrino from the first step carries away about 2% of the reaction energy and escapes the star almost immediately. This 2% is permanently lost as starlight energy, which is why solar neutrino detection gives direct insight into the core fusion rate."
+  explanation: "Neutrinos are produced only in the weak-interaction steps. In the main pp I branch, that is just the first step, where one proton undergoes inverse beta decay to become a neutron, releasing a positron and a neutrino; the side branches add a few more (electron capture on beryllium-7 in pp II, boron-8 decay in pp III). The helium-building steps (deuterium + proton → helium-3, then two helium-3 → helium-4) do not produce neutrinos. The neutrino from the first step carries away about 2% of the reaction energy and escapes the star almost immediately. This 2% is permanently lost as starlight energy, which is why solar neutrino detection gives direct insight into the core fusion rate."
 
 - question: "Explain why the rate-limiting step of the proton-proton chain is the first step (p + p → deuterium), and what this implies about the Sun's energy output over its lifetime."
   type: short-answer

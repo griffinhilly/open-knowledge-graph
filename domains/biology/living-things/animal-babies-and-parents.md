@@ -49,7 +49,7 @@ Match pictures of baby animals to their parents. Look at how puppies look like t
 - question: "All baby animals can take care of themselves as soon as they are born."
   type: true-false
   answer: false
-  explanation: "Most baby animals need their parents to take care of them. Baby birds need their parents to bring them food. Baby mammals drink their mother's milk. Some baby animals, like sea turtles, are more independent, but most need help from their parents to survive."
+  explanation: "Many baby animals need their parents to take care of them. Baby birds need their parents to bring them food. Baby mammals drink their mother's milk. Some baby animals, like sea turtles, are on their own from the start, but many others need help from their parents to survive."
 
 - question: "Name one way that an animal parent takes care of its baby."
   type: short-answer
@@ -63,6 +63,6 @@ One of the most important things living things do is have **babies**. Dogs have 
 
 Baby animals look like their **parents**, but not exactly. A puppy might have its mother's brown fur but its father's floppy ears. A kitten might have its father's stripes but its mother's green eyes. Babies get features from both parents, which is why brothers and sisters can look a little different from each other even though they have the same mom and dad.
 
-Most baby animals need their parents to **take care of them**. Mammal mothers feed their babies **milk** from their own bodies. Bird parents sit on their **eggs** to keep them warm and then fly back and forth bringing food to the hungry chicks. **Kangaroo** mothers carry their tiny babies in a pouch on their belly. **Gorilla** mothers hold their babies close and carry them everywhere they go.
+Many baby animals need their parents to **take care of them**. Mammal mothers feed their babies **milk** from their own bodies. Bird parents sit on their **eggs** to keep them warm and then fly back and forth bringing food to the hungry chicks. **Kangaroo** mothers carry their tiny babies in a pouch on their belly. **Gorilla** mothers hold their babies close and carry them everywhere they go.
 
-Some animals are more independent when they are born. Baby **sea turtles** hatch from eggs buried in sand and make their way to the ocean all by themselves. Baby **horses** can stand up and walk within an hour of being born. But even they stay near their mothers for protection and milk. Being born is just the beginning — growing up takes time, and most baby animals need their parents' help to make it.
+Some animals are more independent when they are born. Baby **sea turtles** hatch from eggs buried in sand and make their way to the ocean all by themselves. Baby **horses** can stand up and walk within an hour of being born. But even they stay near their mothers for protection and milk. Being born is just the beginning — growing up takes time, and many baby animals need their parents' help to make it.

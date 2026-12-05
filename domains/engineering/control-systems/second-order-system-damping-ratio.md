@@ -53,10 +53,10 @@ Second-order systems are characterized by natural frequency ωₙ and damping ra
   answer: true
   explanation: "Critical damping (ζ = 1) is the boundary condition that achieves the fastest possible settling without any overshoot. For ζ > 1, the two poles are real and widely separated; the slower pole pulls the response out, making settling take longer. This is counterintuitive because people often assume 'more damping = faster settling,' but beyond the critical point, damping slows the response. The critically damped case is the unique optimal: any less damping introduces overshoot, any more damping slows the response."
 
-- question: "Increasing the damping ratio ζ generally reduces (improves) settling time for a second-order system."
+- question: "Increasing the damping ratio ζ always reduces (improves) settling time for a second-order system."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about damping. Settling time T_s ≈ 4/(ζωₙ), which decreases as ζ increases — but only up to ζ = 1. For ζ > 1, the formula changes because the system is overdamped and no longer oscillates; the dominant real pole slows the response. Increasing ζ from 0.5 to 1 improves settling, but increasing it from 1 to 2 makes settling slower. Maximum settling speed (for a given ωₙ) occurs at ζ = 1, not at the highest possible ζ."
+  explanation: "This is the most common misconception about damping. The approximation T_s ≈ 4/(ζωₙ) suggests settling always speeds up as ζ increases, but it only describes the decay envelope of an underdamped response. The actual 2% settling time is shortest near ζ ≈ 0.78, where the overshoot just equals 2%, so the response enters the band once and stays. Above that, the response creeps toward its final value more slowly; for ζ > 1 the system is overdamped and the dominant slow real pole drags the response out. Increasing ζ from 0.5 to about 0.8 improves settling, but increasing it from 1 to 2 makes settling slower. Maximum settling speed (for a given ωₙ) occurs near ζ ≈ 0.78, not at the highest possible ζ; ζ = 1 is only the fastest response without any overshoot."
 
 - question: "Explain the 'clean separation' design principle: why does percent overshoot depend only on ζ, while settling time depends on both ζ and ωₙ?"
   type: short-answer
