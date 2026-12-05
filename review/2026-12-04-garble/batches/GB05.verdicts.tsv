@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0585	RESTORE	-	high	softened 'usually improves' is arguable; explanation refutes the absolute claim
+G0586	RESTORE	-	high	explanation says necessary but not sufficient, which argues against 'only'
+G0587	RESTORE	-	high	'nearly every point assigned' is often true; explanation is about unassigned noise points
+G0588	RESTORE	-	medium	'usually better' is arguable; explanation refutes the absolute via overfitting
+G0589	RESTORE	-	medium	explanation argues against a guarantee; 'expected to' is vague
+G0590	RESTORE	-	high	'can seldom produce' garbled
+G0591	RESTORE	-	medium	'can typically learn to ignore' is arguable
+G0592	RESTORE	-	medium	'typically determine' muddles the definition of decidability the explanation relies on
+G0593	RESTORE	-	high	explanation argues against 'always better'; 'usually' is arguable
+G0594	RESTORE	-	medium	'usually decreases' is arguable when tree count is held fixed
+G0595	KEEP	-	medium	still false: trees fit residuals, not original targets; explanation fits
+G0596	RESTORE	-	medium	'very likely' is arguable; explanation argues against a guarantee
+G0597	RESTORE	-	medium	explanation argues against guaranteed global optimum, not its likelihood
+G0598	RESTORE	-	high	'almost seldom' garbled
+G0599	KEEP	-	medium	still clearly false; explanation on incompleteness and inference fits
+G0600	RESTORE	-	high	'mainly linear' is arguably true; explanation argues against 'only'
+G0601	RESTORE	-	high	'can seldom be used' garbled
+G0602	RESTORE	-	medium	'mainly the logical content matters' is half-true; explanation counters 'only'
+G0603	RESTORE	-	medium	explanation addresses a guarantee; 'expected to' is vague
+G0604	KEEP	-	medium	still false: potentials need not sum to 1; explanation fits
+G0605	RESTORE	-	high	'generally preferable' is arguable; explanation says the choice depends on the task
+G0606	RESTORE	-	medium	'require mainly partial episodes' garbled
+G0607	RESTORE	-	high	'can seldom return' garbled
+G0608	KEEP	-	medium	still false; explanation says deep nets are more parameter-efficient for most tasks
+G0609	RESTORE	-	medium	'primarily local' is arguable; explanation counters 'only' immediate neighbors
+G0610	KEEP	-	medium	still false: modern detectors are not sliding-window classifiers; explanation fits
+G0611	RESTORE	-	medium	'keeping mainly' is awkward; original states the procedure cleanly
+G0612	REWRITE	Because the hidden state carries information forward, a standard RNN trained with backpropagation through time readily learns dependencies on arbitrarily distant past inputs.	medium	original is arguably true in theory; explanation is about practical training via vanishing gradients
+G0613	RESTORE	-	high	'generally superior' is arguable; explanation says neither is superior
+G0614	RESTORE	-	high	'can seldom discover' garbled
+G0615	RESTORE	-	medium	'nearly every threshold' is arguable; explanation counters 'every'
+G0616	RESTORE	-	medium	'can primarily use' is awkward; original is cleaner
+G0617	RESTORE	-	medium	explanation argues against a guarantee; 'expected to' is vague
+G0618	RESTORE	-	high	'typically improves' is arguable; explanation describes a sweet spot
+G0619	RESTORE	-	high	'expected to perform well' is arguable; explanation counters a guarantee
+G0620	RESTORE	-	high	explanation argues 'always improve' is false
+G0621	KEEP	-	medium	still false: transfer value lies in features, not class overlap
+G0622	KEEP	-	medium	still false: early layers suffer more; explanation fits
+G0623	RESTORE	-	high	Viterbi always finds the optimum, so 'very likely' is half-true; 'most paths' muddled
+G0624	KEEP	-	medium	still false: ad hoc polymorphism uses distinct implementations per type
+G0625	RESTORE	-	high	'is expected to alias' garbled grammar
+G0626	RESTORE	-	high	'nearly every attribute synthesized' contradicts the S-attributed definition
+G0627	RESTORE	-	high	'typically outperforms' is arguable
+G0628	KEEP	-	medium	still false: instruction selection precedes register allocation; explanation fits
+G0629	KEEP	-	medium	still false: local CSE needs no dataflow analysis
+G0630	RESTORE	-	high	'you is expected to' and 'can seldom' garbled
+G0631	RESTORE	-	high	'impractical' is arguably true; explanation argues against 'impossible'
+G0632	KEEP	-	high	still false: constraint-based checking needs no annotations
+G0633	RESTORE	-	high	'seldom executed during any test run' garbled
+G0634	RESTORE	-	medium	'most function entry and return' ungrammatical
+G0635	RESTORE	-	high	'should copy most those' garbled
+G0636	RESTORE	-	high	'typically slower' is arguably true; explanation counters 'all type information'
+G0637	KEEP	-	medium	still false: annotations cannot widen what HM accepts
+G0638	RESTORE	-	high	'generally inlined' is arguably true for tiny functions
+G0639	RESTORE	-	medium	'fewer instructions usually means faster' is half-true
+G0640	KEEP	-	high	still false: lexical errors are local; explanation fits
+G0641	RESTORE	-	high	softened claim is true: most loops are natural loops
+G0642	RESTORE	-	high	'generally safely hoisted' is arguably true
+G0643	RESTORE	-	high	'typically ... for any loop regardless' muddled; explanation counters 'always'
+G0644	KEEP	-	medium	still false: the safety guarantees are not equivalent
+G0645	KEEP	-	medium	still false: some conflicts are resolved by precedence declarations
+G0646	KEEP	-	high	still false: ANTLR is LL(*), not LALR
+G0647	RESTORE	-	medium	'typically smaller, faster' is arguable; explanation counters 'always'
+G0648	RESTORE	-	high	'phases ... is expected to' garbled grammar
+G0649	RESTORE	-	medium	'catches most errors, so executes without errors' is a non sequitur
+G0650	KEEP	-	medium	still false: output is a decorated AST
+G0651	RESTORE	-	medium	'generally inferior' is arguable; explanation counters 'always'
+G0652	RESTORE	-	high	'programs is expected to' garbled
+G0653	RESTORE	-	high	'at most bit position' garbled
+G0654	RESTORE	-	high	'usually predicting' is garbled for static prediction
+G0655	KEEP	-	medium	still false: associativity has diminishing returns; explanation fits
+G0656	RESTORE	-	medium	'typically improve' is arguably true
+G0657	RESTORE	-	high	softened claim is true: LRU typically edges out random
+G0658	RESTORE	-	high	softened claim is true: explanation says failure becomes negligible
+G0659	RESTORE	-	medium	'most flip-flops clocked simultaneously' muddled
+G0660	RESTORE	-	high	softened claim is true: explanation says forwarding eliminates most hazards
+G0661	RESTORE	-	high	softened claim is true and garbled: DMA largely reduces interrupts
+G0662	RESTORE	-	medium	'usually interchangeable' is arguable via the enable pin
+G0663	RESTORE	-	high	'generally resumes' is arguable; explanation says it depends on exception type
+G0664	KEEP	-	medium	still false: state paths diverge after decode
+G0665	KEEP	-	high	still false: Mealy usually needs fewer states; explanation fits
+G0666	KEEP	-	medium	still false: carries ripple sequentially
+G0667	RESTORE	-	medium	'carries primarily propagate from that position' muddled
+G0668	RESTORE	-	high	'typically faster' is arguable
+G0669	RESTORE	-	high	'generally included' is arguable; explanation says never required
+G0670	KEEP	-	medium	still false: a miss means data is elsewhere, not lost
+G0671	RESTORE	-	high	'typically faster' is arguable
+G0672	RESTORE	-	high	'usually faster' is arguably true within one architecture
+G0673	RESTORE	-	high	softened claim is true: explanation says forwarding removes most stalls
+G0674	RESTORE	-	high	softened claim is true: good predictors rarely mispredict
+G0675	KEEP	-	medium	still false: fully associative means any slot
+G0676	RESTORE	-	high	'primarily AND and OR' is arguably true; explanation counters 'only'
+G0677	RESTORE	-	medium	'registry of most active servers' is ambiguous
+G0678	RESTORE	-	high	'substantially eliminates' is arguably true
+G0679	RESTORE	-	high	'typically fewest AS hops' is arguably true
+G0680	RESTORE	-	high	'most hijacks' is arguably true: most are origin hijacks
+G0681	RESTORE	-	high	'detects most patterns' is true; explanation argues against 'all'
+G0682	RESTORE	-	high	'substantially solves' is arguably true
+G0683	RESTORE	-	medium	'should contact' and 'most DNS information' muddled
+G0684	KEEP	-	high	still false: DNSSEC signs, never encrypts
+G0685	KEEP	-	medium	still false: detection is still used at many layers
+G0686	KEEP	-	medium	still false: statelessness is a design choice; explanation fits
+G0687	RESTORE	-	high	'blocking most ICMP' matches the selective filtering the explanation recommends
+G0688	RESTORE	-	high	'most 100 hosts' garbled
+G0689	KEEP	-	medium	still false: IPv6 routers never fragment
+G0690	RESTORE	-	high	'concern mainly' garbled
+G0691	KEEP	-	medium	still false: link-state stores the full topology
+G0692	KEEP	-	medium	still false: health checks automate removal
+G0693	KEEP	-	medium	still false: interior LSRs read only labels
+G0694	KEEP	-	medium	still false: PAT shares one public IP
+G0695	RESTORE	-	high	'most ... mostly ... without any hardware' garbled
+G0696	KEEP	-	medium	still false: layering hides the physical medium
+G0697	RESTORE	-	medium	reason clause 'typically leads' is arguably true
+G0698	RESTORE	-	medium	'most traffic' and 'most attacks' make the claim arguable
+G0699	RESTORE	-	medium	'very difficult' is vague; explanation describes impossibility
+G0700	RESTORE	-	high	'can seldom function' garbled
+G0701	KEEP	-	medium	still false: the controller still needs topology and routing information
+G0702	KEEP	-	high	still false: OSPF has no central server
+G0703	KEEP	-	medium	still false: targeted capture is better practice
+G0704	KEEP	-	medium	still false: packets reroute around the failure
+G0705	RESTORE	-	high	'blocking most ICMP' can spare PMTUD messages, so arguable
+G0706	KEEP	-	medium	still false: PPPoE keeps PPP relevant
+G0707	KEEP	-	medium	still false: the distinction is whom each proxy represents
+G0708	RESTORE	-	medium	'largely solves' is arguable
+G0709	RESTORE	-	high	'usually' is arguable: about half of adjacent pairs align
+G0710	RESTORE	-	high	'generally lowest metric' is arguable
+G0711	KEEP	-	high	still false: SCTP streams are sequenced independently
+G0712	KEEP	-	medium	still false: SR intermediate routers are stateless
+G0713	KEEP	-	high	still false: SNMP uses UDP
+G0714	KEEP	-	high	still false: listen() is for TCP only
+G0715	RESTORE	-	high	'masks is expected to' garbled
+G0716	KEEP	-	medium	still false: a switch forwards known unicast to one port
+G0717	RESTORE	-	high	'most log message' garbled
+G0718	KEEP	-	high	still false: RST discards buffered data
+G0719	KEEP	-	medium	still false: the model mandates no transport protocol
+G0720	KEEP	-	medium	still false: TCP guarantees the byte stream, not packets
+G0721	RESTORE	-	medium	'seldom adds latency' is true-ish; 'generally preferable' is arguable
+G0722	RESTORE	-	high	'generally faster' is arguable
+G0723	RESTORE	-	high	'mainly the VLAN' garbled
+G0724	KEEP	-	high	still false: appends are usually O(1); explanation fits
+G0725	RESTORE	-	high	'usually ... exactly' garbled
+G0726	RESTORE	-	high	'at most ancestor node' garbled
+G0727	RESTORE	-	medium	'mainly useful ... no advantage elsewhere' self-contradicting
+G0728	RESTORE	-	medium	'leaves most others unchanged' is arguably true in sparse graphs
+G0729	KEEP	-	medium	still false: constant factors differ
+G0730	RESTORE	-	high	'typically O(log n)' is arguably true for random BSTs

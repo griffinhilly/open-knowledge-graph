@@ -57,7 +57,7 @@ Do two boosting rounds by hand with squared error. Take x = 1, 2, 3 with y = 2, 
   answer: 1
   explanation: "For squared error, the residual equals the negative gradient — so fitting residuals and fitting the negative gradient are identical in that special case. For any other loss function, gradient boosting fits trees to the negative gradient of the loss (the pseudo-residuals), not the raw residual. This is why the method is called 'gradient' boosting and why it generalizes to classification, quantile regression, and ranking tasks: the pseudo-residuals adapt to whatever loss function is being minimized. AdaBoost reweights examples (C); XGBoost uses the Hessian additionally (D) for better split-finding, but the base algorithm fits the negative gradient."
 
-- question: "Reducing the learning rate in gradient boosting usually decreases final model accuracy because each tree contributes less to the ensemble."
+- question: "Reducing the learning rate in gradient boosting always decreases final model accuracy because each tree contributes less to the ensemble."
   type: true-false
   answer: false
   explanation: "A smaller learning rate typically improves generalization accuracy, provided the number of trees is increased accordingly. A small learning rate makes each additive step more conservative, acting as regularization that prevents large, overconfident updates. The tradeoff is computational: more trees are needed to reach the same training loss. Standard practice is to use a small learning rate (e.g., 0.05) and determine the optimal number of trees via early stopping on a validation set. This combination consistently outperforms a large learning rate with fewer trees."
