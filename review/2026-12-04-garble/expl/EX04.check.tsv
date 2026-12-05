@@ -1,0 +1,24 @@
+item	final	note
+X04-01	OK	New stem false: (0,1)∪(1,2) and ℚ are disconnected but not closed in ℝ, so no split into ℝ-closed sets; explanation agrees.
+X04-02	OK	Whole note = four quarters in every meter; MC key index 1 is now 'Four beats' (0-based, verified); line-68 T/F, misconception, Explainer consistent.
+X04-03	OK	Brain-in-vat belief insensitive but safe; pre-draw lottery belief insensitive; Explainer now consistent.
+X04-04	OK	K axiom valid on all Kripke frames, so new stem false. Extra fixed: Core Idea now says closure holds automatically (logical omniscience).
+X04-05	OK	Identity relation gives omniscience; universal relation gives knowledge of necessary truths only. Correct.
+X04-06	CORRECTED	Added: plain safety also trivially met for necessary truths. Extra fixed: Explainer 'meaningless counterfactual' now vacuous truth; Core Idea, misconception aligned.
+X04-07	OK	Isolation objection targets coherentism; Core Idea, MC distractor and explanation, short answer, Explainer all consistent; MC key unchanged and right.
+X04-08	OK	Restored 'must always'; key false; matches the misconception bullet.
+X04-09	OK	Fish syllogism is a valid Barbara with false minor premise and true conclusion; fixed in question and Explainer.
+X04-10	OK	Field denies literal truth; Hellman's modal structuralism keeps it; consistent with the MC's 'true within a fiction'.
+X04-11	OK	Restricted stem sound. Extra fixed: MC explanation and Explainer restrict relational claim, flag spontaneous dispositions; garbled 'A key to acid' sentence repaired.
+X04-12	OK	Leviathan ch. 21 true liberties (self-harm; food, air, medicine; self-accusation) accurately listed in explanation and Explainer.
+X04-13	OK	Dworkin's 'no contract at all' objection (1973) correctly credited.
+X04-14	CORRECTED	Stem and Frankfurt claim fine; Shields's shift thesis reworded to 'reasons shift discontinuously at the threshold' (was 'change character').
+X04-15	OK	Key index 2 now 'underestimates', matching explanation; T/T0 at 45° = 1.040; misconception bullet fixed.
+X04-16	OK	36.75 N lies between 29.4 N and 49 N; B (5 kg) descends and A rises, matching the MC stem.
+X04-17	OK	Ladder removed. Extra fixed: Explainer garble 'networks without loops that cannot be decomposed' rewritten; bridges need Kirchhoff's laws.
+X04-18	OK	Wire neutral in lab frame; Coulomb force in the charge's rest frame. Fixed in explanation and Explainer.
+X04-19	OK	At fixed Q, U = Q²/2C rises as C falls; explanation now matches the rewritten stem.
+X04-20	CORRECTED	Blur comes from non-collinearity, not energy spread; reworded explanation and Explainer. Extra: MC explanation said photons have zero invariant mass; now zero momentum.
+X04-21	OK	50/50 split iff zero polarization along device axis; explanation and misconception agree.
+X04-22	CORRECTED	Non-genetic variance includes shared environment too; changed 'nonshared environment' to 'environment'. Rest correct.
+X04-23	OK	Refugee Convention and non-refoulement are refugee and human-rights law, not IHL; label fixed in stem, explanation, Explainer.

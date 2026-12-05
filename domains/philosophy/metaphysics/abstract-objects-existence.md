@@ -55,7 +55,7 @@ Do abstract objects like numbers, properties, and propositions genuinely exist? 
 - question: "Nominalists must deny that mathematical statements like '7 is prime' are true, since on their view there is no object '7' for the statement to be about."
   type: true-false
   answer: false
-  explanation: "This is a common mischaracterization. Most nominalist strategies preserve mathematical truth without ontological commitment to abstract objects. Fictionalists accept that '7 is prime' is true within a mathematical fiction. Modal structuralists paraphrase it as a claim about what would hold in any Peano-satisfying structure. Neither strategy declares mathematics false — they provide alternative analyses of what mathematical truth amounts to. Nominalism is a position about ontology, not about mathematical correctness."
+  explanation: "This is a common mischaracterization: nominalism does not force that denial. Modal structuralists paraphrase '7 is prime' as a claim about what would hold in any Peano-satisfying structure, and on that reading it comes out true with no object '7'. Fictionalists such as Hartry Field do deny that it is literally true, but they hold that it is true within the fiction of standard mathematics and that mathematics can be useful without being true. So denying literal truth is one nominalist option, not a requirement; nominalists differ on what mathematical truth amounts to. Nominalism is a position about ontology, not about mathematical correctness."
 
 - question: "What is the epistemological problem for Platonism, and why does it represent a genuine philosophical challenge rather than a merely verbal puzzle?"
   type: short-answer

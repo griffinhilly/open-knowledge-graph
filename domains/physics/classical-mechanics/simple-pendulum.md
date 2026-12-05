@@ -29,7 +29,7 @@ Measure pendulum period for various lengths and verify the T ∝ √L relationsh
 
 ## Common Misconceptions
 - Thinking heavier pendulums oscillate faster: period is mass-independent.
-- Applying T = 2π√(L/g) for large swings: it overestimates period because sin θ < θ only for small θ.
+- Applying T = 2π√(L/g) for large swings: it underestimates the period, because sin θ < θ makes the true restoring force weaker than the small-angle approximation assumes.
 - Confusing the pendulum length L (measured to the center of mass) with the string length when using a physical bob of nonnegligible size.
 
 ## Questions
@@ -49,21 +49,21 @@ Measure pendulum period for various lengths and verify the T ∝ √L relationsh
   type: multiple-choice
   options:
     - "The formula gives the exact period, because it was derived from Newton's second law without approximation"
-    - "The formula underestimates the period, because the true restoring force sin θ > θ at large angles"
-    - "The formula overestimates the period, because sin θ < θ for non-small angles, making the true restoring force weaker than the approximation assumes"
+    - "The formula overestimates the period, because the true restoring force sin θ > θ at large angles"
+    - "The formula underestimates the period, because sin θ < θ for non-small angles, making the true restoring force weaker than the approximation assumes"
     - "The formula works for any amplitude up to 90°; it only fails beyond 90°"
   answer: 2
-  explanation: "For θ > 0, sin θ < θ (in radians). The true restoring force −mg sin θ is therefore weaker than the approximated force −mgθ used to derive T = 2π√(L/g). A weaker restoring force means slower oscillation — longer period. So the small-angle formula underestimates the true period at large amplitudes. At 45°, the true period exceeds the formula's prediction by about 4.5%. This is why precision pendulum clocks keep amplitudes small — even a slight increase in swing amplitude causes the clock to run slow."
+  explanation: "For θ > 0, sin θ < θ (in radians). The true restoring force −mg sin θ is therefore weaker than the approximated force −mgθ used to derive T = 2π√(L/g). A weaker restoring force means slower oscillation — longer period. So the small-angle formula underestimates the true period at large amplitudes. At 45°, the true period exceeds the formula's prediction by about 4%. This is why precision pendulum clocks keep amplitudes small — even a slight increase in swing amplitude causes the clock to run slow."
 
 - question: "Doubling the length of a simple pendulum increases its period by a factor of √2, not by a factor of 2."
   type: true-false
   answer: true
   explanation: "T = 2π√(L/g), so T ∝ √L. If L doubles, the new period is T' = 2π√(2L/g) = √2 · 2π√(L/g) = √2 · T ≈ 1.414T. To double the period you would need to quadruple the length (since √4 = 2). This non-linear dependence — period scales as the square root of length — is a characteristic feature of the pendulum and an important counterexample to the naive expectation that 'doubling the length doubles the period.'"
 
-- question: "The period formula T = 2π√(L/g) is exact for most oscillation amplitudes, as long as the pendulum is a true 'simple pendulum' (point mass on a massless string)."
+- question: "The period formula T = 2π√(L/g) is exact for all oscillation amplitudes, as long as the pendulum is a true 'simple pendulum' (point mass on a massless string)."
   type: true-false
   answer: false
-  explanation: "The formula is approximate — valid only for small angles (typically θ < 15° for better than ~1% accuracy). It follows from the small-angle approximation sin θ ≈ θ, which linearizes the equation of motion. The true equation of motion is α = −(g/L) sin θ, which is nonlinear. The true period for amplitude θ₀ involves an elliptic integral and depends on θ₀ — it grows with amplitude. At 30° the error is ~1.7%; at 45° ~4.5%; at 90° ~18%. A real pendulum clock run at large amplitude would lose time."
+  explanation: "The formula is approximate — valid only for small angles (typically θ < 15° for better than ~1% accuracy). It follows from the small-angle approximation sin θ ≈ θ, which linearizes the equation of motion. The true equation of motion is α = −(g/L) sin θ, which is nonlinear. The true period for amplitude θ₀ involves an elliptic integral and depends on θ₀ — it grows with amplitude. At 30° the error is ~1.7%; at 45° ~4.0%; at 90° ~18%. A real pendulum clock run at large amplitude would lose time."
 
 - question: "Why does the period of a simple pendulum become amplitude-dependent for large swings, even though it is amplitude-independent for small ones?"
   type: short-answer
@@ -81,4 +81,4 @@ The **small-angle approximation** resolves this. For angles under about 15°, si
 
 The period's dependence on g makes the pendulum a precision instrument for measuring gravitational acceleration. Rearranging, g = 4π²L/T²: measure the length carefully, time many oscillations (to average out timing errors), and you have g. Historically, this was one of the most precise methods available for measuring g at different latitudes, revealing that Earth is not a perfect sphere — g is slightly larger at the poles, where you are closer to Earth's center. Gravitational surveys using pendulums helped map Earth's interior density variations long before seismology or satellite measurements.
 
-The approximation breaks down for large amplitudes. The true period for amplitude θ₀ involves an elliptic integral and exceeds the small-angle prediction by an amount that grows with θ₀². At 30° amplitude the error is about 1.7%; at 45° it is about 4.5%; at 90° it is about 18%. The pendulum still oscillates, but the period is amplitude-dependent — a key departure from ideal SHM. This amplitude dependence means that a large-amplitude clock pendulum would run slow, which is why precision clocks kept their pendulums at small amplitudes and why escapement mechanisms were designed to maintain constant amplitude rather than letting it decay.
+The approximation breaks down for large amplitudes. The true period for amplitude θ₀ involves an elliptic integral and exceeds the small-angle prediction by an amount that grows with θ₀². At 30° amplitude the error is about 1.7%; at 45° it is about 4.0%; at 90° it is about 18%. The pendulum still oscillates, but the period is amplitude-dependent — a key departure from ideal SHM. This amplitude dependence means that a large-amplitude clock pendulum would run slow, which is why precision clocks kept their pendulums at small amplitudes and why escapement mechanisms were designed to maintain constant amplitude rather than letting it decay.

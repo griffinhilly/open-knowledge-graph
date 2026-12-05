@@ -23,7 +23,7 @@ status: validated
 # Closure Principles Formalized
 
 ## Core Idea
-A closure principle states that if an agent knows p and knows that p entails q, she knows q. Formally: if Kₐp and Kₐ(p → q), then Kₐq. In possible-worlds semantics, closure fails when the agent fails to know a valid implication; for instance, one might know the premises of a long proof without knowing the conclusion. Closure is controversial: some epistemologists reject it to avoid skepticism, while others defend restricted versions.
+A closure principle states that if an agent knows p and knows that p entails q, she knows q. Formally: if Kₐp and Kₐ(p → q), then Kₐq. In standard possible-worlds semantics, closure holds automatically: if p and p → q are true in every accessible world, so is q. The model even makes agents logically omniscient, knowing every consequence of what they know, though a real agent might know the premises of a long proof without knowing its conclusion. Closure is controversial: some epistemologists reject it to avoid skepticism, while others defend restricted versions.
 
 ## Questions
 
@@ -53,10 +53,10 @@ A closure principle states that if an agent knows p and knows that p entails q, 
   answer: true
   explanation: "This is precisely the motivation articulated by Dretske and Nozick. By denying closure, they can say: 'I know I have two hands' and 'I don't know I'm not a brain in a vat' without contradiction, because the second doesn't follow from the first. Rejecting closure is not rejecting logic — it is denying that the logical transmission of truth is matched by a transmission of knowledge in all cases."
 
-- question: "In possible-worlds semantics, the closure principle holds without exception: if p is true in most epistemically accessible worlds and p → q is true in most accessible worlds, then q is true in most accessible worlds."
+- question: "In standard possible-worlds semantics, where Kₐp means p is true in every world the agent cannot rule out, an agent can know p and know p → q and yet fail to know q."
   type: true-false
   answer: false
-  explanation: "The logical argument in the possible-worlds framework is valid, but closure can still fail epistemically if the agent fails to know a valid implication. The formal analysis shows the logic is sound, but whether the agent's epistemic state satisfies all the conditions of closure is a separate question. More importantly, the closure debate often focuses on whether the possible-worlds account of knowledge itself must be revised — contextualist and relevant alternatives theories modify the accessibility relation in ways that make closure fail even within the framework."
+  explanation: "Within the standard framework, closure is automatic: if p is true in every accessible world and p → q is true in every accessible world, then q is true in every accessible world, so Kₐq. (This is the K axiom of modal logic, and it is part of why the framework is charged with modeling agents as logically omniscient.) So closure can fail only if the possible-worlds account of knowledge itself is revised. Relevant alternatives theories such as Dretske's do this: they let the set of worlds that matter vary with the proposition known, so knowing 'I have hands' requires ruling out only nearby handless worlds, while knowing 'I am not a brain in a vat' requires ruling out a far-off skeptical world. Contextualists, by contrast, keep closure within each context and let the standards shift between contexts."
 
 - question: "State the closure principle formally using the Kₐ notation, then explain how its contrapositive form generates a skeptical argument against ordinary knowledge."
   type: short-answer

@@ -62,10 +62,10 @@ Test the definition on sets where intuition is shaky. For ℚ, take U = ℚ ∩ 
   answer: true
   explanation: "This is the complete characterization of connected subsets of ℝ. An interval cannot be split into two disjoint non-empty open parts because any gap would create such a split. Conversely, any non-interval subset of ℝ has a gap — a point not in the set between two points that are — and this gap immediately provides the separation required by the definition of disconnectedness. The equivalence 'connected ⟺ interval' is specific to ℝ; in higher dimensions, connected does not imply path-connected or convex."
 
-- question: "A set S ⊆ ℝ is disconnected mainly if it can be written as a union of two disjoint non-empty closed sets (in the subspace topology)."
+- question: "A set S ⊆ ℝ is disconnected only if it can be written as a union of two disjoint non-empty sets that are closed in ℝ (not merely closed relative to S)."
   type: true-false
   answer: false
-  explanation: "The standard definition of disconnectedness uses open sets: S is disconnected if S = U ∪ V with U, V non-empty, disjoint, and open in the subspace topology. However, in the subspace topology, U and V would each also be closed (since each is the complement of the other within S). So for subsets of ℝ, the open-set and closed-set formulations are actually equivalent — but the statement as posed is misleading because it suggests closed sets are the fundamental requirement, when the definition is given in terms of open sets. More importantly, not all disconnected sets can be split by globally closed sets in ℝ; the subspace topology is what matters."
+  explanation: "The standard definition of disconnectedness uses open sets: S is disconnected if S = U ∪ V with U, V non-empty, disjoint, and open in the subspace topology. In the subspace topology, U and V are each also closed (since each is the complement of the other within S), so 'closed relative to S' would be an equivalent formulation. Closed in ℝ is a much stronger requirement. A union of two sets closed in ℝ is itself closed in ℝ, so a disconnected set that is not closed in ℝ cannot be split that way: (0, 1) ∪ (1, 2) and ℚ are both disconnected, yet neither is a union of two sets closed in ℝ. Not all disconnected sets can be split by globally closed sets in ℝ; the subspace topology is what matters."
 
 - question: "Using the definition precisely, explain why the set {0, 1} ⊂ ℝ (with the subspace topology inherited from ℝ) is disconnected."
   type: short-answer

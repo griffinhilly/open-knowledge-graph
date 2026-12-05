@@ -34,21 +34,21 @@ Musical notation represents not only pitch but also duration — how long each n
 Clap or tap note values while counting beats aloud. Use a metronome to feel the subdivision relationships. Draw a duration tree showing how whole notes divide into halves, quarters, and so on.
 
 ## Common Misconceptions
-- 'Whole note' does not always mean 'four beats' — it means one full measure, which in 3/4 time would be three beats.
+- A whole note is not 'one full measure' — it always equals four quarter notes, so in 3/4 time it is longer than a measure, and a full measure of sound is written as a dotted half note. (It is the whole rest that conventionally marks a full measure of silence in any meter.)
 - Students often rush eighth notes; practice them slowly with a metronome to internalize the subdivision.
 
 ## Questions
 
 ```yaml
-- question: "A piece is written in 3/4 time. A whole note appears in a measure. How many beats does it last?"
+- question: "A piece is written in 3/4 time, where the quarter note gets one beat. How many beats does a whole note represent?"
   type: multiple-choice
   options:
-    - "Four beats — a whole note always lasts four beats by definition"
     - "Three beats — a whole note fills one complete measure, and each measure in 3/4 has three beats"
+    - "Four beats — a whole note equals four quarter notes, so it is longer than one 3/4 measure; a full measure of sound in 3/4 is a dotted half note"
     - "Two beats — the 3/4 time signature halves the whole note's value"
     - "Six beats — a whole note spans two measures in 3/4 time"
   answer: 1
-  explanation: "This is the central misconception about whole notes. A whole note does not mean 'four beats' — it means 'one full measure.' In 4/4 time, that happens to be four beats, which is why the four-beat interpretation feels natural. But in 3/4 time, one measure = three beats, so a whole note lasts three beats. In 2/4 time it would last two beats. The whole note is a relative unit defined by the measure, not an absolute unit with a fixed beat count. The time signature determines how many beats are in a measure; the whole note fills that measure."
+  explanation: "This is the central misconception about whole notes. A whole note does not mean 'one full measure' — it means four quarter notes (or two half notes). In 3/4 the quarter note gets the beat, so a whole note represents four beats, one more than the measure holds. To sustain a sound through a full 3/4 measure, you write a dotted half note (2 + 1 = 3 beats). The confusion has two sources: in 4/4 a whole note happens to fill the measure exactly, and the whole rest (not the whole note) is conventionally used to mark a full measure of silence in any meter. The whole note's value is fixed relative to the other note values; the time signature determines which note gets the beat and how many beats fit in a measure."
 
 - question: "A dotted quarter note lasts how long in 4/4 time?"
   type: multiple-choice
@@ -60,15 +60,15 @@ Clap or tap note values while counting beats aloud. Use a metronome to feel the 
   answer: 2
   explanation: "A dot always adds half the note's own value. A quarter note = 1 beat; half of 1 beat = half a beat (one eighth note); so a dotted quarter = 1 + 0.5 = 1.5 beats. Option A is the most common error — students sometimes think the dot doubles rather than adds half. The formula is: dotted note = original × 3/2. This is why the fraction prerequisite is mentioned — adding half of something to itself is multiplying by 3/2. So a dotted half note = 2 × 3/2 = 3 beats; a dotted eighth = 0.5 × 3/2 = 0.75 beats."
 
-- question: "A whole note generally lasts exactly four beats, regardless of the time signature."
+- question: "A whole note always lasts exactly four beats, regardless of the time signature."
   type: true-false
   answer: false
-  explanation: "A whole note lasts one full measure — and the number of beats per measure is determined by the time signature. In 4/4, a whole note lasts four beats. In 3/4, it lasts three beats. In 2/2 (cut time), it lasts two beats. The confusion arises because 4/4 is by far the most common time signature, so the four-beat experience feels like a definition. But 'whole' refers to a full measure, not to four beats specifically. This is one of the most persistent misconceptions in music notation."
+  explanation: "A whole note always equals four quarter notes, but a 'beat' is whatever note value the time signature's bottom number names. In 4/4 and 3/4, where the quarter note gets the beat, a whole note lasts four beats (in 3/4 that is longer than the measure, so a full measure of sound is a dotted half note). In 2/2 (cut time), where the half note gets the beat, it lasts two beats. In 3/8, where the eighth note gets the beat, it lasts eight. The confusion arises because 4/4 is by far the most common time signature, so the four-beat experience feels like a definition. But the whole note's fixed value is four quarter notes, not four beats. This is one of the most persistent misconceptions in music notation."
 
-- question: "A whole rest and a whole note have the same function: they both occupy exactly one full measure of silence or sound, respectively."
+- question: "In 3/4 time, a whole rest can mark a full measure of silence (three beats), even though a whole note in 3/4 would last four beats."
   type: true-false
   answer: true
-  explanation: "Yes — rests and notes have a parallel hierarchy, and a whole rest occupies exactly one full measure of silence, just as a whole note occupies one full measure of sustained sound. This is important because a whole rest in 3/4 time still lasts three beats, not four. Rests are not empty filler — they are musical events with defined durations. A dramatic whole rest after a climactic phrase is as compositionally significant as the notes surrounding it."
+  explanation: "Yes — rests and notes have a parallel hierarchy, but the whole rest has one special convention: it marks a full measure of silence in any meter. So a whole rest in 3/4 time lasts three beats, not four. The whole note has no such convention; it always equals four quarter notes, so a full 3/4 measure of sound is written as a dotted half note. Rests are not empty filler — they are musical events with defined durations. A dramatic whole rest after a climactic phrase is as compositionally significant as the notes surrounding it."
 
 - question: "What does a dot after a note do to its duration, and how many beats does a dotted half note last in 4/4 time? Show your reasoning."
   type: short-answer
@@ -80,7 +80,7 @@ Clap or tap note values while counting beats aloud. Use a metronome to feel the 
 
 Pitch tells you what frequency to play; **duration** tells you how long to sustain it and how long to wait before the next sound. Together they produce rhythm, which is the time-based dimension of music. You already know how to read pitch from the staff and clefs — note durations add the second layer of information that turns a sequence of pitches into an actual piece of music with a recognizable pulse and shape.
 
-The duration system works like the fraction system you already know. A **whole note** is the reference unit (not always four beats, but one full measure). A **half note** is half a whole note — two per measure in 4/4 time. A **quarter note** is a quarter of a whole note. An **eighth note** is an eighth, a **sixteenth** is a sixteenth, and so on down. Each level is exactly half the previous: two halves equal one whole, two quarters equal one half, two eighths equal one quarter. This binary subdivision is why the system is learnable as a tree: at each level you split the parent note into two equal children. The visual notation supports this — whole notes are open oval heads, half notes add a stem, quarter notes fill in the head, eighth notes add a flag, sixteenth notes add a second flag.
+The duration system works like the fraction system you already know. A **whole note** is the reference unit: it always equals four quarter notes, though how many beats that is depends on which note the time signature counts as the beat (it is not "one full measure" — in 3/4 a whole note would overflow the bar). A **half note** is half a whole note — two per measure in 4/4 time. A **quarter note** is a quarter of a whole note. An **eighth note** is an eighth, a **sixteenth** is a sixteenth, and so on down. Each level is exactly half the previous: two halves equal one whole, two quarters equal one half, two eighths equal one quarter. This binary subdivision is why the system is learnable as a tree: at each level you split the parent note into two equal children. The visual notation supports this — whole notes are open oval heads, half notes add a stem, quarter notes fill in the head, eighth notes add a flag, sixteenth notes add a second flag.
 
 **Rests** are the silences, and they have exactly the same hierarchy: whole rest, half rest, quarter rest, eighth rest, sixteenth rest, each half the duration of the previous. A common way to remember the whole rest and half rest: the whole rest hangs from a line (heavy, it falls), while the half rest sits on a line (light, it floats). Rests are not empty time — they are musical events, just as structurally meaningful as sounded notes. A dramatic silence after a climax is a whole rest doing compositional work.
 

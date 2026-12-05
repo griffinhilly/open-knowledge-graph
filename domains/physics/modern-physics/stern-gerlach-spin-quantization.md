@@ -26,7 +26,7 @@ An inhomogeneous magnetic field exerts a force on a magnetic dipole. Atoms with 
 Trace particle trajectories through sequential Stern-Gerlach devices with different orientations. Understand that measurement of one component randomizes the others. Quantitatively predict splitting angles and beam intensities.
 
 ## Common Misconceptions
-Particles do not have pre-existing definite spin states that are merely revealed by measurement (measurement creates the outcome). The two beams have equal intensity only if the initial beam is unpolarized; oriented beams split unequally.
+Particles do not have pre-existing definite spin states that are merely revealed by measurement (measurement creates the outcome). The two beams have equal intensity only if the initial beam has no net polarization along the device's axis (an unpolarized beam, or one polarized perpendicular to that axis); beams polarized with a component along the axis split unequally.
 
 ## Questions
 
@@ -59,7 +59,7 @@ Particles do not have pre-existing definite spin states that are merely revealed
 - question: "A Stern-Gerlach device always splits an incoming beam into two beams of equal intensity, regardless of how the input beam was prepared."
   type: true-false
   answer: false
-  explanation: "Equal intensity (50/50 split) only occurs when the input beam is unpolarized — when atoms have random spin orientations. If the input beam has already been selected for a definite spin direction, the intensities will be unequal. For example, a pure spin-up-z beam sent through a z-device gives 100% spin-up and 0% spin-down. Equal splitting along z only arises for beams in eigenstates of S_x or S_y (or any axis perpendicular to z)."
+  explanation: "Equal intensity (50/50 split) occurs only when the input beam has no net spin polarization along the device's axis. That includes an unpolarized beam (atoms with random spin orientations) and a beam prepared in an eigenstate of S_x or S_y (or any axis perpendicular to z) and sent through a z-device. If the input beam has been selected for a spin direction with a component along the device's axis, the intensities will be unequal. For example, a pure spin-up-z beam sent through a z-device gives 100% spin-up and 0% spin-down."
 
 - question: "Why does the sequential Stern-Gerlach experiment (z → x → z) demonstrate that spin components are incompatible observables, rather than simply showing that the x-measurement physically disturbs a pre-existing spin state?"
   type: short-answer

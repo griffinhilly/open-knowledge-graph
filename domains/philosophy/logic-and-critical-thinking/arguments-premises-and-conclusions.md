@@ -41,10 +41,10 @@ Identify premises and conclusions in everyday arguments. Ask: 'What is the speak
   answer: 2
   explanation: "An argument requires at least one premise and a conclusion connected by a reasoning relationship. 'It's raining' is the premise; 'bring an umbrella' is the conclusion supported by it. A bare statement, an isolated opinion, and a question are not arguments — they make no claim supported by evidence."
 
-- question: "The conclusion of an argument is expected to generally appear at the end of the passage."
+- question: "The conclusion of an argument must always appear at the end of the passage."
   type: true-false
-  answer: true
-  explanation: "Conclusions most commonly appear at the end of a passage, following the premises that support them — this is the natural 'because X, therefore Y' structure. However, conclusions can also appear at the beginning or middle. They are ultimately identified by their logical role (the claim the premises support), not strictly by position, but end-of-passage is the typical default."
+  answer: false
+  explanation: "Conclusions can appear at the beginning, middle, or end of a passage. 'You should bring an umbrella — it's raining' states the conclusion first and the premise second. Conclusions are identified by their logical role (the claim the premises support), not by position. Many arguments do end with the conclusion, following the 'because X, therefore Y' pattern, but that is a habit of style, not a rule."
 
 - question: "What is the difference between a premise and a conclusion in an argument?"
   type: short-answer

@@ -1,0 +1,552 @@
+diff --git a/domains/mathematics/real-analysis/connected-sets.md b/domains/mathematics/real-analysis/connected-sets.md
+index 79f61fd37..33a004f23 100644
+--- a/domains/mathematics/real-analysis/connected-sets.md
++++ b/domains/mathematics/real-analysis/connected-sets.md
+@@ -62,10 +62,10 @@ Test the definition on sets where intuition is shaky. For ℚ, take U = ℚ ∩
+   answer: true
+   explanation: "This is the complete characterization of connected subsets of ℝ. An interval cannot be split into two disjoint non-empty open parts because any gap would create such a split. Conversely, any non-interval subset of ℝ has a gap — a point not in the set between two points that are — and this gap immediately provides the separation required by the definition of disconnectedness. The equivalence 'connected ⟺ interval' is specific to ℝ; in higher dimensions, connected does not imply path-connected or convex."
+ 
+-- question: "A set S ⊆ ℝ is disconnected mainly if it can be written as a union of two disjoint non-empty closed sets (in the subspace topology)."
++- question: "A set S ⊆ ℝ is disconnected only if it can be written as a union of two disjoint non-empty sets that are closed in ℝ (not merely closed relative to S)."
+   type: true-false
+   answer: false
+-  explanation: "The standard definition of disconnectedness uses open sets: S is disconnected if S = U ∪ V with U, V non-empty, disjoint, and open in the subspace topology. However, in the subspace topology, U and V would each also be closed (since each is the complement of the other within S). So for subsets of ℝ, the open-set and closed-set formulations are actually equivalent — but the statement as posed is misleading because it suggests closed sets are the fundamental requirement, when the definition is given in terms of open sets. More importantly, not all disconnected sets can be split by globally closed sets in ℝ; the subspace topology is what matters."
++  explanation: "The standard definition of disconnectedness uses open sets: S is disconnected if S = U ∪ V with U, V non-empty, disjoint, and open in the subspace topology. In the subspace topology, U and V are each also closed (since each is the complement of the other within S), so 'closed relative to S' would be an equivalent formulation. Closed in ℝ is a much stronger requirement. A union of two sets closed in ℝ is itself closed in ℝ, so a disconnected set that is not closed in ℝ cannot be split that way: (0, 1) ∪ (1, 2) and ℚ are both disconnected, yet neither is a union of two sets closed in ℝ. Not all disconnected sets can be split by globally closed sets in ℝ; the subspace topology is what matters."
+ 
+ - question: "Using the definition precisely, explain why the set {0, 1} ⊂ ℝ (with the subspace topology inherited from ℝ) is disconnected."
+   type: short-answer
+diff --git a/domains/music/music-theory-fundamentals/note-durations-and-rests.md b/domains/music/music-theory-fundamentals/note-durations-and-rests.md
+index b1c7af58d..b5ff47ec1 100644
+--- a/domains/music/music-theory-fundamentals/note-durations-and-rests.md
++++ b/domains/music/music-theory-fundamentals/note-durations-and-rests.md
+@@ -34,21 +34,21 @@ Musical notation represents not only pitch but also duration — how long each n
+ Clap or tap note values while counting beats aloud. Use a metronome to feel the subdivision relationships. Draw a duration tree showing how whole notes divide into halves, quarters, and so on.
+ 
+ ## Common Misconceptions
+-- 'Whole note' does not always mean 'four beats' — it means one full measure, which in 3/4 time would be three beats.
++- A whole note is not 'one full measure' — it always equals four quarter notes, so in 3/4 time it is longer than a measure, and a full measure of sound is written as a dotted half note. (It is the whole rest that conventionally marks a full measure of silence in any meter.)
+ - Students often rush eighth notes; practice them slowly with a metronome to internalize the subdivision.
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "A piece is written in 3/4 time. A whole note appears in a measure. How many beats does it last?"
++- question: "A piece is written in 3/4 time, where the quarter note gets one beat. How many beats does a whole note represent?"
+   type: multiple-choice
+   options:
+-    - "Four beats — a whole note always lasts four beats by definition"
+     - "Three beats — a whole note fills one complete measure, and each measure in 3/4 has three beats"
++    - "Four beats — a whole note equals four quarter notes, so it is longer than one 3/4 measure; a full measure of sound in 3/4 is a dotted half note"
+     - "Two beats — the 3/4 time signature halves the whole note's value"
+     - "Six beats — a whole note spans two measures in 3/4 time"
+   answer: 1
+-  explanation: "This is the central misconception about whole notes. A whole note does not mean 'four beats' — it means 'one full measure.' In 4/4 time, that happens to be four beats, which is why the four-beat interpretation feels natural. But in 3/4 time, one measure = three beats, so a whole note lasts three beats. In 2/4 time it would last two beats. The whole note is a relative unit defined by the measure, not an absolute unit with a fixed beat count. The time signature determines how many beats are in a measure; the whole note fills that measure."
++  explanation: "This is the central misconception about whole notes. A whole note does not mean 'one full measure' — it means four quarter notes (or two half notes). In 3/4 the quarter note gets the beat, so a whole note represents four beats, one more than the measure holds. To sustain a sound through a full 3/4 measure, you write a dotted half note (2 + 1 = 3 beats). The confusion has two sources: in 4/4 a whole note happens to fill the measure exactly, and the whole rest (not the whole note) is conventionally used to mark a full measure of silence in any meter. The whole note's value is fixed relative to the other note values; the time signature determines which note gets the beat and how many beats fit in a measure."
+ 
+ - question: "A dotted quarter note lasts how long in 4/4 time?"
+   type: multiple-choice
+@@ -60,15 +60,15 @@ Clap or tap note values while counting beats aloud. Use a metronome to feel the
+   answer: 2
+   explanation: "A dot always adds half the note's own value. A quarter note = 1 beat; half of 1 beat = half a beat (one eighth note); so a dotted quarter = 1 + 0.5 = 1.5 beats. Option A is the most common error — students sometimes think the dot doubles rather than adds half. The formula is: dotted note = original × 3/2. This is why the fraction prerequisite is mentioned — adding half of something to itself is multiplying by 3/2. So a dotted half note = 2 × 3/2 = 3 beats; a dotted eighth = 0.5 × 3/2 = 0.75 beats."
+ 
+-- question: "A whole note generally lasts exactly four beats, regardless of the time signature."
++- question: "A whole note always lasts exactly four beats, regardless of the time signature."
+   type: true-false
+   answer: false
+-  explanation: "A whole note lasts one full measure — and the number of beats per measure is determined by the time signature. In 4/4, a whole note lasts four beats. In 3/4, it lasts three beats. In 2/2 (cut time), it lasts two beats. The confusion arises because 4/4 is by far the most common time signature, so the four-beat experience feels like a definition. But 'whole' refers to a full measure, not to four beats specifically. This is one of the most persistent misconceptions in music notation."
++  explanation: "A whole note always equals four quarter notes, but a 'beat' is whatever note value the time signature's bottom number names. In 4/4 and 3/4, where the quarter note gets the beat, a whole note lasts four beats (in 3/4 that is longer than the measure, so a full measure of sound is a dotted half note). In 2/2 (cut time), where the half note gets the beat, it lasts two beats. In 3/8, where the eighth note gets the beat, it lasts eight. The confusion arises because 4/4 is by far the most common time signature, so the four-beat experience feels like a definition. But the whole note's fixed value is four quarter notes, not four beats. This is one of the most persistent misconceptions in music notation."
+ 
+-- question: "A whole rest and a whole note have the same function: they both occupy exactly one full measure of silence or sound, respectively."
++- question: "In 3/4 time, a whole rest can mark a full measure of silence (three beats), even though a whole note in 3/4 would last four beats."
+   type: true-false
+   answer: true
+-  explanation: "Yes — rests and notes have a parallel hierarchy, and a whole rest occupies exactly one full measure of silence, just as a whole note occupies one full measure of sustained sound. This is important because a whole rest in 3/4 time still lasts three beats, not four. Rests are not empty filler — they are musical events with defined durations. A dramatic whole rest after a climactic phrase is as compositionally significant as the notes surrounding it."
++  explanation: "Yes — rests and notes have a parallel hierarchy, but the whole rest has one special convention: it marks a full measure of silence in any meter. So a whole rest in 3/4 time lasts three beats, not four. The whole note has no such convention; it always equals four quarter notes, so a full 3/4 measure of sound is written as a dotted half note. Rests are not empty filler — they are musical events with defined durations. A dramatic whole rest after a climactic phrase is as compositionally significant as the notes surrounding it."
+ 
+ - question: "What does a dot after a note do to its duration, and how many beats does a dotted half note last in 4/4 time? Show your reasoning."
+   type: short-answer
+@@ -80,7 +80,7 @@ Clap or tap note values while counting beats aloud. Use a metronome to feel the
+ 
+ Pitch tells you what frequency to play; **duration** tells you how long to sustain it and how long to wait before the next sound. Together they produce rhythm, which is the time-based dimension of music. You already know how to read pitch from the staff and clefs — note durations add the second layer of information that turns a sequence of pitches into an actual piece of music with a recognizable pulse and shape.
+ 
+-The duration system works like the fraction system you already know. A **whole note** is the reference unit (not always four beats, but one full measure). A **half note** is half a whole note — two per measure in 4/4 time. A **quarter note** is a quarter of a whole note. An **eighth note** is an eighth, a **sixteenth** is a sixteenth, and so on down. Each level is exactly half the previous: two halves equal one whole, two quarters equal one half, two eighths equal one quarter. This binary subdivision is why the system is learnable as a tree: at each level you split the parent note into two equal children. The visual notation supports this — whole notes are open oval heads, half notes add a stem, quarter notes fill in the head, eighth notes add a flag, sixteenth notes add a second flag.
++The duration system works like the fraction system you already know. A **whole note** is the reference unit: it always equals four quarter notes, though how many beats that is depends on which note the time signature counts as the beat (it is not "one full measure" — in 3/4 a whole note would overflow the bar). A **half note** is half a whole note — two per measure in 4/4 time. A **quarter note** is a quarter of a whole note. An **eighth note** is an eighth, a **sixteenth** is a sixteenth, and so on down. Each level is exactly half the previous: two halves equal one whole, two quarters equal one half, two eighths equal one quarter. This binary subdivision is why the system is learnable as a tree: at each level you split the parent note into two equal children. The visual notation supports this — whole notes are open oval heads, half notes add a stem, quarter notes fill in the head, eighth notes add a flag, sixteenth notes add a second flag.
+ 
+ **Rests** are the silences, and they have exactly the same hierarchy: whole rest, half rest, quarter rest, eighth rest, sixteenth rest, each half the duration of the previous. A common way to remember the whole rest and half rest: the whole rest hangs from a line (heavy, it falls), while the half rest sits on a line (light, it floats). Rests are not empty time — they are musical events, just as structurally meaningful as sounded notes. A dramatic silence after a climax is a whole rest doing compositional work.
+ 
+diff --git a/domains/philosophy/epistemology/anti-luck-conditions-knowledge.md b/domains/philosophy/epistemology/anti-luck-conditions-knowledge.md
+index 7cca0af72..ff2d51c8d 100644
+--- a/domains/philosophy/epistemology/anti-luck-conditions-knowledge.md
++++ b/domains/philosophy/epistemology/anti-luck-conditions-knowledge.md
+@@ -53,10 +53,10 @@ Test safety and sensitivity with lottery cases and fake barn cases. See why each
+   answer: 0
+   explanation: "Sensitivity (Nozick) requires: if P were false, you would not believe P. For Henry: if there were no barn in front of him, he would still believe there was one — he would be looking at an indistinguishable facade. The nearest 'no barn here' worlds are accessible, and his belief survives in them unchanged. Sensitivity fails, diagnosing the barn case as non-knowledge. His belief does not track the truth: it would persist even in error-worlds close to his actual situation."
+ 
+-- question: "A belief that satisfies the safety condition should also satisfy the sensitivity condition, and vice versa — the two conditions are equivalent."
++- question: "A belief that satisfies the safety condition must also satisfy the sensitivity condition, and vice versa — the two conditions are equivalent."
+   type: true-false
+   answer: false
+-  explanation: "Safety and sensitivity can come apart. Lottery cases illustrate this: my pre-draw belief that I will not win satisfies sensitivity (if I had won, I would believe I had won — I'd see the ticket) but may fail safety (in nearby worlds where I hold that belief, there is a small but non-negligible chance I do win). Other cases push in the other direction. The conditions encode different modal relationships: sensitivity concerns what happens if the content is false; safety concerns what happens in nearby worlds where the belief is held. They are not equivalent."
++  explanation: "Safety and sensitivity can come apart. Skeptical hypotheses illustrate this: my belief that I am not a brain in a vat fails sensitivity (if I were a brain in a vat, I would still believe I was not — my experiences would be the same) but satisfies safety (brain-in-a-vat worlds are remote, so in nearby worlds where I hold that belief, it is true). Other cases push in the other direction. The conditions encode different modal relationships: sensitivity concerns what happens if the content is false; safety concerns what happens in nearby worlds where the belief is held. They are not equivalent."
+ 
+ - question: "Anti-luck conditions require that knowledge is incompatible with any element of luck — even ordinary epistemic luck like being in the right place at the right time to observe an event."
+   type: true-false
+@@ -73,8 +73,8 @@ Test safety and sensitivity with lottery cases and fake barn cases. See why each
+ 
+ Your prerequisite work on Gettier cases showed that justified true belief is not sufficient for knowledge — someone can believe something, be justified in believing it, and be right, while still clearly not *knowing* it. The barn façade case is canonical: Henry drives through a region where nearly all visible structures are fake barn fronts, but happens to stop in front of the one real barn. He forms the belief "there is a barn in front of me," and he is justified (barn fronts look like barns) and true (it really is a barn). Yet philosophers widely agree Henry does not *know* there is a barn there. The reason is luck: he just happened to stop in front of the one real one. Anti-luck conditions are attempts to diagnose, precisely and rigorously, what kind of luck is incompatible with knowledge.
+ 
+-The **sensitivity condition** (Nozick) analyzes this in counterfactual terms: you know P only if, if P were false, you would not believe P. Consider the barn case: if there were no barn in front of Henry, he would still believe there was one (because he would be looking at a façade). Sensitivity fails — hence no knowledge. The condition has strong intuitive support. If my belief would remain unchanged even in a world where what I believe is false, something clearly has gone wrong. However, sensitivity runs into trouble with lottery cases. I believe I will not win the lottery; if I had won, I would believe I had won (I would see the ticket). My belief that I will lose is sensitive — but it seems odd to say I *know* I will lose before the draw.
++The **sensitivity condition** (Nozick) analyzes this in counterfactual terms: you know P only if, if P were false, you would not believe P. Consider the barn case: if there were no barn in front of Henry, he would still believe there was one (because he would be looking at a façade). Sensitivity fails — hence no knowledge. The condition has strong intuitive support. If my belief would remain unchanged even in a world where what I believe is false, something clearly has gone wrong. Sensitivity also handles lottery cases: before the draw, if my ticket were going to win, I would still believe it will lose, so my belief is insensitive — which matches the intuition that I do not *know* I will lose. However, sensitivity runs into trouble with skeptical hypotheses. I believe I am not a brain in a vat; if I were one, I would still believe I was not (my experiences would be the same). So my belief is insensitive, and sensitivity says I do not know it — even though I know I have hands, which entails it.
+ 
+-The **safety condition** (Sosa, Williamson) reverses the conditional: you know P only if, in nearby possible worlds where you believe P by the same method, P is true. For Henry: in nearby worlds (driving through the same region), he believes "there is a barn" based on visual appearance, but in many of those worlds what he is looking at is a façade. Safety fails — hence no knowledge. Safety handles lottery cases more smoothly: in nearby worlds, I do not believe I won the lottery (I only believe it once I see the ticket), so my belief that I have not won can be safe.
++The **safety condition** (Sosa, Williamson) reverses the conditional: you know P only if, in nearby possible worlds where you believe P by the same method, P is true. For Henry: in nearby worlds (driving through the same region), he believes "there is a barn" based on visual appearance, but in many of those worlds what he is looking at is a façade. Safety fails — hence no knowledge. Safety handles skeptical hypotheses more smoothly: brain-in-a-vat worlds are remote, so in nearby worlds where I believe I am not a brain in a vat, the belief is true — it is safe, and my knowledge that I have hands can extend to it.
+ 
+ The deeper point these conditions illuminate is that knowledge requires a certain kind of **modal connection** between your belief and the truth. It is not enough that you happened to believe truly; the truth must be reliably involved in why you believe. Your belief must not be the kind that would survive in error-worlds close to the actual one. Neither condition captures this perfectly — there are counterexamples to strong formulations of each — but they focus the investigation in a way that "justified true belief" never did. They explain *why* Gettier cases fail: in each case, the actual world happens to cooperate with the belief, but the nearby counterfactual structure reveals that the connection between belief and truth is fragile rather than robust. Anti-luck conditions try to make "not fragile" precise.
+diff --git a/domains/philosophy/epistemology/closure-principles-formalized.md b/domains/philosophy/epistemology/closure-principles-formalized.md
+index 9c6bf0f0d..f7a42c943 100644
+--- a/domains/philosophy/epistemology/closure-principles-formalized.md
++++ b/domains/philosophy/epistemology/closure-principles-formalized.md
+@@ -53,10 +53,10 @@ A closure principle states that if an agent knows p and knows that p entails q,
+   answer: true
+   explanation: "This is precisely the motivation articulated by Dretske and Nozick. By denying closure, they can say: 'I know I have two hands' and 'I don't know I'm not a brain in a vat' without contradiction, because the second doesn't follow from the first. Rejecting closure is not rejecting logic — it is denying that the logical transmission of truth is matched by a transmission of knowledge in all cases."
+ 
+-- question: "In possible-worlds semantics, the closure principle holds without exception: if p is true in most epistemically accessible worlds and p → q is true in most accessible worlds, then q is true in most accessible worlds."
++- question: "In standard possible-worlds semantics, where Kₐp means p is true in every world the agent cannot rule out, an agent can know p and know p → q and yet fail to know q."
+   type: true-false
+   answer: false
+-  explanation: "The logical argument in the possible-worlds framework is valid, but closure can still fail epistemically if the agent fails to know a valid implication. The formal analysis shows the logic is sound, but whether the agent's epistemic state satisfies all the conditions of closure is a separate question. More importantly, the closure debate often focuses on whether the possible-worlds account of knowledge itself must be revised — contextualist and relevant alternatives theories modify the accessibility relation in ways that make closure fail even within the framework."
++  explanation: "Within the standard framework, closure is automatic: if p is true in every accessible world and p → q is true in every accessible world, then q is true in every accessible world, so Kₐq. (This is the K axiom of modal logic, and it is part of why the framework is charged with modeling agents as logically omniscient.) So closure can fail only if the possible-worlds account of knowledge itself is revised. Relevant alternatives theories such as Dretske's do this: they let the set of worlds that matter vary with the proposition known, so knowing 'I have hands' requires ruling out only nearby handless worlds, while knowing 'I am not a brain in a vat' requires ruling out a far-off skeptical world. Contextualists, by contrast, keep closure within each context and let the standards shift between contexts."
+ 
+ - question: "State the closure principle formally using the Kₐ notation, then explain how its contrapositive form generates a skeptical argument against ordinary knowledge."
+   type: short-answer
+diff --git a/domains/philosophy/epistemology/epistemic-accessibility-relations.md b/domains/philosophy/epistemology/epistemic-accessibility-relations.md
+index 79491f8e3..44a178aa4 100644
+--- a/domains/philosophy/epistemology/epistemic-accessibility-relations.md
++++ b/domains/philosophy/epistemology/epistemic-accessibility-relations.md
+@@ -47,10 +47,10 @@ An accessibility relation R relates possible worlds to possible worlds, with wRw
+   answer: 1
+   explanation: "Justified false belief is modeled by non-reflexivity: the agent's accessible worlds (those they cannot rule out) do not include the actual world w. The believed worlds all make p true — that is why the agent believes p — but the actual world is not among them, so p is false there. This is precisely why you cannot KNOW a falsehood but can BELIEVE one: knowledge requires reflexivity (the actual world must be accessible), belief does not. Option A is contradictory: reflexivity is the property wRw, so it cannot simultaneously hold and fail."
+ 
+-- question: "If an agent's epistemic accessibility relation satisfies transitivity, the agent achieves omniscience — they know everything that is true in most logically possible worlds."
++- question: "If an agent's epistemic accessibility relation satisfies transitivity, the agent achieves omniscience — they know every true proposition."
+   type: true-false
+   answer: false
+-  explanation: "Transitivity gives the 4 axiom: Kp → KKp (positive introspection — if you know p, you know that you know p). It does NOT give omniscience. The agent still only knows what holds in all their accessible worlds; transitivity just says that what is accessible from accessible worlds is also directly accessible. The agent remains ignorant of facts outside their epistemic range. Omniscience would require a universal accessibility relation (every world accesses every other), which is a far stronger property."
++  explanation: "Transitivity gives the 4 axiom: Kp → KKp (positive introspection — if you know p, you know that you know p). It does NOT give omniscience. The agent still only knows what holds in all their accessible worlds; transitivity just says that what is accessible from accessible worlds is also directly accessible. The agent remains ignorant of facts outside their epistemic range. Omniscience would require each world to access only itself, so that the agent can rule out every alternative. A universal accessibility relation (every world accesses every other) gives the opposite: an agent who can rule out nothing and knows only what is true in every world."
+ 
+ - question: "The philosophical debate about whether knowledge requires 'negative introspection' (¬Kp → K¬Kp — if you don't know p, you know that you don't know it) can be precisely restated as a question about whether the epistemic accessibility relation is Euclidean."
+   type: true-false
+diff --git a/domains/philosophy/epistemology/epistemic-luck.md b/domains/philosophy/epistemology/epistemic-luck.md
+index 1ee765ced..8818af30e 100644
+--- a/domains/philosophy/epistemology/epistemic-luck.md
++++ b/domains/philosophy/epistemology/epistemic-luck.md
+@@ -75,7 +75,7 @@ The deeper lesson is that knowledge requires more than accidentally getting thin
+ - question: "The sensitivity condition and the safety condition always classify beliefs identically — any belief that passes one passes the other."
+   type: true-false
+   answer: false
+-  explanation: "Sensitivity and safety are not equivalent and diverge on important cases. Sensitivity says: if p were false, S would not believe p. Safety says: S could not easily have had a false belief via the same method. They come apart on necessary truths: 'If 2+2=4 were false, would you still believe it?' is a meaningless counterfactual (there is no possible world where 2+2≠4), so sensitivity cannot classify beliefs in necessary truths. But you can have safe beliefs in necessary truths (your belief-forming process reliably tracks them). This is why safety is generally preferred — it handles necessary truths without counterintuitive results."
++  explanation: "Sensitivity and safety are not equivalent and diverge on important cases. Sensitivity says: if p were false, S would not believe p. Safety says: S could not easily have had a false belief via the same method. They come apart on skeptical hypotheses: my belief that I am not a brain in a vat is insensitive (if I were one, I would still believe I was not) but safe (brain-in-a-vat worlds are remote, so I could not easily be wrong about it). Necessary truths expose a further difference. 'If 2+2=4 were false, would you still believe it?' has an impossible antecedent: on the standard semantics such counterfactuals are vacuously true, so every belief in a necessary truth counts as sensitive, even a lucky guess; on other views sensitivity simply cannot classify such beliefs. Safety can be extended to these cases by asking whether the same method could easily have produced false beliefs about similar propositions. This is part of why safety is generally preferred."
+ 
+ - question: "Why does the safety condition, rather than mere justification, rule out the stopped-clock case as knowledge?"
+   type: short-answer
+diff --git a/domains/philosophy/epistemology/justification-structures-and-hierarchies.md b/domains/philosophy/epistemology/justification-structures-and-hierarchies.md
+index 59081c2d6..fb575ecf2 100644
+--- a/domains/philosophy/epistemology/justification-structures-and-hierarchies.md
++++ b/domains/philosophy/epistemology/justification-structures-and-hierarchies.md
+@@ -26,7 +26,7 @@ status: validated
+ # Justification Structures and Hierarchies
+ 
+ ## Core Idea
+-Justification can be modeled as a partial order or directed graph on a set of beliefs. Foundationalism imposes a hierarchy with foundational beliefs at the base; coherentism allows cycles and mutual support; infinitist allows infinite chains. Formal analysis reveals trade-offs: foundationalism explains epistemic grounds but struggles with the isolation objection; coherentism allows mutual support but can justify falsehoods; infinitism avoids regress but seems epistemically idle.
++Justification can be modeled as a partial order or directed graph on a set of beliefs. Foundationalism imposes a hierarchy with foundational beliefs at the base; coherentism allows cycles and mutual support; infinitist allows infinite chains. Formal analysis reveals trade-offs: foundationalism explains epistemic grounds but struggles to justify its foundations without arbitrariness; coherentism allows mutual support but faces the isolation objection (a coherent system can be cut off from reality and justify falsehoods); infinitism avoids regress but seems epistemically idle.
+ 
+ ## Questions
+ 
+@@ -36,10 +36,10 @@ Justification can be modeled as a partial order or directed graph on a set of be
+   options:
+     - "Foundationalism has more beliefs (nodes) than coherentism, making it a richer theory"
+     - "Foundationalism produces a directed acyclic graph with privileged foundational nodes (no incoming edges); coherentism removes the acyclic constraint and allows cycles of mutual support"
+-    - "Coherentism is always preferable because it avoids the isolation problem that undermines foundationalism"
++    - "Coherentism is always preferable because it avoids the arbitrary-foundations problem that undermines foundationalism"
+     - "Foundationalism allows infinite justificatory chains; coherentism does not"
+   answer: 1
+-  explanation: "The graph-theoretic model makes the difference precise. In foundationalism, justification flows in one direction only — from foundational beliefs (which have no incoming justificatory edges) upward through derived beliefs. No cycles are allowed. In coherentism, B can justify A while A also contributes to justifying B; the network has no privileged nodes and justification is a property of the whole web rather than something transmitted from special sources. This structural difference has deep consequences: foundationalism provides groundedness at the cost of the isolation objection; coherentism provides mutual support at the cost of potentially bootstrapping coherent fictions."
++  explanation: "The graph-theoretic model makes the difference precise. In foundationalism, justification flows in one direction only — from foundational beliefs (which have no incoming justificatory edges) upward through derived beliefs. No cycles are allowed. In coherentism, B can justify A while A also contributes to justifying B; the network has no privileged nodes and justification is a property of the whole web rather than something transmitted from special sources. This structural difference has deep consequences: foundationalism provides groundedness at the cost of the charge that its foundations are arbitrary; coherentism provides mutual support at the cost of the isolation objection — a coherent system might bootstrap justification for coherent fictions."
+ 
+ - question: "A philosopher reasons: 'I believe P because Q supports it; Q because R supports it; and R because P supports it.' This pattern of justification exemplifies:"
+   type: multiple-choice
+@@ -56,14 +56,14 @@ Justification can be modeled as a partial order or directed graph on a set of be
+   answer: true
+   explanation: "This accurately describes the trade-offs Peter Klein's infinitism navigates. By allowing infinite non-repeating chains of justification, infinitism sidesteps the regress problem: there is always another reason available, so neither an arbitrary stopping point (foundationalism) nor a circle (coherentism) is required. The cost is that no belief seems fully justified — you can always demand one more reason. Klein responds that what matters is that the infinite chain of reasons exists and is accessible in principle, not that all reasons are consciously traversed. But critics find this unsatisfying as an account of actual epistemic practice."
+ 
+-- question: "The isolation objection is directed at coherentism, claiming that internally coherent networks of beliefs could still be substantially disconnected from external reality."
++- question: "The isolation objection is directed at foundationalism, claiming that a well-grounded foundational belief system could still be completely cut off from external reality."
+   type: true-false
+   answer: false
+-  explanation: "The isolation objection is directed at foundationalism, not coherentism. The worry is that a foundational architecture might produce beliefs that are well-grounded within the system — tracing correctly back to foundational beliefs — but the whole system could be cut off from the external world. The *analogous* objection to coherentism is different: that cycles of mutual support might bootstrap justification for a completely fictional belief system, since internal coherence doesn't guarantee contact with truth. Both theories face structural objections, but they are different objections."
++  explanation: "The isolation objection is directed at coherentism, not foundationalism. Because coherentism makes justification a matter of how beliefs fit with one another, cycles of mutual support might bootstrap justification for a completely fictional belief system: internal coherence doesn't guarantee contact with the world. Foundationalism is built to block this worry, since its basic beliefs are anchored in experience or direct awareness. Its own structural objection is different: what justifies the foundations themselves? If nothing does, the stopping point looks arbitrary. Both theories face structural objections, but they are different objections."
+ 
+ - question: "Compare the three structural responses to the justification regress problem. What unique trade-off does each make between groundedness, coherence, and completeness?"
+   type: short-answer
+-  answer: "Foundationalism (DAG structure) prioritizes groundedness: by terminating chains at self-justifying foundational beliefs, it ensures every belief has an ultimate anchor. It trades away coherence (foundational beliefs don't need external support) and faces the isolation objection. Coherentism (cycles allowed) prioritizes coherence: beliefs justify each other mutually, and the system as a whole is what has justificatory status. It trades away groundedness (no privileged anchors) and faces the bootstrapping objection. Infinitism (infinite chains) avoids the arbitrariness and circularity of the others, but trades away completeness — justification is perpetually in progress and never fully achieved."
++  answer: "Foundationalism (DAG structure) prioritizes groundedness: by terminating chains at self-justifying foundational beliefs, it ensures every belief has an ultimate anchor. It trades away coherence (foundational beliefs don't need external support) and faces the charge that its stopping points are arbitrary. Coherentism (cycles allowed) prioritizes coherence: beliefs justify each other mutually, and the system as a whole is what has justificatory status. It trades away groundedness (no privileged anchors) and faces the isolation (bootstrapping) objection: a coherent system could be cut off from reality. Infinitism (infinite chains) avoids the arbitrariness and circularity of the others, but trades away completeness — justification is perpetually in progress and never fully achieved."
+   explanation: "The formal analysis reveals that each theory is a different answer to the same structural question: how do you terminate, cycle, or extend the justificatory graph? Each choice optimizes one dimension of epistemic value while sacrificing another. Real epistemic systems arguably blend all three: perceptual reports function as near-foundational anchors, most beliefs support each other coherentistically, and some inferential chains extend very far. The models are idealizations, but they make the trade-offs explicit in a way that purely verbal argument obscures."
+ ```
+ 
+@@ -71,9 +71,9 @@ Justification can be modeled as a partial order or directed graph on a set of be
+ 
+ You already know the regress problem: if every justified belief must be justified by another belief, justification either regresses infinitely, cycles back on itself, or terminates at something unjustified. The three main theories — foundationalism, coherentism, and infinitism — are three different structural responses to this problem. A powerful way to understand the differences is to model them geometrically, using the framework of directed graphs that your logic background gives you.
+ 
+-Represent beliefs as **nodes** and justificatory support as **directed edges** (an arrow from A to B means "A justifies B"). On this model, **foundationalism** produces a **directed acyclic graph** (DAG) with a partial order — arrows run from foundational beliefs (no incoming edges) upward through derived beliefs. The foundational nodes are self-justifying or justified by something outside the belief system (experience, direct awareness). The advantage of this structure is that it has a clean "ground floor": tracing any belief's justification eventually terminates at a foundation. The objection is the **isolation problem**: a foundational architecture could, in principle, produce a consistent and well-grounded belief system that is completely cut off from the world — the beliefs hang together correctly but correspond to nothing real.
++Represent beliefs as **nodes** and justificatory support as **directed edges** (an arrow from A to B means "A justifies B"). On this model, **foundationalism** produces a **directed acyclic graph** (DAG) with a partial order — arrows run from foundational beliefs (no incoming edges) upward through derived beliefs. The foundational nodes are self-justifying or justified by something outside the belief system (experience, direct awareness). The advantage of this structure is that it has a clean "ground floor": tracing any belief's justification eventually terminates at a foundation. The objection concerns the foundations themselves: what justifies the basic beliefs? If nothing does, the stopping point looks arbitrary; if something does, the regress seems to start again.
+ 
+-**Coherentism** removes the acyclic constraint, allowing **cycles**: B can justify A while A also contributes to the justification of B. The network has no privileged nodes; justification is a property of the system as a whole rather than a property transmitted from special sources. This avoids the isolation objection — coherentists argue that the web of beliefs must cohere with perceptual inputs, practical functioning, and other constraints that anchor it to reality. But it opens a different problem: if cycles are allowed, can a completely fictional belief system be "justified" simply because all its elements cohere with each other? A system of beliefs about an entirely invented world might be internally coherent without touching truth. Coherentists must explain what prevents mutual coherence from bootstrapping justification for anything.
++**Coherentism** removes the acyclic constraint, allowing **cycles**: B can justify A while A also contributes to the justification of B. The network has no privileged nodes; justification is a property of the system as a whole rather than a property transmitted from special sources. This avoids the problem of arbitrary foundations. But it opens a different problem, the **isolation objection**: if cycles are allowed, can a completely fictional belief system be "justified" simply because all its elements cohere with each other? A system of beliefs about an entirely invented world might be internally coherent without touching truth. Coherentists must explain what prevents mutual coherence from bootstrapping justification for anything — typically by arguing that the web of beliefs must cohere with perceptual inputs, practical functioning, and other constraints that anchor it to reality.
+ 
+ **Infinitism** (Peter Klein) allows **infinite chains**: there is no last node, and justification extends backward without limit through an infinite regress of reasons. This might seem absurd — how can a finite mind traverse an infinite chain? — but Klein argues that what matters is that *the reasons exist* and could in principle be given, not that they are all consciously accessed. Infinitism avoids both the arbitrariness of foundationalism (picking a foundation) and the circularity of coherentism. The objection is that it seems to leave justification perpetually incomplete: you can always demand one more reason, and the belief never seems fully justified.
+ 
+diff --git a/domains/philosophy/logic-and-critical-thinking/arguments-premises-and-conclusions.md b/domains/philosophy/logic-and-critical-thinking/arguments-premises-and-conclusions.md
+index f1b708448..ce217cd99 100644
+--- a/domains/philosophy/logic-and-critical-thinking/arguments-premises-and-conclusions.md
++++ b/domains/philosophy/logic-and-critical-thinking/arguments-premises-and-conclusions.md
+@@ -41,10 +41,10 @@ Identify premises and conclusions in everyday arguments. Ask: 'What is the speak
+   answer: 2
+   explanation: "An argument requires at least one premise and a conclusion connected by a reasoning relationship. 'It's raining' is the premise; 'bring an umbrella' is the conclusion supported by it. A bare statement, an isolated opinion, and a question are not arguments — they make no claim supported by evidence."
+ 
+-- question: "The conclusion of an argument is expected to generally appear at the end of the passage."
++- question: "The conclusion of an argument must always appear at the end of the passage."
+   type: true-false
+-  answer: true
+-  explanation: "Conclusions most commonly appear at the end of a passage, following the premises that support them — this is the natural 'because X, therefore Y' structure. However, conclusions can also appear at the beginning or middle. They are ultimately identified by their logical role (the claim the premises support), not strictly by position, but end-of-passage is the typical default."
++  answer: false
++  explanation: "Conclusions can appear at the beginning, middle, or end of a passage. 'You should bring an umbrella — it's raining' states the conclusion first and the premise second. Conclusions are identified by their logical role (the claim the premises support), not by position. Many arguments do end with the conclusion, following the 'because X, therefore Y' pattern, but that is a habit of style, not a rule."
+ 
+ - question: "What is the difference between a premise and a conclusion in an argument?"
+   type: short-answer
+diff --git a/domains/philosophy/logic-and-critical-thinking/validity-and-soundness.md b/domains/philosophy/logic-and-critical-thinking/validity-and-soundness.md
+index 09da5001c..0942a6b42 100644
+--- a/domains/philosophy/logic-and-critical-thinking/validity-and-soundness.md
++++ b/domains/philosophy/logic-and-critical-thinking/validity-and-soundness.md
+@@ -44,7 +44,7 @@ From your study of deductive reasoning, you know that deductive arguments aim to
+ 
+ An argument is **valid** if it is impossible for all its premises to be true while its conclusion is false. Validity is entirely a structural property — it concerns the logical relationship between premises and conclusion, not whether any of the statements involved are actually true. The argument "All cats are made of cheese; Socrates is a cat; therefore Socrates is made of cheese" is perfectly valid: the conclusion follows necessarily from the premises. Both premises are absurdly false, and the conclusion is false, but the argument's logical form is impeccable. If you could somehow make those premises true, the conclusion would have to be true as well. Validity asks a conditional question — "if the premises held, could the conclusion fail?" — and the actual truth of the premises is irrelevant to the answer.
+ 
+-An argument is **sound** if it is valid AND all of its premises are actually true. Soundness is the gold standard for deductive arguments because it guarantees a true conclusion: the premises are true (by the truth condition) and the conclusion cannot be false when the premises are true (by the validity condition). Together these entail that the conclusion is true. Every sound argument produces a true conclusion, but not every valid argument with a true conclusion is sound — the premises might be false while the conclusion happens to be true by coincidence. "All mammals are mortal; Socrates is a tree; therefore Socrates is mortal" is valid with a true conclusion and a false second premise. The conclusion's truth is accidental relative to the argument's logical structure.
++An argument is **sound** if it is valid AND all of its premises are actually true. Soundness is the gold standard for deductive arguments because it guarantees a true conclusion: the premises are true (by the truth condition) and the conclusion cannot be false when the premises are true (by the validity condition). Together these entail that the conclusion is true. Every sound argument produces a true conclusion, but not every valid argument with a true conclusion is sound — the premises might be false while the conclusion happens to be true by coincidence. "All fish are mortal; Socrates is a fish; therefore Socrates is mortal" is valid with a true conclusion and a false second premise. The conclusion's truth is accidental relative to the argument's logical structure.
+ 
+ The practical payoff of this distinction is a two-step evaluation method for any deductive argument. First, assess validity: does the conclusion follow from the premises? You can test this by asking whether there is any possible scenario in which all premises are true and the conclusion is false — if so, the argument is invalid regardless of what the premises actually say. Second, assess the actual truth of each premise independently. Only if both tests pass — valid form and true premises — does the argument establish its conclusion. This separation is what makes formal logic rigorous: it prevents you from accepting an argument just because its conclusion sounds right (it might be unsound despite being valid) and prevents you from rejecting an argument just because its premises are bizarre (it might be valid despite containing falsehoods).
+ 
+@@ -71,10 +71,10 @@ The practical payoff of this distinction is a two-step evaluation method for any
+   answer: 2
+   explanation: "Soundness requires (1) a valid argument AND (2) all premises actually true. Here, premise one ('all even numbers are divisible by 3') is false — consider 4 or 8. Even though the conclusion is true and the form is valid, the argument is unsound because a premise is false. This illustrates that you can have a valid argument with a false premise that arrives at a coincidentally true conclusion. Truth of the conclusion alone does not establish soundness."
+ 
+-- question: "If a valid argument has a true conclusion, then most its premises is expected to also be true."
++- question: "If a valid argument has a true conclusion, then all its premises must also be true."
+   type: true-false
+   answer: false
+-  explanation: "A valid argument with a false premise can still yield a true conclusion by coincidence. Example: 'All mammals are mortal. Socrates is a tree. Therefore Socrates is mortal.' The second premise is false, but the conclusion is true. Validity only guarantees that IF all premises are true THEN the conclusion is true — it says nothing about what happens when premises are false. Only soundness guarantees a true conclusion through logical necessity (valid form + true premises)."
++  explanation: "A valid argument with a false premise can still yield a true conclusion by coincidence. Example: 'All fish are mortal. Socrates is a fish. Therefore Socrates is mortal.' The second premise is false, but the conclusion is true. Validity only guarantees that IF all premises are true THEN the conclusion is true — it says nothing about what happens when premises are false. Only soundness guarantees a true conclusion through logical necessity (valid form + true premises)."
+ 
+ - question: "A sound argument guarantees a true conclusion."
+   type: true-false
+diff --git a/domains/philosophy/metaphysics/abstract-objects-existence.md b/domains/philosophy/metaphysics/abstract-objects-existence.md
+index 87d1a2eea..d9c2c7acd 100644
+--- a/domains/philosophy/metaphysics/abstract-objects-existence.md
++++ b/domains/philosophy/metaphysics/abstract-objects-existence.md
+@@ -55,7 +55,7 @@ Do abstract objects like numbers, properties, and propositions genuinely exist?
+ - question: "Nominalists must deny that mathematical statements like '7 is prime' are true, since on their view there is no object '7' for the statement to be about."
+   type: true-false
+   answer: false
+-  explanation: "This is a common mischaracterization. Most nominalist strategies preserve mathematical truth without ontological commitment to abstract objects. Fictionalists accept that '7 is prime' is true within a mathematical fiction. Modal structuralists paraphrase it as a claim about what would hold in any Peano-satisfying structure. Neither strategy declares mathematics false — they provide alternative analyses of what mathematical truth amounts to. Nominalism is a position about ontology, not about mathematical correctness."
++  explanation: "This is a common mischaracterization: nominalism does not force that denial. Modal structuralists paraphrase '7 is prime' as a claim about what would hold in any Peano-satisfying structure, and on that reading it comes out true with no object '7'. Fictionalists such as Hartry Field do deny that it is literally true, but they hold that it is true within the fiction of standard mathematics and that mathematics can be useful without being true. So denying literal truth is one nominalist option, not a requirement; nominalists differ on what mathematical truth amounts to. Nominalism is a position about ontology, not about mathematical correctness."
+ 
+ - question: "What is the epistemological problem for Platonism, and why does it represent a genuine philosophical challenge rather than a merely verbal puzzle?"
+   type: short-answer
+diff --git a/domains/philosophy/metaphysics/dispositions-manifestation-partners.md b/domains/philosophy/metaphysics/dispositions-manifestation-partners.md
+index dd15d9c17..654bd1bac 100644
+--- a/domains/philosophy/metaphysics/dispositions-manifestation-partners.md
++++ b/domains/philosophy/metaphysics/dispositions-manifestation-partners.md
+@@ -50,10 +50,10 @@ A disposition is a property characterized by what it would manifestly produce un
+   answer: 1
+   explanation: "The partner structure is easy to miss: fragility is a property of the glass alone, but the manifestation (breaking) requires cooperation from something outside the glass — a striking force. The disposition is unilateral; the manifestation is bilateral. This relational structure means dispositions are not self-contained triggers waiting to fire autonomously. They are poised within a network of possible interactions with partner entities, which has consequences for how we understand causation and the ontology of powers."
+ 
+-- question: "A disposition can manifest entirely on its own, without any external stimulus or partner entity contributing to the outcome."
++- question: "A disposition like fragility or solubility can manifest entirely on its own, without any external stimulus or partner entity contributing to the outcome."
+   type: true-false
+   answer: false
+-  explanation: "Every disposition requires a stimulus condition (the trigger) and a manifestation partner (the co-contributor to the outcome). Fragility alone does not cause breaking — it requires a striking force as partner. Solubility requires a solvent. Even seemingly self-contained dispositions involve an environmental condition that plays the partner role. This relational structure is a core feature of dispositions, not a contingent fact about particular cases."
++  explanation: "Dispositions like these require a stimulus condition (the trigger) and a manifestation partner (the co-contributor to the outcome). Fragility alone does not cause breaking — it requires a striking force as partner. Solubility requires a solvent. The disputed cases are spontaneous dispositions, such as an unstable nucleus's propensity to decay radioactively: some metaphysicians argue these manifest with no stimulus at all, while defenders of the partner view hold that even they involve partners. For ordinary dispositions, this relational structure is a core feature, not a contingent fact about particular cases."
+ 
+ - question: "A glass that is never struck during its entire existence might still genuinely have the disposition of fragility."
+   type: true-false
+diff --git a/domains/philosophy/political-philosophy/hobbesian-absolutism.md b/domains/philosophy/political-philosophy/hobbesian-absolutism.md
+index 29f3e49e6..4aacfafdf 100644
+--- a/domains/philosophy/political-philosophy/hobbesian-absolutism.md
++++ b/domains/philosophy/political-philosophy/hobbesian-absolutism.md
+@@ -48,7 +48,7 @@ Hobbes argues subjects must grant absolute, inalienable authority to a sovereign
+ - question: "According to Hobbes, if a sovereign directly threatens a subject's life, that subject has no right to resist because they surrendered all rights upon entering the social contract."
+   type: true-false
+   answer: false
+-  explanation: "This is Hobbes's one explicit exception. The social contract's entire purpose is self-preservation — we enter it to escape the constant threat of violent death in the state of nature. If the sovereign directly threatens a subject's life, the contract has failed at its fundamental purpose, and the subject recovers the natural right of self-preservation. This exception is actually logically consistent with Hobbes's framework: you cannot rationally contract away the very thing the contract was designed to protect. Short of direct personal threat to life, however, Hobbes allows no other grounds for resistance."
++  explanation: "This is the central case of what Hobbes calls the 'true liberties' of subjects (Leviathan, ch. 21). The social contract's entire purpose is self-preservation — we enter it to escape the constant threat of violent death in the state of nature. If the sovereign directly threatens a subject's life, the contract has failed at its fundamental purpose, and the subject recovers the natural right of self-preservation. This exception is actually logically consistent with Hobbes's framework: you cannot rationally contract away the very thing the contract was designed to protect. Other true liberties follow the same logic: for example, a subject is not obliged to kill, wound, or maim himself, to go without food, air, or medicine, or to confess to his own crime. What Hobbes rules out is resistance on grounds of justice, conscience, or the sovereign's misrule."
+ 
+ - question: "Hobbes argues that absolute sovereign authority is justified because even a harsh or unjust sovereign provides more security than the state of nature would."
+   type: true-false
+@@ -67,6 +67,6 @@ From your study of Hobbes and the state of nature, you know the central premise:
+ 
+ The argument has an internal logic that is hard to escape given Hobbes's starting point. By entering the **social contract**, we give up the **right of nature** — our unlimited liberty to do whatever we judge necessary for self-preservation. We hand this over to a sovereign who then enforces the law on our behalf. But the contract only delivers what we entered it for — security — if the sovereign is actually powerful enough to enforce against everyone, including the strong and the rebellious. Any limitation on sovereign power creates a gap: a domain where the sovereign's authority doesn't reach, and into that gap, conflict returns. Therefore **sovereignty must be absolute**: undivided, inalienable, not subject to any higher legal authority. Two competing powers are effectively no power at all.
+ 
+-This is importantly different from absolutism based on divine right or inherited tradition. Hobbes grounds absolute authority in **rational self-interest**: even under a harsh or unjust sovereign, you have a compelling self-interested reason to obey, because the alternative — the state of nature — is worse than even a bad government. Hobbes allows exactly one exception: if the sovereign directly threatens your life, the contract's entire purpose is defeated, and you recover the natural right of self-preservation. Short of that, no appeal to justice, natural rights, or moral law can justify rebellion — because any disorder risks collapsing the entire structure that makes civil life possible.
++This is importantly different from absolutism based on divine right or inherited tradition. Hobbes grounds absolute authority in **rational self-interest**: even under a harsh or unjust sovereign, you have a compelling self-interested reason to obey, because the alternative — the state of nature — is worse than even a bad government. Hobbes allows only a narrow set of exceptions, which he calls the **true liberties** of subjects. The central one: if the sovereign directly threatens your life, the contract's entire purpose is defeated, and you recover the natural right of self-preservation. In the same spirit, no subject can be obliged to kill or harm himself or to confess to his own crime. Beyond these protections of the subject's own life and body, no appeal to justice, natural rights, or moral law can justify rebellion — because any disorder risks collapsing the entire structure that makes civil life possible.
+ 
+ What makes Hobbesian absolutism philosophically significant beyond its 17th-century context is the tension it reveals at the heart of social contract theory. If we ground political authority in consent and rational self-interest, we might expect liberal constraints on government. But Hobbes demonstrates that the same foundations — consent, self-interest, the need for security — can generate an extremely powerful and unrestrained state. The question that Locke, Rousseau, and Kant had to answer was: which of Hobbes's premises can be challenged to yield a more limited government while preserving the rational-consent foundation? The answers they gave — different views of natural rights, the general will, the state of nature itself — defined the landscape of liberal political theory.
+diff --git a/domains/philosophy/political-philosophy/rawls-original-position.md b/domains/philosophy/political-philosophy/rawls-original-position.md
+index f99c1c04a..7320637a2 100644
+--- a/domains/philosophy/political-philosophy/rawls-original-position.md
++++ b/domains/philosophy/political-philosophy/rawls-original-position.md
+@@ -54,7 +54,7 @@ The original position is not a historical event but a thought experiment for rea
+ - question: "The original position is a hypothetical contract that, while never actually agreed to, generates binding political obligations because rational agents would have agreed to it."
+   type: true-false
+   answer: false
+-  explanation: "The original position is not a hypothetical contract that generates obligations through hypothetical consent. It is a thought experiment — a device for reasoning about impartiality. Rawls uses it to identify what principles would be chosen by agents reasoning without bias. The source of justification for the principles is not 'you would have agreed' but rather that the original position models the appropriate conditions for impartial moral reasoning. Nozick's libertarian critique actually exploits this confusion, which is why Rawls is careful to distinguish the device from its purpose."
++  explanation: "The original position is not a hypothetical contract that generates obligations through hypothetical consent. It is a thought experiment — a device for reasoning about impartiality. Rawls uses it to identify what principles would be chosen by agents reasoning without bias. The source of justification for the principles is not 'you would have agreed' but rather that the original position models the appropriate conditions for impartial moral reasoning. Ronald Dworkin's objection that a hypothetical contract is no contract at all targets exactly this confusion, which is why Rawls is careful to distinguish the device from its purpose."
+ 
+ - question: "Behind the veil of ignorance, parties retain general knowledge — such as facts about economics, psychology, and political science — even though they lack knowledge of their particular place in society."
+   type: true-false
+diff --git a/domains/philosophy/political-philosophy/sufficientarianism.md b/domains/philosophy/political-philosophy/sufficientarianism.md
+index 87aa34f75..6a07f00ba 100644
+--- a/domains/philosophy/political-philosophy/sufficientarianism.md
++++ b/domains/philosophy/political-philosophy/sufficientarianism.md
+@@ -52,10 +52,10 @@ Read Frankfurt's 'Equality as a Moral Ideal' alongside critiques from egalitaria
+   answer: 1
+   explanation: "The policy upshot of sufficientarianism is that the justice-based case for redistribution applies specifically to lifting people above the threshold — not to equalizing positions among those already above it. A sufficientarian supports aggressive anti-poverty programs but needs a different (non-justice-based) argument for taxing billionaires when the poor are already well-provided for. This is a genuine divergence from egalitarianism in practice."
+ 
+-- question: "Sufficientarianism holds that once everyone is above the sufficiency threshold, most further inequalities are morally unproblematic and no justice objections can be raised against them."
++- question: "Every version of sufficientarianism holds that once everyone is above the sufficiency threshold, all further inequalities are morally unproblematic and no justice objections can be raised against them."
+   type: true-false
+   answer: false
+-  explanation: "This overstates sufficientarianism's 'negative thesis' — the claim that above-threshold inequalities raise no justice concerns. Critics like Paula Casal argue this is implausible: enormous inequalities above the threshold seem to matter morally even when everyone is comfortable. Many sufficientarians accept the positive thesis (priority for those below the threshold) but hedge on the strong negative thesis. Sufficientarianism says above-threshold inequalities are not unjust in the *same way* deprivation is — not that they are unproblematic in every moral sense."
++  explanation: "This attributes the strong 'negative thesis' — the claim that above-threshold inequalities raise no justice concerns — to every sufficientarian. Frankfurt's version holds that equality as such has no moral importance, but even he allows that inequalities can be objectionable for other reasons. Critics like Paula Casal argue the strong negative thesis is implausible: enormous inequalities above the threshold seem to matter morally even when everyone is comfortable. Many sufficientarians accept the positive thesis (priority for those below the threshold) but hedge on the strong negative thesis; Liam Shields, for example, replaces it with a 'shift thesis', on which our reasons to benefit people change character above the threshold rather than vanish. What sufficientarians share is that above-threshold inequalities are not unjust in the *same way* deprivation is — not that they are unproblematic in every moral sense."
+ 
+ - question: "A key difference between sufficientarianism and egalitarianism is that sufficientarianism uses an absolute standard ('does anyone have less than enough?') while egalitarianism uses a comparative standard ('does anyone have less than others?')."
+   type: true-false
+diff --git a/domains/physics/classical-mechanics/simple-pendulum.md b/domains/physics/classical-mechanics/simple-pendulum.md
+index 3c61dd8f9..1720eec9e 100644
+--- a/domains/physics/classical-mechanics/simple-pendulum.md
++++ b/domains/physics/classical-mechanics/simple-pendulum.md
+@@ -29,7 +29,7 @@ Measure pendulum period for various lengths and verify the T ∝ √L relationsh
+ 
+ ## Common Misconceptions
+ - Thinking heavier pendulums oscillate faster: period is mass-independent.
+-- Applying T = 2π√(L/g) for large swings: it overestimates period because sin θ < θ only for small θ.
++- Applying T = 2π√(L/g) for large swings: it underestimates the period, because sin θ < θ makes the true restoring force weaker than the small-angle approximation assumes.
+ - Confusing the pendulum length L (measured to the center of mass) with the string length when using a physical bob of nonnegligible size.
+ 
+ ## Questions
+@@ -49,21 +49,21 @@ Measure pendulum period for various lengths and verify the T ∝ √L relationsh
+   type: multiple-choice
+   options:
+     - "The formula gives the exact period, because it was derived from Newton's second law without approximation"
+-    - "The formula underestimates the period, because the true restoring force sin θ > θ at large angles"
+-    - "The formula overestimates the period, because sin θ < θ for non-small angles, making the true restoring force weaker than the approximation assumes"
++    - "The formula overestimates the period, because the true restoring force sin θ > θ at large angles"
++    - "The formula underestimates the period, because sin θ < θ for non-small angles, making the true restoring force weaker than the approximation assumes"
+     - "The formula works for any amplitude up to 90°; it only fails beyond 90°"
+   answer: 2
+-  explanation: "For θ > 0, sin θ < θ (in radians). The true restoring force −mg sin θ is therefore weaker than the approximated force −mgθ used to derive T = 2π√(L/g). A weaker restoring force means slower oscillation — longer period. So the small-angle formula underestimates the true period at large amplitudes. At 45°, the true period exceeds the formula's prediction by about 4.5%. This is why precision pendulum clocks keep amplitudes small — even a slight increase in swing amplitude causes the clock to run slow."
++  explanation: "For θ > 0, sin θ < θ (in radians). The true restoring force −mg sin θ is therefore weaker than the approximated force −mgθ used to derive T = 2π√(L/g). A weaker restoring force means slower oscillation — longer period. So the small-angle formula underestimates the true period at large amplitudes. At 45°, the true period exceeds the formula's prediction by about 4%. This is why precision pendulum clocks keep amplitudes small — even a slight increase in swing amplitude causes the clock to run slow."
+ 
+ - question: "Doubling the length of a simple pendulum increases its period by a factor of √2, not by a factor of 2."
+   type: true-false
+   answer: true
+   explanation: "T = 2π√(L/g), so T ∝ √L. If L doubles, the new period is T' = 2π√(2L/g) = √2 · 2π√(L/g) = √2 · T ≈ 1.414T. To double the period you would need to quadruple the length (since √4 = 2). This non-linear dependence — period scales as the square root of length — is a characteristic feature of the pendulum and an important counterexample to the naive expectation that 'doubling the length doubles the period.'"
+ 
+-- question: "The period formula T = 2π√(L/g) is exact for most oscillation amplitudes, as long as the pendulum is a true 'simple pendulum' (point mass on a massless string)."
++- question: "The period formula T = 2π√(L/g) is exact for all oscillation amplitudes, as long as the pendulum is a true 'simple pendulum' (point mass on a massless string)."
+   type: true-false
+   answer: false
+-  explanation: "The formula is approximate — valid only for small angles (typically θ < 15° for better than ~1% accuracy). It follows from the small-angle approximation sin θ ≈ θ, which linearizes the equation of motion. The true equation of motion is α = −(g/L) sin θ, which is nonlinear. The true period for amplitude θ₀ involves an elliptic integral and depends on θ₀ — it grows with amplitude. At 30° the error is ~1.7%; at 45° ~4.5%; at 90° ~18%. A real pendulum clock run at large amplitude would lose time."
++  explanation: "The formula is approximate — valid only for small angles (typically θ < 15° for better than ~1% accuracy). It follows from the small-angle approximation sin θ ≈ θ, which linearizes the equation of motion. The true equation of motion is α = −(g/L) sin θ, which is nonlinear. The true period for amplitude θ₀ involves an elliptic integral and depends on θ₀ — it grows with amplitude. At 30° the error is ~1.7%; at 45° ~4.0%; at 90° ~18%. A real pendulum clock run at large amplitude would lose time."
+ 
+ - question: "Why does the period of a simple pendulum become amplitude-dependent for large swings, even though it is amplitude-independent for small ones?"
+   type: short-answer
+@@ -81,4 +81,4 @@ The **small-angle approximation** resolves this. For angles under about 15°, si
+ 
+ The period's dependence on g makes the pendulum a precision instrument for measuring gravitational acceleration. Rearranging, g = 4π²L/T²: measure the length carefully, time many oscillations (to average out timing errors), and you have g. Historically, this was one of the most precise methods available for measuring g at different latitudes, revealing that Earth is not a perfect sphere — g is slightly larger at the poles, where you are closer to Earth's center. Gravitational surveys using pendulums helped map Earth's interior density variations long before seismology or satellite measurements.
+ 
+-The approximation breaks down for large amplitudes. The true period for amplitude θ₀ involves an elliptic integral and exceeds the small-angle prediction by an amount that grows with θ₀². At 30° amplitude the error is about 1.7%; at 45° it is about 4.5%; at 90° it is about 18%. The pendulum still oscillates, but the period is amplitude-dependent — a key departure from ideal SHM. This amplitude dependence means that a large-amplitude clock pendulum would run slow, which is why precision clocks kept their pendulums at small amplitudes and why escapement mechanisms were designed to maintain constant amplitude rather than letting it decay.
++The approximation breaks down for large amplitudes. The true period for amplitude θ₀ involves an elliptic integral and exceeds the small-angle prediction by an amount that grows with θ₀². At 30° amplitude the error is about 1.7%; at 45° it is about 4.0%; at 90° it is about 18%. The pendulum still oscillates, but the period is amplitude-dependent — a key departure from ideal SHM. This amplitude dependence means that a large-amplitude clock pendulum would run slow, which is why precision clocks kept their pendulums at small amplitudes and why escapement mechanisms were designed to maintain constant amplitude rather than letting it decay.
+diff --git a/domains/physics/classical-mechanics/tension-forces-mechanics.md b/domains/physics/classical-mechanics/tension-forces-mechanics.md
+index d67959dc8..2437cbc19 100644
+--- a/domains/physics/classical-mechanics/tension-forces-mechanics.md
++++ b/domains/physics/classical-mechanics/tension-forces-mechanics.md
+@@ -38,10 +38,10 @@ Tension is not always equal to an object's weight. In a pulley system, the tensi
+   options:
+     - "Equal to 5 × 9.8 = 49 N, the weight of the heavier mass"
+     - "Equal to 3 × 9.8 = 29.4 N, the weight of the lighter mass"
+-    - "Equal to (3 × 5 × 2 × 9.8) / (3 + 5) = 36.75 N, less than either weight"
++    - "Equal to (3 × 5 × 2 × 9.8) / (3 + 5) = 36.75 N, between the two weights"
+     - "Equal to (3 + 5) × 9.8 / 2 = 39.2 N, the average of both weights"
+   answer: 2
+-  explanation: "From the Atwood machine equations: T = 2·m_A·m_B·g / (m_A + m_B) = 2×3×5×9.8/8 = 36.75 N. This is less than either weight (29.4 N and 49 N). The tension cannot equal the heavier weight — if it did, the heavier mass would be in equilibrium and wouldn't accelerate. The rope must be pulling each mass partially against gravity while also allowing them to accelerate, so T ends up between the two weights but less than either one separately."
++  explanation: "From the Atwood machine equations: T = 2·m_A·m_B·g / (m_A + m_B) = 2×3×5×9.8/8 = 36.75 N. This lies between the two weights (29.4 N and 49 N). The tension cannot equal the heavier weight — if it did, the heavier mass would be in equilibrium and wouldn't accelerate. The rope must be pulling each mass partially against gravity while also allowing them to accelerate, so T ends up between the two weights: less than the heavier weight, so B accelerates down, and more than the lighter weight, so A accelerates up."
+ 
+ - question: "Why is tension constant throughout an ideal massless string, even when different forces are applied to each end?"
+   type: multiple-choice
+@@ -58,10 +58,10 @@ Tension is not always equal to an object's weight. In a pulley system, the tensi
+   answer: true
+   explanation: "This follows directly from Newton's Second Law applied to any segment: zero mass means zero net force, so the tension forces at both ends of any segment must be equal. This idealization is what makes rope problems tractable — you can refer to 'the tension T' as a single value rather than tracking how it varies along the length. When the idealization breaks down (massive rope, frictional pulley), tension is no longer uniform."
+ 
+-- question: "The tension in the rope of a pulley system generally equals the weight of the heavier object."
++- question: "The tension in the rope of a pulley system always equals the weight of the heavier object."
+   type: true-false
+   answer: false
+-  explanation: "Tension in a pulley system is strictly less than the weight of either object when both are accelerating. If the tension equaled the heavier weight, that object would experience zero net force and wouldn't accelerate — contradicting the assumption that the system moves. Tension represents the force the rope exerts, which must be less than the heavier weight (to allow downward acceleration) and greater than the lighter weight (to pull it upward). The formula T = 2·m_A·m_B·g / (m_A + m_B) confirms this."
++  explanation: "When two unequal masses hang over an ideal pulley and accelerate, the tension lies strictly between their two weights. If the tension equaled the heavier weight, that object would experience zero net force and wouldn't accelerate — contradicting the assumption that the system moves. Tension represents the force the rope exerts, which must be less than the heavier weight (to allow downward acceleration) and greater than the lighter weight (to pull it upward). The formula T = 2·m_A·m_B·g / (m_A + m_B) confirms this."
+ 
+ - question: "Why can a string only pull its endpoints toward each other and never push them apart, and how does this asymmetry affect how you draw free-body diagrams?"
+   type: short-answer
+@@ -77,6 +77,6 @@ The two simplifying assumptions — **massless** and **inextensible** — define
+ 
+ In free-body diagrams, tension forces always point *away from* the object and *along* the string. For a ball hanging from a ceiling by a rope: draw the tension arrow pointing upward along the rope from the ball toward the ceiling. The rope is also pulling the ceiling downward — those are Newton's Third Law partners — but they act on the ceiling, not the ball, so they don't appear on the ball's free-body diagram.
+ 
+-**Pulley problems** show the power of these idealizations. Connect mass A (hanging on the left) to mass B (hanging on the right) over a frictionless, massless pulley. The string tension is the same throughout — call it T. Write Newton's Second Law for each mass separately: for A (taking down as positive), m_A·g − T = m_A·a. For B (taking up as positive), T − m_B·g = m_B·a. The constraint that the string doesn't stretch means both masses have the same magnitude of acceleration a. Now you have two equations and two unknowns (T and a). Solving: a = (m_A − m_B)g / (m_A + m_B), and T = 2m_A·m_B·g / (m_A + m_B). Notice that T is less than either weight — the rope can't be pulling A up as hard as A's full weight, or A wouldn't accelerate down.
++**Pulley problems** show the power of these idealizations. Connect mass A (hanging on the left) to mass B (hanging on the right) over a frictionless, massless pulley. The string tension is the same throughout — call it T. Write Newton's Second Law for each mass separately: for A (taking down as positive), m_A·g − T = m_A·a. For B (taking up as positive), T − m_B·g = m_B·a. The constraint that the string doesn't stretch means both masses have the same magnitude of acceleration a. Now you have two equations and two unknowns (T and a). Solving: a = (m_A − m_B)g / (m_A + m_B), and T = 2m_A·m_B·g / (m_A + m_B). Notice that T lies between the two weights (taking m_A > m_B) — the rope can't be pulling A up as hard as A's full weight, or A wouldn't accelerate down, and it must pull B up harder than B's weight, or B wouldn't accelerate up.
+ 
+ When the idealizations break down — a rope with significant mass, a pulley with friction or rotational inertia — tension is no longer constant along the rope. A massive rope on a table must support the weight of the rope below it, so tension increases with height. A frictional pulley creates different tensions on its two sides, which is how a capstan (winch) works: a small force on one side can hold a large load on the other. These complications require the same conceptual framework — Newton's Second Law applied to each element — extended to handle the additional physics.
+diff --git a/domains/physics/electricity-and-magnetism/combination-series-parallel-networks.md b/domains/physics/electricity-and-magnetism/combination-series-parallel-networks.md
+index 31f92a95c..116a796ff 100644
+--- a/domains/physics/electricity-and-magnetism/combination-series-parallel-networks.md
++++ b/domains/physics/electricity-and-magnetism/combination-series-parallel-networks.md
+@@ -62,7 +62,7 @@ Start with circuits having one or two combinations. Draw the circuit, identify s
+ - question: "Every resistor network, no matter how complex, can be fully analyzed by identifying and combining series and parallel sub-groups step by step."
+   type: true-false
+   answer: false
+-  explanation: "Some networks cannot be decomposed into series-parallel combinations at all. The Wheatstone bridge (a diamond configuration with a resistor across the middle) is the classic example — none of the five resistors are in pure series or parallel with any other. Such 'ladder' or 'bridge' networks require Kirchhoff's voltage law (KVL) and current law (KCL) — or more advanced techniques like node-voltage or mesh-current analysis. Series-parallel reduction works for tree-like networks but breaks down for networks with loops that don't simplify."
++  explanation: "Some networks cannot be decomposed into series-parallel combinations at all. The Wheatstone bridge (a diamond configuration with a resistor across the middle) is the classic example — none of the five resistors are in pure series or parallel with any other. Such bridge networks require Kirchhoff's voltage law (KVL) and current law (KCL) — or more advanced techniques like node-voltage or mesh-current analysis. Series-parallel reduction works for tree-like networks but breaks down for networks with loops that don't simplify."
+ 
+ - question: "Explain why you cannot simply find the total equivalent resistance, then divide the source voltage by each individual resistance to find the current through each component."
+   type: short-answer
+diff --git a/domains/physics/electricity-and-magnetism/covariant-em.md b/domains/physics/electricity-and-magnetism/covariant-em.md
+index fafcfb08c..b9a0cc0de 100644
+--- a/domains/physics/electricity-and-magnetism/covariant-em.md
++++ b/domains/physics/electricity-and-magnetism/covariant-em.md
+@@ -54,10 +54,10 @@ Write F^μν as an explicit 4×4 matrix, then apply a boost along x as ΛFΛᵀ.
+   answer: 1
+   explanation: "The free index ν runs over four values (0, 1, 2, 3), so the equation ∂_μF^μν = μ₀J^ν is really four equations. These four equations encode exactly Gauss's law for electricity and Ampère's law with Maxwell's correction — the two sourced Maxwell equations in their vector form. The other two Maxwell equations (Faraday's law and Gauss's law for magnetism) are encoded in the separate Bianchi identity ∂_[μF_νλ] = 0."
+ 
+-- question: "Magnetic forces and electric forces are fundamentally distinct phenomena that can seldom be converted into each other by changing reference frame."
++- question: "Magnetic forces and electric forces are fundamentally distinct phenomena that cannot be converted into each other by changing reference frame."
+   type: true-false
+   answer: false
+-  explanation: "This is exactly the misconception that covariant electrodynamics refutes. Electric and magnetic fields are frame-dependent components of the same electromagnetic field tensor. A Lorentz boost mixes them: what is purely electric in one frame has both electric and magnetic components in another. The famous example is the magnetic force on a charge moving near a wire — in the wire's rest frame this is a Coulomb force from charge density imbalances due to length contraction. There is one electromagnetic field, viewed from different frames."
++  explanation: "This is exactly the misconception that covariant electrodynamics refutes. Electric and magnetic fields are frame-dependent components of the same electromagnetic field tensor. A Lorentz boost mixes them: what is purely electric in one frame has both electric and magnetic components in another. The famous example is the magnetic force on a charge moving alongside a current-carrying wire — in the wire's rest frame the wire is neutral and the force is magnetic, but in the charge's rest frame it is a Coulomb force from charge density imbalances due to length contraction. There is one electromagnetic field, viewed from different frames."
+ 
+ - question: "Maxwell published his equations in 1865, and Einstein published special relativity in 1905. This means Maxwell's original equations were inconsistent with special relativity and had to be reformulated."
+   type: true-false
+@@ -74,7 +74,7 @@ Write F^μν as an explicit 4×4 matrix, then apply a boost along x as ΛFΛᵀ.
+ 
+ You have mastered Maxwell's equations in differential form and worked with gauge potentials. Now comes the payoff of unification: when you embed electromagnetism in special relativity, the six field components (three for E, three for B) are not independent objects — they are components of a single geometrical object in spacetime. The **electromagnetic field tensor** F^μν is a rank-2 antisymmetric 4-tensor: a 4×4 matrix whose off-diagonal entries encode all six field components. The upper triangle holds the magnetic field components (B_x, B_y, B_z) and the mixed time-space entries hold the electric field components (E_x/c, E_y/c, E_z/c). The antisymmetry F^μν = −F^νμ ensures the diagonal vanishes and reduces the 16 entries to 6 independent ones.
+ 
+-The physical consequence is striking: **E and B are not separately observer-independent quantities**. When you apply a Lorentz boost to F^μν, the transformed tensor mixes E and B components in a precise way. A stationary charge creates a purely electric Coulomb field in its rest frame. To a moving observer, that same charge is moving — it constitutes a current — and a current produces a magnetic field. The "magnetic force" you feel on a test charge moving past a wire is, in the wire's rest frame, a purely electrostatic Coulomb force arising from charge density imbalances due to length contraction. There is no physical distinction between electric and magnetic; there is only the electromagnetic field tensor viewed from different reference frames. This is one of the deepest unifications in physics.
++The physical consequence is striking: **E and B are not separately observer-independent quantities**. When you apply a Lorentz boost to F^μν, the transformed tensor mixes E and B components in a precise way. A stationary charge creates a purely electric Coulomb field in its rest frame. To a moving observer, that same charge is moving — it constitutes a current — and a current produces a magnetic field. The "magnetic force" on a test charge moving alongside a current-carrying wire is, in the test charge's rest frame, a purely electrostatic Coulomb force arising from charge density imbalances due to length contraction. There is no physical distinction between electric and magnetic; there is only the electromagnetic field tensor viewed from different reference frames. This is one of the deepest unifications in physics.
+ 
+ Maxwell's equations also simplify dramatically in this language. The four vector equations collapse into just two tensor equations: ∂_μF^μν = μ₀J^ν encodes Gauss's law and Ampère's law (the equations sourced by charge and current), while ∂_μ(½ε^μναβF_αβ) = 0, or equivalently ∂_[μF_νλ] = 0, encodes Faraday's law and Gauss's law for magnetism (the source-free equations). The Lorentz gauge condition you learned previously takes the manifestly covariant form ∂_μA^μ = 0, and the wave equation for the four-potential becomes simply ∂_μ∂^μ A^ν = μ₀J^ν — a single 4-vector equation replacing four scalar equations.
+ 
+diff --git a/domains/physics/electricity-and-magnetism/energy-stored-capacitors.md b/domains/physics/electricity-and-magnetism/energy-stored-capacitors.md
+index 15b30e4b8..9e9f9014c 100644
+--- a/domains/physics/electricity-and-magnetism/energy-stored-capacitors.md
++++ b/domains/physics/electricity-and-magnetism/energy-stored-capacitors.md
+@@ -61,7 +61,7 @@ Work the plate force for an isolated parallel-plate capacitor. With fixed Q, U =
+ - question: "When an isolated charged capacitor's plates are pulled apart, U = ½CV² with V treated as constant correctly shows the stored energy falling as C decreases."
+   type: true-false
+   answer: false
+-  explanation: "All three expressions are equivalent at any single moment (they all equal U), but they depend on different variables — Q, C, and V — and different quantities are held constant in different situations. When plates separate at fixed Q (isolated capacitor), use U = Q²/2C: Q is constant, C changes. Using U = ½CV² with varying V requires tracking how V changes simultaneously, which adds complexity without benefit. Choosing the form whose fixed variable matches your constraint makes the physics transparent and the algebra clean."
++  explanation: "At fixed Q, V is not constant: V = Q/C rises as C falls, so ½CV² = Q²/2C actually increases — the external agent's work goes into the field. Treating V as constant gives the wrong sign. All three expressions are equivalent at any single moment (they all equal U), but they depend on different variables — Q, C, and V — and different quantities are held constant in different situations. When plates separate at fixed Q (isolated capacitor), use U = Q²/2C: Q is constant, C changes. Using U = ½CV² is also correct if you track how V changes at the same time, but that adds complexity without benefit. Choosing the form whose fixed variable matches your constraint makes the physics transparent and the algebra clean."
+ 
+ - question: "Explain why the energy stored in a capacitor is U = ½QV rather than U = QV, even though the charge Q was moved across potential difference V."
+   type: short-answer
+diff --git a/domains/physics/modern-physics/pair-annihilation-creation-threshold.md b/domains/physics/modern-physics/pair-annihilation-creation-threshold.md
+index 31ee6e70a..ddc83bc76 100644
+--- a/domains/physics/modern-physics/pair-annihilation-creation-threshold.md
++++ b/domains/physics/modern-physics/pair-annihilation-creation-threshold.md
+@@ -55,10 +55,10 @@ A single photon cannot create a pair and conserve both energy and momentum simul
+   answer: false
+   explanation: "This is the key misconception. The energy threshold 1.022 MeV is necessary but not sufficient for pair production by a single photon. A photon in vacuum always has zero invariant mass squared, while any electron-positron pair has positive invariant mass squared. Four-momentum conservation is violated for single-photon pair production regardless of photon energy. A nucleus (or other particle to absorb recoil) is always required to provide the additional four-momentum that reconciles the invariant masses."
+ 
+-- question: "In positron emission tomography (PET), the two annihilation gamma rays usually have exactly equal energies in the lab frame when detected by the scanner."
++- question: "In positron emission tomography (PET), the two annihilation gamma rays always have exactly equal energies in the lab frame when detected by the scanner."
+   type: true-false
+   answer: false
+-  explanation: "When the positron has kinetic energy before annihilation (as it does in PET — it is emitted with some energy from beta decay), the center-of-mass frame is not at rest in the lab. The two 511 keV photons are back-to-back in the CM frame but are Doppler-shifted in the lab, so they arrive with slightly different energies and a small time-of-flight difference. It is precisely this asymmetry that allows PET scanners to localize the annihilation site along the line of response."
++  explanation: "The annihilating pair is almost never exactly at rest in the lab. Most positrons slow to near-thermal energies before annihilating, but the electron they meet still carries momentum (atomic electrons are bound and moving), so the center-of-mass frame moves slightly. The two photons are back-to-back with 511 keV each in the CM frame, but in the lab they are Doppler-shifted by small amounts (of order a keV) and deviate slightly from exactly 180°. In PET this spread is a small source of blur, not a tool: the scanner places the annihilation on the line joining the two detectors, and time-of-flight PET narrows it down along that line from the difference in the photons' arrival times."
+ 
+ - question: "Why must a nucleus be present for pair production by a photon, given that the nucleus contributes negligible energy to the reaction?"
+   type: short-answer
+@@ -74,4 +74,4 @@ Consider **pair production**: a high-energy photon converts into an electron-pos
+ 
+ Why can a single photon not create a pair without the nucleus? Suppose γ → e⁺ + e⁻ in vacuum with no other particles present. The initial four-momentum squared is (E/c)² − (E/c)² = 0 (since E = pc for a photon). The final state invariant mass squared is at least (2mₑ)²c². These cannot be equal: zero ≠ (2mₑ)²c². Four-momentum conservation is violated regardless of how much energy the photon has. The nucleus supplies the missing momentum: it absorbs the vector recoil while scarcely changing its energy (because it is so heavy), allowing the total invariant mass of the created pair to equal 2mₑc².
+ 
+-**Pair annihilation** (e⁺ + e⁻ → 2γ) is the time-reverse. Two photons are required — not one — for the same reason: a single photon in the final state would have zero invariant mass squared, but the initial electron-positron pair has invariant mass at least 2mₑ. The two-photon final state is back-to-back in the center-of-mass frame (to conserve momentum), each carrying energy mₑc² = 0.511 MeV when the pair annihilates at rest. If the pair has kinetic energy before annihilation, the photons are Doppler-shifted and no longer exactly equal in energy in the lab frame — this is used in **positron emission tomography (PET)** to locate the annihilation site from the slight energy asymmetry and time-of-flight difference between the two 511 keV gamma rays.
++**Pair annihilation** (e⁺ + e⁻ → 2γ) is the time-reverse. Two photons are required — not one — for the same reason: a single photon in the final state would have zero invariant mass squared, but the initial electron-positron pair has invariant mass at least 2mₑ. The two-photon final state is back-to-back in the center-of-mass frame (to conserve momentum), each carrying energy mₑc² = 0.511 MeV when the pair annihilates at rest. If the pair has net momentum before annihilation, the photons are Doppler-shifted and no longer exactly equal in energy in the lab frame. In **positron emission tomography (PET)**, this small spread slightly blurs the image; the scanner locates the annihilation on the line between the two detectors that catch the 511 keV gamma rays, and time-of-flight PET narrows it down along that line from the difference in their arrival times.
+diff --git a/domains/physics/modern-physics/stern-gerlach-spin-quantization.md b/domains/physics/modern-physics/stern-gerlach-spin-quantization.md
+index d043072bd..8f2ebcadc 100644
+--- a/domains/physics/modern-physics/stern-gerlach-spin-quantization.md
++++ b/domains/physics/modern-physics/stern-gerlach-spin-quantization.md
+@@ -26,7 +26,7 @@ An inhomogeneous magnetic field exerts a force on a magnetic dipole. Atoms with
+ Trace particle trajectories through sequential Stern-Gerlach devices with different orientations. Understand that measurement of one component randomizes the others. Quantitatively predict splitting angles and beam intensities.
+ 
+ ## Common Misconceptions
+-Particles do not have pre-existing definite spin states that are merely revealed by measurement (measurement creates the outcome). The two beams have equal intensity only if the initial beam is unpolarized; oriented beams split unequally.
++Particles do not have pre-existing definite spin states that are merely revealed by measurement (measurement creates the outcome). The two beams have equal intensity only if the initial beam has no net polarization along the device's axis (an unpolarized beam, or one polarized perpendicular to that axis); beams polarized with a component along the axis split unequally.
+ 
+ ## Questions
+ 
+@@ -59,7 +59,7 @@ Particles do not have pre-existing definite spin states that are merely revealed
+ - question: "A Stern-Gerlach device always splits an incoming beam into two beams of equal intensity, regardless of how the input beam was prepared."
+   type: true-false
+   answer: false
+-  explanation: "Equal intensity (50/50 split) only occurs when the input beam is unpolarized — when atoms have random spin orientations. If the input beam has already been selected for a definite spin direction, the intensities will be unequal. For example, a pure spin-up-z beam sent through a z-device gives 100% spin-up and 0% spin-down. Equal splitting along z only arises for beams in eigenstates of S_x or S_y (or any axis perpendicular to z)."
++  explanation: "Equal intensity (50/50 split) occurs only when the input beam has no net spin polarization along the device's axis. That includes an unpolarized beam (atoms with random spin orientations) and a beam prepared in an eigenstate of S_x or S_y (or any axis perpendicular to z) and sent through a z-device. If the input beam has been selected for a spin direction with a component along the device's axis, the intensities will be unequal. For example, a pure spin-up-z beam sent through a z-device gives 100% spin-up and 0% spin-down."
+ 
+ - question: "Why does the sequential Stern-Gerlach experiment (z → x → z) demonstrate that spin components are incompatible observables, rather than simply showing that the x-measurement physically disturbs a pre-existing spin state?"
+   type: short-answer
+diff --git a/domains/psychology/developmental-psychology/nature-nurture-debate.md b/domains/psychology/developmental-psychology/nature-nurture-debate.md
+index dc8e667a9..0566fbbaa 100644
+--- a/domains/psychology/developmental-psychology/nature-nurture-debate.md
++++ b/domains/psychology/developmental-psychology/nature-nurture-debate.md
+@@ -70,7 +70,7 @@ Work through concrete examples: identical twins reared apart (high genetic simil
+ - question: "Because identical twins share 100% of their DNA, any differences between identical twins raised apart must be caused by differences in their upbringing."
+   type: true-false
+   answer: false
+-  explanation: "While environmental experiences do cause differences between identical twins raised apart, other non-environmental factors also contribute. Random developmental noise (stochastic variation in cell division, gene expression timing) creates biological differences even with identical DNA. Epigenetic changes that diverge over a lifetime — methylation patterns, gene expression changes in response to aging — are technically environmental in origin but are not simply caused by differences in upbringing. The logic 'identical DNA + different outcome = environment' is broadly correct but obscures finer-grained developmental mechanisms."
++  explanation: "Differences between identical twins raised apart are not all caused by upbringing. Behavioral genetics counts everything that is not genetic as 'nonshared environment', but that category is much broader than upbringing. It includes prenatal differences (such as position and blood supply in the womb), illness, accidents and chance life events, and random developmental noise (stochastic variation in cell division and gene expression timing) that creates biological differences even with identical DNA. Epigenetic patterns that drift apart over a lifetime — methylation changes with aging as well as experience — fall in the same category. The logic 'identical DNA + different outcome = environment' holds only in this broad sense of 'not genetic'; equating it with upbringing overstates what parents and homes explain."
+ 
+ - question: "What does it mean to say that a gene 'sets a reaction range' rather than 'determining' a trait, and why does this framing matter?"
+   type: short-answer
+diff --git a/domains/social-sciences/international-relations-theory/migration-sovereignty-political-economy.md b/domains/social-sciences/international-relations-theory/migration-sovereignty-political-economy.md
+index 70b3fc565..132a67bcd 100644
+--- a/domains/social-sciences/international-relations-theory/migration-sovereignty-political-economy.md
++++ b/domains/social-sciences/international-relations-theory/migration-sovereignty-political-economy.md
+@@ -48,10 +48,10 @@ Migration challenges state sovereignty by moving people (and labor, skills, pref
+   answer: 1
+   explanation: "The asymmetry between capital mobility (broadly liberalized) and labor mobility (heavily restricted) reflects whose interests dominated the design of the postwar international economic order. Capital mobility benefits corporations and wealthy investors, who were the primary architects of institutions like the WTO, IMF, and World Bank. Labor mobility would enable workers to migrate toward higher wages, eroding the wage differentials that make labor in low-income countries cheap and exploitable. This structural argument treats the absence of a labor mobility treaty not as an oversight but as a predictable outcome of unequal power in international institution-building."
+ 
+-- question: "States have unlimited sovereignty to determine who enters and remains on their territory — international humanitarian law creates primarily voluntary, non-binding guidelines."
++- question: "States have unlimited sovereignty to determine who enters and remains on their territory — international refugee law creates only voluntary, non-binding guidelines."
+   type: true-false
+   answer: false
+-  explanation: "States do retain broad sovereignty over migration policy, but international humanitarian law creates genuine legal constraints. The 1951 Refugee Convention (ratified by most states) and the principle of non-refoulement impose binding obligations: states cannot return people to persecution, and must provide basic protections to anyone on their territory regardless of legal status. Every asylum claim is decided in the space between sovereignty rights and these humanitarian obligations. The constraints are real and legally binding for signatory states — not merely aspirational guidelines."
++  explanation: "States do retain broad sovereignty over migration policy, but international refugee and human rights law create genuine legal constraints. The 1951 Refugee Convention (ratified by most states) and the principle of non-refoulement impose binding obligations: states cannot return people to persecution, and must provide basic protections to anyone on their territory regardless of legal status. Every asylum claim is decided in the space between sovereignty rights and these humanitarian obligations. The constraints are real and legally binding for signatory states — not merely aspirational guidelines."
+ 
+ - question: "Irregular migration — undocumented border crossings and visa overstays — is partly a structural product of the global economic order rather than solely the result of individual choices to circumvent immigration law."
+   type: true-false
+@@ -68,7 +68,7 @@ Migration challenges state sovereignty by moving people (and labor, skills, pref
+ 
+ From state and sovereignty, you know that modern statehood is defined by control over territory, population, and borders — that sovereignty is both a formal legal principle (states are equal and supreme within their domains) and a practical claim (states have the right and capacity to govern who enters, stays, and works within their territory). Migration is a fundamental challenge to that practical claim: people move, and their movement disrupts the correspondence between states, territories, and populations that sovereignty assumes. A state that cannot control who crosses its borders has lost something central to what sovereignty means in practice.
+ 
+-The **structural tension** in migration governance is between two principles that states simultaneously endorse. On one side, sovereignty implies the right to select migrants — based on labor needs, security criteria, cultural preferences, or simple quota limits. On the other side, international humanitarian law (the 1951 Refugee Convention, the principle of *non-refoulement*, human rights law generally) constrains that selection: states cannot return people to persecution; they owe basic protections to anyone on their territory regardless of legal status. Every asylum claim is decided in the space between these competing principles — is this person a refugee deserving protection, or an economic migrant subject to removal? The distinction is often contested precisely because the line between political persecution and structural economic desperation is not bright.
++The **structural tension** in migration governance is between two principles that states simultaneously endorse. On one side, sovereignty implies the right to select migrants — based on labor needs, security criteria, cultural preferences, or simple quota limits. On the other side, international refugee and human rights law (the 1951 Refugee Convention, the principle of *non-refoulement*, human rights treaties generally) constrains that selection: states cannot return people to persecution; they owe basic protections to anyone on their territory regardless of legal status. Every asylum claim is decided in the space between these competing principles — is this person a refugee deserving protection, or an economic migrant subject to removal? The distinction is often contested precisely because the line between political persecution and structural economic desperation is not bright.
+ 
+ From international political economy, you know that trade flows and capital flows are governed by international institutions with binding rules — the WTO, IMF, and World Bank constrain what states can do with tariffs, currency, and capital controls. Labor is conspicuously absent from this architecture. There is no multilateral labor mobility treaty equivalent to the General Agreement on Tariffs and Trade. This asymmetry is not accidental: **capital mobility** serves the interests of corporations and wealthy investors who designed the international economic order; **labor mobility** would strengthen the bargaining power of workers and reduce wage differentials that capital exploits. The global economy systematically imports cheap goods made by low-wage workers abroad while restricting those same workers from migrating to where wages are higher. **Irregular migration** — undocumented border crossings, visa overstays — is partly a product of this structural contradiction: labor demand pulls workers across borders that legal channels refuse to open.
+ 

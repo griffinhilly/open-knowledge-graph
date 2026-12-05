@@ -38,10 +38,10 @@ Tension is not always equal to an object's weight. In a pulley system, the tensi
   options:
     - "Equal to 5 × 9.8 = 49 N, the weight of the heavier mass"
     - "Equal to 3 × 9.8 = 29.4 N, the weight of the lighter mass"
-    - "Equal to (3 × 5 × 2 × 9.8) / (3 + 5) = 36.75 N, less than either weight"
+    - "Equal to (3 × 5 × 2 × 9.8) / (3 + 5) = 36.75 N, between the two weights"
     - "Equal to (3 + 5) × 9.8 / 2 = 39.2 N, the average of both weights"
   answer: 2
-  explanation: "From the Atwood machine equations: T = 2·m_A·m_B·g / (m_A + m_B) = 2×3×5×9.8/8 = 36.75 N. This is less than either weight (29.4 N and 49 N). The tension cannot equal the heavier weight — if it did, the heavier mass would be in equilibrium and wouldn't accelerate. The rope must be pulling each mass partially against gravity while also allowing them to accelerate, so T ends up between the two weights but less than either one separately."
+  explanation: "From the Atwood machine equations: T = 2·m_A·m_B·g / (m_A + m_B) = 2×3×5×9.8/8 = 36.75 N. This lies between the two weights (29.4 N and 49 N). The tension cannot equal the heavier weight — if it did, the heavier mass would be in equilibrium and wouldn't accelerate. The rope must be pulling each mass partially against gravity while also allowing them to accelerate, so T ends up between the two weights: less than the heavier weight, so B accelerates down, and more than the lighter weight, so A accelerates up."
 
 - question: "Why is tension constant throughout an ideal massless string, even when different forces are applied to each end?"
   type: multiple-choice
@@ -58,10 +58,10 @@ Tension is not always equal to an object's weight. In a pulley system, the tensi
   answer: true
   explanation: "This follows directly from Newton's Second Law applied to any segment: zero mass means zero net force, so the tension forces at both ends of any segment must be equal. This idealization is what makes rope problems tractable — you can refer to 'the tension T' as a single value rather than tracking how it varies along the length. When the idealization breaks down (massive rope, frictional pulley), tension is no longer uniform."
 
-- question: "The tension in the rope of a pulley system generally equals the weight of the heavier object."
+- question: "The tension in the rope of a pulley system always equals the weight of the heavier object."
   type: true-false
   answer: false
-  explanation: "Tension in a pulley system is strictly less than the weight of either object when both are accelerating. If the tension equaled the heavier weight, that object would experience zero net force and wouldn't accelerate — contradicting the assumption that the system moves. Tension represents the force the rope exerts, which must be less than the heavier weight (to allow downward acceleration) and greater than the lighter weight (to pull it upward). The formula T = 2·m_A·m_B·g / (m_A + m_B) confirms this."
+  explanation: "When two unequal masses hang over an ideal pulley and accelerate, the tension lies strictly between their two weights. If the tension equaled the heavier weight, that object would experience zero net force and wouldn't accelerate — contradicting the assumption that the system moves. Tension represents the force the rope exerts, which must be less than the heavier weight (to allow downward acceleration) and greater than the lighter weight (to pull it upward). The formula T = 2·m_A·m_B·g / (m_A + m_B) confirms this."
 
 - question: "Why can a string only pull its endpoints toward each other and never push them apart, and how does this asymmetry affect how you draw free-body diagrams?"
   type: short-answer
@@ -77,6 +77,6 @@ The two simplifying assumptions — **massless** and **inextensible** — define
 
 In free-body diagrams, tension forces always point *away from* the object and *along* the string. For a ball hanging from a ceiling by a rope: draw the tension arrow pointing upward along the rope from the ball toward the ceiling. The rope is also pulling the ceiling downward — those are Newton's Third Law partners — but they act on the ceiling, not the ball, so they don't appear on the ball's free-body diagram.
 
-**Pulley problems** show the power of these idealizations. Connect mass A (hanging on the left) to mass B (hanging on the right) over a frictionless, massless pulley. The string tension is the same throughout — call it T. Write Newton's Second Law for each mass separately: for A (taking down as positive), m_A·g − T = m_A·a. For B (taking up as positive), T − m_B·g = m_B·a. The constraint that the string doesn't stretch means both masses have the same magnitude of acceleration a. Now you have two equations and two unknowns (T and a). Solving: a = (m_A − m_B)g / (m_A + m_B), and T = 2m_A·m_B·g / (m_A + m_B). Notice that T is less than either weight — the rope can't be pulling A up as hard as A's full weight, or A wouldn't accelerate down.
+**Pulley problems** show the power of these idealizations. Connect mass A (hanging on the left) to mass B (hanging on the right) over a frictionless, massless pulley. The string tension is the same throughout — call it T. Write Newton's Second Law for each mass separately: for A (taking down as positive), m_A·g − T = m_A·a. For B (taking up as positive), T − m_B·g = m_B·a. The constraint that the string doesn't stretch means both masses have the same magnitude of acceleration a. Now you have two equations and two unknowns (T and a). Solving: a = (m_A − m_B)g / (m_A + m_B), and T = 2m_A·m_B·g / (m_A + m_B). Notice that T lies between the two weights (taking m_A > m_B) — the rope can't be pulling A up as hard as A's full weight, or A wouldn't accelerate down, and it must pull B up harder than B's weight, or B wouldn't accelerate up.
 
 When the idealizations break down — a rope with significant mass, a pulley with friction or rotational inertia — tension is no longer constant along the rope. A massive rope on a table must support the weight of the rope below it, so tension increases with height. A frictional pulley creates different tensions on its two sides, which is how a capstan (winch) works: a small force on one side can hold a large load on the other. These complications require the same conceptual framework — Newton's Second Law applied to each element — extended to handle the additional physics.

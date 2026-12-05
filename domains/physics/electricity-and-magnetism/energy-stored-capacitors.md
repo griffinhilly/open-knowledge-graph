@@ -61,7 +61,7 @@ Work the plate force for an isolated parallel-plate capacitor. With fixed Q, U =
 - question: "When an isolated charged capacitor's plates are pulled apart, U = ½CV² with V treated as constant correctly shows the stored energy falling as C decreases."
   type: true-false
   answer: false
-  explanation: "All three expressions are equivalent at any single moment (they all equal U), but they depend on different variables — Q, C, and V — and different quantities are held constant in different situations. When plates separate at fixed Q (isolated capacitor), use U = Q²/2C: Q is constant, C changes. Using U = ½CV² with varying V requires tracking how V changes simultaneously, which adds complexity without benefit. Choosing the form whose fixed variable matches your constraint makes the physics transparent and the algebra clean."
+  explanation: "At fixed Q, V is not constant: V = Q/C rises as C falls, so ½CV² = Q²/2C actually increases — the external agent's work goes into the field. Treating V as constant gives the wrong sign. All three expressions are equivalent at any single moment (they all equal U), but they depend on different variables — Q, C, and V — and different quantities are held constant in different situations. When plates separate at fixed Q (isolated capacitor), use U = Q²/2C: Q is constant, C changes. Using U = ½CV² is also correct if you track how V changes at the same time, but that adds complexity without benefit. Choosing the form whose fixed variable matches your constraint makes the physics transparent and the algebra clean."
 
 - question: "Explain why the energy stored in a capacitor is U = ½QV rather than U = QV, even though the charge Q was moved across potential difference V."
   type: short-answer
