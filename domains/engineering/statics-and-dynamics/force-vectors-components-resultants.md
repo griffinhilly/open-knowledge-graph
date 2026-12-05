@@ -32,6 +32,14 @@ status: validated
 ## Core Idea
 Forces can be expressed as vectors in component form (F_x, F_y, F_z) or in magnitude and direction. Multiple forces are combined using vector addition to find the resultant; the resultant produces the same external effect as the original system of forces, simplifying analysis of complex force combinations.
 
+## How It's Best Learned
+Practice the two-point method in 3D. A 500 N cable force runs from A(0, 0, 0) to B(3, 4, 12) m: the position vector has length 13 m, the unit vector is (3, 4, 12)/13, and F ≈ (115, 154, 462) N. Check that the squared components add back to 500², then repeat in 2D with a table of Fx and Fy for each force.
+
+## Common Misconceptions
+- The x-component always uses cosine. (Cosine goes with the angle measured from the axis you are projecting onto. If a force's angle is given from the vertical, Fx = F sin θ.)
+- θ = arctan(Ry/Rx) gives the resultant's direction directly. (A calculator returns an angle between −90° and 90°. For Rx = −4 N and Ry = 3 N it gives −36.9°, but the resultant points at 143.1° from +x, so check the signs of Rx and Ry.)
+- Adding the force vectors also tells you where the resultant acts. (Vector addition gives its magnitude and direction. For forces that do not act through one point, the resultant's line of action comes from a moment balance.)
+
 ## Questions
 
 ```yaml

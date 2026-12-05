@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Statics is the study of objects in equilibrium under the action of forces and moments, with zero acceleration. Dynamics extends this to accelerated motion, examining how forces cause changes in motion through Newton's laws. Together, these form the foundation of mechanical engineering analysis, applicable to machines, structures, and systems.
 
+## How It's Best Learned
+Sort situations by one question: is the acceleration zero? Try a parked car, an elevator rising at constant speed, a car rounding a curve at constant speed, a loaded bridge and a flywheel spinning up. Then write ΣF = ma for the elevator, set a = 0, and see that the cable tension equals the weight.
+
+## Common Misconceptions
+- Statics applies only to objects at rest. (It applies to any body with zero acceleration. An elevator moving up at constant speed is in equilibrium, and its cable tension equals its weight.)
+- An object moving at constant speed is in equilibrium. (Constant speed along a curve still involves acceleration toward the center. A turbine blade spinning at steady speed needs dynamics.)
+- Zero net force is enough for equilibrium. (The net moment must also be zero. Two equal, opposite forces along parallel lines form a couple, which sums to zero force but gives the body angular acceleration.)
+
 ## Questions
 
 ```yaml

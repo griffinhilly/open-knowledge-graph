@@ -20,7 +20,15 @@ status: validated
 # Constrained Particle Motion and Constraint Forces
 
 ## Core Idea
-When a particle is constrained to move along a surface or curve, constraint forces (like normal forces or tensions) develop to enforce the constraint. These forces are perpendicular to the allowed motion and do no work. Applying Newton's second law with constraint force directions simplifies the analysis by reducing unknowns.
+When a particle is constrained to move along a surface or curve, constraint forces (like normal forces or tensions) develop to enforce the constraint. For a smooth, stationary constraint, these forces are perpendicular to the allowed motion and do no work. Applying Newton's second law with constraint force directions simplifies the analysis by reducing unknowns.
+
+## How It's Best Learned
+Work the classic leaving problem. A particle is nudged from rest at the top of a smooth hemisphere of radius R. Combine energy, v² = 2gR(1 − cos θ), with the normal equation mg cos θ − N = mv²/R, set N = 0, and get cos θ = 2/3, so the particle leaves at θ ≈ 48° from the vertical. Then sketch N(θ) to see it fall to zero.
+
+## Common Misconceptions
+- The normal force on a curved surface equals mg cos θ, as on a flat incline. (On a curved path the normal equation includes mv²/ρ. On the outside of a hemisphere, N = mg cos θ − mv²/R, which falls as the particle speeds up.)
+- A particle sliding over a convex surface stays on until the surface becomes vertical. (It leaves where N reaches zero. On a smooth hemisphere, starting from rest at the top, that happens at about 48° from the vertical.)
+- A particle on a string in a vertical circle needs the same minimum speed as one on a rigid rod. (A string can only pull, so at the top the particle needs v² ≥ gR. A rod can push, so the particle can pass the top at any speed above zero.)
 
 ## Questions
 
@@ -45,10 +53,10 @@ When a particle is constrained to move along a surface or curve, constraint forc
   answer: 2
   explanation: "N = 0 is the leaving condition. A surface can only push (not pull) — the normal force keeps the particle on the surface by pushing inward toward the center of curvature. When the geometry and speed require a 'pulling' normal force, the surface cannot provide it, and the particle separates. Setting N = 0 in the normal equation and solving for speed or angle gives the critical departure condition. After leaving, the particle follows a free trajectory governed only by gravity and other applied forces."
 
-- question: "Constraint forces such as normal forces and string tensions do no work on the particles they constrain."
+- question: "Constraint forces from stationary constraints, such as the normal force of a fixed surface or the tension in a string tied to a fixed point, do no work on the particles they constrain."
   type: true-false
   answer: true
-  explanation: "Work equals force times displacement in the direction of the force. Constraint forces are always perpendicular to the direction of motion (that is precisely what it means to 'constrain' a path — the force enforces the geometry without driving motion along it). Since the angle between force and displacement is 90°, the dot product F·ds = 0, and no work is done. This is why work-energy methods can ignore constraint forces entirely — they cancel out of the energy accounting."
+  explanation: "Work equals force times displacement in the direction of the force. A stationary constraint's normal force or string tension is always perpendicular to the direction of motion (that is precisely what it means to 'constrain' a path — the force enforces the geometry without driving motion along it). Since the angle between force and displacement is 90°, the dot product F·ds = 0, and no work is done. This is why work-energy methods can ignore these constraint forces entirely — they cancel out of the energy accounting. A moving constraint, such as the floor of a rising elevator, can do work."
 
 - question: "A particle sliding on a curved surface will always stay on it, because the surface can supply whatever normal force, push or pull, the motion requires."
   type: true-false
@@ -57,7 +65,7 @@ When a particle is constrained to move along a surface or curve, constraint forc
 
 - question: "Why can work-energy methods bypass the need to solve for constraint forces, even though those forces appear as unknowns in Newton's second law equations?"
   type: short-answer
-  answer: "Constraint forces are always perpendicular to the particle's displacement (velocity direction). Work equals F·Δs, and a force perpendicular to displacement does zero work. Since constraint forces do no work, they contribute nothing to the work-energy equation W_net = ΔKE. You can therefore compute kinetic energy changes from applied forces alone, finding speeds directly without ever calculating the constraint force."
+  answer: "On a smooth, stationary constraint, constraint forces are always perpendicular to the particle's displacement (velocity direction). Work equals F·Δs, and a force perpendicular to displacement does zero work. Since constraint forces do no work, they contribute nothing to the work-energy equation W_net = ΔKE. You can therefore compute kinetic energy changes from applied forces alone, finding speeds directly without ever calculating the constraint force."
   explanation: "This is why work-energy methods are so powerful for curved-path problems — you often want the speed at a particular location and don't need the normal force. Newton's second law gives you the normal force (useful if you need to know whether the particle stays on the surface or want the reaction magnitude); work-energy gives you the speed directly. The two methods are complementary: use Newton's law when you need forces, use work-energy when you need kinematics."
 ```
 

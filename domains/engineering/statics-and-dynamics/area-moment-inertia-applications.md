@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The second moment of area (moment of inertia) I measures how an area is distributed relative to an axis, quantifying resistance to bending and rotation. Calculated using integration or composite formulas with the parallel axis theorem, it is essential for beam deflection, column buckling analysis, and predicting structural stiffness.
 
+## How It's Best Learned
+Work one composite section in a table: an I-section 100 mm deep with two 100 × 10 mm flanges and a 10 × 80 mm web. Each flange contributes 100(10)³/12 + 1000(45)² ≈ 2.03 × 10⁶ mm⁴, the web adds about 0.43 × 10⁶ mm⁴, and the total is about 4.49 × 10⁶ mm⁴. A solid square with the same 2,800 mm² of area gives only about 0.65 × 10⁶ mm⁴.
+
+## Common Misconceptions
+- The I of a composite section is the sum of each piece's I about its own centroid. (Each piece must also be shifted to the section's centroidal axis by adding A·d². For the flanges of an I-section, the A·d² term is far larger than the flange's own I.)
+- A cross-section has one moment of inertia. (I depends on the axis. A 50 × 200 mm plank has I = bh³/12 ≈ 33 × 10⁶ mm⁴ standing on edge but about 2.1 × 10⁶ mm⁴ laid flat, a factor of 16.)
+- The parallel axis theorem shifts I directly between any two parallel axes. (I = Ī + Ad² holds only when one of the two axes passes through the centroid. To move between two off-centroid axes, go through the centroidal axis first.)
+- Area moment of inertia and mass moment of inertia are the same quantity. (The area moment, in mm⁴ or m⁴, is a property of a cross-section's shape used in bending and buckling. The mass moment, in kg·m², measures a body's resistance to angular acceleration.)
+
 ## Questions
 
 ```yaml

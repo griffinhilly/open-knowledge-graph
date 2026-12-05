@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Angular momentum L = r × p (or L = Iω for rotation) is conserved in systems with zero net external torque. This explains why spinning ice skaters accelerate when pulling in their arms, and why rotating systems exhibit remarkable stability—it is the rotational analog of linear momentum conservation and equally fundamental.
 
+## How It's Best Learned
+Compare two cases where L stays fixed but kinetic energy does not. A skater whose I drops from 3 to 1 kg·m² at 4 rad/s spins up to 12 rad/s, and kinetic energy rises from 24 J to 72 J through muscle work. A 25 kg child stepping from rest onto the rim (r = 2 m) of a 200 kg·m² turntable turning at 2 rad/s slows it to about 1.33 rad/s, and kinetic energy falls from 400 J to about 267 J.
+
+## Common Misconceptions
+- When angular momentum is conserved, rotational kinetic energy is conserved too. (Kinetic energy is ½Iω² = L²/(2I), so it changes whenever I changes. The skater gains energy from muscle work, and the turntable loses energy to friction between the child's feet and the platform.)
+- Only spinning objects have angular momentum. (A particle moving in a straight line has angular momentum m·v·d about any point a distance d from its path. That is why catching a ball thrown tangentially at the rim changes a turntable's spin.)
+- Zero net force means angular momentum is conserved. (The condition is zero net external torque. A couple has zero net force but a nonzero torque, so it changes angular momentum.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +41,7 @@ Angular momentum L = r × p (or L = Iω for rotation) is conserved in systems wi
   type: multiple-choice
   options:
     - "ω = 4 rad/s — angular velocity is conserved just like linear velocity in the absence of forces"
-    - "ω = 12 rad/s — because angular momentum L = Iω must stay constant, so halving I triples ω"
+    - "ω = 12 rad/s — because angular momentum L = Iω must stay constant, so cutting I to a third triples ω"
     - "ω = 12 rad/s — because the skater did work by pulling her arms in, adding kinetic energy"
     - "ω = 1.33 rad/s — because total kinetic energy (½Iω²) must be conserved"
   answer: 1
@@ -73,4 +81,4 @@ For a rigid body spinning about a fixed axis, this takes the compact form L = I�
 
 For particles and systems where the position vector matters, the vector form L = r × p becomes important. Angular momentum depends on both the speed of the particle *and* its perpendicular distance from the rotation axis (the moment arm). A planet in an elliptical orbit conserves angular momentum because gravity always points through the Sun (zero torque about the Sun), so it moves faster when close to the Sun (small r) and slower when far away (large r) — this is Kepler's second law as a direct consequence of angular momentum conservation.
 
-Conservation of angular momentum also underlies **gyroscopic stability**: a spinning gyroscope resists changes to its orientation because any torque produces a change in the direction of L, not a change in its magnitude. A fast-spinning top doesn't fall because gravity's torque causes L to precess (rotate) rather than tip over. This counterintuitive behavior — where a torque produces motion perpendicular to itself — follows directly from the vector nature of L = r × p and the fact that torque is dL/dt. Recognizing when angular momentum is conserved (isolated system or zero net torque) and when it is not (net external torque present) is the fundamental skill this topic develops, and it is the rotational counterpart of the same judgment call you already make for linear momentum.
+Conservation of angular momentum also underlies **gyroscopic stability**: a spinning gyroscope resists changes to its orientation because a torque perpendicular to L produces a change in the direction of L, not a change in its magnitude. A fast-spinning top doesn't fall because gravity's torque causes L to precess (rotate) rather than tip over. This counterintuitive behavior — where a torque produces motion perpendicular to itself — follows directly from the vector nature of L = r × p and the fact that torque is dL/dt. Recognizing when angular momentum is conserved (isolated system or zero net torque) and when it is not (net external torque present) is the fundamental skill this topic develops, and it is the rotational counterpart of the same judgment call you already make for linear momentum.

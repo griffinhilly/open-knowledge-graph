@@ -20,10 +20,15 @@ status: validated
 # Analysis of Cables and Suspension Systems
 
 ## Core Idea
-Cables that support uniformly distributed loads (like their own weight) hang in a parabolic shape and can be analyzed using distributed load concepts. Cables supporting point loads hang in straight segments between loads. The horizontal tension in a cable is constant throughout, while vertical components vary depending on the load distribution and geometry.
+Cables that support a load uniform per unit horizontal length (like a suspension bridge deck) hang in a parabolic shape and can be analyzed using distributed load concepts; a cable hanging under its own weight forms a catenary instead. Cables supporting point loads hang in straight segments between loads. When all loads are vertical, the horizontal tension in a cable is constant throughout, while vertical components vary depending on the load distribution and geometry.
 
 ## How It's Best Learned
 Analyze symmetric cable configurations first (like suspension bridges with uniform loading), then progress to asymmetric cases. Use moment equations about a point to relate geometry and load to tension.
+
+## Common Misconceptions
+- Because the horizontal tension is constant, the cable tension is the same everywhere. (Under vertical loads only the horizontal component T₀ is constant. The total tension T = T₀/cos θ grows with the slope, so it is largest where the cable is steepest.)
+- A loaded cable can be pulled almost straight with only a modest rise in tension. (For a load w per unit horizontal length over span L with sag h, a moment balance on half the cable gives T₀ = wL²/(8h). Halving the sag doubles the horizontal tension, and the tension grows without limit as the sag approaches zero.)
+- The parabola formula works for a cable carrying a few point loads. (Between point loads the cable carries no load, so each segment is straight. Solve these cables with equilibrium at each load point and the known segment geometry.)
 
 ## Questions
 
@@ -48,10 +53,10 @@ Analyze symmetric cable configurations first (like suspension bridges with unifo
   answer: 2
   explanation: "For cables with discrete point loads, each segment is straight and the analysis uses equilibrium on free-body diagrams, not continuous load formulas. You find support reactions first using overall equilibrium, then cut at each segment and apply the equilibrium equations. The horizontal component of tension is constant across segments, but the segment angle changes at each load point — so you must use the actual geometry (angles) to find total tensions. Parabolic and catenary formulas apply to continuously distributed loads, not point loads."
 
-- question: "The horizontal component of tension is the same at every point along a cable, regardless of loading type or cable shape."
+- question: "When every load on a cable is vertical, the horizontal component of tension is the same at every point along the cable, whatever the cable's shape."
   type: true-false
   answer: true
-  explanation: "This is the fundamental result of cable analysis. Because a flexible cable can carry no bending moment or shear — only tension along its tangent — applying ΣFx = 0 to any free-body diagram cut anywhere along the cable always yields the same horizontal tension T₀. This is true for parabolic cables (uniform horizontal load), catenary cables (self-weight), and piecewise-linear cables (point loads). The shape changes, but the horizontal component is invariant throughout."
+  explanation: "This is the fundamental result of cable analysis. Because a flexible cable can carry no bending moment or shear — only tension along its tangent — and the loads have no horizontal component, applying ΣFx = 0 to any free-body diagram cut anywhere along the cable yields the same horizontal tension T₀. A load with a horizontal component, such as wind, would change it. This is true for parabolic cables (uniform horizontal load), catenary cables (self-weight), and piecewise-linear cables (point loads). The shape changes, but the horizontal component is invariant throughout."
 
 - question: "A cable hanging under its own weight takes a parabolic shape because the self-weight is uniformly distributed per unit horizontal distance."
   type: true-false
@@ -66,7 +71,7 @@ Analyze symmetric cable configurations first (like suspension bridges with unifo
 
 ## Explainer
 
-The key to cable analysis is recognizing what is constant and what varies along the cable. Because a flexible cable can transmit no bending moment or shear — it can only pull — every internal force along the cable is purely tensile and directed along the cable's tangent. This constraint, combined with your equilibrium skills, produces a powerful result: the **horizontal component of tension** is the same at every point along the cable. Think of it as the "throughput" of horizontal force that must be consistent end-to-end for equilibrium.
+The key to cable analysis is recognizing what is constant and what varies along the cable. Because a flexible cable can transmit no bending moment or shear — it can only pull — every internal force along the cable is purely tensile and directed along the cable's tangent. This constraint, combined with your equilibrium skills, produces a powerful result: when every load is vertical, the **horizontal component of tension** is the same at every point along the cable. Think of it as the "throughput" of horizontal force that must be consistent end-to-end for equilibrium.
 
 The shape a cable takes depends on how the load is distributed. When a cable supports a load that is **uniform per unit horizontal distance** (like the deck of a suspension bridge, where hangers are evenly spaced horizontally), the cable hangs in a **parabolic** shape. You can derive this by applying the distributed-load analysis you already know: cut the cable at position x, replace the distributed load with its resultant, and write ΣFx = 0 and ΣFy = 0 for the free-body diagram. The result is a second-order differential equation whose solution is a parabola y = x²·w/(2T₀), where w is load per unit length and T₀ is the horizontal tension. When a cable supports only its own weight — distributed uniformly along its arc length rather than horizontally — the true shape is a **catenary**, a hyperbolic cosine curve. For many engineering problems the parabola is a sufficient approximation when the sag is small relative to the span.
 

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The centroid is the geometric center of an area or volume, found as the first moment of the shape divided by its total area: x_c = ∫x dA / ∫dA. For composite bodies made of standard shapes, the centroid is the weighted average of component centroids, essential for locating where distributed forces (like weight or pressure) act as concentrated resultants.
 
+## How It's Best Learned
+Solve one bracket two ways and check that the answers agree. Take a 100 × 100 mm equal-leg angle with 20 mm thick legs. Treat it as two rectangles (2,000 mm² with x̄ = 50 mm and 1,600 mm² with x̄ = 10 mm), then as a full square minus an 80 × 80 mm cutout centered at (60, 60) mm. Both give x̄ = ȳ ≈ 32.2 mm, as the shape's diagonal symmetry predicts.
+
+## Common Misconceptions
+- Each part's centroid can be measured from that part's own corner. (Every x̄ᵢ and ȳᵢ must be measured from one common origin. Otherwise the weighted average mixes different reference points.)
+- Splitting a shape into pieces that overlap is fine. (The overlap region gets counted twice. Split the shape so the pieces only touch, or subtract the overlap as a negative area.)
+- The centroid of a composite body always lies on the material. (For a 100 × 100 mm angle with 20 mm legs, the centroid at about (32.2, 32.2) mm lies in the open region between the legs, off the material.)
+
 ## Questions
 
 ```yaml

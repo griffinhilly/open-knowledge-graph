@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 When no external forces act on a system (or sum to zero), total linear momentum remains constant. This conservation law follows directly from Newton's third law and is far more powerful than tracking individual particle motions—it solves collision and explosion problems without knowing details of internal forces.
 
+## How It's Best Learned
+Draw the system boundary first, then label every force as internal or external before writing any equation. Practice with one scene and two boundaries: a 60 kg person jumps horizontally at 3 m/s from a 120 kg boat at rest (ignore water drag). With person and boat as the system, the boat recoils at 1.5 m/s. With the person alone, the boat's push is external and changes the person's momentum.
+
+## Common Misconceptions
+- In a collision, each object keeps its own momentum. (Only the system total is conserved. Each body's momentum changes by the impulse the other exerts on it, and the two changes are equal and opposite.)
+- Momentum is conserved only when no external force acts at all. (It is enough that the external impulse is negligible during a short event, or that the external force has no component in the direction you are checking.)
+- A ball bouncing off the floor conserves its momentum. (The floor exerts a large external impulse that reverses the ball's vertical momentum. Momentum is conserved only for the ball and Earth taken together.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ When no external forces act on a system (or sum to zero), total linear momentum 
 - question: "Conservation of linear momentum can hold in one coordinate direction even when it fails in another direction due to an external force."
   type: true-false
   answer: true
-  explanation: "Conservation is directional and applies independently in x, y, and z. A hockey puck sliding across frictionless ice and struck by a glancing blow in the x-direction conserves momentum in the y-direction (no external y-impulse) even though y-direction momentum is not conserved in x. This independence is frequently the key to solving 2D collision problems: if the ball can only leave in one direction, that constraint gives you an equation for one component that's independent of the others."
+  explanation: "Conservation is directional and applies independently in x, y, and z. A hockey puck sliding across frictionless ice and struck by a glancing blow in the x-direction conserves momentum in the y-direction (no external y-impulse) even though its x-direction momentum is not conserved. This independence is frequently the key to solving 2D collision problems: if the ball can only leave in one direction, that constraint gives you an equation for one component that's independent of the others."
 
 - question: "Explain why the choice of system boundary is critical when applying conservation of momentum, and how choosing the right boundary simplifies a seemingly complex problem."
   type: short-answer
@@ -68,7 +76,7 @@ From your work with impulse and momentum, you know that the change in a single p
 
 This is powerful because it lets you bypass the internal force details entirely. In a collision between two billiard balls, enormous contact forces act for a few milliseconds — forces that are difficult to measure or model. You never need to know them. You only need to identify the system (both balls), confirm that external impulses are negligible during the collision (gravity acts, but the collision is so brief that mg·Δt ≈ 0), and then write **m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'**. The same logic applies to explosions run in reverse: a stationary artillery shell that bursts into fragments must have zero total momentum after the explosion because it had zero momentum before.
 
-Conservation is **directional**: it applies independently in x, y, and z. A hockey puck sliding across frictionless ice and struck by a glancing blow conserves momentum in the direction perpendicular to the impulse, even if it does not conserve momentum in the direction of the impulse. This independence is frequently the key to solving two-dimensional collision problems: one direction may be constrained (a ball bouncing off a wall can only leave horizontally), giving you an equation that pins down one component of the unknown velocity.
+Conservation is **directional**: it applies independently in x, y, and z. A hockey puck sliding across frictionless ice and struck by a glancing blow conserves momentum in the direction perpendicular to the impulse, even if it does not conserve momentum in the direction of the impulse. This independence is frequently the key to solving two-dimensional collision problems: one direction may carry no impulse (when a ball bounces off a smooth wall, its velocity component parallel to the wall is unchanged), giving you an equation that pins down one component of the unknown velocity.
 
 Watch the system boundary carefully. Include all objects that interact internally; exclude everything whose forces you want to ignore as external. If friction is present and acts for a nontrivial time, it is an external impulse and momentum is not conserved. If the problem asks you to analyze only part of the collision — say, one of the two colliding objects — then the contact force between them is external to that subsystem and must be included. The beauty of conservation is that it rewards choosing the right system: pick the boundary where external impulses vanish, and a complicated interaction collapses into a simple bookkeeping equation.
 

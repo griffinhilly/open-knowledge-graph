@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 When a rope or belt wraps around a pulley or cylinder, friction increases the tension on the loaded side significantly. The Capstan equation T₂ = T₁ e^(μβ) relates the tensions on either side, where β is the wrap angle in radians. This exponential relationship is crucial for power transmission and mechanical advantage in systems with friction.
 
+## How It's Best Learned
+Draw the free-body diagram of a short rope element and derive dT = μT dβ yourself before using the formula. Then size a real wrap: holding a 5,000 N load with a 200 N pull at μ = 0.3 needs β = ln(25)/0.3 ≈ 10.7 rad, about 1.7 turns, so two full turns give some margin.
+
+## Common Misconceptions
+- The wrap angle β can be entered in degrees. (The exponent μβ needs β in radians. A half wrap is β = π ≈ 3.14, not 180.)
+- A larger drum grips better for the same wrap angle. (The ratio e^(μβ) contains no radius. A larger drum turns the same tension difference into a larger torque (T₂ − T₁)r, but it does not raise the tension ratio.)
+- Raising belt pre-tension raises the allowed tension ratio. (The limit stays e^(μβ). Pre-tension raises both side tensions, so the difference T₂ − T₁, and with it the power that can be sent before slip, goes up.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ When a rope or belt wraps around a pulley or cylinder, friction increases the te
 
 - question: "A sailor wraps a dock line around a bollard to hold a large boat. Explain, using the Capstan equation, why adding even one more complete wrap dramatically increases the holding force."
   type: short-answer
-  answer: "By T₂ = T₁ e^(μβ), the ratio of holding tension to effort is exponential in wrap angle β. Adding one complete wrap increases β by 2π, multiplying the exponent by that amount. If the existing ratio after n wraps is R = e^(μ × 2πn), adding one more wrap gives R × e^(2πμ) — the new ratio is the old one multiplied by e^(2πμ), which for typical μ = 0.3 is a factor of about 6.6. So a sailor who could hold 100 N of boat force with one wrap can hold 660 N with two, 4,360 N with three — each wrap multiplying, not adding to, the mechanical advantage."
+  answer: "By T₂ = T₁ e^(μβ), the ratio of holding tension to effort is exponential in wrap angle β. Adding one complete wrap increases β by 2π, adding 2πμ to the exponent. If the existing ratio after n wraps is R = e^(μ × 2πn), adding one more wrap gives R × e^(2πμ) — the new ratio is the old one multiplied by e^(2πμ), which for typical μ = 0.3 is a factor of about 6.6. So a sailor who could hold 100 N of boat force with one wrap can hold 660 N with two, 4,360 N with three — each wrap multiplying, not adding to, the mechanical advantage."
   explanation: "This exponential amplification is why rope-and-bollard systems, rock-climbing belay devices, and capstan winches all work on the same principle: friction accumulates along the wrap because the friction force at each point depends on the local tension, which has already been amplified by friction upstream. The practical implication is that a small person can hold an enormous load with a few wraps, as long as the rope doesn't slip."
 ```
 

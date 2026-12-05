@@ -25,7 +25,15 @@ status: validated
 # Center of Mass versus Centroid
 
 ## Core Idea
-The centroid is the geometric center of a shape (area or volume) assuming uniform density. The center of mass accounts for actual density distribution; they coincide only for uniform density objects. In statics, the centroid is used for geometric properties and distributed load resultants. In dynamics, the center of mass is essential for applying Newton's laws to rigid bodies.
+The centroid is the geometric center of a shape (area or volume) assuming uniform density. The center of mass accounts for actual density distribution; they always coincide for uniform density objects and generally differ otherwise. In statics, the centroid is used for geometric properties and distributed load resultants. In dynamics, the center of mass is essential for applying Newton's laws to rigid bodies.
+
+## How It's Best Learned
+Compute both points for one object made of two materials. A 1 m bar of uniform cross-section, steel on the left half (7,850 kg/m³) and aluminum on the right half (2,700 kg/m³), has its centroid at 0.50 m. Its center of mass is at (7850 × 0.25 + 2700 × 0.75)/10,550 ≈ 0.38 m. Setting both densities equal returns 0.50 m.
+
+## Common Misconceptions
+- Centroid, center of mass and center of gravity are three names for one point. (The center of mass is guaranteed to match the centroid only when density is uniform. The center of gravity matches the center of mass when gravity is uniform over the body, which holds for ordinary engineering objects.)
+- A body with a symmetric shape has its center of mass at its geometric center. (The density must be symmetric too. A bar that is half steel and half aluminum is symmetric in shape, yet its center of mass sits toward the steel end.)
+- The center of mass must lie inside the material. (For a ring or a hollow tube it lies in the empty center. It is still the correct point to use in ΣF = m·a_cm.)
 
 ## Questions
 
@@ -34,11 +42,11 @@ The centroid is the geometric center of a shape (area or volume) assuming unifor
   type: multiple-choice
   options:
     - "The center of mass of the cross-section, because bending involves forces on the material"
-    - "The geometric centroid of the cross-section, because bending stress calculations depend on section geometry, not material distribution"
+    - "The centroid of a transformed section in which the steel area is scaled by the modulus ratio Es/Ec, because bending stress depends on stiffness, not density"
     - "The midpoint between the centroid and the center of mass as a practical approximation"
     - "The center of mass, because steel is much stiffer and heavier than concrete"
   answer: 1
-  explanation: "Bending stress and neutral axis location are geometric calculations based on area moment of inertia — they use the centroid of the cross-sectional area. The fact that the steel bars make the center of mass different from the centroid is relevant for dynamics (F = ma applied to the beam as a moving body), not for static bending stress calculations. This is the central practical distinction: centroid for geometric/section properties, center of mass for Newton's laws applied to the moving body."
+  explanation: "In bending, the stress each fiber carries depends on its stiffness. For a steel-and-concrete section the neutral axis therefore passes through the centroid of a transformed section: the steel area is multiplied by n = Es/Ec and the whole section is treated as concrete (in cracked-section design the concrete in tension is also left out). The center of mass weights the steel by its density, which is the wrong weighting, so options A and D fail. The plain geometric centroid would ignore the steel altogether. For a beam of one material the transformed section is the section itself, so its neutral axis passes through the geometric centroid. The center of mass matters when ΣF = m·a_cm is applied to the beam as a moving body."
 
 - question: "A hollow steel sphere and a solid foam sphere have the same outer radius but very different density distributions. Where is the center of mass of the hollow steel sphere relative to its centroid?"
   type: multiple-choice
@@ -53,7 +61,7 @@ The centroid is the geometric center of a shape (area or volume) assuming unifor
 - question: "For any object with uniform density, the centroid and center of mass are always the same point."
   type: true-false
   answer: true
-  explanation: "When density ρ is constant, it cancels from the center of mass formula: x̄_cm = ∫x ρ dV / ∫ρ dV = ρ∫x dV / ρ∫dV = ∫x dV / V — which is exactly the centroid formula. Uniform density is the one condition under which the purely geometric centroid and the mass-weighted center of mass coincide. This is why introductory statics problems rarely distinguish them: most introductory problems assume uniform material."
+  explanation: "When density ρ is constant, it cancels from the center of mass formula: x̄_cm = ∫x ρ dV / ∫ρ dV = ρ∫x dV / ρ∫dV = ∫x dV / V — which is exactly the centroid formula. Uniform density guarantees that the purely geometric centroid and the mass-weighted center of mass coincide. This is why introductory statics problems rarely distinguish them: most introductory problems assume uniform material."
 
 - question: "When applying Newton's second law (ΣF = ma) to a rigid body in motion, the acceleration a refers to the acceleration of the body's geometric centroid."
   type: true-false
@@ -72,7 +80,7 @@ The **centroid** is a purely geometric property — it is the average position o
 
 The **center of mass** adds one ingredient: density. The formula becomes x̄_cm = ∫x ρ dV / ∫ρ dV — position weighted by mass, not area. For a uniform object, density ρ is constant and cancels from numerator and denominator, so center of mass equals centroid. The two concepts are identical for homogeneous objects, which is why the distinction rarely surfaces in introductory statics problems.
 
-The distinction becomes critical the moment density varies through the object. Consider a reinforced concrete beam: the geometric centroid sits at mid-height, but the heavy steel reinforcing bars at the bottom pull the center of mass downward. For structural calculations (neutral axis location, area moment of inertia for bending), you use the geometric centroid of the cross section. For dynamics, when you write F = ma for the beam as a rigid body, the acceleration a refers to the acceleration of the center of mass — the steel-weighted location, not the geometric mid-height.
+The distinction becomes critical the moment density varies through the object. Consider a reinforced concrete beam: the geometric centroid sits at mid-height, but the heavy steel reinforcing bars at the bottom pull the center of mass downward. For bending calculations you use neither point: the neutral axis passes through the centroid of a transformed section in which the steel area is scaled by the modulus ratio Es/Ec, because bending depends on stiffness rather than density. For a beam of one material, that is simply the geometric centroid. For dynamics, when you write F = ma for the beam as a rigid body, the acceleration a refers to the acceleration of the center of mass — the steel-weighted location, not the geometric mid-height.
 
 The practical rule: use the centroid for geometric questions (distributed load resultants, area moment of inertia, section properties) and use the center of mass for dynamic equations (Newton's second law, kinetic energy of a rigid body, angular momentum about a moving point). For the distributed loads on beams you studied earlier, the resultant acts through the centroid of the load diagram — that is a geometric calculation, independent of the beam's material. But once the beam starts moving, F = ma ties directly to the center of mass.
 

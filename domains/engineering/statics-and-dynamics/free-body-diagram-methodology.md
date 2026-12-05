@@ -27,6 +27,11 @@ A free-body diagram isolates an object or system and shows all external forces a
 ## How It's Best Learned
 Practice on simple objects, then progress to complex systems. Always draw and label every force clearly: applied loads, weights, normal forces, friction, and reaction forces. Check that the diagram is truly isolated and includes nothing internally connected.
 
+## Common Misconceptions
+- The centripetal force, or "ma", belongs on the diagram as its own arrow. (A free-body diagram shows only forces from physical agents and gravity. The centripetal force is the net inward sum of forces already drawn, and ma is the result of those forces, not one of them.)
+- The diagram should include the forces the object exerts on other bodies. (Only forces acting on the isolated body appear. The block's push on the table belongs on the table's diagram.)
+- If you guess the direction of an unknown reaction wrong, the diagram is wrong. (Assume a direction and solve. A negative result means the force acts opposite to the arrow you drew.)
+
 ## Questions
 
 ```yaml

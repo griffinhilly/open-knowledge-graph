@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Rather than tracking all Cartesian coordinates, generalized coordinates (q₁, q₂, ..., qₙ) describe only the independent motions of a system. The number of generalized coordinates equals the degrees of freedom—the minimum number of independent parameters needed to specify the system's configuration completely.
 
+## How It's Best Learned
+Count degrees of freedom for a ladder of systems: simple pendulum (1), double pendulum (2), slider-crank (1), rigid body in a plane (3), rigid body in space (6). For each, write every Cartesian position in terms of your chosen q's, for example x₂ = L₁ sin θ₁ + L₂ sin θ₂ for the double pendulum, and confirm each constraint holds for any values of the q's.
+
+## Common Misconceptions
+- Generalized coordinates must be Cartesian positions or lengths. (Any independent parameters that fix the configuration will do: angles, arc lengths or ratios. A pendulum's angle θ is a generalized coordinate with no length units.)
+- Each system has one correct set of generalized coordinates. (Many sets work. A double pendulum can use two absolute angles, or one absolute and one relative angle; the choice changes the algebra, not the physics.)
+- Every constraint written with velocities is nonholonomic. (A velocity constraint that integrates to a position equation is holonomic. A wheel rolling along a straight rail obeys ẋ = rθ̇, which integrates to x = rθ + constant and removes a coordinate; a disk free to steer on a plane is the nonholonomic case.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ In Newtonian mechanics, you naturally describe a particle's position by three Ca
 
 The freedom to choose generalized coordinates is a genuine advantage. Any smooth parameterization of the configuration space works — joint angles, arc lengths, displacement ratios, normal mode amplitudes. You choose whichever coordinates make the geometry most natural. A double pendulum is far more cleanly described by two joint angles (θ₁, θ₂) than by the Cartesian positions of both pendulum bobs. This flexibility is precisely what makes the Lagrangian mechanics framework — which operates entirely in generalized coordinates — so powerful.
 
-Non-holonomic constraints (those involving velocities that cannot be integrated to position constraints, like a rolling wheel without slipping) do not reduce the degrees of freedom in the same way; the system still requires as many generalized coordinates, but the constraint restricts the accessible velocity directions. This distinction, which you encountered in your prerequisite, is why generalized coordinates are defined through holonomic constraints alone, while non-holonomic constraints appear as supplementary conditions on the generalized velocities q̇ᵢ in the equations of motion.
+Non-holonomic constraints (those involving velocities that cannot be integrated to position constraints, like a wheel rolling without slipping while free to steer on a plane) do not reduce the degrees of freedom in the same way; the system still requires as many generalized coordinates, but the constraint restricts the accessible velocity directions. This distinction, which you encountered in your prerequisite, is why generalized coordinates are defined through holonomic constraints alone, while non-holonomic constraints appear as supplementary conditions on the generalized velocities q̇ᵢ in the equations of motion.

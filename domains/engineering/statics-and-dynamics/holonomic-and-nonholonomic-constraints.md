@@ -20,7 +20,15 @@ status: validated
 # Holonomic and Nonholonomic Constraints
 
 ## Core Idea
-Holonomic constraints can be expressed as equations relating positions (e.g., x² + y² = r² for a particle on a circle) and reduce degrees of freedom algebraically. Nonholonomic constraints involve velocity relationships (e.g., rolling without slipping: v = ωr) and cannot be reduced to position equations alone, requiring more sophisticated analysis methods.
+Holonomic constraints can be expressed as equations relating positions (e.g., x² + y² = r² for a particle on a circle) and reduce degrees of freedom algebraically. Nonholonomic constraints involve velocity relationships (e.g., a disk that rolls without slipping and can steer on a plane) and cannot be reduced to position equations alone, requiring more sophisticated analysis methods.
+
+## How It's Best Learned
+Mark a point on a coin's rim and roll the coin upright around two closed loops of different length that bring it back to the same spot and heading. The mark generally ends at different angles, so no position equation can tie the roll angle to the coin's location. Then classify a bead on a rotating wire, a pendulum on a fixed-length rod and an ice-skate blade (holonomic, holonomic, nonholonomic).
+
+## Common Misconceptions
+- A constraint that depends on time is nonholonomic. (A bead on a wire that rotates at a set rate obeys f(q, t) = 0, which is holonomic. Time dependence makes a constraint rheonomic, not nonholonomic.)
+- Each nonholonomic constraint removes one coordinate, as a holonomic one does. (It removes one independent direction of velocity, not a coordinate. An upright coin still needs x, y, heading and roll angle, even though it cannot slide sideways.)
+- Lagrange multipliers are only for nonholonomic constraints. (Holonomic constraints can also be kept with multipliers instead of being absorbed into the coordinates. That is how you recover a constraint force, such as the tension in a pendulum rod.)
 
 ## Questions
 

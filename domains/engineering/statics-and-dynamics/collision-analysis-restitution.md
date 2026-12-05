@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The coefficient of restitution e relates velocities before and after collision for particles along the collision line: e = -(v₂' - v₁')/(v₂ - v₁). Values range from e = 0 (perfectly inelastic) to e = 1 (perfectly elastic). Both momentum and the restitution equation are used to solve collision problems. Energy is lost in collisions when e < 1.
 
+## How It's Best Learned
+Solve one direct impact by hand, then vary e. A 2 kg cart at 6 m/s hits a 4 kg cart at rest with e = 0.5. Momentum gives 12 = 2v₁' + 4v₂' and restitution gives v₂' − v₁' = 3, so v₁' = 0 and v₂' = 3 m/s, and kinetic energy drops from 36 J to 18 J. Rerun with e = 0 (both move at 2 m/s) and e = 1 (−2 and 4 m/s).
+
+## Common Misconceptions
+- The second equation can always come from conservation of kinetic energy. (Kinetic energy is conserved only when e = 1. For any other collision, the restitution equation supplies the second relation.)
+- Speeds can be used in the restitution equation. (It uses signed velocity components along the line of impact. A body that rebounds has a velocity of opposite sign, and dropping that sign gives a wrong answer.)
+- Two equal masses always swap velocities when they collide. (They swap only when e = 1. With e = 0 they move off together at the average of their initial velocities.)
+
 ## Questions
 
 ```yaml

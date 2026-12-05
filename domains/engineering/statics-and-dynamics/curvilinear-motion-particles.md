@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Curvilinear motion occurs along a curved path in 2D or 3D. Velocity and acceleration are analyzed in rectangular components (x, y, z) or natural coordinates (tangential and normal to the path), with normal acceleration always directed toward the center of curvature. Projectile motion exemplifies constant horizontal velocity with vertical acceleration under gravity.
 
+## How It's Best Learned
+Analyze one projectile in both coordinate systems. Launched at 20 m/s and 60°, it moves at 10 m/s horizontally at the top, so all of g is normal acceleration there and ρ = v²/g ≈ 10.2 m. At other points split g into a_t = −g sin θ and a_n = g cos θ, where θ is the velocity's angle above the horizontal.
+
+## Common Misconceptions
+- A projectile's acceleration changes direction along its path. (It stays g, straight down, throughout. What changes is how g splits into tangential and normal parts as the velocity turns.)
+- At the top of its path a projectile has zero velocity. (Only the vertical component is zero. The horizontal component is unchanged, so the speed at the top is v₀ cos θ₀.)
+- The radius of curvature of a projectile's path is constant. (ρ = v²/a_n changes along the path. It is smallest at the top, where the speed is lowest and all of g acts normal to the path.)
+
 ## Questions
 
 ```yaml

@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Linear momentum p = mv is conserved when external forces are zero, and changes by impulse (force integrated over time): Δp = ∫F dt. This principle is especially useful for collision analysis, explosions, and impact problems where forces are large but contact time is short, making impulse-momentum methods more practical than detailed force-acceleration analysis.
 
+## How It's Best Learned
+Sketch force-time curves and read impulse as area. A triangular pulse that peaks at 2,000 N over 10 ms has area ½(2,000)(0.010) = 10 N·s, enough to launch a 0.5 kg ball from rest to 20 m/s. Then redraw the same 10 N·s as a lower, longer pulse to see why padding cuts the peak force without changing the momentum change.
+
+## Common Misconceptions
+- Impulse can be found from speeds alone. (Impulse and momentum are vectors. A 0.15 kg ball that hits a wall at 10 m/s and rebounds at 8 m/s has Δv = 18 m/s, so J = 2.7 N·s, not 0.3 N·s.)
+- A larger force always means a larger impulse. (Impulse is force integrated over time. An airbag brings an occupant to rest with the same impulse a dashboard would, but over a longer time and with a smaller peak force.)
+- Weight never contributes to impulse. (Its impulse mgΔt is negligible only when Δt is very short. For a landing that lasts a few tenths of a second, the ground's impulse must cover both the momentum change and mgΔt.)
+
 ## Questions
 
 ```yaml

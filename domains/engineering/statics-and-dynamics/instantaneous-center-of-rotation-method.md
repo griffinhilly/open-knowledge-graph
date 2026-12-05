@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 For any instant during plane motion, there exists a point (the instantaneous center) about which the body appears to be in pure rotation. Velocities of all points are perpendicular to their position vectors from the IC, with magnitudes v = ω r. The IC method simplifies kinematics by converting plane motion to instantaneous rotation, eliminating the need to account for translation separately.
 
+## How It's Best Learned
+Start with the sliding ladder: a 1 m rod at 30° to the floor, its foot moving away from the wall at 2 m/s. Perpendiculars to the two end velocities meet at the IC, 0.5 m from the foot and 0.866 m from the top, so ω = 4 rad/s and the top drops at about 3.46 m/s. Check the result by differentiating x² + y² = L².
+
+## Common Misconceptions
+- The IC has zero acceleration because it has zero velocity. (Its acceleration is generally nonzero. The contact point of a wheel rolling at constant ω has acceleration ω²R, directed up toward the wheel's center.)
+- The IC is a fixed point on the body. (It moves from instant to instant, tracing a path called the centrode. For a rolling wheel, a different rim point is the IC at each instant.)
+- All links of a mechanism share one IC. (Each body has its own IC. In a slider-crank, the crank's IC is its fixed pivot, the connecting rod's IC is where the perpendiculars to its end velocities meet, and the piston translates, so its IC is at infinity.)
+
 ## Questions
 
 ```yaml
@@ -41,7 +49,7 @@ For any instant during plane motion, there exists a point (the instantaneous cen
     - "She should use α·r instead of ω²·r — the angular acceleration, not angular velocity squared, gives the acceleration"
     - "She should find a separate 'acceleration center' that always coincides with the velocity IC"
   answer: 1
-  explanation: "The IC gives the correct velocity field for this instant, but the IC itself is generally moving — it has a non-zero velocity as the mechanism evolves. Computing acceleration requires accounting for this motion of the IC. For a purely rotating body about a truly fixed axis, a = ω²·r works. For a body in general plane motion, the acceleration of any point involves both the centripetal acceleration and Coriolis-like terms arising because the reference point (the IC) is accelerating. Using only a = ω²·r toward the IC introduces error in all but the simplest special cases."
+  explanation: "The IC gives the correct velocity field for this instant, but the IC itself is generally moving — it has a non-zero velocity as the mechanism evolves. Computing acceleration requires accounting for this motion of the IC. For a purely rotating body about a truly fixed axis, a = ω²·r works. For a body in general plane motion, the acceleration of any point equals the reference point's own acceleration plus the α and ω² terms, and the body point at the IC generally has a nonzero acceleration even though its velocity is zero. Using only a = ω²·r toward the IC introduces error in all but the simplest special cases."
 
 - question: "The instantaneous center of rotation must always lie within the physical boundary of the moving body."
   type: true-false
@@ -56,7 +64,7 @@ For any instant during plane motion, there exists a point (the instantaneous cen
 - question: "Why can the instantaneous center of rotation be used to find velocities but not accelerations of points on a rigid body in plane motion?"
   type: short-answer
   answer: "The IC gives a correct snapshot of the velocity field at one instant by treating the motion as instantaneous pure rotation. However, the IC is not a fixed point — it moves continuously as the body moves, tracing a path called the centrode. Because the IC itself has a non-zero velocity (and acceleration), the acceleration field of the body is not simply centripetal acceleration directed toward the IC. The correct acceleration computation requires the full kinematic equations including the acceleration of the reference point, producing additional terms that the simple a = ω²·r formula misses. The IC is a snapshot tool: exact for velocities at one moment, insufficient for accelerations."
-  explanation: "This limitation is frequently overlooked by students who, having successfully used the IC for velocities, attempt to extend it to accelerations. The centrode (locus of the IC over time) has its own acceleration, and that acceleration couples back into the body's acceleration field. For accelerations, the safest approach remains the standard kinematic equation a_B = a_A + α × r_{A/B} − ω²·r_{A/B}."
+  explanation: "This limitation is frequently overlooked by students who, having successfully used the IC for velocities, attempt to extend it to accelerations. The centrode (locus of the IC over time) has its own acceleration, and that acceleration couples back into the body's acceleration field. For accelerations, the safest approach remains the standard kinematic equation a_B = a_A + α × r_{B/A} − ω²·r_{B/A}."
 ```
 
 ## Explainer

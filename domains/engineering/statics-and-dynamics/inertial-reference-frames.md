@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 An inertial reference frame is one in which Newton's laws hold without modification—free bodies maintain constant velocity and net forces cause acceleration proportional to mass. All frames moving at constant velocity relative to an inertial frame are themselves inertial; accelerating frames require fictitious forces for Newton's laws to apply.
 
+## How It's Best Learned
+Solve one problem in two frames. A pendulum hangs in a car accelerating at 2 m/s². From the ground, T sin θ = ma and T cos θ = mg give tan θ = a/g. In the car's frame, add a fictitious force −ma and solve it as a statics problem. Both give θ ≈ 11.5° back from the vertical, which shows the fictitious force is a bookkeeping term.
+
+## Common Misconceptions
+- A frame moving at constant speed is inertial. (It needs constant velocity. A car rounding a curve at steady speed, or a turntable, is accelerating and so is non-inertial.)
+- Two inertial observers disagree about an object's acceleration. (They disagree about its velocity, which differs by a constant, but they measure the same acceleration. That is why F = ma holds in both.)
+- A body moving in a circle feels a centrifugal force, even as seen from the ground. (In an inertial frame there is no centrifugal force; the net inward force produces the centripetal acceleration. Centrifugal force appears only when you analyze the motion in the rotating frame.)
+
 ## Questions
 
 ```yaml

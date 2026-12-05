@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 When all forces acting on a system are conservative (or non-conservative forces do zero work), total mechanical energy is conserved. This provides a powerful method to relate velocities and positions without finding accelerations. Energy methods are especially useful for finding velocities at different points and for analyzing systems with multiple degrees of freedom.
 
+## How It's Best Learned
+Solve one connected system both ways. A 2 kg block on a smooth table is tied over a light, frictionless pulley to a 1 kg block that drops 0.5 m from rest. Energy gives (1)(9.81)(0.5) = ½(3)v², so v ≈ 1.81 m/s; Newton's law gives a = 3.27 m/s² and the same speed. Then add table friction as a W_nc term and rerun.
+
+## Common Misconceptions
+- The work done by friction is the friction force times the net displacement. (Kinetic friction does work −f_k times the distance traveled along the path. A block that slides 2 m up a ramp and 2 m back down loses f_k × 4 m of energy, though its net displacement is zero.)
+- A rolling wheel's kinetic energy is ½mv². (Rotation adds ½Iω². For a uniform disk rolling without slipping, T = ½mv² + ½(½mr²)(v/r)² = ¾mv².)
+- In a pulley system, each block's mechanical energy is conserved on its own. (The rope does positive work on one block and negative work on the other. Only the system total stays constant, and only if the rope does not stretch or slip and the pulley is frictionless.)
+
 ## Questions
 
 ```yaml

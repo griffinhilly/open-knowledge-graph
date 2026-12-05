@@ -23,7 +23,16 @@ status: validated
 # Euler's Equations for Rigid Body Rotation
 
 ## Core Idea
-Euler's equations (τ = Iα + ω × Iω) describe how torques cause angular acceleration and precession in a rotating rigid body. In the body's principal axis frame, these three decoupled equations reveal that rotation about the maximum and minimum inertia axes is stable, while rotation about the intermediate axis is unstable.
+Euler's equations (τ = Iα + ω × Iω) describe how torques cause angular acceleration and precession in a rotating rigid body. In the body's principal axis frame, these three coupled equations reveal that rotation about the maximum and minimum inertia axes is stable, while rotation about the intermediate axis is unstable.
+
+## How It's Best Learned
+Linearize the torque-free equations about a steady spin. Set ω₁ = Ω with small ω₂ and ω₃, drop products of small terms, and you get ω̈₂ = (I₃ − I₁)(I₁ − I₂)Ω²ω₂/(I₂I₃). The coefficient is negative (bounded wobble) when I₁ is the largest or smallest moment and positive (growth) when it is the intermediate one. Then toss a taped-shut book about each axis to see the result.
+
+## Common Misconceptions
+- With no external torque, ω stays constant. (L is constant in an inertial frame, but ω can change direction because L = Iω and I is a tensor. A body thrown spinning about a non-principal axis wobbles.)
+- ω and L always point the same way. (They are parallel only when the body spins about a principal axis. Otherwise the two vectors point in different directions.)
+- The ω × Iω term means an external torque is acting. (It comes from writing dL/dt in a frame that turns with the body. It appears in torque-free motion and vanishes when ω lies along a principal axis.)
+- Spin about the minimum-inertia axis is stable for any real body. (That result assumes a perfectly rigid body. A body that dissipates energy internally, through flexible antennas or sloshing fuel, drifts toward spin about its maximum-inertia axis, which has the least kinetic energy for a fixed L.)
 
 ## Questions
 

@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Damping forces (friction, air resistance, material hysteresis) dissipate mechanical energy and cause oscillations to decay. The damping ratio ζ determines whether oscillations decay smoothly (overdamped), with overshoot (underdamped), or critically (at critical damping). Understanding damping is essential for designing stable control systems, shock absorbers, and predicting realistic motion.
 
+## How It's Best Learned
+Plot three responses on one set of axes for the same mass and spring, with ζ = 0.2, 1 and 2, all released from the same displacement. Then estimate ζ from data with the logarithmic decrement: successive peaks of 10 mm and 5 mm give δ = ln 2 ≈ 0.69, and ζ = δ/√(4π² + δ²) ≈ 0.11.
+
+## Common Misconceptions
+- More damping always makes a system settle faster. (Beyond ζ = 1, added damping slows the return. A heavily overdamped system creeps back toward equilibrium.)
+- Damping noticeably lowers the oscillation frequency. (ω_d = ω_n√(1 − ζ²), so at ζ = 0.1 the frequency is about 0.995 ω_n. Light damping mainly shrinks the amplitude.)
+- Every damping mechanism gives exponential decay described by ζ. (ζ is defined for viscous damping, where the force is proportional to velocity. Dry Coulomb friction shrinks the amplitude by a fixed amount each cycle, so the peaks fall along a straight line.)
+
 ## Questions
 
 ```yaml
@@ -66,4 +74,4 @@ The equation of motion for a damped system is mẍ + cẋ + kx = 0, where c is t
 
 The three regimes have distinct physical signatures. An underdamped response has a **damped natural frequency** ω_d = ω_n√(1 − ζ²), which is always lower than ω_n. As ζ → 1 from below, ω_d → 0 and oscillations slow to zero frequency. In the time domain, the underdamped envelope decays as e^(−ζω_n t). The logarithmic decrement δ = 2πζ/√(1 − ζ²) lets you measure ζ from experimental data by comparing successive peak amplitudes.
 
-The engineering implications are direct. A car shock absorber is deliberately tuned near ζ ≈ 0.6 to 0.7: underdamped enough to absorb bumps quickly, but damped enough to prevent sustained bouncing. Door-closing mechanisms are often near critical damping — no slam, no bounce. Control systems must avoid overdamping (sluggish response) while preventing underdamping that causes oscillatory instability. Every damping design problem is fundamentally a choice of ζ, and the three regimes give you the vocabulary to specify what behavior you actually want before you calculate the required c.
+The engineering implications are direct. A car shock absorber is deliberately tuned near ζ ≈ 0.6 to 0.7: underdamped enough to absorb bumps quickly, but damped enough to prevent sustained bouncing. Door-closing mechanisms are often near critical damping — no slam, no bounce. Control systems must avoid overdamping (sluggish response) while limiting the overshoot and ringing of an underdamped response. Every damping design problem is fundamentally a choice of ζ, and the three regimes give you the vocabulary to specify what behavior you actually want before you calculate the required c.

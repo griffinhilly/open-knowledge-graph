@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Friction plays a critical role in screws, wedges, belt drives, and brakes. Analysis includes determining when sliding begins, calculating forces required to prevent motion or achieve desired speed, and understanding self-locking behavior when friction is high enough to hold loads indefinitely. Friction enables mechanism function and can dissipate unwanted energy.
 
+## How It's Best Learned
+Unroll one thread turn into a right triangle with base 2πr and height equal to the lead. For a 10 mm mean radius and a 4 mm lead, λ = arctan(4/62.8) ≈ 3.6°; with μ = 0.15, φ = arctan 0.15 ≈ 8.5°, so the screw self-locks. Raise the lead past about 9.4 mm, where λ passes φ, and the load can now drive the screw down.
+
+## Common Misconceptions
+- A self-locking screw can still lift with high efficiency. (For a square thread, lifting efficiency is tan λ/tan(λ + φ). With λ < φ and a friction angle below 30°, which covers practical threads, it stays under 50%.)
+- Lowering the load on a self-locking jack takes no effort. (Because λ < φ, you must apply a lowering torque of W·r·tan(φ − λ) to turn the screw down.)
+- A simple band brake gives the same braking torque whichever way the drum turns. (With one band end anchored, the lever sets the tension at the other end. If drum rotation makes the lever end the slack side, the braking torque is e^(μβ) times larger than when the lever end is the tight side.)
+
 ## Questions
 
 ```yaml
@@ -47,10 +55,10 @@ Friction plays a critical role in screws, wedges, belt drives, and brakes. Analy
   answer: 2
   explanation: "The capstan equation T_tight/T_slack = e^(μβ) is exponential, not linear. Each infinitesimal element of the belt adds a friction contribution proportional to the current tension, so the contributions compound multiplicatively around the wrap. With μ = 0.3 and β = π: T_tight = 50 × e^(0.942) ≈ 50 × 2.57 ≈ 128 N. Option B represents the common mistake of assuming linear scaling. The exponential nature is what makes a few wraps of rope around a post capable of holding a very large load with modest input force."
 
-- question: "A wedge is self-locking when its wedge angle is greater than the friction angle."
+- question: "A wedge is self-locking whenever its wedge angle is greater than the friction angle."
   type: true-false
   answer: false
-  explanation: "Self-locking occurs when the wedge angle is *less than* the friction angle. When the wedge angle < φ (friction angle), the geometry forces the reaction force inside the friction cone, so friction is always sufficient to prevent sliding regardless of the applied load. When the wedge angle > φ, the reaction force falls outside the friction cone and the wedge slides under load. The self-locking criterion — angle < friction angle — is the same for wedges, power screws, and any device where inclined surfaces interact."
+  explanation: "Self-locking needs a small wedge angle, not a large one. Once the push is removed, the wedge is held only by the reactions on its two faces, so those two forces must be equal, opposite and collinear. Each reaction can tilt at most φ (the friction angle) from its face normal, so with the same μ on both faces the wedge stays put only if its angle is at most 2φ. With friction on one face only, the limit drops to φ. A wedge angle above the limit puts the required reactions outside the friction cones, and the wedge squeezes out."
 
 - question: "A power screw thread is geometrically equivalent to a wedge wrapped around a cylinder, so the self-locking criterion (lead angle vs. friction angle) applies to both."
   type: true-false
@@ -59,7 +67,7 @@ Friction plays a critical role in screws, wedges, belt drives, and brakes. Analy
 
 - question: "Explain the self-locking criterion for a wedge or power screw. Why does a car jack not require you to hold the handle to keep the car raised?"
   type: short-answer
-  answer: "Self-locking occurs when the lead (or wedge) angle is less than the friction angle φ = arctan(μ). When this condition holds, any load trying to back-drive the device creates a reaction force that falls within the friction cone — friction can always generate enough force to resist motion, so the device stays put without external input. A car jack is designed with a thread whose lead angle is below the friction angle, so the weight of the car cannot unscrew the jack; the geometry locks it in place."
+  answer: "A power screw self-locks when its lead angle is less than the friction angle φ = arctan(μ); a wedge with the same μ on both faces self-locks when its wedge angle is at most 2φ. When this condition holds, any load trying to back-drive the device creates a reaction force that falls within the friction cone — friction can always generate enough force to resist motion, so the device stays put without external input. A car jack is designed with a thread whose lead angle is below the friction angle, so the weight of the car cannot unscrew the jack; the geometry locks it in place."
   explanation: "The friction angle is the maximum angle at which the reaction force can be directed away from the normal while friction still holds. When the device geometry forces the reaction force to stay within this cone, no sliding is possible regardless of load magnitude — this is self-locking. Engineers exploit this in jacks, clamps, and turnbuckles while deliberately choosing lead angles above the friction angle when back-drivability is needed (adjustable instruments, certain actuators)."
 ```
 
@@ -67,7 +75,7 @@ Friction plays a critical role in screws, wedges, belt drives, and brakes. Analy
 
 From your study of static friction equilibrium, you know that the friction force available at a surface is F ≤ μN, where N is the normal force. In simple block-on-surface problems that relationship stands alone. In mechanical devices, the key insight is that geometry multiplies and redirects friction, making it either a useful force amplifier or an efficient energy lock. Understanding each device type is a matter of identifying what angle the surfaces make and how that angle concentrates or leverages the friction forces.
 
-A **wedge** converts a small applied horizontal force into a large vertical lifting force by using a shallow taper — but it requires overcoming friction on two contact surfaces simultaneously. The ratio of load to applied force depends on the wedge angle and the friction angle (φ = arctan μ). **Self-locking** occurs when the wedge angle is less than the friction angle: the wedge will not slide out even when the applied force is removed, because friction on the back surface pins it in place. The same logic governs **power screws**: a screw thread is geometrically equivalent to a wedge wrapped around a cylinder. When the lead angle (the helix angle of the thread) is smaller than the friction angle, the screw is self-locking — the load cannot unscrew it, which is why you do not need to hold a jack handle to keep a car lifted.
+A **wedge** converts a small applied horizontal force into a large vertical lifting force by using a shallow taper — but it requires overcoming friction on two contact surfaces simultaneously. The ratio of load to applied force depends on the wedge angle and the friction angle (φ = arctan μ). **Self-locking** occurs when the wedge angle is no more than the sum of the friction angles on its two faces (2φ when both faces have the same μ): the wedge will not slide out even when the applied force is removed, because friction on both faces holds it in place. The same logic governs **power screws**: a screw thread is geometrically equivalent to a wedge wrapped around a cylinder. When the lead angle (the helix angle of the thread) is smaller than the friction angle, the screw is self-locking — the load cannot unscrew it, which is why you do not need to hold a jack handle to keep a car lifted.
 
 **Belt drives and band brakes** apply the exponential capstan relationship (T_tight / T_slack = e^(μβ)) to transmit torque or resist motion. The tight side tensions the belt or brake band, and friction at the contact surface amplifies that tension exponentially with wrap angle. A band brake can clamp a rotating drum with an enormous resisting torque using modest input force, simply by increasing the wrap angle. In brakes, the goal is dissipating kinetic energy; in belt drives, the goal is transmitting power without slip.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Collisions are classified by the coefficient of restitution e, which relates relative velocities before and after impact: e = (v₂' - v₁') / (v₁ - v₂). Elastic collisions (e = 1) conserve kinetic energy; inelastic collisions (0 ≤ e < 1) dissipate energy through deformation and heat. Momentum is always conserved, enabling calculation of post-impact velocities and energy loss.
 
+## How It's Best Learned
+Measure e with a drop test: release a ball from 1.0 m onto a hard floor and record the bounce height. A bounce of 0.64 m gives e = √(0.64/1.0) = 0.8. Then check the two-body loss formula ΔKE = ½μ(1 − e²)(v₁ − v₂)², with μ = m₁m₂/(m₁ + m₂), against a direct before-and-after kinetic energy calculation for the same collision.
+
+## Common Misconceptions
+- In a perfectly inelastic collision all the kinetic energy is lost. (The bodies move on together at the center-of-mass velocity, and that kinetic energy remains. All of it is lost only when the total momentum is zero.)
+- The fraction of kinetic energy lost depends only on e. (It also depends on the masses. When a moving body sticks to one at rest, the fraction lost is m₂/(m₁ + m₂), so a light ball sticking to a heavy block loses nearly all its energy.)
+- The fraction of kinetic energy lost always equals 1 − e². (That holds for the energy of relative motion, as seen in the center-of-mass frame, or for a ball striking a fixed massive surface. The kinetic energy carried by the motion of the center of mass cannot be lost in the collision.)
+
 ## Questions
 
 ```yaml

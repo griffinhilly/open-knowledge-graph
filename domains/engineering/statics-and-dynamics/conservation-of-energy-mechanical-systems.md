@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 When only conservative forces act on a mechanical system, total mechanical energy E = T + V (kinetic plus potential) remains constant. This scalar conservation law is often more useful than Newton's laws for solving complex problems, particularly when motion is constrained and constraint forces are unknown or irrelevant to the energy analysis.
 
+## How It's Best Learned
+Solve one pendulum problem with both tools. Release a bob from rest with the string horizontal: energy gives v² = 2gL at the bottom without ever naming the string force. Then the normal-direction equation F_T − mg = mv²/L gives a string tension F_T = 3mg. Energy finds the speed, and Newton's law, used afterward, finds the constraint force.
+
+## Common Misconceptions
+- Energy conservation tells you how long the motion takes. (It gives speed as a function of position, not time. Finding the time needs integration of dt = ds/v or a solution of the equation of motion.)
+- The answer depends on where you put the zero of potential energy. (Only differences in V enter T₁ + V₁ = T₂ + V₂. Moving the datum shifts V₁ and V₂ by the same constant, which cancels.)
+- Mechanical energy is never conserved when friction acts. (Static friction on an ideal rigid ball or wheel rolling without slipping acts at a contact point with zero velocity, so it does no work. T + V stays constant as long as T includes the rotational kinetic energy.)
+
 ## Questions
 
 ```yaml
