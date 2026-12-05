@@ -19,7 +19,15 @@ status: validated
 # Schizoaffective Disorder
 
 ## Core Idea
-Schizoaffective Disorder involves prominent psychotic symptoms occurring during mood episodes, plus psychotic symptoms persisting 2+ weeks without mood symptoms. It represents complex intersection of psychotic and affective pathology requiring integrated treatment.
+Schizoaffective Disorder involves prominent psychotic symptoms occurring during mood episodes, plus psychotic symptoms persisting 2+ weeks without a major mood episode. It represents complex intersection of psychotic and affective pathology requiring integrated treatment.
+
+## How It's Best Learned
+Draw each case as a timeline with two bars, one for mood episodes and one for delusions or hallucinations. Then ask the deciding question: is there a stretch of at least two weeks with psychosis and no major mood episode? Practice on three timelines that can look alike in a single visit: major depression with psychotic features, bipolar I with psychotic mania, and schizoaffective disorder.
+
+## Common Misconceptions
+- Anyone with both psychosis and major mood symptoms has schizoaffective disorder. (Mood disorders with psychotic features also combine the two. Schizoaffective disorder requires delusions or hallucinations for at least two weeks without a major mood episode at some point in the illness.)
+- Schizoaffective disorder means having schizophrenia and bipolar disorder at the same time. (It is one diagnosis with its own criteria. A schizophrenia diagnosis requires that schizoaffective disorder be ruled out first.)
+- A schizoaffective diagnosis, once made, rarely changes. (Follow-up studies find it is less stable over time than a schizophrenia diagnosis. Some patients are later rediagnosed with schizophrenia or a bipolar disorder as the course becomes clearer.)
 
 ## Questions
 
@@ -64,7 +72,7 @@ Schizoaffective Disorder involves prominent psychotic symptoms occurring during 
 
 Having studied schizophrenia-spectrum disorders, you know that schizophrenia's hallmark is psychosis — hallucinations, delusions, disorganized thought, and negative symptoms — that persists largely independently of mood state. You also know that major depressive disorder and bipolar disorder can involve psychotic features during severe mood episodes. **Schizoaffective Disorder** occupies the contested space between these categories, and its diagnostic definition is best understood as an answer to a specific clinical question: when a person has both prolonged psychosis *and* major mood episodes, which diagnosis applies?
 
-The DSM-5 answer requires meeting two conditions simultaneously. First, the full symptom criteria for a major mood episode (depressive or manic) must be present for a *substantial portion* of the total illness duration — ruling out someone who has incidental, brief mood symptoms alongside a primarily psychotic illness. Second — and this is the key diagnostic pivot — psychotic symptoms must persist for **at least two weeks** in the *absence* of a major mood episode at some point during the illness. This second criterion is what separates schizoaffective disorder from a mood disorder with psychotic features: in psychotic depression or psychotic mania, the psychosis is temporally tied to the mood episode; it doesn't persist once the mood resolves. In schizoaffective disorder, the psychosis has a life of its own beyond the mood.
+The DSM-5 answer starts from an uninterrupted period of illness in which a major mood episode coincides with schizophrenia's core psychotic symptoms, and then requires two further conditions. First, the full symptom criteria for a major mood episode (depressive or manic) must be present for the *majority* of the total illness duration — ruling out someone who has incidental, brief mood symptoms alongside a primarily psychotic illness. Second — and this is the key diagnostic pivot — psychotic symptoms must persist for **at least two weeks** in the *absence* of a major mood episode at some point during the illness. This second criterion is what separates schizoaffective disorder from a mood disorder with psychotic features: in psychotic depression or psychotic mania, the psychosis is temporally tied to the mood episode; it doesn't persist once the mood resolves. In schizoaffective disorder, the psychosis has a life of its own beyond the mood.
 
 There are two subtypes based on the mood component. The **bipolar type** includes at least one manic episode (with or without depressive episodes) alongside the schizophrenic symptoms. The **depressive type** includes only major depressive episodes, with no history of mania. This distinction matters prognostically: the bipolar type generally has a better long-term outcome than the depressive type, and both have somewhat better outcomes than schizophrenia itself — perhaps because the mood component responds to mood-stabilizing treatment. Longitudinal studies suggest that schizoaffective disorder is genuinely heterogeneous: some patients follow a course more resembling schizophrenia, others more resembling bipolar disorder with prominent psychosis.
 

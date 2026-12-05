@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Psychodynamic therapy focuses on unconscious conflicts, defense mechanisms, and past relationship patterns shaping current difficulties. It emphasizes the therapeutic relationship, emotional exploration, and insight into reenacted historical patterns.
 
+## How It's Best Learned
+Read a short session transcript and mark three things: a defense such as intellectualizing or changing the subject, a moment of transference toward the therapist, and the therapist's own reaction. Then draft two replies to the transference moment, one that corrects the client's view and one that explores where it comes from, and note what each would teach the client about relationships.
+
+## Common Misconceptions
+- Psychodynamic therapy means lying on a couch several times a week for years. (That describes classical psychoanalysis. Most contemporary psychodynamic therapy is face to face, usually once or twice a week, and there are time-limited forms such as short-term dynamic therapy.)
+- Psychodynamic therapy has no research support. (Randomized trials and meta-analyses support its efficacy for depression, anxiety and personality pathology, although its evidence base is smaller than that of CBT.)
+- Once a client understands where a pattern came from, the pattern should change. (Psychodynamic theory holds that intellectual understanding is often not enough. Change also depends on emotional insight and on new relational experience within the therapy.)
+
 ## Questions
 
 ```yaml

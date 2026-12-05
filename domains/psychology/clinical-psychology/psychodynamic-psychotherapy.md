@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Psychodynamic Psychotherapy examines how unconscious processes, early relationships, and current relationship patterns maintain distress. Transference—unconscious feelings toward the therapist derived from past relationships—is central to the work. The therapeutic alliance and therapist's ability to work with transference facilitate insight and lasting change.
 
+## How It's Best Learned
+Start from an attachment working model, such as "people I depend on will leave me", and predict three ways it could show up toward a therapist: anger at a scheduled break, testing the therapist, or anxious compliance. Then compare two therapist responses to one of them, reassuring the feeling away versus naming and exploring it, and note which one lets the pattern be examined.
+
+## Common Misconceptions
+- Transference means the client falls in love with the therapist. (Transference covers any feeling carried over from earlier relationships, including anger, fear, dependency and idealization. Romantic transference is one form among many.)
+- Transference happens only in therapy. (Psychodynamic theory sees it in many relationships. Therapy makes it easier to see because the therapist's responses are consistent and contained.)
+- A therapist's strong feelings about a client are unprofessional and should be ignored. (Contemporary practice treats countertransference as possible information about how the client affects others. The therapist reflects on these feelings rather than acting on them.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +77,4 @@ From your work on attachment theory, you understand that early caregiving relati
 
 The complementary concept is **countertransference** — the therapist's own emotional reactions to the patient, which were once viewed as interference but are now understood as potentially valuable data. A therapist who notices feeling inexplicably protective, dismissed, or bored in sessions has received information about how the patient tends to elicit responses in others. Skillful use of countertransference involves recognizing these reactions, holding them without acting on them, and using them to understand the patient's relational world.
 
-**Insight** — understanding *why* one feels and behaves as one does — is a central but not sufficient change mechanism. Modern psychodynamic thinking, influenced by empirical research, recognizes that the **therapeutic alliance** itself is a primary vehicle for change. For a patient whose early attachments were unpredictable or harmful, the sustained experience of a consistent, attuned, non-retaliatory relationship may provide what attachment theory calls a **corrective emotional experience** — a real relational encounter that disconfirms the patient's negative expectations about what relationships offer. The change is not just cognitive (understanding the pattern) but experiential (living through a different kind of relationship). This is why psychodynamic therapy tends to be longer-term than symptom-focused approaches: building trust, allowing transference to develop, and working it through takes time.
+**Insight** — understanding *why* one feels and behaves as one does — is a central but not sufficient change mechanism. Modern psychodynamic thinking, influenced by empirical research, recognizes that the **therapeutic alliance** itself is a primary vehicle for change. For a patient whose early attachments were unpredictable or harmful, the sustained experience of a consistent, attuned, non-retaliatory relationship may provide what psychoanalyst Franz Alexander called a **corrective emotional experience** — a real relational encounter that disconfirms the patient's negative expectations about what relationships offer. The change is not just cognitive (understanding the pattern) but experiential (living through a different kind of relationship). This is why psychodynamic therapy tends to be longer-term than symptom-focused approaches: building trust, allowing transference to develop, and working it through takes time.

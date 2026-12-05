@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Specific phobias are intense, irrational fears of objects or situations maintained through avoidance and negative reinforcement. Fear conditioning explains how neutral stimuli become associated with threat. Exposure interventions work by creating new, non-threatening associations while preventing escape.
 
+## How It's Best Learned
+Diagram one phobia as two linked processes. Classical conditioning: a dog is paired with a bite, so the dog alone triggers fear. Operant conditioning: avoiding dogs brings relief, which reinforces avoidance. Then add the extinction line that exposure creates (dog without bite, new safety memory), drawn beside the original fear line, to show that the old association remains and can return.
+
+## Common Misconceptions
+- Every phobia starts with a frightening encounter with the feared thing. (Phobias can also start from watching someone else's fear or from being told something is dangerous, and many people cannot recall how theirs began.)
+- After successful exposure therapy, the fear memory is gone. (Exposure builds a new safety memory that competes with the old one. Because the original remains, fear can return after time passes, in a new context, or after a new frightening event.)
+- Understanding that a fear is irrational should make it go away. (Conditioned fear responds to experience more than to reasoning. Many people with phobias know the danger is small and still feel intense fear.)
+
 ## Questions
 
 ```yaml
@@ -69,5 +77,5 @@ You already know the DSM-5 framework for diagnosis and, from your prerequisite o
 
 The phobia is then *maintained* by avoidance, and this is where operant conditioning takes over. Avoidance reduces anxiety immediately, providing powerful **negative reinforcement** — the behavior (avoiding dogs) is strengthened because it removes an aversive state. But avoidance is also a trap: by never encountering the feared stimulus without harm, the person never has the disconfirmatory experience that could extinguish the conditioned fear. The fear remains perfectly preserved because it is never tested. Each avoidance episode confirms and deepens the phobic pattern.
 
-**Exposure therapy** breaks this cycle not by erasing the original fear memory — LTP-based memories are remarkably stable — but by creating a *competing* memory: a new CS→safety association that inhibits the old CS→fear response. This is the process of **extinction learning**. The key requirement is *response prevention*: the person must remain in contact with the feared stimulus long enough for arousal to naturally decrease (habituation), and must not escape or avoid, which would short-circuit the new learning. Graduated exposure hierarchies move from mildly fear-evoking situations to more intense ones, allowing the person to accumulate safety experiences at each level. The prefrontal cortex — specifically vmPFC — plays a critical role in extinction by inhibiting amygdala responding; this connects forward to what you will learn about prefrontal-amygdala regulation. Exposure is among the most efficacious treatments in all of psychotherapy precisely because it directly targets the maintaining mechanism.
+**Exposure therapy** breaks this cycle not by erasing the original fear memory — LTP-based memories are remarkably stable — but by creating a *competing* memory: a new CS→safety association that inhibits the old CS→fear response. This is the process of **extinction learning**. The key requirement is *response prevention*: the person must remain in contact with the feared stimulus long enough for the new safety learning to form, and must not escape or avoid, which would short-circuit that learning. Older accounts held that arousal had to fall within the session (habituation), but within-session fear reduction does not reliably predict outcome. Graduated exposure hierarchies move from mildly fear-evoking situations to more intense ones, allowing the person to accumulate safety experiences at each level. The prefrontal cortex — specifically vmPFC — plays a critical role in extinction by inhibiting amygdala responding; this connects forward to what you will learn about prefrontal-amygdala regulation. Exposure is among the most efficacious treatments in all of psychotherapy precisely because it directly targets the maintaining mechanism.
 

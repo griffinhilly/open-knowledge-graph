@@ -19,6 +19,14 @@ status: validated
 ## Core Idea
 Evidence-based trauma therapies (Cognitive Processing Therapy, Prolonged Exposure, EMDR) target trauma memories and maladaptive cognitions. They facilitate fear extinction and memory processing essential for PTSD recovery.
 
+## How It's Best Learned
+Put PE, CPT and EMDR in one table with rows for how the trauma memory is engaged, what else each targets (avoided situations, stuck points, negative beliefs) and the proposed mechanism. Then take a short vignette, write three stuck points such as "I should have stopped it", and turn each into a Socratic question, for example "What did you know at that moment?"
+
+## Common Misconceptions
+- Talking about the trauma in therapy will retraumatize the client and make PTSD worse. (Some clients feel a short rise in distress early in treatment. Research on exposure therapy suggests this rise is usually temporary and does not predict a worse final outcome.)
+- The eye movements are what make EMDR work. (Whether the eye movements add anything beyond engaging the trauma memory is still debated, and some studies find little added benefit.)
+- Every trauma therapy requires telling the full story of the trauma in detail. (CPT can be delivered without a written trauma account. It focuses on the meaning the person draws from the event.)
+
 ## Questions
 
 ```yaml
@@ -37,15 +45,15 @@ Evidence-based trauma therapies (Cognitive Processing Therapy, Prolonged Exposur
   options:
     - "Steadily increasing distress across sessions, indicating the trauma is being reinforced"
     - "Immediate low distress from session one, indicating the client has already processed the trauma"
-    - "Distress peaks and then decreases within sessions, and peak levels decrease across sessions — the signature of inhibitory learning"
+    - "Distress peaks and then decreases within sessions, and peak levels decrease across sessions — the pattern emotional processing theory, on which PE was built, reads as successful processing"
     - "Flat distress throughout, indicating the narration is emotionally neutral and thus safe"
   answer: 2
-  explanation: "The SUDS pattern is theoretically critical. Within a session, distress peaks as the memory is activated, then subsides (within-session habituation). Across sessions, peak distress levels decrease (between-session habituation). This approach-activate-reduce arc is the behavioral signature of inhibitory learning: the nervous system acquires new learning that the memory cue is not dangerous, overlaying the original fear association. Steadily increasing distress would indicate sensitization — a clinical warning sign, not therapeutic progress."
+  explanation: "The SUDS pattern is theoretically critical. Within a session, distress peaks as the memory is activated, then subsides (within-session habituation). Across sessions, peak distress levels decrease (between-session habituation). Emotional processing theory, on which PE was built, reads this approach-activate-reduce arc as a sign that the fear memory is being processed. The newer inhibitory-learning account adds a caution: a within-session drop does not reliably predict outcome, and what matters is new learning that the memory cue is not dangerous, overlaying the original fear association. Steadily increasing distress would indicate sensitization — a clinical warning sign, not therapeutic progress."
 
 - question: "EMDR, Prolonged Exposure, and Cognitive Processing Therapy use very different techniques, but all three require the trauma memory to be activated rather than avoided during treatment."
   type: true-false
   answer: true
-  explanation: "This shared requirement is the unifying principle across evidence-based trauma therapies. PE uses imaginal reliving in present tense; CPT uses written trauma accounts and structured processing of cognitions attached to the memory; EMDR requires holding the traumatic image in mind during bilateral stimulation. Techniques differ, but all three work against avoidance — the maintaining mechanism of PTSD — by requiring direct engagement with the trauma memory in a safe therapeutic context."
+  explanation: "This shared requirement is the unifying principle across evidence-based trauma therapies. PE uses imaginal reliving in present tense; CPT may use a written trauma account and always uses structured processing of cognitions attached to the memory; EMDR requires holding the traumatic image in mind during bilateral stimulation. Techniques differ, but all three work against avoidance — the maintaining mechanism of PTSD — by requiring direct engagement with the trauma memory in a safe therapeutic context."
 
 - question: "A client with PTSD who successfully minimizes daily distress through avoidance coping is on the right path to long-term recovery."
   type: true-false

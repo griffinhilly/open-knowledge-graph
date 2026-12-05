@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 The therapeutic alliance—the collaborative agreement on goals, tasks, and mutual respect—is one of the strongest predictors of treatment outcome across all modalities. Alliance includes emotional connection, agreement on treatment focus, and shared commitment. Therapists actively build alliance through empathy, authenticity, and responsiveness. Alliance ruptures, when addressed, deepen the relationship.
 
+## How It's Best Learned
+After a mock session, have the client rate goal agreement, task agreement and bond separately on a 1 to 5 scale, and have the therapist rate the same three. Where the ratings differ, plan one change for the next session, such as re-explaining how thought records connect to the client's goal. Repeating this each session shows the alliance as something tracked and adjusted throughout treatment.
+
+## Common Misconceptions
+- Building the alliance is a warm-up stage before the real treatment begins. (Alliance work continues through the whole course of therapy, and the alliance measured in early sessions already predicts outcome.)
+- The alliance matters only in relationship-focused therapies such as psychodynamic therapy. (Alliance quality predicts outcome in CBT and other structured treatments too, and it has been linked to outcome in some medication trials.)
+- A client who does all the homework must have a strong alliance. (Task compliance can coexist with a weak bond. A client may complete every exercise while holding back the material that matters most.)
+
 ## Questions
 
 ```yaml

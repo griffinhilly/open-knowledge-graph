@@ -21,7 +21,15 @@ status: validated
 # Personality Disorder Classification and Clusters
 
 ## Core Idea
-Personality Disorders are grouped into Cluster A (odd/eccentric), Cluster B (dramatic/impulsive), and Cluster C (anxious/fearful), reflecting stable patterns that deviate from cultural norms. Personality pathology is rooted in temperamental vulnerabilities and developmental trauma. Dimensional traits underlie categorical diagnostic criteria.
+Personality Disorders are grouped into Cluster A (odd/eccentric), Cluster B (dramatic/impulsive), and Cluster C (anxious/fearful), reflecting stable patterns that deviate from cultural norms. Personality pathology is linked to temperamental vulnerabilities and adverse developmental experiences such as trauma. Dimensional traits underlie categorical diagnostic criteria.
+
+## How It's Best Learned
+Sort the ten disorders into a three-column grid under each cluster's theme: odd-eccentric, dramatic-impulsive, anxious-fearful. Then compare look-alike pairs from different clusters, such as schizoid versus avoidant (both withdrawn) and borderline versus dependent (both fear being left alone), and name the motive that separates each pair. Finally, describe one case in trait terms such as detachment or negative affectivity to see the dimensional view.
+
+## Common Misconceptions
+- Each person with a personality disorder fits exactly one disorder in one cluster. (Many people meet criteria for more than one personality disorder, often from different clusters. This overlap is one reason researchers favor dimensional trait models.)
+- The three clusters are groups of disorders that share a cause. (The clusters group disorders by surface resemblance. DSM-5 itself notes that the cluster system has serious limits and has not been consistently validated.)
+- Schizoid and avoidant personality disorder are the same, since both people spend most of their time alone. (In schizoid personality disorder the person has little desire for close relationships. In avoidant personality disorder the person wants connection but holds back for fear of rejection.)
 
 ## Questions
 
@@ -34,7 +42,7 @@ Personality Disorders are grouped into Cluster A (odd/eccentric), Cluster B (dra
     - "Cluster B — borderline personality disorder, because of emotional dysregulation and unstable relationships"
     - "Cluster C — dependent personality disorder, because of the fear of being alone"
   answer: 2
-  explanation: "Borderline PD (Cluster B) is defined by exactly this constellation: fear of abandonment, idealization-devaluation cycling (splitting), identity disturbance, impulsivity, and self-harm. Cluster C involves anxiety and fear too, but avoidant PD's fear centers on social rejection and the patient avoids connection, whereas BPD patients desperately seek it. Option A is the second most tempting: identity disturbance appears in BPD, not schizotypal, which involves cognitive-perceptual oddities rather than relational instability."
+  explanation: "Borderline PD (Cluster B) is defined by exactly this constellation: fear of abandonment, idealization-devaluation cycling (splitting), identity disturbance, impulsivity, and self-harm. Cluster C involves anxiety and fear too, but avoidant PD's fear centers on social rejection and the patient avoids connection, whereas BPD patients desperately seek it. Option B is the second most tempting: identity disturbance appears in BPD, not schizotypal, which involves cognitive-perceptual oddities rather than relational instability."
 
 - question: "What most clearly distinguishes Cluster C (avoidant personality disorder) from Cluster A (schizoid personality disorder) in terms of social withdrawal?"
   type: multiple-choice
@@ -49,7 +57,7 @@ Personality Disorders are grouped into Cluster A (odd/eccentric), Cluster B (dra
 - question: "According to DSM-5, personality disorders can be diagnosed when maladaptive traits emerge specifically in response to significant stressors, even if they are absent during normal functioning."
   type: true-false
   answer: false
-  explanation: "The defining feature of a personality disorder is *pervasiveness* — the pattern is stable across contexts, relationships, and time, not situational. If someone behaves maladaptively only under stress but functions typically otherwise, this is inconsistent with a personality disorder diagnosis. The DSM-5 requires that the pattern be inflexible and pervasive across a broad range of personal and social situations. Situational reactivity is better explained by adjustment disorders, trauma responses, or Axis I conditions."
+  explanation: "The defining feature of a personality disorder is *pervasiveness* — the pattern is stable across contexts, relationships, and time, not situational. If someone behaves maladaptively only under stress but functions typically otherwise, this is inconsistent with a personality disorder diagnosis. The DSM-5 requires that the pattern be inflexible and pervasive across a broad range of personal and social situations. Situational reactivity is better explained by adjustment disorders, trauma responses, or episodic mental disorders."
 
 - question: "Among the Cluster A disorders, schizotypal personality disorder has the strongest genetic and neurobiological overlap with schizophrenia."
   type: true-false

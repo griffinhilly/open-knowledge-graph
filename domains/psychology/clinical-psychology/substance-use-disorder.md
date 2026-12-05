@@ -22,7 +22,15 @@ status: validated
 # Substance Use Disorder: Diagnosis and Types
 
 ## Core Idea
-Substance Use Disorder involves problematic use meeting at least 2 of 11 DSM-5 criteria including impaired control, continued use despite consequences, and tolerance/withdrawal. SUD is a complex medical/psychiatric disorder with biological, psychological, and social underpinnings. Severity ranges from mild to severe based on criterion count and functional impact.
+Substance Use Disorder involves problematic use meeting at least 2 of 11 DSM-5 criteria including impaired control, continued use despite consequences, and tolerance/withdrawal. SUD is a complex medical/psychiatric disorder with biological, psychological, and social underpinnings. Severity ranges from mild to severe based on criterion count.
+
+## How It's Best Learned
+Score three short vignettes against the 11 DSM-5 criteria, grouped as impaired control, social impairment, risky use and pharmacological: a patient taking prescribed opioids for chronic pain, a student who binge drinks on weekends, and a person using methamphetamine daily. Count the criteria met in a 12-month window, assign mild (2–3), moderate (4–5) or severe (6+), and note which groups drive each result.
+
+## Common Misconceptions
+- Physical dependence on a drug means addiction. (Tolerance and withdrawal can develop with medication taken as prescribed. DSM-5 does not count those two criteria when the drug is used as prescribed under medical supervision.)
+- A person who holds a job and meets family duties cannot have a substance use disorder. (The criteria also cover craving, using more than intended, failed attempts to cut down and risky use. Meeting two of these with significant distress can qualify even when work and family roles stay intact.)
+- DSM-5 separates substance abuse from substance dependence. (Those are DSM-IV categories. DSM-5 merged them into one disorder rated mild, moderate or severe, dropped the legal-problems criterion and added craving.)
 
 ## Questions
 
@@ -31,11 +39,11 @@ Substance Use Disorder involves problematic use meeting at least 2 of 11 DSM-5 c
   type: multiple-choice
   options:
     - "Yes — tolerance and withdrawal are the two pharmacological criteria for SUD"
-    - "No — tolerance and withdrawal are only 2 of 11 DSM-5 criteria; SUD requires impaired control, social problems, or risky use that this patient does not exhibit"
+    - "No — DSM-5 does not count tolerance and withdrawal when a medication is taken as prescribed under medical supervision, and this patient shows no impaired control, social problems, or risky use"
     - "Yes — any physical dependence on a controlled substance meets the DSM-5 definition of SUD"
     - "No — SUD cannot be diagnosed in patients receiving legally prescribed medications"
   answer: 1
-  explanation: "Physical dependence (tolerance and withdrawal) can result from appropriate medical treatment without any of the impaired control, social impairment, or risky use criteria. SUD requires meeting 2+ of 11 criteria with clinically significant impairment — and the pharmacological criteria are just 2 of those 11. The core of SUD is loss of control and continued use despite harm, which this patient does not exhibit. Conversely, a patient could have SUD without any tolerance or withdrawal (e.g., binge drinking that meets control and harm criteria but not yet pharmacological ones)."
+  explanation: "Physical dependence (tolerance and withdrawal) can result from appropriate medical treatment without any of the impaired control, social impairment, or risky use criteria. SUD requires meeting 2+ of 11 criteria with clinically significant impairment or distress, and DSM-5 does not count tolerance or withdrawal for a medication taken solely under appropriate medical supervision. This patient therefore meets none of the 11 criteria. The core of SUD is loss of control and continued use despite harm, which this patient does not exhibit. Conversely, a patient could have SUD without any tolerance or withdrawal (e.g., binge drinking that meets control and harm criteria but not yet pharmacological ones)."
 
 - question: "A person with severe alcohol use disorder has lost their job and family due to drinking, has repeatedly tried and failed to quit, and desperately wants to stop. Neurobiologically, why is stopping so difficult despite strong motivation?"
   type: multiple-choice
@@ -55,7 +63,7 @@ Substance Use Disorder involves problematic use meeting at least 2 of 11 DSM-5 c
 - question: "The presence of tolerance and withdrawal symptoms is sufficient to diagnose Substance Use Disorder."
   type: true-false
   answer: false
-  explanation: "Tolerance and withdrawal are the pharmacological criteria — 2 of the 11 DSM-5 criteria. Physical dependence can develop in patients receiving appropriate medical treatment (e.g., opioids for chronic pain, benzodiazepines for seizures) without impaired control, social impairment, or risky use. Meeting only these 2 criteria does not constitute SUD. Conversely, behavioral addictions (gambling, gaming) can produce clear SUD patterns — impaired control, social harm, continued use despite consequences — with minimal or no physical dependence."
+  explanation: "Tolerance and withdrawal are the pharmacological criteria — 2 of the 11 DSM-5 criteria. Physical dependence can develop in patients receiving appropriate medical treatment (e.g., opioids for chronic pain, benzodiazepines for seizures) without impaired control, social impairment, or risky use, and DSM-5 does not count tolerance or withdrawal at all when a medication is taken solely under appropriate medical supervision. Even outside medical use, the diagnosis also requires a problematic pattern of use causing clinically significant impairment or distress, so the two symptoms are not sufficient on their own. Conversely, gambling disorder, a non-substance addictive disorder in DSM-5, shows the same pattern of impaired control, social harm, and continued gambling despite consequences with no drug involved."
 
 - question: "Why does the DSM-5 framework treat tolerance and withdrawal as only two of eleven criteria for SUD, rather than treating physical dependence as the defining feature of addiction?"
   type: short-answer
@@ -71,6 +79,6 @@ The DSM-5 organizes its **11 diagnostic criteria** into four clusters. **Impaire
 
 The severity specifier reflects a **dimensional approach** that distinguishes this framework from categorical disease models. Meeting 2–3 criteria is **mild** SUD; 4–5 criteria is **moderate**; 6 or more is **severe**. This dimensionality reflects clinical reality: the person who occasionally drinks more than intended and has some craving is meaningfully different from the person whose drinking has cost them their job, family, and health. Severity predicts treatment intensity needed and prognosis.
 
-A critical conceptual distinction is between **physical dependence** and **SUD**. Physical dependence — tolerance and withdrawal — can develop without problematic use patterns. A patient receiving opioids for chronic pain management may develop tolerance and experience withdrawal if stopped abruptly, without meeting any of the impaired control, social impairment, or risky use criteria. Conversely, some substances and behavioral addictions (gambling, gaming) produce clear SUD patterns with minimal physical dependence. Tolerance and withdrawal are criteria in the DSM-5 framework, but they are two of eleven — not the defining features. The core of SUD is the loss of control and continued use despite harm.
+A critical conceptual distinction is between **physical dependence** and **SUD**. Physical dependence — tolerance and withdrawal — can develop without problematic use patterns. A patient receiving opioids for chronic pain management may develop tolerance and experience withdrawal if stopped abruptly, without meeting any of the impaired control, social impairment, or risky use criteria. DSM-5 does not count tolerance or withdrawal for a medication taken solely under appropriate medical supervision, so such a patient meets no criteria at all. Conversely, some substances produce clear SUD patterns with minimal physical dependence, and gambling disorder, a non-substance addictive disorder in DSM-5, shows the same loss-of-control pattern with no drug involved. Tolerance and withdrawal are criteria in the DSM-5 framework, but they are two of eleven — not the defining features. The core of SUD is the loss of control and continued use despite harm.
 
 The trajectory of SUD explains why it is self-perpetuating despite devastating consequences. With chronic substance use, the dopamine system undergoes homeostatic downregulation: baseline dopamine release decreases, D2 receptor density in the striatum decreases, and the prefrontal cortex — which normally provides inhibitory control over impulsive behavior — shows reduced metabolic activity. The person is no longer using to feel euphoric; their system can no longer generate that response. They are using to feel **normal**, to relieve the anhedonia and dysphoria of a chronically under-stimulated reward system. This is why willpower-based approaches alone are insufficient and why treatment typically requires both pharmacological intervention (to stabilize the dysregulated system) and psychosocial intervention (to rebuild adaptive reward-seeking patterns).

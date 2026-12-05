@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Psychometric instruments provide standardized, quantifiable measures of symptoms and functioning, each with documented reliability and validity evidence. Clinicians must understand instrument properties (sensitivity/specificity, cut scores, limitations) and apply results in context with other data. Proper instrument selection and interpretation are critical; misuse can lead to diagnostic errors and inappropriate treatment.
 
+## How It's Best Learned
+Build a 2x2 table from made-up counts: 100 patients, 20 with depression, and a screen that flags 16 of the 20 and 8 of the other 80. Compute sensitivity (16/20 = 0.80), specificity (72/80 = 0.90) and positive predictive value (16/24 ≈ 0.67). Then lower the cut so it flags 19 cases and 20 non-cases, recompute, and decide which cut suits a cancer ward.
+
+## Common Misconceptions
+- A test with high sensitivity and specificity gives trustworthy positive results in any setting. (Positive predictive value depends on how common the condition is in the group tested. Where the condition is rare, even an accurate screen can produce more false positives than true positives.)
+- A score above the screening cut-off means the person has the disorder. (Screens such as the PHQ-9 flag people for fuller assessment. A diagnosis also needs a clinical interview and other information.)
+- A test score is an exact measure of the person's true level. (Every score contains measurement error. The standard error of measurement turns a score into a range, which matters most near a decision cut-off.)
+
 ## Questions
 
 ```yaml

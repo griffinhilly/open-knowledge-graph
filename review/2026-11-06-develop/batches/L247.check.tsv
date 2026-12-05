@@ -1,0 +1,78 @@
+domains/psychology/clinical-psychology/personality-disorder-clusters.md	how	4	0	ok
+domains/psychology/clinical-psychology/personality-disorder-clusters.md	mis	6	0	ok
+domains/psychology/clinical-psychology/personality-disorder-overview.md	how	3	0	ok
+domains/psychology/clinical-psychology/personality-disorder-overview.md	mis	6	0	ok
+domains/psychology/clinical-psychology/posttraumatic-stress-disorder.md	how	4	0	ok
+domains/psychology/clinical-psychology/posttraumatic-stress-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/psychodynamic-psychotherapy-clinical.md	how	3	0	ok
+domains/psychology/clinical-psychology/psychodynamic-psychotherapy-clinical.md	mis	6	0	ok
+domains/psychology/clinical-psychology/psychodynamic-psychotherapy.md	how	3	0	ok
+domains/psychology/clinical-psychology/psychodynamic-psychotherapy.md	mis	6	0	ok
+domains/psychology/clinical-psychology/psychometric-testing-assessment.md	how	4	0	ok	recomputed 2x2: sens 16/20, spec 72/80, PPV 16/24; lowered cut 19/20, 60/80, 19/39
+domains/psychology/clinical-psychology/psychometric-testing-assessment.md	mis	6	0	ok
+domains/psychology/clinical-psychology/schizoaffective-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/schizoaffective-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	how	3	0	ok
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	mis	8	0	ok	avolition bullet ("reduced ability") is right; the older Explainer said "inability" (fixed as old)
+domains/psychology/clinical-psychology/schizophrenia-spectrum-disorders.md	how	4	0	ok
+domains/psychology/clinical-psychology/schizophrenia-spectrum-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/schizophrenia-spectrum-overview.md	how	3	0	ok
+domains/psychology/clinical-psychology/schizophrenia-spectrum-overview.md	mis	6	0	ok
+domains/psychology/clinical-psychology/social-anxiety-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/social-anxiety-disorder.md	mis	6	0	ok
+domains/psychology/clinical-psychology/specific-phobia-and-conditioning.md	how	4	0	ok
+domains/psychology/clinical-psychology/specific-phobia-and-conditioning.md	mis	6	0	ok
+domains/psychology/clinical-psychology/specific-phobias.md	how	3	0	ok
+domains/psychology/clinical-psychology/specific-phobias.md	mis	6	0	ok
+domains/psychology/clinical-psychology/stimulant-cannabis-use-disorders.md	how	3	0	ok
+domains/psychology/clinical-psychology/stimulant-cannabis-use-disorders.md	mis	6	0	ok
+domains/psychology/clinical-psychology/substance-use-disorder.md	how	3	0	ok
+domains/psychology/clinical-psychology/substance-use-disorder.md	mis	6	0	ok	medical-supervision exclusion stated correctly (DSM-5 notes on the tolerance and withdrawal criteria)
+domains/psychology/clinical-psychology/therapeutic-alliance-relationship.md	how	3	0	ok
+domains/psychology/clinical-psychology/therapeutic-alliance-relationship.md	mis	6	0	ok
+domains/psychology/clinical-psychology/therapeutic-alliance.md	how	3	0	ok
+domains/psychology/clinical-psychology/therapeutic-alliance.md	mis	6	0	ok
+domains/psychology/clinical-psychology/trauma-focused-psychotherapy.md	how	3	0	ok
+domains/psychology/clinical-psychology/trauma-focused-psychotherapy.md	mis	6	0	ok
+domains/psychology/clinical-psychology/trauma-informed-care.md	how	3	0	ok	"five principles" fits the Harris and Fallot framework the file uses; attribution added to the Explainer (old)
+domains/psychology/clinical-psychology/trauma-informed-care.md	mis	6	0	ok
+domains/psychology/clinical-psychology/personality-disorder-clusters.md	old:q:0:explanation	1	1	fixed	"Option A" named the schizotypal choice, which is option B; letter corrected
+domains/psychology/clinical-psychology/personality-disorder-clusters.md	old:core	1	1	fixed	"rooted in temperamental vulnerabilities and developmental trauma" overstated trauma as a universal root; now "linked to ... adverse developmental experiences such as trauma"
+domains/psychology/clinical-psychology/personality-disorder-clusters.md	old:q:2:explanation	1	1	fixed	"Axis I conditions" in a DSM-5 question (DSM-5 dropped the multiaxial system) -> "episodic mental disorders"
+domains/psychology/clinical-psychology/personality-disorder-overview.md	old:explainer	1	1	fixed	"an Axis I condition like major depression" -> "an episodic disorder like major depression"
+domains/psychology/clinical-psychology/posttraumatic-stress-disorder.md	old:explainer	3	3	fixed	"10-20% after most traumas" (large surveys put average conditional risk lower; figures vary by survey) -> "a minority (estimates vary by survey and trauma type)"; cortisol-impairs-hippocampus stated as settled -> "one influential explanation ... possibly through stress hormones"; "enormously protective ... dramatically increases risk" -> lack of support is one of the stronger predictors in meta-analyses
+domains/psychology/clinical-psychology/posttraumatic-stress-disorder.md	old:q:1:option+explanation	1	1	fixed	keyed option said "High cortisol during trauma massively activates the amygdala" (contested; PTSD is not reliably linked to high cortisol) -> "Extreme stress"; explanation now "One influential model holds ... stress hormones"; key unchanged
+domains/psychology/clinical-psychology/posttraumatic-stress-disorder.md	old:q:2:question	1	1	fixed	true-false stem "dramatically reduces" overclaimed a moderate correlational effect -> "is linked to a lower likelihood"; key true unchanged
+domains/psychology/clinical-psychology/psychodynamic-psychotherapy.md	old:explainer	1	1	fixed	"what attachment theory calls a corrective emotional experience": the term is Franz Alexander's (psychoanalysis, 1946) -> "what psychoanalyst Franz Alexander called"
+domains/psychology/clinical-psychology/schizoaffective-disorder.md	old:explainer	2	2	fixed	DSM-IV "substantial portion" -> DSM-5 "majority" of total illness duration; omitted Criterion A (uninterrupted period with a major mood episode concurrent with schizophrenia's Criterion A) added
+domains/psychology/clinical-psychology/schizoaffective-disorder.md	old:core	1	1	fixed	"2+ weeks without mood symptoms" -> "without a major mood episode" (DSM-5 wording; mood symptoms short of an episode may be present)
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	old:explainer	2	2	fixed	avolition "inability" -> "reduced ability" (DSM-5 "decrease"; matches new bullet); mesocortical-D2 account of FGA-worsened negative symptoms hedged as "one proposed reason", motor side effects and sedation added
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	old:q:0:explanation	1	1	fixed	mesocortical D2 blockade stated as the mechanism; added that it is the standard textbook simplification (secondary negative symptoms from parkinsonism and sedation; prefrontal DA receptors mostly D1); key unchanged
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	old:q:4:explanation	1	1	fixed	same simplification flagged; added secondary negative symptoms from extrapyramidal effects and sedation
+domains/psychology/clinical-psychology/schizophrenia-spectrum-disorders.md	old:q:4:answer	2	2	fixed	"each additional month ... measurable losses in cognitive function" cut (meta-analyses link DUP to symptom and functional outcomes; cognition links inconsistent); "produces significantly better long-term trajectories" -> "may improve" (durability of early-intervention gains is contested)
+domains/psychology/clinical-psychology/schizophrenia-spectrum-disorders.md	old:q:4:explanation	1	1	fixed	"likely involves neurotoxic effects" -> proposed explanations include neurotoxicity "(a contested hypothesis)"
+domains/psychology/clinical-psychology/schizophrenia-spectrum-disorders.md	old:explainer	1	1	fixed	"one of the strongest predictors; each month ... losses in cognitive function" -> well-replicated, modifiable predictor of symptom and functional outcomes; cognitive links inconsistent
+domains/psychology/clinical-psychology/schizophrenia-spectrum-overview.md	old:core	1	1	fixed	"untreated psychosis accumulates neurotoxic effects" stated as fact -> linked to worse outcomes, neurotoxicity contested
+domains/psychology/clinical-psychology/schizophrenia-spectrum-overview.md	old:q:2:question+explanation	2	2	fixed	true-false stem keyed true asserted "prevents cumulative neurotoxic damage" -> "may limit harm from prolonged untreated illness"; explanation marks neurotoxicity as contested; key true unchanged
+domains/psychology/clinical-psychology/schizophrenia-spectrum-overview.md	old:explainer	2	2	fixed	"has direct neurotoxic effects" -> "may have ... (a contested hypothesis)"; anhedonia "inability" -> "reduced ability" (DSM-5 "decreased ability")
+domains/psychology/clinical-psychology/social-anxiety-disorder.md	old:explainer	1	1	fixed	"the most prevalent anxiety disorder" contradicted specific-phobias.md (US NCS-R puts specific phobia higher) -> "one of the most prevalent ... (ranking varies by survey)"
+domains/psychology/clinical-psychology/specific-phobias.md	old:explainer	3	3	fixed	"the most prevalently reported anxiety disorder" -> "among the most commonly reported"; "recognized as excessive" stated as a feature -> "often recognized", with note that DSM-5 dropped the DSM-IV recognition requirement; "exposure must be prolonged enough for anxiety to decrease within the session" hedged (within-session drop does not reliably predict outcome; Craske and colleagues)
+domains/psychology/clinical-psychology/specific-phobias.md	old:q:1:option+explanation	1	1	fixed	keyed option B stated DSM-IV insight requirement as a current DSM criterion -> "Many people with phobias recognize the fear as excessive"; explanation notes DSM-5 now has the clinician judge proportion; key index unchanged
+domains/psychology/clinical-psychology/specific-phobias.md	old:q:4:answer	1	1	fixed	model answer required anxiety to fall within the session -> stay long enough for new safety learning; within-session drop does not reliably predict outcome
+domains/psychology/clinical-psychology/specific-phobia-and-conditioning.md	old:explainer	1	1	fixed	response prevention defined as staying until arousal decreases (habituation), which also contradicted its own Q2 (keys safety learning over habituation) -> stay until safety learning forms; habituation not a reliable predictor
+domains/psychology/clinical-psychology/stimulant-cannabis-use-disorders.md	old:explainer	1	1	fixed	acute crash attributed partly to receptor downregulation (a chronic adaptation) -> clause removed; chronic degradation already covered later in paragraph
+domains/psychology/clinical-psychology/substance-use-disorder.md	old:q:0:option+explanation	1	1	fixed	keyed option B reasoned "only 2 of 11 criteria" although 2 meets the threshold -> real reason is DSM-5's exclusion of tolerance and withdrawal under appropriate medical supervision; explanation updated; key index unchanged; still distinct from option D
+domains/psychology/clinical-psychology/substance-use-disorder.md	old:q:3:explanation	2	2	fixed	"Meeting only these 2 criteria does not constitute SUD" false outside medical use -> supervision exclusion plus impairment-or-distress requirement (key false stands: the universal claim fails); "behavioral addictions (gambling, gaming) produce SUD patterns" -> gambling disorder as DSM-5 non-substance addictive disorder (internet gaming disorder is Section III only, dropped)
+domains/psychology/clinical-psychology/substance-use-disorder.md	old:explainer	2	2	fixed	added medical-supervision exclusion sentence; gambling/gaming "SUD patterns" reworded as above
+domains/psychology/clinical-psychology/substance-use-disorder.md	old:core	1	1	fixed	severity "based on criterion count and functional impact" -> criterion count only (DSM-5 severity specifiers are by count)
+domains/psychology/clinical-psychology/therapeutic-alliance-relationship.md	old:core	1	1	fixed	"the most robust predictor" -> "one of the most robust predictors"
+domains/psychology/clinical-psychology/therapeutic-alliance-relationship.md	old:explainer	2	2	fixed	"the most robust predictor ... across hundreds of meta-analyses" -> hundreds of studies pooled in several meta-analyses, r about .28 (Fluckiger et al. 2018); unsupported "cross-cultural alliance failures are among the most common predictors of early dropout" cut
+domains/psychology/clinical-psychology/trauma-focused-psychotherapy.md	old:q:1:option+explanation	1	1	fixed	keyed option called within-session habituation "the signature of inhibitory learning", mixing emotional processing theory with inhibitory learning -> pattern attributed to emotional processing theory (PE's basis); explanation adds inhibitory-learning caution; key index unchanged
+domains/psychology/clinical-psychology/trauma-focused-psychotherapy.md	old:q:2:explanation	1	1	fixed	"CPT uses written trauma accounts" -> "may use a written trauma account" (matches Explainer and new bullet)
+domains/psychology/clinical-psychology/trauma-informed-care.md	old:explainer	2	2	fixed	"five core principles" unattributed -> Harris and Fallot's framework, SAMHSA 2014 six noted; "costing nothing for those without trauma histories" overclaim cut
+domains/psychology/clinical-psychology/psychometric-testing-assessment.md	old:q:1:explanation	1	0	ok	noted only: 68 +/- 6 is a 1-SEM (about 68%) band; "likely" is loose but not wrong
+domains/psychology/clinical-psychology/schizophrenia-positive-negative-symptoms.md	old:explainer	1	0	ok	noted only: anhedonia "reduced ability to experience pleasure" matches DSM-5; anticipatory vs consummatory nuance not added
+domains/psychology/clinical-psychology/social-anxiety-disorder.md	old:q:1:explanation	1	0	ok	noted only: "excessive or unreasonable" is DSM-IV phrasing but asserts no insight requirement; meaning matches DSM-5 "out of proportion"
+domains/psychology/clinical-psychology/substance-use-disorder.md	old:q:4:answer	1	0	ok	noted only: "as in gambling or stimulant abuse" is a loose analogy and uses the DSM-IV term "abuse"; not certainly wrong
+domains/psychology/clinical-psychology/therapeutic-alliance-relationship.md	old:q:0:explanation	1	0	ok	noted only: "alliance predicts outcomes more robustly than technique" is the contested common-factors claim; unflagged, left
+domains/psychology/clinical-psychology/acute-stress-disorder.md	old:flag21	1	0	ok	not in batch, not edited; already correct on disk (three of five dissociative symptoms attributed to DSM-IV; DSM-5 9 of 14)
