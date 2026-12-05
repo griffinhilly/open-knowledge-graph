@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Stratified analysis divides data by levels of a confounder to examine the exposure-outcome association within homogeneous strata, then combines stratum-specific estimates (e.g., via Mantel-Haenszel). This approach allows simultaneous control of confounding and detection of effect modification. Stratification is transparent and interpretable but becomes cumbersome with multiple confounders.
 
+## How It's Best Learned
+Build the example by hand. Make two 2×2 tables, smokers and non-smokers, each with a coffee–MI odds ratio of exactly 1.0, but put more coffee drinkers and more MIs among smokers. Add the tables together and the crude odds ratio rises above 1. Then compute the Mantel-Haenszel odds ratio, Σ(a·d/n) / Σ(b·c/n), and confirm it returns 1.0.
+
+## Common Misconceptions
+- If the crude estimate differs from the stratum-specific estimates, the stratifying variable modifies the effect. (Comparing the crude estimate with the adjusted one is the usual check for confounding. Effect modification is judged by comparing the stratum-specific estimates with one another.)
+- Any variable linked to both exposure and outcome should be stratified on. (Stratifying on a variable on the causal pathway removes part of the effect being estimated, and stratifying on a common effect of exposure and outcome can create a spurious association.)
+- Dividing a continuous confounder into a few broad categories removes its confounding. (Within a wide stratum such as ages 40 to 69, the confounder still varies, so residual confounding can remain.)
+
 ## Questions
 
 ```yaml
@@ -31,10 +39,10 @@ Stratified analysis divides data by levels of a confounder to examine the exposu
   options:
     - "Age is an effect modifier; stratum-specific ORs must be reported separately"
     - "The crude OR is still the most valid estimate because it reflects the real-world distribution of age"
-    - "Negative confounding was present — age made aspirin appear more protective than it is; the adjusted estimate near 0.82 is more valid"
+    - "Confounding by age was present — age made aspirin appear more protective than it is; the adjusted estimate near 0.82 is more valid"
     - "The study should be discarded because the crude and adjusted estimates disagree"
   answer: 2
-  explanation: "The stratum-specific ORs (0.85, 0.80) are homogeneous — no effect modification — but both differ from the crude OR (0.5). This is classic negative confounding: age was associated with both aspirin use and stroke risk in a way that exaggerated aspirin's protective effect. Within strata, age cannot confound because it does not vary. The Mantel-Haenszel adjusted OR near 0.82 is the valid, confounder-controlled estimate."
+  explanation: "The stratum-specific ORs (0.85, 0.80) are homogeneous — no effect modification — but both differ from the crude OR (0.5). This is confounding away from the null (texts differ on whether to call this positive or negative confounding): age was associated with both aspirin use and stroke risk in a way that exaggerated aspirin's protective effect. Within strata, age cannot confound because it does not vary. The Mantel-Haenszel adjusted OR near 0.82 is the valid, confounder-controlled estimate."
 
 - question: "A study of a new drug finds OR = 0.5 among women and OR = 3.0 among men. A researcher computes a Mantel-Haenszel summary OR of 1.1 and plans to report it as the confounder-adjusted estimate. What is wrong with this approach?"
   type: multiple-choice
@@ -64,7 +72,7 @@ Stratified analysis divides data by levels of a confounder to examine the exposu
 
 ## Explainer
 
-You already understand confounding: a variable associated with both the exposure and the outcome distorts the apparent exposure–outcome relationship. The intuitive fix is simple — look at the exposure–outcome association *separately* within groups that are homogeneous with respect to the confounder. Within each stratum, the confounder cannot confound because it does not vary. If the crude (unstratified) association differs from the stratum-specific associations, confounding was present and the stratum-specific estimates are the valid ones.
+You already understand confounding: a variable associated with both the exposure and the outcome distorts the apparent exposure–outcome relationship. The intuitive fix is simple — look at the exposure–outcome association *separately* within groups that are homogeneous with respect to the confounder. Within each stratum, the confounder cannot confound because it does not vary. If the crude (unstratified) association differs from the stratum-specific associations, that difference usually signals confounding, and the stratum-specific estimates are the ones to use. (Odds ratios are an exception to watch: they can change on stratification even without confounding, a property called noncollapsibility.)
 
 To make this concrete: suppose you observe a crude odds ratio of 2.0 for the association between coffee drinking and myocardial infarction (MI). But coffee drinkers also smoke more than non-drinkers. When you stratify by smoking status, you find an odds ratio of 1.0 in smokers and 1.0 in non-smokers. The stratum-specific estimates are homogeneous (both null) and differ from the crude estimate — classic positive confounding. Smoking was making coffee look harmful because it was associated with both the exposure (coffee) and the outcome (MI). Within strata of smoking status, that distortion disappears.
 
