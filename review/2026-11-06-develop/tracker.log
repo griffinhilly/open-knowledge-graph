@@ -188,3 +188,78 @@
 2026-11-20 23:44	c-L199(186/1 +7 old) committed (16 files). w-L198 -> c-L198 (last).
 2026-11-20 23:50	c-L200(267/2 +19 old) committed (30 files). Only c-L198 left.
 2026-11-20 23:53	c-L198(314/2 +15 old) committed (30 files). ALL Nov-20 batches L155-L200 committed. Run complete.
+2026-12-04 16:38	RESUME (Griffin voice go via orchestrator; 23% weekly, budget ceiling 70% by 9pm). commit_batches.sh now commits only own paths (okg-explainers shares repo) + new session URL. Launching writers core L201-L225 (small batches paired). Local commits only; NO push.
+2026-12-04 16:42	launched 20 writers: w-L201(+202) L203 L204 L205 L206 L207 L208(+209) L210 L211(+212) L213(+214) L215 L216 L217 L218 L219 L220(+221) L222 L223 L224 L225. (spawn lock errors on parallel launch: launch in groups of 5.)
+2026-12-04 16:44	w-L219 done (14 files; 11 flags: two-asset-portfolio-optimization Explainer/Q0/Q3, VaR sign) -> c-L219
+2026-12-04 16:46	w-L206 done (19 files; 23 flags: variance Q2, SE Q1, WLLN Q2, t-dist Cauchy) -> c-L206
+2026-12-04 16:46	w-L204 done (18 files; 26 flags: parity-arguments q0 key + domino step, Eulerian circuit def) -> c-L204
+2026-12-04 16:46	w-L222 done (28 files; 13 flags: likely invented quotes in free-indirect-discourse, omniscient-narrator; Jane Eyre misquote) -> c-L222 (told: unverifiable quotes -> unquote or cut)
+2026-12-04 16:47	w-L205 done (30 files; 21 flags: E[XY] only-when-independent, MGF moments q0, five-number Q3, 7 garbled T/F) -> c-L205
+2026-12-04 16:48	w-L224 done (23 files; 12 flags: vaccines Q3 mRNA transcribed->translated) -> c-L224
+2026-12-04 16:48	w-L213+L214 done (31 files; 21 flags: Oe/Mishima swap, Genji date, unsourced metaphor claim) -> c-L213. w-L207 done (30 files; 20 flags: coulometric q1 answer 2->1, resolution alpha, ion-suppression bias) -> c-L207
+2026-12-04 16:49	w-L210 done (30 files; 36 flags: exchange vs resonance integral, Arrhenius dup pair, phosphorescence/fluorescence) -> c-L210. ORCHESTRATOR: my usage share = 16 pts (shared cap 70% by 9pm; 3 sessions). Let running writers+checkers finish; new launches only within share; re-measure every ~20 min.
+2026-12-04 16:51	w-L203 done (30; 20 flags: Carmichael 561 factors, chromatic smallest root, Fibonacci q2 two correct) -> c-L203. c-L219(123/1 +8 old) committed 9ccb71e81 (16 files, pathspec-only commit OK). w-L201+L202 done (35; 23 flags: Pope misquotes, Owen pararhyme) -> c-L201. w-L216 done (27; 22 flags: photon absorb-reemit, gamma^3 m, muon half-life) -> c-L216
+2026-12-04 16:51	w-L215 (30; 22 flags: He-4 vs U-238 key, beta-minus quark, TNT x10) -> c-L215. w-L218 (30; 30 flags: 4 wrong keys) -> c-L218. w-L217 (30; 27 flags: dup Questions blocks in currency-derivatives -> merge) -> c-L217
+2026-12-04 16:51	w-L220+L221 (39; 37 flags: moral-hazard EV, Leontief demand, softened T/F key) -> c-L220
+2026-12-04 16:52	w-L211+L212 (32; 39 flags: variational q0 key, conrotatory/disrotatory swap, ethanol-water azeotrope) -> c-L211
+2026-12-04 16:52	w-L223 (28; 27 flags: enthalpy Q1 PdV sign, JT Q3 key, conductivity CI vs Q3; entropy-def edge would cycle) -> c-L223
+2026-12-04 16:52	w-L208+L209 (32; 42 flags: ICH Q3A thresholds, 3 answer keys) -> c-L208 (told: regulatory numbers only if certain, else de-number)
+2026-12-04 16:53	c-L206(207/1 +~16 old) committed 3ec8f3681
+2026-12-04 16:53	w-L225 (28; 31 flags: movement CI grammaticality, must etymology) -> c-L225. All 20 first-wave writers done. Usage 34% (share 31->47).
+2026-12-04 16:54	launched w-L226 w-L227(+228) w-L229 w-L230 (paced: 4, share-limited). Remaining core: L231 L232(+239) L233 L234 L235 L236(+237) L238
+2026-12-04 16:55	c-L204(168/0 +30 old; K100 5-clique premise fixed -> 20-clique, verified C(100,20)2^-189<1) committed 258326a4c. Systemic: hedging pass garbled 6 stems (Most/primarily/typically)
+2026-12-04 16:57	c-L205(285/3 +31 old) c-L222(249/3 +old; unverifiable quotes cut) c-L224(190/2 +14 old) committed bc691f32a. Garble outside batches: probability-and-statistics/anova-one-way.md:61 "Running most pairwise t-tests"
+2026-12-04 16:58	c-L213(318/1 +20 old) c-L214(11/0) committed 6cfa08c29. Rewrite needed: symbolism-cultural-specific Q0 (white=death premise weak)
+2026-12-04 17:00	c-L203(283/1 +28 old) c-L207(252/2 +26 old; EU 2021/808 from memory -> web-check) committed 3b21460fc. w-L229 (12; 9 flags) -> c-L229
+2026-12-04 17:00	ORCHESTRATOR: share now 12 pts from 41% (in-flight counts). No new writers until drained; only checkers for in-flight w-L226 w-L227 w-L230. EU 2021/808 repeal of 2002/657/EC web-verified (eur-lex). Committed so far: 10 batches.
+2026-12-04 17:02	c-L201(264/2) c-L202(40/1) +26 old; c-L210(301/0 +39 old); c-L216(265/1 +20 old); c-L218(294/2 +36 old) committed 45ad65724
+2026-12-04 17:04	c-L217(257/1 +29 old; Questions 5+5->10 merged, scope_accepted) committed 69f109c5b
+2026-12-04 17:05	c-L215(283/0 +31 old) c-L220(324/0 +27 old) c-L221(92/0 +10 old) c-L223(288/1 +36 old) c-L229(101/0 +14 old) committed 126aa953f. w-L230 -> c-L230, w-L226 -> c-L226. Rewrite needed: nuclear-magnetic-moments Q1/Q4/Explainer (small moment "enhances" sensitivity)
+2026-12-04 17:05	GARBLE SCOPE (verified grep): "can seldom" in 181 topic files across all 19 domains (absolute-softening pass). For PLAN decision (b).
+2026-12-04 17:05	w-L227+L228 (31; 25 flags) -> c-L227. All writers done. Running: c-L211 c-L208 c-L225 c-L230 c-L226 c-L227. No new launches (share).
+2026-12-04 17:08	c-L208(287/1 +35 old) c-L209(20/0 +4 old) c-L211(321/3 +42 old) c-L212(17/0 +4 old) committed b5e4a4d20. Outside batch: analytical-chemistry/inductively-coupled-plasma.md:56 "As3+" arsenite notation
+2026-12-04 17:09	ORCHESTRATOR: 48% at 17:08; cap 4 agents at a time, re-measure before each launch. In flight: c-L225 c-L226 c-L227 c-L230. Committed 25 batches.
+2026-12-04 17:10	c-L225(255/0 +49 old; 7 garbled) committed 6724b2b19. Noted for rewrite: ergativity "affectedness" account (6 passages + 1 stem)
+2026-12-04 17:10	meter 48% (17:08); launched w-L231 (4 in flight: c-L226 c-L227 c-L230 w-L231)
+2026-12-04 17:11	c-L230(154/1 +11 old; 3 garbled restored) committed f424530ff
+2026-12-04 17:11	fresh poll 48% (17:11); launched w-L232(+L239). In flight: c-L226 c-L227 w-L231 w-L232
+2026-12-04 17:12	c-L226(240/3 +29 old) committed bab957083. Rewrite needed: osmotic-water-balance "water down its own concentration gradient" account
+2026-12-04 17:12	fresh poll 49%; launched w-L233. In flight: c-L227 w-L231 w-L232 w-L233
+2026-12-04 17:14	w-L231 (18; 6 flags) -> c-L231 (poll 49%). In flight: c-L227 c-L231 w-L232 w-L233
+2026-12-04 17:17	w-L232+L239 (12; 17 flags: open-addressing probe formula, SCC Q4 key, array OOB) -> c-L232 (poll 49%). In flight: c-L227 c-L231 c-L232 w-L233
+2026-12-04 17:20	c-L231(163/1 +2 old) committed 3027d9f99
+2026-12-04 17:20	poll 49%; launched w-L234. In flight: c-L227 c-L232 w-L233 w-L234
+2026-12-04 17:21	c-L227(309/10 fixed; +~25 old; contested views hedged) c-L228(8/0) committed e598e4cf3
+2026-12-04 17:22	w-L233 (26; 24 flags) -> c-L233; poll 50%; launched w-L235. In flight: c-L232 c-L233 w-L234 w-L235. Left core: L236(+237) L238
+2026-12-04 17:23	c-L232(112/2 +8 old) c-L239(10/0 +2 old) committed 52f027339
+2026-12-04 17:23	poll 50%; launched w-L236(+L237). In flight: c-L233 w-L234 w-L235 w-L236. Left core: L238
+2026-12-04 17:26	w-L234 (30 q4 answers; 17 flags: Quran poetry, maqama date, ghazal order) -> c-L234 (poll 50%). In flight: c-L233 c-L234 w-L235 w-L236
+2026-12-04 17:30	c-L233(239/2 +19 old; + lead fix: unverifiable APA 17% attribution made generic) committed 605837c09
+2026-12-04 17:30	w-L236+L237 (31 q4 answers; 25 flags: Formalism q1 key, shi tonal regulation) -> c-L236. poll 50%; launched w-L238 (last core). In flight: c-L234 c-L236 w-L235 w-L238
+2026-12-04 17:31	w-L235 (30; 26 flags: Malati-Madhava=Bhavabhuti, Chatwin, Maori te reo, Ngugi living) -> c-L235 (Ngugi d. 28 May 2025 web-verified, passed to checker). poll 50%. In flight: c-L234 c-L235 c-L236 w-L238
+2026-12-04 17:35	c-L234(30/1 +26 old edits) committed ab9117b74
+2026-12-04 17:35	poll 51%; launched e-bt-history (resume after 10 verdicts). In flight: c-L235 c-L236 w-L238 e-bt-history. Stop new launches at 53% unless orchestrator reallocates.
+2026-12-04 17:36	ORCHESTRATOR: new ceiling = launch until meter 60% (shared). Run edge reviews + second opinions, 4 at a time, re-measure before each launch. Queue: e-bt-economics, e-bt-language, e-bt-literature p00/p01, so: math p00/p01, zero p00/p01, cs p00/p01, earth, inv_core.
+2026-12-04 17:38	w-L238 (27; 17 flags: Sundiata jinn, Modi/Magni, Gilgamesh oldest; 3 U+FFFD in hero-journey) -> c-L238 (poll 51%). ALL CORE WRITERS DONE. In flight: c-L235 c-L236 c-L238 e-bt-history
+2026-12-04 17:41	c-L235(178/2 +26 old; Ngugi 1938-2025) committed 4c4e5e44c
+2026-12-04 17:41	poll 51%; launched e-bt-economics. In flight: c-L236 c-L238 e-bt-history e-bt-economics
+2026-12-04 17:43	c-L236(30/1 +53 old) c-L237(1/0 +4 old) committed 8ba9cf622. Rewrites noted: Premchand Hindi/Urdu framing, Qing vs Ming novels, Tagore "modernist"
+2026-12-04 17:44	poll 52%; launched e-bt-language. In flight: c-L238 e-bt-history e-bt-economics e-bt-language
+2026-12-04 17:48	c-L238(140/4 +39 old; U+FFFD->em dash) committed 0c5168de6. ALL CORE L201-L239 COMMITTED.
+2026-12-04 17:48	poll 52%; launched e-bt-literature-p00. In flight: e-bt-history e-bt-economics e-bt-language e-bt-literature-p00
+2026-12-04 17:51	commit_edges.sh: busy = inflight.txt (not launched.txt), pathspec-only commit, new session URL. Applied 15 Nov-6 deferred earth edges (6 ADD, 9 DROP) -> f9b681188. Full validate.py --quick PASSED (0 warnings; includes cycles).
+2026-12-04 17:54	e-bt-history done (276: 39 high, 237 medium). Applied 37 high + lead REMOVE edict-of-nantes->peace-of-augsburg -> 9cb6bd37e. so_bt_history 231 candidates; poll 53%; launched so-bt-history. In flight: e-bt-economics e-bt-language e-bt-literature-p00 so-bt-history
+2026-12-04 17:56	e-bt-language (193: 82 high/111 med) e-bt-economics (162: 90 high/72 med) -> applied 170 high (57 ADD, 113 DROP; 151 files) bcf3020db. so files: language 109, economics 70; poll 54%; launched so-bt-language so-bt-economics. In flight: e-bt-literature-p00 so-bt-history so-bt-language so-bt-economics. JUDGE for human: 2-cycles writing-complete-sentences/paragraph-writing-intro, pronoun-antecedent/pronoun-agreement, steady-state/solow, VAR/ARIMA
+2026-12-04 18:04	e-bt-literature-p00 (280: 78 high/202 med) -> applied 78 (9 ADD, 69 DROP; 68 files) e3534f48c. so_bt_literature_p00 197 candidates (queued). poll 55%; launched e-bt-literature-p01. In flight: so-bt-history so-bt-language so-bt-economics e-bt-literature-p01. JUDGE: tragedy ordering (hamartia downstream of tragic-form-across-cultures)
+2026-12-04 18:08	so-bt-language (109) merged: agree 86, disagree 23 -> applied agreed (9 ADD, 77 DROP) ef9806873. MISTAKE: passing so_ verdicts to commit_edges.sh applied 9 extra high DROPs the first reviewer disputed (ADD). Restored all 9 -> judgment (8dbb734c0). commit_edges.sh now refuses so_* as apply input; use --stage. Checked applied_files.txt: Nov 6 never applied so_ files (isolated to tonight).
+2026-12-04 18:08	poll 56%; launched so-bt-literature-p00. In flight: so-bt-history so-bt-economics e-bt-literature-p01 so-bt-literature-p00
+2026-12-04 18:10	so-bt-economics (70) merged: agree 48, disagree 22 -> applied exactly 48 (16 ADD, 32 DROP; 44 files) a14354da4; full validate PASSED. Agent self-reported 1 read-only Bash preview (rule break, harmless).
+2026-12-04 18:10	poll 56%; launched so-bt-math-p00 (155). In flight: so-bt-history e-bt-literature-p01 so-bt-literature-p00 so-bt-math-p00
+2026-12-04 18:13	so-bt-history (231) merged: agree 166, disagree 65 -> applied 165 (51 ADD, 114 DROP; 1 would-cycle -> judgment; 133 files) 928207f95; full validate PASSED. poll 57%; launched so-bt-math-p01 (121). In flight: e-bt-literature-p01 so-bt-literature-p00 so-bt-math-p00 so-bt-math-p01
+2026-12-04 18:19	so-bt-literature-p00 (197) merged: agree 162, disagree 35 -> applied 162 (19 ADD, 143 DROP; 134 files) 7105d81ea; full validate PASSED. poll 58%; launched so-zero-p00 (99). In flight: e-bt-literature-p01 so-bt-math-p00 so-bt-math-p01 so-zero-p00. Near ceiling 60%: after this, only so for literature p01 if <60%.
+2026-12-04 18:21	e-bt-literature-p01 (279: 76 high in file; agent summary said 91, file is source) -> applied 76 (1 ADD, 75 DROP; 71 files) 4bff08dab. so_bt_literature_p01 203; poll 58%; launched so-bt-literature-p01 (LAST launch under 60% ceiling). In flight: so-bt-math-p00 so-bt-math-p01 so-zero-p00 so-bt-literature-p01. FINDING: 932 topic files have status: draft (CLAUDE.md says all kind:topic validated) - literature/arts/history early-childhood + P2 courses.
+2026-12-04 18:25	so-bt-math-p00 (155) merged: agree 104 + agree-add-soft 19, disagree 32 -> applied 109 (78 ADD, 31 DROP; 14 would-cycle -> judgment; 93 files) 62c23b3b0. Lead: removed backward kindergarten prereqs scaled-bar-graphs + line-plot-measurements -> data-and-graphs-intro (57dba2b7a); dry-run: the 14 cycle skips remain (different cycles). Full validate PASSED.
+2026-12-04 18:29	so-bt-math-p01 (121) merged: agree 82, disagree 39 -> applied 82 (38 ADD, 44 DROP; 72 files) 0b301fd5d. Lead: removed backward uniform-convergence-power-series -> uniform-convergence. Left for human: tangent-planes-surfaces soft prereq on level-sets-surfaces (looks backward; Stewart order level sets 14.1 < tangent planes 14.4).
+2026-12-04 18:32	so-zero-p00 (99) merged: agree 94, disagree 5 -> applied 94 ADD (68 files) 5295eb5d7; full validate PASSED. poll 60% = ceiling; no more launches. In flight: so-bt-literature-p01 only.
+2026-12-04 18:37	so-bt-literature-p01 (203) merged: agree 146, disagree 57 -> applied 145 (11 ADD, 134 DROP; 1 would-cycle -> judgment; 133 files) ca3b115b9; full validate PASSED. All launched agents done.
+2026-12-04 18:39	WRAP: review page published (private Artifact https://claude.ai/artifact/UnDLqrjH9naS6sdQnDvNRQ); PLAN.md + MEMORY.md updated; wrap commit by explicit path. Totals: 39 batches/821 topics; edges 1,271 (399 ADD, 868 DROP, 4 REMOVE); 278 disagreements; 88 unpushed incl. wrap. NO push.

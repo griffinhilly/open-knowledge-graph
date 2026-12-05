@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OKG Content Run, Dec 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+{{STYLE}}
+</head>
+<body>
+<main>
+<header style="display:grid;gap:10px">
+  <p class="eyebrow">Open Knowledge Graph · Dec 4, 2026 · local work, nothing pushed</p>
+  <h1>OKG Content Run, Dec 4</h1>
+  <p class="lede">You asked to run the queued lesson batches. Agents added fact-checked How It's Best Learned and Common Misconceptions sections (and missing question answers) to {{N_TOPICS}} topics and fixed older errors they found on the way. The core-subject pass (batches L201–L239) is now complete. Three decisions below.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>{{N_TOPICS}}</b><span>topics deepened tonight ({{N_BATCHES}} batches, committed locally)</span></div>
+  <div class="stat"><b>{{PCT_WRONG}}%</b><span>of {{N_CLAIMS}} new claims wrong in drafts, all fixed by checkers</span></div>
+  <div class="stat"><b>{{N_OLD}}</b><span>older errors fixed (wrong answer keys, formulas, dates, misquotes)</span></div>
+  <div class="stat"><b>{{UNPUSHED}}</b><span>local commits waiting for your OK to push</span></div>
+</div>
+
+<section>
+  <h2>Decisions</h2>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 1</p>
+    <h3>Push the local work to the live site?</h3>
+    <p>Waiting locally: {{UNPUSHED}} commits. They hold the Nov 6 late-night batches, the shared-stylesheet change, the Nov 20 batches (L155–L200), tonight's {{N_BATCHES}} batches and tonight's prerequisite-link fixes (below). Pushing starts the normal CI build and deploy.</p>
+    <p class="rec">Recommendation: push.</p>
+    <p class="pro"><b>Checks that passed:</b> every batch passed the scoped validator with 0 warnings. A scope check confirmed that only the listed sections changed. An independent checker read every new claim.</p>
+    <p class="con"><b>What they cannot see:</b> the full CI build has not yet run with the shared stylesheets; the first deploy confirms it. Older text still holds {{N_NOTED}} problems tonight's checkers noted but did not fix, because they were not certain.</p>
+    <p class="reply">Reply <b>push</b> or <b>hold</b>.</p>
+  </div>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 2</p>
+    <h3>Sweep the garbled true/false questions?</h3>
+    <p>An old rewrite replaced absolute words (cannot, only, must) with hedges (can seldom, most, typically). In a true/false question this often makes a false statement half true, so the answer key no longer fits. Example: "humans can seldom synthesize cysteine". The phrase "can seldom" alone appears in {{SELDOM}} topic files across all {{SELDOM_DOMAINS}} domains. Tonight's checkers repaired about {{N_GARBLE}} of these in their own batches; every math and economics checker reported them.</p>
+    <div class="opts">
+      <div class="opt"><h4>A. A dedicated sweep<span class="tag">recommended</span></h4>
+        <p class="pro"><b>For:</b> it fixes the whole corpus, not only the files a batch happens to touch. A script lists candidate stems; one agent per ~25 files restores the absolute word where the answer key needs it; a second agent checks each fix.</p>
+        <p class="con"><b>Against:</b> about 12 batches, roughly 5 points of weekly usage. Some hedges are natural English and must stay, so it needs judgment, not find-and-replace.</p></div>
+      <div class="opt"><h4>B. Fix them as batches pass</h4>
+        <p class="pro"><b>For:</b> no extra run.</p>
+        <p class="con"><b>Against:</b> only reaches files in the remaining batches; most of the {{SELDOM}} files are elsewhere and stay wrong on the live site.</p></div>
+    </div>
+    <p class="reply">Reply <b>A</b> or <b>B</b>.</p>
+  </div>
+
+  <div class="decision">
+    <p class="eyebrow">Decision 3</p>
+    <h3>What runs next, and in what order?</h3>
+    <p>Still queued from the develop pass:</p>
+    <ul>
+      <li>Non-core batches L240–L348: {{LEFT_NC}} batches, {{LEFT_NC_TOPICS}} topics (arts, engineering, health, music, philosophy, psychology, social sciences and others).</li>
+      {{EDGE_ITEMS}}
+    </ul>
+    <p class="rec">Recommendation: the garble sweep (A above) first, then non-core.</p>
+    <p class="pro"><b>Why this order:</b> the sweep fixes errors already live across the whole site. The non-core pass adds new material, which every checker tonight found to be accurate.</p>
+    <p class="note">Cost guide from Nov 20: one writer plus one checker (about 25 topics) costs roughly 0.4–0.5 points of weekly usage. The non-core pass alone is roughly 45–55 points.</p>
+    <p class="reply">Reply with an order, e.g. <b>A, then non-core</b>.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Where the older text is weakest</h2>
+  <p>Writers flagged suspected errors in the older text; checkers fixed them only when certain. Older errors fixed per 10 topics, by course. New text had {{NEW_PER10}} errors per 10 topics before checking ({{N_WRONG}} in all, all fixed); older text yielded {{OLD_PER10}}.</p>
+  <div class="chartbox" id="old">{{OLD_CHART}}</div>
+  <p class="note">This backs the Nov 20 advice to repair older text before adding more material. Hover a bar for the counts.</p>
+</section>
+
+<section>
+  <h2>Prerequisite graph: {{E_TOTAL}} links corrected</h2>
+  <p>Reviewers judged the "builds-toward" links in history, literature, language and economics. Second reviewers also re-judged the uncertain math links and the first set of proposed prerequisites for topics that had none. A link changed when one reviewer was highly confident, or when a second reviewer, blind to the first, agreed. Tonight: {{E_ADD}} prerequisites added, {{E_DROP}} wrong builds-toward links dropped, {{E_REMOVE}} backward prerequisites removed. The full validator, including the cycle check, passed after every commit.</p>
+  <p>{{E_DISAGREE}} links where the two reviewers disagreed were left unchanged and logged in <code>edges/judgment.tsv</code>.</p>
+  <p>Links that need a human, because each pair loops or one link points backward:</p>
+  <ul>
+    <li>Two topics that each list the other: writing complete sentences and paragraph writing; pronoun antecedents and pronoun agreement; steady-state analysis and the Solow model; vector autoregression and ARIMA models.</li>
+    <li><code>level-sets-surfaces</code> lists tangent planes as a soft prerequisite; standard calculus texts teach level surfaces first.</li>
+    <li><code>number-base-conversion-operations</code> is a prerequisite of <code>binary-number-system</code>, which blocks binary as a prerequisite of hexadecimal.</li>
+    <li>Tragedy terms (hamartia, peripeteia, anagnorisis) sit after "tragic form across cultures" in the graph.</li>
+    <li>Near-duplicate topics the reviewers kept meeting: two price-elasticity-of-demand topics, two "history from below", two Marxist historiography, two logical-equivalence topics.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Rewrites too big for a checker's minimal edit</h2>
+  <ul>
+    <li><code>nuclear-magnetic-moments.md</code>: Q1 key, Q4 answer and the Explainer's last sentence claim a small nuclear moment "enhances" chemical-shift sensitivity. That is wrong, and fixing it means rewriting the item.</li>
+    <li><code>symbolism-cultural-specific.md</code> Q0 assumes white means death in classical Japanese poetry. White also means purity there, so the premise is weak.</li>
+    <li><code>osmotic-water-balance.md</code> teaches the disputed "water moves down its own concentration gradient" account.</li>
+    <li>Linguistics: the "affectedness" account of ergativity runs through six passages and one question.</li>
+    <li>World literature: Premchand's Hindi/Urdu framing, a Qing-novel claim that ignores earlier Ming novels, and Tagore labeled "modernist", each running through a whole file.</li>
+    <li>Still open from before: <code>space-hierarchy-theorem.md</code>, alternating-TM q4, <code>doppler-applications-astronomy.md</code> q2, plasmids q0, three Africa history files on the Berlin Conference.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Tonight's batches</h2>
+  <p>Each batch: a writer adds the sections and flags suspected older errors. An independent checker checks every new claim, fixes what is wrong, and fixes flagged older errors only when certain. {{PENDING_SENTENCE}}</p>
+  <div class="tablewrap"><table>
+    <tr><th>Batch</th><th>Course</th><th>Topics</th><th>Local commit</th><th>New claims</th><th>Wrong</th><th>Older fixes</th></tr>
+    {{BATCH_ROWS}}
+  </table></div>
+</section>
+
+<section>
+  <h2>Still open from Nov 20</h2>
+  <ul>
+    <li>Hosting: stay on GitHub Pages (1 GB cap) or move to Cloudflare static hosting at $5/month (recommended, as its own step).</li>
+    <li>What "more material per page" should be: repair older text first (tonight's chart supports this), then pilot deeper Explainers on about 300 keystone topics.</li>
+    <li><code>e2-mechanism-hoffmann-rule</code>: "Hoffmann" should be "Hofmann" in the topic's id and title. A rename touches links; rename or leave?</li>
+    <li>New tonight: {{N_DRAFT}} topic files still carry <code>status: draft</code> (mostly literature, early-childhood and newer courses), though the project notes say every topic is validated. A one-line status fix, or a sign those files skipped validation? Worth a look before the next public push.</li>
+  </ul>
+</section>
+</main>
+
+<script>
+document.querySelectorAll('.chartbox').forEach(box => {
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; box.appendChild(tip);
+  box.querySelectorAll('.mark').forEach(m => {
+    m.addEventListener('mousemove', e => { const r = box.getBoundingClientRect();
+      tip.textContent = m.dataset.tip; tip.hidden = false;
+      tip.style.left = Math.min(e.clientX - r.left + 12, r.width - 290) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; });
+    m.addEventListener('mouseleave', () => { tip.hidden = true; });
+  });
+});
+</script>
+</body>
+</html>

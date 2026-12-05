@@ -1,5 +1,10 @@
 # Open Knowledge Graph Memory
 
+## Status (Dec 4, 2026 — core lessons L201-L239 + 1,271 edge fixes, local only; details in PLAN Current State)
+- **Edge two-reviewer rule, enforced in code:** only `<stem>.agreed.tsv` (from `make_second_opinion.py merge`) may be applied for medium verdicts. Passing a second reviewer's `so_*.verdicts.tsv` as apply input applied its own high-confidence verdicts, 9 of which the first reviewer disputed (restored `8dbb734c0`). `commit_edges.sh` now refuses `so_*` apply input; `--stage` commits a file without applying it.
+- **Shared repo:** another session (okg-explainers) can have files staged in this repo. Both commit scripts now commit by explicit pathspec, never the whole index.
+- **Open finding:** 932 topic files are `status: draft`, against the note that all topics are validated.
+
 ## Status (Nov 20, 2026 — content run + size fix; details in PLAN Current State)
 - **Site size is a real constraint.** Built from today's content in the old format the site is ~1.05 GB vs GitHub Pages' documented 1 GB cap (deploys still pass). Measure it from the last deploy's file list: `gh run view <run> --log | grep -oE "UNKNOWN STEP\s+\S+ \./[^ ]+"`, then sum local sizes; the log's "Uploaded bytes" is the COMPRESSED upload (~1/3 of site size). Shared stylesheets (`externalize_style()` in `generate_topic_pages.py`, raises if any page's style differs) cut ~225 MB. Next levers: tag pages (25k thin files) and the per-page inline script (~50 MB). Hosting alternative researched: Cloudflare Workers static assets, 100k files on the $5 plan (free = 20k files, too few for ~56k).
 - **Where errors live:** re-check of Nov 6 work: new sections <1% claims wrong; older text 6.6% where checkers had touched it. Writers flag ~0.7 older errors per topic and checkers confirm nearly all, so the writer→checker pipeline doubles as an older-text repair pass.

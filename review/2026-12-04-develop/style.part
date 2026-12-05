@@ -1,0 +1,57 @@
+<style>
+/* Layout: one reading column; decisions first, evidence after. */
+:root {
+  --bg: #f7f8fa; --surface: #ffffff; --fg: #15171c; --fg-2: #4a5160; --muted: #737a88;
+  --line: #dde1e8; --accent: #2a78d6; --accent-soft: #e6f0fc; --code-bg: #eef1f5;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121418; --surface: #1a1d23; --fg: #eceef2; --fg-2: #b9bfcb; --muted: #8c93a1;
+  --line: #2c313a; --accent: #3987e5; --accent-soft: #1c2a3d; --code-bg: #242830; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #121418; --surface: #1a1d23; --fg: #eceef2; --fg-2: #b9bfcb; --muted: #8c93a1;
+  --line: #2c313a; --accent: #3987e5; --accent-soft: #1c2a3d; --code-bg: #242830; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 780px; margin: 0 auto; padding-block: 28px 64px; display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: 30px; } h2 { font-size: 21px; } h3 { font-size: 17px; }
+p, ul { margin: 0; } ul { padding-left: 20px; display: grid; gap: 4px; }
+.lede { color: var(--fg-2); max-width: 65ch; }
+.eyebrow { font: 600 12px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+section { display: grid; gap: 14px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.stat b { display: block; font: 600 24px/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.stat span { color: var(--fg-2); font-size: 13px; }
+.decision { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 10px; }
+.decision .reply { background: var(--accent-soft); border-radius: 6px; padding: 8px 12px; font-size: 14px; }
+.rec { font-weight: 600; }
+.opts { display: grid; gap: 10px; }
+.opt { border-top: 1px solid var(--line); padding-top: 10px; display: grid; gap: 4px; }
+.opt h4 { margin: 0; font: 600 15px/1.3 var(--body); }
+.tag { display: inline-block; font: 600 11px/1 var(--body); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--accent); border: 1px solid var(--accent); border-radius: 4px; padding: 3px 6px; margin-left: 6px; vertical-align: 2px; }
+.pro, .con { font-size: 14px; color: var(--fg-2); } .pro b, .con b { color: var(--fg); }
+code { font: 13px var(--mono); background: var(--code-bg); border-radius: 4px; padding: 1px 5px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 600; color: var(--fg-2); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.chartbox { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; position: relative; }
+.chart { width: 100%; min-width: 520px; height: auto; display: block; }
+.chart .lab { fill: var(--fg-2); font: 13px var(--body); }
+.chart .val { fill: var(--fg); font: 600 13px var(--body); font-variant-numeric: tabular-nums; }
+.chart .val.in { fill: var(--surface); }
+.chart .bar { fill: var(--accent); }
+.chart .mark:hover .bar { opacity: .8; }
+.chart .axis { stroke: var(--line); stroke-width: 1; }
+.chart .cap { stroke: var(--fg-2); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chart .caplab { fill: var(--fg-2); font: 12px var(--body); }
+.tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: 12.5px;
+  padding: 6px 8px; border-radius: 6px; max-width: 280px; }
+.note { color: var(--muted); font-size: 13.5px; }
+</style>
