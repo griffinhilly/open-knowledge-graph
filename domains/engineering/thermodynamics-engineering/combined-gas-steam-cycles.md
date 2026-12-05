@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Combined cycles couple a Brayton (gas) cycle with a Rankine (steam) cycle, using gas turbine exhaust waste heat to drive a steam generator. Overall electrical efficiency reaches 60-65% compared to ~40% for standalone gas turbines. Cogeneration adds useful heat output for process steam or district heating, achieving >80% total energy utilization.
 
+## How It's Best Learned
+Run one energy balance from fuel to stack for 100 MW of fuel. A 40%-efficient gas turbine gives 40 MW of work and 60 MW of exhaust heat; if the HRSG captures 80% of that and the steam cycle converts 35%, the steam turbine adds about 17 MW, for about 57% overall. Then extract steam for process heat and watch electricity fall while total utilization rises.
+
+## Common Misconceptions
+- The steam turbine in a combined cycle needs its own fuel. (In an unfired plant it runs only on gas turbine exhaust heat; some HRSGs add supplementary duct firing, but that is an option, not a requirement.)
+- The HRSG should cool the exhaust as far as possible. (Stack temperature is limited by the pinch point and, with sulfur-bearing fuels, by the acid dew point, below which corrosive condensate forms on cold tubes.)
+- The best gas turbine for a combined cycle is the one with the highest standalone efficiency. (Hotter exhaust feeds a better steam cycle, so the pressure ratio that maximizes combined-plant efficiency is often lower than the one that maximizes gas turbine efficiency alone.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +77,7 @@ Combined cycles couple a Brayton (gas) cycle with a Rankine (steam) cycle, using
 
 Recall the fundamental limitation of any single thermodynamic cycle: efficiency is bounded by the Carnot limit, which rises as you increase the gap between the highest and lowest temperatures in the cycle. The Brayton gas turbine cycle operates at very high temperatures (combustion inlet ≈ 1200-1500°C) but rejects exhaust heat at still-high temperatures (500-600°C). The Rankine steam cycle operates efficiently at lower temperatures. The insight of the **combined cycle** is to stack these two cycles: use the Brayton cycle where temperatures are high, then capture the hot exhaust and use it as the heat source for a Rankine cycle where temperatures are lower. The combined system uses a wider temperature range than either cycle alone.
 
-The physical connection is the **heat recovery steam generator (HRSG)** — a heat exchanger that sits in the exhaust stream of the gas turbine. Rather than venting 550°C exhaust to atmosphere (discarding ~30% of the fuel's energy as waste heat), the HRSG uses it to boil and superheat steam. That steam then drives a conventional steam turbine. The gas turbine produces perhaps 60% of the plant's total electricity; the steam turbine adds another 30-40%, all from heat that would otherwise be wasted. This is why combined-cycle plants routinely achieve 60-65% thermal efficiency, compared to 38-42% for a standalone gas turbine or coal plant.
+The physical connection is the **heat recovery steam generator (HRSG)** — a heat exchanger that sits in the exhaust stream of the gas turbine. Rather than venting 550°C exhaust to atmosphere (discarding roughly 55–60% of the fuel's energy as waste heat), the HRSG uses it to boil and superheat steam. That steam then drives a conventional steam turbine. The gas turbine produces perhaps 60% of the plant's total electricity; the steam turbine adds another 30-40%, all from heat that would otherwise be wasted. This is why combined-cycle plants routinely achieve 60-65% thermal efficiency, compared to 38-42% for a standalone gas turbine or coal plant.
 
 **Energy analysis** of a combined cycle applies the first law to each component in sequence. For the Brayton topping cycle, compute net work (turbine output minus compressor input) and heat added in the combustion chamber. For the HRSG, an energy balance sets the steam-side heat gain equal to the exhaust-side heat loss (accounting for the pinch point — the minimum temperature difference between gas and steam at any cross-section, which constrains steam production). For the Rankine bottoming cycle, compute steam turbine work and condenser heat rejection. Overall efficiency is total net work divided by fuel heat input.
 

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 For a control mass (closed system), the first law states dE/dt = Q̇ - Ẇ, relating the rate of energy change to heat transfer and work rates. Total energy E = U + KE + PE; applications include pistons, springs, and accumulators where mass is conserved but energy changes through boundary interactions. Process constraints (adiabatic, isothermal) simplify the equation.
 
+## How It's Best Learned
+Start each problem with a sketch of the boundary and a list of which terms vanish: a rigid tank has no boundary work, an insulated wall has no heat, and constant pressure gives W_b = PΔV. Then take one ideal gas between the same two temperatures by three routes (constant volume, constant pressure, adiabatic compression) and compare: ΔU is identical each time, while Q and W differ.
+
+## Common Misconceptions
+- In a constant-pressure piston process, the heat added equals the rise in internal energy. (Part of the heat leaves as boundary work PΔV, so Q = ΔU + PΔV = ΔH.)
+- An adiabatic process keeps the temperature constant. (Adiabatic means no heat crosses the boundary; work can still change U and T, as when gas is compressed in an insulated cylinder.)
+- An isothermal process involves no heat transfer. (When an ideal gas expands at constant temperature, ΔU = 0, so Q = W and heat must flow in.)
+- A rigid tank cannot exchange any work. (Its boundary work is zero, but a paddle wheel or electric heater inside can still do shaft or electrical work on the contents.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ For a control mass (closed system), the first law states dE/dt = Q̇ - Ẇ, rela
 - question: "For a gas that expands adiabatically in a piston-cylinder device (no heat transfer), the internal energy of the gas decreases by exactly the amount of work done by the gas on the piston."
   type: true-false
   answer: true
-  explanation: "For an adiabatic process Q = 0, so the first law ΔU = Q − W becomes ΔU = −W. The gas does positive work W on the piston (the gas pushes the piston outward), and its internal energy falls by exactly that amount. Energy is conserved: the gas's thermal energy converts to mechanical work. This is the operating principle of an adiabatic expansion turbine — the working fluid's internal energy decreases and that energy appears as shaft work output."
+  explanation: "For an adiabatic process Q = 0, so the first law ΔU = Q − W becomes ΔU = −W. The gas does positive work W on the piston (the gas pushes the piston outward), and its internal energy falls by exactly that amount. Energy is conserved: the gas's thermal energy converts to mechanical work. A steady-flow adiabatic turbine works on a similar idea, but there the shaft work equals the drop in enthalpy rather than internal energy, because flow work also crosses its boundary."
 
 - question: "Enthalpy is useful for constant-pressure processes because it represents the total 'heat content' stored in a substance at any given state."
   type: true-false
@@ -60,7 +69,7 @@ For a control mass (closed system), the first law states dE/dt = Q̇ - Ẇ, rela
 
 - question: "Why do engineers typically use enthalpy rather than internal energy when analyzing constant-pressure processes, and what does the enthalpy function absorb that makes it convenient?"
   type: short-answer
-  answer: "At constant pressure, the first law is ΔU = Q − PΔV, which requires tracking both internal energy change and the boundary work PΔV separately. Enthalpy is defined as H = U + PV, so ΔH = ΔU + Δ(PV) = ΔU + PΔV at constant pressure. Substituting into the first law gives ΔH = Q_P — the heat transferred at constant pressure equals simply the enthalpy change, with no need to calculate boundary work separately. Enthalpy absorbs the P ΔV expansion work into a single composite state property. This is why thermodynamic tables list H values: most practical engineering devices (boilers, condensers, turbines, nozzles at steady state) operate at approximately constant pressure, and tracking enthalpy reduces every energy balance to a single property difference."
+  answer: "At constant pressure, the first law is ΔU = Q − PΔV, which requires tracking both internal energy change and the boundary work PΔV separately. Enthalpy is defined as H = U + PV, so ΔH = ΔU + Δ(PV) = ΔU + PΔV at constant pressure. Substituting into the first law gives ΔH = Q_P — the heat transferred at constant pressure equals simply the enthalpy change, with no need to calculate boundary work separately. Enthalpy absorbs the P ΔV expansion work into a single composite state property. This is why thermodynamic tables list H values: boilers and condensers operate at approximately constant pressure, and in steady-flow devices such as turbines and nozzles, where pressure changes a lot, enthalpy also carries the flow work, so tracking enthalpy reduces each energy balance to a single property difference."
   explanation: "The deeper point is that enthalpy is a convenient accounting fiction tailored to constant-pressure conditions. It is not physically more fundamental than internal energy — it is a bundle designed to simplify a specific class of calculations. Recognizing which process constraint applies (isochoric, isobaric, adiabatic) before writing the energy balance is the central problem-solving skill: the right choice of variables follows directly from the constraint."
 ```
 

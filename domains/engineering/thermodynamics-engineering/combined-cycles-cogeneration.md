@@ -23,7 +23,15 @@ status: validated
 # Combined Power Cycles and Cogeneration Analysis
 
 ## Core Idea
-Combined cycles cascade a Brayton cycle (topping) with a Rankine cycle (bottoming) to utilize high-temperature gas turbine exhaust efficiently. Heat recovery steam generators (HRSG) replace the condenser, increasing overall efficiency to 50-60%. Cogeneration simultaneously produces electricity and useful heat (steam or hot water). Pinch point analysis optimizes HRSG design and operating pressure selection.
+Combined cycles cascade a Brayton cycle (topping) with a Rankine cycle (bottoming) to utilize high-temperature gas turbine exhaust efficiently. Heat recovery steam generators (HRSG) replace the steam cycle's fired boiler, increasing overall efficiency to 50-60%. Cogeneration simultaneously produces electricity and useful heat (steam or hot water). Pinch point analysis optimizes HRSG design and operating pressure selection.
+
+## How It's Best Learned
+Draw the T-Q diagram for a single-pressure HRSG. Plot the exhaust gas as one sloping line and the water as three segments: economizer, flat boiling line and superheater. Slide the water line until it sits the chosen pinch difference below the gas line at the start of boiling, then read off the stack temperature. Repeat at a higher steam pressure to see the stack temperature rise.
+
+## Common Misconceptions
+- Combined-cycle efficiency is the sum of the gas turbine and steam cycle efficiencies. (The steam cycle runs on the gas turbine's rejected heat, so with all exhaust heat recovered η_cc = η_GT + η_ST(1 − η_GT); 38% and 33% give about 58%, not 71%.)
+- A higher HRSG steam pressure always recovers more heat from the exhaust. (Higher pressure raises the boiling temperature, which forces the gas to leave the boiling section hotter and raises the stack temperature; multi-pressure HRSGs exist to get around this.)
+- An 80% utilization factor makes cogeneration twice as good as a 40%-efficient power plant. (The utilization factor counts a joule of low-temperature heat the same as a joule of electricity; an exergy-based comparison shows a smaller, though still real, advantage.)
 
 ## Questions
 

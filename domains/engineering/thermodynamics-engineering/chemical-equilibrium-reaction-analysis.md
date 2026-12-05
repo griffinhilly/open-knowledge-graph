@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Chemical equilibrium at constant T and P is determined by minimizing Gibbs free energy; the equilibrium constant K_p relates partial pressures of reactants and products. K_p depends on temperature via d(ln K)/dT = ΔH_rxn/(RT²). Real combustion products contain incomplete combustion species (CO, OH, NO) in equilibrium, requiring iterative solution for composition.
 
+## How It's Best Learned
+Start with one reaction, CO₂ ⇌ CO + ½O₂, at a fixed temperature. Write every mole number in terms of a single extent of reaction, express each partial pressure as mole fraction times total pressure, and solve the one K_p equation. Repeat at a higher pressure to see dissociation fall and at a higher temperature to see it rise. Only then add a second, simultaneous reaction.
+
+## Common Misconceptions
+- A large K_p means the reaction is fast. (K_p fixes where equilibrium lies, not how quickly it is reached; rates come from kinetics.)
+- Changing the total pressure changes K_p. (For ideal gases K_p depends only on temperature; pressure shifts the composition when the reaction changes the number of gas moles, while K_p stays the same.)
+- Adding an inert gas such as N₂ has no effect on equilibrium. (At fixed total pressure an inert lowers the partial pressures of the reacting species, which shifts reactions that change the mole count, such as dissociation, toward the side with more moles.)
+- A negative ΔG° means the reaction goes to completion. (It only means K_p > 1; the equilibrium mixture still contains some reactants, and when ΔG° is near zero it can contain a lot.)
+
 ## Questions
 
 ```yaml

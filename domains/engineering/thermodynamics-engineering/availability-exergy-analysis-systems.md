@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Exergy is the maximum useful work obtainable from a system reaching equilibrium with surroundings: Ex = (H - H₀) - T₀(S - S₀) + (KE + PE). Unlike energy which is conserved, exergy is destroyed by irreversibilities: Ex_destroyed = T₀*S_gen. Exergy balance pinpoints where efficiency is lost and guides design improvements to power cycles, refrigerators, and industrial processes.
 
+## How It's Best Learned
+Take a simple steam power plant with known states and build one table with a row per component: exergy in, exergy out, work, and destruction T₀Ṡ_gen. Check that each row balances, then rank the rows by destruction. Put the same plant's first-law loss table beside it: the condenser tops the energy list, while the boiler tops the exergy list.
+
+## Common Misconceptions
+- Exergy is a property of the stream alone, like enthalpy. (Exergy also depends on the chosen dead state T₀ and P₀, so the same hot stream has more exergy on a cold day than on a hot one.)
+- The largest energy loss is the largest waste of work potential. (Condenser heat leaves near T₀ and carries little exergy; the combustor or boiler, which loses little energy, often destroys the most exergy.)
+- A stream colder than the environment has no exergy. (Any departure from the dead state carries exergy; a cold stream can run a heat engine that uses the environment as its hot reservoir.)
+
 ## Questions
 
 ```yaml

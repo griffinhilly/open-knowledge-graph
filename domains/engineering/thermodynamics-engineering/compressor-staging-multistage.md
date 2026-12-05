@@ -25,13 +25,21 @@ status: validated
 ## Core Idea
 Multistage compression with intercooling reduces the total compressor work by maintaining lower inlet temperatures to downstream stages. Optimal stage pressure ratios are equal when polytropic efficiency is constant. Intercooling between stages approaches isothermal compression in the limit, minimizing compression work while meeting high pressure ratios economically.
 
+## How It's Best Learned
+Compress air from 1 to 16 bar at 300 K using w = c_pT₁[r^((γ−1)/γ) − 1] per isentropic stage, with intercooling back to 300 K. One stage needs about 364 kJ/kg, two stages at a 4:1 ratio each about 293 kJ/kg, and three stages about 273 kJ/kg. Compare these with the isothermal limit, RT ln 16 ≈ 239 kJ/kg, to see the gains shrink.
+
+## Common Misconceptions
+- The best intermediate pressure is the average of the inlet and outlet pressures. (Equal pressure ratios minimize work, so for two stages the intermediate pressure is the geometric mean √(P₁P₂): 4 bar for 1 to 16 bar, not 8.5 bar.)
+- Each intercooled stage compresses isothermally. (Each stage still heats the gas as it compresses it; only the overall staircase of adiabatic rises and constant-pressure coolings approaches the isothermal path.)
+- Intercooler pressure drop does not matter because the next stage restores the pressure. (Every pressure loss must be made up by extra compression, so it adds work and offsets part of the staging gain.)
+
 ## Questions
 
 ```yaml
 - question: "A plant needs to compress air from 1 bar to 16 bar using two stages with intercooling. What intermediate pressure minimizes total shaft work, and why?"
   type: multiple-choice
   options:
-    - "8 bar (arithmetic mean), because splitting the pressure range equally minimizes work per stage"
+    - "8.5 bar (arithmetic mean), because splitting the pressure range equally minimizes work per stage"
     - "4 bar (geometric mean: √(16×1)), because equal pressure ratios per stage minimize total work when efficiency is constant"
     - "Any intermediate pressure gives the same total work, because energy must be conserved regardless of staging"
     - "4 bar, but only if the intercooler can cool the gas below the original inlet temperature"
@@ -42,7 +50,7 @@ Multistage compression with intercooling reduces the total compressor work by ma
   type: multiple-choice
   options:
     - "Intercoolers reduce the pressure drop across each stage, so each stage compresses a smaller ratio"
-    - "Cooling the gas between stages reduces its temperature and density, so subsequent stages compress cooler, lower-density gas requiring less work"
+    - "Cooling the gas between stages reduces its temperature and specific volume, so subsequent stages compress cooler, denser gas requiring less work"
     - "Intercoolers convert the heat of compression back into mechanical work, reducing net energy input"
     - "Cooling increases the gas's specific heat ratio, making the compression path more efficient"
   answer: 1
@@ -66,9 +74,9 @@ Multistage compression with intercooling reduces the total compressor work by ma
 
 ## Explainer
 
-From your study of polytropic compression, you know that real compressor work lies between two idealized extremes: **isothermal compression** (constant temperature, minimum work, impossible to achieve exactly) and **isentropic compression** (adiabatic and reversible, maximum work for a given pressure ratio). A single-stage compressor compresses gas from inlet to final pressure in one pass. As the gas is compressed, its temperature rises substantially — and that hot, dense gas requires more work to compress further than cool gas at the same pressure would. The single-stage machine is fighting against its own heat output.
+From your study of polytropic compression, you know that ideal compressor work is bounded by two reference cases: **isothermal compression** (constant temperature, minimum work, impossible to achieve exactly) and **isentropic compression** (adiabatic and reversible, the most work of the reversible paths; a real uncooled compressor needs even more). A single-stage compressor compresses gas from inlet to final pressure in one pass. As the gas is compressed, its temperature rises substantially — and that hot gas requires more work to compress further than cool gas at the same pressure would. The single-stage machine is fighting against its own heat output.
 
-The central insight of multistage compression with **intercooling** is that you can partially undo this penalty. After the first stage raises gas pressure to an intermediate level, an intercooler (a heat exchanger) removes the heat of compression and returns the gas approximately to the original inlet temperature T₁. The second stage then compresses this cooler, lower-density gas — doing noticeably less work than if it had received the hot discharge from stage one. With more stages and intercoolers, the overall compression path becomes a staircase of isentropic rises and isobaric (constant pressure) coolings, approaching the isothermal limit as the number of stages increases.
+The central insight of multistage compression with **intercooling** is that you can partially undo this penalty. After the first stage raises gas pressure to an intermediate level, an intercooler (a heat exchanger) removes the heat of compression and returns the gas approximately to the original inlet temperature T₁. The second stage then compresses this cooler, denser gas — doing noticeably less work than if it had received the hot discharge from stage one. With more stages and intercoolers, the overall compression path becomes a staircase of isentropic rises and isobaric (constant pressure) coolings, approaching the isothermal limit as the number of stages increases.
 
 The equal-pressure-ratio result follows from an optimization. For two stages with overall pressure ratio r_total = P_final/P_inlet, you choose intermediate pressure P_int to minimize total shaft work. Setting up the work expressions for each polytropic stage and differentiating with respect to P_int, the minimum occurs when P_int/P_inlet = P_final/P_int, meaning each stage handles the square root of the total pressure ratio. For n stages: r_stage = r_total^(1/n). This result assumes equal polytropic efficiency and that each intercooler returns gas to the same inlet temperature — both reasonable approximations for preliminary design. When efficiencies differ or intercooling is incomplete, the optimum shifts, but equal pressure ratios remain a practical starting point.
 

@@ -23,7 +23,16 @@ status: validated
 # Thermodynamic Relations in Compressible Flow
 
 ## Core Idea
-In compressible flow, kinetic energy and enthalpy are interchangeable via the steady-flow equation. Stagnation properties (T₀, h₀, p₀) are constant along streamlines for adiabatic flow. Mach number M = V/a (sound speed a = √γRT) is the key non-dimensional parameter governing flow regime: subsonic (M < 1), transonic (M ≈ 1), supersonic (M > 1).
+In compressible flow, kinetic energy and enthalpy are interchangeable via the steady-flow equation. Stagnation temperature and enthalpy (T₀, h₀) are constant along streamlines for adiabatic, no-work flow; stagnation pressure p₀ stays constant only if the flow is also isentropic. Mach number M = V/a (sound speed a = √γRT) is the key non-dimensional parameter governing flow regime: subsonic (M < 1), transonic (M ≈ 1), supersonic (M > 1).
+
+## How It's Best Learned
+Start from a reservoir of air at T₀ = 300 K with γ = 1.4, and compute the static temperature and p/p₀ at M = 0.5, 1 and 2. At M = 1 you should get T = 250 K and p/p₀ ≈ 0.528. Then derive T₀/T = 1 + (γ−1)M²/2 yourself from h₀ = c_pT + V²/2 and a² = γRT, so the formula is not a black box.
+
+## Common Misconceptions
+- A gas speeding up through a nozzle gets hotter because it has more energy. (With h₀ fixed, a rise in V²/2 must come out of static enthalpy, so the static temperature falls.)
+- The speed of sound depends on gas pressure. (For an ideal gas, a = √(γRT) depends on temperature and the gas's γ and R; raising the pressure at fixed temperature leaves it unchanged.)
+- Compressibility matters only near or above Mach 1. (Density changes grow with M²; a common rule of thumb treats flow as incompressible below about M = 0.3, where density changes stay under about 5%.)
+- A thermometer held still in a fast stream reads the static temperature. (A probe at rest slows the gas around it, so it reads close to the stagnation temperature; the static temperature is what a thermometer moving with the flow would read.)
 
 ## Questions
 
@@ -72,4 +81,4 @@ The **speed of sound** a = √(γRT) is where thermodynamics meets wave mechanic
 
 The stagnation-to-static ratios connect thermodynamics to Mach number through the isentropic relations. For isentropic (adiabatic, reversible) flow: T₀/T = 1 + (γ−1)/2 · M². The pressure and density ratios follow from the isentropic process relations: p₀/p = (T₀/T)^(γ/(γ−1)). These ratios have a clear physical story: as M increases, more of the flow's energy is in kinetic form, so the static (thermodynamic) temperature and pressure drop relative to their stagnation values. At M = 0, stagnation and static properties are identical — as they should be for a fluid at rest. At M = 1, T/T₀ = 2/(γ+1), the so-called **critical temperature ratio**, a landmark value that appears throughout compressible flow analysis.
 
-The power of stagnation properties as a working tool is that they are constant throughout an adiabatic nozzle or diffuser — no matter how the velocity changes. This means you can characterize an entire flow field by just two numbers: the stagnation state (T₀, p₀) and the local Mach number. Given M and the stagnation state, you can recover all local static properties. The approach is: (1) identify T₀ and p₀ from reservoir or inlet conditions, (2) use the Mach number relation of interest to find local M, (3) invert the isentropic ratios to find T, p, ρ. Every compressible flow calculation in nozzles, diffusers, and flow-with-area-change follows this three-step pattern.
+The power of stagnation properties as a working tool is that they stay constant through an isentropic nozzle or diffuser, no matter how the velocity changes (T₀ needs only adiabatic flow, but shocks and friction lower p₀). This means you can characterize an entire flow field by just two numbers: the stagnation state (T₀, p₀) and the local Mach number. Given M and the stagnation state, you can recover all local static properties. The approach is: (1) identify T₀ and p₀ from reservoir or inlet conditions, (2) use the Mach number relation of interest to find local M, (3) invert the isentropic ratios to find T, p, ρ. Every compressible flow calculation in nozzles, diffusers, and flow-with-area-change follows this three-step pattern.

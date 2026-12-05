@@ -22,7 +22,16 @@ status: validated
 # Absorption and Adsorption Refrigeration Cycles
 
 ## Core Idea
-Absorption cycles replace mechanical compression with heat-driven chemical separation (e.g., ammonia-water, lithium-bromide-water). A weak solution is heated in the generator to release refrigerant vapor; vapor cools in the condenser and expands to the evaporator, where it absorbs heat; concentrated solution returns to the generator via solution pump. Lower COP (0.5-0.8) than vapor-compression but enables waste heat recovery and reduced electric consumption.
+Absorption cycles replace mechanical compression with heat-driven chemical separation (e.g., ammonia-water, lithium-bromide-water). A refrigerant-rich (strong) solution is heated in the generator to release refrigerant vapor; vapor condenses in the condenser and expands to the evaporator, where it absorbs heat; the absorber takes the vapor back into solution, and the solution pump returns the strong solution to the generator. Lower COP (0.5-0.8) than vapor-compression but enables waste heat recovery and reduced electric consumption.
+
+## How It's Best Learned
+Draw the absorption cycle next to a vapor-compression cycle on one sheet, with the condenser, expansion valve and evaporator lined up, and box the absorber, solution pump and generator as the stand-in for the compressor. Then check one energy balance on the whole unit: generator heat plus evaporator heat plus pump work must equal the heat rejected at the absorber and condenser.
+
+## Common Misconceptions
+- A COP of 0.7 means an absorption chiller is far worse than an electric chiller with a COP of 4. (The two COPs divide cooling by different inputs, heat in one case and work in the other, so they cannot be compared without weighing the cost and quality of each input.)
+- The generator is where the cooling happens. (Cooling happens in the evaporator, as in any refrigerator; the generator takes in heat to drive refrigerant vapor out of the solution at high pressure.)
+- A lithium bromide-water chiller can cool below freezing. (In that pair the refrigerant is water, so the evaporator must stay above 0 °C; sub-freezing duty uses a pair such as ammonia-water.)
+- Absorption chillers run without electricity. (Most still need some electric power for the solution pump and for fans or cooling-water pumps, though far less than a compressor would use.)
 
 ## Questions
 

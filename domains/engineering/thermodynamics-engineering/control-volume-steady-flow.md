@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 A control volume is a fixed region in space through which fluid flows; the steady-flow assumption means properties at each point don't change with time, though they may vary spatially. The control volume energy equation balances inlet and outlet enthalpy, kinetic energy, and potential energy with heat and shaft work. This is the dominant approach in engineering practice for analyzing most flow devices.
 
+## How It's Best Learned
+Build a table of common devices (nozzle, diffuser, turbine, compressor, throttling valve, heat exchanger, mixing chamber) and, for each, mark which terms of Q̇ − Ẇ = ṁ[Δh + ΔV²/2 + gΔz] survive. Then work one example per row with steam-table values, writing the mass balance before the energy balance.
+
+## Common Misconceptions
+- Steady flow means the fluid's properties are the same at inlet and outlet. (Steady means properties at each fixed point do not change with time; they can differ greatly from inlet to outlet.)
+- A throttling valve lowers the enthalpy because the pressure drops. (With negligible heat transfer, work and kinetic energy change, a throttle keeps h constant; the pressure falls, and the temperature usually changes too.)
+- Kinetic energy terms can always be dropped. (They are small in most turbines and heat exchangers, but in nozzles and diffusers they dominate: 100 m/s carries 5 kJ/kg, while 1000 m/s carries 500 kJ/kg.)
+- Flow work must be added to the energy balance as a separate term. (Flow work Pv is already inside the enthalpy; adding it again counts it twice.)
+
 ## Questions
 
 ```yaml

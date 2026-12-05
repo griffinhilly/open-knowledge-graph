@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Transient processes in control volumes involve time-dependent mass and energy balances where system properties change with time. Applications include tank filling/emptying, vessel pressurization, and start-up transients in power systems. Energy balance requires dE_CV/dt = Q̇ - Ẇ + Σ(ṁ_in h_in) - Σ(ṁ_out h_out), accounting for accumulation terms.
 
+## How It's Best Learned
+Work the evacuated-tank fill first: for air from a 300 K supply line, m₂u₂ = m_in·h_in gives c_vT₂ = c_pT_in, so T₂ = 1.4 × 300 = 420 K. Then repeat with gas already in the tank at 300 K and see T₂ land between 300 and 420 K. Write the mass and energy balances side by side before integrating either one.
+
+## Common Misconceptions
+- An insulated tank filled from a supply line ends at the supply temperature. (Incoming gas carries enthalpy, including flow work, so an initially empty rigid tank ends hotter: T₂ = kT_in for an ideal gas with constant specific heats.)
+- In a draining tank, the exit enthalpy can be held at its initial value. (Gas leaves at the tank's current state, which changes as the tank empties, so h_out must be integrated or averaged; for an adiabatic tank, the gas left inside ideally expands isentropically.)
+- Uniform flow and uniform state mean the same thing. (Uniform flow means inlet and exit properties do not change with time; uniform state means the contents of the control volume are uniform at each instant, though that state can change over time.)
+
 ## Questions
 
 ```yaml

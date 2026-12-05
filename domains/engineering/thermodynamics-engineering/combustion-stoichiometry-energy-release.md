@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Combustion is exothermic oxidation of fuel; stoichiometric air (equivalence ratio φ = 1) completely burns fuel with no excess oxygen or incomplete products. Higher heating value (HHV) includes latent heat of water vapor condensation; lower heating value (LHV) assumes vapor remains gaseous. Energy released is the heat input Q_in for power and refrigeration cycles.
 
+## How It's Best Learned
+Balance methane in stoichiometric air, CH₄ + 2(O₂ + 3.76N₂) → CO₂ + 2H₂O + 7.52N₂, and confirm the mass air-fuel ratio of about 17.2. Redo it with 20% excess air to see 0.4 mol of O₂ appear in the products and φ fall to about 0.83. Then show that HHV minus LHV equals the latent heat of the 2 mol of product water, about 88 kJ per mol of fuel.
+
+## Common Misconceptions
+- Stoichiometric air is the oxygen the fuel needs. (Air is about 21% O₂ by mole, so each mole of O₂ brings about 3.76 mol of N₂; the stoichiometric air-fuel ratio counts that nitrogen too.)
+- A higher equivalence ratio means more air. (φ is based on the fuel-air ratio, so a higher φ means more fuel per unit of air; its inverse, λ, rises with excess air.)
+- Burning extra fuel beyond stoichiometric releases proportionally more energy. (Oxygen runs out, so part of the fuel leaves as CO, H₂ or unburned fuel, and the energy released per kilogram of fuel drops.)
+- HHV and LHV differ by the same fraction for every fuel. (The gap is the latent heat of the water formed, so it is larger for hydrogen-rich fuels and smaller for carbon-rich ones.)
+
 ## Questions
 
 ```yaml
@@ -76,4 +85,4 @@ The concept of **stoichiometric air** addresses the fact that practical combusti
 
 The **higher heating value (HHV)** and **lower heating value (LHV)** both measure the energy released per unit mass of fuel, but they differ in what they assume happens to the water produced. HHV — the "higher" value — accounts for the latent heat recovered when water vapor in the products condenses back to liquid. LHV treats the water as remaining as vapor, which is the realistic assumption for most engines where exhaust gases leave at temperatures well above condensation. The difference between HHV and LHV for a natural gas can be around 10%, so the choice matters significantly for efficiency calculations. Engineering datasheets almost always specify LHV for combustion engines; furnace and boiler efficiency ratings often use HHV.
 
-To connect combustion to cycle analysis, the energy released by combustion is the heat input Q_in that drives the thermodynamic cycle. For a gas turbine, Q_in is the enthalpy increase from the combustion chamber inlet to outlet; for a spark-ignition engine analyzed as a closed system, it is the heat added during the constant-volume (Otto cycle) or constant-pressure (Diesel cycle) process. Computing Q_in requires the fuel's heating value, the air-fuel ratio, and the mass flow rate through the system. The stoichiometric balance gives you the product composition; the heating value gives you the energy; the first law gives you what temperature rise results. These three tools together are the complete combustion analysis toolkit.
+To connect combustion to cycle analysis, the energy released by combustion is the heat input Q_in that drives the thermodynamic cycle. For a gas turbine, Q_in is the enthalpy increase from the combustion chamber inlet to outlet; for a piston engine analyzed as a closed system, it is the heat added during the constant-volume (Otto cycle) or constant-pressure (Diesel cycle) process. Computing Q_in requires the fuel's heating value, the air-fuel ratio, and the mass flow rate through the system. The stoichiometric balance gives you the product composition; the heating value gives you the energy; the first law gives you what temperature rise results. These three tools together are the complete combustion analysis toolkit.

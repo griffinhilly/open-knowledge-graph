@@ -27,7 +27,15 @@ status: validated
 # Exergy (Availability) Balance for Control Volumes
 
 ## Core Idea
-Exergy balance extends the second law to control volumes, quantifying the maximum useful work available from a stream or device relative to the environment. The exergy balance is Ėx_in - Ėx_out = Ẇ_useful,max - Ẇ_actual + T₀Ṡ_gen. Exergy destruction due to irreversibility determines true thermodynamic efficiency and identifies optimization opportunities.
+Exergy balance extends the second law to control volumes, quantifying the maximum useful work available from a stream or device relative to the environment. The exergy balance is Ėx_in - Ėx_out = Ẇ_actual + T₀Ṡ_gen, so the maximum useful work exceeds the actual work by the destruction: Ẇ_useful,max - Ẇ_actual = T₀Ṡ_gen. Exergy destruction due to irreversibility determines true thermodynamic efficiency and identifies optimization opportunities.
+
+## How It's Best Learned
+Work a throttling valve and an adiabatic turbine side by side with steam-table values. For each, compute the flow exergy change Δψ = Δh − T₀Δs, the actual work, and the destruction T₀ṁ(s_out − s_in), then check that exergy in minus exergy out equals work plus destruction. In the valve, the whole exergy drop is destruction.
+
+## Common Misconceptions
+- Exergy that leaves with an exhaust stream has been destroyed. (Exergy carried out by a stream or by heat is lost from the device but not destroyed; destruction is the T₀Ṡ_gen inside the boundary, and lost exergy might still be recovered elsewhere.)
+- Heat transfer carries exergy equal to the heat. (Heat Q̇ crossing a boundary at temperature T carries exergy Q̇(1 − T₀/T); heat at T₀ carries none.)
+- Flow exergy can be judged from enthalpy alone. (ψ also subtracts T₀(s − s₀); in throttling, h stays constant while ψ falls.)
 
 ## Questions
 

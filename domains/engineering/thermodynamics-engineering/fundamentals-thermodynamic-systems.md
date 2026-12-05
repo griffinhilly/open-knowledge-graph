@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A thermodynamic system is a defined region or quantity of matter chosen for analysis, with boundaries that may be rigid, movable, or semi-permeable. Systems are classified as closed (fixed mass), open (control volume with mass flow), or isolated based on energy and mass interactions with surroundings. Correctly identifying system boundaries and types is essential for applying conservation equations.
 
+## How It's Best Learned
+Draw two boundaries for a rigid tank being filled from a supply line. Around the tank alone, mass crosses and the system is open. Around the tank's final contents, including the gas still in the line, no mass crosses, but the line pushes that gas in and does boundary work on it. List what crosses each boundary and confirm both give the same final state.
+
+## Common Misconceptions
+- A closed system cannot exchange energy with its surroundings. (Closed means no mass crosses the boundary; heat and work still can.)
+- A system boundary has to be a physical wall. (Boundaries can be imaginary surfaces, such as the inlet plane of a pipe, and they can move or deform.)
+- An insulated tank is an isolated system. (Insulation stops heat, but if a stirrer does work on the contents or mass flows in, the system is not isolated.)
+
 ## Questions
 
 ```yaml

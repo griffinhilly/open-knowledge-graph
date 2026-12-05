@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The compressibility factor Z = PV/(nRT) characterizes deviation from ideal behavior. Generalized correlations plot Z versus reduced temperature (T_r = T/T_c) and reduced pressure (P_r = P/P_c) with acentric factor ω as a parameter. Lee-Kesler correlations extend single-component Z factors to property departures for accurate enthalpy and entropy calculations of real gases.
 
+## How It's Best Learned
+Work one state with generalized tables and the ideal-gas law side by side: propane at 400 K and 5 MPa. Compute T_r and P_r from the critical constants, read Z⁰ and Z¹ from Lee-Kesler tables, form Z = Z⁰ + ωZ¹, and compare the resulting molar volume with the ideal-gas value. Then lower the pressure step by step and watch Z climb back toward 1.
+
+## Common Misconceptions
+- A gas above its critical temperature behaves ideally. (Near T_r ≈ 1 and P_r ≈ 1, Z can be far below 1 even above T_c; Z approaches 1 mainly at low reduced pressure.)
+- The same pressure means the same deviation from ideal for every gas. (Deviation depends on the reduced state: 5 MPa is above propane's critical pressure but well below water's, which is about 22 MPa.)
+- Once Z is known, enthalpy can still come from ideal-gas tables. (A real-gas Z goes with enthalpy and entropy departures; at high reduced pressure the departure charts or Lee-Kesler tables must be used.)
+- The acentric factor measures molecular size. (ω measures how a substance's vapor pressure at T_r = 0.7 departs from that of simple spherical fluids, which mainly reflects molecular shape and polarity, not size.)
+
 ## Questions
 
 ```yaml

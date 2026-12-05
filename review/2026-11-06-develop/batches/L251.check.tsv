@@ -1,0 +1,118 @@
+domains/engineering/thermodynamics-engineering/absorption-refrigeration-cycles.md	how	2	0	ok
+domains/engineering/thermodynamics-engineering/absorption-refrigeration-cycles.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/absorption-refrigeration-cycles.md	old:core	1	1	fixed	Core Idea heated a "weak" solution in the generator (LiBr naming) while Q3, Q5 and the Explainer call that stream strong/refrigerant-rich (NH3 naming), and it skipped the absorber; now "refrigerant-rich (strong) solution" with the absorber step
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature-calculation.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature-calculation.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature-calculation.md	old:q:0:explanation	1	1	fixed	said AFT is maximized exactly at phi = 1; hedged to near-maximum, true peak slightly rich (answer "decreases" from 1.0 to 1.2 still right)
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature-calculation.md	old:q:4:answer	1	1	fixed	rich mixtures said to leave "unburned hydrocarbons"; rich equilibrium products are mainly CO and H2. Stem still frames the peak as exactly stoichiometric (complete-combustion model); left as is
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature-calculation.md	old:ex	1	1	fixed	"Preheating the reactants raises AFT proportionally": AFT does not scale in proportion to preheat; dropped "proportionally"
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/adiabatic-flame-temperature.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/availability-exergy-analysis-systems.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/availability-exergy-analysis-systems.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/brayton-cycle-intercooling-reheating.md	how	4	0	ok	recomputed: 397.7 -> 443.4 kJ/kg, 48.2% -> 44.9%, IC+RH+ideal regen 70.2% (IC+RH no regen 40.1%)
+domains/engineering/thermodynamics-engineering/brayton-cycle-intercooling-reheating.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/brayton-cycle-intercooling-reheating.md	old:core	2	2	fixed	intercooling credited to "exploiting polytropic efficiency" (it works because cooled gas has smaller specific volume); "Combined intercooling and reheating improve cycle thermal efficiency" is false without a regenerator (48% -> 40% ideal case)
+domains/engineering/thermodynamics-engineering/brayton-cycle-intercooling-reheating.md	old:q:0:explanation	1	1	fixed	isothermal compression given as "pT = constant"; it is Pv = constant
+domains/engineering/thermodynamics-engineering/brayton-cycle-intercooling-reheating.md	old:ex	1	1	fixed	"pT = constant rather than pT^γ = constant" -> Pv = constant rather than Pv^γ = constant
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	old:core	1	1	fixed	"IGCC plants exceed 50%": IGCC runs roughly 40-45%; natural-gas combined cycles are the >55% plants
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	old:q:0:explanation	1	1	fixed	said the ideal formula rises monotonically "only ... with unlimited turbine inlet temperature"; ideal efficiency rises with r_p at any fixed TIT, the peak needs component losses
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	old:q:4:explanation	1	1	fixed	55-60% called "close to the theoretical maximum"; Carnot between combustion temperature and ambient is about 80%
+domains/engineering/thermodynamics-engineering/brayton-gas-turbine-cycles.md	old:ex	1	1	fixed	55-60% vs 35-40% called "nearly double"; it is about 1.5 times
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	how	4	0	ok	P_sat 2.34 kPa at 20 C, 47.4 kPa at 80 C checked
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	q:4:explanation	1	0	ok
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	old:core	1	1	fixed	choking condition given as dP/dM = 0; dP/dM is nonzero at M = 1; choking is sonic throat flow at maximum mass flux
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	old:ex	2	2	fixed	same dP/dM = 0 claim; "as σ approaches zero, cavitation begins" contradicted its own σ_critical sentence
+domains/engineering/thermodynamics-engineering/cavitation-inception-vapor-formation.md	old:q:1:explanation	1	1	fixed	"σ = 0 is the inception threshold"; inception occurs at a positive, geometry-dependent σ_i. Explainer's "critical void fraction" for two-phase choking is loose; left
+domains/engineering/thermodynamics-engineering/chemical-equilibrium-reaction-analysis.md	how	4	0	ok
+domains/engineering/thermodynamics-engineering/chemical-equilibrium-reaction-analysis.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/chemical-exergy-fuel-combustion.md	how	2	0	ok
+domains/engineering/thermodynamics-engineering/chemical-exergy-fuel-combustion.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/chemical-exergy-fuel-combustion.md	old:ex	2	2	fixed	hydrogen e_ch/LHV given as 1.18 (that is HHV/LHV); e_ch about 236 vs LHV about 242 kJ/mol gives about 0.98. 40% thermal vs 35% exergy gap attributed to irreversibilities; both share the same work numerator, so the gap is LHV/e_ch only (40/1.04 = 38.5%)
+domains/engineering/thermodynamics-engineering/chemical-exergy-fuel-combustion.md	old:q:3:explanation	1	1	fixed	"higher for hydrogen"; about 0.98 for hydrogen
+domains/engineering/thermodynamics-engineering/chemical-exergy-fuel-combustion.md	old:q:1	1	1	fixed	answer key wrong: no option was right, since irreversibilities lower both efficiencies equally; stem now 38.5%, option C replaced with the LHV-vs-chemical-exergy reason, answer 2, explanation rewritten
+domains/engineering/thermodynamics-engineering/clausius-clapeyron-vapor-pressure.md	how	5	0	ok	recomputed: dP/dT 3.62 kPa/K (table 95-105 C: 3.63); integrated 120 C estimate 197.5 kPa vs table 198.67
+domains/engineering/thermodynamics-engineering/clausius-clapeyron-vapor-pressure.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/clausius-clapeyron-vapor-pressure.md	old:q:3:explanation	1	1	fixed	linear interpolation on a concave-up curve overestimates (chord lies above), not underestimates
+domains/engineering/thermodynamics-engineering/clausius-clapeyron-vapor-pressure.md	old:ex	1	1	fixed	same underestimates -> overestimates
+domains/engineering/thermodynamics-engineering/clausius-clapeyron-vapor-pressure.md	old:q:1:explanation	2	2	fixed	"For water uniquely" (Si, Ga, Bi also expand on freezing); pressure melting cited as why ice skating works (melting point drops only ~0.0075 K/atm); now hedged to glacier regelation and skating explicitly excluded
+domains/engineering/thermodynamics-engineering/combined-cycles-cogeneration.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/combined-cycles-cogeneration.md	mis	7	0	ok	0.38 + 0.33 x 0.62 = 58.5% checked
+domains/engineering/thermodynamics-engineering/combined-cycles-cogeneration.md	old:core	1	1	fixed	"HRSG replace the condenser"; the HRSG replaces the steam cycle's fired boiler, the condenser stays
+domains/engineering/thermodynamics-engineering/combined-gas-steam-cycles.md	how	4	0	ok	60 x 0.8 x 0.35 = 16.8 MW, 56.8% checked
+domains/engineering/thermodynamics-engineering/combined-gas-steam-cycles.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/combined-gas-steam-cycles.md	old:ex	1	1	fixed	venting exhaust said to discard "~30%" of fuel energy; for a ~40% gas turbine it is roughly 55-60% (matches Q1, Q3)
+domains/engineering/thermodynamics-engineering/combustion-stoichiometry-energy-release.md	how	5	0	ok	AFR 17.19, 0.4 mol O2, phi 0.833, HHV-LHV 88 kJ/mol checked
+domains/engineering/thermodynamics-engineering/combustion-stoichiometry-energy-release.md	mis	8	1	fixed	belief "releases more energy per kilogram of fuel" is a strawman (nobody expects per-kg yield to rise); reworded to "releases proportionally more energy", which the correction answers
+domains/engineering/thermodynamics-engineering/combustion-stoichiometry-energy-release.md	old:ex	1	1	fixed	paired "a spark-ignition engine" with constant-pressure (Diesel cycle) heat addition; now "a piston engine"
+domains/engineering/thermodynamics-engineering/compressibility-factor-generalized.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/compressibility-factor-generalized.md	mis	9	0	ok
+domains/engineering/thermodynamics-engineering/compressibility-factor-generalized.md	old:q:0	0	0	ok	writer flag: CO2 at 300 K, 10 MPa is a compressed liquid (T < 304 K, P > 6.7 MPa); Z ~ 0.21 checked; Q1 never calls it a gas, so no edit
+domains/engineering/thermodynamics-engineering/compressible-flow-thermodynamic-relations.md	how	3	0	ok	T* = 250 K, p*/p0 = 0.528 checked
+domains/engineering/thermodynamics-engineering/compressible-flow-thermodynamic-relations.md	mis	9	0	ok	rho0/rho at M = 0.3 is 1.046 (under 5%) checked
+domains/engineering/thermodynamics-engineering/compressible-flow-thermodynamic-relations.md	old:core	1	1	fixed	p0 said constant for adiabatic flow; only T0/h0 are, p0 needs isentropic flow (shocks, friction lower it)
+domains/engineering/thermodynamics-engineering/compressible-flow-thermodynamic-relations.md	old:ex	1	1	fixed	same p0 claim for any adiabatic nozzle or diffuser
+domains/engineering/thermodynamics-engineering/compressor-staging-multistage.md	how	5	0	ok	recomputed 364.3 / 293.1 / 273.3 kJ/kg, isothermal 238.7
+domains/engineering/thermodynamics-engineering/compressor-staging-multistage.md	mis	7	0	ok
+domains/engineering/thermodynamics-engineering/compressor-staging-multistage.md	old:q:0:options	1	1	fixed	distractor "8 bar (arithmetic mean)"; the arithmetic mean of 1 and 16 bar is 8.5
+domains/engineering/thermodynamics-engineering/compressor-staging-multistage.md	old:q:1:options	1	1	fixed	keyed option said cooling "reduces its temperature and density ... lower-density gas"; cooling at constant pressure raises density (its own explanation says denser)
+domains/engineering/thermodynamics-engineering/compressor-staging-multistage.md	old:ex	3	3	fixed	real compressor work said to lie between isothermal and isentropic, with isentropic the "maximum work" (a real adiabatic compressor needs more); "hot, dense gas" (hot gas is less dense); "cooler, lower-density gas" (it is denser)
+domains/engineering/thermodynamics-engineering/control-mass-first-law-applications.md	how	4	0	ok
+domains/engineering/thermodynamics-engineering/control-mass-first-law-applications.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/control-mass-first-law-applications.md	old:q:4:answer	1	1	fixed	listed turbines and nozzles as approximately constant-pressure devices; they have large pressure drops, enthalpy is used there because of flow work
+domains/engineering/thermodynamics-engineering/control-mass-first-law-applications.md	old:q:2:explanation	1	1	fixed	steady-flow turbine shaft work said to come from internal energy; it equals the enthalpy drop
+domains/engineering/thermodynamics-engineering/control-volume-steady-flow.md	how	2	0	ok
+domains/engineering/thermodynamics-engineering/control-volume-steady-flow.md	mis	9	0	ok	5 and 500 kJ/kg kinetic energy checked
+domains/engineering/thermodynamics-engineering/control-volume-transient-processes.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/control-volume-transient-processes.md	mis	7	0	ok
+domains/engineering/thermodynamics-engineering/critical-point-behavior-substances.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/critical-point-behavior-substances.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/critical-point-behavior-substances.md	old:q:0	1	1	fixed	answer key wrong: option C "single supercritical phase regardless of how high the pressure rises" is false, the melting line continues above Tc and CO2 at 50 C freezes at several thousand atm (~0.76 GPa by the Span-Wagner melting equation); key moved to B, explanation rewritten around "cannot be liquefied"
+domains/engineering/thermodynamics-engineering/critical-point-behavior-substances.md	old:q:3:explanation	1	1	fixed	"No matter how high the pressure ... remains a single supercritical fluid phase"; now "never condenses into a separate liquid", freezing noted
+domains/engineering/thermodynamics-engineering/critical-point-behavior-substances.md	old:ex	1	1	fixed	"no matter how high you raise the pressure, it remains a single phase"; same correction
+domains/engineering/thermodynamics-engineering/diesel-cycle-compression-ignition.md	how	4	0	ok	recomputed 58.5% / 68.5% / 63.2%
+domains/engineering/thermodynamics-engineering/diesel-cycle-compression-ignition.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/diesel-cycle-compression-ignition.md	old:core	1	1	fixed	cutoff ratio called "the fraction of stroke at constant pressure"; r_c = V3/V2 is a volume ratio >= 1 (also added the missing final period)
+domains/engineering/thermodynamics-engineering/diesel-cycle-compression-ignition.md	old:ex	1	1	fixed	same fraction claim; the stroke fraction is (r_c - 1)/(r - 1)
+domains/engineering/thermodynamics-engineering/diesel-cycle-compression-ignition.md	old:q:3:question	1	1	fixed	true/false keyed true while its first clause (r_c is the fraction of the power stroke) is false; stem now describes r_c as the volume ratio, key stays true
+domains/engineering/thermodynamics-engineering/entropy-balance-equations.md	how	4	0	ok	1.39 and 0.19 kW/K recomputed in kelvin
+domains/engineering/thermodynamics-engineering/entropy-balance-equations.md	mis	7	0	ok
+domains/engineering/thermodynamics-engineering/entropy-balance-equations.md	old:q:4:answer	1	1	fixed	heat entering at T_b = 300 K into a 500 K interior is impossible; temperatures swapped (boundary 500 K, interior 300 K)
+domains/engineering/thermodynamics-engineering/entropy-balance-equations.md	old:q:3:explanation	1	1	fixed	"adding entropy via work input"; work carries no entropy (and contradicted the new misconception); now Q_H/T_H >= Q_L/T_L via extra rejected heat
+domains/engineering/thermodynamics-engineering/entropy-balance-equations.md	old:ex	1	1	fixed	"These three terms together would give zero entropy change in a reversible process"; in a reversible process the transfer terms account for the whole change
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	how	4	0	ok	1.011 (constant cp) and 1.067 (s° table) kJ/kg·K recomputed
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	old:q:3:explanation	1	1	fixed	steam-table datum given as saturated liquid at 0 C; it is the triple point, 0.01 C
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	old:q:4:question	1	1	fixed	same datum, 0 C -> 0.01 C
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	old:q:1:explanation	1	1	fixed	not flagged by writer: said a real turbine's exit enthalpy is lower than isentropic; it is higher (less work extracted)
+domains/engineering/thermodynamics-engineering/entropy-calculation-properties.md	old:ex	3	3	fixed	datum 0 C -> 0.01 C; turbine exit enthalpy "lower" than isentropic (it is higher, as for a compressor; not flagged by writer); "ratio of actual to isentropic work" is only the turbine form
+domains/engineering/thermodynamics-engineering/exergy-balance-control-volume.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/exergy-balance-control-volume.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/exergy-balance-control-volume.md	old:core	1	1	fixed	balance Ex_in - Ex_out = W_max - W_actual + T0·S_gen counts destruction twice; now Ex_in - Ex_out = W_actual + T0·S_gen with W_max - W_actual = T0·S_gen
+domains/engineering/thermodynamics-engineering/exergy-destruction-irreversibility.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/exergy-destruction-irreversibility.md	mis	7	0	ok
+domains/engineering/thermodynamics-engineering/exergy-destruction-irreversibility.md	old:q:4:explanation	1	1	fixed	throttle and turbine said to both "conserve enthalpy (or nearly so)"; the turbine's enthalpy drops by its shaft work
+domains/engineering/thermodynamics-engineering/fuel-combustion-products-analysis.md	how	4	0	ok	propane 20% excess balance and 51 C dew point (P_v 13.3 kPa) recomputed
+domains/engineering/thermodynamics-engineering/fuel-combustion-products-analysis.md	mis	9	0	ok	stoichiometric methane dew point 59 C (P_v 19.3 kPa) recomputed
+domains/engineering/thermodynamics-engineering/fuel-combustion-products-analysis.md	old:q:0	2	2	fixed	keyed option and explanation said lean (high λ) means higher flame temperature; flame temperature peaks near stoichiometric and falls as the mixture leans; option and explanation reworded to the real tradeoff (cool, lean or staged flames burn out CO slowly); key unchanged
+domains/engineering/thermodynamics-engineering/fuel-combustion-products-analysis.md	old:q:3:explanation	1	1	fixed	"lean combustion raises flame temperature"; now thermal NOx peaks slightly lean, very lean cuts NOx but raises UHC (misfire); key false unchanged
+domains/engineering/thermodynamics-engineering/fundamentals-thermodynamic-systems.md	how	3	0	ok
+domains/engineering/thermodynamics-engineering/fundamentals-thermodynamic-systems.md	mis	6	0	ok
+domains/engineering/thermodynamics-engineering/gas-mixture-thermodynamics-daltons.md	how	4	0	ok	mass fractions 0.233 / 0.767 from 0.21/0.79 checked
+domains/engineering/thermodynamics-engineering/gas-mixture-thermodynamics-daltons.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/gas-mixture-thermodynamics-daltons.md	old:q:1:explanation	1	1	fixed	8314/28.84 given as 287; it is 288.3 (287 uses M = 28.97 with argon)
+domains/engineering/thermodynamics-engineering/gas-mixture-thermodynamics-daltons.md	old:ex	1	1	fixed	same 8314/28.84 arithmetic
+domains/engineering/thermodynamics-engineering/gas-mixtures-partial-pressures-daltons-law.md	how	2	0	ok
+domains/engineering/thermodynamics-engineering/gas-mixtures-partial-pressures-daltons-law.md	mis	7	0	ok	equal-mass H2/CO2: y_H2 = 0.956 checked
+domains/engineering/thermodynamics-engineering/gas-mixtures-partial-pressures-daltons-law.md	old:ex	1	1	fixed	0.79 x 101.3 kPa given as 79.6 kPa (it is 80.0) and O2 as 21.2 (21.3)
+domains/engineering/thermodynamics-engineering/gas-mixtures-partial-pressures-daltons-law.md	old:q:4:answer	1	1	fixed	entropy evaluated at partial pressure plus "the mixing term" counts mixing twice
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	how	4	0	ok
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	mis	8	0	ok
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	old:core	1	1	fixed	"one composition can vary freely at fixed T and P" for a binary two-phase system; F = 2, so T and P fix both phase compositions
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	old:q:0	1	1	fixed	answer key wrong: option A (nothing remains free) is correct and the explanation called it the misconception; key moved to A, explanation rewritten (lever rule amounts are not counted)
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	old:q:2:explanation	1	1	fixed	said compositions still need fixing after T and P; T plus P, or T plus one composition, sets both phases
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	old:q:4:answer	1	1	fixed	said each of the C new equality constraints removes a degree of freedom; a new phase also adds C - 1 composition variables, net loss 1
+domains/engineering/thermodynamics-engineering/gibbs-phase-rule-multicomponent.md	old:ex	2	2	fixed	"Fix T and P and you still have freedom to vary composition" (only overall composition/phase amounts); azeotrope given F = 2, the extra x = y condition leaves F = 1

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Adiabatic flame temperature is the maximum temperature achievable in a combustion process, limited by energy balance and product dissociation. For stoichiometric combustion with no preheating: ΣH_reactants = ΣH_products at T_flame. Real flames are cooler due to incomplete mixing, heat losses, and dissociation of products into simpler molecules at high temperature.
 
+## How It's Best Learned
+First compute the flame temperature for stoichiometric methane in air, assuming complete combustion to CO₂ and H₂O. Then allow one dissociation reaction, CO₂ ⇌ CO + ½O₂: at a guessed temperature, solve its K_p equation for the CO fraction, recheck the energy balance, and iterate. Compare both answers with an equilibrium code such as NASA CEA, which includes every species.
+
+## Common Misconceptions
+- Dissociation makes a flame hotter because the molecules break apart violently. (Breaking CO₂ and H₂O into smaller species absorbs energy, so dissociation lowers the flame temperature.)
+- Excess air raises the flame temperature by supplying more oxygen. (The extra N₂ and O₂ add heat capacity without adding fuel energy, so the products end up cooler.)
+- Pressure has no effect on the equilibrium flame temperature. (Higher pressure suppresses dissociation reactions that increase the number of gas moles, such as CO₂ ⇌ CO + ½O₂, so the flame temperature rises somewhat.)
+- The higher heating value is the right energy release for a flame calculation. (At flame temperatures the product water stays as vapor, so the energy balance must use water-vapor enthalpies, which corresponds to the lower heating value.)
+
 ## Questions
 
 ```yaml
