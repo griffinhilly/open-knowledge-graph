@@ -19,7 +19,15 @@ status: validated
 # Causal Inference in Neural Research
 
 ## Core Idea
-Neuroimaging reveals correlations between brain activity and behavior, but doesn't establish causation. Only interventional methods—TMS, lesions, pharmacology, optogenetics—can determine whether a brain region is necessary or sufficient for a function. Single dissociations (region X damage impairs only function Y) show necessity; double dissociations (patient A loses Y but not X; patient B shows opposite) show functional independence. Null results from TMS or lesions are equally informative, showing regions aren't necessary for tested functions.
+Neuroimaging reveals correlations between brain activity and behavior, but doesn't establish causation. Only interventional methods—TMS, lesions, pharmacology, optogenetics—can determine whether a brain region is necessary or sufficient for a function. Single dissociations (region X damage impairs only function Y) show necessity; double dissociations (patient A loses Y but not X; patient B shows opposite) show functional independence. Null results from TMS or lesions are weaker evidence: they suggest a region may not be necessary for the tested function, but too weak a stimulation, compensation by other regions or an insensitive task can also produce them.
+
+## How It's Best Learned
+Take one claim, such as "dorsolateral prefrontal cortex is needed for holding items in working memory," and build an evidence grid. Rows are fMRI, TMS and lesion studies; columns are what each can show (association, necessity, timing) and one alternative explanation it cannot rule out. Then sketch the second patient group you would need to turn a single dissociation into a double dissociation.
+
+## Common Misconceptions
+- A region that activates in fMRI must be needed for the task. (Activation shows association; a region can be active without being necessary, and only perturbation methods test necessity.)
+- TMS can test any brain region. (Standard TMS mainly reaches cortex near the scalp; deep structures such as the hippocampus and amygdala are largely out of its reach.)
+- A single dissociation shows that two functions rely on separate systems. (The impaired task may just be harder and more vulnerable to any damage; a double dissociation is needed to rule out that explanation.)
 
 ## Questions
 

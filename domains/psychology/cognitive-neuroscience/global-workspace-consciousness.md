@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Global workspace theory proposes consciousness arises when information enters a global workspace—a network of prefrontal and parietal regions—broadcasting it widely for reasoning, planning, and verbal report. The workspace has limited capacity (bottleneck), enabling only one conscious thought at a time. Information in the workspace becomes consciously accessible and influences multiple cognitive systems. This explains attentional blink, consciousness of goals we can't execute, and the dissociation between conscious access and unconscious processing.
 
+## How It's Best Learned
+Run an attentional blink demo: a stream of letters at about 10 per second with two digits hidden in it, varying the gap between the digits. Plot how often the second digit is reported at each gap and find the dip between roughly 200 and 500 ms. Explain the dip in workspace terms. Then contrast it with masked priming, where a word too brief to be seen still speeds responses to a related word.
+
+## Common Misconceptions
+- Information that never becomes conscious is not processed at all. (Unseen stimuli can still be processed at sensory and even meaning levels; in masked priming, words that are never reported still speed later responses.)
+- The global workspace is a single brain region where consciousness happens. (In the theory, it is a network of long-range connections, centered on prefrontal and parietal cortex, that broadcasts information to many specialized systems.)
+- Global workspace theory is the settled scientific account of consciousness. (It is one of several leading theories; rivals such as integrated information theory and recurrent processing theory make different predictions, and tests between them are ongoing.)
+
 ## Questions
 
 ```yaml

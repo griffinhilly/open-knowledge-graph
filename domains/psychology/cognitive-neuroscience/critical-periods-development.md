@@ -21,7 +21,15 @@ status: validated
 # Critical Periods in Neural Development
 
 ## Core Idea
-Critical periods are developmental windows during which experience has disproportionate effects on circuit development. During critical periods, activity-dependent plasticity is elevated and experience refines or eliminates synaptic connections. Critical periods close when GABAergic inhibition matures, perineuronal nets stabilize synapses, and plasticity declines. Closing involves biological mechanisms that can be experimentally reversed, suggesting the mature brain retains potential for renewed plasticity under appropriate conditions.
+Critical periods are developmental windows during which experience has disproportionate effects on circuit development. During critical periods, activity-dependent plasticity is elevated and experience refines or eliminates synaptic connections. Critical periods open when GABAergic inhibition reaches a threshold level and close as inhibitory circuits mature further, perineuronal nets stabilize synapses, and plasticity declines. Closing involves biological mechanisms that can be experimentally reversed, suggesting the mature brain retains potential for renewed plasticity under appropriate conditions.
+
+## How It's Best Learned
+Work through the kitten eyelid-suture experiment as a prediction exercise. Draw an ocular dominance histogram (visual cortex cells grouped by which eye drives them) for a normal kitten. Then sketch it for a kitten with one eye closed during the critical period, and for an adult cat given the same closure. Finally, annotate a plasticity-versus-age curve with the brakes that close the window and the adult manipulations that reopen it.
+
+## Common Misconceptions
+- Once a critical period closes, the circuit can no longer change. (Adult circuits stay plastic, though less so; in animal studies, reducing inhibition or breaking down perineuronal nets can partly reopen ocular dominance plasticity.)
+- There is one critical period for the whole brain. (Each system has its own timing; sensory systems tend to close earlier than higher-order ones, and prefrontal circuits keep refining into the mid-20s.)
+- During a critical period, extra stimulation produces a better brain. (The window makes circuits depend on normal patterned input, such as balanced input from both eyes; deprivation clearly harms, but there is little evidence that stimulation beyond typical experience adds benefit.)
 
 ## Questions
 

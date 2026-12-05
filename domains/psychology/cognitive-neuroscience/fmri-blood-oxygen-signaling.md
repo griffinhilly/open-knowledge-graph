@@ -21,7 +21,15 @@ status: validated
 # Functional MRI and BOLD Imaging
 
 ## Core Idea
-fMRI detects brain activity by measuring blood oxygen-level-dependent (BOLD) signals—blood oxygenation increases when neurons consume oxygen during task performance. This allows millisimeter-scale spatial mapping of which brain regions activate during perception, cognition, and action. While fMRI has excellent spatial resolution, its temporal resolution is limited to seconds, making it better suited for identifying where cognitive functions occur than when they occur.
+fMRI detects brain activity by measuring blood oxygen-level-dependent (BOLD) signals—local blood oxygenation rises during task performance because neural activity triggers an increase in blood flow that exceeds the extra oxygen consumed. This allows millimeter-scale spatial mapping of which brain regions activate during perception, cognition, and action. While fMRI has excellent spatial resolution, its temporal resolution is limited to seconds, making it better suited for identifying where cognitive functions occur than when they occur.
+
+## How It's Best Learned
+Build a predicted BOLD response by hand. Draw brief neural events once every 2 seconds for 20 seconds, then rest. Draw one hemodynamic response peaking about 5 seconds after an event, place a copy at each event, and add the copies up. Compare the summed curve with the response to a single event to see why block designs give large signals and why events 200 ms apart cannot be told apart.
+
+## Common Misconceptions
+- The BOLD signal rises because active neurons use up oxygen. (Activity triggers an increase in blood flow that exceeds the extra oxygen used, so local deoxyhemoglobin falls and the signal rises.)
+- fMRI records neurons firing. (It measures a vascular signal linked to neural activity, which is delayed and spread out over several seconds.)
+- The colored blobs on an fMRI map are the only parts of the brain working during the task. (The whole brain is active all the time; the map shows where activity differed between two conditions enough to pass a statistical threshold.)
 
 ## Questions
 

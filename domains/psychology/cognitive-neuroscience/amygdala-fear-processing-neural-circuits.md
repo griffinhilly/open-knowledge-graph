@@ -25,7 +25,15 @@ status: validated
 # Amygdala Fear Processing and Threat Circuits
 
 ## Core Idea
-The amygdala rapidly evaluates threat from sensory input through thalamic and cortical pathways, triggering autonomic and behavioral responses through connections to hypothalamus and periaqueductal gray. The lateral amygdala receives sensory information and learns stimulus-outcome associations via long-term potentiation, while the central amygdala coordinates emotional output. The basal amygdala inhibits fear responses, enabling extinction learning.
+The amygdala rapidly evaluates threat from sensory input through thalamic and cortical pathways, triggering autonomic and behavioral responses through connections to hypothalamus and periaqueductal gray. The lateral amygdala receives sensory information and learns stimulus-outcome associations via long-term potentiation, while the central amygdala coordinates emotional output. Neurons in the basal amygdala, with input from ventromedial prefrontal cortex, help inhibit fear responses during extinction learning.
+
+## How It's Best Learned
+Make a table with one column each for the lateral, central and basal nuclei, and rows for inputs, job and outputs. Then use it to predict two lesion results. A rat with lateral amygdala damage gets tone-shock pairings and should fail to learn the link. A rat with central amygdala damage gets the same pairings and should lose the freezing and heart-rate response.
+
+## Common Misconceptions
+- The fast thalamic "low road" gives the amygdala a detailed picture of the threat. (It carries crude, coarse information; the detailed identification arrives later through the cortical route.)
+- Extinction weakens or deletes the lateral amygdala's threat memory. (In this circuit model, extinction adds a new inhibitory memory that competes with the original trace, so fear can return in a new context or after time passes.)
+- The amygdala controls fear on its own. (The ventromedial prefrontal cortex sends input that supports extinction, so prefrontal function affects how well a learned fear is held down.)
 
 ## Questions
 

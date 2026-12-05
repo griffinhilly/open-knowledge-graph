@@ -21,7 +21,15 @@ status: validated
 # The Amygdala and Fear Conditioning
 
 ## Core Idea
-The amygdala learns rapidly and implicitly to associate neutral stimuli with threat, mediating fear responses including freezing, avoidance, and autonomic arousal. The basolateral amygdala encodes conditioned stimulus-unconditioned stimulus associations, while the central amygdala triggers defensive responses. Amygdala-dependent learning is extremely persistent—extinction creates inhibition rather than erasing the original association—explaining why phobias and trauma memories are so treatment-resistant.
+The amygdala learns rapidly and implicitly to associate neutral stimuli with threat, mediating fear responses including freezing, avoidance, and autonomic arousal. The basolateral amygdala encodes conditioned stimulus-unconditioned stimulus associations, while the central amygdala triggers defensive responses. Amygdala-dependent learning is extremely persistent—extinction creates inhibition rather than erasing the original association—explaining why phobias and trauma memories can return even after successful treatment.
+
+## How It's Best Learned
+Draw the circuit as a flowchart: tone and shock inputs meet in the basolateral amygdala, which drives the central amygdala, which fans out to freezing, heart rate and stress hormones. Then run a rat through three sessions on paper. Pair tone and shock in box A, play the tone alone in box B until freezing stops, then play the tone in box A again. Predict whether freezing returns, and say which memory explains it.
+
+## Common Misconceptions
+- Extinction erases the fear memory, so a fully extinguished fear should not come back. (Extinction builds a new inhibitory memory while the original association survives, which is why fear can return after time passes, in a new context or after stress.)
+- Knowing that a stimulus predicts danger and showing a fear response to it are the same memory. (They can come apart: patients with amygdala damage can report which stimulus predicted the aversive event yet show no conditioned skin-conductance response, while patients with hippocampal damage show the reverse pattern.)
+- The amygdala handles fear and nothing else. (It also responds to rewarding, novel and socially important stimuli; fear conditioning is its best-studied function.)
 
 ## Questions
 

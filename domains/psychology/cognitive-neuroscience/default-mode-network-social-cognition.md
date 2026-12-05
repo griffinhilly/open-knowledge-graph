@@ -21,7 +21,16 @@ status: validated
 # Default-Mode Network and Self/Social Cognition
 
 ## Core Idea
-The default-mode network (dmN)—comprising medial prefrontal cortex, posterior cingulate, and temporoparietal regions—activates during self-referential thinking and mentalizing about others. It deactivates during demanding external cognitive tasks. Functional connectivity within the dmN at rest predicts social ability and individual differences in self-knowledge and perspective-taking capacity.
+The default-mode network (DMN)—comprising medial prefrontal cortex, posterior cingulate, and temporoparietal regions—activates during self-referential thinking and mentalizing about others. It deactivates during demanding external cognitive tasks. Some studies report that functional connectivity within the DMN at rest relates to social ability and to individual differences in self-knowledge and perspective-taking, though the findings are mixed.
+
+## How It's Best Learned
+Compare two short blocks on yourself: counting backward by sevens, then judging whether trait words such as "patient" or "curious" describe you. Predict which DMN nodes rise and fall in each block. Then sketch what a task-minus-rest contrast would show for the counting block, and see why the network was first found as "deactivation." Finish by marking mPFC, PCC and TPJ on medial and lateral brain views.
+
+## Common Misconceptions
+- The default-mode network is the brain's idle "off" state. (It is active during internally directed thought, such as remembering, imagining the future and thinking about other people.)
+- "Deactivation" during a task means the DMN shuts down. (It means DMN activity is lower during the task than at rest; the regions remain active, just less so.)
+- The DMN and the mentalizing network are the same thing. (They overlap heavily in mPFC and TPJ, but the DMN also supports autobiographical memory and future simulation and contains subsystems with distinct roles.)
+- High resting-state connectivity between two DMN regions means they are directly wired together. (Functional connectivity is a correlation of slow signal fluctuations; it can arise through indirect paths and does not show anatomical connections.)
 
 ## Questions
 
@@ -49,7 +58,7 @@ The default-mode network (dmN)—comprising medial prefrontal cortex, posterior 
 - question: "Resting-state DMN activity is merely background noise reflecting the brain's idling metabolic processes, with no meaningful relationship to cognitive abilities."
   type: true-false
   answer: false
-  explanation: "This was the initial interpretation and it turned out to be wrong. Resting-state functional connectivity within the DMN — how synchronously its regions fluctuate together at rest — predicts individual differences in social cognition: higher within-network connectivity is associated with better theory-of-mind performance and greater social-emotional sensitivity. Far from noise, resting DMN activity reflects the state of the social brain's default operating mode."
+  explanation: "This was the initial interpretation and it turned out to be wrong. Resting-state functional connectivity within the DMN — how synchronously its regions fluctuate together at rest — has been linked to individual differences in social cognition: some studies associate higher within-network connectivity with better theory-of-mind performance and greater social-emotional sensitivity. Far from noise, resting DMN activity reflects the state of the social brain's default operating mode."
 
 - question: "Disrupted DMN connectivity is associated with multiple psychiatric conditions, including abnormal mPFC-PCC connectivity in depression and TPJ hypoconnectivity in autism spectrum disorder."
   type: true-false
@@ -70,7 +79,7 @@ When researchers asked what participants were actually thinking during DMN activ
 
 The DMN's relationship to your prerequisite concept — the mentalizing network — is one of substantial overlap. The mPFC is centrally involved in attributing mental states to self and others; the TPJ is particularly active when tracking what another person believes; the temporal poles integrate biographical and social knowledge. What the DMN concept adds is the broader functional architecture: mentalizing doesn't happen as an isolated module but as part of a network that also handles **autobiographical memory retrieval**, **future simulation**, **moral reasoning**, and **self-referential judgment**. These functions are deeply intertwined because thinking about others' minds draws on the same simulative machinery that represents one's own future states and past experiences.
 
-**Resting-state functional connectivity** within the DMN — how synchronously these regions fluctuate together when no task is given — predicts individual differences in social cognition: people with higher within-network connectivity tend to perform better on theory-of-mind tasks and show greater social-emotional sensitivity. This makes the DMN one of the most tractable brain predictors of social ability measured outside the scanner. The flip side is that disrupted DMN connectivity is a consistent finding across several psychiatric conditions: in **autism spectrum disorder**, TPJ hypoconnectivity corresponds to mentalizing difficulties; in **depression**, abnormal mPFC-PCC connectivity corresponds to ruminative self-focus; in **schizophrenia**, disrupted DMN dynamics are linked to impaired self-monitoring and reality testing.
+**Resting-state functional connectivity** within the DMN — how synchronously these regions fluctuate together when no task is given — has been linked to individual differences in social cognition: some studies find that people with higher within-network connectivity perform better on theory-of-mind tasks and show greater social-emotional sensitivity, though results are mixed. The flip side is that disrupted DMN connectivity has been reported across several psychiatric conditions: in **autism spectrum disorder**, TPJ hypoconnectivity corresponds to mentalizing difficulties; in **depression**, abnormal mPFC-PCC connectivity corresponds to ruminative self-focus; in **schizophrenia**, disrupted DMN dynamics are linked to impaired self-monitoring and reality testing.
 
 One important nuance is that the DMN is not a unitary system but a set of subsystems with somewhat distinct roles. The mPFC preferentially represents self and socially proximate others; the PCC tracks contextual relevance and shifts between self-relevant and external attention; the hippocampal formation, closely connected to the DMN, provides the episodic scaffolding for simulation. Understanding the DMN thus connects upward to consciousness theory (your prerequisite on global workspace), inward to memory systems, and outward to social neuroscience — it sits at the intersection of multiple large questions about what makes human cognition distinctively social and temporally extended.
 

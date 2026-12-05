@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Broca's area (inferior frontal cortex) implements speech production and syntactic processing, while Wernicke's area (superior temporal cortex) implements speech comprehension and semantic access. Broca's aphasia produces non-fluent, agrammatic speech with relatively preserved comprehension; Wernicke's aphasia produces fluent but meaningless speech with impaired comprehension. These areas are hubs within larger language networks rather than isolated functional modules.
 
+## How It's Best Learned
+Compare transcripts of a Broca's patient and a Wernicke's patient describing the same picture, such as the Cookie Theft scene used in aphasia testing. List what each keeps and loses: function words, content words, fluency and meaning. Then build a table with rows for Broca's, Wernicke's and conduction aphasia and columns for fluency, comprehension and repetition, and fill in each cell.
+
+## Common Misconceptions
+- Broca's aphasia is a problem moving the mouth. (It is a language disorder: patients also struggle with grammar in writing and with understanding complex sentences, which a pure motor problem would not explain.)
+- Wernicke's aphasia patients know their speech is garbled. (They often seem unaware of their errors, because the comprehension problem also affects monitoring of their own speech.)
+- Damage confined to Broca's area produces lasting Broca's aphasia. (Lesions limited to Broca's area often cause milder or temporary deficits; persistent Broca's aphasia usually involves larger lesions that extend beyond it.)
+- Broca's area handles production and Wernicke's area handles comprehension, with no overlap. (Broca's area is also active during comprehension of complex syntax, and temporal regions contribute to production.)
+
 ## Questions
 
 ```yaml

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Attention is implemented by three distributed networks: the dorsal attention network (frontal eye fields, intraparietal sulcus) for voluntary goal-directed attention, the ventral attention network (temporoparietal junction, ventral prefrontal cortex) for stimulus-driven reorienting to salient events, and the salience network (anterior insula, anterior cingulate) for filtering task-relevant information. These networks interact dynamically to prioritize information according to current goals and external salience.
 
+## How It's Best Learned
+Anchor the networks to a spatial cueing task. A central arrow tells you where the target will probably appear, and following it is voluntary orienting (dorsal network). On invalid trials the target appears at the uncued spot, and shifting to it is reorienting (ventral network). For each trial type, name the network doing most of the work, then mark FEF, IPS, TPJ and anterior insula on a brain diagram.
+
+## Common Misconceptions
+- Attention is one mechanism housed in one brain area. (Separate networks handle voluntary orienting, stimulus-driven reorienting and salience detection, so damage can impair one kind of attention while sparing others.)
+- The dorsal and ventral attention networks are the same as the dorsal and ventral visual streams. (The visual streams are perceptual pathways for "where/how" and "what"; the attention networks are frontoparietal systems for directing and redirecting attention.)
+- Any bright or loud event reorients attention through the ventral network. (The ventral network responds most strongly to unexpected events that matter for the current task; salient but irrelevant distractors produce weaker reorienting.)
+- Hemispatial neglect is a loss of vision on one side. (Neglect is a failure to attend to one side of space, most often the left after right-hemisphere damage; the visual pathways for that side can be intact.)
+
 ## Questions
 
 ```yaml

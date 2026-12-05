@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 The dorsal visual pathway, from V1 through parietal cortex, specializes in transforming visual information into action and navigation. It encodes object location relative to the observer and body, guides reaching and grasping movements, and maintains spatial maps for eye movements and navigation. Unlike the ventral stream's object identity representations, dorsal stream coding is egocentric and action-centered.
 
+## How It's Best Learned
+Take one reach for a cup and describe the cup's position in three frames: relative to where your eyes point, relative to your head, and relative to your hand. Then move only your eyes and note which of the three descriptions changes. That exercise shows why parietal cortex must convert coordinates. Finish by placing AIP (grasp shaping) and LIP (eye-movement priority) on a parietal diagram.
+
+## Common Misconceptions
+- The dorsal and ventral streams code space the same way. (The dorsal stream codes location relative to the body for action, while the ventral stream builds object representations that hold across viewpoints.)
+- Posterior parietal cortex is one uniform spatial area. (Its subregions specialize, with AIP shaping the grasp and LIP holding priority maps for eye movements.)
+- Grasping is immune to visual illusions. (Some studies find grip size resists size illusions that fool perception, but others find grasping affected as well, and the size of the dissociation is debated.)
+
 ## Questions
 
 ```yaml
@@ -47,7 +55,7 @@ The dorsal visual pathway, from V1 through parietal cortex, specializes in trans
     - "The person reports the disk looks normal AND grip aperture is accurate — the illusion is too weak to affect either stream"
     - "The person opens their grip wider but reports no size distortion — the dorsal stream overrides ventral perception"
   answer: 1
-  explanation: "Grasping uses the dorsal stream's online egocentric calculations, which are based on the actual retinal geometry, not the ventral stream's perceptual interpretation that the illusion distorts. So the illusion fools conscious perception (ventral) but not grip scaling (dorsal). This is exactly the pattern observed in experiments using the Ebbinghaus illusion — a real-world demonstration that what you 'see' and what your hand 'knows' can diverge."
+  explanation: "Grasping uses the dorsal stream's online egocentric calculations, which are based on the actual retinal geometry, not the ventral stream's perceptual interpretation that the illusion distorts. So the illusion fools conscious perception (ventral) but not grip scaling (dorsal). This is the pattern Aglioti and colleagues reported in 1995 using the Ebbinghaus illusion, a demonstration that what you 'see' and what your hand 'knows' can diverge, though later studies dispute how strong the dissociation is."
 
 - question: "Dorsal stream spatial representations persist across days, giving the brain a stable allocentric map of where objects are in the environment."
   type: true-false
@@ -73,4 +81,4 @@ The pathway runs from V1 through motion- and depth-sensitive intermediate areas 
 
 The critical distinction between dorsal and ventral stream coding is **reference frame**. Ventral stream representations are largely allocentric — objects are identified independently of where you are. Dorsal stream representations are egocentric — locations are encoded relative to the observer's body, in the coordinate frame that matters for action. Your hand doesn't care that the cup is 20 cm from the plate; it needs to know the cup is 40 cm in front of your shoulder. This egocentric frame is also transient: dorsal spatial representations update continuously as you move and are discarded once the action is complete, unlike ventral object memories that persist across time and viewpoint.
 
-The cleanest evidence for this dissociation comes from neurological double dissociations. Patients with ventral stream damage (**visual agnosia**) cannot recognize objects — they can't name a cup or describe its function — but reach for it with correctly scaled grip aperture and accurate trajectory. Patients with dorsal stream damage (**optic ataxia**, typically from posterior parietal lesions) can recognize objects and describe them but reach with misguided arm movements and incorrect grip. Each stream can function independently of the other, and each fails independently when damaged. Optic ataxia also explains why optical illusions that distort conscious size perception often fail to fool your grasp — because grasping uses the dorsal stream's egocentric online calculations, not the ventral stream's perceptual representations that the illusion exploits.
+The cleanest evidence for this dissociation comes from neurological double dissociations. Patients with ventral stream damage (**visual agnosia**) cannot recognize objects — they can't name a cup or describe its function — but reach for it with correctly scaled grip aperture and accurate trajectory. Patients with dorsal stream damage (**optic ataxia**, typically from posterior parietal lesions) can recognize objects and describe them but reach with misguided arm movements and incorrect grip. Each stream can function independently of the other, and each fails independently when damaged. The same division has been used to explain reports from healthy participants that some illusions which distort conscious size perception fool the grasp less: on this account, grasping uses the dorsal stream's egocentric online calculations, not the ventral stream's perceptual representations that the illusion exploits. How strong this grasp-perception dissociation is remains debated.

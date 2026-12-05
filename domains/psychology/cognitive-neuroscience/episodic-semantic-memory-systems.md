@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Episodic memory for specific events depends on hippocampus and medial temporal lobe, while semantic memory for facts and concepts depends on distributed neocortical networks. These systems can dissociate in amnesia: hippocampal damage prevents forming new episodes while preserving semantic knowledge. The anterior temporal lobe appears to be a semantic hub linking representations across modalities and time, integrating features from visual, auditory, motor, and emotional cortices into unified concepts.
 
+## How It's Best Learned
+List five things you know about your last birthday and sort each into episodic (who was there, what happened) or semantic (your date of birth, what a birthday is). Then fill a two-by-two table with columns for hippocampal amnesia and semantic dementia and rows for "recalls last week's events" and "knows what a camel is." Predict which cells fail, and check that the pattern forms a double dissociation.
+
+## Common Misconceptions
+- Amnesia wipes out all memory. (Hippocampal amnesia mainly blocks forming new episodic memories; old facts, language and skills usually remain, and new skills can still be learned.)
+- Semantic memories live in the hippocampus too, just more firmly. (Semantic knowledge is spread across the neocortex with the anterior temporal lobe as a hub, which is why semantic dementia erodes meaning while recent episodes can be spared.)
+- Episodic and semantic memory never interact. (Repeated episodes can turn into general knowledge over time, and recalling an event draws on semantic knowledge to make sense of it.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +51,7 @@ Episodic memory for specific events depends on hippocampus and medial temporal l
     - "That episodic and semantic memory are neurobiologically distinct systems that can be independently damaged"
     - "That forgetting concepts is a consequence of forgetting the episodes in which they were learned"
   answer: 2
-  explanation: "A double dissociation — Case A loses episodic but not semantic, Case B loses semantic but not episodic — is the strongest evidence that the two systems are genuinely distinct rather than versions of the same process. Semantic dementia specifically implicates the anterior temporal lobe (the semantic hub) while sparing hippocampal-dependent episodic memory. Option D gets the causation backwards: semantic knowledge is not derived from episodes; it is a separate representational system. Options A and B treat the difference as quantitative, missing the architectural point."
+  explanation: "A double dissociation — Case A loses episodic but not semantic, Case B loses semantic but not episodic — is the strongest evidence that the two systems are genuinely distinct rather than versions of the same process. Semantic dementia specifically implicates the anterior temporal lobe (the semantic hub) while sparing hippocampal-dependent episodic memory. Option D does not fit: in semantic dementia, memory for recent episodes is relatively spared, so the loss of concepts does not come from forgetting the episodes in which they were learned. Options A and B treat the difference as quantitative, missing the architectural point."
 
 - question: "A patient with hippocampal damage who can no longer form new episodic memories also cannot acquire any new factual knowledge."
   type: true-false
@@ -69,7 +77,7 @@ From your prerequisites on long-term memory types and hippocampal function, you 
 
 **Semantic memory** is memory for facts, concepts, and general knowledge stripped of autobiographical context: knowing that Paris is the capital of France, that mammals are warm-blooded, or that the word "dog" refers to a category of animals. Semantic knowledge does not require remembering *when* you learned it — in fact, highly consolidated semantic memories feel as though they were always known. This knowledge is stored not in a single structure but in distributed neocortical networks, with sensory and motor cortices retaining the modality-specific features (what a dog looks like, sounds like, moves like) and the **anterior temporal lobe** functioning as a hub that binds these distributed features into a unified, amodal concept.
 
-The dissociation between these systems is most clearly demonstrated in amnesic patients. The famous patient H.M., following bilateral hippocampal removal, lost the ability to form new episodic memories but retained substantial semantic knowledge acquired before surgery, and could still acquire new semantic facts across many repetitions — though without remembering the learning episodes. Semantic dementia, by contrast, selectively damages anterior temporal lobe, producing loss of conceptual knowledge (patients lose the *meaning* of words and objects) while episodic memory for recent events can be relatively spared. These double dissociations — cases where each system can be damaged independently — are the gold standard evidence that episodic and semantic memory are neurobiologically distinct systems rather than strong versus weak versions of a single process.
+The dissociation between these systems is most clearly demonstrated in amnesic patients. The famous patient H.M., following bilateral removal of medial temporal lobe tissue (including the amygdala and much of the hippocampus), lost the ability to form new episodic memories but retained substantial semantic knowledge acquired before surgery, and could still acquire new semantic facts across many repetitions — though without remembering the learning episodes. Semantic dementia, by contrast, selectively damages anterior temporal lobe, producing loss of conceptual knowledge (patients lose the *meaning* of words and objects) while episodic memory for recent events can be relatively spared. These double dissociations — cases where each system can be damaged independently — are the gold standard evidence that episodic and semantic memory are neurobiologically distinct systems rather than strong versus weak versions of a single process.
 
 The key clinical and theoretical insight is that **systems can fail independently**. A person with hippocampal damage may learn new skills (procedural memory), acquire new semantic facts, and retain old knowledge, while being completely unable to form new episodic memories. Understanding which system is impaired, by what mechanism, and with what preservation — rather than treating "memory loss" as a unitary phenomenon — is the foundation for accurate neuropsychological assessment and targeted rehabilitation.
 

@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The anterior cingulate cortex (ACC) detects response conflict and error signals, triggering adjustments in cognitive control and attention. ACC shows increased activity when competing responses are activated, when errors occur, and when task difficulty increases, suggesting a conflict-monitoring and adjustment function. This region communicates with dorsolateral prefrontal cortex to implement increased control following conflict.
 
+## How It's Best Learned
+Run a short Stroop task with a partner, then sort the incongruent trials by what came before them: a congruent trial or another incongruent one. Compare average reaction times for the two groups. The model predicts less interference after an incongruent trial. Then draw the loop that explains it: ACC detects conflict, signals dlPFC, and dlPFC tightens control on the next trial.
+
+## Common Misconceptions
+- The ACC is the region that resolves the conflict. (In the conflict-monitoring model, the ACC detects conflict and signals the need for control; the dlPFC applies the extra control on later trials.)
+- ACC activity is a pure error signal. (It also rises on correct trials with strong response competition, which is why the model ties it to conflict rather than to the outcome alone.)
+- Smaller interference after a conflict trial must come from extra control. (Part of this sequence effect can come from repeated stimuli or responses, so careful designs remove repetitions before crediting control.)
+- Conflict monitoring is the settled account of what the ACC does. (Rival accounts link dorsal ACC activity to error likelihood, to the value of exerting control, or to pain and negative affect, and the debate is open.)
+
 ## Questions
 
 ```yaml
@@ -72,4 +81,4 @@ The conflict-monitoring framework, developed primarily by Matthew Botvinick and 
 
 What does "conflict signal" look like in the brain? The **error-related negativity (ERN)** is an event-related potential (ERP) component — a negative-going voltage deflection peaking roughly 50–100ms after an error — that is generated in or near the ACC. When you make a mistake, even before you're consciously aware of it, this signal fires. Importantly, similar signals appear not just for errors but for *correct responses on high-conflict trials* — when you nearly made an error, the same region activates, even though you got it right. This supports the conflict-monitoring interpretation: it's not outcome evaluation (error vs. correct) but conflict detection (competing activations) that drives ACC activity.
 
-The connection to **dorsolateral prefrontal cortex (dlPFC)** is critical to understanding what the ACC actually accomplishes. The ACC is a detector, not an implementer. When it registers high conflict or error, it communicates with the dlPFC — your executive control hub from the prerequisite. The dlPFC then implements increased top-down control on the next trial: greater attention to the relevant dimension, stronger suppression of the irrelevant one. The behavioral signature of this loop is **conflict adaptation**: performance improves on the trial following a high-conflict trial, as if the system "learned" to allocate more control. This post-conflict adjustment is diminished in people with conditions involving ACC dysfunction, including schizophrenia and some anxiety disorders, providing a clear link between the neural mechanism and clinical impairment.
+The connection to **dorsolateral prefrontal cortex (dlPFC)** is critical to understanding what the ACC actually accomplishes. The ACC is a detector, not an implementer. When it registers high conflict or error, it communicates with the dlPFC — your executive control hub from the prerequisite. The dlPFC then implements increased top-down control on the next trial: greater attention to the relevant dimension, stronger suppression of the irrelevant one. The behavioral signature of this loop is **conflict adaptation**: performance improves on the trial following a high-conflict trial, as if the system "learned" to allocate more control. This post-conflict adjustment has been reported to be reduced in schizophrenia, a condition linked to ACC dysfunction, which ties the neural mechanism to clinical impairment.

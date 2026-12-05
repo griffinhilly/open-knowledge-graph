@@ -25,7 +25,15 @@ status: validated
 # Diffusion Tensor Imaging and White Matter Microstructure
 
 ## Core Idea
-Diffusion tensor imaging (DTI) measures the anisotropic diffusion of water molecules along myelinated fiber tracts, revealing white matter organization and integrity. Metrics like fractional anisotropy (FA) and mean diffusivity (MD) quantify axonal density, diameter, and myelination. DTI enables mapping of major fiber bundles and assessment of white matter abnormalities in development, learning, and disease.
+Diffusion tensor imaging (DTI) measures the anisotropic diffusion of water molecules along myelinated fiber tracts, revealing white matter organization and integrity. Metrics like fractional anisotropy (FA) and mean diffusivity (MD) are sensitive to axonal density, diameter, and myelination, though none of them measures any one of these alone. DTI enables mapping of major fiber bundles and assessment of white matter abnormalities in development, learning, and disease.
+
+## How It's Best Learned
+Draw the diffusion ellipse at three voxels: a circle in cerebrospinal fluid, a long thin ellipse in a single coherent tract, and a flatter, rounder shape where two tracts cross at right angles. For each, sketch the three eigenvalues as bars, judge whether FA is high or low, and say where the primary eigenvector points. The crossing voxel shows why single-tensor tractography can stall or turn the wrong way.
+
+## Common Misconceptions
+- Lower FA means less myelin. (FA is affected by myelin, axon density, axon diameter, fiber coherence and crossing fibers, so a drop in FA alone does not say which of these changed.)
+- Tractography streamlines are images of real axons. (They are reconstructions that follow the main diffusion direction from voxel to voxel; they can miss real pathways or invent false ones, especially where fibers cross.)
+- DTI shows which direction signals travel along a tract. (Water diffuses equally both ways along a fiber, so DTI cannot tell which end sends and which end receives.)
 
 ## Questions
 
@@ -48,7 +56,7 @@ Diffusion tensor imaging (DTI) measures the anisotropic diffusion of water molec
     - "Water diffuses faster in crossing fiber regions due to the extra interstitial space at intersections"
     - "Tractography algorithms artificially deflate FA values in regions with many connections"
   answer: 1
-  explanation: "This is the central limitation of the single-tensor model. When two fiber populations cross in one voxel, the tensor must fit a single ellipsoid to data that actually has two dominant directions. The result is a flatter, more spherical tensor — spuriously low FA — even though each tract individually would show high anisotropy. Roughly 90% of white matter contains crossing fibers, making this limitation very widespread. Advanced models like constrained spherical deconvolution can resolve this."
+  explanation: "This is the central limitation of the single-tensor model. When two fiber populations cross in one voxel, the tensor must fit a single ellipsoid to data that actually has two dominant directions. The result is a flatter, more spherical tensor — spuriously low FA — even though each tract individually would show high anisotropy. An estimated 60–90% of white matter voxels contain crossing fibers, making this limitation very widespread. Advanced models like constrained spherical deconvolution can resolve this."
 
 - question: "DTI measures the physical movement of water molecules in the brain rather than neural electrical activity or blood flow."
   type: true-false
@@ -63,7 +71,7 @@ Diffusion tensor imaging (DTI) measures the anisotropic diffusion of water molec
 - question: "Why does white matter show anisotropic diffusion, and what specifically does fractional anisotropy (FA) measure about the condition of a fiber tract?"
   type: short-answer
   answer: "White matter axons run in organized bundles wrapped in myelin, which physically constrains water molecules to move much more freely along the fiber axis than perpendicular to it. FA quantifies how strongly directional this diffusion is — a value near 1 means diffusion is almost entirely along one axis (dense, well-myelinated, coherent fibers), while a value near 0 means diffusion is equally spread in all directions (disrupted or absent fiber organization)."
-  explanation: "The key insight is that FA is an indirect structural measure: it does not image myelin or axons directly, but instead uses water's physical behavior as a proxy for fiber integrity. This is why DTI can detect white matter abnormalities — demyelinating diseases like multiple sclerosis, traumatic axonal injury, developmental changes — that are completely invisible to conventional structural MRI, which only distinguishes tissue types by their T1 or T2 relaxation properties."
+  explanation: "The key insight is that FA is an indirect structural measure: it does not image myelin or axons directly, but instead uses water's physical behavior as a proxy for fiber integrity. This is why DTI can detect white matter abnormalities — in demyelinating diseases like multiple sclerosis, traumatic axonal injury, developmental changes — including changes in tissue that looks normal on conventional structural MRI, which distinguishes tissue types by their T1 or T2 relaxation properties."
 ```
 
 ## Explainer
@@ -74,4 +82,4 @@ The word "tensor" refers to a mathematical object (from your linear algebra prer
 
 **Tractography** uses the primary eigenvector at each voxel as a compass heading to reconstruct three-dimensional fiber pathways algorithmically — "following the water" from voxel to voxel to map white matter connections between brain regions. This has made DTI the primary tool for **in vivo human connectome mapping**: identifying tracts like the corticospinal tract (motor control), the arcuate fasciculus (language), the cingulum (limbic connectivity), and the uncinate fasciculus (frontal-temporal connections). Connectivity analyses can compare white matter networks between individuals, developmental stages, or clinical groups.
 
-The main limitations of DTI stem from the simplicity of the single-tensor model. In regions where multiple fiber populations cross within a single voxel — which occurs in roughly 90% of white matter — the tensor model produces spuriously low FA values and may trace incorrect pathways. More advanced models (constrained spherical deconvolution, multi-shell diffusion) can resolve crossing fibers. Despite these limitations, DTI has been transformative: it is the only non-invasive method for mapping white matter microstructure and structural connectivity in the living human brain, making it central to developmental neuroscience, neurological diagnosis, and the emerging field of white matter plasticity.
+The main limitations of DTI stem from the simplicity of the single-tensor model. In regions where multiple fiber populations cross within a single voxel — which occurs in an estimated 60–90% of white matter voxels — the tensor model produces spuriously low FA values and may trace incorrect pathways. More advanced models (constrained spherical deconvolution, multi-shell diffusion) can resolve crossing fibers. Despite these limitations, DTI has been transformative: it is the most widely used non-invasive method for mapping white matter microstructure and structural connectivity in the living human brain, making it central to developmental neuroscience, neurological diagnosis, and the emerging field of white matter plasticity.
