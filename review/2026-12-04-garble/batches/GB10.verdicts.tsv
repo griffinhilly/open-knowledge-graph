@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1315	KEEP	-	medium	still false: excess GM causes violent rolling; explanation's target-range argument fits
+G1316	RESTORE	-	high	'can seldom be reliably estimated' is garbled
+G1317	RESTORE	-	high	'most fluids at most scale' is ungrammatical and arguably true
+G1318	RESTORE	-	high	softened claim arguable: f falls with Re except in fully rough regime; explanation argues against 'always'
+G1319	RESTORE	-	high	'converging-primarily nozzle' is garbled
+G1320	RESTORE	-	high	softened claim true for subsonic flow; explanation says false only for supersonic
+G1321	RESTORE	-	high	'generally equal' arguable; explanation limits rule to one continuous fluid
+G1322	RESTORE	-	high	softened claim true for constant-diameter pipes; explanation argues against 'always'
+G1323	RESTORE	-	high	softened claim arguable: minor losses are smaller in long pipelines, as explanation concedes
+G1324	KEEP	-	high	still false: fixed-CV form is the standard, more common case; explanation fits
+G1325	RESTORE	-	medium	'most shear rates' blurs the claim the explanation refutes: no flow at all below yield
+G1326	RESTORE	-	medium	explanation says weak oblique shocks 'often' stay supersonic, framed against 'always'
+G1327	RESTORE	-	high	'at most node' is ungrammatical
+G1328	RESTORE	-	high	'generally higher' arguable for similar diameters; explanation argues against 'always'
+G1329	RESTORE	-	high	softened claim arguable: minor losses are often smaller; explanation argues against 'always'
+G1330	RESTORE	-	medium	'most inviscid flows' arguable (Kelvin keeps initially irrotational flow irrotational)
+G1331	RESTORE	-	high	'most surfaces' wrongly hedges the true premise about static pressure
+G1332	KEEP	-	medium	'no coherent organized motion' keeps it false; explanation's coherent-structure point fits
+G1333	RESTORE	-	high	'is expected to be rotating' garbles 'must'; 'typically' is arguable
+G1334	RESTORE	-	high	softened claim arguable within limits; explanation argues against excess depth only
+G1335	RESTORE	-	high	'usually tougher' arguable from weak to intermediate bonding; explanation targets maximum bonding
+G1336	RESTORE	-	high	'designers is expected to' is ungrammatical
+G1337	KEEP	-	medium	still false: creep mainly occurs below yield at high temperature; explanation fits
+G1338	RESTORE	-	medium	'primarily to cubic' arguable since BCC and FCC dominate common usage
+G1339	RESTORE	-	high	'primarily at the corners' arguably true: 8 of 9 points are corners
+G1340	KEEP	-	high	still false: cold work strengthens; explanation fits
+G1341	RESTORE	-	high	'in most direction' is ungrammatical
+G1342	RESTORE	-	high	'is expected to each be measured' is garbled
+G1343	RESTORE	-	high	softened claim arguable: modulus and strength loosely correlate across material classes
+G1344	RESTORE	-	medium	'rarely initiate' arguably true for steels below the fatigue limit
+G1345	RESTORE	-	high	'most engineering materials' arguable since steels dominate; explanation argues 'only ferrous'
+G1346	KEEP	-	high	still false: pullout is a toughening mechanism; explanation fits
+G1347	RESTORE	-	high	softened claim arguable; explanation says strength and toughness 'often' trade off
+G1348	KEEP	-	medium	still false: LBB accepts crack growth; explanation fits
+G1349	RESTORE	-	medium	'typically tougher' arguable across material classes; original cleanly false
+G1350	RESTORE	-	high	softened claim arguable; explanation targets the universal link
+G1351	KEEP	-	high	still false: ceramics are brittle; 'should' reads fine; explanation fits
+G1352	KEEP	-	medium	still false: Ashby typically yields a shortlist; explanation fits
+G1353	RESTORE	-	high	'generally accelerates' true at small undercooling; explanation argues against 'always'
+G1354	RESTORE	-	medium	'generally represents' wrongly hedges a true premise; diagrams always show equilibrium
+G1355	RESTORE	-	high	'is expected to have' garbles 'must have'
+G1356	RESTORE	-	high	softened claim arguable: grain refinement usually raises strength and toughness
+G1357	KEEP	-	high	still false: atoms move sequentially; explanation fits
+G1358	KEEP	-	high	still false: only a small region of bonds is stressed; explanation fits
+G1359	RESTORE	-	high	arguable: self-interstitials are detrimental, as explanation concedes
+G1360	RESTORE	-	medium	'most structural integrity' arguable for low-crystallinity polymers
+G1361	RESTORE	-	high	'universally ... for most applications' is self-contradictory
+G1362	RESTORE	-	high	'seldom quite reaches' is garbled
+G1363	RESTORE	-	high	softened claim arguable; explanation concedes the general rule for metals
+G1364	RESTORE	-	high	'generally higher toughness' arguable; explanation targets the universal link
+G1365	KEEP	-	high	still false: yield strength governs; 'should' reads fine; explanation fits
+G1366	RESTORE	-	high	softened claim arguable for bandlimited signals; explanation argues against 'always'
+G1367	RESTORE	-	high	'most-pass filter' is garbled
+G1368	RESTORE	-	high	'most-pass filter' is garbled
+G1369	RESTORE	-	medium	'most lags contribute equally' contradicts 'flat (constant)' and muddles the stem
+G1370	RESTORE	-	high	arguable for large order gaps; explanation says outcome depends on ripple level
+G1371	RESTORE	-	medium	'usually peaks at zero' arguable for aligned signals; explanation targets 'always'
+G1372	RESTORE	-	high	'can seldom be changed' is garbled
+G1373	RESTORE	-	high	explanation argues against 'only relevant metric'; 'primary' is arguable
+G1374	RESTORE	-	high	softened claim arguable; explanation argues against 'always'
+G1375	RESTORE	-	high	'most frequencies above 1.05 kHz' arguably met far above cutoff
+G1376	KEEP	-	medium	still false: constant group delay at every frequency; explanation fits
+G1377	KEEP	-	medium	still false: energy only at harmonics; explanation fits
+G1378	RESTORE	-	high	'should have' turns 'must' into advice and garbles the claim
+G1379	KEEP	-	high	still false: partial fractions are standard; explanation says contour integral almost never used
+G1380	RESTORE	-	high	'most of the information' arguable and fuzzy; explanation argues against 'all'
+G1381	RESTORE	-	medium	'depends primarily' clashes with 'regardless of noise'; explanation needs the absolute
+G1382	RESTORE	-	high	'between most existing sample' is ungrammatical
+G1383	RESTORE	-	high	'lossless ... generally ... exactly' is self-contradictory
+G1384	RESTORE	-	high	'expected to be robust against most variations' arguable; garbles 'guaranteed'
+G1385	KEEP	-	medium	still false: parallel sections share a common input; explanation fits
+G1386	RESTORE	-	high	softened claim arguable given super-resolution; explanation argues against 'always'
+G1387	RESTORE	-	high	softened claim approximately true for light damping
+G1388	RESTORE	-	high	'for most t ... is expected to have' is garbled
+G1389	RESTORE	-	high	'typically causal ... is expected to' is garbled and arguable
+G1390	RESTORE	-	high	'depends primarily' breaks the causality definition; 'is expected to' is garbled
+G1391	RESTORE	-	high	'usually doubles' garbles the homogeneity test
+G1392	RESTORE	-	medium	'most Z-transforms' invites the assumed-causal argument; original cleanly false
+G1393	KEEP	-	high	still false: I-beam has higher I; explanation fits
+G1394	RESTORE	-	high	'should typically lie within' is garbled and true for convex shapes
+G1395	RESTORE	-	high	'momentum conserved in most collisions' hedges a true premise; garbled
+G1396	JUDGE	-	high	explanation wrong: equal masses, one stationary loses half KE; all lost only at zero total momentum
+G1397	REWRITE	A particle sliding on a curved surface will always stay on it, because the surface can supply whatever normal force, push or pull, the motion requires.	medium	original is arguably true: while N acts the particle stays on; rewrite targets the pull
+G1398	KEEP	-	medium	still false: friction reaches mu_s N only at impending slip; explanation fits
+G1399	RESTORE	-	high	'most dynamics problems' arguable; explanation argues against universal superiority
+G1400	RESTORE	-	high	'should be located' becomes arguable advice; explanation argues against a requirement
+G1401	RESTORE	-	high	'should include most forces' is garbled and misstates the FBD rule
+G1402	KEEP	-	high	still false: internal forces cancel and are excluded; explanation fits
+G1403	KEEP	-	medium	still false: static friction equals mu_s N only at impending motion; explanation fits
+G1404	RESTORE	-	medium	'usually equals' true since most systems are holonomic; explanation targets 'always'
+G1405	RESTORE	-	high	softened claim true for brief collisions, as explanation concedes
+G1406	RESTORE	-	high	'should generally lie within' is garbled and arguable
+G1407	RESTORE	-	high	'you is expected to' is ungrammatical
+G1408	RESTORE	-	high	'generally increases' arguable; explanation says effect is not monotonic
+G1409	RESTORE	-	high	'should be used for most' arguable; explanation argues against 'all'
+G1410	RESTORE	-	high	'maximum about most axes' is garbled
+G1411	RESTORE	-	high	'is expected to be at rest' is garbled and arguable for statics
+G1412	RESTORE	-	high	'Ix and Iy ... is expected to be equal' is ungrammatical
+G1413	RESTORE	-	high	softened claim arguable: explanation says superposition holds in many practical cases
+G1414	RESTORE	-	high	'Qi and is expected to be included' is ungrammatical
+G1415	RESTORE	-	high	'can primarily be validly applied' is garbled
+G1416	RESTORE	-	high	'is expected to be zero' garbles a true premise (must be zero)
+G1417	KEEP	-	medium	still false: equation applies universally; explanation fits
+G1418	RESTORE	-	high	'nearly every point' wrongly hedges the true premise that alpha is uniform
+G1419	KEEP	-	high	still false: equal forces cancel only at 180 degrees; explanation fits
+G1420	RESTORE	-	high	softened claim arguable for symmetric simply supported loading
+G1421	RESTORE	-	high	'is expected to be rigid' garbles 'guaranteed' and is arguable
+G1422	RESTORE	-	high	'is expected to be neutral' is garbled
+G1423	RESTORE	-	high	softened claim true for the common flat-surface push case
+G1424	KEEP	-	high	still false: explanation says indeterminate structures are typically stronger
+G1425	KEEP	-	medium	still false: equation holds for any system; explanation fits
+G1426	RESTORE	-	high	'should typically cut three' is reasonable advice, arguably true
+G1427	RESTORE	-	high	'use most three equilibrium equations' is ungrammatical
+G1428	RESTORE	-	high	'mainly conservative' contradicts the parenthetical 'no friction, no applied forces'
+G1429	RESTORE	-	high	'can seldom be directly applied' is garbled
+G1430	RESTORE	-	medium	'usually agree' arguable component by component; explanation framed against 'always'
+G1431	JUDGE	-	high	explanation doubtful: turbine work exceeds compressor work, so equal fractional loss hurts turbine more
+G1432	RESTORE	-	medium	explanation says 'not necessarily', framed against 'always'
+G1433	RESTORE	-	high	softened claim true below the optimum pressure ratio
+G1434	RESTORE	-	medium	'most energy' undercuts the 100% conclusion and garbles the logic
+G1435	RESTORE	-	high	'burn fuel more mostly' is garbled
+G1436	RESTORE	-	medium	'most kinetic energy converted' garbles the logic of equal temperatures
+G1437	RESTORE	-	medium	'typically approximately halves' is a clumsy double hedge
+G1438	KEEP	-	medium	still false: throttle valve counterexample fits; 'should' reads as inference
+G1439	KEEP	-	high	still false: all real processes destroy exergy; explanation fits
+G1440	RESTORE	-	high	softened claim arguable; explanation concedes KE and PE are often small
+G1441	RESTORE	-	high	'substantially determines' is garbled and arguable
+G1442	RESTORE	-	high	'for nearly every 1 kWh' is garbled
+G1443	RESTORE	-	high	'consuming most reactants' arguably true when K is large
+G1444	RESTORE	-	high	softened claim arguable at moderate pressure, as explanation concedes
+G1445	RESTORE	-	high	'usually accelerates' true for common subsonic flow
+G1446	RESTORE	-	high	softened claim true for most gases at room temperature
+G1447	RESTORE	-	high	softened claim arguably true; explanation concedes KE and PE are often negligible
+G1448	KEEP	-	medium	still false: KE quadruples; 'should be supplied' reads acceptably
+G1449	KEEP	-	high	still false: Maxwell relations hold for all substances; explanation fits
+G1450	RESTORE	-	high	'usually indicates' arguable at a fixed temperature
+G1451	RESTORE	-	high	'is expected to have' garbles 'must have'
+G1452	KEEP	-	medium	still false: two-phase only at the saturation pressure; explanation fits
+G1453	RESTORE	-	medium	'most other properties' muddles the stem; explanation needs the absolute
+G1454	RESTORE	-	medium	'should be separately measured' turns the claim into advice
+G1455	KEEP	-	high	still false: Maxwell relations are substance-independent; explanation fits
+G1456	RESTORE	-	high	'can seldom exchange work' is garbled
+G1457	RESTORE	-	high	softened claim true: only hydrogen, helium and neon warm at room temperature
+G1458	RESTORE	-	high	softened claim true; explanation itself says throttling typically cools common gases
+G1459	RESTORE	-	high	'most operating condition' is ungrammatical
+G1460	RESTORE	-	high	'knowing primarily the temperature' is garbled
