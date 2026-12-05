@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: irregular-nouns-and-verbs
   type: soft
-builds-toward:
-- verb-complements-basic
+builds-toward: []
 tags:
 - phrasal-verbs
 - verbs

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: imperative-sentences
   type: soft
-builds-toward:
-- complex-sentence-construction
+builds-toward: []
 tags:
 - sentence-types
 - declarative

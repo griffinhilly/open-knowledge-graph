@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - transitions-and-cohesion
 - essay-organization
-- expository-writing
 tags:
 - topic sentence
 - paragraph

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - sentence-variety-and-rhythm
-- grammatical-register-and-style
 tags:
 - syntax
 - style

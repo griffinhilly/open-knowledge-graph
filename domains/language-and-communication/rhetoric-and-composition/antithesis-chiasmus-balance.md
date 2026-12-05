@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: rhetorical-devices-in-prose
   type: soft
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - rhetoric
 - style

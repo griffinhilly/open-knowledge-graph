@@ -9,7 +9,6 @@ prerequisites:
 - id: source-integration-strategies
   type: soft
 builds-toward:
-- research-question-thesis-connection
 - argument-synthesis-from-sources
 tags:
 - paraphrase

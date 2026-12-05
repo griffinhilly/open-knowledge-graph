@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: hyphenation-compound-words-numbers
   type: soft
-builds-toward:
-- punctuation-basics
+builds-toward: []
 tags:
 - capitalization
 - orthography

@@ -9,7 +9,6 @@ prerequisites:
 - id: argument-structure-thematic-roles
   type: hard
 builds-toward:
-- c-command-and-binding
 - minimalist-program-core-concepts
 tags:
 - syntax

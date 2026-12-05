@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: passive-voice
   type: hard
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - active-voice
 - passive-voice

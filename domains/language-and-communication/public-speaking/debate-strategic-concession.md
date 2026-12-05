@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: argument-strategy-in-debate
   type: soft
-builds-toward:
-- refutation-reconstruction-debate
+builds-toward: []
 tags:
 - debate
 - strategy

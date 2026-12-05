@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: metaphor-and-metonymy
   type: soft
-builds-toward:
-- rhetorical-devices-in-prose
+builds-toward: []
 tags:
 - rhetoric
 - literary-devices

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: audience-and-purpose
   type: soft
-builds-toward:
-- persuasive-writing
+builds-toward: []
 tags:
 - rhetoric
 - context

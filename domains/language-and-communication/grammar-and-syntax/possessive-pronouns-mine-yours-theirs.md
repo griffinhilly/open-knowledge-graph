@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - pronoun-case
-- pronoun-reference-clarity
 tags:
 - pronouns
 - possessive

@@ -18,7 +18,6 @@ prerequisites:
   type: soft
 builds-toward:
 - reading-fluency-basics
-- reading-comprehension-strategies-early
 tags:
 - sight-words
 - high-frequency-words

@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: parameter-learning-acquisition
   type: soft
-builds-toward:
-- parameter-setting-acquisition
+builds-toward: []
 tags:
 - syntax
 - parameters

@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: thesis-statement-development
   type: hard
-builds-toward:
-- argumentative-essay-structure
-- academic-writing-conventions
+builds-toward: []
 tags:
 - introduction
 - hook

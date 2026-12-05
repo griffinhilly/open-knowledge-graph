@@ -26,6 +26,8 @@ prerequisites:
   type: soft
 - id: presentation-slide-design
   type: soft
+- id: spoken-pacing-and-rhythm
+  type: soft
 builds-toward:
 - repetition-devices-emphasis
 tags:

@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: logos-and-logical-reasoning
   type: soft
-builds-toward:
-- argumentative-essay-structure
-- persuasive-writing
+builds-toward: []
 tags:
 - rhetoric
 - classical-rhetoric

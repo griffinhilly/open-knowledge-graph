@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: spoken-pacing-and-rhythm
   type: soft
-builds-toward:
-- speech-narrative-structure
+builds-toward: []
 tags:
 - transitions
 - coherence

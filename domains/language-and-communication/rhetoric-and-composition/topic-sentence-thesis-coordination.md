@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: paragraphing-strategy
   type: soft
+- id: claim-hierarchy-emphasis
+  type: soft
 builds-toward: []
 tags:
 - topic-sentences

@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - synthesizing-multiple-sources
-- academic-writing-conventions
 tags:
 - source evaluation
 - CRAAP test

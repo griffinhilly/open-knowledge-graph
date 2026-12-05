@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - persuasive-writing
-- narrative-writing
 tags:
 - pathos
 - emotion

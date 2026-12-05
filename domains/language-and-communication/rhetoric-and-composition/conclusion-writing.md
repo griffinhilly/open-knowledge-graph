@@ -6,9 +6,7 @@ course: rhetoric-and-composition
 prerequisites:
 - id: essay-organization
   type: hard
-builds-toward:
-- argumentative-essay-structure
-- academic-writing-conventions
+builds-toward: []
 tags:
 - conclusion
 - synthesis

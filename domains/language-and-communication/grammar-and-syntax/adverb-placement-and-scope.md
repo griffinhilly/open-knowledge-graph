@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: adjectives-and-adverbs
   type: hard
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - adverbs
 - word-order

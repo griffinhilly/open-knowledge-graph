@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - gerunds-and-infinitives
-- complex-sentence-construction
 tags:
 - complements
 - objects

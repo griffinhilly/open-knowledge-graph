@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - advanced-thesis-development
-- paragraphing-strategy
 tags:
 - prewriting
 - invention

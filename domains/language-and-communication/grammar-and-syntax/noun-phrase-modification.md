@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - relative-clauses
-- sentence-variety-and-rhythm
 tags:
 - noun-phrases
 - modification

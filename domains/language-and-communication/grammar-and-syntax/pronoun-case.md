@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: possessive-pronouns-mine-yours-theirs
   type: soft
-builds-toward:
-- pronoun-reference-clarity
+builds-toward: []
 tags:
 - pronouns
 - case

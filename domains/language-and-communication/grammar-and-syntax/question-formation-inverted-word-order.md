@@ -18,7 +18,6 @@ prerequisites:
   type: soft
 builds-toward:
 - interrogative-pronouns-who-what-which
-- relative-adverbs-where-when-why
 tags:
 - questions
 - word-order

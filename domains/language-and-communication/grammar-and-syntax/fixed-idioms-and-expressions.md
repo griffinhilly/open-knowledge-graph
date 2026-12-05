@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: vocabulary-building
   type: soft
-builds-toward:
-- lexical-semantics
+builds-toward: []
 tags:
 - idioms
 - semantics

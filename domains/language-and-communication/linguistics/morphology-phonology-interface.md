@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: evidentiality-information-source
   type: soft
-builds-toward:
-- linguistic-typology-formal
+builds-toward: []
 tags:
 - morphology
 - phonology

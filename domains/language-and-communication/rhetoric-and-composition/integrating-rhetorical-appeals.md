@@ -12,7 +12,6 @@ prerequisites:
   type: hard
 builds-toward:
 - persuasive-writing
-- audience-accommodation-prose
 tags:
 - appeals
 - ethos

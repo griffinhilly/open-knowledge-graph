@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: claim-evidence-connection
   type: soft
+- id: counterargument-integration-writing
+  type: soft
 builds-toward: []
 tags:
 - argumentative essay

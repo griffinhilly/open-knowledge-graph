@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: english-word-order-svo
   type: soft
-builds-toward:
-- paragraph-structure
+builds-toward: []
 tags:
 - sentence-variety
 - rhythm

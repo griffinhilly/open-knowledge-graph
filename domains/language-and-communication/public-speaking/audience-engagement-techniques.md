@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - rhetorical-questions-engagement
-- group-dynamics-panel-speaking
 tags:
 - engagement
 - interaction

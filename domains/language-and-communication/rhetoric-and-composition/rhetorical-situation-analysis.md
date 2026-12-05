@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - tone-and-register-in-writing
-- rhetorical-devices-in-prose
 tags:
 - rhetorical situation
 - context

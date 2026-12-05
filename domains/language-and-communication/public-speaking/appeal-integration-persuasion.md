@@ -12,10 +12,7 @@ prerequisites:
   type: hard
 - id: kairos-opportune-moment
   type: soft
-builds-toward:
-- speaker-credibility-building
-- emotional-connection-pathos
-- counterargument-speech-integration
+builds-toward: []
 tags:
 - persuasion
 - rhetorical-appeals

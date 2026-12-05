@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - parallel-structure
-- sentence-variety-and-rhythm
 tags:
 - conjunctions
 - coordinating

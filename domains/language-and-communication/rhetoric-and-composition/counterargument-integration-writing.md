@@ -9,7 +9,6 @@ prerequisites:
 - id: logical-fallacies
   type: soft
 builds-toward:
-- persuasive-writing
 - argumentative-essay-structure
 tags:
 - counterargument

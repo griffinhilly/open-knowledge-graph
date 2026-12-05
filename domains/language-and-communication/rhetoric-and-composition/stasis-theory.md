@@ -12,9 +12,7 @@ prerequisites:
   type: soft
 - id: prewriting-and-idea-generation
   type: soft
-builds-toward:
-- claim-evidence-connection
-- counterargument-and-rebuttal
+builds-toward: []
 tags:
 - rhetoric
 - argument

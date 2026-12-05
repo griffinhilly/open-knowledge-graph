@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: negative-sentence-formation
   type: hard
-builds-toward:
-- tone-and-register-in-writing
+builds-toward: []
 tags:
 - negation
 - syntax

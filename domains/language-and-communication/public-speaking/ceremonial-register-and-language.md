@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: tone-and-register-in-writing
   type: hard
-builds-toward:
-- emotional-connection-pathos
+builds-toward: []
 tags:
 - register
 - ceremony

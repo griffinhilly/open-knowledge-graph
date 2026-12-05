@@ -11,7 +11,6 @@ prerequisites:
 - id: deductive-argumentation-in-composition
   type: soft
 builds-toward:
-- argumentative-essay-structure
 - precision-vocabulary-argument
 tags:
 - logic

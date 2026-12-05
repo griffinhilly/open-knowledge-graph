@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: tone-and-register-in-writing
   type: hard
+- id: citation-formats-mla-apa
+  type: soft
+- id: plagiarism-and-citation-ethics
+  type: soft
 builds-toward: []
 tags:
 - academic writing

@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: logical-chain-construction-orality
   type: soft
+- id: debate-rebuttal-technique
+  type: soft
 tags:
 - fallacies
 - logic

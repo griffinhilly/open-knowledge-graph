@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - reading-fluency-basics
-- reading-comprehension-strategies-early
 tags:
 - phonics
 - syllable-types

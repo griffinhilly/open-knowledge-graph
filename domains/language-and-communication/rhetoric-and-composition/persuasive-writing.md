@@ -18,6 +18,8 @@ prerequisites:
   type: soft
 - id: ethos-and-credibility
   type: soft
+- id: integrating-rhetorical-appeals
+  type: soft
 builds-toward:
 - synthesis-in-writing
 tags:

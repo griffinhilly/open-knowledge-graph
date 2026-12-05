@@ -15,7 +15,6 @@ prerequisites:
 builds-toward:
 - phonological-awareness-segmenting
 - decoding-cvc-words
-- letter-sound-correspondence
 tags:
 - phonological-awareness
 - phonics

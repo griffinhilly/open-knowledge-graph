@@ -6,8 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: semicolons-and-colons
   type: hard
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - punctuation
 - colons

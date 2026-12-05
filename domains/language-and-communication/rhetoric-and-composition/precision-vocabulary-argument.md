@@ -20,8 +20,7 @@ prerequisites:
   type: soft
 - id: plagiarism-and-citation-ethics
   type: soft
-builds-toward:
-- sentence-construction-emphasis
+builds-toward: []
 tags:
 - diction
 - vocabulary

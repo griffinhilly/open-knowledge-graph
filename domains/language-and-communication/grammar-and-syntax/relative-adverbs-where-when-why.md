@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: dependent-clauses
   type: soft
-builds-toward:
-- complex-sentence-construction
+builds-toward: []
 tags:
 - relative-clauses
 - adverbs

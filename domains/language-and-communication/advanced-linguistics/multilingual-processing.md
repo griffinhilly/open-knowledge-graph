@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: language-acquisition
   type: soft
-builds-toward:
-- language-and-artificial-intelligence
+builds-toward: []
 tags:
 - multilingualism
 - psycholinguistics

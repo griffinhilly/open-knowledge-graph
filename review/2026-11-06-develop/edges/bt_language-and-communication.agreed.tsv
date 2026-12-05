@@ -1,0 +1,86 @@
+DROP	movement-and-transformations	c-command-and-binding	-	high	two reviewers agree: C-command is a basic structural relation defined on trees; binding theory uses it without needing movement (movement draws on c-command, not the reverse).
+DROP	multilingual-processing	language-and-artificial-intelligence	-	high	two reviewers agree: B is about LLMs, structure vs statistics and meaning; bilingual human processing is not drawn on.
+DROP	null-subject-parameter	parameter-setting-acquisition	-	high	two reviewers agree: Would create a cycle (B -> parameter-learning-acquisition -> A); null subjects are an example, not a requirement.
+DROP	phonological-awareness-blending	letter-sound-correspondence	-	high	two reviewers agree: Mapping single letters to sounds does not require blending; blending is drawn on later in decoding, which already lists both.
+DROP	capitalization-conventions-english	punctuation-basics	-	high	two reviewers agree: B covers end marks and list commas; it does not draw on capitalization conventions.
+DROP	syllable-types-reading	reading-comprehension-strategies-early	-	high	two reviewers agree: Comprehension strategies do not draw on syllable-type knowledge; the link to decoding runs through fluency already.
+DROP	commas-with-introductory-dependent-clauses	complex-sentence-construction	-	high	two reviewers agree: B builds complex sentences from clauses; the comma rule applies complex-sentence knowledge, not the reverse.
+DROP	relative-adverbs-where-when-why	complex-sentence-construction	-	high	two reviewers agree: B draws on dependent clauses generally; relative adverbs are a later specific case.
+DROP	sentence-types	complex-sentence-construction	-	high	two reviewers agree: Declarative/interrogative/imperative/exclamatory is a functional classification that B does not draw on.
+DROP	verb-complements-basic	complex-sentence-construction	-	high	two reviewers agree: B is about joining independent and dependent clauses; object and complement patterns are not drawn on.
+DROP	nominalization-and-derived-nouns	gerunds-and-infinitives	-	high	two reviewers agree: Gerunds and infinitives are taught directly from verb phrases; the general theory of nominalization is not needed.
+DROP	periodic-sentence-structure	grammatical-register-and-style	-	high	two reviewers agree: B is about formality markers (contractions, voice, complexity); periodic sentences are a rhetorical device, not a register marker.
+DROP	writer-voice-development	grammatical-register-and-style	-	high	two reviewers agree: Voice builds on register (A already lists tone-and-register-in-writing), not the reverse.
+DROP	complex-sentence-construction	paragraph-structure	-	high	two reviewers agree: Paragraph organization does not draw on complex sentences; it already reaches them via sentence-combining.
+DROP	sentence-variety-and-rhythm	paragraph-structure	-	high	two reviewers agree: Topic sentence, support and transition do not draw on sentence rhythm.
+DROP	copular-and-linking-verbs	passive-voice	-	high	two reviewers agree: Passive voice is built from be + past participle on transitive verbs; linking-verb knowledge is not needed.
+DROP	double-subject-pronouns-avoidance	pronoun-reference-clarity	-	high	two reviewers agree: Reference clarity is about ambiguous antecedents; double-subject errors are a separate usage point.
+DROP	possessive-pronouns-mine-yours-theirs	pronoun-reference-clarity	-	high	two reviewers agree: Reference clarity does not draw on possessive pronoun forms.
+DROP	pronoun-case	pronoun-reference-clarity	-	high	two reviewers agree: Reference clarity is about antecedents, not subjective/objective case.
+DROP	question-formation-inverted-word-order	relative-adverbs-where-when-why	-	high	two reviewers agree: Relative adverbs do not draw on subject-auxiliary inversion; the question-word link already runs via interrogative pronouns in relative-clauses.
+DROP	active-voice-rhetorical-effect	sentence-variety-and-rhythm	-	high	two reviewers agree: B is about varying sentence length and structure for rhythm; voice choice is a separate axis.
+DROP	adverb-placement-and-scope	sentence-variety-and-rhythm	-	high	two reviewers agree: A is about how placement changes meaning (scope); B does not draw on it.
+DROP	colons-dashes-parentheses	sentence-variety-and-rhythm	-	high	two reviewers agree: B works through sentence length and structure, not punctuation marks.
+DROP	conjunction-types-overview	sentence-variety-and-rhythm	-	high	two reviewers agree: B already reaches coordination and subordination through complex-sentence-construction and sentence-combining.
+DROP	noun-phrase-modification	sentence-variety-and-rhythm	-	high	two reviewers agree: B does not draw on noun-phrase expansion specifically.
+DROP	parallel-structure	sentence-variety-and-rhythm	-	high	two reviewers agree: B is about contrast in length and structure; parallelism is a separate grammatical rule.
+DROP	relative-clauses	sentence-variety-and-rhythm	-	high	two reviewers agree: B already reaches subordination via complex-sentence-construction and sentence-combining.
+DROP	antithesis-chiasmus-balance	sentence-variety-and-rhythm	-	high	two reviewers agree: B does not draw on rhetorical figures of balance.
+DROP	copular-and-linking-verbs	subject-verb-agreement	-	high	two reviewers agree: Basic subject-verb agreement does not draw on linking verbs.
+DROP	phrasal-verbs-verb-particles	verb-complements-basic	-	high	two reviewers agree: B covers objects and complements; it does not draw on verb particles.
+DROP	fixed-idioms-and-expressions	lexical-semantics	-	high	two reviewers agree: Sense, reference and sense relations do not draw on idioms; idioms draw on lexical semantics.
+DROP	morphology-phonology-interface	linguistic-typology-formal	-	high	two reviewers agree: Cross-linguistic typology of word order and case does not draw on morpho-phonological cyclicity.
+DROP	audience-heterogeneity-adaptation	audience-cultural-values-persuasion	-	high	two reviewers agree: B is about cultural value systems; mixed-audience tactics are a sibling skill, not a prerequisite.
+DROP	appeal-integration-persuasion	counterargument-speech-integration	-	high	two reviewers agree: B draws on counterargument and persuasive design (already listed), not on appeal balancing.
+DROP	appeal-integration-persuasion	emotional-connection-pathos	-	high	two reviewers agree: B is a pathos-specific skill; integrating all three appeals draws on pathos, not the reverse.
+DROP	ceremonial-register-and-language	emotional-connection-pathos	-	high	two reviewers agree: Emotional connection through story and sensory language does not draw on ceremonial register.
+DROP	audience-engagement-techniques	group-dynamics-panel-speaking	-	high	two reviewers agree: B is about turn-taking and coherence among panelists, not audience interaction.
+ADD	debate-rebuttal-technique	logical-fallacy-detection-debate	soft	high	two reviewers agree: B uses fallacy naming to refute opponents, which builds on general rebuttal technique.
+DROP	persuasive-speech-design	refutation-in-debate	-	high	two reviewers agree: B draws on argument analysis (logos, counterargument), not on persuasive speech design; already implied transitively.
+DROP	debate-strategic-concession	refutation-reconstruction-debate	-	high	two reviewers agree: B exposes flaws inside the opponent's own logic; strategic concession is a separate tactic.
+DROP	appeal-integration-persuasion	speaker-credibility-building	-	high	two reviewers agree: B is ethos-specific (competence, trust, likability); it does not draw on integrating all three appeals.
+DROP	cohesive-transitions-spoken	speech-narrative-structure	-	high	two reviewers agree: A story's setup-conflict-resolution arc does not draw on spoken transition devices.
+ADD	spoken-pacing-and-rhythm	vocal-emphasis-and-stress	soft	high	two reviewers agree: B's emphasis uses duration and pausing, which pacing control supplies.
+ADD	citation-formats-mla-apa	academic-writing-conventions	soft	high	two reviewers agree: B's evidence-dense, attributed prose presupposes knowing how sources are cited.
+DROP	conclusion-writing	academic-writing-conventions	-	high	two reviewers agree: B covers hedging, evidence, register and engaging other views; conclusion craft is not drawn on.
+DROP	finding-and-evaluating-sources	academic-writing-conventions	-	high	two reviewers agree: B is about conventions of scholarly prose; locating sources is a research skill it does not draw on.
+DROP	introduction-writing	academic-writing-conventions	-	high	two reviewers agree: B covers hedging, evidence, register and engaging other views; introduction craft is not drawn on.
+ADD	plagiarism-and-citation-ethics	academic-writing-conventions	soft	high	two reviewers agree: B frames conventions as the values of scholarly communities, of which attribution ethics is central.
+DROP	conclusion-strategies-purposes	analytical-writing	-	high	two reviewers agree: B is about interpretive claims and the so-what step; conclusion strategies are not drawn on.
+DROP	conclusion-writing	argumentative-essay-structure	-	high	two reviewers agree: B is about decisions beyond the intro-body-conclusion frame (already reached via essay-organization).
+ADD	counterargument-integration-writing	argumentative-essay-structure	soft	high	two reviewers agree: B's core decision of concession versus outright refutation is exactly A's subject.
+DROP	deliberative-rhetoric-policy	argumentative-essay-structure	-	high	two reviewers agree: Essay structure does not draw on the Aristotelian genre of policy argument.
+DROP	forensic-rhetoric-judgment	argumentative-essay-structure	-	high	two reviewers agree: Essay structure does not draw on the Aristotelian genre of judicial argument.
+DROP	introduction-writing	argumentative-essay-structure	-	high	two reviewers agree: B is about decisions beyond the intro-body-conclusion frame (already reached via essay-organization).
+DROP	logical-consistency-argument	argumentative-essay-structure	-	high	two reviewers agree: B is about arranging claim, counterargument and points, not about internal contradiction.
+DROP	logical-fallacies	argumentative-essay-structure	-	high	two reviewers agree: Structural arrangement of an argumentative essay does not draw on fallacy knowledge.
+DROP	rhetorical-analysis	argumentative-essay-structure	-	high	two reviewers agree: Analyzing published essays is a learning activity for B, not a concept B draws on.
+DROP	rhetorical-devices-in-prose	argumentative-essay-structure	-	high	two reviewers agree: B does not draw on figures such as anaphora or chiasmus.
+DROP	integrating-rhetorical-appeals	audience-accommodation-prose	-	high	two reviewers agree: B matches register and vocabulary to audience; it does not draw on balancing appeals (already reached via audience-context-and-adaptation).
+DROP	stasis-theory	claim-evidence-connection	-	high	two reviewers agree: B is about warranting claims with evidence; stasis classification is not needed.
+ADD	advanced-thesis-development	claim-hierarchy-emphasis	soft	high	two reviewers agree: B says claim hierarchy is linked to thesis strength; a well-developed thesis is the top of the hierarchy.
+DROP	stasis-theory	counterargument-and-rebuttal	-	high	two reviewers agree: B's moves (steel-man, concede, rebut) do not draw on stasis classification.
+DROP	rhetorical-analysis	evidence-integration-analysis	-	high	two reviewers agree: Integrating and analyzing evidence does not draw on analyzing a text's rhetorical strategy.
+DROP	peer-review-and-feedback	global-revision-strategies	-	high	two reviewers agree: B is the writer's own step-back evaluation of thesis and structure; peer review is a separate input.
+DROP	pathos-and-emotional-appeal	narrative-writing	-	high	two reviewers agree: Storytelling structure does not draw on pathos as a persuasive appeal.
+DROP	prewriting-and-idea-generation	paragraphing-strategy	-	high	two reviewers agree: Paragraph development and division do not draw on idea-generation techniques.
+DROP	revision-planning-multiple-passes	peer-review-and-feedback	-	high	two reviewers agree: Giving and receiving feedback does not draw on planning multiple revision passes.
+DROP	conclusion-strategies-purposes	persuasive-writing	-	high	two reviewers agree: B's appeals and arrangement do not draw on conclusion strategies specifically.
+DROP	counterargument-integration-writing	persuasive-writing	-	high	two reviewers agree: B already lists counterargument-and-rebuttal; A's deeper strategies build on persuasion, not the reverse.
+DROP	deliberative-rhetoric-policy	persuasive-writing	-	high	two reviewers agree: Persuasive writing does not draw on the Aristotelian genre of policy argument.
+ADD	integrating-rhetorical-appeals	persuasive-writing	soft	high	two reviewers agree: B's core idea is combining ethos, pathos and logos in one piece of writing.
+DROP	kairos-and-timeliness	persuasive-writing	-	high	two reviewers agree: B's appeals and arrangements do not draw on kairos.
+DROP	evaluating-sources-writing	research-question-thesis-connection	-	high	two reviewers agree: B is about a question leading to a working thesis; source evaluation is not drawn on.
+DROP	paraphrase-synthesis-strategies	research-question-thesis-connection	-	high	two reviewers agree: B is about question-to-thesis alignment; paraphrase and summary techniques are not drawn on.
+DROP	diction-word-choice-effect	revision-strategies	-	high	two reviewers agree: The revision process does not draw on diction specifically.
+DROP	writer-voice-development	revision-strategies	-	high	two reviewers agree: The revision process does not draw on voice development.
+DROP	allusion-and-literary-reference	rhetorical-devices-in-prose	-	high	two reviewers agree: B covers parallelism, antithesis, anaphora and chiasmus; allusion is not drawn on.
+DROP	rhetorical-situation-analysis	rhetorical-devices-in-prose	-	high	two reviewers agree: B explains devices as language patterns; it does not draw on situation analysis.
+DROP	tone-and-register-in-writing	rhetorical-devices-in-prose	-	high	two reviewers agree: B explains devices as language patterns; it does not draw on tone and register.
+DROP	editing-coherence-techniques	sentence-construction-emphasis	-	high	two reviewers agree: Placing emphasis within a sentence does not draw on coherence editing across sentences.
+DROP	precision-vocabulary-argument	sentence-construction-emphasis	-	high	two reviewers agree: Sentence-level emphasis does not draw on argumentative diction.
+DROP	direct-quotation-punctuation-dialogue	sentence-level-editing	-	high	two reviewers agree: B is about clarity, variety and precision; quotation punctuation is a narrow mechanics item.
+DROP	editing-coherence-techniques	stylistic-analysis-and-imitation	-	high	two reviewers agree: Analyzing and imitating a style does not draw on coherence editing.
+ADD	compare-and-contrast-writing	synthesizing-multiple-sources	soft	high	two reviewers agree: B requires showing where sources agree, disagree or complement each other, a comparative skill.
+DROP	double-negatives-standard-usage	tone-and-register-in-writing	-	high	two reviewers agree: Tone and register do not draw on double-negative usage.
+ADD	claim-hierarchy-emphasis	topic-sentence-thesis-coordination	soft	high	two reviewers agree: Each topic sentence carries one subordinate claim of the hierarchy; already implied via paragraphing-strategy.

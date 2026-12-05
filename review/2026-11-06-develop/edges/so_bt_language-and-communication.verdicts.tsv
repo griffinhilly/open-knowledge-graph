@@ -1,0 +1,109 @@
+DROP	movement-and-transformations	c-command-and-binding	-	medium	Binding theory is stated over tree structure (c-command, local domain) and does not need movement; movement is the later consumer of c-command.
+DROP	corpus-linguistics-methodology	computational-parsing-algorithms	-	medium	CKY/Earley/shift-reduce parsing is a formal-grammar algorithm topic; corpus design and annotation methodology is not drawn upon.
+DROP	locality-constraints-movement	feature-agreement-checking	-	medium	Probe-goal Agree is the more basic minimalist mechanism; locality of movement builds on feature checking, not the reverse.
+DROP	multilingual-processing	language-and-artificial-intelligence	-	high	LLMs and NLP do not draw on bilingual psycholinguistic processing (cross-language activation, code-switching control).
+DROP	null-subject-parameter	parameter-setting-acquisition	-	high	Adding would create a cycle: null-subject-parameter already descends from parameter-setting-acquisition via parameter-learning-acquisition.
+DROP	phonological-awareness-blending	letter-sound-correspondence	-	medium	Mapping single letters to sounds uses phoneme isolation, not blending; blending feeds decoding, and it is already an ancestor via segmenting.
+DROP	capitalization-conventions-english	punctuation-basics	-	high	Basic end marks and list commas do not draw on capitalization conventions, a separate formal-systems topic.
+DROP	sight-word-recognition	reading-comprehension-strategies-early	-	high	Comprehension strategies draw on fluency, which already requires sight words; a direct link is redundant.
+DROP	syllable-types-reading	reading-comprehension-strategies-early	-	high	Comprehension strategies (predict, question, retell) do not use syllable types; the decoding path already runs through reading-fluency-basics.
+DROP	consonant-blends-reading	reading-fluency-basics	-	high	Already an ancestor via vowel-teams-reading and syllable-types-reading; a direct fluency link adds nothing.
+DROP	vowel-teams-reading	reading-fluency-basics	-	high	Already an ancestor via syllable-types-reading (hard prereq of a soft fluency prereq); direct link is redundant.
+DROP	consonant-blends-reading	syllable-types-reading	-	medium	Already a hard ancestor via vowel-teams-reading; syllable types are about vowel patterns, so a direct edge is redundant.
+DROP	commas-with-introductory-dependent-clauses	complex-sentence-construction	-	high	The comma rule is applied to complex sentences; building complex sentences does not draw on the comma rule.
+DROP	relative-adverbs-where-when-why	complex-sentence-construction	-	high	Complex sentences draw on dependent clauses in general; relative adverbs are a later specialized clause type.
+DROP	sentence-types	complex-sentence-construction	-	high	Purpose-based sentence types (declarative, interrogative...) are a different classification from structural complexity.
+DROP	verb-complements-basic	complex-sentence-construction	-	medium	Complex sentences rest on dependent clauses and subordinators, not on a taxonomy of verb complements.
+DROP	nominalization-and-derived-nouns	gerunds-and-infinitives	-	medium	Gerunds are learned as verbals directly; the general nominalization concept is a later generalization that draws on them.
+DROP	periodic-sentence-structure	grammatical-register-and-style	-	medium	Register is taught through contractions, voice and sentence complexity; periodic sentences are not drawn upon.
+DROP	writer-voice-development	grammatical-register-and-style	-	high	Direction is reversed: voice draws on tone and register; grammatical register does not need a theory of personal voice.
+DROP	complex-sentence-construction	paragraph-structure	-	high	Already an ancestor via sentence-combining; paragraph structure is about topic sentence, support and transition, not clause types.
+DROP	sentence-variety-and-rhythm	paragraph-structure	-	high	A concrete-operations paragraph unit does not need the abstract-stage rhythm topic; it is a later refinement.
+DROP	copular-and-linking-verbs	passive-voice	-	medium	Passive uses auxiliary be plus past participle; the linking-verb concept is not needed to form or recognize it.
+DROP	double-subject-pronouns-avoidance	pronoun-reference-clarity	-	high	Double subjects ("my mom she") are a usage error unrelated to antecedent ambiguity.
+DROP	possessive-pronouns-mine-yours-theirs	pronoun-reference-clarity	-	medium	Reference clarity draws on pronouns-intro and agreement; the possessive pronoun set is not specifically needed.
+DROP	pronoun-case	pronoun-reference-clarity	-	medium	Case (I vs me) is a separate pronoun issue; clear antecedent reference does not draw on it.
+DROP	question-formation-inverted-word-order	relative-adverbs-where-when-why	-	medium	Relative adverbs draw on relative clauses; question inversion is only a contrast case, not a foundation.
+DROP	prepositional-phrases	sentence-combining	-	medium	Combining uses clauses, participles and appositives; prepositional phrases are already an ancestor via subject-verb-agreement.
+DROP	active-voice-rhetorical-effect	sentence-variety-and-rhythm	-	high	B is about contrasting sentence lengths using combining and complex sentences; active voice is a separate style tool.
+DROP	adverb-placement-and-scope	sentence-variety-and-rhythm	-	high	Adverb scope concerns meaning (e.g. "only"); B's explainer says it adds no new tool beyond combining and complex sentences.
+DROP	colons-dashes-parentheses	sentence-variety-and-rhythm	-	medium	B works through sentence length contrast; punctuation for interruption is a related but separate tool.
+DROP	conjunction-types-overview	sentence-variety-and-rhythm	-	high	Coordination and subordination reach B through complex-sentence-construction and sentence-combining already.
+DROP	noun-phrase-modification	sentence-variety-and-rhythm	-	high	Noun phrase expansion is not drawn on by length-and-rhythm variation.
+DROP	parallel-structure	sentence-variety-and-rhythm	-	medium	Parallelism creates rhythm too, but B's content is short/long contrast built from combining and complex sentences.
+DROP	participial-and-absolute-phrases	sentence-variety-and-rhythm	-	medium	B's explainer draws only on combining and complex sentences; participial phrases are a parallel style tool.
+DROP	relative-clauses	sentence-variety-and-rhythm	-	high	Relative clauses reach B via complex-sentence-construction and sentence-combining.
+DROP	word-order-variation-emphasis	sentence-variety-and-rhythm	-	medium	Inversion for emphasis is a sibling style technique; B is about length contrast, not word order.
+DROP	antithesis-chiasmus-balance	sentence-variety-and-rhythm	-	medium	Antithesis is a rhetorical device built on parallelism; B does not use it.
+DROP	periodic-sentence-structure	sentence-variety-and-rhythm	-	medium	Periodic vs loose sentences is a sibling style topic; B's explainer names only combining and complex sentences.
+DROP	copular-and-linking-verbs	subject-verb-agreement	-	medium	Basic agreement draws on subjects, nouns and verbs; linking-verb cases are an edge case, not a foundation.
+DROP	phrasal-verbs-verb-particles	verb-complements-basic	-	high	Objects and subject/object complements do not draw on verb-particle constructions.
+JUDGE	derivation-vs-generation	constraint-based-phonology-formal	soft	medium	OT's "ranked constraints replace ordered rules" is exactly this contrast, but adding creates a cycle via prosodic-structure-formalism and acquisition-of-formal-systems.
+DROP	symbolic-representation-linguistics	derivation-vs-generation	-	high	Already an ancestor via constituent-trees-and-notation (hard prereq of B); a direct edge is redundant.
+DROP	formal-linguistics-overview	formal-phonotactics	-	high	Already an ancestor via feature-matrices-phonology, typed-feature-structures and symbolic-representation-linguistics.
+DROP	typed-feature-structures	lexical-functional-grammar	-	high	Already a hard ancestor via unification-mechanism (hard prereq of B); direct edge is redundant.
+DROP	fixed-idioms-and-expressions	lexical-semantics	-	medium	Sense, reference, lexical relations and prototypes do not draw on idioms; idioms bear on compositionality instead.
+DROP	lexical-semantics	linguistic-pragmatics	-	high	Already an ancestor via compositional-semantics (soft prereq of B); direct edge is redundant.
+DROP	morphology-phonology-interface	linguistic-typology-formal	-	high	Word-order and case typology do not draw on cyclic morpho-phonological rule application.
+DROP	formal-linguistics-overview	typed-feature-structures	-	high	Already an ancestor via symbolic-representation-linguistics (hard prereq of B).
+DROP	audience-heterogeneity-adaptation	audience-cultural-values-persuasion	-	medium	B draws on audience analysis and cultural adaptation; handling mixed audiences is a sibling skill, not a foundation.
+DROP	appeal-integration-persuasion	counterargument-speech-integration	-	medium	Integrating counterarguments draws on counterargument-and-rebuttal and persuasive design, not on blending the three appeals.
+DROP	appeal-integration-persuasion	emotional-connection-pathos	-	high	Direction reversed: integrating ethos, pathos and logos draws on pathos, not the other way round.
+DROP	ceremonial-register-and-language	emotional-connection-pathos	-	high	Pathos through story and sensory detail does not draw on ceremonial register.
+DROP	audience-engagement-techniques	group-dynamics-panel-speaking	-	medium	Panel turn-taking and building on co-panelists draws on panel skills, not audience-interaction techniques.
+ADD	debate-rebuttal-technique	logical-fallacy-detection-debate	soft	medium	B covers refuting named fallacies in live debate, which uses the rebuttal structure; no cycle (A rests only on debate format and counterargument).
+DROP	extemporaneous-speaking	question-and-answer-management	-	medium	Q&A rests on impromptu speaking (already hard); extemporaneous delivery from notes is not drawn on.
+DROP	persuasive-speech-design	refutation-in-debate	-	high	Debate refutation does not draw on persuasive speech design; A is already an ancestor via refutation-reconstruction-debate.
+DROP	debate-strategic-concession	refutation-reconstruction-debate	-	medium	Siblings that both build on debate-rebuttal-technique; reconstruction does not need concession strategy.
+DROP	appeal-integration-persuasion	speaker-credibility-building	-	high	Credibility draws on ethos and evidence; integrating all three appeals is a later synthesis.
+DROP	cohesive-transitions-spoken	speech-narrative-structure	-	medium	Story arc, sensory detail and pacing do not need cohesive transition technique; speech organization is already hard.
+ADD	spoken-pacing-and-rhythm	vocal-emphasis-and-stress	soft	medium	B names duration and a pause before a word as stress cues, which pacing teaches; no cycle.
+DROP	analytical-writing	academic-writing-conventions	-	medium	B's explainer builds on essay organization and tone/register; hedging, citation and register do not need the analytical genre.
+ADD	citation-formats-mla-apa	academic-writing-conventions	soft	medium	B's explainer and questions lean on in-text citation and citation density as a core convention.
+DROP	conclusion-writing	academic-writing-conventions	-	high	B draws on whole-essay organization (already hard); conclusion craft is not drawn on.
+DROP	finding-and-evaluating-sources	academic-writing-conventions	-	medium	Source research is a sibling skill; both A and B feed evaluating-sources-writing rather than one another.
+DROP	introduction-writing	academic-writing-conventions	-	high	B draws on whole-essay organization (already hard); introduction craft is not drawn on.
+ADD	plagiarism-and-citation-ethics	academic-writing-conventions	soft	medium	B teaches citation's ethical function (crediting prior work), which is this topic's content.
+DROP	conclusion-strategies-purposes	analytical-writing	-	medium	Interpretive claims and the "so what?" step do not draw on conclusion strategy.
+DROP	evidence-types-in-writing	analytical-writing	-	medium	Analysis works through close reading of the subject; a taxonomy of argument evidence (statistics, testimony) is not needed.
+DROP	inductive-and-deductive-reasoning	analytical-writing	-	medium	Observe-infer-interpret analysis does not require the formal inductive/deductive distinction.
+DROP	conclusion-writing	argumentative-essay-structure	-	medium	B's content is counterargument placement and point ordering; conclusion craft is not drawn on.
+ADD	counterargument-integration-writing	argumentative-essay-structure	soft	medium	A's concede-or-refute and strategic placement is exactly the decision B's core idea describes; no cycle.
+DROP	deliberative-rhetoric-policy	argumentative-essay-structure	-	medium	The classical deliberative genre is not needed to structure an argumentative essay.
+DROP	forensic-rhetoric-judgment	argumentative-essay-structure	-	high	Judicial/forensic rhetoric is a specialized genre; B does not draw on it.
+DROP	introduction-writing	argumentative-essay-structure	-	medium	B's content is counterargument placement and point ordering; introduction craft is not drawn on.
+DROP	logical-consistency-argument	argumentative-essay-structure	-	medium	B is about arrangement of claims and counterclaims; internal-contradiction checking is a separate reasoning skill.
+DROP	logical-fallacies	argumentative-essay-structure	-	medium	Not drawn on for essay arrangement; fallacies reach refutation via counterargument-integration-writing.
+DROP	rhetorical-analysis	argumentative-essay-structure	-	high	Analyzing others' rhetoric is a different genre; writing one's own argument essay does not need it.
+DROP	rhetorical-devices-in-prose	argumentative-essay-structure	-	high	Stylistic devices (anaphora, chiasmus) are not drawn on for argument arrangement.
+DROP	integrating-rhetorical-appeals	audience-accommodation-prose	-	medium	Register and context accommodation draw on audience analysis, not on combining ethos, pathos and logos.
+DROP	stasis-theory	claim-evidence-connection	-	medium	Explaining how evidence supports a claim does not need the stasis categories (fact, definition, quality, policy).
+ADD	advanced-thesis-development	claim-hierarchy-emphasis	soft	medium	B ranks subordinate claims under a central claim and ties hierarchy to thesis strength; no cycle.
+DROP	stasis-theory	counterargument-and-rebuttal	-	medium	Steel-man, concede, rebut does not draw on stasis categories; stasis is an invention tool.
+DROP	rhetorical-analysis	evidence-integration-analysis	-	high	Quote/paraphrase/summary with signal phrases does not draw on analyzing rhetorical strategy.
+DROP	topic-sentences-and-unity	expository-writing	-	high	Already an ancestor via essay-organization (hard prereq of B).
+DROP	peer-review-and-feedback	global-revision-strategies	-	medium	Global revision is self-directed (reverse outline, distance); peer review is a sibling input, not a foundation.
+DROP	pathos-and-emotional-appeal	narrative-writing	-	medium	Plot arc and scene vs summary do not draw on pathos as a persuasive appeal.
+DROP	prewriting-and-idea-generation	paragraphing-strategy	-	high	Paragraph breaks are a post-draft revision decision; idea generation is not drawn on.
+DROP	quotation-integration-writing	paraphrase-synthesis-strategies	-	medium	Siblings under evidence-integration-analysis; paraphrase, summary and synthesis do not need quotation technique.
+DROP	revision-planning-multiple-passes	peer-review-and-feedback	-	medium	Peer review is a basic workshop skill; revision planning is later (needs global revision and research-question work).
+DROP	conclusion-strategies-purposes	persuasive-writing	-	medium	Appeals, arrangement and reasoning are B's content; conclusion strategy is not drawn on.
+DROP	counterargument-integration-writing	persuasive-writing	-	medium	B already has counterargument-and-rebuttal hard; A's placement strategy fits argumentative-essay-structure instead.
+DROP	deliberative-rhetoric-policy	persuasive-writing	-	medium	Persuasive writing does not need the classical deliberative genre category.
+ADD	integrating-rhetorical-appeals	persuasive-writing	soft	medium	B's core is using all three appeals together in service of a thesis, which is A's content; no cycle.
+DROP	kairos-and-timeliness	persuasive-writing	-	medium	B's core (appeals, arrangement, reasoning) does not draw on kairos.
+DROP	logical-consistency-argument	precision-vocabulary-argument	-	medium	Diction precision draws on diction and register; internal consistency of argument is a separate skill.
+DROP	evaluating-sources-writing	research-question-thesis-connection	-	medium	Moving from research question to working thesis does not need source-credibility evaluation.
+DROP	paraphrase-synthesis-strategies	research-question-thesis-connection	-	medium	B draws on question formulation and thesis development; paraphrase and summary technique is not needed.
+DROP	diction-word-choice-effect	revision-strategies	-	high	B is global rethinking of argument and structure, explicitly distinct from word-level polishing.
+DROP	writer-voice-development	revision-strategies	-	high	Revision as recursive rethinking of argument does not draw on voice development.
+DROP	allusion-and-literary-reference	rhetorical-devices-in-prose	-	high	B's devices (parallelism, antithesis, anaphora, chiasmus, rhetorical question) do not include allusion.
+DROP	rhetorical-situation-analysis	rhetorical-devices-in-prose	-	medium	B is about the devices themselves; situation analysis reaches it only through tone and register.
+DROP	tone-and-register-in-writing	rhetorical-devices-in-prose	-	medium	Pattern-based devices do not draw on tone and register; they are sibling style topics.
+DROP	editing-coherence-techniques	sentence-construction-emphasis	-	medium	Syntax for emphasis draws on sentence variety and devices, not on paragraph coherence editing.
+DROP	precision-vocabulary-argument	sentence-construction-emphasis	-	high	B is about syntax (periodic, cumulative, short vs long), not diction; A is also staged higher.
+DROP	direct-quotation-punctuation-dialogue	sentence-level-editing	-	medium	Proofreading is only B's final substep; quotation punctuation is one mechanic among many and not drawn on.
+DROP	editing-coherence-techniques	stylistic-analysis-and-imitation	-	high	Imitating master writers' sentences and diction does not draw on coherence editing.
+ADD	compare-and-contrast-writing	synthesizing-multiple-sources	soft	medium	B organizes by idea not source and maps agreement/disagreement, i.e. point-by-point comparison; no cycle.
+DROP	double-negatives-standard-usage	tone-and-register-in-writing	-	high	Tone and register in prose do not draw on the double-negative usage rule.
+ADD	claim-hierarchy-emphasis	topic-sentence-thesis-coordination	soft	medium	Each topic sentence carries a major claim under the thesis, which is the hierarchy A teaches; no cycle.

@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - vowel-teams-reading
 - syllable-types-reading
-- reading-fluency-basics
 tags:
 - phonics
 - consonant-blends

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: body-paragraph-development
   type: soft
+- id: advanced-thesis-development
+  type: soft
 builds-toward:
 - topic-sentence-thesis-coordination
 - organizational-patterns-argument

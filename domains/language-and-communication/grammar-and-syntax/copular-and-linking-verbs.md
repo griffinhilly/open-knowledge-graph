@@ -6,9 +6,7 @@ course: grammar-and-syntax
 prerequisites:
 - id: verbs-intro
   type: hard
-builds-toward:
-- subject-verb-agreement
-- passive-voice
+builds-toward: []
 tags:
 - verb-types
 - state-verbs

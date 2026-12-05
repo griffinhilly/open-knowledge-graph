@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: finding-and-evaluating-sources
   type: soft
+- id: compare-and-contrast-writing
+  type: soft
 builds-toward: []
 tags:
 - synthesis

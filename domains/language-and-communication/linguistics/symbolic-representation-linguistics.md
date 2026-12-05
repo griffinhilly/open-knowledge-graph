@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - typed-feature-structures
 - constituent-trees-and-notation
-- derivation-vs-generation
 tags:
 - representation
 - notation

@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: synonyms-antonyms-shades-of-meaning
   type: soft
-builds-toward:
-- revision-strategies
+builds-toward: []
 tags:
 - style
 - vocabulary

@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: rhetorical-triangle
   type: soft
-builds-toward:
-- argumentative-essay-structure
-- evidence-integration-analysis
+builds-toward: []
 tags:
 - rhetoric
 - analysis

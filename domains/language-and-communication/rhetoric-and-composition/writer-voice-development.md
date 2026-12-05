@@ -12,9 +12,7 @@ prerequisites:
   type: soft
 - id: invention-strategies-freewriting
   type: soft
-builds-toward:
-- grammatical-register-and-style
-- revision-strategies
+builds-toward: []
 tags:
 - style
 - voice

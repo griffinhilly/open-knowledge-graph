@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: audience-expectation-and-adaptation
   type: soft
-builds-toward:
-- audience-cultural-values-persuasion
+builds-toward: []
 tags:
 - audience
 - diversity

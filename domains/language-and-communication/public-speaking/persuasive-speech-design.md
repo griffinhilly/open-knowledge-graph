@@ -36,7 +36,6 @@ prerequisites:
   type: soft
 builds-toward:
 - call-to-action-in-speeches
-- refutation-in-debate
 - debate-format-and-structure
 tags:
 - persuasion

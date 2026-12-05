@@ -11,7 +11,6 @@ prerequisites:
 - id: academic-writing-conventions
   type: soft
 builds-toward:
-- research-question-thesis-connection
 - evidence-hierarchy-support
 tags:
 - evaluation

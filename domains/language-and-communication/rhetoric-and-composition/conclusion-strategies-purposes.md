@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: rhetorical-situation-analysis
   type: soft
-builds-toward:
-- persuasive-writing
-- analytical-writing
+builds-toward: []
 tags:
 - conclusion
 - purpose

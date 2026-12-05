@@ -16,7 +16,6 @@ prerequisites:
   type: soft
 builds-toward:
 - sentence-level-editing
-- complex-sentence-construction
 tags:
 - punctuation
 - commas

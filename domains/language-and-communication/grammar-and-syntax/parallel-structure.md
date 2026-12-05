@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: correlative-conjunctions-pairs
   type: soft
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - parallelism
 - coordination

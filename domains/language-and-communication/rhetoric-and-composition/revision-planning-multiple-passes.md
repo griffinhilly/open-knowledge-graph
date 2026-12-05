@@ -16,7 +16,6 @@ prerequisites:
   type: soft
 builds-toward:
 - editing-coherence-techniques
-- peer-review-and-feedback
 tags:
 - revision
 - planning

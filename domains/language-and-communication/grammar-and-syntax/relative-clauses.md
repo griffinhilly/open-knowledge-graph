@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: noun-phrase-modification
   type: soft
-builds-toward:
-- sentence-variety-and-rhythm
+builds-toward: []
 tags:
 - relative-clauses
 - restrictive

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: punctuation-basics
   type: soft
-builds-toward:
-- sentence-level-editing
+builds-toward: []
 tags:
 - dialogue
 - quotation-marks

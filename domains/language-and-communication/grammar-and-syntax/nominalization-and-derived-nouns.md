@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: nouns-classification-concrete-abstract
   type: soft
-builds-toward:
-- gerunds-and-infinitives
+builds-toward: []
 tags:
 - word-formation
 - noun-creation

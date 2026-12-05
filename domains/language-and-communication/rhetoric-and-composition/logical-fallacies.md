@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: argument-structure-toulmin
   type: hard
-builds-toward:
-- argumentative-essay-structure
+builds-toward: []
 tags:
 - fallacy
 - ad hominem

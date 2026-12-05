@@ -17,7 +17,6 @@ prerequisites:
 builds-toward:
 - sentence-combining
 - tense-consistency
-- paragraph-structure
 tags:
 - sentence-types
 - complex-sentences

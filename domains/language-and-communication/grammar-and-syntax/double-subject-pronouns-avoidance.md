@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: subject-and-predicate
   type: hard
-builds-toward:
-- pronoun-reference-clarity
+builds-toward: []
 tags:
 - pronouns
 - syntax

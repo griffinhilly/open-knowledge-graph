@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: epideictic-rhetoric-praise-blame
   type: soft
-builds-toward:
-- argumentative-essay-structure
+builds-toward: []
 tags:
 - rhetoric
 - classical-rhetoric

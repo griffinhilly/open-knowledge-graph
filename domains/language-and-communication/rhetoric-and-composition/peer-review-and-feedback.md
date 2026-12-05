@@ -6,8 +6,7 @@ course: rhetoric-and-composition
 prerequisites:
 - id: revision-strategies
   type: hard
-builds-toward:
-- global-revision-strategies
+builds-toward: []
 tags:
 - peer review
 - feedback

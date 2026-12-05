@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: pathos-and-emotional-appeal
   type: soft
-builds-toward:
-- argumentative-essay-structure
+builds-toward: []
 tags:
 - parallelism
 - antithesis
