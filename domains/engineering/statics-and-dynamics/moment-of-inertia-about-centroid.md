@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 The moment of inertia about centroidal axes is minimal and is used as a reference point. Using the parallel-axis theorem, the moment of inertia about any parallel axis is I = I_c + A d². For composite sections, calculate the centroid first, then sum the individual moments of inertia (corrected for distance) to find the total.
 
+## How It's Best Learned
+Work a T-section in a table with columns for A, ȳᵢ, A·ȳᵢ, I_c,i, dᵢ and A·dᵢ². Take a 20 × 100 mm web standing upright under a 100 × 20 mm flange. The composite centroid sits 80 mm above the base, each piece's centroid is 30 mm from it, and the total comes to about 5.33 × 10⁶ mm⁴. The table forces the three steps into the right order.
+
+## Common Misconceptions
+- The composite I is the sum of each piece's own centroidal I. (Each piece must first be shifted to the composite centroidal axis by adding Aᵢ·dᵢ²; in many sections those transfer terms make up most of the total.)
+- The transfer term is A times d. (It is A·d², with d the perpendicular distance between the two parallel axes; dropping the square is a common slip.)
+- You can move directly between any two parallel axes by adding A·d². (One of the two axes must pass through the centroid; to go between two non-centroidal axes, pass through the centroidal axis first.)
+- The centroidal axis gives the smallest I of any axis through the section. (It is smallest among axes parallel to it; a centroidal axis in another direction can have a smaller I, as the weak axis of a rectangle shows.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ The moment of inertia about centroidal axes is minimal and is used as a referenc
   answer: true
   explanation: "This follows directly from the parallel-axis theorem: I = I_c + A·d². Since A > 0 and d² ≥ 0, any non-centroidal parallel axis adds a positive term A·d² to I_c. The extra term is zero only when d = 0 — i.e., at the centroidal axis itself. This minimum property is why standard tables tabulate I_c: it is the most compact, reference-independent description of a cross-section's bending geometry."
 
-- question: "The parallel-axis theorem can be applied in reverse — subtracting A·d² — to find a moment of inertia about an axis closer to the centroid than the given reference axis."
+- question: "The parallel-axis theorem can be applied in reverse — subtracting A·d² — to find a moment of inertia about a non-centroidal axis closer to the centroid than the given reference axis."
   type: true-false
   answer: false
   explanation: "The parallel-axis theorem is I = I_c + A·d², where I_c is *specifically the centroidal* moment of inertia. You can rearrange it to I_c = I − A·d² to find I_c from a known non-centroidal I — but you cannot chain this to transfer between two arbitrary non-centroidal axes directly. The correct procedure is always: go through the centroidal axis. Transfer from a known axis to the centroid (subtract A·d²), then from the centroid to the target axis (add A·d'²). Directly subtracting to jump between non-centroidal axes is incorrect."

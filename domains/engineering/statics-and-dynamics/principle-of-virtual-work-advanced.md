@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The principle of virtual work extends from statics into dynamics when combined with D'Alembert's principle and expressed in generalized coordinates. Generalized forces Qᵢ represent the effective force in each generalized direction, allowing powerful energy-based methods without explicitly solving for constraint forces.
 
+## How It's Best Learned
+Derive the simple pendulum's equation of motion with θ as the generalized coordinate. Write the bob's virtual displacement, find Q_θ = −mgL sin θ from the virtual work of gravity, and add the inertia term from T = ½mL²θ̇². The rod tension never appears, and the result is mL²θ̈ = −mgL sin θ. Then repeat for a slider-crank, where skipping the constraint forces saves far more work.
+
+## Common Misconceptions
+- A virtual displacement is a real motion that takes place over time. (It is an imagined, infinitesimal change in configuration at a fixed instant that respects the constraints; time does not advance.)
+- Every reaction force drops out of the virtual work equation. (Only workless constraints drop out; friction at a sliding contact does virtual work and must be kept.)
+- A generalized force is a force in newtons. (Its units make Qᵢδqᵢ an energy; when qᵢ is an angle, Qᵢ is a moment in N·m.)
+- The number of generalized coordinates equals the number of bodies. (It equals the number of degrees of freedom; a slider-crank has three moving bodies but one degree of freedom.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +70,7 @@ The principle of virtual work extends from statics into dynamics when combined w
 
 - question: "Explain why constraint forces drop out when virtual work is expressed in generalized coordinates, and why this makes the method powerful for complex systems."
   type: short-answer
-  answer: "Virtual displacements in generalized coordinates are defined to be admissible — they satisfy all geometric constraints. Constraint forces (pin reactions, normal forces at frictionless contacts) act perpendicular to the directions allowed by the constraints, so they do zero work for any admissible virtual displacement. Since they contribute nothing to the total virtual work, they never appear in the generalized force Qᵢ. This eliminates the need to solve for constraint forces, reducing an n-body system with many constraints to n decoupled equations of motion in the true degrees of freedom."
+  answer: "Virtual displacements in generalized coordinates are defined to be admissible — they satisfy all geometric constraints. Constraint forces (pin reactions, normal forces at frictionless contacts) act perpendicular to the directions allowed by the constraints, so they do zero work for any admissible virtual displacement. Since they contribute nothing to the total virtual work, they never appear in the generalized force Qᵢ. This eliminates the need to solve for constraint forces, reducing a system of many bodies and constraints to one equation of motion per degree of freedom (the equations are generally still coupled)."
   explanation: "For a system with many rigid bodies and constraints, the Newtonian approach requires writing equations for every body and then solving a large system that includes all the internal constraint forces (tensions, normal forces, pin reactions). The virtual work method sidesteps this entirely — by choosing generalized coordinates that respect the constraints, you automatically eliminate those forces from the problem. For a robot arm with 6 joints, for example, this means 6 equations of motion in 6 generalized coordinates rather than equations for dozens of forces and reactions between links."
 ```
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Every rigid body has three principal axes (orthogonal directions where the inertia tensor is diagonal). Rotation about a principal axis is dynamically uncoupled; however, rotation about arbitrary axes requires full tensor analysis. Bodies naturally rotate stably about principal axes with maximum and minimum moments of inertia, but unstably about the intermediate axis.
 
+## How It's Best Learned
+Diagonalize one inertia tensor by hand. A thin a × b rectangular plate, with in-plane axes turned away from its edges, has a 3×3 tensor with one nonzero product of inertia; its eigenvalues return the known values mb²/12, ma²/12 and m(a² + b²)/12. Then put a rubber band around a book, toss it spinning about each of its three axes, and watch the intermediate one flip.
+
+## Common Misconceptions
+- A shaft is balanced once its center of mass lies on the axis. (That gives static balance only; unless the axis is also a principal axis, L is not parallel to ω and the bearings must supply a moment that turns with the shaft.)
+- Angular momentum points along the spin axis. (L = Iω lines up with ω only when ω lies along a principal axis; otherwise L has components off the spin axis.)
+- Spin about the minimum-moment axis stays stable in any real object. (The stability result assumes a rigid body with no energy loss; a body that flexes and dissipates energy drifts toward spin about its maximum-moment axis, as the Explorer 1 satellite did.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ Every rigid body has three principal axes (orthogonal directions where the inert
   answer: 1
   explanation: "Static balance (center of mass on the axis) does not guarantee dynamic balance. When the rotation axis is not a principal axis, the products of inertia are nonzero, meaning the inertia tensor is not diagonal in that frame. As a result, L = I·ω is not parallel to ω — the angular momentum vector is misaligned with the spin axis. This misalignment creates reaction torques that must be supplied by the bearings, producing vibration. Dynamic balancing requires aligning the rotation axis with a principal axis."
 
-- question: "A physicist tosses a rectangular book into the air trying to spin it about its three axes in turn. She finds it spins cleanly about the spine axis (smallest moment) and the cover-to-cover axis (largest moment), but tumbles chaotically when spun about the face-to-face axis (intermediate moment). What theorem explains this?"
+- question: "A physicist tosses a rectangular book into the air trying to spin it about its three axes in turn. She finds it spins cleanly about the spine axis (smallest moment) and the cover-to-cover axis (largest moment), but tumbles chaotically when spun about the axis that lies in the plane of the cover, perpendicular to the spine (intermediate moment). What theorem explains this?"
   type: multiple-choice
   options:
     - "The parallel-axis theorem — the intermediate axis has an incorrectly computed moment"
@@ -70,6 +78,6 @@ You already know how to compute the moment of inertia Ixx, Iyy, Izz of a body ab
 
 The full resistance to rotation is described by the **inertia tensor**, a 3×3 symmetric matrix. The off-diagonal entries are the **products of inertia** (e.g., Ixy = −∫xy dm), which measure how mass is distributed asymmetrically about coordinate planes. When the products of inertia are zero for a given coordinate frame, the matrix is diagonal and the axes are **principal axes**. Mathematically, finding principal axes is an eigenvalue problem: the principal moments of inertia are the eigenvalues, and the principal axes are the eigenvectors. For any rigid body, at least three mutually orthogonal principal axes always exist — this follows from the spectral theorem for symmetric matrices.
 
-The physical consequence of rotation about a principal axis is clean: **L** and **ω** are parallel, no reaction torques are needed, and the rotation proceeds without wobble. A symmetric object like a sphere or a circular disk has every axis through its center as a principal axis. An asymmetric object — a wrench, an L-shaped bracket — has a specific set of three orthogonal principal axes that must be found by solving the eigenvalue problem.
+The physical consequence of rotation about a principal axis is clean: **L** and **ω** are parallel, no reaction torques are needed, and the rotation proceeds without wobble. A uniform sphere has every axis through its center as a principal axis; a circular disk has its symmetry axis and every diameter as principal axes. An asymmetric object — a wrench, an L-shaped bracket — has a specific set of three orthogonal principal axes that must be found by solving the eigenvalue problem.
 
-The **intermediate axis theorem** (sometimes called the tennis racket theorem) is the most striking result: rotation is dynamically stable about the axes of maximum and minimum principal moments, but **unstable** about the intermediate axis. A slightly perturbed spin about the smallest or largest axis returns to that axis; a slight perturbation about the intermediate axis grows into a tumbling, flipping motion. You can demonstrate this by tossing a book: it spins cleanly about its short or long axis but tumbles chaotically if you spin it about its intermediate (face-to-face) axis. This same instability governs the attitude dynamics of spacecraft with asymmetric mass distributions, making principal axis alignment a critical design consideration.
+The **intermediate axis theorem** (sometimes called the tennis racket theorem) is the most striking result: rotation is dynamically stable about the axes of maximum and minimum principal moments, but **unstable** about the intermediate axis. A slightly perturbed spin about the smallest or largest axis returns to that axis; a slight perturbation about the intermediate axis grows into a tumbling, flipping motion. You can demonstrate this by tossing a book: it spins cleanly about the axis along its spine (smallest moment) or the axis through both covers (largest moment), but tumbles chaotically if you spin it about its intermediate axis, which lies in the plane of the cover, perpendicular to the spine. This same instability governs the attitude dynamics of spacecraft with asymmetric mass distributions, making principal axis alignment a critical design consideration.

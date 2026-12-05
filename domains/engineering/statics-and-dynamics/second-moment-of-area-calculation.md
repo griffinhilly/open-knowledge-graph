@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The second moment of area I is calculated by integration: I = ∫∫ r² dA, where r is the perpendicular distance from an axis. For composite sections, use the parallel-axis theorem: I = I_c + A d², where I_c is the moment about the centroid and d is the distance between axes. These properties are fundamental to beam bending analysis.
 
+## How It's Best Learned
+Derive bh³/12 yourself by integrating horizontal strips, dA = b dy, from y = −h/2 to h/2. Repeat about the base, from 0 to h, to get bh³/3, and confirm the parallel-axis theorem: bh³/12 + bh(h/2)² = bh³/3. Then compare a 50 × 200 mm plank on edge and laid flat; the two values of I differ by a factor of 16.
+
+## Common Misconceptions
+- The y in ∫y² dA can be measured from any convenient edge. (It must be measured from the axis you want I about; measuring from the base of a rectangle gives bh³/3, not the centroidal bh³/12.)
+- The I values of separate pieces can be added as long as each is about its own centroid. (Moments of inertia add only when all are about the same axis; shift each piece to the common axis with I_c + A·d² first.)
+- A central hole cuts I in proportion to the area removed. (Area near the axis contributes little; a central hole of radius R/2 in a solid circle of radius R removes 25% of the area but only about 6% of I.)
+
 ## Questions
 
 ```yaml

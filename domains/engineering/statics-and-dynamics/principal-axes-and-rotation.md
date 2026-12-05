@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 For any shape, there exist two perpendicular axes through the centroid (in 2D) where the moment of inertia reaches maximum and minimum values, and the product of inertia is zero. These principal axes are found through eigenvalue analysis or using Mohr's circle. Knowing principal axes is essential for analyzing bending in unsymmetric sections.
 
+## How It's Best Learned
+Work an equal-leg angle (L-section) by hand. Split it into two rectangles, find Ix, Iy and Ixy about the centroid, and draw Mohr's circle. Because Ix = Iy for this shape, the circle's center sits at Ix and 2θp comes out as 90°, so the principal axes lie at 45°, along and across the angle's line of symmetry. Then try an unequal-leg angle, where no such shortcut exists.
+
+## Common Misconceptions
+- Principal axes run parallel to a section's edges. (For an L- or Z-section the product of inertia about edge-parallel axes is nonzero, so the principal axes are rotated away from the edges.)
+- The angle measured on Mohr's circle is the rotation of the axes. (Angles on Mohr's circle are twice the physical angle, so the axes rotate by half the angle read off the circle.)
+- A vertical load on a beam produces only vertical deflection. (When the load plane is not a principal plane, as with an angle section whose legs are horizontal and vertical, the beam also deflects sideways.)
+- A section with no symmetry has no principal axes. (Every section has a pair of perpendicular centroidal principal axes; symmetry only makes them easy to find.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +59,7 @@ For any shape, there exist two perpendicular axes through the centroid (in 2D) w
 - question: "If the product of inertia of a cross-section is zero about a given set of centroidal axes, the two moments of inertia Ix and Iy about those axes must be equal to each other."
   type: true-false
   answer: false
-  explanation: "Ixy = 0 is the condition for principal axes — it tells you *which orientation* the axes have, not anything about the *magnitudes* of Ix and Iy. For a principal-axis orientation, Ix and Iy take their maximum and minimum values I₁ and I₂, which are generally very different. For example, a narrow rectangle (tall and thin) has Ix >> Iy even though Ixy = 0 about the centroidal axes. Equal moments of inertia would imply a rotationally symmetric shape like a circle or square, which is a much stronger condition than merely having zero product of inertia."
+  explanation: "Ixy = 0 is the condition for principal axes — it tells you *which orientation* the axes have, not anything about the *magnitudes* of Ix and Iy. For a principal-axis orientation, Ix and Iy take their maximum and minimum values I₁ and I₂, which are generally very different. For example, a narrow rectangle (tall and thin) has Ix >> Iy even though Ixy = 0 about the centroidal axes. Equal moments together with zero product of inertia occur only in special cases, such as a circle, a square or an equilateral triangle, where every centroidal axis is principal; that is a much stronger condition than merely having zero product of inertia."
 
 - question: "Explain why loading an asymmetric beam (such as an L-shaped section) along a non-principal axis causes deflection in two directions. What property of the cross-section is responsible?"
   type: short-answer

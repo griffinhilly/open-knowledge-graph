@@ -29,6 +29,14 @@ status: validated
 ## Core Idea
 For a rigid body in two-dimensional equilibrium, three independent equations must be satisfied: ΣF_x = 0, ΣF_y = 0, and ΣM = 0 about any point. These conditions ensure the body is both in translational and rotational equilibrium, with applications to beams, frames, and mechanism design.
 
+## How It's Best Learned
+Solve one pin-and-roller beam two ways. Take a 6 m beam with a pin at A, a roller at B, and 12 kN down at 2 m from A. Moments about A give B_y = 4 kN in one step. Moments about B give A_y = 8 kN, and ΣF_y = 0 then serves as a check. Then add a second pin and count unknowns to see why equilibrium alone no longer suffices.
+
+## Common Misconceptions
+- Moments must be taken about the centroid or a support. (ΣM = 0 holds about any point in the plane, including points off the body.)
+- Writing moment equations about more points gives more independent equations. (A planar rigid body has three independent equations; extra moment equations are combinations of these and cannot fix a fourth unknown.)
+- A fixed support supplies only reaction forces. (It also prevents rotation, so it supplies a reaction moment as a third unknown.)
+
 ## Questions
 
 ```yaml

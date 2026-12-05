@@ -1,0 +1,103 @@
+domains/engineering/statics-and-dynamics/mechanical-resonance-phenomena.md	how	4	0	ok	MF recomputed: 1/sqrt(0.5625+0.0025)=1.33, 10, 1/sqrt(9.04)=0.33, 1/sqrt(64.09)=0.12; zeta 0.2 at r=1 gives 2.5
+domains/engineering/statics-and-dynamics/mechanical-resonance-phenomena.md	mis	8	0	ok	peak 1/(2 zeta) at r=1 and MF<1 for r>sqrt(2) at any zeta checked
+domains/engineering/statics-and-dynamics/method-of-sections-detailed.md	how	4	0	ok
+domains/engineering/statics-and-dynamics/method-of-sections-detailed.md	mis	8	1	fixed	bullet 3 told readers to draw cut forces "pulling away from the cut"; read literally the arrow points back into the free body (compression); reworded to pointing out of the free body along the member
+domains/engineering/statics-and-dynamics/moment-of-a-force-concepts.md	how	4	0	ok	2(40) - 1(30) = 50 N·m ccw; |F| = 50 N so d = 1 m
+domains/engineering/statics-and-dynamics/moment-of-a-force-concepts.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/moment-of-inertia-about-centroid.md	how	4	0	ok	centroid (2000·50 + 2000·110)/4000 = 80 mm; d = 30 mm each; I = 1.667e6 + 0.067e6 + 2(1.8e6) = 5.33e6 mm⁴
+domains/engineering/statics-and-dynamics/moment-of-inertia-about-centroid.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/newtons-three-laws-mechanics.md	how	4	1	fixed	puck "slides backward with no force on it": weight and normal force still act; changed to "no horizontal force"
+domains/engineering/statics-and-dynamics/newtons-three-laws-mechanics.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/particle-dynamics-accelerated-motion.md	how	3	0	ok	N cos θ = mg, N sin θ = mv²/ρ gives tan θ = v²/(gρ)
+domains/engineering/statics-and-dynamics/particle-dynamics-accelerated-motion.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/particle-equilibrium-conditions.md	how	4	0	ok	T30 = 50 N, T60 = 86.6 N; cables meet at 90° so the force triangle is right-angled (50² + 86.6² = 100²)
+domains/engineering/statics-and-dynamics/particle-equilibrium-conditions.md	mis	8	0	ok	bullet 3 (magnitudes add to zero) is weakly phrased but names the real scalar-addition error
+domains/engineering/statics-and-dynamics/potential-energy-conservative-forces.md	how	4	0	ok	10 sin 30° = 5 m; 3-4-5 dogleg gives 7 m vs 5 m
+domains/engineering/statics-and-dynamics/potential-energy-conservative-forces.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/principal-axes-and-rotation.md	how	4	0	ok	Ix = Iy puts the center at Ix and makes 2θp = 90°
+domains/engineering/statics-and-dynamics/principal-axes-and-rotation.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/principal-moments-of-inertia.md	how	3	0	ok	thin plate has only Ixy nonzero; eigenvalues mb²/12, ma²/12, m(a²+b²)/12
+domains/engineering/statics-and-dynamics/principal-moments-of-inertia.md	mis	6	0	ok	Explorer 1 flat spin correct
+domains/engineering/statics-and-dynamics/principle-of-superposition-mechanics.md	how	4	0	ok	R_right = (20 + 80)/6 = 16.67, R_left = 13.33; parts (6.67, 3.33) + (6.67, 13.33) match
+domains/engineering/statics-and-dynamics/principle-of-superposition-mechanics.md	mis	6	0	ok	sqrt(200) = 14.1 N; cross term kx₁x₂ correct
+domains/engineering/statics-and-dynamics/principle-of-virtual-work-advanced.md	how	4	0	ok	δy = L sin θ δθ gives Q_θ = −mgL sin θ; d/dt(mL²θ̇) = Q_θ
+domains/engineering/statics-and-dynamics/principle-of-virtual-work-advanced.md	mis	8	0	ok	slider-crank: 3 moving bodies, 1 DOF (Gruebler 9 − 8)
+domains/engineering/statics-and-dynamics/rectilinear-motion-particles.md	how	4	0	ok	2×5 = 10 m/s; areas 25 + 100 + 20 = 145 m
+domains/engineering/statics-and-dynamics/rectilinear-motion-particles.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	how	3	0	ok	3-4-5 river triangle
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	how	4	0	ok	M_left = 10 + 90 = 100 kN·m cw; M_mid = 30 − 10 = 20 cw; x = 100/40 = 2.5 m reproduces both
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-planar.md	how	4	0	ok	B_y = 24/6 = 4 kN, A_y = 48/6 = 8 kN, sum 12
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-planar.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-spatial.md	how	4	0	ok	cable to C meets axis AC at C, so only T_D remains
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-spatial.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/rigid-body-plane-motion-analysis.md	how	4	0	ok	sqrt(2gh/1.5) = sqrt(4gh/3), sqrt(gh); a = (2/3) g sin θ so f = mg sin θ / 3
+domains/engineering/statics-and-dynamics/rigid-body-plane-motion-analysis.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/rigid-body-rotation-theory.md	how	3	0	ok	α = 2 rad/s², θ = 25 rad = 3.98 rev
+domains/engineering/statics-and-dynamics/rigid-body-rotation-theory.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/rolling-motion-analysis.md	how	4	0	ok	I/(mr²): sphere 0.4 < disk 0.5 < ring 1
+domains/engineering/statics-and-dynamics/rolling-motion-analysis.md	mis	6	1	fixed	bullet 3's second example (free wheel rolling down a slope, friction up the slope) has friction against the motion, so it supported the misconception it was meant to correct; replaced with a free wheel rolling up a slope, where friction points along the motion
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	how	4	0	ok	diagonal spin: L ∥ ω only if mb²/12 = ma²/12, i.e. a square
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/rotation-fixed-axis-dynamics.md	how	3	0	ok	mg − T = ma, Tr = I a/r gives a = mg/(m + I/r²)
+domains/engineering/statics-and-dynamics/rotation-fixed-axis-dynamics.md	mis	8	0	ok
+domains/engineering/statics-and-dynamics/second-moment-of-area-calculation.md	how	4	0	ok	bh³/12 + bh(h/2)² = bh³/3; plank 33.3e6 vs 2.08e6 mm⁴, ratio 16
+domains/engineering/statics-and-dynamics/second-moment-of-area-calculation.md	mis	6	0	ok	R/2 hole: 1/4 of area, 1/16 (6.25%) of I
+domains/engineering/statics-and-dynamics/space-trusses-3d-analysis.md	how	4	0	ok
+domains/engineering/statics-and-dynamics/space-trusses-3d-analysis.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	how	4	0	ok	d²V/dθ² = k − PL cos θ, so k − PL at θ = 0
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/static-friction-equilibrium.md	how	4	0	ok	100 sin 20° = 34.20; 0.5 × 93.97 = 46.98; 34.20 + 46.98 = 81.18 N
+domains/engineering/statics-and-dynamics/static-friction-equilibrium.md	mis	6	0	ok	34.2 − 20 = 14.2 N up the slope
+domains/engineering/statics-and-dynamics/statically-determinate-analysis.md	how	3	0	ok
+domains/engineering/statics-and-dynamics/statically-determinate-analysis.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/statically-determinate-indeterminate.md	how	3	0	ok
+domains/engineering/statics-and-dynamics/statically-determinate-indeterminate.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/support-reactions-classification.md	how	3	0	ok	normal to a 30° incline is 60° from horizontal
+domains/engineering/statics-and-dynamics/support-reactions-classification.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/systems-of-particles-mechanics.md	how	3	0	ok	60 × 3 = 90 × 2 = 180 kg·m/s
+domains/engineering/statics-and-dynamics/systems-of-particles-mechanics.md	mis	6	0	ok
+domains/engineering/statics-and-dynamics/mechanical-resonance-phenomena.md	old:q:4	2	2	fixed	writer flag 19: Tacoma Narrows answer blamed vortex shedding at the torsional frequency (forced resonance); standard account is torsional aeroelastic flutter, a self-excited instability; answer and explanation rewritten
+domains/engineering/statics-and-dynamics/mechanical-resonance-phenomena.md	old:explainer	1	1	fixed	same vortex-resonance account of Tacoma Narrows, plus "in minutes"; replaced with the flutter account
+domains/engineering/statics-and-dynamics/method-of-sections-detailed.md	old:explainer	1	1	fixed	writer flag 25: "cut must pass through exactly the members whose forces you want"; a cut usually crosses other members too; dropped "exactly"
+domains/engineering/statics-and-dynamics/method-of-sections-detailed.md	old:q:2	2	2	fixed	stem said a cut "must pass through no more than three members" (keyed true); cuts may cross members of known force, and one force can still be found from a larger cut when the other lines of action meet at a point; hedged to "should generally cut no more than three members of unknown force"; explanation's "free body is statically indeterminate" corrected; key unchanged
+domains/engineering/statics-and-dynamics/moment-of-a-force-concepts.md	old:q:3	1	1	fixed	explanation's last sentence said the application point matters for moments about points off the line of action; by transmissibility it never changes the moment; sentence deleted
+domains/engineering/statics-and-dynamics/moment-of-inertia-about-centroid.md	old:q:3	1	1	fixed	stem "subtract A·d² to find I about an axis closer to the centroid" keyed false, yet true when that axis is the centroidal one; added "non-centroidal"
+domains/engineering/statics-and-dynamics/moment-of-inertia-about-centroid.md	old:q:4	0	0	ok	writer flag 23 noted, not changed: neutral axis "coincides with the centroidal axis (for symmetric sections under pure bending)" is narrow but not false (coincidence with a centroidal axis needs bending about a principal axis); same wording in Explainer
+domains/engineering/statics-and-dynamics/particle-dynamics-accelerated-motion.md	old:q:2	1	1	fixed	writer flag 15: satellite on an escape trajectory cited as constant speed with forces acting; it decelerates, so net force is not zero; sentence deleted
+domains/engineering/statics-and-dynamics/potential-energy-conservative-forces.md	old:q:0	1	1	fixed	writer flag 10: ball "rolls" down a frictionless ramp; rolling needs friction; changed to slides in stem and option B; key unchanged
+domains/engineering/statics-and-dynamics/principal-axes-and-rotation.md	old:q:3	1	1	fixed	writer flag 22: "Ix = Iy with Ixy = 0 would imply a rotationally symmetric shape like a circle or square" reverses the implication; rewritten as special cases (circle, square, equilateral triangle) where every centroidal axis is principal
+domains/engineering/statics-and-dynamics/principal-moments-of-inertia.md	old:q:1	1	1	fixed	writer flag 2: book stem named a "cover-to-cover" (largest) and a "face-to-face" (intermediate) axis, which are the same axis; intermediate axis lies in the plane of the cover, perpendicular to the spine
+domains/engineering/statics-and-dynamics/principal-moments-of-inertia.md	old:explainer	2	2	fixed	same "face-to-face" intermediate axis and "short or long axis" labels fixed; "a circular disk has every axis through its center as a principal axis" is false for oblique axes (mr²/2 about the symmetry axis, mr²/4 about diameters); now symmetry axis and every diameter
+domains/engineering/statics-and-dynamics/principle-of-superposition-mechanics.md	old:q:0	1	1	fixed	writer flag 11: keyed reason for exact beam-deflection superposition was "F = ma is linear in force"; it rests on the linear-elastic, small-deflection beam equations, and is exact only within that model; stem, option B and explanation reworded, key unchanged
+domains/engineering/statics-and-dynamics/principle-of-superposition-mechanics.md	old:explainer	1	1	fixed	"equilibrium position of a beam" (a deflection result) called an exact consequence of Newton's laws; changed to support reactions, which do follow from linear equilibrium equations
+domains/engineering/statics-and-dynamics/principle-of-virtual-work-advanced.md	old:q:4	1	1	fixed	writer flag 16: "n-body system ... to n decoupled equations": Lagrange equations are generally coupled and number the degrees of freedom; reworded
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	old:core	1	1	fixed	writer flag 13: rotating-frame acceleration a_A = a_B + a_B/A + 2ω × v_B/A omitted α × r, ω × (ω × r) and muddled subscripts; replaced with the full form for translating and rotating frames
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	old:q:1	1	1	fixed	writer flag 12: ball "rolls" along the turntable yet moves straight in the ground frame; rolling contact would drag it; changed to slides without friction
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	old:q:3	1	1	fixed	writer flag 14: stem "Coriolis term accounts for the rotation of the frame itself" is ambiguous (the term exists because the frame rotates); restated as the term giving a point fixed in the frame its acceleration, so the keyed false is unambiguous
+domains/engineering/statics-and-dynamics/relative-motion-reference-frames.md	old:explainer	1	1	fixed	"full" acceleration transformation lacked the relative-acceleration term a_P/B (rel); added
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	old:q:0	1	1	fixed	writer flag 1: transport formula M_B = M_A + r_AB × R with r_AB from A to B has the wrong sign; correct is M_B = M_A + r_BA × R, r_BA from B to A (Q1 numbers: 480 N·m cw about B; old form gives 160); key unchanged
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	old:q:3	1	1	fixed	same transport-formula sign
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	old:q:4	1	1	fixed	same transport-formula sign in the answer
+domains/engineering/statics-and-dynamics/resultant-of-force-moment-systems.md	old:explainer	1	1	fixed	same transport-formula sign
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-spatial.md	old:q:4	1	1	fixed	writer flag 18: "if unknowns equal six, the system is determinate and solvable" also needs properly arranged supports; hedged
+domains/engineering/statics-and-dynamics/rigid-body-equilibrium-spatial.md	old:explainer	1	1	fixed	same count-is-sufficient claim; added the all-parallel and all-meeting-one-line exceptions
+domains/engineering/statics-and-dynamics/rigid-body-rotation-theory.md	old:q:0	1	1	fixed	writer flag 21: rotor tips "can approach or exceed the speed of sound"; tips are designed to stay subsonic; dropped "or exceed"
+domains/engineering/statics-and-dynamics/rolling-motion-analysis.md	old:core	1	1	fixed	writer flag 8: v = ωr called a nonholonomic constraint; rolling along a line integrates to x = rθ + C (holonomic); a disk or sphere rolling on a plane is the nonholonomic case. holonomic-and-nonholonomic-constraints.md (not on this list) makes the same claim
+domains/engineering/statics-and-dynamics/rolling-motion-analysis.md	old:q:2	1	1	fixed	writer flag 9: object "rolls" down a frictionless ramp; restated as rolling down a ramp vs a block sliding down an identical frictionless ramp; key unchanged
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	old:q:1	1	1	fixed	explanation said the symmetry axis, ω and L all trace cones; L is fixed in torque-free motion
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	old:q:2	1	1	fixed	"attitude representation uses three parameters (Euler angles, quaternions)": quaternions use four components with one constraint
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	old:q:4	3	3	fixed	writer flag 20: answer had L tracing a cone; explanation said torque-free precession "can build up" (only with energy dissipation) and listed a heavy top's nutation (driven by gravity torque) as torque-free
+domains/engineering/statics-and-dynamics/rotation-about-arbitrary-axis.md	old:explainer	1	1	fixed	"symmetry axis, ω and L ... sweep out cones": L is fixed; corrected
+domains/engineering/statics-and-dynamics/space-trusses-3d-analysis.md	old:core	1	1	fixed	writer flag 6: "requires at least 3m = 3n - 6" typo and wrong "at least"; now m = 3n − 6 as a determinacy count with six support reactions
+domains/engineering/statics-and-dynamics/space-trusses-3d-analysis.md	old:q:0	1	1	fixed	writer flag 7: six support reactions called "three force and three moment"; space-truss supports supply forces only, and six properly placed force components stop three translations and three rotations
+domains/engineering/statics-and-dynamics/space-trusses-3d-analysis.md	old:explainer	1	1	fixed	same moment-component claim
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	old:core	1	1	fixed	writer flag 3: inflection point mapped to neutral equilibrium; a stationary inflection (V ∝ q³) is unstable; neutral needs V locally constant
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	old:explainer	4	4	fixed	writer flags 3 and 4: inflection = neutral; "d²V = 0 usually means neutral" with even-derivative-only test (odd leading derivative gives unstable); "damping can stabilize a potential maximum" false (Kelvin–Tait–Chetaev); "gyroscopic forces can destabilize a potential minimum" false (follower forces can; gyroscopic forces can stabilize some maxima)
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	old:q:2	1	1	fixed	writer flag 4: explanation omitted the odd-leading-derivative case (unstable); added
+domains/engineering/statics-and-dynamics/stability-and-equilibrium-classification.md	old:q:4	1	1	fixed	answer said perturbations about a minimum "decay"; without damping they stay bounded and oscillate; zero curvature alone does not mean flat; corrected
+domains/engineering/statics-and-dynamics/static-friction-equilibrium.md	old:explainer	1	1	fixed	writer flag 17: wrongly assumed friction direction said to show up as N < 0; it shows up as a negative friction value with N normally unaffected
+domains/engineering/statics-and-dynamics/statically-determinate-analysis.md	old:q:2	1	1	fixed	writer flag 5: pin-pin redundant said to need flexural stiffness EI; on a straight beam the redundant is horizontal, vertical reactions still follow from statics, and the split needs axial stiffness EA; stem and explanation corrected, key unchanged
+domains/engineering/statics-and-dynamics/statically-determinate-analysis.md	old:explainer	2	2	fixed	writer flags 5 and 24: same EI claim; flat "Indeterminate structures are stronger" hedged to "often"
+domains/engineering/statics-and-dynamics/statically-determinate-indeterminate.md	old:explainer	1	1	fixed	writer flag 5: pin-pin redundant's compatibility given as zero deflection; it is no change in the distance between the pins, which brings in EA

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 A system of forces and moments can be reduced to a single resultant force and a resultant moment about a point. This simplification preserves the external effects of the original system, facilitating equilibrium analysis, design of support structures, and understanding how distributed or multiple forces combine.
 
+## How It's Best Learned
+Reduce one planar system to three equivalent forms. Take a 4 m beam with 10 kN down at 1 m and 30 kN down at 3 m from the left end. About the left end, R = 40 kN down with a 100 kN·m clockwise moment. About the midpoint, the moment is 20 kN·m clockwise. A single 40 kN force at 2.5 m from the left end reproduces both.
+
+## Common Misconceptions
+- The resultant moment is a fixed property of the force system. (Its value depends on the reference point; only the resultant force R is the same for every point.)
+- Every force system can be replaced by a single force. (A pure couple, with R = 0 and a nonzero moment, cannot; a general 3D system reduces at best to a wrench.)
+- A couple's moment depends on the point you take moments about. (A couple has the same moment about every point, so it adds unchanged to the moment sum wherever you take moments.)
+- The single equivalent force acts where the largest load is applied. (It acts along the line where R alone produces the same moment as the original system, such as through the centroid of a distributed load's area.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +47,7 @@ A system of forces and moments can be reduced to a single resultant force and a 
     - "Neither changes — the resultant is the same regardless of reference point"
     - "The resultant moment stays 320 N·m, but the resultant force direction changes"
   answer: 1
-  explanation: "The resultant force vector R is invariant — it doesn't depend on where you compute it. But the resultant moment does change with reference point, predictably: M_B = M_A + r_AB × R. Moving 2 m to the right adds a moment contribution from R acting through that offset. This does not mean the two systems are no longer equivalent — it means the moment representation changes while the physical equivalence is preserved."
+  explanation: "The resultant force vector R is invariant — it doesn't depend on where you compute it. But the resultant moment does change with reference point, predictably: M_B = M_A + r_BA × R, where r_BA points from B to A. Moving 2 m to the right adds a moment contribution from R acting through that offset: here 80 N × 2 m = 160 N·m clockwise, so M_B = 480 N·m clockwise. This does not mean the two systems are no longer equivalent — it means the moment representation changes while the physical equivalence is preserved."
 
 - question: "An engineer wants to represent a distributed load on a beam as a single equivalent force with no accompanying couple. She can do this by finding the point where:"
   type: multiple-choice
@@ -58,11 +67,11 @@ A system of forces and moments can be reduced to a single resultant force and a 
 - question: "Changing the reference point used to compute the resultant moment means the two original force systems are no longer equivalent — they now have different resultant moments."
   type: true-false
   answer: false
-  explanation: "False. Two systems that are equivalent (same R and same M about one point) remain equivalent about every point, because the transport formula M_B = M_A + r_AB × R applies identically to both systems. Both moments change by the same amount, so the difference between them — which is what equivalence tests — stays zero. Changing reference point changes the numerical value of the moment but cannot break equivalence."
+  explanation: "False. Two systems that are equivalent (same R and same M about one point) remain equivalent about every point, because the transport formula M_B = M_A + r_BA × R (r_BA pointing from B to A) applies identically to both systems. Both moments change by the same amount, so the difference between them — which is what equivalence tests — stays zero. Changing reference point changes the numerical value of the moment but cannot break equivalence."
 
 - question: "Why does the resultant moment of a force system change when you change the reference point, and why doesn't this affect whether two systems are equivalent?"
   type: short-answer
-  answer: "The resultant moment changes because shifting the reference point adds a moment contribution from the resultant force acting through the new offset: M_B = M_A + r_AB × R. Two systems are equivalent if they share the same R and M_A; when both are transported to a new point B using the same formula, their moments change by the same amount, so they remain equal. Equivalence is a property of the difference between two systems, not the absolute value of either moment."
+  answer: "The resultant moment changes because shifting the reference point adds a moment contribution from the resultant force acting through the new offset: M_B = M_A + r_BA × R, where r_BA points from B to A. Two systems are equivalent if they share the same R and M_A; when both are transported to a new point B using the same formula, their moments change by the same amount, so they remain equal. Equivalence is a property of the difference between two systems, not the absolute value of either moment."
   explanation: "The transport formula is the key: it tells you exactly how the moment changes with reference point, and it applies symmetrically to both systems being compared. Students who think changing the reference point 'breaks' equivalence are confusing the representation of a system with the physical fact of equivalence."
 ```
 
@@ -72,6 +81,6 @@ Imagine analyzing a bridge beam with a dozen applied loads at different position
 
 The **resultant force** is simply the vector sum of all forces: **R** = ΣF. There is nothing tricky here — you already know from your prerequisites that forces add as vectors, so you sum components along each axis. The **resultant moment** about a chosen reference point A is the sum of all moments about A: **M_A** = Σ(**r**ᵢ × **F**ᵢ) + ΣM_applied, where **r**ᵢ is the position vector from A to the point of application of force **F**ᵢ. The cross-product moment calculation is exactly the operation you learned in your prerequisite on moments of a force.
 
-The choice of reference point for the resultant moment matters computationally but not physically: the moment changes when you shift the reference point, but it changes in a predictable way. If you know **M_A** and **R**, the moment about any other point B is **M_B** = **M_A** + **r_{AB}** × **R**, where **r_{AB}** points from A to B. This transport formula means you only need to compute the resultant once about any convenient point, then move it wherever the problem demands.
+The choice of reference point for the resultant moment matters computationally but not physically: the moment changes when you shift the reference point, but it changes in a predictable way. If you know **M_A** and **R**, the moment about any other point B is **M_B** = **M_A** + **r_{BA}** × **R**, where **r_{BA}** points from B to A. This transport formula means you only need to compute the resultant once about any convenient point, then move it wherever the problem demands.
 
 A special and important case is the **wrench**: any general force-moment system can be reduced to a single force **R** and a moment **M_w** parallel to **R** (a wrench), acting along a specific line called the wrench axis. When the moment is perpendicular to the force (the typical engineering case), you can go further and reduce the system to a single resultant force acting at a specific point — the **center of pressure** for distributed loads, or the **centroid** of a load distribution. Recognizing when a system reduces to a single force (zero net moment about some point) versus a force-couple is the key judgment call in equilibrium analysis and structural design.

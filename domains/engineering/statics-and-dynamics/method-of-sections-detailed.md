@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The method of sections analyzes trusses by making an imaginary cut through the structure and treating one part as a free body. The internal forces at the cut members can then be found using moment equations (often eliminating most unknowns) and force equilibrium. This method is faster than joint analysis when only a few member forces are needed.
 
+## How It's Best Learned
+Work one Pratt truss both ways. Find a midspan bottom-chord force by the method of joints, then cut the same panel and take moments about the top joint where the top chord and diagonal meet. The two answers must match, and the section needs only one equation. With parallel chords, ΣF_y on the same free body then gives the diagonal force directly.
+
+## Common Misconceptions
+- The cut must be a straight vertical line. (A section can be inclined or curved, as long as it splits the truss into two parts and passes through the members you need.)
+- The moment center has to be a point on the free body. (Any point in the plane works, including the point where two cut members' lines of action meet when extended, which often lies outside the truss.)
+- You need to guess whether each cut member is in tension or compression before solving. (Draw every cut member force as tension, pointing out of the free body along the member; a negative result means compression.)
+- The free body can be drawn without the support reactions on that side. (Any reaction acting on the chosen part belongs on its free-body diagram, so reactions are usually found first from the whole truss.)
+
 ## Questions
 
 ```yaml
@@ -44,10 +53,10 @@ The method of sections analyzes trusses by making an imaginary cut through the s
   answer: 1
   explanation: "The method of sections allows you to isolate any interior member's force directly, without working through all preceding joints. For a single target member deep in a large truss, this eliminates many sequential steps. This is precisely the use case the method of sections was designed for. Joint-by-joint analysis from either support would require solving through many intermediate joints before reaching the target."
 
-- question: "In the method of sections, a cut through a statically determinate truss must pass through no more than three members, because three equilibrium equations can solve for at most three unknowns."
+- question: "In the method of sections, a cut through a statically determinate truss should generally cut no more than three members of unknown force, because three equilibrium equations can solve for at most three unknowns."
   type: true-false
   answer: true
-  explanation: "True. Three equilibrium equations (ΣFx = 0, ΣFy = 0, ΣM = 0) can solve for at most three unknowns. If the cut exposes more than three unknown member forces, the free body is statically indeterminate and cannot be solved by equilibrium alone. The three-member cut is the key practical constraint on where you can make the section."
+  explanation: "True. Three equilibrium equations (ΣFx = 0, ΣFy = 0, ΣM = 0) can solve for at most three unknowns. If the cut exposes more than three unknown member forces, that free body alone cannot give all of them, though one force can still be found when the other lines of action all pass through one point. The three-member cut is the key practical constraint on where you can make the section."
 
 - question: "The method of sections replaces the method of joints and should be used for all truss analysis problems."
   type: true-false
@@ -64,7 +73,7 @@ The method of sections analyzes trusses by making an imaginary cut through the s
 
 From the method of joints, you know that every truss member carries either tension or compression along its axis, and that equilibrium at each pin produces two scalar equations. The method of joints is systematic but slow — to find the force in a member deep inside a large truss, you must work joint by joint from the supports inward. The **method of sections** takes a shortcut: instead of resolving the truss pin by pin, you slice the entire structure in half with an imaginary cut, expose the internal forces, and treat the resulting fragment as a rigid free body.
 
-The cut must pass through exactly the members whose forces you want. By Newton's third law, the internal force in a cut member acts on your free body as an external force. If the cut passes through three members (the typical case for a simple truss), you have three unknowns and three equilibrium equations — the system is determinate. The key strategic insight is how to use **moment equations**. If you take moments about the point where two of the three cut members intersect, those two forces produce zero moment, and the equation isolates the third force directly, with no simultaneous equations to solve.
+The cut must pass through the members whose forces you want. By Newton's third law, the internal force in a cut member acts on your free body as an external force. If the cut passes through three members (the typical case for a simple truss), you have three unknowns and three equilibrium equations — the system is determinate. The key strategic insight is how to use **moment equations**. If you take moments about the point where two of the three cut members intersect, those two forces produce zero moment, and the equation isolates the third force directly, with no simultaneous equations to solve.
 
 Consider a Pratt truss spanning a bridge. If you want only the force in the bottom chord midspan, joint-by-joint analysis requires many steps. Instead, cut a vertical slice through the midspan panel — through the diagonal, the top chord, and the bottom chord. Take moments about the intersection of the diagonal and top chord; only the bottom chord force contributes a moment arm, giving its magnitude in one equation. This is the power of the method: strategic moment centers eliminate two unknowns at once.
 

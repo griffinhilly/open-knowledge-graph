@@ -25,14 +25,22 @@ status: validated
 ## Core Idea
 A conservative force is one where work done is independent of the path; it can be represented by a potential energy function: F = -∇U. Gravitational potential energy is mgh and elastic potential energy is ½kx². For conservative forces, mechanical energy E = KE + PE is conserved: E = constant along the motion.
 
+## How It's Best Learned
+Compare two routes between the same points. Dropping 5 m straight down or sliding 10 m down a frictionless 30° slope, a block receives the same work from gravity, mg(5 m). Pushed across a rough floor between points 5 m apart, directly or by a 3 m then 4 m dogleg, it receives friction work of −μmg(5 m) or −μmg(7 m). Then sketch U = ½kx² and read F as minus its slope.
+
+## Common Misconceptions
+- Potential energy has a definite value fixed by nature. (Only changes in U matter; the zero level is a free choice, and gravitational U belongs to the object–Earth system.)
+- Any non-conservative force in a problem rules out conservation of mechanical energy. (What matters is whether non-conservative forces do work; the normal force from a fixed frictionless track does none, so energy is still conserved.)
+- The force is largest where the potential energy is largest. (Force depends on the slope of U, since F = −dU/dx; at the top of a potential-energy hill, U is at a maximum but the force is zero.)
+
 ## Questions
 
 ```yaml
-- question: "A 1 kg ball is dropped straight down from height h = 5 m. A second 1 kg ball rolls down a curved frictionless ramp from the same height. Which ball has more kinetic energy at the bottom?"
+- question: "A 1 kg ball is dropped straight down from height h = 5 m. A second 1 kg ball slides down a curved frictionless ramp from the same height. Which ball has more kinetic energy at the bottom?"
   type: multiple-choice
   options:
     - "The dropped ball — it takes a shorter, more direct path and therefore does less work against gravity"
-    - "The rolled ball — the curved path allows gravity to act over a longer distance, generating more energy"
+    - "The ramp ball — the curved path allows gravity to act over a longer distance, generating more energy"
     - "Both have equal kinetic energy — gravity is a conservative force and only the height difference determines the work done"
     - "It depends on the exact shape of the ramp curve"
   answer: 2

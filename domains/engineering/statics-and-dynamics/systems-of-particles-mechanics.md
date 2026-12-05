@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A system of particles behaves as though all its mass were concentrated at the center of mass, which accelerates according to the net external force (internal forces cancel by Newton's third law). This decomposition separates translational motion from internal dynamics, simplifying analysis of complex multi-body systems including rigid bodies.
 
+## How It's Best Learned
+Work the two-skater push with numbers: 60 kg and 90 kg skaters push apart from rest, and the lighter one leaves at 3 m/s, so the heavier one moves at 2 m/s the other way. Track both positions for a few seconds and confirm the center of mass stays put. Then add an external force, such as friction on one skater, and watch the center of mass start to move.
+
+## Common Misconceptions
+- Moving your arms or legs in mid-air can change the path of your center of mass. (Limb motion is internal; it can change body shape and rotation, but only external forces set the center-of-mass path.)
+- The center of mass must lie inside the material of the body. (For a ring, a horseshoe or two separated particles, it can lie in empty space.)
+- If momentum is conserved, kinetic energy is conserved too. (Internal forces can change kinetic energy, as in an inelastic collision or two skaters pushing apart from rest.)
+
 ## Questions
 
 ```yaml

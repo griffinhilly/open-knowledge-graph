@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Newton's first law establishes the concept of inertia and inertial frames; the second law (F = ma) quantifies how forces cause acceleration in inertial frames; the third law (action-reaction) ensures momentum conservation in isolated systems. Together, these three statements form the complete axiomatic foundation of classical mechanics.
 
+## How It's Best Learned
+Test each law on a concrete case. Put a puck on the frictionless floor of a train that starts to speed up. From the ground the puck stays put; from the train it slides backward with no horizontal force on it, which shows the train frame is not inertial. Then push two touching blocks across a table and draw a separate free-body diagram for each, marking each third-law pair on different bodies.
+
+## Common Misconceptions
+- Action and reaction cancel, so nothing can accelerate. (The two forces of a third-law pair act on different bodies, so they never appear on the same free-body diagram and cannot cancel each other.)
+- The normal force on a book resting on a table is the third-law reaction to its weight. (The weight's partner is the book's pull on the Earth; the normal force and the weight act on the same body, and they balance here because the book has no vertical acceleration.)
+- A moving object needs a net force to keep moving. (With zero net force an object keeps a constant velocity; a net force changes the velocity.)
+- F = ma holds in any reference frame. (It holds in inertial frames; in an accelerating or rotating frame, fictitious forces must be added to make the equation work.)
+
 ## Questions
 
 ```yaml

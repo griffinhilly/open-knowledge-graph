@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 General plane motion combines translation of the center of mass and rotation about the center of mass. The velocity of any point is v = v_cm + ω × r. Kinetic energy is KE = ½m v_cm² + ½I_cm ω². The equations of motion are ΣF = m a_cm and ΣM_cm = I_cm α, which decouple translation and rotation.
 
+## How It's Best Learned
+Roll a solid cylinder and a thin-walled pipe of equal radius down the same ramp, then predict the result. Energy gives v = √(2gh/(1 + I/(mR²))): √(4gh/3) for the cylinder and √(gh) for the pipe. Then solve the cylinder with ΣF = m·a_cm, ΣM_cm = I_cm·α and a = αR; the friction force comes out as one third of mg sin θ.
+
+## Common Misconceptions
+- You can sum moments about any point and set the total equal to I_cm·α. (That form holds for moments about the center of mass; about another point P, add the moment of m·a_cm about P, or use I_P only in special cases such as a fixed axis.)
+- Friction on a rolling wheel opposes the motion and drains energy. (For rolling without slipping, static friction acts at a point with zero velocity and does no work; its direction is whatever keeps a = αR.)
+- Heavier objects roll down a ramp faster. (The speed depends on I/(mR²), not on mass or size; all uniform solid cylinders tie, and they beat thin-walled pipes.)
+
 ## Questions
 
 ```yaml

@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Rectilinear motion is one-dimensional motion along a straight path. Kinematics describes position x(t), velocity v = dx/dt, and acceleration a = dv/dt without reference to forces. For constant acceleration, kinematic equations relate displacement, velocity, time, and acceleration independently of the causing forces, enabling motion prediction.
 
+## How It's Best Learned
+Plot x(t), v(t) and a(t) on stacked, aligned axes for one trip: a car accelerates at 2 m/s² for 5 s, cruises at 10 m/s for 10 s, then brakes to rest in 4 s. Read v as the slope of x(t) and displacement as the area under v(t); the areas add to 25 + 100 + 20 = 145 m. Then try a case with a = f(x), using a = v dv/dx.
+
+## Common Misconceptions
+- Zero velocity means zero acceleration. (A ball at the top of a vertical throw has v = 0 but a = −g.)
+- Negative acceleration means the particle is slowing down. (It means the acceleration points in the negative direction; a particle moving in the negative direction with negative acceleration speeds up.)
+- The four constant-acceleration equations apply to any straight-line motion. (They come from integrating a constant a; when a depends on t, x or v, integrate a = dv/dt or a = v dv/dx instead.)
+- Distance traveled equals displacement. (If the particle reverses, distance is the total path length; split the motion at each point where v = 0.)
+
 ## Questions
 
 ```yaml

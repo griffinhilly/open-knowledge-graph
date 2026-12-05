@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Supports provide constraints that generate reaction forces and moments. Common supports include pinned connections (providing two force reactions), rollers (providing one perpendicular force), and fixed supports (providing two forces and one moment). The type of support determines how many unknowns must be solved for in equilibrium equations.
 
+## How It's Best Learned
+For each support, ask which motions it blocks and draw one reaction per blocked motion. Build a three-row table (roller, pin, fixed) with columns for blocked translations, blocked rotation and reaction components. Then draw free-body diagrams for a roller on a 30° incline, where the reaction tilts 60° from horizontal, and for a cantilever, where the wall moment appears.
+
+## Common Misconceptions
+- A roller's reaction is always vertical. (It acts normal to the surface the roller rides on, so on an incline it tilts.)
+- A pin pushes only along the beam. (A pin can transmit force in any in-plane direction, so it carries two unknown components; only a two-force member fixes the direction.)
+- A cable support can push as well as pull. (A cable can only pull along its own line, giving one unknown tension that must come out positive.)
+
 ## Questions
 
 ```yaml

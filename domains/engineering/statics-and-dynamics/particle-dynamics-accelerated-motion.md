@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Newton's second law, F = ma, relates the net force on a particle to its mass and acceleration, forming the foundation of kinetics. Dynamic equilibrium (d'Alembert's principle) treats inertial forces as applied forces, converting dynamics problems into statics-like equations solvable through free-body diagrams and equilibrium.
 
+## How It's Best Learned
+Draw two pictures side by side for every problem: the free-body diagram of forces and a kinetic diagram showing the vector ma. Start with a car on a flat curve, where ma is m·v²/ρ toward the center and friction alone supplies it. Then do a frictionless banked curve, where the normal force's horizontal component supplies m·v²/ρ, giving tan θ = v²/(gρ).
+
+## Common Misconceptions
+- An object moving at constant speed has no net force on it. (On a curved path, constant speed still involves an acceleration v²/ρ toward the center of curvature, which needs a net inward force.)
+- The ma vector is another force to draw on the free-body diagram. (In Newton's form, ma is the result of the forces and belongs on a separate kinetic diagram; only d'Alembert's method adds an inertial force, and it points opposite to a.)
+- On a banked curve the acceleration points down the slope of the road. (For a car holding a level circular path, the acceleration is horizontal, toward the center of the circle.)
+- A centrifugal force pushes the car outward on a curve. (In an inertial frame no outward force acts; the car tends to keep going straight, and friction or the normal force pulls it inward.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +62,7 @@ Newton's second law, F = ma, relates the net force on a particle to its mass and
 - question: "If a particle moves in a straight line at constant speed, Newton's second law tells us that no forces are acting on it."
   type: true-false
   answer: false
-  explanation: "ΣF = ma requires the NET force to be zero for zero acceleration — not that no forces exist. A book sliding at constant speed across a frictionless table has gravity and normal force both acting, but they cancel. A satellite in a straight-line escape trajectory has a gravitational force acting the whole time. Zero net force (ΣF = 0) is the correct condition for zero acceleration; the individual forces acting on the object may be large and non-zero."
+  explanation: "ΣF = ma requires the NET force to be zero for zero acceleration — not that no forces exist. A book sliding at constant speed across a frictionless table has gravity and normal force both acting, but they cancel. Zero net force (ΣF = 0) is the correct condition for zero acceleration; the individual forces acting on the object may be large and non-zero."
 
 - question: "D'Alembert's principle is algebraically equivalent to Newton's second law — it reformulates ΣF = ma as ΣF − ma = 0 so that dynamics problems can be treated using static equilibrium techniques."
   type: true-false

@@ -21,7 +21,15 @@ status: validated
 # Rolling Without Slipping: Kinematics and Dynamics
 
 ## Core Idea
-Rolling without slipping (v = ωr) is a nonholonomic constraint that couples translational and rotational motion. The no-slip condition at the contact point relates acceleration (a = αr) and, through energy analysis, reveals that rolling motion distributes kinetic energy between translation and rotation—the rolling object accelerates slower than one sliding freely.
+Rolling without slipping (v = ωr) is a kinematic constraint that couples translational and rotational motion. For rolling along a line it integrates to x = rθ + constant, so it is holonomic; a disk or sphere rolling freely on a plane is the classic nonholonomic case. The no-slip condition at the contact point relates acceleration (a = αr) and, through energy analysis, reveals that rolling motion distributes kinetic energy between translation and rotation—the rolling object accelerates slower than one sliding freely.
+
+## How It's Best Learned
+Mark a dot on the rim of a wheel or coin and roll it slowly beside a ruler: after one turn, the center has moved one circumference, 2πr. Trace or film the dot to see it stop at the ground and move fastest at the top. Then predict a ramp race for a ring, a disk and a solid sphere from v² = 2gh/(1 + I/(mr²)); the sphere wins and the ring comes last.
+
+## Common Misconceptions
+- Static friction on a rolling object drains energy like kinetic friction. (It acts at the contact point, which is momentarily at rest, so it does no work on a body that rolls without slipping.)
+- The friction force on a rolling object equals μN. (Static friction takes whatever value, up to μ_sN, is needed to keep a = αr; it reaches μ_sN only when slipping is about to start.)
+- Friction on a rolling wheel points backward, against the motion. (For a driven wheel speeding up, static friction on the tire points forward; for a free wheel rolling up a slope, it points up the slope, along the motion.)
 
 ## Questions
 
@@ -46,7 +54,7 @@ Rolling without slipping (v = ωr) is a nonholonomic constraint that couples tra
   answer: 2
   explanation: "Every point on a rolling object has two components of velocity: the translational velocity v of the center (same for all points), plus a rotational velocity relative to the center. At the top, the rotational velocity is +ωr = +v in the same direction as the translation, giving 2v total. At the contact point, the rotational velocity is -ωr = -v, exactly canceling the translational +v, giving zero — which is required by the no-slip condition. This geometry (contact at rest, top at 2v) is a direct consequence of the instantaneous center of rotation being at the contact point."
 
-- question: "A rolling object always reaches the bottom of a frictionless ramp more slowly than an identical sliding block, regardless of the object's mass."
+- question: "An object rolling without slipping down a ramp always reaches the bottom more slowly than a block sliding down an identical but frictionless ramp, regardless of the object's mass."
   type: true-false
   answer: true
   explanation: "The rolling constraint forces the object to distribute its kinetic energy between translational and rotational motion: KE_total = ½mv²(1 + I/mr²). A sliding block on a frictionless ramp converts all potential energy to translational KE = ½mv². Since the rolling object must also spin, less energy is available for translation at any given height, so it moves slower. Mass cancels from both sides of the energy equation (mgh = ½mv²(1 + I/mr²)), confirming that mass does not affect the outcome — only the shape ratio I/mr² matters."

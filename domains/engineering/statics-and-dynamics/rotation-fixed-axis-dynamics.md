@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 For a rigid body rotating about a fixed axis, angular kinematics parallels linear kinematics: ω = dθ/dt, α = dω/dt. The kinetic equation is ΣM = I α, where M is the net torque and I is the moment of inertia about the axis. Kinetic energy is KE = ½I ω². These equations fully describe the rotational motion of wheels, rotors, and other rotating machinery.
 
+## How It's Best Learned
+Work the hanging-mass pulley: a mass m on a cord wrapped around a pulley of radius r and moment of inertia I about its fixed axle. Draw separate free-body diagrams for the mass and the pulley, link them with a = αr, and solve to get a = mg/(m + I/r²). Check the limits: I → 0 gives free fall, and a large I gives a slow descent.
+
+## Common Misconceptions
+- The cord tension equals the hanging weight mg. (While the mass accelerates downward, T = m(g − a), which is less than mg.)
+- Moment of inertia depends only on the mass. (It depends on how the mass is spread around the axis; a ring and a disk of equal mass and radius have I = mr² and ½mr².)
+- A body turning at constant ω needs a net torque to keep turning. (With no friction, constant ω needs zero net torque; a net torque changes ω, as ΣM = Iα states.)
+- For a pivot away from the center of mass, ΣM = Iα can use I about the center of mass. (I must be taken about the fixed axis; use the parallel-axis theorem, I_O = I_G + md².)
+
 ## Questions
 
 ```yaml

@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 A particle in equilibrium experiences zero net force in all directions, requiring that the algebraic sum of all force components equals zero: ΣF_x = 0, ΣF_y = 0, and ΣF_z = 0 (in 3D). These equations allow determination of unknown forces or verification that equilibrium is maintained.
 
+## How It's Best Learned
+Hang a 100 N weight from two cables at 30° and 60° above the horizontal. Write ΣFx = 0 and ΣFy = 0 and solve: the 30° cable carries 50 N and the 60° cable about 86.6 N. Check by drawing the three forces tip to tail; they close into a right triangle. Then repeat a 3D case, writing each cable force as T times a unit vector built from coordinates.
+
+## Common Misconceptions
+- Equilibrium means the particle is at rest. (Zero net force means zero acceleration, so a particle moving at constant velocity is also in equilibrium.)
+- Each cable carries the hanging weight, or half of it. (Tensions depend on the cable angles; nearly horizontal cables can carry tensions much larger than the weight.)
+- Equilibrium means the force magnitudes add to zero. (The sum is a vector sum, so each component must cancel separately; magnitudes are positive and cannot add to zero.)
+- Choosing extra axes gives extra equations, so more unknowns can be solved. (Equations along rotated axes are combinations of the originals; a particle has two independent equations in 2D and three in 3D.)
+
 ## Questions
 
 ```yaml

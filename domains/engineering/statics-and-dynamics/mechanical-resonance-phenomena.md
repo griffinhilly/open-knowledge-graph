@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 When periodic external forces are applied to an oscillatory system, the response amplitude depends strongly on the ratio of driving frequency to natural frequency. At resonance (when they match), even small forces cause large-amplitude oscillations in undamped systems. Understanding resonance is critical for avoiding destructive vibrations in structures and machinery.
 
+## How It's Best Learned
+Tabulate the damped magnification factor MF = 1/√[(1 − r²)² + (2ζr)²], with r = Ω/ωₙ, for ζ = 0.05 at r = 0.5, 1, 2 and 3. You should get about 1.33, 10, 0.33 and 0.12. Plot the curve, then repeat with ζ = 0.2: the value at r = 1 falls to 2.5. A mass hung from a spring and shaken by hand at slow, matched and fast rates shows the same three regimes.
+
+## Common Misconceptions
+- Large vibrations need large forces. (Near resonance the magnification factor is high, so a small periodic force can produce a large response; the frequency ratio matters as much as the force.)
+- At resonance a real structure's amplitude becomes infinite. (Only the undamped model predicts unbounded growth; with damping, the steady-state amplitude at Ω = ωₙ is 1/(2ζ) times the static deflection.)
+- Driving a system faster than its natural frequency makes it vibrate even more. (Above resonance the response shrinks; once Ω exceeds √2·ωₙ, the magnification factor is below 1 for any damping level.)
+- Stiffening a structure moves it away from resonance in every case. (Stiffening raises ωₙ. If the excitation frequency is above ωₙ, a modest increase moves ωₙ toward it and can make matters worse.)
+
 ## Questions
 
 ```yaml
@@ -56,8 +65,8 @@ When periodic external forces are applied to an oscillatory system, the response
 
 - question: "Explain why the Tacoma Narrows Bridge collapsed under relatively light wind forces, connecting your explanation to the concept of resonance."
   type: short-answer
-  answer: "The bridge had a torsional natural frequency. Wind flowing past the bridge created vortices that shed alternately from each side at a frequency that matched (or approached) this natural frequency. Even though the periodic aerodynamic forces from vortex shedding were small, the magnification factor near resonance amplified them dramatically. Each cycle added energy that was not dissipated by the bridge's low damping, so oscillation amplitude grew progressively over minutes until the structure failed. Small force × large magnification factor = catastrophic response."
-  explanation: "The key lesson: resonance decouples force magnitude from response magnitude. Engineers now calculate natural frequencies and ensure they differ from expected excitation frequencies, or add damping to limit the magnification factor."
+  answer: "The standard engineering account is torsional flutter, not forced resonance from vortex shedding. Once the deck began twisting, its own motion changed the airflow so that the wind pushed on it in step with the twist. Each cycle fed in more energy than the bridge's low structural damping removed, so the amplitude grew until the deck failed. The link to resonance is that the motion stayed near a natural frequency of the deck and grew because energy input outpaced damping. The difference is that the forcing came from the motion itself, not from an outside force at a fixed frequency."
+  explanation: "Large oscillations can come from forced resonance or from self-excited instabilities such as flutter, where the aerodynamic force grows with the motion. Since 1940, long-span bridge decks have been wind-tunnel tested and shaped and stiffened so that flutter cannot start at expected wind speeds."
 ```
 
 ## Explainer
@@ -68,6 +77,6 @@ The solution to the forced oscillation equation reveals that the steady-state am
 
 In real systems with damping, the denominator never exactly reaches zero, but at resonance the magnification factor still peaks at 1/(2ζ), where ζ is the **damping ratio**. For lightly damped systems (ζ = 0.01, common in metal structures), this peak is 50 times the static deflection — a tiny alternating force produces oscillations fifty times larger than the same force applied statically. There is also a phase relationship: at low frequencies the response is in phase with the force; at resonance the response lags exactly 90° behind the driving force; above resonance the response is 180° out of phase. This phase shift is observable and is sometimes used to detect resonance experimentally.
 
-The engineering consequences are severe. The Tacoma Narrows Bridge collapsed in 1940 when wind-induced vortices excited the bridge's torsional natural frequency — small periodic aerodynamic forces grew to destructive amplitude in minutes. Rotating machinery (engines, fans, compressors) must pass through resonant frequencies during startup and shutdown, requiring the crossing to happen quickly or the resonance to be damped. Turbine blades, building floors, and aircraft wings are all designed so that their natural frequencies lie well away from expected excitation frequencies.
+The engineering consequences are severe. A related but different failure is the Tacoma Narrows Bridge, which collapsed in 1940 in a moderate wind. The standard engineering account is torsional flutter: the deck's own twisting drew energy from the wind faster than damping removed it, a self-excited instability rather than resonance with vortex shedding. Rotating machinery (engines, fans, compressors) must pass through resonant frequencies during startup and shutdown, requiring the crossing to happen quickly or the resonance to be damped. Turbine blades, building floors, and aircraft wings are all designed so that their natural frequencies lie well away from expected excitation frequencies.
 
 The **frequency response function** (FRF) is the systematic engineering tool for all this: it maps every driving frequency Ω to the steady-state amplitude and phase of the response. Plotting the FRF reveals resonant peaks (their frequencies identify natural frequencies), anti-resonances (frequencies where the response is locally suppressed), and the overall shape that determines how the system responds to any broadband excitation. Designing around resonance means either shifting ωₙ away from excitation frequencies (by changing stiffness k or mass m), adding damping to reduce the peak magnitude, or adding a tuned vibration absorber — a secondary mass-spring system deliberately tuned to cancel the primary resonance.

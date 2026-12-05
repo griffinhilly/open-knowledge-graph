@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 A moment (or torque) is the rotational effect of a force about a point or axis, equal to the force magnitude times the perpendicular distance from the axis to the line of action: M = F × d. Moments have direction (clockwise or counterclockwise in 2D, or vector direction in 3D) and accumulate algebraically; they cause rotational acceleration when not balanced.
 
+## How It's Best Learned
+Compute one moment three ways and check that they agree. Take F = (30, 40) N acting at r = (2, 1) m from point O. Varignon's theorem gives M = x·Fy − y·Fx = 2(40) − 1(30) = 50 N·m counterclockwise, and the z-component of r × F is the same expression. Since |F| = 50 N, the perpendicular distance must be 1 m; confirm it on a sketch of the line of action.
+
+## Common Misconceptions
+- The moment arm is the distance from the pivot to the point where the force is applied. (It is the perpendicular distance from the point to the force's line of action; the two are equal only when the force is perpendicular to the position vector.)
+- A larger force produces a larger moment. (A force whose line of action passes through the point produces zero moment however large it is; the moment depends on F and d together.)
+- Clockwise moments are negative by nature. (The sign is a convention; counterclockwise positive is common, but any choice works if every term uses it.)
+- Moments can only be taken about a pivot or support. (A moment can be computed about any point, and for a body in equilibrium the moment sum is zero about every point.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ A moment (or torque) is the rotational effect of a force about a point or axis, 
 - question: "The moment produced by a force about a pivot depends on the distance from the pivot to the specific point where the force is applied to the body."
   type: true-false
   answer: false
-  explanation: "The moment depends on the perpendicular distance from the pivot to the *line of action* — not to the specific application point. Two forces with the same magnitude and direction but applied at different points along the same line of action produce identical moments about any reference point. This is the principle of transmissibility: a force can be 'slid' along its line of action without changing its moment about any external point. The location of the application point matters only when computing moments about a point not on the line of action."
+  explanation: "The moment depends on the perpendicular distance from the pivot to the *line of action* — not to the specific application point. Two forces with the same magnitude and direction but applied at different points along the same line of action produce identical moments about any reference point. This is the principle of transmissibility: a force can be 'slid' along its line of action without changing its moment about any external point."
 
 - question: "Explain Varignon's theorem and why it is useful. What does it allow you to do instead of finding the perpendicular distance to the line of action directly?"
   type: short-answer

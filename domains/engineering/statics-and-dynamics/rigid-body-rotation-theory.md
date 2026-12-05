@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 A rigid body rotating about a fixed axis has all points moving in circles with the same angular velocity ω and angular acceleration α. The velocity and acceleration of any point depend on its distance from the axis; this kinematic relationship v = ωr is the foundation for analyzing rotational dynamics and energy.
 
+## How It's Best Learned
+Mark dots at several radii on a bicycle wheel or turntable. For one shared ω and α, compute v = ωr, a_t = αr and a_n = ω²r at each dot and sketch the vectors. Then work a spin-up with the constant-α equations: a wheel going from rest to 10 rad/s in 5 s has α = 2 rad/s² and turns through 25 rad, about 4 revolutions.
+
+## Common Misconceptions
+- Outer points have a larger angular velocity because they move faster. (All points of a rigid body share ω; the outer points move faster because v = ωr.)
+- A body spinning at constant ω has no accelerating points. (With α = 0 there is no tangential acceleration, but every point off the axis still has centripetal acceleration ω²r toward the axis.)
+- v = ωr works with ω in revolutions per minute. (It needs ω in radians per unit time; multiply rpm by 2π/60 to get rad/s.)
+
 ## Questions
 
 ```yaml
@@ -34,7 +42,7 @@ A rigid body rotating about a fixed axis has all points moving in circles with t
     - "6:1 — linear speed v = ωr scales linearly with radius, so the tip moves 6 times faster"
     - "36:1 — centripetal acceleration scales with r, and this ratio applies to speed as well"
   answer: 2
-  explanation: "In rigid body rotation, all points share the same ω, but linear speed depends on radius: v = ωr. The rivet at r = 1m has speed v = 50(1) = 50 m/s; the tip at r = 6m has speed v = 50(6) = 300 m/s — six times faster. This is why helicopter rotor tips can approach or exceed the speed of sound while the hub barely moves. The shared ω is the rotational quantity that is uniform; the linear speed is the translational quantity that varies with radius. Option D confuses centripetal acceleration (which scales with ω²r) with speed."
+  explanation: "In rigid body rotation, all points share the same ω, but linear speed depends on radius: v = ωr. The rivet at r = 1m has speed v = 50(1) = 50 m/s; the tip at r = 6m has speed v = 50(6) = 300 m/s — six times faster. This is why helicopter rotor tips can approach the speed of sound while the hub barely moves. The shared ω is the rotational quantity that is uniform; the linear speed is the translational quantity that varies with radius. Option D confuses centripetal acceleration (which scales with ω²r) with speed."
 
 - question: "Two points on a spinning rigid disk — one at radius r and one at radius 4r — are compared as the disk undergoes angular acceleration α. How do their tangential accelerations compare?"
   type: multiple-choice
