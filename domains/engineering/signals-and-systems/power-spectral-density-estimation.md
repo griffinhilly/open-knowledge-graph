@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 PSD estimation computes power spectrum from finite, noisy data. Periodogram (|DFT|²) is simple but biased; Welch method averages segmented periodograms to reduce variance at the cost of frequency resolution. Parametric methods assume signal model and achieve higher resolution from shorter records but fail if the model is misspecified. All methods involve bias-variance and resolution tradeoffs.
 
+## How It's Best Learned
+Generate unit-variance white noise, whose true PSD is flat, and compute periodograms with N = 256 and N = 4096. Both scatter around the same flat level by about as much as the level itself. Then apply Welch with 16 non-overlapping segments and watch the scatter shrink by about a factor of 4. Finally, add two sinusoids a few full-record bins apart and see the short segments merge them.
+
+## Common Misconceptions
+- Collecting more data makes the periodogram converge. (Its variance at each frequency stays near the square of the true PSD; more data gives finer bins, not smoother ones.)
+- Zero-padding lowers the variance or improves the true resolution. (Zero-padding only interpolates the spectrum onto a denser grid; it adds no information.)
+- Overlapping Welch segments give fully independent averages. (Overlapping segments share data, so the variance falls by less than the segment count suggests.)
+- Sharp peaks in an AR estimate prove the signal contains those tones. (A wrong model order can create spurious peaks or split one peak in two, so the peaks need checking against other evidence.)
+
 ## Questions
 
 ```yaml

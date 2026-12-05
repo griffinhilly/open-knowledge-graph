@@ -19,10 +19,19 @@ status: validated
 ## Core Idea
 State-space representation uses first-order differential (or difference) equations: ẋ = Ax + Bu, y = Cx + Du. This form generalizes to MIMO systems, handles initial conditions naturally, and is preferred for numerical simulation and control design. Realization converts transfer functions into canonical state-space forms (observable, controllable, diagonal).
 
+## How It's Best Learned
+Realize H(s) = 1/(s² + 3s + 2) by hand in controllable canonical form: A = [0 1; −2 −3], B = [0; 1], C = [1 0], D = 0. Compute C(sI − A)⁻¹B to get H(s) back, and check that the eigenvalues of A are −1 and −2. Then use H(s) = 1/(s+1) − 1/(s+2) to write the modal form, with A = diag(−1, −2), B = [1; 1], and C = [1 −1].
+
+## Common Misconceptions
+- A transfer function has exactly one state-space model. (Any invertible change of state coordinates gives a different model with the same transfer function.)
+- A pole-zero cancellation in H(s) removes that mode from the system. (The mode remains in the state equations; it can be excited by initial conditions and can make internal states grow even when H(s) looks stable.)
+- State variables are physical quantities that can be measured. (They can be chosen in many ways, and in canonical forms they are often abstract combinations; the output y = Cx is what is measured.)
+- The D matrix is always zero. (D is nonzero whenever the input reaches the output directly, which for a single-input, single-output system happens when the numerator and denominator of H(s) have the same degree.)
+
 ## Questions
 
 ```yaml
-- question: "Two state-space models (A₁, B₁, C₁, D) and (A₂, B₂, C₂, D) produce exactly the same transfer function, but A₁ ≠ A₂. Which statement is correct?"
+- question: "Two minimal state-space models (A₁, B₁, C₁, D) and (A₂, B₂, C₂, D) produce exactly the same transfer function, but A₁ ≠ A₂. Which statement is correct?"
   type: multiple-choice
   options:
     - "Both models are incorrect, since the transfer function uniquely determines the A matrix"
@@ -42,10 +51,10 @@ State-space representation uses first-order differential (or difference) equatio
   answer: 2
   explanation: "In diagonal (modal) form, A is a diagonal matrix with the system's poles on the diagonal. Each state variable xᵢ satisfies ẋᵢ = λᵢxᵢ + (coupling to input), meaning it evolves independently of the other state variables. The total response is a superposition of these decoupled modal responses. This makes the modal form ideal for analysis: you can see exactly which poles are fast/slow, well-damped/lightly-damped, and how strongly each is excited by the input. Controllable canonical form is useful for controller design but couples the state variables together in the A matrix."
 
-- question: "The eigenvalues of the A matrix in a state-space representation are identical to the poles of the corresponding transfer function."
+- question: "For a minimal (controllable and observable) state-space realization, the eigenvalues of the A matrix are identical to the poles of the corresponding transfer function."
   type: true-false
   answer: true
-  explanation: "The poles of the transfer function H(s) = C(sI−A)⁻¹B + D are the values of s where (sI−A)⁻¹ blows up, which occurs when det(sI−A) = 0. But det(sI−A) = 0 is exactly the characteristic equation of matrix A — its roots are the eigenvalues of A. This equivalence is one of the key bridges between the frequency-domain and state-space perspectives: poles, eigenvalues, and stability are all the same concept viewed from different angles."
+  explanation: "The poles of the transfer function H(s) = C(sI−A)⁻¹B + D are the values of s where (sI−A)⁻¹ blows up, which occurs when det(sI−A) = 0. But det(sI−A) = 0 is exactly the characteristic equation of matrix A — its roots are the eigenvalues of A. In a non-minimal realization a pole-zero cancellation can hide an eigenvalue from H(s), so every pole is an eigenvalue but not every eigenvalue is a pole; minimality rules this out. This equivalence is one of the key bridges between the frequency-domain and state-space perspectives: poles, eigenvalues, and stability are all the same concept viewed from different angles."
 
 - question: "A transfer function uniquely determines the A, B, C, D matrices of its state-space realization."
   type: true-false
@@ -62,8 +71,8 @@ State-space representation uses first-order differential (or difference) equatio
 
 You already know that transfer functions characterize a system by its poles and zeros — the roots that determine stability and frequency response. But transfer functions describe only the input-output relationship, hiding any internal structure of the system. The **state-space representation** makes that internal structure explicit. The **state vector** x captures all the information needed to predict the system's future behavior given future inputs — it is the system's "memory" at each instant.
 
-The four matrices have clear physical roles. **A** (the system matrix) governs how the state evolves on its own — its eigenvalues are the poles of the system, directly linking state-space to the transfer function picture you already know. **B** (the input matrix) specifies how each input channel drives each state variable. **C** (the output matrix) extracts the measured outputs from the state. **D** (the feedthrough matrix) models any direct path from input to output that bypasses the dynamics — it contributes a constant term to the transfer function at high frequency. Together, the transfer function H(s) = C(sI - A)⁻¹B + D shows exactly how A, B, C, D encode the pole-zero information from your earlier work.
+The four matrices have clear physical roles. **A** (the system matrix) governs how the state evolves on its own — in a minimal realization its eigenvalues are the poles of the system, directly linking state-space to the transfer function picture you already know. **B** (the input matrix) specifies how each input channel drives each state variable. **C** (the output matrix) extracts the measured outputs from the state. **D** (the feedthrough matrix) models any direct path from input to output that bypasses the dynamics — it contributes a constant term to the transfer function at high frequency. Together, the transfer function H(s) = C(sI - A)⁻¹B + D shows exactly how A, B, C, D encode the pole-zero information from your earlier work.
 
-The power of state-space becomes clear with MIMO (multiple-input, multiple-output) systems. A transfer function matrix for a MIMO system is unwieldy; a state-space model is a single unified description regardless of how many inputs and outputs are involved. State-space also handles initial conditions naturally — if x(0) ≠ 0, the response includes the homogeneous solution Ae^{At}x(0), capturing how stored energy at t=0 affects the output. Transfer functions implicitly assume zero initial conditions.
+The power of state-space becomes clear with MIMO (multiple-input, multiple-output) systems. A transfer function matrix for a MIMO system is unwieldy; a state-space model is a single unified description regardless of how many inputs and outputs are involved. State-space also handles initial conditions naturally — if x(0) ≠ 0, the output includes the homogeneous term Ce^{At}x(0), capturing how stored energy at t=0 affects the output. Transfer functions implicitly assume zero initial conditions.
 
 **Realization** is the inverse problem: given a transfer function H(s), find matrices A, B, C, D that produce it. The answer is not unique — many state-space models share the same transfer function. Canonical realizations are standardized choices. The **controllable canonical form** places the denominator polynomial coefficients directly in the last row of A, making the connection to the transfer function explicit and ensuring every state can be driven by the input. The **observable canonical form** is its transpose dual. The **diagonal (modal) form** diagonalizes A so each state variable evolves independently as a decoupled mode — particularly useful when the poles are distinct, since each diagonal entry of A is a pole and the system's behavior decomposes mode by mode. These canonical forms are the bridge between the frequency-domain analysis you know and the matrix-based world of modern control design.

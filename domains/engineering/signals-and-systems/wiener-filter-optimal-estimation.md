@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 The Wiener filter minimizes mean-square error for linear estimation, with optimal transfer function H(ω) = Sxy(ω)/Sxx(ω) in the frequency domain. It requires knowledge of signal and noise statistics. The non-causal solution is optimal but unrealizable; causal approximations reduce performance but enable real-time implementation.
 
+## How It's Best Learned
+Tabulate one example by hand. Take white noise with S_nn = 10 and signal PSD values of 100, 10, and 1 at three frequencies: the Wiener gains are about 0.91, 0.5, and 0.09. At each frequency the error is |1 − H|²S_ss + |H|²S_nn, so the Wiener errors sum to about 15, while the best pass-or-block choice sums to 21.
+
+## Common Misconceptions
+- The Wiener filter removes the noise and leaves the signal untouched. (It minimizes total mean-square error, so it also attenuates the signal at frequencies where noise dominates; the output is distorted but closer to the signal on average.)
+- The Wiener filter needs no prior information. (It needs the signal and noise power spectra, or the cross-spectrum between the desired signal and the observation; with wrong statistics it is no longer optimal.)
+- The Wiener filter is the best possible estimator. (It is the best linear time-invariant estimator; nonlinear or time-varying estimators can do better, for example when the signals are non-Gaussian or nonstationary.)
+- The causal Wiener filter is the non-causal one with its negative-time part cut off. (Truncation is not optimal in general; the causal solution comes from the Wiener-Hopf equation through spectral factorization.)
+
 ## Questions
 
 ```yaml

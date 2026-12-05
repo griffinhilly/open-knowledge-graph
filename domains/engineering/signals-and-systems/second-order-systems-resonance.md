@@ -19,7 +19,16 @@ status: validated
 # Second-Order Systems and Resonance
 
 ## Core Idea
-Second-order systems H(s) = ω_n²/(s² + 2ζω_n·s + ω_n²) exhibit resonance when underdamped (ζ < 1). Resonant frequency and peak magnitude depend on damping ratio ζ. Time-domain responses range from oscillatory (low ζ) to overdamped (high ζ). Understanding resonance is critical for vibration control and filter design.
+Second-order systems H(s) = ω_n²/(s² + 2ζω_n·s + ω_n²) exhibit a resonance peak when ζ < 1/√2 ≈ 0.707. Resonant frequency and peak magnitude depend on damping ratio ζ. Time-domain responses range from oscillatory (low ζ) to overdamped (high ζ). Understanding resonance is critical for vibration control and filter design.
+
+## How It's Best Learned
+Fix ω_n = 10 rad/s and tabulate three cases. At ζ = 0.1 the poles are −1 ± j9.95, the magnitude peaks at about 5 near 9.9 rad/s, and step overshoot is about 73%. At ζ = 0.5 the poles are −5 ± j8.66, the peak is about 1.15 at 7.07 rad/s, and overshoot is about 16%. At ζ = 1 there is a double pole at −10 and no peak.
+
+## Common Misconceptions
+- The magnitude response peaks exactly at ω_n. (It peaks at ω_r = ω_n√(1 − 2ζ²), below ω_n, and there is no peak at all once ζ ≥ 1/√2.)
+- Every underdamped system has a resonance peak. (The step response overshoots for every ζ < 1, but the frequency response peaks only for ζ < 1/√2 ≈ 0.707.)
+- Free oscillations happen at the natural frequency ω_n. (A disturbed underdamped system rings at ω_d = ω_n√(1 − ζ²), which differs from both ω_n and the peak frequency ω_r.)
+- Critical damping gives the fastest settling. (It is the fastest response without overshoot; a slightly underdamped design, around ζ = 0.7, often settles near the final value sooner.)
 
 ## Questions
 
@@ -32,7 +41,7 @@ Second-order systems H(s) = ω_n²/(s² + 2ζω_n·s + ω_n²) exhibit resonance
     - "The imaginary part of the poles indicates the system is marginally stable and will oscillate indefinitely"
     - "Pole locations cannot predict the frequency response — only the time-domain step response"
   answer: 1
-  explanation: "The real part of the poles (−0.05) represents the decay rate; the imaginary part (20) represents the damped oscillation frequency. A small real part relative to the imaginary part means the poles sit close to the imaginary axis — indicating very light damping (ζ ≈ 0.05/20 = 0.0025). Poles near the imaginary axis produce a sharp, tall resonance peak in the frequency response near ω = 20 rad/s. In the Tacoma Narrows analogy: light structural damping meant the poles were nearly on the imaginary axis, and wind driving near the natural frequency produced catastrophic amplitude buildup."
+  explanation: "The real part of the poles (−0.05) represents the decay rate; the imaginary part (20) represents the damped oscillation frequency. A small real part relative to the imaginary part means the poles sit close to the imaginary axis — indicating very light damping (ζ ≈ 0.05/20 = 0.0025). Poles near the imaginary axis produce a sharp, tall resonance peak in the frequency response near ω = 20 rad/s."
 
 - question: "Two second-order systems share the same natural frequency ω_n. System A has ζ = 0.05 and System B has ζ = 0.7. Both are driven by a sinusoidal input at ω_n. What does each system do?"
   type: multiple-choice
@@ -42,7 +51,7 @@ Second-order systems H(s) = ω_n²/(s² + 2ζω_n·s + ω_n²) exhibit resonance
     - "System B has a larger peak because higher ζ means more energy is stored per cycle"
     - "Neither system peaks exactly at ω_n; they both peak at lower frequencies"
   answer: 1
-  explanation: "Damping ratio ζ controls peak magnitude: the resonance peak is approximately 1/(2ζ) for small ζ. System A (ζ = 0.05) has a peak of ~10 times the DC gain — a large, sharp resonance. System B (ζ = 0.7 > 1/√2 ≈ 0.707) is just barely overdamped in frequency response terms — near or below the Butterworth threshold — producing little or no peak. Resonance requires that energy input accumulates faster than the system dissipates it; high damping bleeds energy too quickly for significant amplitude buildup."
+  explanation: "Damping ratio ζ controls peak magnitude: the resonance peak is approximately 1/(2ζ) for small ζ. System A (ζ = 0.05) has a peak of ~10 times the DC gain — a large, sharp resonance. System B (ζ = 0.7, just below 1/√2 ≈ 0.707) sits at the edge of the Butterworth threshold, so its peak is negligible: about 1.0002 times the DC gain. Resonance requires that energy input accumulates faster than the system dissipates it; high damping bleeds energy too quickly for significant amplitude buildup."
 
 - question: "Increasing the damping ratio ζ from 0.1 to 0.8 reduces both the overshoot in the step response and the height of the resonance peak in the frequency response."
   type: true-false
@@ -66,6 +75,6 @@ You already know how to read a transfer function's poles and zeros and compute t
 
 The natural frequency ω_n is the frequency at which the system would oscillate forever if there were no energy loss — like a frictionless pendulum. The damping ratio ζ describes how quickly energy is removed. When ζ = 0, oscillations never die. When ζ = 1 (critical damping), the system returns to rest as fast as possible without oscillating. When ζ > 1 (overdamped), it returns sluggishly with no oscillation at all. The interesting and practical regime is **underdamped**: 0 < ζ < 1, where the system oscillates while the amplitude decays exponentially. Most real springs, electrical LC circuits, and mechanical suspensions live in this regime.
 
-**Resonance** occurs in underdamped systems when an input frequency matches the system's natural frequency. At resonance, the frequency response magnitude peaks — sometimes dramatically so. The peak frequency is ω_r = ω_n√(1 − 2ζ²), which is close to ω_n for small ζ. The peak magnitude scales as 1/(2ζ√(1−ζ²)), so as ζ → 0, the peak becomes arbitrarily large. This explains why a child pumping a swing at exactly the right rhythm builds up large oscillations, and why the Tacoma Narrows Bridge famously collapsed — the driving frequency matched the bridge's natural frequency with insufficient damping.
+**Resonance** occurs in lightly damped systems when an input frequency is near the system's natural frequency. At resonance, the frequency response magnitude peaks — sometimes dramatically so. The peak frequency is ω_r = ω_n√(1 − 2ζ²), which is close to ω_n for small ζ. The peak magnitude scales as 1/(2ζ√(1−ζ²)), so as ζ → 0, the peak becomes arbitrarily large. This explains why a child pumping a swing at exactly the right rhythm builds up large oscillations. (The 1940 Tacoma Narrows Bridge collapse is often cited as forced resonance, but it was aeroelastic flutter, a self-excited oscillation in a steady wind.)
 
 Connecting back to your frequency response knowledge: the poles of H(s) are at s = −ζω_n ± jω_n√(1−ζ²). These complex poles sit in the left half-plane (stable system) but close to the imaginary axis when ζ is small. The closer they are to the imaginary axis, the sharper and taller the resonance peak. In filter design, a high-Q (low-damping) second-order system creates a sharp bandpass or notch; in mechanical design, low damping is usually dangerous and engineers add dashpots or viscoelastic materials to move the poles away from the axis. The pole locations give you both the transient behavior (decay rate, oscillation frequency) and the frequency response (where and how sharply the system resonates) — two descriptions of the same underlying physics.

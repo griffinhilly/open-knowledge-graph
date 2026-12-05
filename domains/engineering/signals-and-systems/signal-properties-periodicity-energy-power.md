@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Every signal can be characterized by whether it is periodic, its total energy (integral of squared magnitude), or its average power (energy per unit time). These properties determine which mathematical representations and analysis techniques are most suitable.
 
+## How It's Best Learned
+Classify four signals by direct computation: e^(−t)u(t) has E = 1/2 and P = 0; A cos(ω₀t) has infinite energy and P = A²/2; the unit step u(t) has infinite energy and P = 1/2; and t·u(t) is neither. Then test whether cos(2t) + cos(3t) and cos(t) + cos(√2 t) are periodic by checking whether the ratio of their frequencies is rational.
+
+## Common Misconceptions
+- A signal with bounded amplitude has finite energy. (A sinusoid is bounded, but its energy over all time is infinite; energy depends on how long the signal lasts as well as how large it is.)
+- The sum of two periodic signals is always periodic. (It is periodic only when the ratio of the periods is rational; cos(t) + cos(√2 t) never exactly repeats.)
+- A signal that decays toward zero must have finite energy. (It must decay fast enough: for t ≥ 1, the signal 1/t has finite energy, but 1/√t does not, because the integral of 1/t diverges.)
+- Every signal is either an energy signal or a power signal. (Some are neither, such as t·u(t), whose energy and average power both diverge.)
+
 ## Questions
 
 ```yaml
@@ -44,7 +53,7 @@ Every signal can be characterized by whether it is periodic, its total energy (i
     - "Neither — it is one-sided (only exists for t ≥ 0), so neither definition applies"
     - "Both — it satisfies both the energy and power definitions"
   answer: 1
-  explanation: "E = ∫₀^∞ (e^(−t))² dt = ∫₀^∞ e^(−2t) dt = 1/2, which is finite. The signal decays to zero, so its energy accumulation eventually stops — finite total energy makes it an energy signal. Its average power P = lim(T→∞)(1/T)·(finite constant) = 0, which confirms it is not a power signal. Any signal that eventually dies away to zero is an energy signal; signals that maintain nonzero amplitude forever (like sinusoids) are power signals."
+  explanation: "E = ∫₀^∞ (e^(−t))² dt = ∫₀^∞ e^(−2t) dt = 1/2, which is finite. The signal decays to zero, so its energy accumulation eventually stops — finite total energy makes it an energy signal. Its average power P = lim(T→∞)(1/T)·(finite constant) = 0, which confirms it is not a power signal. A signal that dies away to zero fast enough, as e^(−t) does, is an energy signal; signals that maintain nonzero amplitude forever (like sinusoids) are power signals."
 
 - question: "A signal can be both an energy signal and a power signal if it has a finite amplitude and a periodic structure."
   type: true-false

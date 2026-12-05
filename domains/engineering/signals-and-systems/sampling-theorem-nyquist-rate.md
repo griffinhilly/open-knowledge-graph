@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The Nyquist sampling theorem states that a bandlimited signal with maximum frequency f_max must be sampled at f_s ≥ 2·f_max to avoid losing information. If this condition is violated, aliasing—overlap of frequency components—corrupts the discrete signal and makes reconstruction impossible.
 
+## How It's Best Learned
+Sample cos(2π·1t) and cos(2π·9t) at 10 Hz and list the first few samples. They are identical, because cos(2π·9n/10) = cos(2πn − 2πn/10) = cos(2πn/10). Then practice folding: a 7 kHz tone sampled at 10 kHz shows up at 3 kHz. Finally, sketch the spectral copies at multiples of f_s, once with f_s above 2f_max and once below.
+
+## Common Misconceptions
+- The sampling rate only has to exceed the highest frequency. (It must be at least twice the highest frequency, so a signal with content up to 4 kHz needs at least 8 kHz.)
+- A filter after the sampler can remove aliasing. (Folded components look exactly like genuine in-band content, so the anti-aliasing filter has to act on the analog signal before sampling.)
+- The Nyquist rate and the Nyquist frequency are the same thing. (The Nyquist rate, 2f_max, is a property of the signal; the Nyquist frequency, f_s/2, is a property of the sampler.)
+- Joining the samples with straight lines rebuilds the original signal. (Exact reconstruction uses sinc interpolation, which is an ideal low-pass filter; straight-line interpolation only approximates it and distorts high-frequency content.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +64,7 @@ The Nyquist sampling theorem states that a bandlimited signal with maximum frequ
 - question: "Sampling a continuous signal inevitably introduces some information loss, regardless of how high the sampling rate is, because continuous signals have infinite resolution."
   type: true-false
   answer: false
-  explanation: "This is a fundamental misconception. For bandlimited signals, the Nyquist theorem guarantees that sampling above the Nyquist rate is perfectly lossless — the original continuous signal can be exactly recovered. The key condition is bandlimiting: if all energy is confined below f_max and you sample at f_s ≥ 2 × f_max, no information is lost. Sampling is not an approximation; it is a lossless change of representation when the bandwidth condition is satisfied. (Truly infinite-bandwidth signals cannot be sampled without loss, but practical signals are always bandlimited.)"
+  explanation: "This is a fundamental misconception. For bandlimited signals, the Nyquist theorem guarantees that sampling above the Nyquist rate is perfectly lossless — the original continuous signal can be exactly recovered. The key condition is bandlimiting: if all energy is confined below f_max and you sample at f_s ≥ 2 × f_max, no information is lost. Sampling is not an approximation; it is a lossless change of representation when the bandwidth condition is satisfied. (Truly infinite-bandwidth signals cannot be sampled without loss; practical signals are only approximately bandlimited, which is why an anti-aliasing filter is used.)"
 
 - question: "Why must an anti-aliasing filter be applied to a signal *before* sampling rather than after, and what does this tell us about the reversibility of aliasing?"
   type: short-answer

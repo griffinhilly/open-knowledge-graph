@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The matched filter is the optimal detector for a known signal s(t) corrupted by white Gaussian noise, with impulse response h(t) = s(T–t). The output at time T equals the correlation between received signal and template, maximizing SNR at the decision point and minimizing probability of symbol error in binary hypothesis testing.
 
+## How It's Best Learned
+Work a three-sample case by hand. Take the template s = [1, 1, −1], so h = [−1, 1, 1], and convolve h with the received sequence r = [0, 0, 1, 1, −1, 0, 0]. The output peaks at 3, the template's energy, at the sample where the pulse ends, and every other output has magnitude 1 or less. Then compute the aligned correlation r[2]s[0] + r[3]s[1] + r[4]s[2] directly and see that it also equals 3.
+
+## Common Misconceptions
+- The matched filter recovers the transmitted waveform. (Its signal output is the autocorrelation of s, a peak that shows whether and when the template is present; it is not a copy of s.)
+- The matched filter is the best linear filter for any kind of noise. (The form h(t) = s(T − t) maximizes SNR when the noise is white; for colored noise the best linear filter first whitens the noise.)
+- Turning up the filter's gain raises the output SNR. (Scaling h scales the signal and the noise by the same factor, so the SNR at time T does not change.)
+- The time reversal in h(t) = s(T − t) is there to make the filter causal. (The reversal turns convolution into correlation at time T; the delay T is what makes the reversed template causal.)
+
 ## Questions
 
 ```yaml

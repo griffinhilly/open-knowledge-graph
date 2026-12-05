@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 The Nyquist criterion uses the frequency response H(jω) plotted in the complex plane to determine closed-loop stability without explicitly computing poles. Encirclements of the (-1, 0) point indicate instability; gain and phase margins measure robustness to perturbations.
 
+## How It's Best Learned
+Sketch the plot for L(s) = K/(s+1)³ by hand. The phase reaches −180° at ω = √3, where |L| = K/8, so the curve crosses the negative real axis at −K/8. With K = 12 that crossing is at −1.5, the curve circles −1 twice clockwise, and Z = 2. Confirm with Routh–Hurwitz on s³ + 3s² + 3s + 1 + K, which for positive K gives stability exactly when K < 8.
+
+## Common Misconceptions
+- Any encirclement of −1 means the closed loop is unstable. (When the open loop has P right-half-plane poles, the closed loop needs P counterclockwise encirclements to be stable; "no encirclements" is the rule only when P = 0.)
+- The criterion is applied to the closed-loop frequency response. (It uses the open-loop response G(jω)H(jω) and predicts closed-loop stability from it.)
+- Plotting ω from 0 to ∞ is enough to count encirclements. (The count uses the whole contour: the mirror image for negative ω, the arc at infinity, and small detours around any open-loop poles on the jω axis.)
+- Good gain and phase margins prove the loop is robust. (Each margin checks one kind of change at one frequency; the plot can still pass close to −1 at some other frequency, so the smallest distance from −1 is a better single check.)
+
 ## Questions
 
 ```yaml
@@ -64,7 +73,7 @@ The Nyquist criterion uses the frequency response H(jω) plotted in the complex 
 
 From Bode plot analysis, you know how to read gain and phase margins from frequency response graphs — those margins tell you how far the open-loop response is from the instability boundary at −1. From pole-zero analysis, you know that a closed-loop system is stable if and only if all its poles lie in the left half of the s-plane. The **Nyquist criterion** unifies these ideas, giving a rigorous test for closed-loop stability based only on the open-loop frequency response, without ever computing the closed-loop poles explicitly.
 
-The mathematical foundation is the **argument principle** from complex analysis: if a function F(s) is analytic inside a closed contour in the s-plane, the number of times F(s) encircles the origin as s traverses the contour equals Z − P, where Z and P are the numbers of zeros and poles of F(s) inside the contour. For stability analysis, define F(s) = 1 + G(s)H(s) — the characteristic polynomial of the closed loop. The **Nyquist contour** encloses the entire right half plane (the region of instability). A closed-loop pole in the RHP is a zero of F(s) = 1 + G(s)H(s), which is equivalent to a zero of G(s)H(s) = −1. So counting encirclements of the point (−1, 0) in the G(s)H(s)-plane as s traverses the Nyquist contour gives N = Z − P, where Z is the number of unstable closed-loop poles and P is the number of unstable open-loop poles. For a stable closed loop, Z must equal zero: **N = −P** (counterclockwise encirclements equal the number of open-loop RHP poles, if any).
+The mathematical foundation is the **argument principle** from complex analysis: if a function F(s) has no poles or zeros on a closed contour in the s-plane, the number of times F(s) encircles the origin as s traverses the contour equals Z − P, where Z and P are the numbers of zeros and poles of F(s) inside the contour. For stability analysis, define F(s) = 1 + G(s)H(s) — a rational function whose zeros are the closed-loop poles. The **Nyquist contour** encloses the entire right half plane (the region of instability). A closed-loop pole in the RHP is a zero of F(s) = 1 + G(s)H(s), which is equivalent to a zero of G(s)H(s) = −1. So counting encirclements of the point (−1, 0) in the G(s)H(s)-plane as s traverses the Nyquist contour gives N = Z − P, where Z is the number of unstable closed-loop poles and P is the number of unstable open-loop poles. For a stable closed loop, Z must equal zero: **N = −P** (counterclockwise encirclements equal the number of open-loop RHP poles, if any).
 
 The practical recipe: plot G(jω)H(jω) as ω sweeps from 0 to +∞, then mirror (conjugate) to get −∞ to 0, and close the contour at infinity. Count net clockwise encirclements of (−1, 0). For a system with no open-loop RHP poles (P = 0), any clockwise encirclement means instability. For a system with P open-loop RHP poles (an unstable plant, for example), you need exactly P counterclockwise encirclements for stability. This is more powerful than Bode analysis alone: Bode margins implicitly assume a minimum-phase, stable open-loop system, while Nyquist handles non-minimum-phase plants and conditionally stable systems (where increasing gain actually stabilizes the loop) correctly.
 

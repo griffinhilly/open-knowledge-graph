@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 A minimum-phase system has all poles and zeros inside the unit circle (digital) or left half-plane (analog), resulting in minimum group delay for its magnitude response. Any transfer function factors as H(z) = Hmin(z)·Hap(z), where Hmin is minimum-phase and Hap is all-pass. This decomposition enables simultaneous specification of magnitude response and phase characteristics.
 
+## How It's Best Learned
+Compare H₁(z) = 1 − 0.5z⁻¹ (zero at 0.5) with H₂(z) = −0.5 + z⁻¹ (zero at 2). Show that both have |H(e^jω)|² = 1.25 − cos ω, then trace their phases from ω = 0 to π: H₁ ends where it started, while H₂ falls by π. Their impulse responses, [1, −0.5] and [−0.5, 1], show the minimum-phase system delivering its energy first.
+
+## Common Misconceptions
+- A minimum-phase system has no phase shift. (It has the least phase lag among stable causal systems with the same magnitude response, and that lag is usually not zero.)
+- A system with all its poles inside the unit circle is minimum-phase. (Pole locations decide stability; minimum phase also requires every zero inside the unit circle, so a stable system with a zero at z = 2 is not minimum-phase.)
+- The magnitude response pins down the system. (Many stable causal systems share one magnitude response and differ by all-pass factors; the minimum-phase member is the one with all zeros inside the unit circle.)
+- Any stable system can be undone by a stable causal inverse filter. (Inversion turns zeros into poles, so a zero outside the unit circle becomes an unstable pole in the inverse.)
+
 ## Questions
 
 ```yaml

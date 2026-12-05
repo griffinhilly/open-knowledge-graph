@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The Laplace transform has linearity, differentiation, integration, and shifting properties that simplify analysis. The inverse transform uses partial fraction decomposition or tables to recover time-domain signals from their Laplace transforms.
 
+## How It's Best Learned
+Work one problem end to end and check it. For F(s) = 1/[(s+1)(s+3)], the cover-up method gives A = 1/2 at s = −1 and B = −1/2 at s = −3, so f(t) = (1/2)(e^(−t) − e^(−3t))u(t). Confirm that f(0) = 0 matches the limit of sF(s) as s → ∞. Then derive the differentiation rule once by integration by parts, so the −f(0) term has a visible source.
+
+## Common Misconceptions
+- Partial fractions can be applied to any rational F(s) right away. (If the numerator's degree is equal to or higher than the denominator's, first divide to get a polynomial plus a strictly proper remainder; the polynomial part inverts to impulses and their derivatives.)
+- A repeated pole can be expanded like two separate poles that happen to share a value. (A double pole at s = p needs the terms A/(s − p) and B/(s − p)², and the second term inverts to Bte^(pt)u(t).)
+- The time-shift rule gives e^(−as)F(s) for any shifted version of f. (The rule covers f(t − a)u(t − a) with a > 0; for example, sin(t − a)u(t) is a different signal from sin(t − a)u(t − a), and only the second has transform e^(−as)/(s² + 1).)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ The Laplace transform has linearity, differentiation, integration, and shifting 
 - question: "A system whose transfer function has all poles located in the left half of the complex s-plane produces impulse responses that decay to zero over time — indicating a stable system."
   type: true-false
   answer: true
-  explanation: "Each pole in the left half-plane (negative real part) contributes a decaying exponential or damped sinusoid to the impulse response. Since all such terms vanish as t→∞, the response decays to zero — the definition of bounded-input bounded-output stability. A pole at s = 0 gives a constant (marginally stable); poles in the right half-plane give growing exponentials (unstable). This is why pole-zero plots are the primary stability analysis tool: stability is immediately visible from whether all poles lie left of the imaginary axis."
+  explanation: "Each pole in the left half-plane (negative real part) contributes a decaying exponential or damped sinusoid to the impulse response. Since all such terms vanish as t→∞, the response decays to zero, which for a rational transfer function is equivalent to bounded-input bounded-output stability. A pole at s = 0 gives a constant (marginally stable); poles in the right half-plane give growing exponentials (unstable). This is why pole-zero plots are the primary stability analysis tool: stability is immediately visible from whether all poles lie left of the imaginary axis."
 
 - question: "Computing the inverse Laplace transform generally requires evaluating the complex contour integral definition directly."
   type: true-false

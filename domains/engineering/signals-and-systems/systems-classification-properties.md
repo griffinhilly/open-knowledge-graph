@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Systems are classified by properties such as linearity (superposition), time-invariance, causality, and stability. LTI (Linear Time-Invariant) systems are particularly important because their behavior is completely determined by the impulse response, enabling convolution-based analysis.
 
+## How It's Best Learned
+Fill in a table that tests four systems on all four properties: y(t) = 2x(t) + 3, y[n] = x[n+1], the running integral of x from −∞ to t, and y(t) = x(2t). Write each test as an explicit check, such as feeding in x(t − T) and comparing the result with y(t − T). Note the surprises: the offset breaks linearity, the integrator is not BIBO stable, and time compression breaks time-invariance.
+
+## Common Misconceptions
+- y(t) = 2x(t) + 3 is linear because its graph is a straight line. (A zero input gives an output of 3, but a linear system must map zero input to zero output; this system is affine.)
+- A system with memory cannot be causal. (Memory means the output depends on values at other times; an integrator has memory and is causal because it uses only past values.)
+- A system is stable if one bounded test input gives a bounded output. (BIBO stability requires a bounded output for every bounded input; an integrator keeps a short pulse bounded but turns a step into a ramp.)
+- To test time-invariance, replace t with t − T everywhere in the formula. (Shift only the input: feed x(t − T) through the system as written and compare with y(t − T); explicit functions of t such as sin(2πt) stay unshifted.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ Systems are classified by properties such as linearity (superposition), time-inv
 - question: "To verify that a system satisfies the superposition principle, it is sufficient to confirm that doubling the input always doubles the output."
   type: true-false
   answer: false
-  explanation: "False. Superposition requires both homogeneity (scaling: α·x → α·y) and additivity (x₁ + x₂ → y₁ + y₂). Checking only scaling is insufficient because a system can satisfy homogeneity without being additive. For example, y(t) = x(t)·|x(t)| satisfies homogeneity for real scalars but violates additivity. You must test both conditions independently — or test the combined form y(a·x₁ + b·x₂) = a·y(x₁) + b·y(x₂) directly — to confirm linearity."
+  explanation: "False. Superposition requires both homogeneity (scaling: α·x → α·y) and additivity (x₁ + x₂ → y₁ + y₂). Checking only scaling is insufficient because a system can satisfy homogeneity without being additive. For example, y(t) = x(t)²/x(t−1), taken as 0 when x(t−1) = 0, satisfies homogeneity for real scalars but violates additivity. You must test both conditions independently — or test the combined form y(a·x₁ + b·x₂) = a·y(x₁) + b·y(x₂) directly — to confirm linearity."
 
 - question: "Explain why finding that a system is NOT time-invariant means you cannot use convolution with the impulse response to predict its output."
   type: short-answer

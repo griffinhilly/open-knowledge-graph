@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 System identification estimates unknown parameters (filter coefficients, plant poles) from input-output measurements. Least-squares minimizes prediction error ‖y – H·θ‖², with closed-form solution θ = (H^T·H)^(–1)·H^T·y. Recursive algorithms update estimates as new data arrives. Regularization prevents overfitting to noisy data by penalizing large parameter magnitudes.
 
+## How It's Best Learned
+Simulate y[k] = 0.8y[k−1] + 0.5u[k−1] plus small noise, build rows [y[k−1], u[k−1]], and solve the normal equations for θ = [a, b]. With a random ±1 input the estimates land near 0.8 and 0.5. Repeat using only data taken after the output has settled under a constant input: both columns are then nearly constant, so HᵀH is close to singular.
+
+## Common Misconceptions
+- More data always fixes a poor estimate. (If the input does not excite the system's dynamics, extra rows repeat the same information and HᵀH stays ill-conditioned.)
+- Least squares needs a model that is linear in the inputs. (It needs a model that is linear in the parameters; the regressors can be nonlinear functions of past inputs and outputs.)
+- The model with the smallest fitting residual is the best model. (Adding parameters never raises the residual on the fitting data, even when the extra terms only fit noise; separate validation data shows whether the model generalizes.)
+- Least-squares ARX estimates are unbiased whenever the noise has zero mean. (If the noise is colored, past outputs in the regressor are correlated with it, and the estimates stay biased even with unlimited data.)
+
 ## Questions
 
 ```yaml
@@ -33,7 +42,7 @@ System identification estimates unknown parameters (filter coefficients, plant p
     - "The model order is too low; adding more parameters would make H^T·H invertible"
     - "The sampling rate is too fast, causing aliasing that corrupts the regressor matrix"
   answer: 1
-  explanation: "Persistent excitation is the key condition: the input must contain enough frequency content to probe all the system's modes. A step function has energy only at zero frequency (DC) — it tells you the system's steady-state gain but nothing about its dynamics (poles, resonances). This makes columns of the regressor matrix H linearly dependent, causing H^T·H to become singular (or near-singular). A system with n poles requires an input with at least n distinct frequency components to be fully identifiable. This is not a noise problem (option A) or model complexity problem (option C) — it's a fundamental identifiability condition related to input design."
+  explanation: "Persistent excitation is the key condition: the input must contain enough frequency content to probe all the system's modes. After its short transient, a step supplies only a constant (DC) input — every new row repeats the system's steady-state gain and adds nothing about its dynamics (poles, resonances). This makes columns of the regressor matrix H linearly dependent, causing H^T·H to become singular (or near-singular). A system with n poles requires an input with at least n distinct frequency components to be fully identifiable. This is not a noise problem (option A) or model complexity problem (option C) — it's a fundamental identifiability condition related to input design."
 
 - question: "You increase the regularization parameter λ in ridge regression from 0.01 to 10 for a system identification problem. What effect does this have?"
   type: multiple-choice
@@ -53,7 +62,7 @@ System identification estimates unknown parameters (filter coefficients, plant p
 - question: "If the system being identified is nonlinear, least-squares estimation will fail to produce any useful model."
   type: true-false
   answer: false
-  explanation: "Least-squares identifies the best *linear* approximation to the system — which is often useful even for mildly nonlinear systems in a neighborhood around an operating point. Additionally, the least-squares framework extends to nonlinear-in-parameters models through basis expansion: the regressor matrix H can contain nonlinear functions of the inputs and past outputs (e.g., H_k = [y_{k-1}, y_{k-1}², u_{k-1}, u_{k-1}²]), and the identification problem remains linear in the unknown coefficients. Even for strongly nonlinear systems, a linear ARX or ARMAX model identified by least squares may provide a useful control-design approximation. 'Will fail' overstates the limitation considerably."
+  explanation: "Least-squares identifies the best *linear* approximation to the system — which is often useful even for mildly nonlinear systems in a neighborhood around an operating point. Additionally, the least-squares framework extends to models that are nonlinear in the signals through basis expansion: the regressor matrix H can contain nonlinear functions of the inputs and past outputs (e.g., H_k = [y_{k-1}, y_{k-1}², u_{k-1}, u_{k-1}²]), and the identification problem remains linear in the unknown coefficients. Even for strongly nonlinear systems, a linear ARX or ARMAX model identified by least squares may provide a useful control-design approximation. 'Will fail' overstates the limitation considerably."
 
 - question: "Why must the input signal be 'persistently exciting' for least-squares system identification to succeed, and what happens if this condition is violated?"
   type: short-answer

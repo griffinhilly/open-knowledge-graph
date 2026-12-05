@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The transfer function H(s) = Y(s)/X(s) is the ratio of output to input in the Laplace domain and fully characterizes a linear system. Poles are roots of the denominator (determine stability and transient response); zeros are roots of the numerator (affect frequency response shape).
 
+## How It's Best Learned
+Start from the ODE y″ + 4y′ + 3y = x′ + 2x with zero initial conditions and transform it to H(s) = (s + 2)/[(s + 1)(s + 3)]. Mark the poles at −1 and −3 and the zero at −2. Partial fractions give h(t) = (1/2)(e^(−t) + e^(−3t))u(t), so each pole appears as one decaying mode, and H(0) = 2/3 gives the DC gain.
+
+## Common Misconceptions
+- Zeros decide stability the same way poles do. (Stability depends on the poles; zeros shape how strongly each mode and each frequency shows up in the output.)
+- The transfer function includes the effect of initial conditions. (H(s) is defined with zero initial conditions; the response to a nonzero initial state has to be added separately.)
+- Poles at s = −1 and s = −3 mean the system resonates at 1 and 3 rad/s. (Real poles give decaying exponentials with no oscillation; only the imaginary part of a pole sets an oscillation frequency.)
+- Canceling a common factor in H(s) never matters. (The reduced H(s) gives the same zero-state input-output behavior, but the canceled mode can still exist inside the system and respond to initial conditions.)
+
 ## Questions
 
 ```yaml

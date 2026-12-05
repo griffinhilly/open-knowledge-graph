@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The Laplace Transform X(s) = ∫₀^∞ x(t)e^(-st) dt extends the Fourier transform to complex frequencies s = σ + jω, enabling analysis of causal and unstable signals. It converts differential equations into algebraic ones, simplifying system modeling and analysis.
 
+## How It's Best Learned
+Derive one transform by hand: integrating e^(−at)e^(−st) from 0 to ∞ gives 1/(s+a), and the integral converges only for Re(s) > −a. Then solve dy/dt + 2y = 0 with y(0) = 1 both classically and by transform: sY(s) − 1 + 2Y(s) = 0 gives Y(s) = 1/(s+2), so y(t) = e^(−2t). Mark the pole at s = −2 on an s-plane sketch and tie its position to the decay rate.
+
+## Common Misconceptions
+- The Laplace transform is the Fourier transform with s written in place of jω. (s = σ + jω has a real part, and the extra factor e^(−σt) lets the integral converge for signals such as e^(2t)u(t), whose Fourier integral diverges.)
+- If the integral converges for one value of s, it converges for every value. (It converges only in a region of convergence; for e^(2t)u(t) that region is Re(s) > 2, and for smaller σ the integral diverges.)
+- Transforming an ODE throws away the initial conditions. (The rule L{dx/dt} = sX(s) − x(0⁻) carries the initial value into the algebraic equation as an explicit term.)
+- A pole with a nonzero imaginary part makes a system unstable. (The sign of the real part decides growth or decay; a pole at s = −3 + 2j gives a decaying oscillation like e^(−3t)cos(2t).)
+
 ## Questions
 
 ```yaml
@@ -67,7 +76,7 @@ The Laplace Transform X(s) = ∫₀^∞ x(t)e^(-st) dt extends the Fourier trans
 
 You already know the Fourier transform: X(jω) = ∫ x(t)e^(−jωt)dt. It decomposes a signal into complex exponentials e^(jωt) along the imaginary frequency axis. The Laplace transform is a generalization: instead of restricting the exponent to purely imaginary frequencies, it allows a **complex frequency** s = σ + jω, giving X(s) = ∫₀^∞ x(t)e^(−st)dt. The Fourier transform is the special case σ = 0 — a slice along the imaginary axis of the complex s-plane. This seemingly small extension unlocks analysis of signals and systems that the Fourier transform cannot handle.
 
-The crucial practical difference is convergence. The Fourier transform requires ∫|x(t)|dt to be finite — it fails for growing exponentials, step functions, and many other signals that appear constantly in engineering. The Laplace transform multiplies by e^(−σt) before integrating. By choosing σ large enough, this decaying envelope ensures the integral converges even for signals that grow in time. The set of s-values for which the integral converges is the **region of convergence (ROC)**. Causal signals (zero for t < 0) have ROCs that are right half-planes to the right of the rightmost pole. This is why the one-sided Laplace transform (integral from 0 to ∞) is the standard for analyzing causal systems — it handles initial conditions naturally and sidesteps non-causal complications.
+The crucial practical difference is convergence. The ordinary Fourier integral converges for certain when ∫|x(t)|dt is finite; it fails for growing exponentials, and steps and many other signals that appear constantly in engineering have Fourier transforms only in a generalized sense, with impulses. The Laplace transform multiplies by e^(−σt) before integrating. By choosing σ large enough, this decaying envelope ensures the integral converges even for signals that grow in time. The set of s-values for which the integral converges is the **region of convergence (ROC)**. Causal signals (zero for t < 0) have ROCs that are right half-planes to the right of the rightmost pole. This is why the one-sided Laplace transform (integral from 0 to ∞) is the standard for analyzing causal systems — it handles initial conditions naturally and sidesteps non-causal complications.
 
 The engineering power of the Laplace transform comes from a simple property: differentiation in time becomes multiplication by s. The Laplace transform of dx/dt is sX(s) − x(0⁻). This converts an ordinary differential equation — the natural language of circuits, mechanical systems, and control theory — into an algebraic equation in the variable s. Initial conditions appear explicitly as additive terms, so solving a system with non-zero initial state is just algebraic manipulation followed by an inverse transform. What was a multi-step differential equation problem becomes a rational function problem, solvable with partial fractions.
 

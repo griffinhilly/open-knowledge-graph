@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Parseval's theorem states that the total energy of a signal is the same whether computed in time or frequency: ∫|x(t)|² dt = ∫|X(f)|² df. The energy spectral density |X(f)|² shows how energy is distributed across frequencies.
 
+## How It's Best Learned
+Check the theorem on a 4-point DFT first: x = [1, 1, 0, 0] has Σ|x|² = 2, its DFT is [2, 1 − j, 0, 1 + j] with Σ|X|² = 8, and dividing by N = 4 recovers 2. Then take a unit-height pulse of width 1, whose energy is 1, and integrate its sinc² spectrum over the main lobe, |f| < 1, to find about 90% of the energy there.
+
+## Common Misconceptions
+- |H(f)| is the fraction of energy a filter passes at frequency f. (Energy scales with |H(f)|², so a gain of 0.707 passes about half the energy at that frequency.)
+- Parseval's theorem means a filter preserves energy. (The theorem says the Fourier transform preserves energy; a filter reshapes the spectrum and usually changes the total.)
+- The DFT version needs no scaling factor. (With the usual unnormalized DFT, Σ|x[n]|² = (1/N)Σ|X[k]|²; dropping the 1/N gives an energy N times too large.)
+- For a real signal, integrating |X(f)|² over positive frequencies gives the total energy. (The negative frequencies hold an equal share, so the positive half gives only half the energy.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +75,7 @@ Parseval's theorem states that the total energy of a signal is the same whether 
 
 From the Fourier transform, you know that a signal can be decomposed into sinusoidal components, with X(f) telling you the amplitude and phase of each frequency component. The Fourier transform is a change of representation — the same signal, viewed through a different lens. Parseval's theorem is a statement that this change of lens conserves something important: energy. Just as rotating a 3D coordinate system changes the components of a vector but not its length, the Fourier transform changes how a signal is represented but not its total energy content.
 
-The theorem ∫|x(t)|² dt = ∫|X(f)|² df has a straightforward interpretation. The left side is the total signal energy computed in the time domain: you square the instantaneous amplitude at every moment and integrate. The right side computes the same total by squaring the magnitude of each frequency component and summing across all frequencies. The two must be equal because both are computing the same physical quantity — just from different vantage points. The quantity |X(f)|² is the **energy spectral density**: it tells you how much energy is concentrated in each narrow band of frequencies. A pure sinusoid concentrates all its energy at a single frequency; a short pulse spreads energy broadly across many frequencies; a bandlimited signal has |X(f)|² = 0 outside some frequency range.
+The theorem ∫|x(t)|² dt = ∫|X(f)|² df has a straightforward interpretation. The left side is the total signal energy computed in the time domain: you square the instantaneous amplitude at every moment and integrate. The right side computes the same total by squaring the magnitude of each frequency component and summing across all frequencies. The two must be equal because both are computing the same physical quantity — just from different vantage points. The quantity |X(f)|² is the **energy spectral density**: it tells you how much energy is concentrated in each narrow band of frequencies. A pure sinusoid, a power signal, puts all its power at ±f₀; a short pulse spreads energy broadly across many frequencies; a bandlimited signal has |X(f)|² = 0 outside some frequency range.
 
 For **power signals** — periodic or stationary random signals that have infinite energy but finite average power — the analogous result involves the **power spectral density** (PSD). The total average power equals the integral of the PSD over all frequencies. This extension is especially important in communications and signal processing, where you care not just about whether a signal has finite energy, but about how its power is distributed across the spectrum (is the noise concentrated in a narrow band? does the useful signal overlap with the noise?).
 

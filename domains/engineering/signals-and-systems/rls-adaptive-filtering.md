@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Recursive Least-Squares (RLS) adapts filter coefficients to minimize weighted sum of squared errors using matrix inversion lemma for efficient recursive updates. Convergence is typically faster than LMS and can track time-varying systems with exponential weighting. The O(N²) complexity per update is higher than LMS but suitable for ill-conditioned channels.
 
+## How It's Best Learned
+Start from the batch solution w = R⁻¹p and write the weighted correlation matrix recursively: R(n) = λR(n−1) + u(n)u(n)ᵀ. Because each step adds a rank-one term, the matrix inversion lemma updates P = R⁻¹ without a full inversion. Then identify a short FIR system from a strongly correlated input with both LMS and RLS and compare their learning curves. Relate λ to an effective memory of about 1/(1 − λ) samples.
+
+## Common Misconceptions
+- RLS is LMS with a cleverer step size. (RLS solves a weighted least-squares problem at each step using the inverse correlation matrix, which makes its update Newton-like rather than a gradient step with a tuned scalar.)
+- A smaller forgetting factor always gives a better filter. (A smaller λ shortens the memory, so the filter tracks changes faster but its steady-state estimates are noisier.)
+- RLS is numerically safe because it computes an exact solution. (In finite precision P can lose symmetry or positive definiteness, so practical versions use stabilized forms or periodic resets.)
+- The starting value of P does not matter. (P is usually started as a large multiple of the identity; this choice acts like a prior on the weights and shapes the early updates before the data dominate.)
+
 ## Questions
 
 ```yaml

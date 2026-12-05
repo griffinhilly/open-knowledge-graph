@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 The Short-Time Fourier Transform (STFT) computes Fourier transform of overlapping windowed segments to provide time-frequency representation: STFT(t,ω) = ∫ x(τ)·w(τ–t)·e^(–jωτ) dτ. It trades time and frequency resolution: narrower windows improve time localization but worsen frequency resolution. Spectrograms visualize STFT magnitude showing frequency evolution over time.
 
+## How It's Best Learned
+Build a test signal that holds 500 Hz for half a second and then jumps to 520 Hz. Compute spectrograms with a 10 ms window and a 100 ms window. The short window marks the jump time sharply but cannot tell the two tones apart, since its frequency resolution is roughly 1/(10 ms) = 100 Hz. The long window separates the tones but smears the jump over about 100 ms.
+
+## Common Misconceptions
+- A spectrogram shows the exact frequency content at each instant. (Each column describes the windowed segment around that time, so it blends everything inside the window and blurs both time and frequency by the window's extent.)
+- Zero-padding each frame improves frequency resolution. (It interpolates the frame's spectrum onto finer bins but leaves the window's main lobe as wide as before; a longer window is what narrows it.)
+- More overlap between frames improves time resolution. (Overlap gives more frames per second and a smoother display, but each frame still averages over the full window length.)
+
 ## Questions
 
 ```yaml

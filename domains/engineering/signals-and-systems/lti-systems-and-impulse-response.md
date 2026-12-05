@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 For a linear time-invariant system, the impulse response h(t) or h[n] fully characterizes the system's input-output relationship. Any output can be computed as the convolution of the input with the impulse response, making the impulse response the most fundamental descriptor of an LTI system.
 
+## How It's Best Learned
+Do one discrete convolution by superposition before using the formula. With h[n] = {1, 0.5} and x[n] = {2, 1}, write x as 2δ[n] + δ[n−1], add the scaled, shifted copies {2, 1, 0} and {0, 1, 0.5}, and get y[n] = {2, 2, 0.5}. Then try the system y[n] = n·x[n]: its response to δ[n] is zero, yet its response to δ[n−1] is not, which shows why time-invariance is needed.
+
+## Common Misconceptions
+- The impulse response is a special test input fed to the system. (It is the output the system produces when the input is an impulse δ(t) or δ[n].)
+- Every system's impulse response predicts its output for any input. (Convolution with h works only for linear time-invariant systems; the squarer y[n] = x[n]² has h[n] = δ[n], yet the input 2δ[n] gives 4δ[n], not 2δ[n].)
+- Convolving x with h means multiplying them point by point. (Convolution adds up shifted, scaled copies of h, one for each input value; it is the spectra X and H that multiply.)
+- An IIR filter's output never settles because its impulse response lasts forever. (In a stable IIR filter the impulse response decays toward zero; "infinite" describes its duration, not its size.)
+
 ## Questions
 
 ```yaml

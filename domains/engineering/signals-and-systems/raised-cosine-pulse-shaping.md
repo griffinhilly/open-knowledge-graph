@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Raised-cosine pulse shaping satisfies the Nyquist criterion with smooth spectral roll-off. The impulse response is p(t) = sinc(t/Ts)·cos(παt/Ts)/(1 – 4α²t²/Ts²), where roll-off factor α ∈ [0,1] trades bandwidth efficiency for time decay rate. Root-raised-cosine splits the response between transmit and receive filters, optimizing noise performance in communication systems.
 
+## How It's Best Learned
+For a 1 Mbaud link, compute the bandwidth (1 + α)/(2Ts) at α = 0, 0.35, and 1: 500 kHz, 675 kHz, and 1 MHz. With α = 0.35, evaluate p(t) at t = Ts and 2Ts to confirm the zeros, and note that the formula is 0/0 at t = ±Ts/(2α), where it needs its limit. Then sample α = 0.2 and α = 0.8 pulse trains slightly off-center and compare the ISI.
+
+## Common Misconceptions
+- A larger roll-off adds ISI because the spectrum is wider. (The zero crossings at nonzero multiples of Ts hold for every α, so sampling at the right instants gives zero ISI at any roll-off.)
+- The roll-off factor is the fraction of the band the filter cuts away. (α is the excess bandwidth beyond the minimum 1/(2Ts), as a fraction of that minimum, so the total bandwidth is (1 + α)/(2Ts).)
+- A root-raised-cosine pulse has zero ISI by itself. (Only the cascade of the transmit and receive RRC filters forms a raised cosine; a single RRC pulse is generally not zero at nonzero multiples of Ts.)
+- Truncating the filter to a few symbol periods changes nothing. (A finite-length filter only approximates the ideal pulse, so it raises the spectral sidelobes, and a truncated root-raised-cosine pair leaves a little residual ISI.)
+
 ## Questions
 
 ```yaml
@@ -31,7 +40,7 @@ Raised-cosine pulse shaping satisfies the Nyquist criterion with smooth spectral
     - "Bandwidth usage increases, but ISI is unchanged — the zero-crossing property is preserved; the benefit is faster time-domain decay that makes the system more robust to timing jitter"
     - "The symbol rate must decrease proportionally because the increased bandwidth consumes the available channel"
   answer: 2
-  explanation: "The zero-ISI property (zero crossings at multiples of Ts) is preserved for all values of α — roll-off does not change whether there is ISI when sampling perfectly. What α controls is the decay rate of the impulse response: higher α gives 1/t³ decay instead of 1/t, making the system far more tolerant of timing errors. The tradeoff is that a wider roll-off uses more bandwidth (up to twice the minimum at α = 1). ISI robustness and bandwidth efficiency are what trade off, not ISI performance per se."
+  explanation: "The zero-ISI property (zero crossings at multiples of Ts) is preserved for all values of α — roll-off does not change whether there is ISI when sampling perfectly. What α controls is the decay rate of the impulse response: any α > 0 gives 1/t³ decay instead of the sinc's 1/t, and a higher α makes the tails die out sooner, making the system far more tolerant of timing errors. The tradeoff is that a wider roll-off uses more bandwidth (up to twice the minimum at α = 1). ISI robustness and bandwidth efficiency are what trade off, not ISI performance per se."
 
 - question: "In a real digital communication system, why is pulse shaping typically split between a root-raised-cosine (RRC) filter at the transmitter and another RRC filter at the receiver, rather than placing the full raised-cosine at the transmitter?"
   type: multiple-choice

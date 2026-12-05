@@ -23,7 +23,16 @@ status: validated
 # Quadrature Modulation and I/Q Representation
 
 ## Core Idea
-Quadrature modulation uses two carriers in phase quadrature (90° apart) to transmit two information streams: s(t) = I(t)·cos(ωct) – Q(t)·sin(ωct). Complex notation s_c(t) = (I + jQ)·e^(jωct) simplifies analysis where s_c is the complex envelope. Demodulation by correlating with local carriers recovers I and Q components, enabling bandwidth-efficient communication.
+Quadrature modulation uses two carriers in phase quadrature (90° apart) to transmit two information streams: s(t) = I(t)·cos(ωct) – Q(t)·sin(ωct). Complex notation s_c(t) = (I + jQ)·e^(jωct) simplifies analysis, where s_c is the analytic signal and I + jQ is the complex envelope. Demodulation by correlating with local carriers recovers I and Q components, enabling bandwidth-efficient communication.
+
+## How It's Best Learned
+Do the receiver algebra once by hand. Multiplying s(t) by 2cos(ωct) gives I + I·cos(2ωct) − Q·sin(2ωct), and a low-pass filter leaves I; repeating with −2sin(ωct) leaves Q. Then give the local oscillator a phase error θ and show that the outputs become I cos θ + Q sin θ and Q cos θ − I sin θ, which is the constellation rotated by −θ.
+
+## Common Misconceptions
+- The Q channel uses a second carrier frequency. (I and Q share one carrier frequency and one band; they are separated by the 90° phase difference, not by frequency.)
+- I is the amplitude and Q is the phase. (I and Q are the rectangular coordinates of the complex envelope; amplitude and phase are its polar form, √(I² + Q²) and the angle of I + jQ.)
+- A complex signal is sent over the air. (Only the real passband signal Re[(I + jQ)e^(jωct)] is transmitted; the complex form is bookkeeping that the receiver rebuilds from two real channels.)
+- A small carrier phase error at the receiver only adds a little noise. (It rotates the constellation and leaks part of each channel into the other, so clean separation depends on accurate carrier phase.)
 
 ## Questions
 

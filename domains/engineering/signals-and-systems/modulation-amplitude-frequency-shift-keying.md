@@ -19,6 +19,15 @@ status: validated
 ## Core Idea
 Modulation embeds information into a carrier signal by varying its amplitude (AM, ASK), frequency (FM, FSK), or phase (PM, PSK). Modulation shifts signal spectra to higher frequencies for efficient transmission, and demodulation recovers the original baseband signal. These techniques are fundamental to radio, cellular, and digital communications.
 
+## How It's Best Learned
+Draw the bit string 1011 three ways on one time axis: on-off ASK, two-tone FSK, and BPSK with phase flips. Then sketch a triangular baseband spectrum M(f) and the two half-height copies at ±f_c produced by multiplying by cos(2πf_c t). Finish with BPSK demodulation on paper: ±A cos²(2πf_c t) = ±A/2 ± (A/2)cos(4πf_c t), and a low-pass filter keeps the sign.
+
+## Common Misconceptions
+- Multiplying by a carrier moves the spectrum to a single place, f_c. (For a real carrier cos(2πf_c t), half-height copies of the baseband spectrum appear at both +f_c and −f_c.)
+- In BPSK a 0 bit is sent as no signal. (That is on-off keying; BPSK sends both bits at full amplitude and flips the carrier phase by 180°.)
+- FSK and PSK are immune to noise because the information is not in the amplitude. (Additive noise also disturbs frequency and phase decisions; these schemes tolerate amplitude scaling better than ASK, but their error rates still rise as SNR falls.)
+- A coherent detector only needs the right carrier frequency. (It also needs the carrier phase; a phase error θ scales the BPSK output by cos θ, so at 90° the output is zero.)
+
 ## Questions
 
 ```yaml
@@ -40,7 +49,7 @@ Modulation embeds information into a carrier signal by varying its amplitude (AM
     - "To encrypt the data so the signal cannot be intercepted; and to reduce the bandwidth required"
     - "To increase the bit rate beyond what the baseband signal supports; and to eliminate the need for carrier synchronization"
   answer: 1
-  explanation: "The two fundamental reasons are: (1) frequency shifting for practical antenna design — a 1 kHz audio signal has a 300 km wavelength requiring an impossible antenna, while 100 MHz has a ~1.5 m wavelength; and (2) frequency division multiplexing — different carrier frequencies allow many signals to coexist on the same medium without interfering. Options A, C, and D describe effects that are either wrong (modulation does not compress or encrypt) or not primary motivations for modulation."
+  explanation: "The two fundamental reasons are: (1) frequency shifting for practical antenna design — a 1 kHz audio signal has a 300 km wavelength requiring an impossible antenna, while 100 MHz has a ~3 m wavelength; and (2) frequency division multiplexing — different carrier frequencies allow many signals to coexist on the same medium without interfering. Options A, C, and D describe effects that are either wrong (modulation does not compress or encrypt) or not primary motivations for modulation."
 
 - question: "In Binary Phase Shift Keying (BPSK), transmitting a '0' bit uses a carrier signal with zero amplitude."
   type: true-false

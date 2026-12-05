@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The Nyquist criterion specifies conditions on pulse response p(t) for zero intersymbol interference (ISI) at sampling times: p(nTs) = 1 for n=0 and p(nTs) = 0 for n≠0. In frequency domain: Σ P(f + k/Ts) = Ts. This ensures adjacent symbols do not interfere, enabling reliable symbol recovery from noisy channels.
 
+## How It's Best Learned
+Compute one corrupted sample by hand. If p(0) = 1 and p(±T) = 0.2, with every other p(nT) = 0, then a₀ = +1 between two −1 neighbors samples at 1 − 0.4 = 0.6. Repeat with sinc samples to see the neighbors drop out. Then draw a raised-cosine spectrum, add copies shifted by ±1/T, and check that the overlapping edges sum to a flat line.
+
+## Common Misconceptions
+- Zero ISI means the pulses do not overlap in time. (Nyquist pulses overlap heavily; the criterion only requires each pulse to be zero at the other symbols' sampling instants.)
+- More transmit power reduces ISI. (ISI scales with the signal, so more power raises the wanted sample and the interference together.)
+- A transmit pulse that meets the criterion guarantees zero ISI at the receiver. (The condition applies to the overall pulse after transmit filter, channel, and receive filter, sampled at the right instants; channel distortion or a timing offset brings ISI back.)
+- The Nyquist ISI criterion is the same idea as the Nyquist stability criterion. (They share a name only; the stability criterion counts encirclements of a feedback loop's frequency-response plot.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ The Nyquist criterion specifies conditions on pulse response p(t) for zero inter
     - "Bandwidth increases by a factor of (1 + 0.8)/(1 + 0.2) = 1.5, but the pulse is more robust to timing errors"
     - "The symbol rate must be reduced to compensate for the wider bandwidth at α = 0.8"
   answer: 2
-  explanation: "Raised cosine bandwidth is (1 + α)/(2T), so increasing α from 0.2 to 0.8 increases bandwidth from 1.2/(2T) to 1.8/(2T) — a 50% increase. The tradeoff is that higher α produces pulses whose tails decay faster (as 1/t³), making them far more tolerant of timing jitter. At α = 0.2, the pulse tails are very slow-decaying and small timing errors cause severe ISI; at α = 0.8, timing errors have little effect. Real systems choose α as a tradeoff: more bandwidth for more robustness."
+  explanation: "Raised cosine bandwidth is (1 + α)/(2T), so increasing α from 0.2 to 0.8 increases bandwidth from 1.2/(2T) to 1.8/(2T) — a 50% increase. The tradeoff is that higher α produces pulses whose tails die out sooner (every α > 0 gives 1/t³ decay, and a larger α shrinks the tails further), making them far more tolerant of timing jitter. At α = 0.2, the pulse tails are very slow-decaying and small timing errors cause severe ISI; at α = 0.8, timing errors have little effect. Real systems choose α as a tradeoff: more bandwidth for more robustness."
 
 - question: "ISI is a structural problem caused by pulse shape and cannot be eliminated by simply increasing the transmitted signal power."
   type: true-false
