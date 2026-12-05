@@ -3,7 +3,9 @@ id: patronage-systems-and-artistic-production
 title: Patronage Systems and Their Effects on Artistic Creation
 domain: arts-and-aesthetics
 course: art-history
-prerequisites: []
+prerequisites:
+- id: renaissance-humanism-and-art
+  type: soft
 builds-toward:
 - religious-iconography-in-art-history
 - political-propaganda-art-history

@@ -6,6 +6,8 @@ course: ancient-civilizations
 prerequisites:
 - id: ancient-china-origins
   type: soft
+- id: shang-dynasty-oracle-bones
+  type: soft
 builds-toward: []
 tags:
 - shang

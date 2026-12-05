@@ -3,7 +3,9 @@ id: articulatory-phonetics
 title: Articulatory Phonetics
 domain: language-and-communication
 course: linguistics
-prerequisites: []
+prerequisites:
+- id: phonemic-awareness
+  type: soft
 builds-toward:
 - phonological-systems
 - sound-change-and-reconstruction

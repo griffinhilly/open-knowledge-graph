@@ -3,7 +3,9 @@ id: agricultural-revolution-neolithic
 title: "The Neolithic Agricultural Revolution: Origins and Consequences"
 domain: history
 course: economic-social-history
-prerequisites: []
+prerequisites:
+- id: paleoanthropology-human-origins-evolution
+  type: soft
 builds-toward:
 - ancient-civilization-characteristics
 tags:

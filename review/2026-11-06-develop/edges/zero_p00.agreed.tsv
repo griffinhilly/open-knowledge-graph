@@ -1,0 +1,94 @@
+ADD	what-makes-something-beautiful	aesthetic-experience-and-beauty	soft	high	two reviewers agree: The child-level inquiry into what makes things beautiful is the informal ground for the formal theory of beauty.
+ADD	non-western-art-traditions	cultural-exchange-art-trade-routes	soft	high	two reviewers agree: Exchange between Chinese, Islamic and European traditions is easier to follow once those traditions are known.
+ADD	silk-road-trade-network	cultural-exchange-art-trade-routes	soft	high	two reviewers agree: The Silk Road is the central example of a trade route carrying artistic techniques.
+ADD	byzantine-and-medieval-art	northern-renaissance-flemish-and-german-traditions	soft	high	two reviewers agree: Northern painters grew out of late Gothic and medieval traditions.
+ADD	renaissance-humanism-and-art	patronage-systems-and-artistic-production	soft	high	two reviewers agree: Church, noble and merchant patronage is usually taught through Renaissance cases like the Medici; note near-duplicate of art-history-patronage.
+ADD	neoclassicism-and-romanticism	realist-painting-and-modern-social-observation	soft	high	two reviewers agree: Realism reacted against the Neoclassical and Romantic styles that preceded it.
+ADD	neural-networks-intro	ai-art-machine-creativity	soft	high	two reviewers agree: Knowing what a neural network does grounds discussion of machine creativity.
+ADD	digital-art-foundations	ai-art-machine-creativity	soft	high	two reviewers agree: Digital art foundations already introduces algorithmic authorship.
+ADD	surrealism-and-dada	appropriation-art	soft	high	two reviewers agree: Duchamp's readymades in Dada are the origin of appropriation.
+ADD	authenticity-originality-and-artistic-value	appropriation-art	soft	high	two reviewers agree: Appropriation art is a direct challenge to originality and authenticity.
+ADD	walter-benjamin-mechanical-reproduction	art-and-technology-convergence	soft	high	two reviewers agree: Benjamin's reproduction thesis is the classic theory of technology changing art.
+ADD	photography-and-modernism	art-and-technology-convergence	soft	high	two reviewers agree: Photography is the historic precedent for a technology reshaping art.
+ADD	supply-and-demand-basics	art-market-economics	soft	high	two reviewers agree: Pricing and circulation in the art market draw on basic supply and demand; file body is a stub.
+ADD	art-collecting-museums-institutions	art-market-economics	soft	high	two reviewers agree: Collectors and institutions are core actors in art circulation.
+ADD	interactive-art-installations	augmented-reality-art	soft	high	two reviewers agree: AR art is typically interactive and responsive to the viewer.
+ADD	recombinant-dna-technology	bioart-living-systems	soft	high	two reviewers agree: Much bioart (e.g., transgenic works) uses genetic engineering techniques; file body is a stub.
+ADD	genetic-engineering-ethics	bioart-living-systems	soft	high	two reviewers agree: Bioart is largely about the ethics of manipulating life.
+ADD	modern-art-movements	conceptual-art-foundations	soft	high	two reviewers agree: Conceptual art is understood as a reaction to modernist object-making.
+ADD	installation-art	curatorial-practice	soft	high	two reviewers agree: Contemporary exhibition design often deals with installation and spatial works.
+ADD	identity-politics-art	disability-art-crip-aesthetics	soft	high	two reviewers agree: Disability art is one strand of identity-based contemporary practice; file body is a stub.
+ADD	feminist-aesthetics-and-the-female-gaze	feminist-art-contemporary	soft	high	two reviewers agree: Gaze theory is a central lens for feminist art.
+ADD	women-artists-in-art-history	feminist-art-contemporary	soft	high	two reviewers agree: Recovery of women artists is the historical backdrop of feminist art.
+ADD	algorithm-design-basics	generative-art-code	soft	high	two reviewers agree: Code-based art requires a basic grasp of algorithms.
+ADD	postmodern-art-and-contemporary-plurality	identity-politics-art	soft	high	two reviewers agree: Identity politics art emerges from postmodern plurality; file body is a stub.
+ADD	gender-and-artistic-representation	identity-politics-art	soft	high	two reviewers agree: Gender representation is a core identity axis in this practice.
+ADD	institutional-theory-of-art	institutional-critique	soft	high	two reviewers agree: The institutional theory of art defines the artworld that the practice critiques.
+ADD	digital-art-foundations	interactive-art-installations	soft	high	two reviewers agree: Most interactive installations use digital sensing and human-computer interaction.
+ADD	conceptual-art-foundations	land-art-environmental	soft	high	two reviewers agree: Land art emerged with 1960s conceptual art and its rejection of the gallery object.
+ADD	environmental-aesthetics	land-art-environmental	soft	high	two reviewers agree: Environmental aesthetics theorizes appreciation of nature that land art engages.
+ADD	art-market-economics	nft-digital-ownership-art	soft	high	two reviewers agree: NFTs are mainly a market and ownership mechanism.
+ADD	walter-benjamin-aura-authenticity	nft-digital-ownership-art	soft	high	two reviewers agree: NFT debates revive questions of aura and authenticity of copies.
+ADD	walter-benjamin-mechanical-reproduction	photography-as-fine-art	soft	high	two reviewers agree: Benjamin's analysis of reproducible media frames photography's art status.
+ADD	postcolonial-aesthetics	postcolonial-art-contemporary	soft	high	two reviewers agree: Postcolonial aesthetics supplies the theory used to read this practice.
+ADD	identity-politics-art	queer-art-activism	soft	high	two reviewers agree: Queer art activism is a strand of identity-based practice.
+ADD	art-political-intervention	queer-art-activism	soft	high	two reviewers agree: Activist art draws on the theory of art as political intervention.
+ADD	conceptual-art-foundations	site-specific-art	soft	high	two reviewers agree: Site-specific art grew from the conceptual rejection of the portable art object.
+ADD	art-political-intervention	socially-engaged-art	soft	high	two reviewers agree: Socially engaged art is a form of art as social and political intervention; file body is a stub.
+ADD	performance-art	socially-engaged-art	soft	high	two reviewers agree: Socially engaged practice grew from participatory performance.
+ADD	conceptual-art-foundations	socially-engaged-art	soft	high	two reviewers agree: It relies on the conceptual turn that makes a social process the artwork.
+ADD	conceptual-art-foundations	sound-art	soft	high	two reviewers agree: Sound art depends on the expanded, non-object definition of art; file body is a stub.
+ADD	installation-art	sound-art	soft	high	two reviewers agree: Much sound art is presented as spatial installation.
+ADD	sound-waves-intro	sound-art	soft	high	two reviewers agree: Basic acoustics helps in understanding how sound artists shape space.
+ADD	site-specific-art	street-art-graffiti-culture	soft	high	two reviewers agree: Street art is defined by its relation to public urban sites; file body is a stub.
+ADD	art-political-intervention	street-art-graffiti-culture	soft	high	two reviewers agree: Much street art is political intervention in public space.
+ADD	performance-art	video-art-history	soft	high	two reviewers agree: Early video art largely recorded and extended performance; file body is a stub.
+ADD	conceptual-art-foundations	video-art-history	soft	high	two reviewers agree: Video art grew alongside 1960s conceptual art.
+ADD	installation-art	virtual-reality-art	soft	high	two reviewers agree: Immersive VR extends installation art's immersive environment.
+ADD	interactive-art-installations	virtual-reality-art	soft	high	two reviewers agree: VR works are interactive and respond to viewer movement.
+ADD	visual-fundamentals-elements-and-principles	design-principles-course-overview	soft	high	two reviewers agree: The seven design principles organize visual elements that the fundamentals topic introduces.
+ADD	visual-perception-and-communication	design-principles-foundations	soft	high	two reviewers agree: The topic says design principles emerge from human perception.
+ADD	visual-fundamentals-elements-and-principles	design-principles-foundations	soft	high	two reviewers agree: Design principles act on the visual elements introduced in the fundamentals topic.
+ADD	engineering-design-process	design-process-and-iteration	soft	high	two reviewers agree: The basic define-build-test-improve cycle is the simpler form of the design iteration loop.
+ADD	five-senses	visual-perception-and-communication	soft	high	two reviewers agree: Visual perception builds on the basic idea of sight as a sense.
+ADD	five-senses	observing-and-describing-matter	soft	high	two reviewers agree: Describing matter uses the senses to observe properties.
+ADD	network-fundamentals	osi-model-layers	hard	high	two reviewers agree: The OSI model formalizes the layered protocol stack that network fundamentals introduces.
+ADD	file-io-basics	database-systems-introduction	soft	high	two reviewers agree: Why databases exist is clearer after seeing the limits of plain file storage.
+ADD	operating-systems-introduction	distributed-systems-introduction	soft	high	two reviewers agree: Processes, concurrency and resource sharing on one machine precede reasoning across machines.
+ADD	hello-world	operating-systems-introduction	soft	high	two reviewers agree: The OS is explained as managing the programs a learner has already written and run.
+ADD	hello-world	memory-and-data-storage	soft	high	two reviewers agree: A memory model of variables follows having run a first program.
+ADD	binary-number-system	memory-and-data-storage	soft	high	two reviewers agree: Data in memory is stored as bits.
+ADD	string-basics	formal-languages-and-strings	soft	high	two reviewers agree: Familiarity with strings as symbol sequences helps; formal strings abstract them.
+ADD	melting-and-freezing	types-of-rocks	soft	high	two reviewers agree: Igneous rock formation is explained as melted rock cooling and hardening.
+ADD	what-is-gravity	gravity-waves-wind-ocean-surface	soft	high	two reviewers agree: Gravity is the restoring force that defines these waves.
+ADD	electromagnetic-spectrum-intro	photic-zone-light-ocean-penetration	soft	high	two reviewers agree: Depth-dependent loss of red versus blue light relies on knowing light wavelengths.
+ADD	gravity-and-orbits-intro	tidal-equilibrium-mechanics	hard	high	two reviewers agree: Tides are explained as the gravitational pull of Moon and Sun; the theory cannot be followed without gravity.
+ADD	moon-and-its-phases	tidal-equilibrium-mechanics	soft	high	two reviewers agree: Spring and neap tides depend on Sun-Moon alignment, seen in lunar phases.
+ADD	standard-form-linear-equations	budget-constraint-affordability	soft	high	two reviewers agree: The budget line I = P1Q1 + P2Q2 is a linear equation in standard form.
+ADD	function-notation-review	production-function-technology	soft	high	two reviewers agree: Q = f(K, L) requires reading function notation.
+ADD	scarcity-and-opportunity-cost	utility-consumer-preferences	soft	high	two reviewers agree: Utility maximization models choice under scarcity.
+ADD	function-notation-review	utility-consumer-preferences	soft	high	two reviewers agree: Utility functions assume basic function notation.
+ADD	electric-current-definition	circuit-element-types-and-definitions	soft	high	two reviewers agree (strength differed; soft)
+ADD	newtons-second-law-conceptual	introduction-to-fluid-mechanics	soft	high	two reviewers agree: Fluid mechanics applies conservation and force principles from mechanics.
+ADD	density-intro	introduction-to-fluid-mechanics	soft	high	two reviewers agree: Density is a basic fluid property used throughout.
+ADD	bayes-theorem	kalman-filter-state-estimation	soft	high	two reviewers agree: Kalman updates are Bayesian prediction-correction steps.
+ADD	dijkstras-algorithm	motion-planning-algorithms	soft	high	two reviewers agree: Shortest-path search underlies discrete motion planners.
+ADD	oral-tradition-transmission-variation	homer-epics-literature-culture	soft	high	two reviewers agree: The epics were oral compositions before being written down.
+ADD	shang-dynasty-oracle-bones	shang-bronze-vessels-ritual-objects	soft	high	two reviewers agree: Oracle-bone divination and ancestor veneration frame the bronzes' ritual use.
+ADD	paleoanthropology-human-origins-evolution	agricultural-revolution-neolithic	soft	high	two reviewers agree: The shift to farming is read against earlier hunter-gatherer human prehistory.
+ADD	timelines-and-sequencing	chronometric-dating-methods	soft	high	two reviewers agree: Relative dating is about establishing sequence, built on basic timeline ordering.
+ADD	radioactive-decay	chronometric-dating-methods	soft	high	two reviewers agree: Radiocarbon, a core absolute method, rests on radioactive decay.
+ADD	fall-of-western-rome	medieval-world-definition-periodization	soft	high	two reviewers agree: The conventional start of the medieval period is the fall of the Western Roman Empire.
+ADD	family-history-and-stories	holidays-and-traditions	soft	high	two reviewers agree: Family traditions passed down are the nearest base for community holidays and traditions.
+ADD	morphological-structure	sign-language-linguistics	soft	high	two reviewers agree: Simultaneous morphology and classifiers assume basic morphology.
+ADD	phonemic-awareness	articulatory-phonetics	soft	high	two reviewers agree: Hearing individual speech sounds precedes classifying how they are produced.
+ADD	set-notation-basics	formal-linguistics-overview	soft	high	two reviewers agree: Formal linguistics uses mathematical and logical tools such as sets.
+ADD	parts-of-speech-overview	formal-linguistics-overview	soft	high	two reviewers agree: Formal models of grammar assume basic grammatical categories.
+ADD	phonemic-awareness	phoneme-inventory-analysis	soft	high	two reviewers agree: Minimal-pair testing builds on hearing sound contrasts.
+ADD	managing-anxiety-and-stress	speech-anxiety-management	soft	high	two reviewers agree: General anxiety-coping strategies like reframing and breathing are applied to speaking.
+ADD	folklore-definition-traditions	children-literature-global-traditions-cultural	soft	high	two reviewers agree: Global children's literature includes oral storytelling traditions covered in folklore.
+ADD	visual-fundamentals-elements-and-principles	picture-book-as-complete-art-form	soft	high	two reviewers agree: Visual composition and page design draw on basic visual elements.
+ADD	plot-structure	creative-nonfiction-definition	soft	high	two reviewers agree: Narrative techniques borrowed from fiction include plot structure.
+ADD	folklore-definition-traditions	fable-moral-instruction	soft	high	two reviewers agree: Fables are a traditional folk narrative form.
+ADD	myth-definition-cultural-narrative	fable-moral-instruction	soft	high	two reviewers agree: Fables are defined in contrast to myths.
+ADD	holidays-and-traditions	folklore-definition-traditions	soft	high	two reviewers agree: Seasonal customs and handed-down traditions are the everyday base of folklore.

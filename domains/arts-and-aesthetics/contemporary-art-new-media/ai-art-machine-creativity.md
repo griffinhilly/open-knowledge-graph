@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: generative-art-code
   type: soft
+- id: neural-networks-intro
+  type: soft
+- id: digital-art-foundations
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

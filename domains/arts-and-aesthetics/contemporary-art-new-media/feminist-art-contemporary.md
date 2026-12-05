@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: gender-and-artistic-representation
   type: soft
+- id: feminist-aesthetics-and-the-female-gaze
+  type: soft
+- id: women-artists-in-art-history
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

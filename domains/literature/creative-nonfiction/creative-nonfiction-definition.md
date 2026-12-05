@@ -6,6 +6,8 @@ course: creative-nonfiction
 prerequisites:
 - id: fiction-vs-nonfiction
   type: soft
+- id: plot-structure
+  type: soft
 builds-toward:
 - truth-and-fabrication-nonfiction
 - autobiographical-authority

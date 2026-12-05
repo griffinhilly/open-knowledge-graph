@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: disability-epistemology-crip
   type: soft
+- id: identity-politics-art
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

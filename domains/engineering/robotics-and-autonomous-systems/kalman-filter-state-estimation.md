@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: state-space-representation-control
   type: soft
+- id: bayes-theorem
+  type: soft
 builds-toward:
 - simultaneous-localization-and-mapping
 tags:

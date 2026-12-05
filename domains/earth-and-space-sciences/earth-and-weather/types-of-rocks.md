@@ -3,7 +3,9 @@ id: types-of-rocks
 title: Types of Rocks
 domain: earth-and-space-sciences
 course: earth-and-weather
-prerequisites: []
+prerequisites:
+- id: melting-and-freezing
+  type: soft
 builds-toward:
 - properties-of-rocks
 - fossils-in-rocks

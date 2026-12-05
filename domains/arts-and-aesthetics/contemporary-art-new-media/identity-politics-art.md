@@ -3,7 +3,11 @@ id: identity-politics-art
 title: Identity Politics in Contemporary Art
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: postmodern-art-and-contemporary-plurality
+  type: soft
+- id: gender-and-artistic-representation
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

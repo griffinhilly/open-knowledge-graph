@@ -3,7 +3,9 @@ id: osi-model-layers
 title: OSI Model and Seven Layers
 domain: computer-science
 course: computer-networking
-prerequisites: []
+prerequisites:
+- id: network-fundamentals
+  type: hard
 builds-toward:
 - tcp-ip-model
 - ethernet-protocol

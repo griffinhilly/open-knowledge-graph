@@ -6,6 +6,8 @@ course: art-history
 prerequisites:
 - id: academic-art-tradition
   type: soft
+- id: neoclassicism-and-romanticism
+  type: soft
 builds-toward:
 - impressionism-color-light-and-optical-perception
 tags:

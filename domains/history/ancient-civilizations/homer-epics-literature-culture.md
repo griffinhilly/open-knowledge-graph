@@ -6,6 +6,8 @@ course: ancient-civilizations
 prerequisites:
 - id: dark-ages-greece-transition
   type: soft
+- id: oral-tradition-transmission-variation
+  type: soft
 builds-toward:
 - greek-tragedy-dramatic-arts
 tags:

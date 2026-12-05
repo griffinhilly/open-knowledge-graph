@@ -3,7 +3,11 @@ id: chronometric-dating-methods
 title: Chronometric Dating Methods
 domain: history
 course: historical-methods
-prerequisites: []
+prerequisites:
+- id: timelines-and-sequencing
+  type: soft
+- id: radioactive-decay
+  type: soft
 builds-toward:
 - radiocarbon-and-scientific-dating
 - stratigraphic-interpretation-archaeology

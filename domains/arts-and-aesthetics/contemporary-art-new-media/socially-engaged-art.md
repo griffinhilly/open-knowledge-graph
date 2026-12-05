@@ -3,7 +3,13 @@ id: socially-engaged-art
 title: Socially Engaged Art
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: art-political-intervention
+  type: soft
+- id: performance-art
+  type: soft
+- id: conceptual-art-foundations
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

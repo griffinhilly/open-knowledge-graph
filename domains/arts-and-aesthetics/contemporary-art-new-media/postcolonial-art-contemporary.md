@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: art-and-colonialism
   type: soft
+- id: postcolonial-aesthetics
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

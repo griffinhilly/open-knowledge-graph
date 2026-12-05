@@ -39,3 +39,4 @@ bt_mathematics_p00.agreed.tsv
 lead_2026-12-04b.verdicts.tsv
 bt_mathematics_p01.agreed.tsv
 lead_2026-12-04c.verdicts.tsv
+zero_p00.agreed.tsv

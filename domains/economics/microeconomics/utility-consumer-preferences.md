@@ -3,7 +3,11 @@ id: utility-consumer-preferences
 title: Utility and Consumer Preferences
 domain: economics
 course: microeconomics
-prerequisites: []
+prerequisites:
+- id: scarcity-and-opportunity-cost
+  type: soft
+- id: function-notation-review
+  type: soft
 builds-toward:
 - marginal-rate-substitution-indifference
 - consumer-equilibrium-optimality

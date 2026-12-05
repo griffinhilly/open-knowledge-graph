@@ -3,7 +3,9 @@ id: operating-systems-introduction
 title: Introduction to Operating Systems
 domain: computer-science
 course: operating-systems
-prerequisites: []
+prerequisites:
+- id: hello-world
+  type: soft
 builds-toward:
 - kernel-mode-and-privilege-levels
 - process-concept

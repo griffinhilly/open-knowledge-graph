@@ -6,6 +6,8 @@ course: circuits-and-electronics
 prerequisites:
 - id: ohms-law
   type: soft
+- id: electric-current-definition
+  type: soft
 builds-toward:
 - voltage-and-current-source-characteristics
 - capacitive-elements-behavior-properties

@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: queer-aesthetics-theory
   type: soft
+- id: identity-politics-art
+  type: soft
+- id: art-political-intervention
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

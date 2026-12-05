@@ -3,7 +3,11 @@ id: design-principles-foundations
 title: Foundations of Design Principles
 domain: arts-and-aesthetics
 course: design-principles
-prerequisites: []
+prerequisites:
+- id: visual-perception-and-communication
+  type: soft
+- id: visual-fundamentals-elements-and-principles
+  type: soft
 builds-toward:
 - visual-hierarchy-structure
 - gestalt-design-application

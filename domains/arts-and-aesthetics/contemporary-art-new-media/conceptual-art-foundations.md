@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: surrealism-and-dada
   type: soft
+- id: modern-art-movements
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

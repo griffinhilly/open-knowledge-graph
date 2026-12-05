@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: art-collecting-museums-institutions
   type: soft
+- id: institutional-theory-of-art
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

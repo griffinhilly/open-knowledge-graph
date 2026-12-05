@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: digital-art-foundations
   type: soft
+- id: art-market-economics
+  type: soft
+- id: walter-benjamin-aura-authenticity
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

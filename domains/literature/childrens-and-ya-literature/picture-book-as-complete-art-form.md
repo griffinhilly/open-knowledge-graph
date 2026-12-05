@@ -6,6 +6,8 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: author-and-illustrator-roles
   type: soft
+- id: visual-fundamentals-elements-and-principles
+  type: soft
 builds-toward:
 - wordless-picture-books-visual-narrative
 - picture-book-illustration-styles-caldecott

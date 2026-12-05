@@ -3,7 +3,11 @@ id: street-art-graffiti-culture
 title: Street Art and Graffiti Culture
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: site-specific-art
+  type: soft
+- id: art-political-intervention
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

@@ -6,6 +6,8 @@ course: art-history
 prerequisites:
 - id: renaissance-humanism-and-art
   type: soft
+- id: byzantine-and-medieval-art
+  type: soft
 builds-toward:
 - mannerism-artifice-and-stylization
 - dutch-golden-age-painting

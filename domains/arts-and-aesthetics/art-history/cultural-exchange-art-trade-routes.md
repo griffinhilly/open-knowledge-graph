@@ -3,7 +3,11 @@ id: cultural-exchange-art-trade-routes
 title: Cultural Exchange and Artistic Development Through Trade Networks
 domain: arts-and-aesthetics
 course: art-history
-prerequisites: []
+prerequisites:
+- id: non-western-art-traditions
+  type: soft
+- id: silk-road-trade-network
+  type: soft
 builds-toward:
 - cross-cultural-artistic-exchange
 - national-schools-painting-traditions

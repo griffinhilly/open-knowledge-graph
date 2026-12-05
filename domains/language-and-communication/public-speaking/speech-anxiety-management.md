@@ -6,6 +6,8 @@ course: public-speaking
 prerequisites:
 - id: oral-presentation-basics
   type: soft
+- id: managing-anxiety-and-stress
+  type: soft
 builds-toward:
 - vocal-delivery-techniques
 - extemporaneous-speaking

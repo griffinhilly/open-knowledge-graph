@@ -6,6 +6,8 @@ course: theory-of-computation
 prerequisites:
 - id: set-theory-basics
   type: soft
+- id: string-basics
+  type: soft
 builds-toward:
 - alphabets-and-language-definition
 - regular-languages-fundamentals

@@ -3,7 +3,9 @@ id: database-systems-introduction
 title: Introduction to Database Systems
 domain: computer-science
 course: databases
-prerequisites: []
+prerequisites:
+- id: file-io-basics
+  type: soft
 builds-toward:
 - relational-data-model
 - entity-relationship-diagrams

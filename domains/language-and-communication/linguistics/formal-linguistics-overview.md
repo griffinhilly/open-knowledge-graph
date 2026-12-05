@@ -3,7 +3,11 @@ id: formal-linguistics-overview
 title: 'Formal Linguistics: Overview and Goals'
 domain: language-and-communication
 course: linguistics
-prerequisites: []
+prerequisites:
+- id: set-notation-basics
+  type: soft
+- id: parts-of-speech-overview
+  type: soft
 builds-toward:
 - symbolic-representation-linguistics
 - formal-phonotactics

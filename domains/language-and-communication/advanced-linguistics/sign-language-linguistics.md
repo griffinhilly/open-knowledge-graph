@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: design-features-of-language
   type: soft
+- id: morphological-structure
+  type: soft
 builds-toward: []
 tags:
 - sign-language

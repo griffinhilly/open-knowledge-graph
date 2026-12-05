@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: art-collecting-museums-institutions
   type: soft
+- id: installation-art
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

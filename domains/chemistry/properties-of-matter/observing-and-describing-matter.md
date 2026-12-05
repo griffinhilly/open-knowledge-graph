@@ -3,7 +3,9 @@ id: observing-and-describing-matter
 title: Observing and Describing Matter
 domain: chemistry
 course: properties-of-matter
-prerequisites: []
+prerequisites:
+- id: five-senses
+  type: soft
 builds-toward:
 - matter-classification-and-properties
 tags:

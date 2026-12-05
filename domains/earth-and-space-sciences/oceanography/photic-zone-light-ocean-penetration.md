@@ -6,6 +6,8 @@ course: oceanography
 prerequisites:
 - id: photosynthesis-intro
   type: soft
+- id: electromagnetic-spectrum-intro
+  type: soft
 builds-toward:
 - marine-phytoplankton-primary-production
 tags:

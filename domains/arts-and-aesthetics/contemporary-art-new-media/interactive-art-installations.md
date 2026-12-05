@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: installation-art
   type: soft
+- id: digital-art-foundations
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

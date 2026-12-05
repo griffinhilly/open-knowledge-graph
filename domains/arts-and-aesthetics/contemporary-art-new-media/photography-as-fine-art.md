@@ -6,6 +6,8 @@ course: contemporary-art-new-media
 prerequisites:
 - id: photography-and-modernism
   type: soft
+- id: walter-benjamin-mechanical-reproduction
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

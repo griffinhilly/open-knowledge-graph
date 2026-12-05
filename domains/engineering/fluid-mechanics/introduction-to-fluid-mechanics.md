@@ -3,7 +3,11 @@ id: introduction-to-fluid-mechanics
 title: Introduction to Fluid Mechanics
 domain: engineering
 course: fluid-mechanics
-prerequisites: []
+prerequisites:
+- id: newtons-second-law-conceptual
+  type: soft
+- id: density-intro
+  type: soft
 builds-toward:
 - pressure-and-forces-in-fluids
 - static-and-dynamic-pressure

@@ -3,7 +3,9 @@ id: design-process-and-iteration
 title: Design Process and Iteration
 domain: arts-and-aesthetics
 course: design-principles
-prerequisites: []
+prerequisites:
+- id: engineering-design-process
+  type: soft
 builds-toward:
 - user-centered-design-thinking
 - branding-and-identity-design

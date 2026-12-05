@@ -3,7 +3,11 @@ id: memory-and-data-storage
 title: Memory, Data Storage, and Variables
 domain: computer-science
 course: programming-fundamentals
-prerequisites: []
+prerequisites:
+- id: hello-world
+  type: soft
+- id: binary-number-system
+  type: soft
 builds-toward:
 - variables-and-assignment
 - primitive-data-types

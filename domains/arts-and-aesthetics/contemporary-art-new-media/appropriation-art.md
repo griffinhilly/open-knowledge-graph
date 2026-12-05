@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: conceptual-art-foundations
   type: soft
+- id: surrealism-and-dada
+  type: soft
+- id: authenticity-originality-and-artistic-value
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

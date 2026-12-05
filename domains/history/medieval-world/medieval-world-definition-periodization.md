@@ -6,6 +6,8 @@ course: medieval-world
 prerequisites:
 - id: periodization
   type: soft
+- id: fall-of-western-rome
+  type: soft
 builds-toward:
 - feudalism
 - byzantine-empire

@@ -3,7 +3,9 @@ id: holidays-and-traditions
 title: Holidays and Traditions
 domain: history
 course: then-and-now
-prerequisites: []
+prerequisites:
+- id: family-history-and-stories
+  type: soft
 builds-toward:
 - national-symbols-and-landmarks
 tags:

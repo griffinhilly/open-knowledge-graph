@@ -6,6 +6,10 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: moral-and-lesson
   type: soft
+- id: folklore-definition-traditions
+  type: soft
+- id: myth-definition-cultural-narrative
+  type: soft
 builds-toward: []
 tags:
 - fable

@@ -3,7 +3,9 @@ id: design-principles-course-overview
 title: Design Principles Course Overview
 domain: arts-and-aesthetics
 course: design-principles
-prerequisites: []
+prerequisites:
+- id: visual-fundamentals-elements-and-principles
+  type: soft
 builds-toward:
 - contrast-and-focal-emphasis
 - balance-symmetry-asymmetry-dynamics

@@ -3,7 +3,11 @@ id: video-art-history
 title: Video Art History and Practice
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: performance-art
+  type: soft
+- id: conceptual-art-foundations
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

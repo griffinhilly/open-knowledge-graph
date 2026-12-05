@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: digital-art-foundations
   type: soft
+- id: walter-benjamin-mechanical-reproduction
+  type: soft
+- id: photography-and-modernism
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

@@ -1,0 +1,99 @@
+ADD	what-makes-something-beautiful	aesthetic-experience-and-beauty	soft	medium	The child-level question of what makes things beautiful is the intuitive precursor to the formal theory of aesthetic experience.
+DROP	timelines-and-sequencing	art-history-periodization	-	medium	Redundant: B already has periodization (soft), which itself lists timelines-and-sequencing; a direct edge from the kids' timeline topic adds nothing.
+ADD	non-western-art-traditions	cultural-exchange-art-trade-routes	soft	high	B traces Chinese, Islamic and other non-Western traditions moving along trade routes; knowing those traditions is what gets exchanged.
+ADD	silk-road-trade-network	cultural-exchange-art-trade-routes	soft	high	B's Core Idea names Silk Road commerce as its lead example of artistic exchange.
+ADD	byzantine-and-medieval-art	northern-renaissance-flemish-and-german-traditions	soft	medium	Northern Renaissance grew out of late Gothic manuscript and panel traditions; helpful context, though B is mainly set against the Italian Renaissance.
+ADD	renaissance-humanism-and-art	patronage-systems-and-artistic-production	soft	medium	Renaissance Church, merchant and court patronage is a core case B analyses, though B spans patronage across all periods.
+ADD	neoclassicism-and-romanticism	realist-painting-and-modern-social-observation	soft	high	B defines Realism as a break from academic idealization and Romantic subject matter, so A frames what Realism rejected.
+ADD	neural-networks-intro	ai-art-machine-creativity	soft	high	AI art is made with neural generative models; knowing how networks learn helps but the art discussion does not require it.
+ADD	digital-art-foundations	ai-art-machine-creativity	soft	high	AI art is a branch of digital art; A covers the algorithmic processes and digital aesthetics B builds on.
+ADD	surrealism-and-dada	appropriation-art	soft	high	Duchamp's Dada readymades are the founding move of appropriation art.
+ADD	authenticity-originality-and-artistic-value	appropriation-art	soft	high	Appropriation art directly contests originality and authorship, the subject of A.
+ADD	walter-benjamin-mechanical-reproduction	art-and-technology-convergence	soft	medium	Benjamin's essay is the classic account of technology changing art; B does not cite it but asks the same question.
+ADD	photography-and-modernism	art-and-technology-convergence	soft	medium	Photography reshaping painting is the first major case of technology changing art; B covers later cases of the same pattern.
+ADD	supply-and-demand-basics	art-market-economics	soft	high	Art pricing and circulation apply basic supply-and-demand reasoning to scarce, unique goods.
+ADD	art-collecting-museums-institutions	art-market-economics	soft	high	Collectors, museums and dealers are the actors whose circulation of art B analyses.
+ADD	interactive-art-installations	augmented-reality-art	soft	high	AR art is interactive, viewer-responsive work; B's explainer frames it in interactive and site-specific terms.
+ADD	recombinant-dna-technology	bioart-living-systems	soft	high	B's central examples (Kac's GFP Bunny, transgenic art) rest on genetic engineering techniques.
+ADD	genetic-engineering-ethics	bioart-living-systems	soft	high	B gives a full section to the ethics of manipulating living organisms.
+DROP	conceptual-art-foundations	bioart-living-systems	-	medium	B draws on biotechnology and bioethics, not specifically on idea-over-object conceptual art; the link is generic to all contemporary art.
+ADD	modern-art-movements	conceptual-art-foundations	soft	high	Conceptual art is defined against modernist object-centred painting and sculpture; A frames the break.
+ADD	installation-art	curatorial-practice	soft	medium	Exhibition design treats the whole space as medium, as installation art does; helpful but secondary (art-collecting-museums-institutions would be a stronger anchor).
+ADD	identity-politics-art	disability-art-crip-aesthetics	soft	high	Disability art is a strand of identity-based contemporary art; A gives the framework.
+ADD	feminist-aesthetics-and-the-female-gaze	feminist-art-contemporary	soft	high	Feminist art practice draws on feminist aesthetic theory such as the gaze critique.
+ADD	women-artists-in-art-history	feminist-art-contemporary	soft	high	Feminist art builds on the historical recovery of women artists and the obstacles they faced.
+ADD	algorithm-design-basics	generative-art-code	soft	high	Generative art is art produced by rule systems and algorithms; basic algorithm design helps read and make it.
+ADD	postmodern-art-and-contemporary-plurality	identity-politics-art	soft	high	Identity-based art emerges from postmodern pluralism and its critique of a single universal art narrative.
+ADD	gender-and-artistic-representation	identity-politics-art	soft	high	Gender representation is a core axis of identity politics in art.
+ADD	institutional-theory-of-art	institutional-critique	soft	medium	Institutional theory's claim that institutions confer art status is what institutional critique exposes and contests.
+ADD	digital-art-foundations	interactive-art-installations	soft	medium	Many interactive installations use sensors and code, so digital foundations help, but interactivity can also be analog.
+ADD	conceptual-art-foundations	land-art-environmental	soft	high	Land art emerged from 1960s conceptual practice; note A is already an ancestor via site-specific-art -> installation-art.
+ADD	environmental-aesthetics	land-art-environmental	soft	medium	Environmental aesthetics (how we appreciate landscape) informs land art's engagement with natural sites.
+ADD	art-market-economics	nft-digital-ownership-art	soft	high	NFTs are a market mechanism for digital art; B turns on scarcity, speculation and circulation.
+ADD	walter-benjamin-aura-authenticity	nft-digital-ownership-art	soft	high	NFTs try to restore uniqueness (aura) to infinitely copyable digital works, which is Benjamin's question.
+ADD	walter-benjamin-mechanical-reproduction	photography-as-fine-art	soft	high	Benjamin's essay is the classic analysis of photography's challenge to art's uniqueness and status.
+ADD	postcolonial-aesthetics	postcolonial-art-contemporary	soft	high	Postcolonial art practice draws directly on postcolonial aesthetic theory.
+ADD	identity-politics-art	queer-art-activism	soft	high	Queer art is a strand of identity-based contemporary art; A gives the framework.
+ADD	art-political-intervention	queer-art-activism	soft	high	Queer activist art (e.g. ACT UP-era collectives) is a direct case of art as political intervention.
+ADD	conceptual-art-foundations	site-specific-art	soft	high	Site-specific practice grew from conceptual art's rejection of the portable object; note A is already an ancestor via installation-art.
+ADD	art-political-intervention	socially-engaged-art	soft	high	Socially engaged art extends art-as-intervention into sustained work with communities.
+ADD	performance-art	socially-engaged-art	soft	medium	Socially engaged art inherits performance's live, participatory, process-based form.
+ADD	conceptual-art-foundations	socially-engaged-art	soft	medium	Treating a social process as the artwork depends on conceptual art's dematerialized object; becomes transitive if performance-art is added.
+ADD	conceptual-art-foundations	sound-art	soft	medium	Sound art shares conceptual art's turn from the visual object to investigation; becomes transitive if installation-art is added.
+ADD	installation-art	sound-art	soft	high	B stresses sonic installations and site-specific acoustics, which build on installation art.
+ADD	sound-waves-intro	sound-art	soft	medium	B investigates acoustic phenomena such as frequency and reverberation; basic wave physics helps but is not required.
+ADD	site-specific-art	street-art-graffiti-culture	soft	medium	Street art is made for and responds to particular public sites.
+ADD	art-political-intervention	street-art-graffiti-culture	soft	medium	Much street art is political intervention, though graffiti culture also has non-political roots.
+ADD	performance-art	video-art-history	soft	high	Early video art (Acconci, Nauman, Jonas) recorded and extended performance.
+ADD	conceptual-art-foundations	video-art-history	soft	medium	Early video art grew in the conceptual and Fluxus milieu; becomes transitive if performance-art is added.
+ADD	installation-art	virtual-reality-art	soft	high	VR art carries installation art's immersive, enter-the-work environment into virtual space.
+ADD	interactive-art-installations	virtual-reality-art	soft	medium	VR works are interactive and viewer-driven, so A helps; it also already reaches installation-art.
+ADD	visual-fundamentals-elements-and-principles	design-principles-course-overview	soft	high	B's seven principles organize the visual elements that A introduces.
+ADD	visual-perception-and-communication	design-principles-foundations	soft	high	B says design principles emerge from human perception, which A covers.
+ADD	visual-fundamentals-elements-and-principles	design-principles-foundations	soft	high	B's principles organize the visual elements that A introduces.
+ADD	engineering-design-process	design-process-and-iteration	soft	medium	A teaches the same define-ideate-prototype-test cycle in engineering; it transfers but is not required.
+ADD	five-senses	visual-perception-and-communication	soft	medium	Knowing sight as a sense is a basic precursor; B is about how the brain processes visual information.
+ADD	five-senses	observing-and-describing-matter	soft	high	B's Core Idea says scientists observe matter with their senses: sight, touch, hearing and smell.
+JUDGE	binary-number-system	hexadecimal-number-system	-	high	Content supports hard (B defines hex as 4-bit shorthand for binary), but adding it creates a cycle via hexadecimal-number-system -> number-base-conversion-operations (hard) -> binary-number-system (soft); apply only if that back edge is removed.
+ADD	network-fundamentals	osi-model-layers	hard	medium	B layers network communication from physical transmission to applications, which assumes knowing what a network, host and protocol are.
+ADD	file-io-basics	database-systems-introduction	soft	medium	Databases are motivated as an improvement on flat-file storage; file I/O experience helps but B is conceptual.
+ADD	operating-systems-introduction	distributed-systems-introduction	soft	medium	Distributed systems extend processes, concurrency and resource management across machines; OS basics help.
+ADD	hello-world	operating-systems-introduction	soft	medium	B describes the OS as running and serving application programs; having written and run one gives that concept.
+ADD	hello-world	memory-and-data-storage	soft	medium	B explains variables as memory locations during program execution; a first program gives the context of running code.
+ADD	binary-number-system	memory-and-data-storage	soft	medium	Memory stores data as bits, so binary helps, but B's model of named locations holding values does not require it.
+ADD	string-basics	formal-languages-and-strings	soft	medium	Programming strings give intuition for strings as finite symbol sequences, though B's definitions are mathematical.
+ADD	melting-and-freezing	types-of-rocks	soft	medium	B explains igneous rock as melted rock that cools and hardens, which is freezing of a melt.
+DROP	minerals-basics	types-of-rocks	-	high	Would create a cycle: types-of-rocks -> properties-of-rocks (hard) -> minerals-basics; B's Core Idea is about formation processes and never uses minerals.
+ADD	what-is-gravity	gravity-waves-wind-ocean-surface	soft	high	B states that gravity provides the restoring force for surface waves.
+ADD	electromagnetic-spectrum-intro	photic-zone-light-ocean-penetration	soft	high	B explains depth of light penetration by wavelength (red absorbed first, blue-green deepest).
+ADD	gravity-and-orbits-intro	tidal-equilibrium-mechanics	hard	high	B says tides arise from the Moon's and Sun's gravitational attraction; equilibrium tides cannot be understood without gravity.
+ADD	moon-and-its-phases	tidal-equilibrium-mechanics	soft	high	B's spring and neap tides follow Sun-Moon alignment, which is what lunar phases show.
+ADD	standard-form-linear-equations	budget-constraint-affordability	soft	high	B's budget line I = P1Q1 + P2Q2 is a linear equation in standard form; intercepts and graphing carry over.
+DROP	scarcity-and-opportunity-cost	production-function-technology	-	medium	B is a technical input-output relationship Q = f(K, L); scarcity and opportunity cost are a generic economics frame, not something B uses.
+ADD	function-notation-review	production-function-technology	soft	high	B is stated as Q = f(K, L), so reading multivariable function notation is needed.
+ADD	scarcity-and-opportunity-cost	utility-consumer-preferences	soft	medium	Utility maximization is choice under scarcity; A explains why consumers must rank bundles at all.
+ADD	function-notation-review	utility-consumer-preferences	soft	high	B models preferences with utility functions that assign values to bundles.
+ADD	electric-current-definition	circuit-element-types-and-definitions	hard	high	B defines each element by its voltage-current relationship, so current must be known first.
+ADD	newtons-second-law-conceptual	introduction-to-fluid-mechanics	soft	medium	B combines physics conservation principles; F = ma applied to fluid parcels underlies momentum analysis.
+ADD	density-intro	introduction-to-fluid-mechanics	soft	high	Density is a basic fluid property used throughout fluid statics and dynamics.
+ADD	bayes-theorem	kalman-filter-state-estimation	soft	high	The Kalman filter is a recursive Bayesian estimator (predict, then update the belief with a measurement); B is tagged bayesian-inference.
+ADD	dijkstras-algorithm	motion-planning-algorithms	soft	high	B's Core Idea names Dijkstra's shortest path as a classic grid planner.
+ADD	oral-tradition-transmission-variation	homer-epics-literature-culture	soft	high	B stresses that Homer's epics were oral compositions transmitted before being written down.
+ADD	shang-dynasty-oracle-bones	shang-bronze-vessels-ritual-objects	soft	high	A gives the Shang ritual and ancestor-veneration context and inscription practice that B's bronzes extend.
+ADD	paleoanthropology-human-origins-evolution	agricultural-revolution-neolithic	soft	medium	B contrasts farming with prior hunter-gatherer life; human-origins background helps but is not required.
+ADD	timelines-and-sequencing	chronometric-dating-methods	soft	medium	B's relative dating establishes sequence and its absolute dating assigns dates; basic chronology helps.
+ADD	radioactive-decay	chronometric-dating-methods	soft	high	Radiocarbon, one of B's main absolute methods, rests on radioactive decay; B also covers non-radiometric methods.
+ADD	fall-of-western-rome	medieval-world-definition-periodization	soft	high	B defines the medieval period as starting from the fall of the Western Roman Empire.
+ADD	family-history-and-stories	holidays-and-traditions	soft	medium	B's traditions are customs families repeat across generations, which A introduces.
+ADD	morphological-structure	sign-language-linguistics	soft	high	B covers simultaneous morphology and classifier predicates, which assume basic morphology.
+ADD	phonemic-awareness	articulatory-phonetics	soft	medium	Hearing speech as discrete sounds is a precursor to classifying how each sound is produced; A is early-literacy level.
+ADD	set-notation-basics	formal-linguistics-overview	soft	medium	B's explainer lists set theory among the field's core tools; the overview does not require it.
+ADD	parts-of-speech-overview	formal-linguistics-overview	soft	medium	Formal syntax formalizes grammatical categories; parts of speech are the informal starting point.
+ADD	phonemic-awareness	phoneme-inventory-analysis	soft	medium	B's phoneme (contrastive sound, minimal pairs) formalizes A's intuitive sound awareness; becomes transitive via articulatory-phonetics if that is added.
+ADD	managing-anxiety-and-stress	speech-anxiety-management	soft	high	B applies general anxiety coping (breathing, reframing, exposure) to speaking.
+ADD	folklore-definition-traditions	children-literature-global-traditions-cultural	soft	medium	B includes oral storytelling traditions across cultures, which A defines.
+ADD	visual-fundamentals-elements-and-principles	picture-book-as-complete-art-form	soft	high	B analyzes visual composition and page design in picture books, which assumes basic visual elements and principles.
+ADD	plot-structure	creative-nonfiction-definition	soft	medium	B applies fiction's narrative techniques to fact, and plot structure is one of those techniques.
+ADD	folklore-definition-traditions	fable-moral-instruction	soft	high	The fable is a traditional genre passed down in oral and folk tradition, which A defines.
+ADD	myth-definition-cultural-narrative	fable-moral-instruction	soft	high	B's Core Idea defines fables by contrast with myths (behavioral rules versus cosmological truths).
+ADD	holidays-and-traditions	folklore-definition-traditions	soft	medium	B's seasonal customs and traditions build on the child-level idea of traditions that communities repeat.

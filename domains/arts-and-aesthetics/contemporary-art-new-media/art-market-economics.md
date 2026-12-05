@@ -3,7 +3,11 @@ id: art-market-economics
 title: Art Market Economics and Circulation
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: supply-and-demand-basics
+  type: soft
+- id: art-collecting-museums-institutions
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

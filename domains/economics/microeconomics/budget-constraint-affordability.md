@@ -6,6 +6,8 @@ course: microeconomics
 prerequisites:
 - id: scarcity-and-opportunity-cost
   type: soft
+- id: standard-form-linear-equations
+  type: soft
 builds-toward:
 - consumer-equilibrium-optimality
 - effects-income-substitution-price-change

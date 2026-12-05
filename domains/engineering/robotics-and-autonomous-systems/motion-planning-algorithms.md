@@ -6,6 +6,8 @@ course: robotics-and-autonomous-systems
 prerequisites:
 - id: astar-search-algorithm
   type: soft
+- id: dijkstras-algorithm
+  type: soft
 builds-toward:
 - rrt-prm-sampling-planners
 - potential-field-methods

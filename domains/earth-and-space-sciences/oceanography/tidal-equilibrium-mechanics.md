@@ -3,7 +3,11 @@ id: tidal-equilibrium-mechanics
 title: Tidal Equilibrium Theory and Tidal Mechanics
 domain: earth-and-space-sciences
 course: oceanography
-prerequisites: []
+prerequisites:
+- id: gravity-and-orbits-intro
+  type: hard
+- id: moon-and-its-phases
+  type: soft
 builds-toward:
 - shallow-water-wave-theory
 tags:

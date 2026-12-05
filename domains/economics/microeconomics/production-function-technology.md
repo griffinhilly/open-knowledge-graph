@@ -3,7 +3,9 @@ id: production-function-technology
 title: Production Functions and Technological Relationships
 domain: economics
 course: microeconomics
-prerequisites: []
+prerequisites:
+- id: function-notation-review
+  type: soft
 builds-toward:
 - marginal-product-diminishing-returns
 - isoquant-factor-substitution

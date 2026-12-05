@@ -3,7 +3,9 @@ id: aesthetic-experience-and-beauty
 title: Aesthetic Experience and Beauty
 domain: arts-and-aesthetics
 course: aesthetic-theory
-prerequisites: []
+prerequisites:
+- id: what-makes-something-beautiful
+  type: soft
 builds-toward:
 - the-aesthetic-attitude
 - kant-judgment-of-beauty

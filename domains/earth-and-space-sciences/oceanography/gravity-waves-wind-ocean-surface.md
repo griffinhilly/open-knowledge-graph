@@ -6,6 +6,8 @@ course: oceanography
 prerequisites:
 - id: wave-properties-conceptual
   type: soft
+- id: what-is-gravity
+  type: soft
 builds-toward:
 - internal-waves-density-stratification
 - shallow-water-wave-theory

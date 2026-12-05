@@ -6,6 +6,8 @@ course: distributed-systems
 prerequisites:
 - id: network-fundamentals
   type: soft
+- id: operating-systems-introduction
+  type: soft
 builds-toward:
 - distributed-system-models
 - network-partition-tolerance

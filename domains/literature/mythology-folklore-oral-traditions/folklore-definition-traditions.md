@@ -3,7 +3,9 @@ id: folklore-definition-traditions
 title: 'Folklore: Definition and Traditional Knowledge'
 domain: literature
 course: mythology-folklore-oral-traditions
-prerequisites: []
+prerequisites:
+- id: holidays-and-traditions
+  type: soft
 builds-toward:
 - tale-types-classification-aarne-thompson
 - oral-tradition-transmission-variation

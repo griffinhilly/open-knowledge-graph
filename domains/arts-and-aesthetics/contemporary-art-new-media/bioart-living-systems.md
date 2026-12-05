@@ -3,7 +3,11 @@ id: bioart-living-systems
 title: Bioart and Living Systems
 domain: arts-and-aesthetics
 course: contemporary-art-new-media
-prerequisites: []
+prerequisites:
+- id: recombinant-dna-technology
+  type: soft
+- id: genetic-engineering-ethics
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media

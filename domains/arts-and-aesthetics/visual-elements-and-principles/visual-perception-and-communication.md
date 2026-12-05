@@ -3,7 +3,9 @@ id: visual-perception-and-communication
 title: Visual Perception and Communication
 domain: arts-and-aesthetics
 course: visual-elements-and-principles
-prerequisites: []
+prerequisites:
+- id: five-senses
+  type: soft
 builds-toward:
 - the-seven-visual-elements
 - the-seven-design-principles

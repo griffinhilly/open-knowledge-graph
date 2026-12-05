@@ -3,7 +3,9 @@ id: children-literature-global-traditions-cultural
 title: Global Traditions and Cultural Variation in Children's Literature
 domain: literature
 course: childrens-and-ya-literature
-prerequisites: []
+prerequisites:
+- id: folklore-definition-traditions
+  type: soft
 tags:
 - children-literature
 - global

@@ -6,6 +6,8 @@ course: linguistics
 prerequisites:
 - id: articulatory-phonetics
   type: soft
+- id: phonemic-awareness
+  type: soft
 builds-toward:
 - phonological-rules-derivation
 - stress-assignment-rules

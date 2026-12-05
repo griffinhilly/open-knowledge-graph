@@ -6,6 +6,10 @@ course: contemporary-art-new-media
 prerequisites:
 - id: site-specific-art
   type: soft
+- id: conceptual-art-foundations
+  type: soft
+- id: environmental-aesthetics
+  type: soft
 builds-toward: []
 tags:
 - contemporary-art-new-media
