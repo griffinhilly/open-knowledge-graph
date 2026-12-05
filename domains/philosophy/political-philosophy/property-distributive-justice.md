@@ -40,7 +40,7 @@ Justice in property distribution remains contested. Lockean views ground propert
     - "Apply the difference principle to determine whether the inequality benefits the worst-off"
     - "Restore equality only if the original distribution was itself historically unjust"
   answer: 0
-  explanation: "This is Nozick's 'Wilt Chamberlain argument.' If each individual transaction was voluntary and consensual, the resulting inequality is just — regardless of the pattern it produces. Nozick's deeper point is that maintaining any patterned principle (like equality) requires the state to continuously interfere with free exchange, taxing or blocking voluntary transactions. He sees this as a rights violation: it treats people's holdings as collective property subject to redistribution. Option 1 describes what egalitarians must do, which is precisely Nozick's objection to patterned theories."
+  explanation: "This is Nozick's 'Wilt Chamberlain argument.' If each individual transaction was voluntary and consensual, the resulting inequality is just — regardless of the pattern it produces. Nozick's deeper point is that maintaining any patterned principle (like equality) requires the state to continuously interfere with free exchange, taxing or blocking voluntary transactions. He sees this as a rights violation: it treats people's holdings as collective property subject to redistribution. Option B describes what egalitarians must do, which is precisely Nozick's objection to patterned theories."
 
 - question: "According to Rawls's difference principle, which distribution of wealth is just?"
   type: multiple-choice
@@ -50,7 +50,7 @@ Justice in property distribution remains contested. Lockean views ground propert
     - "The one that arose through just historical acquisition and voluntary transfer"
     - "The one where any inequalities make the worst-off group better off than they would be under strict equality"
   answer: 3
-  explanation: "The difference principle does not require equality — it permits inequality when the inequality is structured to benefit the least advantaged. If unequal property holdings, salaries, or returns on investment create incentives that grow the economy and raise even the floor of wellbeing, those inequalities are just. Option 0 is the egalitarian view Rawls explicitly rejects. Option 1 is utilitarianism, which Rawls critiques. Option 2 is Nozick's entitlement view. Rawls's innovation is that justice governs the background structure of institutions, not the pattern of individual holdings."
+  explanation: "The difference principle does not require equality — it permits inequality when the inequality is structured to benefit the least advantaged. If unequal property holdings, salaries, or returns on investment create incentives that grow the economy and raise even the floor of wellbeing, those inequalities are just. Option A is the egalitarian view Rawls explicitly rejects. Option B is utilitarianism, which Rawls critiques. Option C is Nozick's entitlement view. Rawls's innovation is that justice governs the background structure of institutions, not the pattern of individual holdings."
 
 - question: "For Nozick, whether a distribution is just depends primarily on how holdings were acquired and transferred, not on what the resulting pattern of distribution looks like."
   type: true-false

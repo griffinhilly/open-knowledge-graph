@@ -33,7 +33,7 @@ Phase Shift Keying (PSK) encodes information in carrier phase: s(t) = A·cos(ωc
     - "Required bandwidth doubles to accommodate the additional phase states"
     - "Carrier power per symbol must increase to maintain adequate phase separation"
   answer: 0
-  explanation: "QPSK encodes 2 bits per symbol versus BPSK's 1 bit, but uses the same bandwidth (bandwidth depends on symbol rate, not modulation order). Spectral efficiency therefore doubles. Option 1 (BER improves) is the opposite of the truth: QPSK's four constellation points are closer together than BPSK's two, so it is more susceptible to noise for the same carrier power per symbol. Option 2 (bandwidth doubles) confuses bandwidth with constellation complexity — bandwidth is set by the symbol rate, which hasn't changed."
+  explanation: "QPSK encodes 2 bits per symbol versus BPSK's 1 bit, but uses the same bandwidth (bandwidth depends on symbol rate, not modulation order). Spectral efficiency therefore doubles. Option B (BER improves) is the opposite of the truth: QPSK's four constellation points are closer together than BPSK's two, so it is more susceptible to noise for the same carrier power per symbol. Option C (bandwidth doubles) confuses bandwidth with constellation complexity — bandwidth is set by the symbol rate, which hasn't changed."
 
 - question: "A BPSK receiver loses lock on carrier phase. What is the consequence for demodulation?"
   type: multiple-choice
@@ -43,7 +43,7 @@ Phase Shift Keying (PSK) encodes information in carrier phase: s(t) = A·cos(ωc
     - "Error rate doubles, but roughly 50% of bits are still correctly recovered by chance"
     - "Demodulation is unaffected because BPSK is inherently phase-insensitive"
   answer: 0
-  explanation: "PSK encodes information entirely in phase. Coherent demodulation works by measuring the phase of the received signal relative to a reference and assigning it to the nearest constellation point. Without carrier phase recovery, the 'nearest point' comparison has no reference — the decision boundary is undefined. Option 3 (50% correct) is plausible but wrong: with no phase reference, symbol decisions are essentially random. This is precisely why carrier phase recovery (via a PLL or other scheme) is described as the central practical challenge of PSK systems."
+  explanation: "PSK encodes information entirely in phase. Coherent demodulation works by measuring the phase of the received signal relative to a reference and assigning it to the nearest constellation point. Without carrier phase recovery, the 'nearest point' comparison has no reference — the decision boundary is undefined. Option C (50% correct) is plausible but wrong: with no phase reference, symbol decisions are essentially random. This is precisely why carrier phase recovery (via a PLL or other scheme) is described as the central practical challenge of PSK systems."
 
 - question: "In QPSK, Gray coding is used so that adjacent constellation points differ by exactly two bits, limiting burst errors when noise causes misdetection."
   type: true-false

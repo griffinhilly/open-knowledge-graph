@@ -45,7 +45,7 @@ Compare the definitions of computation across at least two models (e.g., Turing 
     - "This proves the Church-Turing thesis for quantum models, establishing QSA as the correct model of physical computation"
     - "QSA can solve the halting problem because quantum mechanics transcends classical computability limits"
   answer: 1
-  explanation: "Computational equivalence requires exactly this bidirectional simulation: TM can simulate QSA and QSA can simulate TM. Both directions together mean both models compute the same class of functions. The quantum-inspired operations do not make QSA stronger (option 0) — no matter how exotic the operations, if TMs can simulate them, they add no new computational power. The Church-Turing thesis concerns the informal notion of 'effective procedure,' not formal model comparisons (option 2). The halting problem is undecidable for all models equivalent to TMs, including QSA (option 3)."
+  explanation: "Computational equivalence requires exactly this bidirectional simulation: TM can simulate QSA and QSA can simulate TM. Both directions together mean both models compute the same class of functions. The quantum-inspired operations do not make QSA stronger (option A) — no matter how exotic the operations, if TMs can simulate them, they add no new computational power. The Church-Turing thesis concerns the informal notion of 'effective procedure,' not formal model comparisons (option C). The halting problem is undecidable for all models equivalent to TMs, including QSA (option D)."
 
 - question: "A function runs in O(n log n) time on a RAM (random-access memory) machine. Which statement best describes its status on a Turing machine?"
   type: multiple-choice
@@ -55,7 +55,7 @@ Compare the definitions of computation across at least two models (e.g., Turing 
     - "The function runs in O(n log n) on a Turing machine too, because computationally equivalent models have identical efficiency"
     - "The Church-Turing thesis guarantees that equivalent models compute all functions in the same number of steps"
   answer: 1
-  explanation: "Computability equivalence guarantees the existence of a Turing machine that computes the function — not that it runs in the same time. Simulating random access on a sequential tape incurs overhead: finding the right cell may require scanning the tape, turning O(1) RAM operations into O(n) tape operations. Computability and complexity are separate questions. Options 2 and 3 conflate them — the equivalence theorem says 'it can be computed,' not 'it can be computed efficiently.' Complexity theory (P, NP, etc.) studies the efficiency question separately."
+  explanation: "Computability equivalence guarantees the existence of a Turing machine that computes the function — not that it runs in the same time. Simulating random access on a sequential tape incurs overhead: finding the right cell may require scanning the tape, turning O(1) RAM operations into O(n) tape operations. Computability and complexity are separate questions. Options C and D conflate them — the equivalence theorem says 'it can be computed,' not 'it can be computed efficiently.' Complexity theory (P, NP, etc.) studies the efficiency question separately."
 
 - question: "The Church-Turing thesis has been proven as a mathematical theorem from the formal definitions of Turing machines, lambda calculus, and mu-recursive functions."
   type: true-false

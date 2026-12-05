@@ -47,7 +47,7 @@ Work the switched-on wire. An infinite wire carries current I₀ starting at t =
     - "At t = 6/c ≈ 20 ns, because the signal must travel to the detector and back"
     - "It depends on the amplitude of the oscillation — stronger charges affect distant detectors sooner"
   answer: 1
-  explanation: "Retarded potentials encode causality through the retarded time t_ret = t − |r−r'|/c. No change in the field can be detected until a signal traveling at c has had time to travel the 3-meter distance. Option 0 is the pre-relativistic 'instantaneous action-at-a-distance' assumption that retarded potentials explicitly replace. Option 3 is wrong because the speed of light is the universal speed limit — source strength cannot accelerate causal influence."
+  explanation: "Retarded potentials encode causality through the retarded time t_ret = t − |r−r'|/c. No change in the field can be detected until a signal traveling at c has had time to travel the 3-meter distance. Option A is the pre-relativistic 'instantaneous action-at-a-distance' assumption that retarded potentials explicitly replace. Option D is wrong because the speed of light is the universal speed limit — source strength cannot accelerate causal influence."
 
 - question: "The wave equation for electromagnetic potentials has two mathematically valid solution families: retarded (fields depend on sources at t−r/c) and advanced (fields depend on sources at t+r/c). Classical electrodynamics uses only the retarded solution because:"
   type: multiple-choice

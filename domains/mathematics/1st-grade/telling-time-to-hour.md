@@ -41,7 +41,7 @@ Color the short hand of a paper-plate clock red and the long hand blue, and teac
     - "4:12 — you read both hands and put them together"
     - "16 o'clock — you add the two numbers the hands point to"
   answer: 1
-  explanation: "The minute hand pointing to 12 is a signal that the clock is showing an exact hour — it does not mean the time is 12 o'clock. Once you confirm the minute hand is at 12, you ignore it and look at the short (hour) hand to find the hour. The hour hand at 4 means the time is 4 o'clock. Option 0 is the classic confusion: students sometimes read the minute hand's number as the hour."
+  explanation: "The minute hand pointing to 12 is a signal that the clock is showing an exact hour — it does not mean the time is 12 o'clock. Once you confirm the minute hand is at 12, you ignore it and look at the short (hour) hand to find the hour. The hour hand at 4 means the time is 4 o'clock. Option A is the classic confusion: students sometimes read the minute hand's number as the hour."
 
 - question: "Which hand on a clock is called the hour hand, and what should you look for before reading it?"
   type: multiple-choice

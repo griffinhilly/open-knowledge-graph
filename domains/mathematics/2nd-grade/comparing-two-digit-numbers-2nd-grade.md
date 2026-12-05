@@ -53,7 +53,7 @@ Show each number with tens rods and ones cubes side by side, so 48 and 51 appear
     - "73 = 76, because both numbers have the same tens digit (7)"
     - "73 > 76, because 7 + 3 = 10, which is larger than 7 + 6 = 13"
   answer: 1
-  explanation: "When the tens digits are equal — both numbers have 7 tens — the tens cannot break the tie. You then move to the ones: 3 < 6, so 73 < 76. This is the second step of the comparison rule: start at the tens, move to ones only if needed. Option 2 is wrong because equal tens do not mean equal numbers — you still need to check ones."
+  explanation: "When the tens digits are equal — both numbers have 7 tens — the tens cannot break the tie. You then move to the ones: 3 < 6, so 73 < 76. This is the second step of the comparison rule: start at the tens, move to ones only if needed. Option C is wrong because equal tens do not mean equal numbers — you still need to check ones."
 
 - question: "When comparing 62 and 57, you must look at the ones digits to determine which number is greater."
   type: true-false

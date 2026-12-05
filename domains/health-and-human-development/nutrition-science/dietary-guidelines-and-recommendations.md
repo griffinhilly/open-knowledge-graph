@@ -61,7 +61,7 @@ Look up the RDA and UL for three nutrients (calcium, vitamin D, sodium) for your
     - "She has about a 50% chance of being adequate; the RDA represents the average requirement in her population"
     - "She may be over-supplementing; the RDA is close to the Tolerable Upper Intake Level"
   answer: 0
-  explanation: "The RDA is set at two standard deviations above the EAR, which statistically ensures it meets the needs of 97–98% of healthy individuals. Meeting the RDA means your intake almost certainly exceeds your actual requirement. Option 1 is wrong — that would describe the EAR, not the RDA. Option 2 is wrong for the same reason. The common misconception that the RDA is a minimum threshold leads people to think that any intake above it is mere surplus; in reality, many people's true requirements are significantly below the RDA."
+  explanation: "The RDA is set at two standard deviations above the EAR, which statistically ensures it meets the needs of 97–98% of healthy individuals. Meeting the RDA means your intake almost certainly exceeds your actual requirement. Option C is wrong — that would describe the EAR, not the RDA. Option B is wrong too — the RDA is not the lowest intake that prevents deficiency. The common misconception that the RDA is a minimum threshold leads people to think that any intake above it is mere surplus; in reality, many people's true requirements are significantly below the RDA."
 
 - question: "Dietary guidelines for chronic disease prevention emphasize overall food pattern quality rather than targeting individual nutrients because synergistic effects of food components cannot be fully captured by single-nutrient analysis."
   type: true-false

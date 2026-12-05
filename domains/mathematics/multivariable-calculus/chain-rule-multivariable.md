@@ -51,7 +51,7 @@ Pick a case where you can also substitute first. For f(x, y) = xy on the path x 
     - "15 — only the contribution from the x-branch"
     - "23 — the sum of both partial-derivative contributions"
   answer: 3
-  explanation: "By the multivariable chain rule, df/dt = (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt) = y·3 + x·2 = 5·3 + 4·2 = 15 + 8 = 23. Options 1, 2, and 3 each represent the error of tracking only one route from t to f (or multiplying instead of summing). The key insight is that every path from the independent variable t to f contributes its own term, and all contributions are summed."
+  explanation: "By the multivariable chain rule, df/dt = (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt) = y·3 + x·2 = 5·3 + 4·2 = 15 + 8 = 23. Options A, B, and C each represent the error of tracking only one route from t to f (or multiplying instead of summing). The key insight is that every path from the independent variable t to f contributes its own term, and all contributions are summed."
 
 - question: "If f: ℝ² → ℝ is differentiable and x: ℝ → ℝ² is a differentiable path, the derivative of the composition f(x(t)) is best described as:"
   type: multiple-choice
@@ -61,7 +61,7 @@ Pick a case where you can also substitute first. For f(x, y) = xy on the path x 
     - "The sum of all second-order partial derivatives of f along x(t)"
     - "∂f/∂t, computed by directly differentiating f with respect to t"
   answer: 1
-  explanation: "In the Jacobian (matrix) formulation, the derivative of a composition is the product of the Jacobians. For scalar-valued f, the Jacobian is the gradient ∇f (a row vector), and the Jacobian of x is x′(t) (a column vector of component rates). Their product is the dot product ∇f · x′(t). Written out for two components, this is exactly (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt). Option 4 is wrong because f has no direct dependence on t — t enters only through x and y."
+  explanation: "In the Jacobian (matrix) formulation, the derivative of a composition is the product of the Jacobians. For scalar-valued f, the Jacobian is the gradient ∇f (a row vector), and the Jacobian of x is x′(t) (a column vector of component rates). Their product is the dot product ∇f · x′(t). Written out for two components, this is exactly (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt). Option D is wrong because f has no direct dependence on t — t enters only through x and y."
 
 - question: "If f(x, y) = x + y, x(t) = t, and y(t) = 0 for all t, then df/dt = ∂f/∂x."
   type: true-false

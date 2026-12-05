@@ -39,7 +39,7 @@ Count exposed zones with N = a²/(λz), where a is the aperture radius. For a = 
     - "A pattern identical to the far-field Fraunhofer diffraction from a circular aperture"
     - "A dark fringe, because the disk blocks the central Fresnel zone"
   answer: 0
-  explanation: "This is the Poisson (Arago) bright spot: all the edge wavelets travel nearly equal distances to the geometric center of the shadow, so they arrive in phase and interfere constructively — producing a bright spot exactly where geometric optics predicts darkness. Option 1 is the geometric-optics intuition that Fresnel diffraction directly contradicts. The bright spot was confirmed experimentally in 1818 and became a landmark test of wave optics."
+  explanation: "This is the Poisson (Arago) bright spot: all the edge wavelets travel nearly equal distances to the geometric center of the shadow, so they arrive in phase and interfere constructively — producing a bright spot exactly where geometric optics predicts darkness. Option B is the geometric-optics intuition that Fresnel diffraction directly contradicts. The bright spot was confirmed experimentally in 1818 and became a landmark test of wave optics."
 
 - question: "The Fresnel zone construction divides a wavefront into concentric rings so that consecutive zones contribute path lengths differing by λ/2. What is the consequence for the total amplitude at the observation point?"
   type: multiple-choice

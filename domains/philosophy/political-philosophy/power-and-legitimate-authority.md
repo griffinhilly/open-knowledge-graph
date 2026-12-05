@@ -40,7 +40,7 @@ Compare: an armed robber has power but no authority; a police officer has author
     - "No — the warlord has power (capacity to compel) but not legitimate authority (a normative right to demand obedience that creates genuine obligation)"
     - "It depends on whether his commands happen to align with just outcomes"
   answer: 2
-  explanation: "Authority and power are different in kind, not just degree. The warlord secures compliance through fear of consequences — a purely causal relationship. Legitimate authority makes a normative claim: it claims the *right* to compliance and creates an obligation that gives subjects reasons to obey beyond fear. Consistent compliance proves the warlord has power; it says nothing about whether he has authority. Option 0 and 1 commit the error of reducing authority to a behavioral fact about compliance rather than a normative fact about rightful demands."
+  explanation: "Authority and power are different in kind, not just degree. The warlord secures compliance through fear of consequences — a purely causal relationship. Legitimate authority makes a normative claim: it claims the *right* to compliance and creates an obligation that gives subjects reasons to obey beyond fear. Consistent compliance proves the warlord has power; it says nothing about whether he has authority. Option A and B commit the error of reducing authority to a behavioral fact about compliance rather than a normative fact about rightful demands."
 
 - question: "Joseph Raz's service conception holds that an authority is legitimate when following its directives helps subjects better conform to reasons they already have. Under this view, should you follow an authority whose commands are systematically mistaken about your reasons?"
   type: multiple-choice
@@ -50,7 +50,7 @@ Compare: an armed robber has power but no authority; a police officer has author
     - "Yes — complying with authority creates new reasons independently of pre-existing ones, binding regardless of accuracy"
     - "No — Raz's account is consent-based, so authority that you haven't explicitly accepted lacks legitimacy"
   answer: 1
-  explanation: "The service conception makes legitimate authority instrumental to the subjects' own reasons. An authority is legitimate when following it produces better conformity with reasons you already have (facts about your wellbeing, morality, etc.) than you would achieve by deciding for yourself. This is the 'normal justification thesis.' An authority that systematically gives bad advice about your reasons fails this test — it is no longer serving you — and therefore loses its claim to legitimacy on Raz's account. Option 3 misidentifies Raz's view with consent theory."
+  explanation: "The service conception makes legitimate authority instrumental to the subjects' own reasons. An authority is legitimate when following it produces better conformity with reasons you already have (facts about your wellbeing, morality, etc.) than you would achieve by deciding for yourself. This is the 'normal justification thesis.' An authority that systematically gives bad advice about your reasons fails this test — it is no longer serving you — and therefore loses its claim to legitimacy on Raz's account. Option D misidentifies Raz's view with consent theory."
 
 - question: "Having sufficient power to enforce compliance is sufficient for legitimate political authority."
   type: true-false

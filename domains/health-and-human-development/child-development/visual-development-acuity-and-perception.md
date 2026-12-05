@@ -34,7 +34,7 @@ Visual acuity improves dramatically from newborn blur (approximately 20/200 visi
     - "Normal acuity, since the optical problem has now been corrected."
     - "Only peripheral vision will be affected; foveal acuity is protected by the other eye."
   answer: 1
-  explanation: "During the critical period (roughly the first months to years), the visual cortex requires patterned input to complete its wiring. Without it, the cortical representation for the deprived eye fails to develop normally — a condition called amblyopia. Correcting the optics after the critical period closes does not restore the cortical development that was missed. Options 0 and 2 make the common error of treating vision as purely optical: fix the lens and the picture is fine. The critical insight is that the eye's optics and the brain's cortical wiring are separate processes with different timelines and different windows of plasticity."
+  explanation: "During the critical period (roughly the first months to years), the visual cortex requires patterned input to complete its wiring. Without it, the cortical representation for the deprived eye fails to develop normally — a condition called amblyopia. Correcting the optics after the critical period closes does not restore the cortical development that was missed. Options A and C make the common error of treating vision as purely optical: fix the lens and the picture is fine. The critical insight is that the eye's optics and the brain's cortical wiring are separate processes with different timelines and different windows of plasticity."
 
 - question: "A 2-week-old infant is shown a high-contrast black-and-white checkerboard pattern and a plain gray field of equal brightness. What does developmental research predict?"
   type: multiple-choice
@@ -44,7 +44,7 @@ Visual acuity improves dramatically from newborn blur (approximately 20/200 visi
     - "A preference for the checkerboard, because the visual system is most sensitive to luminance contrast, not fine detail."
     - "Equal looking time to both; pattern preferences only emerge after 3 months."
   answer: 2
-  explanation: "Even though newborn acuity is poor (~20/200), the visual system is sensitive to luminance contrast from birth — this is precisely what is most available when fine detail is blurred. Infants reliably prefer high-contrast patterns over uniform fields. This preference is not a coincidence: it guides the infant toward the kind of visual input (edges, boundaries, faces) that the cortex needs to refine itself during the critical period. The misconception in options 0 and 3 is treating visual immaturity as global incompetence; the system is immature in acuity but functionally tuned to seek out the right input."
+  explanation: "Even though newborn acuity is poor (~20/200), the visual system is sensitive to luminance contrast from birth — this is precisely what is most available when fine detail is blurred. Infants reliably prefer high-contrast patterns over uniform fields. This preference is not a coincidence: it guides the infant toward the kind of visual input (edges, boundaries, faces) that the cortex needs to refine itself during the critical period. The misconception in options A and D is treating visual immaturity as global incompetence; the system is immature in acuity but functionally tuned to seek out the right input."
 
 - question: "Infants show a preference for face-like configurations over scrambled face components within hours of birth, before sufficient learning could explain it."
   type: true-false

@@ -1,0 +1,784 @@
+diff --git a/domains/engineering/signals-and-systems/phase-shift-keying-modulation.md b/domains/engineering/signals-and-systems/phase-shift-keying-modulation.md
+index bdb0bc05a..f9e8834db 100644
+--- a/domains/engineering/signals-and-systems/phase-shift-keying-modulation.md
++++ b/domains/engineering/signals-and-systems/phase-shift-keying-modulation.md
+@@ -33,7 +33,7 @@ Phase Shift Keying (PSK) encodes information in carrier phase: s(t) = A·cos(ωc
+     - "Required bandwidth doubles to accommodate the additional phase states"
+     - "Carrier power per symbol must increase to maintain adequate phase separation"
+   answer: 0
+-  explanation: "QPSK encodes 2 bits per symbol versus BPSK's 1 bit, but uses the same bandwidth (bandwidth depends on symbol rate, not modulation order). Spectral efficiency therefore doubles. Option 1 (BER improves) is the opposite of the truth: QPSK's four constellation points are closer together than BPSK's two, so it is more susceptible to noise for the same carrier power per symbol. Option 2 (bandwidth doubles) confuses bandwidth with constellation complexity — bandwidth is set by the symbol rate, which hasn't changed."
++  explanation: "QPSK encodes 2 bits per symbol versus BPSK's 1 bit, but uses the same bandwidth (bandwidth depends on symbol rate, not modulation order). Spectral efficiency therefore doubles. Option B (BER improves) is the opposite of the truth: QPSK's four constellation points are closer together than BPSK's two, so it is more susceptible to noise for the same carrier power per symbol. Option C (bandwidth doubles) confuses bandwidth with constellation complexity — bandwidth is set by the symbol rate, which hasn't changed."
+ 
+ - question: "A BPSK receiver loses lock on carrier phase. What is the consequence for demodulation?"
+   type: multiple-choice
+@@ -43,7 +43,7 @@ Phase Shift Keying (PSK) encodes information in carrier phase: s(t) = A·cos(ωc
+     - "Error rate doubles, but roughly 50% of bits are still correctly recovered by chance"
+     - "Demodulation is unaffected because BPSK is inherently phase-insensitive"
+   answer: 0
+-  explanation: "PSK encodes information entirely in phase. Coherent demodulation works by measuring the phase of the received signal relative to a reference and assigning it to the nearest constellation point. Without carrier phase recovery, the 'nearest point' comparison has no reference — the decision boundary is undefined. Option 3 (50% correct) is plausible but wrong: with no phase reference, symbol decisions are essentially random. This is precisely why carrier phase recovery (via a PLL or other scheme) is described as the central practical challenge of PSK systems."
++  explanation: "PSK encodes information entirely in phase. Coherent demodulation works by measuring the phase of the received signal relative to a reference and assigning it to the nearest constellation point. Without carrier phase recovery, the 'nearest point' comparison has no reference — the decision boundary is undefined. Option C (50% correct) is plausible but wrong: with no phase reference, symbol decisions are essentially random. This is precisely why carrier phase recovery (via a PLL or other scheme) is described as the central practical challenge of PSK systems."
+ 
+ - question: "In QPSK, Gray coding is used so that adjacent constellation points differ by exactly two bits, limiting burst errors when noise causes misdetection."
+   type: true-false
+diff --git a/domains/engineering/signals-and-systems/wiener-filter-optimal-estimation.md b/domains/engineering/signals-and-systems/wiener-filter-optimal-estimation.md
+index 60366c2c1..991275a1b 100644
+--- a/domains/engineering/signals-and-systems/wiener-filter-optimal-estimation.md
++++ b/domains/engineering/signals-and-systems/wiener-filter-optimal-estimation.md
+@@ -39,7 +39,7 @@ The Wiener filter minimizes mean-square error for linear estimation, with optima
+     - "0.5 — the filter treats signal and noise symmetrically by averaging them equally"
+     - "10 — the filter amplifies the signal to overcome the noise floor"
+   answer: 0
+-  explanation: "With uncorrelated signal and noise, H_opt(ω) = S_ss/(S_ss + S_nn) = 100/(100+900) = 0.1. The filter passes only 10% of input at this frequency because noise accounts for 90% of the total power there. This is frequency-by-frequency SNR weighting in action: where noise dominates, the filter suppresses heavily; where signal dominates, H → 1. Option 1 reflects a misconception about distortion — the goal is not to avoid distortion but to minimize mean-square error, which sometimes means heavily attenuating a frequency band."
++  explanation: "With uncorrelated signal and noise, H_opt(ω) = S_ss/(S_ss + S_nn) = 100/(100+900) = 0.1. The filter passes only 10% of input at this frequency because noise accounts for 90% of the total power there. This is frequency-by-frequency SNR weighting in action: where noise dominates, the filter suppresses heavily; where signal dominates, H → 1. Option B reflects a misconception about distortion — the goal is not to avoid distortion but to minimize mean-square error, which sometimes means heavily attenuating a frequency band."
+ 
+ - question: "Why is the non-causal Wiener filter unsuitable for real-time signal processing applications?"
+   type: multiple-choice
+diff --git a/domains/engineering/thermodynamics-engineering/second-law-analysis-practical.md b/domains/engineering/thermodynamics-engineering/second-law-analysis-practical.md
+index 6051086c8..fa2c5dc2a 100644
+--- a/domains/engineering/thermodynamics-engineering/second-law-analysis-practical.md
++++ b/domains/engineering/thermodynamics-engineering/second-law-analysis-practical.md
+@@ -55,7 +55,7 @@ Run a component-by-component audit on one small system: compute Ṡ_gen for each
+     - "The difference in enthalpy between inlet and outlet streams of the irreversible process"
+     - "The heat rejected to the surroundings during the process"
+   answer: 1
+-  explanation: "W_lost = T₀ · Ṡ_gen is the Gouy-Stodola theorem. T₀ is the dead-state temperature (the temperature of the environment to which all processes ultimately reject heat or from which they draw work). The theorem makes thermodynamic sense: entropy generated internally could, in a hypothetical reversible process, have been converted to work at the Carnot efficiency η = 1 − T₀/T_source. The work destroyed is exactly what a reversible process would have extracted. Enthalpy differences (option 2) capture first-law energy changes but do not distinguish quality-destroying irreversibilities from useful work — only S_gen does that."
++  explanation: "W_lost = T₀ · Ṡ_gen is the Gouy-Stodola theorem. T₀ is the dead-state temperature (the temperature of the environment to which all processes ultimately reject heat or from which they draw work). The theorem makes thermodynamic sense: entropy generated internally could, in a hypothetical reversible process, have been converted to work at the Carnot efficiency η = 1 − T₀/T_source. The work destroyed is exactly what a reversible process would have extracted. Enthalpy differences (option C) capture first-law energy changes but do not distinguish quality-destroying irreversibilities from useful work — only S_gen does that."
+ 
+ - question: "Replacing a throttle valve with a work-extracting turbine for a pressure-reduction step always reduces entropy generation, because the turbine recovers useful work from the expansion that the valve wastes as heat."
+   type: true-false
+diff --git a/domains/formal-sciences-and-logic/computability-and-complexity/computability-models-equivalence.md b/domains/formal-sciences-and-logic/computability-and-complexity/computability-models-equivalence.md
+index 52267d50b..4a7e6cbe6 100644
+--- a/domains/formal-sciences-and-logic/computability-and-complexity/computability-models-equivalence.md
++++ b/domains/formal-sciences-and-logic/computability-and-complexity/computability-models-equivalence.md
+@@ -45,7 +45,7 @@ Compare the definitions of computation across at least two models (e.g., Turing
+     - "This proves the Church-Turing thesis for quantum models, establishing QSA as the correct model of physical computation"
+     - "QSA can solve the halting problem because quantum mechanics transcends classical computability limits"
+   answer: 1
+-  explanation: "Computational equivalence requires exactly this bidirectional simulation: TM can simulate QSA and QSA can simulate TM. Both directions together mean both models compute the same class of functions. The quantum-inspired operations do not make QSA stronger (option 0) — no matter how exotic the operations, if TMs can simulate them, they add no new computational power. The Church-Turing thesis concerns the informal notion of 'effective procedure,' not formal model comparisons (option 2). The halting problem is undecidable for all models equivalent to TMs, including QSA (option 3)."
++  explanation: "Computational equivalence requires exactly this bidirectional simulation: TM can simulate QSA and QSA can simulate TM. Both directions together mean both models compute the same class of functions. The quantum-inspired operations do not make QSA stronger (option A) — no matter how exotic the operations, if TMs can simulate them, they add no new computational power. The Church-Turing thesis concerns the informal notion of 'effective procedure,' not formal model comparisons (option C). The halting problem is undecidable for all models equivalent to TMs, including QSA (option D)."
+ 
+ - question: "A function runs in O(n log n) time on a RAM (random-access memory) machine. Which statement best describes its status on a Turing machine?"
+   type: multiple-choice
+@@ -55,7 +55,7 @@ Compare the definitions of computation across at least two models (e.g., Turing
+     - "The function runs in O(n log n) on a Turing machine too, because computationally equivalent models have identical efficiency"
+     - "The Church-Turing thesis guarantees that equivalent models compute all functions in the same number of steps"
+   answer: 1
+-  explanation: "Computability equivalence guarantees the existence of a Turing machine that computes the function — not that it runs in the same time. Simulating random access on a sequential tape incurs overhead: finding the right cell may require scanning the tape, turning O(1) RAM operations into O(n) tape operations. Computability and complexity are separate questions. Options 2 and 3 conflate them — the equivalence theorem says 'it can be computed,' not 'it can be computed efficiently.' Complexity theory (P, NP, etc.) studies the efficiency question separately."
++  explanation: "Computability equivalence guarantees the existence of a Turing machine that computes the function — not that it runs in the same time. Simulating random access on a sequential tape incurs overhead: finding the right cell may require scanning the tape, turning O(1) RAM operations into O(n) tape operations. Computability and complexity are separate questions. Options C and D conflate them — the equivalence theorem says 'it can be computed,' not 'it can be computed efficiently.' Complexity theory (P, NP, etc.) studies the efficiency question separately."
+ 
+ - question: "The Church-Turing thesis has been proven as a mathematical theorem from the formal definitions of Turing machines, lambda calculus, and mu-recursive functions."
+   type: true-false
+diff --git a/domains/formal-sciences-and-logic/computability-and-complexity/reducibility-many-one-formal.md b/domains/formal-sciences-and-logic/computability-and-complexity/reducibility-many-one-formal.md
+index 8bedb07b5..9f8d44e8f 100644
+--- a/domains/formal-sciences-and-logic/computability-and-complexity/reducibility-many-one-formal.md
++++ b/domains/formal-sciences-and-logic/computability-and-complexity/reducibility-many-one-formal.md
+@@ -37,7 +37,7 @@ A language A is many-one reducible to B (A ≤_m B) if there is a computable fun
+     - "Nothing can be concluded about L; the reduction only tells us about A_TM's relationship to L"
+     - "L is undecidable only if L also reduces many-one back to A_TM"
+   answer: 1
+-  explanation: "The key transfer property: if A ≤_m B and A is undecidable, then B must be undecidable. Proof by contrapositive — if L were decidable, compose the reduction function f with L's decider to decide A_TM. Since A_TM is not decidable, neither can L be. Option 2 is the most tempting wrong answer: it suggests the reduction is uninformative, but the *direction* A_TM ≤_m L (A_TM maps into L) is precisely what propagates undecidability upward to L. Only if the reduction went the other way (L ≤_m A_TM) would we learn nothing new about L."
++  explanation: "The key transfer property: if A ≤_m B and A is undecidable, then B must be undecidable. Proof by contrapositive — if L were decidable, compose the reduction function f with L's decider to decide A_TM. Since A_TM is not decidable, neither can L be. Option C is the most tempting wrong answer: it suggests the reduction is uninformative, but the *direction* A_TM ≤_m L (A_TM maps into L) is precisely what propagates undecidability upward to L. Only if the reduction went the other way (L ≤_m A_TM) would we learn nothing new about L."
+ 
+ - question: "In the many-one reduction A ≤_m B via function f, what does f do?"
+   type: multiple-choice
+@@ -47,7 +47,7 @@ A language A is many-one reducible to B (A ≤_m B) if there is a computable fun
+     - "f transforms instances of B into instances of A, allowing A to be solved using B's structure"
+     - "f accepts strings in A and rejects strings not in A, using the same steps a B-decider would use"
+   answer: 1
+-  explanation: "The reduction function f maps from A to B: it takes any string w (an instance of A) and produces f(w) (an instance of B) satisfying w ∈ A iff f(w) ∈ B. This is a one-way translation that preserves the yes/no membership answer. Option 2 reverses the direction — it describes B ≤_m A, which is a different and unrelated reduction. Option 0 confuses many-one reducibility with Turing reducibility (oracle computation). The function f is purely a translator; it does not decide A on its own."
++  explanation: "The reduction function f maps from A to B: it takes any string w (an instance of A) and produces f(w) (an instance of B) satisfying w ∈ A iff f(w) ∈ B. This is a one-way translation that preserves the yes/no membership answer. Option C reverses the direction — it describes B ≤_m A, which is a different and unrelated reduction. Option A confuses many-one reducibility with Turing reducibility (oracle computation). The function f is purely a translator; it does not decide A on its own."
+ 
+ - question: "The reduction function f in A ≤_m B must be total — it must halt and produce output for every input string w, including strings not in A."
+   type: true-false
+diff --git a/domains/health-and-human-development/child-development/visual-development-acuity-and-perception.md b/domains/health-and-human-development/child-development/visual-development-acuity-and-perception.md
+index 3223fc332..78698cbd5 100644
+--- a/domains/health-and-human-development/child-development/visual-development-acuity-and-perception.md
++++ b/domains/health-and-human-development/child-development/visual-development-acuity-and-perception.md
+@@ -34,7 +34,7 @@ Visual acuity improves dramatically from newborn blur (approximately 20/200 visi
+     - "Normal acuity, since the optical problem has now been corrected."
+     - "Only peripheral vision will be affected; foveal acuity is protected by the other eye."
+   answer: 1
+-  explanation: "During the critical period (roughly the first months to years), the visual cortex requires patterned input to complete its wiring. Without it, the cortical representation for the deprived eye fails to develop normally — a condition called amblyopia. Correcting the optics after the critical period closes does not restore the cortical development that was missed. Options 0 and 2 make the common error of treating vision as purely optical: fix the lens and the picture is fine. The critical insight is that the eye's optics and the brain's cortical wiring are separate processes with different timelines and different windows of plasticity."
++  explanation: "During the critical period (roughly the first months to years), the visual cortex requires patterned input to complete its wiring. Without it, the cortical representation for the deprived eye fails to develop normally — a condition called amblyopia. Correcting the optics after the critical period closes does not restore the cortical development that was missed. Options A and C make the common error of treating vision as purely optical: fix the lens and the picture is fine. The critical insight is that the eye's optics and the brain's cortical wiring are separate processes with different timelines and different windows of plasticity."
+ 
+ - question: "A 2-week-old infant is shown a high-contrast black-and-white checkerboard pattern and a plain gray field of equal brightness. What does developmental research predict?"
+   type: multiple-choice
+@@ -44,7 +44,7 @@ Visual acuity improves dramatically from newborn blur (approximately 20/200 visi
+     - "A preference for the checkerboard, because the visual system is most sensitive to luminance contrast, not fine detail."
+     - "Equal looking time to both; pattern preferences only emerge after 3 months."
+   answer: 2
+-  explanation: "Even though newborn acuity is poor (~20/200), the visual system is sensitive to luminance contrast from birth — this is precisely what is most available when fine detail is blurred. Infants reliably prefer high-contrast patterns over uniform fields. This preference is not a coincidence: it guides the infant toward the kind of visual input (edges, boundaries, faces) that the cortex needs to refine itself during the critical period. The misconception in options 0 and 3 is treating visual immaturity as global incompetence; the system is immature in acuity but functionally tuned to seek out the right input."
++  explanation: "Even though newborn acuity is poor (~20/200), the visual system is sensitive to luminance contrast from birth — this is precisely what is most available when fine detail is blurred. Infants reliably prefer high-contrast patterns over uniform fields. This preference is not a coincidence: it guides the infant toward the kind of visual input (edges, boundaries, faces) that the cortex needs to refine itself during the critical period. The misconception in options A and D is treating visual immaturity as global incompetence; the system is immature in acuity but functionally tuned to seek out the right input."
+ 
+ - question: "Infants show a preference for face-like configurations over scrambled face components within hours of birth, before sufficient learning could explain it."
+   type: true-false
+diff --git a/domains/health-and-human-development/nutrition-science/dietary-guidelines-and-recommendations.md b/domains/health-and-human-development/nutrition-science/dietary-guidelines-and-recommendations.md
+index 5e114b76e..5be852619 100644
+--- a/domains/health-and-human-development/nutrition-science/dietary-guidelines-and-recommendations.md
++++ b/domains/health-and-human-development/nutrition-science/dietary-guidelines-and-recommendations.md
+@@ -61,7 +61,7 @@ Look up the RDA and UL for three nutrients (calcium, vitamin D, sodium) for your
+     - "She has about a 50% chance of being adequate; the RDA represents the average requirement in her population"
+     - "She may be over-supplementing; the RDA is close to the Tolerable Upper Intake Level"
+   answer: 0
+-  explanation: "The RDA is set at two standard deviations above the EAR, which statistically ensures it meets the needs of 97–98% of healthy individuals. Meeting the RDA means your intake almost certainly exceeds your actual requirement. Option 1 is wrong — that would describe the EAR, not the RDA. Option 2 is wrong for the same reason. The common misconception that the RDA is a minimum threshold leads people to think that any intake above it is mere surplus; in reality, many people's true requirements are significantly below the RDA."
++  explanation: "The RDA is set at two standard deviations above the EAR, which statistically ensures it meets the needs of 97–98% of healthy individuals. Meeting the RDA means your intake almost certainly exceeds your actual requirement. Option B is wrong — that would describe the EAR, not the RDA. Option C is wrong for the same reason. The common misconception that the RDA is a minimum threshold leads people to think that any intake above it is mere surplus; in reality, many people's true requirements are significantly below the RDA."
+ 
+ - question: "Dietary guidelines for chronic disease prevention emphasize overall food pattern quality rather than targeting individual nutrients because synergistic effects of food components cannot be fully captured by single-nutrient analysis."
+   type: true-false
+diff --git a/domains/health-and-human-development/nutrition-science/macronutrient-energy-balance-and-utilization.md b/domains/health-and-human-development/nutrition-science/macronutrient-energy-balance-and-utilization.md
+index 7d4e1fe42..3cf8214fe 100644
+--- a/domains/health-and-human-development/nutrition-science/macronutrient-energy-balance-and-utilization.md
++++ b/domains/health-and-human-development/nutrition-science/macronutrient-energy-balance-and-utilization.md
+@@ -36,7 +36,7 @@ Carbohydrates, proteins, and fats provide 4, 4, and 9 kcal/gram respectively, bu
+     - "Person B gains more body fat, because the body prioritizes building protein stores, which then convert to fat."
+     - "Neither gains body fat, since excess fat and protein are excreted rather than stored."
+   answer: 1
+-  explanation: "Protein's thermic effect of food (TEF) is ~20–30%, meaning 100–150 kcal of a 500 kcal protein intake is spent just processing it. De novo lipogenesis (converting carbohydrate or protein to fat) also carries a ~25% energy cost for carbs. Dietary fat, by contrast, converts to body fat with ~96% efficiency — almost no TEF. So equal caloric intakes from fat vs. protein produce meaningfully different net energy storage. Option 0 is the classic 'calories in, calories out' misconception that ignores metabolic fate differences."
++  explanation: "Protein's thermic effect of food (TEF) is ~20–30%, meaning 100–150 kcal of a 500 kcal protein intake is spent just processing it. De novo lipogenesis (converting carbohydrate or protein to fat) also carries a ~25% energy cost for carbs. Dietary fat, by contrast, converts to body fat with ~96% efficiency — almost no TEF. So equal caloric intakes from fat vs. protein produce meaningfully different net energy storage. Option A is the classic 'calories in, calories out' misconception that ignores metabolic fate differences."
+ 
+ - question: "After a meal high in both carbohydrates and fat, why is dietary fat disproportionately deposited into adipose tissue?"
+   type: multiple-choice
+diff --git a/domains/health-and-human-development/pathophysiology/idiopathic-pulmonary-fibrosis-pathophysiology.md b/domains/health-and-human-development/pathophysiology/idiopathic-pulmonary-fibrosis-pathophysiology.md
+index 1e3866ce9..e1880fb30 100644
+--- a/domains/health-and-human-development/pathophysiology/idiopathic-pulmonary-fibrosis-pathophysiology.md
++++ b/domains/health-and-human-development/pathophysiology/idiopathic-pulmonary-fibrosis-pathophysiology.md
+@@ -33,7 +33,7 @@ IPF involves recurrent alveolar epithelial injury with aberrant wound healing, m
+     - "Sound, because corticosteroids promote alveolar epithelial cell regeneration and reepithelization."
+     - "Flawed, but only because corticosteroids are insufficiently potent — stronger immunosuppressants would work."
+   answer: 1
+-  explanation: "The defining insight of IPF pathophysiology is that inflammation is a secondary feature, not the driver. The primary event is recurrent injury to type II alveolar epithelial cells (AT2 cells) with failure of normal wound resolution — driven by chronically elevated TGF-β and myofibroblast persistence, not by ongoing immune cell activity. This is why corticosteroids, which work in many inflammatory lung diseases, are ineffective in IPF. Options 0 and 3 both assume inflammation is the primary mechanism; option 2 misunderstands what corticosteroids do."
++  explanation: "The defining insight of IPF pathophysiology is that inflammation is a secondary feature, not the driver. The primary event is recurrent injury to type II alveolar epithelial cells (AT2 cells) with failure of normal wound resolution — driven by chronically elevated TGF-β and myofibroblast persistence, not by ongoing immune cell activity. This is why corticosteroids, which work in many inflammatory lung diseases, are ineffective in IPF. Options A and D both assume inflammation is the primary mechanism; option C misunderstands what corticosteroids do."
+ 
+ - question: "What makes myofibroblasts in IPF particularly destructive compared to fibroblasts in normal wound healing?"
+   type: multiple-choice
+diff --git a/domains/health-and-human-development/pathophysiology/pathological-fibrosis-and-excessive-scarring.md b/domains/health-and-human-development/pathophysiology/pathological-fibrosis-and-excessive-scarring.md
+index 3546ea597..1c108ca6c 100644
+--- a/domains/health-and-human-development/pathophysiology/pathological-fibrosis-and-excessive-scarring.md
++++ b/domains/health-and-human-development/pathophysiology/pathological-fibrosis-and-excessive-scarring.md
+@@ -53,7 +53,7 @@ Fibrosis is not scar tissue—it is active, ongoing collagen deposition. Not all
+     - "Fibrosis is caused by excessive neutrophil infiltration during the inflammatory phase, while normal repair uses predominantly macrophages"
+     - "Normal repair is driven by growth factors; fibrosis is driven by cytokines — the pathology is a change in the signaling molecule class"
+   answer: 1
+-  explanation: "The distinction is about resolution, not initiation. Both normal healing and fibrosis begin with myofibroblast activation and collagen deposition. The difference is that normal healing resolves: myofibroblasts apoptose, MMPs degrade excess matrix, and the scar matures. Fibrosis is wound healing that cannot stop — TGF-β continues to signal, myofibroblasts persist, and MMP production is suppressed. The collagen type distinction (option 0) is a secondary detail, not the core distinction."
++  explanation: "The distinction is about resolution, not initiation. Both normal healing and fibrosis begin with myofibroblast activation and collagen deposition. The difference is that normal healing resolves: myofibroblasts apoptose, MMPs degrade excess matrix, and the scar matures. Fibrosis is wound healing that cannot stop — TGF-β continues to signal, myofibroblasts persist, and MMP production is suppressed. The collagen type distinction (option A) is a secondary detail, not the core distinction."
+ 
+ - question: "TGF-β1 is self-amplifying in fibrosis: it promotes myofibroblast differentiation, suppresses matrix metalloproteinases (blocking collagen degradation), and stimulates its own further secretion, creating a positive feedback loop."
+   type: true-false
+diff --git a/domains/health-and-human-development/public-health/host-agent-environment-disease-model.md b/domains/health-and-human-development/public-health/host-agent-environment-disease-model.md
+index 15cfff2c5..e71ada060 100644
+--- a/domains/health-and-human-development/public-health/host-agent-environment-disease-model.md
++++ b/domains/health-and-human-development/public-health/host-agent-environment-disease-model.md
+@@ -43,7 +43,7 @@ Assuming the model applies equally to all diseases—some are primarily agent-dr
+     - "Bed nets = environment; vaccine = host; draining water = agent"
+     - "Bed nets = environment; vaccine = host; draining water = environment"
+   answer: 3
+-  explanation: "Bed nets reduce contact between host and vector — they modify the physical environment that enables transmission. The vaccine builds host immunity, directly targeting host susceptibility. Draining standing water eliminates mosquito breeding habitat, also an environmental intervention. Both bed nets and drainage target the environment (transmission conditions); the vaccine targets the host. Option 0 misidentifies bed nets as targeting the agent (the parasite itself), which they do not — they intercept the vector in the environment."
++  explanation: "Bed nets reduce contact between host and vector — they modify the physical environment that enables transmission. The vaccine builds host immunity, directly targeting host susceptibility. Draining standing water eliminates mosquito breeding habitat, also an environmental intervention. Both bed nets and drainage target the environment (transmission conditions); the vaccine targets the host. Option A misidentifies bed nets as targeting the agent (the parasite itself), which they do not — they intercept the vector in the environment."
+ 
+ - question: "During the 1918 influenza pandemic, young adults died at higher rates than the elderly, despite the elderly being generally more vulnerable to respiratory illness. The host-agent-environment triad best explains this because:"
+   type: multiple-choice
+diff --git a/domains/history/historiography/historical-methodology-systems.md b/domains/history/historiography/historical-methodology-systems.md
+index 1b74ed724..ce7420645 100644
+--- a/domains/history/historiography/historical-methodology-systems.md
++++ b/domains/history/historiography/historical-methodology-systems.md
+@@ -50,7 +50,7 @@ Start with a broad question, such as "What caused the French Revolution?", and n
+     - "What did Marie Antoinette eat for breakfast on July 14, 1789?"
+     - "Was the French Revolution a good thing for France?"
+   answer: 1
+-  explanation: "Option 0 is too broad for original research — it is appropriate for textbook synthesis but cannot be answered by a single archive. Option 2 is unanswerable and trivial. Option 3 is normative, not historical. Option 1 is correctly scoped: it names a specific time range, connects available archival sources (rationing records, government correspondence, market registers) to a historically significant question, and is neither so narrow it tells us nothing nor so broad it cannot be answered."
++  explanation: "Option A is too broad for original research — it is appropriate for textbook synthesis but cannot be answered by a single archive. Option C is unanswerable and trivial. Option D is normative, not historical. Option B is correctly scoped: it names a specific time range, connects available archival sources (rationing records, government correspondence, market registers) to a historically significant question, and is neither so narrow it tells us nothing nor so broad it cannot be answered."
+ 
+ - question: "A historian studying colonial subjects' responses to taxation uses only colonial administrative records as sources. What is the main methodological problem?"
+   type: multiple-choice
+diff --git a/domains/history/historiography/historical-positivism.md b/domains/history/historiography/historical-positivism.md
+index 244db2a80..e618c4261 100644
+--- a/domains/history/historiography/historical-positivism.md
++++ b/domains/history/historiography/historical-positivism.md
+@@ -43,7 +43,7 @@ Take one primary document and write a short "just the facts" report of what it s
+     - "Objective historical truth is achievable if historians receive sufficiently rigorous training to suppress their biases."
+     - "All historical claims are equally valid regardless of their evidentiary basis, since objectivity is impossible."
+   answer: 1
+-  explanation: "The hermeneutic critique does not deny the value of primary sources — it denies that examining them is ever a neutral act. To decide which archives to visit, which documents are significant, and how to arrange findings into a narrative are all interpretive decisions shaped by the historian's historical position, questions, and frameworks. Option 0 goes too far in the opposite direction (sources are not useless). Option 2 maintains positivism's claim by treating bias as a personal defect that can be trained away. Option 3 slides into relativism, which the hermeneutic tradition also rejects."
++  explanation: "The hermeneutic critique does not deny the value of primary sources — it denies that examining them is ever a neutral act. To decide which archives to visit, which documents are significant, and how to arrange findings into a narrative are all interpretive decisions shaped by the historian's historical position, questions, and frameworks. Option A goes too far in the opposite direction (sources are not useless). Option C maintains positivism's claim by treating bias as a personal defect that can be trained away. Option D slides into relativism, which the hermeneutic tradition also rejects."
+ 
+ - question: "Leopold von Ranke claimed to write history with no political commitments, yet his histories proved saturated with Protestant German nationalism and theological assumptions. This is used to illustrate that:"
+   type: multiple-choice
+diff --git a/domains/language-and-communication/advanced-linguistics/sound-change-mechanisms-diachronic.md b/domains/language-and-communication/advanced-linguistics/sound-change-mechanisms-diachronic.md
+index df3a56583..447276399 100644
+--- a/domains/language-and-communication/advanced-linguistics/sound-change-mechanisms-diachronic.md
++++ b/domains/language-and-communication/advanced-linguistics/sound-change-mechanisms-diachronic.md
+@@ -51,7 +51,7 @@ Sound changes are systematic, not random; even when phonetically abrupt, changes
+     - "Lenition — one /l/ weakened to /r/ in intervocalic position."
+     - "A chain shift — the /l/ moved as part of a broader consonant rotation in Middle English."
+   answer: 1
+-  explanation: "Dissimilation is the process where two similar sounds in a word diverge to reduce articulatory conflict. When a word contains two occurrences of the same sound, one of them often changes to be less like the other. 'Colonel' entered English from French with two /l/ sounds; one dissimilated to /r/. This is the same mechanism behind the l/r alternation in other English borrowings of Latin words with two /l/ phonemes. Assimilation (option 0) is the opposite process — sounds becoming more similar. Lenition (option 2) is specifically consonant weakening in intervocalic position, which is a different environment and mechanism."
++  explanation: "Dissimilation is the process where two similar sounds in a word diverge to reduce articulatory conflict. When a word contains two occurrences of the same sound, one of them often changes to be less like the other. 'Colonel' entered English from French with two /l/ sounds; one dissimilated to /r/. This is the same mechanism behind the l/r alternation in other English borrowings of Latin words with two /l/ phonemes. Assimilation (option A) is the opposite process — sounds becoming more similar. Lenition (option C) is specifically consonant weakening in intervocalic position, which is a different environment and mechanism."
+ 
+ - question: "The fact that sound changes are exceptionless within their conditioning environment is precisely what allows linguists to reconstruct proto-languages from systematic correspondences across daughter languages."
+   type: true-false
+diff --git a/domains/language-and-communication/advanced-linguistics/universal-grammar-hypothesis.md b/domains/language-and-communication/advanced-linguistics/universal-grammar-hypothesis.md
+index ae529204f..0cc8d9da1 100644
+--- a/domains/language-and-communication/advanced-linguistics/universal-grammar-hypothesis.md
++++ b/domains/language-and-communication/advanced-linguistics/universal-grammar-hypothesis.md
+@@ -42,7 +42,7 @@ Test two candidate rules for English yes/no questions: "move the first auxiliary
+     - "The grammatical constraint on structure-dependent movement is innate, not learned from the available input data"
+     - "English is simpler than other languages, so children in English acquire question formation faster"
+   answer: 2
+-  explanation: "This is the classic Poverty of Stimulus argument. Children apply the correct structure-dependent rule without: (a) hearing such complex sentences in the input, (b) being explicitly taught the rule, and (c) making errors that would trigger parental correction. Option 0 is the usage-based counter-argument, but inferring abstract structure-dependence from surface patterns requires such strong statistical learning biases that they themselves look innate. Option 1 is empirically false — parents rarely correct syntactic errors. The POS conclusion: the grammatical principle must be part of the child's innate initial endowment."
++  explanation: "This is the classic Poverty of Stimulus argument. Children apply the correct structure-dependent rule without: (a) hearing such complex sentences in the input, (b) being explicitly taught the rule, and (c) making errors that would trigger parental correction. Option A is the usage-based counter-argument, but inferring abstract structure-dependence from surface patterns requires such strong statistical learning biases that they themselves look innate. Option B is empirically false — parents rarely correct syntactic errors. The POS conclusion: the grammatical principle must be part of the child's innate initial endowment."
+ 
+ - question: "The head-directionality parameter in UG determines whether a language is head-initial (verb before object) or head-final (verb after object). When a child identifies this parameter setting from the input, the 'parameter cascade' predicts which outcome?"
+   type: multiple-choice
+diff --git a/domains/language-and-communication/early-language-foundations/capitalization-and-punctuation-basics.md b/domains/language-and-communication/early-language-foundations/capitalization-and-punctuation-basics.md
+index 300aba142..4a2041c94 100644
+--- a/domains/language-and-communication/early-language-foundations/capitalization-and-punctuation-basics.md
++++ b/domains/language-and-communication/early-language-foundations/capitalization-and-punctuation-basics.md
+@@ -43,7 +43,7 @@ Teach one or two rules at a time. Model writing with the rule applied, then with
+     - "'I Went To The Store And Bought Apples.'"
+     - "'i went to the store and bought apples.'"
+   answer: 1
+-  explanation: "This sentence has proper capitalization (beginning of sentence and proper nouns) and ends with a period. Option 1 has no capital at the start. Option 3 over-capitalizes. Option 4 has neither proper capitalization nor ending punctuation. Capitalization and punctuation follow specific rules, not random use."
++  explanation: "This sentence has proper capitalization (beginning of sentence and proper nouns) and ends with a period. Option D has no capital at the start. Option C over-capitalizes. Option A has neither proper capitalization nor ending punctuation. Capitalization and punctuation follow specific rules, not random use."
+ 
+ - question: "Why does punctuation affect the meaning of a sentence? Give an example."
+   type: multiple-choice
+diff --git a/domains/literature/fiction/moral-ambiguity-and-complex-antagonists.md b/domains/literature/fiction/moral-ambiguity-and-complex-antagonists.md
+index 88875460b..71541cc55 100644
+--- a/domains/literature/fiction/moral-ambiguity-and-complex-antagonists.md
++++ b/domains/literature/fiction/moral-ambiguity-and-complex-antagonists.md
+@@ -39,7 +39,7 @@ That moral ambiguity is pessimism; that readers require a clear villain; that co
+     - "Walter White is actually not morally ambiguous because his later actions are clearly evil, which eliminates ambiguity."
+     - "Complex antagonists must never be condemned — moral ambiguity means all judgments are suspended."
+   answer: 1
+-  explanation: "The central effect of moral ambiguity is not sympathy for wrong actions but the prevention of comfortable distance. When an antagonist's logic is comprehensible — built from recognizably human desires — the reader cannot simply dismiss them as a monster and feel resolved. The discomfort of understanding someone doing terrible things is more morally demanding than the relief of condemnation. Option 0 misidentifies sympathy with endorsement. Options 2 and 3 represent opposite misreadings: that unambiguous evil precludes complexity, and that complexity requires suspending all judgment."
++  explanation: "The central effect of moral ambiguity is not sympathy for wrong actions but the prevention of comfortable distance. When an antagonist's logic is comprehensible — built from recognizably human desires — the reader cannot simply dismiss them as a monster and feel resolved. The discomfort of understanding someone doing terrible things is more morally demanding than the relief of condemnation. Option A misidentifies sympathy with endorsement. Options C and D represent opposite misreadings: that unambiguous evil precludes complexity, and that complexity requires suspending all judgment."
+ 
+ - question: "Javert in Les Misérables is considered morally complex (rather than simply villainous) because:"
+   type: multiple-choice
+diff --git a/domains/literature/poetry/found-poetry.md b/domains/literature/poetry/found-poetry.md
+index ade0e1ed2..58acfdb8c 100644
+--- a/domains/literature/poetry/found-poetry.md
++++ b/domains/literature/poetry/found-poetry.md
+@@ -41,7 +41,7 @@ Choose a short non-literary text, such as a product label or a news paragraph, a
+     - "Found poets do in fact write new words; they substantially modify the source text's language."
+     - "Found poetry's value is primarily pedagogical — it helps poets develop technique but isn't a legitimate final art form."
+   answer: 1
+-  explanation: "Found poetry makes explicit a principle that underlies all poetry: meaning is produced through selection, isolation, and arrangement, not just through composing new words. The found poet's skill is the same skill all poets use — recognizing when language earns the pressure of poetic framing. 'He was found at 6 a.m. in a field / his shoes still tied' reads differently as two lines with white space than as a clause in a report. That difference is produced by the poet's craft choices — lineation, pause, isolation — not by the words themselves. Options 0 and 3 assume invention is the only valid form of poetic labor."
++  explanation: "Found poetry makes explicit a principle that underlies all poetry: meaning is produced through selection, isolation, and arrangement, not just through composing new words. The found poet's skill is the same skill all poets use — recognizing when language earns the pressure of poetic framing. 'He was found at 6 a.m. in a field / his shoes still tied' reads differently as two lines with white space than as a clause in a report. That difference is produced by the poet's craft choices — lineation, pause, isolation — not by the words themselves. Options A and D assume invention is the only valid form of poetic labor."
+ 
+ - question: "Erasure poetry is conceptually interesting as an act of intertextuality because:"
+   type: multiple-choice
+@@ -51,7 +51,7 @@ Choose a short non-literary text, such as a product label or a news paragraph, a
+     - "It proves that all texts contain hidden poems that can be extracted without interpretation."
+     - "The source text provides rhythm and meter that the found poem inherits directly."
+   answer: 1
+-  explanation: "Erasure poetry doesn't simply extract a poem and discard the source — the source remains present as a partially legible ghost, and that presence is meaningful. An erasure of a government war report that surfaces words like 'dust,' 'daughters,' and 'silence' is commenting on the original through what it finds within it. The tension between the original text's stated purpose and the poem's excavated meaning is part of the work. Option 2 misunderstands erasure as a neutral excavation — what the poet 'finds' is shaped by interpretive choices about what to reveal."
++  explanation: "Erasure poetry doesn't simply extract a poem and discard the source — the source remains present as a partially legible ghost, and that presence is meaningful. An erasure of a government war report that surfaces words like 'dust,' 'daughters,' and 'silence' is commenting on the original through what it finds within it. The tension between the original text's stated purpose and the poem's excavated meaning is part of the work. Option C misunderstands erasure as a neutral excavation — what the poet 'finds' is shaped by interpretive choices about what to reveal."
+ 
+ - question: "In erasure poetry, the choice of what to obscure is as much a poetic decision as the choice of what to reveal — absence creates meaning in the same way omission does in compressed poetry."
+   type: true-false
+diff --git a/domains/mathematics/1st-grade/ordering-numbers-to-20.md b/domains/mathematics/1st-grade/ordering-numbers-to-20.md
+index 1a70d238a..ae530dfdf 100644
+--- a/domains/mathematics/1st-grade/ordering-numbers-to-20.md
++++ b/domains/mathematics/1st-grade/ordering-numbers-to-20.md
+@@ -50,7 +50,7 @@ Spread out cards for 17, 3, 11 and 8, and build each number as a cube tower besi
+     - "3, 11, 8, 17"
+     - "8, 3, 17, 11"
+   answer: 1
+-  explanation: "Least to greatest means starting with the smallest value and stepping up to the largest — like climbing stairs. The smallest of the four numbers is 3, then 8, then 11, then 17. Option 0 is greatest to least (the reverse). Options 2 and 3 are not in any consistent order."
++  explanation: "Least to greatest means starting with the smallest value and stepping up to the largest — like climbing stairs. The smallest of the four numbers is 3, then 8, then 11, then 17. Option A is greatest to least (the reverse). Options C and D are not in any consistent order."
+ 
+ - question: "A student says that 20 always comes last in any ordered list because it has two digits. Is the student's reasoning correct?"
+   type: multiple-choice
+diff --git a/domains/mathematics/1st-grade/telling-time-to-hour.md b/domains/mathematics/1st-grade/telling-time-to-hour.md
+index b02505526..5c2139426 100644
+--- a/domains/mathematics/1st-grade/telling-time-to-hour.md
++++ b/domains/mathematics/1st-grade/telling-time-to-hour.md
+@@ -41,7 +41,7 @@ Color the short hand of a paper-plate clock red and the long hand blue, and teac
+     - "4:12 — you read both hands and put them together"
+     - "16 o'clock — you add the two numbers the hands point to"
+   answer: 1
+-  explanation: "The minute hand pointing to 12 is a signal that the clock is showing an exact hour — it does not mean the time is 12 o'clock. Once you confirm the minute hand is at 12, you ignore it and look at the short (hour) hand to find the hour. The hour hand at 4 means the time is 4 o'clock. Option 0 is the classic confusion: students sometimes read the minute hand's number as the hour."
++  explanation: "The minute hand pointing to 12 is a signal that the clock is showing an exact hour — it does not mean the time is 12 o'clock. Once you confirm the minute hand is at 12, you ignore it and look at the short (hour) hand to find the hour. The hour hand at 4 means the time is 4 o'clock. Option A is the classic confusion: students sometimes read the minute hand's number as the hour."
+ 
+ - question: "Which hand on a clock is called the hour hand, and what should you look for before reading it?"
+   type: multiple-choice
+diff --git a/domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md b/domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md
+index f5918edaf..b6b5cda36 100644
+--- a/domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md
++++ b/domains/mathematics/2nd-grade/comparing-two-digit-numbers-2nd-grade.md
+@@ -53,7 +53,7 @@ Show each number with tens rods and ones cubes side by side, so 48 and 51 appear
+     - "73 = 76, because both numbers have the same tens digit (7)"
+     - "73 > 76, because 7 + 3 = 10, which is larger than 7 + 6 = 13"
+   answer: 1
+-  explanation: "When the tens digits are equal — both numbers have 7 tens — the tens cannot break the tie. You then move to the ones: 3 < 6, so 73 < 76. This is the second step of the comparison rule: start at the tens, move to ones only if needed. Option 2 is wrong because equal tens do not mean equal numbers — you still need to check ones."
++  explanation: "When the tens digits are equal — both numbers have 7 tens — the tens cannot break the tie. You then move to the ones: 3 < 6, so 73 < 76. This is the second step of the comparison rule: start at the tens, move to ones only if needed. Option C is wrong because equal tens do not mean equal numbers — you still need to check ones."
+ 
+ - question: "When comparing 62 and 57, you must look at the ones digits to determine which number is greater."
+   type: true-false
+diff --git a/domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md b/domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md
+index 353686eae..8aef8e1c2 100644
+--- a/domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md
++++ b/domains/mathematics/3rd-grade/temperature-and-thermometers-3rd.md
+@@ -37,7 +37,7 @@ Treat the thermometer as an up-and-down number line. Before each reading, learne
+     - "The same as boiling — 180 is close enough to 212 to be treated as equal"
+     - "You cannot compare these temperatures because one is Celsius and one is Fahrenheit"
+   answer: 1
+-  explanation: "The key is to compare within the same scale. On the Celsius scale, water boils at 100°C. Since 180°C is 80 degrees above that, it is significantly hotter than boiling water. Option 0 is the classic mistake: comparing 180°C to 212°F directly, as if they were on the same scale. You must always compare Fahrenheit to Fahrenheit and Celsius to Celsius — the anchor points (0°C = freezing, 100°C = boiling) are what let you interpret Celsius temperatures without converting."
++  explanation: "The key is to compare within the same scale. On the Celsius scale, water boils at 100°C. Since 180°C is 80 degrees above that, it is significantly hotter than boiling water. Option A is the classic mistake: comparing 180°C to 212°F directly, as if they were on the same scale. You must always compare Fahrenheit to Fahrenheit and Celsius to Celsius — the anchor points (0°C = freezing, 100°C = boiling) are what let you interpret Celsius temperatures without converting."
+ 
+ - question: "A thermometer shows tick marks between 60°F and 70°F with 10 equal spaces dividing that interval. At which temperature does the 7th tick mark from 60°F fall?"
+   type: multiple-choice
+diff --git a/domains/mathematics/algebra-2/arithmetic-sequences-and-series.md b/domains/mathematics/algebra-2/arithmetic-sequences-and-series.md
+index 804756e87..d49f8b248 100644
+--- a/domains/mathematics/algebra-2/arithmetic-sequences-and-series.md
++++ b/domains/mathematics/algebra-2/arithmetic-sequences-and-series.md
+@@ -41,7 +41,7 @@ Start with pattern recognition: identify common differences. Derive the nth term
+     - "29"
+     - "21"
+   answer: 1
+-  explanation: "a_8 = 5 + (8−1)(3) = 5 + 21 = 26. The formula uses (n−1) because you apply the common difference one fewer time than the term number — you start at a_1 before adding any d. The most tempting wrong answer is option 2 (29), which comes from computing 5 + 8(3) and adding d eight times instead of seven. A quick check: a_2 = 5+3 = 8, a_3 = 11, a_4 = 14… a_8 = 26."
++  explanation: "a_8 = 5 + (8−1)(3) = 5 + 21 = 26. The formula uses (n−1) because you apply the common difference one fewer time than the term number — you start at a_1 before adding any d. The most tempting wrong answer is option C (29), which comes from computing 5 + 8(3) and adding d eight times instead of seven. A quick check: a_2 = 5+3 = 8, a_3 = 11, a_4 = 14… a_8 = 26."
+ 
+ - question: "A sequence starts at 2 with a common difference of 4. Which expression correctly gives the sum of the first 10 terms?"
+   type: multiple-choice
+@@ -51,7 +51,7 @@ Start with pattern recognition: identify common differences. Derive the nth term
+     - "2 + (10−1) × 4"
+     - "10 × (2 + 10 × 4) / 2"
+   answer: 1
+-  explanation: "The sum formula is S_n = (n/2)(2a_1 + (n−1)d). With n=10, a_1=2, d=4: S_10 = (10/2)(4 + 36) = 5 × 40 = 200. Option 2 gives the 10th *term* a_10 = 2 + 9×4 = 38, not the sum — a classic confusion between the nth term formula and the sum formula. Options 0 and 3 are not valid formulas for either quantity."
++  explanation: "The sum formula is S_n = (n/2)(2a_1 + (n−1)d). With n=10, a_1=2, d=4: S_10 = (10/2)(4 + 36) = 5 × 40 = 200. Option C gives the 10th *term* a_10 = 2 + 9×4 = 38, not the sum — a classic confusion between the nth term formula and the sum formula. Options A and D are not valid formulas for either quantity."
+ 
+ - question: "An arithmetic sequence and a geometric sequence can both exhibit a regular, predictable pattern, so you must check whether the pattern is additive or multiplicative to distinguish them."
+   type: true-false
+diff --git a/domains/mathematics/calculus-1/derivatives-of-exponential-functions.md b/domains/mathematics/calculus-1/derivatives-of-exponential-functions.md
+index 7f75e54b0..1247ad32d 100644
+--- a/domains/mathematics/calculus-1/derivatives-of-exponential-functions.md
++++ b/domains/mathematics/calculus-1/derivatives-of-exponential-functions.md
+@@ -40,7 +40,7 @@ Motivate by showing that the limit definition yields e^x back. Compare with othe
+     - "6x·e^(3x²)"
+     - "3x²·e^(3x²)"
+   answer: 2
+-  explanation: "By the chain rule, d/dx[e^(g(x))] = e^(g(x))·g'(x). Here g(x) = 3x², so g'(x) = 6x. Therefore d/dx[e^(3x²)] = 6x·e^(3x²). Forgetting the chain rule factor gives just e^(3x²) (option 0). Using 3 instead of 6 (from differentiating x² as x) gives option 1."
++  explanation: "By the chain rule, d/dx[e^(g(x))] = e^(g(x))·g'(x). Here g(x) = 3x², so g'(x) = 6x. Therefore d/dx[e^(3x²)] = 6x·e^(3x²). Forgetting the chain rule factor gives just e^(3x²) (option A). Using 3 instead of 6 (from differentiating x² as x) gives option B."
+ 
+ - question: "The derivative of 2^x is the same as the derivative of e^x because both are exponential functions."
+   type: true-false
+diff --git a/domains/mathematics/calculus-1/product-rule.md b/domains/mathematics/calculus-1/product-rule.md
+index 606f7bd16..c54d88b50 100644
+--- a/domains/mathematics/calculus-1/product-rule.md
++++ b/domains/mathematics/calculus-1/product-rule.md
+@@ -48,7 +48,7 @@ Derive from the limit definition by adding and subtracting f(x+h)*g(x). Practice
+     - "x³·eˣ"
+     - "3x²·eˣ · x³·eˣ"
+   answer: 0
+-  explanation: "Applying the product rule with f = x³ and g = eˣ: f' = 3x² and g' = eˣ. The result is f'g + fg' = 3x²·eˣ + x³·eˣ. Option 1 is the 'just differentiate the first factor' error; option 2 is the 'just differentiate the second factor' error; option 3 multiplies the derivatives together — all three reflect the mistaken belief that (fg)' = f'g'."
++  explanation: "Applying the product rule with f = x³ and g = eˣ: f' = 3x² and g' = eˣ. The result is f'g + fg' = 3x²·eˣ + x³·eˣ. Option B is the 'just differentiate the first factor' error; option C is the 'just differentiate the second factor' error; option D multiplies the derivatives together — all three reflect the mistaken belief that (fg)' = f'g'."
+ 
+ - question: "The product rule is needed whenever you differentiate an expression involving multiplication."
+   type: true-false
+diff --git a/domains/mathematics/complex-analysis/residue-theorem.md b/domains/mathematics/complex-analysis/residue-theorem.md
+index 8ef0ce759..2a9007bb0 100644
+--- a/domains/mathematics/complex-analysis/residue-theorem.md
++++ b/domains/mathematics/complex-analysis/residue-theorem.md
+@@ -41,7 +41,7 @@ Forgetting the factor 2πi; it comes from the integral formula for a simple pole
+     - "1 — only z=1+i lies inside since it is closest to the center"
+     - "0 — none of the singularities lie exactly at the center z=1"
+   answer: 1
+-  explanation: "The residue theorem sums only over singularities enclosed by the contour. |0−1|=1 < 1.5, so z=0 is inside. |1+i−1|=|i|=1 < 1.5, so z=1+i is inside. |3−1|=2 > 1.5, so z=3 is outside. Option 0 is the classic error: position relative to the contour, not mere existence, determines which singularities contribute."
++  explanation: "The residue theorem sums only over singularities enclosed by the contour. |0−1|=1 < 1.5, so z=0 is inside. |1+i−1|=|i|=1 < 1.5, so z=1+i is inside. |3−1|=2 > 1.5, so z=3 is outside. Option A is the classic error: position relative to the contour, not mere existence, determines which singularities contribute."
+ 
+ - question: "A student correctly computes Res(f, 1) + Res(f, −2) for a function with poles at z=1 and z=−2, both enclosed by the contour γ. The student announces this sum as the value of ∮_γ f(z) dz. What is missing?"
+   type: multiple-choice
+diff --git a/domains/mathematics/differential-equations/ordinary-and-singular-points.md b/domains/mathematics/differential-equations/ordinary-and-singular-points.md
+index 88d51e932..34bb07b01 100644
+--- a/domains/mathematics/differential-equations/ordinary-and-singular-points.md
++++ b/domains/mathematics/differential-equations/ordinary-and-singular-points.md
+@@ -40,7 +40,7 @@ Classify points in a short set of equations, always dividing by the leading coef
+     - "x = 0 is an irregular singular point, so no series solution exists near the origin."
+     - "Power series must be centered at x = 1 to avoid the singularity at the origin."
+   answer: 1
+-  explanation: "For this equation, p(x) = 1/x and q(x) = 1/x². Check: (x − 0)·p(x) = x·(1/x) = 1 (analytic at 0); (x − 0)²·q(x) = x²·(1/x²) = 1 (analytic at 0). Both multiplied forms are analytic, so x = 0 is a regular singular point — not an ordinary point. The standard power series assumes analyticity of p and q at x₀, which fails here. The Frobenius method (assuming y = x^r·Σaₙxⁿ) is the right tool for regular singular points. Option 2 is wrong because the singularity is not irregular; option 3 misunderstands that shifting the center doesn't resolve a singularity."
++  explanation: "For this equation, p(x) = 1/x and q(x) = 1/x². Check: (x − 0)·p(x) = x·(1/x) = 1 (analytic at 0); (x − 0)²·q(x) = x²·(1/x²) = 1 (analytic at 0). Both multiplied forms are analytic, so x = 0 is a regular singular point — not an ordinary point. The standard power series assumes analyticity of p and q at x₀, which fails here. The Frobenius method (assuming y = x^r·Σaₙxⁿ) is the right tool for regular singular points. Option C is wrong because the singularity is not irregular; option D misunderstands that shifting the center doesn't resolve a singularity."
+ 
+ - question: "For the ODE y'' + (3/x)y' + (1/x²)y = 0, classify x₀ = 0."
+   type: multiple-choice
+@@ -50,7 +50,7 @@ Classify points in a short set of equations, always dividing by the leading coef
+     - "Irregular singular point — both p(x) and q(x) blow up at x = 0, making it worse than a regular singularity."
+     - "Cannot be classified without knowing boundary or initial conditions."
+   answer: 1
+-  explanation: "The test for a regular singular point: compute (x − x₀)p(x) and (x − x₀)²q(x) and check analyticity at x₀. Here, x·(3/x) = 3 (a constant, definitely analytic) and x²·(1/x²) = 1 (also analytic). So x = 0 is a regular singular point. Option 2 is the common error: seeing that p and q blow up at x = 0 and concluding the singularity is 'irregular.' The key is not whether p and q blow up but whether the blow-up is mild enough for the multiplied forms to remain analytic. p(x) has at most a simple pole and q(x) has at most a double pole — exactly the regular singular threshold."
++  explanation: "The test for a regular singular point: compute (x − x₀)p(x) and (x − x₀)²q(x) and check analyticity at x₀. Here, x·(3/x) = 3 (a constant, definitely analytic) and x²·(1/x²) = 1 (also analytic). So x = 0 is a regular singular point. Option C is the common error: seeing that p and q blow up at x = 0 and concluding the singularity is 'irregular.' The key is not whether p and q blow up but whether the blow-up is mild enough for the multiplied forms to remain analytic. p(x) has at most a simple pole and q(x) has at most a double pole — exactly the regular singular threshold."
+ 
+ - question: "Near an ordinary point x₀, a power series solution y = Σaₙ(x − x₀)ⁿ is guaranteed to converge in a neighborhood that extends at least as far as the nearest singular point."
+   type: true-false
+diff --git a/domains/mathematics/discrete-math/bijection-counting-principle.md b/domains/mathematics/discrete-math/bijection-counting-principle.md
+index 31be505ce..051d95bb0 100644
+--- a/domains/mathematics/discrete-math/bijection-counting-principle.md
++++ b/domains/mathematics/discrete-math/bijection-counting-principle.md
+@@ -40,7 +40,7 @@ Start with C(4,1) = C(4,3): list the four 1-element subsets of {1,2,3,4} beside
+     - "Use double-counting: count the number of ways to choose a k-subset by two different methods"
+     - "Argue by symmetry that choosing k items is equivalent to choosing n−k items by inspection"
+   answer: 1
+-  explanation: "The bijection proof — sending each k-subset to its complement — is a function that pairs every k-element subset with exactly one (n−k)-element subset, with no leftovers. This is a bijection, so the two collections must be the same size. The algebraic proof shows the identity holds; the bijection proof reveals WHY — the two sets are genuinely the same collection of objects, viewed from opposite sides. Option 2 (double-counting) would count one set in two ways; bijection establishes a correspondence between two different sets."
++  explanation: "The bijection proof — sending each k-subset to its complement — is a function that pairs every k-element subset with exactly one (n−k)-element subset, with no leftovers. This is a bijection, so the two collections must be the same size. The algebraic proof shows the identity holds; the bijection proof reveals WHY — the two sets are genuinely the same collection of objects, viewed from opposite sides. Option C (double-counting) would count one set in two ways; bijection establishes a correspondence between two different sets."
+ 
+ - question: "Two finite sets A and B are claimed to have the same cardinality. Which of the following is sufficient proof?"
+   type: multiple-choice
+diff --git a/domains/mathematics/discrete-math/graph-connectivity.md b/domains/mathematics/discrete-math/graph-connectivity.md
+index 628b1b0e7..7f9a2aedc 100644
+--- a/domains/mathematics/discrete-math/graph-connectivity.md
++++ b/domains/mathematics/discrete-math/graph-connectivity.md
+@@ -50,7 +50,7 @@ Practice finding paths and cycles in small graphs by hand, writing out vertex se
+     - "A → C → B → D"
+     - "A → B → B → D"
+   answer: 2
+-  explanation: "A path requires all vertices to be distinct. 'A → C → B → D' visits four distinct vertices in sequence — it is a valid path if those edges exist. Option 0 repeats A; option 1 repeats B; option 3 repeats B immediately (an edge from a vertex to itself would be a loop, not a simple edge). Sequences that repeat vertices are walks or trails, not paths."
++  explanation: "A path requires all vertices to be distinct. 'A → C → B → D' visits four distinct vertices in sequence — it is a valid path if those edges exist. Option A repeats A; option B repeats B; option D repeats B immediately (an edge from a vertex to itself would be a loop, not a simple edge). Sequences that repeat vertices are walks or trails, not paths."
+ 
+ - question: "If every vertex in a graph has at least one edge (no isolated vertices), then the graph must be connected."
+   type: true-false
+diff --git a/domains/mathematics/geometry/dilations.md b/domains/mathematics/geometry/dilations.md
+index 7301294d2..56959103d 100644
+--- a/domains/mathematics/geometry/dilations.md
++++ b/domains/mathematics/geometry/dilations.md
+@@ -45,7 +45,7 @@ Draw a figure and its dilation from a center point using rays and a scale factor
+     - "The image is half as large and reflected over the x-axis"
+     - "The image is congruent and reflected, since the negative sign creates a reflection without size change"
+   answer: 1
+-  explanation: "A negative scale factor combines scaling and reflection through the center. |k| = 2 doubles each point's distance from the origin, so the image is twice as large — similar to, not congruent with, the original. The negative sign places every image point on the opposite side of O from its preimage, producing a 180° rotation effect. Option 0 confuses magnitude with congruence. Option 2 has the size backwards (|−2| = 2, not 1/2). Option 3 incorrectly claims congruence."
++  explanation: "A negative scale factor combines scaling and reflection through the center. |k| = 2 doubles each point's distance from the origin, so the image is twice as large — similar to, not congruent with, the original. The negative sign places every image point on the opposite side of O from its preimage, producing a 180° rotation effect. Option A confuses magnitude with congruence. Option C has the size backwards (|−2| = 2, not 1/2). Option D incorrectly claims congruence."
+ 
+ - question: "Point P is 5 units from the center of dilation. After a dilation with k = 3/4, how far is P' from the center, and what happened to the angle measure at P?"
+   type: multiple-choice
+diff --git a/domains/mathematics/methods-of-proof/logical-connectives-and-operators.md b/domains/mathematics/methods-of-proof/logical-connectives-and-operators.md
+index f1c4d2e51..e2b0fe504 100644
+--- a/domains/mathematics/methods-of-proof/logical-connectives-and-operators.md
++++ b/domains/mathematics/methods-of-proof/logical-connectives-and-operators.md
+@@ -44,7 +44,7 @@ Use truth tables and real examples to see how each connective works. Practice bu
+     - "n is odd AND n is negative"
+     - "n is even OR n is positive"
+   answer: 1
+-  explanation: "By De Morgan's law, the negation of (P ∧ Q) is (¬P ∨ ¬Q) — the AND flips to OR, and each component is negated. Option 0 mistakenly keeps AND, which is ¬P ∧ ¬Q, a stronger claim that requires both to be false. The correct negation only requires that at least one condition fail — hence OR."
++  explanation: "By De Morgan's law, the negation of (P ∧ Q) is (¬P ∨ ¬Q) — the AND flips to OR, and each component is negated. Option A mistakenly keeps AND, which is ¬P ∧ ¬Q, a stronger claim that requires both to be false. The correct negation only requires that at least one condition fail — hence OR."
+ 
+ - question: "Statement P is true and statement Q is also true. What is the truth value of P ∨ Q?"
+   type: multiple-choice
+diff --git a/domains/mathematics/multivariable-calculus/chain-rule-multivariable.md b/domains/mathematics/multivariable-calculus/chain-rule-multivariable.md
+index 795159a6a..99e49b25d 100644
+--- a/domains/mathematics/multivariable-calculus/chain-rule-multivariable.md
++++ b/domains/mathematics/multivariable-calculus/chain-rule-multivariable.md
+@@ -51,7 +51,7 @@ Pick a case where you can also substitute first. For f(x, y) = xy on the path x
+     - "15 — only the contribution from the x-branch"
+     - "23 — the sum of both partial-derivative contributions"
+   answer: 3
+-  explanation: "By the multivariable chain rule, df/dt = (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt) = y·3 + x·2 = 5·3 + 4·2 = 15 + 8 = 23. Options 1, 2, and 3 each represent the error of tracking only one route from t to f (or multiplying instead of summing). The key insight is that every path from the independent variable t to f contributes its own term, and all contributions are summed."
++  explanation: "By the multivariable chain rule, df/dt = (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt) = y·3 + x·2 = 5·3 + 4·2 = 15 + 8 = 23. Options A, B, and C each represent the error of tracking only one route from t to f (or multiplying instead of summing). The key insight is that every path from the independent variable t to f contributes its own term, and all contributions are summed."
+ 
+ - question: "If f: ℝ² → ℝ is differentiable and x: ℝ → ℝ² is a differentiable path, the derivative of the composition f(x(t)) is best described as:"
+   type: multiple-choice
+@@ -61,7 +61,7 @@ Pick a case where you can also substitute first. For f(x, y) = xy on the path x
+     - "The sum of all second-order partial derivatives of f along x(t)"
+     - "∂f/∂t, computed by directly differentiating f with respect to t"
+   answer: 1
+-  explanation: "In the Jacobian (matrix) formulation, the derivative of a composition is the product of the Jacobians. For scalar-valued f, the Jacobian is the gradient ∇f (a row vector), and the Jacobian of x is x′(t) (a column vector of component rates). Their product is the dot product ∇f · x′(t). Written out for two components, this is exactly (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt). Option 4 is wrong because f has no direct dependence on t — t enters only through x and y."
++  explanation: "In the Jacobian (matrix) formulation, the derivative of a composition is the product of the Jacobians. For scalar-valued f, the Jacobian is the gradient ∇f (a row vector), and the Jacobian of x is x′(t) (a column vector of component rates). Their product is the dot product ∇f · x′(t). Written out for two components, this is exactly (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt). Option D is wrong because f has no direct dependence on t — t enters only through x and y."
+ 
+ - question: "If f(x, y) = x + y, x(t) = t, and y(t) = 0 for all t, then df/dt = ∂f/∂x."
+   type: true-false
+diff --git a/domains/music/advanced-music-theory/ursatz-fundamental-structure.md b/domains/music/advanced-music-theory/ursatz-fundamental-structure.md
+index 95431c94d..012d358e9 100644
+--- a/domains/music/advanced-music-theory/ursatz-fundamental-structure.md
++++ b/domains/music/advanced-music-theory/ursatz-fundamental-structure.md
+@@ -46,7 +46,7 @@ The Ursatz (original form) is the deepest level of musical structure in Schenker
+     - "A stepwise descending line in the background from the structural head tone to scale-degree 1"
+     - "A series of ascending arpeggios that generate the harmonic content of the piece"
+   answer: 2
+-  explanation: "Option 0 describes the Bassbrechung (bass arpeggiation), not the Urlinie. Option 1 confuses the foreground melody with the Urlinie, which is a background-level abstraction — it may not correspond to any single audible melody. The Urlinie is specifically the stepwise descent from the structural head tone (scale-degree 3̂, 5̂, or 8̂) down to scale-degree 1, visible only after stripping away foreground embellishments. It is the upper-voice component of the Ursatz background."
++  explanation: "Option A describes the Bassbrechung (bass arpeggiation), not the Urlinie. Option B confuses the foreground melody with the Urlinie, which is a background-level abstraction — it may not correspond to any single audible melody. The Urlinie is specifically the stepwise descent from the structural head tone (scale-degree 3̂, 5̂, or 8̂) down to scale-degree 1, visible only after stripping away foreground embellishments. It is the upper-voice component of the Ursatz background."
+ 
+ - question: "The Urlinie can begin on any scale degree as long as it descends by step to scale-degree 1."
+   type: true-false
+diff --git a/domains/philosophy/applied-rationality/debiasing-techniques.md b/domains/philosophy/applied-rationality/debiasing-techniques.md
+index 139263f05..4730e6330 100644
+--- a/domains/philosophy/applied-rationality/debiasing-techniques.md
++++ b/domains/philosophy/applied-rationality/debiasing-techniques.md
+@@ -67,7 +67,7 @@ CFAR (the Center for Applied Rationality) systematized many of these techniques
+     - "Noticing you are estimating a project timeline (recognition), looking up how long similar past projects actually took (technique: reference class), then adjusting your estimate based on that base rate (external check)"
+     - "Asking a colleague to review your plan without providing them any specific analytical framework"
+   answer: 2
+-  explanation: "Option 2 executes all three steps explicitly: recognizing the situation (timeline estimation = planning fallacy territory), applying the specific technique (reference class forecasting — looking at base rates for similar projects), and verifying against an external check (comparing to the base rate data). Option 0 is awareness without technique. Option 1 is vague intent without a specific procedure. Option 3 involves social review but without the targeted countermeasure for the active bias."
++  explanation: "Option C executes all three steps explicitly: recognizing the situation (timeline estimation = planning fallacy territory), applying the specific technique (reference class forecasting — looking at base rates for similar projects), and verifying against an external check (comparing to the base rate data). Option A is awareness without technique. Option B is vague intent without a specific procedure. Option D involves social review but without the targeted countermeasure for the active bias."
+ 
+ - question: "A person who has practiced the 'considering the opposite' technique for confirmation bias will automatically apply it in most future decision contexts without deliberate effort."
+   type: true-false
+diff --git a/domains/philosophy/metaphysics/possible-worlds-framework.md b/domains/philosophy/metaphysics/possible-worlds-framework.md
+index a3d95d8fc..8b0315725 100644
+--- a/domains/philosophy/metaphysics/possible-worlds-framework.md
++++ b/domains/philosophy/metaphysics/possible-worlds-framework.md
+@@ -44,7 +44,7 @@ That possible worlds are metaphysically remote abstract objects. That anything l
+     - "P is a necessary truth that applies to all objects, not just x"
+     - "P is a property x would have regardless of circumstances, but only in worlds similar to the actual world"
+   answer: 1
+-  explanation: "On the possible worlds framework, a property is essential to an object just in case that object has it in every world where the object exists. Option 0 confuses essential with actual — an object can have many actual properties that are merely accidental (it has them in this world but could have lacked them). An accidental property is one the object has in the actual world but lacks in some possible world. The distinction essential/accidental corresponds precisely to all-worlds vs. some-world."
++  explanation: "On the possible worlds framework, a property is essential to an object just in case that object has it in every world where the object exists. Option A confuses essential with actual — an object can have many actual properties that are merely accidental (it has them in this world but could have lacked them). An accidental property is one the object has in the actual world but lacks in some possible world. The distinction essential/accidental corresponds precisely to all-worlds vs. some-world."
+ 
+ - question: "Consider the claim 'It is possibly true that 7 is even.' How does the possible worlds framework evaluate this?"
+   type: multiple-choice
+diff --git a/domains/philosophy/philosophy-of-science/scientific-realism.md b/domains/philosophy/philosophy-of-science/scientific-realism.md
+index 7a8a6b843..6eaa25985 100644
+--- a/domains/philosophy/philosophy-of-science/scientific-realism.md
++++ b/domains/philosophy/philosophy-of-science/scientific-realism.md
+@@ -38,7 +38,7 @@ Scientific realism holds that successful scientific theories are approximately t
+     - "Instrumentalism; this argument treats theoretical accuracy as confirmation that the mathematical tools are useful calculational devices"
+     - "Constructive empiricism; this is an inference from empirical adequacy to truth"
+   answer: 1
+-  explanation: "This is the no-miracles argument for scientific realism, associated with Hilary Putnam. The argument structure is inference to the best explanation: predictive success would be a cosmic miracle if our best theories were not approximately tracking truth about the world, including unobservable entities. Instrumentalism (option 2) would stop at 'the tools are useful' without committing to truth; constructive empiricism (option 3) would stop at 'the theory is empirically adequate' without inferring that unobservables exist. Scientific realism takes the further step of claiming the theory describes what is actually there."
++  explanation: "This is the no-miracles argument for scientific realism, associated with Hilary Putnam. The argument structure is inference to the best explanation: predictive success would be a cosmic miracle if our best theories were not approximately tracking truth about the world, including unobservable entities. Instrumentalism (option C) would stop at 'the tools are useful' without committing to truth; constructive empiricism (option D) would stop at 'the theory is empirically adequate' without inferring that unobservables exist. Scientific realism takes the further step of claiming the theory describes what is actually there."
+ 
+ - question: "Which of the following best describes the central premise of Larry Laudan's 'pessimistic meta-induction' against scientific realism?"
+   type: multiple-choice
+diff --git a/domains/philosophy/political-philosophy/difference-principle.md b/domains/philosophy/political-philosophy/difference-principle.md
+index 2793ce00a..1609929c6 100644
+--- a/domains/philosophy/political-philosophy/difference-principle.md
++++ b/domains/philosophy/political-philosophy/difference-principle.md
+@@ -46,7 +46,7 @@ Work through the trickle-down logic: when does inequality benefit the worst off,
+     - "CEOs have earned it through superior talent and hard work"
+     - "A majority agreed to it under conditions of fairness"
+   answer: 1
+-  explanation: "The difference principle is not a desert-based principle (option 2) and not utilitarian (option 0). It permits inequalities only when those inequalities leave the least advantaged better off than they would be under a more equal arrangement. The incentive effect — higher pay attracts better executives whose decisions raise wages at the bottom — is the canonical justification. If the inequality fails that test, it is unjust by Rawlsian lights regardless of merit."
++  explanation: "The difference principle is not a desert-based principle (option C) and not utilitarian (option A). It permits inequalities only when those inequalities leave the least advantaged better off than they would be under a more equal arrangement. The incentive effect — higher pay attracts better executives whose decisions raise wages at the bottom — is the canonical justification. If the inequality fails that test, it is unjust by Rawlsian lights regardless of merit."
+ 
+ - question: "G.A. Cohen argues that Rawls's incentive-based defense of inequality is internally inconsistent. Which of the following best captures Cohen's critique?"
+   type: multiple-choice
+diff --git a/domains/philosophy/political-philosophy/power-and-legitimate-authority.md b/domains/philosophy/political-philosophy/power-and-legitimate-authority.md
+index ee2d02248..1c661f6b7 100644
+--- a/domains/philosophy/political-philosophy/power-and-legitimate-authority.md
++++ b/domains/philosophy/political-philosophy/power-and-legitimate-authority.md
+@@ -40,7 +40,7 @@ Compare: an armed robber has power but no authority; a police officer has author
+     - "No — the warlord has power (capacity to compel) but not legitimate authority (a normative right to demand obedience that creates genuine obligation)"
+     - "It depends on whether his commands happen to align with just outcomes"
+   answer: 2
+-  explanation: "Authority and power are different in kind, not just degree. The warlord secures compliance through fear of consequences — a purely causal relationship. Legitimate authority makes a normative claim: it claims the *right* to compliance and creates an obligation that gives subjects reasons to obey beyond fear. Consistent compliance proves the warlord has power; it says nothing about whether he has authority. Option 0 and 1 commit the error of reducing authority to a behavioral fact about compliance rather than a normative fact about rightful demands."
++  explanation: "Authority and power are different in kind, not just degree. The warlord secures compliance through fear of consequences — a purely causal relationship. Legitimate authority makes a normative claim: it claims the *right* to compliance and creates an obligation that gives subjects reasons to obey beyond fear. Consistent compliance proves the warlord has power; it says nothing about whether he has authority. Option A and B commit the error of reducing authority to a behavioral fact about compliance rather than a normative fact about rightful demands."
+ 
+ - question: "Joseph Raz's service conception holds that an authority is legitimate when following its directives helps subjects better conform to reasons they already have. Under this view, should you follow an authority whose commands are systematically mistaken about your reasons?"
+   type: multiple-choice
+@@ -50,7 +50,7 @@ Compare: an armed robber has power but no authority; a police officer has author
+     - "Yes — complying with authority creates new reasons independently of pre-existing ones, binding regardless of accuracy"
+     - "No — Raz's account is consent-based, so authority that you haven't explicitly accepted lacks legitimacy"
+   answer: 1
+-  explanation: "The service conception makes legitimate authority instrumental to the subjects' own reasons. An authority is legitimate when following it produces better conformity with reasons you already have (facts about your wellbeing, morality, etc.) than you would achieve by deciding for yourself. This is the 'normal justification thesis.' An authority that systematically gives bad advice about your reasons fails this test — it is no longer serving you — and therefore loses its claim to legitimacy on Raz's account. Option 3 misidentifies Raz's view with consent theory."
++  explanation: "The service conception makes legitimate authority instrumental to the subjects' own reasons. An authority is legitimate when following it produces better conformity with reasons you already have (facts about your wellbeing, morality, etc.) than you would achieve by deciding for yourself. This is the 'normal justification thesis.' An authority that systematically gives bad advice about your reasons fails this test — it is no longer serving you — and therefore loses its claim to legitimacy on Raz's account. Option D misidentifies Raz's view with consent theory."
+ 
+ - question: "Having sufficient power to enforce compliance is sufficient for legitimate political authority."
+   type: true-false
+diff --git a/domains/philosophy/political-philosophy/property-distributive-justice.md b/domains/philosophy/political-philosophy/property-distributive-justice.md
+index 8c6ba3dda..eacaa700d 100644
+--- a/domains/philosophy/political-philosophy/property-distributive-justice.md
++++ b/domains/philosophy/political-philosophy/property-distributive-justice.md
+@@ -40,7 +40,7 @@ Justice in property distribution remains contested. Lockean views ground propert
+     - "Apply the difference principle to determine whether the inequality benefits the worst-off"
+     - "Restore equality only if the original distribution was itself historically unjust"
+   answer: 0
+-  explanation: "This is Nozick's 'Wilt Chamberlain argument.' If each individual transaction was voluntary and consensual, the resulting inequality is just — regardless of the pattern it produces. Nozick's deeper point is that maintaining any patterned principle (like equality) requires the state to continuously interfere with free exchange, taxing or blocking voluntary transactions. He sees this as a rights violation: it treats people's holdings as collective property subject to redistribution. Option 1 describes what egalitarians must do, which is precisely Nozick's objection to patterned theories."
++  explanation: "This is Nozick's 'Wilt Chamberlain argument.' If each individual transaction was voluntary and consensual, the resulting inequality is just — regardless of the pattern it produces. Nozick's deeper point is that maintaining any patterned principle (like equality) requires the state to continuously interfere with free exchange, taxing or blocking voluntary transactions. He sees this as a rights violation: it treats people's holdings as collective property subject to redistribution. Option B describes what egalitarians must do, which is precisely Nozick's objection to patterned theories."
+ 
+ - question: "According to Rawls's difference principle, which distribution of wealth is just?"
+   type: multiple-choice
+@@ -50,7 +50,7 @@ Justice in property distribution remains contested. Lockean views ground propert
+     - "The one that arose through just historical acquisition and voluntary transfer"
+     - "The one where any inequalities make the worst-off group better off than they would be under strict equality"
+   answer: 3
+-  explanation: "The difference principle does not require equality — it permits inequality when the inequality is structured to benefit the least advantaged. If unequal property holdings, salaries, or returns on investment create incentives that grow the economy and raise even the floor of wellbeing, those inequalities are just. Option 0 is the egalitarian view Rawls explicitly rejects. Option 1 is utilitarianism, which Rawls critiques. Option 2 is Nozick's entitlement view. Rawls's innovation is that justice governs the background structure of institutions, not the pattern of individual holdings."
++  explanation: "The difference principle does not require equality — it permits inequality when the inequality is structured to benefit the least advantaged. If unequal property holdings, salaries, or returns on investment create incentives that grow the economy and raise even the floor of wellbeing, those inequalities are just. Option A is the egalitarian view Rawls explicitly rejects. Option B is utilitarianism, which Rawls critiques. Option C is Nozick's entitlement view. Rawls's innovation is that justice governs the background structure of institutions, not the pattern of individual holdings."
+ 
+ - question: "For Nozick, whether a distribution is just depends primarily on how holdings were acquired and transferred, not on what the resulting pattern of distribution looks like."
+   type: true-false
+diff --git a/domains/physics/electrodynamics/retarded-potentials.md b/domains/physics/electrodynamics/retarded-potentials.md
+index a3f592a33..bc6a6d012 100644
+--- a/domains/physics/electrodynamics/retarded-potentials.md
++++ b/domains/physics/electrodynamics/retarded-potentials.md
+@@ -47,7 +47,7 @@ Work the switched-on wire. An infinite wire carries current I₀ starting at t =
+     - "At t = 6/c ≈ 20 ns, because the signal must travel to the detector and back"
+     - "It depends on the amplitude of the oscillation — stronger charges affect distant detectors sooner"
+   answer: 1
+-  explanation: "Retarded potentials encode causality through the retarded time t_ret = t − |r−r'|/c. No change in the field can be detected until a signal traveling at c has had time to travel the 3-meter distance. Option 0 is the pre-relativistic 'instantaneous action-at-a-distance' assumption that retarded potentials explicitly replace. Option 3 is wrong because the speed of light is the universal speed limit — source strength cannot accelerate causal influence."
++  explanation: "Retarded potentials encode causality through the retarded time t_ret = t − |r−r'|/c. No change in the field can be detected until a signal traveling at c has had time to travel the 3-meter distance. Option A is the pre-relativistic 'instantaneous action-at-a-distance' assumption that retarded potentials explicitly replace. Option D is wrong because the speed of light is the universal speed limit — source strength cannot accelerate causal influence."
+ 
+ - question: "The wave equation for electromagnetic potentials has two mathematically valid solution families: retarded (fields depend on sources at t−r/c) and advanced (fields depend on sources at t+r/c). Classical electrodynamics uses only the retarded solution because:"
+   type: multiple-choice
+diff --git a/domains/physics/modern-physics/band-theory-intro.md b/domains/physics/modern-physics/band-theory-intro.md
+index 7370e3888..6333a6b1d 100644
+--- a/domains/physics/modern-physics/band-theory-intro.md
++++ b/domains/physics/modern-physics/band-theory-intro.md
+@@ -46,7 +46,7 @@ Start from molecular orbital formation in diatomic molecules (bonding + antibond
+     - "Neither — band gaps permanently prevent both materials from ever conducting"
+     - "They transition at the same temperature because both are Group 14 elements with similar crystal structures"
+   answer: 1
+-  explanation: "Thermal excitation promotes electrons across the band gap. A smaller gap (Ge, 0.67 eV) is bridged at lower temperatures than a larger gap (Si, 1.1 eV), so germanium becomes conducting first. Option 0 reverses the logic. Option 2 confuses insulators (large gap, e.g., diamond ~5.5 eV) with semiconductors — semiconductor conductivity increases strongly with temperature precisely because thermal energy bridges the gap. Option 3 ignores the quantitative gap difference."
++  explanation: "Thermal excitation promotes electrons across the band gap. A smaller gap (Ge, 0.67 eV) is bridged at lower temperatures than a larger gap (Si, 1.1 eV), so germanium becomes conducting first. Option A reverses the logic. Option C confuses insulators (large gap, e.g., diamond ~5.5 eV) with semiconductors — semiconductor conductivity increases strongly with temperature precisely because thermal energy bridges the gap. Option D ignores the quantitative gap difference."
+ 
+ - question: "What is the fundamental criterion that determines whether a solid is a metal, insulator, or semiconductor in band theory?"
+   type: multiple-choice
+diff --git a/domains/physics/modern-physics/wavefunction-and-probability.md b/domains/physics/modern-physics/wavefunction-and-probability.md
+index 84e67ad8c..468558d88 100644
+--- a/domains/physics/modern-physics/wavefunction-and-probability.md
++++ b/domains/physics/modern-physics/wavefunction-and-probability.md
+@@ -46,7 +46,7 @@ Work with simple normalized wavefunctions (Gaussian, square) and compute probabi
+   type: multiple-choice
+   options: ["0.25", "0.50", "1.0", "0.5 + 0.5i"]
+   answer: 1
+-  explanation: "|ψ|² = ψ*ψ = (0.5)² + (0.5)² = 0.25 + 0.25 = 0.50. The complex value of ψ itself (option 3) cannot be a probability; only the squared modulus yields a real, non-negative probability density. Option 0 would result from squaring only the real part and ignoring the imaginary part."
++  explanation: "|ψ|² = ψ*ψ = (0.5)² + (0.5)² = 0.25 + 0.25 = 0.50. The complex value of ψ itself (option D) cannot be a probability; only the squared modulus yields a real, non-negative probability density. Option A would result from squaring only the real part and ignoring the imaginary part."
+ 
+ - question: "If a valid wavefunction ψ(x) is doubled everywhere to give 2ψ(x), the physical predictions of the theory remain unchanged."
+   type: true-false
+diff --git a/domains/physics/statistical-mechanics/response-functions-susceptibilities.md b/domains/physics/statistical-mechanics/response-functions-susceptibilities.md
+index 4f23b7f80..68c547a6f 100644
+--- a/domains/physics/statistical-mechanics/response-functions-susceptibilities.md
++++ b/domains/physics/statistical-mechanics/response-functions-susceptibilities.md
+@@ -41,7 +41,7 @@ Do the single spin-½ paramagnet first. With Z = 2cosh(βμh), you get ⟨M⟩ =
+     - "χ remains constant because no external field has been applied"
+     - "χ decreases because an ordered ferromagnet is harder to magnetize by a small field"
+   answer: 1
+-  explanation: "The fluctuation-dissipation theorem gives χ = ⟨(ΔM)²⟩ / (k_BT). As fluctuations diverge near the critical temperature, so does χ — the material becomes extremely easy to magnetize, with small applied fields producing large responses. Option 0 confuses the ordered state (below T_c) with the critical point (at T_c); option 2 ignores that equilibrium fluctuations encode response to perturbations without requiring any perturbation to be applied; option 3 inverts the correct physics."
++  explanation: "The fluctuation-dissipation theorem gives χ = ⟨(ΔM)²⟩ / (k_BT). As fluctuations diverge near the critical temperature, so does χ — the material becomes extremely easy to magnetize, with small applied fields producing large responses. Option A confuses the ordered state (below T_c) with the critical point (at T_c); option C ignores that equilibrium fluctuations encode response to perturbations without requiring any perturbation to be applied; option D inverts the correct physics."
+ 
+ - question: "The thermodynamic identity C_P − C_V = TVα²/κ_T (relating heat capacities, thermal expansion, and compressibility) is best understood as:"
+   type: multiple-choice
+diff --git a/domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md b/domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md
+index 92c7eae9d..37c698e33 100644
+--- a/domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md
++++ b/domains/physics/thermodynamics/reversible-adiabatic-process-isentropic.md
+@@ -50,7 +50,7 @@ Compress air (γ = 1.4) reversibly and adiabatically from 300 K to one tenth of
+     - "T₂ = T₁/2 — temperature drops by the square root of the volume ratio"
+     - "T₂ = T₁ — temperature is unchanged because Q = 0"
+   answer: 1
+-  explanation: "Using TV^(γ−1) = constant: T₂ = T₁(V₁/V₂)^(γ−1) = T₁(1/8)^(2/3) = T₁/4. Option 3 is the key misconception — Q = 0 means no heat flows, but work is still done by the expanding gas, which decreases internal energy and hence temperature. Option 0 confuses the volume ratio with the temperature ratio directly, ignoring the γ−1 exponent."
++  explanation: "Using TV^(γ−1) = constant: T₂ = T₁(V₁/V₂)^(γ−1) = T₁(1/8)^(2/3) = T₁/4. Option D is the key misconception — Q = 0 means no heat flows, but work is still done by the expanding gas, which decreases internal energy and hence temperature. Option A confuses the volume ratio with the temperature ratio directly, ignoring the γ−1 exponent."
+ 
+ - question: "In a reversible adiabatic process, the work done by the gas equals the decrease in its internal energy."
+   type: true-false
+diff --git a/domains/physics/waves-and-optics/fiber-optics-and-waveguides.md b/domains/physics/waves-and-optics/fiber-optics-and-waveguides.md
+index 7bf243101..be94d98b7 100644
+--- a/domains/physics/waves-and-optics/fiber-optics-and-waveguides.md
++++ b/domains/physics/waves-and-optics/fiber-optics-and-waveguides.md
+@@ -43,7 +43,7 @@ Work out which rays a fiber accepts. With core n = 1.48 and cladding n = 1.46, t
+     - "Step-index multimode fiber; the sharp index boundary provides stronger total internal reflection than graded designs"
+     - "Graded-index fiber; its continuously varying refractive index eliminates the need for cladding altogether"
+   answer: 1
+-  explanation: "Single-mode fiber is the universal choice for long-haul links because its tiny core (~8–10 μm) permits only one propagation mode, eliminating modal dispersion entirely. Multimode fibers support many ray paths that arrive at different times, spreading pulses over long distances until the signal becomes unreadable. Graded-index reduces (but does not eliminate) this spreading and suits campus-length runs. All fiber types require cladding — option 3 misunderstands the basic design."
++  explanation: "Single-mode fiber is the universal choice for long-haul links because its tiny core (~8–10 μm) permits only one propagation mode, eliminating modal dispersion entirely. Multimode fibers support many ray paths that arrive at different times, spreading pulses over long distances until the signal becomes unreadable. Graded-index reduces (but does not eliminate) this spreading and suits campus-length runs. All fiber types require cladding — option D misunderstands the basic design."
+ 
+ - question: "What causes modal dispersion in a step-index multimode fiber?"
+   type: multiple-choice
+diff --git a/domains/physics/waves-and-optics/fresnel-diffraction-near-field.md b/domains/physics/waves-and-optics/fresnel-diffraction-near-field.md
+index b83d9d3c1..59fa9273e 100644
+--- a/domains/physics/waves-and-optics/fresnel-diffraction-near-field.md
++++ b/domains/physics/waves-and-optics/fresnel-diffraction-near-field.md
+@@ -39,7 +39,7 @@ Count exposed zones with N = a²/(λz), where a is the aperture radius. For a =
+     - "A pattern identical to the far-field Fraunhofer diffraction from a circular aperture"
+     - "A dark fringe, because the disk blocks the central Fresnel zone"
+   answer: 0
+-  explanation: "This is the Poisson (Arago) bright spot: all the edge wavelets travel nearly equal distances to the geometric center of the shadow, so they arrive in phase and interfere constructively — producing a bright spot exactly where geometric optics predicts darkness. Option 1 is the geometric-optics intuition that Fresnel diffraction directly contradicts. The bright spot was confirmed experimentally in 1818 and became a landmark test of wave optics."
++  explanation: "This is the Poisson (Arago) bright spot: all the edge wavelets travel nearly equal distances to the geometric center of the shadow, so they arrive in phase and interfere constructively — producing a bright spot exactly where geometric optics predicts darkness. Option B is the geometric-optics intuition that Fresnel diffraction directly contradicts. The bright spot was confirmed experimentally in 1818 and became a landmark test of wave optics."
+ 
+ - question: "The Fresnel zone construction divides a wavefront into concentric rings so that consecutive zones contribute path lengths differing by λ/2. What is the consequence for the total amplitude at the observation point?"
+   type: multiple-choice
+diff --git a/domains/practical-life-skills/financial-literacy/homeowners-renters-insurance.md b/domains/practical-life-skills/financial-literacy/homeowners-renters-insurance.md
+index bb9835049..94615ea3c 100644
+--- a/domains/practical-life-skills/financial-literacy/homeowners-renters-insurance.md
++++ b/domains/practical-life-skills/financial-literacy/homeowners-renters-insurance.md
+@@ -50,7 +50,7 @@ Walk through your living space and estimate the replacement cost of everything y
+     - "The depreciated current market value of each item — likely far below the original purchase price"
+     - "Nothing, because renters insurance covers liability but not personal property theft"
+   answer: 2
+-  explanation: "Actual cash value (ACV) deducts depreciation from the payout. A 4-year-old laptop that cost $1,200 might have a current market value of $300–$400 under ACV — the insurer pays that, not $1,200. Option 0 describes replacement cost coverage, which pays what it costs to buy a comparable item today. The premium difference between ACV and replacement cost policies is usually modest, but the payout difference after a major loss can be thousands of dollars. This is the most consequential policy decision in personal property coverage."
++  explanation: "Actual cash value (ACV) deducts depreciation from the payout. A 4-year-old laptop that cost $1,200 might have a current market value of $300–$400 under ACV — the insurer pays that, not $1,200. Option A describes replacement cost coverage, which pays what it costs to buy a comparable item today. The premium difference between ACV and replacement cost policies is usually modest, but the payout difference after a major loss can be thousands of dollars. This is the most consequential policy decision in personal property coverage."
+ 
+ - question: "A major storm brings flooding that damages the interior of your home. You have a standard homeowners policy. Which statement correctly describes your flood coverage?"
+   type: multiple-choice
+@@ -60,7 +60,7 @@ Walk through your living space and estimate the replacement cost of everything y
+     - "You are covered up to your dwelling limit minus your deductible, as with any other structural damage"
+     - "You are covered only if the flood originated from a burst pipe, not from rising exterior water"
+   answer: 1
+-  explanation: "Flood damage is a standard exclusion in homeowners insurance — not buried fine print but a genuine product-category distinction. Separate flood insurance is available through the federal National Flood Insurance Program (NFIP) or private insurers. Similarly, earthquake damage is excluded and requires its own policy. Many homeowners discover these exclusions only when filing a claim, which is why understanding policy scope before a loss is critical. Options 0 and 2 reflect the common misconception that homeowners insurance covers all natural disasters."
++  explanation: "Flood damage is a standard exclusion in homeowners insurance — not buried fine print but a genuine product-category distinction. Separate flood insurance is available through the federal National Flood Insurance Program (NFIP) or private insurers. Similarly, earthquake damage is excluded and requires its own policy. Many homeowners discover these exclusions only when filing a claim, which is why understanding policy scope before a loss is critical. Options A and C reflect the common misconception that homeowners insurance covers all natural disasters."
+ 
+ - question: "A renters insurance policy can pay for your legal defense and damages if a guest injures themselves in your apartment and sues you."
+   type: true-false
+diff --git a/domains/practical-life-skills/home-maintenance/pest-control-basics.md b/domains/practical-life-skills/home-maintenance/pest-control-basics.md
+index 1929b981e..d59265763 100644
+--- a/domains/practical-life-skills/home-maintenance/pest-control-basics.md
++++ b/domains/practical-life-skills/home-maintenance/pest-control-basics.md
+@@ -38,7 +38,7 @@ Identify the pest accurately before treating — ant bait for the wrong species
+     - "Find and eliminate the food, water, and entry points attracting the ants"
+     - "Call a professional exterminator immediately"
+   answer: 2
+-  explanation: "IPM follows a clear hierarchy: prevention first (eliminate attractants and entry points), then mechanical control (traps, barriers), then targeted chemical treatment as a last resort. The most effective first step is changing the environment — sealing food, fixing leaks, caulking gaps — because it addresses why the ants are there, not just the individual ants. Option 1 is the last resort, not the first; option 3 escalates prematurely for a common household ant problem."
++  explanation: "IPM follows a clear hierarchy: prevention first (eliminate attractants and entry points), then mechanical control (traps, barriers), then targeted chemical treatment as a last resort. The most effective first step is changing the environment — sealing food, fixing leaks, caulking gaps — because it addresses why the ants are there, not just the individual ants. Option B is the last resort, not the first; option D escalates prematurely for a common household ant problem."
+ 
+ - question: "You spray insecticide throughout a room to eliminate cockroaches. Two weeks later, cockroaches appear in a nearby room. What does this most likely illustrate?"
+   type: multiple-choice
+diff --git a/domains/psychology/biological-psychology/cerebral-cortex-organization.md b/domains/psychology/biological-psychology/cerebral-cortex-organization.md
+index 6ef8124d7..a753b602c 100644
+--- a/domains/psychology/biological-psychology/cerebral-cortex-organization.md
++++ b/domains/psychology/biological-psychology/cerebral-cortex-organization.md
+@@ -49,7 +49,7 @@ Draw the homunculus distortion deliberately — making hands enormous and the to
+     - "Primary cortex grows new neurons in response to practice, increasing its overall volume"
+     - "The homunculus is simply different for musicians because their fingers have more peripheral nerve endings"
+   answer: 1
+-  explanation: "This is a demonstration of cortical plasticity — the ability of cortical maps to reorganize based on experience. Cortical territory is not fixed at birth; areas used frequently and with high precision recruit more neurons and expand their representation over time. Studies of musicians, Braille readers, and taxi drivers all confirm this principle. Option 0 reverses the causation. Option 3 confuses peripheral receptor density (a fixed anatomical property) with central cortical organization (which is plastic)."
++  explanation: "This is a demonstration of cortical plasticity — the ability of cortical maps to reorganize based on experience. Cortical territory is not fixed at birth; areas used frequently and with high precision recruit more neurons and expand their representation over time. Studies of musicians, Braille readers, and taxi drivers all confirm this principle. Option A reverses the causation. Option D confuses peripheral receptor density (a fixed anatomical property) with central cortical organization (which is plastic)."
+ 
+ - question: "A patient has a stroke affecting primary somatosensory cortex (S1) over the right hand region. A second patient has damage to parietal association cortex. How would their deficits most likely differ?"
+   type: multiple-choice
+diff --git a/domains/social-sciences/political-science/individual-rights-and-freedoms.md b/domains/social-sciences/political-science/individual-rights-and-freedoms.md
+index 215a42e32..53b72e493 100644
+--- a/domains/social-sciences/political-science/individual-rights-and-freedoms.md
++++ b/domains/social-sciences/political-science/individual-rights-and-freedoms.md
+@@ -39,7 +39,7 @@ Compare bills of rights across constitutions and identify common and divergent r
+     - "Due process rights — the legislature failed to follow proper legislative procedures"
+     - "The social contract — citizens agreed to submit to majority rule when entering political society"
+   answer: 1
+-  explanation: "The counter-majoritarian function of rights holds that certain individual protections cannot be removed even by majority vote. An 80% approval rating is irrelevant if the law violates a fundamental right — that is precisely the point of constitutional rights. Option 3 confuses social contract theory with unlimited majoritarianism; Locke and other social contract theorists argued the contract limits what majorities can do to individuals. Option 2 (due process) concerns procedural fairness, not the substantive issue of religious freedom."
++  explanation: "The counter-majoritarian function of rights holds that certain individual protections cannot be removed even by majority vote. An 80% approval rating is irrelevant if the law violates a fundamental right — that is precisely the point of constitutional rights. Option D confuses social contract theory with unlimited majoritarianism; Locke and other social contract theorists argued the contract limits what majorities can do to individuals. Option C (due process) concerns procedural fairness, not the substantive issue of religious freedom."
+ 
+ - question: "Freedom from arbitrary arrest is an example of what type of right?"
+   type: multiple-choice
+@@ -49,7 +49,7 @@ Compare bills of rights across constitutions and identify common and divergent r
+     - "A procedural right only, because it specifies how state power must be constrained"
+     - "A natural right exclusively, placing it outside any constitutional or legal framework"
+   answer: 1
+-  explanation: "Negative rights require the state to refrain from acting — here, from arbitrary arrest. This is the defining feature of negative rights and the basis of classic civil liberties (speech, press, assembly, conscience). Option 0 is wrong: positive rights require the state to provide something; non-interference is the opposite. Option 2 conflates negative substantive rights with due process rights. Option 3 is a philosophical claim about grounding, not the structural category of the right."
++  explanation: "Negative rights require the state to refrain from acting — here, from arbitrary arrest. This is the defining feature of negative rights and the basis of classic civil liberties (speech, press, assembly, conscience). Option A is wrong: positive rights require the state to provide something; non-interference is the opposite. Option C conflates negative substantive rights with due process rights. Option D is a philosophical claim about grounding, not the structural category of the right."
+ 
+ - question: "A bill of rights primarily tells citizens what they must do for the state."
+   type: true-false
+diff --git a/domains/social-sciences/research-methods-social-science/narrative-analysis-methods.md b/domains/social-sciences/research-methods-social-science/narrative-analysis-methods.md
+index 95f234b49..8484b378b 100644
+--- a/domains/social-sciences/research-methods-social-science/narrative-analysis-methods.md
++++ b/domains/social-sciences/research-methods-social-science/narrative-analysis-methods.md
+@@ -42,7 +42,7 @@ Collect life stories or organizational narratives, analyze narrative structure a
+     - "One account is more accurate than the other, and the analyst must determine which matches the medical record"
+     - "Both accounts are equally valid descriptions of the same underlying reality, so the differences are analytically unimportant"
+   answer: 1
+-  explanation: "Narrative analysis does not treat stories as more or less accurate windows onto events. The analyst studies the narrative form — the emplotment, the causal logic, what is emphasized or omitted, how the story ends — as the primary data. A 'quest narrative' and a 'chaos narrative' built from the same medical facts are structurally opposite accounts, and that structural difference reveals the different cultural frameworks and personal resources each person deploys to make sense of experience. Option 0 confuses narrative difference with factual difference; option 2 imports a truth-seeking framework foreign to narrative analysis."
++  explanation: "Narrative analysis does not treat stories as more or less accurate windows onto events. The analyst studies the narrative form — the emplotment, the causal logic, what is emphasized or omitted, how the story ends — as the primary data. A 'quest narrative' and a 'chaos narrative' built from the same medical facts are structurally opposite accounts, and that structural difference reveals the different cultural frameworks and personal resources each person deploys to make sense of experience. Option A confuses narrative difference with factual difference; option C imports a truth-seeking framework foreign to narrative analysis."
+ 
+ - question: "What most clearly distinguishes narrative analysis from other qualitative methods, like content analysis, that also work with texts containing stories?"
+   type: multiple-choice
+diff --git a/domains/social-sciences/sociological-theory/institution-theory-sociology.md b/domains/social-sciences/sociological-theory/institution-theory-sociology.md
+index 2e3a91e87..c72435576 100644
+--- a/domains/social-sciences/sociological-theory/institution-theory-sociology.md
++++ b/domains/social-sciences/sociological-theory/institution-theory-sociology.md
+@@ -37,7 +37,7 @@ Institutional theory doesn't deny rationality—it explains how legitimacy and e
+     - "Coercive isomorphism — external pressure from funders mandates the adoption of the practice regardless of its internal utility"
+     - "Structural functionalism — the framework serves a manifest function by connecting the organization to its resource environment"
+   answer: 2
+-  explanation: "Coercive isomorphism arises from formal or informal pressure exerted by organizations on which a focal organization depends — in this case, funders threatening to withdraw resources unless the practice is adopted. The defining feature is that adoption is driven by compliance with external demands, not by internal assessment of effectiveness. Mimetic isomorphism (option 0) would involve copying out of uncertainty about what works. Normative isomorphism (option 1) would involve professionals importing shared templates through training. Structural functionalism (option 3) is a different theoretical tradition altogether — institutional theory explicitly challenges the functionalist assumption that efficiency drives adoption."
++  explanation: "Coercive isomorphism arises from formal or informal pressure exerted by organizations on which a focal organization depends — in this case, funders threatening to withdraw resources unless the practice is adopted. The defining feature is that adoption is driven by compliance with external demands, not by internal assessment of effectiveness. Mimetic isomorphism (option A) would involve copying out of uncertainty about what works. Normative isomorphism (option B) would involve professionals importing shared templates through training. Structural functionalism (option D) is a different theoretical tradition altogether — institutional theory explicitly challenges the functionalist assumption that efficiency drives adoption."
+ 
+ - question: "A corporation creates a formal Office of Diversity and Inclusion with a stated policy, a director, and published goals. However, an independent audit finds that hiring and promotion decisions are made by the same processes as before the office existed, with no change in outcomes. This gap between formal structure and actual practice is called:"
+   type: multiple-choice

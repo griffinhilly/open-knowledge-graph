@@ -50,7 +50,7 @@ Walk through your living space and estimate the replacement cost of everything y
     - "The depreciated current market value of each item — likely far below the original purchase price"
     - "Nothing, because renters insurance covers liability but not personal property theft"
   answer: 2
-  explanation: "Actual cash value (ACV) deducts depreciation from the payout. A 4-year-old laptop that cost $1,200 might have a current market value of $300–$400 under ACV — the insurer pays that, not $1,200. Option 0 describes replacement cost coverage, which pays what it costs to buy a comparable item today. The premium difference between ACV and replacement cost policies is usually modest, but the payout difference after a major loss can be thousands of dollars. This is the most consequential policy decision in personal property coverage."
+  explanation: "Actual cash value (ACV) deducts depreciation from the payout. A 4-year-old laptop that cost $1,200 might have a current market value of $300–$400 under ACV — the insurer pays that, not $1,200. Option A describes replacement cost coverage, which pays what it costs to buy a comparable item today. The premium difference between ACV and replacement cost policies is usually modest, but the payout difference after a major loss can be thousands of dollars. This is the most consequential policy decision in personal property coverage."
 
 - question: "A major storm brings flooding that damages the interior of your home. You have a standard homeowners policy. Which statement correctly describes your flood coverage?"
   type: multiple-choice
@@ -60,7 +60,7 @@ Walk through your living space and estimate the replacement cost of everything y
     - "You are covered up to your dwelling limit minus your deductible, as with any other structural damage"
     - "You are covered only if the flood originated from a burst pipe, not from rising exterior water"
   answer: 1
-  explanation: "Flood damage is a standard exclusion in homeowners insurance — not buried fine print but a genuine product-category distinction. Separate flood insurance is available through the federal National Flood Insurance Program (NFIP) or private insurers. Similarly, earthquake damage is excluded and requires its own policy. Many homeowners discover these exclusions only when filing a claim, which is why understanding policy scope before a loss is critical. Options 0 and 2 reflect the common misconception that homeowners insurance covers all natural disasters."
+  explanation: "Flood damage is a standard exclusion in homeowners insurance — not buried fine print but a genuine product-category distinction. Separate flood insurance is available through the federal National Flood Insurance Program (NFIP) or private insurers. Similarly, earthquake damage is excluded and requires its own policy. Many homeowners discover these exclusions only when filing a claim, which is why understanding policy scope before a loss is critical. Options A and C reflect the common misconception that homeowners insurance covers all natural disasters."
 
 - question: "A renters insurance policy can pay for your legal defense and damages if a guest injures themselves in your apartment and sues you."
   type: true-false

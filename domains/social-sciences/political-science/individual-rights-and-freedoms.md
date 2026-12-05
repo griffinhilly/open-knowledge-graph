@@ -39,7 +39,7 @@ Compare bills of rights across constitutions and identify common and divergent r
     - "Due process rights — the legislature failed to follow proper legislative procedures"
     - "The social contract — citizens agreed to submit to majority rule when entering political society"
   answer: 1
-  explanation: "The counter-majoritarian function of rights holds that certain individual protections cannot be removed even by majority vote. An 80% approval rating is irrelevant if the law violates a fundamental right — that is precisely the point of constitutional rights. Option 3 confuses social contract theory with unlimited majoritarianism; Locke and other social contract theorists argued the contract limits what majorities can do to individuals. Option 2 (due process) concerns procedural fairness, not the substantive issue of religious freedom."
+  explanation: "The counter-majoritarian function of rights holds that certain individual protections cannot be removed even by majority vote. An 80% approval rating is irrelevant if the law violates a fundamental right — that is precisely the point of constitutional rights. Option D confuses social contract theory with unlimited majoritarianism; Locke and other social contract theorists argued the contract limits what majorities can do to individuals. Option C (due process) concerns procedural fairness, not the substantive issue of religious freedom."
 
 - question: "Freedom from arbitrary arrest is an example of what type of right?"
   type: multiple-choice
@@ -49,7 +49,7 @@ Compare bills of rights across constitutions and identify common and divergent r
     - "A procedural right only, because it specifies how state power must be constrained"
     - "A natural right exclusively, placing it outside any constitutional or legal framework"
   answer: 1
-  explanation: "Negative rights require the state to refrain from acting — here, from arbitrary arrest. This is the defining feature of negative rights and the basis of classic civil liberties (speech, press, assembly, conscience). Option 0 is wrong: positive rights require the state to provide something; non-interference is the opposite. Option 2 conflates negative substantive rights with due process rights. Option 3 is a philosophical claim about grounding, not the structural category of the right."
+  explanation: "Negative rights require the state to refrain from acting — here, from arbitrary arrest. This is the defining feature of negative rights and the basis of classic civil liberties (speech, press, assembly, conscience). Option A is wrong: positive rights require the state to provide something; non-interference is the opposite. Option C conflates negative substantive rights with due process rights. Option D is a philosophical claim about grounding, not the structural category of the right."
 
 - question: "A bill of rights primarily tells citizens what they must do for the state."
   type: true-false

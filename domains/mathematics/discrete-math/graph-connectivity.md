@@ -50,7 +50,7 @@ Practice finding paths and cycles in small graphs by hand, writing out vertex se
     - "A → C → B → D"
     - "A → B → B → D"
   answer: 2
-  explanation: "A path requires all vertices to be distinct. 'A → C → B → D' visits four distinct vertices in sequence — it is a valid path if those edges exist. Option 0 repeats A; option 1 repeats B; option 3 repeats B immediately (an edge from a vertex to itself would be a loop, not a simple edge). Sequences that repeat vertices are walks or trails, not paths."
+  explanation: "A path requires all vertices to be distinct. 'A → C → B → D' visits four distinct vertices in sequence — it is a valid path if those edges exist. Option A repeats A; option B repeats B; option D repeats B immediately (an edge from a vertex to itself would be a loop, not a simple edge). Sequences that repeat vertices are walks or trails, not paths."
 
 - question: "If every vertex in a graph has at least one edge (no isolated vertices), then the graph must be connected."
   type: true-false

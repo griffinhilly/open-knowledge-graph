@@ -50,7 +50,7 @@ Start with a broad question, such as "What caused the French Revolution?", and n
     - "What did Marie Antoinette eat for breakfast on July 14, 1789?"
     - "Was the French Revolution a good thing for France?"
   answer: 1
-  explanation: "Option 0 is too broad for original research — it is appropriate for textbook synthesis but cannot be answered by a single archive. Option 2 is unanswerable and trivial. Option 3 is normative, not historical. Option 1 is correctly scoped: it names a specific time range, connects available archival sources (rationing records, government correspondence, market registers) to a historically significant question, and is neither so narrow it tells us nothing nor so broad it cannot be answered."
+  explanation: "Option A is too broad for original research — it is appropriate for textbook synthesis but cannot be answered by a single archive. Option C is unanswerable and trivial. Option D is normative, not historical. Option B is correctly scoped: it names a specific time range, connects available archival sources (rationing records, government correspondence, market registers) to a historically significant question, and is neither so narrow it tells us nothing nor so broad it cannot be answered."
 
 - question: "A historian studying colonial subjects' responses to taxation uses only colonial administrative records as sources. What is the main methodological problem?"
   type: multiple-choice

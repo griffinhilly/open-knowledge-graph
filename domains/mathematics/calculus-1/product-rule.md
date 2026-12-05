@@ -48,7 +48,7 @@ Derive from the limit definition by adding and subtracting f(x+h)*g(x). Practice
     - "x³·eˣ"
     - "3x²·eˣ · x³·eˣ"
   answer: 0
-  explanation: "Applying the product rule with f = x³ and g = eˣ: f' = 3x² and g' = eˣ. The result is f'g + fg' = 3x²·eˣ + x³·eˣ. Option 1 is the 'just differentiate the first factor' error; option 2 is the 'just differentiate the second factor' error; option 3 multiplies the derivatives together — all three reflect the mistaken belief that (fg)' = f'g'."
+  explanation: "Applying the product rule with f = x³ and g = eˣ: f' = 3x² and g' = eˣ. The result is f'g + fg' = 3x²·eˣ + x³·eˣ. Option B is the 'just differentiate the first factor' error; option C is the 'just differentiate the second factor' error; option D multiplies the two terms instead of adding them — all three miss that the derivative is the sum f'g + fg'."
 
 - question: "The product rule is needed whenever you differentiate an expression involving multiplication."
   type: true-false

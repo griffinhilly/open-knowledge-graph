@@ -40,7 +40,7 @@ Classify points in a short set of equations, always dividing by the leading coef
     - "x = 0 is an irregular singular point, so no series solution exists near the origin."
     - "Power series must be centered at x = 1 to avoid the singularity at the origin."
   answer: 1
-  explanation: "For this equation, p(x) = 1/x and q(x) = 1/x². Check: (x − 0)·p(x) = x·(1/x) = 1 (analytic at 0); (x − 0)²·q(x) = x²·(1/x²) = 1 (analytic at 0). Both multiplied forms are analytic, so x = 0 is a regular singular point — not an ordinary point. The standard power series assumes analyticity of p and q at x₀, which fails here. The Frobenius method (assuming y = x^r·Σaₙxⁿ) is the right tool for regular singular points. Option 2 is wrong because the singularity is not irregular; option 3 misunderstands that shifting the center doesn't resolve a singularity."
+  explanation: "For this equation, p(x) = 1/x and q(x) = 1/x². Check: (x − 0)·p(x) = x·(1/x) = 1 (analytic at 0); (x − 0)²·q(x) = x²·(1/x²) = 1 (analytic at 0). Both multiplied forms are analytic, so x = 0 is a regular singular point — not an ordinary point. The standard power series assumes analyticity of p and q at x₀, which fails here. The Frobenius method (assuming y = x^r·Σaₙxⁿ) is the right tool for regular singular points. Option C is wrong because the singularity is not irregular; option D misunderstands that shifting the center doesn't resolve a singularity."
 
 - question: "For the ODE y'' + (3/x)y' + (1/x²)y = 0, classify x₀ = 0."
   type: multiple-choice
@@ -50,7 +50,7 @@ Classify points in a short set of equations, always dividing by the leading coef
     - "Irregular singular point — both p(x) and q(x) blow up at x = 0, making it worse than a regular singularity."
     - "Cannot be classified without knowing boundary or initial conditions."
   answer: 1
-  explanation: "The test for a regular singular point: compute (x − x₀)p(x) and (x − x₀)²q(x) and check analyticity at x₀. Here, x·(3/x) = 3 (a constant, definitely analytic) and x²·(1/x²) = 1 (also analytic). So x = 0 is a regular singular point. Option 2 is the common error: seeing that p and q blow up at x = 0 and concluding the singularity is 'irregular.' The key is not whether p and q blow up but whether the blow-up is mild enough for the multiplied forms to remain analytic. p(x) has at most a simple pole and q(x) has at most a double pole — exactly the regular singular threshold."
+  explanation: "The test for a regular singular point: compute (x − x₀)p(x) and (x − x₀)²q(x) and check analyticity at x₀. Here, x·(3/x) = 3 (a constant, definitely analytic) and x²·(1/x²) = 1 (also analytic). So x = 0 is a regular singular point. Option C is the common error: seeing that p and q blow up at x = 0 and concluding the singularity is 'irregular.' The key is not whether p and q blow up but whether the blow-up is mild enough for the multiplied forms to remain analytic. p(x) has at most a simple pole and q(x) has at most a double pole — exactly the regular singular threshold."
 
 - question: "Near an ordinary point x₀, a power series solution y = Σaₙ(x − x₀)ⁿ is guaranteed to converge in a neighborhood that extends at least as far as the nearest singular point."
   type: true-false

@@ -44,7 +44,7 @@ Use truth tables and real examples to see how each connective works. Practice bu
     - "n is odd AND n is negative"
     - "n is even OR n is positive"
   answer: 1
-  explanation: "By De Morgan's law, the negation of (P ∧ Q) is (¬P ∨ ¬Q) — the AND flips to OR, and each component is negated. Option 0 mistakenly keeps AND, which is ¬P ∧ ¬Q, a stronger claim that requires both to be false. The correct negation only requires that at least one condition fail — hence OR."
+  explanation: "By De Morgan's law, the negation of (P ∧ Q) is (¬P ∨ ¬Q) — the AND flips to OR, and each component is negated. Option A mistakenly keeps AND, which is ¬P ∧ ¬Q, a stronger claim that requires both to be false. The correct negation only requires that at least one condition fail — hence OR."
 
 - question: "Statement P is true and statement Q is also true. What is the truth value of P ∨ Q?"
   type: multiple-choice

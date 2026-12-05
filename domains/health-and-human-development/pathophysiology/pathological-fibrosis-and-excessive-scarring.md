@@ -53,7 +53,7 @@ Fibrosis is not scar tissue—it is active, ongoing collagen deposition. Not all
     - "Fibrosis is caused by excessive neutrophil infiltration during the inflammatory phase, while normal repair uses predominantly macrophages"
     - "Normal repair is driven by growth factors; fibrosis is driven by cytokines — the pathology is a change in the signaling molecule class"
   answer: 1
-  explanation: "The distinction is about resolution, not initiation. Both normal healing and fibrosis begin with myofibroblast activation and collagen deposition. The difference is that normal healing resolves: myofibroblasts apoptose, MMPs degrade excess matrix, and the scar matures. Fibrosis is wound healing that cannot stop — TGF-β continues to signal, myofibroblasts persist, and MMP production is suppressed. The collagen type distinction (option 0) is a secondary detail, not the core distinction."
+  explanation: "The distinction is about resolution, not initiation. Both normal healing and fibrosis begin with myofibroblast activation and collagen deposition. The difference is that normal healing resolves: myofibroblasts apoptose, MMPs degrade excess matrix, and the scar matures. Fibrosis is wound healing that cannot stop — TGF-β continues to signal, myofibroblasts persist, and MMP production is suppressed. The collagen type distinction (option A) is a secondary detail, not the core distinction."
 
 - question: "TGF-β1 is self-amplifying in fibrosis: it promotes myofibroblast differentiation, suppresses matrix metalloproteinases (blocking collagen degradation), and stimulates its own further secretion, creating a positive feedback loop."
   type: true-false

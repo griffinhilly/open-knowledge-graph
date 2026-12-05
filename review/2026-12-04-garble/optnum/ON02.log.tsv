@@ -1,0 +1,69 @@
+item	verdict	what_changed	basis
+N02-01	FIXED	"Option 1 (BER improves)" -> "Option B (BER improves)"; "Option 2 (bandwidth doubles)" -> "Option C (bandwidth doubles)"	0-based: index 1 = "Bit error rate improves", index 2 = "Required bandwidth doubles"; key is 0
+N02-02	FIXED	"Option 3 (50% correct)" -> "Option C (50% correct)"	1-based here (same file as N02-01 uses 0-based): the "roughly 50% of bits" option is index 2 (C); index 3 (D) is "phase-insensitive"
+N02-03	FIXED	"Option 1 reflects" -> "Option B reflects"	index 1 = "1.0 - always passes all frequencies to avoid distorting", matches the distortion description
+N02-04	FIXED	"(option 2)" -> "(option C)"	index 2 = "difference in enthalpy between inlet and outlet"; key 1
+N02-05	FIXED	"(option 0)" -> "(option A)"; "(option 2)" -> "(option C)"; "(option 3)" -> "(option D)"	index 0 = strictly stronger, 2 = proves Church-Turing thesis, 3 = solves halting problem; key 1
+N02-06	FIXED	"Options 2 and 3" -> "Options C and D"	index 2 = O(n log n) on TM too, index 3 = CT thesis guarantees same steps; both conflate computability with complexity; key 1
+N02-07	FIXED	"Option 2 is the most tempting" -> "Option C is the most tempting"	index 2 = "Nothing can be concluded about L" (reduction uninformative); key 1
+N02-08	FIXED	"Option 2 reverses" -> "Option C reverses"; "Option 0 confuses" -> "Option A confuses"	index 2 = f transforms instances of B into A (reversed direction); index 0 = oracle for B (Turing reducibility); key 1
+N02-09	FIXED	"Options 0 and 2" -> "Options A and C"	index 0 = full recovery, index 2 = normal acuity since optics corrected; key is index 1 so a 1-based reading would cite the key
+N02-10	FIXED	"options 0 and 3" -> "options A and D"	index 0 = cannot distinguish, index 3 = preferences only after 3 months (global incompetence); key is index 2 so 1-based would cite the key
+N02-11	FIXED	"Option 1 is wrong" -> "Option B is wrong"; "Option 2 is wrong" -> "Option C is wrong"	0-based forced: under 1-based "Option 1 is wrong" would be the key (A). FLAG: attribution is loose - B ("minimum safe intake") is the RDA-as-minimum misconception, not the EAR; C ("50% chance... average requirement") is the option that describes the EAR. Consider rewording so C carries the EAR remark
+N02-12	FIXED	"Option 0 is the classic" -> "Option A is the classic"	index 0 = "a calorie is a calorie"; key 1
+N02-13	FIXED	"Options 0 and 3" -> "Options A and D"; "option 2" -> "option C"	index 0 = steroids suppress TGF-beta from inflammatory cells, index 3 = stronger immunosuppressants would work (both inflammation-driven); index 2 = steroids promote epithelial regeneration; key 1
+N02-14	FIXED	"(option 0)" -> "(option A)"	index 0 = collagen type III vs type I; key 1
+N02-15	FIXED	"Option 0 misidentifies" -> "Option A misidentifies"	index 0 = "Bed nets = agent"; key 3
+N02-16	FIXED	"Option 0" -> "Option A"; "Option 2" -> "Option C"; "Option 3" -> "Option D"; "Option 1 is correctly scoped" -> "Option B is correctly scoped"	all four refs on the line are 0-based: index 0 = broad synthesis, 2 = breakfast, 3 = normative, 1 = grain supply (key 1)
+N02-17	FIXED	"Option 0" -> "Option A"; "Option 2" -> "Option C"; "Option 3" -> "Option D"	index 0 = sources unreliable, 2 = bias can be trained away, 3 = relativism; key 1
+N02-18	FIXED	"(option 0)" -> "(option A)"; "(option 2)" -> "(option C)"	index 0 = Assimilation, index 2 = Lenition; key 1
+N02-19	FIXED	"Option 0" -> "Option A"; "Option 1" -> "Option B"	index 0 = pattern-matching (usage-based), index 1 = parents correct errors; key 2
+N02-20	FIXED	"Option 1 has no capital" -> "Option D has no capital"; "Option 3 over-capitalizes" -> "Option C over-capitalizes"; "Option 4 has neither" -> "Option A has neither"	mapped by content: "neither capitalization nor ending punctuation" fits only index 0 (A: no capital, no period); "no capital at the start" (has period) is index 3 (D); over-capitalized is index 2 (C). The numbers fit a 1-based reading of an older order with A and D swapped
+N02-21	FIXED	"Option 0" -> "Option A"; "Options 2 and 3" -> "Options C and D"	index 0 = show endorses Walter, 2 = clearly evil eliminates ambiguity, 3 = never condemn; key 1
+N02-22	FIXED	"Options 0 and 3" -> "Options A and D"	"0" fixes the base: index 0 = invention is the mark of skill, index 3 = only pedagogical; key 1
+N02-23	FIXED	"Option 2 misunderstands" -> "Option C misunderstands"	index 2 = hidden poems extracted without interpretation; key 1
+N02-24	NO-CHANGE	none	"The other options (3+4, 2+3, 5+6)" quotes option contents, not option numbers
+N02-25	FIXED	"Option 0" -> "Option A"; "Options 2 and 3" -> "Options C and D"	index 0 = 17, 11, 8, 3 (greatest to least); indices 2 and 3 unordered; key 1
+N02-26	FIXED	"Option 0 is the classic confusion" -> "Option A is the classic confusion"	index 0 = "12 o'clock"; key 1
+N02-27	FIXED	"Option 2 is wrong" -> "Option C is wrong"	index 2 = "73 = 76"; key 1
+N02-28	FIXED	"Option 0 is the classic mistake" -> "Option A is the classic mistake"	index 0 = "Colder - 180 is less than 212"; key 1
+N02-29	FIXED	"option 2 (29)" -> "option C (29)"	index 2 = "29"; key 1
+N02-30	FIXED	"Option 2 gives" -> "Option C gives"; "Options 0 and 3" -> "Options A and D"	index 2 = 2 + (10-1) x 4 (the 10th term); indices 0 and 3 invalid formulas; key 1
+N02-31	FIXED	"(option 0)" -> "(option A)"; "gives option 1" -> "gives option B"	index 0 = e^(3x^2), index 1 = 3e^(3x^2); key 2
+N02-32	FIXED	"Option 1" -> "Option B"; "option 2" -> "option C"; "option 3" -> "option D"	key is 0 so 1-based is impossible; index 1 = 3x^2 e^x, 2 = x^3 e^x, 3 = the product. FLAG (minor): D is (3x^2 e^x)(x^3 e^x), the product of the two product-rule terms, not "the derivatives multiplied together" (f'g' = 3x^2 e^x = B); "all three reflect (fg)' = f'g'" strictly fits only B
+N02-33	FIXED	"Option 0 is the classic error" -> "Option A is the classic error"	index 0 = "All 3"; key 1
+N02-34	FIXED	"Option 2 is wrong" -> "Option C is wrong"; "option 3 misunderstands" -> "option D misunderstands"	index 2 = irregular singular point, index 3 = center at x = 1; key 1
+N02-35	FIXED	"Option 2 is the common error" -> "Option C is the common error"	index 2 = "Irregular singular point"; key 1
+N02-36	FIXED	"Option 2 (double-counting)" -> "Option C (double-counting)"	index 2 = double-counting; key 1
+N02-37	NO-CHANGE	none	"10 options (0-9)" means digit choices, not answer options; the line already cites Option A and Option C by letter
+N02-38	FIXED	"Option 0" -> "Option A"; "option 1" -> "option B"; "option 3" -> "option D"	index 0 = A->B->A->C->D, 1 = A->B->C->B->D, 3 = A->B->B->D; key 2
+N02-39	FIXED	"Option 0" -> "Option A"; "Option 2" -> "Option C"; "Option 3" -> "Option D"	index 0 = congruent, 2 = half as large, 3 = congruent and reflected; key 1
+N02-40	FIXED	"Option 0 mistakenly keeps AND" -> "Option A mistakenly keeps AND"	index 0 = "not even AND not positive"; key 1
+N02-41	FIXED	"Options 1, 2, and 3" -> "Options A, B, and C"	1-based: the wrong answers are indices 0 (6), 1 (8), 2 (15); key is index 3 (23), so 0-based would cite the key
+N02-42	FIXED	"Option 4 is wrong" -> "Option D is wrong"	1-based: index 3 = "df/dt computed by directly differentiating f with respect to t"; only 4 options
+N02-43	NO-CHANGE	none	"The option 1/4" names the option's value, not a position. FLAG: "1/4 is wrong because it ignores the green marbles" - ignoring green gives 4/7, not 1/4; the stated reasoning does not produce 1/4
+N02-44	FIXED	"Option 0 describes" -> "Option A describes"; "Option 1 confuses" -> "Option B confuses"	index 0 = I-V-I bass line (Bassbrechung), index 1 = surface melody; key 2
+N02-45	FIXED	"Option 2 executes" -> "Option C executes"; "Option 0" -> "Option A"; "Option 1" -> "Option B"; "Option 3" -> "Option D"	index 2 = the three-step example (key 2), 0 = awareness only, 1 = "think more carefully", 3 = colleague review
+N02-46	FIXED	"Option 0 confuses" -> "Option A confuses"	index 0 = essential means actually possessed; key 1
+N02-47	FIXED	"(option 2)" -> "(option C)"; "(option 3)" -> "(option D)"	index 2 = Instrumentalism, index 3 = Constructive empiricism; key 1
+N02-48	FIXED	"(option 2)" -> "(option C)"; "(option 0)" -> "(option A)"	index 2 = earned through talent (desert), index 0 = maximizes GDP (utilitarian); key 1
+N02-49	FIXED	"Option 0 and 1" -> "Option A and B"	indices 0 and 1 are the two "Yes" answers reducing authority to compliance; key 2; singular "Option" kept as written
+N02-50	FIXED	"Option 3 misidentifies" -> "Option D misidentifies"	index 3 = "Raz's account is consent-based"; key 1
+N02-51	FIXED	"Option 1 describes" -> "Option B describes"	index 1 = tax the transfers; key 0 so 1-based would cite the key
+N02-52	FIXED	"Option 0" -> "Option A"; "Option 1" -> "Option B"; "Option 2" -> "Option C"	index 0 = equal shares, 1 = maximize total welfare, 2 = just acquisition and transfer (Nozick); key 3
+N02-53	FIXED	"Option 0" -> "Option A"; "Option 3" -> "Option D"	index 0 = immediately at t=0, index 3 = depends on amplitude; key 1
+N02-54	NO-CHANGE	none	"option (2)" refers to the numbered possibilities (1)-(4) in the same short-answer text, not an answer option
+N02-55	FIXED	"Option 0" -> "Option A"; "Option 2" -> "Option C"; "Option 3" -> "Option D"	index 0 = Silicon, 2 = Neither, 3 = same temperature; key 1
+N02-56	FIXED	"(option 3)" -> "(option D)"; "Option 0 would result" -> "Option A would result"	inline list: index 3 = "0.5 + 0.5i", index 0 = "0.25"; key 1
+N02-57	FIXED	"Option 0" -> "Option A"; "option 2" -> "option C"; "option 3" -> "option D"	index 0 = chi approaches zero, 2 = chi constant (no field), 3 = chi decreases; key 1
+N02-58	FIXED	"Option 3 is the key misconception" -> "Option D is the key misconception"; "Option 0 confuses" -> "Option A confuses"	index 3 = T2 = T1 because Q = 0, index 0 = T1/8; key 1
+N02-59	FIXED	"option 3 misunderstands" -> "option D misunderstands"	index 3 = graded-index eliminates cladding; key 1
+N02-60	FIXED	"Option 1 is the geometric-optics intuition" -> "Option B is the geometric-optics intuition"	index 1 = complete darkness matching the geometric shadow; key 0
+N02-61	FIXED	"Option 0 describes" -> "Option A describes"	index 0 = current cost of comparable replacement; key 2
+N02-62	FIXED	"Options 0 and 2" -> "Options A and C"	index 0 = covers all weather damage, index 2 = covered up to dwelling limit; key 1
+N02-63	FIXED	"Option 1 is the last resort" -> "Option B is the last resort"; "option 3 escalates" -> "option D escalates"	0-based: "option 3 escalates prematurely" fits only index 3 (call exterminator); 1-based would make it the key (index 2). Option 1 is then index 1 (ant bait), which matches the explanation's "targeted chemical treatment as a last resort". A (broad-spectrum spray) is left undiscussed
+N02-64	FIXED	"Option 0 reverses" -> "Option A reverses"; "Option 3 confuses" -> "Option D confuses"	index 0 = born with more cortex, index 3 = more peripheral nerve endings; key 1
+N02-65	FIXED	"Option 3 confuses" -> "Option D confuses"; "Option 2 (due process)" -> "Option C (due process)"	index 3 = social contract, index 2 = due process; key 1
+N02-66	FIXED	"Option 0" -> "Option A"; "Option 2" -> "Option C"; "Option 3" -> "Option D"	index 0 = positive right, 2 = procedural right only, 3 = natural right exclusively; key 1
+N02-67	FIXED	"Option 0 confuses" -> "Option A confuses"; "option 2 imports" -> "option C imports"	index 0 = different actual experiences, index 2 = one account more accurate; key 1
+N02-68	FIXED	"(option 0)" -> "(option A)"; "(option 1)" -> "(option B)"; "(option 3)" -> "(option D)"	index 0 = Mimetic, 1 = Normative, 3 = Structural functionalism; key 2

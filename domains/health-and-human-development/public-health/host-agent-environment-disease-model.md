@@ -43,7 +43,7 @@ Assuming the model applies equally to all diseases—some are primarily agent-dr
     - "Bed nets = environment; vaccine = host; draining water = agent"
     - "Bed nets = environment; vaccine = host; draining water = environment"
   answer: 3
-  explanation: "Bed nets reduce contact between host and vector — they modify the physical environment that enables transmission. The vaccine builds host immunity, directly targeting host susceptibility. Draining standing water eliminates mosquito breeding habitat, also an environmental intervention. Both bed nets and drainage target the environment (transmission conditions); the vaccine targets the host. Option 0 misidentifies bed nets as targeting the agent (the parasite itself), which they do not — they intercept the vector in the environment."
+  explanation: "Bed nets reduce contact between host and vector — they modify the physical environment that enables transmission. The vaccine builds host immunity, directly targeting host susceptibility. Draining standing water eliminates mosquito breeding habitat, also an environmental intervention. Both bed nets and drainage target the environment (transmission conditions); the vaccine targets the host. Option A misidentifies bed nets as targeting the agent (the parasite itself), which they do not — they intercept the vector in the environment."
 
 - question: "During the 1918 influenza pandemic, young adults died at higher rates than the elderly, despite the elderly being generally more vulnerable to respiratory illness. The host-agent-environment triad best explains this because:"
   type: multiple-choice

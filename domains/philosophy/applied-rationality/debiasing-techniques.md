@@ -67,7 +67,7 @@ CFAR (the Center for Applied Rationality) systematized many of these techniques 
     - "Noticing you are estimating a project timeline (recognition), looking up how long similar past projects actually took (technique: reference class), then adjusting your estimate based on that base rate (external check)"
     - "Asking a colleague to review your plan without providing them any specific analytical framework"
   answer: 2
-  explanation: "Option 2 executes all three steps explicitly: recognizing the situation (timeline estimation = planning fallacy territory), applying the specific technique (reference class forecasting — looking at base rates for similar projects), and verifying against an external check (comparing to the base rate data). Option 0 is awareness without technique. Option 1 is vague intent without a specific procedure. Option 3 involves social review but without the targeted countermeasure for the active bias."
+  explanation: "Option C executes all three steps explicitly: recognizing the situation (timeline estimation = planning fallacy territory), applying the specific technique (reference class forecasting — looking at base rates for similar projects), and verifying against an external check (comparing to the base rate data). Option A is awareness without technique. Option B is vague intent without a specific procedure. Option D involves social review but without the targeted countermeasure for the active bias."
 
 - question: "A person who has practiced the 'considering the opposite' technique for confirmation bias will automatically apply it in most future decision contexts without deliberate effort."
   type: true-false

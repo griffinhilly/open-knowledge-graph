@@ -49,7 +49,7 @@ Draw the homunculus distortion deliberately — making hands enormous and the to
     - "Primary cortex grows new neurons in response to practice, increasing its overall volume"
     - "The homunculus is simply different for musicians because their fingers have more peripheral nerve endings"
   answer: 1
-  explanation: "This is a demonstration of cortical plasticity — the ability of cortical maps to reorganize based on experience. Cortical territory is not fixed at birth; areas used frequently and with high precision recruit more neurons and expand their representation over time. Studies of musicians, Braille readers, and taxi drivers all confirm this principle. Option 0 reverses the causation. Option 3 confuses peripheral receptor density (a fixed anatomical property) with central cortical organization (which is plastic)."
+  explanation: "This is a demonstration of cortical plasticity — the ability of cortical maps to reorganize based on experience. Cortical territory is not fixed at birth; areas used frequently and with high precision recruit more neurons and expand their representation over time. Studies of musicians, Braille readers, and taxi drivers all confirm this principle. Option A reverses the causation. Option D confuses peripheral receptor density (a fixed anatomical property) with central cortical organization (which is plastic)."
 
 - question: "A patient has a stroke affecting primary somatosensory cortex (S1) over the right hand region. A second patient has damage to parietal association cortex. How would their deficits most likely differ?"
   type: multiple-choice

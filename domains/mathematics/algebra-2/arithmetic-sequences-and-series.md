@@ -41,7 +41,7 @@ Start with pattern recognition: identify common differences. Derive the nth term
     - "29"
     - "21"
   answer: 1
-  explanation: "a_8 = 5 + (8−1)(3) = 5 + 21 = 26. The formula uses (n−1) because you apply the common difference one fewer time than the term number — you start at a_1 before adding any d. The most tempting wrong answer is option 2 (29), which comes from computing 5 + 8(3) and adding d eight times instead of seven. A quick check: a_2 = 5+3 = 8, a_3 = 11, a_4 = 14… a_8 = 26."
+  explanation: "a_8 = 5 + (8−1)(3) = 5 + 21 = 26. The formula uses (n−1) because you apply the common difference one fewer time than the term number — you start at a_1 before adding any d. The most tempting wrong answer is option C (29), which comes from computing 5 + 8(3) and adding d eight times instead of seven. A quick check: a_2 = 5+3 = 8, a_3 = 11, a_4 = 14… a_8 = 26."
 
 - question: "A sequence starts at 2 with a common difference of 4. Which expression correctly gives the sum of the first 10 terms?"
   type: multiple-choice
@@ -51,7 +51,7 @@ Start with pattern recognition: identify common differences. Derive the nth term
     - "2 + (10−1) × 4"
     - "10 × (2 + 10 × 4) / 2"
   answer: 1
-  explanation: "The sum formula is S_n = (n/2)(2a_1 + (n−1)d). With n=10, a_1=2, d=4: S_10 = (10/2)(4 + 36) = 5 × 40 = 200. Option 2 gives the 10th *term* a_10 = 2 + 9×4 = 38, not the sum — a classic confusion between the nth term formula and the sum formula. Options 0 and 3 are not valid formulas for either quantity."
+  explanation: "The sum formula is S_n = (n/2)(2a_1 + (n−1)d). With n=10, a_1=2, d=4: S_10 = (10/2)(4 + 36) = 5 × 40 = 200. Option C gives the 10th *term* a_10 = 2 + 9×4 = 38, not the sum — a classic confusion between the nth term formula and the sum formula. Options A and D are not valid formulas for either quantity."
 
 - question: "An arithmetic sequence and a geometric sequence can both exhibit a regular, predictable pattern, so you must check whether the pattern is additive or multiplicative to distinguish them."
   type: true-false

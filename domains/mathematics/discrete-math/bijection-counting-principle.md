@@ -40,7 +40,7 @@ Start with C(4,1) = C(4,3): list the four 1-element subsets of {1,2,3,4} beside 
     - "Use double-counting: count the number of ways to choose a k-subset by two different methods"
     - "Argue by symmetry that choosing k items is equivalent to choosing n−k items by inspection"
   answer: 1
-  explanation: "The bijection proof — sending each k-subset to its complement — is a function that pairs every k-element subset with exactly one (n−k)-element subset, with no leftovers. This is a bijection, so the two collections must be the same size. The algebraic proof shows the identity holds; the bijection proof reveals WHY — the two sets are genuinely the same collection of objects, viewed from opposite sides. Option 2 (double-counting) would count one set in two ways; bijection establishes a correspondence between two different sets."
+  explanation: "The bijection proof — sending each k-subset to its complement — is a function that pairs every k-element subset with exactly one (n−k)-element subset, with no leftovers. This is a bijection, so the two collections must be the same size. The algebraic proof shows the identity holds; the bijection proof reveals WHY — the two sets are genuinely the same collection of objects, viewed from opposite sides. Option C (double-counting) would count one set in two ways; bijection establishes a correspondence between two different sets."
 
 - question: "Two finite sets A and B are claimed to have the same cardinality. Which of the following is sufficient proof?"
   type: multiple-choice

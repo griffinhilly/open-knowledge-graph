@@ -46,7 +46,7 @@ Work through the trickle-down logic: when does inequality benefit the worst off,
     - "CEOs have earned it through superior talent and hard work"
     - "A majority agreed to it under conditions of fairness"
   answer: 1
-  explanation: "The difference principle is not a desert-based principle (option 2) and not utilitarian (option 0). It permits inequalities only when those inequalities leave the least advantaged better off than they would be under a more equal arrangement. The incentive effect — higher pay attracts better executives whose decisions raise wages at the bottom — is the canonical justification. If the inequality fails that test, it is unjust by Rawlsian lights regardless of merit."
+  explanation: "The difference principle is not a desert-based principle (option C) and not utilitarian (option A). It permits inequalities only when those inequalities leave the least advantaged better off than they would be under a more equal arrangement. The incentive effect — higher pay attracts better executives whose decisions raise wages at the bottom — is the canonical justification. If the inequality fails that test, it is unjust by Rawlsian lights regardless of merit."
 
 - question: "G.A. Cohen argues that Rawls's incentive-based defense of inequality is internally inconsistent. Which of the following best captures Cohen's critique?"
   type: multiple-choice

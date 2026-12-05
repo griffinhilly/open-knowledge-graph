@@ -40,7 +40,7 @@ Motivate by showing that the limit definition yields e^x back. Compare with othe
     - "6x·e^(3x²)"
     - "3x²·e^(3x²)"
   answer: 2
-  explanation: "By the chain rule, d/dx[e^(g(x))] = e^(g(x))·g'(x). Here g(x) = 3x², so g'(x) = 6x. Therefore d/dx[e^(3x²)] = 6x·e^(3x²). Forgetting the chain rule factor gives just e^(3x²) (option 0). Using 3 instead of 6 (from differentiating x² as x) gives option 1."
+  explanation: "By the chain rule, d/dx[e^(g(x))] = e^(g(x))·g'(x). Here g(x) = 3x², so g'(x) = 6x. Therefore d/dx[e^(3x²)] = 6x·e^(3x²). Forgetting the chain rule factor gives just e^(3x²) (option A). Using 3 instead of 6 (from differentiating x² as x) gives option B."
 
 - question: "The derivative of 2^x is the same as the derivative of e^x because both are exponential functions."
   type: true-false

@@ -50,7 +50,7 @@ Compress air (γ = 1.4) reversibly and adiabatically from 300 K to one tenth of 
     - "T₂ = T₁/2 — temperature drops by the square root of the volume ratio"
     - "T₂ = T₁ — temperature is unchanged because Q = 0"
   answer: 1
-  explanation: "Using TV^(γ−1) = constant: T₂ = T₁(V₁/V₂)^(γ−1) = T₁(1/8)^(2/3) = T₁/4. Option 3 is the key misconception — Q = 0 means no heat flows, but work is still done by the expanding gas, which decreases internal energy and hence temperature. Option 0 confuses the volume ratio with the temperature ratio directly, ignoring the γ−1 exponent."
+  explanation: "Using TV^(γ−1) = constant: T₂ = T₁(V₁/V₂)^(γ−1) = T₁(1/8)^(2/3) = T₁/4. Option D is the key misconception — Q = 0 means no heat flows, but work is still done by the expanding gas, which decreases internal energy and hence temperature. Option A confuses the volume ratio with the temperature ratio directly, ignoring the γ−1 exponent."
 
 - question: "In a reversible adiabatic process, the work done by the gas equals the decrease in its internal energy."
   type: true-false

@@ -37,7 +37,7 @@ Treat the thermometer as an up-and-down number line. Before each reading, learne
     - "The same as boiling — 180 is close enough to 212 to be treated as equal"
     - "You cannot compare these temperatures because one is Celsius and one is Fahrenheit"
   answer: 1
-  explanation: "The key is to compare within the same scale. On the Celsius scale, water boils at 100°C. Since 180°C is 80 degrees above that, it is significantly hotter than boiling water. Option 0 is the classic mistake: comparing 180°C to 212°F directly, as if they were on the same scale. You must always compare Fahrenheit to Fahrenheit and Celsius to Celsius — the anchor points (0°C = freezing, 100°C = boiling) are what let you interpret Celsius temperatures without converting."
+  explanation: "The key is to compare within the same scale. On the Celsius scale, water boils at 100°C. Since 180°C is 80 degrees above that, it is significantly hotter than boiling water. Option A is the classic mistake: comparing 180°C to 212°F directly, as if they were on the same scale. You must always compare Fahrenheit to Fahrenheit and Celsius to Celsius — the anchor points (0°C = freezing, 100°C = boiling) are what let you interpret Celsius temperatures without converting."
 
 - question: "A thermometer shows tick marks between 60°F and 70°F with 10 equal spaces dividing that interval. At which temperature does the 7th tick mark from 60°F fall?"
   type: multiple-choice

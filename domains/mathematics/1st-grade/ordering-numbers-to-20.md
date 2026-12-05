@@ -50,7 +50,7 @@ Spread out cards for 17, 3, 11 and 8, and build each number as a cube tower besi
     - "3, 11, 8, 17"
     - "8, 3, 17, 11"
   answer: 1
-  explanation: "Least to greatest means starting with the smallest value and stepping up to the largest — like climbing stairs. The smallest of the four numbers is 3, then 8, then 11, then 17. Option 0 is greatest to least (the reverse). Options 2 and 3 are not in any consistent order."
+  explanation: "Least to greatest means starting with the smallest value and stepping up to the largest — like climbing stairs. The smallest of the four numbers is 3, then 8, then 11, then 17. Option A is greatest to least (the reverse). Options C and D are not in any consistent order."
 
 - question: "A student says that 20 always comes last in any ordered list because it has two digits. Is the student's reasoning correct?"
   type: multiple-choice

@@ -46,7 +46,7 @@ The Ursatz (original form) is the deepest level of musical structure in Schenker
     - "A stepwise descending line in the background from the structural head tone to scale-degree 1"
     - "A series of ascending arpeggios that generate the harmonic content of the piece"
   answer: 2
-  explanation: "Option 0 describes the Bassbrechung (bass arpeggiation), not the Urlinie. Option 1 confuses the foreground melody with the Urlinie, which is a background-level abstraction — it may not correspond to any single audible melody. The Urlinie is specifically the stepwise descent from the structural head tone (scale-degree 3̂, 5̂, or 8̂) down to scale-degree 1, visible only after stripping away foreground embellishments. It is the upper-voice component of the Ursatz background."
+  explanation: "Option A describes the Bassbrechung (bass arpeggiation), not the Urlinie. Option B confuses the foreground melody with the Urlinie, which is a background-level abstraction — it may not correspond to any single audible melody. The Urlinie is specifically the stepwise descent from the structural head tone (scale-degree 3̂, 5̂, or 8̂) down to scale-degree 1, visible only after stripping away foreground embellishments. It is the upper-voice component of the Ursatz background."
 
 - question: "The Urlinie can begin on any scale degree as long as it descends by step to scale-degree 1."
   type: true-false

@@ -36,7 +36,7 @@ Carbohydrates, proteins, and fats provide 4, 4, and 9 kcal/gram respectively, bu
     - "Person B gains more body fat, because the body prioritizes building protein stores, which then convert to fat."
     - "Neither gains body fat, since excess fat and protein are excreted rather than stored."
   answer: 1
-  explanation: "Protein's thermic effect of food (TEF) is ~20–30%, meaning 100–150 kcal of a 500 kcal protein intake is spent just processing it. De novo lipogenesis (converting carbohydrate or protein to fat) also carries a ~25% energy cost for carbs. Dietary fat, by contrast, converts to body fat with ~96% efficiency — almost no TEF. So equal caloric intakes from fat vs. protein produce meaningfully different net energy storage. Option 0 is the classic 'calories in, calories out' misconception that ignores metabolic fate differences."
+  explanation: "Protein's thermic effect of food (TEF) is ~20–30%, meaning 100–150 kcal of a 500 kcal protein intake is spent just processing it. De novo lipogenesis (converting carbohydrate or protein to fat) also carries a ~25% energy cost for carbs. Dietary fat, by contrast, converts to body fat with ~96% efficiency — almost no TEF. So equal caloric intakes from fat vs. protein produce meaningfully different net energy storage. Option A is the classic 'calories in, calories out' misconception that ignores metabolic fate differences."
 
 - question: "After a meal high in both carbohydrates and fat, why is dietary fat disproportionately deposited into adipose tissue?"
   type: multiple-choice

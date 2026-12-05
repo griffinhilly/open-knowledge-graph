@@ -41,7 +41,7 @@ Choose a short non-literary text, such as a product label or a news paragraph, a
     - "Found poets do in fact write new words; they substantially modify the source text's language."
     - "Found poetry's value is primarily pedagogical — it helps poets develop technique but isn't a legitimate final art form."
   answer: 1
-  explanation: "Found poetry makes explicit a principle that underlies all poetry: meaning is produced through selection, isolation, and arrangement, not just through composing new words. The found poet's skill is the same skill all poets use — recognizing when language earns the pressure of poetic framing. 'He was found at 6 a.m. in a field / his shoes still tied' reads differently as two lines with white space than as a clause in a report. That difference is produced by the poet's craft choices — lineation, pause, isolation — not by the words themselves. Options 0 and 3 assume invention is the only valid form of poetic labor."
+  explanation: "Found poetry makes explicit a principle that underlies all poetry: meaning is produced through selection, isolation, and arrangement, not just through composing new words. The found poet's skill is the same skill all poets use — recognizing when language earns the pressure of poetic framing. 'He was found at 6 a.m. in a field / his shoes still tied' reads differently as two lines with white space than as a clause in a report. That difference is produced by the poet's craft choices — lineation, pause, isolation — not by the words themselves. Options A and D assume invention is the only valid form of poetic labor."
 
 - question: "Erasure poetry is conceptually interesting as an act of intertextuality because:"
   type: multiple-choice
@@ -51,7 +51,7 @@ Choose a short non-literary text, such as a product label or a news paragraph, a
     - "It proves that all texts contain hidden poems that can be extracted without interpretation."
     - "The source text provides rhythm and meter that the found poem inherits directly."
   answer: 1
-  explanation: "Erasure poetry doesn't simply extract a poem and discard the source — the source remains present as a partially legible ghost, and that presence is meaningful. An erasure of a government war report that surfaces words like 'dust,' 'daughters,' and 'silence' is commenting on the original through what it finds within it. The tension between the original text's stated purpose and the poem's excavated meaning is part of the work. Option 2 misunderstands erasure as a neutral excavation — what the poet 'finds' is shaped by interpretive choices about what to reveal."
+  explanation: "Erasure poetry doesn't simply extract a poem and discard the source — the source remains present as a partially legible ghost, and that presence is meaningful. An erasure of a government war report that surfaces words like 'dust,' 'daughters,' and 'silence' is commenting on the original through what it finds within it. The tension between the original text's stated purpose and the poem's excavated meaning is part of the work. Option C misunderstands erasure as a neutral excavation — what the poet 'finds' is shaped by interpretive choices about what to reveal."
 
 - question: "In erasure poetry, the choice of what to obscure is as much a poetic decision as the choice of what to reveal — absence creates meaning in the same way omission does in compressed poetry."
   type: true-false

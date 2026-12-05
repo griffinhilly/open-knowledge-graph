@@ -41,7 +41,7 @@ Do the single spin-½ paramagnet first. With Z = 2cosh(βμh), you get ⟨M⟩ =
     - "χ remains constant because no external field has been applied"
     - "χ decreases because an ordered ferromagnet is harder to magnetize by a small field"
   answer: 1
-  explanation: "The fluctuation-dissipation theorem gives χ = ⟨(ΔM)²⟩ / (k_BT). As fluctuations diverge near the critical temperature, so does χ — the material becomes extremely easy to magnetize, with small applied fields producing large responses. Option 0 confuses the ordered state (below T_c) with the critical point (at T_c); option 2 ignores that equilibrium fluctuations encode response to perturbations without requiring any perturbation to be applied; option 3 inverts the correct physics."
+  explanation: "The fluctuation-dissipation theorem gives χ = ⟨(ΔM)²⟩ / (k_BT). As fluctuations diverge near the critical temperature, so does χ — the material becomes extremely easy to magnetize, with small applied fields producing large responses. Option A confuses the ordered state (below T_c) with the critical point (at T_c); option C ignores that equilibrium fluctuations encode response to perturbations without requiring any perturbation to be applied; option D inverts the correct physics."
 
 - question: "The thermodynamic identity C_P − C_V = TVα²/κ_T (relating heat capacities, thermal expansion, and compressibility) is best understood as:"
   type: multiple-choice

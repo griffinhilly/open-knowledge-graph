@@ -45,7 +45,7 @@ Draw a figure and its dilation from a center point using rays and a scale factor
     - "The image is half as large and reflected over the x-axis"
     - "The image is congruent and reflected, since the negative sign creates a reflection without size change"
   answer: 1
-  explanation: "A negative scale factor combines scaling and reflection through the center. |k| = 2 doubles each point's distance from the origin, so the image is twice as large — similar to, not congruent with, the original. The negative sign places every image point on the opposite side of O from its preimage, producing a 180° rotation effect. Option 0 confuses magnitude with congruence. Option 2 has the size backwards (|−2| = 2, not 1/2). Option 3 incorrectly claims congruence."
+  explanation: "A negative scale factor combines scaling and reflection through the center. |k| = 2 doubles each point's distance from the origin, so the image is twice as large — similar to, not congruent with, the original. The negative sign places every image point on the opposite side of O from its preimage, producing a 180° rotation effect. Option A confuses magnitude with congruence. Option C has the size backwards (|−2| = 2, not 1/2). Option D incorrectly claims congruence."
 
 - question: "Point P is 5 units from the center of dilation. After a dilation with k = 3/4, how far is P' from the center, and what happened to the angle measure at P?"
   type: multiple-choice

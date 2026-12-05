@@ -46,7 +46,7 @@ Start from molecular orbital formation in diatomic molecules (bonding + antibond
     - "Neither — band gaps permanently prevent both materials from ever conducting"
     - "They transition at the same temperature because both are Group 14 elements with similar crystal structures"
   answer: 1
-  explanation: "Thermal excitation promotes electrons across the band gap. A smaller gap (Ge, 0.67 eV) is bridged at lower temperatures than a larger gap (Si, 1.1 eV), so germanium becomes conducting first. Option 0 reverses the logic. Option 2 confuses insulators (large gap, e.g., diamond ~5.5 eV) with semiconductors — semiconductor conductivity increases strongly with temperature precisely because thermal energy bridges the gap. Option 3 ignores the quantitative gap difference."
+  explanation: "Thermal excitation promotes electrons across the band gap. A smaller gap (Ge, 0.67 eV) is bridged at lower temperatures than a larger gap (Si, 1.1 eV), so germanium becomes conducting first. Option A reverses the logic. Option C confuses insulators (large gap, e.g., diamond ~5.5 eV) with semiconductors — semiconductor conductivity increases strongly with temperature precisely because thermal energy bridges the gap. Option D ignores the quantitative gap difference."
 
 - question: "What is the fundamental criterion that determines whether a solid is a metal, insulator, or semiconductor in band theory?"
   type: multiple-choice

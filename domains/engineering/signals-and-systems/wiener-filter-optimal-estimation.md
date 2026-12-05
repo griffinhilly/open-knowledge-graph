@@ -39,7 +39,7 @@ The Wiener filter minimizes mean-square error for linear estimation, with optima
     - "0.5 — the filter treats signal and noise symmetrically by averaging them equally"
     - "10 — the filter amplifies the signal to overcome the noise floor"
   answer: 0
-  explanation: "With uncorrelated signal and noise, H_opt(ω) = S_ss/(S_ss + S_nn) = 100/(100+900) = 0.1. The filter passes only 10% of input at this frequency because noise accounts for 90% of the total power there. This is frequency-by-frequency SNR weighting in action: where noise dominates, the filter suppresses heavily; where signal dominates, H → 1. Option 1 reflects a misconception about distortion — the goal is not to avoid distortion but to minimize mean-square error, which sometimes means heavily attenuating a frequency band."
+  explanation: "With uncorrelated signal and noise, H_opt(ω) = S_ss/(S_ss + S_nn) = 100/(100+900) = 0.1. The filter passes only 10% of input at this frequency because noise accounts for 90% of the total power there. This is frequency-by-frequency SNR weighting in action: where noise dominates, the filter suppresses heavily; where signal dominates, H → 1. Option B reflects a misconception about distortion — the goal is not to avoid distortion but to minimize mean-square error, which sometimes means heavily attenuating a frequency band."
 
 - question: "Why is the non-causal Wiener filter unsuitable for real-time signal processing applications?"
   type: multiple-choice

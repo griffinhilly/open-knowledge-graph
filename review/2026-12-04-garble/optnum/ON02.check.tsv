@@ -1,0 +1,69 @@
+item	final	note
+N02-01	OK	B = BER improves, C = bandwidth doubles; key A; rest of line unchanged
+N02-02	OK	"(50% correct)" names index 2 = C; D is "phase-insensitive", so the original 3 was 1-based; C is right
+N02-03	OK	B = 1.0 "avoid distorting", matches the distortion remark
+N02-04	OK	C = enthalpy difference
+N02-05	OK	A = strictly stronger, C = proves Church-Turing, D = halting problem
+N02-06	OK	C = O(n log n) on TM too, D = CT thesis same steps; both conflate computability with complexity
+N02-07	OK	C = "Nothing can be concluded"
+N02-08	OK	C = B-into-A (reversed), A = oracle for B (Turing reducibility)
+N02-09	OK	A = full recovery, C = normal acuity since optics fixed; 1-based would cite the key
+N02-10	OK	A = cannot distinguish, D = preferences only after 3 months; 1-based would cite the key
+N02-11	OK	B, C mapping right (1-based would cite key A). FLAG confirmed and fixed by checker: C (50% chance, average requirement) is the EAR, B is the minimum-threshold reading; line now reads "Option C is wrong — that would describe the EAR, not the RDA. Option B is wrong too — the RDA is not the lowest intake that prevents deficiency."
+N02-12	OK	A = "a calorie is a calorie"
+N02-13	OK	A = steroids suppress TGF-beta from inflammatory cells, D = stronger immunosuppressants (both inflammation-driven); C = steroids promote regeneration
+N02-14	OK	A = collagen type III vs I
+N02-15	OK	A = "Bed nets = agent"
+N02-16	OK	A broad, B grain supply (key), C breakfast, D normative
+N02-17	OK	A = sources unreliable, C = bias trained away, D = relativism
+N02-18	OK	A = Assimilation, C = Lenition
+N02-19	OK	A = pattern-matching (usage-based), B = parents correct errors
+N02-20	OK	content mapping verified: A has no capital and no period (only option fitting "neither"), D has no capital but has a period, C over-capitalizes; a straight 1-based reading would make "Option 4 has neither... punctuation" false for D; all three statements now true
+N02-21	OK	A = show endorses Walter, C = clearly evil, D = never condemned
+N02-22	OK	A = invention is the mark of skill, D = only pedagogical; "0" fixes the base
+N02-23	OK	C = hidden poems extracted without interpretation
+N02-24	NO-CHANGE	confirmed: "(3+4, 2+3, 5+6)" quotes option contents; no option number on the line
+N02-25	OK	A = 17, 11, 8, 3 (reverse); C and D unordered
+N02-26	OK	A = "12 o'clock"
+N02-27	OK	C = "73 = 76"
+N02-28	OK	A = "Colder — 180 is less than 212"
+N02-29	OK	C = 29
+N02-30	OK	C = 2 + (10−1) × 4 (the 10th term); A and D invalid
+N02-31	OK	A = e^(3x²), B = 3e^(3x²)
+N02-32	OK	B = 3x²eˣ, C = x³eˣ, D = the product (key A, so 1-based impossible). FLAG confirmed and fixed by checker: f'g' = 3x²eˣ (= B), so D is not "the derivatives multiplied" and C/D do not equal f'g'; tail now reads "option D multiplies the two terms instead of adding them — all three miss that the derivative is the sum f'g + fg'."
+N02-33	OK	A = "All 3"
+N02-34	OK	C = irregular singular point, D = center at x = 1
+N02-35	OK	C = irregular singular point
+N02-36	OK	C = double-counting
+N02-37	NO-CHANGE	confirmed: "10 options (0–9)" means digit choices; line already cites Options A and C by letter
+N02-38	OK	A repeats A, B repeats B, D = A→B→B→D
+N02-39	OK	A = congruent, C = half as large, D = congruent and reflected
+N02-40	OK	A = "not even AND not positive"
+N02-41	OK	1-based confirmed: key is D (23); A = 6 (multiplying), B = 8, C = 15 (one branch each); 0-based would cite the key
+N02-42	OK	1-based confirmed: only 4 options; D = "∂f/∂t, directly differentiating f with respect to t" matches "no direct dependence on t"
+N02-43	NO-CHANGE	confirmed: "the option 1/4" names a value, not a position. FLAG confirmed and fixed by checker: ignoring green gives 4/7, not 1/4; reason now reads "because the denominator must count all 10 marbles, not 4". Human may prefer to change the distractor to 4/7 instead
+N02-44	OK	A = I–V–I bass line (Bassbrechung), B = surface melody
+N02-45	OK	C = three-step example (key), A = awareness only, B = think more carefully, D = colleague review
+N02-46	OK	A = "essential means actually possessed"
+N02-47	OK	C = Instrumentalism, D = Constructive empiricism
+N02-48	OK	C = earned through talent (desert), A = maximizes GDP (utilitarian)
+N02-49	OK	A and B are the two "Yes" answers; singular "Option" kept as written
+N02-50	OK	D = consent-based
+N02-51	OK	B = tax the transfers; key A so 1-based would cite the key
+N02-52	OK	A = equal shares, B = maximize total welfare, C = Nozick acquisition/transfer
+N02-53	OK	A = immediately at t=0, D = depends on amplitude
+N02-54	NO-CHANGE	confirmed: short-answer item; "option (2)" refers to the numbered possibilities (1)–(4) in the same answer text
+N02-55	OK	A = Silicon, C = Neither, D = same temperature
+N02-56	OK	inline list: D = "0.5 + 0.5i", A = "0.25"
+N02-57	OK	A = χ approaches zero, C = χ constant, D = χ decreases
+N02-58	OK	D = T₂ = T₁ (Q = 0), A = T₁/8
+N02-59	OK	D = graded-index eliminates cladding
+N02-60	OK	B = complete darkness (geometric shadow); key A
+N02-61	OK	A = current cost of comparable replacement
+N02-62	OK	A = covers all weather damage, C = covered up to dwelling limit
+N02-63	OK	D = call exterminator (1-based "3" would be the key C); B = ant bait = "targeted chemical treatment"
+N02-64	OK	A = born with more cortex, D = more peripheral nerve endings
+N02-65	OK	D = social contract, C = due process
+N02-66	OK	A = positive right, C = procedural only, D = natural right exclusively
+N02-67	OK	A = different actual experiences, C = one account more accurate
+N02-68	OK	A = Mimetic, B = Normative, D = Structural functionalism

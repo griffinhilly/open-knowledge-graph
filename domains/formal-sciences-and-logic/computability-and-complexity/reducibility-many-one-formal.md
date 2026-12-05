@@ -37,7 +37,7 @@ A language A is many-one reducible to B (A ≤_m B) if there is a computable fun
     - "Nothing can be concluded about L; the reduction only tells us about A_TM's relationship to L"
     - "L is undecidable only if L also reduces many-one back to A_TM"
   answer: 1
-  explanation: "The key transfer property: if A ≤_m B and A is undecidable, then B must be undecidable. Proof by contrapositive — if L were decidable, compose the reduction function f with L's decider to decide A_TM. Since A_TM is not decidable, neither can L be. Option 2 is the most tempting wrong answer: it suggests the reduction is uninformative, but the *direction* A_TM ≤_m L (A_TM maps into L) is precisely what propagates undecidability upward to L. Only if the reduction went the other way (L ≤_m A_TM) would we learn nothing new about L."
+  explanation: "The key transfer property: if A ≤_m B and A is undecidable, then B must be undecidable. Proof by contrapositive — if L were decidable, compose the reduction function f with L's decider to decide A_TM. Since A_TM is not decidable, neither can L be. Option C is the most tempting wrong answer: it suggests the reduction is uninformative, but the *direction* A_TM ≤_m L (A_TM maps into L) is precisely what propagates undecidability upward to L. Only if the reduction went the other way (L ≤_m A_TM) would we learn nothing new about L."
 
 - question: "In the many-one reduction A ≤_m B via function f, what does f do?"
   type: multiple-choice
@@ -47,7 +47,7 @@ A language A is many-one reducible to B (A ≤_m B) if there is a computable fun
     - "f transforms instances of B into instances of A, allowing A to be solved using B's structure"
     - "f accepts strings in A and rejects strings not in A, using the same steps a B-decider would use"
   answer: 1
-  explanation: "The reduction function f maps from A to B: it takes any string w (an instance of A) and produces f(w) (an instance of B) satisfying w ∈ A iff f(w) ∈ B. This is a one-way translation that preserves the yes/no membership answer. Option 2 reverses the direction — it describes B ≤_m A, which is a different and unrelated reduction. Option 0 confuses many-one reducibility with Turing reducibility (oracle computation). The function f is purely a translator; it does not decide A on its own."
+  explanation: "The reduction function f maps from A to B: it takes any string w (an instance of A) and produces f(w) (an instance of B) satisfying w ∈ A iff f(w) ∈ B. This is a one-way translation that preserves the yes/no membership answer. Option C reverses the direction — it describes B ≤_m A, which is a different and unrelated reduction. Option A confuses many-one reducibility with Turing reducibility (oracle computation). The function f is purely a translator; it does not decide A on its own."
 
 - question: "The reduction function f in A ≤_m B must be total — it must halt and produce output for every input string w, including strings not in A."
   type: true-false

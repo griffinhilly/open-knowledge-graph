@@ -43,7 +43,7 @@ Teach one or two rules at a time. Model writing with the rule applied, then with
     - "'I Went To The Store And Bought Apples.'"
     - "'i went to the store and bought apples.'"
   answer: 1
-  explanation: "This sentence has proper capitalization (beginning of sentence and proper nouns) and ends with a period. Option 1 has no capital at the start. Option 3 over-capitalizes. Option 4 has neither proper capitalization nor ending punctuation. Capitalization and punctuation follow specific rules, not random use."
+  explanation: "This sentence has proper capitalization (beginning of sentence and proper nouns) and ends with a period. Option D has no capital at the start. Option C over-capitalizes. Option A has neither proper capitalization nor ending punctuation. Capitalization and punctuation follow specific rules, not random use."
 
 - question: "Why does punctuation affect the meaning of a sentence? Give an example."
   type: multiple-choice

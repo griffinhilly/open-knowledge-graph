@@ -39,7 +39,7 @@ That moral ambiguity is pessimism; that readers require a clear villain; that co
     - "Walter White is actually not morally ambiguous because his later actions are clearly evil, which eliminates ambiguity."
     - "Complex antagonists must never be condemned — moral ambiguity means all judgments are suspended."
   answer: 1
-  explanation: "The central effect of moral ambiguity is not sympathy for wrong actions but the prevention of comfortable distance. When an antagonist's logic is comprehensible — built from recognizably human desires — the reader cannot simply dismiss them as a monster and feel resolved. The discomfort of understanding someone doing terrible things is more morally demanding than the relief of condemnation. Option 0 misidentifies sympathy with endorsement. Options 2 and 3 represent opposite misreadings: that unambiguous evil precludes complexity, and that complexity requires suspending all judgment."
+  explanation: "The central effect of moral ambiguity is not sympathy for wrong actions but the prevention of comfortable distance. When an antagonist's logic is comprehensible — built from recognizably human desires — the reader cannot simply dismiss them as a monster and feel resolved. The discomfort of understanding someone doing terrible things is more morally demanding than the relief of condemnation. Option A misidentifies sympathy with endorsement. Options C and D represent opposite misreadings: that unambiguous evil precludes complexity, and that complexity requires suspending all judgment."
 
 - question: "Javert in Les Misérables is considered morally complex (rather than simply villainous) because:"
   type: multiple-choice

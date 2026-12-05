@@ -33,7 +33,7 @@ IPF involves recurrent alveolar epithelial injury with aberrant wound healing, m
     - "Sound, because corticosteroids promote alveolar epithelial cell regeneration and reepithelization."
     - "Flawed, but only because corticosteroids are insufficiently potent — stronger immunosuppressants would work."
   answer: 1
-  explanation: "The defining insight of IPF pathophysiology is that inflammation is a secondary feature, not the driver. The primary event is recurrent injury to type II alveolar epithelial cells (AT2 cells) with failure of normal wound resolution — driven by chronically elevated TGF-β and myofibroblast persistence, not by ongoing immune cell activity. This is why corticosteroids, which work in many inflammatory lung diseases, are ineffective in IPF. Options 0 and 3 both assume inflammation is the primary mechanism; option 2 misunderstands what corticosteroids do."
+  explanation: "The defining insight of IPF pathophysiology is that inflammation is a secondary feature, not the driver. The primary event is recurrent injury to type II alveolar epithelial cells (AT2 cells) with failure of normal wound resolution — driven by chronically elevated TGF-β and myofibroblast persistence, not by ongoing immune cell activity. This is why corticosteroids, which work in many inflammatory lung diseases, are ineffective in IPF. Options A and D both assume inflammation is the primary mechanism; option C misunderstands what corticosteroids do."
 
 - question: "What makes myofibroblasts in IPF particularly destructive compared to fibroblasts in normal wound healing?"
   type: multiple-choice

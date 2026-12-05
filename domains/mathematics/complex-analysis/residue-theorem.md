@@ -41,7 +41,7 @@ Forgetting the factor 2πi; it comes from the integral formula for a simple pole
     - "1 — only z=1+i lies inside since it is closest to the center"
     - "0 — none of the singularities lie exactly at the center z=1"
   answer: 1
-  explanation: "The residue theorem sums only over singularities enclosed by the contour. |0−1|=1 < 1.5, so z=0 is inside. |1+i−1|=|i|=1 < 1.5, so z=1+i is inside. |3−1|=2 > 1.5, so z=3 is outside. Option 0 is the classic error: position relative to the contour, not mere existence, determines which singularities contribute."
+  explanation: "The residue theorem sums only over singularities enclosed by the contour. |0−1|=1 < 1.5, so z=0 is inside. |1+i−1|=|i|=1 < 1.5, so z=1+i is inside. |3−1|=2 > 1.5, so z=3 is outside. Option A is the classic error: position relative to the contour, not mere existence, determines which singularities contribute."
 
 - question: "A student correctly computes Res(f, 1) + Res(f, −2) for a function with poles at z=1 and z=−2, both enclosed by the contour γ. The student announces this sum as the value of ∮_γ f(z) dz. What is missing?"
   type: multiple-choice

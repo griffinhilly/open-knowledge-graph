@@ -44,7 +44,7 @@ That possible worlds are metaphysically remote abstract objects. That anything l
     - "P is a necessary truth that applies to all objects, not just x"
     - "P is a property x would have regardless of circumstances, but only in worlds similar to the actual world"
   answer: 1
-  explanation: "On the possible worlds framework, a property is essential to an object just in case that object has it in every world where the object exists. Option 0 confuses essential with actual — an object can have many actual properties that are merely accidental (it has them in this world but could have lacked them). An accidental property is one the object has in the actual world but lacks in some possible world. The distinction essential/accidental corresponds precisely to all-worlds vs. some-world."
+  explanation: "On the possible worlds framework, a property is essential to an object just in case that object has it in every world where the object exists. Option A confuses essential with actual — an object can have many actual properties that are merely accidental (it has them in this world but could have lacked them). An accidental property is one the object has in the actual world but lacks in some possible world. The distinction essential/accidental corresponds precisely to all-worlds vs. some-world."
 
 - question: "Consider the claim 'It is possibly true that 7 is even.' How does the possible worlds framework evaluate this?"
   type: multiple-choice

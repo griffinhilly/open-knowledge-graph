@@ -46,7 +46,7 @@ Work with simple normalized wavefunctions (Gaussian, square) and compute probabi
   type: multiple-choice
   options: ["0.25", "0.50", "1.0", "0.5 + 0.5i"]
   answer: 1
-  explanation: "|ψ|² = ψ*ψ = (0.5)² + (0.5)² = 0.25 + 0.25 = 0.50. The complex value of ψ itself (option 3) cannot be a probability; only the squared modulus yields a real, non-negative probability density. Option 0 would result from squaring only the real part and ignoring the imaginary part."
+  explanation: "|ψ|² = ψ*ψ = (0.5)² + (0.5)² = 0.25 + 0.25 = 0.50. The complex value of ψ itself (option D) cannot be a probability; only the squared modulus yields a real, non-negative probability density. Option A would result from squaring only the real part and ignoring the imaginary part."
 
 - question: "If a valid wavefunction ψ(x) is doubled everywhere to give 2ψ(x), the physical predictions of the theory remain unchanged."
   type: true-false

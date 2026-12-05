@@ -43,7 +43,7 @@ Work out which rays a fiber accepts. With core n = 1.48 and cladding n = 1.46, t
     - "Step-index multimode fiber; the sharp index boundary provides stronger total internal reflection than graded designs"
     - "Graded-index fiber; its continuously varying refractive index eliminates the need for cladding altogether"
   answer: 1
-  explanation: "Single-mode fiber is the universal choice for long-haul links because its tiny core (~8–10 μm) permits only one propagation mode, eliminating modal dispersion entirely. Multimode fibers support many ray paths that arrive at different times, spreading pulses over long distances until the signal becomes unreadable. Graded-index reduces (but does not eliminate) this spreading and suits campus-length runs. All fiber types require cladding — option 3 misunderstands the basic design."
+  explanation: "Single-mode fiber is the universal choice for long-haul links because its tiny core (~8–10 μm) permits only one propagation mode, eliminating modal dispersion entirely. Multimode fibers support many ray paths that arrive at different times, spreading pulses over long distances until the signal becomes unreadable. Graded-index reduces (but does not eliminate) this spreading and suits campus-length runs. All fiber types require cladding — option D misunderstands the basic design."
 
 - question: "What causes modal dispersion in a step-index multimode fiber?"
   type: multiple-choice

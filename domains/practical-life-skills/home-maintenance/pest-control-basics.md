@@ -38,7 +38,7 @@ Identify the pest accurately before treating — ant bait for the wrong species 
     - "Find and eliminate the food, water, and entry points attracting the ants"
     - "Call a professional exterminator immediately"
   answer: 2
-  explanation: "IPM follows a clear hierarchy: prevention first (eliminate attractants and entry points), then mechanical control (traps, barriers), then targeted chemical treatment as a last resort. The most effective first step is changing the environment — sealing food, fixing leaks, caulking gaps — because it addresses why the ants are there, not just the individual ants. Option 1 is the last resort, not the first; option 3 escalates prematurely for a common household ant problem."
+  explanation: "IPM follows a clear hierarchy: prevention first (eliminate attractants and entry points), then mechanical control (traps, barriers), then targeted chemical treatment as a last resort. The most effective first step is changing the environment — sealing food, fixing leaks, caulking gaps — because it addresses why the ants are there, not just the individual ants. Option B is the last resort, not the first; option D escalates prematurely for a common household ant problem."
 
 - question: "You spray insecticide throughout a room to eliminate cockroaches. Two weeks later, cockroaches appear in a nearby room. What does this most likely illustrate?"
   type: multiple-choice
