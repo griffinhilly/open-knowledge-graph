@@ -28,13 +28,13 @@ status: validated
 # Ischemia and Reperfusion Injury Pathophysiology
 
 ## Core Idea
-Ischemia deprives tissues of oxygen, forcing reliance on anaerobic glycolysis, ATP depletion, loss of ion gradient maintenance, and cellular swelling (cytotoxic edema). Reperfusion restores oxygen but paradoxically causes additional injury through reactive oxygen species (ROS) generation by mitochondria and NADPH oxidase, calcium overload-induced cardiomyocyte dysfunction, and activation of resident macrophages releasing inflammatory mediators. The tissue damage from reperfusion can exceed ischemic damage alone, particularly in short ischemia times.
+Ischemia deprives tissues of oxygen, forcing reliance on anaerobic glycolysis, ATP depletion, loss of ion gradient maintenance, and cellular swelling (cytotoxic edema). Reperfusion restores oxygen but paradoxically causes additional injury through reactive oxygen species (ROS) generation by mitochondria and NADPH oxidase, calcium overload-induced cardiomyocyte dysfunction, and activation of resident macrophages releasing inflammatory mediators. In experimental models reperfusion injury may account for a large share of final infarct size, yet prompt reperfusion still saves more tissue than it costs.
 
 ## How It's Best Learned
 Study the temporal sequence of changes during ischemia (ATP depletion, sodium accumulation, cell swelling) and reperfusion (ROS burst, calcium influx, inflammation). Understand ischemic preconditioning as an adaptive response. Consider therapeutic targets (antioxidants, calcium blockers, reperfusion protocols).
 
 ## Common Misconceptions
-Longer ischemia time always causes worse outcome—actually, sudden reperfusion after brief ischemia causes disproportionate injury due to ROS generation. Ischemic preconditioning appears paradoxical but reflects upregulation of cellular protective mechanisms.
+Restoring blood flow simply ends the injury—actually, reperfusion adds its own injury through ROS generation, although earlier reperfusion still limits total damage. Ischemic preconditioning appears paradoxical but reflects upregulation of cellular protective mechanisms.
 
 ## Questions
 
@@ -43,11 +43,11 @@ Longer ischemia time always causes worse outcome—actually, sudden reperfusion 
   type: multiple-choice
   options:
     - "The student is correct; reperfusion itself causes no further damage once flow is restored"
-    - "Reperfusion causes additional injury through reactive oxygen species bursts, calcium overload, and inflammatory activation — potentially exceeding ischemic damage in brief ischemia cases"
+    - "Reperfusion causes additional injury through reactive oxygen species bursts, calcium overload, and inflammatory activation — adding to the damage even though reopening the artery still saves tissue overall"
     - "Reperfusion is harmful only if ischemia lasted longer than 60 minutes"
     - "The main reperfusion risk is re-occlusion of the artery, not a biochemical injury response"
   answer: 1
-  explanation: "Reperfusion paradoxically triggers a second wave of injury. Mitochondria damaged by ischemia and calcium-loaded produce a burst of reactive oxygen species when oxygen returns. pH normalization — which was protective during ischemia because low pH inhibits the mitochondrial permeability transition pore (mPTP) — now causes the mPTP to open, collapsing mitochondrial membrane potential and triggering apoptosis. Resident macrophages activate, recruiting neutrophils that amplify oxidant injury. In cases of brief ischemia, this reperfusion injury can actually exceed the ischemic damage that occurred before flow was restored."
+  explanation: "Reperfusion paradoxically triggers a second wave of injury. Mitochondria damaged by ischemia and calcium-loaded produce a burst of reactive oxygen species when oxygen returns. pH normalization — which was protective during ischemia because low pH inhibits the mitochondrial permeability transition pore (mPTP) — now causes the mPTP to open, collapsing mitochondrial membrane potential and triggering apoptosis. Resident macrophages activate, recruiting neutrophils that amplify oxidant injury. In experimental models this reperfusion injury may account for a large share of final infarct size, which makes it a treatment target, though prompt reperfusion remains the net benefit."
 
 - question: "During ischemia, intracellular pH falls due to anaerobic glycolysis. Why does this low pH, counterintuitively, protect the cell during ischemia — and why does pH normalization at reperfusion cause harm?"
   type: multiple-choice
@@ -59,10 +59,10 @@ Longer ischemia time always causes worse outcome—actually, sudden reperfusion 
   answer: 1
   explanation: "The mPTP is a large pore in the inner mitochondrial membrane that, when open, collapses the mitochondrial membrane potential and releases pro-apoptotic factors like cytochrome c. During ischemia, the accumulation of protons (falling pH) holds the mPTP closed — a paradoxical protection against cell death. When reperfusion restores oxygen and pH normalizes, this inhibition is lost: the mPTP opens in a cell that is already calcium-loaded and oxidatively stressed, triggering apoptosis in cells that had survived the ischemic phase. This is why the timing and conditions of reperfusion matter, not just the fact of reperfusion."
 
-- question: "Longer ischemia duration generally results in greater total tissue damage than shorter ischemia with reperfusion."
+- question: "Because reperfusion itself injures tissue, a brief period of ischemia followed by reperfusion usually causes more total tissue damage than a longer period of ischemia."
   type: true-false
   answer: false
-  explanation: "This is a key misconception. Brief ischemia followed by sudden reperfusion can cause disproportionately severe injury because reperfusion injury is substantial when cells are still viable enough to undergo the biochemical cascade (ROS burst, mPTP opening, inflammatory activation). In prolonged ischemia, cells may already be committed to necrosis before reperfusion occurs, so the reperfusion component is relatively less significant. The relationship between ischemia duration and total injury is nonlinear — there is an important period of 'reversible' ischemic injury where reperfusion causes maximum additional harm."
+  explanation: "This overstates the reperfusion paradox. Reperfusion injury is real: the ROS burst, mPTP opening and inflammatory activation can kill cells that survived the ischemic phase, and the cascade needs cells that are still viable enough to undergo it. In prolonged ischemia, cells may already be committed to necrosis before reperfusion occurs, so the reperfusion component is relatively less significant. But total injury still grows with ischemia duration: the longer flow is interrupted, the more tissue dies before it returns. Brief ischemia followed by reperfusion may cause only reversible dysfunction (myocardial stunning), and earlier reperfusion salvages more tissue — the basis of the 'time is muscle' rule. Reperfusion injury is a reason to refine how flow is restored, not to delay restoring it."
 
 - question: "Ischemic preconditioning — brief, repetitive ischemic episodes before a sustained ischemic insult — reduces total tissue injury by upregulating cellular protective mechanisms such as heat shock proteins, antioxidant enzymes, and survival kinases."
   type: true-false
@@ -77,7 +77,7 @@ Longer ischemia time always causes worse outcome—actually, sudden reperfusion 
 
 ## Explainer
 
-You already understand from your cell injury prerequisite that cells have a hierarchy of vulnerability: when ATP falls, ion pumps fail, and cells swell. You also know that not all cellular damage leads to death — cells can reverse injury if the insult is removed in time. Ischemia-reperfusion injury challenges this intuition: restoring blood flow after ischemia often makes things worse, not better. This paradox — that the cure can extend the disease — is one of the most clinically important concepts in pathophysiology.
+You already understand from your cell injury prerequisite that cells have a hierarchy of vulnerability: when ATP falls, ion pumps fail, and cells swell. You also know that not all cellular damage leads to death — cells can reverse injury if the insult is removed in time. Ischemia-reperfusion injury challenges this intuition: restoring blood flow after ischemia adds injury of its own, even though prompt reperfusion still saves tissue overall. This paradox — that the cure can extend the disease — is one of the most clinically important concepts in pathophysiology.
 
 During **ischemia**, the sequence is predictable. ATP depletion begins within seconds of flow interruption. Na⁺/K⁺-ATPase stops working, and sodium floods into the cell. To compensate, the Na⁺/H⁺ exchanger exports protons (formed from anaerobic glycolysis), which drives more sodium in. Calcium follows through the Na⁺/Ca²⁺ exchanger, accumulating in the cytoplasm and mitochondria. Cells swell (cytotoxic edema), mitochondria depolarize, and if ischemia persists long enough, the cell commits to necrosis. Cardiomyocytes and neurons — the cells most dependent on continuous aerobic metabolism — begin dying within minutes.
 

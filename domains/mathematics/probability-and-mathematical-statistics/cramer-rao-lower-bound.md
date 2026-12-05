@@ -60,10 +60,10 @@ Compute the bound and an estimator's variance side by side. For n Poisson(λ) ob
   answer: true
   explanation: "The CRLB as stated bounds the variance of UNBIASED estimators. Biased estimators are not constrained by it: by introducing bias, an estimator can reduce variance below 1/I(θ) — this is the bias-variance tradeoff. For example, a shrinkage estimator or a James-Stein estimator can achieve lower mean squared error than any unbiased estimator by accepting some bias. The CRLB tells us the best achievable variance among estimators that commit to unbiasedness."
 
-- question: "An estimator that achieves variance exactly equal to 1/I(θ) for most finite sample sizes should be the MLE."
+- question: "Because the MLE is asymptotically efficient, it is unbiased and attains the Cramér-Rao bound 1/I(θ) exactly at every finite sample size."
   type: true-false
   answer: false
-  explanation: "Achieving the CRLB exactly means the estimator is the UMVUE (Uniformly Minimum Variance Unbiased Estimator), not necessarily the MLE. The MLE is asymptotically efficient — it achieves the bound in the limit as n → ∞ — but for finite samples, the MLE may exceed the bound. In exponential family distributions, the sufficient statistic achieves the CRLB exactly (e.g., sample mean for normal μ), and this statistic coincides with the MLE in these cases — but the key property is that it is a linear function of the score, not that it is the MLE per se."
+  explanation: "Asymptotic efficiency is a large-sample property: the MLE's variance approaches 1/I(θ) as n → ∞, but at finite n the MLE can be biased and can have variance above the bound. For an exponential distribution with rate λ, the MLE 1/X̄ has mean nλ/(n − 1), so it is biased at every finite n. The bound is attained exactly only in special cases, where the estimator is a linear function of the score, T − θ = c(θ)S — as with the sample mean for a normal μ, which is the UMVUE. When an unbiased estimator does attain the bound, it coincides with the MLE under regularity conditions (set θ to the MLE, where the score is zero), so the implication runs from 'attains the bound' to 'is the MLE', not the other way."
 
 - question: "Explain what Fisher information captures about a statistical model, and why a higher Fisher information leads to a lower Cramér-Rao lower bound."
   type: short-answer

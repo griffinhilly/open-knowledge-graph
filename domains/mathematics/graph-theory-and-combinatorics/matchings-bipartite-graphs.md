@@ -60,7 +60,7 @@ Visualize small bipartite graphs and manually find maximum matchings using augme
 - question: "If two matchings in a graph have the same cardinality, then both must be maximum matchings."
   type: true-false
   answer: false
-  explanation: "Two matchings can share the same size without either being maximum. For example, in a path graph A–1–B–2–C–3, the matching {(A,1), (C,3)} and the matching {(1,B)} both have different sizes, but consider a graph with multiple components: each component might support non-maximum matchings of equal size without either reaching the global maximum. Matching cardinality equality says nothing about optimality — you must verify the absence of augmenting paths to confirm maximality."
+  explanation: "Two matchings can share the same size without either being maximum. For example, in the path graph A–1–B–2–C–3, the matchings {(A,1)} and {(C,3)} both have size 1, but neither is maximum: {(A,1), (B,2), (C,3)} has size 3. Matching cardinality equality says nothing about optimality — you must verify the absence of augmenting paths to confirm maximality."
 
 - question: "What is an augmenting path in the context of bipartite matching, and why does finding one always allow you to increase the size of the current matching?"
   type: short-answer

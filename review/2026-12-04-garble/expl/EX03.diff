@@ -1,0 +1,385 @@
+diff --git a/domains/formal-sciences-and-logic/propositional-and-predicate-logic/decidability-and-undecidability.md b/domains/formal-sciences-and-logic/propositional-and-predicate-logic/decidability-and-undecidability.md
+index 02f3300a3..7526300d4 100644
+--- a/domains/formal-sciences-and-logic/propositional-and-predicate-logic/decidability-and-undecidability.md
++++ b/domains/formal-sciences-and-logic/propositional-and-predicate-logic/decidability-and-undecidability.md
+@@ -60,10 +60,10 @@ Study the decidability of propositional logic and contrast with the undecidabili
+   answer: true
+   explanation: "A propositional formula has finitely many propositional variables. The truth table for n variables has exactly 2ⁿ rows — a finite number. Evaluating all rows is a mechanical procedure that always terminates. If every row gives True, the formula is a tautology; otherwise it is not. This is the canonical example of a decidable logic: no open cases, no infinite searches, guaranteed termination with a correct yes-or-no answer for every input formula."
+ 
+-- question: "If a formal theory is undecidable, it should also be inconsistent — that is, it derives proofs of both a sentence and its negation."
++- question: "If a formal theory is undecidable, it must also be inconsistent — that is, it derives proofs of both a sentence and its negation."
+   type: true-false
+   answer: false
+-  explanation: "Undecidability and inconsistency are completely independent properties. An undecidable theory lacks a uniform algorithm for deciding all sentences; an inconsistent theory derives a contradiction (proves both φ and ¬φ). First-order arithmetic is undecidable (Church's theorem) but consistent — it does not prove contradictions. Conversely, an inconsistent theory trivially 'proves' every sentence, making it degenerate but not in a useful sense of 'decidable.' The two properties do not entail each other in either direction."
++  explanation: "Undecidability and inconsistency are different properties. An undecidable theory lacks a uniform algorithm for deciding all sentences; an inconsistent theory derives a contradiction (proves both φ and ¬φ). First-order arithmetic is undecidable (Church's theorem) but consistent — it does not prove contradictions. In fact the link runs the other way: an inconsistent theory proves every sentence, so the trivial algorithm that always answers 'theorem' decides it. Every inconsistent theory is therefore decidable, which means every undecidable theory must be consistent."
+ 
+ - question: "Explain what it means for a theory to be undecidable, without implying that nothing within the theory can be proved."
+   type: short-answer
+diff --git a/domains/formal-sciences-and-logic/propositional-and-predicate-logic/propositional-soundness-completeness.md b/domains/formal-sciences-and-logic/propositional-and-predicate-logic/propositional-soundness-completeness.md
+index 274b17519..6b183b2dd 100644
+--- a/domains/formal-sciences-and-logic/propositional-and-predicate-logic/propositional-soundness-completeness.md
++++ b/domains/formal-sciences-and-logic/propositional-and-predicate-logic/propositional-soundness-completeness.md
+@@ -53,10 +53,10 @@ Prove soundness first by structural induction on derivations. Then study the com
+   answer: 1
+   explanation: "Soundness goes from syntax to semantics: if you can derive φ (⊢ φ), then φ is logically valid (⊨ φ). It says the proof system never proves falsehoods. Completeness goes from semantics to syntax: if φ is logically valid (⊨ φ), then it is provable (⊢ φ). It says the proof system never misses a truth. The two directions are converses, not the same claim."
+ 
+-- question: "A proof system for propositional logic that includes most valid natural deduction rules plus additional rules that derive some non-tautologies is very likely to be complete."
++- question: "A proof system for propositional logic that includes all valid natural deduction rules plus additional rules that derive some non-tautologies is still sound, because every valid rule it contains preserves truth."
+   type: true-false
+   answer: false
+-  explanation: "Adding rules that derive non-tautologies breaks soundness — the system can now prove formulas that are not valid. A system can only be meaningfully 'complete' if it is also sound; an unsound system trivially 'proves' everything (including contradictions) and the notion of completeness loses its meaning. Completeness is only a virtue in the context of a sound system."
++  explanation: "Adding rules that derive non-tautologies breaks soundness — the system can now prove formulas that are not valid. Soundness is a property of the whole system: one rule that yields a non-tautology is enough to break it, however many valid rules sit beside it. The system does stay complete, since its natural deduction rules still prove every tautology, but completeness without soundness is of little worth: the system no longer separates valid formulas from invalid ones. Completeness is only a virtue in the context of a sound system."
+ 
+ - question: "Why is it necessary to prove both soundness AND completeness, rather than just one of them?"
+   type: short-answer
+diff --git a/domains/formal-sciences-and-logic/set-theory/axiom-of-choice-and-well-ordering-equivalence.md b/domains/formal-sciences-and-logic/set-theory/axiom-of-choice-and-well-ordering-equivalence.md
+index 44d622d37..566be8d3e 100644
+--- a/domains/formal-sciences-and-logic/set-theory/axiom-of-choice-and-well-ordering-equivalence.md
++++ b/domains/formal-sciences-and-logic/set-theory/axiom-of-choice-and-well-ordering-equivalence.md
+@@ -47,10 +47,10 @@ The Axiom of Choice, the Well-Ordering Theorem, and Zorn's Lemma are logically e
+   answer: 1
+   explanation: "The proof constructs the poset of all partial choice functions — functions defined on some subcollection that pick one element from each set in that subcollection — ordered by extension (f ≤ g when g extends f to more sets). Every chain of partial choice functions has an upper bound (take the union, which is still a valid partial choice function). Zorn's Lemma then gives a maximal partial choice function. A maximality argument finishes the proof: if this maximal function were undefined on some set in the collection, you could extend it by picking one element from that set, contradicting maximality. So it must be defined on the entire collection — it is a full choice function."
+ 
+-- question: "The Axiom of Choice, the Well-Ordering Theorem, and Zorn's Lemma are most provable from the other axioms of ZFC without assuming any of them."
++- question: "The Axiom of Choice, the Well-Ordering Theorem, and Zorn's Lemma are all provable from the other axioms of ZFC without assuming any of them."
+   type: true-false
+   answer: false
+-  explanation: "All three are equivalent to each other within ZFC — meaning each implies the other two — but none can be proved from the remaining ZFC axioms alone. The independence of AC from ZFC was established by Gödel (AC is consistent with ZFC) and Cohen (its negation is also consistent with ZFC). This means you can do set theory in which AC holds or in which it fails; neither leads to contradiction. Mathematicians who work without AC (constructivists, for instance) must avoid all three equivalent forms, including Zorn's Lemma and the Well-Ordering Theorem."
++  explanation: "All three are equivalent to each other over ZF (ZFC without Choice) — meaning each implies the other two — but none can be proved from the remaining ZFC axioms alone. The independence of AC from ZF was established by Gödel (AC is consistent with ZF) and Cohen (its negation is also consistent with ZF). This means you can do set theory in which AC holds or in which it fails; neither leads to contradiction. Mathematicians who work without AC (constructivists, for instance) must avoid all three equivalent forms, including Zorn's Lemma and the Well-Ordering Theorem."
+ 
+ - question: "Because AC, Well-Ordering, and Zorn's Lemma are all equivalent, a proof using Zorn's Lemma is more constructive — it shows how to build the maximal element — than a proof using AC directly."
+   type: true-false
+diff --git a/domains/formal-sciences-and-logic/set-theory/cantor-set-example-uncountable.md b/domains/formal-sciences-and-logic/set-theory/cantor-set-example-uncountable.md
+index edb566123..71cf5b50a 100644
+--- a/domains/formal-sciences-and-logic/set-theory/cantor-set-example-uncountable.md
++++ b/domains/formal-sciences-and-logic/set-theory/cantor-set-example-uncountable.md
+@@ -59,10 +59,10 @@ Construct the first few iterations visually. Show that points remaining have ter
+   answer: true
+   explanation: "Both parts are true and together make the Cantor set paradoxical. 'Nowhere dense' means every open interval (a, b) ⊂ [0,1] contains points not in the Cantor set — in fact, it contains an entire removed middle-third interval. Yet the Cantor set bijects with {0,1}^ℕ and has the same cardinality as [0,1] itself. This shows that 'size' in the sense of density (containing an interval) is completely decoupled from 'size' in the sense of cardinality. A set can be simultaneously nowhere dense and uncountable."
+ 
+-- question: "Since the Cantor construction removes intervals whose lengths sum to 1 — equal to the full length of [0,1] — the Cantor set is expected to be empty."
++- question: "Since the Cantor construction removes intervals whose lengths sum to 1 — equal to the full length of [0,1] — the Cantor set must be empty."
+   type: true-false
+   answer: false
+-  explanation: "Measure zero means zero total length, not zero points. Points are dimensionless and do not contribute to measure. The removed intervals are open (they exclude their endpoints), and the Cantor set consists of all points not in any removed interval. Endpoints of removed intervals are countably many, but the Cantor set also contains irrational points like 1/4 (whose ternary expansion 0.020202... uses only digits 0 and 2). Removing intervals that collectively cover the 'length' of a set does not remove all points."
++  explanation: "Measure zero means zero total length, not zero points. Points are dimensionless and do not contribute to measure. The removed intervals are open (they exclude their endpoints), and the Cantor set consists of all points not in any removed interval. Endpoints of removed intervals are countably many, but the Cantor set also contains points that are never endpoints, like 1/4 (a rational number whose ternary expansion 0.020202... uses only digits 0 and 2). Removing intervals that collectively cover the 'length' of a set does not remove all points."
+ 
+ - question: "Explain why the Cantor set having measure zero does not contradict it being uncountable. What does this reveal about the relationship between measure and cardinality?"
+   type: short-answer
+diff --git a/domains/formal-sciences-and-logic/set-theory/ordinal-numbers-definition-and-order.md b/domains/formal-sciences-and-logic/set-theory/ordinal-numbers-definition-and-order.md
+index 4693767a5..f74620345 100644
+--- a/domains/formal-sciences-and-logic/set-theory/ordinal-numbers-definition-and-order.md
++++ b/domains/formal-sciences-and-logic/set-theory/ordinal-numbers-definition-and-order.md
+@@ -60,10 +60,10 @@ Study small ordinals: 0 = ∅, 1 = {0}, 2 = {0,1}, 3 = {0,1,2}. Visualize ω as
+   answer: true
+   explanation: "This is the elegant economy of von Neumann ordinals: 0 = ∅, 1 = {0}, 2 = {0, 1}, and n < m simply means n ∈ m. Every ordinal is the set of all smaller ordinals, so the 'less than' relation is built into the set structure itself. This is not a coincidence — it is a deliberate design choice that makes ordinals self-contained mathematical objects with their order encoded internally rather than added on separately."
+ 
+-- question: "Two sets with the same cardinality generally have the same ordinal number, because ordinals and cardinals both measure the 'size' of sets."
++- question: "Two sets with the same cardinality always have the same ordinal number, because ordinals and cardinals both measure the 'size' of sets."
+   type: true-false
+   answer: false
+-  explanation: "Ordinals capture order type; cardinals capture size. The sets {0, 1, 2, ...} (order type ω) and {0, 1, 2, ..., ω} (order type ω + 1) have the same cardinality (both countably infinite) but different ordinals. Even for finite sets, every 3-element set has the same cardinality, but {a, b, c} ordered differently gives different order types — though for finite well-orderings, cardinality and ordinal happen to coincide. The distinction matters crucially in the transfinite setting."
++  explanation: "Ordinals capture order type; cardinals capture size. The sets {0, 1, 2, ...} (order type ω) and {0, 1, 2, ..., ω} (order type ω + 1) have the same cardinality (both countably infinite) but different ordinals. For finite sets the two notions coincide: every well-ordering of a 3-element set {a, b, c}, in whatever order, has order type 3. The distinction only appears, and matters crucially, in the transfinite setting."
+ 
+ - question: "Explain why ordinals capture 'order type' rather than just 'size,' and give a concrete example of two infinite sets that have the same cardinality but different ordinal structure."
+   type: short-answer
+diff --git a/domains/formal-sciences-and-logic/set-theory/singular-cardinals.md b/domains/formal-sciences-and-logic/set-theory/singular-cardinals.md
+index 0f64988bb..d4c672f78 100644
+--- a/domains/formal-sciences-and-logic/set-theory/singular-cardinals.md
++++ b/domains/formal-sciences-and-logic/set-theory/singular-cardinals.md
+@@ -60,10 +60,10 @@ Verify that ℵ₁, ℵ₂, and ℵ_{ω₁} are regular (their cofinality equals
+   answer: true
+   explanation: "A cardinal κ is regular when cf(κ) = κ. For ℵ₁: any collection of countably many cardinals each less than ℵ₁ (i.e., countable cardinals) has union at most countable. So no sequence of length ≤ ℵ₀ can be cofinal in ℵ₁, which means cf(ℵ₁) = ℵ₁ — it is regular. Every uncountable successor cardinal is regular in ZFC. Limit cardinals whose index has smaller cofinality, like ℵ_ω, are singular."
+ 
+-- question: "Singular cardinals are rare and exotic: regular cardinals predominate in the hierarchy, and singular ones appear primarily at isolated points."
++- question: "Singular cardinals are rare and exotic: ℵ_ω is the only singular cardinal, and every other infinite cardinal is regular."
+   type: true-false
+   answer: false
+-  explanation: "Singular cardinals vastly outnumber regular ones by density. Every successor cardinal (ℵ₁, ℵ₂, ℵ₃, ...) is regular, but every limit cardinal whose index has smaller cofinality is singular: ℵ_ω, ℵ_{ω+ω}, ℵ_{ω²}, ℵ_{ω_ω}, and many others are all singular. The singular cardinals are densely packed throughout the hierarchy; the regular cardinals are the exceptions, not the rule."
++  explanation: "Singular cardinals are not rare. Every successor cardinal (ℵ₁, ℵ₂, ℵ₃, ...) is regular, but every limit cardinal whose index has smaller cofinality is singular: ℵ_ω, ℵ_{ω+ω}, ℵ_{ω²}, ℵ_{ω₁}, ℵ_{ω_ω}, and many others are all singular. Singular cardinals recur without bound throughout the hierarchy, forming a proper class. Regular cardinals are not rare either: the successor cardinals are just as unbounded. Neither kind is an exception."
+ 
+ - question: "Use the definition of singular cardinals and König's theorem to explain why 2^{ℵ₀} cannot equal ℵ_ω."
+   type: short-answer
+@@ -77,6 +77,6 @@ The cardinal hierarchy you know — ℵ₀, ℵ₁, ℵ₂, ... — does not end
+ 
+ The significance of this distinction crystallizes in **König's theorem**, one of the most useful tools in cardinal arithmetic. It states: for any indexed family where κᵢ < λᵢ for all i, the strict inequality Σᵢκᵢ < Πᵢλᵢ holds. The cofinality constraint follows as a special case: cf(2^κ) > κ for any κ. Apply this to the continuum. Suppose 2^{ℵ₀} = ℵ_ω. Then cf(ℵ_ω) = ω = ℵ₀, but König forces cf(2^{ℵ₀}) > ℵ₀. Since cf(ℵ_ω) = ω, the equation 2^{ℵ₀} = ℵ_ω would make cf(2^{ℵ₀}) = ω ≤ ℵ₀ — a direct violation. So without any additional axioms beyond ZFC, 2^{ℵ₀} ≠ ℵ_ω. More generally, 2^{ℵ₀} cannot equal any cardinal of cofinality ≤ ℵ₀. This rules out ℵ_ω, ℵ_{ω+ω}, and many others as candidates for the continuum — a constraint derived purely from the structure of cofinality and König's inequality.
+ 
+-Singular cardinals are not exotic edge cases — they are far more common than regular ones. Among uncountable cardinals in ZFC, all **successor cardinals** (ℵ₁, ℵ₂, ℵ₃, ...) are regular, but **limit cardinals** whose index has smaller cofinality — ℵ_ω, ℵ_{ω+ω}, ℵ_{ω₁}, ℵ_{ω_ω}, ... — are singular. The singular cardinals vastly outnumber the regular ones by density in the hierarchy. Their arithmetic, however, is far more constrained than it might appear. Shelah's **PCF (possible cofinalities) theory** established that ZFC alone implies 2^{ℵ_ω} < ℵ_{ω₄} whenever ℵ_ω is a strong limit cardinal — a concrete upper bound on a specific cardinal power, proved in ZFC without large cardinals or forcing. This was a major surprise: before PCF theory, it was widely expected that singular cardinal arithmetic was largely undetermined by ZFC.
++Singular cardinals are not exotic edge cases — they recur throughout the hierarchy. Among uncountable cardinals in ZFC, all **successor cardinals** (ℵ₁, ℵ₂, ℵ₃, ...) are regular, but **limit cardinals** whose index has smaller cofinality — ℵ_ω, ℵ_{ω+ω}, ℵ_{ω₁}, ℵ_{ω_ω}, ... — are singular. Both kinds appear without bound in the hierarchy. Their arithmetic, however, is far more constrained than it might appear. Shelah's **PCF (possible cofinalities) theory** established that ZFC alone implies 2^{ℵ_ω} < ℵ_{ω₄} whenever ℵ_ω is a strong limit cardinal — a concrete upper bound on a specific cardinal power, proved in ZFC without large cardinals or forcing. This was a major surprise: before PCF theory, it was widely expected that singular cardinal arithmetic was largely undetermined by ZFC.
+ 
+ What makes singular cardinals a frontier topic is the interplay between independence results and ZFC constraints. Large cardinal axioms — which you will study next — interact intimately with singular cardinals. The consistency of certain failure patterns for the **singular cardinal hypothesis** (the claim that 2^κ = κ⁺ for every singular strong limit κ) requires large cardinals of enormous strength, and conversely, the existence of certain large cardinals forces the GCH to fail below them. Forcing arguments can push the continuum to many values, but König's theorem acts as a hard boundary that no forcing can cross. The result is a rich structural theory in which cofinality becomes the organizing principle: singular cardinals are precisely the cardinals that can be "approached from below," and that approachability encodes surprising information about what their exponentials can be.
+diff --git a/domains/formal-sciences-and-logic/set-theory/well-founded-relations-and-recursion.md b/domains/formal-sciences-and-logic/set-theory/well-founded-relations-and-recursion.md
+index 8f5e4e137..085bb75dd 100644
+--- a/domains/formal-sciences-and-logic/set-theory/well-founded-relations-and-recursion.md
++++ b/domains/formal-sciences-and-logic/set-theory/well-founded-relations-and-recursion.md
+@@ -55,10 +55,10 @@ A relation R is well-founded if every non-empty subset has an R-minimal element.
+   answer: true
+   explanation: "A relation is well-founded if every non-empty subset has an R-minimal element — something smaller than everything else in that subset. The integers under < fail this: the set of all negative integers {…, -3, -2, -1} is non-empty but has no minimum. Equivalently, there are infinite descending chains: … < -2 < -1 < 0. This is exactly what fails for ℤ but holds for ℕ, making induction work on natural numbers but not integers."
+ 
+-- question: "A well-founded relation is expected to have a single global minimum element — one element that is smaller than most others in the entire domain."
++- question: "A well-founded relation must have a single global minimum element — one element that is smaller than all others in the entire domain."
+   type: true-false
+   answer: false
+-  explanation: "Well-foundedness requires that every *non-empty subset* has a minimal element, but those minimal elements may differ across subsets, and no single element need be globally minimal across the whole domain. For example, the 'proper subset' relation on sets of natural numbers is well-founded (every non-empty collection of sets has a set with no proper subset in the collection), but there is no single globally minimal element — the empty set ∅ is a minimal element under proper subset, but the condition is about each subset having *some* minimal element, not the same one globally."
++  explanation: "Well-foundedness requires that every *non-empty subset* has a minimal element, but those minimal elements may differ across subsets, and no single element need be globally minimal across the whole domain. For example, the 'divides' relation on the integers greater than 1 is well-founded (every non-empty set of such integers has a member with no proper divisor in the set), but there is no single global minimum — every prime is a minimal element, and no prime divides another. The condition is about each subset having *some* minimal element, not the same one globally."
+ 
+ - question: "Explain why well-foundedness is the key property that allows recursive definitions to produce unique, well-defined functions."
+   type: short-answer
+diff --git a/domains/health-and-human-development/epidemiology/attributable-risk-calculation.md b/domains/health-and-human-development/epidemiology/attributable-risk-calculation.md
+index fbe4a59f4..71d5da4e6 100644
+--- a/domains/health-and-human-development/epidemiology/attributable-risk-calculation.md
++++ b/domains/health-and-human-development/epidemiology/attributable-risk-calculation.md
+@@ -46,10 +46,10 @@ Attributable risk (AR) quantifies the absolute excess risk due to exposure: AR =
+   answer: 1
+   explanation: "Attributable risk = Risk(Exposed) − Risk(Unexposed) = 18% − 6% = 12%. This is the absolute excess risk — the additional disease that would not occur if the exposure were eliminated among exposed workers. Option A gives the relative risk (RR = 3), which tells us the exposure multiplies risk by 3, but says nothing about the absolute magnitude. Option D gives the attributable fraction (AR/Risk_Exposed = 12/18 = 67%), a different measure. The distinction between AR (absolute excess) and RR (multiplicative ratio) is the fundamental conceptual test of this topic."
+ 
+-- question: "Attributable risk (risk difference) and relative risk both measure excess disease due to an exposure, so a higher RR usually implies a higher attributable risk."
++- question: "Attributable risk (risk difference) and relative risk both measure excess disease due to an exposure, so a higher RR always implies a higher attributable risk."
+   type: true-false
+   answer: false
+-  explanation: "AR and RR measure different things and can diverge completely. Two exposures with the same RR can have very different ARs depending on the baseline risk. If baseline risk is 1% and RR = 5, AR = 4%. If baseline risk is 30% and RR = 5, AR = 120% — impossible since risk is bounded, so consider RR = 2: baseline 1% → AR = 1%; baseline 40% → AR = 40%. Conversely, a moderate RR with a high baseline produces a larger AR than a high RR with a low baseline. AR depends on the absolute magnitudes of both risks, not just their ratio."
++  explanation: "AR and RR measure different things and can diverge completely. Two exposures with the same RR can have very different ARs depending on the baseline risk: with RR = 2, a baseline of 1% gives AR = 1%, while a baseline of 40% gives AR = 40%. Conversely, a moderate RR with a high baseline produces a larger AR than a high RR with a low baseline: RR = 5 on a 1% baseline gives AR = 4%, far below the 40% from RR = 2 on a 40% baseline. AR depends on the absolute magnitudes of both risks, not just their ratio."
+ 
+ - question: "A moderately risky exposure (RR = 2) that affects 60% of the population can have a higher population attributable fraction than a highly risky exposure (RR = 10) that affects 1% of the population."
+   type: true-false
+diff --git a/domains/health-and-human-development/pathophysiology/ischemia-reperfusion-injury-pathophysiology.md b/domains/health-and-human-development/pathophysiology/ischemia-reperfusion-injury-pathophysiology.md
+index 4afeff130..b207f942c 100644
+--- a/domains/health-and-human-development/pathophysiology/ischemia-reperfusion-injury-pathophysiology.md
++++ b/domains/health-and-human-development/pathophysiology/ischemia-reperfusion-injury-pathophysiology.md
+@@ -34,7 +34,7 @@ Ischemia deprives tissues of oxygen, forcing reliance on anaerobic glycolysis, A
+ Study the temporal sequence of changes during ischemia (ATP depletion, sodium accumulation, cell swelling) and reperfusion (ROS burst, calcium influx, inflammation). Understand ischemic preconditioning as an adaptive response. Consider therapeutic targets (antioxidants, calcium blockers, reperfusion protocols).
+ 
+ ## Common Misconceptions
+-Longer ischemia time always causes worse outcome—actually, sudden reperfusion after brief ischemia causes disproportionate injury due to ROS generation. Ischemic preconditioning appears paradoxical but reflects upregulation of cellular protective mechanisms.
++Restoring blood flow simply ends the injury—actually, reperfusion adds its own injury through ROS generation, although earlier reperfusion still limits total damage. Ischemic preconditioning appears paradoxical but reflects upregulation of cellular protective mechanisms.
+ 
+ ## Questions
+ 
+@@ -59,10 +59,10 @@ Longer ischemia time always causes worse outcome—actually, sudden reperfusion
+   answer: 1
+   explanation: "The mPTP is a large pore in the inner mitochondrial membrane that, when open, collapses the mitochondrial membrane potential and releases pro-apoptotic factors like cytochrome c. During ischemia, the accumulation of protons (falling pH) holds the mPTP closed — a paradoxical protection against cell death. When reperfusion restores oxygen and pH normalizes, this inhibition is lost: the mPTP opens in a cell that is already calcium-loaded and oxidatively stressed, triggering apoptosis in cells that had survived the ischemic phase. This is why the timing and conditions of reperfusion matter, not just the fact of reperfusion."
+ 
+-- question: "Longer ischemia duration generally results in greater total tissue damage than shorter ischemia with reperfusion."
++- question: "Because reperfusion itself injures tissue, a brief period of ischemia followed by reperfusion usually causes more total tissue damage than a longer period of ischemia."
+   type: true-false
+   answer: false
+-  explanation: "This is a key misconception. Brief ischemia followed by sudden reperfusion can cause disproportionately severe injury because reperfusion injury is substantial when cells are still viable enough to undergo the biochemical cascade (ROS burst, mPTP opening, inflammatory activation). In prolonged ischemia, cells may already be committed to necrosis before reperfusion occurs, so the reperfusion component is relatively less significant. The relationship between ischemia duration and total injury is nonlinear — there is an important period of 'reversible' ischemic injury where reperfusion causes maximum additional harm."
++  explanation: "This overstates the reperfusion paradox. Reperfusion injury is real: the ROS burst, mPTP opening and inflammatory activation can kill cells that survived the ischemic phase, and the cascade needs cells that are still viable enough to undergo it. In prolonged ischemia, cells may already be committed to necrosis before reperfusion occurs, so the reperfusion component is relatively less significant. But total injury still grows with ischemia duration: the longer flow is interrupted, the more tissue dies before it returns. Brief ischemia followed by reperfusion may cause only reversible dysfunction (myocardial stunning), and earlier reperfusion salvages more tissue — the basis of the 'time is muscle' rule. Reperfusion injury is a reason to refine how flow is restored, not to delay restoring it."
+ 
+ - question: "Ischemic preconditioning — brief, repetitive ischemic episodes before a sustained ischemic insult — reduces total tissue injury by upregulating cellular protective mechanisms such as heat shock proteins, antioxidant enzymes, and survival kinases."
+   type: true-false
+diff --git a/domains/language-and-communication/advanced-linguistics/event-semantics.md b/domains/language-and-communication/advanced-linguistics/event-semantics.md
+index 66fc175ef..8577d64e6 100644
+--- a/domains/language-and-communication/advanced-linguistics/event-semantics.md
++++ b/domains/language-and-communication/advanced-linguistics/event-semantics.md
+@@ -54,10 +54,10 @@ Rewrite sentences using explicit event variables (e.g., 'John ate pizza' becomes
+   answer: 1
+   explanation: "Event semantics introduces an event variable e and makes verb predicates apply to events. Participants are linked via thematic-role predicates (agent, patient), and adverbs like 'hard' become predicates on the event itself. This yields ∃e[kick(e) ∧ agent(e, john) ∧ patient(e, ball) ∧ hard(e)]. Dropping 'hard(e)' from the conjunction immediately gives the valid entailment 'John kicked the ball' — no extra axioms needed. Option A incorrectly makes 'hard' a property of John rather than the event; D reverts to the predicate-proliferation problem."
+ 
+-- question: "In Davidson's event semantics, mainly sentences describing physical actions (like running or kicking) involve event variables; sentences describing mental states such as 'John believes the answer' do not require event variables."
++- question: "In event semantics, only sentences describing physical actions (like running or kicking) involve event variables; sentences describing states, such as 'Mary was sleeping' or 'The water is hot,' never do."
+   type: true-false
+   answer: false
+-  explanation: "Event semantics extends to states, processes, and all aspectual categories of verbal meaning — not just physical actions. 'John knows the answer,' 'The water is hot,' and 'Mary was sleeping' all involve event variables representing states or ongoing processes. This broad scope is necessary because aspectual distinctions (the difference between 'John ran' and 'John was running') are formally captured by how the event variable is bounded, regardless of whether the event is observable action. Restricting event variables to actions would leave stative and process sentences without a formal treatment."
++  explanation: "Event semantics, as extended in the neo-Davidsonian tradition (Parsons and others), covers states, processes, and other aspectual categories of verbal meaning — not just physical actions. 'The water is hot' and 'Mary was sleeping' involve event variables that range over states, and those states take modifiers just as actions do ('Mary was sleeping soundly on the couch'). Davidson's 1967 paper focused on action sentences, and whether stative verbs like 'know' or 'believe' also take an event variable is still debated (Kratzer and Maienborn argue they do not). This broad scope is necessary because aspectual distinctions (the difference between 'John ran' and 'John was running') are formally captured by how the event variable is bounded, regardless of whether the event is observable action. Restricting event variables to actions would leave stative and process sentences without a formal treatment."
+ 
+ - question: "Thematic roles (agent, patient, goal) can be formally represented in event semantics as binary predicates relating an event variable to a participant, which explains why the same role type (e.g., 'patient') recurs across many different verbs."
+   type: true-false
+diff --git a/domains/language-and-communication/advanced-linguistics/intensionality-possible-worlds.md b/domains/language-and-communication/advanced-linguistics/intensionality-possible-worlds.md
+index 240d16d82..d6524af69 100644
+--- a/domains/language-and-communication/advanced-linguistics/intensionality-possible-worlds.md
++++ b/domains/language-and-communication/advanced-linguistics/intensionality-possible-worlds.md
+@@ -51,10 +51,10 @@ Represent modal and intensional statements using possible-worlds models, assigni
+   answer: 1
+   explanation: "In possible worlds semantics, an extension is a term's denotation at a particular world — for a noun phrase, the set of individuals it picks out; for a sentence, its truth value. An intension is the rule that assigns extensions across all possible worlds — a function from worlds to extensions. 'The morning star' and 'the evening star' have the same extension in the actual world (both denote Venus) but different intensions, because in a world where Venus didn't exist or the two objects were distinct, they would pick out different things. The intension is what distinguishes genuinely co-referential terms from terms that merely happen to co-refer."
+ 
+-- question: "Because 'the morning star' and 'the evening star' both refer to Venus in the actual world, the sentence 'The morning star is the evening star' is necessarily true — true in most possible worlds."
++- question: "Because 'the morning star' and 'the evening star' both refer to Venus in the actual world, the sentence 'The morning star is the evening star' is necessarily true — true in all possible worlds."
+   type: true-false
+   answer: false
+-  explanation: "This is a contingent identity, not a necessary one. The statement is true in the actual world as an a posteriori astronomical discovery — it was not known until observation revealed it. In possible worlds where Venus doesn't exist, or where two distinct objects occupy those orbital positions, the sentence would be false. Necessary truth ('true in all possible worlds') is a much stronger claim. The morning star/evening star example is precisely Kripke's argument that some identity statements are contingent even though co-referential expressions are involved."
++  explanation: "Read as definite descriptions ('the bright body seen in the morning sky', 'the bright body seen in the evening sky'), the two phrases have different intensions, so this is a contingent identity, not a necessary one. In possible worlds where two distinct objects appear in those places in the sky, the sentence would be false. Necessary truth ('true in all possible worlds') is a much stronger claim, and co-reference in the actual world does not secure it. Note that being an a posteriori discovery is not what makes it contingent: Kripke argued that the name identity 'Hesperus is Phosphorus' is necessary even though it was discovered a posteriori, because names are rigid designators that pick out the same object in every world. The descriptions here are not rigid, which is why the identity they express is contingent."
+ 
+ - question: "In possible worlds semantics, 'Possibly P' is true at world w if and only if there is at least one world accessible from w in which P is true."
+   type: true-false
+diff --git a/domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md b/domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md
+index 73953d20c..ad589eec7 100644
+--- a/domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md
++++ b/domains/language-and-communication/rhetoric-and-composition/logical-consistency-argument.md
+@@ -61,7 +61,7 @@ Outline an argument and trace the logical flow from premises to conclusion. Iden
+ - question: "An argument in which every premise is true must be logically consistent."
+   type: true-false
+   answer: false
+-  explanation: "True premises do not guarantee consistency. An argument can have all true premises and still be internally inconsistent if the conclusion exceeds the scope the premises establish or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
++  explanation: "True premises cannot contradict each other, but they do not make the whole argument consistent. The conclusion can still clash with them: 'Every student passed; Maya is a student; therefore Maya failed' can have true premises and still reach a conclusion that contradicts them. In this topic's broader sense, an argument with all true premises is also internally inconsistent if the conclusion exceeds the scope the premises establish or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
+ 
+ - question: "Equivocation undermines an argument's logical consistency because a key term shifts meaning between premise and conclusion, breaking the logical chain."
+   type: true-false
+diff --git a/domains/literature/poetry/anaphora-and-epistrophe.md b/domains/literature/poetry/anaphora-and-epistrophe.md
+index 2e3f87c8c..7d54d9941 100644
+--- a/domains/literature/poetry/anaphora-and-epistrophe.md
++++ b/domains/literature/poetry/anaphora-and-epistrophe.md
+@@ -57,10 +57,10 @@ Find examples in poetry, speeches, and rap lyrics. Notice how the repetition cre
+   answer: true
+   explanation: "The explainer states: 'repetition in rhetoric is persuasive even before the logic is fully processed — the form itself signals coherence and conviction.' When clauses share the same grammatical opening or closing, the parallel structure implies semantic coherence: these things belong together, they are comparable in kind, they build toward a single conclusion. Lincoln's 'of the people, by the people, for the people' binds three different prepositional relationships through sound and structure before the political content is evaluated. The form does rhetorical work independently of the argument it frames."
+ 
+-- question: "Anaphora requires exact, word-for-word repetition of the opening phrase across most lines — even slight variations in the repeated element break the device and disrupt its rhetorical effect."
++- question: "Anaphora requires exact, word-for-word repetition of the opening phrase across all lines — even slight variations in the repeated element break the device and disrupt its rhetorical effect."
+   type: true-false
+   answer: false
+-  explanation: "The explainer specifically notes that 'skilled writers vary the repeated element slightly' and that 'variation keeps the anaphora from becoming mechanical while maintaining its cumulative power.' MLK's 'I have a dream that...' introduces different content after each repeated opener; the variation signals 'we are still in the same thought, but it is richer than you knew.' Variation enriches rather than disrupts anaphora — it prevents the device from collapsing into monotony while preserving the drumbeat effect of the repeated opening. The key is that the variation occurs in what follows the repeated element, not in the repeated element itself."
++  explanation: "The explainer specifically notes that 'skilled writers vary the repeated element slightly' and that 'variation keeps the anaphora from becoming mechanical while maintaining its cumulative power.' The Beatitudes in the King James Bible move between 'Blessed are the poor in spirit' and 'Blessed are they that mourn' — the opener shifts slightly, yet the passage is a textbook case of anaphora. What carries the device is a recognizable recurring opening, not letter-perfect identity. MLK's 'I have a dream that...' shows the companion technique: the opener stays fixed while the content after it changes, signaling 'we are still in the same thought, but it is richer than you knew.' Variation enriches rather than disrupts anaphora — it prevents the device from collapsing into monotony while preserving the drumbeat effect of the repeated opening."
+ 
+ - question: "What is the difference between the rhetorical effect of anaphora and that of epistrophe, and why does the position of repetition — beginning vs. end — produce these different effects?"
+   type: short-answer
+@@ -76,4 +76,4 @@ From your study of sound devices and poetic repetition, you know that repetition
+ 
+ **Epistrophe** — repetition at the end of lines or clauses — creates a different effect. Instead of gathering momentum forward, it circles back, giving each line a clinching finality. Where anaphora opens and surges, epistrophe closes and insists. "Government of the people, by the people, for the people" is epistrophe: "people" echoes at the end of each phrase, binding the three prepositional relationships together through sound. The effect is conclusive — it feels like proof, like the word at the end is the answer the line was building toward.
+ 
+-Both devices create **structural parallelism**: the grammatical and sonic patterns align the content, implying that the listed items belong together, are equal in importance, and build toward a unified point. This is why repetition in rhetoric is persuasive even before the logic is fully processed — the form itself signals coherence and conviction. Notice too that skilled writers vary the repeated element slightly. MLK's "I have a dream that..." introduces slight changes in the clause that follows; the variation keeps the anaphora from becoming mechanical while maintaining its cumulative power. The variation says: we are still in the same thought, but it is richer than you knew. When you encounter anaphora or epistrophe, don't just name the device — ask what the repetition is doing rhetorically and what the accumulated catalog adds up to.
++Both devices create **structural parallelism**: the grammatical and sonic patterns align the content, implying that the listed items belong together, are equal in importance, and build toward a unified point. This is why repetition in rhetoric is persuasive even before the logic is fully processed — the form itself signals coherence and conviction. Notice too that skilled writers vary the repeated element slightly. The King James Beatitudes alternate "Blessed are the..." with "Blessed are they..."; MLK keeps "I have a dream" fixed but changes the clause that follows each time. The variation keeps the anaphora from becoming mechanical while maintaining its cumulative power. The variation says: we are still in the same thought, but it is richer than you knew. When you encounter anaphora or epistrophe, don't just name the device — ask what the repetition is doing rhetorically and what the accumulated catalog adds up to.
+diff --git a/domains/mathematics/1st-grade/comparing-and-ordering-numbers-to-20.md b/domains/mathematics/1st-grade/comparing-and-ordering-numbers-to-20.md
+index 761cc6645..12bf9c97e 100644
+--- a/domains/mathematics/1st-grade/comparing-and-ordering-numbers-to-20.md
++++ b/domains/mathematics/1st-grade/comparing-and-ordering-numbers-to-20.md
+@@ -65,10 +65,10 @@ Use objects to physically compare groups, number lines to visualize position, an
+   answer: true
+   explanation: "True. The number line is laid out in counting order, with smaller numbers on the left and larger numbers on the right. Moving right always means moving to a larger value. This is why the number line is such a powerful tool: comparing two numbers becomes a spatial question (which is further right?) rather than an abstract one."
+ 
+-- question: "Because 9 has mainly one digit and 11 has two digits, 9 is expected to represent a smaller quantity than 11 for most possible comparisons."
++- question: "A number that comes earlier when you count, like 9, can sometimes be greater than a number that comes later, like 11."
+   type: true-false
+   answer: false
+-  explanation: "While 9 is in fact less than 11, the reasoning 'fewer digits = smaller number' is unreliable and leads to errors. For example, a student using this rule might incorrectly guess that 9 < 12, 9 < 15, etc. — which happen to be correct — but the rule breaks down in other contexts. The reliable method is always the counting sequence (or number line): where does each number appear? Position determines value, not digit count or digit appearance."
++  explanation: "False. A number that comes later in the count is always greater, because each new number in the count is one more than the number before it. 9 comes before 11 when you count, so 9 is less than 11 — every time. That is why the counting sequence (or number line) is the reliable way to compare: where does each number appear? Position determines value, not how the numerals look."
+ 
+ - question: "Why is a number line a useful tool for comparing numbers, and what does 'further to the right' tell you about a number's value?"
+   type: short-answer
+diff --git a/domains/mathematics/graph-theory-and-combinatorics/matchings-bipartite-graphs.md b/domains/mathematics/graph-theory-and-combinatorics/matchings-bipartite-graphs.md
+index 2b3f911c0..6fa439d36 100644
+--- a/domains/mathematics/graph-theory-and-combinatorics/matchings-bipartite-graphs.md
++++ b/domains/mathematics/graph-theory-and-combinatorics/matchings-bipartite-graphs.md
+@@ -60,7 +60,7 @@ Visualize small bipartite graphs and manually find maximum matchings using augme
+ - question: "If two matchings in a graph have the same cardinality, then both must be maximum matchings."
+   type: true-false
+   answer: false
+-  explanation: "Two matchings can share the same size without either being maximum. For example, in a path graph A–1–B–2–C–3, the matching {(A,1), (C,3)} and the matching {(1,B)} both have different sizes, but consider a graph with multiple components: each component might support non-maximum matchings of equal size without either reaching the global maximum. Matching cardinality equality says nothing about optimality — you must verify the absence of augmenting paths to confirm maximality."
++  explanation: "Two matchings can share the same size without either being maximum. For example, in the path graph A–1–B–2–C–3, the matchings {(A,1)} and {(C,3)} both have size 1, but neither is maximum: {(A,1), (B,2), (C,3)} has size 3. Matching cardinality equality says nothing about optimality — you must verify the absence of augmenting paths to confirm maximality."
+ 
+ - question: "What is an augmenting path in the context of bipartite matching, and why does finding one always allow you to increase the size of the current matching?"
+   type: short-answer
+diff --git a/domains/mathematics/methods-of-proof/modus-ponens-and-modus-tollens.md b/domains/mathematics/methods-of-proof/modus-ponens-and-modus-tollens.md
+index f5d90c611..80b7f8183 100644
+--- a/domains/mathematics/methods-of-proof/modus-ponens-and-modus-tollens.md
++++ b/domains/mathematics/methods-of-proof/modus-ponens-and-modus-tollens.md
+@@ -64,7 +64,7 @@ Practice applying these rules in mathematical contexts. Verify their validity wi
+ - question: "If P → Q is true and Q is true, then P must be true. This valid inference form is called modus ponens."
+   type: true-false
+   answer: false
+-  explanation: "This is NOT modus ponens — it is 'affirming the consequent,' which is an invalid inference. Modus ponens says: if P → Q is true AND P is true, then Q must be true. The premise that triggers the conclusion is the antecedent (P), not the consequent (Q). Affirming the consequent feels persuasive — if Q happened, maybe P caused it — but the implication only promises Q given P, not P given Q. A function can be continuous without being differentiable, so continuity alone tells you nothing about differentiability."
++  explanation: "This is NOT modus ponens — it is 'affirming the consequent,' which is an invalid inference. Modus ponens says: if P → Q is true AND P is true, then Q must be true. The premise that triggers the conclusion is the antecedent (P), not the consequent (Q). Affirming the consequent feels persuasive — if Q happened, maybe P caused it — but the implication only promises Q given P, not P given Q. For example, from 'if f is differentiable at 0, then f is continuous at 0' and 'f is continuous at 0', you cannot conclude that f is differentiable at 0: f(x) = |x| is continuous at 0 but not differentiable there."
+ 
+ - question: "Give a concrete example of 'affirming the consequent' where the premises are true but the conclusion is false, and explain why the inference fails."
+   type: short-answer
+diff --git a/domains/mathematics/methods-of-proof/proving-by-cases.md b/domains/mathematics/methods-of-proof/proving-by-cases.md
+index 712097206..c956b191f 100644
+--- a/domains/mathematics/methods-of-proof/proving-by-cases.md
++++ b/domains/mathematics/methods-of-proof/proving-by-cases.md
+@@ -59,10 +59,10 @@ Identify when a statement naturally breaks into cases (e.g., integer parity, mod
+   answer: true
+   explanation: "Cases must be exhaustive (collectively cover the whole domain) but need not be mutually exclusive. If an element falls under multiple cases, it just means you prove the statement for that element in two different ways — both proofs are valid and the conclusion still holds. For example, dividing integers into {n ≡ 0 mod 6}, {n ≡ 1 mod 6}, ..., {n ≡ 5 mod 6} is fine even though you could have used just even/odd. The danger is missing cases, not having too many."
+ 
+-- question: "If you prove a statement for positive integers and separately prove it for even integers, you have proven the statement for most non-negative integers."
++- question: "If you prove a statement for positive integers and separately prove it for even integers, you have proven the statement for all integers."
+   type: true-false
+   answer: false
+-  explanation: "Positive integers and even integers are not an exhaustive partition of the non-negative integers. Positive integers cover {1, 2, 3, ...} and even integers cover {0, 2, 4, ...}. Together they miss only nothing... wait — actually they do cover all non-negative integers (0 is even, and all positive integers are covered). But the better point is: the cases must be explicitly shown to collectively cover the domain. Proving for positive integers and for even integers is redundant in places and the case split is not the natural exhaustive partition. More concretely, if you tried the analogous trick for all integers — proving for positive and for even — you'd miss negative odd integers entirely."
++  explanation: "The two cases are not exhaustive over the integers. Positive integers cover {1, 2, 3, ...} and even integers cover {..., −4, −2, 0, 2, 4, ...}. Together they miss every negative odd integer: −1, −3, −5, and so on. Over the non-negative integers the same two cases would be enough, since 0 is even — which shows that the cases must be checked against the exact domain you claim. The overlap (positive even integers fall under both cases) is harmless; the gap is fatal."
+ 
+ - question: "Why does the proof-by-cases technique succeed when a direct proof would be unwieldy or impossible?"
+   type: short-answer
+diff --git a/domains/mathematics/methods-of-proof/universal-quantifier-introduction.md b/domains/mathematics/methods-of-proof/universal-quantifier-introduction.md
+index d0818932d..4d907a1a1 100644
+--- a/domains/mathematics/methods-of-proof/universal-quantifier-introduction.md
++++ b/domains/mathematics/methods-of-proof/universal-quantifier-introduction.md
+@@ -59,10 +59,10 @@ Translate English statements like 'all integers are even or odd' into symbolic f
+   answer: true
+   explanation: "A universal statement claims P(x) holds for every x in the domain. Finding even one x for which P(x) is false immediately falsifies the statement — there is no room for exceptions in a 'for all' claim. This asymmetry is fundamental: proving requires covering all cases (typically via an arbitrary element argument); disproving requires finding just one failure. The counterexample method is both sufficient and definitive for disproving universals."
+ 
+-- question: "Checking 1,000 specific cases of a universal statement about most integers provides strong evidence for its truth, but not a complete proof."
++- question: "Checking 1,000 specific cases of a universal statement about all integers, and finding no counterexample, proves the statement true."
+   type: true-false
+   answer: false
+-  explanation: "This phrasing sounds reasonable but is mathematically incorrect: checking specific cases provides no logical evidence for a universal statement over an infinite domain, regardless of how many cases are checked. It is not a matter of 'almost a proof' — examples simply do not accumulate into a proof. The only exception is when the domain is finite and you have checked every element. The confusion here — treating many confirming instances as partial evidence — is the most common logical error students make with universal statements."
++  explanation: "Checking specific cases never proves a universal statement over an infinite domain, regardless of how many cases are checked. Confirming instances can make a conjecture more plausible, but they do not accumulate into a proof: the Pólya conjecture held for every n up to about 906 million before a counterexample was found. The only exception is when the domain is finite and you have checked every element. Proving ∀x P(x) over the integers requires an argument about an arbitrary integer. The confusion here — treating many confirming instances as a proof — is the most common logical error students make with universal statements."
+ 
+ - question: "Why does proving ∀x P(x) require reasoning about an 'arbitrary' element rather than checking specific examples, even many of them?"
+   type: short-answer
+diff --git a/domains/mathematics/multivariable-calculus/greens-theorem.md b/domains/mathematics/multivariable-calculus/greens-theorem.md
+index b3d40aa13..d7216a100 100644
+--- a/domains/mathematics/multivariable-calculus/greens-theorem.md
++++ b/domains/mathematics/multivariable-calculus/greens-theorem.md
+@@ -60,7 +60,7 @@ Check the theorem by hand on the unit square [0, 1]² with F = (−y, x). Going
+ - question: "Green's theorem says the circulation around a closed curve is determined entirely by the behavior of the vector field on the boundary curve — the interior is irrelevant."
+   type: true-false
+   answer: false
+-  explanation: "This is backwards. Green's theorem says the OPPOSITE: the circulation on the boundary is *determined by* the double integral of the curl over the INTERIOR. The boundary behavior is the consequence of what happens inside. This is the theorem's deep insight: you can replace a hard boundary integral with an area integral, or vice versa, precisely because interior and boundary behavior are linked."
++  explanation: "Green's theorem says the circulation around C equals the double integral of the 2D curl over the INTERIOR region D. The line integral itself is computed from the field's values on C — that is the definition of circulation, not what the theorem adds. What the theorem adds is that this boundary total is exactly the sum of the local rotation at every interior point, so the interior is far from irrelevant. The two sides are two ways of computing the same number. This is the theorem's deep insight: you can replace a hard boundary integral with an area integral, or vice versa, precisely because interior and boundary behavior are linked."
+ 
+ - question: "When a region D is tiled with tiny squares, adjacent squares share interior edges where their line integral contributions cancel, leaving only the outer boundary — this geometric cancellation is why Green's theorem works."
+   type: true-false
+diff --git a/domains/mathematics/number-theory/dirichlet-series-and-l-functions.md b/domains/mathematics/number-theory/dirichlet-series-and-l-functions.md
+index 433a90f32..23074786e 100644
+--- a/domains/mathematics/number-theory/dirichlet-series-and-l-functions.md
++++ b/domains/mathematics/number-theory/dirichlet-series-and-l-functions.md
+@@ -57,10 +57,10 @@ Start with the non-principal character mod 4: χ(n) is 0 for even n, 1 for n ≡
+   answer: true
+   explanation: "GRH directly extends the Riemann Hypothesis — which concerns ζ(s) — to all Dirichlet L-functions. Just as the Riemann Hypothesis asserts that the non-trivial zeros of ζ(s) lie on Re(s) = 1/2, GRH makes the same assertion for each L(s, χ). Most sharp estimates in analytic number theory about primes in arithmetic progressions — error terms, explicit bounds — would become dramatically better if GRH were proved. It remains one of the central open problems in mathematics."
+ 
+-- question: "Dirichlet's proof that every arithmetic progression a, a+q, a+2q, … with gcd(a, q) = 1 contains infinitely many primes can be completed using only the algebraic properties of Dirichlet characters, without any complex analysis."
++- question: "Dirichlet's proof that every arithmetic progression a, a+q, a+2q, … with gcd(a, q) = 1 contains infinitely many primes can be completed using only the algebraic properties of Dirichlet characters, without any analysis at all."
+   type: true-false
+   answer: false
+-  explanation: "The algebraic structure — character orthogonality, Euler products — sets up the machinery, but the critical step is showing L(1, χ) ≠ 0 for all non-principal characters, and this requires complex analysis. The principal character's L-function has a pole at s = 1 (it behaves like ζ(s) with finitely many factors removed), and non-vanishing of the non-principal L-functions at s = 1 is a genuinely analytic result. Elementary proofs of special cases exist, but Dirichlet's general theorem requires analysis."
++  explanation: "The algebraic structure — character orthogonality, Euler products — sets up the machinery, but the critical step is showing L(1, χ) ≠ 0 for all non-principal characters, and this requires analysis: limits of L(s, χ) as s → 1⁺ and the divergence of sums over primes. The principal character's L-function has a pole at s = 1 (it behaves like ζ(s) with finitely many factors removed), and non-vanishing of the non-principal L-functions at s = 1 is a genuinely analytic result. That analysis need not be complex analysis: Dirichlet worked with real s > 1, and textbook proofs such as Apostol's use only real-variable estimates. Elementary proofs of special cases exist, but Dirichlet's general theorem requires analysis."
+ 
+ - question: "Explain why character orthogonality is the key mechanism that allows Dirichlet L-functions to 'isolate' primes in a specific residue class, and why non-vanishing of L(1, χ) is the crucial step in the proof."
+   type: short-answer
+@@ -74,6 +74,6 @@ From the Riemann zeta function you already know that ζ(s) = Σ 1/n^s encodes de
+ 
+ A **Dirichlet character** χ mod q is a completely multiplicative, periodic function on the integers that is zero on integers sharing a common factor with q, and otherwise takes values that are roots of unity. The **principal character** χ₀ just assigns 1 to integers coprime to q and 0 otherwise, making L(s, χ₀) essentially ζ(s) with finitely many factors removed. Non-principal characters are the interesting ones: they "color" residues mod q differently, and the L-function L(s, χ) = Σ χ(n)/n^s becomes a weighted zeta function that selectively picks up integers according to their residue class. Because χ is completely multiplicative, L(s, χ) also factors into an Euler product L(s, χ) = Π_p (1 − χ(p)p^−s)^−1, one factor per prime.
+ 
+-The reason Dirichlet introduced these objects was to prove that every arithmetic progression a, a+q, a+2q, … with gcd(a, q) = 1 contains infinitely many primes — a statement you cannot prove by the same direct argument used for primes overall. The key is to show L(1, χ) ≠ 0 for all non-principal characters, which requires complex analysis. Think of it as follows: if you take a formal "average" of L(s, χ) over all characters mod q, the multiplicativity and orthogonality of characters cause most prime contributions to cancel — except for primes in the specific residue class a mod q. Showing these L-functions are nonzero at s = 1 is the heart of Dirichlet's theorem.
++The reason Dirichlet introduced these objects was to prove that every arithmetic progression a, a+q, a+2q, … with gcd(a, q) = 1 contains infinitely many primes — a statement you cannot prove by the same direct argument used for primes overall. The key is to show L(1, χ) ≠ 0 for all non-principal characters, which requires analysis (real-variable methods suffice). Think of it as follows: if you take a formal "average" of L(s, χ) over all characters mod q, the multiplicativity and orthogonality of characters cause most prime contributions to cancel — except for primes in the specific residue class a mod q. Showing these L-functions are nonzero at s = 1 is the heart of Dirichlet's theorem.
+ 
+ Like the Riemann zeta function, L-functions satisfy **functional equations** that relate L(s, χ) to L(1 − s, χ̄) (where χ̄ is the conjugate character), allowing analytic continuation to the whole complex plane. The analogue of the Riemann Hypothesis — that the non-trivial zeros of L(s, χ) all lie on the line Re(s) = 1/2 — is known as the **Generalized Riemann Hypothesis** (GRH), and most of analytic number theory would become considerably sharper if it were proved. Every result you will encounter about primes in arithmetic progressions and residue structure ultimately traces back to the non-vanishing and zero distribution of these L-functions.
+diff --git a/domains/mathematics/number-theory/distribution-of-primes.md b/domains/mathematics/number-theory/distribution-of-primes.md
+index b529c68c3..35e757f8a 100644
+--- a/domains/mathematics/number-theory/distribution-of-primes.md
++++ b/domains/mathematics/number-theory/distribution-of-primes.md
+@@ -64,7 +64,7 @@ Sieve the numbers up to 100 by hand and list the gaps between consecutive primes
+ - question: "The existence of prime gaps that grow without bound proves that there are only finitely many twin primes (prime pairs differing by 2), since primes must eventually stop being close together."
+   type: true-false
+   answer: false
+-  explanation: "The existence of arbitrarily large prime gaps is completely compatible with infinitely many twin primes. Large gaps and close pairs can coexist: the sequence might alternate between stretches of large gaps and occasional pairs like (1000000007, 1000000009). Whether twin primes appear infinitely often is the Twin Prime Conjecture — one of the most famous open problems in mathematics. It has not been proven or disproven. Zhang (2013) proved infinitely many pairs with gap ≤ 246, but gap = 2 specifically remains open. Large average gaps do not preclude infinitely many small exceptions."
++  explanation: "The existence of arbitrarily large prime gaps is completely compatible with infinitely many twin primes. Large gaps and close pairs can coexist: the sequence might alternate between stretches of large gaps and occasional pairs like (1000000007, 1000000009). Whether twin primes appear infinitely often is the Twin Prime Conjecture — one of the most famous open problems in mathematics. It has not been proven or disproven. Zhang (2013) proved infinitely many pairs with gap below 70 million; building on Maynard's method, the Polymath project (2014) reduced the bound to 246, but gap = 2 specifically remains open. Large average gaps do not preclude infinitely many small exceptions."
+ 
+ - question: "The natural logarithm appears in the Prime Number Theorem (π(N) ≈ N/ln(N)) rather than some other function. Why is the logarithm the 'right' tool for describing prime density?"
+   type: short-answer
+diff --git a/domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md b/domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md
+index 37bfb0eb6..5b7794224 100644
+--- a/domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md
++++ b/domains/mathematics/probability-and-mathematical-statistics/cramer-rao-lower-bound.md
+@@ -60,10 +60,10 @@ Compute the bound and an estimator's variance side by side. For n Poisson(λ) ob
+   answer: true
+   explanation: "The CRLB as stated bounds the variance of UNBIASED estimators. Biased estimators are not constrained by it: by introducing bias, an estimator can reduce variance below 1/I(θ) — this is the bias-variance tradeoff. For example, a shrinkage estimator or a James-Stein estimator can achieve lower mean squared error than any unbiased estimator by accepting some bias. The CRLB tells us the best achievable variance among estimators that commit to unbiasedness."
+ 
+-- question: "An estimator that achieves variance exactly equal to 1/I(θ) for most finite sample sizes should be the MLE."
++- question: "Because the MLE is asymptotically efficient, it is unbiased and attains the Cramér-Rao bound 1/I(θ) exactly at every finite sample size."
+   type: true-false
+   answer: false
+-  explanation: "Achieving the CRLB exactly means the estimator is the UMVUE (Uniformly Minimum Variance Unbiased Estimator), not necessarily the MLE. The MLE is asymptotically efficient — it achieves the bound in the limit as n → ∞ — but for finite samples, the MLE may exceed the bound. In exponential family distributions, the sufficient statistic achieves the CRLB exactly (e.g., sample mean for normal μ), and this statistic coincides with the MLE in these cases — but the key property is that it is a linear function of the score, not that it is the MLE per se."
++  explanation: "Asymptotic efficiency is a large-sample property: the MLE's variance approaches 1/I(θ) as n → ∞, but at finite n the MLE can be biased and can have variance above the bound. For an exponential distribution with rate λ, the MLE 1/X̄ has mean nλ/(n − 1), so it is biased at every finite n. The bound is attained exactly only in special cases, where the estimator is a linear function of the score, T − θ = c(θ)S — as with the sample mean for a normal μ, which is the UMVUE. When an unbiased estimator does attain the bound, it coincides with the MLE under regularity conditions (set θ to the MLE, where the score is zero), so the implication runs from 'attains the bound' to 'is the MLE', not the other way."
+ 
+ - question: "Explain what Fisher information captures about a statistical model, and why a higher Fisher information leads to a lower Cramér-Rao lower bound."
+   type: short-answer

@@ -24,7 +24,7 @@ done
 files=$(sort -u $LIST | grep . || true)
 [ -z "$files" ] && { echo "no topic files changed"; exit 1; }
 bash $D/validate_scoped.sh $files
-{ echo "$files"; for b in "$@"; do for s in tsv log.tsv diff check.tsv files; do [ -f $X/$b.$s ] && echo "$X/$b.$s"; done; done
+{ echo "$files"; for b in "$@"; do ls -1 $X/$b* 2>/dev/null; done
   for f in make_expl.py commit_expl.sh EXPL-INSTRUCTIONS.md EXPL-CHECKER.md explanation_flags.tsv; do echo "$G/$f"; done; } | grep -v '^$' > $LIST
 git add --pathspec-from-file=$LIST
 git commit -q --pathspec-from-file=$LIST -F - <<MSG

@@ -59,10 +59,10 @@ Translate English statements like 'all integers are even or odd' into symbolic f
   answer: true
   explanation: "A universal statement claims P(x) holds for every x in the domain. Finding even one x for which P(x) is false immediately falsifies the statement — there is no room for exceptions in a 'for all' claim. This asymmetry is fundamental: proving requires covering all cases (typically via an arbitrary element argument); disproving requires finding just one failure. The counterexample method is both sufficient and definitive for disproving universals."
 
-- question: "Checking 1,000 specific cases of a universal statement about most integers provides strong evidence for its truth, but not a complete proof."
+- question: "Checking 1,000 specific cases of a universal statement about all integers, and finding no counterexample, proves the statement true."
   type: true-false
   answer: false
-  explanation: "This phrasing sounds reasonable but is mathematically incorrect: checking specific cases provides no logical evidence for a universal statement over an infinite domain, regardless of how many cases are checked. It is not a matter of 'almost a proof' — examples simply do not accumulate into a proof. The only exception is when the domain is finite and you have checked every element. The confusion here — treating many confirming instances as partial evidence — is the most common logical error students make with universal statements."
+  explanation: "Checking specific cases never proves a universal statement over an infinite domain, regardless of how many cases are checked. Confirming instances can make a conjecture more plausible, but they do not accumulate into a proof: the Pólya conjecture held for every n up to about 906 million before a counterexample was found. The only exception is when the domain is finite and you have checked every element. Proving ∀x P(x) over the integers requires an argument about an arbitrary integer. The confusion here — treating many confirming instances as a proof — is the most common logical error students make with universal statements."
 
 - question: "Why does proving ∀x P(x) require reasoning about an 'arbitrary' element rather than checking specific examples, even many of them?"
   type: short-answer

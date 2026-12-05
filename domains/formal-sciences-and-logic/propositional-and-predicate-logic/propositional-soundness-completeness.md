@@ -53,10 +53,10 @@ Prove soundness first by structural induction on derivations. Then study the com
   answer: 1
   explanation: "Soundness goes from syntax to semantics: if you can derive φ (⊢ φ), then φ is logically valid (⊨ φ). It says the proof system never proves falsehoods. Completeness goes from semantics to syntax: if φ is logically valid (⊨ φ), then it is provable (⊢ φ). It says the proof system never misses a truth. The two directions are converses, not the same claim."
 
-- question: "A proof system for propositional logic that includes most valid natural deduction rules plus additional rules that derive some non-tautologies is very likely to be complete."
+- question: "A proof system for propositional logic that includes all valid natural deduction rules plus additional rules that derive some non-tautologies is still sound, because every valid rule it contains preserves truth."
   type: true-false
   answer: false
-  explanation: "Adding rules that derive non-tautologies breaks soundness — the system can now prove formulas that are not valid. A system can only be meaningfully 'complete' if it is also sound; an unsound system trivially 'proves' everything (including contradictions) and the notion of completeness loses its meaning. Completeness is only a virtue in the context of a sound system."
+  explanation: "Adding rules that derive non-tautologies breaks soundness — the system can now prove formulas that are not valid. Soundness is a property of the whole system: one rule that yields a non-tautology is enough to break it, however many valid rules sit beside it. The system does stay complete, since its natural deduction rules still prove every tautology, but completeness without soundness is of little worth: the system no longer separates valid formulas from invalid ones. Completeness is only a virtue in the context of a sound system."
 
 - question: "Why is it necessary to prove both soundness AND completeness, rather than just one of them?"
   type: short-answer

@@ -64,7 +64,7 @@ Practice applying these rules in mathematical contexts. Verify their validity wi
 - question: "If P → Q is true and Q is true, then P must be true. This valid inference form is called modus ponens."
   type: true-false
   answer: false
-  explanation: "This is NOT modus ponens — it is 'affirming the consequent,' which is an invalid inference. Modus ponens says: if P → Q is true AND P is true, then Q must be true. The premise that triggers the conclusion is the antecedent (P), not the consequent (Q). Affirming the consequent feels persuasive — if Q happened, maybe P caused it — but the implication only promises Q given P, not P given Q. A function can be continuous without being differentiable, so continuity alone tells you nothing about differentiability."
+  explanation: "This is NOT modus ponens — it is 'affirming the consequent,' which is an invalid inference. Modus ponens says: if P → Q is true AND P is true, then Q must be true. The premise that triggers the conclusion is the antecedent (P), not the consequent (Q). Affirming the consequent feels persuasive — if Q happened, maybe P caused it — but the implication only promises Q given P, not P given Q. For example, from 'if f is differentiable at 0, then f is continuous at 0' and 'f is continuous at 0', you cannot conclude that f is differentiable at 0: f(x) = |x| is continuous at 0 but not differentiable there."
 
 - question: "Give a concrete example of 'affirming the consequent' where the premises are true but the conclusion is false, and explain why the inference fails."
   type: short-answer

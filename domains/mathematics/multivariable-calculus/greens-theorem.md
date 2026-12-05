@@ -60,7 +60,7 @@ Check the theorem by hand on the unit square [0, 1]² with F = (−y, x). Going 
 - question: "Green's theorem says the circulation around a closed curve is determined entirely by the behavior of the vector field on the boundary curve — the interior is irrelevant."
   type: true-false
   answer: false
-  explanation: "This is backwards. Green's theorem says the OPPOSITE: the circulation on the boundary is *determined by* the double integral of the curl over the INTERIOR. The boundary behavior is the consequence of what happens inside. This is the theorem's deep insight: you can replace a hard boundary integral with an area integral, or vice versa, precisely because interior and boundary behavior are linked."
+  explanation: "Green's theorem says the circulation around C equals the double integral of the 2D curl over the INTERIOR region D. The line integral itself is computed from the field's values on C — that is the definition of circulation, not what the theorem adds. What the theorem adds is that this boundary total is exactly the sum of the local rotation at every interior point, so the interior is far from irrelevant. The two sides are two ways of computing the same number. This is the theorem's deep insight: you can replace a hard boundary integral with an area integral, or vice versa, precisely because interior and boundary behavior are linked."
 
 - question: "When a region D is tiled with tiny squares, adjacent squares share interior edges where their line integral contributions cancel, leaving only the outer boundary — this geometric cancellation is why Green's theorem works."
   type: true-false

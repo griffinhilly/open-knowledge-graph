@@ -61,7 +61,7 @@ Outline an argument and trace the logical flow from premises to conclusion. Iden
 - question: "An argument in which every premise is true must be logically consistent."
   type: true-false
   answer: false
-  explanation: "True premises do not guarantee consistency. An argument can have all true premises and still be internally inconsistent if the conclusion exceeds the scope the premises establish or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
+  explanation: "True premises cannot contradict each other, but they do not make the whole argument consistent. The conclusion can still clash with them: 'Every student passed; Maya is a student; therefore Maya failed' can have true premises and still reach a conclusion that contradicts them. In this topic's broader sense, an argument with all true premises is also internally inconsistent if the conclusion exceeds the scope the premises establish or if a key term shifts meaning between premise and conclusion. Logical consistency is a structural property — about how the parts fit together — distinct from whether the content of the premises is accurate."
 
 - question: "Equivocation undermines an argument's logical consistency because a key term shifts meaning between premise and conclusion, breaking the logical chain."
   type: true-false

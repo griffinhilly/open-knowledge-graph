@@ -1,0 +1,24 @@
+item	final	note
+X03-01	OK	Restored 'must' stem false; inconsistent classical theory proves everything, so it is decidable; undecidable implies consistent. Correct.
+X03-02	OK	New stem clearly false; one unsound rule breaks soundness; added rules keep completeness. Explanation true, matches misconception bullet.
+X03-03	OK	Equivalence over ZF; Gödel 1938 and Cohen 1963 relative consistency with ZF. Correct.
+X03-04	OK	1/4 = 0.0202..._3 is rational, not of form k/3^n, so never an endpoint. Correct.
+X03-05	OK	Every well-ordering of an n-element set has order type n; omega vs omega+1 example intact.
+X03-06	OK	New stem false (aleph_{omega+omega} singular); aleph_{omega_1} singular, both classes unbounded; Explainer edit true. Out of scope: line 29 calls aleph_{omega_1} regular.
+X03-07	CORRECTED	'divides' -> 'is a proper divisor of': well-founded relations must be irreflexive; rest of fixer's example (primes minimal, no global minimum) correct.
+X03-08	OK	AR = baseline x (RR-1): 1%, 40%, 4% all check; 120% slip removed.
+X03-09	OK	New stem false: infarct grows with occlusion time, brief ischemia gives stunning, time is muscle. Misconception edit true. Explainer line 80 overstates; out of scope.
+X03-10	OK	Stem false via 'Mary was sleeping' (D-state). Caveat: Maienborn also denies event arguments to copula 'is hot'; explanation frames it as Parsons' view.
+X03-11	HUMAN	No edit, confirmed. Fix needs a decision on the topic's universal-tree framing across misconceptions, MC 2 and Explainer.
+X03-12	OK	Kripke: rigid name identities necessary a posteriori; descriptions non-rigid, so contingent. Stem restored to 'all'. Correct.
+X03-13	OK	True premises are jointly consistent, but a conclusion can contradict them; Maya example works given pass/fail contraries. Matches misconception bullet.
+X03-14	OK	KJV Matt 5:3-4 'Blessed are the'/'Blessed are they' verified; self-contradiction removed; Explainer edit true. Misconception line 30 follows file format, not garbled.
+X03-15	OK	New stem false for whole numbers; explanation true and age-appropriate. Teaching point shifts from digit count to counting order; acceptable.
+X03-16	OK	Path A-1-B-2-C-3 has perfect matching {A1,B2,C3}; {A1},{C3} size 1 non-maximum. Correct.
+X03-17	OK	|x| continuous, not differentiable at 0: valid affirming-the-consequent instance.
+X03-18	OK	Positive plus even integers miss negative odds; over non-negatives 0 is even. Correct, self-correction removed.
+X03-19	OK	New stem false; Pólya smallest counterexample 906,150,257 checks. Concedes plausibility, so the 'no evidence' claim is gone.
+X03-20	OK	Explanation true: theorem equates boundary integral and interior curl integral. Stem false only as a claim about what the theorem says; slightly arguable.
+X03-21	OK	Dirichlet used real s>1; Apostol ch. 7 real-variable; no purely algebraic general proof. Stem and Explainer edits true.
+X03-22	OK	Zhang 2013: 70 million; Maynard then Polymath8b 2014: 246. Matches misconception line 33.
+X03-23	OK	New stem false; Exp-rate MLE mean n*lambda/(n-1) checks; unbiased CRLB-attaining estimator equals MLE (score zero). Correct.
