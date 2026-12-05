@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0877	RESTORE	-	medium	'most EXPTIME-complete problems' is incoherent; complete problems are interreducible, explanation argues none are in P
+G0878	KEEP	-	high	still false: undecidability is not about processing power; explanation fits
+G0879	RESTORE	-	high	softened logic garbled ('if one has none, very few do')
+G0880	KEEP	-	high	still false; explanation says 2^n is worst case, not usual outcome
+G0881	RESTORE	-	high	garbled 'can seldom be solved'
+G0882	RESTORE	-	high	'extremely difficult' is arguable; explanation argues against impossibility
+G0883	KEEP	-	medium	still false: same-approximability claim intact; explanation fits
+G0884	RESTORE	-	high	'testing most sequences' garbles the bounded-search decision procedure
+G0885	RESTORE	-	high	'most of the conditions for nearly every string' garbled; explanation addresses full satisfaction
+G0886	RESTORE	-	high	'Most context-free language' ungrammatical and arguable
+G0887	RESTORE	-	high	'is expected to be decidable' is a garbled hedge of a definitional claim
+G0888	RESTORE	-	medium	'should be injective' muddies a definitional claim; explanation says need not be
+G0889	RESTORE	-	high	'generally slower' is true; explanation concedes NFA simulation is asymptotically slower
+G0890	RESTORE	-	high	garbled 'requires mainly squaring'
+G0891	RESTORE	-	high	garbled 'can seldom realistically run'
+G0892	RESTORE	-	high	garbled 'mainly conditional branching'
+G0893	RESTORE	-	high	garbled 'primarily for inputs M is expected to halt on'
+G0894	RESTORE	-	high	garbled 'can seldom pass through'
+G0895	RESTORE	-	high	'mostly independent' contradicts 'does not rely'; explanation argues against independence
+G0896	KEEP	-	high	still false: fluctuations are the signal, not noise; explanation fits
+G0897	RESTORE	-	high	'equally in most directions' is incoherent; explanation contrasts with spherical wave
+G0898	KEEP	-	high	still false: fragment starts transparent and radiates heat; explanation fits
+G0899	RESTORE	-	high	garbled 'almost largely'
+G0900	RESTORE	-	high	'typically fragment' arguable; explanation says necessary not sufficient
+G0901	RESTORE	-	medium	'in most cases' invites argument since sin i is near 1 for most orientations
+G0902	RESTORE	-	high	garbled 'they are most rocky'
+G0903	KEEP	-	high	still false: most stars do not go supernova; explanation fits
+G0904	KEEP	-	medium	still false: neutrinos only in first step, ~2% energy; explanation fits
+G0905	RESTORE	-	medium	'most have identical luminosities' arguable after standardization; original is the clean misconception
+G0906	RESTORE	-	high	garbled 'have ceased largely'
+G0907	RESTORE	-	high	'rarely undergone rapid collapse' arguable; explanation cites repeated rapid shutdowns
+G0908	RESTORE	-	high	'most radiation escapes' borderline at ~50% transmittance; explanation argues against perfect transparency
+G0909	RESTORE	-	high	'typically more reliable' arguable; explanation argues against an absolute rule
+G0910	RESTORE	-	high	garbled 'can seldom reliably determine'
+G0911	RESTORE	-	high	'pure ... largely unaffected' self-contradictory and arguable
+G0912	RESTORE	-	medium	explanation rebuts 'all lakes', does not show most lakes lack varves
+G0913	RESTORE	-	high	garbled 'usually and unambiguously'
+G0914	KEEP	-	medium	still false: benthic signal is the more useful global record; explanation fits
+G0915	KEEP	-	medium	still false via 'no evidence for abrupt transitions'; explanation fits
+G0916	RESTORE	-	high	softened claim is true: explanation itself calls ice-albedo dominant
+G0917	RESTORE	-	medium	'most parcels' plus 'absolute conservation law' is incoherent
+G0918	RESTORE	-	medium	'uniformly across most wavelengths' muddled; explanation argues against all-wavelength uniformity
+G0919	RESTORE	-	high	garbled 'shifting primarily slightly'
+G0920	KEEP	-	medium	still false via 'no influence' on partitioning; explanation fits
+G0921	KEEP	-	medium	still false: ECS, not TCR, captures long-term consequences; explanation fits
+G0922	KEEP	-	medium	still false via 'at any geographic location'; explanation fits
+G0923	RESTORE	-	medium	'mostly independently' clashes with 'no mechanism linking them'
+G0924	RESTORE	-	high	ungrammatical 'Most cloud you see'
+G0925	RESTORE	-	high	garbled 'can seldom feel'
+G0926	KEEP	-	high	still false: most fossils are not dinosaur bones; explanation fits
+G0927	RESTORE	-	high	ungrammatical 'lost most its leaves'
+G0928	RESTORE	-	high	softened arguably true: most mineral species are rare
+G0929	RESTORE	-	high	ungrammatical 'Most eight planets'
+G0930	KEEP	-	high	still false: color alone is not enough; explanation fits
+G0931	RESTORE	-	high	ungrammatical 'Most cloud you see'
+G0932	RESTORE	-	high	ungrammatical 'Most place on Earth experiences'
+G0933	RESTORE	-	high	softened claim is true: the Sun outshines most stars (red dwarfs)
+G0934	RESTORE	-	medium	'nearly every rock' arguable since crust is mostly igneous
+G0935	KEEP	-	high	still false; explanation says most mountains are NOT volcanoes
+G0936	RESTORE	-	medium	'most tropical areas' arguable; explanation rebuts 'all'
+G0937	KEEP	-	high	still false: beaches constantly change; explanation fits
+G0938	RESTORE	-	high	'primarily during floods' arguable; explanation concedes floods do outsized erosion
+G0939	RESTORE	-	high	garbled modal 'should melt'
+G0940	RESTORE	-	high	garbled 'can seldom be depleted'
+G0941	RESTORE	-	high	softened claim is true: most sedimentary rocks are clastic
+G0942	RESTORE	-	high	garbled 'takes mainly a few years'
+G0943	RESTORE	-	high	'permanent dark side that seldom receives' self-contradictory
+G0944	KEEP	-	medium	still false: Bowen applies to igneous only; explanation fits
+G0945	RESTORE	-	high	garbled and arguably true: ductile deformation seldom fractures
+G0946	RESTORE	-	medium	'typically moved further from failure' arguable; explanation argues against blanket rule
+G0947	REWRITE	A fault with a low friction coefficient will always slip before a high-friction fault, regardless of shear stress, normal stress, or pore pressure.	medium	original true under 'all else equal'; explanation needs other parameters to vary
+G0948	RESTORE	-	medium	modal garble 'is expected to have experienced'
+G0949	RESTORE	-	high	garbled 'most layers ... through most depth'
+G0950	RESTORE	-	high	garbled 'typically ... generally ... generally'
+G0951	RESTORE	-	high	softened claim arguably true: larger rivers usually cut deeper valleys
+G0952	RESTORE	-	medium	'generally different composition' weakens claim; explanation argues eruption never changes chemistry
+G0953	RESTORE	-	high	ungrammatical 'Two rocks ... is expected'
+G0954	RESTORE	-	high	softened arguably true; explanation concedes Airy thick-crust case
+G0955	RESTORE	-	high	garbled and arguably true: most mass wasting has a trigger
+G0956	RESTORE	-	high	softened claim is true: most such rocks keep amphibolite assemblages
+G0957	RESTORE	-	high	modal garble 'should have formed'
+G0958	RESTORE	-	high	'uniform pressure from most directions' incoherent; explanation contrasts with all directions
+G0959	RESTORE	-	high	garbled 'can seldom belong'
+G0960	RESTORE	-	high	modal garble 'is expected to fall'
+G0961	KEEP	-	high	still false: parent material often not dominant; explanation fits
+G0962	RESTORE	-	medium	'typically subducts' arguable given partial continental subduction
+G0963	KEEP	-	high	still false: metamorphism is zoned, not uniform; explanation fits
+G0964	RESTORE	-	medium	'typically follows' arguable; explanation argues against required sequence
+G0965	RESTORE	-	high	garbled 'share most four oxygens'
+G0966	KEEP	-	medium	still false: olivine indicates short transport; explanation fits
+G0967	KEEP	-	medium	still false via 'catastrophic deposition leaves no structures'; explanation fits
+G0968	KEEP	-	high	still false: coarsening-upward indicates regression; explanation fits
+G0969	RESTORE	-	high	garbled 'can seldom be transported'
+G0970	RESTORE	-	high	garbled 'can seldom assign'
+G0971	RESTORE	-	high	'any ... typically' clash; most convergent boundaries do subduct
+G0972	RESTORE	-	high	modal garble 'is expected to be explained'
+G0973	RESTORE	-	high	garbled 'most stress released equally ... most equally stable'
+G0974	KEEP	-	medium	still false: polarity reversed hundreds of times; explanation fits
+G0975	KEEP	-	medium	still false via 'no meaningful geophysical information'; explanation fits
+G0976	KEEP	-	medium	still false: tares are detectable and correctable; explanation fits
+G0977	KEEP	-	high	still false: upward continuation keeps deep signal; explanation fits
+G0978	RESTORE	-	medium	'mainly ... not from deeper' muddled; explanation argues against upper-crust-only
+G0979	RESTORE	-	medium	modal garble 'is expected to be explained'
+G0980	RESTORE	-	medium	modal garble 'enforces ... should have'
+G0981	REWRITE	Standard RTP processing centers every magnetic anomaly over its source, including volcanic rocks carrying strong remanent magnetization from an ancient field.	high	both versions are a question, not a true/false statement
+G0982	KEEP	-	high	still false: models predict opposite crustal thickness; explanation fits
+G0983	KEEP	-	medium	still false via 'regardless of cost'; explanation fits
+G0984	RESTORE	-	medium	'generally indicates' arguable; explanation argues against single-cause reading
+G0985	RESTORE	-	medium	'straight lines ... primarily change direction' incoherent
+G0986	KEEP	-	high	still false: shadow zones need velocity decrease; explanation fits
+G0987	RESTORE	-	high	ungrammatical 'Most front passage' and arguably true
+G0988	KEEP	-	high	still false: water vapor is feedback, not forcing; explanation fits
+G0989	RESTORE	-	high	'usually more accurate' arguable; explanation says not automatically
+G0990	RESTORE	-	high	modal garble 'most deserts should be hot'
+G0991	RESTORE	-	high	garbled 'can seldom support'
+G0992	RESTORE	-	medium	'generally produce' arguable; explanation argues against unconditional storms
+G0993	RESTORE	-	high	'typically leads' arguable; explanation argues balance with shear
+G0994	RESTORE	-	high	'mostly dry dynamics' arguable; explanation concedes dry background is necessary
+G0995	RESTORE	-	high	explanation hinges on 'completely' wrapped dry slot
+G0996	RESTORE	-	medium	'conserved primarily for dry' muddled; explanation argues against 'only'
+G0997	RESTORE	-	high	garbled 'can primarily grow ... can seldom produce'
+G0998	RESTORE	-	medium	arguable: explanation says most aerosols are equally poor INPs
+G0999	RESTORE	-	high	'usually increases precipitation' arguable; warm advection drives ascent
+G1000	RESTORE	-	medium	garbled 'mainly a secondary role'
+G1001	KEEP	-	medium	still false: stability weakens vertical motion; explanation fits
+G1002	RESTORE	-	high	'typically precede' arguable in global records; explanation argues against 'always'
+G1003	KEEP	-	high	still false: tornado rotation is not Coriolis-driven; explanation fits
+G1004	RESTORE	-	medium	'usually accelerates' arguable; explanation calls TUTT effect double-edged
+G1005	RESTORE	-	high	garbled 'mainly a minor secondary role'
+G1006	RESTORE	-	high	softened arguably true: warm rain occurs mostly in warm clouds
+G1007	RESTORE	-	medium	'fully ... primarily' muddled; explanation argues against surface-map-only
+G1008	RESTORE	-	high	'mostly saturated air (100% RH)' self-contradictory
+G1009	KEEP	-	medium	still false: moderate shear organizes storms; explanation fits
+G1010	KEEP	-	high	still false: 75-90% of deep-sea organisms bioluminesce; explanation fits
+G1011	RESTORE	-	high	'most produce blue-green' is true; explanation rebuts 'all'
+G1012	RESTORE	-	high	'generally dominated by wind' arguable; explanation argues against universal
+G1013	KEEP	-	medium	still false: Ekman transport is 90 degrees to wind; explanation fits
+G1014	RESTORE	-	high	softened arguably true: larger waves usually have longer periods
+G1015	KEEP	-	high	still false: dead zones are seasonally reversible; explanation fits
+G1016	KEEP	-	high	still false: N and Fe limit most ocean regions; explanation fits
+G1017	RESTORE	-	high	'typically support greatest production' arguable; explanation argues against 'always'
+G1018	KEEP	-	high	still false: OMZs are at intermediate depth; explanation fits
+G1019	RESTORE	-	high	garbled 'primarily a minor secondary role'
+G1020	RESTORE	-	high	softened arguably true: observed Arctic productivity rose with ice loss
+G1021	RESTORE	-	high	garbled 'can seldom survive ... seldom exchange'
+G1022	RESTORE	-	high	'typically produces more aeolian activity' arguable; explanation rebuts 'always'

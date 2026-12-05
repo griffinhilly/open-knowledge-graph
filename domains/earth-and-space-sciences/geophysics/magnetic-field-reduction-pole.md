@@ -54,7 +54,7 @@ Test the filter on a body whose position you know. Compute the anomaly of an ind
   answer: 1
   explanation: "In the frequency domain, RTP involves a filter that divides by terms containing sin(I) and cos(I) where I is the magnetic inclination. At low inclinations (near the magnetic equator), sin(I) ≈ 0, causing the filter to amplify noise catastrophically — the division becomes unstable. For this reason, RTP is generally not applied to data collected within about 10–15° of the magnetic equator. Alternatives such as reduction to the equator or pseudogravity transformation are used instead in these regions."
 
-- question: "After RTP processing is applied, a volcanic sequence still shows anomaly peaks displaced from known volcanic vents. This is unexpected because RTP should have centered most anomalies. What is the most likely explanation?"
+- question: "Standard RTP processing centers every magnetic anomaly over its source, including volcanic rocks carrying strong remanent magnetization from an ancient field."
   type: true-false
   answer: false
   explanation: "Standard RTP assumes all sources are magnetized parallel to the present ambient field (induced magnetization only). Volcanic rocks commonly acquire remanent magnetization in the direction of the ancient field at the time they cooled — this direction may differ substantially from the current ambient field. When remanence direction and ambient field direction diverge, the standard RTP correction (which assumes they are identical) will not correctly relocate the anomaly peak. The statement is false because it implies RTP corrects for all sources unconditionally; it does not work for bodies with significant remanent magnetization in a non-ambient direction."

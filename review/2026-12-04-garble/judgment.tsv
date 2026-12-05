@@ -4,3 +4,4 @@ G0503	GB04	restore stem; double-bond tiebreak predates current rules, so 'older 
 G0516	GB04	restore stem; explanation's higher/lower priority rule is wrong, rank position decides the label
 G0545	GB04	restore stem; explanation's examples are not same-formula pairs
 G0738	GB06	confirmed: duration-greedy picks B then C (no overlap), also 2; stem still false, explanation needs a new counterexample
+G0883	GB07	explanation's 'Partition has no PTAS' is wrong for the min-larger-part version, which has an FPTAS; stem still false
