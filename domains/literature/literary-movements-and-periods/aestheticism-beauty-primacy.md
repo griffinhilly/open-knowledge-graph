@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - decadent-literature-beauty-excess
-- symbolism-poetry-suggestion-music
 tags:
 - aestheticism
 - beauty

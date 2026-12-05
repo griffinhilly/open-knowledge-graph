@@ -7,7 +7,6 @@ prerequisites:
 - id: literary-analysis-overview
   type: hard
 builds-toward:
-- ghazal-form
 - ghazal-urdu-emotion
 tags:
 - indian-literature

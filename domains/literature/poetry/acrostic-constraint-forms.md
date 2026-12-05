@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: sound-devices-in-poetry
   type: soft
-builds-toward:
-- concrete-poetry-visual
+builds-toward: []
 tags:
 - acrostic
 - constraint

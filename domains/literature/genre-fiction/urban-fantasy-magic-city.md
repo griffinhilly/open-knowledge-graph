@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: genre-world-building-consistency
   type: soft
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - urban-fantasy
 - contemporary

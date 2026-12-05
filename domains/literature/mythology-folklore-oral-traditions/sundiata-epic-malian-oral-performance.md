@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: hero-journey-monomyth-campbell
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - sundiata
 - mali-empire

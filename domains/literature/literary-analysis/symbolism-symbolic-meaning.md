@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: literary-terminology-core-concepts
   type: soft
-builds-toward:
-- extended-metaphor-analysis
+builds-toward: []
 tags:
 - symbolism
 - symbol

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: russian-19th-century-novel-psychological-realism
   type: soft
-builds-toward:
-- psychological-novel-consciousness
+builds-toward: []
 tags:
 - tolstoy
 - dostoevsky

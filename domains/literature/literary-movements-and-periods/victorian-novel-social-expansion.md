@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - literary-realism-objective-representation
-- naturalism-scientific-determinism
 tags:
 - victorian
 - novel

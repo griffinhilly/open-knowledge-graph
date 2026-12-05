@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: enlightenment-literature-reason-overview
   type: hard
-builds-toward:
-- irony-in-literature
+builds-toward: []
 tags:
 - neoclassical
 - satire

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - jazz-age-modernity-urban-culture
-- existentialism-freedom-responsibility-literature
 tags:
 - lost-generation
 - disillusionment

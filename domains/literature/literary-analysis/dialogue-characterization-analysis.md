@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - character-arc-analysis
-- tone-development-analysis
 tags:
 - dialogue
 - character

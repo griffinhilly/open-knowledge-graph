@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - poetic-line-and-lineation
-- poetic-compression-and-economy
 tags:
 - free verse
 - vers libre

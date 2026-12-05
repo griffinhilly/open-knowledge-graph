@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: medieval-vernacular-literature-overview
   type: hard
-builds-toward:
-- allegory-and-extended-metaphor
+builds-toward: []
 tags:
 - medieval
 - dante

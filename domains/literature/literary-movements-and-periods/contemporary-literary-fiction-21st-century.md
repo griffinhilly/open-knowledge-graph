@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: postmodernism-metafiction-self-reflexivity
   type: soft
+- id: minimalism-reduction-economy
+  type: soft
 tags:
 - contemporary
 - 21st-century

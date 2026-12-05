@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - poetic-voice-and-tone
-- allegory-and-extended-metaphor
 - concrete-vs-abstract-in-poetry
 tags:
 - imagery

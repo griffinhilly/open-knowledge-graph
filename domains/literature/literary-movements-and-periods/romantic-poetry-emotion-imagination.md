@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - victorian-poetry-anxiety-doubt
-- imagism-poetry-precision-clarity
 tags:
 - romantic
 - poetry

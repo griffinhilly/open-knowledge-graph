@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - poetic-compression-and-economy
-- poetic-argument-and-structure
 tags:
 - enjambment
 - end-stopped

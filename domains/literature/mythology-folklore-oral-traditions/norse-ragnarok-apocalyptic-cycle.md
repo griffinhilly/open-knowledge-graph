@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: norse-eddas-cosmology-creation
   type: hard
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - ragnarok
 - apocalypse

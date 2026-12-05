@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: decadent-literature-beauty-excess
   type: soft
+- id: literary-realism-objective-representation
+  type: soft
 builds-toward:
 - stream-of-consciousness-technique
 - imagism-poetry-precision-clarity

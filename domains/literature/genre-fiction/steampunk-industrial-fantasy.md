@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: historical-fiction
   type: hard
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - steampunk
 - alternate-history

@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: egyptian-pantheon-gods-cosmology
   type: hard
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - egyptian-afterlife
 - pyramid-texts

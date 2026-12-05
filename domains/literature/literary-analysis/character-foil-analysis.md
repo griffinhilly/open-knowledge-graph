@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: theme-identification
   type: soft
-builds-toward:
-- thematic-development
+builds-toward: []
 tags:
 - character
 - foil

@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: unreliable-narrator
   type: hard
-builds-toward:
-- psychological-thriller-unreliable-mind
+builds-toward: []
 tags:
 - psychological-horror
 - madness

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: harlem-renaissance-african-american-literature
   type: soft
-builds-toward:
-- contemporary-literary-fiction-21st-century
+builds-toward: []
 tags:
 - black-arts
 - african-american

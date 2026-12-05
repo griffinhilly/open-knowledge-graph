@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - symbolism-in-literature
-- thematic-development
 tags:
 - imagery
 - sensory detail

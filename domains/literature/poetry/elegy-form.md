@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - poetic-tradition-and-influence
-- poetic-argument-and-structure
 tags:
 - elegy
 - grief

@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: harlem-renaissance-movement-overview
   type: hard
-builds-toward:
-- blues-stanza-poetry
+builds-toward: []
 tags:
 - hughes
 - harlem-renaissance

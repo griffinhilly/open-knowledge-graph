@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - zola-experimental-novel-naturalism
-- modernism-fragmentation-form
 tags:
 - naturalism
 - determinism

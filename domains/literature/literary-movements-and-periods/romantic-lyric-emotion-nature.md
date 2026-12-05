@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: romanticism-movement-overview
   type: hard
-builds-toward:
-- lyric-poetry
+builds-toward: []
 tags:
 - romanticism
 - lyric

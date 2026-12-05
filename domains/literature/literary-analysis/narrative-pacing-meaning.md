@@ -18,9 +18,7 @@ prerequisites:
   type: soft
 - id: plot-development-analysis
   type: soft
-builds-toward:
-- tone-development-analysis
-- authorial-intent-inference
+builds-toward: []
 tags:
 - pacing
 - narrative

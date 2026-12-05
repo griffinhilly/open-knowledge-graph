@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: figurative-language
   type: soft
-builds-toward:
-- dramatic-monologue-in-poetry
+builds-toward: []
 tags:
 - rhetoric
 - direct-address

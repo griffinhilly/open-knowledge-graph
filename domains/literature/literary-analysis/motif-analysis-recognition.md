@@ -11,7 +11,6 @@ prerequisites:
 - id: theme-identification
   type: hard
 builds-toward:
-- extended-metaphor-analysis
 - thematic-development
 tags:
 - motif

@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: medieval-courtly-love-lyric
   type: soft
-builds-toward:
-- renaissance-humanist-recovery-classical
-- shakespearean-drama-early-modern
+builds-toward: []
 tags:
 - chaucer
 - english

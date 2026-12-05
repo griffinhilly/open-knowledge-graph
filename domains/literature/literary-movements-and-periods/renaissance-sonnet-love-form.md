@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - shakespearean-drama-early-modern
-- romantic-poetry-emotion-imagination
 tags:
 - sonnet
 - renaissance

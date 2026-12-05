@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: naturalism-scientific-determinism
   type: hard
-builds-toward:
-- modernism-fragmentation-form
+builds-toward: []
 tags:
 - zola
 - naturalism

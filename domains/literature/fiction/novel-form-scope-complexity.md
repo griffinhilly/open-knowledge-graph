@@ -9,7 +9,6 @@ prerequisites:
 - id: narrative-structures-cross-cultural
   type: soft
 builds-toward:
-- character-arc-analysis
 - subplot-and-subtext
 tags:
 - form

@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: sufi-mystical-poetry-ecstatic-tradition
   type: soft
+- id: persian-poetry-classical-forms-ghazal-rubaiyat
+  type: soft
 builds-toward: []
 tags:
 - persian-literature

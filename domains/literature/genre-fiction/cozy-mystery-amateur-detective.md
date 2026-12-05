@@ -6,8 +6,7 @@ course: genre-fiction
 prerequisites:
 - id: mystery-genre
   type: hard
-builds-toward:
-- mystery-genre-puzzle-structure
+builds-toward: []
 tags:
 - cozy-mystery
 - amateur-detective

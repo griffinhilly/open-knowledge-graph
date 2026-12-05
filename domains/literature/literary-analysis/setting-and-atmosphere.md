@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - tone-and-mood
-- symbolism-in-literature
 tags:
 - setting
 - atmosphere

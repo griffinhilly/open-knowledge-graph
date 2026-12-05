@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: hero-journey-monomyth-campbell
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - mahabharata
 - dharma

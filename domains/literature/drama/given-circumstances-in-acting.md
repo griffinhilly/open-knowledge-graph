@@ -8,8 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - objective-in-character-action
-- characterization-dialogue
-- character-interpretation-texts
 tags:
 - acting
 - Stanislavski

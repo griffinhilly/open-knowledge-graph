@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - norse-ragnarok-apocalyptic-cycle
-- comparative-mythology-patterns
 tags:
 - norse-mythology
 - eddas

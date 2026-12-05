@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - mood-in-storytelling
-- sensory-details-description
 tags:
 - setting
 - atmosphere

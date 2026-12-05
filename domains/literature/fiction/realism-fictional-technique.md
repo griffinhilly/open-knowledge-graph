@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: characterization-methods
   type: soft
-builds-toward:
-- stream-of-consciousness
+builds-toward: []
 tags:
 - realism
 - technique

@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: enlightenment-literature-reason-overview
   type: hard
-builds-toward:
-- novel-form
+builds-toward: []
 tags:
 - novel
 - eighteenth-century

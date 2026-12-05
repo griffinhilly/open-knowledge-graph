@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - eighteenth-century-rise-novel
-- literary-realism-objective-representation
 tags:
 - cervantes
 - don-quixote

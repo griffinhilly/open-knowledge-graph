@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: moral-ambiguity-and-complex-antagonists
   type: hard
-builds-toward:
-- hardboiled-noir-moral-ambiguity
+builds-toward: []
 tags:
 - crime-fiction
 - criminal-protagonist

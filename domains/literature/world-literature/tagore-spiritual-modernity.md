@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: bengali-literature-renaissance-modernity
   type: soft
+- id: bhakti-vernacular-poetry-devotion-tradition
+  type: soft
 builds-toward: []
 tags:
 - indian-literature

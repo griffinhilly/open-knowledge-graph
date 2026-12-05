@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: romantic-poetry-emotion-imagination
   type: soft
-builds-toward:
-- aestheticism-beauty-primacy
-- modernism-fragmentation-form
+builds-toward: []
 tags:
 - victorian
 - poetry

@@ -2585,3 +2585,4 @@ ADD	perimeter-finding-regular-shapes-3rd	perimeter	soft	high	two reviewers agree
 ADD	dihedral-groups	group-actions	soft	high	two reviewers agree: A standard example of an action.	[would create cycle]
 ADD	order-group-element	sylow-theorems	soft	high	two reviewers agree: Element orders are used but subgroup orders are central.	[would create cycle]
 ADD	order-of-group-element	sylow-theorems	soft	high	two reviewers agree: Same as order-group-element (A is a duplicate topic).	[would create cycle]
+ADD	first-person-narration-subjectivity-limitation	unreliable-narrator	soft	high	two reviewers agree: Every case B analyzes (Stevens, Humbert, Nick, the governess) is a first-person narrator whose limited, self-interested view A explains.	[would create cycle]

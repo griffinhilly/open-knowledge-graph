@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: thematic-development
   type: soft
-builds-toward:
-- literary-argument-writing
+builds-toward: []
 tags:
 - intertextuality
 - allusion

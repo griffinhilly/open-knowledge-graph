@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: underworld-descent-underworld-journey
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - gilgamesh
 - mesopotamian-epic

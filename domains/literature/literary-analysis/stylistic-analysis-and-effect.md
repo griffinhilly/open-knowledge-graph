@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: tone-register-and-effect
   type: soft
-builds-toward:
-- interpretation-ambiguity-and-validity
+builds-toward: []
 tags:
 - style
 - diction

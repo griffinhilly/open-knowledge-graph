@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: evidence-and-support
   type: hard
-builds-toward:
-- textual-analysis-and-interpretation
+builds-toward: []
 tags:
 - argument
 - thesis

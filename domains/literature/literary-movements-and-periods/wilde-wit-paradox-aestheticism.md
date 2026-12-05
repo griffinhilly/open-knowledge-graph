@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - decadent-literature-beauty-excess
-- modernism-fragmentation-form
 tags:
 - wilde
 - aestheticism

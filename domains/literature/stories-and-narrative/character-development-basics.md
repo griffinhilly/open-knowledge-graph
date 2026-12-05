@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - static-vs-dynamic-change
-- dialogue-characterization
 tags:
 - character
 - development

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: tone-and-mood
   type: soft
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - noir
 - aesthetic

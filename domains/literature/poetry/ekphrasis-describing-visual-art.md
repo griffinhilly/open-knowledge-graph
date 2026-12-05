@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: imagery-in-poetry
   type: soft
-builds-toward:
-- intertextuality-and-allusion
+builds-toward: []
 tags:
 - ekphrasis
 - visual-art

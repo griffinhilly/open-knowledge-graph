@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: medieval-romance-form-adventure
   type: soft
-builds-toward:
-- renaissance-humanist-recovery-classical
-- renaissance-sonnet-love-form
+builds-toward: []
 tags:
 - dante
 - epic

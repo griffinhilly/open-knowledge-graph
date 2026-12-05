@@ -9,7 +9,6 @@ prerequisites:
 - id: interior-consciousness-and-mind-representation
   type: soft
 builds-toward:
-- psychological-novel-consciousness
 - modernism-international-movements
 tags:
 - expressionism

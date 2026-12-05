@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: adventure-fiction-episodic
   type: soft
-builds-toward:
-- high-fantasy-secondary-world
+builds-toward: []
 tags:
 - sword-sorcery
 - adventure

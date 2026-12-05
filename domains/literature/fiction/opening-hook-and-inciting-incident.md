@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-voice
   type: soft
-builds-toward:
-- suspense-and-tension-building
-- resolution-and-denouement-genre-variation
+builds-toward: []
 tags:
 - opening
 - hook

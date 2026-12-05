@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: greek-pantheon-olympians
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - odyssey
 - odysseus

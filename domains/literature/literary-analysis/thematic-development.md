@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: motif-analysis-recognition
   type: soft
+- id: character-motivation-and-development
+  type: soft
 builds-toward:
 - literary-argument-writing
 tags:

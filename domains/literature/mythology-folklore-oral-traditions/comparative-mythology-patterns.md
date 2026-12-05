@@ -6,6 +6,8 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: myth-definition-cultural-narrative
   type: hard
+- id: flood-narrative-universal-pattern
+  type: soft
 tags:
 - comparative-mythology
 - cross-cultural

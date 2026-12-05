@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: genre-parody-metafiction-self-awareness
   type: soft
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - satire
 - irony

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: story-and-narrative-basics
   type: hard
+- id: hard-sf-extrapolation-rigor-scientific
+  type: soft
 tags:
 - science-fiction
 - anthropology

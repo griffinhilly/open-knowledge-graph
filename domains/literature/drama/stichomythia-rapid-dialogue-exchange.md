@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: conversational-implicature
   type: soft
-builds-toward:
-- blank-verse
+builds-toward: []
 tags:
 - dialogue
 - Greek drama

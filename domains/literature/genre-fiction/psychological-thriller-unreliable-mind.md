@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: thriller-escalating-tension
   type: soft
-builds-toward:
-- psychological-horror-mind-dissolution
+builds-toward: []
 tags:
 - psychological-thriller
 - unreliable-narrator

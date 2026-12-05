@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: setting-and-atmosphere
   type: soft
-builds-toward:
-- psychological-novel-consciousness
+builds-toward: []
 tags:
 - domestic
 - family

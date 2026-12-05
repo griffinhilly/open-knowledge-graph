@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: romanticism-sublime-infinite-nature
   type: soft
-builds-toward:
-- victorian-novel-social-expansion
+builds-toward: []
 tags:
 - gothic
 - novel

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - magical-realist-aesthetics-form
-- postmodernism-metafiction-self-reflexivity
 tags:
 - surrealism
 - unconscious

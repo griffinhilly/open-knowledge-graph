@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: greek-pantheon-olympians
   type: hard
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - greco-roman
 - syncretism

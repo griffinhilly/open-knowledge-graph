@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: romance-emotional-narrative-arc
   type: hard
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - paranormal-romance
 - romance

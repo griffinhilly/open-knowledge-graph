@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - japanese-modernism-consciousness-technique
-- kawabata-minimalism-essence
 tags:
 - japanese-literature
 - meiji

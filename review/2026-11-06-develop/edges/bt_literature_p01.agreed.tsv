@@ -1,0 +1,146 @@
+DROP	passive-voice	narrative-voice	-	high	two reviewers agree: B mentions passive constructions once as an example of diction; it rests on diction-and-style, not grammar of voice.
+DROP	eighteenth-century-novel-rise	novel-form	-	high	two reviewers agree: B is the general long-form structure (duration, subplot, scene vs summary); the history of the novel's rise is not used.
+DROP	genre-boundary-crossing	postmodern-metafictional-play	-	high	two reviewers agree: B's play is about breaking narrative conventions (closure, order, frame); genre hybridity is not drawn on.
+DROP	literary-versus-genre-fiction	postmodern-metafictional-play	-	high	two reviewers agree: B does not use the literary/genre distinction.
+ADD	second-person-narration-you	postmodern-metafictional-play	soft	high	two reviewers agree: B's learning method and a question rest on Calvino's second-person address to the reader as a convention-breaking device.
+DROP	expressionist-theatre-interior-states	psychological-novel-consciousness	-	high	two reviewers agree: B's interiority comes through narrative technique (SoC, free indirect discourse); expressionist staging is not used.
+DROP	domestic-fiction-intimacy	psychological-novel-consciousness	-	high	two reviewers agree: B's minimal external events are about consciousness, not the domestic genre.
+DROP	kunstlerroman-artist-formation	psychological-novel-consciousness	-	high	two reviewers agree: B does not draw on the artist-novel genre.
+ADD	realism-and-verisimilitude	psychological-novel-consciousness	soft	high	two reviewers agree: B defines itself against the Victorian realist novel's treatment of the past as backstory, in its explainer and a question.
+DROP	tolstoy-dostoevsky-psychological	psychological-novel-consciousness	-	high	two reviewers agree: B works from Woolf, Proust and Joyce; nineteenth-century Russian psychological realism is not drawn on.
+DROP	dostoevsky-existential-narrative	psychological-novel-consciousness	-	high	two reviewers agree: B works from modernist examples; Dostoevsky is not drawn on.
+DROP	tale-genji-heian-narrative	psychological-novel-consciousness	-	high	two reviewers agree: B does not draw on Genji.
+DROP	opening-hook-and-inciting-incident	resolution-and-denouement-genre-variation	-	high	two reviewers agree: B is about endings by genre; openings are not drawn on.
+DROP	alternate-history-divergence	science-fiction-speculation-extrapolation	-	high	two reviewers agree: B is the general SF method; alternate history is a narrower case that draws on it, not the reverse.
+DROP	naturalism-philosophical-system	social-realism-engagement	-	high	two reviewers agree: Siblings that both rest on realism; B's sympathy-as-politics does not draw on deterministic naturalism.
+DROP	realism-fictional-technique	stream-of-consciousness	-	high	two reviewers agree: B mentions realism only in one comparison; it rests on point of view and interiority.
+DROP	show-tell-narrative-technique	stream-of-consciousness	-	high	two reviewers agree: B's report-vs-render contrast is its own; showing and telling is not drawn on.
+DROP	james-joyce-ulysses-consciousness	stream-of-consciousness	-	high	two reviewers agree: B uses Molly Bloom as one example; the Joyce topic draws on the technique, not the reverse.
+DROP	climax-and-central-crisis	suspense-and-tension-building	-	high	two reviewers agree: B never invokes the climax; tension is built through stakes and withheld information.
+DROP	opening-hook-and-inciting-incident	suspense-and-tension-building	-	high	two reviewers agree: B does not draw on openings or the inciting incident.
+DROP	time-travel-narrative-mechanics	alternate-history-divergence	-	high	two reviewers agree: B's divergence-point method does not draw on time-travel mechanics.
+DROP	hardboiled-noir-moral-ambiguity	crime-fiction-underworld-perspective	-	high	two reviewers agree: B contrasts crime fiction with detective fiction in general; hardboiled is not drawn on.
+DROP	locked-room-mystery-impossible-crime	detective-protagonist-investigation	-	high	two reviewers agree: B's detective methods and characterization do not draw on the locked-room subgenre.
+DROP	alternate-history-divergence	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B treats blending generally through fantasy-mystery and does not use A.
+DROP	cyberpunk-technology-corruption	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on cyberpunk.
+DROP	genre-fiction-vs-literary	genre-blending-hybridity	-	high	two reviewers agree: B is about blending genres with each other; the genre/literary divide is not drawn on.
+DROP	gothic-romance-desire-danger	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on gothic romance.
+DROP	noir-aesthetic-moral-corruption	genre-blending-hybridity	-	high	two reviewers agree: B names a noir thriller once as an example; it does not need the noir topic.
+DROP	paranormal-romance-supernatural-love	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on paranormal romance.
+DROP	satire-genre-mockery-critique	genre-blending-hybridity	-	high	two reviewers agree: B names satirical horror once as an example; it does not need the satire topic.
+DROP	steampunk-industrial-fantasy	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on steampunk.
+DROP	urban-fantasy-magic-city	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on urban fantasy.
+DROP	weird-fiction-cosmic-strange	genre-blending-hybridity	-	high	two reviewers agree: A is one possible hybrid; B does not draw on weird fiction.
+DROP	crime-fiction-underworld-perspective	hardboiled-noir-moral-ambiguity	-	high	two reviewers agree: B is a detective subgenre; crime fiction told from the criminal's side is not drawn on.
+DROP	sword-sorcery-adventure-fantasy	high-fantasy-secondary-world	-	high	two reviewers agree: B mentions small-scale conflict only as a contrast; sword and sorcery is not drawn on.
+DROP	cozy-mystery-amateur-detective	mystery-genre-puzzle-structure	-	high	two reviewers agree: B's fair-play puzzle uses Christie generally; the cozy subgenre draws on B, not the reverse.
+DROP	cosmic-horror-insignificance	psychological-horror-mind-dissolution	-	high	two reviewers agree: B contrasts itself with external-threat horror in general; cosmic horror is not drawn on.
+DROP	psychological-thriller-unreliable-mind	psychological-horror-mind-dissolution	-	high	two reviewers agree: Siblings sharing unreliable-narrator; B mentions gaslighting once in passing.
+DROP	psychological-horror-mind-dissolution	psychological-thriller-unreliable-mind	-	high	two reviewers agree: Siblings; B only distinguishes itself from psychological horror in one misconception.
+ADD	hard-sf-extrapolation-rigor-scientific	soft-sf-social-extrapolation-experimentation	soft	high	two reviewers agree: B defines soft SF against hard SF's technical rigor in its core idea and a question.
+DROP	dante-alighieri-divine-comedy	allegory-and-extended-metaphor	-	high	two reviewers agree: B works from Animal Farm and general principle; Dante is an allegory that draws on B, not the reverse.
+DROP	imagery-in-poetry	allegory-and-extended-metaphor	-	high	two reviewers agree: B builds on symbolism and figurative language; poetic imagery is mentioned only in passing.
+DROP	narrative-pacing-meaning	authorial-intent-inference	-	high	two reviewers agree: B does not draw on pacing analysis.
+DROP	character-types-and-roles	character-arc-analysis	-	high	two reviewers agree: B's flat/round contrast comes from characterization-methods (hard); dramatic role types are not drawn on.
+DROP	objective-in-character-action	character-arc-analysis	-	high	two reviewers agree: B's want-vs-need rests on character-motivation-and-development (hard); the acting term is not needed.
+DROP	novel-form-scope-complexity	character-arc-analysis	-	high	two reviewers agree: B's arc analysis works in any narrative length; novel form is not drawn on.
+DROP	given-circumstances-in-acting	character-interpretation-texts	-	high	two reviewers agree: B is textual interpretation; the acting method is not drawn on.
+DROP	naturalism-philosophical-system	character-motivation-and-development	-	high	two reviewers agree: B treats motivation generally; naturalist determinism is not drawn on.
+DROP	given-circumstances-in-acting	characterization-dialogue	-	high	two reviewers agree: B does not draw on the acting method.
+DROP	subtext-implicit-meaning-below	characterization-dialogue	-	high	two reviewers agree: B already takes dialogue-subtext-meaning, which covers subtext; the drama topic would be redundant.
+DROP	objective-in-character-action	conflict-analysis-narrative	-	high	two reviewers agree: B mentions desire only in passing; the acting term is not needed.
+DROP	character-interpretation-texts	dialogue-analysis-and-function	-	high	two reviewers agree: B already takes characterization-dialogue; the broader character-interpretation topic is not drawn on.
+DROP	motif-analysis-recognition	extended-metaphor-analysis	-	high	two reviewers agree: B traces one comparison's vehicle and tenor; motif recurrence is not drawn on.
+DROP	symbol-interpretation-method	extended-metaphor-analysis	-	high	two reviewers agree: B never invokes symbols; it rests on metaphor and figurative close reading.
+DROP	symbolism-symbolic-meaning	extended-metaphor-analysis	-	high	two reviewers agree: B never invokes symbols; it rests on metaphor and figurative close reading.
+DROP	intertextual-analysis-and-meaning	genre-analysis-and-meaning	-	high	two reviewers agree: B is about genre conventions; intertextuality is not drawn on.
+DROP	stylistic-analysis-and-effect	interpretation-ambiguity-and-validity	-	high	two reviewers agree: B does not draw on stylistic analysis.
+DROP	ekphrasis-describing-visual-art	intertextuality-and-allusion	-	high	two reviewers agree: B treats text-to-text reference; ekphrasis is not mentioned.
+DROP	neoclassical-satire-pope-swift	irony-in-literature	-	high	two reviewers agree: B uses A Modest Proposal as one example; satire draws on irony, not the reverse.
+DROP	intertextuality-and-allusion	literary-argument-writing	-	high	two reviewers agree: B does not draw on intertextuality.
+DROP	genre-analysis-and-meaning	literary-context-and-interpretation	-	high	two reviewers agree: B mentions period conventions, not genre; genre analysis is not drawn on.
+DROP	trauma-representation-witness	stream-of-consciousness-close-reading	-	high	two reviewers agree: B mentions trauma once; the advanced trauma-theory topic is not drawn on.
+DROP	setting-and-atmosphere	symbolism-in-literature	-	high	two reviewers agree: A is already an ancestor of B through imagery-in-literature; a direct edge is redundant.
+DROP	literary-argument-thesis	textual-analysis-and-interpretation	-	high	two reviewers agree: B is the analysis step that feeds a thesis; dominant direction runs from B to A.
+DROP	character-foil-analysis	thematic-development	-	high	two reviewers agree: B does not draw on foils.
+ADD	character-motivation-and-development	thematic-development	soft	high	two reviewers agree: B's core and method track themes through character action and a character's changing outlook.
+DROP	imagery-in-literature	thematic-development	-	high	two reviewers agree: B's recurring images come through motif-analysis-recognition, which it already takes.
+DROP	setting-functional-analysis	thematic-development	-	high	two reviewers agree: B does not draw on setting.
+DROP	dialogue-characterization-analysis	tone-development-analysis	-	high	two reviewers agree: B traces tone through diction, syntax and imagery; dialogue is not drawn on.
+DROP	narrative-pacing-meaning	tone-development-analysis	-	high	two reviewers agree: B does not draw on pacing.
+ADD	first-person-narration-subjectivity-limitation	unreliable-narrator	soft	high	two reviewers agree: Every case B analyzes (Stevens, Humbert, Nick, the governess) is a first-person narrator whose limited, self-interested view A explains.
+DROP	third-person-limited-narrative-perspective	unreliable-narrator	-	high	two reviewers agree: B's examples are first-person; third-person limited is not drawn on.
+DROP	character-arc-analysis	unreliable-narrator	-	high	two reviewers agree: B does not draw on character arcs.
+DROP	victorian-poetry-anxiety-doubt	aestheticism-beauty-primacy	-	high	two reviewers agree: B reacts against Victorian moral didacticism in general; the religious doubt of Victorian poetry is not drawn on.
+DROP	jazz-age-modernity-urban-culture	beat-generation-countercultural-spontaneity	-	high	two reviewers agree: B never mentions jazz or the 1920s; it builds on existentialism and SoC.
+DROP	beat-generation-countercultural-spontaneity	contemporary-literary-fiction-21st-century	-	high	two reviewers agree: A is already an ancestor of B through postmodernism-metafiction-self-reflexivity; B does not name the Beats.
+DROP	black-arts-movement-1960s	contemporary-literary-fiction-21st-century	-	high	two reviewers agree: B's global multiplicity does not draw on the Black Arts Movement.
+DROP	cyberpunk-digital-dystopia	contemporary-literary-fiction-21st-century	-	high	two reviewers agree: B's digital forms are formal experiments in print, not cyberpunk dystopia.
+ADD	minimalism-reduction-economy	contemporary-literary-fiction-21st-century	soft	high	two reviewers agree: B's core idea and learning method define its formal range from maximalism to minimalism, which A explains.
+DROP	classical-rhetoric-ancient-tradition	eighteenth-century-rise-novel	-	high	two reviewers agree: A is already an ancestor of B through enlightenment-satire-social-critique; B does not draw on rhetoric.
+DROP	lost-generation-post-wwi-disillusionment	existentialism-freedom-responsibility-literature	-	high	two reviewers agree: B works from Sartre and Camus; the Lost Generation is not drawn on.
+DROP	romantic-hero-rebellious-individual	existentialism-freedom-responsibility-literature	-	high	two reviewers agree: B does not draw on the Romantic hero.
+DROP	romantic-poetry-emotion-imagination	imagism-poetry-precision-clarity	-	high	two reviewers agree: A is already an ancestor of B through modernism and symbolism; B names Romantic poetry only in passing.
+ADD	harlem-renaissance-african-american-literature	jazz-age-modernity-urban-culture	soft	high	two reviewers agree: B centers Langston Hughes and jazz's African American roots, which A covers.
+DROP	cervantes-don-quixote-novel-form	literary-realism-objective-representation	-	high	two reviewers agree: A is already an ancestor of B through victorian-novel and eighteenth-century-rise-novel; B does not draw on Cervantes.
+ADD	postcolonial-rewriting-decolonization	magical-realist-aesthetics-form	soft	high	two reviewers agree: B's core idea, a question and its explainer tie magical realism to postcolonial expression of non-Western worldviews.
+DROP	flaubert-stylistic-perfection-realism	modernism-fragmentation-form	-	high	two reviewers agree: A is already an ancestor of B through decadent literature and aestheticism; B does not mention Flaubert.
+ADD	literary-realism-objective-representation	modernism-fragmentation-form	soft	high	two reviewers agree: B's core idea and questions define modernism as rejecting nineteenth-century linear, unified realist form; A is already an ancestor, so no cycle.
+DROP	naturalism-scientific-determinism	modernism-fragmentation-form	-	high	two reviewers agree: B reacts against nineteenth-century form generally; naturalism is not drawn on.
+DROP	victorian-poetry-anxiety-doubt	modernism-fragmentation-form	-	high	two reviewers agree: B does not draw on Victorian poetry.
+DROP	wilde-wit-paradox-aestheticism	modernism-fragmentation-form	-	high	two reviewers agree: B does not draw on Wilde.
+DROP	zola-experimental-novel-naturalism	modernism-fragmentation-form	-	high	two reviewers agree: B does not draw on Zola.
+DROP	victorian-novel-social-expansion	naturalism-scientific-determinism	-	high	two reviewers agree: A is already an ancestor of B through literary-realism; B does not mention the Victorian novel.
+DROP	magical-realist-aesthetics-form	postcolonial-rewriting-decolonization	-	high	two reviewers agree: B never mentions magical realism; the dominant direction runs from postcolonial writing to magical realism.
+DROP	surrealism-unconscious-dream-logic	postmodernism-metafiction-self-reflexivity	-	high	two reviewers agree: B does not draw on surrealism.
+DROP	victorian-social-problem-novel	realism-movement-overview	-	high	two reviewers agree: B is the general overview; the social-problem novel is a narrower case that draws on it.
+DROP	chaucer-vernacular-narrative-Canterbury	renaissance-humanist-recovery-classical	-	high	two reviewers agree: B does not draw on Chaucer.
+DROP	dante-divine-comedy-theological-epic	renaissance-humanist-recovery-classical	-	high	two reviewers agree: B names Dante in one sentence as a forerunner; its argument does not depend on the Commedia.
+DROP	medieval-romance-form-adventure	renaissance-humanist-recovery-classical	-	high	two reviewers agree: B contrasts humanism with medieval use of classics, not with romance.
+DROP	dante-divine-comedy-theological-epic	renaissance-sonnet-love-form	-	high	two reviewers agree: B traces the sonnet to Petrarch and Sicilian court poets; Dante is not drawn on.
+DROP	renaissance-sonnet-love-form	romantic-poetry-emotion-imagination	-	high	two reviewers agree: B does not draw on the Renaissance sonnet.
+DROP	chaucer-vernacular-narrative-Canterbury	shakespearean-drama-early-modern	-	high	two reviewers agree: B synthesizes classical structure with medieval romance; Chaucer is not drawn on.
+DROP	aestheticism-beauty-primacy	symbolism-poetry-suggestion-music	-	high	two reviewers agree: B builds on Romantic poetry; aestheticism is not drawn on.
+DROP	gothic-novel-terror-supernatural	victorian-novel-social-expansion	-	high	two reviewers agree: B's Victorian novel is social realism; the Gothic is not drawn on.
+DROP	aboriginal-dreamtime-sacred-geography	comparative-mythology-patterns	-	high	two reviewers agree: B is the general comparative method; Dreamtime is one tradition that draws on it, not a prerequisite.
+DROP	celtic-otherworld-mythology	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on Celtic mythology.
+DROP	egyptian-afterlife-pyramid-texts-duat	comparative-mythology-patterns	-	high	two reviewers agree: B mentions Egyptian creation from primordial waters, not the afterlife; A is one case, not a prerequisite.
+ADD	flood-narrative-universal-pattern	comparative-mythology-patterns	soft	high	two reviewers agree: The flood narrative is B's running worked example in its core idea, a question and the explainer.
+DROP	folklore-preservation-collection-methods	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on collection methods.
+DROP	greco-roman-syncretism-cultural-fusion	comparative-mythology-patterns	-	high	two reviewers agree: B mentions cultural contact only in passing; syncretism is not drawn on.
+DROP	greek-iliad-trojan-war	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on the Iliad.
+DROP	greek-odyssey-return-journey	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on the Odyssey.
+DROP	grimm-brothers-collection-preservation	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on the Grimm collection.
+DROP	legend-oral-narrative-type	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on legend as a narrative type.
+DROP	mahabharata-conflict-moral-complexity	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on the Mahabharata.
+DROP	mesopotamian-gilgamesh-epic-mortality	comparative-mythology-patterns	-	high	two reviewers agree: B mentions Mesopotamian creation and flood texts generically; Gilgamesh is not drawn on.
+DROP	norse-eddas-cosmology-creation	comparative-mythology-patterns	-	high	two reviewers agree: B treats creation myths generically; the Eddas are not drawn on.
+DROP	norse-ragnarok-apocalyptic-cycle	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on Ragnarok.
+DROP	ramayana-dharma-heroic-narrative	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on the Ramayana.
+DROP	sundiata-epic-malian-oral-performance	comparative-mythology-patterns	-	high	two reviewers agree: B does not draw on Sundiata.
+DROP	underworld-descent-underworld-journey	egyptian-afterlife-pyramid-texts-duat	-	high	two reviewers agree: B is the dead's journey through the Duat and judgment; the hero's descent-and-return pattern is not drawn on.
+DROP	divine-intervention-supernatural-agency	greek-pantheon-olympians	-	high	two reviewers agree: B never discusses divine intervention; it builds on myth functions.
+DROP	legend-oral-narrative-type	oral-tradition-transmission-variation	-	high	two reviewers agree: B does not draw on legend as a narrative type.
+DROP	indigenous-oral-persistence	oral-tradition-transmission-variation	-	high	two reviewers agree: B is the general transmission process; indigenous oral literature is a case that draws on it.
+DROP	pansori-oral-performance	oral-tradition-transmission-variation	-	high	two reviewers agree: B does not draw on pansori; the Korean form is a case that draws on B.
+DROP	hero-journey-monomyth-campbell	transformation-metamorphosis-myth	-	high	two reviewers agree: B does not draw on Campbell's monomyth.
+DROP	stichomythia-rapid-dialogue-exchange	blank-verse	-	high	two reviewers agree: B uses Shakespeare's dramatic verse generally; rapid line-by-line exchange is not drawn on.
+DROP	langston-hughes-vernacular-jazz	blues-stanza-poetry	-	high	two reviewers agree: B uses Hughes as an example twice; the author topic draws on the blues form, not the reverse.
+DROP	acrostic-constraint-forms	concrete-poetry-visual	-	high	two reviewers agree: B's visual form does not draw on acrostics or constraint writing.
+DROP	apostrophe-in-poetry	dramatic-monologue-in-poetry	-	high	two reviewers agree: B's speaker addresses a present silent listener; apostrophe to the absent is not drawn on.
+DROP	urdu-literature-poetry-tradition	ghazal-form	-	high	two reviewers agree: B is the form across Arabic, Persian and Urdu; the Urdu tradition is a case that draws on it.
+DROP	romantic-lyric-emotion-nature	lyric-poetry	-	high	two reviewers agree: B is the general lyric mode; the Romantic lyric is a case that draws on it.
+DROP	aubade-dawn-greeting-poem	nocturne-night-poem	-	high	two reviewers agree: B names the aubade once as its mirror image; the sibling forms do not depend on each other.
+DROP	elegy-form	poetic-argument-and-structure	-	high	two reviewers agree: B does not draw on the elegy.
+DROP	enjambment-in-poetry	poetic-argument-and-structure	-	high	two reviewers agree: A is already an ancestor of B through poetic-compression-and-economy; a direct edge is redundant.
+DROP	free-verse-poetry	poetic-compression-and-economy	-	high	two reviewers agree: B does not draw on free verse.
+DROP	blues-stanza-poetry	poetic-voice-and-tone	-	high	two reviewers agree: B does not draw on the blues stanza.
+DROP	antagonist-introduction	character-development-basics	-	high	two reviewers agree: B is about how a character changes; the antagonist is not drawn on.
+DROP	character-development-basics	dialogue-characterization	-	high	two reviewers agree: B is about speech revealing character; character change is not drawn on.
+DROP	setting-atmosphere-mood-intro	sensory-details-description	-	high	two reviewers agree: A itself teaches sensory detail as its means of creating mood; the dominant direction runs from B to A.
+DROP	arabic-narrative-maqama-adab-tradition	arabian-nights-frame	-	high	two reviewers agree: B builds on frame narrative and oral tradition; the maqama is not drawn on.
+ADD	persian-poetry-classical-forms-ghazal-rubaiyat	hafez-ghazal-lyric	soft	high	two reviewers agree: B places Hafez as heir to the Persian ghazal tradition whose words echo Persian literary history, which A covers.
+DROP	chinese-landscape-painting-poetry-synthesis	japanese-aesthetic-philosophy-wabi-sabi-ma	-	high	two reviewers agree: B grounds ma in tea ceremony, Buddhist and Daoist thought; Chinese landscape poetry is not drawn on.
+DROP	meiji-literary-modernity-naturalism-genbun-itchi	kawabata-minimalism-essence	-	high	two reviewers agree: A is already an ancestor of B through japanese-modernism-consciousness-technique; a direct edge is redundant.
+DROP	pansori-oral-epic-korean-tradition	korean-literary-modernity-colonial-postcolonial	-	high	two reviewers agree: B does not draw on pansori or oral tradition.
+ADD	bhakti-vernacular-poetry-devotion-tradition	tagore-spiritual-modernity	soft	high	two reviewers agree: B grounds Tagore's lyrics in vernacular song and devotional address to the divine, the bhakti mode A explains.

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: imagery-in-poetry
   type: soft
-builds-toward:
-- nocturne-night-poem
+builds-toward: []
 tags:
 - aubade
 - dawn

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: trauma-representation-witness
   type: soft
-builds-toward:
-- psychological-horror-mind-dissolution
+builds-toward: []
 tags:
 - cosmic-horror
 - lovecraft

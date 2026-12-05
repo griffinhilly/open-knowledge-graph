@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: tall-tales
   type: soft
-builds-toward:
-- oral-tradition-transmission-variation
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - legend
 - oral-narrative

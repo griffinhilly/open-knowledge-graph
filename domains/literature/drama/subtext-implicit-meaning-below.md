@@ -13,7 +13,6 @@ prerequisites:
 - id: dramatic-exposition-revelation
   type: soft
 builds-toward:
-- characterization-dialogue
 - character-interpretation-texts
 tags:
 - dialogue

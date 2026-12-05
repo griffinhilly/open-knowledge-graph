@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: comparative-mythology-patterns
   type: soft
-builds-toward:
-- oral-tradition-transmission-variation
+builds-toward: []
 tags:
 - korean-literature
 - pansori

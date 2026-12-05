@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: characterization-methods
   type: soft
-builds-toward:
-- psychological-novel-consciousness
+builds-toward: []
 tags:
 - kunstlerroman
 - artist

@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: science-fiction-hard-soft
   type: soft
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - science-fiction
 - cyberpunk

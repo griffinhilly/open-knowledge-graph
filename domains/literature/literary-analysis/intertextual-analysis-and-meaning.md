@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: context-dependent-interpretation
   type: soft
-builds-toward:
-- genre-analysis-and-meaning
+builds-toward: []
 tags:
 - intertextuality
 - allusion

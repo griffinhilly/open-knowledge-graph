@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - folklore-preservation-collection-methods
-- comparative-mythology-patterns
 tags:
 - grimm-brothers
 - folklore-collection

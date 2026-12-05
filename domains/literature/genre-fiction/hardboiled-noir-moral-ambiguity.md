@@ -14,7 +14,6 @@ prerequisites:
   type: hard
 builds-toward:
 - noir-aesthetic-moral-corruption
-- crime-fiction-underworld-perspective
 tags:
 - hardboiled
 - noir

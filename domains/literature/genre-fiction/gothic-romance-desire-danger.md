@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - paranormal-romance-supernatural-love
-- genre-blending-hybridity
 tags:
 - gothic-romance
 - danger

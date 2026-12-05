@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: transitive-and-intransitive-verbs
   type: soft
-builds-toward:
-- narrative-voice
+builds-toward: []
 tags:
 - passive-voice
 - active-voice

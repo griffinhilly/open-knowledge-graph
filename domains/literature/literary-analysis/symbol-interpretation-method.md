@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: theme-identification
   type: soft
-builds-toward:
-- extended-metaphor-analysis
+builds-toward: []
 tags:
 - symbol
 - interpretation

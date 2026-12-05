@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: genre-fiction-defining-characteristics
   type: hard
-builds-toward:
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - genre-theory
 - literary-fiction

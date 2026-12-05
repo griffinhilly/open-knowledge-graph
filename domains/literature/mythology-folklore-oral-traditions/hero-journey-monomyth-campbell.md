@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - quest-narrative-heroic-journey
-- transformation-metamorphosis-myth
 - underworld-descent-underworld-journey
 - comparative-mythology-patterns
 tags:

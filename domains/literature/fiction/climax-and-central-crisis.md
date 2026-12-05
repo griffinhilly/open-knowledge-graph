@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - resolution-and-denouement-genre-variation
-- suspense-and-tension-building
 tags:
 - climax
 - crisis

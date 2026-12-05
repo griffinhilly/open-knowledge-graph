@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: conflict-types-overview
   type: soft
-builds-toward:
-- character-development-basics
+builds-toward: []
 tags:
 - character
 - antagonist

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: science-fiction-speculation-extrapolation
   type: soft
-builds-toward:
-- contemporary-literary-fiction-21st-century
+builds-toward: []
 tags:
 - cyberpunk
 - digital

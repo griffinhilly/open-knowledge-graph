@@ -10,8 +10,9 @@ prerequisites:
   type: soft
 - id: surrealism-unconscious-dream-logic
   type: soft
+- id: postcolonial-rewriting-decolonization
+  type: soft
 builds-toward:
-- postcolonial-rewriting-decolonization
 - contemporary-literary-fiction-21st-century
 tags:
 - magical-realism

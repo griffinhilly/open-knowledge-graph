@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: genre-conventions-as-system
   type: hard
-builds-toward:
-- literary-context-and-interpretation
+builds-toward: []
 tags:
 - genre
 - conventions

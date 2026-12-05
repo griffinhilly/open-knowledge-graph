@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: character-arc-analysis
   type: soft
-builds-toward:
-- character-arc-analysis
+builds-toward: []
 tags:
 - characterization
 - function

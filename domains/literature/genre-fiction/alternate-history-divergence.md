@@ -10,9 +10,7 @@ prerequisites:
   type: hard
 - id: historical-fiction-research-invention
   type: soft
-builds-toward:
-- science-fiction-speculation-extrapolation
-- genre-blending-hybridity
+builds-toward: []
 tags:
 - alternate-history
 - speculation

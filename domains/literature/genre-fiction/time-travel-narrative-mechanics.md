@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-time-experimentation
   type: hard
-builds-toward:
-- alternate-history-divergence
+builds-toward: []
 tags:
 - science-fiction
 - time-travel

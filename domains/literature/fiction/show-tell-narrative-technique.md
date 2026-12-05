@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-criticism-overview
   type: soft
-builds-toward:
-- stream-of-consciousness
+builds-toward: []
 tags:
 - technique
 - show-tell

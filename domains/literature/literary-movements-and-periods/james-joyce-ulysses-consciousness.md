@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: modernist-form-fragmentation-difficulty
   type: hard
-builds-toward:
-- stream-of-consciousness
+builds-toward: []
 tags:
 - joyce
 - modernism

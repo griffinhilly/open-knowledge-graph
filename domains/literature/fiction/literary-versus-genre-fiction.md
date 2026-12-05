@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-criticism-overview
   type: soft
-builds-toward:
-- postmodern-metafictional-play
+builds-toward: []
 tags:
 - literary
 - genre

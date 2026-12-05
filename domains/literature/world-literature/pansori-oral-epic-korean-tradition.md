@@ -6,8 +6,7 @@ course: world-literature
 prerequisites:
 - id: folklore-definition-traditions
   type: hard
-builds-toward:
-- korean-literary-modernity-colonial-postcolonial
+builds-toward: []
 tags:
 - korean-literature
 - pansori

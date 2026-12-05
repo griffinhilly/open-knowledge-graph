@@ -6,8 +6,7 @@ course: world-literature
 prerequisites:
 - id: classical-chinese-poetry-aesthetics-tradition
   type: hard
-builds-toward:
-- japanese-aesthetic-philosophy-wabi-sabi-ma
+builds-toward: []
 tags:
 - chinese-literature
 - poetry

@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: victorian-era-literature-overview
   type: hard
-builds-toward:
-- realism-movement-overview
+builds-toward: []
 tags:
 - victorian
 - social-problem

@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: marxist-literary-criticism
   type: soft
-builds-toward:
-- social-realism-engagement
-- character-motivation-and-development
+builds-toward: []
 tags:
 - naturalism
 - determinism

@@ -1,0 +1,203 @@
+DROP	passive-voice	narrative-voice	-	high	Narrative voice is narrator personality and style, not the grammatical passive; the link rests on the word 'voice'.
+DROP	eighteenth-century-novel-rise	novel-form	-	medium	Novel form is a formal concept; the 18th-century history of the novel is context, not a prerequisite.
+DROP	genre-boundary-crossing	postmodern-metafictional-play	-	medium	Postmodern play rests on metafiction and fragmentation, not on genre hybridity.
+DROP	literary-versus-genre-fiction	postmodern-metafictional-play	-	medium	The literary/genre distinction is not used by metafictional play.
+ADD	second-person-narration-you	postmodern-metafictional-play	soft	medium	B's core idea names direct address to the reader, which second-person narration teaches.
+DROP	expressionist-theatre-interior-states	psychological-novel-consciousness	-	medium	A stage movement; the psychological novel does not draw on it.
+DROP	domestic-fiction-intimacy	psychological-novel-consciousness	-	medium	Domestic scale is a setting choice, not a basis for rendering consciousness.
+DROP	kunstlerroman-artist-formation	psychological-novel-consciousness	-	medium	The artist-novel is a subgenre that may use psychological depth; not a prerequisite.
+ADD	realism-and-verisimilitude	psychological-novel-consciousness	soft	medium	The psychological novel turns realist representation inward; realism is the baseline it modifies.
+ADD	stream-of-consciousness-technique	psychological-novel-consciousness	soft	medium	SoC is the main means of rendering consciousness; overlaps B's existing hard stream-of-consciousness prereq.
+DROP	tolstoy-dostoevsky-psychological	psychological-novel-consciousness	-	medium	Author-specific exemplars; the general concept does not require them.
+DROP	dostoevsky-existential-narrative	psychological-novel-consciousness	-	medium	Single-author topic; an example, not a prerequisite.
+DROP	tale-genji-heian-narrative	psychological-novel-consciousness	-	medium	Genji is an early instance, not something the concept draws on.
+DROP	opening-hook-and-inciting-incident	resolution-and-denouement-genre-variation	-	medium	Genre variation in endings does not depend on opening-hook craft.
+DROP	alternate-history-divergence	science-fiction-speculation-extrapolation	-	medium	Alternate history is a case of SF extrapolation; dependence runs the other way.
+DROP	naturalism-philosophical-system	social-realism-engagement	-	medium	Social realism builds on realism and ideology, not on naturalist determinism.
+DROP	realism-fictional-technique	stream-of-consciousness	-	medium	SoC departs from conventional narration; realism technique is not needed to grasp it.
+DROP	show-tell-narrative-technique	stream-of-consciousness	-	medium	Show/tell is general craft; SoC does not draw on it specifically.
+DROP	james-joyce-ulysses-consciousness	stream-of-consciousness	-	medium	Joyce is an exemplar of the technique, not a prerequisite for it.
+ADD	modernist-form-fragmentation-difficulty	stream-of-consciousness	soft	medium	B ties SoC to modernism and its break with linear causality and syntax.
+ADD	novel-form-scope-complexity	subplot-and-subtext	soft	medium	Subplots depend on the novel's extended scope; near-duplicate of B's existing novel-form soft prereq.
+DROP	climax-and-central-crisis	suspense-and-tension-building	-	medium	Tension builds toward the climax; suspense does not need the climax concept first.
+DROP	opening-hook-and-inciting-incident	suspense-and-tension-building	-	medium	Suspense building rests on pacing and stakes, not on the opening hook.
+DROP	time-travel-narrative-mechanics	alternate-history-divergence	-	medium	Alternate history needs historical knowledge, not time-travel logic.
+ADD	weird-fiction-cosmic-strange	cosmic-horror-insignificance	soft	high	Cosmic horror is the Lovecraftian branch of weird fiction.
+DROP	hardboiled-noir-moral-ambiguity	crime-fiction-underworld-perspective	-	medium	Sibling crime genres; crime fiction contrasts with detective fiction rather than drawing on it (mutual pair with line 39).
+DROP	locked-room-mystery-impossible-crime	detective-protagonist-investigation	-	medium	Locked-room is a subgenre; the detective concept does not depend on it.
+DROP	alternate-history-divergence	genre-blending-hybridity	-	medium	One example hybrid; genre blending in general does not require it.
+DROP	cyberpunk-technology-corruption	genre-blending-hybridity	-	medium	One example hybrid; not a prerequisite.
+DROP	genre-fiction-vs-literary	genre-blending-hybridity	-	medium	B is about blending genres with each other; the literary/genre divide is not needed.
+DROP	gothic-romance-desire-danger	genre-blending-hybridity	-	medium	One example hybrid; not a prerequisite.
+DROP	noir-aesthetic-moral-corruption	genre-blending-hybridity	-	medium	One example genre; not a prerequisite.
+DROP	paranormal-romance-supernatural-love	genre-blending-hybridity	-	medium	One example hybrid; not a prerequisite.
+DROP	satire-genre-mockery-critique	genre-blending-hybridity	-	medium	One example genre; not a prerequisite.
+DROP	steampunk-industrial-fantasy	genre-blending-hybridity	-	medium	One example hybrid; not a prerequisite.
+DROP	urban-fantasy-magic-city	genre-blending-hybridity	-	medium	One example hybrid; not a prerequisite.
+DROP	weird-fiction-cosmic-strange	genre-blending-hybridity	-	medium	One example genre; not a prerequisite.
+DROP	haunted-house-space-trauma	gothic-romance-desire-danger	-	medium	Sibling gothic trope; gothic romance rests on gothic fiction and romance.
+DROP	crime-fiction-underworld-perspective	hardboiled-noir-moral-ambiguity	-	medium	Sibling genres; hardboiled rests on mystery and the detective, not criminal-POV fiction (mutual pair with line 26).
+DROP	portal-fantasy-threshold-crossing	high-fantasy-secondary-world	-	medium	Portal fantasy presupposes secondary worlds; dependence runs the other way.
+DROP	sword-sorcery-adventure-fantasy	high-fantasy-secondary-world	-	medium	Sibling fantasy subgenres; high fantasy does not draw on sword and sorcery.
+DROP	cozy-mystery-amateur-detective	mystery-genre-puzzle-structure	-	high	Cozy is a subgenre that uses puzzle structure, not the reverse.
+ADD	gothic-romance-desire-danger	paranormal-romance-supernatural-love	soft	medium	Paranormal romance descends from gothic romance's supernatural, dangerous lover.
+DROP	cosmic-horror-insignificance	psychological-horror-mind-dissolution	-	medium	Psychological horror rests on gothic, the psychological novel and unreliable narration, not Lovecraft.
+DROP	psychological-thriller-unreliable-mind	psychological-horror-mind-dissolution	-	medium	Sibling genres sharing unreliable-narrator roots; neither needs the other (mutual pair with line 46).
+DROP	psychological-horror-mind-dissolution	psychological-thriller-unreliable-mind	-	medium	Sibling genres; the thriller rests on suspense and unreliable narration (mutual pair with line 45).
+ADD	hard-sf-extrapolation-rigor-scientific	soft-sf-social-extrapolation-experimentation	soft	medium	Soft SF is defined against hard SF's technical rigor.
+DROP	dante-alighieri-divine-comedy	allegory-and-extended-metaphor	-	high	Dante is an example of allegory; the device does not require it.
+DROP	imagery-in-poetry	allegory-and-extended-metaphor	-	medium	Allegory rests on symbolism and figurative language, not poetic imagery.
+ADD	textual-evidence-analysis-integration	analytical-thesis-literary-essay	soft	medium	A thesis sets up what evidence will be examined; also reached via literary-argument-writing.
+ADD	irony-analysis-types	authorial-intent-inference	soft	medium	Inferring intent means separating stated from implied meaning, which irony analysis trains.
+DROP	narrative-pacing-meaning	authorial-intent-inference	-	medium	Pacing is one craft choice among many; intent inference does not need it.
+ADD	tone-development-analysis	authorial-intent-inference	soft	medium	Tone is the author's attitude, a main signal for inferring purpose.
+DROP	character-types-and-roles	character-arc-analysis	-	high	Reverse edge exists (character-types-and-roles lists character-arc-analysis as prereq); adding would form a cycle.
+DROP	objective-in-character-action	character-arc-analysis	-	medium	Acting-craft concept; arc analysis already rests on character motivation.
+DROP	novel-form-scope-complexity	character-arc-analysis	-	medium	Arcs occur in all narrative forms; the novel's scope is not needed.
+ADD	conflict-analysis-classification	character-arc-analysis	soft	medium	B tracks the events that trigger change; conflict types drive that change.
+DROP	given-circumstances-in-acting	character-interpretation-texts	-	medium	Acting technique; literary character analysis does not draw on it.
+DROP	naturalism-philosophical-system	character-motivation-and-development	-	high	The basic character-motivation concept does not depend on naturalism.
+DROP	given-circumstances-in-acting	characterization-dialogue	-	medium	Acting technique; not needed to read character through dialogue.
+DROP	subtext-implicit-meaning-below	characterization-dialogue	-	high	Would form a cycle: characterization-dialogue -> dialogue-analysis-and-function -> dramatic-exposition-revelation -> subtext-implicit-meaning-below.
+DROP	objective-in-character-action	conflict-analysis-narrative	-	medium	Acting-craft concept; conflict analysis rests on conflict classification.
+ADD	plot-structure-meaning	conflict-narrative-function	soft	medium	Conflict's function is read through plot structure; already reached via plot-development-analysis.
+DROP	character-interpretation-texts	dialogue-analysis-and-function	-	high	Would form a cycle: dialogue-analysis-and-function -> dramatic-exposition-revelation -> subtext-implicit-meaning-below -> character-interpretation-texts.
+DROP	motif-analysis-recognition	extended-metaphor-analysis	-	medium	Extended metaphor tracks one comparison; motif recognition is not required.
+DROP	symbol-interpretation-method	extended-metaphor-analysis	-	medium	Symbols and extended metaphors are distinct devices; no dependence.
+DROP	symbolism-symbolic-meaning	extended-metaphor-analysis	-	medium	Distinct device; extended metaphor rests on metaphor and close reading.
+ADD	close-reading-textual-analysis	figurative-language-close-reading	soft	medium	Applies close-reading practice to figures; near-duplicate of B's close-reading-techniques prereq.
+ADD	imagery-sensory-language	figurative-language-close-reading	soft	medium	B asks why an author chose an image; imagery analysis feeds that.
+DROP	intertextual-analysis-and-meaning	genre-analysis-and-meaning	-	medium	Genre analysis rests on genre conventions, not intertextuality.
+ADD	irony-meaning-and-effect	interpretation-ambiguity-and-validity	soft	medium	Irony is a main source of the ambiguity B teaches readers to handle.
+ADD	literary-context-and-interpretation	interpretation-ambiguity-and-validity	soft	medium	Context is a key constraint on which readings are valid.
+DROP	stylistic-analysis-and-effect	interpretation-ambiguity-and-validity	-	medium	B is about evidence and validity in general; stylistics is one evidence source.
+DROP	ekphrasis-describing-visual-art	intertextuality-and-allusion	-	high	Ekphrasis is a specialized poetic mode; intertextuality does not draw on it.
+ADD	figurative-language-close-reading	irony-analysis-types	soft	medium	Verbal irony is a figure; reading figures in context supports irony analysis.
+ADD	tone-development-analysis	irony-analysis-types	soft	medium	Irony is often detected through tonal shift; B ties irony to tone.
+DROP	neoclassical-satire-pope-swift	irony-in-literature	-	high	Satirists are examples of irony; the general concept does not depend on them.
+ADD	plot-analysis-and-meaning	irony-meaning-and-effect	soft	medium	Situational and dramatic irony depend on reading plot expectations and outcomes.
+ADD	authorial-intent-inference	literary-argument-writing	soft	medium	Literary arguments often make claims about purpose; inferring intent supports that.
+DROP	intertextuality-and-allusion	literary-argument-writing	-	medium	Argument writing does not require intertextual analysis.
+ADD	thematic-development	literary-argument-writing	soft	medium	Arguments about meaning commonly trace how themes develop.
+DROP	genre-analysis-and-meaning	literary-context-and-interpretation	-	medium	B concerns historical and cultural context; genre analysis is a separate frame.
+ADD	foreshadowing-analysis	narrative-pacing-meaning	soft	medium	Flashback and foreshadowing manipulate narrative time, a core pacing tool.
+ADD	imagery-sensory-language	setting-and-atmosphere	soft	medium	B says atmosphere is produced through sensory detail.
+DROP	trauma-representation-witness	stream-of-consciousness-close-reading	-	high	Advanced trauma theory is not needed to close-read SoC passages.
+DROP	setting-and-atmosphere	symbolism-in-literature	-	medium	Symbolic settings are one case; symbolism does not depend on setting analysis.
+DROP	literary-argument-thesis	textual-analysis-and-interpretation	-	high	Textual analysis is foundational; argument writing sits downstream of it.
+DROP	character-foil-analysis	thematic-development	-	medium	Foils are one optional lens; B's vehicles are character action, plot turns and language patterns.
+ADD	character-motivation-and-development	thematic-development	soft	medium	B says themes evolve through character action.
+ADD	extended-metaphor-analysis	thematic-development	soft	medium	Extended metaphors shape thematic meaning across a text.
+DROP	imagery-in-literature	thematic-development	-	medium	Imagery reaches theme through motif and symbol; not needed directly.
+ADD	narrative-conflict	thematic-development	soft	medium	B says themes evolve through plot turns, which conflict drives.
+DROP	setting-functional-analysis	thematic-development	-	medium	Setting is an optional lens; not needed to trace theme.
+ADD	symbolism-in-literature	thematic-development	soft	medium	Symbols carry themes through language patterns; B's motif prereq already rests on it.
+ADD	figurative-language	tone-and-mood	soft	medium	Tone and mood are built from diction and imagery, including figures.
+DROP	dialogue-characterization-analysis	tone-development-analysis	-	medium	Tone shift is traced through diction and syntax, not dialogue characterization.
+DROP	narrative-pacing-meaning	tone-development-analysis	-	medium	Tone development does not depend on pacing analysis.
+ADD	first-person-narration-subjectivity-limitation	unreliable-narrator	soft	high	Unreliability most often arises from first-person limited knowledge and self-interest.
+DROP	third-person-limited-narrative-perspective	unreliable-narrator	-	medium	Unreliability is mainly a first-person phenomenon; third-person limited is not needed.
+DROP	character-arc-analysis	unreliable-narrator	-	medium	Unreliable narration rests on point of view, not arc analysis.
+DROP	victorian-poetry-anxiety-doubt	aestheticism-beauty-primacy	-	medium	Aestheticism reacts to moralism, not specifically to Victorian religious-doubt poetry.
+DROP	jazz-age-modernity-urban-culture	beat-generation-countercultural-spontaneity	-	medium	The Beats drew on bebop and existentialism, not 1920s Jazz Age literature.
+DROP	beat-generation-countercultural-spontaneity	contemporary-literary-fiction-21st-century	-	medium	21st-century fiction does not depend on the Beats.
+DROP	black-arts-movement-1960s	contemporary-literary-fiction-21st-century	-	medium	One historical lineage among many; not needed for the contemporary overview.
+DROP	cyberpunk-digital-dystopia	contemporary-literary-fiction-21st-century	-	medium	A genre movement; contemporary literary fiction does not draw on it.
+ADD	magical-realist-aesthetics-form	contemporary-literary-fiction-21st-century	soft	medium	Magical realism is a major inherited mode in global contemporary fiction.
+ADD	minimalism-reduction-economy	contemporary-literary-fiction-21st-century	soft	medium	B names the range from maximalism to minimalism.
+ADD	postcolonial-rewriting-decolonization	contemporary-literary-fiction-21st-century	soft	medium	B centers global voices challenging Western canonicity.
+ADD	wilde-wit-paradox-aestheticism	decadent-literature-beauty-excess	soft	medium	Wilde (Dorian Gray) is the central English Decadent; helps but is not required.
+DROP	classical-rhetoric-ancient-tradition	eighteenth-century-rise-novel	-	high	The novel's rise does not draw on classical oratory.
+ADD	renaissance-humanist-recovery-classical	enlightenment-satire-social-critique	soft	medium	B notes satire revived ancient forms, which humanism had recovered.
+DROP	lost-generation-post-wwi-disillusionment	existentialism-freedom-responsibility-literature	-	medium	Existentialism (Sartre, Camus) does not depend on the American Lost Generation.
+DROP	romantic-hero-rebellious-individual	existentialism-freedom-responsibility-literature	-	medium	Loose thematic kinship; not a prerequisite.
+ADD	russian-psychological-realism-dostoevsky-tolstoy	existentialism-freedom-responsibility-literature	soft	medium	Dostoevsky is the standard literary precursor of existentialism.
+DROP	romantic-poetry-emotion-imagination	imagism-poetry-precision-clarity	-	medium	B frames Imagism as a reaction to Symbolism, which is already a prereq.
+ADD	harlem-renaissance-african-american-literature	jazz-age-modernity-urban-culture	soft	medium	B names Langston Hughes and jazz aesthetics, both Harlem Renaissance.
+DROP	cervantes-don-quixote-novel-form	literary-realism-objective-representation	-	medium	Distant precursor; already reached via the rise of the novel.
+ADD	eighteenth-century-rise-novel	literary-realism-objective-representation	soft	medium	The 18th-century novel's formal realism prepares 19th-century realism; also reached via victorian-novel.
+ADD	postcolonial-rewriting-decolonization	magical-realist-aesthetics-form	soft	medium	B says magical realism became central to postcolonial literature; chosen over the reverse (line 127).
+DROP	flaubert-stylistic-perfection-realism	modernism-fragmentation-form	-	medium	Single-author influence; modernism's foil is realism as a whole.
+ADD	literary-realism-objective-representation	modernism-fragmentation-form	soft	high	B defines modernism as rejecting 19th-century narrative conventions, i.e. realism.
+DROP	naturalism-scientific-determinism	modernism-fragmentation-form	-	medium	Covered by the realism prereq; naturalism adds nothing direct.
+DROP	victorian-poetry-anxiety-doubt	modernism-fragmentation-form	-	medium	Modernist fragmentation does not draw on Victorian religious-doubt poetry.
+DROP	wilde-wit-paradox-aestheticism	modernism-fragmentation-form	-	medium	Single author; not a prerequisite for modernism.
+DROP	zola-experimental-novel-naturalism	modernism-fragmentation-form	-	medium	Single author; not a prerequisite for modernism.
+DROP	victorian-novel-social-expansion	naturalism-scientific-determinism	-	medium	Naturalism draws on realism (already hard), not the Victorian novel directly.
+DROP	magical-realist-aesthetics-form	postcolonial-rewriting-decolonization	-	medium	Postcolonial writing does not require magical realism; would 2-cycle with line 119.
+DROP	surrealism-unconscious-dream-logic	postmodernism-metafiction-self-reflexivity	-	medium	Postmodern metafiction does not depend on surrealism.
+DROP	victorian-social-problem-novel	realism-movement-overview	-	medium	An overview should not depend on one subgenre; dependence runs the other way.
+DROP	chaucer-vernacular-narrative-Canterbury	renaissance-humanist-recovery-classical	-	medium	Humanist recovery of the classics does not draw on Chaucer.
+DROP	dante-divine-comedy-theological-epic	renaissance-humanist-recovery-classical	-	medium	Dante is a medieval precursor, not a prerequisite for humanism.
+DROP	medieval-romance-form-adventure	renaissance-humanist-recovery-classical	-	medium	Humanism recovered classical texts, not medieval romance.
+DROP	dante-divine-comedy-theological-epic	renaissance-sonnet-love-form	-	medium	The Comedy is epic; the sonnet tradition descends from Petrarch and courtly love.
+ADD	troubadour-occitan-tradition	renaissance-sonnet-love-form	soft	medium	Petrarchan love conventions descend from troubadour courtly love.
+DROP	renaissance-sonnet-love-form	romantic-poetry-emotion-imagination	-	medium	Romantic poetry rests on the sublime and imagination, not Renaissance sonnet conventions.
+DROP	chaucer-vernacular-narrative-Canterbury	shakespearean-drama-early-modern	-	medium	Shakespeare's drama does not depend on Chaucer.
+DROP	aestheticism-beauty-primacy	symbolism-poetry-suggestion-music	-	medium	Parallel movement; Symbolism's suggestion and musicality do not require it.
+ADD	decadent-literature-beauty-excess	symbolism-poetry-suggestion-music	soft	medium	French Symbolism grew directly out of the Decadent movement.
+DROP	gothic-novel-terror-supernatural	victorian-novel-social-expansion	-	medium	The Victorian social novel does not draw on the Gothic.
+DROP	aboriginal-dreamtime-sacred-geography	comparative-mythology-patterns	-	medium	Single-culture mythology; an example, not a prerequisite.
+DROP	celtic-otherworld-mythology	comparative-mythology-patterns	-	medium	Single-culture mythology; an example, not a prerequisite.
+DROP	egyptian-afterlife-pyramid-texts-duat	comparative-mythology-patterns	-	medium	Single-culture mythology; an example, not a prerequisite.
+ADD	flood-narrative-universal-pattern	comparative-mythology-patterns	soft	medium	B names flood narratives as a core cross-cultural pattern.
+DROP	folklore-preservation-collection-methods	comparative-mythology-patterns	-	medium	Collection ethics is not needed for comparative analysis.
+DROP	greco-roman-syncretism-cultural-fusion	comparative-mythology-patterns	-	medium	Syncretism is fusion of two traditions, not cross-cultural pattern comparison.
+DROP	greek-iliad-trojan-war	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+DROP	greek-odyssey-return-journey	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+DROP	grimm-brothers-collection-preservation	comparative-mythology-patterns	-	medium	Folklore-collection history; not needed for comparative mythology.
+ADD	hero-journey-monomyth-campbell	comparative-mythology-patterns	soft	medium	Campbell's monomyth is the main universalist theory B weighs against cultural difference.
+DROP	legend-oral-narrative-type	comparative-mythology-patterns	-	medium	Genre classification of legend is not needed for comparison.
+DROP	mahabharata-conflict-moral-complexity	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+DROP	mesopotamian-gilgamesh-epic-mortality	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+ADD	myth-psychological-interpretation-jung	comparative-mythology-patterns	soft	medium	Jungian archetypes are a principal universalist framework for cross-cultural comparison.
+ADD	myth-structural-analysis-levi-strauss	comparative-mythology-patterns	soft	medium	Structural analysis is a principal method for comparing myths across cultures.
+DROP	norse-eddas-cosmology-creation	comparative-mythology-patterns	-	medium	Single-culture mythology; an example, not a prerequisite.
+DROP	norse-ragnarok-apocalyptic-cycle	comparative-mythology-patterns	-	medium	Single-culture mythology; an example, not a prerequisite.
+DROP	ramayana-dharma-heroic-narrative	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+ADD	sacred-space-cosmography	comparative-mythology-patterns	soft	medium	A cross-cultural category of mythic worlds that comparison uses.
+ADD	sacred-time-mythic-eternal	comparative-mythology-patterns	soft	medium	Cyclical versus linear time is a cross-cultural comparative category.
+DROP	sundiata-epic-malian-oral-performance	comparative-mythology-patterns	-	medium	Single work; an example, not a prerequisite.
+ADD	tale-types-classification-aarne-thompson	comparative-mythology-patterns	soft	medium	Tale-type indexing is a core tool for cross-cultural narrative comparison.
+ADD	transformation-metamorphosis-myth	comparative-mythology-patterns	soft	medium	A cross-cultural motif study that feeds pattern comparison.
+ADD	trickster-universal-archetype	comparative-mythology-patterns	soft	medium	B names culture heroes; the trickster is the classic cross-cultural archetype.
+ADD	underworld-descent-underworld-journey	comparative-mythology-patterns	soft	medium	A cross-cultural motif study that feeds pattern comparison.
+DROP	underworld-descent-underworld-journey	egyptian-afterlife-pyramid-texts-duat	-	medium	The Egyptian afterlife rests on the Egyptian pantheon; the general motif is not needed.
+ADD	grimm-brothers-collection-preservation	folklore-preservation-collection-methods	soft	medium	The Grimms' editing is the classic case study for collection methods and ethics.
+DROP	divine-intervention-supernatural-agency	greek-pantheon-olympians	-	medium	The pantheon is the more basic topic; divine intervention draws on it.
+DROP	legend-oral-narrative-type	oral-tradition-transmission-variation	-	medium	Oral tradition is general; legend is one type and does not precede it.
+DROP	indigenous-oral-persistence	oral-tradition-transmission-variation	-	high	Reverse edge exists (indigenous-oral-persistence lists oral-tradition-transmission-variation as prereq); adding would form a cycle.
+DROP	pansori-oral-performance	oral-tradition-transmission-variation	-	high	Reverse edge exists (pansori-oral-performance lists oral-tradition-transmission-variation as prereq); adding would form a cycle.
+DROP	hero-journey-monomyth-campbell	transformation-metamorphosis-myth	-	medium	Metamorphosis myths do not depend on Campbell's monomyth.
+DROP	alliteration-poetic-effect	assonance-vowel-sound-repetition	-	medium	Sibling sound devices under sound-devices-in-poetry; no dependence.
+DROP	stichomythia-rapid-dialogue-exchange	blank-verse	-	high	Blank verse rests on iambic pentameter, not stichomythic dialogue.
+DROP	langston-hughes-vernacular-jazz	blues-stanza-poetry	-	medium	Hughes exemplifies the form; the form does not require him.
+DROP	acrostic-constraint-forms	concrete-poetry-visual	-	medium	Concrete poetry's visual form does not depend on acrostics.
+ADD	monologue-extended-speech-form	dramatic-monologue-in-poetry	soft	medium	The poetic dramatic monologue adapts the stage monologue's solo speech to a silent listener.
+DROP	apostrophe-in-poetry	dramatic-monologue-in-poetry	-	medium	Apostrophe addresses the absent; the dramatic monologue rests on persona and irony.
+DROP	urdu-literature-poetry-tradition	ghazal-form	-	medium	The form is more basic; Urdu tradition draws on the ghazal, not the reverse.
+DROP	romantic-lyric-emotion-nature	lyric-poetry	-	high	The lyric mode is general; the Romantic lyric is a later instance.
+DROP	aubade-dawn-greeting-poem	nocturne-night-poem	-	medium	Paired sibling forms; the nocturne does not need the aubade.
+DROP	elegy-form	poetic-argument-and-structure	-	medium	One form; poetic argument rests on volta and structure generally.
+DROP	enjambment-in-poetry	poetic-argument-and-structure	-	medium	A line-level device; argument structure does not depend on it.
+DROP	free-verse-poetry	poetic-compression-and-economy	-	medium	Compression applies to all verse; free verse is not needed.
+DROP	blues-stanza-poetry	poetic-voice-and-tone	-	high	Poetic voice is foundational; a specific stanza form is not a prerequisite.
+DROP	antagonist-introduction	character-development-basics	-	medium	Character change rests on motivation, not on the antagonist concept.
+ADD	narrative-arc-simple	climax-turning-point-intro	soft	medium	The climax is the arc's turning point; already reached hard via rising-action-intro.
+DROP	character-development-basics	dialogue-characterization	-	medium	Dialogue reveals character without needing the concept of character change.
+ADD	story-and-narrative-basics	exposition-setup-basics	soft	medium	Exposition sets up a story; already reached hard via narrative-arc-simple.
+DROP	setting-atmosphere-mood-intro	sensory-details-description	-	medium	Sensory detail is the tool that creates atmosphere; dependence runs the other way.
+ADD	dialogue-function-basics	subtext-in-stories	soft	medium	Subtext lives in dialogue; already reached hard via dialogue-characterization.
+DROP	resolution-intro	theme-identification-intro	-	medium	Identifying theme does not depend on the resolution concept.
+DROP	arabic-narrative-maqama-adab-tradition	arabian-nights-frame	-	medium	The Nights rest on frame narrative and oral tradition, not maqama or adab prose.
+ADD	latin-american-boom-narrative-innovation	bolano-postmodern-totality	soft	medium	Bolano writes after and against the Boom; knowing it helps.
+ADD	dream-of-red-chamber-form-aesthetic-significance	chinese-literary-modernity-transition-vernacular	soft	medium	Vernacular-movement advocates cited classic baihua novels like this one as precedent.
+ADD	qing-dynasty-novel-form-realism-social	chinese-literary-modernity-transition-vernacular	soft	medium	Qing vernacular novels were the precedent the baihua movement built on.
+ADD	persian-poetry-classical-forms-ghazal-rubaiyat	hafez-ghazal-lyric	soft	high	Hafez is the master of the Persian ghazal; B's current ghazal prereq is the Urdu one.
+DROP	chinese-landscape-painting-poetry-synthesis	japanese-aesthetic-philosophy-wabi-sabi-ma	-	medium	Wabi-sabi and ma do not depend on Chinese landscape poetics.
+DROP	meiji-literary-modernity-naturalism-genbun-itchi	kawabata-minimalism-essence	-	medium	Kawabata draws on Zen and classical aesthetics, not Meiji naturalism.
+DROP	pansori-oral-epic-korean-tradition	korean-literary-modernity-colonial-postcolonial	-	medium	B centers colonial and postcolonial history, not pansori.
+ADD	chinese-literary-modernity-transition-vernacular	mo-yan-rural-modernism	soft	medium	Mo Yan writes within the modern vernacular tradition the movement founded.
+ADD	japanese-modernism-consciousness-technique	murakami-surrealism-japan	soft	medium	B names Japanese literary tradition and modernism among Murakami's sources.
+ADD	partition-literature-displacement-violence	rushdie-postcolonial-hybridity	soft	medium	Rushdie's novels center Partition and independence.
+ADD	bhakti-vernacular-poetry-devotion-tradition	tagore-spiritual-modernity	soft	medium	Gitanjali's devotional lyric draws on the bhakti tradition.

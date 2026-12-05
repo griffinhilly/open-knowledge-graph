@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-voice
   type: soft
-builds-toward:
-- unreliable-narrator
+builds-toward: []
 tags:
 - narrative-voice
 - third-person

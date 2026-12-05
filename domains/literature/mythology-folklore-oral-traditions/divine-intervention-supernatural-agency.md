@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: myth-definition-cultural-narrative
   type: hard
-builds-toward:
-- greek-pantheon-olympians
+builds-toward: []
 tags:
 - divine-intervention
 - supernatural

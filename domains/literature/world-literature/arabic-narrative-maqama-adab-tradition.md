@@ -6,8 +6,7 @@ course: world-literature
 prerequisites:
 - id: arabic-poetry-classical-forms-tradition
   type: soft
-builds-toward:
-- arabian-nights-frame
+builds-toward: []
 tags:
 - arabic-literature
 - narrative

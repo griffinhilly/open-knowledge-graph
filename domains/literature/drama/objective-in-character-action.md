@@ -10,8 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - dramatic-subtext
-- conflict-analysis-narrative
-- character-arc-analysis
 tags:
 - acting
 - objective

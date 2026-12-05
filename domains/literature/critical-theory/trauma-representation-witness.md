@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: simulacra-hyperreality-baudrillard
   type: soft
-builds-toward:
-- stream-of-consciousness-close-reading
+builds-toward: []
 tags:
 - trauma
 - representation

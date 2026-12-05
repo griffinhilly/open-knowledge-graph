@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: poetic-form-overview
   type: soft
-builds-toward:
-- poetic-voice-and-tone
+builds-toward: []
 tags:
 - blues
 - AAB

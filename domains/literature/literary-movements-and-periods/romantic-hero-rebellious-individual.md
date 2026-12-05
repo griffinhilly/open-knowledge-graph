@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: romanticism-sublime-infinite-nature
   type: soft
-builds-toward:
-- existentialism-freedom-responsibility-literature
+builds-toward: []
 tags:
 - romanticism
 - hero

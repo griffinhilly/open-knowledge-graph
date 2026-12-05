@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - enlightenment-satire-social-critique
-- eighteenth-century-rise-novel
 tags:
 - classical
 - rhetoric

@@ -8,8 +8,9 @@ prerequisites:
   type: hard
 - id: lost-generation-post-wwi-disillusionment
   type: soft
-builds-toward:
-- beat-generation-countercultural-spontaneity
+- id: harlem-renaissance-african-american-literature
+  type: soft
+builds-toward: []
 tags:
 - jazz-age
 - modernism

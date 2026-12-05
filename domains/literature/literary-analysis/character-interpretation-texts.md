@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: subtext-implicit-meaning-below
   type: soft
-builds-toward:
-- dialogue-analysis-and-function
+builds-toward: []
 tags:
 - character
 - interpretation

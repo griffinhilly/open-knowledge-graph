@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - cosmic-horror-insignificance
-- genre-blending-hybridity
 tags:
 - weird-fiction
 - strange

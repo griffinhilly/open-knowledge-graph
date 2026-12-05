@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: plot-vs-character-emphasis
   type: soft
+- id: realism-and-verisimilitude
+  type: soft
 builds-toward:
 - narrative-time-experimentation
 tags:

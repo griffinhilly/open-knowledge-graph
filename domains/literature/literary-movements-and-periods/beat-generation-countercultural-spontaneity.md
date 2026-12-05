@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - postmodernism-metafiction-self-reflexivity
-- contemporary-literary-fiction-21st-century
 tags:
 - beat
 - counterculture

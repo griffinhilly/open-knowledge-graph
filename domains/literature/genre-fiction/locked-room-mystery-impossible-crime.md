@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: mystery-genre-puzzle-structure
   type: hard
-builds-toward:
-- detective-protagonist-investigation
+builds-toward: []
 tags:
 - locked-room
 - impossible-crime

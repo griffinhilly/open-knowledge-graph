@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: theme-identification
   type: soft
-builds-toward:
-- thematic-development
+builds-toward: []
 tags:
 - setting
 - atmosphere

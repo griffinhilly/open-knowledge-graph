@@ -9,7 +9,6 @@ prerequisites:
 - id: story-and-narrative-basics
   type: hard
 builds-toward:
-- renaissance-humanist-recovery-classical
 - cervantes-don-quixote-novel-form
 tags:
 - medieval

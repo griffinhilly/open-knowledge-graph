@@ -12,8 +12,7 @@ prerequisites:
   type: hard
 - id: waka-court-poetry-tradition-form
   type: hard
-builds-toward:
-- psychological-novel-consciousness
+builds-toward: []
 tags:
 - japanese-literature
 - heian-period

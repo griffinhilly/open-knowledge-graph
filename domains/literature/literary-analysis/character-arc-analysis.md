@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - character-foil-analysis
-- unreliable-narrator
 tags:
 - character
 - development

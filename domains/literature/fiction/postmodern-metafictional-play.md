@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: narrative-time-experimentation
   type: soft
+- id: second-person-narration-you
+  type: soft
 builds-toward: []
 tags:
 - metafiction

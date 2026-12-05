@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: postcolonial-literature-theory
   type: soft
-builds-toward:
-- oral-tradition-transmission-variation
+builds-toward: []
 tags:
 - indigenous-literature
 - oral-tradition

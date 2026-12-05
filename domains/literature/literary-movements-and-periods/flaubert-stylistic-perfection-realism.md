@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - aestheticism-beauty-primacy
-- modernism-fragmentation-form
 tags:
 - flaubert
 - style

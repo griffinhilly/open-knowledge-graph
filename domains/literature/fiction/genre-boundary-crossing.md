@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: genre-hybridity-mixing
   type: soft
-builds-toward:
-- postmodern-metafictional-play
+builds-toward: []
 tags:
 - genre
 - hybrid
