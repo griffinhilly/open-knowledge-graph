@@ -26,10 +26,19 @@ status: validated
 ## Core Idea
 The transfer function is obtained by applying the Laplace transform to a linear differential equation with zero initial conditions. G(s) = Y(s)/U(s) represents the input-output relationship in the s-domain. This transformation converts convolution operations into algebraic relationships, enabling system analysis and design.
 
+## How It's Best Learned
+Derive G(s) for a mass-spring-damper, m·y'' + b·y' + k·y = u, by transforming each term with zero initial conditions, factoring out Y(s), and dividing: G(s) = 1/(ms² + bs + k). Check it at s = 0: the DC gain 1/k matches the static deflection under a unit force. Then derive y'' + 3y' + 2y = u' + 4u to see input derivatives become zeros: G(s) = (s + 4)/((s + 1)(s + 2)).
+
+## Common Misconceptions
+- Any differential equation that models a system has a transfer function. (Only linear, time-invariant models do. A nonlinear model must first be linearized about an operating point, and time-varying coefficients prevent a single G(s).)
+- Because G(s) assumes zero initial conditions, it is useless when the system starts with stored energy. (G(s) still gives the input-driven part of the response. The initial-condition part is added separately, and its modes come from the roots of the same characteristic polynomial that forms the denominator of G(s) before any pole-zero cancellation.)
+- The transfer function changes depending on which input signal is applied. (G(s) belongs to the system alone. The input enters only through U(s) in Y(s) = G(s)·U(s).)
+- The numerator of a transfer function is just a constant gain. (Derivatives of the input on the right-hand side become powers of s in the numerator, which create zeros; u' + 4u gives a numerator of s + 4.)
+
 ## Questions
 
 ```yaml
-- question: "A control engineer derives a transfer function G(s) for a motor system, but the motor starts from rest with a non-zero initial velocity. Why can't G(s) alone be used to predict the full response?"
+- question: "A control engineer derives a transfer function G(s) for a motor system, but the motor starts with a non-zero initial velocity. Why can't G(s) alone be used to predict the full response?"
   type: multiple-choice
   options:
     - "The transfer function only applies to nonlinear systems"
@@ -75,4 +84,4 @@ From your LTI systems prerequisite you know that LTI systems are fully character
 
 The structure of G(s) — a ratio of polynomials in *s* — reveals the system's character. The roots of the numerator polynomial are the **zeros** of the system; the roots of the denominator are the **poles**. Poles determine natural behavior: a pole at s = −a (negative real) produces exponential decay e^{−at} in the step response, while poles with imaginary parts produce oscillation. When all poles are in the left half of the s-plane (negative real parts), the system is stable. This pole-zero geometry, read directly from the transfer function, is the gateway to Bode plots, root locus, and frequency-domain design — all of which build directly on the representation you derive here.
 
-A common stumbling point is forgetting that the transfer function assumes zero initial conditions. If a system starts with stored energy (non-zero initial capacitor voltage, non-zero initial velocity), the Laplace transform generates extra terms that break the clean G(s) = Y(s)/U(s) form. The transfer function describes how the system responds to *inputs*, not to initial conditions. For complete response with non-zero initial conditions, the two contributions — forced response via G(s)·U(s) and free response from initial conditions — must be added separately. In control design this is usually not a concern because we design around the steady-state input-output relationship, but it is worth understanding where the assumption lives.
+A common stumbling point is forgetting that the transfer function assumes zero initial conditions. If a system starts with stored energy (non-zero initial capacitor voltage, non-zero initial velocity), the Laplace transform generates extra terms that break the clean G(s) = Y(s)/U(s) form. The transfer function describes how the system responds to *inputs*, not to initial conditions. For complete response with non-zero initial conditions, the two contributions — forced response via G(s)·U(s) and free response from initial conditions — must be added separately. In control design this is usually not a concern because the design targets the input-output response, and in a stable system the free response from initial conditions decays away, but it is worth understanding where the assumption lives.
