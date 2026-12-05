@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Bandwidth is the frequency at which magnitude drops to −3 dB (0.707 times the DC value). It indicates how fast a system can respond to changing reference inputs. Resonant peaks indicate underdamped modes; peak height increases as damping decreases.
 
+## How It's Best Learned
+For a standard second-order closed loop, build a table at ζ = 0.2, 0.4, 0.6 and 0.707. List the resonant peak from M_p = 1/(2ζ√(1−ζ²)) beside the step overshoot from exp(−πζ/√(1−ζ²)); at ζ = 0.4 you should get about 2.7 dB and 25%. Then overlay the four magnitude curves and the four step responses.
+
+## Common Misconceptions
+- Every second-order system has a resonant peak. (A peak appears only when ζ is below 1/√2 ≈ 0.707. With more damping the magnitude falls steadily from its DC value.)
+- The resonant peak sits exactly at the natural frequency ωn. (It occurs at ωr = ωn√(1−2ζ²), which is below ωn and approaches it only as damping goes to zero.)
+- Raising the bandwidth necessarily raises overshoot. (At a fixed damping ratio, raising ωn widens the bandwidth and shortens the rise time with no change in overshoot. Overshoot follows damping; it rises with bandwidth only when the change also lowers ζ, as a plain gain increase often does.)
+
 ## Questions
 
 ```yaml
@@ -43,11 +51,11 @@ Bandwidth is the frequency at which magnitude drops to −3 dB (0.707 times the 
   type: multiple-choice
   options:
     - "The step response will reach steady-state in exactly 6% of the natural period with no overshoot"
-    - "The step response will exhibit roughly 30% overshoot"
+    - "The step response will exhibit roughly 40% overshoot"
     - "The step response will be critically damped — the +6 dB peak indicates optimal damping"
     - "The step response cannot be predicted from the frequency response alone"
   answer: 1
-  explanation: "There is a direct correspondence between frequency-domain resonant peaks and time-domain overshoot. A +6 dB peak (magnitude 2× DC gain) corresponds to a damping ratio of approximately ζ ≈ 0.26, which yields about 30% overshoot on a step input. This frequency-to-time-domain mapping is why control designers work on Bode plots: specifications written in the time domain (overshoot < 15%) translate directly into frequency-domain constraints (M_p < 3–4 dB), allowing design and verification in the frequency domain before implementation."
+  explanation: "There is a direct correspondence between frequency-domain resonant peaks and time-domain overshoot. A +6 dB peak (magnitude 2× DC gain) corresponds to a damping ratio of approximately ζ ≈ 0.26, which yields about 43% overshoot on a step input. This frequency-to-time-domain mapping is why control designers work on Bode plots: specifications written in the time domain (overshoot < 15%) translate directly into frequency-domain constraints (M_p below about 1.1 dB), allowing design and verification in the frequency domain before implementation."
 
 - question: "The bandwidth of a closed-loop system is the frequency at which the magnitude response drops to half its DC gain value."
   type: true-false
@@ -71,6 +79,6 @@ From your study of frequency response and Bode plots, you know how to compute an
 
 **Bandwidth** (ω_BW) is the frequency at which the closed-loop magnitude response drops to −3 dB, which corresponds to a gain of 0.707 (or 1/√2) relative to the DC value. The −3 dB criterion is not arbitrary: it is the frequency at which output power has dropped to half of its DC value (since power is proportional to amplitude squared). Below the bandwidth, the system tracks reference inputs faithfully — a sinusoidal command at frequency ω < ω_BW produces a nearly full-amplitude output. Above the bandwidth, the system cannot keep up: output amplitude shrinks and phase lag increases, meaning fast reference changes are partially or fully filtered out. Bandwidth is therefore a direct measure of **speed**: a wider bandwidth means the system can track faster-changing references. Practically, doubling the bandwidth roughly halves the rise time of the step response.
 
-**Resonant peaks** in the frequency response appear when the system has **underdamped poles** — complex conjugate poles whose real part is small relative to their imaginary part. A second-order system with natural frequency ω_n and damping ratio ζ has a closed-loop frequency response that peaks near ω_n when ζ < 1/√2 ≈ 0.707. The peak magnitude is **M_p = 1/(2ζ√(1−ζ²))**, which grows without bound as ζ → 0. A resonant peak in the frequency response translates directly into overshoot in the step response: a system whose magnitude peaks at +6 dB will produce roughly 30% overshoot on a step input. This is the critical link between the frequency domain (where controller design happens) and the time domain (where performance specifications are written).
+**Resonant peaks** in the frequency response appear when the system has **underdamped poles** — complex conjugate poles whose real part is small relative to their imaginary part. A second-order system with natural frequency ω_n and damping ratio ζ has a closed-loop frequency response that peaks near ω_n when ζ < 1/√2 ≈ 0.707. The peak magnitude is **M_p = 1/(2ζ√(1−ζ²))**, which grows without bound as ζ → 0. A resonant peak in the frequency response translates directly into overshoot in the step response: a standard second-order system whose magnitude peaks at +6 dB will produce roughly 43% overshoot on a step input. This is the critical link between the frequency domain (where controller design happens) and the time domain (where performance specifications are written).
 
-The **tradeoff between bandwidth and resonance** is central to control design. Increasing controller gain generally pushes the closed-loop bandwidth higher — faster tracking — but also brings the closed-loop poles closer to the imaginary axis, increasing the resonant peak and overshoot. Aggressive bandwidth comes at the cost of oscillatory transient behavior, noise sensitivity (high-frequency disturbances are amplified near the resonant peak), and eventually instability. The practical design goal is to achieve the bandwidth required by the speed specification while keeping M_p below about 3–6 dB (corresponding to ζ ≥ 0.35–0.5), ensuring acceptable damping. Resonant peaks at or above 0 dB — meaning the magnitude response exceeds DC gain at some frequency — indicate very underdamped behavior and often signal that the design is approaching instability margins.
+The **tradeoff between bandwidth and resonance** is central to control design. Increasing controller gain generally pushes the closed-loop bandwidth higher — faster tracking — but also brings the closed-loop poles closer to the imaginary axis, increasing the resonant peak and overshoot. Aggressive bandwidth comes at the cost of oscillatory transient behavior, noise sensitivity (high-frequency disturbances are amplified near the resonant peak), and eventually instability. The practical design goal is to achieve the bandwidth required by the speed specification while keeping M_p below about 1.3 dB (ζ ≥ 0.5) to 3.7 dB (ζ ≥ 0.35), ensuring acceptable damping. Resonant peaks well above 0 dB — meaning the magnitude response exceeds DC gain by several dB at some frequency — indicate lightly damped poles and often signal that the design is approaching instability margins.

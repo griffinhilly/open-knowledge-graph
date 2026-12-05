@@ -24,10 +24,19 @@ status: validated
 ## Core Idea
 Logarithmic frequency and magnitude scales compress wide dynamic ranges into manageable plots. Magnitude in decibels is 20 log₁₀|G(jω)| dB; logarithmic frequency enables asymptotic approximations of Bode plots where poles and zeros contribute straight-line segments with slopes of ±20 dB/decade.
 
+## How It's Best Learned
+Convert a short table by hand: a factor of 2 is about 6 dB, 10 is 20 dB, 0.5 is about −6 dB, and 200 is about 46 dB, which reads back as 20 + 20 + 6 for 10 × 10 × 2. Then plot |1/(1 + jω/10)| from 0.1 to 1000 rad/s twice, once on linear axes and once as dB against log ω, and compare how visible the corner is.
+
+## Common Misconceptions
+- Amplitude and power use the same decibel formula. (Amplitude ratios use 20 log₁₀ and power ratios 10 log₁₀. Doubling an amplitude adds about 6 dB; doubling a power adds about 3 dB.)
+- A negative dB value means negative gain or an inverted signal. (Negative dB means a magnitude below 1, which is attenuation. Inversion and other shifts appear on the phase plot.)
+- Equal distances on a log axis mean equal frequency differences. (They mean equal ratios: 1 to 10 rad/s takes the same width as 100 to 1000 rad/s.)
+- The left edge of a log frequency axis is ω = 0. (log 0 is undefined, so the axis never reaches zero frequency. DC behavior is read from the low-frequency asymptote.)
+
 ## Questions
 
 ```yaml
-- question: "A student plots a system's Bode magnitude response using a linear frequency axis. The gain is 60 dB at 1 rad/s and falls to 0 dB at 1,000 rad/s, with a single pole at ωc = 10 rad/s. Why is this plot nearly useless for analysis?"
+- question: "A student plots a system's Bode magnitude response using a linear frequency axis. The gain is 60 dB at 1 rad/s and falls to 20 dB at 1,000 rad/s, with a single pole at ωc = 10 rad/s. Why is this plot nearly useless for analysis?"
   type: multiple-choice
   options:
     - "Decibel values cannot be displayed on a linear frequency axis"
@@ -50,7 +59,7 @@ Logarithmic frequency and magnitude scales compress wide dynamic ranges into man
 - question: "On a logarithmic frequency axis, a first-order pole contributes a slope of −20 dB/decade above its corner frequency — this asymptote is a straight line."
   type: true-false
   answer: true
-  explanation: "Above the corner frequency ωc, a first-order pole term (1 + jω/ωc) ≈ jω/ωc, so its magnitude is |ω/ωc| = ω/ωc. In dB: 20 log₁₀(ω/ωc). On a log-ω axis, this is 20 × (log₁₀ω − log₁₀ωc), which is a linear function of log₁₀ω — a straight line with slope −20 dB per decade of frequency. This piecewise-linear structure is the mathematical reason Bode's asymptotic approximation works: the log scale turns the nonlinear magnitude function into a slope that can be sketched with a straightedge."
+  explanation: "Above the corner frequency ωc, a first-order pole term 1/(1 + jω/ωc) ≈ ωc/(jω), so its magnitude is ωc/ω. In dB: −20 log₁₀(ω/ωc). On a log-ω axis, this is −20 × (log₁₀ω − log₁₀ωc), which is a linear function of log₁₀ω — a straight line with slope −20 dB per decade of frequency. This piecewise-linear structure is the mathematical reason Bode's asymptotic approximation works: the log scale turns the nonlinear magnitude function into a slope that can be sketched with a straightedge."
 
 - question: "The asymptotic straight-line approximation of a Bode magnitude plot is exact at the corner frequency — the primary errors occur far from the corner."
   type: true-false

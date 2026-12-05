@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bode magnitude plot uses a logarithmic scale (dB vs log ω). Asymptotic approximations simplify sketching: zeros and poles contribute slopes of ±20 dB/decade; corner frequencies mark transitions. Actual magnitude may exceed asymptotes near resonance. This technique enables rapid qualitative analysis without computation.
 
+## How It's Best Learned
+Sketch G(s) = 100/((s+1)(s+10)) by hand. Start at the DC level of 20 dB, bend to −20 dB/decade at 1 rad/s, reach 0 dB at 10 rad/s, then fall at −40 dB/decade to −40 dB at 100 rad/s. Compute the exact magnitude at a few frequencies and compare: the gap is about 3 dB at each corner and nearly zero a decade away.
+
+## Common Misconceptions
+- The asymptotic sketch is the actual magnitude curve. (It is a straight-line approximation. For real poles and zeros the error is 3 dB at each corner and shrinks away from it; lightly damped complex poles can peak well above the asymptote.)
+- A pole affects the magnitude only above its corner frequency. (The exact curve already dips below its corner, by about 1 dB at half the corner frequency. The asymptote ignores this.)
+- 20 dB/decade and 6 dB/octave are two different slopes. (They are the same slope. A decade is a factor of 10 in frequency, an octave a factor of 2, and 20·log₁₀(2) ≈ 6 dB.)
+- A pole at the origin bends the plot at some corner like other poles. (An integrator has no corner. K/s has a −20 dB/decade slope across the whole plot and crosses 0 dB at ω = K.)
+
 ## Questions
 
 ```yaml

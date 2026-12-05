@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 First-order systems have one pole; step response is y(t) = 1 - e^(-t/τ) where τ is time constant. At t = τ, response reaches 63%. At t = 4τ (settling time), response is within 2% of final value. Frequency response has corner frequency at ω = 1/τ. Time constant directly controls response speed.
 
+## How It's Best Learned
+Work one example both ways. For τ = 5 s, compute 1 − e^(−t/τ) at τ, 2τ, 3τ and 4τ (63%, 86%, 95%, 98%), then sketch the Bode magnitude with its corner at 0.2 rad/s. Next, fit τ from a measured step by plotting ln(1 − y/y_final) against t. The points fall on a line of slope −1/τ.
+
+## Common Misconceptions
+- A first-order system will overshoot if the gain is set high enough. (Gain changes the final value, and inside a loop it changes the time constant, but the step response of K/(τs + 1) stays a monotonic exponential at any gain.)
+- Rise time and settling time are the same number for a first-order system. (The 10–90% rise time is about 2.2τ; the 2% settling time is about 4τ.)
+- Above the corner frequency the system blocks the input. (At ω = 1/τ the gain is 1/√2, about −3 dB, with 45° of lag. Above it the magnitude falls at −20 dB/decade, so nearby frequencies still pass with moderate attenuation.)
+
 ## Questions
 
 ```yaml
@@ -42,7 +50,7 @@ First-order systems have one pole; step response is y(t) = 1 - e^(-t/τ) where �
     - "The system is first-order with an unusually large time constant and a high-gain controller"
     - "The system has a right-half-plane zero, which causes overshoot regardless of system order"
   answer: 1
-  explanation: "A first-order system governed by y(t) = 1 − e^(−t/τ) approaches its final value monotonically — it can never exceed it. This is a mathematical fact: the exponential term is always positive, so the output always falls short of 1, approaching from below. Overshoot requires a system with at least two energy-storage elements (two poles) — enough complexity to produce oscillatory behavior. The moment you observe overshoot, you know the system has at least two poles. This is a powerful diagnostic: overshooting responses are never first-order."
+  explanation: "A first-order system governed by y(t) = 1 − e^(−t/τ) approaches its final value monotonically — it can never exceed it. This is a mathematical fact: the exponential term is always positive, so the output always falls short of 1, approaching from below. Overshoot requires a system with at least two energy-storage elements (two poles) — enough complexity to produce oscillatory behavior. The moment you observe overshoot, you know the system has at least two poles. This is a powerful diagnostic: a response that rises past its final value is never first-order."
 
 - question: "A first-order system with time constant τ = 5 s has a bandwidth (corner frequency) of 0.2 rad/s, meaning sinusoidal inputs above this frequency are attenuated at −20 dB/decade."
   type: true-false
@@ -57,7 +65,7 @@ First-order systems have one pole; step response is y(t) = 1 - e^(-t/τ) where �
 - question: "Explain why the time constant τ appears in both the step response formula and the frequency-domain bandwidth, and what this tells you about the relationship between response speed and bandwidth in a first-order system."
   type: short-answer
   answer: "Both come from the same underlying transfer function H(s) = 1/(τs + 1). In the time domain, the inverse Laplace transform gives y(t) = 1 − e^(−t/τ), so τ sets the timescale of the exponential decay. In the frequency domain, the magnitude |H(jω)| falls to 1/√2 (−3 dB) at ω = 1/τ, defining the bandwidth. They are two representations of the same parameter. A small τ means fast exponential rise AND large bandwidth — the system responds quickly to steps AND passes high-frequency inputs. A large τ means slow rise AND narrow bandwidth. Speed and bandwidth are not independent choices; they are two faces of the same coin."
-  explanation: "This duality is a fundamental property of linear time-invariant systems: the step response and the frequency response are Fourier-transform pairs. Fast systems (small τ) have high bandwidth because they can faithfully track rapidly changing inputs; slow systems (large τ) behave as low-pass filters, smoothing out rapid variations. In design, increasing bandwidth (to get faster response) always comes at a cost — typically sensitivity to high-frequency noise. This tradeoff between speed and noise rejection runs throughout control systems design."
+  explanation: "This duality is a fundamental property of linear time-invariant systems: the impulse response and the frequency response are Fourier-transform pairs, and the step response is the running integral of the impulse response. Fast systems (small τ) have high bandwidth because they can faithfully track rapidly changing inputs; slow systems (large τ) behave as low-pass filters, smoothing out rapid variations. In design, increasing bandwidth (to get faster response) always comes at a cost — typically sensitivity to high-frequency noise. This tradeoff between speed and noise rejection runs throughout control systems design."
 ```
 
 ## Explainer

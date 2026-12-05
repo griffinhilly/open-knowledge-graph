@@ -22,7 +22,15 @@ status: validated
 # Tests for Controllability and Observability
 
 ## Core Idea
-Controllability matrix Qc = [B AB A²B ... A^(n-1)B] has full rank iff system is controllable (all states reachable). Observability matrix Qo = [C; CA; ... CA^(n-1)]ᵀ has full rank iff system is observable (all states detectable). Loss of controllability/observability creates hidden modes that cannot be controlled or observed, limiting achievable performance.
+Controllability matrix Qc = [B AB A²B ... A^(n-1)B] has full rank iff system is controllable (all states reachable). Observability matrix Qo = [C; CA; ... CA^(n-1)] has full rank iff system is observable (the initial state can be reconstructed from the output). Loss of controllability/observability creates hidden modes that cannot be controlled or observed, limiting achievable performance.
+
+## How It's Best Learned
+Take A = [0 1; −2 −3], B = [0; 1] and C = [1 1]. Qc = [B AB] = [0 1; 1 −3] has rank 2, but Qo = [C; CA] = [1 1; −2 −2] has rank 1. Then compute C(sI − A)⁻¹B = (s + 1)/((s + 1)(s + 2)). The cancelled factor is the mode at s = −1 that the output cannot see.
+
+## Common Misconceptions
+- The rank test tells you how controllable a system is. (Rank gives only a yes-or-no answer. A system can pass and still need very large inputs to move some directions, which shows up as a nearly singular test matrix or a small Gramian eigenvalue.)
+- A system that is not fully controllable cannot be stabilized by feedback. (If every uncontrollable mode is already stable, feedback can still stabilize the system. This weaker property is called stabilizability.)
+- The transfer function shows every mode of the system. (Modes that are uncontrollable or unobservable cancel out of the transfer function as pole-zero pairs while remaining in the state equations.)
 
 ## Questions
 
@@ -45,7 +53,7 @@ Controllability matrix Qc = [B AB A²B ... A^(n-1)B] has full rank iff system is
     - "The system will be unstable regardless of the feedback gain chosen"
     - "The transfer function from input to output will be unstable"
   answer: 1
-  explanation: "Controllability and observability are independent properties. A system can be controllable (all states reachable via input) without being observable (all states detectable from output). If Qo is rank-deficient, there exist distinct initial state vectors x₁(0) ≠ x₂(0) that produce identical output trajectories y(t). No measurement can distinguish them — the observer is blind to those state components. You can still design state feedback if you have full state access, but you cannot build a Luenberger observer (or Kalman filter) to reconstruct the unmeasurable states. Option A is wrong because modern control design (LQG, observer-based feedback) requires both properties."
+  explanation: "Controllability and observability are independent properties. A system can be controllable (all states reachable via input) without being observable (initial state recoverable from output). If Qo is rank-deficient, there exist distinct initial state vectors x₁(0) ≠ x₂(0) that produce identical output trajectories y(t). No measurement can distinguish them — the observer is blind to those state components. You can still design state feedback if you have full state access, but you cannot build a Luenberger observer (or Kalman filter) to reconstruct the unmeasurable states. Option A is wrong because modern control design (LQG, observer-based feedback) requires both properties."
 
 - question: "If a system's controllability matrix has full rank, the system is also guaranteed to be observable."
   type: true-false
@@ -55,7 +63,7 @@ Controllability matrix Qc = [B AB A²B ... A^(n-1)B] has full rank iff system is
 - question: "An unstable hidden mode — a mode that is neither controllable nor observable — cannot be stabilized by any feedback controller that uses the system's existing inputs and outputs."
   type: true-false
   answer: true
-  explanation: "A hidden mode appears in neither the input-to-state reachable subspace nor the state-to-output observable subspace. This means no control signal can affect it (uncontrollable) and no measurement reveals its behavior (unobservable). A controller can only affect modes it can reach and observe; a hidden mode evolves freely under the autonomous dynamics ẋ = Ax. If this mode is unstable (the corresponding eigenvalue has positive real part), it will diverge without any possibility of correction. Kalman decomposition makes this explicit: the transfer function only reflects the controllable-and-observable subsystem, so an unstable hidden mode is completely invisible in the transfer function yet physically present and growing. The only remedies are hardware changes: adding actuators to make it controllable, or adding sensors to make it observable."
+  explanation: "A hidden mode appears in neither the input-to-state reachable subspace nor the state-to-output observable subspace. This means no control signal can affect it (uncontrollable) and no measurement reveals its behavior (unobservable). A controller can only affect modes it can reach and observe; a hidden mode evolves freely under the autonomous dynamics ẋ = Ax. If this mode is unstable (the corresponding eigenvalue has positive real part), it will diverge without any possibility of correction. Kalman decomposition makes this explicit: the transfer function only reflects the controllable-and-observable subsystem, so an unstable hidden mode is completely invisible in the transfer function yet physically present and growing. The only remedies are hardware changes: adding actuators to make it controllable, and sensors to make it observable."
 
 - question: "What is a 'hidden mode' in a linear system, and why is an unstable hidden mode especially dangerous from a control engineering perspective?"
   type: short-answer

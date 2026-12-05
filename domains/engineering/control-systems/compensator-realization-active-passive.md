@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A compensator transfer function (designed in root locus or Bode plots) must be realized physically using circuits or software. Active realizations (op-amps) allow arbitrary pole-zero placement and gain. Passive realizations (RC networks) are simpler but limited to specific transfer function structures and introduce impedance loading. Understanding realization constraints ensures designed controllers can be practically implemented.
 
+## How It's Best Learned
+Derive the passive lead network, with R1 in parallel with C in the series arm and R2 to ground: Vo/Vi = (s + 1/(R1C))/(s + 1/(R1C) + 1/(R2C)). Realize (s+2)/(s+5) with C = 1 µF, R1 = 500 kΩ and R2 ≈ 333 kΩ. Then put a 100 kΩ load across R2. The zero stays at 2 rad/s, but the pole jumps to about 15 rad/s.
+
+## Common Misconceptions
+- A passive lead network delivers the designed lead at unity gain. (Its DC gain is R2/(R1+R2), the ratio of zero to pole, which is below one. That attenuation must be made up with gain elsewhere in the loop.)
+- Loading only scales a passive network's gain. (A load changes the impedances the network sees, so it can move poles as well. In the lead network above, a load across R2 shifts the pole and leaves the zero alone.)
+- One inverting op-amp stage gives exactly the designed transfer function. (The stage computes −Z_f/Z_i, so the minus sign must be undone by a second inverting stage or elsewhere in the loop. The stage also behaves ideally only well below the op-amp's bandwidth limit.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +74,7 @@ A compensator transfer function (designed in root locus or Bode plots) must be r
 
 ## Explainer
 
-When you design a compensator using root locus or Bode techniques, you produce a **transfer function** — a ratio of polynomials in the Laplace variable s describing poles, zeros, and gain. For example, a lead compensator might have the form C(s) = K·(s + z)/(s + p), where p > z places a zero to the left of a pole, adding phase lead in a target frequency band. This transfer function is an abstraction; before it can do anything useful, it must be turned into a physical device — a circuit, a digital filter, or a mechanical linkage — that actually computes that input-output relationship. **Realization** is the process of finding such an implementation.
+When you design a compensator using root locus or Bode techniques, you produce a **transfer function** — a ratio of polynomials in the Laplace variable s describing poles, zeros, and gain. For example, a lead compensator might have the form C(s) = K·(s + z)/(s + p), where p > z places the zero closer to the origin than the pole, adding phase lead in a target frequency band. This transfer function is an abstraction; before it can do anything useful, it must be turned into a physical device — a circuit, a digital filter, or a mechanical linkage — that actually computes that input-output relationship. **Realization** is the process of finding such an implementation.
 
 **Passive realizations** use only resistors and capacitors (and occasionally inductors). A simple RC network can realize a first-order lead or lag compensator because the voltage divider formed by a frequency-dependent impedance and a fixed resistance has a transfer function with one pole and one zero. For instance, a series capacitor C with a shunt resistor R gives a high-pass response (zero at origin, pole at ω = 1/RC) — a rudimentary lead network. Passive networks are attractive for their simplicity, reliability, and lack of power supply requirements, but they come with strict constraints: passive RC circuits cannot provide gain greater than unity, they have limited pole-zero placement flexibility, and they **load** the downstream circuit (the impedance presented at the output depends on the source driving the input). Every passive compensator inserts a load that can shift the transfer function of the circuit it is connected to, forcing you to include loading effects in the analysis.
 

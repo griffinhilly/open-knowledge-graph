@@ -26,7 +26,15 @@ status: validated
 # Nyquist Plot and Encirclement Criterion
 
 ## Core Idea
-The Nyquist criterion states: the closed-loop system is stable if and only if the plot of G(jω) encircles the point −1 a number of times equal to the number of RHP poles in the open-loop transfer function G(s). This elegant result connects open-loop frequency response to closed-loop stability.
+The Nyquist criterion states: the closed-loop system is stable if and only if the plot of G(jω) encircles the point −1 counterclockwise a number of times equal to the number of RHP poles in the open-loop transfer function G(s). This elegant result connects open-loop frequency response to closed-loop stability.
+
+## How It's Best Learned
+Sketch the Nyquist plot of G(s) = K/(s − 1), which has P = 1. It is a circle through 0 and −K, traced counterclockwise as ω runs from −∞ to +∞. For K > 1 the circle encloses −1 once counterclockwise, so N = −1 and Z = N + P = 0. For K < 1 it misses −1 and Z = 1. Check both cases against the closed-loop pole at s = 1 − K.
+
+## Common Misconceptions
+- Only the positive-frequency half of the plot matters. (The full contour includes negative frequencies, which give the mirror image of the curve across the real axis. Counting from half the curve can give the wrong N.)
+- Any encirclement of −1 means instability. (Clockwise encirclements add unstable closed-loop poles. With P open-loop right-half-plane poles, stability requires exactly P counterclockwise encirclements.)
+- Open-loop poles on the imaginary axis, such as an integrator, can be ignored when drawing the plot. (The contour must detour around them on small semicircles, which map to large arcs in the G-plane. Without those arcs the curve is not closed and the count is undefined.)
 
 ## Questions
 

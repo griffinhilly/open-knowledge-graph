@@ -23,7 +23,15 @@ status: validated
 # Compensation Design: Cascade vs. Feedback Control Tradeoffs
 
 ## Core Idea
-Cascade compensation (series controller) provides loop shaping via Bode plots; feedback compensation (unity feedback plus compensator) separates error signal. Cascade excels at disturbance rejection; feedback excels at reference tracking and model uncertainty. Most systems use both: inner feedback loop + outer cascade compensator. Design must balance speed, bandwidth, robustness, and noise sensitivity.
+Cascade compensation (series controller) provides loop shaping via Bode plots; feedback compensation places a compensator in a minor loop around part of the plant. Cascade compensation is the direct tool for shaping reference tracking; feedback compensation rejects disturbances that enter inside the minor loop and reduces sensitivity to parameter variation there. Most systems use both: inner feedback loop + outer cascade compensator. Design must balance speed, bandwidth, robustness, and noise sensitivity.
+
+## How It's Best Learned
+Put the motor G(s) = 4/(s(s+1)) in a unity loop: s² + s + 4 gives ζ = 0.25. Add tachometer feedback with gain 0.25 around the motor and the polynomial becomes s² + 2s + 4, so ζ = 0.5. Then try series PD, C(s) = 1 + 0.25s. It gives the same polynomial plus a closed-loop zero at s = −4. Simulate all three step responses.
+
+## Common Misconceptions
+- "Cascade compensation" means nested control loops. (In this topic, cascade means the compensator sits in series with the plant in the forward path. The nested arrangement, with a minor loop around part of the plant, is what this topic calls feedback compensation.)
+- Rate feedback and series PD are interchangeable because they give the same closed-loop poles. (They can give identical characteristic polynomials, but series PD also places a zero in the closed-loop transfer function, which adds overshoot. Tachometer feedback in the minor loop does not.)
+- A high-gain inner loop makes the inner subsystem's parameters irrelevant at every frequency. (The insensitivity holds within the inner loop's bandwidth; above it, the raw dynamics show through. Widening that band with more gain also passes more sensor noise.)
 
 ## Questions
 
@@ -68,7 +76,7 @@ Cascade compensation (series controller) provides loop shaping via Bode plots; f
 
 You've studied pole placement and root locus — techniques for choosing where closed-loop poles should be. Compensation is the implementation question: how do you actually reshape the loop to put those poles there and meet performance specifications? The choice between **cascade** and **feedback compensation** is the central architectural decision before any detailed design begins.
 
-**Cascade compensation** places a controller C(s) in series with the plant G(s) in the forward path. The open-loop transfer function becomes C(s)G(s), and you shape this product directly via Bode plots: add poles and zeros to adjust the gain crossover frequency, reshape phase near crossover, control low-frequency gain. A **lead compensator** adds phase near the crossover frequency, improving phase margin and speed of response. A **lag compensator** boosts low-frequency gain, reducing steady-state error without destabilizing the loop. Cascade design is conceptually clean and directly connected to Bode and root locus methods you already know. Its limitation is that it is essentially an open-loop shaping strategy with respect to disturbances — if the plant has parameter drift or disturbances entering at the output, cascade compensation cannot directly counteract them.
+**Cascade compensation** places a controller C(s) in series with the plant G(s) in the forward path. The open-loop transfer function becomes C(s)G(s), and you shape this product directly via Bode plots: add poles and zeros to adjust the gain crossover frequency, reshape phase near crossover, control low-frequency gain. A **lead compensator** adds phase near the crossover frequency, improving phase margin and speed of response. A **lag compensator** boosts low-frequency gain, reducing steady-state error without destabilizing the loop. Cascade design is conceptually clean and directly connected to Bode and root locus methods you already know. Its limitation is that it is essentially an open-loop shaping strategy with respect to disturbances — if the plant has parameter drift or disturbances entering inside the plant, cascade compensation cannot directly counteract them.
 
 **Feedback compensation** (inner-loop or minor-loop feedback) wraps an additional feedback loop around part of the plant. The inner loop forces a subsystem to behave predictably regardless of parameter variation. A tachometer wrapped around a motor's mechanical dynamics, for instance, creates an inner velocity loop: high inner-loop gain makes the motor's speed response fast and insensitive to load variation. The outer cascade compensator then sees a well-conditioned inner-loop transfer function rather than the raw uncertain plant. Disturbances entering within the inner loop are rejected before they propagate to the outer loop — a capability cascade control cannot match.
 

@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Frequency response G(jω) describes how a system responds to sinusoidal inputs at different frequencies. The magnitude |G(jω)| indicates gain (amplification or attenuation), while ∠G(jω) indicates phase shift. Together, these quantities define stability margins and closed-loop performance.
 
+## How It's Best Learned
+Drive G(s) = 1/(s + 1) with sine inputs at ω = 0.1, 1 and 10 rad/s, in simulation or on an RC circuit, and wait for the transient to die out. Measure the amplitude ratio and the time shift Δt at each frequency, convert the shift to phase as ω·Δt, and check the results against 1/√(ω² + 1) and −arctan(ω).
+
+## Common Misconceptions
+- G(jω) describes the response from the moment the sine starts. (It gives the steady-state amplitude and phase after the transient has decayed, and only for a stable system.)
+- A magnitude of 0 dB means the signal is blocked. (0 dB is a gain of 1, so the amplitude passes unchanged. Strong attenuation shows up as large negative dB values.)
+- You can substitute a frequency in hertz directly for ω. (ω is in radians per second. A frequency f in hertz must be converted with ω = 2πf before evaluating G(jω).)
+
 ## Questions
 
 ```yaml
@@ -63,7 +71,7 @@ Frequency response G(jω) describes how a system responds to sinusoidal inputs a
 - question: "Explain why accumulated phase lag — rather than the magnitude of the gain — is the primary concern for stability in a negative feedback control system."
   type: short-answer
   answer: "Negative feedback relies on inverting the error signal (a built-in 180° inversion) and subtracting it from the input to reduce error. If the system accumulates additional phase lag in the loop, the fed-back signal arrives with a different phase relationship to the input. At exactly −180° of additional lag (total −360°, which is equivalent to 0°), the inversion disappears and the loop acts as positive feedback. If the gain at that frequency is greater than 1, any disturbance is amplified each time around the loop, causing oscillation or divergence. This is why the phase margin (how many degrees short of −180° the phase is at unity gain) is the critical stability measure — the magnitude can be reduced (gain margin), but phase lag from dynamics is harder to compensate."
-  explanation: "This is why phase-lag compensators and lead compensators exist: a lead compensator adds positive phase shift at the crossover frequency to increase the phase margin. Pure gain changes cannot fix a phase problem — they change where unity gain occurs on the frequency axis but do not change the fundamental phase relationship at that point."
+  explanation: "This is why phase-lag compensators and lead compensators exist: a lead compensator adds positive phase shift at the crossover frequency to increase the phase margin. Pure gain changes do not alter the phase curve itself — they only move where unity gain occurs on the frequency axis. Lowering the gain can still restore phase margin by moving crossover to a frequency with less lag, at the cost of bandwidth."
 ```
 
 ## Explainer

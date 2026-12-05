@@ -22,7 +22,15 @@ status: validated
 # Model Uncertainty and Robust Stability Analysis
 
 ## Core Idea
-Real plants differ from models due to unmodeled dynamics, parameter variation, and simplification. Uncertainty can be quantified as bounded multiplicative error ΔG(s) such that actual plant = nominal model × (1 + ΔG). Robust stability requires the loop gain to remain stable for all uncertainty within bounds. Gain and phase margins provide conservative robustness measures; more sophisticated μ-synthesis extends these concepts.
+Real plants differ from models due to unmodeled dynamics, parameter variation, and simplification. Uncertainty can be quantified as bounded multiplicative error ΔG(s) such that actual plant = nominal model × (1 + ΔG). Robust stability requires the closed loop to remain stable for all uncertainty within bounds. Gain and phase margins provide partial robustness measures; more sophisticated μ-synthesis extends these concepts.
+
+## How It's Best Learned
+Write a neglected actuator lag 1/(0.01s + 1) as multiplicative error: ΔG = −0.01s/(0.01s + 1). Plot |ΔG(jω)|, which is about 0.1 at 10 rad/s, 0.71 at 100 rad/s and near 1 above that. Then plot 1/|ΔG| over |T(jω)| for a loop you have already designed, and find the frequency where the two curves come closest.
+
+## Common Misconceptions
+- Model error is about the same size at every frequency. (Models are usually good at low frequency and poor at high frequency, where neglected lags, delays and resonances live, so the bound W(ω) usually grows with frequency.)
+- A faster controller always performs better on the real plant. (Higher bandwidth raises |T| at frequencies where the model is unreliable. Once |T| exceeds 1/W, some plant the uncertainty model allows could make the loop unstable.)
+- Passing the robust stability test means every plant in the set performs well. (Robust stability guarantees only stability. Robust performance, meeting the specs for every plant in the set, is a separate and stricter test.)
 
 ## Questions
 
@@ -55,7 +63,7 @@ Real plants differ from models due to unmodeled dynamics, parameter variation, a
 - question: "A system with large gain and phase margins is guaranteed to remain stable for any bounded uncertainty in the plant model."
   type: true-false
   answer: false
-  explanation: "Gain and phase margins provide conservative stability guarantees only for specific types of perturbation — simultaneous gain and phase changes at specific frequencies (crossover frequencies). They do not protect against all bounded uncertainties. For example, a plant with excellent gain and phase margins can still be destabilized by an unmodeled high-frequency resonance if the controller has high gain at that resonance frequency. Complete robustness guarantees require frequency-domain conditions like the complementary sensitivity bound, which must hold across all frequencies, not just at crossover points."
+  explanation: "Gain and phase margins guarantee stability only for specific types of perturbation — a pure gain change or a pure phase change, each considered alone at its crossover frequency. They do not protect against all bounded uncertainties. For example, a plant with excellent gain and phase margins can still be destabilized by an unmodeled high-frequency resonance if the controller has high gain at that resonance frequency. Complete robustness guarantees require frequency-domain conditions like the complementary sensitivity bound, which must hold across all frequencies, not just at crossover points."
 
 - question: "Explain why a controller designed for excellent nominal performance can still fail to be robustly stable, and what the multiplicative uncertainty framework reveals about this failure mode."
   type: short-answer

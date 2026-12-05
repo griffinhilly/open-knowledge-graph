@@ -24,7 +24,15 @@ status: validated
 # Discrete-Time Systems: Sampling and z-Domain Analysis
 
 ## Core Idea
-Sampling continuous signals at rate Ts produces discrete-time signals; the z-transform is the discrete analog of the Laplace transform with z = esTs. Nyquist sampling theorem requires Ts ≤ π/ωmax to avoid aliasing. Discrete-time systems are analyzed using z-domain pole-zero maps analogous to continuous s-domain analysis.
+Sampling continuous signals with sampling period Ts produces discrete-time signals; the z-transform is the discrete analog of the Laplace transform with z = e^(sTs). Nyquist sampling theorem requires Ts < π/ωmax to avoid aliasing. Discrete-time systems are analyzed using z-domain pole-zero maps analogous to continuous s-domain analysis.
+
+## How It's Best Learned
+Discretize G(s) = 1/(s+1) with a zero-order hold at T = 0.1 s to get G(z) = 0.0952/(z − 0.905). Iterate y[k+1] = 0.905y[k] + 0.0952 for a unit step and check that the values match 1 − e^(−t) at t = 0.1, 0.2 and so on. Then plot a 1100 Hz sine sampled at 1000 Hz and watch the samples trace a 100 Hz wave.
+
+## Common Misconceptions
+- Sampling at exactly twice the highest frequency is enough. (At exactly twice, a sine can be sampled at its zero crossings and vanish. The rate must be strictly above twice the highest frequency, and control loops sample far faster than that for phase reasons.)
+- Poles near the origin of the z-plane are slow, as in the s-plane. (The slow poles sit near z = 1, which is where s = 0 maps. A pole at z = 0 dies out after one sample.)
+- The zero-order hold just converts numbers to voltages and has no effect on the loop. (Holding each sample for a full period acts like a delay of about half a sample period, which costs ωT/2 radians of phase at frequency ω.)
 
 ## Questions
 

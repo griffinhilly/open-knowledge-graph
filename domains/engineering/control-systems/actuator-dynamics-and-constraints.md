@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Real actuators have dynamics (response time), saturation limits (maximum output), and rate limits (maximum slew rate). Ignoring actuator dynamics can destabilize designed controllers. Saturation nonlinearity causes windup in integral controllers and can degrade performance. Controller design must account for these practical constraints through anti-windup logic, gain limiting, and accounting for actuator lag in the plant model.
 
+## How It's Best Learned
+Simulate a PI loop on a first-order plant with a saturation block, apply a large setpoint step, and plot the integrator state next to the actuator command. Run it again with conditional integration and compare the overshoot. Then insert a first-order actuator lag and read the phase it costs at crossover: about 6° when the actuator corner is ten times the crossover frequency, about 27° at twice.
+
+## Common Misconceptions
+- If the actuator is faster than the plant, its dynamics can be ignored. (What matters is the actuator's bandwidth compared with the loop's crossover frequency. A lag pole at twice the crossover frequency adds about 27° of phase lag at crossover, which comes straight out of the phase margin.)
+- Windup means the integral gain was tuned too high. (Windup comes from the integrator accumulating error while the actuator is saturated. A lower integral gain reduces it but slows every response; anti-windup logic removes the cause.)
+- A rate limit is the same thing as a saturation limit. (Saturation bounds the size of the actuator output; a rate limit bounds how fast it can change. A valve can sit well inside its range and still fail to follow a fast command.)
+
 ## Questions
 
 ```yaml

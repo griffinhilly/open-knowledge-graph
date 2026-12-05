@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Gain margin (GM) is the factor by which open-loop gain can be increased before stability is lost at phase = −180°. Phase margin (PM) is the additional phase lag that can be tolerated before instability. These margins quantify robustness to unmodeled dynamics and parameter variations.
 
+## How It's Best Learned
+Turn a phase margin into a delay budget. With PM = 45°, or 0.785 rad, at ω_gc = 20 rad/s, the loop tolerates a pure delay of about 0.785/20 ≈ 39 ms before it reaches marginal stability. Then mark both margins on the Nyquist plot of the same loop: if the curve crosses the negative real axis at −a, GM = 1/a, and PM is the angle from the negative real axis to the point where the curve meets the unit circle.
+
+## Common Misconceptions
+- A delay adds lag only at high frequencies, so a slow loop can ignore it. (A delay T adds ωT radians of lag at every frequency. What matters is ωT at crossover: 3 ms costs about 17° at 100 rad/s.)
+- Positive gain and phase margins always mean the closed loop is stable. (That reading holds for a stable open loop that crosses 0 dB and −180° once each. With an unstable open loop or several crossings, the full Nyquist encirclement count is needed.)
+- Adequate margins mean the loop tolerates any model error. (Each margin tests one kind of change at one frequency. The Nyquist curve can still pass close to −1 between the two crossover frequencies, and a combined gain-and-phase change can destabilize it.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +60,7 @@ Gain margin (GM) is the factor by which open-loop gain can be increased before s
 - question: "A phase margin of 75° indicates an excellent, high-performance control system with both fast response and strong stability robustness."
   type: true-false
   answer: false
-  explanation: "Phase margin trades off stability robustness against response speed. A 75° PM corresponds to a heavily overdamped system (damping ratio ζ ≈ 0.8) that is slow to respond — sluggish step response, poor disturbance rejection, and low bandwidth. The engineering sweet spot is 40–60° PM, which provides adequate stability robustness while maintaining reasonable bandwidth. Very high PM is a sign of an overly conservative (slow) design, not better performance."
+  explanation: "Phase margin trades off stability robustness against response speed. A 75° PM corresponds to a heavily damped system (damping ratio near 1, about 0.95 in the standard second-order loop) that is slow to respond — sluggish step response, poor disturbance rejection, and low bandwidth. The engineering sweet spot is 40–60° PM, which provides adequate stability robustness while maintaining reasonable bandwidth. Very high PM is a sign of an overly conservative (slow) design, not better performance."
 
 - question: "Phase margin measures robustness to phase lag, making it directly relevant to the effect of computational and sensor delays in digital control implementations."
   type: true-false
@@ -73,4 +81,4 @@ From the Nyquist criterion, you know that a closed-loop feedback system is unsta
 
 **Gain crossover frequency** ω_gc is the frequency where the open-loop magnitude equals exactly 1 (0 dB on a Bode magnitude plot). At this frequency, the loop has unity gain. **Phase margin** (PM) is the amount by which the open-loop phase exceeds −180° at ω_gc: PM = 180° + ∠L(jω_gc). If the phase at ω_gc is −145°, then PM = 35°. Phase margin quantifies how much additional phase lag the system can absorb before going unstable — this matters because unmodeled delays (sensor lag, actuator dynamics, digital sampling delay) all add phase lag. Every 1 ms of additional delay at frequency ω_gc contributes −ω_gc × 0.001 × (180°/π) degrees of phase lag, directly consuming phase margin.
 
-A PM of 40–60° is the standard engineering target. This range corresponds to a second-order system with damping ratio ζ ≈ 0.4–0.7 — enough damping to prevent excessive overshoot in the step response while maintaining adequate bandwidth. PM below 20° produces a sluggish, oscillatory response with large overshoot. PM above 70° gives a smooth but slow response; the controller is being overly conservative. GM above 6 dB (factor of 2) is a common minimum rule of thumb. These are starting points, not universal rules — the appropriate margins depend on how well the model captures reality and what variation the system must tolerate in service. When you read a Bode plot, GM and PM are the first numbers to extract: they tell you immediately whether the design is viable or needs adjustment.
+A PM of 40–60° is the standard engineering target. This range corresponds to a second-order system with damping ratio ζ ≈ 0.4–0.7 — enough damping to prevent excessive overshoot in the step response while maintaining adequate bandwidth. PM below 20° produces a lightly damped, oscillatory response with large overshoot. PM above 70° gives a smooth but slow response; the controller is being overly conservative. GM above 6 dB (factor of 2) is a common minimum rule of thumb. These are starting points, not universal rules — the appropriate margins depend on how well the model captures reality and what variation the system must tolerate in service. When you read a Bode plot, GM and PM are the first numbers to extract: they tell you immediately whether the design is viable or needs adjustment.

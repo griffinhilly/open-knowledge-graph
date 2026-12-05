@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The impulse response h(t) is the output when input is a Dirac delta; the convolution integral y(t) = ∫h(τ)u(t-τ)dτ gives output for any input. In the Laplace domain, this becomes multiplication: Y(s) = G(s)U(s). This relationship is central to both time-domain and frequency-domain analysis.
 
+## How It's Best Learned
+Convolve short sequences by hand first: h = [1, 0.5, 0.25] and u = [1, 1, 1, 1] give y = [1, 1.5, 1.75, 1.75, 0.75, 0.25] by flipping, sliding, multiplying and adding. Then do the continuous case. Convolve h(t) = e^(−t) with a unit step to get 1 − e^(−t), and confirm it by expanding (1/(s+1))·(1/s) in partial fractions.
+
+## Common Misconceptions
+- The output is the input multiplied by the impulse response, y(t) = h(t)·u(t). (Each output value integrates h(τ) times the shifted input u(t − τ) over τ, so it depends on the input's past, not only its present value.)
+- Convolution with h(t) works for any system. (It relies on linearity and time invariance. A nonlinear or time-varying system has no single h(t) that predicts every output.)
+- The impulse response already includes the effect of initial conditions. (h(t) is defined with zero initial conditions, so Y(s) = G(s)U(s) gives the zero-state response. Nonzero initial conditions add a separate term.)
+- Measuring h(t) requires hitting the system with a huge spike. (A real pulse only needs to be short compared with the system's fastest time constant, and a large one can saturate it. Another route is to differentiate a measured step response, since h(t) is the derivative of the step response.)
+
 ## Questions
 
 ```yaml

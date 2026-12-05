@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Bandwidth is the frequency range over which a system responds adequately (typically -3dB point where power is half maximum). Bandwidth directly relates to rise time (bandwidth inversely proportional to rise time) and determines the maximum rate of reference tracking. Frequency specifications complement time-domain specs: wider bandwidth enables faster tracking but increases noise sensitivity.
 
+## How It's Best Learned
+Start with the first-order closed loop T(s) = 1/(τs + 1). Its −3 dB bandwidth is 1/τ rad/s and its 10–90% rise time is about 2.2τ, so shrinking τ widens the bandwidth and shortens the rise time together. Then simulate it with noise added at the sensor and watch the output jitter grow as τ shrinks.
+
+## Common Misconceptions
+- The −3 dB point is where the output amplitude falls to half. (At −3 dB the amplitude ratio is about 0.707 and the power ratio is one half. Half amplitude is about −6 dB.)
+- Bandwidth is the same as the open-loop gain crossover frequency. (Bandwidth is read from the closed-loop magnitude response. The open-loop crossover frequency is often of the same order and serves as an estimate, but the two are different quantities.)
+- Signals above the bandwidth are blocked. (The magnitude rolls off gradually past the −3 dB point, so a signal just above the bandwidth still passes with modest attenuation.)
+- Wider bandwidth is always better. (It passes more sensor noise to the actuator and usually needs more loop gain, which can erode phase margin. Designers pick the smallest bandwidth that meets the tracking spec.)
+
 ## Questions
 
 ```yaml

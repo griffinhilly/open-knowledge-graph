@@ -30,6 +30,14 @@ status: validated
 ## Core Idea
 Lead compensation improves transient response (rise time, overshoot) by phase-leading at the crossover frequency, shifting poles left. Lag compensation improves steady-state error without significantly affecting transient response by adding low-frequency gain. Combined lead-lag cascades leverage both: lag stage increases low-frequency gain (steady-state improvement), lead stage adds phase margin at crossover (transient improvement).
 
+## How It's Best Learned
+Work the sequence on a plant whose velocity error is ten times too large and whose phase margin is 20°, with a 45° target. Use a lag ratio of 10, put the lag zero a decade below the target crossover and its pole a decade lower still, and compute the lag's phase at crossover: arctan(10) − arctan(100) ≈ −5°. Then size the lead to supply the 25° gap plus that loss.
+
+## Common Misconceptions
+- A lead-lag compensator is just another name for PID. (They are close relatives: lag acts like a limited integrator and lead like a filtered derivative. Lag gives finite low-frequency gain, so it reduces steady-state error without removing it.)
+- The lag stage cuts steady-state error by adding phase lag. (It works by raising low-frequency gain. Its phase lag is a side effect, kept small at crossover by placing the stage well below it.)
+- The lower the lag corners, the better. (Lower corners leave less phase lag at crossover, but the slow pole-zero pair they create can leave a small error that takes a long time to die out after a step.)
+
 ## Questions
 
 ```yaml

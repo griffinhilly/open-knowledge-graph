@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Gain margin (GM) is the amount the loop gain can increase before instability (dB at phase = -180°); phase margin (PM) is how much phase can lag before instability (degrees at magnitude = 0 dB). Both measure robustness to parameter variations. Typical design targets: GM > 6 dB, PM > 45°.
 
+## How It's Best Learned
+For L(s) = 2/(s(s+1)(s+2)), solve arctan ω + arctan(ω/2) = 90° to find the phase crossover at ω = √2 rad/s. There |L| = 2/6, so GM = 3, about 9.5 dB. Confirm with Routh that the loop goes unstable at K = 6. Then find the gain crossover numerically, near 0.75 rad/s, and read PM ≈ 33°.
+
+## Common Misconceptions
+- Margins can be read from the closed-loop Bode plot. (They come from the open-loop L(s) = G(s)C(s)H(s). The closed-loop magnitude has a different shape and gives meaningless numbers if read this way.)
+- A transport delay reduces only the phase margin. (A delay leaves the magnitude curve unchanged, but its extra lag moves the phase crossover to a lower frequency, where the magnitude is usually larger, so gain margin usually shrinks too.)
+- Meeting GM > 6 dB and PM > 45° guarantees a good step response. (The margins bound how close the loop is to instability. Speed and overshoot also depend on the crossover frequency and on closed-loop zeros and extra poles, so the step response still needs checking.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Gain margin (GM) is the amount the loop gain can increase before instability (dB
   answer: 1
   explanation: "Phase margin = phase at gain crossover − (−180°) = −155° − (−180°) = 25°. It represents the additional phase lag the system can tolerate at unity gain before reaching the instability condition. A PM of 25° is below the recommended 45° threshold — it is functional but has limited robustness. Option A makes the common error of treating the phase angle magnitude as the margin; option C confuses the phase reading with the margin value."
 
-- question: "A control system with gain margin = 30 dB can still be fragile if its phase margin is small, even though its gain could triple without causing instability."
+- question: "A control system with gain margin = 30 dB can still be fragile if its phase margin is small, even though its gain could rise about thirtyfold without causing instability."
   type: true-false
   answer: true
   explanation: "GM and PM measure robustness along two independent axes. A large GM means the gain could increase substantially (a factor of ~31× for 30 dB) before the instability condition is met at the phase crossover frequency. But this says nothing about what happens at the gain crossover frequency, where PM is measured. If PM is small, a small amount of added phase lag — from a transport delay, an unmodeled resonance, or a temperature-dependent component — can drive the loop to instability regardless of how large the GM is."
@@ -62,6 +70,7 @@ Gain margin (GM) is the amount the loop gain can increase before instability (dB
 - question: "Explain why a control engineer must check both gain margin and phase margin. Give an example of how a system could have an adequate margin in one dimension but be dangerously close to instability in the other."
   type: short-answer
   answer: "The instability condition is met when the loop gain equals 1 (0 dB) at the same frequency where phase = −180°. GM measures how far the gain is from 1 at the phase crossover frequency; PM measures how far the phase is from −180° at the gain crossover frequency. These two frequencies are typically different, so the margins are independent. A system with high PM but low GM is robust to phase variations (cable delays, temperature drift in sensors) but vulnerable to gain changes (component aging, operating point shifts). Conversely, a system with high GM but low PM will survive gain changes but can be destabilized by adding a small transport delay — even a few milliseconds of sensor latency can subtract the entire phase margin. A concrete example: a system designed with PM = 10° and GM = 20 dB looks safe on the gain axis but would be destabilized by a modest signal processing delay. Engineers typically target PM > 45° and GM > 6 dB as a minimum, but must evaluate both independently."
+  explanation: "The stability boundary is reached when loop gain is 1 and phase is −180° at the same frequency. GM is read at the −180° frequency and PM at the 0 dB frequency, so each measures the distance to that point along one axis only, and neither bounds the other. A small PM leaves little room for added lag whatever the GM, and a small GM leaves little room for a gain increase whatever the PM. Even both together can miss a close approach to −1 between the two crossover frequencies, which the minimum distance from the Nyquist curve to −1 captures."
 ```
 
 ## Explainer

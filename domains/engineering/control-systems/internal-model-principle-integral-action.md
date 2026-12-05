@@ -20,7 +20,15 @@ status: validated
 # Internal Model Principle and Integral Control Action
 
 ## Core Idea
-Internal model principle: to track or reject a signal of a given form with zero error, the controller must contain a model (poles) of that signal. To track constant references (step), controller needs integrator (pole at origin). To track ramps, controller needs double integrator. This principle explains why PI controllers eliminate steady-state error to steps, and why proper controller structure (integrators) is essential, not just tuning gain.
+Internal model principle: to track or reject a signal of a given form with zero error, the controller must contain a model (poles) of that signal. To track constant references (step), the loop needs an integrator (pole at origin), supplied by the controller if the plant lacks one. To track ramps, the loop needs two integrators. This principle explains why PI controllers eliminate steady-state error to steps, and why proper controller structure (integrators) is essential, not just tuning gain.
+
+## How It's Best Learned
+Simulate the plant 1/(s+1) under P control with K = 4: the step error settles at 1/(1+4) = 0.2. Switch to PI, C(s) = 4 + 2/s, and the error goes to zero, even after a constant disturbance is added at the plant input. Then feed in a unit ramp. The error settles at 1/Kv = 0.5, which shows what one integrator cannot do.
+
+## Common Misconceptions
+- One integrator removes steady-state error for any reference. (It gives zero error for steps. A ramp still leaves a constant error, and a sinusoid needs poles at its own frequency.)
+- An integrator in the plant does the same job as one in the controller. (A plant integrator gives zero error to a step reference, but a constant disturbance entering at the plant input still leaves an offset unless the controller has its own integrator.)
+- Zero steady-state error from integral action depends on an accurate plant model. (It follows from the integrator's presence and closed-loop stability, so it survives modeling error as long as the loop stays stable.)
 
 ## Questions
 
@@ -29,11 +37,11 @@ Internal model principle: to track or reject a signal of a given form with zero 
   type: multiple-choice
   options:
     - "Steady-state error goes to zero at some finite high gain value, solving the tracking problem"
-    - "Steady-state error approaches zero but never reaches it for finite gain; achieving zero error requires infinite gain, which causes instability"
+    - "Steady-state error approaches zero but never reaches it for finite gain; achieving zero error requires infinite gain, which is unrealizable and destabilizes most real loops"
     - "Steady-state error is unaffected by gain — only controller structure (not gain) determines steady-state error"
     - "Steady-state error decreases to a minimum then increases again due to oscillation from high gain"
   answer: 1
-  explanation: "For a Type 0 system, the steady-state error to a step is 1/(1 + K_p), where K_p is the DC loop gain. As K_p increases, error decreases but asymptotically approaches zero — never reaching it at any finite gain. Setting K_p → ∞ achieves zero error in the limit but drives the system unstable. The internal model principle tells us the solution is structural: adding an integrator (pole at s = 0) achieves zero steady-state error at finite, stabilizable gain, not by pushing gain to its limit."
+  explanation: "For a Type 0 system, the steady-state error to a step is 1/(1 + K_p), where K_p is the DC loop gain. As K_p increases, error decreases but asymptotically approaches zero — never reaching it at any finite gain. Setting K_p → ∞ achieves zero error in the limit but is unrealizable, and very high gain destabilizes most real plants, which have extra lags or delay. The internal model principle tells us the solution is structural: adding an integrator (pole at s = 0) achieves zero steady-state error at finite, stabilizable gain, not by pushing gain to its limit."
 
 - question: "A control system must track a ramp reference (linearly increasing with time) with zero steady-state error. According to the internal model principle, what must the controller contain?"
   type: multiple-choice
@@ -48,7 +56,7 @@ Internal model principle: to track or reject a signal of a given form with zero 
 - question: "A P-only controller with sufficiently high gain can achieve zero steady-state error to a step input."
   type: true-false
   answer: false
-  explanation: "For a Type 0 plant, steady-state error = 1/(1 + K_p). No matter how large K_p becomes, this expression never reaches zero at finite gain — it only approaches zero asymptotically. And infinite gain destabilizes the closed-loop system. Zero steady-state error to steps requires an integrator in the forward loop, not just high gain. The internal model principle makes this structural: no amount of tuning can substitute for the correct controller architecture."
+  explanation: "For a Type 0 plant, steady-state error = 1/(1 + K_p). No matter how large K_p becomes, this expression never reaches zero at finite gain — it only approaches zero asymptotically. And very high gain destabilizes most real closed loops. Zero steady-state error to steps requires an integrator in the forward loop, not just high gain. The internal model principle makes this structural: no amount of tuning can substitute for the correct controller architecture."
 
 - question: "An integrator in the forward control loop guarantees zero steady-state error to constant (step) references because, at steady state, any nonzero error would cause the integrator's output to keep changing — contradicting the assumption of steady state."
   type: true-false
@@ -63,7 +71,7 @@ Internal model principle: to track or reject a signal of a given form with zero 
 
 ## Explainer
 
-From your study of steady-state error and system type, you know that a Type 0 system — one with no integrators in the open-loop transfer function — has a nonzero steady-state error to a step input, set by the position error constant K_p. You could reduce this error by increasing loop gain, but you could never eliminate it entirely — infinite gain is unstable. This left an unresolved question: is zero steady-state error to a step *ever* achievable without sacrificing stability? The internal model principle answers definitively: yes, if and only if the controller contains an integrator.
+From your study of steady-state error and system type, you know that a Type 0 system — one with no integrators in the open-loop transfer function — has a nonzero steady-state error to a step input, set by the position error constant K_p. You could reduce this error by increasing loop gain, but you could never eliminate it entirely — infinite gain is unrealizable, and high gain destabilizes most real loops. This left an unresolved question: is zero steady-state error to a step *ever* achievable without sacrificing stability? The internal model principle answers definitively: yes, if and only if the controller contains an integrator.
 
 The **internal model principle** is a general theorem about feedback control: to track or reject a signal of a given class with zero steady-state error, the controller must contain a model — meaning poles — of the signal's generating dynamics in the forward loop. A constant reference signal (a step) is generated by an integrator (a pole at s = 0 in the signal's Laplace description); to track it with zero error, the controller must contain a pole at s = 0 — an integrator. A ramp reference is generated by a double integrator (two poles at s = 0); tracking it requires a double integrator in the controller. The principle explains not just what gain to use but what *structure* the controller must have. No amount of gain tuning can give zero steady-state error to a step if the controller lacks an integrator — the correct structure is a prerequisite, not a tuning detail.
 

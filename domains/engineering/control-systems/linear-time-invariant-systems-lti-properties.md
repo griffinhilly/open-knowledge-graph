@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 LTI systems are fundamental to control theory because their behavior can be fully characterized by impulse response and frequency response. A system is linear if it satisfies superposition and homogeneity; time-invariant if its parameters do not change with time. These properties enable use of Laplace transforms and frequency-domain analysis.
 
+## How It's Best Learned
+Test four systems against the definitions: y = 3x, y = 3x + 1, y = x², and y(t) = t·x(t). For linearity, compare the response to x₁ + x₂ with the sum of the separate responses. For time invariance, delay the input by t₀ and check whether the output is the same response delayed. The second and third fail linearity for different reasons; the fourth is linear but fails time invariance.
+
+## Common Misconceptions
+- A system whose equation graphs as a straight line is linear. (y = 3x + 1 is a straight line but fails superposition, because zero input gives nonzero output. It is affine; analysis usually works with deviations from the operating point instead.)
+- In a linear system the output at each instant is proportional to the input at that instant. (Systems with memory, such as an integrator or an RC filter, are linear even though the output depends on past inputs.)
+- Time-invariant means the output does not change over time. (It means the system's rule does not change: delaying the input delays the output by the same amount. The output itself can vary freely.)
+- Real physical systems are LTI. (Most are nonlinear or drift slowly. An LTI model describes them near an operating point, which is why small-signal linearization comes first.)
+
 ## Questions
 
 ```yaml

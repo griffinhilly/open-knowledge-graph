@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 The characteristic equation is formed from the closed-loop transfer function denominator (1 + loop gain = 0). Its roots are the closed-loop poles, which determine stability: all roots must be in the left half-plane for BIBO stability. The characteristic equation connects open-loop plant and controller parameters to closed-loop pole locations, making it the central equation for analyzing how design choices affect stability.
 
+## How It's Best Learned
+Clear the fractions in 1 + K/(s(s+1)(s+2)) = 0 by hand to get s³ + 3s² + 2s + K = 0. Solve it numerically for K = 1, 6 and 10 and plot the roots. At K = 6 the polynomial factors as (s² + 2)(s + 3), so two roots sit on the imaginary axis at ±j√2; the stable range is 0 < K < 6.
+
+## Common Misconceptions
+- The closed-loop poles are the roots of the plant's denominator. (Those are the open-loop poles. The closed-loop poles solve 1 + L(s) = 0; writing the loop gain as L = N/D, that is D(s) + N(s) = 0.)
+- If every coefficient of the characteristic polynomial is positive, the system is stable. (Positive coefficients are necessary but not sufficient above second order. s³ + 3s² + 2s + 10 has all positive coefficients and two right-half-plane roots.)
+- Roots on the imaginary axis still count as stable. (They give a mode that never decays, and a bounded input at that frequency produces an unbounded output. BIBO stability needs every root strictly in the left half-plane.)
+- A controller zero placed on an unstable plant pole removes that pole from the problem. (The cancellation hides the pole from the input-output transfer function, but the mode is still inside the loop and grows from any initial condition or model mismatch.)
+
 ## Questions
 
 ```yaml

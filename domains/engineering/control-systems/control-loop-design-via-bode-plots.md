@@ -35,6 +35,14 @@ status: validated
 ## Core Idea
 Loop shaping manipulates the open-loop frequency response (magnitude and phase) to meet bandwidth, crossover frequency, and stability margin specifications. By adding compensators, the designer reshapes the Bode plot to achieve desired closed-loop bandwidth and transient response.
 
+## How It's Best Learned
+Plot G(s) = 10/(s(s+1)) and read its crossover, about 3.1 rad/s, and its phase margin, about 18°. Add a lead compensator's magnitude and phase curves to the plant's by hand, find where the summed magnitude now crosses 0 dB, and read the new margin there. Repeat with a lag compensator placed a decade below crossover and compare what each one changed.
+
+## Common Misconceptions
+- A lead compensator's peak phase belongs at the original crossover frequency. (The lead's own magnitude boost moves crossover higher. Its peak phase should sit at the new crossover, or much of the added phase lands where it no longer counts.)
+- More loop gain is better at every frequency. (High gain is wanted at low frequencies for tracking and disturbance rejection. Above crossover the loop gain should fall off, so sensor noise and unmodeled dynamics are not amplified.)
+- Loop shaping designs the closed-loop response directly. (The designer shapes the open-loop L(s). The closed-loop bandwidth and overshoot follow from its crossover frequency and margins, and the closed-loop bandwidth is related to the crossover frequency without being equal to it.)
+
 ## Questions
 
 ```yaml
@@ -61,7 +69,7 @@ Loop shaping manipulates the open-loop frequency response (magnitude and phase) 
 - question: "A lead compensator adds positive phase and simultaneously increases the magnitude of the loop gain in the frequency band around crossover, which raises the gain crossover frequency."
   type: true-false
   answer: true
-  explanation: "Both effects are real and coupled: a lead compensator (zero above its pole) contributes positive phase in the band between its pole and zero, and its magnitude increases in that same region. This magnitude increase means the 0 dB crossover point moves to a higher frequency — raising the bandwidth. This is why lead design requires checking that the new, higher crossover frequency still sits in a phase-favorable region of the plant's Bode plot."
+  explanation: "Both effects are real and coupled: a lead compensator (zero below its pole in frequency) contributes positive phase in the band between its pole and zero, and its magnitude increases in that same region. This magnitude increase means the 0 dB crossover point moves to a higher frequency — raising the bandwidth. This is why lead design requires checking that the new, higher crossover frequency still sits in a phase-favorable region of the plant's Bode plot."
 
 - question: "Increasing open-loop gain generally improves both closed-loop bandwidth and phase margin."
   type: true-false
@@ -80,6 +88,6 @@ You know how to read a Bode plot and extract stability margins. Gain margin tell
 
 Design targets typically specify a **crossover frequency** ωc (which sets the closed-loop bandwidth and thus the speed of response), a **phase margin** PM (which governs damping — 45°–60° gives a well-damped step response), and a **gain margin** GM (which governs robustness to plant variations — 6 dB is a common minimum). You start with the plant's Bode plot, which you cannot change, and add a **compensator** in series. Compensator magnitude and phase add directly to the plant's on the log-scale Bode plot. Your task is to shape the sum to hit the targets.
 
-Two fundamental compensator types give you the building blocks. A **lead compensator** (a zero higher in frequency than its pole) contributes positive phase in a frequency band — used to boost phase margin near crossover. It simultaneously increases the magnitude slope, which raises the crossover frequency. A **lag compensator** (a pole higher than its zero) provides high gain at low frequencies, improving steady-state tracking accuracy, while contributing only a small phase penalty at crossover if placed well below ωc. The design workflow is iterative: identify the crossover frequency you want, check how much phase the uncompensated plant provides there, add lead to close the phase gap, use lag to fix low-frequency gain without disturbing crossover, then verify both margins and bandwidth on the resulting plot.
+Two fundamental compensator types give you the building blocks. A **lead compensator** (a zero lower in frequency than its pole) contributes positive phase in a frequency band — used to boost phase margin near crossover. It simultaneously increases the magnitude slope, which raises the crossover frequency. A **lag compensator** (a pole lower in frequency than its zero) provides high gain at low frequencies, improving steady-state tracking accuracy, while contributing only a small phase penalty at crossover if placed well below ωc. The design workflow is iterative: identify the crossover frequency you want, check how much phase the uncompensated plant provides there, add lead to close the phase gap, use lag to fix low-frequency gain without disturbing crossover, then verify both margins and bandwidth on the resulting plot.
 
 The systematic procedure is: (1) from transient-response specs, determine required ωc and PM; (2) evaluate the plant at ωc — how much gain adjustment and phase boost are needed? (3) design lead or lag to provide what's missing; (4) verify final margins and bandwidth. Loop shaping works with asymptotic approximations because the goal is a feasible design with adequate margins, not an exact solution. The compensator you design here will be physically realized as op-amp circuits, passive RC networks, or digital filters — the topic your next unit addresses.

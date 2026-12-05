@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 First-order systems, characterized by a single pole in the transfer function, respond exponentially to inputs with a time constant τ that controls the rate of approach to steady state. The step response rises as 1 − e^(−t/τ), reaching 63% of final value at t = τ.
 
+## How It's Best Learned
+Record or simulate the step response of an RC circuit with R = 10 kΩ and C = 100 µF, so τ = 1 s. Read τ two ways: the time to reach 63% of the final value, and the time at which the tangent drawn at t = 0 reaches the final value. Then drive the same circuit with sine waves near 1/τ = 1 rad/s and compare output amplitudes.
+
+## Common Misconceptions
+- A bigger step makes a first-order system respond faster. (For a linear system τ is fixed by the system itself. A larger step scales the whole curve, and it still reaches 63% of its final value at t = τ.)
+- The DC gain K in K/(τs + 1) sets the response speed. (K sets only the final value. The speed is set by τ, which fixes the pole at s = −1/τ.)
+- The output stops changing after 5τ. (The exponential approaches the final value without ever reaching it exactly. Five time constants is a convention for being within about 1%.)
+
 ## Questions
 
 ```yaml

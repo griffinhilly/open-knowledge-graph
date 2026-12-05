@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Disturbance rejection capability depends on where the disturbance enters the plant relative to the feedback path. Feedback alone cannot reject disturbances before they affect output. Feedforward control (estimating disturbances and applying compensating input) can reject measured disturbances without feedback delay. Combined feedback-feedforward architectures offer superior disturbance attenuation.
 
+## How It's Best Learned
+Write Y = Gp·U + Gd·D and solve for the input that cancels D: Gff = −Gd/Gp. With Gp = 2/(10s+1) and Gd = 1/(10s+1), the answer is a static gain of −0.5. Simulate a step in D with feedback alone, then add feedforward at −0.5 and at −0.4, and watch feedback clean up what the 20% gain error leaves behind.
+
+## Common Misconceptions
+- A badly tuned feedforward path can destabilize the loop. (Feedforward sits outside the loop and does not change the closed-loop poles. A wrong feedforward gain causes error, not instability, as long as the feedforward path is itself stable.)
+- The ideal feedforward −Gd/Gp can always be built as written. (It can be improper, need future values when the plant has more delay than the disturbance path, or be unstable when the plant has right-half-plane zeros. Practical designs often use a static gain or a lead-lag approximation.)
+- Enough feedback gain makes feedforward unnecessary. (Higher gain shrinks a disturbance's effect but still acts only after the output moves, and stability margins and sensor noise cap how high the gain can go.)
+
 ## Questions
 
 ```yaml

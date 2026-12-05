@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 A second-order system is completely characterized by natural frequency ωₙ (undamped oscillation rate) and damping ratio ζ (energy dissipation). Standard form H(s) = ωₙ²/(s² + 2ζωₙs + ωₙ²) yields poles at -ζωₙ ± jωₙ√(1-ζ²). These parameters directly relate to time-domain metrics: overshoot depends on ζ, rise time on ωₙ, and settling time on ζωₙ.
 
+## How It's Best Learned
+Match s² + 4s + 16 to the standard form to get ωₙ = 4 rad/s and ζ = 0.5. That gives poles at −2 ± j3.46, about 16% overshoot, and a settling time near 4/(ζωₙ) = 2 s. Then simulate step responses for ζ = 0.5 at ωₙ = 2, 4 and 8, and replot them against ωₙt. The three curves fall onto one.
+
+## Common Misconceptions
+- The step response rings at ωₙ. (It rings at the damped frequency ω_d = ωₙ√(1−ζ²), which is below ωₙ. At ζ = 0.5 it is about 0.87ωₙ.)
+- More damping always means faster settling. (The estimate 4/(ζωₙ) applies to the underdamped case. Above ζ = 1 one real pole moves toward the origin as ζ grows, and settling slows again.)
+- The overshoot and settling formulas apply to any system with a complex pole pair. (They are derived for the standard form with no zeros. A zero or a third pole near the dominant pair can change the overshoot noticeably.)
+
 ## Questions
 
 ```yaml

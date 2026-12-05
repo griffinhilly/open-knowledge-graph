@@ -21,7 +21,15 @@ status: validated
 # Bode Plot Phase Response: Calculation and Interpretation
 
 ## Core Idea
-Bode phase plot shows phase shift ∠G(jω) vs log ω. Each zero contributes +90°, each pole -90°; the phase approaches these asymptotic values away from corner frequencies. Phase lag (negative) indicates lag; phase lead (positive) indicates lead. Phase determines stability and transient overshoot.
+Bode phase plot shows phase shift ∠G(jω) vs log ω. Each left-half-plane zero contributes +90°, each left-half-plane pole -90°; the phase approaches these asymptotic values away from corner frequencies. Phase lag (negative) indicates lag; phase lead (positive) indicates lead. Phase determines stability and transient overshoot.
+
+## How It's Best Learned
+Sketch the phase of G(s) = 100/((s+1)(s+10)) with the straight-line rule: each pole's phase stays near 0° up to a tenth of its corner, falls 45° per decade, and reaches −90° at ten times its corner. At 10 rad/s the sketch gives −135°, while the exact sum −arctan(10) − arctan(1) is about −129°. Plot both curves to see where the lines err most.
+
+## Common Misconceptions
+- Every zero adds phase lead. (A left-half-plane zero adds up to +90°, but a right-half-plane zero has the same magnitude curve and adds up to −90° of lag instead.)
+- A pole's phase changes only near its corner frequency. (The shift spreads over about two decades. At a tenth of the corner a pole already contributes about −6°, and at ten times the corner it is still about 6° short of −90°.)
+- A given phase lag means the output trails by a fixed time. (Phase lag is an angle at each frequency. The equivalent time shift is the lag in radians divided by ω, so the same angle means a shorter delay at higher frequency.)
 
 ## Questions
 
@@ -58,7 +66,7 @@ Bode phase plot shows phase shift ∠G(jω) vs log ω. Each zero contributes +90
 
 - question: "Why does the phase at the gain crossover frequency specifically (rather than phase at some other frequency) determine the phase margin and predict closed-loop stability?"
   type: short-answer
-  answer: "Gain crossover is where the loop gain equals 1 (0 dB), meaning the feedback loop can sustain oscillations at that frequency if the phase shift is -180°. The phase margin measures how far the system is from -180° at exactly this critical frequency. At other frequencies the loop gain is either too small to sustain oscillation (above crossover) or the loop attenuates disturbances before they close (below crossover). Phase elsewhere is irrelevant to the stability boundary."
+  answer: "Gain crossover is where the loop gain equals 1 (0 dB), meaning the feedback loop can sustain oscillations at that frequency if the phase shift is -180°. The phase margin measures how far the system is from -180° at exactly this critical frequency. At other frequencies the loop gain is either too small to sustain oscillation (above crossover) or the loop attenuates disturbances before they close (below crossover). For a typical loop with a single gain crossover, phase elsewhere does not set the stability boundary."
   explanation: "The Nyquist stability criterion reduces, for most practical systems, to examining the loop gain at the -180° phase crossing (gain margin) and the phase at the 0 dB gain crossing (phase margin). The gain crossover frequency is the frequency that 'matters' because it is where the feedback loop has unit gain — small phase errors there directly determine whether the closed-loop response rings, oscillates, or diverges."
 ```
 
