@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 The maximum useful work obtainable from a process is bounded by exergy; actual work is reduced by irreversibility. For a steady-flow device, W_max = (h₁ - h₂) - T₀(s₁ - s₂) represents the reversible work limit. Lost work = T₀ × S_gen quantifies thermodynamic inefficiency due to heat transfer across finite temperature differences, viscous dissipation, and mixing.
 
+## How It's Best Learned
+Work an ideal-gas throttle with numbers. Air throttled from 500 kPa to 100 kPa at 300 K keeps its temperature, yet s₂ − s₁ = R ln 5 ≈ 0.462 kJ/kg·K, so with T₀ = 300 K the lost work T₀S_gen is about 139 kJ/kg. That equals the work a reversible isothermal expansion at 300 K would deliver between the same pressures, which shows exactly what the valve gave up.
+
+## Common Misconceptions
+- A device that loses no energy has nothing left to improve. (A throttle or an electric heater can conserve every joule and still destroy most of the exergy; T₀S_gen measures that gap.)
+- Lost work is energy that disappears. (The energy is still there, in the stream or the surroundings; what is gone is its ability to do work.)
+- Lost work should be computed with the temperature where the entropy was generated. (The lost-work formula uses the environment temperature T₀ for every component, whatever the local temperature of the irreversibility.)
+- Swapping a throttle for an expander recovers all of the throttle's lost work. (A real expander generates some entropy of its own, so it avoids only part of the throttle's exergy destruction T₀S_gen; how much depends on its isentropic efficiency.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +63,7 @@ The maximum useful work obtainable from a process is bounded by exergy; actual w
 - question: "The first law of thermodynamics is sufficient to determine the maximum useful work extractable from a steady-flow process."
   type: true-false
   answer: false
-  explanation: "The first law gives only the enthalpy drop (h₁ − h₂) — it cannot distinguish between reversible and irreversible processes and treats all energy changes identically regardless of quality. The maximum work formula W_max = (h₁ − h₂) − T₀(s₁ − s₂) requires the second-law correction T₀(s₁ − s₂) to account for entropy changes. When entropy increases across a device (irreversibility present), the second term reduces W_max below the enthalpy drop. Using the first law alone overestimates the maximum work whenever entropy is generated."
+  explanation: "The first law gives only the enthalpy drop (h₁ − h₂) — it cannot distinguish between reversible and irreversible processes and treats all energy changes identically regardless of quality. The maximum work formula W_max = (h₁ − h₂) − T₀(s₁ − s₂) requires the second-law correction T₀(s₁ − s₂) to account for entropy changes. That term can raise or lower W_max relative to the enthalpy drop, depending on whether the stream's entropy rises or falls; for a throttle, h₁ = h₂ yet W_max = T₀(s₂ − s₁) > 0. The enthalpy drop alone therefore misstates the maximum work, and it cannot show how much of that work an irreversible device destroys."
 
 - question: "Lost work in a real process equals the ambient temperature T₀ multiplied by the entropy generated within that process."
   type: true-false
@@ -71,7 +80,7 @@ The maximum useful work obtainable from a process is bounded by exergy; actual w
 
 From the second law, you know that entropy generation is the signature of irreversibility. From exergy, you know that the maximum work extractable from a system is bounded by its departure from the dead state — the environment at T₀, P₀. The **maximum work theorem** ties these together: the theoretical work output from any steady-flow process equals the decrease in the stream's flow exergy, and every irreversibility systematically reduces what you actually capture.
 
-For a steady-flow device (turbine, heat exchanger, nozzle, compressor), the reversible work expression is W_max = (h₁ − h₂) − T₀(s₁ − s₂). The first term, (h₁ − h₂), is the enthalpy drop — what the first law gives for an adiabatic device. Without the second-law correction, you might think the first term is already the answer. But when entropy changes across the device, energy quality changes too. The term T₀(s₁ − s₂) represents the work "consumed" by entropy changes: when s₂ > s₁ (entropy increases, irreversibility present), T₀(s₁ − s₂) is negative, and W_max is reduced below the simple enthalpy drop. The dead-state temperature T₀ sets the price of each unit of entropy generated — in joules per degree.
+For a steady-flow device (turbine, heat exchanger, nozzle, compressor), the reversible work expression is W_max = (h₁ − h₂) − T₀(s₁ − s₂). The first term, (h₁ − h₂), is the enthalpy drop — what the first law gives for an adiabatic device. Without the second-law correction, you might think the first term is already the answer. But when entropy changes across the device, energy quality changes too. The term T₀(s₁ − s₂) accounts for heat that a reversible device would exchange with the environment at T₀: when s₂ > s₁, T₀(s₁ − s₂) is negative, so W_max is larger than the enthalpy drop, and when s₂ < s₁ it is smaller. A rise in the stream's entropy is not by itself a sign of irreversibility; irreversibility is measured by the entropy generated, S_gen. The dead-state temperature T₀ sets the price of each unit of entropy generated — in joules per degree.
 
 **Lost work** makes this quantitative: W_lost = W_rev − W_actual = T₀ × S_gen. Every mechanism of irreversibility — heat transfer across a finite temperature difference, viscous friction in flowing fluids, shock waves, unrestrained expansion, mixing of streams at different temperatures or compositions — generates entropy at rate S_gen, and each unit costs T₀ joules of destroyed work potential. This formula transforms the abstract second law into an engineering accounting tool: measure or calculate S_gen, multiply by T₀, and you have the exact work potential that was destroyed rather than captured.
 

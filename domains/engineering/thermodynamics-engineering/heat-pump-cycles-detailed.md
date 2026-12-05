@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Heat pumps reverse refrigeration cycles to deliver heating; coefficient of performance COP_heating = Q_h/W_in = COP_cooling + 1. Modern air-source and ground-source heat pumps achieve seasonal COP of 2.5-4.0, making them 2-4 times more efficient than electric resistance heating. Performance degrades at low outdoor temperatures unless supplemented with auxiliary heating.
 
+## How It's Best Learned
+Build a small seasonal estimate: split the winter into outdoor-temperature bins, give each bin its heat demand and a COP, and divide total heat by total electricity. For example, 1000, 2000 and 1000 kWh delivered at COPs of 4, 3 and 2 need about 1417 kWh of electricity, a seasonal COP near 2.8. Then compare that with the 4000 kWh a resistance heater would use for the same heat.
+
+## Common Misconceptions
+- Seasonal COP is the plain average of the COPs at each outdoor temperature. (It is total heat delivered divided by total electricity used. Each kWh delivered at low COP costs more electricity, so cold, low-COP hours weigh more heavily than a plain average gives them.)
+- An air-source heat pump stops collecting heat once the outdoor air drops below freezing. (The outdoor coil runs colder than the air, so it still absorbs heat below 0°C; capacity and COP fall, and defrost cycles clear the ice that forms.)
+- Ground-source heat pumps tap hot rock deep in the Earth. (Typical ground loops sit in shallow ground or groundwater at a steady, moderate temperature; that stability keeps COP up when the air is cold.)
+- The Carnot COP is a fair estimate of what a real unit achieves. (Real units reach a fraction of it because of temperature differences across the coils, compressor losses and defrost; at −10°C outdoors the Carnot bound is near 9.8 while real systems reach about 2–2.5.)
+
 ## Questions
 
 ```yaml

@@ -32,6 +32,15 @@ status: validated
 ## Core Idea
 Heat exchanger effectiveness (ε) relates actual heat transfer to the maximum theoretical heat transfer between streams. The number of transfer units (NTU = UA/Ċ_min) characterizes exchanger performance. Relations between ε and NTU depend on configuration (parallelflow, counterflow, crossflow, complex arrangements), enabling design and rating calculations without detailed temperature profiles.
 
+## How It's Best Learned
+Work one rating problem end to end: compute C_r = Ċ_min/Ċ_max and NTU = UA/Ċ_min, read ε from the configuration's relation, then get Q̇ = εQ̇_max and both outlet temperatures from energy balances. Run the same numbers for counterflow and parallelflow; at C_r = 0.5 and NTU = 2, ε is about 0.77 versus 0.63. Plotting ε against NTU for a few C_r values shows where added area stops paying.
+
+## Common Misconceptions
+- An effectiveness of 0.7 means 30% of the heat leaving the hot stream is lost. (In an insulated exchanger all the heat the hot stream gives up reaches the cold stream; ε compares the actual rate with the thermodynamic maximum Ċ_min(T_h,in − T_c,in).)
+- Doubling the heat transfer area doubles the heat transfer. (ε rises with NTU with diminishing returns, so at high NTU extra area adds little as ε nears its limit for that configuration.)
+- The cold stream can never leave hotter than the hot stream leaves. (In counterflow the cold outlet faces the hot inlet, so the cold outlet temperature can exceed the hot outlet temperature; this cannot happen in parallelflow.)
+- Flow arrangement matters in every exchanger. (When one stream is boiling or condensing, C_r ≈ 0 and every configuration gives the same ε = 1 − exp(−NTU).)
+
 ## Questions
 
 ```yaml

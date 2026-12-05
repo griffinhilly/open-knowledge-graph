@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 For isentropic flow, the area-Mach relationship dA/A = -(1 - M²) dV/V determines flow behavior: converging sections accelerate subsonic flow and decelerate supersonic flow; diverging sections do the opposite. Sonic condition (M = 1) occurs only at a throat. This principle is fundamental in jet engines, compressor design, and supersonic wind tunnels.
 
+## How It's Best Learned
+Derive dA/A = (M² − 1)dV/V from continuity and dρ/ρ = −M² dV/V. For a 1% velocity rise, density falls 0.25% at M = 0.5 and 4% at M = 2, so the area must shrink 0.75% in the first case and grow 3% in the second. Then plot A/A* against M for γ = 1.4 and read both roots of A/A* = 2, near M = 0.31 and M = 2.2.
+
+## Common Misconceptions
+- Lowering the back pressure always pushes more mass through a nozzle. (Once the throat is sonic the flow is choked, and mass flow is fixed by the upstream stagnation state and the throat area; lower back pressure changes the flow downstream of the throat.)
+- Any converging-diverging nozzle delivers supersonic flow at its exit. (If the back pressure is too high, the throat never reaches M = 1 and the whole nozzle stays subsonic like a venturi; at intermediate back pressures a shock stands in the diverging section.)
+- A* is always the physical throat area. (A* is the area at which the flow would reach M = 1; it equals the throat area when the throat is choked, and in fully subsonic flow it is a smaller reference area that exists nowhere in the duct.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ For isentropic flow, the area-Mach relationship dA/A = -(1 - M²) dV/V determine
 
 - question: "Why does supersonic flow accelerate in a diverging duct, contrary to everyday experience with water in a funnel or air in a subsonic diffuser?"
   type: short-answer
-  answer: "At subsonic speeds, density changes are negligible, so continuity (mass flux = density × velocity × area = constant) requires velocity to increase when area decreases (and vice versa). At supersonic speeds, the density drops steeply as velocity increases — in fact, the density effect dominates over the velocity effect. To maintain constant mass flux when velocity rises, the density falls so much that the flow must spread into a larger cross-sectional area to carry the same mass per second. Consequently, area and velocity change in the same direction at supersonic speeds."
+  answer: "At subsonic speeds, density changes are smaller than velocity changes (dρ/ρ = −M² dV/V), so continuity (mass flux = density × velocity × area = constant) requires velocity to increase when area decreases (and vice versa). At supersonic speeds, the density drops steeply as velocity increases — in fact, the density effect dominates over the velocity effect. To maintain constant mass flux when velocity rises, the density falls so much that the flow must spread into a larger cross-sectional area to carry the same mass per second. Consequently, area and velocity change in the same direction at supersonic speeds."
   explanation: "Mathematically, this is captured by the sign of (M² − 1) in the area-velocity relation. Below M = 1 it is negative (area and velocity oppose each other); above M = 1 it is positive (they reinforce each other). The sonic condition M = 1 is a singular point where small area changes cause finite velocity changes — which is why the throat is the only location where M = 1 can be achieved."
 ```
 
@@ -71,4 +79,4 @@ The explanation comes from the governing area-velocity relation derived from con
 
 The **throat** — the minimum-area cross-section — is where sonic conditions (M = 1) can occur. At M = 1, the factor (M² − 1) = 0, which requires dA = 0: sonic flow can only exist at a location where the area is at a local minimum or maximum. In practice, this means M = 1 occurs at a throat, and it can only be achieved there if the pressure ratio across the nozzle is large enough to "choke" the flow. A **converging-diverging nozzle** (de Laval nozzle) exploits this: subsonic flow in the converging section reaches M = 1 at the throat, then the diverging section accelerates it to supersonic speeds. This is exactly the geometry of rocket nozzles and supersonic wind tunnel test sections.
 
-The isentropic area-Mach relation A/A* = f(M) — derived from the isentropic flow equations you already know — gives the required area ratio to reach any Mach number. Here A* is the throat area (the area at M = 1). Notice that A/A* > 1 for both subsonic and supersonic flow: a given area ratio corresponds to *two* possible Mach numbers, one below and one above 1. Which solution applies depends on the pressure boundary conditions. This duality is not a mathematical quirk — it reflects two physically distinct flow regimes that a nozzle can operate in depending on the downstream pressure, and selecting the right solution is a critical design step for any compressible flow device.
+The isentropic area-Mach relation A/A* = f(M) — derived from the isentropic flow equations you already know — gives the required area ratio to reach any Mach number. Here A* is the area at which the flow would reach M = 1, which equals the throat area when the throat is choked. Notice that A/A* > 1 for both subsonic and supersonic flow: a given area ratio corresponds to *two* possible Mach numbers, one below and one above 1. Which solution applies depends on the pressure boundary conditions. This duality is not a mathematical quirk — it reflects two physically distinct flow regimes that a nozzle can operate in depending on the downstream pressure, and selecting the right solution is a critical design step for any compressible flow device.

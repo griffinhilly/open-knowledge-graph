@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Second law efficiency η_II = useful exergy output / exergy input quantifies how closely a device approaches reversibility. Unlike first law efficiency, it accounts for availability destruction. For power cycles: η_II = W_net / (Ex_fuel input). Values typically 40-60% for thermal power plants; improvements require reducing heat transfer irreversibility and incomplete expansion/compression.
 
+## How It's Best Learned
+Score devices that do the same job on one exergy basis. With a room at 22°C and the outdoors at 10°C as the dead state, each kJ of delivered heat carries 1 − 283/295 ≈ 0.041 kJ of exergy. A resistance heater then has η_II ≈ 4% and a heat pump with COP 3 about 12%, though their energy ratios are 1 and 3. Repeat on a colder day to watch η_II shift with T₀.
+
+## Common Misconceptions
+- A heat pump with a COP of 3 is 300% efficient. (COP is a ratio of heat to work and is not a second-law efficiency; η_II = COP/COP_rev, which stays below 1.)
+- A turbine's second-law efficiency equals its isentropic efficiency. (Isentropic efficiency compares actual work with an isentropic expansion to the same pressure; η_II compares it with the stream's exergy drop, so the two numbers differ.)
+- Second-law efficiency is a fixed property of a device. (It depends on the dead state; the same heater scores differently on a mild day and a cold day because the exergy of its delivered heat changes with T₀.)
+- η_II is η_I divided by the Carnot efficiency for every device. (That ratio fits heat engines working between two reservoirs; for other devices η_II is defined by purpose, such as actual work over exergy decrease for a turbine.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ Second law efficiency η_II = useful exergy output / exergy input quantifies how
 
 - question: "Why does burning fuel at high temperature to heat a low-temperature room represent severe thermodynamic waste, even if no heat escapes to the environment?"
   type: short-answer
-  answer: "The waste is not in the energy itself but in its quality — its capacity to do work. Chemical fuels carry high-grade exergy: their energy is available at very high temperature (~2000°C for combustion) and could in principle drive a heat engine operating between that temperature and the environment, extracting large amounts of work. Delivering this energy directly as room-temperature heat transfers the quantity of energy but destroys its quality. The Carnot efficiency between 2000°C and 22°C is about 87%, meaning 87% of the fuel's exergy could theoretically be converted to work before the remaining heat is delivered at room temperature. By skipping the work extraction entirely, the furnace destroys that 87% permanently — it is exergy destruction caused by heat transfer across an enormous temperature gradient."
+  answer: "The waste is not in the energy itself but in its quality — its capacity to do work. Chemical fuels carry high-grade exergy: their energy is available at very high temperature (~2000°C for combustion) and could in principle drive a heat engine operating between that temperature and the environment, extracting large amounts of work. Delivering this energy directly as room-temperature heat transfers the quantity of energy but destroys its quality. The Carnot efficiency between 2000°C and 22°C is about 87%, meaning about 87% of heat released at that temperature could in principle be converted to work before the rest is delivered at room temperature. By skipping the work extraction entirely, the furnace destroys that work potential permanently — it is exergy destruction caused by heat transfer across an enormous temperature gradient."
   explanation: "This is why heat pumps are thermodynamically superior to resistance heaters even though both deliver heat to a room. A heat pump uses work (high-grade energy) to move heat from cold to warm, delivering 3–5 units of heat per unit of electrical work (COP = 3–5). An electric resistance heater converts work to heat at 1:1. The heat pump uses exergy efficiently; the resistance heater throws it away. The furnace is even worse: it destroys chemical exergy worth far more than any electrical work to produce low-grade heat."
 ```
 

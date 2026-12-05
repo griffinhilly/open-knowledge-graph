@@ -30,6 +30,15 @@ status: validated
 ## Core Idea
 The Clausius-Clapeyron equation dp/dT = h_fg / (T(v_g - v_f)) describes saturation pressure change with temperature during phase transitions. It enables vapor pressure calculation from latent heat and underpins all two-phase thermodynamic processes. For small pressure changes near saturation, vapor pressure grows approximately exponentially with temperature.
 
+## How It's Best Learned
+Test the integrated form against the steam tables. With h_fg ≈ 2257 kJ/kg and R = 0.4615 kJ/kg·K, doubling the pressure from 1 atm predicts a boiling point near 121°C, close to the table value. Then plot ln P_sat against 1/T from the table; the nearly straight line has slope −h_fg/R. Finally, compute dp/dT for melting ice, about −13.5 MPa per kelvin, to see how steep that boundary is.
+
+## Common Misconceptions
+- The Clausius-Clapeyron equation is only about boiling. (The exact form dp/dT = Δh/(TΔv) applies to any first-order phase boundary, including melting and sublimation; the integrated ideal-gas form needs a vapor phase.)
+- The ln P versus 1/T form is exact. (It assumes constant h_fg, negligible liquid volume and ideal vapor, so it drifts as the critical point nears and h_fg falls toward zero.)
+- Vapor pressure depends on how much liquid is present. (For a pure substance the saturation pressure depends on temperature alone.)
+- Water boils at 100°C. (That is its saturation temperature at 1 atm; at lower pressure, as at high altitude, it boils at a lower temperature.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +60,7 @@ The Clausius-Clapeyron equation dp/dT = h_fg / (T(v_g - v_f)) describes saturati
     - "The entropy change on melting is negative for water, reversing the Clausius-Clapeyron sign"
     - "Ice has a higher specific heat than water, which inverts the Clausius-Clapeyron relationship"
   answer: 1
-  explanation: "Most substances contract on freezing (solid denser than liquid), giving a positive Δv at melting and a positive dp/dT slope for the solid-liquid boundary. Water is anomalous: ice is less dense than liquid water (ice floats), so Δv = v_liquid − v_ice < 0. In the Clausius-Clapeyron equation dp/dT = h_fus/(T·Δv), both h_fus and T are positive, so the sign of dp/dT is determined by Δv — which is negative for water. This means the melting point decreases under pressure (ice melts under pressure), a property with important consequences for ice skating physics and glacial flow."
+  explanation: "Most substances contract on freezing (solid denser than liquid), giving a positive Δv at melting and a positive dp/dT slope for the solid-liquid boundary. Water is anomalous: ice is less dense than liquid water (ice floats), so Δv = v_liquid − v_ice < 0. In the Clausius-Clapeyron equation dp/dT = h_fus/(T·Δv), both h_fus and T are positive, so the sign of dp/dT is determined by Δv — which is negative for water. This means the melting point decreases under pressure (ice melts under pressure), a property with consequences for glacial flow. The effect is far too small to explain ice skating, whose slipperiness is usually attributed to surface premelting and frictional heating."
 
 - question: "According to the Clausius-Clapeyron equation, saturation pressure grows approximately linearly with temperature for typical liquid-vapor transitions over moderate temperature ranges."
   type: true-false

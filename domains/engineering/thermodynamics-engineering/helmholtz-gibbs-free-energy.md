@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Helmholtz free energy A = U - TS represents maximum useful work for systems at constant T and V; Gibbs free energy G = H - TS for constant T and P. Both decrease for spontaneous processes; equilibrium occurs at minimum G or A. Negative ΔG indicates spontaneous reaction; ΔG° = -RT ln(K_p) relates standard state free energy to the equilibrium constant.
 
+## How It's Best Learned
+Derive ΔG ≤ 0 yourself: start from ΔS_sys + ΔS_surr ≥ 0, set ΔS_surr = −ΔH/T at constant T and P, and rearrange. Then apply ΔG = ΔG° + RT ln Q to one reaction. For ΔG° = +20 kJ/mol at 298 K, K = exp(−ΔG°/RT) ≈ 3 × 10⁻⁴, yet a mixture with Q = 10⁻⁵ has ΔG ≈ −8.5 kJ/mol and proceeds forward.
+
+## Common Misconceptions
+- −ΔG is the heat a reaction gives off. (At constant pressure with only expansion work, the heat released is −ΔH; −ΔG is the maximum non-expansion work, and the two differ by TΔS.)
+- A negative ΔG° means the reaction will be fast. (Free energy gives the direction and the equilibrium position, while kinetics sets the rate; diamond turning into graphite has a negative ΔG° at room conditions yet is imperceptibly slow.)
+- ΔG° tells you which way a reaction runs in any mixture. (ΔG° refers to every species in its standard state; in a real mixture the direction follows the sign of ΔG = ΔG° + RT ln Q.)
+
 ## Questions
 
 ```yaml
@@ -36,7 +44,7 @@ Helmholtz free energy A = U - TS represents maximum useful work for systems at c
     - "The system is at equilibrium under standard conditions because ΔG° represents the equilibrium free energy"
     - "The reaction is spontaneous because the positive sign indicates energy is being released to the system"
   answer: 1
-  explanation: "ΔG° is the free energy change at standard conditions (all species at 1 bar, 298 K). A positive ΔG° means the reverse reaction is spontaneous from standard state, and K_eq < 1. But ΔG = ΔG° + RT ln(Q) — if Q < K_eq (e.g., starting with pure reactants and no products), ΔG can be negative even when ΔG° is positive, and the reaction proceeds forward. ΔG° governs the equilibrium position; actual spontaneity at non-standard conditions depends on both ΔG° and Q."
+  explanation: "ΔG° is the free energy change at standard conditions (all species at 1 bar, at the stated temperature, here 298 K). A positive ΔG° means the reverse reaction is spontaneous from standard state, and K_eq < 1. But ΔG = ΔG° + RT ln(Q) — if Q < K_eq (e.g., starting with pure reactants and no products), ΔG can be negative even when ΔG° is positive, and the reaction proceeds forward. ΔG° governs the equilibrium position; actual spontaneity at non-standard conditions depends on both ΔG° and Q."
 
 - question: "An engineer analyzes an isothermal process occurring inside a sealed rigid vessel (constant T and V). Which thermodynamic potential determines the maximum work available from this process?"
   type: multiple-choice
@@ -72,4 +80,4 @@ The argument is as follows. For a system at constant temperature in contact with
 
 Most engineering systems operate at constant temperature and pressure, not constant volume. For these, the relevant potential is **Gibbs free energy** G = H − TS = U + PV − TS. By the same argument, dG ≤ 0 at constant T and P — G is minimized at equilibrium. This is why G is the central quantity in chemistry and chemical engineering: reactions in open vessels at atmospheric pressure happen at constant T and P. ΔG < 0 means spontaneous; ΔG > 0 means the reverse reaction is spontaneous; ΔG = 0 means equilibrium.
 
-The quantitative link to equilibrium constants comes from the standard-state relation **ΔG° = −RT ln(K_p)**. The standard free energy change ΔG° measures the free energy difference when all reactants and products are at standard conditions (1 bar, 298 K). K_p is the equilibrium constant in terms of partial pressures. If ΔG° is large and negative, K_p ≫ 1 — products are strongly favored at equilibrium. If ΔG° is large and positive, K_p ≪ 1 — reactants dominate. A system not at equilibrium has ΔG = ΔG° + RT ln(Q), where Q is the reaction quotient; the system moves spontaneously in whichever direction reduces G until Q = K_p and ΔG = 0. This framework transforms the second law from a qualitative principle ("entropy increases") into a quantitative engineering tool for predicting reaction extents, phase boundaries, and material stability.
+The quantitative link to equilibrium constants comes from the standard-state relation **ΔG° = −RT ln(K_p)**. The standard free energy change ΔG° measures the free energy difference when all reactants and products are in their standard states (1 bar, at the temperature of interest; tables usually list 298 K). K_p is the equilibrium constant in terms of partial pressures. If ΔG° is large and negative, K_p ≫ 1 — products are strongly favored at equilibrium. If ΔG° is large and positive, K_p ≪ 1 — reactants dominate. A system not at equilibrium has ΔG = ΔG° + RT ln(Q), where Q is the reaction quotient; the system moves spontaneously in whichever direction reduces G until Q = K_p and ΔG = 0. This framework transforms the second law from a qualitative principle ("entropy increases") into a quantitative engineering tool for predicting reaction extents, phase boundaries, and material stability.

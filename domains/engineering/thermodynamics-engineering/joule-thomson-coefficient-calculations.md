@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The Joule-Thomson coefficient μ = (∂T/∂P)_h = (1/Cp)[T(∂V/∂T)_p - V] can be positive (cooling) or negative (heating) depending on the relative magnitudes of molecular volume and intermolecular attraction. The inversion curve defines the locus where μ = 0. Most gases cool below their inversion temperature (useful in liquefiers); some hydrocarbons have multiple inversion regions complicating natural gas processing.
 
+## How It's Best Learned
+Derive the low-pressure van der Waals result yourself: v ≈ RT/P + b − a/(RT) gives μ ≈ (2a/RT − b)/c_p, with attraction (a) cooling and excluded volume (b) heating. Setting μ = 0 gives T_inv = 2a/(Rb) = 6.75 T_c, about 850 K for nitrogen against a measured value near 621 K. Then trace isenthalps on a T-P chart to see the full inversion curve.
+
+## Common Misconceptions
+- A throttled gas cools because it does work as it expands. (A throttle does no shaft work and holds enthalpy constant, so an ideal gas leaves at its inlet temperature; any change comes from real-gas behavior. Cooling by doing work happens in a turbine or expansion engine.)
+- Each gas has a single inversion temperature. (Inversion depends on pressure; below a maximum pressure the inversion curve gives both an upper and a lower inversion temperature, and the figure usually quoted is the upper one at low pressure.)
+- Hydrogen warms whenever it is throttled. (It warms only above its inversion temperature; below roughly 200 K at low pressure it cools, which is why hydrogen liquefiers pre-cool the gas before the throttle.)
+- μ = 0 means the gas is behaving ideally. (On the inversion curve a real gas has μ = 0 because the attraction and excluded-volume effects cancel; its other properties still depart from the ideal gas.)
+
 ## Questions
 
 ```yaml

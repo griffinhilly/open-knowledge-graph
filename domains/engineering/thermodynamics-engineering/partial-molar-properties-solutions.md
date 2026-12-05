@@ -23,7 +23,15 @@ status: validated
 # Partial Molar Properties and Solution Thermodynamics
 
 ## Core Idea
-Partial molar properties (V̄ᵢ, H̄ᵢ, S̄ᵢ) describe how each component contributes to total mixture properties. The chemical potential μᵢ = (∂G/∂nᵢ)_{T,P} is the partial molar Gibbs free energy. Ideal solutions satisfy additivity: V = ΣxᵢV̄ᵢ; real solutions exhibit deviations characterized by activity coefficients, essential for phase equilibrium and separation process design.
+Partial molar properties (V̄ᵢ, H̄ᵢ, S̄ᵢ) describe how each component contributes to total mixture properties. The chemical potential μᵢ = (∂G/∂nᵢ)_{T,P} is the partial molar Gibbs free energy. Every solution satisfies V = ΣxᵢV̄ᵢ; ideal solutions also satisfy simple additivity of pure-component molar volumes, V = ΣxᵢVᵢ°; real solutions exhibit deviations characterized by activity coefficients, essential for phase equilibrium and separation process design.
+
+## How It's Best Learned
+Picture adding one mole of i to a tank so large that its composition does not change; the volume change is V̄ᵢ. Then work the ideal-solution case with numbers: for an equimolar binary at 298 K, ΔG_mix = RT Σ xᵢ ln xᵢ ≈ −1.72 kJ/mol while ΔH_mix and ΔV_mix are zero. Adding γᵢ to μᵢ = μᵢ° + RT ln(γᵢxᵢ) then shows how a real solution shifts from that baseline.
+
+## Common Misconceptions
+- In an ideal solution every partial molar property equals the pure-component value. (V̄ᵢ and H̄ᵢ do, but S̄ᵢ and μᵢ carry mixing terms, −R ln xᵢ and RT ln xᵢ, which is why ideal solutions still mix spontaneously.)
+- At equilibrium each component has the same mole fraction in both phases. (Equilibrium equalizes μᵢ across phases; the vapor and liquid compositions usually differ, which is what distillation exploits.)
+- In a mixture, μᵢ is the mixture's molar Gibbs energy. (For a pure substance the two coincide; in a mixture μᵢ is the derivative (∂G/∂nᵢ) at fixed T, P and other amounts, and G = Σ nᵢμᵢ.)
 
 ## Questions
 

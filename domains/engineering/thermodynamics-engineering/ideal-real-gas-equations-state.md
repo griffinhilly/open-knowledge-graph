@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 The ideal gas law Pv = RT assumes negligible intermolecular forces and molecular volume; it fails near saturation and at high pressures. Real gases use compressibility factor Z = Pv/RT and generalized correlations (law of corresponding states) or specific equations (virial, van der Waals). Engineering thermodynamics requires switching between ideal-gas approximations and real-gas corrections based on operating conditions.
 
+## How It's Best Learned
+Locate real states on a generalized compressibility chart before calculating. Nitrogen at 300 K and 1 bar has T_r ≈ 2.4 and P_r ≈ 0.03, so Z ≈ 1, while CO₂ at 300 K and 50 bar has T_r ≈ 0.99 and P_r ≈ 0.68, where Z is well below 1. Then compute the CO₂ state with the van der Waals equation and compare it with the chart reading.
+
+## Common Misconceptions
+- Any substance in the gas phase follows the ideal gas law closely. (Accuracy depends on how far the state sits from the critical point; near saturation or at high reduced pressure, Z can deviate from 1 by 10–30% or more.)
+- A measured Z above 1 must be an error, since real gases are easier to compress than ideal ones. (At high reduced pressure excluded volume dominates and Z exceeds 1; hydrogen and helium show Z > 1 at room temperature even at modest pressures.)
+- The van der Waals equation is accurate enough for design work. (It captures the right trends but is quantitatively poor; engineering practice uses generalized charts, virial forms or cubic equations such as Peng-Robinson.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ The ideal gas law Pv = RT assumes negligible intermolecular forces and molecular
   answer: 2
   explanation: "Z = Pv/RT > 1 means the actual specific volume v is larger than the ideal prediction RT/P — the gas occupies more space than ideal. This happens when molecular volume exclusion (finite size of molecules) dominates: molecules physically cannot be compressed into a smaller volume than their own size. Intermolecular attractions would pull Z below 1 (gas easier to compress, v smaller than ideal). Z > 1 typically occurs at very high pressures or for gases with weak attractions (like hydrogen or helium)."
 
-- question: "An engineer is sizing a storage vessel for ammonia refrigerant at 150 bar and near-ambient temperature, which is close to ammonia's saturation curve. She uses the ideal gas law. What is the most likely consequence?"
+- question: "An engineer is sizing a storage vessel for ammonia refrigerant vapor at 9 bar and 25°C, just below its saturation pressure of about 10 bar. She uses the ideal gas law. What is the most likely consequence?"
   type: multiple-choice
   options:
     - "No significant error — ideal gas is always accurate for common engineering gases"
@@ -46,7 +54,7 @@ The ideal gas law Pv = RT assumes negligible intermolecular forces and molecular
     - "The vessel will be undersized — intermolecular attractions make real ammonia easier to compress than ideal, so Z < 1 and the actual specific volume is smaller than the ideal prediction"
     - "The result depends only on temperature, not pressure"
   answer: 2
-  explanation: "Near saturation and at high pressure, ammonia (a polar molecule with strong intermolecular attractions) has Z significantly less than 1. This means the real specific volume is smaller than RT/P. If the engineer assumes ideal behavior, she calculates a specific volume larger than reality and therefore designs the vessel too small — it will not hold the required mass of refrigerant. This is a practical safety consequence: real-gas corrections are mandatory for ammonia, CO₂, and other refrigerants near their saturation curves."
+  explanation: "Near saturation, ammonia vapor (a polar molecule with strong intermolecular attractions) has Z noticeably less than 1 (roughly 0.9 here). This means the real specific volume is smaller than RT/P. If the engineer assumes ideal behavior, she calculates a specific volume larger than reality and therefore designs the vessel too small — it will not hold the required mass of refrigerant. This is a practical safety consequence: real-gas corrections are mandatory for ammonia, CO₂, and other refrigerants near their saturation curves."
 
 - question: "Real gases always have a compressibility factor Z less than 1, because intermolecular attractions reduce pressure below the ideal gas prediction."
   type: true-false

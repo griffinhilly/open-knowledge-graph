@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Legendre transformations convert extensive state functions between different sets of natural variables. Internal energy U(S,V) transforms to enthalpy H(S,P), Helmholtz free energy A(T,V), and Gibbs free energy G(T,P). Each potential is useful for different constraints: U for isolated systems, H for constant-pressure processes, G for systems at fixed T and P in contact with surroundings.
 
+## How It's Best Learned
+Do the transform once on a plain function before touching thermodynamics. For f(x) = x², the slope is p = 2x, and g(p) = f − px = −p²/4, with dg/dp = −x returning the old variable; geometrically, g records each tangent line's intercept. Then apply the same recipe to dU = T dS − P dV to derive H, A and G and their differentials.
+
+## Common Misconceptions
+- To get A(T, V), rewrite U(S, V) with S expressed in terms of T. (That substitution gives U as a function of T and V, which loses information; the Legendre transform subtracts TS so that the new function's derivative, (∂A/∂T)_V = −S, returns the variable that was swapped out.)
+- The TS term in A = U − TS is heat that has been released. (TS is a product of two state variables and names no heat flow; the transform subtracts it to switch the natural variable from S to T.)
+- Any potential can serve as the equilibrium criterion under any constraints. (Each potential's decrease-to-a-minimum rule holds under its own constraints: A at constant T and V, G at constant T and P.)
+
 ## Questions
 
 ```yaml

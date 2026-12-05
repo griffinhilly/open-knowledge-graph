@@ -23,7 +23,15 @@ status: validated
 # Partial Molar Properties and Solutions
 
 ## Core Idea
-Partial molar properties (V̄_i, H̄_i, S̄_i) represent each component's contribution to total mixture properties, accounting for intermolecular interactions. Gibbs-Duhem equation constrains these at constant T,P: Σ x_i*dM̄_i = 0. Partial molar enthalpies drive phase equilibrium and are essential for distillation, absorption, and liquid-solution thermodynamics.
+Partial molar properties (V̄_i, H̄_i, S̄_i) represent each component's contribution to total mixture properties, accounting for intermolecular interactions. Gibbs-Duhem equation constrains these at constant T,P: Σ x_i*dM̄_i = 0. Partial molar Gibbs energies (chemical potentials) drive phase equilibrium, and partial molar properties are essential for distillation, absorption, and liquid-solution thermodynamics.
+
+## How It's Best Learned
+Use the tangent-intercept construction: plot the mixture's molar volume against x₁, draw the tangent at the composition of interest, and read V̄₂ where it meets x₁ = 0 and V̄₁ where it meets x₁ = 1. Then test the Gibbs-Duhem equation on a model: given V̄₁ = V₁° + A x₂², show that it forces V̄₂ = V₂° + A x₁².
+
+## Common Misconceptions
+- A partial molar volume is the space one molecule of that species physically takes up. (It is a derivative, the change in total volume per mole added at fixed T, P and other amounts, which is why it can even be negative.)
+- V̄ᵢ is the total volume divided by the moles of component i. (V/nᵢ charges the whole mixture's volume to one component; the partial molar volumes recover the total through V = Σ nᵢV̄ᵢ.)
+- The Gibbs-Duhem equation means partial molar properties stay constant. (They vary with composition, but in a coupled way: in a binary at fixed T and P, x₁ dV̄₁ = −x₂ dV̄₂, so where one rises the other falls.)
 
 ## Questions
 
@@ -72,4 +80,4 @@ The reason partial molar properties matter so much is the **Euler relation** for
 
 The most important partial molar property in phase equilibrium is the **partial molar Gibbs free energy**, which equals the **chemical potential** μ_i = Ḡ_i. Phase equilibrium between two phases (say liquid and vapor) requires that the chemical potential of each component be equal in both phases: μ_i^L = μ_i^V. This condition, applied with models for how μ_i depends on composition, gives you VLE (vapor-liquid equilibrium) calculations for distillation design. The partial molar enthalpy H̄_i determines the **heat of mixing** — how much heat is absorbed or released when you blend components. For ideal solutions, H̄_i = H_m,i (pure molar enthalpy) and there is no heat of mixing. For real solutions, the deviation of H̄_i from its pure-component value is the **enthalpy of mixing**, a measurable and important quantity in heat exchanger and reactor design.
 
-Connecting back to your prerequisite knowledge of Dalton's law and gas mixture thermodynamics: for ideal gases, all partial molar properties equal the pure-component values at the same T and P. Dalton's law (P_total = Σ P_i) and Amagat's law (V_total = Σ V_i) are both consequences of ideal gas behavior where components do not interact. Liquid mixtures rarely behave ideally, and the partial molar framework is precisely the generalization that handles real interaction effects. Activity coefficients and fugacity coefficients emerge as the quantitative measures of how far the partial molar Gibbs free energy deviates from ideal — and those deviations are what make real separation processes either much easier or much harder than ideal calculations would predict.
+Connecting back to your prerequisite knowledge of Dalton's law and gas mixture thermodynamics: for ideal gases, the partial molar volume, internal energy and enthalpy equal the pure-component values at the same T and P, while the partial molar entropy and Gibbs energy differ from them by −R ln yᵢ and RT ln yᵢ. Dalton's law (P_total = Σ P_i) and Amagat's law (V_total = Σ V_i) are both consequences of ideal gas behavior where components do not interact. Liquid mixtures rarely behave ideally, and the partial molar framework is precisely the generalization that handles real interaction effects. Activity coefficients and fugacity coefficients emerge as the quantitative measures of how far the partial molar Gibbs free energy deviates from ideal — and those deviations are what make real separation processes either much easier or much harder than ideal calculations would predict.
