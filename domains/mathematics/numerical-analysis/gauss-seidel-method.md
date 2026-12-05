@@ -58,7 +58,7 @@ Run Jacobi and Gauss-Seidel side by side on 4x − y = 3, −x + 4y = 3 (solutio
   answer: false
   explanation: "Gauss-Seidel typically converges *faster* than Jacobi — roughly half as many sweeps to reach the same accuracy — because each update incorporates the most current available information rather than stale previous-iteration values. The cost is sequential dependency within each sweep (no parallelism within a sweep), but in terms of iteration count, Gauss-Seidel is the more efficient method. The statement reverses the relationship between the two."
 
-- question: "For Gauss-Seidel to converge, the matrix A should be symmetric positive definite."
+- question: "For Gauss-Seidel to converge, the matrix A must be symmetric positive definite."
   type: true-false
   answer: false
   explanation: "Strict diagonal dominance is a separate condition that also guarantees Gauss-Seidel convergence. Symmetric positive definite (SPD) matrices are another case where convergence is guaranteed, but SPD is not necessary. Many strictly diagonally dominant systems that are not SPD also converge under Gauss-Seidel. Knowing the sufficient conditions matters: diagonal dominance and SPD are both sufficient; neither is strictly necessary in practice, but they are the standard convergence guarantees to cite."

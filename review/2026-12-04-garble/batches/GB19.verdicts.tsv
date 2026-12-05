@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2629	RESTORE	-	medium	explanation's 'need not equal' refutes 'all moduli'; 'most moduli, not just prime' reads awkwardly
+G2630	RESTORE	-	high	softened is true: about 61% of pairs are coprime, so most a satisfy it
+G2631	RESTORE	-	high	softened is true: most pairs (density 6/π²) are coprime, so multiplicativity holds for most
+G2632	RESTORE	-	high	'nearly every irreducible is prime' is vague and arguable; explanation argues against 'every'
+G2633	KEEP	-	medium	still clearly false: Wiles used no descent at all; explanation fits
+G2634	RESTORE	-	high	garbled 'most integer a'; softened is true since most integers are coprime to p
+G2635	RESTORE	-	high	'nearly every integer' wrongly implies some lack factorizations; garbles the claim
+G2636	RESTORE	-	high	garbled 'Most rational prime remains'; about half of primes stay inert, so arguable
+G2637	RESTORE	-	high	'most complex numbers' is arguable: series converges on a half-plane; explanation argues against 'all'
+G2638	RESTORE	-	high	garbled: 'Most integer that can seldom be expressed'
+G2639	RESTORE	-	high	softened is true: equality holds unless both primes are 3 mod 4, about 3/4 of pairs
+G2640	RESTORE	-	high	'mostly multiplicative' is vague and arguably true; explanation argues against 'completely'
+G2641	RESTORE	-	high	'satisfies primarily the ordinary triangle inequality' is garbled; explanation argues against 'only'
+G2642	RESTORE	-	high	garbled: 'not mainly how many ... but also which'
+G2643	RESTORE	-	high	key true; original 'only elementary arguments' matches explanation; 'primarily elementary' is vague
+G2644	RESTORE	-	high	'most nonzero g' understates the theorem and muddles the claim; explanation fits original
+G2645	RESTORE	-	high	explanation's mod-8 counterexample refutes 'every', not 'nearly every'
+G2646	REWRITE	If d is a nonzero square modulo a prime p, then x² ≡ d (mod pᵏ) has a solution for all k ≥ 1, with no further conditions needed.	medium	original true: Legendre symbol presumes odd p, where Hensel works; rewrite makes p = 2 the failure
+G2647	RESTORE	-	high	garbled: '63 can seldom be expressed'
+G2648	KEEP	-	medium	softening sits in a side clause; claim stays false for the explanation's reason
+G2649	RESTORE	-	high	'generally more accurate' is arguable; explanation only says composite rules 'often win'
+G2650	RESTORE	-	high	'for most x, y' garbles the Lipschitz condition
+G2651	KEEP	-	high	still false: basic iteration converges linearly; explanation fits
+G2652	RESTORE	-	high	'should be SPD' reads as advice, arguably true; explanation argues against necessity
+G2653	KEEP	-	high	still false: explanation says complete pivoting is rarely used in practice
+G2654	RESTORE	-	high	'typically reduces error' is arguable; Runge counterexample refutes only 'always'
+G2655	KEEP	-	high	still false: L_i equals 1 at exactly one node; explanation fits
+G2656	KEEP	-	medium	still false: the factorization is reused for a new b; explanation fits
+G2657	RESTORE	-	high	'typically more accurate' is arguable for smooth integrands; explanation refutes 'always'
+G2658	RESTORE	-	high	'generally converges faster' is true; 'mainly halves' is garbled
+G2659	KEEP	-	high	still false: tiny h causes cancellation error; explanation fits
+G2660	RESTORE	-	high	'usually accurate' is arguable for well-conditioned A; explanation argues no guarantee
+G2661	RESTORE	-	medium	explanation argues against correctness 'for all inputs'; 'nearly every' blurs it
+G2662	RESTORE	-	high	'can find primarily the largest eigenvalue' is garbled
+G2663	RESTORE	-	high	'typically reliable' is arguable for smooth functions; explanation refutes 'always'
+G2664	RESTORE	-	high	'stable for most step sizes' is vague; explanation argues against 'all'
+G2665	KEEP	-	medium	still false: ω ≥ 2 diverges for every matrix; explanation fits
+G2666	RESTORE	-	high	garbled 'can seldom be solved'; softened claim is also arguable
+G2667	KEEP	-	high	still false: height is a side only in right triangles; explanation fits
+G2668	RESTORE	-	high	'it is mainly an approximation' is garbled
+G2669	RESTORE	-	high	'typically close' is arguable for symmetric data; explanation refutes 'always'
+G2670	KEEP	-	high	still false: the discount depends on the price; explanation fits
+G2671	RESTORE	-	high	'most lengths' breaks the uniform-scaling premise
+G2672	KEEP	-	medium	still false: subtracting a negative increases value; explanation fits
+G2673	KEEP	-	medium	still false: the slab has far more surface area; explanation fits
+G2674	RESTORE	-	high	garbled: 'Most conic section can be expressed'
+G2675	RESTORE	-	high	'range is most real numbers' is garbled and vague
+G2676	RESTORE	-	high	garbled: 'Most polynomial function is'
+G2677	RESTORE	-	high	'should equal L' reads as an expectation, arguable; explanation argues independence
+G2678	KEEP	-	medium	still false: equality holds only for isolated values; explanation fits
+G2679	RESTORE	-	high	'generally describe the same set' is arguable; counterexample refutes only 'always'
+G2680	RESTORE	-	high	'generally discontinuous' is arguable; counterexample refutes only 'always'
+G2681	KEEP	-	medium	still false: explanation says the midpoint rate differs for most functions
+G2682	RESTORE	-	high	'should be memorized separately' is normative and arguable
+G2683	RESTORE	-	high	'nearly every side doubled' breaks the similar-triangle premise
+G2684	RESTORE	-	high	garbled: 'Most subset of ℝ is'
+G2685	RESTORE	-	high	garbled: '95% of most possible true parameter values'
+G2686	RESTORE	-	high	'should be unbiased for most finite sample sizes' is garbled
+G2687	RESTORE	-	high	garbled: 'most realization of Xₙ'
+G2688	JUDGE	-	medium	original may be true: if an efficient unbiased estimator exists, it equals the MLE
+G2689	RESTORE	-	high	'should have a PDF' is a vague hedge; Cantor counterexample refutes 'must'
+G2690	RESTORE	-	high	'nearly every random variable' is vague; explanation argues against 'every'
+G2691	RESTORE	-	high	garbled: 'X and Y is expected to have'
+G2692	RESTORE	-	high	'should have the same joint' is a vague hedge; counterexample refutes 'must'
+G2693	RESTORE	-	high	'primarily applicable' to simple nulls is vague; explanation argues against 'only'
+G2694	KEEP	-	medium	still false per explanation: closed forms are the exception in applied work
+G2695	RESTORE	-	high	garbled 'most value of X'; 'typically exists' is arguable
+G2696	RESTORE	-	high	'nearly every subset is an event' is vague; explanation argues against 'every'
+G2697	RESTORE	-	high	'nearly every function' is vague; explanation argues against 'every'
+G2698	RESTORE	-	high	'usually produces the UMVUE' is arguable; complete sufficient statistics are common
+G2699	RESTORE	-	high	garbled: 'power set of most subsets'
+G2700	RESTORE	-	high	'sufficient for most of probability theory' is arguable
+G2701	RESTORE	-	high	garbled: 'is expected to typically reduce'
+G2702	RESTORE	-	high	'usually achieves the bound' is arguable; explanation argues against 'always'
+G2703	RESTORE	-	high	'typically UMP' is vague; explanation argues against 'always'
+G2704	RESTORE	-	high	garbled: 'moments of most orders is expected to be'
+G2705	RESTORE	-	high	'nearly every outcome' now states the strong law, so arguably true; grammar garbled
+G2706	RESTORE	-	high	'running most pairwise t-tests' garbles the comparison
+G2707	RESTORE	-	high	'typically the same posterior' is arguable with large data
+G2708	RESTORE	-	medium	'is expected to be an error' is a hedge; explanation refutes 'must'
+G2709	RESTORE	-	high	'typically the mode' is arguable for symmetric unimodal variables
+G2710	RESTORE	-	high	'typically equals the count' is arguably true; count histograms are common
+G2711	RESTORE	-	high	garbled: 'X and Y is expected to also be'
+G2712	RESTORE	-	high	'expected to predict accurately' is arguably true; explanation argues against 'guaranteed'
+G2713	RESTORE	-	high	'typically smaller' is arguable when variance exceeds 1
+G2714	RESTORE	-	high	garbled: 'for most t ... should be the same random variable'
+G2715	RESTORE	-	high	'generally consistent' is arguable; most common unbiased estimators are consistent
+G2716	RESTORE	-	high	'should satisfy f ≤ 1 for most x' is a garbled hedge
+G2717	RESTORE	-	medium	'is expected to consist' is an odd hedge on a definition
+G2718	RESTORE	-	high	'generally more representative' is arguable, all else equal
+G2719	RESTORE	-	high	'primarily meaningful when normal' is arguably true
+G2720	RESTORE	-	high	'should have the same shape' is a vague hedge; explanation refutes 'must'
+G2721	RESTORE	-	high	garbled idiom: 'most else being equal'
+G2722	RESTORE	-	high	'generally more accurate' is arguable; explanation refutes 'always'
+G2723	KEEP	-	medium	still false: the because-clause is wrong; explanation fits
+G2724	RESTORE	-	high	garbled: 'most bounded sequence of rationals'
+G2725	RESTORE	-	high	garbled: 'most bounded sequence in ℝ converges'
+G2726	RESTORE	-	high	'should be closed' is a vague hedge on a logical claim
+G2727	RESTORE	-	high	'nearly every closed subset is compact' is vague; explanation argues against 'every'
+G2728	RESTORE	-	high	garbled: 'most non-empty subset of ℚ'
+G2729	JUDGE	-	high	original is true: relatively closed split is equivalent; explanation concedes; needs new stem
+G2730	RESTORE	-	high	softened is true: all but finitely many terms lie within ε
+G2731	RESTORE	-	high	garbled: 'is highly probable by the Extreme Value Theorem'
+G2732	RESTORE	-	high	'typically compact' is vague; explanation argues against 'always'
+G2733	RESTORE	-	high	'Nearly every function ... should have a zero' is garbled
+G2734	RESTORE	-	high	'generally interchange' is arguable; explanation argues a missing hypothesis
+G2735	RESTORE	-	high	softened is true: differing 'primarily' on ℚ allows positive-measure differences
+G2736	RESTORE	-	high	'supremum of most values' is vague and arguably close to lim sup
+G2737	RESTORE	-	high	'Nearly every subset is expected to be' is garbled
+G2738	RESTORE	-	high	'typically open' misstates unions and blurs intersections
+G2739	RESTORE	-	high	'nearly every bounded monotone sequence' is garbled
+G2740	RESTORE	-	high	'is expected to be continuous' is a hedge; counterexample refutes only 'must'
+G2741	RESTORE	-	high	'f ≤ g for most x' changes the premise
+G2742	RESTORE	-	high	'typically a member' is arguable; true for all finite sets
+G2743	RESTORE	-	high	'converges for most x' garbles the premise
+G2744	RESTORE	-	high	'inherits most of the properties' is vague; explanation argues none are preserved
+G2745	RESTORE	-	high	garbled: 'at most point of (−R, R)'
+G2746	RESTORE	-	high	'should also be continuous' is a hedge; counterexample refutes only 'must'
+G2747	RESTORE	-	high	'applies mainly to' is garbled; explanation argues against 'only'
+G2748	RESTORE	-	high	'should be complete' is a vague hedge on a logical claim
+G2749	RESTORE	-	high	'generally open' is arguable: components are open in locally connected spaces
+G2750	RESTORE	-	medium	'is expected to have' is a hedge; counterexample refutes 'must'
+G2751	RESTORE	-	high	garbled: 'Most metric on a vector space'
+G2752	RESTORE	-	high	'is expected to be a homeomorphism' is a hedge; counterexample refutes 'must'
+G2753	RESTORE	-	high	'largely determine the topology' is arguable; explanation argues against 'completely'
+G2754	RESTORE	-	high	garbled: 'Most topology on a set X is expected to'
+G2755	RESTORE	-	high	garbled: 'most-partition array' corrupts the technical term
+G2756	RESTORE	-	high	garbled: 'most-combinatoriality' and 'most 48 row forms'
+G2757	RESTORE	-	high	garbled: 'most note is largely unpredictable'
+G2758	RESTORE	-	high	'multiplying most harmonic amplitudes' is garbled
+G2759	RESTORE	-	medium	'most musicians should track' muddles the clause; original is idiomatic
+G2760	RESTORE	-	high	'typically the same interval' is arguable; many fugues keep one stretto interval
+G2761	RESTORE	-	high	'typically correspond' is arguably true; explanation refutes 'always'
+G2762	RESTORE	-	high	'leave most decisions largely to the performer' is arguably true of graphic scores
+G2763	RESTORE	-	high	'typically more sophisticated' is arguable; explanation refutes 'always'
+G2764	KEEP	-	medium	still false: 'universally superior' fails; explanation fits
+G2765	RESTORE	-	high	'generally perceptible' is arguable; explanation refutes 'always'
+G2766	RESTORE	-	high	garbled: 7 'can seldom be evenly subdivided'
+G2767	RESTORE	-	high	'fully captures most levels' is garbled
+G2768	RESTORE	-	high	'usually faster' is arguable; explanation refutes 'always'
+G2769	RESTORE	-	high	'should be able to' is normative and arguable
+G2770	RESTORE	-	high	garbled: 'can seldom form cycles'
+G2771	RESTORE	-	high	'typically harmonic and motivic' is arguably true of practice
+G2772	RESTORE	-	high	'should be equivalent' is a vague hedge on a logical claim
+G2773	RESTORE	-	high	garbled: 'on a shared downbeat most 7 pulses'
+G2774	RESTORE	-	high	'most voices' is arguable; explanation argues against 'all'

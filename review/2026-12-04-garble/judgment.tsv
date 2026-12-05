@@ -45,3 +45,6 @@ G1962	GB14	classical feature geometry (Clements 1985; Clements & Hume 1995) did 
 G1965	GB14	explanation misstates Kripke (Hesperus=Phosphorus is necessary a posteriori); fix explanation before restoring stem
 G2576	GB18	original true (0 is even); explanation self-corrects mid-text; human should rewrite both, e.g. 'all integers'
 G2583	GB18	original arguably true; explanation's 'no evidence' stance is contestable; human decides stem and explanation
+G2688	GB19	original likely true: an unbiased estimator attaining the CRLB equals the MLE; explanation concedes
+G2729	GB19	original true; possible stem: 'two disjoint non-empty sets closed in ℝ' (false for (0,1)∪(1,2))
+G2920	GB20	explanation wrong: whole note is not one measure (3/4 is not three beats); topic repeats error lines 37, 43

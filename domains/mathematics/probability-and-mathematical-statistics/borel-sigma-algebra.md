@@ -62,7 +62,7 @@ Build Borel sets by hand from the generators, writing each step as a complement,
   answer: true
   explanation: "ℚ is countable, so it can be written as a countable union of singletons: ℚ = ⋃_{q ∈ ℚ} {q}. Each singleton {q} is a closed set (hence Borel), and a sigma-algebra is closed under countable unions, so ℚ ∈ ℬ(ℝ). This illustrates how the Borel sigma-algebra includes all sets one can explicitly describe."
 
-- question: "Most subset of ℝ is a Borel set."
+- question: "Every subset of ℝ is a Borel set."
   type: true-false
   answer: false
   explanation: "Non-Borel subsets of ℝ exist — the standard example is the Vitali set. However, constructing any non-Borel set requires the Axiom of Choice; no non-Borel set can be explicitly defined by a concrete rule or formula. This is why for practical probability theory, every set you would naturally want to assign probability to is Borel."

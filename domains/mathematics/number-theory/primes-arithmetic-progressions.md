@@ -55,7 +55,7 @@ Build the full character table mod 5 first. The group (ℤ/5ℤ)* is generated b
   answer: true
   explanation: "Exactly right. The condition gcd(a, q) = 1 ensures the residue class a mod q is coprime to the modulus — otherwise the progression could contain at most one prime (namely a itself, if it happens to be prime). When this condition holds, Dirichlet guarantees infinitely many primes with asymptotic density 1/φ(q) among all primes."
 
-- question: "Dirichlet's theorem that arithmetic progressions contain infinitely many primes can be proved using primarily elementary combinatorial or algebraic arguments, without complex analysis."
+- question: "Dirichlet's theorem that arithmetic progressions contain infinitely many primes can be proved using only elementary combinatorial or algebraic arguments, without complex analysis."
   type: true-false
   answer: true
   explanation: "True, though such proofs are not the usual route. Dirichlet's own 1837 proof worked with L(s, χ) for real s > 1 and did not use complex analysis. Selberg published an elementary proof of the general theorem in 1949, more than a century after Dirichlet. Elementary proofs for special cases, such as primes ≡ 1 or 3 (mod 4), are much older. The analytic proof through L(1, χ) ≠ 0 is the one usually taught because it is shorter and generalizes."

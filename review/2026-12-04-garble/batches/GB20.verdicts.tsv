@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G2775	RESTORE	-	medium	"typically"/"most other material" muddle the claim; explanation says deepest level is never a single chord
+G2776	RESTORE	-	medium	"nearly every scale" clashes with "mathematically identical"; explanation contrasts "literally every scale"
+G2777	RESTORE	-	high	"most" clashes with "any displacement"; softened claim arguable
+G2778	KEEP	-	high	still false: Ursatz need not appear literally; explanation fits
+G2779	RESTORE	-	high	"Most ... passage" ungrammatical; explanation argues against "every"
+G2780	RESTORE	-	high	many low partials approximate ET pitches; explanation argues against "all"
+G2781	RESTORE	-	medium	"most" clashes with the "any non-uniform distribution" rationale
+G2782	RESTORE	-	high	"most three pitch classes" garbled
+G2783	RESTORE	-	medium	"most ... except the octave" awkward; explanation says all non-octave intervals are impure
+G2784	RESTORE	-	high	"mainly 9 or 10" garbles the partial-aggregate definition
+G2785	RESTORE	-	high	"most row ... most prime forms" ungrammatical and muddled
+G2786	RESTORE	-	medium	note-for-note copy preserves all content; "most" makes the clause inaccurate
+G2787	RESTORE	-	high	"most instrument" ungrammatical
+G2788	KEEP	-	medium	still false: near-constant root position is melodically inert; explanation fits
+G2789	RESTORE	-	high	sectional binary often closes A in tonic; "usually" arguable
+G2790	KEEP	-	high	borrowing by definition does not modulate; "generally signals" still false
+G2791	KEEP	-	high	weak cadences are frequently intentional; "generally a flaw" still false
+G2792	RESTORE	-	high	skilled composer can typically find a countersubject; explanation argues against "always"
+G2793	RESTORE	-	medium	"generally ... regardless" incoherent; softened claim arguable
+G2794	KEEP	-	medium	still describes a neighbor tone, so false; "is expected to" stilted but sound
+G2795	RESTORE	-	high	"most note" ungrammatical
+G2796	RESTORE	-	high	"primarily at phrase level" clashes with "no structural role"
+G2797	RESTORE	-	high	"very likely to feel balanced" arguable; explanation argues against a guarantee
+G2798	RESTORE	-	high	"is expected to most remain" garbled
+G2799	KEEP	-	medium	near-constant chord change still deadens the ear; explanation fits
+G2800	RESTORE	-	high	chord changes generally do fall on beats; softened arguably true
+G2801	RESTORE	-	medium	"should" reads as advice or expectation; explanation argues full independence
+G2802	RESTORE	-	high	"usually enhances" arguable; explanation argues against "always"
+G2803	RESTORE	-	high	"most dominant chord" ungrammatical
+G2804	RESTORE	-	high	"mostly"/"usually" arguable; explanation argues "not from intervals alone"
+G2805	KEEP	-	medium	still over-harmonization; explanation fits
+G2806	RESTORE	-	high	"generally exactly four" garbled; four-bar phrases are the norm
+G2807	RESTORE	-	high	softened is sound advice: mostly stepwise, few large leaps
+G2808	RESTORE	-	high	mainly chord tones typically working well is arguably true
+G2809	KEEP	-	medium	direct modulation is a deliberate technique, not an error; explanation fits
+G2810	RESTORE	-	medium	"primarily in length" arguable; explanation rejects length as the distinction
+G2811	RESTORE	-	high	doubling generally does add fullness; softened arguably true
+G2812	RESTORE	-	medium	"most instruments" muddles the scenario; explanation assumes all at the same marking
+G2813	RESTORE	-	high	"typically ... regardless of where" incoherent; PACs often do end sections
+G2814	RESTORE	-	high	explanation argues "not always appropriate"; "typically" arguable
+G2815	KEEP	-	medium	explanation says contrary contour is usually confusing, refuting "usually more interesting"
+G2816	RESTORE	-	high	augmentation doubles all values; "most" breaks the definition and explanation
+G2817	RESTORE	-	medium	"should" ambiguous; refrains normally do return in tonic
+G2818	RESTORE	-	high	"most ... most sections" muddled; explanation argues against keeping everything constant
+G2819	KEEP	-	medium	near-total word painting still fractures the line; explanation fits
+G2820	RESTORE	-	high	"most sounding simultaneously" garbled
+G2821	RESTORE	-	high	chordal homophony is largely homorhythmic; softened arguable
+G2822	RESTORE	-	high	"variations is expected to" ungrammatical
+G2823	KEEP	-	high	explanation says fast-passage errors are harder to detect; still false
+G2824	RESTORE	-	high	"can seldom" garble
+G2825	RESTORE	-	high	bass usually is the root; explanation argues against "always"
+G2826	RESTORE	-	high	"is expected to usually resolve" garbled
+G2827	RESTORE	-	high	"You is expected to" ungrammatical
+G2828	RESTORE	-	medium	"mostly by pitch classes" arguably true; explanation argues against "entirely"
+G2829	RESTORE	-	high	in keys with few accidentals most black keys are chromatic; arguable
+G2830	RESTORE	-	medium	explanation never addresses "primary"; original "only" fits it
+G2831	RESTORE	-	high	"typically ... regardless of context" incoherent
+G2832	REWRITE	A dominant ninth chord (C9) has the same bright, dreamy character as a major ninth chord (Cmaj9), because both contain a major ninth above the root.	medium	C9 is brighter than C7b9 in both versions; explanation actually contrasts C9 with Cmaj9
+G2833	RESTORE	-	high	explanation concedes contrasting key is common; "should usually" arguably true
+G2834	RESTORE	-	high	thematic return typically does mark the A return; softened arguable
+G2835	RESTORE	-	medium	"generally regular" arguable for much music; original absolute fits explanation
+G2836	KEEP	-	medium	"before they can" keeps it a requirement; explanation shows the skills decouple
+G2837	RESTORE	-	high	harmonic rhythm generally does align with strong beats; softened arguably true
+G2838	KEEP	-	high	minor intervals never invert to minor; explanation fits
+G2839	KEEP	-	high	mnemonics for nearly every interval is not mastery; explanation fits
+G2840	RESTORE	-	high	"most interval" ungrammatical
+G2841	RESTORE	-	high	softened is the statistical tendency the explanation concedes
+G2842	KEEP	-	medium	contour needs no pitch identification; "should be able" still false
+G2843	RESTORE	-	high	"most twelve intervals" garbled
+G2844	REWRITE	When a melody is transposed from C major to G major, a movable-do singer must sing it with different solfège syllables than in C major.	medium	original literally true: movable-do does map each syllable to a new pitch
+G2845	RESTORE	-	high	"typically decomposable" arguable; original absolute matches explanation
+G2846	RESTORE	-	high	"Most note" ungrammatical; most melody notes are chord tones anyway
+G2847	RESTORE	-	high	"can seldom" garble
+G2848	RESTORE	-	high	"typically exactly one" muddled and arguable
+G2849	KEEP	-	high	notating in real time on first hearing is still wrong; explanation fits
+G2850	RESTORE	-	medium	"generally" clashes with "absolute unit independent of tempo"
+G2851	RESTORE	-	high	bass typically is the root; softened arguably true
+G2852	KEEP	-	high	scale-degree hearing transfers across keys; "largely separate" still false
+G2853	KEEP	-	high	because-clause still false; explanation fits
+G2854	RESTORE	-	medium	explanation quotes "only complete melody"; "main" weakens the trap
+G2855	KEEP	-	medium	many with strong tonal memory lack absolute pitch; still false
+G2856	KEEP	-	high	false reason (purest intervals) remains; explanation fits
+G2857	RESTORE	-	high	explanation lists many styles using parallel fifths; "most styles" arguable
+G2858	RESTORE	-	high	"most contain" ungrammatical
+G2859	RESTORE	-	high	"typically preferable" arguable; explanation argues neither is a universal default
+G2860	RESTORE	-	medium	"most chords should remain diatonic" reads as ordinary tonal advice
+G2861	RESTORE	-	high	"can seldom" garble
+G2862	RESTORE	-	high	explanation says "'always avoids parallels' is too strong"; "usually" true
+G2863	RESTORE	-	high	"most seven pitch classes" garbled
+G2864	RESTORE	-	high	"most seven chord tones" garbled
+G2865	RESTORE	-	high	explanation argues against stacking all extensions; "most" arguable
+G2866	KEEP	-	high	accidental affects exactly one interval; explanation fits
+G2867	RESTORE	-	high	"primarily prohibited" muddled; explanation argues against "only"
+G2868	RESTORE	-	high	ii is the most common minor chord and is subdominant; arguable
+G2869	RESTORE	-	high	I generally does give rest; explanation argues "not all I chords"
+G2870	RESTORE	-	medium	explanation concedes faster changes feel active; original absolute cleaner
+G2871	KEEP	-	high	chord symbols never fix register or spacing; explanation fits
+G2872	RESTORE	-	high	chord-tone harmonization typically is best; softened arguable
+G2873	KEEP	-	medium	parallel thirds and sixths are the backbone, so "usually an error" false
+G2874	KEEP	-	high	suspensions are dissonant by definition; still false
+G2875	RESTORE	-	high	"absolute" contradicts "most styles"
+G2876	KEEP	-	high	suspensions resolve downward; "typically upward" still false
+G2877	RESTORE	-	high	"usually ... regardless of context" incoherent
+G2878	RESTORE	-	medium	"generally ... regardless of key" incoherent; original fits explanation
+G2879	KEEP	-	high	explanation says the vast majority are tonicizations, refuting "generally"
+G2880	RESTORE	-	high	explanation says "too absolute"; voice crossing is typically avoided
+G2881	RESTORE	-	high	many errors can be fixed locally; "typically" arguable
+G2882	KEEP	-	medium	leaps are not errors; "is expected to be revised" still false
+G2883	RESTORE	-	high	two of three adjacent pairs do stay within an octave; muddled
+G2884	RESTORE	-	medium	"hardly anything" corrupts the definition of absolute music
+G2885	KEEP	-	medium	figures never prescribe voicing or register; still false
+G2886	RESTORE	-	high	Mozart soloists often add new themes; "largely different" arguable
+G2887	RESTORE	-	medium	"largely ... with no acoustic source" self-contradictory
+G2888	RESTORE	-	high	"an largely new" ungrammatical
+G2889	RESTORE	-	medium	"one direction primarily" muddled; explanation argues two-way exchange
+G2890	RESTORE	-	high	"most voices ... equal frequency" muddled; explanation addresses "all voices"
+G2891	KEEP	-	medium	context cannot be recovered from the score alone; explanation fits
+G2892	KEEP	-	high	Debussy's harmony follows its own logic; still false
+G2893	KEEP	-	high	instrument design involves tradeoffs; "nearly every way" still false
+G2894	RESTORE	-	high	most surviving notated medieval music is sacred; first clause arguably true
+G2895	RESTORE	-	high	"more largely than" ungrammatical
+G2896	RESTORE	-	high	explanation concedes recitative carries the plot; "mainly" half-true
+G2897	RESTORE	-	high	"usually primarily" garbled
+G2898	KEEP	-	high	explanation says most madrigalists used chromaticism selectively
+G2899	RESTORE	-	medium	"largely new forms" arguable given Beatles' innovations
+G2900	KEEP	-	high	Romantics extended rather than replaced forms; still false
+G2901	RESTORE	-	medium	"mostly in favor of" garbled
+G2902	RESTORE	-	high	"most twelve pitch classes" garbled
+G2903	RESTORE	-	medium	"most cultures" clashes with "universally"; arguable given globalization
+G2904	KEEP	-	high	accidental lasts only to the barline; still false
+G2905	KEEP	-	medium	key signature applies throughout the piece; still false
+G2906	KEEP	-	high	interval size does not track dissonance; still false
+G2907	RESTORE	-	high	"mainly diatonic" makes it false for a different reason than the explanation
+G2908	KEEP	-	medium	I is the tonic of any key; "typically C" still false
+G2909	KEEP	-	high	theory study does not train the ear; still false
+G2910	RESTORE	-	high	enharmonics are generally interchangeable in sound; "generally ... any" arguable
+G2911	RESTORE	-	medium	"generally" arguable; original absolute matches explanation
+G2912	KEEP	-	medium	two of three major triads in a key are not tonic; still false
+G2913	RESTORE	-	medium	"mainly harmonic minor" arguable; explanation addresses "only"
+G2914	KEEP	-	high	major/minor ranks only same-number intervals; still false
+G2915	RESTORE	-	high	major is the more common reading; "typically D major" arguable
+G2916	RESTORE	-	high	"the main one" garbles the uniqueness claim
+G2917	RESTORE	-	high	"almost largely" garbled
+G2918	KEEP	-	medium	Dorian and Aeolian differ in pitch (B vs B-flat); still false
+G2919	RESTORE	-	high	"usually requires" contradicts "no other way"
+G2920	JUDGE	-	high	explanation wrong: whole note is not one measure (3/4 claim confuses whole rest); topic repeats error lines 37, 43

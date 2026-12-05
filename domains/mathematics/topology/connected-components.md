@@ -61,7 +61,7 @@ It is important to distinguish connected components from **path-components**. Th
   answer: 1
   explanation: "Removing 0 and 1 from ℝ creates three maximal connected pieces: (−∞, 0), (0, 1), and (1, ∞). Each open interval is connected and cannot be merged with another without crossing a removed point. Option A is wrong because (−∞, 0) and (0, 1) are separated by the missing point 0 — they cannot be joined in X. Option C is wrong: removing even a single point from ℝ disconnects it (ℝ \\ {0} has two components)."
 
-- question: "Connected components of a topological space are generally open sets."
+- question: "Connected components of a topological space are always open sets."
   type: true-false
   answer: false
   explanation: "Connected components are always closed — the closure of a connected set is connected, so the closure of a component is still connected and contained in the component by maximality, meaning the component equals its own closure. However, components are not necessarily open. In the rational numbers ℚ with the subspace topology, every component is a single point — closed but not open. Components are open only when the space is locally connected, which is an additional assumption not required by the definition."
