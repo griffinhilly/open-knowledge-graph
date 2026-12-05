@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G0001	RESTORE	-	Y	'primarily difficult art has value' sits close to Adorno's view; original states the clean error
+G0002	KEEP	-	Y	still false: formalism carries its own assumptions; hedge is outside the false claim
+G0003	RESTORE	-	Y	'most standards equally valid' garbles the relativist thesis
+G0004	RESTORE	-	Y	'mainly function when explicit' is arguable; explanation rebuts 'only'
+G0005	KEEP	-	Y	still false: Kant's taste judgment claims universal assent
+G0006	KEEP	-	Y	still false: Bell treats representation as neutral, not diluting
+G0007	RESTORE	-	Y	softening distorted the accurate Derridean premise
+G0008	RESTORE	-	Y	'very difficult' is arguable; explanation rebuts impossibility
+G0009	KEEP	-	Y	still false: Gadamer treats prejudices as conditions of understanding
+G0010	RESTORE	-	Y	explanation argues against all judgments being political
+G0011	KEEP	-	Y	still false: disinterestedness does not exclude pleasure
+G0012	RESTORE	-	Y	'most systems incommensurable, so none can be judged' breaks the logic
+G0013	RESTORE	-	Y	'very difficult' is arguably true; explanation rebuts impossibility
+G0014	RESTORE	-	Y	'rejects most standards' is arguable; double 'most' is muddled
+G0015	RESTORE	-	Y	'substantially escaped mimesis' is arguably true
+G0016	RESTORE	-	N	softened premise contradicts topic (no unmediated encounter); 'all' sits in the true premise
+G0017	KEEP	-	Y	still false: restoration involves judgment at every step
+G0018	KEEP	-	Y	still false: calling later readings invalid is antiquarianism
+G0019	KEEP	-	Y	still false: methods are complementary, not contradictory
+G0020	RESTORE	-	Y	'most detail carries meaning' is arguable
+G0021	KEEP	-	Y	still false: orders are full proportional systems
+G0022	KEEP	-	Y	still false: exchange is not judged purely on aesthetic results
+G0023	RESTORE	-	Y	high Analytic Cubist subjects are arguably mostly unrecognizable
+G0024	KEEP	-	Y	still false: distinction solidified in Renaissance Europe
+G0025	RESTORE	-	Y	'universal, absolute rule across most periods' contradicts itself
+G0026	RESTORE	-	Y	'can mainly be properly evaluated' is awkward
+G0027	RESTORE	-	Y	'can seldom' garble
+G0028	RESTORE	-	Y	likeness as primary goal in most periods is arguable
+G0029	RESTORE	-	Y	'mainly recently discovered' is awkward
+G0030	RESTORE	-	Y	'almost generally' garble
+G0031	RESTORE	-	Y	'exists primarily when perceived' is incoherent
+G0032	RESTORE	-	Y	'typically more effective' is arguable; explanation rebuts 'always'
+G0033	RESTORE	-	Y	'generally requires' fewer elements is arguable
+G0034	RESTORE	-	Y	'most design context' ungrammatical; 'typically signals nature' arguable
+G0035	RESTORE	-	Y	'universally ... most audiences' contradicts itself
+G0036	KEEP	-	Y	still false: describes internal, not external, consistency
+G0037	RESTORE	-	Y	removing most constraints helping is arguable
+G0038	RESTORE	-	Y	'constraints ... is expected to be' ungrammatical
+G0039	RESTORE	-	Y	'generally improves' is arguable; explanation rebuts 'always'
+G0040	KEEP	-	Y	still false: responsive design covers layout only
+G0041	RESTORE	-	Y	more contrast 'usually' helping is arguable
+G0042	KEEP	-	Y	still false: international design is culturally responsive
+G0043	RESTORE	-	Y	'removed mostly to avoid confusing' misplaces the hedge
+G0044	KEEP	-	Y	still false: breaking conventions is not typically better for users
+G0045	RESTORE	-	Y	'mainly minor adjustments' is awkward
+G0046	KEEP	-	Y	still false: 'not to functional contexts' keeps the error
+G0047	RESTORE	-	Y	'can seldom reliably' garble
+G0048	KEEP	-	Y	still false: principle does not require removing ornament
+G0049	RESTORE	-	Y	'typically clearer' is arguable
+G0050	RESTORE	-	Y	'mainly applies when' muddles the claim
+G0051	KEEP	-	Y	still false: 'not to text or interface' keeps the error
+G0052	RESTORE	-	Y	finding most significant problems is arguably true
+G0053	RESTORE	-	Y	'most decision point' ungrammatical
+G0054	RESTORE	-	Y	equal spacing 'typically' looking equal is arguable
+G0055	RESTORE	-	Y	130% suiting most body text is arguably true
+G0056	RESTORE	-	Y	'generally improves' is arguable
+G0057	RESTORE	-	Y	'typically black and white' is arguable
+G0058	RESTORE	-	Y	'typically use exact sizes' is half-true
+G0059	RESTORE	-	Y	'most principles ... avoids sacrificing any' contradicts itself
+G0060	RESTORE	-	Y	'primarily minor adjustments' is awkward
+G0061	RESTORE	-	Y	softened claim is true of progressive disclosure
+G0062	RESTORE	-	Y	'most elements' same size is arguable
+G0063	KEEP	-	Y	still false: unity does not require sameness
+G0064	KEEP	-	Y	still false: responsive layout does not handle touch or performance
+G0065	KEEP	-	Y	still false: tokens replace manual propagation
+G0066	RESTORE	-	Y	'usually more modern' matches the explanation's tendency
+G0067	KEEP	-	Y	still false: hierarchy matters most in dense contexts
+G0068	RESTORE	-	Y	proportions fitting most faces is arguable
+G0069	RESTORE	-	Y	drawing lightly first 'typically' is arguably true
+G0070	RESTORE	-	Y	'no direct light at most' garble
+G0071	KEEP	-	Y	still false: dust works best early
+G0072	RESTORE	-	Y	'most produce' garble
+G0073	RESTORE	-	Y	'you is expected to' garble
+G0074	KEEP	-	Y	still false: recall practice builds imaginative ability
+G0075	KEEP	-	Y	still false: material knowledge outperforms price
+G0076	RESTORE	-	Y	pressing harder 'typically' darkening is arguably true
+G0077	RESTORE	-	Y	'primarily partially cover' garble
+G0078	KEEP	-	Y	still false: canon is not a rigid law
+G0079	REWRITE	The main value of understanding skeletal joint mechanics is that it lets artists draw figures in anatomically impossible poses.	Y	softened true, original arguable; rewrite is false because the value is preventive
+G0080	KEEP	-	Y	still false: 'not to organic forms' keeps the error
+G0081	KEEP	-	Y	still false: speed is a training tool
+G0082	KEEP	-	Y	still false: gesture drawing need not show an outline
+G0083	RESTORE	-	Y	'as substantially as possible' garble
+G0084	RESTORE	-	Y	'should generally center' is an arguable default
+G0085	RESTORE	-	Y	'primarily for professionals' is arguable
+G0086	KEEP	-	Y	still false: grid is scaffolding
+G0087	KEEP	-	Y	still false: uniform detail flattens a portrait
+G0088	RESTORE	-	Y	'generally improves' is arguable
+G0089	RESTORE	-	Y	'Most dots ... is expected to' garble
+G0090	RESTORE	-	Y	'typically too dark' is arguable
+G0091	RESTORE	-	Y	more darks 'typically' helping is arguable
+G0092	RESTORE	-	Y	'most pigments lift equally' is mushy
+G0093	RESTORE	-	Y	'can seldom' garble
+G0094	KEEP	-	Y	still false: asymmetrical balance exists
+G0095	RESTORE	-	Y	larger elements 'generally' first is arguably true
+G0096	RESTORE	-	Y	'usually clashing' is arguable
+G0097	RESTORE	-	Y	'most reds same temperature' is muddled
+G0098	RESTORE	-	Y	'typically warm / generally cool' is arguably true
+G0099	RESTORE	-	Y	warm-advance tendency is arguably true
+G0100	KEEP	-	Y	still false: harmony and contrast work together
+G0101	RESTORE	-	Y	'mainly value' is arguable
+G0102	RESTORE	-	Y	softened claim is true per explanation
+G0103	KEEP	-	Y	still false: focal hierarchies work
+G0104	RESTORE	-	Y	'generally guarantees' contradicts itself
+G0105	RESTORE	-	Y	'can mainly be created' is awkward and arguable
+G0106	KEEP	-	Y	still false: some shape associations are cross-cultural
+G0107	RESTORE	-	Y	'usually an error' is arguable
+G0108	RESTORE	-	Y	'primarily relevant to realism' is arguable
+G0109	KEEP	-	Y	still false: principles are weighted by intent
+G0110	KEEP	-	Y	still false: shadows contain reflected light
+G0111	RESTORE	-	Y	'typically readable in grayscale' is arguable
+G0112	RESTORE	-	Y	most lines being drawn marks is arguable
+G0113	RESTORE	-	Y	'universal ... for most mixing' is muddled
+G0114	RESTORE	-	Y	'can mainly be created' is awkward and arguable
+G0115	KEEP	-	Y	still false: topic says line direction is independent of subject
+G0116	KEEP	-	Y	still false: patterns can vary
+G0117	RESTORE	-	Y	'can mainly be created' is awkward
+G0118	RESTORE	-	Y	'universal rule ... most design' is muddled
+G0119	RESTORE	-	Y	'main reliable method' is arguable
+G0120	KEEP	-	Y	stem still false; explanation's 'pure repetition lacks rhythm' conflicts with G0117
+G0121	KEEP	-	Y	still false: negative space is a deliberate choice
+G0122	RESTORE	-	Y	'Geometric shapes is expected to' garble
+G0123	KEEP	-	Y	still false: higher placement reads as distance
+G0124	RESTORE	-	Y	'can primarily create ... if' garble
+G0125	RESTORE	-	Y	'typically in foreground' is arguable
+G0126	KEEP	-	Y	still false: symmetry is not typically superior
+G0127	KEEP	-	Y	still false: in flat media the textures diverge
+G0128	RESTORE	-	Y	'most seven principles' garble
+G0129	KEEP	-	Y	still false: shape and form differ in dimension
+G0130	RESTORE	-	Y	'most element is identical' garble
+G0131	KEEP	-	Y	still false: unity is not uniformity
+G0132	RESTORE	-	Y	'generally strengthens' is arguable
+G0133	RESTORE	-	Y	explanation concedes color enhances form
+G0134	KEEP	-	Y	still false: similar values flatten vivid color
+G0135	RESTORE	-	Y	explanation calls value contrast most fundamental
+G0136	KEEP	-	Y	still false: viewers follow guided paths in abstract work
+G0137	KEEP	-	Y	still false: meanings vary by culture
+G0138	KEEP	-	Y	still false: balance does not require symmetry
+G0139	RESTORE	-	Y	'can seldom' garble
+G0140	KEEP	-	Y	still false: pathways merge at tyrosine
+G0141	RESTORE	-	Y	'most three subunits' garble
+G0142	KEEP	-	Y	still false: EC numbers classify by reaction only
+G0143	RESTORE	-	Y	'at most three positions' reads as trivially true
+G0144	KEEP	-	Y	still false: ketogenesis waits for oxaloacetate depletion
+G0145	RESTORE	-	Y	lower Km 'usually' meaning higher affinity is textbook-true
+G0146	KEEP	-	Y	still false: noncompetitive inhibitor is not displaced
