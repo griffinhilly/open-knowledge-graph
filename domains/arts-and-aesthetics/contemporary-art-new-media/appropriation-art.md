@@ -22,7 +22,7 @@ status: validated
 # Appropriation Art
 
 ## Core Idea
-Appropriation Art is a significant practice in contemporary art.
+Appropriation art takes existing images, objects or texts and presents them, often with little change, as part of a new work. The borrowing is meant to be recognized, because the meaning comes from the change of author, setting or frame. Sherrie Levine's rephotographs of Walker Evans's pictures (1981) are a standard example. The practice asks what originality and authorship mean when the artist's main act is choosing and reframing.
 
 ## How It's Best Learned
 Put each work beside its source. Set Sherrie Levine's rephotographs of Walker Evans's pictures next to the originals, and ask what changed when the author's name, date and setting changed while the image stayed the same. Then place a few other cases on a line running from homage to critique to copying, and justify where each one falls.
@@ -49,10 +49,10 @@ Put each work beside its source. Set Sherrie Levine's rephotographs of Walker Ev
   answer: "Appropriation art is intentional and transparent, often framed within an art context where viewers can engage with the critique or commentary."
   explanation: "The artistic context matters. Appropriation art is meant to be recognized as such, making the borrowed nature part of the meaning."
 
-- question: "True or false: Appropriation art celebrates the original artwork."
+- question: "True or false: Appropriation art always celebrates the work it borrows from."
   type: true-false
   answer: false
-  explanation: "Appropriation art often critiques, recontextualizes, or challenges the original through transformation."
+  explanation: "Some appropriation is homage, but much of it critiques, recontextualizes, or challenges the original through transformation."
 
 - question: "Name one way an artist might appropriate an existing image to create new meaning."
   type: short-answer
@@ -67,6 +67,6 @@ Appropriation Art emerged prominently in the 1980s as artists began systematical
 
 Appropriation operates through strategic recontextualization. By taking images from advertising, art history, pornography, or news media and removing or altering their original framing, artists expose hidden ideologies within seemingly neutral images. Levine's appropriation of Evans isn't theft but a philosophical statement: if an image can be rephotographed identically, where does originality lie? Kruger's layered text subverts consumer culture's visual language. The work's meaning emerges from the act of displacement and critical framing, not the original artifact.
 
-The practice generates ongoing legal and ethical debates. Copyright holders sometimes challenge appropriationists; courts have occasionally sided with appropriators (the Fair Use doctrine permits transformative use). Yet appropriation also raises accountability questions: Who is being appropriated? Does appropriating marginalized communities' imagery without permission repeat colonial extraction? Contemporary appropriationists increasingly address these concerns through citation, collaboration, and compensation models.
+The practice generates ongoing legal and ethical debates. Copyright holders sometimes challenge appropriationists; courts have occasionally sided with appropriators (US fair use doctrine can protect transformative use, though courts weigh it alongside other factors). Yet appropriation also raises accountability questions: Who is being appropriated? Does appropriating marginalized communities' imagery without permission repeat colonial extraction? Some contemporary artists address these concerns through citation, collaboration, and compensation.
 
 Appropriation remains vital because it exposes how meaning is constructed and circulated in image-saturated culture. Rather than creating from scratch, appropriationists engineer critical encounters between existing materials and new contexts, revealing what those images conceal about power, desire, and authorship.

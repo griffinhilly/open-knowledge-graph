@@ -46,7 +46,7 @@ Make one simple image three ways: with a paint program, with a few lines of code
   answer: "Because the artist may not have complete control over the final outcome. Some outputs may surprise or differ from the artist's intention, raising questions about who or what is responsible for the creative choices."
   explanation: "This differs from traditional media where the artist typically controls each decision. Generative art involves a collaboration between human intention and computational process."
 
-- question: "True or false: Because digital art has no original, ownership and authenticity matter less in digital art than in traditional painting."
+- question: "True or false: Because digital files can be copied perfectly, ownership and authenticity matter less in digital art than in traditional painting."
   type: true-false
   answer: false
   explanation: "Questions of authenticity and ownership remain important in digital art, though they are negotiated differently. Artist intent, original source code, and limited editions can establish value and authenticity."

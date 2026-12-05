@@ -22,7 +22,7 @@ status: validated
 # AI Art and Machine Creativity
 
 ## Core Idea
-AI Art and Machine Creativity is a significant practice in contemporary art.
+AI art uses machine-learning systems, such as neural networks trained on large collections of images or text, to produce or shape artworks. The artist chooses or builds the system, guides it with data and prompts, and selects which outputs to show. The practice raises the question of where authorship and creativity lie when a trained model produces the image.
 
 ## How It's Best Learned
 Make the human choices visible. Generate a dozen images from one prompt with any image model, then list each decision a person made: the prompt wording, the settings, which outputs were kept, and how one was titled and shown. Compare that list with how the Obvious collective produced "Edmond de Belamy" and brought it to auction, and ask where authorship sits in each case.
@@ -50,10 +50,10 @@ Make the human choices visible. Generate a dozen images from one prompt with any
 
 ## Explainer
 
-AI Art and Machine Creativity emerged in the 2010s as generative algorithms and neural networks became accessible to artists. Early pioneers like Mario Klingemann used deep learning to explore portraiture and abstraction, while projects like Google's Deep Dream (2015) and the Obvious collective's "Edmond de Belamy" (2018) brought algorithmic creativity into mainstream cultural discourse. The latter's $432,500 Christie's sale sparked debates about authenticity, authorship, and value in AI-generated work.
+AI Art and Machine Creativity became a wide practice in the 2010s as generative algorithms and neural networks became accessible to artists, though Harold Cohen's drawing program AARON dates from the early 1970s. Early pioneers like Mario Klingemann used deep learning to explore portraiture and abstraction, while projects like Google's Deep Dream (2015) and the Obvious collective's "Edmond de Belamy" (2018) brought algorithmic creativity into mainstream cultural discourse. The latter's $432,500 Christie's sale sparked debates about authenticity, authorship, and value in AI-generated work.
 
 The field challenges traditional notions of artistic intention and skill. Rather than manual execution, AI artists engineer systems—selecting datasets, architectures, and parameters that shape outputs. This shifts artmaking toward curation and prompt-crafting, with practitioners like Refik Anadol creating immersive installations driven by generative models trained on architectural or natural imagery. The labor is cognitive rather than manual, yet raises questions: Does the algorithm "create," or does the artist merely orchestrate possibility spaces?
 
-Critical debates center on several tensions. Copyright and training data ethics matter enormously—generative models trained on millions of images raise questions about unauthorized appropriation of artists' work (evidenced in the 2023 Stability AI lawsuits). Aesthetic and epistemological questions persist: Can computational systems generate genuinely novel forms, or only remixes of training data? How do we evaluate aesthetic value when the creator is a mathematical function?
+Critical debates center on several tensions. Copyright and training data ethics matter enormously—generative models trained on millions of images raise questions about unauthorized appropriation of artists' work (the subject of lawsuits filed against Stability AI in 2023). Aesthetic and epistemological questions persist: Can computational systems generate genuinely novel forms, or only remixes of training data? How do we evaluate aesthetic value when the creator is a mathematical function?
 
 AI Art also intersects with labor, embodiment, and experience. Digital platforms deploy AI for image synthesis and recommendation, making artistic practice increasingly algorithmic. Yet human choices remain central: artists select tools, curate datasets, interpret outputs, and decide what constitutes a finished work. The practice thus represents not human replacement but expansion—new possibility spaces for artistic exploration.

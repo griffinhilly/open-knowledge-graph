@@ -20,7 +20,7 @@ status: validated
 # Augmented Reality in Art
 
 ## Core Idea
-Augmented Reality in Art is a significant practice in contemporary art.
+Augmented reality art overlays digital images, sound or animation on a live view of the physical world, usually through a phone camera or a headset. Because the real place stays in view, the site becomes part of the work, and the same piece can mean different things in different places. The practice raises questions about who may add layers to shared public space and what the viewer's device records in return.
 
 ## How It's Best Learned
 Try a location-based AR artwork on a phone, or place a 3D object at a familiar spot with a free AR app. Note what appears on screen that the artist did not make: the street, passers-by, the weather and light. Then compare the AR piece with a VR work and with a mural at the same site, and ask what each does with the real place.
@@ -61,10 +61,10 @@ Try a location-based AR artwork on a phone, or place a 3D object at a familiar s
 
 ## Explainer
 
-Augmented Reality (AR) art emerged in the 2010s as smartphone ubiquity and accessible AR frameworks (ARKit, ARCore) enabled artists to layer digital content onto physical spaces. Unlike virtual reality, which creates fully immersive environments, AR overlays graphics, animations, and interactive elements onto live camera feeds, creating hybrid experiences that maintain awareness of physical surroundings. Early practitioners like Jon Cates and Tamiko Thiel experimented with location-based AR to blend art history, archival memory, and physical geography—Thiel's "Trans[Code]" (2011) explores queer identity across virtual and actual spaces in Second Life and AR.
+Augmented Reality (AR) art emerged in the 2010s as smartphone ubiquity, AR apps and, later, frameworks such as Apple's ARKit and Google's ARCore enabled artists to layer digital content onto physical spaces. Unlike virtual reality, which creates fully immersive environments, AR overlays graphics, animations, and interactive elements onto live camera feeds, creating hybrid experiences that maintain awareness of physical surroundings. Early practitioners like Tamiko Thiel experimented with location-based AR, anchoring virtual works to specific real sites.
 
 AR's technical affordances enable several distinct artistic approaches. Location-based works respond to specific sites: an AR app might trigger digital sculptures at historical locations or layer alternative narratives onto built environments. Body-tracking AR allows artists to augment the human form (digital clothing, projected anatomies). Interactive AR installations merge physical spaces with digital participation—visitors' phones become instruments for revealing hidden digital layers within gallery or public spaces. This distributed interface differs from traditional video art by requiring active audience navigation and device mediation.
 
-Critically, AR raises questions about perception, space, and presence. If digital elements are superimposed onto shared physical reality, what becomes of unaugmented vision? Does AR's seamless overlay obscure its own mediation—does it hide the labor of rendering, data collection, and framings embedded in seemingly transparent augmentation? Artists like Stephanie Dinkins and Tina Rivers Ryan engage these questions, examining how AR and computer vision encode bias and whose "reality" gets augmented.
+Critically, AR raises questions about perception, space, and presence. If digital elements are superimposed onto shared physical reality, what becomes of unaugmented vision? Does AR's seamless overlay obscure its own mediation—does it hide the labor of rendering, data collection, and framings embedded in seemingly transparent augmentation? Some artists engage these questions, examining how AR and computer vision encode bias and whose "reality" gets augmented.
 
 Practically, AR art also addresses accessibility and democratization. Apps distribute work beyond gallery walls; smartphone ubiquity reduces equipment barriers compared to VR. Yet this accessibility coexists with data extraction—location services, camera access, and device identification create surveillance infrastructure artists must navigate. Contemporary AR practices thus balance formal innovation against critical examination of technological power.

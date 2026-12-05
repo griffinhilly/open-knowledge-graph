@@ -65,7 +65,7 @@ Visit an installation, or study its floor plan and a walk-through video, and map
 
 ## Explainer
 
-Installation art creates immersive environments that transform a space. Rather than creating discrete objects, installation artists redesign the entire room or landscape. Viewers enter the artwork and experience it with their bodies. Key characteristics include site-specificity, immersion, phenomenological engagement, and often ephemerality. Artists manipulate light and perception, allowing viewers to move through transformed spaces. The artwork is the lived experience of entering and moving through the environment.
+Installation art creates immersive environments that transform a space. Rather than creating discrete objects, installation artists redesign the entire room or landscape. Viewers enter the artwork and experience it with their bodies. Key characteristics include immersion, phenomenological engagement, and often site-specificity and ephemerality. Artists manipulate light and perception, allowing viewers to move through transformed spaces. The artwork is the lived experience of entering and moving through the environment.
 
 The practice grew in the 1960s and 1970s, as artists working with environments, Happenings, minimalism and conceptual art moved beyond the single object. Conceptual art's shift from object to idea helped, since an installation's meaning often lies in the experience and context it creates. There were earlier precedents: Kurt Schwitters's Merzbau, a sculptural reshaping of rooms in his house in Hanover begun in the 1920s, is often cited as one.
 

@@ -1,0 +1,338 @@
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/ai-art-machine-creativity.md b/domains/arts-and-aesthetics/contemporary-art-new-media/ai-art-machine-creativity.md
+index 2b7afa8b9..d0a4c6f77 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/ai-art-machine-creativity.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/ai-art-machine-creativity.md
+@@ -22,7 +22,7 @@ status: validated
+ # AI Art and Machine Creativity
+ 
+ ## Core Idea
+-AI Art and Machine Creativity is a significant practice in contemporary art.
++AI art uses machine-learning systems, such as neural networks trained on large collections of images or text, to produce or shape artworks. The artist chooses or builds the system, guides it with data and prompts, and selects which outputs to show. The practice raises the question of where authorship and creativity lie when a trained model produces the image.
+ 
+ ## How It's Best Learned
+ Make the human choices visible. Generate a dozen images from one prompt with any image model, then list each decision a person made: the prompt wording, the settings, which outputs were kept, and how one was titled and shown. Compare that list with how the Obvious collective produced "Edmond de Belamy" and brought it to auction, and ask where authorship sits in each case.
+@@ -50,10 +50,10 @@ Make the human choices visible. Generate a dozen images from one prompt with any
+ 
+ ## Explainer
+ 
+-AI Art and Machine Creativity emerged in the 2010s as generative algorithms and neural networks became accessible to artists. Early pioneers like Mario Klingemann used deep learning to explore portraiture and abstraction, while projects like Google's Deep Dream (2015) and the Obvious collective's "Edmond de Belamy" (2018) brought algorithmic creativity into mainstream cultural discourse. The latter's $432,500 Christie's sale sparked debates about authenticity, authorship, and value in AI-generated work.
++AI Art and Machine Creativity became a wide practice in the 2010s as generative algorithms and neural networks became accessible to artists, though Harold Cohen's drawing program AARON dates from the early 1970s. Early pioneers like Mario Klingemann used deep learning to explore portraiture and abstraction, while projects like Google's Deep Dream (2015) and the Obvious collective's "Edmond de Belamy" (2018) brought algorithmic creativity into mainstream cultural discourse. The latter's $432,500 Christie's sale sparked debates about authenticity, authorship, and value in AI-generated work.
+ 
+ The field challenges traditional notions of artistic intention and skill. Rather than manual execution, AI artists engineer systems—selecting datasets, architectures, and parameters that shape outputs. This shifts artmaking toward curation and prompt-crafting, with practitioners like Refik Anadol creating immersive installations driven by generative models trained on architectural or natural imagery. The labor is cognitive rather than manual, yet raises questions: Does the algorithm "create," or does the artist merely orchestrate possibility spaces?
+ 
+-Critical debates center on several tensions. Copyright and training data ethics matter enormously—generative models trained on millions of images raise questions about unauthorized appropriation of artists' work (evidenced in the 2023 Stability AI lawsuits). Aesthetic and epistemological questions persist: Can computational systems generate genuinely novel forms, or only remixes of training data? How do we evaluate aesthetic value when the creator is a mathematical function?
++Critical debates center on several tensions. Copyright and training data ethics matter enormously—generative models trained on millions of images raise questions about unauthorized appropriation of artists' work (the subject of lawsuits filed against Stability AI in 2023). Aesthetic and epistemological questions persist: Can computational systems generate genuinely novel forms, or only remixes of training data? How do we evaluate aesthetic value when the creator is a mathematical function?
+ 
+ AI Art also intersects with labor, embodiment, and experience. Digital platforms deploy AI for image synthesis and recommendation, making artistic practice increasingly algorithmic. Yet human choices remain central: artists select tools, curate datasets, interpret outputs, and decide what constitutes a finished work. The practice thus represents not human replacement but expansion—new possibility spaces for artistic exploration.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/appropriation-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/appropriation-art.md
+index be00f88b9..be66eba70 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/appropriation-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/appropriation-art.md
+@@ -22,7 +22,7 @@ status: validated
+ # Appropriation Art
+ 
+ ## Core Idea
+-Appropriation Art is a significant practice in contemporary art.
++Appropriation art takes existing images, objects or texts and presents them, often with little change, as part of a new work. The borrowing is meant to be recognized, because the meaning comes from the change of author, setting or frame. Sherrie Levine's rephotographs of Walker Evans's pictures (1981) are a standard example. The practice asks what originality and authorship mean when the artist's main act is choosing and reframing.
+ 
+ ## How It's Best Learned
+ Put each work beside its source. Set Sherrie Levine's rephotographs of Walker Evans's pictures next to the originals, and ask what changed when the author's name, date and setting changed while the image stayed the same. Then place a few other cases on a line running from homage to critique to copying, and justify where each one falls.
+@@ -49,10 +49,10 @@ Put each work beside its source. Set Sherrie Levine's rephotographs of Walker Ev
+   answer: "Appropriation art is intentional and transparent, often framed within an art context where viewers can engage with the critique or commentary."
+   explanation: "The artistic context matters. Appropriation art is meant to be recognized as such, making the borrowed nature part of the meaning."
+ 
+-- question: "True or false: Appropriation art celebrates the original artwork."
++- question: "True or false: Appropriation art always celebrates the work it borrows from."
+   type: true-false
+   answer: false
+-  explanation: "Appropriation art often critiques, recontextualizes, or challenges the original through transformation."
++  explanation: "Some appropriation is homage, but much of it critiques, recontextualizes, or challenges the original through transformation."
+ 
+ - question: "Name one way an artist might appropriate an existing image to create new meaning."
+   type: short-answer
+@@ -67,6 +67,6 @@ Appropriation Art emerged prominently in the 1980s as artists began systematical
+ 
+ Appropriation operates through strategic recontextualization. By taking images from advertising, art history, pornography, or news media and removing or altering their original framing, artists expose hidden ideologies within seemingly neutral images. Levine's appropriation of Evans isn't theft but a philosophical statement: if an image can be rephotographed identically, where does originality lie? Kruger's layered text subverts consumer culture's visual language. The work's meaning emerges from the act of displacement and critical framing, not the original artifact.
+ 
+-The practice generates ongoing legal and ethical debates. Copyright holders sometimes challenge appropriationists; courts have occasionally sided with appropriators (the Fair Use doctrine permits transformative use). Yet appropriation also raises accountability questions: Who is being appropriated? Does appropriating marginalized communities' imagery without permission repeat colonial extraction? Contemporary appropriationists increasingly address these concerns through citation, collaboration, and compensation models.
++The practice generates ongoing legal and ethical debates. Copyright holders sometimes challenge appropriationists; courts have occasionally sided with appropriators (US fair use doctrine can protect transformative use, though it is one factor among several). Yet appropriation also raises accountability questions: Who is being appropriated? Does appropriating marginalized communities' imagery without permission repeat colonial extraction? Some contemporary artists address these concerns through citation, collaboration, and compensation.
+ 
+ Appropriation remains vital because it exposes how meaning is constructed and circulated in image-saturated culture. Rather than creating from scratch, appropriationists engineer critical encounters between existing materials and new contexts, revealing what those images conceal about power, desire, and authorship.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/art-and-technology-convergence.md b/domains/arts-and-aesthetics/contemporary-art-new-media/art-and-technology-convergence.md
+index 14f3b0d95..837f76222 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/art-and-technology-convergence.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/art-and-technology-convergence.md
+@@ -22,7 +22,7 @@ status: validated
+ # Art and Technology Convergence
+ 
+ ## Core Idea
+-Art and Technology Convergence is a significant practice in contemporary art.
++Art and technology convergence names the work of artists who take up new technologies, from television and robotics to biotechnology and software, as both medium and subject. Such work tests what a technology can make and also shows how it shapes perception, labor and power. Nam June Paik's television and video works of the 1960s are an early landmark. Its central question is whether art serves a technology's promises or holds them up for scrutiny.
+ 
+ ## How It's Best Learned
+ Build a timeline that pairs each new technology with an artwork that used it, such as television and video with Nam June Paik or genetic engineering with Eduardo Kac's transgenic work. For each pair, ask whether the technology is the artist's tool, subject, or both. Then pick one obsolete device, such as a cathode-ray TV, and describe what a work loses when shown on its replacement.
+@@ -58,10 +58,10 @@ Build a timeline that pairs each new technology with an artwork that used it, su
+ 
+ ## Explainer
+ 
+-Art and Technology Convergence emerged across the late 20th century as artists began systematically engaging technological systems—not merely as tools for traditional art-making but as conceptual and material subjects. Early figures like Nam June Paik (video art, 1960s) and Ben Laposky (oscillons, light art) treated technology as a medium itself, exploring its aesthetic and philosophical possibilities. Subsequent movements expanded this: kinetic sculpture (Calder), sound art (Alvin Lucier), surveillance-based work (Hasan Elahi), and biotechnology interventions (Eduardo Kac's transgenic art) each represent distinct technological engagements.
++Art and Technology Convergence grew across the 20th century as artists began systematically engaging technological systems—not merely as tools for traditional art-making but as conceptual and material subjects. Early figures like Nam June Paik (video art, 1960s) and Ben Laposky (oscilloscope images, 1950s) treated technology as a medium itself, exploring its aesthetic and philosophical possibilities. Other strands widened this: kinetic machine sculpture (Jean Tinguely), sound art (Alvin Lucier), surveillance-based work (Hasan Elahi), and biotechnology interventions (Eduardo Kac's transgenic art) each represent distinct technological engagements.
+ 
+ The convergence operates on multiple registers. Aesthetically, artists explore technology's visual and sonic possibilities—LED installations, immersive video environments, algorithmic animation. Conceptually, they investigate how technologies shape perception, labor, and social relations: drone art questions surveillance and drone warfare; bioart challenges distinctions between natural and artificial; net.art interrogates internet protocols and digital culture. Politically, artists like Shu Lea Cheang address technological infrastructure's role in reproducing inequality and exclusion.
+ 
+-Media archaeology represents a critical approach within art-technology work. Rather than celebrating innovation, practitioners like Wolfgang Ernst and Zoe Sutherland examine obsolescence, preservation, and the cultural politics of technological change. They may resuscitate abandoned technologies (16mm film, early computing) to question narratives of progress and to reveal layers of meaning embedded in technological systems themselves.
++Media archaeology represents a critical approach within art-technology work. Rather than celebrating innovation, media theorists such as Wolfgang Ernst, and artists who share their concerns, examine obsolescence, preservation, and the cultural politics of technological change. Artists may resuscitate abandoned technologies (16mm film, early computing) to question narratives of progress and to reveal layers of meaning embedded in technological systems themselves.
+ 
+ The field encompasses diverse materials: robotics (Leonel Moura's swarm robots), biotechnology (Oron Catts's tissue engineering), surveillance apparatus, industrial systems, and renewable energy infrastructure. What unites these practices is reflexivity—artists foreground how technology structures experience and knowledge rather than remaining transparent in the background. This critical engagement continues as AI, climate technology, and biotech accelerate, demanding artistic scrutiny of their cultural and ecological implications.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/art-market-economics.md b/domains/arts-and-aesthetics/contemporary-art-new-media/art-market-economics.md
+index 1a5754547..1398ad6e8 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/art-market-economics.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/art-market-economics.md
+@@ -20,7 +20,7 @@ status: validated
+ # Art Market Economics and Circulation
+ 
+ ## Core Idea
+-Art Market Economics and Circulation is a significant practice in contemporary art.
++The art market is the system of galleries, dealers, auction houses, fairs and collectors that prices and circulates artworks. Galleries sell new work in the primary market, and dealers and auction houses resell it in the secondary market. The central tension is between price and artistic value: market success shapes reputations and museum attention, yet a high price does not settle a work's importance.
+ 
+ ## How It's Best Learned
+ Follow one artwork through the market. Trace a painting from the studio to its first sale through a gallery (the primary market) and then to a resale at auction (the secondary market), noting who sets the price and who takes a cut at each step. Then compare an artist's auction record with their place in museum collections to see where price and reputation diverge.
+@@ -60,6 +60,6 @@ Contemporary art's market mechanics have become inseparable from artistic practi
+ 
+ The market operates through several mechanisms that shape artistic creation and institutional priorities. Speculative investment has grown dramatically: some art-price indices suggest contemporary art has outpaced stock markets in recent decades, though economists dispute such figures, and the prospect has attracted hedge funds and wealth managers. This financialization inflates prices for established names while creating gatekeeping around emerging artists—access to gallery representation, fair participation, and collector attention concentrate in hands of elite dealers. Artists from underrepresented communities often face steeper barriers to market entry, reproduction of existing power structures through commercial mechanisms.
+ 
+-Galleries function as curatorial filters and value-producers. By representing an artist, a prestigious gallery signals market potential and cultural legitimacy. Art fairs (Art Basel, Frieze, Art Fair Tokyo) create concentrated viewing platforms where dealers acquire inventory, and collectors build status through acquisition. Museums, nominally separate from markets, respond to market pressures: collecting living artists signals relevance; exhibiting commercially successful work becomes culturally validated.
++Galleries function as curatorial filters and value-producers. By representing an artist, a prestigious gallery signals market potential and cultural legitimacy. Art fairs (Art Basel, Frieze, Art Fair Tokyo) create concentrated viewing platforms where dealers show and sell work, and collectors build status through acquisition. Museums, nominally separate from markets, respond to market pressures: collecting living artists signals relevance; exhibiting commercially successful work becomes culturally validated.
+ 
+-Contemporary artists navigate these dynamics variously—some embrace market engagement as creative practice (Koons, Gagosian-stable artists), others strategically resist commodification through ephemeral, site-specific, or community-based work. Digital platforms (Instagram, NFT marketplaces) have democratized visibility but introduced new speculative bubbles. Understanding art market economics thus requires examining how commercial incentives shape what gets made, who gets seen, and what counts as culturally significant.
++Contemporary artists navigate these dynamics variously—some embrace market engagement as creative practice (Jeff Koons), others strategically resist commodification through ephemeral, site-specific, or community-based work. Digital platforms (Instagram, NFT marketplaces) have widened visibility for some artists and fed new speculative booms, such as the NFT surge of 2021. Understanding art market economics thus requires examining how commercial incentives shape what gets made, who gets seen, and what counts as culturally significant.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/augmented-reality-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/augmented-reality-art.md
+index 70f622d64..42338609f 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/augmented-reality-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/augmented-reality-art.md
+@@ -20,7 +20,7 @@ status: validated
+ # Augmented Reality in Art
+ 
+ ## Core Idea
+-Augmented Reality in Art is a significant practice in contemporary art.
++Augmented reality art overlays digital images, sound or animation on a live view of the physical world, usually through a phone camera or a headset. Because the real place stays in view, the site becomes part of the work, and the same piece can mean different things in different places. The practice raises questions about who may add layers to shared public space and what the viewer's device records in return.
+ 
+ ## How It's Best Learned
+ Try a location-based AR artwork on a phone, or place a 3D object at a familiar spot with a free AR app. Note what appears on screen that the artist did not make: the street, passers-by, the weather and light. Then compare the AR piece with a VR work and with a mural at the same site, and ask what each does with the real place.
+@@ -61,10 +61,10 @@ Try a location-based AR artwork on a phone, or place a 3D object at a familiar s
+ 
+ ## Explainer
+ 
+-Augmented Reality (AR) art emerged in the 2010s as smartphone ubiquity and accessible AR frameworks (ARKit, ARCore) enabled artists to layer digital content onto physical spaces. Unlike virtual reality, which creates fully immersive environments, AR overlays graphics, animations, and interactive elements onto live camera feeds, creating hybrid experiences that maintain awareness of physical surroundings. Early practitioners like Jon Cates and Tamiko Thiel experimented with location-based AR to blend art history, archival memory, and physical geography—Thiel's "Trans[Code]" (2011) explores queer identity across virtual and actual spaces in Second Life and AR.
++Augmented Reality (AR) art emerged in the 2010s as smartphone ubiquity and accessible AR frameworks (ARKit, ARCore) enabled artists to layer digital content onto physical spaces. Unlike virtual reality, which creates fully immersive environments, AR overlays graphics, animations, and interactive elements onto live camera feeds, creating hybrid experiences that maintain awareness of physical surroundings. Early practitioners like Tamiko Thiel experimented with location-based AR to blend art history, archival memory, and physical geography.
+ 
+ AR's technical affordances enable several distinct artistic approaches. Location-based works respond to specific sites: an AR app might trigger digital sculptures at historical locations or layer alternative narratives onto built environments. Body-tracking AR allows artists to augment the human form (digital clothing, projected anatomies). Interactive AR installations merge physical spaces with digital participation—visitors' phones become instruments for revealing hidden digital layers within gallery or public spaces. This distributed interface differs from traditional video art by requiring active audience navigation and device mediation.
+ 
+-Critically, AR raises questions about perception, space, and presence. If digital elements are superimposed onto shared physical reality, what becomes of unaugmented vision? Does AR's seamless overlay obscure its own mediation—does it hide the labor of rendering, data collection, and framings embedded in seemingly transparent augmentation? Artists like Stephanie Dinkins and Tina Rivers Ryan engage these questions, examining how AR and computer vision encode bias and whose "reality" gets augmented.
++Critically, AR raises questions about perception, space, and presence. If digital elements are superimposed onto shared physical reality, what becomes of unaugmented vision? Does AR's seamless overlay obscure its own mediation—does it hide the labor of rendering, data collection, and framings embedded in seemingly transparent augmentation? Some artists engage these questions, examining how AR and computer vision encode bias and whose "reality" gets augmented.
+ 
+ Practically, AR art also addresses accessibility and democratization. Apps distribute work beyond gallery walls; smartphone ubiquity reduces equipment barriers compared to VR. Yet this accessibility coexists with data extraction—location services, camera access, and device identification create surveillance infrastructure artists must navigate. Contemporary AR practices thus balance formal innovation against critical examination of technological power.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/bioart-living-systems.md b/domains/arts-and-aesthetics/contemporary-art-new-media/bioart-living-systems.md
+index f5a071901..9e93c03ae 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/bioart-living-systems.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/bioart-living-systems.md
+@@ -20,7 +20,7 @@ status: validated
+ # Bioart and Living Systems
+ 
+ ## Core Idea
+-Bioart and Living Systems is a significant practice in contemporary art.
++Bioart uses living organisms, tissues or biological processes as the material of the artwork. Bacteria, cell cultures, plants, fungi and genetically modified animals grow, change and die, so part of the work lies outside the artist's control. Eduardo Kac's "GFP Bunny" (2000), built around a fluorescent rabbit, is a widely discussed case. Such work raises the question of what artists and audiences owe the living things used in art.
+ 
+ ## How It's Best Learned
+ Sort examples by what the living material does. For Eduardo Kac's "GFP Bunny" (2000) and the Tissue Culture & Art Project's grown tissue sculptures, ask whether the organism is the subject, the medium or a collaborator, and what care it needs to stay alive. A time-lapse of mold or bacterial colonies spreading on a dish shows how much of the final form the organism decides.
+@@ -54,8 +54,8 @@ Sort examples by what the living material does. For Eduardo Kac's "GFP Bunny" (2
+ 
+ Bioart emerged in the 1990s-2000s as artists gained access to biotechnological tools and began using living organisms or biological processes as direct artistic material rather than mere subject matter. Eduardo Kac, a pioneering figure, created transgenic art—most famously "GFP Bunny" (2000), a fluorescent rabbit produced through genetic engineering. Oron Catts and Ionat Zurr's Tissue Culture & Art Project grows mammalian cells into forms and environments, creating living sculptures that raise profound questions about life, growth, death, and embodiment. These works transform biology from passive object of observation into active artistic medium.
+ 
+-Bioart encompasses diverse practices beyond genetic engineering. Some artists cultivate bacterial colonies (Sonja Bäumel), create photosynthetic installations (Philips Bloom project), or engineer organisms to respond to environmental conditions. Mycelial networks and fungal growth inspire works exploring non-hierarchical biological systems. Moss and lichen art revives slow, resilient life forms as alternatives to industrial aesthetics. Fermentation art (Neri Oxman's bacterial cellulose experiments) merges biological production with design. Each approach positions living systems as creative agents rather than inert materials, challenging the human artist's authorial monopoly.
++Bioart encompasses diverse practices beyond genetic engineering. Some artists cultivate bacterial colonies (Sonja Bäumel), create photosynthetic installations, or engineer organisms to respond to environmental conditions. Mycelial networks and fungal growth inspire works exploring non-hierarchical biological systems. Moss and lichen art revives slow, resilient life forms as alternatives to industrial aesthetics. Fermentation-based design (Suzanne Lee's BioCouture garments grown from bacterial cellulose) merges biological production with design. Each approach positions living systems as creative agents rather than inert materials, challenging the human artist's authorial monopoly.
+ 
+-Ethically, bioart generates controversy precisely because it blurs boundaries between art, science, and life. Using animals in transgenic works raises animal welfare questions; cultivating tissues in vitro interrogates when organisms deserve ethical consideration; engineering bacteria weaponizes natural systems for aesthetic effect. These tensions are productive—bioartists don't avoid ethics but make them explicit. Some work with institutional ethics review; others embrace the provocative nature of biotechnological intervention.
++Ethically, bioart generates controversy precisely because it blurs boundaries between art, science, and life. Using animals in transgenic works raises animal welfare questions; cultivating tissues in vitro interrogates when organisms deserve ethical consideration; engineering bacteria raises biosafety questions. These tensions are productive—bioartists don't avoid ethics but make them explicit. Some work with institutional ethics review; others embrace the provocative nature of biotechnological intervention.
+ 
+ Conceptually, bioart challenges Western philosophical divisions between nature and culture, life and death, art and non-art. By making biological processes visible and interactive, bioartists reveal how life is always already engineered (through medicine, agriculture, genetic manipulation). Contemporary climate and extinction crises have amplified bioart's relevance—artists increasingly document endangered ecosystems or create regenerative living artworks that participate in ecological restoration.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/curatorial-practice.md b/domains/arts-and-aesthetics/contemporary-art-new-media/curatorial-practice.md
+index c939c3f96..9120d997d 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/curatorial-practice.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/curatorial-practice.md
+@@ -20,7 +20,7 @@ status: validated
+ # Curatorial Practice and Exhibition Design
+ 
+ ## Core Idea
+-Curatorial Practice and Exhibition Design is a significant practice in contemporary art.
++Curatorial practice is the work of selecting, grouping, sequencing and presenting artworks, along with the labels, layout and lighting that frame them. Harald Szeemann's exhibitions of the late 1960s and 1970s helped establish the curator as an author whose shows make arguments. The central tension is how far a curator's framing should shape what a work means, and whose interests that framing serves.
+ 
+ ## How It's Best Learned
+ Curate on paper. Give two groups the same ten artworks; one hangs them as a chronological survey and the other groups them around a theme, and each writes section labels. Comparing the two plans shows how sequence, grouping and text change what a single work seems to mean. Then study the floor plan of a real exhibition and trace the route it asks visitors to take.
+@@ -56,10 +56,10 @@ Curate on paper. Give two groups the same ten artworks; one hangs them as a chro
+ 
+ ## Explainer
+ 
+-Curatorial practice has transformed from a museum support function into a creative and intellectual discipline central to contemporary art. Early curators like Alfred Barr (MoMA) shaped museum collections and shaped what counted as modern; contemporary curators like Hans Ulrich Obrist and Okwui Enwezor make exhibitions that are themselves artistic statements. The curator's role expanded dramatically from collection management to discursive formation—the selection, sequencing, and contextual framing of artworks generates meaning that shapes how audiences understand contemporary culture. Exhibitions become "artistic projects," not merely displays.
++Curatorial practice has transformed from a museum support function into a creative and intellectual discipline central to contemporary art. Early curators like Alfred Barr (MoMA) shaped museum collections and shaped what counted as modern; contemporary curators like Hans Ulrich Obrist and the late Okwui Enwezor have made exhibitions that are themselves artistic statements. The curator's role expanded dramatically from collection management to discursive formation—the selection, sequencing, and contextual framing of artworks generates meaning that shapes how audiences understand contemporary culture. Exhibitions become "artistic projects," not merely displays.
+ 
+-Exhibition design manifests this power concretely. Spatial arrangement, lighting, wall color, text placement, and architectural interventions all influence viewer experience and interpretation. A dense salon-style hanging creates different viewing than sparse, meditative spacing. Some curators use exhibition design as a polemical tool—light, sound, seating, and digital interfaces embed curatorial arguments about access, attention, and embodied knowledge. The emergence of "curatorial studies" as an academic field (Goldsmiths, Hochschule für Grafik) acknowledges that curatorial practice is now theorized, researched, and taught as a field.
++Exhibition design manifests this power concretely. Spatial arrangement, lighting, wall color, text placement, and architectural interventions all influence viewer experience and interpretation. A dense salon-style hanging creates different viewing than sparse, meditative spacing. Some curators use exhibition design as a polemical tool—light, sound, seating, and digital interfaces embed curatorial arguments about access, attention, and embodied knowledge. The emergence of "curatorial studies" as an academic field (Goldsmiths, Bard College) acknowledges that curatorial practice is now theorized, researched, and taught as a field.
+ 
+-Power dynamics structure contemporary curation. Museum curators working within institutional constraints face pressure to attract audiences and funding; independent curators gain flexibility but lose resources. The "great exhibition" model (Documenta, Venice Biennale) concentrates curatorial authority within celebrated figures whose selections determine visibility for thousands of artists. This raises accountability questions: Whose vision gets amplified? Which communities or aesthetic traditions are marginalized? The emergence of collaborative, community-engaged, and decolonial curation responds to these concerns, distributing authority across multiple voices rather than centralizing power in a single curator's vision.
++Power dynamics structure contemporary curation. Museum curators working within institutional constraints face pressure to attract audiences and funding; independent curators gain flexibility but lose resources. The "great exhibition" model (Documenta, Venice Biennale) concentrates curatorial authority within celebrated figures whose selections strongly affect which artists gain visibility. This raises accountability questions: Whose vision gets amplified? Which communities or aesthetic traditions are marginalized? The emergence of collaborative, community-engaged, and decolonial curation responds to these concerns, distributing authority across multiple voices rather than centralizing power in a single curator's vision.
+ 
+ Contemporary curators increasingly engage archive work, institutional critique, and activism. Exhibitions address histories of colonialism, gender exclusion, and economic exploitation within cultural institutions themselves. This reflexive practice acknowledges that exhibitions and museums are never neutral spaces but sites where power, access, and knowledge production are actively contested.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/digital-art-foundations.md b/domains/arts-and-aesthetics/contemporary-art-new-media/digital-art-foundations.md
+index 85f542453..9b52f2dcc 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/digital-art-foundations.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/digital-art-foundations.md
+@@ -46,7 +46,7 @@ Make one simple image three ways: with a paint program, with a few lines of code
+   answer: "Because the artist may not have complete control over the final outcome. Some outputs may surprise or differ from the artist's intention, raising questions about who or what is responsible for the creative choices."
+   explanation: "This differs from traditional media where the artist typically controls each decision. Generative art involves a collaboration between human intention and computational process."
+ 
+-- question: "True or false: Because digital art has no original, ownership and authenticity matter less in digital art than in traditional painting."
++- question: "True or false: Because digital files can be copied perfectly, ownership and authenticity matter less in digital art than in traditional painting."
+   type: true-false
+   answer: false
+   explanation: "Questions of authenticity and ownership remain important in digital art, though they are negotiated differently. Artist intent, original source code, and limited editions can establish value and authenticity."
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/disability-art-crip-aesthetics.md b/domains/arts-and-aesthetics/contemporary-art-new-media/disability-art-crip-aesthetics.md
+index 855b8a239..6de1bde8f 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/disability-art-crip-aesthetics.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/disability-art-crip-aesthetics.md
+@@ -20,7 +20,7 @@ status: validated
+ # Disability Art and Crip Aesthetics
+ 
+ ## Core Idea
+-Disability Art and Crip Aesthetics is a significant practice in contemporary art.
++Disability art, made mainly by disabled artists, treats disability as an identity, a culture and a subject, resisting older images of tragedy, pity or cure. Crip aesthetics builds access into the work itself: captions, sign language, audio description, rest and flexible timing become part of its form. Its central question is whose bodies, senses and pace art has assumed as normal, and what changes when that assumption is dropped.
+ 
+ ## How It's Best Learned
+ Start from access as artistic material. Compare a work with captions or audio description added afterward by a museum with a work where the artist built captions, sign language or rest into the piece, and discuss how each treats disabled and nondisabled visitors. Then test the idea of "crip time" against a specific work: how fast does it ask you to move, and whom does that pace suit?
+@@ -61,7 +61,7 @@ Start from access as artistic material. Compare a work with captions or audio de
+ 
+ ## Explainer
+ 
+-Disability Art and Crip Aesthetics emerge from disability justice movements and crip theory—intellectual frameworks centering disabled people's experiences, knowledge, and creativity. Rather than depicting disability as tragedy or medical problem, crip aesthetics celebrates disabled existence and challenges ableist assumptions embedded in dominant culture. Figures like Patty Chang, Alice Shintani, and Sunaura Taylor create work that positions disability not as limitation but as distinctive perspective, aesthetic practice, and way of knowing. The movement reclaims "crip" as a proud identity term (similar to reclaimed slurs in queer contexts), refusing shame narratives that have historically surrounded disability representation in art.
++Disability Art and Crip Aesthetics emerge from disability rights and disability justice movements and crip theory—intellectual frameworks centering disabled people's experiences, knowledge, and creativity. Rather than depicting disability as tragedy or medical problem, crip aesthetics celebrates disabled existence and challenges ableist assumptions embedded in dominant culture. Figures like the painters Riva Lehrer and Sunaura Taylor create work that positions disability not as limitation but as distinctive perspective, aesthetic practice, and way of knowing. The movement reclaims "crip" as a proud identity term (similar to reclaimed slurs in queer contexts), refusing shame narratives that have historically surrounded disability representation in art.
+ 
+ Crip aesthetics operates across multiple registers. Formally, disabled artists experiment with accessibility—performances with captions and ASL interpretation; textural works engaging haptic sensation; temporal flexibility honoring fatigue and pain cycles. Conceptually, works interrogate ableism's invisible standards: what bodies count as "normal"? Whose temporality becomes default? Who gets to be publicly visible? Artists like Jillian Weise challenge these normativities through performance, video, and digital work. The practice also foregrounds the politics of disability representation: historically, disabled artists have been sidelined or made into inspiration narratives (inspiration porn) rather than having their work taken seriously.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/feminist-art-contemporary.md b/domains/arts-and-aesthetics/contemporary-art-new-media/feminist-art-contemporary.md
+index 577eab9ff..50a97e4ce 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/feminist-art-contemporary.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/feminist-art-contemporary.md
+@@ -22,7 +22,7 @@ status: validated
+ # Feminist Art and Contemporary Practice
+ 
+ ## Core Idea
+-Feminist Art and Contemporary Practice is a significant practice in contemporary art.
++Feminist art examines how gender shapes art and power: who is pictured and how, who gets trained, shown and collected, and which forms count as art. It became an organized movement around 1970, with landmarks such as Judy Chicago's "The Dinner Party" (1979). Later work took up race, sexuality and class. A central tension runs between celebrating women's histories and questioning the category of gender itself.
+ 
+ ## How It's Best Learned
+ Compare strategies across generations on one problem, women's exclusion from art history. Set Judy Chicago's "The Dinner Party" (1979), which celebrates historical and mythical women, beside a Guerrilla Girls poster that counts women artists and female nudes in a museum. Ask what each method (celebration, statistics, humor) exposes and what it misses. Then apply the same questions to a recent work that addresses gender.
+@@ -65,7 +65,7 @@ Compare strategies across generations on one problem, women's exclusion from art
+ 
+ Feminist art emerged forcefully in the 1970s as artists like Judy Chicago channeled women's liberation movements into cultural production, and in the 1980s Barbara Kruger and the Guerrilla Girls (formed in 1985) carried its critique forward. Chicago's "The Dinner Party" (1979)—a monumental collaborative artwork celebrating historical and mythological women—established feminist art as capacious, rigorously researched, and unapologetically political. The Guerrilla Girls' poster campaigns against museum sexism made institutional exclusion visible and actionable. These foundational practices established feminist art not as a style but as a critical orientation: examining how gender structures representation, labor, visibility, and power across cultural and social systems.
+ 
+-Contemporary feminist art extends across mediums and strategies. Performance work addresses gendered bodies and violence (Heather Dewey-Hagborg's DNA extraction performances); installation explores domestic space and reproductive labor (Alina Szapocznikow's archives); video interrogates surveillance and intimate experience (Martine Syms). The field has expanded to encompass intersectional practices investigating how gender interlocks with race, sexuality, colonialism, and class. Artists like Saya Woolfalk and Beatriz Santiago Muñoz create work that centers multiply-marginalized perspectives rather than centering cisgender white women's experiences as default.
++Contemporary feminist art extends across mediums and strategies. Performance work addresses gendered bodies and violence (Regina José Galindo's performances on violence against women in Guatemala); installation explores domestic space and reproductive labor; video examines how Black women are represented in media and online (Martine Syms). The field has expanded to encompass intersectional practices investigating how gender interlocks with race, sexuality, colonialism, and class. Artists like Saya Woolfalk and Beatriz Santiago Muñoz create work that centers multiply-marginalized perspectives rather than centering cisgender white women's experiences as default.
+ 
+ Formally, feminist art has transformed what counts as legitimate artistic practice. By validating textile, craft, performance, and documentation—forms historically dismissed as feminine, domestic, or non-art—feminist artists expanded art's boundaries. This opened space for women-centered forms of knowledge transmission (workshops, care-based practice, collaborative making) alongside critique of competitive, individualistic art-world structures. Institutional critique within feminist art also exposes gatekeeping: who gets exhibited, collected, and canonized, and along what lines of privilege?
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/generative-art-code.md b/domains/arts-and-aesthetics/contemporary-art-new-media/generative-art-code.md
+index 70c32ed01..c50e1225f 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/generative-art-code.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/generative-art-code.md
+@@ -20,7 +20,7 @@ status: validated
+ # Generative Art and Code-Based Practice
+ 
+ ## Core Idea
+-Generative Art and Code-Based Practice is a significant practice in contemporary art.
++Generative art is made by a system the artist sets in motion, most often a computer program but also written rules or a mechanical process. The artist designs the rules and the range of outcomes, and each run can produce a different result. Some of the first computer-generated drawings were exhibited in 1965 by Georg Nees and Frieder Nake. Its central question is where authorship lies: in the system, in each output, or in the artist's choice among outputs.
+ 
+ ## How It's Best Learned
+ Write a short program in p5.js or Processing that draws shapes at random positions within fixed rules, and run it several times. Then change one rule, such as the range of sizes or the color palette, and compare the two sets of outputs. The exercise separates the artist's decisions (the system) from the chance results (each run), which is where the authorship debate starts.
+@@ -45,7 +45,7 @@ Write a short program in p5.js or Processing that draws shapes at random positio
+ 
+ - question: "What relationship does generative art have with authorship and control?"
+   type: short-answer
+-  answer: "The artist author the system/rules but may not control every outcome. This challenges traditional notions of artistic authorship."
++  answer: "The artist authors the system/rules but may not control every outcome. This challenges traditional notions of artistic authorship."
+   explanation: "The artist creates the algorithm; the computer executes it. This creates a partnership where unexpected results are possible."
+ 
+ - question: "True or false: Generative art is completely random and meaningless."
+@@ -57,10 +57,10 @@ Write a short program in p5.js or Processing that draws shapes at random positio
+ 
+ ## Explainer
+ 
+-Generative art emerged in the 1960s-1970s as artists gained access to computers and began exploring algorithms as creative tools. Early pioneers like Ben Laposky (whose 1950s oscillons, made with an analog oscilloscope, preceded computer art) and Frieder Nake created visual outputs using mathematical functions and computational systems rather than manual control. Contemporary practitioners like Mario Klingemann expand this lineage, using Processing, Python, and JavaScript to generate complex visual systems that respond to parameters, randomness, or real-time data. These practices position code not merely as a tool but as primary creative material—aesthetics, logic, and algorithm become indistinguishable.
++Generative art emerged in the 1960s-1970s as artists gained access to computers and began exploring algorithms as creative tools. Early pioneers like Ben Laposky (whose 1950s oscillons, made with an analog oscilloscope, preceded computer art) and Frieder Nake created visual outputs using mathematical functions and computational systems rather than manual control. Contemporary practitioners such as Casey Reas, a co-creator of the Processing language, expand this lineage, using code to generate complex visual systems that respond to parameters, randomness, or real-time data. These practices position code not merely as a tool but as primary creative material—aesthetics, logic, and algorithm become indistinguishable.
+ 
+-Generative approaches span diverse aesthetic and conceptual directions. Some artists prioritize visual beauty, using noise functions and color theory to create stunning abstract compositions (Andreas Nicolas Fischer's algorithmic paintings). Others emphasize systems thinking, creating works that evolve, learn, or respond dynamically to viewers or environmental inputs (Refik Anadol's architecture-trained neural networks). Network and data-driven projects visualize invisible systems—Twitter conversations, carbon emissions, algorithmic feeds—making abstract systems perceptible through aesthetic form. The practice challenges authorial control: the artist authors the system and parameters, but outcomes may be partially unpredictable, requiring collaboration between human intent and computational execution.
++Generative approaches span diverse aesthetic and conceptual directions. Some artists prioritize visual beauty, using noise functions and color theory to create stunning abstract compositions (Tyler Hobbs's 2021 series "Fidenza"). Others emphasize systems thinking, creating works that evolve, learn, or respond dynamically to viewers or environmental inputs (Refik Anadol's architecture-trained neural networks). Network and data-driven projects visualize invisible systems—Twitter conversations, carbon emissions, algorithmic feeds—making abstract systems perceptible through aesthetic form. The practice challenges authorial control: the artist authors the system and parameters, but outcomes may be partially unpredictable, requiring collaboration between human intent and computational execution.
+ 
+ Theoretically, generative art engages fundamental questions about creativity, intentionality, and meaning-making. If an algorithm generates outputs, who is the author? How much creative agency does the computer possess? These questions connect to broader debates about human and machine creativity—generative art materializes these tensions aesthetically rather than merely theoretically. The field also intersects with artificial intelligence, machine learning, and synthetic media, raising concerns about training data ethics, authenticity, and labor displacement.
+ 
+-Practically, generative art has become democratized through accessible tools (processing, p5.js, TouchDesigner) and open-source communities. Artists without computer science training can engage computational aesthetics; this accessibility has expanded the field beyond elite technical practitioners. Simultaneously, generative art markets have exploded (NFT platforms, digital art sales), raising questions about ownership and reproduction when the artwork is an algorithm or rule-based system rather than a static object.
++Practically, generative art has become democratized through accessible tools (Processing, p5.js, TouchDesigner) and open-source communities. Artists without computer science training can engage computational aesthetics; this accessibility has expanded the field beyond elite technical practitioners. Simultaneously, generative art sales surged on NFT platforms during the 2021 boom, raising questions about ownership and reproduction when the artwork is an algorithm or rule-based system rather than a static object.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/identity-politics-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/identity-politics-art.md
+index 9e5800bf6..4f5ce5120 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/identity-politics-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/identity-politics-art.md
+@@ -20,7 +20,7 @@ status: validated
+ # Identity Politics in Contemporary Art
+ 
+ ## Core Idea
+-Identity Politics in Contemporary Art is a significant practice in contemporary art.
++Identity politics in art names work that examines how categories such as race, gender, sexuality, class and disability are built, pictured and used to distribute power. It came to prominence in the United States and Britain in the 1980s and 1990s, in works such as Fred Wilson's "Mining the Museum" (1992). Its central tension is between affirming a shared identity and questioning whether the category should be fixed at all.
+ 
+ ## How It's Best Learned
+ Read each work as an argument about a category. With Carrie Mae Weems's photographs or Fred Wilson's "Mining the Museum" (1992), ask which category the work questions, who is shown or missing, and which institution is implicated. Then compare a work that celebrates an identity with one that questions how the category was built, and weigh the essentialism critique against each.
+@@ -58,7 +58,7 @@ Read each work as an argument about a category. With Carrie Mae Weems's photogra
+ 
+ Identity politics in art emerged in the 1980s-1990s as artists from historically marginalized communities (Black, Indigenous, queer, immigrant, disabled communities) began interrogating how identity categories are constructed, represented, and used to distribute power and resources. Foundational figures like Carrie Mae Weems (photography exploring race and family), Coco Fusco (performance addressing colonialism and intercultural encounter), and Black Audio Film Collective created work that treated identity not as innate essence but as socially constructed category shaped through representation, institutional inclusion/exclusion, and historical trauma. These artists challenged art historical canons that centered white, heterosexual, male experience as universal while rendering other experiences marginal or invisible.
+ 
+-The practice operates through several strategies. Representation work visibilizes marginalized communities, countering erasure and stereotyping. Conceptual interrogation deconstructs identity categories themselves, revealing their arbitrary construction (Ming Wong's video and textual work on queerness and diaspora). Institutional critique examines how museums and art worlds reproduce exclusion through collecting, display, and attribution practices (Fred Wilson's "Mining the Museum," Michael Asher's site-specific interventions). Performance explores embodied identity and encounters between differently-positioned subjects (James Luna's performances of Native American identity, Tehching Hsieh's endurance and documentation-based practice).
++The practice operates through several strategies. Representation work visibilizes marginalized communities, countering erasure and stereotyping. Conceptual interrogation deconstructs identity categories themselves, revealing their arbitrary construction (Ming Wong's video restagings of classic films, which recast roles across gender, race and language). Institutional critique examines how museums and art worlds reproduce exclusion through collecting, display, and attribution practices (Fred Wilson's "Mining the Museum," the Guerrilla Girls' counts of women and artists of color in museums). Performance explores embodied identity and encounters between differently-positioned subjects (James Luna's performances of Native American identity).
+ 
+ Identity politics art remains contentious and productive. Critics argue it can essentialize identity or reduce art to identity representation; proponents counter that visibility and accountability to community matter when historical erasure has been systematic. Contemporary practitioners navigate these tensions: centering marginalized voices and experiences while maintaining formal and conceptual sophistication; documenting identity while subjecting identity categories to critique; claiming institutional space while refusing institutional co-optation.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/installation-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/installation-art.md
+index 21980929e..413cb0d19 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/installation-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/installation-art.md
+@@ -65,7 +65,7 @@ Visit an installation, or study its floor plan and a walk-through video, and map
+ 
+ ## Explainer
+ 
+-Installation art creates immersive environments that transform a space. Rather than creating discrete objects, installation artists redesign the entire room or landscape. Viewers enter the artwork and experience it with their bodies. Key characteristics include site-specificity, immersion, phenomenological engagement, and often ephemerality. Artists manipulate light and perception, allowing viewers to move through transformed spaces. The artwork is the lived experience of entering and moving through the environment.
++Installation art creates immersive environments that transform a space. Rather than creating discrete objects, installation artists redesign the entire room or landscape. Viewers enter the artwork and experience it with their bodies. Key characteristics include immersion, phenomenological engagement, and often site-specificity and ephemerality. Artists manipulate light and perception, allowing viewers to move through transformed spaces. The artwork is the lived experience of entering and moving through the environment.
+ 
+ The practice grew in the 1960s and 1970s, as artists working with environments, Happenings, minimalism and conceptual art moved beyond the single object. Conceptual art's shift from object to idea helped, since an installation's meaning often lies in the experience and context it creates. There were earlier precedents: Kurt Schwitters's Merzbau, a sculptural reshaping of rooms in his house in Hanover begun in the 1920s, is often cited as one.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/institutional-critique.md b/domains/arts-and-aesthetics/contemporary-art-new-media/institutional-critique.md
+index 37456d95b..9d67b631b 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/institutional-critique.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/institutional-critique.md
+@@ -22,7 +22,7 @@ status: validated
+ # Institutional Critique
+ 
+ ## Core Idea
+-Institutional Critique is a significant practice in contemporary art.
++Institutional critique is art that examines the museums, galleries, markets and funders that frame art, often from inside them. It exposes how these bodies decide what counts as art, who pays for it and whose work is shown. Early works by Hans Haacke and Michael Asher date from around 1970. Its central tension is that a critique staged inside a museum can be absorbed as one more program.
+ 
+ ## How It's Best Learned
+ Treat a museum visit as fieldwork. Note who funded the building and the current show, what the wall labels leave out, and how placement ranks some works above others. Then match your notes to documented works of institutional critique, such as Hans Haacke's investigations of museum funding or Michael Asher's removal of gallery walls, and say which hidden operation each work exposes.
+@@ -63,9 +63,9 @@ Treat a museum visit as fieldwork. Note who funded the building and the current
+ 
+ ## Explainer
+ 
+-Institutional critique emerged in the 1970s-1980s as artists began interrogating how museums, galleries, and art institutions themselves structure meaning, visibility, and power in the art world rather than merely reflecting pre-existing artistic value. Pioneer Michael Asher created site-specific interventions that revealed institutional architecture and power dynamics—removing walls, repositioning lighting, making visible the "neutral" gallery space's constructed nature. Hans Haacke researched corporate funding of museums, exposing the economic interests shaping institutional collecting and exhibition. Andrea Fraser mapped museum protocols and professionalization, treating institutions as cultural systems worthy of artistic investigation rather than neutral containers for art.
++Institutional critique emerged in the late 1960s and 1970s, with a second wave in the late 1980s, as artists began interrogating how museums, galleries, and art institutions themselves structure meaning, visibility, and power in the art world rather than merely reflecting pre-existing artistic value. Pioneer Michael Asher created site-specific interventions that revealed institutional architecture and power dynamics—removing walls, making visible the "neutral" gallery space's constructed nature. Hans Haacke researched corporate funding of museums, exposing the economic interests shaping institutional collecting and exhibition. Andrea Fraser mapped museum protocols and professionalization, treating institutions as cultural systems worthy of artistic investigation rather than neutral containers for art.
+ 
+-Institutional critique operates performatively—artists work within institutions while exposing their operations, creating tension between institutional logic and critical gesture. Marcel Broodthaers created fictional museums examining how institutions legitimize and contain art; Renée Green produced installations interrogating museum archives and exhibition histories; Tonia Parsons-Shanks examines accessibility and disability representation in institutional spaces. These practices reveal institutions as structured by economics, ideology, and power rather than as objective arbiters of cultural value. Museums collect selectively, exhibit hierarchically, and authenticate through attribution—all choices that encode whose stories get told and whose get silenced.
++Institutional critique operates performatively—artists work within institutions while exposing their operations, creating tension between institutional logic and critical gesture. Marcel Broodthaers created fictional museums examining how institutions legitimize and contain art; Renée Green produced installations interrogating museum archives and exhibition histories. These practices reveal institutions as structured by economics, ideology, and power rather than as objective arbiters of cultural value. Museums collect selectively, exhibit hierarchically, and authenticate through attribution—all choices that encode whose stories get told and whose get silenced.
+ 
+ The scope of institutional critique has expanded beyond museums to encompass galleries (profit-driven, speculative), auction houses (price-setting, authentication), art fairs (concentration of wealth), and educational systems (credentialing). Decolonial and post-colonial critiques extend institutional attention to how Western institutions have historically appropriated, exploited, and misrepresented non-Western art and knowledge systems. Disability justice critiques interrogate institutional accessibility (physical, sensory, cognitive) and inclusion. Immigration, labor, and climate critiques examine institutions' complicity in broader systems of exploitation.
+ 
