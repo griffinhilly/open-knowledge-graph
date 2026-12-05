@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Interactive Art Installations is a significant practice in contemporary art.
 
+## How It's Best Learned
+Classify works by what the visitor controls. Try or watch three: one that responds to presence, such as a sensor that triggers light or sound; one where choices change the outcome; and one that invites touch or conversation without electronics. For each, sketch the loop of visitor action, system response and visitor reaction, and ask who set the range of possible outcomes.
+
+## Common Misconceptions
+- Interactive art needs digital technology. (Participation can come from simple invitations to touch, sit, move objects or talk, with no sensors or screens involved.)
+- In interactive art, the visitor becomes the author. (The visitor acts within a system the artist designed, so the artist still sets the range of outcomes and authorship is shared.)
+- Any work a visitor can walk through is interactive. (A work that stays the same whatever the visitor does is immersive but not interactive; interactivity requires the work to change in response to the visitor.)
+
 ## Questions
 
 ```yaml
@@ -44,9 +52,9 @@ Interactive Art Installations is a significant practice in contemporary art.
 
 ## Explainer
 
-Interactive art installations emerged in the 1990s-2000s as artists and technologists began designing immersive environments that respond to viewer presence, movement, touch, or input. Pioneering practitioners like Christa Sommerer and Laurent Mignonneau created early digital interactive works; contemporary artists like Olafur Eliasson (light and environmental installations), James Turrell (perceptual light art), and Studio RAP create expansive installations that shift and respond to viewer participation. These works position viewers not as passive observers of finished artworks but as co-creators whose presence and actions activate, modify, or complete the work. The viewer's embodied participation becomes central to artistic meaning-making.
+Interactive art installations emerged in the 1960s-1970s and spread in the 1990s-2000s as artists and technologists designed immersive environments that respond to viewer presence, movement, touch, or input. Pioneering practitioners like Christa Sommerer and Laurent Mignonneau created early digital interactive works; contemporary artists like Olafur Eliasson (light and environmental installations) and Studio RAP create expansive installations that shift and respond to viewer participation. These works position viewers not as passive observers of finished artworks but as co-creators whose presence and actions activate, modify, or complete the work. The viewer's embodied participation becomes central to artistic meaning-making.
 
-Interactive installations operate across diverse sensory registers. Motion-sensing installations respond to body movement, creating feedback loops between viewer and artwork. Sound installations respond to presence, creating evolving soundscapes shaped by occupancy and acoustic conditions. Immersive projection environments like Refik Anadol's massive generative installations engulf viewers in visual data or simulated spaces. Participatory installations invite touch, collaboration, or collective activity—Marina Abramović's "The Artist Is Present" (2010) created durational encounter between artist and viewers; Tania Bruguera's "El Peso de la Culpa" invites political participation and risk. These diverse approaches share an orientation toward experience, temporality, and the viewer's active role.
+Interactive installations operate across diverse sensory registers. Motion-sensing installations respond to body movement, creating feedback loops between viewer and artwork. Sound installations respond to presence, creating evolving soundscapes shaped by occupancy and acoustic conditions. Immersive projection environments like Refik Anadol's massive generative installations engulf viewers in visual data or simulated spaces. Participatory installations invite touch, collaboration, or collective activity—Marina Abramović's "The Artist Is Present" (2010) created durational encounter between artist and viewers. These diverse approaches share an orientation toward experience, temporality, and the viewer's active role.
 
 Technologically, interactive installations employ sensors, projection, sound, lighting systems, and increasingly AI-powered responsiveness. Yet interactivity isn't exclusively technological—participation can involve simple invitations to sit, touch, move, or choose. What matters is shifting artistic agency from object to system; the artwork becomes an event or process enacted through viewer participation rather than a static thing to be observed. This connects to broader philosophical questions about art's nature: Is the artwork the physical installation, or the temporal experience of encountering it? What happens to artistic authorship when the viewer shapes outcomes?
 

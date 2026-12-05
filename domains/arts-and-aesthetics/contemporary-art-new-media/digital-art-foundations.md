@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 Digital art encompasses artworks created using digital tools and technologies - from computer graphics to interactive media. Understanding digital aesthetics, algorithmic processes, and human-computer interaction is foundational.
 
+## How It's Best Learned
+Make one simple image three ways: with a paint program, with a few lines of code that draw shapes, and by editing a photograph. Critique each with the elements and principles of design you already know, then duplicate each file and try to tell copy from original. The exercise shows which properties of digital media, such as perfect copying, editability and rule-based generation, each method uses.
+
+## Common Misconceptions
+- Digital art takes less skill because the computer does the work. (Software carries out instructions, but composition, color, concept and technical control remain the artist's choices, and many digital techniques take long practice.)
+- Digital art is interactive or animated by definition. (Many digital works are still images, prints or fixed videos; interactivity is one option among several.)
+- Because a digital file can be copied perfectly, ownership and authenticity do not matter. (Artists and collectors still establish authenticity through limited editions, certificates, signed files or source code.)
+
 ## Questions
 
 ```yaml
@@ -57,4 +65,12 @@ Digital art encompasses artworks created using digital tools and technologies - 
 
 ## Explainer
 
-Digital art uses computers, software, and digital technologies as the primary medium. This includes computer-generated imagery, digital video, interactive installations, and generative art. Digital art practice often embraces unique properties of digital media: reproducibility, interactivity, algorithmic processes, and networked distribution. A foundational question is the relationship between human intention and computational process. Digital aesthetics differ from traditional visual art: there is no original, no material decay, and perfect copies can be made indefinitely.
+Digital art uses computers, software, and digital technologies as the primary medium. This includes computer-generated imagery, digital video, interactive installations, and generative art. Digital art practice often embraces unique properties of digital media: reproducibility, interactivity, algorithmic processes, and networked distribution. A foundational question is the relationship between human intention and computational process. Digital aesthetics differ from traditional visual art: perfect copies can be made indefinitely, which unsettles the idea of a single original, and a file does not wear with handling as paint and paper do.
+
+Computer art has roots in the 1960s, when artists and engineers with access to mainframe computers wrote programs that drove pen plotters. The first exhibitions of computer-generated drawings took place in 1965, and the 1968 London exhibition "Cybernetic Serendipity" brought computer art to a wide public. Personal computers, paint software and the internet later put digital tools in the hands of many artists.
+
+It helps to separate digital tools from digital media. Some artists use software to plan or make a work that ends as a physical object, such as an inkjet print, a laser-cut sculpture or a painting based on a digital sketch. Others make works that exist only as files or running programs: a video loop, a website, an app, or an algorithm that draws a new image on every run. The second kind raises new questions about what the artwork is.
+
+The elements and principles of design still apply on screen. Line, shape, value, color and composition work as they do on paper. One difference matters in practice: a screen mixes red, green and blue light additively, while a printer mixes inks subtractively, so colors can shift when a work moves from screen to print.
+
+Perfect copying creates a puzzle for collectors. If every copy is identical, what does a buyer own? Artists answer with limited editions, signed certificates of authenticity, or the sale of a specific installation with its hardware. Blockchain tokens (NFTs) are a recent answer to the same question. A related problem is upkeep: a file copies without loss, but a work also depends on the software, browser or device that runs it, and those go out of date. Museums respond by moving files to new formats or by emulating old systems.

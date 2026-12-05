@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Appropriation Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Put each work beside its source. Set Sherrie Levine's rephotographs of Walker Evans's pictures next to the originals, and ask what changed when the author's name, date and setting changed while the image stayed the same. Then place a few other cases on a line running from homage to critique to copying, and justify where each one falls.
+
+## Common Misconceptions
+- Appropriation art is another name for plagiarism. (Appropriation artists usually make the borrowing obvious, because the meaning depends on viewers recognizing the source, while plagiarism hides its source.)
+- Changing a borrowed image enough always makes it legal. (Copyright outcomes depend on the country and the facts; in US fair use cases, courts weigh several factors, and appropriation artists have both won and lost.)
+- Appropriation began in the 1980s. (Borrowing has a longer history, including Duchamp's readymades and Pop art's use of commercial images; the 1980s made it a central strategy and a subject of theory.)
+
 ## Questions
 
 ```yaml

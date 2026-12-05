@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Postcolonial Art and Contemporary Practice is a significant practice in contemporary art.
 
+## How It's Best Learned
+Pair each artwork with the colonial image or material it answers. Set Yinka Shonibare's figures dressed in Dutch wax-print fabric beside the cloth's history of European manufacture for West African markets, or Lisa Reihana's moving panorama of the Pacific beside the early 19th-century French wallpaper it reworks. Ask who made the original image, for whom, and what the new work changes.
+
+## Common Misconceptions
+- "Postcolonial" means art made after colonial rule ended. (The term names critical engagement with colonialism's continuing effects, so it fits work made anywhere that addresses those legacies.)
+- Postcolonial art is a regional label for art from Africa, Asia or Latin America. (Artists in Europe, North America and diasporas also make postcolonial work, often examining colonial histories inside former colonizing countries.)
+- Decolonizing a museum means hanging more non-Western art. (Adding works is one step; decolonizing also involves provenance research, returning looted objects, sharing authority over interpretation and changing who makes decisions.)
+
 ## Questions
 
 ```yaml
@@ -57,6 +65,6 @@ Postcolonial art practice addresses the ongoing legacies of colonialism—politi
 
 Decolonization in art practice means challenging Western-centered art history, centering non-Western epistemologies and artistic traditions, and addressing institutional structures that reproduce colonial power. This involves concrete actions: museums repatriating looted artifacts to origin communities; institutions diversifying exhibitions, staff, and collecting; artists centering Indigenous knowledge systems and challenging Western representation authority. Postcolonial artists often work biographically from position of diaspora, immigration, or contested belonging—navigating multiple cultural inheritances simultaneously. El Anatsui (Ghanaian sculptor), Coco Fusco (Cuban-American performance artist), and Saidiya Hartman (while primarily theorist, her work on slavery shapes artistic practice) exemplify diverse postcolonial engagements.
 
-The field interrogates representation, ownership, and voice. Whose stories get told? Who has authority to narrate history? Postcolonial artists challenge Western dominance in determining what counts as art, aesthetics, and culture. Some create work directly addressing colonial violence (Cheryl Dunye's video art on slavery, Lisa Reihana's immersive environments on Pacific colonialism); others examine contemporary imperialism, resource extraction, and neocolonial dependencies. The practice extends globally—postcolonial concerns affect Europe, the Americas, Asia, Africa, and everywhere colonialism extended its reach.
+The field interrogates representation, ownership, and voice. Whose stories get told? Who has authority to narrate history? Postcolonial artists challenge Western dominance in determining what counts as art, aesthetics, and culture. Some create work directly addressing colonial violence (Lisa Reihana's immersive environments on Pacific colonialism); others examine contemporary imperialism, resource extraction, and neocolonial dependencies. The practice extends globally—postcolonial concerns affect Europe, the Americas, Asia, Africa, and everywhere colonialism extended its reach.
 
 Contemporary momentum reflects broader institutional pressure: museums face repatriation claims; biennales increasingly feature non-Western artists; decolonial theory influences art education. Yet resistance persists—repatriation movements face legal obstacles; institutional diversification remains incomplete; the art market still privileges Western collectors and established artists over emerging ones from marginalized communities. Postcolonial art practice remains vital precisely because decolonization is incomplete, ongoing work requiring constant institutional and epistemological interrogation.

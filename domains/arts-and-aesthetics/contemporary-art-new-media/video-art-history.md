@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Video Art History and Practice is a significant practice in contemporary art.
 
+## How It's Best Learned
+Ask what video could do that film could not. Watch early works such as Nam June Paik's television pieces or performances recorded straight to tape, looking for instant playback, unedited duration and the monitor as an object in the room. Then point a webcam at a screen showing its own feed to produce video feedback, and compare that live loop with film, which must be developed before anyone sees it.
+
+## Common Misconceptions
+- Video art is the same as experimental film. (They overlap, but early video differed: it could be played back at once without processing, shown live on a monitor and fed back on itself, and artists built work around these traits.)
+- Video art has to be shown on a television set. (Video art has been shown on monitors, projected on walls, spread across multiple channels and built into installations.)
+- Once a video is digitized, it is safe for good. (Files and formats become obsolete, so museums migrate and check them over time and record decisions about display equipment.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ Video Art History and Practice is a significant practice in contemporary art.
 
 Video art emerged in the 1960s when artists gained access to portable video technology, enabling direct documentation of bodies, actions, and temporal processes. Nam June Paik created early video sculptures; Vito Acconci and Bruce Nauman used video to document and investigate the body's relationship to space and camera; Joan Jonas created conceptual video performance works. Video offered artists new possibilities: direct temporal control (unlike film requiring lab processing), live transmission capability, and integration with performance art. The medium also enabled feminist and conceptual artists to work outside traditional art object economy—video documentation of performances, durational actions, and ephemeral interventions could circulate without requiring precious gallery commodities.
 
-Video art encompasses diverse formal and conceptual approaches. Minimal video explorations isolate single elements—feedback loops (Bruce Nauman's "Mapping the Studio"), singular actions (Chantal Akerman's durational video of her mother's apartment). Narrative video cinema (Yvonne Rainer, Hollis Frampton) explores storytelling and cinema's relationship to art. Contemporary video artists create immersive multi-channel installations, algorithmic video, and super-slow motion investigations of phenomena invisible to unaided human perception. Some work engages documentary practices examining social, political, or environmental issues (Ai Weiwei's documentary video work); others pursue purely formal investigations of video's technical properties.
+Video art encompasses diverse formal and conceptual approaches. Minimal video explorations isolate single elements—feedback loops, singular actions (Chantal Akerman's durational video of her mother's apartment). Artists' films by Yvonne Rainer and Hollis Frampton, close neighbors of video art, explore storytelling and cinema's relationship to art. Contemporary video artists create immersive multi-channel installations, algorithmic video, and super-slow motion investigations of phenomena invisible to unaided human perception. Some work engages documentary practices examining social, political, or environmental issues (Ai Weiwei's documentary video work); others pursue purely formal investigations of video's technical properties.
 
 Video's exhibition has shifted dramatically with technological change. Early video art was often shown on monitors or projected; contemporary practice disperses across screens, projected light, architectural integration, and web-based distribution. This democratization has been double-edged: wider access to tools and audiences, but also saturation and rapid technological obsolescence. Digital video files can decay or become unplayable; preservation of video art requires ongoing curation and format migration. Museums now actively preserve video works, but questions remain about authenticity—if a video is preserved as different format than created, is it still the "same" artwork?
 

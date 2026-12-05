@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Sound Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Listen to rooms before listening to works. Record the same clap or spoken phrase in a stairwell and in a carpeted room, and compare how each space colors the sound. Then listen to Alvin Lucier's "I Am Sitting in a Room" (1969), in which a spoken passage is played back into a room and re-recorded again and again until the words dissolve into the room's resonant frequencies.
+
+## Common Misconceptions
+- Sound art is a type of experimental music. (The two overlap, but much sound art is installed in a space, has no set beginning or end, and lets listeners move through it, unlike a typical concert piece.)
+- Silence means the absence of sound. (In John Cage's 4′33″ (1952), the performer plays nothing, and the sounds of the room and audience become the piece.)
+- Sound art is experienced only through the ears. (Many works also involve space, vibration felt in the body, and visual or sculptural elements, such as speakers arranged as objects.)
+
 ## Questions
 
 ```yaml
@@ -50,13 +58,13 @@ Sound Art is a significant practice in contemporary art.
 - question: "How does site and space factor into sound art?"
   type: short-answer
   answer: "The acoustic properties of a space - its dimensions, materials, and how sound travels - are integral to how sound art is experienced and created."
-  explanation: "Sound art is inherently site-specific in how it relates to the environment, unlike recorded music which aims to be independent of location."
+  explanation: "Much sound art is site-specific in how it relates to the environment, unlike recorded music which aims to be independent of location."
 
 ```
 
 ## Explainer
 
-Sound art emerged in the 1960s-1970s as artists began treating sound and listening as primary artistic media rather than secondary accompaniment to visual work. Composers like John Cage and Alvin Lucier experimented with silence, ambient sound, and sonic phenomena; Pauline Oliveros developed Deep Listening practice; Christina Kubisch created electromagnetic sound walks revealing invisible frequency landscapes. These pioneers established sound art as distinct from music—not constrained by melody, harmony, or conventional musicality but investigating sound's acoustic, phenomenological, and spatial dimensions. Contemporary practitioners like Laurie Anderson, Ryoji Ikeda, and the collective Blast Theory create immersive sonic installations, performances, and interventions exploring how sound structures experience and perception.
+Sound art emerged in the 1960s-1970s as artists began treating sound and listening as primary artistic media rather than secondary accompaniment to visual work. Composers like John Cage and Alvin Lucier experimented with silence, ambient sound, and sonic phenomena; Pauline Oliveros developed Deep Listening practice; Christina Kubisch created electromagnetic sound walks revealing invisible frequency landscapes. These pioneers established sound art as distinct from music—not constrained by melody, harmony, or conventional musicality but investigating sound's acoustic, phenomenological, and spatial dimensions. Contemporary practitioners like Laurie Anderson and Ryoji Ikeda create immersive sonic installations, performances, and interventions exploring how sound structures experience and perception.
 
 Sound art explores dimensions beyond musical interest. Artists investigate acoustic phenomena (Bernhard Leitner's acoustic spaces), silence and its absence (Ryoji Ikeda's extreme frequencies at thresholds of perception), environmental soundscapes (soundwalks revealing urban acoustic ecology), and the body's vibrational response to sound. Conceptually, works address surveillance through audio monitoring, labor through sonic documentation, or power through sound production's political economies. Some artists create accessible participatory sound experiences; others deliberately make challenging, discomforting, or incomprehensible sonic environments that resist comfortable consumption.
 

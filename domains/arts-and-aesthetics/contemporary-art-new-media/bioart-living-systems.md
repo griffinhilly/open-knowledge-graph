@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Bioart and Living Systems is a significant practice in contemporary art.
 
+## How It's Best Learned
+Sort examples by what the living material does. For Eduardo Kac's "GFP Bunny" (2000) and the Tissue Culture & Art Project's grown tissue sculptures, ask whether the organism is the subject, the medium or a collaborator, and what care it needs to stay alive. A time-lapse of mold or bacterial colonies spreading on a dish shows how much of the final form the organism decides.
+
+## Common Misconceptions
+- Bioart means artworks that depict cells, DNA or organisms. (Bioart uses living organisms, tissues or biological processes as the material of the work, rather than picturing them.)
+- Bioart always involves genetic engineering. (Many works use unmodified bacteria, fungi, plants or tissue cultures; transgenic work is one strand of the field.)
+- A finished bioart work stays the same, like a sculpture. (Living works grow, change and die, so artists and institutions must feed and maintain them and sometimes decide to end them, which raises practical and ethical questions.)
+
 ## Questions
 
 ```yaml

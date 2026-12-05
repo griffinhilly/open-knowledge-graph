@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Queer Art and Activism is a significant practice in contemporary art.
 
+## How It's Best Learned
+Compare two responses to the AIDS crisis: an activist poster campaign of the late 1980s and Felix Gonzalez-Torres's "Untitled" (Portrait of Ross in L.A.) (1991), a pile of candy from which visitors take pieces, linked to the body of his partner. Ask how each addresses loss, visibility and the public, and why one is direct while the other is coded. Then discuss whether a given work reads as queer through its content, context or stance.
+
+## Common Misconceptions
+- Queer art means any art by LGBTQ+ artists. (The term can name work rooted in LGBTQ+ lives and also a critical stance that questions norms of gender, sexuality and kinship, which may appear in work that depicts no LGBTQ+ people at all.)
+- Queer art is protest art. (Some queer art is openly activist, as in AIDS-era poster campaigns, but much of it is personal, formal or coded, such as abstract works that address loss without naming it.)
+- Queer art began with the AIDS crisis. (Artists expressed same-sex desire and gender variance long before the 1980s, often in coded forms because of censorship and criminalization; the crisis made the work more public and urgent.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ Queer Art and Activism is a significant practice in contemporary art.
 
 ## Explainer
 
-Queer art emerged with political urgency during AIDS crisis of the 1980s-1990s, when artists like ACT UP created graphic public interventions demanding governmental response to epidemic. Artists like Keith Haring, Robert Mapplethorpe, and Felix Gonzalez-Torres created work centering queer desire, community, and loss during years of silence and stigma. "Queer" operates simultaneously as identity category (LGBTQ+ communities) and critical stance—questioning normative assumptions about sexuality, gender, kinship, and desire embedded in culture and institutions. Contemporary queer artists use both terms, with some reclaiming "queer" and others preferring specific identities (lesbian, trans, non-binary, gay). The practice encompasses activist work and intimate, personal, or conceptually sophisticated explorations of queer experience.
+Queer art emerged with political urgency during AIDS crisis of the 1980s-1990s, when the activist group ACT UP and the art collective Gran Fury created graphic public interventions demanding governmental response to epidemic. Artists like Keith Haring, Robert Mapplethorpe, and Felix Gonzalez-Torres created work centering queer desire, community, and loss during years of silence and stigma. "Queer" operates simultaneously as identity category (LGBTQ+ communities) and critical stance—questioning normative assumptions about sexuality, gender, kinship, and desire embedded in culture and institutions. Contemporary queer artists use both terms, with some reclaiming "queer" and others preferring specific identities (lesbian, trans, non-binary, gay). The practice encompasses activist work and intimate, personal, or conceptually sophisticated explorations of queer experience.
 
 Queer art takes multiple forms. Performance art (Allyson Mitchell's durational works, boychick performance collectives) explores embodiment and pleasure outside heteronormative scripts. Video and installation work (Cheryl Dunye's "Watermelon Woman," Ming Wong's multimedia investigations) interrogate representation and archive, revealing exclusions and silences in dominant culture. Relational and community-based work (Tina Takemoto's archival research and exhibitions, Syrus Marcus Ware's organizing) centers queer and trans community histories and futures. Some work is explicitly activist (addressing homelessness, violence, criminalization); other work explores aesthetic and experiential dimensions of queerness without political messaging.
 

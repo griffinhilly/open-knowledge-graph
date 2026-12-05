@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Augmented Reality in Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Try a location-based AR artwork on a phone, or place a 3D object at a familiar spot with a free AR app. Note what appears on screen that the artist did not make: the street, passers-by, the weather and light. Then compare the AR piece with a VR work and with a mural at the same site, and ask what each does with the real place.
+
+## Common Misconceptions
+- AR and VR are the same technology. (VR replaces the user's view with a computer-generated space, while AR overlays digital elements on a live view of the physical world.)
+- AR art needs a headset. (Many AR artworks run on ordinary smartphones through the camera; headsets are one option among several.)
+- In location-based AR, the site is only a backdrop for the digital object. (The meaning often depends on the place, such as its history or who uses it, so the same object anchored elsewhere can mean something different.)
+
 ## Questions
 
 ```yaml

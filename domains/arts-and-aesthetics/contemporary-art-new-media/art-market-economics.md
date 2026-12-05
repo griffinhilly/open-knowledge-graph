@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Art Market Economics and Circulation is a significant practice in contemporary art.
 
+## How It's Best Learned
+Follow one artwork through the market. Trace a painting from the studio to its first sale through a gallery (the primary market) and then to a resale at auction (the secondary market), noting who sets the price and who takes a cut at each step. Then compare an artist's auction record with their place in museum collections to see where price and reputation diverge.
+
+## Common Misconceptions
+- An auction price measures a work's artistic importance. (A price reflects what bidders paid on one day, and it can be shaped by a small pool of buyers, guarantees and marketing; it does not measure historical significance.)
+- Galleries are neutral shops that sell whatever artists bring them. (A gallery that represents an artist usually manages prices, exhibitions and placement with collectors and museums, so its choices shape the artist's market.)
+- Artists earn money every time their work resells. (In many places an artist receives nothing from resales; some jurisdictions, including the EU and UK, have resale-right laws that pay a small percentage on qualifying sales.)
+
 ## Questions
 
 ```yaml
@@ -48,10 +56,10 @@ Art Market Economics and Circulation is a significant practice in contemporary a
 
 ## Explainer
 
-Contemporary art's market mechanics have become inseparable from artistic practice and institutional validation. The primary circuit—galleries, auction houses, collectors, and fairs—determines which artists achieve visibility and economic value. Sotheby's and Christie's, founded in the 18th and 20th centuries respectively, establish benchmarks through price-setting and authentication. A work's provenance, exhibition history, and auction results become signals of cultural importance, shaping how museums and future collectors evaluate art.
+Contemporary art's market mechanics have become inseparable from artistic practice and institutional validation. The primary circuit—galleries, auction houses, collectors, and fairs—determines which artists achieve visibility and economic value. Sotheby's and Christie's, both founded in the 18th century, establish benchmarks through price-setting and authentication. A work's provenance, exhibition history, and auction results become signals of cultural importance, shaping how museums and future collectors evaluate art.
 
-The market operates through several mechanisms that shape artistic creation and institutional priorities. Speculative investment has grown dramatically: contemporary art prices have outpaced stock markets in recent decades, attracting hedge funds and wealth managers. This financialization inflates prices for established names while creating gatekeeping around emerging artists—access to gallery representation, fair participation, and collector attention concentrate in hands of elite dealers. Artists from underrepresented communities often face steeper barriers to market entry, reproduction of existing power structures through commercial mechanisms.
+The market operates through several mechanisms that shape artistic creation and institutional priorities. Speculative investment has grown dramatically: some art-price indices suggest contemporary art has outpaced stock markets in recent decades, though economists dispute such figures, and the prospect has attracted hedge funds and wealth managers. This financialization inflates prices for established names while creating gatekeeping around emerging artists—access to gallery representation, fair participation, and collector attention concentrate in hands of elite dealers. Artists from underrepresented communities often face steeper barriers to market entry, reproduction of existing power structures through commercial mechanisms.
 
-Galleries function as curatorial filters and value-producers. By representing an artist, a prestigious gallery signals market potential and cultural legitimacy. Art fairs (Art Basel, Frieze, ArtFair Tokyo) create concentrated viewing platforms where dealers acquire inventory, and collectors build status through acquisition. Museums, nominally separate from markets, respond to market pressures: collecting living artists signals relevance; exhibiting commercially successful work becomes culturally validated.
+Galleries function as curatorial filters and value-producers. By representing an artist, a prestigious gallery signals market potential and cultural legitimacy. Art fairs (Art Basel, Frieze, Art Fair Tokyo) create concentrated viewing platforms where dealers acquire inventory, and collectors build status through acquisition. Museums, nominally separate from markets, respond to market pressures: collecting living artists signals relevance; exhibiting commercially successful work becomes culturally validated.
 
 Contemporary artists navigate these dynamics variously—some embrace market engagement as creative practice (Koons, Gagosian-stable artists), others strategically resist commodification through ephemeral, site-specific, or community-based work. Digital platforms (Instagram, NFT marketplaces) have democratized visibility but introduced new speculative bubbles. Understanding art market economics thus requires examining how commercial incentives shape what gets made, who gets seen, and what counts as culturally significant.

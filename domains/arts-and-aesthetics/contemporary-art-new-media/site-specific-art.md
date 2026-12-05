@@ -22,19 +22,27 @@ status: validated
 ## Core Idea
 Site-Specific Art Practice is a significant practice in contemporary art.
 
+## How It's Best Learned
+Pick one work made for a particular place, such as Robert Smithson's "Spiral Jetty" or one of Michael Asher's gallery interventions, and list the features of the site it depends on: architecture, history, users, ecology. Then imagine moving it to another site and describe what breaks. Miwon Kwon's distinction between physical sites and discursive sites then gives words for harder cases.
+
+## Common Misconceptions
+- Site-specific means the work is outdoors. (Site-specific work can be in a gallery, a stairwell, an apartment or a public building; the point is that the work depends on its site.)
+- A site is a physical location and nothing more. (Later practice treats a site as social, historical or institutional too, such as a community or a museum's policies, a shift Miwon Kwon analyzed.)
+- Site-specific art cannot be bought or sold. (Many site-specific works began partly as resistance to the market, but institutions commission them, and collectors buy proposals, documentation or rights to reinstall.)
+
 ## Questions
 
 ```yaml
 - question: "Why is site-specificity important in contemporary art?"
   type: short-answer
   answer: "Because the specific location - its history, architecture, social context - shapes the work's meaning. Moving it changes or destroys the work."
-  explanation: "Site-specific art resists commodification (can't be sold and moved) and engages directly with place and community."
+  explanation: "Site-specific art resists commodification (it is hard to sell and move) and engages directly with place and community."
 - question: "What is the relationship between site-specificity and environmental art?"
   type: short-answer
   answer: "Site-specific art is tied to a location; environmental art transforms a space. They overlap but site-specific is about one place specifically."
   explanation: "Site-specificity emphasizes the work's non-transferability."
 
-- question: "True or false: A site-specific work can be documented and shown elsewhere."
+- question: "True or false: A site-specific work can be moved to another site and remain the same work."
   type: true-false
   answer: false
   explanation: "Documentation is a trace, but the original work cannot exist in another site. True site-specificity resists reproduction."

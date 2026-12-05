@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Virtual Reality and Immersive Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Try one VR artwork and note what you control: where you look, where you move, what you can touch. Compare it with an installation you walk through and a film you watch, listing what VR adds (head tracking, a fully generated space) and what it often removes (your own body, other visitors). Then ask who can access the work, given its headset, motion and space requirements.
+
+## Common Misconceptions
+- VR art is a more advanced kind of video. (Video fixes the camera's view, while VR lets the viewer choose where to look and sometimes where to go, so the artist designs a space and its rules instead of a sequence of shots.)
+- Immersion automatically produces empathy. (Critics question whether entering a simulated situation produces understanding or a false sense of having shared someone else's experience.)
+- VR art began with consumer headsets in the 2010s. (Artists made VR works in the 1990s, such as Char Davies's "Osmose" (1995), navigated by breathing and balance, when the equipment was costly and mostly found in research settings.)
+
 ## Questions
 
 ```yaml

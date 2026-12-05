@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Generative Art and Code-Based Practice is a significant practice in contemporary art.
 
+## How It's Best Learned
+Write a short program in p5.js or Processing that draws shapes at random positions within fixed rules, and run it several times. Then change one rule, such as the range of sizes or the color palette, and compare the two sets of outputs. The exercise separates the artist's decisions (the system) from the chance results (each run), which is where the authorship debate starts.
+
+## Common Misconceptions
+- Generative art means AI art. (Generative art covers any work produced by a system the artist sets in motion, such as a program, a set of rules or a mechanical process; it predates machine learning by decades.)
+- Randomness makes the output meaningless or accidental. (The artist designs the rules and the range of possible outcomes, so chance operates inside chosen limits.)
+- Generative art needs a computer. (Rule-based processes can be carried out by hand, as in instruction-based works like Sol LeWitt's wall drawings; computers made such systems faster and more complex.)
+
 ## Questions
 
 ```yaml
@@ -49,7 +57,7 @@ Generative Art and Code-Based Practice is a significant practice in contemporary
 
 ## Explainer
 
-Generative art emerged in the 1960s-1970s as artists gained access to computers and began exploring algorithms as creative tools. Early pioneers like Ben Laposky (oscillons) and Frieder Nake created visual outputs using mathematical functions and computational systems rather than manual control. Contemporary practitioners like Mario Klingemann, Florian Kramer, and the p5.js collective expand this lineage, using Processing, Python, and JavaScript to generate complex visual systems that respond to parameters, randomness, or real-time data. These practices position code not merely as a tool but as primary creative material—aesthetics, logic, and algorithm become indistinguishable.
+Generative art emerged in the 1960s-1970s as artists gained access to computers and began exploring algorithms as creative tools. Early pioneers like Ben Laposky (whose 1950s oscillons, made with an analog oscilloscope, preceded computer art) and Frieder Nake created visual outputs using mathematical functions and computational systems rather than manual control. Contemporary practitioners like Mario Klingemann expand this lineage, using Processing, Python, and JavaScript to generate complex visual systems that respond to parameters, randomness, or real-time data. These practices position code not merely as a tool but as primary creative material—aesthetics, logic, and algorithm become indistinguishable.
 
 Generative approaches span diverse aesthetic and conceptual directions. Some artists prioritize visual beauty, using noise functions and color theory to create stunning abstract compositions (Andreas Nicolas Fischer's algorithmic paintings). Others emphasize systems thinking, creating works that evolve, learn, or respond dynamically to viewers or environmental inputs (Refik Anadol's architecture-trained neural networks). Network and data-driven projects visualize invisible systems—Twitter conversations, carbon emissions, algorithmic feeds—making abstract systems perceptible through aesthetic form. The practice challenges authorial control: the artist authors the system and parameters, but outcomes may be partially unpredictable, requiring collaboration between human intent and computational execution.
 

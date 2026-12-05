@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Identity Politics in Contemporary Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Read each work as an argument about a category. With Carrie Mae Weems's photographs or Fred Wilson's "Mining the Museum" (1992), ask which category the work questions, who is shown or missing, and which institution is implicated. Then compare a work that celebrates an identity with one that questions how the category was built, and weigh the essentialism critique against each.
+
+## Common Misconceptions
+- Identity art is autobiography about the artist's own identity. (Much of this work analyzes how categories like race, gender and sexuality are built and enforced by images, institutions and history, beyond one person's story.)
+- Identity-based art speaks only to viewers who share that identity. (These works often address dominant culture and its institutions directly, and they ask viewers to examine their own position.)
+- If identity is socially constructed, it is unreal or unimportant. (Socially constructed categories have real effects on law, resources and treatment, which is why artists examine how they are made.)
+
 ## Questions
 
 ```yaml
@@ -50,7 +58,7 @@ Identity Politics in Contemporary Art is a significant practice in contemporary 
 
 Identity politics in art emerged in the 1980s-1990s as artists from historically marginalized communities (Black, Indigenous, queer, immigrant, disabled communities) began interrogating how identity categories are constructed, represented, and used to distribute power and resources. Foundational figures like Carrie Mae Weems (photography exploring race and family), Coco Fusco (performance addressing colonialism and intercultural encounter), and Black Audio Film Collective created work that treated identity not as innate essence but as socially constructed category shaped through representation, institutional inclusion/exclusion, and historical trauma. These artists challenged art historical canons that centered white, heterosexual, male experience as universal while rendering other experiences marginal or invisible.
 
-The practice operates through several strategies. Representation work visibilizes marginalized communities, countering erasure and stereotyping (Sarah Charlesworth's archival photo essays). Conceptual interrogation deconstructs identity categories themselves, revealing their arbitrary construction (Ming Wong's video and textual work on queerness and diaspora). Institutional critique examines how museums and art worlds reproduce exclusion through collecting, display, and attribution practices (Fred Wilson's "Mining the Museum," Michael Asher's site-specific interventions). Performance explores embodied identity and encounters between differently-positioned subjects (James Luna's performances of Native American identity, Tehching Hsieh's endurance and documentation-based practice).
+The practice operates through several strategies. Representation work visibilizes marginalized communities, countering erasure and stereotyping. Conceptual interrogation deconstructs identity categories themselves, revealing their arbitrary construction (Ming Wong's video and textual work on queerness and diaspora). Institutional critique examines how museums and art worlds reproduce exclusion through collecting, display, and attribution practices (Fred Wilson's "Mining the Museum," Michael Asher's site-specific interventions). Performance explores embodied identity and encounters between differently-positioned subjects (James Luna's performances of Native American identity, Tehching Hsieh's endurance and documentation-based practice).
 
 Identity politics art remains contentious and productive. Critics argue it can essentialize identity or reduce art to identity representation; proponents counter that visibility and accountability to community matter when historical erasure has been systematic. Contemporary practitioners navigate these tensions: centering marginalized voices and experiences while maintaining formal and conceptual sophistication; documenting identity while subjecting identity categories to critique; claiming institutional space while refusing institutional co-optation.
 

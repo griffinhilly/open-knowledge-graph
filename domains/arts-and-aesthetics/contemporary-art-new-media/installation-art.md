@@ -18,7 +18,15 @@ status: validated
 # Installation Art
 
 ## Core Idea
-Installation art transforms an entire space into an immersive, site-specific artwork. Rather than viewing discrete objects, viewers enter an environment that has been intentionally designed to create a particular experience.
+Installation art transforms an entire space into an immersive, often site-specific artwork. Rather than viewing discrete objects, viewers enter an environment that has been intentionally designed to create a particular experience.
+
+## How It's Best Learned
+Visit an installation, or study its floor plan and a walk-through video, and map your route: where you entered, where you paused, what you heard and how the light changed. Compare that map with a single photograph of the work and list what the photo leaves out. As a design exercise, sketch how you would transform a familiar room to produce one specific feeling.
+
+## Common Misconceptions
+- Installation art is a big sculpture. (A sculpture is an object viewed from outside; an installation organizes a whole space that the viewer enters, so movement and position become part of the work.)
+- Installation art is always temporary. (Many installations are dismantled after a show, but some are permanent and others are reinstalled from the artist's instructions.)
+- Installation art requires technology such as video or projection. (Installations can use ordinary materials, found objects, light, sound or architecture; technology is optional.)
 
 ## Questions
 
@@ -58,3 +66,11 @@ Installation art transforms an entire space into an immersive, site-specific art
 ## Explainer
 
 Installation art creates immersive environments that transform a space. Rather than creating discrete objects, installation artists redesign the entire room or landscape. Viewers enter the artwork and experience it with their bodies. Key characteristics include site-specificity, immersion, phenomenological engagement, and often ephemerality. Artists manipulate light and perception, allowing viewers to move through transformed spaces. The artwork is the lived experience of entering and moving through the environment.
+
+The practice grew in the 1960s and 1970s, as artists working with environments, Happenings, minimalism and conceptual art moved beyond the single object. Conceptual art's shift from object to idea helped, since an installation's meaning often lies in the experience and context it creates. There were earlier precedents: Kurt Schwitters's Merzbau, a sculptural reshaping of rooms in his house in Hanover begun in the 1920s, is often cited as one.
+
+Installation artists treat the room as the medium. They control the path a visitor takes, the light, sound, temperature and sometimes smell, and the scale of things relative to the body. A dark corridor that opens into a bright room produces a different experience from a single open hall, even with the same objects inside. Yayoi Kusama's Infinity Mirror Rooms, which she began making in the 1960s, line a room with mirrors so that a few lights or objects seem to multiply without end around the viewer.
+
+Because the visitor's movement completes the work, two people can have different experiences of the same installation. This is what phenomenological engagement means here: the work concerns how a body perceives a space as much as what the space contains. Where a viewer stands, how long they stay and who else is in the room all shape what they experience.
+
+Installations also raise practical problems. A photograph records how a work looked but loses scale, sound and the passage through it. Some installations are made for one place and end when the show closes. When a museum collects an installation, it often acquires the objects together with diagrams, instructions and the artist's guidance on how to rebuild it.

@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Disability Art and Crip Aesthetics is a significant practice in contemporary art.
 
+## How It's Best Learned
+Start from access as artistic material. Compare a work with captions or audio description added afterward by a museum with a work where the artist built captions, sign language or rest into the piece, and discuss how each treats disabled and nondisabled visitors. Then test the idea of "crip time" against a specific work: how fast does it ask you to move, and whom does that pace suit?
+
+## Common Misconceptions
+- Disability art is art therapy. (Disability art is made by artists who treat disability as identity, culture and subject matter; art therapy is a clinical practice with health goals, which is a different aim.)
+- Access features such as captions and audio description are add-ons that dilute the art. (In crip aesthetics, captions, description, rest spaces and flexible timing can be part of the work's form and meaning.)
+- The word "crip" is an insult in every use. (Many disabled artists and scholars have reclaimed "crip" as a term of pride and critique, though some people still find it offensive, so its meaning depends on who uses it and how.)
+
 ## Questions
 
 ```yaml

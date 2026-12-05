@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Institutional Critique is a significant practice in contemporary art.
 
+## How It's Best Learned
+Treat a museum visit as fieldwork. Note who funded the building and the current show, what the wall labels leave out, and how placement ranks some works above others. Then match your notes to documented works of institutional critique, such as Hans Haacke's investigations of museum funding or Michael Asher's removal of gallery walls, and say which hidden operation each work exposes.
+
+## Common Misconceptions
+- Institutional critique means artists attacking museums from outside. (Much of it is made inside museums and galleries, often at their invitation, and that position is part of its tension.)
+- Institutional critique is only about museums. (It also examines commercial galleries, auction houses, funding, art schools and the art press.)
+- Once a museum hosts a critique, the problem it exposed has been addressed. (Institutions can absorb critique as programming without changing their practices, a risk Andrea Fraser and others have written about.)
+
 ## Questions
 
 ```yaml

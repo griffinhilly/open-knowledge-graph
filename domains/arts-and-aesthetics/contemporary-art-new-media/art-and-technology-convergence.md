@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Art and Technology Convergence is a significant practice in contemporary art.
 
+## How It's Best Learned
+Build a timeline that pairs each new technology with an artwork that used it, such as television and video with Nam June Paik or genetic engineering with Eduardo Kac's transgenic work. For each pair, ask whether the technology is the artist's tool, subject, or both. Then pick one obsolete device, such as a cathode-ray TV, and describe what a work loses when shown on its replacement.
+
+## Common Misconceptions
+- Art and technology means art made on computers. (Artists engage many technologies, including kinetic machines, video, sound equipment, biotechnology and robotics, as well as digital tools.)
+- Using a new technology makes a work innovative as art. (A new tool can produce conventional work; critics usually ask what the work does with the technology, such as revealing how it shapes perception or power.)
+- Technology-based art celebrates progress. (Many artists treat technology critically, and media archaeology approaches revive obsolete devices to question stories of steady progress.)
+
 ## Questions
 
 ```yaml

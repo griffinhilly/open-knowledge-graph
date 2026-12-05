@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 AI Art and Machine Creativity is a significant practice in contemporary art.
 
+## How It's Best Learned
+Make the human choices visible. Generate a dozen images from one prompt with any image model, then list each decision a person made: the prompt wording, the settings, which outputs were kept, and how one was titled and shown. Compare that list with how the Obvious collective produced "Edmond de Belamy" and brought it to auction, and ask where authorship sits in each case.
+
+## Common Misconceptions
+- An AI system makes the art by itself, so no person is responsible for the result. (People choose the training data, the model, the prompts and which outputs to show, and those choices shape what the audience sees.)
+- An image generator stores copies of its training images and stitches pieces of them together. (A trained model stores learned numerical parameters rather than a library of source images, although models can sometimes reproduce near-copies of images that appeared often in training, which feeds the copyright debate.)
+- AI art started with text-to-image apps in the 2020s. (Artists worked with neural networks in the 2010s, as with Google's Deep Dream images in 2015, and computer-generated art goes back to the 1960s.)
+- If an output looks new, the machine has shown creativity. (Novel-looking output does not settle the question, because accounts of creativity differ on whether intention, understanding or judging one's own work is required.)
+
 ## Questions
 
 ```yaml

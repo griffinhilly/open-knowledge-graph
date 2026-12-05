@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Feminist Art and Contemporary Practice is a significant practice in contemporary art.
 
+## How It's Best Learned
+Compare strategies across generations on one problem, women's exclusion from art history. Set Judy Chicago's "The Dinner Party" (1979), which celebrates historical and mythical women, beside a Guerrilla Girls poster that counts women artists and female nudes in a museum. Ask what each method (celebration, statistics, humor) exposes and what it misses. Then apply the same questions to a recent work that addresses gender.
+
+## Common Misconceptions
+- Feminist art means art made by women. (Feminist art is defined by its critical stance on gender and power; many women make art that is not feminist, and artists of other genders can make feminist work.)
+- Feminist art is about depicting women's bodies. (It also examines labor, institutions, language, the ranking of craft below fine art, and who gets exhibited, as in the Guerrilla Girls' counts of museum collections.)
+- Feminist art ended with the 1970s movement. (Feminist practice has continued and changed, taking up intersectional questions of race, sexuality, class and colonialism.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +63,7 @@ Feminist Art and Contemporary Practice is a significant practice in contemporary
 
 ## Explainer
 
-Feminist art emerged forcefully in the 1970s as artists like Judy Chicago, The Guerrilla Girls, and Barbara Kruger channeled women's liberation movements into cultural production. Chicago's "The Dinner Party" (1979)—a monumental collaborative artwork celebrating historical and mythological women—established feminist art as capacious, rigorously researched, and unapologetically political. The Guerrilla Girls' poster campaigns against museum sexism made institutional exclusion visible and actionable. These foundational practices established feminist art not as a style but as a critical orientation: examining how gender structures representation, labor, visibility, and power across cultural and social systems.
+Feminist art emerged forcefully in the 1970s as artists like Judy Chicago channeled women's liberation movements into cultural production, and in the 1980s Barbara Kruger and the Guerrilla Girls (formed in 1985) carried its critique forward. Chicago's "The Dinner Party" (1979)—a monumental collaborative artwork celebrating historical and mythological women—established feminist art as capacious, rigorously researched, and unapologetically political. The Guerrilla Girls' poster campaigns against museum sexism made institutional exclusion visible and actionable. These foundational practices established feminist art not as a style but as a critical orientation: examining how gender structures representation, labor, visibility, and power across cultural and social systems.
 
 Contemporary feminist art extends across mediums and strategies. Performance work addresses gendered bodies and violence (Heather Dewey-Hagborg's DNA extraction performances); installation explores domestic space and reproductive labor (Alina Szapocznikow's archives); video interrogates surveillance and intimate experience (Martine Syms). The field has expanded to encompass intersectional practices investigating how gender interlocks with race, sexuality, colonialism, and class. Artists like Saya Woolfalk and Beatriz Santiago Muñoz create work that centers multiply-marginalized perspectives rather than centering cisgender white women's experiences as default.
 

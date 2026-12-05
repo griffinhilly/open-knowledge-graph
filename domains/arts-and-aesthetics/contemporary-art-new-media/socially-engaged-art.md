@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Socially Engaged Art is a significant practice in contemporary art.
 
+## How It's Best Learned
+Study one project as a set of relationships. For Mierle Laderman Ukeles's "Touch Sanitation" (1979–80), in which she met and shook hands with New York City sanitation workers, map who initiated it, who took part, who decided, who benefited and what lasted. Then judge it twice, once for social effect and once as art, and compare your verdicts with Claire Bishop's critique of participatory art.
+
+## Common Misconceptions
+- Any art with a political message is socially engaged art. (Socially engaged art makes social interaction and collaboration the medium of the work; a painting with a political subject is political art of another kind.)
+- If the community benefits, the project has succeeded as art. (Critics debate whether social outcomes, artistic qualities or both should be the measure, and a project can help people while being weak as art, or the reverse.)
+- Participation automatically shares power with the community. (Artists and institutions often keep control of framing, credit and money, so participation can stay unequal unless decisions and resources are shared.)
+
 ## Questions
 
 ```yaml
@@ -55,9 +63,9 @@ Socially Engaged Art is a significant practice in contemporary art.
 
 ## Explainer
 
-Socially engaged art (also called relational, participatory, or community-based art) positions social participation and collaboration as primary artistic material rather than political content or social impact as secondary effect. Pioneering practitioners like Suzanne Lacy created performance art addressing violence against women and urban decay through community participation; Mel Chin collaborated with communities on environmental remediation projects (Growing as a Metaphor for Justice in New Orleans). Contemporary figures like Ai Weiwei, Tania Bruguera, and Mierle Laderman Ukeles make art through community encounter, knowledge exchange, and collective action. These practices dissolve boundaries between artist and audience, treating social relationships and lived experience as primary creative material.
+Socially engaged art (also called relational, participatory, or community-based art) positions social participation and collaboration as primary artistic material rather than political content or social impact as secondary effect. Pioneering practitioners like Suzanne Lacy created performance art addressing violence against women and urban decay through community participation; Mel Chin collaborated with communities on environmental remediation projects (Operation Paydirt, which addressed lead-contaminated soil in New Orleans). Contemporary figures like Ai Weiwei, Tania Bruguera, and Mierle Laderman Ukeles make art through community encounter, knowledge exchange, and collective action. These practices dissolve boundaries between artist and audience, treating social relationships and lived experience as primary creative material.
 
-Socially engaged art embraces diverse forms: participatory events creating temporary communities (Social Practice Queens, Swoon's wheatpaste public art); long-term neighborhood collaborations addressing housing or food justice; institutional interventions creating accountability structures (Fred Wilson's museum interventions); oral history and archive projects documenting marginalized communities' narratives. The practice often addresses social issues—gentrification, environmental racism, police violence, labor exploitation—but engagement itself becomes artwork rather than art serving activism. Some practitioners explicitly refuse the art world frame, working outside galleries and seeking community accountability over institutional recognition.
+Socially engaged art embraces diverse forms: participatory events creating temporary communities (Social Practice Queens); long-term neighborhood collaborations addressing housing or food justice; institutional interventions creating accountability structures (Fred Wilson's museum interventions); oral history and archive projects documenting marginalized communities' narratives. The practice often addresses social issues—gentrification, environmental racism, police violence, labor exploitation—but engagement itself becomes artwork rather than art serving activism. Some practitioners explicitly refuse the art world frame, working outside galleries and seeking community accountability over institutional recognition.
 
 Critically, socially engaged art generates productive controversies. Does artmaking authority matter if it's collaborative? Can power imbalances (artist-community, artist-institution) be genuinely addressed through collaboration? Who benefits and who bears risks? Claire Bishop's critical writing interrogates whether participatory art can avoid exploiting vulnerable communities' stories and labor. Some communities question whether art framing adds value or appropriates their activism. Contemporary socially engaged artists increasingly address these ethical questions directly: building reciprocal relationships, compensating community participants, centering community governance, and remaining accountable to place-based concerns beyond institutional validation.
 
