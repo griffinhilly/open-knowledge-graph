@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: pilgrimage-and-devotion
   type: soft
-builds-toward:
-- counter-reformation
+builds-toward: []
 tags:
 - mysticism
 - spirituality

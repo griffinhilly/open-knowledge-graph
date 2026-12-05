@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - magna-carta-and-feudal-limits
-- feudal-decline-late-medieval
 tags:
 - england
 - monarchy

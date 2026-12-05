@@ -14,6 +14,10 @@ prerequisites:
   type: soft
 - id: indian-ocean-trade-network
   type: soft
+- id: medieval-portuguese-kingdom-formation
+  type: soft
+- id: medieval-reconquista-iberian-peninsula
+  type: soft
 builds-toward:
 - columbian-exchange
 - atlantic-slave-trade

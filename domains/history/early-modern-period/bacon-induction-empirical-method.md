@@ -6,8 +6,7 @@ course: early-modern-period
 prerequisites:
 - id: scientific-revolution
   type: soft
-builds-toward:
-- enlightenment-reason-and-scientific-thought
+builds-toward: []
 tags:
 - bacon
 - empiricism

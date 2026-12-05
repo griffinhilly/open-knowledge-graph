@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: quentin-skinner-contextualism
   type: soft
-builds-toward:
-- intellectual-history-cambridge
-- textual-hermeneutics-history
+builds-toward: []
 tags:
 - rosenfeld
 - intellectual history

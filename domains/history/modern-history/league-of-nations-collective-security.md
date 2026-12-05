@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: treaty-of-versailles
   type: hard
-builds-toward:
-- cold-war-origins
+builds-toward: []
 tags:
 - international-governance
 - diplomacy

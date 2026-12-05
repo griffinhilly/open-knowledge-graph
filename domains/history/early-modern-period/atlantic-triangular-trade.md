@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: middle-passage-atlantic-forced-migration
   type: soft
-builds-toward:
-- industrial-revolution
+builds-toward: []
 tags:
 - trade
 - slavery

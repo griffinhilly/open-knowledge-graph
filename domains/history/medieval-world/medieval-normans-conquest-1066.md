@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - medieval-english-monarchy-development
-- magna-carta-and-feudal-limits
 tags:
 - normans
 - conquest

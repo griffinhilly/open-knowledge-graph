@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: egyptian-engineering-pyramids
   type: soft
-builds-toward:
-- egyptian-priesthood-institutions
+builds-toward: []
 tags:
 - egypt
 - pyramids

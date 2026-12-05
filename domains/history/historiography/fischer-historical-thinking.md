@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: historical-argument-structure
   type: soft
-builds-toward:
-- historical-methodology-systems
+builds-toward: []
 tags:
 - fischer
 - reasoning

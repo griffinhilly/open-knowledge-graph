@@ -8,6 +8,18 @@ prerequisites:
   type: hard
 - id: cause-and-effect-in-history
   type: soft
+- id: clothing-then-and-now
+  type: soft
+- id: food-and-farming-then-and-now
+  type: soft
+- id: homes-long-ago-vs-today
+  type: soft
+- id: jobs-long-ago-vs-today
+  type: soft
+- id: schools-long-ago-vs-today
+  type: soft
+- id: transportation-then-and-now
+  type: soft
 builds-toward:
 - ancient-civilization-characteristics
 tags:

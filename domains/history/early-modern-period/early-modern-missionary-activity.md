@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: counter-reformation
   type: soft
-builds-toward:
-- imperialism-and-colonialism
+builds-toward: []
 tags:
 - religion
 - colonialism

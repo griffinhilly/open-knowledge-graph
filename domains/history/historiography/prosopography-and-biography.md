@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: archival-research
   type: soft
-builds-toward:
-- history-from-below-nonelites
-- quantitative-history-methods
+builds-toward: []
 tags:
 - prosopography
 - biography

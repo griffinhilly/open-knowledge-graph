@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - romantic-nationalism-ethnic-identity
 - nation-state-consolidation-19th-century
-- imperialism-european-expansion-africa
 tags:
 - nationalism
 - ideology

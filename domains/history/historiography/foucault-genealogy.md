@@ -6,8 +6,7 @@ course: historiography
 prerequisites:
 - id: postmodern-historiography
   type: hard
-builds-toward:
-- postcolonial-historiography
+builds-toward: []
 tags:
 - foucault
 - genealogy

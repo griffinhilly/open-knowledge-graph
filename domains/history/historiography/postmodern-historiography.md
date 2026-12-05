@@ -10,6 +10,10 @@ prerequisites:
   type: hard
 - id: objectivity-and-perspective
   type: soft
+- id: hayden-white-linguistic-turn
+  type: soft
+- id: progress-and-decline
+  type: soft
 tags:
 - postmodern
 - theory

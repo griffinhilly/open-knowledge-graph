@@ -7,8 +7,7 @@ prerequisites:
 - id: enlightenment-science
   type: soft
 
-builds-toward:
-- environmental-history-overview
+builds-toward: []
 tags:
 - history
 - History Of Science

@@ -12,7 +12,6 @@ builds-toward:
 - columbian-exchange
 - atlantic-slave-trade
 - colonial-plantation-economy
-- american-revolution
 tags:
 - Spain
 - colonialism

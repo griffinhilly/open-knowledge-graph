@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: postmodern-historiography
   type: soft
-builds-toward:
-- historical-narrative-theory
+builds-toward: []
 tags:
 - truth
 - representation

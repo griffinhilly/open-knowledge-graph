@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: postwar-settlement-international-order
   type: soft
+- id: cold-war-bipolar-conflict
+  type: soft
+- id: economic-imperialism
+  type: soft
 builds-toward:
 - late-twentieth-century-globalization
 tags:

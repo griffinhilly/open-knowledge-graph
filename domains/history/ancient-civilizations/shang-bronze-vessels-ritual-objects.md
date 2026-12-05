@@ -6,8 +6,7 @@ course: ancient-civilizations
 prerequisites:
 - id: ancient-china-origins
   type: soft
-builds-toward:
-- oracle-bones-divination-writing
+builds-toward: []
 tags:
 - shang
 - bronze

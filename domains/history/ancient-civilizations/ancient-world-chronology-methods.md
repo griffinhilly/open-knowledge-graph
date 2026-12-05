@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - mesopotamia-cradle-of-civilization
 - egypt-nile-and-civilization
-- indus-city-planning-standards
 - yellow-river-civilization-agriculture
 tags:
 - chronology

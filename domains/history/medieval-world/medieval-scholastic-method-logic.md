@@ -9,7 +9,6 @@ prerequisites:
 - id: medieval-universities
   type: soft
 builds-toward:
-- enlightenment-origins
 - scientific-revolution
 tags:
 - scholasticism

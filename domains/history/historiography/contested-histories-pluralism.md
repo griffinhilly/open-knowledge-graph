@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: historical-consciousness
   type: soft
+- id: public-history-theory
+  type: soft
 tags:
 - contested
 - pluralism

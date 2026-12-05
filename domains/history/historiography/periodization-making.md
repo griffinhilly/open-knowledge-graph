@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - deep-history-approach
-- big-history-universal
 tags:
 - periodization
 - classification

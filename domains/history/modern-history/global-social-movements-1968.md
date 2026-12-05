@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: cold-war-bipolar-conflict
   type: soft
-builds-toward:
-- detente-cold-war-easing
+builds-toward: []
 tags:
 - '1968'
 - youth

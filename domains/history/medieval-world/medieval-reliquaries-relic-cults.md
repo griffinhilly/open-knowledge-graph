@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: medieval-church-power
   type: soft
-builds-toward:
-- counter-reformation
+builds-toward: []
 tags:
 - relic
 - saint-cult

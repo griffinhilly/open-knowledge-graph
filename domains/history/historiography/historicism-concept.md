@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: marxist-historiography-theory
   type: soft
-builds-toward:
-- ranke-school-legacy
+builds-toward: []
 tags:
 - theory
 - philosophy

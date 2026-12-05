@@ -6,8 +6,7 @@ course: modern-history
 prerequisites:
 - id: industrial-mechanization-factories
   type: hard
-builds-toward:
-- total-war-mobilization-economy
+builds-toward: []
 tags:
 - urbanization
 - cities

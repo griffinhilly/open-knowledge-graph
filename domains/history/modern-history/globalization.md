@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: civil-rights-movement
   type: soft
+- id: international-organizations
+  type: soft
 builds-toward:
 - digital-revolution
 tags:

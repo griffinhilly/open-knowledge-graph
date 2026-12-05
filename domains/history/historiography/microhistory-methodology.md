@@ -8,8 +8,9 @@ prerequisites:
   type: hard
 - id: carlo-ginzburg-microhistory
   type: hard
-builds-toward:
-- prosopography-collective-biography
+- id: history-from-below-concept
+  type: soft
+builds-toward: []
 tags:
 - microhistory
 - methodology

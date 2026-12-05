@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: oral-history-interview-techniques
   type: soft
-builds-toward:
-- source-synthesis-and-triangulation
+builds-toward: []
 tags:
 - oral-history
 - methodology

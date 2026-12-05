@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - subaltern-historiography
 - microhistory-methodology
-- gender-history-theory
 tags:
 - methodology
 - subaltern

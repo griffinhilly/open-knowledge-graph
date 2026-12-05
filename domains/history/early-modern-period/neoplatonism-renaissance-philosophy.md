@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: greek-philosophy-origins
   type: soft
-builds-toward:
-- enlightenment-origins
+builds-toward: []
 tags:
 - philosophy
 - neoplatonism

@@ -22,6 +22,8 @@ prerequisites:
   type: soft
 - id: newton-laws-motion-gravity
   type: soft
+- id: medieval-scholastic-method-logic
+  type: soft
 builds-toward:
 - enlightenment-origins
 tags:

@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: source-synthesis-and-triangulation
   type: soft
-builds-toward:
-- visual-and-iconographic-sources
+builds-toward: []
 tags:
 - material-culture
 - objects

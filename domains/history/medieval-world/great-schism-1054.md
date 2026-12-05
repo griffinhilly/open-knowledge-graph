@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: medieval-church-power
   type: hard
+- id: byzantine-empire
+  type: soft
 builds-toward:
 - crusades
 tags:

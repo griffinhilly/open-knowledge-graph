@@ -7,7 +7,6 @@ prerequisites:
 - id: medieval-trade-revival
   type: soft
 builds-toward:
-- early-modern-global-trade-networks
 - dutch-republic-and-commerce
 tags:
 - renaissance

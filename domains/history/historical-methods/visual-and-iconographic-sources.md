@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: author-perspective-and-position
   type: soft
-builds-toward:
-- document-interpretation-and-textual-analysis
+builds-toward: []
 tags:
 - visual
 - images

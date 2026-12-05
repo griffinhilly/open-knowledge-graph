@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: empathy-and-historical-understanding
   type: soft
-builds-toward:
-- cultural-history-methods
+builds-toward: []
 tags:
 - social-history
 - lived-experience

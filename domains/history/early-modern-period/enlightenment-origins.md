@@ -16,6 +16,10 @@ prerequisites:
   type: soft
 - id: mercantilism
   type: soft
+- id: religious-toleration-theory-practice
+  type: soft
+- id: renaissance-humanism
+  type: soft
 builds-toward:
 - social-contract-theory-historical
 - american-revolution

@@ -6,8 +6,7 @@ course: medieval-world
 prerequisites:
 - id: feudal-military-obligation-knighthood
   type: soft
-builds-toward:
-- feudal-decline-late-medieval
+builds-toward: []
 tags:
 - architecture
 - military

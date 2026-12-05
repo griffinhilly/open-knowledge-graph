@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: spanish-colonial-empire
   type: soft
-builds-toward:
-- atlantic-slave-trade
+builds-toward: []
 tags:
 - colonialism
 - economy

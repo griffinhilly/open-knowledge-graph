@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: causation-in-history
   type: soft
-builds-toward:
-- marxist-historiography
+builds-toward: []
 tags:
 - positivism
 - scientific-method

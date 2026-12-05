@@ -1,0 +1,231 @@
+DROP	mesopotamian-religion-polytheism	ancient-polytheism-religious-systems	-	high	A already lists B as a soft prerequisite, so adding would make a 2-cycle; B is the general survey A specializes.
+DROP	ancient-sources-interpretation-methods	egyptian-cosmology-afterlife	-	medium	Egyptian afterlife beliefs are taught as content and do not need source-interpretation method.
+DROP	egyptian-pyramids-burial-monuments	egyptian-priesthood-institutions	-	medium	Priesthood topic is about temple institutions, wealth and learning; it does not draw on pyramid building.
+DROP	ancient-world-chronology-methods	indus-city-planning-standards	-	medium	Indus planning rests on Indus civilization basics, not on dating methods.
+DROP	ancient-sources-interpretation-methods	mesopotamia-cradle-of-civilization	-	medium	Mesopotamia survey does not depend on source-interpretation method; its chronology prereq already covers dating.
+DROP	shang-bronze-vessels-ritual-objects	oracle-bones-divination-writing	-	medium	Sibling Shang ritual topics; oracle bones rest on Shang basics, not on bronze casting.
+DROP	egyptian-pharaonic-divinity	origins-of-world-religions	-	high	Axial Age religions topic does not draw on Egyptian divine kingship.
+ADD	punic-wars-roman-expansion	roman-empire-rise	soft	high	The Republic's collapse into empire follows from strains of the Mediterranean conquest the Punic Wars began, which B's explainer invokes.
+DROP	counter-reformation	absolutism-and-monarchy	-	medium	Absolutism draws on state formation and the religious wars; B does not use the Counter-Reformation.
+JUDGE	caravel-ship-design-maritime-technology	age-of-exploration	soft	medium	B discusses caravels, but adding closes a cycle (age-of-exploration -> age-of-exploration-motivations -> caravel); a human must pick which edge goes.
+ADD	medieval-portuguese-kingdom-formation	age-of-exploration	soft	medium	B's Portuguese lead and Henry the Navigator rest on Portugal's early consolidation.
+ADD	medieval-reconquista-iberian-peninsula	age-of-exploration	soft	high	B's explainer ties Iberian overseas expansion to the Reconquista.
+DROP	early-modern-state-formation	american-revolution	-	medium	B draws on Enlightenment ideas and colonial grievances after the Seven Years' War, not on general state formation.
+DROP	spanish-colonial-empire	american-revolution	-	high	The American Revolution concerns British colonies; B does not draw on the Spanish empire.
+DROP	middle-passage-atlantic-forced-migration	atlantic-racialized-slavery	-	medium	B already rests on atlantic-slave-trade (hard), which covers the Middle Passage; A is a sub-case of that topic.
+DROP	caribbean-sugar-colonies	atlantic-slave-trade	-	medium	Dominant direction is slave trade -> sugar colonies; B names sugar only as one commodity.
+ADD	renaissance-artistic-patronage	baroque-art-and-culture	soft	medium	B treats Baroque as a style deployed by church and royal patrons, which the patronage topic explains.
+DROP	dutch-republic-and-commerce	british-east-india-company-colonialism	-	medium	B mentions the Dutch only as competitors and as later imitators; it does not need the Dutch Republic topic.
+DROP	middle-passage-atlantic-forced-migration	caribbean-sugar-colonies	-	medium	Sugar colonies draw on the slave trade in general, not on the voyage-specific Middle Passage topic.
+DROP	slave-rebellion-resistance-caribbean	caribbean-sugar-colonies	-	high	Resistance presupposes the sugar colonies; the sugar topic does not draw on it.
+DROP	spanish-colonial-empire	colonial-plantation-economy	-	medium	B never invokes Spain and already reaches it through encomienda-colonial-labor.
+DROP	age-of-exploration-motivations	columbian-exchange	-	high	Biological exchange topic does not draw on the motives for exploration.
+DROP	conquistador-conquest-colonization	columbian-exchange	-	medium	A is already an ancestor via spanish-colonial-empire; B is about biota, not conquest.
+DROP	magellan-voyage-circumnavigation	columbian-exchange	-	high	The Columbian Exchange is Atlantic biota transfer; Magellan's voyage is not drawn on.
+ADD	spanish-inquisition-religious-authority	counter-reformation	soft	medium	B treats the Inquisition as a Counter-Reformation tool, and the Spanish model helps explain the Roman one.
+DROP	medieval-church-monastic-reform	counter-reformation	-	medium	B centers on Trent, the Jesuits and the Roman Inquisition; medieval monastic reform is not used.
+DROP	medieval-cluniac-cistercian-orders	counter-reformation	-	high	Cluniac and Cistercian orders are not drawn on by the Counter-Reformation topic.
+DROP	medieval-heresy-albigensian-waldensian	counter-reformation	-	medium	B targets Protestantism; medieval heresies are not drawn on.
+ADD	medieval-inquisition-religious-enforcement	counter-reformation	soft	medium	B's Roman Inquisition builds on the medieval inquisitorial institution.
+DROP	medieval-mysticism-spiritual-experience	counter-reformation	-	medium	B calls Loyola a mystic only in passing; medieval mysticism is not needed.
+DROP	medieval-reliquaries-relic-cults	counter-reformation	-	medium	Relic cults are not drawn on by B's Trent, Jesuit and Inquisition content.
+ADD	papal-authority-and-reform	counter-reformation	soft	medium	B turns on papal authority (the Jesuit vow to the pope, Rome-led reform).
+DROP	renaissance-banking-finance-medici	dutch-republic-and-commerce	-	medium	B is about Baltic and Asian trade and the VOC; it does not use Medici banking.
+DROP	renaissance-banking-finance-medici	early-modern-global-trade-networks	-	medium	The global oceanic trade topic does not draw on Medici banking.
+DROP	hanseatic-league-trade	early-modern-global-trade-networks	-	medium	B covers oceanic and Asian networks; the medieval Baltic Hanse is not used.
+DROP	jesuit-missionary-education	early-modern-missionary-activity	-	medium	Jesuit missions are a narrower case that B introduces itself; umbrella-first is the dominant direction.
+DROP	caravel-ship-design-maritime-technology	early-modern-navigation-and-cartography	-	medium	B covers instruments and map projections; it never draws on ship design.
+DROP	columbian-exchange-ecology	encomienda-colonial-labor	-	medium	B attributes the population collapse to forced labor; it does not draw on the ecology topic.
+DROP	separation-of-powers-doctrine	enlightenment-natural-rights-theory	-	high	Natural rights theory does not depend on the separation of powers.
+DROP	early-modern-expanding-literacy	enlightenment-origins	-	medium	B never invokes literacy; print is already a soft prereq.
+DROP	edict-of-nantes	enlightenment-origins	-	medium	B does not draw on the Edict; toleration arguments reach it via the religious wars (already soft).
+DROP	machiavelli-political-realism	enlightenment-origins	-	medium	B builds on the Scientific Revolution and critiques of absolutism, not on Machiavelli.
+DROP	neoplatonism-renaissance-philosophy	enlightenment-origins	-	high	Renaissance Neoplatonism is not drawn on by the Enlightenment topic.
+ADD	religious-toleration-theory-practice	enlightenment-origins	soft	medium	B names religious toleration as a core Enlightenment cause; A supplies its earlier theory and practice.
+DROP	renaissance-classical-literature-revival	enlightenment-origins	-	medium	B does not draw on the Renaissance literary revival.
+ADD	renaissance-humanism	enlightenment-origins	soft	medium	The Enlightenment's critical, human-centered reason builds on humanism (also reachable via scientific-revolution).
+DROP	medieval-scholastic-method-logic	enlightenment-origins	-	medium	B builds on the Scientific Revolution; scholastic method is not drawn on directly.
+DROP	enlightenment-salon-sociability	french-revolution-origins	-	medium	B never uses salons; it rests on Enlightenment ideas and absolutism's crisis.
+DROP	locke-epistemology-sensation-ideas	john-locke-liberal-political-thought	-	high	Locke's political theory stands on natural rights, not on his theory of sensation.
+ADD	galilean-observation-experimentation	mechanical-philosophy-causation	soft	medium	B's explainer cites Galileo's mathematized motion as a source of the mechanical view.
+DROP	diderot-encyclopedia-enlightenment	philosophes-enlightenment-movement	-	medium	B introduces Diderot and the Encyclopedie itself; the Diderot topic is the narrower follow-on.
+DROP	medieval-church-monastic-reform	protestant-reformation	-	medium	B rests on medieval church power and Luther; monastic reform is not drawn on.
+DROP	medieval-heresy-albigensian-waldensian	protestant-reformation	-	medium	B never draws on medieval heresies.
+DROP	huguenots-french-religious-conflict	religious-wars-europe	-	medium	B centers on the Thirty Years' War and Westphalia; the Huguenot case is narrower and not used.
+DROP	spanish-inquisition-religious-authority	religious-wars-europe	-	high	The wars of religion topic does not draw on the Spanish Inquisition.
+DROP	humanist-education-studia-humanitatis	renaissance-humanism	-	medium	B's Core Idea defines the studia itself; the education topic is the narrower follow-on.
+DROP	early-modern-navigation-and-cartography	scientific-revolution	-	medium	B never draws on navigation or cartography.
+ADD	medieval-scholastic-method-logic	scientific-revolution	soft	medium	B frames the Revolution as replacing the framework codified by medieval scholasticism.
+DROP	age-of-exploration-motivations	spanish-colonial-empire	-	medium	B rests on age-of-exploration (hard), which already covers motives.
+DROP	medieval-portuguese-kingdom-formation	spanish-colonial-empire	-	high	Portuguese kingdom formation is not drawn on by the Spanish empire topic.
+DROP	medieval-reconquista-iberian-peninsula	spanish-colonial-empire	-	medium	B never invokes the Reconquista; it rests on exploration and conquest.
+ADD	globalization-history	digital-economy-history	soft	medium	B frames the digital economy as a global network economy, which the globalization topic sets up.
+DROP	climate-science-history	environmental-history-overview	-	medium	B names climate change as an outcome; it does not draw on the history of climate science.
+DROP	green-revolution-agriculture	environmental-history-overview	-	medium	B never draws on the Green Revolution.
+ADD	asian-economic-miracles	globalization-history	soft	medium	B's account of late-20th-century globalization draws on East Asian export-led growth.
+ADD	railroad-revolution	globalization-history	soft	high	B's explainer credits steam and railroads with the 19th-century wave of globalization.
+DROP	hanseatic-league-trade	mercantilism-and-colonialism	-	medium	B builds on oceanic exploration; it does not draw on the medieval Hanse.
+DROP	demographic-transition-history	public-health-history	-	medium	Dominant direction is public health -> mortality decline -> demographic transition; B does not use A.
+ADD	history-of-medicine	public-health-history	soft	medium	B repeatedly contrasts public-health measures with clinical medicine, which A covers.
+ADD	history-of-vaccination	public-health-history	soft	high	B uses smallpox vaccination as a central public-health case.
+DROP	evaluating-source-credibility-and-reliability	absence-evidence-and-silence	-	medium	Archive silences concern whose voices are missing, not how credible a given source is.
+DROP	bodily-experience-and-matter	cultural-history-approach	-	high	Body history is a later subfield of cultural history; B does not draw on it.
+DROP	peter-brown-antiquity	cultural-history-approach	-	high	B never draws on Peter Brown; he is an advanced exemplar, not a foundation.
+DROP	zemon-davis-cultural-history	cultural-history-approach	-	medium	B does not use Davis; she is already a soft prereq of cultural-history-methods, the right home.
+DROP	lived-experience-social-history	cultural-history-methods	-	medium	B treats meaning-making, not reconstruction of everyday life; it does not draw on A.
+DROP	visual-and-iconographic-sources	document-interpretation-and-textual-analysis	-	medium	Close reading of texts does not depend on visual-source analysis.
+DROP	source-selection-strategy	historical-inference-logic	-	medium	B is about inductive and deductive reasoning from evidence; it does not use sampling strategy.
+ADD	comparative-historical-analysis	historical-narrative-and-argument-construction	soft	medium	B names comparative structure as one of the narrative forms an argument can take.
+DROP	anachronism-and-historical-thinking	historiographical-positionality-and-bias	-	medium	B is about the historian's own position; it does not draw on anachronism.
+ADD	what-is-history	historiography-intro	soft	high	A frames history as an ongoing interpretive conversation, which historiography then studies.
+DROP	visual-ethnography-multimodal	material-culture-analysis	-	high	Cross-domain ethnographic method; historical material-culture analysis does not draw on it.
+DROP	political-history-approach	public-history-and-audience	-	medium	Public history concerns audiences and institutions; it does not draw on political history.
+DROP	computational-history-methods	quantitative-history-methods	-	high	Dominant direction is quantitative -> computational; adding would also close a cycle via poovey-statistics-and-facts.
+DROP	poovey-statistics-and-facts	quantitative-history-methods	-	high	A already lists B as a prerequisite, so adding would make a 2-cycle.
+DROP	prosopography-and-biography	quantitative-history-methods	-	medium	Prosopography applies quantitative methods; the dominant direction runs the other way.
+ADD	stratigraphic-interpretation-archaeology	radiocarbon-and-scientific-dating	soft	medium	B's discussion of sample context relies on stratigraphy, which places dates in sequence.
+ADD	what-is-history	secondary-sources	soft	medium	Seeing history as interpretation of evidence helps explain what a secondary source is.
+DROP	ep-thompson-history	social-history-approach	-	medium	B introduces Thompson itself; the advanced Thompson topic is the deeper follow-on.
+DROP	absence-evidence-and-silence	source-synthesis-and-triangulation	-	medium	B rests on source credibility and comparison; archive silences are not drawn on.
+DROP	archival-research-and-navigation	source-synthesis-and-triangulation	-	medium	Synthesis works on sources already found; archival navigation is not drawn on.
+DROP	digital-tools-and-archives	source-synthesis-and-triangulation	-	medium	B does not draw on digital tools or databases.
+DROP	historical-narrative-and-argument-construction	source-synthesis-and-triangulation	-	medium	Synthesis precedes argument-writing; the dominant direction runs from B to A.
+DROP	oral-history-documentation-and-ethics	source-synthesis-and-triangulation	-	medium	B does not draw on oral history practice.
+DROP	quantitative-and-statistical-evidence	source-synthesis-and-triangulation	-	medium	B does not draw on statistical evidence.
+DROP	identifying-causation-in-history	temporal-scale-and-perspective	-	medium	B rests on periodization; time-scale framing does not need causal analysis.
+DROP	document-authentication-and-forgery-detection	textual-criticism-and-manuscript-tradition	-	medium	B rests on paleography and source criticism; forgery detection is a sibling skill, not a basis.
+DROP	material-culture-historical-interpretation	visual-and-iconographic-sources	-	medium	B (lower stage) stands on source classification; it does not draw on material-culture interpretation.
+DROP	ibn-khaldun-historiography	annales-school	-	medium	B never draws on Ibn Khaldun; it rests on historiography-intro and social history.
+DROP	marxist-historiography	annales-school	-	medium	B never draws on Marxist historiography; the Annales is presented as its own structural school.
+DROP	periodization-making	big-history-universal	-	medium	B builds on global and deep history; it does not use periodization debates.
+DROP	zemon-davis-cultural-history	carlo-ginzburg-microhistory	-	medium	B rests on microhistory and archival method; Davis is a parallel figure, not a basis.
+DROP	braudel-longue-duree	comparative-global-history	-	medium	B never draws on Braudel; it starts from the limits of national-frame history.
+ADD	explanation-in-history	comparative-historical-research	soft	medium	B presents comparison as a tool for causal explanation, which A theorizes.
+DROP	peter-brown-antiquity	comparative-historical-research	-	high	B never draws on Peter Brown's late antiquity.
+DROP	poovey-statistics-and-facts	computational-history-methods	-	medium	B rests on digital tools and methodology; Poovey's history of the fact is not used.
+DROP	reception-history-and-transmission	connected-histories-entanglement	-	medium	B never draws on reception history.
+ADD	public-history-theory	contested-histories-pluralism	soft	medium	B's contested public memories (monuments, commemoration) draw on public history theory.
+DROP	temporality-and-time	contingency-and-inevitability	-	medium	B builds on causation and counterfactuals; concepts of time are not drawn on.
+ADD	environmental-history-theory	deep-history-approach	soft	medium	B's very long timescales lean on environment and climate as historical agents.
+ADD	periodization-making	deep-history-approach	soft	medium	B challenges the prehistory/history boundary, a periodization question A covers.
+DROP	herodotus-inquiry-method	enlightenment-historiography	-	medium	B never draws on Herodotus.
+DROP	bodily-experience-and-matter	environmental-history	-	high	Body history is not drawn on by environmental history.
+DROP	early-modern-gender-and-family-relations	gender-history	-	medium	B is a historiographical approach; it does not draw on early modern family content.
+DROP	history-from-below-nonelites	gender-history	-	medium	B rests on social-history-movement; it does not use the from-below topic.
+DROP	postcolonial-historiography	gender-history	-	medium	B never draws on postcolonial historiography.
+DROP	history-from-below-concept	gender-history-theory	-	medium	B builds on gender-history; it does not use the from-below concept.
+DROP	quentin-skinner-contextualism	hayden-white-linguistic-turn	-	high	White's narrative theory does not draw on Skinner's contextualism.
+ADD	contingency-and-inevitability	historical-explanation-narrative	soft	medium	B repeatedly frames narrative explanation against contingency and inevitability.
+DROP	historical-methodology-systems	historical-interpretation-method	-	medium	A is already an ancestor via genealogical-method and postcolonial-research-methods; B does not lean on it directly.
+DROP	fischer-historical-thinking	historical-methodology-systems	-	medium	B never draws on Fischer's fallacies.
+DROP	gibbon-decline-fall	historical-narrative-theory	-	high	B never draws on Gibbon.
+DROP	historical-truth-and-representation	historical-narrative-theory	-	high	A discusses White and emplotment at length, so A draws on B, not the reverse.
+DROP	historical-truth-theories	historical-narrative-theory	-	medium	B builds on White; truth theories are a sibling debate it does not use.
+DROP	history-science-debate	historical-positivism	-	medium	Positivism is one position inside the science debate; B builds on Ranke, so the dominant direction runs B -> A.
+DROP	thucydides-scientific-history	historical-positivism	-	medium	B builds on Ranke's scientific history, not on Thucydides.
+DROP	genealogical-method	history-from-below-nonelites	-	medium	A is Foucauldian genealogy; the from-below topic does not draw on it.
+DROP	prosopography-and-biography	history-from-below-nonelites	-	medium	B never draws on prosopography.
+ADD	ancient-historiography	ibn-khaldun-historiography	soft	medium	B contrasts Ibn Khaldun with the premodern Greek and dynastic chronicle traditions A covers.
+DROP	history-from-below-nonelites	indigenous-historiography	-	medium	B rests on postcolonial historiography and oral history; from-below is not drawn on.
+DROP	subaltern-historiography	indigenous-historiography	-	medium	B never draws on subaltern studies.
+DROP	reception-history-and-transmission	intellectual-history-cambridge	-	medium	B never draws on reception history.
+DROP	rosenfeld-intellectual-concepts	intellectual-history-cambridge	-	high	A already lists B as a prerequisite, so adding would make a 2-cycle.
+DROP	historical-positivism	marxist-historiography	-	medium	B builds on Marxism and causation; positivism is not drawn on.
+DROP	family-history-genealogy	microhistory-methodology	-	medium	B builds on Ginzburg's Menocchio case; family-history method is not used.
+ADD	history-from-below-concept	microhistory-methodology	soft	medium	B recovers an ordinary miller's mental world, a from-below aim A sets up.
+ADD	historical-evidence-epistemology	objectivity-and-perspective	soft	medium	B asks "what counts as evidence", A's exact question.
+DROP	historical-interpretation-method	objectivity-and-perspective	-	medium	B uses "interpretation" generically; A is a broad synthesis node, not a basis for B.
+DROP	foucault-genealogy	postcolonial-historiography	-	medium	B never draws on Foucault.
+ADD	progress-and-decline	postcolonial-historiography	soft	medium	B's critique of Eurocentric progress narratives draws on A.
+DROP	indigenous-historiography	postcolonial-research-methods	-	medium	B mentions Indigenous communities only in one question; A is not drawn on.
+ADD	hayden-white-linguistic-turn	postmodern-historiography	soft	high	B discusses White as a central figure of the postmodern challenge.
+ADD	progress-and-decline	postmodern-historiography	soft	medium	B's incredulity toward metanarratives (Lyotard) targets the progress narrative A covers.
+ADD	contingency-and-inevitability	progress-and-decline	soft	medium	B sets teleology against contingency throughout.
+DROP	speculative-counterfactual-history	progress-and-decline	-	medium	B never draws on counterfactual history.
+ADD	temporality-and-time	progress-and-decline	soft	medium	Progress and decline presuppose linear versus cyclical time, which A covers.
+DROP	genealogical-method	prosopography-and-biography	-	high	A is Foucauldian genealogy, unrelated to collective biography.
+DROP	microhistory-methodology	prosopography-collective-biography	-	medium	B never draws on microhistory; the two are contrasting scales of method.
+DROP	history-science-debate	quantitative-history-theory	-	medium	B never draws on the science debate.
+DROP	historical-objectivity-problem	ranke-school-legacy	-	medium	The objectivity problem draws on Ranke's ideal, not the reverse.
+DROP	historicism-concept	ranke-school-legacy	-	medium	B treats Ranke's school directly; historicism is the broader later synthesis that builds on it.
+ADD	ibn-khaldun-historiography	social-history-movement	soft	medium	B's explainer says the learner met the Annales through Ibn Khaldun's structural lineage.
+ADD	marxist-historiography-theory	social-history-movement	soft	medium	B credits Marxist historians as an origin of social history.
+ADD	marxist-historiography	social-history-movement	soft	high	B credits British Marxist historians as a main origin of social history.
+DROP	historical-explanation-narrative	temporality-and-time	-	medium	B's "narrative" is Braudel's event history, not narrative-explanation theory.
+ADD	empathy-and-historical-understanding	textual-hermeneutics-history	soft	medium	B's Dilthey-style understanding relies on the empathy A covers.
+DROP	rosenfeld-intellectual-concepts	textual-hermeneutics-history	-	medium	B builds on Skinner and interpretation method; Rosenfeld is not used.
+ADD	cold-war-science	big-science-paradigm	soft	high	B repeatedly places big science in Cold War funding and rivalry.
+ADD	energy-transitions-history	climate-science-history	soft	medium	B's account of warming centers on fossil-fuel emissions, which A traces.
+DROP	copernican-revolution	enlightenment-science	-	medium	A is already an ancestor via newtonian-synthesis; B builds on Newton, not directly on Copernicus.
+ADD	newtonian-synthesis	relativity-revolution	hard	medium	Relativity is defined against Newtonian absolute space and time, which B discusses throughout.
+DROP	medieval-world-definition-periodization	byzantine-empire	-	medium	B rests on Rome's fall and late antiquity; the course-framing topic is not drawn on.
+DROP	castle-architecture-and-fortification	feudal-decline-late-medieval	-	medium	B explains decline through infantry, gunpowder and cash armies, not castles.
+DROP	medieval-english-monarchy-development	feudal-decline-late-medieval	-	medium	B speaks of centralizing states in general; the Angevin case is not drawn on.
+DROP	medieval-kingship-divine-authority	feudal-decline-late-medieval	-	medium	B never draws on sacral kingship.
+DROP	normans-conquest-feudalism-england	feudal-decline-late-medieval	-	medium	B never draws on the Norman settlement of England.
+DROP	feudal-land-tenure-fiefs	feudal-social-estates-stratification	-	medium	B rests on the vassal hierarchy and never uses fief tenure.
+ADD	byzantine-empire	great-schism-1054	soft	medium	The schism splits Rome from Constantinople; A is already an ancestor via byzantine-orthodox-christianity, so this edge is low-risk.
+DROP	rise-of-islam	islamic-golden-age	-	medium	A is already an ancestor via islamic-caliphates; B does not draw on Islam's founding directly.
+DROP	medieval-normans-conquest-1066	magna-carta-and-feudal-limits	-	medium	A is already an ancestor via medieval-english-monarchy-development; B never mentions the Conquest.
+DROP	medieval-cluniac-cistercian-orders	medieval-monastic-intellectual-centers	-	medium	B never draws on the Cluniac or Cistercian orders.
+ADD	medieval-pilgrimage-routes-networks	medieval-urbanization-growth	soft	medium	B cites pilgrimage traffic among the drivers of town growth.
+DROP	medieval-early-middle-ages-periodization	medieval-world-definition-periodization	-	high	B is the lower-stage course framing; the Early Middle Ages periodization is the narrower follow-on.
+DROP	silk-road-medieval-era	mongol-conquest-effects	-	medium	B never draws on the Silk Road topic; both rest on mongol-empire.
+ADD	subsistence-agriculture-famine-crisis	peasant-revolt-social-resistance	soft	medium	B cites famine and harvest crises among the pressures behind revolt.
+DROP	medieval-world-definition-periodization	rise-of-islam	-	medium	B rests on world religions and Persia; the course-framing topic is not drawn on.
+ADD	medieval-monasticism-communities	scholasticism-medieval-thought	soft	medium	B traces scholasticism's roots to monastic learning, which A covers.
+ADD	song-dynasty-china	silk-road-medieval-era	soft	medium	B discusses Song-era trade and the shift toward maritime routes.
+DROP	cotton-economy-slavery	abolition-movement	-	medium	B rests on the Atlantic slave trade and Haiti; it never draws on the cotton economy.
+DROP	algerian-war-colonial-violence	african-independence-wave	-	medium	B names Algeria only in one parenthetical; it rests on decolonization movements.
+DROP	bolshevism-and-soviet-revolution	cold-war-bipolar-conflict	-	medium	A is already an ancestor via communist-state-dictatorship; B does not draw on 1917 directly.
+DROP	iron-curtain-cold-war-divide	cold-war-bipolar-conflict	-	medium	B never draws on the Iron Curtain topic; both rest on cold-war-origins.
+DROP	stalinism-totalitarian-state	cold-war-bipolar-conflict	-	medium	B mentions Stalin once in passing; the Soviet side comes via communist-state-dictatorship.
+DROP	league-of-nations-collective-security	cold-war-origins	-	high	B never draws on the League of Nations.
+ADD	imperialism-european-expansion-africa	colonial-resistance-and-agency	soft	medium	B frames resistance against European imperial expansion, which A covers alongside B's scramble-africa prereq.
+ADD	socialism-worker-state	communist-state-dictatorship	soft	medium	B contrasts the communist party-state with socialist ideals of worker control.
+ADD	treaty-of-westphalia	congress-of-vienna	soft	medium	B's balance-of-power settlement builds on the Westphalian state system, which it cites.
+DROP	global-social-movements-1968	detente-cold-war-easing	-	medium	B rests on the Cuban crisis and deterrence; it never draws on 1968.
+DROP	detente-cold-war-easing	end-of-cold-war	-	medium	B never draws on detente; it rests on cold-war-origins and the Vietnam War.
+DROP	bacon-induction-empirical-method	enlightenment-reason-and-scientific-thought	-	medium	B never draws on Bacon.
+ADD	cartesian-rationalism-method	enlightenment-reason-and-scientific-thought	soft	medium	B's explainer sets Descartes' rationalism against empiricism.
+DROP	diderot-encyclopedia-enlightenment	enlightenment-reason-and-scientific-thought	-	medium	B never draws on Diderot or the Encyclopedie.
+ADD	locke-epistemology-sensation-ideas	enlightenment-reason-and-scientific-thought	soft	medium	B's empiricism passage rests on Locke's tabula rasa.
+ADD	montesquieu-separation-governmental-powers	enlightenment-reason-and-scientific-thought	soft	medium	B cites Montesquieu's comparative analysis of political systems.
+ADD	newton-laws-motion-gravity	enlightenment-reason-and-scientific-thought	soft	medium	Newton's laws are B's central model of reason; this overlaps the existing newtonian-synthesis-physics prereq.
+DROP	philosophes-enlightenment-movement	enlightenment-reason-and-scientific-thought	-	medium	B surveys the same thinkers itself and never uses the philosophes as a group.
+ADD	rousseau-general-will-social-contract	enlightenment-reason-and-scientific-thought	soft	medium	B draws on Rousseau's social contract as a rational basis for government.
+ADD	voltaire-enlightenment-religious-critique	enlightenment-reason-and-scientific-thought	soft	medium	B cites Voltaire's rational critique of religious superstition.
+ADD	conservative-traditionalism	fascism-ethno-state	soft	medium	B's Core Idea positions fascism against and alongside conservative tradition.
+DROP	totalitarian-state-control	fascism-ethno-state	-	medium	B never draws on totalitarianism; it rests on nationalism and the rise of fascism.
+DROP	environmental-movement	globalization	-	medium	B never draws on environmentalism.
+ADD	international-organizations	globalization	soft	high	B's Core Idea names GATT, the WTO, the IMF and the World Bank.
+DROP	british-east-india-company-colonialism	imperialism-and-colonialism	-	medium	B never draws on the East India Company.
+DROP	early-modern-missionary-activity	imperialism-and-colonialism	-	medium	B's "civilizing mission" is an ideology of new imperialism, not early modern missions.
+DROP	nation-state-consolidation-19th-century	imperialism-european-expansion-africa	-	medium	B draws on nationalism through its hard prereq nationalism-and-nation-states, not on state consolidation.
+DROP	nationalism-political-ideology	imperialism-european-expansion-africa	-	medium	Redundant with B's hard prereq nationalism-and-nation-states, which its explainer cites.
+DROP	enlightenment-reason-and-scientific-thought	industrial-mechanization-factories	-	medium	B rests on the Industrial Revolution; Enlightenment thought is not drawn on.
+DROP	atlantic-triangular-trade	industrial-revolution	-	medium	B cites slave-grown cotton once but never the triangular trade itself.
+DROP	early-modern-city-growth-urbanization	industrial-revolution	-	medium	Urbanization is an effect B describes, not a basis it draws on.
+ADD	anarchism-no-state	labor-movements-collective-action	soft	medium	B discusses anarchist and syndicalist currents in labor organizing.
+ADD	postcolonial-development-and-modernization	late-twentieth-century-globalization	soft	medium	B's globalization story includes developing and newly decolonized economies.
+DROP	treaty-of-westphalia	nationalism-and-nation-states	-	medium	B rests on the French Revolution and Napoleon; Westphalia is not drawn on.
+DROP	congress-of-vienna	nationalism-and-nation-states	-	medium	B never draws on the Vienna settlement.
+ADD	cold-war-bipolar-conflict	postcolonial-development-and-modernization	soft	high	B repeatedly frames development choices inside Cold War rivalry.
+DROP	colonial-resistance-and-agency	postcolonial-development-and-modernization	-	medium	B rests on decolonization and the postwar order; it never draws on resistance.
+ADD	economic-imperialism	postcolonial-development-and-modernization	soft	medium	B's dependency theory builds on the neo-colonial economic relations A covers.
+ADD	world-war-i-total-war	rise-of-fascism	soft	medium	B draws on the war's aftermath; A is also an ancestor via treaty-of-versailles.
+DROP	industrial-urbanization-cities	total-war-mobilization-economy	-	medium	B rests on trench warfare; industrial urbanization is not drawn on.
+ADD	mass-media-propaganda	totalitarian-state-control	soft	high	B treats propaganda and mass media as core tools of total control.
+ADD	world-war-i-origins	treaty-of-versailles	soft	medium	B's war-guilt clause draws on the debate over the war's causes.
+DROP	korean-war-proxy-conflict	vietnam-war	-	medium	B never draws on the Korean War; both rest on cold-war-origins.
+DROP	second-industrial-revolution-electricity	world-war-i-origins	-	medium	B rests on alliances, militarism and imperial rivalry; industry appears only generically.
+DROP	spanish-civil-war-ideological-preview	world-war-ii-origins	-	medium	B never draws on the Spanish Civil War.
+DROP	total-war-mobilization-economy	world-war-ii-origins	-	medium	B never draws on total-war mobilization.
+DROP	holidays-and-traditions	community-history	-	medium	B is about places, buildings and residents; it never draws on holidays.
+ADD	clothing-then-and-now	comparing-time-periods	soft	medium	B generalizes concrete comparisons such as clothing, which A rehearses.
+ADD	food-and-farming-then-and-now	comparing-time-periods	soft	medium	B generalizes concrete comparisons such as food and farm life, which A rehearses.
+ADD	homes-long-ago-vs-today	comparing-time-periods	soft	medium	B generalizes concrete comparisons of buildings and daily life, which A rehearses.
+ADD	jobs-long-ago-vs-today	comparing-time-periods	soft	medium	B generalizes concrete comparisons of work, which A rehearses.
+ADD	schools-long-ago-vs-today	comparing-time-periods	soft	medium	B names schools as an aspect to compare, which A rehearses.
+ADD	transportation-then-and-now	comparing-time-periods	soft	medium	B names transportation (horses to cars) as an aspect to compare, which A rehearses.
+DROP	holidays-and-traditions	national-symbols-and-landmarks	-	medium	B is about flags, anthems and monuments; it never draws on holidays.

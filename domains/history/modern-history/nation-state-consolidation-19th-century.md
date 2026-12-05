@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - militarism-alliance-system-prewar
-- imperialism-european-expansion-africa
 tags:
 - nation-state
 - political-consolidation

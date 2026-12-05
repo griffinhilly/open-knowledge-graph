@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: feudal-social-estates-stratification
   type: soft
-builds-toward:
-- gender-history
+builds-toward: []
 tags:
 - gender
 - family

@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - postwar-settlement-international-order
-- world-war-ii-origins
 tags:
 - total-war
 - mobilization

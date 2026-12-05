@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: cultural-history-approach
   type: soft
-builds-toward:
-- cultural-history-approach
-- comparative-historical-research
+builds-toward: []
 tags:
 - brown
 - late antiquity

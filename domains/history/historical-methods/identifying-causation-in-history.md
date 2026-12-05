@@ -9,7 +9,6 @@ prerequisites:
 - id: periodization-and-historical-division
   type: soft
 builds-toward:
-- temporal-scale-and-perspective
 - counterfactual-and-speculative-historical-reasoning
 tags:
 - causation

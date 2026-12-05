@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: state-centralization-sovereignty
   type: soft
-builds-toward:
-- enlightenment-natural-rights-theory
+builds-toward: []
 tags:
 - political-philosophy
 - montesquieu

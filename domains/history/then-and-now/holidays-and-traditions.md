@@ -5,7 +5,6 @@ domain: history
 course: then-and-now
 prerequisites: []
 builds-toward:
-- community-history
 - national-symbols-and-landmarks
 tags:
 - holidays

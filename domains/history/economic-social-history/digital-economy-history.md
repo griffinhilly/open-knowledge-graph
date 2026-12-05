@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: internet-origins-arpanet
   type: hard
+- id: globalization-history
+  type: soft
 
 tags:
 - history

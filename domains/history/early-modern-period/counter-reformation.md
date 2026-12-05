@@ -10,6 +10,12 @@ prerequisites:
   type: soft
 - id: medieval-sacramental-theology-eucharist
   type: soft
+- id: spanish-inquisition-religious-authority
+  type: soft
+- id: medieval-inquisition-religious-enforcement
+  type: soft
+- id: papal-authority-and-reform
+  type: soft
 builds-toward:
 - religious-wars-europe
 - absolutism-and-monarchy

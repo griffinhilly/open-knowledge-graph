@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: historical-narrative-theory
   type: soft
-builds-toward:
-- intellectual-history-cambridge
-- connected-histories-entanglement
+builds-toward: []
 tags:
 - reception
 - transmission

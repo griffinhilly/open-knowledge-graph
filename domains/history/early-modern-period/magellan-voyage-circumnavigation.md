@@ -6,8 +6,7 @@ course: early-modern-period
 prerequisites:
 - id: age-of-exploration
   type: hard
-builds-toward:
-- columbian-exchange
+builds-toward: []
 tags:
 - exploration
 - circumnavigation

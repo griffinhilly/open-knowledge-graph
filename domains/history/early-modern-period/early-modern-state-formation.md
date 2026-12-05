@@ -18,7 +18,6 @@ builds-toward:
 - absolutism-and-monarchy
 - religious-wars-europe
 - mercantilism
-- american-revolution
 tags:
 - state formation
 - sovereignty

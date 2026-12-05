@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: marxist-historiography-theory
   type: soft
-builds-toward:
-- historical-narrative-theory
+builds-toward: []
 tags:
 - truth
 - epistemology

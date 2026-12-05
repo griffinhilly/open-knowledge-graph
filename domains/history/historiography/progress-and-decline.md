@@ -10,9 +10,13 @@ prerequisites:
   type: soft
 - id: schools-of-historical-interpretation
   type: soft
+- id: contingency-and-inevitability
+  type: soft
+- id: temporality-and-time
+  type: soft
 builds-toward:
-  - postmodern-historiography
-  - postcolonial-historiography
+- postmodern-historiography
+- postcolonial-historiography
 tags:
 - progress
 - teleology

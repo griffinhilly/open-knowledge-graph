@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: stalinism-totalitarian-state
   type: hard
+- id: mass-media-propaganda
+  type: soft
 builds-toward:
 - fascism-ethno-state
 tags:

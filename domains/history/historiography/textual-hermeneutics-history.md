@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: quentin-skinner-contextualism
   type: soft
+- id: empathy-and-historical-understanding
+  type: soft
 builds-toward: []
 tags:
 - hermeneutics

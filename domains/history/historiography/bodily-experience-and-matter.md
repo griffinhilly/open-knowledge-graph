@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: material-culture-analysis
   type: soft
-builds-toward:
-- cultural-history-approach
-- environmental-history
+builds-toward: []
 tags:
 - body
 - embodiment

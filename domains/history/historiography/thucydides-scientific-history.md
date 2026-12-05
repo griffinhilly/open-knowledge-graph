@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - ranke-scientific-history
-- historical-positivism
 tags:
 - thucydides
 - scientific-method

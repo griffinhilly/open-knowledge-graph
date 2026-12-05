@@ -8,8 +8,17 @@ prerequisites:
   type: hard
 - id: newtonian-synthesis-physics
   type: soft
+- id: cartesian-rationalism-method
+  type: soft
+- id: locke-epistemology-sensation-ideas
+  type: soft
+- id: montesquieu-separation-governmental-powers
+  type: soft
+- id: rousseau-general-will-social-contract
+  type: soft
+- id: voltaire-enlightenment-religious-critique
+  type: soft
 builds-toward:
-- industrial-mechanization-factories
 - nationalism-political-ideology
 tags:
 - enlightenment

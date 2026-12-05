@@ -6,8 +6,7 @@ course: historical-methods
 prerequisites:
 - id: source-and-evidence-classification
   type: hard
-builds-toward:
-- source-synthesis-and-triangulation
+builds-toward: []
 tags:
 - quantitative
 - statistics

@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: periodization
   type: soft
+- id: what-is-history
+  type: soft
 builds-toward:
 - schools-of-historical-interpretation
 - positionality-in-history

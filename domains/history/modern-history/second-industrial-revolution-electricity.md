@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: industrial-mechanization-factories
   type: soft
-builds-toward:
-- world-war-i-origins
+builds-toward: []
 tags:
 - industrial-revolution
 - technology

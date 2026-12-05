@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: nationalism-and-nation-states
   type: soft
+- id: world-war-i-origins
+  type: soft
 builds-toward:
 - great-depression
 - rise-of-fascism

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: braudel-longue-duree
   type: soft
+- id: periodization-making
+  type: soft
 builds-toward:
 - big-history-universal
 tags:

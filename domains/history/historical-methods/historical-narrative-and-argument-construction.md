@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: identifying-causation-in-history
   type: hard
-builds-toward:
-- source-synthesis-and-triangulation
+builds-toward: []
 tags:
 - narrative
 - argument

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - counter-reformation
-- religious-wars-europe
 tags:
 - inquisition
 - spain

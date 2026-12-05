@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: ecclesiastical-authority-temporal-power
   type: soft
-builds-toward:
-- feudal-decline-late-medieval
+builds-toward: []
 tags:
 - kingship
 - authority

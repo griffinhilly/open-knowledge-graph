@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: source-criticism
   type: soft
-builds-toward:
-- enlightenment-historiography
+builds-toward: []
 tags:
 - herodotus
 - inquiry

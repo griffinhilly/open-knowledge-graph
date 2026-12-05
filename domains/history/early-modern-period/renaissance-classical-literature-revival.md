@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - renaissance-humanism
-- enlightenment-origins
 tags:
 - renaissance
 - literature

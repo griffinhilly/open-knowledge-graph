@@ -6,6 +6,8 @@ course: modern-history
 prerequisites:
 - id: scramble-africa
   type: hard
+- id: imperialism-european-expansion-africa
+  type: soft
 builds-toward:
 - decolonization
 - postcolonial-development-and-modernization

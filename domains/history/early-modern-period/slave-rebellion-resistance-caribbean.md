@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - haitian-revolution
-- caribbean-sugar-colonies
 tags:
 - resistance
 - rebellion

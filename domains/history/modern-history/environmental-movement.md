@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: environmental-history
   type: soft
-builds-toward:
-- globalization
+builds-toward: []
 tags:
 - environmentalism
 - ecology

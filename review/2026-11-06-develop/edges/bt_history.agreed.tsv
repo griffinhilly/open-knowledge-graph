@@ -1,0 +1,166 @@
+DROP	egyptian-pyramids-burial-monuments	egyptian-priesthood-institutions	-	high	two reviewers agree: B is about priestly economic and institutional power, not monumental architecture.
+DROP	ancient-world-chronology-methods	indus-city-planning-standards	-	high	two reviewers agree: B is about grid planning and standardization; dating methods are not drawn on.
+DROP	shang-bronze-vessels-ritual-objects	oracle-bones-divination-writing	-	high	two reviewers agree: Sibling Shang topic; B draws on Shang divination and writing, not bronze casting.
+DROP	egyptian-pharaonic-divinity	origins-of-world-religions	-	high	two reviewers agree: B is about Axial Age traditions; pharaonic kingship ideology is not drawn on.
+ADD	punic-wars-roman-expansion	roman-empire-rise	soft	high	two reviewers agree: Overseas expansion after the Punic Wars set up the strains that collapsed the Republic, which B starts from.
+ADD	medieval-portuguese-kingdom-formation	age-of-exploration	soft	high	two reviewers agree: B centers Portugal as the pioneer explorer; Portugal's early consolidation explains why it led.
+ADD	medieval-reconquista-iberian-peninsula	age-of-exploration	soft	high	two reviewers agree: The Reconquista's crusading drive and 1492 completion frame B's Iberian expansion and its religious motive.
+DROP	early-modern-state-formation	american-revolution	-	high	two reviewers agree: B draws on British taxation, natural rights and constitutional precedent, not general state-formation theory.
+DROP	spanish-colonial-empire	american-revolution	-	high	two reviewers agree: B concerns British colonies; Spanish colonial structures are not drawn on.
+DROP	caribbean-sugar-colonies	atlantic-slave-trade	-	high	two reviewers agree: Sugar colonies draw on the slave trade (their labor source), not the reverse; adding would also cycle with middle-passage -> sugar.
+ADD	renaissance-artistic-patronage	baroque-art-and-culture	soft	high	two reviewers agree: Baroque art grew from church and court patronage systems that A introduces.
+DROP	slave-rebellion-resistance-caribbean	caribbean-sugar-colonies	-	high	two reviewers agree: Rebellion draws on the sugar colonies, not the reverse; B is about the plantation economy itself.
+DROP	age-of-exploration-motivations	columbian-exchange	-	high	two reviewers agree: B is about biological and demographic transfer, not why explorers sailed.
+DROP	conquistador-conquest-colonization	columbian-exchange	-	high	two reviewers agree: B never invokes conquest itself; A already reaches B via spanish-colonial-empire.
+DROP	magellan-voyage-circumnavigation	columbian-exchange	-	high	two reviewers agree: B is the Atlantic exchange after 1492; Magellan's Pacific voyage is not drawn on.
+ADD	spanish-inquisition-religious-authority	counter-reformation	soft	high	two reviewers agree: B's Roman Inquisition (1542) followed the Spanish model of state-backed heresy enforcement.
+DROP	medieval-church-monastic-reform	counter-reformation	-	high	two reviewers agree: B's reforms (Trent, seminaries, Jesuits) are not framed as drawing on medieval monastic reform.
+DROP	medieval-cluniac-cistercian-orders	counter-reformation	-	high	two reviewers agree: Specific medieval orders are not drawn on by B's Trent and Jesuit account.
+DROP	medieval-heresy-albigensian-waldensian	counter-reformation	-	high	two reviewers agree: B responds to Protestantism, not to medieval heresies.
+ADD	medieval-inquisition-religious-enforcement	counter-reformation	soft	high	two reviewers agree: B's reorganized Roman Inquisition builds on the medieval inquisitorial institution.
+DROP	medieval-mysticism-spiritual-experience	counter-reformation	-	high	two reviewers agree: B mentions Loyola's Spiritual Exercises only in passing; medieval mysticism is not drawn on.
+DROP	medieval-reliquaries-relic-cults	counter-reformation	-	high	two reviewers agree: B does not discuss relics or the cult of saints.
+ADD	papal-authority-and-reform	counter-reformation	soft	high	two reviewers agree: B turns on restoring papal authority (Jesuit vow of obedience to the pope, Trent's reaffirmations).
+DROP	renaissance-banking-finance-medici	early-modern-global-trade-networks	-	high	two reviewers agree: B is about oceanic trade routes and empires; Medici banking is not drawn on.
+DROP	hanseatic-league-trade	early-modern-global-trade-networks	-	high	two reviewers agree: B is oceanic global trade after exploration; the medieval Baltic Hansa is not drawn on.
+DROP	jesuit-missionary-education	early-modern-missionary-activity	-	high	two reviewers agree: B is the general Catholic-and-Protestant survey; Jesuit missions is a case study that fits downstream of it.
+DROP	columbian-exchange-ecology	encomienda-colonial-labor	-	high	two reviewers agree: B attributes population collapse to overwork; the disease-ecology deep dive is not drawn on.
+DROP	separation-of-powers-doctrine	enlightenment-natural-rights-theory	-	high	two reviewers agree: Natural rights theory (Locke) does not draw on Montesquieu's separation of powers.
+DROP	edict-of-nantes	enlightenment-origins	-	high	two reviewers agree: B draws on the religious wars generally (already soft), not this specific edict.
+DROP	machiavelli-political-realism	enlightenment-origins	-	high	two reviewers agree: B's roots are the Scientific Revolution and religious wars, not Machiavelli.
+DROP	neoplatonism-renaissance-philosophy	enlightenment-origins	-	high	two reviewers agree: The Enlightenment does not draw on Renaissance Neoplatonism.
+ADD	religious-toleration-theory-practice	enlightenment-origins	soft	high	two reviewers agree: B names religious toleration as a core Enlightenment cause, which A's earlier debates set up.
+DROP	renaissance-classical-literature-revival	enlightenment-origins	-	high	two reviewers agree: Too indirect; any Renaissance influence on B is better carried by renaissance-humanism.
+ADD	renaissance-humanism	enlightenment-origins	soft	high	two reviewers agree: Humanist critical inquiry and secular learning are a recognized antecedent of B.
+DROP	medieval-scholastic-method-logic	enlightenment-origins	-	high	two reviewers agree: B defines itself against tradition generally; scholastic method is not drawn on.
+DROP	enlightenment-salon-sociability	french-revolution-origins	-	high	two reviewers agree: B already draws on the Enlightenment and philosophes; salon sociability adds little.
+DROP	locke-epistemology-sensation-ideas	john-locke-liberal-political-thought	-	high	two reviewers agree: Locke's political theory stands independently of his epistemology of sensation.
+ADD	galilean-observation-experimentation	mechanical-philosophy-causation	soft	high	two reviewers agree: Galileo's mathematized motion and primary/secondary qualities feed mechanical philosophy.
+DROP	medieval-church-monastic-reform	protestant-reformation	-	high	two reviewers agree: B turns on Luther's theology and indulgences, not medieval monastic reform.
+DROP	medieval-heresy-albigensian-waldensian	protestant-reformation	-	high	two reviewers agree: B does not draw on medieval heresies; its precursors are church abuses and Luther's critique.
+DROP	spanish-inquisition-religious-authority	religious-wars-europe	-	high	two reviewers agree: B is about interstate confessional war and Westphalia, not Spanish heresy enforcement.
+ADD	medieval-scholastic-method-logic	scientific-revolution	soft	high	two reviewers agree: B replaces the Aristotelian framework, which learners meet as the scholastic synthesis in A.
+DROP	medieval-portuguese-kingdom-formation	spanish-colonial-empire	-	high	two reviewers agree: B is Spain's American empire; Portuguese state formation is not drawn on.
+ADD	globalization-history	digital-economy-history	soft	high	two reviewers agree: The digital economy runs on the global supply chains and platforms that A describes.
+DROP	climate-science-history	environmental-history-overview	-	high	two reviewers agree: B is a broad survey that mentions climate change as an outcome; the history of climate science is not drawn on.
+DROP	green-revolution-agriculture	environmental-history-overview	-	high	two reviewers agree: B is a general survey of human-nature interaction; the Green Revolution case is not needed.
+ADD	asian-economic-miracles	globalization-history	soft	high	two reviewers agree: B's late-20th-century export markets and manufacturing shift are exemplified by East Asian export-led growth.
+DROP	hanseatic-league-trade	mercantilism-and-colonialism	-	high	two reviewers agree: B is state-led colonial mercantilism; the medieval Hansa is not drawn on.
+DROP	demographic-transition-history	public-health-history	-	high	two reviewers agree: Public health explains the mortality decline in the demographic transition, so the dominant direction is the reverse.
+ADD	history-of-medicine	public-health-history	soft	high	two reviewers agree: B contrasts prevention with medical treatment and builds on germ theory, which A frames.
+ADD	history-of-vaccination	public-health-history	soft	high	two reviewers agree: B names vaccination as a core prevention tool; A gives its history.
+DROP	bodily-experience-and-matter	cultural-history-approach	-	high	two reviewers agree: History of the body is a cultural-history subfield that draws on B, not the reverse.
+DROP	peter-brown-antiquity	cultural-history-approach	-	high	two reviewers agree: B introduces the approach; Peter Brown is an advanced exemplar that fits downstream.
+DROP	zemon-davis-cultural-history	cultural-history-approach	-	high	two reviewers agree: B does not name Davis; cultural-history-methods already lists her as a soft prerequisite.
+DROP	lived-experience-social-history	cultural-history-methods	-	high	two reviewers agree: B is about meaning-making; reconstructing lived experience is a parallel social-history method.
+DROP	visual-and-iconographic-sources	document-interpretation-and-textual-analysis	-	high	two reviewers agree: B is close reading of written documents; visual-source analysis is not drawn on.
+ADD	what-is-history	historiography-intro	soft	high	two reviewers agree: B's idea that every history is provisional interpretation builds on A's history-versus-past distinction.
+DROP	visual-ethnography-multimodal	material-culture-analysis	-	high	two reviewers agree: B analyzes historical objects; social-science visual ethnography is not drawn on.
+DROP	political-history-approach	public-history-and-audience	-	high	two reviewers agree: B is about communicating history to public audiences, not political history as a subfield.
+DROP	computational-history-methods	quantitative-history-methods	-	high	two reviewers agree: Computational methods draw on quantitative methods, not the reverse.
+DROP	poovey-statistics-and-facts	quantitative-history-methods	-	high	two reviewers agree: B is an introductory methods topic; Poovey's expert history of statistics is not needed.
+DROP	prosopography-and-biography	quantitative-history-methods	-	high	two reviewers agree: Prosopography applies quantitative methods; the dominant direction is the reverse.
+ADD	what-is-history	secondary-sources	soft	high	two reviewers agree: Secondary sources as interpretations of the past rest on A's distinction between history and the past.
+DROP	archival-research-and-navigation	source-synthesis-and-triangulation	-	high	two reviewers agree: B is about combining sources already in hand; finding them in archives is not drawn on.
+DROP	digital-tools-and-archives	source-synthesis-and-triangulation	-	high	two reviewers agree: B is a reasoning skill; digital tools are not drawn on.
+DROP	historical-narrative-and-argument-construction	source-synthesis-and-triangulation	-	high	two reviewers agree: Argument construction draws on synthesis, not the reverse.
+DROP	oral-history-documentation-and-ethics	source-synthesis-and-triangulation	-	high	two reviewers agree: B is source-type-neutral; oral-history collection ethics are not drawn on.
+DROP	quantitative-and-statistical-evidence	source-synthesis-and-triangulation	-	high	two reviewers agree: B is source-type-neutral; statistical methods are not drawn on.
+DROP	identifying-causation-in-history	temporal-scale-and-perspective	-	high	two reviewers agree: B is about choosing time scales; causal analysis is not drawn on.
+DROP	material-culture-historical-interpretation	visual-and-iconographic-sources	-	high	two reviewers agree: Visual sources and material objects are parallel source types; B does not draw on A.
+DROP	ibn-khaldun-historiography	annales-school	-	high	two reviewers agree: B's founders built on French social science; Ibn Khaldun is not drawn on.
+DROP	marxist-historiography	annales-school	-	high	two reviewers agree: B's structural method developed independently of Marxism and does not require it.
+DROP	periodization-making	big-history-universal	-	high	two reviewers agree: B is cosmic-scale synthesis; debates over making periods are not drawn on.
+DROP	zemon-davis-cultural-history	carlo-ginzburg-microhistory	-	high	two reviewers agree: Davis and Ginzburg are parallel microhistorians; B does not draw on Davis.
+DROP	peter-brown-antiquity	comparative-historical-research	-	high	two reviewers agree: B is a general comparative method; Peter Brown's late-antique work is not drawn on.
+DROP	poovey-statistics-and-facts	computational-history-methods	-	high	two reviewers agree: B is a methods topic; Poovey's history of statistical facts is not drawn on.
+DROP	reception-history-and-transmission	connected-histories-entanglement	-	high	two reviewers agree: B is about cross-regional entanglement, not the reception of texts and ideas.
+ADD	public-history-theory	contested-histories-pluralism	soft	high	two reviewers agree: B's competing group memories (indigenous vs settler) are the terrain public-history theory maps.
+ADD	periodization-making	deep-history-approach	soft	high	two reviewers agree: B bridges the history/prehistory divide, which is a periodization boundary A examines.
+DROP	herodotus-inquiry-method	enlightenment-historiography	-	high	two reviewers agree: B is Voltaire-to-Gibbon philosophical history; Herodotus is not drawn on.
+DROP	bodily-experience-and-matter	environmental-history	-	high	two reviewers agree: B is about nature in history; history of the body is not drawn on.
+DROP	early-modern-gender-and-family-relations	gender-history	-	high	two reviewers agree: B is a historiographical approach; an early modern period topic is not drawn on.
+DROP	postcolonial-historiography	gender-history	-	high	two reviewers agree: B emerged from social history in the 1970s; postcolonial critique is not drawn on.
+DROP	history-from-below-concept	gender-history-theory	-	high	two reviewers agree: B is Scott-style gender as an analytic category; history from below is not drawn on.
+DROP	quentin-skinner-contextualism	hayden-white-linguistic-turn	-	high	two reviewers agree: Skinner and White are parallel, opposed positions; B does not draw on contextualism.
+ADD	contingency-and-inevitability	historical-explanation-narrative	soft	high	two reviewers agree: B's narrative explains how outcomes became possible, which presumes outcomes were contingent.
+DROP	fischer-historical-thinking	historical-methodology-systems	-	high	two reviewers agree: B is about research and writing systems; Fischer's catalogue of fallacies is not drawn on.
+DROP	gibbon-decline-fall	historical-narrative-theory	-	high	two reviewers agree: B is theory of emplotment; Gibbon is an exemplar, not a basis.
+DROP	historical-truth-and-representation	historical-narrative-theory	-	high	two reviewers agree: Truth-and-representation debates draw on narrative theory, not the reverse.
+DROP	historical-truth-theories	historical-narrative-theory	-	high	two reviewers agree: Theories of truth draw on narrative construction, not the reverse.
+DROP	history-science-debate	historical-positivism	-	high	two reviewers agree: The science debate draws on positivism as one of its positions, not the reverse.
+DROP	thucydides-scientific-history	historical-positivism	-	high	two reviewers agree: B rests on Ranke and 19th-century science; Thucydides is not drawn on.
+DROP	genealogical-method	history-from-below-nonelites	-	high	two reviewers agree: B is about non-elite perspective; genealogical method is not drawn on.
+DROP	prosopography-and-biography	history-from-below-nonelites	-	high	two reviewers agree: B is about non-elite voices; prosopography is a parallel technique often applied to elites.
+DROP	history-from-below-nonelites	indigenous-historiography	-	high	two reviewers agree: B builds on postcolonial and oral-history frames it already lists; class-based history from below is not drawn on.
+DROP	subaltern-historiography	indigenous-historiography	-	high	two reviewers agree: B rests on postcolonial and oral-tradition frames; South Asian subaltern studies is a parallel strand.
+DROP	reception-history-and-transmission	intellectual-history-cambridge	-	high	two reviewers agree: B is about context of utterance, not reception and transmission.
+DROP	rosenfeld-intellectual-concepts	intellectual-history-cambridge	-	high	two reviewers agree: B introduces the Cambridge School; Rosenfeld is an expert exemplar that fits downstream.
+DROP	historical-positivism	marxist-historiography	-	high	two reviewers agree: Marxist historiography rests on historical materialism, not Comtean positivism.
+DROP	family-history-genealogy	microhistory-methodology	-	high	two reviewers agree: B is a scale-of-analysis method; family genealogy is not drawn on.
+ADD	history-from-below-concept	microhistory-methodology	soft	high	two reviewers agree: Microhistory recovers ordinary lives (Menocchio), extending the history-from-below agenda.
+ADD	historical-evidence-epistemology	objectivity-and-perspective	soft	high	two reviewers agree: B's objectivity rests on accountability to evidence, which A theorizes.
+DROP	historical-interpretation-method	objectivity-and-perspective	-	high	two reviewers agree: Not needed by B; adding would also close a cycle (B -> postmodern -> foucault -> genealogical-method -> A) if objectivity -> postmodern is added.
+DROP	foucault-genealogy	postcolonial-historiography	-	high	two reviewers agree: B names Chakrabarty and Spivak, not Foucault; adding would pull the expert postmodern chain upstream of B.
+ADD	progress-and-decline	postcolonial-historiography	soft	high	two reviewers agree: B challenges Eurocentric narratives, which are progress narratives A examines.
+ADD	hayden-white-linguistic-turn	postmodern-historiography	soft	high	two reviewers agree: B discusses White directly; A already reaches B via linguistic-turn-historiography, so a soft direct edge suffices.
+ADD	progress-and-decline	postmodern-historiography	soft	high	two reviewers agree: Postmodern incredulity toward grand narratives targets the progress narratives A examines.
+ADD	contingency-and-inevitability	progress-and-decline	soft	high	two reviewers agree: B says teleology obscures contingency, so A's concept helps B's critique.
+DROP	speculative-counterfactual-history	progress-and-decline	-	high	two reviewers agree: B critiques teleology; counterfactual practice is not drawn on.
+ADD	temporality-and-time	progress-and-decline	soft	high	two reviewers agree: Progress and decline narratives rest on linear versus cyclical concepts of time.
+DROP	microhistory-methodology	prosopography-collective-biography	-	high	two reviewers agree: Microhistory and prosopography are contrasting scales; B does not draw on A.
+DROP	historical-objectivity-problem	ranke-school-legacy	-	high	two reviewers agree: The objectivity problem draws on Ranke's ideal, not the reverse.
+DROP	historicism-concept	ranke-school-legacy	-	high	two reviewers agree: B is about Ranke's methods and their critique; expert historicism theory is not needed.
+ADD	marxist-historiography	social-history-movement	soft	high	two reviewers agree: British Marxist historians (Thompson, Hobsbawm) drove the social history movement.
+DROP	historical-explanation-narrative	temporality-and-time	-	high	two reviewers agree: Concepts of time are more basic than narrative explanation; adding would also cycle with temporality -> contingency -> A.
+ADD	empathy-and-historical-understanding	textual-hermeneutics-history	soft	high	two reviewers agree: Hermeneutic understanding (Verstehen) builds on historical empathy for past actors.
+DROP	rosenfeld-intellectual-concepts	textual-hermeneutics-history	-	high	two reviewers agree: B is general hermeneutic theory; Rosenfeld's work is not drawn on.
+ADD	cold-war-science	big-science-paradigm	soft	high	two reviewers agree: B names Cold War funding as the context for Manhattan- and Apollo-scale projects; also reachable via space-race-science.
+DROP	copernican-revolution	enlightenment-science	-	high	two reviewers agree: B draws on Newton (hard), which already carries the Copernican legacy; no direct use.
+ADD	newtonian-synthesis	relativity-revolution	hard	high	two reviewers agree: B defines relativity against Newtonian absolute space, time and gravity, so it cannot be understood without A.
+DROP	castle-architecture-and-fortification	feudal-decline-late-medieval	-	high	two reviewers agree: B explains decline through states, armies, commerce and plague; castles are not drawn on.
+DROP	medieval-english-monarchy-development	feudal-decline-late-medieval	-	high	two reviewers agree: B argues at the level of general forces; the Angevin monarchy is not drawn on.
+DROP	medieval-kingship-divine-authority	feudal-decline-late-medieval	-	high	two reviewers agree: B does not draw on theories of sacred kingship.
+DROP	normans-conquest-feudalism-england	feudal-decline-late-medieval	-	high	two reviewers agree: B is about late-medieval forces; the 1066 imposition of feudalism is not drawn on.
+ADD	byzantine-empire	great-schism-1054	soft	high	two reviewers agree: B centers the Rome-Constantinople split; also reachable via byzantine-orthodox-christianity.
+DROP	medieval-normans-conquest-1066	magna-carta-and-feudal-limits	-	high	two reviewers agree: B's King John and barons are covered by medieval-english-monarchy-development (already soft); 1066 is a step further back.
+DROP	medieval-cluniac-cistercian-orders	medieval-monastic-intellectual-centers	-	high	two reviewers agree: B is about monastic scriptoria and libraries generally; specific reform orders are not drawn on.
+DROP	medieval-early-middle-ages-periodization	medieval-world-definition-periodization	-	high	two reviewers agree: B is the general definition; the narrower early-medieval periodization draws on it, not the reverse.
+DROP	medieval-world-definition-periodization	rise-of-islam	-	high	two reviewers agree: B explains Islam from Arabian and late-antique context; European periodization is not drawn on.
+DROP	bolshevism-and-soviet-revolution	cold-war-bipolar-conflict	-	high	two reviewers agree: B draws on the postwar Soviet state (communist-state-dictatorship, already listed), not 1917 itself.
+DROP	league-of-nations-collective-security	cold-war-origins	-	high	two reviewers agree: B arises from WWII and Soviet-Western rivalry; the League is not drawn on.
+ADD	imperialism-european-expansion-africa	colonial-resistance-and-agency	soft	high	two reviewers agree: B is resistance to the expansion A describes; also reachable via scramble-africa.
+ADD	treaty-of-westphalia	congress-of-vienna	soft	high	two reviewers agree: Vienna's balance-of-power settlement builds on the Westphalian sovereign-state order.
+DROP	global-social-movements-1968	detente-cold-war-easing	-	high	two reviewers agree: B rests on nuclear parity and crisis management; 1968 protest is a contested, secondary factor.
+DROP	bacon-induction-empirical-method	enlightenment-reason-and-scientific-thought	-	high	two reviewers agree: B's explainer builds on Newton, Locke and Descartes; Bacon is not drawn on.
+ADD	cartesian-rationalism-method	enlightenment-reason-and-scientific-thought	soft	high	two reviewers agree: B's explainer presents Descartes' rationalism as one of the Enlightenment's two founding traditions.
+DROP	diderot-encyclopedia-enlightenment	enlightenment-reason-and-scientific-thought	-	high	two reviewers agree: B's explainer does not draw on Diderot or the Encyclopédie.
+ADD	locke-epistemology-sensation-ideas	enlightenment-reason-and-scientific-thought	soft	high	two reviewers agree: B's explainer uses Locke's empiricism and tabula rasa as a founding tradition.
+ADD	montesquieu-separation-governmental-powers	enlightenment-reason-and-scientific-thought	soft	high	two reviewers agree: B cites Montesquieu's comparative analysis of political systems.
+DROP	philosophes-enlightenment-movement	enlightenment-reason-and-scientific-thought	-	high	two reviewers agree: B treats individual thinkers (covered by the Voltaire and Rousseau edges), not the philosophes as a movement.
+ADD	rousseau-general-will-social-contract	enlightenment-reason-and-scientific-thought	soft	high	two reviewers agree: B cites Rousseau's social contract as a rational basis for legitimate government.
+ADD	voltaire-enlightenment-religious-critique	enlightenment-reason-and-scientific-thought	soft	high	two reviewers agree: B uses Voltaire's critique of religious superstition as a key Enlightenment strand.
+DROP	environmental-movement	globalization	-	high	two reviewers agree: B is trade and finance integration; environmentalism is not drawn on.
+ADD	international-organizations	globalization	soft	high	two reviewers agree: B names GATT/WTO, IMF and World Bank policies as drivers of globalization.
+DROP	early-modern-missionary-activity	imperialism-and-colonialism	-	high	two reviewers agree: B is 19th-century New Imperialism; early modern missions are not drawn on.
+DROP	nation-state-consolidation-19th-century	imperialism-european-expansion-africa	-	high	two reviewers agree: B already lists nationalism-and-nation-states (hard), which covers this ground.
+DROP	nationalism-political-ideology	imperialism-european-expansion-africa	-	high	two reviewers agree: B already lists nationalism-and-nation-states (hard), which covers this ground.
+DROP	enlightenment-reason-and-scientific-thought	industrial-mechanization-factories	-	high	two reviewers agree: B is about machines and factories; Enlightenment thought is not drawn on.
+DROP	atlantic-triangular-trade	industrial-revolution	-	high	two reviewers agree: B explains industrialization through coal, steam and factories; it already lists global trade networks as soft.
+DROP	early-modern-city-growth-urbanization	industrial-revolution	-	high	two reviewers agree: B treats urbanization as an outcome of industrialization, not a basis.
+ADD	postcolonial-development-and-modernization	late-twentieth-century-globalization	soft	high	two reviewers agree: B's global integration includes postcolonial states' development strategies.
+ADD	cold-war-bipolar-conflict	postcolonial-development-and-modernization	soft	high	two reviewers agree: New states' development paths were shaped by superpower aid and non-alignment.
+ADD	economic-imperialism	postcolonial-development-and-modernization	soft	high	two reviewers agree: Neo-colonial economic dependence shaped postcolonial development.
+ADD	world-war-i-total-war	rise-of-fascism	soft	high	two reviewers agree: Fascism grew from WWI's mobilized veterans and disillusion; also reachable via treaty-of-versailles.
+DROP	industrial-urbanization-cities	total-war-mobilization-economy	-	high	two reviewers agree: B rests on trench warfare and industrial capacity; urbanization is not drawn on.
+ADD	mass-media-propaganda	totalitarian-state-control	soft	high	two reviewers agree: Propaganda through mass media is a core instrument of totalitarian control.
+ADD	world-war-i-origins	treaty-of-versailles	soft	high	two reviewers agree: B's war-guilt clause turns on the question of the war's origins.
+DROP	second-industrial-revolution-electricity	world-war-i-origins	-	high	two reviewers agree: B rests on nationalism, imperialism and alliances; electrification is not drawn on.
+DROP	total-war-mobilization-economy	world-war-ii-origins	-	high	two reviewers agree: B rests on fascism, Versailles and the Depression; WWI mobilization is not drawn on.
+DROP	holidays-and-traditions	community-history	-	high	two reviewers agree: B is about how a town changed over time; holidays are not drawn on.
+ADD	clothing-then-and-now	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.
+ADD	food-and-farming-then-and-now	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.
+ADD	homes-long-ago-vs-today	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.
+ADD	jobs-long-ago-vs-today	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.
+ADD	schools-long-ago-vs-today	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.
+ADD	transportation-then-and-now	comparing-time-periods	soft	high	two reviewers agree: A concrete then-and-now comparison gives B a worked case; helpful but not required.

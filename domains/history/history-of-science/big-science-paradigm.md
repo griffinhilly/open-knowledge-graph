@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: space-race-science
   type: hard
+- id: cold-war-science
+  type: soft
 
 builds-toward:
 - science-funding-institutions

@@ -6,8 +6,7 @@ course: early-modern-period
 prerequisites:
 - id: counter-reformation
   type: hard
-builds-toward:
-- early-modern-missionary-activity
+builds-toward: []
 tags:
 - jesuits
 - missions

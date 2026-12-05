@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: age-of-exploration
   type: soft
-builds-toward:
-- encomienda-colonial-labor
+builds-toward: []
 tags:
 - columbian-exchange
 - ecology

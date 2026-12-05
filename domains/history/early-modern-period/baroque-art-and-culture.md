@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: linear-perspective-mathematics-art
   type: soft
+- id: renaissance-artistic-patronage
+  type: soft
 builds-toward: []
 tags:
 - art

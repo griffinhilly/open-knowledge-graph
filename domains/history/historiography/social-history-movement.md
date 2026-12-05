@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: social-history-approach
   type: hard
+- id: marxist-historiography
+  type: soft
 builds-toward:
 - gender-history
 - microhistory

@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: feudal-land-tenure-fiefs
   type: soft
-builds-toward:
-- medieval-monastic-intellectual-centers
-- counter-reformation
+builds-toward: []
 tags:
 - cluny
 - cistercian

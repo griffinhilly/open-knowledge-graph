@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - enlightenment-reason-and-scientific-thought
-- john-locke-liberal-political-thought
 tags:
 - locke
 - epistemology

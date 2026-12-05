@@ -25,7 +25,6 @@ prerequisites:
 - id: historical-evidence-epistemology
   type: soft
 builds-toward:
-- objectivity-and-perspective
 - textual-hermeneutics-history
 tags:
 - interpretation

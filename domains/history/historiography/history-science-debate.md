@@ -11,7 +11,6 @@ prerequisites:
 - id: ranke-school-legacy
   type: soft
 builds-toward:
-- historical-positivism
 - quantitative-history-theory
 tags:
 - epistemology

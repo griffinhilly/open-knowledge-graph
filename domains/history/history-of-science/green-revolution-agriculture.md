@@ -9,8 +9,7 @@ prerequisites:
 - id: industrial-revolution-economic-impact
   type: soft
 
-builds-toward:
-- environmental-history-overview
+builds-toward: []
 tags:
 - history
 - History Of Science

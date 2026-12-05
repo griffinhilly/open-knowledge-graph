@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: nile-river-and-egyptian-society
   type: soft
-builds-toward:
-- origins-of-world-religions
+builds-toward: []
 tags:
 - egypt
 - religion

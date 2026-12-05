@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: social-history-movement
   type: soft
-builds-toward:
-- cultural-history-approach
-- carlo-ginzburg-microhistory
+builds-toward: []
 tags:
 - davis
 - cultural history

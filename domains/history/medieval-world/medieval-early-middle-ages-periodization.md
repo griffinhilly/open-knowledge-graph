@@ -11,7 +11,6 @@ prerequisites:
 - id: medieval-periodization-debates
   type: soft
 builds-toward:
-- medieval-world-definition-periodization
 - feudalism
 tags:
 - periodization

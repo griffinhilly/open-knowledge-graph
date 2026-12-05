@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: quantum-revolution-origins
   type: hard
+- id: newtonian-synthesis
+  type: hard
 
 builds-toward:
 - nuclear-weapons-history

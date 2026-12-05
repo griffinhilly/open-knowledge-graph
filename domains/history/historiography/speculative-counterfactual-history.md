@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: contingency-and-inevitability
   type: soft
-builds-toward:
-  - progress-and-decline
+builds-toward: []
 tags:
 - speculative
 - counterfactual

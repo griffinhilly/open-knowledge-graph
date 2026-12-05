@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: ethnographic-collaboration
   type: soft
-builds-toward:
-- material-culture-analysis
+builds-toward: []
 tags:
 - ethnography
 - visual

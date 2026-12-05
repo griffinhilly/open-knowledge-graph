@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: contextualism-historical
   type: soft
-builds-toward:
-- hayden-white-linguistic-turn
+builds-toward: []
 tags:
 - skinner
 - contextualism

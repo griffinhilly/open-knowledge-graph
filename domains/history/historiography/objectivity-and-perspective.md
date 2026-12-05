@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: historical-positivism
   type: soft
+- id: historical-evidence-epistemology
+  type: soft
 builds-toward:
 - postmodern-historiography
 tags:

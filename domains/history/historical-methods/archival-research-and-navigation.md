@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - digital-tools-and-archives
-- source-synthesis-and-triangulation
 tags:
 - archives
 - research

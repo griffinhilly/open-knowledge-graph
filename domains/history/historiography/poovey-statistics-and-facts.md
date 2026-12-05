@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: historiography-intro
   type: soft
-builds-toward:
-- quantitative-history-methods
-- computational-history-methods
+builds-toward: []
 tags:
 - poovey
 - statistics

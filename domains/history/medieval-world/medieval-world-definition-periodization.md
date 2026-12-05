@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - feudalism
 - byzantine-empire
-- rise-of-islam
 tags:
 - periodization
 - medieval

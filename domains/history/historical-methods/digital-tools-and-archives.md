@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: digital-history-tools
   type: soft
-builds-toward:
-- source-synthesis-and-triangulation
+builds-toward: []
 tags:
 - digital
 - tools

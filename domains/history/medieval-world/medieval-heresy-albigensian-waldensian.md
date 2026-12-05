@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: heretical-movements-cathars-waldensians
   type: soft
-builds-toward:
-- counter-reformation
-- protestant-reformation
+builds-toward: []
 tags:
 - heresy
 - albigensian

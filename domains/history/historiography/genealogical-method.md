@@ -11,7 +11,6 @@ prerequisites:
 - id: foucault-genealogy
   type: soft
 builds-toward:
-- history-from-below-nonelites
 - prosopography-and-biography
 tags:
 - genealogy

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: digital-revolution
   type: soft
+- id: postcolonial-development-and-modernization
+  type: soft
 tags:
 - globalization
 - interconnection

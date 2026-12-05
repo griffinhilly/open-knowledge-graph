@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: huguenots-french-religious-conflict
   type: hard
-builds-toward:
-- enlightenment-origins
+builds-toward: []
 tags:
 - toleration
 - religion

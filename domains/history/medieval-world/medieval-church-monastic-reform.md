@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: medieval-church-power
   type: soft
-builds-toward:
-- counter-reformation
-- protestant-reformation
+builds-toward: []
 tags:
 - monastic-reform
 - church

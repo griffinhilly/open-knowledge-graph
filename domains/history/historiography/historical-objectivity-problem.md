@@ -16,7 +16,6 @@ prerequisites:
   type: soft
 builds-toward:
 - historical-truth-theories
-- ranke-school-legacy
 tags:
 - epistemology
 - truth

@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: weimar-republic-political-instability
   type: soft
+- id: world-war-i-total-war
+  type: soft
 builds-toward:
 - world-war-ii-origins
 - holocaust

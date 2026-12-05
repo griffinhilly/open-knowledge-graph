@@ -12,8 +12,9 @@ prerequisites:
   type: soft
 - id: narrative-authority
   type: soft
+- id: contingency-and-inevitability
+  type: soft
 builds-toward:
-- temporality-and-time
 - explanation-in-history
 tags:
 - explanation

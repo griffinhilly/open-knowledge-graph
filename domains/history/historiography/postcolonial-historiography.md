@@ -8,9 +8,10 @@ prerequisites:
   type: hard
 - id: postcolonial-history
   type: hard
+- id: progress-and-decline
+  type: soft
 builds-toward:
 - gayatri-spivak-subaltern
-- gender-history
 tags:
 - postcolonial
 - subaltern-studies

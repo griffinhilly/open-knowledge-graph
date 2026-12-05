@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - subaltern-historiography
 - gender-history
-- indigenous-historiography
 tags:
 - history from below
 - non-elite

@@ -7,8 +7,7 @@ prerequisites:
 - id: industrial-revolution-economic-impact
   type: soft
 
-builds-toward:
-- public-health-history
+builds-toward: []
 tags:
 - history
 - Economic Social History

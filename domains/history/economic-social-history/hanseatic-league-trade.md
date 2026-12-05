@@ -9,9 +9,7 @@ prerequisites:
 - id: medieval-trade-revival
   type: hard
 
-builds-toward:
-- early-modern-global-trade-networks
-- mercantilism-and-colonialism
+builds-toward: []
 tags:
 - history
 - Economic Social History

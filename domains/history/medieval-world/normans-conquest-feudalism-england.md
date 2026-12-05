@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: fall-of-western-rome
   type: soft
-builds-toward:
-- feudal-decline-late-medieval
+builds-toward: []
 tags:
 - normans
 - feudalism

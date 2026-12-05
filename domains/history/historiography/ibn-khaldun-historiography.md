@@ -9,7 +9,6 @@ prerequisites:
 - id: causation-in-history
   type: soft
 builds-toward:
-- annales-school
 - social-history-movement
 tags:
 - ibn-khaldun

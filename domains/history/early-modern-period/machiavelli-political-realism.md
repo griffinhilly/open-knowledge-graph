@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: renaissance-humanism
   type: soft
-builds-toward:
-- enlightenment-origins
+builds-toward: []
 tags:
 - political-theory
 - statecraft

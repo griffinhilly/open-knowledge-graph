@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - philosophes-enlightenment-movement
-- enlightenment-reason-and-scientific-thought
 tags:
 - diderot
 - encyclopedia

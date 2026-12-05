@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - stalinism-totalitarian-state
-- cold-war-bipolar-conflict
 tags:
 - bolshevism
 - soviet-union

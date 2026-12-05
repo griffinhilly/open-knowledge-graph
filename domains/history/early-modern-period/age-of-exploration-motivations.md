@@ -9,7 +9,6 @@ prerequisites:
 - id: mercantilism
   type: soft
 builds-toward:
-- columbian-exchange
 - spanish-colonial-empire
 tags:
 - exploration

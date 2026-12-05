@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: demographic-analysis-and-census-records
   type: soft
-builds-toward:
-- microhistory-methodology
+builds-toward: []
 tags:
 - family
 - genealogy

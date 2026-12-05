@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: decolonization-economic-impact
   type: soft
+- id: asian-economic-miracles
+  type: soft
 
 builds-toward:
 - digital-economy-history

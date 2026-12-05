@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: napoleonic-era
   type: hard
+- id: treaty-of-westphalia
+  type: soft
 builds-toward:
 - revolutions-of-1848
 - nationalism-and-nation-states

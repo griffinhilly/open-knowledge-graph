@@ -6,8 +6,7 @@ course: early-modern-period
 prerequisites:
 - id: early-modern-global-trade-networks
   type: soft
-builds-toward:
-- industrial-revolution
+builds-toward: []
 tags:
 - urbanization
 - cities

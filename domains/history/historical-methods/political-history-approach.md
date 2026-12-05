@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: source-criticism
   type: soft
-builds-toward:
-- public-history-and-audience
+builds-toward: []
 tags:
 - political history
 - states

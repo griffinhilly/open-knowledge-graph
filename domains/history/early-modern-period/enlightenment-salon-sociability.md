@@ -6,8 +6,7 @@ course: early-modern-period
 prerequisites:
 - id: enlightenment-origins
   type: hard
-builds-toward:
-- french-revolution-origins
+builds-toward: []
 tags:
 - enlightenment
 - salons

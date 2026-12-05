@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: writing-historical-narrative
   type: soft
-builds-toward:
-- historical-narrative-theory
+builds-toward: []
 tags:
 - gibbon
 - decline-and-fall

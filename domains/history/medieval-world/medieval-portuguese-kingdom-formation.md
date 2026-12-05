@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - age-of-exploration
-- spanish-colonial-empire
 tags:
 - portugal
 - kingdom

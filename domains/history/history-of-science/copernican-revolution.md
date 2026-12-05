@@ -10,7 +10,6 @@ prerequisites:
 builds-toward:
 - galileo-and-church
 - newtonian-synthesis
-- enlightenment-science
 tags:
 - history
 - History Of Science

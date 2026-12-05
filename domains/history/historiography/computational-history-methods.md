@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: historical-methodology-systems
   type: soft
-builds-toward:
-- quantitative-history-methods
+builds-toward: []
 tags:
 - computational
 - digital

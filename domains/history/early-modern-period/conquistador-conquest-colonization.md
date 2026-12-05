@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - spanish-colonial-empire
-- columbian-exchange
 tags:
 - colonization
 - conquest

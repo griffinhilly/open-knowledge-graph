@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: postcolonial-research-methods
   type: soft
-builds-toward:
-- indigenous-historiography
+builds-toward: []
 tags:
 - subaltern
 - postcolonial

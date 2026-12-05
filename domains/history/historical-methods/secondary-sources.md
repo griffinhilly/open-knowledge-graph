@@ -6,6 +6,8 @@ course: historical-methods
 prerequisites:
 - id: primary-sources
   type: hard
+- id: what-is-history
+  type: soft
 builds-toward:
 - historiography-intro
 - historical-argument-structure

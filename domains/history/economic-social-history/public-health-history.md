@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: urbanization-history
   type: hard
+- id: history-of-medicine
+  type: soft
+- id: history-of-vaccination
+  type: soft
 
 tags:
 - history

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: aristotle-logic-natural-science
   type: soft
+- id: galilean-observation-experimentation
+  type: soft
 builds-toward:
 - cartesian-rationalism-method
 - newtonian-synthesis-physics

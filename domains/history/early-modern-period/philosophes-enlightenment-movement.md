@@ -7,7 +7,6 @@ prerequisites:
 - id: enlightenment-origins
   type: hard
 builds-toward:
-- enlightenment-reason-and-scientific-thought
 - french-revolution-origins
 tags:
 - philosophes
