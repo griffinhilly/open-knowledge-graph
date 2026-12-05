@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Throttling (flow through a restriction) is isenthalpic (h₁ = h₂) and always generates entropy; temperature change is governed by the Joule-Thomson coefficient μ_JT = (∂T/∂P)_h. For most gases at room temperature, μ_JT > 0 (temperature drops with pressure drop); for hydrogen and helium μ_JT < 0. Though irreversible, throttling is used in expansion valves and relief devices.
 
+## How It's Best Learned
+On a refrigerant P-h diagram, start at saturated liquid leaving the condenser and drop straight down at constant h to the evaporator pressure. Read the exit quality from x = (h − h_f)/h_fg. Compare that line with an ideal expander between the same pressures, which follows constant s instead, and note the work the throttle gives up in exchange for having no moving parts.
+
+## Common Misconceptions
+- Isenthalpic means isothermal. (Constant h implies constant T for an ideal gas. Real fluids change temperature, and liquid refrigerant that partly flashes to vapor cools sharply.)
+- Since enthalpy is conserved, a throttle wastes nothing and is reversible. (Energy is conserved, but entropy rises, and the work a turbine could have extracted from the same pressure drop is lost.)
+- The enthalpy stays constant at every point inside the valve. (h₁ = h₂ applies between inlet and outlet sections where velocities are low. Within the restriction the fluid speeds up, so h dips while kinetic energy rises, then recovers downstream.)
+- A throttle cools any fluid that passes through it. (An ideal gas leaves at its inlet temperature, and a real gas above its inversion temperature warms, as hydrogen and helium do at room temperature.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Thermodynamic property diagrams (T-s, h-s, P-h, P-v) are graphical representations of substance properties that enable rapid design calculations for cycles and processes. The T-s diagram directly shows reversibility via enclosed areas representing work and heat. These diagrams are indispensable tools for thermodynamic cycle analysis and optimization in engineering practice.
 
+## How It's Best Learned
+Draw one ideal vapor-compression refrigeration cycle on both a P-h and a T-s diagram, labelling the same four states on each. On P-h the throttle is a vertical line and compressor work is a horizontal length; on T-s, heat appears as area. Then draw a Carnot cycle on T-s, shade its enclosed area and the area under its top line, and read efficiency as their ratio.
+
+## Common Misconceptions
+- The area under any process curve on a T-s diagram equals the heat transferred. (That holds for internally reversible processes. For an irreversible process, ∫T ds also counts entropy generated inside, so it exceeds the heat transferred.)
+- An adiabatic expansion is a vertical line on a T-s diagram because no heat crosses the boundary. (Only a reversible adiabatic process is vertical. Irreversibility generates entropy, so a real adiabatic path moves to the right.)
+- Each diagram holds different information about the substance. (For a pure substance two independent properties fix the state, so all these diagrams show the same states. They differ in which processes plot as straight lines and which quantities appear as lengths or areas.)
+- The area under a curve on a P-v diagram is heat. (On a P-v diagram the area under a quasi-equilibrium path is boundary work; heat appears as area on the T-s diagram.)
+
 ## Questions
 
 ```yaml
@@ -74,6 +83,6 @@ The **T-s diagram** (temperature–entropy) is the most conceptually revealing. 
 
 The **h-s diagram** (enthalpy–entropy, also called the **Mollier diagram**) is the working engineer's primary tool for turbines and compressors. Enthalpy differences directly equal work for adiabatic devices, and ideal isentropic devices move vertically on the diagram (s constant, h decreasing for turbines). Real expansion moves down and to the right — entropy increases due to friction and irreversibilities. The ratio of actual enthalpy drop to ideal (isentropic) enthalpy drop defines **isentropic efficiency**, and reading it from the Mollier diagram requires only two enthalpy values.
 
-The **P-h diagram** (pressure–enthalpy) is the standard tool for refrigeration and heat pump analysis. The vapor-compression refrigeration cycle plots as a rectangle straddling the two-phase dome: the condenser is a horizontal line at high pressure (heat rejection at constant pressure), the evaporator is a horizontal line at low pressure (heat absorption), the compressor raises pressure at roughly constant entropy, and the expansion valve drops pressure at constant enthalpy. Coefficient of performance is read directly as a ratio of enthalpy differences. Four numbers from the diagram give a complete cycle analysis.
+The **P-h diagram** (pressure–enthalpy) is the standard tool for refrigeration and heat pump analysis. The vapor-compression refrigeration cycle plots as a near-rectangle straddling the two-phase dome: the condenser is a horizontal line at high pressure (heat rejection at constant pressure), the evaporator is a horizontal line at low pressure (heat absorption), the compressor raises pressure at roughly constant entropy, and the expansion valve drops pressure at constant enthalpy. Coefficient of performance is read directly as a ratio of enthalpy differences. Four numbers from the diagram give a complete cycle analysis.
 
 The power of property diagrams lies in pattern recognition built up over repeated use. Once you know what a Rankine cycle looks like on a T-s diagram — a teardrop shape pressed against the two-phase dome — you can immediately see the effect of superheating (extends the top edge rightward), reheating (adds a second expansion loop), or regeneration (narrows the heat-addition temperature range). You stop solving equations for every cycle variant and start reading design tradeoffs directly from the diagram's geometry.

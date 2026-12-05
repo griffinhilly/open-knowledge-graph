@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 For steady-flow control volumes with inlet and outlet streams: Q̇ - Ẇ = Σṁ_out(h + ke + pe) - Σṁ_in(h + ke + pe). Enthalpy h = u + Pv naturally appears from flow work at boundaries. This equation is fundamental for analyzing turbines, compressors, pumps, heat exchangers, and nozzles in power and refrigeration cycles.
 
+## How It's Best Learned
+Apply the one equation to four devices in turn and cross out the terms each makes negligible: an adiabatic turbine (w = h₁ − h₂), a heat exchanger stream (q = h₂ − h₁), a throttle (h₁ = h₂) and a nozzle. For the nozzle, check units: a 50 kJ/kg enthalpy drop from near rest gives V₂ = √(2 × 50,000 J/kg) ≈ 316 m/s, so kJ must be converted to J.
+
+## Common Misconceptions
+- Enthalpy is the energy stored in the fluid inside the control volume. (The fluid stores internal energy u. The Pv part of h is flow work done at the boundary as mass crosses it.)
+- The Ẇ term should include the work of pushing fluid in and out. (Flow work is already inside the h terms. Ẇ counts shaft or electrical work only, and adding flow work again counts it twice.)
+- Adiabatic means the fluid's temperature stays constant. (Adiabatic means no heat crosses the boundary. The fluid temperature can change a great deal, as it does in a turbine or compressor.)
+- A compressor's work enters Q̇ − Ẇ as a positive Ẇ. (In this form Ẇ is work done by the fluid, so a compressor or pump has a negative Ẇ; mixing sign conventions is a common source of errors.)
+
 ## Questions
 
 ```yaml
@@ -62,6 +71,7 @@ For steady-flow control volumes with inlet and outlet streams: Q̇ - Ẇ = Σṁ
 - question: "Explain in your own words why enthalpy (h = u + Pv) rather than internal energy appears in the steady-flow energy equation. What does the Pv term represent physically?"
   type: short-answer
   answer: "When a parcel of fluid enters a control volume, the fluid behind it must exert pressure to push it across the boundary. This pushing requires mechanical work equal to P × v per unit mass (force per unit area times volume per unit mass = work per unit mass). This 'flow work' Pv is delivered to the control volume along with the parcel's stored internal energy u. The total energy arriving per unit mass is therefore u + Pv = h. Internal energy alone misses this mechanical contribution. For closed systems (fixed boundaries, no mass crossing), no flow work occurs and dU = Q − W is correct. Open systems require the enthalpy formulation precisely because mass — and the work of moving it — crosses the boundary continuously."
+  explanation: "The Pv term is real work at the boundary. Pressure times the boundary area times the distance a parcel is pushed equals P times the volume moved, which is Pv per unit mass. A closed system has no mass crossing its boundary, so this term is absent and u is the right variable. Grouping u and Pv into h lets the SFEE track stored energy and flow work with one tabulated property, which is why steam and refrigerant tables list h."
 ```
 
 ## Explainer

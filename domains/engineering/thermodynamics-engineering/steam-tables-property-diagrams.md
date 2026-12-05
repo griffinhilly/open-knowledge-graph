@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Steam tables provide tabulated h, s, v for saturated liquid, saturated vapor, and superheated steam at various T and P. The T-s diagram visualizes processes as paths on the saturation envelope; the h-s (Mollier) diagram enables rapid property lookup and entropy generation visualization. Power cycle analysis relies on accurate table interpolation and graphical process representation for speed and clarity.
 
+## How It's Best Learned
+Classify every state before opening a table. At 200°C the saturation pressure is about 1.55 MPa, so steam at 200°C and 1 MPa is superheated and water at 200°C and 5 MPa is compressed liquid. Sketch each state on a T-s and an h-s diagram. Then do one linear interpolation in the superheated table and check that the result falls between its two bracketing entries.
+
+## Common Misconceptions
+- h_fg is the enthalpy of saturated vapor. (h_fg = h_g − h_f is the enthalpy needed to vaporize unit mass. Using it in place of h_g leaves out the liquid's own enthalpy h_f.)
+- Inside the dome, temperature and pressure together fix the state. (In the two-phase region T and P are tied by the saturation curve, so a second property such as quality, v, h or s is needed.)
+- A compressed-liquid state should be read from saturated liquid at the same pressure. (Liquid properties depend mainly on temperature, so the usual approximation takes v, u and h from saturated liquid at the same temperature, with h sometimes corrected by v_f(P − P_sat).)
+- Table values of u, h and s are absolute energies and entropies. (Steam tables measure them from a reference state, saturated liquid at the triple point with u and s set to zero, so only differences between states have physical meaning.)
+
 ## Questions
 
 ```yaml
@@ -29,18 +38,18 @@ Steam tables provide tabulated h, s, v for saturated liquid, saturated vapor, an
   type: multiple-choice
   options:
     - "763 kJ/kg — quality does not affect enthalpy, only temperature matters"
-    - "2274 kJ/kg — use h = h_g since quality indicates significant vapor"
-    - "1274 kJ/kg — calculated as h_f + x·h_fg = 763 + 0.75 × 2015"
+    - "2778 kJ/kg — use h = h_g since quality indicates significant vapor"
+    - "2274 kJ/kg — calculated as h_f + x·h_fg = 763 + 0.75 × 2015"
     - "1511 kJ/kg — calculated as x·h_fg since we weight only the vapor fraction"
   answer: 2
-  explanation: "In the two-phase region, properties are calculated by weighting saturated liquid and vapor values by quality: h = h_f + x·h_fg = 763 + 0.75 × 2015 = 763 + 1511 = 1274 kJ/kg. Quality x represents the mass fraction that is vapor. A quality of 0 is pure saturated liquid (h = h_f); quality of 1 is pure saturated vapor (h = h_g = h_f + h_fg). Intermediate qualities require this interpolation formula. Option A is wrong — enthalpy in the two-phase region depends critically on quality. Option D omits the liquid baseline h_f."
+  explanation: "In the two-phase region, properties are calculated by weighting saturated liquid and vapor values by quality: h = h_f + x·h_fg = 763 + 0.75 × 2015 = 763 + 1511 = 2274 kJ/kg. Quality x represents the mass fraction that is vapor. A quality of 0 is pure saturated liquid (h = h_f); quality of 1 is pure saturated vapor (h = h_g = h_f + h_fg). Intermediate qualities require this interpolation formula. Option A is wrong — enthalpy in the two-phase region depends critically on quality. Option B uses h_g = 763 + 2015 = 2778 kJ/kg, which applies only at x = 1. Option D omits the liquid baseline h_f."
 
 - question: "On a T-s diagram, which of the following correctly describes an irreversible adiabatic expansion through a turbine, compared to an ideal isentropic expansion between the same inlet and outlet pressures?"
   type: multiple-choice
   options:
     - "The irreversible process appears as a vertical line shifted left of the isentropic line"
     - "The irreversible process curves to the right, ending at higher entropy than the isentropic endpoint"
-    - "The irreversible process ends at higher temperature than the isentropic process at the same pressure"
+    - "The irreversible process ends at lower temperature than the isentropic process at the same pressure"
     - "The irreversible process is indistinguishable from the isentropic process on a T-s diagram"
   answer: 1
   explanation: "An isentropic process is adiabatic and reversible — on a T-s diagram it appears as a vertical line (constant entropy). An irreversible adiabatic process generates entropy internally, so the final state has higher entropy than the isentropic endpoint at the same final pressure. The path bows to the right, ending at a higher entropy value. Because enthalpy drops less in the irreversible case (entropy generation absorbs some of the energy that could have done work), the turbine produces less work. Isentropic efficiency is literally the ratio of actual to ideal enthalpy drops — a geometric ratio visible on the Mollier diagram."

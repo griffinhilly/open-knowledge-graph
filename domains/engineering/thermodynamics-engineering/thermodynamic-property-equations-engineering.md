@@ -26,10 +26,19 @@ status: validated
 ## Core Idea
 Equations of state relate P, v, T and enable calculation of derived properties (h, s, u, g). The ideal gas law Pv = RT works for low pressures; real gases require corrections (virial expansion, van der Waals, empirical) especially near saturation and high pressure. Modern engineering relies on property tables, reference fluid equations, and software for accurate multicomponent calculations.
 
+## How It's Best Learned
+Pick steam at a fixed temperature, such as 300°C, and compute v = RT/P at several pressures below its saturation pressure. Compare each value with the steam table and plot Z = Pv/RT against pressure to see where the ideal-gas error grows past a few percent. Then read Z for the same states from a generalized compressibility chart and compare the two.
+
+## Common Misconceptions
+- A gas at high temperature can be treated as ideal at any pressure. (Z depends on both reduced temperature and reduced pressure. A gas well above its critical temperature can still deviate strongly at high reduced pressure.)
+- dh = c_p dT applies to any change of state of any fluid. (For a real fluid it holds along an isobar. Between states at different pressures you also need the (∂h/∂P)_T term, which is zero for an ideal gas.)
+- The van der Waals equation is accurate enough for design work. (It reproduces the shape of real-gas behavior, but its numerical errors are large near saturation, so engineers use tables, cubic equations such as Peng-Robinson, or reference equations.)
+- Property tables are lists of separately measured values. (They are an equation of state fitted to data and evaluated on a grid, which is why all properties in one table agree with each other.)
+
 ## Questions
 
 ```yaml
-- question: "An engineer needs to calculate the enthalpy change for steam undergoing compression in a turbine near its saturation curve. Which approach is most appropriate?"
+- question: "An engineer needs to calculate the enthalpy change for steam undergoing expansion in a turbine near its saturation curve. Which approach is most appropriate?"
   type: multiple-choice
   options:
     - "Apply dh = cₚ dT with a constant specific heat, since steam is a vapor and all vapors behave as ideal gases"
@@ -57,7 +66,7 @@ Equations of state relate P, v, T and enable calculation of derived properties (
 - question: "Steam tables and refrigerant property charts are independent empirical lookup tables with no theoretical connection to equations of state — each entry must be separately measured by calorimetry."
   type: true-false
   answer: false
-  explanation: "Steam tables and refrigerant charts are equations of state pre-evaluated on a grid. For water, the IAPWS-IF97 standard equation uses a mathematical function of T and P (or T and v in the two-phase region) whose coefficients were fit to experimental data, and then the function is evaluated at thousands of T-P grid points to generate the tables. All properties in the table (h, s, u, v) are computed from this single underlying equation of state using the fundamental thermodynamic relations — they are not each independently measured. This is why all properties in a given table are thermodynamically consistent with each other."
+  explanation: "Steam tables and refrigerant charts are equations of state pre-evaluated on a grid. For water, the IAPWS-IF97 standard equation uses a mathematical function of T and P (or density and T in the region near the critical point) whose coefficients were fit to experimental data, and then the function is evaluated at thousands of T-P grid points to generate the tables. All properties in the table (h, s, u, v) are computed from this single underlying equation of state using the fundamental thermodynamic relations — they are not each independently measured. This is why all properties in a given table are thermodynamically consistent with each other."
 
 - question: "Why can't an engineer use du = cᵥ dT to calculate the internal energy change of a real gas at high pressure, and what additional information is needed to get the correct answer?"
   type: short-answer

@@ -21,7 +21,15 @@ status: validated
 # Transient Filling and Emptying Processes
 
 ## Core Idea
-Tank filling and emptying involve unsteady accumulation of mass and energy. For isentropic filling with inlet enthalpy h_in: dU/dt = ṁ_in h_in. Tank temperature and pressure rise until equilibrium (h_tank reaches h_in). Emptying to atmosphere requires careful thermodynamic analysis since exiting gas expands against atmospheric pressure. Critical conditions occur when downstream pressure equals sonic conditions.
+Tank filling and emptying involve unsteady accumulation of mass and energy. For adiabatic filling with inlet enthalpy h_in: dU/dt = ṁ_in h_in. Tank temperature and pressure rise until the tank reaches line pressure (for an initially evacuated tank, the final u_tank equals h_in). Emptying to atmosphere requires careful thermodynamic analysis since exiting gas expands against atmospheric pressure. The outlet flow is choked while the back pressure is below the critical value, about 0.528 of tank pressure for air.
+
+## How It's Best Learned
+Work the evacuated-tank case by hand from the unsteady energy balance. With no heat or work, m₂u₂ = m_in·h_in and m₂ = m_in, so u₂ = h_in and T₂ = γT_in, which is 420 K for air from a 300 K line. Then change one assumption at a time, first starting with air already in the tank at line temperature and then adding heat loss to the walls, and watch T₂ fall toward 300 K.
+
+## Common Misconceptions
+- The final temperature of an adiabatically filled, initially empty tank depends on its size or how fast it is filled. (u₂ = h_in fixes T₂ regardless of volume, filling rate or final pressure. Heat transfer, which does depend on time and size, is what makes real results differ.)
+- Gas left in an emptying tank keeps its temperature because nothing heats or cools it. (The remaining gas expands as mass leaves and pushes the escaping gas out, so it cools. With no heat transfer it follows an isentropic path, T₂/T₁ = (P₂/P₁)^((γ−1)/γ).)
+- A steady-flow energy balance can be applied over the filling period. (The tank's mass and stored energy change with time, so the unsteady mass and energy balances are needed; the steady form sets the storage terms to zero and loses the result.)
 
 ## Questions
 
@@ -54,7 +62,7 @@ Tank filling and emptying involve unsteady accumulation of mass and energy. For 
 - question: "An evacuated rigid tank filled adiabatically from a constant-temperature supply will reach exactly the supply temperature at equilibrium."
   type: true-false
   answer: false
-  explanation: "The final temperature is γ × T_supply (1.4× for air), not T_supply. The supply temperature is the temperature of the incoming gas at the source, but once the gas enters the tank, the flow work from the supply line deposits additional energy. The final specific internal energy equals the inlet enthalpy: u_final = h_in = c_p T_supply, so T_final = (c_p/c_v) T_supply = γ T_supply. Reaching exactly the supply temperature would only occur if the filling were reversible and isothermal — which requires heat rejection during filling."
+  explanation: "The final temperature is γ × T_supply (1.4× for air), not T_supply. The supply temperature is the temperature of the incoming gas at the source, but once the gas enters the tank, the flow work from the supply line deposits additional energy. The final specific internal energy equals the inlet enthalpy: u_final = h_in = c_p T_supply, so T_final = (c_p/c_v) T_supply = γ T_supply. Reaching exactly the supply temperature would require heat rejection to the surroundings, during or after filling."
 
 - question: "Explain why u_final = h_in (not u_in) when an evacuated rigid tank is filled adiabatically, and what physical phenomenon causes this result."
   type: short-answer

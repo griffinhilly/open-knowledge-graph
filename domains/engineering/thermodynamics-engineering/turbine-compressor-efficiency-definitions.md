@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Isentropic efficiency compares actual to reversible work: η_T = W_actual/W_isentropic for turbines, η_C = W_isentropic/W_actual for compressors. Both are <100% due to friction, turbulence, and non-ideal flows. Typical values: turbines 85-90%, compressors 80-88%. Even 1% efficiency improvement in a large power plant saves significant fuel and operating costs annually.
 
+## How It's Best Learned
+Work one compressor case by hand with air as an ideal gas. Going from 100 kPa and 300 K to 800 kPa gives T₂s = 300 × 8^0.2857 ≈ 543 K. With η_C = 0.80, the actual rise is (543 − 300)/0.80 ≈ 304 K, so T₂a ≈ 604 K. Then do a turbine between the same pressures and confirm that both actual exits are hotter than their isentropic exits.
+
+## Common Misconceptions
+- The extra work a real compressor needs is lost as heat to the surroundings. (In an adiabatic compressor the extra work stays in the gas and raises its exit enthalpy and temperature above the isentropic value.)
+- Isentropic efficiency is the same as cycle thermal efficiency. (Thermal efficiency compares a cycle's net work to its heat input. Isentropic efficiency compares one device with its ideal counterpart between the same pressures, so a turbine at 0.90 can sit in a cycle near 0.40.)
+- The isentropic exit state has the same temperature as the actual exit state. (It shares the actual exit pressure, not temperature. For an ideal gas, using the actual exit temperature for both states would make the efficiency come out as 1.)
+- Isentropic efficiency is a fixed number for a given machine. (It varies with operating point, such as flow rate, speed and pressure ratio, so a quoted value applies near the design point.)
+
 ## Questions
 
 ```yaml
@@ -73,6 +82,6 @@ For a **turbine**, the ideal is to extract as much work as possible. The isentro
 
 For a **compressor**, the logic flips because work is being consumed, not produced. The ideal isentropic compressor requires the minimum work W_s to achieve a given pressure rise. The real compressor requires more: W_actual > W_s. So compressor isentropic efficiency is η_C = W_isentropic / W_actual = (h_out,s − h_in) / (h_out,actual − h_in). If η_C = 0.83, the compressor consumes 1/0.83 ≈ 1.20 times the minimum necessary work — 20% extra energy wasted to friction and flow irreversibilities. The real compressor exit state is at higher temperature and enthalpy than the isentropic exit state, because the wasted work goes into heating the working fluid.
 
-The asymmetry between the two definitions — numerator for turbines, denominator for compressors — ensures that both efficiencies are numbers between 0 and 1. It is easy to mix them up: always ask "which is larger, actual or ideal?" For turbines, actual work is smaller (bad), so divide actual by ideal. For compressors, actual work is larger (bad), so divide ideal by actual. A good mnemonic: efficiency is always (what you want) / (what you pay). For the turbine, you want work and pay nothing extra; for the compressor, you want pressure rise and pay in work.
+The asymmetry between the two definitions — numerator for turbines, denominator for compressors — ensures that both efficiencies are numbers between 0 and 1. It is easy to mix them up: always ask "which is larger, actual or ideal?" For turbines, actual work is smaller (bad), so divide actual by ideal. For compressors, actual work is larger (bad), so divide ideal by actual. A good mnemonic: efficiency is always (what you want) / (what you pay). For the turbine, you want actual work and pay with the isentropic enthalpy drop; for the compressor, you want pressure rise and pay in work.
 
-These efficiencies are not just academic — they cascade through cycle analysis. In a Brayton gas turbine cycle, combining a turbine at η_T = 0.87 and a compressor at η_C = 0.83 can reduce the overall cycle efficiency from a Carnot-ideal 48% down to a real 30-35%. Improving each device by a few percentage points meaningfully shifts the system thermal efficiency. This is why turbomachinery aerodynamics — blade profiles, tip clearances, inlet conditions — is a major engineering discipline. Every percentage point of isentropic efficiency translates directly into fuel saved and emissions reduced.
+These efficiencies are not just academic — they cascade through cycle analysis. In a Brayton gas turbine cycle, combining a turbine at η_T = 0.87 and a compressor at η_C = 0.83 can reduce the overall cycle efficiency from an ideal (air-standard Brayton) 48% down to a real 30-35%. Improving each device by a few percentage points meaningfully shifts the system thermal efficiency. This is why turbomachinery aerodynamics — blade profiles, tip clearances, inlet conditions — is a major engineering discipline. Every percentage point of isentropic efficiency translates directly into fuel saved and emissions reduced.

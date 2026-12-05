@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Standard formation properties (ΔH°_f, ΔS°_f, ΔG°_f) reference pure elements at 25°C, 1 atm. Reaction enthalpy is ΔH°_rxn = Σ(ν_p ΔH°_f,p) - Σ(ν_r ΔH°_f,r). Temperature dependence uses Kirchhoff's law: (∂ΔH_rxn/∂T)_p = ΔC_p. Reaction spontaneity depends on ΔG°_rxn; tabulated formation properties enable rapid calculation of combustion energy and reaction equilibrium without measurement.
 
+## How It's Best Learned
+Compute the combustion enthalpy of methane from a formation table. For CH₄ + 2O₂ → CO₂ + 2H₂O(l), with ΔH°_f = −74.8, −393.5 and −285.8 kJ/mol, the result is −890.3 kJ/mol, and O₂ drops out at zero. Redo it with H₂O(g) at −241.8 kJ/mol to get −802.3 kJ/mol. The 88 kJ/mol gap is the higher versus lower heating value.
+
+## Common Misconceptions
+- Elements in their reference form contain no energy, which is why their ΔH°_f is zero. (The zero is a convention that sets a common baseline; graphite and H₂ still release large amounts of energy when burned.)
+- The phase of a compound does not matter when reading ΔH°_f. (H₂O(l) and H₂O(g) differ by about 44 kJ/mol at 25°C, so the wrong choice shifts a combustion enthalpy by that much per mole of water.)
+- Formation enthalpies are per reaction, so stoichiometric coefficients can be ignored. (Each ΔH°_f is per mole of that species and must be multiplied by its coefficient; dropping the 2 in 2H₂O changes the methane result by 285.8 kJ.)
+- A negative ΔH°_rxn means the reaction is spontaneous. (At constant T and P, spontaneity depends on ΔG = ΔH − TΔS. Some endothermic reactions proceed because of a large entropy gain.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Maxwell relations are derived from the equality of mixed partial derivatives of thermodynamic potentials (U, H, F, G), linking different properties without direct measurement. For example, (∂S/∂V)_T = (∂P/∂T)_V enables calculation of entropy from P-T-V data. These relations form the theoretical foundation for property tables and reduced-variable equations of state used throughout engineering.
 
+## How It's Best Learned
+Write dU, dH, dA and dG, read off each one's natural variables, and cross-differentiate the coefficients; a thermodynamic-square mnemonic can help with recall. Then test one relation on an ideal gas: (∂S/∂P)_T = −(∂V/∂T)_P = −nR/P, which integrates to ΔS = −nR ln(P₂/P₁). Repeat with van der Waals, where (∂s/∂v)_T = R/(v − b), so the attraction constant a drops out.
+
+## Common Misconceptions
+- Maxwell relations are physical laws that need their own experimental support. (They are mathematical identities that follow from U, H, A and G having exact differentials. The physics enters through the fundamental relation dU = T dS − P dV.)
+- Any variable can be held constant in a Maxwell relation. (Each relation uses one potential's natural variables, and the subscripts follow from that potential; mixing them produces a false identity.)
+- The minus signs are a convention and can be dropped. (They come from the signs in the differentials, such as −S dT in dG, and dropping one gives an entropy change of the wrong sign.)
+- Maxwell relations alone give entropy values. (They give derivatives of S. To get S you integrate along a path, which also needs heat-capacity data such as c_p = T(∂s/∂T)_P and a reference state.)
+
 ## Questions
 
 ```yaml

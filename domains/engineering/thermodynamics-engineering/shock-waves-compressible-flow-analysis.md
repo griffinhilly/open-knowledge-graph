@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Normal shock waves are thin regions where supersonic flow decelerates to subsonic with large irreversible entropy increase. Rankine-Hugoniot relations govern pressure, temperature, and velocity jumps across the shock. Stagnation pressure always drops; entropy always increases. Shock location and strength significantly affect inlet pressure recovery in supersonic vehicles and compressor inlet conditions.
 
+## How It's Best Learned
+Work one normal-shock case end to end. For air at M₁ = 2.0, a normal shock table gives M₂ ≈ 0.577, p₂/p₁ = 4.5, T₂/T₁ ≈ 1.69 and p₀₂/p₀₁ ≈ 0.72. Use T₀ = T(1 + 0.2M²) to confirm that stagnation temperature is the same on both sides. Then repeat at M₁ = 1.2 and 3.0 and plot p₀₂/p₀₁ against M₁ to see the loss grow with shock strength.
+
+## Common Misconceptions
+- If stagnation temperature is conserved across a shock, stagnation pressure must be conserved too. (T₀ stays constant because the shock is adiabatic, but entropy rises, and for a perfect gas p₀₂/p₀₁ = exp(−Δs/R), so stagnation pressure falls.)
+- The kinetic energy lost across a shock disappears from the flow. (Total enthalpy is conserved, so the kinetic energy becomes static enthalpy and raises T₂. What is lost is stagnation pressure, the ability to turn that energy back into pressure or work.)
+- A strong enough normal shock can leave the flow still supersonic. (Behind a normal shock M₂ is below 1 for any M₁ above 1; as M₁ grows, M₂ approaches about 0.38 for γ = 1.4. Oblique shocks are the ones that can leave supersonic flow behind them.)
+- A shock could also turn subsonic flow into supersonic flow. (For a perfect gas such an expansion shock would lower entropy in an adiabatic process, which the second law forbids, so normal shocks only compress.)
+
 ## Questions
 
 ```yaml
