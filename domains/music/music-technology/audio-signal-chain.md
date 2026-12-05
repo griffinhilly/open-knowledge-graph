@@ -23,9 +23,17 @@ The audio signal chain is the ordered path a sound travels from its source to it
 
 A typical recording chain runs: sound source → transducer (microphone or pickup) → preamp → analog-to-digital converter → DAW track → plugins (EQ, compression, effects) → master bus → digital-to-analog converter → amplifier → monitors. Each stage has an optimal operating level and can introduce noise, distortion, or coloration if used incorrectly.
 
-Gain staging — setting appropriate signal levels at each point in the chain — is one of the most important concepts in audio production. Insufficient gain produces a weak signal buried in noise; excessive gain causes clipping distortion. The goal is to maintain healthy signal levels (avoiding both extremes) at each stage. In the analog domain, this typically means targeting levels around -18 to -12 dBFS to leave headroom. Digital summing in modern DAWs has relaxed some constraints, but improper gain staging upstream (in preamps or converters) cannot be corrected later.
+Gain staging — setting appropriate signal levels at each point in the chain — is one of the most important concepts in audio production. Insufficient gain produces a weak signal buried in noise; excessive gain causes clipping distortion. The goal is to maintain healthy signal levels (avoiding both extremes) at each stage. Inside the DAW, this typically means keeping average levels around -18 to -12 dBFS to leave headroom. Digital summing in modern DAWs has relaxed some constraints, but improper gain staging upstream (in preamps or converters) cannot be corrected later.
 
 Signal flow also determines how parallel and series routing work. Insert effects (placed in series) process every signal molecule passing through. Send/return (parallel) effects blend a processed copy with the dry signal, preserving transients. Understanding when to use series versus parallel routing — for compression, saturation, or reverb — directly shapes the character and depth of a mix.
+
+## How It's Best Learned
+Draw the chain from source to monitors as a block diagram and label each stage with its signal level: mic level, line level, then dBFS inside the DAW. Then follow one signal through a real interface: set preamp gain so peaks stay well below 0 dBFS, put a compressor on an insert and a reverb on a send, and move the reverb to an insert set fully wet to hear series versus parallel routing.
+
+## Common Misconceptions
+- A track recorded too quietly can be fixed later by turning it up. (Raising the level also raises the noise recorded with it; the signal-to-noise ratio is set at the preamp and converter.)
+- Insert and send effects do the same thing. (An insert processes the whole signal in series; a send feeds a copy to a parallel effect that is blended with the dry track.)
+- The order of processors does not matter if the same ones are used. (Order changes the result; a compressor placed before an EQ responds to a different signal than one placed after it.)
 
 ## Questions
 

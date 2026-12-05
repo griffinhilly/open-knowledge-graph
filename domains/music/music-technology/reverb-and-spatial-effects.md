@@ -25,7 +25,16 @@ Digital reverb algorithms recreate these reflection patterns through mathematica
 
 Convolution reverb takes a different approach: it captures the acoustic fingerprint of a real space through an impulse response (IR) recording — a starter pistol shot or sine sweep in a cathedral, stairwell, or scoring stage. The IR is then convolved with the dry audio signal using FFT-based processing, mathematically placing the sound in that exact acoustic environment. The result can be uncannily realistic but requires more CPU and offers less real-time control than algorithmic approaches.
 
-Delay effects repeat the signal at discrete intervals, creating echo effects that range from subtle timing reinforcement (slapback at 50–120ms) to rhythmic dotted-eighth or triplet delays synchronized to the song's tempo. Chorus, flanger, and phaser use very short delay lines (1–30ms) modulated by LFOs to create movement, width, and psychoacoustic thickness.
+Delay effects repeat the signal at discrete intervals, creating echo effects that range from subtle timing reinforcement (slapback at 50–120ms) to rhythmic dotted-eighth or triplet delays synchronized to the song's tempo. Chorus and flanger use very short delay lines (1–30ms) modulated by LFOs, and phasers sweep a chain of all-pass filters, to create movement, width, and psychoacoustic thickness.
+
+## How It's Best Learned
+Put one algorithmic reverb on a send and run a snare through it, changing one parameter at a time: pre-delay from 0 to 40 ms, decay from about 0.8 to 3 seconds, then high-frequency damping. Then load a convolution reverb with an impulse response of a real room and compare it with an algorithmic preset of similar decay.
+
+## Common Misconceptions
+- Reverb and delay are the same effect at different settings. (Delay repeats the signal as distinct echoes; reverb is a dense wash of many reflections with no distinct repeats.)
+- More reverb makes a mix sound bigger. (Too much reverb pushes parts back and blurs low end and timing; filtering the reverb return and choosing a decay that suits the tempo give space without mud.)
+- A reverb on a send should have its wet/dry control set halfway. (On a send/return the reverb is usually set to 100% wet, and the send level sets the blend.)
+- Convolution reverb is always better because it captures a real space. (It reproduces one space accurately but offers less real-time control; algorithmic reverbs are often preferred for creative shaping.)
 
 ## Questions
 
@@ -66,6 +75,6 @@ Delay effects repeat the signal at discrete intervals, creating echo effects tha
 
 Reverb is one of the most powerful mixing tools because it fundamentally affects perceived space and depth. Dry, un-reverbed sounds feel close and present; heavy reverb pushes elements back and creates a sense of large acoustic environments. Strategic use of different reverb types and amounts creates a three-dimensional mix where elements occupy distinct positions in a simulated acoustic space.
 
-The choice between algorithmic and convolution reverb depends on the application. Convolution excels when accuracy to a specific real space matters — film scoring on virtual stages, orchestral simulation, acoustic guitar in a specific concert hall. Algorithmic excels for creative sound design, real-time flexibility, and the warmth of classic hardware units (like the EMT 140 plate, Lexicon 480L, or Bricasti M7) that have been used on iconic recordings.
+The choice between algorithmic and convolution reverb depends on the application. Convolution excels when accuracy to a specific real space matters — film scoring on virtual stages, orchestral simulation, acoustic guitar in a specific concert hall. Algorithmic excels for creative sound design, real-time flexibility, and the warmth of classic hardware units (like the Lexicon 480L or Bricasti M7) that have been used on iconic recordings.
 
 The interplay between reverb and EQ is particularly important. Applying high-pass and low-pass filters to a reverb — cutting below 200–300 Hz and above 8–10 kHz — prevents the reverb from muddying low-end elements while allowing the tail to breathe in the mid-high range. This technique, called EQ on the reverb return, is standard practice in professional mixing.

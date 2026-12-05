@@ -27,6 +27,15 @@ Pitch estimation and chord recognition require identifying the fundamental frequ
 
 Beat tracking and tempo estimation use onset detection and autocorrelation to find the pulse underlying rhythmic audio. Dynamic time warping (DTW) aligns two audio sequences of different tempos or durations, enabling score-to-audio alignment, cover song detection, and performance comparison.
 
+## How It's Best Learned
+Load one short song into a library such as librosa and plot its waveform, mel spectrogram, chromagram and onset strength, then estimate the tempo. Compare the chromagram with the known chords and the detected onsets with the drum hits to see what each feature captures and where it fails.
+
+## Common Misconceptions
+- MIR software reads the notes directly from the audio file. (An audio file holds sample values, not notes; pitch, chords and beats are estimated from features computed on the signal, and the estimates can be wrong.)
+- A chromagram shows which octave a note is in. (It folds all octaves into 12 pitch classes, so register information is lost.)
+- MFCCs measure pitch. (They summarize the spectral envelope, which relates to timbre, and are largely insensitive to the exact pitch.)
+- Tempo detection gives one unambiguous answer. (Beat trackers often lock to half or double the tempo a listener would tap, especially with syncopation or rubato.)
+
 ## Questions
 
 ```yaml
@@ -43,7 +52,7 @@ Beat tracking and tempo estimation use onset detection and autocorrelation to fi
 - question: "True or false: A chromagram preserves the octave information of detected pitches."
   type: true-false
   answer: false
-  explanation: "A chromagram folds all detected pitches into 12 pitch classes (C, C#, D... B), ignoring octave. Middle C, C4, and low C all contribute to the same 'C' bin. This makes chromagrams useful for chord and key analysis but removes octave register information."
+  explanation: "A chromagram folds all detected pitches into 12 pitch classes (C, C#, D... B), ignoring octave. High C, middle C (C4), and low C all contribute to the same 'C' bin. This makes chromagrams useful for chord and key analysis but removes octave register information."
 
 - question: "What is Dynamic Time Warping (DTW) used for in MIR?"
   type: short-answer

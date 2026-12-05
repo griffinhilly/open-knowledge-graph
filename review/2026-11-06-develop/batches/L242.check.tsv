@@ -1,0 +1,89 @@
+domains/music/music-technology/ai-music-generation.md	how	3	0	ok
+domains/music/music-technology/ai-music-generation.md	mis	8	0	ok
+domains/music/music-technology/ai-music-generation.md	old:core	1	0	fixed	writer flag 10: Suno listed as a diffusion system, but Suno has not published its architecture; unverified, so removed from the example list (Stable Audio, Riffusion kept)
+domains/music/music-technology/ai-music-generation.md	old:q:2:explanation	1	1	fixed	writer flag 10: diffusion "can generate in parallel (one pass of denoising)" contradicted the Q's own answer ("iteratively denoising") and the new misconception bullet; now "refine the whole clip in parallel over a series of denoising steps"
+domains/music/music-technology/algorithmic-composition.md	how	3	0	ok
+domains/music/music-technology/algorithmic-composition.md	mis	8	0	ok
+domains/music/music-technology/analog-to-digital-conversion-audio.md	how	3	0	ok
+domains/music/music-technology/analog-to-digital-conversion-audio.md	mis	6	1	fixed	"Peaks that reach 0 dBFS clip": a sample at exactly 0 dBFS is full scale, not clipped; clipping is an input that would go past it. Now "Peaks that would go past 0 dBFS clip"
+domains/music/music-technology/analog-to-digital-conversion-audio.md	old:core	1	1	fixed	writer flag 14: external word clock said to be "eliminating jitter artifacts"; a word clock keeps devices on one sample rate and does not remove jitter (it can add some versus a converter's internal clock). Now "stay locked to the same sample rate instead of drifting apart"
+domains/music/music-technology/audio-codecs-and-formats.md	how	4	0	ok
+domains/music/music-technology/audio-codecs-and-formats.md	mis	8	0	ok	bullet 3 credits AAC's edge over MP3 to its "psychoacoustic model", matching the Core Idea; the gain comes mostly from AAC's coding tools (pure MDCT filterbank, TNS). Common simplification, left as is
+domains/music/music-technology/audio-codecs-and-formats.md	old:core	1	0	fixed	writer flag 20: Opus "used by Spotify" unverified (Spotify streams Ogg Vorbis and AAC); removed Spotify, kept Discord and WhatsApp
+domains/music/music-technology/audio-programming-fundamentals.md	how	4	0	ok
+domains/music/music-technology/audio-programming-fundamentals.md	mis	8	0	ok
+domains/music/music-technology/audio-signal-chain.md	how	3	1	fixed	exercise moved the reverb "to an insert at a partial wet setting to hear series versus parallel routing"; a partial-wet insert blends dry and wet inside the plugin, which is parallel, so the comparison would show almost no difference. Now "an insert set fully wet"
+domains/music/music-technology/audio-signal-chain.md	mis	6	0	ok
+domains/music/music-technology/audio-signal-chain.md	old:core	1	1	fixed	writer flag 12: "In the analog domain ... -18 to -12 dBFS"; dBFS is a digital scale. Now "Inside the DAW ... average levels around -18 to -12 dBFS", which also reconciles it with the Q3 peak target (-12 to -6 dBFS)
+domains/music/music-technology/beat-making-and-arrangement.md	how	3	0	ok
+domains/music/music-technology/beat-making-and-arrangement.md	mis	6	0	ok
+domains/music/music-technology/digital-audio-fundamentals.md	how	3	0	ok
+domains/music/music-technology/digital-audio-fundamentals.md	mis	8	1	fixed	staircase bullet: "the steps exist only in how samples are drawn on screen" overstated; zero-order-hold DACs do produce a staircase before the reconstruction filter. Now "the staircase is a way of drawing the samples, not the waveform that reaches the speakers"
+domains/music/music-technology/digital-audio-fundamentals.md	old:core	1	1	fixed	writer flag 21: "record at 24-bit/96kHz or higher to preserve headroom" overgeneralized (48 kHz is very common) and credited sample rate with headroom; now "usually record at 24-bit, commonly at 48 kHz or 96 kHz, so that the extra bit depth leaves headroom"
+domains/music/music-technology/digital-audio-workstation-workflow.md	how	3	0	ok
+domains/music/music-technology/digital-audio-workstation-workflow.md	mis	8	0	ok
+domains/music/music-technology/dynamic-range-compression.md	how	4	0	ok	worked example checked: -8 dBFS is 12 dB over -20, 12/4 = 3, output -17 dBFS, 9 dB reduction
+domains/music/music-technology/dynamic-range-compression.md	mis	8	0	ok
+domains/music/music-technology/dynamic-range-compression.md	old:ex	1	0	fixed	writer flag 19: "too slow a release causes pumping and breathing"; most sources tie pumping and breathing to release times that are too fast. Hedged to "a release poorly matched to the material causes audible pumping and breathing"
+domains/music/music-technology/electronic-music-production.md	how	3	0	ok
+domains/music/music-technology/electronic-music-production.md	mis	6	0	ok
+domains/music/music-technology/electronic-music-production.md	old:ex	1	1	fixed	writer flag 8: TR-808 "fixed tempo"; the 808 has a tempo control. Removed from the list of limitations
+domains/music/music-technology/equalization-theory.md	how	3	0	ok
+domains/music/music-technology/equalization-theory.md	mis	6	0	ok
+domains/music/music-technology/live-performance-technology.md	how	4	1	fixed	"compute the delay for a fill speaker as its distance divided by 340 m/s" left the distance undefined; delay timing uses the fill's distance from the main PA. Added "from the main PA" (17 m / 340 m/s = 50 ms checked)
+domains/music/music-technology/live-performance-technology.md	mis	8	0	ok
+domains/music/music-technology/loudness-standards-metering.md	how	3	0	ok
+domains/music/music-technology/loudness-standards-metering.md	mis	8	0	ok
+domains/music/music-technology/loudness-standards-metering.md	old:core	1	1	fixed	writer flag 13: K-weighting said to boost "the 2–5 kHz range"; BS.1770 K-weighting is a high shelf of about +4 dB above roughly 2 kHz plus a low-frequency high-pass. Now "raising frequencies above about 2 kHz by roughly 4 dB"
+domains/music/music-technology/loudness-standards-metering.md	old:q:2:answer	1	1	fixed	writer flag 13: "Streaming platforms require true peaks below -1 dBTP"; platform guidance (Spotify, Apple) is a recommendation. Now "recommend keeping true peaks below -1 dBTP"
+domains/music/music-technology/mastering-fundamentals.md	how	3	0	ok
+domains/music/music-technology/mastering-fundamentals.md	mis	6	0	ok
+domains/music/music-technology/max-msp-pure-data.md	how	4	0	ok	metro 250 -> random 12 -> + 60 -> mtof checked: notes 60-71, middle C to the B above; osc~/cycle~, *~, dac~ exist in both programs
+domains/music/music-technology/max-msp-pure-data.md	mis	6	1	fixed	bullet 2: "crossing between them needs objects such as sig~ and snapshot~" overstated and contradicted the file's own How section, which wires mtof straight into osc~/cycle~ (many signal inlets accept floats). Now: a signal needs snapshot~ to become control data, and sig~ makes a signal where an inlet expects one
+domains/music/music-technology/max-msp-pure-data.md	old:core	1	1	fixed	same overstatement in Core Idea ("connections between them require explicit conversion objects"); now "often require"
+domains/music/music-technology/microphone-types-and-techniques.md	how	3	0	ok
+domains/music/music-technology/microphone-types-and-techniques.md	mis	6	0	ok
+domains/music/music-technology/midi-protocol-and-sequencing.md	how	4	0	ok
+domains/music/music-technology/midi-protocol-and-sequencing.md	mis	6	0	ok
+domains/music/music-technology/mixing-fundamentals.md	how	3	0	ok
+domains/music/music-technology/mixing-fundamentals.md	mis	6	0	ok
+domains/music/music-technology/music-information-retrieval.md	how	3	0	ok
+domains/music/music-technology/music-information-retrieval.md	mis	8	0	ok
+domains/music/music-technology/music-information-retrieval.md	old:q:1:explanation	1	1	fixed	"Middle C, C4, and low C" listed middle C and C4 as different notes (they are the same); now "High C, middle C (C4), and low C"
+domains/music/music-technology/reverb-and-spatial-effects.md	how	3	0	ok
+domains/music/music-technology/reverb-and-spatial-effects.md	mis	8	0	ok
+domains/music/music-technology/reverb-and-spatial-effects.md	old:core	1	1	fixed	writer flag 5: phaser grouped with chorus and flanger as using short delay lines; phasers sweep all-pass filter stages. Now "Chorus and flanger use very short delay lines ..., and phasers sweep a chain of all-pass filters"
+domains/music/music-technology/reverb-and-spatial-effects.md	old:ex	1	1	fixed	writer flag 6: EMT 140 listed as an algorithmic reverb unit; it is an electromechanical plate. Removed from the example list (Lexicon 480L, Bricasti M7 kept)
+domains/music/music-technology/sampling-and-drum-machines.md	how	3	0	ok
+domains/music/music-technology/sampling-and-drum-machines.md	mis	8	0	ok
+domains/music/music-technology/sampling-and-drum-machines.md	old:core	3	3	fixed	writer flag 7: Linn LM-1 listed as (partly) analog, but it played digital samples (moved to the PCM list); TR-909 listed as analog, but its cymbals and hi-hats are samples (now noted); "cannot be replicated by simply using drum samples" overstated given how widely 808 samples are used (now "differ sharply from recordings of acoustic drums")
+domains/music/music-technology/sampling-theory-audio.md	how	4	0	ok	folding numbers checked: 44.1-25 = 19.1, 44.1-40 = 4.1 kHz
+domains/music/music-technology/sampling-theory-audio.md	mis	8	0	ok
+domains/music/music-technology/sampling-theory-audio.md	ex	14	1	fixed	new paragraphs checked (folding: 19.1, 14.1, 18 kHz correct; inharmonic aliasing; reconstruction; 10 kHz at 44.1 kHz = 4.41 samples/cycle; rate choice). "A DAC does not join the samples with steps" is false for zero-order-hold DACs before the filter; now "The final output of a DAC is not a staircase or a set of straight lines"
+domains/music/music-technology/sampling-theory-audio.md	old:core	1	1	fixed	writer flag 4: phase vocoder called a time-domain technique; it is frequency-domain (STFT). Now "Time-domain techniques like granular synthesis, and frequency-domain techniques like phase vocoders, operate on the sampled audio"
+domains/music/music-technology/sampling-theory-audio.md	old:ex	1	1	fixed	writer flag 3: "higher rates mean smaller buffer sizes for equivalent latency" reversed (latency = buffer / rate); now "a buffer of the same size in samples gives lower latency at a higher rate"
+domains/music/music-technology/sound-design-film-games.md	how	3	0	ok
+domains/music/music-technology/sound-design-film-games.md	mis	8	0	ok
+domains/music/music-technology/sound-design-film-games.md	old:ex	1	1	fixed	writer flag 9: baby elephant credited to the T. rex "footstep ... played through a tube"; the widely reported baby elephant recording is the core of the T. rex roar. Now "the T. rex roar ... (built around a recording of a baby elephant)"
+domains/music/music-technology/spatial-audio-ambisonics.md	how	3	0	ok	(order+1)^2 = 4, 9, 16 checked
+domains/music/music-technology/spatial-audio-ambisonics.md	mis	8	0	ok
+domains/music/music-technology/spatial-audio-ambisonics.md	old:q:3:explanation	1	1	fixed	writer flag 11: "bed (up to 9.1.6 ...) with up to 118 objects"; 118 objects = 128 inputs minus a 10-channel 7.1.2 bed (a 16-channel bed would leave 112), and the question's own correct option says "like 7.1.2". Now "commonly 7.1.2"
+domains/music/music-technology/spatial-audio-ambisonics.md	old:ex	1	1	fixed	writer flag 11: "at minimum a 7.1.4 bed" used "bed" for the monitoring speaker layout; now "usually at least a 7.1.4 layout"
+domains/music/music-technology/stereo-imaging-panning.md	how	4	0	ok
+domains/music/music-technology/stereo-imaging-panning.md	mis	8	0	ok
+domains/music/music-technology/stereo-imaging-panning.md	old:core	2	2	fixed	writer flags 1-2: "low-pass filter to the side channel below 200 Hz" makes the lows mono only with a high-pass (now "high-pass filter at about 200 Hz to the side channel"); Haas effect described as one sound reaching one ear 1-30 ms before the other, but interaural delays are under about 1 ms and precedence concerns two arrivals of the same sound from two directions (rewritten; "louder" now "somewhat louder"). Also noted, not edited: Waves S1 credited with exploiting the Haas principle, though it is a shuffler/M-S width tool
+domains/music/music-technology/stereo-imaging-panning.md	old:q:0:options	1	1	fixed	writer flag 2: keyed option 1 repeated the "arriving at one ear 1–30 ms before the other" error; now a sound "from one direction 1–30 ms before a copy from another direction"
+domains/music/music-technology/stereo-imaging-panning.md	old:q:0:explanation	1	1	fixed	writer flag 2: precedence effect explained as the brain using interaural timing differences; it is localization by first arrival with later copies' direction suppressed. Reworded
+domains/music/music-technology/synthesis-fm-and-additive.md	how	4	0	ok
+domains/music/music-technology/synthesis-fm-and-additive.md	mis	8	1	fixed	bullet 3: "non-integer ratios give inharmonic spectra" is false for ratios like 1:1.5 or 1:0.5, which give harmonic spectra with a lower fundamental. Now "ratios such as 1:1.4 place the sidebands where they do not suggest a clear fundamental, so the tone sounds metallic or bell-like". Same textbook simplification remains in old Q3 explanation and Q4 (noted, not edited)
+domains/music/music-technology/synthesis-fm-and-additive.md	old:core	1	1	fixed	writer flag 17: iZotope RX said to decompose audio into additive components; RX is STFT spectral repair, not additive resynthesis. Removed (SPEAR kept)
+domains/music/music-technology/synthesis-fm-and-additive.md	old:ex	2	1	fixed	writer flag 17: "a DX7 cost far less than a Moog" is false against the Minimoog (about $1,495 vs the DX7's $1,995); now "less than many polyphonic synthesizers of its day". "Spitfire's granular engine resynthesizes recordings as additive partial tracks" unverified; replaced with Logic Pro's Alchemy, which has additive and spectral resynthesis
+domains/music/music-technology/synthesis-subtractive.md	how	3	0	ok
+domains/music/music-technology/synthesis-subtractive.md	mis	6	1	fixed	bullet 1: "a filter shapes only the harmonics the oscillator already provides" contradicted the file's own Explainer (ladder-filter saturation). Now "Apart from self-oscillation and mild saturation in some analog designs, a filter only reshapes ..."
+domains/music/music-technology/synthesis-subtractive.md	old:core	1	1	fixed	writer flag 18: "the oldest ... synthesis method"; additive tonewheel instruments (Telharmonium, Hammond organ) came earlier. Now "one of the oldest"
+domains/music/music-technology/synthesis-wavetable-granular.md	how	2	0	ok
+domains/music/music-technology/synthesis-wavetable-granular.md	mis	8	0	ok
+domains/music/music-technology/synthesis-wavetable-granular.md	old:ex	1	1	fixed	writer flag 16: granular called "the dominant technique for professional time-stretching ... (Melodyne, Logic's Flex Time)"; commercial stretchers use several methods, including phase-vocoder ones (Flex Time's Polyphonic mode), and Melodyne's method is not documented as granular. Now "one of the main approaches ..., alongside phase-vocoder methods"
+domains/music/music-technology/vocal-processing-techniques.md	how	3	0	ok
+domains/music/music-technology/vocal-processing-techniques.md	mis	8	0	ok
+domains/music/music-technology/vocal-processing-techniques.md	old:core	1	0	fixed	writer flag 15: chain placed pitch correction after compression and saturation; common practice puts it early so its detector reads the unprocessed pitch. Hedged: chain kept, with "pitch correction usually placed early, before compression and saturation"

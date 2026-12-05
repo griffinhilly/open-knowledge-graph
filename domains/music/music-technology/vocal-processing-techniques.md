@@ -23,13 +23,22 @@ status: validated
 ## Core Idea
 The vocal is the most perceptually prominent element in most popular music — listeners focus on it first, and its clarity, emotion, and presence define the character of a song. Vocal processing is the set of techniques used to clean up, correct, shape, and enhance a recorded vocal performance so it sits perfectly in the mix and conveys the intended emotional impact.
 
-The standard vocal processing chain runs roughly: noise reduction → high-pass filter → de-esser → EQ → compression → saturation → pitch correction → reverb/delay. Not all stages are necessary for every vocal, but the order reflects a logic: fix problems first (noise, proximity effect buildup, sibilance), then shape tone, then manage dynamics, then add character and space.
+The standard vocal processing chain runs roughly: noise reduction → high-pass filter → de-esser → EQ → compression → saturation → reverb/delay, with pitch correction usually placed early, before compression and saturation, so it tracks the unprocessed pitch. Not all stages are necessary for every vocal, but the order reflects a logic: fix problems first (noise, proximity effect buildup, sibilance), then shape tone, then manage dynamics, then add character and space.
 
 High-pass filtering at 80–100 Hz removes handling noise, plosive energy below the fundamental, and low-frequency room rumble. The de-esser — a frequency-selective compressor targeting the 5–10 kHz sibilance range — reduces the harshness of 's', 'sh', and 't' consonants, which are disproportionately amplified by condenser microphones and can cause distortion in limiters. EQ shapes the tonal character: a gentle boost at 2–5 kHz adds presence and intelligibility; a cut at 400–600 Hz reduces boxiness; careful high shelf additions add air without harshness.
 
 Pitch correction (Auto-Tune, Melodyne) operates on two paradigms. Real-time correction (like Auto-Tune's retune speed parameter) smoothly nudges notes toward their nearest correct pitch — at fast settings, it produces the robotic pitch-snapping effect that is a creative choice in its own right; at slow settings, it corrects intonation without audible processing. Melodyne's polyphonic and note-based editing allows manual repositioning of individual notes, vibrato editing, and formant-independent pitch shifting. Both tools require that the original performance have clear pitch intention to work from.
 
 Doubling — recording a second take of the same vocal line and layering it with the first — adds width, thickness, and a natural chorus effect. ADT (Automatic Double Tracking) uses a short modulated delay (25–35 ms) to simulate this effect without a second recording.
+
+## How It's Best Learned
+Process one vocal take in stages and bounce after each: high-pass, de-ess, EQ, compression, then reverb on a send, comparing each version with the previous one at matched level. To find sibilance, sweep a narrow EQ boost between 5 and 10 kHz during an "s" until it turns harsh, then set the de-esser's frequency there.
+
+## Common Misconceptions
+- Pitch correction can rescue any performance. (It works best when the singer's pitch intention is clear; heavy correction of a wandering take tends to sound processed.)
+- A de-esser is a fixed EQ cut on the top end. (It is a compressor for the sibilant band that acts only when an "s" or "sh" crosses its threshold, leaving the rest of the vocal's top end alone.)
+- Auto-Tune always sounds robotic. (At slow retune speeds it corrects intonation with little audible effect; the robotic snap comes from very fast settings and is often a deliberate choice.)
+- Copying the vocal track gives the same effect as singing a double. (An exact copy only makes the vocal louder; a double works through the small timing and pitch differences between takes, which ADT imitates with a modulated delay.)
 
 ## Questions
 

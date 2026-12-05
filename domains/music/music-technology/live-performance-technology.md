@@ -29,6 +29,15 @@ PA system design involves understanding coverage patterns, speaker placement, ti
 
 Gain before feedback — the amount of gain achievable before the microphone picks up its own amplified signal and causes feedback — is the fundamental constraint of live sound. It is maximized by: using directional microphones, positioning microphones close to sources, keeping monitors behind (rather than in front of) microphones, using acoustic treatment to reduce room modes, and applying narrow parametric EQ cuts at feedback frequencies (identified through a ring-out process before the show).
 
+## How It's Best Learned
+Ring out a wedge in an empty room with the vocal mic in its performance position: raise the monitor gain until a tone starts to feed back, find its frequency on an analyzer, notch it with a narrow cut, and repeat for the next two or three. Then compute the delay for a fill speaker as its distance from the main PA divided by about 340 m/s; 17 m gives about 50 ms.
+
+## Common Misconceptions
+- Feedback can only be stopped by turning everything down. (Directional mics, close placement, monitor positioning and narrow EQ cuts all raise the gain available before feedback.)
+- A cardioid mic rejects everything except sound from the front. (It rejects most strongly at the rear, which is why wedges are placed behind it; sound from the sides is only partly reduced.)
+- The mix set at soundcheck will sound the same with a full audience. (An audience absorbs high frequencies and reduces reflections, which shortens the reverb time and changes the room's tone.)
+- Performers hear the same mix as the audience. (Front-of-house feeds the main PA; monitor mixes are separate and set for each performer.)
+
 ## Questions
 
 ```yaml

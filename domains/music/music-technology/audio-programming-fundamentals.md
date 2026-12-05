@@ -27,6 +27,15 @@ DSP fundamentals for audio programming include: FIR (Finite Impulse Response) an
 
 Plugin development (VST, VST3, AU, AAX) adds a layer on top of DSP: implementing the processor interface (processBlock/render callback), parameter management, state serialization for save/recall, thread-safe communication between the audio thread and GUI thread using lock-free data structures (atomic variables, ring buffers), and latency reporting so the DAW can compensate for look-ahead processing.
 
+## How It's Best Learned
+Start with the smallest working program: a sine oscillator built by phase accumulation that fills each callback buffer. Compute the deadline for the buffer size (512 samples at 44.1 kHz is about 11.6 ms), then add a busy loop inside the callback until the audio glitches, so the real-time rule is heard. Next build a circular-buffer delay and pass its time parameter from the GUI through an atomic variable.
+
+## Common Misconceptions
+- If the processing is fast on average, the audio thread is safe. (The callback has to meet its deadline every time; one slow call caused by a lock, an allocation or a file read is enough to cause a dropout.)
+- A larger buffer is always better because it prevents glitches. (Larger buffers give each callback more time but add latency, which matters when monitoring or playing an instrument live.)
+- A mutex is the safe way to share parameters between the GUI and audio threads. (A mutex can make the audio thread wait on the GUI thread; lock-free atomics or FIFO queues pass changes without blocking.)
+- A sawtooth computed directly, sample by sample, works at any pitch. (Its harmonics extend past Nyquist and alias, so oscillators need band limiting, for example band-limited wavetables.)
+
 ## Questions
 
 ```yaml

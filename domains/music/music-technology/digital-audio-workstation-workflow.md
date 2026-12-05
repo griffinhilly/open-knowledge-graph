@@ -29,6 +29,15 @@ The timeline (or arrangement view) places audio clips and MIDI regions in time. 
 
 Plugin formats (VST, VST3, AU, AAX) allow third-party processors — synthesizers, effects, analyzers — to integrate into the DAW's signal chain. CPU load management — understanding which plugins are heavy, how buffer size affects latency versus stability, when to freeze or bounce tracks — is essential for large sessions. Latency compensation (PDC, plugin delay compensation) ensures that plugin-induced delays don't cause tracks to slip out of time with each other.
 
+## How It's Best Learned
+Build a session template once: named and colored audio, MIDI and bus tracks, a reverb and a delay on return tracks, and routing already set to the master. Record a short idea at a 128-sample buffer, raise the buffer to 1024 samples for mixing, and freeze one heavy instrument track while watching the CPU meter.
+
+## Common Misconceptions
+- A MIDI track contains sound. (It stores note and controller data; the instrument it drives produces the audio.)
+- The smallest buffer size is best at every stage. (Small buffers keep latency low for recording but raise CPU load; larger buffers suit mixing.)
+- Freezing a track commits it permanently. (A frozen track can be unfrozen to edit its instrument or effects again; bouncing writes a new audio file and can leave the original in place.)
+- One DAW is the professional choice for every kind of work. (DAWs share the same core architecture but suit different contexts, such as Pro Tools for large studio and post-production sessions and Ableton Live for clip-based performance.)
+
 ## Questions
 
 ```yaml

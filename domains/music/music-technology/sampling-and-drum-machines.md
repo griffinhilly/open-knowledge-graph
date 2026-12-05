@@ -25,7 +25,16 @@ A sampler maps recorded audio to playable pitches or triggers. When a sample is 
 
 The loop point is central to instrument sampling. When a piano note sample is held, the attack and early sustain play once; the loop region (a splice point that plays repeatedly) sustains indefinitely; the release portion plays when the key is lifted. Finding clean loop points — where the phase and amplitude at the loop start and end are continuous — prevents audible clicks and discontinuities. Zero-crossing loop points (splicing at amplitude = 0) are the simplest approach; crossfade loops smooth transitions more effectively.
 
-Drum machines divide into two categories by sound generation. PCM drum machines (Roland TR-707, TR-727, Boss DR-880) use recorded samples of real drums; analog drum machines (Roland TR-808, TR-909, Linn LM-1 partially) synthesize drum sounds from analog circuits. The TR-808's synthesized kick — a sine wave swept rapidly downward through an exponential decay envelope, with a click transient at the start — produces the sub-heavy bass kick that defines countless genres of electronic music. These specific timbral signatures cannot be replicated by simply using drum samples.
+Drum machines divide into two categories by sound generation. PCM drum machines (Linn LM-1, Roland TR-707, TR-727, Boss DR-880) use recorded samples of real drums; analog drum machines (Roland TR-808, and the TR-909 apart from its sampled cymbals and hi-hats) synthesize drum sounds from analog circuits. The TR-808's synthesized kick — a sine wave swept rapidly downward through an exponential decay envelope, with a click transient at the start — produces the sub-heavy bass kick that defines countless genres of electronic music. These synthesized timbres differ sharply from recordings of acoustic drums.
+
+## How It's Best Learned
+Load one sustained note, such as a vocal "ah" or a string tone, into a sampler and play it two octaves up and down to hear the speed and timbre change. Then set a sustain loop, first at an arbitrary point to hear the click, then at zero crossings, then with a short crossfade. Finally program the same beat with a synthesized 808-style kick and a sampled acoustic kick.
+
+## Common Misconceptions
+- Raising a sample's pitch leaves its length unchanged. (Basic repitching changes playback speed, so higher notes are also shorter; time-stretching is needed to set pitch and duration separately.)
+- Every drum machine plays back recordings of drums. (Many do, but analog drum machines such as the TR-808 synthesize their sounds from circuits.)
+- A loop set at zero crossings is always clean. (Zero crossings avoid an amplitude jump, but the waveform's slope and tone also have to match; crossfade loops smooth what remains.)
+- One recording per instrument is enough for a realistic sampled instrument. (Stretching one sample far from its original pitch changes its timbre, so realistic instruments use samples at many pitches and several velocity layers.)
 
 ## Questions
 

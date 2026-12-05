@@ -27,6 +27,14 @@ Polar patterns define which directions a microphone is most sensitive to. Cardio
 
 Placement technique dramatically affects the recorded sound. The proximity effect — a bass boost that occurs in directional microphones as the sound source moves closer — can be used intentionally for warmth or managed to avoid excessive low frequencies. Distance from the source determines the ratio of direct sound to room reflections; closer placement captures more detail and isolation, while further placement captures more natural room ambience.
 
+## How It's Best Learned
+Record the same voice or acoustic guitar with a dynamic and a condenser side by side. Then move one cardioid mic from about 30 cm to 5 cm to hear proximity effect build, turn it 180° away from the source to hear its rear rejection, and compare with an omni at the same distance.
+
+## Common Misconceptions
+- Condensers are better microphones than dynamics. (They suit different jobs; dynamics handle high SPL and loud close sources well, which is why they are common on guitar cabinets and snare drums.)
+- The extra bass heard up close is a flaw in the microphone. (Proximity effect is a normal property of directional mics; it can be used for warmth or reduced by backing off or high-pass filtering.)
+- Moving the mic closer always gives a better recording. (Closer placement gains detail and isolation but loses room sound; distance sets the balance of direct and reflected sound.)
+
 ## Questions
 
 ```yaml

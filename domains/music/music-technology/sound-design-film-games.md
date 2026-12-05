@@ -29,6 +29,15 @@ Interactive audio for games introduces a fundamentally different constraint: rea
 
 Synthesis-based sound design creates sounds for objects, creatures, and phenomena that don't exist in reality. A spaceship engine, a magical spell, an alien creature's voice — none have reference recordings to work from. Synthesis-based design uses layered oscillators, noise generators, granular texture, pitch envelopes, and modulation to construct these sounds from components, guided by the emotional and narrative intention of the scene.
 
+## How It's Best Learned
+Take a 30-second film clip with its sound removed and rebuild the soundtrack in layers: dialogue (record your own ADR if needed), Foley performed to picture, hard effects placed on impacts, and music. Then set up one footstep event in Wwise or FMOD with several recorded variations and random pitch and volume, and compare it with one file triggered repeatedly.
+
+## Common Misconceptions
+- Most sounds in a film are recorded on set along with the picture. (Much of what is heard is added in post-production: Foley is performed to picture on a stage, and many effects are designed or drawn from libraries.)
+- A game sound is one file that plays whenever its event happens. (Middleware varies the sound by game state, distance, surface and randomized pitch and volume, so repeated events need not sound identical.)
+- A convincing sound effect has to be a recording of the real thing. (Audiences often accept constructed sounds as more convincing than the real source, and sounds for things that do not exist have to be designed from layers and synthesis.)
+- Foley and hard effects are the same thing. (Foley is performed in sync with the picture by artists on a stage; hard effects are designed sounds placed in the edit on specific events.)
+
 ## Questions
 
 ```yaml
@@ -68,6 +77,6 @@ Synthesis-based sound design creates sounds for objects, creatures, and phenomen
 
 Sound design for film and games represents one of the most multidisciplinary areas of audio production. Film sound designers must understand acoustics, psychoacoustics, synthesis, recording, and storytelling. Game audio designers add programming logic, data optimization (managing memory budgets for audio assets), and the mathematics of 3D audio spatialization.
 
-The influence of film sound design on popular perception of sound is profound and often invisible. The "Wilhelm scream" (a stock effect used in hundreds of films), the sound of a lightsaber (two overlapping tones of an idling film projector and an old television), and the T-rex footstep from Jurassic Park (a baby elephant snort played through a tube) are all constructed sounds that became culturally accepted as "how things sound." Sound designers have enormous power to shape expectation and experience through technically crafted audio.
+The influence of film sound design on popular perception of sound is profound and often invisible. The "Wilhelm scream" (a stock effect used in hundreds of films), the sound of a lightsaber (two overlapping tones of an idling film projector and an old television), and the T. rex roar from Jurassic Park (built around a recording of a baby elephant) are all constructed sounds that became culturally accepted as "how things sound." Sound designers have enormous power to shape expectation and experience through technically crafted audio.
 
 The game industry now rivals film in audio budget and technical sophistication. AAA games deploy thousands of unique audio assets with complex adaptive systems, binaural simulation for headphone play, physical-based audio (modeling reverb from actual room geometry), and procedurally generated audio that never exactly repeats. These systems are built on the same foundational principles — sampling, synthesis, signal processing — studied throughout music technology, applied toward interactive and narrative ends.

@@ -25,7 +25,16 @@ When audio content exists at frequencies above half the sample rate, aliasing oc
 
 Oversampling — recording at a multiple of the target sample rate — allows more gradual filter slopes, reducing phase distortion and ripple in the audio passband. Many modern converters oversample internally at 8x or 16x the output rate, then use digital filters to downsample to 44.1 or 48 kHz. This produces audibly cleaner results than steep analog anti-aliasing filters.
 
-Sample rate also matters for pitch-shifting and time-stretching algorithms. Time-domain techniques like granular synthesis and phase vocoders operate on the sample-level structure of audio. Higher sample rates provide more samples per period of each frequency, giving these algorithms more data to work with and producing less artifacting at extreme settings.
+Sample rate also matters for pitch-shifting and time-stretching algorithms. Time-domain techniques like granular synthesis, and frequency-domain techniques like phase vocoders, operate on the sampled audio. Higher sample rates provide more samples per period of each frequency, giving these algorithms more data to work with and producing less artifacting at extreme settings.
+
+## How It's Best Learned
+Practice the folding rule with numbers before listening: a tone between Nyquist and the sample rate reappears at the sample rate minus its frequency, so 25 kHz sampled at 44.1 kHz lands at 19.1 kHz and 40 kHz lands at 4.1 kHz. Then generate a rising sine sweep in code at 8 kHz with no filter and hear the pitch turn around once it passes 4 kHz.
+
+## Common Misconceptions
+- Sampling at exactly twice the highest frequency is enough. (The theorem requires a rate above twice the highest frequency, and real anti-aliasing filters need a transition band, which is one reason 44.1 kHz is used rather than 40 kHz.)
+- Frequencies above Nyquist disappear without a trace. (Without filtering, they fold back and appear as false tones at lower frequencies.)
+- A higher sample rate draws a smoother version of the same wave. (For a band-limited signal below Nyquist, ideal reconstruction recovers the waveform exactly; a higher rate extends the frequency range rather than smoothing audible content.)
+- Downsampling only means dropping samples. (Content above the new Nyquist frequency has to be filtered out first, or it will alias.)
 
 ## Questions
 
@@ -66,6 +75,12 @@ Sample rate also matters for pitch-shifting and time-stretching algorithms. Time
 
 Sampling theory provides the mathematical foundation for all digital audio systems. Claude Shannon and Harry Nyquist formalized the conditions for lossless digital representation of analog signals, and their theorem governs every decision about sample rate in modern audio hardware and software.
 
-The practical implications extend beyond the recording stage. Sample rate affects latency in real-time processing (higher rates mean smaller buffer sizes for equivalent latency), computational load in plugins (more samples per second to process), and the accuracy of time-domain algorithms. Understanding the Nyquist theorem prevents common errors like recording at rates too low for high-frequency content and failing to apply appropriate anti-aliasing when downsampling.
+The folding rule can be worked by hand. A component between the Nyquist frequency and the sample rate appears at the sample rate minus its own frequency. At 44.1 kHz, a 25 kHz tone appears at 19.1 kHz and a 30 kHz tone at 14.1 kHz; at 48 kHz, the same 30 kHz tone appears at 18 kHz. The false tone usually does not fit the harmonic series of the note that produced it, which is why aliasing sounds like added inharmonic tones rather than extra brightness.
+
+Reconstruction is the other half of the theorem. The final output of a digital-to-analog converter is not a staircase or a set of straight lines joining the samples. Its reconstruction filter removes the spectral images that sit above Nyquist, and what remains is the smooth, band-limited waveform the samples describe. This is why a 10 kHz tone sampled at 44.1 kHz, with only about four samples per cycle, plays back as a clean sine wave.
+
+The common audio rates follow from these limits. Human hearing reaches roughly 20 kHz, so a rate a little above 40 kHz is the minimum. The margin in 44.1 kHz and 48 kHz leaves room for the anti-aliasing filter to roll off between 20 kHz and Nyquist. Rates of 88.2 and 96 kHz place Nyquist far above hearing, which relaxes the filter design further at the cost of larger files and more processing.
+
+The practical implications extend beyond the recording stage. Sample rate affects latency in real-time processing (a buffer of the same size in samples gives lower latency at a higher rate), computational load in plugins (more samples per second to process), and the accuracy of time-domain algorithms. Understanding the Nyquist theorem prevents common errors like recording at rates too low for high-frequency content and failing to apply appropriate anti-aliasing when downsampling.
 
 Sampling theory also connects directly to synthesis and audio programming: wavetable synthesis scans through stored single-cycle waveforms at sample-accurate rates, and any synthesis algorithm generating frequencies above Nyquist must include appropriate limiting to prevent aliasing artifacts in the output.

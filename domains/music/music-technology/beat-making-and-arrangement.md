@@ -27,6 +27,14 @@ Sample-based production (dominant in hip-hop, lo-fi, trap) uses recordings from 
 
 Arrangement structure in electronic music typically follows an energy arc. Introductions establish the sonic palette before the drop. Verses are lower energy, often with fewer elements active. Choruses or drops are full-energy, with all elements present. Breakdowns strip back to a minimal state before building back to the drop. Understanding arrangement means knowing when to add and remove elements for maximum impact — the contrast created by a stripped breakdown makes the subsequent full-energy section hit harder.
 
+## How It's Best Learned
+Program one bar on a 16-step grid: kick on steps 1 and 9, snare on 5 and 13, hi-hat on every step. Vary the hi-hat velocities, add swing, and compare with the straight version. Then take an 8-bar loop and build a 32-bar arrangement by muting and unmuting parts, checking it against a reference track whose sections you have counted in bars.
+
+## Common Misconceptions
+- Quantizing every hit exactly to the grid makes drums sound professional. (Rigidly quantized patterns often sound mechanical; velocity variation, swing and small timing offsets are the main tools for groove.)
+- A strong loop is the same as a finished track. (Arrangement adds and removes elements over time; an unchanging loop tends to lose the listener over several minutes.)
+- A drop hits hard because it is the loudest part. (Much of its impact comes from contrast with the stripped-back section before it.)
+
 ## Questions
 
 ```yaml

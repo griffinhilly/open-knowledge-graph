@@ -27,6 +27,14 @@ Beyond note data, MIDI carries continuous controller (CC) messages for parameter
 
 MIDI sequencing in a DAW records these messages as time-stamped data in a piano roll or step sequencer, where notes appear as horizontal blocks positioned on a pitch grid. Unlike audio recordings, MIDI data is infinitely editable: notes can be moved, transposed, quantized to the nearest grid division, or given entirely new velocities — all without audio degradation. This malleability makes MIDI central to electronic, hip-hop, and pop production workflows.
 
+## How It's Best Learned
+Open a MIDI monitor and read the raw messages while playing: middle C appears as note 60 with its velocity, the mod wheel sends CC1, and the pitch bend wheel sends its own message type. Then record a phrase, switch the track to a different instrument and quantize it, which shows that the same data can drive any sound and stays editable.
+
+## Common Misconceptions
+- A MIDI file contains recorded sound. (It contains instructions such as note numbers, velocities and controller values; the sound depends on the instrument that plays them.)
+- Velocity is the same as volume. (Velocity reports how hard a note was struck and the instrument decides what it changes, often loudness and brightness; channel volume is a separate controller, CC7.)
+- Note 60 is named C4 in every program. (The number is fixed, but some manufacturers and DAWs label it C3 and others C4.)
+
 ## Questions
 
 ```yaml

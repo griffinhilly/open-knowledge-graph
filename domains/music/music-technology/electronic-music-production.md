@@ -29,6 +29,14 @@ Core production techniques include: layering (combining multiple sounds at the s
 
 Electronic music production relies heavily on the concept of the drop — a moment of maximum energy following a buildup. The buildup creates anticipation through rising pitch (white noise filtered upward), building density (adding more elements), or raising loudness. The drop releases this tension by either stripping to minimal elements then re-introducing the full arrangement, or by presenting the most energy-dense section of the track. Understanding this energy arc is the central skill of electronic arrangement.
 
+## How It's Best Learned
+Pick a reference track in the target genre, count its bars, and note where each element enters and leaves, then rebuild that structure with your own sounds. Add a compressor on the bass keyed from the kick, automate filter cutoff across an 8-bar buildup, and compare the groove with the sidechain on and off.
+
+## Common Misconceptions
+- Sidechain compression means a track compresses itself in a chain of effects. (The compressor listens to a different signal, often the kick, to decide when to turn down the track it sits on.)
+- Layering two sounds at the same pitch only makes the result louder. (The layers combine different harmonics and transients into a new timbre, and their phase relationship can reinforce or cancel parts of the spectrum.)
+- Writing the music and designing the sounds are separate stages. (In electronic production the choice of timbre is part of writing the part, so the two decisions happen together.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +78,4 @@ Electronic music production synthesizes skills from multiple areas of music tech
 
 Genre conventions provide scaffolding for learning arrangement. House music's 8-bar phrase structure, techno's minimal and functional aesthetic, drum and bass's complex polyrhythm over a two-step pattern, and ambient's timbral evolution over long timescales each offer different models for how electronic music organizes time and energy. Learning from existing tracks — analyzing bar counts, element entry and exit points, frequency content at different sections, dynamic range — is the most efficient path to developing arrangement intuition.
 
-The social and cultural context of electronic music — club culture, DJ culture, the relationship between production tools and genre aesthetics — is inseparable from the technical practice. The TR-808's limitations (fixed tempo, 16-step programming, analog synthesis) became the aesthetic constraints that defined entire genres. Understanding this connection between technology and culture helps explain why certain tools remain dominant and why emulations of vintage hardware hold commercial value alongside algorithmically superior alternatives.
+The social and cultural context of electronic music — club culture, DJ culture, the relationship between production tools and genre aesthetics — is inseparable from the technical practice. The TR-808's limitations (16-step programming, analog synthesis) became the aesthetic constraints that defined entire genres. Understanding this connection between technology and culture helps explain why certain tools remain dominant and why emulations of vintage hardware hold commercial value alongside algorithmically superior alternatives.

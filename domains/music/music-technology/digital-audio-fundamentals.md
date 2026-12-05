@@ -25,7 +25,16 @@ Bit depth determines the resolution of each sample — how many distinct amplitu
 
 When audio falls below the noise floor of the bit depth, quantization error introduces a gritty, grainy distortion. Dithering — adding low-level random noise — is applied when reducing bit depth (e.g., 24-bit to 16-bit for CD delivery) to spread this error more evenly across frequencies, converting harsh quantization distortion into benign noise.
 
-Modern production workflows record at 24-bit/96kHz or higher to preserve headroom for processing, then downsample for delivery. Understanding these tradeoffs is essential for setting up sessions correctly, selecting converters, and understanding why audio behaves differently at various quality settings.
+Modern production workflows usually record at 24-bit, commonly at 48 kHz or 96 kHz, so that the extra bit depth leaves headroom for processing, then convert to the delivery format. Understanding these tradeoffs is essential for setting up sessions correctly, selecting converters, and understanding why audio behaves differently at various quality settings.
+
+## How It's Best Learned
+Work the two key numbers by hand: the Nyquist frequency is half the sample rate (44.1 kHz gives 22.05 kHz), and dynamic range is about 6 dB per bit (16 bits gives about 96 dB, 24 bits about 144 dB). Then reduce a quiet piano fade-out to 8 bits with and without dither and listen to the tail, where truncation distortion is easy to hear.
+
+## Common Misconceptions
+- More bits capture higher frequencies. (Bit depth sets amplitude resolution and dynamic range; the sample rate sets the highest frequency that can be represented.)
+- A 44.1 kHz recording can hold frequencies up to 44.1 kHz. (The upper limit is half the sample rate, the Nyquist frequency, which is 22.05 kHz for CD audio.)
+- Digital audio plays back as a staircase because the samples are steps. (The converter's reconstruction filter turns the samples back into a smooth, band-limited waveform; the staircase is a way of drawing the samples, not the waveform that reaches the speakers.)
+- Dither makes audio worse because it adds noise. (When bit depth is reduced, low-level dither replaces distortion that follows the signal with steady, less objectionable noise.)
 
 ## Questions
 

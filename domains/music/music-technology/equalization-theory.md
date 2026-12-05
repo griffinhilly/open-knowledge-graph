@@ -27,6 +27,14 @@ The most common filter types in mixing are the high-pass filter (HPF), which rem
 
 Professional EQ practice tends to favor subtle moves with musical intent. A classic principle is "cut narrow, boost wide": narrow notches for problem frequencies (resonances, hum), broad boosts for tone shaping. This preserves naturalness while achieving the desired character. Equally important is understanding the masking problem — when two instruments occupy the same frequency range, one will obscure the other. Careful EQ decisions create frequency separation between elements, giving each instrument its own space.
 
+## How It's Best Learned
+Sweep a narrow boost (high Q, about +10 dB) slowly across a snare or vocal to find a ringing or boxy frequency, then turn that boost into a moderate cut at the same spot. Compare that cut at a high and a low Q. Then high-pass a guitar track, first while it is soloed and then in the full mix, and note how much low end it can lose before anything sounds missing.
+
+## Common Misconceptions
+- A higher Q affects a wider range of frequencies. (A higher Q makes the band narrower; a lower Q spreads the change over a wider range.)
+- Cutting is always better than boosting. (Cuts are often the safer fix for problems, but broad boosts are a normal tool for shaping tone.)
+- An EQ setting that sounds right on a soloed track will sound right in the mix. (Masking depends on the other instruments, so a track that sounds thin alone may sit well in the full mix.)
+
 ## Questions
 
 ```yaml

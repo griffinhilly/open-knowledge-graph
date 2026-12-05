@@ -23,9 +23,18 @@ Stereo imaging refers to the perception of width, depth, and spatial positioning
 
 Basic panning positions a signal somewhere between the left and right channels using amplitude differences. Hard panning (full left or right) moves an element to one extreme; center positioning has equal amplitude in both channels. Psychoacoustic panning exploits the interaural level difference (ILD) — the brain's sensitivity to level differences between the two ears as a localization cue — to create the sense that a sound comes from a specific direction without actually using headphone or speaker placement.
 
-Mid-side (M/S) processing in mixing separates the mix into the mid component (L+R sum, the mono information at center) and side component (L-R difference, everything not at center). Independent EQ and compression of mid and side allows precise control over stereo width. Boosting the side channel widens the image; cutting it narrows toward mono. Applying a low-pass filter to the side channel below 200 Hz ensures low-frequency content is mono — important for playback compatibility on club systems and for vinyl cutting (wide-field bass causes groove damage).
+Mid-side (M/S) processing in mixing separates the mix into the mid component (L+R sum, the mono information at center) and side component (L-R difference, everything not at center). Independent EQ and compression of mid and side allows precise control over stereo width. Boosting the side channel widens the image; cutting it narrows toward mono. Applying a high-pass filter at about 200 Hz to the side channel ensures low-frequency content is mono — important for playback compatibility on club systems and for vinyl cutting (wide-field bass causes groove damage).
 
-The Haas effect describes how a sound arriving at one ear slightly before the other (by 1–30 ms) is perceived as coming from the direction of the first arrival, even if the delayed copy is louder. Panning with slightly offset timing rather than pure amplitude creates a more realistic spatial impression than amplitude panning alone. Tools like the Waves S1, iZotope Ozone Imager, and a/b shuffle panning exploit this principle to create audible width beyond the speaker boundary.
+The Haas (precedence) effect describes how, when the same sound arrives from two directions with one copy 1–30 ms behind the other, it is perceived as coming from the direction of the first arrival, even if the delayed copy is somewhat louder. Panning with slightly offset timing rather than pure amplitude creates a more realistic spatial impression than amplitude panning alone. Tools like the Waves S1, iZotope Ozone Imager, and a/b shuffle panning exploit this principle to create audible width beyond the speaker boundary.
+
+## How It's Best Learned
+Pan four parts of a mix to distinct positions, sum the mix to mono, and listen for anything that drops in level or changes tone. Then duplicate a mono guitar, pan the copies hard left and right, and delay one side by about 15 ms: the image widens and leans toward the earlier side, and in mono the same track shows comb filtering.
+
+## Common Misconceptions
+- A pan knob moves a sound by delaying one side. (A standard pan control changes only the level sent to each channel; time offsets are a separate technique.)
+- The wider the mix, the better. (Very wide or out-of-phase material can cancel when the mix is summed to mono, as happens on phone speakers and many club systems.)
+- Boosting the mid channel widens a mix. (Width comes from raising the side channel relative to the mid; raising the mid narrows the image.)
+- Bass should be panned wide like other parts. (Low-frequency content is usually kept near the center so it survives mono summing and suits mono subwoofers and vinyl cutting.)
 
 ## Questions
 
@@ -34,11 +43,11 @@ The Haas effect describes how a sound arriving at one ear slightly before the ot
   type: multiple-choice
   options:
     - "The Haas effect describes how loud sounds appear brighter than quiet ones"
-    - "A sound arriving at one ear 1–30 ms before the other is perceived as coming from the direction of the early arrival — even if the delayed copy is slightly louder"
+    - "When a sound arrives from one direction 1–30 ms before a copy from another direction, it is perceived as coming from the direction of the early arrival — even if the delayed copy is slightly louder"
     - "The Haas effect is the distortion caused by overloaded stereo bus processors"
     - "It describes how bass frequencies are perceived as mono regardless of panning"
   answer: 1
-  explanation: "The Haas (or precedence) effect is a psychoacoustic phenomenon where the brain uses interaural timing differences — not just level differences — to localize sound. Adding a short delay to one channel creates a convincing spatial position with better width than amplitude-only panning."
+  explanation: "The Haas (or precedence) effect is a psychoacoustic phenomenon where the brain localizes a sound by its first arrival and gives little weight to the direction of copies that arrive shortly after. Adding a short delay to one channel creates a convincing spatial position with better width than amplitude-only panning."
 
 - question: "True or false: A stereo mix with wide elements that are out of phase will sound fine on a mono playback system."
   type: true-false

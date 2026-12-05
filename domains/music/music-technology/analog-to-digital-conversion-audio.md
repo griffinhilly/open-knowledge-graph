@@ -25,9 +25,17 @@ An analog-to-digital converter (ADC) transforms a continuous electrical audio si
 
 The quality of an ADC is defined by several specs. Dynamic range (measured in dB) describes the ratio between the loudest and quietest signals the converter can represent. Total harmonic distortion (THD) measures how much the converter adds spurious harmonics to a pure sine wave — lower is better. Signal-to-noise ratio (SNR) quantifies noise introduced by the converter's electronics. A high-quality professional ADC (like those in Apogee, Prism, or Benchmark converters) achieves dynamic ranges of 120+ dB and vanishingly low distortion; a cheap consumer ADC may introduce audible noise and nonlinearity.
 
-Clocking precision is critically important. The sample clock must fire at perfectly regular intervals; any variation in timing (jitter) produces sidebands and distortion around high-frequency tones. External word clocks allow multiple converters in a studio to synchronize to a single master clock, eliminating jitter artifacts when recording across multiple devices.
+Clocking precision is critically important. The sample clock must fire at perfectly regular intervals; any variation in timing (jitter) produces sidebands and distortion around high-frequency tones. External word clocks allow multiple converters in a studio to synchronize to a single master clock, so that devices recording together stay locked to the same sample rate instead of drifting apart.
 
 Modern audio interfaces integrate the ADC alongside preamps, phantom power, and digital I/O. The preamp stage — which amplifies the microphone signal to line level before conversion — is equally important: a noisy preamp degrades the signal before it ever reaches the converter.
+
+## How It's Best Learned
+Draw one cycle of a sine wave on graph paper, mark samples at equal time steps, and round each to the nearest of 8 levels (3 bits). Repeat with 16 levels (4 bits) and see the largest rounding error roughly halve. Then record the same source twice, once with peaks around -12 dBFS and once driven into clipping, and compare the two.
+
+## Common Misconceptions
+- A higher sample rate is what makes one converter sound better than another. (Converter quality also depends on its analog input stage, filtering, clock stability and noise, so a well-designed converter at 48 kHz can outperform a poor one at a higher rate.)
+- Recording as hot as possible gets the most out of the converter. (Peaks that would go past 0 dBFS clip, and that distortion cannot be repaired later; 24-bit converters have enough dynamic range to leave generous headroom.)
+- Aliasing can be removed after recording with a filter. (Once content above Nyquist has folded down, it sits at audible frequencies mixed with the real signal, so it has to be filtered out before sampling.)
 
 ## Questions
 

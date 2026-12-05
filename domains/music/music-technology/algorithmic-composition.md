@@ -27,6 +27,15 @@ Contemporary algorithmic composition uses several paradigms. Constraint-based co
 
 Live coding — writing and modifying algorithmic code in real time as a performance practice — has emerged as a distinct art form, exemplified by environments like TidalCycles (Haskell-based) and SuperCollider, where the code itself is projected to the audience.
 
+## How It's Best Learned
+Build a first-order Markov melody by hand. Count the note-to-note transitions in a short folk tune, turn the counts into a probability table, and use a list of random numbers to generate 16 new notes. Compare the result with the original to hear what local transitions capture and what phrase structure they miss, then write one L-system rule to contrast recursive generation with chance.
+
+## Common Misconceptions
+- Algorithmic composition began with computers. (Rule-based and chance methods are older: musical dice games date from the 18th century, and serial technique applied fixed permutation rules to a tone row.)
+- A Markov chain trained on a composer's music will reproduce that composer's large-scale forms. (A first-order chain conditions only on the current note, so it copies local step patterns but has no memory of phrases, cadences or sections.)
+- If an algorithm chooses the notes, the composer has no creative role. (The composer designs the rules, sets the parameters, picks the source data and decides which outputs to keep.)
+- More randomness makes generated music more interesting. (Uniform random choice tends to sound aimless; weighted probabilities and constraints give generated music much of its recognizable structure.)
+
 ## Questions
 
 ```yaml

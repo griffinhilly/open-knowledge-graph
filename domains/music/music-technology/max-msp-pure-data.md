@@ -23,11 +23,19 @@ status: validated
 ## Core Idea
 Max/MSP (Cycling '74) and Pure Data (Pd, created by Miller Puckette, who also created Max) are visual, dataflow-based programming environments for audio signal processing, interactive media, and experimental music. Rather than writing code in text, users connect graphical "objects" (boxes representing operations) with "patch cords" (connections representing signal or data flow) to build custom audio processing systems, instruments, and interactive installations.
 
-The two environments share a conceptual heritage — Pd is open-source and free; Max/MSP is commercial with a more polished GUI and Max for Live integration with Ableton Live. Both operate on two signal types: audio rate (MSP objects in Max, indicated by ~, processing at the sample rate) and control rate (Max message objects, operating at control-rate intervals suitable for event-based logic, MIDI, OSC, and parameter changes). Audio and control signals are fundamentally different rates and types; connections between them require explicit conversion objects (snapshot~ to convert audio to control; sig~ to convert control to audio).
+The two environments share a conceptual heritage — Pd is open-source and free; Max/MSP is commercial with a more polished GUI and Max for Live integration with Ableton Live. Both operate on two signal types: audio rate (MSP objects in Max, indicated by ~, processing at the sample rate) and control rate (Max message objects, operating at control-rate intervals suitable for event-based logic, MIDI, OSC, and parameter changes). Audio and control signals are fundamentally different rates and types; connections between them often require explicit conversion objects (snapshot~ to convert audio to control; sig~ to convert control to audio).
 
 Key capabilities include: real-time FFT processing (pfft~ enables per-bin spectral manipulation — spectral freezing, convolution, pitch-shifting), physical modeling synthesis (resonant body simulation using coupled resonators), custom MIDI processing and mapping, sensor data processing (OSC messages from accelerometers, cameras, microcontrollers), and generative music systems (probability-driven note generation, rule-based composition, Markov chains). Pure Data is also commonly used for embedded hardware projects (Bela, Raspberry Pi), due to its lightweight footprint and open-source license.
 
 Max's JavaScript support and Jitter (video/3D graphics) integration make it a complete multimedia programming environment used in interactive art installations, live visual performance (VJing), and experimental theater. The ecosystem of community objects (CNMAT externals, IRCAM tools, Cycling '74's own library) extends core functionality significantly.
+
+## How It's Best Learned
+Build the same small patch in Pd and in Max: a sine oscillator (osc~ in Pd, cycle~ in Max) through *~ for gain into dac~. Then drive its frequency from metro 250 → random 12 → + 60 → mtof, which plays a random note from middle C up to the B above it every 250 ms. The patch puts control messages and audio signals side by side, and the matching object names show the shared design.
+
+## Common Misconceptions
+- Patching is not real programming. (A patch is a dataflow program with logic, state and timing, and full instruments and installations are built this way.)
+- Audio and control connections are interchangeable. (Tilde objects run at the sample rate while control messages are discrete events; a signal needs an object such as snapshot~ to become control data, and sig~ turns a number into a signal where an inlet expects one.)
+- Max patches open in Pd because the same person designed both programs. (The two share a patching model, but their object sets and file formats differ, so patches generally have to be rebuilt.)
 
 ## Questions
 

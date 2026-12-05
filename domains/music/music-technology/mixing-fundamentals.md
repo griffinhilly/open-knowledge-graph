@@ -29,6 +29,14 @@ Good mix workflow typically follows a rough order: establish a rough balance (se
 
 The concept of translation — how a mix sounds across different playback systems — is central to professional mixing. A mix that sounds great on studio monitors but loses bass on earbuds, or sounds muddy on laptop speakers, hasn't been mixed well. Checking mixes on multiple systems (mono, headphones, reference speakers, car stereo) and at multiple listening levels is standard practice.
 
+## How It's Best Learned
+Start each practice mix with faders only: build a static balance in mono with no plugins, then pan, then add EQ and compression. Compare against a reference track at matched loudness after each step. Balancing in mono makes masking easy to hear, and the reference shows whether the vocal level and low end are in a sensible range.
+
+## Common Misconceptions
+- More plugins make a more professional mix. (Many strong mixes rely on careful balance and modest processing, and each added process can create new problems.)
+- A mix that sounds good on the studio monitors is finished. (It also has to translate to earbuds, laptops, car stereos and mono playback, so checking on several systems is standard.)
+- The way to make a part stand out is to turn it up. (EQ to reduce masking, panning and thinning out competing parts can bring it forward without raising its level.)
+
 ## Questions
 
 ```yaml

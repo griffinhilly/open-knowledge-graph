@@ -23,9 +23,18 @@ An audio codec (coder-decoder) is an algorithm for encoding audio data, typicall
 
 Lossless formats preserve every sample exactly as recorded — the decoded audio is bit-for-bit identical to the original. WAV (Waveform Audio File Format) is the dominant uncompressed format in professional audio — a 24-bit/48kHz stereo file stores approximately 17 MB per minute. AIFF (Audio Interchange File Format) is Apple's equivalent, functionally similar. FLAC (Free Lossless Audio Codec) compresses audio without data loss, reducing WAV by approximately 50–60% — useful for archiving and audiophile streaming (Tidal MQA, Amazon Music HD, Apple Music Lossless use FLAC or ALAC). Broadcast WAV (BWF) embeds timecode and metadata into the WAV container, essential for film and broadcast post-production workflows.
 
-Lossy codecs achieve much greater compression (10:1 or more) by perceptual coding: removing audio content the human auditory system is unlikely to notice — frequencies masked by louder simultaneous sounds, content below the hearing threshold, and temporal post-masking. MP3 (MPEG-1 Audio Layer III) was the dominant consumer format for 25 years. AAC (Advanced Audio Coding) is its successor, used by Apple, YouTube, and streaming platforms — at the same bitrate, AAC sounds better than MP3 due to improved psychoacoustic models. Opus is a highly efficient modern codec (used by Spotify, Discord, WhatsApp) that delivers excellent quality at low bitrates (96–160 kbps) through time-frequency adaptive coding.
+Lossy codecs achieve much greater compression (10:1 or more) by perceptual coding: removing audio content the human auditory system is unlikely to notice — frequencies masked by louder simultaneous sounds, content below the hearing threshold, and temporal post-masking. MP3 (MPEG-1 Audio Layer III) was the dominant consumer format for 25 years. AAC (Advanced Audio Coding) is its successor, used by Apple, YouTube, and streaming platforms — at the same bitrate, AAC sounds better than MP3 due to improved psychoacoustic models. Opus is a highly efficient modern codec (used by Discord and WhatsApp) that delivers excellent quality at low bitrates (96–160 kbps) through time-frequency adaptive coding.
 
 Bitrate (kbps — kilobits per second) directly controls the quality/size tradeoff in lossy formats. 128 kbps AAC is sufficient for casual listening; 256–320 kbps is transparent to most listeners; 320 kbps MP3 is the highest standard MP3 bitrate. Variable bitrate (VBR) encoding allocates more bits to complex passages and fewer to simple ones, maintaining consistent perceived quality at lower average file size.
+
+## How It's Best Learned
+Export the same 30-second mix as WAV, FLAC, and AAC or MP3 at 128 and 320 kbps, then compare file sizes and listen to cymbals and reverb tails. For a null test, invert the decoded FLAC against the WAV and confirm silence, then do the same with the lossy file after aligning it (encoders add a short offset) to hear what was discarded.
+
+## Common Misconceptions
+- Converting an MP3 to FLAC or WAV restores the lost quality. (A lossless format stores exactly what it is given, so data the MP3 encoder discarded stays gone.)
+- FLAC loses some quality because it makes files smaller. (FLAC compression is lossless: the decoded audio is bit-for-bit identical to the source.)
+- Bitrate alone decides how good a lossy file sounds. (Codec design matters too; at the same bitrate, AAC generally sounds better than MP3 because of its improved psychoacoustic model.)
+- Re-encoding a lossy file at a high bitrate is harmless. (Each decode and re-encode can add new artifacts, so production files should stay lossless until the final delivery encode.)
 
 ## Questions
 

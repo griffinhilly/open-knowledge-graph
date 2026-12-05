@@ -27,6 +27,15 @@ HRTF (Head-Related Transfer Function) is the acoustic transformation applied to 
 
 Object-based audio formats (Dolby Atmos, Sony 360 Reality Audio, MPEG-H) encode audio as individual sound objects with positional metadata rather than fixed speaker channel assignments. At playback, the renderer maps each object to the available speakers or headphones using the HRTF or speaker feed calculation appropriate to the playback configuration. This format flexibility is why a Dolby Atmos mix can play on a 7.1.4 cinema system, a 5.1.2 home theater, or headphones — the same mix data is decoded differently for each context.
 
+## How It's Best Learned
+Decode one first-order Ambisonics recording to binaural with a plugin that has a rotation control, turn the soundfield, and listen for the sources moving together as one scene. Then decode the same file to stereo for comparison, and work out channel counts from the rule (order + 1)²: 4, 9 and 16 channels for first, second and third order.
+
+## Common Misconceptions
+- Ambisonics is a speaker layout like 5.1. (It encodes the soundfield itself, and a decoder renders it to whatever speaker array or headphones are available.)
+- Binaural audio works equally well for every listener with a generic HRTF. (Heads and ears differ, so generic HRTFs can cause front-back confusion and weak height cues; personalized HRTFs tend to localize more accurately.)
+- An object-based mix stores a separate fixed mix for each speaker system. (Objects carry position metadata, and the renderer computes the speaker or headphone feeds for the system in use.)
+- Spatial audio is a wider stereo image. (It adds height and front-back placement, which stereo widening cannot create.)
+
 ## Questions
 
 ```yaml
@@ -58,7 +67,7 @@ Object-based audio formats (Dolby Atmos, Sony 360 Reality Audio, MPEG-H) encode 
     - "Beds are louder; objects are quieter"
     - "Objects are for music; beds are for dialogue"
   answer: 1
-  explanation: "Dolby Atmos mixes combine a bed (up to 9.1.6 static channel assignments providing ambient foundation) with up to 118 objects (individual sounds with dynamic X/Y/Z positioning metadata). The renderer maps both to the actual playback system at runtime."
+  explanation: "Dolby Atmos mixes combine a bed (static channel assignments, commonly 7.1.2, providing ambient foundation) with up to 118 objects (individual sounds with dynamic X/Y/Z positioning metadata). The renderer maps both to the actual playback system at runtime."
 
 ```
 
@@ -66,6 +75,6 @@ Object-based audio formats (Dolby Atmos, Sony 360 Reality Audio, MPEG-H) encode 
 
 Spatial audio represents the leading edge of consumer and professional audio technology. Apple's Spatial Audio (headphone Atmos with dynamic head tracking), Sony's 360 Reality Audio, and Amazon Music's Spatial Audio catalog are driving mainstream adoption of binaural and object-based formats. Simultaneously, immersive audio for VR, AR, and spatial computing demands accurate, interactive three-dimensional audio with head-tracked HRTF rendering.
 
-The technical demands of spatial audio production are substantially higher than stereo. Mixing in Atmos requires atmos-capable software (Pro Tools + Dolby Atmos Production Suite, Logic Pro's Spatial Audio mixer, Nuendo) and a speaker array (at minimum a 7.1.4 bed) for monitoring. Evaluating object placement and height imaging requires both speaker monitoring and binaural headphone checking, as the listening experience differs significantly between systems.
+The technical demands of spatial audio production are substantially higher than stereo. Mixing in Atmos requires atmos-capable software (Pro Tools + Dolby Atmos Production Suite, Logic Pro's Spatial Audio mixer, Nuendo) and a speaker array (usually at least a 7.1.4 layout) for monitoring. Evaluating object placement and height imaging requires both speaker monitoring and binaural headphone checking, as the listening experience differs significantly between systems.
 
 Ambisonics has become particularly important for VR and 360-degree video, where the listener's head orientation changes dynamically. A recorded Ambisonic soundfield can be rotated in real time to match head tracking, maintaining correct spatial correspondence between visual and auditory scenes. This interactivity distinguishes spatial audio production for immersive media from traditional post-production workflows, requiring new tools, new monitoring approaches, and a fundamentally different way of thinking about the relationship between sound and space.

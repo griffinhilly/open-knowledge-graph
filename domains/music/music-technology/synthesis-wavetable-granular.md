@@ -29,6 +29,15 @@ Granular synthesis deconstructs audio into tiny fragments called grains — typi
 
 Granular synthesis operates where the time domain and frequency domain meet: grains are short enough that their content is uncertain (Heisenberg uncertainty principle applied to audio), producing a characteristic spectral smearing that is simultaneously a limitation and a distinctive sonic texture.
 
+## How It's Best Learned
+In a wavetable synth such as Serum or Vital, pick a table whose frames differ strongly and sweep the position with an LFO to hear the morph. For granular, load a spoken sentence, freeze the playback position on one vowel, and change grain size from about 10 ms to 200 ms and density from sparse to dense.
+
+## Common Misconceptions
+- A wavetable is a long sample played back like a sampler. (It is a set of single-cycle frames; the oscillator repeats a frame at the note's pitch and moves between frames to change the timbre.)
+- Granular time-stretching changes pitch the way slowing a tape does. (The read position moves through the source slowly while each grain plays at its original speed, so duration and pitch can be set separately.)
+- Shorter grains always sound cleaner. (Very short grains smear the spectrum because a short window cannot resolve frequency precisely; longer grains keep more of the source's tone.)
+- A wavetable sounds the same at every pitch. (Without band-limited tables, high notes push harmonics past Nyquist, where they alias.)
+
 ## Questions
 
 ```yaml
@@ -70,4 +79,4 @@ Wavetable and granular synthesis emerged as digital processing became powerful e
 
 Wavetable synthesis bridged the gap between the warmth of analog oscillators and the complexity of sampled instruments. By allowing any recorded single cycle to become an oscillator, it opened vast timbral territory — a human voice formant, a guitar harmonic, or a synthesized FM waveform could all become wavetable oscillators subject to the same subtractive filtering, envelope, and modulation architecture.
 
-Granular synthesis extended this into the time domain, treating audio as a cloud of micro-events rather than a continuous stream. Its ability to separate pitch from time made it the dominant technique for professional time-stretching and pitch-shifting (used in tools like Melodyne and Logic's Flex Time) while also producing the shimmering, ethereal, and fragmented textures that define entire genres of electronic and ambient music.
+Granular synthesis extended this into the time domain, treating audio as a cloud of micro-events rather than a continuous stream. Its ability to separate pitch from time made it one of the main approaches to time-stretching and pitch-shifting, alongside phase-vocoder methods, while also producing the shimmering, ethereal, and fragmented textures that define entire genres of electronic and ambient music.

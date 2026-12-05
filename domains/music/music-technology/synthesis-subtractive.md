@@ -21,13 +21,21 @@ status: validated
 # Subtractive Synthesis
 
 ## Core Idea
-Subtractive synthesis begins with harmonically rich waveforms and uses filters to sculpt their timbre by removing (subtracting) frequency content. It is the oldest and most widely understood synthesis method, the foundation of classic analog synthesizers like the Moog Minimoog, Roland Juno, and Sequential Prophet-5, and it remains central to electronic music production today.
+Subtractive synthesis begins with harmonically rich waveforms and uses filters to sculpt their timbre by removing (subtracting) frequency content. It is one of the oldest and most widely understood synthesis methods, the foundation of classic analog synthesizers like the Moog Minimoog, Roland Juno, and Sequential Prophet-5, and it remains central to electronic music production today.
 
 The signal path of a subtractive synthesizer follows the VCO → VCF → VCA architecture. The voltage-controlled oscillator (VCO) generates the raw waveform. A sawtooth wave contains all harmonics (both odd and even) at amplitudes that decrease as 1/n — rich, bright, and buzzy. A square wave contains only odd harmonics, producing a hollow, woody sound. A triangle wave has odd harmonics falling off steeply, sounding nearly sinusoidal. A sine wave has no harmonics at all — just the fundamental. Starting with harmonic-rich waveforms gives the filter material to work with.
 
 The voltage-controlled filter (VCF) is the heart of subtractive synthesis. Low-pass filters are most common — they pass frequencies below the cutoff while attenuating frequencies above it. The slope of the filter (12 dB/octave or 24 dB/octave) determines how sharply it rolls off above the cutoff. Resonance (also called Q or emphasis) boosts frequencies at the cutoff point; at high resonance, the filter emphasizes a narrow band and can self-oscillate, producing a sine wave at the cutoff frequency — which itself can be played as a pitched instrument.
 
 The voltage-controlled amplifier (VCA) and envelope generator control amplitude over time. ADSR (Attack, Decay, Sustain, Release) envelopes shape both the filter cutoff and amplitude, creating sounds that evolve from pluck to pad. An LFO (low-frequency oscillator, typically below 20 Hz) introduces periodic modulation — vibrato (LFO to pitch), tremolo (LFO to amplitude), or wah (LFO to filter cutoff).
+
+## How It's Best Learned
+Start from an initialized patch with one sawtooth oscillator and the filter fully open. Sweep the low-pass cutoff down slowly, raise the resonance, and repeat with a square wave to hear which harmonics each wave offers. Then make two patches from the same oscillator by changing only envelopes: a pluck with short filter and amplitude decay and zero sustain, and a pad with slow attack and release.
+
+## Common Misconceptions
+- The filter creates the bright, buzzy sound. (Apart from self-oscillation and mild saturation in some analog designs, a filter only reshapes the harmonics the oscillator already provides; resonance boosts the region near the cutoff.)
+- A square wave contains the same harmonics as a sawtooth. (A square wave has only odd harmonics, which gives its hollow sound; a sawtooth has both odd and even.)
+- Sustain is a length of time, like attack, decay and release. (Attack, decay and release are times, but sustain is the level held while the key is down.)
 
 ## Questions
 

@@ -29,6 +29,15 @@ Makeup gain compensates for the overall level reduction caused by compression. B
 
 Different compressor circuit types have distinct sonic characters. VCA (Voltage Controlled Amplifier) compressors like the dbx 160 are fast and transparent. Optical compressors (LA-2A) are slow and program-dependent, responding naturally to musical dynamics. FET compressors (1176) are fast with aggressive character. Tube/variable-mu compressors (Fairchild 670) are slow, smooth, and colored. These hardware characteristics are emulated extensively in software plugins.
 
+## How It's Best Learned
+Work one gain calculation first. With a threshold of -20 dBFS and a 4:1 ratio, a peak at -8 dBFS is 12 dB over, so it comes out 3 dB over, at -17 dBFS, a reduction of 9 dB. Then compress a drum loop with a slow and then a fast attack, matching output levels with makeup gain so the comparison is about transients rather than loudness.
+
+## Common Misconceptions
+- A compressor makes a track louder. (It reduces the level of peaks; any loudness gain comes from the makeup gain applied afterward.)
+- A faster attack gives more punch. (A slower attack lets the transient through before gain reduction starts, which often adds punch; a fast attack tends to soften it.)
+- Threshold and ratio do the same job. (The threshold sets the level where compression begins; the ratio sets how strongly the signal above that level is reduced.)
+- If the compressed version sounds better, the compressor helped. (Listeners tend to prefer the louder of two versions, so match output levels before judging.)
+
 ## Questions
 
 ```yaml
@@ -68,6 +77,6 @@ Different compressor circuit types have distinct sonic characters. VCA (Voltage 
 
 Dynamic range compression is one of the most used and most misunderstood tools in audio production. Beginners often apply it indiscriminately, but skilled engineers use it with surgical precision: choosing the right threshold, ratio, attack, and release for each source to achieve a specific sonic goal.
 
-The interplay between attack and release is particularly nuanced. Too fast an attack kills transients and makes drums sound flat; too slow a release causes pumping and breathing artifacts when the compressor fails to disengage cleanly between notes. Finding the right settings requires listening carefully to how the compressor interacts with the musical content — its rhythm, envelope, and dynamic variation.
+The interplay between attack and release is particularly nuanced. Too fast an attack kills transients and makes drums sound flat; a release poorly matched to the material causes audible pumping and breathing as the gain rises and falls between notes. Finding the right settings requires listening carefully to how the compressor interacts with the musical content — its rhythm, envelope, and dynamic variation.
 
 Parallel compression (blending an uncompressed and heavily compressed signal) combines the punch of the original transients with the density of heavy compression. This technique, common in modern mixing, uses the compressor not as a limiter but as a texture engine — adding weight and sustain to drums while preserving the crack of the attack. Understanding compression deeply enables engineers to use it as a creative and corrective tool rather than a problem-solver of last resort.

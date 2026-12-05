@@ -31,6 +31,14 @@ Reference monitoring and room acoustics are critical at the mastering stage. Mas
 
 Album sequencing, spacing between tracks, metadata embedding (ISRC codes, CD-Text, bwf metadata), and creating delivery formats (DDP for CD manufacturing, 16-bit/44.1 kHz WAV for streaming, 24-bit/96 kHz for archival) are all part of the mastering workflow.
 
+## How It's Best Learned
+Master one song against a commercial reference at matched loudness, switching between them every few seconds and limiting EQ moves to 1 or 2 dB on broad bands. Then set the limiter for a chosen integrated loudness with a -1 dBTP ceiling, and check the result on earbuds, a laptop and in mono.
+
+## Common Misconceptions
+- Mastering can fix any problem in a mix. (Mastering processes the stereo mix as a whole, so it cannot raise a buried vocal or fix one instrument without affecting everything else; stem mastering gives some extra control.)
+- Mastering mainly means making the track loud. (It also covers tonal balance, consistency across an album, true-peak control and preparing delivery formats.)
+- Mastering needs big EQ moves because it works on the whole mix. (Each move changes every element with energy in that range, which is why mastering EQ changes are usually small, around 0.5 to 2 dB.)
+
 ## Questions
 
 ```yaml
