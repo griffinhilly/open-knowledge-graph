@@ -37,11 +37,11 @@ View net art in the browser it was made for. Open a 1990s work through an archiv
   type: multiple-choice
   options:
     - "Net art is easier to make"
-    - "Net art reaches a global audience instantaneously without geographic barriers"
+    - "Net art can reach viewers anywhere with an internet connection, without a gallery visit"
     - "Net art doesn't require skill"
     - "Net art is always free"
   answer: 1
-  explanation: "Net art can be accessed by anyone with an internet connection worldwide, without entering a physical gallery. This democratization of access is a defining feature."
+  explanation: "Net art can be accessed by anyone with an internet connection worldwide, without entering a physical gallery. This open access was one of its main draws, though connection, devices and language still limited who could see it."
 
 - question: "True or false: Net art must always be interactive or require user participation."
   type: true-false
@@ -61,7 +61,7 @@ View net art in the browser it was made for. Open a 1990s work through an archiv
     - "Net art was easier to understand than gallery art"
     - "Net art proved that all artists should work on the internet"
   answer: 1
-  explanation: "By existing online and accessible to anyone with an internet connection, net art bypassed the traditional gallery system that had controlled access to art. This democratized both access and distribution."
+  explanation: "By existing online and accessible to anyone with an internet connection, net art bypassed the traditional gallery system that had controlled access to art. This widened both access and distribution."
 
 ```
 

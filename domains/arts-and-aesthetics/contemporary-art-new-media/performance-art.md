@@ -36,7 +36,7 @@ Compare a performance with its records. Watch film of a performance of Yoko Ono'
 - question: "Why is documentation crucial yet problematic for performance art?"
   type: short-answer
   answer: "Performance is ephemeral - it exists only during the live event. Documentation preserves evidence but a recording is not the performance itself."
-  explanation: "The liveness of performance - the presence of the artist in real time - is what distinguishes it from theater or film. Yet without documentation, it disappears."
+  explanation: "The liveness of performance - the artist present in real time, usually acting as themselves - sets it apart from recorded media and from acting a role in theater. Yet without documentation, it disappears."
 
 - question: "True or false: Performance art is primarily about entertainment or showing off the artist's skills."
   type: true-false

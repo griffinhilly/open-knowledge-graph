@@ -1,0 +1,345 @@
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/interactive-art-installations.md b/domains/arts-and-aesthetics/contemporary-art-new-media/interactive-art-installations.md
+index 62c2888f3..2b0e1116a 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/interactive-art-installations.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/interactive-art-installations.md
+@@ -20,7 +20,7 @@ status: validated
+ # Interactive Art Installations
+ 
+ ## Core Idea
+-Interactive Art Installations is a significant practice in contemporary art.
++Interactive art installations change in response to what visitors do, through sensors and software or through simple invitations to touch, move or speak. The visitor's action completes the work, so the artist designs a system of possible responses instead of a fixed object. Myron Krueger's responsive environments of the 1970s were early examples. The central question is who authors the result when the artist sets the rules and the visitor makes the choices.
+ 
+ ## How It's Best Learned
+ Classify works by what the visitor controls. Try or watch three: one that responds to presence, such as a sensor that triggers light or sound; one where choices change the outcome; and one that invites touch or conversation without electronics. For each, sketch the loop of visitor action, system response and visitor reaction, and ask who set the range of possible outcomes.
+@@ -52,9 +52,9 @@ Classify works by what the visitor controls. Try or watch three: one that respon
+ 
+ ## Explainer
+ 
+-Interactive art installations emerged in the 1960s-1970s and spread in the 1990s-2000s as artists and technologists designed immersive environments that respond to viewer presence, movement, touch, or input. Pioneering practitioners like Christa Sommerer and Laurent Mignonneau created early digital interactive works; contemporary artists like Olafur Eliasson (light and environmental installations) and Studio RAP create expansive installations that shift and respond to viewer participation. These works position viewers not as passive observers of finished artworks but as co-creators whose presence and actions activate, modify, or complete the work. The viewer's embodied participation becomes central to artistic meaning-making.
++Interactive art installations emerged in the 1960s-1970s and spread in the 1990s-2000s as artists and technologists designed immersive environments that respond to viewer presence, movement, touch, or input. Pioneering practitioners like Christa Sommerer and Laurent Mignonneau created early digital interactive works; later artists such as Rafael Lozano-Hemmer build large installations that respond to visitors' bodies, as in his "Pulse Room" (2006), where light bulbs flash to the heartbeats of visitors who grip a sensor. These works position viewers not as passive observers of finished artworks but as co-creators whose presence and actions activate, modify, or complete the work. The viewer's embodied participation becomes central to artistic meaning-making.
+ 
+-Interactive installations operate across diverse sensory registers. Motion-sensing installations respond to body movement, creating feedback loops between viewer and artwork. Sound installations respond to presence, creating evolving soundscapes shaped by occupancy and acoustic conditions. Immersive projection environments like Refik Anadol's massive generative installations engulf viewers in visual data or simulated spaces. Participatory installations invite touch, collaboration, or collective activity—Marina Abramović's "The Artist Is Present" (2010) created durational encounter between artist and viewers. These diverse approaches share an orientation toward experience, temporality, and the viewer's active role.
++Interactive installations operate across diverse sensory registers. Motion-sensing installations respond to body movement, creating feedback loops between viewer and artwork. Sound installations respond to presence, creating evolving soundscapes shaped by occupancy and acoustic conditions. Immersive projection environments like Refik Anadol's massive generative installations engulf viewers in visual data or simulated spaces. Participatory works invite touch, collaboration, or collective activity; in Marina Abramović's performance "The Artist Is Present" (2010), visitors took turns sitting silently opposite the artist. These diverse approaches share an orientation toward experience, temporality, and the viewer's active role.
+ 
+ Technologically, interactive installations employ sensors, projection, sound, lighting systems, and increasingly AI-powered responsiveness. Yet interactivity isn't exclusively technological—participation can involve simple invitations to sit, touch, move, or choose. What matters is shifting artistic agency from object to system; the artwork becomes an event or process enacted through viewer participation rather than a static thing to be observed. This connects to broader philosophical questions about art's nature: Is the artwork the physical installation, or the temporal experience of encountering it? What happens to artistic authorship when the viewer shapes outcomes?
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/land-art-environmental.md b/domains/arts-and-aesthetics/contemporary-art-new-media/land-art-environmental.md
+index edc9af9ec..cdb411939 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/land-art-environmental.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/land-art-environmental.md
+@@ -22,7 +22,7 @@ status: validated
+ # Land Art and Environmental Art
+ 
+ ## Core Idea
+-Land Art and Environmental Art is a significant practice in contemporary art.
++Land art uses the landscape itself as material and site, from earthworks cut into remote deserts to small arrangements of leaves or stones left to weather away. Robert Smithson's "Spiral Jetty" (1970), a coil of rock and earth in Utah's Great Salt Lake, is the best-known example. Environmental art extends the practice toward ecology, often aiming to study or restore natural systems. Both ask whether marking the land shows care for it or another kind of control.
+ 
+ ## How It's Best Learned
+ Find Robert Smithson's "Spiral Jetty" (1970) on a satellite map, then compare aerial photographs, ground-level photographs and pictures from the years when the jetty was underwater or exposed by changing lake levels. Then contrast it with an ephemeral work by Andy Goldsworthy or a walk by Richard Long, and ask what each assumes about permanence and human marks on the land.
+@@ -64,9 +64,9 @@ Find Robert Smithson's "Spiral Jetty" (1970) on a satellite map, then compare ae
+ 
+ ## Explainer
+ 
+-Land Art emerged in the 1960s-1970s as artists moved away from gallery-bound studio practice to engage directly with landscapes and natural sites. Key figures like Robert Smithson (Spiral Jetty, 1970) and Michael Heizer (Double Negative, 1969) created massive interventions in remote deserts and natural formations. These artists challenged art's confinement to galleries and museums, claiming wilderness itself as artistic medium. Land Art's monumental scale, site-specificity, and use of earth/stone/water fundamentally expanded what art could be, where it could occur, and what material resources it might employ. The movement documented itself primarily through photography and film, often prioritizing the work's experience in situ over gallery representation.
++Land Art emerged in the 1960s-1970s as artists moved away from gallery-bound studio practice to engage directly with landscapes and natural sites. Key figures like Robert Smithson (Spiral Jetty, 1970) and Michael Heizer (Double Negative, 1969-70) created massive interventions in remote deserts and natural formations. These artists challenged art's confinement to galleries and museums, claiming wilderness itself as artistic medium. Land Art's monumental scale, site-specificity, and use of earth/stone/water fundamentally expanded what art could be, where it could occur, and what material resources it might employ. The movement documented itself primarily through photography and film, often prioritizing the work's experience in situ over gallery representation.
+ 
+-Land Art encompasses diverse approaches and concerns. Some artists manipulate terrain dramatically; others work more gently, arranging natural materials into ephemeral patterns (Andy Goldsworthy's leaf arrangements, Richard Long's walking-based works). Environmental art expands the category to encompass ecological concerns—artists like Andy Goldsworthy and Nils-Udo create work that responds to and revivifies natural systems rather than imposing extractive vision. Christo and Jeanne-Claude's wrapped landscapes temporarily transform familiar environments, making viewers see familiar sites anew. Contemporary practitioners engage land art with increasing attention to climate change, Indigenous land sovereignty, and environmental restoration—Helen Mayer Harrison and Newton Harrison's regenerative landscape projects address ecological healing; Maya Lin's memorials interrogate contested histories embedded in land.
++Land Art encompasses diverse approaches and concerns. Some artists manipulate terrain dramatically; others work more gently, arranging natural materials into ephemeral patterns (Andy Goldsworthy's leaf arrangements, Richard Long's walking-based works). Environmental art expands the category to encompass ecological concerns, with work that aims to study, protect or restore natural systems rather than reshape them. Christo and Jeanne-Claude's wrapped landscapes temporarily transform familiar environments, making viewers see familiar sites anew. Contemporary practitioners engage land art with increasing attention to climate change, Indigenous land sovereignty, and environmental restoration—Helen Mayer Harrison and Newton Harrison's regenerative landscape projects address ecological healing; Maya Lin's memorials interrogate contested histories embedded in land.
+ 
+ Theoretically, land art raises questions about scale, duration, and audience access. Monumental works at remote sites require pilgrimage; documentation becomes essential yet can never fully convey embodied experience. Whose land is being altered? What relationships to indigenous territories and sovereignty do land art projects embed? Land Art's romantic sublime aesthetic has been critiqued for aestheticizing nature in ways that obscure ecological crisis. Contemporary land art increasingly engages these questions reflexively—acknowledging colonial histories of land appropriation, centering Indigenous knowledge systems, and prioritizing restorative rather than extractive landscape interventions.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/net-art-internet-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/net-art-internet-art.md
+index 3f63a09e8..23429acbc 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/net-art-internet-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/net-art-internet-art.md
+@@ -37,11 +37,11 @@ View net art in the browser it was made for. Open a 1990s work through an archiv
+   type: multiple-choice
+   options:
+     - "Net art is easier to make"
+-    - "Net art reaches a global audience instantaneously without geographic barriers"
++    - "Net art can reach viewers anywhere with an internet connection, without a gallery visit"
+     - "Net art doesn't require skill"
+     - "Net art is always free"
+   answer: 1
+-  explanation: "Net art can be accessed by anyone with an internet connection worldwide, without entering a physical gallery. This democratization of access is a defining feature."
++  explanation: "Net art can be accessed by anyone with an internet connection worldwide, without entering a physical gallery. This open access was one of its main draws, though connection, devices and language still limited who could see it."
+ 
+ - question: "True or false: Net art must always be interactive or require user participation."
+   type: true-false
+@@ -61,7 +61,7 @@ View net art in the browser it was made for. Open a 1990s work through an archiv
+     - "Net art was easier to understand than gallery art"
+     - "Net art proved that all artists should work on the internet"
+   answer: 1
+-  explanation: "By existing online and accessible to anyone with an internet connection, net art bypassed the traditional gallery system that had controlled access to art. This democratized both access and distribution."
++  explanation: "By existing online and accessible to anyone with an internet connection, net art bypassed the traditional gallery system that had controlled access to art. This widened both access and distribution."
+ 
+ ```
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/nft-digital-ownership-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/nft-digital-ownership-art.md
+index 632a4b9dd..f1c5c0a46 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/nft-digital-ownership-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/nft-digital-ownership-art.md
+@@ -22,7 +22,7 @@ status: validated
+ # NFTs and Digital Ownership in Art
+ 
+ ## Core Idea
+-NFTs and Digital Ownership in Art is a significant practice in contemporary art.
++An NFT (non-fungible token) is a blockchain record that links a unique token to a digital work, so the token can be bought, sold and traced while the image itself can still be copied freely. NFTs drew wide art-world attention in 2021, when Beeple's "Everydays: The First 5000 Days" sold at Christie's for about $69 million. The central question is what a buyer owns, and why scarcity should matter for a work anyone can view.
+ 
+ ## How It's Best Learned
+ Look up one NFT artwork on a public blockchain explorer and trace what the token records: the contract, the owner's address, the transfer history and a link to the media. Then check where the image file is stored and what would happen if that link broke. Comparing the token with the paper certificates that conceptual artists issued for their works shows what is new about the arrangement and what is old.
+@@ -54,9 +54,9 @@ Look up one NFT artwork on a public blockchain explorer and trace what the token
+ 
+ ## Explainer
+ 
+-Non-fungible tokens (NFTs) emerged into mainstream art discourse in 2020-2021 using blockchain technology to assert scarcity and ownership of digital artworks. An NFT is essentially a cryptographic certificate linking ownership to a blockchain record; the artwork itself may exist elsewhere (IPFS, traditional servers, or embedded in the blockchain). Beeple's "Everydays: the First 5000 Days" (2021) became an NFT touchstone, selling for a massive sum and generating both excitement and skepticism. For NFT proponents, blockchain offers solutions to digital art's copy-ability problem: ownership becomes verifiable and transferable even when the image itself remains infinitely reproducible. For critics, NFTs represent speculative bubble, environmental destruction (proof-of-work blockchain consumes massive energy), and hollow technological solutionism.
++Non-fungible tokens (NFTs) emerged into mainstream art discourse in 2020-2021 using blockchain technology to assert scarcity and ownership of digital artworks. An NFT is essentially a cryptographic certificate linking ownership to a blockchain record; the artwork itself may exist elsewhere (IPFS, traditional servers, or embedded in the blockchain). Beeple's "Everydays: The First 5000 Days" (2021) became an NFT touchstone, selling for a massive sum and generating both excitement and skepticism. For NFT proponents, blockchain offers solutions to digital art's copy-ability problem: ownership becomes verifiable and transferable even when the image itself remains infinitely reproducible. For critics, NFTs represent speculative bubble, environmental destruction (proof-of-work blockchain consumes massive energy), and hollow technological solutionism.
+ 
+-The NFT moment revealed long-standing tensions in digital art. How do you commodify digital work when copying has negligible cost? Traditional art markets depend on scarcity (originals, limited editions); digital reproduction eliminates natural scarcity. NFTs propose artificial scarcity through blockchain—the certificate is unique even if millions possess the image. This recreates speculative markets around digital media, transforming artworks into investment vehicles. The 2021 NFT boom and subsequent crash exposed how quickly hype could inflate and collapse, leaving many artists and speculators with worthless certificates.
++The NFT moment revealed long-standing tensions in digital art. How do you commodify digital work when copying has negligible cost? Traditional art markets depend on scarcity (originals, limited editions); digital reproduction eliminates natural scarcity. NFTs propose artificial scarcity through blockchain—the certificate is unique even if millions possess the image. This recreates speculative markets around digital media, transforming artworks into investment vehicles. The 2021 NFT boom and subsequent crash exposed how quickly hype could inflate and collapse, leaving many artists and speculators holding tokens worth a small fraction of what they had cost.
+ 
+ Critically, NFTs raise environmental, ethical, and aesthetic questions. Energy consumption of proof-of-work blockchains contradicts sustainability rhetoric; artists and platforms moved toward less energy-intensive blockchains (Ethereum Proof-of-Stake, Polygon, Tezos). Conceptually, NFTs challenge artistic intent—do artists want scarcity and ownership structure, or does blockchain enforcement conflict with collaborative, open-access art practices? The technology also enables new artist economic models: programmable royalties can pay artists when works resell, though marketplaces must choose to honor them, while physical art markets pay resale royalties only where resale-right laws exist, as in the EU and UK. Yet platform consolidation, art historical legitimacy questions, and accessibility barriers (cryptocurrency adoption, technical literacy) shape who benefits from NFT markets.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/performance-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/performance-art.md
+index 175d27798..be1efdc7b 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/performance-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/performance-art.md
+@@ -36,7 +36,7 @@ Compare a performance with its records. Watch film of a performance of Yoko Ono'
+ - question: "Why is documentation crucial yet problematic for performance art?"
+   type: short-answer
+   answer: "Performance is ephemeral - it exists only during the live event. Documentation preserves evidence but a recording is not the performance itself."
+-  explanation: "The liveness of performance - the presence of the artist in real time - is what distinguishes it from theater or film. Yet without documentation, it disappears."
++  explanation: "The liveness of performance - the artist present in real time, usually acting as themselves - sets it apart from recorded media and from acting a role in theater. Yet without documentation, it disappears."
+ 
+ - question: "True or false: Performance art is primarily about entertainment or showing off the artist's skills."
+   type: true-false
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/photography-as-fine-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/photography-as-fine-art.md
+index 4e0db163d..830ba319f 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/photography-as-fine-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/photography-as-fine-art.md
+@@ -20,7 +20,7 @@ status: validated
+ # Photography as Fine Art
+ 
+ ## Core Idea
+-Photography as Fine Art is a significant practice in contemporary art.
++Photography as fine art treats the camera image as a work shaped by an artist's choices of subject, framing, timing, printing and sequence rather than as a neutral record. Alfred Stieglitz argued for that status in the early 20th century, and later artists such as Cindy Sherman used photography's documentary look to stage fictions. The central tension is the medium's double nature: a photograph carries evidence of a real scene, yet every image is constructed.
+ 
+ ## How It's Best Learned
+ Put a snapshot beside an art photograph of a similar subject, such as one of Cindy Sherman's "Untitled Film Stills." List each visible choice in the art photograph (framing, staging, lighting, printing, title, place in a series) and ask which of them the snapshot also involved. Then make five photographs of one ordinary object, each designed to give it a different meaning.
+@@ -52,7 +52,7 @@ Put a snapshot beside an art photograph of a similar subject, such as one of Cin
+ 
+ ## Explainer
+ 
+-Photography's acceptance as fine art required overcoming decades of skepticism about mechanically-produced images. Photographers like Alfred Stieglitz and, later, Ansel Adams worked to establish photography as intentional artistic practice, not mere mechanical reproduction. This required demonstrating authorial vision—careful composition, printing technique, manipulation—that elevated photography beyond documentary record. By the 1970s-1980s, conceptual artists and institutions increasingly legitimized photography; contemporary practitioners like Cindy Sherman, Diane Arbus, and Carrie Mae Weems advanced photography as conceptually sophisticated medium capable of interrogating representation, identity, and power.
++Photography's acceptance as fine art required overcoming decades of skepticism about mechanically-produced images. Photographers like Alfred Stieglitz and, later, Ansel Adams worked to establish photography as intentional artistic practice, not mere mechanical reproduction. This required demonstrating authorial vision—careful composition, printing technique, manipulation—that elevated photography beyond documentary record. By the 1970s-1980s, conceptual artists and institutions increasingly legitimized photography; contemporary practitioners like Cindy Sherman and Carrie Mae Weems advanced photography as conceptually sophisticated medium capable of interrogating representation, identity, and power.
+ 
+ Photography's artistic potential lies in its dual nature: mechanical/indexical yet intentionally composed. The medium captures actual light from real scenes, creating an evidential quality that painting or drawing cannot match. Yet photographers make countless choices—framing, timing, exposure, cropping, editing—that shape meaning profoundly. Cindy Sherman's "Untitled Film Stills" (1977–80) use photography's apparent documentary authority to create fictional personas, interrogating how images construct identity. Thomas Struth's architectural and portrait photography explores formal composition and how photography structures perception of space and human presence.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/postcolonial-art-contemporary.md b/domains/arts-and-aesthetics/contemporary-art-new-media/postcolonial-art-contemporary.md
+index b53da53df..a469a510b 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/postcolonial-art-contemporary.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/postcolonial-art-contemporary.md
+@@ -20,7 +20,7 @@ status: validated
+ # Postcolonial Art and Contemporary Practice
+ 
+ ## Core Idea
+-Postcolonial Art and Contemporary Practice is a significant practice in contemporary art.
++Postcolonial art examines how colonialism continues to shape images, collections, borders and identities, in former colonies, in former colonizing countries and in diasporas. Artists rework the visual sources of empire, such as maps, textiles, museum displays and ethnographic photographs, to show whose view they served. Yinka Shonibare's figures dressed in Dutch wax-print cloth are a well-known example. The central tension is how to answer colonial images without staying defined by them.
+ 
+ ## How It's Best Learned
+ Pair each artwork with the colonial image or material it answers. Set Yinka Shonibare's figures dressed in Dutch wax-print fabric beside the cloth's history of European manufacture for West African markets, or Lisa Reihana's moving panorama of the Pacific beside the early 19th-century French wallpaper it reworks. Ask who made the original image, for whom, and what the new work changes.
+@@ -63,7 +63,7 @@ Pair each artwork with the colonial image or material it answers. Set Yinka Shon
+ 
+ Postcolonial art practice addresses the ongoing legacies of colonialism—political domination, cultural appropriation, epistemic erasure—in contemporary art. The term "postcolonial" does not mean "after colonialism ended" but rather engagement with colonialism's persistent effects. Artists like Yasumasa Morimura (Japanese artist restaging Western art icons), Yinka Shonibare (British-Nigerian artist interrogating colonial textiles and desire), and The Otolith Group investigate how Western institutions positioned non-Western art and artists as ethnographic objects rather than cultural producers with equal intellectual authority. Postcolonial critique also examines how collections of looted artifacts and ethnographic museums continue reproducing colonial hierarchies.
+ 
+-Decolonization in art practice means challenging Western-centered art history, centering non-Western epistemologies and artistic traditions, and addressing institutional structures that reproduce colonial power. This involves concrete actions: museums repatriating looted artifacts to origin communities; institutions diversifying exhibitions, staff, and collecting; artists centering Indigenous knowledge systems and challenging Western representation authority. Postcolonial artists often work biographically from position of diaspora, immigration, or contested belonging—navigating multiple cultural inheritances simultaneously. El Anatsui (Ghanaian sculptor), Coco Fusco (Cuban-American performance artist), and Saidiya Hartman (while primarily theorist, her work on slavery shapes artistic practice) exemplify diverse postcolonial engagements.
++Decolonization in art practice means challenging Western-centered art history, centering non-Western epistemologies and artistic traditions, and addressing institutional structures that reproduce colonial power. This involves concrete actions: museums repatriating looted artifacts to origin communities; institutions diversifying exhibitions, staff, and collecting; artists centering Indigenous knowledge systems and challenging Western representation authority. Postcolonial artists often work biographically from position of diaspora, immigration, or contested belonging—navigating multiple cultural inheritances simultaneously. El Anatsui (Ghanaian sculptor) and Coco Fusco (Cuban-American performance artist) exemplify diverse postcolonial engagements, and the scholar Saidiya Hartman's writing on slavery and its afterlives has influenced many artists.
+ 
+ The field interrogates representation, ownership, and voice. Whose stories get told? Who has authority to narrate history? Postcolonial artists challenge Western dominance in determining what counts as art, aesthetics, and culture. Some create work directly addressing colonial violence (Lisa Reihana's immersive environments on Pacific colonialism); others examine contemporary imperialism, resource extraction, and neocolonial dependencies. The practice extends globally—postcolonial concerns affect Europe, the Americas, Asia, Africa, and everywhere colonialism extended its reach.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/queer-art-activism.md b/domains/arts-and-aesthetics/contemporary-art-new-media/queer-art-activism.md
+index 8fd93b489..08a696277 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/queer-art-activism.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/queer-art-activism.md
+@@ -22,7 +22,7 @@ status: validated
+ # Queer Art and Activism
+ 
+ ## Core Idea
+-Queer Art and Activism is a significant practice in contemporary art.
++Queer art includes work rooted in lesbian, gay, bisexual, trans and other queer lives, and work that questions fixed norms of gender, sexuality and kinship. It ranges from open activism, such as the AIDS-era posters of the collective Gran Fury, to coded or personal work about desire and loss. Its central tension is visibility: being seen can protect and mobilize, but it can also expose people to harm or define them on others' terms.
+ 
+ ## How It's Best Learned
+ Compare two responses to the AIDS crisis: an activist poster campaign of the late 1980s and Felix Gonzalez-Torres's "Untitled" (Portrait of Ross in L.A.) (1991), a pile of candy from which visitors take pieces, linked to the body of his partner. Ask how each addresses loss, visibility and the public, and why one is direct while the other is coded. Then discuss whether a given work reads as queer through its content, context or stance.
+@@ -47,7 +47,7 @@ Compare two responses to the AIDS crisis: an activist poster campaign of the lat
+ - question: "True or false: All queer art is overtly political or activist."
+   type: true-false
+   answer: false
+-  explanation: "Queer art ranges from explicitly activist to exploratory, personal, or conceptual - queer contexts art without requiring activism."
++  explanation: "Queer art ranges from explicitly activist to exploratory, personal, or conceptual - queerness can shape art without requiring activism."
+ 
+ - question: "How does queer art challenge heteronormative culture?"
+   type: short-answer
+@@ -60,8 +60,8 @@ Compare two responses to the AIDS crisis: an activist poster campaign of the lat
+ 
+ Queer art emerged with political urgency during AIDS crisis of the 1980s-1990s, when the activist group ACT UP and the art collective Gran Fury created graphic public interventions demanding governmental response to epidemic. Artists like Keith Haring, Robert Mapplethorpe, and Felix Gonzalez-Torres created work centering queer desire, community, and loss during years of silence and stigma. "Queer" operates simultaneously as identity category (LGBTQ+ communities) and critical stance—questioning normative assumptions about sexuality, gender, kinship, and desire embedded in culture and institutions. Contemporary queer artists use both terms, with some reclaiming "queer" and others preferring specific identities (lesbian, trans, non-binary, gay). The practice encompasses activist work and intimate, personal, or conceptually sophisticated explorations of queer experience.
+ 
+-Queer art takes multiple forms. Performance art (Allyson Mitchell's durational works, boychick performance collectives) explores embodiment and pleasure outside heteronormative scripts. Video and installation work (Cheryl Dunye's "Watermelon Woman," Ming Wong's multimedia investigations) interrogate representation and archive, revealing exclusions and silences in dominant culture. Relational and community-based work (Tina Takemoto's archival research and exhibitions, Syrus Marcus Ware's organizing) centers queer and trans community histories and futures. Some work is explicitly activist (addressing homelessness, violence, criminalization); other work explores aesthetic and experiential dimensions of queerness without political messaging.
++Queer art takes multiple forms. Performance art (Ron Athey's works on the body and HIV) explores embodiment and pleasure outside heteronormative scripts. Film, video and installation work (Cheryl Dunye's film "The Watermelon Woman" (1996), Ming Wong's multimedia investigations) interrogate representation and archive, revealing exclusions and silences in dominant culture. Relational and community-based work (Tina Takemoto's archival research and exhibitions, Syrus Marcus Ware's organizing) centers queer and trans community histories and futures. Some work is explicitly activist (addressing homelessness, violence, criminalization); other work explores aesthetic and experiential dimensions of queerness without political messaging.
+ 
+ Theoretically, queer art draws on queer theory's challenge to heteronormativity—the unspoken assumption that heterosexuality is natural, default, and normative. By centering queer desire, kinship, and ways of being, queer art reveals how thoroughly heteronormativity structures seemingly neutral systems (family recognition, inheritance, property, public space). The practice also addresses racism, disability, class, and immigration intersecting with sexual and gender identity—recognizing that queerness is not a unified category but differentiated by position, resource access, and safety.
+ 
+-Contemporary queer art persists despite ongoing violence and marginalization—policing of trans bodies, restrictions on queer history education, healthcare inequities. Artists document community histories at risk of erasure (James N. Baker's photographic archives), imagine queer futures (Tourmaline and T. Fleischmann's video work), and practice care and healing (many queer artists center wellness and abolition). Queer art's activist dimension remains vital because legal, social, and cultural equality for LGBTQ+ communities remains incompletely achieved.
++Contemporary queer art persists despite ongoing violence and marginalization—policing of trans bodies, restrictions on queer history education, healthcare inequities. Artists document community histories at risk of erasure (Zanele Muholi's portraits of Black lesbian and trans South Africans), imagine queer futures, and practice care and healing (many queer artists center wellness and abolition). Queer art's activist dimension remains vital because legal, social, and cultural equality for LGBTQ+ communities remains incompletely achieved.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/site-specific-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/site-specific-art.md
+index cbbe286da..8b97e54fc 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/site-specific-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/site-specific-art.md
+@@ -20,7 +20,7 @@ status: validated
+ # Site-Specific Art Practice
+ 
+ ## Core Idea
+-Site-Specific Art Practice is a significant practice in contemporary art.
++Site-specific art is made for one place and depends on that place's physical, social or institutional features for its meaning, so moving it changes or ends the work. Many artists turned to it in the late 1960s and 1970s partly to resist art as a portable commodity. Later the idea of a site widened from a physical place to a community or an institution, which raises the question of what still counts as a site.
+ 
+ ## How It's Best Learned
+ Pick one work made for a particular place, such as Robert Smithson's "Spiral Jetty" or one of Michael Asher's gallery interventions, and list the features of the site it depends on: architecture, history, users, ecology. Then imagine moving it to another site and describe what breaks. Miwon Kwon's distinction between physical sites and discursive sites then gives words for harder cases.
+@@ -56,7 +56,7 @@ Pick one work made for a particular place, such as Robert Smithson's "Spiral Jet
+ 
+ ## Explainer
+ 
+-Site-specificity emerged as critical concept in the 1970s when artists including Michael Asher, Mierle Laderman Ukeles, and others argued that artworks cannot be abstracted from their contexts—that a work created for or in a specific site becomes inseparable from that place's architecture, history, and social relations. Carl Andre's 1960s-70s floor sculptures engaged gallery space's geometry; Asher's installations revealed museum architecture through light and removal; Rosmarie Castoro and Melvin Edwards created work integral to particular locations. Site-specificity resisted the market's promise that artworks could be portable commodities freely exchanged. If a work inherently depends on a particular site, it cannot be moved, collected, or speculated upon without fundamental transformation.
++Site-specificity emerged as critical concept in the 1970s when artists including Michael Asher, Mierle Laderman Ukeles, and others argued that artworks cannot be abstracted from their contexts—that a work created for or in a specific site becomes inseparable from that place's architecture, history, and social relations. Carl Andre's 1960s-70s floor sculptures engaged gallery space's geometry; Asher's installations revealed museum architecture through light and removal; Richard Serra's "Tilted Arc" (1981) was made for a plaza in New York, and when it was removed in 1989, Serra argued that moving it destroyed it. Site-specificity resisted the market's promise that artworks could be portable commodities freely exchanged. If a work inherently depends on a particular site, it cannot be moved, collected, or speculated upon without fundamental transformation.
+ 
+ Site-specific practice takes multiple forms. Architectural engagement directly responds to built environment—using geometry, materials, light, and spatial relationships as artistic material (Olafur Eliasson, James Turrell). Socially-engaged site-work addresses specific communities and their histories (Suzanne Lacy's performance projects, Mel Chin's environmental remediation collaborations). Institutional critique reveals sites' hidden operations (Michael Asher, Andrea Fraser). Land art and landscape projects engage natural sites (Robert Smithson, Andy Goldsworthy). Each approach argues that context—whether museum, neighborhood, landscape, or institutional structure—fundamentally shapes meaning.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/socially-engaged-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/socially-engaged-art.md
+index 974fbba6c..724b811de 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/socially-engaged-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/socially-engaged-art.md
+@@ -22,7 +22,7 @@ status: validated
+ # Socially Engaged Art
+ 
+ ## Core Idea
+-Socially Engaged Art is a significant practice in contemporary art.
++Socially engaged art makes social interaction, collaboration or collective action the material of the work, usually over time and with people outside the art world. Mierle Laderman Ukeles's "Touch Sanitation" (1979–80), in which she shook hands with New York City sanitation workers, is an early landmark. The central debate is how to judge such work: by its social effects, by its quality as art, or by both.
+ 
+ ## How It's Best Learned
+ Study one project as a set of relationships. For Mierle Laderman Ukeles's "Touch Sanitation" (1979–80), in which she met and shook hands with New York City sanitation workers, map who initiated it, who took part, who decided, who benefited and what lasted. Then judge it twice, once for social effect and once as art, and compare your verdicts with Claire Bishop's critique of participatory art.
+@@ -63,10 +63,10 @@ Study one project as a set of relationships. For Mierle Laderman Ukeles's "Touch
+ 
+ ## Explainer
+ 
+-Socially engaged art (also called relational, participatory, or community-based art) positions social participation and collaboration as primary artistic material rather than political content or social impact as secondary effect. Pioneering practitioners like Suzanne Lacy created performance art addressing violence against women and urban decay through community participation; Mel Chin collaborated with communities on environmental remediation projects (Operation Paydirt, which addressed lead-contaminated soil in New Orleans). Contemporary figures like Ai Weiwei, Tania Bruguera, and Mierle Laderman Ukeles make art through community encounter, knowledge exchange, and collective action. These practices dissolve boundaries between artist and audience, treating social relationships and lived experience as primary creative material.
++Socially engaged art (also called relational, participatory, or community-based art) positions social participation and collaboration as primary artistic material rather than political content or social impact as secondary effect. Pioneering practitioners like Suzanne Lacy created performance art addressing violence against women, aging and youth through community participation; Mel Chin collaborated with communities on environmental remediation projects (Operation Paydirt, which addressed lead-contaminated soil in New Orleans). Contemporary figures like Ai Weiwei, Tania Bruguera, and Mierle Laderman Ukeles make art through community encounter, knowledge exchange, and collective action. These practices dissolve boundaries between artist and audience, treating social relationships and lived experience as primary creative material.
+ 
+-Socially engaged art embraces diverse forms: participatory events creating temporary communities (Social Practice Queens); long-term neighborhood collaborations addressing housing or food justice; institutional interventions creating accountability structures (Fred Wilson's museum interventions); oral history and archive projects documenting marginalized communities' narratives. The practice often addresses social issues—gentrification, environmental racism, police violence, labor exploitation—but engagement itself becomes artwork rather than art serving activism. Some practitioners explicitly refuse the art world frame, working outside galleries and seeking community accountability over institutional recognition.
++Socially engaged art embraces diverse forms: participatory events creating temporary communities (Rirkrit Tiravanija's meals cooked and served in galleries since the early 1990s); long-term neighborhood collaborations addressing housing or food justice; institutional interventions creating accountability structures (Fred Wilson's museum interventions); oral history and archive projects documenting marginalized communities' narratives. The practice often addresses social issues—gentrification, environmental racism, police violence, labor exploitation—but engagement itself becomes artwork rather than art serving activism. Some practitioners explicitly refuse the art world frame, working outside galleries and seeking community accountability over institutional recognition.
+ 
+-Critically, socially engaged art generates productive controversies. Does artmaking authority matter if it's collaborative? Can power imbalances (artist-community, artist-institution) be genuinely addressed through collaboration? Who benefits and who bears risks? Claire Bishop's critical writing interrogates whether participatory art can avoid exploiting vulnerable communities' stories and labor. Some communities question whether art framing adds value or appropriates their activism. Contemporary socially engaged artists increasingly address these ethical questions directly: building reciprocal relationships, compensating community participants, centering community governance, and remaining accountable to place-based concerns beyond institutional validation.
++Critically, socially engaged art generates productive controversies. Does artmaking authority matter if it's collaborative? Can power imbalances (artist-community, artist-institution) be genuinely addressed through collaboration? Who benefits and who bears risks? Claire Bishop's critical writing argues that participatory art is too often judged only by its ethics and social outcomes, and asks how it should be judged as art. Some communities question whether art framing adds value or appropriates their activism. Contemporary socially engaged artists increasingly address these ethical questions directly: building reciprocal relationships, compensating community participants, centering community governance, and remaining accountable to place-based concerns beyond institutional validation.
+ 
+ The field remains vital because many urgent issues—climate change, inequality, health disparities, historical justice—cannot be adequately addressed through individual creative expression alone. Socially engaged practice argues that collaborative, community-based investigation and imagination produce different knowledge and possibilities. Yet the practice also remains contested: Is collaboration genuine when institutional power asymmetries persist? Can social engagement be authentic in market-driven art world? These tensions require ongoing reflection and reinvention.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/sound-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/sound-art.md
+index 1db5c95cb..0be9ace66 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/sound-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/sound-art.md
+@@ -22,7 +22,7 @@ status: validated
+ # Sound Art
+ 
+ ## Core Idea
+-Sound Art is a significant practice in contemporary art.
++Sound art treats sound and listening as the material of a work, often installed in a space where listeners move freely instead of performed as a concert with a set beginning and end. It grew out of experimental music but turns attention to how sound behaves in rooms, bodies and places, as in Alvin Lucier's "I Am Sitting in a Room" (1969). The open question is where music ends and sound art begins.
+ 
+ ## How It's Best Learned
+ Listen to rooms before listening to works. Record the same clap or spoken phrase in a stairwell and in a carpeted room, and compare how each space colors the sound. Then listen to Alvin Lucier's "I Am Sitting in a Room" (1969), in which a spoken passage is played back into a room and re-recorded again and again until the words dissolve into the room's resonant frequencies.
+@@ -68,6 +68,6 @@ Sound art emerged in the 1960s-1970s as artists began treating sound and listeni
+ 
+ Sound art explores dimensions beyond musical interest. Artists investigate acoustic phenomena (Bernhard Leitner's acoustic spaces), silence and its absence (Ryoji Ikeda's extreme frequencies at thresholds of perception), environmental soundscapes (soundwalks revealing urban acoustic ecology), and the body's vibrational response to sound. Conceptually, works address surveillance through audio monitoring, labor through sonic documentation, or power through sound production's political economies. Some artists create accessible participatory sound experiences; others deliberately make challenging, discomforting, or incomprehensible sonic environments that resist comfortable consumption.
+ 
+-Site-specificity fundamentally shapes sound art. Unlike recorded music aiming for location-independence, sound art engages specific acoustic properties—a space's reverberation, ambient noise, architectural sound transmission. Artists design works for particular venues; moving installations changes their sonic character. This parallels visual site-specificity but adds temporal dimension—sound unfolds through time, responding to environmental variables (ventilation, occupancy, external noise) that constantly shift. Some artists embrace this variability; others seek acoustic control (anechoic chambers) to isolate pure sonic experience.
++Site-specificity shapes much sound art. Unlike recorded music aiming for location-independence, such work engages specific acoustic properties—a space's reverberation, ambient noise, architectural sound transmission. Artists design works for particular venues; moving installations changes their sonic character. This parallels visual site-specificity but adds temporal dimension—sound unfolds through time, responding to environmental variables (ventilation, occupancy, external noise) that constantly shift. Some artists embrace this variability; others seek acoustic control (anechoic chambers) to isolate pure sonic experience.
+ 
+ Contemporary sound art increasingly addresses ecological and political dimensions. Sound can reveal environmental conditions (bioacoustic monitoring revealing wildlife presence); document violence through audio (refugee testimonies, protest soundscapes); and interrogate how sound and listening are controlled and manipulated. Artists explore how audio surveillance, algorithmic audio processing, and sound design shape behavior and perception. Sound art also centers previously marginalized sonic knowledges—traditional tuning systems, non-Western musicalities, disabled/deaf sonic experiences. The field remains vital because sound structures our lives in often invisible ways.
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/street-art-graffiti-culture.md b/domains/arts-and-aesthetics/contemporary-art-new-media/street-art-graffiti-culture.md
+index a0cd96301..83588d031 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/street-art-graffiti-culture.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/street-art-graffiti-culture.md
+@@ -20,7 +20,7 @@ status: validated
+ # Street Art and Graffiti Culture
+ 
+ ## Core Idea
+-Street Art and Graffiti Culture is a significant practice in contemporary art.
++Graffiti writing grew from names written on walls and subway trains in Philadelphia and New York in the late 1960s and 1970s, and it centers on letters and a community of writers who judge each other's style. Street art, which spread later, uses images, stencils, stickers and posters aimed at passersby. Both raise the question of who has the right to mark public space, and whether permission changes what the work means.
+ 
+ ## How It's Best Learned
+ Learn the writers' vocabulary from photo archives or local walls: tag, throw-up and piece, in rising order of time and complexity, with wildstyle as an intricate lettering style used in pieces. Then compare a graffiti piece, a Banksy stencil and a commissioned mural on a similar theme, and ask who each addresses, whether permission was given, and how that changes the meaning.
+@@ -37,11 +37,11 @@ Learn the writers' vocabulary from photo archives or local walls: tag, throw-up
+   type: multiple-choice
+   options:
+     - "Nothing, they are identical"
+-    - "Street art is often made with permission while graffiti is typically unauthorized"
++    - "Graffiti writing centers on stylized names and letters, while street art more often uses images aimed at the general public"
+     - "Graffiti is newer"
+     - "Street art is less skilled"
+   answer: 1
+-  explanation: "This distinction is contested but often graffiti = unauthorized tags/writing; street art = aesthetic interventions (some permitted, some not)."
++  explanation: "The line is contested and many artists cross it, but graffiti writing grew around tags, lettering and a community of writers, while street art more often uses images, stencils, stickers and posters. Either can be made with or without permission."
+ - question: "What is the difference between tagging and mural art?"
+   type: short-answer
+   answer: "Tagging is usually an artist's signature or mark, often repetitive and unauthorized. Murals are typically larger, more narrative, sometimes commissioned."
+@@ -61,9 +61,9 @@ Learn the writers' vocabulary from photo archives or local walls: tag, throw-up
+ 
+ ## Explainer
+ 
+-Street art and graffiti emerged as distinct practices with complex relationships to visibility, public space, and cultural authority. Graffiti culture—particularly tag-based writing—originated in the late 1960s and 1970s in Philadelphia and New York City among primarily young, working-class, and Black and Latino communities creating marks asserting presence and skill within urban landscape. Tagging (rapid signature) and throw-ups (tag with fill) became rebellious mark-making and community signaling; elaborate wildstyle pieces became technical and aesthetic achievement. Street art, emerging somewhat later and often with stronger visual/political messaging (Shepard Fairey's "Obey," Banksy's satirical stencils), achieved broader mainstream recognition and institutional legitimacy faster than graffiti, partly through racialized perceptions of legitimacy and artistry.
++Street art and graffiti emerged as distinct practices with complex relationships to visibility, public space, and cultural authority. Graffiti culture—particularly tag-based writing—originated in the late 1960s and 1970s in Philadelphia and New York City among primarily young, working-class, and Black and Latino communities creating marks asserting presence and skill within urban landscape. Tagging (rapid signature) and throw-ups (tag with fill) became rebellious mark-making and community signaling; elaborate wildstyle pieces became technical and aesthetic achievement. Street art, emerging somewhat later and often with stronger visual/political messaging (Shepard Fairey's "Obey," Banksy's satirical stencils), achieved broader mainstream recognition and institutional legitimacy faster than graffiti, partly, critics argue, because of racialized perceptions of legitimacy and artistry.
+ 
+-The boundary between graffiti and street art remains contested and fluid. Graffiti historically emphasizes writer community, skill demonstration, and unauthorized public claiming; street art often emphasizes visual message and aesthetic polish. Yet many artists move between categories—some famous graffiti writers create gallery work and murals, while street artists conduct unauthorized interventions. Cultural politics shape classification: youth from marginalized communities tagging are often criminalized as vandals; white artists creating similar unauthorized murals get framed as artistic rebels or granted permits for "community beautification."
++The boundary between graffiti and street art remains contested and fluid. Graffiti historically emphasizes writer community, skill demonstration, and unauthorized public claiming; street art often emphasizes visual message and aesthetic polish. Yet many artists move between categories—some famous graffiti writers create gallery work and murals, while street artists conduct unauthorized interventions. Critics argue that cultural politics shape classification: youth from marginalized communities who tag are more often criminalized as vandals, while white artists making similar unauthorized work are more often framed as artistic rebels or granted permits for "community beautification."
+ 
+ Contemporary graffiti culture extends globally across urban centers, developing local styles, crews, and traditions. Regional variations (New York throw-ups and wildstyle, Brazilian pixação) reflect distinct cultural and artistic lineages. The practice maintains centrality to youth culture, hip-hop communities, and urban expression—particularly for those excluded from mainstream art world access. Simultaneously, street art has become increasingly commodified—brands sponsor street artists, wealthy collectors purchase authenticated street art, and cities implement "street art tourism." This creates interesting tensions: some graffiti/street artists embrace institutional recognition; others deliberately refuse galleries and maintain commitment to public, unauthorized practice.
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/video-art-history.md b/domains/arts-and-aesthetics/contemporary-art-new-media/video-art-history.md
+index 25a283d4a..d265d66d6 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/video-art-history.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/video-art-history.md
+@@ -20,7 +20,7 @@ status: validated
+ # Video Art History and Practice
+ 
+ ## Core Idea
+-Video Art History and Practice is a significant practice in contemporary art.
++Video art uses the electronic moving image as an art medium, beginning in the 1960s when portable equipment let artists record and replay without a film lab. Early artists such as Nam June Paik worked with traits film lacked: instant playback, live feeds, feedback loops and the television set as an object in the room. A lasting tension is survival, since players and formats become obsolete and works must be migrated to new ones.
+ 
+ ## How It's Best Learned
+ Ask what video could do that film could not. Watch early works such as Nam June Paik's television pieces or performances recorded straight to tape, looking for instant playback, unedited duration and the monitor as an object in the room. Then point a webcam at a screen showing its own feed to produce video feedback, and compare that live loop with film, which must be developed before anyone sees it.
+@@ -59,7 +59,7 @@ Ask what video could do that film could not. Watch early works such as Nam June
+ 
+ Video art emerged in the 1960s when artists gained access to portable video technology, enabling direct documentation of bodies, actions, and temporal processes. Nam June Paik created early video sculptures; Vito Acconci and Bruce Nauman used video to document and investigate the body's relationship to space and camera; Joan Jonas created conceptual video performance works. Video offered artists new possibilities: direct temporal control (unlike film requiring lab processing), live transmission capability, and integration with performance art. The medium also enabled feminist and conceptual artists to work outside traditional art object economy—video documentation of performances, durational actions, and ephemeral interventions could circulate without requiring precious gallery commodities.
+ 
+-Video art encompasses diverse formal and conceptual approaches. Minimal video explorations isolate single elements—feedback loops, singular actions (Chantal Akerman's durational video of her mother's apartment). Artists' films by Yvonne Rainer and Hollis Frampton, close neighbors of video art, explore storytelling and cinema's relationship to art. Contemporary video artists create immersive multi-channel installations, algorithmic video, and super-slow motion investigations of phenomena invisible to unaided human perception. Some work engages documentary practices examining social, political, or environmental issues (Ai Weiwei's documentary video work); others pursue purely formal investigations of video's technical properties.
++Video art encompasses diverse formal and conceptual approaches. Minimal video explorations isolate single elements, such as a feedback loop or a single repeated action. Artists' films by Yvonne Rainer and Hollis Frampton, close neighbors of video art, explore storytelling and cinema's relationship to art. Contemporary video artists create immersive multi-channel installations, algorithmic video, and super-slow motion investigations of phenomena invisible to unaided human perception. Some work engages documentary practices examining social, political, or environmental issues (Ai Weiwei's documentary video work); others pursue purely formal investigations of video's technical properties.
+ 
+ Video's exhibition has shifted dramatically with technological change. Early video art was often shown on monitors or projected; contemporary practice disperses across screens, projected light, architectural integration, and web-based distribution. This democratization has been double-edged: wider access to tools and audiences, but also saturation and rapid technological obsolescence. Digital video files can decay or become unplayable; preservation of video art requires ongoing curation and format migration. Museums now actively preserve video works, but questions remain about authenticity—if a video is preserved as different format than created, is it still the "same" artwork?
+ 
+diff --git a/domains/arts-and-aesthetics/contemporary-art-new-media/virtual-reality-art.md b/domains/arts-and-aesthetics/contemporary-art-new-media/virtual-reality-art.md
+index 6d2c57b17..d6d05e0ab 100644
+--- a/domains/arts-and-aesthetics/contemporary-art-new-media/virtual-reality-art.md
++++ b/domains/arts-and-aesthetics/contemporary-art-new-media/virtual-reality-art.md
+@@ -22,7 +22,7 @@ status: validated
+ # Virtual Reality and Immersive Art
+ 
+ ## Core Idea
+-Virtual Reality and Immersive Art is a significant practice in contemporary art.
++Virtual reality art places the viewer inside a computer-generated space that responds to head and body movement, so the artist designs a world and its rules instead of a framed image. Char Davies's "Osmose" (1995), navigated by breathing and balance, showed early on how VR could work on attention and the felt body. Its central question is whether immersion deepens understanding or only intensifies spectacle.
+ 
+ ## How It's Best Learned
+ Try one VR artwork and note what you control: where you look, where you move, what you can touch. Compare it with an installation you walk through and a film you watch, listing what VR adds (head tracking, a fully generated space) and what it often removes (your own body, other visitors). Then ask who can access the work, given its headset, motion and space requirements.
+@@ -54,7 +54,7 @@ Try one VR artwork and note what you control: where you look, where you move, wh
+ 
+ ## Explainer
+ 
+-Virtual reality art emerged in the 1990s-2000s as artists gained access to immersive technologies previously confined to military/scientific applications. Early VR art pioneered by figures like Jeffrey Shaw created interactive spaces where viewers navigated 3D environments controlled by artistic intent. Contemporary practitioners like Sougwen Chung, Mariette Pathy Allen, and Jon Thomson & Alison Craighead create VR experiences addressing phenomenology, memory, identity, and representation. Unlike traditional art viewing where viewers remain outside the work, VR creates total immersion—the entire perceptual field becomes artistically controlled, collapsing distance between viewer and artwork. This embodied presence in artist-designed space generates distinctive aesthetic and conceptual possibilities.
++Virtual reality art emerged in the 1990s-2000s as artists gained access to immersive technologies previously confined to military/scientific applications. Early VR art pioneered by figures like Jeffrey Shaw created interactive spaces where viewers navigated 3D environments controlled by artistic intent. Later works include Laurie Anderson and Hsin-Chien Huang's "Chalkroom" (2017), a virtual building of drawn words and stories, and Alejandro G. Iñárritu's "Carne y Arena" (2017), which places visitors among migrants crossing the US-Mexico border. Unlike traditional art viewing where viewers remain outside the work, VR creates total immersion—the entire perceptual field becomes artistically controlled, collapsing distance between viewer and artwork. This embodied presence in artist-designed space generates distinctive aesthetic and conceptual possibilities.
+ 
+ VR art encompasses diverse practices. Some artists create representational environments—detailed architectural reconstructions, simulated landscapes—inviting contemplation of lost places or alternative worlds. Others pursue abstract explorations of movement, time, and perception within VR space. Conceptual VR works address surveillance, data visualization, or identity through immersive metaphor. Some artists intentionally distort perception, creating disorienting or uncanny VR experiences that make the medium itself apparent. Documentary VR allows immersive witness to distant places, historical events, or other people's embodied experiences—raising ethical questions about representation and empathy production.
+ 

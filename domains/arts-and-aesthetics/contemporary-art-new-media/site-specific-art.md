@@ -20,7 +20,7 @@ status: validated
 # Site-Specific Art Practice
 
 ## Core Idea
-Site-Specific Art Practice is a significant practice in contemporary art.
+Site-specific art is made for one place and depends on that place's physical, social or institutional features for its meaning, so moving it changes or ends the work. Many artists turned to it in the late 1960s and 1970s partly to resist art as a portable commodity. Later the idea of a site widened from a physical place to a community or an institution, which raises the question of what still counts as a site.
 
 ## How It's Best Learned
 Pick one work made for a particular place, such as Robert Smithson's "Spiral Jetty" or one of Michael Asher's gallery interventions, and list the features of the site it depends on: architecture, history, users, ecology. Then imagine moving it to another site and describe what breaks. Miwon Kwon's distinction between physical sites and discursive sites then gives words for harder cases.
@@ -56,7 +56,7 @@ Pick one work made for a particular place, such as Robert Smithson's "Spiral Jet
 
 ## Explainer
 
-Site-specificity emerged as critical concept in the 1970s when artists including Michael Asher, Mierle Laderman Ukeles, and others argued that artworks cannot be abstracted from their contexts—that a work created for or in a specific site becomes inseparable from that place's architecture, history, and social relations. Carl Andre's 1960s-70s floor sculptures engaged gallery space's geometry; Asher's installations revealed museum architecture through light and removal; Rosmarie Castoro and Melvin Edwards created work integral to particular locations. Site-specificity resisted the market's promise that artworks could be portable commodities freely exchanged. If a work inherently depends on a particular site, it cannot be moved, collected, or speculated upon without fundamental transformation.
+Site-specificity emerged as critical concept in the 1970s when artists including Michael Asher, Mierle Laderman Ukeles, and others argued that artworks cannot be abstracted from their contexts—that a work created for or in a specific site becomes inseparable from that place's architecture, history, and social relations. Carl Andre's 1960s-70s floor sculptures engaged gallery space's geometry; Asher's installations revealed museum architecture through light and removal; Richard Serra's "Tilted Arc" (1981) was made for a plaza in New York, and when it was removed in 1989, Serra argued that moving it destroyed it. Site-specificity resisted the market's promise that artworks could be portable commodities freely exchanged. If a work inherently depends on a particular site, it cannot be moved, collected, or speculated upon without fundamental transformation.
 
 Site-specific practice takes multiple forms. Architectural engagement directly responds to built environment—using geometry, materials, light, and spatial relationships as artistic material (Olafur Eliasson, James Turrell). Socially-engaged site-work addresses specific communities and their histories (Suzanne Lacy's performance projects, Mel Chin's environmental remediation collaborations). Institutional critique reveals sites' hidden operations (Michael Asher, Andrea Fraser). Land art and landscape projects engage natural sites (Robert Smithson, Andy Goldsworthy). Each approach argues that context—whether museum, neighborhood, landscape, or institutional structure—fundamentally shapes meaning.
 

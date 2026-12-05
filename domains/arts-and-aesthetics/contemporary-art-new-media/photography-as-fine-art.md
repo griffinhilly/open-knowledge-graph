@@ -20,7 +20,7 @@ status: validated
 # Photography as Fine Art
 
 ## Core Idea
-Photography as Fine Art is a significant practice in contemporary art.
+Photography as fine art treats the camera image as a work shaped by an artist's choices of subject, framing, timing, printing and sequence rather than as a neutral record. Alfred Stieglitz argued for that status in the early 20th century, and later artists such as Cindy Sherman used photography's documentary look to stage fictions. The central tension is the medium's double nature: a photograph carries evidence of a real scene, yet every image is constructed.
 
 ## How It's Best Learned
 Put a snapshot beside an art photograph of a similar subject, such as one of Cindy Sherman's "Untitled Film Stills." List each visible choice in the art photograph (framing, staging, lighting, printing, title, place in a series) and ask which of them the snapshot also involved. Then make five photographs of one ordinary object, each designed to give it a different meaning.
@@ -52,7 +52,7 @@ Put a snapshot beside an art photograph of a similar subject, such as one of Cin
 
 ## Explainer
 
-Photography's acceptance as fine art required overcoming decades of skepticism about mechanically-produced images. Photographers like Alfred Stieglitz and, later, Ansel Adams worked to establish photography as intentional artistic practice, not mere mechanical reproduction. This required demonstrating authorial vision—careful composition, printing technique, manipulation—that elevated photography beyond documentary record. By the 1970s-1980s, conceptual artists and institutions increasingly legitimized photography; contemporary practitioners like Cindy Sherman, Diane Arbus, and Carrie Mae Weems advanced photography as conceptually sophisticated medium capable of interrogating representation, identity, and power.
+Photography's acceptance as fine art required overcoming decades of skepticism about mechanically-produced images. Photographers like Alfred Stieglitz and, later, Ansel Adams worked to establish photography as intentional artistic practice, not mere mechanical reproduction. This required demonstrating authorial vision—careful composition, printing technique, manipulation—that elevated photography beyond documentary record. By the 1970s-1980s, conceptual artists and institutions increasingly legitimized photography; contemporary practitioners like Cindy Sherman and Carrie Mae Weems advanced photography as conceptually sophisticated medium capable of interrogating representation, identity, and power.
 
 Photography's artistic potential lies in its dual nature: mechanical/indexical yet intentionally composed. The medium captures actual light from real scenes, creating an evidential quality that painting or drawing cannot match. Yet photographers make countless choices—framing, timing, exposure, cropping, editing—that shape meaning profoundly. Cindy Sherman's "Untitled Film Stills" (1977–80) use photography's apparent documentary authority to create fictional personas, interrogating how images construct identity. Thomas Struth's architectural and portrait photography explores formal composition and how photography structures perception of space and human presence.
 

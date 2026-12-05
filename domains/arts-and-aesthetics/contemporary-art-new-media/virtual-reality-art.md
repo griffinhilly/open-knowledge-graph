@@ -22,7 +22,7 @@ status: validated
 # Virtual Reality and Immersive Art
 
 ## Core Idea
-Virtual Reality and Immersive Art is a significant practice in contemporary art.
+Virtual reality art places the viewer inside a computer-generated space that responds to head and body movement, so the artist designs a world and its rules instead of a framed image. Char Davies's "Osmose" (1995), navigated by breathing and balance, showed early on how VR could work on attention and the felt body. Its central question is whether immersion deepens understanding or only intensifies spectacle.
 
 ## How It's Best Learned
 Try one VR artwork and note what you control: where you look, where you move, what you can touch. Compare it with an installation you walk through and a film you watch, listing what VR adds (head tracking, a fully generated space) and what it often removes (your own body, other visitors). Then ask who can access the work, given its headset, motion and space requirements.
@@ -54,7 +54,7 @@ Try one VR artwork and note what you control: where you look, where you move, wh
 
 ## Explainer
 
-Virtual reality art emerged in the 1990s-2000s as artists gained access to immersive technologies previously confined to military/scientific applications. Early VR art pioneered by figures like Jeffrey Shaw created interactive spaces where viewers navigated 3D environments controlled by artistic intent. Contemporary practitioners like Sougwen Chung, Mariette Pathy Allen, and Jon Thomson & Alison Craighead create VR experiences addressing phenomenology, memory, identity, and representation. Unlike traditional art viewing where viewers remain outside the work, VR creates total immersion—the entire perceptual field becomes artistically controlled, collapsing distance between viewer and artwork. This embodied presence in artist-designed space generates distinctive aesthetic and conceptual possibilities.
+Virtual reality art emerged in the 1990s-2000s as artists gained access to immersive technologies previously confined to military/scientific applications. Early VR art pioneered by figures like Jeffrey Shaw created interactive spaces where viewers navigated 3D environments controlled by artistic intent. Later works include Laurie Anderson and Hsin-Chien Huang's "Chalkroom" (2017), a virtual building of drawn words and stories, and Alejandro G. Iñárritu's "Carne y Arena" (2017), which places visitors among migrants crossing the US-Mexico border. Unlike traditional art viewing where viewers remain outside the work, VR creates total immersion—the entire perceptual field becomes artistically controlled, collapsing distance between viewer and artwork. This embodied presence in artist-designed space generates distinctive aesthetic and conceptual possibilities.
 
 VR art encompasses diverse practices. Some artists create representational environments—detailed architectural reconstructions, simulated landscapes—inviting contemplation of lost places or alternative worlds. Others pursue abstract explorations of movement, time, and perception within VR space. Conceptual VR works address surveillance, data visualization, or identity through immersive metaphor. Some artists intentionally distort perception, creating disorienting or uncanny VR experiences that make the medium itself apparent. Documentary VR allows immersive witness to distant places, historical events, or other people's embodied experiences—raising ethical questions about representation and empathy production.
 

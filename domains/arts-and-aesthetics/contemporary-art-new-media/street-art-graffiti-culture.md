@@ -20,7 +20,7 @@ status: validated
 # Street Art and Graffiti Culture
 
 ## Core Idea
-Street Art and Graffiti Culture is a significant practice in contemporary art.
+Graffiti writing grew from names written on walls and subway trains in Philadelphia and New York in the late 1960s and 1970s, and it centers on letters and a community of writers who judge each other's style. Street art, which spread later, uses images, stencils, stickers and posters aimed at passersby. Both raise the question of who has the right to mark public space, and whether permission changes what the work means.
 
 ## How It's Best Learned
 Learn the writers' vocabulary from photo archives or local walls: tag, throw-up and piece, in rising order of time and complexity, with wildstyle as an intricate lettering style used in pieces. Then compare a graffiti piece, a Banksy stencil and a commissioned mural on a similar theme, and ask who each addresses, whether permission was given, and how that changes the meaning.
@@ -37,11 +37,11 @@ Learn the writers' vocabulary from photo archives or local walls: tag, throw-up 
   type: multiple-choice
   options:
     - "Nothing, they are identical"
-    - "Street art is often made with permission while graffiti is typically unauthorized"
+    - "Graffiti writing centers on stylized names and letters, while street art more often uses images aimed at the general public"
     - "Graffiti is newer"
     - "Street art is less skilled"
   answer: 1
-  explanation: "This distinction is contested but often graffiti = unauthorized tags/writing; street art = aesthetic interventions (some permitted, some not)."
+  explanation: "The line is contested and many artists cross it, but graffiti writing grew around tags, lettering and a community of writers, while street art more often uses images, stencils, stickers and posters. Either can be made with or without permission."
 - question: "What is the difference between tagging and mural art?"
   type: short-answer
   answer: "Tagging is usually an artist's signature or mark, often repetitive and unauthorized. Murals are typically larger, more narrative, sometimes commissioned."
@@ -61,9 +61,9 @@ Learn the writers' vocabulary from photo archives or local walls: tag, throw-up 
 
 ## Explainer
 
-Street art and graffiti emerged as distinct practices with complex relationships to visibility, public space, and cultural authority. Graffiti culture—particularly tag-based writing—originated in the late 1960s and 1970s in Philadelphia and New York City among primarily young, working-class, and Black and Latino communities creating marks asserting presence and skill within urban landscape. Tagging (rapid signature) and throw-ups (tag with fill) became rebellious mark-making and community signaling; elaborate wildstyle pieces became technical and aesthetic achievement. Street art, emerging somewhat later and often with stronger visual/political messaging (Shepard Fairey's "Obey," Banksy's satirical stencils), achieved broader mainstream recognition and institutional legitimacy faster than graffiti, partly through racialized perceptions of legitimacy and artistry.
+Street art and graffiti emerged as distinct practices with complex relationships to visibility, public space, and cultural authority. Graffiti culture—particularly tag-based writing—originated in the late 1960s and 1970s in Philadelphia and New York City among primarily young, working-class, and Black and Latino communities creating marks asserting presence and skill within urban landscape. Tagging (rapid signature) and throw-ups (tag with fill) became rebellious mark-making and community signaling; elaborate wildstyle pieces became technical and aesthetic achievement. Street art, emerging somewhat later and often with stronger visual/political messaging (Shepard Fairey's "Obey," Banksy's satirical stencils), achieved broader mainstream recognition and institutional legitimacy faster than graffiti, partly, critics argue, because of racialized perceptions of legitimacy and artistry.
 
-The boundary between graffiti and street art remains contested and fluid. Graffiti historically emphasizes writer community, skill demonstration, and unauthorized public claiming; street art often emphasizes visual message and aesthetic polish. Yet many artists move between categories—some famous graffiti writers create gallery work and murals, while street artists conduct unauthorized interventions. Cultural politics shape classification: youth from marginalized communities tagging are often criminalized as vandals; white artists creating similar unauthorized murals get framed as artistic rebels or granted permits for "community beautification."
+The boundary between graffiti and street art remains contested and fluid. Graffiti historically emphasizes writer community, skill demonstration, and unauthorized public claiming; street art often emphasizes visual message and aesthetic polish. Yet many artists move between categories—some famous graffiti writers create gallery work and murals, while street artists conduct unauthorized interventions. Critics argue that cultural politics shape classification: youth from marginalized communities who tag are more often criminalized as vandals, while white artists making similar unauthorized work are more often framed as artistic rebels or granted permits for "community beautification."
 
 Contemporary graffiti culture extends globally across urban centers, developing local styles, crews, and traditions. Regional variations (New York throw-ups and wildstyle, Brazilian pixação) reflect distinct cultural and artistic lineages. The practice maintains centrality to youth culture, hip-hop communities, and urban expression—particularly for those excluded from mainstream art world access. Simultaneously, street art has become increasingly commodified—brands sponsor street artists, wealthy collectors purchase authenticated street art, and cities implement "street art tourism." This creates interesting tensions: some graffiti/street artists embrace institutional recognition; others deliberately refuse galleries and maintain commitment to public, unauthorized practice.
 
