@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G3359	RESTORE	-	Y	garbled; original 'only reduce, never increase' false per three-polarizer result
+G3360	RESTORE	-	Y	explanation argues size varies; original 'always larger' false
+G3361	RESTORE	-	Y	'mainly to light, not sound' muddled; original 'only' false per universality
+G3362	RESTORE	-	Y	'usually ... regardless of where' self-contradictory; original false
+G3363	RESTORE	-	Y	'usually ... regardless of where' self-contradictory; original false
+G3364	RESTORE	-	Y	softened true for linear regime; original 'all waves, all conditions' false
+G3365	RESTORE	-	Y	'usually ... any object' self-contradictory; original false
+G3366	KEEP	-	Y	'do not have wavelength or frequency' still flatly false; explanation fits
+G3367	RESTORE	-	Y	explanation concedes density slows sound all else equal; original 'always' false
+G3368	RESTORE	-	Y	'can mainly develop' garbled; original 'only' false per no-knead method
+G3369	RESTORE	-	Y	original 'always crispier, better' clearly false
+G3370	RESTORE	-	Y	softened arguably true; original 'always' false
+G3371	RESTORE	-	Y	'most-purpose flour' garbled; original false
+G3372	RESTORE	-	Y	'usually reduces' arguable; original 'always' false
+G3373	RESTORE	-	Y	'almost typically' garbled; original 'almost always' false per explanation
+G3374	RESTORE	-	Y	'generally better' arguable; original 'always' false
+G3375	RESTORE	-	Y	'safe for most celiacs' arguable; original 'all' false
+G3376	RESTORE	-	Y	softened describes the theory accurately; original 'always' false
+G3377	RESTORE	-	Y	garbled hedges; original 'only once ... always better' false
+G3378	RESTORE	-	Y	original 'always' cleanly false; explanation fits
+G3379	KEEP	-	Y	almond and oat differ markedly, so 'most' still false; explanation fits
+G3380	RESTORE	-	Y	'most produce' arguable; original 'all' false
+G3381	RESTORE	-	Y	'most-the-way-through' garbled; original false
+G3382	RESTORE	-	Y	'primarily' arguable; original 'only' false
+G3383	RESTORE	-	Y	'most-purpose flour' garbled; original false
+G3384	RESTORE	-	Y	'is expected to be' awkward; original 'must' false
+G3385	RESTORE	-	Y	'most fats' arguable; original 'all fats' false
+G3386	RESTORE	-	Y	'primarily' arguable; original 'only' false
+G3387	RESTORE	-	Y	'best most-purpose' garbled; original false
+G3388	RESTORE	-	Y	reason clause now arguably true; original 'always' false
+G3389	KEEP	-	Y	'rigid formula' still false; explanation says most recipes tolerate substitutions
+G3390	RESTORE	-	Y	'is expected to include' awkward; original 'must' false
+G3391	RESTORE	-	Y	'most snacking' arguable; original 'all' false
+G3392	KEEP	-	Y	'should be discarded because of impurities' still false; explanation fits
+G3393	RESTORE	-	Y	'mainly have to manage one start time' garbled; original false
+G3394	RESTORE	-	Y	'generally necessary' arguable; original 'always' false
+G3395	RESTORE	-	Y	'most meals' muddles claim; original 'all' false
+G3396	RESTORE	-	Y	'functioning at most' garbled; original sound and false
+G3397	RESTORE	-	Y	'most your bookmarks' garbled; original false
+G3398	RESTORE	-	Y	'most organizational needs' arguable; original 'all' false
+G3399	RESTORE	-	Y	original 'always' false; explanation fits
+G3400	RESTORE	-	Y	'most future changes' odd; original 'all' false
+G3401	RESTORE	-	Y	'very little illegal' garbled; original matches 'nothing to hide' explanation
+G3402	RESTORE	-	Y	explanation rebuts 'never' explicitly; original false
+G3403	RESTORE	-	Y	'primarily' arguable; original 'only' false
+G3404	RESTORE	-	Y	'generally permissible' arguable; original 'always' false
+G3405	RESTORE	-	Y	'very little to hide' shifts meaning; original matches explanation
+G3406	RESTORE	-	Y	'typically better' arguable; original 'always' false
+G3407	RESTORE	-	Y	'primarily know your email' arguable; original 'only' false
+G3408	RESTORE	-	Y	'MOST CAPS' garbled; original false
+G3409	RESTORE	-	Y	'most outside threats' arguable; original 'all' false
+G3410	RESTORE	-	Y	'can seldom be seen' garbled; original false
+G3411	RESTORE	-	Y	softened true; original 'only' false
+G3412	RESTORE	-	Y	'generally' arguable; original 'always' false
+G3413	RESTORE	-	Y	'most alerts' arguable; original 'all' false
+G3414	RESTORE	-	Y	'can seldom be compromised' garbled; original false
+G3415	RESTORE	-	Y	'mainly useful' arguable; original 'only' false
+G3416	RESTORE	-	Y	explanation concedes mass phishing has errors; original 'always' false
+G3417	RESTORE	-	Y	'mainly controls' muddles reason clause; original false
+G3418	RESTORE	-	Y	'You is expected to' ungrammatical; original false
+G3419	RESTORE	-	Y	'expected to be legitimate' arguable; original 'guaranteed' false
+G3420	RESTORE	-	Y	'most cookies' adds a different flaw; original false per fingerprinting
+G3421	RESTORE	-	Y	'most risks' arguable; original 'all' false
+G3422	RESTORE	-	Y	'keys most produce' garbled; original false
+G3423	RESTORE	-	Y	'typically the best' arguable; original 'always' false
+G3424	RESTORE	-	Y	'guarantees that primarily' garbled; original false
+G3425	RESTORE	-	Y	'largely private' arguable; original 'completely' false
+G3426	RESTORE	-	Y	softened true; original 'all' false
+G3427	RESTORE	-	Y	'typically better' arguable; original 'always' false
+G3428	RESTORE	-	Y	'most types' arguable; original 'all' false
+G3429	RESTORE	-	Y	'largely risk-free' arguable; original 'completely' false
+G3430	RESTORE	-	Y	'very likely to usually' awkward and arguable; original false
+G3431	RESTORE	-	Y	'mainly benefits savers' muddles; original 'only' false
+G3432	RESTORE	-	Y	'mainly affects interest' muddles; original 'only' false
+G3433	RESTORE	-	Y	'generally borrow little' arguable; original 'always' false
+G3434	RESTORE	-	Y	explanation rebuts 'doing nothing' framing; original false
+G3435	RESTORE	-	Y	reason clause now true; original 'always' false
+G3436	RESTORE	-	Y	softened half-true; original 'impossible ... cannot' false
+G3437	RESTORE	-	Y	'most dollar' garbled; original false
+G3438	RESTORE	-	Y	'primarily useful' arguable; original 'only' false
+G3439	RESTORE	-	Y	softened arguably true; original 'always' false
+G3440	KEEP	-	Y	'can safely be ignored' still false; explanation fits
+G3441	RESTORE	-	Y	'generally minimize cash' arguable; original 'always' false
+G3442	RESTORE	-	Y	'primarily useful' arguable; original 'only' false
+G3443	RESTORE	-	Y	'most money is profit' arguable; original 'all' false
+G3444	KEEP	-	Y	same-industry streams correlate; 'substantially unrelated' still false comparison
+G3445	RESTORE	-	Y	'most future growth' inaccurate; original false per bracket comparison
+G3446	RESTORE	-	Y	'most risk' arguable; original 'all' false
+G3447	RESTORE	-	Y	'primarily reduces' muddles; original 'only' false
+G3448	RESTORE	-	Y	'typically ... any situation' contradictory; original false
+G3449	KEEP	-	Y	'Everyone needs life insurance' unchanged and false; explanation fits
+G3450	RESTORE	-	Y	'most your savings' garbled; original false
+G3451	RESTORE	-	Y	explanation rebuts a guarantee; original 'always' false
+G3452	RESTORE	-	Y	'typically superior' arguable; original 'always' false
+G3453	RESTORE	-	Y	'typically determines definitively' garbled; original false
+G3454	RESTORE	-	Y	'should' reads as likely and is arguable; original 'must' false
+G3455	RESTORE	-	Y	'mainly to large' arguable; original 'only' false
+G3456	RESTORE	-	Y	'should mainly cancel' garbled; original false
+G3457	RESTORE	-	Y	'typically' arguable; original 'always ... nothing' false
+G3458	RESTORE	-	Y	'withdrawals is expected' ungrammatical; original false for Roth
+G3459	RESTORE	-	Y	softened half-true; original 'always ... regardless' false
+G3460	KEEP	-	Y	explanation says held allocation typically does better; 'usually worse' still false
+G3461	RESTORE	-	Y	'typically safer' arguable; original 'always' false
+G3462	RESTORE	-	Y	'typically overvalued' defensible; original 'always' false
+G3463	RESTORE	-	Y	'generally superior' arguable; original 'always' false
+G3464	KEEP	-	Y	deduction and credit differ for essentially all taxpayers; explanation fits
+G3465	RESTORE	-	Y	'stay mostly out' garbled; original 'must ... entirely' false
+G3466	RESTORE	-	Y	'generally reduces' arguable; original 'always' false
+G3467	RESTORE	-	Y	'very likely' arguably true; original 'guaranteed' false
+G3468	RESTORE	-	Y	first clause now true; original 'always' false
+G3469	RESTORE	-	Y	'usually improves' arguably true; original false
+G3470	RESTORE	-	Y	'typically safe' arguable; original 'always' false
+G3471	RESTORE	-	Y	'best most-purpose' garbled; original false
+G3472	KEEP	-	Y	most drains backing up still means main-line blockage; explanation fits
+G3473	RESTORE	-	Y	'almost usually' garbled; original 'almost always' false
+G3474	RESTORE	-	Y	'primarily creates' arguable; original 'only' false
+G3475	RESTORE	-	Y	'can seldom be repaired' garbled; original false
+G3476	RESTORE	-	Y	'most breakers' false for a different reason; original matches explanation
+G3477	RESTORE	-	Y	'can most ... most three' garbled; original false
+G3478	RESTORE	-	Y	'typically stronger' arguable; original 'always' false
+G3479	RESTORE	-	Y	'most faucets' arguable; original 'all' false
+G3480	KEEP	-	Y	'including hardwood, laminate' keeps it false; explanation fits
+G3481	RESTORE	-	Y	'can seldom accumulate' garbled; original false
+G3482	RESTORE	-	Y	'typically the best' arguable; original 'always' false
+G3483	RESTORE	-	Y	'Mainly licensed professionals can' awkward; original 'only' false
+G3484	RESTORE	-	Y	'most-purpose' garbled; original false
+G3485	KEEP	-	Y	explanation says most residential systems cannot take MERV 13+; still false
+G3486	RESTORE	-	Y	'typically better' arguable; original 'always' false
+G3487	RESTORE	-	Y	'sticks most summer' garbled; original false
+G3488	KEEP	-	Y	explanation states most wall cracks are cosmetic; softened still false
+G3489	RESTORE	-	Y	'primarily directly over' awkward; original 'only' false
+G3490	RESTORE	-	Y	'can seldom substitute' awkward; original 'cannot' false
+G3491	RESTORE	-	Y	'mostly dry' adds a different flaw; original false
+G3492	RESTORE	-	Y	'best most-purpose' garbled; original false
+G3493	KEEP	-	Y	'including leaks in the drain lines' keeps it false; explanation fits
+G3494	RESTORE	-	Y	'Most drain fixture ... requires' ungrammatical; original false
+G3495	RESTORE	-	Y	'primarily need' arguable; original 'only' false
+G3496	RESTORE	-	Y	'mainly needs' arguable; original 'only' false
+G3497	RESTORE	-	Y	'best most-purpose' garbled; original false
+G3498	KEEP	-	Y	'safe, permanent solution' unchanged and false; explanation fits
+G3499	RESTORE	-	Y	'mostly independently' arguable; original 'completely' false
+G3500	RESTORE	-	Y	'primarily needs' arguable; original 'only' false
+G3501	RESTORE	-	Y	'most limitations' arguable; original 'all' false
+G3502	KEEP	-	Y	'exactly 90 degrees' unchanged and false; explanation fits
+G3503	REWRITE	Each hemisphere's auditory cortex receives signals only from the contralateral (opposite-side) ear, analogous to how visual cortex receives input from the contralateral visual field.	Y	softened true (contralateral dominance); new stem false per bilateral input, no tabs
+G3504	KEEP	-	Y	stress readily alters heart rate via hypothalamus; still false, explanation fits

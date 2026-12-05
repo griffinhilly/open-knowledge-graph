@@ -59,7 +59,7 @@ Sympathetic = activation and parasympathetic = inhibition always / autonomic is 
   answer: false
   explanation: "This is the central misconception about the 'automatic' in autonomic. The hypothalamus — the ANS's master integrator — receives inputs from limbic structures that convey emotional state, then adjusts sympathetic and parasympathetic tone accordingly. Fear activates sympathetic responses via this pathway; relaxation practices that reduce limbic arousal can increase parasympathetic tone and slow the heart. The ANS is 'automatic' in that you don't consciously command each heartbeat, not in that it is isolated from brain state."
 
-- question: "Sympathetic activation usually increases organ activity, while parasympathetic activation usually inhibits it — making the two divisions a universal on/off switch."
+- question: "Sympathetic activation always increases organ activity, while parasympathetic activation always inhibits it — making the two divisions a universal on/off switch."
   type: true-false
   answer: false
   explanation: "While the two divisions largely oppose each other at many target organs (heart, gut, pupils), this is not universal. Some structures receive predominantly one division's input, and the functional relationship varies by organ. The accurate framing is that the divisions have opposing effects where both innervate the same structure — not that sympathetic universally activates and parasympathetic universally inhibits all organs."

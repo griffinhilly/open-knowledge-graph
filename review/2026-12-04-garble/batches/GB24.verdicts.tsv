@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G3359	RESTORE	-	high	'can primarily reduce, seldom increase' is garbled; explanation argues the middle filter increases light
+G3360	RESTORE	-	high	'typically larger' is arguable; explanation says real images can be any size
+G3361	RESTORE	-	medium	'mainly to light, not to sound' is muddled; explanation argues universality
+G3362	RESTORE	-	high	'usually ... regardless of where' contradicts itself; most object positions do give a real image
+G3363	RESTORE	-	high	'usually ... regardless of where' contradicts itself; most object positions do give a real image
+G3364	RESTORE	-	high	'most waves under most conditions' is true; explanation argues the linearity boundary
+G3365	RESTORE	-	high	'usually ... any object' contradicts itself; arguably true for most object positions
+G3366	KEEP	-	high	first clause unchanged and clearly false; explanation fits
+G3367	RESTORE	-	high	all else equal, density does slow sound, so 'generally' is arguable
+G3368	RESTORE	-	high	'can mainly develop' is garbled; explanation argues kneading is not the only path
+G3369	RESTORE	-	medium	'usually crispier' is arguable; explanation argues against the absolute
+G3370	RESTORE	-	high	higher heat usually does cook faster; explanation argues against 'always'
+G3371	RESTORE	-	high	'most-purpose flour' is garbled
+G3372	RESTORE	-	high	'usually reduces' is arguable; explanation says the net effect depends
+G3373	RESTORE	-	high	'almost typically' is garbled
+G3374	RESTORE	-	high	'generally better' is arguable; explanation says it depends on desired outcome
+G3375	RESTORE	-	high	certified gluten-free is safe for most celiacs, so softened second clause is arguable
+G3376	RESTORE	-	high	the theory does say shared compounds typically pair well; softened is true
+G3377	RESTORE	-	high	'mainly once ... typically' is garbled and arguable
+G3378	RESTORE	-	medium	'typically' makes it arguable; explanation argues the conditional rule against 'always'
+G3379	KEEP	-	medium	most plant milks differ markedly from cow's milk; explanation fits
+G3380	RESTORE	-	high	refrigerating most produce is reasonable; explanation argues against 'everything'
+G3381	RESTORE	-	high	'most-the-way-through' is garbled
+G3382	RESTORE	-	high	'primarily' for larger households is arguable; explanation argues singles benefit too
+G3383	RESTORE	-	high	'most-purpose flour' is garbled
+G3384	RESTORE	-	high	'is expected to be covered' is awkward; explanation argues against 'must'
+G3385	RESTORE	-	medium	'most fats should be minimized' is arguable given saturated and trans fat concerns
+G3386	RESTORE	-	high	preheating mainly for high heat is arguable; explanation argues against 'only'
+G3387	RESTORE	-	high	'best most-purpose' is garbled
+G3388	RESTORE	-	medium	reason clause 'more options typically increase flexibility' is now arguably true
+G3389	KEEP	-	medium	'rigid formula' still false; explanation says most recipes tolerate substitutions
+G3390	RESTORE	-	high	'is expected to include' is awkward; explanation argues against 'must'
+G3391	RESTORE	-	high	'most snacking is harmful' is arguable; explanation says it depends on what and why
+G3392	KEEP	-	medium	'should be discarded because of impurities' still false; explanation fits
+G3393	RESTORE	-	high	'mainly have to manage one start time' is garbled
+G3394	RESTORE	-	high	'generally necessary' is arguable; explanation argues against a blanket rule
+G3395	RESTORE	-	high	'most meals' hedge muddles the claim; explanation argues components count as prep
+G3396	RESTORE	-	high	'functioning at most' is garbled
+G3397	RESTORE	-	high	'most your bookmarks' is garbled
+G3398	RESTORE	-	high	tabs handling most organizational needs is arguably true
+G3399	RESTORE	-	high	many buttons submit and navigate, so 'typically' is arguable
+G3400	RESTORE	-	medium	'most future changes' is odd; explanation says all unsaved changes are lost
+G3401	RESTORE	-	high	'very little illegal' garbles the 'nothing to hide' framing the explanation addresses
+G3402	RESTORE	-	high	explanation argues against 'never' explicitly; 'rarely' is arguable
+G3403	RESTORE	-	high	'primarily benefits' is arguable; explanation argues against 'only'
+G3404	RESTORE	-	medium	'generally permissible' is arguable for sharing; explanation argues against the absolute
+G3405	RESTORE	-	high	'very little to hide' changes meaning; explanation addresses 'nothing to hide'
+G3406	RESTORE	-	high	'typically better' is arguable; explanation argues more words are not reliably better
+G3407	RESTORE	-	high	'attackers primarily know your email' is arguable; explanation argues against 'only'
+G3408	RESTORE	-	high	'MOST CAPS' is garbled
+G3409	RESTORE	-	high	'most outside threats' is arguable; explanation lists threats WPA2 does not stop
+G3410	RESTORE	-	high	'can seldom be seen' is garbled
+G3411	RESTORE	-	high	Shift is primarily used for capitals; softened is true
+G3412	RESTORE	-	medium	much malware does show symptoms, so 'generally' is arguable
+G3413	RESTORE	-	high	'miss most alerts' is arguable; explanation argues against 'all'
+G3414	RESTORE	-	high	'can seldom be compromised' is garbled
+G3415	RESTORE	-	high	'mainly useful if weak' is arguable; explanation argues against 'only'
+G3416	RESTORE	-	high	explanation concedes mass phishing has errors; 'typically' is half-true
+G3417	RESTORE	-	medium	'mainly controls router settings' hedge muddles the reason clause
+G3418	RESTORE	-	high	'You is expected to generally type' is garbled
+G3419	RESTORE	-	high	'expected to be legitimate' is arguable; explanation argues against 'guaranteed'
+G3420	RESTORE	-	medium	'most cookies' makes it false for a different reason than fingerprinting
+G3421	RESTORE	-	high	'eliminates most risks' is arguable; explanation argues against 'all'
+G3422	RESTORE	-	high	'keys most produce' is garbled
+G3423	RESTORE	-	high	'typically the best' is arguable; explanation argues against the absolute
+G3424	RESTORE	-	high	'guarantees that primarily that window' is garbled
+G3425	RESTORE	-	high	'largely private' is arguable for device users; explanation argues against 'completely'
+G3426	RESTORE	-	high	most underlined web text is a link; softened is true
+G3427	RESTORE	-	high	higher stock allocation typically better long-term is arguable
+G3428	RESTORE	-	high	'most types' is arguable; explanation argues against 'all'
+G3429	RESTORE	-	high	Treasuries are largely risk-free in credit terms; softened is arguable
+G3430	RESTORE	-	high	'very likely to usually' is awkward and arguable
+G3431	RESTORE	-	high	'mainly benefits savers' muddles the claim; explanation argues against 'only'
+G3432	RESTORE	-	high	'mainly affects interest' muddles the claim; explanation argues against 'only'
+G3433	RESTORE	-	high	'generally borrow as little as possible' is arguable
+G3434	RESTORE	-	medium	explanation addresses the 'doing nothing' framing directly
+G3435	RESTORE	-	high	reason clause 'more wealth typically preferable' is now true; explanation argues the absolute
+G3436	RESTORE	-	high	'extremely difficult ... seldom changed' is half-true; explanation says hard in the short run
+G3437	RESTORE	-	high	'allocates most dollar' is garbled
+G3438	RESTORE	-	high	'primarily useful' is arguable; explanation argues against 'only'
+G3439	RESTORE	-	high	higher income generally does speed financial independence; softened is arguable
+G3440	KEEP	-	medium	a 2% fee is neither small nor ignorable; explanation fits
+G3441	RESTORE	-	high	'generally minimize cash' is common advice; softened is arguable
+G3442	RESTORE	-	high	'primarily useful' is arguable; explanation argues against 'only'
+G3443	RESTORE	-	high	for many freelancers most receipts are profit; softened is arguable
+G3444	KEEP	-	high	same-industry streams still diversify less than unrelated ones; explanation fits
+G3445	RESTORE	-	high	'most future growth' is factually off; explanation argues against 'always'
+G3446	RESTORE	-	high	diversification removes most idiosyncratic risk, so 'most investment risk' is arguable
+G3447	RESTORE	-	high	'primarily reduces returns' muddles the claim; explanation argues against 'only'
+G3448	RESTORE	-	high	'typically ... any situation' contradicts itself
+G3449	KEEP	-	medium	'Everyone needs' is unchanged and false; explanation fits
+G3450	RESTORE	-	high	'most your savings' is garbled
+G3451	RESTORE	-	medium	'usually' is arguable; explanation argues DCA does not guarantee lower cost
+G3452	RESTORE	-	high	'typically superior' is arguable; explanation says neither is universally better
+G3453	RESTORE	-	high	'typically determines definitively' is garbled
+G3454	RESTORE	-	high	'should' reads as an expectation and is arguably true
+G3455	RESTORE	-	high	'applies mainly to large decisions' is arguable; explanation argues every decision
+G3456	RESTORE	-	high	'should mainly cancel' is garbled
+G3457	RESTORE	-	high	'typically throwing money away' is arguable; explanation argues against a universal rule
+G3458	RESTORE	-	high	'withdrawals is expected to' is ungrammatical
+G3459	RESTORE	-	high	adding assets generally does reduce idiosyncratic risk; softened is half-true
+G3460	KEEP	-	medium	explanation says holding typically does better; softened 'usually worse' still false
+G3461	RESTORE	-	high	a savings account is typically safer in nominal terms; arguable
+G3462	RESTORE	-	high	'typically overvalued' is a defensible value-investing view
+G3463	RESTORE	-	high	'generally superior' is arguable; explanation says it depends on tax trajectory
+G3464	KEEP	-	medium	deduction and credit differ for essentially every taxpayer; explanation fits
+G3465	RESTORE	-	high	'stay mostly out' is garbled; explanation says you can stay fully invested
+G3466	RESTORE	-	high	deferral often does reduce tax, so 'generally' is arguable
+G3467	RESTORE	-	high	'very likely to have a growing net worth' is arguably true
+G3468	RESTORE	-	high	first clause is now true; explanation argues against 'always'
+G3469	RESTORE	-	high	'usually improves' is arguably true; explanation argues against the absolute
+G3470	RESTORE	-	medium	'typically safe' is arguable; explanation argues against the absolute
+G3471	RESTORE	-	high	'best most-purpose' is garbled
+G3472	KEEP	-	high	most drains backing up still signals a main-line blockage; explanation fits
+G3473	RESTORE	-	high	'almost usually' is garbled
+G3474	RESTORE	-	high	'primarily creates a problem' is arguable; explanation argues against 'only'
+G3475	RESTORE	-	high	'can seldom be repaired' is garbled
+G3476	RESTORE	-	medium	'most breakers' makes it false for a different reason than the explanation gives
+G3477	RESTORE	-	high	'can most be repaired ... most three' is garbled
+G3478	RESTORE	-	high	a larger fastener of the same type typically is stronger; arguable
+G3479	RESTORE	-	medium	'most faucets' is arguable in older housing stock; explanation argues against 'all'
+G3480	KEEP	-	medium	'including hardwood, laminate' keeps it false; explanation fits
+G3481	RESTORE	-	high	'can seldom accumulate' is garbled
+G3482	RESTORE	-	high	'typically the best' is arguable; explanation argues matching tool to task
+G3483	RESTORE	-	high	'Mainly licensed professionals can' is awkward and changes meaning
+G3484	RESTORE	-	high	'most-purpose' is garbled
+G3485	KEEP	-	medium	most residential systems cannot take the highest MERV; still false, explanation fits
+G3486	RESTORE	-	high	higher MERV typically does filter better; softened is arguable
+G3487	RESTORE	-	high	'sticks most summer' is garbled
+G3488	KEEP	-	high	explanation states most interior wall cracks are cosmetic; softened still false
+G3489	RESTORE	-	medium	'primarily directly over' is awkward
+G3490	RESTORE	-	high	'can seldom substitute' is awkward; explanation argues cultural practices can substitute
+G3491	RESTORE	-	high	'mostly dry' adds a different flaw; explanation argues symptom versus source
+G3492	RESTORE	-	high	'best most-purpose' is garbled
+G3493	KEEP	-	medium	'including leaks in the drain lines' keeps it false; explanation fits
+G3494	RESTORE	-	high	'Most drain fixture ... requires' is ungrammatical
+G3495	RESTORE	-	high	'primarily need to be worn' is arguable; explanation argues against 'only'
+G3496	RESTORE	-	high	'mainly needs a small patch' is arguable; explanation argues against 'only'
+G3497	RESTORE	-	high	'best most-purpose' is garbled
+G3498	KEEP	-	medium	'safe, permanent solution' is unchanged and false; explanation fits
+G3499	RESTORE	-	high	systems do run mostly independently; softened is arguable
+G3500	RESTORE	-	high	'primarily needs to inspect' is arguable; explanation argues against 'only'
+G3501	RESTORE	-	high	tankless does eliminate most limitations; softened is arguable
+G3502	KEEP	-	medium	'assumed exactly 90 degrees' is unchanged and false; explanation fits
+G3503	REWRITE	Each hemisphere's auditory cortex receives signals only from the contralateral (opposite-side) ear, analogous to how visual cortex receives input from the contralateral visual field.	medium	softened is true (contralateral dominance); original 'primarily ... only' contradicts itself
+G3504	KEEP	-	medium	stress readily alters heart rate; still false and explanation fits

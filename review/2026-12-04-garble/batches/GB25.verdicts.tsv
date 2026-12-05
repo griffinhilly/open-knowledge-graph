@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G3505	RESTORE	-	high	softened 'usually' contradicts 'universal'; explanation argues against universal on/off switch
+G3506	RESTORE	-	high	garbled 'essentially most'
+G3507	RESTORE	-	high	'most ... is expected to' awkward and arguable; explanation argues against 'all must'
+G3508	RESTORE	-	high	garbled 'can seldom'; explanation says patients know exactly what they intend
+G3509	RESTORE	-	medium	'uniformly suppressing most' muddled; explanation argues against all power being cut
+G3510	KEEP	-	medium	still false: hypothalamus, not pituitary, is the master; explanation fits
+G3511	RESTORE	-	high	'typically' arguable: presynaptic LTD forms exist, explanation concedes this
+G3512	RESTORE	-	high	softened claim arguably true; explanation argues against 'entirely harmless'
+G3513	KEEP	-	high	still false: microglia are true immune cells; explanation fits
+G3514	RESTORE	-	high	softened claim arguably true: plasticity typically adaptive
+G3515	RESTORE	-	high	'generally reflects' is half-true; explanation argues against 'always'
+G3516	KEEP	-	high	still describes global gain control; explanation says presynaptic inhibition is input-specific
+G3517	RESTORE	-	high	softened claim arguably true: most GABA receptors are GABA-A
+G3518	RESTORE	-	high	garbled 'mainly function'
+G3519	RESTORE	-	high	garbled 'fixed ... can seldom be altered'
+G3520	KEEP	-	medium	still false via 'without introducing any new risks'; explanation fits
+G3521	RESTORE	-	high	garbled 'anxiety disorders most share'
+G3522	KEEP	-	high	still false: diagnosis is a hypothesis, not a stable fact
+G3523	RESTORE	-	high	'rarely mentions' breaks explanation about absence of mention
+G3524	RESTORE	-	high	garbled 'Most three Cluster A'
+G3525	RESTORE	-	high	garbled 'can seldom'; explanation argues against lacking all empathy
+G3526	RESTORE	-	medium	'substantially distinct' arguably true; original absolute is clearer
+G3527	KEEP	-	medium	still false: clients contribute meaningfully; explanation fits
+G3528	RESTORE	-	medium	'most criteria' false for a different reason; explanation addresses meeting all criteria
+G3529	KEEP	-	high	still false: PDD needs fewer symptoms; 'should' reads fine
+G3530	RESTORE	-	high	'typically improves' arguable; explanation says no universally better cut score
+G3531	RESTORE	-	medium	explanation argues against prescribing 'only' during episodes
+G3532	RESTORE	-	medium	avoiding most ruptures arguably helps; explanation argues against avoiding all
+G3533	KEEP	-	high	still false: avoiding disagreement does not build strongest alliance
+G3534	KEEP	-	medium	still false via 'plays no role in comprehension'; explanation fits
+G3535	RESTORE	-	high	garbled 'fixed ... can seldom be reorganized'
+G3536	KEEP	-	high	still false: most processing stays backstage; explanation fits
+G3537	RESTORE	-	high	garbled 'no neural response at most'
+G3538	KEEP	-	high	still false: pattern separation does not block recognizing similarity
+G3539	KEEP	-	high	still false: early left-hemisphere damage usually recovers well
+G3540	KEEP	-	high	still false via 'no meaningful contribution'; explanation fits
+G3541	KEEP	-	medium	still false: old consolidated memories survive hippocampal damage
+G3542	RESTORE	-	high	garbled 'can seldom simulate'
+G3543	KEEP	-	high	still false: MST receives vestibular input
+G3544	RESTORE	-	high	garbled 'can seldom accurately detect'
+G3545	KEEP	-	high	still false: internal model recalibrated, not muscles; 'should' reads fine
+G3546	RESTORE	-	high	garbled 'no response at most'
+G3547	RESTORE	-	high	'typically more useful' arguable; explanation argues against 'always'
+G3548	RESTORE	-	high	garbled 'most but one stream'
+G3549	RESTORE	-	high	softened claim nearly matches explanation's correct view
+G3550	RESTORE	-	medium	'mainly' arguable; explanation concedes expertise reduces some biases
+G3551	RESTORE	-	high	garbled 'unavoidable ... can seldom'
+G3552	RESTORE	-	medium	explanation argues against eliminating all difficulty
+G3553	RESTORE	-	high	'most domains' arguable; explanation argues against 'all'
+G3554	RESTORE	-	high	'most environments' arguable; explanation says not uniformly inferior
+G3555	RESTORE	-	medium	'largely separate, seldom interact' arguable; explanation only says they can interact
+G3556	KEEP	-	high	still false: IOR is location-specific
+G3557	KEEP	-	high	still false: experts can show more negative transfer
+G3558	KEEP	-	medium	still false: instructions reduce but do not eliminate belief bias
+G3559	RESTORE	-	high	garbled 'permanently fixed and can seldom'
+G3560	KEEP	-	medium	still false: efficiency depends on branching factor, not knowledge
+G3561	KEEP	-	medium	still false: heuristics are not simply inferior algorithms
+G3562	RESTORE	-	medium	'nearly every ... should' muddles; explanation says no feature is necessary
+G3563	KEEP	-	high	still false: conjunction fallacy needs vivid description
+G3564	RESTORE	-	medium	'typically' arguable; explanation says weak encoded cue 'can' outperform
+G3565	RESTORE	-	high	garbled 'can seldom be retrieved'
+G3566	RESTORE	-	high	garbled 'most-or-very little'
+G3567	KEEP	-	high	still false: spreading activation is automatic
+G3568	RESTORE	-	medium	explanation argues against identical effects at all intervals
+G3569	KEEP	-	high	still false: syntax-first parser initially uses only syntax
+G3570	RESTORE	-	high	softened claim arguably true: older memories typically harder to source
+G3571	RESTORE	-	high	garbled 'can seldom'; explanation quotes 'cannot be retrieved'
+G3572	RESTORE	-	high	garbled 'focuses most their attention'
+G3573	RESTORE	-	medium	'rarely require reanalysis' matches explanation's own point
+G3574	RESTORE	-	high	'rarely successfully encoded' garbles the claim
+G3575	RESTORE	-	medium	'uniformly across most' muddled; explanation argues against all domains
+G3576	KEEP	-	medium	still false via 'worse on any cognitive task'; explanation fits
+G3577	KEEP	-	high	still false: same-age children differ; explanation fits
+G3578	RESTORE	-	medium	'universal ... most humans' self-contradictory
+G3579	RESTORE	-	high	garbled 'skips crawling largely'
+G3580	RESTORE	-	medium	second clause now true; statement half-true
+G3581	RESTORE	-	medium	'should be caused' ambiguous; explanation argues against 'must'
+G3582	KEEP	-	high	still false via 'solely' and real variation; explanation fits
+G3583	KEEP	-	high	still false: horizontal decalage, no automatic transfer
+G3584	RESTORE	-	medium	'most areas' arguable; explanation argues against uniform upgrade
+G3585	RESTORE	-	high	garbled 'can seldom show'
+G3586	RESTORE	-	high	garbled 'most infant cue'
+G3587	RESTORE	-	high	awkward 'is expected to not understand'
+G3588	RESTORE	-	high	'largely by maturation' arguably true
+G3589	RESTORE	-	high	garbled 'remember mainly a few'
+G3590	KEEP	-	high	still false: ZPD is domain-specific and dynamic
+G3591	RESTORE	-	high	'most examinees' arguable: SE similar near the mean
+G3592	KEEP	-	high	still false: external anchors do not count; 'should' reads fine
+G3593	RESTORE	-	high	softened claim arguably true: CAT usually shorter
+G3594	RESTORE	-	high	'very likely' arguable; explanation says necessary not sufficient
+G3595	KEEP	-	medium	still false: CTT and G-theory are complementary
+G3596	RESTORE	-	high	'most other indices' arguable given g correlations
+G3597	RESTORE	-	high	'universal ... most contexts' self-contradictory
+G3598	RESTORE	-	high	'generally selected' arguable; explanation argues against automatic choice
+G3599	RESTORE	-	medium	'typically identical' arguable; Rasch items with equal b are identical
+G3600	RESTORE	-	high	garbled 'responses is expected to be'
+G3601	RESTORE	-	high	'most selected items' garbles the objective
+G3602	RESTORE	-	high	garbled 'mainly one valid rotation'
+G3603	KEEP	-	high	still false: composite masks focal deficits
+G3604	RESTORE	-	medium	'most tests' false for a different reason; explanation addresses all normal
+G3605	RESTORE	-	high	garbled 'most five response categories ... most level'
+G3606	KEEP	-	high	still false: speed alone is not evidence of guessing
+G3607	RESTORE	-	high	'primarily' arguably true: split-half use is k=2
+G3608	RESTORE	-	high	'usually' arguably true when SDs are similar
+G3609	RESTORE	-	high	'generally equal' arguable; c often near 1/k
+G3610	KEEP	-	high	still false: experimenter bias is largely unconscious
+G3611	RESTORE	-	high	'very likely valid' arguable; explanation argues against guarantee
+G3612	RESTORE	-	high	'typically' arguable; explanation argues against 'always'
+G3613	RESTORE	-	high	'generally unbiased' arguably true under MCAR
+G3614	RESTORE	-	high	'usually' arguable; explanation argues against uniform confirmation
+G3615	RESTORE	-	high	garbled 'can seldom form'; softened claim arguable
+G3616	KEEP	-	medium	still false: summary statistics stay relevant when reporting
+G3617	RESTORE	-	high	'typically most important' arguable; explanation argues against 'always'
+G3618	RESTORE	-	high	'generally preferable' arguable; explanation argues against 'always'
+G3619	KEEP	-	high	still false: bias is mainly unconscious, not deliberate
+G3620	KEEP	-	medium	still false: reliability is not sufficient for validity
+G3621	RESTORE	-	medium	'most major threats' arguably true; explanation argues against 'all'
+G3622	RESTORE	-	high	softened claim arguably true: randomization rules out most threats
+G3623	RESTORE	-	high	'nearly every' arguable for systematic reviews; original clearer
+G3624	RESTORE	-	medium	explanation argues against eliminating 'all' confounds
+G3625	RESTORE	-	medium	'primarily appropriate' arguable; explanation argues against 'only'
+G3626	KEEP	-	medium	still false: interactions occur without main effects
+G3627	KEEP	-	high	still false: correction must cover the full test family
+G3628	REWRITE	Because covert observation eliminates reactivity, it is the preferred approach in naturalistic observation and raises no special ethical concerns.	high	explanation says covert observation does eliminate reactivity; original and softened both true
+G3629	RESTORE	-	high	garbled 'can seldom'; 'generally unethical' arguable
+G3630	KEEP	-	high	still false: meta-analysis inherits publication bias
+G3631	KEEP	-	high	still false: inductive and deductive coding are often blended
+G3632	KEEP	-	high	still false: semi-structured interviews are not rigid
+G3633	RESTORE	-	high	softened claim arguably true; explanation argues against 'all'
+G3634	RESTORE	-	high	'typically superior' arguable; explanation argues against 'always'
+G3635	RESTORE	-	high	garbled 'mainly 20% power'
+G3636	KEEP	-	high	still false: randomization does not guarantee identical groups
+G3637	KEEP	-	medium	still false: .05 is a convention, not an optimum
+G3638	KEEP	-	high	still false: confound and control variable differ fundamentally
+G3639	RESTORE	-	medium	'mainly when unexpected' arguably true; explanation argues against 'only'
+G3640	KEEP	-	high	still false: attributions use incomplete information
+G3641	KEEP	-	high	still false: messaging does not reach ambiguous situations
+G3642	RESTORE	-	medium	'universal ... most cultures' self-contradictory
+G3643	KEEP	-	high	still false: anonymity shifts norms rather than removing them
+G3644	RESTORE	-	medium	'mainly occurs' arguable; explanation argues against 'only'
+G3645	RESTORE	-	high	'mostly explained' arguable; explanation argues against 'entirely'
+G3646	RESTORE	-	high	garbled 'hardwired ... can seldom'
+G3647	RESTORE	-	medium	'primarily requires' arguable; explanation argues against 'only'
+G3648	RESTORE	-	high	'usually riskier' arguable; explanation argues against universal risky drift
+G3649	KEEP	-	high	still false: centrality is a content property
+G3650	RESTORE	-	high	garbled 'can seldom have'
