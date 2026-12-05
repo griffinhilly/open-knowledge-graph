@@ -21,7 +21,15 @@ status: validated
 # Competing Risks Analysis
 
 ## Core Idea
-Competing risks occur when individuals may experience one of several mutually exclusive events. Standard Kaplan-Meier and Cox methods are inappropriate because censoring is not independent. Cumulative incidence functions and competing risk regression properly estimate the probability of each event.
+Competing risks occur when individuals may experience one of several mutually exclusive events. Treating competing events as censored makes 1 − Kaplan-Meier overstate the probability of the event of interest, and cause-specific Cox models describe hazards rather than probabilities. Cumulative incidence functions and competing risk regression properly estimate the probability of each event.
+
+## How It's Best Learned
+Work one small cohort with no loss to follow-up. Of 100 patients, 30 die of heart disease in year 1, 20 die of cancer in years 2 to 5, and 50 survive. The true cancer cumulative incidence is 20%. Treating heart deaths as censored leaves 70 at risk, so 1 − KM gives 20/70, about 29%. Then fit both a cause-specific and a Fine-Gray model to the same data.
+
+## Common Misconceptions
+- Censoring competing events is harmless as long as you report it. (It makes 1 − KM estimate risk in a hypothetical world where the competing event cannot happen, which overstates the real-world probability.)
+- If a treatment lowers the cause-specific hazard of an event, it must lower that event's cumulative incidence. (If the treatment also lowers the hazard of the competing event, more people live long enough to have the event, and its cumulative incidence can rise.)
+- A Fine-Gray subdistribution hazard ratio can be read as the effect on the event rate among people still at risk. (Its risk set keeps people who already had a competing event, so it describes the effect on cumulative incidence, not on the rate among those still at risk.)
 
 ## Questions
 

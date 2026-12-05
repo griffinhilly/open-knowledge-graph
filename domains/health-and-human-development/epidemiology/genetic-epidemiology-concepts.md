@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 Genetic epidemiology investigates genetic contributions to disease and gene-environment interactions. Heritability quantifies the proportion of population variance attributable to genetic factors, estimated via twin studies, family aggregation, or genome-wide association studies (GWAS). Understanding genetic susceptibility and its interaction with environmental exposures is essential for precision public health approaches.
 
+## How It's Best Learned
+Compute an ACE split from twin correlations by hand. With an MZ correlation of 0.8 and a DZ correlation of 0.5, h² ≈ 2(0.8 − 0.5) = 0.6, shared environment ≈ 2(0.5) − 0.8 = 0.2, and non-shared environment ≈ 1 − 0.8 = 0.2. Then imagine giving everyone identical nutrition: environmental variance shrinks, so h² rises although no gene changed.
+
+## Common Misconceptions
+- A heritability of 0.6 means 60% of each person's trait comes from their genes. (Heritability describes the share of variation among people in a population. It says nothing about how much of one person's trait is genetic.)
+- If a trait is highly heritable within groups, differences between groups must be genetic too. (Heritability within groups says nothing about the cause of differences between groups, which can be entirely environmental.)
+- A significant GWAS SNP is the causal variant, and the nearest gene is the gene responsible. (A hit marks a region whose variants are inherited together. Finding the causal variant and gene takes fine-mapping and functional work, and the nearest gene is not always the right one.)
+
 ## Questions
 
 ```yaml
@@ -53,12 +61,12 @@ Genetic epidemiology investigates genetic contributions to disease and gene-envi
 - question: "A high heritability estimate for a disease means that environmental interventions (diet, lifestyle, medications) will be ineffective because the disease is primarily genetic."
   type: true-false
   answer: false
-  explanation: "This is the most common misinterpretation of heritability. High heritability describes the sources of variance *between individuals in the current environment* — it says nothing about whether changing the environment could shift the entire distribution. PKU (phenylketonuria) is nearly 100% heritable yet completely preventable by removing phenylalanine from the diet. Heritability quantifies explanation of existing variation, not immutability."
+  explanation: "This is the most common misinterpretation of heritability. High heritability describes the sources of variance *between individuals in the current environment* — it says nothing about whether changing the environment could shift the entire distribution. PKU (phenylketonuria) is nearly 100% heritable, yet its main harm, intellectual disability, is largely prevented by a low-phenylalanine diet started in infancy. Heritability quantifies explanation of existing variation, not immutability."
 
 - question: "Why does studying gene-environment (G×E) interaction require larger sample sizes than studying either genetic or environmental main effects alone?"
   type: short-answer
   answer: "Interaction effects — where the influence of a genetic variant depends on the presence of an environmental exposure — are smaller in effect size and harder to detect than main effects. Statistical tests for interactions have lower power because you are looking for differences in differences: does the genetic variant increase risk more in exposed than unexposed individuals? This requires stratifying the sample by exposure status, which reduces the effective sample size for each stratum, and the interaction term adds an extra degree of freedom."
-  explanation: "In practical terms, a GWAS with 100,000 participants may have sufficient power to detect a main-effect SNP with OR = 1.10, but detecting a G×E interaction where the OR is 1.15 in exposed and 1.00 in unexposed might require 500,000+ participants. This is why G×E studies have historically been underpowered and results poorly replicated — the phenomena are real but demand biobank-scale data."
+  explanation: "As a rough illustration, a GWAS with 100,000 participants may have sufficient power to detect a main-effect SNP with OR = 1.10, but detecting a G×E interaction where the OR is 1.15 in exposed and 1.00 in unexposed might require several times as many participants. This is one reason G×E studies have historically been underpowered and results poorly replicated — real interactions, where they exist, demand biobank-scale data."
 ```
 
 ## Explainer

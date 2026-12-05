@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Sensitivity (true positive rate) is the probability a test correctly identifies those with disease; specificity (true negative rate) is the probability it correctly identifies those without disease. Sensitivity and specificity are test properties determined by the cutoff used and do not depend on disease prevalence. Understanding both metrics is essential for selecting and evaluating diagnostic tests.
 
+## How It's Best Learned
+Fill in a 2×2 table for 1,000 people with a test that is 90% sensitive and 90% specific. At 10% prevalence you get 90 true positives, 10 false negatives, 810 true negatives and 90 false positives. Redo it at 20% prevalence: sensitivity and specificity stay at 90%, but the share of positives who are truly sick rises from 50% to about 69%.
+
+## Common Misconceptions
+- Sensitivity is the chance that a positive result is correct. (That is the positive predictive value. Sensitivity is the share of people with the disease who test positive.)
+- A highly specific test is the one to trust when the result is negative. (Specificity limits false positives, so it makes a positive result convincing. A negative result is reassuring when sensitivity is high.)
+- Sensitivity measured in a study of severe, obvious cases will carry over to screening healthy-looking people. (Sensitivity and specificity can shift when the mix of disease severity or of non-diseased people changes, a problem called spectrum bias.)
+
 ## Questions
 
 ```yaml

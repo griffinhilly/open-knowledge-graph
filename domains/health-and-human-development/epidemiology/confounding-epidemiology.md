@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 A confounder is a variable that distorts the apparent association between exposure and disease. To be a confounder, a variable must be: (1) associated with the exposure, (2) independently associated with the outcome, and (3) not on the causal pathway. Confounding is a validity threat in observational studies and must be identified and controlled through design or analysis.
 
+## How It's Best Learned
+Work an invented coffee and lung cancer table split by smoking. Among smokers, 40 of 400 coffee drinkers and 10 of 100 non-drinkers get cancer (10% each). Among non-smokers, 1 of 100 and 4 of 400 do (1% each). The crude RR is 8.2% / 2.8%, about 2.9, yet each stratum gives 1.0. Then draw the causal diagram that explains the gap.
+
+## Common Misconceptions
+- Any variable associated with both the exposure and the outcome should be adjusted for. (Mediators and colliders show both associations too, and adjusting for them adds bias. The causal structure decides what to adjust for.)
+- A variable is a confounder if it is statistically significant in the regression model. (Confounding is a bias in the exposure estimate. It is judged by causal reasoning and by how much adjustment changes the estimate, not by a p-value.)
+- Confounding can only make a harmless exposure look harmful. (Confounding can inflate, shrink, hide or even reverse an association.)
+- Once the measured confounders are adjusted for, the estimate is unconfounded. (Unmeasured confounders and confounders measured with error leave residual confounding.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ A confounder is a variable that distorts the apparent association between exposu
 
 ## Explainer
 
-Confounding is one of the central validity threats in epidemiology, and understanding it is essential before you can trust any observational finding. At its core, confounding is a mixing of effects: the apparent association between an exposure and an outcome is distorted because a third variable — the confounder — is tangled up with both. The classic historical example is the early finding that coffee drinking was associated with lung cancer. Coffee drinkers at the time were also more likely to be smokers, and smoking causes lung cancer. Without accounting for smoking, the coffee-cancer association was spurious — a statistical artifact of two things happening to occur together in the same people.
+Confounding is one of the central validity threats in epidemiology, and understanding it is essential before you can trust any observational finding. At its core, confounding is a mixing of effects: the apparent association between an exposure and an outcome is distorted because a third variable — the confounder — is tangled up with both. A classic textbook example is an association between coffee drinking and lung cancer. Coffee drinkers are more likely to be smokers, and smoking causes lung cancer. Without accounting for smoking, the coffee-cancer association is largely spurious — a statistical artifact of two things happening to occur together in the same people.
 
 A variable qualifies as a confounder only if it meets all three of the following criteria simultaneously. First, it must be associated with the exposure in the study population (smokers tend to drink more coffee). Second, it must be an independent risk factor for the outcome — it must affect disease risk through some pathway other than the exposure (smoking causes lung cancer regardless of coffee intake). Third, and critically, it must not lie on the causal pathway between the exposure and outcome. This third criterion is what separates a confounder from a mediator, and confusing the two is one of the most consequential errors in epidemiologic analysis.
 

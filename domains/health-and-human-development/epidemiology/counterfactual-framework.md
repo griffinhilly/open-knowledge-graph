@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 The counterfactual framework defines causal effects as contrasts between potential outcomes under different exposure levels, observed for the same individual in hypothetical scenarios. The fundamental problem of causal inference is that only one potential outcome is observed per person; valid causal inference requires assumptions about missing counterfactuals (e.g., consistency, positivity, exchangeability).
 
+## How It's Best Learned
+Work through simple numerical examples: two identical people who differ only in treatment received, calculate what the ATE would be if you could observe both potential outcomes, then see how the naive observational comparison can diverge. This makes the fundamental problem concrete and the need for assumptions intuitive.
+
+## Common Misconceptions
+- Measuring the same person before and after treatment reveals their individual causal effect. (The "before" outcome comes from a different time. The person's outcome might have changed anyway, so a before-and-after comparison needs strong extra assumptions.)
+- Good balance on measured covariates shows that exchangeability holds. (Balance says nothing about unmeasured confounders, and exchangeability cannot be verified from the data alone.)
+- Consistency means an estimator converges to the true value as the sample grows. (In causal inference, consistency means the observed outcome equals the potential outcome under the treatment actually received, which requires a well-defined treatment.)
+- A positivity violation is just a small-sample problem that more data will fix. (Positivity fails structurally when some group can never receive a treatment level, for example patients with a contraindication. More data from the same population does not fix that.)
+
 ## Questions
 
 ```yaml
@@ -73,6 +82,3 @@ Because we cannot observe both potential outcomes for the same person, we cannot
 Three key assumptions underpin valid counterfactual inference. **Consistency** requires that the potential outcome Y(a) for treatment a is precisely what you observe when treatment a is received — there is one well-defined version of each treatment level, not ambiguous variations. **Positivity** (also called the overlap assumption) requires that every subgroup defined by measured covariates has some positive probability of receiving each treatment level; if certain people *never* receive the treatment, we cannot estimate the effect for them. **Exchangeability** (no unmeasured confounding) is the most demanding: it requires that, conditional on measured covariates, treatment assignment is independent of the potential outcomes — no hidden common causes remain.
 
 The connection to your DAG prerequisite is direct. A DAG encodes the assumed causal structure of the data-generating process. Exchangeability conditional on covariates Z translates to the DAG condition that blocking all backdoor paths from exposure to outcome is achievable by conditioning on Z. The three assumptions are not mere statistical niceties; they are substantive claims about the world that must be justified on scientific grounds. Sensitivity analysis — the topic this builds toward — is specifically the practice of asking how badly your conclusions break down if exchangeability is violated.
-
-## How It's Best Learned
-Work through simple numerical examples: two identical people who differ only in treatment received, calculate what the ATE would be if you could observe both potential outcomes, then see how the naive observational comparison can diverge. This makes the fundamental problem concrete and the need for assumptions intuitive.

@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Interrupted time series (ITS) exploits a known intervention timepoint to estimate its effect on disease incidence. Regression models fit pre- and post-intervention trends, testing whether the intervention caused a level change and/or slope change. ITS accommodates seasonality and is useful when randomization or comparison groups are infeasible.
 
+## How It's Best Learned
+Simulate 36 months where you set the effects yourself: Y = 100 + 2t before month 25, and Y = 90 + 2t − (t − 25) from month 25 on, a drop of 10 and a slope change of −1 per month. Fit a segmented regression and confirm it recovers −10 and −1. Then compute the effect at month 36 as the gap between the projected pre-trend (172) and the post-intervention line (151), a difference of 21.
+
+## Common Misconceptions
+- Ordinary regression standard errors are fine for monthly data. (Neighboring months are often correlated, which makes naive standard errors too small. Check the residuals for autocorrelation and model it.)
+- An ITS analysis gives one number for the intervention's effect. (A level change and a slope change combine, so the effect depends on how long after the intervention you measure it.)
+- The interruption should be placed exactly at the policy's start date. (Effects can begin early through anticipation or phase in over months, so a transition period may need to be modeled or excluded.)
+
 ## Questions
 
 ```yaml

@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Environmental epidemiology requires accurate characterization of exposure to chemicals, air pollutants, radiation, and other hazards—a major challenge given limited measurement resources. Approaches include biomarkers reflecting internal dose (urine, blood, tissues), environmental monitoring for external exposure, and occupational/residential history as proxy measures. Exposure error is typically non-differential and biases risk estimates toward null; systematic exposure misclassification causes directional bias. Exposure validation substudies quantify misclassification, and exposure reconstruction estimates past exposure when baseline measures unavailable.
 
+## How It's Best Learned
+For one exposure, such as lead, list a proxy, an environmental measure and a biomarker, and write the time window and main error source for each. Then do a validation-substudy correction. If a questionnaire has 80% sensitivity and 90% specificity against a biomarker and flags 31% of people as exposed, the corrected prevalence is (0.31 − 0.10) / 0.70 = 30%.
+
+## Common Misconceptions
+- A biomarker measures lifetime exposure. (Many biomarkers reflect recent exposure only. Blood lead reflects roughly the past weeks to months, while bone lead reflects years, and many urinary metabolites clear within days.)
+- Any error in assigning exposure weakens the estimated effect. (When everyone in an area is assigned the area average, the error is of the Berkson type, which in linear models mainly widens confidence intervals instead of biasing the slope.)
+- A biomarker is objective, so disease cannot bias it. (Disease or its treatment can change absorption, metabolism or excretion, so a biomarker measured after diagnosis can differ between cases and controls for reasons unrelated to past exposure.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +67,7 @@ Environmental epidemiology requires accurate characterization of exposure to che
 - question: "Explain why non-differential exposure misclassification biases risk estimates toward the null, and what methodological implication this has for interpreting null findings in environmental epidemiology."
   type: short-answer
   answer: "Non-differential misclassification means exposure measurement error is equally bad in cases and controls — it is unrelated to disease status. When you classify truly 'exposed' people as 'unexposed' (and vice versa) at random, you mix up the two groups. Cases contaminate the unexposed category and vice versa, blurring the difference in disease rates between exposure groups. The result is that observed relative risks are pushed toward 1.0 (no association). The implication is that null findings from studies with crude exposure proxies are ambiguous: they may reflect genuine absence of effect, or they may reflect real effects that measurement noise has erased. This is why exposure validation substudies and biomarker confirmation are critical for interpreting negative results."
-  explanation: "The attenuation-toward-null phenomenon means that non-differential misclassification always works against finding associations — it is a conservative bias in the sense that it reduces type I errors (false positives) but increases type II errors (false negatives). Studies using better exposure measures systematically find stronger associations than those using cruder proxies, even when studying the same relationship."
+  explanation: "The attenuation-toward-null phenomenon means that, on average and for a binary exposure with independent errors, non-differential misclassification works against finding associations — it is a conservative bias in the sense that it increases type II errors (false negatives). Studies using better exposure measures tend to find stronger associations than those using cruder proxies, even when studying the same relationship."
 ```
 
 ## Explainer

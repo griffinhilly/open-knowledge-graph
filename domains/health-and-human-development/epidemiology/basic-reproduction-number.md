@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The basic reproduction number (R₀) represents the average number of secondary cases produced by a single infected individual in a completely susceptible population. R₀ > 1 indicates epidemic potential; R₀ < 1 indicates die-out. The herd immunity threshold (1 – 1/R₀) is the proportion of population that must be immune to prevent sustained transmission, directly guiding vaccination and control strategy design.
 
+## How It's Best Learned
+Draw transmission chains generation by generation. With R₀ = 2 the generations run 1, 2, 4, 8 cases; with R₀ = 0.5 they run 1, 0.5, 0.25 and fade out. Then derive the threshold yourself: set R₀ × (1 − p) = 1 and solve for p. Try R₀ = 2 (p = 50%) and R₀ = 5 (p = 80%) to see how fast the required coverage rises.
+
+## Common Misconceptions
+- R₀ tells you how severe a disease is or how fast an epidemic will peak. (R₀ counts secondary cases per case. It says nothing about severity, and the speed of growth also depends on the time between one generation of cases and the next.)
+- R₀ and the effective reproduction number are the same number. (R₀ assumes a fully susceptible population without interventions. The effective number reflects current immunity and control measures, so it changes during an outbreak.)
+- Once a population passes the herd immunity threshold, nobody else can be infected. (Above the threshold, chains of transmission tend to die out on average, but small outbreaks can still occur, especially in pockets with low immunity.)
+- A pathogen has one true R₀ that applies everywhere. (R₀ depends on contact rates and behavior as well as biology, so estimates differ between populations and settings.)
+
 ## Questions
 
 ```yaml

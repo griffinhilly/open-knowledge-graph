@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Public health surveillance systems monitor disease occurrence to detect outbreaks and guide control efforts through passive case reporting, active case finding, and sentinel surveillance strategies. System performance depends on sensitivity (ascertainment of true cases), specificity (avoiding false-positive reports), representativeness of reported cases, and timeliness of reporting. Surveillance data quality issues—underreporting, reporting delays, and case misclassification—substantially affect interpretation. Evaluating and improving surveillance requires understanding disease natural history and the multiple pathways leading to case identification.
 
+## How It's Best Learned
+Draw the reporting pyramid for one disease, from all infections at the base to reported cases at the top, and note where cases drop out. Then read case counts alongside testing volume. If week 1 has 100 positives from 1,000 tests and week 3 has 200 from 2,000, reported cases doubled while positivity stayed at 10%, which points to more testing rather than clearly more infection.
+
+## Common Misconceptions
+- Reported case counts equal the number of people infected. (Counts reflect true incidence multiplied by the share of cases that are detected and reported, and that share changes over time and between places.)
+- A surveillance system has to capture most cases to be useful. (A sentinel system that captures a small but stable share of cases can still track rises and falls well.)
+- A drop in cases in the most recent weeks means the outbreak is slowing. (Reports arrive late, so the latest weeks are incomplete. Counts by onset date often look like a decline until delayed reports come in.)
+
 ## Questions
 
 ```yaml

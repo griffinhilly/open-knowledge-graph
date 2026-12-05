@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Contact tracing identifies individuals exposed to confirmed cases and monitors them for infection. Epidemiologic analysis reconstructs transmission chains, estimates secondary attack rates, and identifies super-spreaders. Contact tracing data informs network structure and transmission patterns guiding targeted interventions.
 
+## How It's Best Learned
+Build a line list of 12 to 15 invented cases with onset dates and named contacts, then draw the transmission tree by hand. From it, compute secondary attack rates by contact type: 8 of 25 household contacts infected is 32%, and 3 of 60 coworkers is 5%. Finally, tally how many cases each case caused to see the skewed offspring distribution.
+
+## Common Misconceptions
+- A pathogen has one secondary attack rate. (The rate depends on the setting, the closeness and length of contact, and how contacts are defined and tested, so households and workplaces give different values for the same pathogen.)
+- Two traced cases who met must be source and secondary case. (Contact and timing make a link plausible, but both may have been infected by an untraced common source. Genomic data can support or rule out a link.)
+- Tracing forward from each case is the only useful direction. (When transmission is highly uneven, tracing backward to the event where a case was infected can uncover a cluster, because a case is more likely to have come from a large cluster than to start one.)
+
 ## Questions
 
 ```yaml

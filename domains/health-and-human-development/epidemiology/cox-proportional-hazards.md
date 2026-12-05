@@ -22,6 +22,14 @@ status: validated
 ## Core Idea
 The Cox proportional hazards model is a semi-parametric regression for time-to-event data that estimates adjusted hazard ratios (HRs) comparing groups while controlling for confounders. It assumes the hazard ratio is constant over time (proportional hazards assumption). Cox regression is flexible, accommodates censoring naturally, and permits simultaneous adjustment for multiple covariates.
 
+## How It's Best Learned
+Fit a Cox model to a built-in teaching dataset, such as `lung` in R's survival package, with one covariate first. Then add a second covariate and watch the hazard ratio change. Next, check the proportional hazards assumption two ways: plot log(−log S(t)) curves by group, and run `cox.zph` on the fitted model. Write one sentence interpreting each hazard ratio.
+
+## Common Misconceptions
+- A hazard ratio of 0.6 means 40% fewer people in the treated group will have the event. (The hazard ratio compares instantaneous event rates. The difference in cumulative risk by a given time also depends on the baseline hazard and the length of follow-up.)
+- Because the Cox model leaves the baseline hazard unspecified, it cannot produce survival curves. (After fitting, the baseline cumulative hazard can be estimated, for example with the Breslow estimator, and combined with the coefficients to give adjusted survival curves.)
+- In a randomized trial, the hazard ratio at every point in follow-up compares like with like. (Over time, the people still at risk in each arm are selected by the treatment itself, so hazard ratios for later periods can mislead even after randomization.)
+
 ## Questions
 
 ```yaml
@@ -53,7 +61,7 @@ The Cox proportional hazards model is a semi-parametric regression for time-to-e
 - question: "The Cox model's semi-parametric nature means it can estimate adjusted hazard ratios for multiple covariates without requiring the analyst to specify the shape of the underlying survival time distribution."
   type: true-false
   answer: true
-  explanation: "This is the key practical advantage of Cox regression over parametric survival models (exponential, Weibull, log-normal). The 'semi' in semi-parametric refers to this split: the covariate effects are fully parametrized (βs estimated from partial likelihood), but the baseline hazard h₀(t) is left entirely non-parametric — it is never modeled or estimated directly. The partial likelihood cleverly conditions on who is at risk at each event time, extracting information about the βs without ever needing to specify or estimate h₀(t). This gives Cox regression the flexibility of non-parametric methods with the confounder-adjustment power of regression."
+  explanation: "This is the key practical advantage of Cox regression over parametric survival models (exponential, Weibull, log-normal). The 'semi' in semi-parametric refers to this split: the covariate effects are fully parametrized (βs estimated from partial likelihood), but the baseline hazard h₀(t) is left entirely non-parametric — it is not modeled when estimating the βs (it can be estimated afterward, for example with the Breslow estimator). The partial likelihood cleverly conditions on who is at risk at each event time, extracting information about the βs without ever needing to specify or estimate h₀(t). This gives Cox regression the flexibility of non-parametric methods with the confounder-adjustment power of regression."
 
 - question: "Why is the Cox proportional hazards model preferred over a simple comparison of Kaplan-Meier curves when analyzing an observational study comparing treated and untreated patients?"
   type: short-answer

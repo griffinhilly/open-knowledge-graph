@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Cost-effectiveness analysis (CEA) compares the cost per unit of health gain (per DALY averted or per QALY gained) to determine whether an intervention provides acceptable value. CEA requires (1) epidemiological evidence for intervention effectiveness, (2) comprehensive cost data, (3) natural history and disease modeling, and (4) specification of willingness-to-pay thresholds. Decision analysis and Markov modeling integrate epidemiological parameters into economic models. Sensitivity analysis tests robustness to parameter uncertainty and identifies key drivers of cost-effectiveness.
 
+## How It's Best Learned
+Rank several strategies by cost, drop any that cost more and achieve less, then compute each ICER against the next-best remaining option. Try: no action ($0, 0 QALYs), B ($10,000, 1 QALY), C ($30,000, 1.5 QALYs), D ($20,000, 0.8 QALYs). D is dominated by B. B costs $10,000/QALY versus no action, and C costs $40,000/QALY versus B.
+
+## Common Misconceptions
+- A cost-effective intervention saves money. (Most cost-effective interventions add cost; they buy health at a price below the threshold. One that both saves money and improves health is called dominant or cost-saving.)
+- Each option's ICER should be computed against doing nothing. (It should be computed against the next-best option that is not dominated. Comparing an expensive option with doing nothing can make it look far cheaper per QALY than it is.)
+- A negative ICER is always good news. (A negative ratio arises both when an option costs less and works better and when it costs more and works worse, so the cost and effect differences must be read separately.)
+
 ## Questions
 
 ```yaml
@@ -68,7 +76,7 @@ Health systems face a fundamental allocation problem: resources are finite, but 
 
 ICER = (Cost_new − Cost_comparator) / (Effect_new − Effect_comparator)
 
-The denominator can be expressed in QALYs gained or DALYs averted. If a new HIV treatment costs $50,000 more per patient over a lifetime and generates 2 additional QALYs compared to standard of care, the ICER is $25,000/QALY. Whether that is "worth it" depends on the **willingness-to-pay (WTP) threshold** — the maximum a decision-maker is willing to spend per unit of health gain. The WHO's 1–3× GDP per capita rule of thumb is widely cited but increasingly contested; high-income countries often use thresholds of $50,000–$150,000/QALY. Interventions below the threshold are deemed cost-effective; those above are generally not recommended, though cost is not the only consideration in policy.
+The denominator can be expressed in QALYs gained or DALYs averted. If a new HIV treatment costs $50,000 more per patient over a lifetime and generates 2 additional QALYs compared to standard of care, the ICER is $25,000/QALY. Whether that is "worth it" depends on the **willingness-to-pay (WTP) threshold** — the maximum a decision-maker is willing to spend per unit of health gain. The WHO's 1–3× GDP per capita rule of thumb is widely cited but increasingly contested; US analyses often cite $50,000–$150,000/QALY, while NICE in England has long used about £20,000–£30,000/QALY. Interventions below the threshold are deemed cost-effective; those above are generally not recommended, though cost is not the only consideration in policy.
 
 The most important methodological tool in CEA is the **Markov model**. Real diseases don't unfold in a single decision moment — they involve transitions among health states over time. A Markov model represents disease progression as a set of discrete **states** (e.g., HIV-negative, HIV-positive untreated, on ART, AIDS, dead) and **transition probabilities** (derived from epidemiological studies) governing movement between states at each time cycle. The model is run over a defined **time horizon** (often lifetime) for both the intervention and comparator arms, accumulating costs and QALYs in each state along the way. This allows CEA to capture delayed costs and benefits that would be invisible in a simple clinical trial. Parameters feeding the model come from diverse sources: incidence and mortality from your epidemiological studies, utility weights (QALYs) from preference studies, costs from health system accounting.
 

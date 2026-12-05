@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 An epidemic curve plots case counts over time, revealing outbreak patterns and mode of transmission. Point-source outbreaks (single exposure) show a sharp rise and fall; continuous-source (ongoing exposure) shows a plateau; person-to-person shows successive waves. The incubation period distribution shapes the epidemic curve upslope; comparing observed to expected curves informs control interventions and identifies the exposure window.
 
+## How It's Best Learned
+Plot one line list at several bin widths to see how the shape changes. Then bracket the exposure time three ways for a point-source outbreak. With an incubation range of 12 to 48 hours and a median of 24, a first case at 08:00 Tuesday, a peak at 20:00 Tuesday and a last case at 20:00 Wednesday all point back to about 20:00 Monday.
+
+## Common Misconceptions
+- The shape of the curve proves the mode of transmission. (Shape suggests a hypothesis. Mixed patterns are common, such as a point source followed by secondary person-to-person cases, and small numbers or a poor choice of time bins can mislead.)
+- Plotting cases by the date they were reported shows the course of the outbreak. (Report dates add variable reporting delays. Plotting by symptom onset shows when people actually fell ill.)
+- Once the curve falls back toward zero, the outbreak is over. (The latest days are incomplete because of reporting delays, and a propagated outbreak can produce another generation. Outbreaks are often declared over only after two maximum incubation periods pass with no new cases.)
+
 ## Questions
 
 ```yaml

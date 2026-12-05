@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Difference-in-differences (DiD) compares changes over time between exposed and unexposed groups, differencing out time-invariant confounding. If pre-exposure trends are parallel, DiD estimates the causal effect of a policy or intervention. DiD generalizes to multiple time periods and accommodates time-varying confounders unaffected by the intervention.
 
+## How It's Best Learned
+Put the four group means in a 2×2 grid and on a line plot, then draw the treated group's counterfactual as a dashed line parallel to the control. Example: treated falls from 50 to 40, control from 45 to 42, so DiD = (40 − 50) − (42 − 45) = −7. Then fit the same data as a regression with a group × period interaction and confirm the coefficient is −7.
+
+## Common Misconceptions
+- If trends were parallel before the intervention, the estimate is safe. (Parallel pre-trends make the assumption more plausible but cannot prove it. Another change that hits only the treated group at the same time will still bias the estimate.)
+- A comparison of one treated state with one control state is precise if each has thousands of people. (Outcomes within a state are correlated over time, so precision depends heavily on the number of groups. Standard errors that ignore this clustering are often far too small.)
+- With staggered adoption, a two-way fixed-effects regression always gives a sensible average of the treatment effects. (When effects change over time, it uses already-treated units as controls, and some effects can receive negative weights.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +54,7 @@ Difference-in-differences (DiD) compares changes over time between exposed and u
   answer: 1
   explanation: "The first difference (post minus pre within each city) removes anything that is constant over time within that city — including stable demographic characteristics like age structure. This is DiD's key advantage over a simple post-intervention comparison. However, if the treatment and control cities' age distributions *diverged* over the study period (perhaps because older residents moved away from treatment cities after the ban), that time-varying confounder is not removed by DiD. The estimator handles time-invariant differences, not time-varying ones."
 
-- question: "The parallel trends assumption in DiD can be directly tested by examining pre-intervention data from both groups."
+- question: "The parallel trends assumption in DiD can be partly checked by examining pre-intervention data from both groups."
   type: true-false
   answer: true
   explanation: "True — the parallel trends assumption can and should be assessed using pre-intervention data. By examining whether the treatment and control groups showed similar trends *before* the intervention, researchers gain evidence for or against the plausibility of the assumption. Visual plots of pre-period outcomes are the standard diagnostic. Note, however, that this only tests whether the assumption held in the pre-period; it cannot prove the assumption holds in the post-period (that is untestable, because the counterfactual outcome for the treated group is never observed). Pre-trend parallel behavior is necessary but not sufficient evidence."

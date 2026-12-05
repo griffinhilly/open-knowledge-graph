@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Dose-response relationships examine how the magnitude of exposure affects the magnitude of effect. Evidence of a dose-response strengthens causal inference because the relationship follows expected biologic gradients. Analysis may use linear, polynomial, or spline regression to characterize the functional form.
 
+## How It's Best Learned
+Simulate a cohort where risk is flat up to a threshold dose and rises above it. Fit a straight line, then a restricted cubic spline, and plot both with confidence bands over the raw category estimates. The line spreads the effect across doses where none exists, while the spline bends near the threshold and follows the true shape far more closely. Then repeat with an outcome that affects exposure to see how reverse causation bends the curve.
+
+## Common Misconceptions
+- If risk does not rise steadily with dose, the exposure cannot be causal. (Threshold effects, saturation at high doses, or a narrow range of exposure in the study can hide a gradient in a causal relationship.)
+- Coding exposure categories as 1, 2, 3 in a trend test describes the dose-response well. (That coding assumes equal spacing between categories. Assigning each category its median exposure gives a slope in real units.)
+- People with zero exposure are the natural reference group. (Non-exposed groups can include people who stopped because they were ill, such as former drinkers among non-drinkers, which can make low doses look protective.)
+
 ## Questions
 
 ```yaml

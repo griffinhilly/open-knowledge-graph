@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Information bias occurs when exposure or outcome data are inaccurate, leading to misclassification. Non-differential misclassification (random error) typically biases RR toward the null; differential misclassification (systematic error, e.g., recall bias) can bias in either direction. Understanding the type and magnitude of misclassification is critical for interpreting study results.
 
+## How It's Best Learned
+Apply misclassification to a known table and recompute. Suppose 40 of 100 cases and 20 of 100 controls were truly exposed (OR about 2.7), and nobody falsely reports exposure. If cases recall 95% of true exposures and controls 70%, the observed OR rises to about 3.8. If both groups recall 70%, it falls to about 2.4.
+
+## Common Misconceptions
+- Recall bias always inflates an association. (The direction depends on which group misreports. Cases may under-report a stigmatized behavior, which pulls the estimate down.)
+- A study with non-differential misclassification gives a guaranteed lower bound on the true effect. (The bias is toward the null on average, but in a single study random error can push the estimate above the true value.)
+- Misclassifying the outcome does the same damage as misclassifying the exposure. (In a cohort study, if no non-cases are wrongly counted as cases and case detection is equally incomplete in both groups, the risk ratio is unbiased, though the risk difference shrinks.)
+
 ## Questions
 
 ```yaml
@@ -46,20 +54,20 @@ Information bias occurs when exposure or outcome data are inaccurate, leading to
   answer: 1
   explanation: "Equal misclassification rates in both groups (non-differential) blur the two groups toward each other. Some true smokers are classified as non-smokers and vice versa, making the 'exposed' group less purely exposed and the 'unexposed' group less purely unexposed. The observed risk ratio moves toward 1.0 — the null — because the contrast between groups is diluted. This is attenuated, not amplified, association. The 'random errors cancel out' reasoning (Option C) is wrong for bias — it applies to random variation around an estimate, not to systematic misclassification."
 
-- question: "Non-differential misclassification of a binary exposure always biases the observed risk ratio or odds ratio toward the null value of 1.0."
+- question: "On average, non-differential misclassification of a binary exposure biases the risk ratio or odds ratio toward the null value of 1.0."
   type: true-false
   answer: true
-  explanation: "Under non-differential misclassification of a binary exposure (same error rate in both outcome groups), the mathematical consequence is systematic attenuation of the apparent association toward 1.0 — 'bias toward the null.' This makes studies conservative: they underestimate true effect sizes. This is why studies showing associations despite likely non-differential misclassification are particularly compelling evidence — the true effect would be even larger. Note that with polytomous (more than two category) exposure, non-differential misclassification can occasionally bias away from the null, but for binary exposure the direction is consistent."
+  explanation: "Under non-differential misclassification of a binary exposure (same error rates in both outcome groups, with errors independent of other errors), the expected consequence is attenuation of the apparent association toward 1.0 — 'bias toward the null.' This tends to make studies conservative: on average they underestimate true effect sizes. A study that shows an association despite likely non-differential misclassification therefore suggests the true effect is probably larger, though chance can still push a single study's estimate above the true value. With polytomous (more than two category) exposures, or with errors correlated with errors in other variables, non-differential misclassification can bias away from the null."
 
 - question: "Because non-differential misclassification involves random measurement error applied equally to both groups, it does not introduce systematic bias into study results."
   type: true-false
   answer: false
-  explanation: "This is the key misconception. 'Random' here means the errors are applied equally across groups — it does NOT mean the errors have no systematic effect on the estimate. Non-differential misclassification produces a highly predictable, systematic bias: attenuation toward the null. The risk ratio is consistently underestimated. Random individual errors can produce a systematic direction of bias at the aggregate level. The term 'random error' in this context refers to the mechanism of error generation, not its effect on the effect measure."
+  explanation: "This is the key misconception. 'Random' here means the errors are applied equally across groups — it does NOT mean the errors have no systematic effect on the estimate. Non-differential misclassification produces a highly predictable, systematic bias: attenuation toward the null. On average, the risk ratio is underestimated. Random individual errors can produce a systematic direction of bias at the aggregate level. The term 'random error' in this context refers to the mechanism of error generation, not its effect on the effect measure."
 
 - question: "Why is differential misclassification considered a more serious validity threat than non-differential misclassification?"
   type: short-answer
-  answer: "Non-differential misclassification has a predictable direction of bias (toward the null), so researchers can reason about its effect: the true association is at least as large as observed, and often larger. Differential misclassification can bias in either direction — toward or away from the null — depending on the specific mechanism. Because the direction is unpredictable without knowing the mechanism in detail, differential misclassification can both underestimate and overestimate associations, making it harder to reason about what the 'true' result might be."
-  explanation: "Recall bias (a common form of differential misclassification in case-control studies) inflates associations and can create apparent effects where none exist. An unknown direction of bias is fundamentally harder to account for than a known one. This is why study designs that reduce differential misclassification — blinded outcome assessment, objective biomarker measurement — are considered methodologically stronger than those relying on self-report."
+  answer: "Non-differential misclassification has a predictable direction of bias (toward the null), so researchers can reason about its effect: the true association is probably larger than observed, though chance can push a single study's estimate above the truth. Differential misclassification can bias in either direction — toward or away from the null — depending on the specific mechanism. Because the direction is unpredictable without knowing the mechanism in detail, differential misclassification can both underestimate and overestimate associations, making it harder to reason about what the 'true' result might be."
+  explanation: "Recall bias (a common form of differential misclassification in case-control studies) often inflates associations and can create apparent effects where none exist. An unknown direction of bias is fundamentally harder to account for than a known one. This is why study designs that reduce differential misclassification — blinded outcome assessment, objective biomarker measurement — are considered methodologically stronger than those relying on self-report."
 ```
 
 ## Explainer

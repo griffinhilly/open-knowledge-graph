@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Bayesian epidemiology combines prior beliefs about parameters with observed data to produce posterior distributions. Bayesian methods naturally handle complex models, missing data, and indirect evidence, and yield probabilistic statements about parameters and hypotheses.
 
+## How It's Best Learned
+Start with a prevalence estimate you can update by hand using a beta prior. A Beta(2, 8) prior (mean 0.20) plus 30 positives in 100 tests gives a Beta(32, 78) posterior, mean about 0.29. A stronger Beta(20, 80) prior with the same data gives Beta(50, 150), mean 0.25. Comparing the two shows how prior strength and sample size trade off.
+
+## Common Misconceptions
+- A 95% credible interval and a 95% confidence interval mean the same thing. (The credible interval gives a posterior probability that the parameter lies in the range, given the model and prior. The confidence interval describes how often the procedure would capture the true value over repeated samples.)
+- A flat prior makes an analysis objective. (A flat prior is still a modeling choice. A prior that is flat for the relative risk is not flat for the log relative risk, so "uninformative" depends on the scale.)
+- Bayesian methods correct confounding and selection bias on their own. (The posterior is only as good as the model and data. Unmeasured confounding still biases it unless the bias is modeled explicitly, for example with priors on bias parameters.)
+
 ## Questions
 
 ```yaml

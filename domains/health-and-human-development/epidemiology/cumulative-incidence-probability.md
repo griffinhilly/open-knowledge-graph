@@ -23,7 +23,15 @@ status: validated
 # Cumulative Incidence and Risk Estimation
 
 ## Core Idea
-Cumulative incidence is the probability that an individual will experience an outcome over a defined time period, calculated as new outcomes divided by number at-risk. Unlike incidence rate, cumulative incidence accounts for loss to follow-up and varying follow-up durations, making it appropriate for communicating risk to patients.
+Cumulative incidence is the probability that an individual will experience an outcome over a defined time period, calculated as new outcomes divided by number at-risk. Unlike the incidence rate, it is a probability bounded by 0 and 1, which makes it suited to communicating risk to patients. When follow-up is incomplete or varies, it must be estimated with methods such as Kaplan-Meier rather than the simple ratio.
+
+## How It's Best Learned
+Convert rates to risks with the constant-rate formula, risk = 1 − e^(−rate × time). At 0.02 per person-year for 5 years, the risk is about 9.5%, close to the shortcut 0.02 × 5 = 10%. At 0.2 per person-year for 5 years, the shortcut gives 100% while the formula gives about 63%. Then compute a Kaplan-Meier risk by hand for a 10-person cohort with two dropouts.
+
+## Common Misconceptions
+- Cumulative incidence and incidence rate are two names for the same number. (Cumulative incidence is a proportion between 0 and 1 for a stated period. An incidence rate has units of cases per person-time and can exceed 1. The risk roughly equals the rate times the length of the period only when the outcome is rare over that period.)
+- New cases divided by the starting cohort gives the risk even when many people dropped out. (People lost to follow-up were not observed for the whole period. If their risk resembled that of those who stayed, the simple ratio understates the risk, and Kaplan-Meier methods correct for this.)
+- A risk stated without a time period still tells you how dangerous an exposure is. (A 15% risk over one year and a 15% risk over twenty years describe very different situations.)
 
 ## Questions
 
@@ -46,7 +54,7 @@ Cumulative incidence is the probability that an individual will experience an ou
     - "Only valid for propagated outbreaks, not cohort studies"
     - "Correct only when there is no censoring"
   answer: 1
-  explanation: "When the outcome is rare and the time window short, CI ≈ rate × time. At longer durations or higher rates, this diverges substantially — the incidence rate is an instantaneous measure that assumes a constant hazard, while cumulative incidence is bounded at 1.0 and accounts for the shrinking at-risk pool."
+  explanation: "When the outcome is rare and the time window short, CI ≈ rate × time. At longer durations or higher rates, this diverges substantially — the incidence rate is an average rate per unit of person-time and is not bounded, while cumulative incidence is bounded at 1.0 and accounts for the shrinking at-risk pool."
 
 - question: "A cumulative incidence of 15% is fully interpretable without knowing the time period over which it was calculated."
   type: true-false

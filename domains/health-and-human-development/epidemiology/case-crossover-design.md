@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Case-crossover design studies acute exposures and acute outcomes. Each case serves as their own control by comparing exposure status in the period just before the outcome to exposure status in a reference period. This within-person comparison automatically adjusts for time-invariant confounders.
 
+## How It's Best Learned
+Treat each case as a matched pair of windows and tabulate only the discordant pairs. Suppose 30 cases were exposed in the hazard window but not the reference window, and 10 the other way round. The matched odds ratio is 30/10 = 3. Then redo the example with exposure rising over calendar time to see how a reference window from last week inflates the estimate.
+
+## Common Misconceptions
+- Using each case as their own control removes all confounding. (It removes confounding by characteristics that stay fixed within a person. Factors that change over time, such as day of the week, weather or recent illness, can still confound.)
+- Any earlier period without the event works as a reference window. (The reference windows must be comparable to the hazard window. Poorly chosen windows introduce time-trend bias, and fixed schemes such as time-stratified referents are used to avoid it.)
+- A case-crossover study tells you each person's absolute risk after exposure. (Only cases are sampled, so the design estimates a relative effect of the transient exposure, not an absolute risk.)
+- Exposure reports for the two windows are equally accurate. (People often recall the period just before a dramatic event better than an ordinary reference day, which can bias the comparison.)
+
 ## Questions
 
 ```yaml

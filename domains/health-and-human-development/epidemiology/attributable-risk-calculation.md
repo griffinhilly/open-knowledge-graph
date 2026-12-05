@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Attributable risk (AR) quantifies the absolute excess risk due to exposure: AR = Risk(Exposed) – Risk(Unexposed). Population attributable fraction (PAF) indicates what proportion of disease in the population results from exposure, accounting for both the RR and the prevalence of exposure. AR and PAF are essential for setting public health priorities.
 
+## How It's Best Learned
+Take one 2×2 table and compute RR, AR and the attributable fraction among the exposed side by side. With exposed risk 18/100 and unexposed risk 6/100, RR is 3, AR is 12 per 100, and the exposed fraction is 12/18, about 67%. Then keep RR = 3 and vary exposure prevalence in the PAF formula: at 10% prevalence PAF is about 17%, at 50% it is 50%.
+
+## Common Misconceptions
+- A large relative risk means the exposure causes a large share of the population's disease. (Population impact also depends on how common the exposure is. A rare exposure with an RR of 10 can account for fewer cases than a common one with an RR of 2.)
+- Attributable risk is a percentage of the cases. (AR is an absolute difference in risk, such as 12 extra cases per 100 exposed people. The share of exposed cases due to exposure is a separate measure, AR divided by the exposed risk.)
+- The population attributable fractions for all risk factors of a disease must add up to 100% or less. (Causes often act together, so one case can be prevented by removing any of several factors. PAFs for separate factors can sum to more than 100%.)
+- Any computed AR counts the cases caused by the exposure. (The risk difference has that meaning only if the association is causal and free of confounding. Otherwise it describes excess risk without saying what caused it.)
+
 ## Questions
 
 ```yaml
