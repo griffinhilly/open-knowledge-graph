@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Joint models simultaneously analyze longitudinal biomarker or quality-of-life trajectories and time to competing events (death, disease progression), accounting for correlation between longitudinal marker evolution and event risk. They properly handle informative censoring (subjects with worse markers more likely to experience events). Joint models improve event prediction as longitudinal measurements accumulate and allow investigation of biomarker-event associations while avoiding selection bias from differential event probabilities. Applications include cancer prognosis and cardiovascular risk prediction incorporating repeated clinical measurements.
 
+## How It's Best Learned
+Start with a cohort in which a biomarker is measured at irregular visits and patients can die of one of two causes. Estimate the biomarker's association with each cause three ways: a Cox model with the last observed value carried forward, a two-stage model, and a joint model, then compare the results. Finish by plotting one patient's predicted risk of each cause, updated after every new visit.
+
+## Common Misconceptions
+- A Cox model with the last observed biomarker value as a time-varying covariate already handles a changing biomarker. (The carried-forward value includes measurement error and goes stale between visits, and patients who deteriorate tend to drop out with fewer measurements. A joint model links the hazard to the estimated underlying trajectory instead.)
+- Fitting the mixed model first and plugging its predicted trajectories into a survival model is the same as a joint model. (This two-stage approach treats the predicted trajectories as known and ignores the dropout caused by the events; a joint model estimates both submodels together through shared random effects.)
+- The biomarker has to relate to every competing event in the same way. (Each cause-specific hazard can have its own association parameter, so a marker can predict one cause strongly and another weakly or not at all.)
+- A patient's predicted risk from a joint model is fixed at baseline. (Predictions are updated as new measurements arrive and usually become more precise as the observed trajectory lengthens.)
+
 ## Questions
 
 ```yaml

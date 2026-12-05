@@ -22,6 +22,12 @@ Reproducibility—obtaining consistent findings across independent studies—is 
 ## How It's Best Learned
 Review sets of epidemiological studies examining the same hypothesis; assess which show consistent findings, identify sources of discrepancy, evaluate study quality.
 
+## Common Misconceptions
+- Re-running the original data and code and getting the same numbers confirms the finding. (That checks computational reproducibility only; a new study in new data can still fail if the original result came from bias, chance or a population-specific effect.)
+- A failed replication proves the original study was wrong. (Results can differ through chance, low power or real differences in populations and effect modifiers, so one replication adds evidence without settling the question.)
+- Consistent results across many published studies prove an effect is real. (Publication bias and biases shared across studies, such as the same uncontrolled confounder, can produce consistency without a true effect.)
+- A significant result from a small first study gives a good estimate of the effect size. (When significance decides which results get noticed, small studies that cross the threshold tend to overestimate effects, which is the winner's curse.)
+
 ## Questions
 
 ```yaml
@@ -58,14 +64,14 @@ Review sets of epidemiological studies examining the same hypothesis; assess whi
 - question: "Why does the 'winner's curse' cause initial study findings to systematically overestimate effect sizes, and what study design feature makes this problem worse?"
   type: short-answer
   answer: "Small, underpowered studies can only achieve statistical significance when their estimated effect size is large enough — which happens partly by chance (sampling variation pushing the estimate up). Only studies whose estimates clear the significance threshold tend to get published, so the published literature is a biased sample skewed toward inflated findings. Smaller sample sizes make the winner's curse worse: with lower power and higher variance, the bar for detection requires a larger (and more likely chance-inflated) estimate. The winner's curse therefore predicts that initial findings from small studies will be followed by smaller, more modest estimates in larger replications."
-  explanation: "This is distinct from fraud or p-hacking — the winner's curse is a statistical inevitability when significance-based publication filters operate on underpowered studies. Meta-analyses dominated by small studies are particularly vulnerable because they amplify the bias of each constituent study rather than correcting for it."
+  explanation: "This is distinct from fraud or p-hacking — the winner's curse is a statistical inevitability when significance-based publication filters operate on underpowered studies. Meta-analyses dominated by small studies are particularly vulnerable because they inherit the bias of each constituent study rather than correcting for it."
 ```
 
 ## Explainer
 
 From your study of meta-analysis, you know how to pool estimates from multiple studies and assess heterogeneity — the degree to which studies give inconsistent results. **Reproducibility** asks the deeper question behind that heterogeneity: when two well-conducted studies examining the same question reach different conclusions, what does that mean? Is the true effect size different across populations? Or are one or both studies producing wrong answers? Reproducibility concerns are fundamentally concerns about the reliability of individual study results, which meta-analysis aggregates but cannot fully compensate for.
 
-**Reproducibility** and **replicability** are related but distinct concepts. Reproducibility (sometimes called computational reproducibility) refers to whether the same data and analysis code, in another researcher's hands, produce the same numerical results. Replicability refers to whether a new independent study — new data, same protocol — produces results consistent with the original. Both matter, but in epidemiology the replication challenge is more fundamental: observational studies cannot be reproduced in the strict sense because exposure patterns in populations change over time, and even "identical" designs in different populations may face different effect modifiers.
+**Reproducibility** and **replicability** are related but distinct concepts. Reproducibility (sometimes called computational reproducibility) refers to whether the same data and analysis code, in another researcher's hands, produce the same numerical results. Replicability refers to whether a new independent study — new data, same protocol — produces results consistent with the original. Both matter, but in epidemiology the replication challenge is more fundamental: observational studies cannot be replicated exactly because exposure patterns in populations change over time, and even "identical" designs in different populations may face different effect modifiers.
 
 The threats to replication are numerous and partially systematic. **Publication bias** — the tendency for statistically significant findings to be published and null findings to be filed away — inflates the apparent effect sizes in the literature and makes the evidence base misleadingly consistent. When you synthesize a body of evidence in meta-analysis, you are implicitly sampling from the published literature, which is a biased sample of all studies conducted. **P-hacking** compounds this: when researchers test multiple outcomes or subgroups and report only those that cross p < 0.05, they manufacture false positives without any conscious intent to deceive. **Selective reporting** — registering one primary outcome and publishing a different one — is a softer version of the same problem.
 

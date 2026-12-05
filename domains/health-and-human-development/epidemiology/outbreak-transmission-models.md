@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Compartmental models (SIR, SEIR, SIRD) describe disease transmission by tracking individuals in disease states using differential equations to model transitions. Models predict epidemic trajectories, estimate R0, and evaluate intervention effects. Fitting models to observed data allows inference about unobserved transmission dynamics.
 
+## How It's Best Learned
+Code the SIR equations in a spreadsheet with a small time step, R₀ = 3 and a five-day infectious period (γ = 0.2 and β = 0.6 per day). Check that I peaks when S/N is about 1/3 and that about 94% are eventually infected. Then add an E compartment and a reporting fraction, generate noisy case counts and refit β to see which parameters the data can pin down.
+
+## Common Misconceptions
+- With R₀ above 1, an epidemic keeps growing until everyone is infected. (Depleting susceptibles pushes Rₜ below 1, and in the basic SIR model with R₀ = 3 about 6% are never infected.)
+- Adding a latent compartment changes R₀. (In the standard SEIR model R₀ is still β/γ; the latent period slows growth and delays the peak.)
+- A model that fits early case counts well will forecast well. (Different parameter combinations can fit early data equally well and then diverge, and changes in behavior and policy alter β over time.)
+- Reported cases trace the true infection curve. (Under-reporting and delays make the true curve larger and earlier, which models handle with a reporting fraction and delay distributions.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +54,7 @@ Compartmental models (SIR, SEIR, SIRD) describe disease transmission by tracking
   type: multiple-choice
   options:
     - "The student is correct — R₀ > 1 guarantees the entire population will eventually be infected"
-    - "The epidemic grows initially but peaks and declines once S/N falls to 1/R₀ ≈ 33%, leaving roughly 67% susceptible uninfected"
+    - "The epidemic grows initially but peaks once S/N falls to 1/R₀ ≈ 33%, then declines, leaving roughly 6% never infected"
     - "The epidemic peaks when S/N = 33% but then oscillates indefinitely without ending"
     - "The epidemic declines immediately because the herd immunity threshold has already been reached"
   answer: 1
@@ -54,12 +63,12 @@ Compartmental models (SIR, SEIR, SIRD) describe disease transmission by tracking
 - question: "In an SIR model, an epidemic can peak and decline without any external intervention, even when R₀ > 1."
   type: true-false
   answer: true
-  explanation: "The epidemic's own dynamics create the decline: as infections accumulate, susceptibles are converted to recovered individuals, depleting the pool available for new transmission. Once S/N < 1/R₀, the effective reproduction number Rₜ = R₀ × (S/N) falls below 1, and the infectious class begins to shrink. No intervention is needed — the epidemic is self-limiting. This is why all historical epidemics eventually ended even without vaccines or effective treatments."
+  explanation: "The epidemic's own dynamics create the decline: as infections accumulate, susceptibles are converted to recovered individuals, depleting the pool available for new transmission. Once S/N < 1/R₀, the effective reproduction number Rₜ = R₀ × (S/N) falls below 1, and the infectious class begins to shrink. No intervention is needed — the epidemic is self-limiting. This is one reason epidemics have ended even without vaccines or effective treatments."
 
 - question: "Adding an exposed (E) compartment to create an SEIR model increases the epidemic peak size compared to the equivalent SIR model, because more individuals are 'loaded' in the pre-infectious stage before the peak."
   type: true-false
   answer: false
-  explanation: "The E compartment (latent period) actually delays and flattens the epidemic curve — it reduces the peak height and shifts it later in time. Individuals in E are infected but not yet infectious, so they slow the rate at which the infectious class I grows. The total attack rate (final epidemic size) is similar, but the peak is lower and later. This is why diseases with longer incubation periods (like COVID-19) tend to produce slower-building, more prolonged outbreaks than diseases with very short latent periods."
+  explanation: "The E compartment (latent period) actually delays and flattens the epidemic curve — it reduces the peak height and shifts it later in time. Individuals in E are infected but not yet infectious, so they slow the rate at which the infectious class I grows. The total attack rate (final epidemic size) is similar, but the peak is lower and later. This is why diseases with longer latent periods (like COVID-19) tend to produce slower-building, more prolonged outbreaks than diseases with very short latent periods."
 
 - question: "Explain why the transmission term βSI/N in the SIR model causes epidemics to be self-limiting, even without any interventions."
   type: short-answer

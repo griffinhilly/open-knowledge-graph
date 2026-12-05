@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Life table methods summarize age-specific mortality rates to estimate population survival, life expectancy, and probability of surviving to specific ages. Life tables organize person-time and events by age group, allowing stratified survival comparisons between populations.
 
+## How It's Best Learned
+Build a short abridged period life table from a given set of age-specific death rates. Start with l_0 = 100,000, convert each m_x to q_x, then fill in d_x, l_x, L_x, T_x and e_x column by column. Then lower the infant death rate and notice that e_0 rises while e_65 does not change, because e_65 uses only the rates above age 65.
+
+## Common Misconceptions
+- Period life expectancy at birth predicts how long babies born this year will live. (It applies this year's death rates to a hypothetical cohort; if mortality keeps falling, real cohorts will likely live longer than the period figure.)
+- A life expectancy at birth of 40 means most adults died around age 40. (Where infant and child mortality is high, early deaths pull e_0 down, and people who survived childhood often lived well beyond 40.)
+- Life expectancy at 65 equals e_0 minus 65. (The value e_65 is the average number of further years for people who reach 65, computed from death rates above 65, so 65 + e_65 is higher than e_0.)
+- m_x and q_x are the same number. (m_x is a death rate per person-year lived in the interval; q_x is the probability that someone alive at the start of the interval dies before its end. They are close for short intervals with low mortality and diverge for wide intervals or high mortality.)
+
 ## Questions
 
 ```yaml

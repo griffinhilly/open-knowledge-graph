@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Screening program evaluation examines whether early detection and treatment improve population health outcomes. Key considerations include lead time bias (earlier detection without improved outcomes), length bias (detecting slower-growing, better-prognosis cases), and whether benefits outweigh harms (false positives, overdiagnosis). Effective screening requires test accuracy, available treatment, and demonstrated benefit.
 
+## How It's Best Learned
+Draw timelines for patients who all die on the same date, marking onset, the point a screen could detect the cancer and clinical diagnosis, and compute survival from diagnosis with and without screening. Next, place slow and fast tumors against yearly screening dates to see which ones a screen tends to catch. Finish by reading the mortality results of one randomized screening trial.
+
+## Common Misconceptions
+- Longer survival after diagnosis in screened patients shows that screening works. (Lead time and length bias both lengthen survival from diagnosis without delaying death; disease-specific mortality in randomized trials is the fair test.)
+- Finding more cancers means saving more lives. (A rise in detected cases can reflect overdiagnosis of cancers that would never have caused harm.)
+- A test with good sensitivity and specificity makes a good screening program. (The program also needs a detectable preclinical phase, effective early treatment and harms that are acceptable relative to the benefit.)
+- Better outcomes among people who chose screening prove that it helps. (People who volunteer for screening tend to be healthier in other ways, so comparisons with non-attenders are confounded.)
+
 ## Questions
 
 ```yaml

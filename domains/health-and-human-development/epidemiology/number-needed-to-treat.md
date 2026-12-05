@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Number needed to treat (NNT) is the reciprocal of attributable risk in a trial: NNT = 1 / AR. It expresses how many people must receive an intervention to prevent one adverse outcome. Number needed to harm (NNH) applies the same logic to adverse effects. These metrics translate relative measures into absolute, clinically interpretable terms for individual patients.
 
+## How It's Best Learned
+Work one example end to end: a control risk of 8% and a treated risk of 5% over five years give an absolute risk reduction of 0.03 and an NNT of about 33. Keep the relative risk reduction at 37.5% but lower the baseline risk to 4%, giving an ARR of 0.015 and an NNT of about 67. Then compute an NNH for a side effect and state every figure with its time period.
+
+## Common Misconceptions
+- An NNT is a fixed property of a drug. (It depends on the baseline risk of the people treated and on the time period; the same relative effect gives a larger NNT in lower-risk groups.)
+- NNTs from trials of different lengths can be compared directly. (An NNT over one year and an NNT over five years describe different amounts of treatment, so the period has to be stated and matched.)
+- A smaller NNT always means a more worthwhile treatment. (The severity of the outcome prevented, the harms measured by the NNH, and cost all affect whether a treatment is worth giving.)
+
 ## Questions
 
 ```yaml
@@ -68,4 +76,4 @@ The calculation flows directly from your attributable risk knowledge. In a rando
 
 The clinical power of these metrics lies in enabling direct comparison between benefit and risk. The NNT of 33 and NNH of 67 in this example mean that for every two patients harmed by the drug, roughly four are protected from a heart attack — a favorable ratio. The formal version of this comparison is the **likelihood of being helped vs. harmed (LHH)**, calculated as NNH / NNT. Values above 1 favor treatment; below 1, the harm exceeds the benefit. For patient communication, framing as "1 in 33 patients benefits from this drug" is often more intuitive and honest than "the drug reduces your heart attack risk by 38%" — the relative measure that pharmaceutical marketing typically emphasizes because it sounds more impressive.
 
-One critical limitation is that NNT is not a fixed property of a drug — it depends on the population's **baseline risk** and the time horizon of the trial. The NNT above applies only to patients with 8% five-year MI risk treated for five years. Applied to a lower-risk population (say, 2% five-year risk) with the same relative risk reduction, ARR would be approximately 0.008 and NNT would jump to 125. The treatment is three to four times less efficient in absolute terms, even though the same trial's relative risk reduction still applies. This is why applying published NNTs uncritically to patients who differ from the trial population can be systematically misleading — the absolute benefit scales with baseline risk, so the same drug can range from highly efficient prevention to marginal benefit depending entirely on who is receiving it.
+One critical limitation is that NNT is not a fixed property of a drug — it depends on the population's **baseline risk** and the time horizon of the trial. The NNT above applies only to patients with 8% five-year MI risk treated for five years. Applied to a lower-risk population (say, 2% five-year risk) with the same relative risk reduction, ARR would be 0.0075 and NNT would jump to about 133. The treatment is four times less efficient in absolute terms, even though the same trial's relative risk reduction still applies. This is why applying published NNTs uncritically to patients who differ from the trial population can be systematically misleading — the absolute benefit scales with baseline risk, so the same drug can range from highly efficient prevention to marginal benefit depending entirely on who is receiving it.

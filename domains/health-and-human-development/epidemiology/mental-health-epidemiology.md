@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Mental health epidemiology faces unique methodological challenges: defining psychiatric disorders via self-report with no objective biomarker gold standard, investigating complex etiology combining genetic vulnerability and environmental stressors, and accounting for high comorbidity and variable course. Longitudinal studies reveal incidence patterns and natural history; twin and family studies estimate heritability. Environmental exposures (childhood adversity, trauma, social determinants) interact with genetic vulnerability. Surveillance of common disorders (depression, anxiety, substance use) informs mental health services planning and identifies high-risk populations.
 
+## How It's Best Learned
+Lay out point, 12-month and lifetime prevalence for one disorder side by side and explain why they differ. Then compute heritability from given twin correlations with Falconer's formula, h² = 2(r_MZ − r_DZ), and list what the result does and does not imply about prevention. Comparing two surveys that used different diagnostic instruments shows how case definition moves prevalence.
+
+## Common Misconceptions
+- A heritability of 80% means 80% of a person's illness is caused by genes. (Heritability describes the share of variation in a population under its current environments; it says nothing about one person and does not limit what environmental change can do.)
+- Low point prevalence means few people are affected over their lives. (Many common disorders are episodic, so point prevalence counts only current episodes and can be far below lifetime prevalence.)
+- Treatment records show how common a disorder is. (Many people with a disorder never receive care, partly because of stigma and access barriers, so treated cases undercount community prevalence.)
+- A difference in prevalence between countries or decades shows a real difference in illness. (Changes in diagnostic criteria, interview instruments and willingness to report can produce differences on their own, so measurement has to be ruled out first.)
+
 ## Questions
 
 ```yaml

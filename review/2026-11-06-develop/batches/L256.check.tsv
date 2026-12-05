@@ -1,0 +1,102 @@
+domains/health-and-human-development/epidemiology/joint-longitudinal-competing-event-models.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/joint-longitudinal-competing-event-models.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/kaplan-meier-estimator.md	how	3	0	ok	dropping censored patients lowers every factor (n-d)/n, so the curve falls; checked
+domains/health-and-human-development/epidemiology/kaplan-meier-estimator.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/kaplan-meier-estimator.md	old:ex	1	1	fixed	writer flag confirmed: dropping censored participants underestimates survival (Explainer said overestimate); counting them as events also underestimates it
+domains/health-and-human-development/epidemiology/kaplan-meier-estimator.md	old:q:4:answer	1	1	fixed	"Counting them as events does the reverse" was wrong; it also underestimates survival (same direction as excluding them)
+domains/health-and-human-development/epidemiology/life-table-methods.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/life-table-methods.md	mis	8	0	ok	65 + e_65 > e_0 holds whenever any deaths occur before 65; checked
+domains/health-and-human-development/epidemiology/marginal-structural-models.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/marginal-structural-models.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/marginal-structural-models.md	old:ex	1	1	fixed	writer flag confirmed: stabilized weights replace the numerator 1 with the treatment probability given past treatment (and optionally baseline covariates), not "multiply numerator and denominator"
+domains/health-and-human-development/epidemiology/marginal-structural-models.md	old:q:4:answer	0	0	ok	noted only: answer calls blocking the mediated path "collider bias"; collider bias needs an unmeasured common cause of the confounder and outcome. Imprecise, not edited
+domains/health-and-human-development/epidemiology/mendelian-randomization.md	how	3	0	ok	Wald ratio = variant-outcome / variant-exposure; checked
+domains/health-and-human-development/epidemiology/mendelian-randomization.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/mendelian-randomization.md	old:ex	2	2	fixed	writer flags confirmed: random allele at one locus is segregation, not only independent assortment (now "Mendel's laws" naming both); vitamin D clause cut because most vitamin D MR studies are null for CVD and cancer
+domains/health-and-human-development/epidemiology/mendelian-randomization.md	old:q:1	1	1	fixed	stem and explanation attributed random allele assignment to the second law alone; now names both laws
+domains/health-and-human-development/epidemiology/mental-health-epidemiology.md	how	3	0	ok	Falconer h2 = 2(rMZ - rDZ) correct
+domains/health-and-human-development/epidemiology/mental-health-epidemiology.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/meta-analysis-methods.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/meta-analysis-methods.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/missing-data-epidemiology.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/missing-data-epidemiology.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/missing-data-epidemiology.md	old:ex	2	2	fixed	writer flag confirmed: MNAR "most common" unsupported, now "often plausible"; "MCAR is the only case" complete-case is unbiased overstated (complete-case regression is unbiased when missingness depends only on covariates), now "guaranteed"
+domains/health-and-human-development/epidemiology/missing-data-epidemiology.md	old:q:3:explanation	2	2	fixed	same overstatement: "the one scenario" and "under MAR or MNAR complete-case analysis is biased" softened to "guaranteed" / "can be biased"
+domains/health-and-human-development/epidemiology/multivariable-regression-epi.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/multivariable-regression-epi.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/natural-experiments.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/natural-experiments.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/natural-experiments.md	old:ex	1	1	fixed	writer flag confirmed: Snow described both companies' pipes in the same streets, with neighbouring houses on different supplies, not "different sides of a street"
+domains/health-and-human-development/epidemiology/nested-case-control-studies.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/nested-case-control-studies.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/network-epidemiology.md	how	3	0	ok	reworked: hub network has 17+3 = 20 edges, mean degree 4; <k2>/<k> = 22.4/4 = 5.6 vs 4 for the regular network
+domains/health-and-human-development/epidemiology/network-epidemiology.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/network-epidemiology.md	old:ex	1	1	fixed	writer flag confirmed: community-detection targeting "consistently outperforms ... in observed outbreak data" overstated and "geographically" dropped; now "can outperform ... in models of networks with strong community structure". Prerequisite flag (cardiovascular-epidemiology soft prereq) recorded only
+domains/health-and-human-development/epidemiology/number-needed-to-treat.md	how	4	0	ok	reworked: ARR 0.03, NNT 33, RRR 37.5%, 4% baseline gives ARR 0.015 and NNT 67
+domains/health-and-human-development/epidemiology/number-needed-to-treat.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/number-needed-to-treat.md	old:ex	2	2	fixed	2% x 0.375 = 0.0075, so NNT is about 133, not 125; a 4-fold lower baseline gives exactly 4 times the NNT, not "three to four times"
+domains/health-and-human-development/epidemiology/outbreak-transmission-models.md	how	4	0	ok	reworked: gamma 0.2, beta 0.6, R0 3; final size z = 1 - exp(-3z) gives 0.94
+domains/health-and-human-development/epidemiology/outbreak-transmission-models.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/outbreak-transmission-models.md	old:q:1:options	1	1	fixed	writer flag confirmed: keyed option said 67% left uninfected; at the peak 67% have left S and only about 6% are never infected. Option text now matches the explanation (94% infected)
+domains/health-and-human-development/epidemiology/outbreak-transmission-models.md	old:q:2:explanation	1	1	fixed	"all historical epidemics eventually ended" overstated (behaviour, seasonality, endemicity); now "one reason epidemics have ended"
+domains/health-and-human-development/epidemiology/outbreak-transmission-models.md	old:q:3:explanation	1	1	fixed	writer flag: the E compartment models the latent period, so "longer incubation periods" changed to "longer latent periods"
+domains/health-and-human-development/epidemiology/outcome-misclassification-epi.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/outcome-misclassification-epi.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/outcome-misclassification-epi.md	old:q:2	1	1	fixed	writer flag confirmed: "always biases toward the null" is false (perfect specificity with equal sensitivity leaves RR unbiased; dependent errors). Key flipped to false and explanation rewritten
+domains/health-and-human-development/epidemiology/outcome-misclassification-epi.md	old:q:0:explanation	1	1	fixed	same absolute ("always ... regardless of specifics") changed to "usually"
+domains/health-and-human-development/epidemiology/outcome-misclassification-epi.md	old:ex	2	2	fixed	writer flag confirmed: for rare outcomes imperfect specificity causes most attenuation, and imperfect sensitivity alone leaves RR unbiased (sentence was backwards); "has a predictable effect" now "usually has"
+domains/health-and-human-development/epidemiology/person-time-follow-up-studies.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/person-time-follow-up-studies.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/person-time-follow-up-studies.md	old:q:3	1	1	fixed	writer flag confirmed: rates are comparable across follow-up durations only if the rate is roughly constant; qualifier added to stem and explanation (key stays true). Also matches the new misconception bullet
+domains/health-and-human-development/epidemiology/person-time-follow-up-studies.md	old:ex	1	1	fixed	same qualifier added to "directly comparable across studies"
+domains/health-and-human-development/epidemiology/pharmacoepidemiology-methods.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/pharmacoepidemiology-methods.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/pharmacoepidemiology-methods.md	old:ex	1	1	fixed	writer flag confirmed: immortal time bias comes from counting the pre-prescription period as exposed (or dropping it), biasing toward a spurious protective effect; Explainer had it reversed
+domains/health-and-human-development/epidemiology/predictive-values-diagnostics.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/predictive-values-diagnostics.md	mis	8	0	ok	PPV at 1/1000 with 99/99 = 0.00099/0.01098 = 9.0%; checked
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	old:q:0:explanation	1	1	fixed	writer flag confirmed: said asymmetry "reflects publication bias, not methodological flaw", contradicting the Explainer; now says asymmetry cannot prove any single cause
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	old:q:1:explanation	1	1	fixed	writer flag confirmed: Egger regresses the standardized effect (estimate/SE) on precision (1/SE), not on SE
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	old:q:3:explanation	1	1	fixed	more biased studies preserve the bias, they do not compound it
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	old:q:4	3	3	fixed	answer said bias "grows", explanation said it "compounds" and synthesis "amplifies" it; pooling keeps the bias and only adds precision
+domains/health-and-human-development/epidemiology/publication-bias-detection.md	old:ex	3	3	fixed	Egger description corrected; ORBIT is a separate research classification, not part of the Cochrane tool (Cochrane's tools have their own selective-reporting domain); inflation "grows" changed to "persists"
+domains/health-and-human-development/epidemiology/quality-adjusted-life-years.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/quality-adjusted-life-years.md	mis	8	0	fixed	style/clarity only: "health gain is large relative to the threshold" compared a gain with a cost-per-QALY threshold; now "cost per QALY gained falls below the threshold"
+domains/health-and-human-development/epidemiology/quality-adjusted-life-years.md	old:core	1	1	fixed	writer flag confirmed: utilities are anchored at 0 = death and 1 = full health, but many value sets (e.g. EQ-5D) include negative values for states worse than death
+domains/health-and-human-development/epidemiology/quality-adjusted-life-years.md	old:ex	2	2	fixed	same 0-1 strictness hedged; "TTO and standard gamble ... grounded in expected utility theory" corrected (only the standard gamble rests on EUT axioms). NICE threshold GBP 20,000-30,000 noted as possibly out of date (writer recalls a rise to 25,000-35,000 announced late 2025); not verifiable with allowed tools, not edited
+domains/health-and-human-development/epidemiology/rapid-assessment-epidemiology.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/rapid-assessment-epidemiology.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/receiver-operating-characteristic.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/receiver-operating-characteristic.md	mis	8	1	fixed	top-left / Youden rule weights the false-positive and false-negative RATES (sensitivity and specificity) equally, not FP and FN counts; reworded. Prerequisite flag (ROC -> screening-test-evaluation hard vs soft) recorded only
+domains/health-and-human-development/epidemiology/receiver-operating-characteristic.md	old:ex	1	1	fixed	"higher AUC is the better discriminator across all possible operating points" false when ROC curves cross (and contradicts Q4); now "on average", with the crossing caveat
+domains/health-and-human-development/epidemiology/regression-discontinuity-design.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/regression-discontinuity-design.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/reproducibility-in-epidemiology.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/reproducibility-in-epidemiology.md	old:ex	1	1	fixed	writer flag confirmed: "cannot be reproduced in the strict sense because exposure patterns change" described replication, contradicting the file's own definition; now "cannot be replicated exactly". Core Idea's broad use of "reproducibility" for cross-study consistency noted only (usage varies by field)
+domains/health-and-human-development/epidemiology/reproducibility-in-epidemiology.md	old:q:4:explanation	1	1	fixed	meta-analyses "amplify" constituent bias changed to "inherit" (pooling keeps bias, does not enlarge it)
+domains/health-and-human-development/epidemiology/screening-test-evaluation.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/screening-test-evaluation.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/screening-test-evaluation.md	old:q:2:explanation	0	0	ok	noted only: lists lead time bias and length bias as explanations for equal mortality in an RCT, though these biases affect survival comparisons, not randomized mortality comparisons; glosses carry the right idea, not edited
+domains/health-and-human-development/epidemiology/seir-model-latency.md	how	3	0	ok
+domains/health-and-human-development/epidemiology/seir-model-latency.md	mis	6	0	ok
+domains/health-and-human-development/epidemiology/seir-model-latency.md	old:ex	0	0	ok	noted only: writer flag on COVID-19 "latent period averages ~5 days" not edited; published latent-period estimates range roughly 3 to 5.5 days, all shorter than incubation, so not certainly wrong. "presymptomatic transmission occurs during the E-to-I transition" is loose model language
+domains/health-and-human-development/epidemiology/selection-bias-types.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/selection-bias-types.md	mis	8	0	ok
+domains/health-and-human-development/epidemiology/selection-bias-types.md	old:core	1	1	fixed	writer flag confirmed: "cannot be controlled in analysis once it occurs" overstated; IP weighting corrects selection or dropout that depends on measured variables (Hernan et al. 2004). Hedged
+domains/health-and-human-development/epidemiology/selection-bias-types.md	old:q:2	1	1	fixed	stem said selection bias can be corrected "if sufficient covariate data are collected" keyed false, which the structural approach contradicts; stem now "can always be removed by adjusting for covariates among those in the study" (false) and explanation names when weighting works
+domains/health-and-human-development/epidemiology/selection-bias-types.md	old:q:4	1	1	fixed	stem "cannot be corrected" changed to "often cannot"; answer adds the measured-selection exception
+domains/health-and-human-development/epidemiology/selection-bias-types.md	old:ex	2	2	fixed	two absolute "cannot be corrected" statements hedged with the weighting exception; typo "references tables" fixed
+domains/health-and-human-development/epidemiology/sensitivity-analysis-epidemiology.md	mis	8	0	ok	How section left after the Explainer as instructed
+domains/health-and-human-development/epidemiology/sensitivity-analysis-epidemiology.md	old:ex	3	3	fixed	E-value for RR 3.0 is 3 + sqrt(6) = 5.45, not 5.2; "at least 5.2-fold with both" and "strongest predictors below 5.2 means robust" were wrong (writer flag: RR_UD 4 with RR_EU 9 gives bound 36/12 = 3, explaining RR 3 away). Q0 and Q3 explanations keep the published "with both" definition wording; not edited
+domains/health-and-human-development/epidemiology/sensitivity-analysis-epidemiology.md	old:q:1	1	1	fixed	E-value for RR 1.1 is 1.1 + sqrt(0.11) = 1.43, not 1.2; stem and explanation now say about 1.4
+domains/health-and-human-development/epidemiology/sir-compartmental-model.md	how	4	0	ok	reworked: never-infected fraction 20.3% for R0 = 2 and 2.0% for R0 = 4 from the final size equation
+domains/health-and-human-development/epidemiology/sir-compartmental-model.md	mis	6	1	fixed	in SIR, prevalence (I) peaks when S/N = 1/R0; incidence (beta S I / N) peaks slightly earlier, so "incidence starts to fall at that point" was inaccurate; now "number currently infectious"
+domains/health-and-human-development/epidemiology/sir-compartmental-model.md	old:q:0	2	2	fixed	writer flags confirmed: stem had 40% susceptible after the peak with R0 = 4, impossible since the peak is at 25%; changed to 20% in stem and option D. Explanation's "substantial fraction always survives" corrected (about 2% for R0 = 4)
+domains/health-and-human-development/epidemiology/sir-compartmental-model.md	old:ex	2	2	fixed	writer flag confirmed: SIR has no geography; survivors escape because susceptible depletion pushes Re below 1. Also SEIR's E is for latent, not incubation, periods
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	how	2	0	ok
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	mis	8	0	ok	social-science claims already hedged
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	old:q:2	1	1	fixed	writer flag: psychosocial pathway "operates independently of material deprivation" stated as settled; contested (neo-material vs psychosocial debate), hedged to "partly independently" with the debate named. Key stays true
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	old:q:1:explanation	1	1	fixed	same independence claim hedged
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	old:q:0:explanation	1	1	fixed	writer flag: "cannot close inequities" absolute; now "unlikely on their own to close"
+domains/health-and-human-development/epidemiology/social-epidemiology-pathways.md	old:ex	1	1	fixed	same independence claim hedged, with the debate noted

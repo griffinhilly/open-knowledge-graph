@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Nested case-control and case-cohort designs select subcohorts from a parent cohort to measure expensive exposures, reducing cost while maintaining prospective strength. Both preserve person-time denominators and allow calculation of relative risk.
 
+## How It's Best Learned
+Draw a timeline for a cohort of about ten people with entry, exit and event times. At each event time, list the risk set and pick a control from it; notice that a person can be a control before later becoming a case, and can be picked more than once. Then draw one random subcohort at baseline from the same timeline to build the case-cohort version and compare the two.
+
+## Common Misconceptions
+- A person who later becomes a case cannot serve as an earlier control. (Under incidence density sampling, anyone still at risk at a case's event time is eligible, including future cases; excluding them biases the estimate.)
+- A nested case-control study is retrospective, so recall bias is a concern. (Exposure usually comes from records or samples collected before the outcome, such as stored blood, so it does not depend on what cases remember.)
+- The odds ratio from a nested case-control study needs the rare-disease assumption. (With incidence density sampling, the odds ratio estimates the incidence rate ratio directly.)
+- Case-cohort and nested case-control designs are interchangeable. (The case-cohort subcohort is drawn once at baseline and can serve several outcomes, while nested case-control controls are tied to each case's risk set, which suits matching on time.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Multivariable regression simultaneously models associations between an outcome and multiple exposures/confounders, providing adjusted effect estimates. Linear regression is used for continuous outcomes; logistic regression for binary outcomes; Cox regression for time-to-event. Regression assumes specific functional forms, handles interactions explicitly, and is flexible for many confounders, but requires careful model specification and diagnostics.
 
+## How It's Best Learned
+Start from a stratified analysis already done by hand, such as a Mantel-Haenszel odds ratio for exercise and heart disease across age groups. Fit the matching logistic regression and exponentiate the exercise coefficient to see a similar adjusted odds ratio. Then add a mediator or a collider to the model, watch the exercise estimate move, and use a DAG drawn beside the output to explain why.
+
+## Common Misconceptions
+- Every coefficient in an adjusted model can be read as a causal effect. (The model is built to adjust the exposure estimate; coefficients for the covariates can themselves be confounded or partly mediated, a mistake sometimes called the Table 2 fallacy.)
+- Covariates should be kept if they are statistically significant. (Covariates should be chosen from the causal structure; a significant mediator or collider can bias the exposure estimate, and a non-significant confounder can still matter.)
+- An adjusted odds ratio from logistic regression can be read as a risk ratio. (For common outcomes the odds ratio is further from 1 than the risk ratio, so reading it as a risk ratio overstates the association.)
+- Regression adjustment controls for confounders that were not measured. (It adjusts only for variables in the model, as well as they were measured; residual and unmeasured confounding remain.)
+
 ## Questions
 
 ```yaml

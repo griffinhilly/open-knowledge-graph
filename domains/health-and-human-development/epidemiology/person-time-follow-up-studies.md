@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Person-time is the sum of follow-up time contributed by each study participant, accounting for censoring (participants lost, moving, or study completion). A person who contributes 5 years to follow-up contributes 5 person-years regardless of outcome status. Accurate person-time accounting is essential for incidence density calculations and is the denominator for rate-based measures in cohort studies.
 
+## How It's Best Learned
+Draw a follow-up chart for six participants in a four-year study, marking each entry, event, loss and the study end, and add each person's time to get the denominator. Compute the incidence rate and the cumulative incidence from the same people. Then pretend one dropout was followed to the end with no event and see how the rate falls.
+
+## Common Misconceptions
+- A participant lost to follow-up should be dropped from the analysis. (They contribute the time they were observed; dropping them wastes data and can bias the rate.)
+- A participant keeps adding person-time after the outcome occurs. (For an outcome that happens once, time at risk ends at the event.)
+- A rate of 5 per 1,000 person-years means 0.5% of people get the disease. (A rate is events per unit of time at risk; turning it into a risk needs a time period, and for small rates over short periods the risk is about rate × time.)
+- 10 people followed for 10 years give the same information as 100 people followed for 1 year. (Both total 100 person-years, but pooling them assumes a roughly constant rate; if risk changes with age or time since exposure, the two can give different rates.)
+
 ## Questions
 
 ```yaml
@@ -50,10 +59,10 @@ Person-time is the sum of follow-up time contributed by each study participant, 
   answer: false
   explanation: "Excluding censored participants would both waste valid data and introduce bias. Their observed follow-up time correctly contributes to the person-time denominator up to the point of censoring. Person-time analysis was specifically designed to handle incomplete follow-up: each participant contributes what was actually observed. Systematic exclusion of censored participants would remove those who may differ from completers in important ways, potentially biasing incidence estimates more than proper censoring handling does."
 
-- question: "The incidence rate calculated using person-time is comparable across studies with very different follow-up durations, because it accounts for how long each person was actually observed."
+- question: "If the underlying rate is roughly constant over time, the incidence rate calculated using person-time is comparable across studies with very different follow-up durations, because it accounts for how long each person was actually observed."
   type: true-false
   answer: true
-  explanation: "This is the key advantage of person-time analysis. Whether participants are followed for 1 year or 8 years, their contributions to the denominator are proportional to actual observation time. The resulting incidence rate (cases per person-year) is a rate — an intensity of event occurrence per unit of time — that is directly comparable across studies with different designs, enrollment windows, and follow-up durations. Simple cumulative incidence (a proportion) cannot do this because it depends on the length of the observation period."
+  explanation: "This is the key advantage of person-time analysis. Whether participants are followed for 1 year or 8 years, their contributions to the denominator are proportional to actual observation time. The resulting incidence rate (cases per person-year) is a rate — an intensity of event occurrence per unit of time — that is directly comparable across studies with different designs, enrollment windows, and follow-up durations, provided the rate does not change much over follow-up. Simple cumulative incidence (a proportion) cannot do this because it depends on the length of the observation period."
 
 - question: "What is 'non-informative censoring,' and why is it an important assumption underlying person-time analysis?"
   type: short-answer
@@ -69,4 +78,4 @@ The fundamental unit is the **person-year** (or person-month, person-day, depend
 
 **Censoring** is what makes person-time calculations complex. A participant is censored when their follow-up ends before the study ends without experiencing the outcome. The three main censoring reasons are: loss to follow-up (moved away, withdrew), administrative censoring (study ended while they were still event-free), and competing events (died of something unrelated, making them no longer at risk for the outcome). Each censored participant contributes only the time they were actually observed. A 10-year study participant who moves away after 3 years contributes 3 person-years — not 10, not zero. This is the correct accounting under the key assumption that **censoring is non-informative**: that censored participants are no more or less likely to have had the outcome than those who remained under observation.
 
-The practical mechanics matter. Typically, each participant's contributed time = (date of outcome or censoring) − (date of study entry). In a simple cohort, you sum these individual intervals. For a constant-rate incidence rate calculation: IR = (number of new cases) / (total person-years). If 20 new cases occur among a cohort contributing 4,000 person-years, the incidence rate is 20/4,000 = 0.005 cases per person-year, or 5 cases per 1,000 person-years. This rate is directly comparable across studies with different observation periods and recruitment patterns, which is the major advantage of person-time analysis over simple cumulative incidence. When rates differ across subgroups or over time, the person-time framework extends naturally into the Cox proportional hazards model — the standard tool for multivariable analysis of time-to-event data that you will study next.
+The practical mechanics matter. Typically, each participant's contributed time = (date of outcome or censoring) − (date of study entry). In a simple cohort, you sum these individual intervals. For a constant-rate incidence rate calculation: IR = (number of new cases) / (total person-years). If 20 new cases occur among a cohort contributing 4,000 person-years, the incidence rate is 20/4,000 = 0.005 cases per person-year, or 5 cases per 1,000 person-years. If the rate is roughly constant over follow-up, it is directly comparable across studies with different observation periods and recruitment patterns, which is the major advantage of person-time analysis over simple cumulative incidence. When rates differ across subgroups or over time, the person-time framework extends naturally into the Cox proportional hazards model — the standard tool for multivariable analysis of time-to-event data that you will study next.

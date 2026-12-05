@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Regression discontinuity (RD) exploits a known threshold in an assignment rule (e.g., patients above age 65 receive treatment) to estimate causal effects. Comparing individuals just above and below the threshold eliminates confounding from variables varying smoothly near the cutoff, though effects are local to the threshold.
 
+## How It's Best Learned
+Plot the outcome against the running variable, fit separate lines on each side of the cutoff within a chosen bandwidth, and read the jump at the cutoff. Repeat with narrower and wider bandwidths. Then make the same plots for baseline covariates and a histogram of the running variable, and check that only the outcome jumps.
+
+## Common Misconceptions
+- An RD estimate applies to everyone in the population. (It estimates the effect at the cutoff; extending it to people far from the threshold needs extra assumptions.)
+- A high-degree polynomial fitted across the whole range is the safest way to estimate the jump. (Global high-order polynomials can create misleading jumps; local linear fits near the cutoff, checked across bandwidths, are generally preferred.)
+- A detectable jump in the outcome proves the treatment worked. (If people can manipulate the running variable, or other factors also change at the cutoff, the jump may reflect them instead.)
+- In a fuzzy RD, the jump in the outcome is the treatment effect. (When crossing the cutoff changes only the probability of treatment, the outcome jump has to be divided by the jump in treatment probability.)
+
 ## Questions
 
 ```yaml

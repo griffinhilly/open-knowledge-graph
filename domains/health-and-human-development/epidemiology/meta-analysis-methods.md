@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Meta-analysis combines effect estimates from multiple studies to derive an overall estimate. Fixed-effects models assume a single true effect; random-effects models assume effects vary across studies. Heterogeneity (I² statistic, Q-test) quantifies variation among study effects. Meta-analysis increases statistical power and generalizability but requires careful attention to publication bias and quality assessment.
 
+## How It's Best Learned
+Pool four or five studies by hand. Convert each to a log ratio with its standard error, weight by 1/SE², and compute the fixed-effect estimate. Then compute Q, I², τ² and the random-effects estimate, draw the forest plot, and compare how much weight the largest study receives under each model.
+
+## Common Misconceptions
+- A non-significant Q-test shows that the studies share one true effect. (The test has low power when studies are few, so real heterogeneity can go undetected, and I² is imprecise in that setting too.)
+- I² tells you how much the true effects differ. (I² is the share of observed variation beyond chance and depends on study precision; the spread of true effects is described by τ or a prediction interval.)
+- Choosing a random-effects model deals with heterogeneity. (It estimates the mean of a distribution of effects, which may not apply to any particular setting; the sources of heterogeneity still need to be explored.)
+- Pooling many studies cancels out their biases. (Pooling increases precision, but biases shared across studies, such as confounding or publication bias, carry straight into the pooled estimate.)
+
 ## Questions
 
 ```yaml

@@ -20,6 +20,14 @@ status: validated
 ## Core Idea
 The SEIR model extends SIR by adding an Exposed (latent) compartment, representing individuals who are infected but not yet infectious. The latent period (1/σ) is the mean duration from infection to infectiousness. SEIR models more accurately represent diseases with substantial latent periods (e.g., tuberculosis, COVID-19) and affect predictions of epidemic dynamics compared to simpler SIR models.
 
+## How It's Best Learned
+Run SIR and SEIR side by side in a spreadsheet with the same β and γ, then vary the latent period 1/σ from 1 to 10 days. Record the peak height, the peak day and the final size for each run. Seeing the peak move later and lower while R₀ and the final size stay essentially the same separates timing from transmission potential.
+
+## Common Misconceptions
+- The latent period and the incubation period are the same thing. (The latent period runs from infection to infectiousness, and the incubation period runs from infection to symptoms; when the latent period is shorter, people can transmit before symptoms appear.)
+- Adding an E compartment raises R₀ because people stay infected longer. (In the standard SEIR model R₀ is still β/γ; time spent in E adds no transmission.)
+- Two diseases with the same R₀ spread equally fast. (Growth rate also depends on the generation interval, so a longer latent period means slower growth at the same R₀.)
+
 ## Questions
 
 ```yaml

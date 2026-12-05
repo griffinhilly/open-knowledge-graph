@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Positive predictive value (PPV) is the probability a positive test result indicates disease; negative predictive value (NPV) is the probability a negative result indicates absence of disease. Unlike sensitivity and specificity, PPV and NPV depend on disease prevalence. PPV decreases in low-prevalence populations; NPV decreases in high-prevalence populations, making these measures critical for clinical decision-making in real populations.
 
+## How It's Best Learned
+Use a natural-frequency table: take 10,000 people, split them by prevalence, then by sensitivity and specificity, and read PPV and NPV straight from the counts. Repeat with the same test at 1%, 10% and 50% prevalence. Watching false positives outnumber true positives at low prevalence makes the Bayes formula easy to remember.
+
+## Common Misconceptions
+- A positive result on a test with 99% sensitivity and specificity means a 99% chance of disease. (PPV depends on prevalence; at 1 in 1,000 the same test has a PPV of about 9%.)
+- PPV and NPV are fixed properties of a test. (They change with the prevalence or pre-test probability in the group tested, so published values transfer only to similar settings.)
+- Raising sensitivity is the best way to raise PPV. (When prevalence is low, false positives come from the large disease-free group, so PPV depends mostly on specificity.)
+- A negative result rules out disease even in a high-risk patient. (NPV falls as prevalence rises, so a negative test in someone with a high pre-test probability can leave substantial risk.)
+
 ## Questions
 
 ```yaml

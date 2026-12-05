@@ -21,6 +21,14 @@ status: validated
 ## Core Idea
 Rapid epidemiologic assessment (REA) accelerates outbreak investigation when time is limited and data incomplete. REA uses quick convenience sampling and rapid analysis to identify outbreaks, characterize populations, identify exposure sources, and initiate control measures before complete investigation is complete.
 
+## How It's Best Learned
+Run a tabletop exercise: a team has 48 hours at a flooded displacement camp. Draft a one-page questionnaire, choose a sampling approach, and decide which few numbers, such as crude mortality, diarrhea cases and water access, the first report must contain. Then write the paragraph of limitations that will travel with those numbers.
+
+## Common Misconceptions
+- Estimates from convenience samples are useless. (Clearly labeled estimates can guide early priorities if their likely biases are stated and they are replaced by better data as the response matures.)
+- A rapid assessment can stand in for a full investigation. (It is designed for the early window and should give way to systematic surveillance and studies once those are possible.)
+- Working fast means case definitions can be skipped. (A simple, consistent case definition is still needed so that counts mean the same thing across teams and days.)
+
 ## Questions
 
 ```yaml
