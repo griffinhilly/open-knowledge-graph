@@ -28,3 +28,4 @@ bt_history.verdicts.tsv
 lead_2026-12-04.verdicts.tsv
 bt_language-and-communication.verdicts.tsv
 bt_economics.verdicts.tsv
+bt_literature_p00.verdicts.tsv

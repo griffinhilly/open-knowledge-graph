@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - apparatus-theory-ideological
-- ideological-criticism
 - literature-politics-ideology
 tags:
 - Foucault

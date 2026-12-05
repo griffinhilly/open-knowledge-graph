@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: absurdist-theatre
   type: soft
-builds-toward:
-- epic-theatre-and-brecht
-- absurdist-theatre
+builds-toward: []
 tags:
 - experimental
 - artaud

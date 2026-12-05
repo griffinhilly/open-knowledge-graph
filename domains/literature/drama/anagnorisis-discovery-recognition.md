@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: peripeteia-reversal-of-fortune
   type: soft
-builds-toward:
-- tragic-form-across-cultures
-- dramatic-irony-in-drama
+builds-toward: []
 tags:
 - recognition
 - discovery

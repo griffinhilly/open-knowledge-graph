@@ -15,7 +15,6 @@ prerequisites:
 - id: linguistic-typology
   type: soft
 builds-toward:
-- digital-humanities-literary-analysis
 - literary-cosmopolitanism
 tags:
 - translation

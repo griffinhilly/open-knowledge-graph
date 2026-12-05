@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: ideology-hegemony-power
   type: soft
-builds-toward:
-- cultural-materialism-english-school
+builds-toward: []
 tags:
 - gramsci
 - hegemony

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: soviet-socialist-realism-content-form
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - russian-literature
 - solzhenitsyn

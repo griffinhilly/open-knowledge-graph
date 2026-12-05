@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: arabic-modernism-nahda-cultural-renaissance
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - palestinian-literature
 - darwish

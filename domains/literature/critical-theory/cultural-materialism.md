@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: marxist-ideology-critique-method
   type: hard
-builds-toward:
-- new-historicism
+builds-toward: []
 tags:
 - materialism
 - culture

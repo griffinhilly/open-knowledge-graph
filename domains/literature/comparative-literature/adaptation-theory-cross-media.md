@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: literary-adaptation-media
   type: soft
-builds-toward:
-- digital-humanities-literary-analysis
+builds-toward: []
 tags:
 - adaptation
 - media

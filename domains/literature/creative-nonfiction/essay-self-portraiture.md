@@ -10,9 +10,10 @@ prerequisites:
   type: soft
 - id: nonfiction-voice-authenticity
   type: soft
+- id: montaigne-essay-invention
+  type: soft
 builds-toward:
 - essay-collection-unity
-- nonfiction-voice-authenticity
 tags:
 - essay
 - self

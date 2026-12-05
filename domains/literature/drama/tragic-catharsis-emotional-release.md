@@ -9,8 +9,6 @@ prerequisites:
 - id: tragic-form-across-cultures
   type: hard
 builds-toward:
-- tragic-hero-and-hamartia
-- aristotelian-tragedy
 - psychological-novel-consciousness
 tags:
 - catharsis

@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - melodrama
 - tragicomedy
-- literary-movements-comparative
 tags:
 - comedy
 - sentiment

@@ -6,8 +6,7 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: children-adventure-narrative-structure
   type: hard
-builds-toward:
-- ya-realism-contemporary-social-problems
+builds-toward: []
 tags:
 - survival-fiction
 - wilderness

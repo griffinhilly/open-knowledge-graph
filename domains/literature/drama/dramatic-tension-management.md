@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: protagonist-antagonist-pairing
   type: soft
-builds-toward:
-- scene-beats-and-structure
+builds-toward: []
 tags:
 - tension
 - pacing

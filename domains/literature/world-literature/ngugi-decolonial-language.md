@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: african-postcolonial-fiction-nationalism-identity
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - kenyan-literature
 - ngugi

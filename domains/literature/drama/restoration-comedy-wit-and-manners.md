@@ -9,8 +9,6 @@ prerequisites:
 - id: satire-in-drama
   type: hard
 builds-toward:
-- literary-movements-comparative
-- genre-conventions-as-system
 - comedic-timing-and-pacing
 tags:
 - comedy

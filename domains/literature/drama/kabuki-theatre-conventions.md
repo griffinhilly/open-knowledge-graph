@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: noh-theatre
   type: soft
-builds-toward:
-- theatrical-conventions
+builds-toward: []
 tags:
 - kabuki
 - japanese-theatre

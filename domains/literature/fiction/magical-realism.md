@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: gothic-fiction
   type: soft
+- id: gabriel-garcia-marquez-solitude-cyclical
+  type: soft
 tags:
 - magical-realism
 - the-marvelous-real

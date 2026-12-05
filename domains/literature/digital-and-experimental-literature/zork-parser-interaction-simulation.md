@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: world-building
   type: soft
-builds-toward:
-- branching-narrative-choice
+builds-toward: []
 tags:
 - zork
 - text-adventure

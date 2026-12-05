@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literature-politics-ideology
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - social
 - realism

@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: literary-canon-formation
   type: soft
+- id: literary-cosmopolitanism
+  type: soft
 builds-toward:
 - moretti-distant-reading
 tags:

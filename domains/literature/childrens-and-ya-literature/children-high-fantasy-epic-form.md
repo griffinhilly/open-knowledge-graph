@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: children-quest-monomyth-hero-journey
   type: soft
-builds-toward:
-- children-quest-monomyth-hero-journey
+builds-toward: []
 tags:
 - fantasy
 - epic-form

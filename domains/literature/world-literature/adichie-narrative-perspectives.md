@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: african-women-writers-gender-voice
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - nigerian-literature
 - adichie

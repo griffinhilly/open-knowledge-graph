@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: caribbean-diaspora-literature-displacement
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - haitian-literature
 - danticat

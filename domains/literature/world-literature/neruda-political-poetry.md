@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: latin-american-poetry-social-commitment
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - chilean-literature
 - neruda

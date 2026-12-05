@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: performativity-identity-construction
   type: hard
-builds-toward:
-- queer-theory-literature
+builds-toward: []
 tags:
 - Butler
 - performativity

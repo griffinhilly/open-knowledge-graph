@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: althusserian-interpellation
   type: soft
+- id: althusser-ideology-apparatus
+  type: hard
 tags:
 - apparatus
 - ideology

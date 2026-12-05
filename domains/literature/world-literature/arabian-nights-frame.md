@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: oral-tradition-transmission-variation
   type: soft
-builds-toward:
-- frame-narrative
+builds-toward: []
 tags:
 - arabic-literature
 - arabian-nights

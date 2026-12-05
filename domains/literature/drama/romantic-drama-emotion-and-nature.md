@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - literary-movements-comparative
 - modernism-international-movements
-- gothic-fiction
 tags:
 - romanticism
 - emotion

@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: magical-realism-form-aesthetics-latin-america
   type: soft
-builds-toward:
-- magical-realism
+builds-toward: []
 tags:
 - colombian-literature
 - garcia-marquez

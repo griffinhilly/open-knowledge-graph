@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: romantic-drama-emotion-and-nature
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - russian-literature
 - pushkin

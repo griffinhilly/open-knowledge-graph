@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: hamartia-tragic-flaw-error
   type: soft
-builds-toward:
-- tragic-form-across-cultures
-- tragic-hero-and-hamartia
+builds-toward: []
 tags:
 - reversal
 - tragedy

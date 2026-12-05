@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: marxist-ideology-critique-method
   type: hard
-builds-toward:
-- ideological-criticism
-- discourse-and-power
+builds-toward: []
 tags:
 - symptomal-reading
 - ideology

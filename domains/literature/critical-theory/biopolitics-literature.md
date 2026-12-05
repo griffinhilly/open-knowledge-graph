@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: discourse-and-power
   type: soft
+- id: agamben-exception-sovereignty
+  type: soft
 builds-toward:
 - posthumanist-criticism
 tags:

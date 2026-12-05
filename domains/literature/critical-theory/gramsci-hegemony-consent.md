@@ -11,7 +11,6 @@ prerequisites:
 - id: cultural-materialism
   type: soft
 builds-toward:
-- cultural-materialism
 - literature-politics-ideology
 tags:
 - Gramsci

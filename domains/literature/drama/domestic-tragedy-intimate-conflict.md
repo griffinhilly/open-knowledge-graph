@@ -9,8 +9,6 @@ prerequisites:
 - id: character-development-methods
   type: hard
 builds-toward:
-- modern-realist-drama
-- literary-realism
 - character-motivation-and-development
 tags:
 - tragedy

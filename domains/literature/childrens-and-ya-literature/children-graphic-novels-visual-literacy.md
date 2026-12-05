@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: narrative-voice
   type: soft
-builds-toward:
-- children-mystery-detective-puzzle-solving
+builds-toward: []
 tags:
 - graphic-novels
 - visual-literacy

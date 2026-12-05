@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: proscenium-staging-conventions
   type: soft
-builds-toward:
-- stagecraft-and-mise-en-scene
+builds-toward: []
 tags:
 - staging
 - intimacy

@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - denouement-and-resolution
-- dramatic-tension-management
 tags:
 - climax
 - structure

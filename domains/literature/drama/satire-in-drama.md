@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: irony-in-literature
   type: soft
-builds-toward:
-- literary-movements-comparative
+builds-toward: []
 tags:
 - satire
 - comedy

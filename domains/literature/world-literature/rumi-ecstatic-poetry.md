@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: sufi-mystical-poetry-ecstatic-tradition
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - persian-literature
 - rumi

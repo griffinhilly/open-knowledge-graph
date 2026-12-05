@@ -9,9 +9,7 @@ prerequisites:
 - id: character-motivation-and-development
   type: hard
 builds-toward:
-- tragic-hero-and-hamartia
 - peripeteia-reversal-of-fortune
-- tragic-irony-fate-and-knowledge
 tags:
 - hamartia
 - tragic flaw

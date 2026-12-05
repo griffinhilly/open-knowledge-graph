@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: magical-realism
   type: soft
-builds-toward:
-- magical-realism
+builds-toward: []
 tags:
 - chilean-literature
 - allende

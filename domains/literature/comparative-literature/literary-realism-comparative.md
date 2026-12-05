@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: literary-movements-comparative
   type: soft
+- id: tolstoy-panoramic-realism
+  type: soft
 builds-toward:
 - modernism-non-western-centers
 tags:

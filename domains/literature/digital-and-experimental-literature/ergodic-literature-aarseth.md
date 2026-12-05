@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: literary-criticism-overview
   type: soft
+- id: hypertext-fiction-form
+  type: soft
+- id: interactive-fiction-text-adventures
+  type: soft
 builds-toward:
 - electronic-poetry-digital-forms
 - walking-simulator-form

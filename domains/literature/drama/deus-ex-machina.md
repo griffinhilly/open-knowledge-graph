@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: classical-greek-drama
   type: soft
-builds-toward:
-- classical-greek-drama
+builds-toward: []
 tags:
 - resolution
 - classical

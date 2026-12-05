@@ -17,7 +17,6 @@ prerequisites:
 - id: gramsci-hegemony-consent
   type: soft
 builds-toward:
-- postcolonial-literature-theory
 - literary-cosmopolitanism
 tags:
 - politics

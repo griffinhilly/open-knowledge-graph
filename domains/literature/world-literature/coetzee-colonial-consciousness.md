@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: postcolonial-literature-theory
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - south-african-literature
 - coetzee

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: differance-undecidability
   type: hard
-builds-toward:
-- post-structuralism
+builds-toward: []
 tags:
 - deconstruction
 - aporia

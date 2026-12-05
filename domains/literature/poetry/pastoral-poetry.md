@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: poetic-voice-and-tone
   type: soft
-builds-toward:
-- literary-movements-comparative
+builds-toward: []
 tags:
 - pastoral
 - rural

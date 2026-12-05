@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: postcolonial-english-literature-indian-writers
   type: soft
-builds-toward:
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - indian-literature
 - roy

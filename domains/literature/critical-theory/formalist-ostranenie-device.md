@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: formalist-estrangement-technique
   type: soft
-builds-toward:
-- new-criticism-and-formalism
+builds-toward: []
 tags:
 - formalism
 - defamiliarization

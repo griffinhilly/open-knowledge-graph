@@ -20,6 +20,8 @@ prerequisites:
   type: soft
 - id: reading-literatures-in-translation
   type: soft
+- id: untranslatable-cultural-specificity
+  type: soft
 builds-toward:
 - literary-identity-nation-construction
 tags:

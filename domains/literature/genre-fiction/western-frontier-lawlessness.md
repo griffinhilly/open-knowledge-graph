@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: adventure-fiction-episodic
   type: soft
-builds-toward:
-- adventure-fiction-episodic
+builds-toward: []
 tags:
 - western
 - frontier

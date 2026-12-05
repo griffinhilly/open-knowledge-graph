@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: myth-folklore-comparative
   type: soft
-builds-toward:
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - character
 - archetype

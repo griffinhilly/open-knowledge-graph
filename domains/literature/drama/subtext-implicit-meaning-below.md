@@ -15,7 +15,6 @@ prerequisites:
 builds-toward:
 - characterization-dialogue
 - character-interpretation-texts
-- dramatic-irony-in-drama
 tags:
 - dialogue
 - subtext

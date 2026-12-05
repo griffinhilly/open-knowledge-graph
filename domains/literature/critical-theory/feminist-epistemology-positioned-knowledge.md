@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - intersectionality-in-criticism
-- subject-and-interpellation
 tags:
 - feminism
 - epistemology

@@ -11,7 +11,6 @@ prerequisites:
 - id: lacanian-unconscious-language
   type: soft
 builds-toward:
-- lacanian-unconscious-language
 - jouissance-excess-psychoanalytic
 tags:
 - psychoanalysis

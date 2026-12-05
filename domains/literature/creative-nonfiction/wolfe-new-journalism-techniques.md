@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: characterization-methods
   type: soft
-builds-toward:
-- scene-reconstruction-memory
+builds-toward: []
 tags:
 - tom-wolfe
 - new-journalism

@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: structuralist-deep-structure
   type: soft
-builds-toward:
-- semiotics-and-signs
+builds-toward: []
 tags:
 - Barthes
 - mythology

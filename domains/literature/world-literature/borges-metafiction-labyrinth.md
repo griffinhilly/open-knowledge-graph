@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: modernism-international-movements
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - argentinian-literature
 - borges
