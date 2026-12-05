@@ -48,3 +48,6 @@ G2583	GB18	original arguably true; explanation's 'no evidence' stance is contest
 G2688	GB19	original likely true: an unbiased estimator attaining the CRLB equals the MLE; explanation concedes
 G2729	GB19	original true; possible stem: 'two disjoint non-empty sets closed in ℝ' (false for (0,1)∪(1,2))
 G2920	GB20	explanation wrong: whole note is not one measure (3/4 is not three beats); topic repeats error lines 37, 43
+G3163	GB22	Core Idea and Explainer endorse Frankfurt's negative thesis, so key false is doubtful
+G3190	GB22	restore stem, but explanation's first sentence is wrong: tension exceeds the lighter object's weight
+G3200	GB22	restore stem, but explanation and Explainer misname frame: the force is Coulomb in the charge's rest frame

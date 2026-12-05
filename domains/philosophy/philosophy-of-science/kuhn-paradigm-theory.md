@@ -65,7 +65,7 @@ Study detailed historical case studies: Ptolemaic to Copernican astronomy, Newto
   answer: false
   explanation: "Kuhn explicitly argued against this. Every paradigm has anomalies — unresolved puzzles that resist the paradigm's methods. The scientific community does not abandon a paradigm simply because an anomaly exists; they set it aside and continue puzzle-solving. Only when anomalies proliferate, resist repeated attempts at resolution, and touch the core commitments of the paradigm does crisis develop. Even then, a paradigm is not abandoned until a viable alternative is available — scientists do not give up a map just because it has errors; they need a better map. A single anomaly is therefore rarely sufficient."
 
-- question: "Kuhn's concept of incommensurability implies that scientists working in different paradigms can seldom communicate meaningfully with each other about their theories."
+- question: "Kuhn's concept of incommensurability implies that scientists working in different paradigms cannot communicate meaningfully with each other about their theories."
   type: true-false
   answer: false
   explanation: "Incommensurability means that paradigms cannot be straightforwardly compared on a single neutral standard — key terms shift meaning, the problems worth solving change, and what counts as a satisfactory explanation differs. But this does not prevent communication altogether. Scientists can learn each other's paradigm (Kuhn compared it to learning a second language), translate between them partially, and identify where they differ. Incommensurability makes paradigm comparison difficult and judgment-laden, not impossible. Kuhn was describing an epistemological challenge, not a breakdown of scientific dialogue."

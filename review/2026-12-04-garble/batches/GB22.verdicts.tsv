@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G3067	KEEP	-	medium	still false: nihilism denies composites exist; explanation fits
+G3068	RESTORE	-	high	'generally preferable' fewer categories is arguable since parsimony is a virtue
+G3069	RESTORE	-	high	garbled: 'whether objects change at most'
+G3070	RESTORE	-	medium	'primary' criteria invites argument; explanation targets an exclusivity claim
+G3071	RESTORE	-	high	garbled: 'most, but not most'
+G3072	RESTORE	-	high	'is expected to... should' hedges garble the invalid inference
+G3073	RESTORE	-	high	'is expected to be' hedge garbles the necessity claim
+G3074	RESTORE	-	high	'most of its properties' arguable; explanation argues against 'all'
+G3075	RESTORE	-	high	garbled: 'nearly every thing is identical to itself'
+G3076	RESTORE	-	high	'avoids most primitives' arguable; explanation says one primitive replaces another
+G3077	KEEP	-	medium	still false: maximalism requires truthmakers for every truth; explanation fits
+G3078	RESTORE	-	high	garbled: 'absolutely hardly anything'
+G3079	RESTORE	-	high	softened is true of Aristotelian realism when something is still red
+G3080	RESTORE	-	high	'mostly exempt' from truth evaluation is arguably true
+G3081	RESTORE	-	high	'typically sufficient' arguable; explanation argues words alone never suffice
+G3082	RESTORE	-	high	minimalism says all contexts; explanation argues against 'all contexts'
+G3083	RESTORE	-	high	'should' altered the quoted backtracking counterfactual
+G3084	RESTORE	-	high	'should have' distorts the descriptive-content wording
+G3085	KEEP	-	medium	still false: metalinguistic negation targets wording, not proposition; explanation fits
+G3086	RESTORE	-	high	garbled: 'can seldom be studied'
+G3087	RESTORE	-	high	'true in most possible worlds' is not necessity; 'most a priori' arguable
+G3088	RESTORE	-	medium	'hardly anything else' muddles; explanation argues against 'nothing else'
+G3089	RESTORE	-	high	'mainly to yourself' is not a private language; arguably possible
+G3090	KEEP	-	medium	still false via 'has no role'; explanation fits
+G3091	RESTORE	-	high	'expected to feel alarmed' arguably true; explanation argues against 'guaranteed'
+G3092	RESTORE	-	high	'most theories agree in outline' arguable; explanation argues against 'all'
+G3093	RESTORE	-	high	garbled quote: 'might seldom have studied'
+G3094	RESTORE	-	high	'typically one proposition' arguable for non-indexical sentences
+G3095	RESTORE	-	high	'should have' is ambiguous; claim is about necessitation
+G3096	RESTORE	-	high	garbled: 'can seldom be cancelled without contradiction'
+G3097	RESTORE	-	high	'is expected to' hedge garbles the requirement claim
+G3098	RESTORE	-	high	'typically marked by mood' is arguably true
+G3099	RESTORE	-	high	garbled hedge: 'can seldom have privileged access'
+G3100	RESTORE	-	high	softened 'typically/generally' mood-force link is true
+G3101	RESTORE	-	high	'most necessary truths should be a priori' arguably true
+G3102	RESTORE	-	medium	explanation's single counterexample refutes 'every', not 'nearly every'
+G3103	RESTORE	-	high	garbled: 'can seldom be held responsible... mainly for'
+G3104	RESTORE	-	high	tautologies are always true; 'typically true' misstates them
+G3105	RESTORE	-	high	garbled: 'can seldom behave intelligently'
+G3106	RESTORE	-	high	'most of the manipulations' contradicts 'become the whole system'
+G3107	RESTORE	-	high	garbled: 'can seldom be conscious... under any circumstances'
+G3108	RESTORE	-	high	'impractical' is the wrong concept; claim is about impossibility
+G3109	RESTORE	-	high	'is expected to be' hedge garbles the entailment claim
+G3110	RESTORE	-	high	garbled: 'can seldom ultimately be explained'
+G3111	RESTORE	-	medium	'primarily' clashes with 'no role'; original states the misreading cleanly
+G3112	RESTORE	-	medium	'should' ambiguous; 'largely different' weakens the clean contrast
+G3113	RESTORE	-	high	'is expected to itself be' hedge garbles the regress premise
+G3114	RESTORE	-	high	garbled: 'minds alike most point toward'
+G3115	RESTORE	-	high	garbled: 'mostly different substances'
+G3116	RESTORE	-	high	garbled: 'can seldom be identified'
+G3117	RESTORE	-	high	garbled grammar: 'for most their mental states'
+G3118	KEEP	-	high	still false; explanation explicitly rejects 'usually dissociated'
+G3119	RESTORE	-	medium	'mainly know through behavior' is something behaviorists would accept
+G3120	KEEP	-	medium	still false: gap is conceptual, not data; explanation fits
+G3121	KEEP	-	medium	still false: physicalism leaves the explanatory gap; explanation fits
+G3122	RESTORE	-	high	garbled: 'mainly one substance'; 'avoids most problems' arguable
+G3123	RESTORE	-	high	'nearly every fact' makes it false for the wrong reason
+G3124	RESTORE	-	high	'is expected to make' hedge garbles the requirement
+G3125	RESTORE	-	high	garbled: 'makes them most count as pains'
+G3126	RESTORE	-	high	'should also be false' is ambiguous; claim is entailment
+G3127	KEEP	-	medium	still false: no single integration region; explanation fits
+G3128	RESTORE	-	high	garbled: 'can seldom have any direct knowledge'
+G3129	RESTORE	-	medium	'mainly two-place' arguable via likelihoods; explanation argues against 'only'
+G3130	RESTORE	-	high	'Most ravens' altered the paradox hypothesis; 'primarily' garbles the reason
+G3131	RESTORE	-	high	'most scientific explanations' arguable; explanation argues against completeness
+G3132	RESTORE	-	high	'rarely contradicted' describes a good theory, not an unfalsifiable one
+G3133	RESTORE	-	medium	'typically sufficient' arguable; explanation argues against automatic refutation
+G3134	RESTORE	-	high	'is expected to' is arguably true as a naive expectation
+G3135	RESTORE	-	high	garbled 'can seldom'; partial communication makes it arguable
+G3136	RESTORE	-	high	'most events have a cause' needlessly altered the example
+G3137	RESTORE	-	medium	'substantially solves' is Popper's own contested claim; arguable
+G3138	RESTORE	-	medium	'most higher-level sciences' misstates the theory-reduction thesis
+G3139	KEEP	-	medium	still false: realists accept unobservables as real; explanation fits
+G3140	RESTORE	-	high	garbled: 'literally identical predictions in most experiments'
+G3141	RESTORE	-	medium	thesis says all observation is theory-laden; 'most' misstates it
+G3142	RESTORE	-	high	garbled grammar: 'most citizen'
+G3143	RESTORE	-	high	garbled: 'can seldom legitimately criticize'
+G3144	RESTORE	-	medium	'nearly every vote' oddly weakens the condition the explanation discusses
+G3145	RESTORE	-	high	garbled: 'reject distributive justice mostly'
+G3146	RESTORE	-	high	'most inequalities unjust' arguable if most stem from brute luck
+G3147	RESTORE	-	high	'rarely punishes' contradicts 'no actual interference'
+G3148	RESTORE	-	medium	'most rights' weakens the premise; original states the misconception exactly
+G3149	RESTORE	-	medium	'most special obligations' arguable for strong cosmopolitans
+G3150	RESTORE	-	medium	'seldom conflict' arguable; explanation says conflict is structural and recurring
+G3151	KEEP	-	medium	still false: domination persists without interference; explanation covers it
+G3152	RESTORE	-	high	'should' turns the definitional claim normative
+G3153	RESTORE	-	medium	'abolishing... replacing them mostly' is incoherent
+G3154	KEEP	-	medium	still false: prioritarianism denies equality intrinsic value; explanation fits
+G3155	RESTORE	-	high	garbled: a hypothetical contract is never, not 'seldom', agreed to
+G3156	RESTORE	-	medium	garbled: 'strict equality of most social resources'
+G3157	RESTORE	-	medium	'most citizens equal outcomes' is odd; explanation targets equal outcomes
+G3158	KEEP	-	medium	still false: disagreement is about priority, not degree; explanation fits
+G3159	RESTORE	-	high	garbled: 'absolute duty rarely to restrict'
+G3160	KEEP	-	medium	still false: 'any majority decision' is not the general will
+G3161	RESTORE	-	medium	'primarily' reason no longer supports 'requires democracy'
+G3162	KEEP	-	high	still false: selective enforcement violates equal application
+G3163	JUDGE	-	medium	Core Idea says above-threshold inequalities are acceptable; Frankfurt holds this negative thesis; key doubtful
+G3164	KEEP	-	high	still false: harm to others is the only ground; explanation fits
+G3165	RESTORE	-	high	'seldom violated, usually maximizes' is arguably true for rule utilitarianism
+G3166	RESTORE	-	high	'generally parallel' arguable; explanation says generally not parallel
+G3167	RESTORE	-	high	'usually inside the material' true for most solid objects
+G3168	RESTORE	-	high	more damping speeds return below critical; 'generally' arguable
+G3169	RESTORE	-	high	garbled grammar: 'transferring most its kinetic energy'
+G3170	RESTORE	-	high	garbled: 'can mainly be applied'
+G3171	RESTORE	-	high	'typically matches' arguable; explanation argues against 'always'
+G3172	RESTORE	-	high	'generally points straight up' is true on horizontal surfaces
+G3173	KEEP	-	medium	still false: static friction is usually below its maximum; explanation fits
+G3174	RESTORE	-	high	'most of the kinetic energy' contradicts 'equals zero'
+G3175	RESTORE	-	high	garbled grammar: 'that is expected to each be memorized'
+G3176	RESTORE	-	high	'usually minimizes' arguably true for short time intervals
+G3177	RESTORE	-	medium	'usually requires' arguable; explanation argues against 'always'
+G3178	RESTORE	-	high	'is expected to have' hedge garbles the claim
+G3179	RESTORE	-	high	garbled grammar: 'pseudo-forces is expected to be'
+G3180	RESTORE	-	high	'most objects' clashes with 'regardless of whether moving'
+G3181	RESTORE	-	high	'is expected to be aimed' hedge garbles the requirement
+G3182	RESTORE	-	high	'generally does more work' arguable in practice
+G3183	RESTORE	-	high	garbled: 'applies mainly to... not to other types'
+G3184	RESTORE	-	high	garbled: 'becomes exact mainly when'
+G3185	RESTORE	-	high	'typically larger angular acceleration' arguable
+G3186	RESTORE	-	high	'most particles share omega' is wrong; all do, as explanation says
+G3187	KEEP	-	medium	still false: exact for no finite amplitude; explanation fits
+G3188	RESTORE	-	high	'most stable orbits precess' arguable given perturbations
+G3189	RESTORE	-	high	'is expected to be' arguable as convention; garbled hedge
+G3190	RESTORE	-	medium	'generally equals' hedge; original cleaner for the accelerating case
+G3191	RESTORE	-	high	'mainly on total mass, not distribution' is self-contradictory
+G3192	RESTORE	-	high	garbled: 'can mainly be applied at turning points'
+G3193	RESTORE	-	high	softened is true: a force not always perpendicular can do work
+G3194	RESTORE	-	high	'is expected to correspond' hedge garbles the requirement
+G3195	RESTORE	-	high	'is expected to be accounted for' hedge garbles the claim
+G3196	RESTORE	-	medium	'should be added' ambiguous; claim is about necessity
+G3197	RESTORE	-	high	'applies mainly to parallel plates' arguable; explanation argues universality
+G3198	RESTORE	-	high	garbled grammar: 'they most have'
+G3199	RESTORE	-	high	garbled grammar: 'Most resistor network'; also arguably true
+G3200	RESTORE	-	high	garbled: 'can seldom be converted'
+G3201	RESTORE	-	high	'eliminates eddy currents mostly' is arguably true
+G3202	RESTORE	-	medium	'mainly a torque' muddles the no-net-force claim
+G3203	RESTORE	-	medium	'mainly modifies D' muddles; original is cleanly wrong
+G3204	RESTORE	-	high	garbled: 'exists primarily if'
+G3205	RESTORE	-	medium	'most test charges' misframes the misconception
+G3206	RESTORE	-	high	'typically increases flux' is arguably true
+G3207	KEEP	-	medium	still false: field always points high to low potential; explanation fits
+G3208	KEEP	-	medium	still false: rotating coil yields AC; explanation fits
+G3209	KEEP	-	medium	still false: the three formulas give identical values; explanation fits
+G3210	RESTORE	-	medium	'usually same result' adds a new error; formulas always agree; original key debatable
+G3211	KEEP	-	medium	still false: direction flips with the sign of flux change
+G3212	RESTORE	-	medium	'mainly applies' clashes with absolute 'no EMF'

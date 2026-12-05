@@ -45,7 +45,7 @@ Ostensive definition—pointing at an object and saying its name—seems the mos
   answer: 1
   explanation: "The pointing gesture itself is interpretively underdetermined. What resolves the ambiguity — is 'red' naming the color or the object? — is the learner's prior grasp of the relevant category. They must already know that words can name objects-as-opposed-to-colors, or colors-as-opposed-to-shapes. That prior understanding is a piece of linguistic competence. So the ostensive definition presupposes the competence it was supposed to produce — making it circular as a foundational account of meaning."
 
-- question: "A private ostensive definition — pointing inwardly at your own sensation and saying 'S' to fix the meaning of that sensation — can ground a language intelligible mainly to yourself."
+- question: "A private ostensive definition — pointing inwardly at your own sensation and saying 'S' to fix the meaning of that sensation — can ground a language intelligible only to yourself."
   type: true-false
   answer: false
   explanation: "This is Wittgenstein's private language argument. For a word to mean anything, there must be a standard of correctness — a way to distinguish correct from incorrect applications. In a private language, the only standard is the individual's memory of the original sensation. But memory cannot provide a genuine standard: 'whatever is going to seem right to me is right' eliminates the distinction between seeming right and being right. Correctness requires a community and shared practices, not a private act of inner pointing."
